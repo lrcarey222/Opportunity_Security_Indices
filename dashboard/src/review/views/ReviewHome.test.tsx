@@ -73,7 +73,7 @@ describe('/review', () => {
     const nav = screen.getByRole('navigation', { name: 'Expert review pages' });
     expect(within(nav).getAllByRole('link').map((a) => a.textContent)).toEqual(REVIEW_LINKS.map((l) => l.label));
     const optional = screen.getByRole('navigation', { name: 'Optional review pages' });
-    expect(within(optional).getAllByRole('link').map((a) => a.getAttribute('href'))).toEqual(['/review/methods', '/review/break', '/review/framework']);
+    expect(within(optional).getAllByRole('link').map((a) => a.getAttribute('href'))).toEqual(['/review/methods', '/review/break', '/review/framework', '/review/rapid']);
     expect(screen.queryByRole('link', { name: /admin/i })).toBeNull();
     // one primary action
     expect(primary().textContent).toBe('Review your assigned cases');
@@ -168,6 +168,7 @@ describe('/review', () => {
       ['Challenge the methodology', '/review/methods'],
       ['Find a case we got wrong', '/review/break'],
       ['Review the framework', '/review/framework'],
+      ['Rapid fire', '/review/rapid'],
     ]);
     expect((screen.getByRole('button', { name: /Download your answers \(3\)/ }) as HTMLButtonElement).disabled).toBe(false);
     expect(main().querySelectorAll('.btn-primary')).toHaveLength(1);
@@ -263,6 +264,6 @@ describe('journey helpers (ReviewLayout.tsx)', () => {
   });
 
   it('the deeper links carry the names the home page uses', () => {
-    expect(REVIEW_DEEPER_LINKS.map((l) => l.label)).toEqual(['Challenge the methodology', 'Find a case we got wrong', 'Review the framework']);
+    expect(REVIEW_DEEPER_LINKS.map((l) => l.label)).toEqual(['Challenge the methodology', 'Find a case we got wrong', 'Review the framework', 'Rapid fire']);
   });
 });

@@ -1,0 +1,255 @@
+# Rapid fire: short, sharp statements a reviewer rates from "Strongly disagree" to "Strongly agree" (or skips) on
+# /review/rapid. Each statement is a conclusion the shipped Explorer draws, said the way a sharp policy brief would,
+# and each is bound to an assertion that dashboard/scripts/review/build-review-data.mjs checks against the shipped
+# bundles (dashboard/src/review/qc/rapidFire.ts). The build writes dashboard/public/data/review/rapid_fire.json and
+# FAILS when:
+#   - an assertion is false for the release (the Explorer no longer draws the conclusion: rewrite or retire it);
+#   - a statement concerns the subject of any review case in config/review/review_cases.yml, in any scenario
+#     (blind-first: the cases must stay unanswered). A compact or chain statement collides with a case on any product
+#     in it, a product statement with a case on the compact that holds it, a pair in either order;
+#   - a statement is longer than 140 characters, uses a model word (prize, percentile, posture, fence, node, score,
+#     threshold, "Catch Up", "Low intervention" ...), a banned word (content/vocabulary.ts AVOID_RE) or a bare
+#     acronym (write "electric vehicles", "the United States"), or its product does not match its kind.
+# The reviewer never sees the Explorer's reasons during the round. After it, each statement shows "Why the Explorer
+# says this": a basis the build writes from the bundle values (never authored here, so it cannot drift).
+#
+# Fields:
+#   id            RF_###, stable; never reused for a different claim (retire a statement by deleting it)
+#   text          the statement (<= 140 characters, ends with a full stop)
+#   product       country | sector | partnership | compact | framework (framework = an aggregate claim)
+#   polarity      action (calls for something to be done) | restraint (no special action, rely on others, a
+#                 smaller arrangement). Keep at least a third of each so agreement can be told from a habit of
+#                 agreeing.
+#   subject_label optional; the build writes it from the bundles ("Japan, wafers and PV cells")
+#   assertion     {kind, key, field, equals | at_least | at_most}
+#                   posture_cell {iso3, tech, stage}       field choice (secure, preserve, catch_up, partner,
+#                                                          accelerate, watch), robustness, or a posture fact id
+#                   aib_node {node, scenario}              field class (BUILD, COORDINATE, MANAGE SPECIALIZATION,
+#                                                          LOW INTERVENTION), robustness, or a node fact id
+#                   compact {sid, scenario}                field decision (strategic SC-*: sectoral, narrower, none;
+#                                                          operational AIB-Cxx: the compact type)
+#                   sector_chain {sid, scenario}           field lead_stage (a stage, or no_stage), explorer_stages
+#                   partnership {pair: AAA_BBB}            field state (thesis, no-relationship, outside),
+#                                                          priority_compacts ("SC-A;SC-B" in the thesis order), logic
+#                   aggregate (key null)                   field: a metric of qc/rapidFire.ts AGGREGATE_METRICS
+#                 scenario: decoupling (China stops supplying) or managed (no supplier may dominate)
+#   why_selected  the author's note (why the statement is in the set); not shipped
+#
+# The set mixes obvious calls, counter-intuitive ones, knife-edge calls (qc/results robustness: fragile) and
+# trade-versus-production divergences. It is not tuned for agreement: the point is to find where experts disagree.
+
+statements:
+  # ---- Country (posture cells) --------------------------------------------------------------------------------------
+  - id: RF_001
+    text: "The United States does not need to mine the minerals for solar panels at home; diversified imports are enough."
+    product: country
+    polarity: restraint
+    assertion: {kind: posture_cell, key: {iso3: USA, tech: Solar, stage: Extraction}, field: choice, equals: watch}
+    why_selected: "Counter-intuitive restraint: supply-chain vulnerability is high (0.88, Turkiye 51% of imports), but the step is commodity-like (6 of 8 large-yard signals), so the call is to keep supply open and diversified."
+
+  - id: RF_002
+    text: "The United States does not need a major push to deploy more solar power."
+    product: country
+    polarity: restraint
+    assertion: {kind: posture_cell, key: {iso3: USA, tech: Solar, stage: Deployment}, field: choice, equals: watch}
+    why_selected: "Counter-intuitive: the deployment call is below the bar although the bundle notes a gap to the 2030 solar target."
+
+  - id: RF_003
+    text: "The United States should rely on trusted partners for refined wind-turbine materials rather than produce them at home."
+    product: country
+    polarity: restraint
+    assertion: {kind: posture_cell, key: {iso3: USA, tech: Wind, stage: Refining}, field: choice, equals: partner}
+    why_selected: "Knife-edge (fragile): high vulnerability, industrial value 0.58 against the 0.60 bar; a small change in method makes it a build-at-home call."
+
+  - id: RF_004
+    text: "Denmark should keep and strengthen its wind-turbine industry."
+    product: country
+    polarity: action
+    assertion: {kind: posture_cell, key: {iso3: DNK, tech: Wind, stage: Assembly}, field: choice, equals: preserve}
+    why_selected: "Obvious: a top-quarter producer of a high-value step, with high confidence."
+
+  - id: RF_005
+    text: "Japan should deploy clean hydrogen faster: its energy system needs more of it."
+    product: country
+    polarity: action
+    assertion: {kind: posture_cell, key: {iso3: JPN, tech: Green Hydrogen, stage: Deployment}, field: choice, equals: accelerate}
+    why_selected: "Contested technology: a stable call, but the bundle attributes no national target to it."
+
+  - id: RF_006
+    text: "India should deploy coal power faster: its energy system needs more of it."
+    product: country
+    polarity: action
+    assertion: {kind: posture_cell, key: {iso3: IND, tech: Coal, stage: Deployment}, field: choice, equals: accelerate}
+    why_selected: "Counter-intuitive and likely divisive: the deployment rule is technology-neutral and reads system need, not climate goals."
+
+  - id: RF_007
+    text: "Canada should keep and strengthen its industry making gas-turbine and drilling components."
+    product: country
+    polarity: action
+    assertion: {kind: posture_cell, key: {iso3: CAN, tech: Gas, stage: Components}, field: choice, equals: preserve}
+    why_selected: "Knife-edge (fragile): its standing among producers (0.77) sits just above the 0.75 top-quarter line. Replaces India polysilicon refining, which the polysilicon review case covers (Solar Refining is the polysilicon product)."
+
+  - id: RF_008
+    text: "Germany must treat its gas supply as an acute vulnerability to protect, not leave it to the market."
+    product: country
+    polarity: action
+    assertion: {kind: posture_cell, key: {iso3: DEU, tech: Gas, stage: Extraction}, field: choice, equals: secure}
+    why_selected: "One of the rare Secure calls (under 3% of supply-chain calls), on a fossil fuel: a risk to the whole energy system."
+
+  - id: RF_009
+    text: "The United Kingdom has a credible base to build up electric-vehicle and charger making, and should do so."
+    product: country
+    polarity: action
+    assertion: {kind: posture_cell, key: {iso3: GBR, tech: Electric Vehicles, stage: Assembly}, field: choice, equals: catch_up}
+    why_selected: "A build-up call for a mid-sized producer: a high-value step and a credible but not top-quarter position."
+
+  - id: RF_010
+    text: "Germany does not need a major push to deploy nuclear power."
+    product: country
+    polarity: restraint
+    assertion: {kind: posture_cell, key: {iso3: DEU, tech: Nuclear, stage: Deployment}, field: choice, equals: watch}
+    why_selected: "Obvious: Germany closed its last reactors; a stable call."
+
+  # ---- Sector (products and chains, both stresses) ------------------------------------------------------------------
+  - id: RF_011
+    text: "If China stopped supplying chips to allied economies, rerouting trade would not be enough: allies would need new chip plants."
+    product: sector
+    polarity: action
+    assertion: {kind: aib_node, key: {node: integrated-circuits, scenario: decoupling}, field: class, equals: BUILD}
+    why_selected: "Knife-edge (fragile): Taiwan, not China, is the largest supplier today; halving China's supply or other variants change the call. The largest lost supply of any product."
+
+  - id: RF_012
+    text: "Even if China stopped supplying, allies need no special action on chip-making equipment."
+    product: sector
+    polarity: restraint
+    assertion: {kind: aib_node, key: {node: semiconductor-manufacturing-equipment, scenario: decoupling}, field: class, equals: LOW INTERVENTION}
+    why_selected: "Obvious restraint: China holds little of this market; stable under every variant."
+
+  - id: RF_013
+    text: "If China stopped supplying electric cars, allied economies would need new car plants, not just new trade routes."
+    product: sector
+    polarity: action
+    assertion: {kind: aib_node, key: {node: electric-and-plug-in-cars, scenario: decoupling}, field: class, equals: BUILD}
+    why_selected: "Knife-edge (fragile): halving rather than removing China's supply changes the call; the second-largest lost supply."
+
+  - id: RF_014
+    text: "If China stopped supplying, allies should keep relying on specialist electric-train makers but add backup suppliers."
+    product: sector
+    polarity: action
+    assertion: {kind: aib_node, key: {node: electric-rail-vehicles, scenario: decoupling}, field: class, equals: MANAGE SPECIALIZATION}
+    why_selected: "The only product with this call; fragile under three variants."
+
+  - id: RF_015
+    text: "Even if no supplier is cut off, allies need new electrolyser factories so that no single supplier dominates."
+    product: sector
+    polarity: action
+    assertion: {kind: aib_node, key: {node: electrolysers, scenario: managed}, field: class, equals: BUILD}
+    why_selected: "The milder stress still calls for new capacity: one of few products that need building under both stresses."
+
+  - id: RF_016
+    text: "If China stopped supplying, allies would need joint action on wind-turbine parts and whole turbines, but not on blade materials."
+    product: sector
+    polarity: action
+    assertion: {kind: sector_chain, key: {sid: SC-WIND, scenario: decoupling}, field: explorer_stages, equals: "Components;Assembly"}
+    why_selected: "Where in the chain allies need to act: blades and turbines need new capacity, towers coordinated trade, blade materials nothing."
+
+  - id: RF_017
+    text: "If no supplier may dominate, the chip and power-electronics chain needs no allied action: existing trade copes where it can be checked."
+    product: sector
+    polarity: restraint
+    assertion: {kind: sector_chain, key: {sid: SC-SEMIS, scenario: managed}, field: lead_stage, equals: no_stage}
+    why_selected: "Counter-intuitive restraint: existing trade restores every product the model could test, three could not be tested."
+
+  # ---- Partnerships (relationship theses) ---------------------------------------------------------------------------
+  - id: RF_018
+    text: "If China stopped supplying, the United States and Taiwan would need no new trade or investment ties with each other to cope."
+    product: partnership
+    polarity: restraint
+    assertion: {kind: partnership, key: {pair: USA_TWN}, field: state, equals: no-relationship}
+    why_selected: "Counter-intuitive: no modelled trade or investment link under either stress, so no partnership case is written."
+
+  - id: RF_019
+    text: "A partnership between Spain and South Korea should centre on electric vehicles, heat pumps and wind equipment."
+    product: partnership
+    polarity: action
+    assertion: {kind: partnership, key: {pair: ESP_KOR}, field: priority_compacts, equals: "SC-EV;SC-HEAT;SC-WIND"}
+    why_selected: "A less obvious pair with three priority compacts, none of them a review-case subject."
+
+  - id: RF_020
+    text: "Norway and Sweden need only coordinated trade with each other, not joint investment or technology ties."
+    product: partnership
+    polarity: restraint
+    assertion: {kind: partnership, key: {pair: NOR_SWE}, field: logic, equals: "trade"}
+    why_selected: "A narrow thesis between two close neighbours and allies."
+
+  - id: RF_021
+    text: "A partnership between Germany and Norway should centre on electric vehicles."
+    product: partnership
+    polarity: action
+    assertion: {kind: partnership, key: {pair: DEU_NOR}, field: priority_compacts, equals: "SC-EV"}
+    why_selected: "A pair usually framed around energy (gas, hydropower) whose one priority compact is electric vehicles."
+
+  # ---- Compacts -----------------------------------------------------------------------------------------------------
+  - id: RF_022
+    text: "If no supplier may dominate, electric vehicles need no standing allied compact: existing trade copes where it can be checked."
+    product: compact
+    polarity: restraint
+    assertion: {kind: compact, key: {sid: SC-EV, scenario: managed}, field: decision, equals: none}
+    why_selected: "Restraint under the milder stress, against a sectoral call if China stops supplying."
+
+  - id: RF_023
+    text: "If no supplier may dominate, wind and hydropower equipment would justify a standing allied compact."
+    product: compact
+    polarity: action
+    assertion: {kind: compact, key: {sid: SC-WIND, scenario: managed}, field: decision, equals: sectoral}
+    why_selected: "A standing compact on a small amount of supply to shift (about US$2.4bn)."
+
+  - id: RF_024
+    text: "If no supplier may dominate, heat pumps and cooling need only targeted help, not a standing allied compact."
+    product: compact
+    polarity: restraint
+    assertion: {kind: compact, key: {sid: SC-HEAT, scenario: managed}, field: decision, equals: narrower}
+    why_selected: "The only strategic compact with a targeted call under the milder stress."
+
+  - id: RF_025
+    text: "If China stopped supplying, gallium, germanium and indium would need only a two-country deal, not a wider allied compact."
+    product: compact
+    polarity: restraint
+    assertion: {kind: compact, key: {sid: AIB-C30, scenario: decoupling}, field: decision, equals: bilateral arrangement sufficient}
+    why_selected: "A smaller arrangement for critical semiconductor materials, although the product itself still needs new capacity."
+
+  # ---- Framework (aggregate claims) ---------------------------------------------------------------------------------
+  - id: RF_026
+    text: "Where the data allow a call, over two-thirds of countries' energy supply-chain steps need no special industrial policy."
+    product: framework
+    polarity: restraint
+    assertion: {kind: aggregate, key: null, field: share_watch_of_assessed_supply_cells, at_least: 0.6667}
+    why_selected: "The framework's default is restraint; tests whether experts accept it as a default. Coal, oil and gas steps are counted too."
+
+  - id: RF_027
+    text: "Fewer than one in 30 of countries' energy supply-chain steps is an acute vulnerability that must be protected."
+    product: framework
+    polarity: restraint
+    assertion: {kind: aggregate, key: null, field: share_secure_of_assessed_supply_cells, at_most: 0.0333}
+    why_selected: "How rare the protect-at-any-cost call is."
+
+  - id: RF_028
+    text: "Fewer than a third of countries' energy technologies need a major push for faster deployment at home."
+    product: framework
+    polarity: restraint
+    assertion: {kind: aggregate, key: null, field: share_accelerate_of_assessed_deployment_cells, at_most: 0.3333}
+    why_selected: "The deployment rule reads most energy systems as not needing a major push."
+
+  - id: RF_029
+    text: "If China stopped supplying, allies would need new production capacity for most clean-energy products, not just rerouted trade."
+    product: framework
+    polarity: action
+    assertion: {kind: aggregate, key: null, field: share_build_of_classified_nodes_decoupling, at_least: 0.5}
+    why_selected: "The headline of the stress test, counted by product."
+
+  - id: RF_030
+    text: "Over 90% of the supply allies would lose without China is in products where rerouting trade cannot close the gap."
+    product: framework
+    polarity: action
+    assertion: {kind: aggregate, key: null, field: share_lost_supply_in_build_nodes_decoupling, at_least: 0.9}
+    why_selected: "The same headline weighted by dollars: dominated by a few large products."

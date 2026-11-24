@@ -3,13 +3,14 @@
 // assessment. N changed your view after reviewing the evidence. N raised a potential data issue." Then optional
 // next steps, none forced: send the answers (the build's sink, said plainly: download one packet file in demo and
 // packet mode, a copy in live mode where each answer was already sent), review another case, challenge the
-// methodology, report another problematic case. Assigned cases still open are mentioned, not pushed.
+// methodology, report another problematic case, try the rapid-fire round (and how many statements the reviewer rated
+// there, when they did it). Assigned cases still open are mentioned, not pushed.
 
 import { Link } from 'react-router';
 import { EmptyState } from '../../components/ui.tsx';
 import { downloadText } from '../../lib/download.ts';
 import { useTitle } from '../../shell/title.ts';
-import { reviewerSummary, type ReviewerCompletionSummary } from '../aggregate.ts';
+import { reviewerRapidFireCounts, reviewerSummary, type ReviewerCompletionSummary } from '../aggregate.ts';
 import type { ReviewCase } from '../model.ts';
 import { MODULE, REVIEW_PATH, useReviewCtx, withQuery } from '../ReviewLayout.tsx';
 import { buildPacket, packetFileName, sinkMode, type SinkMode } from '../sink.ts';
@@ -42,6 +43,7 @@ export default function CompletionView() {
   const mode = sinkMode(import.meta.env);
   const mine = ctx.mySubmissions;
   const summary = reviewerSummary(mine, ctx.cases);
+  const rapid = reviewerRapidFireCounts(mine);
   const { lead, lines } = summaryLines(summary);
   const titleOf = (id: string) => ctx.caseById(id)?.title ?? id;
   const openRequired = ctx.assignments
@@ -89,6 +91,12 @@ export default function CompletionView() {
             </li>
           ))}
         </ul>
+        {rapid && (
+          <p className="mt-3 text-sm text-paper-dim" data-testid="summary-rapid">
+            In the rapid-fire round you rated {plural(rapid.n_rated, 'statement', 'statements')}
+            {rapid.n_skipped ? ` and skipped ${rapid.n_skipped}` : ''}.
+          </p>
+        )}
         {openRequired.length > 0 && (
           <p className="mt-4 text-sm text-paper-mute" data-testid="summary-open">
             {plural(openRequired.length, 'assigned case is', 'assigned cases are')} still open
@@ -125,6 +133,12 @@ export default function CompletionView() {
               Report another problematic case
             </Link>
             <span className="text-paper-mute">: a country, sector or partnership where the Explorer misleads.</span>
+          </li>
+          <li>
+            <Link className="link" to={withQuery(REVIEW_PATH.rapid, ctx.carry)}>
+              {rapid ? 'Do the rapid-fire round again' : 'Try the rapid-fire round'}
+            </Link>
+            <span className="text-paper-mute">: short statements from the Explorer’s results, agree or disagree on instinct, about 5 minutes.</span>
           </li>
         </ul>
         <p className="mt-4 text-sm text-paper-mute">Nothing more is required. Thank you for your time.</p>

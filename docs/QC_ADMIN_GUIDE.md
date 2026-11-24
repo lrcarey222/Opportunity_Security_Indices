@@ -436,13 +436,21 @@ node scripts/review/export-review.mjs --submissions ../qc/private/submissions --
 | `--submissions <dir\|file> [<file> ...]` | Required. Every `*.json` below a directory, or the files given: a submission, a list, a packet, or `{submissions: [...]}` |
 | `--out <dir>` | Required. See the privacy guard below |
 | `--cases`, `--cards`, `--scenarios` | Built review files, for titles, tags and intended answers |
+| `--rapid-fire <file>` | The built `rapid_fire.json`, for the statement text, product and direction in `qc_rapid_fire.csv` |
 | `--adjudications <file>` | The adjudications JSON downloaded from the admin dashboard |
 | `--include-names` | Include reviewer names (never an anonymous reviewer's). Off by default |
 | `--strict` | Write nothing if any submission is invalid (otherwise invalid ones are skipped with a warning) |
 
 Writes `qc_review_responses.csv`, `qc_case_results.csv`, `qc_method_feedback.csv`, `qc_data_issues.csv`,
 `qc_framework_answers.csv`, `qc_decision_use.csv`, `qc_threat_reviews.csv`, `qc_priority_fixes.csv`,
-`qc_evidence_gaps.csv` and `export_summary.json`.
+`qc_evidence_gaps.csv`, `qc_rapid_fire.csv` and `export_summary.json` (which counts the rapid-fire rounds).
+
+`qc_rapid_fire.csv` has one row per statement answered or skipped in a round: the statement and its
+sha256, whether that version is still the current one (`statement_current`), `answer`, `score` (-2 to 2,
+empty for a skip), `position` and `response_ms`, the reviewer's `expertise_match` for the statement's
+subject, `open_cases_at_start` / `after_cases`, the optional `comment` (formula-guarded) and
+`latest_round`. Every round is listed; only the rows with `latest_round` TRUE are summarised (a reviewer who
+does the round twice counts once).
 
 UX v2 appends columns after the unchanged v1 ones (`exports.ts`):
 - `qc_review_responses.csv`:
@@ -502,6 +510,22 @@ anonymous reviewers).
     case's evidence or in the Explorer's data, not as reviewer failure.
 - **Product questions**: the tallies of the bottleneck, complementarity and amelioration questions, and the
   reviewers' notes with their conversions.
+- **Rapid fire**: the short statements (`config/review/rapid_fire.yml`, built into `rapid_fire.json`),
+  latest round per reviewer, most contested first:
+  - per statement, the ratings, a distribution bar (strongly disagree to strongly agree), the mean on -2 to
+    +2, the shares agreeing and disagreeing, the skip rate and the mean of the reviewers whose expertise
+    matches its subject. Skips are kept out of every share and mean.
+  - **Contested**: at least 40% of at least 3 ratings disagree. **Polarised**: at least 25% at each end.
+  - by part of the Explorer, by expertise match, and by whether the round started with assigned cases still
+    open.
+  - the habit-of-agreeing check: the mean on statements that call for action beside the mean on statements
+    that call for restraint. Strong agreement with both is partly a habit of agreeing, not agreement with
+    the Explorer.
+
+  Every statement was checked against the shipped bundles when it was built, so a contested statement is
+  something the Explorer really says: read the comments and the reports filed from the review screen, then
+  treat it like any other disagreement (section 12). Without `rapid_fire.json` the statements are listed by
+  id only.
 - **Disagreement taxonomy**: counts by type (data, method, missing context, framework ambiguity,
   actionability, insufficient evidence) from case reviews, framework mismatches and decision-use answers.
 - **Data QC**: the bundle-layer summary (`qc_summary.json`: checks failing / warning / passing, choices
@@ -594,11 +618,14 @@ Rscript scripts/qc/write_validation_report.R [--results qc/results] [--exports q
 ```
 
 It reads whatever result and export CSVs exist (a missing one is listed as "not run" or "absent"),
-the case snapshots and the audits, and writes the report in 14 sections: scope and releases, reviewers,
+the case snapshots and the audits, and writes the report in 15 sections: scope and releases, reviewers,
 coverage, findings, strongest validations, unresolved disagreements, **7. post-reveal verdicts (taxonomy)**,
-**8. prior, validity and persuasion**, **9. evidence gaps**, critical data issues, sensitive and fragile
-conclusions, methodological issues, changes made because of review and remaining limitations. Sections 7-9
-read the v2 columns; exports without them say there is no v2 data. Reviewer
+**8. prior, validity and persuasion**, **9. evidence gaps**, **10. rapid-fire statements**, critical data
+issues, sensitive and fragile conclusions, methodological issues, changes made because of review and
+remaining limitations. Sections 7-9 read the v2 columns; exports without them say there is no v2 data.
+Section 10 reads `qc_rapid_fire.csv` (latest round per reviewer, the same flags as the dashboard) and says
+"No rapid-fire answers recorded yet." without it; rapid-fire answers alone do not count as case reviews for
+the other sections. Synthetic demo rounds trip the synthetic guard like any other demo row. Reviewer
 names never reach it; without review exports every review section says "No expert reviews recorded
 yet." Pass `--date` for a reproducible report. Read it before committing: it is committed, the exports
 are not.
