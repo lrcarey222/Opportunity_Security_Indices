@@ -1,4 +1,4 @@
-# Industrial Policy Strength: methodology (version 0.2.0, draft for NEIS review)
+# Industrial Policy Strength: methodology (version 0.3.0, draft for NEIS review)
 
 *Status: prototype. The architecture, ontology and scoring rules are built and tested; the matrices and need
 profiles are first drafts and every score shown in the prototype is illustrative. Nothing here has been
@@ -107,6 +107,12 @@ Two constraints are added to the handbook's list because the AIB needs them: **b
 different tools) and **technology performance risk** (CATF). Each constraint carries the handbook's problem
 type (market failure, behavioural, state capacity, political economy, strategic objective).
 
+**Regulatory uncertainty is a design attribute, not a coverage constraint** (NEIS decision D1, version 0.3.0).
+No instrument "covers" it the way a grant covers capital cost; it is the durability and predictability of every
+policy in the cell, which the certainty sub-score already judges (legal form x duration less reversal risk). It
+therefore stays out of need profiles (`coverage_mode = design_attribute` in `constraints.csv`; the validator
+rejects it in a profile) and the remaining weights of each affected profile were rescaled to sum to 1.
+
 **Instrument archetypes** (`instruments.csv`). Thirty archetypes reconciled with the handbook's 198-instrument
 index and the GTA intervention types (`nipo_instrument_map.csv` maps every GTA type), each with its primary
 mechanism, primary and secondary constraints, typical maturity and stage fit, failure modes and the design
@@ -158,7 +164,7 @@ separation, Electric Vehicles | Refining and Wind | Refining, the same physical 
 | Land, permits and consent | 0.10 | |
 | State capacity and workforce | 0.10 | |
 
-Version 0.2.0 holds profiles for all six stages of Batteries, Solar and Electric Grid (the US pilot
+Version 0.3.0 holds NEIS-accepted profiles for all six stages of Batteries, Solar and Electric Grid (the US pilot
 technologies), plus rare-earth separation and SMR deployment. Each weight has a rationale and its evidence (the
 S-curve workbook's risk fields, `policy_evidence.csv` rows, handbook chapters). A profile covers the whole
 technology x stage cell as the HS6 master defines it (Grid | Refining is copper, aluminium, GOES and cable
@@ -182,11 +188,12 @@ Each policy then has:
 - **completeness**: observed maximum / applicable maximum;
 - **confidence**: the points-weighted level of the evidence (high, medium, low, insufficient);
 - a **display status**: *insufficient evidence* when a required sub-score is unknown (binding constraint,
-  maturity, stage and materiality) or completeness is below 50%; *incomplete* below 80%; else *complete*.
+  maturity or stage) or completeness is below 50%; *incomplete* below 80%; else *complete*.
 
-Fit is often observable from the ontology alone (the archetype, the cell's need and maturity); Force and
-Delivery need evidence about the policy. Requiring materiality for a headline stops a record with a well-chosen
-instrument and no evidence of size from posting a high score. Nothing is imputed.
+Fit is often observable from the ontology alone (the archetype, the cell's need and maturity), while Force and
+Delivery need evidence about the policy. NEIS decided (F1) that a headline may rest on Fit alone; such a record
+shows low completeness and a wide range beside its headline, and its weak Force evidence lowers its contribution
+to the cell. Nothing is imputed.
 
 ## 8. Aggregation to a cell
 
@@ -279,7 +286,7 @@ judgement. US policy is **not** ground truth: the pilot is for calibration and f
 
 ## 13. Methodology version
 
-`methodology_version` (now **0.2.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
+`methodology_version` (now **0.3.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
 in `config/industrial_policy/` is recorded per version in `versions.csv`; the build and the tests refuse to run
 when the files change without a recorded version, so ontology or matrix edits cannot silently alter outputs.
 Historical scores are reproduced by checking out the commit of their version.

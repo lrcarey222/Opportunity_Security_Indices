@@ -7,7 +7,7 @@ objectives.
 
 Objectives follow the AIB strategic choice for the US cell (`strategic_position_tbl`, scripts/26), so they are not
 a new judgement: Secure and Partner -> security; Preserve and Catch Up -> competitiveness and security;
-Accelerate -> deployment; Watch and not assessed -> blank (the objective sub-score then cannot check the match
+Accelerate and Watch -> deployment (Watch since NEIS decision F5); not assessed -> blank (the objective sub-score then cannot check the match
 and lowers its confidence).
 
 The need profiles for the same cells are in `config/industrial_policy/need_profiles.csv` (profile ids

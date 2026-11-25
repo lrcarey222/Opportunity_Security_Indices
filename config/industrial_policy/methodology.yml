@@ -8,7 +8,7 @@
 # methodology version: bump `methodology_version` below for an analytical change, then record it.
 # Historical outputs stay reproducible by checking out the commit of their version.
 
-methodology_version: "0.2.0"
+methodology_version: "0.3.0"
 
 # ---- The 100-point policy score: three pillars, thirteen sub-scores --------------------------------------
 # `evidence` names the record fields (or context fields) a sub-score reads. `rule` names the function in
@@ -183,9 +183,9 @@ confidence_levels: {high: 3, medium: 2, low: 1, insufficient: 0}
 confidence_bands: {high: 2.5, medium: 1.75, low: 1.0}
 # A headline score is shown only if these sub-scores are observed and completeness reaches the minimum;
 # otherwise display_status = insufficient_evidence (the score is still computed and shown as provisional).
-# Fit is often observable from the ontology alone (archetype, need, maturity); materiality is required so that
-# a well-chosen instrument with no evidence of size cannot post a strength headline.
-required_for_headline: [binding_constraint, maturity, supply_chain, materiality]
+# NEIS decision F1 (2026-11-25): a headline may rest on Fit alone, so materiality is not required. A record with
+# no Force evidence still shows its low completeness and its lower/upper range beside the headline.
+required_for_headline: [binding_constraint, maturity, supply_chain]
 completeness_for_headline: 0.5
 completeness_for_complete: 0.8
 

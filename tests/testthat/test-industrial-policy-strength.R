@@ -66,6 +66,22 @@ test_that("validation catches broken need weights, non-canonical stages and matr
   expect_true(any(grepl("primary_constraints", ips_validate_ontology(bad))))
 })
 
+test_that("design-attribute constraints stay out of need profiles (NEIS decision D1)", {
+  expect_true("regulatory_uncertainty" %in% onto$constraints$constraint_id[onto$constraints$coverage_mode == "design_attribute"])
+  expect_false("regulatory_uncertainty" %in% onto$need_profiles$constraint_id)
+  bad <- onto
+  bad$need_profiles <- rbind(bad$need_profiles, transform(bad$need_profiles[1, ], constraint_id = "regulatory_uncertainty", weight = 0))
+  expect_true(any(grepl("design-attribute", ips_validate_ontology(bad))))
+})
+
+test_that("tariffs and content rules are directly appropriate at scale-up only (NEIS decision F2)", {
+  for (a in c("import_tariff_or_restriction", "domestic_content_rule")) {
+    expect_equal(ips_fit_maturity(onto, a, "scale_up")$fit, 3)
+    expect_lt(ips_fit_maturity(onto, a, "mature")$fit, 3)
+    expect_equal(ips_fit_maturity(onto, a, "research")$fit, 0)
+  }
+})
+
 test_that("the config fingerprint is recorded for the current methodology version", {
   fp <- ips_config_fingerprint(ipt_root())
   expect_silent(ips_check_version(onto, fp))

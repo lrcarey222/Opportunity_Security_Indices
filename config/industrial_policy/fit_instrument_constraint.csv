@@ -54,7 +54,7 @@ performance_standard,information_quality,3,medium,Sets a verifiable quality floo
 performance_standard,behavioural_inertia,2,medium,Removes the worst options from the choice set.,Handbook 11.1,draft
 performance_standard,demand_creation,2,medium,Shifts demand towards compliant products.,Handbook 7.2,draft
 carbon_pricing,pricing_externalities,3,high,First-best correction of the unpriced externality.,Handbook 4.1,draft
-carbon_pricing,import_price_competition,,low,Without a border adjustment it can worsen import competition; with one it may help. Depends on design.,Handbook 15.1,needs_review
+carbon_pricing,import_price_competition,1,medium,Helps only with a border adjustment; record any adjustment as evidence on the policy.,Handbook 15.1; NEIS decision 2026-11-25 (E1-E4),accepted
 import_tariff_or_restriction,import_price_competition,3,high,Raises the price of competing imports directly.,Handbook 8.1,draft
 import_tariff_or_restriction,import_dependence,2,medium,"Shifts sourcing away from the taxed supplier, though often to third countries rather than home.",Handbook 8.1; nipo-hs-coding traps,draft
 import_tariff_or_restriction,demand_creation,1,medium,Raises the domestic share of demand only where demand already exists (Handbook B.2 rule 2).,Handbook B.2,draft
@@ -62,7 +62,7 @@ import_tariff_or_restriction,learning_curve_cost,1,medium,Shelters the cost gap 
 trade_remedy,import_price_competition,3,high,Offsets dumping or subsidy margins directly.,Handbook 8.2,draft
 trade_remedy,price_volatility_forward_markets,2,medium,Limits below-cost pricing by a dominant exporter.,Handbook 8.2,draft
 trade_remedy,import_dependence,1,medium,Usually diverts supply among foreign sources rather than building domestic supply.,US TRI work (AD/CVD overlay),draft
-trade_remedy,learning_curve_cost,,low,Whether temporary relief buys time to cut costs or entrenches the gap depends on the producer.,Handbook B.2,needs_review
+trade_remedy,learning_curve_cost,1,medium,Buys time but does not reduce cost.,Handbook B.2; NEIS decision 2026-11-25 (E1-E4),accepted
 domestic_content_rule,import_dependence,3,medium,Shifts covered demand to domestic or trusted supply.,Handbook 8.3,draft
 domestic_content_rule,demand_creation,2,medium,Creates demand for domestic suppliers inside the covered market.,Handbook 8.3,draft
 domestic_content_rule,import_price_competition,1,medium,Shelters domestic suppliers only within the covered demand.,Handbook 8.3,draft
@@ -70,7 +70,7 @@ domestic_content_rule,learning_curve_cost,0,medium,Raises costs; does nothing to
 supplier_development_cluster,first_mover_coordination,3,medium,Co-locates suppliers and buyers so neither waits for the other.,Handbook 6.1; 8.6,draft
 supplier_development_cluster,state_capacity_workforce,2,medium,Builds supplier and EPC depth.,CATF delivery system,draft
 supplier_development_cluster,learning_curve_cost,2,medium,Lowers costs through shared suppliers and learning.,Handbook 8.6,draft
-supplier_development_cluster,import_dependence,,low,Depends on whether it builds domestic suppliers of the concentrated input.,Handbook 8.6,needs_review
+supplier_development_cluster,import_dependence,2,medium,Builds domestic suppliers of concentrated inputs when targeted at them.,Handbook 8.6; NEIS decision 2026-11-25 (E1-E4),accepted
 workforce_skills,state_capacity_workforce,3,high,Builds the skilled workforce directly.,Handbook 16.2,draft
 workforce_skills,just_transition,2,medium,Redeploys affected workers.,Handbook 14.1,draft
 workforce_skills,learning_curve_cost,1,medium,Skills raise productivity at the margin.,Handbook 16.2,draft
@@ -85,7 +85,7 @@ standards_certification_testing,first_mover_coordination,2,medium,Common standar
 export_finance_promotion,demand_creation,3,medium,Opens foreign demand to domestic producers.,Handbook 15.4,draft
 export_finance_promotion,high_capital_cost,2,medium,Buyer credit lowers the financing cost of exported projects.,OECD Arrangement,draft
 export_finance_promotion,counterparty_credit_risk,2,medium,ECA cover takes foreign-buyer credit risk.,Handbook 9.6,draft
-export_finance_promotion,import_price_competition,,low,Can offset subsidised competition in third markets; may be countervailable.,WTO SCM Art. 3,needs_review
+export_finance_promotion,import_price_competition,1,medium,Offsets subsidised rivals in third markets only.,WTO SCM Art. 3; NEIS decision 2026-11-25 (E1-E4),accepted
 strategic_stockpile,import_dependence,3,medium,Buffers a supply disruption directly.,Handbook 8.9,draft
 strategic_stockpile,price_volatility_forward_markets,2,medium,Buffer purchases and releases damp price swings.,Handbook 21.3,draft
 strategic_stockpile,demand_creation,1,medium,Purchases give some demand to domestic producers if sourced domestically.,Handbook 21.3,draft
@@ -96,6 +96,6 @@ market_design_reform,demand_creation,2,medium,Capacity and service markets creat
 market_design_reform,regulatory_uncertainty,2,medium,"Clear, durable rules reduce regulatory risk.",Handbook 18.1,draft
 public_data_information,public_data_gaps,3,high,Publishes the missing data.,Handbook 12.1,draft
 public_data_information,behavioural_inertia,2,medium,Information and feedback move some adopters.,Handbook 11.2,draft
-export_investment_controls,external_constraints,3,low,Controls and screening are the state's leverage tools against other states' measures and against loss of know-how.,Handbook 15.12; 15.13,needs_review
-export_investment_controls,import_dependence,2,low,Screening keeps strategic domestic assets in trusted hands; export bans on raw inputs can force domestic refining.,NIPO export restriction family,needs_review
+export_investment_controls,external_constraints,3,low,Controls and screening are the state's leverage tools against other states' measures and against loss of know-how.,"Handbook 15.12; 15.13; NEIS decision 2026-11-25 (E5: keep low-confidence ratings, score only with record evidence)",accepted
+export_investment_controls,import_dependence,2,low,Screening keeps strategic domestic assets in trusted hands; export bans on raw inputs can force domestic refining.,"NIPO export restriction family; NEIS decision 2026-11-25 (E5: keep low-confidence ratings, score only with record evidence)",accepted
 strategy_or_announcement,regulatory_uncertainty,1,medium,"Signals direction, which reduces uncertainty only once an instrument follows.",Handbook framework instruments,draft

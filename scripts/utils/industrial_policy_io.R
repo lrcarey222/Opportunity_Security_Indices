@@ -39,6 +39,8 @@ ips_read_config <- function(repo_root) {
   onto$fit_constraint$fit <- suppressWarnings(as.numeric(onto$fit_constraint$fit))
   for (cl in IPS_MATURITY_IDS) onto$fit_maturity[[cl]] <- suppressWarnings(as.numeric(onto$fit_maturity[[cl]]))
   for (cl in SUPPLY_CHAIN_STAGES) onto$fit_stage[[cl]] <- suppressWarnings(as.numeric(onto$fit_stage[[cl]]))
+  if (is.null(onto$constraints$coverage_mode)) onto$constraints$coverage_mode <- "instrument"
+  onto$constraints$coverage_mode[is.na(onto$constraints$coverage_mode)] <- "instrument"
   onto$need_profiles$country <- as.character(onto$need_profiles$country)
   onto$need_profiles$weight <- as.numeric(onto$need_profiles$weight)
   onto$need_profiles$gateway <- as.logical(onto$need_profiles$gateway)

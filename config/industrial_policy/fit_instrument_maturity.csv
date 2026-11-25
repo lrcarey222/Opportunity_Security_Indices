@@ -15,9 +15,9 @@ price_floor_cfd,0,1,3,3,1,0,medium,"Solves revenue and price risk once plants ca
 demand_mandate,0,1,2,3,2,1,medium,"Mandates need supply that can answer them: strongest in scale-up, premature before.",Handbook 2.3,draft
 performance_standard,0,0,1,3,3,2,medium,Standards ratchet established products; they cannot pull a technology that does not yet exist.,Handbook 4.4; 7.2,draft
 carbon_pricing,0,0,1,2,3,2,medium,A price signal moves investment among commercial options; it cannot finance learning-stage technology alone.,Handbook 4.1-4.2,draft
-import_tariff_or_restriction,0,0,1,2,1,0,low,"Infant-industry protection can help a scaling industry that already has demand; before that it builds capacity without customers, and after maturity it is the GABRIEL common mistake. No stage is rated directly appropriate.",GABRIEL stage 5 common mistake; Handbook B.2 rule 2,draft
+import_tariff_or_restriction,0,0,1,3,1,0,low,Directly appropriate for a scaling industry that already has demand (NEIS decision F2). Before demand exists it builds capacity without customers; after maturity it is the GABRIEL common mistake (infant-industry protection too long).,GABRIEL stage 5 common mistake; Handbook B.2 rule 2; NEIS decision 2026-11-25 (F2),accepted
 trade_remedy,0,0,1,3,3,1,medium,Remedies against dumped or subsidised imports fit established producers (GABRIEL stage 5 lists trade defence); little use before there is domestic output to injure.,GABRIEL stage 5; Handbook 8.2,draft
-domestic_content_rule,0,0,1,2,1,0,low,Useful once domestic supply can meet the rule; premature rules raise costs and stall deployment; at maturity they are unnecessary.,Handbook 8.3; B.2,draft
+domestic_content_rule,0,0,1,3,1,0,low,"Directly appropriate once domestic supply can meet the rule, in scale-up (NEIS decision F2); premature rules raise costs and stall deployment; at maturity they are unnecessary.",Handbook 8.3; B.2; NEIS decision 2026-11-25 (F2),accepted
 supplier_development_cluster,0,1,2,3,2,1,medium,Supplier depth is the scale-up task.,Handbook 8.6; GABRIEL stage 4 (clusters),draft
 workforce_skills,1,1,2,3,2,3,medium,Binding in scale-up and in transition (redeployment).,Handbook 16.2; 14.1,draft
 enabling_infrastructure,0,1,3,3,2,1,medium,Shared infrastructure unlocks the first commercial plants and scale-up.,GABRIEL stage 3 (shared infrastructure); Handbook 10.8,draft
@@ -28,5 +28,5 @@ strategic_stockpile,0,0,1,2,3,1,low,Buffers suit established commodity markets; 
 circularity_mandate,0,1,2,3,3,1,medium,"Needs volumes of end-of-life material, so it fits scale-up and mature markets.",Handbook 13.1; GABRIEL stage 5 (recycling),draft
 market_design_reform,0,1,2,3,3,2,medium,Market rules matter once the technology competes in the system.,Handbook 10.4-10.7,draft
 public_data_information,3,2,2,2,1,1,medium,"Resource and market data are most valuable before investors commit (exploration, early siting).",Handbook 12.1,draft
-export_investment_controls,,,,2,2,0,low,Controls protect established capabilities and key inputs; whether they help an emerging capability (by keeping know-how at home) or hurt it (by deterring partners) is unresolved.,Handbook 15.12; NIPO export restriction family,needs_review
+export_investment_controls,,,,2,2,0,low,Controls protect established capabilities and key inputs; whether they help an emerging capability (by keeping know-how at home) or hurt it (by deterring partners) is unresolved.,Handbook 15.12; NIPO export restriction family; NEIS decision 2026-11-25 (E5: null cells left open on purpose),accepted
 strategy_or_announcement,1,1,1,1,1,1,medium,Signals direction at any stage; no stage is served by an announcement alone.,Handbook framework instruments,draft

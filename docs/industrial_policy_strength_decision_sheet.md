@@ -56,3 +56,17 @@ change pilot scores the most. Files: `config/industrial_policy/` (profiles, matr
 | F3 | Below-cost import competition separate from import dependence | Keep | Merge (handbook ch.8 treats them together) |
 | F4 | Gateway cap 50 below 25% coverage; indirect reach worth half | Keep | Other values, tested in the pilot |
 | F5 | Watch cells have no stated objective, so the objective match is not checked | Keep | Treat Watch as a deployment objective |
+
+## NEIS answers (2026-11-25), applied in methodology 0.3.0
+
+| Items | Answer | Applied as |
+|---|---|---|
+| A1-A3, B1-B6, C1-C3 | Accept | Pilot need profiles and US maturity calls marked `accepted` |
+| D1 | Alternative | No new instrument type; regulatory uncertainty is a design attribute judged by each policy's certainty sub-score (`coverage_mode = design_attribute`), removed from all need profiles, remaining weights rescaled to 1 |
+| D2 | Accept | Payment security / credit enhancement deferred (counterparty risk is not in a pilot cell) |
+| E1-E4 | Accept | Matrix values set: 1, 1, 2, 1 |
+| E5 | Accept | Export / investment control rows `accepted`; their three null maturity cells stay open on purpose |
+| F1 | Alternative | Materiality no longer required for a headline (binding constraint, maturity and stage still are) |
+| F2 | Alternative | Tariffs and domestic-content rules rated 3 at scale-up; still 1 at mature and 0 before FOAK |
+| F3, F4 | Accept | Unchanged |
+| F5 | Alternative | Watch cells take a deployment objective in `us_pilot/contexts.csv` |

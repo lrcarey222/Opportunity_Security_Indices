@@ -103,8 +103,19 @@ ips_validate_ontology <- function(onto) {
     if (nrow(fs) == 1) chk(ips_split(r$typical_supply_chain_fit), SUPPLY_CHAIN_STAGES[unlist(fs[SUPPLY_CHAIN_STAGES]) %in% 3], "typical_supply_chain_fit")
   }
 
+  # coverage mode: "instrument" constraints are covered by policies in a cell; a "design_attribute" (regulatory
+  # uncertainty since 0.3.0, NEIS decision D1) is judged by each policy's own sub-scores and stays out of need profiles
+  modes <- onto$constraints$coverage_mode
+  if (is.null(modes)) modes <- rep("instrument", length(cons))
+  bad <- setdiff(unique(modes), c("instrument", "design_attribute"))
+  if (length(bad)) add("constraints.csv coverage_mode must be instrument or design_attribute: ", paste(bad, collapse = ", "))
+  design_attr <- cons[modes %in% "design_attribute"]
+
   # need profiles
   np <- onto$need_profiles
+  bad <- intersect(np$constraint_id, design_attr)
+  if (length(bad)) add("need profiles weight design-attribute constraints (judged by each policy's sub-scores, not covered): ",
+                       paste(unique(bad), collapse = ", "))
   bad <- setdiff(np$stage, SUPPLY_CHAIN_STAGES)
   if (length(bad)) add("need profiles use non-canonical stages: ", paste(unique(bad), collapse = ", "),
                        " (use the six stages of config/supply_chain_stages.yml)")
@@ -199,10 +210,12 @@ ips_need_vector <- function(onto, tech, stage, country = NA_character_) {
 
 # What NEIS should look at before the pilot: null matrix cells, needs_review rows, need-profile constraints
 # that no instrument addresses strongly, and draft need profiles.
+# Rows marked review_status "accepted" are settled (a null left open on purpose included) and leave the queue.
 ips_review_queue <- function(onto) {
   out <- list()
   fc <- onto$fit_constraint
-  q <- fc[is.na(fc$fit) | fc$review_status != "draft", , drop = FALSE]
+  open <- fc$review_status != "accepted"
+  q <- fc[open & (is.na(fc$fit) | fc$review_status != "draft"), , drop = FALSE]
   if (nrow(q)) out[[length(out) + 1]] <- data.frame(
     item_type = "fit_instrument_constraint", item = paste(q$instrument_id, "x", q$constraint_id),
     reason = ifelse(is.na(q$fit), "null cell: judgement left open", paste("status", q$review_status)),
@@ -211,6 +224,7 @@ ips_review_queue <- function(onto) {
     tb <- onto[[nm]]
     cols <- if (nm == "fit_maturity") IPS_MATURITY_IDS else SUPPLY_CHAIN_STAGES
     for (i in seq_len(nrow(tb))) {
+      if (tb$review_status[i] == "accepted") next
       nas <- cols[is.na(unlist(tb[i, cols]))]
       if (length(nas) || tb$review_status[i] != "draft") out[[length(out) + 1]] <- data.frame(
         item_type = nm, item = tb$instrument_id[i],
