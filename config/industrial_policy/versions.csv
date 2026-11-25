@@ -1,3 +1,4 @@
 methodology_version,config_fingerprint,date,note
 0.1.0,8857d89e5dfcd6ba8e8dae7edeb106c7,2026-11-25,"First version: ontology, matrices, illustrative need profiles (draft, unreviewed)."
 0.2.0,3334c6953fe01d817447ff8907f3c939,2026-11-25,"Need profiles for all six stages of Batteries, Solar and Electric Grid (replace the illustrative battery_cells, solar_cells_wafers, goes and transformers profiles); draft, unreviewed."
+0.2.0,999c2169ca8c813bccaf9631325c2f8f,2026-11-25,"Same content as the row above; CSV quoting normalised (fields quoted only where needed)."

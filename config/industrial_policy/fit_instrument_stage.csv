@@ -1,32 +1,32 @@
 instrument_id,Extraction,Refining,Components,Assembly,Deployment,Recovery,confidence,rationale,source,review_status
-rd_grant_mission,2,2,2,2,1,2,medium,"Process and product research is useful at every producing stage; deployment problems are rarely research problems.",Handbook 3.4,draft
+rd_grant_mission,2,2,2,2,1,2,medium,Process and product research is useful at every producing stage; deployment problems are rarely research problems.,Handbook 3.4,draft
 demonstration_funding,2,3,3,3,3,3,medium,"Directly appropriate wherever a process or product must be proven at scale (refining routes, cell lines, first reactors, recycling); mining methods are less often the bottleneck.",Handbook 3.7,draft
-foak_commercial_support,2,3,3,3,3,3,medium,"First commercial plants occur at every stage; extraction more often fails on permits and prices than on technology.",Handbook 3.5,draft
+foak_commercial_support,2,3,3,3,3,3,medium,First commercial plants occur at every stage; extraction more often fails on permits and prices than on technology.,Handbook 3.5,draft
 capital_grant,2,3,3,3,2,3,medium,"Capex-heavy plants (refineries, cell and module lines, recyclers) are the main use; deployment and mines are usually financed on revenue.",Handbook 1.3,draft
-investment_tax_credit,1,2,3,3,3,2,medium,"Fits repeatable manufacturing and deployment projects; weak for mines and one-off refineries with long payback.",Handbook 1.4,draft
-production_incentive,1,3,3,3,3,2,medium,"Per-unit support fits manufacturing and generation (generation-based incentives); mineral output credits are weak because prices swing more than the credit.",Handbook 8.4; 3.2,draft
-concessional_loan,3,3,3,3,3,3,medium,"Debt finance applies at every stage.",Handbook 1.1,draft
-loan_guarantee,3,3,3,3,3,3,medium,"Credit risk transfer applies at every stage.",Handbook 1.8,draft
-public_equity,3,3,3,3,2,3,low,"Equity suits firms with strategic plants at producing stages; deployment projects are usually project-financed.",Handbook 1.10,draft
-government_procurement,1,2,2,3,3,2,medium,"The state buys finished equipment and deployed services; it rarely buys ore.",Handbook 2.1,draft
-advance_market_commitment,1,2,2,3,3,2,medium,"Commitments are written for finished products or delivered services.",Handbook 3.6,draft
+investment_tax_credit,1,2,3,3,3,2,medium,Fits repeatable manufacturing and deployment projects; weak for mines and one-off refineries with long payback.,Handbook 1.4,draft
+production_incentive,1,3,3,3,3,2,medium,Per-unit support fits manufacturing and generation (generation-based incentives); mineral output credits are weak because prices swing more than the credit.,Handbook 8.4; 3.2,draft
+concessional_loan,3,3,3,3,3,3,medium,Debt finance applies at every stage.,Handbook 1.1,draft
+loan_guarantee,3,3,3,3,3,3,medium,Credit risk transfer applies at every stage.,Handbook 1.8,draft
+public_equity,3,3,3,3,2,3,low,Equity suits firms with strategic plants at producing stages; deployment projects are usually project-financed.,Handbook 1.10,draft
+government_procurement,1,2,2,3,3,2,medium,The state buys finished equipment and deployed services; it rarely buys ore.,Handbook 2.1,draft
+advance_market_commitment,1,2,2,3,3,2,medium,Commitments are written for finished products or delivered services.,Handbook 3.6,draft
 long_term_offtake,3,3,3,3,3,3,medium,"Offtake contracts work for minerals, refined materials, components, equipment and power.",Handbook 2.2,draft
 price_floor_cfd,3,3,2,2,3,2,medium,"Price risk is sharpest for commodity minerals, refined materials and power; components and equipment are priced by contract.",Handbook 21.1; 21.4,draft
-demand_mandate,1,1,1,2,3,2,medium,"Mandates act on deployment (and recycled content); upstream stages feel them only through demand pull.",Handbook 2.3,draft
-performance_standard,1,2,1,3,3,1,medium,"Standards bind on finished products and their use; emissions standards also on refining.",Handbook 4.4,draft
-carbon_pricing,2,3,2,2,3,1,medium,"Emission-intensive refining and power generation respond most.",Handbook 4.1,draft
-import_tariff_or_restriction,1,3,3,3,0,1,medium,"Border protection fits traded manufactured and refined goods; at Deployment it only raises the cost of what is deployed.",Handbook 8.1; guardrail on downstream costs,draft
-trade_remedy,1,3,3,3,0,1,medium,"Trade remedies apply to traded refined and manufactured goods; at Deployment they raise costs.",Handbook 8.2,draft
+demand_mandate,1,1,1,2,3,2,medium,Mandates act on deployment (and recycled content); upstream stages feel them only through demand pull.,Handbook 2.3,draft
+performance_standard,1,2,1,3,3,1,medium,Standards bind on finished products and their use; emissions standards also on refining.,Handbook 4.4,draft
+carbon_pricing,2,3,2,2,3,1,medium,Emission-intensive refining and power generation respond most.,Handbook 4.1,draft
+import_tariff_or_restriction,1,3,3,3,0,1,medium,Border protection fits traded manufactured and refined goods; at Deployment it only raises the cost of what is deployed.,Handbook 8.1; guardrail on downstream costs,draft
+trade_remedy,1,3,3,3,0,1,medium,Trade remedies apply to traded refined and manufactured goods; at Deployment they raise costs.,Handbook 8.2,draft
 domestic_content_rule,1,3,3,3,0,1,medium,"Content rules target components, equipment and refined inputs; at Deployment they are a cost, not a support.",Handbook 8.3,draft
-supplier_development_cluster,1,2,3,3,1,2,medium,"Supplier development is about component and equipment suppliers.",Handbook 8.6,draft
-workforce_skills,2,2,2,2,2,2,medium,"Skills matter everywhere; no stage makes it the directly appropriate tool on its own.",Handbook 16.2,draft
+supplier_development_cluster,1,2,3,3,1,2,medium,Supplier development is about component and equipment suppliers.,Handbook 8.6,draft
+workforce_skills,2,2,2,2,2,2,medium,Skills matter everywhere; no stage makes it the directly appropriate tool on its own.,Handbook 16.2,draft
 enabling_infrastructure,3,3,1,1,3,1,medium,"Mines, refineries and deployment depend on shared networks (rail, ports, power, transmission); factories much less.",Handbook 10.8; CATF enabling infrastructure,draft
 permitting_reform,3,3,1,1,3,2,medium,"Permits bind for mines, refineries, generation and transmission; factories rarely.",Handbook 17.5,draft
-standards_certification_testing,1,2,3,3,2,2,medium,"Qualification and traceability matter most for components and equipment.",Handbook 7.5; 7.7,draft
-export_finance_promotion,1,2,3,3,1,1,medium,"Export finance is for equipment and component exporters.",Handbook 15.4,draft
-strategic_stockpile,3,3,2,1,0,1,medium,"Stockpiles hold storable minerals and refined materials (some magnets); not equipment or deployment.",Handbook 8.9,draft
-circularity_mandate,0,1,1,1,1,3,medium,"Recycling rules act at Recovery.",Handbook 13.1,draft
-market_design_reform,0,0,0,0,3,1,medium,"Power-market rules act on deployment and use only.",Handbook 10.4,draft
-public_data_information,3,1,1,1,3,1,medium,"Geological surveys (Extraction) and resource and grid data (Deployment).",Handbook 12.1-12.2,draft
+standards_certification_testing,1,2,3,3,2,2,medium,Qualification and traceability matter most for components and equipment.,Handbook 7.5; 7.7,draft
+export_finance_promotion,1,2,3,3,1,1,medium,Export finance is for equipment and component exporters.,Handbook 15.4,draft
+strategic_stockpile,3,3,2,1,0,1,medium,Stockpiles hold storable minerals and refined materials (some magnets); not equipment or deployment.,Handbook 8.9,draft
+circularity_mandate,0,1,1,1,1,3,medium,Recycling rules act at Recovery.,Handbook 13.1,draft
+market_design_reform,0,0,0,0,3,1,medium,Power-market rules act on deployment and use only.,Handbook 10.4,draft
+public_data_information,3,1,1,1,3,1,medium,Geological surveys (Extraction) and resource and grid data (Deployment).,Handbook 12.1-12.2,draft
 export_investment_controls,3,3,3,1,0,1,low,"Controls bite on minerals, refined materials and controlled components; their value at each stage is contested.",NIPO export restriction and FDI families,needs_review
-strategy_or_announcement,1,1,1,1,1,1,medium,"An announcement reaches every stage weakly and none directly.",Handbook framework instruments,draft
+strategy_or_announcement,1,1,1,1,1,1,medium,An announcement reaches every stage weakly and none directly.,Handbook framework instruments,draft

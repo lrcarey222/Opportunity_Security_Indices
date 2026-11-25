@@ -1,101 +1,101 @@
 instrument_id,constraint_id,fit,confidence,rationale,source,review_status
-rd_grant_mission,rd_underinvestment,3,high,"Funds the knowledge private firms cannot appropriate.",Handbook 3.4,draft
+rd_grant_mission,rd_underinvestment,3,high,Funds the knowledge private firms cannot appropriate.,Handbook 3.4,draft
 rd_grant_mission,technology_performance_risk,2,medium,"Reduces performance risk before a pilot, not at commercial scale.",Handbook 3.4,draft
-rd_grant_mission,high_capital_cost,0,high,"R&D grants do not finance plants.",Handbook ch.1 vs ch.3,draft
-demonstration_funding,technology_performance_risk,3,high,"Proves performance at scale: the purpose of a demonstration.",Handbook 3.7,draft
-demonstration_funding,high_capital_cost,2,medium,"Covers part of the capex of the demonstration plant only.",Handbook 3.7,draft
-demonstration_funding,learning_curve_cost,1,medium,"A single plant moves little down the learning curve.",Handbook 3.7,draft
-foak_commercial_support,high_capital_cost,3,high,"Shares the capex and overrun risk of first plants.",Handbook 3.5; CATF construction cost,draft
-foak_commercial_support,technology_performance_risk,3,high,"Absorbs first-plant performance risk lenders will not take.",Handbook 3.5; CATF technology performance,draft
-foak_commercial_support,insurance_risk_transfer,2,medium,"Public first-loss capital substitutes for missing commercial cover.",CATF insurance,draft
-capital_grant,high_capital_cost,3,high,"Reduces upfront capex directly.",Handbook 1.3,draft
-capital_grant,learning_curve_cost,2,medium,"Lowers the capital share of unit cost while volumes are low.",Handbook 1.2-1.3,draft
-capital_grant,demand_creation,0,high,"A grant creates no buyer.",Handbook B.1 step 3,draft
-capital_grant,price_volatility_forward_markets,0,high,"A grant does not change the price the plant will sell at.",Handbook ch.21,draft
-capital_grant,counterparty_credit_risk,0,high,"A grant does not make the buyer pay.",Handbook ch.9,draft
-investment_tax_credit,high_capital_cost,3,high,"Reduces after-tax capex for firms that can use the credit.",Handbook 1.4,draft
-investment_tax_credit,learning_curve_cost,2,medium,"Lowers unit cost through capex while volumes are low.",Handbook 1.4,draft
-investment_tax_credit,demand_creation,0,high,"A tax credit on investment creates no buyer.",Handbook B.1,draft
-investment_tax_credit,counterparty_credit_risk,0,high,"Does not address buyer default.",Handbook ch.9,draft
+rd_grant_mission,high_capital_cost,0,high,R&D grants do not finance plants.,Handbook ch.1 vs ch.3,draft
+demonstration_funding,technology_performance_risk,3,high,Proves performance at scale: the purpose of a demonstration.,Handbook 3.7,draft
+demonstration_funding,high_capital_cost,2,medium,Covers part of the capex of the demonstration plant only.,Handbook 3.7,draft
+demonstration_funding,learning_curve_cost,1,medium,A single plant moves little down the learning curve.,Handbook 3.7,draft
+foak_commercial_support,high_capital_cost,3,high,Shares the capex and overrun risk of first plants.,Handbook 3.5; CATF construction cost,draft
+foak_commercial_support,technology_performance_risk,3,high,Absorbs first-plant performance risk lenders will not take.,Handbook 3.5; CATF technology performance,draft
+foak_commercial_support,insurance_risk_transfer,2,medium,Public first-loss capital substitutes for missing commercial cover.,CATF insurance,draft
+capital_grant,high_capital_cost,3,high,Reduces upfront capex directly.,Handbook 1.3,draft
+capital_grant,learning_curve_cost,2,medium,Lowers the capital share of unit cost while volumes are low.,Handbook 1.2-1.3,draft
+capital_grant,demand_creation,0,high,A grant creates no buyer.,Handbook B.1 step 3,draft
+capital_grant,price_volatility_forward_markets,0,high,A grant does not change the price the plant will sell at.,Handbook ch.21,draft
+capital_grant,counterparty_credit_risk,0,high,A grant does not make the buyer pay.,Handbook ch.9,draft
+investment_tax_credit,high_capital_cost,3,high,Reduces after-tax capex for firms that can use the credit.,Handbook 1.4,draft
+investment_tax_credit,learning_curve_cost,2,medium,Lowers unit cost through capex while volumes are low.,Handbook 1.4,draft
+investment_tax_credit,demand_creation,0,high,A tax credit on investment creates no buyer.,Handbook B.1,draft
+investment_tax_credit,counterparty_credit_risk,0,high,Does not address buyer default.,Handbook ch.9,draft
 production_incentive,learning_curve_cost,3,high,"Pays per unit produced, closing the unit-cost gap while volume drives costs down.",Handbook 8.4; 3.2,draft
-production_incentive,import_price_competition,2,medium,"Narrows the price gap with subsidised imports without a border measure.",Handbook 8.4,draft
+production_incentive,import_price_competition,2,medium,Narrows the price gap with subsidised imports without a border measure.,Handbook 8.4,draft
 production_incentive,high_capital_cost,1,medium,"Improves returns but pays only after output, so it does not fund the build.",Handbook ch.1 vs 8.4,draft
 production_incentive,demand_creation,0,medium,"Supports supply, not the existence of buyers.",Handbook B.1,draft
-concessional_loan,high_capital_cost,3,high,"Lowers the cost of capital directly.",Handbook 1.1,draft
-concessional_loan,counterparty_credit_risk,1,high,"Cheaper capital does not make an unreliable buyer pay; it only lowers the debt service a default would hit.",Handbook ch.9; B.2 rule 1,draft
-concessional_loan,demand_creation,0,high,"A loan creates no buyer.",Handbook B.1,draft
-concessional_loan,price_volatility_forward_markets,0,high,"A loan does not stabilise prices.",Handbook ch.21,draft
+concessional_loan,high_capital_cost,3,high,Lowers the cost of capital directly.,Handbook 1.1,draft
+concessional_loan,counterparty_credit_risk,1,high,Cheaper capital does not make an unreliable buyer pay; it only lowers the debt service a default would hit.,Handbook ch.9; B.2 rule 1,draft
+concessional_loan,demand_creation,0,high,A loan creates no buyer.,Handbook B.1,draft
+concessional_loan,price_volatility_forward_markets,0,high,A loan does not stabilise prices.,Handbook ch.21,draft
 loan_guarantee,high_capital_cost,3,high,"Transfers lender risk to the state, lowering the cost of debt.",Handbook 1.8,draft
-loan_guarantee,counterparty_credit_risk,2,medium,"Partial-risk guarantees of buyer payment address counterparty risk; plain loan guarantees do not.",Handbook 9.6,draft
-loan_guarantee,technology_performance_risk,2,medium,"Lets lenders finance plants whose performance they cannot yet underwrite.",CATF technology performance,draft
-public_equity,high_capital_cost,3,medium,"Patient equity fills the capital stack where debt will not go.",Handbook 1.10,draft
-public_equity,technology_performance_risk,2,medium,"State shares downside risk of an unproven plant.",Handbook 1.10,draft
+loan_guarantee,counterparty_credit_risk,2,medium,Partial-risk guarantees of buyer payment address counterparty risk; plain loan guarantees do not.,Handbook 9.6,draft
+loan_guarantee,technology_performance_risk,2,medium,Lets lenders finance plants whose performance they cannot yet underwrite.,CATF technology performance,draft
+public_equity,high_capital_cost,3,medium,Patient equity fills the capital stack where debt will not go.,Handbook 1.10,draft
+public_equity,technology_performance_risk,2,medium,State shares downside risk of an unproven plant.,Handbook 1.10,draft
 public_equity,import_dependence,2,low,"A state stake can keep a strategic domestic asset alive, but does not by itself expand supply.",policy_evidence UJ-002,draft
-public_equity,price_volatility_forward_markets,1,medium,"Equity cushions losses in a price slump but does not stabilise prices.",Handbook ch.21,draft
-government_procurement,demand_creation,3,high,"The state is the buyer.",Handbook 2.1,draft
-government_procurement,learning_curve_cost,2,medium,"Guaranteed volume moves producers down the learning curve.",Handbook 2.1,draft
-government_procurement,counterparty_credit_risk,2,medium,"A sovereign buyer is a creditworthy counterparty.",Handbook 9.4,draft
-advance_market_commitment,demand_creation,3,high,"Commits demand before the market exists.",Handbook 3.6,draft
-advance_market_commitment,first_mover_coordination,3,medium,"Gives suppliers a reason to move first.",Handbook 6.2,draft
-advance_market_commitment,learning_curve_cost,2,medium,"Pays a premium for early volume.",Handbook 3.6,draft
-long_term_offtake,demand_creation,3,high,"A multi-year buyer is demand.",Handbook 2.2,draft
-long_term_offtake,price_volatility_forward_markets,2,medium,"A fixed or floored offtake price removes some price risk.",Handbook 21.2,draft
-long_term_offtake,counterparty_credit_risk,2,medium,"Addresses counterparty risk when the offtaker is creditworthy (public or intermediary).",Handbook 9.4; 21.2,draft
-long_term_offtake,high_capital_cost,1,medium,"Makes debt available against the contract but does not reduce capex.",CATF revenue adequacy,draft
-price_floor_cfd,price_volatility_forward_markets,3,high,"Removes downside price risk directly.",Handbook 21.1; 21.4,draft
-price_floor_cfd,import_price_competition,2,medium,"A floor keeps revenue above the price a dominant exporter can set.",policy_evidence UJ-001; Workbook (REE undercutting),draft
-price_floor_cfd,learning_curve_cost,2,medium,"A floor above market pays the cost premium while volumes are low.",Handbook 3.1,draft
+public_equity,price_volatility_forward_markets,1,medium,Equity cushions losses in a price slump but does not stabilise prices.,Handbook ch.21,draft
+government_procurement,demand_creation,3,high,The state is the buyer.,Handbook 2.1,draft
+government_procurement,learning_curve_cost,2,medium,Guaranteed volume moves producers down the learning curve.,Handbook 2.1,draft
+government_procurement,counterparty_credit_risk,2,medium,A sovereign buyer is a creditworthy counterparty.,Handbook 9.4,draft
+advance_market_commitment,demand_creation,3,high,Commits demand before the market exists.,Handbook 3.6,draft
+advance_market_commitment,first_mover_coordination,3,medium,Gives suppliers a reason to move first.,Handbook 6.2,draft
+advance_market_commitment,learning_curve_cost,2,medium,Pays a premium for early volume.,Handbook 3.6,draft
+long_term_offtake,demand_creation,3,high,A multi-year buyer is demand.,Handbook 2.2,draft
+long_term_offtake,price_volatility_forward_markets,2,medium,A fixed or floored offtake price removes some price risk.,Handbook 21.2,draft
+long_term_offtake,counterparty_credit_risk,2,medium,Addresses counterparty risk when the offtaker is creditworthy (public or intermediary).,Handbook 9.4; 21.2,draft
+long_term_offtake,high_capital_cost,1,medium,Makes debt available against the contract but does not reduce capex.,CATF revenue adequacy,draft
+price_floor_cfd,price_volatility_forward_markets,3,high,Removes downside price risk directly.,Handbook 21.1; 21.4,draft
+price_floor_cfd,import_price_competition,2,medium,A floor keeps revenue above the price a dominant exporter can set.,policy_evidence UJ-001; Workbook (REE undercutting),draft
+price_floor_cfd,learning_curve_cost,2,medium,A floor above market pays the cost premium while volumes are low.,Handbook 3.1,draft
 price_floor_cfd,demand_creation,1,medium,"Guarantees price, not volume.",Handbook ch.2 vs ch.21,draft
-demand_mandate,demand_creation,3,high,"Obliges buyers to buy.",Handbook 2.3,draft
-demand_mandate,first_mover_coordination,2,medium,"Coordinates buyers so suppliers can invest.",Handbook 6.3,draft
-demand_mandate,pricing_externalities,2,medium,"A quantity mandate substitutes for a missing price on the externality.",Handbook 4.3,draft
-performance_standard,pricing_externalities,3,medium,"Regulates the externality directly where pricing is unavailable.",Handbook 4.4,draft
-performance_standard,information_quality,3,medium,"Sets a verifiable quality floor.",Handbook 7.2,draft
-performance_standard,behavioural_inertia,2,medium,"Removes the worst options from the choice set.",Handbook 11.1,draft
-performance_standard,demand_creation,2,medium,"Shifts demand towards compliant products.",Handbook 7.2,draft
-carbon_pricing,pricing_externalities,3,high,"First-best correction of the unpriced externality.",Handbook 4.1,draft
-carbon_pricing,import_price_competition,,low,"Without a border adjustment it can worsen import competition; with one it may help. Depends on design.",Handbook 15.1,needs_review
-import_tariff_or_restriction,import_price_competition,3,high,"Raises the price of competing imports directly.",Handbook 8.1,draft
+demand_mandate,demand_creation,3,high,Obliges buyers to buy.,Handbook 2.3,draft
+demand_mandate,first_mover_coordination,2,medium,Coordinates buyers so suppliers can invest.,Handbook 6.3,draft
+demand_mandate,pricing_externalities,2,medium,A quantity mandate substitutes for a missing price on the externality.,Handbook 4.3,draft
+performance_standard,pricing_externalities,3,medium,Regulates the externality directly where pricing is unavailable.,Handbook 4.4,draft
+performance_standard,information_quality,3,medium,Sets a verifiable quality floor.,Handbook 7.2,draft
+performance_standard,behavioural_inertia,2,medium,Removes the worst options from the choice set.,Handbook 11.1,draft
+performance_standard,demand_creation,2,medium,Shifts demand towards compliant products.,Handbook 7.2,draft
+carbon_pricing,pricing_externalities,3,high,First-best correction of the unpriced externality.,Handbook 4.1,draft
+carbon_pricing,import_price_competition,,low,Without a border adjustment it can worsen import competition; with one it may help. Depends on design.,Handbook 15.1,needs_review
+import_tariff_or_restriction,import_price_competition,3,high,Raises the price of competing imports directly.,Handbook 8.1,draft
 import_tariff_or_restriction,import_dependence,2,medium,"Shifts sourcing away from the taxed supplier, though often to third countries rather than home.",Handbook 8.1; nipo-hs-coding traps,draft
-import_tariff_or_restriction,demand_creation,1,medium,"Raises the domestic share of demand only where demand already exists (Handbook B.2 rule 2).",Handbook B.2,draft
-import_tariff_or_restriction,learning_curve_cost,1,medium,"Shelters the cost gap without reducing it.",Handbook B.2,draft
-trade_remedy,import_price_competition,3,high,"Offsets dumping or subsidy margins directly.",Handbook 8.2,draft
-trade_remedy,price_volatility_forward_markets,2,medium,"Limits below-cost pricing by a dominant exporter.",Handbook 8.2,draft
-trade_remedy,import_dependence,1,medium,"Usually diverts supply among foreign sources rather than building domestic supply.",US TRI work (AD/CVD overlay),draft
-trade_remedy,learning_curve_cost,,low,"Whether temporary relief buys time to cut costs or entrenches the gap depends on the producer.",Handbook B.2,needs_review
-domestic_content_rule,import_dependence,3,medium,"Shifts covered demand to domestic or trusted supply.",Handbook 8.3,draft
-domestic_content_rule,demand_creation,2,medium,"Creates demand for domestic suppliers inside the covered market.",Handbook 8.3,draft
-domestic_content_rule,import_price_competition,1,medium,"Shelters domestic suppliers only within the covered demand.",Handbook 8.3,draft
-domestic_content_rule,learning_curve_cost,0,medium,"Raises costs; does nothing to reduce them.",Handbook 8.3 failure modes,draft
-supplier_development_cluster,first_mover_coordination,3,medium,"Co-locates suppliers and buyers so neither waits for the other.",Handbook 6.1; 8.6,draft
-supplier_development_cluster,state_capacity_workforce,2,medium,"Builds supplier and EPC depth.",CATF delivery system,draft
-supplier_development_cluster,learning_curve_cost,2,medium,"Lowers costs through shared suppliers and learning.",Handbook 8.6,draft
-supplier_development_cluster,import_dependence,,low,"Depends on whether it builds domestic suppliers of the concentrated input.",Handbook 8.6,needs_review
-workforce_skills,state_capacity_workforce,3,high,"Builds the skilled workforce directly.",Handbook 16.2,draft
-workforce_skills,just_transition,2,medium,"Redeploys affected workers.",Handbook 14.1,draft
-workforce_skills,learning_curve_cost,1,medium,"Skills raise productivity at the margin.",Handbook 16.2,draft
-enabling_infrastructure,network_coordination,3,high,"Builds or plans the shared network.",Handbook 10.8,draft
-enabling_infrastructure,first_mover_coordination,2,medium,"Anticipatory networks remove the wait-for-the-other problem.",Handbook 6.3,draft
-enabling_infrastructure,high_capital_cost,1,medium,"Shared infrastructure lowers project capex at the margin.",CATF enabling infrastructure,draft
-permitting_reform,land_permits_consent,3,high,"Shortens and stabilises permits and siting.",Handbook 17.5,draft
-permitting_reform,regulatory_uncertainty,2,medium,"Statutory deadlines reduce process uncertainty.",Handbook 17.5,draft
-standards_certification_testing,information_quality,3,high,"Makes quality and origin verifiable.",Handbook 7.1; 7.5; 7.7,draft
-standards_certification_testing,technology_performance_risk,2,medium,"Qualifies new suppliers and products.",Handbook 7.5,draft
-standards_certification_testing,first_mover_coordination,2,medium,"Common standards let buyers and suppliers coordinate.",Handbook 6.4,draft
-export_finance_promotion,demand_creation,3,medium,"Opens foreign demand to domestic producers.",Handbook 15.4,draft
-export_finance_promotion,high_capital_cost,2,medium,"Buyer credit lowers the financing cost of exported projects.",OECD Arrangement,draft
-export_finance_promotion,counterparty_credit_risk,2,medium,"ECA cover takes foreign-buyer credit risk.",Handbook 9.6,draft
-export_finance_promotion,import_price_competition,,low,"Can offset subsidised competition in third markets; may be countervailable.",WTO SCM Art. 3,needs_review
-strategic_stockpile,import_dependence,3,medium,"Buffers a supply disruption directly.",Handbook 8.9,draft
-strategic_stockpile,price_volatility_forward_markets,2,medium,"Buffer purchases and releases damp price swings.",Handbook 21.3,draft
-strategic_stockpile,demand_creation,1,medium,"Purchases give some demand to domestic producers if sourced domestically.",Handbook 21.3,draft
-circularity_mandate,end_of_life_circularity,3,high,"Requires collection and recycling.",Handbook 13.1,draft
-circularity_mandate,import_dependence,2,medium,"Builds secondary supply of imported materials.",Handbook 13.6,draft
-market_design_reform,market_design,3,high,"Changes the rules directly.",Handbook 10.4-10.7,draft
-market_design_reform,demand_creation,2,medium,"Capacity and service markets create paid demand for new resources.",Handbook 10.7,draft
+import_tariff_or_restriction,demand_creation,1,medium,Raises the domestic share of demand only where demand already exists (Handbook B.2 rule 2).,Handbook B.2,draft
+import_tariff_or_restriction,learning_curve_cost,1,medium,Shelters the cost gap without reducing it.,Handbook B.2,draft
+trade_remedy,import_price_competition,3,high,Offsets dumping or subsidy margins directly.,Handbook 8.2,draft
+trade_remedy,price_volatility_forward_markets,2,medium,Limits below-cost pricing by a dominant exporter.,Handbook 8.2,draft
+trade_remedy,import_dependence,1,medium,Usually diverts supply among foreign sources rather than building domestic supply.,US TRI work (AD/CVD overlay),draft
+trade_remedy,learning_curve_cost,,low,Whether temporary relief buys time to cut costs or entrenches the gap depends on the producer.,Handbook B.2,needs_review
+domestic_content_rule,import_dependence,3,medium,Shifts covered demand to domestic or trusted supply.,Handbook 8.3,draft
+domestic_content_rule,demand_creation,2,medium,Creates demand for domestic suppliers inside the covered market.,Handbook 8.3,draft
+domestic_content_rule,import_price_competition,1,medium,Shelters domestic suppliers only within the covered demand.,Handbook 8.3,draft
+domestic_content_rule,learning_curve_cost,0,medium,Raises costs; does nothing to reduce them.,Handbook 8.3 failure modes,draft
+supplier_development_cluster,first_mover_coordination,3,medium,Co-locates suppliers and buyers so neither waits for the other.,Handbook 6.1; 8.6,draft
+supplier_development_cluster,state_capacity_workforce,2,medium,Builds supplier and EPC depth.,CATF delivery system,draft
+supplier_development_cluster,learning_curve_cost,2,medium,Lowers costs through shared suppliers and learning.,Handbook 8.6,draft
+supplier_development_cluster,import_dependence,,low,Depends on whether it builds domestic suppliers of the concentrated input.,Handbook 8.6,needs_review
+workforce_skills,state_capacity_workforce,3,high,Builds the skilled workforce directly.,Handbook 16.2,draft
+workforce_skills,just_transition,2,medium,Redeploys affected workers.,Handbook 14.1,draft
+workforce_skills,learning_curve_cost,1,medium,Skills raise productivity at the margin.,Handbook 16.2,draft
+enabling_infrastructure,network_coordination,3,high,Builds or plans the shared network.,Handbook 10.8,draft
+enabling_infrastructure,first_mover_coordination,2,medium,Anticipatory networks remove the wait-for-the-other problem.,Handbook 6.3,draft
+enabling_infrastructure,high_capital_cost,1,medium,Shared infrastructure lowers project capex at the margin.,CATF enabling infrastructure,draft
+permitting_reform,land_permits_consent,3,high,Shortens and stabilises permits and siting.,Handbook 17.5,draft
+permitting_reform,regulatory_uncertainty,2,medium,Statutory deadlines reduce process uncertainty.,Handbook 17.5,draft
+standards_certification_testing,information_quality,3,high,Makes quality and origin verifiable.,Handbook 7.1; 7.5; 7.7,draft
+standards_certification_testing,technology_performance_risk,2,medium,Qualifies new suppliers and products.,Handbook 7.5,draft
+standards_certification_testing,first_mover_coordination,2,medium,Common standards let buyers and suppliers coordinate.,Handbook 6.4,draft
+export_finance_promotion,demand_creation,3,medium,Opens foreign demand to domestic producers.,Handbook 15.4,draft
+export_finance_promotion,high_capital_cost,2,medium,Buyer credit lowers the financing cost of exported projects.,OECD Arrangement,draft
+export_finance_promotion,counterparty_credit_risk,2,medium,ECA cover takes foreign-buyer credit risk.,Handbook 9.6,draft
+export_finance_promotion,import_price_competition,,low,Can offset subsidised competition in third markets; may be countervailable.,WTO SCM Art. 3,needs_review
+strategic_stockpile,import_dependence,3,medium,Buffers a supply disruption directly.,Handbook 8.9,draft
+strategic_stockpile,price_volatility_forward_markets,2,medium,Buffer purchases and releases damp price swings.,Handbook 21.3,draft
+strategic_stockpile,demand_creation,1,medium,Purchases give some demand to domestic producers if sourced domestically.,Handbook 21.3,draft
+circularity_mandate,end_of_life_circularity,3,high,Requires collection and recycling.,Handbook 13.1,draft
+circularity_mandate,import_dependence,2,medium,Builds secondary supply of imported materials.,Handbook 13.6,draft
+market_design_reform,market_design,3,high,Changes the rules directly.,Handbook 10.4-10.7,draft
+market_design_reform,demand_creation,2,medium,Capacity and service markets create paid demand for new resources.,Handbook 10.7,draft
 market_design_reform,regulatory_uncertainty,2,medium,"Clear, durable rules reduce regulatory risk.",Handbook 18.1,draft
-public_data_information,public_data_gaps,3,high,"Publishes the missing data.",Handbook 12.1,draft
-public_data_information,behavioural_inertia,2,medium,"Information and feedback move some adopters.",Handbook 11.2,draft
-export_investment_controls,external_constraints,3,low,"Controls and screening are the state's leverage tools against other states' measures and against loss of know-how.",Handbook 15.12; 15.13,needs_review
-export_investment_controls,import_dependence,2,low,"Screening keeps strategic domestic assets in trusted hands; export bans on raw inputs can force domestic refining.",NIPO export restriction family,needs_review
+public_data_information,public_data_gaps,3,high,Publishes the missing data.,Handbook 12.1,draft
+public_data_information,behavioural_inertia,2,medium,Information and feedback move some adopters.,Handbook 11.2,draft
+export_investment_controls,external_constraints,3,low,Controls and screening are the state's leverage tools against other states' measures and against loss of know-how.,Handbook 15.12; 15.13,needs_review
+export_investment_controls,import_dependence,2,low,Screening keeps strategic domestic assets in trusted hands; export bans on raw inputs can force domestic refining.,NIPO export restriction family,needs_review
 strategy_or_announcement,regulatory_uncertainty,1,medium,"Signals direction, which reduces uncertainty only once an instrument follows.",Handbook framework instruments,draft

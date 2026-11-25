@@ -1,32 +1,32 @@
 instrument_id,research,pilot_demo,foak,scale_up,mature,transition,confidence,rationale,source,review_status
 rd_grant_mission,3,2,1,1,1,0,medium,"Directly appropriate before commercial production; still useful at pilot; for a scaled or mature industry it funds only the next generation, so it does little for the capability that exists.",GABRIEL stage table; Handbook 3.4,draft
-demonstration_funding,1,3,2,0,0,0,medium,"Made for proving a process at pilot scale; partly useful for a first commercial plant; inappropriate once plants are repeatable.",Handbook 3.7; GABRIEL stage 2,draft
+demonstration_funding,1,3,2,0,0,0,medium,Made for proving a process at pilot scale; partly useful for a first commercial plant; inappropriate once plants are repeatable.,Handbook 3.7; GABRIEL stage 2,draft
 foak_commercial_support,0,2,3,1,0,0,medium,"Built for the first commercial plants; useful at late pilot; weak at scale-up, where repeat plants should finance on commercial terms.",Handbook 3.5; GABRIEL stage 2-3,draft
-capital_grant,1,3,3,2,1,2,medium,"Strong where capex risk blocks the first plants; partial at scale-up (windfall risk rises); weak for mature industries; useful in transition for repurposing assets.",Handbook 1.2-1.3; GABRIEL stage 2 and 6,draft
+capital_grant,1,3,3,2,1,2,medium,Strong where capex risk blocks the first plants; partial at scale-up (windfall risk rises); weak for mature industries; useful in transition for repurposing assets.,Handbook 1.2-1.3; GABRIEL stage 2 and 6,draft
 investment_tax_credit,0,1,2,3,1,1,medium,"Needs tax capacity and repeatable projects, so it is weak for pilot and FOAK developers (GABRIEL common mistake) and strongest in scale-up.",GABRIEL stage 2 common mistake; Handbook 1.4-1.5,draft
 production_incentive,0,1,2,3,1,0,medium,"Pays per unit of output, so it rewards volume and cost-down in scale-up; partial at FOAK (little output yet); weak and windfall-prone at maturity.",Handbook 8.4 (PLI); GABRIEL stage 4,draft
 concessional_loan,0,2,3,3,1,2,medium,"Strong when plants are financeable but capital is costly (FOAK, scale-up); a pilot needs grant-like risk capital first; mature firms borrow commercially.",Handbook 1.1,draft
-loan_guarantee,0,2,3,2,1,1,medium,"Fits first commercial plants that lenders cannot yet price; partial at scale-up as the track record builds.",Handbook 1.8; GABRIEL stage 2,draft
-public_equity,1,2,3,2,1,1,low,"Risk capital suits FOAK firms with long payback; the right stage depends heavily on the firm.",Handbook 1.10,draft
-government_procurement,0,2,3,3,2,1,medium,"Bulk or first-customer procurement creates the demand FOAK and scale-up plants need; still useful later for public demand.",Handbook 2.1; GABRIEL stage 2 (first-customer procurement),draft
-advance_market_commitment,1,3,3,1,0,0,medium,"Commits demand for a product before it exists at scale; little point once a market is established.",Handbook 3.6; 6.2,draft
-long_term_offtake,0,2,3,3,1,0,medium,"Bankable revenue for FOAK and scale-up plants; mature markets contract privately.",Handbook 2.2; GABRIEL stage 3,draft
+loan_guarantee,0,2,3,2,1,1,medium,Fits first commercial plants that lenders cannot yet price; partial at scale-up as the track record builds.,Handbook 1.8; GABRIEL stage 2,draft
+public_equity,1,2,3,2,1,1,low,Risk capital suits FOAK firms with long payback; the right stage depends heavily on the firm.,Handbook 1.10,draft
+government_procurement,0,2,3,3,2,1,medium,Bulk or first-customer procurement creates the demand FOAK and scale-up plants need; still useful later for public demand.,Handbook 2.1; GABRIEL stage 2 (first-customer procurement),draft
+advance_market_commitment,1,3,3,1,0,0,medium,Commits demand for a product before it exists at scale; little point once a market is established.,Handbook 3.6; 6.2,draft
+long_term_offtake,0,2,3,3,1,0,medium,Bankable revenue for FOAK and scale-up plants; mature markets contract privately.,Handbook 2.2; GABRIEL stage 3,draft
 price_floor_cfd,0,1,3,3,1,0,medium,"Solves revenue and price risk once plants can produce (FOAK, scale-up); premature before production; becomes a permanent subsidy at maturity.",Handbook 21.1; GABRIEL stage 3 (CfDs),draft
 demand_mandate,0,1,2,3,2,1,medium,"Mandates need supply that can answer them: strongest in scale-up, premature before.",Handbook 2.3,draft
-performance_standard,0,0,1,3,3,2,medium,"Standards ratchet established products; they cannot pull a technology that does not yet exist.",Handbook 4.4; 7.2,draft
-carbon_pricing,0,0,1,2,3,2,medium,"A price signal moves investment among commercial options; it cannot finance learning-stage technology alone.",Handbook 4.1-4.2,draft
+performance_standard,0,0,1,3,3,2,medium,Standards ratchet established products; they cannot pull a technology that does not yet exist.,Handbook 4.4; 7.2,draft
+carbon_pricing,0,0,1,2,3,2,medium,A price signal moves investment among commercial options; it cannot finance learning-stage technology alone.,Handbook 4.1-4.2,draft
 import_tariff_or_restriction,0,0,1,2,1,0,low,"Infant-industry protection can help a scaling industry that already has demand; before that it builds capacity without customers, and after maturity it is the GABRIEL common mistake. No stage is rated directly appropriate.",GABRIEL stage 5 common mistake; Handbook B.2 rule 2,draft
-trade_remedy,0,0,1,3,3,1,medium,"Remedies against dumped or subsidised imports fit established producers (GABRIEL stage 5 lists trade defence); little use before there is domestic output to injure.",GABRIEL stage 5; Handbook 8.2,draft
-domestic_content_rule,0,0,1,2,1,0,low,"Useful once domestic supply can meet the rule; premature rules raise costs and stall deployment; at maturity they are unnecessary.",Handbook 8.3; B.2,draft
-supplier_development_cluster,0,1,2,3,2,1,medium,"Supplier depth is the scale-up task.",Handbook 8.6; GABRIEL stage 4 (clusters),draft
-workforce_skills,1,1,2,3,2,3,medium,"Binding in scale-up and in transition (redeployment).",Handbook 16.2; 14.1,draft
-enabling_infrastructure,0,1,3,3,2,1,medium,"Shared infrastructure unlocks the first commercial plants and scale-up.",GABRIEL stage 3 (shared infrastructure); Handbook 10.8,draft
-permitting_reform,0,1,3,3,2,1,medium,"Permitting binds once commercial plants are being sited.",Handbook 17.5,draft
-standards_certification_testing,1,2,3,2,2,0,medium,"Qualification and standards are the gateway for new suppliers entering commercial markets.",GABRIEL stage 3 (standards); Handbook 7.5,draft
-export_finance_promotion,0,0,1,3,3,0,medium,"For competitive producers in scale-up or maturity (GABRIEL stage 4-5).",GABRIEL stage 4-5,draft
-strategic_stockpile,0,0,1,2,3,1,low,"Buffers suit established commodity markets; a stockpile cannot build an industry.",Handbook 8.9; GABRIEL stage 5 (resilience),draft
+trade_remedy,0,0,1,3,3,1,medium,Remedies against dumped or subsidised imports fit established producers (GABRIEL stage 5 lists trade defence); little use before there is domestic output to injure.,GABRIEL stage 5; Handbook 8.2,draft
+domestic_content_rule,0,0,1,2,1,0,low,Useful once domestic supply can meet the rule; premature rules raise costs and stall deployment; at maturity they are unnecessary.,Handbook 8.3; B.2,draft
+supplier_development_cluster,0,1,2,3,2,1,medium,Supplier depth is the scale-up task.,Handbook 8.6; GABRIEL stage 4 (clusters),draft
+workforce_skills,1,1,2,3,2,3,medium,Binding in scale-up and in transition (redeployment).,Handbook 16.2; 14.1,draft
+enabling_infrastructure,0,1,3,3,2,1,medium,Shared infrastructure unlocks the first commercial plants and scale-up.,GABRIEL stage 3 (shared infrastructure); Handbook 10.8,draft
+permitting_reform,0,1,3,3,2,1,medium,Permitting binds once commercial plants are being sited.,Handbook 17.5,draft
+standards_certification_testing,1,2,3,2,2,0,medium,Qualification and standards are the gateway for new suppliers entering commercial markets.,GABRIEL stage 3 (standards); Handbook 7.5,draft
+export_finance_promotion,0,0,1,3,3,0,medium,For competitive producers in scale-up or maturity (GABRIEL stage 4-5).,GABRIEL stage 4-5,draft
+strategic_stockpile,0,0,1,2,3,1,low,Buffers suit established commodity markets; a stockpile cannot build an industry.,Handbook 8.9; GABRIEL stage 5 (resilience),draft
 circularity_mandate,0,1,2,3,3,1,medium,"Needs volumes of end-of-life material, so it fits scale-up and mature markets.",Handbook 13.1; GABRIEL stage 5 (recycling),draft
-market_design_reform,0,1,2,3,3,2,medium,"Market rules matter once the technology competes in the system.",Handbook 10.4-10.7,draft
+market_design_reform,0,1,2,3,3,2,medium,Market rules matter once the technology competes in the system.,Handbook 10.4-10.7,draft
 public_data_information,3,2,2,2,1,1,medium,"Resource and market data are most valuable before investors commit (exploration, early siting).",Handbook 12.1,draft
-export_investment_controls,,,,2,2,0,low,"Controls protect established capabilities and key inputs; whether they help an emerging capability (by keeping know-how at home) or hurt it (by deterring partners) is unresolved.",Handbook 15.12; NIPO export restriction family,needs_review
-strategy_or_announcement,1,1,1,1,1,1,medium,"Signals direction at any stage; no stage is served by an announcement alone.",Handbook framework instruments,draft
+export_investment_controls,,,,2,2,0,low,Controls protect established capabilities and key inputs; whether they help an emerging capability (by keeping know-how at home) or hurt it (by deterring partners) is unresolved.,Handbook 15.12; NIPO export restriction family,needs_review
+strategy_or_announcement,1,1,1,1,1,1,medium,Signals direction at any stage; no stage is served by an announcement alone.,Handbook framework instruments,draft
