@@ -1,0 +1,58 @@
+# Industrial Policy Strength: decisions for NEIS before the US pilot (methodology 0.2.0)
+
+Each item has a proposed default. Answer each with **accept**, **alternative** or a comment. Items marked ★
+change pilot scores the most. Files: `config/industrial_policy/` (profiles, matrices), `data/reference/industrial_policy/us_pilot/contexts.csv` (maturity).
+
+## A. Scope
+
+| # | Decision | Proposed default | Alternative | What changes |
+|---|---|---|---|---|
+| A1 ★ | Granularity of need profiles | One profile per technology x stage cell, as the HS6 master defines it | One profile per AIB sub-sector node (GOES apart from copper smelting) | Grid \| Refining now blends copper, aluminium, GOES and cable materials; Solar \| Refining blends polysilicon and wafers |
+| A2 | Whose profiles | Global profiles (drafted from US evidence), country overrides allowed | US-only profiles for the pilot | Whether the weights travel to other countries unchanged |
+| A3 | Cells with no direct repo evidence (Solar Extraction, Solar Recovery, Grid Recovery) | Keep, flagged low confidence | Drop from the pilot | Pilot size: 18 or 15 cells |
+
+## B. Gateway constraints (the constraint that caps a cell at 50 while uncovered)
+
+| # | Cell | Proposed gateway (weight) | Alternative | Evidence |
+|---|---|---|---|---|
+| B1 ★ | Batteries \| Assembly (cells) | Demand creation (0.25) | Learning-curve cost gap | Joint venture dissolved, contracts ended, layoffs (CBAT-17/18/31) |
+| B2 | Batteries \| Refining | Demand creation: qualification and offtake (0.20) | Import dependence | Qualification samples, anchor offtakes (CBAT-22/23) |
+| B3 | Solar \| Assembly | Import dependence on cells (0.25) | Import price competition | 61 GW module vs 10 GW cell capacity (CSOL-24) |
+| B4 | Electric Grid \| Refining | High capital cost (0.20) | Import price competition (copper TCs at zero) | UJ-017/018, CCRM-04 |
+| B5 | Batteries \| Deployment | Market design (0.20) | Network coordination | Workbook storage revenue gap |
+| B6 | The other 13 cells | As drafted in `need_profiles.csv` | Comment per cell | Rationale and sources on every row |
+
+## C. US maturity calls
+
+| # | Cell | Proposed | Alternative | What changes |
+|---|---|---|---|---|
+| C1 ★ | Electric Grid \| Refining | Mature (established but thin) | Scale-up (the task is expansion) | A capital grant's maturity fit goes from 1/3 to 2/3 |
+| C2 | Batteries \| Components (packs) | Scale-up | Mature (the AIB's trade-based 0.30 world share) | Fit of production credits and trade remedies |
+| C3 | Solar \| Refining | FOAK, judged on the binding product (wafers) | Mature (polysilicon) | Rule for mixed cells: judge maturity on the binding product |
+
+## D. Missing instrument types (no instrument rated 3 for a constraint in the profiles)
+
+| # | Proposal | Covers | Source |
+|---|---|---|---|
+| D1 ★ | Add **policy certainty device**: legislated trajectories, grandfathering, safe harbours, change-of-law protection | Regulatory uncertainty (in 13 of 18 pilot profiles) | Handbook 18.2, 18.6, 18.8; IRS Notice 2026-15 (CSOL-12) |
+| D2 | Add **payment security / credit enhancement**: escrow, payment guarantees, creditworthy intermediary offtaker | Counterparty credit risk (the SMR profile; none of the 18 pilot cells, so it can wait) | Handbook 9.1-9.6 |
+
+## E. Open matrix judgements (proposed values; today they are unknown)
+
+| # | Pair | Proposed | Why |
+|---|---|---|---|
+| E1 | Carbon pricing x import price competition | 1 | Helps only with a border adjustment; record the adjustment as evidence |
+| E2 | Trade remedy x learning-curve cost | 1 | Buys time but does not reduce cost |
+| E3 | Supplier development x import dependence | 2 | Builds domestic suppliers of concentrated inputs when targeted at them |
+| E4 | Export finance x import price competition | 1 | Offsets subsidised rivals in third markets only |
+| E5 | Export / investment controls (rows, 3 null maturity cells) | Keep low-confidence ratings; score only with record evidence | Contested: protects know-how, can deter partners |
+
+## F. Method choices carried over from 0.1.0
+
+| # | Choice | Proposed | Alternative |
+|---|---|---|---|
+| F1 | A headline score needs materiality evidence | Keep | Headline on Fit alone (inflated thin records: DOE loans 81 with no size evidence) |
+| F2 | Tariffs and content rules rated "directly appropriate" at no maturity | Keep | Rate 3 at scale-up |
+| F3 | Below-cost import competition separate from import dependence | Keep | Merge (handbook ch.8 treats them together) |
+| F4 | Gateway cap 50 below 25% coverage; indirect reach worth half | Keep | Other values, tested in the pilot |
+| F5 | Watch cells have no stated objective, so the objective match is not checked | Keep | Treat Watch as a deployment objective |

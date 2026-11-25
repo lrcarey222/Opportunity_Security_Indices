@@ -1,4 +1,4 @@
-# Industrial Policy Strength: methodology (version 0.1.0, draft for NEIS review)
+# Industrial Policy Strength: methodology (version 0.2.0, draft for NEIS review)
 
 *Status: prototype. The architecture, ontology and scoring rules are built and tested; the matrices and need
 profiles are first drafts and every score shown in the prototype is illustrative. Nothing here has been
@@ -158,9 +158,12 @@ separation, Electric Vehicles | Refining and Wind | Refining, the same physical 
 | Land, permits and consent | 0.10 | |
 | State capacity and workforce | 0.10 | |
 
-Version 0.1.0 holds six illustrative profiles (rare-earth separation, battery cells, GOES, transformers, solar
-cells and wafers, SMR deployment), each weight with a rationale and its evidence (the S-curve workbook's risk
-fields, `policy_evidence.csv` rows, handbook chapters). They are drafts.
+Version 0.2.0 holds profiles for all six stages of Batteries, Solar and Electric Grid (the US pilot
+technologies), plus rare-earth separation and SMR deployment. Each weight has a rationale and its evidence (the
+S-curve workbook's risk fields, `policy_evidence.csv` rows, handbook chapters). A profile covers the whole
+technology x stage cell as the HS6 master defines it (Grid | Refining is copper, aluminium, GOES and cable
+materials, not GOES alone). They are drafts: the evidence is mostly US, and profiles are global unless a
+country-specific profile is added. Open choices are in `docs/industrial_policy_strength_decision_sheet.md`.
 
 ## 7. Missing data is not zero
 
@@ -276,7 +279,7 @@ judgement. US policy is **not** ground truth: the pilot is for calibration and f
 
 ## 13. Methodology version
 
-`methodology_version` (now **0.1.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
+`methodology_version` (now **0.2.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
 in `config/industrial_policy/` is recorded per version in `versions.csv`; the build and the tests refuse to run
 when the files change without a recorded version, so ontology or matrix edits cannot silently alter outputs.
 Historical scores are reproduced by checking out the commit of their version.
