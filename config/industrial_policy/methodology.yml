@@ -1,0 +1,223 @@
+# Industrial Policy Strength: methodology parameters (docs/industrial-policy-strength-methodology.md).
+#
+# Every number and label the scoring rules use is here or in the CSV tables beside this file. The R code
+# (R/industrial_policy/) implements the rules; it holds no analytical constants of its own.
+#
+# VERSIONING. Any edit to a file in config/industrial_policy/ changes the config fingerprint. The build
+# (scripts/44) and the tests refuse to run until the new fingerprint is recorded in versions.csv under a
+# methodology version: bump `methodology_version` below for an analytical change, then record it.
+# Historical outputs stay reproducible by checking out the commit of their version.
+
+methodology_version: "0.1.0"
+
+# ---- The 100-point policy score: three pillars, thirteen sub-scores --------------------------------------
+# `evidence` names the record fields (or context fields) a sub-score reads. `rule` names the function in
+# R/industrial_policy/ips_score.R that turns the evidence into a fraction of `max`.
+pillars:
+  fit: {label: "Fit", max: 60}
+  force: {label: "Force", max: 20}
+  delivery: {label: "Delivery & discipline", max: 20}
+
+subscores:
+  objective:
+    pillar: fit
+    label: "Intervention rationale / objective fit"
+    max: 10
+    rule: objective
+    question: "Does the intervention correspond to a clearly identifiable public or strategic objective that matters for this cell?"
+  binding_constraint:
+    pillar: fit
+    label: "Binding-constraint fit"
+    max: 20
+    rule: binding_constraint
+    question: "Does the instrument directly address the constraint that is actually preventing investment or capability in this cell?"
+  maturity:
+    pillar: fit
+    label: "Technology-maturity fit"
+    max: 15
+    rule: maturity
+    question: "Is the instrument appropriate to the industrial maturity of this capability in this country?"
+  supply_chain:
+    pillar: fit
+    label: "Supply-chain-stage fit"
+    max: 15
+    rule: supply_chain
+    question: "Is the instrument appropriate to this supply-chain stage, and does the policy actually reach it?"
+  materiality:
+    pillar: force
+    label: "Materiality"
+    max: 8
+    rule: materiality
+    question: "Is the intervention large or stringent enough relative to the economic gap, risk, investment need or market size?"
+  coverage:
+    pillar: force
+    label: "Reach / coverage"
+    max: 4
+    rule: coverage
+    question: "Does the policy reach a meaningful share of the target market, firms, demand or production?"
+  additionality:
+    pillar: force
+    label: "Additionality / risk transfer"
+    max: 4
+    rule: additionality
+    question: "Is it likely to change behaviour or project economics, rather than pay for what would happen anyway?"
+  certainty:
+    pillar: force
+    label: "Certainty / investment horizon"
+    max: 4
+    rule: certainty
+    question: "Is the policy predictable and durable enough for firms to invest against it?"
+  implementation:
+    pillar: delivery
+    label: "Implementation capacity / accountable owner"
+    max: 4
+    rule: implementation
+    question: "Is there a capable institution with authority and responsibility for execution?"
+  bundle:
+    pillar: delivery
+    label: "Policy-bundle coherence / sequencing"
+    max: 4
+    rule: bundle
+    question: "Does the intervention work with adjacent policies and come in the right order?"
+  conditionality:
+    pillar: delivery
+    label: "Conditionality / reciprocal discipline"
+    max: 4
+    rule: conditionality
+    question: "Where appropriate, is support tied to investment, output, cost reduction, resilience or another measurable outcome?"
+  monitoring:
+    pillar: delivery
+    label: "Monitoring / adaptation"
+    max: 4
+    rule: monitoring
+    question: "Are there performance metrics, review points and adjustment mechanisms?"
+  durability_exit:
+    pillar: delivery
+    label: "Durability + taper / exit logic"
+    max: 4
+    rule: durability_exit
+    question: "Can investors rely on it, and is there a credible way to taper, graduate or end it?"
+
+# ---- Evidence scales: categorical evidence -> fraction of the sub-score's max ----------------------------
+# A field that is absent, null or "unknown" is UNKNOWN: the sub-score is not observed (never 0). A value
+# of "none" is an observation that the feature is absent and scores the value listed here.
+scales:
+  objective_statement: {explicit: 1.0, implicit: 0.6, none: 0.0}
+  # Applied when the cell's relevant objectives are known (context `objectives`) and none of the
+  # policy's stated objectives is among them.
+  objective_mismatch_factor: 0.4
+  additionality: {catalytic: 1.0, partial: 0.5, windfall: 0.15}
+  coverage_band: {market_wide: 1.0, majority: 0.75, segment: 0.5, firm_specific: 0.25}
+  stringency_band: {high: 1.0, medium: 0.6, low: 0.3}
+  implementation_capacity: {strong: 1.0, adequate: 0.75, thin: 0.35, none: 0.0}
+  bundle_design: {designed_bundle: 1.0, complementary: 0.75, standalone: 0.5, conflicting: 0.0}
+  conditionality: {performance_linked: 1.0, eligibility_only: 0.5, none: 0.0}
+  monitoring: {metrics_review_adjust: 1.0, metrics_review: 0.75, reporting_only: 0.25, none: 0.0}
+  # durability_exit = half durability + half exit logic
+  durability: {stable: 1.0, cliff_risk: 0.5, fragile: 0.0}
+  exit_logic: {scheduled_taper: 1.0, sunset_or_review: 0.5, none: 0.0}
+  # certainty = legal-form base x duration factor - reversal penalty (floored at 0)
+  legal_form:
+    statute: 1.0
+    binding_contract: 1.0
+    regulation: 0.75
+    administrative_award: 0.6
+    board_approved_financing: 0.5
+    executive_action: 0.5
+    budget_appropriation: 0.5
+    strategy_or_announcement: 0.0
+  duration_years:            # lower bounds, checked in order
+    - {min: 10, factor: 1.0}
+    - {min: 5, factor: 0.85}
+    - {min: 2, factor: 0.6}
+    - {min: 0, factor: 0.35}
+  reversal_risk_penalty: {low: 0.0, medium: 0.15, high: 0.35}
+  # Legal forms that are not an operational instrument (announcement cap below).
+  non_operational_forms: [strategy_or_announcement]
+
+# ---- Materiality: the first basis the record supplies, in this order ------------------------------------
+# Each basis is a ratio; `bands` are lower bounds (checked in order) giving a fraction of max. Materiality
+# is not spending: a price wedge (tariff, price floor, credit per unit) or an analyst stringency band for
+# a mandate or standard counts as much as a grant.
+materiality:
+  order: [gap_coverage, price_wedge, fiscal_intensity, stringency_band]
+  gap_coverage:          # policy value / the economic gap it is meant to close (cost gap, financing gap)
+    label: "Share of the economic gap covered"
+    bands: [{min: 0.75, fraction: 1.0}, {min: 0.40, fraction: 0.75}, {min: 0.15, fraction: 0.5}, {min: 0.0001, fraction: 0.25}, {min: 0, fraction: 0}]
+  price_wedge:           # change in unit price or cost the policy creates, as a share of the unit price
+    label: "Price or cost wedge as a share of the unit price"
+    bands: [{min: 0.25, fraction: 1.0}, {min: 0.10, fraction: 0.75}, {min: 0.03, fraction: 0.5}, {min: 0.0001, fraction: 0.25}, {min: 0, fraction: 0}]
+  fiscal_intensity:      # annual public value / annual market size of the cell in the country
+    label: "Annual public value as a share of the cell's market"
+    bands: [{min: 0.10, fraction: 1.0}, {min: 0.03, fraction: 0.75}, {min: 0.01, fraction: 0.5}, {min: 0.0001, fraction: 0.25}, {min: 0, fraction: 0}]
+  stringency_band:       # analyst judgement where no ratio exists (mandates, standards, controls)
+    label: "Analyst stringency band"
+
+coverage:
+  # market_share_covered (0-1) bands, lower bounds; else coverage_band above
+  bands: [{min: 0.75, fraction: 1.0}, {min: 0.40, fraction: 0.75}, {min: 0.15, fraction: 0.5}, {min: 0.0001, fraction: 0.25}, {min: 0, fraction: 0}]
+
+# ---- Fit matrices -----------------------------------------------------------------------------------------
+fit_scale:
+  max: 3
+  labels: {"0": "poor / inappropriate", "1": "weak", "2": "useful / partial", "3": "strong / directly appropriate"}
+# A record that reaches a stage only indirectly (demand pull from a deployment subsidy upstream, a
+# sourcing condition) gets this share of the stage-fit fraction.
+indirect_reach_factor: 0.5
+# Fit at or below this (on the 0-3 scale) is "clearly wrong" for the caps.
+clearly_wrong_fit: 0
+
+# ---- Hard caps on the policy score (0-100) ----------------------------------------------------------------
+# A cap limits the final score; it never raises it. When several apply the lowest wins. `both_wrong`
+# replaces the two single caps when maturity and stage are both clearly wrong.
+caps:
+  wrong_maturity: {max_score: 50, label: "Clearly wrong technology maturity"}
+  wrong_stage: {max_score: 50, label: "Clearly wrong supply-chain stage"}
+  both_wrong: {max_score: 30, label: "Wrong maturity and wrong stage"}
+  announcement_only: {max_score: 40, label: "Announcement or strategy without an operational instrument"}
+  no_objective_or_constraint: {max_score: 60, label: "No identifiable objective or binding constraint"}
+
+# ---- Missing data, completeness and confidence -------------------------------------------------------------
+confidence_levels: {high: 3, medium: 2, low: 1, insufficient: 0}
+# Overall confidence = sum(max_i x level_i) / applicable max, unknown sub-scores counting 0; bands:
+confidence_bands: {high: 2.5, medium: 1.75, low: 1.0}
+# A headline score is shown only if these sub-scores are observed and completeness reaches the minimum;
+# otherwise display_status = insufficient_evidence (the score is still computed and shown as provisional).
+# Fit is often observable from the ontology alone (archetype, need, maturity); materiality is required so that
+# a well-chosen instrument with no evidence of size cannot post a strength headline.
+required_for_headline: [binding_constraint, maturity, supply_chain, materiality]
+completeness_for_headline: 0.5
+completeness_for_complete: 0.8
+
+# ---- Cell aggregation (country x technology x stage) --------------------------------------------------------
+aggregation:
+  # Contribution of policy p to constraint c: e = constraint_fit x context_fit x strength x cap_ratio.
+  # Within one constraint, policies sharing an instrument mechanism are substitutes: only the largest
+  # contribution counts (no stacking of five near-identical tax credits). Across mechanisms coverage
+  # combines as 1 - prod(1 - e) (complements add, with diminishing returns).
+  combine_within_mechanism: max
+  combine_across_mechanisms: noisy_or
+  # A gateway constraint (need profile `gateway = TRUE`) covered below gateway_min caps the cell score.
+  gateway_min_coverage: 0.25
+  gateway_cap: 50
+  # Flags
+  critical_need_weight: 0.15        # a constraint at or above this need weight ...
+  critical_uncovered_below: 0.30    # ... covered below this is a critical uncovered constraint
+  duplication_min_contribution: 0.15
+  over_coverage_min: 0.8            # coverage at or above this ...
+  over_coverage_low_need: 0.05      # ... on a constraint with need weight below this
+  off_need_max_alignment: 0.10      # a policy whose need-weighted constraint fit is below this is off-need
+  sequencing_min_coverage: 0.25     # a sequencing rule's "before" constraint counts as addressed at or above this
+
+# ---- Policy gap -----------------------------------------------------------------------------------------------
+# gap = need_norm x (1 - strength / 100). Strategic need is the AIB need on its own scale (supply_chain_need
+# and deployment_need are 0-1), normalised with need_scale; this module never computes need itself.
+policy_gap:
+  need_scale: {min: 0, max: 1}
+  need_high: 0.67          # the decision framework's need_threshold
+  strength_high: 60
+  quadrants:
+    high_need_low_strength: {id: major_policy_gap, label: "Major policy gap"}
+    high_need_high_strength: {id: supported_priority, label: "Priority relatively well supported"}
+    low_need_low_strength: {id: limited_need, label: "Limited need for intervention"}
+    low_need_high_strength: {id: possible_over_support, label: "Possible over-support / misallocation"}

@@ -1,0 +1,320 @@
+# Industrial Policy Strength (R/industrial_policy/, config/industrial_policy/; docs/industrial-policy-strength-methodology.md).
+# The analytical behaviours (tests A-J of the module brief) run against the real ontology, so an edit to a
+# matrix or a scale that breaks one of them fails here; the engine mechanics use synthetic records and needs.
+
+ipt_root <- function() normalizePath(test_path("..", ".."), winslash = "/", mustWork = TRUE)
+source(file.path(ipt_root(), "scripts", "utils", "industrial_policy_io.R"))
+ips_source_engine(ipt_root())
+onto <- ips_read_config(ipt_root())
+
+ipt_need <- function(...) {
+  w <- c(...)
+  data.frame(profile_id = "test", constraint_id = names(w), weight = unname(w), gateway = FALSE, rationale = "",
+             sources = "", confidence = "high", review_status = "test", stringsAsFactors = FALSE)
+}
+ipt_ctx <- function(tech = "Batteries", stage = "Assembly", maturity = "scale_up", need = ipt_need(learning_curve_cost = 1),
+                    objectives = character(0)) {
+  list(country = "USA", tech = tech, stage = stage, maturity = maturity, maturity_confidence = "high",
+       objectives = objectives, need = need)
+}
+ipt_full_evidence <- function(...) {
+  e <- list(
+    objective_statement = list(value = "explicit", confidence = "high"),
+    legal_form = list(value = "statute", confidence = "high"),
+    duration_years = list(value = 10, confidence = "high"),
+    reversal_risk = list(value = "low", confidence = "high"),
+    materiality_price_wedge = list(value = 0.30, confidence = "high"),
+    coverage_band = list(value = "market_wide", confidence = "high"),
+    additionality = list(value = "catalytic", confidence = "high"),
+    owner = list(value = "Agency", confidence = "high"),
+    implementation_capacity = list(value = "strong", confidence = "high"),
+    bundle_design = list(value = "complementary", confidence = "high"),
+    conditionality = list(value = "performance_linked", confidence = "high"),
+    monitoring = list(value = "metrics_review_adjust", confidence = "high"),
+    durability = list(value = "stable", confidence = "high"),
+    exit_logic = list(value = "scheduled_taper", confidence = "high"))
+  over <- list(...)
+  e[names(over)] <- over
+  Filter(Negate(is.null), e)
+}
+ipt_rec <- function(id = "P1", archetype = "production_incentive", cells = list(c("Batteries", "Assembly")),
+                    reach = "direct", evidence = ipt_full_evidence(), country = "USA") {
+  ips_normalize_record(list(
+    policy_id = id, country = country, policy_name = id, instrument_archetype = archetype,
+    mappings = lapply(cells, function(x) list(tech = x[1], stage = x[2], reach = reach, confidence = "high")),
+    evidence = evidence), onto)
+}
+
+# ---- Ontology and versioning ------------------------------------------------------------------------------
+
+test_that("the ontology is valid and the methodology adds up to 100", {
+  expect_identical(ips_validate_ontology(onto), character(0))
+  tot <- sum(vapply(onto$methodology$subscores, function(s) as.numeric(s$max), numeric(1)))
+  expect_equal(tot, 100)
+})
+
+test_that("validation catches broken need weights, non-canonical stages and matrix drift", {
+  bad <- onto
+  bad$need_profiles$weight[1] <- bad$need_profiles$weight[1] + 0.1
+  expect_true(any(grepl("sum to 1", ips_validate_ontology(bad))))
+  bad <- onto
+  bad$need_profiles$stage[1] <- "Midstream"
+  expect_true(any(grepl("non-canonical stages", ips_validate_ontology(bad))))
+  bad <- onto
+  i <- which(bad$fit_constraint$instrument_id == "capital_grant" & bad$fit_constraint$constraint_id == "high_capital_cost")
+  bad$fit_constraint$fit[i] <- 2
+  expect_true(any(grepl("primary_constraints", ips_validate_ontology(bad))))
+})
+
+test_that("the config fingerprint is recorded for the current methodology version", {
+  fp <- ips_config_fingerprint(ipt_root())
+  expect_silent(ips_check_version(onto, fp))
+  expect_error(ips_check_version(onto, "0000"), "changed without a version record")
+})
+
+test_that("every GTA intervention type has an archetype mapping row", {
+  posture <- ips_read_csv(file.path(ipt_root(), "config", "nipo_instrument_posture.csv"))
+  expect_setequal(onto$nipo_map$gta_intervention_type, posture$gta_intervention_type)
+})
+
+# ---- Tests A-D: fit ------------------------------------------------------------------------------------------------
+
+test_that("A: FOAK capability + FOAK commercial support gets a strong maturity fit", {
+  s <- ips_score_policy(ipt_rec(archetype = "foak_commercial_support", cells = list(c("Nuclear", "Deployment"))),
+                        ipt_ctx("Nuclear", "Deployment", "foak", ipt_need(high_capital_cost = 1)), onto)
+  expect_equal(s$subscores$maturity$status, "observed")
+  expect_equal(s$subscores$maturity$score, 15)
+  expect_false("wrong_maturity" %in% s$caps_triggered$cap_id)
+})
+
+test_that("B: mature capability + basic R&D grant does not get a strong maturity fit", {
+  s <- ips_score_policy(ipt_rec(archetype = "rd_grant_mission", cells = list(c("Solar", "Components"))),
+                        ipt_ctx("Solar", "Components", "mature", ipt_need(rd_underinvestment = 1)), onto)
+  expect_lte(s$subscores$maturity$score, 5)
+  a <- ips_score_policy(ipt_rec(archetype = "rd_grant_mission", cells = list(c("Solar", "Components"))),
+                        ipt_ctx("Solar", "Components", "research", ipt_need(rd_underinvestment = 1)), onto)
+  expect_gt(a$subscores$maturity$score, s$subscores$maturity$score)
+})
+
+test_that("C: cheap capital does not get a strong binding-constraint fit when counterparty risk binds", {
+  need <- ipt_need(counterparty_credit_risk = 0.6, high_capital_cost = 0.2, demand_creation = 0.2)
+  ctx <- ipt_ctx("Nuclear", "Deployment", "foak", need)
+  loan <- ips_score_policy(ipt_rec(archetype = "concessional_loan", cells = list(c("Nuclear", "Deployment")),
+    evidence = ipt_full_evidence(targeted_constraints = list(value = "high_capital_cost", confidence = "high"))), ctx, onto)
+  expect_lt(loan$subscores$binding_constraint$score, 0.5 * 20)
+  # the loan's fit to counterparty risk itself is weak even when nothing is said about its targets
+  inferred <- ips_score_policy(ipt_rec(archetype = "concessional_loan", cells = list(c("Nuclear", "Deployment"))), ctx, onto)
+  expect_lt(inferred$subscores$binding_constraint$score, 0.5 * 20)
+  # a partial-risk guarantee, which does address buyer default, scores higher
+  prg <- ips_score_policy(ipt_rec(archetype = "loan_guarantee", cells = list(c("Nuclear", "Deployment")),
+    evidence = ipt_full_evidence(targeted_constraints = list(value = "counterparty_credit_risk", confidence = "high"))), ctx, onto)
+  expect_gt(prg$subscores$binding_constraint$score, loan$subscores$binding_constraint$score)
+})
+
+test_that("D: a deployment-only policy does not score strongly upstream", {
+  rec <- ipt_rec(archetype = "demand_mandate", cells = list(c("Batteries", "Deployment")))
+  up <- ips_score_policy(rec, ipt_ctx("Batteries", "Refining", "scale_up", ipt_need(demand_creation = 1)), onto)
+  expect_equal(up$subscores$supply_chain$score, 0)
+  expect_true("wrong_stage" %in% up$caps_triggered$cap_id)
+  expect_lte(up$final_score, 50)
+  down <- ips_score_policy(rec, ipt_ctx("Batteries", "Deployment", "scale_up", ipt_need(demand_creation = 1)), onto)
+  expect_gt(down$final_score, up$final_score)
+  # reaching upstream indirectly (demand pull) earns only the indirect share of stage fit
+  ind <- ipt_rec(archetype = "long_term_offtake", cells = list(c("Batteries", "Refining")), reach = "indirect")
+  dir <- ipt_rec(archetype = "long_term_offtake", cells = list(c("Batteries", "Refining")))
+  ctx <- ipt_ctx("Batteries", "Refining", "scale_up", ipt_need(demand_creation = 1))
+  expect_equal(ips_score_policy(ind, ctx, onto)$subscores$supply_chain$score,
+               onto$methodology$indirect_reach_factor * ips_score_policy(dir, ctx, onto)$subscores$supply_chain$score)
+})
+
+# ---- Tests E-F: force and missing data -----------------------------------------------------------------------------
+
+test_that("E: scale matters: identical interventions with different materiality get different Force", {
+  ctx <- ipt_ctx()
+  big <- ips_score_policy(ipt_rec(evidence = ipt_full_evidence(materiality_price_wedge = list(value = 0.30, confidence = "high"))), ctx, onto)
+  small <- ips_score_policy(ipt_rec(evidence = ipt_full_evidence(materiality_price_wedge = list(value = 0.01, confidence = "high"))), ctx, onto)
+  pf <- function(s) s$pillars$points[s$pillars$pillar == "force"]
+  expect_gt(pf(big), pf(small))
+  expect_equal(big$subscores$materiality$score, 8)
+  expect_equal(small$subscores$materiality$score, 2)
+  # materiality is not spending: a stringency band counts when no ratio exists
+  reg <- ips_score_policy(ipt_rec(evidence = ipt_full_evidence(materiality_price_wedge = NULL,
+    materiality_stringency_band = list(value = "high", confidence = "medium"))), ctx, onto)
+  expect_equal(reg$subscores$materiality$score, 8)
+})
+
+test_that("F: unknown implementation details are unknown, not zero", {
+  thin <- ipt_rec(evidence = list(objective_statement = list(value = "explicit", confidence = "high")))
+  s <- ips_score_policy(thin, ipt_ctx(), onto)
+  for (id in c("materiality", "coverage", "additionality", "certainty", "bundle", "conditionality", "monitoring")) {
+    expect_equal(s$subscores[[id]]$status, "unknown", info = id)
+    expect_true(is.na(s$subscores[[id]]$score), info = id)
+    expect_gt(length(s$subscores[[id]]$missing_fields), 0)
+  }
+  expect_equal(s$subscores$implementation$status, "unknown")
+  expect_lt(s$completeness, 0.8)
+  expect_lt(s$final_lower, s$final_score)
+  expect_gte(s$final_upper, s$final_score)
+  expect_lt(s$raw_score_lower, s$raw_score_upper)
+  expect_true(s$display_status %in% c("incomplete", "insufficient_evidence"))
+  # an observed absence ("none") is scored, an unknown is not
+  none <- ips_score_policy(ipt_rec(evidence = ipt_full_evidence(monitoring = list(value = "none", confidence = "high"))), ipt_ctx(), onto)
+  expect_equal(none$subscores$monitoring$score, 0)
+  expect_equal(none$subscores$monitoring$status, "observed")
+  # half a two-part sub-score is partial
+  part <- ips_score_policy(ipt_rec(evidence = ipt_full_evidence(exit_logic = NULL)), ipt_ctx(), onto)
+  expect_equal(part$subscores$durability_exit$status, "partial")
+  expect_equal(part$subscores$durability_exit$observed_max, 2)
+  # no need profile -> the binding-constraint fit is unknown and the headline is withheld
+  nn <- ips_score_policy(ipt_rec(), ipt_ctx(need = NULL), onto)
+  expect_equal(nn$subscores$binding_constraint$status, "unknown")
+  expect_equal(nn$display_status, "insufficient_evidence")
+})
+
+# ---- Tests G-H: aggregation --------------------------------------------------------------------------------------
+
+test_that("G: five overlapping policies on the same constraint do not give five times the coverage", {
+  ctx <- ipt_ctx("Batteries", "Refining", "foak", ipt_need(high_capital_cost = 0.5, demand_creation = 0.5))
+  one <- list(ipt_rec("G1", "capital_grant", list(c("Batteries", "Refining"))))
+  five <- lapply(1:5, function(i) ipt_rec(paste0("G", i), "capital_grant", list(c("Batteries", "Refining"))))
+  c1 <- ips_score_cell(ctx, one, onto); c5 <- ips_score_cell(ctx, five, onto)
+  expect_equal(c5$summary$strength, c1$summary$strength)
+  expect_true("duplication" %in% c5$flags$flag)
+  # near-substitutes sharing a mechanism (grant and investment tax credit) do not stack either
+  mix <- list(ipt_rec("G1", "capital_grant", list(c("Batteries", "Refining"))),
+              ipt_rec("G2", "investment_tax_credit", list(c("Batteries", "Refining"))))
+  cm <- ips_score_cell(ctx, mix, onto)
+  expect_lte(cm$coverage$coverage[cm$coverage$constraint_id == "high_capital_cost"],
+             max(cm$contributions$e[cm$contributions$constraint_id == "high_capital_cost"], na.rm = TRUE) + 1e-12)
+})
+
+test_that("H: a coherent finance + demand + infrastructure bundle beats any single instrument", {
+  ctx <- ipt_ctx("Batteries", "Refining", "foak",
+                 ipt_need(high_capital_cost = 0.34, demand_creation = 0.33, network_coordination = 0.33))
+  p <- list(fin = ipt_rec("H1", "capital_grant", list(c("Batteries", "Refining"))),
+            dem = ipt_rec("H2", "long_term_offtake", list(c("Batteries", "Refining"))),
+            inf = ipt_rec("H3", "enabling_infrastructure", list(c("Batteries", "Refining"))))
+  singles <- vapply(p, function(r) ips_score_cell(ctx, list(r), onto)$summary$strength, numeric(1))
+  bundle <- ips_score_cell(ctx, unname(p), onto)$summary$strength
+  expect_gt(bundle, max(singles) + 20)
+  # and the bundle's coverage is traceable to the policies behind each constraint
+  cl <- ips_score_cell(ctx, unname(p), onto)
+  expect_setequal(cl$coverage$best_policy[cl$coverage$weight > 0], c("H1", "H2", "H3"))
+})
+
+test_that("an uncovered gateway constraint caps the cell score and is flagged", {
+  need <- ipt_need(price_volatility_forward_markets = 0.4, high_capital_cost = 0.6)
+  need$gateway <- need$constraint_id == "price_volatility_forward_markets"
+  ctx <- ipt_ctx("Electric Vehicles", "Refining", "foak", need)
+  cl <- ips_score_cell(ctx, list(ipt_rec("K1", "capital_grant", list(c("Electric Vehicles", "Refining")))), onto)
+  expect_true(cl$summary$gateway_capped)
+  expect_lte(cl$summary$strength, onto$methodology$aggregation$gateway_cap)
+  expect_true("gateway_uncovered" %in% cl$flags$flag)
+})
+
+# ---- Test I: caps --------------------------------------------------------------------------------------------------
+
+test_that("I: a large but mis-targeted intervention triggers the cap", {
+  big <- ipt_rec(archetype = "import_tariff_or_restriction", cells = list(c("Solar", "Deployment")),
+                 evidence = ipt_full_evidence(materiality_price_wedge = list(value = 0.5, confidence = "high")))
+  s <- ips_score_policy(big, ipt_ctx("Solar", "Deployment", "research", ipt_need(demand_creation = 1)), onto)
+  expect_equal(s$subscores$materiality$score, 8)
+  expect_true("both_wrong" %in% s$caps_triggered$cap_id)
+  expect_lte(s$final_score, 30)
+  expect_lt(s$final_score, s$pre_cap_score)
+  # an announcement without an operational instrument is capped at 40
+  ann <- ipt_rec(archetype = "strategy_or_announcement", evidence = ipt_full_evidence(legal_form = list(value = "strategy_or_announcement", confidence = "high")))
+  a <- ips_score_policy(ann, ipt_ctx(), onto)
+  expect_true("announcement_only" %in% a$caps_triggered$cap_id)
+  expect_lte(a$final_score, 40)
+  # the caps are configurable
+  o2 <- onto; o2$methodology$caps$both_wrong$max_score <- 10
+  expect_lte(ips_score_policy(big, ipt_ctx("Solar", "Deployment", "research", ipt_need(demand_creation = 1)), o2)$final_score, 10)
+})
+
+# ---- Test J: policy gap --------------------------------------------------------------------------------------------
+
+test_that("J: high need + low strength gives a much larger gap than low need + low strength", {
+  g <- ips_policy_gap(c(0.9, 0.2, 0.9, 0.2), c(20, 20, 80, 80), onto)
+  expect_gt(g$gap[1], 3 * g$gap[2])
+  expect_equal(g$quadrant, c("major_policy_gap", "limited_need", "supported_priority", "possible_over_support"))
+  expect_true(is.na(ips_policy_gap(NA, 50, onto)$gap))
+})
+
+# ---- Determinism, records, NIPO, pilot -----------------------------------------------------------------------------
+
+test_that("scoring is deterministic", {
+  r <- ipt_rec(); ctx <- ipt_ctx()
+  expect_identical(ips_score_policy(r, ctx, onto), ips_score_policy(r, ctx, onto))
+})
+
+test_that("a policy mapped to several cells is one record scored in each cell", {
+  r <- ipt_rec(cells = list(c("Electric Vehicles", "Refining"), c("Wind", "Refining")), archetype = "price_floor_cfd")
+  expect_equal(nrow(r$mappings), 2)
+  need <- ipt_need(price_volatility_forward_markets = 1)
+  a <- ips_score_cell(ipt_ctx("Electric Vehicles", "Refining", "foak", need), list(r), onto)
+  b <- ips_score_cell(ipt_ctx("Wind", "Refining", "foak", need), list(r), onto)
+  expect_equal(a$summary$n_records, 1); expect_equal(b$summary$n_records, 1)
+  expect_error(ips_normalize_record(list(policy_id = "X", country = "USA", policy_name = "X", instrument_archetype = "capital_grant",
+    mappings = list(list(tech = "Solar", stage = "Midstream"))), onto), "non-canonical stage")
+})
+
+test_that("a NIPO row becomes a record with raw fields kept and design evidence unknown", {
+  row <- list(`Entry ID` = "999", `State Act ID` = "77", Title = "Testland: grant to a cell plant", URL = "https://example.org",
+              `Implementing Jurisdiction` = "Testland", `GTA Intervention Type` = "Financial grant",
+              `Announcement Date` = "2026-01-02 00:00:00", `Implementation Date` = "2026-02-01 00:00:00", `Removal Date` = "None",
+              `Product: HS 6-digit (2022)` = "850760,854142", `Motive: Strategic Competitiveness` = "True",
+              `Size of Subsidy (USD Million)` = "12.5")
+  hs6 <- data.frame(hs6 = c("850760", "854142"), tech = c("Batteries", "Solar"), stage = c("Assembly", "Components"), stringsAsFactors = FALSE)
+  raw <- ips_record_from_nipo(row, onto$nipo_map, hs6, iso3_of = function(x) "TST")
+  r <- ips_normalize_record(raw, onto)
+  expect_equal(r$instrument_archetype, "capital_grant")
+  expect_equal(r$country, "TST")
+  expect_equal(nrow(r$mappings), 2)
+  expect_equal(r$financial_value_usd, 12.5e6)
+  expect_equal(r$raw$`Entry ID`, "999")
+  expect_equal(r$stated_objectives, "competitiveness")
+  s <- ips_score_policy(r, ipt_ctx(need = ipt_need(high_capital_cost = 1)), onto)
+  expect_equal(s$subscores$conditionality$status, "unknown")
+  # NIPO gives Fit (through the archetype, the HS6 cells and the context) but no Force or Delivery evidence:
+  # the subsidy amount has no denominator yet, so even materiality is unknown
+  expect_equal(s$pillars$observed_max[s$pillars$pillar == "force"], 0)
+  expect_equal(s$pillars$observed_max[s$pillars$pillar == "delivery"], 0)
+  expect_lte(s$completeness, 0.6 + 1e-9)
+})
+
+test_that("the pilot review sheet and comparison work", {
+  ctx <- ipt_ctx()
+  cl <- ips_score_cell(ctx, list(ipt_rec()), onto)
+  rv <- ips_review_template(list(cl), "0.1.0")
+  expect_true(all(IPS_REVIEW_COLUMNS %in% names(rv)))
+  expect_equal(sum(rv$level == "subscore"), 13)
+  expect_true(all(rv$review_status == "unreviewed"))
+  expect_identical(ips_validate_reviews(rv), character(0))
+  rv$expert_score <- rv$algorithm_score
+  rv$expert_score[1] <- 0; rv$review_status[1] <- "disagreed"
+  expect_true(any(grepl("disagreement_reason", ips_validate_reviews(rv))))
+  rv$disagreement_reason[1] <- "wrong_fit_matrix_value"
+  expect_identical(ips_validate_reviews(rv), character(0))
+  cmp <- ips_compare_reviews(rv)
+  expect_gt(cmp$n, 0)
+  expect_equal(cmp$by_reason$reason, "wrong_fit_matrix_value")
+})
+
+test_that("effectiveness stays a separate, unscored interface", {
+  cl <- ips_score_cell(ipt_ctx(), list(ipt_rec()), onto)
+  expect_true(all(cl$effectiveness$status == "not_assessed"))
+  expect_true(all(is.na(cl$effectiveness$value)))
+})
+
+test_that("the illustrative records and contexts load and score", {
+  recs <- ips_read_records(file.path(ipt_root(), "data", "reference", "industrial_policy", "illustrative_records.yml"), onto)
+  ctxs <- ips_read_contexts(file.path(ipt_root(), "data", "reference", "industrial_policy", "illustrative_contexts.csv"), onto)
+  cells <- lapply(ctxs, ips_score_cell, records = recs, onto = onto)
+  st <- vapply(cells, function(x) x$summary$display_status, character(1))
+  expect_true(all(st %in% c("complete", "incomplete", "insufficient_evidence", "no_records", "no_need_profile")))
+  sc <- vapply(Filter(function(x) x$status == "scored", cells), function(x) x$summary$strength, numeric(1))
+  expect_true(all(sc >= 0 & sc <= 100))
+  q <- ips_review_queue(onto)
+  expect_gt(nrow(q), 0)
+})

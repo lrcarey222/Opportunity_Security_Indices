@@ -37,6 +37,7 @@ import { LEGACY_SECTOR_ROUTES } from './shell/legacySector.tsx';
 import { COUNTRY_ALIASES, countryRoute } from './country/routes.tsx';
 import { AIB_ALIASES, aibHubRoute, aibRoute } from './aib/routes.tsx';
 import { reviewRoute } from './review/routes.tsx';
+import { labRoute } from './policyLab/routes.tsx';
 
 const view = (load: () => Promise<{ default: React.ComponentType }>) => async () => ({ Component: (await load()).default });
 
@@ -112,6 +113,8 @@ export const routes: RouteObject[] = [
       ...AIB_ALIASES.map((a) => ({ path: a.path, element: <Alias to={a.to} /> })),
       // Expert review (docs/QC_SYSTEM_DESIGN.md 5): a place, no tab; its own layout and lazy chunks
       { errorElement: <RouteError />, ...reviewRoute },
+      // Internal prototypes (2026-11-25): /lab/policy-strength, the Industrial Policy Strength module; no tab
+      { errorElement: <RouteError />, ...labRoute },
       { path: '*', element: <ToHome notice="That page does not exist; showing the home page." /> },
     ],
   },
