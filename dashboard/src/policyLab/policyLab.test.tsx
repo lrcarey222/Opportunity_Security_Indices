@@ -93,6 +93,20 @@ describe.skipIf(!bundle)('lab views', () => {
     expect(screen.getByTestId('lab-notice').textContent).toMatch(/not authoritative/);
     expect(screen.getByTestId('cell-strength').textContent).toBe(String(Math.round(cell.summary.strength ?? NaN)));
     expect(screen.getByTestId('coverage-table').textContent).toContain(cell.coverage[0].label);
+    if (cell.summary.intensity != null) {
+      expect(screen.getByTestId('cell-intensity').textContent).toBe(String(Math.round(cell.summary.intensity)));
+      if (cell.intensity?.length) expect(screen.getByTestId('intensity-table').textContent).toContain(cell.intensity[0].policy_id);
+    }
+  });
+  it('keeps support intensity between 0 and 100 with a pattern for every scored cell', () => {
+    for (const c of b.cells) {
+      const s = c.summary;
+      if (s.intensity == null) continue;
+      expect(s.intensity).toBeGreaterThanOrEqual(0);
+      expect(s.intensity).toBeLessThanOrEqual(100);
+      expect(['none', 'light', 'heavy_matched', 'heavy_unmatched']).toContain(s.support_pattern);
+      expect(s.intensity === 0).toBe((c.intensity ?? []).every((r) => r.i === 0));
+    }
   });
   it('shows a policy with its sub-scores, unknowns and caps', () => {
     const opt = policyCellOptions(b).find((o) => o.score.caps_triggered.length > 0) ?? policyCellOptions(b)[0];

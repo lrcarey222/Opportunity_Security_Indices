@@ -23,6 +23,13 @@ export function CellArchitecture({ cell, records, policyHref }: { cell: CellResu
               </div>
             )}
           </div>
+          {s.intensity != null && (
+            <div>
+              <div className="text-xs text-paper-mute">Support intensity (0-100)</div>
+              <div className="tabular text-3xl text-paper" data-testid="cell-intensity">{fmt(s.intensity)}</div>
+              <div className="text-xs text-paper-mute" data-testid="cell-pattern">{s.support_pattern_label ?? ''}</div>
+            </div>
+          )}
           <div className="space-y-1">
             <StatusBadge status={s.display_status} />
             <div>
@@ -72,6 +79,47 @@ export function CellArchitecture({ cell, records, policyHref }: { cell: CellResu
           )}
         </p>
       </Section>
+
+      {cell.intensity && cell.intensity.length > 0 && (
+        <Section
+          title="Support intensity"
+          note="How much active support reaches the cell, whatever its fit to the needs: reach x mapping confidence x coverage x legal form x status. Only the strongest record per mechanism counts; mechanisms combine with diminishing returns. Dollar values are not scored."
+        >
+          <div className="overflow-x-auto">
+            <table className="data-table w-full text-sm" data-testid="intensity-table">
+              <thead>
+                <tr>
+                  <th className="text-left">Policy</th>
+                  <th className="text-left">Mechanism</th>
+                  <th className="text-left">Reach</th>
+                  <th className="text-left">Coverage</th>
+                  <th className="text-left">Legal form</th>
+                  <th className="text-left">Status</th>
+                  <th className="text-left">Contribution</th>
+                </tr>
+              </thead>
+              <tbody>
+                {cell.intensity.map((r) => (
+                  <tr key={r.policy_id}>
+                    <td><Link className="link" to={policyHref(r.policy_id)}>{r.policy_id}</Link></td>
+                    <td className="text-xs text-paper-mute">{r.mechanism}</td>
+                    <td className="text-xs">{r.reach}, {r.mapping_confidence}</td>
+                    <td className="tabular">{fmt(r.coverage_factor, 2)}</td>
+                    <td className="tabular">{fmt(r.legal_factor, 2)}</td>
+                    <td className="tabular">{fmt(r.status_factor, 2)}</td>
+                    <td className="tabular">{fmt(100 * r.i)} <Bar value={r.i} max={1} /></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          {s.known_value_usd != null && (
+            <p className="mt-2 text-xs text-paper-mute">
+              Known value of these records: USD {fmt(s.known_value_usd / 1e6)}m (whole records, not split across the cells they reach; not scored).
+            </p>
+          )}
+        </Section>
+      )}
 
       {cell.coverage.length > 0 && (
         <Section title="Constraint need vs coverage" note="Need weights sum to 1. Coverage combines complementary mechanisms; policies sharing a mechanism count once (the strongest).">

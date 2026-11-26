@@ -1,5 +1,5 @@
 # Industrial Policy Strength: a country x technology x stage cell (docs/industrial-policy-strength-methodology.md,
-# sections 8-9). Pure; depends on ips_ontology.R, ips_records.R and ips_score.R.
+# sections 8-9). Pure; depends on ips_ontology.R, ips_records.R, ips_score.R and ips_intensity.R.
 #
 #   ips_score_cell(ctx, records, onto)
 #
@@ -123,9 +123,18 @@ ips_score_cell <- function(ctx, records, onto) {
       if (nrow(sp)) data.frame(policy_id = r$policy_id, direction = sp$direction, mechanism = sp$mechanism, stringsAsFactors = FALSE) else NULL
     })))
 
+  # support intensity (since 0.9.0): how much active support reaches the cell, whatever its fit to the needs
+  intens <- ips_support_intensity(recs, ctx, onto)
+  intensity_summary <- function(strength) {
+    pt <- ips_support_pattern(intens$intensity, strength, onto)
+    list(intensity = intens$intensity, intensity_mechanisms = intens$n_mechanisms, known_value_usd = intens$known_value_usd,
+         support_pattern = pt$pattern, support_pattern_label = pt$label)
+  }
+
   if (is.null(need) || nrow(need) == 0) {
     return(list(cell = key, status = "no_need_profile", need = need, policy_scores = scores, coverage = NULL, contributions = NULL,
-                summary = list(strength = NA_real_, display_status = "no_need_profile"), flags = NULL, spillovers_in = spill,
+                summary = c(list(strength = NA_real_, display_status = "no_need_profile"), intensity_summary(NA_real_)),
+                intensity = intens$contributions, flags = NULL, spillovers_in = spill,
                 gap = cbind(ips_policy_gap(ctx$strategic_need %||% NA_real_, NA_real_, onto),
                             ips_competitiveness_gap(0, ips_cell_position(ctx, onto), ctx$aib_choice %||% NA_character_, ctx$stage, onto))))
   }
@@ -251,9 +260,11 @@ ips_score_cell <- function(ctx, records, onto) {
   list(
     cell = key, status = "scored", need = need, policy_scores = scores, coverage = cov, contributions = contrib,
     strongest = strongest, flags = flags, spillovers_in = spill,
-    summary = list(strength = s_obs, strength_lower = s_lo, strength_upper = s_hi, strength_before_gateway_cap = pre_gate,
+    summary = c(list(strength = s_obs, strength_lower = s_lo, strength_upper = s_hi, strength_before_gateway_cap = pre_gate,
                    gateway_capped = gate_hit, pillars = pillar_summary, completeness = comp, confidence = confidence,
                    display_status = display, n_records = length(scores), methodology_version = m$methodology_version),
+                intensity_summary(s_obs)),
+    intensity = intens$contributions,
     gap = cbind(ips_policy_gap(if (is.null(ctx$strategic_need)) NA_real_ else ctx$strategic_need, s_obs, onto),
                 ips_competitiveness_gap(s_obs, ips_cell_position(ctx, onto), ctx$aib_choice %||% NA_character_, ctx$stage, onto)),
     effectiveness = ips_effectiveness_placeholder(onto)
@@ -266,6 +277,8 @@ ips_cell_summary_row <- function(cell) {
              competitive_position = cell$cell$competitive_position %||% NA_character_,
              demand_base = cell$cell$demand_base %||% NA_character_,
              strength = s$strength, strength_lower = s$strength_lower %||% NA_real_, strength_upper = s$strength_upper %||% NA_real_,
+             intensity = s$intensity %||% NA_real_, intensity_mechanisms = s$intensity_mechanisms %||% NA_integer_,
+             support_pattern = s$support_pattern %||% NA_character_, known_value_usd = s$known_value_usd %||% NA_real_,
              gateway_capped = isTRUE(s$gateway_capped), n_records = s$n_records %||% 0L, completeness = s$completeness %||% NA_real_,
              confidence = s$confidence %||% NA_character_, display_status = s$display_status,
              need = cell$gap$need, gap = cell$gap$gap, quadrant = cell$gap$quadrant,

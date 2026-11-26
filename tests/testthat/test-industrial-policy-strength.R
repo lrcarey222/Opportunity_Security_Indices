@@ -477,6 +477,39 @@ test_that("the competitiveness gap separates cells that need no support from cel
   expect_equal(g(60, "lagging", "secure")$competitiveness_class, "security_led")   # security support is not over-support
 })
 
+test_that("support intensity counts active support whatever its fit, without stacking substitutes", {
+  live <- function(r) { r$status <- "in_force"; r }
+  ctx <- ipt_ctx()
+  one <- live(ipt_rec("P1", "production_incentive"))
+  expect_equal(ips_support_intensity(list(one), ctx, onto)$intensity, 60)                       # unit x 1 x 1 x 1 x 1
+  same <- live(ipt_rec("P2", "production_incentive"))
+  expect_equal(ips_support_intensity(list(one, same), ctx, onto)$intensity, 60)                 # same mechanism: strongest only
+  loan <- live(ipt_rec("P3", "concessional_loan"))
+  expect_equal(ips_support_intensity(list(one, loan), ctx, onto)$intensity, 100 * (1 - 0.4^2))  # complements add, with diminishing returns
+  ann <- live(ipt_rec("P4", "strategy_or_announcement", evidence = ipt_full_evidence(legal_form = list(value = "strategy_or_announcement"))))
+  expect_equal(ips_support_intensity(list(ann), ctx, onto)$intensity, 0)                        # an announcement is not support
+  ind <- live(ipt_rec("P5", "production_incentive", reach = "indirect", evidence = ipt_full_evidence(coverage_band = list(value = "segment"))))
+  expect_equal(ips_support_intensity(list(ind), ctx, onto)$intensity, 60 * 0.5 * 0.5)
+  expect_equal(ips_support_intensity(list(), ctx, onto)$intensity, 0)
+  # intensity ignores fit: an R&D grant to a mature cell keeps its intensity while its strength is low
+  mature <- ipt_ctx(maturity = "mature")
+  rd <- live(ipt_rec("P6", "rd_grant_mission"))
+  cell <- ips_score_cell(mature, list(rd), onto)
+  expect_equal(cell$summary$intensity, 60)
+  expect_lt(cell$summary$strength, 25)
+  expect_equal(cell$summary$support_pattern, "heavy_unmatched")
+  expect_equal(nrow(cell$intensity), 1)
+})
+
+test_that("the support pattern reads intensity against strength", {
+  pt <- function(i, s) ips_support_pattern(i, s, onto)$pattern
+  expect_equal(pt(70, 10), "heavy_unmatched")
+  expect_equal(pt(70, 40), "heavy_matched")
+  expect_equal(pt(20, 5), "light")
+  expect_equal(pt(0, 0), "none")
+  expect_true(is.na(pt(NA, 10)))
+})
+
 test_that("the review sample is deterministic and keeps cells, top contributors and capped scores", {
   need <- ipt_need(high_capital_cost = 0.5, demand_creation = 0.5)
   c1 <- ips_score_cell(ipt_ctx("Batteries", "Refining", "foak", need),

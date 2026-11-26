@@ -115,8 +115,9 @@ if (set_name != "illustrative") {
   idx <- if (file.exists(idx_path)) jsonlite::fromJSON(idx_path, simplifyVector = FALSE)$sets else list()
   idx <- Filter(function(e) !identical(e$set, set_name), idx)
   st <- vapply(cells, function(cl) as.numeric(cl$summary$strength %||% 0), numeric(1))
+  it <- vapply(cells, function(cl) as.numeric(cl$summary$intensity %||% 0), numeric(1))
   idx[[length(idx) + 1]] <- list(set = set_name, country = iso, label = label, file = file_name, records = length(records),
-                                 cells = length(cells), mean_strength = round(mean(st, na.rm = TRUE), 1),
+                                 cells = length(cells), mean_strength = round(mean(st, na.rm = TRUE), 1), mean_intensity = round(mean(it, na.rm = TRUE), 1),
                                  methodology_version = onto$methodology$methodology_version)
   order_key <- match(vapply(idx, `[[`, character(1), "country"), names(labels))
   idx <- idx[order(ifelse(is.na(order_key), 99L, order_key))]

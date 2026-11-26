@@ -41,6 +41,7 @@ ips_cell_json <- function(cell) list(
   need = ips_df_records(cell$need), coverage = ips_df_records(cell$coverage), contributions = ips_df_records(cell$contributions),
   strongest = ips_df_records(cell$strongest), flags = ips_df_records(cell$flags), spillovers_in = ips_df_records(cell$spillovers_in),
   summary = c(cell$summary[setdiff(names(cell$summary), "pillars")], list(pillars = ips_df_records(cell$summary$pillars))),
+  intensity = ips_df_records(cell$intensity),
   gap = as.list(cell$gap[1, ]), policy_scores = I(lapply(unname(cell$policy_scores), ips_policy_json)),
   effectiveness = ips_df_records(cell$effectiveness))
 
@@ -57,7 +58,7 @@ ips_dashboard_bundle <- function(onto, records, cells, fingerprint, review_queue
     set = set_info,
     notice = notice,
     methodology = list(pillars = m$pillars, subscores = m$subscores, caps = m$caps, aggregation = m$aggregation,
-                       policy_gap = m$policy_gap, competitiveness_gap = m$competitiveness_gap, materiality = m$materiality, scales = m$scales,
+                       policy_gap = m$policy_gap, competitiveness_gap = m$competitiveness_gap, support_intensity = m$support_intensity, materiality = m$materiality, scales = m$scales,
                        completeness_for_headline = m$completeness_for_headline, completeness_for_complete = m$completeness_for_complete,
                        required_for_headline = ips_arr(unlist(m$required_for_headline))),
     ontology = list(families = ips_df_records(onto$families), constraints = ips_df_records(onto$constraints),

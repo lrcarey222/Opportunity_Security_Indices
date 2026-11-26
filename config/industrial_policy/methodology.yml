@@ -8,7 +8,7 @@
 # methodology version: bump `methodology_version` below for an analytical change, then record it.
 # Historical outputs stay reproducible by checking out the commit of their version.
 
-methodology_version: "0.8.0"
+methodology_version: "0.9.0"
 
 # ---- The 100-point policy score: three pillars, thirteen sub-scores --------------------------------------
 # `evidence` names the record fields (or context fields) a sub-score reads. `rule` names the function in
@@ -267,6 +267,25 @@ aggregation:
 # not_needed_required_max), needed_missing (gap >= missing_gap_min), partly_met (gap >= partly_gap_min), met.
 # The required levels are normative starting points for NEIS to calibrate (for example against the measured
 # strength of packages that achieved catch-up).
+# ---- Support intensity (since 0.9.0) ------------------------------------------------------------------------
+# How much active support reaches a cell, whatever its fit to the cell's needs (R/industrial_policy/ips_intensity.R).
+# Strength scores a subsidy to a world-leading industry low because it covers little the cell still needs; intensity
+# still counts it. Per record: unit x reach (indirect_reach_factor) x mapping confidence x coverage band (scales) x
+# legal form (scales; an announcement counts 0) x status; within a mechanism only the strongest record counts, and
+# mechanisms combine as a noisy-OR. Unknown factors take `unknown_factor`. Dollar values are reported, not scored.
+support_intensity:
+  unit: 0.6                  # one direct, high-confidence, market-wide statutory instrument in force = 60
+  unknown_factor: 0.5
+  mapping_confidence: {high: 1.0, medium: 0.8, low: 0.5}
+  status: {in_force: 1.0, awarded: 1.0, allocated: 1.0, revised: 1.0, signed: 0.8, authorised: 0.8, announced: 0.25, proposed: 0.1}
+  patterns:
+    thresholds: {heavy_min: 40, matched_strength_min: 25}
+    labels:
+      heavy_matched: "Heavy support that covers the remaining needs"
+      heavy_unmatched: "Heavy support, weak fit to the remaining needs (often a leading industry, or support aimed elsewhere)"
+      light: "Light support"
+      none: "No recorded support"
+
 competitiveness_gap:
   stages: [Extraction, Refining, Components, Assembly]
   required_by_position: {leader: 25, contender: 45, lagging: 70, absent: 85, declining: 15}

@@ -46,6 +46,12 @@ export interface PolicyScore {
 }
 
 export interface NeedRow { profile_id: string; constraint_id: string; weight: number; gateway: boolean; rationale: string; sources: string; confidence: Confidence; review_status: string }
+// One record's support-intensity contribution to a cell (methodology support_intensity, since 0.9.0).
+export interface IntensityRow {
+  policy_id: string; mechanism: string; reach: string; mapping_confidence: string;
+  coverage_factor: number; legal_factor: number; status_factor: number; i: number;
+}
+
 export interface CoverageRow {
   constraint_id: string; label: string; weight: number; gateway: boolean; coverage: number; coverage_lower: number; coverage_upper: number;
   n_policies: number; n_unknown: number; mechanisms: string; best_policy: string | null;
@@ -76,7 +82,10 @@ export interface CellResult {
     strength: number | null; strength_lower?: number; strength_upper?: number; strength_before_gateway_cap?: number;
     gateway_capped?: boolean; pillars?: { pillar: string; label: string; max: number; value: number | null }[];
     completeness?: number | null; confidence?: Confidence; display_status: string; n_records?: number; methodology_version?: string;
+    intensity?: number | null; intensity_mechanisms?: number | null; known_value_usd?: number | null;
+    support_pattern?: string | null; support_pattern_label?: string | null;
   };
+  intensity?: IntensityRow[];
   gap: {
     need: number | null; need_normalised: number | null; strength: number | null; gap: number | null; quadrant: string | null; quadrant_label: string | null;
     required_strength?: number | null; competitiveness_gap?: number | null; competitiveness_excess?: number | null;
@@ -136,6 +145,7 @@ export interface PolicySetEntry {
   records: number;
   cells: number;
   mean_strength: number;
+  mean_intensity?: number;
   methodology_version: string;
 }
 

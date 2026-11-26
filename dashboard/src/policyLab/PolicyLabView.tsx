@@ -52,7 +52,7 @@ export function PolicyLab({ bundle, sets = [] }: { bundle: PolicyStrengthBundle;
             >
               {sets.map((s) => (
                 <option key={s.set} value={s.set}>
-                  {s.label} · {s.records} records · mean strength {s.mean_strength}
+                  {s.label} · {s.records} records · mean strength {s.mean_strength}{s.mean_intensity != null ? ` · intensity ${s.mean_intensity}` : ''}
                 </option>
               ))}
             </select>

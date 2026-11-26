@@ -3,7 +3,8 @@
 
 ips_source_engine <- function(repo_root) {
   for (f in c("R/utils/supply_chain_stages.R", "R/industrial_policy/ips_ontology.R", "R/industrial_policy/ips_position.R", "R/industrial_policy/ips_records.R",
-              "R/industrial_policy/ips_score.R", "R/industrial_policy/ips_aggregate.R", "R/industrial_policy/ips_pilot.R",
+              "R/industrial_policy/ips_score.R", "R/industrial_policy/ips_aggregate.R", "R/industrial_policy/ips_intensity.R",
+              "R/industrial_policy/ips_pilot.R",
               "R/industrial_policy/ips_export.R")) {
     source(file.path(repo_root, f), local = FALSE)
   }

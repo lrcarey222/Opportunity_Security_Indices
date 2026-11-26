@@ -1,4 +1,4 @@
-# Industrial Policy Strength: methodology (version 0.8.0, draft for NEIS review)
+# Industrial Policy Strength: methodology (version 0.9.0, draft for NEIS review)
 
 *Status: prototype. The architecture, ontology and scoring rules are built and tested; the matrices and need
 profiles are first drafts and every score shown in the prototype is illustrative. Nothing here has been
@@ -297,6 +297,30 @@ The required levels are normative starting points, not estimates. NEIS should ca
 measured strength of packages that achieved catch-up (Korea's battery industry in the 2010s, China's solar and
 batteries). A cell with no policy records counts as strength 0 here.
 
+## 9c. Support intensity (since 0.9.0)
+
+Strength measures how well the instruments in force cover what a cell still needs. A world-leading industry needs
+little, so the grants, cheap credit and export rebates it receives score low on fit (maturity and position fit 1 of 3,
+additionality "windfall") and its strength is low even when support is heavy. China's first run scored 10.8, below
+the UK. Strength is right to say those subsidies address little the cell needs, but a reader also needs to see how much
+support there is. Support intensity shows that, beside strength and never mixed into it:
+
+- **Per record** i = 0.6 x reach (indirect 0.5) x mapping confidence (high 1, medium 0.8, low 0.5) x coverage band
+  (the same scale as the coverage sub-score) x legal form (the certainty scale; an announcement counts 0) x status (in
+  force or awarded 1, signed 0.8, announced 0.25). An unknown factor counts 0.5. One direct, high-confidence,
+  market-wide statutory instrument in force gives 60.
+- **Cell intensity** = 100 x (1 - product over mechanisms of (1 - the strongest record's i in that mechanism)): the
+  same no-stacking rule as coverage, so ten grant programmes count as one grant mechanism; different mechanisms (grants,
+  credit, procurement, border measures) add with diminishing returns.
+- **Not used**: fit to needs, maturity, position, additionality, materiality and design quality. Restrictions recorded as
+  spillovers never count. Known dollar values are shown (whole records, not split across cells) but not scored; few
+  records have them and they are not comparable across countries.
+- **Support pattern**: *heavy, covers the remaining needs* (intensity >= 40, strength >= 25), *heavy, weak fit*
+  (intensity >= 40, strength < 25: usually a leading industry, or support aimed at other constraints), *light*, *none*.
+
+Intensity is about breadth and legal weight, not money. It inherits the record base, so a country whose support is
+mostly unrecorded (land, credit and local-government equity in China) still reads low.
+
 ## 10. Confidence
 
 Confidence travels with every number: per evidence item, per matrix judgement, per need weight, per sub-score
@@ -343,7 +367,7 @@ judgement. US policy is **not** ground truth: the pilot is for calibration and f
 
 ## 13. Methodology version
 
-`methodology_version` (now **0.8.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
+`methodology_version` (now **0.9.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
 in `config/industrial_policy/` is recorded per version in `versions.csv`; the build and the tests refuse to run
 when the files change without a recorded version, so ontology or matrix edits cannot silently alter outputs.
 Historical scores are reproduced by checking out the commit of their version.
