@@ -2963,3 +2963,189 @@ records:
       owner: {value: "State governments", confidence: high, source: "IEA PAMS 11816"}
     spillovers: []
     record_status: pilot_unreviewed
+
+# ---- Oil and gas: instruments outside NIPO and PAMS (added after the first all-technology run) ------------------------
+# GTA NIPO and IEA PAMS do not log long-standing fossil tax preferences, reserve purchases, trade-deal purchase pledges or
+# the pipeline certificate regime, so these come from statute and agency practice and are marked "verify".
+
+  - policy_id: US-FOSSIL-TAX-PREFERENCES
+    country: USA
+    policy_name: "Oil and gas tax preferences: expensing of intangible drilling costs (IRC 263(c)), percentage depletion (IRC 613A) and publicly traded partnership treatment (IRC 7704(d)); P.L. 119-21 removed drilling costs from the corporate minimum tax"
+    source_database: statute
+    source_ids: ["IRC 263(c)", "IRC 613A", "IRC 7704(d)", "P.L. 119-21"]
+    status: in_force
+    instrument_type_raw: "Accelerated deduction / depletion allowance / pass-through treatment"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: high, note: "Most drilling spend is expensed in year one (verify)."}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Gas, stage: Assembly, reach: indirect, confidence: medium, note: "Partnership treatment is used mostly by pipeline and midstream firms."}
+    evidence:
+      objective_statement: {value: implicit, confidence: medium, source: "IRC 263(c)", evidence: "Long-standing provisions justified as supporting domestic production."}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "IRC 263(c)"}
+      legal_form: {value: statute, confidence: high, source: "IRC 263(c)"}
+      duration_years: {value: 10, confidence: high, source: "IRC 263(c)", evidence: "Permanent law."}
+      reversal_risk: {value: low, confidence: medium, source: "P.L. 119-21", evidence: "Widened, not cut, in 2025."}
+      materiality_fiscal_intensity: {value: 0.02, confidence: low, source: analyst, evidence: "Roughly USD 3-4bn a year of federal tax expenditure against about USD 150-200bn of US upstream capex (verify both)."}
+      additionality: {value: windfall, confidence: medium, source: analyst, evidence: "A mature, profitable industry; most drilling would happen without the preference at current prices."}
+      coverage_band: {value: market_wide, confidence: high, source: "IRC 263(c)", evidence: "Percentage depletion is limited to independent producers; drilling-cost expensing is broad."}
+      owner: {value: "Treasury / IRS", confidence: high, source: "IRC 263(c)"}
+      implementation_capacity: {value: strong, confidence: medium, source: analyst}
+      conditionality: {value: none, confidence: high, source: "IRC 263(c)"}
+      exit_logic: {value: none, confidence: high, source: "IRC 263(c)"}
+      durability: {value: stable, confidence: high, source: "IRC 263(c)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-SPR-REFILL
+    country: USA
+    policy_name: "Strategic Petroleum Reserve refill purchases, including fixed-price forward contracts at or below a target price (2023-25), and emergency exchanges to refiners"
+    source_database: statute
+    source_ids: ["42 USC 6240", DOE-SPR]
+    announcement_date: 2022-10-18
+    status: in_force
+    instrument_type_raw: "Strategic reserve purchases"
+    instrument_archetype: strategic_stockpile
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: medium, note: "DOE bought when WTI was at or below about USD 79/bbl, signalling a soft floor to producers (verify)."}
+      - {tech: Oil, stage: Refining, reach: indirect, confidence: low, note: "Exchanges and loans to refiners after supply disruptions."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: DOE-SPR}
+      targeted_constraints: {value: [price_volatility_forward_markets, demand_creation], confidence: medium, source: DOE-SPR}
+      legal_form: {value: budget_appropriation, confidence: high, source: "42 USC 6240", evidence: "Purchases depend on appropriations; P.L. 119-21 funded maintenance and some purchases (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: analyst, evidence: "Purchases are episodic and depend on funding and prices."}
+      materiality_stringency_band: {value: low, confidence: medium, source: analyst, evidence: "A few million barrels a month against about 13 million barrels a day of production."}
+      coverage_band: {value: market_wide, confidence: medium, source: DOE-SPR}
+      owner: {value: "DOE Office of Petroleum Reserves", confidence: high, source: DOE-SPR}
+      implementation_capacity: {value: adequate, confidence: low, source: analyst, evidence: "Site maintenance limits how fast the reserve can be refilled (verify)."}
+      durability: {value: cliff_risk, confidence: low, source: analyst}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-TRADE-DEAL-ENERGY-PURCHASES
+    country: USA
+    policy_name: "Energy purchase pledges in the 2025 trade frameworks (EU USD 750bn over three years; Japan and Korea LNG and Alaska LNG commitments)"
+    source_database: statute
+    source_ids: [UJ-007, "US-EU framework 2025-08-21"]
+    announcement_date: 2025-07-27
+    status: signed
+    instrument_type_raw: "Government-to-government purchase pledges"
+    instrument_archetype: export_finance_promotion
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Gas, stage: Refining, reach: direct, confidence: medium, note: "Pledged LNG purchases back new liquefaction contracts (verify)."}
+      - {tech: Gas, stage: Extraction, reach: indirect, confidence: medium}
+      - {tech: Oil, stage: Extraction, reach: indirect, confidence: low, note: "Crude and products count toward the EU pledge."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "US-EU framework 2025-08-21"}
+      targeted_constraints: {value: [demand_creation, external_constraints], confidence: high, source: "US-EU framework 2025-08-21"}
+      legal_form: {value: executive_action, confidence: medium, source: "US-EU framework 2025-08-21", evidence: "Political commitments; purchases are made by private firms and are not enforceable (verify)."}
+      reversal_risk: {value: high, confidence: medium, source: analyst}
+      materiality_stringency_band: {value: low, confidence: low, source: analyst, evidence: "The EU pledge (USD 250bn a year) is about three times its recent US energy imports, so it is not credible as stated (verify)."}
+      coverage_band: {value: majority, confidence: low, source: analyst}
+      owner: {value: "USTR / Commerce", confidence: high, source: "US-EU framework 2025-08-21"}
+      implementation_capacity: {value: thin, confidence: low, source: analyst, evidence: "No mechanism to make private buyers sign contracts."}
+      durability: {value: fragile, confidence: medium, source: analyst}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-EXIM-DFC-LNG
+    country: USA
+    policy_name: "EXIM and DFC finance for overseas LNG and upstream projects using US goods and services (e.g. EXIM USD 4.7bn for Mozambique LNG, reaffirmed 2025)"
+    source_database: statute
+    source_ids: [EXIM]
+    announcement_date: 2025-03-12
+    status: awarded
+    instrument_type_raw: "Export credit"
+    instrument_archetype: export_finance_promotion
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Gas, stage: Assembly, reach: indirect, confidence: medium, note: "US engineering and equipment for liquefaction plants abroad; it creates no demand for US gas."}
+      - {tech: Gas, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: EXIM}
+      targeted_constraints: {value: [demand_creation, high_capital_cost], confidence: high, source: EXIM}
+      legal_form: {value: board_approved_financing, confidence: high, source: EXIM}
+      coverage_band: {value: firm_specific, confidence: high, source: EXIM}
+      owner: {value: "Export-Import Bank; DFC", confidence: high, source: EXIM}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-FERC-PIPELINE-CERTIFICATES
+    country: USA
+    policy_name: "Natural Gas Act section 7 pipeline certificates: FERC authorisation with eminent domain and cost-of-service recovery, plus blanket certificates for smaller projects"
+    source_database: statute
+    source_ids: ["15 USC 717f"]
+    status: in_force
+    instrument_type_raw: "Regulated network certification"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Gas, stage: Assembly, reach: direct, confidence: high, note: "Interstate pipelines."}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium, note: "Takeaway capacity from producing basins."}
+      - {tech: Gas, stage: Refining, reach: indirect, confidence: medium, note: "Feed gas to LNG terminals."}
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium, note: "Supply to power plants."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "15 USC 717f"}
+      targeted_constraints: {value: [network_coordination, counterparty_credit_risk], confidence: high, source: "15 USC 717f", evidence: "Certificated pipelines recover costs through approved tariffs backed by shipper contracts."}
+      legal_form: {value: statute, confidence: high, source: "15 USC 717f"}
+      duration_years: {value: 10, confidence: high, source: "15 USC 717f", evidence: "Permanent law since 1938."}
+      reversal_risk: {value: low, confidence: medium, source: analyst}
+      coverage_band: {value: market_wide, confidence: high, source: "15 USC 717f", evidence: "Interstate pipelines only; intrastate (e.g. much of Texas) are state-regulated."}
+      owner: {value: "FERC", confidence: high, source: "15 USC 717f"}
+      implementation_capacity: {value: strong, confidence: medium, source: analyst}
+      conditionality: {value: eligibility_only, confidence: medium, source: "15 USC 717f", evidence: "Public-convenience-and-necessity test, usually shown with precedent agreements."}
+      durability: {value: stable, confidence: high, source: "15 USC 717f"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-PIPELINE-PERMITTING-2023-25
+    country: USA
+    policy_name: "Pipeline and energy permitting changes 2023-25: Fiscal Responsibility Act NEPA limits and Mountain Valley Pipeline approval (2023), CEQ NEPA rules rescinded and energy-emergency expedited permits (EO 14156, 2025), Seven County ruling (2025)"
+    source_database: statute
+    source_ids: ["P.L. 118-5", "EO 14156", "Seven County v. Eagle County (2025)"]
+    announcement_date: 2023-06-03
+    status: in_force
+    instrument_type_raw: "Statute, executive order and case law"
+    instrument_archetype: permitting_reform
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Gas, stage: Assembly, reach: direct, confidence: high, note: "Pipelines and compressor stations."}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Refining, reach: direct, confidence: low, note: "Refinery expansions need air and NEPA permits (verify)."}
+      - {tech: Gas, stage: Refining, reach: direct, confidence: medium, note: "LNG terminals."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EO 14156"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "P.L. 118-5"}
+      legal_form: {value: statute, confidence: medium, source: "P.L. 118-5", evidence: "NEPA page and time limits are statute; the emergency procedures are executive (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: analyst}
+      coverage_band: {value: market_wide, confidence: medium, source: "P.L. 118-5", evidence: "Federal permits only; state permits (e.g. New York water certificates) still bind."}
+      owner: {value: "CEQ; FERC; Interior; Army Corps", confidence: high, source: "P.L. 118-5"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-ALASKA-LNG-SUPPORT
+    country: USA
+    policy_name: "Alaska LNG support: federal loan-guarantee authority under the Alaska Natural Gas Pipeline Act (USD 18bn plus inflation) and 2025 executive priority"
+    source_database: statute
+    source_ids: ["15 USC 720n", "EO 14153"]
+    announcement_date: 2025-01-20
+    status: authorised
+    instrument_type_raw: "Loan guarantee authority"
+    instrument_archetype: loan_guarantee
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Gas, stage: Assembly, reach: direct, confidence: medium, note: "The 800-mile pipeline (verify)."}
+      - {tech: Gas, stage: Refining, reach: direct, confidence: low, note: "Nikiski liquefaction (verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EO 14153"}
+      targeted_constraints: {value: [high_capital_cost, counterparty_credit_risk], confidence: high, source: "15 USC 720n"}
+      legal_form: {value: statute, confidence: medium, source: "15 USC 720n", evidence: "Authority exists; no guarantee issued (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: analyst}
+      coverage_band: {value: firm_specific, confidence: high, source: "15 USC 720n"}
+      owner: {value: "DOE", confidence: high, source: "15 USC 720n"}
+    spillovers: []
+    record_status: pilot_unreviewed
