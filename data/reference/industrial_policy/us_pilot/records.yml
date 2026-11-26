@@ -1,4 +1,5 @@
 # US pilot policy records: Batteries, Solar and Electric Grid x six stages (methodology 0.3.0).
+# Sources include IEA PAMS for Deployment and gateway policies: `pams_ids` lists the PAMS records folded in (us_pilot/pams_screen.csv).
 #
 # One record per programme or instrument. Programmes that GTA NIPO itemises award by award (DOE grants and loans, 48C
 # allocations, DoD awards, state incentives, AD/CVD orders) are one record each; `nipo_ids` lists the NIPO entries folded
@@ -15,6 +16,7 @@ records:
 # ---- Batteries ----------------------------------------------------------------------------------------------------
 
   - policy_id: US-45X-BATT
+    pams_ids: [7384]
     package_id: US-IRC-45X
     country: USA
     policy_name: "Advanced manufacturing production credit (IRC 45X): battery cells, modules, electrode active materials and critical minerals"
@@ -108,6 +110,7 @@ records:
     record_status: pilot_unreviewed
 
   - policy_id: US-BIL-BATTERY-GRANTS
+    pams_ids: [10177, 8320]
     country: USA
     policy_name: "DOE battery materials processing, manufacturing and recycling grants (Infrastructure Investment and Jobs Act), rounds 2022 and 2024"
     source_database: gta_nipo
@@ -187,6 +190,7 @@ records:
     record_status: pilot_unreviewed
 
   - policy_id: US-48C-ALLOCATIONS
+    pams_ids: [7383]
     country: USA
     policy_name: "Qualifying advanced energy project credit (IRC 48C) allocations to battery, grid and electrical-steel plants"
     source_database: gta_nipo
@@ -407,6 +411,7 @@ records:
     record_status: pilot_unreviewed
 
   - policy_id: US-DOE-STORAGE-RDD
+    pams_ids: [9765, 11395, 6177, 6696, 11379, 470, 6694, 11446]
     country: USA
     policy_name: "DOE and ARPA-E battery and storage RD&D and demonstration awards"
     source_database: gta_nipo
@@ -452,6 +457,7 @@ records:
     record_status: pilot_unreviewed
 
   - policy_id: US-48E-STORAGE
+    pams_ids: [7386]
     package_id: US-IRC-48E
     country: USA
     policy_name: "Clean electricity investment credit (IRC 48E) for energy storage"
@@ -736,6 +742,7 @@ records:
     record_status: pilot_unreviewed
 
   - policy_id: US-48E45Y-SOLAR
+    pams_ids: [7385, 7365, 2065, 5318, 7387, 9763, 1169]
     package_id: US-IRC-48E
     country: USA
     policy_name: "Clean electricity investment and production credits (IRC 48E / 45Y) for solar, with the 2025 termination schedule"
@@ -831,6 +838,7 @@ records:
     record_status: pilot_unreviewed
 
   - policy_id: US-DPA-DETERMINATIONS
+    pams_ids: [7339]
     country: USA
     policy_name: "Defense Production Act determinations for solar PV, transformers and grid components (2022) and grid and large-scale energy infrastructure (2026)"
     source_database: gta_nipo
@@ -1021,6 +1029,7 @@ records:
     record_status: pilot_unreviewed
 
   - policy_id: US-GRIP
+    pams_ids: [6934]
     country: USA
     policy_name: "Grid Resilience and Innovation Partnerships and grid resilience grants (Infrastructure Investment and Jobs Act)"
     source_database: statute
@@ -1089,4 +1098,380 @@ records:
       owner: {value: "Federal Energy Regulatory Commission", confidence: high, source: FERC-1920}
     spillovers: []
     analyst_notes: "Not in the repo's evidence; compliance and litigation status not verified."
+    record_status: pilot_unreviewed
+
+# ---- Deployment and gateway records from IEA PAMS (screen: us_pilot/pams_screen.csv) --------------------------------
+
+  - policy_id: US-FED-ENERGY-PERMITTING
+    country: USA
+    policy_name: "Federal energy permitting measures: IRA environmental-review funding, interagency MOU for renewables on public lands, BLM renewable energy programme, 2022 Permitting Action Plan"
+    source_database: iea_pams
+    pams_ids: [8344, 8350, 8371, 3327]
+    source_url: https://www.govinfo.gov/content/pkg/BILLS-117hr5376enr/pdf/BILLS-117hr5376enr.pdf
+    status: in_force
+    instrument_type_raw: "Permitting funding, coordination agreements and land-use programmes"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment]
+    financial_value_usd: 6.55e+08
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high, note: "Renewables on DOI and USDA lands."}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium, note: "Transmission siting on public lands."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 8350", evidence: "MOU goal: authorise at least 25 GW of renewables on DOI and USDA lands by end-2025."}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "IEA PAMS 8344, 8350"}
+      legal_form: {value: statute, confidence: medium, source: "IEA PAMS 8344", evidence: "IRA sections 50301-3: USD 30m to CEQ and USD 625m to agencies for environmental reviews; the MOU and plan are executive."}
+      reversal_risk: {value: medium, confidence: low, source: analyst, evidence: "2022-era plans and the MOU 2025 goal predate the change of administration; current status not verified."}
+      coverage_band: {value: segment, confidence: medium, source: "IEA PAMS 8350", evidence: "Federal lands and federal reviews only."}
+      owner: {value: "DOI, USDA, CEQ and permitting agencies", confidence: high, source: "IEA PAMS 8350"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-FED-TRANSMISSION-SITING
+    country: USA
+    policy_name: "Federal transmission siting support: IRA grants to siting authorities (sec. 50152) and DOE transmission permitting and technical assistance"
+    source_database: iea_pams
+    pams_ids: [7407, 724]
+    source_url: https://www.govinfo.gov/content/pkg/BILLS-117hr5376enr/pdf/BILLS-117hr5376enr.pdf
+    status: in_force
+    instrument_type_raw: "Grants to state and local siting authorities; federal technical assistance"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 7407"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "IEA PAMS 7407", evidence: "Grants to expedite siting and permitting of interstate lines and support affected communities."}
+      legal_form: {value: statute, confidence: high, source: "IEA PAMS 7407"}
+      coverage_band: {value: segment, confidence: low, source: analyst}
+      owner: {value: "US Department of Energy", confidence: high, source: "IEA PAMS 724"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-IRA-TRANSMISSION-PLANNING
+    country: USA
+    policy_name: "IRA interregional and offshore wind transmission planning, modelling and analysis (sec. 50153)"
+    source_database: iea_pams
+    pams_ids: [7408]
+    status: in_force
+    instrument_type_raw: "Planning and modelling funding"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 7408"}
+      targeted_constraints: {value: [network_coordination], confidence: high, source: "IEA PAMS 7408"}
+      legal_form: {value: statute, confidence: high, source: "IEA PAMS 7408"}
+      materiality_stringency_band: {value: low, confidence: low, source: analyst, evidence: "Planning studies, not construction."}
+      owner: {value: "US Department of Energy", confidence: high, source: "IEA PAMS 7408"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-FED-TRANSMISSION-LOANS
+    country: USA
+    policy_name: "Federal transmission loans: DOE Loan Programs Office (USD 5bn) and WAPA Transmission Infrastructure Program (USD 3.25bn)"
+    source_database: iea_pams
+    pams_ids: [6418]
+    source_url: https://www.energy.gov/articles/doe-announces-825-billion-loans-enhance-electrical-transmission-nationwide
+    status: revised
+    instrument_type_raw: "Loans"
+    instrument_archetype: concessional_loan
+    stated_objectives: [deployment]
+    financial_value_usd: 8.25e+09
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 6418"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "IEA PAMS 6418"}
+      legal_form: {value: administrative_award, confidence: medium, source: "IEA PAMS 6418"}
+      reversal_risk: {value: high, confidence: medium, source: CBAT-16, evidence: "Loan office commitments under review since 2025."}
+      owner: {value: "DOE Loan Programs Office; Western Area Power Administration", confidence: high, source: "IEA PAMS 6418"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-FERC-INTERCONNECTION
+    country: USA
+    policy_name: "FERC standard interconnection procedures for small generators (up to 20 MW)"
+    source_database: iea_pams
+    pams_ids: [2867]
+    source_url: http://www.ferc.gov/industries/electric/indus-act/gi/small-gen.asp
+    announcement_date: 2005-05-12
+    status: in_force
+    instrument_type_raw: "Regulation (open-access tariff requirements)"
+    instrument_archetype: market_design_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 2867"}
+      targeted_constraints: {value: [network_coordination, market_design], confidence: high, source: "IEA PAMS 2867", evidence: "Standardised, non-discriminatory interconnection for generators up to 20 MW at the transmission level."}
+      legal_form: {value: regulation, confidence: high, source: "IEA PAMS 2867"}
+      duration_years: {value: 20, confidence: high, source: "IEA PAMS 2867", evidence: "In force since 2005."}
+      coverage_band: {value: segment, confidence: high, source: "IEA PAMS 2867", evidence: "Small generators on FERC-jurisdictional facilities; not most distribution connections."}
+      owner: {value: "Federal Energy Regulatory Commission", confidence: high, source: "IEA PAMS 2867"}
+      durability: {value: stable, confidence: medium, source: "IEA PAMS 2867"}
+    spillovers: []
+    analyst_notes: "Large-generator queue reform (FERC Order 2023) is not in the PAMS extract; verify and add."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-PURPA
+    country: USA
+    policy_name: "Public Utility Regulatory Policies Act: mandatory utility purchase from qualifying facilities at avoided cost"
+    source_database: iea_pams
+    pams_ids: [648]
+    announcement_date: 1978-11-09
+    status: in_force
+    instrument_type_raw: "Purchase obligation"
+    instrument_archetype: demand_mandate
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 648"}
+      targeted_constraints: {value: [demand_creation], confidence: high, source: "IEA PAMS 648"}
+      legal_form: {value: statute, confidence: high, source: "IEA PAMS 648"}
+      duration_years: {value: 40, confidence: high, source: "IEA PAMS 648"}
+      coverage_band: {value: segment, confidence: medium, source: analyst, evidence: "Qualifying facilities; implemented state by state."}
+      owner: {value: "FERC and state utility commissions", confidence: high, source: "IEA PAMS 648"}
+      durability: {value: stable, confidence: high, source: "IEA PAMS 648"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-STATE-RPS
+    country: USA
+    policy_name: "State renewable portfolio standards (California, Colorado, Illinois, Massachusetts, Nevada, Indiana voluntary, and the state RPS family)"
+    source_database: iea_pams
+    pams_ids: [556, 2105, 2098, 2136, 2137, 2067, 7825]
+    status: in_force
+    instrument_type_raw: "Subnational purchase obligations"
+    instrument_archetype: demand_mandate
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 2067"}
+      targeted_constraints: {value: [demand_creation], confidence: high, source: "IEA PAMS 2067"}
+      legal_form: {value: statute, confidence: high, source: "IEA PAMS 2136", evidence: "State statutes."}
+      coverage_band: {value: segment, confidence: medium, source: analyst, evidence: "States with standards; Indiana is voluntary."}
+      owner: {value: "State utility commissions", confidence: high, source: "IEA PAMS 2067"}
+      durability: {value: stable, confidence: medium, source: analyst}
+    spillovers: []
+    analyst_notes: "PAMS lists a handful of states; the full state set and current targets are not in the repo."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-RGGI
+    country: USA
+    policy_name: "Regional Greenhouse Gas Initiative (north-eastern state power-sector cap-and-trade)"
+    source_database: iea_pams
+    pams_ids: [52]
+    announcement_date: 2008-01-01
+    status: in_force
+    instrument_type_raw: "Emissions trading"
+    instrument_archetype: carbon_pricing
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 52"}
+      targeted_constraints: {value: [pricing_externalities], confidence: high, source: "IEA PAMS 52"}
+      legal_form: {value: regulation, confidence: high, source: "IEA PAMS 52"}
+      coverage_band: {value: segment, confidence: high, source: "IEA PAMS 52", evidence: "Participating north-eastern states."}
+      owner: {value: "Participating states", confidence: high, source: "IEA PAMS 52"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-CA-SGIP
+    country: USA
+    policy_name: "California Self-Generation Incentive Program (storage and distributed generation incentives)"
+    source_database: iea_pams
+    pams_ids: [2192]
+    source_url: http://www.cpuc.ca.gov/General.aspx?id=11430
+    status: in_force
+    instrument_type_raw: "Subnational incentive"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 2192"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "IEA PAMS 2192"}
+      legal_form: {value: regulation, confidence: medium, source: "IEA PAMS 2192"}
+      coverage_band: {value: segment, confidence: high, source: "IEA PAMS 2192", evidence: "One state."}
+      owner: {value: "California Public Utilities Commission", confidence: high, source: "IEA PAMS 2192"}
+      durability: {value: stable, confidence: medium, source: "IEA PAMS 2192", evidence: "Running since 2001."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-RURAL-TRIBAL-ENERGY-FINANCE
+    country: USA
+    policy_name: "Federal rural and tribal clean-energy finance: USDA rural electric loans (IRA sec. 22001), REAP, Energy Efficiency and Conservation Loans, High Energy Cost Grants, Rural Clean Energy Initiative; DOE Tribal Energy Program"
+    source_database: iea_pams
+    pams_ids: [7389, 859, 1385, 1601, 7527, 2041]
+    status: in_force
+    instrument_type_raw: "Loans and grants"
+    instrument_archetype: concessional_loan
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium, note: "Rural electric co-operative grid upgrades."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 7527"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "IEA PAMS 7527"}
+      legal_form: {value: statute, confidence: medium, source: "IEA PAMS 7389"}
+      coverage_band: {value: segment, confidence: high, source: "IEA PAMS 7527", evidence: "Rural utilities, farms, small businesses and tribes."}
+      owner: {value: "USDA Rural Utilities Service and Rural Development; DOE Office of Indian Energy", confidence: high, source: "IEA PAMS 7527"}
+    spillovers: []
+    analyst_notes: "FY2023 budget lines: USD 6.5bn rural electric loans and USD 300m for the clean-energy transition (IEA PAMS 7527); current amounts not verified."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-SOLSMART
+    country: USA
+    policy_name: "DOE SolSmart and Solar Energy Innovation Network: technical assistance to streamline local solar permitting"
+    source_database: iea_pams
+    pams_ids: [6416]
+    status: in_force
+    instrument_type_raw: "Technical assistance funding"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment]
+    financial_value_usd: 1.55e+07
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 6416"}
+      targeted_constraints: {value: [land_permits_consent, state_capacity_workforce], confidence: medium, source: "IEA PAMS 6416"}
+      legal_form: {value: administrative_award, confidence: medium, source: "IEA PAMS 6416"}
+      materiality_stringency_band: {value: low, confidence: medium, source: "IEA PAMS 6416", evidence: "USD 15.5m of voluntary technical assistance."}
+      coverage_band: {value: segment, confidence: medium, source: analyst, evidence: "Participating local governments."}
+      owner: {value: "DOE Solar Energy Technologies Office", confidence: high, source: "IEA PAMS 6416"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-SETO-RDD
+    country: USA
+    policy_name: "DOE Solar Energy Technologies Office research, prizes and codes-and-standards work"
+    source_database: iea_pams
+    pams_ids: [3790, 6011, 6267, 7086, 2862]
+    status: in_force
+    instrument_type_raw: "R&D funding and prizes"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium, note: "Cell and thin-film research (USD 128m round, 2021)."}
+      - {tech: Solar, stage: Deployment, reach: indirect, confidence: medium, note: "Grid integration and balance-of-system research."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 6267"}
+      targeted_constraints: {value: [rd_underinvestment, technology_performance_risk], confidence: high, source: "IEA PAMS 3790"}
+      legal_form: {value: budget_appropriation, confidence: medium, source: "IEA PAMS 3790"}
+      owner: {value: "DOE Solar Energy Technologies Office", confidence: high, source: "IEA PAMS 3790"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-GRID-RDD
+    country: USA
+    policy_name: "DOE grid technology demonstration and testing: distributed energy resource demonstrations, transmission-technology test facility, clean-energy technology deployment FOA"
+    source_database: iea_pams
+    pams_ids: [11466, 6935, 9767]
+    status: in_force
+    instrument_type_raw: "Demonstration funding and test facility"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: low, note: "Aggregated distributed resources providing grid services (USD 50m, 2023)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 9767"}
+      targeted_constraints: {value: [technology_performance_risk, network_coordination], confidence: medium, source: "IEA PAMS 9767"}
+      legal_form: {value: administrative_award, confidence: medium, source: "IEA PAMS 9767"}
+      coverage_band: {value: firm_specific, confidence: medium, source: analyst}
+      owner: {value: "US Department of Energy", confidence: high, source: "IEA PAMS 9767"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-MINERALS-PERMITTING
+    country: USA
+    policy_name: "Critical-minerals permitting: 2025 executive order on mineral production, IIJA BLM and Forest Service permitting provisions, Interagency Working Group on Mining Reform"
+    source_database: iea_pams
+    pams_ids: [11126, 7178, 7209]
+    source_url: https://www.whitehouse.gov/presidential-actions/2025/03/immediate-measures-to-increase-american-mineral-production/
+    status: in_force
+    instrument_type_raw: "Permitting acceleration (executive order, statute)"
+    instrument_archetype: permitting_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: high, note: "The 2025 order adds copper to the critical-minerals definition."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 11126"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "IEA PAMS 7209", evidence: "Directs BLM and the Forest Service to maximise the efficiency of permitting and review for critical minerals; the 2025 order prioritises projects."}
+      legal_form: {value: executive_action, confidence: high, source: "IEA PAMS 11126", evidence: "Executive order (2025) plus IIJA provisions (statute)."}
+      coverage_band: {value: market_wide, confidence: medium, source: "IEA PAMS 11126"}
+      owner: {value: "National Energy Dominance Council; BLM; Forest Service", confidence: medium, source: "IEA PAMS 11126"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-ENERGY-ACT-2020-MINERALS
+    country: USA
+    policy_name: "Energy Act of 2020 critical-materials provisions (definitions, resource assessment, research)"
+    source_database: iea_pams
+    pams_ids: [7317]
+    source_url: https://www.congress.gov/116/bills/hr133/BILLS-116hr133enr.pdf
+    announcement_date: 2020-12-27
+    status: in_force
+    instrument_type_raw: "Statutory programme"
+    instrument_archetype: public_data_information
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 7317"}
+      targeted_constraints: {value: [public_data_gaps], confidence: medium, source: "IEA PAMS 7317"}
+      legal_form: {value: statute, confidence: high, source: "IEA PAMS 7317"}
+      owner: {value: "DOE; USGS", confidence: medium, source: "IEA PAMS 7317"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-NJ-SOLAR-DECOMMISSIONING
+    country: USA
+    policy_name: "New Jersey solar decommissioning and recycling law (S601) and Solar Panel Recycling Commission"
+    source_database: iea_pams
+    pams_ids: [10120]
+    source_url: https://legiscan.com/NJ/text/S601/id/2051478/New_Jersey-2018-S601-Chaptered.html
+    status: in_force
+    instrument_type_raw: "Subnational end-of-life requirement"
+    instrument_archetype: circularity_mandate
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Recovery, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 10120"}
+      targeted_constraints: {value: [end_of_life_circularity], confidence: high, source: "IEA PAMS 10120", evidence: "Owners must remove and recycle facilities at end of use; a commission studies recycling options."}
+      legal_form: {value: statute, confidence: high, source: "IEA PAMS 10120"}
+      materiality_stringency_band: {value: low, confidence: medium, source: "IEA PAMS 10120"}
+      coverage_band: {value: segment, confidence: high, source: "IEA PAMS 10120", evidence: "One state."}
+      owner: {value: "New Jersey Board of Public Utilities / Solar Panel Recycling Commission", confidence: medium, source: "IEA PAMS 10120"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-BATTERY-WORKFORCE
+    country: USA
+    policy_name: "DOE lithium-battery workforce initiative (2021 supply-chain review follow-up)"
+    source_database: iea_pams
+    pams_ids: [8241]
+    status: in_force
+    instrument_type_raw: "Workforce training programme"
+    instrument_archetype: workforce_skills
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 8241"}
+      targeted_constraints: {value: [state_capacity_workforce], confidence: high, source: "IEA PAMS 8241"}
+      legal_form: {value: executive_action, confidence: low, source: "IEA PAMS 8241"}
+      owner: {value: "US Department of Energy", confidence: medium, source: "IEA PAMS 8241"}
+    spillovers: []
     record_status: pilot_unreviewed

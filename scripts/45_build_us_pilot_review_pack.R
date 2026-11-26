@@ -11,7 +11,7 @@
 # and prints agreement by item (ips_compare_reviews).
 #
 # Usage:
-#   Rscript scripts/45_build_us_pilot_review_pack.R
+#   Rscript scripts/45_build_us_pilot_review_pack.R [--tag <label>]   (the tag is appended to the file name)
 #   Rscript scripts/45_build_us_pilot_review_pack.R --import <filled.xlsx>
 
 repo_root <- local({
@@ -39,17 +39,20 @@ REVIEW_STATUS_DEFAULT <- "unreviewed"
 EXPERT_COLS <- c("expert_score", "expert_comments", "disagreement_reason", "recommended_adjustment", "review_status", "reviewer", "reviewed_on")
 
 QUESTIONS <- data.frame(
-  question_id = c("Q1", "Q2", "Q3"),
+  question_id = c("Q1", "Q2", "Q3", "Q4"),
   question = c(
     "AD/CVD orders on transformers and aluminium wire and cable score as aimed at a constraint the Grid | Assembly and Grid | Components profiles do not weight (import price competition). Should those profiles weight import price competition?",
     "The deployment credit (48E/45Y) reaches Solar | Assembly only through demand pull, but every investment tax credit has fit 0 to demand creation ('creates no buyer'). Should deployment credits be a separate instrument type, or should the demand-pull fit depend on the stage a credit is applied at?",
-    "The Transmission Facilitation Program hits the wrong-maturity cap because Grid | Deployment is judged mature and anchor commitments fit only pre-commercial markets. Should maturity at Deployment be judged on the market (anchored merchant lines are new) rather than the technology?"),
+    "The Transmission Facilitation Program hits the wrong-maturity cap because Grid | Deployment is judged mature and anchor commitments fit only pre-commercial markets. Should maturity at Deployment be judged on the market (anchored merchant lines are new) rather than the technology?",
+    "Interconnection rules (FERC small-generator procedures) are typed as market-design reform, which the matrix rates against market design (3) but not against network coordination (no rating, so unknown). As a result they supply Batteries | Deployment's market-design coverage but leave Solar | Deployment's network-coordination gateway at 0%. How should interconnection rules be rated?"),
   current_behaviour = c("AD/CVD orders on these products get the 'no objective or constraint' cap (60) and add no coverage.",
                         "48E/45Y adds no coverage to Solar | Assembly demand creation.",
-                        "TFP is capped at 50 and its contribution scaled down."),
+                        "TFP is capped at 50 and its contribution scaled down.",
+                        "FERC interconnection adds 75% market-design coverage to Batteries | Deployment and none to the network-coordination gateway of Solar and Grid Deployment."),
   options = c("A: add import price competition to both profiles | B: keep as is | C: other",
               "A: separate deployment-credit type | B: stage-dependent fit | C: keep as is | D: other",
-              "A: judge Deployment maturity on the market | B: keep technology maturity | C: rate the anchor commitment differently | D: other"),
+              "A: judge Deployment maturity on the market | B: keep technology maturity | C: rate the anchor commitment differently | D: other",
+              "A: rate market-design reform against network coordination (value?) | B: a separate interconnection-rule instrument type | C: keep as is | D: other"),
   expert_answer = NA_character_, expert_comments = NA_character_, reviewer = NA_character_, stringsAsFactors = FALSE)
 
 # ---- Import -----------------------------------------------------------------------------------------------------
@@ -99,7 +102,7 @@ ctx_cell <- function(r) {
 }
 ctx_policy <- function(r) {
   cl <- cell_of(r); sc <- cl$policy_scores[[r$policy_id]]; rc <- rec[[r$policy_id]]
-  data.frame(policy_name = rc$policy_name, instrument = sc$instrument_archetype, sources = paste(c(rc$source_ids, if (length(rc$nipo_ids)) sprintf("NIPO x%d", length(rc$nipo_ids))), collapse = ", "),
+  data.frame(policy_name = rc$policy_name, instrument = sc$instrument_archetype, sources = paste(c(rc$source_ids, if (length(rc$nipo_ids)) sprintf("NIPO x%d", length(rc$nipo_ids)), if (length(rc$pams_ids)) sprintf("IEA PAMS x%d", length(rc$pams_ids))), collapse = ", "),
              caps = paste(sc$caps_triggered$label, collapse = "; "), completeness = fmt(sc$completeness, 2), confidence = sc$confidence,
              display_status = sc$display_status, stringsAsFactors = FALSE)
 }
@@ -126,7 +129,7 @@ guide <- data.frame(Guide = c(
   "Disagreement reasons point at what to change: wrong_constraint_mapping, wrong_need_weight, wrong_fit_matrix_value, wrong_maturity, wrong_materiality_threshold, wrong_evidence, missing_evidence, aggregation_rule, cap_rule, other.",
   "Questions: three method choices the pilot results put in doubt. Answer with an option letter and a comment.",
   "Leave rows you do not review as 'unreviewed'. Do not edit review_id or the algorithm columns; the import matches rows on review_id.",
-  "Sources: records cite policy_evidence.csv ids, GTA NIPO entries, adcvd_orders.csv or statute (data/reference/industrial_policy/us_pilot/records.yml).",
+  "Sources: records cite policy_evidence.csv ids, GTA NIPO entries, IEA PAMS records, adcvd_orders.csv or statute (data/reference/industrial_policy/us_pilot/records.yml).",
   "Return the filled workbook; it is imported with: Rscript scripts/45_build_us_pilot_review_pack.R --import <file.xlsx>"),
   stringsAsFactors = FALSE)
 
@@ -139,11 +142,13 @@ csv_dir <- file.path(out_dir, sprintf("review_pack_%s_sheets", version))
 dir.create(csv_dir, showWarnings = FALSE)
 wcsv <- function(x, nm) utils::write.csv(x, file.path(csv_dir, paste0(nm, ".csv")), row.names = FALSE, na = "", fileEncoding = "UTF-8")
 wcsv(guide, "Guide"); for (nm in names(sheets)) wcsv(sheets[[nm]], nm); wcsv(QUESTIONS, "Questions"); wcsv(lists, "Lists")
-xf <- file.path(out_dir, sprintf("review_pack_%s.xlsx", version))
+tag <- if ("--tag" %in% args) paste0("_", args[which(args == "--tag") + 1L]) else ""
+xf <- file.path(out_dir, sprintf("review_pack_%s%s.xlsx", version, tag))
+if (file.exists(xf) && !file.remove(xf)) stop(xf, " is open (close it in Excel) or read-only; or build under another name with --tag.")
 py <- Sys.getenv("OPSI_PYTHON", "python")
 st <- system2(py, c(shQuote(file.path(repo_root, "scripts", "utils", "ips_write_review_xlsx.py")), shQuote(csv_dir), shQuote(xf)))
 if (!identical(st, 0L)) stop("Writing the workbook failed (python with openpyxl is required; set OPSI_PYTHON).")
 flat <- do.call(rbind, lapply(names(sheets), function(nm) sheets[[nm]][, c(IPS_REVIEW_COLUMNS, "sample_reason")]))
-utils::write.csv(flat, file.path(out_dir, sprintf("review_pack_%s.csv", version)), row.names = FALSE, na = "")
+utils::write.csv(flat, file.path(out_dir, sprintf("review_pack_%s%s.csv", version, tag)), row.names = FALSE, na = "")
 message(sprintf("Review pack: %d cells, %d policies, %d sub-scores (of %d template rows) -> %s",
                 nrow(sheets$Cells), nrow(sheets$Policies), nrow(sheets$`Sub-scores`), nrow(tpl), xf))

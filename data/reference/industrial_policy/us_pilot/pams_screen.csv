@@ -1,0 +1,193 @@
+policy_id,decision,record_id,reason
+12,excluded,,"Generic R&D, education or private programme not specific to the cell"
+52,programme,US-RGGI,
+329,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+372,excluded,,"Energy-efficiency obligation; not grid, solar or storage deployment"
+470,programme,US-DOE-STORAGE-RDD,
+554,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+556,programme,US-STATE-RPS,
+609,excluded,,Umbrella statute; its instruments are recorded separately
+648,programme,US-PURPA,
+724,programme,US-FED-TRANSMISSION-SITING,
+832,excluded,,"Energy-efficiency obligation; not grid, solar or storage deployment"
+834,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+859,programme,US-RURAL-TRIBAL-ENERGY-FINANCE,
+914,excluded,,"Energy-efficiency obligation; not grid, solar or storage deployment"
+955,excluded,,"Other technology (hydrogen, biofuels, bioenergy, aviation, diesel, hydropower, offshore wind, industrial CHP, semiconductors, rare earths)"
+957,excluded,,Umbrella statute; its instruments are recorded separately
+980,excluded,,"Energy-efficiency obligation; not grid, solar or storage deployment"
+1029,excluded,,Programme-level loan office entry; project loans are recorded in the DOE loan records
+1090,excluded,,"Other technology (hydrogen, biofuels, bioenergy, aviation, diesel, hydropower, offshore wind, industrial CHP, semiconductors, rare earths)"
+1147,excluded,,"Energy-efficiency obligation; not grid, solar or storage deployment"
+1169,programme,US-48E45Y-SOLAR,
+1171,excluded,,"Energy-efficiency obligation; not grid, solar or storage deployment"
+1262,excluded,,"Energy-efficiency obligation; not grid, solar or storage deployment"
+1319,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+1385,programme,US-RURAL-TRIBAL-ENERGY-FINANCE,
+1413,excluded,,Building energy code; not a solar or storage deployment instrument
+1450,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+1601,programme,US-RURAL-TRIBAL-ENERGY-FINANCE,
+2041,programme,US-RURAL-TRIBAL-ENERGY-FINANCE,
+2065,programme,US-48E45Y-SOLAR,
+2067,programme,US-STATE-RPS,
+2098,programme,US-STATE-RPS,
+2099,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+2105,programme,US-STATE-RPS,
+2112,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+2136,programme,US-STATE-RPS,
+2137,programme,US-STATE-RPS,
+2192,programme,US-CA-SGIP,
+2520,excluded,,"Other technology (hydrogen, biofuels, bioenergy, aviation, diesel, hydropower, offshore wind, industrial CHP, semiconductors, rare earths)"
+2594,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+2605,excluded,,Residential clean energy credit (25D and predecessor): terminated for expenditures after 2025 by P.L. 119-21 (verify)
+2862,programme,US-DOE-SETO-RDD,
+2865,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+2867,programme,US-FERC-INTERCONNECTION,
+3325,excluded,,"Voluntary recognition programme or description of a business model, not an instrument"
+3326,excluded,,"Other technology (hydrogen, biofuels, bioenergy, aviation, diesel, hydropower, offshore wind, industrial CHP, semiconductors, rare earths)"
+3327,programme,US-FED-ENERGY-PERMITTING,
+3787,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+3790,programme,US-DOE-SETO-RDD,
+3791,excluded,,"Other technology (hydrogen, biofuels, bioenergy, aviation, diesel, hydropower, offshore wind, industrial CHP, semiconductors, rare earths)"
+3794,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+3795,excluded,,Electric vehicles or charging; not a pilot cell
+4330,excluded,,Building energy code; not a solar or storage deployment instrument
+4338,excluded,,Building energy code; not a solar or storage deployment instrument
+4351,excluded,,Building energy code; not a solar or storage deployment instrument
+4352,excluded,,Building energy code; not a solar or storage deployment instrument
+4369,excluded,,Building energy code; not a solar or storage deployment instrument
+4376,excluded,,Building energy code; not a solar or storage deployment instrument
+4379,excluded,,Building energy code; not a solar or storage deployment instrument
+4381,excluded,,Building energy code; not a solar or storage deployment instrument
+4383,excluded,,Building energy code; not a solar or storage deployment instrument
+4384,excluded,,Building energy code; not a solar or storage deployment instrument
+4387,excluded,,Building energy code; not a solar or storage deployment instrument
+4390,excluded,,Building energy code; not a solar or storage deployment instrument
+4391,excluded,,Building energy code; not a solar or storage deployment instrument
+4394,excluded,,Building energy code; not a solar or storage deployment instrument
+4395,excluded,,Building energy code; not a solar or storage deployment instrument
+4400,excluded,,Building energy code; not a solar or storage deployment instrument
+4402,excluded,,Building energy code; not a solar or storage deployment instrument
+4404,excluded,,Building energy code; not a solar or storage deployment instrument
+4405,excluded,,Building energy code; not a solar or storage deployment instrument
+4409,excluded,,Building energy code; not a solar or storage deployment instrument
+5075,excluded,,"Energy-efficiency obligation; not grid, solar or storage deployment"
+5224,excluded,,"Keyword false positive: oil, gas or air-quality permits and rules"
+5226,excluded,,"Keyword false positive: oil, gas or air-quality permits and rules"
+5228,excluded,,"Keyword false positive: oil, gas or air-quality permits and rules"
+5229,excluded,,"Keyword false positive: oil, gas or air-quality permits and rules"
+5238,excluded,,"Keyword false positive: oil, gas or air-quality permits and rules"
+5239,excluded,,"Keyword false positive: oil, gas or air-quality permits and rules"
+5240,excluded,,"Keyword false positive: oil, gas or air-quality permits and rules"
+5294,excluded,,Building energy code; not a solar or storage deployment instrument
+5299,excluded,,Building energy code; not a solar or storage deployment instrument
+5318,programme,US-48E45Y-SOLAR,
+5381,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+5382,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+5587,excluded,,"Keyword false positive: oil, gas or air-quality permits and rules"
+5855,excluded,,"Other technology (hydrogen, biofuels, bioenergy, aviation, diesel, hydropower, offshore wind, industrial CHP, semiconductors, rare earths)"
+6011,programme,US-DOE-SETO-RDD,
+6095,excluded,,"Generic R&D, education or private programme not specific to the cell"
+6160,excluded,,"Review, report, plan or action list implemented through instruments recorded elsewhere"
+6177,programme,US-DOE-STORAGE-RDD,
+6180,excluded,,"Generic R&D, education or private programme not specific to the cell"
+6223,excluded,,"Keyword false positive: oil, gas or air-quality permits and rules"
+6230,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+6231,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+6251,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+6267,programme,US-DOE-SETO-RDD,
+6298,excluded,,"Keyword false positive: oil, gas or air-quality permits and rules"
+6337,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+6416,programme,US-SOLSMART,
+6418,programme,US-FED-TRANSMISSION-LOANS,
+6460,excluded,,"Keyword false positive: oil, gas or air-quality permits and rules"
+6544,excluded,,"Review, report, plan or action list implemented through instruments recorded elsewhere"
+6694,programme,US-DOE-STORAGE-RDD,
+6695,excluded,,"Generic R&D, education or private programme not specific to the cell"
+6696,programme,US-DOE-STORAGE-RDD,
+6697,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+6805,excluded,,"Other technology (hydrogen, biofuels, bioenergy, aviation, diesel, hydropower, offshore wind, industrial CHP, semiconductors, rare earths)"
+6829,excluded,,"Generic R&D, education or private programme not specific to the cell"
+6934,programme,US-GRIP,
+6935,programme,US-DOE-GRID-RDD,
+6979,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+6998,excluded,,Electric vehicles or charging; not a pilot cell
+7008,excluded,,"Other technology (hydrogen, biofuels, bioenergy, aviation, diesel, hydropower, offshore wind, industrial CHP, semiconductors, rare earths)"
+7016,excluded,,Electric vehicles or charging; not a pilot cell
+7063,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+7066,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+7070,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+7072,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+7073,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+7086,programme,US-DOE-SETO-RDD,
+7169,excluded,,"Keyword false positive: oil, gas or air-quality permits and rules"
+7178,programme,US-MINERALS-PERMITTING,
+7179,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+7203,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+7209,programme,US-MINERALS-PERMITTING,
+7228,excluded,,"Other technology (hydrogen, biofuels, bioenergy, aviation, diesel, hydropower, offshore wind, industrial CHP, semiconductors, rare earths)"
+7317,programme,US-ENERGY-ACT-2020-MINERALS,
+7339,programme,US-DPA-DETERMINATIONS,
+7348,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+7365,programme,US-48E45Y-SOLAR,
+7371,excluded,,"Other technology (hydrogen, biofuels, bioenergy, aviation, diesel, hydropower, offshore wind, industrial CHP, semiconductors, rare earths)"
+7375,excluded,,Residential clean energy credit (25D and predecessor): terminated for expenditures after 2025 by P.L. 119-21 (verify)
+7379,excluded,,Electric vehicles or charging; not a pilot cell
+7383,programme,US-48C-ALLOCATIONS,
+7384,programme,US-45X-BATT,
+7385,programme,US-48E45Y-SOLAR,
+7386,programme,US-48E-STORAGE,
+7387,programme,US-48E45Y-SOLAR,
+7389,programme,US-RURAL-TRIBAL-ENERGY-FINANCE,
+7407,programme,US-FED-TRANSMISSION-SITING,
+7408,programme,US-IRA-TRANSMISSION-PLANNING,
+7527,programme,US-RURAL-TRIBAL-ENERGY-FINANCE,
+7553,excluded,,"Other technology (hydrogen, biofuels, bioenergy, aviation, diesel, hydropower, offshore wind, industrial CHP, semiconductors, rare earths)"
+7688,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+7692,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+7825,programme,US-STATE-RPS,
+7835,excluded,,"Review, report, plan or action list implemented through instruments recorded elsewhere"
+7839,excluded,,"Keyword false positive: oil, gas or air-quality permits and rules"
+8210,excluded,,"Voluntary recognition programme or description of a business model, not an instrument"
+8241,programme,US-DOE-BATTERY-WORKFORCE,
+8250,excluded,,"Other technology (hydrogen, biofuels, bioenergy, aviation, diesel, hydropower, offshore wind, industrial CHP, semiconductors, rare earths)"
+8320,programme,US-BIL-BATTERY-GRANTS,
+8344,programme,US-FED-ENERGY-PERMITTING,
+8349,excluded,,"Review, report, plan or action list implemented through instruments recorded elsewhere"
+8350,programme,US-FED-ENERGY-PERMITTING,
+8371,programme,US-FED-ENERGY-PERMITTING,
+8597,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+8624,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+8625,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+8627,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+8628,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+8629,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+8630,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+8631,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+8632,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+8634,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+8635,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+8637,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+8813,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+8902,excluded,,General tariff schedule revision; not a targeted measure
+8963,excluded,,"Other technology (hydrogen, biofuels, bioenergy, aviation, diesel, hydropower, offshore wind, industrial CHP, semiconductors, rare earths)"
+9113,excluded,,General investment screening; not specific to the cell
+9620,excluded,,"Keyword false positive: oil, gas or air-quality permits and rules"
+9763,programme,US-48E45Y-SOLAR,
+9765,programme,US-DOE-STORAGE-RDD,
+9767,programme,US-DOE-GRID-RDD,
+9771,excluded,,Electric vehicles or charging; not a pilot cell
+10120,programme,US-NJ-SOLAR-DECOMMISSIONING,
+10177,programme,US-BIL-BATTERY-GRANTS,
+10180,excluded,,Covered electronic devices exclude lithium-ion batteries
+10244,excluded,,Umbrella statute; its instruments are recorded separately
+11020,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
+11126,programme,US-MINERALS-PERMITTING,
+11379,programme,US-DOE-STORAGE-RDD,
+11393,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+11395,programme,US-DOE-STORAGE-RDD,
+11440,excluded,,Programme-level loan office entry; project loans are recorded in the DOE loan records
+11446,programme,US-DOE-STORAGE-RDD,
+11466,programme,US-DOE-GRID-RDD,
+11779,excluded,,"Other technology (hydrogen, biofuels, bioenergy, aviation, diesel, hydropower, offshore wind, industrial CHP, semiconductors, rare earths)"
+12454,excluded,,"Trade agreement, international partnership or list; partnerships are scored by the partnership framework"
