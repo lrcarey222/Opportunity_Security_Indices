@@ -1,4 +1,4 @@
-"""EU-level screen shared by the France and Germany sets (scripts/utils/ips_fra_screen.py, ips_deu_screen.py).
+"""EU-level screen shared by the member-state sets (scripts/utils/ips_fra_screen.py, ips_deu_screen.py, ips_ita_screen.py).
 
 GTA NIPO codes EU measures as implemented by "EUU" (2,059 entries linked to the 11 technologies in the October 2026
 extract, most repeated once per member state) and IEA PAMS lists EU policies under "European Union" (129 candidates).
@@ -21,6 +21,7 @@ def eu_nipo(country):
         s.fold_title("EU-INNOVATION-FUND", r"^Germany: .*Innovation Fund")
         s.fold_title("DEU-VULCAN-LITHIUM", r"^Germany: .*Vulcan Energy")
         s.excl_title("EU Horizon Europe grant to a German firm outside the 11 technologies (aero-engines, truck R&D)", r"^Germany: .*Horizon Europe")
+    s.fold_title("EU-INNOVATION-FUND", r"^" + country + r": .*Innovation Fund")
     s.excl_title("EU grant or loan to a project in another member state; counts for that country, not this one",
                  r"^(?!EU:)(?!" + country + r":)[^:]{3,120}: ")
     # EU-wide instruments

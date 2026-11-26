@@ -1,0 +1,176 @@
+entry_id,decision,record_id,reason
+13760,programme,IND-ADCVD-MET-COKE,
+13891,programme,IND-LOCAL-CONTENT-POWER,
+14836,programme,IND-LOCAL-CONTENT-POWER,
+16882,excluded,,"Not one of the 11 technologies or a general measure (biofuels, input-output norms, fuel surcharge, dredges, small hydro, coal-import monitoring, general export incentives, line of credit abroad)"
+18291,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (USB drives, fluoroelastomers, PVC, zeolite, measuring tapes)"
+18366,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (USB drives, fluoroelastomers, PVC, zeolite, measuring tapes)"
+18419,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+18505,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (USB drives, fluoroelastomers, PVC, zeolite, measuring tapes)"
+18614,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (USB drives, fluoroelastomers, PVC, zeolite, measuring tapes)"
+19077,programme,IND-MINERAL-EXPORT-CONTROLS,
+19129,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+19407,programme,IND-ADCVD-CLEAN-TECH-INPUTS,
+20487,programme,IND-ADCVD-PIPES,
+20633,programme,IND-LOCAL-CONTENT-POWER,
+20634,programme,IND-LOCAL-CONTENT-POWER,
+55798,programme,IND-LOCAL-CONTENT-POWER,
+55816,programme,IND-LOCAL-CONTENT-POWER,
+56309,programme,IND-MINERAL-EXPORT-CONTROLS,
+57675,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+60136,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (USB drives, fluoroelastomers, PVC, zeolite, measuring tapes)"
+60144,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (USB drives, fluoroelastomers, PVC, zeolite, measuring tapes)"
+60737,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+62569,programme,IND-MINERAL-EXPORT-CONTROLS,
+63099,programme,IND-ADCVD-CLEAN-TECH-INPUTS,
+63100,programme,IND-ADCVD-PIPES,
+70959,programme,IND-EV-PMP-TARIFFS,
+70975,programme,IND-EV-PMP-TARIFFS,
+77961,programme,IND-LOCAL-CONTENT-POWER,
+79597,excluded,,Defence procurement or import ban
+79949,programme,IND-ADCVD-CLEAN-TECH-INPUTS,
+80494,programme,IND-ADCVD-CLEAN-TECH-INPUTS,
+81088,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+81281,programme,IND-ADCVD-CLEAN-TECH-INPUTS,
+84033,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+84167,excluded,,"Not one of the 11 technologies or a general measure (biofuels, input-output norms, fuel surcharge, dredges, small hydro, coal-import monitoring, general export incentives, line of credit abroad)"
+84198,excluded,,Defence procurement or import ban
+84933,programme,IND-EV-PMP-TARIFFS,
+85503,programme,IND-PLI-SOLAR,
+85513,programme,IND-PLI-SOLAR,
+98770,programme,IND-STATE-EV-POLICIES,
+98772,programme,IND-STATE-EV-POLICIES,
+98949,programme,IND-LOCAL-CONTENT-POWER,
+100438,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+100442,excluded,,"Not one of the 11 technologies or a general measure (biofuels, input-output norms, fuel surcharge, dredges, small hydro, coal-import monitoring, general export incentives, line of credit abroad)"
+100450,programme,IND-BCD-SOLAR-POWER,
+100474,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+100546,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+100626,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+101103,programme,IND-ADCVD-PIPES,
+101130,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+101139,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+101140,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+101208,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+102030,excluded,,"Not one of the 11 technologies or a general measure (biofuels, input-output norms, fuel surcharge, dredges, small hydro, coal-import monitoring, general export incentives, line of credit abroad)"
+103828,excluded,,"Not one of the 11 technologies or a general measure (biofuels, input-output norms, fuel surcharge, dredges, small hydro, coal-import monitoring, general export incentives, line of credit abroad)"
+103829,excluded,,"Not one of the 11 technologies or a general measure (biofuels, input-output norms, fuel surcharge, dredges, small hydro, coal-import monitoring, general export incentives, line of credit abroad)"
+108838,programme,IND-PLI-SOLAR,
+108839,programme,IND-PLI-SOLAR,
+111245,programme,IND-BCD-SOLAR-POWER,
+111508,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+111600,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+112047,programme,IND-COMMERCIAL-COAL-MINING,
+115825,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+116337,programme,IND-EV-CHARGING,
+119741,programme,IND-PM-EDRIVE,
+120766,excluded,,Defence procurement or import ban
+120932,programme,IND-BCD-SOLAR-POWER,
+121000,programme,IND-ADCVD-CLEAN-TECH-INPUTS,
+121014,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+121252,excluded,,Budget allocation entry; its schemes are recorded separately
+121329,programme,IND-STATE-EV-POLICIES,
+129466,programme,IND-ADCVD-CLEAN-TECH-INPUTS,
+131163,programme,IND-PLI-SOLAR,
+131164,programme,IND-PLI-SOLAR,
+131165,programme,IND-PLI-SOLAR,
+131166,programme,IND-PLI-SOLAR,
+131167,programme,IND-PLI-SOLAR,
+131168,programme,IND-PLI-SOLAR,
+131169,programme,IND-PLI-SOLAR,
+131170,programme,IND-PLI-SOLAR,
+133161,excluded,,"Not one of the 11 technologies or a general measure (biofuels, input-output norms, fuel surcharge, dredges, small hydro, coal-import monitoring, general export incentives, line of credit abroad)"
+133164,excluded,,"Not one of the 11 technologies or a general measure (biofuels, input-output norms, fuel surcharge, dredges, small hydro, coal-import monitoring, general export incentives, line of credit abroad)"
+133648,excluded,,"Not one of the 11 technologies or a general measure (biofuels, input-output norms, fuel surcharge, dredges, small hydro, coal-import monitoring, general export incentives, line of credit abroad)"
+133649,excluded,,"Not one of the 11 technologies or a general measure (biofuels, input-output norms, fuel surcharge, dredges, small hydro, coal-import monitoring, general export incentives, line of credit abroad)"
+133812,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+133815,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+133816,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+133818,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+134270,programme,IND-SPMEPCI,
+134348,programme,IND-SPMEPCI,
+134575,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+134576,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+134758,excluded,,"Not one of the 11 technologies or a general measure (biofuels, input-output norms, fuel surcharge, dredges, small hydro, coal-import monitoring, general export incentives, line of credit abroad)"
+135545,excluded,,Budget allocation entry; its schemes are recorded separately
+136714,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+136722,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+136746,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+138053,excluded,,Budget allocation entry; its schemes are recorded separately
+138668,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+138713,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+139387,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+139410,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+139951,excluded,,Defence procurement or import ban
+139952,excluded,,Defence procurement or import ban
+140280,programme,IND-ADCVD-CLEAN-TECH-INPUTS,
+141225,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+141298,programme,IND-LOCAL-CONTENT-POWER,
+141408,programme,IND-LOCAL-CONTENT-POWER,
+142744,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+143027,programme,IND-BATTERY-INPUT-DUTY,
+143043,excluded,,Budget allocation entry; its schemes are recorded separately
+143045,excluded,,Budget allocation entry; its schemes are recorded separately
+144194,programme,IND-ECMS,
+144947,programme,IND-ADCVD-CLEAN-TECH-INPUTS,
+145026,programme,IND-ECMS,
+146581,excluded,,Defence procurement or import ban
+148433,programme,IND-LOCAL-CONTENT-POWER,
+148461,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+149365,programme,IND-ADCVD-MET-COKE,
+149839,programme,IND-LOCAL-CONTENT-POWER,
+150191,programme,IND-ECMS,
+150957,programme,IND-REPM-SCHEME,
+150958,programme,IND-REPM-SCHEME,
+151743,programme,IND-PLI-AUTO,
+151744,programme,IND-PLI-AUTO,
+151745,programme,IND-PLI-AUTO,
+151746,programme,IND-PLI-AUTO,
+151747,programme,IND-PLI-AUTO,
+151748,programme,IND-PLI-AUTO,
+151749,programme,IND-PLI-AUTO,
+152384,programme,IND-BCD-SOLAR-POWER,
+152490,excluded,,"Electronics phased manufacturing, laptops, tablets or general customs changes; not these cells"
+152537,excluded,,Budget allocation entry; its schemes are recorded separately
+152544,excluded,,Budget allocation entry; its schemes are recorded separately
+153517,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+153704,excluded,,"Not one of the 11 technologies or a general measure (biofuels, input-output norms, fuel surcharge, dredges, small hydro, coal-import monitoring, general export incentives, line of credit abroad)"
+154036,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+154237,programme,IND-LOCAL-CONTENT-POWER,
+154622,programme,IND-MINERAL-EXPORT-CONTROLS,
+154780,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+155063,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+155064,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+155305,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+155306,excluded,,"Semiconductor programme (India Semiconductor Mission, state semiconductor policies)"
+155359,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+155361,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+155723,excluded,,Railway line and works procurement with local-content preference; not these cells
+155724,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+155758,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+155804,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+155984,programme,IND-LOCAL-CONTENT-POWER,
+156070,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+156072,programme,IND-LOCAL-CONTENT-POWER,
+156095,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+156694,excluded,,Defence procurement or import ban
+157414,programme,IND-BATTERY-INPUT-DUTY,
+157568,programme,IND-NIIF,
+158304,programme,IND-NIIF,
+158413,programme,IND-ADCVD-PIPES,
+159177,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+159179,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+159186,programme,IND-LOCAL-CONTENT-POWER,
+159251,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+159255,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+159265,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+159278,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+159302,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+159316,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+159515,excluded,,Railway line and works procurement with local-content preference; not these cells
+159519,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+159532,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+159533,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+159534,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+159650,excluded,,Railway or metro procurement local-content preference (rail electrification and civil works); not these cells
+159746,excluded,,Defence procurement or import ban

@@ -80,6 +80,26 @@
       "cells": 66,
       "mean_strength": 15.5,
       "methodology_version": "0.8.0"
+    },
+    {
+      "set": "ind",
+      "country": "IND",
+      "label": "India",
+      "file": "policy-strength-ind.json",
+      "records": 37,
+      "cells": 66,
+      "mean_strength": 16.9,
+      "methodology_version": "0.8.0"
+    },
+    {
+      "set": "ita",
+      "country": "ITA",
+      "label": "Italy",
+      "file": "policy-strength-ita.json",
+      "records": 51,
+      "cells": 66,
+      "mean_strength": 13.3,
+      "methodology_version": "0.8.0"
     }
   ]
 }
