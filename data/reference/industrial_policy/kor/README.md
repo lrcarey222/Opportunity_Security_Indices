@@ -1,4 +1,4 @@
-# Korea inputs: 11 headline technologies x six stages (methodology 0.6.0; draft, unreviewed)
+# Korea inputs: 11 headline technologies x six stages (methodology 0.7.0; draft, unreviewed)
 
 | File | What it holds |
 |---|---|
@@ -17,3 +17,5 @@ Coverage is thinner than the US set (123 records after three passes), so cross-c
 `position_cp_ratio` and `position_export_ratio`, each relative to the cell leader) and `position_momentum`, written from the AIB strategic position table by
 `OPSI_IPS_NEED_TABLE=<stages>/data/processed/outputs/strategic_position_tbl.csv Rscript scripts/utils/ips_assign_positions.R kor`.
 Set `position_source` to `analyst` to override a cell; reruns keep overrides.
+
+**Demand base (since 0.7.0).** Producing cells carry `demand_base` (established / partial / blank) and `demand_base_rationale`: a draft call on whether buyers already exist, which reweights the global need profile (see the methodology, section 6).

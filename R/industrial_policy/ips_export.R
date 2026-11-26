@@ -36,6 +36,7 @@ ips_record_json <- function(r) list(
 ips_cell_json <- function(cell) list(
   country = cell$cell$country, tech = cell$cell$tech, stage = cell$cell$stage, maturity = cell$cell$maturity,
   maturity_confidence = cell$cell$maturity_confidence, competitive_position = cell$cell$competitive_position,
+  demand_base = cell$cell$demand_base,
   objectives = ips_arr(cell$cell$objectives), status = cell$status,
   need = ips_df_records(cell$need), coverage = ips_df_records(cell$coverage), contributions = ips_df_records(cell$contributions),
   strongest = ips_df_records(cell$strongest), flags = ips_df_records(cell$flags), spillovers_in = ips_df_records(cell$spillovers_in),

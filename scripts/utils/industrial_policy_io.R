@@ -99,7 +99,9 @@ ips_read_contexts <- function(path, onto, need_table = NULL) {
   if (is.null(cx$competitive_position)) cx$competitive_position <- NA_character_
   bad <- setdiff(cx$competitive_position[!is.na(cx$competitive_position)], IPS_POSITION_IDS)
   if (length(bad)) stop("contexts use unknown competitive positions: ", paste(bad, collapse = ", "), call. = FALSE)
-  for (cl in c("position_source", "position_ratio", "position_momentum")) if (is.null(cx[[cl]])) cx[[cl]] <- NA
+  for (cl in c("position_source", "position_ratio", "position_momentum", "demand_base")) if (is.null(cx[[cl]])) cx[[cl]] <- NA
+  bad <- setdiff(cx$demand_base[!is.na(cx$demand_base)], c("established", "partial", "none"))
+  if (length(bad)) stop("contexts use unknown demand_base values: ", paste(bad, collapse = ", "), call. = FALSE)
   lapply(seq_len(nrow(cx)), function(i) {
     r <- cx[i, ]
     sn <- NA_real_; sn_src <- NA_character_
@@ -111,7 +113,11 @@ ips_read_contexts <- function(path, onto, need_table = NULL) {
          maturity_confidence = r$maturity_confidence, maturity_rationale = r$maturity_rationale,
          competitive_position = as.character(r$competitive_position), position_source = as.character(r$position_source),
          position_ratio = suppressWarnings(as.numeric(r$position_ratio)),
-         objectives = ips_split(r$objectives), need = ips_need_vector(onto, r$tech, r$stage, r$country),
+         demand_base = as.character(r$demand_base),
+         objectives = ips_split(r$objectives),
+         need = ips_adjust_need_for_demand(ips_need_vector(onto, r$tech, r$stage, r$country), as.character(r$demand_base), r$stage,
+                                           onto$methodology$demand_base,
+                                           position = as.character(r$competitive_position)),
          strategic_need = sn, strategic_need_source = sn_src)
   })
 }

@@ -8,7 +8,7 @@
 # methodology version: bump `methodology_version` below for an analytical change, then record it.
 # Historical outputs stay reproducible by checking out the commit of their version.
 
-methodology_version: "0.6.0"
+methodology_version: "0.7.0"
 
 # ---- The 100-point policy score: three pillars, thirteen sub-scores --------------------------------------
 # `evidence` names the record fields (or context fields) a sub-score reads. `rule` names the function in
@@ -192,6 +192,22 @@ competitive_position:
   # Additionality default for position- or both-basis instruments when the record gives none (low confidence,
   # flagged as a default): a leader is likely paid for what it would do anyway; a laggard or entrant is not.
   additionality_default: {leader: windfall, contender: partial, lagging: catalytic, absent: catalytic, declining: windfall}
+
+# ---- Demand base (since 0.7.0) --------------------------------------------------------------------------------
+# Need profiles are global, and most producing-stage profiles make demand creation the gateway: right where no one
+# yet buys the output, wrong where an established industry already does (Japanese and Korean carmakers, utilities and
+# shipyards buy batteries, transformers and gas equipment). Each producing cell's context carries `demand_base`:
+#   established  domestic or captive global buyers exist; demand is not binding, the cost gap is
+#   partial      some buyers exist but demand is thin or uncertain
+#   none / blank  the global profile applies unchanged
+# The adjustment scales demand creation's weight, gives the freed weight to the cost-gap constraints in the profile
+# (else to all others, pro rata). For `established`, demand creation stops being the gateway; the gateway moves to the
+# first cost-gap constraint present only for an industry that trails (position lagging or absent, or not set).
+demand_base:
+  stages: [Extraction, Refining, Components, Assembly]
+  demand_factor: {established: 0.25, partial: 0.6}
+  cost_gap_constraints: [import_price_competition, learning_curve_cost, high_capital_cost]
+  gateway_to_cost_gap_positions: [lagging, absent]
 
 # ---- Hard caps on the policy score (0-100) ----------------------------------------------------------------
 # A cap limits the final score; it never raises it. When several apply the lowest wins. `both_wrong`

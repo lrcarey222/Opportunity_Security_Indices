@@ -31,7 +31,7 @@ export function CellArchitecture({ cell, records, policyHref }: { cell: CellResu
             </div>
             <div className="text-xs text-paper-mute">
               Maturity: {cell.maturity ?? 'not set'} ({cell.maturity_confidence ?? '–'} confidence) · competitive position:{' '}
-              {cell.competitive_position ?? 'not applied'} · objectives: {cell.objectives.join(', ') || 'not set'}
+              {cell.competitive_position ?? 'not applied'} · demand base: {cell.demand_base ?? 'not set'} · objectives: {cell.objectives.join(', ') || 'not set'}
             </div>
           </div>
         </div>

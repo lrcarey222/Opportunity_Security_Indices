@@ -70,6 +70,14 @@ should be global competitiveness"):
 - G4. Newly rated pairs: price floor / CfD x counterparty risk 3, x capital cost 2, x market design 2;
   procurement x capital cost 1; strategic stockpile x Deployment stage 0 -> 1.
 
+## H. Methodology 0.7.0 proposal (2026-11-26), awaiting NEIS review
+
+- H1. Demand base per producing cell (established / partial / blank), raised by the project lead: Japan and Korea
+  have strong demand from existing industries, so demand creation is unlikely to be their gateway. Established
+  scales demand creation x 0.25 and moves the gateway to the cost gap; partial x 0.6. The US calls change two
+  NEIS-accepted pilot technologies: Electric Grid producing cells are established (utility backlogs) and Batteries
+  partial. Reviewers should confirm the calls in each `contexts.csv` (`demand_base`, `demand_base_rationale`).
+
 ## NEIS answers (2026-11-25), applied in methodology 0.3.0
 
 | Items | Answer | Applied as |

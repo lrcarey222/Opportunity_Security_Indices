@@ -1,4 +1,4 @@
-# Industrial Policy Strength: methodology (version 0.6.0, draft for NEIS review)
+# Industrial Policy Strength: methodology (version 0.7.0, draft for NEIS review)
 
 *Status: prototype. The architecture, ontology and scoring rules are built and tested; the matrices and need
 profiles are first drafts and every score shown in the prototype is illustrative. Nothing here has been
@@ -199,6 +199,16 @@ technology x stage cell as the HS6 master defines it (Grid | Refining is copper,
 materials, not GOES alone). They are drafts: the evidence is mostly US, and profiles are global unless a
 country-specific profile is added. Open choices are in `docs/industrial_policy_strength_decision_sheet.md`.
 
+**Demand base (since 0.7.0).** Most producing-stage profiles make demand creation the gateway. That holds where no
+one yet buys the output, not where an established industry already does: Japanese and Korean carmakers, utilities
+and shipyards buy batteries, transformers and gas equipment, so there the binding constraint is the cost gap with the
+frontier. Each producing cell (Extraction to Assembly) carries a `demand_base` call in its context: *established*
+scales demand creation's weight by 0.25, gives the freed weight to the cost-gap constraints in the profile (import
+price competition, learning-curve cost, capital cost) and drops demand creation as the gateway, moving it to the first
+cost-gap constraint only when the industry is lagging or absent (a leader or contender with buyers has no gateway); *partial* scales it
+by 0.6 and keeps the gateway; blank leaves the global profile unchanged. The calls are per country and technology
+with stage overrides (EV Assembly is partial in Japan and the US, where home EV demand is weak).
+
 ## 7. Missing data is not zero
 
 Every sub-score carries `score`, `max`, `observed_max`, `confidence`, `evidence`, `reasoning`, `missing_fields`
@@ -314,7 +324,7 @@ judgement. US policy is **not** ground truth: the pilot is for calibration and f
 
 ## 13. Methodology version
 
-`methodology_version` (now **0.6.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
+`methodology_version` (now **0.7.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
 in `config/industrial_policy/` is recorded per version in `versions.csv`; the build and the tests refuse to run
 when the files change without a recorded version, so ontology or matrix edits cannot silently alter outputs.
 Historical scores are reproduced by checking out the commit of their version.

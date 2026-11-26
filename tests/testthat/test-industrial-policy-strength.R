@@ -436,6 +436,27 @@ test_that("additionality defaults by position only when the record gives none, a
   expect_equal(rd$status, "unknown")
 })
 
+test_that("an established demand base moves the gateway off demand creation and keeps weights summing to 1", {
+  base <- ipt_need(demand_creation = 0.3, import_price_competition = 0.2, high_capital_cost = 0.2, state_capacity_workforce = 0.3)
+  base$gateway <- base$constraint_id == "demand_creation"
+  pr <- onto$methodology$demand_base
+  est <- ips_adjust_need_for_demand(base, "established", "Assembly", pr)
+  expect_equal(sum(est$weight), 1)
+  expect_equal(est$weight[est$constraint_id == "demand_creation"], 0.075)
+  expect_false(est$gateway[est$constraint_id == "demand_creation"])
+  expect_true(est$gateway[est$constraint_id == "import_price_competition"])
+  expect_equal(est$weight[est$constraint_id == "state_capacity_workforce"], 0.3)   # freed weight goes to cost-gap constraints
+  part <- ips_adjust_need_for_demand(base, "partial", "Assembly", pr)
+  expect_true(part$gateway[part$constraint_id == "demand_creation"])
+  expect_equal(sum(part$weight), 1)
+  expect_identical(ips_adjust_need_for_demand(base, "established", "Deployment", pr), base)
+  expect_identical(ips_adjust_need_for_demand(base, NA_character_, "Assembly", pr), base)
+  ctd <- ips_adjust_need_for_demand(base, "established", "Assembly", pr, position = "contender")
+  expect_false(any(ctd$gateway))                                  # a competitive industry with buyers has no gateway
+  lag <- ips_adjust_need_for_demand(base, "established", "Assembly", pr, position = "lagging")
+  expect_true(lag$gateway[lag$constraint_id == "import_price_competition"])
+})
+
 test_that("the review sample is deterministic and keeps cells, top contributors and capped scores", {
   need <- ipt_need(high_capital_cost = 0.5, demand_creation = 0.5)
   c1 <- ips_score_cell(ipt_ctx("Batteries", "Refining", "foak", need),

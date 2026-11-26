@@ -225,6 +225,31 @@ ips_need_vector <- function(onto, tech, stage, country = NA_character_) {
   rows[order(-rows$weight), c("profile_id", "constraint_id", "weight", "gateway", "rationale", "sources", "confidence", "review_status")]
 }
 
+# Adjust a need vector for the cell's demand base (methodology demand_base, since 0.7.0): demand creation's weight is
+# scaled, the freed weight goes to the cost-gap constraints present (else all others, pro rata). For an established
+# base demand creation stops being the gateway; the gateway moves to the first cost-gap constraint present only when
+# the industry trails the frontier (`position` lagging or absent, or not set): a leader or contender with buyers has none.
+ips_adjust_need_for_demand <- function(need, demand_base, stage, params, position = NA_character_) {
+  if (is.null(need) || is.null(params) || is.na(demand_base) || !nzchar(demand_base)) return(need)
+  f <- params$demand_factor[[demand_base]]
+  if (is.null(f) || !stage %in% unlist(params$stages) || !"demand_creation" %in% need$constraint_id) return(need)
+  i <- which(need$constraint_id == "demand_creation")
+  freed <- need$weight[i] * (1 - as.numeric(f))
+  need$weight[i] <- need$weight[i] * as.numeric(f)
+  cg <- intersect(unlist(params$cost_gap_constraints), need$constraint_id)
+  tgt <- if (length(cg)) need$constraint_id %in% cg else need$constraint_id != "demand_creation"
+  need$weight[tgt] <- need$weight[tgt] + freed * need$weight[tgt] / sum(need$weight[tgt])
+  if (identical(demand_base, "established") && isTRUE(need$gateway[i])) {
+    need$gateway[i] <- FALSE
+    behind <- is.na(position) || position %in% unlist(params$gateway_to_cost_gap_positions)
+    if (length(cg) && behind) need$gateway[need$constraint_id == cg[1]] <- TRUE
+  }
+  need$rationale[i] <- paste0(need$rationale[i], sprintf(" [Demand base %s: weight x %s (methodology 0.7.0).]", demand_base, f))
+  need$weight <- round(need$weight, 4)
+  j <- which.max(need$weight); need$weight[j] <- need$weight[j] + (1 - sum(need$weight))   # keep the sum exactly 1
+  need[order(-need$weight), , drop = FALSE]
+}
+
 # ---- Review queue ---------------------------------------------------------------------------------------------
 
 # What NEIS should look at before the pilot: null matrix cells, needs_review rows, need-profile constraints
