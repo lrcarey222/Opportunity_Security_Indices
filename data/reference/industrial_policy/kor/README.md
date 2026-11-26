@@ -3,7 +3,7 @@
 | File | What it holds |
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of Korea's capability, not the technology), confidence, rationale, objectives from the AIB strategic choice (`strategic_position_tbl`). Where Korea has no domestic production (minerals, oil, gas, coal), the capability is overseas equity and offtake and is called mature. |
-| `records.yml` | 33 policy records from GTA NIPO, IEA PAMS and statute ("verify" marks facts not in the repo's evidence). |
+| `records.yml` | 37 policy records from GTA NIPO, IEA PAMS and statute (4 added 2026-11-26 after the competitiveness-gap review) ("verify" marks facts not in the repo's evidence). |
 | `nipo_screen.csv` | All 58 Korea NIPO measures linked to these cells: 30 folded, 28 excluded (finance for plants abroad including the 2025 US investment fund, semiconductors, general tariff changes). |
 | `pams_screen.csv` | All 83 IEA PAMS candidates: 33 folded, 50 excluded (strategies, FTAs, efficiency measures, ended programmes). |
 
@@ -11,7 +11,7 @@ Rebuild the screens (extract with `OPSI_IPS_ISO3=KOR` / `OPSI_IPS_PAMS_COUNTRY=K
 `../us_pilot/README.md`), then `python scripts/utils/ips_kor_screen.py <nipo.csv> <pams.csv> data/reference/industrial_policy/kor`.
 Score with `Rscript scripts/44_build_industrial_policy_strength.R --set kor`; review pack `scripts/45_build_us_pilot_review_pack.R --set kor --tag kor`.
 
-Coverage is thinner than the US set (123 records after three passes), so cross-country comparisons are not yet like for like.
+Coverage is still thinner than the US set (123 records), so cross-country comparisons are not yet like for like.
 
 **Competitive position (since 0.6.0).** `contexts.csv` also carries `competitive_position`, `position_source`, `position_ratio` (mean of
 `position_cp_ratio` and `position_export_ratio`, each relative to the cell leader) and `position_momentum`, written from the AIB strategic position table by

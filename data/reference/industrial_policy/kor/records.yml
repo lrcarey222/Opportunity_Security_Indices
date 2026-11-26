@@ -24,7 +24,8 @@ records:
     mappings:
       - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
       - {tech: Batteries, stage: Components, reach: direct, confidence: high, note: "Cathodes and other key materials are designated technologies (verify)."}
-      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: high, note: "Lithium, nickel, cobalt and manganese material processing designated national strategic technology in 2025."}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
       - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high}
       - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium, note: "EV drive and battery systems designated (verify)."}
       - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: low, note: "Hydrogen designated in 2023 (verify)."}
@@ -59,6 +60,7 @@ records:
       - {tech: Batteries, stage: Extraction, reach: direct, confidence: low, note: "Mineral projects (verify which)."}
       - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: low}
       - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium, note: "LS Cable."}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: low}
       - {tech: Solar, stage: Components, reach: direct, confidence: low}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "GTA NIPO"}
@@ -470,6 +472,7 @@ records:
     financial_value_usd: 1.683e+08
     mappings:
       - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: medium, note: "Cable is also a grid component in the six-stage basket."}
       - {tech: Wind, stage: Components, reach: indirect, confidence: low, note: "Array and export cables for offshore wind."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "GTA NIPO"}
@@ -824,5 +827,120 @@ records:
       legal_form: {value: budget_appropriation, confidence: high, source: "IEA PAMS 11862"}
       coverage_band: {value: segment, confidence: medium, source: "IEA PAMS 11862"}
       owner: {value: "MOTIE / MOLIT", confidence: high, source: "IEA PAMS 11862"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+# ---- Added 2026-11-26 after the competitiveness-gap review (web-checked) -----------------------------------------------
+
+  - policy_id: KOR-SUPPLY-CHAIN-STABILIZATION-FUND
+    country: KOR
+    policy_name: "Supply Chain Stabilization Fund (KEXIM, under the 2024 Supply Chain Stabilization Support Act): KRW 10tn in 2025 for batteries, critical minerals and other strategic sectors, with loan benefits for firms that buy core materials at home"
+    source_database: statute
+    source_ids: ["Supply Chain Stabilization Support Act", "IEA PAMS 31699"]
+    source_url: https://www.iea.org/policies/31699-lifecycle-financial-support-direction-for-supply-chain-stabilization
+    announcement_date: 2024-09-05
+    status: in_force
+    instrument_type_raw: "State-guaranteed policy fund"
+    instrument_archetype: concessional_loan
+    stated_objectives: [security, competitiveness]
+    financial_value_usd: 6.8e+09
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: high, note: "Precursor, lithium and graphite supply; about KRW 1tn of loan benefits for domestic sourcing of core materials."}
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium, note: "Overseas mineral stakes; a KRW 250bn minerals and energy fund (2025)."}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium, note: "Cathode makers buying domestic materials."}
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: medium, note: "Lithium, nickel and cobalt recovery from spent batteries."}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Components, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Supply Chain Stabilization Support Act"}
+      targeted_constraints: {value: [high_capital_cost, import_dependence], confidence: high, source: "Supply Chain Stabilization Support Act"}
+      legal_form: {value: statute, confidence: high, source: "Supply Chain Stabilization Support Act"}
+      reversal_risk: {value: low, confidence: medium, source: analyst, evidence: "Doubled from KRW 5tn (2024) to 10tn (2025) with a state guarantee."}
+      coverage_band: {value: majority, confidence: medium, source: "Supply Chain Stabilization Support Act"}
+      owner: {value: "KEXIM / MOEF", confidence: high, source: "Supply Chain Stabilization Support Act"}
+      conditionality: {value: performance_linked, confidence: low, source: "Supply Chain Stabilization Support Act", evidence: "Better terms tied to domestic sourcing of core materials."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: KOR-STRATEGIC-INDUSTRY-ACT
+    country: KOR
+    policy_name: "National Advanced Strategic Industry Act (2022): designated battery specialised complexes (Cheongju, Pohang, Ulsan, Saemangeum, 2023) with infrastructure, fast permits, utilities and R&D support"
+    source_database: statute
+    source_ids: ["National Advanced Strategic Industry Act"]
+    source_url: https://www.asiae.co.kr/en/article/2023072106283640353
+    announcement_date: 2023-07-20
+    status: in_force
+    instrument_type_raw: "Specialised industrial complexes"
+    instrument_archetype: supplier_development_cluster
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Batteries, stage: Components, reach: direct, confidence: high, note: "Pohang cathode-material cluster."}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Saemangeum key-mineral processing."}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium, note: "Cheongju and Ulsan cell clusters."}
+      - {tech: Electric Vehicles, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "National Advanced Strategic Industry Act"}
+      targeted_constraints: {value: [land_permits_consent, network_coordination, state_capacity_workforce, high_capital_cost], confidence: medium, source: "National Advanced Strategic Industry Act"}
+      legal_form: {value: statute, confidence: high, source: "National Advanced Strategic Industry Act"}
+      duration_years: {value: 10, confidence: medium, source: "National Advanced Strategic Industry Act"}
+      coverage_band: {value: majority, confidence: medium, source: analyst, evidence: "Industry planned KRW 30tn of investment in the complexes by 2030."}
+      owner: {value: "MOTIE and local governments", confidence: high, source: "National Advanced Strategic Industry Act"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: KOR-DOMESTIC-PRODUCTION-TAX-CREDIT
+    country: KOR
+    policy_name: "Proposed domestic production tax credit ('Korean IRA', 2026 tax reform proposal): per-unit credit from 2027 for batteries, solar, wind, core materials and chips made in Korea; EVs excluded"
+    source_database: statute
+    source_ids: ["2026 tax reform proposal"]
+    source_url: https://www.koreajoongangdaily.com/korea/make-it-here-pay-less-tax-govt-unveils-production-credit-for-chips-batteries/12805902
+    announcement_date: 2026-08-03
+    implementation_date: 2027-01-01
+    status: proposed
+    instrument_type_raw: "Production tax credit (proposed)"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Components, reach: direct, confidence: low}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Wind, stage: Components, reach: direct, confidence: low}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "2026 tax reform proposal"}
+      targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: "2026 tax reform proposal"}
+      legal_form: {value: strategy_or_announcement, confidence: high, source: "2026 tax reform proposal", evidence: "Proposal; eligible items to be set in the February 2027 enforcement decree. Not refundable; carry-forward 10 years."}
+      coverage_band: {value: market_wide, confidence: low, source: "2026 tax reform proposal"}
+      owner: {value: "MOEF", confidence: high, source: "2026 tax reform proposal"}
+    spillovers: []
+    analyst_notes: "Scored as an announcement (capped at 40) until enacted; rescore when the enforcement decree is out."
+    record_status: pilot_unreviewed
+
+  - policy_id: KOR-POWER-GRID-SPECIAL-ACT
+    country: KOR
+    policy_name: "National Power Grid Expansion Special Act (passed Feb 2025, in force Sep 2025): state-led grid projects with a national committee and fast permits, including the 8 GW West Coast HVDC energy expressway"
+    source_database: statute
+    source_ids: ["Power Grid Expansion Special Act 2025"]
+    source_url: https://www.asiae.co.kr/en/article/2025022716380603661
+    announcement_date: 2025-02-27
+    implementation_date: 2025-09-26
+    status: in_force
+    instrument_type_raw: "Statute"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment, security]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high, note: "99 national grid projects; 345 kV build time cut from 13 to 9 years (target)."}
+      - {tech: Electric Grid, stage: Assembly, reach: indirect, confidence: medium, note: "HVDC converter and cable orders (LS Electric, LS Cable, Taihan)."}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: medium, note: "Connects south-west offshore wind and solar to Seoul."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Power Grid Expansion Special Act 2025"}
+      targeted_constraints: {value: [land_permits_consent, network_coordination], confidence: high, source: "Power Grid Expansion Special Act 2025"}
+      legal_form: {value: statute, confidence: high, source: "Power Grid Expansion Special Act 2025"}
+      reversal_risk: {value: low, confidence: medium, source: analyst}
+      coverage_band: {value: market_wide, confidence: high, source: "Power Grid Expansion Special Act 2025"}
+      owner: {value: "MOTIE / KEPCO / national grid committee", confidence: high, source: "Power Grid Expansion Special Act 2025"}
+      implementation_capacity: {value: adequate, confidence: low, source: analyst, evidence: "Resident compensation still slows lines (verify)."}
     spillovers: []
     record_status: pilot_unreviewed

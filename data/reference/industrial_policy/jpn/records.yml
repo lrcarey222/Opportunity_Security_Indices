@@ -865,3 +865,165 @@ records:
       monitoring: {value: metrics_review_adjust, confidence: medium, source: "GI Fund"}
     spillovers: []
     record_status: pilot_unreviewed
+
+# ---- Added 2026-11-26 after the competitiveness-gap review (web-checked where noted) ----------------------------------
+
+  - policy_id: JPN-GRID-STORAGE-SUBSIDY
+    country: JPN
+    policy_name: "METI grid-scale battery storage subsidy (FY2025: JPY 36.3bn to 37 projects; up to 50% of costs, JPY 4bn cap) and Tokyo's grid-storage subsidy"
+    source_database: statute
+    source_ids: ["METI / SII grid storage subsidy"]
+    source_url: https://japanenergyhub.com/news/meti-fy2025-grid-scale-bess-subsidy
+    announcement_date: 2025-12-01
+    status: awarded
+    instrument_type_raw: "Capital subsidy"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    financial_value_usd: 2.28e+08
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "METI / SII grid storage subsidy"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "METI / SII grid storage subsidy"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "METI / SII grid storage subsidy"}
+      materiality_gap_coverage: {value: 0.5, confidence: medium, source: "METI / SII grid storage subsidy", evidence: "Up to 50% of eligible costs for systems of 10 MW or more."}
+      coverage_band: {value: segment, confidence: medium, source: "METI / SII grid storage subsidy", evidence: "37 projects in FY2025."}
+      owner: {value: "METI / SII; Tokyo Metropolitan Government", confidence: high, source: "METI / SII grid storage subsidy"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-NUCLEAR-SUPPLY-CHAIN
+    country: JPN
+    policy_name: "Nuclear industrial-base strengthening subsidies (原子力産業基盤強化事業) and the METI-JAIF Nuclear Supply Chain Platform (2023-): supplier skills, equipment and domestic fuel and component supply for next-generation reactors"
+    source_database: statute
+    source_ids: ["METI nuclear supply chain"]
+    source_url: https://www.meti.go.jp/english/press/2023/0929_001.html
+    announcement_date: 2023-09-29
+    status: in_force
+    instrument_type_raw: "Supplier subsidies and platform"
+    instrument_archetype: supplier_development_cluster
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Nuclear, stage: Components, reach: direct, confidence: high, note: "About 200 platform members (2025)."}
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Refining, reach: indirect, confidence: low, note: "Domestic fuel assemblies for next-generation reactors."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "METI nuclear supply chain"}
+      targeted_constraints: {value: [state_capacity_workforce, technology_performance_risk, information_quality], confidence: high, source: "METI nuclear supply chain", evidence: "Capacity lost after 2011."}
+      legal_form: {value: budget_appropriation, confidence: high, source: "METI nuclear supply chain"}
+      coverage_band: {value: segment, confidence: medium, source: "METI nuclear supply chain"}
+      owner: {value: "METI / ANRE; JAIF", confidence: high, source: "METI nuclear supply chain"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-NUCLEAR-COST-RECOVERY
+    country: JPN
+    policy_name: "June 2025 rule letting nuclear operators recover regulatory-driven construction cost increases (up to 50%) from the market"
+    source_database: statute
+    source_ids: ["METI 2025 nuclear cost recovery"]
+    announcement_date: 2025-06-01
+    status: in_force
+    instrument_type_raw: "Cost-recovery rule"
+    instrument_archetype: market_design_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: "METI 2025 nuclear cost recovery"}
+      targeted_constraints: {value: [insurance_risk_transfer, high_capital_cost, market_design], confidence: medium, source: "METI 2025 nuclear cost recovery", evidence: "Shifts cost-overrun risk away from the operator (verify details)."}
+      legal_form: {value: regulation, confidence: medium, source: "METI 2025 nuclear cost recovery"}
+      coverage_band: {value: market_wide, confidence: medium, source: "METI 2025 nuclear cost recovery"}
+      owner: {value: "METI", confidence: high, source: "METI 2025 nuclear cost recovery"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-TSO-REVENUE-CAP
+    country: JPN
+    policy_name: "Revenue-cap regulation for transmission and distribution operators (from 2023), funding approved grid investment plans"
+    source_database: statute
+    source_ids: ["Electricity Business Act"]
+    implementation_date: 2023-04-01
+    status: in_force
+    instrument_type_raw: "Network tariff regulation"
+    instrument_archetype: market_design_reform
+    stated_objectives: [deployment, security]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Assembly, reach: indirect, confidence: medium, note: "Funds utilities' orders for transformers, switchgear and cable."}
+      - {tech: Electric Grid, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Electricity Business Act"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost, market_design], confidence: medium, source: "Electricity Business Act"}
+      legal_form: {value: regulation, confidence: high, source: "Electricity Business Act"}
+      duration_years: {value: 5, confidence: medium, source: "Electricity Business Act", evidence: "Five-year regulatory periods (verify)."}
+      coverage_band: {value: market_wide, confidence: high, source: "Electricity Business Act"}
+      owner: {value: "METI / EGC", confidence: high, source: "Electricity Business Act"}
+      monitoring: {value: metrics_review_adjust, confidence: low, source: "Electricity Business Act"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-ESPA-INFRA-SCREENING
+    country: JPN
+    policy_name: "Economic Security Promotion Act pre-screening of equipment for core infrastructure, electricity included (from 2024)"
+    source_database: statute
+    source_ids: ["ESPA 2022"]
+    implementation_date: 2024-05-17
+    status: in_force
+    instrument_type_raw: "Equipment security screening"
+    instrument_archetype: export_investment_controls
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Grid, stage: Assembly, reach: indirect, confidence: medium, note: "Steers utilities to trusted suppliers of control and grid equipment."}
+      - {tech: Electric Grid, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ESPA 2022"}
+      targeted_constraints: {value: [external_constraints, import_dependence], confidence: medium, source: "ESPA 2022"}
+      legal_form: {value: statute, confidence: high, source: "ESPA 2022"}
+      coverage_band: {value: segment, confidence: medium, source: "ESPA 2022", evidence: "Designated operators and equipment classes."}
+      owner: {value: "Cabinet Office / METI", confidence: high, source: "ESPA 2022"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-PEROVSKITE-DEPLOYMENT
+    country: JPN
+    policy_name: "Next-generation solar strategy (2024): 20 GW of perovskite by 2040, installation on public buildings and a dedicated FIT/FIP category"
+    source_database: statute
+    source_ids: ["METI next-generation solar strategy 2024"]
+    announcement_date: 2024-11-26
+    status: in_force
+    instrument_type_raw: "Public procurement and demand support"
+    instrument_archetype: government_procurement
+    stated_objectives: [competitiveness, deployment]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium, note: "Creates first buyers for domestic perovskite modules."}
+      - {tech: Solar, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "METI next-generation solar strategy 2024"}
+      targeted_constraints: {value: [demand_creation, learning_curve_cost], confidence: medium, source: "METI next-generation solar strategy 2024"}
+      legal_form: {value: executive_action, confidence: medium, source: "METI next-generation solar strategy 2024", evidence: "Cabinet strategy with ministry procurement plans (verify)."}
+      coverage_band: {value: segment, confidence: medium, source: "METI next-generation solar strategy 2024"}
+      owner: {value: "METI; Ministry of Environment", confidence: high, source: "METI next-generation solar strategy 2024"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-OFFSHORE-WIND-INDUSTRY-VISION
+    country: JPN
+    policy_name: "Offshore wind industry vision (2020): 60% domestic procurement by 2040, reflected in auction supply-chain criteria"
+    source_database: statute
+    source_ids: ["Offshore wind industry vision 2020"]
+    announcement_date: 2020-12-15
+    status: in_force
+    instrument_type_raw: "Industry target"
+    instrument_archetype: strategy_or_announcement
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Wind, stage: Components, reach: indirect, confidence: medium}
+      - {tech: Wind, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Offshore wind industry vision 2020"}
+      targeted_constraints: {value: [demand_creation, first_mover_coordination], confidence: medium, source: "Offshore wind industry vision 2020"}
+      legal_form: {value: strategy_or_announcement, confidence: high, source: "Offshore wind industry vision 2020"}
+      coverage_band: {value: market_wide, confidence: low, source: "Offshore wind industry vision 2020"}
+      owner: {value: "METI / MLIT public-private council", confidence: high, source: "Offshore wind industry vision 2020"}
+    spillovers: []
+    record_status: pilot_unreviewed
