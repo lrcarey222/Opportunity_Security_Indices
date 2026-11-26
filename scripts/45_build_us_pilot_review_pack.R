@@ -44,15 +44,15 @@ QUESTIONS <- data.frame(
     "AD/CVD orders on transformers and aluminium wire and cable score as aimed at a constraint the Grid | Assembly and Grid | Components profiles do not weight (import price competition). Should those profiles weight import price competition?",
     "The deployment credit (48E/45Y) reaches Solar | Assembly only through demand pull, but every investment tax credit has fit 0 to demand creation ('creates no buyer'). Should deployment credits be a separate instrument type, or should the demand-pull fit depend on the stage a credit is applied at?",
     "The Transmission Facilitation Program hits the wrong-maturity cap because Grid | Deployment is judged mature and anchor commitments fit only pre-commercial markets. Should maturity at Deployment be judged on the market (anchored merchant lines are new) rather than the technology?",
-    "Interconnection rules (FERC small-generator procedures) are typed as market-design reform, which the matrix rates against market design (3) but not against network coordination (no rating, so unknown). As a result they supply Batteries | Deployment's market-design coverage but leave Solar | Deployment's network-coordination gateway at 0%. How should interconnection rules be rated?"),
+    "Proposed in 0.4.0: interconnection rules get their own instrument type (network access rules), rated 2 against network coordination (they speed access to the existing network but add no capacity) and 1 against market design. Before, as market-design reform, they gave Batteries | Deployment market-design coverage and Solar and Grid Deployment none on network coordination. Do you agree with the type and the ratings?"),
   current_behaviour = c("AD/CVD orders on these products get the 'no objective or constraint' cap (60) and add no coverage.",
                         "48E/45Y adds no coverage to Solar | Assembly demand creation.",
                         "TFP is capped at 50 and its contribution scaled down.",
-                        "FERC interconnection adds 75% market-design coverage to Batteries | Deployment and none to the network-coordination gateway of Solar and Grid Deployment."),
+                        "FERC small-generator interconnection now covers part of the network-coordination gateway of Solar, Batteries and Grid Deployment and little market design."),
   options = c("A: add import price competition to both profiles | B: keep as is | C: other",
               "A: separate deployment-credit type | B: stage-dependent fit | C: keep as is | D: other",
               "A: judge Deployment maturity on the market | B: keep technology maturity | C: rate the anchor commitment differently | D: other",
-              "A: rate market-design reform against network coordination (value?) | B: a separate interconnection-rule instrument type | C: keep as is | D: other"),
+              "A: agree | B: agree with the type, change the ratings (give values) | C: fold back into market-design reform | D: other"),
   expert_answer = NA_character_, expert_comments = NA_character_, reviewer = NA_character_, stringsAsFactors = FALSE)
 
 # ---- Import -----------------------------------------------------------------------------------------------------

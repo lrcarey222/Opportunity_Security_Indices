@@ -1198,7 +1198,7 @@ records:
     announcement_date: 2005-05-12
     status: in_force
     instrument_type_raw: "Regulation (open-access tariff requirements)"
-    instrument_archetype: market_design_reform
+    instrument_archetype: interconnection_access_rules
     stated_objectives: [deployment]
     mappings:
       - {tech: Solar, stage: Deployment, reach: direct, confidence: high}

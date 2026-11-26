@@ -1,4 +1,4 @@
-# Industrial Policy Strength: methodology (version 0.3.0, draft for NEIS review)
+# Industrial Policy Strength: methodology (version 0.4.0, draft for NEIS review)
 
 *Status: prototype. The architecture, ontology and scoring rules are built and tested; the matrices and need
 profiles are first drafts and every score shown in the prototype is illustrative. Nothing here has been
@@ -113,7 +113,7 @@ policy in the cell, which the certainty sub-score already judges (legal form x d
 therefore stays out of need profiles (`coverage_mode = design_attribute` in `constraints.csv`; the validator
 rejects it in a profile) and the remaining weights of each affected profile were rescaled to sum to 1.
 
-**Instrument archetypes** (`instruments.csv`). Thirty archetypes reconciled with the handbook's 198-instrument
+**Instrument archetypes** (`instruments.csv`). Thirty-one archetypes (interconnection and network access rules added in 0.4.0) reconciled with the handbook's 198-instrument
 index and the GTA intervention types (`nipo_instrument_map.csv` maps every GTA type), each with its primary
 mechanism, primary and secondary constraints, typical maturity and stage fit, failure modes and the design
 features that matter. A 31st entry, *strategy or announcement*, is not an instrument; it exists so that
@@ -286,7 +286,7 @@ judgement. US policy is **not** ground truth: the pilot is for calibration and f
 
 ## 13. Methodology version
 
-`methodology_version` (now **0.3.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
+`methodology_version` (now **0.4.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
 in `config/industrial_policy/` is recorded per version in `versions.csv`; the build and the tests refuse to run
 when the files change without a recorded version, so ontology or matrix edits cannot silently alter outputs.
 Historical scores are reproduced by checking out the commit of their version.

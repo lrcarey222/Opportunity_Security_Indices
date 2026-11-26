@@ -94,6 +94,8 @@ circularity_mandate,import_dependence,2,medium,Builds secondary supply of import
 market_design_reform,market_design,3,high,Changes the rules directly.,Handbook 10.4-10.7,draft
 market_design_reform,demand_creation,2,medium,Capacity and service markets create paid demand for new resources.,Handbook 10.7,draft
 market_design_reform,regulatory_uncertainty,2,medium,"Clear, durable rules reduce regulatory risk.",Handbook 18.1,draft
+interconnection_access_rules,network_coordination,2,medium,"Speeds and standardises access to the existing network; does not add capacity, which network investment does.",Handbook 10.9; proposed 2026-11-25 (pack question Q4),draft
+interconnection_access_rules,market_design,1,medium,"Sets access terms, not what services are paid for.",Handbook 10.9; proposed 2026-11-25 (pack question Q4),draft
 public_data_information,public_data_gaps,3,high,Publishes the missing data.,Handbook 12.1,draft
 public_data_information,behavioural_inertia,2,medium,Information and feedback move some adopters.,Handbook 11.2,draft
 export_investment_controls,external_constraints,3,low,Controls and screening are the state's leverage tools against other states' measures and against loss of know-how.,"Handbook 15.12; 15.13; NEIS decision 2026-11-25 (E5: keep low-confidence ratings, score only with record evidence)",accepted
