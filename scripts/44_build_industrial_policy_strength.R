@@ -10,8 +10,9 @@
 #   review_template.csv    the pilot review sheet (expert columns blank)
 #   review_queue.csv       open ontology judgements
 #   results.rds            everything, as lists
-# and, for the us_pilot set only, dashboard/public/data/policy-strength/policy-strength.json (the /lab/policy-strength
-# bundle, so the committed bundle is always the US pilot).
+# and the /lab/policy-strength bundle for the set in dashboard/public/data/policy-strength/: policy-strength.json for
+# us_pilot (the default the lab opens), policy-strength-<set>.json for the other country sets, and the index
+# policy-strength-sets.json that lists them (the entry for this set is replaced; other entries are kept).
 #
 # Usage:
 #   Rscript scripts/44_build_industrial_policy_strength.R [--set us_pilot|jpn|kor|<folder>|illustrative] [--check]
@@ -95,12 +96,28 @@ wcsv(cov_tbl, "cell_coverage.csv"); wcsv(review, "review_template.csv"); wcsv(qu
 saveRDS(list(methodology_version = onto$methodology$methodology_version, fingerprint = fp, records = records, cells = cells),
         file.path(out_dir, "results.rds"))
 
-if (set_name == "us_pilot") {
-bundle <- ips_dashboard_bundle(onto, records, cells, fp, queue)
-dash_dir <- file.path(repo_root, "dashboard", "public", "data", "policy-strength")
-dir.create(dash_dir, recursive = TRUE, showWarnings = FALSE)
-jsonlite::write_json(bundle, file.path(dash_dir, "policy-strength.json"), auto_unbox = TRUE, null = "null", na = "null",
-                     digits = 6, pretty = FALSE)
+if (set_name != "illustrative") {
+  labels <- c(USA = "United States", JPN = "Japan", KOR = "Korea", AUS = "Australia", CAN = "Canada")
+  iso <- unique(vapply(contexts, `[[`, character(1), "country"))[1]
+  label <- if (iso %in% names(labels)) unname(labels[iso]) else iso
+  notice <- if (set_name == "us_pilot") IPS_DEFAULT_NOTICE else paste0(label, ": draft, unreviewed. Records from GTA NIPO, IEA PAMS and statute (facts ",
+    "not in the repo's evidence are marked verify); maturity, demand-base and competitive-position calls are drafts; not authoritative. ",
+    "Record coverage is thinner than the US set, so cross-country comparisons are not yet like for like.")
+  file_name <- if (set_name == "us_pilot") "policy-strength.json" else paste0("policy-strength-", set_name, ".json")
+  bundle <- ips_dashboard_bundle(onto, records, cells, fp, queue, notice = notice, set_info = list(set = set_name, country = iso, label = label))
+  dash_dir <- file.path(repo_root, "dashboard", "public", "data", "policy-strength")
+  dir.create(dash_dir, recursive = TRUE, showWarnings = FALSE)
+  jsonlite::write_json(bundle, file.path(dash_dir, file_name), auto_unbox = TRUE, null = "null", na = "null", digits = 6, pretty = FALSE)
+  idx_path <- file.path(dash_dir, "policy-strength-sets.json")
+  idx <- if (file.exists(idx_path)) jsonlite::fromJSON(idx_path, simplifyVector = FALSE)$sets else list()
+  idx <- Filter(function(e) !identical(e$set, set_name), idx)
+  st <- vapply(cells, function(cl) as.numeric(cl$summary$strength %||% 0), numeric(1))
+  idx[[length(idx) + 1]] <- list(set = set_name, country = iso, label = label, file = file_name, records = length(records),
+                                 cells = length(cells), mean_strength = round(mean(st, na.rm = TRUE), 1),
+                                 methodology_version = onto$methodology$methodology_version)
+  order_key <- match(vapply(idx, `[[`, character(1), "country"), names(labels))
+  idx <- idx[order(ifelse(is.na(order_key), 99L, order_key))]
+  jsonlite::write_json(list(schema = "osi-policy-strength-sets", sets = idx), idx_path, auto_unbox = TRUE, pretty = TRUE, digits = 6)
 }
 
 message(sprintf("Scored %d records in %d cells (%d policy x cell scores). Outputs: %s", length(records), length(cells),

@@ -1,0 +1,55 @@
+{
+  "schema": "osi-policy-strength-sets",
+  "sets": [
+    {
+      "set": "us_pilot",
+      "country": "USA",
+      "label": "United States",
+      "file": "policy-strength.json",
+      "records": 123,
+      "cells": 66,
+      "mean_strength": 30.5,
+      "methodology_version": "0.8.0"
+    },
+    {
+      "set": "jpn",
+      "country": "JPN",
+      "label": "Japan",
+      "file": "policy-strength-jpn.json",
+      "records": 40,
+      "cells": 66,
+      "mean_strength": 14.7,
+      "methodology_version": "0.8.0"
+    },
+    {
+      "set": "kor",
+      "country": "KOR",
+      "label": "Korea",
+      "file": "policy-strength-kor.json",
+      "records": 37,
+      "cells": 66,
+      "mean_strength": 14,
+      "methodology_version": "0.8.0"
+    },
+    {
+      "set": "aus",
+      "country": "AUS",
+      "label": "Australia",
+      "file": "policy-strength-aus.json",
+      "records": 42,
+      "cells": 66,
+      "mean_strength": 9.7,
+      "methodology_version": "0.8.0"
+    },
+    {
+      "set": "can",
+      "country": "CAN",
+      "label": "Canada",
+      "file": "policy-strength-can.json",
+      "records": 45,
+      "cells": 66,
+      "mean_strength": 16,
+      "methodology_version": "0.8.0"
+    }
+  ]
+}

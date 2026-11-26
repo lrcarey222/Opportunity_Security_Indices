@@ -4,26 +4,30 @@
 //   ?view=cell&cell=USA|Batteries|Assembly     the cell's policy architecture
 //   ?view=policy&policy=<id>@<cell>            one policy in one cell
 //   ?view=method                               the methodology, ontology, matrices and review queue
+// plus ?set=<id> for the country set (us_pilot, jpn, kor, aus, can; policy-strength-sets.json lists them).
 
 import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router';
 import { useTitle } from '../shell/title.ts';
-import { cellKey, loadBundle, policyCellOptions, type PolicyStrengthBundle } from './data.ts';
+import { cellKey, loadBundle, loadSetIndex, policyCellOptions, type PolicySetEntry, type PolicyStrengthBundle } from './data.ts';
 import { CellArchitecture } from './views/CellArchitecture.tsx';
 import { MethodologyDebug } from './views/MethodologyDebug.tsx';
 import { PolicyInspector } from './views/PolicyInspector.tsx';
 
 type Load = { status: 'loading' } | { status: 'error'; message: string } | { status: 'ready'; bundle: PolicyStrengthBundle };
 
-export function PolicyLab({ bundle }: { bundle: PolicyStrengthBundle }) {
+export function PolicyLab({ bundle, sets = [] }: { bundle: PolicyStrengthBundle; sets?: PolicySetEntry[] }) {
   const [params, setParams] = useSearchParams();
+  const setId = params.get('set') ?? bundle.set?.set ?? 'us_pilot';
   const view = params.get('view') ?? 'cell';
   const cells = bundle.cells;
   const cell = cells.find((c) => cellKey(c) === params.get('cell')) ?? cells[0];
   const options = useMemo(() => policyCellOptions(bundle), [bundle]);
   const picked = options.find((o) => o.key === params.get('policy')) ?? options[0];
-  const set = (next: Record<string, string>) => setParams(next, { replace: false });
-  const policyHref = (policyId: string) => `?view=policy&policy=${encodeURIComponent(`${policyId}@${cellKey(cell)}`)}`;
+  const keep = setId !== 'us_pilot' ? { set: setId } : {};
+  const set = (next: Record<string, string>) => setParams({ ...keep, ...next }, { replace: false });
+  const policyHref = (policyId: string) =>
+    `?${setId !== 'us_pilot' ? `set=${encodeURIComponent(setId)}&` : ''}view=policy&policy=${encodeURIComponent(`${policyId}@${cellKey(cell)}`)}`;
   const tabs: [string, string][] = [['cell', 'Cell architecture'], ['policy', 'Policy inspector'], ['method', 'Methodology & debug']];
 
   return (
@@ -37,8 +41,25 @@ export function PolicyLab({ bundle }: { bundle: PolicyStrengthBundle }) {
           of measures or dollars.
         </p>
         <p className="max-w-3xl rounded-sm border border-alert px-3 py-2 text-sm text-alert" data-testid="lab-notice">{bundle.notice}</p>
+        {sets.length > 1 && (
+          <label className="field block text-sm">
+            <span className="mr-2 text-paper-dim">Country</span>
+            <select
+              className="max-w-full"
+              value={setId}
+              aria-label="Country"
+              onChange={(e) => setParams(e.target.value === 'us_pilot' ? { view } : { set: e.target.value, view }, { replace: false })}
+            >
+              {sets.map((s) => (
+                <option key={s.set} value={s.set}>
+                  {s.label} · {s.records} records · mean strength {s.mean_strength}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
         <p className="text-xs text-paper-mute">
-          Methodology {bundle.methodology_version} · config {bundle.config_fingerprint.slice(0, 8)} · {bundle.records.length} records ·{' '}
+          {bundle.set?.label ?? 'United States'} · Methodology {bundle.methodology_version} · config {bundle.config_fingerprint.slice(0, 8)} · {bundle.records.length} records ·{' '}
           {bundle.cells.length} cells
         </p>
       </header>
@@ -94,16 +115,28 @@ export function PolicyLab({ bundle }: { bundle: PolicyStrengthBundle }) {
 
 export default function PolicyLabView() {
   useTitle('Industrial Policy Strength (lab)');
+  const [params] = useSearchParams();
+  const setId = params.get('set') ?? 'us_pilot';
+  const [sets, setSets] = useState<PolicySetEntry[]>([]);
   const [s, setS] = useState<Load>({ status: 'loading' });
   useEffect(() => {
     let live = true;
-    loadBundle()
+    loadSetIndex().then((x) => live && setSets(x));
+    return () => {
+      live = false;
+    };
+  }, []);
+  useEffect(() => {
+    let live = true;
+    setS({ status: 'loading' });
+    const file = sets.find((x) => x.set === setId)?.file ?? (setId === 'us_pilot' ? 'policy-strength.json' : `policy-strength-${setId}.json`);
+    loadBundle(file)
       .then((bundle) => live && setS({ status: 'ready', bundle }))
       .catch((e: unknown) => live && setS({ status: 'error', message: String(e) }));
     return () => {
       live = false;
     };
-  }, []);
+  }, [setId, sets]);
   if (s.status === 'loading') return <p className="px-4 py-6 text-sm text-paper-dim">Loading the policy strength prototype…</p>;
   if (s.status === 'error') {
     return (
@@ -112,5 +145,5 @@ export default function PolicyLabView() {
       </p>
     );
   }
-  return <PolicyLab bundle={s.bundle} />;
+  return <PolicyLab bundle={s.bundle} sets={sets} />;
 }

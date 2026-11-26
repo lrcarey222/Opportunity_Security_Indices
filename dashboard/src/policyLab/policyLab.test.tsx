@@ -21,6 +21,37 @@ const at = (search: string) =>
     </MemoryRouter>,
   );
 
+const indexFile = join(__dirname, '..', '..', 'public', 'data', 'policy-strength', 'policy-strength-sets.json');
+const index = existsSync(indexFile)
+  ? (JSON.parse(readFileSync(indexFile, 'utf8')) as { schema: string; sets: { set: string; country: string; label: string; file: string; cells: number }[] })
+  : null;
+
+describe.skipIf(!index)('policy strength country sets', () => {
+  it('lists each country once with a bundle of the same country and methodology', () => {
+    const i = index as NonNullable<typeof index>;
+    expect(i.schema).toBe('osi-policy-strength-sets');
+    expect(new Set(i.sets.map((s) => s.set)).size).toBe(i.sets.length);
+    for (const s of i.sets) {
+      const p = join(__dirname, '..', '..', 'public', 'data', 'policy-strength', s.file);
+      expect(existsSync(p)).toBe(true);
+      const b = JSON.parse(readFileSync(p, 'utf8')) as PolicyStrengthBundle;
+      expect(b.schema).toBe('osi-policy-strength');
+      expect(b.cells.length).toBe(s.cells);
+      expect(new Set(b.cells.map((c) => c.country))).toEqual(new Set([s.country]));
+      expect(b.methodology_version).toBe(bundle?.methodology_version);
+    }
+  });
+  it('shows a country picker when several sets exist', () => {
+    const i = index as NonNullable<typeof index>;
+    render(
+      <MemoryRouter initialEntries={['/lab/policy-strength']}>
+        <PolicyLab bundle={bundle as PolicyStrengthBundle} sets={i.sets as never} />
+      </MemoryRouter>,
+    );
+    if (i.sets.length > 1) expect(screen.getByLabelText('Country')).toBeTruthy();
+  });
+});
+
 describe.skipIf(!bundle)('policy strength bundle contract', () => {
   const b = bundle as PolicyStrengthBundle;
   it('is a versioned bundle with arrays kept as arrays', () => {

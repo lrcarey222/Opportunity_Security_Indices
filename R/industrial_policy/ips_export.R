@@ -44,16 +44,20 @@ ips_cell_json <- function(cell) list(
   gap = as.list(cell$gap[1, ]), policy_scores = I(lapply(unname(cell$policy_scores), ips_policy_json)),
   effectiveness = ips_df_records(cell$effectiveness))
 
-ips_dashboard_bundle <- function(onto, records, cells, fingerprint, review_queue) {
+IPS_DEFAULT_NOTICE <- paste("US pilot, unreviewed. Records assembled from the repo's evidence, GTA NIPO and statute; need profiles and maturity",
+                            "calls accepted by NEIS, policy scores not yet reviewed by experts and not authoritative.",
+                            "Every score decomposes into sub-scores, matrix judgements and evidence shown here.")
+
+# `set_info`: list(set, country, label) naming the country set the bundle holds (since 0.8.0 the lab shows several).
+ips_dashboard_bundle <- function(onto, records, cells, fingerprint, review_queue, notice = IPS_DEFAULT_NOTICE, set_info = NULL) {
   m <- onto$methodology
   list(
     schema = "osi-policy-strength", schema_version = 1L,
     methodology_version = m$methodology_version, config_fingerprint = fingerprint,
-    notice = paste("US pilot, unreviewed. Records assembled from the repo's evidence, GTA NIPO and statute; need profiles and maturity",
-                   "calls accepted by NEIS, policy scores not yet reviewed by experts and not authoritative.",
-                   "Every score decomposes into sub-scores, matrix judgements and evidence shown here."),
+    set = set_info,
+    notice = notice,
     methodology = list(pillars = m$pillars, subscores = m$subscores, caps = m$caps, aggregation = m$aggregation,
-                       policy_gap = m$policy_gap, materiality = m$materiality, scales = m$scales,
+                       policy_gap = m$policy_gap, competitiveness_gap = m$competitiveness_gap, materiality = m$materiality, scales = m$scales,
                        completeness_for_headline = m$completeness_for_headline, completeness_for_complete = m$completeness_for_complete,
                        required_for_headline = ips_arr(unlist(m$required_for_headline))),
     ontology = list(families = ips_df_records(onto$families), constraints = ips_df_records(onto$constraints),

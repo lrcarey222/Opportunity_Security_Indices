@@ -105,6 +105,7 @@ export interface PolicyStrengthBundle {
   methodology_version: string;
   config_fingerprint: string;
   notice: string;
+  set?: { set: string; country: string; label: string } | null;
   methodology: {
     pillars: Record<string, { label: string; max: number }>;
     subscores: Record<string, { pillar: string; label: string; max: number; rule: string; question: string }>;
@@ -127,8 +128,32 @@ function base(): string {
   return `${b.endsWith('/') ? b : `${b}/`}data/policy-strength/`;
 }
 
-export async function loadBundle(): Promise<PolicyStrengthBundle> {
-  const r = await fetch(`${base()}policy-strength.json`, { cache: 'no-cache' });
+export interface PolicySetEntry {
+  set: string;
+  country: string;
+  label: string;
+  file: string;
+  records: number;
+  cells: number;
+  mean_strength: number;
+  methodology_version: string;
+}
+
+// The country sets the lab can show (policy-strength-sets.json, written by scripts/44). An empty list when the index
+// is absent, in which case the lab shows the default (US) bundle only.
+export async function loadSetIndex(): Promise<PolicySetEntry[]> {
+  try {
+    const r = await fetch(`${base()}policy-strength-sets.json`, { cache: 'no-cache' });
+    if (!r.ok) return [];
+    const j = (await r.json()) as { schema?: string; sets?: PolicySetEntry[] };
+    return j.schema === 'osi-policy-strength-sets' && Array.isArray(j.sets) ? j.sets : [];
+  } catch {
+    return [];
+  }
+}
+
+export async function loadBundle(file = 'policy-strength.json'): Promise<PolicyStrengthBundle> {
+  const r = await fetch(`${base()}${file}`, { cache: 'no-cache' });
   if (!r.ok) throw new Error(`policy strength bundle returned ${r.status}`);
   const j = (await r.json()) as PolicyStrengthBundle;
   if (j.schema !== 'osi-policy-strength') throw new Error('not a policy strength bundle');
