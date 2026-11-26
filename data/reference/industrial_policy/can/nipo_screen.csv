@@ -1,0 +1,165 @@
+entry_id,decision,record_id,reason
+13702,programme,CAN-ADCVD-OCTG-PIPE,
+15200,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+15201,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+15549,excluded,,"Building and structural products sharing HS codes (wall modules, steel grating, steel racks)"
+15845,excluded,,Naval and coast-guard shipbuilding procurement
+16340,programme,CAN-ADCVD-TRANSFORMERS,
+16484,excluded,,"Building and structural products sharing HS codes (wall modules, steel grating, steel racks)"
+16522,programme,CAN-ADCVD-OCTG-PIPE,
+16523,programme,CAN-ADCVD-OCTG-PIPE,
+16974,programme,CAN-ADCVD-SILICON-METAL,
+17168,programme,CAN-ADCVD-OCTG-PIPE,
+18628,programme,CAN-ADCVD-OCTG-PIPE,
+18827,programme,CAN-ADCVD-OCTG-PIPE,
+19304,programme,CAN-ADCVD-OCTG-PIPE,
+19832,excluded,,"Ontario FIT domestic-content rule, ended after the 2013 WTO ruling"
+20441,excluded,,Naval and coast-guard shipbuilding procurement
+20521,programme,CAN-ADCVD-OCTG-PIPE,
+57374,programme,CAN-ADCVD-OCTG-PIPE,
+57910,programme,CAN-ADCVD-OCTG-PIPE,
+62713,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+64858,programme,CAN-LNG-SUPPORT,
+70395,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+85429,programme,CAN-ADCVD-TRANSFORMERS,
+85431,excluded,,"Building and structural products sharing HS codes (wall modules, steel grating, steel racks)"
+85432,programme,CAN-ADCVD-OCTG-PIPE,
+88301,programme,CAN-ADCVD-OCTG-PIPE,
+100808,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+101852,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+101854,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+103090,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+103091,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+103096,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+103097,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+107060,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+107061,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+108694,programme,CAN-CLEANBC-INDUSTRY-FUND,
+109937,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+112539,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+112866,programme,CAN-EDC-OIL-GAS,
+112943,programme,CAN-EDC-OIL-GAS,
+112952,programme,CAN-PIPELINE-SUPPORT,
+112980,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+112996,programme,CAN-EDC-OIL-GAS,
+113000,programme,CAN-EDC-OIL-GAS,
+113038,programme,CAN-EDC-OIL-GAS,
+113047,programme,CAN-EDC-OIL-GAS,
+113271,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+113428,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+113430,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+113515,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+113531,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+113548,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+113551,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+113630,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+113695,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+113706,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+114388,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+117746,programme,CAN-ADCVD-WIND-TOWERS,
+119955,programme,CAN-BATTERY-PRODUCTION-SUBSIDIES,
+119957,programme,CAN-BATTERY-PRODUCTION-SUBSIDIES,
+120315,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+120516,programme,CAN-QUEBEC-BATTERY-MINERALS,
+120529,programme,CAN-ALUMINIUM-SUPPORT,
+121322,programme,CAN-BATTERY-PRODUCTION-SUBSIDIES,
+121323,programme,CAN-BATTERY-PRODUCTION-SUBSIDIES,
+121507,excluded,,Northvolt filed for bankruptcy (2025) and the Quebec plant was abandoned; Umicore paused its Ontario plant (2024); Lion Electric entered insolvency (2024) (verify)
+121516,excluded,,Northvolt filed for bankruptcy (2025) and the Quebec plant was abandoned; Umicore paused its Ontario plant (2024); Lion Electric entered insolvency (2024) (verify)
+122411,programme,CAN-PIPELINE-SUPPORT,
+122414,programme,CAN-ZETF,
+122422,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122426,programme,CAN-ZETF,
+122447,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122453,programme,CAN-EDC-OIL-GAS,
+122456,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122478,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122488,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122489,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122490,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122493,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122498,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122511,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122513,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122514,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122516,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122526,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122529,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122537,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122538,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122546,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122550,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122551,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122556,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122559,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122563,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+129122,excluded,,Northvolt filed for bankruptcy (2025) and the Quebec plant was abandoned; Umicore paused its Ontario plant (2024); Lion Electric entered insolvency (2024) (verify)
+129125,excluded,,Northvolt filed for bankruptcy (2025) and the Quebec plant was abandoned; Umicore paused its Ontario plant (2024); Lion Electric entered insolvency (2024) (verify)
+129126,excluded,,Northvolt filed for bankruptcy (2025) and the Quebec plant was abandoned; Umicore paused its Ontario plant (2024); Lion Electric entered insolvency (2024) (verify)
+129128,excluded,,Northvolt filed for bankruptcy (2025) and the Quebec plant was abandoned; Umicore paused its Ontario plant (2024); Lion Electric entered insolvency (2024) (verify)
+129508,excluded,,Northvolt filed for bankruptcy (2025) and the Quebec plant was abandoned; Umicore paused its Ontario plant (2024); Lion Electric entered insolvency (2024) (verify)
+129514,excluded,,Northvolt filed for bankruptcy (2025) and the Quebec plant was abandoned; Umicore paused its Ontario plant (2024); Lion Electric entered insolvency (2024) (verify)
+129745,programme,CAN-PROVINCIAL-H2,
+129746,programme,CAN-PROVINCIAL-H2,
+130323,programme,CAN-BATTERY-PRODUCTION-SUBSIDIES,
+130325,programme,CAN-BATTERY-PRODUCTION-SUBSIDIES,
+134132,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+134173,programme,CAN-CLEANBC-INDUSTRY-FUND,
+134251,programme,CAN-CLEANBC-INDUSTRY-FUND,
+138266,excluded,,Investment-review conditions on one acquisition (Glencore-Teck coal)
+138267,excluded,,Investment-review conditions on one acquisition (Glencore-Teck coal)
+138380,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+138431,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+139436,programme,CAN-GRID-EQUIPMENT-SUPPORT,
+139467,programme,CAN-GRID-EQUIPMENT-SUPPORT,
+140864,programme,CAN-QUEBEC-BATTERY-MINERALS,
+141565,programme,CAN-CRITICAL-MINERALS-PROGRAMS,
+142725,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+142730,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+142811,programme,CAN-CRITICAL-MINERALS-PROGRAMS,
+142858,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+142859,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+143540,programme,CAN-CIB,
+143574,programme,CAN-CRITICAL-MINERALS-PROGRAMS,
+143673,programme,CAN-CRITICAL-MINERALS-PROGRAMS,
+143732,excluded,,Naval and coast-guard shipbuilding procurement
+144816,programme,CAN-ADCVD-WIND-TOWERS,
+145152,programme,CAN-CANADA-GROWTH-FUND,
+145270,programme,CAN-CANADA-GROWTH-FUND,
+145924,programme,CAN-ADCVD-SILICON-METAL,
+146363,programme,CAN-CIB,
+148064,programme,CAN-LNG-SUPPORT,
+148808,programme,CAN-CLEANBC-INDUSTRY-FUND,
+148809,programme,CAN-CLEANBC-INDUSTRY-FUND,
+148810,programme,CAN-CLEANBC-INDUSTRY-FUND,
+148811,programme,CAN-CLEANBC-INDUSTRY-FUND,
+149263,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+149637,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+150040,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+150111,programme,CAN-AUTO-REMISSION,
+150112,programme,CAN-AUTO-REMISSION,
+150342,programme,CAN-CRITICAL-MINERALS-PROGRAMS,
+151094,programme,CAN-METHANE,
+152023,programme,CAN-CANADA-GROWTH-FUND,
+152286,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+152287,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+153239,programme,CAN-CANADA-GROWTH-FUND,
+153389,programme,CAN-CRITICAL-MINERALS-PROGRAMS,
+153554,programme,CAN-ADCVD-CABLES,
+153555,programme,CAN-ADCVD-CABLES,
+153787,programme,CAN-CIB,
+154019,programme,CAN-ALBERTA-TIER,
+154405,programme,CAN-CANADA-GROWTH-FUND,
+154406,programme,CAN-CANADA-GROWTH-FUND,
+154639,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+154650,excluded,,"Building and structural products sharing HS codes (wall modules, steel grating, steel racks)"
+154651,excluded,,"Building and structural products sharing HS codes (wall modules, steel grating, steel racks)"
+155018,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+155209,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+155451,programme,CAN-CANADA-GROWTH-FUND,
+155798,programme,CAN-STEEL-PIPE-SUPPORT,
+155887,programme,CAN-STEEL-PIPE-SUPPORT,
+155996,programme,CAN-ALUMINIUM-SUPPORT,
+157782,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+158098,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+158971,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"

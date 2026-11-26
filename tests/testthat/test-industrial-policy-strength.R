@@ -356,8 +356,8 @@ test_that("the US records, contexts and NIPO and PAMS screens are consistent", {
   expect_true(all(vapply(cells, function(x) x$summary$strength >= 0 && x$summary$strength <= 100, logical(1))))
 })
 
-test_that("the Japan and Korea sets are complete and consistent with their screens", {
-  for (set in c("jpn", "kor")) {
+test_that("the Japan, Korea, Australia and Canada sets are complete and consistent with their screens", {
+  for (set in c("jpn", "kor", "aus", "can")) {
     d <- file.path(ipt_root(), "data", "reference", "industrial_policy", set)
     recs <- ips_read_records(file.path(d, "records.yml"), onto)
     ctxs <- ips_read_contexts(file.path(d, "contexts.csv"), onto)

@@ -1,11 +1,11 @@
 """Shared runner for the country screens (scripts/utils/ips_jpn_screen.py, ips_kor_screen.py): every candidate row is
 folded into a programme record or excluded with a reason; anything left is written as `unassigned` and printed."""
-import csv, collections
+import csv, collections, re
 
 
 class Screen:
     def __init__(self):
-        self.R, self.X = {}, {}
+        self.R, self.X, self.XT = {}, {}, []
 
     def fold(self, rec, ids):
         for i in ids:
@@ -14,6 +14,10 @@ class Screen:
     def excl(self, reason, ids):
         for i in ids:
             self.X[str(i)] = reason
+
+    def excl_title(self, reason, pattern):
+        """Exclude every candidate not listed elsewhere whose title matches the regex (e.g. all tariff concession orders)."""
+        self.XT.append((re.compile(pattern), reason))
 
     def run(self, src, id_col, out_path, out_id, value_col=None, title_col="title"):
         rows = list(csv.DictReader(open(src, encoding="utf-8", errors="replace")))
@@ -27,6 +31,8 @@ class Screen:
                     except ValueError: pass
             elif i in self.X:
                 out.append({out_id: i, "decision": "excluded", "record_id": "", "reason": self.X[i]})
+            elif any(rx.search(r[title_col]) for rx, _ in self.XT):
+                out.append({out_id: i, "decision": "excluded", "record_id": "", "reason": next(why for rx, why in self.XT if rx.search(r[title_col]))})
             else:
                 out.append({out_id: i, "decision": "unassigned", "record_id": "", "reason": "not screened"}); left.append(r)
         with open(out_path, "w", encoding="utf-8", newline="") as f:
