@@ -1,0 +1,660 @@
+# Brazil policy records: the 11 headline technologies x six stages (methodology 0.8.0). Draft, unreviewed (2026-11-26).
+#
+# Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
+# GTA NIPO and IEA PAMS entries folded in (bra/nipo_screen.csv and bra/pams_screen.csv record every candidate as
+# folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
+# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+
+records:
+
+  - policy_id: BRA-BNDES-RENEWABLES-LC
+    pams_ids: [7021, 8044, 8046]
+    country: BRA
+    policy_name: "BNDES finance for wind and solar farms conditional on Finame-accredited local equipment (progressive local-content methodology for turbines and PV)"
+    source_database: gta_nipo
+    source_ids: ["BNDES Finame / Climate Fund"]
+    nipo_ids: [19082, 20088, 69287, 69385, 69387, 78250, 78251, 78719, 79719, 80389, 82311, 83555, 83574, 85110, 86054, 86059, 86138, 101035, 101043, 109340, 111444, 115568, 115569, 115571, 116798, 117483, 132321, 139299, 139300]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "BNDES Finame / Climate Fund"}
+      targeted_constraints: {value: [high_capital_cost, import_price_competition, demand_creation], confidence: high, source: "BNDES Finame / Climate Fund"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "BNDES Finame / Climate Fund"}
+      coverage_band: {value: majority, confidence: medium, source: "BNDES Finame / Climate Fund"}
+      owner: {value: "BNDES", confidence: high, source: "BNDES Finame / Climate Fund"}
+      conditionality: {value: eligibility_only, confidence: medium, source: "BNDES Finame / Climate Fund", evidence: "Finame accreditation requires local manufacturing steps."}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-ENERGY-AUCTIONS
+    pams_ids: [2299, 2798, 3429]
+    country: BRA
+    policy_name: "Regulated energy auctions (A-3 to A-6 and reserve auctions since 2007; PROINFA before) with long-term contracts"
+    source_database: iea_pams
+    source_ids: ["Law 10.848/2004"]
+    status: in_force
+    instrument_type_raw: "long term offtake"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 10.848/2004"}
+      targeted_constraints: {value: [demand_creation, counterparty_credit_risk], confidence: high, source: "Law 10.848/2004"}
+      legal_form: {value: regulation, confidence: high, source: "Law 10.848/2004"}
+      duration_years: {value: 20, confidence: medium, source: "Law 10.848/2004"}
+      coverage_band: {value: majority, confidence: medium, source: "Law 10.848/2004"}
+      owner: {value: "MME / ANEEL / CCEE", confidence: high, source: "Law 10.848/2004"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-STORAGE-AUCTION
+    country: BRA
+    policy_name: "Capacity reserve auction including battery storage (LRCAP, first storage auction 2026)"
+    source_database: statute
+    source_ids: ["MME Ordinance (verify)"]
+    status: announced
+    instrument_type_raw: "long term offtake"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [deployment, security]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MME Ordinance (verify)"}
+      targeted_constraints: {value: [demand_creation, market_design], confidence: high, source: "MME Ordinance (verify)"}
+      legal_form: {value: regulation, confidence: low, source: "MME Ordinance (verify)"}
+      coverage_band: {value: segment, confidence: medium, source: "MME Ordinance (verify)"}
+      owner: {value: "MME / ANEEL", confidence: high, source: "MME Ordinance (verify)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-TRANSMISSION-AUCTIONS
+    country: BRA
+    policy_name: "Transmission concession auctions (ANEEL), BRL 40bn+ in 2023-24 rounds"
+    source_database: statute
+    source_ids: ["ANEEL transmission auctions"]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: medium}
+      - {tech: Solar, stage: Deployment, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ANEEL transmission auctions"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "ANEEL transmission auctions"}
+      legal_form: {value: regulation, confidence: high, source: "ANEEL transmission auctions"}
+      duration_years: {value: 30, confidence: medium, source: "ANEEL transmission auctions"}
+      coverage_band: {value: market_wide, confidence: medium, source: "ANEEL transmission auctions"}
+      owner: {value: "ANEEL", confidence: high, source: "ANEEL transmission auctions"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-DG-NET-METERING
+    pams_ids: [3431, 6844, 6846]
+    country: BRA
+    policy_name: "Distributed generation framework (Law 14.300/2022) and net metering since 2012"
+    source_database: iea_pams
+    source_ids: ["Law 14.300/2022"]
+    status: in_force
+    instrument_type_raw: "interconnection access rules"
+    instrument_archetype: interconnection_access_rules
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 14.300/2022"}
+      targeted_constraints: {value: [network_coordination, market_design], confidence: high, source: "Law 14.300/2022"}
+      legal_form: {value: statute, confidence: high, source: "Law 14.300/2022"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Law 14.300/2022"}
+      owner: {value: "ANEEL", confidence: high, source: "Law 14.300/2022"}
+      exit_logic: {value: scheduled_taper, confidence: medium, source: "Law 14.300/2022"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-REIDI
+    pams_ids: [9468]
+    country: BRA
+    policy_name: "REIDI: suspension of PIS/Cofins on equipment and works for infrastructure projects, including generation and transmission"
+    source_database: iea_pams
+    source_ids: ["Law 11.488/2007"]
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 11.488/2007"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Law 11.488/2007"}
+      legal_form: {value: statute, confidence: high, source: "Law 11.488/2007"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Law 11.488/2007"}
+      owner: {value: "Receita Federal", confidence: high, source: "Law 11.488/2007"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-FUNDO-CLIMA
+    pams_ids: [6658, 9486]
+    country: BRA
+    policy_name: "National Climate Change Fund (Fundo Clima) concessional lines via BNDES, enlarged with green bond proceeds (2023-)"
+    source_database: iea_pams
+    source_ids: ["Law 12.114/2009"]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: low}
+      - {tech: Electric Vehicles, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 12.114/2009"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Law 12.114/2009"}
+      legal_form: {value: statute, confidence: high, source: "Law 12.114/2009"}
+      coverage_band: {value: segment, confidence: medium, source: "Law 12.114/2009"}
+      owner: {value: "MMA / BNDES", confidence: high, source: "Law 12.114/2009"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-PATEN
+    pams_ids: [10899]
+    country: BRA
+    policy_name: "Energy Transition Acceleration Programme (PATEN, Law 15.103/2025): Green Fund guarantees backed by federal tax credits for transition projects"
+    source_database: iea_pams
+    source_ids: ["Law 15.103/2025"]
+    announcement_date: 2025-03-05
+    status: in_force
+    instrument_type_raw: "loan guarantee"
+    instrument_archetype: loan_guarantee
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 15.103/2025"}
+      targeted_constraints: {value: [counterparty_credit_risk, high_capital_cost], confidence: high, source: "Law 15.103/2025"}
+      legal_form: {value: statute, confidence: high, source: "Law 15.103/2025"}
+      coverage_band: {value: segment, confidence: medium, source: "Law 15.103/2025"}
+      owner: {value: "Ministry of Finance / BNDES", confidence: high, source: "Law 15.103/2025"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-HYDROGEN-LAW
+    pams_ids: [11589, 12362]
+    country: BRA
+    policy_name: "Low-carbon hydrogen framework (Law 14.948/2024) and production tax credits (PHBC, Law 14.990/2024; BRL 18.3bn 2028-32), plus state programmes (Bahia)"
+    source_database: iea_pams
+    source_ids: ["Law 14.990/2024"]
+    announcement_date: 2024-09-27
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 14.990/2024"}
+      targeted_constraints: {value: [learning_curve_cost, demand_creation], confidence: high, source: "Law 14.990/2024"}
+      legal_form: {value: statute, confidence: high, source: "Law 14.990/2024"}
+      duration_years: {value: 5, confidence: medium, source: "Law 14.990/2024"}
+      coverage_band: {value: segment, confidence: medium, source: "Law 14.990/2024"}
+      owner: {value: "MME / Ministry of Finance", confidence: high, source: "Law 14.990/2024"}
+      conditionality: {value: performance_linked, confidence: medium, source: "Law 14.990/2024", evidence: "Credits awarded competitively per kg."}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-TARIFFS-CLEANTECH
+    pams_ids: [8596]
+    country: BRA
+    policy_name: "Tariffs on clean-tech imports: EV import duty phased back to 35% (2024-26), solar module and cell duties raised, wind turbine tariff-rate quota, silicon and copper foil increases"
+    source_database: gta_nipo
+    source_ids: ["GECEX resolutions"]
+    nipo_ids: [19896, 121522, 121523, 138506, 140878, 145605, 145606, 155584, 156316]
+    announcement_date: 2024-01-01
+    status: in_force
+    instrument_type_raw: "import tariff or restriction"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Components, reach: direct, confidence: low}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Refining, reach: indirect, confidence: low}
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: low}
+      - {tech: Batteries, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GECEX resolutions"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "GECEX resolutions"}
+      legal_form: {value: executive_action, confidence: high, source: "GECEX resolutions"}
+      coverage_band: {value: segment, confidence: medium, source: "GECEX resolutions"}
+      owner: {value: "GECEX / CAMEX", confidence: high, source: "GECEX resolutions"}
+    spillovers:
+      - {tech: Electric Vehicles, stage: Deployment, direction: negative, mechanism: "Raises EV prices.", source: analyst}
+      - {tech: Solar, stage: Deployment, direction: negative, mechanism: "Raises module costs.", source: analyst}
+    record_status: pilot_unreviewed
+  - policy_id: BRA-ADCVD-PIPES
+    country: BRA
+    policy_name: "Anti-dumping duties on seamless and line pipe for oil and gas"
+    source_database: gta_nipo
+    source_ids: ["SECEX / GECEX"]
+    nipo_ids: [15532, 15643, 16586, 18084]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Oil, stage: Components, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "SECEX / GECEX"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "SECEX / GECEX"}
+      legal_form: {value: regulation, confidence: high, source: "SECEX / GECEX"}
+      coverage_band: {value: segment, confidence: medium, source: "SECEX / GECEX"}
+      owner: {value: "GECEX", confidence: high, source: "SECEX / GECEX"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "SECEX / GECEX"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-ADCVD-GRID-INPUTS
+    country: BRA
+    policy_name: "Anti-dumping duties on high-carbon steel wire and non-oriented electrical steel"
+    source_database: gta_nipo
+    source_ids: ["SECEX / GECEX"]
+    nipo_ids: [14215, 62423]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "SECEX / GECEX"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "SECEX / GECEX"}
+      legal_form: {value: regulation, confidence: high, source: "SECEX / GECEX"}
+      coverage_band: {value: segment, confidence: medium, source: "SECEX / GECEX"}
+      owner: {value: "GECEX", confidence: high, source: "SECEX / GECEX"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "SECEX / GECEX"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-MOVER
+    country: BRA
+    policy_name: "Mover programme (Law 14.902/2024): R&D tax credits for carmakers (about BRL 19bn 2024-28), IPI rates by efficiency, plus BNDES and FINEP loans for hybrid and electric models"
+    source_database: gta_nipo
+    source_ids: ["Law 14.902/2024"]
+    nipo_ids: [133180, 133859, 140441, 143951, 145925, 147936, 147939, 150345, 151896]
+    announcement_date: 2024-06-27
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 14.902/2024"}
+      targeted_constraints: {value: [rd_underinvestment, learning_curve_cost, high_capital_cost], confidence: high, source: "Law 14.902/2024"}
+      legal_form: {value: statute, confidence: high, source: "Law 14.902/2024"}
+      duration_years: {value: 5, confidence: medium, source: "Law 14.902/2024"}
+      coverage_band: {value: majority, confidence: medium, source: "Law 14.902/2024"}
+      owner: {value: "MDIC / BNDES / FINEP", confidence: high, source: "Law 14.902/2024"}
+      conditionality: {value: performance_linked, confidence: medium, source: "Law 14.902/2024", evidence: "Credits tied to R&D spending and efficiency."}
+    spillovers: []
+    analyst_notes: "Much of the support goes to flex-fuel hybrids rather than battery EVs."
+    record_status: pilot_unreviewed
+  - policy_id: BRA-FINEP-ENERGY-INNOVATION
+    country: BRA
+    policy_name: "FINEP and BNDES innovation finance for energy equipment (Mais Inovacao Brasil calls, WEG wind turbine development)"
+    source_database: gta_nipo
+    source_ids: ["Nova Industria Brasil / Mais Inovacao"]
+    nipo_ids: [107593, 120253, 120254, 131186, 131187]
+    announcement_date: 2024-01-22
+    status: in_force
+    instrument_type_raw: "rd grant mission"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [competitiveness]
+    financial_value_usd: 4.2e+8
+    mappings:
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Solar, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Nova Industria Brasil / Mais Inovacao"}
+      targeted_constraints: {value: [rd_underinvestment, technology_performance_risk], confidence: high, source: "Nova Industria Brasil / Mais Inovacao"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Nova Industria Brasil / Mais Inovacao"}
+      coverage_band: {value: segment, confidence: medium, source: "Nova Industria Brasil / Mais Inovacao"}
+      owner: {value: "FINEP / BNDES", confidence: high, source: "Nova Industria Brasil / Mais Inovacao"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-CRITICAL-MINERALS-FINANCE
+    country: BRA
+    policy_name: "BNDES and FINEP strategic-minerals finance: co-investment call for mineral projects (2024-25), rare-earth processing (Viridis), silicon metal and bauxite-residue loans"
+    source_database: gta_nipo
+    source_ids: ["BNDES strategic minerals call"]
+    nipo_ids: [101663, 136925, 150841, 159798]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Refining, reach: indirect, confidence: low}
+      - {tech: Electric Grid, stage: Refining, reach: indirect, confidence: low}
+      - {tech: Solar, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "BNDES strategic minerals call"}
+      targeted_constraints: {value: [high_capital_cost, import_dependence], confidence: high, source: "BNDES strategic minerals call"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "BNDES strategic minerals call"}
+      coverage_band: {value: segment, confidence: medium, source: "BNDES strategic minerals call"}
+      owner: {value: "BNDES / FINEP", confidence: high, source: "BNDES strategic minerals call"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-STRATEGIC-MINERALS-POLICY
+    pams_ids: [7316, 7633]
+    country: BRA
+    policy_name: "Strategic minerals policy: priority environmental licensing for strategic mineral projects (Decree 10.657/2021) and the mining development programme"
+    source_database: iea_pams
+    source_ids: ["Decree 10.657/2021"]
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Decree 10.657/2021"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "Decree 10.657/2021"}
+      legal_form: {value: executive_action, confidence: high, source: "Decree 10.657/2021"}
+      coverage_band: {value: segment, confidence: medium, source: "Decree 10.657/2021"}
+      owner: {value: "MME / Ministry of Mines", confidence: high, source: "Decree 10.657/2021"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-BNDES-BATTERY-MFG
+    country: BRA
+    policy_name: "BNDES loans for battery manufacturing (WEG storage-system factory, Moura)"
+    source_database: gta_nipo
+    source_ids: ["BNDES"]
+    nipo_ids: [152523, 153725]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "BNDES"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "BNDES"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "BNDES"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "BNDES"}
+      owner: {value: "BNDES", confidence: high, source: "BNDES"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-EBUS-PROCUREMENT
+    country: BRA
+    policy_name: "Local procurement of electric buses and trains under the new PAC and municipal programmes (BRL 6bn+)"
+    source_database: gta_nipo
+    source_ids: ["Novo PAC"]
+    nipo_ids: [136449, 141158, 141203]
+    status: in_force
+    instrument_type_raw: "government procurement"
+    instrument_archetype: government_procurement
+    stated_objectives: [competitiveness, deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Novo PAC"}
+      targeted_constraints: {value: [demand_creation], confidence: high, source: "Novo PAC"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Novo PAC"}
+      coverage_band: {value: segment, confidence: medium, source: "Novo PAC"}
+      owner: {value: "Ministry of Cities / BNDES", confidence: high, source: "Novo PAC"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-EV-CHARGING-RULES
+    pams_ids: [4407]
+    country: BRA
+    policy_name: "ANEEL rules for EV recharging (Resolution 819/2018)"
+    source_database: iea_pams
+    source_ids: ["ANEEL REN 819/2018"]
+    status: in_force
+    instrument_type_raw: "standards certification testing"
+    instrument_archetype: standards_certification_testing
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ANEEL REN 819/2018"}
+      targeted_constraints: {value: [network_coordination], confidence: high, source: "ANEEL REN 819/2018"}
+      legal_form: {value: regulation, confidence: high, source: "ANEEL REN 819/2018"}
+      coverage_band: {value: market_wide, confidence: medium, source: "ANEEL REN 819/2018"}
+      owner: {value: "ANEEL", confidence: high, source: "ANEEL REN 819/2018"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-PADIS
+    country: BRA
+    policy_name: "PADIS semiconductor incentive extended to solar cells and modules (tax exemptions to 2073 for qualifying production)"
+    source_database: gta_nipo
+    source_ids: ["Law 14.968/2024 (verify)"]
+    nipo_ids: [118817]
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 14.968/2024 (verify)"}
+      targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: "Law 14.968/2024 (verify)"}
+      legal_form: {value: statute, confidence: high, source: "Law 14.968/2024 (verify)"}
+      coverage_band: {value: segment, confidence: medium, source: "Law 14.968/2024 (verify)"}
+      owner: {value: "MCTI / MDIC", confidence: high, source: "Law 14.968/2024 (verify)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-BNDES-EXIM
+    country: BRA
+    policy_name: "BNDES Exim export finance for capital goods (WEG equipment)"
+    source_database: gta_nipo
+    source_ids: ["BNDES Exim"]
+    nipo_ids: [149259]
+    status: in_force
+    instrument_type_raw: "export finance promotion"
+    instrument_archetype: export_finance_promotion
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Wind, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "BNDES Exim"}
+      targeted_constraints: {value: [demand_creation], confidence: high, source: "BNDES Exim"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "BNDES Exim"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "BNDES Exim"}
+      owner: {value: "BNDES", confidence: high, source: "BNDES Exim"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-NUCLEAR-FUEL-CYCLE
+    country: BRA
+    policy_name: "State nuclear fuel cycle: INB (Caetite uranium, Resende enrichment) and FINEP support for uranium hexafluoride conversion (Amazul)"
+    source_database: gta_nipo
+    source_ids: ["INB / FINEP"]
+    nipo_ids: [143653]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    mappings:
+      - {tech: Nuclear, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Extraction, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "INB / FINEP"}
+      targeted_constraints: {value: [import_dependence, high_capital_cost], confidence: high, source: "INB / FINEP"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "INB / FINEP"}
+      coverage_band: {value: majority, confidence: medium, source: "INB / FINEP"}
+      owner: {value: "INB / Amazul", confidence: high, source: "INB / FINEP"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-ANGRA3
+    pams_ids: [6717, 9177, 9303]
+    country: BRA
+    policy_name: "Angra 3 completion plan and Eletronuclear investment budget"
+    source_database: iea_pams
+    source_ids: ["Angra 3 critical path plan"]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Angra 3 critical path plan"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Angra 3 critical path plan"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Angra 3 critical path plan"}
+      coverage_band: {value: segment, confidence: medium, source: "Angra 3 critical path plan"}
+      owner: {value: "ENBPar / Eletronuclear", confidence: high, source: "Angra 3 critical path plan"}
+      implementation_capacity: {value: thin, confidence: low, source: "Angra 3 critical path plan", evidence: "Construction stalled; completion decision pending (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-REPETRO
+    country: BRA
+    policy_name: "REPETRO-SPED: suspension of federal taxes on oil and gas exploration and production equipment (to 2040)"
+    source_database: statute
+    source_ids: ["Law 13.586/2017"]
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 13.586/2017"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Law 13.586/2017"}
+      legal_form: {value: statute, confidence: high, source: "Law 13.586/2017"}
+      duration_years: {value: 23, confidence: medium, source: "Law 13.586/2017"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Law 13.586/2017"}
+      owner: {value: "Receita Federal", confidence: high, source: "Law 13.586/2017"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-OIL-LOCAL-CONTENT
+    country: BRA
+    policy_name: "Local-content commitments in ANP oil and gas licences (reduced in 2017) and Petrobras procurement"
+    source_database: statute
+    source_ids: ["ANP / CNPE Resolution 7/2017"]
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Oil, stage: Components, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Components, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Assembly, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ANP / CNPE Resolution 7/2017"}
+      targeted_constraints: {value: [import_price_competition, demand_creation], confidence: high, source: "ANP / CNPE Resolution 7/2017"}
+      legal_form: {value: regulation, confidence: high, source: "ANP / CNPE Resolution 7/2017"}
+      coverage_band: {value: market_wide, confidence: medium, source: "ANP / CNPE Resolution 7/2017"}
+      owner: {value: "ANP", confidence: high, source: "ANP / CNPE Resolution 7/2017"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-PETROBRAS-STATE
+    country: BRA
+    policy_name: "State control of Petrobras and pre-salt production-sharing (PPSA)"
+    source_database: statute
+    source_ids: ["Law 12.351/2010"]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Refining, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 12.351/2010"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Law 12.351/2010"}
+      legal_form: {value: statute, confidence: high, source: "Law 12.351/2010"}
+      coverage_band: {value: majority, confidence: medium, source: "Law 12.351/2010"}
+      owner: {value: "Federal government", confidence: high, source: "Law 12.351/2010"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-GAS-MARKET-OPENING
+    pams_ids: [6360]
+    country: BRA
+    policy_name: "New Gas Law (14.134/2021) opening gas transport and supply, and the Gas to Employ programme"
+    source_database: iea_pams
+    source_ids: ["Law 14.134/2021"]
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Extraction, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 14.134/2021"}
+      targeted_constraints: {value: [market_design, network_coordination], confidence: high, source: "Law 14.134/2021"}
+      legal_form: {value: statute, confidence: high, source: "Law 14.134/2021"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Law 14.134/2021"}
+      owner: {value: "MME / ANP", confidence: high, source: "Law 14.134/2021"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-COAL-JUST-TRANSITION
+    pams_ids: [6845]
+    country: BRA
+    policy_name: "Just energy transition law for Santa Catarina coal (Law 14.299/2022): contracts for the Jorge Lacerda complex extended to 2040"
+    source_database: iea_pams
+    source_ids: ["Law 14.299/2022"]
+    status: in_force
+    instrument_type_raw: "long term offtake"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [security]
+    mappings:
+      - {tech: Coal, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Coal, stage: Extraction, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 14.299/2022"}
+      targeted_constraints: {value: [demand_creation, just_transition], confidence: high, source: "Law 14.299/2022"}
+      legal_form: {value: statute, confidence: high, source: "Law 14.299/2022"}
+      duration_years: {value: 15, confidence: medium, source: "Law 14.299/2022"}
+      coverage_band: {value: segment, confidence: medium, source: "Law 14.299/2022"}
+      owner: {value: "MME", confidence: high, source: "Law 14.299/2022"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: BRA-BATTERY-TAKEBACK
+    pams_ids: [7235]
+    country: BRA
+    policy_name: "Battery take-back under the National Solid Waste Policy (reverse logistics)"
+    source_database: iea_pams
+    source_ids: ["Law 12.305/2010"]
+    status: in_force
+    instrument_type_raw: "circularity mandate"
+    instrument_archetype: circularity_mandate
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 12.305/2010"}
+      targeted_constraints: {value: [end_of_life_circularity], confidence: high, source: "Law 12.305/2010"}
+      legal_form: {value: statute, confidence: high, source: "Law 12.305/2010"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Law 12.305/2010"}
+      owner: {value: "MMA", confidence: high, source: "Law 12.305/2010"}
+    spillovers: []
+    record_status: pilot_unreviewed

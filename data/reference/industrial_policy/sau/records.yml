@@ -1,0 +1,327 @@
+# Saudi Arabia policy records: the 11 headline technologies x six stages (methodology 0.8.0). Draft, unreviewed (2026-11-26).
+#
+# Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
+# GTA NIPO and IEA PAMS entries folded in (sau/nipo_screen.csv and sau/pams_screen.csv record every candidate as
+# folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
+# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+
+records:
+
+  - policy_id: SAU-NREP
+    pams_ids: [6326, 6703]
+    country: SAU
+    policy_name: "National Renewable Energy Program: SPPC tenders and PIF-built projects (70% of the 130 GW 2030 target), e.g. Sudair"
+    source_database: iea_pams
+    source_ids: ["NREP / Vision 2030"]
+    status: in_force
+    instrument_type_raw: "long term offtake"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "NREP / Vision 2030"}
+      targeted_constraints: {value: [demand_creation, counterparty_credit_risk], confidence: high, source: "NREP / Vision 2030"}
+      legal_form: {value: executive_action, confidence: high, source: "NREP / Vision 2030"}
+      duration_years: {value: 25, confidence: medium, source: "NREP / Vision 2030"}
+      coverage_band: {value: majority, confidence: medium, source: "NREP / Vision 2030"}
+      owner: {value: "Ministry of Energy / SPPC / PIF", confidence: high, source: "NREP / Vision 2030"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: SAU-BESS-TENDERS
+    country: SAU
+    policy_name: "Battery storage procurement (SEC and SPPC; about 8 GWh built by 2025)"
+    source_database: statute
+    source_ids: ["SEC / SPPC tenders"]
+    status: in_force
+    instrument_type_raw: "government procurement"
+    instrument_archetype: government_procurement
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "SEC / SPPC tenders"}
+      targeted_constraints: {value: [demand_creation, high_capital_cost], confidence: high, source: "SEC / SPPC tenders"}
+      legal_form: {value: administrative_award, confidence: high, source: "SEC / SPPC tenders"}
+      coverage_band: {value: majority, confidence: medium, source: "SEC / SPPC tenders"}
+      owner: {value: "Saudi Electricity Company / SPPC", confidence: high, source: "SEC / SPPC tenders"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: SAU-PIF-RENEWABLES-MFG
+    country: SAU
+    policy_name: "PIF localisation joint ventures for solar wafers, cells and modules and wind turbines (2025, with Chinese makers)"
+    source_database: statute
+    source_ids: ["RELC (PIF)"]
+    announcement_date: 2025-07-01
+    status: announced
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "RELC (PIF)"}
+      targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "RELC (PIF)"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "RELC (PIF)"}
+      coverage_band: {value: segment, confidence: medium, source: "RELC (PIF)"}
+      owner: {value: "PIF", confidence: high, source: "RELC (PIF)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: SAU-LCGPA-MANDATORY-LIST
+    country: SAU
+    policy_name: "Mandatory local-content list in government procurement (LCGPA): cables, transformers, towers, solar structures and other items"
+    source_database: gta_nipo
+    source_ids: ["LCGPA mandatory list"]
+    nipo_ids: [138369, 138378, 138379, 140351, 149120]
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: low}
+      - {tech: Wind, stage: Components, reach: direct, confidence: low}
+      - {tech: Solar, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "LCGPA mandatory list"}
+      targeted_constraints: {value: [demand_creation, import_price_competition], confidence: high, source: "LCGPA mandatory list"}
+      legal_form: {value: regulation, confidence: high, source: "LCGPA mandatory list"}
+      coverage_band: {value: segment, confidence: medium, source: "LCGPA mandatory list"}
+      owner: {value: "LCGPA", confidence: high, source: "LCGPA mandatory list"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: SAU-LOCALISATION-AGREEMENTS
+    country: SAU
+    policy_name: "Government localisation agreements for steel towers, heat recovery systems and other equipment (2024-25)"
+    source_database: gta_nipo
+    source_ids: ["Localisation agreements"]
+    nipo_ids: [140366, 140367, 141010, 145619]
+    status: in_force
+    instrument_type_raw: "government procurement"
+    instrument_archetype: government_procurement
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Wind, stage: Components, reach: direct, confidence: low}
+      - {tech: Gas, stage: Components, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Localisation agreements"}
+      targeted_constraints: {value: [demand_creation], confidence: high, source: "Localisation agreements"}
+      legal_form: {value: binding_contract, confidence: high, source: "Localisation agreements"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Localisation agreements"}
+      owner: {value: "LCGPA / ministries", confidence: high, source: "Localisation agreements"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: SAU-IKTVA
+    country: SAU
+    policy_name: "Aramco IKTVA local-content programme for oil and gas supply chains"
+    source_database: gta_nipo
+    source_ids: ["IKTVA (2015)"]
+    nipo_ids: [60127]
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Oil, stage: Components, reach: direct, confidence: high}
+      - {tech: Gas, stage: Components, reach: direct, confidence: high}
+      - {tech: Oil, stage: Assembly, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IKTVA (2015)"}
+      targeted_constraints: {value: [demand_creation, import_price_competition], confidence: high, source: "IKTVA (2015)"}
+      legal_form: {value: binding_contract, confidence: high, source: "IKTVA (2015)"}
+      coverage_band: {value: majority, confidence: medium, source: "IKTVA (2015)"}
+      owner: {value: "Saudi Aramco", confidence: high, source: "IKTVA (2015)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: SAU-TRADE-REMEDIES
+    country: SAU
+    policy_name: "Anti-dumping duty on stainless steel pipes (GCC)"
+    source_database: gta_nipo
+    source_ids: ["GCC trade remedies"]
+    nipo_ids: [144913]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Oil, stage: Components, reach: direct, confidence: low}
+      - {tech: Gas, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GCC trade remedies"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "GCC trade remedies"}
+      legal_form: {value: regulation, confidence: high, source: "GCC trade remedies"}
+      coverage_band: {value: segment, confidence: medium, source: "GCC trade remedies"}
+      owner: {value: "GCC / GAFT", confidence: high, source: "GCC trade remedies"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "GCC trade remedies"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: SAU-SIDF
+    country: SAU
+    policy_name: "Saudi Industrial Development Fund loans (up to 75% of project cost) for manufacturing, including EVs, batteries and clean-tech equipment"
+    source_database: statute
+    source_ids: ["SIDF"]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "SIDF"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "SIDF"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "SIDF"}
+      coverage_band: {value: segment, confidence: medium, source: "SIDF"}
+      owner: {value: "SIDF", confidence: high, source: "SIDF"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: SAU-PIF-EV-MFG
+    country: SAU
+    policy_name: "PIF-backed EV manufacturing: Lucid plant, Ceer brand and Hyundai joint venture, with government purchase commitments"
+    source_database: gta_nipo
+    source_ids: ["PIF"]
+    nipo_ids: [129771]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PIF"}
+      targeted_constraints: {value: [high_capital_cost, demand_creation], confidence: high, source: "PIF"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "PIF"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "PIF"}
+      owner: {value: "PIF", confidence: high, source: "PIF"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: SAU-EVIQ
+    pams_ids: [10434]
+    country: SAU
+    policy_name: "EV Infrastructure Company (PIF and SEC): 5,000 fast chargers by 2030"
+    source_database: iea_pams
+    source_ids: ["EVIQ"]
+    announcement_date: 2023-10-01
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EVIQ"}
+      targeted_constraints: {value: [network_coordination], confidence: high, source: "EVIQ"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "EVIQ"}
+      coverage_band: {value: majority, confidence: medium, source: "EVIQ"}
+      owner: {value: "PIF / SEC", confidence: high, source: "EVIQ"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: SAU-MINING-LAW
+    country: SAU
+    policy_name: "Mining Investment Law (2021) and exploration enablement programme with Ma'aden state ownership"
+    source_database: statute
+    source_ids: ["Mining Investment Law 2021"]
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: low}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Mining Investment Law 2021"}
+      targeted_constraints: {value: [land_permits_consent, public_data_gaps], confidence: high, source: "Mining Investment Law 2021"}
+      legal_form: {value: statute, confidence: high, source: "Mining Investment Law 2021"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Mining Investment Law 2021"}
+      owner: {value: "MIM", confidence: high, source: "Mining Investment Law 2021"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: SAU-NEOM-H2
+    country: SAU
+    policy_name: "NEOM Green Hydrogen Company (PIF / ACWA / Air Products; 2.2 GW electrolysis, about 600 t/day)"
+    source_database: statute
+    source_ids: ["NGHC"]
+    announcement_date: 2023-05-22
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "NGHC"}
+      targeted_constraints: {value: [high_capital_cost, first_mover_coordination], confidence: high, source: "NGHC"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "NGHC"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "NGHC"}
+      owner: {value: "PIF / NEOM", confidence: high, source: "NGHC"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: SAU-ARAMCO-STATE
+    country: SAU
+    policy_name: "State ownership of Aramco and the production and gas programmes (Jafurah, Master Gas System expansion)"
+    source_database: statute
+    source_ids: ["Aramco"]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Deployment, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Aramco"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Aramco"}
+      legal_form: {value: statute, confidence: high, source: "Aramco"}
+      coverage_band: {value: majority, confidence: medium, source: "Aramco"}
+      owner: {value: "Government / PIF", confidence: high, source: "Aramco"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: SAU-REGULATED-ENERGY-PRICES
+    country: SAU
+    policy_name: "Administered fuel and gas prices for power and industry"
+    source_database: statute
+    source_ids: ["Energy price reform programme"]
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Energy price reform programme"}
+      targeted_constraints: {value: [price_volatility_forward_markets], confidence: high, source: "Energy price reform programme"}
+      legal_form: {value: executive_action, confidence: high, source: "Energy price reform programme"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Energy price reform programme"}
+      owner: {value: "Ministry of Energy", confidence: high, source: "Energy price reform programme"}
+    spillovers: []
+    analyst_notes: "Prices rose after 2016 but stay below export parity (verify)."
+    record_status: pilot_unreviewed
+  - policy_id: SAU-NUCLEAR-ANNOUNCED
+    country: SAU
+    policy_name: "National Atomic Energy Project: planned first large reactors and uranium exploration"
+    source_database: statute
+    source_ids: ["NAEP"]
+    status: announced
+    instrument_type_raw: "strategy or announcement"
+    instrument_archetype: strategy_or_announcement
+    stated_objectives: [security]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "NAEP"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "NAEP"}
+      legal_form: {value: strategy_or_announcement, confidence: high, source: "NAEP"}
+      coverage_band: {value: market_wide, confidence: medium, source: "NAEP"}
+      owner: {value: "Ministry of Energy / NRRC", confidence: high, source: "NAEP"}
+    spillovers: []
+    record_status: pilot_unreviewed

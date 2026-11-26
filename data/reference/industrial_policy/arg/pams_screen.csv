@@ -1,0 +1,28 @@
+policy_id,decision,record_id,reason
+350,excluded,,"Energy-efficiency, transport or old environmental measure"
+1138,excluded,,"Energy-efficiency, transport or old environmental measure"
+1236,excluded,,"Energy-efficiency, transport or old environmental measure"
+2513,programme,ARG-RENEWABLES-LAW,
+4006,excluded,,"Energy-efficiency, transport or old environmental measure"
+4012,excluded,,"Energy-efficiency, transport or old environmental measure"
+5212,excluded,,"Energy-efficiency, transport or old environmental measure"
+6159,programme,ARG-DISTRIBUTED-GENERATION,
+6273,programme,ARG-PLAN-GAS,
+8055,programme,ARG-DISTRIBUTED-GENERATION,
+8538,excluded,,Trade agreement
+8560,excluded,,Trade agreement
+8585,excluded,,Trade agreement
+8591,excluded,,Trade agreement
+8592,excluded,,Trade agreement
+8594,excluded,,Trade agreement
+8595,excluded,,Trade agreement
+9014,excluded,,Trade agreement
+9043,excluded,,"Plan or budget programme of the previous government, implemented through instruments recorded elsewhere or lapsed"
+9049,excluded,,"Plan or budget programme of the previous government, implemented through instruments recorded elsewhere or lapsed"
+9273,excluded,,Trade agreement
+9312,excluded,,"Plan or budget programme of the previous government, implemented through instruments recorded elsewhere or lapsed"
+9601,excluded,,"Energy-efficiency, transport or old environmental measure"
+9873,programme,ARG-NUCLEAR-PROGRAMME,
+10343,excluded,,"Plan or budget programme of the previous government, implemented through instruments recorded elsewhere or lapsed"
+10347,excluded,,"Energy-efficiency, transport or old environmental measure"
+10349,programme,ARG-STORAGE-AUCTION,

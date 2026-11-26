@@ -1,0 +1,244 @@
+# Argentina policy records: the 11 headline technologies x six stages (methodology 0.8.0). Draft, unreviewed (2026-11-26).
+#
+# Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
+# GTA NIPO and IEA PAMS entries folded in (arg/nipo_screen.csv and arg/pams_screen.csv record every candidate as
+# folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
+# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+
+records:
+
+  - policy_id: ARG-RIGI
+    country: ARG
+    policy_name: "Large Investment Incentive Regime (RIGI, Law 27.742 of 2024): 30 years of tax, customs and FX stability, 25% income tax and accelerated depreciation for projects over USD 200m; approved for lithium, copper, oil, gas export pipeline and LNG projects"
+    source_database: gta_nipo
+    source_ids: ["Law 27.742 (Ley Bases), Title VII"]
+    nipo_ids: [145827, 156953, 157765]
+    announcement_date: 2024-07-08
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: medium, note: "Copper projects (Los Azules, Vicuna) approved or applying (verify)."}
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Deployment, reach: indirect, confidence: low, note: "Export pipeline and LNG."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 27.742 (Ley Bases), Title VII"}
+      targeted_constraints: {value: [high_capital_cost, external_constraints], confidence: high, source: "Law 27.742 (Ley Bases), Title VII"}
+      legal_form: {value: statute, confidence: high, source: "Law 27.742 (Ley Bases), Title VII"}
+      duration_years: {value: 30, confidence: medium, source: "Law 27.742 (Ley Bases), Title VII"}
+      reversal_risk: {value: medium, confidence: low, source: "Law 27.742 (Ley Bases), Title VII", evidence: "Opposition parties have pledged to review it (verify)."}
+      coverage_band: {value: segment, confidence: medium, source: "Law 27.742 (Ley Bases), Title VII"}
+      owner: {value: "Ministry of Economy", confidence: high, source: "Law 27.742 (Ley Bases), Title VII"}
+      conditionality: {value: eligibility_only, confidence: medium, source: "Law 27.742 (Ley Bases), Title VII", evidence: "USD 200m minimum and 40% invested within two years."}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ARG-MINING-INVESTMENT-LAW
+    country: ARG
+    policy_name: "Mining Investment Law 24.196: 30-year fiscal stability, provincial royalty cap of 3% at mine mouth, double deduction of exploration costs and import duty exemption"
+    source_database: statute
+    source_ids: ["Law 24.196 (1993)"]
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Extraction, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 24.196 (1993)"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Law 24.196 (1993)"}
+      legal_form: {value: statute, confidence: high, source: "Law 24.196 (1993)"}
+      duration_years: {value: 30, confidence: medium, source: "Law 24.196 (1993)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Law 24.196 (1993)"}
+      owner: {value: "Secretariat of Mining", confidence: high, source: "Law 24.196 (1993)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ARG-YPF-STATE
+    country: ARG
+    policy_name: "State majority ownership of YPF (51% since the 2012 expropriation) and state bank investment"
+    source_database: gta_nipo
+    source_ids: ["Law 26.741"]
+    nipo_ids: [11071, 122856]
+    announcement_date: 2012-05-04
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Refining, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 26.741"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Law 26.741"}
+      legal_form: {value: statute, confidence: high, source: "Law 26.741"}
+      coverage_band: {value: majority, confidence: medium, source: "Law 26.741"}
+      owner: {value: "Federal government / provinces", confidence: high, source: "Law 26.741"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ARG-PLAN-GAS
+    pams_ids: [6273]
+    country: ARG
+    policy_name: "Plan Gas.Ar (2020-28): price guarantees for natural gas production under long-term contracts with CAMMESA and ENARSA"
+    source_database: gta_nipo
+    source_ids: ["Decree 892/2020"]
+    nipo_ids: [55967]
+    announcement_date: 2020-11-13
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [security]
+    mappings:
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Decree 892/2020"}
+      targeted_constraints: {value: [price_volatility_forward_markets, demand_creation], confidence: high, source: "Decree 892/2020"}
+      legal_form: {value: executive_action, confidence: high, source: "Decree 892/2020"}
+      duration_years: {value: 8, confidence: medium, source: "Decree 892/2020"}
+      reversal_risk: {value: medium, confidence: low, source: "Decree 892/2020", evidence: "The 2024 government is moving gas pricing to the market (verify)."}
+      coverage_band: {value: majority, confidence: medium, source: "Decree 892/2020"}
+      owner: {value: "Secretariat of Energy", confidence: high, source: "Decree 892/2020"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ARG-HYDROCARBON-EXPORT-REGIME
+    country: ARG
+    policy_name: "Hydrocarbon export regime: export tax credit certificates and free export of crude and gas under the 2024 Bases Law"
+    source_database: gta_nipo
+    source_ids: ["Law 27.742; Decree 929/2013"]
+    nipo_ids: [134829]
+    status: in_force
+    instrument_type_raw: "export finance promotion"
+    instrument_archetype: export_finance_promotion
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 27.742; Decree 929/2013"}
+      targeted_constraints: {value: [demand_creation, price_volatility_forward_markets], confidence: high, source: "Law 27.742; Decree 929/2013"}
+      legal_form: {value: statute, confidence: high, source: "Law 27.742; Decree 929/2013"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Law 27.742; Decree 929/2013"}
+      owner: {value: "Secretariat of Energy", confidence: high, source: "Law 27.742; Decree 929/2013"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ARG-GAS-PIPELINE-BUILD
+    country: ARG
+    policy_name: "State-built gas transport: Perito Moreno (Nestor Kirchner) pipeline and reversal of the Northern pipeline to carry Vaca Muerta gas"
+    source_database: statute
+    source_ids: ["ENARSA"]
+    announcement_date: 2023-07-09
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [security]
+    mappings:
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Extraction, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ENARSA"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "ENARSA"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "ENARSA"}
+      coverage_band: {value: market_wide, confidence: medium, source: "ENARSA"}
+      owner: {value: "ENARSA", confidence: high, source: "ENARSA"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ARG-RENEWABLES-LAW
+    pams_ids: [2513]
+    country: ARG
+    policy_name: "Renewables laws 26.190 and 27.191: RenovAr auctions backed by the FODER guarantee fund (2016-19) and the MATER corporate PPA market"
+    source_database: iea_pams
+    source_ids: ["Law 27.191 (2015)"]
+    status: in_force
+    instrument_type_raw: "long term offtake"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Geothermal, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 27.191 (2015)"}
+      targeted_constraints: {value: [demand_creation, counterparty_credit_risk, price_volatility_forward_markets], confidence: high, source: "Law 27.191 (2015)"}
+      legal_form: {value: statute, confidence: high, source: "Law 27.191 (2015)"}
+      duration_years: {value: 20, confidence: medium, source: "Law 27.191 (2015)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Law 27.191 (2015)"}
+      owner: {value: "Secretariat of Energy / CAMMESA", confidence: high, source: "Law 27.191 (2015)"}
+    spillovers: []
+    analyst_notes: "RenovAr rounds ended in 2019; MATER corporate contracting continues."
+    record_status: pilot_unreviewed
+  - policy_id: ARG-DISTRIBUTED-GENERATION
+    pams_ids: [6159, 8055]
+    country: ARG
+    policy_name: "Distributed generation law 27.424: net billing for self-generators and the FODIS fund"
+    source_database: iea_pams
+    source_ids: ["Law 27.424 (2017)"]
+    status: in_force
+    instrument_type_raw: "interconnection access rules"
+    instrument_archetype: interconnection_access_rules
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 27.424 (2017)"}
+      targeted_constraints: {value: [network_coordination, market_design], confidence: high, source: "Law 27.424 (2017)"}
+      legal_form: {value: statute, confidence: high, source: "Law 27.424 (2017)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Law 27.424 (2017)"}
+      owner: {value: "Secretariat of Energy", confidence: high, source: "Law 27.424 (2017)"}
+      implementation_capacity: {value: thin, confidence: low, source: "Law 27.424 (2017)", evidence: "Only some provinces have adhered (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ARG-STORAGE-AUCTION
+    pams_ids: [10349]
+    country: ARG
+    policy_name: "AlmaGBA battery storage tender for Greater Buenos Aires (500 MW, 2025)"
+    source_database: iea_pams
+    source_ids: ["Resolution 67/2025"]
+    announcement_date: 2025-02-20
+    status: in_force
+    instrument_type_raw: "long term offtake"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [deployment, security]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Resolution 67/2025"}
+      targeted_constraints: {value: [demand_creation, high_capital_cost], confidence: high, source: "Resolution 67/2025"}
+      legal_form: {value: administrative_award, confidence: high, source: "Resolution 67/2025"}
+      duration_years: {value: 15, confidence: medium, source: "Resolution 67/2025"}
+      coverage_band: {value: segment, confidence: medium, source: "Resolution 67/2025"}
+      owner: {value: "Secretariat of Energy / CAMMESA", confidence: high, source: "Resolution 67/2025"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ARG-NUCLEAR-PROGRAMME
+    pams_ids: [9873]
+    country: ARG
+    policy_name: "CNEA nuclear programmes: CAREM small reactor (paused 2024), RA-10, Atucha I life extension and the Argentine Nuclear Plan for SMRs (2024)"
+    source_database: iea_pams
+    source_ids: ["CNEA budget programme"]
+    status: in_force
+    instrument_type_raw: "demonstration funding"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Components, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "CNEA budget programme"}
+      targeted_constraints: {value: [technology_performance_risk, high_capital_cost], confidence: high, source: "CNEA budget programme"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "CNEA budget programme"}
+      coverage_band: {value: majority, confidence: medium, source: "CNEA budget programme"}
+      owner: {value: "CNEA / NASA", confidence: high, source: "CNEA budget programme"}
+      implementation_capacity: {value: thin, confidence: low, source: "CNEA budget programme", evidence: "CAREM construction halted in 2024 (verify)."}
+      durability: {value: cliff_risk, confidence: low, source: "CNEA budget programme"}
+    spillovers: []
+    record_status: pilot_unreviewed

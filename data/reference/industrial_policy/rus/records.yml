@@ -1,0 +1,343 @@
+# Russia policy records: the 11 headline technologies x six stages (methodology 0.8.0). Draft, unreviewed (2026-11-26).
+#
+# Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
+# GTA NIPO and IEA PAMS entries folded in (rus/nipo_screen.csv and rus/pams_screen.csv record every candidate as
+# folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
+# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+
+records:
+
+  - policy_id: RUS-ROSATOM-STATE
+    country: RUS
+    policy_name: "Rosatom state corporation: federal programme for new reactors at home, enrichment and fuel, and state funding for the fleet"
+    source_database: statute
+    source_ids: ["Federal Law 317-FZ (2007)"]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Nuclear, stage: Refining, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Components, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Recovery, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Extraction, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Federal Law 317-FZ (2007)"}
+      targeted_constraints: {value: [high_capital_cost, technology_performance_risk], confidence: high, source: "Federal Law 317-FZ (2007)"}
+      legal_form: {value: statute, confidence: high, source: "Federal Law 317-FZ (2007)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Federal Law 317-FZ (2007)"}
+      owner: {value: "Rosatom", confidence: high, source: "Federal Law 317-FZ (2007)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: RUS-NUCLEAR-EXPORT-FINANCE
+    country: RUS
+    policy_name: "State loans for Rosatom reactor exports (Rooppur, El Dabaa, Paks II) and build-own-operate (Akkuyu)"
+    source_database: statute
+    source_ids: ["Intergovernmental agreements"]
+    status: in_force
+    instrument_type_raw: "export finance promotion"
+    instrument_archetype: export_finance_promotion
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Intergovernmental agreements"}
+      targeted_constraints: {value: [demand_creation, high_capital_cost], confidence: high, source: "Intergovernmental agreements"}
+      legal_form: {value: binding_contract, confidence: high, source: "Intergovernmental agreements"}
+      coverage_band: {value: majority, confidence: medium, source: "Intergovernmental agreements"}
+      owner: {value: "Ministry of Finance / Rosatom", confidence: high, source: "Intergovernmental agreements"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: RUS-RES-CSA
+    pams_ids: [3263]
+    country: RUS
+    policy_name: "Capacity supply agreements for renewables (DPM VIE, 2013-35) with localisation requirements; second round to 2035"
+    source_database: gta_nipo
+    source_ids: ["Decree 449 (2013)"]
+    nipo_ids: [141613]
+    announcement_date: 2013-05-28
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Decree 449 (2013)"}
+      targeted_constraints: {value: [demand_creation, high_capital_cost, import_price_competition], confidence: high, source: "Decree 449 (2013)"}
+      legal_form: {value: regulation, confidence: high, source: "Decree 449 (2013)"}
+      duration_years: {value: 15, confidence: medium, source: "Decree 449 (2013)"}
+      coverage_band: {value: majority, confidence: medium, source: "Decree 449 (2013)"}
+      owner: {value: "Government / ATS", confidence: high, source: "Decree 449 (2013)"}
+      conditionality: {value: performance_linked, confidence: medium, source: "Decree 449 (2013)", evidence: "Payments cut if localisation thresholds are missed."}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: RUS-OIL-GAS-TAX-REGIME
+    country: RUS
+    policy_name: "Oil and gas tax regime: tax manoeuvre with damper and reverse excise for refiners, extraction-tax and export-duty preferences for offshore, Arctic and hard-to-recover reserves, and the profit-based tax"
+    source_database: gta_nipo
+    source_ids: ["Tax Code ch. 26 (2018 manoeuvre)"]
+    nipo_ids: [71788, 71790, 71797, 116046]
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Refining, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Tax Code ch. 26 (2018 manoeuvre)"}
+      targeted_constraints: {value: [high_capital_cost, price_volatility_forward_markets], confidence: high, source: "Tax Code ch. 26 (2018 manoeuvre)"}
+      legal_form: {value: statute, confidence: high, source: "Tax Code ch. 26 (2018 manoeuvre)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Tax Code ch. 26 (2018 manoeuvre)"}
+      owner: {value: "Ministry of Finance", confidence: high, source: "Tax Code ch. 26 (2018 manoeuvre)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: RUS-LNG-EXPORT
+    country: RUS
+    policy_name: "LNG export liberalisation (2013) and tax holidays for Arctic LNG"
+    source_database: statute
+    source_ids: ["Federal Law 318-FZ (2013)"]
+    status: in_force
+    instrument_type_raw: "export investment controls"
+    instrument_archetype: export_investment_controls
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Refining, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Federal Law 318-FZ (2013)"}
+      targeted_constraints: {value: [demand_creation, high_capital_cost], confidence: high, source: "Federal Law 318-FZ (2013)"}
+      legal_form: {value: statute, confidence: high, source: "Federal Law 318-FZ (2013)"}
+      coverage_band: {value: segment, confidence: medium, source: "Federal Law 318-FZ (2013)"}
+      owner: {value: "Government", confidence: high, source: "Federal Law 318-FZ (2013)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: RUS-GAS-SUPPLY
+    pams_ids: [5207]
+    country: RUS
+    policy_name: "Gas supply law: Gazprom pipeline export monopoly, regulated domestic prices and the gasification programme"
+    source_database: iea_pams
+    source_ids: ["Federal Law 69-FZ (1999)"]
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Federal Law 69-FZ (1999)"}
+      targeted_constraints: {value: [market_design, network_coordination], confidence: high, source: "Federal Law 69-FZ (1999)"}
+      legal_form: {value: statute, confidence: high, source: "Federal Law 69-FZ (1999)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Federal Law 69-FZ (1999)"}
+      owner: {value: "Government / Gazprom", confidence: high, source: "Federal Law 69-FZ (1999)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: RUS-FUEL-EXPORT-BANS
+    country: RUS
+    policy_name: "Temporary bans on gasoline, diesel and jet fuel exports (2024-27) and obligations to sell fuel domestically"
+    source_database: gta_nipo
+    source_ids: ["Government decrees"]
+    nipo_ids: [103262, 132216, 149809, 152345, 156066, 157219]
+    status: in_force
+    instrument_type_raw: "export investment controls"
+    instrument_archetype: export_investment_controls
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Government decrees"}
+      targeted_constraints: {value: [price_volatility_forward_markets], confidence: high, source: "Government decrees"}
+      legal_form: {value: executive_action, confidence: high, source: "Government decrees"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Government decrees"}
+      owner: {value: "Government", confidence: high, source: "Government decrees"}
+    spillovers:
+      - {tech: Oil, stage: Refining, direction: negative, mechanism: "Cuts refiners' export revenues.", source: analyst}
+    record_status: pilot_unreviewed
+  - policy_id: RUS-OILFIELD-EQUIPMENT
+    country: RUS
+    policy_name: "Subsidies for domestically made drilling rigs and oilfield equipment (import substitution)"
+    source_database: gta_nipo
+    source_ids: ["Ministry of Industry programme"]
+    nipo_ids: [130429]
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Components, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Ministry of Industry programme"}
+      targeted_constraints: {value: [import_dependence, learning_curve_cost], confidence: high, source: "Ministry of Industry programme"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Ministry of Industry programme"}
+      coverage_band: {value: segment, confidence: medium, source: "Ministry of Industry programme"}
+      owner: {value: "Minpromtorg", confidence: high, source: "Ministry of Industry programme"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: RUS-IDF-ENERGY-EQUIPMENT
+    country: RUS
+    policy_name: "Industrial Development Fund loans for power-equipment makers (Power Machines, ODK-STAR, Konar)"
+    source_database: gta_nipo
+    source_ids: ["FRP"]
+    nipo_ids: [129972, 138339, 154219]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [security]
+    financial_value_usd: 4.97e+7
+    mappings:
+      - {tech: Gas, stage: Components, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Components, reach: direct, confidence: low}
+      - {tech: Coal, stage: Components, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "FRP"}
+      targeted_constraints: {value: [high_capital_cost, import_dependence], confidence: high, source: "FRP"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "FRP"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "FRP"}
+      owner: {value: "FRP", confidence: high, source: "FRP"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: RUS-PROCUREMENT-LOCALISATION
+    country: RUS
+    policy_name: "Public procurement localisation for electrical equipment (2026)"
+    source_database: gta_nipo
+    source_ids: ["Government decree on procurement"]
+    nipo_ids: [157565]
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Government decree on procurement"}
+      targeted_constraints: {value: [import_dependence, demand_creation], confidence: high, source: "Government decree on procurement"}
+      legal_form: {value: regulation, confidence: high, source: "Government decree on procurement"}
+      coverage_band: {value: segment, confidence: medium, source: "Government decree on procurement"}
+      owner: {value: "Government", confidence: high, source: "Government decree on procurement"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: RUS-AUTO-LOCALISATION
+    country: RUS
+    policy_name: "Automotive localisation: industrial assembly agreements, recycling fee (utilsbor) on imports, procurement preferences, EV purchase subsidies and VEB / IDF loans (Avtotor, Kama, Atom EV)"
+    source_database: gta_nipo
+    source_ids: ["Decree 719; utilisation fee rules"]
+    nipo_ids: [13032, 15286, 15326, 15334, 15336, 18077, 20252, 79987, 97278, 140226, 145971, 152391]
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Electric Vehicles, stage: Components, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Decree 719; utilisation fee rules"}
+      targeted_constraints: {value: [import_price_competition, import_dependence, high_capital_cost], confidence: high, source: "Decree 719; utilisation fee rules"}
+      legal_form: {value: regulation, confidence: high, source: "Decree 719; utilisation fee rules"}
+      coverage_band: {value: majority, confidence: medium, source: "Decree 719; utilisation fee rules"}
+      owner: {value: "Minpromtorg / VEB.RF / FRP", confidence: high, source: "Decree 719; utilisation fee rules"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: RUS-BATTERY-GIGAFACTORY
+    country: RUS
+    policy_name: "State aid for lithium-ion cell manufacturing (Rosatom Renera gigafactory, Kaliningrad) and energy-storage R&D"
+    source_database: gta_nipo
+    source_ids: ["Government decrees"]
+    nipo_ids: [129367, 151500, 151503]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security, competitiveness]
+    financial_value_usd: 1.42e+8
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Government decrees"}
+      targeted_constraints: {value: [high_capital_cost, import_dependence], confidence: high, source: "Government decrees"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Government decrees"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Government decrees"}
+      owner: {value: "Minpromtorg / FRP", confidence: high, source: "Government decrees"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: RUS-CRITICAL-MINERALS
+    country: RUS
+    policy_name: "State finance for metals projects (VEB / VTB loan for Russian Platinum; energy infrastructure for a new processing plant)"
+    source_database: gta_nipo
+    source_ids: ["VEB.RF"]
+    nipo_ids: [114487, 139866]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [security]
+    financial_value_usd: 2.34e+9
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "VEB.RF"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "VEB.RF"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "VEB.RF"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "VEB.RF"}
+      owner: {value: "VEB.RF", confidence: high, source: "VEB.RF"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: RUS-COAL-EXPORT-INFRA
+    country: RUS
+    policy_name: "Eastern rail corridor expansion for coal exports and coal rail-tariff discounts"
+    source_database: statute
+    source_ids: ["Eastern Polygon programme"]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [security]
+    mappings:
+      - {tech: Coal, stage: Extraction, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Eastern Polygon programme"}
+      targeted_constraints: {value: [network_coordination], confidence: high, source: "Eastern Polygon programme"}
+      legal_form: {value: executive_action, confidence: high, source: "Eastern Polygon programme"}
+      coverage_band: {value: segment, confidence: medium, source: "Eastern Polygon programme"}
+      owner: {value: "RZD / Government", confidence: high, source: "Eastern Polygon programme"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: RUS-TRADE-REMEDIES
+    country: RUS
+    policy_name: "EAEU anti-dumping duties on oil-country pipes and aluminium foil"
+    source_database: gta_nipo
+    source_ids: ["EEC"]
+    nipo_ids: [18189, 144861]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Oil, stage: Components, reach: direct, confidence: low}
+      - {tech: Gas, stage: Components, reach: direct, confidence: low}
+      - {tech: Batteries, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EEC"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EEC"}
+      legal_form: {value: regulation, confidence: high, source: "EEC"}
+      coverage_band: {value: segment, confidence: medium, source: "EEC"}
+      owner: {value: "Eurasian Economic Commission", confidence: high, source: "EEC"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "EEC"}
+    spillovers: []
+    record_status: pilot_unreviewed

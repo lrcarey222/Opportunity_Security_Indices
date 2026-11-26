@@ -100,6 +100,96 @@
       "cells": 66,
       "mean_strength": 13.3,
       "methodology_version": "0.8.0"
+    },
+    {
+      "set": "arg",
+      "country": "ARG",
+      "label": "Argentina",
+      "file": "policy-strength-arg.json",
+      "records": 10,
+      "cells": 66,
+      "mean_strength": 3.6,
+      "methodology_version": "0.8.0"
+    },
+    {
+      "set": "bra",
+      "country": "BRA",
+      "label": "Brazil",
+      "file": "policy-strength-bra.json",
+      "records": 29,
+      "cells": 66,
+      "mean_strength": 12.1,
+      "methodology_version": "0.8.0"
+    },
+    {
+      "set": "chn",
+      "country": "CHN",
+      "label": "China",
+      "file": "policy-strength-chn.json",
+      "records": 30,
+      "cells": 66,
+      "mean_strength": 10.8,
+      "methodology_version": "0.8.0"
+    },
+    {
+      "set": "idn",
+      "country": "IDN",
+      "label": "Indonesia",
+      "file": "policy-strength-idn.json",
+      "records": 16,
+      "cells": 66,
+      "mean_strength": 4.7,
+      "methodology_version": "0.8.0"
+    },
+    {
+      "set": "mex",
+      "country": "MEX",
+      "label": "Mexico",
+      "file": "policy-strength-mex.json",
+      "records": 10,
+      "cells": 66,
+      "mean_strength": 5.7,
+      "methodology_version": "0.8.0"
+    },
+    {
+      "set": "rus",
+      "country": "RUS",
+      "label": "Russia",
+      "file": "policy-strength-rus.json",
+      "records": 15,
+      "cells": 66,
+      "mean_strength": 7.8,
+      "methodology_version": "0.8.0"
+    },
+    {
+      "set": "sau",
+      "country": "SAU",
+      "label": "Saudi Arabia",
+      "file": "policy-strength-sau.json",
+      "records": 15,
+      "cells": 66,
+      "mean_strength": 5,
+      "methodology_version": "0.8.0"
+    },
+    {
+      "set": "zaf",
+      "country": "ZAF",
+      "label": "South Africa",
+      "file": "policy-strength-zaf.json",
+      "records": 15,
+      "cells": 66,
+      "mean_strength": 5.2,
+      "methodology_version": "0.8.0"
+    },
+    {
+      "set": "tur",
+      "country": "TUR",
+      "label": "Türkiye",
+      "file": "policy-strength-tur.json",
+      "records": 18,
+      "cells": 66,
+      "mean_strength": 8,
+      "methodology_version": "0.8.0"
     }
   ]
 }

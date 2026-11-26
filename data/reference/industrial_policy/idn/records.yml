@@ -1,0 +1,371 @@
+# Indonesia policy records: the 11 headline technologies x six stages (methodology 0.8.0). Draft, unreviewed (2026-11-26).
+#
+# Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
+# GTA NIPO and IEA PAMS entries folded in (idn/nipo_screen.csv and idn/pams_screen.csv record every candidate as
+# folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
+# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+
+records:
+
+  - policy_id: IDN-MINERAL-EXPORT-BANS
+    country: IDN
+    policy_name: "Mineral downstreaming: raw nickel ore export ban (2020), bauxite ban (2023), copper concentrate limits with smelter conditions, and export taxes on processed products"
+    source_database: gta_nipo
+    source_ids: ["Mining Law 3/2020"]
+    nipo_ids: [17943, 18218, 19101, 56275, 57383, 58745, 62372, 73888, 103466, 138270, 143978]
+    announcement_date: 2020-01-01
+    status: in_force
+    instrument_type_raw: "export investment controls"
+    instrument_archetype: export_investment_controls
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Extraction, reach: indirect, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: indirect, confidence: medium}
+      - {tech: Electric Grid, stage: Extraction, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Mining Law 3/2020"}
+      targeted_constraints: {value: [import_price_competition, demand_creation], confidence: high, source: "Mining Law 3/2020"}
+      legal_form: {value: statute, confidence: high, source: "Mining Law 3/2020"}
+      materiality_stringency_band: {value: high, confidence: low, source: "Mining Law 3/2020"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Mining Law 3/2020"}
+      owner: {value: "MEMR / Ministry of Trade", confidence: high, source: "Mining Law 3/2020"}
+    spillovers: []
+    analyst_notes: "Built the world's largest nickel refining base, mostly Chinese-owned."
+    record_status: pilot_unreviewed
+  - policy_id: IDN-SMELTER-TAX-HOLIDAY
+    country: IDN
+    policy_name: "Tax holidays (up to 20 years) and industrial-park incentives for nickel smelters and battery materials (pioneer industry, PMK 130/2020)"
+    source_database: statute
+    source_ids: ["PMK 130/2020"]
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PMK 130/2020"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "PMK 130/2020"}
+      legal_form: {value: regulation, confidence: high, source: "PMK 130/2020"}
+      duration_years: {value: 20, confidence: medium, source: "PMK 130/2020"}
+      coverage_band: {value: majority, confidence: medium, source: "PMK 130/2020"}
+      owner: {value: "Ministry of Finance / BKPM", confidence: high, source: "PMK 130/2020"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: IDN-BATTERY-CORP
+    country: IDN
+    policy_name: "Indonesia Battery Corporation (state holding of MIND ID, Pertamina, PLN and Antam) and Danantara joint ventures for cells and precursors"
+    source_database: statute
+    source_ids: ["IBC"]
+    announcement_date: 2021-03-26
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Recovery, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IBC"}
+      targeted_constraints: {value: [high_capital_cost, first_mover_coordination], confidence: high, source: "IBC"}
+      legal_form: {value: executive_action, confidence: high, source: "IBC"}
+      coverage_band: {value: segment, confidence: medium, source: "IBC"}
+      owner: {value: "Ministry of SOEs / Danantara", confidence: high, source: "IBC"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: IDN-EV-PROGRAMME
+    country: IDN
+    policy_name: "EV acceleration (Perpres 55/2019 and 79/2023): local-content (TKDN) path to 40-60%, VAT borne by government for qualifying EVs, duty-free CBU imports for investors committing to local production"
+    source_database: gta_nipo
+    source_ids: ["Perpres 55/2019; 79/2023"]
+    nipo_ids: [73880, 73881, 121684, 121685, 131567]
+    announcement_date: 2019-08-12
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [competitiveness, deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Components, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Perpres 55/2019; 79/2023"}
+      targeted_constraints: {value: [import_price_competition, demand_creation, high_capital_cost], confidence: high, source: "Perpres 55/2019; 79/2023"}
+      legal_form: {value: regulation, confidence: high, source: "Perpres 55/2019; 79/2023"}
+      coverage_band: {value: majority, confidence: medium, source: "Perpres 55/2019; 79/2023"}
+      owner: {value: "Ministry of Industry / Ministry of Finance", confidence: high, source: "Perpres 55/2019; 79/2023"}
+      conditionality: {value: performance_linked, confidence: medium, source: "Perpres 55/2019; 79/2023", evidence: "Import incentive repaid if local production commitments are missed."}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: IDN-EV-CHARGING
+    pams_ids: [6396, 10543]
+    country: IDN
+    policy_name: "EV charging infrastructure regulation and PLN charging build-out plan"
+    source_database: iea_pams
+    source_ids: ["MEMR Regulation 13/2020"]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MEMR Regulation 13/2020"}
+      targeted_constraints: {value: [network_coordination], confidence: high, source: "MEMR Regulation 13/2020"}
+      legal_form: {value: regulation, confidence: high, source: "MEMR Regulation 13/2020"}
+      coverage_band: {value: market_wide, confidence: medium, source: "MEMR Regulation 13/2020"}
+      owner: {value: "MEMR / PLN", confidence: high, source: "MEMR Regulation 13/2020"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: IDN-TKDN-POWER
+    pams_ids: [9388]
+    country: IDN
+    policy_name: "Local-content (TKDN) rules for power infrastructure, including solar modules (2025 guidelines)"
+    source_database: iea_pams
+    source_ids: ["Ministry of Industry TKDN rules"]
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Components, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Ministry of Industry TKDN rules"}
+      targeted_constraints: {value: [import_price_competition, demand_creation], confidence: high, source: "Ministry of Industry TKDN rules"}
+      legal_form: {value: regulation, confidence: high, source: "Ministry of Industry TKDN rules"}
+      coverage_band: {value: majority, confidence: medium, source: "Ministry of Industry TKDN rules"}
+      owner: {value: "Ministry of Industry", confidence: high, source: "Ministry of Industry TKDN rules"}
+    spillovers:
+      - {tech: Solar, stage: Deployment, direction: negative, mechanism: "Raises module costs and has delayed projects.", source: analyst}
+    record_status: pilot_unreviewed
+  - policy_id: IDN-RE-PRICING
+    pams_ids: [3868, 9176]
+    country: IDN
+    policy_name: "Renewable electricity ceiling prices for PLN purchases (Perpres 112/2022) and VAT and duty exemptions for renewable equipment"
+    source_database: iea_pams
+    source_ids: ["Perpres 112/2022"]
+    announcement_date: 2022-09-13
+    status: in_force
+    instrument_type_raw: "long term offtake"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Perpres 112/2022"}
+      targeted_constraints: {value: [demand_creation, counterparty_credit_risk], confidence: high, source: "Perpres 112/2022"}
+      legal_form: {value: regulation, confidence: high, source: "Perpres 112/2022"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Perpres 112/2022"}
+      owner: {value: "MEMR / PLN", confidence: high, source: "Perpres 112/2022"}
+    spillovers: []
+    analyst_notes: "Also bars new coal plants outside industrial captive use."
+    record_status: pilot_unreviewed
+  - policy_id: IDN-RUPTL-PROCUREMENT
+    pams_ids: [3869, 10545]
+    country: IDN
+    policy_name: "PLN electricity plan (RUPTL 2025-34) and procurement of renewables and battery storage"
+    source_database: iea_pams
+    source_ids: ["RUPTL"]
+    status: in_force
+    instrument_type_raw: "government procurement"
+    instrument_archetype: government_procurement
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "RUPTL"}
+      targeted_constraints: {value: [demand_creation, network_coordination], confidence: high, source: "RUPTL"}
+      legal_form: {value: regulation, confidence: high, source: "RUPTL"}
+      coverage_band: {value: market_wide, confidence: medium, source: "RUPTL"}
+      owner: {value: "PLN / MEMR", confidence: high, source: "RUPTL"}
+      implementation_capacity: {value: thin, confidence: low, source: "RUPTL", evidence: "Earlier plans slipped badly (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: IDN-ROOFTOP-SOLAR
+    pams_ids: [6395, 8979]
+    country: IDN
+    policy_name: "Rooftop solar rules: quota-based connection after export credits ended (MEMR 2/2024)"
+    source_database: iea_pams
+    source_ids: ["MEMR Regulation 2/2024"]
+    announcement_date: 2024-01-29
+    status: in_force
+    instrument_type_raw: "interconnection access rules"
+    instrument_archetype: interconnection_access_rules
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MEMR Regulation 2/2024"}
+      targeted_constraints: {value: [network_coordination], confidence: high, source: "MEMR Regulation 2/2024"}
+      legal_form: {value: regulation, confidence: high, source: "MEMR Regulation 2/2024"}
+      coverage_band: {value: segment, confidence: medium, source: "MEMR Regulation 2/2024"}
+      owner: {value: "MEMR / PLN", confidence: high, source: "MEMR Regulation 2/2024"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: IDN-GEOTHERMAL
+    pams_ids: [2715, 2807, 3387, 3389, 3395]
+    country: IDN
+    policy_name: "Geothermal Law 21/2014, government drilling and the geothermal fund (PISP/GREM), and ceiling tariffs"
+    source_database: iea_pams
+    source_ids: ["Law 21/2014"]
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Geothermal, stage: Extraction, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 21/2014"}
+      targeted_constraints: {value: [technology_performance_risk, land_permits_consent, high_capital_cost], confidence: high, source: "Law 21/2014"}
+      legal_form: {value: statute, confidence: high, source: "Law 21/2014"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Law 21/2014"}
+      owner: {value: "MEMR / PT SMI", confidence: high, source: "Law 21/2014"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: IDN-CARBON-PRICING
+    pams_ids: [8476, 10295]
+    country: IDN
+    policy_name: "Power-sector emissions trading (2023) under the carbon-pricing regulation (Perpres 98/2021)"
+    source_database: iea_pams
+    source_ids: ["Perpres 98/2021"]
+    status: in_force
+    instrument_type_raw: "carbon pricing"
+    instrument_archetype: carbon_pricing
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: indirect, confidence: low}
+      - {tech: Geothermal, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Perpres 98/2021"}
+      targeted_constraints: {value: [pricing_externalities], confidence: high, source: "Perpres 98/2021"}
+      legal_form: {value: regulation, confidence: high, source: "Perpres 98/2021"}
+      coverage_band: {value: segment, confidence: medium, source: "Perpres 98/2021"}
+      owner: {value: "MEMR", confidence: high, source: "Perpres 98/2021"}
+    spillovers:
+      - {tech: Coal, stage: Deployment, direction: negative, mechanism: "Intensity caps on coal plants; prices very low.", source: analyst}
+    analyst_notes: "Intensity-based with very low prices; weak coverage."
+    record_status: pilot_unreviewed
+  - policy_id: IDN-COAL-SUPPORT
+    pams_ids: [12037]
+    country: IDN
+    policy_name: "Coal domestic market obligation (25%) with USD 70/t price cap for PLN, coal royalty and import-duty relief"
+    source_database: gta_nipo
+    source_ids: ["MEMR 25/2018; Kepmen 13/2022"]
+    nipo_ids: [13775, 57380, 98609, 98681, 145017]
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Coal, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Coal, stage: Extraction, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MEMR 25/2018; Kepmen 13/2022"}
+      targeted_constraints: {value: [price_volatility_forward_markets, market_design], confidence: high, source: "MEMR 25/2018; Kepmen 13/2022"}
+      legal_form: {value: regulation, confidence: high, source: "MEMR 25/2018; Kepmen 13/2022"}
+      coverage_band: {value: market_wide, confidence: medium, source: "MEMR 25/2018; Kepmen 13/2022"}
+      owner: {value: "MEMR", confidence: high, source: "MEMR 25/2018; Kepmen 13/2022"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: IDN-PERTAMINA-STATE
+    country: IDN
+    policy_name: "State ownership and capital injections for Pertamina"
+    source_database: gta_nipo
+    source_ids: ["State capital injection"]
+    nipo_ids: [129739]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    financial_value_usd: 2.17e+8
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Refining, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "State capital injection"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "State capital injection"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "State capital injection"}
+      coverage_band: {value: majority, confidence: medium, source: "State capital injection"}
+      owner: {value: "Ministry of Finance", confidence: high, source: "State capital injection"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: IDN-UPSTREAM-FISCAL
+    country: IDN
+    policy_name: "Upstream oil and gas fiscal incentives (VAT and import exemptions, flexible cost-recovery and gross-split contracts)"
+    source_database: gta_nipo
+    source_ids: ["PP 27/2017; PP 53/2017"]
+    nipo_ids: [80985]
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PP 27/2017; PP 53/2017"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "PP 27/2017; PP 53/2017"}
+      legal_form: {value: regulation, confidence: high, source: "PP 27/2017; PP 53/2017"}
+      coverage_band: {value: market_wide, confidence: medium, source: "PP 27/2017; PP 53/2017"}
+      owner: {value: "SKK Migas / MEMR", confidence: high, source: "PP 27/2017; PP 53/2017"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: IDN-GAS-PRICE-CAP
+    country: IDN
+    policy_name: "Gas price cap for industry and power (HGBT, USD 6/MMBtu) and domestic market obligation for gas"
+    source_database: statute
+    source_ids: ["Perpres 121/2020"]
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Perpres 121/2020"}
+      targeted_constraints: {value: [price_volatility_forward_markets], confidence: high, source: "Perpres 121/2020"}
+      legal_form: {value: regulation, confidence: high, source: "Perpres 121/2020"}
+      coverage_band: {value: segment, confidence: medium, source: "Perpres 121/2020"}
+      owner: {value: "MEMR", confidence: high, source: "Perpres 121/2020"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: IDN-ENERGY-BUFFER-RESERVES
+    pams_ids: [10256]
+    country: IDN
+    policy_name: "Energy buffer reserves (Perpres 96/2024): government fuel and LPG reserves"
+    source_database: iea_pams
+    source_ids: ["Perpres 96/2024"]
+    announcement_date: 2024-10-01
+    status: in_force
+    instrument_type_raw: "strategic stockpile"
+    instrument_archetype: strategic_stockpile
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Refining, reach: direct, confidence: low}
+      - {tech: Oil, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Perpres 96/2024"}
+      targeted_constraints: {value: [price_volatility_forward_markets, external_constraints], confidence: high, source: "Perpres 96/2024"}
+      legal_form: {value: regulation, confidence: high, source: "Perpres 96/2024"}
+      coverage_band: {value: segment, confidence: medium, source: "Perpres 96/2024"}
+      owner: {value: "DEN / MEMR", confidence: high, source: "Perpres 96/2024"}
+      implementation_capacity: {value: thin, confidence: low, source: "Perpres 96/2024", evidence: "Reserves not yet built (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed

@@ -1,0 +1,234 @@
+# Mexico policy records: the 11 headline technologies x six stages (methodology 0.8.0). Draft, unreviewed (2026-11-26).
+#
+# Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
+# GTA NIPO and IEA PAMS entries folded in (mex/nipo_screen.csv and mex/pams_screen.csv record every candidate as
+# folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
+# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+
+records:
+
+  - policy_id: MEX-TARIFFS-2025
+    country: MEX
+    policy_name: "Tariff increases of up to 50% on about 1,460 lines from non-FTA countries (2026), including cars and EVs, auto parts, steel and textiles"
+    source_database: statute
+    source_ids: ["Decree amending LIGIE (December 2025)"]
+    announcement_date: 2026-01-01
+    status: in_force
+    instrument_type_raw: "import tariff or restriction"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Decree amending LIGIE (December 2025)"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "Decree amending LIGIE (December 2025)"}
+      legal_form: {value: statute, confidence: high, source: "Decree amending LIGIE (December 2025)"}
+      coverage_band: {value: segment, confidence: medium, source: "Decree amending LIGIE (December 2025)"}
+      owner: {value: "Secretaria de Economia", confidence: high, source: "Decree amending LIGIE (December 2025)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: MEX-TRADE-REMEDIES
+    country: MEX
+    policy_name: "Anti-dumping duties on steel pipes and tubing and aluminium foil"
+    source_database: gta_nipo
+    source_ids: ["UPCI"]
+    nipo_ids: [15706, 16687, 19266, 19268, 55934, 55935, 63072]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Oil, stage: Components, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "UPCI"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "UPCI"}
+      legal_form: {value: regulation, confidence: high, source: "UPCI"}
+      coverage_band: {value: segment, confidence: medium, source: "UPCI"}
+      owner: {value: "Secretaria de Economia", confidence: high, source: "UPCI"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "UPCI"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: MEX-PLAN-MEXICO-INCENTIVES
+    country: MEX
+    policy_name: "Plan Mexico investment incentives (2025): immediate deduction of new fixed assets (up to 91%) and training deductions to 2030"
+    source_database: statute
+    source_ids: ["Decree of 21 January 2025"]
+    announcement_date: 2025-01-21
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Solar, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Decree of 21 January 2025"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Decree of 21 January 2025"}
+      legal_form: {value: executive_action, confidence: high, source: "Decree of 21 January 2025"}
+      duration_years: {value: 5, confidence: medium, source: "Decree of 21 January 2025"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Decree of 21 January 2025"}
+      owner: {value: "SHCP / Economia", confidence: high, source: "Decree of 21 January 2025"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: MEX-PEMEX-STATE
+    country: MEX
+    policy_name: "Pemex capitalisation (USD 13.8bn, 2025), the new petroleum duty for welfare replacing upstream taxes, and Pemex's reserved role"
+    source_database: gta_nipo
+    source_ids: ["Ley de Ingresos sobre Hidrocarburos 2025"]
+    nipo_ids: [55953, 149475]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    financial_value_usd: 1.38e+10
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Refining, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Ley de Ingresos sobre Hidrocarburos 2025"}
+      targeted_constraints: {value: [high_capital_cost, fiscal_sustainability], confidence: high, source: "Ley de Ingresos sobre Hidrocarburos 2025"}
+      legal_form: {value: statute, confidence: high, source: "Ley de Ingresos sobre Hidrocarburos 2025"}
+      coverage_band: {value: majority, confidence: medium, source: "Ley de Ingresos sobre Hidrocarburos 2025"}
+      owner: {value: "SHCP / Pemex", confidence: high, source: "Ley de Ingresos sobre Hidrocarburos 2025"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: MEX-ELECTRICITY-LAW-2025
+    pams_ids: [12306]
+    country: MEX
+    policy_name: "Electricity sector law (2025) and binding national plan 2024-38: CFE keeps at least 54% of generation; private plants through mixed schemes and self-supply"
+    source_database: iea_pams
+    source_ids: ["Ley del Sector Electrico (March 2025)"]
+    announcement_date: 2025-03-18
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [security, deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Ley del Sector Electrico (March 2025)"}
+      targeted_constraints: {value: [market_design, network_coordination], confidence: high, source: "Ley del Sector Electrico (March 2025)"}
+      legal_form: {value: statute, confidence: high, source: "Ley del Sector Electrico (March 2025)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Ley del Sector Electrico (March 2025)"}
+      owner: {value: "SENER / CFE", confidence: high, source: "Ley del Sector Electrico (March 2025)"}
+    spillovers: []
+    analyst_notes: "Restores state dominance; private renewables depend on CFE partnership."
+    record_status: pilot_unreviewed
+  - policy_id: MEX-CEL-OBLIGATION
+    pams_ids: [976, 1243]
+    country: MEX
+    policy_name: "Clean energy certificate obligation for large consumers and suppliers (Energy Transition Law 2015)"
+    source_database: iea_pams
+    source_ids: ["LTE 2015"]
+    status: in_force
+    instrument_type_raw: "demand mandate"
+    instrument_archetype: demand_mandate
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Nuclear, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "LTE 2015"}
+      targeted_constraints: {value: [demand_creation, pricing_externalities], confidence: high, source: "LTE 2015"}
+      legal_form: {value: statute, confidence: high, source: "LTE 2015"}
+      coverage_band: {value: market_wide, confidence: medium, source: "LTE 2015"}
+      owner: {value: "SENER / CRE", confidence: high, source: "LTE 2015"}
+      implementation_capacity: {value: thin, confidence: low, source: "LTE 2015", evidence: "Certificates opened to legacy CFE plants in 2019, diluting the obligation (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: MEX-DISTRIBUTED-GENERATION
+    pams_ids: [2438, 3458, 3459, 9140]
+    country: MEX
+    policy_name: "Distributed generation under 0.7 MW with net metering and interconnection contracts"
+    source_database: iea_pams
+    source_ids: ["CRE resolutions"]
+    status: in_force
+    instrument_type_raw: "interconnection access rules"
+    instrument_archetype: interconnection_access_rules
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "CRE resolutions"}
+      targeted_constraints: {value: [network_coordination], confidence: high, source: "CRE resolutions"}
+      legal_form: {value: regulation, confidence: high, source: "CRE resolutions"}
+      coverage_band: {value: market_wide, confidence: medium, source: "CRE resolutions"}
+      owner: {value: "CRE / CFE", confidence: high, source: "CRE resolutions"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: MEX-GEOTHERMAL
+    pams_ids: [3465]
+    country: MEX
+    policy_name: "Geothermal Law (2014) and CFE geothermal concessions"
+    source_database: iea_pams
+    source_ids: ["Ley de Energia Geotermica 2014"]
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Geothermal, stage: Extraction, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Ley de Energia Geotermica 2014"}
+      targeted_constraints: {value: [land_permits_consent, technology_performance_risk], confidence: high, source: "Ley de Energia Geotermica 2014"}
+      legal_form: {value: statute, confidence: high, source: "Ley de Energia Geotermica 2014"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Ley de Energia Geotermica 2014"}
+      owner: {value: "SENER", confidence: high, source: "Ley de Energia Geotermica 2014"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: MEX-EV-INCENTIVES
+    pams_ids: [1842, 1917, 4254, 4255, 11101]
+    country: MEX
+    policy_name: "EV incentives: income-tax deduction for EV purchase, preferential charging tariffs, no-drive-day and ownership-tax exemptions, CFE public charging"
+    source_database: iea_pams
+    source_ids: ["LISR Art. 28 and 34"]
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "LISR Art. 28 and 34"}
+      targeted_constraints: {value: [high_capital_cost, network_coordination], confidence: high, source: "LISR Art. 28 and 34"}
+      legal_form: {value: statute, confidence: high, source: "LISR Art. 28 and 34"}
+      coverage_band: {value: segment, confidence: medium, source: "LISR Art. 28 and 34"}
+      owner: {value: "SHCP / CFE / states", confidence: high, source: "LISR Art. 28 and 34"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: MEX-LITHIUM-NATIONALISATION
+    country: MEX
+    policy_name: "Lithium reserved to the state (2022 mining law reform) through LitioMx"
+    source_database: statute
+    source_ids: ["Mining Law reform 2022"]
+    announcement_date: 2022-04-20
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: low}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Mining Law reform 2022"}
+      targeted_constraints: {value: [high_capital_cost, public_data_gaps], confidence: high, source: "Mining Law reform 2022"}
+      legal_form: {value: statute, confidence: high, source: "Mining Law reform 2022"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Mining Law reform 2022"}
+      owner: {value: "LitioMx", confidence: high, source: "Mining Law reform 2022"}
+      implementation_capacity: {value: thin, confidence: low, source: "Mining Law reform 2022", evidence: "No production; clay deposits unproven."}
+    spillovers: []
+    analyst_notes: "Excludes private investment; scored as weak state support."
+    record_status: pilot_unreviewed

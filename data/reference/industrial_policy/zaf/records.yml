@@ -1,0 +1,343 @@
+# South Africa policy records: the 11 headline technologies x six stages (methodology 0.8.0). Draft, unreviewed (2026-11-26).
+#
+# Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
+# GTA NIPO and IEA PAMS entries folded in (zaf/nipo_screen.csv and zaf/pams_screen.csv record every candidate as
+# folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
+# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+
+records:
+
+  - policy_id: ZAF-REIPPPP
+    pams_ids: [8264]
+    country: ZAF
+    policy_name: "Renewable Energy IPP Procurement Programme (bid windows 1-7) with local-content and economic-development requirements"
+    source_database: gta_nipo
+    source_ids: ["IPP Office / DMRE determinations"]
+    nipo_ids: [73543]
+    status: in_force
+    instrument_type_raw: "long term offtake"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium, note: "Towers."}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IPP Office / DMRE determinations"}
+      targeted_constraints: {value: [demand_creation, counterparty_credit_risk], confidence: high, source: "IPP Office / DMRE determinations"}
+      legal_form: {value: regulation, confidence: high, source: "IPP Office / DMRE determinations"}
+      duration_years: {value: 20, confidence: medium, source: "IPP Office / DMRE determinations"}
+      coverage_band: {value: majority, confidence: medium, source: "IPP Office / DMRE determinations"}
+      owner: {value: "DMRE / IPP Office", confidence: high, source: "IPP Office / DMRE determinations"}
+      implementation_capacity: {value: thin, confidence: low, source: "IPP Office / DMRE determinations", evidence: "Grid limits stalled later bid windows (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ZAF-BESIPPPP
+    country: ZAF
+    policy_name: "Battery Energy Storage IPP Procurement Programme (bid windows 1-3, 2023-25) and Eskom storage"
+    source_database: statute
+    source_ids: ["BESIPPPP"]
+    announcement_date: 2023-03-01
+    status: in_force
+    instrument_type_raw: "long term offtake"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [deployment, security]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "BESIPPPP"}
+      targeted_constraints: {value: [demand_creation, high_capital_cost], confidence: high, source: "BESIPPPP"}
+      legal_form: {value: regulation, confidence: high, source: "BESIPPPP"}
+      duration_years: {value: 15, confidence: medium, source: "BESIPPPP"}
+      coverage_band: {value: majority, confidence: medium, source: "BESIPPPP"}
+      owner: {value: "DMRE / IPP Office", confidence: high, source: "BESIPPPP"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ZAF-EMBEDDED-GENERATION
+    pams_ids: [6709]
+    country: ZAF
+    policy_name: "Removal of the licensing threshold for embedded generation (2022-23) and the Electricity Regulation Amendment Act (2024) opening a wholesale market"
+    source_database: iea_pams
+    source_ids: ["Electricity Regulation Amendment Act 2024"]
+    announcement_date: 2024-08-09
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Deployment, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Electricity Regulation Amendment Act 2024"}
+      targeted_constraints: {value: [market_design, land_permits_consent], confidence: high, source: "Electricity Regulation Amendment Act 2024"}
+      legal_form: {value: statute, confidence: high, source: "Electricity Regulation Amendment Act 2024"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Electricity Regulation Amendment Act 2024"}
+      owner: {value: "DMRE / NERSA", confidence: high, source: "Electricity Regulation Amendment Act 2024"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ZAF-TRANSMISSION-IPP
+    pams_ids: [9324]
+    country: ZAF
+    policy_name: "Independent Transmission Projects programme (2024-25) and Eskom transmission build"
+    source_database: iea_pams
+    source_ids: ["ITP programme"]
+    status: announced
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Deployment, reach: indirect, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ITP programme"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "ITP programme"}
+      legal_form: {value: regulation, confidence: high, source: "ITP programme"}
+      coverage_band: {value: majority, confidence: medium, source: "ITP programme"}
+      owner: {value: "DEE / NTCSA", confidence: high, source: "ITP programme"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ZAF-RENEWABLE-TAX-INCENTIVES
+    pams_ids: [7902]
+    country: ZAF
+    policy_name: "Section 12B renewable energy capital allowance (enhanced 125% for 2023-25) and rooftop solar rebate"
+    source_database: iea_pams
+    source_ids: ["Income Tax Act s.12B"]
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Income Tax Act s.12B"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Income Tax Act s.12B"}
+      legal_form: {value: statute, confidence: high, source: "Income Tax Act s.12B"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Income Tax Act s.12B"}
+      owner: {value: "SARS / National Treasury", confidence: high, source: "Income Tax Act s.12B"}
+      exit_logic: {value: scheduled_taper, confidence: medium, source: "Income Tax Act s.12B"}
+    spillovers: []
+    analyst_notes: "The enhanced allowance expired in February 2025 (verify)."
+    record_status: pilot_unreviewed
+  - policy_id: ZAF-DESIGNATED-PROCUREMENT
+    country: ZAF
+    policy_name: "Designated-sector local content in public procurement: transformers, shunt reactors and MV switchgear"
+    source_database: gta_nipo
+    source_ids: ["PPPFA designations"]
+    nipo_ids: [55788, 111477]
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PPPFA designations"}
+      targeted_constraints: {value: [demand_creation, import_price_competition], confidence: high, source: "PPPFA designations"}
+      legal_form: {value: regulation, confidence: high, source: "PPPFA designations"}
+      coverage_band: {value: segment, confidence: medium, source: "PPPFA designations"}
+      owner: {value: "DTIC / National Treasury", confidence: high, source: "PPPFA designations"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ZAF-TARIFFS-CLEANTECH
+    country: ZAF
+    policy_name: "Tariffs on solar panels (10% from 2024), transformer cores, power-line towers and cables, and anti-dumping on wire and cable"
+    source_database: gta_nipo
+    source_ids: ["ITAC"]
+    nipo_ids: [15750, 16901, 61771, 138116, 146365, 146371]
+    announcement_date: 2024-07-01
+    status: in_force
+    instrument_type_raw: "import tariff or restriction"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ITAC"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "ITAC"}
+      legal_form: {value: regulation, confidence: high, source: "ITAC"}
+      coverage_band: {value: segment, confidence: medium, source: "ITAC"}
+      owner: {value: "ITAC / SARS", confidence: high, source: "ITAC"}
+    spillovers:
+      - {tech: Solar, stage: Deployment, direction: negative, mechanism: "Raises module costs.", source: analyst}
+    record_status: pilot_unreviewed
+  - policy_id: ZAF-TRADE-REMEDIES-PIPES
+    country: ZAF
+    policy_name: "Duties on steel tubes and pipes"
+    source_database: gta_nipo
+    source_ids: ["ITAC"]
+    nipo_ids: [13303, 101112, 101143, 150144]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Oil, stage: Components, reach: direct, confidence: low}
+      - {tech: Gas, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ITAC"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "ITAC"}
+      legal_form: {value: regulation, confidence: high, source: "ITAC"}
+      coverage_band: {value: segment, confidence: medium, source: "ITAC"}
+      owner: {value: "ITAC", confidence: high, source: "ITAC"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "ITAC"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ZAF-AUTO-EV
+    country: ZAF
+    policy_name: "Automotive Production and Development Programme (APDP) and the 150% investment allowance for EV and hydrogen vehicle production (from March 2026); IDC equity in BAIC SA"
+    source_database: gta_nipo
+    source_ids: ["Income Tax Act s.12V (2024)"]
+    nipo_ids: [159737]
+    announcement_date: 2026-03-01
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Income Tax Act s.12V (2024)"}
+      targeted_constraints: {value: [high_capital_cost, import_price_competition], confidence: high, source: "Income Tax Act s.12V (2024)"}
+      legal_form: {value: statute, confidence: high, source: "Income Tax Act s.12V (2024)"}
+      duration_years: {value: 10, confidence: medium, source: "Income Tax Act s.12V (2024)"}
+      coverage_band: {value: majority, confidence: medium, source: "Income Tax Act s.12V (2024)"}
+      owner: {value: "DTIC / SARS", confidence: high, source: "Income Tax Act s.12V (2024)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ZAF-IDC-CRITICAL-MINERALS
+    country: ZAF
+    policy_name: "IDC and PIC finance for critical minerals: rare earths (Frontier, Zandkopsdrift), manganese (Giyani), phosphates (Foskor), copper (Palabora) and aluminium"
+    source_database: gta_nipo
+    source_ids: ["IDC"]
+    nipo_ids: [116612, 149499, 149517, 149764, 150202, 156466, 159738]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security, competitiveness]
+    financial_value_usd: 2.36e+8
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IDC"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "IDC"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "IDC"}
+      coverage_band: {value: segment, confidence: medium, source: "IDC"}
+      owner: {value: "IDC / PIC", confidence: high, source: "IDC"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ZAF-IDC-COMPONENT-FINANCE
+    country: ZAF
+    policy_name: "IDC loans to wind-component and casting makers (Naledi RingRollers, Cast Products)"
+    source_database: gta_nipo
+    source_ids: ["IDC"]
+    nipo_ids: [149715, 149875]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [competitiveness]
+    financial_value_usd: 2.67e+7
+    mappings:
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IDC"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "IDC"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "IDC"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "IDC"}
+      owner: {value: "IDC", confidence: high, source: "IDC"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ZAF-IDC-COAL
+    country: ZAF
+    policy_name: "IDC loan to a coal mine (Wonderfontein)"
+    source_database: gta_nipo
+    source_ids: ["IDC"]
+    nipo_ids: [149518]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [security]
+    financial_value_usd: 3.51e+7
+    mappings:
+      - {tech: Coal, stage: Extraction, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IDC"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "IDC"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "IDC"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "IDC"}
+      owner: {value: "IDC", confidence: high, source: "IDC"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ZAF-ESKOM-DEBT-RELIEF
+    country: ZAF
+    policy_name: "Eskom debt relief (ZAR 254bn, 2023-26) keeping the coal-heavy utility solvent"
+    source_database: statute
+    source_ids: ["Eskom Debt Relief Act 2023"]
+    announcement_date: 2023-06-01
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    mappings:
+      - {tech: Coal, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Eskom Debt Relief Act 2023"}
+      targeted_constraints: {value: [counterparty_credit_risk, fiscal_sustainability], confidence: high, source: "Eskom Debt Relief Act 2023"}
+      legal_form: {value: statute, confidence: high, source: "Eskom Debt Relief Act 2023"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Eskom Debt Relief Act 2023"}
+      owner: {value: "National Treasury", confidence: high, source: "Eskom Debt Relief Act 2023"}
+      conditionality: {value: performance_linked, confidence: medium, source: "Eskom Debt Relief Act 2023", evidence: "Conditions on capex and municipal debt."}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ZAF-KOEBERG-LTO
+    country: ZAF
+    policy_name: "Koeberg life extension to 2044-45"
+    source_database: statute
+    source_ids: ["NNR licence decisions 2024-25"]
+    status: in_force
+    instrument_type_raw: "performance standard"
+    instrument_archetype: performance_standard
+    stated_objectives: [security]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "NNR licence decisions 2024-25"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "NNR licence decisions 2024-25"}
+      legal_form: {value: regulation, confidence: high, source: "NNR licence decisions 2024-25"}
+      coverage_band: {value: segment, confidence: medium, source: "NNR licence decisions 2024-25"}
+      owner: {value: "NNR / Eskom", confidence: high, source: "NNR licence decisions 2024-25"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: ZAF-EPR
+    pams_ids: [10183]
+    country: ZAF
+    policy_name: "Extended producer responsibility regulations (2020-21), including portable batteries"
+    source_database: iea_pams
+    source_ids: ["NEMWA EPR regulations"]
+    status: in_force
+    instrument_type_raw: "circularity mandate"
+    instrument_archetype: circularity_mandate
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "NEMWA EPR regulations"}
+      targeted_constraints: {value: [end_of_life_circularity], confidence: high, source: "NEMWA EPR regulations"}
+      legal_form: {value: regulation, confidence: high, source: "NEMWA EPR regulations"}
+      coverage_band: {value: market_wide, confidence: medium, source: "NEMWA EPR regulations"}
+      owner: {value: "DFFE", confidence: high, source: "NEMWA EPR regulations"}
+    spillovers: []
+    record_status: pilot_unreviewed

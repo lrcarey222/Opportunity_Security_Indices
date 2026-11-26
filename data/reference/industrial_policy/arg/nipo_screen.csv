@@ -1,0 +1,26 @@
+entry_id,decision,record_id,reason
+11071,programme,ARG-YPF-STATE,
+15102,excluded,,"Motorcycle, bus or car programme not specific to EVs"
+15364,excluded,,"Motorcycle, bus or car programme not specific to EVs"
+17097,excluded,,Product outside the 11 technologies sharing HS codes (electrical connection terminals)
+17705,excluded,,"Old or general measure (public procurement of fuels, shipping credit line)"
+20092,excluded,,"Motorcycle, bus or car programme not specific to EVs"
+20708,excluded,,"Motorcycle, bus or car programme not specific to EVs"
+55967,programme,ARG-PLAN-GAS,
+57714,excluded,,"General import licensing, capital-goods or MERCOSUR tariff update; not targeted at these technologies"
+62665,excluded,,"Motorcycle, bus or car programme not specific to EVs"
+63152,excluded,,"General import licensing, capital-goods or MERCOSUR tariff update; not targeted at these technologies"
+68862,excluded,,"General import licensing, capital-goods or MERCOSUR tariff update; not targeted at these technologies"
+99954,excluded,,"Old or general measure (public procurement of fuels, shipping credit line)"
+100064,excluded,,"General import licensing, capital-goods or MERCOSUR tariff update; not targeted at these technologies"
+114352,excluded,,"Multilateral development bank loan (CAF), not Argentine policy"
+116727,excluded,,"Multilateral development bank loan (CAF), not Argentine policy"
+122856,programme,ARG-YPF-STATE,
+122864,excluded,,"Motorcycle, bus or car programme not specific to EVs"
+122947,excluded,,"Motorcycle, bus or car programme not specific to EVs"
+134829,programme,ARG-HYDROCARBON-EXPORT-REGIME,
+136372,excluded,,"General import licensing, capital-goods or MERCOSUR tariff update; not targeted at these technologies"
+140558,excluded,,"General import licensing, capital-goods or MERCOSUR tariff update; not targeted at these technologies"
+145827,programme,ARG-RIGI,
+156953,programme,ARG-RIGI,
+157765,programme,ARG-RIGI,

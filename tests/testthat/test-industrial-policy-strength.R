@@ -357,7 +357,7 @@ test_that("the US records, contexts and NIPO and PAMS screens are consistent", {
 })
 
 test_that("the country sets (JPN, KOR, AUS, CAN, GBR, FRA, DEU, IND, ITA) are complete and consistent with their screens", {
-  for (set in c("jpn", "kor", "aus", "can", "gbr", "fra", "deu", "ind", "ita")) {
+  for (set in c("jpn", "kor", "aus", "can", "gbr", "fra", "deu", "ind", "ita", "arg", "bra", "chn", "idn", "mex", "rus", "sau", "zaf", "tur")) {
     d <- file.path(ipt_root(), "data", "reference", "industrial_policy", set)
     recs <- ips_read_records(file.path(d, "records.yml"), onto)
     ctxs <- ips_read_contexts(file.path(d, "contexts.csv"), onto)

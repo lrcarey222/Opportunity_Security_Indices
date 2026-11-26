@@ -1,0 +1,411 @@
+# Turkiye policy records: the 11 headline technologies x six stages (methodology 0.8.0). Draft, unreviewed (2026-11-26).
+#
+# Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
+# GTA NIPO and IEA PAMS entries folded in (tur/nipo_screen.csv and tur/pams_screen.csv record every candidate as
+# folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
+# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+
+records:
+
+  - policy_id: TUR-YEKA
+    pams_ids: [5796, 8167, 9513]
+    country: TUR
+    policy_name: "YEKA renewable energy resource-area auctions with domestic manufacturing requirements (factory commitments for modules and turbines)"
+    source_database: iea_pams
+    source_ids: ["YEKA Regulation 2016"]
+    status: in_force
+    instrument_type_raw: "long term offtake"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "YEKA Regulation 2016"}
+      targeted_constraints: {value: [demand_creation, import_price_competition, land_permits_consent], confidence: high, source: "YEKA Regulation 2016"}
+      legal_form: {value: regulation, confidence: high, source: "YEKA Regulation 2016"}
+      duration_years: {value: 20, confidence: medium, source: "YEKA Regulation 2016"}
+      coverage_band: {value: majority, confidence: medium, source: "YEKA Regulation 2016"}
+      owner: {value: "MENR", confidence: high, source: "YEKA Regulation 2016"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-YEKDEM
+    pams_ids: [2914, 5848]
+    country: TUR
+    policy_name: "YEKDEM feed-in support (2021-30 in Turkish lira with caps) and the local-content bonus for domestic equipment"
+    source_database: gta_nipo
+    source_ids: ["Law 5346; Presidential Decision 3453 (2021)"]
+    nipo_ids: [19253]
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 5346; Presidential Decision 3453 (2021)"}
+      targeted_constraints: {value: [price_volatility_forward_markets, demand_creation], confidence: high, source: "Law 5346; Presidential Decision 3453 (2021)"}
+      legal_form: {value: statute, confidence: high, source: "Law 5346; Presidential Decision 3453 (2021)"}
+      duration_years: {value: 10, confidence: medium, source: "Law 5346; Presidential Decision 3453 (2021)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Law 5346; Presidential Decision 3453 (2021)"}
+      owner: {value: "MENR / EPDK", confidence: high, source: "Law 5346; Presidential Decision 3453 (2021)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-GEOTHERMAL
+    pams_ids: [2553]
+    country: TUR
+    policy_name: "Geothermal resources law (5686) licensing and exploration rights"
+    source_database: iea_pams
+    source_ids: ["Law 5686 (2007)"]
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Geothermal, stage: Extraction, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Law 5686 (2007)"}
+      targeted_constraints: {value: [land_permits_consent, technology_performance_risk], confidence: high, source: "Law 5686 (2007)"}
+      legal_form: {value: statute, confidence: high, source: "Law 5686 (2007)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Law 5686 (2007)"}
+      owner: {value: "MAPEG", confidence: high, source: "Law 5686 (2007)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-STORAGE-LICENSING
+    country: TUR
+    policy_name: "Storage-linked capacity licences (2022-23; about 33 GW of pre-licences) letting wind and solar add capacity if paired with storage"
+    source_database: statute
+    source_ids: ["EPDK storage regulation 2022"]
+    status: in_force
+    instrument_type_raw: "interconnection access rules"
+    instrument_archetype: interconnection_access_rules
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: indirect, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EPDK storage regulation 2022"}
+      targeted_constraints: {value: [network_coordination, demand_creation], confidence: high, source: "EPDK storage regulation 2022"}
+      legal_form: {value: regulation, confidence: high, source: "EPDK storage regulation 2022"}
+      coverage_band: {value: majority, confidence: medium, source: "EPDK storage regulation 2022"}
+      owner: {value: "EPDK", confidence: high, source: "EPDK storage regulation 2022"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-GRID-INVESTMENT
+    pams_ids: [8931]
+    country: TUR
+    policy_name: "TEIAS transmission investment and grid-connection programme"
+    source_database: iea_pams
+    source_ids: ["TEIAS investment programme"]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "TEIAS investment programme"}
+      targeted_constraints: {value: [network_coordination], confidence: high, source: "TEIAS investment programme"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "TEIAS investment programme"}
+      coverage_band: {value: market_wide, confidence: medium, source: "TEIAS investment programme"}
+      owner: {value: "TEIAS", confidence: high, source: "TEIAS investment programme"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-PROJECT-BASED-INCENTIVES
+    country: TUR
+    policy_name: "Project-based investment incentives (tax, VAT, interest and land support) for battery cells (Siro, Aspilsan), Ford Otosan EVs, solar module plants, copper cathode and energy components"
+    source_database: gta_nipo
+    source_ids: ["Presidential Decree on project-based incentives (2016)"]
+    nipo_ids: [73733, 78572, 83127, 83374, 98776, 100451, 100453, 100455, 103814, 103816, 105491, 141617, 154387]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    financial_value_usd: 4.05e+9
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Presidential Decree on project-based incentives (2016)"}
+      targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "Presidential Decree on project-based incentives (2016)"}
+      legal_form: {value: administrative_award, confidence: high, source: "Presidential Decree on project-based incentives (2016)"}
+      coverage_band: {value: segment, confidence: medium, source: "Presidential Decree on project-based incentives (2016)"}
+      owner: {value: "Ministry of Industry and Technology", confidence: high, source: "Presidential Decree on project-based incentives (2016)"}
+      conditionality: {value: performance_linked, confidence: medium, source: "Presidential Decree on project-based incentives (2016)", evidence: "Investment and employment commitments."}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-HIT30-WIND
+    country: TUR
+    policy_name: "HIT-30 call for wind energy equipment manufacturing (USD 1.7bn, 2024)"
+    source_database: gta_nipo
+    source_ids: ["HIT-30 programme"]
+    nipo_ids: [139402, 139403, 139404, 139405]
+    announcement_date: 2024-06-01
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    financial_value_usd: 1.7e+9
+    mappings:
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Wind, stage: Components, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "HIT-30 programme"}
+      targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "HIT-30 programme"}
+      legal_form: {value: administrative_award, confidence: high, source: "HIT-30 programme"}
+      coverage_band: {value: segment, confidence: medium, source: "HIT-30 programme"}
+      owner: {value: "Ministry of Industry and Technology", confidence: high, source: "HIT-30 programme"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-HIT30-EV
+    country: TUR
+    policy_name: "HIT-30 call for EV and PHEV production (USD 5bn, 2024)"
+    source_database: gta_nipo
+    source_ids: ["HIT-30 programme"]
+    nipo_ids: [139172, 139173, 139174, 139175, 139177]
+    announcement_date: 2024-05-01
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    financial_value_usd: 5.0e+9
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "HIT-30 programme"}
+      targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "HIT-30 programme"}
+      legal_form: {value: administrative_award, confidence: high, source: "HIT-30 programme"}
+      coverage_band: {value: majority, confidence: medium, source: "HIT-30 programme"}
+      owner: {value: "Ministry of Industry and Technology", confidence: high, source: "HIT-30 programme"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-TOGG
+    country: TUR
+    policy_name: "TOGG national EV: state-backed investment incentives, public procurement of Turkish-made vehicles and a 30,000-vehicle purchase guarantee"
+    source_database: gta_nipo
+    source_ids: ["Presidential decision 2020"]
+    nipo_ids: [78167, 78462, 78465, 117748, 129337]
+    status: in_force
+    instrument_type_raw: "government procurement"
+    instrument_archetype: government_procurement
+    stated_objectives: [competitiveness]
+    financial_value_usd: 4.82e+8
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Deployment, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Presidential decision 2020"}
+      targeted_constraints: {value: [demand_creation, high_capital_cost], confidence: high, source: "Presidential decision 2020"}
+      legal_form: {value: executive_action, confidence: high, source: "Presidential decision 2020"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Presidential decision 2020"}
+      owner: {value: "Ministry of Industry and Technology", confidence: high, source: "Presidential decision 2020"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-EV-IMPORT-DUTIES
+    country: TUR
+    policy_name: "Additional customs duties on imported EVs (40% on Chinese EVs, 2024) and special consumption tax favouring domestic models"
+    source_database: gta_nipo
+    source_ids: ["Presidential decisions 2023-25"]
+    nipo_ids: [19326, 58680, 84046, 107022, 140482, 149389, 149391, 149394]
+    status: in_force
+    instrument_type_raw: "import tariff or restriction"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Presidential decisions 2023-25"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "Presidential decisions 2023-25"}
+      legal_form: {value: executive_action, confidence: high, source: "Presidential decisions 2023-25"}
+      coverage_band: {value: majority, confidence: medium, source: "Presidential decisions 2023-25"}
+      owner: {value: "Ministry of Trade", confidence: high, source: "Presidential decisions 2023-25"}
+    spillovers:
+      - {tech: Electric Vehicles, stage: Deployment, direction: negative, mechanism: "Raises EV prices.", source: analyst}
+    record_status: pilot_unreviewed
+  - policy_id: TUR-IMPORT-LICENSING-CLEANTECH
+    country: TUR
+    policy_name: "Import licensing and surveillance for PV cells and modules, lithium-ion batteries, EVs and EV converters (after-sales service and other conditions)"
+    source_database: gta_nipo
+    source_ids: ["Ministry of Trade communiques"]
+    nipo_ids: [100829, 129779, 130418, 139672, 139908, 146839, 151817]
+    status: in_force
+    instrument_type_raw: "import tariff or restriction"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Ministry of Trade communiques"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "Ministry of Trade communiques"}
+      legal_form: {value: regulation, confidence: high, source: "Ministry of Trade communiques"}
+      coverage_band: {value: segment, confidence: medium, source: "Ministry of Trade communiques"}
+      owner: {value: "Ministry of Trade", confidence: high, source: "Ministry of Trade communiques"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-TRADE-REMEDIES
+    country: TUR
+    policy_name: "Anti-dumping on solar panels and PV frames from China, cables, seamless pipes and aluminium foil"
+    source_database: gta_nipo
+    source_ids: ["Ministry of Trade"]
+    nipo_ids: [14450, 18361, 18452, 20158, 145287, 149980]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Components, reach: direct, confidence: low}
+      - {tech: Gas, stage: Components, reach: direct, confidence: low}
+      - {tech: Batteries, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Ministry of Trade"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "Ministry of Trade"}
+      legal_form: {value: regulation, confidence: high, source: "Ministry of Trade"}
+      coverage_band: {value: segment, confidence: medium, source: "Ministry of Trade"}
+      owner: {value: "Ministry of Trade", confidence: high, source: "Ministry of Trade"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "Ministry of Trade"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-EV-TAX
+    pams_ids: [1938, 4160, 6195]
+    country: TUR
+    policy_name: "Special consumption tax and motor-vehicle tax preferences for EVs and hybrids"
+    source_database: iea_pams
+    source_ids: ["SCT Law; Motor Vehicle Tax Law"]
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "SCT Law; Motor Vehicle Tax Law"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "SCT Law; Motor Vehicle Tax Law"}
+      legal_form: {value: statute, confidence: high, source: "SCT Law; Motor Vehicle Tax Law"}
+      coverage_band: {value: market_wide, confidence: medium, source: "SCT Law; Motor Vehicle Tax Law"}
+      owner: {value: "Ministry of Treasury and Finance", confidence: high, source: "SCT Law; Motor Vehicle Tax Law"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-AKKUYU
+    country: TUR
+    policy_name: "Akkuyu nuclear plant (Rosatom build-own-operate) with a 15-year purchase guarantee at USD 123.5/MWh"
+    source_database: statute
+    source_ids: ["Intergovernmental agreement 2010"]
+    status: in_force
+    instrument_type_raw: "long term offtake"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [security]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Intergovernmental agreement 2010"}
+      targeted_constraints: {value: [demand_creation, high_capital_cost], confidence: high, source: "Intergovernmental agreement 2010"}
+      legal_form: {value: binding_contract, confidence: high, source: "Intergovernmental agreement 2010"}
+      duration_years: {value: 15, confidence: medium, source: "Intergovernmental agreement 2010"}
+      coverage_band: {value: segment, confidence: medium, source: "Intergovernmental agreement 2010"}
+      owner: {value: "MENR / TETAS", confidence: high, source: "Intergovernmental agreement 2010"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-COAL-STATE
+    country: TUR
+    policy_name: "State coal companies (TKI, TTK) funding and purchase guarantees for domestic coal power"
+    source_database: gta_nipo
+    source_ids: ["Treasury transfers"]
+    nipo_ids: [111621, 111622]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    financial_value_usd: 1.61e+8
+    mappings:
+      - {tech: Coal, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Coal, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Treasury transfers"}
+      targeted_constraints: {value: [high_capital_cost, demand_creation], confidence: high, source: "Treasury transfers"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Treasury transfers"}
+      coverage_band: {value: majority, confidence: medium, source: "Treasury transfers"}
+      owner: {value: "MENR", confidence: high, source: "Treasury transfers"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-CAPACITY-MECHANISM
+    country: TUR
+    policy_name: "Capacity mechanism payments to thermal plants, including domestic coal and gas"
+    source_database: statute
+    source_ids: ["EPDK capacity mechanism regulation (2018)"]
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Coal, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EPDK capacity mechanism regulation (2018)"}
+      targeted_constraints: {value: [market_design], confidence: high, source: "EPDK capacity mechanism regulation (2018)"}
+      legal_form: {value: regulation, confidence: high, source: "EPDK capacity mechanism regulation (2018)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "EPDK capacity mechanism regulation (2018)"}
+      owner: {value: "EPDK / TEIAS", confidence: high, source: "EPDK capacity mechanism regulation (2018)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-DOMESTIC-GAS
+    country: TUR
+    policy_name: "Domestic gas support: TPAO Sakarya field development and exemption of domestic gas from storage obligations"
+    source_database: gta_nipo
+    source_ids: ["TPAO"]
+    nipo_ids: [82813]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    mappings:
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "TPAO"}
+      targeted_constraints: {value: [high_capital_cost, import_dependence], confidence: high, source: "TPAO"}
+      legal_form: {value: executive_action, confidence: high, source: "TPAO"}
+      coverage_band: {value: majority, confidence: medium, source: "TPAO"}
+      owner: {value: "TPAO / MENR", confidence: high, source: "TPAO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: TUR-BOTAS-PRICING
+    country: TUR
+    policy_name: "BOTAS regulated gas prices below cost for households, power and industry"
+    source_database: statute
+    source_ids: ["BOTAS tariffs"]
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "BOTAS tariffs"}
+      targeted_constraints: {value: [price_volatility_forward_markets], confidence: high, source: "BOTAS tariffs"}
+      legal_form: {value: executive_action, confidence: high, source: "BOTAS tariffs"}
+      coverage_band: {value: market_wide, confidence: medium, source: "BOTAS tariffs"}
+      owner: {value: "BOTAS", confidence: high, source: "BOTAS tariffs"}
+    spillovers: []
+    analyst_notes: "Large losses covered by the Treasury (verify)."
+    record_status: pilot_unreviewed

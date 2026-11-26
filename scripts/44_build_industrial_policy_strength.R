@@ -98,7 +98,9 @@ saveRDS(list(methodology_version = onto$methodology$methodology_version, fingerp
 
 if (set_name != "illustrative") {
   labels <- c(USA = "United States", JPN = "Japan", KOR = "Korea", AUS = "Australia", CAN = "Canada", GBR = "United Kingdom",
-              FRA = "France", DEU = "Germany", IND = "India", ITA = "Italy")
+              FRA = "France", DEU = "Germany", IND = "India", ITA = "Italy", ARG = "Argentina", BRA = "Brazil",
+              CHN = "China", IDN = "Indonesia", MEX = "Mexico", RUS = "Russia", SAU = "Saudi Arabia", ZAF = "South Africa",
+              TUR = "Türkiye")
   iso <- unique(vapply(contexts, `[[`, character(1), "country"))[1]
   label <- if (iso %in% names(labels)) unname(labels[iso]) else iso
   notice <- if (set_name == "us_pilot") IPS_DEFAULT_NOTICE else paste0(label, ": draft, unreviewed. Records from GTA NIPO, IEA PAMS and statute (facts ",

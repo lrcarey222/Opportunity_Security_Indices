@@ -1,0 +1,67 @@
+policy_id,decision,record_id,reason
+394,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+1383,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+1626,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+1742,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+1747,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+1757,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+1758,excluded,,"Strategy, plan, proposal or umbrella programme implemented through instruments recorded elsewhere"
+2299,programme,BRA-ENERGY-AUCTIONS,
+2601,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+2798,programme,BRA-ENERGY-AUCTIONS,
+2918,excluded,,"Strategy, plan, proposal or umbrella programme implemented through instruments recorded elsewhere"
+3429,programme,BRA-ENERGY-AUCTIONS,
+3431,programme,BRA-DG-NET-METERING,
+4407,programme,BRA-EV-CHARGING-RULES,
+4408,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+4463,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+5419,excluded,,General environmental licensing or power-sector reform; not targeted
+5431,excluded,,General environmental licensing or power-sector reform; not targeted
+5432,excluded,,"Strategy, plan, proposal or umbrella programme implemented through instruments recorded elsewhere"
+5433,excluded,,General environmental licensing or power-sector reform; not targeted
+6152,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+6155,excluded,,General environmental licensing or power-sector reform; not targeted
+6158,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+6266,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+6360,programme,BRA-GAS-MARKET-OPENING,
+6521,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+6658,programme,BRA-FUNDO-CLIMA,
+6659,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+6661,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+6717,programme,BRA-ANGRA3,
+6844,programme,BRA-DG-NET-METERING,
+6845,programme,BRA-COAL-JUST-TRANSITION,
+6846,programme,BRA-DG-NET-METERING,
+7021,programme,BRA-BNDES-RENEWABLES-LC,
+7235,programme,BRA-BATTERY-TAKEBACK,
+7316,programme,BRA-STRATEGIC-MINERALS-POLICY,
+7584,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+7633,programme,BRA-STRATEGIC-MINERALS-POLICY,
+8044,programme,BRA-BNDES-RENEWABLES-LC,
+8046,programme,BRA-BNDES-RENEWABLES-LC,
+8265,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+8269,excluded,,"Strategy, plan, proposal or umbrella programme implemented through instruments recorded elsewhere"
+8540,excluded,,Trade agreement
+8560,excluded,,Trade agreement
+8585,excluded,,Trade agreement
+8586,excluded,,Trade agreement
+8591,excluded,,Trade agreement
+8592,excluded,,Trade agreement
+8594,excluded,,Trade agreement
+8595,excluded,,Trade agreement
+8596,programme,BRA-TARIFFS-CLEANTECH,
+9177,programme,BRA-ANGRA3,
+9302,excluded,,"Strategy, plan, proposal or umbrella programme implemented through instruments recorded elsewhere"
+9303,programme,BRA-ANGRA3,
+9468,programme,BRA-REIDI,
+9486,programme,BRA-FUNDO-CLIMA,
+9740,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+9790,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+10186,excluded,,"Energy-efficiency, access, biofuels, social or old measure"
+10336,excluded,,"Strategy, plan, proposal or umbrella programme implemented through instruments recorded elsewhere"
+10622,excluded,,"Strategy, plan, proposal or umbrella programme implemented through instruments recorded elsewhere"
+10899,programme,BRA-PATEN,
+10905,excluded,,"Strategy, plan, proposal or umbrella programme implemented through instruments recorded elsewhere"
+11371,excluded,,"Strategy, plan, proposal or umbrella programme implemented through instruments recorded elsewhere"
+11589,programme,BRA-HYDROGEN-LAW,
+12362,programme,BRA-HYDROGEN-LAW,

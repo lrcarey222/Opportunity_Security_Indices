@@ -1,0 +1,57 @@
+entry_id,decision,record_id,reason
+13032,programme,RUS-AUTO-LOCALISATION,
+13720,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"
+14528,excluded,,"Sanction, precious-metal or fiscal export measure; not a support instrument for these cells"
+14989,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"
+15286,programme,RUS-AUTO-LOCALISATION,
+15326,programme,RUS-AUTO-LOCALISATION,
+15334,programme,RUS-AUTO-LOCALISATION,
+15336,programme,RUS-AUTO-LOCALISATION,
+17074,excluded,,General tariff modification or cable tariff; not targeted
+18077,programme,RUS-AUTO-LOCALISATION,
+18189,programme,RUS-TRADE-REMEDIES,
+19534,excluded,,"Sanction, precious-metal or fiscal export measure; not a support instrument for these cells"
+20252,programme,RUS-AUTO-LOCALISATION,
+64917,excluded,,"Sanction, precious-metal or fiscal export measure; not a support instrument for these cells"
+71788,programme,RUS-OIL-GAS-TAX-REGIME,
+71790,programme,RUS-OIL-GAS-TAX-REGIME,
+71797,programme,RUS-OIL-GAS-TAX-REGIME,
+79987,programme,RUS-AUTO-LOCALISATION,
+80916,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"
+81366,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"
+97278,programme,RUS-AUTO-LOCALISATION,
+103262,programme,RUS-FUEL-EXPORT-BANS,
+103835,excluded,,"Sanction, precious-metal or fiscal export measure; not a support instrument for these cells"
+111545,excluded,,General tariff modification or cable tariff; not targeted
+111546,excluded,,General tariff modification or cable tariff; not targeted
+114431,excluded,,Microelectronics or general export credit; not these cells
+114487,programme,RUS-CRITICAL-MINERALS,
+116046,programme,RUS-OIL-GAS-TAX-REGIME,
+129367,programme,RUS-BATTERY-GIGAFACTORY,
+129972,programme,RUS-IDF-ENERGY-EQUIPMENT,
+130429,programme,RUS-OILFIELD-EQUIPMENT,
+132216,programme,RUS-FUEL-EXPORT-BANS,
+133640,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"
+138339,programme,RUS-IDF-ENERGY-EQUIPMENT,
+138679,excluded,,Microelectronics or general export credit; not these cells
+139866,programme,RUS-CRITICAL-MINERALS,
+140226,programme,RUS-AUTO-LOCALISATION,
+141103,excluded,,Microelectronics or general export credit; not these cells
+141610,excluded,,Microelectronics or general export credit; not these cells
+141613,programme,RUS-RES-CSA,
+144782,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"
+144861,programme,RUS-TRADE-REMEDIES,
+145971,programme,RUS-AUTO-LOCALISATION,
+149809,programme,RUS-FUEL-EXPORT-BANS,
+150322,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"
+151500,programme,RUS-BATTERY-GIGAFACTORY,
+151503,programme,RUS-BATTERY-GIGAFACTORY,
+152345,programme,RUS-FUEL-EXPORT-BANS,
+152391,programme,RUS-AUTO-LOCALISATION,
+154219,programme,RUS-IDF-ENERGY-EQUIPMENT,
+156066,programme,RUS-FUEL-EXPORT-BANS,
+156739,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"
+156878,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"
+157219,programme,RUS-FUEL-EXPORT-BANS,
+157565,programme,RUS-PROCUREMENT-LOCALISATION,
+159067,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"

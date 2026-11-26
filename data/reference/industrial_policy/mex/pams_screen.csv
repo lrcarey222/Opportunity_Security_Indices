@@ -1,0 +1,75 @@
+policy_id,decision,record_id,reason
+568,excluded,,"Energy-efficiency standard, label or programme"
+976,programme,MEX-CEL-OBLIGATION,
+1238,excluded,,"Energy-efficiency standard, label or programme"
+1243,programme,MEX-CEL-OBLIGATION,
+1620,excluded,,"Energy-efficiency standard, label or programme"
+1623,excluded,,"Energy-efficiency standard, label or programme"
+1703,excluded,,"Energy-efficiency standard, label or programme"
+1704,excluded,,"Energy-efficiency standard, label or programme"
+1705,excluded,,"Energy-efficiency standard, label or programme"
+1706,excluded,,"Energy-efficiency standard, label or programme"
+1842,programme,MEX-EV-INCENTIVES,
+1917,programme,MEX-EV-INCENTIVES,
+2438,programme,MEX-DISTRIBUTED-GENERATION,
+2440,excluded,,"Superseded by the 2013 reform or the 2025 electricity laws, or suspended (clean energy auctions since 2019)"
+2441,excluded,,"Superseded by the 2013 reform or the 2025 electricity laws, or suspended (clean energy auctions since 2019)"
+2442,excluded,,"Superseded by the 2013 reform or the 2025 electricity laws, or suspended (clean energy auctions since 2019)"
+2803,excluded,,"Superseded by the 2013 reform or the 2025 electricity laws, or suspended (clean energy auctions since 2019)"
+3451,excluded,,"Hydrocarbon safety, methane or environmental technical rule"
+3456,excluded,,"Energy-efficiency standard, label or programme"
+3458,programme,MEX-DISTRIBUTED-GENERATION,
+3459,programme,MEX-DISTRIBUTED-GENERATION,
+3460,excluded,,"Superseded by the 2013 reform or the 2025 electricity laws, or suspended (clean energy auctions since 2019)"
+3461,excluded,,"Superseded by the 2013 reform or the 2025 electricity laws, or suspended (clean energy auctions since 2019)"
+3464,excluded,,"Superseded by the 2013 reform or the 2025 electricity laws, or suspended (clean energy auctions since 2019)"
+3465,programme,MEX-GEOTHERMAL,
+3466,excluded,,"Superseded by the 2013 reform or the 2025 electricity laws, or suspended (clean energy auctions since 2019)"
+3467,excluded,,"Superseded by the 2013 reform or the 2025 electricity laws, or suspended (clean energy auctions since 2019)"
+3784,excluded,,"Superseded by the 2013 reform or the 2025 electricity laws, or suspended (clean energy auctions since 2019)"
+4254,programme,MEX-EV-INCENTIVES,
+4255,programme,MEX-EV-INCENTIVES,
+4737,excluded,,"Energy-efficiency standard, label or programme"
+4745,excluded,,"Energy-efficiency standard, label or programme"
+4751,excluded,,"Energy-efficiency standard, label or programme"
+4765,excluded,,"Energy-efficiency standard, label or programme"
+4766,excluded,,"Energy-efficiency standard, label or programme"
+4935,excluded,,"Energy-efficiency standard, label or programme"
+5130,excluded,,"Budget line, strategy, plan, NDC or general law implemented through instruments recorded elsewhere"
+5132,excluded,,"Hydrocarbon safety, methane or environmental technical rule"
+5227,excluded,,"Hydrocarbon safety, methane or environmental technical rule"
+5230,excluded,,"Hydrocarbon safety, methane or environmental technical rule"
+5241,excluded,,"Hydrocarbon safety, methane or environmental technical rule"
+5242,excluded,,"Hydrocarbon safety, methane or environmental technical rule"
+5245,excluded,,"Hydrocarbon safety, methane or environmental technical rule"
+5246,excluded,,"Hydrocarbon safety, methane or environmental technical rule"
+5366,excluded,,"Energy-efficiency standard, label or programme"
+6120,excluded,,"Energy-efficiency standard, label or programme"
+6122,excluded,,Single project
+6940,excluded,,"Hydrocarbon safety, methane or environmental technical rule"
+7846,excluded,,"Budget line, strategy, plan, NDC or general law implemented through instruments recorded elsewhere"
+8278,excluded,,Single project
+8537,excluded,,Trade agreement
+8558,excluded,,Trade agreement
+8597,excluded,,Trade agreement
+8992,excluded,,Trade agreement
+8994,excluded,,Trade agreement
+8995,excluded,,Trade agreement
+8997,excluded,,Trade agreement
+8999,excluded,,Trade agreement
+9000,excluded,,Trade agreement
+9001,excluded,,Trade agreement
+9014,excluded,,Trade agreement
+9140,programme,MEX-DISTRIBUTED-GENERATION,
+9163,excluded,,"Budget line, strategy, plan, NDC or general law implemented through instruments recorded elsewhere"
+9165,excluded,,"Budget line, strategy, plan, NDC or general law implemented through instruments recorded elsewhere"
+9170,excluded,,"Budget line, strategy, plan, NDC or general law implemented through instruments recorded elsewhere"
+9173,excluded,,"Budget line, strategy, plan, NDC or general law implemented through instruments recorded elsewhere"
+9911,excluded,,Trade agreement
+9999,excluded,,Trade agreement
+10190,excluded,,"Hydrocarbon safety, methane or environmental technical rule"
+10737,excluded,,"Budget line, strategy, plan, NDC or general law implemented through instruments recorded elsewhere"
+10912,excluded,,"Budget line, strategy, plan, NDC or general law implemented through instruments recorded elsewhere"
+11101,programme,MEX-EV-INCENTIVES,
+12306,programme,MEX-ELECTRICITY-LAW-2025,
+12307,excluded,,"Budget line, strategy, plan, NDC or general law implemented through instruments recorded elsewhere"

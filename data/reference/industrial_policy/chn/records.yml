@@ -1,0 +1,691 @@
+# China policy records: the 11 headline technologies x six stages (methodology 0.8.0). Draft, unreviewed (2026-11-26).
+#
+# Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
+# GTA NIPO and IEA PAMS entries folded in (chn/nipo_screen.csv and chn/pams_screen.csv record every candidate as
+# folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
+# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+
+records:
+
+  - policy_id: CHN-SUBSIDIES-BATTERY-EV
+    country: CHN
+    policy_name: "Government grants to listed battery, battery-materials, lithium, rare-earth magnet, motor and EV companies (BYD, EVE, Gotion, Sunwoda, Ganfeng, BTR, Ronbay, CMOC, JL Mag and others)"
+    source_database: gta_nipo
+    source_ids: ["GTA NIPO listed-company subsidies"]
+    nipo_ids: [75316, 75317, 118021, 118046, 118056, 118706, 118725, 118727, 118788, 134986, 134989, 134996, 135015, 135023, 135063, 135067, 135074, 135080, 135101, 135137, 135187, 135232, 135322, 135338, 135384, 135385, 135673, 135706, 135756, 135762, 135766, 135780, 135784, 135805, 135806, 135835, 135897, 135899, 135902, 135930, 135932, 136993, 137001, 137006, 137013, 137024, 137074, 137112, 137174, 147098, 147123, 147149, 147215, 147220, 147221, 147225, 147233, 147265, 147330, 147341, 147407, 147500, 147691, 147699, 147718, 147734, 147799]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    financial_value_usd: 2.31e+9
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Components, reach: indirect, confidence: medium, note: "Rare-earth magnets."}
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Extraction, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      targeted_constraints: {value: [high_capital_cost, learning_curve_cost, rd_underinvestment], confidence: high, source: "GTA NIPO listed-company subsidies"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      coverage_band: {value: majority, confidence: medium, source: "GTA NIPO listed-company subsidies"}
+      owner: {value: "Central and local governments", confidence: high, source: "GTA NIPO listed-company subsidies"}
+    spillovers: []
+    analyst_notes: "Annual government grants reported by listed companies (GTA NIPO); the true scale of central and local support (land, cheap credit, equity) is larger and mostly unrecorded."
+    record_status: pilot_unreviewed
+  - policy_id: CHN-SUBSIDIES-SOLAR
+    country: CHN
+    policy_name: "Government grants to listed solar companies (LONGi, Jinko, Trina, JA, TCL Zhonghuan, Hoshine, Aiko, inverter makers) and local-government equity (Quzhou in DAS Solar)"
+    source_database: gta_nipo
+    source_ids: ["GTA NIPO listed-company subsidies"]
+    nipo_ids: [117948, 118019, 118469, 118627, 135020, 135083, 135244, 135277, 135300, 135306, 135354, 135372, 135382, 135730, 135770, 135918, 136998, 137011, 137040, 137107, 137120, 137149, 137152, 137188, 137192, 144518, 147108, 147148, 147243, 147523, 147676, 147746, 147774, 147781, 147783, 147790, 147792]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    financial_value_usd: 1.97e+9
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Solar, stage: Components, reach: direct, confidence: high}
+      - {tech: Solar, stage: Refining, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "GTA NIPO listed-company subsidies"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      coverage_band: {value: majority, confidence: medium, source: "GTA NIPO listed-company subsidies"}
+      owner: {value: "Central and local governments", confidence: high, source: "GTA NIPO listed-company subsidies"}
+    spillovers: []
+    analyst_notes: "Annual government grants reported by listed companies (GTA NIPO); the true scale of central and local support (land, cheap credit, equity) is larger and mostly unrecorded."
+    record_status: pilot_unreviewed
+  - policy_id: CHN-SUBSIDIES-GRID-EQUIPMENT
+    country: CHN
+    policy_name: "Government grants to listed grid-equipment makers (TBEA, China XD, Sieyuan, Chint, Zhongtian, Tgood, Hongfa, Wolong)"
+    source_database: gta_nipo
+    source_ids: ["GTA NIPO listed-company subsidies"]
+    nipo_ids: [117936, 118474, 134961, 134966, 135060, 135131, 135186, 135192, 135256, 135263, 135281, 135684, 135803, 135859, 135873, 135906, 137033, 137085, 137088, 137131, 137139, 147086, 147095, 147212, 147323, 147405, 147501, 147547, 147573, 147630]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    financial_value_usd: 4.58e+8
+    mappings:
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      targeted_constraints: {value: [high_capital_cost, rd_underinvestment], confidence: high, source: "GTA NIPO listed-company subsidies"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      coverage_band: {value: majority, confidence: medium, source: "GTA NIPO listed-company subsidies"}
+      owner: {value: "Central and local governments", confidence: high, source: "GTA NIPO listed-company subsidies"}
+    spillovers: []
+    analyst_notes: "Annual government grants reported by listed companies (GTA NIPO); the true scale of central and local support (land, cheap credit, equity) is larger and mostly unrecorded."
+    record_status: pilot_unreviewed
+  - policy_id: CHN-SUBSIDIES-WIND
+    country: CHN
+    policy_name: "Government grants to listed wind turbine and component makers (Goldwind, Mingyang, Sany Renewable, gearbox and casting suppliers)"
+    source_database: gta_nipo
+    source_ids: ["GTA NIPO listed-company subsidies"]
+    nipo_ids: [117970, 135115, 135267, 135361, 135693, 135718, 137183, 147116, 147191, 147273, 147583, 147765]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    financial_value_usd: 1.99e+8
+    mappings:
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Wind, stage: Components, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      targeted_constraints: {value: [high_capital_cost, rd_underinvestment], confidence: high, source: "GTA NIPO listed-company subsidies"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      coverage_band: {value: majority, confidence: medium, source: "GTA NIPO listed-company subsidies"}
+      owner: {value: "Central and local governments", confidence: high, source: "GTA NIPO listed-company subsidies"}
+    spillovers: []
+    analyst_notes: "Annual government grants reported by listed companies (GTA NIPO); the true scale of central and local support (land, cheap credit, equity) is larger and mostly unrecorded."
+    record_status: pilot_unreviewed
+  - policy_id: CHN-SUBSIDIES-METALS
+    country: CHN
+    policy_name: "Government grants to listed aluminium and copper producers (Chalco, Tianshan, Tongling, Zijin, Shenhuo)"
+    source_database: gta_nipo
+    source_ids: ["GTA NIPO listed-company subsidies"]
+    nipo_ids: [117886, 118035, 118085, 118570, 118643, 134914, 134942, 135255, 135282, 135710, 135746, 136971, 147020, 147063, 147157, 147577, 147635]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    financial_value_usd: 4.13e+8
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "GTA NIPO listed-company subsidies"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      coverage_band: {value: majority, confidence: medium, source: "GTA NIPO listed-company subsidies"}
+      owner: {value: "Central and local governments", confidence: high, source: "GTA NIPO listed-company subsidies"}
+    spillovers: []
+    analyst_notes: "Annual government grants reported by listed companies (GTA NIPO); the true scale of central and local support (land, cheap credit, equity) is larger and mostly unrecorded."
+    record_status: pilot_unreviewed
+  - policy_id: CHN-SUBSIDIES-COAL
+    country: CHN
+    policy_name: "Government grants to listed coal miners (Shenhua, China Coal, Yankuang, Shaanxi Coal, Shanxi groups)"
+    source_database: gta_nipo
+    source_ids: ["GTA NIPO listed-company subsidies"]
+    nipo_ids: [118288, 118336, 118503, 118522, 118642, 134943, 134948, 135057, 135164, 135170, 135248, 135257, 135275, 135650, 135669, 135675, 135731, 135822, 135827, 135866, 135885, 137128, 147012, 147069, 147350, 147368, 147378, 147516, 147529, 147555, 147605, 147634, 147663]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    financial_value_usd: 5.42e+8
+    mappings:
+      - {tech: Coal, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Coal, stage: Refining, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      targeted_constraints: {value: [high_capital_cost, just_transition], confidence: high, source: "GTA NIPO listed-company subsidies"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      coverage_band: {value: majority, confidence: medium, source: "GTA NIPO listed-company subsidies"}
+      owner: {value: "Central and local governments", confidence: high, source: "GTA NIPO listed-company subsidies"}
+    spillovers: []
+    analyst_notes: "Annual government grants reported by listed companies (GTA NIPO); the true scale of central and local support (land, cheap credit, equity) is larger and mostly unrecorded."
+    record_status: pilot_unreviewed
+  - policy_id: CHN-SUBSIDIES-OIL-GAS
+    country: CHN
+    policy_name: "Government grants to listed oil and gas companies (PetroChina, Sinopec, CNOOC services, gas distributors)"
+    source_database: gta_nipo
+    source_ids: ["GTA NIPO listed-company subsidies"]
+    nipo_ids: [118223, 118499, 118624, 135042, 135198, 135279, 135864, 137094, 147306, 147356, 147434, 147514, 147622]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    financial_value_usd: 2.47e+9
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Refining, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "GTA NIPO listed-company subsidies"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      coverage_band: {value: majority, confidence: medium, source: "GTA NIPO listed-company subsidies"}
+      owner: {value: "Central and local governments", confidence: high, source: "GTA NIPO listed-company subsidies"}
+    spillovers: []
+    analyst_notes: "Annual government grants reported by listed companies (GTA NIPO); the true scale of central and local support (land, cheap credit, equity) is larger and mostly unrecorded."
+    record_status: pilot_unreviewed
+  - policy_id: CHN-SUBSIDIES-NUCLEAR-POWER-EQUIPMENT
+    country: CHN
+    policy_name: "Government grants to CGN Power and turbine makers"
+    source_database: gta_nipo
+    source_ids: ["GTA NIPO listed-company subsidies"]
+    nipo_ids: [118089, 135055, 137032, 147208, 147210]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    financial_value_usd: 1.17e+8
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Components, reach: direct, confidence: low}
+      - {tech: Gas, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "GTA NIPO listed-company subsidies"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO listed-company subsidies"}
+      coverage_band: {value: segment, confidence: medium, source: "GTA NIPO listed-company subsidies"}
+      owner: {value: "Central and local governments", confidence: high, source: "GTA NIPO listed-company subsidies"}
+    spillovers: []
+    analyst_notes: "Annual government grants reported by listed companies (GTA NIPO); the true scale of central and local support (land, cheap credit, equity) is larger and mostly unrecorded."
+    record_status: pilot_unreviewed
+  - policy_id: CHN-POLICY-BANK-CREDIT
+    country: CHN
+    policy_name: "State bank and policy bank credit to strategic emerging industries (CDB, ICBC and others; manufacturing loans growing about 20-30% a year)"
+    source_database: statute
+    source_ids: ["PBoC / CBIRC guidance (verify)"]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PBoC / CBIRC guidance (verify)"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "PBoC / CBIRC guidance (verify)"}
+      legal_form: {value: board_approved_financing, confidence: medium, source: "PBoC / CBIRC guidance (verify)"}
+      coverage_band: {value: majority, confidence: medium, source: "PBoC / CBIRC guidance (verify)"}
+      owner: {value: "State banks", confidence: high, source: "PBoC / CBIRC guidance (verify)"}
+    spillovers: []
+    analyst_notes: "Statute-level record; scale not itemised."
+    record_status: pilot_unreviewed
+  - policy_id: CHN-NEV-SUPPORT
+    country: CHN
+    policy_name: "New-energy-vehicle industry support: provincial and city NEV programmes (2025-28), CNY 15bn NEV fund, CDB loans (SAIC) and CNY 6bn for all-solid-state battery R&D"
+    source_database: gta_nipo
+    source_ids: ["Provincial NEV programmes"]
+    nipo_ids: [129198, 133303, 136868, 146235, 146244, 146245, 152225, 152226, 152229, 152232, 152233, 156726, 156727]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    financial_value_usd: 3.06e+9
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Provincial NEV programmes"}
+      targeted_constraints: {value: [learning_curve_cost, rd_underinvestment, high_capital_cost], confidence: high, source: "Provincial NEV programmes"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Provincial NEV programmes"}
+      coverage_band: {value: majority, confidence: medium, source: "Provincial NEV programmes"}
+      owner: {value: "MIIT / provinces", confidence: high, source: "Provincial NEV programmes"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-NEV-PURCHASE-TAX
+    pams_ids: [1777, 1920, 4159, 4810, 5021, 7744, 8487, 9760]
+    country: CHN
+    policy_name: "NEV purchase tax exemption (since 2014; halved 2026-27) after the 2009-22 purchase subsidies and city programmes"
+    source_database: iea_pams
+    source_ids: ["MOF / STA / MIIT announcements"]
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MOF / STA / MIIT announcements"}
+      targeted_constraints: {value: [high_capital_cost, demand_creation], confidence: high, source: "MOF / STA / MIIT announcements"}
+      legal_form: {value: statute, confidence: high, source: "MOF / STA / MIIT announcements"}
+      materiality_price_wedge: {value: 0.1, confidence: low, source: "MOF / STA / MIIT announcements", evidence: "10% purchase tax waived (verify)."}
+      coverage_band: {value: market_wide, confidence: medium, source: "MOF / STA / MIIT announcements"}
+      owner: {value: "Ministry of Finance", confidence: high, source: "MOF / STA / MIIT announcements"}
+      exit_logic: {value: scheduled_taper, confidence: medium, source: "MOF / STA / MIIT announcements"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-DUAL-CREDIT
+    pams_ids: [6897]
+    country: CHN
+    policy_name: "Dual-credit policy: corporate average fuel consumption plus NEV credit mandate for carmakers"
+    source_database: iea_pams
+    source_ids: ["MIIT dual-credit measures (2017)"]
+    announcement_date: 2017-09-27
+    status: in_force
+    instrument_type_raw: "demand mandate"
+    instrument_archetype: demand_mandate
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MIIT dual-credit measures (2017)"}
+      targeted_constraints: {value: [demand_creation, pricing_externalities], confidence: high, source: "MIIT dual-credit measures (2017)"}
+      legal_form: {value: regulation, confidence: high, source: "MIIT dual-credit measures (2017)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "MIIT dual-credit measures (2017)"}
+      owner: {value: "MIIT", confidence: high, source: "MIIT dual-credit measures (2017)"}
+      monitoring: {value: metrics_review_adjust, confidence: low, source: "MIIT dual-credit measures (2017)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-EV-CHARGING
+    pams_ids: [5020, 5024, 7746, 10001, 10002]
+    country: CHN
+    policy_name: "Charging and battery-swap infrastructure programmes and standards (GB/T), parking-space mandates and county charging rollout"
+    source_database: iea_pams
+    source_ids: ["NDRC / NEA guidance"]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "NDRC / NEA guidance"}
+      targeted_constraints: {value: [network_coordination], confidence: high, source: "NDRC / NEA guidance"}
+      legal_form: {value: regulation, confidence: high, source: "NDRC / NEA guidance"}
+      coverage_band: {value: market_wide, confidence: medium, source: "NDRC / NEA guidance"}
+      owner: {value: "NDRC / NEA / provinces", confidence: high, source: "NDRC / NEA guidance"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-NEW-ENERGY-STORAGE
+    pams_ids: [6688, 10937]
+    country: CHN
+    policy_name: "New-energy storage policy: 2021 guiding opinions, provincial storage-pairing requirements (ended for new projects in 2025), capacity compensation and the 2025-27 storage manufacturing action plan"
+    source_database: iea_pams
+    source_ids: ["NDRC / NEA 2021; MIIT 2025"]
+    status: in_force
+    instrument_type_raw: "demand mandate"
+    instrument_archetype: demand_mandate
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "NDRC / NEA 2021; MIIT 2025"}
+      targeted_constraints: {value: [demand_creation, market_design], confidence: high, source: "NDRC / NEA 2021; MIIT 2025"}
+      legal_form: {value: regulation, confidence: high, source: "NDRC / NEA 2021; MIIT 2025"}
+      coverage_band: {value: market_wide, confidence: medium, source: "NDRC / NEA 2021; MIIT 2025"}
+      owner: {value: "NDRC / NEA / MIIT", confidence: high, source: "NDRC / NEA 2021; MIIT 2025"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-RE-LAW-PRICING
+    pams_ids: [1886, 2874, 2875, 2880, 3235, 3299, 3809, 6690, 6691, 9166, 10062, 10875]
+    country: CHN
+    policy_name: "Renewable Energy Law: guaranteed purchase, legacy feed-in tariffs and surcharge (arrears still paid), grid parity from 2021 and the 2025 market-based pricing with a contract-for-difference mechanism (Document 136)"
+    source_database: iea_pams
+    source_ids: ["Renewable Energy Law 2006/2009; NDRC Document 136 (2025)"]
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Geothermal, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Renewable Energy Law 2006/2009; NDRC Document 136 (2025)"}
+      targeted_constraints: {value: [price_volatility_forward_markets, demand_creation], confidence: high, source: "Renewable Energy Law 2006/2009; NDRC Document 136 (2025)"}
+      legal_form: {value: statute, confidence: high, source: "Renewable Energy Law 2006/2009; NDRC Document 136 (2025)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Renewable Energy Law 2006/2009; NDRC Document 136 (2025)"}
+      owner: {value: "NDRC / NEA", confidence: high, source: "Renewable Energy Law 2006/2009; NDRC Document 136 (2025)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-DESERT-BASES
+    country: CHN
+    policy_name: "Large wind and solar bases in desert areas (about 455 GW) with dedicated UHV transmission"
+    source_database: statute
+    source_ids: ["NDRC / NEA base programme (2021-)"]
+    status: in_force
+    instrument_type_raw: "government procurement"
+    instrument_archetype: government_procurement
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "NDRC / NEA base programme (2021-)"}
+      targeted_constraints: {value: [demand_creation, network_coordination, land_permits_consent], confidence: high, source: "NDRC / NEA base programme (2021-)"}
+      legal_form: {value: executive_action, confidence: high, source: "NDRC / NEA base programme (2021-)"}
+      coverage_band: {value: majority, confidence: medium, source: "NDRC / NEA base programme (2021-)"}
+      owner: {value: "NDRC / NEA", confidence: high, source: "NDRC / NEA base programme (2021-)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-STATE-GRID-UHV
+    country: CHN
+    policy_name: "State Grid and China Southern Grid investment, including UHV lines (record CNY 650bn+ grid investment in 2025)"
+    source_database: statute
+    source_ids: ["SGCC investment plan (verify)"]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment, security]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Assembly, reach: indirect, confidence: medium, note: "Orders for domestic transformer and cable makers."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "SGCC investment plan (verify)"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "SGCC investment plan (verify)"}
+      legal_form: {value: executive_action, confidence: high, source: "SGCC investment plan (verify)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "SGCC investment plan (verify)"}
+      owner: {value: "SASAC / SGCC", confidence: high, source: "SGCC investment plan (verify)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-GRID-CONNECTION-RULES
+    pams_ids: [3243, 3245, 3247, 3334, 3343, 3346, 3608, 3611, 3984]
+    country: CHN
+    policy_name: "Grid-connection rules for distributed and utility solar and wind (State Grid and Southern Grid service rules, accommodation targets)"
+    source_database: iea_pams
+    source_ids: ["NEA notices"]
+    status: in_force
+    instrument_type_raw: "interconnection access rules"
+    instrument_archetype: interconnection_access_rules
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "NEA notices"}
+      targeted_constraints: {value: [network_coordination], confidence: high, source: "NEA notices"}
+      legal_form: {value: regulation, confidence: high, source: "NEA notices"}
+      coverage_band: {value: market_wide, confidence: medium, source: "NEA notices"}
+      owner: {value: "NEA / grid companies", confidence: high, source: "NEA notices"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-NUCLEAR-APPROVALS
+    pams_ids: [7032]
+    country: CHN
+    policy_name: "State Council approvals of about 10 reactors a year (Hualong One, CAP1000), state-owned builders and domestic supply chains"
+    source_database: iea_pams
+    source_ids: ["State Council approvals"]
+    status: in_force
+    instrument_type_raw: "government procurement"
+    instrument_archetype: government_procurement
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "State Council approvals"}
+      targeted_constraints: {value: [demand_creation, high_capital_cost], confidence: high, source: "State Council approvals"}
+      legal_form: {value: executive_action, confidence: high, source: "State Council approvals"}
+      coverage_band: {value: majority, confidence: medium, source: "State Council approvals"}
+      owner: {value: "State Council / NEA", confidence: high, source: "State Council approvals"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-HYDROGEN-SUPPORT
+    pams_ids: [9175, 10936, 11892, 11953, 11970, 12006, 12014, 12103, 12312, 12373]
+    country: CHN
+    policy_name: "Hydrogen support: fuel-cell vehicle demonstration city clusters, provincial hydrogen programmes (Inner Mongolia, Liaoning and others), pilot projects and national R&D"
+    source_database: gta_nipo
+    source_ids: ["MOF / MIIT FCV clusters; provincial programmes"]
+    nipo_ids: [141145]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MOF / MIIT FCV clusters; provincial programmes"}
+      targeted_constraints: {value: [learning_curve_cost, demand_creation], confidence: high, source: "MOF / MIIT FCV clusters; provincial programmes"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "MOF / MIIT FCV clusters; provincial programmes"}
+      coverage_band: {value: majority, confidence: medium, source: "MOF / MIIT FCV clusters; provincial programmes"}
+      owner: {value: "MOF / NDRC / provinces", confidence: high, source: "MOF / MIIT FCV clusters; provincial programmes"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-TRADE-REMEDIES
+    country: CHN
+    policy_name: "Anti-dumping and countervailing duties on polysilicon (US, Korea), grain-oriented electrical steel and dichlorosilane; earlier suspension of polysilicon processing-trade imports"
+    source_database: gta_nipo
+    source_ids: ["MOFCOM"]
+    nipo_ids: [16490, 16933, 18839, 20489, 151848]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Refining, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MOFCOM"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "MOFCOM"}
+      legal_form: {value: regulation, confidence: high, source: "MOFCOM"}
+      coverage_band: {value: segment, confidence: medium, source: "MOFCOM"}
+      owner: {value: "MOFCOM", confidence: high, source: "MOFCOM"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "MOFCOM"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-CRITICAL-MINERAL-EXPORT-CONTROLS
+    country: CHN
+    policy_name: "Export controls on gallium, germanium, graphite, antimony, rare earths and magnet technology, and on battery-cathode and lithium-processing technology (2023-26)"
+    source_database: gta_nipo
+    source_ids: ["Export Control Law 2020; MOFCOM announcements"]
+    nipo_ids: [117660, 120834, 129576, 138959, 144320, 146784, 151777]
+    announcement_date: 2023-08-01
+    status: in_force
+    instrument_type_raw: "export investment controls"
+    instrument_archetype: export_investment_controls
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: high}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: indirect, confidence: medium}
+      - {tech: Solar, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Export Control Law 2020; MOFCOM announcements"}
+      targeted_constraints: {value: [external_constraints, import_dependence], confidence: high, source: "Export Control Law 2020; MOFCOM announcements"}
+      legal_form: {value: regulation, confidence: high, source: "Export Control Law 2020; MOFCOM announcements"}
+      coverage_band: {value: segment, confidence: medium, source: "Export Control Law 2020; MOFCOM announcements"}
+      owner: {value: "MOFCOM / GAC", confidence: high, source: "Export Control Law 2020; MOFCOM announcements"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-RARE-EARTH-CONSOLIDATION
+    country: CHN
+    policy_name: "Rare-earth industry consolidation and quotas (China Rare Earth Group, mining and smelting quotas, upgrading funds)"
+    source_database: gta_nipo
+    source_ids: ["Rare Earth Management Regulations 2024"]
+    nipo_ids: [17343]
+    status: in_force
+    instrument_type_raw: "export investment controls"
+    instrument_archetype: export_investment_controls
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Rare Earth Management Regulations 2024"}
+      targeted_constraints: {value: [external_constraints, price_volatility_forward_markets], confidence: high, source: "Rare Earth Management Regulations 2024"}
+      legal_form: {value: regulation, confidence: high, source: "Rare Earth Management Regulations 2024"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Rare Earth Management Regulations 2024"}
+      owner: {value: "MIIT", confidence: high, source: "Rare Earth Management Regulations 2024"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-STRATEGIC-RESERVES
+    pams_ids: [10191]
+    country: CHN
+    policy_name: "State strategic reserves of oil and minerals (National Food and Strategic Reserves Administration)"
+    source_database: iea_pams
+    source_ids: ["Mineral resources reserve rules"]
+    status: in_force
+    instrument_type_raw: "strategic stockpile"
+    instrument_archetype: strategic_stockpile
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Deployment, reach: indirect, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: indirect, confidence: low}
+      - {tech: Electric Vehicles, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Mineral resources reserve rules"}
+      targeted_constraints: {value: [price_volatility_forward_markets, external_constraints], confidence: high, source: "Mineral resources reserve rules"}
+      legal_form: {value: statute, confidence: high, source: "Mineral resources reserve rules"}
+      coverage_band: {value: majority, confidence: medium, source: "Mineral resources reserve rules"}
+      owner: {value: "NFSRA", confidence: high, source: "Mineral resources reserve rules"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-UPSTREAM-SUPPORT
+    country: CHN
+    policy_name: "Upstream oil and gas support: seven-year production push by the state oil companies (2019-25), import tax exemptions for offshore exploration (15th Five-Year Plan), coalbed-methane subsidies and gas-import VAT rebates"
+    source_database: gta_nipo
+    source_ids: ["NEA; MOF tax notices"]
+    nipo_ids: [72250, 72251, 72397, 72398, 72401, 152919]
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Gas, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "NEA; MOF tax notices"}
+      targeted_constraints: {value: [high_capital_cost, import_dependence], confidence: high, source: "NEA; MOF tax notices"}
+      legal_form: {value: regulation, confidence: high, source: "NEA; MOF tax notices"}
+      coverage_band: {value: majority, confidence: medium, source: "NEA; MOF tax notices"}
+      owner: {value: "NEA / MOF", confidence: high, source: "NEA; MOF tax notices"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-COAL-SUPPORT
+    pams_ids: [6816, 12340]
+    country: CHN
+    policy_name: "Coal support: CNY 300bn special relending for clean and efficient coal use (2021-22), coal-power low-carbon transformation plan and coal import duties"
+    source_database: gta_nipo
+    source_ids: ["PBoC special relending; NDRC / NEA 2024"]
+    nipo_ids: [19241, 103637, 103638]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [security]
+    financial_value_usd: 4.65e+10
+    mappings:
+      - {tech: Coal, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Coal, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Coal, stage: Refining, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PBoC special relending; NDRC / NEA 2024"}
+      targeted_constraints: {value: [high_capital_cost, price_volatility_forward_markets], confidence: high, source: "PBoC special relending; NDRC / NEA 2024"}
+      legal_form: {value: executive_action, confidence: high, source: "PBoC special relending; NDRC / NEA 2024"}
+      coverage_band: {value: majority, confidence: medium, source: "PBoC special relending; NDRC / NEA 2024"}
+      owner: {value: "PBoC / NDRC", confidence: high, source: "PBoC special relending; NDRC / NEA 2024"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-COAL-CAPACITY-PAYMENT
+    country: CHN
+    policy_name: "Capacity payments for coal plants (2024-)"
+    source_database: statute
+    source_ids: ["NDRC capacity price mechanism (2023)"]
+    announcement_date: 2024-01-01
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Coal, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "NDRC capacity price mechanism (2023)"}
+      targeted_constraints: {value: [market_design, price_volatility_forward_markets], confidence: high, source: "NDRC capacity price mechanism (2023)"}
+      legal_form: {value: regulation, confidence: high, source: "NDRC capacity price mechanism (2023)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "NDRC capacity price mechanism (2023)"}
+      owner: {value: "NDRC", confidence: high, source: "NDRC capacity price mechanism (2023)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-BATTERY-RECYCLING
+    pams_ids: [10133, 10185]
+    country: CHN
+    policy_name: "Power-battery recycling: traceability management, producer responsibility, whitelisted recyclers and the 2024 waste-recycling system opinions"
+    source_database: iea_pams
+    source_ids: ["MIIT interim provisions 2018"]
+    status: in_force
+    instrument_type_raw: "circularity mandate"
+    instrument_archetype: circularity_mandate
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MIIT interim provisions 2018"}
+      targeted_constraints: {value: [end_of_life_circularity, information_quality], confidence: high, source: "MIIT interim provisions 2018"}
+      legal_form: {value: regulation, confidence: high, source: "MIIT interim provisions 2018"}
+      coverage_band: {value: market_wide, confidence: medium, source: "MIIT interim provisions 2018"}
+      owner: {value: "MIIT", confidence: high, source: "MIIT interim provisions 2018"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-RECYCLING-VAT-REBATE
+    country: CHN
+    policy_name: "VAT rebates for comprehensive resource utilisation, including recycled battery materials"
+    source_database: gta_nipo
+    source_ids: ["MOF / STA catalogue"]
+    nipo_ids: [71581, 71583]
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MOF / STA catalogue"}
+      targeted_constraints: {value: [end_of_life_circularity], confidence: high, source: "MOF / STA catalogue"}
+      legal_form: {value: regulation, confidence: high, source: "MOF / STA catalogue"}
+      coverage_band: {value: segment, confidence: medium, source: "MOF / STA catalogue"}
+      owner: {value: "MOF / STA", confidence: high, source: "MOF / STA catalogue"}
+    spillovers: []
+    record_status: pilot_unreviewed
+  - policy_id: CHN-EXPORT-VAT-REBATE
+    country: CHN
+    policy_name: "Export VAT rebates for solar products and batteries (cut from 13% to 9% in December 2024)"
+    source_database: statute
+    source_ids: ["MOF / STA announcement 2024 No. 15 (verify)"]
+    status: in_force
+    instrument_type_raw: "export finance promotion"
+    instrument_archetype: export_finance_promotion
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MOF / STA announcement 2024 No. 15 (verify)"}
+      targeted_constraints: {value: [demand_creation, import_price_competition], confidence: high, source: "MOF / STA announcement 2024 No. 15 (verify)"}
+      legal_form: {value: regulation, confidence: high, source: "MOF / STA announcement 2024 No. 15 (verify)"}
+      reversal_risk: {value: high, confidence: low, source: "MOF / STA announcement 2024 No. 15 (verify)", evidence: "Rebates being withdrawn to curb overcapacity (verify)."}
+      coverage_band: {value: market_wide, confidence: medium, source: "MOF / STA announcement 2024 No. 15 (verify)"}
+      owner: {value: "MOF / STA", confidence: high, source: "MOF / STA announcement 2024 No. 15 (verify)"}
+    spillovers: []
+    record_status: pilot_unreviewed
