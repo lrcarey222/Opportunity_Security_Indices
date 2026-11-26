@@ -1,4 +1,5 @@
-# US pilot policy records: Batteries, Solar and Electric Grid x six stages (methodology 0.3.0).
+# US policy records: the 11 headline technologies x six stages (Batteries / Solar / Grid pilot from methodology 0.3.0;
+# the other eight technologies added for methodology 0.5.0).
 # Sources include IEA PAMS for Deployment and gateway policies: `pams_ids` lists the PAMS records folded in (us_pilot/pams_screen.csv).
 #
 # One record per programme or instrument. Programmes that GTA NIPO itemises award by award (DOE grants and loans, 48C
@@ -33,6 +34,9 @@ records:
       - {tech: Batteries, stage: Assembly, reach: direct, confidence: high, note: "$35/kWh for cells, $10/kWh for modules (statute; verify)."}
       - {tech: Batteries, stage: Components, reach: direct, confidence: high, note: "Modules and packs."}
       - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Electrode active materials and applicable critical minerals earn 10% of production cost (statute; verify)."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high, note: "Cells and modules in EV packs."}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium, note: "Electrode active materials and applicable critical minerals, rare-earth oxides and metals among them (statute; verify)."}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: medium, note: "Rare-earth oxides and metals are applicable critical minerals (verify)."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: IRC-45X}
       targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: IRC-45X}
@@ -66,6 +70,7 @@ records:
       - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
       - {tech: Batteries, stage: Components, reach: direct, confidence: high}
       - {tech: Batteries, stage: Refining, reach: indirect, confidence: medium, note: "Pushes cell makers to non-prohibited refined inputs."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: CBAT-03}
       targeted_constraints: {value: [import_dependence], confidence: high, source: CBAT-03}
@@ -96,6 +101,7 @@ records:
       - {tech: Batteries, stage: Assembly, reach: direct, confidence: high, note: "EV batteries 25% from 2024; non-EV lithium-ion 25% from 2026."}
       - {tech: Batteries, stage: Components, reach: direct, confidence: high, note: "Battery parts 25% from 2024."}
       - {tech: Batteries, stage: Extraction, reach: direct, confidence: high, note: "Natural graphite 25% from 2026."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high, note: "Chinese lithium-ion EV batteries at 25% from 2024 (verify)."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: CBAT-01}
       targeted_constraints: {value: [import_price_competition, import_dependence], confidence: high, source: CBAT-01}
@@ -127,6 +133,9 @@ records:
       - {tech: Batteries, stage: Components, reach: direct, confidence: medium, note: "Separators, prelithiation, thermal and silicon anode components."}
       - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium, note: "Cell and battery plants (EnerSys, Forge, Form Energy)."}
       - {tech: Batteries, stage: Recovery, reach: direct, confidence: medium, note: "Recycling and graphite recovery (Blue Whale, Ascend, Revex)."}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Recovery, reach: direct, confidence: high}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "GTA NIPO 100780"}
       targeted_constraints: {value: [high_capital_cost, technology_performance_risk], confidence: medium, source: "GTA NIPO award titles", evidence: "Construction and demonstration of first plants."}
@@ -152,6 +161,7 @@ records:
     mappings:
       - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
       - {tech: Batteries, stage: Assembly, reach: direct, confidence: low, note: "Coreshell (anode coatings)."}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
     evidence:
       targeted_constraints: {value: [high_capital_cost], confidence: low, source: "GTA NIPO titles"}
       legal_form: {value: administrative_award, confidence: medium, source: "GTA NIPO"}
@@ -177,6 +187,9 @@ records:
       - {tech: Batteries, stage: Refining, reach: direct, confidence: high, note: "Lithium Nevada (USD 2.26bn), Ioneer (USD 996m), Entek separators (USD 1.3bn), Syrah anode (USD 102m)."}
       - {tech: Batteries, stage: Recovery, reach: direct, confidence: medium, note: "Redwood Materials (USD 2bn)."}
       - {tech: Batteries, stage: Extraction, reach: indirect, confidence: low, note: "Integrated lithium projects include the mine."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high, note: "Joint-venture EV cell plants."}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Recovery, reach: direct, confidence: medium}
     evidence:
       objective_statement: {value: explicit, confidence: medium, source: CBAT-16}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "GTA NIPO"}
@@ -195,18 +208,21 @@ records:
     policy_name: "Qualifying advanced energy project credit (IRC 48C) allocations to battery, grid and electrical-steel plants"
     source_database: gta_nipo
     source_ids: [IRC-48C, CBAT-22]
-    nipo_ids: [136243, 136227, 135936, 136225, 136245, 136231]
+    nipo_ids: [136243, 136227, 135936, 136225, 136245, 136231, 136228, 136241, 136261, 136232]
     announcement_date: 2024-04-19
     status: allocated
     instrument_type_raw: "Investment tax credit allocations"
     instrument_archetype: investment_tax_credit
     stated_objectives: [competitiveness]
-    financial_value_usd: 7.193e+08
+    financial_value_usd: 1.096e+09
     mappings:
       - {tech: Batteries, stage: Refining, reach: direct, confidence: high, note: "NOVONIX anode (USD 103m), Entek separators (USD 202m), Syrah expansion (USD 165m, CBAT-22)."}
       - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium, note: "Eaton, Siemens Energy, LS GreenLink (cables)."}
       - {tech: Electric Grid, stage: Components, reach: direct, confidence: low, note: "LS GreenLink cables."}
       - {tech: Electric Grid, stage: Refining, reach: direct, confidence: low, note: "ArcelorMittal Calvert electrical steel (USD 280.5m); non-grain-oriented steel serves motors more than transformers."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium, note: "Mobis powertrain (USD 57.7m), e-VAC (USD 112m) and MP Materials (USD 58.5m) magnet plants."}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium, note: "Magnet plants."}
+      - {tech: Nuclear, stage: Refining, reach: direct, confidence: medium, note: "X-energy TRISO-X fuel plant (USD 148.5m)."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: IRC-48C}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: IRC-48C}
@@ -233,6 +249,8 @@ records:
       - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium, note: "Graphite (USD 37.5m), cobalt (USD 15m)."}
       - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Lithium (USD 90m), nickel (USD 20.6m), manganese (USD 20m)."}
       - {tech: Electric Grid, stage: Refining, reach: direct, confidence: medium, note: "High-purity aluminium (USD 45.5m)."}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "GTA NIPO titles"}
       targeted_constraints: {value: [high_capital_cost, import_dependence], confidence: medium, source: "GTA NIPO titles"}
@@ -257,6 +275,8 @@ records:
       - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: medium, note: "Trilogy copper-zinc-cobalt district (10% stake, USD 35.6m)."}
       - {tech: Batteries, stage: Extraction, reach: direct, confidence: low, note: "Cobalt in the Ambler district."}
       - {tech: Electric Grid, stage: Refining, reach: direct, confidence: medium, note: "Atlantic Alumina (USD 100m); Crucible smelter (USD 210m CHIPS award, conditional DoW financing)."}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Refining, reach: indirect, confidence: low}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: USKR-27}
       targeted_constraints: {value: [high_capital_cost, import_dependence], confidence: medium, source: USKR-27}
@@ -283,6 +303,8 @@ records:
     mappings:
       - {tech: Batteries, stage: Refining, reach: direct, confidence: low, note: "Minerals held are not stated."}
       - {tech: Batteries, stage: Extraction, reach: direct, confidence: low}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: low, note: "Reserve covers battery minerals and rare earths (verify)."}
+      - {tech: Wind, stage: Refining, reach: indirect, confidence: low}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: CBAT-28}
       targeted_constraints: {value: [import_dependence, price_volatility_forward_markets], confidence: medium, source: CBAT-28}
@@ -304,6 +326,7 @@ records:
     stated_objectives: [security]
     mappings:
       - {tech: Batteries, stage: Recovery, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Recovery, reach: direct, confidence: high}
     evidence:
       objective_statement: {value: implicit, confidence: medium, source: USKR-28}
       targeted_constraints: {value: [import_dependence], confidence: medium, source: USKR-28, evidence: "Keeps US recycling feed at home."}
@@ -400,6 +423,7 @@ records:
       - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
       - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
       - {tech: Batteries, stage: Refining, reach: direct, confidence: low, note: "Tennessee grant to LG Chem cathode plant (USD 40m)."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high}
     evidence:
       objective_statement: {value: explicit, confidence: medium, source: "GTA NIPO"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "GTA NIPO"}
@@ -601,7 +625,7 @@ records:
     policy_name: "AD/CVD orders on crystalline silicon cells and modules (China, Taiwan, Cambodia, Malaysia, Thailand, Vietnam, India, Indonesia, Laos) and circumvention inquiries"
     source_database: neis_policy_evidence
     source_ids: [CSOL-05, CSOL-06, CSOL-07, CSOL-08, CSOL-09, "adcvd_orders.csv (Solar cells and modules)"]
-    nipo_ids: [136753, 136754, 105948, 105575, 148485, 148486]
+    nipo_ids: [136753, 136754, 105948, 105575, 148485, 148486, 106016, 156735, 105604]
     status: in_force
     instrument_type_raw: "Anti-dumping and countervailing duties"
     instrument_archetype: trade_remedy
@@ -784,6 +808,8 @@ records:
       - {tech: Solar, stage: Assembly, reach: direct, confidence: high}
       - {tech: Solar, stage: Components, reach: direct, confidence: medium}
       - {tech: Batteries, stage: Assembly, reach: direct, confidence: low, note: "Storage projects can claim it too."}
+      - {tech: Wind, stage: Components, reach: indirect, confidence: medium}
+      - {tech: Wind, stage: Assembly, reach: indirect, confidence: medium}
     evidence:
       objective_statement: {value: explicit, confidence: medium, source: IRC-48E}
       targeted_constraints: {value: [import_dependence, demand_creation], confidence: high, source: IRC-48E}
@@ -842,7 +868,7 @@ records:
     country: USA
     policy_name: "Defense Production Act determinations for solar PV, transformers and grid components (2022) and grid and large-scale energy infrastructure (2026)"
     source_database: gta_nipo
-    nipo_ids: [104179, 104180, 104182, 104183, 104184, 104185, 154667, 154668, 154669, 154686, 154688, 154689]
+    nipo_ids: [104179, 104180, 104182, 104183, 104184, 104185, 154667, 154668, 154669, 154686, 154688, 154689, 104187, 104188, 104189]
     status: in_force
     instrument_type_raw: "Authorisation of subsidies and procurement advantages"
     instrument_archetype: strategy_or_announcement
@@ -854,6 +880,8 @@ records:
       - {tech: Electric Grid, stage: Components, reach: direct, confidence: medium}
       - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: low, note: "2026 grid infrastructure determination."}
       - {tech: Batteries, stage: Deployment, reach: direct, confidence: low, note: "2026 large-scale energy infrastructure determination."}
+      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: medium, note: "The 2022 determination covers electrolysers and fuel cells (NIPO 104187-9)."}
+      - {tech: Green Hydrogen, stage: Extraction, reach: indirect, confidence: low, note: "Platinum-group metals."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "GTA NIPO"}
       targeted_constraints: {value: [high_capital_cost, demand_creation], confidence: low, source: "GTA NIPO"}
@@ -1089,6 +1117,7 @@ records:
     stated_objectives: [deployment]
     mappings:
       - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: medium}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: FERC-1920}
       targeted_constraints: {value: [market_design, network_coordination], confidence: high, source: FERC-1920}
@@ -1116,6 +1145,8 @@ records:
     mappings:
       - {tech: Solar, stage: Deployment, reach: direct, confidence: high, note: "Renewables on DOI and USDA lands."}
       - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium, note: "Transmission siting on public lands."}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: medium}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 8350", evidence: "MOU goal: authorise at least 25 GW of renewables on DOI and USDA lands by end-2025."}
       targeted_constraints: {value: [land_permits_consent], confidence: high, source: "IEA PAMS 8344, 8350"}
@@ -1138,6 +1169,7 @@ records:
     stated_objectives: [deployment]
     mappings:
       - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: low}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 7407"}
       targeted_constraints: {value: [land_permits_consent], confidence: high, source: "IEA PAMS 7407", evidence: "Grants to expedite siting and permitting of interstate lines and support affected communities."}
@@ -1158,6 +1190,7 @@ records:
     stated_objectives: [deployment]
     mappings:
       - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: medium, note: "Includes offshore-wind transmission planning."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 7408"}
       targeted_constraints: {value: [network_coordination], confidence: high, source: "IEA PAMS 7408"}
@@ -1228,6 +1261,8 @@ records:
     stated_objectives: [deployment]
     mappings:
       - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: medium}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 648"}
       targeted_constraints: {value: [demand_creation], confidence: high, source: "IEA PAMS 648"}
@@ -1250,6 +1285,8 @@ records:
     stated_objectives: [deployment]
     mappings:
       - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: medium}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 2067"}
       targeted_constraints: {value: [demand_creation], confidence: high, source: "IEA PAMS 2067"}
@@ -1279,7 +1316,9 @@ records:
       legal_form: {value: regulation, confidence: high, source: "IEA PAMS 52"}
       coverage_band: {value: segment, confidence: high, source: "IEA PAMS 52", evidence: "Participating north-eastern states."}
       owner: {value: "Participating states", confidence: high, source: "IEA PAMS 52"}
-    spillovers: []
+    spillovers:
+      - {tech: Coal, stage: Deployment, direction: negative, mechanism: "Carbon price on coal generation in member states.", source: "IEA PAMS 52"}
+      - {tech: Gas, stage: Deployment, direction: negative, mechanism: "Carbon price on gas generation in member states.", source: "IEA PAMS 52"}
     record_status: pilot_unreviewed
 
   - policy_id: US-CA-SGIP
@@ -1308,7 +1347,7 @@ records:
     country: USA
     policy_name: "Federal rural and tribal clean-energy finance: USDA rural electric loans (IRA sec. 22001), REAP, Energy Efficiency and Conservation Loans, High Energy Cost Grants, Rural Clean Energy Initiative; DOE Tribal Energy Program"
     source_database: iea_pams
-    pams_ids: [7389, 859, 1385, 1601, 7527, 2041]
+    pams_ids: [7389, 859, 1385, 1601, 7527, 2041, 7392]
     status: in_force
     instrument_type_raw: "Loans and grants"
     instrument_archetype: concessional_loan
@@ -1317,6 +1356,8 @@ records:
       - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
       - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium}
       - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium, note: "Rural electric co-operative grid upgrades."}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Geothermal, stage: Deployment, reach: indirect, confidence: low}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 7527"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "IEA PAMS 7527"}
@@ -1403,6 +1444,9 @@ records:
     mappings:
       - {tech: Batteries, stage: Extraction, reach: direct, confidence: high}
       - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: high, note: "The 2025 order adds copper to the critical-minerals definition."}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Wind, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Extraction, reach: direct, confidence: medium, note: "Uranium mines among the 2025 fast-tracked projects (verify)."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 11126"}
       targeted_constraints: {value: [land_permits_consent], confidence: high, source: "IEA PAMS 7209", evidence: "Directs BLM and the Forest Service to maximise the efficiency of permitting and review for critical minerals; the 2025 order prioritises projects."}
@@ -1426,6 +1470,8 @@ records:
     mappings:
       - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
       - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: low}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Extraction, reach: direct, confidence: medium}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 7317"}
       targeted_constraints: {value: [public_data_gaps], confidence: medium, source: "IEA PAMS 7317"}
@@ -1468,10 +1514,1452 @@ records:
     mappings:
       - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
       - {tech: Batteries, stage: Components, reach: direct, confidence: low}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 8241"}
       targeted_constraints: {value: [state_capacity_workforce], confidence: high, source: "IEA PAMS 8241"}
       legal_form: {value: executive_action, confidence: low, source: "IEA PAMS 8241"}
       owner: {value: "US Department of Energy", confidence: medium, source: "IEA PAMS 8241"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+# ==== All-technology US run (methodology 0.5.0): Electric Vehicles, Wind, Nuclear, Gas, Oil, Coal, Geothermal, Green Hydrogen ====
+# Battery-chain records above carry Electric Vehicles mappings where the same instrument reaches EV batteries (cells and packs
+# are EV Components; battery minerals and materials are EV Extraction / Refining). Facts not in the repo's evidence are
+# marked "verify". Policies that work against a cell (withdrawals, restrictions) are recorded as spillovers, never as coverage.
+
+# ---- Electric Vehicles ----------------------------------------------------------------------------------------------
+
+  - policy_id: US-DOE-EV-MFG-GRANTS
+    country: USA
+    policy_name: "DOE Domestic Manufacturing Conversion Grants: converting auto plants to electric vehicles and components (IRA sec. 50143)"
+    source_database: gta_nipo
+    source_ids: [IRA-50143]
+    nipo_ids: [122744, 138402, 138403, 138404, 138405, 138406, 138407, 138408, 138409, 138410]
+    announcement_date: 2024-07-11
+    status: awarded
+    instrument_type_raw: "Financial grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness, deployment]
+    financial_value_usd: 1.727e+09
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high, note: "GM, Stellantis, Volvo, Blue Bird, Harley-Davidson plant conversions (NIPO award sum USD 1.73bn; programme entry USD 2bn excluded)."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium, note: "Cummins, ZF, American Autoparts, Stellantis component lines."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IRA-50143}
+      targeted_constraints: {value: [high_capital_cost, state_capacity_workforce], confidence: medium, source: IRA-50143, evidence: "Conversion capex in existing plants, with labour standards and retention of workers."}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      reversal_risk: {value: high, confidence: low, source: analyst, evidence: "Several awardees withdrew or awards were reviewed in 2025 (verify)."}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "DOE Office of Manufacturing and Energy Supply Chains", confidence: high, source: IRA-50143}
+      conditionality: {value: performance_linked, confidence: low, source: analyst, evidence: "Milestone-based disbursement under DOE assistance agreements (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-SUPERTRUCK3
+    pams_ids: [6307]
+    country: USA
+    policy_name: "DOE SuperTruck 3: electrified medium- and heavy-duty truck demonstrations (PACCAR, Volvo, GM, Daimler, Ford)"
+    source_database: gta_nipo
+    source_ids: [DOE-SUPERTRUCK3]
+    nipo_ids: [104307, 104308, 104313, 104310]
+    announcement_date: 2021-11-01
+    status: awarded
+    instrument_type_raw: "Financial grant"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [competitiveness]
+    financial_value_usd: 1.03e+08
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium, note: "Truck demonstrations; NIPO award sum USD 103m."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 6307"}
+      targeted_constraints: {value: [learning_curve_cost, technology_performance_risk], confidence: medium, source: "IEA PAMS 6307"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "DOE Vehicle Technologies Office", confidence: high, source: "IEA PAMS 6307"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-LOANS-EV
+    country: USA
+    policy_name: "DOE Advanced Technology Vehicles Manufacturing loans to EV makers (Rivian Georgia, CelLink wiring)"
+    source_database: gta_nipo
+    source_ids: [DOE-ATVM]
+    nipo_ids: [142779, 119890]
+    announcement_date: 2025-01-16
+    status: awarded
+    instrument_type_raw: "State loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [competitiveness]
+    financial_value_usd: 6.932e+09
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high, note: "Rivian USD 6.57bn for the Georgia plant."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium, note: "CelLink USD 362m for flexible wiring harnesses."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: DOE-ATVM}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: DOE-ATVM}
+      legal_form: {value: board_approved_financing, confidence: high, source: "GTA NIPO"}
+      reversal_risk: {value: medium, confidence: low, source: analyst, evidence: "Closed before Jan 2025; DOE reviewed the loan book in 2025 (verify)."}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "DOE Loan Programs Office", confidence: high, source: DOE-ATVM}
+      conditionality: {value: performance_linked, confidence: medium, source: DOE-ATVM, evidence: "Disbursement against construction milestones (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-STATE-EV-INCENTIVES
+    country: USA
+    policy_name: "State incentive packages for EV plants (Rivian Georgia, Scout South Carolina, Ford Michigan, Nissan Mississippi, Lucid Arizona, California ZETM grants)"
+    source_database: gta_nipo
+    source_ids: [GTA-NIPO]
+    nipo_ids: [129869, 129757, 116804, 116792, 116803, 116294, 116295, 121219, 116779, 119985, 103480, 103479, 139863, 121570]
+    announcement_date: 2022-05-16
+    status: awarded
+    instrument_type_raw: "State aid, tax relief and grants"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    financial_value_usd: 3.070e+09
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high, note: "NIPO sum USD 3.07bn, mostly Rivian (USD 1.38bn) and Scout (USD 1.29bn)."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: low, note: "California Zero-Emission Transportation Manufacturing grants include component and charger makers."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: binding_contract, confidence: medium, source: "GTA NIPO", evidence: "Economic development agreements with clawbacks (verify)."}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "State economic development agencies", confidence: high, source: "GTA NIPO"}
+      conditionality: {value: performance_linked, confidence: medium, source: analyst, evidence: "Job and investment clawbacks are standard in these agreements (verify per state)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-AUTO-232
+    country: USA
+    policy_name: "Section 232 tariffs on imported automobiles, light trucks, parts and medium/heavy trucks (25%), with US-assembly offsets"
+    source_database: gta_nipo
+    source_ids: [PROC-10908]
+    nipo_ids: [144099, 146567, 144796, 154193, 150033]
+    announcement_date: 2025-03-26
+    implementation_date: 2025-04-03
+    status: in_force
+    instrument_type_raw: "Import tariff"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high, note: "Applies to all vehicles, electric or not; US-assembled vehicles get a parts-tariff offset (verify)."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium, note: "Auto parts at 25%, with USMCA-content exemptions (verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: PROC-10908}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: PROC-10908}
+      legal_form: {value: executive_action, confidence: high, source: PROC-10908}
+      reversal_risk: {value: medium, confidence: medium, source: analyst, evidence: "Rates modified by deals with Japan, Korea and the EU (15%) in 2025 (verify)."}
+      materiality_price_wedge: {value: 0.25, confidence: medium, source: PROC-10908, evidence: "25% ad valorem; 15% for partners with deals (verify)."}
+      coverage_band: {value: market_wide, confidence: high, source: PROC-10908}
+      owner: {value: "Commerce / CBP", confidence: high, source: PROC-10908}
+      conditionality: {value: none, confidence: medium, source: PROC-10908}
+      exit_logic: {value: none, confidence: medium, source: PROC-10908}
+    spillovers:
+      - {tech: Electric Vehicles, stage: Deployment, direction: negative, mechanism: "Raises vehicle prices, including EVs, for buyers.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: US-301-CHINA-EV-MAGNETS
+    country: USA
+    policy_name: "Section 301 tariffs on Chinese electric vehicles (100%), permanent magnets (25% from 2026) and critical minerals (25%)"
+    source_database: statute
+    source_ids: [USTR-301-2024]
+    announcement_date: 2024-05-14
+    implementation_date: 2024-09-27
+    status: in_force
+    instrument_type_raw: "Import tariff"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high, note: "100% on Chinese EVs from Sep 2024 (verify)."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium, note: "Natural-graphite and permanent-magnet rates rise to 25% in 2026 (verify)."}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium, note: "Permanent magnets for direct-drive generators."}
+      - {tech: Electric Vehicles, stage: Extraction, reach: indirect, confidence: low, note: "25% on certain critical minerals (verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: USTR-301-2024}
+      targeted_constraints: {value: [import_price_competition, import_dependence], confidence: high, source: USTR-301-2024}
+      legal_form: {value: executive_action, confidence: high, source: USTR-301-2024}
+      reversal_risk: {value: medium, confidence: low, source: analyst, evidence: "Part of US-China trade bargaining in 2025-26 (verify)."}
+      materiality_price_wedge: {value: 1.0, confidence: medium, source: USTR-301-2024, evidence: "100% on EVs; 25% on magnets from 2026 (verify)."}
+      coverage_band: {value: segment, confidence: high, source: USTR-301-2024, evidence: "Chinese-origin goods only."}
+      owner: {value: "USTR / CBP", confidence: high, source: USTR-301-2024}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: USTR-301-2024, evidence: "Four-year review cycle."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-OBBBA-AUTO-LOAN-INTEREST
+    package_id: US-OBBBA-2025
+    country: USA
+    policy_name: "Deduction for interest on loans for new vehicles with final assembly in the United States (P.L. 119-21)"
+    source_database: gta_nipo
+    source_ids: ["P.L. 119-21"]
+    nipo_ids: [146582]
+    announcement_date: 2025-07-04
+    implementation_date: 2025-01-01
+    status: in_force
+    instrument_type_raw: "Localisation incentive (tax deduction)"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: indirect, confidence: medium, note: "Any US-assembled vehicle qualifies; not EV-specific."}
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: "P.L. 119-21"}
+      targeted_constraints: {value: [demand_creation], confidence: medium, source: "P.L. 119-21"}
+      legal_form: {value: statute, confidence: high, source: "P.L. 119-21"}
+      duration_years: {value: 4, confidence: medium, source: "P.L. 119-21", evidence: "Tax years 2025-2028, up to USD 10,000 of interest a year (verify)."}
+      materiality_stringency_band: {value: low, confidence: low, source: analyst, evidence: "A deduction worth a few hundred dollars a year to a typical buyer."}
+      coverage_band: {value: market_wide, confidence: high, source: "P.L. 119-21"}
+      owner: {value: "Treasury / IRS", confidence: high, source: "P.L. 119-21"}
+      exit_logic: {value: none, confidence: medium, source: "P.L. 119-21"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-NEVI-CFI
+    pams_ids: [7016, 9771, 6998, 7229, 9770, 11884]
+    country: USA
+    policy_name: "NEVI Formula Program (USD 5bn) and Charging and Fueling Infrastructure grants (USD 2.5bn) for EV chargers and hydrogen stations (IIJA)"
+    source_database: iea_pams
+    source_ids: [IIJA-NEVI]
+    announcement_date: 2021-11-15
+    status: in_force
+    instrument_type_raw: "Formula and discretionary grants"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    financial_value_usd: 7.5e+09
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high, note: "Public fast-charging along corridors and in communities."}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low, note: "CFI grants also fund hydrogen refuelling stations (PAMS 11884)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 9771"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "IEA PAMS 9771"}
+      legal_form: {value: statute, confidence: high, source: IIJA-NEVI}
+      duration_years: {value: 5, confidence: high, source: IIJA-NEVI, evidence: "FY2022-2026 appropriations."}
+      reversal_risk: {value: high, confidence: medium, source: analyst, evidence: "FHWA suspended NEVI plans in Feb 2025; courts ordered funds released and new guidance issued in Aug 2025 (verify)."}
+      coverage_band: {value: market_wide, confidence: medium, source: IIJA-NEVI}
+      owner: {value: "FHWA / Joint Office of Energy and Transportation", confidence: high, source: IIJA-NEVI}
+      implementation_capacity: {value: thin, confidence: medium, source: analyst, evidence: "Slow state procurement; few NEVI stations open by 2025 (verify)."}
+      conditionality: {value: eligibility_only, confidence: medium, source: IIJA-NEVI, evidence: "Minimum standards (power, uptime, Buy America) for funded chargers."}
+      durability: {value: fragile, confidence: medium, source: analyst}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-FTA-LOW-NO
+    country: USA
+    policy_name: "FTA Low or No Emission Vehicle Program: grants for zero-emission transit buses with Buy America rules"
+    source_database: gta_nipo
+    source_ids: [FTA-5339C]
+    nipo_ids: [150987, 150971, 150952]
+    status: in_force
+    instrument_type_raw: "Public procurement localisation"
+    instrument_archetype: government_procurement
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium, note: "Battery-electric buses for transit agencies; a small share of vehicle demand."}
+      - {tech: Electric Vehicles, stage: Assembly, reach: indirect, confidence: medium, note: "Buy America: 70% domestic content and US final assembly for rolling stock (verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: FTA-5339C}
+      targeted_constraints: {value: [high_capital_cost, demand_creation], confidence: medium, source: FTA-5339C}
+      legal_form: {value: statute, confidence: high, source: FTA-5339C, evidence: "49 USC 5339(c); IIJA funding to FY2026."}
+      coverage_band: {value: segment, confidence: high, source: analyst, evidence: "Transit buses only."}
+      owner: {value: "Federal Transit Administration", confidence: high, source: FTA-5339C}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-FUEL-ECONOMY-LABEL
+    pams_ids: [71, 659]
+    country: USA
+    policy_name: "EPA/DOT fuel economy and environment label and Green Vehicle Guide (consumer information on EV cost and range)"
+    source_database: iea_pams
+    source_ids: [EPA-LABEL]
+    status: in_force
+    instrument_type_raw: "Information / labelling"
+    instrument_archetype: public_data_information
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 71"}
+      targeted_constraints: {value: [information_quality, behavioural_inertia], confidence: medium, source: "IEA PAMS 71"}
+      legal_form: {value: regulation, confidence: high, source: "IEA PAMS 71"}
+      materiality_stringency_band: {value: low, confidence: medium, source: analyst}
+      coverage_band: {value: market_wide, confidence: high, source: "IEA PAMS 71"}
+      owner: {value: "EPA / NHTSA", confidence: high, source: "IEA PAMS 71"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-VTO-RDD
+    pams_ids: [1390, 6313, 730]
+    country: USA
+    policy_name: "DOE Vehicle Technologies Office RD&D (batteries, electric drives, charging) and Clean Cities coalitions"
+    source_database: iea_pams
+    source_ids: [DOE-VTO]
+    status: in_force
+    instrument_type_raw: "R&D funding and technical assistance"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [competitiveness, deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium, note: "Battery, motor and power-electronics research."}
+      - {tech: Electric Vehicles, stage: Deployment, reach: indirect, confidence: low, note: "Clean Cities coalitions give fleets information and assistance."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 1390"}
+      targeted_constraints: {value: [rd_underinvestment, learning_curve_cost, information_quality], confidence: medium, source: "IEA PAMS 1390"}
+      legal_form: {value: budget_appropriation, confidence: high, source: DOE-VTO}
+      reversal_risk: {value: high, confidence: low, source: analyst, evidence: "FY2026 budget request cut EERE programmes sharply (verify)."}
+      coverage_band: {value: market_wide, confidence: medium, source: DOE-VTO}
+      owner: {value: "DOE EERE", confidence: high, source: DOE-VTO}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+# ---- Rare earths and magnets (Electric Vehicles and Wind) -------------------------------------------------------------
+
+  - policy_id: US-DOD-REE-MAGNETS
+    country: USA
+    policy_name: "DoD / Department of War DPA Title III and IBAS awards for rare-earth separation and magnets (Lynas Texas, MP Materials, ReElement) and the 2019 DPA rare-earth determinations"
+    source_database: gta_nipo
+    source_ids: [UJ-001, DPA-T3]
+    nipo_ids: [104353, 101392, 123074, 157448, 73049, 73050, 73051, 73052, 73053]
+    announcement_date: 2019-07-22
+    status: awarded
+    instrument_type_raw: "State aid (DPA Title III awards)"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    financial_value_usd: 2.741e+08
+    mappings:
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: high, note: "Heavy and light rare-earth separation (NIPO sum USD 274m)."}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium, note: "MP Materials magnet plant award (USD 94m)."}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: UJ-001}
+      targeted_constraints: {value: [import_dependence, high_capital_cost], confidence: high, source: UJ-001}
+      legal_form: {value: administrative_award, confidence: high, source: DPA-T3}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "DoD Industrial Base Policy", confidence: high, source: DPA-T3}
+      implementation_capacity: {value: adequate, confidence: medium, source: UJ-001}
+      conditionality: {value: performance_linked, confidence: low, source: DPA-T3, evidence: "Technical-agreement milestones (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOD-MP-PRICE-FLOOR
+    country: USA
+    policy_name: "DoD-MP Materials partnership: NdPr price floor (USD 110/kg, 10 years), 100% magnet offtake from the 10X plant and USD 400m preferred equity"
+    source_database: statute
+    source_ids: [UJ-001]
+    announcement_date: 2025-07-10
+    status: signed
+    instrument_type_raw: "Price floor, offtake and equity"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: high, note: "Price floor on NdPr oxide output (verify)."}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium, note: "Offtake of all magnets from the 10X facility for 10 years (verify)."}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: indirect, confidence: medium, note: "Mountain Pass mine feeds the separation plant."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: UJ-001}
+      targeted_constraints: {value: [price_volatility_forward_markets, demand_creation, high_capital_cost], confidence: high, source: UJ-001}
+      legal_form: {value: binding_contract, confidence: medium, source: UJ-001}
+      duration_years: {value: 10, confidence: medium, source: UJ-001}
+      reversal_risk: {value: low, confidence: low, source: analyst}
+      materiality_stringency_band: {value: high, confidence: medium, source: UJ-001, evidence: "Floor about twice the 2025 Chinese NdPr price (verify)."}
+      coverage_band: {value: firm_specific, confidence: high, source: UJ-001}
+      owner: {value: "Department of Defense", confidence: high, source: UJ-001}
+      conditionality: {value: performance_linked, confidence: low, source: analyst, evidence: "Floor payments tied to delivered output (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-REE-MAGNET-FINANCE
+    country: USA
+    policy_name: "Federal and state finance for magnet and rare-earth plants: Vulcan Elements and ReElement loans (DoW, Commerce), USA Rare Earth letter of intent, South Carolina and Texas grants"
+    source_database: gta_nipo
+    source_ids: [GTA-NIPO]
+    nipo_ids: [150369, 150370, 150371, 153167, 153168, 132009, 156268]
+    announcement_date: 2025-11-03
+    status: signed
+    instrument_type_raw: "State loans, equity and grants"
+    instrument_archetype: concessional_loan
+    stated_objectives: [security]
+    financial_value_usd: 2.356e+09
+    mappings:
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high, note: "Vulcan Elements (USD 620m DoW loan, USD 50m Commerce), e-VAC South Carolina."}
+      - {tech: Wind, stage: Components, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium, note: "ReElement (USD 80m), USA Rare Earth (USD 1.3bn loan and USD 277m funding in a letter of intent), Texas grant."}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO"}
+      targeted_constraints: {value: [high_capital_cost, import_dependence], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: board_approved_financing, confidence: low, source: "GTA NIPO", evidence: "USA Rare Earth is a letter of intent, not a closed loan (verify)."}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "Department of War Office of Strategic Capital; Commerce", confidence: medium, source: "GTA NIPO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOW-SERRA-VERDE-OFFTAKE
+    country: USA
+    policy_name: "Department of War commitment of USD 1.1bn for rare-earth offtake from Serra Verde (Brazil)"
+    source_database: gta_nipo
+    source_ids: [GTA-NIPO]
+    nipo_ids: [159042, 159045]
+    announcement_date: 2026-08-24
+    status: announced
+    instrument_type_raw: "Financial assistance / procurement"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [security]
+    financial_value_usd: 1.1e+09
+    mappings:
+      - {tech: Electric Vehicles, stage: Refining, reach: indirect, confidence: medium, note: "Secures heavy rare-earth concentrate for US and allied separation; the mine is abroad."}
+      - {tech: Wind, stage: Refining, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO"}
+      targeted_constraints: {value: [import_dependence, price_volatility_forward_markets], confidence: medium, source: "GTA NIPO"}
+      legal_form: {value: strategy_or_announcement, confidence: low, source: "GTA NIPO", evidence: "Commitment announced; contract terms not public (verify)."}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "Department of War", confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-REE-GRANTS
+    country: USA
+    policy_name: "DOE rare-earth and critical-material grants: rare-earth demonstration refinery (USD 156m), separation demonstrations, 2025-26 rare-earth supply-chain awards (IIJA sec. 40205)"
+    source_database: gta_nipo
+    source_ids: [IIJA-40205]
+    nipo_ids: [120139, 108922, 155768, 151099, 116237]
+    announcement_date: 2021-11-15
+    status: awarded
+    instrument_type_raw: "Financial grant"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [security, competitiveness]
+    financial_value_usd: 3.312e+08
+    mappings:
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: high, note: "NIPO award sum USD 331m; IIJA programme entry (USD 127m) excluded."}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IIJA-40205}
+      targeted_constraints: {value: [technology_performance_risk, high_capital_cost], confidence: high, source: IIJA-40205}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "DOE (FECM / MESC)", confidence: high, source: IIJA-40205}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DFARS-MAGNET-RESTRICTION
+    country: USA
+    policy_name: "Defense procurement prohibition on Chinese, Russian, North Korean and Iranian magnets and tungsten (10 USC 4872), extending to mining and refining from 2027"
+    source_database: gta_nipo
+    source_ids: ["10 USC 4872"]
+    nipo_ids: [71757]
+    status: in_force
+    instrument_type_raw: "Public procurement restriction"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Vehicles, stage: Components, reach: indirect, confidence: medium, note: "Defence demand only; creates a protected niche for non-Chinese magnets."}
+      - {tech: Wind, stage: Components, reach: indirect, confidence: low}
+      - {tech: Electric Vehicles, stage: Refining, reach: indirect, confidence: low, note: "From 1 Jan 2027 the rule covers where the rare earths were mined and refined (verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "10 USC 4872"}
+      targeted_constraints: {value: [import_dependence, demand_creation], confidence: high, source: "10 USC 4872"}
+      legal_form: {value: statute, confidence: high, source: "10 USC 4872"}
+      coverage_band: {value: segment, confidence: high, source: analyst, evidence: "Defence procurement only."}
+      owner: {value: "Department of War (DFARS)", confidence: high, source: "10 USC 4872"}
+      exit_logic: {value: none, confidence: medium, source: "10 USC 4872"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+# ---- Wind ----------------------------------------------------------------------------------------------------------
+
+  - policy_id: US-ADCVD-WIND-TOWERS
+    country: USA
+    policy_name: "AD/CVD orders on utility-scale wind towers (Canada, China, India, Indonesia, Korea, Malaysia, Spain, Vietnam)"
+    source_database: gta_nipo
+    source_ids: [ADCVD-ORDERS]
+    nipo_ids: [106070, 106004, 105848, 105685, 111267, 105578, 146484, 106072, 105668]
+    announcement_date: 2013-02-15
+    status: in_force
+    instrument_type_raw: "Anti-dumping / countervailing duties"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Wind, stage: Components, reach: direct, confidence: high, note: "Towers."}
+    evidence:
+      objective_statement: {value: implicit, confidence: high, source: ADCVD-ORDERS}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: ADCVD-ORDERS}
+      legal_form: {value: regulation, confidence: high, source: ADCVD-ORDERS}
+      duration_years: {value: 5, confidence: high, source: ADCVD-ORDERS, evidence: "Five-year sunset reviews; China and Vietnam orders since 2013."}
+      coverage_band: {value: segment, confidence: high, source: ADCVD-ORDERS, evidence: "Named origins only."}
+      owner: {value: "Commerce / USITC", confidence: high, source: ADCVD-ORDERS}
+      exit_logic: {value: sunset_or_review, confidence: high, source: ADCVD-ORDERS}
+    spillovers:
+      - {tech: Wind, stage: Deployment, direction: negative, mechanism: "Raises tower costs for projects.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: US-45X-WIND
+    package_id: US-IRC-45X
+    country: USA
+    policy_name: "Advanced manufacturing production credit (IRC 45X): wind blades, nacelles, towers and offshore foundations, ending after 2027"
+    source_database: statute
+    source_ids: [IRC-45X, "P.L. 119-21"]
+    announcement_date: 2022-08-16
+    implementation_date: 2023-01-01
+    status: in_force
+    instrument_type_raw: "Production tax credit"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Wind, stage: Components, reach: direct, confidence: high, note: "Blades 2c/W, towers 3c/W, offshore foundations and vessels (statute; verify)."}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: high, note: "Nacelles 5c/W (statute; verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IRC-45X}
+      targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: IRC-45X}
+      legal_form: {value: statute, confidence: high, source: IRC-45X}
+      duration_years: {value: 2, confidence: medium, source: "P.L. 119-21", evidence: "P.L. 119-21 ends the credit for wind components sold after 2027 (verify)."}
+      reversal_risk: {value: high, confidence: medium, source: "P.L. 119-21"}
+      materiality_stringency_band: {value: medium, confidence: low, source: analyst, evidence: "About 10c/W across a turbine against turbine prices near USD 1/W."}
+      coverage_band: {value: market_wide, confidence: high, source: IRC-45X}
+      owner: {value: "Treasury / IRS", confidence: high, source: IRC-45X}
+      conditionality: {value: eligibility_only, confidence: high, source: IRC-45X}
+      exit_logic: {value: none, confidence: medium, source: "P.L. 119-21", evidence: "Cliff in 2027 rather than the original taper (verify)."}
+      durability: {value: cliff_risk, confidence: medium, source: "P.L. 119-21"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-48E45Y-WIND
+    package_id: US-IRC-48E
+    country: USA
+    policy_name: "Clean electricity investment and production credits (IRC 48E / 45Y) for wind, with the 2025 termination schedule"
+    source_database: statute
+    source_ids: [IRC-48E, IRC-45Y, "P.L. 119-21"]
+    status: in_force
+    instrument_type_raw: "Investment / production tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Assembly, reach: indirect, confidence: medium, note: "Deployment demand pulls on US nacelle assembly."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IRC-48E}
+      targeted_constraints: {value: [high_capital_cost, demand_creation], confidence: high, source: IRC-48E}
+      legal_form: {value: statute, confidence: high, source: IRC-48E}
+      duration_years: {value: 1, confidence: medium, source: "P.L. 119-21", evidence: "Wind must begin construction by 4 Jul 2026 or be placed in service by end-2027 (verify)."}
+      reversal_risk: {value: high, confidence: high, source: "P.L. 119-21"}
+      materiality_gap_coverage: {value: 0.30, confidence: medium, source: IRC-48E, evidence: "30% of investment with labour requirements (verify)."}
+      coverage_band: {value: market_wide, confidence: high, source: IRC-48E}
+      owner: {value: "Treasury / IRS", confidence: high, source: IRC-48E}
+      conditionality: {value: eligibility_only, confidence: high, source: IRC-48E}
+      durability: {value: fragile, confidence: medium, source: "P.L. 119-21"}
+      exit_logic: {value: none, confidence: medium, source: "P.L. 119-21"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-WIND-RDD
+    pams_ids: [2097, 2071]
+    country: USA
+    policy_name: "DOE Wind Energy Technologies Office: RD&D, WINDExchange stakeholder information and small-wind manufacturing grants (Carter Wind)"
+    source_database: iea_pams
+    source_ids: [DOE-WETO]
+    nipo_ids: [130410, 116305]
+    status: in_force
+    instrument_type_raw: "R&D funding, grants and information"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [competitiveness, deployment]
+    financial_value_usd: 5.0e+07
+    mappings:
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium, note: "Component research and manufacturing grants (NIPO sum USD 50m)."}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: low, note: "Carter Wind turbine production (USD 20m)."}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: low, note: "WINDExchange siting information for communities."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 2097"}
+      targeted_constraints: {value: [rd_underinvestment, learning_curve_cost, information_quality], confidence: medium, source: "IEA PAMS 2097"}
+      legal_form: {value: budget_appropriation, confidence: high, source: DOE-WETO}
+      reversal_risk: {value: high, confidence: low, source: analyst, evidence: "Federal wind programmes deprioritised in 2025 (verify)."}
+      coverage_band: {value: segment, confidence: medium, source: DOE-WETO}
+      owner: {value: "DOE EERE", confidence: high, source: DOE-WETO}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-WIND-FEDERAL-RESTRICTIONS
+    country: USA
+    policy_name: "2025 federal restrictions on wind: withdrawal of the outer continental shelf from wind leasing, pause on federal wind approvals, stop-work orders and added Interior review"
+    source_database: statute
+    source_ids: ["PM 2025-01-20"]
+    announcement_date: 2025-01-20
+    status: in_force
+    instrument_type_raw: "Presidential memorandum and agency orders"
+    instrument_archetype: strategy_or_announcement
+    stated_objectives: []
+    mappings: []
+    evidence:
+      legal_form: {value: executive_action, confidence: high, source: "PM 2025-01-20"}
+    spillovers:
+      - {tech: Wind, stage: Deployment, direction: negative, mechanism: "No new offshore leases; federal permits for onshore and offshore wind paused or put under secretary-level review; projects under construction stopped (verify).", source: "PM 2025-01-20"}
+      - {tech: Wind, stage: Assembly, direction: negative, mechanism: "Removes the offshore pipeline that US nacelle, blade and foundation plants were built for (verify).", source: analyst}
+    analyst_notes: "Recorded for context only: a restriction is not coverage of any constraint, so it has no mappings and is not scored."
+    record_status: pilot_unreviewed
+
+# ---- Nuclear -------------------------------------------------------------------------------------------------------
+
+  - policy_id: US-RUSSIA-URANIUM-BAN
+    country: USA
+    policy_name: "Prohibiting Russian Uranium Imports Act (2024; waivers end 2027) and the Russian uranium suspension agreement"
+    source_database: gta_nipo
+    source_ids: ["P.L. 118-62"]
+    nipo_ids: [105965, 116598]
+    announcement_date: 2024-05-13
+    implementation_date: 2024-08-11
+    status: in_force
+    instrument_type_raw: "Import ban / anti-dumping suspension agreement"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [security]
+    mappings:
+      - {tech: Nuclear, stage: Refining, reach: direct, confidence: high, note: "Low-enriched uranium; Russia supplied about a quarter of US enrichment (verify)."}
+      - {tech: Nuclear, stage: Extraction, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "P.L. 118-62"}
+      targeted_constraints: {value: [import_dependence, external_constraints], confidence: high, source: "P.L. 118-62"}
+      legal_form: {value: statute, confidence: high, source: "P.L. 118-62"}
+      duration_years: {value: 4, confidence: medium, source: "P.L. 118-62", evidence: "Ban to 2040; waivers possible to 1 Jan 2028 (verify)."}
+      materiality_stringency_band: {value: high, confidence: medium, source: analyst}
+      coverage_band: {value: segment, confidence: high, source: "P.L. 118-62", evidence: "Russian-origin uranium."}
+      owner: {value: "DOE / Commerce", confidence: high, source: "P.L. 118-62"}
+      bundle_design: {value: designed_bundle, confidence: medium, source: analyst, evidence: "Paired with USD 2.72bn for domestic enrichment (US-DOE-LEU-HALEU)."}
+    spillovers:
+      - {tech: Nuclear, stage: Deployment, direction: negative, mechanism: "Tightens enriched-fuel supply for reactors until domestic enrichment scales.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-LEU-HALEU
+    country: USA
+    policy_name: "DOE LEU and HALEU acquisition: USD 2.72bn enrichment task orders (2026), HALEU Availability Program (IRA USD 700m), Centrus HALEU demonstration"
+    source_database: gta_nipo
+    source_ids: [IRA-50173, "P.L. 118-62"]
+    nipo_ids: [111768, 151930, 151946, 151947, 151948]
+    announcement_date: 2022-11-10
+    status: awarded
+    instrument_type_raw: "Public procurement / financial grant"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Nuclear, stage: Refining, reach: direct, confidence: high, note: "Enrichment and deconversion capacity (verify award sizes; NIPO values incomplete)."}
+      - {tech: Nuclear, stage: Deployment, reach: indirect, confidence: medium, note: "HALEU is the fuel for most advanced reactor designs."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IRA-50173}
+      targeted_constraints: {value: [import_dependence, demand_creation, high_capital_cost], confidence: high, source: IRA-50173}
+      legal_form: {value: binding_contract, confidence: medium, source: "GTA NIPO", evidence: "Indefinite-delivery contracts with task orders (verify)."}
+      duration_years: {value: 10, confidence: low, source: analyst}
+      materiality_stringency_band: {value: medium, confidence: low, source: analyst}
+      coverage_band: {value: majority, confidence: low, source: analyst, evidence: "Several enrichers (Centrus, Orano, Urenco, General Matter; verify)."}
+      owner: {value: "DOE Office of Nuclear Energy", confidence: high, source: IRA-50173}
+      implementation_capacity: {value: adequate, confidence: low, source: analyst}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-NUCLEAR-RDD
+    pams_ids: [6495, 6568]
+    country: USA
+    policy_name: "DOE and ARPA-E nuclear RD&D: used-fuel and transuranic programmes (ONWARDS, transmutation), advanced-reactor R&D awards"
+    source_database: gta_nipo
+    source_ids: [DOE-NE]
+    nipo_ids: [138466, 154898]
+    status: awarded
+    instrument_type_raw: "R&D funding"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [competitiveness]
+    financial_value_usd: 9.0e+07
+    mappings:
+      - {tech: Nuclear, stage: Recovery, reach: direct, confidence: high, note: "Used-fuel recycling and transmutation (NIPO sum USD 90m)."}
+      - {tech: Nuclear, stage: Assembly, reach: indirect, confidence: low, note: "Advanced-reactor R&D awards (PAMS 6568)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 6495"}
+      targeted_constraints: {value: [rd_underinvestment, technology_performance_risk, end_of_life_circularity], confidence: medium, source: "IEA PAMS 6495"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "GTA NIPO"}
+      owner: {value: "DOE Office of Nuclear Energy / ARPA-E", confidence: high, source: DOE-NE}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-GEN3-SMR
+    pams_ids: [11392]
+    country: USA
+    policy_name: "DOE Generation III+ SMR Program (USD 900m): first-mover awards to TVA and Holtec and supply-chain awards (BWXT)"
+    source_database: iea_pams
+    source_ids: [DOE-GEN3-SMR]
+    nipo_ids: [155813]
+    announcement_date: 2024-10-16
+    status: awarded
+    instrument_type_raw: "Cost-shared FOAK funding"
+    instrument_archetype: foak_commercial_support
+    stated_objectives: [deployment, competitiveness]
+    financial_value_usd: 9.0e+08
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: high, note: "First SMR builds (TVA Clinch River, Holtec Palisades; verify)."}
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Components, reach: direct, confidence: medium, note: "BWXT USD 21.4m for SMR component manufacturing."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 11392"}
+      targeted_constraints: {value: [high_capital_cost, technology_performance_risk, first_mover_coordination], confidence: high, source: "IEA PAMS 11392"}
+      legal_form: {value: administrative_award, confidence: high, source: DOE-GEN3-SMR}
+      materiality_stringency_band: {value: medium, confidence: low, source: analyst, evidence: "USD 400m per first mover against first-of-a-kind costs of several billion dollars."}
+      coverage_band: {value: firm_specific, confidence: high, source: DOE-GEN3-SMR}
+      owner: {value: "DOE Office of Nuclear Energy", confidence: high, source: DOE-GEN3-SMR}
+      conditionality: {value: performance_linked, confidence: medium, source: DOE-GEN3-SMR, evidence: "Milestone-based cost share (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-ARDP
+    country: USA
+    policy_name: "DOE Advanced Reactor Demonstration Program (IIJA USD 2.5bn): TerraPower Natrium and X-energy Xe-100 demonstrations"
+    source_database: statute
+    source_ids: [IIJA-41002]
+    announcement_date: 2020-10-13
+    status: awarded
+    instrument_type_raw: "Cost-shared demonstration"
+    instrument_archetype: foak_commercial_support
+    stated_objectives: [competitiveness, deployment]
+    financial_value_usd: 2.477e+09
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: high, note: "Natrium at Kemmerer, Wyoming; Xe-100 at Seadrift, Texas (verify)."}
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Refining, reach: indirect, confidence: low, note: "TRISO-X fuel plant serves the Xe-100."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IIJA-41002}
+      targeted_constraints: {value: [high_capital_cost, technology_performance_risk, first_mover_coordination], confidence: high, source: IIJA-41002}
+      legal_form: {value: statute, confidence: high, source: IIJA-41002}
+      duration_years: {value: 7, confidence: medium, source: IIJA-41002, evidence: "Appropriated FY2022-2025; demonstrations due around 2030 (verify)."}
+      materiality_gap_coverage: {value: 0.5, confidence: low, source: IIJA-41002, evidence: "Up to 50% federal cost share (verify)."}
+      coverage_band: {value: firm_specific, confidence: high, source: IIJA-41002}
+      owner: {value: "DOE Office of Nuclear Energy", confidence: high, source: IIJA-41002}
+      conditionality: {value: performance_linked, confidence: medium, source: IIJA-41002}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-48E45Y-FIRM
+    package_id: US-IRC-48E
+    country: USA
+    policy_name: "Clean electricity credits (IRC 48E / 45Y) for nuclear and geothermal, kept to 2033 by P.L. 119-21, with the 10% energy-community and advanced-nuclear bonuses"
+    source_database: statute
+    source_ids: [IRC-48E, IRC-45Y, "P.L. 119-21"]
+    status: in_force
+    instrument_type_raw: "Investment / production tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IRC-48E}
+      targeted_constraints: {value: [high_capital_cost, demand_creation], confidence: high, source: IRC-48E}
+      legal_form: {value: statute, confidence: high, source: IRC-48E}
+      duration_years: {value: 8, confidence: medium, source: "P.L. 119-21", evidence: "Full value for construction starting by 2033, then phase-down to 2036 (verify)."}
+      reversal_risk: {value: medium, confidence: medium, source: "P.L. 119-21", evidence: "Kept in 2025 while wind and solar were cut, but with foreign-entity rules."}
+      materiality_gap_coverage: {value: 0.30, confidence: medium, source: IRC-48E, evidence: "30% of investment with labour requirements, up to 50% with bonuses (verify)."}
+      coverage_band: {value: market_wide, confidence: high, source: IRC-48E}
+      owner: {value: "Treasury / IRS", confidence: high, source: IRC-48E}
+      conditionality: {value: eligibility_only, confidence: high, source: IRC-48E}
+      exit_logic: {value: scheduled_taper, confidence: medium, source: "P.L. 119-21"}
+      durability: {value: stable, confidence: medium, source: "P.L. 119-21"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-45U-NUCLEAR
+    country: USA
+    policy_name: "Zero-emission nuclear power production credit (IRC 45U) and Civil Nuclear Credit program for existing reactors"
+    source_database: statute
+    source_ids: [IRC-45U, IIJA-40323]
+    status: in_force
+    instrument_type_raw: "Production tax credit / credit purchases"
+    instrument_archetype: production_incentive
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: indirect, confidence: medium, note: "Keeps the existing fleet open; the cell is judged on new build."}
+      - {tech: Nuclear, stage: Refining, reach: indirect, confidence: low, note: "Sustains fuel demand."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IRC-45U}
+      targeted_constraints: {value: [price_volatility_forward_markets, counterparty_credit_risk], confidence: medium, source: IRC-45U, evidence: "Credit falls as power prices rise: a revenue floor for existing plants."}
+      legal_form: {value: statute, confidence: high, source: IRC-45U}
+      duration_years: {value: 9, confidence: medium, source: IRC-45U, evidence: "2024-2032 (verify)."}
+      coverage_band: {value: market_wide, confidence: high, source: IRC-45U}
+      owner: {value: "Treasury / IRS; DOE", confidence: high, source: IRC-45U}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: IRC-45U}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-LPO-NUCLEAR
+    country: USA
+    policy_name: "DOE Loan Programs Office nuclear lending: Vogtle 3 and 4 guarantees and the Palisades restart loan (USD 1.52bn)"
+    source_database: statute
+    source_ids: [DOE-LPO]
+    announcement_date: 2024-09-30
+    status: awarded
+    instrument_type_raw: "Loan guarantee / loan"
+    instrument_archetype: loan_guarantee
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: DOE-LPO}
+      targeted_constraints: {value: [high_capital_cost, counterparty_credit_risk], confidence: high, source: DOE-LPO}
+      legal_form: {value: board_approved_financing, confidence: high, source: DOE-LPO}
+      reversal_risk: {value: low, confidence: low, source: analyst, evidence: "Nuclear lending was expanded, not cut, in 2025 (verify)."}
+      coverage_band: {value: firm_specific, confidence: high, source: DOE-LPO}
+      owner: {value: "DOE Loan Programs Office", confidence: high, source: DOE-LPO}
+      conditionality: {value: performance_linked, confidence: medium, source: DOE-LPO}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-NRC-LICENSING-REFORM
+    country: USA
+    policy_name: "Nuclear licensing reform: ADVANCE Act (2024) and May 2025 executive orders (18-month licensing deadlines, NRC rule rewrite, DOE reactor pilot, 400 GW by 2050 goal)"
+    source_database: statute
+    source_ids: ["P.L. 118-67", "EO 14300"]
+    announcement_date: 2024-07-09
+    status: in_force
+    instrument_type_raw: "Statute and executive orders"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EO 14300"}
+      targeted_constraints: {value: [land_permits_consent, state_capacity_workforce], confidence: high, source: "P.L. 118-67", evidence: "Licensing time and cost; NRC fees and staffing."}
+      legal_form: {value: statute, confidence: medium, source: "P.L. 118-67", evidence: "ADVANCE Act is statute; the 2025 deadlines are executive orders (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: analyst, evidence: "Bipartisan statute; executive deadlines could be reversed and face NRC independence questions."}
+      coverage_band: {value: market_wide, confidence: high, source: "P.L. 118-67"}
+      owner: {value: "Nuclear Regulatory Commission; DOE", confidence: high, source: "P.L. 118-67"}
+      implementation_capacity: {value: thin, confidence: low, source: analyst, evidence: "NRC staff cuts in 2025 against tighter deadlines (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-WESTINGHOUSE-AP1000
+    country: USA
+    policy_name: "US government partnership with Westinghouse, Brookfield and Cameco for USD 80bn of AP1000 reactors, financed through the US-Japan investment agreement"
+    source_database: statute
+    source_ids: [UJ-007]
+    announcement_date: 2025-10-28
+    status: announced
+    instrument_type_raw: "Partnership agreement"
+    instrument_archetype: strategy_or_announcement
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Components, reach: indirect, confidence: low, note: "Japanese forgings and components (UJ-009)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: UJ-007}
+      targeted_constraints: {value: [high_capital_cost, demand_creation, first_mover_coordination], confidence: medium, source: UJ-007}
+      legal_form: {value: strategy_or_announcement, confidence: medium, source: UJ-007, evidence: "Announced framework; sites, offtakers and contracts not yet signed (verify)."}
+      coverage_band: {value: firm_specific, confidence: high, source: UJ-007}
+      owner: {value: "Commerce / DOE", confidence: medium, source: UJ-007}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-EXIM-NUCLEAR
+    pams_ids: [11484]
+    country: USA
+    policy_name: "Export-Import Bank financing for US nuclear exports"
+    source_database: iea_pams
+    source_ids: [EXIM]
+    status: in_force
+    instrument_type_raw: "Export credit"
+    instrument_archetype: export_finance_promotion
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Nuclear, stage: Assembly, reach: indirect, confidence: medium, note: "Export orders for US reactor vendors."}
+      - {tech: Nuclear, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 11484"}
+      targeted_constraints: {value: [demand_creation, high_capital_cost], confidence: medium, source: "IEA PAMS 11484"}
+      legal_form: {value: statute, confidence: high, source: EXIM}
+      coverage_band: {value: segment, confidence: medium, source: EXIM}
+      owner: {value: "Export-Import Bank of the United States", confidence: high, source: EXIM}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+# ---- Oil and gas -----------------------------------------------------------------------------------------------------
+
+  - policy_id: US-ADCVD-OCTG-PIPE
+    country: USA
+    policy_name: "AD/CVD orders on oil country tubular goods, line pipe, seamless pipe and large-diameter welded pipe (many origins)"
+    source_database: gta_nipo
+    source_ids: [ADCVD-ORDERS]
+    nipo_ids: [141398, 141399, 105815, 106102, 111269, 111330, 105791, 146445, 106005, 105856, 105975, 105863, 106021, 105941, 105871, 105869, 106061, 105687, 112045, 105593, 105694, 105551, 105586, 105544, 105608, 105649, 105533, 105534, 154869]
+    status: in_force
+    instrument_type_raw: "Anti-dumping / countervailing duties"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Oil, stage: Components, reach: direct, confidence: high, note: "Well casing and tubing."}
+      - {tech: Gas, stage: Components, reach: direct, confidence: high}
+      - {tech: Oil, stage: Assembly, reach: direct, confidence: medium, note: "Line pipe for pipelines."}
+      - {tech: Gas, stage: Assembly, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: implicit, confidence: high, source: ADCVD-ORDERS}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: ADCVD-ORDERS}
+      legal_form: {value: regulation, confidence: high, source: ADCVD-ORDERS}
+      duration_years: {value: 5, confidence: high, source: ADCVD-ORDERS}
+      coverage_band: {value: majority, confidence: medium, source: ADCVD-ORDERS, evidence: "29 orders across most large exporters."}
+      owner: {value: "Commerce / USITC", confidence: high, source: ADCVD-ORDERS}
+      exit_logic: {value: sunset_or_review, confidence: high, source: ADCVD-ORDERS}
+    spillovers:
+      - {tech: Oil, stage: Extraction, direction: negative, mechanism: "Raises casing and tubing costs for drillers.", source: analyst}
+      - {tech: Gas, stage: Extraction, direction: negative, mechanism: "Raises casing and tubing costs for drillers.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: US-FOSSIL-LEASING-ROYALTY
+    package_id: US-OBBBA-2025
+    country: USA
+    policy_name: "Federal oil, gas, coal and geothermal leasing mandates and royalty cuts (P.L. 119-21 Title V) and the 2025 energy executive orders"
+    source_database: statute
+    source_ids: ["P.L. 119-21", "EO 14154", "EO 14261"]
+    announcement_date: 2025-01-20
+    implementation_date: 2025-07-04
+    status: in_force
+    instrument_type_raw: "Statutory leasing schedule and royalty rates"
+    instrument_archetype: permitting_reform
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: high, note: "Quarterly onshore sales, 30 Gulf of America sales, royalty floor back to 12.5% (verify)."}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Coal, stage: Extraction, reach: direct, confidence: medium, note: "Coal royalty cut to 7% and added lease sales (verify)."}
+      - {tech: Geothermal, stage: Extraction, reach: direct, confidence: low, note: "Annual geothermal lease sales in western states (verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EO 14154"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "P.L. 119-21"}
+      legal_form: {value: statute, confidence: high, source: "P.L. 119-21"}
+      duration_years: {value: 10, confidence: medium, source: "P.L. 119-21", evidence: "Lease-sale schedules run to 2040 offshore (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: analyst}
+      coverage_band: {value: majority, confidence: medium, source: analyst, evidence: "Federal land and waters only (about a quarter of US oil output; verify)."}
+      owner: {value: "Interior (BLM, BOEM)", confidence: high, source: "P.L. 119-21"}
+      exit_logic: {value: none, confidence: medium, source: "P.L. 119-21"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-LNG-EXPORT-APPROVALS
+    country: USA
+    policy_name: "DOE resumption of LNG export authorisations to non-FTA countries (Jan 2025) and expedited FERC and DOE review"
+    source_database: statute
+    source_ids: ["EO 14154", E17]
+    announcement_date: 2025-01-20
+    status: in_force
+    instrument_type_raw: "Export authorisation policy"
+    instrument_archetype: permitting_reform
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Gas, stage: Refining, reach: direct, confidence: high, note: "Liquefaction capacity."}
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium, note: "LNG export industry."}
+      - {tech: Gas, stage: Extraction, reach: indirect, confidence: medium, note: "Export demand for US gas."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EO 14154"}
+      targeted_constraints: {value: [land_permits_consent, external_constraints], confidence: high, source: E17}
+      legal_form: {value: executive_action, confidence: high, source: "EO 14154"}
+      reversal_risk: {value: medium, confidence: medium, source: analyst, evidence: "The 2024 pause shows approvals swing with administrations."}
+      coverage_band: {value: market_wide, confidence: high, source: "EO 14154"}
+      owner: {value: "DOE Office of Fossil Energy; FERC", confidence: high, source: "EO 14154"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-STATE-LNG-INCENTIVES
+    country: USA
+    policy_name: "State tax relief for LNG and gas-processing plants (Louisiana for Venture Global; Texas value-limitation agreements)"
+    source_database: gta_nipo
+    source_ids: [GTA-NIPO]
+    nipo_ids: [99790, 70790, 70817, 78480, 78481]
+    announcement_date: 2017-04-26
+    status: awarded
+    instrument_type_raw: "Tax or social insurance relief"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness]
+    financial_value_usd: 9.131e+08
+    mappings:
+      - {tech: Gas, stage: Refining, reach: direct, confidence: medium, note: "LNG liquefaction and gas processing (NIPO sum USD 913m)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: "GTA NIPO"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: binding_contract, confidence: medium, source: "GTA NIPO"}
+      duration_years: {value: 10, confidence: low, source: analyst, evidence: "Typical 10-year abatement terms (verify)."}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "Louisiana and Texas", confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DPA-FOSSIL-2026
+    country: USA
+    policy_name: "April 2026 Defense Production Act determinations authorising subsidies and procurement preferences for coal, petroleum and natural-gas capacity"
+    source_database: gta_nipo
+    source_ids: [GTA-NIPO]
+    nipo_ids: [154679, 154680, 154681, 154682, 154684, 154685, 154673]
+    announcement_date: 2026-04-20
+    status: in_force
+    instrument_type_raw: "DPA determination (authorisation)"
+    instrument_archetype: strategy_or_announcement
+    stated_objectives: [security]
+    mappings:
+      - {tech: Coal, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Coal, stage: Deployment, reach: direct, confidence: medium, note: "Baseload coal generation capacity."}
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Assembly, reach: direct, confidence: medium, note: "Transmission, storage and LNG capacity."}
+      - {tech: Gas, stage: Refining, reach: direct, confidence: medium, note: "Processing and LNG."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO"}
+      targeted_constraints: {value: [high_capital_cost], confidence: low, source: "GTA NIPO"}
+      legal_form: {value: strategy_or_announcement, confidence: medium, source: "GTA NIPO", evidence: "Determinations authorise DPA Title III use; no awards recorded yet (verify)."}
+      coverage_band: {value: market_wide, confidence: low, source: "GTA NIPO"}
+      owner: {value: "Department of War / DOE", confidence: medium, source: "GTA NIPO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-IRA-METHANE
+    country: USA
+    policy_name: "IRA Methane Emissions Reduction Program grants (sec. 60113) and the waste emissions charge, deferred to 2034 by P.L. 119-21"
+    source_database: gta_nipo
+    source_ids: [IRA-60113, "P.L. 119-21"]
+    nipo_ids: [122987]
+    announcement_date: 2023-08-30
+    status: revised
+    instrument_type_raw: "Grants and emissions charge"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    financial_value_usd: 3.5e+08
+    mappings:
+      - {tech: Gas, stage: Recovery, reach: direct, confidence: high, note: "Methane monitoring and capture at wells and facilities (NIPO USD 350m)."}
+      - {tech: Gas, stage: Extraction, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IRA-60113}
+      targeted_constraints: {value: [high_capital_cost, information_quality, public_data_gaps], confidence: medium, source: IRA-60113}
+      legal_form: {value: statute, confidence: high, source: IRA-60113}
+      reversal_risk: {value: high, confidence: medium, source: "P.L. 119-21", evidence: "Charge rule disapproved in Mar 2025 and statute deferred to 2034 (verify)."}
+      coverage_band: {value: segment, confidence: medium, source: IRA-60113}
+      owner: {value: "EPA / DOE", confidence: high, source: IRA-60113}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-EPA-OOOOB-METHANE
+    pams_ids: [8436]
+    country: USA
+    policy_name: "EPA methane standards for oil and gas operations (NSPS OOOOb / EG OOOOc, 2023), with 2025 compliance extensions"
+    source_database: iea_pams
+    source_ids: ["40 CFR 60 OOOOb"]
+    announcement_date: 2023-12-02
+    status: revised
+    instrument_type_raw: "Emissions standard"
+    instrument_archetype: performance_standard
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Gas, stage: Recovery, reach: direct, confidence: high, note: "Leak detection, flaring limits and vapour capture create the methane-recovery market."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 8436"}
+      targeted_constraints: {value: [pricing_externalities, information_quality], confidence: high, source: "IEA PAMS 8436"}
+      legal_form: {value: regulation, confidence: high, source: "40 CFR 60 OOOOb"}
+      reversal_risk: {value: high, confidence: medium, source: analyst, evidence: "Interim final rule of Jul 2025 extended deadlines; reconsideration under way (verify)."}
+      materiality_stringency_band: {value: medium, confidence: low, source: analyst}
+      coverage_band: {value: market_wide, confidence: high, source: "40 CFR 60 OOOOb"}
+      owner: {value: "EPA", confidence: high, source: "40 CFR 60 OOOOb"}
+      monitoring: {value: reporting_only, confidence: medium, source: "40 CFR 60 OOOOb"}
+      durability: {value: fragile, confidence: medium, source: analyst}
+    spillovers:
+      - {tech: Gas, stage: Extraction, direction: negative, mechanism: "Compliance costs for operators.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: US-STATE-METHANE-RULES
+    pams_ids: [7173, 7176, 5224, 5238, 5587, 5228, 5229, 7368]
+    country: USA
+    policy_name: "State methane and venting rules for oil and gas (New Mexico 98% capture, Colorado Reg. 7, California, Pennsylvania GP-5/5A, Wyoming, Texas) and California mine-methane offsets"
+    source_database: iea_pams
+    source_ids: ["IEA PAMS 7173"]
+    status: in_force
+    instrument_type_raw: "State regulation"
+    instrument_archetype: performance_standard
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Gas, stage: Recovery, reach: direct, confidence: high}
+      - {tech: Coal, stage: Recovery, reach: indirect, confidence: low, note: "California offsets for mine-methane capture (PAMS 7368)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 7173"}
+      targeted_constraints: {value: [pricing_externalities, information_quality], confidence: high, source: "IEA PAMS 7173"}
+      legal_form: {value: regulation, confidence: high, source: "IEA PAMS 7173"}
+      reversal_risk: {value: low, confidence: low, source: analyst}
+      materiality_stringency_band: {value: high, confidence: low, source: "IEA PAMS 7173", evidence: "New Mexico requires 98% gas capture by end-2026."}
+      coverage_band: {value: segment, confidence: medium, source: analyst, evidence: "Covers the Permian (NM), DJ, Marcellus basins; not Texas venting broadly."}
+      owner: {value: "State regulators", confidence: high, source: "IEA PAMS 7173"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-45Q
+    pams_ids: [7366]
+    country: USA
+    policy_name: "Carbon oxide sequestration credit (IRC 45Q), with parity for utilisation and enhanced oil recovery from 2025 (P.L. 119-21)"
+    source_database: iea_pams
+    source_ids: [IRC-45Q, "P.L. 119-21"]
+    status: in_force
+    instrument_type_raw: "Production tax credit"
+    instrument_archetype: production_incentive
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: indirect, confidence: medium, note: "CO2 for enhanced oil recovery earns the full rate (verify)."}
+      - {tech: Gas, stage: Refining, reach: indirect, confidence: medium, note: "Gas-processing plants capture high-purity CO2."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 7366"}
+      targeted_constraints: {value: [pricing_externalities, high_capital_cost], confidence: high, source: IRC-45Q}
+      legal_form: {value: statute, confidence: high, source: IRC-45Q}
+      duration_years: {value: 12, confidence: medium, source: IRC-45Q, evidence: "Construction by 2032, credit for 12 years (verify)."}
+      reversal_risk: {value: low, confidence: medium, source: "P.L. 119-21", evidence: "Kept and widened in 2025."}
+      materiality_stringency_band: {value: medium, confidence: low, source: analyst, evidence: "USD 85/t (verify)."}
+      coverage_band: {value: market_wide, confidence: high, source: IRC-45Q}
+      owner: {value: "Treasury / IRS", confidence: high, source: IRC-45Q}
+      conditionality: {value: performance_linked, confidence: high, source: IRC-45Q, evidence: "Paid per tonne stored or used."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+# ---- Coal ----------------------------------------------------------------------------------------------------------
+
+  - policy_id: US-ADCVD-FOUNDRY-COKE
+    country: USA
+    policy_name: "Anti-dumping order on foundry coke from China"
+    source_database: gta_nipo
+    source_ids: [ADCVD-ORDERS]
+    nipo_ids: [105955]
+    announcement_date: 2001-09-17
+    status: in_force
+    instrument_type_raw: "Anti-dumping duty"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Coal, stage: Refining, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: implicit, confidence: high, source: ADCVD-ORDERS}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: ADCVD-ORDERS}
+      legal_form: {value: regulation, confidence: high, source: ADCVD-ORDERS}
+      coverage_band: {value: segment, confidence: high, source: ADCVD-ORDERS}
+      owner: {value: "Commerce / USITC", confidence: high, source: ADCVD-ORDERS}
+      exit_logic: {value: sunset_or_review, confidence: high, source: ADCVD-ORDERS}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-45X-MET-COAL
+    package_id: US-OBBBA-2025
+    country: USA
+    policy_name: "Metallurgical coal added to the 45X critical-minerals credit at 2.5% of production cost (P.L. 119-21)"
+    source_database: gta_nipo
+    source_ids: ["P.L. 119-21"]
+    nipo_ids: [146605]
+    announcement_date: 2025-07-04
+    implementation_date: 2026-01-01
+    status: in_force
+    instrument_type_raw: "Production tax credit"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Coal, stage: Extraction, reach: direct, confidence: medium, note: "Metallurgical coal only; thermal coal does not qualify (verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: "P.L. 119-21"}
+      targeted_constraints: {value: [import_price_competition], confidence: medium, source: "P.L. 119-21"}
+      legal_form: {value: statute, confidence: high, source: "P.L. 119-21"}
+      duration_years: {value: 4, confidence: low, source: "P.L. 119-21", evidence: "Coal produced 2026-2029 (verify)."}
+      materiality_stringency_band: {value: low, confidence: medium, source: "P.L. 119-21", evidence: "2.5% of production cost."}
+      coverage_band: {value: segment, confidence: high, source: "P.L. 119-21"}
+      owner: {value: "Treasury / IRS", confidence: high, source: "P.L. 119-21"}
+      exit_logic: {value: none, confidence: low, source: "P.L. 119-21"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-202C-COAL-ORDERS
+    country: USA
+    policy_name: "DOE Federal Power Act 202(c) emergency orders keeping retiring coal (and some gas and oil) units running, renewed every 90 days since May 2025"
+    source_database: statute
+    source_ids: ["FPA 202(c)"]
+    announcement_date: 2025-05-23
+    status: in_force
+    instrument_type_raw: "Emergency order"
+    instrument_archetype: market_design_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Coal, stage: Deployment, reach: direct, confidence: high, note: "J.H. Campbell (Michigan) and others (verify)."}
+      - {tech: Gas, stage: Deployment, reach: indirect, confidence: low, note: "Eddystone (Pennsylvania) gas and oil units (verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "FPA 202(c)"}
+      targeted_constraints: {value: [market_design], confidence: medium, source: "FPA 202(c)", evidence: "Overrides market-driven retirement for reliability."}
+      legal_form: {value: executive_action, confidence: high, source: "FPA 202(c)"}
+      duration_years: {value: 0.25, confidence: high, source: "FPA 202(c)", evidence: "90-day orders, renewed."}
+      reversal_risk: {value: high, confidence: medium, source: analyst, evidence: "Challenged by states and consumers; costs allocated by FERC (verify)."}
+      coverage_band: {value: firm_specific, confidence: high, source: "FPA 202(c)"}
+      owner: {value: "DOE", confidence: high, source: "FPA 202(c)"}
+      exit_logic: {value: sunset_or_review, confidence: high, source: "FPA 202(c)"}
+    spillovers: []
+    analyst_notes: "Coal Deployment is judged as a transition cell; an order that delays retirement scores against that profile's just-transition and market-design needs, not as support for new coal."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-COAL-PLANT-FUNDING
+    country: USA
+    policy_name: "DOE USD 625m to recommission, retrofit and extend coal plants (Sep 2025)"
+    source_database: statute
+    source_ids: [DOE-COAL-2025]
+    announcement_date: 2025-09-29
+    status: announced
+    instrument_type_raw: "Capital grants"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    financial_value_usd: 6.25e+08
+    mappings:
+      - {tech: Coal, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: DOE-COAL-2025}
+      targeted_constraints: {value: [high_capital_cost], confidence: medium, source: DOE-COAL-2025}
+      legal_form: {value: strategy_or_announcement, confidence: low, source: DOE-COAL-2025, evidence: "Funding announced; awards not verified (verify)."}
+      coverage_band: {value: firm_specific, confidence: low, source: DOE-COAL-2025}
+      owner: {value: "DOE", confidence: high, source: DOE-COAL-2025}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-IIJA-AML
+    country: USA
+    policy_name: "Abandoned Mine Land reclamation funding (IIJA USD 11.3bn over 15 years)"
+    source_database: statute
+    source_ids: [IIJA-40701]
+    announcement_date: 2021-11-15
+    status: in_force
+    instrument_type_raw: "Formula grants to states and tribes"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    financial_value_usd: 1.13e+10
+    mappings:
+      - {tech: Coal, stage: Recovery, reach: direct, confidence: high, note: "Reclamation of pre-1977 coal mine lands."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IIJA-40701}
+      targeted_constraints: {value: [end_of_life_circularity, just_transition, fiscal_sustainability], confidence: high, source: IIJA-40701}
+      legal_form: {value: statute, confidence: high, source: IIJA-40701}
+      duration_years: {value: 15, confidence: high, source: IIJA-40701}
+      reversal_risk: {value: low, confidence: medium, source: analyst}
+      coverage_band: {value: market_wide, confidence: high, source: IIJA-40701}
+      owner: {value: "Interior (OSMRE)", confidence: high, source: IIJA-40701}
+      implementation_capacity: {value: adequate, confidence: low, source: analyst}
+      durability: {value: stable, confidence: medium, source: IIJA-40701}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-ARC-POWER
+    pams_ids: [8247]
+    country: USA
+    policy_name: "POWER Initiative: Appalachian Regional Commission grants for economic diversification in coal communities"
+    source_database: iea_pams
+    source_ids: ["IEA PAMS 8247"]
+    announcement_date: 2015-03-27
+    status: in_force
+    instrument_type_raw: "Grants"
+    instrument_archetype: workforce_skills
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Coal, stage: Deployment, reach: indirect, confidence: medium, note: "Supports communities as coal plants and mines close."}
+      - {tech: Coal, stage: Recovery, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 8247"}
+      targeted_constraints: {value: [just_transition, state_capacity_workforce], confidence: high, source: "IEA PAMS 8247"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "IEA PAMS 8247"}
+      reversal_risk: {value: medium, confidence: low, source: analyst}
+      coverage_band: {value: segment, confidence: medium, source: analyst, evidence: "Appalachia only."}
+      owner: {value: "Appalachian Regional Commission", confidence: high, source: "IEA PAMS 8247"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-COAL-BYPRODUCT-MINERALS
+    pams_ids: [8318]
+    country: USA
+    policy_name: "DOE programmes to recover critical minerals and rare earths from coal, coal ash and mine waste"
+    source_database: iea_pams
+    source_ids: ["IEA PAMS 8318"]
+    announcement_date: 2023-03-07
+    status: awarded
+    instrument_type_raw: "Demonstration funding"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [security]
+    mappings:
+      - {tech: Coal, stage: Recovery, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Refining, reach: indirect, confidence: low, note: "Rare earths from coal by-products."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 8318"}
+      targeted_constraints: {value: [technology_performance_risk, end_of_life_circularity], confidence: high, source: "IEA PAMS 8318"}
+      legal_form: {value: administrative_award, confidence: high, source: "IEA PAMS 8318"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "IEA PAMS 8318"}
+      owner: {value: "DOE Office of Fossil Energy and Carbon Management", confidence: high, source: "IEA PAMS 8318"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+# ---- Geothermal ----------------------------------------------------------------------------------------------------
+
+  - policy_id: US-DOE-GTO-RDD
+    pams_ids: [2725, 6161, 7017, 6417, 6316]
+    country: USA
+    policy_name: "DOE Geothermal Technologies Office: FORGE, enhanced-geothermal pilot demonstrations, drilling-cost and resource research"
+    source_database: iea_pams
+    source_ids: [DOE-GTO]
+    status: in_force
+    instrument_type_raw: "R&D and demonstration funding"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Geothermal, stage: Extraction, reach: direct, confidence: high, note: "Resource characterisation and drilling."}
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: medium, note: "IIJA enhanced-geothermal pilots (verify)."}
+      - {tech: Geothermal, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 2725"}
+      targeted_constraints: {value: [rd_underinvestment, technology_performance_risk, public_data_gaps], confidence: high, source: "IEA PAMS 6161"}
+      legal_form: {value: budget_appropriation, confidence: high, source: DOE-GTO}
+      reversal_risk: {value: low, confidence: low, source: analyst, evidence: "Geothermal kept bipartisan support in 2025 (verify)."}
+      coverage_band: {value: segment, confidence: medium, source: DOE-GTO}
+      owner: {value: "DOE EERE", confidence: high, source: DOE-GTO}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+# ---- Green Hydrogen ------------------------------------------------------------------------------------------------
+
+  - policy_id: US-45V
+    country: USA
+    policy_name: "Clean hydrogen production credit (IRC 45V), limited to projects starting construction before 2028 by P.L. 119-21"
+    source_database: statute
+    source_ids: [IRC-45V, "P.L. 119-21"]
+    announcement_date: 2022-08-16
+    status: in_force
+    instrument_type_raw: "Production tax credit"
+    instrument_archetype: production_incentive
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Assembly, reach: indirect, confidence: medium, note: "Electrolyser demand."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IRC-45V}
+      targeted_constraints: {value: [learning_curve_cost, pricing_externalities, demand_creation], confidence: high, source: IRC-45V}
+      legal_form: {value: statute, confidence: high, source: IRC-45V}
+      duration_years: {value: 2, confidence: medium, source: "P.L. 119-21", evidence: "Construction must begin before 1 Jan 2028; credit then runs 10 years (verify)."}
+      reversal_risk: {value: high, confidence: medium, source: "P.L. 119-21"}
+      materiality_stringency_band: {value: high, confidence: medium, source: IRC-45V, evidence: "Up to USD 3/kg against a cost gap of USD 2-4/kg (verify)."}
+      coverage_band: {value: market_wide, confidence: high, source: IRC-45V}
+      owner: {value: "Treasury / IRS", confidence: high, source: IRC-45V}
+      conditionality: {value: performance_linked, confidence: high, source: IRC-45V, evidence: "Credit tiers by lifecycle emissions intensity."}
+      durability: {value: cliff_risk, confidence: medium, source: "P.L. 119-21"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-H2HUBS
+    pams_ids: [6993, 11982]
+    country: USA
+    policy_name: "Regional Clean Hydrogen Hubs (IIJA USD 7bn) and the hub demand-side support initiative; West Coast hubs cancelled Oct 2025"
+    source_database: iea_pams
+    source_ids: [IIJA-40314]
+    announcement_date: 2023-10-13
+    status: revised
+    instrument_type_raw: "Cost-shared FOAK funding"
+    instrument_archetype: foak_commercial_support
+    stated_objectives: [deployment]
+    financial_value_usd: 7.0e+09
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IIJA-40314}
+      targeted_constraints: {value: [first_mover_coordination, network_coordination, demand_creation, high_capital_cost], confidence: high, source: IIJA-40314}
+      legal_form: {value: administrative_award, confidence: high, source: IIJA-40314}
+      reversal_risk: {value: high, confidence: high, source: analyst, evidence: "DOE cancelled the California and Pacific Northwest hubs in Oct 2025 and put others under review (verify)."}
+      coverage_band: {value: segment, confidence: medium, source: IIJA-40314}
+      owner: {value: "DOE Office of Clean Energy Demonstrations", confidence: high, source: IIJA-40314}
+      implementation_capacity: {value: thin, confidence: medium, source: analyst}
+      durability: {value: fragile, confidence: high, source: analyst}
+      conditionality: {value: performance_linked, confidence: medium, source: IIJA-40314, evidence: "Phased go/no-go decisions."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-H2-ELECTROLYSIS
+    country: USA
+    policy_name: "DOE Clean Hydrogen Electrolysis Program (USD 1bn) and Clean Hydrogen Manufacturing and Recycling Program (USD 500m) (IIJA sec. 40314)"
+    source_database: statute
+    source_ids: [IIJA-40314]
+    announcement_date: 2024-03-13
+    status: awarded
+    instrument_type_raw: "Grants"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [competitiveness]
+    financial_value_usd: 1.5e+09
+    mappings:
+      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: high, note: "Stack and component manufacturing."}
+      - {tech: Green Hydrogen, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Green Hydrogen, stage: Recovery, reach: direct, confidence: medium, note: "Recycling of stacks and catalysts."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IIJA-40314}
+      targeted_constraints: {value: [learning_curve_cost, technology_performance_risk, end_of_life_circularity], confidence: high, source: IIJA-40314}
+      legal_form: {value: administrative_award, confidence: high, source: IIJA-40314}
+      reversal_risk: {value: high, confidence: low, source: analyst, evidence: "Some awards cancelled in DOE 2025 reviews (verify)."}
+      coverage_band: {value: firm_specific, confidence: high, source: IIJA-40314}
+      owner: {value: "DOE Hydrogen and Fuel Cell Technologies Office", confidence: high, source: IIJA-40314}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-H2-RDD
+    pams_ids: [2407, 6650, 6649, 7185, 11595, 6500, 11512, 6393, 3793, 8250, 11779]
+    country: USA
+    policy_name: "DOE Hydrogen Program RD&D: Hydrogen Shot, hydrogen turbine and industrial R&D, workforce, H2USA partnership"
+    source_database: iea_pams
+    source_ids: [DOE-HFTO]
+    nipo_ids: [121455]
+    status: in_force
+    instrument_type_raw: "R&D funding"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [competitiveness, deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: medium}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 6649"}
+      targeted_constraints: {value: [rd_underinvestment, learning_curve_cost, technology_performance_risk], confidence: high, source: "IEA PAMS 6649"}
+      legal_form: {value: budget_appropriation, confidence: high, source: DOE-HFTO}
+      reversal_risk: {value: high, confidence: low, source: analyst, evidence: "FY2026 budget request cut hydrogen RD&D (verify)."}
+      coverage_band: {value: segment, confidence: medium, source: DOE-HFTO}
+      owner: {value: "DOE EERE", confidence: high, source: DOE-HFTO}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-LPO-H2
+    pams_ids: [7228]
+    country: USA
+    policy_name: "DOE loan guarantee (USD 504m) for the ACES Delta green hydrogen and storage project, Utah"
+    source_database: iea_pams
+    source_ids: [DOE-LPO]
+    announcement_date: 2022-06-08
+    status: awarded
+    instrument_type_raw: "Loan guarantee"
+    instrument_archetype: loan_guarantee
+    stated_objectives: [deployment]
+    financial_value_usd: 5.04e+08
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 7228"}
+      targeted_constraints: {value: [high_capital_cost, counterparty_credit_risk], confidence: high, source: DOE-LPO}
+      legal_form: {value: board_approved_financing, confidence: high, source: DOE-LPO}
+      coverage_band: {value: firm_specific, confidence: high, source: DOE-LPO}
+      owner: {value: "DOE Loan Programs Office", confidence: high, source: DOE-LPO}
+      conditionality: {value: performance_linked, confidence: medium, source: DOE-LPO}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-STATE-H2
+    pams_ids: [11816, 12109, 12133]
+    country: USA
+    policy_name: "State hydrogen measures: Colorado clean-hydrogen tax credits, California public hydrogen utility study, state R&D for hard-to-electrify uses"
+    source_database: iea_pams
+    source_ids: ["IEA PAMS 11816"]
+    status: in_force
+    instrument_type_raw: "State tax credits and programmes"
+    instrument_archetype: production_incentive
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 11816"}
+      targeted_constraints: {value: [demand_creation, learning_curve_cost], confidence: medium, source: "IEA PAMS 11816"}
+      legal_form: {value: statute, confidence: medium, source: "IEA PAMS 11816"}
+      materiality_stringency_band: {value: low, confidence: low, source: analyst}
+      coverage_band: {value: segment, confidence: high, source: analyst, evidence: "Colorado and California only."}
+      owner: {value: "State governments", confidence: high, source: "IEA PAMS 11816"}
     spillovers: []
     record_status: pilot_unreviewed

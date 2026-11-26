@@ -6,12 +6,13 @@
 #                            (scripts/11 output)
 #   OPSI_NIPO_RAW            the GTA NIPO extract the layer was built from (e.g. "GTA NIPO - October 2026.xlsx")
 #   OPSI_NIPO_TITLES_OUT     output CSV
+#   OPSI_IPS_TECHS           optional; semicolon-separated technologies (default the pilot three: "Batteries;Solar;Electric Grid")
 # Usage: Rscript scripts/utils/ips_us_pilot_nipo_extract.R
 
 suppressMessages(library(dplyr))
 need <- function(v) { x <- Sys.getenv(v); if (!nzchar(x)) stop(v, " is not set"); x }
 pd <- need("OPSI_NIPO_PROCESSED_DIR"); raw_path <- need("OPSI_NIPO_RAW"); out <- need("OPSI_NIPO_TITLES_OUT")
-techs <- c("Batteries", "Solar", "Electric Grid")
+techs <- strsplit(Sys.getenv("OPSI_IPS_TECHS", "Batteries;Solar;Electric Grid"), ";", fixed = TRUE)[[1]]
 
 m <- readRDS(file.path(pd, "nipo_stage_measures_tbl.rds"))
 l <- readRDS(file.path(pd, "nipo_stage_links_tbl.rds"))

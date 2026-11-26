@@ -8,7 +8,7 @@
 # methodology version: bump `methodology_version` below for an analytical change, then record it.
 # Historical outputs stay reproducible by checking out the commit of their version.
 
-methodology_version: "0.4.0"
+methodology_version: "0.5.0"
 
 # ---- The 100-point policy score: three pillars, thirteen sub-scores --------------------------------------
 # `evidence` names the record fields (or context fields) a sub-score reads. `rule` names the function in

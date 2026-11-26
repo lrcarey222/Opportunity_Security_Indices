@@ -335,11 +335,11 @@ test_that("the illustrative records and contexts load and score", {
   expect_gt(nrow(q), 0)
 })
 
-test_that("the US pilot records, contexts and NIPO screen are consistent", {
+test_that("the US records, contexts and NIPO and PAMS screens are consistent", {
   d <- file.path(ipt_root(), "data", "reference", "industrial_policy", "us_pilot")
   recs <- ips_read_records(file.path(d, "records.yml"), onto)
   ctxs <- ips_read_contexts(file.path(d, "contexts.csv"), onto)
-  expect_equal(length(ctxs), 18)
+  expect_equal(length(ctxs), 66)                            # 11 headline technologies x six stages
   expect_true(all(vapply(ctxs, function(x) !is.null(x$need), logical(1))))
   scr <- utils::read.csv(file.path(d, "nipo_screen.csv"), stringsAsFactors = FALSE, colClasses = "character")
   expect_true(all(scr$decision %in% c("programme", "excluded")))

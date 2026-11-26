@@ -1,4 +1,4 @@
-# Industrial Policy Strength: methodology (version 0.4.0, draft for NEIS review)
+# Industrial Policy Strength: methodology (version 0.5.0, draft for NEIS review)
 
 *Status: prototype. The architecture, ontology and scoring rules are built and tested; the matrices and need
 profiles are first drafts and every score shown in the prototype is illustrative. Nothing here has been
@@ -165,7 +165,10 @@ separation, Electric Vehicles | Refining and Wind | Refining, the same physical 
 | State capacity and workforce | 0.10 | |
 
 Version 0.3.0 holds NEIS-accepted profiles for all six stages of Batteries, Solar and Electric Grid (the US pilot
-technologies), plus rare-earth separation and SMR deployment. Each weight has a rationale and its evidence (the
+technologies). Version 0.5.0 adds draft, unreviewed profiles for all six stages of the other eight headline technologies
+(Electric Vehicles, Wind, Nuclear, Gas, Oil, Coal, Geothermal, Green Hydrogen), so all 66 cells have one; rare-earth
+separation serves Electric Vehicles and Wind Refining, and the SMR profile became Nuclear Deployment (judged on new
+build). Coal Deployment is framed as a transition cell (just transition, incumbent resistance, market design). Each weight has a rationale and its evidence (the
 S-curve workbook's risk fields, `policy_evidence.csv` rows, handbook chapters). A profile covers the whole
 technology x stage cell as the HS6 master defines it (Grid | Refining is copper, aluminium, GOES and cable
 materials, not GOES alone). They are drafts: the evidence is mostly US, and profiles are global unless a
@@ -286,7 +289,7 @@ judgement. US policy is **not** ground truth: the pilot is for calibration and f
 
 ## 13. Methodology version
 
-`methodology_version` (now **0.4.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
+`methodology_version` (now **0.5.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
 in `config/industrial_policy/` is recorded per version in `versions.csv`; the build and the tests refuse to run
 when the files change without a recorded version, so ontology or matrix edits cannot silently alter outputs.
 Historical scores are reproduced by checking out the commit of their version.
