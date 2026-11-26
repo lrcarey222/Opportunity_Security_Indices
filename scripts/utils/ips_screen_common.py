@@ -5,7 +5,7 @@ import csv, collections, re
 
 class Screen:
     def __init__(self):
-        self.R, self.X, self.XT = {}, {}, []
+        self.R, self.X, self.XT, self.RT = {}, {}, [], []
 
     def fold(self, rec, ids):
         for i in ids:
@@ -14,6 +14,10 @@ class Screen:
     def excl(self, reason, ids):
         for i in ids:
             self.X[str(i)] = reason
+
+    def fold_title(self, rec, pattern):
+        """Fold every candidate not listed by id whose title matches the regex (checked before title exclusions)."""
+        self.RT.append((re.compile(pattern), rec))
 
     def excl_title(self, reason, pattern):
         """Exclude every candidate not listed elsewhere whose title matches the regex (e.g. all tariff concession orders)."""
@@ -31,6 +35,12 @@ class Screen:
                     except ValueError: pass
             elif i in self.X:
                 out.append({out_id: i, "decision": "excluded", "record_id": "", "reason": self.X[i]})
+            elif any(rx.search(r[title_col]) for rx, _ in self.RT):
+                rec = next(rc for rx, rc in self.RT if rx.search(r[title_col]))
+                out.append({out_id: i, "decision": "programme", "record_id": rec, "reason": ""})
+                if value_col:
+                    try: sums[rec] += float(r[value_col])
+                    except ValueError: pass
             elif any(rx.search(r[title_col]) for rx, _ in self.XT):
                 out.append({out_id: i, "decision": "excluded", "record_id": "", "reason": next(why for rx, why in self.XT if rx.search(r[title_col]))})
             else:

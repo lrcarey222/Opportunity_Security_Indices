@@ -50,6 +50,36 @@
       "cells": 66,
       "mean_strength": 16,
       "methodology_version": "0.8.0"
+    },
+    {
+      "set": "gbr",
+      "country": "GBR",
+      "label": "United Kingdom",
+      "file": "policy-strength-gbr.json",
+      "records": 27,
+      "cells": 66,
+      "mean_strength": 10.8,
+      "methodology_version": "0.8.0"
+    },
+    {
+      "set": "fra",
+      "country": "FRA",
+      "label": "France",
+      "file": "policy-strength-fra.json",
+      "records": 49,
+      "cells": 66,
+      "mean_strength": 17.9,
+      "methodology_version": "0.8.0"
+    },
+    {
+      "set": "deu",
+      "country": "DEU",
+      "label": "Germany",
+      "file": "policy-strength-deu.json",
+      "records": 54,
+      "cells": 66,
+      "mean_strength": 15.5,
+      "methodology_version": "0.8.0"
     }
   ]
 }

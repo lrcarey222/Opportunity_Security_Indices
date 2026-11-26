@@ -356,15 +356,18 @@ test_that("the US records, contexts and NIPO and PAMS screens are consistent", {
   expect_true(all(vapply(cells, function(x) x$summary$strength >= 0 && x$summary$strength <= 100, logical(1))))
 })
 
-test_that("the Japan, Korea, Australia and Canada sets are complete and consistent with their screens", {
-  for (set in c("jpn", "kor", "aus", "can")) {
+test_that("the Japan, Korea, Australia, Canada, UK, France and Germany sets are complete and consistent with their screens", {
+  for (set in c("jpn", "kor", "aus", "can", "gbr", "fra", "deu")) {
     d <- file.path(ipt_root(), "data", "reference", "industrial_policy", set)
     recs <- ips_read_records(file.path(d, "records.yml"), onto)
     ctxs <- ips_read_contexts(file.path(d, "contexts.csv"), onto)
     expect_equal(length(ctxs), 66)
     expect_setequal(unique(vapply(ctxs, `[[`, character(1), "country")), toupper(set))
     expect_true(all(vapply(recs, function(r) identical(r$country, toupper(set)), logical(1))))
-    for (sc in list(c("nipo_screen.csv", "entry_id", "nipo_ids"), c("pams_screen.csv", "policy_id", "pams_ids"))) {
+    scs <- list(c("nipo_screen.csv", "entry_id", "nipo_ids"), c("pams_screen.csv", "policy_id", "pams_ids"))
+    if (file.exists(file.path(d, "eu_nipo_screen.csv"))) scs <- c(scs, list(c("eu_nipo_screen.csv", "entry_id", "eu_nipo_ids"),
+                                                                           c("eu_pams_screen.csv", "policy_id", "eu_pams_ids")))
+    for (sc in scs) {
       x <- utils::read.csv(file.path(d, sc[1]), stringsAsFactors = FALSE, colClasses = "character")
       expect_true(all(x$decision %in% c("programme", "excluded")))
       expect_true(all(nzchar(x$reason[x$decision == "excluded"])))

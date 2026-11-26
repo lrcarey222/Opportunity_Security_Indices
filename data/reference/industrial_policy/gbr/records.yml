@@ -1,0 +1,631 @@
+# United Kingdom policy records: the 11 headline technologies x six stages (methodology 0.8.0). Draft, unreviewed (2026-11-26).
+#
+# Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
+# GTA NIPO and IEA PAMS entries folded in (gbr/nipo_screen.csv and gbr/pams_screen.csv record every candidate as
+# folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
+# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+
+records:
+
+  - policy_id: UK-CFD
+    pams_ids: [3413, 3414, 6932]
+    country: GBR
+    policy_name: "Contracts for Difference (allocation rounds; AR6 2024, AR7 2025) with the Clean Industry Bonus for supply-chain investment"
+    source_database: iea_pams
+    source_ids: ["Energy Act 2013"]
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium, note: "Hinkley Point C CfD."}
+      - {tech: Wind, stage: Components, reach: indirect, confidence: medium, note: "Clean Industry Bonus."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Energy Act 2013"}
+      targeted_constraints: {value: [price_volatility_forward_markets, counterparty_credit_risk, demand_creation], confidence: high, source: "Energy Act 2013"}
+      legal_form: {value: statute, confidence: high, source: "Energy Act 2013"}
+      duration_years: {value: 15, confidence: medium, source: "Energy Act 2013"}
+      reversal_risk: {value: low, confidence: low, source: "Energy Act 2013"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Energy Act 2013"}
+      owner: {value: "DESNZ / LCCC", confidence: high, source: "Energy Act 2013"}
+      monitoring: {value: metrics_review_adjust, confidence: low, source: "Energy Act 2013"}
+      durability: {value: stable, confidence: low, source: "Energy Act 2013"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-LDES
+    pams_ids: [10922, 11301, 11581]
+    country: GBR
+    policy_name: "Long-duration electricity storage cap-and-floor scheme (Ofgem, first window 2025), LDES competitions and NWF/SNIB investments (Highview)"
+    source_database: gta_nipo
+    source_ids: ["Ofgem LDES cap and floor"]
+    nipo_ids: [129707, 129935, 151051, 159070]
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Ofgem LDES cap and floor"}
+      targeted_constraints: {value: [price_volatility_forward_markets, market_design, counterparty_credit_risk], confidence: high, source: "Ofgem LDES cap and floor"}
+      legal_form: {value: regulation, confidence: medium, source: "Ofgem LDES cap and floor"}
+      duration_years: {value: 20, confidence: medium, source: "Ofgem LDES cap and floor"}
+      coverage_band: {value: segment, confidence: medium, source: "Ofgem LDES cap and floor"}
+      owner: {value: "Ofgem / DESNZ", confidence: high, source: "Ofgem LDES cap and floor"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-DRIVE35-ATF
+    pams_ids: [5413, 5924, 11115]
+    country: GBR
+    policy_name: "Automotive Transformation Fund and DRIVE35 (GBP 2.5bn to 2035): gigafactories (AESC Sunderland, Agratas Somerset), EV lines (BMW, Nissan) and components"
+    source_database: gta_nipo
+    source_ids: ["DRIVE35"]
+    nipo_ids: [104472, 115972, 115973, 115974, 121272, 122872, 130042, 130043, 130044, 132956, 145822, 145824, 146890, 148524, 148727, 150297, 151653]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "DRIVE35"}
+      targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "DRIVE35"}
+      legal_form: {value: administrative_award, confidence: high, source: "DRIVE35"}
+      duration_years: {value: 10, confidence: medium, source: "DRIVE35"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "DRIVE35"}
+      owner: {value: "DBT / Advanced Propulsion Centre", confidence: high, source: "DRIVE35"}
+      conditionality: {value: performance_linked, confidence: medium, source: "DRIVE35"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-UKEF-AUTO
+    country: GBR
+    policy_name: "UK Export Finance guarantees for carmakers (Jaguar Land Rover supply-chain guarantee, Ford, Lotus, Bamford Bus)"
+    source_database: gta_nipo
+    source_ids: ["UK Export Finance"]
+    nipo_ids: [103339, 121033, 121035, 149022, 149541]
+    status: in_force
+    instrument_type_raw: "loan guarantee"
+    instrument_archetype: loan_guarantee
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "UK Export Finance"}
+      targeted_constraints: {value: [high_capital_cost, counterparty_credit_risk], confidence: high, source: "UK Export Finance"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "UK Export Finance"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "UK Export Finance"}
+      owner: {value: "UKEF", confidence: high, source: "UK Export Finance"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-ZEV-MANDATE
+    pams_ids: [6247]
+    country: GBR
+    policy_name: "Zero Emission Vehicle mandate (28% of new cars in 2025, 80% in 2030, 100% in 2035) and zero-emission bus and truck funding"
+    source_database: iea_pams
+    source_ids: ["Vehicle Emissions Trading Schemes Order 2023"]
+    announcement_date: 2024-01-01
+    status: in_force
+    instrument_type_raw: "demand mandate"
+    instrument_archetype: demand_mandate
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Assembly, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Vehicle Emissions Trading Schemes Order 2023"}
+      targeted_constraints: {value: [demand_creation], confidence: high, source: "Vehicle Emissions Trading Schemes Order 2023"}
+      legal_form: {value: statute, confidence: high, source: "Vehicle Emissions Trading Schemes Order 2023"}
+      reversal_risk: {value: medium, confidence: low, source: "Vehicle Emissions Trading Schemes Order 2023", evidence: "Flexibilities added April 2025 (verify)."}
+      materiality_stringency_band: {value: high, confidence: low, source: "Vehicle Emissions Trading Schemes Order 2023"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Vehicle Emissions Trading Schemes Order 2023"}
+      owner: {value: "DfT", confidence: high, source: "Vehicle Emissions Trading Schemes Order 2023"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-ELECTRIC-CAR-GRANT
+    country: GBR
+    policy_name: "Electric Car Grant (GBP 650m from July 2025; up to GBP 3,750, scaled by manufacturing carbon footprint)"
+    source_database: statute
+    source_ids: ["Electric Car Grant"]
+    announcement_date: 2025-07-14
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Electric Car Grant"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Electric Car Grant"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Electric Car Grant"}
+      coverage_band: {value: segment, confidence: medium, source: "Electric Car Grant"}
+      owner: {value: "DfT / OZEV", confidence: high, source: "Electric Car Grant"}
+      conditionality: {value: eligibility_only, confidence: medium, source: "Electric Car Grant"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-EV-CHARGING
+    pams_ids: [1797, 1819, 1892, 1922, 1974, 4075, 4250, 6825, 8000, 8050, 11312, 11314]
+    country: GBR
+    policy_name: "EV charging programmes and rules (LEVI Fund, Rapid Charging Fund, chargepoint grants, public chargepoint regulations, 100% first-year allowances)"
+    source_database: iea_pams
+    source_ids: ["OZEV programmes"]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "OZEV programmes"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "OZEV programmes"}
+      legal_form: {value: regulation, confidence: high, source: "OZEV programmes"}
+      coverage_band: {value: market_wide, confidence: medium, source: "OZEV programmes"}
+      owner: {value: "DfT / OZEV", confidence: high, source: "OZEV programmes"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-NATIONAL-WEALTH-FUND
+    country: GBR
+    policy_name: "National Wealth Fund (GBP 27.8bn; formerly UK Infrastructure Bank): lithium (Cornish Lithium, Green Lithium), silicon anode (Nexeon), subsea cable (XLCC)"
+    source_database: gta_nipo
+    source_ids: ["National Wealth Fund"]
+    nipo_ids: [122994, 139778, 149655, 149657, 159976]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "National Wealth Fund"}
+      targeted_constraints: {value: [high_capital_cost, counterparty_credit_risk], confidence: high, source: "National Wealth Fund"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "National Wealth Fund"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "National Wealth Fund"}
+      owner: {value: "NWF", confidence: high, source: "National Wealth Fund"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-GREAT-BRITISH-ENERGY
+    country: GBR
+    policy_name: "Great British Energy (GBP 8.3bn, 2025): public investment in clean power and supply chains"
+    source_database: statute
+    source_ids: ["Great British Energy Act 2025"]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Components, reach: direct, confidence: low, note: "Supply-chain investments (verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Great British Energy Act 2025"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Great British Energy Act 2025"}
+      legal_form: {value: statute, confidence: high, source: "Great British Energy Act 2025"}
+      coverage_band: {value: segment, confidence: medium, source: "Great British Energy Act 2025"}
+      owner: {value: "Great British Energy", confidence: high, source: "Great British Energy Act 2025"}
+      implementation_capacity: {value: thin, confidence: low, source: "Great British Energy Act 2025", evidence: "New body (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-WIND-GRID-MFG
+    country: GBR
+    policy_name: "Offshore wind and cable manufacturing support (FLOWMIS, Offshore Wind Manufacturing Investment Support, Scottish and UKEF cable plant support, tariff relief on 33 inputs)"
+    source_database: gta_nipo
+    source_ids: ["Offshore wind manufacturing support"]
+    nipo_ids: [112116, 112117, 131185, 134116, 136927, 153454]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Wind, stage: Components, reach: direct, confidence: high}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Offshore wind manufacturing support"}
+      targeted_constraints: {value: [high_capital_cost, import_price_competition], confidence: high, source: "Offshore wind manufacturing support"}
+      legal_form: {value: administrative_award, confidence: high, source: "Offshore wind manufacturing support"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Offshore wind manufacturing support"}
+      owner: {value: "DESNZ / Scottish Enterprise / UKEF", confidence: high, source: "Offshore wind manufacturing support"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-GRID-CONNECTIONS-REFORM
+    country: GBR
+    policy_name: "Grid connections reform (Ofgem TMO4+, 2025): queue reordered to projects ready and needed for Clean Power 2030"
+    source_database: statute
+    source_ids: ["Ofgem connections reform"]
+    announcement_date: 2025-04-15
+    status: in_force
+    instrument_type_raw: "interconnection access rules"
+    instrument_archetype: interconnection_access_rules
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Ofgem connections reform"}
+      targeted_constraints: {value: [network_coordination, market_design], confidence: high, source: "Ofgem connections reform"}
+      legal_form: {value: regulation, confidence: high, source: "Ofgem connections reform"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Ofgem connections reform"}
+      owner: {value: "Ofgem / NESO", confidence: high, source: "Ofgem connections reform"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-PLANNING-REFORM
+    country: GBR
+    policy_name: "Planning reform: onshore wind restrictions lifted (July 2024), onshore wind in the NSIP regime, Planning and Infrastructure Act 2025"
+    source_database: statute
+    source_ids: ["Planning and Infrastructure Act 2025"]
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Planning and Infrastructure Act 2025"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "Planning and Infrastructure Act 2025"}
+      legal_form: {value: statute, confidence: high, source: "Planning and Infrastructure Act 2025"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Planning and Infrastructure Act 2025"}
+      owner: {value: "MHCLG / DESNZ", confidence: high, source: "Planning and Infrastructure Act 2025"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-RIIO-NETWORKS
+    pams_ids: [6010]
+    country: GBR
+    policy_name: "Ofgem network price controls (RIIO) and Accelerated Strategic Transmission Investment"
+    source_database: iea_pams
+    source_ids: ["Ofgem RIIO"]
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Assembly, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Ofgem RIIO"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "Ofgem RIIO"}
+      legal_form: {value: regulation, confidence: high, source: "Ofgem RIIO"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Ofgem RIIO"}
+      owner: {value: "Ofgem", confidence: high, source: "Ofgem RIIO"}
+      monitoring: {value: metrics_review_adjust, confidence: low, source: "Ofgem RIIO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-SIZEWELL-RAB
+    country: GBR
+    policy_name: "Sizewell C under the regulated asset base model (FID July 2025; government 44.9% stake and NWF lending)"
+    source_database: statute
+    source_ids: ["Nuclear Energy (Financing) Act 2022"]
+    announcement_date: 2025-07-22
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Assembly, reach: indirect, confidence: medium}
+      - {tech: Nuclear, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Nuclear Energy (Financing) Act 2022"}
+      targeted_constraints: {value: [high_capital_cost, counterparty_credit_risk], confidence: high, source: "Nuclear Energy (Financing) Act 2022"}
+      legal_form: {value: statute, confidence: high, source: "Nuclear Energy (Financing) Act 2022"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Nuclear Energy (Financing) Act 2022"}
+      owner: {value: "DESNZ / NWF", confidence: high, source: "Nuclear Energy (Financing) Act 2022"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-SMR-PROGRAMME
+    country: GBR
+    policy_name: "SMR programme: Great British Energy-Nuclear selection of Rolls-Royce SMR (2025, GBP 2.5bn) and NWF funding"
+    source_database: gta_nipo
+    source_ids: ["Great British Energy - Nuclear"]
+    nipo_ids: [155729]
+    status: in_force
+    instrument_type_raw: "foak commercial support"
+    instrument_archetype: foak_commercial_support
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Great British Energy - Nuclear"}
+      targeted_constraints: {value: [high_capital_cost, technology_performance_risk, first_mover_coordination], confidence: high, source: "Great British Energy - Nuclear"}
+      legal_form: {value: administrative_award, confidence: high, source: "Great British Energy - Nuclear"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Great British Energy - Nuclear"}
+      owner: {value: "GBE-N / DESNZ", confidence: high, source: "Great British Energy - Nuclear"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-NUCLEAR-FUEL
+    country: GBR
+    policy_name: "HALEU programme and Nuclear Fuel Fund (conversion and enrichment capacity)"
+    source_database: gta_nipo
+    source_ids: ["Nuclear Fuel Fund"]
+    nipo_ids: [131849, 138427]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    mappings:
+      - {tech: Nuclear, stage: Refining, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Nuclear Fuel Fund"}
+      targeted_constraints: {value: [import_dependence, high_capital_cost], confidence: high, source: "Nuclear Fuel Fund"}
+      legal_form: {value: administrative_award, confidence: high, source: "Nuclear Fuel Fund"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Nuclear Fuel Fund"}
+      owner: {value: "DESNZ", confidence: high, source: "Nuclear Fuel Fund"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-CRITICAL-MINERALS
+    country: GBR
+    policy_name: "Critical minerals support (UK Critical Minerals Strategy 2025; refining and recycling grants)"
+    source_database: gta_nipo
+    source_ids: ["UK Critical Minerals Strategy"]
+    nipo_ids: [119932]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "UK Critical Minerals Strategy"}
+      targeted_constraints: {value: [import_dependence, high_capital_cost], confidence: high, source: "UK Critical Minerals Strategy"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "UK Critical Minerals Strategy"}
+      coverage_band: {value: segment, confidence: medium, source: "UK Critical Minerals Strategy"}
+      owner: {value: "DBT", confidence: high, source: "UK Critical Minerals Strategy"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-H2-SUPPORT
+    pams_ids: [11943, 12226]
+    country: GBR
+    policy_name: "Hydrogen Allocation Rounds (15-year Low Carbon Hydrogen Agreements; HAR1 2023), Net Zero Hydrogen Fund and hydrogen R&D (Johnson Matthey)"
+    source_database: gta_nipo
+    source_ids: ["Hydrogen Production Business Model"]
+    nipo_ids: [112401]
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Components, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Hydrogen Production Business Model"}
+      targeted_constraints: {value: [learning_curve_cost, price_volatility_forward_markets], confidence: high, source: "Hydrogen Production Business Model"}
+      legal_form: {value: administrative_award, confidence: high, source: "Hydrogen Production Business Model"}
+      duration_years: {value: 15, confidence: medium, source: "Hydrogen Production Business Model"}
+      coverage_band: {value: segment, confidence: medium, source: "Hydrogen Production Business Model"}
+      owner: {value: "DESNZ", confidence: high, source: "Hydrogen Production Business Model"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-VAT-RELIEF
+    pams_ids: [18, 7676]
+    country: GBR
+    policy_name: "Zero VAT on installed solar panels and batteries (to March 2027)"
+    source_database: iea_pams
+    source_ids: ["VAT Act 1994 Sch 7A"]
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "VAT Act 1994 Sch 7A"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "VAT Act 1994 Sch 7A"}
+      legal_form: {value: statute, confidence: high, source: "VAT Act 1994 Sch 7A"}
+      coverage_band: {value: segment, confidence: medium, source: "VAT Act 1994 Sch 7A"}
+      owner: {value: "HMRC", confidence: high, source: "VAT Act 1994 Sch 7A"}
+      durability: {value: cliff_risk, confidence: low, source: "VAT Act 1994 Sch 7A"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-METHANE
+    pams_ids: [5273, 7833]
+    country: GBR
+    policy_name: "Methane and flaring rules for North Sea operators (NSTA flaring and venting guidance; zero routine flaring by 2030)"
+    source_database: iea_pams
+    source_ids: ["NSTA"]
+    status: in_force
+    instrument_type_raw: "performance standard"
+    instrument_archetype: performance_standard
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Gas, stage: Recovery, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "NSTA"}
+      targeted_constraints: {value: [pricing_externalities, information_quality], confidence: high, source: "NSTA"}
+      legal_form: {value: regulation, confidence: high, source: "NSTA"}
+      coverage_band: {value: market_wide, confidence: medium, source: "NSTA"}
+      owner: {value: "NSTA", confidence: high, source: "NSTA"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-OIL-GAS-LICENSING
+    pams_ids: [5846, 5847]
+    country: GBR
+    policy_name: "Petroleum licensing regime (no new exploration licences from 2025) and the Energy Profits Levy (to 2030)"
+    source_database: iea_pams
+    source_ids: ["Petroleum Act 1998"]
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: low}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Petroleum Act 1998"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "Petroleum Act 1998"}
+      legal_form: {value: regulation, confidence: high, source: "Petroleum Act 1998"}
+      reversal_risk: {value: high, confidence: low, source: "Petroleum Act 1998"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Petroleum Act 1998"}
+      owner: {value: "NSTA / DESNZ", confidence: high, source: "Petroleum Act 1998"}
+    spillovers:
+      - {tech: Oil, stage: Extraction, direction: negative, mechanism: "No new exploration licences; windfall levy on profits.", source: analyst}
+      - {tech: Gas, stage: Extraction, direction: negative, mechanism: "No new exploration licences; windfall levy on profits.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-FUEL-STOCKS
+    pams_ids: [10643]
+    country: GBR
+    policy_name: "Compulsory oil stocking obligation and the National Emergency Plan for Fuel"
+    source_database: iea_pams
+    source_ids: ["Oil Stocking Order 2012"]
+    status: in_force
+    instrument_type_raw: "strategic stockpile"
+    instrument_archetype: strategic_stockpile
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Oil Stocking Order 2012"}
+      targeted_constraints: {value: [price_volatility_forward_markets, external_constraints], confidence: high, source: "Oil Stocking Order 2012"}
+      legal_form: {value: statute, confidence: high, source: "Oil Stocking Order 2012"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Oil Stocking Order 2012"}
+      owner: {value: "DESNZ", confidence: high, source: "Oil Stocking Order 2012"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-UKEF-ENERGY-EXPORTS
+    country: GBR
+    policy_name: "UK Export Finance for energy exports (offshore wind blades and subsea services, battery-electric buses, pumps)"
+    source_database: gta_nipo
+    source_ids: ["UK Export Finance"]
+    nipo_ids: [121110, 138855, 145938, 148664]
+    status: in_force
+    instrument_type_raw: "export finance promotion"
+    instrument_archetype: export_finance_promotion
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Gas, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "UK Export Finance"}
+      targeted_constraints: {value: [demand_creation, counterparty_credit_risk], confidence: high, source: "UK Export Finance"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "UK Export Finance"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "UK Export Finance"}
+      owner: {value: "UKEF", confidence: high, source: "UK Export Finance"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-ADCVD-SOLAR-BATTERY-INPUTS
+    country: GBR
+    policy_name: "UK trade remedies on solar glass and aluminium foil from China"
+    source_database: gta_nipo
+    source_ids: ["Trade Remedies Authority"]
+    nipo_ids: [146887, 147945, 147948]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Trade Remedies Authority"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "Trade Remedies Authority"}
+      legal_form: {value: regulation, confidence: high, source: "Trade Remedies Authority"}
+      coverage_band: {value: segment, confidence: medium, source: "Trade Remedies Authority"}
+      owner: {value: "TRA", confidence: high, source: "Trade Remedies Authority"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "Trade Remedies Authority"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-ETS
+    country: GBR
+    policy_name: "UK Emissions Trading Scheme"
+    source_database: statute
+    source_ids: ["Greenhouse Gas Emissions Trading Scheme Order 2020"]
+    status: in_force
+    instrument_type_raw: "carbon pricing"
+    instrument_archetype: carbon_pricing
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Greenhouse Gas Emissions Trading Scheme Order 2020"}
+      targeted_constraints: {value: [pricing_externalities], confidence: high, source: "Greenhouse Gas Emissions Trading Scheme Order 2020"}
+      legal_form: {value: statute, confidence: high, source: "Greenhouse Gas Emissions Trading Scheme Order 2020"}
+      coverage_band: {value: majority, confidence: medium, source: "Greenhouse Gas Emissions Trading Scheme Order 2020"}
+      owner: {value: "UK ETS Authority", confidence: high, source: "Greenhouse Gas Emissions Trading Scheme Order 2020"}
+    spillovers:
+      - {tech: Gas, stage: Deployment, direction: negative, mechanism: "Carbon cost on gas generation.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-EU-EV-ROO
+    pams_ids: [10504]
+    country: GBR
+    policy_name: "EU-UK Trade and Cooperation Agreement rules of origin for EVs and batteries (thresholds rising in 2027)"
+    source_database: iea_pams
+    source_ids: ["EU-UK TCA"]
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU-UK TCA"}
+      targeted_constraints: {value: [import_dependence, import_price_competition], confidence: high, source: "EU-UK TCA"}
+      legal_form: {value: statute, confidence: high, source: "EU-UK TCA"}
+      coverage_band: {value: market_wide, confidence: medium, source: "EU-UK TCA"}
+      owner: {value: "DBT", confidence: high, source: "EU-UK TCA"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-COAL-PHASEOUT
+    country: GBR
+    policy_name: "End of coal power (Ratcliffe closed September 2024) and no new coal licences"
+    source_database: statute
+    source_ids: ["Coal phase-out"]
+    status: in_force
+    instrument_type_raw: "strategy or announcement"
+    instrument_archetype: strategy_or_announcement
+    stated_objectives: []
+    mappings: []
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Coal phase-out"}
+      targeted_constraints: {value: [], confidence: low, source: "Coal phase-out"}
+      legal_form: {value: executive_action, confidence: high, source: "Coal phase-out"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Coal phase-out"}
+      owner: {value: "Coal phase-out", confidence: high, source: "Coal phase-out"}
+    spillovers:
+      - {tech: Coal, stage: Extraction, direction: negative, mechanism: "No new coal mine licences.", source: analyst}
+    analyst_notes: "Recorded for context only; no mappings."
+    record_status: pilot_unreviewed

@@ -25,7 +25,7 @@ ips_policy_json <- function(s) list(
 
 ips_record_json <- function(r) list(
   policy_id = r$policy_id, package_id = r$package_id, country = r$country, policy_name = r$policy_name,
-  source_database = r$source_database, source_ids = ips_arr(r$source_ids), nipo_ids = ips_arr(r$nipo_ids), pams_ids = ips_arr(r$pams_ids), source_url = r$source_url,
+  source_database = r$source_database, source_ids = ips_arr(r$source_ids), nipo_ids = ips_arr(r$nipo_ids), pams_ids = ips_arr(r$pams_ids), eu_nipo_ids = ips_arr(r$eu_nipo_ids), eu_pams_ids = ips_arr(r$eu_pams_ids), source_url = r$source_url,
   announcement_date = r$announcement_date, implementation_date = r$implementation_date, status = r$status,
   instrument_type_raw = r$instrument_type_raw, instrument_archetype = r$instrument_archetype,
   stated_objectives = ips_arr(r$stated_objectives), mappings = ips_df_records(r$mappings),

@@ -82,6 +82,7 @@ ips_normalize_record <- function(rec, onto) {
     policy_id = id, package_id = nz(rec$package_id), country = rec$country, policy_name = rec$policy_name,
     source_database = nz(rec$source_database), source_ids = as.character(unlist(rec$source_ids)),
     nipo_ids = as.character(unlist(rec$nipo_ids)), pams_ids = as.character(unlist(rec$pams_ids)),
+    eu_nipo_ids = as.character(unlist(rec$eu_nipo_ids)), eu_pams_ids = as.character(unlist(rec$eu_pams_ids)),
     source_url = nz(rec$source_url), announcement_date = nz(rec$announcement_date),
     implementation_date = nz(rec$implementation_date), status = nz(rec$status),
     instrument_type_raw = nz(rec$instrument_type_raw), instrument_archetype = nz(a),
