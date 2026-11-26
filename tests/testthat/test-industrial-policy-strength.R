@@ -350,3 +350,20 @@ test_that("the US pilot records, contexts and NIPO screen are consistent", {
   cells <- lapply(ctxs, ips_score_cell, records = recs, onto = onto)
   expect_true(all(vapply(cells, function(x) x$summary$strength >= 0 && x$summary$strength <= 100, logical(1))))
 })
+
+test_that("the review sample is deterministic and keeps cells, top contributors and capped scores", {
+  need <- ipt_need(high_capital_cost = 0.5, demand_creation = 0.5)
+  c1 <- ips_score_cell(ipt_ctx("Batteries", "Refining", "foak", need),
+                       list(ipt_rec("S1", "capital_grant", list(c("Batteries", "Refining"))),
+                            ipt_rec("S2", "rd_grant_mission", list(c("Batteries", "Refining")))), onto)
+  c2 <- ips_score_cell(ipt_ctx("Solar", "Deployment", "research", ipt_need(demand_creation = 1)),
+                       list(ipt_rec("S3", "import_tariff_or_restriction", list(c("Solar", "Deployment")))), onto)
+  tpl <- ips_review_template(list(c1, c2), "test")
+  s <- ips_review_sample(tpl, list(c1, c2))
+  expect_identical(s, ips_review_sample(tpl, list(c1, c2)))
+  expect_equal(sum(s$level == "cell"), 2)
+  expect_true("S1" %in% s$policy_id)                       # largest contributor
+  expect_true(any(grepl("cap:", s$sample_reason[s$policy_id %in% "S3"])))
+  expect_true(all(s$item[s$level == "subscore"] %in% c("objective", "binding_constraint", "maturity", "supply_chain", "materiality", "certainty")))
+  expect_lt(nrow(s), nrow(tpl))
+})

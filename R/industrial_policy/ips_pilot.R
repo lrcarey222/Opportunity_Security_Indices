@@ -105,3 +105,49 @@ ips_effectiveness_placeholder <- function(onto) {
   data.frame(metric_id = em$metric_id, family = em$family, label = em$label, value = NA_real_, baseline = NA_real_,
              status = "not_assessed", candidate_source = em$candidate_source, stringsAsFactors = FALSE)
 }
+
+# ---- Sampled review pack -------------------------------------------------------------------------------------------
+# Experts cannot review every row of the template (one row per policy x cell x sub-score), so the pack takes a
+# deterministic sample (no random draw, so the same results always give the same pack):
+#   * every cell score;
+#   * policies: each cell's largest need-weighted contributor, every capped policy x cell score, and the top instance of
+#     any instrument archetype not yet covered;
+#   * for each sampled policy x cell, its final score and the sub-scores in `subscores` (default: the four Fit
+#     sub-scores, materiality and certainty, where the judgement calls concentrate).
+# Returns the template rows kept, with `sample_reason`.
+ips_review_sample <- function(template, cells,
+                              subscores = c("objective", "binding_constraint", "maturity", "supply_chain", "materiality", "certainty")) {
+  key <- function(pid, ctry, tech, stage) paste(pid, ctry, tech, stage, sep = "|")
+  picks <- list()
+  pick <- function(k, why) if (is.null(picks[[k]])) picks[[k]] <<- why else picks[[k]] <<- paste(picks[[k]], why, sep = "; ")
+  arch_best <- list()
+  for (cell in cells) {
+    k <- cell$cell
+    if (!is.null(cell$strongest) && nrow(cell$strongest)) {
+      top <- cell$strongest$policy_id[1]
+      pick(key(top, k$country, k$tech, k$stage), "largest contributor in the cell")
+      for (i in seq_len(nrow(cell$strongest))) {
+        pid <- cell$strongest$policy_id[i]
+        a <- cell$policy_scores[[pid]]$instrument_archetype
+        v <- cell$strongest$need_weighted_contribution[i]
+        if (!is.na(a) && (is.null(arch_best[[a]]) || v > arch_best[[a]]$v)) arch_best[[a]] <- list(v = v, k = key(pid, k$country, k$tech, k$stage))
+      }
+    }
+    for (s in cell$policy_scores) if (nrow(s$caps_triggered)) {
+      pick(key(s$policy_id, k$country, k$tech, k$stage), paste("cap:", paste(s$caps_triggered$cap_id, collapse = ",")))
+    }
+  }
+  covered <- unique(vapply(names(picks), function(k) {
+    p <- strsplit(k, "|", fixed = TRUE)[[1]]
+    for (cell in cells) if (cell$cell$tech == p[3] && cell$cell$stage == p[4] && !is.null(cell$policy_scores[[p[1]]])) return(cell$policy_scores[[p[1]]]$instrument_archetype)
+    NA_character_
+  }, character(1)))
+  for (a in setdiff(names(arch_best), covered)) pick(arch_best[[a]]$k, paste("instrument type not otherwise sampled:", a))
+
+  tk <- key(template$policy_id, template$country, template$tech, template$stage)
+  keep_policy <- tk %in% names(picks) & (template$level == "policy" | (template$level == "subscore" & template$item %in% subscores))
+  keep_cell <- template$level == "cell"
+  out <- template[keep_policy | keep_cell, , drop = FALSE]
+  out$sample_reason <- ifelse(out$level == "cell", "every cell score", unlist(picks[key(out$policy_id, out$country, out$tech, out$stage)]))
+  out
+}

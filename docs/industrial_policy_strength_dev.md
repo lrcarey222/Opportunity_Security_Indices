@@ -77,6 +77,15 @@ code lists, sector-coded trade-defence cases, stale in-force status) before trus
 
 ## Pilot data
 
+**Expert review pack.** `Rscript scripts/45_build_us_pilot_review_pack.R` takes a deterministic sample of the review sheet
+(`ips_review_sample()`: every cell score; each cell's largest contributor, every capped score and one instance of each
+otherwise unsampled instrument type; for those, the Fit sub-scores, materiality and certainty) and writes
+`data/processed/industrial_policy/us_pilot/review_pack_<version>.xlsx` (Guide, Cells, Policies, Sub-scores, Questions;
+dropdowns for disagreement reason and status). The workbook is laid out by `scripts/utils/ips_write_review_xlsx.py`
+(openpyxl): workbooks saved by openxlsx on this machine lose their `xl/drawings` parts and Excel will not open them. A filled
+pack is read back with `--import <file.xlsx>`, validated, saved to `data/reference/industrial_policy/pilot/` and
+summarised by item and disagreement reason.
+
 The build writes `review_template.csv` (one row per policy x cell x sub-score, plus policy and cell totals; the
 expert columns blank). Reviewers fill `expert_score`, `expert_comments`, `disagreement_reason` (a code from
 `IPS_DISAGREEMENT_REASONS`), `recommended_adjustment`, `review_status` (`IPS_REVIEW_STATUSES`), `reviewer`,
