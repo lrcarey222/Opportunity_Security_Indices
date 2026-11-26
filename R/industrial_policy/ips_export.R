@@ -25,7 +25,7 @@ ips_policy_json <- function(s) list(
 
 ips_record_json <- function(r) list(
   policy_id = r$policy_id, package_id = r$package_id, country = r$country, policy_name = r$policy_name,
-  source_database = r$source_database, source_ids = ips_arr(r$source_ids), source_url = r$source_url,
+  source_database = r$source_database, source_ids = ips_arr(r$source_ids), nipo_ids = ips_arr(r$nipo_ids), source_url = r$source_url,
   announcement_date = r$announcement_date, implementation_date = r$implementation_date, status = r$status,
   instrument_type_raw = r$instrument_type_raw, instrument_archetype = r$instrument_archetype,
   stated_objectives = ips_arr(r$stated_objectives), mappings = ips_df_records(r$mappings),
@@ -47,7 +47,8 @@ ips_dashboard_bundle <- function(onto, records, cells, fingerprint, review_queue
   list(
     schema = "osi-policy-strength", schema_version = 1L,
     methodology_version = m$methodology_version, config_fingerprint = fingerprint,
-    notice = paste("Prototype. Illustrative US records and draft need profiles, not reviewed and not authoritative.",
+    notice = paste("US pilot, unreviewed. Records assembled from the repo's evidence, GTA NIPO and statute; need profiles and maturity",
+                   "calls accepted by NEIS, policy scores not yet reviewed by experts and not authoritative.",
                    "Every score decomposes into sub-scores, matrix judgements and evidence shown here."),
     methodology = list(pillars = m$pillars, subscores = m$subscores, caps = m$caps, aggregation = m$aggregation,
                        policy_gap = m$policy_gap, materiality = m$materiality, scales = m$scales,

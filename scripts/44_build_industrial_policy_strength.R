@@ -1,23 +1,26 @@
 # Industrial Policy Strength prototype build (docs/industrial-policy-strength-methodology.md;
 # docs/industrial_policy_strength_dev.md).
 #
-# Reads the ontology (config/industrial_policy/), checks the methodology version lock, scores the illustrative
-# records (data/reference/industrial_policy/) in every context cell, and writes:
-#   data/processed/industrial_policy/policy_scores.csv      one row per policy x cell
-#   data/processed/industrial_policy/subscores.csv          one row per policy x cell x sub-score
-#   data/processed/industrial_policy/cell_scores.csv        one row per cell
-#   data/processed/industrial_policy/cell_coverage.csv      one row per cell x constraint
-#   data/processed/industrial_policy/review_template.csv    the pilot review sheet (expert columns blank)
-#   data/processed/industrial_policy/review_queue.csv       open ontology judgements
-#   data/processed/industrial_policy/results.rds            everything, as lists
-#   dashboard/public/data/policy-strength/policy-strength.json   the prototype bundle (/lab/policy-strength)
+# Reads the ontology (config/industrial_policy/), checks the methodology version lock, scores a record set in every
+# context cell, and writes, under data/processed/industrial_policy/<set>/:
+#   policy_scores.csv      one row per policy x cell
+#   subscores.csv          one row per policy x cell x sub-score
+#   cell_scores.csv        one row per cell
+#   cell_coverage.csv      one row per cell x constraint
+#   review_template.csv    the pilot review sheet (expert columns blank)
+#   review_queue.csv       open ontology judgements
+#   results.rds            everything, as lists
+# and, for the us_pilot set only, dashboard/public/data/policy-strength/policy-strength.json (the /lab/policy-strength
+# bundle, so the committed bundle is always the US pilot).
 #
 # Usage:
-#   Rscript scripts/44_build_industrial_policy_strength.R [--check]
+#   Rscript scripts/44_build_industrial_policy_strength.R [--set us_pilot|illustrative] [--check]
+#     --set     us_pilot (default): data/reference/industrial_policy/us_pilot/{records.yml,contexts.csv}
+#               illustrative: data/reference/industrial_policy/illustrative_{records.yml,contexts.csv}
 #     --check   validate the ontology and version lock only; write nothing
 # Environment:
-#   OPSI_IPS_RECORDS    records YAML (default data/reference/industrial_policy/illustrative_records.yml)
-#   OPSI_IPS_CONTEXTS   contexts CSV (default data/reference/industrial_policy/illustrative_contexts.csv)
+#   OPSI_IPS_RECORDS    records YAML (overrides the set's)
+#   OPSI_IPS_CONTEXTS   contexts CSV (overrides the set's)
 #   OPSI_IPS_NEED_TABLE strategic_position_tbl.csv from scripts/26 to join AIB strategic need (optional)
 
 # The repo root: the first parent of this script (or of the working directory) holding config/industrial_policy.
@@ -39,6 +42,8 @@ for (p in c("yaml", "jsonlite")) if (!requireNamespace(p, quietly = TRUE)) stop(
 
 args <- commandArgs(trailingOnly = TRUE)
 check_only <- "--check" %in% args
+set_name <- if ("--set" %in% args) args[which(args == "--set") + 1L] else "us_pilot"
+if (!set_name %in% c("us_pilot", "illustrative")) stop("--set must be us_pilot or illustrative")
 
 source(file.path(repo_root, "scripts", "utils", "industrial_policy_io.R"))
 ips_source_engine(repo_root)
@@ -51,8 +56,11 @@ message(sprintf("Ontology valid; methodology %s, fingerprint %s.", onto$methodol
 if (check_only) quit(save = "no", status = 0)
 
 env_or <- function(var, default) { v <- Sys.getenv(var); if (nzchar(v)) v else default }
-rec_path <- env_or("OPSI_IPS_RECORDS", file.path(repo_root, "data", "reference", "industrial_policy", "illustrative_records.yml"))
-ctx_path <- env_or("OPSI_IPS_CONTEXTS", file.path(repo_root, "data", "reference", "industrial_policy", "illustrative_contexts.csv"))
+ref <- file.path(repo_root, "data", "reference", "industrial_policy")
+set_paths <- if (set_name == "us_pilot") file.path(ref, "us_pilot", c("records.yml", "contexts.csv")) else
+  file.path(ref, c("illustrative_records.yml", "illustrative_contexts.csv"))
+rec_path <- env_or("OPSI_IPS_RECORDS", set_paths[1])
+ctx_path <- env_or("OPSI_IPS_CONTEXTS", set_paths[2])
 need_tbl <- ips_read_aib_need(Sys.getenv("OPSI_IPS_NEED_TABLE"))
 if (is.null(need_tbl)) message("No AIB need table (OPSI_IPS_NEED_TABLE): policy gap left blank.")
 
@@ -75,7 +83,7 @@ cov_tbl <- do.call(rbind, lapply(cells, function(cl) if (is.null(cl$coverage)) N
 queue <- ips_review_queue(onto)
 review <- ips_review_template(cells, onto$methodology$methodology_version)
 
-out_dir <- file.path(repo_root, "data", "processed", "industrial_policy")
+out_dir <- file.path(repo_root, "data", "processed", "industrial_policy", set_name)
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 wcsv <- function(x, f) utils::write.csv(x, file.path(out_dir, f), row.names = FALSE, na = "")
 rownames(policy_tbl) <- rownames(sub_tbl) <- rownames(cell_tbl) <- NULL
@@ -84,11 +92,13 @@ wcsv(cov_tbl, "cell_coverage.csv"); wcsv(review, "review_template.csv"); wcsv(qu
 saveRDS(list(methodology_version = onto$methodology$methodology_version, fingerprint = fp, records = records, cells = cells),
         file.path(out_dir, "results.rds"))
 
+if (set_name == "us_pilot") {
 bundle <- ips_dashboard_bundle(onto, records, cells, fp, queue)
 dash_dir <- file.path(repo_root, "dashboard", "public", "data", "policy-strength")
 dir.create(dash_dir, recursive = TRUE, showWarnings = FALSE)
 jsonlite::write_json(bundle, file.path(dash_dir, "policy-strength.json"), auto_unbox = TRUE, null = "null", na = "null",
                      digits = 6, pretty = FALSE)
+}
 
 message(sprintf("Scored %d records in %d cells (%d policy x cell scores). Outputs: %s", length(records), length(cells),
                 nrow(policy_tbl), out_dir))

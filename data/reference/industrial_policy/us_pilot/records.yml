@@ -1,0 +1,1092 @@
+# US pilot policy records: Batteries, Solar and Electric Grid x six stages (methodology 0.3.0).
+#
+# One record per programme or instrument. Programmes that GTA NIPO itemises award by award (DOE grants and loans, 48C
+# allocations, DoD awards, state incentives, AD/CVD orders) are one record each; `nipo_ids` lists the NIPO entries folded
+# in, and data/reference/industrial_policy/us_pilot/nipo_screen.csv records every US NIPO entry linked to these cells as
+# folded or excluded (with the reason). Award totals are sums of NIPO "Size of Subsidy" values, programme-level
+# appropriation entries excluded.
+#
+# Sources: policy_evidence.csv ids (verified / partial), data/reference/adcvd_orders.csv, GTA NIPO entry ids, and statute.
+# Facts from statute or agency practice that are not in the repo's evidence are marked "verify" in their evidence text.
+# Unknown design features are left out (unknown, never zero). Nothing here is reviewed; it is the pilot's raw material.
+
+records:
+
+# ---- Batteries ----------------------------------------------------------------------------------------------------
+
+  - policy_id: US-45X-BATT
+    package_id: US-IRC-45X
+    country: USA
+    policy_name: "Advanced manufacturing production credit (IRC 45X): battery cells, modules, electrode active materials and critical minerals"
+    source_database: statute
+    source_ids: [IRC-45X, USKR-20, CBAT-03]
+    source_url: https://www.irs.gov/credits-deductions/advanced-manufacturing-production-credit
+    announcement_date: 2022-08-16
+    implementation_date: 2023-01-01
+    status: in_force
+    instrument_type_raw: "Production tax credit"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high, note: "$35/kWh for cells, $10/kWh for modules (statute; verify)."}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: high, note: "Modules and packs."}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Electrode active materials and applicable critical minerals earn 10% of production cost (statute; verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IRC-45X}
+      targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: IRC-45X}
+      legal_form: {value: statute, confidence: high, source: IRC-45X}
+      duration_years: {value: 10, confidence: medium, source: IRC-45X, evidence: "2023-2032, stepping down from 2030 (verify)."}
+      reversal_risk: {value: medium, confidence: medium, source: CBAT-03, evidence: "Kept in 2025 but conditioned on foreign-entity rules."}
+      materiality_stringency_band: {value: high, confidence: low, source: analyst, evidence: "$35/kWh against cell costs of the same order of magnitude; no cell price in the repo, so no ratio."}
+      coverage_band: {value: market_wide, confidence: high, source: IRC-45X}
+      owner: {value: "Treasury / IRS", confidence: high, source: IRC-45X}
+      implementation_capacity: {value: strong, confidence: medium, source: analyst}
+      conditionality: {value: eligibility_only, confidence: high, source: CBAT-03, evidence: "Domestic production and foreign-entity cost ratios; no cost-down or output milestones."}
+      exit_logic: {value: scheduled_taper, confidence: medium, source: IRC-45X, evidence: "75%, 50%, 25% in 2030-2032 (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-FEOC-45X-BATT
+    package_id: US-OBBBA-2025
+    country: USA
+    policy_name: "Prohibited-foreign-entity (material assistance) rules for 45X battery components and 48E storage"
+    source_database: neis_policy_evidence
+    source_ids: [CBAT-03, CSOL-12, USKR-20]
+    nipo_ids: [146590]
+    source_url: https://www.irs.gov/pub/irs-drop/n-26-15.pdf
+    announcement_date: 2025-07-04
+    implementation_date: 2026-01-01
+    status: in_force
+    instrument_type_raw: "Eligibility restriction on tax credits (sourcing rule)"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Refining, reach: indirect, confidence: medium, note: "Pushes cell makers to non-prohibited refined inputs."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: CBAT-03}
+      targeted_constraints: {value: [import_dependence], confidence: high, source: CBAT-03}
+      legal_form: {value: statute, confidence: high, source: CSOL-12, evidence: "P.L. 119-21; IRS Notice 2026-15 interim safe harbours."}
+      materiality_stringency_band: {value: high, confidence: medium, source: CBAT-03, evidence: "Thresholds rise from 60% (2026) to 85% (2030) for battery components."}
+      coverage_band: {value: market_wide, confidence: high, source: CBAT-03}
+      owner: {value: "Treasury / IRS", confidence: high, source: CSOL-12}
+      implementation_capacity: {value: thin, confidence: low, source: CSOL-12, evidence: "Only interim safe harbours; statute requires tables by end-2026."}
+      bundle_design: {value: designed_bundle, confidence: medium, source: CBAT-03, evidence: "A condition on 45X and 48E."}
+      exit_logic: {value: none, confidence: medium, source: CBAT-03, evidence: "Thresholds ratchet up with no end date."}
+    spillovers:
+      - {tech: Batteries, stage: Deployment, direction: negative, mechanism: "Storage with prohibited-entity content loses 48E from 2026 while compliant cells are scarce.", source: CBAT-03}
+    record_status: pilot_unreviewed
+
+  - policy_id: US-301-CHINA-BATT
+    country: USA
+    policy_name: "Section 301 tariffs on Chinese lithium-ion batteries, battery parts and natural graphite (25%)"
+    source_database: neis_policy_evidence
+    source_ids: [CBAT-01]
+    source_url: https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/05/14/fact-sheet-president-biden-takes-action-to-protect-american-workers-and-businesses-from-chinas-unfair-trade-practices/
+    announcement_date: 2024-05-14
+    implementation_date: 2024-09-27
+    status: in_force
+    instrument_type_raw: "Section 301 additional duty"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high, note: "EV batteries 25% from 2024; non-EV lithium-ion 25% from 2026."}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: high, note: "Battery parts 25% from 2024."}
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: high, note: "Natural graphite 25% from 2026."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: CBAT-01}
+      targeted_constraints: {value: [import_price_competition, import_dependence], confidence: high, source: CBAT-01}
+      legal_form: {value: executive_action, confidence: high, source: CBAT-01}
+      materiality_price_wedge: {value: 0.25, confidence: high, source: CBAT-01, evidence: "25% ad valorem on Chinese-origin goods."}
+      coverage_band: {value: segment, confidence: medium, source: CBAT-01, evidence: "Chinese origin only."}
+      owner: {value: "USTR / CBP", confidence: high, source: CBAT-01}
+      implementation_capacity: {value: strong, confidence: medium, source: analyst}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: CBAT-01, evidence: "Four-year reviews."}
+    spillovers:
+      - {tech: Batteries, stage: Deployment, direction: negative, mechanism: "Raises the cost of imported storage cells.", source: CBAT-01}
+    record_status: pilot_unreviewed
+
+  - policy_id: US-BIL-BATTERY-GRANTS
+    country: USA
+    policy_name: "DOE battery materials processing, manufacturing and recycling grants (Infrastructure Investment and Jobs Act), rounds 2022 and 2024"
+    source_database: gta_nipo
+    source_ids: [BIL-40207]
+    nipo_ids: [100780, 116221, 111372, 111375, 111380, 111381, 111384, 111385, 111386, 111387, 111388, 111393, 111395, 111396, 111397, 111399, 111400, 111401, 111402, 111403, 111404, 139711, 139712, 139713, 139714, 139718, 139719, 139720, 139721, 139722, 139723, 139724, 139725, 139726, 139727, 139728, 139729, 139730, 139731, 139732, 139733]
+    announcement_date: 2021-11-15
+    status: awarded
+    instrument_type_raw: "Financial grants (DOE)"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness, security]
+    financial_value_usd: 5.2127e+09
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: high, note: "Most awards: lithium, graphite and silicon anode, cathode, electrolyte salts, manganese."}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium, note: "Separators, prelithiation, thermal and silicon anode components."}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium, note: "Cell and battery plants (EnerSys, Forge, Form Energy)."}
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: medium, note: "Recycling and graphite recovery (Blue Whale, Ascend, Revex)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO 100780"}
+      targeted_constraints: {value: [high_capital_cost, technology_performance_risk], confidence: medium, source: "GTA NIPO award titles", evidence: "Construction and demonstration of first plants."}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO award entries"}
+      materiality_gap_coverage: {value: 0.5, confidence: low, source: analyst, evidence: "Awards cover up to about half of project cost (cost share; verify). USD 5.2bn of awards in 39 NIPO entries."}
+      coverage_band: {value: segment, confidence: medium, source: "GTA NIPO", evidence: "About 39 firms across refining, components, cells and recycling."}
+      owner: {value: "US Department of Energy", confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    analyst_notes: "Programme-level entries 100780 (USD 6.3bn) and 116221 are folded in but excluded from the award total. Award status after the 2025-26 DOE portfolio reviews is not verified."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-2026-BATTERY-MATERIALS-GRANTS
+    country: USA
+    policy_name: "DOE 2026 grants to battery-materials firms (Nth Cycle, Formation, Waterleaf, Arcanum, Coreshell, Elevated Materials)"
+    source_database: gta_nipo
+    source_ids: []
+    nipo_ids: [158938, 158940, 158941, 158942, 158943, 158944]
+    status: awarded
+    instrument_type_raw: "Financial grants"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    financial_value_usd: 4.5e+08
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: low, note: "Coreshell (anode coatings)."}
+    evidence:
+      targeted_constraints: {value: [high_capital_cost], confidence: low, source: "GTA NIPO titles"}
+      legal_form: {value: administrative_award, confidence: medium, source: "GTA NIPO"}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    analyst_notes: "The programme is not named in the NIPO titles."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-LOANS-BATT
+    country: USA
+    policy_name: "DOE loans and loan guarantees to the battery supply chain (ATVM and Title 17), restructured 2025-26"
+    source_database: gta_nipo
+    source_ids: [CBAT-16, CBAT-17, CCRM-30, CBAT-22]
+    nipo_ids: [120710, 113990, 120709, 141120, 134431, 116206, 113989, 142778, 142775, 122979, 142731]
+    status: revised
+    instrument_type_raw: "State loans and loan guarantees (DOE)"
+    instrument_archetype: concessional_loan
+    stated_objectives: [competitiveness]
+    financial_value_usd: 2.78811e+10
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high, note: "BlueOval SK (USD 9.63bn), StarPlus (USD 7.54bn guarantee), Ultium, Eos."}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: high, note: "Lithium Nevada (USD 2.26bn), Ioneer (USD 996m), Entek separators (USD 1.3bn), Syrah anode (USD 102m)."}
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: medium, note: "Redwood Materials (USD 2bn)."}
+      - {tech: Batteries, stage: Extraction, reach: indirect, confidence: low, note: "Integrated lithium projects include the mine."}
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: CBAT-16}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: administrative_award, confidence: high, source: CBAT-16}
+      reversal_risk: {value: high, confidence: high, source: CBAT-16, evidence: "USD 83.6bn of USD 104bn in loans and commitments restructured, revised or eliminated; BlueOval SK dissolved (CBAT-17); Thacker Pass restructured with equity warrants (CCRM-30)."}
+      coverage_band: {value: segment, confidence: medium, source: "GTA NIPO", evidence: "About ten large borrowers."}
+      owner: {value: "DOE loan office (Energy Dominance Financing)", confidence: high, source: CBAT-16}
+      durability: {value: fragile, confidence: high, source: CBAT-16}
+    spillovers: []
+    analyst_notes: "Total is the face value of loans and guarantees as announced; current outstanding amounts are not known."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-48C-ALLOCATIONS
+    country: USA
+    policy_name: "Qualifying advanced energy project credit (IRC 48C) allocations to battery, grid and electrical-steel plants"
+    source_database: gta_nipo
+    source_ids: [IRC-48C, CBAT-22]
+    nipo_ids: [136243, 136227, 135936, 136225, 136245, 136231]
+    announcement_date: 2024-04-19
+    status: allocated
+    instrument_type_raw: "Investment tax credit allocations"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness]
+    financial_value_usd: 7.193e+08
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: high, note: "NOVONIX anode (USD 103m), Entek separators (USD 202m), Syrah expansion (USD 165m, CBAT-22)."}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium, note: "Eaton, Siemens Energy, LS GreenLink (cables)."}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: low, note: "LS GreenLink cables."}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: low, note: "ArcelorMittal Calvert electrical steel (USD 280.5m); non-grain-oriented steel serves motors more than transformers."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IRC-48C}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: IRC-48C}
+      legal_form: {value: statute, confidence: high, source: IRC-48C}
+      materiality_gap_coverage: {value: 0.30, confidence: low, source: IRC-48C, evidence: "Credit of 30% of qualified investment with labour requirements (verify); share of capex used as the gap proxy."}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "Treasury / IRS with DOE", confidence: high, source: IRC-48C}
+      conditionality: {value: performance_linked, confidence: low, source: IRC-48C, evidence: "Allocations lapse if the project is not placed in service within the statutory window (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DPA-T3-MATERIALS
+    country: USA
+    policy_name: "Defense Production Act Title III awards for battery and grid materials (lithium, graphite, nickel, cobalt, manganese, high-purity aluminium)"
+    source_database: gta_nipo
+    source_ids: []
+    nipo_ids: [122886, 121275, 122889, 120844, 137217, 120848]
+    status: awarded
+    instrument_type_raw: "State aid / DoD funding"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    financial_value_usd: 2.286e+08
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium, note: "Graphite (USD 37.5m), cobalt (USD 15m)."}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Lithium (USD 90m), nickel (USD 20.6m), manganese (USD 20m)."}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: medium, note: "High-purity aluminium (USD 45.5m)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO titles"}
+      targeted_constraints: {value: [high_capital_cost, import_dependence], confidence: medium, source: "GTA NIPO titles"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "US Department of Defense", confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-USG-EQUITY-MINERALS
+    country: USA
+    policy_name: "US government equity stakes in minerals firms (Trilogy Metals, Atlantic Alumina, Korea Zinc's Crucible smelter)"
+    source_database: neis_policy_evidence
+    source_ids: [CCRM-31, USKR-27]
+    nipo_ids: [157163, 159312, 151436]
+    status: signed
+    instrument_type_raw: "Equity stakes and CHIPS award"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    financial_value_usd: 3.456e+08
+    mappings:
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: medium, note: "Trilogy copper-zinc-cobalt district (10% stake, USD 35.6m)."}
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: low, note: "Cobalt in the Ambler district."}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: medium, note: "Atlantic Alumina (USD 100m); Crucible smelter (USD 210m CHIPS award, conditional DoW financing)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: USKR-27}
+      targeted_constraints: {value: [high_capital_cost, import_dependence], confidence: medium, source: USKR-27}
+      legal_form: {value: binding_contract, confidence: medium, source: CCRM-31, evidence: "Closing terms not stated; Crucible commitments are initial and conditional (USKR-27)."}
+      coverage_band: {value: firm_specific, confidence: high, source: CCRM-31}
+      owner: {value: "Department of War / Commerce", confidence: medium, source: USKR-27}
+      bundle_design: {value: designed_bundle, confidence: medium, source: CCRM-31, evidence: "Trilogy stake came with Ambler Road approval."}
+      exit_logic: {value: none, confidence: low, source: analyst, evidence: "No exit plan stated."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-EXIM-VAULT
+    country: USA
+    policy_name: "EXIM Project Vault: up to US$10bn loan for a strategic critical-minerals reserve"
+    source_database: neis_policy_evidence
+    source_ids: [CBAT-28, CCRM-08]
+    source_url: https://www.state.gov/releases/office-of-the-spokesperson/2026/02/2026-critical-minerals-ministerial
+    announcement_date: 2026-02-04
+    status: announced
+    instrument_type_raw: "Direct loan to a strategic reserve"
+    instrument_archetype: strategic_stockpile
+    stated_objectives: [security]
+    financial_value_usd: 1.0e+10
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: low, note: "Minerals held are not stated."}
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: CBAT-28}
+      targeted_constraints: {value: [import_dependence, price_volatility_forward_markets], confidence: medium, source: CBAT-28}
+      legal_form: {value: board_approved_financing, confidence: high, source: CBAT-28}
+      owner: {value: "Export-Import Bank of the United States", confidence: high, source: CBAT-28}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-BIS-BLACKMASS-EXPORTS
+    country: USA
+    policy_name: "BIS restriction on exports of black mass (and tungsten scrap)"
+    source_database: gta_nipo
+    source_ids: [USKR-28]
+    nipo_ids: [158276]
+    implementation_date: 2026-08-27
+    status: in_force
+    instrument_type_raw: "Local supply requirement for exports"
+    instrument_archetype: export_investment_controls
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: implicit, confidence: medium, source: USKR-28}
+      targeted_constraints: {value: [import_dependence], confidence: medium, source: USKR-28, evidence: "Keeps US recycling feed at home."}
+      legal_form: {value: regulation, confidence: medium, source: "GTA NIPO 158276"}
+      duration_years: {value: 1, confidence: medium, source: "GTA NIPO 158276", evidence: "Removal date 2027-08-27 in NIPO."}
+      materiality_stringency_band: {value: high, confidence: low, source: USKR-28, evidence: "Export ban on the feed; scope not confirmed in a primary source."}
+      owner: {value: "Bureau of Industry and Security", confidence: medium, source: "GTA NIPO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-232-ALUMINIUM
+    package_id: US-232-METALS
+    country: USA
+    policy_name: "Section 232 aluminium tariffs (50% on core articles, derivatives) and aluminium import licensing"
+    source_database: neis_policy_evidence
+    source_ids: [USCA-11, USDE-07]
+    nipo_ids: [146541, 146542, 146545, 83511]
+    source_url: https://www.federalregister.gov/documents/2026/06/04/2026-11314/further-adjusting-the-tariff-regimes-for-imports-of-aluminum-steel-and-copper
+    implementation_date: 2026-04-06
+    status: in_force
+    instrument_type_raw: "Section 232 duty"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: high, note: "Primary aluminium."}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Aluminium foil for current collectors."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: USCA-11}
+      targeted_constraints: {value: [import_dependence, import_price_competition], confidence: medium, source: USCA-11}
+      legal_form: {value: executive_action, confidence: high, source: USCA-11}
+      materiality_price_wedge: {value: 0.5, confidence: high, source: USCA-11, evidence: "50% full-value duty on core articles; 15-25% regimes for some partners' derivatives."}
+      coverage_band: {value: market_wide, confidence: high, source: USCA-11}
+      owner: {value: "Commerce / CBP", confidence: high, source: USCA-11}
+      reversal_risk: {value: medium, confidence: low, source: USDE-07, evidence: "Rates and partner carve-outs changed several times in 2025-26."}
+    spillovers:
+      - {tech: Electric Grid, stage: Components, direction: negative, mechanism: "Raises input costs for cable and conductor makers.", source: analyst}
+      - {tech: Electric Grid, stage: Assembly, direction: negative, mechanism: "Raises input costs for transformer and switchgear makers.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: US-ADCVD-ALUMINIUM-FOIL
+    country: USA
+    policy_name: "AD/CVD orders on aluminium foil (China; Armenia, Brazil, Oman, Russia, Turkiye)"
+    source_database: gta_nipo
+    nipo_ids: [106106, 105631, 105690, 106047, 109576]
+    status: in_force
+    instrument_type_raw: "Anti-dumping and anti-subsidy duties"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: low, note: "Current-collector foil shares the HS codes; the orders target general foil."}
+    evidence:
+      objective_statement: {value: implicit, confidence: medium, source: "GTA NIPO"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: regulation, confidence: medium, source: "GTA NIPO"}
+      duration_years: {value: 5, confidence: medium, source: analyst, evidence: "Five-year sunset reviews."}
+      coverage_band: {value: segment, confidence: medium, source: "GTA NIPO"}
+      owner: {value: "Commerce / USITC", confidence: high, source: "GTA NIPO"}
+      exit_logic: {value: sunset_or_review, confidence: high, source: analyst}
+    spillovers: []
+    analyst_notes: "Duty rates are not in the repo."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-ADCVD-EMD
+    country: USA
+    policy_name: "Anti-dumping order on electrolytic manganese dioxide from China"
+    source_database: gta_nipo
+    nipo_ids: [106002]
+    status: in_force
+    instrument_type_raw: "Anti-dumping duty"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "EMD is a cathode material for primary and some lithium batteries."}
+    evidence:
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: regulation, confidence: medium, source: "GTA NIPO"}
+      duration_years: {value: 5, confidence: medium, source: analyst}
+      coverage_band: {value: segment, confidence: medium, source: "GTA NIPO", evidence: "Trade covered USD 0.2m in NIPO."}
+      exit_logic: {value: sunset_or_review, confidence: high, source: analyst}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-STATE-BATTERY-INCENTIVES
+    country: USA
+    policy_name: "State incentive packages for battery plants (Michigan, Tennessee, Kentucky, Georgia, Nevada, West Virginia, North Carolina, Arizona, California, Pennsylvania)"
+    source_database: gta_nipo
+    nipo_ids: [116288, 116289, 116290, 116291, 120652, 120460, 120462, 116247, 116248, 114100, 114096, 116268, 116269, 134219, 117714, 119965, 119966, 116731, 120440, 140513, 121568, 129872, 129838, 129871, 131769, 116800, 116806, 150544]
+    status: awarded
+    instrument_type_raw: "Subnational grants, loans and tax relief"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    financial_value_usd: 4.3592e+09
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: low, note: "Tennessee grant to LG Chem cathode plant (USD 40m)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: "GTA NIPO"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO", evidence: "About 20 plants."}
+      owner: {value: "State economic development agencies", confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    analyst_notes: "Includes packages for plants since retooled or cancelled (Ford BlueOval SK split, CBAT-17); clawback terms not in the repo."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-STORAGE-RDD
+    country: USA
+    policy_name: "DOE and ARPA-E battery and storage RD&D and demonstration awards"
+    source_database: gta_nipo
+    nipo_ids: [138077, 138071, 133182, 131655, 133351, 122068, 137864, 140255, 123118, 104078]
+    status: awarded
+    instrument_type_raw: "Financial grants (DOE, ARPA-E)"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [competitiveness]
+    financial_value_usd: 3.0e+08
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Deployment, reach: indirect, confidence: medium, note: "Long-duration storage demonstration at a utility (USD 70m)."}
+    evidence:
+      targeted_constraints: {value: [rd_underinvestment, technology_performance_risk], confidence: high, source: "GTA NIPO titles"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "DOE / ARPA-E", confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-MFG-GRANTS-OTHER
+    country: USA
+    policy_name: "Other DOE manufacturing grants: separators, ultracapacitors, amorphous transformer cores, advanced conductors, Albemarle, electrolyte CO2 utilisation"
+    source_database: gta_nipo
+    nipo_ids: [130411, 130419, 130421, 140251, 134733, 139747]
+    status: awarded
+    instrument_type_raw: "Financial grants (DOE)"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    financial_value_usd: 3.578e+08
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Separators (USD 100m), Albemarle (USD 67m), electrolyte."}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: medium, note: "Amorphous metal cores (USD 20m), HVDC and advanced conductors (USD 28m)."}
+    evidence:
+      targeted_constraints: {value: [high_capital_cost], confidence: medium, source: "GTA NIPO"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "US Department of Energy", confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    analyst_notes: "Programme names are not in the NIPO titles."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-48E-STORAGE
+    package_id: US-IRC-48E
+    country: USA
+    policy_name: "Clean electricity investment credit (IRC 48E) for energy storage"
+    source_database: statute
+    source_ids: [IRC-48E, CBAT-03]
+    status: in_force
+    instrument_type_raw: "Investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IRC-48E}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: IRC-48E}
+      legal_form: {value: statute, confidence: high, source: IRC-48E}
+      materiality_gap_coverage: {value: 0.30, confidence: medium, source: IRC-48E, evidence: "30% of qualified investment with labour requirements (verify); share of capex as the gap proxy."}
+      coverage_band: {value: market_wide, confidence: high, source: IRC-48E}
+      owner: {value: "Treasury / IRS", confidence: high, source: IRC-48E}
+      conditionality: {value: eligibility_only, confidence: high, source: CBAT-03, evidence: "Denied to storage with prohibited-entity content from 2026; storage threshold 55% rising to 75%."}
+      exit_logic: {value: scheduled_taper, confidence: low, source: IRC-48E, evidence: "Storage keeps the credit after the 2025 law, with a later phase-down (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+# ---- Solar ---------------------------------------------------------------------------------------------------------
+
+  - policy_id: US-45X-SOLAR
+    package_id: US-IRC-45X
+    country: USA
+    policy_name: "Advanced manufacturing production credit (IRC 45X): polysilicon, wafers, cells, modules, inverters and trackers"
+    source_database: statute
+    source_ids: [IRC-45X, CSOL-12]
+    status: in_force
+    instrument_type_raw: "Production tax credit"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Solar, stage: Refining, reach: direct, confidence: high, note: "Polysilicon $3/kg, wafers $12/m2 (statute; verify)."}
+      - {tech: Solar, stage: Components, reach: direct, confidence: high, note: "Cells $0.04/W, inverters (statute; verify)."}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high, note: "Modules $0.07/W, torque tubes and fasteners (statute; verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IRC-45X}
+      targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: IRC-45X}
+      legal_form: {value: statute, confidence: high, source: IRC-45X}
+      duration_years: {value: 10, confidence: medium, source: IRC-45X}
+      reversal_risk: {value: medium, confidence: medium, source: CSOL-12}
+      materiality_price_wedge: {value: 0.23, confidence: medium, source: "IRC-45X; us_domestic_response.csv (EIA)", evidence: "$0.07/W module credit against the EIA 2024 average module value of $0.311/W."}
+      coverage_band: {value: market_wide, confidence: high, source: IRC-45X}
+      owner: {value: "Treasury / IRS", confidence: high, source: IRC-45X}
+      implementation_capacity: {value: strong, confidence: medium, source: analyst}
+      conditionality: {value: eligibility_only, confidence: high, source: CSOL-12, evidence: "Foreign-entity cost ratio from 50% (2026) to 85% after 2029."}
+      exit_logic: {value: scheduled_taper, confidence: medium, source: IRC-45X}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-FEOC-SOLAR
+    package_id: US-OBBBA-2025
+    country: USA
+    policy_name: "Prohibited-foreign-entity rules for solar components (45X) and solar facilities (45Y/48E)"
+    source_database: neis_policy_evidence
+    source_ids: [CSOL-12]
+    nipo_ids: [146505]
+    source_url: https://www.irs.gov/pub/irs-drop/n-26-15.pdf
+    implementation_date: 2026-01-01
+    status: in_force
+    instrument_type_raw: "Eligibility restriction on tax credits"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [security]
+    mappings:
+      - {tech: Solar, stage: Components, reach: direct, confidence: high}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Solar, stage: Refining, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: CSOL-12}
+      targeted_constraints: {value: [import_dependence], confidence: high, source: CSOL-12}
+      legal_form: {value: statute, confidence: high, source: CSOL-12}
+      materiality_stringency_band: {value: high, confidence: medium, source: CSOL-12, evidence: "50% threshold in 2026 rising to 85%."}
+      coverage_band: {value: market_wide, confidence: high, source: CSOL-12}
+      owner: {value: "Treasury / IRS", confidence: high, source: CSOL-12}
+      implementation_capacity: {value: thin, confidence: low, source: CSOL-12}
+      exit_logic: {value: none, confidence: medium, source: CSOL-12}
+    spillovers:
+      - {tech: Solar, stage: Deployment, direction: negative, mechanism: "Projects lose credits if equipment has prohibited-entity content while compliant supply is short.", source: CSOL-12}
+    record_status: pilot_unreviewed
+
+  - policy_id: US-232-POLYSILICON
+    country: USA
+    policy_name: "Section 232 polysilicon action: minimum import prices and 15% duty on derivatives"
+    source_database: neis_policy_evidence
+    source_ids: [CSOL-01, CSOL-03, USEU-06]
+    source_url: https://www.whitehouse.gov/presidential-actions/2026/08/adjusting-imports-of-polysilicon-and-its-derivatives-into-the-united-states/
+    announcement_date: 2026-08-06
+    implementation_date: 2026-12-04
+    status: in_force
+    instrument_type_raw: "Section 232 minimum import prices and duty"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Solar, stage: Refining, reach: direct, confidence: high, note: "MIP US$21/kg polysilicon, US$100/kg ingots and wafers."}
+      - {tech: Solar, stage: Components, reach: direct, confidence: high, note: "MIP US$0.22/W cells; 15% duty."}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high, note: "MIP US$0.38/W modules; 15% duty."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: CSOL-01}
+      targeted_constraints: {value: [import_price_competition, import_dependence], confidence: high, source: CSOL-01}
+      legal_form: {value: executive_action, confidence: high, source: CSOL-01}
+      materiality_price_wedge: {value: 0.15, confidence: high, source: CSOL-01, evidence: "15% ad valorem on derivatives, plus a specific duty up to the minimum import price."}
+      coverage_band: {value: market_wide, confidence: high, source: CSOL-01}
+      owner: {value: "Commerce / CBP", confidence: high, source: CSOL-01}
+      bundle_design: {value: designed_bundle, confidence: high, source: CSOL-02, evidence: "Paired with an onshoring duty exemption and partner drawback; replaces the expired Section 201 safeguard (CSOL-04)."}
+    spillovers:
+      - {tech: Solar, stage: Assembly, direction: negative, mechanism: "Raises the cost of imported cells for US module plants, which run mostly on imported cells.", source: CSOL-24}
+      - {tech: Solar, stage: Deployment, direction: negative, mechanism: "Raises module prices for projects.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: US-232-POLY-ONSHORING
+    country: USA
+    policy_name: "Section 232 polysilicon onshoring programme: duty-free equipment and inputs for approved US plants"
+    source_database: neis_policy_evidence
+    source_ids: [CSOL-02]
+    announcement_date: 2026-08-06
+    status: signed
+    instrument_type_raw: "Conditional duty exemption tied to investment"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Solar, stage: Refining, reach: direct, confidence: high}
+      - {tech: Solar, stage: Components, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: CSOL-02}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: CSOL-02}
+      legal_form: {value: executive_action, confidence: high, source: CSOL-02}
+      duration_years: {value: 3, confidence: medium, source: CSOL-02, evidence: "Construction must start by 20 Jan 2029."}
+      owner: {value: "US Department of Commerce", confidence: high, source: CSOL-02}
+      bundle_design: {value: designed_bundle, confidence: high, source: CSOL-02}
+      conditionality: {value: performance_linked, confidence: high, source: CSOL-02, evidence: "Volumes tied to the investment; benefit lost on failure to perform."}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: CSOL-02}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-ADCVD-SOLAR
+    country: USA
+    policy_name: "AD/CVD orders on crystalline silicon cells and modules (China, Taiwan, Cambodia, Malaysia, Thailand, Vietnam, India, Indonesia, Laos) and circumvention inquiries"
+    source_database: neis_policy_evidence
+    source_ids: [CSOL-05, CSOL-06, CSOL-07, CSOL-08, CSOL-09, "adcvd_orders.csv (Solar cells and modules)"]
+    nipo_ids: [136753, 136754, 105948, 105575, 148485, 148486]
+    status: in_force
+    instrument_type_raw: "Anti-dumping and countervailing duties"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Components, reach: direct, confidence: high}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: CSOL-05}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: CSOL-05}
+      legal_form: {value: regulation, confidence: high, source: CSOL-05}
+      duration_years: {value: 5, confidence: high, source: "adcvd_orders.csv", evidence: "Five-year sunset reviews; China orders continued since 2012."}
+      materiality_stringency_band: {value: high, confidence: high, source: CSOL-05, evidence: "Most all-others margins exceed 100% (Cambodia CVD 534.67%, Vietnam-wide AD 271.28%); some firm rates are 0-15%."}
+      coverage_band: {value: segment, confidence: high, source: "adcvd_orders.csv", evidence: "Nine origin countries."}
+      owner: {value: "Commerce / USITC", confidence: high, source: CSOL-05}
+      implementation_capacity: {value: adequate, confidence: medium, source: CSOL-09, evidence: "Circumvention inquiries follow supply shifts to new origins."}
+      exit_logic: {value: sunset_or_review, confidence: high, source: "adcvd_orders.csv"}
+    spillovers:
+      - {tech: Solar, stage: Deployment, direction: negative, mechanism: "Raises module and cell costs for projects.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: US-ADCVD-SILICON-METAL
+    country: USA
+    policy_name: "AD/CVD orders on silicon metal (Angola, Australia, Bosnia, China, Iceland, Kazakhstan, Laos, Malaysia, Norway, Russia)"
+    source_database: gta_nipo
+    source_ids: ["adcvd_orders.csv (Silicon metal)"]
+    nipo_ids: [145318, 145319, 158954, 105958, 105996, 105852, 105853]
+    status: in_force
+    instrument_type_raw: "Anti-dumping and countervailing duties"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Refining, reach: direct, confidence: high, note: "Silicon metal is the polysilicon feedstock."}
+    evidence:
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "adcvd_orders.csv"}
+      legal_form: {value: regulation, confidence: high, source: "adcvd_orders.csv"}
+      duration_years: {value: 5, confidence: high, source: "adcvd_orders.csv"}
+      coverage_band: {value: segment, confidence: high, source: "adcvd_orders.csv", evidence: "Ten origin countries."}
+      owner: {value: "Commerce / USITC", confidence: high, source: "adcvd_orders.csv"}
+      exit_logic: {value: sunset_or_review, confidence: high, source: "adcvd_orders.csv"}
+    spillovers:
+      - {tech: Solar, stage: Refining, direction: negative, mechanism: "Raises feedstock costs for US polysilicon makers while protecting silicon-metal producers.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: US-FORCED-LABOUR-EXCLUSIONS
+    country: USA
+    policy_name: "Forced-labour import exclusions: UFLPA Entity List (polysilicon) and CBP withhold-release orders (Zijin Serbia copper)"
+    source_database: neis_policy_evidence
+    source_ids: [CSOL-10, CSOL-11]
+    nipo_ids: [158691]
+    status: in_force
+    instrument_type_raw: "Import ban (forced labour)"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [security]
+    mappings:
+      - {tech: Solar, stage: Refining, reach: direct, confidence: high}
+      - {tech: Solar, stage: Components, reach: direct, confidence: high}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high, note: "Detentions of imported modules (CSOL-11)."}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: medium, note: "Zijin Serbia copper WRO (2026)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: CSOL-10}
+      targeted_constraints: {value: [information_quality, import_dependence], confidence: medium, source: CSOL-10, evidence: "Forces origin tracing; excludes named suppliers."}
+      legal_form: {value: statute, confidence: high, source: CSOL-10, evidence: "Uyghur Forced Labor Prevention Act; WROs under Tariff Act section 307."}
+      materiality_stringency_band: {value: medium, confidence: medium, source: CSOL-11}
+      coverage_band: {value: segment, confidence: medium, source: CSOL-10}
+      owner: {value: "CBP / DHS", confidence: high, source: CSOL-10}
+      implementation_capacity: {value: adequate, confidence: low, source: CSOL-11}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-LPO-SOLAR
+    country: USA
+    policy_name: "DOE loan guarantees for solar: Qcells integrated plant (USD 1.45bn) and Sunnova distributed solar (USD 3bn)"
+    source_database: gta_nipo
+    nipo_ids: [142777, 129101]
+    status: revised
+    instrument_type_raw: "Loan guarantees (DOE)"
+    instrument_archetype: loan_guarantee
+    stated_objectives: [competitiveness, deployment]
+    financial_value_usd: 4.45e+09
+    mappings:
+      - {tech: Solar, stage: Components, reach: direct, confidence: high, note: "Qcells ingot, wafer and cell lines."}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium, note: "Sunnova guarantee."}
+    evidence:
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      reversal_risk: {value: high, confidence: medium, source: CBAT-16, evidence: "DOE is restructuring or eliminating most Biden-era commitments; which solar guarantees changed is not stated."}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "DOE loan office", confidence: high, source: CBAT-16}
+      durability: {value: fragile, confidence: medium, source: CBAT-16}
+    spillovers: []
+    analyst_notes: "Current status of both guarantees not verified."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-STATE-SOLAR-INCENTIVES
+    country: USA
+    policy_name: "State incentives for solar manufacturing (Michigan for Corning, Oklahoma for Enel, Indiana for Canadian Solar)"
+    source_database: gta_nipo
+    nipo_ids: [137501, 137503, 119997, 119999, 131028]
+    status: awarded
+    instrument_type_raw: "Subnational grants and tax relief"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    financial_value_usd: 3.162e+08
+    mappings:
+      - {tech: Solar, stage: Refining, reach: direct, confidence: medium, note: "Corning wafers (Michigan, USD 97m; CSOL-25)."}
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium, note: "Enel module plant (Oklahoma, USD 218m)."}
+    evidence:
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "State economic development agencies", confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    analyst_notes: "Whether the Enel plant proceeded is not verified."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-HEMLOCK-POLYSILICON
+    country: USA
+    policy_name: "CHIPS award and Michigan funding for semiconductor-grade polysilicon (Hemlock)"
+    source_database: gta_nipo
+    nipo_ids: [141673, 140986]
+    status: awarded
+    instrument_type_raw: "Financial grants (federal, state)"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    financial_value_usd: 3.6e+08
+    mappings:
+      - {tech: Solar, stage: Refining, reach: indirect, confidence: medium, note: "Semiconductor-grade polysilicon: strengthens the US polysilicon base, not solar-grade supply directly."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "Commerce (CHIPS) / Michigan", confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-48E45Y-SOLAR
+    package_id: US-IRC-48E
+    country: USA
+    policy_name: "Clean electricity investment and production credits (IRC 48E / 45Y) for solar, with the 2025 termination schedule"
+    source_database: statute
+    source_ids: [IRC-48E, IRC-45Y, CSOL-12]
+    status: in_force
+    instrument_type_raw: "Investment / production tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Assembly, reach: indirect, confidence: medium, note: "Deployment demand pulls on US module makers."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IRC-48E}
+      targeted_constraints: {value: [high_capital_cost, demand_creation], confidence: high, source: IRC-48E}
+      legal_form: {value: statute, confidence: high, source: IRC-48E}
+      duration_years: {value: 1, confidence: medium, source: "P.L. 119-21", evidence: "Wind and solar must begin construction by 4 Jul 2026 or be placed in service by end-2027 (verify)."}
+      reversal_risk: {value: high, confidence: high, source: CSOL-12, evidence: "Credits curtailed and conditioned in 2025."}
+      materiality_gap_coverage: {value: 0.30, confidence: medium, source: IRC-48E, evidence: "30% of investment with labour requirements (verify)."}
+      coverage_band: {value: market_wide, confidence: high, source: IRC-48E}
+      owner: {value: "Treasury / IRS", confidence: high, source: IRC-48E}
+      conditionality: {value: eligibility_only, confidence: high, source: CSOL-12}
+      durability: {value: fragile, confidence: medium, source: CSOL-12}
+      exit_logic: {value: none, confidence: medium, source: "P.L. 119-21", evidence: "A cliff, not a taper (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOMESTIC-CONTENT-BONUS
+    package_id: US-IRC-48E
+    country: USA
+    policy_name: "Domestic content bonus on the 48E / 45Y credits"
+    source_database: statute
+    source_ids: [IRC-48E, IRC-45Y]
+    status: in_force
+    instrument_type_raw: "Local content incentive"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: low, note: "Storage projects can claim it too."}
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: IRC-48E}
+      targeted_constraints: {value: [import_dependence, demand_creation], confidence: high, source: IRC-48E}
+      legal_form: {value: statute, confidence: high, source: IRC-48E}
+      materiality_stringency_band: {value: medium, confidence: low, source: IRC-48E, evidence: "A 10-point credit adder for meeting steel and manufactured-product content thresholds (verify)."}
+      coverage_band: {value: segment, confidence: medium, source: analyst}
+      owner: {value: "Treasury / IRS", confidence: high, source: IRC-48E}
+      durability: {value: fragile, confidence: medium, source: "P.L. 119-21", evidence: "Ends with the solar credits."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-BUY-AMERICAN-PV
+    country: USA
+    policy_name: "Federal Buy American procurement rules for photovoltaic devices"
+    source_database: gta_nipo
+    nipo_ids: [19363, 73854]
+    status: in_force
+    instrument_type_raw: "Public procurement localisation"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Components, reach: direct, confidence: low}
+    evidence:
+      targeted_constraints: {value: [demand_creation, import_dependence], confidence: medium, source: "GTA NIPO"}
+      legal_form: {value: regulation, confidence: medium, source: "GTA NIPO"}
+      coverage_band: {value: segment, confidence: medium, source: analyst, evidence: "Federal purchases only."}
+    spillovers: []
+    analyst_notes: "2011 and 2014 entries; current thresholds not in the repo."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-FCC-COVERED-INVERTERS
+    country: USA
+    policy_name: "FCC Covered List addition of foreign-made power inverters (2026)"
+    source_database: gta_nipo
+    nipo_ids: [157952]
+    implementation_date: 2026-07-28
+    status: in_force
+    instrument_type_raw: "Import ban (equipment authorisation)"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [security]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium, note: "Inverters."}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: "GTA NIPO 157952"}
+      targeted_constraints: {value: [import_dependence, information_quality], confidence: medium, source: "GTA NIPO 157952"}
+      legal_form: {value: regulation, confidence: medium, source: "GTA NIPO 157952"}
+      owner: {value: "Federal Communications Commission", confidence: high, source: "GTA NIPO 157952"}
+    spillovers: []
+    analyst_notes: "Covered List entries are often firm- or origin-specific; scope not verified (see NIPO HS-coding traps)."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DPA-DETERMINATIONS
+    country: USA
+    policy_name: "Defense Production Act determinations for solar PV, transformers and grid components (2022) and grid and large-scale energy infrastructure (2026)"
+    source_database: gta_nipo
+    nipo_ids: [104179, 104180, 104182, 104183, 104184, 104185, 154667, 154668, 154669, 154686, 154688, 154689]
+    status: in_force
+    instrument_type_raw: "Authorisation of subsidies and procurement advantages"
+    instrument_archetype: strategy_or_announcement
+    stated_objectives: [security]
+    mappings:
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: low, note: "2026 grid infrastructure determination."}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: low, note: "2026 large-scale energy infrastructure determination."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO"}
+      targeted_constraints: {value: [high_capital_cost, demand_creation], confidence: low, source: "GTA NIPO"}
+      legal_form: {value: executive_action, confidence: high, source: "GTA NIPO"}
+      owner: {value: "Department of Energy / Department of Defense", confidence: low, source: analyst}
+    spillovers: []
+    analyst_notes: "Enabling authority only; awards made under it are separate instruments, so the announcement cap applies."
+    record_status: pilot_unreviewed
+
+# ---- Electric Grid -------------------------------------------------------------------------------------------------
+
+  - policy_id: US-232-COPPER
+    package_id: US-232-METALS
+    country: USA
+    policy_name: "Section 232 copper tariffs (50% on semi-finished products and certain articles; refined copper phased in from 2027)"
+    source_database: neis_policy_evidence
+    source_ids: [CCRM-38, USCA-11]
+    implementation_date: 2025-08-01
+    status: in_force
+    instrument_type_raw: "Section 232 duty"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: high, note: "Semi-finished copper (wire, rod)."}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: medium, note: "Refined copper duty 15% from 2027 and 30% from 2028 (CCRM-38)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: CCRM-38}
+      targeted_constraints: {value: [import_dependence, import_price_competition], confidence: medium, source: CCRM-38}
+      legal_form: {value: executive_action, confidence: high, source: CCRM-38}
+      materiality_price_wedge: {value: 0.5, confidence: high, source: CCRM-38}
+      coverage_band: {value: market_wide, confidence: high, source: CCRM-38}
+      owner: {value: "Commerce / CBP", confidence: high, source: CCRM-38}
+      bundle_design: {value: designed_bundle, confidence: low, source: CCRM-38, evidence: "Phased refined-copper duty gives smelters notice."}
+      exit_logic: {value: none, confidence: low, source: CCRM-38}
+    spillovers:
+      - {tech: Electric Grid, stage: Assembly, direction: negative, mechanism: "Raises input costs for transformer and cable makers.", source: analyst}
+      - {tech: Electric Grid, stage: Deployment, direction: negative, mechanism: "Raises the cost of grid build-out.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DLA-GOES-CONTRACT
+    country: USA
+    policy_name: "DLA five-year GOES supply contract with Cleveland-Cliffs (US$400M)"
+    source_database: neis_policy_evidence
+    source_ids: [UJ-019]
+    source_url: https://www.yieh.com/en/News/us-department-of-war-awards-400-million-electrical-steel-contract-to-cleveland-cliffs/161327
+    status: in_force
+    instrument_type_raw: "Government contract award"
+    instrument_archetype: government_procurement
+    stated_objectives: [security]
+    financial_value_usd: 4.0e+08
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: implicit, confidence: low, source: UJ-019}
+      targeted_constraints: {value: [demand_creation], confidence: medium, source: UJ-019}
+      legal_form: {value: binding_contract, confidence: medium, source: UJ-019}
+      duration_years: {value: 5, confidence: medium, source: UJ-019}
+      coverage_band: {value: firm_specific, confidence: high, source: UJ-017}
+      owner: {value: "Defense Logistics Agency", confidence: medium, source: UJ-019}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-DOE-IDP-GRID-MATERIALS
+    country: USA
+    policy_name: "DOE industrial demonstration grants to grid-material plants (Cleveland-Cliffs Butler Works electrical steel; Wieland copper recycling)"
+    source_database: gta_nipo
+    source_ids: [UJ-018]
+    nipo_ids: [134717, 134719]
+    announcement_date: 2024-03-25
+    status: awarded
+    instrument_type_raw: "Financial grants (DOE)"
+    instrument_archetype: capital_grant
+    stated_objectives: [security, competitiveness]
+    financial_value_usd: 3.45e+08
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: high, note: "Butler Works, the only US regular-GOES producer (USD 75m of a USD 170m project)."}
+      - {tech: Electric Grid, stage: Recovery, reach: direct, confidence: medium, note: "Wieland copper recycling (USD 270m)."}
+    evidence:
+      objective_statement: {value: implicit, confidence: medium, source: UJ-018}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: UJ-018}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      materiality_gap_coverage: {value: 0.44, confidence: low, source: UJ-018, evidence: "USD 75m of USD 170m for Butler Works; share of capex as the gap proxy."}
+      coverage_band: {value: majority, confidence: medium, source: UJ-017}
+      owner: {value: "US Department of Energy", confidence: high, source: UJ-018}
+      durability: {value: stable, confidence: low, source: UJ-018, evidence: "Survived federal review; on track for 2028 (unconfirmed)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-ADCVD-LPT-KOREA
+    country: USA
+    policy_name: "Anti-dumping order on large power transformers from Korea"
+    source_database: gta_nipo
+    nipo_ids: [105951]
+    status: in_force
+    instrument_type_raw: "Anti-dumping duty"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: high}
+    evidence:
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: regulation, confidence: high, source: "GTA NIPO"}
+      duration_years: {value: 5, confidence: medium, source: analyst}
+      coverage_band: {value: segment, confidence: medium, source: "GTA NIPO", evidence: "Korean origin; Korean makers are also building US plants (USKR-30, USKR-31)."}
+      owner: {value: "Commerce / USITC", confidence: high, source: "GTA NIPO"}
+      exit_logic: {value: sunset_or_review, confidence: high, source: analyst}
+    spillovers:
+      - {tech: Electric Grid, stage: Deployment, direction: negative, mechanism: "Raises transformer costs during a 30% supply deficit (UJ-016).", source: UJ-016}
+    analyst_notes: "Duty rate not in the repo."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-ADCVD-AL-WIRE-CABLE
+    country: USA
+    policy_name: "AD/CVD orders on aluminium wire and cable (China; extended to Korea and Vietnam)"
+    source_database: gta_nipo
+    nipo_ids: [157665, 106056, 105655]
+    status: in_force
+    instrument_type_raw: "Anti-dumping and anti-subsidy duties"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium}
+    evidence:
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: regulation, confidence: high, source: "GTA NIPO"}
+      duration_years: {value: 5, confidence: medium, source: analyst}
+      coverage_band: {value: segment, confidence: medium, source: "GTA NIPO"}
+      owner: {value: "Commerce / USITC", confidence: high, source: "GTA NIPO"}
+      exit_logic: {value: sunset_or_review, confidence: high, source: analyst}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-ARPAE-HVDC
+    country: USA
+    policy_name: "ARPA-E funding for HVDC technologies"
+    source_database: gta_nipo
+    nipo_ids: [140518]
+    announcement_date: 2024-11-07
+    status: awarded
+    instrument_type_raw: "Financial grant (ARPA-E)"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [competitiveness]
+    financial_value_usd: 3.8e+07
+    mappings:
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium}
+    evidence:
+      targeted_constraints: {value: [rd_underinvestment], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      owner: {value: ARPA-E, confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-STATE-COPPER-MINE
+    country: USA
+    policy_name: "Michigan funding for Highland Copper's Copperwood mine"
+    source_database: gta_nipo
+    nipo_ids: [137443]
+    announcement_date: 2024-03-26
+    status: awarded
+    instrument_type_raw: "Subnational grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    financial_value_usd: 5.0e+07
+    mappings:
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: high}
+    evidence:
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "State of Michigan", confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-GRIP
+    country: USA
+    policy_name: "Grid Resilience and Innovation Partnerships and grid resilience grants (Infrastructure Investment and Jobs Act)"
+    source_database: statute
+    source_ids: [BIL-40101, BIL-40103, BIL-40107]
+    announcement_date: 2021-11-15
+    status: awarded
+    instrument_type_raw: "Grants for grid projects"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    financial_value_usd: 1.05e+10
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: BIL-40101}
+      targeted_constraints: {value: [network_coordination], confidence: high, source: BIL-40101}
+      legal_form: {value: statute, confidence: high, source: BIL-40101}
+      duration_years: {value: 5, confidence: medium, source: BIL-40101, evidence: "FY2022-2026 appropriations (verify)."}
+      coverage_band: {value: segment, confidence: low, source: analyst}
+      owner: {value: "DOE Grid Deployment Office", confidence: high, source: BIL-40101}
+    spillovers: []
+    analyst_notes: "USD 10.5bn across the three programmes (statute; verify). Not in the repo's evidence; status of 2025-26 awards not verified."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-TFP
+    country: USA
+    policy_name: "Transmission Facilitation Program: DOE capacity contracts for new transmission lines"
+    source_database: statute
+    source_ids: [BIL-40106]
+    announcement_date: 2021-11-15
+    status: awarded
+    instrument_type_raw: "Anchor capacity contracts, loans and partnerships"
+    instrument_archetype: advance_market_commitment
+    stated_objectives: [deployment]
+    financial_value_usd: 2.5e+09
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: BIL-40106}
+      targeted_constraints: {value: [first_mover_coordination, demand_creation], confidence: high, source: BIL-40106, evidence: "DOE buys up to half of a new line's capacity as an anchor customer (verify)."}
+      legal_form: {value: statute, confidence: high, source: BIL-40106}
+      coverage_band: {value: firm_specific, confidence: medium, source: analyst, evidence: "A handful of lines."}
+      owner: {value: "DOE Grid Deployment Office", confidence: high, source: BIL-40106}
+      exit_logic: {value: scheduled_taper, confidence: low, source: BIL-40106, evidence: "Revolving fund: DOE resells capacity (verify)."}
+    spillovers: []
+    analyst_notes: "USD 2.5bn revolving fund (statute; verify). Not in the repo's evidence."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-FERC-1920
+    country: USA
+    policy_name: "FERC Order No. 1920: long-term regional transmission planning and cost allocation"
+    source_database: regulation
+    source_ids: [FERC-1920]
+    announcement_date: 2024-05-13
+    status: in_force
+    instrument_type_raw: "Market and planning rule"
+    instrument_archetype: market_design_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: FERC-1920}
+      targeted_constraints: {value: [market_design, network_coordination], confidence: high, source: FERC-1920}
+      legal_form: {value: regulation, confidence: high, source: FERC-1920}
+      materiality_stringency_band: {value: medium, confidence: low, source: analyst, evidence: "Requires 20-year scenario planning; outcomes depend on regional compliance (verify)."}
+      coverage_band: {value: market_wide, confidence: medium, source: FERC-1920}
+      owner: {value: "Federal Energy Regulatory Commission", confidence: high, source: FERC-1920}
+    spillovers: []
+    analyst_notes: "Not in the repo's evidence; compliance and litigation status not verified."
+    record_status: pilot_unreviewed

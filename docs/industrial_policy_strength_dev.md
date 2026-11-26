@@ -29,11 +29,17 @@ build: `docs/industrial_policy_strength_implementation_note.md`.
 ## Run
 
 ```
-Rscript scripts/44_build_industrial_policy_strength.R --check     # ontology + version lock only
-Rscript scripts/44_build_industrial_policy_strength.R             # score and export
+Rscript scripts/44_build_industrial_policy_strength.R --check                 # ontology + version lock only
+Rscript scripts/44_build_industrial_policy_strength.R --set us_pilot          # US pilot (default); writes the lab bundle
+Rscript scripts/44_build_industrial_policy_strength.R --set illustrative      # the 11 illustrative records; no bundle
 ```
 
-Environment: `OPSI_IPS_RECORDS`, `OPSI_IPS_CONTEXTS` (inputs; default the illustrative set) and
+Outputs go to `data/processed/industrial_policy/<set>/`; only the `us_pilot` set writes
+`dashboard/public/data/policy-strength/policy-strength.json`. The pilot's inputs and the NIPO screen are described in
+`data/reference/industrial_policy/us_pilot/README.md` (scripts `scripts/utils/ips_us_pilot_nipo_extract.R` and
+`ips_us_pilot_nipo_screen.py`).
+
+Environment: `OPSI_IPS_RECORDS`, `OPSI_IPS_CONTEXTS` (override the set's inputs) and
 `OPSI_IPS_NEED_TABLE` (a `strategic_position_tbl.csv` from scripts/26, to join AIB strategic need for the
 policy gap; without it the gap is blank). The script needs only `yaml` and `jsonlite`.
 

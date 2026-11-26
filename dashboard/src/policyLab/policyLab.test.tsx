@@ -59,7 +59,7 @@ describe.skipIf(!bundle)('lab views', () => {
   it('shows a cell: strength, coverage by constraint and the notice', () => {
     const cell = b.cells.find((c) => c.tech === 'Batteries' && c.stage === 'Assembly') ?? b.cells[0];
     at(`?view=cell&cell=${encodeURIComponent(cellKey(cell))}`);
-    expect(screen.getByTestId('lab-notice').textContent).toMatch(/Prototype/);
+    expect(screen.getByTestId('lab-notice').textContent).toMatch(/not authoritative/);
     expect(screen.getByTestId('cell-strength').textContent).toBe(String(Math.round(cell.summary.strength ?? NaN)));
     expect(screen.getByTestId('coverage-table').textContent).toContain(cell.coverage[0].label);
   });
