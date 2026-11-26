@@ -1,0 +1,84 @@
+policy_id,decision,record_id,reason
+49,excluded,,"Energy-efficiency, labelling or demand-side measure; not a supply-chain or deployment instrument for these cells"
+73,excluded,,"Energy-efficiency, labelling or demand-side measure; not a supply-chain or deployment instrument for these cells"
+269,excluded,,"Energy-efficiency, labelling or demand-side measure; not a supply-chain or deployment instrument for these cells"
+373,excluded,,"Energy-efficiency, labelling or demand-side measure; not a supply-chain or deployment instrument for these cells"
+531,excluded,,"Energy-efficiency, labelling or demand-side measure; not a supply-chain or deployment instrument for these cells"
+1108,excluded,,"Energy-efficiency, labelling or demand-side measure; not a supply-chain or deployment instrument for these cells"
+1402,excluded,,"Energy-efficiency, labelling or demand-side measure; not a supply-chain or deployment instrument for these cells"
+1830,programme,KOR-EV-CHARGING,
+1859,programme,KOR-EV-CHARGING,
+1957,programme,KOR-EV-TAX,
+2612,programme,KOR-RE-CERTIFICATION,
+2650,excluded,,"Old, ended or small programme (2009 import-tax cut, 2011 tax incentives, 1996 residential subsidy, ESS incentive weights ended 2020, rural RE100 demonstration; verify)"
+2720,excluded,,"Old, ended or small programme (2009 import-tax cut, 2011 tax incentives, 1996 residential subsidy, ESS incentive weights ended 2020, rural RE100 demonstration; verify)"
+2741,excluded,,"Umbrella renewable-energy statute; its instruments (RPS, certification) are recorded separately"
+2742,programme,KOR-RPS,
+2933,programme,KOR-PUBLIC-BUILDING-RE,
+2934,excluded,,"Old, ended or small programme (2009 import-tax cut, 2011 tax incentives, 1996 residential subsidy, ESS incentive weights ended 2020, rural RE100 demonstration; verify)"
+4060,programme,KOR-NET-METERING,
+4061,excluded,,"Strategy, plan, roadmap or vision implemented through instruments recorded elsewhere"
+4107,programme,KOR-EV-PURCHASE-SUBSIDY,
+4622,excluded,,"Energy-efficiency, labelling or demand-side measure; not a supply-chain or deployment instrument for these cells"
+4925,excluded,,"Energy-efficiency, labelling or demand-side measure; not a supply-chain or deployment instrument for these cells"
+4928,excluded,,"Energy-efficiency, labelling or demand-side measure; not a supply-chain or deployment instrument for these cells"
+5320,excluded,,"Strategy, plan, roadmap or vision implemented through instruments recorded elsewhere"
+6006,excluded,,"Strategy, plan, roadmap or vision implemented through instruments recorded elsewhere"
+6099,programme,KOR-COAL-PHASEDOWN,
+6117,programme,KOR-BASIC-PLAN-NUCLEAR,
+6235,excluded,,"Strategy, plan, roadmap or vision implemented through instruments recorded elsewhere"
+6236,excluded,,"Strategy, plan, roadmap or vision implemented through instruments recorded elsewhere"
+6237,excluded,,"Strategy, plan, roadmap or vision implemented through instruments recorded elsewhere"
+6381,programme,KOR-ECO-VEHICLE-MANDATE,
+6617,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+6692,programme,KOR-MINERALS-SUPPLY,
+6793,excluded,,"Strategy, plan, roadmap or vision implemented through instruments recorded elsewhere"
+6894,excluded,,"Strategy, plan, roadmap or vision implemented through instruments recorded elsewhere"
+6937,excluded,,"Strategy, plan, roadmap or vision implemented through instruments recorded elsewhere"
+7148,programme,KOR-H2-HUBS,
+7348,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+7637,excluded,,"Electricity tariff freeze; consumer price policy, not a cell instrument"
+8312,programme,KOR-MINE-REHAB,
+8325,programme,KOR-MINERALS-SUPPLY,
+8353,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8522,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8545,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8562,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8563,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8564,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8565,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8566,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8567,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8568,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8569,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8571,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8572,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8573,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8574,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8577,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8612,programme,KOR-EXPORT-FINANCE,
+8631,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8849,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8969,programme,KOR-EXPORT-FINANCE,
+9112,programme,KOR-WIND-SOLAR-AUCTIONS,
+9114,programme,KOR-TECH-PROTECTION-ACT,
+9308,excluded,,"Strategy, plan, roadmap or vision implemented through instruments recorded elsewhere"
+9309,programme,KOR-EV-PURCHASE-SUBSIDY,
+9349,excluded,,"Old, ended or small programme (2009 import-tax cut, 2011 tax incentives, 1996 residential subsidy, ESS incentive weights ended 2020, rural RE100 demonstration; verify)"
+9350,programme,KOR-H2-HUBS,
+9351,excluded,,"Old, ended or small programme (2009 import-tax cut, 2011 tax incentives, 1996 residential subsidy, ESS incentive weights ended 2020, rural RE100 demonstration; verify)"
+9818,excluded,,"Strategy, plan, roadmap or vision implemented through instruments recorded elsewhere"
+10181,programme,KOR-BATTERY-RECYCLING,
+10225,programme,KOR-OIL-STOCKPILE,
+10629,programme,KOR-BATTERY-POLICY-FINANCE,
+11100,programme,KOR-RPS,
+11656,programme,KOR-H2-BIDDING-MARKET,
+11673,programme,KOR-H2-BIDDING-MARKET,
+11862,programme,KOR-H2-HUBS,
+11978,programme,KOR-H2-BIDDING-MARKET,
+12090,programme,KOR-H2-BIDDING-MARKET,
+12193,excluded,,"Strategy, plan, roadmap or vision implemented through instruments recorded elsewhere"
+12208,excluded,,"Strategy, plan, roadmap or vision implemented through instruments recorded elsewhere"
+12228,programme,KOR-BASIC-PLAN-NUCLEAR,
+12257,programme,KOR-BASIC-PLAN-NUCLEAR,
+12343,programme,KOR-BASIC-PLAN-NUCLEAR,

@@ -1,0 +1,91 @@
+entry_id,decision,record_id,reason
+18648,programme,JPN-ADCVD-EMD,
+100106,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+104710,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+106349,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+114378,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+115007,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+115069,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+115154,programme,JPN-GI-AUTO,
+115155,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+115157,programme,JPN-GI-OFFSHORE-WIND,
+115237,programme,JPN-GI-PEROVSKITE,
+115901,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+117626,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+117717,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+119886,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+121317,programme,JPN-ECONSEC-BATTERY,
+122893,programme,JPN-ECONSEC-BATTERY,
+122903,programme,JPN-ECONSEC-BATTERY,
+122904,programme,JPN-ECONSEC-BATTERY,
+122906,programme,JPN-ECONSEC-BATTERY,
+122908,programme,JPN-ECONSEC-BATTERY,
+122909,programme,JPN-ECONSEC-BATTERY,
+122989,programme,JPN-ECONSEC-BATTERY,
+122997,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+122999,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+123002,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+123010,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+123023,excluded,,"Machine tools, industrial robots and gears; not one of the 11 technologies"
+123024,excluded,,"Machine tools, industrial robots and gears; not one of the 11 technologies"
+123026,excluded,,"Machine tools, industrial robots and gears; not one of the 11 technologies"
+129275,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+129406,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+130135,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+131431,excluded,,"Machine tools, industrial robots and gears; not one of the 11 technologies"
+131432,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+132224,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+133545,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+133548,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+133790,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+133799,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+134663,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+134754,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+134850,programme,JPN-JBIC-NEXI-ENERGY-EXPORTS,
+134864,programme,JPN-JBIC-NEXI-ENERGY-EXPORTS,
+136867,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+138191,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+139484,programme,JPN-ECONSEC-BATTERY,
+139486,programme,JPN-ECONSEC-BATTERY,
+139487,programme,JPN-ECONSEC-BATTERY,
+139983,programme,JPN-ECONSEC-BATTERY,
+142802,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+142806,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+142815,programme,JPN-ECONSEC-BATTERY,
+142825,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+142827,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+142831,programme,JPN-NUCLEAR-FUEL,
+142832,programme,JPN-ECONSEC-MINERALS,
+142833,programme,JPN-ECONSEC-MINERALS,
+142860,programme,JPN-ECONSEC-MINERALS,
+142862,programme,JPN-ECONSEC-MINERALS,
+142888,programme,JPN-STRATEGIC-BUFFER-LNG,
+142889,programme,JPN-STRATEGIC-BUFFER-LNG,
+143546,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+143870,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+144186,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+144206,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+145146,programme,JPN-ECONSEC-MINERALS,
+145147,programme,JPN-ECONSEC-MINERALS,
+146335,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+147895,programme,JPN-ECONSEC-MINERALS,
+147899,excluded,,"Semiconductor, power-semiconductor, wafer, equipment or electronics measure linked through shared HS codes (TSMC/JASM, Rapidus, Kioxia, Micron, SUMCO, ROHM/Toshiba, Renesas, Canon, Resonac, Toray, JX)"
+149698,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+151504,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+152302,excluded,,Budget listing; its programmes are recorded separately
+153218,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+153406,excluded,,"Not one of the 11 technologies (next-generation ships, CO2-to-plastics)"
+153410,programme,JPN-GI-HYDROGEN,
+153413,programme,JPN-GI-PEROVSKITE,
+153429,programme,JPN-GI-PEROVSKITE,
+153443,excluded,,"Not one of the 11 technologies (next-generation ships, CO2-to-plastics)"
+153449,programme,JPN-GI-PEROVSKITE,
+153902,programme,JPN-OIL-STOCKPILE,
+154381,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+154581,programme,JPN-OIL-STOCKPILE,
+155285,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+156180,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"
+158187,programme,JPN-ECONSEC-BATTERY,
+158284,programme,JPN-GI-PEROVSKITE,
+158452,programme,JPN-ECONSEC-MINERALS,
+160053,excluded,,"JBIC or DBJ loan for a Japanese firm's overseas operation or unrelated product; supports outward investment, not the domestic cell"

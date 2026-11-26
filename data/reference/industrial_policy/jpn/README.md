@@ -1,0 +1,14 @@
+# Japan inputs: 11 headline technologies x six stages (methodology 0.5.0; draft, unreviewed)
+
+| File | What it holds |
+|---|---|
+| `contexts.csv` | 66 cells: maturity call (of Japan's capability, not the technology), confidence, rationale, objectives from the AIB strategic choice (`strategic_position_tbl`). Where Japan has no domestic production (minerals, oil, gas, coal), the capability is overseas equity and offtake and is called mature. |
+| `records.yml` | 33 policy records from GTA NIPO, IEA PAMS and statute ("verify" marks facts not in the repo's evidence). |
+| `nipo_screen.csv` | All 90 Japan NIPO measures linked to these cells: 38 folded, 52 excluded (semiconductors, JBIC loans for overseas plants, machine tools). |
+| `pams_screen.csv` | All 76 IEA PAMS candidates: 22 folded, 54 excluded (strategies, partnerships, efficiency measures, superseded laws). |
+
+Rebuild the screens (extract with `OPSI_IPS_ISO3=JPN` / `OPSI_IPS_PAMS_COUNTRY=Japan` and the 11-technology `OPSI_IPS_TECHS`; see
+`../us_pilot/README.md`), then `python scripts/utils/ips_jpn_screen.py <nipo.csv> <pams.csv> data/reference/industrial_policy/jpn`.
+Score with `Rscript scripts/44_build_industrial_policy_strength.R --set jpn`; review pack `scripts/45_build_us_pilot_review_pack.R --set jpn --tag jpn`.
+
+Coverage is thinner than the US set (123 records after three passes), so cross-country comparisons are not yet like for like.

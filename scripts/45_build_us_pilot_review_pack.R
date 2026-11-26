@@ -11,7 +11,7 @@
 # and prints agreement by item (ips_compare_reviews).
 #
 # Usage:
-#   Rscript scripts/45_build_us_pilot_review_pack.R [--tag <label>]   (the tag is appended to the file name)
+#   Rscript scripts/45_build_us_pilot_review_pack.R [--set us_pilot|jpn|kor] [--tag <label>]   (the tag is appended to the file name)
 #   Rscript scripts/45_build_us_pilot_review_pack.R --import <filled.xlsx>
 
 repo_root <- local({
@@ -32,7 +32,9 @@ source(file.path(repo_root, "scripts", "utils", "industrial_policy_io.R"))
 ips_source_engine(repo_root)
 
 args <- commandArgs(trailingOnly = TRUE)
-out_dir <- file.path(repo_root, "data", "processed", "industrial_policy", "us_pilot")
+set_name <- if ("--set" %in% args) args[which(args == "--set") + 1L] else "us_pilot"
+if (!grepl("^[a-z0-9_]+$", set_name)) stop("--set must be a set folder name (us_pilot, jpn, kor, ...)")
+out_dir <- file.path(repo_root, "data", "processed", "industrial_policy", set_name)
 res <- readRDS(file.path(out_dir, "results.rds"))
 version <- res$methodology_version
 REVIEW_STATUS_DEFAULT <- "unreviewed"

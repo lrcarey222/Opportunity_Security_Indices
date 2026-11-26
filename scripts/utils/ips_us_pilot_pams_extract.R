@@ -6,12 +6,13 @@
 # Inputs (environment): OPSI_PAMS_POLICY_OUTPUTS  policy_outputs.rds (scripts/10 output; component policy_clean)
 #                       OPSI_PAMS_CANDIDATES_OUT  output CSV
 #                       OPSI_IPS_TECHS            optional; semicolon-separated technologies (default "Batteries;Solar;Electric Grid")
+#                       OPSI_IPS_PAMS_COUNTRY     optional; PAMS country name (default "United States"; e.g. "Japan", "Korea")
 # Usage: Rscript scripts/utils/ips_us_pilot_pams_extract.R
 
 suppressMessages(library(dplyr))
 need <- function(v) { x <- Sys.getenv(v); if (!nzchar(x)) stop(v, " is not set"); x }
 po <- readRDS(need("OPSI_PAMS_POLICY_OUTPUTS")); out <- need("OPSI_PAMS_CANDIDATES_OUT")
-us <- po$policy_clean %>% filter(country == "United States", status_norm == "In force")
+us <- po$policy_clean %>% filter(country == Sys.getenv("OPSI_IPS_PAMS_COUNTRY", "United States"), status_norm == "In force")
 techs <- strsplit(Sys.getenv("OPSI_IPS_TECHS", "Batteries;Solar;Electric Grid"), ";", fixed = TRUE)[[1]]
 tagged <- us %>% filter(tech %in% techs, supply_chain == "Deployment", !tech_crosscut, !sc_crosscut) %>%
   group_by(policy_id) %>% summarise(tagged_cells = paste(sort(unique(paste(tech, "Deployment", sep = "|"))), collapse = "; "), .groups = "drop")

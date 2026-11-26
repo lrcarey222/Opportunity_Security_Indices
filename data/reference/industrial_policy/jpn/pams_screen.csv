@@ -1,0 +1,77 @@
+policy_id,decision,record_id,reason
+64,excluded,,"Energy-efficiency or energy-management measure; demand-side, not a supply-chain or deployment instrument for these cells"
+167,excluded,,"Old, superseded or ended programme (RPS law replaced by the FIT in 2012, 1997 new-energy law, 2003 operator support, 1995 wind field tests, green investment tax)"
+177,excluded,,"Energy-efficiency or energy-management measure; demand-side, not a supply-chain or deployment instrument for these cells"
+246,excluded,,"Energy-efficiency or energy-management measure; demand-side, not a supply-chain or deployment instrument for these cells"
+389,excluded,,"Energy-efficiency or energy-management measure; demand-side, not a supply-chain or deployment instrument for these cells"
+579,excluded,,"Energy-efficiency or energy-management measure; demand-side, not a supply-chain or deployment instrument for these cells"
+601,excluded,,"Energy-efficiency or energy-management measure; demand-side, not a supply-chain or deployment instrument for these cells"
+891,excluded,,"Energy-efficiency or energy-management measure; demand-side, not a supply-chain or deployment instrument for these cells"
+931,excluded,,"Energy-efficiency or energy-management measure; demand-side, not a supply-chain or deployment instrument for these cells"
+967,excluded,,"Energy-efficiency or energy-management measure; demand-side, not a supply-chain or deployment instrument for these cells"
+1056,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+1072,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+1251,excluded,,"Energy-efficiency or energy-management measure; demand-side, not a supply-chain or deployment instrument for these cells"
+1286,programme,JPN-ECO-CAR-TAX,
+1460,excluded,,"Energy-efficiency or energy-management measure; demand-side, not a supply-chain or deployment instrument for these cells"
+1766,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+1831,programme,JPN-EV-CHARGING,
+1919,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+2369,excluded,,"Old, superseded or ended programme (RPS law replaced by the FIT in 2012, 1997 new-energy law, 2003 operator support, 1995 wind field tests, green investment tax)"
+2370,excluded,,"Old, superseded or ended programme (RPS law replaced by the FIT in 2012, 1997 new-energy law, 2003 operator support, 1995 wind field tests, green investment tax)"
+2372,excluded,,"Old, superseded or ended programme (RPS law replaced by the FIT in 2012, 1997 new-energy law, 2003 operator support, 1995 wind field tests, green investment tax)"
+2472,excluded,,"Old, superseded or ended programme (RPS law replaced by the FIT in 2012, 1997 new-energy law, 2003 operator support, 1995 wind field tests, green investment tax)"
+2570,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+2996,programme,JPN-FIT-FIP,
+3427,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+3436,excluded,,"Old, superseded or ended programme (RPS law replaced by the FIT in 2012, 1997 new-energy law, 2003 operator support, 1995 wind field tests, green investment tax)"
+4056,programme,JPN-OFFSHORE-WIND-ACT,
+4469,excluded,,"Energy-efficiency or energy-management measure; demand-side, not a supply-chain or deployment instrument for these cells"
+4643,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+5022,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+5389,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+5734,programme,JPN-JOGMEC-MINERALS,
+5735,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+6091,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+6205,excluded,,"Umbrella policy, fund or budget; its instruments are recorded separately (GX policy, FY2024 budget, Green Innovation Fund)"
+6285,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+6390,programme,JPN-GI-HYDROGEN,
+6550,programme,JPN-FIT-FIP,
+6586,programme,JPN-ECO-CAR-TAX,
+6702,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+6790,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+6791,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+6874,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+7348,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+7516,excluded,,Consumer fuel-price subsidy paid through wholesalers; the gasoline subsidy ended with the provisional tax rate at end-2025 (verify)
+7767,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8011,excluded,,"Umbrella policy, fund or budget; its instruments are recorded separately (GX policy, FY2024 budget, Green Innovation Fund)"
+8059,excluded,,Carbon capture and storage; not one of the 11 technologies
+8125,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+8166,excluded,,"Energy-efficiency or energy-management measure; demand-side, not a supply-chain or deployment instrument for these cells"
+8522,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8558,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8559,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8906,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8909,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9330,programme,JPN-ECONSEC-BATTERY,
+9522,programme,JPN-GX-RE-SUPPLY-CHAIN,
+9531,programme,JPN-GI-OFFSHORE-WIND,
+9532,programme,JPN-GI-PEROVSKITE,
+9535,excluded,,Carbon capture and storage; not one of the 11 technologies
+9536,programme,JPN-GX-POWER-SUPPLY-ACT,
+9539,programme,JPN-GI-AUTO,
+9542,excluded,,"Umbrella policy, fund or budget; its instruments are recorded separately (GX policy, FY2024 budget, Green Innovation Fund)"
+10140,programme,JPN-JOGMEC-MINERALS,
+10327,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+10638,programme,JPN-OIL-STOCKPILE,
+10943,excluded,,Gas utility regulation; not aimed at a constraint in the gas profiles
+11137,programme,JPN-EV-CHARGING,
+11428,programme,JPN-H2-CFD,
+11621,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+11645,programme,JPN-H2-HUB-INFRA,
+11672,programme,JPN-LTDA,
+11855,programme,JPN-LTDA,
+11949,programme,JPN-H2-CFD,
+12232,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+12364,excluded,,"Prefectural pilot exchange; a trial, not an instrument"

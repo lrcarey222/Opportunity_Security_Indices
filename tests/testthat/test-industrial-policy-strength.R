@@ -356,6 +356,26 @@ test_that("the US records, contexts and NIPO and PAMS screens are consistent", {
   expect_true(all(vapply(cells, function(x) x$summary$strength >= 0 && x$summary$strength <= 100, logical(1))))
 })
 
+test_that("the Japan and Korea sets are complete and consistent with their screens", {
+  for (set in c("jpn", "kor")) {
+    d <- file.path(ipt_root(), "data", "reference", "industrial_policy", set)
+    recs <- ips_read_records(file.path(d, "records.yml"), onto)
+    ctxs <- ips_read_contexts(file.path(d, "contexts.csv"), onto)
+    expect_equal(length(ctxs), 66)
+    expect_setequal(unique(vapply(ctxs, `[[`, character(1), "country")), toupper(set))
+    expect_true(all(vapply(recs, function(r) identical(r$country, toupper(set)), logical(1))))
+    for (sc in list(c("nipo_screen.csv", "entry_id", "nipo_ids"), c("pams_screen.csv", "policy_id", "pams_ids"))) {
+      x <- utils::read.csv(file.path(d, sc[1]), stringsAsFactors = FALSE, colClasses = "character")
+      expect_true(all(x$decision %in% c("programme", "excluded")))
+      expect_true(all(nzchar(x$reason[x$decision == "excluded"])))
+      expect_true(all(x$record_id[x$decision == "programme"] %in% names(recs)))
+      expect_setequal(unique(unlist(lapply(recs, `[[`, sc[3]))), x[[sc[2]]][x$decision == "programme"])
+    }
+    cells <- lapply(ctxs, ips_score_cell, records = recs, onto = onto)
+    expect_true(all(vapply(cells, function(x) x$summary$strength >= 0 && x$summary$strength <= 100, logical(1))))
+  }
+})
+
 test_that("the review sample is deterministic and keeps cells, top contributors and capped scores", {
   need <- ipt_need(high_capital_cost = 0.5, demand_creation = 0.5)
   c1 <- ips_score_cell(ipt_ctx("Batteries", "Refining", "foak", need),

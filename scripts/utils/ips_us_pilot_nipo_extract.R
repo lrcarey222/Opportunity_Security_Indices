@@ -7,6 +7,7 @@
 #   OPSI_NIPO_RAW            the GTA NIPO extract the layer was built from (e.g. "GTA NIPO - October 2026.xlsx")
 #   OPSI_NIPO_TITLES_OUT     output CSV
 #   OPSI_IPS_TECHS           optional; semicolon-separated technologies (default the pilot three: "Batteries;Solar;Electric Grid")
+#   OPSI_IPS_ISO3            optional; the implementing country (default USA)
 # Usage: Rscript scripts/utils/ips_us_pilot_nipo_extract.R
 
 suppressMessages(library(dplyr))
@@ -16,7 +17,8 @@ techs <- strsplit(Sys.getenv("OPSI_IPS_TECHS", "Batteries;Solar;Electric Grid"),
 
 m <- readRDS(file.path(pd, "nipo_stage_measures_tbl.rds"))
 l <- readRDS(file.path(pd, "nipo_stage_links_tbl.rds"))
-ua <- m %>% filter(iso3 == "USA", counted, active_at_as_of)
+iso <- Sys.getenv("OPSI_IPS_ISO3", "USA")
+ua <- m %>% filter(iso3 == iso, counted, active_at_as_of)
 lk <- l %>% semi_join(ua, by = "intervention_id") %>% filter(tech %in% techs)
 raw <- readxl::read_excel(raw_path)
 raw <- raw[raw$`Entry ID` %in% unique(lk$intervention_id), ]
@@ -28,4 +30,4 @@ o <- raw[order(raw$`GTA Intervention Type`, raw$Title),
          c("Entry ID", "State Act ID", "GTA Intervention Type", "Level of Government Implementation", "Title",
            "Size of Subsidy (USD Million)", "cells")]
 utils::write.csv(o, out, row.names = FALSE)
-message(nrow(o), " US NIPO measures linked to ", paste(techs, collapse = ", "), " -> ", out)
+message(nrow(o), " ", iso, " NIPO measures linked to ", paste(techs, collapse = ", "), " -> ", out)

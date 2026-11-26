@@ -1,0 +1,59 @@
+entry_id,decision,record_id,reason
+19108,excluded,,"Tax relief on imported fuels; consumer price relief, not a cell instrument"
+68286,excluded,,General tariff schedule or rate change; not a targeted measure
+68390,excluded,,General tariff schedule or rate change; not a targeted measure
+99672,programme,KOR-EXPORT-FINANCE,
+107562,programme,KOR-BATTERY-POLICY-FINANCE,
+108510,programme,KOR-MINERALS-SUPPLY,
+108578,excluded,,"Finance for Korean firms' overseas plants or the outward US investment fund; supports outward investment, not the domestic cell"
+108872,excluded,,Purpose not specific to a cell (industrial carbon-reduction R&D; carbon-neutral transition loan to an energy holding company)
+109230,excluded,,"Finance for Korean firms' overseas plants or the outward US investment fund; supports outward investment, not the domestic cell"
+111135,excluded,,General tariff schedule or rate change; not a targeted measure
+113928,excluded,,"Finance for Korean firms' overseas plants or the outward US investment fund; supports outward investment, not the domestic cell"
+117508,excluded,,"Finance for Korean firms' overseas plants or the outward US investment fund; supports outward investment, not the domestic cell"
+117509,excluded,,"Finance for Korean firms' overseas plants or the outward US investment fund; supports outward investment, not the domestic cell"
+117563,programme,KOR-EXPORT-FINANCE,
+117625,programme,KOR-BATTERY-POLICY-FINANCE,
+119418,excluded,,Purpose not specific to a cell (industrial carbon-reduction R&D; carbon-neutral transition loan to an energy holding company)
+121947,programme,KOR-EXPORT-FINANCE,
+121950,programme,KOR-EXPORT-FINANCE,
+122136,excluded,,"Finance for Korean firms' overseas plants or the outward US investment fund; supports outward investment, not the domestic cell"
+129997,programme,KOR-NUCLEAR-ECOSYSTEM,
+130126,excluded,,"Finance for Korean firms' overseas plants or the outward US investment fund; supports outward investment, not the domestic cell"
+132227,programme,KOR-BATTERY-RDD,
+135459,programme,KOR-FUTURE-ENERGY-FUND,
+135469,excluded,,"Semiconductor, AI, display or electronics measure linked through shared HS codes"
+136735,excluded,,"Semiconductor, AI, display or electronics measure linked through shared HS codes"
+136736,excluded,,"Semiconductor, AI, display or electronics measure linked through shared HS codes"
+136740,excluded,,"Semiconductor, AI, display or electronics measure linked through shared HS codes"
+137470,programme,KOR-EXPORT-FINANCE,
+137471,programme,KOR-EXPORT-FINANCE,
+137472,programme,KOR-EXPORT-FINANCE,
+138314,programme,KOR-EXPORT-FINANCE,
+140177,excluded,,"Finance for Korean firms' overseas plants or the outward US investment fund; supports outward investment, not the domestic cell"
+144135,programme,KOR-STRATEGIC-TECH-TAX-CREDIT,
+144137,programme,KOR-STRATEGIC-TECH-TAX-CREDIT,
+144159,excluded,,"Finance for Korean firms' overseas plants or the outward US investment fund; supports outward investment, not the domestic cell"
+144558,excluded,,"Semiconductor, AI, display or electronics measure linked through shared HS codes"
+144560,excluded,,"Semiconductor, AI, display or electronics measure linked through shared HS codes"
+146464,programme,KOR-EXPORT-FINANCE,
+148903,excluded,,"Semiconductor, AI, display or electronics measure linked through shared HS codes"
+151336,excluded,,"Semiconductor, AI, display or electronics measure linked through shared HS codes"
+152096,excluded,,General tariff schedule or rate change; not a targeted measure
+153810,programme,KOR-FUEL-EXPORT-RESTRICTIONS,
+153896,excluded,,"Finance for Korean firms' overseas plants or the outward US investment fund; supports outward investment, not the domestic cell"
+153897,excluded,,"Finance for Korean firms' overseas plants or the outward US investment fund; supports outward investment, not the domestic cell"
+153898,excluded,,"Finance for Korean firms' overseas plants or the outward US investment fund; supports outward investment, not the domestic cell"
+153994,programme,KOR-POLICY-BANK-CABLES,
+153995,programme,KOR-POLICY-BANK-CABLES,
+154127,programme,KOR-FUEL-EXPORT-RESTRICTIONS,
+154309,programme,KOR-EXPORT-FINANCE,
+154577,programme,KOR-KNOC-UPSTREAM,
+154588,programme,KOR-KNOC-UPSTREAM,
+154980,programme,KOR-NATIONAL-GROWTH-FUND,
+156265,programme,KOR-EXPORT-FINANCE,
+156898,programme,KOR-NATIONAL-GROWTH-FUND,
+158882,programme,KOR-EXPORT-FINANCE,
+158987,excluded,,"Finance for Korean firms' overseas plants or the outward US investment fund; supports outward investment, not the domestic cell"
+159431,programme,KOR-NATIONAL-GROWTH-FUND,
+159433,programme,KOR-NATIONAL-GROWTH-FUND,

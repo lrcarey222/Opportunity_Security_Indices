@@ -14,8 +14,10 @@
 # bundle, so the committed bundle is always the US pilot).
 #
 # Usage:
-#   Rscript scripts/44_build_industrial_policy_strength.R [--set us_pilot|illustrative] [--check]
+#   Rscript scripts/44_build_industrial_policy_strength.R [--set us_pilot|jpn|kor|<folder>|illustrative] [--check]
 #     --set     us_pilot (default): data/reference/industrial_policy/us_pilot/{records.yml,contexts.csv}
+#               jpn, kor or any other folder of data/reference/industrial_policy holding records.yml and contexts.csv
+#               (one country set each)
 #               illustrative: data/reference/industrial_policy/illustrative_{records.yml,contexts.csv}
 #     --check   validate the ontology and version lock only; write nothing
 # Environment:
@@ -43,7 +45,7 @@ for (p in c("yaml", "jsonlite")) if (!requireNamespace(p, quietly = TRUE)) stop(
 args <- commandArgs(trailingOnly = TRUE)
 check_only <- "--check" %in% args
 set_name <- if ("--set" %in% args) args[which(args == "--set") + 1L] else "us_pilot"
-if (!set_name %in% c("us_pilot", "illustrative")) stop("--set must be us_pilot or illustrative")
+if (!grepl("^[a-z0-9_]+$", set_name)) stop("--set must be a lower-case folder name (us_pilot, jpn, kor, ...) or illustrative")
 
 source(file.path(repo_root, "scripts", "utils", "industrial_policy_io.R"))
 ips_source_engine(repo_root)
@@ -57,8 +59,9 @@ if (check_only) quit(save = "no", status = 0)
 
 env_or <- function(var, default) { v <- Sys.getenv(var); if (nzchar(v)) v else default }
 ref <- file.path(repo_root, "data", "reference", "industrial_policy")
-set_paths <- if (set_name == "us_pilot") file.path(ref, "us_pilot", c("records.yml", "contexts.csv")) else
-  file.path(ref, c("illustrative_records.yml", "illustrative_contexts.csv"))
+set_paths <- if (set_name == "illustrative") file.path(ref, c("illustrative_records.yml", "illustrative_contexts.csv")) else
+  file.path(ref, set_name, c("records.yml", "contexts.csv"))
+if (!all(file.exists(set_paths)) && !nzchar(Sys.getenv("OPSI_IPS_RECORDS"))) stop("Set '", set_name, "' has no records.yml and contexts.csv in ", ref)
 rec_path <- env_or("OPSI_IPS_RECORDS", set_paths[1])
 ctx_path <- env_or("OPSI_IPS_CONTEXTS", set_paths[2])
 need_tbl <- ips_read_aib_need(Sys.getenv("OPSI_IPS_NEED_TABLE"))
