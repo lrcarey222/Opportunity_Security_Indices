@@ -113,7 +113,7 @@ ips_read_contexts <- function(path, onto, need_table = NULL) {
          maturity_confidence = r$maturity_confidence, maturity_rationale = r$maturity_rationale,
          competitive_position = as.character(r$competitive_position), position_source = as.character(r$position_source),
          position_ratio = suppressWarnings(as.numeric(r$position_ratio)),
-         demand_base = as.character(r$demand_base),
+         demand_base = as.character(r$demand_base), aib_choice = if (is.null(r$aib_choice)) NA_character_ else as.character(r$aib_choice),
          objectives = ips_split(r$objectives),
          need = ips_adjust_need_for_demand(ips_need_vector(onto, r$tech, r$stage, r$country), as.character(r$demand_base), r$stage,
                                            onto$methodology$demand_base,

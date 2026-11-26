@@ -1,4 +1,4 @@
-# Japan inputs: 11 headline technologies x six stages (methodology 0.7.0; draft, unreviewed)
+# Japan inputs: 11 headline technologies x six stages (methodology 0.8.0; draft, unreviewed)
 
 | File | What it holds |
 |---|---|

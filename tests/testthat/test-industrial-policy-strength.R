@@ -457,6 +457,23 @@ test_that("an established demand base moves the gateway off demand creation and 
   expect_true(lag$gateway[lag$constraint_id == "import_price_competition"])
 })
 
+test_that("the competitiveness gap separates cells that need no support from cells that need it but lack it", {
+  g <- function(s, pos, ch, st = "Assembly") ips_competitiveness_gap(s, pos, ch, st, onto)
+  lag <- g(10, "lagging", "catch_up")
+  expect_equal(lag$required_strength, 70)
+  expect_equal(lag$competitiveness_gap, 60)
+  expect_equal(lag$competitiveness_class, "needed_missing")
+  expect_equal(g(10, "leader", "preserve")$competitiveness_class, "not_needed")       # competitive already
+  expect_equal(g(5, "lagging", "watch")$competitiveness_class, "not_needed")          # not a domestic-production aim
+  expect_equal(g(80, "leader", "preserve")$competitiveness_class, "beyond_need")
+  expect_equal(g(50, "lagging", "catch_up")$competitiveness_class, "partly_met")
+  expect_equal(g(65, "lagging", "catch_up")$competitiveness_class, "met")
+  expect_equal(g(10, "lagging", "catch_up", "Deployment")$competitiveness_class, "not_assessed")
+  expect_equal(g(10, NA, "catch_up")$competitiveness_class, "not_assessed")
+  expect_equal(g(NA, "absent", NA)$required_strength, 85 * 0.3)                      # no records = strength 0; unknown intent 0.3
+  expect_equal(g(60, "lagging", "secure")$competitiveness_class, "security_led")   # security support is not over-support
+})
+
 test_that("the review sample is deterministic and keeps cells, top contributors and capped scores", {
   need <- ipt_need(high_capital_cost = 0.5, demand_creation = 0.5)
   c1 <- ips_score_cell(ipt_ctx("Batteries", "Refining", "foak", need),

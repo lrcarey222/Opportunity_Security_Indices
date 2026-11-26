@@ -78,6 +78,13 @@ should be global competitiveness"):
   NEIS-accepted pilot technologies: Electric Grid producing cells are established (utility backlogs) and Batteries
   partial. Reviewers should confirm the calls in each `contexts.csv` (`demand_base`, `demand_base_rationale`).
 
+## I. Methodology 0.8.0 proposal (2026-11-26), awaiting NEIS review
+
+- I1. Competitiveness gap beside the AIB policy gap, raised by the project lead: required strength by competitive
+  position (leader 25, contender 45, lagging 70, absent 85, declining 15) x intent from the AIB choice (catch up /
+  preserve / accelerate 1.0; secure, partner, watch, not assessed 0.3); classes security-led / beyond need / not
+  needed / needed but missing / partly met / roughly met. Calibrate the levels against known catch-up packages.
+
 ## NEIS answers (2026-11-25), applied in methodology 0.3.0
 
 | Items | Answer | Applied as |

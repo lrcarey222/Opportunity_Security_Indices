@@ -77,7 +77,11 @@ export interface CellResult {
     gateway_capped?: boolean; pillars?: { pillar: string; label: string; max: number; value: number | null }[];
     completeness?: number | null; confidence?: Confidence; display_status: string; n_records?: number; methodology_version?: string;
   };
-  gap: { need: number | null; need_normalised: number | null; strength: number | null; gap: number | null; quadrant: string | null; quadrant_label: string | null };
+  gap: {
+    need: number | null; need_normalised: number | null; strength: number | null; gap: number | null; quadrant: string | null; quadrant_label: string | null;
+    required_strength?: number | null; competitiveness_gap?: number | null; competitiveness_excess?: number | null;
+    competitiveness_class?: string | null; competitiveness_label?: string | null;
+  };
   policy_scores: PolicyScore[];
   effectiveness: { metric_id: string; family: string; label: string; status: string; candidate_source: string }[];
 }

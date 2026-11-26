@@ -64,6 +64,12 @@ export function CellArchitecture({ cell, records, policyHref }: { cell: CellResu
       <Section title="Policy gap" note="Gap = strategic need (AIB) × (1 − strength / 100). Need comes from the AIB analysis; this module never computes it.">
         <p className="text-sm text-paper-dim" data-testid="cell-gap">
           Need {fmt(cell.gap.need, 2)} · gap {fmt(cell.gap.gap, 2)} · {cell.gap.quadrant_label ?? 'need not joined for this cell'}
+          {cell.gap.required_strength != null && (
+            <>
+              {' '}· competitiveness: needs about {fmt(cell.gap.required_strength, 0)}, gap {fmt(cell.gap.competitiveness_gap, 0)} ·{' '}
+              {cell.gap.competitiveness_label}
+            </>
+          )}
         </p>
       </Section>
 

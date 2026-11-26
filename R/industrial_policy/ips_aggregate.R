@@ -41,6 +41,29 @@ ips_policy_gap <- function(need, strength, onto) {
              quadrant = quad, quadrant_label = unname(ifelse(is.na(quad), NA_character_, labels[quad])), stringsAsFactors = FALSE)
 }
 
+# Competitiveness gap (methodology competitiveness_gap, since 0.8.0): the strength a producing cell would need to be
+# globally competitive, from its competitive position and the AIB strategic choice, against the strength it has.
+# A cell with no policy records has strength 0 here. Returns one row.
+ips_competitiveness_gap <- function(strength, position, choice, stage, onto) {
+  cg <- onto$methodology$competitiveness_gap
+  na_row <- function() data.frame(required_strength = NA_real_, competitiveness_gap = NA_real_, competitiveness_excess = NA_real_,
+                                  competitiveness_class = "not_assessed", competitiveness_label = cg$classes$not_assessed,
+                                  stringsAsFactors = FALSE)
+  if (is.null(cg) || is.null(position) || is.na(position) || !nzchar(position) || !stage %in% unlist(cg$stages)) return(na_row())
+  base <- cg$required_by_position[[position]]
+  if (is.null(base)) return(na_row())
+  ch <- if (is.null(choice) || is.na(choice) || !nzchar(choice)) "not_assessed" else choice
+  k <- cg$intent_by_choice[[ch]]; if (is.null(k)) k <- cg$intent_by_choice$not_assessed
+  req <- as.numeric(base) * as.numeric(k)
+  s <- if (is.null(strength) || is.na(strength)) 0 else as.numeric(strength)
+  gap <- max(0, req - s); exc <- s - req; th <- cg$thresholds
+  over <- if (ch %in% unlist(cg$security_choices)) "security_led" else "beyond_need"
+  cls <- if (exc >= as.numeric(th$beyond_need_excess_min)) over else if (req < as.numeric(th$not_needed_required_max)) "not_needed" else
+    if (gap >= as.numeric(th$missing_gap_min)) "needed_missing" else if (gap >= as.numeric(th$partly_gap_min)) "partly_met" else "met"
+  data.frame(required_strength = req, competitiveness_gap = gap, competitiveness_excess = exc, competitiveness_class = cls,
+             competitiveness_label = cg$classes[[cls]], stringsAsFactors = FALSE)
+}
+
 # The records that reach a cell (same country; the cell among their mappings).
 ips_cell_records <- function(records, ctx) {
   Filter(function(r) r$country == ctx$country && any(r$mappings$tech == ctx$tech & r$mappings$stage == ctx$stage), records)
@@ -91,7 +114,7 @@ ips_score_cell <- function(ctx, records, onto) {
   key <- list(country = ctx$country, tech = ctx$tech, stage = ctx$stage, maturity = ctx$maturity,
               maturity_confidence = ctx$maturity_confidence, objectives = ctx$objectives,
               competitive_position = ips_cell_position(ctx, onto), position_ratio = ctx$position_ratio %||% NA_real_,
-              demand_base = ctx$demand_base %||% NA_character_)
+              demand_base = ctx$demand_base %||% NA_character_, aib_choice = ctx$aib_choice %||% NA_character_)
 
   # spillovers onto this cell from any record of the same country
   spill <- do.call(rbind, c(list(data.frame(policy_id = character(), direction = character(), mechanism = character(), stringsAsFactors = FALSE)),
@@ -103,7 +126,8 @@ ips_score_cell <- function(ctx, records, onto) {
   if (is.null(need) || nrow(need) == 0) {
     return(list(cell = key, status = "no_need_profile", need = need, policy_scores = scores, coverage = NULL, contributions = NULL,
                 summary = list(strength = NA_real_, display_status = "no_need_profile"), flags = NULL, spillovers_in = spill,
-                gap = ips_policy_gap(ctx$strategic_need %||% NA_real_, NA_real_, onto)))
+                gap = cbind(ips_policy_gap(ctx$strategic_need %||% NA_real_, NA_real_, onto),
+                            ips_competitiveness_gap(0, ips_cell_position(ctx, onto), ctx$aib_choice %||% NA_character_, ctx$stage, onto))))
   }
 
   contrib <- if (length(recs)) do.call(rbind, Map(function(r, s) ips_contribution_rows(r, s, need, onto), recs, scores)) else
@@ -230,7 +254,8 @@ ips_score_cell <- function(ctx, records, onto) {
     summary = list(strength = s_obs, strength_lower = s_lo, strength_upper = s_hi, strength_before_gateway_cap = pre_gate,
                    gateway_capped = gate_hit, pillars = pillar_summary, completeness = comp, confidence = confidence,
                    display_status = display, n_records = length(scores), methodology_version = m$methodology_version),
-    gap = ips_policy_gap(if (is.null(ctx$strategic_need)) NA_real_ else ctx$strategic_need, s_obs, onto),
+    gap = cbind(ips_policy_gap(if (is.null(ctx$strategic_need)) NA_real_ else ctx$strategic_need, s_obs, onto),
+                ips_competitiveness_gap(s_obs, ips_cell_position(ctx, onto), ctx$aib_choice %||% NA_character_, ctx$stage, onto)),
     effectiveness = ips_effectiveness_placeholder(onto)
   )
 }
@@ -244,6 +269,9 @@ ips_cell_summary_row <- function(cell) {
              gateway_capped = isTRUE(s$gateway_capped), n_records = s$n_records %||% 0L, completeness = s$completeness %||% NA_real_,
              confidence = s$confidence %||% NA_character_, display_status = s$display_status,
              need = cell$gap$need, gap = cell$gap$gap, quadrant = cell$gap$quadrant,
+             aib_choice = cell$cell$aib_choice %||% NA_character_, required_strength = cell$gap$required_strength %||% NA_real_,
+             competitiveness_gap = cell$gap$competitiveness_gap %||% NA_real_,
+             competitiveness_class = cell$gap$competitiveness_class %||% NA_character_,
              methodology_version = s$methodology_version %||% NA_character_, stringsAsFactors = FALSE)
 }
 

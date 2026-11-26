@@ -8,7 +8,7 @@
 # methodology version: bump `methodology_version` below for an analytical change, then record it.
 # Historical outputs stay reproducible by checking out the commit of their version.
 
-methodology_version: "0.7.0"
+methodology_version: "0.8.0"
 
 # ---- The 100-point policy score: three pillars, thirteen sub-scores --------------------------------------
 # `evidence` names the record fields (or context fields) a sub-score reads. `rule` names the function in
@@ -254,6 +254,34 @@ aggregation:
 # ---- Policy gap -----------------------------------------------------------------------------------------------
 # gap = need_norm x (1 - strength / 100). Strategic need is the AIB need on its own scale (supply_chain_need
 # and deployment_need are 0-1), normalised with need_scale; this module never computes need itself.
+# ---- Competitiveness gap (since 0.8.0) ------------------------------------------------------------------------
+# The policy gap above weighs strength against AIB strategic need (import exposure, supplier risk). The
+# competitiveness gap weighs it against what being globally competitive would take, so a weak cell can be read as
+# "not needed" (already competitive, or not a domestic-production aim) or "needed but missing". For producing cells
+# with a competitive position:
+#   required strength = required_by_position[position] x intent_by_choice[AIB strategic choice]
+#   competitiveness gap = max(0, required - strength); excess = strength - required
+# Security cells (AIB choice secure or partner) aim at supply security, which the AIB policy gap measures, not at
+# domestic competitiveness: their intent is low and support above the requirement is classed security_led.
+# Classes, checked in order: security_led / beyond_need (excess >= beyond_need_excess_min), not_needed (required <
+# not_needed_required_max), needed_missing (gap >= missing_gap_min), partly_met (gap >= partly_gap_min), met.
+# The required levels are normative starting points for NEIS to calibrate (for example against the measured
+# strength of packages that achieved catch-up).
+competitiveness_gap:
+  stages: [Extraction, Refining, Components, Assembly]
+  required_by_position: {leader: 25, contender: 45, lagging: 70, absent: 85, declining: 15}
+  intent_by_choice: {catch_up: 1.0, preserve: 1.0, accelerate: 1.0, secure: 0.3, partner: 0.3, watch: 0.3, not_assessed: 0.3}
+  security_choices: [secure, partner]
+  thresholds: {beyond_need_excess_min: 20, not_needed_required_max: 35, missing_gap_min: 30, partly_gap_min: 10}
+  classes:
+    beyond_need: "Support beyond what competitiveness requires"
+    security_led: "Support beyond the competitiveness need, aimed at supply security (read with the AIB gap)"
+    not_needed: "Little support needed (competitive already, or not a domestic-production aim)"
+    needed_missing: "Needed but missing"
+    partly_met: "Partly met"
+    met: "Roughly met"
+    not_assessed: "Not assessed (no competitive position, or a Deployment / Recovery cell)"
+
 policy_gap:
   need_scale: {min: 0, max: 1}
   need_high: 0.67          # the decision framework's need_threshold

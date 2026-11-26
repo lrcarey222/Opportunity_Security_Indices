@@ -1,4 +1,4 @@
-# Industrial Policy Strength: methodology (version 0.7.0, draft for NEIS review)
+# Industrial Policy Strength: methodology (version 0.8.0, draft for NEIS review)
 
 *Status: prototype. The architecture, ontology and scoring rules are built and tested; the matrices and need
 profiles are first drafts and every score shown in the prototype is illustrative. Nothing here has been
@@ -278,6 +278,25 @@ computed. Quadrants (need high at 0.67, the decision framework's threshold; stre
 | Low | Low | Limited need for intervention |
 | Low | High | Possible over-support / misallocation |
 
+## 9b. Competitiveness gap (since 0.8.0)
+
+The policy gap weighs strength against AIB strategic need. It cannot tell a cell that is weak because it needs no
+support from one that needs support and lacks it. The competitiveness gap does that for producing cells (Extraction to
+Assembly) with a competitive position:
+
+- **Required strength** = a level by position (leader 25, contender 45, lagging 70, absent 85, declining 15) x the
+  intent implied by the AIB strategic choice (catch up, preserve and accelerate 1.0; secure, partner, watch and not
+  assessed 0.3). Secure and partner cells aim at supply security, which the AIB policy gap measures; support above
+  their requirement is classed *security-led*, not *beyond need*. A lagging industry the country means to keep needs a strong package; one it plans to
+  source from partners needs much less.
+- **Competitiveness gap** = max(0, required - strength); **excess** = strength - required.
+- **Class**, in order: *security-led* or *beyond need* (excess >= 20), *not needed* (required < 35), *needed but missing* (gap >= 30),
+  *partly met* (gap >= 10), *roughly met*.
+
+The required levels are normative starting points, not estimates. NEIS should calibrate them, for example against the
+measured strength of packages that achieved catch-up (Korea's battery industry in the 2010s, China's solar and
+batteries). A cell with no policy records counts as strength 0 here.
+
 ## 10. Confidence
 
 Confidence travels with every number: per evidence item, per matrix judgement, per need weight, per sub-score
@@ -324,7 +343,7 @@ judgement. US policy is **not** ground truth: the pilot is for calibration and f
 
 ## 13. Methodology version
 
-`methodology_version` (now **0.7.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
+`methodology_version` (now **0.8.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
 in `config/industrial_policy/` is recorded per version in `versions.csv`; the build and the tests refuse to run
 when the files change without a recorded version, so ontology or matrix edits cannot silently alter outputs.
 Historical scores are reproduced by checking out the commit of their version.

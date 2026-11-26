@@ -1,4 +1,4 @@
-# US inputs: 11 headline technologies x six stages (methodology 0.7.0; policy scores not yet reviewed)
+# US inputs: 11 headline technologies x six stages (methodology 0.8.0; policy scores not yet reviewed)
 
 The folder keeps its `us_pilot` name (scripts/44 `--set us_pilot`). The first 18 cells (Batteries, Solar, Electric Grid)
 were the NEIS-reviewed pilot; the other 48 cells and their records were added on 2026-11-25 and are drafts.
