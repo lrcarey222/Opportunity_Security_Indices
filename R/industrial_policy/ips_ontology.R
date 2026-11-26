@@ -87,6 +87,25 @@ ips_validate_ontology <- function(onto) {
     if (any(is.na(tb$rationale) | !nzchar(trimws(tb$rationale)))) add(nm, " has rows without a rationale")
   }
 
+  # competitive position axis (0.6.0): ids in order; one fit row per instrument with a valid basis; position and
+  # both rows rated in every position column
+  if (!is.null(onto$positions) && !identical(onto$positions$position_id[order(onto$positions$order)], IPS_POSITION_IDS)) {
+    add("competitive_positions.csv must list exactly, in order: ", paste(IPS_POSITION_IDS, collapse = ", "))
+  }
+  fp <- onto$fit_position
+  if (!is.null(fp)) {
+    if (!setequal(fp$instrument_id, inst) || any(duplicated(fp$instrument_id))) add("fit_instrument_position must have exactly one row per instrument")
+    bad <- setdiff(unique(fp$maturity_basis), c("technology", "position", "both"))
+    if (length(bad)) add("fit_instrument_position has unknown maturity_basis: ", paste(bad, collapse = ", "))
+    pr <- fp[fp$maturity_basis %in% c("position", "both"), , drop = FALSE]
+    for (cl in IPS_POSITION_IDS) {
+      if (!cl %in% names(fp)) { add("fit_instrument_position lacks column ", cl); next }
+      if (!fit_ok(fp[[cl]])) add("fit_instrument_position column ", cl, " has values outside 0-3")
+      if (any(is.na(pr[[cl]]))) add("fit_instrument_position: position-basis rows need a ", cl, " fit")
+    }
+    if (any(is.na(fp$rationale) | !nzchar(trimws(fp$rationale)))) add("fit_instrument_position has rows without a rationale")
+  }
+
   # instrument table <-> matrices (primary = 3, secondary = 2, typical = 3)
   for (i in seq_len(nrow(onto$instruments))) {
     r <- onto$instruments[i, ]

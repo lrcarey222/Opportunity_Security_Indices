@@ -143,21 +143,61 @@ ips_rule_binding <- function(rec, ctx, onto) {
           flags = list(no_constraint = frac == 0, inferred_targets = inferred))
 }
 
+# Two axes since 0.6.0: technology maturity (fit_instrument_maturity) and competitive position against the global
+# frontier (fit_instrument_position). The instrument's maturity_basis picks one or averages both; without a position
+# for the cell (not set, or a Deployment cell) every instrument is judged on technology maturity.
 ips_rule_maturity <- function(rec, ctx, onto) {
   mx <- as.numeric(onto$methodology$subscores$maturity$max)
   a <- rec$instrument_archetype
   mat <- ctx$maturity
-  if (is.null(mat) || is.na(mat)) return(ips_sub("maturity", onto, "unknown", missing = "context.maturity",
-    reasoning = "The industrial maturity of this capability in this country is not set."))
   if (is.na(a)) return(ips_sub("maturity", onto, "unknown", missing = "instrument_archetype", reasoning = "Instrument archetype not known."))
-  fi <- ips_fit_maturity(onto, a, mat)
-  if (is.na(fi$fit)) return(ips_sub("maturity", onto, "unknown", missing = sprintf("fit_instrument_maturity[%s, %s]", a, mat),
-    reasoning = sprintf("Open matrix judgement for %s at %s.", a, mat)))
-  wrong <- fi$fit <= as.numeric(onto$methodology$clearly_wrong_fit)
-  ips_sub("maturity", onto, "observed", score = mx * fi$fit / 3,
-          confidence = ips_min_confidence(ctx$maturity_confidence, fi$confidence), source = "fit_instrument_maturity",
-          reasoning = sprintf("%s at maturity '%s': fit %g/3. %s", a, mat, fi$fit, fi$rationale),
+  basis <- ips_maturity_basis(onto, a)
+  pos <- ips_cell_position(ctx, onto)
+  tech <- if (is.null(mat) || is.na(mat)) NULL else ips_fit_maturity(onto, a, mat)
+  posf <- if (basis != "technology" && !is.na(pos)) ips_fit_position(onto, a, pos) else NULL
+  use_pos <- !is.null(posf) && !is.na(posf$fit)
+  use_tech <- !is.null(tech) && !is.na(tech$fit) && (basis != "position" || !use_pos)
+  if (!use_pos && !use_tech) {
+    if (is.null(tech)) return(ips_sub("maturity", onto, "unknown", missing = "context.maturity",
+      reasoning = "The industrial maturity of this capability in this country is not set."))
+    return(ips_sub("maturity", onto, "unknown", missing = sprintf("fit_instrument_maturity[%s, %s]", a, mat),
+      reasoning = sprintf("Open matrix judgement for %s at %s.", a, mat)))
+  }
+  fits <- c(if (use_tech) tech$fit, if (use_pos) posf$fit)
+  f <- mean(fits)
+  parts <- c(if (use_tech) sprintf("technology maturity '%s' fit %g/3", mat, tech$fit),
+             if (use_pos) sprintf("competitive position '%s' fit %g/3", pos, posf$fit))
+  note <- if (basis != "technology" && !use_pos) {
+    if (ctx$stage %in% unlist(onto$methodology$competitive_position$not_applicable_stages)) " (position not applied at this stage)"
+    else " (position not set; technology maturity used)"
+  } else ""
+  conf <- ips_min_confidence(ctx$maturity_confidence, if (use_tech) tech$confidence, if (use_pos) posf$confidence,
+                             if (use_pos && identical(ctx$position_source, "derived")) "medium")
+  wrong <- f <= as.numeric(onto$methodology$clearly_wrong_fit)
+  ips_sub("maturity", onto, "observed", score = mx * f / 3, confidence = conf,
+          source = c(if (use_tech) "fit_instrument_maturity", if (use_pos) "fit_instrument_position"),
+          reasoning = sprintf("%s (basis %s): %s%s -> %.2f/3. %s", a, basis, paste(parts, collapse = "; "), note, f,
+                              if (use_pos) posf$rationale else tech$rationale),
+          detail = list(basis = basis, technology_fit = if (use_tech) tech$fit else NA_real_,
+                        position = if (use_pos) pos else NA_character_, position_fit = if (use_pos) posf$fit else NA_real_),
           flags = list(clearly_wrong = wrong))
+}
+
+# Additionality from the record; when absent, for position- or both-basis instruments in a cell with a position,
+# the default for that position (methodology competitive_position$additionality_default), at low confidence.
+ips_rule_additionality <- function(rec, ctx, onto) {
+  if (!is.null(ips_evidence(rec, "additionality"))) return(ips_rule_categorical("additionality", "additionality", "additionality", rec, onto))
+  pos <- ips_cell_position(ctx, onto)
+  dflt <- onto$methodology$competitive_position$additionality_default
+  if (is.na(rec$instrument_archetype) || ips_maturity_basis(onto, rec$instrument_archetype) == "technology" || is.na(pos) || is.null(dflt[[pos]])) {
+    return(ips_rule_categorical("additionality", "additionality", "additionality", rec, onto))
+  }
+  v <- dflt[[pos]]
+  mx <- as.numeric(onto$methodology$subscores$additionality$max)
+  f <- ips_scale_value(onto$methodology$scales$additionality, v, "additionality")
+  ips_sub("additionality", onto, "observed", score = mx * f, confidence = "low", source = "competitive position default",
+          reasoning = sprintf("No additionality evidence; default for a %s industry = %s -> %.0f%% of %g.", pos, v, 100 * f, mx),
+          flags = list(position_default = TRUE))
 }
 
 ips_rule_stage <- function(rec, ctx, onto) {
@@ -317,7 +357,7 @@ ips_score_policy <- function(rec, ctx, onto) {
     supply_chain = ips_rule_stage(rec, ctx, onto),
     materiality = ips_rule_materiality(rec, ctx, onto),
     coverage = ips_rule_coverage(rec, ctx, onto),
-    additionality = ips_rule_categorical("additionality", "additionality", "additionality", rec, onto),
+    additionality = ips_rule_additionality(rec, ctx, onto),
     certainty = ips_rule_certainty(rec, ctx, onto),
     implementation = ips_rule_implementation(rec, ctx, onto),
     bundle = ips_rule_categorical("bundle", "bundle_design", "bundle_design", rec, onto),

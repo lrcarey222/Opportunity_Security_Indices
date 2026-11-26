@@ -376,6 +376,66 @@ test_that("the Japan and Korea sets are complete and consistent with their scree
   }
 })
 
+# ---- Competitive position (0.6.0) -------------------------------------------------------------------------------
+
+ipt_pctx <- function(position, stage = "Assembly", maturity = "mature") {
+  x <- ipt_ctx(stage = stage, maturity = maturity)
+  x$competitive_position <- position; x$position_source <- "derived"
+  x
+}
+
+test_that("positions derive from the share of the leader's score, momentum and transition maturity", {
+  pr <- onto$methodology$competitive_position
+  expect_equal(ips_derive_position(0.95, 0.5, "mature", pr), "leader")
+  expect_equal(ips_derive_position(0.70, 0.5, "mature", pr), "contender")
+  expect_equal(ips_derive_position(0.70, 0.10, "mature", pr), "lagging")      # a contender losing share
+  expect_equal(ips_derive_position(0.45, 0.9, "mature", pr), "lagging")
+  expect_equal(ips_derive_position(0.20, 0.9, "scale_up", pr), "absent")
+  expect_equal(ips_derive_position(0.95, 0.9, "transition", pr), "declining")
+  expect_true(is.na(ips_derive_position(NA, 0.5, "mature", pr)))
+})
+
+test_that("a subsidy to a mature industry that trails the frontier is not marked down as windfall", {
+  rec <- ipt_rec("PI", "production_incentive")
+  lead <- ips_score_policy(rec, ipt_pctx("leader"), onto)$subscores$maturity
+  lag <- ips_score_policy(rec, ipt_pctx("lagging"), onto)$subscores$maturity
+  old <- ips_score_policy(rec, ipt_ctx(maturity = "mature"), onto)$subscores$maturity      # no position: technology only
+  expect_gt(lag$score, lead$score)
+  expect_equal(lag$score, 15)                                     # production incentive x lagging = 3/3
+  expect_equal(old$score, 15 * onto$fit_maturity$mature[onto$fit_maturity$instrument_id == "production_incentive"] / 3)
+  expect_equal(lag$detail$basis, "position")
+})
+
+test_that("technology-risk instruments ignore position; 'both' averages; Deployment cells fall back to technology", {
+  rd <- ipt_rec("RD", "rd_grant_mission")
+  a <- ips_score_policy(rd, ipt_pctx("leader"), onto)$subscores$maturity$score
+  b <- ips_score_policy(rd, ipt_pctx("absent"), onto)$subscores$maturity$score
+  expect_equal(a, b)
+  cg <- ipt_rec("CG", "capital_grant")
+  m <- ips_score_policy(cg, ipt_pctx("lagging"), onto)$subscores$maturity
+  tf <- onto$fit_maturity$mature[onto$fit_maturity$instrument_id == "capital_grant"]
+  pf <- onto$fit_position$lagging[onto$fit_position$instrument_id == "capital_grant"]
+  expect_equal(m$score, 15 * mean(c(tf, pf)) / 3)
+  dep <- ipt_rec("DEP", "production_incentive", cells = list(c("Batteries", "Deployment")))
+  d <- ips_score_policy(dep, ipt_pctx("lagging", stage = "Deployment"), onto)$subscores$maturity
+  expect_true(is.na(d$detail$position))
+  expect_match(d$reasoning, "not applied at this stage")
+})
+
+test_that("additionality defaults by position only when the record gives none, and only for cost-gap instruments", {
+  noadd <- ipt_full_evidence(additionality = NULL)
+  pi <- ipt_rec("PI", "production_incentive", evidence = noadd)
+  lead <- ips_score_policy(pi, ipt_pctx("leader"), onto)$subscores$additionality
+  lag <- ips_score_policy(pi, ipt_pctx("lagging"), onto)$subscores$additionality
+  expect_true(isTRUE(lag$flags$position_default))
+  expect_equal(lag$confidence, "low")
+  expect_gt(lag$score, lead$score)
+  given <- ips_score_policy(ipt_rec("PI2", "production_incentive"), ipt_pctx("leader"), onto)$subscores$additionality
+  expect_null(given$flags$position_default)                       # record evidence wins
+  rd <- ips_score_policy(ipt_rec("RD", "rd_grant_mission", evidence = noadd), ipt_pctx("lagging"), onto)$subscores$additionality
+  expect_equal(rd$status, "unknown")
+})
+
 test_that("the review sample is deterministic and keeps cells, top contributors and capped scores", {
   need <- ipt_need(high_capital_cost = 0.5, demand_creation = 0.5)
   c1 <- ips_score_cell(ipt_ctx("Batteries", "Refining", "foak", need),

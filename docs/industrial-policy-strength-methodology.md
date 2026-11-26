@@ -1,4 +1,4 @@
-# Industrial Policy Strength: methodology (version 0.5.0, draft for NEIS review)
+# Industrial Policy Strength: methodology (version 0.6.0, draft for NEIS review)
 
 *Status: prototype. The architecture, ontology and scoring rules are built and tested; the matrices and need
 profiles are first drafts and every score shown in the prototype is illustrative. Nothing here has been
@@ -43,7 +43,7 @@ Each policy record is scored in each cell it reaches. Thirteen sub-scores in thr
 |---|---|---|---|
 | **Fit (60)** | Intervention rationale / objective fit | 10 | Whether the record states an objective; whether it matches the cell's objectives |
 | | **Binding-constraint fit** | **20** | The cell's need vector, the constraints the policy targets, the instrument x constraint matrix |
-| | Technology-maturity fit | 15 | The cell's industrial maturity, the instrument x maturity matrix |
+| | Maturity and competitive-position fit | 15 | The cell's technology maturity and, for cost-gap instruments, its competitive position against the global frontier (section 4) |
 | | Supply-chain-stage fit | 15 | Whether the policy reaches the stage (directly or indirectly), the instrument x stage matrix |
 | **Force (20)** | Materiality | 8 | Size or stringency relative to the gap, the price or the market (not spending alone) |
 | | Reach / coverage | 4 | Share of the target market covered, or a coverage band |
@@ -74,7 +74,7 @@ A large but badly targeted intervention must not score highly because it is larg
 
 | Condition | Cap |
 |---|---|
-| Clearly wrong technology maturity (maturity fit 0) | 50 |
+| Clearly wrong maturity or position (maturity fit 0) | 50 |
 | Clearly wrong supply-chain stage (stage fit 0, or the policy does not reach the stage) | 50 |
 | Both | 30 |
 | Announcement or strategy without an operational instrument | 40 |
@@ -129,6 +129,29 @@ mature while a country's cell manufacturing is at scale-up. IEA TRLs bound it (a
 mature industry) but do not set it. The table maps the GABRIEL playbook's six stages (adopted as canonical), the
 S-curve workbook's five and the handbook's five onto these six.
 
+**Competitive position** (since 0.6.0; `competitive_positions.csv`): where the country's industry stands against
+the global frontier: *leader*, *contender*, *lagging*, *absent or marginal*, *declining*. Technology maturity alone
+marked every subsidy to an established industry as windfall, yet a mature industry that trails the frontier on cost
+or scale can need subsidy to catch up (Japanese and Korean battery, solar and wind assembly; US batteries, solar and wind). So maturity
+has two axes. Technology maturity decides technology-risk instruments (R&D, demonstration, advance market
+commitments, standards, permitting, market rules). Competitive position decides cost-gap instruments (production
+and investment credits, tariffs, trade remedies, content rules, export finance). Instruments that do both (capital
+grants, concessional finance, equity, procurement, offtake, price floors, FOAK support, workforce) take the mean of
+the two fits. Each instrument's basis and its fit at each position are in `fit_instrument_position.csv`.
+
+Positions are derived from the AIB strategic position table by `scripts/utils/ips_assign_positions.R`: the mean of
+two ratios to the cell leader, the competitive-position score and the world export share (leader >= 0.85,
+contender >= 0.60, lagging >= 0.30, else absent). The score alone is compressed (many countries score 0.8-0.9, so it
+made the US a leader in uranium enrichment); export share alone misreads industries that sell at home or produce
+abroad (Korean battery makers). A contender with trade momentum below 0.25 is lagging (losing share), and a cell
+whose technology maturity is transition is declining. Analysts can override a cell (`position_source = analyst`);
+reruns keep overrides. The axis does not apply at Deployment, where the domestic industry's standing does not bear
+on deployment instruments, nor where the AIB has no score (most Recovery, Geothermal and Green Hydrogen cells);
+there every instrument falls back to technology maturity. When a cost-gap instrument's record gives no
+additionality evidence, the position supplies a low-confidence default (leader windfall, contender partial, lagging
+or absent catalytic, declining windfall). Discipline still decides the rest: a catch-up subsidy scores well only
+with conditionality, exit logic and monitoring (the Delivery pillar).
+
 **Sequencing rules** (`sequencing_rules.csv`): the handbook's gateway-versus-downstream rules (credit risk
 before demand creation; demand and learning before protection; networks before deep deployment) and the
 playbook's "prove before scaling".
@@ -142,6 +165,8 @@ appropriate), each judgement with a written rationale, a confidence and a review
   An unlisted pair is *not assessed* (unknown), not 0. Explicit 0s and 1s are recorded where they carry an
   argument (a grant creates no buyer; cheap capital does not make an unreliable buyer pay).
 - **instrument x maturity** (`fit_instrument_maturity.csv`): every instrument at every stage.
+- **instrument x competitive position** (`fit_instrument_position.csv`, since 0.6.0): each instrument's basis
+  (technology, position or both) and its fit at each position.
 - **instrument x supply-chain stage** (`fit_instrument_stage.csv`): every instrument at the six AIB stages.
 
 Uncertain cells are left `null` and enter a review queue together with draft need profiles and constraints that
@@ -289,7 +314,7 @@ judgement. US policy is **not** ground truth: the pilot is for calibration and f
 
 ## 13. Methodology version
 
-`methodology_version` (now **0.5.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
+`methodology_version` (now **0.6.0**) is in `methodology.yml`. Every output carries it. A fingerprint of all files
 in `config/industrial_policy/` is recorded per version in `versions.csv`; the build and the tests refuse to run
 when the files change without a recorded version, so ontology or matrix edits cannot silently alter outputs.
 Historical scores are reproduced by checking out the commit of their version.

@@ -30,7 +30,8 @@ export function CellArchitecture({ cell, records, policyHref }: { cell: CellResu
               {s.completeness != null && <span className="ml-2 text-xs text-paper-mute">completeness {pct(s.completeness)}</span>}
             </div>
             <div className="text-xs text-paper-mute">
-              Maturity: {cell.maturity ?? 'not set'} ({cell.maturity_confidence ?? '–'} confidence) · objectives: {cell.objectives.join(', ') || 'not set'}
+              Maturity: {cell.maturity ?? 'not set'} ({cell.maturity_confidence ?? '–'} confidence) · competitive position:{' '}
+              {cell.competitive_position ?? 'not applied'} · objectives: {cell.objectives.join(', ') || 'not set'}
             </div>
           </div>
         </div>

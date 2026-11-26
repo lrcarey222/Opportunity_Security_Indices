@@ -57,6 +57,19 @@ change pilot scores the most. Files: `config/industrial_policy/` (profiles, matr
 | F4 | Gateway cap 50 below 25% coverage; indirect reach worth half | Keep | Other values, tested in the pilot |
 | F5 | Watch cells have no stated objective, so the objective match is not checked | Keep | Treat Watch as a deployment objective |
 
+## G. Methodology 0.6.0 proposals (2026-11-26), awaiting NEIS review
+
+Applied after the Japan and Korea runs, at the request of the project lead ("maturity shouldn't just be TRL; it
+should be global competitiveness"):
+
+- G1. Competitive position as a second maturity axis (leader, contender, lagging, absent, declining), derived from
+  the AIB competitive-position score relative to the cell leader and trade momentum; analyst overrides allowed.
+- G2. Instrument basis and position fits in `fit_instrument_position.csv` (for example production incentive 1 / 2 /
+  3 / 2 / 0; tariffs 1 / 2 / 3 / 1 / 1; export finance 3 / 3 / 2 / 1 / 1).
+- G3. Additionality default by position when the record gives none (leader windfall ... lagging catalytic).
+- G4. Newly rated pairs: price floor / CfD x counterparty risk 3, x capital cost 2, x market design 2;
+  procurement x capital cost 1; strategic stockpile x Deployment stage 0 -> 1.
+
 ## NEIS answers (2026-11-25), applied in methodology 0.3.0
 
 | Items | Answer | Applied as |

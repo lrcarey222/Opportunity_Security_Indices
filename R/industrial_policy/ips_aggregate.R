@@ -89,7 +89,8 @@ ips_score_cell <- function(ctx, records, onto) {
   scores <- lapply(recs, ips_score_policy, ctx = ctx, onto = onto)
   names(scores) <- vapply(recs, `[[`, character(1), "policy_id")
   key <- list(country = ctx$country, tech = ctx$tech, stage = ctx$stage, maturity = ctx$maturity,
-              maturity_confidence = ctx$maturity_confidence, objectives = ctx$objectives)
+              maturity_confidence = ctx$maturity_confidence, objectives = ctx$objectives,
+              competitive_position = ips_cell_position(ctx, onto), position_ratio = ctx$position_ratio %||% NA_real_)
 
   # spillovers onto this cell from any record of the same country
   spill <- do.call(rbind, c(list(data.frame(policy_id = character(), direction = character(), mechanism = character(), stringsAsFactors = FALSE)),
@@ -236,6 +237,7 @@ ips_score_cell <- function(ctx, records, onto) {
 ips_cell_summary_row <- function(cell) {
   s <- cell$summary
   data.frame(country = cell$cell$country, tech = cell$cell$tech, stage = cell$cell$stage, maturity = cell$cell$maturity %||% NA_character_,
+             competitive_position = cell$cell$competitive_position %||% NA_character_,
              strength = s$strength, strength_lower = s$strength_lower %||% NA_real_, strength_upper = s$strength_upper %||% NA_real_,
              gateway_capped = isTRUE(s$gateway_capped), n_records = s$n_records %||% 0L, completeness = s$completeness %||% NA_real_,
              confidence = s$confidence %||% NA_character_, display_status = s$display_status,

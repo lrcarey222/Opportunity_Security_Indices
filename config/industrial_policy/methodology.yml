@@ -8,7 +8,7 @@
 # methodology version: bump `methodology_version` below for an analytical change, then record it.
 # Historical outputs stay reproducible by checking out the commit of their version.
 
-methodology_version: "0.5.0"
+methodology_version: "0.6.0"
 
 # ---- The 100-point policy score: three pillars, thirteen sub-scores --------------------------------------
 # `evidence` names the record fields (or context fields) a sub-score reads. `rule` names the function in
@@ -33,10 +33,10 @@ subscores:
     question: "Does the instrument directly address the constraint that is actually preventing investment or capability in this cell?"
   maturity:
     pillar: fit
-    label: "Technology-maturity fit"
+    label: "Maturity and competitive-position fit"
     max: 15
     rule: maturity
-    question: "Is the instrument appropriate to the industrial maturity of this capability in this country?"
+    question: "Is the instrument appropriate to how proven the technology is and to where this country's industry stands against the global frontier?"
   supply_chain:
     pillar: fit
     label: "Supply-chain-stage fit"
@@ -166,6 +166,32 @@ fit_scale:
 indirect_reach_factor: 0.5
 # Fit at or below this (on the 0-3 scale) is "clearly wrong" for the caps.
 clearly_wrong_fit: 0
+
+# ---- Competitive position (since 0.6.0) ----------------------------------------------------------------------
+# Maturity has two axes. Technology maturity (context `maturity`, maturity_stages.csv) decides technology-risk
+# instruments. Competitive position (context `competitive_position`, competitive_positions.csv) is where the
+# country's industry stands against the global frontier, and decides cost-gap instruments: an established industry
+# that trails the frontier can need subsidy to catch up, so "mature" alone no longer marks a subsidy as windfall.
+# fit_instrument_position.csv gives each instrument a `maturity_basis`:
+#   technology  the maturity sub-score uses fit_instrument_maturity only (as before 0.6.0)
+#   position    it uses fit_instrument_position
+#   both        the mean of the two
+# When the position is not set (no AIB score for the cell) or not applicable (Deployment cells, where the domestic
+# industry's standing does not bear on deployment instruments), every instrument falls back to technology maturity.
+competitive_position:
+  not_applicable_stages: [Deployment]
+  # Derivation from the AIB strategic position table (scripts/utils/ips_assign_positions.R). ratio = the mean of
+  # (a) the country's competitive_position_score / the highest in the cell and (b) its world export share
+  # (trade_benchmark_share) / the highest in the cell; (a) alone when the share is missing. (a) is compressed (many
+  # countries score 0.8-0.9, so alone it made the US a leader in uranium enrichment); (b) misreads industries that
+  # sell at home or produce abroad (Korean battery makers). momentum = trade_momentum_score. Bands are lower bounds.
+  derivation:
+    bands: [{min: 0.85, position: leader}, {min: 0.60, position: contender}, {min: 0.30, position: lagging}, {min: 0, position: absent}]
+    losing_momentum_below: 0.25     # a contender losing share (momentum below this) is lagging
+    declining_maturity: transition  # cells at this technology maturity are declining whatever the ratio
+  # Additionality default for position- or both-basis instruments when the record gives none (low confidence,
+  # flagged as a default): a leader is likely paid for what it would do anyway; a laggard or entrant is not.
+  additionality_default: {leader: windfall, contender: partial, lagging: catalytic, absent: catalytic, declining: windfall}
 
 # ---- Hard caps on the policy score (0-100) ----------------------------------------------------------------
 # A cap limits the final score; it never raises it. When several apply the lowest wins. `both_wrong`

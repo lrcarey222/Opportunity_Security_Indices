@@ -1,4 +1,4 @@
-# Japan inputs: 11 headline technologies x six stages (methodology 0.5.0; draft, unreviewed)
+# Japan inputs: 11 headline technologies x six stages (methodology 0.6.0; draft, unreviewed)
 
 | File | What it holds |
 |---|---|
@@ -12,3 +12,8 @@ Rebuild the screens (extract with `OPSI_IPS_ISO3=JPN` / `OPSI_IPS_PAMS_COUNTRY=J
 Score with `Rscript scripts/44_build_industrial_policy_strength.R --set jpn`; review pack `scripts/45_build_us_pilot_review_pack.R --set jpn --tag jpn`.
 
 Coverage is thinner than the US set (123 records after three passes), so cross-country comparisons are not yet like for like.
+
+**Competitive position (since 0.6.0).** `contexts.csv` also carries `competitive_position`, `position_source`, `position_ratio` (mean of
+`position_cp_ratio` and `position_export_ratio`, each relative to the cell leader) and `position_momentum`, written from the AIB strategic position table by
+`OPSI_IPS_NEED_TABLE=<stages>/data/processed/outputs/strategic_position_tbl.csv Rscript scripts/utils/ips_assign_positions.R jpn`.
+Set `position_source` to `analyst` to override a cell; reruns keep overrides.

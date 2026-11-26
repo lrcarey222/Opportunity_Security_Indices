@@ -2,7 +2,7 @@
 # scripts/44_build_industrial_policy_strength.R and tests/testthat/test-industrial-policy-strength.R.
 
 ips_source_engine <- function(repo_root) {
-  for (f in c("R/utils/supply_chain_stages.R", "R/industrial_policy/ips_ontology.R", "R/industrial_policy/ips_records.R",
+  for (f in c("R/utils/supply_chain_stages.R", "R/industrial_policy/ips_ontology.R", "R/industrial_policy/ips_position.R", "R/industrial_policy/ips_records.R",
               "R/industrial_policy/ips_score.R", "R/industrial_policy/ips_aggregate.R", "R/industrial_policy/ips_pilot.R",
               "R/industrial_policy/ips_export.R")) {
     source(file.path(repo_root, f), local = FALSE)
@@ -29,6 +29,8 @@ ips_read_config <- function(repo_root) {
     fit_constraint = ips_read_csv(file.path(d, "fit_instrument_constraint.csv")),
     fit_maturity = ips_read_csv(file.path(d, "fit_instrument_maturity.csv")),
     fit_stage = ips_read_csv(file.path(d, "fit_instrument_stage.csv")),
+    positions = ips_read_csv(file.path(d, "competitive_positions.csv")),
+    fit_position = ips_read_csv(file.path(d, "fit_instrument_position.csv")),
     need_profiles = ips_read_csv(file.path(d, "need_profiles.csv")),
     sequencing = ips_read_csv(file.path(d, "sequencing_rules.csv")),
     nipo_map = ips_read_csv(file.path(d, "nipo_instrument_map.csv")),
@@ -39,6 +41,7 @@ ips_read_config <- function(repo_root) {
   onto$fit_constraint$fit <- suppressWarnings(as.numeric(onto$fit_constraint$fit))
   for (cl in IPS_MATURITY_IDS) onto$fit_maturity[[cl]] <- suppressWarnings(as.numeric(onto$fit_maturity[[cl]]))
   for (cl in SUPPLY_CHAIN_STAGES) onto$fit_stage[[cl]] <- suppressWarnings(as.numeric(onto$fit_stage[[cl]]))
+  for (cl in IPS_POSITION_IDS) onto$fit_position[[cl]] <- suppressWarnings(as.numeric(onto$fit_position[[cl]]))
   if (is.null(onto$constraints$coverage_mode)) onto$constraints$coverage_mode <- "instrument"
   onto$constraints$coverage_mode[is.na(onto$constraints$coverage_mode)] <- "instrument"
   onto$need_profiles$country <- as.character(onto$need_profiles$country)
@@ -93,6 +96,10 @@ ips_read_contexts <- function(path, onto, need_table = NULL) {
   if (length(bad)) stop("contexts use non-canonical stages: ", paste(bad, collapse = ", "), call. = FALSE)
   bad <- setdiff(cx$maturity[!is.na(cx$maturity)], IPS_MATURITY_IDS)
   if (length(bad)) stop("contexts use unknown maturity ids: ", paste(bad, collapse = ", "), call. = FALSE)
+  if (is.null(cx$competitive_position)) cx$competitive_position <- NA_character_
+  bad <- setdiff(cx$competitive_position[!is.na(cx$competitive_position)], IPS_POSITION_IDS)
+  if (length(bad)) stop("contexts use unknown competitive positions: ", paste(bad, collapse = ", "), call. = FALSE)
+  for (cl in c("position_source", "position_ratio", "position_momentum")) if (is.null(cx[[cl]])) cx[[cl]] <- NA
   lapply(seq_len(nrow(cx)), function(i) {
     r <- cx[i, ]
     sn <- NA_real_; sn_src <- NA_character_
@@ -102,6 +109,8 @@ ips_read_contexts <- function(path, onto, need_table = NULL) {
     }
     list(country = r$country, tech = r$tech, stage = r$stage, maturity = r$maturity,
          maturity_confidence = r$maturity_confidence, maturity_rationale = r$maturity_rationale,
+         competitive_position = as.character(r$competitive_position), position_source = as.character(r$position_source),
+         position_ratio = suppressWarnings(as.numeric(r$position_ratio)),
          objectives = ips_split(r$objectives), need = ips_need_vector(onto, r$tech, r$stage, r$country),
          strategic_need = sn, strategic_need_source = sn_src)
   })

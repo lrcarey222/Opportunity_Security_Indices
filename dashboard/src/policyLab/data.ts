@@ -62,6 +62,7 @@ export interface CellResult {
   stage: string;
   maturity: string | null;
   maturity_confidence: string | null;
+  competitive_position?: string | null;
   objectives: string[];
   status: 'scored' | 'no_need_profile';
   need: NeedRow[] | null;

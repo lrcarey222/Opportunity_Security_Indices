@@ -1,4 +1,4 @@
-# US inputs: 11 headline technologies x six stages (methodology 0.5.0; policy scores not yet reviewed)
+# US inputs: 11 headline technologies x six stages (methodology 0.6.0; policy scores not yet reviewed)
 
 The folder keeps its `us_pilot` name (scripts/44 `--set us_pilot`). The first 18 cells (Batteries, Solar, Electric Grid)
 were the NEIS-reviewed pilot; the other 48 cells and their records were added on 2026-11-25 and are drafts.
@@ -50,3 +50,8 @@ OPSI_IPS_NEED_TABLE=<stages>/data/processed/outputs/strategic_position_tbl.csv R
 ```
 
 The review sheet for experts is `data/processed/industrial_policy/us_pilot/review_template.csv`.
+
+**Competitive position (since 0.6.0).** `contexts.csv` also carries `competitive_position`, `position_source`, `position_ratio` (mean of
+`position_cp_ratio` and `position_export_ratio`, each relative to the cell leader) and `position_momentum`, written from the AIB strategic position table by
+`OPSI_IPS_NEED_TABLE=<stages>/data/processed/outputs/strategic_position_tbl.csv Rscript scripts/utils/ips_assign_positions.R us_pilot`.
+Set `position_source` to `analyst` to override a cell; reruns keep overrides.

@@ -35,7 +35,8 @@ ips_record_json <- function(r) list(
 
 ips_cell_json <- function(cell) list(
   country = cell$cell$country, tech = cell$cell$tech, stage = cell$cell$stage, maturity = cell$cell$maturity,
-  maturity_confidence = cell$cell$maturity_confidence, objectives = ips_arr(cell$cell$objectives), status = cell$status,
+  maturity_confidence = cell$cell$maturity_confidence, competitive_position = cell$cell$competitive_position,
+  objectives = ips_arr(cell$cell$objectives), status = cell$status,
   need = ips_df_records(cell$need), coverage = ips_df_records(cell$coverage), contributions = ips_df_records(cell$contributions),
   strongest = ips_df_records(cell$strongest), flags = ips_df_records(cell$flags), spillovers_in = ips_df_records(cell$spillovers_in),
   summary = c(cell$summary[setdiff(names(cell$summary), "pillars")], list(pillars = ips_df_records(cell$summary$pillars))),
@@ -56,10 +57,10 @@ ips_dashboard_bundle <- function(onto, records, cells, fingerprint, review_queue
                        required_for_headline = ips_arr(unlist(m$required_for_headline))),
     ontology = list(families = ips_df_records(onto$families), constraints = ips_df_records(onto$constraints),
                     subconstraints = ips_df_records(onto$subconstraints), instruments = ips_df_records(onto$instruments),
-                    maturity = ips_df_records(onto$maturity), sequencing = ips_df_records(onto$sequencing),
+                    maturity = ips_df_records(onto$maturity), positions = ips_df_records(onto$positions), sequencing = ips_df_records(onto$sequencing),
                     stages = ips_arr(SUPPLY_CHAIN_STAGES)),
     matrices = list(constraint = ips_df_records(onto$fit_constraint), maturity = ips_df_records(onto$fit_maturity),
-                    stage = ips_df_records(onto$fit_stage)),
+                    stage = ips_df_records(onto$fit_stage), position = ips_df_records(onto$fit_position)),
     need_profiles = ips_df_records(onto$need_profiles),
     records = I(lapply(unname(records), ips_record_json)),
     cells = I(lapply(unname(cells), ips_cell_json)),

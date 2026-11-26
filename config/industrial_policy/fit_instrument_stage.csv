@@ -24,7 +24,7 @@ enabling_infrastructure,3,3,1,1,3,1,medium,"Mines, refineries and deployment dep
 permitting_reform,3,3,1,1,3,2,medium,"Permits bind for mines, refineries, generation and transmission; factories rarely.",Handbook 17.5,draft
 standards_certification_testing,1,2,3,3,2,2,medium,Qualification and traceability matter most for components and equipment.,Handbook 7.5; 7.7,draft
 export_finance_promotion,1,2,3,3,1,1,medium,Export finance is for equipment and component exporters.,Handbook 15.4,draft
-strategic_stockpile,3,3,2,1,0,1,medium,Stockpiles hold storable minerals and refined materials (some magnets); not equipment or deployment.,Handbook 8.9,draft
+strategic_stockpile,3,3,2,1,1,1,medium,Stockpiles hold storable minerals and refined materials (some magnets); not equipment or deployment. Deployment 1 since 0.6.0: a fuel buffer protects supply to plants (Japan's LNG buffer) but builds no deployment.,Handbook 8.9,draft
 circularity_mandate,0,1,1,1,1,3,medium,Recycling rules act at Recovery.,Handbook 13.1,draft
 market_design_reform,0,0,0,0,3,1,medium,Power-market rules act on deployment and use only.,Handbook 10.4,draft
 interconnection_access_rules,0,0,0,0,3,0,high,Grid access rules act on deployment only.,Handbook 10.9; proposed 2026-11-25 (pack question Q4),draft
