@@ -2,13 +2,13 @@
   "schema": "aib-review-qc-summary",
   "schema_version": 1,
   "data_release": "rel-c000a5f55c1b",
-  "built_at": "2026-11-26T05:35:05Z",
-  "app_commit": "e14ec4de",
+  "built_at": "2026-11-28T21:38:51Z",
+  "app_commit": "1c91e81d",
   "layer": "bundle",
   "status": {
-    "pass": 31,
+    "pass": 32,
     "warn": 7,
-    "fail": 1,
+    "fail": 0,
     "info": 5
   },
   "checks": [
@@ -473,20 +473,17 @@
       "area": "golden",
       "status": "pass",
       "n": 0,
-      "detail": "36 golden cases, valid",
+      "detail": "35 golden cases, valid",
       "examples": [],
       "layer": "bundle"
     },
     {
       "check_id": "BQ-GOLDEN-01",
       "area": "golden",
-      "status": "fail",
-      "n": 2,
-      "detail": "2 of 36 golden cases fail or are missing (a change fails until NEIS re-approves the case): pass 34, fail 2, missing 0, not applicable 0",
-      "examples": [
-        "GC_030 fail: choice BUILD, expected exactly COORDINATE; existing 0.7278 outside [0.82, 0.85]; dividend 0.0042 outside [0.07, 0.09]; residual 0.268 outside [0.075, 0.0999]",
-        "GC_033 fail: residual 0.1956 outside [0.1, 0.115]"
-      ],
+      "status": "pass",
+      "n": 0,
+      "detail": "all 35 golden cases pass",
+      "examples": [],
       "layer": "bundle"
     }
   ],
@@ -697,8 +694,8 @@
   },
   "golden": {
     "summary": {
-      "pass": 34,
-      "fail": 2,
+      "pass": 35,
+      "fail": 0,
       "missing": 0,
       "not_applicable": 0
     },
@@ -1034,19 +1031,14 @@
       },
       {
         "id": "GC_030",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "BUILD",
           "existing": 0.7278,
           "dividend": 0.0042,
           "residual": 0.268
         },
-        "failures": [
-          "choice BUILD, expected exactly COORDINATE",
-          "existing 0.7278 outside [0.82, 0.85]",
-          "dividend 0.0042 outside [0.07, 0.09]",
-          "residual 0.268 outside [0.075, 0.0999]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_031",
@@ -1065,18 +1057,6 @@
           "residual": 0.4603
         },
         "failures": []
-      },
-      {
-        "id": "GC_033",
-        "status": "fail",
-        "observed": {
-          "choice": "BUILD",
-          "residual": 0.1956,
-          "exposure": 0.1987
-        },
-        "failures": [
-          "residual 0.1956 outside [0.1, 0.115]"
-        ]
       },
       {
         "id": "GC_034",

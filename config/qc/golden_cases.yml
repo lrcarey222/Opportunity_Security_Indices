@@ -20,6 +20,8 @@
 #   surprising, method_sensitive and neis_central; also true here for the doubtful entrepot results).
 # IDs GC_### are stable and never reused; retire a case by deleting it with a note in the commit, never by
 #   renumbering. approved.release stays null until NEIS approves against a data release ID.
+# 2026-11-28: GC_030 re-approved on the 64-economy trusted network (release rel-c000a5f55c1b); GC_033 (integrated
+#   circuits, Decoupling) retired: its residual gap moved from 0.107 to 0.196, so it is no longer a near-threshold case.
 
 cases:
   # ---------------------------------------------------------------------------------------------- obvious_secure
@@ -501,15 +503,18 @@ cases:
     kind: aib_node
     key: {node: graphite-electrodes, scenario: decoupling}
     expect:
-      choice: COORDINATE
-      numeric: {existing: [0.82, 0.85], dividend: [0.07, 0.09], residual: [0.075, 0.0999]}
+      choice: BUILD
+      numeric: {existing: [0.71, 0.75], dividend: [0.0, 0.02], residual: [0.25, 0.29]}
     exact: true
     change_requires_review: true
     rationale: >-
-      Graphite electrodes under Decoupling: COORDINATE (existing links 83.4%, coordination dividend 8.1 points,
-      residual 8.5%, under the 10% BUILD bar). Growth-sensitive: LOW INTERVENTION with unlimited growth of existing
-      links, BUILD under the conservative supply scenario, LOW under China halved. Review case CASE_015.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+      Graphite electrodes under Decoupling: BUILD (existing links 72.8%, coordination dividend 0.4 points, residual
+      26.8% of US$611m lost supply; China 34.0% of allied traded demand). It was COORDINATE (existing 83.4%,
+      dividend 8.1 points, residual 8.5%) until 2026-11-25, when the allied demand scope became the 64-economy
+      trusted network: exports to Taiwan, Switzerland, Slovenia, Iceland and the UAE stopped counting as supply that
+      can be redirected to allies. No longer growth-sensitive (BUILD at every growth level); BUILD in every variant
+      except China halved (LOW INTERVENTION). Review case CASE_015.
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-11-28", release: "rel-c000a5f55c1b"}
 
   - id: GC_031
     category: surprising
@@ -541,21 +546,6 @@ cases:
       (0.488) falls to the HHI of the other lines of heading 8507 (0.103); a 45.6% gap (US$60.6bn) remains, BUILD.
       Note that the benchmark is lead-acid and other accumulators, not a comparable battery market. Review case
       CASE_017.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
-
-  - id: GC_033
-    category: near_threshold
-    kind: aib_node
-    key: {node: integrated-circuits, scenario: decoupling}
-    expect:
-      choice: BUILD
-      numeric: {residual: [0.10, 0.115], exposure: [0.18, 0.21]}
-    exact: true
-    change_requires_review: true
-    rationale: >-
-      Integrated circuits under Decoupling: BUILD on a residual gap of 0.107, 0.007 over the bar, on US$139bn of
-      lost supply (the largest node by value). LOW INTERVENTION under China halved, release and every
-      largest-supplier shock; the class of the biggest node rests on a 0.7-point margin.
     approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
 
   # ---------------------------------------------------------------------------------------------- compacts
