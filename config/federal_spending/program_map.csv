@@ -1,0 +1,108 @@
+map_id,federal_account,pa_regex,cells,archetype,archetype_by_family,innovation_stage,scope,confidence,ips_records,support_override,note
+PM0001,089-0240,.*,Out of scope|All,out_of_scope,,,out,high,,,"NNSA, defence and environmental cleanup."
+PM0002,089-0309,.*,Out of scope|All,out_of_scope,,,out,high,,,"NNSA, defence and environmental cleanup."
+PM0003,089-0314,.*,Out of scope|All,out_of_scope,,,out,high,,,"NNSA, defence and environmental cleanup."
+PM0004,089-0313,.*,Out of scope|All,out_of_scope,,,out,high,,,"NNSA, defence and environmental cleanup."
+PM0005,089-0243,.*,Out of scope|All,out_of_scope,,,out,high,,,"NNSA, defence and environmental cleanup."
+PM0006,089-0251,.*,Out of scope|All,out_of_scope,,,out,high,,,"NNSA, defence and environmental cleanup."
+PM0007,089-5231,.*,Out of scope|All,out_of_scope,,,out,high,,,"NNSA, defence and environmental cleanup."
+PM0008,089-0315,.*,Out of scope|All,out_of_scope,,,out,high,,,"NNSA, defence and environmental cleanup."
+PM0009,089-0244,.*,Out of scope|All,out_of_scope,,,out,high,,,"NNSA, defence and environmental cleanup."
+PM0010,089-0242,.*,Out of scope|All,out_of_scope,,,out,high,,,"NNSA, defence and environmental cleanup."
+PM0011,089-0249,.*,Out of scope|All,out_of_scope,,,out,high,,,"NNSA, defence and environmental cleanup."
+PM0012,089-0222,BASIC ENERGY SCIENCES,Basic science|All,rd_grant_mission,,Research,adjacent,high,,,
+PM0013,089-0222,FUSION,Fusion|All,rd_grant_mission,,Research,adjacent,high,,,
+PM0014,089-0222,.*,Basic science|All,rd_grant_mission,,Research,out,high,,,"High-energy and nuclear physics, computing, biology; not energy technology."
+PM0015,089-0321,SOLAR,Solar|Components:0.5;Solar|Assembly:0.2;Solar|Deployment:0.3,rd_grant_mission,,Applied Innovation,in,medium,US-DOE-SETO-RDD,,
+PM0016,089-0321,WIND ENERGY,Wind|Components:0.5;Wind|Deployment:0.5,rd_grant_mission,,Applied Innovation,in,medium,US-DOE-WIND-RDD,,
+PM0017,089-0321,GEOTHERMAL,Geothermal|Extraction:0.5;Geothermal|Deployment:0.5,rd_grant_mission,,Applied Innovation,in,medium,US-DOE-GTO-RDD,,
+PM0018,089-0321,HYDROGEN,Green Hydrogen|Components:0.6;Green Hydrogen|Deployment:0.4,rd_grant_mission,,Applied Innovation,in,medium,US-DOE-H2-RDD,,
+PM0019,089-0321,VEHICLE TECHNOLOGIES,Batteries|Components:0.45;Electric Vehicles|Components:0.35;Electric Vehicles|Deployment:0.2,rd_grant_mission,,Applied Innovation,in,medium,US-DOE-VTO-RDD,,
+PM0020,089-0321,MANUFACTURING AND ENERGY SUPPLY CHAINS,Batteries|Refining:0.4;Batteries|Components:0.25;Batteries|Assembly:0.15;Electric Vehicles|Assembly:0.1;Electric Grid|Assembly:0.1,capital_grant,,Early Adopters,in,medium,US-BIL-BATTERY-GRANTS;US-DOE-EV-MFG-GRANTS;US-DOE-MFG-GRANTS-OTHER,,"MESC: IIJA battery materials and manufacturing (40207-40209), IRA domestic manufacturing conversion (50143)."
+PM0021,089-0321,INFRASTRUCTURE INVESTMENT AND JOB,Batteries|Refining:0.35;Batteries|Components:0.2;Buildings efficiency|Deployment:0.25;Green Hydrogen|Components:0.1;Cross-cutting energy|All:0.1,capital_grant,,Early Adopters,in,low,US-BIL-BATTERY-GRANTS,,"IIJA lump in EERE before MESC had its own activity; mix assumed (battery 40207, EECBG, electrolysis); split with award data."
+PM0022,089-0321,STATE AND COMMUNITY|WEATHERIZATION|FEDERAL ENERGY MANAGEMENT|BUILDING TECHNOLOGIES,Buildings efficiency|Deployment,capital_grant,rd_contract=rd_grant_mission;laboratory_operations=rd_grant_mission,System Integration,adjacent,high,,,"IRA home rebates (50121-50123), SEP, weatherization, EECBG, building codes."
+PM0023,089-0321,WATER POWER,Hydropower|All,rd_grant_mission,,Applied Innovation,adjacent,high,,,
+PM0024,089-0321,BIOENERGY,Bioenergy and fuels|All,rd_grant_mission,,Applied Innovation,adjacent,high,,,
+PM0025,089-0321,ADVANCED MANUFACTURING|ADVANCED MATERIALS AND MANUFACTURING|INDUSTRIAL EFFICIENCY,Industrial decarbonisation|All,rd_grant_mission,,Applied Innovation,adjacent,medium,,,
+PM0026,089-0321,GRID OPERATIONS|RENEWABLE ENERGY INTEGRATION,Electric Grid|Components,rd_grant_mission,,Applied Innovation,in,medium,,,
+PM0027,089-0321,.*,Cross-cutting energy|All,rd_grant_mission,,Applied Innovation,adjacent,medium,,,"Program direction, facilities (NREL), strategic programmes."
+PM0028,089-4045,.*,Out of scope|All,out_of_scope,,,out,high,,,Power marketing administration operations financed by power sales.
+PM0029,089-5068,.*,Out of scope|All,out_of_scope,,,out,high,,,Power marketing administration operations financed by power sales.
+PM0030,089-0303,.*,Out of scope|All,out_of_scope,,,out,high,,,Power marketing administration operations financed by power sales.
+PM0031,089-0302,.*,Out of scope|All,out_of_scope,,,out,high,,,Power marketing administration operations financed by power sales.
+PM0032,089-4452,.*,Out of scope|All,out_of_scope,,,out,high,,,Power marketing administration operations financed by power sales.
+PM0033,089-5178,.*,Out of scope|All,out_of_scope,,,out,high,,,Power marketing administration operations financed by power sales.
+PM0034,089-0304,.*,Out of scope|All,out_of_scope,,,out,high,,,Power marketing administration operations financed by power sales.
+PM0035,089-5649,.*,Out of scope|All,out_of_scope,,,out,high,,,Power marketing administration operations financed by power sales.
+PM0036,089-5653,.*,Out of scope|All,out_of_scope,,,out,high,,,Power marketing administration operations financed by power sales.
+PM0037,089-5069,.*,Out of scope|All,out_of_scope,,,out,high,,,Power marketing administration operations financed by power sales.
+PM0038,089-5105,.*,Out of scope|All,out_of_scope,,,out,high,,,Power marketing administration operations financed by power sales.
+PM0039,089-4404,.*,Electric Grid|Deployment,concessional_loan,,System Integration,in,medium,,,WAPA Transmission Infrastructure Program borrowing authority.
+PM0040,089-0319,HALEU|INFLATION REDUCTION,Nuclear|Refining,government_procurement,,Early Adopters,in,high,US-DOE-LEU-HALEU,,
+PM0041,089-0319,ADVANCED REACTORS? DEMONSTRATION,Nuclear|Assembly:0.5;Nuclear|Deployment:0.5,demonstration_funding,,Applied Innovation,in,high,US-DOE-ARDP,,
+PM0042,089-0319,FUEL CYCLE,Nuclear|Refining:0.6;Nuclear|Recovery:0.4,rd_grant_mission,,Applied Innovation,in,medium,US-DOE-NUCLEAR-RDD,,
+PM0043,089-0319,REACTOR CONCEPTS,Nuclear|Assembly,rd_grant_mission,,Applied Innovation,in,medium,US-DOE-NUCLEAR-RDD;US-DOE-GEN3-SMR,,
+PM0044,089-0319,ENABLING|NEET|NEUP,Nuclear|Components,rd_grant_mission,,Research,in,medium,US-DOE-NUCLEAR-RDD,,
+PM0045,089-0319,NAVAL|INTERNATIONAL,Out of scope|All,out_of_scope,,,out,high,,,
+PM0046,089-0319,.*,Nuclear|All,rd_grant_mission,,Research,in,medium,,,"Idaho and Oak Ridge facilities, security, programme direction."
+PM0047,089-2297,ADVANCED INDUSTRIAL FACILITIES|INDUSTRIAL EMISSION,Industrial decarbonisation|All,demonstration_funding,,Early Adopters,adjacent,high,,,
+PM0048,089-2297,UPGRADING OUR ELECTRIC GRID,Electric Grid|Deployment,capital_grant,,System Integration,in,high,US-GRIP,,"GRIP (IIJA 40101, 40103, 40107)."
+PM0049,089-2297,ADVANCED REACTOR,Nuclear|Assembly:0.5;Nuclear|Deployment:0.5,demonstration_funding,,Applied Innovation,in,high,US-DOE-ARDP,,
+PM0050,089-2297,RURAL AND REMOTE,Solar|Deployment:0.5;Batteries|Deployment:0.3;Electric Grid|Deployment:0.2,capital_grant,,System Integration,in,low,,,
+PM0051,089-2297,MINE LAND,Solar|Deployment:0.5;Wind|Deployment:0.2;Geothermal|Deployment:0.1;Batteries|Deployment:0.2,demonstration_funding,,Applied Innovation,in,low,,,
+PM0052,089-2297,CARBON CAPTURE|DIRECT AIR,CCUS and carbon removal|All,demonstration_funding,,Applied Innovation,adjacent,high,,,
+PM0053,089-2297,STORAGE|LONG-DURATION,Batteries|Deployment,demonstration_funding,,Applied Innovation,in,high,US-DOE-STORAGE-RDD,,
+PM0054,089-2297,HYDROGEN,Green Hydrogen|Deployment,demonstration_funding,,Applied Innovation,in,high,US-H2HUBS,,
+PM0055,089-2297,.*,Cross-cutting energy|All,demonstration_funding,,Applied Innovation,adjacent,medium,,,Programme direction and base programme.
+PM0056,089-0213,CRITICAL MINERALS|CARBON ORE|RARE EARTH,Batteries|Refining:0.35;Electric Vehicles|Refining:0.35;Batteries|Extraction:0.15;Electric Vehicles|Extraction:0.15,rd_grant_mission,,Applied Innovation,in,medium,US-DOE-REE-GRANTS;US-DOE-COAL-BYPRODUCT-MINERALS,,
+PM0057,089-0213,CARBON CAPTURE|CARBON STORAGE|CCUS|CARBON DIOXIDE REMOVAL|CARBON UTILIZATION,CCUS and carbon removal|All,rd_grant_mission,,Applied Innovation,adjacent,high,,,
+PM0058,089-0213,NATURAL GAS|UNCONVENTIONAL|METHANE,Gas|Extraction:0.6;Gas|Deployment:0.4,rd_grant_mission,,Applied Innovation,in,medium,,,
+PM0059,089-0213,ADVANCED ENERGY SYSTEMS|STEP|SUPERCRITICAL|HYDROGEN,Gas|Deployment:0.4;Coal|Deployment:0.3;Green Hydrogen|Deployment:0.3,rd_grant_mission,,Applied Innovation,in,low,,,
+PM0060,089-0213,.*,Coal|All:0.3;Gas|All:0.3;CCUS and carbon removal|All:0.4,rd_grant_mission,,Applied Innovation,adjacent,low,,,NETL programme direction and cross-cutting research.
+PM0061,089-0318,ENERGY STORAGE,Batteries|Deployment:0.6;Batteries|Components:0.4,rd_grant_mission,,Applied Innovation,in,medium,US-DOE-STORAGE-RDD,,
+PM0062,089-0318,TRANSFORMER,Electric Grid|Components,rd_grant_mission,,Applied Innovation,in,medium,US-DOE-GRID-RDD,,
+PM0063,089-0318,INFRASTRUCTURE|INVESTMENT AND JOBS,Electric Grid|Deployment,capital_grant,,System Integration,in,medium,US-GRIP,,IIJA grid resilience formula grants (40101(d)).
+PM0064,089-0318,INFLATION REDUCTION,Electric Grid|Deployment,concessional_loan,grant_or_subsidy=capital_grant,System Integration,in,medium,US-FED-TRANSMISSION-LOANS;US-FED-TRANSMISSION-SITING;US-IRA-TRANSMISSION-PLANNING,,"IRA 50151-50153: transmission loans, siting grants, planning."
+PM0065,089-0318,DISASTER,Electric Grid|Deployment,capital_grant,,System Integration,in,medium,,,Puerto Rico and disaster grid rebuilding.
+PM0066,089-0318,.*,Electric Grid|Components:0.5;Electric Grid|Deployment:0.5,rd_grant_mission,,Applied Innovation,in,medium,US-DOE-GRID-RDD,,
+PM0067,089-2250,.*,Electric Grid|Deployment,rd_grant_mission,,Applied Innovation,in,medium,,,CESER grid security.
+PM0068,089-0337,.*,Cross-cutting energy|All,rd_grant_mission,,Applied Innovation,adjacent,medium,US-ARPAE-HVDC,,ARPA-E; projects span technologies (award data can split).
+PM0069,089-0228,.*,Out of scope|All,out_of_scope,,,out,high,,,"Departmental administration, inspector general, statistics, regulator, isotopes, working funds."
+PM0070,089-0236,.*,Out of scope|All,out_of_scope,,,out,high,,,"Departmental administration, inspector general, statistics, regulator, isotopes, working funds."
+PM0071,089-0216,.*,Out of scope|All,out_of_scope,,,out,high,,,"Departmental administration, inspector general, statistics, regulator, isotopes, working funds."
+PM0072,089-0212,.*,Out of scope|All,out_of_scope,,,out,high,,,"Departmental administration, inspector general, statistics, regulator, isotopes, working funds."
+PM0073,089-4180,.*,Out of scope|All,out_of_scope,,,out,high,,,"Departmental administration, inspector general, statistics, regulator, isotopes, working funds."
+PM0074,089-5530,.*,Out of scope|All,out_of_scope,,,out,high,,,"Departmental administration, inspector general, statistics, regulator, isotopes, working funds."
+PM0075,089-8576,.*,Out of scope|All,out_of_scope,,,out,high,,,"Departmental administration, inspector general, statistics, regulator, isotopes, working funds."
+PM0076,089-4563,.*,Out of scope|All,out_of_scope,,,out,high,,,"Departmental administration, inspector general, statistics, regulator, isotopes, working funds."
+PM0077,089-8575,.*,Out of scope|All,out_of_scope,,,out,high,,,"Departmental administration, inspector general, statistics, regulator, isotopes, working funds."
+PM0078,089-0320,.*,Out of scope|All,out_of_scope,,,out,high,,,"Departmental administration, inspector general, statistics, regulator, isotopes, working funds."
+PM0079,089-0218,.*,Oil|Extraction:0.7;Oil|Refining:0.3,strategic_stockpile,,Market Expansion,in,medium,US-SPR-REFILL,,Strategic Petroleum Reserve.
+PM0080,089-0233,.*,Oil|Extraction:0.7;Oil|Refining:0.3,strategic_stockpile,,Market Expansion,in,medium,US-SPR-REFILL,,Strategic Petroleum Reserve.
+PM0081,089-5615,.*,Oil|Extraction:0.7;Oil|Refining:0.3,strategic_stockpile,,Market Expansion,in,medium,US-SPR-REFILL,,Strategic Petroleum Reserve.
+PM0082,089-5369,.*,Oil|Refining,strategic_stockpile,,Market Expansion,in,medium,,,Northeast Home Heating Oil Reserve.
+PM0083,089-0219,.*,Oil|Extraction,public_equity,,Market Expansion,in,low,,,Naval Petroleum Reserve operations.
+PM0084,089-0322,ADMINISTRATIVE,Electric Vehicles|Assembly:0.5;Batteries|Assembly:0.3;Batteries|Refining:0.2,concessional_loan,,Early Adopters,in,medium,,FALSE,
+PM0085,089-0322,.*,Electric Vehicles|Assembly:0.5;Batteries|Assembly:0.3;Batteries|Refining:0.2,concessional_loan,,Early Adopters,in,low,US-DOE-LOANS-EV;US-DOE-LOANS-BATT,,ATVM credit subsidy cost and re-estimates (face value is not in USAspending account data).
+PM0086,089-0323,ADMINISTRATIVE,Electric Vehicles|Assembly:0.5;Batteries|Assembly:0.3;Batteries|Refining:0.2,concessional_loan,,Early Adopters,in,medium,,FALSE,
+PM0087,089-0323,.*,Electric Vehicles|Assembly:0.5;Batteries|Assembly:0.3;Batteries|Refining:0.2,concessional_loan,,Early Adopters,in,low,US-DOE-LOANS-EV;US-DOE-LOANS-BATT,,ATVM credit subsidy cost and re-estimates (face value is not in USAspending account data).
+PM0088,089-0208,ADMINISTRATIVE,Nuclear|Deployment:0.35;Solar|Deployment:0.15;Electric Grid|Deployment:0.15;Batteries|Assembly:0.15;Green Hydrogen|Deployment:0.1;Geothermal|Deployment:0.05;Wind|Deployment:0.05,loan_guarantee,,System Integration,in,medium,,FALSE,
+PM0089,089-0208,.*,Nuclear|Deployment:0.35;Solar|Deployment:0.15;Electric Grid|Deployment:0.15;Batteries|Assembly:0.15;Green Hydrogen|Deployment:0.1;Geothermal|Deployment:0.05;Wind|Deployment:0.05,loan_guarantee,,System Integration,in,low,US-DOE-LPO-NUCLEAR;US-DOE-LPO-SOLAR;US-DOE-LPO-H2;US-DOE-LOANS-BATT,,LPO Title 17 (1703 and IRA 1706) credit subsidy; split assumed.
+PM0090,089-0209,ADMINISTRATIVE,Nuclear|Deployment:0.35;Solar|Deployment:0.15;Electric Grid|Deployment:0.15;Batteries|Assembly:0.15;Green Hydrogen|Deployment:0.1;Geothermal|Deployment:0.05;Wind|Deployment:0.05,loan_guarantee,,System Integration,in,medium,,FALSE,
+PM0091,089-0209,.*,Nuclear|Deployment:0.35;Solar|Deployment:0.15;Electric Grid|Deployment:0.15;Batteries|Assembly:0.15;Green Hydrogen|Deployment:0.1;Geothermal|Deployment:0.05;Wind|Deployment:0.05,loan_guarantee,,System Integration,in,low,US-DOE-LPO-NUCLEAR;US-DOE-LPO-SOLAR;US-DOE-LPO-H2;US-DOE-LOANS-BATT,,LPO Title 17 (1703 and IRA 1706) credit subsidy; split assumed.
+PM0092,089-0350,.*,Solar|Deployment,loan_guarantee,,System Integration,in,low,US-RURAL-TRIBAL-ENERGY-FINANCE,,
+PM0093,089-2300,.*,CCUS and carbon removal|All,concessional_loan,,System Integration,adjacent,high,,,CIFIA.
+PM0094,089-4380,.*,Electric Grid|Deployment,long_term_offtake,,System Integration,in,high,US-TFP,,Transmission Facilitation Program capacity contracts.
+PM0095,089-2301,.*,Electric Grid|Deployment,capital_grant,,System Integration,in,medium,US-GRIP;US-FED-TRANSMISSION-SITING,,Grid Deployment Office.
+PM0096,089-2304,.*,Cross-cutting energy|All,permitting_reform,,System Integration,adjacent,medium,,,IRA environmental review funds.
+PM0097,089-2305,.*,Cross-cutting energy|All,capital_grant,,System Integration,adjacent,low,,,Congressionally directed energy projects.
+PM0098,089-0342,.*,Solar|Deployment:0.6;Batteries|Deployment:0.2;Electric Grid|Deployment:0.2,capital_grant,,System Integration,in,low,US-RURAL-TRIBAL-ENERGY-FINANCE,,
+PM0099,089-0346,.*,Cross-cutting energy|All,rd_grant_mission,,Applied Innovation,adjacent,medium,,,
+PM0100,089-2298,.*,Cross-cutting energy|All,rd_grant_mission,,Applied Innovation,adjacent,medium,,,
+PM0101,089-0360,.*,Electric Grid|Assembly:0.4;Solar|Components:0.2;Green Hydrogen|Assembly:0.1;Buildings efficiency|All:0.3,capital_grant,,Early Adopters,in,low,US-DPA-DETERMINATIONS,,"IRA 30001 DPA (heat pumps, transformers, solar, electrolysers)."
+PM0102,089-5227,.*,Nuclear|Recovery,enabling_infrastructure,,Market Expansion,in,medium,,,Nuclear waste disposal and interim storage.
+PM0103,089-4397,.*,Cross-cutting energy|All,capital_grant,,,adjacent,low,,,American Energy Independence Fund (2025); purpose to be checked.
+PM0104,089-0215,.*,Cross-cutting energy|All,rd_grant_mission,,Applied Innovation,adjacent,low,,,Legacy accounts.
+PM0105,089-0224,.*,Cross-cutting energy|All,rd_grant_mission,,Applied Innovation,adjacent,low,,,Legacy accounts.
+PM0106,089-0235,.*,Cross-cutting energy|All,rd_grant_mission,,Applied Innovation,adjacent,low,,,Legacy accounts.
+PM0107,089-5523,.*,Cross-cutting energy|All,rd_grant_mission,,Applied Innovation,adjacent,low,,,Legacy accounts.

@@ -1,0 +1,128 @@
+# Federal spending tracker: methodology (draft, 2026-11-28)
+
+Tracks US federal support for energy industrial policy directly from government spending data, by technology,
+supply-chain stage and instrument, so that the GTA NIPO view of the United States (award-by-award announcements) can be
+set beside what Congress authorized, what was appropriated, what agencies obligated and paid out, and what the tax
+code is estimated to cost. Technologies and stages are NIPO's six-stage cells (11 headline technologies x Extraction,
+Refining, Components, Assembly, Deployment, Recovery); instruments are the archetypes of
+`config/industrial_policy/instruments.csv`, each with its GTA intervention type, so every federal dollar lines up with a
+NIPO entry and with the Industrial Policy Strength records (`data/reference/industrial_policy/us_pilot/records.yml`).
+
+## 1. What earlier trackers did
+
+**RMI, "Congress's Climate Triple Whammy" (August 2022) and its workbook** ("Federal Spending on Climate 1990-2029").
+Average annual federal climate spending = GAO-18-223 agency series (FY1993-2017) + JCT tax expenditure estimates +
+129 hand-coded provisions of IIJA, CHIPS and IRA, each with an amount, authorization vs appropriation, a funding category
+(Science / Technology), an S-curve innovation stage (Research, Applied Innovation, Early Adopters, System Integration,
+Market Expansion), supply push vs demand pull and an instrument. Headline: CHIPS USD 54bn (authorizations), IIJA USD 98bn,
+IRA USD 362bn (appropriations and tax credits together). Three points carried into this tracker:
+- the provisions list is reused as the statute layer (`config/federal_spending/legislation_provisions.csv`), with NIPO
+  cells and archetypes added;
+- row 65 (Office of Clean Energy Demonstrations, USD 21.5bn) is an umbrella over rows 47, 49, 52, 59, 60, 61, 63 and 64,
+  so the IIJA total double counts about USD 20bn; it is kept but not counted (IIJA in-scope total USD 76.4bn);
+- the IRA figure mixes USD 91.6bn of appropriations with USD 270.6bn of 2022 JCT tax-credit scores; here they are separate
+  ledgers. 45X is a production credit (coded as an investment credit in the workbook).
+
+**GAO-18-223, Climate Change: Analysis of Reported Federal Funding (April 2018).** OMB's climate change funding reports to
+the appropriations committees, FY1993-2017, in four categories (Clean Energy Technology, Science, International
+Assistance, Natural Resources Adaptation). "Funding" is budget authority (proposed, not enacted, in FY2011 and FY2017);
+ARRA and tax expenditures are excluded from the series; a small adjustment removes programmes counted in two categories.
+94% of reported funding sat in multi-purpose programmes. OMB has issued no report since, so the series ends in FY2017
+and must not be spliced onto account data without a break.
+
+**Later GAO work** uses agency accounting data checked against Treasury (CARS), not USAspending: GAO-26-109087 (DOE and
+USDA IIJA/IRA budget authority, rescissions, obligations and disbursements to 30 September 2025), GAO-26-108434 and
+GAO-26-108084 (EPA), GAO-25-107704 (the 21 IRA energy tax expenditures; IRS data exist for few of them), GAO-25-106748 and
+GAO-26-107997 (OCED). GAO-24-106214 documents USAspending gaps (missing agencies, unreported OTAs, inconsistent DEFC use).
+
+**Other trackers.** The Rhodium / MIT Clean Investment Monitor models tax credits bottom-up from activity and takes
+grant and loan outlays from SF-133 by Treasury account, applying in-scope shares to mixed accounts and booking LPO loans at
+subsidy cost. EIA's subsidy reports (FY2016-2022) key direct spending on assistance listings in USAspending and tax
+expenditures on Treasury estimates. Brookings, Atlas Public Policy and the White House Invest.gov dataset track announced
+awards (not obligations); the Invest.gov Program Inventory (497 IIJA/IRA/CHIPS programmes with amount, period of
+availability, statute section, assistance listing and, for most, TAS) is the best programme list. CBO/JCT scores are
+projections and were revised up sharply (2022 energy credits about USD 271bn to 2031; JCT 2023 re-estimate about
+USD 660bn), and OBBBA (P.L. 119-21, 2025) repealed or phased down many credits and rescinded unobligated IRA balances.
+
+## 2. Design: five ledgers that are never added together
+
+| Ledger | Source | Unit | Notes |
+|---|---|---|---|
+| Authorized / enacted | Statute: `legislation_provisions.csv` (RMI 2022 provisions, mapped) | Amount in law | CHIPS amounts are authorizations; IIJA and IRA are appropriations; tax credits are 2022 scores |
+| Appropriated | USAspending File A `budget_authority_appropriated_amount` by TAS and fiscal year | Budget authority | IIJA and CHIPS cumulative budgetary resources by account from the DEFC endpoint (File A has no DEFC) |
+| Obligated | USAspending File B `obligations_incurred` by TAS x program activity x object class x DEFC | Obligations, fiscal year to date at period 12 | Direct funding only (reimbursable work for other agencies dropped) |
+| Outlaid | File B `gross_outlay_amount_FYB_to_period_end` | Gross outlays | Plus Treasury Table 5 outlays for refundable and elective-pay credits |
+| Tax expenditure | Treasury OTA tables (FY2023-FY2027 editions), Table 1 revenue loss and Table 5 outlays | Estimated revenue loss | Each edition's first year is the nearest-to-actual estimate; later years are projections; not additive |
+
+**Data.** `scripts/47_pull_federal_spending.R` requests USAspending account downloads (File A account balances and
+File B object class x program activity) for the agencies in `config/federal_spending/agencies.csv` (DOE, EPA, Commerce,
+DOT, Interior, USDA, Treasury, GSA, HUD, Ex-Im, and DoD's Defense Production Act accounts), FY2018-2025, the DEFC
+account totals for Z+1 (IIJA) and 8 (CHIPS), and the Treasury tax expenditure workbooks.
+
+**Legislation** (`legislation_rules.csv`, first match): DEFC Z or 1 = IIJA; DEFC 8 = CHIPS; program activities labelled
+Inflation Reduction Act = IRA; DOE, EPA, USDA and other accounts first available in FY2022 for three to ten years = IRA
+(annual appropriations are one- or two-year or no-year); everything else = base (annual and permanent) appropriations.
+
+**Technology, stage and instrument** (`program_map.csv`): one row per federal account and program-activity regex (the
+most specific row wins; agency defaults such as `012-*` mark the rest out of scope) gives the NIPO cells with shares,
+the archetype, the RMI innovation stage, the scope (in = the 11 technologies; adjacent = buildings efficiency, CCUS,
+industrial decarbonisation, bioenergy, hydropower, fusion, cross-cutting energy RD&D, basic energy science; out = defence,
+cleanup, other science, regulators, power-marketing operations paid by ratepayers) and the US policy records the line
+funds. The object class (`object_class_map.csv`, OMB A-11) separates support (grants, R&D contracts, laboratory
+operations, procurement, federal investment, loans) from overhead (personnel, travel, rent), and a map row can switch the
+archetype by object class (an R&D office's grants vs its contracts). Archetypes map to GTA intervention types
+(`archetype_gta_map.csv`).
+
+**Budget authority** by TAS is split across cells in proportion to the TAS's direct support obligations (all years
+pooled), falling back to the federal account's mix; each row records its basis.
+
+**Tax expenditures** (`tax_expenditure_map.csv`) map each Treasury line to cells (45X to components and assembly, 48C to
+assembly, 45/45Y and 48/48E to deployment, 45V, 45U, 30D/25E/45W, 25D...). Splits of technology-neutral credits are
+assumptions until IRS or Treasury publish credit claims by technology.
+
+**Link to NIPO and the policy records** (`ips_record_links.csv`): for each US policy record funded by a mapped line, the
+obligations and outlays beside the NIPO award value the record carries. A line that funds several records is shown in
+each (flagged), so these are not added.
+
+## 3. Validation (DOE, through 30 September 2025)
+
+| | This tracker (File A/B) | GAO-26-109087 |
+|---|---|---|
+| IIJA obligations | USD 30.6bn | USD 30.2bn |
+| IIJA outlays | USD 4.3bn | USD 4.3bn disbursed |
+| IRA obligations | USD 21.7bn | USD 20.8bn |
+| IRA outlays | USD 2.4bn | USD 2.3bn disbursed |
+| IRA budget authority (after OBBBA rescission) | USD 22.9bn | USD 35.5bn less 13.5bn rescinded = 22.0bn |
+| IIJA budget authority | USD 47.0bn (File A by obligation mix) | USD 56.0bn (replace with DEFC account totals) |
+
+## 4. What NIPO and the accounts each see
+
+NIPO records announcements and awards; the accounts record obligations and payments. The link table makes the gap
+visible: DOE battery loans carry USD 27.9bn of loan face value in NIPO but USD 2.9bn of credit subsidy cost in the
+accounts (the budget scores the expected loss, not the loan); Regional Clean Hydrogen Hubs carry USD 7bn of selections
+in NIPO against USD 0.2bn obligated; GRIP USD 10.5bn selected, USD 9.3bn obligated, USD 0.25bn paid out. NIPO has no
+entries for most RD&D programmes (solar, wind, geothermal, vehicle and grid R&D), the Strategic Petroleum Reserve or
+the uncapped tax credits, which the accounts and Treasury tables supply.
+
+## 5. Limitations and next steps
+
+- **Mixed program activities.** Some lines are catch-alls (EERE "Infrastructure Investment and Jobs Act", OE IIJA, EPA's
+  program activities are mostly "UNKNOWN"). Their shares are assumptions marked low confidence; the fix is award-level
+  data (File C and D1/D2 by assistance listing), which also gives recipients and places.
+- **Loans.** Account data hold subsidy cost and re-estimates, not face value; take face value from award data (D2
+  `face_value_of_loan`) or the LPO portfolio, as a separate credit-volume measure.
+- **Rescissions and terminations.** OBBBA rescissions appear as budget authority adjustments; EPA's terminated GGRF and
+  other grants show as deobligations. A rescission column is still to add.
+- **Tax credits** are estimates by provision and edition, with assumed technology splits.
+- **Scope.** Agencies outside the list (NSF, NASA, DHS, Corps of Engineers, TVA, DFC) are not pulled; DoD only for DPA.
+- **Units.** Nominal dollars, federal fiscal years.
+
+## 6. Run
+
+```
+Rscript scripts/47_pull_federal_spending.R --years 2018:2025      # raw files in data/raw/federal_spending (one request stream)
+Rscript scripts/48_build_federal_spending.R                        # outputs in data/processed/federal_spending
+```
+
+The statute table is generated from the RMI workbook by a script kept with the session notes; edit
+`legislation_provisions.csv` directly from now on. Tests: `tests/testthat/test-federal-spending.R`.
