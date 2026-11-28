@@ -5,7 +5,8 @@
 
 import { useCallback, useMemo } from 'react';
 import { AIB_ATTRIBUTION_LABEL, aibVintageDate, pairThesisChange, useAibChanges } from '../../../changes/aib.ts';
-import { ChangedCellsNote, nodeLabel } from '../../../changes/ChangedCellsNote.tsx';
+import { nodeLabel } from '../../../changes/labels.ts';
+import { LazyChangedCellsNote as ChangedCellsNote } from '../../../changes/lazy.tsx';
 import type { ChangeRecord } from '../../../changes/contract.ts';
 import { cellKeyOf, cellsOf } from '../../../changes/summary.ts';
 import { useAibCtx } from '../../AibLayout.tsx';

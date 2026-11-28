@@ -5,7 +5,6 @@
 
 import { useMemo } from 'react';
 import { Link } from 'react-router';
-import { stageDisplay } from '../lib/stages.ts';
 import { choiceLabel, type ChangeRecord, type ChangesBundle } from './contract.ts';
 import { useChanges } from './store.ts';
 import { summarizeChanges } from './summary.ts';
@@ -72,5 +71,4 @@ export function ChangedCellsNote(p: ChangedCellsNoteProps) {
   return <ChangedCellsNoteView b={data} {...p} />;
 }
 
-/** "Batteries · Cell Manufacturing" */
-export const nodeLabel = (c: { tech: string; stage: string }): string => `${c.tech} · ${stageDisplay(c.stage)}`;
+export { nodeLabel } from './labels.ts';

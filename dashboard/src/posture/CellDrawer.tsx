@@ -33,7 +33,7 @@
 // below the bar for acceleration); a Partner step lists its eligible trusted partners and,
 // apart, the ranked suppliers outside the trusted network (PartnerEligibilityList); "step", never "node".
 
-import { ChangeSince } from '../changes/ChangeSince.tsx';
+import { LazyChangeSince as ChangeSince } from '../changes/lazy.tsx';
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { isProducingStage, stageDisplay } from '../lib/stages.ts';

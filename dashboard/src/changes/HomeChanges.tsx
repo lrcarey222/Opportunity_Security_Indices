@@ -10,7 +10,7 @@ import { useAibChanges } from './aib.ts';
 import { HomePartnershipsView } from './HomePartnerships.tsx';
 import { Link } from 'react-router';
 import { ATTRIBUTION_LABEL, choiceLabel, vintageDate, type ChangesBundle } from './contract.ts';
-import { nodeLabel } from './ChangedCellsNote.tsx';
+import { nodeLabel } from './labels.ts';
 import { useChanges } from './store.ts';
 import { summarizeChanges } from './summary.ts';
 

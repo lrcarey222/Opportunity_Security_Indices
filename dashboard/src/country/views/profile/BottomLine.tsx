@@ -14,7 +14,8 @@
 // with the inputs and data periods, and links to the evidence.
 
 import { useCallback, useMemo } from 'react';
-import { ChangedCellsNote, nodeLabel } from '../../../changes/ChangedCellsNote.tsx';
+import { nodeLabel } from '../../../changes/labels.ts';
+import { LazyChangedCellsNote as ChangedCellsNote } from '../../../changes/lazy.tsx';
 import type { ChangeRecord } from '../../../changes/contract.ts';
 import { Link } from 'react-router';
 import { CHOICE_ACTION, CHOICE_NAME } from '../../../content/vocabulary.ts';

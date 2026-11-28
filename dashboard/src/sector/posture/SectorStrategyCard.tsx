@@ -16,7 +16,7 @@
 // node, like a point) and a CSV with the posture provenance.
 
 import { useCallback, useMemo, useState } from 'react';
-import { ChangedCellsNote } from '../../changes/ChangedCellsNote.tsx';
+import { LazyChangedCellsNote as ChangedCellsNote } from '../../changes/lazy.tsx';
 import type { ChangeRecord } from '../../changes/contract.ts';
 import { useNavigate, useSearchParams } from 'react-router';
 import { ChartCard } from '../../charts/ChartCard.tsx';
