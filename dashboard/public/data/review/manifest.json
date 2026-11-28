@@ -1,8 +1,8 @@
 {
   "schema": "aib-review-manifest",
   "schema_version": 1,
-  "built_at": "2026-11-26T05:35:05Z",
-  "app_commit": "e14ec4de",
+  "built_at": "2026-11-28T21:38:51Z",
+  "app_commit": "1c91e81d",
   "data_release": {
     "id": "rel-c000a5f55c1b",
     "stamps": {
@@ -135,28 +135,28 @@
   "files": [
     {
       "file": "cases.aib_qc_2027_round1.json",
-      "sha256": "09ee54008d9d7b64b02488df5d1e70fc08cdadb17fe2a0c2421a780a7e181f2a",
+      "sha256": "615a2710c7cc8272c281c9ccd093112773f27edaa38e9517acb8a6f78e5bfb49",
       "bytes": 604763
     },
     {
       "file": "fixtures/demo_submissions.json",
-      "sha256": "f286c2ca9c3f7968dfb08094ff73862843113d060475e3cbda7a978bad796b5e",
+      "sha256": "95e3e9ff207244cf565865155b554741a8312362b3da7a621e9bb07d5d6de43a",
       "bytes": 101865
     },
     {
       "file": "framework_scenarios.json",
-      "sha256": "9b54eb17d4a9f4f213b9d05e8026a6ca6b54f3447d5626061fefc88bb97f3e75",
+      "sha256": "6e6cab86dabac12999202e162212b0a1ff1b98d3aa109ebecca748e4abaa39a8",
       "bytes": 26315
     },
     {
       "file": "method_cards.json",
-      "sha256": "177597a5b7c61dc55f6f5c2f70a8e70feae848f1536e52e12e17f4a1e1ff3d04",
+      "sha256": "5db23a0e405d8bc6d6f87e6e1f989b91657457341becd16eb7a7bb386c0c2ed6",
       "bytes": 44143
     },
     {
       "file": "qc_summary.json",
-      "sha256": "edaf473c7764d779d6dc3d5a9753329315114d5aa2657a3a4291844b541f4886",
-      "bytes": 33397
+      "sha256": "f84ffb63de97581dcdb2b7a457fc48b67ceb4f13c32d0be229dd67f500cfe523",
+      "bytes": 32553
     },
     {
       "file": "robustness.json",
@@ -258,9 +258,9 @@
   ],
   "qc": {
     "status": {
-      "pass": 31,
+      "pass": 32,
       "warn": 7,
-      "fail": 1,
+      "fail": 0,
       "info": 5
     },
     "reproduction": {
@@ -269,8 +269,8 @@
       "rate": 1
     },
     "golden": {
-      "pass": 34,
-      "fail": 2,
+      "pass": 35,
+      "fail": 0,
       "missing": 0,
       "not_applicable": 0
     }
