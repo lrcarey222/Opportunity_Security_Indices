@@ -24,7 +24,7 @@ export function PolicyLab({ bundle, sets = [] }: { bundle: PolicyStrengthBundle;
   const cell = cells.find((c) => cellKey(c) === params.get('cell')) ?? cells[0];
   const options = useMemo(() => policyCellOptions(bundle), [bundle]);
   const picked = options.find((o) => o.key === params.get('policy')) ?? options[0];
-  const keep = setId !== 'us_pilot' ? { set: setId } : {};
+  const keep: Record<string, string> = setId !== 'us_pilot' ? { set: setId } : {};
   const set = (next: Record<string, string>) => setParams({ ...keep, ...next }, { replace: false });
   const policyHref = (policyId: string) =>
     `?${setId !== 'us_pilot' ? `set=${encodeURIComponent(setId)}&` : ''}view=policy&policy=${encodeURIComponent(`${policyId}@${cellKey(cell)}`)}`;
