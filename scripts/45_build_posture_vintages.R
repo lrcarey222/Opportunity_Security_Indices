@@ -319,7 +319,9 @@ assessed <- latest_tbl[dplyr::coalesce(latest_tbl$choice, "not_assessed") != "no
 crosswalk <- yaml::read_yaml(file.path(repo_root, "config", "neis_intelligence_crosswalk.yml"))
 ax_txt <- to_json(list(schema = "osi-aib-assessments", schema_version = 1L, created = created, vintage = utils::tail(ids, 1),
                        id_prefix = cfg$assessment_id_prefix %||% "aib:posture",
-                       crosswalk = crosswalk[c("geography", "sector", "value_chain_node")],
+                       # every crosswalk value an array, one-item ones too (jsonlite auto_unbox would make them strings)
+                       crosswalk = lapply(crosswalk[c("geography", "sector", "value_chain_node")],
+                                          function(tbl) lapply(tbl, function(v) I(as.character(unlist(v))))),
                        assessed = I(sort(assessment_id(assessed$iso3, assessed$tech, assessed$stage, cfg$assessment_id_prefix %||% "aib:posture")))))
 unlink(list.files(bundle_dir, pattern = "^assessments\\..*\\.json$", full.names = TRUE))
 ax_file <- sprintf("assessments.%s.json", md5_8(ax_txt))

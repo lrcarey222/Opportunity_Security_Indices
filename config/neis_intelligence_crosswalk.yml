@@ -5,7 +5,7 @@
 # A slug with no AIB counterpart is left out (it proposes nothing). Regions expand to their members; 'global' and
 # 'emerging-markets' are deliberately absent: they are too broad to propose cell-level impacts.
 
-version: 1
+version: 2   # 2: NEIS value-chain terms are the Explorer's six stages; auto-evs merged into electric-vehicles
 
 geography:
   united-states: [USA]
@@ -35,7 +35,6 @@ sector:
   solar-cells: [Solar]
   wind: [Wind]
   electric-vehicles: [Electric Vehicles]
-  auto-evs: [Electric Vehicles]
   nuclear-energy: [Nuclear]
   nuclear-fuel: [Nuclear]
   smr: [Nuclear]
@@ -51,13 +50,11 @@ sector:
   graphite: [Batteries]
   copper: [Electric Grid]
 
+# NEIS Intelligence uses the Explorer's six stages as its value-chain taxonomy (NEIS migration 011), so this is 1:1.
 value_chain_node:
   extraction: [Extraction]
-  processing: [Refining]
   refining: [Refining]
-  materials: [Refining, Components]
   components: [Components]
-  manufacturing: [Components, Assembly]
   assembly: [Assembly]
   deployment: [Deployment]
-  recycling: [Recovery]
+  recovery: [Recovery]
