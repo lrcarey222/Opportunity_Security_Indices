@@ -206,3 +206,33 @@ test_that("IIJA agency totals split by the agency's IIJA obligation mix; agencie
   expect_equal(out$scope[out$code == "096"], "unmapped")
   expect_equal(sum(out$budget_authority), 150)
 })
+
+test_that("File C rows split an IIJA account line by the IIJA money each award draws from it", {
+  ar <- fst_cfg("award_rules.csv")
+  fc <- data.frame(treasury_account_symbol = "069-X-2812-000", federal_account_symbol = "069-2812",
+                   disaster_emergency_fund_code = c("Z", "Z", "Z", "Q", "Z"), transaction_obligated_amount = c("60", "30", "10", "500", "-5"),
+                   cfda_number = c("20.526", "20.526", "20.525", "20.526", "20.526"),
+                   cfda_title = c("BUSES AND BUS FACILITIES", "BUSES AND BUS FACILITIES", "STATE OF GOOD REPAIR GRANTS PROGRAM", "BUSES AND BUS FACILITIES", "BUSES AND BUS FACILITIES"),
+                   recipient_name = "CITY", prime_award_base_transaction_description = c("40 BATTERY ELECTRIC BUSES AND CHARGERS", "REPLACE 12 CNG BUSES",
+                                                                                          "TRACK REHABILITATION", "ELECTRIC BUSES", "COMPRESSED NATURAL GAS BUSES"),
+                   stringsAsFactors = FALSE)
+  mix <- fs_award_financial_mix(fc, ar)
+  p <- fs_parse_cells(mix[["IIJA-TAS:069-X-2812-000"]])
+  # IIJA rows only: EV 60, CNG 30 - 5 deobligated, state of good repair 10 (out); the DEFC Q row is left out.
+  expect_equal(p$share[p$tech == "Electric Vehicles"], 60 / 95, tolerance = 1e-5)
+  expect_equal(p$share[p$tech == "Transport (non-EV)"], 25 / 95, tolerance = 1e-5)
+  expect_equal(p$share[p$tech == "Out of scope"], 10 / 95, tolerance = 1e-5)
+  pa <- fs_parse_cells(mix[["TAS:069-X-2812-000"]])   # all money: the DEFC Q electric-bus row counts here
+  expect_equal(pa$share[pa$tech == "Electric Vehicles"], 560 / 595, tolerance = 1e-5)
+  pmap <- data.frame(map_id = "F", federal_account = "069-2812", pa_regex = ".*", cells = "AWARD_MIX", archetype = "capital_grant", archetype_by_family = "",
+                     innovation_stage = "", scope = "in", confidence = "medium", ips_records = "", support_override = "", note = "", stringsAsFactors = FALSE)
+  b <- fst_b(federal_account_symbol = "069-2812", treasury_account_symbol = "069-X-2812-000", program_activity_name = "IIJA ACT, 2021", disaster_emergency_fund_code = "Z")
+  out <- fs_classify_file_b(b, pmap, fst_cfg("object_class_map.csv"), fst_cfg("legislation_rules.csv"), c(mix, "TAS:069-X-2812-000" = "Out of scope|All"))
+  expect_equal(sum(out$obligations[out$tech == "Electric Vehicles"]), 60 / 95 * 100, tolerance = 1e-4)   # IIJA key beats the TAS key
+  # With fiscal years, a line takes its own year's mix: FY2025 money here is all electric, FY2026 all CNG.
+  fc$fiscal_year <- c(2025, 2026, 2026, 2025, 2026)
+  mix2 <- fs_award_financial_mix(fc, ar)
+  expect_equal(mix2[["FY2025:IIJA-TAS:069-X-2812-000"]], "Electric Vehicles|Deployment:1")
+  out2 <- fs_classify_file_b(b, pmap, fst_cfg("object_class_map.csv"), fst_cfg("legislation_rules.csv"), mix2)
+  expect_equal(sum(out2$obligations[out2$tech == "Electric Vehicles"]), 100)
+})

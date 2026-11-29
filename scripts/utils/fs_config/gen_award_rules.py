@@ -1,7 +1,8 @@
 """config/federal_spending/award_rules.csv (technology rules for award-level data) and award_programs.csv (programme and
 legislation by loan number / description). First match by priority; field = recipient | description | cfda.
 Usage: python -I scripts/utils/fs_config/gen_award_rules.py config/federal_spending
-         scripts/utils/fs_config/rules_exim.py scripts/utils/fs_config/rules_epa_usda.py"""
+         scripts/utils/fs_config/rules_exim.py scripts/utils/fs_config/rules_dot.py scripts/utils/fs_config/rules_epa_usda.py
+Extra rule rows: field, regex, cells, archetype, scope, confidence, ips, note[, cfda_filter]."""
 import csv, sys, os, runpy
 d = sys.argv[1]
 R = []
@@ -52,6 +53,8 @@ with open(os.path.join(d, "award_rules.csv"), "w", encoding="utf-8", newline="")
     w.writerow(["priority", "cfda_filter", "field", "regex", "cells", "archetype", "scope", "confidence", "ips_records", "note"])
     for i, row in enumerate(R, 1):
         flt = r"^81\.126" if i <= N_DOE else (r"^31\." if "PROJECT VAULT" in row[1] or "PERPETUA" in row[1] or "ANADARKO" in row[1] else "")
+        if len(row) > 8:   # optional 9th element: the rule's own assistance-listing filter
+            flt, row = row[8], row[:8]
         w.writerow([i, flt] + row)
 
 P = [  # programme and legislation

@@ -114,12 +114,19 @@ fs_classify_file_b <- function(b, pmap, ocmap, rules, award_mix = NULL) {
                               b$instrument_family, b$counts_as_support)
   b$cells <- ifelse(is.na(pm$index), NA_character_, mp$cells)
   # "AWARD_MIX": split by the classified awards funded from the same federal account (EPA reports program activity as
-  # UNKNOWN); without awards the line stays Unclassified. Scope then follows each cell's technology.
+  # UNKNOWN); without awards the line stays Unclassified. Scope then follows each cell's technology. Keys, first hit
+  # wins: same fiscal year and IIJA money only (IIJA lines), IIJA pooled, then same year all money, TAS, federal account.
+  # Only File C (fs_award_financial_mix) gives IIJA and year keys; among same-name keys the first wins, so it goes first.
   am <- !is.na(b$cells) & b$cells == "AWARD_MIX"
   if (any(am)) {
     mix <- if (is.null(award_mix)) character(0) else award_mix
-    k_tas <- paste0("TAS:", b$treasury_account_symbol[am]); k_fa <- paste0("FA:", b$federal_account_symbol[am])
-    b$cells[am] <- ifelse(k_tas %in% names(mix), unname(mix[k_tas]), ifelse(k_fa %in% names(mix), unname(mix[k_fa]), NA_character_))
+    tas <- b$treasury_account_symbol[am]; fa <- b$federal_account_symbol[am]; iija <- b$legislation[am] == "IIJA"
+    fy <- paste0("FY", b$fiscal_year[am], ":")
+    keys <- cbind(ifelse(iija, paste0(fy, "IIJA-TAS:", tas), ""), ifelse(iija, paste0("IIJA-TAS:", tas), ""), ifelse(iija, paste0("IIJA-FA:", fa), ""),
+                  paste0(fy, "TAS:", tas), paste0("TAS:", tas), paste0("FA:", fa))
+    pick <- rep(NA_character_, sum(am))
+    for (j in seq_len(ncol(keys))) { hit <- is.na(pick) & keys[, j] %in% names(mix); pick[hit] <- unname(mix[keys[hit, j]]) }
+    b$cells[am] <- pick
     b$scope[am] <- "by_cell"
   }
   b$obligations <- fs_num(b$obligations_incurred); b$outlays <- fs_num(if (!is.null(b$gross_outlay_amount_FYB_to_period_end)) b$gross_outlay_amount_FYB_to_period_end else b$gross_outlay_amount)
@@ -259,6 +266,40 @@ fs_award_mix <- function(classified_awards, min_share = 0.001) {
     fs_mix_strings(split(g, g$k), min_share)
   }
   c(one(paste0("TAS:", classified_awards$treasury_account_symbol)), one(paste0("FA:", classified_awards$federal_account_symbol)))
+}
+
+# Cell mix from File C (award financial: one row per award x Treasury account x DEFC, scripts/49): each row is
+# classified by the award rules on its own assistance listing and description, weighted by the obligations it draws
+# from that account. Keyed "IIJA-TAS:" / "IIJA-FA:" (rows with DEFC Z or 1) and "TAS:" / "FA:" (all rows); these keys go
+# before the award-summary mix, whose weights are award totals across every account funding an award. A
+# tech x stage cell whose net obligations under a key are not positive (deobligations) is dropped.
+fs_award_financial_mix <- function(fc, arules, min_share = 0.001) {
+  if (is.null(fc) || !nrow(fc)) return(character(0))
+  aw <- data.frame(recipient_name = fc$recipient_name, prime_award_base_transaction_description = fc$prime_award_base_transaction_description,
+                   cfda_numbers_and_titles = paste0(fc$cfda_number, ": ", fc$cfda_title), stringsAsFactors = FALSE)
+  tr <- fs_first_rule(aw, arules); mp <- tr$rules[tr$index, , drop = FALSE]
+  x <- data.frame(row = seq_len(nrow(fc)), tas = fc$treasury_account_symbol, fa = fc$federal_account_symbol,
+                  iija = grepl("^(Z|1)$", trimws(fc$disaster_emergency_fund_code)),
+                  cells = ifelse(is.na(tr$index), "Unclassified|All", mp$cells), obligations = fs_num(fc$transaction_obligated_amount),
+                  stringsAsFactors = FALSE)
+  x <- fs_split_cells(x, "obligations")
+  one <- function(prefix, key, rows) {
+    d <- x[rows & nzchar(key), , drop = FALSE]
+    if (!nrow(d)) return(character(0))
+    d$k <- paste0(prefix, key[rows & nzchar(key)])
+    g <- stats::aggregate(obligations ~ k + tech + stage, data = d, FUN = sum)
+    g <- g[g$obligations > 0, , drop = FALSE]
+    if (!nrow(g)) return(character(0))
+    fs_mix_strings(split(g, g$k), min_share)
+  }
+  all_rows <- rep(TRUE, nrow(x))
+  pooled <- c(one("IIJA-TAS:", x$tas, x$iija), one("IIJA-FA:", x$fa, x$iija), one("TAS:", x$tas, all_rows), one("FA:", x$fa, all_rows))
+  # File C breaks each fiscal year's File B down by award, so year-keyed mixes ("FY2024:IIJA-TAS:...") come first: a
+  # pooled mix would carry one year's programmes into another (NEVI got its own listing and most of its obligations in
+  # FY2026, outside the File B years).
+  if (is.null(fc$fiscal_year)) return(pooled)
+  yr <- paste0("FY", fc$fiscal_year[x$row])
+  c(one("", paste0(yr, ":IIJA-TAS:", x$tas), x$iija), one("", paste0(yr, ":TAS:", x$tas), all_rows), pooled)
 }
 
 fs_mix_strings <- function(groups, min_share) {

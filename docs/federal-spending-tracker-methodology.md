@@ -92,12 +92,12 @@ pooled), falling back to the federal account's mix; each row records its basis.
 assembly, 45/45Y and 48/48E to deployment, 45V, 45U, 30D/25E/45W, 25D...). Splits of technology-neutral credits are
 assumptions until IRS or Treasury publish credit claims by technology.
 
-### 2b. Award level: loans and EPA
+### 2b. Award level: loans, EPA and DOT
 
 `scripts/49_pull_federal_awards.R` pulls USAspending prime award summaries for the rows of `award_pulls.csv`: DOE loans
 and loan guarantees (LPO Title 17 and ATVM, assistance listing 81.126, since FY2010), USDA energy listings (REAP,
-New ERA, PACE, rural electric loans, Rural Energy Savings, high energy cost grants, biorefinery), Ex-Im, and EPA
-assistance since IIJA. Loan pulls also keep transactions. Each award carries recipient, assistance listing, description,
+New ERA, PACE, rural electric loans, Rural Energy Savings, high energy cost grants, biorefinery), Ex-Im, EPA
+assistance since IIJA, and the awards funded from two DOT accounts (`tas_codes`: FHWA 069-0548, FTA 069-2812). Loan pulls also keep transactions. Each award carries recipient, assistance listing, description,
 obligations and outlays, loan face value and subsidy cost, the Treasury accounts and program activities funding it, and
 DEFCs.
 
@@ -122,19 +122,28 @@ DEFCs.
   the cell mix of the awards funded from the same Treasury account (then federal account). One account (STAG) holds IIJA
   water money and the IRA's GGRF (068-2022/2024-0103), which is why the TAS comes first. Lines with no awards behind them
   (operations) stay unclassified.
+- **File C for the DOT accounts.** An award summary gives an award's total across every account that funds it (FTA
+  formula awards carry USD 54bn, mostly from other accounts), so for account-filtered pulls scripts/49 also downloads
+  File C (award financial: award x Treasury account x DEFC x program activity, with listing and description) for FY2022-26
+  into `usaspending_award_financial/`. Its IIJA sums match File B within 4% a year. Each File C row is classified by the
+  award rules (`rules_dot.py`) and AWARD_MIX lines take, first hit: the same fiscal year's IIJA-only mix of their TAS,
+  the pooled IIJA mix, the same year's all-money mix, then the pooled TAS and federal-account mixes. Year keys matter:
+  FHWA gave NEVI its own listing (20.277) only in FY2026, when most NEVI obligations were made; before that NEVI
+  projects sit under 20.205 and are found by description (NEVI, electric vehicle, charger).
 
 ### 2c. The other agencies (DOT, Interior, Commerce, Treasury, GSA, HUD, DoD)
 
 Rows in `scripts/utils/fs_config/pm_other_agencies.py`. Rules: follow NIPO where it has a record; regulators and safety
 enforcers (BSEE, PHMSA, FAA, NHTSA) are out, as FERC and NRC are; where one line bundles an energy programme with
-others, use the statutory share of the line's appropriation (low or medium confidence: a budget-authority share misstates
-obligations when one programme obligates faster than the rest); agency defaults (`069-*` ...) mark the rest out.
+others, split it by the awards it funds (File C, sec. 2b) where they are pulled, otherwise use the statutory share of the
+line's appropriation (low or medium confidence: a budget-authority share misstates obligations when one programme
+obligates faster than the rest); agency defaults (`069-*` ...) mark the rest out.
 
 | Line | Treatment | FY2022-25 obligations in scope |
 |---|---|---|
-| FHWA highway infrastructure programmes, IIJA money only (069-0548, DEFC Z/1) | NEVI 10.6% (USD 1bn of 9.454bn a year) to EV deployment, rest out | NEVI + CFI USD 2.4bn (NIPO USD 7.5bn) |
+| FHWA highway infrastructure programmes, IIJA money only (069-0548, DEFC Z/1) | Split by File C awards: NEVI (20.277, and NEVI / charging projects under 20.205) and Joint Office awards via DOE listings to EV deployment; bridges and the rest out | NEVI and Joint Office USD 1.30bn obligated, 0.39bn outlaid (the 10.6% statutory share gave 2.16 / 0.93); with CFI USD 1.49bn (NIPO USD 7.5bn) |
 | FHWA charging and fueling infrastructure grants (069-8083) | EV 90%, hydrogen 10% | in the line above |
-| FTA IIJA transit infrastructure grants (069-2812) | Low-No 51% (USD 1.05bn of 2.05bn a year), rest State of Good Repair | USD 3.1bn |
+| FTA IIJA transit infrastructure grants (069-2812) | Split by File C awards: bus awards (20.526) by fleet type in their descriptions: battery-electric and zero-emission to EV deployment, hydrogen fuel-cell half EV half hydrogen, CNG / hybrid / diesel to Transport (non-EV) (adjacent), Low-No awards naming no fleet 75% EV; ordinary buses, State of Good Repair and other transit out | Zero-emission USD 2.30bn obligated, 1.19bn outlaid (the 51% statutory share gave 3.12 / 1.62); CNG and hybrid USD 0.69bn adjacent |
 | PHMSA natural gas distribution grants (069-1402) | Gas deployment (leak-prone main replacement) | USD 0.8bn |
 | OSMRE AML reclamation (014-5015) and orphaned wells (014-2641) | Coal / oil and gas recovery, as NIPO's AML record | USD 3.4bn AML (NIPO 11.3bn); USD 1.8bn wells |
 | BLM energy and minerals, BOEM, USGS energy and minerals | Fossil extraction and offshore wind under permitting_reform; USGS as public data | about USD 1bn |
@@ -189,9 +198,11 @@ the uncapped tax credits, which the accounts and Treasury tables supply.
 - **Rescissions and terminations.** OBBBA rescissions appear as budget authority adjustments; EPA's terminated GGRF and
   other grants show as deobligations. A rescission column is still to add.
 - **Tax credits** are estimates by provision and edition, with assumed technology splits.
-- **Statutory shares.** NEVI inside FHWA's highway programmes, Low-No inside FTA's IIJA grants, the DPA Fund's materials
-  share and GSA's IRA split are shares of appropriations, not of obligations. FHWA and FTA award data (20.205, 20.526)
-  would replace them.
+- **Statutory shares.** The DPA Fund's materials share and GSA's IRA split are shares of appropriations, not of
+  obligations. NEVI and Low-No used statutory shares (10.6%, 51%) until 2026-11-29; File C award data replaced them and
+  cut both (NEVI USD 2.16bn to 1.30bn obligated in FY2022-25, zero-emission buses USD 3.12bn to 2.30bn). FTA formula
+  awards that mention zero-emission buses stay out, because their IIJA money cannot be told apart from the rest; and
+  the File C pull covers only the two DOT accounts (CFI in 069-8083 keeps its program-activity row).
 - **Scope.** Agencies outside the list (NSF, NASA, DHS, Corps of Engineers, TVA, DFC, ARC) are not pulled; DoD only for DPA.
 - **Units.** Nominal dollars, federal fiscal years.
 
@@ -199,12 +210,13 @@ the uncapped tax credits, which the accounts and Treasury tables supply.
 
 ```
 Rscript scripts/47_pull_federal_spending.R --years 2018:2025      # raw files in data/raw/federal_spending (one request stream)
-Rscript scripts/49_pull_federal_awards.R                           # award summaries and loan transactions (after 47, never alongside)
+Rscript scripts/49_pull_federal_awards.R                           # award summaries, loan transactions, File C for tas_codes pulls (after 47, never alongside)
 Rscript scripts/48_build_federal_spending.R                        # outputs in data/processed/federal_spending
 python -I scripts/utils/fs_config/gen_program_map.py config/federal_spending/program_map.csv \
   scripts/utils/fs_config/pm_epa_usda.py scripts/utils/fs_config/pm_other_agencies.py            # after editing map rows
 python -I scripts/utils/fs_config/gen_award_rules.py config/federal_spending \
-  scripts/utils/fs_config/rules_exim.py scripts/utils/fs_config/rules_epa_usda.py                 # after editing award rules
+  scripts/utils/fs_config/rules_exim.py scripts/utils/fs_config/rules_dot.py \
+  scripts/utils/fs_config/rules_epa_usda.py                                    # after editing award rules (DOT before EPA/USDA)
 ```
 
 The statute table was generated from the RMI workbook (`scripts/utils/fs_import_rmi_provisions.py`); edit

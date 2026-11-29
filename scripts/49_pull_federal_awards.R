@@ -1,7 +1,7 @@
 # Federal spending tracker: pull USAspending prime award summaries (docs/federal-spending-tracker-methodology.md, sec. 2b).
 #
 # For each row of config/federal_spending/award_pulls.csv, requests the award download (prime awards only) for the
-# agency (optionally a sub-agency), award types and action-date window, and saves the prime award summary file as
+# agency (optionally a sub-agency), award types, action-date window and (optionally) funding federal accounts, and saves the prime award summary file as
 # <raw>/usaspending_awards/<pull_id>.csv with the columns the build uses: award ids, recipient, assistance listing,
 # description, obligations and outlays, loan face value and subsidy cost, the Treasury and federal accounts and program
 # activities funding the award, DEFCs, place of performance and dates.
@@ -54,6 +54,9 @@ for (k in seq_len(nrow(pulls))) {
   flt <- list(award_type_codes = I(strsplit(p$award_type_codes, ";")[[1]]), agencies = list(agency),
               time_period = list(list(start_date = p$start_date, end_date = if (nzchar(p$end_date)) p$end_date else format(Sys.Date(), "%Y-%m-%d"))))
   if (nzchar(p$assistance_listings)) flt$program_numbers <- I(strsplit(p$assistance_listings, ";")[[1]])
+  # Optional federal accounts ("069-0548;069-2812"): only awards funded from them (tree filter: agency, then account).
+  if (!is.null(p$tas_codes) && nzchar(p$tas_codes))
+    flt$tas_codes <- list(require = lapply(strsplit(p$tas_codes, ";")[[1]], function(fa) list(substr(fa, 1, 3), fa)))
   res <- tryCatch(fs_download("download/awards/", list(filters = flt, file_format = "csv")),
                   error = function(e) { message("FAILED ", p$pull_id, ": ", conditionMessage(e)); NULL })
   if (is.null(res)) next
@@ -84,3 +87,40 @@ for (k in seq_len(nrow(pulls))) {
   Sys.sleep(20)
 }
 message("Award files in ", out_dir)
+
+# File C (award financial) for account-filtered pulls: each award's obligations from those federal accounts by Treasury
+# account and DEFC, with its assistance listing and description. The build splits AWARD_MIX account lines by these
+# (award summaries give only each award's total across all the accounts funding it). Assistance awards only.
+fc_dir <- file.path(raw_dir, "usaspending_award_financial"); dir.create(fc_dir, recursive = TRUE, showWarnings = FALSE)
+agencies <- utils::read.csv(file.path(repo_root, "config", "federal_spending", "agencies.csv"), colClasses = "character")
+fc_cols <- c("submission_period", "treasury_account_symbol", "federal_account_symbol", "program_activity_name", "object_class_code",
+             "direct_or_reimbursable_funding_source", "disaster_emergency_fund_code", "transaction_obligated_amount",
+             "gross_outlay_amount_FYB_to_period_end", "award_unique_key", "award_id_fain", "cfda_number", "cfda_title", "recipient_name",
+             "prime_award_base_transaction_description")
+last_fy <- as.integer(format(Sys.Date(), "%Y")) + (as.integer(format(Sys.Date(), "%m")) >= 10) - 1   # latest complete fiscal year
+for (k in which(nzchar(if (is.null(pulls$tas_codes)) rep("", nrow(pulls)) else pulls$tas_codes))) {
+  p <- pulls[k, ]
+  f <- file.path(fc_dir, paste0(p$pull_id, ".csv"))
+  if (file.exists(f) && !refresh) next
+  first_fy <- as.integer(substr(p$start_date, 1, 4)) + (as.integer(substr(p$start_date, 6, 7)) >= 10)
+  parts <- list(); failed <- FALSE
+  for (fa in strsplit(p$tas_codes, ";")[[1]]) {
+    ag_id <- agencies$download_agency_id[agencies$toptier_code == substr(fa, 1, 3)]
+    fa_id <- jsonlite::fromJSON(rawToChar(fs_fetch(paste0(fs_api, "federal_accounts/", fa, "/"))))$id
+    for (fy in first_fy:last_fy) {
+      res <- tryCatch(fs_download("download/accounts/", list(account_level = "treasury_account", file_format = "csv", filters = list(
+        submission_types = I("award_financial"), fy = as.character(fy), period = 12L, agency = ag_id, federal_account = as.character(fa_id)))),
+        error = function(e) { message(sprintf("FAILED File C %s %s FY%d: %s", p$pull_id, fa, fy, conditionMessage(e))); NULL })
+      if (is.null(res)) { failed <- TRUE; next }
+      d <- fs_rbind_union(lapply(res$files[grepl("Assistance", basename(res$files))], function(x) {
+        d <- utils::read.csv(x, colClasses = "character", check.names = FALSE, na.strings = character(0)); d[, intersect(fc_cols, names(d)), drop = FALSE] }))
+      unlink(res$dir, recursive = TRUE)
+      if (!is.null(d)) { d$fiscal_year <- fy; parts[[length(parts) + 1]] <- d }
+      message(sprintf("%s %s FY%d: %d File C rows", p$pull_id, fa, fy, if (is.null(d)) 0L else nrow(d)))
+      Sys.sleep(20)
+    }
+  }
+  fc <- fs_rbind_union(parts)
+  if (failed) message("Not saving ", basename(f), ": a year failed; rerun to retry.") else if (!is.null(fc)) utils::write.csv(fc, f, row.names = FALSE)
+}
+message("Award financial (File C) files in ", fc_dir)

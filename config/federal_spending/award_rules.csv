@@ -34,21 +34,32 @@ priority,cfda_filter,field,regex,cells,archetype,scope,confidence,ips_records,no
 33,^31\.,recipient,PERPETUA,Critical minerals (other)|Extraction,concessional_loan,adjacent,high,,"Stibnite antimony-gold mine, Idaho (domestic)."
 34,^31\.,recipient,ANADARKO MOZAMBIQUE|REKO DIQ|BAPCO|PETROLEOS MEXICANOS|MINIST|SONANGOL,Out of scope|All,export_finance_promotion,out,high,,"Export credit for projects abroad (finance for assets abroad is excluded, as in the policy-strength records)."
 35,,cfda,^31\.,Out of scope|All,export_finance_promotion,out,medium,,"Ex-Im export credit for aircraft, working capital and other exports; energy exporters to be picked out by recipient if needed."
-36,,cfda,SOLAR FOR ALL|134\(A\)\(1\)|ZERO EMISSION TECHNOLOGIES,Solar|Deployment:0.8;Batteries|Deployment:0.2,capital_grant,in,high,,GGRF Solar for All (IRA 60103); terminated in 2025.
-37,,cfda,NATIONAL CLEAN INVESTMENT|CLEAN COMMUNITIES INVESTMENT|GREENHOUSE GAS REDUCTION FUND,Solar|Deployment:0.3;Buildings efficiency|Deployment:0.35;Electric Vehicles|Deployment:0.15;Batteries|Deployment:0.1;Electric Grid|Deployment:0.1,concessional_loan,in,low,,"GGRF National Clean Investment Fund and Clean Communities Investment Accelerator (IRA 60103); grants to green-finance intermediaries, terminated in 2025; mix assumed."
-38,,cfda,CLEAN SCHOOL BUS,Electric Vehicles|Deployment:0.9;Transport (non-EV)|All:0.1,capital_grant,in,high,,IIJA Clean School Bus (mostly electric).
-39,,cfda,HEAVY.DUTY,Electric Vehicles|Deployment,capital_grant,in,high,,IRA 60101 Clean Heavy-Duty Vehicles.
-40,,cfda,CLEAN PORTS|AIR POLLUTION AT PORTS,Electric Vehicles|Deployment:0.5;Transport (non-EV)|All:0.5,capital_grant,in,medium,,IRA 60102 Clean Ports.
-41,,cfda,DIESEL EMISSION|CLEAN DIESEL,Electric Vehicles|Deployment:0.3;Transport (non-EV)|All:0.7,capital_grant,adjacent,medium,,"DERA (diesel replacement, part electric)."
-42,,cfda,CLIMATE POLLUTION REDUCTION,Cross-cutting energy|All,capital_grant,adjacent,medium,,IRA 60114 CPRG; implementation grants span sectors (award text could split).
-43,,cfda,METHANE EMISSIONS REDUCTION,Gas|Extraction:0.6;Oil|Extraction:0.4,capital_grant,in,medium,US-IRA-METHANE,IRA 60113 Methane Emissions Reduction Program grants.
-44,,cfda,ENVIRONMENTAL PRODUCT DECLARATION|LOW EMBODIED CARBON,Industrial decarbonisation|All,public_data_information,adjacent,high,,"IRA 60112, 60116."
-45,,cfda,^66\.,Out of scope|All,capital_grant,out,medium,,"Other EPA assistance (water revolving funds, Superfund, brownfields, air and environmental justice grants)."
-46,,cfda,RURAL ENERGY FOR AMERICA,Solar|Deployment:0.7;Batteries|Deployment:0.1;Wind|Deployment:0.1;Geothermal|Deployment:0.1,capital_grant,in,medium,,REAP grants and loan guarantees (IRA 22002 added funds).
-47,,cfda,EMPOWERING RURAL AMERICA|NEW ERA,Solar|Deployment:0.4;Wind|Deployment:0.3;Batteries|Deployment:0.2;Electric Grid|Deployment:0.1,capital_grant,in,low,,IRA 22004 New ERA.
-48,,cfda,POWERING AFFORDABLE CLEAN ENERGY|\bPACE\b,Solar|Deployment:0.6;Wind|Deployment:0.2;Batteries|Deployment:0.2,concessional_loan,in,low,,IRA 22001 PACE loans.
-49,,cfda,RURAL ENERGY SAVINGS,Buildings efficiency|Deployment,concessional_loan,adjacent,high,,
-50,,cfda,HIGH ENERGY COST,Electric Grid|Deployment:0.5;Solar|Deployment:0.3;Batteries|Deployment:0.2,capital_grant,in,low,,
-51,,cfda,BIOREFINER|ADVANCED BIOFUEL|BIOENERGY,Bioenergy and fuels|All,loan_guarantee,adjacent,high,,9003 biorefinery guarantees; advanced biofuel payments.
-52,,cfda,ELECTRIFICATION|ELECTRIC,Electric Grid|Deployment:0.7;Gas|Deployment:0.1;Solar|Deployment:0.1;Batteries|Deployment:0.1,concessional_loan,in,low,US-RURAL-TRIBAL-ENERGY-FINANCE,RUS electric loans to co-ops (mostly distribution); split assumed.
-53,,cfda,^10\.,Out of scope|All,concessional_loan,out,medium,,"RUS water, telecom and other USDA loans."
+36,^(20\.2|23\.|20\.9),cfda,^20\.277|NATIONAL ELECTRIC VEHICLE,Electric Vehicles|Deployment,enabling_infrastructure,in,high,US-NEVI-CFI,NEVI formula programme (IIJA Div. J): its own assistance listing.
+37,^(20\.2|23\.|20\.9),description,ELECTRIC VEHICLE|\bNEVI\b|EV CHARG|CHARGER|CHARGING (STATION|INFRASTRUCTURE)|ALTERNATIVE FUEL CORRIDOR,Electric Vehicles|Deployment,enabling_infrastructure,in,medium,US-NEVI-CFI,NEVI formula projects before FY2026 (booked under 20.205 until FHWA gave NEVI its own listing) and other charging projects.
+38,^(20\.2|23\.|20\.9),cfda,.,Out of scope|All,out_of_scope,out,high,,"Bridge formula and investment programmes, highway formula, freight, tribal, Appalachian and other highway awards."
+39,^20\.526,description,^(?!.*(BATTERY|BATTERY.ELECTRIC|\bBEBS?\b|CHARG)).*(HYDROGEN|FUEL.CELL),Electric Vehicles|Deployment:0.5;Green Hydrogen|Deployment:0.5,capital_grant,in,low,US-FTA-LOW-NO,"Hydrogen fuel-cell buses and fuelling stations (half vehicle, half hydrogen)."
+40,^20\.526,description,ZERO.EMISSION|BATTERY|ELECTRIC|\bBEBS?\b|\bZEBS?\b|CHARG,Electric Vehicles|Deployment,capital_grant,in,medium,US-FTA-LOW-NO,"Battery-electric and other zero-emission buses, chargers and facilities (Low-No and 5339(b) awards that buy them)."
+41,^20\.526,description,\bCNG\b|COMPRESSED NATURAL GAS|NATURAL GAS|PROPANE|HYBRID|DIESEL|\bRNG\b,Transport (non-EV)|All,capital_grant,adjacent,medium,US-FTA-LOW-NO,"Low-emission (not zero-emission) buses: CNG, propane, hybrid, clean diesel."
+42,^20\.526,description,LOW.?NO|LOW OR NO|NO.EMISSION|5339 ?\(C\),Electric Vehicles|Deployment:0.75;Transport (non-EV)|All:0.25,capital_grant,in,low,US-FTA-LOW-NO,Low-No awards whose text names no fleet type; zero-emission share assumed.
+43,^20\.526,cfda,.,Out of scope|All,out_of_scope,out,medium,,Bus and bus-facility awards that buy ordinary buses or facilities (5339(a)/(b)).
+44,^20\.5,cfda,.,Out of scope|All,out_of_scope,out,high,,"State of good repair, formula, rural, seniors and disabilities, capital investment and other transit awards. Formula awards that also mention zero-emission buses stay out: their IIJA money is not separable from the rest."
+45,^81\.(086|010),cfda,.,Electric Vehicles|Deployment,rd_grant_mission,in,high,US-NEVI-CFI,"Joint Office of Energy and Transportation awards made through DOE listings (EV charging testing, reliability and technical assistance), paid from FHWA's highway infrastructure account."
+46,^(20\.|15\.),cfda,.,Out of scope|All,out_of_scope,out,high,,"Rail, university transportation centres, ports, tribal roads and other listings funded from these accounts."
+47,,cfda,SOLAR FOR ALL|134\(A\)\(1\)|ZERO EMISSION TECHNOLOGIES,Solar|Deployment:0.8;Batteries|Deployment:0.2,capital_grant,in,high,,GGRF Solar for All (IRA 60103); terminated in 2025.
+48,,cfda,NATIONAL CLEAN INVESTMENT|CLEAN COMMUNITIES INVESTMENT|GREENHOUSE GAS REDUCTION FUND,Solar|Deployment:0.3;Buildings efficiency|Deployment:0.35;Electric Vehicles|Deployment:0.15;Batteries|Deployment:0.1;Electric Grid|Deployment:0.1,concessional_loan,in,low,,"GGRF National Clean Investment Fund and Clean Communities Investment Accelerator (IRA 60103); grants to green-finance intermediaries, terminated in 2025; mix assumed."
+49,,cfda,CLEAN SCHOOL BUS,Electric Vehicles|Deployment:0.9;Transport (non-EV)|All:0.1,capital_grant,in,high,,IIJA Clean School Bus (mostly electric).
+50,,cfda,HEAVY.DUTY,Electric Vehicles|Deployment,capital_grant,in,high,,IRA 60101 Clean Heavy-Duty Vehicles.
+51,,cfda,CLEAN PORTS|AIR POLLUTION AT PORTS,Electric Vehicles|Deployment:0.5;Transport (non-EV)|All:0.5,capital_grant,in,medium,,IRA 60102 Clean Ports.
+52,,cfda,DIESEL EMISSION|CLEAN DIESEL,Electric Vehicles|Deployment:0.3;Transport (non-EV)|All:0.7,capital_grant,adjacent,medium,,"DERA (diesel replacement, part electric)."
+53,,cfda,CLIMATE POLLUTION REDUCTION,Cross-cutting energy|All,capital_grant,adjacent,medium,,IRA 60114 CPRG; implementation grants span sectors (award text could split).
+54,,cfda,METHANE EMISSIONS REDUCTION,Gas|Extraction:0.6;Oil|Extraction:0.4,capital_grant,in,medium,US-IRA-METHANE,IRA 60113 Methane Emissions Reduction Program grants.
+55,,cfda,ENVIRONMENTAL PRODUCT DECLARATION|LOW EMBODIED CARBON,Industrial decarbonisation|All,public_data_information,adjacent,high,,"IRA 60112, 60116."
+56,,cfda,^66\.,Out of scope|All,capital_grant,out,medium,,"Other EPA assistance (water revolving funds, Superfund, brownfields, air and environmental justice grants)."
+57,,cfda,RURAL ENERGY FOR AMERICA,Solar|Deployment:0.7;Batteries|Deployment:0.1;Wind|Deployment:0.1;Geothermal|Deployment:0.1,capital_grant,in,medium,,REAP grants and loan guarantees (IRA 22002 added funds).
+58,,cfda,EMPOWERING RURAL AMERICA|NEW ERA,Solar|Deployment:0.4;Wind|Deployment:0.3;Batteries|Deployment:0.2;Electric Grid|Deployment:0.1,capital_grant,in,low,,IRA 22004 New ERA.
+59,,cfda,POWERING AFFORDABLE CLEAN ENERGY|\bPACE\b,Solar|Deployment:0.6;Wind|Deployment:0.2;Batteries|Deployment:0.2,concessional_loan,in,low,,IRA 22001 PACE loans.
+60,,cfda,RURAL ENERGY SAVINGS,Buildings efficiency|Deployment,concessional_loan,adjacent,high,,
+61,,cfda,HIGH ENERGY COST,Electric Grid|Deployment:0.5;Solar|Deployment:0.3;Batteries|Deployment:0.2,capital_grant,in,low,,
+62,,cfda,BIOREFINER|ADVANCED BIOFUEL|BIOENERGY,Bioenergy and fuels|All,loan_guarantee,adjacent,high,,9003 biorefinery guarantees; advanced biofuel payments.
+63,,cfda,ELECTRIFICATION|ELECTRIC,Electric Grid|Deployment:0.7;Gas|Deployment:0.1;Solar|Deployment:0.1;Batteries|Deployment:0.1,concessional_loan,in,low,US-RURAL-TRIBAL-ENERGY-FINANCE,RUS electric loans to co-ops (mostly distribution); split assumed.
+64,,cfda,^10\.,Out of scope|All,concessional_loan,out,medium,,"RUS water, telecom and other USDA loans."

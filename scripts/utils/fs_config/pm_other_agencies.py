@@ -5,7 +5,8 @@ Rules of thumb, so these agencies sit consistently with NIPO and the DOE / EPA /
 - follow NIPO's treatment where it has a record (AML reclamation = Coal|Recovery, coal-community support = Coal,
   federal leasing = fossil extraction under permitting_reform);
 - regulators and safety enforcement (BSEE, PHMSA, FAA, NHTSA) are out, as FERC and NRC are in the DOE rows;
-- where a File B line bundles an energy programme with others, use the statutory share of the line's appropriation and
+- where a File B line bundles an energy programme with others, split it by the awards it funds (File C, AWARD_MIX) when
+  they are pulled (FHWA 069-0548, FTA 069-2812); otherwise use the statutory share of the line's appropriation and
   mark it low or medium confidence (the share is of budget authority, so it misstates obligations while one programme
   obligates faster than the rest);
 - Treasury elective payments and point-of-sale credits are tax expenditures paid as outlays: they also appear in the
@@ -20,16 +21,19 @@ TE_NOTE = "Also in the tax-expenditure outlay ledger (Treasury Table 5); never a
 
 ROWS = [
  # ---- Transportation ----
- ["069-0548", "^HIGHWAY INFRASTRUCTURE PROGRAMS$", "Electric Vehicles|Deployment:0.106;Out of scope|All:0.894", "enabling_infrastructure",
-  "Market Expansion", "in", "low", "US-NEVI-CFI", "", "",
-  "IIJA Div. J highway infrastructure programs, USD 9.454bn a year: NEVI formula USD 1bn a year (10.6%), the rest mainly the bridge "
-  "formula programme. Statutory share; NEVI obligates more slowly than bridges, so this overstates NEVI obligations.", IIJA],
+ ["069-0548", "^HIGHWAY INFRASTRUCTURE PROGRAMS$", "AWARD_MIX", "enabling_infrastructure",
+  "Market Expansion", "in", "high", "US-NEVI-CFI", "", "",
+  "IIJA Div. J highway infrastructure programs (USD 9.454bn a year: NEVI formula USD 1bn, the rest mainly bridges). Split by "
+  "the IIJA obligations of the awards this account funds (File C): NEVI has its own assistance listing, 20.277. The "
+  "statutory share (10.6%) was used until 2026-11-29.", IIJA],
  ["069-8083", "CHARGING AND FUELING", "Electric Vehicles|Deployment:0.9;Green Hydrogen|Deployment:0.1", "enabling_infrastructure",
   "Market Expansion", "in", "high", "US-NEVI-CFI", "", "", "Charging and Fueling Infrastructure discretionary grants (IIJA, USD 2.5bn)."],
- ["069-2812", "^IIJA ACT", "Electric Vehicles|Deployment:0.51;Out of scope|All:0.49", "capital_grant", "Market Expansion", "in", "medium",
+ ["069-2812", "^IIJA ACT", "AWARD_MIX", "capital_grant", "Market Expansion", "in", "medium",
   "US-FTA-LOW-NO", "", "",
-  "IIJA Div. J transit infrastructure grants, USD 2.05bn a year: Low or No Emission buses USD 1.05bn, State of Good Repair "
-  "USD 0.95bn (FTA FY2025 apportionments notice, Federal Register doc. 2025-17784). Statutory share."],
+  "IIJA Div. J transit infrastructure grants (USD 2.05bn a year: Low or No Emission buses USD 1.05bn, State of Good Repair "
+  "USD 0.95bn; FTA FY2025 apportionments notice, Federal Register doc. 2025-17784). Split by the IIJA obligations of the "
+  "awards this account funds (File C); bus awards (20.526) by fleet type in their descriptions (rules_dot.py). The "
+  "statutory share (51%) was used until 2026-11-29."],
  ["069-1402", ".*", "Gas|Deployment", "capital_grant", "Market Expansion", "in", "high", "", "", "",
   "Natural Gas Distribution Infrastructure Safety and Modernization grants (IIJA, USD 1bn): replacing leak-prone municipal gas mains."],
  ["069-1339", "SUSTAINABLE AVIATION FUEL", "Bioenergy and fuels|All", "capital_grant", "Early Adopters", "adjacent", "high", "", "", "",

@@ -1,6 +1,7 @@
 # Federal spending tracker: build (docs/federal-spending-tracker-methodology.md).
 #
-# Reads the raw USAspending account files (scripts/47_pull_federal_spending.R), the Treasury OTA tax expenditure
+# Reads the raw USAspending account files (scripts/47_pull_federal_spending.R), award summaries and File C award
+# financial rows (scripts/49_pull_federal_awards.R), the Treasury OTA tax expenditure
 # workbooks and the statute tables in config/federal_spending/, classifies every line to NIPO technology x stage cells
 # and instrument archetypes (R/federal_spending/fs_engine.R), and writes under data/processed/federal_spending/:
 #   file_b_lines.csv        File B lines (direct funding) split across cells: obligations and outlays
@@ -73,6 +74,14 @@ awards <- if (is.null(aw_raw)) data.frame() else fs_classify_awards(aw_raw, arul
 if (nrow(awards)) awards$gta_intervention_type <- gta$gta_intervention_type[match(awards$archetype, gta$archetype)]
 award_mix <- if (nrow(awards)) fs_award_mix(awards) else character(0)
 message(sprintf("Awards: %d prime awards from %s", if (is.null(aw_raw)) 0L else nrow(aw_raw), paste(basename(aw_files), collapse = ", ")))
+# File C (award financial, scripts/49 account-filtered pulls): per-account award obligations. Their mixes go first.
+fc_files <- Sys.glob(file.path(raw_dir, "usaspending_award_financial", "*.csv"))
+fc <- if (length(fc_files)) do.call(rbind, lapply(fc_files, function(f) rd_chr(f)[, c("treasury_account_symbol", "federal_account_symbol",
+  "direct_or_reimbursable_funding_source", "disaster_emergency_fund_code", "transaction_obligated_amount", "cfda_number", "cfda_title",
+  "recipient_name", "prime_award_base_transaction_description", "fiscal_year")])) else NULL
+if (!is.null(fc)) fc <- fc[toupper(fc$direct_or_reimbursable_funding_source) != "R", , drop = FALSE]
+award_mix <- c(fs_award_financial_mix(fc, arules), award_mix)
+message(sprintf("File C: %d award x account rows from %s", if (is.null(fc)) 0L else nrow(fc), paste(basename(fc_files), collapse = ", ")))
 
 lines <- fs_classify_file_b(b, pmap, ocmap, rules, award_mix)
 lines$gta_intervention_type <- gta$gta_intervention_type[match(lines$archetype, gta$archetype)]
