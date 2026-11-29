@@ -39,3 +39,13 @@ describe.skipIf(!aibPresent)('partnership change bundle is current', () => {
     ).toBe(aib.files?.compacts);
   });
 });
+
+describe.skipIf(!present)('cell context is current', () => {
+  it('the cell context NEIS Intelligence reads describes the shipped posture core', () => {
+    const changes = read('changes/manifest.json');
+    if (!changes.context) return; // a build without the cell context (older exports)
+    const posture = read('posture/manifest.json');
+    const ctx = read(`changes/${String(changes.context)}`);
+    expect(ctx.core, `changes/${String(changes.context)} describes ${String(ctx.core)} but the posture bundle ships ${String(posture.core)}: re-export with scripts/91`).toBe(posture.core);
+  });
+});

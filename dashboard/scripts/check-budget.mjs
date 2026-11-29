@@ -338,7 +338,7 @@ const changesManifest = readManifest(join(changesDir, 'manifest.json'));
 const changesFile = (name) => (name && existsSync(join(changesDir, name)) ? gz(join(changesDir, name)) : (name ? (fail(`change file ${name} is listed in its manifest but missing`), 0) : 0));
 const aibChangesManifest = existsSync(join(changesDir, 'aib-manifest.json')) ? readManifest(join(changesDir, 'aib-manifest.json')) : null;
 const changesData = (changesManifest
-  ? gz(join(changesDir, 'manifest.json')) + changesFile(changesManifest.changes) + changesFile(changesManifest.assessments)
+  ? gz(join(changesDir, 'manifest.json')) + changesFile(changesManifest.changes) + changesFile(changesManifest.assessments) + changesFile(changesManifest.context)
   : 0) + (aibChangesManifest ? gz(join(changesDir, 'aib-manifest.json')) + changesFile(aibChangesManifest.changes) : 0);
 
 // ---- the figures -------------------------------------------------------------------------------------

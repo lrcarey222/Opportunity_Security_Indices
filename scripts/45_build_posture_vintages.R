@@ -324,7 +324,10 @@ unlink(list.files(bundle_dir, pattern = "^assessments\\..*\\.json$", full.names 
 ax_file <- sprintf("assessments.%s.json", md5_8(ax_txt))
 writeLines(ax_txt, file.path(bundle_dir, ax_file), useBytes = TRUE)
 writeLines(to_json(list(schema = CHANGE_SCHEMA, schema_version = CHANGE_SCHEMA_VERSION, created = created, git_commit = head_sha,
-                        changes = file, assessments = ax_file, latest = utils::tail(ids, 1), n_vintages = length(ids),
+                        changes = file, assessments = ax_file,
+                        # the cell context scripts/91 wrote for NEIS Intelligence's AIB lens, when present
+                        context = { cf <- basename(list.files(bundle_dir, pattern = "^cell-context[.].*[.]json$")); if (length(cf)) utils::tail(cf, 1) else NULL },
+                        latest = utils::tail(ids, 1), n_vintages = length(ids),
                         n_changes = nrow(all_changes)), pretty = TRUE),
            file.path(bundle_dir, "manifest.json"), useBytes = TRUE)
 message(sprintf("wrote %d vintages to %s, %d change records, bundle %s (%.0f KB)", length(keep), vint_dir, nrow(all_changes), file, nchar(txt, "bytes") / 1024))

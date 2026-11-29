@@ -30,7 +30,8 @@ source(local({
 #   --no-vintages   skip the change layer (scripts/45), which otherwise runs after an export to the default dir
 
 library(dplyr)
-for (f in c("R/utils/supply_chain_stages.R", "R/dashboard/posture/posture_export.R", "R/dashboard/posture/posture_signals.R")) source(file.path(repo_root, f))
+for (f in c("R/utils/supply_chain_stages.R", "R/dashboard/posture/posture_export.R", "R/dashboard/posture/posture_signals.R",
+            "R/dashboard/posture/posture_context.R")) source(file.path(repo_root, f))
 
 config <- getOption("opportunity_security.config")
 processed_dir <- file.path(repo_root, config$processed_dir)
@@ -124,6 +125,21 @@ change_stamps <- list(
                                                created = ledger$created, n = length(ledger$files), files = ledger$files),
   raw_inputs = change_raw_inputs_stamp(file.path(repo_root, config$raw_data_dir, "raw_inputs_resolved.yml"))
 )
+# The cell context NEIS Intelligence reads for its AIB lens (R/dashboard/posture/posture_context.R): written beside the
+# change data, where NEIS reads it (AIB_DATA_SOURCE), only for the shipped location; scripts/45 names it in the
+# changes manifest. It carries the Explorer's labels: NEIS takes its vocabulary from here.
+if (identical(normalizePath(out_dir, winslash = "/", mustWork = FALSE),
+              normalizePath(file.path(repo_root, "dashboard", "public", "data", "posture"), winslash = "/", mustWork = FALSE))) {
+  ctx_dir <- file.path(repo_root, "dashboard", "public", "data", "changes")
+  dir.create(ctx_dir, recursive = TRUE, showWarnings = FALSE)
+  ctx_labels <- cl_cfg$labels
+  ctx <- posture_context_doc(tbl, techs = unlist(core$meta$techs), stage_display = stage_display, thresholds = core$meta$thresholds,
+                             labels = ctx_labels, created = created, git_commit = git_commit, core_file = core_file$file,
+                             id_prefix = cl_cfg$assessment_id_prefix %||% "aib:posture")
+  ctx_txt <- to_json(ctx)
+  unlink(list.files(ctx_dir, pattern = "^cell-context[.].*[.]json$", full.names = TRUE))
+  writeLines(ctx_txt, file.path(ctx_dir, sprintf("cell-context.%s.json", md5_8(ctx_txt))), useBytes = TRUE)
+}
 manifest <- list(
   schema = POSTURE_SCHEMA, schema_version = POSTURE_SCHEMA_VERSION, created = created, git_commit = git_commit,
   core = core_file$file, core_bytes = core_file$bytes, signals = signals_file$file,
