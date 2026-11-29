@@ -49,7 +49,7 @@ USD 660bn), and OBBBA (P.L. 119-21, 2025) repealed or phased down many credits a
 | Ledger | Source | Unit | Notes |
 |---|---|---|---|
 | Authorized / enacted | Statute: `legislation_provisions.csv` (RMI 2022 provisions, mapped) | Amount in law | CHIPS amounts are authorizations; IIJA and IRA are appropriations; tax credits are 2022 scores |
-| Appropriated | USAspending File A `budget_authority_appropriated_amount` by TAS and fiscal year | Budget authority | IIJA and CHIPS cumulative budgetary resources by account from the DEFC endpoint (File A has no DEFC) |
+| Appropriated | USAspending File A `budget_authority_appropriated_amount` by TAS and fiscal year | Budget authority | File A has no DEFC: IIJA budgetary resources come from the DEFC endpoint by agency (split across accounts by IIJA obligations); CHIPS is its own account (013-0520) |
 | Obligated | USAspending File B `obligations_incurred` by TAS x program activity x object class x DEFC | Obligations, fiscal year to date at period 12 | Direct funding only (reimbursable work for other agencies dropped) |
 | Outlaid | File B `gross_outlay_amount_FYB_to_period_end` | Gross outlays | Plus Treasury Table 5 outlays for refundable and elective-pay credits |
 | Tax expenditure | Treasury OTA tables (FY2023-FY2027 editions), Table 1 revenue loss and Table 5 outlays | Estimated revenue loss | Each edition's first year is the nearest-to-actual estimate; later years are projections; not additive |
@@ -57,9 +57,9 @@ USD 660bn), and OBBBA (P.L. 119-21, 2025) repealed or phased down many credits a
 **Data.** `scripts/47_pull_federal_spending.R` requests USAspending account downloads (File A account balances and
 File B object class x program activity) for the agencies in `config/federal_spending/agencies.csv` (DOE, EPA, Commerce,
 DOT, Interior, USDA, Treasury, GSA, HUD, Ex-Im, and DoD's Defense Production Act accounts), FY2018-2025, the DEFC
-account totals for Z+1 (IIJA) and 8 (CHIPS), and the Treasury tax expenditure workbooks.
+DEFC totals for Z+1 (IIJA) by agency (the federal-account query times out at the API gateway, so it is saved only when it answers), and the Treasury tax expenditure workbooks.
 
-**Legislation** (`legislation_rules.csv`, first match): DEFC Z or 1 = IIJA; DEFC 8 = CHIPS; program activities labelled
+**Legislation** (`legislation_rules.csv`, first match): DEFC Z or 1 = IIJA; CHIPS = the CHIPS for America Fund (013-0520) and NIST program activities labelled CHIPS (CHIPS lines carry DEFC Q; DEFC 8 belongs to an unrelated Justice account); program activities labelled
 Inflation Reduction Act = IRA; DOE, EPA, USDA and other accounts first available in FY2022 for three to ten years = IRA
 (annual appropriations are one- or two-year or no-year); everything else = base (annual and permanent) appropriations.
 
@@ -95,7 +95,7 @@ DEFCs.
   (Solar for All, GGRF lending funds, clean school bus, heavy-duty vehicles, ports, REAP, New ERA, PACE). Uncertain
   borrowers (ANDP Holdco's 2026 commitments) stay Unclassified rather than guessed.
 - **Programme and law** come from `award_programs.csv` (loan-number prefixes: A = ATVM, EIR = section 1706, TE = tribal),
-  the award's DEFC (Z or 1 = IIJA, 8 = CHIPS), or its funding Treasury account through the legislation rules.
+  the award's DEFC (Z or 1 = IIJA), or its funding Treasury account through the legislation rules.
 - **Loans** add two ledgers, `loan_face_value` (credit volume) and `loan_subsidy_cost`, by commitment year. Face value is
   not spending and is never added to the obligation ledgers. USAspending restates the full face value on every
   modification and the award summary adds them up (DOE's loans summed to USD 241bn), so face value and subsidy cost come

@@ -103,8 +103,8 @@ for (a in seq_len(nrow(agencies) * !("--skip-accounts" %in% args))) {
 # DEFC account-level totals (cumulative to the latest period). The endpoint times out when sorted by amount, so sort by
 # description and page through.
 defc_dir <- file.path(raw_dir, "usaspending_defc"); dir.create(defc_dir, recursive = TRUE, showWarnings = FALSE)
-# For IIJA (Z, 1) the federal-account query hits the API gateway's 60 s limit (502, 2026-11-28) while CHIPS (8) answers at
-# once, so the agency-level totals are always saved too (defc_<codes>_agency.json) and a failed account query is skipped.
+# DEFC 8 is not CHIPS (CHIPS lines carry DEFC Q; the build tags them by account). For IIJA (Z, 1) the federal-account
+# query hits the API gateway's 60 s limit (502/504, 2026-11-28), so the agency-level totals are always saved too (defc_<codes>_agency.json) and a failed account query is skipped.
 defc_pages <- function(endpoint, codes) {
   pages <- list(); page <- 1
   repeat {
@@ -117,7 +117,7 @@ defc_pages <- function(endpoint, codes) {
   }
   pages
 }
-for (codes in list(c("Z", "1"), "8")) {
+for (codes in list(c("Z", "1"))) {
   tag <- paste(codes, collapse = "")
   for (lvl in c("agency", "federal_account")) {
     f <- file.path(defc_dir, paste0("defc_", tag, if (lvl == "agency") "_agency", ".json"))

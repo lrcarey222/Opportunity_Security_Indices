@@ -168,7 +168,7 @@ fs_first_rule <- function(aw, rules) {
   list(index = out, rules = rules)
 }
 
-# Classify prime awards: programme and legislation (DEFC Z/1 -> IIJA, 8 -> CHIPS; else the programme rule; else the
+# Classify prime awards: programme and legislation (DEFC Z/1 -> IIJA; else the programme rule; else the
 # funding TAS through the legislation rules), technology cells and archetype (award rules), and the four measures.
 fs_classify_awards <- function(aw, arules, aprog, leg_rules) {
   if (!nrow(aw)) return(data.frame())
@@ -179,8 +179,8 @@ fs_classify_awards <- function(aw, arules, aprog, leg_rules) {
   defc <- if (is.null(aw$disaster_emergency_fund_codes)) rep("", nrow(aw)) else aw$disaster_emergency_fund_codes
   tas_leg <- fs_tag_legislation(cbind(tas, disaster_emergency_fund_code = "", program_activity_name =
                                         if (is.null(aw$program_activities_funding_this_award)) "" else aw$program_activities_funding_this_award), leg_rules)
-  leg <- ifelse(grepl("(^|;)[[:space:]]*(Z|1)[[:space:]]*:", defc), "IIJA", ifelse(grepl("(^|;)[[:space:]]*8[[:space:]]*:", defc), "CHIPS",
-           ifelse(!is.na(pr$index) & pp$legislation != "Base", pp$legislation, tas_leg)))
+  leg <- ifelse(grepl("(^|;)[[:space:]]*(Z|1)[[:space:]]*:", defc), "IIJA",
+           ifelse(!is.na(pr$index) & pp$legislation != "Base", pp$legislation, tas_leg))
   out <- data.frame(pull_id = aw$pull_id, award_key = aw$assistance_award_unique_key %||% aw$award_id_fain, fiscal_year = aw$fiscal_year,
                     recipient_name = aw$recipient_name, cfda = sub(":.*$", "", aw$cfda_numbers_and_titles),
                     program = ifelse(is.na(pr$index), NA_character_, pp$program), legislation = leg,

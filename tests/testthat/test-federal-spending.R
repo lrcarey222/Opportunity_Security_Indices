@@ -23,12 +23,12 @@ test_that("cell strings parse, take the remaining share and validate", {
   expect_equal(fs_parse_cells(NA)$tech, "Unclassified")
 })
 
-test_that("legislation tags follow DEFC first, then IRA accounts, else base", {
+test_that("legislation tags follow DEFC, then the CHIPS fund, then IRA accounts, else base (DEFC 8 is not CHIPS)", {
   rules <- fst_cfg("legislation_rules.csv")
-  d <- rbind(fst_b(disaster_emergency_fund_code = "Z"), fst_b(disaster_emergency_fund_code = "1"), fst_b(disaster_emergency_fund_code = "8"),
+  d <- rbind(fst_b(disaster_emergency_fund_code = "Z"), fst_b(disaster_emergency_fund_code = "1"), fst_b(federal_account_symbol = "013-0520"), fst_b(disaster_emergency_fund_code = "8"),
              fst_b(beginning_period_of_availability = "2022", ending_period_of_availability = "2031"),
              fst_b(beginning_period_of_availability = "2024", ending_period_of_availability = "2025"), fst_b())
-  expect_equal(fs_tag_legislation(d, rules), c("IIJA", "IIJA", "CHIPS", "IRA", "Base", "Base"))
+  expect_equal(fs_tag_legislation(d, rules), c("IIJA", "IIJA", "CHIPS", "Base", "IRA", "Base", "Base"))
 })
 
 test_that("the most specific program row wins and reimbursable work is dropped", {
