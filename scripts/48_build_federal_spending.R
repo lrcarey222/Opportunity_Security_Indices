@@ -13,6 +13,8 @@
 #   unmapped_lines.csv      direct support obligations whose account and program activity have no map row (to curate)
 #   awards_classified.csv   prime awards (scripts/49) split across cells: obligations, outlays, loan face value, subsidy cost
 #   unmapped_awards.csv     awards no award rule matches (to curate)
+#   iija_budget_authority.csv  IIJA cumulative budgetary resources by agency (DEFC endpoint) split by its IIJA obligation mix
+#   iija_reconciliation.csv    by agency: DEFC budgetary resources, obligations and outlays beside File A / File B IIJA totals
 #
 # Usage: Rscript scripts/48_build_federal_spending.R
 # Environment: OPSI_FS_RAW_DIR (default data/raw/federal_spending), OPSI_FS_OUT_DIR (default data/processed/federal_spending)
@@ -77,6 +79,27 @@ lines$gta_intervention_type <- gta$gta_intervention_type[match(lines$archetype, 
 a$legislation <- fs_tag_legislation(transform(a, disaster_emergency_fund_code = "", program_activity_name = ""), rules)
 ba <- fs_allocate_budget_authority(a, lines)
 
+# IIJA cumulative budgetary resources by agency (scripts/47 saves the DEFC endpoint's agency totals; File A has no DEFC).
+defc_f <- file.path(raw_dir, "usaspending_defc", "defc_Z1_agency.json")
+iija_ba <- iija_rec <- data.frame()
+if (file.exists(defc_f)) {
+  dj <- jsonlite::fromJSON(defc_f, simplifyVector = TRUE)
+  defc <- data.frame(code = dj$code, description = dj$description, total_budgetary_resources = dj$total_budgetary_resources,
+                     obligation = dj$obligation, outlay = dj$outlay, stringsAsFactors = FALSE)
+  iija_ba <- fs_allocate_defc_totals(defc, lines)
+  il <- lines[lines$legislation == "IIJA", , drop = FALSE]; il$code <- substr(il$federal_account_symbol, 1, 3)
+  ib <- ba[!is.na(ba$legislation) & ba$legislation == "IIJA", , drop = FALSE]; ib$code <- substr(ib$federal_account_symbol, 1, 3)
+  sum_by <- function(d, v) if (nrow(d)) tapply(d[[v]], d$code, sum) else numeric(0)
+  pick <- function(x, k) ifelse(k %in% names(x), x[k], 0)
+  ob <- sum_by(il, "obligations"); ou <- sum_by(il, "outlays"); fa <- sum_by(ib, "budget_authority")
+  insc <- tapply(iija_ba$budget_authority * (iija_ba$scope %in% c("in", "adjacent")), iija_ba$code, sum)
+  iija_rec <- data.frame(code = defc$code, agency_name = defc$description, in_pull = defc$code %in% agencies$toptier_code,
+                         defc_budgetary_resources = defc$total_budgetary_resources, defc_obligations = defc$obligation, defc_outlays = defc$outlay,
+                         file_b_obligations = pick(ob, defc$code), file_b_outlays = pick(ou, defc$code), file_a_budget_authority = pick(fa, defc$code),
+                         in_or_adjacent_budgetary_resources = pick(insc, defc$code), stringsAsFactors = FALSE)
+  iija_rec <- iija_rec[order(-iija_rec$defc_budgetary_resources), ]
+}
+
 # Treasury OTA tax expenditures: Table 1 (revenue loss) and Table 5 (outlays), every edition present.
 te_files <- Sys.glob(file.path(raw_dir, "treasury_te", "Tax-Expenditures-*.xlsx"))
 te <- do.call(rbind, lapply(te_files, function(f) {
@@ -109,7 +132,9 @@ if (nrow(awards)) {
 led$gta_intervention_type <- gta$gta_intervention_type[match(led$archetype, gta$archetype)]
 
 # Program lines that fund each US policy record (a line linked to several records is shown in each, flagged shared).
-links <- sup[!is.na(sup$ips_records) & nzchar(sup$ips_records), , drop = FALSE]
+# Only the line's in-scope cells count: a statutory-share line (FHWA highway programmes for NEVI, the DPA Fund) carries the
+# record on its out-of-scope remainder too.
+links <- sup[!is.na(sup$ips_records) & nzchar(sup$ips_records) & sup$scope != "out", , drop = FALSE]
 lk <- do.call(rbind, lapply(seq_len(nrow(links)), function(i) {
   ids <- strsplit(links$ips_records[i], ";", fixed = TRUE)[[1]]
   data.frame(policy_id = ids, fiscal_year = links$fiscal_year[i], legislation = links$legislation[i], obligations = links$obligations[i],
@@ -143,6 +168,7 @@ dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 w <- function(x, f) utils::write.csv(x, file.path(out_dir, f), row.names = FALSE)
 w(lines, "file_b_lines.csv"); w(ba, "budget_authority.csv"); w(te_cells, "tax_expenditures.csv"); w(stat, "statutory_cells.csv")
 w(led, "ledger_cells.csv"); w(ips_links, "ips_record_links.csv"); w(unm_sum, "unmapped_lines.csv"); w(awards, "awards_classified.csv")
+if (nrow(iija_ba)) { w(iija_ba, "iija_budget_authority.csv"); w(iija_rec, "iija_reconciliation.csv") }
 if (nrow(awards)) w(fs_total(awards[awards$scope == "unmapped", , drop = FALSE], c("pull_id", "cfda", "recipient_name"), "obligations"), "unmapped_awards.csv")
 tot <- function(l, s) sum(led$amount[led$ledger == l & led$scope %in% s]) / 1e9
 message(sprintf("Ledgers FY%s-%s (USD bn, in-scope / adjacent): appropriated %.1f / %.1f; obligated %.1f / %.1f; outlaid %.1f / %.1f; unmapped support obligations %.1f",

@@ -53,14 +53,21 @@ fs_tag_legislation <- function(df, rules) {
 }
 
 # Program map: rows keyed by federal account (exact) and a program-activity regex; the most specific row wins
-# (priority column, then a non-default regex before the account default '.*').
+# (priority column, then a non-default regex before the account default '.*'). An optional `defc_regex` limits a row to
+# lines with a matching disaster emergency fund code (e.g. IIJA money only) and puts it ahead of the account's other rows.
 fs_match_program <- function(df, pmap) {
   # an agency default ("012-*") is tried after every account-specific row; file order breaks ties
-  default_pri <- ifelse(grepl("\\*", pmap$federal_account), 1000, ifelse(pmap$pa_regex %in% c("", ".*"), 100, 10)) + seq_len(nrow(pmap)) / 1e4
+  has_defc <- if (is.null(pmap$defc_regex)) rep(FALSE, nrow(pmap)) else !is.na(pmap$defc_regex) & nzchar(pmap$defc_regex)
+  default_pri <- ifelse(grepl("\\*", pmap$federal_account), 1000, ifelse(pmap$pa_regex %in% c("", ".*"), 100, 10)) - 5 * has_defc + seq_len(nrow(pmap)) / 1e4
   pmap$priority <- if (is.null(pmap$priority)) default_pri else ifelse(is.na(pmap$priority) | !nzchar(pmap$priority), default_pri, pmap$priority)
   pmap$account_regex <- paste0("^", gsub("\\*", "[0-9]{4}", pmap$federal_account), "$")
   pmap$pa_regex[is.na(pmap$pa_regex) | !nzchar(pmap$pa_regex)] <- ".*"
-  m <- fs_first_match(df, pmap, list(account_regex = "federal_account_symbol", pa_regex = "program_activity_name"))
+  cols <- list(account_regex = "federal_account_symbol", pa_regex = "program_activity_name")
+  if (any(has_defc) && !is.null(df$disaster_emergency_fund_code)) {
+    pmap$defc_regex[!has_defc] <- ""
+    cols$defc_regex <- "disaster_emergency_fund_code"
+  }
+  m <- fs_first_match(df, pmap, cols)
   list(index = m$index, map = m$rules)
 }
 
@@ -304,6 +311,25 @@ fs_allocate_budget_authority <- function(a, classified) {
                legislation = mix$legislation, scope = mix$scope, budget_authority = r$budget_authority * w, basis = basis, stringsAsFactors = FALSE)
   })
   do.call(rbind, rows)
+}
+
+# IIJA cumulative budgetary resources by agency (USAspending DEFC endpoint, Z + 1; File A carries no DEFC, and the
+# endpoint's federal-account breakdown times out) split across cells by each agency's IIJA support-obligation mix.
+# `defc`: code (3-digit toptier), description, total_budgetary_resources, obligation, outlay. Agencies with no IIJA
+# obligations in the classified lines (not pulled) stay one unmapped row.
+fs_allocate_defc_totals <- function(defc, classified) {
+  sup <- classified[classified$legislation == "IIJA" & classified$counts_as_support & classified$obligations > 0, , drop = FALSE]
+  sup$code <- substr(sup$federal_account_symbol, 1, 3)
+  g <- if (nrow(sup)) stats::aggregate(obligations ~ code + tech + stage + archetype + scope, data = sup, FUN = sum) else NULL
+  do.call(rbind, lapply(seq_len(nrow(defc)), function(i) {
+    d <- defc[i, ]; tbr <- fs_num(d$total_budgetary_resources)
+    mix <- if (is.null(g)) g else g[g$code == d$code, , drop = FALSE]
+    if (is.null(mix) || !nrow(mix)) return(data.frame(code = d$code, agency_name = d$description, tech = "Unclassified", stage = "All",
+      archetype = "unclassified", scope = "unmapped", budget_authority = tbr, basis = "agency_not_in_pull", stringsAsFactors = FALSE))
+    data.frame(code = d$code, agency_name = d$description, tech = mix$tech, stage = mix$stage, archetype = mix$archetype, scope = mix$scope,
+               budget_authority = tbr * mix$obligations / sum(mix$obligations), basis = "defc_agency_total_x_iija_obligation_mix",
+               stringsAsFactors = FALSE)
+  }))
 }
 
 # Treasury OTA tax expenditures (long: edition, fiscal_year, line, table, amount_musd) -> cells via the map.

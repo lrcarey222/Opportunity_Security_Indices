@@ -2,9 +2,12 @@ priority,defc_regex,account_regex,bpoa_regex,epoa_regex,pa_regex,legislation,not
 1,^(Z|1)$,,,,,IIJA,"DEFC Z (emergency) and 1 (non-emergency), P.L. 117-58"
 2,,^013-0520$,,,,CHIPS,"CHIPS for America Fund (P.L. 117-167 Div. A sec. 102; incentives, R&D, workforce). Its lines carry DEFC Q: DEFC 8 is not CHIPS (only a Justice salaries account carries it)"
 3,,^013-,,,CHIPS|CREATING HELPFUL INCENTIVES TO PRODUCE SEMICONDUCTORS,CHIPS,"CHIPS-funded program activities in NIST accounts (013-0500, 013-0525)"
-4,,,,,INFLATION REDUCTION|\bIRA\b,IRA,Program activity labelled as IRA
-5,,^089-,^2022$,^20(2[4-9]|3[0-2])$,,IRA,"DOE accounts first available in FY2022 for 3-10 years: IRA sections 50121-50173, 30001 (annual DOE appropriations are 1-2 years or no-year)"
-6,,^068-,^2022$,^20(2[4-9]|3[0-2])$,,IRA,EPA multi-year accounts opened FY2022 (IRA Title VI) GGRF (IRA 60103) is the 068-2022/2024-0103 account.
-7,,^012-,^2022$,^20(2[4-9]|3[0-2])$,,IRA,USDA multi-year accounts opened FY2022 (IRA Title II)
-8,,^(047|086|069|014|097|013|020)-,^2022$,^20(2[4-9]|3[0-2])$,,IRA,"Other agencies: multi-year accounts opened FY2022 (GSA 60502-60506, HUD 30002, DOT 60501/60505, DOI 50221-50303, DOD/DPA 30001, Commerce 50241?); verify"
-9,,,,,,Base,Annual and permanent appropriations (and pre-2021 acts such as ARRA balances)
+4,,^020-0962$,,,,CHIPS,48D advanced manufacturing investment credit elective payments (CHIPS Act sec. 107)
+5,,^020-(0963|0964|0965)$,,,,IRA,"Elective payments (IRA 13801, sec. 6417) and point-of-sale clean vehicle credits (30D, 25E as amended by IRA 13401-13402); indefinite accounts"
+6,,,,,INFLATION REDUCTION|\bIRA\b,IRA,Program activity labelled as IRA
+7,,^089-,^2022$,^20(2[4-9]|3[0-2])$,,IRA,"DOE accounts first available in FY2022 for 3-10 years: IRA sections 50121-50173, 30001 (annual DOE appropriations are 1-2 years or no-year)"
+8,,^068-,^2022$,^20(2[4-9]|3[0-2])$,,IRA,EPA multi-year accounts opened FY2022 (IRA Title VI) GGRF (IRA 60103) is the 068-2022/2024-0103 account.
+9,,^012-,^2022$,^20(2[4-9]|3[0-2])$,,IRA,USDA multi-year accounts opened FY2022 (IRA Title II)
+10,,^086-0482$,,,,IRA,HUD Green and Resilient Retrofit Program (IRA 30002)
+11,,^(047|069|014|013|020)-,^2022$,^20(2[6-9]|3[0-2])$,,IRA,"Other agencies: accounts first available in FY2022 for five years or more (GSA 60502-60506 2022/2026 and 2022/2031, DOT 60501/60505 and FAA 40007 2022/2026, IRS 2022/2031, DOI and NOAA 2022/2026). Normal FAA, NOAA and IRS multi-year money runs to 2024 or 2025; HUD's normal accounts and DoD's DPA Fund are left out (the IRA DPA money is DOE's 089-0360)"
+12,,,,,,Base,Annual and permanent appropriations (and pre-2021 acts such as ARRA balances)

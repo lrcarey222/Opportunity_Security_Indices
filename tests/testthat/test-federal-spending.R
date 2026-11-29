@@ -177,3 +177,32 @@ test_that("loan face value comes from the latest transaction and duplicate award
   expect_equal(as.numeric(out$total_face_value_of_loan), c(0, 8081))
   expect_equal(out$superseded, c(TRUE, FALSE))
 })
+
+test_that("a map row with a DEFC filter takes only that money; the rest falls to the account or agency rows", {
+  pm <- fst_cfg("program_map.csv")
+  d <- rbind(fst_b(federal_account_symbol = "069-0548", program_activity_name = "HIGHWAY INFRASTRUCTURE PROGRAMS", disaster_emergency_fund_code = "Z"),
+             fst_b(federal_account_symbol = "069-0548", program_activity_name = "HIGHWAY INFRASTRUCTURE PROGRAMS", disaster_emergency_fund_code = "Q"))
+  m <- fs_match_program(d, pm)
+  expect_equal(m$map$ips_records[m$index[1]], "US-NEVI-CFI")
+  expect_equal(m$map$federal_account[m$index[2]], "069-*")
+})
+
+test_that("Treasury credit accounts and HUD's retrofit fund are IRA; normal multi-year money elsewhere is base", {
+  rules <- fst_cfg("legislation_rules.csv")
+  d <- rbind(fst_b(federal_account_symbol = "020-0963"), fst_b(federal_account_symbol = "020-0962"), fst_b(federal_account_symbol = "086-0482"),
+             fst_b(federal_account_symbol = "086-0302", beginning_period_of_availability = "2022", ending_period_of_availability = "2025"),
+             fst_b(federal_account_symbol = "069-8107", beginning_period_of_availability = "2022", ending_period_of_availability = "2024"),
+             fst_b(federal_account_symbol = "047-4542", beginning_period_of_availability = "2022", ending_period_of_availability = "2026"))
+  expect_equal(fs_tag_legislation(d, rules), c("IRA", "CHIPS", "IRA", "Base", "Base", "IRA"))
+})
+
+test_that("IIJA agency totals split by the agency's IIJA obligation mix; agencies outside the pull stay unmapped", {
+  cl <- data.frame(federal_account_symbol = c("089-0321", "089-0321", "089-0240"), legislation = c("IIJA", "IIJA", "Base"),
+                   counts_as_support = TRUE, obligations = c(30, 10, 99), tech = c("Solar", "Wind", "Out of scope"), stage = "Deployment",
+                   archetype = "capital_grant", scope = c("in", "in", "out"), stringsAsFactors = FALSE)
+  defc <- data.frame(code = c("089", "096"), description = c("DOE", "Corps"), total_budgetary_resources = c(100, 50), obligation = 0, outlay = 0)
+  out <- fs_allocate_defc_totals(defc, cl)
+  expect_equal(out$budget_authority[out$code == "089"], c(75, 25))
+  expect_equal(out$scope[out$code == "096"], "unmapped")
+  expect_equal(sum(out$budget_authority), 150)
+})
