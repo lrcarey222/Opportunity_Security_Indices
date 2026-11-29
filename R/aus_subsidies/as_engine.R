@@ -38,7 +38,7 @@ as_parse_date <- function(x) {
 as_prepare_grants <- function(awards, details = NULL) {
   g <- data.frame(record_id = awards$GA.ID, source = "grant", agency = awards$Agency, recipient = awards$Recipient.Name,
                   activity = awards$Grant.Activity, go_id = awards$GO.ID, category = awards$Category,
-                  face_value_aud = as_num(awards$Value..AUD.), year = as.integer(awards$approval_year), stringsAsFactors = FALSE)
+                  face_value_lcu = as_num(awards$Value..AUD.), year = as.integer(awards$approval_year), stringsAsFactors = FALSE)
   g$program <- ""; g$purpose <- ""; g$approval_date <- as.Date(NA)
   if (!is.null(details) && nrow(details)) {
     k <- match(g$record_id, details$GA.ID)
@@ -64,10 +64,10 @@ as_prepare_grants <- function(awards, details = NULL) {
 as_prepare_arena <- function(a) {
   g <- data.frame(record_id = paste0("ARENA-", a$id), source = "arena", agency = "Australian Renewable Energy Agency",
                   recipient = a$lead_organisation, activity = a$title, go_id = "", category = a$technology_label,
-                  face_value_aud = as_num(a$arena_funding_provided), year = as.integer(substr(a$start_date, 1, 4)),
+                  face_value_lcu = as_num(a$arena_funding_provided), year = as.integer(substr(a$start_date, 1, 4)),
                   program = ifelse(is.na(a$program), "", a$program), purpose = paste(a$technology_label, a$portfolio_name),
                   approval_date = as.Date(NA), instrument = "grant", gms_number = a$gms_number, stringsAsFactors = FALSE)
-  g <- g[!duplicated(paste(tolower(g$activity), g$face_value_aud)), , drop = FALSE]
+  g <- g[!duplicated(paste(tolower(g$activity), g$face_value_lcu)), , drop = FALSE]
   g[!grepl("Headstart", g$program, ignore.case = TRUE), , drop = FALSE]
 }
 
@@ -75,7 +75,7 @@ as_prepare_arena <- function(a) {
 # award when an ARENA project carries the same amount (within AUD 1,000).
 as_drop_arena_duplicates <- function(grants, arena) {
   is_arena <- grepl("Renewable Energy Agency", grants$agency)
-  dup <- is_arena & vapply(grants$face_value_aud, function(v) any(abs(arena$face_value_aud - v) <= 1000), logical(1))
+  dup <- is_arena & vapply(grants$face_value_lcu, function(v) any(abs(arena$face_value_lcu - v) <= 1000), logical(1))
   grants[!dup, , drop = FALSE]
 }
 
@@ -141,38 +141,42 @@ as_value <- function(df, ratios) {
   df$subsidy_ratio <- ifelse(!is.na(own), own, ifelse(!is.na(by_agency), by_agency, by_any))
   df$ratio_basis <- ifelse(!is.na(own), if (is.null(df$ratio_basis)) "record" else ifelse(is.na(df$ratio_basis) | !nzchar(df$ratio_basis), "record", df$ratio_basis),
                            ifelse(!is.na(by_agency), paste(df$agency, df$instrument), ifelse(!is.na(by_any), paste("all agencies", df$instrument), "missing")))
-  df$subsidy_aud <- df$face_value_aud * df$subsidy_ratio
+  df$subsidy_lcu <- df$face_value_lcu * df$subsidy_ratio
   df
 }
 
-# Annual USD per AUD and a deflator index rebased to 2024 (quarterly BEA deflator averaged to calendar years).
+# Annual USD per local currency unit and a deflator index rebased to 2024 (quarterly BEA deflator averaged to calendar
+# years). Years after the last annual rate (the current year) carry the latest rate forward.
 as_fx_table <- function(fx, defl) {
-  fx$year <- as.integer(substr(fx[[1]], 1, 4)); fx$usd_per_aud <- as.numeric(fx[[2]])
-  defl$year <- as.integer(substr(defl[[1]], 1, 4)); defl$v <- as.numeric(defl[[2]])
+  fx$year <- as.integer(substr(fx[[1]], 1, 4)); fx$usd_per_lcu <- suppressWarnings(as.numeric(fx[[2]]))
+  defl$year <- as.integer(substr(defl[[1]], 1, 4)); defl$v <- suppressWarnings(as.numeric(defl[[2]]))
   d <- stats::aggregate(v ~ year, data = defl[!is.na(defl$v), ], FUN = mean)
-  out <- merge(fx[, c("year", "usd_per_aud")], d, by = "year")
+  out <- merge(fx[!is.na(fx$usd_per_lcu), c("year", "usd_per_lcu")], d, by = "year", all.y = TRUE)
+  out <- out[order(out$year), ]
+  for (k in seq_len(nrow(out))[-1]) if (is.na(out$usd_per_lcu[k])) out$usd_per_lcu[k] <- out$usd_per_lcu[k - 1]
+  out <- out[!is.na(out$usd_per_lcu), ]
   out$to_2024 <- out$v[out$year == 2024] / out$v
-  out[, c("year", "usd_per_aud", "to_2024")]
+  out[, c("year", "usd_per_lcu", "to_2024")]
 }
 
 as_to_usd2024 <- function(aud, year, fxt) {
   k <- match(year, fxt$year)
-  aud * fxt$usd_per_aud[k] * fxt$to_2024[k]
+  aud * fxt$usd_per_lcu[k] * fxt$to_2024[k]
 }
 
 # Expand records across cells and convert to 2024 USD.
 AS_LEDGER_COLS <- c("record_id", "source", "year", "agency", "program", "program_label", "recipient", "activity", "instrument",
-                    "archetype", "scope", "confidence", "policy_id", "cim_group", "rule", "cells", "face_value_aud",
-                    "subsidy_ratio", "ratio_basis", "subsidy_aud", "status")
+                    "archetype", "scope", "confidence", "policy_id", "cim_group", "rule", "cells", "face_value_lcu",
+                    "subsidy_ratio", "ratio_basis", "subsidy_lcu", "status", "foreign_asset")
 as_ledger <- function(records, fxt) {
-  for (m in setdiff(AS_LEDGER_COLS, names(records))) records[[m]] <- if (m %in% c("face_value_aud", "subsidy_aud", "subsidy_ratio")) NA_real_ else ""
+  for (m in setdiff(AS_LEDGER_COLS, names(records))) records[[m]] <- if (m %in% c("face_value_lcu", "subsidy_lcu", "subsidy_ratio")) NA_real_ else ""
   r <- records[, AS_LEDGER_COLS, drop = FALSE]
-  r$subsidy_known <- !is.na(r$subsidy_aud)
-  r$subsidy_aud[is.na(r$subsidy_aud)] <- 0
-  out <- fs_split_cells(r, c("face_value_aud", "subsidy_aud"))
+  r$subsidy_known <- !is.na(r$subsidy_lcu)
+  r$subsidy_lcu[is.na(r$subsidy_lcu)] <- 0
+  out <- fs_split_cells(r, c("face_value_lcu", "subsidy_lcu"))
   out$scope <- fs_normalise_scope(out$scope, out$tech)
-  out$face_value_usd2024 <- as_to_usd2024(out$face_value_aud, out$year, fxt)
-  out$subsidy_usd2024 <- as_to_usd2024(out$subsidy_aud, out$year, fxt)
+  out$face_value_usd2024 <- as_to_usd2024(out$face_value_lcu, out$year, fxt)
+  out$subsidy_usd2024 <- as_to_usd2024(out$subsidy_lcu, out$year, fxt)
   out
 }
 

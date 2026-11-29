@@ -44,11 +44,11 @@ test_that("subsidy value uses the record ratio, then agency x instrument, then t
   ratios <- data.frame(agency = c("*", "Export Finance Australia", "*"), instrument = c("grant", "loan", "guarantee"),
                        subsidy_ratio = c("1", "0.011", ""), stringsAsFactors = FALSE)
   df <- data.frame(agency = c("DISR", "Export Finance Australia", "National Reconstruction Fund Corporation", "X"),
-                   instrument = c("grant", "loan", "convertible_note", "guarantee"), face_value_aud = c(10, 1000, 200, 50),
+                   instrument = c("grant", "loan", "convertible_note", "guarantee"), face_value_lcu = c(10, 1000, 200, 50),
                    subsidy_ratio = c(NA, NA, "0.134", NA), stringsAsFactors = FALSE)
   v <- as_value(df, ratios)
-  expect_equal(v$subsidy_aud[1:3], c(10, 11, 26.8))
-  expect_true(is.na(v$subsidy_aud[4]))
+  expect_equal(v$subsidy_lcu[1:3], c(10, 11, 26.8))
+  expect_true(is.na(v$subsidy_lcu[4]))
   expect_equal(v$ratio_basis[4], "missing")
 })
 
@@ -61,12 +61,12 @@ test_that("amounts convert to 2024 USD with the annual rate and the rebased defl
 })
 
 test_that("the ledger splits face and subsidy value across cells and counts CEEPR-scope totals without R&D", {
-  fxt <- data.frame(year = 2024L, usd_per_aud = 0.5, to_2024 = 1)
+  fxt <- data.frame(year = 2024L, usd_per_lcu = 0.5, to_2024 = 1)
   recs <- data.frame(record_id = c("a", "b", "c"), source = "grant", year = 2024L, agency = "DISR", program = "", program_label = "", recipient = "",
                      activity = "", instrument = c("grant", "loan", "grant"), archetype = c("capital_grant", "concessional_loan", "rd_grant_mission"),
                      scope = "in", confidence = "high", policy_id = "", cim_group = c("rare_earth", "rare_earth", "battery"), rule = "1",
                      cells = c("Wind|Refining:0.5;Electric Vehicles|Refining:0.5", "Wind|Refining", "Batteries|Components"),
-                     face_value_aud = c(100, 1000, 40), subsidy_ratio = c(1, 0.011, 1), ratio_basis = "", subsidy_aud = c(100, 11, 40), status = "",
+                     face_value_lcu = c(100, 1000, 40), subsidy_ratio = c(1, 0.011, 1), ratio_basis = "", subsidy_lcu = c(100, 11, 40), status = "",
                      stringsAsFactors = FALSE)
   l <- as_ledger(recs, fxt)
   expect_equal(nrow(l), 4)
@@ -87,6 +87,15 @@ test_that("ARENA projects drop duplicates and Headstart ceilings, and GrantConne
   expect_equal(ar$year, c(2025L, 2025L))
   expect_equal(ar$program[2], "")
   g <- data.frame(agency = c("Australian Renewable Energy Agency", "Australian Renewable Energy Agency", "DISR"),
-                  face_value_aud = c(151500000, 814340000, 151500000), stringsAsFactors = FALSE)
+                  face_value_lcu = c(151500000, 814340000, 151500000), stringsAsFactors = FALSE)
   expect_equal(nrow(as_drop_arena_duplicates(g, ar)), 2)
+})
+
+test_that("the FX table carries the latest annual rate into years without one", {
+  fx <- data.frame(observation_date = c("2024-01-01", "2025-01-01"), v = c("0.0066", "0.0065"))
+  defl <- data.frame(observation_date = c("2024-01-01", "2025-01-01", "2026-01-01"), v = c("110", "111", "112"))
+  fxt <- as_fx_table(fx, defl)
+  expect_equal(fxt$year, 2024:2026)
+  expect_equal(fxt$usd_per_lcu[3], 0.0065)
+  expect_equal(as_to_usd2024(1000, 2026L, fxt), 1000 * 0.0065 * 110 / 112)
 })
