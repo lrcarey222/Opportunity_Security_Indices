@@ -58,7 +58,7 @@ for (k in seq_len(nrow(pulls))) {
                   error = function(e) { message("FAILED ", p$pull_id, ": ", conditionMessage(e)); NULL })
   if (is.null(res)) next
   summ <- res$files[grepl("PrimeAwardSummaries", basename(res$files))]
-  rows <- do.call(rbind, lapply(summ, function(x) {
+  rows <- fs_rbind_union(lapply(summ, function(x) {
     d <- utils::read.csv(x, colClasses = "character", check.names = FALSE, na.strings = character(0))
     d[, union(intersect(keep, names(d)), grep(keep_pattern, names(d), value = TRUE)), drop = FALSE]
   }))
@@ -70,7 +70,7 @@ for (k in seq_len(nrow(pulls))) {
     if (!is.null(txres)) {
       tx <- txres$files[grepl("Assistance", basename(txres$files))]
       tcols <- "unique_key|award_id|action_date|action_type|modification_number|face_value|subsidy_cost|federal_action_obligation|transaction_description|cfda|recipient_name$"
-      txr <- do.call(rbind, lapply(tx, function(x) { d <- utils::read.csv(x, colClasses = "character", check.names = FALSE, na.strings = character(0)); d[, grep(tcols, names(d)), drop = FALSE] }))
+      txr <- fs_rbind_union(lapply(tx, function(x) { d <- utils::read.csv(x, colClasses = "character", check.names = FALSE, na.strings = character(0)); d[, grep(tcols, names(d)), drop = FALSE] }))
       if (!is.null(txr)) utils::write.csv(txr, file.path(out_dir, paste0(p$pull_id, "_transactions.csv")), row.names = FALSE)
       message(sprintf("%s: %d transactions", p$pull_id, if (is.null(txr)) 0L else nrow(txr)))
       unlink(txres$dir, recursive = TRUE)

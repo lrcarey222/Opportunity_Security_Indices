@@ -35,3 +35,11 @@ fs_download <- function(endpoint, body, poll_seconds = 30, max_polls = 120) {
   ex <- tempfile(); utils::unzip(zf, exdir = ex); unlink(zf)
   list(files = list.files(ex, pattern = "\\.csv$", full.names = TRUE, recursive = TRUE), dir = ex, request = req$download_request)
 }
+
+# Row-bind data frames whose columns differ (download parts can carry different column sets); missing columns are NA.
+fs_rbind_union <- function(dfs) {
+  dfs <- Filter(function(d) !is.null(d) && nrow(d) > 0, dfs)
+  if (!length(dfs)) return(NULL)
+  cols <- Reduce(union, lapply(dfs, names))
+  do.call(rbind, lapply(dfs, function(d) { for (m in setdiff(cols, names(d))) d[[m]] <- NA_character_; d[, cols, drop = FALSE] }))
+}

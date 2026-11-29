@@ -105,7 +105,7 @@ DEFCs.
   (FY2010-2026, including 2025-26 conditional commitments).
 - **Gaps found.** New ERA (USD 9.7bn) and PACE (USD 1bn), listed under 10.859 in the Invest.gov inventory, had no awards
   in USAspending's award data on 2026-11-28; their money shows only in USDA account data. ANDP Holdco's five 2026
-  conditional commitments (USD 17.5bn) are not identified by technology.
+  conditional commitments (USD 17.5bn) are not identified by technology. Ex-Im's Project Vault appears as two awards on 2 February 2026 (USD 10.0bn and 8.2bn, subsidy cost moved between them in the first modification) against a USD 10bn announced facility: possibly one loan recorded twice; both are kept and flagged. USDA rural electric loans (10.850) total USD 51bn of face value FY2018-2026.
 - **EPA accounts** report program activity as "UNKNOWN", so their account lines carry `AWARD_MIX`: each line is split by
   the cell mix of the awards funded from the same Treasury account (then federal account). One account (STAG) holds IIJA
   water money and the IRA's GGRF (068-2022/2024-0103), which is why the TAS comes first. Lines with no awards behind them
