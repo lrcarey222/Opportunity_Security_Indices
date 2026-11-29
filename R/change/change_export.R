@@ -46,14 +46,16 @@ change_pair_json <- function(p) {
 
 # headers: list of vintage headers (oldest first); results: list of posture_compare() outputs; impacts: accepted
 # impact records referenced by the changes; sources: cfg$sources (field -> ids, doc) for the provenance panel.
-change_bundle <- function(headers, results, impacts = list(), sources = list(), created, git_commit) {
+change_bundle <- function(headers, results, impacts = list(), sources = list(), created, git_commit, labels = list()) {
   ch <- dplyr::bind_rows(Filter(nrow, lapply(results, `[[`, "changes")))
   used <- unique(unlist(lapply(ch$impacts, function(x) if (is.na(x)) character() else strsplit(x, ";")[[1]])))
   list(schema = CHANGE_SCHEMA, schema_version = CHANGE_SCHEMA_VERSION, created = created, git_commit = git_commit,
        vintages = lapply(headers, change_vintage_json), pairs = lapply(results, function(r) change_pair_json(r$pair)),
        changes = change_columns(if (nrow(ch)) lapply(seq_len(nrow(ch)), function(i) change_record_json(as.list(ch[i, ]))) else list()),
        impacts = Filter(function(r) r$impact_id %in% used, impacts),
-       sources = sources)
+       sources = sources,
+       # the Explorer's words for choices and attributions, for readers of the bundle outside the Explorer (NEIS)
+       labels = labels[intersect(c("choice", "attribution"), names(labels))])
 }
 
 # The records as columns (schema 2): one array per field (nested sides flattened to before_<f> / after_<f>, delta_<f>),

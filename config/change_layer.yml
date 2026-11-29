@@ -132,6 +132,14 @@ labels:
     share: Export share
     evidence: Evidence
     confidence: Confidence
+  # how a change is attributed (the Explorer's UI words, dashboard/src/changes/contract.ts ATTRIBUTION_LABEL; published
+  # in the change bundle so NEIS Intelligence uses the same words)
+  attribution:
+    real_world: New data (same method)
+    methodology: Method change only
+    mixed: Method and data both changed
+    unattributed: Method changed; data not verified
+    both: Split by a bridge run
   evidence_status:
     exact: exact (stage-specific)
     split: split (stage-specific, apportioned)
