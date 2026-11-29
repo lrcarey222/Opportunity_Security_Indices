@@ -84,9 +84,9 @@ test_that("config tables are valid: cells sum to 1, archetypes are known, GTA ty
   inst <- utils::read.csv(file.path(fst_root(), "config", "industrial_policy", "instruments.csv"), colClasses = "character")$instrument_id
   extra <- c("program_administration", "out_of_scope", "unclassified")
   gta <- fst_cfg("archetype_gta_map.csv")
-  for (f in c("program_map.csv", "legislation_provisions.csv", "tax_expenditure_map.csv")) {
+  for (f in c("program_map.csv", "legislation_provisions.csv", "tax_expenditure_map.csv", "award_rules.csv")) {
     x <- fst_cfg(f)
-    expect_true(all(vapply(x$cells, fs_cells_valid, logical(1))), info = f)
+    expect_true(all(vapply(setdiff(x$cells, "AWARD_MIX"), fs_cells_valid, logical(1))), info = f)
     expect_true(all(x$archetype %in% c(inst, extra)), info = paste(f, paste(setdiff(x$archetype, c(inst, extra)), collapse = ",")))
   }
   pm <- fst_cfg("program_map.csv")
@@ -94,7 +94,7 @@ test_that("config tables are valid: cells sum to 1, archetypes are known, GTA ty
   expect_true(all(pm$scope %in% c("in", "adjacent", "out")))
   expect_true(all(grepl("^[0-9]{3}-([0-9]{4}|[*])$", pm$federal_account)))
   stages <- c("Extraction", "Refining", "Components", "Assembly", "Deployment", "Recovery", "All")
-  st <- unlist(lapply(pm$cells, function(x) fs_parse_cells(x)$stage))
+  st <- unlist(lapply(setdiff(pm$cells, "AWARD_MIX"), function(x) fs_parse_cells(x)$stage))
   expect_true(all(st %in% stages))
   # US policy records named in the map exist
   ids <- unique(unlist(strsplit(pm$ips_records[nzchar(pm$ips_records)], ";")))
@@ -104,4 +104,76 @@ test_that("config tables are valid: cells sum to 1, archetypes are known, GTA ty
   prov <- fst_cfg("legislation_provisions.csv")
   expect_equal(nrow(prov), 129)
   expect_equal(sum(as.numeric(prov$amount_usd[prov$legislation == "IIJA" & prov$counted_in_total == "TRUE"])) / 1e9, 76.4, tolerance = 0.05)
+})
+
+# ---- Award level ------------------------------------------------------------------------------------------------
+
+fst_aw <- function(...) {
+  d <- data.frame(pull_id = "t", assistance_award_unique_key = "K1", award_id_fain = "F1", award_base_action_date_fiscal_year = "2024",
+                  recipient_name = "BLUEOVAL SK, LLC", prime_award_base_transaction_description = "LOAN A1031",
+                  cfda_numbers_and_titles = "81.126: FEDERAL LOAN GUARANTEES FOR INNOVATIVE ENERGY TECHNOLOGIES",
+                  treasury_accounts_funding_this_award = "", program_activities_funding_this_award = "", disaster_emergency_fund_codes = "",
+                  total_obligated_amount = "0", total_outlayed_amount = "0", total_face_value_of_loan = "9000000000", total_loan_subsidy_cost = "100000000",
+                  stringsAsFactors = FALSE)
+  over <- list(...); for (k in names(over)) d[[k]] <- over[[k]]
+  d
+}
+
+test_that("Treasury account strings parse to federal account and availability", {
+  p <- fs_parse_tas(c("068-2022/2024-0103-000", "089-X-0321-000;089-X-0222-000", ""))
+  expect_equal(p$federal_account_symbol, c("068-0103", "089-0321", ""))
+  expect_equal(p$beginning_period_of_availability, c("2022", "", ""))
+  expect_equal(p$ending_period_of_availability, c("2024", "", ""))
+})
+
+test_that("awards take technology from recipient rules and law from DEFC, loan number or account", {
+  ar <- fst_cfg("award_rules.csv"); ap <- fst_cfg("award_programs.csv"); lr <- fst_cfg("legislation_rules.csv")
+  aw <- rbind(fst_aw(),
+              fst_aw(assistance_award_unique_key = "K2", recipient_name = "PACIFIC GAS AND ELECTRIC COMPANY", prime_award_base_transaction_description = "PG&E LOAN EIR0005"),
+              fst_aw(assistance_award_unique_key = "K3", recipient_name = "SOME TOWN", cfda_numbers_and_titles = "66.045: CLEAN SCHOOL BUS",
+                     disaster_emergency_fund_codes = "Z: Infrastructure Investment and Jobs Act", total_obligated_amount = "1000000",
+                     total_face_value_of_loan = "0", total_loan_subsidy_cost = "0"),
+              fst_aw(assistance_award_unique_key = "K4", recipient_name = "A GREEN BANK", cfda_numbers_and_titles = "66.959: SOLAR FOR ALL",
+                     treasury_accounts_funding_this_award = "068-2022/2024-0103-000", total_obligated_amount = "200",
+                     total_face_value_of_loan = "0", total_loan_subsidy_cost = "0"))
+  out <- fs_classify_awards(aw, ar, ap, lr)
+  k1 <- out[out$award_key == "K1", ]
+  expect_equal(k1$tech, "Batteries"); expect_equal(k1$program, "ATVM"); expect_equal(k1$loan_face_value, 9e9)
+  k2 <- out[out$award_key == "K2", ]
+  expect_equal(unique(k2$legislation), "IRA"); expect_equal(sum(k2$loan_face_value), 9e9)
+  expect_equal(out$scope[out$award_key == "K2" & out$tech == "Hydropower"], "adjacent")
+  expect_equal(unique(out$legislation[out$award_key == "K3"]), "IIJA")
+  expect_equal(unique(out$legislation[out$award_key == "K4"]), "IRA")
+  expect_equal(sum(out$obligations[out$award_key == "K4" & out$tech == "Solar"]), 160)
+  mix <- fs_award_mix(out)
+  expect_true("TAS:068-2022/2024-0103-000" %in% names(mix) && "FA:068-0103" %in% names(mix))
+  expect_true(fs_cells_valid(mix[["TAS:068-2022/2024-0103-000"]]))
+})
+
+test_that("AWARD_MIX account lines are split by the awards of the same Treasury account", {
+  pmap <- data.frame(map_id = "E", federal_account = "068-0103", pa_regex = ".*", cells = "AWARD_MIX", archetype = "capital_grant", archetype_by_family = "",
+                     innovation_stage = "", scope = "in", confidence = "low", ips_records = "", support_override = "", note = "", stringsAsFactors = FALSE)
+  mix <- c("TAS:068-2022/2024-0103-000" = "Solar|Deployment:0.8;Batteries|Deployment:0.2", "FA:068-0103" = "Out of scope|All")
+  b <- rbind(fst_b(federal_account_symbol = "068-0103", treasury_account_symbol = "068-2022/2024-0103-000", program_activity_name = "UNKNOWN"),
+             fst_b(federal_account_symbol = "068-0103", treasury_account_symbol = "068-X-0103-000", program_activity_name = "UNKNOWN"))
+  out <- fs_classify_file_b(b, pmap, fst_cfg("object_class_map.csv"), fst_cfg("legislation_rules.csv"), mix)
+  expect_equal(sum(out$obligations[out$tech == "Solar"]), 80)
+  expect_equal(out$scope[out$tech == "Out of scope"], "out")
+  expect_equal(sum(out$obligations), 200)
+})
+
+test_that("loan face value comes from the latest transaction and duplicate awards for one loan are superseded", {
+  tx <- data.frame(assistance_award_unique_key = c("A", "A", "A", "B", "B"), action_date = c("2023-06-22", "2024-03-28", "2024-12-13", "2024-12-13", "2026-04-10"),
+                   modification_number = c("", "0001", "0003", "", "0001"), face_value_of_loan = c("9200", "9200", "9200", "9633", "8081"),
+                   original_loan_subsidy_cost = c("56", "56", "56", "65", "65"),
+                   transaction_description = c("LOAN A1031 BLUE OVAL SK, LLC", "LOAN A1031", "LOAN A1031", "LOAN A1031", "DEOBLIGATE"),
+                   prime_award_base_transaction_description = "LOAN A1031", stringsAsFactors = FALSE)
+  t <- fs_loan_terms(tx)
+  expect_equal(t$loan_face_value[t$award_key == "B"], 8081); expect_equal(t$loan_face_peak[t$award_key == "B"], 9633)
+  expect_equal(t$loan_face_value[t$award_key == "A"], 9200); expect_equal(unique(t$loan_number), "A1031")
+  aw <- data.frame(assistance_award_unique_key = c("A", "B"), recipient_name = "BLUEOVAL SK, LLC", award_base_action_date = c("2023-06-22", "2024-12-13"),
+                   total_face_value_of_loan = c("27600", "17714"), total_loan_subsidy_cost = c("167", "130"), stringsAsFactors = FALSE)
+  out <- fs_apply_loan_terms(aw, t)
+  expect_equal(as.numeric(out$total_face_value_of_loan), c(0, 8081))
+  expect_equal(out$superseded, c(TRUE, FALSE))
 })

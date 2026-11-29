@@ -80,6 +80,37 @@ pooled), falling back to the federal account's mix; each row records its basis.
 assembly, 45/45Y and 48/48E to deployment, 45V, 45U, 30D/25E/45W, 25D...). Splits of technology-neutral credits are
 assumptions until IRS or Treasury publish credit claims by technology.
 
+### 2b. Award level: loans and EPA
+
+`scripts/49_pull_federal_awards.R` pulls USAspending prime award summaries for the rows of `award_pulls.csv`: DOE loans
+and loan guarantees (LPO Title 17 and ATVM, assistance listing 81.126, since FY2010), USDA energy listings (REAP,
+New ERA, PACE, rural electric loans, Rural Energy Savings, high energy cost grants, biorefinery), Ex-Im, and EPA
+assistance since IIJA. Loan pulls also keep transactions. Each award carries recipient, assistance listing, description,
+obligations and outlays, loan face value and subsidy cost, the Treasury accounts and program activities funding it, and
+DEFCs.
+
+- **Technology** comes from `award_rules.csv` (first match by priority): recipient rules for DOE loans, because all of
+  them share one assistance listing (Vogtle's owners to nuclear, BlueOval SK, StarPlus and Ultium to battery cells,
+  Redwood to recycling, utility 1706 loans to each utility's programme mix); assistance-listing titles for EPA and USDA
+  (Solar for All, GGRF lending funds, clean school bus, heavy-duty vehicles, ports, REAP, New ERA, PACE). Uncertain
+  borrowers (ANDP Holdco's 2026 commitments) stay Unclassified rather than guessed.
+- **Programme and law** come from `award_programs.csv` (loan-number prefixes: A = ATVM, EIR = section 1706, TE = tribal),
+  the award's DEFC (Z or 1 = IIJA, 8 = CHIPS), or its funding Treasury account through the legislation rules.
+- **Loans** add two ledgers, `loan_face_value` (credit volume) and `loan_subsidy_cost`, by commitment year. Face value is
+  not spending and is never added to the obligation ledgers. USAspending restates the full face value on every
+  modification and the award summary adds them up (DOE's loans summed to USD 241bn), so face value and subsidy cost come
+  from each award's latest non-zero transaction (the transactions endpoint; `loan_face_peak` keeps the largest), and
+  where a conditional commitment and its closing are two awards for the same borrower and loan number (BlueOval SK, loan
+  A1031) only the latest counts. DOE's portfolio then totals USD 157.5bn of face value and USD 6.0bn of subsidy cost
+  (FY2010-2026, including 2025-26 conditional commitments).
+- **Gaps found.** New ERA (USD 9.7bn) and PACE (USD 1bn), listed under 10.859 in the Invest.gov inventory, had no awards
+  in USAspending's award data on 2026-11-28; their money shows only in USDA account data. ANDP Holdco's five 2026
+  conditional commitments (USD 17.5bn) are not identified by technology.
+- **EPA accounts** report program activity as "UNKNOWN", so their account lines carry `AWARD_MIX`: each line is split by
+  the cell mix of the awards funded from the same Treasury account (then federal account). One account (STAG) holds IIJA
+  water money and the IRA's GGRF (068-2022/2024-0103), which is why the TAS comes first. Lines with no awards behind them
+  (operations) stay unclassified.
+
 **Link to NIPO and the policy records** (`ips_record_links.csv`): for each US policy record funded by a mapped line, the
 obligations and outlays beside the NIPO award value the record carries. A line that funds several records is shown in
 each (flagged), so these are not added.
@@ -121,6 +152,7 @@ the uncapped tax credits, which the accounts and Treasury tables supply.
 
 ```
 Rscript scripts/47_pull_federal_spending.R --years 2018:2025      # raw files in data/raw/federal_spending (one request stream)
+Rscript scripts/49_pull_federal_awards.R                           # award summaries and loan transactions (after 47, never alongside)
 Rscript scripts/48_build_federal_spending.R                        # outputs in data/processed/federal_spending
 ```
 

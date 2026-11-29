@@ -3,8 +3,7 @@ priority,defc_regex,account_regex,bpoa_regex,epoa_regex,pa_regex,legislation,not
 2,^8$,,,,,CHIPS,"DEFC 8, emergency appropriations in P.L. 117-167"
 3,,,,,INFLATION REDUCTION|\bIRA\b,IRA,Program activity labelled as IRA
 4,,^089-,^2022$,^20(2[4-9]|3[0-2])$,,IRA,"DOE accounts first available in FY2022 for 3-10 years: IRA sections 50121-50173, 30001 (annual DOE appropriations are 1-2 years or no-year)"
-5,,^068-,^2022$,^20(2[4-9]|3[0-2])$,,IRA,EPA multi-year accounts opened FY2022 (IRA Title VI)
-6,,^068-0250$,,,,IRA,EPA Greenhouse Gas Reduction Fund (check account number in data)
+5,,^068-,^2022$,^20(2[4-9]|3[0-2])$,,IRA,EPA multi-year accounts opened FY2022 (IRA Title VI) GGRF (IRA 60103) is the 068-2022/2024-0103 account.
 7,,^012-,^2022$,^20(2[4-9]|3[0-2])$,,IRA,USDA multi-year accounts opened FY2022 (IRA Title II)
 8,,^(047|086|069|014|097|013|020)-,^2022$,^20(2[4-9]|3[0-2])$,,IRA,"Other agencies: multi-year accounts opened FY2022 (GSA 60502-60506, HUD 30002, DOT 60501/60505, DOI 50221-50303, DOD/DPA 30001, Commerce 50241?); verify"
 9,,,,,,Base,Annual and permanent appropriations (and pre-2021 acts such as ARRA balances)

@@ -11,6 +11,8 @@
 #   ips_record_links.csv    obligations and outlays of the program lines that fund each US policy record, beside the
 #                           record's NIPO award value (data/reference/industrial_policy/us_pilot/records.yml)
 #   unmapped_lines.csv      direct support obligations whose account and program activity have no map row (to curate)
+#   awards_classified.csv   prime awards (scripts/49) split across cells: obligations, outlays, loan face value, subsidy cost
+#   unmapped_awards.csv     awards no award rule matches (to curate)
 #
 # Usage: Rscript scripts/48_build_federal_spending.R
 # Environment: OPSI_FS_RAW_DIR (default data/raw/federal_spending), OPSI_FS_OUT_DIR (default data/processed/federal_spending)
@@ -34,7 +36,9 @@ out_dir <- Sys.getenv("OPSI_FS_OUT_DIR", file.path(repo_root, "data", "processed
 cfg <- function(f) utils::read.csv(file.path(repo_root, "config", "federal_spending", f), colClasses = "character", na.strings = character(0))
 agencies <- cfg("agencies.csv"); pmap <- cfg("program_map.csv"); ocmap <- cfg("object_class_map.csv"); rules <- cfg("legislation_rules.csv")
 temap <- cfg("tax_expenditure_map.csv"); prov <- cfg("legislation_provisions.csv"); gta <- cfg("archetype_gta_map.csv")
-stopifnot(all(vapply(pmap$cells, fs_cells_valid, logical(1))), all(vapply(prov$cells, fs_cells_valid, logical(1))), all(vapply(temap$cells, fs_cells_valid, logical(1))))
+arules <- cfg("award_rules.csv"); aprog <- cfg("award_programs.csv")
+stopifnot(all(vapply(arules$cells, fs_cells_valid, logical(1))))
+stopifnot(all(vapply(setdiff(pmap$cells, "AWARD_MIX"), fs_cells_valid, logical(1))), all(vapply(prov$cells, fs_cells_valid, logical(1))), all(vapply(temap$cells, fs_cells_valid, logical(1))))
 
 read_raw <- function(file) {
   fs <- Sys.glob(file.path(raw_dir, "usaspending", "*", "FY*", file))
@@ -49,7 +53,26 @@ read_raw <- function(file) {
 b <- read_raw("object_class_program_activity.csv"); a <- read_raw("account_balances.csv")
 message(sprintf("File B: %d rows; File A: %d rows; agencies: %s", nrow(b), nrow(a), paste(sort(unique(b$agency)), collapse = ", ")))
 
-lines <- fs_classify_file_b(b, pmap, ocmap, rules)
+# Award level (scripts/49): classify prime awards, then use their per-account mix for AWARD_MIX account lines.
+aw_files <- Sys.glob(file.path(raw_dir, "usaspending_awards", "*.csv"))
+aw_files <- aw_files[!grepl("_transactions[.]csv$", aw_files)]
+rd_chr <- function(f) utils::read.csv(f, colClasses = "character", check.names = FALSE, na.strings = character(0))
+aw_list <- lapply(aw_files, function(f) {
+  d <- rd_chr(f)
+  if (!nrow(d)) return(NULL)
+  d$pull_id <- sub("[.]csv$", "", basename(f))
+  txf <- sub("[.]csv$", "_transactions.csv", f)   # loan pulls: current face value and subsidy cost from transactions
+  d <- fs_apply_loan_terms(d, if (file.exists(txf)) fs_loan_terms(rd_chr(txf)) else data.frame())
+  d
+})
+common <- Reduce(union, lapply(Filter(Negate(is.null), aw_list), names))
+aw_raw <- do.call(rbind, lapply(Filter(Negate(is.null), aw_list), function(d) { for (m in setdiff(common, names(d))) d[[m]] <- NA; d[, common] }))
+awards <- if (is.null(aw_raw)) data.frame() else fs_classify_awards(aw_raw, arules, aprog, rules)
+if (nrow(awards)) awards$gta_intervention_type <- gta$gta_intervention_type[match(awards$archetype, gta$archetype)]
+award_mix <- if (nrow(awards)) fs_award_mix(awards) else character(0)
+message(sprintf("Awards: %d prime awards from %s", if (is.null(aw_raw)) 0L else nrow(aw_raw), paste(basename(aw_files), collapse = ", ")))
+
+lines <- fs_classify_file_b(b, pmap, ocmap, rules, award_mix)
 lines$gta_intervention_type <- gta$gta_intervention_type[match(lines$archetype, gta$archetype)]
 a$legislation <- fs_tag_legislation(transform(a, disaster_emergency_fund_code = "", program_activity_name = ""), rules)
 ba <- fs_allocate_budget_authority(a, lines)
@@ -76,6 +99,13 @@ latest <- latest[latest$first_year | !latest$fiscal_year %in% latest$fiscal_year
 te_led <- fs_total(transform(latest, legislation = "Tax code", ledger = ifelse(table == "outlays", "tax_expenditure_outlays", "tax_expenditure_revenue_loss")),
                    c(by, "ledger"), "amount")
 led <- rbind(led[, c(by, "ledger", "amount")], te_led[, c(by, "ledger", "amount")])
+# Credit volume from award data (loan face value and subsidy cost by commitment year); a separate measure, not spending.
+if (nrow(awards)) {
+  ln <- awards[awards$loan_face_value != 0 | awards$loan_subsidy_cost != 0, , drop = FALSE]
+  if (nrow(ln)) led <- rbind(led,
+    transform(fs_total(ln, by, "loan_face_value"), ledger = "loan_face_value", amount = loan_face_value, loan_face_value = NULL)[, c(by, "ledger", "amount")],
+    transform(fs_total(ln, by, "loan_subsidy_cost"), ledger = "loan_subsidy_cost", amount = loan_subsidy_cost, loan_subsidy_cost = NULL)[, c(by, "ledger", "amount")])
+}
 led$gta_intervention_type <- gta$gta_intervention_type[match(led$archetype, gta$archetype)]
 
 # Program lines that fund each US policy record (a line linked to several records is shown in each, flagged shared).
@@ -95,7 +125,15 @@ rec_tab <- data.frame(policy_id = vapply(recs, `[[`, character(1), "policy_id"),
                       instrument_archetype = vapply(recs, function(r) r$instrument_archetype %||% "", character(1)),
                       nipo_entries = vapply(recs, function(r) length(r$nipo_ids), integer(1)),
                       nipo_value_usd = vapply(recs, function(r) as.numeric(r$financial_value_usd %||% NA_real_), numeric(1)), stringsAsFactors = FALSE)
-ips_links <- merge(rec_tab[rec_tab$policy_id %in% lk_sum$policy_id, ], lk_sum, by = "policy_id", all.x = TRUE)
+aw_lk <- if (nrow(awards)) awards[!is.na(awards$ips_records) & nzchar(awards$ips_records), , drop = FALSE] else data.frame()
+aw_sum <- if (nrow(aw_lk)) {
+  x <- do.call(rbind, lapply(seq_len(nrow(aw_lk)), function(i) data.frame(policy_id = strsplit(aw_lk$ips_records[i], ";", fixed = TRUE)[[1]],
+    award_loan_face_value = aw_lk$loan_face_value[i], award_loan_subsidy_cost = aw_lk$loan_subsidy_cost[i], award_obligations = aw_lk$obligations[i],
+    award_count = 1L, stringsAsFactors = FALSE)))
+  stats::aggregate(cbind(award_loan_face_value, award_loan_subsidy_cost, award_obligations, award_count) ~ policy_id, data = x, FUN = sum)
+} else data.frame(policy_id = character())
+ids_all <- union(lk_sum$policy_id, aw_sum$policy_id)
+ips_links <- Reduce(function(x, y) merge(x, y, by = "policy_id", all.x = TRUE), list(rec_tab[rec_tab$policy_id %in% ids_all, ], lk_sum, aw_sum))
 
 unm <- sup[sup$scope == "unmapped", , drop = FALSE]
 unm_sum <- if (nrow(unm)) fs_total(unm, c("agency", "federal_account_symbol", "federal_account_name", "program_activity_name"), "obligations") else data.frame()
@@ -104,7 +142,8 @@ if (nrow(unm_sum)) unm_sum <- unm_sum[order(-abs(unm_sum$obligations)), ]
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 w <- function(x, f) utils::write.csv(x, file.path(out_dir, f), row.names = FALSE)
 w(lines, "file_b_lines.csv"); w(ba, "budget_authority.csv"); w(te_cells, "tax_expenditures.csv"); w(stat, "statutory_cells.csv")
-w(led, "ledger_cells.csv"); w(ips_links, "ips_record_links.csv"); w(unm_sum, "unmapped_lines.csv")
+w(led, "ledger_cells.csv"); w(ips_links, "ips_record_links.csv"); w(unm_sum, "unmapped_lines.csv"); w(awards, "awards_classified.csv")
+if (nrow(awards)) w(fs_total(awards[awards$scope == "unmapped", , drop = FALSE], c("pull_id", "cfda", "recipient_name"), "obligations"), "unmapped_awards.csv")
 tot <- function(l, s) sum(led$amount[led$ledger == l & led$scope %in% s]) / 1e9
 message(sprintf("Ledgers FY%s-%s (USD bn, in-scope / adjacent): appropriated %.1f / %.1f; obligated %.1f / %.1f; outlaid %.1f / %.1f; unmapped support obligations %.1f",
                 min(led$fiscal_year), max(led$fiscal_year), tot("appropriated", "in"), tot("appropriated", "adjacent"), tot("obligated", "in"),
