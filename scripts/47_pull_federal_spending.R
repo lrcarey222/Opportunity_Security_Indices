@@ -103,20 +103,31 @@ for (a in seq_len(nrow(agencies) * !("--skip-accounts" %in% args))) {
 # DEFC account-level totals (cumulative to the latest period). The endpoint times out when sorted by amount, so sort by
 # description and page through.
 defc_dir <- file.path(raw_dir, "usaspending_defc"); dir.create(defc_dir, recursive = TRUE, showWarnings = FALSE)
-for (codes in list(c("Z", "1"), "8")) {
-  f <- file.path(defc_dir, paste0("defc_", paste(codes, collapse = ""), ".json"))
-  if (file.exists(f) && !refresh) next
+# For IIJA (Z, 1) the federal-account query hits the API gateway's 60 s limit (502, 2026-11-28) while CHIPS (8) answers at
+# once, so the agency-level totals are always saved too (defc_<codes>_agency.json) and a failed account query is skipped.
+defc_pages <- function(endpoint, codes) {
   pages <- list(); page <- 1
   repeat {
-    res <- jsonlite::fromJSON(rawToChar(fetch(paste0(api, "disaster/federal_account/spending/"), list(
+    res <- jsonlite::fromJSON(rawToChar(fetch(paste0(api, endpoint), list(
       filter = list(def_codes = I(codes)), spending_type = "total",
       pagination = list(limit = 25L, page = page, sort = "description", order = "asc")), timeout = 600)), simplifyVector = FALSE)
     pages <- c(pages, res$results)
     if (!isTRUE(res$page_metadata$hasNext)) break
     page <- page + 1
   }
-  writeLines(jsonlite::toJSON(pages, auto_unbox = TRUE, null = "null", digits = NA), f)
-  message(sprintf("DEFC %s: %d federal accounts", paste(codes, collapse = "+"), length(pages)))
+  pages
+}
+for (codes in list(c("Z", "1"), "8")) {
+  tag <- paste(codes, collapse = "")
+  for (lvl in c("agency", "federal_account")) {
+    f <- file.path(defc_dir, paste0("defc_", tag, if (lvl == "agency") "_agency", ".json"))
+    if (file.exists(f) && !refresh) next
+    pages <- tryCatch(defc_pages(paste0("disaster/", lvl, "/spending/"), codes), error = function(e) {
+      message(sprintf("FAILED DEFC %s %s: %s", tag, lvl, substr(conditionMessage(e), 1, 120))); NULL })
+    if (is.null(pages)) next
+    writeLines(jsonlite::toJSON(pages, auto_unbox = TRUE, null = "null", digits = NA), f)
+    message(sprintf("DEFC %s: %d %s rows", tag, length(pages), lvl))
+  }
 }
 
 # Treasury OTA tax expenditure workbooks.
