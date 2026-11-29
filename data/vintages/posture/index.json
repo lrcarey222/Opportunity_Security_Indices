@@ -896,9 +896,9 @@
       "git_commit": "ef7ca82a",
       "commit_dirty": false,
       "stamp_source": "bundle",
-      "provisional": true,
+      "provisional": false,
       "core_file": "dashboard/public/data/posture/posture-core.7e35ed44.json",
-      "core_commit": null,
+      "core_commit": "4e29fa87",
       "method": {
         "id": "m-aa1e5644",
         "engine": "m-89f8abd6",
