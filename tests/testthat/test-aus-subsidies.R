@@ -99,3 +99,26 @@ test_that("the FX table carries the latest annual rate into years without one", 
   expect_equal(fxt$usd_per_lcu[3], 0.0065)
   expect_equal(as_to_usd2024(1000, 2026L, fxt), 1000 * 0.0065 * 110 / 112)
 })
+
+test_that("NEIS-coverage comparison keeps RD&D, drops only out-of-scope lines, and leaves RD&D out of manufacturing", {
+  source(file.path(root, "R", "aus_subsidies", "as_compare.R"))
+  expect_equal(as_support_type(c("grant", "grant", "loan", "tax_credit"), c("rd_grant_mission", "capital_grant", "concessional_loan", "investment_tax_credit")),
+               c("RD&D", "Grants", "Loans and equity (subsidy value)", "Tax credits"))
+  df <- data.frame(year = 2022L, scope = c("in", "in", "in", "out"), archetype = c("rd_grant_mission", "capital_grant", "program_administration", "capital_grant"),
+                   stage = c("All", "Assembly", "Deployment", "Assembly"), type = c("RD&D", "Grants", "Grants", "Grants"), usd = c(10, 5, 3, 7))
+  t <- as_country_totals(df, "X", 2021:2025)
+  expect_equal(sum(t$usd[t$measure == "All energy and minerals industrial policy support"]), 15)
+  expect_equal(sum(t$usd[t$measure == "Manufacturing (refining, components, assembly)"]), 5)
+  iea <- data.frame(iso3 = "JPN", year = c("2022", "2023"), tech = "TOTAL", lcu_m = c("300000", "330000"))
+  r <- as_iea_rdd_rows(iea, "JPN", function(y) rep(0.01, length(y)))
+  expect_equal(r$usd, c(300000, 330000) * 1e6 * 0.01)
+  expect_equal(as_spread_fund(100, 2021:2030)$usd, rep(10, 10))
+})
+
+test_that("IEA RD&D in national currency keeps public RD&D rows only", {
+  source(file.path(root, "R", "utils", "iea_rdd.R"))
+  raw <- data.frame(COUNTRY = c("JAPAN", "JAPAN", "JAPAN"), RDD_SECTOR = c("PUBLIC", "GOV", "PUBLIC"), RDD_TYPE = "RDD",
+                    RDD_TECH = "TOTAL", UNIT = c("NC_N", "NC_N", "USD_R"), TIME_PERIOD = "2024", OBS_VALUE = c("408419.666", "1", "2"))
+  v <- iea_rdd_public_lcu(raw)
+  expect_equal(nrow(v), 1); expect_equal(v$usd_m, 408419.666); expect_equal(v$iso3, "JPN")
+})

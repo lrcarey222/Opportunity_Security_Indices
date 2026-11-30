@@ -16,6 +16,9 @@ R = [
  (r"조세지출예산서", "Batteries|Assembly:0.6;Batteries|Refining:0.4", "investment_tax_credit", "battery", "KOR-STRATEGIC-TECH-TAX-CREDIT", 1.0,
   "Battery share of the art. 24 investment credit: total x 2.75% (midpoint of the 1.4-4.1% battery share of national-strategic-technology applications; "
   "no sector split published; upper-bound basis because the share applies to the whole credit, not only its strategic-technology part)"),
+ # Legacy renewable feed-in tariff paid from the budget (OECD QuIS).
+ (r"Feed-in-Tariff|발전차액", "Solar|Deployment:0.7;Wind|Deployment:0.2;Hydropower|Deployment:0.1", "production_incentive", "", "", 1.0,
+  "Budget outlay at full value (OECD QuIS)"),
  # Supply Chain Stabilization Fund.
  (r"공급망안정화(기금|펀드).*(Private equity|equity)", "Batteries|Refining:0.3;Critical minerals (other)|Refining:0.2;Out of scope|All:0.5", "public_equity", "", "KOR-SUPPLY-CHAIN-STABILIZATION-FUND", 0.0,
   "SCSF fund-of-funds equity alongside private investors: market terms"),

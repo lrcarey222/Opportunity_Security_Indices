@@ -1,15 +1,20 @@
-# Chart: energy and minerals industrial support relative to GDP, United States, Australia, Japan and Korea, 2021-2025
-# (subsidy value; R/aus_subsidies/as_compare.R sets the common basis).
+# Chart and QC tables: energy and minerals industrial policy support relative to GDP, United States, Australia, Japan
+# and Korea, 2021-2025, on the NEIS policy-framework coverage (R/aus_subsidies/as_compare.R).
 #
-# Inputs: the US federal spending tracker outputs (file_b_lines.csv, tax_expenditures.csv; scripts/48), the Australian,
-# Japanese and Korean ledger records (scripts/51, scripts/52), the FRED exchange rates those builds saved, and IMF WEO
-# nominal GDP in USD (NGDPD, DataMapper API; downloaded to <out>/imf_ngdpd.json when missing).
-# Outputs to <out>/: subsidy_gdp_comparison.csv (the chart's data) and subsidy_gdp_comparison.png.
-#
-# US notes: obligations exclude Treasury accounts (020-; elective-pay credits are in the tax-expenditure outlays) and
-# count loan programme accounts at their obligated subsidy cost; tax expenditures are each Treasury edition's first-year
-# estimate (revenue loss + outlays) by fiscal year, without consumer purchase credits (25D residential energy property;
-# 30D / 25E / 45W clean vehicles). US years are fiscal years.
+# Inputs
+#   US federal spending tracker outputs (file_b_lines.csv, tax_expenditures.csv; scripts/48)
+#   Australian, Japanese and Korean ledger records (scripts/51, scripts/52) and the FRED rates those builds saved
+#   IEA public energy RD&D in national currency (<out>/iea_rdd_lcu.csv; scripts/54)
+#   demand-side purchase and deployment incentives for AUS, JPN, KOR (data/reference/demand_side/demand_side.csv; optional)
+#   IMF WEO nominal GDP in USD (NGDPD) and OECD GBARD energy R&D budgets (downloaded to <out>/ when missing)
+# RD&D: IEA public RD&D for Australia, Japan and Korea (the ledgers' own R&D and demonstration rows are then left out
+# of the totals, to avoid counting them twice), plus Japan's Green Innovation Fund (not in the IEA series: its theme
+# ceilings spread evenly over FY2021-FY2030); for the US, which the IEA has not covered since 2015, the tracker's R&D
+# and demonstration obligations.
+# US: obligations exclude Treasury accounts (020-; elective-pay credits sit in the tax-expenditure outlays); tax
+# expenditures are each Treasury edition's first-year estimate by fiscal year; consumer credits (25D, 30D / 25E / 45W)
+# count as purchase and deployment incentives.
+# Outputs to <out>/: subsidy_gdp_comparison.csv/.png, qc_ceepr_overlap.csv, qc_rdd_vs_gbard.csv.
 #
 # Usage:   Rscript scripts/53_chart_subsidy_gdp.R
 # Environment: OPSI_FS_OUT_DIR (default data/processed/federal_spending), OPSI_SUBSIDY_CHART_DIR (default data/processed/subsidy_comparison)
@@ -37,50 +42,105 @@ rd <- function(f) utils::read.csv(f, colClasses = "character", check.names = FAL
 num <- function(x) { v <- suppressWarnings(as.numeric(x)); v[is.na(v)] <- 0; v }
 years <- 2021:2025
 fred <- function(f) { d <- rd(f); data.frame(year = as.integer(substr(d[[1]], 1, 4)), v = suppressWarnings(as.numeric(d[[2]]))) }
-rate <- function(tab, y) { tab <- tab[!is.na(tab$v), ]; vapply(y, function(yy) tab$v[which.max(ifelse(tab$year <= yy, tab$year, -Inf))], numeric(1)) }
+rate_fn <- function(tab, invert) function(y) {
+  tab <- tab[!is.na(tab$v), ]
+  r <- vapply(y, function(yy) tab$v[which.max(ifelse(tab$year <= yy, tab$year, -Inf))], numeric(1))
+  if (invert) 1 / r else r
+}
+usd_per <- list(AUS = rate_fn(fred(p("data", "raw", "aus_subsidies", "fred_AEXUSAL.csv")), FALSE),
+                JPN = rate_fn(fred(p("data", "raw", "jpn_subsidies", "fred_AEXJPUS.csv")), TRUE),
+                KOR = rate_fn(fred(p("data", "raw", "kor_subsidies", "fred_AEXKOUS.csv")), TRUE))
+countries <- c(USA = "United States", AUS = "Australia", JPN = "Japan", KOR = "Korea")
 
 # United States.
 b <- rd(file.path(fs_dir, "file_b_lines.csv"))
 b <- b[as.logical(b$counts_as_support) & !startsWith(b$federal_account_symbol, "020-"), , drop = FALSE]
-us_b <- data.frame(year = as.integer(b$fiscal_year), scope = b$scope, archetype = b$archetype, stage = b$stage,
-                   type = as_support_type("", b$archetype), usd = num(b$obligations))
-te <- rd(file.path(fs_dir, "tax_expenditures.csv"))
-te <- te[te$first_year == "TRUE" & !grepl("^25D$|30D", te$provision), , drop = FALSE]
-us_t <- data.frame(year = as.integer(te$fiscal_year), scope = te$scope, archetype = te$archetype, stage = te$stage, type = "Tax credits", usd = num(te$amount))
-tot <- as_country_totals(rbind(us_b, us_t), "United States", years)
+us <- data.frame(year = as.integer(b$fiscal_year), scope = b$scope, archetype = b$archetype, stage = b$stage,
+                 type = as_support_type("", b$archetype), usd = num(b$obligations))
+te <- rd(file.path(fs_dir, "tax_expenditures.csv")); te <- te[te$first_year == "TRUE", , drop = FALSE]
+us <- rbind(us, data.frame(year = as.integer(te$fiscal_year), scope = te$scope, archetype = te$archetype, stage = te$stage,
+                           type = ifelse(grepl("^25D$|30D", te$provision), "Purchase and deployment incentives", "Tax credits"), usd = num(te$amount)))
+rows <- list(USA = us)
 
-# Australia, Japan, Korea (ledger records, local currency -> nominal USD at the annual rate).
-ledger <- function(country, records, lcu_col, fx, invert) {
-  r <- rd(records)
-  if (!is.null(r$foreign_asset)) r <- r[r$foreign_asset != "TRUE", , drop = FALSE]
-  y <- as.integer(r$year); usd_per <- rate(fx, y); if (invert) usd_per <- 1 / usd_per
-  data.frame(year = y, scope = r$scope, archetype = r$archetype, stage = r$stage, type = as_support_type(r$instrument, r$archetype),
-             usd = num(r[[lcu_col]]) * usd_per)
+# Australia, Japan, Korea ledgers (assets abroad kept: export finance and overseas equity are NEIS instruments, at subsidy value).
+iea <- rd(file.path(out_dir, "iea_rdd_lcu.csv"))
+ledger <- function(iso, records, lcu_col) {
+  r <- rd(records); y <- as.integer(r$year)
+  d <- data.frame(year = y, scope = r$scope, archetype = r$archetype, stage = r$stage, type = as_support_type(r$instrument, r$archetype),
+                  usd = num(r[[lcu_col]]) * usd_per[[iso]](y), program = r$program)
+  gi <- d[grepl("グリーンイノベーション", d$program), , drop = FALSE]
+  d <- d[d$type != "RD&D", , drop = FALSE]   # replaced by the IEA series
+  out <- rbind(d[, 1:6], as_iea_rdd_rows(iea, iso, usd_per[[iso]]))
+  if (nrow(gi)) {   # Japan's Green Innovation Fund: theme ceilings (JPY) spread over FY2021-FY2030, converted each year
+    jpy <- sum(num(r[[lcu_col]])[grepl("グリーンイノベーション", r$program)]); spread <- as_spread_fund(jpy, 2021:2030)
+    out <- rbind(out, data.frame(year = spread$year, scope = "in", archetype = "rd_grant_mission", stage = "All", type = "RD&D",
+                                 usd = spread$usd * usd_per[[iso]](spread$year)))
+  }
+  out
 }
-tot <- rbind(tot,
-  as_country_totals(ledger("Australia", p("data", "processed", "aus_subsidies", "aus_subsidy_records.csv"), "subsidy_aud",
-                           fred(p("data", "raw", "aus_subsidies", "fred_AEXUSAL.csv")), FALSE), "Australia", years),
-  as_country_totals(ledger("Japan", p("data", "processed", "jpn_subsidies", "jpn_subsidy_records.csv"), "subsidy_jpy",
-                           fred(p("data", "raw", "jpn_subsidies", "fred_AEXJPUS.csv")), TRUE), "Japan", years),
-  as_country_totals(ledger("Korea", p("data", "processed", "kor_subsidies", "kor_subsidy_records.csv"), "subsidy_krw",
-                           fred(p("data", "raw", "kor_subsidies", "fred_AEXKOUS.csv")), TRUE), "Korea", years))
+rows$AUS <- ledger("AUS", p("data", "processed", "aus_subsidies", "aus_subsidy_records.csv"), "subsidy_aud")
+rows$JPN <- ledger("JPN", p("data", "processed", "jpn_subsidies", "jpn_subsidy_records.csv"), "subsidy_jpy")
+rows$KOR <- ledger("KOR", p("data", "processed", "kor_subsidies", "kor_subsidy_records.csv"), "subsidy_krw")
+
+# Demand-side purchase and deployment incentives (curated national budget lines; loans are left out: no subsidy value).
+ds_f <- p("data", "reference", "demand_side", "demand_side.csv")
+if (file.exists(ds_f)) {
+  ds <- rd(ds_f); ds <- ds[ds$instrument %in% c("grant", "tax_expenditure") & ds$country %in% names(usd_per), , drop = FALSE]
+  for (iso in unique(ds$country)) {
+    x <- ds[ds$country == iso, , drop = FALSE]; y <- as.integer(x$calendar_year_assigned)
+    rows[[iso]] <- rbind(rows[[iso]], data.frame(year = y, scope = "in", archetype = "capital_grant", stage = "Deployment",
+                                                 type = "Purchase and deployment incentives", usd = num(x$amount_lcu) * usd_per[[iso]](y)))
+  }
+} else message("No demand-side file (", ds_f, "): purchase incentives counted for the US only.")
+tot <- do.call(rbind, lapply(names(rows), function(iso) as_country_totals(rows[[iso]], countries[[iso]], years)))
 
 # GDP (IMF WEO, USD bn).
 gf <- file.path(out_dir, "imf_ngdpd.json")
 if (!file.exists(gf)) curl::curl_download("https://www.imf.org/external/datamapper/api/v1/NGDPD/USA/AUS/JPN/KOR", gf, handle = curl::new_handle(useragent = "curl/8.0"))
 gj <- jsonlite::fromJSON(gf)$values$NGDPD
-iso <- c("United States" = "USA", Australia = "AUS", Japan = "JPN", Korea = "KOR")
-gdp <- do.call(rbind, lapply(names(iso), function(cn) { v <- gj[[iso[[cn]]]]; data.frame(country = cn, year = as.integer(names(v)), gdp_usd = 1e9 * unlist(v)) }))
+gdp <- do.call(rbind, lapply(names(countries), function(iso) { v <- gj[[iso]]; data.frame(country = countries[[iso]], year = as.integer(names(v)), gdp_usd = 1e9 * unlist(v)) }))
 res <- as_share_of_gdp(tot, gdp, years)
 utils::write.csv(res, file.path(out_dir, "subsidy_gdp_comparison.csv"), row.names = FALSE)
 
+# QC 1: RD&D against OECD GBARD energy R&D budgets (national currency; GBARD has no demonstration and a wider energy scope).
+gb_f <- file.path(out_dir, "oecd_gbard_energy.csv")
+if (!file.exists(gb_f)) curl::curl_download("https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_RDS_GOV@DF_GBARD_NABS07,/all?format=csvfilewithlabels&startPeriod=2018",
+                                            gb_f, handle = curl::new_handle(useragent = "curl/8.0"))
+gb <- rd(gb_f)
+gb <- gb[gb$REF_AREA %in% names(countries) & grepl("^Energy$", gb[["Socio-economic objectives"]]) & grepl("^National", gb[["Unit of measure"]]) &
+           grepl("^Current", gb[["Price base"]]) & gb[["Funding mode"]] == "Total" & nzchar(gb$OBS_VALUE), , drop = FALSE]
+qc_rdd <- data.frame(iso3 = gb$REF_AREA, year = as.integer(gb$TIME_PERIOD), gbard_lcu_bn = num(gb$OBS_VALUE) * 10^(num(gb$UNIT_MULT) - 9))
+ie <- iea[iea$tech == "TOTAL", ]; qc_rdd$iea_rdd_lcu_bn <- num(ie$lcu_m)[match(paste(qc_rdd$iso3, qc_rdd$year), paste(ie$iso3, ie$year))] / 1e3
+qc_rdd <- qc_rdd[qc_rdd$year %in% years, ]
+utils::write.csv(qc_rdd[order(qc_rdd$iso3, qc_rdd$year), ], file.path(out_dir, "qc_rdd_vs_gbard.csv"), row.names = FALSE)
+
+# QC 2: CEEPR RC-2026-10 on the overlap (battery, EV, rare-earth and wind manufacturing, 2018-2025, 2024 USD).
+cim_aus <- rd(p("data", "processed", "aus_subsidies", "aus_subsidy_cim.csv"))
+core <- c("battery", "ev", "rare_earth", "wind")
+qc_ceepr <- data.frame(
+  country = c("Australia", "Australia", "United States"),
+  item = c("Rare earths", "All four groups", "All four groups (US: Treasury estimates by fiscal year, nominal)"),
+  ledger_usd_m = c(sum(num(cim_aus$subsidy_usd2024)[cim_aus$cim_group == "rare_earth"]) / 1e6, sum(num(cim_aus$subsidy_usd2024)[cim_aus$cim_group %in% core]) / 1e6,
+                   NA_real_),   # filled below from the US tracker
+  ceepr_usd_m = c(91, 135, 26700),
+  note = c("CEEPR: USD 91m", "CEEPR: about USD 0.1bn; with grants at 78% and financing of about USD 30m this implies about USD 135m",
+           "Computed below from the US tracker"))
+us_mfg <- rbind(data.frame(year = as.integer(b$fiscal_year), tech = b$tech, stage = b$stage, archetype = b$archetype, usd = num(b$obligations)),
+                data.frame(year = as.integer(te$fiscal_year), tech = te$tech, stage = te$stage, archetype = te$archetype, usd = num(te$amount)))
+us_mfg <- us_mfg[us_mfg$year %in% 2018:2025 & us_mfg$stage %in% AS_MANUFACTURING_STAGES & us_mfg$tech %in% c("Batteries", "Electric Vehicles", "Wind") &
+                   !(us_mfg$archetype %in% c(AS_RDD_ARCHETYPES, AS_DROP_ARCHETYPES)), ]
+qc_ceepr$ledger_usd_m[3] <- sum(us_mfg$usd) / 1e6
+qc_ceepr$note[3] <- "US tracker: battery, EV and wind manufacturing cells (rare earths sit in other cells); CEEPR estimates credits from production, Treasury from claims"
+utils::write.csv(qc_ceepr, file.path(out_dir, "qc_ceepr_overlap.csv"), row.names = FALSE)
+
 # Chart: horizontal stacked bars, one panel per measure (each panel its own axis), countries ordered by total support.
-types <- c("Grants", "Tax credits", "Loans and equity (subsidy value)")
-pal <- c("Grants" = "#2a78d6", "Tax credits" = "#eb6834", "Loans and equity (subsidy value)" = "#1baf7a")   # categorical slots 1-3 (validated)
-res$type <- factor(res$type, levels = rev(types))
-ord <- names(sort(tapply(res$pct_gdp[res$measure == unique(res$measure)[1]], res$country[res$measure == unique(res$measure)[1]], sum)))
+pal <- c("RD&D" = "#2a78d6", "Grants" = "#eb6834", "Tax credits" = "#1baf7a", "Purchase and deployment incentives" = "#eda100",
+         "Loans and equity (subsidy value)" = "#e87ba4")   # categorical slots 1-5 (validated, adjacent pairs)
+res$type <- factor(res$type, levels = rev(AS_SUPPORT_TYPES))
+m1 <- "All energy and minerals industrial policy support"
+ord <- names(sort(tapply(res$pct_gdp[res$measure == m1], res$country[res$measure == m1], sum)))
 res$country <- factor(res$country, levels = ord)
-res$measure <- factor(res$measure, levels = c("All energy and minerals industrial support", "Manufacturing (refining, components, assembly)"))
+res$measure <- factor(res$measure, levels = c(m1, "Manufacturing (refining, components, assembly)"))
 lab <- stats::aggregate(pct_gdp ~ country + measure, data = res, FUN = sum)
 lab$text <- sprintf("%.3f%%", lab$pct_gdp)
 g <- ggplot(res, aes(x = pct_gdp, y = country, fill = type)) +
@@ -88,22 +148,24 @@ g <- ggplot(res, aes(x = pct_gdp, y = country, fill = type)) +
   geom_text(data = lab, aes(x = pct_gdp, y = country, label = text), inherit.aes = FALSE, hjust = -0.15, size = 3.4, colour = "#0b0b0b") +
   facet_wrap(~measure, ncol = 2, scales = "free_x") +
   scale_x_continuous(labels = function(x) paste0(format(x, drop0trailing = TRUE, trim = TRUE), "%"), expand = expansion(mult = c(0, 0.22))) +
-  scale_fill_manual(values = pal, breaks = types, name = NULL) +
-  labs(title = "Energy and minerals industrial support relative to GDP, 2021-2025",
-       subtitle = "Annual average subsidy value as a share of GDP: grants and tax credits in full, loans and equity at their below-market value",
+  scale_fill_manual(values = pal, breaks = AS_SUPPORT_TYPES, name = NULL) +
+  guides(fill = guide_legend(nrow = 1)) +
+  labs(title = "Energy and minerals industrial policy support relative to GDP, 2021-2025",
+       subtitle = "Annual average as a share of GDP, at subsidy value: RD&D, grants, tax credits and purchase incentives in full; loans and equity at their below-market value",
        x = NULL, y = NULL,
-       caption = paste("Domestic national support only; R&D, consumer purchase incentives and assets abroad excluded.",
-                       "US: federal obligations and Treasury tax-expenditure estimates by fiscal year (revenue estimates lag production, so US manufacturing credits are likely understated).",
-                       "Japan: METI certified maximums, mostly not yet paid. Australia: includes CEFC's expected concessional charge on Marinus Link (2025). Korea: battery share of the tax credit is estimated.",
-                       "Sources: USAspending, Treasury OTA, GrantConnect, ARENA, EFA/NAIF/NRFC/CEFC, METI/NEDO/SII, NABO/KEXIM, IMF WEO; method after MIT CEEPR RC-2026-10.", sep = "\n")) +
+       caption = paste("National government; NEIS policy-framework coverage (all fiscal instruments, technologies and stages; consumer energy-price relief excluded). Manufacturing panel excludes RD&D (no stage).",
+                       "RD&D: IEA public energy RD&D for Australia, Japan and Korea, plus Japan's Green Innovation Fund spread over FY2021-30; US federal R&D and demonstration obligations (no IEA US data).",
+                       "US: obligations and Treasury tax-expenditure estimates by fiscal year. Japan: METI certified maximums, mostly not yet paid. Australia: includes CEFC's expected concessional charge on Marinus Link (2025).",
+                       "Sources: USAspending, Treasury OTA, GrantConnect, ARENA, EFA/NAIF/NRFC/CEFC, METI/NEDO/SII, NABO/KEXIM, OECD QuIS, IEA RD&D budgets, IMF WEO.", sep = "\n")) +
   theme_minimal(base_size = 11) +
   theme(plot.background = element_rect(fill = "#fcfcfb", colour = NA), panel.grid.major.y = element_blank(), panel.grid.minor = element_blank(),
         panel.grid.major.x = element_line(colour = "#e4e3df", linewidth = 0.3), legend.position = "top", legend.justification = "left",
         strip.text = element_text(face = "bold", hjust = 0, colour = "#0b0b0b"), axis.text = element_text(colour = "#52514e"),
         plot.title = element_text(face = "bold", colour = "#0b0b0b"), plot.subtitle = element_text(colour = "#52514e", size = 9.5),
-        plot.caption = element_text(colour = "#52514e", hjust = 0, size = 7.5), plot.title.position = "plot", plot.caption.position = "plot",
+        plot.caption = element_text(colour = "#52514e", hjust = 0, size = 7.3), plot.title.position = "plot", plot.caption.position = "plot",
         panel.spacing.x = unit(1.4, "lines"))
-ragg::agg_png(file.path(out_dir, "subsidy_gdp_comparison.png"), width = 11.5, height = 5.7, units = "in", res = 200)
+ragg::agg_png(file.path(out_dir, "subsidy_gdp_comparison.png"), width = 12, height = 6, units = "in", res = 200)
 print(g); grDevices::dev.off()
 print(lab[order(lab$measure, -lab$pct_gdp), c("measure", "country", "pct_gdp")], row.names = FALSE)
-message("Chart and data in ", out_dir)
+print(qc_ceepr[, c("country", "item", "ledger_usd_m", "ceepr_usd_m")], row.names = FALSE)
+message("Chart, data and QC tables in ", out_dir)
