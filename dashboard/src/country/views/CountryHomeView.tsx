@@ -18,7 +18,13 @@ import { CountrySelect } from '../../components/CountrySelect.tsx';
 import { InfoTip } from '../../components/InfoTip.tsx';
 import { Loading, PageHead } from '../../components/ui.tsx';
 import { FRAMING, LEGACY_OSI_NOTE, MODULE_QUESTION, PARTNER_LONG_NAME, SCORES_VIEW_NAME, STATE, YARD_AND_FENCE, YARD_CHOICES, YARD_DEFINITION } from '../../content/vocabulary.ts';
-import { countPostures, countryCells, strategyCountsText, usePostureCore, VERB_LABEL, VERB_ORDER, VERB_SUBTITLE, YARD_ORDER, type PostureCore } from '../../posture/index.ts';
+// Leaf imports, not the posture/index.ts barrel: Vite 8 (Rolldown) keeps a barrel's modules in one chunk, which
+// would put the drawer, matrix and Plot on the landing.
+import type { PostureCore } from '../../posture/contract.ts';
+import { countPostures, countryCells, strategyCountsText } from '../../posture/derive.ts';
+import { VERB_LABEL, VERB_ORDER, VERB_SUBTITLE } from '../../posture/grammar.ts';
+import { usePostureCore } from '../../posture/store.ts';
+import { YARD_ORDER } from '../../posture/yards.ts';
 import { useMediaQuery } from '../../shell/useMediaQuery.ts';
 import { useTitle } from '../../shell/title.ts';
 import { PAGE, useCountryCtx } from '../CountryLayout.tsx';
