@@ -89,5 +89,5 @@ for Europe; Japan's battery support is certified ceilings concentrated in 2023-2
 
 ```
 python -I scripts/utils/jp_config/classify_awards.py data/reference/jpn_subsidies/awards_source.csv config/jpn_subsidies
-Rscript scripts/52_build_jpn_subsidies.R          # downloads FRED series to data/raw/jpn_subsidies when missing
+Rscript scripts/52_build_country_subsidies.R --country jpn    # downloads FRED series to data/raw/jpn_subsidies when missing
 ```
