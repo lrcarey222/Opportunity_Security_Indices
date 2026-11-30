@@ -88,7 +88,7 @@ utils::write.csv(lcu_names(cells), file.path(out_dir, paste0(iso, "_subsidy_cell
 cim <- as_cim_summary(sup[sup$location == "domestic", , drop = FALSE])
 utils::write.csv(cim, file.path(out_dir, paste0(iso, "_subsidy_cim.csv")), row.names = FALSE)
 pol <- sup[nzchar(sup$policy_id), , drop = FALSE]
-utils::write.csv(lcu_names(stats::aggregate(cbind(face_value_lcu, subsidy_lcu, subsidy_usd2024) ~ policy_id + location, data = pol, FUN = sum)),
+if (nrow(pol)) utils::write.csv(lcu_names(stats::aggregate(cbind(face_value_lcu, subsidy_lcu, subsidy_usd2024) ~ policy_id + location, data = pol, FUN = sum)),
                  file.path(out_dir, paste0(iso, "_subsidy_policy.csv")), row.names = FALSE)
 
 w <- sup[sup$year >= 2018 & sup$year <= 2025, , drop = FALSE]

@@ -150,6 +150,12 @@ us_mfg <- us_mfg[us_mfg$year %in% 2018:2025 & us_mfg$stage %in% AS_MANUFACTURING
                    !(us_mfg$archetype %in% c(AS_RDD_ARCHETYPES, AS_DROP_ARCHETYPES)), ]
 qc_ceepr$ledger_usd_m[3] <- sum(us_mfg$usd) / 1e6
 qc_ceepr$note[3] <- "US tracker: battery, EV and wind manufacturing cells (rare earths sit in other cells); CEEPR estimates credits from production, Treasury from claims"
+cim_can_f <- p("data", "processed", "can_subsidies", "can_subsidy_cim.csv")
+if (file.exists(cim_can_f)) {
+  cc <- rd(cim_can_f)
+  qc_ceepr <- rbind(qc_ceepr, data.frame(country = "Canada", item = "All four groups", ledger_usd_m = sum(num(cc$subsidy_usd2024)[cc$cim_group %in% core]) / 1e6,
+                                         ceepr_usd_m = 2600, note = "CEEPR: USD 2.6bn, grants 87%, production contracts paid about USD 30m"))
+}
 utils::write.csv(qc_ceepr, file.path(out_dir, "qc_ceepr_overlap.csv"), row.names = FALSE)
 
 # Chart: horizontal stacked bars, one panel per measure (each panel its own axis), countries ordered by total support.
@@ -173,9 +179,9 @@ g <- ggplot(res, aes(x = pct_gdp, y = country, fill = type)) +
        subtitle = "Annual average as a share of GDP, at subsidy value: RD&D, grants, tax credits and purchase incentives in full; loans and equity at their below-market value",
        x = NULL, y = NULL,
        caption = paste("National government; NEIS policy-framework coverage (all fiscal instruments, technologies and stages; consumer energy-price relief excluded). Manufacturing panel excludes RD&D (no stage).",
-                       "RD&D: IEA public energy RD&D for Australia, Japan and Korea, plus Japan's Green Innovation Fund spread over FY2021-30; US federal R&D and demonstration obligations (no IEA US data).",
-                       "US: obligations and Treasury tax-expenditure estimates by fiscal year. Japan: METI certified maximums, mostly not yet paid. Australia: includes CEFC's expected concessional charge on Marinus Link and the Cheaper Home Batteries forward estimate (both 2025).",
-                       "Sources: USAspending, Treasury OTA, GrantConnect, ARENA, EFA/NAIF/NRFC/CEFC, METI/NEDO/SII, Japan RS review system, NABO/KEXIM, Australian Treasury TEIS, OECD QuIS, IEA RD&D budgets, IMF WEO.", sep = "\n")) +
+                       "RD&D: IEA public energy RD&D where the IEA reports the country (plus Japan's Green Innovation Fund, spread over FY2021-30), else the ledger's R&D; US federal R&D and demonstration obligations.",
+                       "US: obligations and Treasury tax-expenditure estimates by fiscal year. Japan: METI certified maximums, mostly not yet paid. Australia: includes CEFC's expected concessional charge on Marinus Link and the Cheaper Home Batteries forward estimate (2025). Canada: loans are mostly Trans Mountain at subsidy value.",
+                       "Sources: USAspending, Treasury OTA, GrantConnect, ARENA, EFA/NAIF/NRFC/CEFC, METI/NEDO/SII, Japan RS review system, NABO/KEXIM, Australian Treasury TEIS, ISED/NRCan/CIB/Finance Canada, OECD QuIS, IEA RD&D budgets, IMF WEO.", sep = "\n")) +
   theme_minimal(base_size = 11) +
   theme(plot.background = element_rect(fill = "#fcfcfb", colour = NA), panel.grid.major.y = element_blank(), panel.grid.minor = element_blank(),
         panel.grid.major.x = element_line(colour = "#e4e3df", linewidth = 0.3), legend.position = "top", legend.justification = "left",
@@ -183,7 +189,7 @@ g <- ggplot(res, aes(x = pct_gdp, y = country, fill = type)) +
         plot.title = element_text(face = "bold", colour = "#0b0b0b"), plot.subtitle = element_text(colour = "#52514e", size = 9.5),
         plot.caption = element_text(colour = "#52514e", hjust = 0, size = 7.3), plot.title.position = "plot", plot.caption.position = "plot",
         panel.spacing.x = unit(1.4, "lines"))
-ragg::agg_png(file.path(out_dir, "subsidy_gdp_comparison.png"), width = 12, height = 6, units = "in", res = 200)
+ragg::agg_png(file.path(out_dir, "subsidy_gdp_comparison.png"), width = 12, height = 3.4 + 0.55 * length(countries), units = "in", res = 200)
 print(g); grDevices::dev.off()
 print(lab[order(lab$measure, -lab$pct_gdp), c("measure", "country", "pct_gdp")], row.names = FALSE)
 print(qc_ceepr[, c("country", "item", "ledger_usd_m", "ceepr_usd_m")], row.names = FALSE)

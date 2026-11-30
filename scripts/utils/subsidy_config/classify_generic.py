@@ -33,7 +33,13 @@ T = [
  (r"EV (purchase|rebate)|purchase rebate|zero.emission vehicle (rebate|incentive)|iZEV|iMHZEV|vehicle purchase", "Electric Vehicles|Deployment", ""),
  (r"charg(ing|er)|ZEVIP|EV infrastructure", "Electric Vehicles|Deployment", ""),
  (r"(electric|zero.emission|EV|battery.electric).{0,40}(vehicle|bus|truck).{0,30}(assembl|manufactur|plant|retool|production)|EV assembly|vehicle assembly|retool", "Electric Vehicles|Assembly", "ev"),
- (r"electric bus|zero.emission bus|electric vehicle|EV\b", "Electric Vehicles|{stage}", ""),
+ (r"electric bus|zero.emission (school )?bus|zero.emission vehicle|electric vehicle|delivery van|bus platform|EV\b", "Electric Vehicles|{stage}", ""),
+ (r"aircraft|aviation propulsion|marine propulsion", "Transport (non-EV)|All", ""),
+ (r"potash|fertili[sz]er mine", "Out of scope|All", ""),
+ (r"clean.?tech(nology)?.{0,30}(and critical.mineral )?manufactur", "Batteries|Assembly:0.3;Electric Vehicles|Assembly:0.2;Solar|Assembly:0.1;Wind|Assembly:0.1;Critical minerals (other)|Refining:0.3", ""),
+ (r"mineral exploration|exploration and development", "Critical minerals (other)|Extraction", ""),
+ (r"fusion", "Nuclear|Deployment", ""),
+ (r"waste.to.fuel|waste.to.energy", "Bioenergy and fuels|All", ""),
  (r"(wind).{0,30}(blade|nacelle|tower|turbine manufactur|component)", "Wind|{stage}", "wind"),
  (r"wind", "Wind|Deployment", ""),
  (r"polysilicon|ingot|wafer", "Solar|Refining", ""),
@@ -59,6 +65,7 @@ T = [
  (r"energy storage|battery storage|BESS", "Batteries|Deployment", ""),
  (r"critical mineral|tungsten|gallium|germanium|antimony|scandium|niobium|tantalum|titanium|zinc|magnesium", "Critical minerals (other)|{stage}", ""),
  (r"renewable|clean (power|electricity|energy)", "Solar|Deployment:0.4;Wind|Deployment:0.4;Hydropower|Deployment:0.2", ""),
+ (r"energy R&D|clean ?tech|clean technology|energy research|energy transition|venture capital|growth equity|natural resources", "Cross-cutting energy|All", ""),
 ]
 # Stage from stage_note (first match); used to fill {stage} and to set R&D / demonstration archetypes.
 S = [(r"R&D|research", "R&D"), (r"demonstrat|pilot", "Demo"), (r"consumer|household|purchase", "Deployment"),
@@ -70,7 +77,8 @@ ARCH = {"grant": "capital_grant", "repayable_contribution": "concessional_loan",
 
 def ratio_for(agency, instrument):
     for r in ratios:
-        if re.search(r["agency_regex"] or ".", agency, re.I) and r["instrument"] in (instrument, "*"):
+        pat = "." if r["agency_regex"] in ("", "*") else r["agency_regex"]   # "*" = any agency
+        if re.search(pat, agency, re.I) and r["instrument"] in (instrument, "*"):
             return (float(r["subsidy_ratio"]) if r["subsidy_ratio"] != "" else None), r["basis"]
     return None, "missing"
 
@@ -93,6 +101,7 @@ for i, r in enumerate(rows):
     elif ins == "tax_credit" and re.search(r"production", txt, re.I): arch = "production_incentive"
     demand = bool(re.search(r"consumer|household|purchase", st_txt, re.I)) or bool(re.search(r"rebate|purchase incentive|iZEV|Greener Homes", txt, re.I))
     stages_in_cells = re.findall(r"\|([A-Za-z]+)", cells)
+    if not cim and "Electric Vehicles|Assembly" in cells: cim = "ev"   # vehicle assembly matched by the general EV rule
     if not set(stages_in_cells) & {"Refining", "Components", "Assembly"} or arch in ("rd_grant_mission", "demonstration_funding") or demand: cim = ""
     rt, basis = ratio_for(r["agency"], ins)
     if ins in ("grant", "tax_credit", "production_payment", "other") and rt is None: rt, basis = 1.0, "Grant, tax benefit or paid contract at full value (CEEPR)"
@@ -100,6 +109,7 @@ for i, r in enumerate(rows):
     why = "" if counts else "status " + r["status"]
     amount = r["disbursed_amount"] if ins == "production_payment" else (r["max_amount"] or r["disbursed_amount"])
     if not amount and counts: counts, why = False, "no amount"
+    if not re.match(r"\d{4}", r["award_date"] or "") and counts: counts, why = False, "no date"
     if cells.startswith("Unclassified") and counts: counts, why = False, "unclassified"
     rec = {"record_id": f"{iso.upper()}-{i:03d}", "agency": r["agency"], "program": r["program"], "recipient": r["recipient"], "project": r["project"],
            "technology_note": r["technology_note"], "stage_note": r["stage_note"], "instrument": ins, "award_date": r["award_date"],
