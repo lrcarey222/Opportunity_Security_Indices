@@ -86,6 +86,10 @@ rows$KOR <- ledger("KOR", p("data", "processed", "kor_subsidies", "kor_subsidy_r
 ds_f <- p("data", "reference", "demand_side", "demand_side.csv")
 if (file.exists(ds_f)) {
   ds <- rd(ds_f); ds <- ds[ds$instrument %in% c("grant", "tax_expenditure") & ds$country %in% names(usd_per), , drop = FALSE]
+  # Overlaps with the ledgers: Japan's grid-battery grants are in its ledger (SII grant decisions); Korea's legacy
+  # feed-in tariff is in its ledger for 2019-2023 (OECD QuIS).
+  ds <- ds[!(ds$country == "JPN" & ds$technology == "grid batteries") &
+             !(ds$country == "KOR" & grepl("feed-in", ds$program, ignore.case = TRUE) & as.integer(ds$calendar_year_assigned) <= 2023), , drop = FALSE]
   for (iso in unique(ds$country)) {
     x <- ds[ds$country == iso, , drop = FALSE]; y <- as.integer(x$calendar_year_assigned)
     rows[[iso]] <- rbind(rows[[iso]], data.frame(year = y, scope = "in", archetype = "capital_grant", stage = "Deployment",
@@ -155,8 +159,8 @@ g <- ggplot(res, aes(x = pct_gdp, y = country, fill = type)) +
        x = NULL, y = NULL,
        caption = paste("National government; NEIS policy-framework coverage (all fiscal instruments, technologies and stages; consumer energy-price relief excluded). Manufacturing panel excludes RD&D (no stage).",
                        "RD&D: IEA public energy RD&D for Australia, Japan and Korea, plus Japan's Green Innovation Fund spread over FY2021-30; US federal R&D and demonstration obligations (no IEA US data).",
-                       "US: obligations and Treasury tax-expenditure estimates by fiscal year. Japan: METI certified maximums, mostly not yet paid. Australia: includes CEFC's expected concessional charge on Marinus Link (2025).",
-                       "Sources: USAspending, Treasury OTA, GrantConnect, ARENA, EFA/NAIF/NRFC/CEFC, METI/NEDO/SII, NABO/KEXIM, OECD QuIS, IEA RD&D budgets, IMF WEO.", sep = "\n")) +
+                       "US: obligations and Treasury tax-expenditure estimates by fiscal year. Japan: METI certified maximums, mostly not yet paid. Australia: includes CEFC's expected concessional charge on Marinus Link and the Cheaper Home Batteries forward estimate (both 2025).",
+                       "Sources: USAspending, Treasury OTA, GrantConnect, ARENA, EFA/NAIF/NRFC/CEFC, METI/NEDO/SII, Japan RS review system, NABO/KEXIM, Australian Treasury TEIS, OECD QuIS, IEA RD&D budgets, IMF WEO.", sep = "\n")) +
   theme_minimal(base_size = 11) +
   theme(plot.background = element_rect(fill = "#fcfcfb", colour = NA), panel.grid.major.y = element_blank(), panel.grid.minor = element_blank(),
         panel.grid.major.x = element_line(colour = "#e4e3df", linewidth = 0.3), legend.position = "top", legend.justification = "left",

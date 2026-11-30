@@ -1,0 +1,72 @@
+# Cross-country industrial policy support: comparison method (draft, 2026-11-30)
+
+How `scripts/53_chart_subsidy_gdp.R` puts the US federal spending tracker and the Australian, Japanese and Korean
+subsidy ledgers on one basis (`R/aus_subsidies/as_compare.R`).
+
+## Coverage: the NEIS policy framework
+
+- **Instruments:** every fiscal archetype in `config/industrial_policy/instruments.csv`: RD&D and demonstration,
+  capital grants, FOAK support, investment and production tax credits and incentives, concessional loans, guarantees,
+  public equity, procurement and offtake, contracts for difference, strategic stockpiles, export finance, supplier
+  development, workforce, enabling infrastructure, public data. Only out-of-scope lines and programme administration
+  are dropped.
+- **Technologies and stages:** all NIPO technologies in and adjacent scope, all six stages, including deployment and
+  fossil fuels.
+- **Demand side:** technology purchase and deployment incentives count (US 25D and 30D / 25E / 45W credits; EV,
+  home-battery, heat-pump and efficiency subsidies in `data/reference/demand_side/demand_side.csv`). Consumer
+  energy-price relief (fuel and electricity price subsidies) is not a NEIS instrument and is not counted; the OECD
+  Fossil Fuel Support inventory is the reference for it.
+- **Assets abroad** (export finance, overseas equity) count at their subsidy value, which is small.
+- **Measure:** subsidy value (grants, RD&D, tax credits, purchase incentives and paid contracts in full; loans,
+  guarantees and equity at their below-market part), national government, nominal USD at annual average rates, as a
+  share of nominal GDP (IMF WEO), averaged over 2021-2025 (the US tax-expenditure series starts in 2021).
+
+## RD&D
+
+| Country | Source | Notes |
+|---|---|---|
+| Australia, Korea | IEA Energy Technology RD&D Budgets, public sector, RD&D, nominal national currency (`scripts/54`) | Replaces the ledgers' own R&D and demonstration rows in totals (they stay at record level for technology detail) |
+| Japan | IEA as above, plus the Green Innovation Fund | The IEA series leaves the fund out (its hydrogen line is JPY 22-28bn a year); the fund's relevant theme ceilings (JPY 1.66tn) are spread evenly over FY2021-FY2030 |
+| United States | Federal R&D and demonstration obligations from the tracker | The IEA has no US data after 2015 |
+
+The manufacturing panel leaves RD&D out: IEA budgets carry a technology but no supply-chain stage.
+
+## Demand side
+
+`data/reference/demand_side/` (see its README): Japan outturns from the Cabinet Office RS review system; Korea budgets
+from NABO and press reports; Australia Treasury tax-expenditure and budget estimates (Cheaper Home Batteries 2025-26 is
+a forward estimate). Japan's grid-battery rows and Korea's 2019-2023 feed-in tariff are dropped in the build because
+the ledgers already hold them.
+
+## Results (2021-2025, annual average share of GDP)
+
+| | RD&D | Grants | Tax credits | Purchase and deployment incentives | Loans and equity | Total |
+|---|---|---|---|---|---|---|
+| United States | 0.041% | 0.099% | 0.109% | 0.048% | 0.007% | **0.305%** |
+| Japan | 0.084% | 0.047% | 0.000% | 0.068% | 0.000% | **0.198%** |
+| Korea | 0.035% | 0.007% | 0.002% | 0.101% | 0.000% | **0.145%** |
+| Australia | 0.014% | 0.030% | | 0.055% | 0.026% | **0.125%** |
+
+Manufacturing stages only (RD&D excluded): Japan 0.032%, United States 0.017%, Australia 0.011%, Korea 0.003%.
+
+## Quality checks (outputs in `data/processed/subsidy_comparison/`)
+
+- **CEEPR RC-2026-10** (`qc_ceepr_overlap.csv`), on the overlap only (battery, EV, rare-earth and wind
+  manufacturing, 2018-2025): Australia's rare earths USD 95m vs CEEPR's 91m; all four groups USD 167m vs about 135m
+  implied. US: USD 15.8bn from the tracker vs CEEPR's 26.7bn; the tracker uses Treasury's claims-based tax-expenditure
+  estimates by fiscal year, CEEPR estimates credits from production.
+- **OECD GBARD energy R&D budgets** (`qc_rdd_vs_gbard.csv`): GBARD runs well above the IEA series for Japan
+  (JPY 0.5-1.4tn vs 0.31-0.41tn) and Korea (KRW 1.5-1.8tn vs 0.8-0.9tn). GBARD's energy objective is wider (it includes
+  energy-related science and, for Japan, fund allocations) and has no demonstration; the IEA is the energy-technology
+  definition. Read the RD&D segment as a lower bound for Japan and Korea.
+- **OECD QuIS** (grants and tax expenditures by programme, 2019-2023): Korea only among our four countries; it corrected
+  Korea's 2021 investment tax credit (KRW 1.30tn, not 0.60tn) and added the legacy renewable feed-in tariff.
+- **OECD Fossil Fuel Support inventory** (AUS, JPN, KOR; the US is not reported): line-by-line check of fossil producer
+  measures (Australia's refinery upgrades and fuel stocks; Japan's JOGMEC capital contributions and stockpiling).
+
+## Run
+
+```
+Rscript scripts/54_extract_iea_rdd_lcu.R      # OPSI_IEA_RDD=<path to RDDPUBLIC.zip or .csv>
+Rscript scripts/53_chart_subsidy_gdp.R        # OPSI_FS_OUT_DIR=<US tracker outputs>
+```
