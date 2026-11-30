@@ -167,7 +167,7 @@ as_to_usd2024 <- function(aud, year, fxt) {
 # Expand records across cells and convert to 2024 USD.
 AS_LEDGER_COLS <- c("record_id", "source", "year", "agency", "program", "program_label", "recipient", "activity", "instrument",
                     "archetype", "scope", "confidence", "policy_id", "cim_group", "rule", "cells", "face_value_lcu",
-                    "subsidy_ratio", "ratio_basis", "subsidy_lcu", "status", "foreign_asset")
+                    "subsidy_ratio", "ratio_basis", "subsidy_lcu", "status", "foreign_asset", "demand_side")
 as_ledger <- function(records, fxt) {
   for (m in setdiff(AS_LEDGER_COLS, names(records))) records[[m]] <- if (m %in% c("face_value_lcu", "subsidy_lcu", "subsidy_ratio")) NA_real_ else ""
   r <- records[, AS_LEDGER_COLS, drop = FALSE]

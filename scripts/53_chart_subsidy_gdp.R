@@ -42,15 +42,24 @@ rd <- function(f) utils::read.csv(f, colClasses = "character", check.names = FAL
 num <- function(x) { v <- suppressWarnings(as.numeric(x)); v[is.na(v)] <- 0; v }
 years <- 2021:2025
 fred <- function(f) { d <- rd(f); data.frame(year = as.integer(substr(d[[1]], 1, 4)), v = suppressWarnings(as.numeric(d[[2]]))) }
-rate_fn <- function(tab, invert) function(y) {
+rate_fn <- function(tab, invert) { force(tab); force(invert); function(y) {   # force(): closures made in a loop must not share the last value
   tab <- tab[!is.na(tab$v), ]
   r <- vapply(y, function(yy) tab$v[which.max(ifelse(tab$year <= yy, tab$year, -Inf))], numeric(1))
   if (invert) 1 / r else r
+} }
+# Countries: the US tracker plus every country ledger built so far (Australia's own build, then scripts/52 countries).
+names_all <- c(USA = "United States", AUS = "Australia", JPN = "Japan", KOR = "Korea", CAN = "Canada", DEU = "Germany", FRA = "France",
+               ITA = "Italy", GBR = "United Kingdom", IND = "India", BRA = "Brazil", ARG = "Argentina", MEX = "Mexico", IDN = "Indonesia",
+               SAU = "Saudi Arabia", ZAF = "South Africa", TUR = "Turkiye")
+cur <- rd(p("config", "subsidy_currencies.csv")); fxs <- rd(p("config", "fx_series.csv"))
+cur <- rbind(data.frame(iso = "aus", currency = "AUD"), cur)
+built <- cur[file.exists(p("data", "processed", paste0(cur$iso, "_subsidies"), paste0(cur$iso, "_subsidy_records.csv"))), ]
+usd_per <- list()
+for (k in seq_len(nrow(built))) {   # USD per local currency unit, from the FRED file that country's build saved
+  x <- fxs[fxs$currency == built$currency[k], ]
+  usd_per[[toupper(built$iso[k])]] <- rate_fn(fred(p("data", "raw", paste0(built$iso[k], "_subsidies"), paste0("fred_", x$fred_series, ".csv"))), x$quote == "lcu_per_usd")
 }
-usd_per <- list(AUS = rate_fn(fred(p("data", "raw", "aus_subsidies", "fred_AEXUSAL.csv")), FALSE),
-                JPN = rate_fn(fred(p("data", "raw", "jpn_subsidies", "fred_AEXJPUS.csv")), TRUE),
-                KOR = rate_fn(fred(p("data", "raw", "kor_subsidies", "fred_AEXKOUS.csv")), TRUE))
-countries <- c(USA = "United States", AUS = "Australia", JPN = "Japan", KOR = "Korea")
+countries <- names_all[c("USA", toupper(built$iso))]
 
 # United States.
 b <- rd(file.path(fs_dir, "file_b_lines.csv"))
@@ -62,25 +71,30 @@ us <- rbind(us, data.frame(year = as.integer(te$fiscal_year), scope = te$scope, 
                            type = ifelse(grepl("^25D$|30D", te$provision), "Purchase and deployment incentives", "Tax credits"), usd = num(te$amount)))
 rows <- list(USA = us)
 
-# Australia, Japan, Korea ledgers (assets abroad kept: export finance and overseas equity are NEIS instruments, at subsidy value).
+# Country ledgers (assets abroad kept: export finance and overseas equity are NEIS instruments, at subsidy value).
+# RD&D: where the IEA reports the country, its public RD&D replaces the ledger's own R&D and demonstration rows;
+# otherwise the ledger rows stay. Rows flagged demand_side count as purchase and deployment incentives.
 iea <- rd(file.path(out_dir, "iea_rdd_lcu.csv"))
-ledger <- function(iso, records, lcu_col) {
-  r <- rd(records); y <- as.integer(r$year)
-  d <- data.frame(year = y, scope = r$scope, archetype = r$archetype, stage = r$stage, type = as_support_type(r$instrument, r$archetype),
-                  usd = num(r[[lcu_col]]) * usd_per[[iso]](y), program = r$program)
+ledger <- function(iso) {
+  lc <- tolower(built$currency[toupper(built$iso) == iso])
+  r <- rd(p("data", "processed", paste0(tolower(iso), "_subsidies"), paste0(tolower(iso), "_subsidy_records.csv"))); y <- as.integer(r$year)
+  dem <- if (is.null(r$demand_side)) rep(FALSE, nrow(r)) else r$demand_side == "TRUE"
+  d <- data.frame(year = y, scope = r$scope, archetype = r$archetype, stage = r$stage,
+                  type = ifelse(dem, "Purchase and deployment incentives", as_support_type(r$instrument, r$archetype)),
+                  usd = num(r[[paste0("subsidy_", lc)]]) * usd_per[[iso]](y), program = r$program)
+  has_iea <- any(iea$iso3 == iso & iea$tech == "TOTAL")
+  if (!has_iea) return(d[, 1:6])
   gi <- d[grepl("グリーンイノベーション", d$program), , drop = FALSE]
-  d <- d[d$type != "RD&D", , drop = FALSE]   # replaced by the IEA series
+  d <- d[d$type != "RD&D", , drop = FALSE]
   out <- rbind(d[, 1:6], as_iea_rdd_rows(iea, iso, usd_per[[iso]]))
   if (nrow(gi)) {   # Japan's Green Innovation Fund: theme ceilings (JPY) spread over FY2021-FY2030, converted each year
-    jpy <- sum(num(r[[lcu_col]])[grepl("グリーンイノベーション", r$program)]); spread <- as_spread_fund(jpy, 2021:2030)
+    jpy <- sum(num(r[[paste0("subsidy_", lc)]])[grepl("グリーンイノベーション", r$program)]); spread <- as_spread_fund(jpy, 2021:2030)
     out <- rbind(out, data.frame(year = spread$year, scope = "in", archetype = "rd_grant_mission", stage = "All", type = "RD&D",
                                  usd = spread$usd * usd_per[[iso]](spread$year)))
   }
   out
 }
-rows$AUS <- ledger("AUS", p("data", "processed", "aus_subsidies", "aus_subsidy_records.csv"), "subsidy_aud")
-rows$JPN <- ledger("JPN", p("data", "processed", "jpn_subsidies", "jpn_subsidy_records.csv"), "subsidy_jpy")
-rows$KOR <- ledger("KOR", p("data", "processed", "kor_subsidies", "kor_subsidy_records.csv"), "subsidy_krw")
+for (iso in toupper(built$iso)) rows[[iso]] <- ledger(iso)
 
 # Demand-side purchase and deployment incentives (curated national budget lines; loans are left out: no subsidy value).
 ds_f <- p("data", "reference", "demand_side", "demand_side.csv")
@@ -100,8 +114,9 @@ tot <- do.call(rbind, lapply(names(rows), function(iso) as_country_totals(rows[[
 
 # GDP (IMF WEO, USD bn).
 gf <- file.path(out_dir, "imf_ngdpd.json")
-if (!file.exists(gf)) curl::curl_download("https://www.imf.org/external/datamapper/api/v1/NGDPD/USA/AUS/JPN/KOR", gf, handle = curl::new_handle(useragent = "curl/8.0"))
+if (!file.exists(gf)) curl::curl_download("https://www.imf.org/external/datamapper/api/v1/NGDPD", gf, handle = curl::new_handle(useragent = "curl/8.0"))
 gj <- jsonlite::fromJSON(gf)$values$NGDPD
+if (any(!names(countries) %in% names(gj))) stop("IMF GDP missing for ", paste(setdiff(names(countries), names(gj)), collapse = ", "), "; delete ", gf, " to refetch")
 gdp <- do.call(rbind, lapply(names(countries), function(iso) { v <- gj[[iso]]; data.frame(country = countries[[iso]], year = as.integer(names(v)), gdp_usd = 1e9 * unlist(v)) }))
 res <- as_share_of_gdp(tot, gdp, years)
 utils::write.csv(res, file.path(out_dir, "subsidy_gdp_comparison.csv"), row.names = FALSE)
