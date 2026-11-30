@@ -49,6 +49,17 @@ the ledgers already hold them.
 
 Manufacturing stages only (RD&D excluded): Japan 0.032%, United States 0.017%, Australia 0.011%, Korea 0.003%.
 
+## Country notes
+
+- **United States:** obligations and Treasury tax-expenditure estimates by fiscal year (claims-based, lag production).
+- **Japan:** METI economic-security certifications at their maximums, mostly not yet paid.
+- **Australia:** includes CEFC's expected concessional charge on Marinus Link and the Cheaper Home Batteries forward
+  estimate (both 2025).
+- **Canada:** loans and equity are mostly Trans Mountain at subsidy value; EV battery production contracts at amounts paid.
+- **Germany:** grants include the EEG account transfers from the federal budget (production payments); purchase
+  incentives are mostly BEG building grants and the Umweltbonus.
+- Ledger docs: `docs/<aus|jpn|kor|can|deu>-subsidy-ledger-methodology.md`.
+
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 
 - **CEEPR RC-2026-10** (`qc_ceepr_overlap.csv`), on the overlap only (battery, EV, rare-earth and wind

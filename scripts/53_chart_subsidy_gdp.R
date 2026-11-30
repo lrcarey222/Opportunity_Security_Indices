@@ -176,12 +176,11 @@ g <- ggplot(res, aes(x = pct_gdp, y = country, fill = type)) +
   scale_fill_manual(values = pal, breaks = AS_SUPPORT_TYPES, name = NULL) +
   guides(fill = guide_legend(nrow = 1)) +
   labs(title = "Energy and minerals industrial policy support relative to GDP, 2021-2025",
-       subtitle = "Annual average as a share of GDP, at subsidy value: RD&D, grants, tax credits and purchase incentives in full; loans and equity at their below-market value",
+       subtitle = "Annual average as a share of GDP, at subsidy value: RD&D, grants (incl. production payments), tax credits and purchase incentives in full; loans and equity at their below-market value",
        x = NULL, y = NULL,
        caption = paste("National government; NEIS policy-framework coverage (all fiscal instruments, technologies and stages; consumer energy-price relief excluded). Manufacturing panel excludes RD&D (no stage).",
-                       "RD&D: IEA public energy RD&D where the IEA reports the country (plus Japan's Green Innovation Fund, spread over FY2021-30), else the ledger's R&D; US federal R&D and demonstration obligations.",
-                       "US: obligations and Treasury tax-expenditure estimates by fiscal year. Japan: METI certified maximums, mostly not yet paid. Australia: includes CEFC's expected concessional charge on Marinus Link and the Cheaper Home Batteries forward estimate (2025). Canada: loans are mostly Trans Mountain at subsidy value.",
-                       "Sources: USAspending, Treasury OTA, GrantConnect, ARENA, EFA/NAIF/NRFC/CEFC, METI/NEDO/SII, Japan RS review system, NABO/KEXIM, Australian Treasury TEIS, ISED/NRCan/CIB/Finance Canada, OECD QuIS, IEA RD&D budgets, IMF WEO.", sep = "\n")) +
+                       "RD&D: IEA public energy RD&D where the IEA reports the country (plus Japan's Green Innovation Fund), else the ledger's R&D; US federal R&D and demonstration obligations. GDP: IMF WEO.",
+                       "Country notes (certified maximums, forward estimates, Trans Mountain, Germany's EEG budget transfers) and sources: docs/subsidy-comparison-methodology.md and each country's ledger doc.", sep = "\n")) +
   theme_minimal(base_size = 11) +
   theme(plot.background = element_rect(fill = "#fcfcfb", colour = NA), panel.grid.major.y = element_blank(), panel.grid.minor = element_blank(),
         panel.grid.major.x = element_line(colour = "#e4e3df", linewidth = 0.3), legend.position = "top", legend.justification = "left",

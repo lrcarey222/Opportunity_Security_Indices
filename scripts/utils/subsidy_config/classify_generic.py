@@ -28,12 +28,13 @@ T = [
  (r"(battery|li-ion|lithium.ion).{0,30}recycl|recycl.{0,30}(battery|lithium)|black mass", "Batteries|Recovery:0.5;Batteries|Refining:0.5", "battery"),
  (r"cathode|anode|active material|pCAM|precursor|spherical graphite|graphite anode", "Batteries|Refining", "battery"),
  (r"separator|electrolyte|copper foil|battery component", "Batteries|Components", "battery"),
- (r"battery (cell|pack|module|plant|gigafactory|manufactur)|EV battery|cells? manufactur|gigafactory", "Batteries|Assembly", "battery"),
+ (r"battery (cell|pack|module|plant|gigafactory|manufactur)|EV battery|cells? manufactur|gigafactory|ultracapacitor|supercapacitor", "Batteries|Assembly", "battery"),
  (r"lithium|nickel|cobalt|graphite|manganese|vanadium|battery mineral", "Batteries|{stage}", ""),
  (r"EV (purchase|rebate)|purchase rebate|zero.emission vehicle (rebate|incentive)|iZEV|iMHZEV|vehicle purchase", "Electric Vehicles|Deployment", ""),
  (r"charg(ing|er)|ZEVIP|EV infrastructure", "Electric Vehicles|Deployment", ""),
  (r"(electric|zero.emission|EV|battery.electric).{0,40}(vehicle|bus|truck).{0,30}(assembl|manufactur|plant|retool|production)|EV assembly|vehicle assembly|retool", "Electric Vehicles|Assembly", "ev"),
- (r"electric bus|zero.emission (school )?bus|zero.emission vehicle|electric vehicle|delivery van|bus platform|EV\b", "Electric Vehicles|{stage}", ""),
+ (r"microelectronic|semiconductor|chip fab", "Out of scope|All", ""),
+ (r"(electric|fuel.cell|battery).{0,25}bus|electric bus|zero.emission (school )?bus|zero.emission vehicle|electric vehicle|delivery van|bus platform|EV\b", "Electric Vehicles|{stage}", ""),
  (r"aircraft|aviation propulsion|marine propulsion", "Transport (non-EV)|All", ""),
  (r"potash|fertili[sz]er mine", "Out of scope|All", ""),
  (r"clean.?tech(nology)?.{0,30}(and critical.mineral )?manufactur", "Batteries|Assembly:0.3;Electric Vehicles|Assembly:0.2;Solar|Assembly:0.1;Wind|Assembly:0.1;Critical minerals (other)|Refining:0.3", ""),
@@ -122,6 +123,7 @@ for i, r in enumerate(rows):
         if re.search(o["match_regex"], key, re.I):
             for f in ("cells", "archetype", "cim_group", "policy_id", "counts", "subsidy_ratio", "ratio_basis"):
                 if o.get(f): rec[f] = o[f]
+            if o.get("amount") == "disbursed" and r["disbursed_amount"]: rec["face_value"] = r["disbursed_amount"]   # e.g. approval ceiling vs amount injected
             if o.get("note"): rec["notes"] = "Override: " + o["note"] + " " + rec["notes"]
             if o.get("counts") == "FALSE": rec["excluded_because"] = "override: " + (o.get("note") or "")
             break

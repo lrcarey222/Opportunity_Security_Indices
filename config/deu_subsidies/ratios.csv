@@ -1,0 +1,7 @@
+agency_regex,instrument,subsidy_ratio,basis
+BMWK|BMWE,loan,0.263,"Hydrogen core network amortisation-account loans: EU TAM aid element / loan amount, consistent across 10 awards (26.3%)"
+KfW,convertible_note,0.75,"KfW convertible bond to Northvolt: ex-post loss (Bund paid about EUR 620m, EUR 153m recovered; Schleswig-Holstein reimburses half)"
+KfW,equity,0,"KfW stakes (50Hertz, TransnetBW, TenneT Germany, Raw Materials Fund) bought on the same terms as private investors"
+Federal Ministry of Finan,equity,0,"Uniper and SEFE crisis recapitalisations: 0 on an ex-post basis (sensitivity in ratios_evidence.md)"
+Hermes,guarantee,0,"Hermes export credit guarantees are self-financing (about EUR 740m net to the budget in 2023)"
+*,equity,0,"Equity on market terms"
