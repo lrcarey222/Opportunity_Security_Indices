@@ -160,16 +160,17 @@ if (file.exists(cim_can_f)) {
 }
 utils::write.csv(qc_ceepr, file.path(out_dir, "qc_ceepr_overlap.csv"), row.names = FALSE)
 
-# Chart: horizontal stacked bars, one panel per measure (each panel its own axis), countries ordered by support excluding fossil fuel producer support.
+# Chart: horizontal stacked bars, one panel per supply-chain stage group (each panel its own axis; the four add up to the
+# total), countries ordered by net support (total excluding the set-aside segments). Country labels carry the net total.
 pal <- c("RD&D" = "#2a78d6", "Grants" = "#eb6834", "Tax credits" = "#1baf7a", "Purchase and deployment incentives" = "#eda100",
          "Loans and equity (subsidy value)" = "#e87ba4", "Non-EV vehicles and transport" = "#aab4be",
          "Fossil fuel producer support" = "#5f5a54")   # slots 1-5 + two neutrals for the set-aside segments
 res$type <- factor(res$type, levels = rev(AS_SUPPORT_TYPES))
-m1 <- "All energy and minerals industrial policy support"
-k1 <- res$measure == m1 & !(res$type %in% AS_SET_ASIDE_TYPES)   # sort by net support (set-aside segments excluded)
-ord <- names(sort(tapply(res$pct_gdp[k1], res$country[k1], sum)))
-res$country <- factor(res$country, levels = ord)
-res$measure <- factor(res$measure, levels = c(m1, "Manufacturing (refining, components, assembly)"))
+k1 <- !(res$type %in% AS_SET_ASIDE_TYPES)   # sort by net support across all panels (set-aside segments excluded)
+net_tot <- tapply(res$pct_gdp[k1], res$country[k1], sum)
+ord <- names(sort(net_tot))
+res$country <- factor(res$country, levels = ord, labels = sprintf("%s (%.2f%% net)", ord, net_tot[ord]))
+res$measure <- factor(res$measure, levels = AS_STAGE_PANELS)
 lab <- stats::aggregate(pct_gdp ~ country + measure, data = res, FUN = sum)
 lab$text <- sprintf("%.3f%%", lab$pct_gdp)
 # Bars that are at least a quarter set-aside support also show the net value (Mexico: Pemex; South Africa: APDP and Eskom).
@@ -197,16 +198,17 @@ for (m in levels(res$measure)) {
 g <- ggplot(res, aes(x = draw, y = country, fill = type)) +
   geom_col(width = 0.62, colour = "#fcfcfb", linewidth = 0.6) +
   geom_text(data = lab, aes(x = pct_gdp, y = country, label = paste0("  ", text)), inherit.aes = FALSE, hjust = 0, size = 3.4, colour = "#0b0b0b") +
-  facet_wrap(~measure, ncol = 2, scales = "free_x") +
+  facet_wrap(~measure, ncol = 2, scales = "free_x", drop = FALSE) +
   scale_x_continuous(labels = function(x) paste0(format(x, drop0trailing = TRUE, trim = TRUE), "%"), expand = expansion(mult = c(0, 0.5))) +
   scale_fill_manual(values = pal, breaks = AS_SUPPORT_TYPES, name = NULL) +
   guides(fill = guide_legend(nrow = 2, byrow = TRUE)) +
-  labs(title = "Energy and minerals industrial policy support relative to GDP, 2021-2025",
+  labs(title = "Energy and minerals industrial policy support relative to GDP, by supply-chain stage, 2021-2025",
        subtitle = "Annual average as a share of GDP, at subsidy value: RD&D, grants (incl. production payments), tax credits and purchase incentives in full; loans and equity at their below-market value",
        x = NULL, y = NULL,
-       caption = paste("National government; NEIS policy-framework coverage (all fiscal instruments, technologies and stages; consumer energy-price relief excluded). Manufacturing panel excludes RD&D (no stage).",
+       caption = paste("National government; NEIS policy-framework coverage (all fiscal instruments, technologies and stages; consumer energy-price relief excluded). The four panels add up to the total.",
+                       "RD&D (IEA budgets carry no stage) and support filed to a technology as a whole (cross-cutting energy, bioenergy, industrial decarbonisation) sit in the fourth panel.",
                        "Set aside as their own segments (any instrument except RD&D): fossil fuel producer support (oil, gas and coal: Pemex, REPETRO, Trans Mountain, Eskom's coal share)",
-                       "and non-EV vehicles and transport (South Africa's APDP, Brazil's automotive regimes). Net = total excluding both; countries are sorted by net support.",
+                       "and non-EV vehicles and transport (South Africa's APDP, Brazil's automotive regimes). Net = total excluding both; countries are sorted by net support (shown with each name).",
                        "RD&D: IEA public energy RD&D where the IEA reports the country (plus Japan's Green Innovation Fund), else the ledger's R&D; US federal R&D and demonstration obligations. GDP: IMF WEO.",
                        "Country notes (certified maximums, forward estimates, Trans Mountain, Germany's EEG budget transfers) and sources: docs/subsidy-comparison-methodology.md and each country's ledger doc.", sep = "\n")) +
   theme_minimal(base_size = 11) +
@@ -216,7 +218,7 @@ g <- ggplot(res, aes(x = draw, y = country, fill = type)) +
         plot.title = element_text(face = "bold", colour = "#0b0b0b"), plot.subtitle = element_text(colour = "#52514e", size = 9.5),
         plot.caption = element_text(colour = "#52514e", hjust = 0, size = 7.3), plot.title.position = "plot", plot.caption.position = "plot",
         panel.spacing.x = unit(1.4, "lines"))
-ragg::agg_png(file.path(out_dir, "subsidy_gdp_comparison.png"), width = 12, height = 3.4 + 0.55 * length(countries), units = "in", res = 200)
+ragg::agg_png(file.path(out_dir, "subsidy_gdp_comparison.png"), width = 15, height = 4 + 0.72 * length(countries), units = "in", res = 200)
 print(g); grDevices::dev.off()
 print(lab[order(lab$measure, -lab$pct_gdp), c("measure", "country", "pct_gdp")], row.names = FALSE)
 print(qc_ceepr[, c("country", "item", "ledger_usd_m", "ceepr_usd_m")], row.names = FALSE)

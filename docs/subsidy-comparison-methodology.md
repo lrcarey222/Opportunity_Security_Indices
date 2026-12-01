@@ -29,7 +29,7 @@ subsidy ledgers on one basis (`R/aus_subsidies/as_compare.R`).
 | Japan | IEA as above, plus the Green Innovation Fund | The IEA series leaves the fund out (its hydrogen line is JPY 22-28bn a year); the fund's relevant theme ceilings (JPY 1.66tn) are spread evenly over FY2021-FY2030 |
 | United States | Federal R&D and demonstration obligations from the tracker | The IEA has no US data after 2015 |
 
-The manufacturing panel leaves RD&D out: IEA budgets carry a technology but no supply-chain stage.
+RD&D sits in the "not stage-specific" panel: IEA budgets carry a technology but no supply-chain stage.
 
 ## Set-aside segments: fossil fuel producer support and non-EV vehicles and transport
 
@@ -74,10 +74,27 @@ the ledgers already hold them.
 | Mexico | 0.002% | 0.000% | 0.031% | 0.010% | 0.000% | 0.000% | 1.200% | 1.242% | **0.042%** |
 | Saudi Arabia | 0.000% | 0.003% | 0.000% | 0.000% | 0.017% | 0.000% | 0.001% | 0.021% | **0.020%** |
 
-Manufacturing stages only (RD&D excluded): Mexico 0.248% (all fossil), France 0.049%, Japan 0.032%, Indonesia 0.031%,
-Italy 0.022%, Canada 0.021%, United States 0.017%, Germany 0.014%, Brazil 0.012% (0.004% net), Australia 0.011%
-(0.008% net), Saudi Arabia 0.010%, United Kingdom 0.004%, India 0.003% (all fossil), Korea 0.003%, Argentina 0.001%,
-South Africa 0.000%, Türkiye 0.000%. Mexico's manufacturing bar is Pemex refining support (cut on the chart).
+By supply-chain stage, net (total including set-aside segments in brackets where they differ):
+
+| | Upstream (extraction, refining) | Midstream (components, assembly, recovery) | Deployment | Not stage-specific (RD&D, cross-cutting) |
+|---|---|---|---|---|
+| Italy | 0.004% | 0.021% | 1.808% | 0.042% |
+| Germany | 0.001% | 0.013% | 0.544% (0.575%) | 0.081% |
+| France | 0.016% | 0.035% | 0.153% | 0.122% |
+| United States | 0.004% (0.011%) | 0.013% (0.017%) | 0.204% (0.205%) | 0.070% (0.072%) |
+| Indonesia | 0.012% (0.015%) | 0.018% | 0.034% (0.036%) | 0.187% |
+| Canada | 0.020% | 0.018% | 0.109% (0.153%) | 0.063% |
+| South Africa | 0.000% | 0.000% | 0.206% (0.827%) | 0.000% (0.414%) |
+| Japan | 0.002% | 0.030% | 0.071% (0.072%) | 0.094% |
+| Korea | 0.001% | 0.002% | 0.108% | 0.035% |
+| Argentina | 0.016% (0.037%) | 0.000% | 0.058% (0.282%) | 0.068% |
+| Brazil | 0.000% (0.008%) | 0.004% | 0.092% (0.202%) | 0.042% (0.095%) |
+| United Kingdom | 0.000% | 0.004% | 0.070% | 0.057% |
+| Australia | 0.006% (0.010%) | 0.003% | 0.091% (0.093%) | 0.019% |
+| Türkiye | 0.003% (0.058%) | 0.000% | 0.010% | 0.038% |
+| India | 0.000% (0.004%) | 0.000% | 0.038% (0.040%) | 0.010% |
+| Mexico | 0.001% (1.198%) | 0.000% | 0.040% (0.043%) | 0.002% |
+| Saudi Arabia | 0.000% | 0.010% | 0.009% (0.010%) | 0.000% |
 
 ## Country notes
 

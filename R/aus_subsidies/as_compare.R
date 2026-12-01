@@ -36,17 +36,25 @@ as_support_type <- function(instrument, archetype) {
                archetype %in% c("concessional_loan", "loan_guarantee", "public_equity"), "Loans and equity (subsidy value)", "Grants")))
 }
 
-# Rows -> country x measure x type totals for a window. `df` needs year, scope, archetype, stage, type, usd.
-# The manufacturing measure leaves RD&D out: IEA RD&D budgets carry a technology but no supply-chain stage.
+# Supply-chain stage panels. Upstream = extraction and refining; midstream = components, assembly and recovery; deployment.
+# RD&D (IEA budgets carry no stage) and support filed to a technology as a whole (stage "All": cross-cutting energy,
+# bioenergy, industrial decarbonisation, general transport) go to a fourth panel, so the four panels add up to the total.
+AS_STAGE_PANELS <- c("Upstream (extraction and refining)", "Midstream (components, assembly and recovery)", "Deployment",
+                     "Not stage-specific (RD&D and cross-cutting)")
+AS_STAGE_GROUP <- c(Extraction = AS_STAGE_PANELS[1], Refining = AS_STAGE_PANELS[1], Components = AS_STAGE_PANELS[2],
+                    Assembly = AS_STAGE_PANELS[2], Recovery = AS_STAGE_PANELS[2], Deployment = AS_STAGE_PANELS[3])
+as_stage_panel <- function(stage, type) {
+  g <- unname(AS_STAGE_GROUP[stage])
+  ifelse(type == "RD&D" | is.na(g), AS_STAGE_PANELS[4], g)
+}
+
+# Rows -> country x stage panel x type totals for a window. `df` needs year, scope, archetype, stage, type, usd.
 as_country_totals <- function(df, country, years) {
   x <- df[df$year %in% years & df$scope %in% c("in", "adjacent") & !(df$archetype %in% AS_DROP_ARCHETYPES), , drop = FALSE]
-  one <- function(d, measure) {
-    if (!nrow(d)) return(data.frame(country = character(), measure = character(), type = character(), usd = numeric()))
-    a <- stats::aggregate(usd ~ type, data = d, FUN = sum)
-    data.frame(country = country, measure = measure, type = a$type, usd = a$usd, stringsAsFactors = FALSE)
-  }
-  rbind(one(x, "All energy and minerals industrial policy support"),
-        one(x[x$stage %in% AS_MANUFACTURING_STAGES & x$type != "RD&D", , drop = FALSE], "Manufacturing (refining, components, assembly)"))
+  if (!nrow(x)) return(data.frame(country = character(), measure = character(), type = character(), usd = numeric()))
+  x$measure <- as_stage_panel(x$stage, x$type)
+  a <- stats::aggregate(usd ~ measure + type, data = x, FUN = sum)
+  data.frame(country = country, measure = a$measure, type = a$type, usd = a$usd, stringsAsFactors = FALSE)
 }
 
 # IEA public RD&D (national-currency millions, tech TOTAL) -> ledger-shaped rows for one country.

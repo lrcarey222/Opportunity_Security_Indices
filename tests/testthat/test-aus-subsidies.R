@@ -100,15 +100,18 @@ test_that("the FX table carries the latest annual rate into years without one", 
   expect_equal(as_to_usd2024(1000, 2026L, fxt), 1000 * 0.0065 * 110 / 112)
 })
 
-test_that("NEIS-coverage comparison keeps RD&D, drops only out-of-scope lines, and leaves RD&D out of manufacturing", {
+test_that("NEIS-coverage comparison keeps RD&D, drops only out-of-scope lines, and splits support into stage panels", {
   source(file.path(root, "R", "aus_subsidies", "as_compare.R"))
   expect_equal(as_support_type(c("grant", "grant", "loan", "tax_credit"), c("rd_grant_mission", "capital_grant", "concessional_loan", "investment_tax_credit")),
                c("RD&D", "Grants", "Loans and equity (subsidy value)", "Tax credits"))
   df <- data.frame(year = 2022L, scope = c("in", "in", "in", "out"), archetype = c("rd_grant_mission", "capital_grant", "program_administration", "capital_grant"),
                    stage = c("All", "Assembly", "Deployment", "Assembly"), type = c("RD&D", "Grants", "Grants", "Grants"), usd = c(10, 5, 3, 7))
   t <- as_country_totals(df, "X", 2021:2025)
-  expect_equal(sum(t$usd[t$measure == "All energy and minerals industrial policy support"]), 15)
-  expect_equal(sum(t$usd[t$measure == "Manufacturing (refining, components, assembly)"]), 5)
+  expect_equal(sum(t$usd), 15)
+  expect_equal(sum(t$usd[t$measure == "Midstream (components, assembly and recovery)"]), 5)
+  expect_equal(sum(t$usd[t$measure == "Not stage-specific (RD&D and cross-cutting)"]), 10)
+  expect_equal(as_stage_panel(c("Extraction", "Refining", "Recovery", "Deployment", "All", "Assembly"), c("Grants", "Grants", "Grants", "Grants", "Grants", "RD&D")),
+               AS_STAGE_PANELS[c(1, 1, 2, 3, 4, 4)])
   iea <- data.frame(iso3 = "JPN", year = c("2022", "2023"), tech = "TOTAL", lcu_m = c("300000", "330000"))
   r <- as_iea_rdd_rows(iea, "JPN", function(y) rep(0.01, length(y)))
   expect_equal(r$usd, c(300000, 330000) * 1e6 * 0.01)
