@@ -168,11 +168,24 @@ res$country <- factor(res$country, levels = ord)
 res$measure <- factor(res$measure, levels = c(m1, "Manufacturing (refining, components, assembly)"))
 lab <- stats::aggregate(pct_gdp ~ country + measure, data = res, FUN = sum)
 lab$text <- sprintf("%.3f%%", lab$pct_gdp)
-g <- ggplot(res, aes(x = pct_gdp, y = country, fill = type)) +
+# Outliers (Italy's Superbonus): a bar above 2x the second-highest total in its panel is drawn to 1.5x that total with its
+# segments scaled in proportion; the label keeps the full value and says the bar is truncated.
+res$draw <- res$pct_gdp
+for (m in levels(res$measure)) {
+  tl <- lab[lab$measure == m, ]; srt <- sort(tl$pct_gdp, decreasing = TRUE)
+  if (length(srt) < 2) next
+  if (srt[1] <= 2 * srt[2]) next
+  cap <- 1.5 * srt[2]
+  for (cn in as.character(tl$country[tl$pct_gdp > cap])) {
+    k <- res$measure == m & res$country == cn; res$draw[k] <- res$pct_gdp[k] * cap / sum(res$pct_gdp[k])
+    j <- lab$measure == m & lab$country == cn; lab$text[j] <- paste0(lab$text[j], " ▸ axis cut"); lab$pct_gdp[j] <- cap
+  }
+}
+g <- ggplot(res, aes(x = draw, y = country, fill = type)) +
   geom_col(width = 0.62, colour = "#fcfcfb", linewidth = 0.6) +
   geom_text(data = lab, aes(x = pct_gdp, y = country, label = text), inherit.aes = FALSE, hjust = -0.15, size = 3.4, colour = "#0b0b0b") +
   facet_wrap(~measure, ncol = 2, scales = "free_x") +
-  scale_x_continuous(labels = function(x) paste0(format(x, drop0trailing = TRUE, trim = TRUE), "%"), expand = expansion(mult = c(0, 0.22))) +
+  scale_x_continuous(labels = function(x) paste0(format(x, drop0trailing = TRUE, trim = TRUE), "%"), expand = expansion(mult = c(0, 0.32))) +
   scale_fill_manual(values = pal, breaks = AS_SUPPORT_TYPES, name = NULL) +
   guides(fill = guide_legend(nrow = 1)) +
   labs(title = "Energy and minerals industrial policy support relative to GDP, 2021-2025",

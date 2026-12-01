@@ -60,7 +60,8 @@ Manufacturing stages only (RD&D excluded): Japan 0.032%, United States 0.017%, A
   incentives are mostly BEG building grants and the Umweltbonus.
 - **France:** grants include renewable support paid from the State budget, net of the 2022-23 paybacks.
 - **United Kingdom:** CfDs and the Renewables Obligation are consumer levies (not counted); NWF finance for Sizewell C is on commercial terms (0%).
-- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr>-subsidy-ledger-methodology.md`.
+- **Italy:** purchase incentives are dominated by the Superbonus and Ecobonus building tax credits (1.70% of GDP); the chart truncates Italy's bar (any bar above twice the next is drawn to 1.5x it and labelled "axis cut").
+- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita>-subsidy-ledger-methodology.md`.
 
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 
