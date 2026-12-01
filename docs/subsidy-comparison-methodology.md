@@ -52,8 +52,10 @@ the ledgers already hold them.
 |---|---|---|---|---|---|---|---|---|
 | Italy | 0.016% | 0.130% | 0.024% | 1.701% | 0.003% | 0.000% | **1.875%** | 1.874% |
 | Germany | 0.062% | 0.298% | 0.000% | 0.276% | 0.002% | 0.031% | **0.670%** | 0.639% |
+| South Africa | 0.000% | 0.000% | 0.429% | 0.011% | 0.180% | 0.622% | **1.241%** | 0.619% |
 | France | 0.083% | 0.126% | 0.026% | 0.090% | 0.000% | 0.000% | **0.325%** | 0.325% |
 | United States | 0.041% | 0.090% | 0.106% | 0.048% | 0.006% | 0.013% | **0.305%** | 0.292% |
+| Indonesia | 0.000% | 0.178% | 0.049% | 0.007% | 0.017% | 0.005% | **0.257%** | 0.251% |
 | Canada | 0.058% | 0.053% | 0.041% | 0.040% | 0.019% | 0.044% | **0.254%** | 0.211% |
 | Japan | 0.084% | 0.046% | 0.000% | 0.068% | 0.000% | 0.001% | **0.198%** | 0.197% |
 | Brazil | 0.039% | 0.000% | 0.139% | 0.000% | 0.014% | 0.118% | **0.310%** | 0.192% |
@@ -64,10 +66,10 @@ the ledgers already hold them.
 | India | 0.010% | 0.019% | 0.000% | 0.015% | 0.005% | 0.007% | **0.055%** | 0.048% |
 | Mexico | 0.002% | 0.000% | 0.031% | 0.010% | 0.000% | 1.200% | **1.242%** | 0.042% |
 
-Manufacturing stages only (RD&D excluded): Mexico 0.248% (all fossil), France 0.049%, Japan 0.032%, Italy 0.022%,
-Canada 0.021%, United States 0.017%, Germany 0.014%, Brazil 0.012% (0.004% ex-fossil), Australia 0.011% (0.008%
-ex-fossil), United Kingdom 0.004%, India 0.003% (all fossil), Korea 0.003%, Türkiye 0.000%. Mexico's manufacturing bar
-is Pemex refining support (cut on the chart).
+Manufacturing stages only (RD&D excluded): Mexico 0.248% (all fossil), France 0.049%, Japan 0.032%, Indonesia 0.031%,
+Italy 0.022%, Canada 0.021%, United States 0.017%, Germany 0.014%, Brazil 0.012% (0.004% ex-fossil), Australia 0.011%
+(0.008% ex-fossil), United Kingdom 0.004%, India 0.003% (all fossil), Korea 0.003%, South Africa 0.000% (all fossil),
+Türkiye 0.000%. Mexico's manufacturing bar is Pemex refining support (cut on the chart).
 
 ## Country notes
 
@@ -88,9 +90,14 @@ is Pemex refining support (cut on the chart).
   and P-Caps financing); everything else is about 0.04% of GDP. Fuel-price and electricity-tariff relief is consumer relief (excluded).
 - **Türkiye:** tax expenditures dominate (oil and gas exploration exemptions, investment-certificate relief with assumed energy
   and mining shares, TTK coal transfers); more than half the lira rests on tax-expenditure projections, not outturn.
+- **South Africa:** Eskom equity and debt relief at 100% (split 75% coal, 20% grid, 5% nuclear) and the diesel refund are
+  fossil support; about 0.43% of GDP is the general automotive production programme (APDP, customs duty forgone). Thin
+  ledger: no RD&D, DFI lending or grant programmes by year yet.
+- **Indonesia:** biodiesel price-gap payments from the palm-oil fund dominate; fuel, LPG and electricity subsidies and
+  compensation (about IDR 2,200tn) are consumer relief; tax-holiday share apportioned by project count.
 - **India:** Union budget cash only (fiscal years dated at 31 March); manufacturing PLI and green-hydrogen awards had
   paid little by end-2025, so their ceilings are not counted; no tax expenditures extracted yet (tax-credit segment empty).
-- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur>-subsidy-ledger-methodology.md`.
+- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn>-subsidy-ledger-methodology.md`.
 
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 
