@@ -992,9 +992,9 @@
       "git_commit": "15bb9a91-dirty",
       "commit_dirty": true,
       "stamp_source": "bundle",
-      "provisional": true,
+      "provisional": false,
       "core_file": "dashboard/public/data/posture/posture-core.fc146037.json",
-      "core_commit": null,
+      "core_commit": "9d9d3da0",
       "method": {
         "id": "m-d2723682",
         "engine": "m-38322979",
