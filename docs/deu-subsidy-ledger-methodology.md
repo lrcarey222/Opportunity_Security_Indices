@@ -34,6 +34,12 @@ Umweltbonus), RD&D 0.062% (IEA). CEEPR scope (domestic battery manufacturing): U
 0.18bn; QuIS has BEG non-residential alone at EUR 6.68bn in 2022, above this ledger's EUR 6.5bn for all BEG, so BEG
 2021-22 is probably understated (verify against the KTF Haushaltsrechnung).
 
+**NIPO check (December 2026 file, `scripts/55`):** 83 of 129 national / NFI energy and minerals subsidy entries
+(2018-2025) match the ledger. Unmatched and worth adding after verification: the EUR 7.5bn federal guarantee for
+Siemens Energy (2023; fee terms decide its subsidy value), the EUR 1bn automotive transformation fund (2021), the
+EUR 3bn green district-heating scheme (BEW, 2022). Unmatched by design: EEG support to 2021 (consumer levy, not
+budget), Intel (out of scope), the 2025 Germany Fund (announcement).
+
 ## Limitations
 
 - KTF title outturns are machine-readable only for 2025; earlier years come from budget PDFs and FÖS analysis and

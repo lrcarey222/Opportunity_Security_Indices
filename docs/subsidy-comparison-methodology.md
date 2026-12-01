@@ -75,6 +75,11 @@ Manufacturing stages only (RD&D excluded): Japan 0.032%, United States 0.017%, A
 - **OECD Fossil Fuel Support inventory** (AUS, JPN, KOR; the US is not reported): line-by-line check of fossil producer
   measures (Australia's refinery upgrades and fuel stocks; Japan's JOGMEC capital contributions and stockpiling).
 
+- **GTA NIPO** (`scripts/55_nipo_subsidy_crosscheck.R --country <iso>`, newest NIPO workbook in data/raw): national and
+  national-financial-institution subsidy entries flagged energy, low-carbon or minerals, 2018-2025, matched to the ledger
+  by beneficiary firm or distinctive title words; unmatched entries with a reported size are the review list
+  (`nipo_check_<iso>.csv`).
+
 ## Run
 
 ```
