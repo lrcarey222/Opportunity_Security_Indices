@@ -13,7 +13,14 @@
 AS_DROP_ARCHETYPES <- c("out_of_scope", "program_administration")
 AS_RDD_ARCHETYPES <- c("rd_grant_mission", "demonstration_funding")
 AS_MANUFACTURING_STAGES <- c("Refining", "Components", "Assembly")
-AS_SUPPORT_TYPES <- c("RD&D", "Grants", "Tax credits", "Purchase and deployment incentives", "Loans and equity (subsidy value)")
+AS_SUPPORT_TYPES <- c("RD&D", "Grants", "Tax credits", "Purchase and deployment incentives", "Loans and equity (subsidy value)",
+                      "Fossil fuel producer support")
+AS_FOSSIL_TECHS <- c("Oil", "Gas", "Coal")
+
+# Support to oil, gas and coal (any instrument except RD&D) becomes its own segment, so fossil producer support (Pemex,
+# REPETRO, Trans Mountain, coal transfers) is not read as clean industrial strategy. RD&D stays RD&D: IEA totals carry
+# their small fossil share without a split.
+as_fossil_type <- function(type, tech) ifelse(!is.na(tech) & tech %in% AS_FOSSIL_TECHS & type != "RD&D", "Fossil fuel producer support", type)
 
 as_support_type <- function(instrument, archetype) {
   ifelse(archetype %in% AS_RDD_ARCHETYPES, "RD&D",

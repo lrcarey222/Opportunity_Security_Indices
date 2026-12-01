@@ -31,6 +31,13 @@ subsidy ledgers on one basis (`R/aus_subsidies/as_compare.R`).
 
 The manufacturing panel leaves RD&D out: IEA budgets carry a technology but no supply-chain stage.
 
+## Fossil fuel producer support
+
+All non-RD&D support to oil, gas and coal (any instrument) is shown as its own segment, so producer support such as
+Pemex capital injections, Brazil's REPETRO, Trans Mountain, Uniper and coal-company transfers is not read as clean
+industrial strategy. RD&D stays in the RD&D segment (IEA totals carry a small fossil share without a split). Bars that are
+at least a quarter fossil also carry their ex-fossil value in the label.
+
 ## Demand side
 
 `data/reference/demand_side/` (see its README): Japan outturns from the Cabinet Office RS review system; Korea budgets
@@ -40,25 +47,26 @@ the ledgers already hold them.
 
 ## Results (2021-2025, annual average share of GDP)
 
-| | RD&D | Grants | Tax credits | Purchase and deployment incentives | Loans and equity | Total |
-|---|---|---|---|---|---|---|
-| Italy | 0.016% | 0.131% | 0.024% | 1.701% | 0.003% | **1.875%** |
-| Mexico | 0.002% | 0.014% | 0.417% | 0.010% | 0.799% | **1.242%** |
-| Germany | 0.062% | 0.329% | 0.000% | 0.276% | 0.002% | **0.670%** |
-| France | 0.083% | 0.126% | 0.026% | 0.090% | 0.000% | **0.325%** |
-| Brazil | 0.039% | 0.000% | 0.257% | 0.000% | 0.014% | **0.310%** |
-| United States | 0.041% | 0.099% | 0.109% | 0.048% | 0.007% | **0.305%** |
-| Canada | 0.058% | 0.054% | 0.041% | 0.040% | 0.061% | **0.254%** |
-| Japan | 0.084% | 0.047% | 0.000% | 0.068% | 0.000% | **0.198%** |
-| Korea | 0.035% | 0.007% | 0.002% | 0.101% | 0.000% | **0.145%** |
-| United Kingdom | 0.049% | 0.064% | 0.000% | 0.017% | 0.000% | **0.130%** |
-| Australia | 0.014% | 0.030% | 0.000% | 0.055% | 0.026% | **0.125%** |
-| Türkiye | 0.003% | 0.025% | 0.078% | 0.000% | 0.002% | **0.107%** |
-| India | 0.010% | 0.026% | 0.000% | 0.015% | 0.005% | **0.055%** |
+| | RD&D | Grants | Tax credits | Purchase and deployment incentives | Loans and equity | Fossil fuel producer support | Total | Ex-fossil |
+|---|---|---|---|---|---|---|---|---|
+| Italy | 0.016% | 0.130% | 0.024% | 1.701% | 0.003% | 0.000% | **1.875%** | 1.874% |
+| Mexico | 0.002% | 0.000% | 0.031% | 0.010% | 0.000% | 1.200% | **1.242%** | 0.042% |
+| Germany | 0.062% | 0.298% | 0.000% | 0.276% | 0.002% | 0.031% | **0.670%** | 0.639% |
+| France | 0.083% | 0.126% | 0.026% | 0.090% | 0.000% | 0.000% | **0.325%** | 0.325% |
+| Brazil | 0.039% | 0.000% | 0.139% | 0.000% | 0.014% | 0.118% | **0.310%** | 0.192% |
+| United States | 0.041% | 0.090% | 0.106% | 0.048% | 0.006% | 0.013% | **0.305%** | 0.292% |
+| Canada | 0.058% | 0.053% | 0.041% | 0.040% | 0.019% | 0.044% | **0.254%** | 0.211% |
+| Japan | 0.084% | 0.046% | 0.000% | 0.068% | 0.000% | 0.001% | **0.198%** | 0.197% |
+| Korea | 0.035% | 0.007% | 0.002% | 0.101% | 0.000% | 0.000% | **0.145%** | 0.145% |
+| United Kingdom | 0.049% | 0.064% | 0.000% | 0.017% | 0.000% | 0.000% | **0.130%** | 0.130% |
+| Australia | 0.014% | 0.023% | 0.000% | 0.055% | 0.026% | 0.007% | **0.125%** | 0.118% |
+| Türkiye | 0.003% | 0.009% | 0.039% | 0.000% | 0.002% | 0.055% | **0.107%** | 0.052% |
+| India | 0.010% | 0.019% | 0.000% | 0.015% | 0.005% | 0.007% | **0.055%** | 0.048% |
 
-Manufacturing stages only (RD&D excluded): Mexico 0.248% (Pemex refining share; bar cut), France 0.049%, Japan 0.032%, Italy 0.022%, Canada 0.021%, United States
-0.017%, Germany 0.014%, Brazil 0.012% (REIQ petrochemical feedstock relief, filed as oil refining), Australia 0.011%,
-United Kingdom 0.004%, India 0.003%, Korea 0.003%, Türkiye 0.000%.
+Manufacturing stages only (RD&D excluded): Mexico 0.248% (all fossil), France 0.049%, Japan 0.032%, Italy 0.022%,
+Canada 0.021%, United States 0.017%, Germany 0.014%, Brazil 0.012% (0.004% ex-fossil), Australia 0.011% (0.008%
+ex-fossil), United Kingdom 0.004%, India 0.003% (all fossil), Korea 0.003%, Türkiye 0.000%. Mexico's manufacturing bar
+is Pemex refining support (cut on the chart).
 
 ## Country notes
 
