@@ -160,12 +160,13 @@ if (file.exists(cim_can_f)) {
 }
 utils::write.csv(qc_ceepr, file.path(out_dir, "qc_ceepr_overlap.csv"), row.names = FALSE)
 
-# Chart: horizontal stacked bars, one panel per measure (each panel its own axis), countries ordered by total support.
+# Chart: horizontal stacked bars, one panel per measure (each panel its own axis), countries ordered by support excluding fossil fuel producer support.
 pal <- c("RD&D" = "#2a78d6", "Grants" = "#eb6834", "Tax credits" = "#1baf7a", "Purchase and deployment incentives" = "#eda100",
          "Loans and equity (subsidy value)" = "#e87ba4", "Fossil fuel producer support" = "#5f5a54")   # slots 1-5 + a neutral for fossil
 res$type <- factor(res$type, levels = rev(AS_SUPPORT_TYPES))
 m1 <- "All energy and minerals industrial policy support"
-ord <- names(sort(tapply(res$pct_gdp[res$measure == m1], res$country[res$measure == m1], sum)))
+k1 <- res$measure == m1 & res$type != "Fossil fuel producer support"
+ord <- names(sort(tapply(res$pct_gdp[k1], res$country[k1], sum)))
 res$country <- factor(res$country, levels = ord)
 res$measure <- factor(res$measure, levels = c(m1, "Manufacturing (refining, components, assembly)"))
 lab <- stats::aggregate(pct_gdp ~ country + measure, data = res, FUN = sum)
