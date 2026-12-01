@@ -53,11 +53,12 @@ the ledgers already hold them.
 | Korea | 0.035% | 0.007% | 0.002% | 0.101% | 0.000% | **0.145%** |
 | United Kingdom | 0.049% | 0.064% | 0.000% | 0.017% | 0.000% | **0.130%** |
 | Australia | 0.014% | 0.030% | 0.000% | 0.055% | 0.026% | **0.125%** |
+| Türkiye | 0.003% | 0.025% | 0.078% | 0.000% | 0.002% | **0.107%** |
 | India | 0.010% | 0.026% | 0.000% | 0.015% | 0.005% | **0.055%** |
 
 Manufacturing stages only (RD&D excluded): Mexico 0.248% (Pemex refining share; bar cut), France 0.049%, Japan 0.032%, Italy 0.022%, Canada 0.021%, United States
 0.017%, Germany 0.014%, Brazil 0.012% (REIQ petrochemical feedstock relief, filed as oil refining), Australia 0.011%,
-United Kingdom 0.004%, India 0.003%, Korea 0.003%.
+United Kingdom 0.004%, India 0.003%, Korea 0.003%, Türkiye 0.000%.
 
 ## Country notes
 
@@ -76,9 +77,11 @@ United Kingdom 0.004%, India 0.003%, Korea 0.003%.
   at the 2021/2023 average would add about 0.15 points.
 - **Mexico:** about 97% is fossil producer support to Pemex (capital contributions at 100%, DUC tax relief, development-bank
   and P-Caps financing); everything else is about 0.04% of GDP. Fuel-price and electricity-tariff relief is consumer relief (excluded).
+- **Türkiye:** tax expenditures dominate (oil and gas exploration exemptions, investment-certificate relief with assumed energy
+  and mining shares, TTK coal transfers); more than half the lira rests on tax-expenditure projections, not outturn.
 - **India:** Union budget cash only (fiscal years dated at 31 March); manufacturing PLI and green-hydrogen awards had
   paid little by end-2025, so their ceilings are not counted; no tax expenditures extracted yet (tax-credit segment empty).
-- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex>-subsidy-ledger-methodology.md`.
+- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur>-subsidy-ledger-methodology.md`.
 
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 
@@ -96,7 +99,7 @@ United Kingdom 0.004%, India 0.003%, Korea 0.003%.
   measures (Australia's refinery upgrades and fuel stocks; Japan's JOGMEC capital contributions and stockpiling).
 
 - **GTA NIPO** (`scripts/55_nipo_subsidy_crosscheck.R --country <iso>`, newest NIPO workbook in data/raw): national and
-  national-financial-institution subsidy entries flagged energy, low-carbon or minerals, 2018-2025, matched to the ledger
+  national-financial-institution subsidy entries (Türkiye is "Türkiye" in the workbook) flagged energy, low-carbon or minerals, 2018-2025, matched to the ledger
   by beneficiary firm or distinctive title words; unmatched entries with a reported size are the review list
   (`nipo_check_<iso>.csv`).
 

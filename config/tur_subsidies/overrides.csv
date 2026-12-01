@@ -1,0 +1,8 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+Indirimli kurumlar vergisi .*(Maden|maden)|32/A.*mining,Coal|Extraction:0.5;Critical minerals (other)|Extraction:0.5,,,,,0.35,"Energy and critical-minerals share of the all-mining reduced corporate tax (coal, boron, chromite, copper; gold, marble and aggregates excluded): 35% assumed, verify",,,All-mining line scaled to an assumed 35% in-scope share
+Seismic Resilience,,,,,,0.25,Government-spent IBRD programme; energy-efficiency share of a seismic-retrofit project assumed 25% (verify),,,Energy share assumed
+Green Industry Project,Industrial decarbonisation|All,,,,,0.5,Government-spent IBRD programme; energy share of green-industry grants assumed 50% (verify),,,Energy share assumed
+Indirimli kurumlar vergisi,Cross-cutting energy|All,,,,,,,,,"Electricity, gas and steam sector line: no technology split published"
+KDV istisnasi - tesvik belgeli,Cross-cutting energy|All,,,,,,,,,Energy share of certificate VAT exemptions: no technology split published
+TKYB Renewable|TSKB Sustainable|Climate mitigation and adaptation,Solar|Deployment:0.35;Wind|Deployment:0.35;Buildings efficiency|Deployment:0.3,,,,,,,,,Renewable and efficiency on-lending; split indicative
+Green Export Project,Industrial decarbonisation|All,,,,,,,,,Green export investment programme (Eximbank on-lending)

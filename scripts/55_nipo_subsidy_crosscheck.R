@@ -28,7 +28,7 @@ args <- commandArgs(trailingOnly = TRUE)
 iso <- { i <- match("--country", args); if (is.na(i) || i == length(args)) stop("Usage: --country <iso3>") else tolower(args[i + 1]) }
 names_all <- c(usa = "United States of America", aus = "Australia", jpn = "Japan", kor = "Republic of Korea", can = "Canada", deu = "Germany",
                fra = "France", ita = "Italy", gbr = "United Kingdom", ind = "India", bra = "Brazil", arg = "Argentina", mex = "Mexico",
-               idn = "Indonesia", sau = "Saudi Arabia", zaf = "South Africa", tur = "Turkey")
+               idn = "Indonesia", sau = "Saudi Arabia", zaf = "South Africa", tur = "T\u00fcrkiye")
 out_dir <- Sys.getenv("OPSI_SUBSIDY_CHART_DIR", file.path(repo_root, "data", "processed", "subsidy_comparison"))
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 nipo_f <- Sys.getenv("OPSI_NIPO_XLSX", "")

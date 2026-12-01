@@ -76,7 +76,7 @@ T = [
  (r"flow batter|\bbatter(y|ies)\b", "Batteries|{stage}", ""),
  (r"heat network|district heat", "Buildings efficiency|Deployment", ""),
  (r"\btin\b", "Critical minerals (other)|{stage}", ""),
- (r"critical mineral|tungsten|gallium|germanium|antimony|scandium|niobium|tantalum|titanium|zinc|magnesium", "Critical minerals (other)|{stage}", ""),
+ (r"critical mineral|boron|tungsten|gallium|germanium|antimony|scandium|niobium|tantalum|titanium|zinc|magnesium", "Critical minerals (other)|{stage}", ""),
  (r"renewable|clean (power|electricity|energy)", "Solar|Deployment:0.4;Wind|Deployment:0.4;Hydropower|Deployment:0.2", ""),
  (r"energy R&D|\bRE technology|energy technolog|clean growth|clean ?tech|clean technology|energy research|energy transition|venture capital|growth equity|natural resources", "Cross-cutting energy|All", ""),
 ]
