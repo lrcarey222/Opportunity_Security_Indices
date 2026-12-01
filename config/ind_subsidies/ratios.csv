@@ -1,0 +1,8 @@
+agency_regex,instrument,subsidy_ratio,basis
+Atomic Energy,equity,0.2,"NPCIL budget equity: 100% state-owned, regulated capped tariffs, fleet-mode PHWR construction risk no outside investor would take on these terms (placeholder 20%, verify; ratios_evidence.md)"
+Petroleum,equity,1.0,"ISPRL strategic petroleum reserve caverns: wholly owned SPV with no commercial return (grant-like)"
+KABIL,equity,0.2,"KABIL Argentina lithium: exploration-stage strategic equity funded by NALCO/HCL/MECL (placeholder 20%, verify)"
+MNRE,equity,0,"IREDA and SECI equity: commercial, dividend-paying state companies (IREDA IPO priced near book); market-conform, as for other ledgers' state equity in commercial firms"
+*,loan,0,"IREDA, PFC and REC lend at market rates; foreign concessional lines are pass-through (no Union budget cost)"
+*,guarantee,0,"Sovereign guarantees carry fees (about 0.5-1.2%); 0% unless called"
+*,equity,0,"State equity at market terms unless evidence otherwise"

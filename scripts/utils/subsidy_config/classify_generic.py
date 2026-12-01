@@ -27,7 +27,7 @@ T = [
  (r"rare.?earth|NdPr|permanent magnet|magnet manufactur", "RE", "rare_earth"),
  (r"(battery|li-ion|lithium.ion).{0,30}recycl|recycl.{0,30}(battery|lithium)|black mass", "Batteries|Recovery:0.5;Batteries|Refining:0.5", "battery"),
  (r"battery value chain", "Batteries|Refining:0.4;Batteries|Assembly:0.4;Batteries|Recovery:0.2", "battery"),
- (r"cathode|anode|active material|pCAM|precursor|spherical graphite|graphite anode", "Batteries|Refining", "battery"),
+ (r"cathode|anode|active material|pCAM|precursor (cathode|material)|(battery|cathode) precursor|spherical graphite|graphite anode", "Batteries|Refining", "battery"),
  (r"separator|electrolyte|copper foil|battery component", "Batteries|Components", "battery"),
  (r"battery (cell|pack|module|plant|gigafactory|manufactur)|EV battery|cells? manufactur|gigafactory|ultracapacitor|supercapacitor", "Batteries|Assembly", "battery"),
  (r"lithium|nickel|cobalt|graphite|manganese|vanadium|battery mineral", "Batteries|{stage}", ""),
@@ -41,7 +41,7 @@ T = [
  (r"potash|fertili[sz]er mine", "Out of scope|All", ""),
  (r"clean.?tech(nology)?.{0,30}(and critical.mineral )?manufactur", "Batteries|Assembly:0.3;Electric Vehicles|Assembly:0.2;Solar|Assembly:0.1;Wind|Assembly:0.1;Critical minerals (other)|Refining:0.3", "mixed_mfg"),
  (r"mineral exploration|exploration and development", "Critical minerals (other)|Extraction", ""),
- (r"fusion", "Nuclear|Deployment", ""),
+ (r"\bfusion", "Nuclear|Deployment", ""),
  (r"waste.to.fuel|waste.to.energy", "Bioenergy and fuels|All", ""),
  (r"(wind).{0,30}(blade|nacelle|tower|turbine manufactur|component)", "Wind|{stage}", "wind"),
  (r"wind", "Wind|Deployment", ""),
@@ -58,6 +58,7 @@ T = [
  (r"copper", "Electric Grid|{stage}", ""),
  (r"heat pump|retrofit|home (energy|efficiency)|building|insulation|energy efficien", "Buildings efficiency|Deployment", ""),
  (r"steel|cement|chemical|fertili[sz]er|industrial (decarbon|heat)|CCUS.{0,20}(industr|cement|steel)", "Industrial decarbonisation|All", ""),
+ (r"strategic (petroleum|oil) reserve|\bSPR\b", "Oil|Deployment", ""),
  (r"oil sands|bitumen|crude|\boil\b|refiner", "Oil|{stage}", ""),
  (r"\bLNG\b|natural gas|gas pipeline|\bgas\b", "Gas|{stage}", ""),
  (r"\bcoal\b", "Coal|{stage}", ""),
@@ -70,14 +71,14 @@ T = [
  (r"raw material|fluorspar|fluorite|graphite mine", "Critical minerals (other)|{stage}", ""),
  (r"skills|training|workforce", "Cross-cutting energy|All", ""),
  (r"geotherm", "Geothermal|Deployment", ""),
- (r"hydro(power|electric)|pumped storage", "Hydropower|Deployment", ""),
+ (r"hydro(power|electric)|pumped storage|(small|large|mini) hydro", "Hydropower|Deployment", ""),
  (r"energy storage|battery storage|BESS", "Batteries|Deployment", ""),
  (r"flow batter|\bbatter(y|ies)\b", "Batteries|{stage}", ""),
  (r"heat network|district heat", "Buildings efficiency|Deployment", ""),
  (r"\btin\b", "Critical minerals (other)|{stage}", ""),
  (r"critical mineral|tungsten|gallium|germanium|antimony|scandium|niobium|tantalum|titanium|zinc|magnesium", "Critical minerals (other)|{stage}", ""),
  (r"renewable|clean (power|electricity|energy)", "Solar|Deployment:0.4;Wind|Deployment:0.4;Hydropower|Deployment:0.2", ""),
- (r"energy R&D|energy technolog|clean growth|clean ?tech|clean technology|energy research|energy transition|venture capital|growth equity|natural resources", "Cross-cutting energy|All", ""),
+ (r"energy R&D|\bRE technology|energy technolog|clean growth|clean ?tech|clean technology|energy research|energy transition|venture capital|growth equity|natural resources", "Cross-cutting energy|All", ""),
 ]
 # Stage from stage_note (first match); used to fill {stage} and to set R&D / demonstration archetypes.
 S = [(r"R&D|research", "R&D"), (r"demonstrat|pilot", "Demo"), (r"consumer|household|purchase", "Deployment"),
@@ -132,11 +133,13 @@ for i, r in enumerate(rows):
     key = " ".join([r["program"], r["recipient"], r["project"]])
     for o in overrides:
         if re.search(o["match_regex"], key, re.I):
-            for f in ("cells", "archetype", "cim_group", "policy_id", "counts", "subsidy_ratio", "ratio_basis"):
+            for f in ("cells", "archetype", "cim_group", "policy_id", "counts", "subsidy_ratio", "ratio_basis", "demand_side"):
                 if o.get(f): rec[f] = "" if o[f] == "none" else o[f]   # "none" clears a field (e.g. cim_group)
             if o.get("amount") == "disbursed" and r["disbursed_amount"]: rec["face_value"] = r["disbursed_amount"]   # e.g. approval ceiling vs amount injected
             if o.get("note"): rec["notes"] = "Override: " + o["note"] + " " + rec["notes"]
             if o.get("counts") == "FALSE": rec["excluded_because"] = "override: " + (o.get("note") or "")
+            elif o.get("cells") and rec["excluded_because"] == "unclassified":   # the override classifies the row
+                rec["counts"], rec["excluded_because"] = "TRUE", ""
             break
     out.append(rec)
 

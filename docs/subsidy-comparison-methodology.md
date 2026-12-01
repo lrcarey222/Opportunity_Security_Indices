@@ -52,10 +52,11 @@ the ledgers already hold them.
 | Korea | 0.035% | 0.007% | 0.002% | 0.101% | 0.000% | **0.145%** |
 | United Kingdom | 0.049% | 0.064% | 0.000% | 0.017% | 0.000% | **0.130%** |
 | Australia | 0.014% | 0.030% | 0.000% | 0.055% | 0.026% | **0.125%** |
+| India | 0.010% | 0.026% | 0.000% | 0.015% | 0.005% | **0.055%** |
 
 Manufacturing stages only (RD&D excluded): France 0.049%, Japan 0.032%, Italy 0.022%, Canada 0.021%, United States
 0.017%, Germany 0.014%, Brazil 0.012% (REIQ petrochemical feedstock relief, filed as oil refining), Australia 0.011%,
-United Kingdom 0.004%, Korea 0.003%.
+United Kingdom 0.004%, India 0.003%, Korea 0.003%.
 
 ## Country notes
 
@@ -72,7 +73,9 @@ United Kingdom 0.004%, Korea 0.003%.
 - **Brazil:** almost all tax expenditures (REPETRO oil and gas relief, regional income-tax relief at assumed energy
   shares, automotive regimes); BNDES loans at subsidy value. REPETRO has no figure for 2022, 2024 or 2025; filling them
   at the 2021/2023 average would add about 0.15 points.
-- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra>-subsidy-ledger-methodology.md`.
+- **India:** Union budget cash only (fiscal years dated at 31 March); manufacturing PLI and green-hydrogen awards had
+  paid little by end-2025, so their ceilings are not counted; no tax expenditures extracted yet (tax-credit segment empty).
+- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind>-subsidy-ledger-methodology.md`.
 
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 
