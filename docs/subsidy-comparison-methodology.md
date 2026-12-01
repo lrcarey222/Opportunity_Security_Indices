@@ -60,16 +60,19 @@ the ledgers already hold them.
 | Japan | 0.084% | 0.046% | 0.000% | 0.068% | 0.000% | 0.001% | **0.198%** | 0.197% |
 | Brazil | 0.039% | 0.000% | 0.139% | 0.000% | 0.014% | 0.118% | **0.310%** | 0.192% |
 | Korea | 0.035% | 0.007% | 0.002% | 0.101% | 0.000% | 0.000% | **0.145%** | 0.145% |
+| Argentina | 0.024% | 0.043% | 0.074% | 0.001% | 0.000% | 0.246% | **0.387%** | 0.141% |
 | United Kingdom | 0.049% | 0.064% | 0.000% | 0.017% | 0.000% | 0.000% | **0.130%** | 0.130% |
 | Australia | 0.014% | 0.023% | 0.000% | 0.055% | 0.026% | 0.007% | **0.125%** | 0.118% |
 | Türkiye | 0.003% | 0.009% | 0.039% | 0.000% | 0.002% | 0.055% | **0.107%** | 0.052% |
 | India | 0.010% | 0.019% | 0.000% | 0.015% | 0.005% | 0.007% | **0.055%** | 0.048% |
 | Mexico | 0.002% | 0.000% | 0.031% | 0.010% | 0.000% | 1.200% | **1.242%** | 0.042% |
+| Saudi Arabia | 0.000% | 0.003% | 0.000% | 0.000% | 0.017% | 0.001% | **0.021%** | 0.020% |
 
 Manufacturing stages only (RD&D excluded): Mexico 0.248% (all fossil), France 0.049%, Japan 0.032%, Indonesia 0.031%,
 Italy 0.022%, Canada 0.021%, United States 0.017%, Germany 0.014%, Brazil 0.012% (0.004% ex-fossil), Australia 0.011%
-(0.008% ex-fossil), United Kingdom 0.004%, India 0.003% (all fossil), Korea 0.003%, South Africa 0.000% (all fossil),
-Türkiye 0.000%. Mexico's manufacturing bar is Pemex refining support (cut on the chart).
+(0.008% ex-fossil), Saudi Arabia 0.010%, United Kingdom 0.004%, India 0.003% (all fossil), Korea 0.003%, Argentina
+0.001%, South Africa 0.000% (all fossil), Türkiye 0.000%. Mexico's manufacturing bar is Pemex refining support (cut on
+the chart).
 
 ## Country notes
 
@@ -95,9 +98,14 @@ Türkiye 0.000%. Mexico's manufacturing bar is Pemex refining support (cut on th
   ledger: no RD&D, DFI lending or grant programmes by year yet.
 - **Indonesia:** biodiesel price-gap payments from the palm-oil fund dominate; fuel, LPG and electricity subsidies and
   compensation (about IDR 2,200tn) are consumer relief; tax-holiday share apportioned by project count.
+- **Argentina:** gas production payments (Plan Gas.Ar, Res. 46/2017) and gas infrastructure are fossil support; CAMMESA and
+  ENARSA current transfers for below-cost tariffs and imported LNG are consumer relief; the mining regime counts at 30%.
+- **Saudi Arabia:** PIF stakes (Lucid, ACWA Power, Vale Base Metals) count at 0% (commercial-return mandate) and the SEC
+  mudaraba conversion at its 5.2% fair-value concession; Aramco's domestic price equalisation (about SAR 160bn a year) is
+  consumer relief, which is why Saudi Arabia is lowest.
 - **India:** Union budget cash only (fiscal years dated at 31 March); manufacturing PLI and green-hydrogen awards had
   paid little by end-2025, so their ceilings are not counted; no tax expenditures extracted yet (tax-credit segment empty).
-- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn>-subsidy-ledger-methodology.md`.
+- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau>-subsidy-ledger-methodology.md`.
 
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 
@@ -120,6 +128,10 @@ Türkiye 0.000%. Mexico's manufacturing bar is Pemex refining support (cut on th
   (`nipo_check_<iso>.csv`).
 
 ## Run
+
+Exchange rates come from FRED (H.10 or OECD MEI). When FRED blocks scripted downloads (bot challenge), the build stops on
+an HTML file: Saudi Arabia uses the 3.75 peg and Argentina the World Bank official rate (PA.NUS.FCRF), written in FRED's
+layout to `data/raw/<iso>_subsidies/fred_<series>.csv` (see the two ledger docs).
 
 ```
 Rscript scripts/54_extract_iea_rdd_lcu.R      # OPSI_IEA_RDD=<path to RDDPUBLIC.zip or .csv>

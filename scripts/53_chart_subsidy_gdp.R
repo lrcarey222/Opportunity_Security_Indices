@@ -174,7 +174,7 @@ lab$text <- sprintf("%.3f%%", lab$pct_gdp)
 # Bars that are mostly fossil producer support also show the rest, so clean support is legible (Mexico: Pemex).
 fos <- stats::aggregate(pct_gdp ~ country + measure, data = res[res$type == "Fossil fuel producer support", , drop = FALSE], FUN = sum)
 fk <- match(paste(lab$country, lab$measure), paste(fos$country, fos$measure)); fv <- ifelse(is.na(fk), 0, fos$pct_gdp[fk])
-big <- fv >= 0.25 * lab$pct_gdp & fv > 0
+big <- fv >= 0.25 * lab$pct_gdp & fv > 0 & lab$pct_gdp >= 0.0005   # skip bars that round to 0.000%
 ex <- lab$pct_gdp - fv
 lab$text[big] <- ifelse(ex[big] < 0.0005, paste0(lab$text[big], ", all fossil"), sprintf("%s (%.3f%% ex-fossil)", lab$text[big], ex[big]))
 # Outliers (Italy's Superbonus): a bar above 2x the second-highest total in its panel is drawn to 1.5x that total with its
