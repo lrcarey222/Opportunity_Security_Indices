@@ -17,6 +17,8 @@ entry_id,decision,record_id,reason
 62845,excluded,,"General export or import procedure (letters of credit, fuel trade licences, coal exporter registration, used capital goods, measuring instruments, temporary imports, budget-borne duties)"
 62853,excluded,,"General export or import procedure (letters of credit, fuel trade licences, coal exporter registration, used capital goods, measuring instruments, temporary imports, budget-borne duties)"
 62857,excluded,,"General export or import procedure (letters of credit, fuel trade licences, coal exporter registration, used capital goods, measuring instruments, temporary imports, budget-borne duties)"
+63074,programme,IDN-PERTAMINA-STATE,
+63075,programme,IDN-PERTAMINA-STATE,
 63174,excluded,,"General export or import procedure (letters of credit, fuel trade licences, coal exporter registration, used capital goods, measuring instruments, temporary imports, budget-borne duties)"
 64880,excluded,,"General export or import procedure (letters of credit, fuel trade licences, coal exporter registration, used capital goods, measuring instruments, temporary imports, budget-borne duties)"
 66637,excluded,,"Not one of the 11 technologies or a minor measure (kratom, revoked coal licence, used lithium battery import ban, general aluminium foil safeguard, firm-specific duty exemption)"
@@ -37,5 +39,8 @@ entry_id,decision,record_id,reason
 131567,programme,IDN-EV-PROGRAMME,
 138270,programme,IDN-MINERAL-EXPORT-BANS,
 139670,excluded,,"Not one of the 11 technologies or a minor measure (kratom, revoked coal licence, used lithium battery import ban, general aluminium foil safeguard, firm-specific duty exemption)"
+142897,excluded,,Shipping and port restrictions; not these cells
 143978,programme,IDN-MINERAL-EXPORT-BANS,
+145009,programme,IDN-COAL-SUPPORT,
+145010,programme,IDN-COAL-SUPPORT,
 145017,programme,IDN-COAL-SUPPORT,

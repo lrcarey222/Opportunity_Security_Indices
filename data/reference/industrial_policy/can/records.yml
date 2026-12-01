@@ -201,7 +201,7 @@ records:
     policy_name: "Strategic Innovation Fund and Ontario/Quebec support for the EV and battery supply chain (Ultium CAM, Electra, Volta, E3 Lithium, Mangrove, Magna, Linamar, Stellantis, Ford, Honda, RTFT)"
     source_database: gta_nipo
     source_ids: ["Strategic Innovation Fund"]
-    nipo_ids: [100808, 103090, 103091, 103096, 103097, 107060, 107061, 109937, 112539, 114388, 120315, 134132, 142725, 142858, 142859, 149263, 154639, 155018, 158098]
+    nipo_ids: [100808, 103090, 103091, 103096, 103097, 107060, 107061, 109937, 112539, 114388, 120315, 134132, 142725, 142858, 142859, 149263, 154639, 155018, 158098, 161352, 162687, 162688]
     status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant
@@ -230,7 +230,7 @@ records:
     policy_name: "Canada Growth Fund (CAD 15bn): equity and structured finance (Nouveau Monde Graphite, Foran, Exiro, Sayona, Mangrove, dcbel) and carbon contracts"
     source_database: gta_nipo
     source_ids: ["Canada Growth Fund"]
-    nipo_ids: [145152, 145270, 152023, 153239, 154405, 154406, 155451]
+    nipo_ids: [145096, 145097, 145152, 145270, 152023, 153239, 154405, 154406, 155451]
     status: in_force
     instrument_type_raw: "public equity"
     instrument_archetype: public_equity
@@ -255,7 +255,7 @@ records:
     policy_name: "Canada Infrastructure Bank: loans for clean power, transmission, zero-emission buses, charging and minerals (Nouveau Monde, Torngat)"
     source_database: gta_nipo
     source_ids: ["Canada Infrastructure Bank Act"]
-    nipo_ids: [143540, 146363, 153787]
+    nipo_ids: [131502, 143540, 146363, 153787]
     status: in_force
     instrument_type_raw: "concessional loan"
     instrument_archetype: concessional_loan
@@ -281,7 +281,7 @@ records:
     policy_name: "Critical Minerals Strategy (2022, CAD 3.8bn): Critical Minerals Infrastructure Fund, research and grants to projects (Foran, Focus Graphite, Critical Elements)"
     source_database: gta_nipo
     source_ids: ["Canadian Critical Minerals Strategy"]
-    nipo_ids: [141565, 142811, 143574, 143673, 150342, 153389]
+    nipo_ids: [141565, 142811, 143574, 143673, 150340, 150342, 153389]
     status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant
@@ -625,7 +625,7 @@ records:
     policy_name: "Federal and Quebec support for Rio Tinto aluminium (ELYSIS inert-anode, green aluminium) and smelter efficiency"
     source_database: gta_nipo
     source_ids: ["Strategic Innovation Fund"]
-    nipo_ids: [120529, 155996]
+    nipo_ids: [120529, 155996, 161726, 161727]
     status: in_force
     instrument_type_raw: "demonstration funding"
     instrument_archetype: demonstration_funding
@@ -668,7 +668,7 @@ records:
     policy_name: "Export Development Canada lending to Canadian oil and gas producers (Paramount, Vermilion, Whitecap, Surge, Yangarra)"
     source_database: gta_nipo
     source_ids: ["Export Development Canada"]
-    nipo_ids: [112866, 112943, 112996, 113000, 113038, 113047, 122453]
+    nipo_ids: [112943, 112996, 113000, 113038, 113047, 122453]
     status: in_force
     instrument_type_raw: "concessional loan"
     instrument_archetype: concessional_loan
@@ -716,7 +716,7 @@ records:
     policy_name: "BC LNG fiscal framework (2018 tax relief) and BC funding for Cedar LNG electrification"
     source_database: gta_nipo
     source_ids: ["BC LNG framework"]
-    nipo_ids: [64858, 148064]
+    nipo_ids: [64858, 144069, 148064, 162686]
     status: in_force
     instrument_type_raw: "investment tax credit"
     instrument_archetype: investment_tax_credit
@@ -834,6 +834,7 @@ records:
     policy_name: "Enabling Small Modular Reactors program, earlier SMR investments and CNL siting programme"
     source_database: iea_pams
     source_ids: ["NRCan"]
+    nipo_ids: [103208]
     status: in_force
     instrument_type_raw: "supplier development cluster"
     instrument_archetype: supplier_development_cluster
@@ -1076,5 +1077,28 @@ records:
       legal_form: {value: budget_appropriation, confidence: high, source: "Sustainable Jobs Act"}
       coverage_band: {value: segment, confidence: medium, source: "Sustainable Jobs Act"}
       owner: {value: "ESDC", confidence: high, source: "Sustainable Jobs Act"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: CAN-NUCLEAR-EXPORT-FINANCE
+    country: CAN
+    policy_name: "Export finance for Canadian CANDU reactor exports (CAD 3bn for Romania's Cernavoda units 3 and 4)"
+    source_database: gta_nipo
+    source_ids: ["EDC / Government of Canada"]
+    nipo_ids: [123126]
+    announcement_date: 2023-12-01
+    status: in_force
+    instrument_type_raw: "export finance promotion"
+    instrument_archetype: export_finance_promotion
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EDC / Government of Canada"}
+      targeted_constraints: {value: [demand_creation, counterparty_credit_risk], confidence: high, source: "EDC / Government of Canada"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "EDC / Government of Canada"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "EDC / Government of Canada"}
+      owner: {value: "EDC / Global Affairs Canada", confidence: high, source: "EDC / Government of Canada"}
     spillovers: []
     record_status: pilot_unreviewed

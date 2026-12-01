@@ -41,7 +41,7 @@ records:
     policy_name: "Long-duration electricity storage cap-and-floor scheme (Ofgem, first window 2025), LDES competitions and NWF/SNIB investments (Highview)"
     source_database: gta_nipo
     source_ids: ["Ofgem LDES cap and floor"]
-    nipo_ids: [129707, 129935, 151051, 159070]
+    nipo_ids: [129707, 129935, 136267, 151051, 159070]
     status: in_force
     instrument_type_raw: "price floor cfd"
     instrument_archetype: price_floor_cfd
@@ -64,7 +64,7 @@ records:
     policy_name: "Automotive Transformation Fund and DRIVE35 (GBP 2.5bn to 2035): gigafactories (AESC Sunderland, Agratas Somerset), EV lines (BMW, Nissan) and components"
     source_database: gta_nipo
     source_ids: ["DRIVE35"]
-    nipo_ids: [104472, 115972, 115973, 115974, 121272, 122872, 130042, 130043, 130044, 132956, 145822, 145824, 146890, 148524, 148727, 150297, 151653]
+    nipo_ids: [104472, 115972, 115973, 115974, 121272, 122872, 130042, 130043, 130044, 132956, 145822, 145824, 146890, 146891, 148524, 148727, 150297, 151653]
     status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant
@@ -180,7 +180,7 @@ records:
     policy_name: "National Wealth Fund (GBP 27.8bn; formerly UK Infrastructure Bank): lithium (Cornish Lithium, Green Lithium), silicon anode (Nexeon), subsea cable (XLCC)"
     source_database: gta_nipo
     source_ids: ["National Wealth Fund"]
-    nipo_ids: [122994, 139778, 149655, 149657, 159976]
+    nipo_ids: [122994, 138488, 139778, 149655, 149657, 159976]
     status: in_force
     instrument_type_raw: "public equity"
     instrument_archetype: public_equity
@@ -525,7 +525,7 @@ records:
     policy_name: "UK Export Finance for energy exports (offshore wind blades and subsea services, battery-electric buses, pumps)"
     source_database: gta_nipo
     source_ids: ["UK Export Finance"]
-    nipo_ids: [121110, 138855, 145938, 148664]
+    nipo_ids: [121110, 138855, 145853, 145938, 148253, 148664, 148693]
     status: in_force
     instrument_type_raw: "export finance promotion"
     instrument_archetype: export_finance_promotion
@@ -548,7 +548,7 @@ records:
     policy_name: "UK trade remedies on solar glass and aluminium foil from China"
     source_database: gta_nipo
     source_ids: ["Trade Remedies Authority"]
-    nipo_ids: [146887, 147945, 147948]
+    nipo_ids: [146887]
     status: in_force
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy

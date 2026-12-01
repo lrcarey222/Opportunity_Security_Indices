@@ -222,7 +222,7 @@ records:
     policy_name: "Additional customs duties on imported EVs (40% on Chinese EVs, 2024) and special consumption tax favouring domestic models"
     source_database: gta_nipo
     source_ids: ["Presidential decisions 2023-25"]
-    nipo_ids: [19326, 58680, 84046, 107022, 140482, 149389, 149391, 149394]
+    nipo_ids: [19326, 58680, 84046, 107022, 140482, 149384, 149386, 149389, 149391, 149394]
     status: in_force
     instrument_type_raw: "import tariff or restriction"
     instrument_archetype: import_tariff_or_restriction
@@ -266,7 +266,7 @@ records:
     policy_name: "Anti-dumping on solar panels and PV frames from China, cables, seamless pipes and aluminium foil"
     source_database: gta_nipo
     source_ids: ["Ministry of Trade"]
-    nipo_ids: [14450, 18361, 18452, 20158, 145287, 149980]
+    nipo_ids: [14450, 18361, 18452, 20158, 145287, 149979, 149980]
     status: in_force
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
@@ -374,7 +374,7 @@ records:
     policy_name: "Domestic gas support: TPAO Sakarya field development and exemption of domestic gas from storage obligations"
     source_database: gta_nipo
     source_ids: ["TPAO"]
-    nipo_ids: [82813]
+    nipo_ids: [82813, 115483, 115486]
     status: in_force
     instrument_type_raw: "public equity"
     instrument_archetype: public_equity

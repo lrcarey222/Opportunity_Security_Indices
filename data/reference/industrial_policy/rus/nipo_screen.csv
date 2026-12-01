@@ -7,19 +7,29 @@ entry_id,decision,record_id,reason
 15326,programme,RUS-AUTO-LOCALISATION,
 15334,programme,RUS-AUTO-LOCALISATION,
 15336,programme,RUS-AUTO-LOCALISATION,
+15342,excluded,,"Export duty, multilateral loan, general or old tariff, import VAT, ships or rail equipment; not these cells"
+16064,excluded,,"Export duty, multilateral loan, general or old tariff, import VAT, ships or rail equipment; not these cells"
+16916,excluded,,"Export duty, multilateral loan, general or old tariff, import VAT, ships or rail equipment; not these cells"
 17074,excluded,,General tariff modification or cable tariff; not targeted
 18077,programme,RUS-AUTO-LOCALISATION,
 18189,programme,RUS-TRADE-REMEDIES,
 19534,excluded,,"Sanction, precious-metal or fiscal export measure; not a support instrument for these cells"
+19538,excluded,,"Export duty, multilateral loan, general or old tariff, import VAT, ships or rail equipment; not these cells"
 20252,programme,RUS-AUTO-LOCALISATION,
+20599,excluded,,"Export duty, multilateral loan, general or old tariff, import VAT, ships or rail equipment; not these cells"
+64897,excluded,,"Export duty, multilateral loan, general or old tariff, import VAT, ships or rail equipment; not these cells"
 64917,excluded,,"Sanction, precious-metal or fiscal export measure; not a support instrument for these cells"
 71788,programme,RUS-OIL-GAS-TAX-REGIME,
 71790,programme,RUS-OIL-GAS-TAX-REGIME,
 71797,programme,RUS-OIL-GAS-TAX-REGIME,
+71834,programme,RUS-OIL-GAS-TAX-REGIME,
+71844,programme,RUS-OIL-GAS-TAX-REGIME,
+72080,programme,RUS-OIL-GAS-TAX-REGIME,
 79987,programme,RUS-AUTO-LOCALISATION,
 80916,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"
 81366,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"
 97278,programme,RUS-AUTO-LOCALISATION,
+100299,excluded,,"Export duty, multilateral loan, general or old tariff, import VAT, ships or rail equipment; not these cells"
 103262,programme,RUS-FUEL-EXPORT-BANS,
 103835,excluded,,"Sanction, precious-metal or fiscal export measure; not a support instrument for these cells"
 111545,excluded,,General tariff modification or cable tariff; not targeted
@@ -27,15 +37,22 @@ entry_id,decision,record_id,reason
 114431,excluded,,Microelectronics or general export credit; not these cells
 114487,programme,RUS-CRITICAL-MINERALS,
 116046,programme,RUS-OIL-GAS-TAX-REGIME,
+119918,programme,RUS-CRITICAL-MINERALS,
+120952,excluded,,"Export duty, multilateral loan, general or old tariff, import VAT, ships or rail equipment; not these cells"
+123065,programme,RUS-FUEL-EXPORT-BANS,
 129367,programme,RUS-BATTERY-GIGAFACTORY,
 129972,programme,RUS-IDF-ENERGY-EQUIPMENT,
+130022,programme,RUS-FUEL-EXPORT-BANS,
 130429,programme,RUS-OILFIELD-EQUIPMENT,
 132216,programme,RUS-FUEL-EXPORT-BANS,
 133640,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"
+137985,programme,RUS-CRITICAL-MINERALS,
+137997,programme,RUS-CRITICAL-MINERALS,
 138339,programme,RUS-IDF-ENERGY-EQUIPMENT,
 138679,excluded,,Microelectronics or general export credit; not these cells
 139866,programme,RUS-CRITICAL-MINERALS,
 140226,programme,RUS-AUTO-LOCALISATION,
+140862,excluded,,"Export duty, multilateral loan, general or old tariff, import VAT, ships or rail equipment; not these cells"
 141103,excluded,,Microelectronics or general export credit; not these cells
 141610,excluded,,Microelectronics or general export credit; not these cells
 141613,programme,RUS-RES-CSA,
@@ -44,6 +61,8 @@ entry_id,decision,record_id,reason
 145971,programme,RUS-AUTO-LOCALISATION,
 149809,programme,RUS-FUEL-EXPORT-BANS,
 150322,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"
+151104,programme,RUS-CRITICAL-MINERALS,
+151105,programme,RUS-CRITICAL-MINERALS,
 151500,programme,RUS-BATTERY-GIGAFACTORY,
 151503,programme,RUS-BATTERY-GIGAFACTORY,
 152345,programme,RUS-FUEL-EXPORT-BANS,
@@ -54,4 +73,12 @@ entry_id,decision,record_id,reason
 156878,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"
 157219,programme,RUS-FUEL-EXPORT-BANS,
 157565,programme,RUS-PROCUREMENT-LOCALISATION,
+157863,programme,RUS-OIL-GAS-TAX-REGIME,
+157864,programme,RUS-OIL-GAS-TAX-REGIME,
+158238,programme,RUS-OIL-GAS-TAX-REGIME,
+158239,programme,RUS-OIL-GAS-TAX-REGIME,
 159067,excluded,,"Regional, transport or machinery measure outside these cells (Far East subsidies, school buses, trolleybuses, cryogenic stations, ship leasing, tractors, agricultural machinery, wire ropes, unclear glass firm)"
+161089,programme,RUS-PROCUREMENT-LOCALISATION,
+161667,programme,RUS-PROCUREMENT-LOCALISATION,
+161764,excluded,,"Export duty, multilateral loan, general or old tariff, import VAT, ships or rail equipment; not these cells"
+162078,excluded,,"Export duty, multilateral loan, general or old tariff, import VAT, ships or rail equipment; not these cells"

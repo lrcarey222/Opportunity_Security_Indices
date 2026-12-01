@@ -155,7 +155,7 @@ records:
     policy_name: "Green Innovation Fund: next-generation batteries and motors for vehicles, and smart mobility"
     source_database: gta_nipo
     source_ids: ["GI Fund"]
-    nipo_ids: [115154]
+    nipo_ids: [115101, 115154]
     announcement_date: 2022-07-19
     status: awarded
     instrument_type_raw: "R&D and demonstration grants"
@@ -416,7 +416,7 @@ records:
     policy_name: "Green Innovation Fund offshore wind project (JPY 120bn): floating foundations, next-generation turbines and demonstrations"
     source_database: gta_nipo
     source_ids: ["GI Fund"]
-    nipo_ids: [115157]
+    nipo_ids: [115157, 153428, 153452]
     announcement_date: 2021-12-01
     status: awarded
     instrument_type_raw: "R&D and demonstration grants"

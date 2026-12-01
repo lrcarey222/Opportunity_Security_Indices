@@ -26,6 +26,14 @@ nipo.excl("Regional, transport or machinery measure outside these cells (Far Eas
           156878, 144782])
 nipo.excl("Microelectronics or general export credit; not these cells", [138679, 141103, 141610, 114431])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("RUS-FUEL-EXPORT-BANS", [123065, 130022])
+nipo.fold("RUS-CRITICAL-MINERALS", [151104, 151105, 137997, 137985, 119918])
+nipo.fold("RUS-OIL-GAS-TAX-REGIME", [158238, 157863, 158239, 157864, 71844, 72080, 71834])
+nipo.fold("RUS-PROCUREMENT-LOCALISATION", [161667, 161089])
+nipo.excl("Export duty, multilateral loan, general or old tariff, import VAT, ships or rail equipment; not these cells",
+          [161764, 120952, 16916, 15342, 64897, 19538, 16064, 20599, 162078, 100299, 140862])
+
 pams = Screen()
 pams.fold("RUS-RES-CSA", [3263])
 pams.fold("RUS-GAS-SUPPLY", [5207])

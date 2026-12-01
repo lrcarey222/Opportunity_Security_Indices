@@ -12,7 +12,7 @@ records:
     policy_name: "Large Investment Incentive Regime (RIGI, Law 27.742 of 2024): 30 years of tax, customs and FX stability, 25% income tax and accelerated depreciation for projects over USD 200m; approved for lithium, copper, oil, gas export pipeline and LNG projects"
     source_database: gta_nipo
     source_ids: ["Law 27.742 (Ley Bases), Title VII"]
-    nipo_ids: [145827, 156953, 157765]
+    nipo_ids: [138391, 144085, 145006, 145827, 145828, 149107, 154290, 156081, 156248, 156953, 157765, 158053, 158213, 159201, 161097, 161658, 161899, 162676]
     announcement_date: 2024-07-08
     status: in_force
     instrument_type_raw: "investment tax credit"
@@ -240,5 +240,27 @@ records:
       owner: {value: "CNEA / NASA", confidence: high, source: "CNEA budget programme"}
       implementation_capacity: {value: thin, confidence: low, source: "CNEA budget programme", evidence: "CAREM construction halted in 2024 (verify)."}
       durability: {value: cliff_risk, confidence: low, source: "CNEA budget programme"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ARG-ADCVD-TRANSFORMERS
+    country: ARG
+    policy_name: "Anti-dumping duties on three-phase liquid dielectric transformers (Brazil, China, Korea)"
+    source_database: gta_nipo
+    source_ids: ["CNCE / Ministry of Economy"]
+    nipo_ids: [16768, 19573]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "CNCE / Ministry of Economy"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "CNCE / Ministry of Economy"}
+      legal_form: {value: regulation, confidence: high, source: "CNCE / Ministry of Economy"}
+      coverage_band: {value: segment, confidence: medium, source: "CNCE / Ministry of Economy"}
+      owner: {value: "Ministry of Economy", confidence: high, source: "CNCE / Ministry of Economy"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "CNCE / Ministry of Economy"}
     spillovers: []
     record_status: pilot_unreviewed

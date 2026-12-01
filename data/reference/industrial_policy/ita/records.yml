@@ -37,7 +37,6 @@ records:
     policy_name: "EU AD/CVD on solar glass from China"
     source_database: gta_nipo
     source_ids: ["EU trade defence"]
-    eu_nipo_ids: [16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147]
     status: in_force
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
@@ -83,7 +82,7 @@ records:
     policy_name: "EU anti-dumping duty on grain-oriented electrical steel (China, Japan, Korea, Russia, US)"
     source_database: gta_nipo
     source_ids: ["EU trade defence"]
-    eu_nipo_ids: [18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927]
+    eu_nipo_ids: [18927, 154058]
     status: in_force
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
@@ -154,7 +153,7 @@ records:
     policy_name: "EU AD/CVD on aluminium foil and converter foil from China (battery foil among the products)"
     source_database: gta_nipo
     source_ids: ["EU trade defence"]
-    eu_nipo_ids: [16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008]
+    eu_nipo_ids: [16170, 19389, 80771, 82299, 83403, 99006, 99008]
     status: in_force
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
@@ -390,7 +389,7 @@ records:
     policy_name: "EU Innovation Fund grants to first-of-a-kind projects in Italy (and its battery and hydrogen auctions)"
     source_database: gta_nipo
     source_ids: ["EU Innovation Fund"]
-    eu_nipo_ids: [113876, 145378]
+    eu_nipo_ids: [145378]
     eu_pams_ids: [5425, 6682]
     status: in_force
     instrument_type_raw: "foak commercial support"
@@ -660,7 +659,7 @@ records:
     source_database: gta_nipo
     source_ids: ["European Investment Bank"]
     nipo_ids: [116133, 116150, 132090, 132145, 142932, 142955, 149794, 149801, 158751]
-    eu_nipo_ids: [139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752]
+    eu_nipo_ids: [139598, 139599, 150471, 151940, 151942, 158752, 160496]
     eu_pams_ids: [6315, 11420, 11438]
     status: in_force
     instrument_type_raw: "concessional loan"
@@ -806,7 +805,7 @@ records:
     policy_name: "Support for PV manufacturing: 3Sun Catania gigafactory (EUR 89.5m grant, SACE guarantees), MISE and MIMIT grants, Invitalia stake"
     source_database: gta_nipo
     source_ids: ["MIMIT / SACE / Invitalia"]
-    nipo_ids: [99691, 116737, 120083, 121366, 132954, 152884]
+    nipo_ids: [116737, 120083, 121366, 132954, 152884]
     status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant
@@ -880,7 +879,7 @@ records:
     policy_name: "Support for battery manufacturing (Midac development contract and others)"
     source_database: gta_nipo
     source_ids: ["MIMIT development contracts"]
-    nipo_ids: [104733, 149491]
+    nipo_ids: [104733, 149491, 162663]
     status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant
@@ -952,7 +951,7 @@ records:
     policy_name: "SACE export credit lines for Italian energy-equipment exporters"
     source_database: gta_nipo
     source_ids: ["SACE"]
-    nipo_ids: [145574, 146757, 151110]
+    nipo_ids: [101540, 145574, 146757, 151109, 151110]
     status: in_force
     instrument_type_raw: "export finance promotion"
     instrument_archetype: export_finance_promotion
@@ -1094,6 +1093,7 @@ records:
     policy_name: "Capacity market and MACSE long-term storage auctions (first auction 2025, 10 GWh)"
     source_database: iea_pams
     source_ids: ["Terna capacity market; MACSE"]
+    nipo_ids: [131583]
     status: in_force
     instrument_type_raw: "price floor cfd"
     instrument_archetype: price_floor_cfd

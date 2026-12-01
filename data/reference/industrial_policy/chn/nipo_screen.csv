@@ -1,16 +1,21 @@
 entry_id,decision,record_id,reason
 13727,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+14495,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
 15740,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+15835,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
 15939,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
 16118,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
 16265,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
 16490,programme,CHN-TRADE-REMEDIES,
 16933,programme,CHN-TRADE-REMEDIES,
 17343,programme,CHN-RARE-EARTH-CONSOLIDATION,
+17590,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
 18839,programme,CHN-TRADE-REMEDIES,
 19241,programme,CHN-COAL-SUPPORT,
+19876,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
 19879,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
 20489,programme,CHN-TRADE-REMEDIES,
+56440,programme,CHN-UPSTREAM-SUPPORT,
 56498,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
 56545,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
 57222,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
@@ -34,6 +39,8 @@ entry_id,decision,record_id,reason
 60487,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
 60495,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
 60712,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+61969,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
+61970,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
 62562,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 70022,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
 71581,programme,CHN-RECYCLING-VAT-REBATE,
@@ -52,7 +59,7 @@ entry_id,decision,record_id,reason
 80674,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 85189,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 98570,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
-103637,programme,CHN-COAL-SUPPORT,
+101020,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 103638,programme,CHN-COAL-SUPPORT,
 111327,excluded,,"Outside these cells or minor (water cannons, EV export licensing, Tesla plates, LNG resale suspension, crude purchase loan)"
 115904,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
@@ -86,6 +93,7 @@ entry_id,decision,record_id,reason
 118503,programme,CHN-SUBSIDIES-COAL,
 118522,programme,CHN-SUBSIDIES-COAL,
 118570,programme,CHN-SUBSIDIES-METALS,
+118595,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 118624,programme,CHN-SUBSIDIES-OIL-GAS,
 118627,programme,CHN-SUBSIDIES-SOLAR,
 118642,programme,CHN-SUBSIDIES-COAL,
@@ -94,25 +102,30 @@ entry_id,decision,record_id,reason
 118725,programme,CHN-SUBSIDIES-BATTERY-EV,
 118727,programme,CHN-SUBSIDIES-BATTERY-EV,
 118744,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+118754,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 118788,programme,CHN-SUBSIDIES-BATTERY-EV,
 118805,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+119963,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 120119,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 120834,programme,CHN-CRITICAL-MINERAL-EXPORT-CONTROLS,
 121292,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 121401,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 129184,excluded,,General or regional industrial fund or aid not specific to these cells
 129198,programme,CHN-NEV-SUPPORT,
+129529,excluded,,Finance for assets or ship exports abroad (Sinosure); excluded
 129576,programme,CHN-CRITICAL-MINERAL-EXPORT-CONTROLS,
 129964,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 130016,excluded,,"Outside these cells or minor (water cannons, EV export licensing, Tesla plates, LNG resale suspension, crude purchase loan)"
 130035,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 130484,excluded,,General or regional industrial fund or aid not specific to these cells
 131251,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+131926,excluded,,"AI, fisheries, steel, methanol fuel or general regional and industrial aid; not these cells"
 131955,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 131957,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 131987,excluded,,General or regional industrial fund or aid not specific to these cells
 132259,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
 133303,programme,CHN-NEV-SUPPORT,
+133519,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 133668,excluded,,General or regional industrial fund or aid not specific to these cells
 134186,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
 134206,excluded,,Finance for assets abroad or ship exports (Sinosure); excluded
@@ -179,6 +192,7 @@ entry_id,decision,record_id,reason
 135281,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
 135282,programme,CHN-SUBSIDIES-METALS,
 135290,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135296,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 135300,programme,CHN-SUBSIDIES-SOLAR,
 135302,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 135306,programme,CHN-SUBSIDIES-SOLAR,
@@ -213,6 +227,7 @@ entry_id,decision,record_id,reason
 135710,programme,CHN-SUBSIDIES-METALS,
 135713,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 135718,programme,CHN-SUBSIDIES-WIND,
+135724,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 135730,programme,CHN-SUBSIDIES-SOLAR,
 135731,programme,CHN-SUBSIDIES-COAL,
 135746,programme,CHN-SUBSIDIES-METALS,
@@ -231,6 +246,7 @@ entry_id,decision,record_id,reason
 135834,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 135835,programme,CHN-SUBSIDIES-BATTERY-EV,
 135859,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+135863,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 135864,programme,CHN-SUBSIDIES-OIL-GAS,
 135866,programme,CHN-SUBSIDIES-COAL,
 135873,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
@@ -244,6 +260,7 @@ entry_id,decision,record_id,reason
 135916,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 135918,programme,CHN-SUBSIDIES-SOLAR,
 135919,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135929,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 135930,programme,CHN-SUBSIDIES-BATTERY-EV,
 135932,programme,CHN-SUBSIDIES-BATTERY-EV,
 135951,excluded,,General or regional industrial fund or aid not specific to these cells
@@ -281,6 +298,7 @@ entry_id,decision,record_id,reason
 137131,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
 137139,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
 137144,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+137147,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 137149,programme,CHN-SUBSIDIES-SOLAR,
 137152,programme,CHN-SUBSIDIES-SOLAR,
 137167,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
@@ -290,12 +308,15 @@ entry_id,decision,record_id,reason
 137184,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 137188,programme,CHN-SUBSIDIES-SOLAR,
 137192,programme,CHN-SUBSIDIES-SOLAR,
+138634,excluded,,"AI, fisheries, steel, methanol fuel or general regional and industrial aid; not these cells"
 138959,programme,CHN-CRITICAL-MINERAL-EXPORT-CONTROLS,
 138973,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 139424,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 141145,programme,CHN-HYDROGEN-SUPPORT,
 144320,programme,CHN-CRITICAL-MINERAL-EXPORT-CONTROLS,
 144518,programme,CHN-SUBSIDIES-SOLAR,
+145209,excluded,,"AI, fisheries, steel, methanol fuel or general regional and industrial aid; not these cells"
+145496,programme,CHN-NEW-ENERGY-STORAGE,
 146235,programme,CHN-NEV-SUPPORT,
 146244,programme,CHN-NEV-SUPPORT,
 146245,programme,CHN-NEV-SUPPORT,
@@ -315,6 +336,7 @@ entry_id,decision,record_id,reason
 147108,programme,CHN-SUBSIDIES-SOLAR,
 147116,programme,CHN-SUBSIDIES-WIND,
 147123,programme,CHN-SUBSIDIES-BATTERY-EV,
+147134,programme,CHN-SUBSIDIES-BATTERY-EV,
 147146,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 147148,programme,CHN-SUBSIDIES-SOLAR,
 147149,programme,CHN-SUBSIDIES-BATTERY-EV,
@@ -364,6 +386,7 @@ entry_id,decision,record_id,reason
 147583,programme,CHN-SUBSIDIES-WIND,
 147600,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 147605,programme,CHN-SUBSIDIES-COAL,
+147607,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 147622,programme,CHN-SUBSIDIES-OIL-GAS,
 147630,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
 147634,programme,CHN-SUBSIDIES-COAL,
@@ -396,13 +419,16 @@ entry_id,decision,record_id,reason
 147783,programme,CHN-SUBSIDIES-SOLAR,
 147790,programme,CHN-SUBSIDIES-SOLAR,
 147792,programme,CHN-SUBSIDIES-SOLAR,
+147795,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
 147799,programme,CHN-SUBSIDIES-BATTERY-EV,
+147935,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 148122,excluded,,Finance for assets abroad or ship exports (Sinosure); excluded
 148776,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 148778,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 148783,excluded,,"Outside these cells or minor (water cannons, EV export licensing, Tesla plates, LNG resale suspension, crude purchase loan)"
 149323,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 149503,excluded,,"Outside these cells or minor (water cannons, EV export licensing, Tesla plates, LNG resale suspension, crude purchase loan)"
+149626,excluded,,"AI, fisheries, steel, methanol fuel or general regional and industrial aid; not these cells"
 151679,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
 151750,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 151777,programme,CHN-CRITICAL-MINERAL-EXPORT-CONTROLS,
@@ -412,7 +438,9 @@ entry_id,decision,record_id,reason
 152229,programme,CHN-NEV-SUPPORT,
 152232,programme,CHN-NEV-SUPPORT,
 152233,programme,CHN-NEV-SUPPORT,
+152918,programme,CHN-UPSTREAM-SUPPORT,
 152919,programme,CHN-UPSTREAM-SUPPORT,
+153309,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
 154640,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 154643,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
 154645,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
@@ -424,3 +452,8 @@ entry_id,decision,record_id,reason
 156726,programme,CHN-NEV-SUPPORT,
 156727,programme,CHN-NEV-SUPPORT,
 157006,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+160241,excluded,,"AI, fisheries, steel, methanol fuel or general regional and industrial aid; not these cells"
+161344,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
+162357,excluded,,"AI, fisheries, steel, methanol fuel or general regional and industrial aid; not these cells"
+162388,excluded,,"AI, fisheries, steel, methanol fuel or general regional and industrial aid; not these cells"
+162390,programme,CHN-POLICY-BANK-CREDIT,

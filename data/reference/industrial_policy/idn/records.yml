@@ -267,7 +267,7 @@ records:
     policy_name: "Coal domestic market obligation (25%) with USD 70/t price cap for PLN, coal royalty and import-duty relief"
     source_database: gta_nipo
     source_ids: ["MEMR 25/2018; Kepmen 13/2022"]
-    nipo_ids: [13775, 57380, 98609, 98681, 145017]
+    nipo_ids: [13775, 57380, 98609, 98681, 145009, 145010, 145017]
     status: in_force
     instrument_type_raw: "market design reform"
     instrument_archetype: market_design_reform
@@ -288,7 +288,7 @@ records:
     policy_name: "State ownership and capital injections for Pertamina"
     source_database: gta_nipo
     source_ids: ["State capital injection"]
-    nipo_ids: [129739]
+    nipo_ids: [63074, 63075, 129739]
     status: in_force
     instrument_type_raw: "public equity"
     instrument_archetype: public_equity

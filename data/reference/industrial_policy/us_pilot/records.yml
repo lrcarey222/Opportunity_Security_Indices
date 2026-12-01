@@ -121,7 +121,7 @@ records:
     policy_name: "DOE battery materials processing, manufacturing and recycling grants (Infrastructure Investment and Jobs Act), rounds 2022 and 2024"
     source_database: gta_nipo
     source_ids: [BIL-40207]
-    nipo_ids: [100780, 116221, 111372, 111375, 111380, 111381, 111384, 111385, 111386, 111387, 111388, 111393, 111395, 111396, 111397, 111399, 111400, 111401, 111402, 111403, 111404, 139711, 139712, 139713, 139714, 139718, 139719, 139720, 139721, 139722, 139723, 139724, 139725, 139726, 139727, 139728, 139729, 139730, 139731, 139732, 139733]
+    nipo_ids: [111372, 111375, 111380, 111381, 111384, 111385, 111386, 111387, 111388, 111393, 111395, 111396, 111397, 111399, 111400, 111401, 111402, 111403, 111404, 139711, 139712, 139713, 139714, 139718, 139719, 139720, 139721, 139722, 139723, 139724, 139725, 139726, 139727, 139728, 139729, 139730, 139731, 139732, 139733]
     announcement_date: 2021-11-15
     status: awarded
     instrument_type_raw: "Financial grants (DOE)"
@@ -265,7 +265,7 @@ records:
     policy_name: "US government equity stakes in minerals firms (Trilogy Metals, Atlantic Alumina, Korea Zinc's Crucible smelter)"
     source_database: neis_policy_evidence
     source_ids: [CCRM-31, USKR-27]
-    nipo_ids: [157163, 159312, 151436]
+    nipo_ids: [151436, 152666, 152669, 157163, 158421, 159312]
     status: signed
     instrument_type_raw: "Equity stakes and CHIPS award"
     instrument_archetype: public_equity
@@ -370,7 +370,7 @@ records:
     country: USA
     policy_name: "AD/CVD orders on aluminium foil (China; Armenia, Brazil, Oman, Russia, Turkiye)"
     source_database: gta_nipo
-    nipo_ids: [106106, 105631, 105690, 106047, 109576]
+    nipo_ids: [105631, 105690, 106047, 106106, 160577]
     status: in_force
     instrument_type_raw: "Anti-dumping and anti-subsidy duties"
     instrument_archetype: trade_remedy
@@ -413,7 +413,7 @@ records:
     country: USA
     policy_name: "State incentive packages for battery plants (Michigan, Tennessee, Kentucky, Georgia, Nevada, West Virginia, North Carolina, Arizona, California, Pennsylvania)"
     source_database: gta_nipo
-    nipo_ids: [116288, 116289, 116290, 116291, 120652, 120460, 120462, 116247, 116248, 114100, 114096, 116268, 116269, 134219, 117714, 119965, 119966, 116731, 120440, 140513, 121568, 129872, 129838, 129871, 131769, 116800, 116806, 150544]
+    nipo_ids: [114096, 114100, 116288, 116289, 116290, 116291, 116731, 116800, 116806, 117714, 119965, 119966, 120440, 120460, 120462, 120652, 121568, 129838, 129871, 129872, 131769, 134219, 140513, 140984, 150544, 160698]
     status: awarded
     instrument_type_raw: "Subnational grants, loans and tax relief"
     instrument_archetype: capital_grant
@@ -571,6 +571,7 @@ records:
     policy_name: "Section 232 polysilicon action: minimum import prices and 15% duty on derivatives"
     source_database: neis_policy_evidence
     source_ids: [CSOL-01, CSOL-03, USEU-06]
+    nipo_ids: [160211, 160212]
     source_url: https://www.whitehouse.gov/presidential-actions/2026/08/adjusting-imports-of-polysilicon-and-its-derivatives-into-the-united-states/
     announcement_date: 2026-08-06
     implementation_date: 2026-12-04
@@ -652,7 +653,7 @@ records:
     policy_name: "AD/CVD orders on silicon metal (Angola, Australia, Bosnia, China, Iceland, Kazakhstan, Laos, Malaysia, Norway, Russia)"
     source_database: gta_nipo
     source_ids: ["adcvd_orders.csv (Silicon metal)"]
-    nipo_ids: [145318, 145319, 158954, 105958, 105996, 105852, 105853]
+    nipo_ids: [105686, 105852, 105853, 105958, 105996, 145318, 145319, 154548, 158954]
     status: in_force
     instrument_type_raw: "Anti-dumping and countervailing duties"
     instrument_archetype: trade_remedy
@@ -845,7 +846,7 @@ records:
     country: USA
     policy_name: "FCC Covered List addition of foreign-made power inverters (2026)"
     source_database: gta_nipo
-    nipo_ids: [157952]
+    nipo_ids: [157952, 157953]
     implementation_date: 2026-07-28
     status: in_force
     instrument_type_raw: "Import ban (equipment authorisation)"
@@ -949,7 +950,7 @@ records:
     policy_name: "DOE industrial demonstration grants to grid-material plants (Cleveland-Cliffs Butler Works electrical steel; Wieland copper recycling)"
     source_database: gta_nipo
     source_ids: [UJ-018]
-    nipo_ids: [134717, 134719]
+    nipo_ids: [134717, 134719, 162151, 162152]
     announcement_date: 2024-03-25
     status: awarded
     instrument_type_raw: "Financial grants (DOE)"
@@ -1039,7 +1040,7 @@ records:
     country: USA
     policy_name: "Michigan funding for Highland Copper's Copperwood mine"
     source_database: gta_nipo
-    nipo_ids: [137443]
+    nipo_ids: [137443, 137840]
     announcement_date: 2024-03-26
     status: awarded
     instrument_type_raw: "Subnational grant"
@@ -1411,6 +1412,7 @@ records:
     record_status: pilot_unreviewed
 
   - policy_id: US-DOE-GRID-RDD
+    nipo_ids: [142853]
     country: USA
     policy_name: "DOE grid technology demonstration and testing: distributed energy resource demonstrations, transmission-technology test facility, clean-energy technology deployment FOA"
     source_database: iea_pams
@@ -1457,6 +1459,7 @@ records:
     record_status: pilot_unreviewed
 
   - policy_id: US-ENERGY-ACT-2020-MINERALS
+    nipo_ids: [122067, 134609, 140977]
     country: USA
     policy_name: "Energy Act of 2020 critical-materials provisions (definitions, resource assessment, research)"
     source_database: iea_pams
@@ -1562,7 +1565,6 @@ records:
     policy_name: "DOE SuperTruck 3: electrified medium- and heavy-duty truck demonstrations (PACCAR, Volvo, GM, Daimler, Ford)"
     source_database: gta_nipo
     source_ids: [DOE-SUPERTRUCK3]
-    nipo_ids: [104307, 104308, 104313, 104310]
     announcement_date: 2021-11-01
     status: awarded
     instrument_type_raw: "Financial grant"
@@ -1611,7 +1613,7 @@ records:
     policy_name: "State incentive packages for EV plants (Rivian Georgia, Scout South Carolina, Ford Michigan, Nissan Mississippi, Lucid Arizona, California ZETM grants)"
     source_database: gta_nipo
     source_ids: [GTA-NIPO]
-    nipo_ids: [129869, 129757, 116804, 116792, 116803, 116294, 116295, 121219, 116779, 119985, 103480, 103479, 139863, 121570]
+    nipo_ids: [103479, 103480, 116294, 116295, 116779, 116792, 116803, 116804, 119985, 121219, 121570, 129757, 129869, 137481, 139863]
     announcement_date: 2022-05-16
     status: awarded
     instrument_type_raw: "State aid, tax relief and grants"
@@ -1925,7 +1927,7 @@ records:
     policy_name: "DOE rare-earth and critical-material grants: rare-earth demonstration refinery (USD 156m), separation demonstrations, 2025-26 rare-earth supply-chain awards (IIJA sec. 40205)"
     source_database: gta_nipo
     source_ids: [IIJA-40205]
-    nipo_ids: [120139, 108922, 155768, 151099, 116237]
+    nipo_ids: [108922, 151099, 152702, 155768]
     announcement_date: 2021-11-15
     status: awarded
     instrument_type_raw: "Financial grant"
@@ -2160,7 +2162,7 @@ records:
     policy_name: "DOE and ARPA-E nuclear RD&D: used-fuel and transuranic programmes (ONWARDS, transmutation), advanced-reactor R&D awards"
     source_database: gta_nipo
     source_ids: [DOE-NE]
-    nipo_ids: [138466, 154898]
+    nipo_ids: [138466, 154898, 160733]
     status: awarded
     instrument_type_raw: "R&D funding"
     instrument_archetype: rd_grant_mission
@@ -2184,7 +2186,7 @@ records:
     policy_name: "DOE Generation III+ SMR Program (USD 900m): first-mover awards to TVA and Holtec and supply-chain awards (BWXT)"
     source_database: iea_pams
     source_ids: [DOE-GEN3-SMR]
-    nipo_ids: [155813]
+    nipo_ids: [151142, 155813]
     announcement_date: 2024-10-16
     status: awarded
     instrument_type_raw: "Cost-shared FOAK funding"
@@ -2384,7 +2386,7 @@ records:
     policy_name: "AD/CVD orders on oil country tubular goods, line pipe, seamless pipe and large-diameter welded pipe (many origins)"
     source_database: gta_nipo
     source_ids: [ADCVD-ORDERS]
-    nipo_ids: [141398, 141399, 105815, 106102, 111269, 111330, 105791, 146445, 106005, 105856, 105975, 105863, 106021, 105941, 105871, 105869, 106061, 105687, 112045, 105593, 105694, 105551, 105586, 105544, 105608, 105649, 105533, 105534, 154869]
+    nipo_ids: [105533, 105534, 105544, 105551, 105586, 105593, 105608, 105649, 105687, 105694, 105791, 105815, 105856, 105863, 105869, 105871, 105941, 105975, 106005, 106021, 106061, 106102, 111269, 111330, 112045, 141398, 141399, 146445, 147907, 147908, 154867, 154869, 161558]
     status: in_force
     instrument_type_raw: "Anti-dumping / countervailing duties"
     instrument_archetype: trade_remedy
@@ -2489,7 +2491,7 @@ records:
     policy_name: "April 2026 Defense Production Act determinations authorising subsidies and procurement preferences for coal, petroleum and natural-gas capacity"
     source_database: gta_nipo
     source_ids: [GTA-NIPO]
-    nipo_ids: [154679, 154680, 154681, 154682, 154684, 154685, 154673]
+    nipo_ids: [154672, 154673, 154674, 154679, 154680, 154681, 154682, 154684, 154685]
     announcement_date: 2026-04-20
     status: in_force
     instrument_type_raw: "DPA determination (authorisation)"
@@ -2794,6 +2796,7 @@ records:
     policy_name: "DOE Geothermal Technologies Office: FORGE, enhanced-geothermal pilot demonstrations, drilling-cost and resource research"
     source_database: iea_pams
     source_ids: [DOE-GTO]
+    nipo_ids: [101241]
     status: in_force
     instrument_type_raw: "R&D and demonstration funding"
     instrument_archetype: rd_grant_mission

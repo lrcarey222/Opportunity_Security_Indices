@@ -5,7 +5,10 @@ entry_id,decision,record_id,reason
 55769,excluded,,"Outside these cells or unclear (solar water heaters, pumps and motors, renewable fuels, unidentified automotive loan)"
 55788,programme,ZAF-DESIGNATED-PROCUREMENT,
 55853,excluded,,"Outside these cells or unclear (solar water heaters, pumps and motors, renewable fuels, unidentified automotive loan)"
+56697,programme,ZAF-EPR,
+57122,programme,ZAF-DESIGNATED-PROCUREMENT,
 60098,excluded,,"Outside these cells or unclear (solar water heaters, pumps and motors, renewable fuels, unidentified automotive loan)"
+61518,excluded,,Petroleum import permit or logistics tax allowance; not these cells
 61771,programme,ZAF-TARIFFS-CLEANTECH,
 72810,excluded,,"General tariff change on steel, aluminium, heat exchangers or mixed lines; not targeted"
 73543,programme,ZAF-REIPPPP,
@@ -15,9 +18,9 @@ entry_id,decision,record_id,reason
 101112,programme,ZAF-TRADE-REMEDIES-PIPES,
 101143,programme,ZAF-TRADE-REMEDIES-PIPES,
 111477,programme,ZAF-DESIGNATED-PROCUREMENT,
-116612,programme,ZAF-IDC-CRITICAL-MINERALS,
 138116,programme,ZAF-TARIFFS-CLEANTECH,
 139905,excluded,,"General tariff change on steel, aluminium, heat exchangers or mixed lines; not targeted"
+145818,programme,ZAF-BESIPPPP,
 146365,programme,ZAF-TARIFFS-CLEANTECH,
 146371,programme,ZAF-TARIFFS-CLEANTECH,
 149499,programme,ZAF-IDC-CRITICAL-MINERALS,
@@ -30,6 +33,9 @@ entry_id,decision,record_id,reason
 149875,programme,ZAF-IDC-COMPONENT-FINANCE,
 150144,programme,ZAF-TRADE-REMEDIES-PIPES,
 150202,programme,ZAF-IDC-CRITICAL-MINERALS,
+153322,excluded,,Petroleum import permit or logistics tax allowance; not these cells
 156466,programme,ZAF-IDC-CRITICAL-MINERALS,
+159734,programme,ZAF-IDC-CRITICAL-MINERALS,
 159737,programme,ZAF-AUTO-EV,
 159738,programme,ZAF-IDC-CRITICAL-MINERALS,
+160694,programme,ZAF-TARIFFS-CLEANTECH,

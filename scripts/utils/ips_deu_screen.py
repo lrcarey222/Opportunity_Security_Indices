@@ -25,6 +25,14 @@ nipo.excl("Not one of the 11 technologies (synthetic fuels, chemicals, aircraft,
           139638, 139639, 139641, 151599, 151600, 151711, 151712, 138478, 13266, 139317, 130107, 130108, 134862, 134798, 143744, 149951, 159873, 159884])
 nipo.excl("EIB intermediated SME loan programme; not specific to these cells", [151952])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("DEU-UNIPER-RESCUE", [106598, 116710])
+nipo.fold("DEU-EV-CHARGING", [121985])
+nipo.fold("DEU-EXPORT-CREDIT-ENERGY", [161468, 149949, 162429, 156873, 140435, 136554, 149947, 101825])
+nipo.excl("Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded", [154258])
+nipo.excl("Outside these cells (semiconductor equipment, district heating, polyamide plant, tunnel boring machine, investment screening)",
+          [162723, 161277, 109289, 161475, 143183, 138306])
+
 pams = Screen()
 pams.fold("DEU-EEG", [9851, 9172, 3697, 5861, 12089, 3568, 6387, 4019, 2130, 2337])
 pams.fold("DEU-WINDSEEG", [5319, 4018])

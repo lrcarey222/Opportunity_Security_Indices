@@ -11,6 +11,22 @@ entry_id,decision,record_id,reason
 55953,programme,MEX-PEMEX-STATE,
 58672,excluded,,"Trade licensing or prior-authorisation regime for monitoring (hydrocarbon permits, steel products); not a support instrument"
 60411,excluded,,"Trade licensing or prior-authorisation regime for monitoring (hydrocarbon permits, steel products); not a support instrument"
+60412,excluded,,"Trade authorisation, import monitoring, IMMEX rule or consumer fuel subsidy; not a support instrument"
+60414,excluded,,"Trade authorisation, import monitoring, IMMEX rule or consumer fuel subsidy; not a support instrument"
+61666,excluded,,"Trade authorisation, import monitoring, IMMEX rule or consumer fuel subsidy; not a support instrument"
 62067,excluded,,"Trade licensing or prior-authorisation regime for monitoring (hydrocarbon permits, steel products); not a support instrument"
 63072,programme,MEX-TRADE-REMEDIES,
+71938,programme,MEX-PEMEX-STATE,
+100893,programme,MEX-PEMEX-STATE,
+102166,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
+102181,programme,MEX-LITHIUM-NATIONALISATION,
+116546,programme,MEX-LITHIUM-NATIONALISATION,
+121670,programme,MEX-PEMEX-STATE,
+121690,excluded,,Undisclosed borrower or landfill biogas; not these cells
+121919,programme,MEX-PEMEX-STATE,
+121943,excluded,,Undisclosed borrower or landfill biogas; not these cells
+129259,programme,MEX-LITHIUM-NATIONALISATION,
+138586,programme,MEX-PEMEX-STATE,
 149475,programme,MEX-PEMEX-STATE,
+154202,excluded,,"Trade authorisation, import monitoring, IMMEX rule or consumer fuel subsidy; not a support instrument"
+162948,excluded,,"Trade authorisation, import monitoring, IMMEX rule or consumer fuel subsidy; not a support instrument"

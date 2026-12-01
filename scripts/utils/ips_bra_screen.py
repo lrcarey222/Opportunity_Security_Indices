@@ -33,6 +33,19 @@ nipo.excl("Firm finance outside these cells (steel, holding company, e-bikes, mo
           "digital transformation, diesel bus exports)", [150851, 151675, 116354, 69236, 151025, 148960, 158848, 139830, 147832, 153920, 150344])
 nipo.excl("General public-procurement margin of preference; not targeted", [16380])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("BRA-BNDES-RENEWABLES-LC", [128652, 128674, 128664, 128658, 128662, 128708, 128716, 128720, 128660, 128706, 128714, 128718, 128654, 128668,
+                                      128670, 128666, 128656, 128672, 128830, 129014, 117484])
+nipo.fold("BRA-TRANSMISSION-AUCTIONS", [128738, 128758, 128754])
+nipo.fold("BRA-PETROBRAS-STATE", [60238])
+nipo.fold("BRA-TARIFFS-CLEANTECH", [103157, 146811])
+nipo.fold("BRA-MOVER", [161311])
+nipo.fold("BRA-REPETRO", [69665, 58872])
+nipo.excl("Outside these cells or general (auto glass, auto parts, tankers, offshore and fleet vessels, aviation fuel, biomethane, farm machinery, semiconductors, "
+          "a terminated ferrite-magnet duty)", [13591, 15350, 17830, 136778, 162271, 103217, 162178, 151027, 160366, 161215, 153529])
+nipo.excl("Loans to power-market accounts, traders or unidentified holdings (CCEE, EDP Trading, Rdve); not cell instruments", [123319, 128704, 123318])
+nipo.excl("Export tax on crude and diesel; a fiscal measure working against the cell", [153535])
+
 pams = Screen()
 pams.fold("BRA-BNDES-RENEWABLES-LC", [8044, 8046, 7021])
 pams.fold("BRA-TARIFFS-CLEANTECH", [8596])

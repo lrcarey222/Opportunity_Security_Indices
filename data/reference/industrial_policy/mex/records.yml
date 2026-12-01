@@ -81,7 +81,7 @@ records:
     policy_name: "Pemex capitalisation (USD 13.8bn, 2025), the new petroleum duty for welfare replacing upstream taxes, and Pemex's reserved role"
     source_database: gta_nipo
     source_ids: ["Ley de Ingresos sobre Hidrocarburos 2025"]
-    nipo_ids: [55953, 149475]
+    nipo_ids: [55953, 71938, 100893, 121670, 121919, 138586, 149475]
     status: in_force
     instrument_type_raw: "public equity"
     instrument_archetype: public_equity
@@ -214,6 +214,7 @@ records:
     policy_name: "Lithium reserved to the state (2022 mining law reform) through LitioMx"
     source_database: statute
     source_ids: ["Mining Law reform 2022"]
+    nipo_ids: [102181, 116546, 129259]
     announcement_date: 2022-04-20
     status: in_force
     instrument_type_raw: "public equity"

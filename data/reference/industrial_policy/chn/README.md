@@ -4,7 +4,7 @@
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of China's capability, low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
 | `records.yml` | 30 policy records from GTA NIPO, IEA PAMS and statute, generated from compact definitions; "verify" marks facts not in the repo's evidence. |
-| `nipo_screen.csv` | All 425 China NIPO measures linked to these cells: 252 folded, 173 excluded. |
+| `nipo_screen.csv` | All 458 China NIPO measures linked to these cells (December 2026 extract): 256 folded, 202 excluded. |
 | `pams_screen.csv` | All 127 IEA PAMS candidates: 53 folded, 74 excluded. |
 
 308 of the 425 NIPO entries are annual government grants disclosed by listed companies; they are grouped into eight sector records by company (title regexes in the screen) and firms outside these cells (appliances, semiconductors, steel structures) are excluded. These grants understate China's support: land, cheap credit, local-government equity and procurement are largely unrecorded, so a statute-level policy-bank credit record is added.

@@ -85,7 +85,7 @@ records:
     policy_name: "Oil and gas tax regime: tax manoeuvre with damper and reverse excise for refiners, extraction-tax and export-duty preferences for offshore, Arctic and hard-to-recover reserves, and the profit-based tax"
     source_database: gta_nipo
     source_ids: ["Tax Code ch. 26 (2018 manoeuvre)"]
-    nipo_ids: [71788, 71790, 71797, 116046]
+    nipo_ids: [71788, 71790, 71797, 71834, 71844, 72080, 116046, 157863, 157864, 158238, 158239]
     status: in_force
     instrument_type_raw: "production incentive"
     instrument_archetype: production_incentive
@@ -148,7 +148,7 @@ records:
     policy_name: "Temporary bans on gasoline, diesel and jet fuel exports (2024-27) and obligations to sell fuel domestically"
     source_database: gta_nipo
     source_ids: ["Government decrees"]
-    nipo_ids: [103262, 132216, 149809, 152345, 156066, 157219]
+    nipo_ids: [103262, 123065, 130022, 132216, 149809, 152345, 156066, 157219]
     status: in_force
     instrument_type_raw: "export investment controls"
     instrument_archetype: export_investment_controls
@@ -215,7 +215,7 @@ records:
     policy_name: "Public procurement localisation for electrical equipment (2026)"
     source_database: gta_nipo
     source_ids: ["Government decree on procurement"]
-    nipo_ids: [157565]
+    nipo_ids: [157565, 161089, 161667]
     status: in_force
     instrument_type_raw: "domestic content rule"
     instrument_archetype: domestic_content_rule
@@ -281,7 +281,7 @@ records:
     policy_name: "State finance for metals projects (VEB / VTB loan for Russian Platinum; energy infrastructure for a new processing plant)"
     source_database: gta_nipo
     source_ids: ["VEB.RF"]
-    nipo_ids: [114487, 139866]
+    nipo_ids: [114487, 119918, 137985, 137997, 139866, 151104, 151105]
     status: in_force
     instrument_type_raw: "concessional loan"
     instrument_archetype: concessional_loan

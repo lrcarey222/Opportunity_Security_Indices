@@ -20,6 +20,15 @@ nipo.excl("Regional venture fund (EIF / OCCIGEN); not specific to these cells", 
 nipo.excl("E-fuels or semiconductors; not one of the 11 technologies", [150787, 132069, 149390])
 nipo.excl("Early offshore-wind tender local-content condition (2011-12), not current (verify)", [20390])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("FRA-ORANO-STATE", [144542])
+nipo.fold("FRA-FDI-SCREENING", [101360])
+nipo.fold("FRA-CRITICAL-METALS", [157624, 157628])
+nipo.fold("FRA-SMR-SUPPORT", [114545])
+nipo.fold("FRA-CAPACITY-MECHANISM", [151573])
+nipo.fold("FRA-NICKEL-NEW-CALEDONIA", [119456])
+nipo.excl("Outside these cells or old (maritime fund, telecom cables, Dunkirk jobs pressure 2010)", [136038, 136039, 135569, 9315])
+
 pams = Screen()
 pams.fold("FRA-EV-TAX", [11348, 1955])
 pams.fold("FRA-EV-BONUS-ECOSCORE", [7967, 11345, 9515])

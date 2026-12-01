@@ -50,6 +50,21 @@ nipo.excl("Naval and coast-guard shipbuilding procurement", [15845, 20441, 14373
 nipo.excl("Ontario FIT domestic-content rule, ended after the 2013 WTO ruling", [19832])
 nipo.excl("Investment-review conditions on one acquisition (Glencore-Teck coal)", [138267, 138266])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("CAN-CIB", [131502])
+nipo.fold("CAN-CRITICAL-MINERALS-PROGRAMS", [150340])
+nipo.fold("CAN-LNG-SUPPORT", [144069, 162686])
+nipo.fold("CAN-SIF-EV-SUPPLY-CHAIN", [162688, 162687, 161352])
+nipo.fold("CAN-CANADA-GROWTH-FUND", [145096, 145097])
+nipo.fold("CAN-ALUMINIUM-SUPPORT", [161726, 161727])
+nipo.fold("CAN-SMR-SUPPORT", [103208])
+nipo.fold("CAN-NUCLEAR-EXPORT-FINANCE", [123126])
+nipo.excl("Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded", [122474, 113310, 122491, 113474, 113568, 113424, 113612])
+nipo.excl("Investment screening, divestment or dissolution order; not a support instrument", [143751, 111594, 136768])
+nipo.excl("Outside these cells (shipbuilding and shipyards, renewable fuels, quantum, broadcast video, oil-sands tailings remediation, provincial climate fund)",
+          [147904, 147905, 133709, 136476, 159718, 149192, 159352, 120508, 146127, 150001])
+nipo.excl("Retaliatory tariff on US automobiles; trade dispute, not a cell instrument", [144315])
+
 pams = Screen()
 pams.fold("CAN-CLEAN-TECH-ITC", [9637])
 pams.fold("CAN-CTM-ITC", [7963])

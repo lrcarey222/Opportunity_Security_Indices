@@ -21,6 +21,14 @@ nipo.excl("Not one of the 11 technologies (agricultural machinery, e-bikes, moto
           154745, 109461, 147921, 154213, 107631])
 nipo.excl("Conto Energia bonus for EU-made panels (2011); the scheme closed to new plants in 2013", [14995])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("ITA-CAPACITY-MARKET-MACSE", [131583])
+nipo.fold("ITA-BATTERY-MFG", [162663])
+nipo.fold("ITA-SACE-EXPORTS", [151109, 101540])
+nipo.excl("Covid-era SACE / CDP liquidity guarantees to energy suppliers, a gas-carrier ship, a bio venture fund or general exports; not these cells",
+          [101732, 101731, 120267, 112124, 112562, 103992, 103993, 138233])
+nipo.excl("Development contract for a product line not identified in the entry (verify)", [149486])
+
 pams = Screen()
 pams.fold("ITA-FER-X", [11180, 5730])
 pams.fold("ITA-FER-2", [10680])

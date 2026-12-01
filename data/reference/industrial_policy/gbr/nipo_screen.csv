@@ -5,6 +5,7 @@ entry_id,decision,record_id,reason
 83605,excluded,,Import licensing of nuclear materials (safeguards); not support for the cell
 83776,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (steel ropes, aluminium extrusions, biodiesel, hot-rolled steel, e-bikes)"
 86530,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (steel ropes, aluminium extrusions, biodiesel, hot-rolled steel, e-bikes)"
+100153,excluded,,"Outside these cells (engine oils, wafer fab, aviation fuel, materials R&D, retail energy supplier bailout)"
 100858,excluded,,Britishvolt entered administration (2023); project abandoned
 103118,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (steel ropes, aluminium extrusions, biodiesel, hot-rolled steel, e-bikes)"
 103145,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (steel ropes, aluminium extrusions, biodiesel, hot-rolled steel, e-bikes)"
@@ -13,6 +14,7 @@ entry_id,decision,record_id,reason
 104472,programme,UK-DRIVE35-ATF,
 104750,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (steel ropes, aluminium extrusions, biodiesel, hot-rolled steel, e-bikes)"
 104842,excluded,,"Not one of the 11 technologies (maritime, agri-tech, self-driving, chips, aero-engines, marine energy, emergency vehicles, construction equipment, rail, venture capital)"
+104852,excluded,,"UKEF support for projects abroad or exports outside these cells (ports, bridges, dams, construction equipment, foreign solar and wind farms)"
 106174,excluded,,"Not one of the 11 technologies (maritime, agri-tech, self-driving, chips, aero-engines, marine energy, emergency vehicles, construction equipment, rail, venture capital)"
 112116,programme,UK-WIND-GRID-MFG,
 112117,programme,UK-WIND-GRID-MFG,
@@ -41,34 +43,45 @@ entry_id,decision,record_id,reason
 130042,programme,UK-DRIVE35-ATF,
 130043,programme,UK-DRIVE35-ATF,
 130044,programme,UK-DRIVE35-ATF,
+130082,excluded,,"Outside these cells (engine oils, wafer fab, aviation fuel, materials R&D, retail energy supplier bailout)"
 131185,programme,UK-WIND-GRID-MFG,
 131849,programme,UK-NUCLEAR-FUEL,
 132956,programme,UK-DRIVE35-ATF,
 134116,programme,UK-WIND-GRID-MFG,
+136267,programme,UK-LDES,
 136848,excluded,,Steel public-procurement guidance and defence forgings; not specific to these cells
 136927,programme,UK-WIND-GRID-MFG,
 137961,excluded,,"Not one of the 11 technologies (maritime, agri-tech, self-driving, chips, aero-engines, marine energy, emergency vehicles, construction equipment, rail, venture capital)"
 138427,programme,UK-NUCLEAR-FUEL,
+138488,programme,UK-NATIONAL-WEALTH-FUND,
 138798,excluded,,"Not one of the 11 technologies (maritime, agri-tech, self-driving, chips, aero-engines, marine energy, emergency vehicles, construction equipment, rail, venture capital)"
+138817,excluded,,"UKEF support for projects abroad or exports outside these cells (ports, bridges, dams, construction equipment, foreign solar and wind farms)"
 138855,programme,UK-UKEF-ENERGY-EXPORTS,
 138885,excluded,,"Not one of the 11 technologies (maritime, agri-tech, self-driving, chips, aero-engines, marine energy, emergency vehicles, construction equipment, rail, venture capital)"
 139778,programme,UK-NATIONAL-WEALTH-FUND,
 141811,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (steel ropes, aluminium extrusions, biodiesel, hot-rolled steel, e-bikes)"
 141823,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (steel ropes, aluminium extrusions, biodiesel, hot-rolled steel, e-bikes)"
+141824,excluded,,"Outside these cells (engine oils, wafer fab, aviation fuel, materials R&D, retail energy supplier bailout)"
+145776,excluded,,"UKEF support for projects abroad or exports outside these cells (ports, bridges, dams, construction equipment, foreign solar and wind farms)"
 145822,programme,UK-DRIVE35-ATF,
 145824,programme,UK-DRIVE35-ATF,
+145853,programme,UK-UKEF-ENERGY-EXPORTS,
+145930,excluded,,"UKEF support for projects abroad or exports outside these cells (ports, bridges, dams, construction equipment, foreign solar and wind farms)"
 145938,programme,UK-UKEF-ENERGY-EXPORTS,
 146887,programme,UK-ADCVD-SOLAR-BATTERY-INPUTS,
 146890,programme,UK-DRIVE35-ATF,
+146891,programme,UK-DRIVE35-ATF,
 146894,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (steel ropes, aluminium extrusions, biodiesel, hot-rolled steel, e-bikes)"
 146896,excluded,,"Trade remedy on a product outside the 11 technologies sharing HS codes (steel ropes, aluminium extrusions, biodiesel, hot-rolled steel, e-bikes)"
-147945,programme,UK-ADCVD-SOLAR-BATTERY-INPUTS,
-147948,programme,UK-ADCVD-SOLAR-BATTERY-INPUTS,
+148253,programme,UK-UKEF-ENERGY-EXPORTS,
 148257,excluded,,"Not one of the 11 technologies (maritime, agri-tech, self-driving, chips, aero-engines, marine energy, emergency vehicles, construction equipment, rail, venture capital)"
 148524,programme,UK-DRIVE35-ATF,
 148664,programme,UK-UKEF-ENERGY-EXPORTS,
 148666,excluded,,"Not one of the 11 technologies (maritime, agri-tech, self-driving, chips, aero-engines, marine energy, emergency vehicles, construction equipment, rail, venture capital)"
+148678,excluded,,"UKEF support for projects abroad or exports outside these cells (ports, bridges, dams, construction equipment, foreign solar and wind farms)"
+148680,excluded,,"UKEF support for projects abroad or exports outside these cells (ports, bridges, dams, construction equipment, foreign solar and wind farms)"
 148690,excluded,,UKEF support for a UK developer's projects abroad; outward investment
+148693,programme,UK-UKEF-ENERGY-EXPORTS,
 148727,programme,UK-DRIVE35-ATF,
 149022,programme,UK-UKEF-AUTO,
 149541,programme,UK-UKEF-AUTO,
@@ -91,9 +104,12 @@ entry_id,decision,record_id,reason
 153454,programme,UK-WIND-GRID-MFG,
 153467,excluded,,"Not one of the 11 technologies (maritime, agri-tech, self-driving, chips, aero-engines, marine energy, emergency vehicles, construction equipment, rail, venture capital)"
 153468,excluded,,"Not one of the 11 technologies (maritime, agri-tech, self-driving, chips, aero-engines, marine energy, emergency vehicles, construction equipment, rail, venture capital)"
+154116,excluded,,"UKEF support for projects abroad or exports outside these cells (ports, bridges, dams, construction equipment, foreign solar and wind farms)"
 154136,excluded,,"Not one of the 11 technologies (maritime, agri-tech, self-driving, chips, aero-engines, marine energy, emergency vehicles, construction equipment, rail, venture capital)"
 154137,excluded,,"Not one of the 11 technologies (maritime, agri-tech, self-driving, chips, aero-engines, marine energy, emergency vehicles, construction equipment, rail, venture capital)"
 155707,excluded,,"Not one of the 11 technologies (maritime, agri-tech, self-driving, chips, aero-engines, marine energy, emergency vehicles, construction equipment, rail, venture capital)"
 155729,programme,UK-SMR-PROGRAMME,
 159070,programme,UK-LDES,
 159976,programme,UK-NATIONAL-WEALTH-FUND,
+160489,excluded,,"Outside these cells (engine oils, wafer fab, aviation fuel, materials R&D, retail energy supplier bailout)"
+161823,excluded,,"Outside these cells (engine oils, wafer fab, aviation fuel, materials R&D, retail energy supplier bailout)"

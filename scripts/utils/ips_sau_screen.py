@@ -18,6 +18,11 @@ nipo.excl("Investment vehicle for mining assets abroad (Manara Minerals); financ
 nipo.excl("General import licensing or customs increase; not targeted", [81370, 140872])
 nipo.excl("Trade finance for commodity-trader purchases; not these cells", [140557, 129084])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("SAU-LOCALISATION-AGREEMENTS", [162516, 162517, 162533])
+nipo.fold("SAU-SIDF", [162544])
+nipo.excl("Naval shipbuilding localisation; not these cells", [73325])
+
 pams = Screen()
 pams.fold("SAU-NREP", [6326, 6703])
 pams.fold("SAU-EVIQ", [10434])
