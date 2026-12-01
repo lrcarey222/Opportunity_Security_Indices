@@ -4,7 +4,7 @@
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of Korea's capability, not the technology), confidence, rationale, objectives from the AIB strategic choice (`strategic_position_tbl`). Where Korea has no domestic production (minerals, oil, gas, coal), the capability is overseas equity and offtake and is called mature. |
 | `records.yml` | 37 policy records from GTA NIPO, IEA PAMS and statute (4 added 2026-11-26 after the competitiveness-gap review) ("verify" marks facts not in the repo's evidence). |
-| `nipo_screen.csv` | All 58 Korea NIPO measures linked to these cells: 30 folded, 28 excluded (finance for plants abroad including the 2025 US investment fund, semiconductors, general tariff changes). |
+| `nipo_screen.csv` | All 80 Korea NIPO measures linked to these cells (December 2026 extract): 30 folded, 50 excluded (finance for plants abroad including the 2025 US investment fund, semiconductors, general tariff changes). |
 | `pams_screen.csv` | All 83 IEA PAMS candidates: 33 folded, 50 excluded (strategies, FTAs, efficiency measures, ended programmes). |
 
 Rebuild the screens (extract with `OPSI_IPS_ISO3=KOR` / `OPSI_IPS_PAMS_COUNTRY=Korea` and the 11-technology `OPSI_IPS_TECHS`; see

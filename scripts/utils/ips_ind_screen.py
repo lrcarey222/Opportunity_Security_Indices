@@ -42,6 +42,23 @@ nipo.excl("Not one of the 11 technologies or a general measure (biofuels, input-
           "monitoring, general export incentives, line of credit abroad)", [103829, 103828, 134758, 133649, 133648, 100442, 16882, 153704, 84167, 133161,
           133164, 102030])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("IND-ADCVD-CLEAN-TECH-INPUTS", [18292])
+nipo.fold("IND-BATTERY-WASTE-RULES", [162511])
+nipo.fold("IND-BESS-VGF", [162302, 162303, 122820])
+nipo.fold("IND-NCMM", [162301, 148937, 148938])
+nipo.fold("IND-PM-EDRIVE", [161573, 161575])
+nipo.fold("IND-LOCAL-CONTENT-POWER", [160903, 161963, 162009, 148636, 156161, 162028, 161609, 155619, 141407, 152337, 159205, 161567, 148434, 148632,
+                                      161946, 161947])
+nipo.fold("IND-ADCVD-MET-COKE", [122836])
+nipo.excl("Budget allocation entry; its schemes are recorded separately", [117018, 138060, 129853, 135507, 143125])
+nipo.excl("Refined-fuel export duty, domestic-sale rule, fuel price compensation or petroleum customs change; fiscal or price measures",
+          [162857, 162860, 104809, 109569, 156221, 62522, 63227, 111582])
+nipo.excl("Line of credit to another country or finance abroad", [101201, 103388, 101200, 103386, 104247])
+nipo.excl("Railway, defence, shipbuilding, hydropower, water, road, space or diesel-supply procurement; not these cells",
+          [149530, 149531, 149532, 149534, 149535, 161622, 161580, 161725, 161420, 161695, 131810, 161918, 161902, 131436, 161241, 162003, 159545, 161765])
+nipo.excl("Oil-sector procurement preference for casing pipe (verify; no oil-equipment record)", [160853])
+
 pams = Screen()
 pams.fold("IND-PM-EDRIVE", [10886, 4562, 6132, 5919])
 pams.fold("IND-SIGHT-ELECTROLYSER", [11760, 11794])

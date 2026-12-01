@@ -592,7 +592,7 @@ records:
     policy_name: "KEXIM and K-Sure export finance for Korean-made energy goods: LNG carriers and offshore plant, power equipment (K-Grid MOU), nuclear, batteries and overseas projects using Korean suppliers"
     source_database: gta_nipo
     source_ids: ["IEA PAMS 8612", "GTA NIPO"]
-    nipo_ids: [146464, 121947, 121950, 138314, 137470, 137471, 137472, 154309, 156265, 99672, 158882, 117563]
+    nipo_ids: [117563, 121947, 121950, 137470, 137471, 137472, 138314, 146464, 154309, 156265, 156807, 158882]
     status: in_force
     instrument_type_raw: "Export credit, guarantees and project finance"
     instrument_archetype: export_finance_promotion

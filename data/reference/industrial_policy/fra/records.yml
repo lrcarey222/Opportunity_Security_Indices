@@ -37,7 +37,6 @@ records:
     policy_name: "EU AD/CVD on solar glass from China"
     source_database: gta_nipo
     source_ids: ["EU trade defence"]
-    eu_nipo_ids: [16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147]
     status: in_force
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
@@ -83,7 +82,7 @@ records:
     policy_name: "EU anti-dumping duty on grain-oriented electrical steel (China, Japan, Korea, Russia, US)"
     source_database: gta_nipo
     source_ids: ["EU trade defence"]
-    eu_nipo_ids: [18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927]
+    eu_nipo_ids: [18927, 154058]
     status: in_force
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
@@ -154,7 +153,7 @@ records:
     policy_name: "EU AD/CVD on aluminium foil and converter foil from China (battery foil among the products)"
     source_database: gta_nipo
     source_ids: ["EU trade defence"]
-    eu_nipo_ids: [16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008]
+    eu_nipo_ids: [16170, 19389, 80771, 82299, 83403, 99006, 99008]
     status: in_force
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
@@ -663,7 +662,7 @@ records:
     source_database: gta_nipo
     source_ids: ["European Investment Bank"]
     nipo_ids: [109897, 116109, 129544, 129550, 134783, 143730, 151841]
-    eu_nipo_ids: [139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752]
+    eu_nipo_ids: [139598, 139599, 150471, 151940, 151942, 158752, 160496]
     eu_pams_ids: [6315, 11420, 11438]
     status: in_force
     instrument_type_raw: "concessional loan"
@@ -1065,7 +1064,7 @@ records:
     policy_name: "France 2030 innovative and small reactors (Nuward R&D EUR 300m; calls for advanced reactor projects)"
     source_database: gta_nipo
     source_ids: ["France 2030"]
-    nipo_ids: [136037]
+    nipo_ids: [114545, 136037]
     status: in_force
     instrument_type_raw: "demonstration funding"
     instrument_archetype: demonstration_funding
@@ -1157,6 +1156,7 @@ records:
     policy_name: "Critical metals call for projects and the strategic critical-metals investment fund (EUR 500m state anchor, InfraVia)"
     source_database: iea_pams
     source_ids: ["France 2030"]
+    nipo_ids: [157624, 157628]
     status: in_force
     instrument_type_raw: "public equity"
     instrument_archetype: public_equity
@@ -1181,6 +1181,7 @@ records:
     policy_name: "Foreign investment screening extended to renewable-energy storage and other sensitive technologies"
     source_database: iea_pams
     source_ids: ["Code monétaire et financier R151-3"]
+    nipo_ids: [101360]
     status: in_force
     instrument_type_raw: "export investment controls"
     instrument_archetype: export_investment_controls
@@ -1194,5 +1195,78 @@ records:
       legal_form: {value: regulation, confidence: high, source: "Code monétaire et financier R151-3"}
       coverage_band: {value: market_wide, confidence: medium, source: "Code monétaire et financier R151-3"}
       owner: {value: "DG Trésor", confidence: high, source: "Code monétaire et financier R151-3"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-ORANO-STATE
+    country: FRA
+    policy_name: "State ownership and capital increases of Orano (EUR 300m subscribed, 2025) for enrichment and fuel-cycle expansion (Georges Besse II extension)"
+    source_database: gta_nipo
+    source_ids: ["Orano capital increase"]
+    nipo_ids: [144542]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security, competitiveness]
+    financial_value_usd: 3.25e+8
+    mappings:
+      - {tech: Nuclear, stage: Refining, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Recovery, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Orano capital increase"}
+      targeted_constraints: {value: [high_capital_cost, import_dependence], confidence: high, source: "Orano capital increase"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Orano capital increase"}
+      coverage_band: {value: majority, confidence: medium, source: "Orano capital increase"}
+      owner: {value: "APE (French state)", confidence: high, source: "Orano capital increase"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-CAPACITY-MECHANISM
+    country: FRA
+    policy_name: "Reformed electricity capacity mechanism (EUR 20bn, state aid approved 2026): central capacity auctions open to storage and flexible plants"
+    source_database: gta_nipo
+    source_ids: ["Capacity mechanism reform (verify)"]
+    nipo_ids: [151573]
+    announcement_date: 2026-01-01
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [security, deployment]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Capacity mechanism reform (verify)"}
+      targeted_constraints: {value: [market_design, price_volatility_forward_markets], confidence: high, source: "Capacity mechanism reform (verify)"}
+      legal_form: {value: regulation, confidence: high, source: "Capacity mechanism reform (verify)"}
+      duration_years: {value: 10, confidence: medium, source: "Capacity mechanism reform (verify)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Capacity mechanism reform (verify)"}
+      owner: {value: "RTE / CRE", confidence: high, source: "Capacity mechanism reform (verify)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-NICKEL-NEW-CALEDONIA
+    country: FRA
+    policy_name: "State loans to Societe Le Nickel and the New Caledonia nickel rescue"
+    source_database: gta_nipo
+    source_ids: ["State loan to SLN"]
+    nipo_ids: [119456]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [security]
+    financial_value_usd: 4.29e+7
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "State loan to SLN"}
+      targeted_constraints: {value: [high_capital_cost, price_volatility_forward_markets], confidence: high, source: "State loan to SLN"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "State loan to SLN"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "State loan to SLN"}
+      owner: {value: "French state", confidence: high, source: "State loan to SLN"}
+      implementation_capacity: {value: thin, confidence: low, source: "State loan to SLN", evidence: "Several New Caledonia smelters closed in 2024 (verify)."}
     spillovers: []
     record_status: pilot_unreviewed

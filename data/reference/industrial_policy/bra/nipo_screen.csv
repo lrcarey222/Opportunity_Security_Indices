@@ -1,16 +1,21 @@
 entry_id,decision,record_id,reason
+13591,excluded,,"Outside these cells or general (auto glass, auto parts, tankers, offshore and fleet vessels, aviation fuel, biomethane, farm machinery, semiconductors, a terminated ferrite-magnet duty)"
 14215,programme,BRA-ADCVD-GRID-INPUTS,
+15350,excluded,,"Outside these cells or general (auto glass, auto parts, tankers, offshore and fleet vessels, aviation fuel, biomethane, farm machinery, semiconductors, a terminated ferrite-magnet duty)"
 15532,programme,BRA-ADCVD-PIPES,
 15643,programme,BRA-ADCVD-PIPES,
 16380,excluded,,General public-procurement margin of preference; not targeted
 16586,programme,BRA-ADCVD-PIPES,
 17131,excluded,,"Tariff change on steel, chemicals or other products sharing HS codes; not targeted at these technologies"
+17830,excluded,,"Outside these cells or general (auto glass, auto parts, tankers, offshore and fleet vessels, aviation fuel, biomethane, farm machinery, semiconductors, a terminated ferrite-magnet duty)"
 17868,excluded,,"Tariff change on steel, chemicals or other products sharing HS codes; not targeted at these technologies"
 18084,programme,BRA-ADCVD-PIPES,
 19026,excluded,,"Tariff change on steel, chemicals or other products sharing HS codes; not targeted at these technologies"
 19082,programme,BRA-BNDES-RENEWABLES-LC,
 19896,programme,BRA-TARIFFS-CLEANTECH,
 20088,programme,BRA-BNDES-RENEWABLES-LC,
+58872,programme,BRA-REPETRO,
+60238,programme,BRA-PETROBRAS-STATE,
 62195,excluded,,"Tariff change on steel, chemicals or other products sharing HS codes; not targeted at these technologies"
 62423,programme,BRA-ADCVD-GRID-INPUTS,
 69147,excluded,,"Tariff change on steel, chemicals or other products sharing HS codes; not targeted at these technologies"
@@ -18,6 +23,7 @@ entry_id,decision,record_id,reason
 69287,programme,BRA-BNDES-RENEWABLES-LC,
 69385,programme,BRA-BNDES-RENEWABLES-LC,
 69387,programme,BRA-BNDES-RENEWABLES-LC,
+69665,programme,BRA-REPETRO,
 78250,programme,BRA-BNDES-RENEWABLES-LC,
 78251,programme,BRA-BNDES-RENEWABLES-LC,
 78582,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
@@ -53,6 +59,8 @@ entry_id,decision,record_id,reason
 101043,programme,BRA-BNDES-RENEWABLES-LC,
 101663,programme,BRA-CRITICAL-MINERALS-FINANCE,
 102212,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
+103157,programme,BRA-TARIFFS-CLEANTECH,
+103217,excluded,,"Outside these cells or general (auto glass, auto parts, tankers, offshore and fleet vessels, aviation fuel, biomethane, farm machinery, semiconductors, a terminated ferrite-magnet duty)"
 103291,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 103393,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 104373,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
@@ -80,12 +88,39 @@ entry_id,decision,record_id,reason
 116966,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 117481,excluded,,"Telecom, IT, semiconductor or AI firm finance; not these cells"
 117483,programme,BRA-BNDES-RENEWABLES-LC,
+117484,programme,BRA-BNDES-RENEWABLES-LC,
 118817,programme,BRA-PADIS,
 120253,programme,BRA-FINEP-ENERGY-INNOVATION,
 120254,programme,BRA-FINEP-ENERGY-INNOVATION,
 120255,excluded,,"Telecom, IT, semiconductor or AI firm finance; not these cells"
 121522,programme,BRA-TARIFFS-CLEANTECH,
 121523,programme,BRA-TARIFFS-CLEANTECH,
+123318,excluded,,"Loans to power-market accounts, traders or unidentified holdings (CCEE, EDP Trading, Rdve); not cell instruments"
+123319,excluded,,"Loans to power-market accounts, traders or unidentified holdings (CCEE, EDP Trading, Rdve); not cell instruments"
+128652,programme,BRA-BNDES-RENEWABLES-LC,
+128654,programme,BRA-BNDES-RENEWABLES-LC,
+128656,programme,BRA-BNDES-RENEWABLES-LC,
+128658,programme,BRA-BNDES-RENEWABLES-LC,
+128660,programme,BRA-BNDES-RENEWABLES-LC,
+128662,programme,BRA-BNDES-RENEWABLES-LC,
+128664,programme,BRA-BNDES-RENEWABLES-LC,
+128666,programme,BRA-BNDES-RENEWABLES-LC,
+128668,programme,BRA-BNDES-RENEWABLES-LC,
+128670,programme,BRA-BNDES-RENEWABLES-LC,
+128672,programme,BRA-BNDES-RENEWABLES-LC,
+128674,programme,BRA-BNDES-RENEWABLES-LC,
+128704,excluded,,"Loans to power-market accounts, traders or unidentified holdings (CCEE, EDP Trading, Rdve); not cell instruments"
+128706,programme,BRA-BNDES-RENEWABLES-LC,
+128708,programme,BRA-BNDES-RENEWABLES-LC,
+128714,programme,BRA-BNDES-RENEWABLES-LC,
+128716,programme,BRA-BNDES-RENEWABLES-LC,
+128718,programme,BRA-BNDES-RENEWABLES-LC,
+128720,programme,BRA-BNDES-RENEWABLES-LC,
+128738,programme,BRA-TRANSMISSION-AUCTIONS,
+128754,programme,BRA-TRANSMISSION-AUCTIONS,
+128758,programme,BRA-TRANSMISSION-AUCTIONS,
+128830,programme,BRA-BNDES-RENEWABLES-LC,
+129014,programme,BRA-BNDES-RENEWABLES-LC,
 129185,excluded,,"Tariff change on steel, chemicals or other products sharing HS codes; not targeted at these technologies"
 131186,programme,BRA-FINEP-ENERGY-INNOVATION,
 131187,programme,BRA-FINEP-ENERGY-INNOVATION,
@@ -100,6 +135,7 @@ entry_id,decision,record_id,reason
 134149,excluded,,"Telecom, IT, semiconductor or AI firm finance; not these cells"
 134518,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 136449,programme,BRA-EBUS-PROCUREMENT,
+136778,excluded,,"Outside these cells or general (auto glass, auto parts, tankers, offshore and fleet vessels, aviation fuel, biomethane, farm machinery, semiconductors, a terminated ferrite-magnet duty)"
 136925,programme,BRA-CRITICAL-MINERALS-FINANCE,
 137415,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 137444,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
@@ -113,11 +149,13 @@ entry_id,decision,record_id,reason
 139830,excluded,,"Firm finance outside these cells (steel, holding company, e-bikes, motorcycles, airlines, used-oil re-refining, biofuels centre, digital transformation, diesel bus exports)"
 140433,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 140441,programme,BRA-MOVER,
+140665,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 140878,programme,BRA-TARIFFS-CLEANTECH,
 141158,programme,BRA-EBUS-PROCUREMENT,
 141203,programme,BRA-EBUS-PROCUREMENT,
 141437,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 142259,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
+142884,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 143465,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 143472,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 143476,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
@@ -132,6 +170,7 @@ entry_id,decision,record_id,reason
 146556,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 146559,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 146600,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
+146811,programme,BRA-TARIFFS-CLEANTECH,
 147832,excluded,,"Firm finance outside these cells (steel, holding company, e-bikes, motorcycles, airlines, used-oil re-refining, biofuels centre, digital transformation, diesel bus exports)"
 147936,programme,BRA-MOVER,
 147939,programme,BRA-MOVER,
@@ -148,6 +187,7 @@ entry_id,decision,record_id,reason
 150841,programme,BRA-CRITICAL-MINERALS-FINANCE,
 150851,excluded,,"Firm finance outside these cells (steel, holding company, e-bikes, motorcycles, airlines, used-oil re-refining, biofuels centre, digital transformation, diesel bus exports)"
 151025,excluded,,"Firm finance outside these cells (steel, holding company, e-bikes, motorcycles, airlines, used-oil re-refining, biofuels centre, digital transformation, diesel bus exports)"
+151027,excluded,,"Outside these cells or general (auto glass, auto parts, tankers, offshore and fleet vessels, aviation fuel, biomethane, farm machinery, semiconductors, a terminated ferrite-magnet duty)"
 151209,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 151642,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 151675,excluded,,"Firm finance outside these cells (steel, holding company, e-bikes, motorcycles, airlines, used-oil re-refining, biofuels centre, digital transformation, diesel bus exports)"
@@ -156,6 +196,8 @@ entry_id,decision,record_id,reason
 152523,programme,BRA-BNDES-BATTERY-MFG,
 153106,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
 153189,excluded,,"Tariff change on steel, chemicals or other products sharing HS codes; not targeted at these technologies"
+153529,excluded,,"Outside these cells or general (auto glass, auto parts, tankers, offshore and fleet vessels, aviation fuel, biomethane, farm machinery, semiconductors, a terminated ferrite-magnet duty)"
+153535,excluded,,Export tax on crude and diesel; a fiscal measure working against the cell
 153600,excluded,,"Tariff change on steel, chemicals or other products sharing HS codes; not targeted at these technologies"
 153725,programme,BRA-BNDES-BATTERY-MFG,
 153920,excluded,,"Firm finance outside these cells (steel, holding company, e-bikes, motorcycles, airlines, used-oil re-refining, biofuels centre, digital transformation, diesel bus exports)"
@@ -171,3 +213,10 @@ entry_id,decision,record_id,reason
 158848,excluded,,"Firm finance outside these cells (steel, holding company, e-bikes, motorcycles, airlines, used-oil re-refining, biofuels centre, digital transformation, diesel bus exports)"
 158962,excluded,,"Telecom, IT, semiconductor or AI firm finance; not these cells"
 159798,programme,BRA-CRITICAL-MINERALS-FINANCE,
+160366,excluded,,"Outside these cells or general (auto glass, auto parts, tankers, offshore and fleet vessels, aviation fuel, biomethane, farm machinery, semiconductors, a terminated ferrite-magnet duty)"
+160984,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
+160999,excluded,,"General tariff mechanism (ex-tarifario lists, auto parts not made locally, capital goods, IT and telecom goods) lowering duties on goods not produced in Brazil; not targeted at these technologies"
+161215,excluded,,"Outside these cells or general (auto glass, auto parts, tankers, offshore and fleet vessels, aviation fuel, biomethane, farm machinery, semiconductors, a terminated ferrite-magnet duty)"
+161311,programme,BRA-MOVER,
+162178,excluded,,"Outside these cells or general (auto glass, auto parts, tankers, offshore and fleet vessels, aviation fuel, biomethane, farm machinery, semiconductors, a terminated ferrite-magnet duty)"
+162271,excluded,,"Outside these cells or general (auto glass, auto parts, tankers, offshore and fleet vessels, aviation fuel, biomethane, farm machinery, semiconductors, a terminated ferrite-magnet duty)"

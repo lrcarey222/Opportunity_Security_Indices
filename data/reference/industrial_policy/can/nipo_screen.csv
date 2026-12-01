@@ -32,12 +32,13 @@ entry_id,decision,record_id,reason
 103091,programme,CAN-SIF-EV-SUPPLY-CHAIN,
 103096,programme,CAN-SIF-EV-SUPPLY-CHAIN,
 103097,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+103208,programme,CAN-SMR-SUPPORT,
 107060,programme,CAN-SIF-EV-SUPPLY-CHAIN,
 107061,programme,CAN-SIF-EV-SUPPLY-CHAIN,
 108694,programme,CAN-CLEANBC-INDUSTRY-FUND,
 109937,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+111594,excluded,,"Investment screening, divestment or dissolution order; not a support instrument"
 112539,programme,CAN-SIF-EV-SUPPLY-CHAIN,
-112866,programme,CAN-EDC-OIL-GAS,
 112943,programme,CAN-EDC-OIL-GAS,
 112952,programme,CAN-PIPELINE-SUPPORT,
 112980,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
@@ -46,20 +47,22 @@ entry_id,decision,record_id,reason
 113038,programme,CAN-EDC-OIL-GAS,
 113047,programme,CAN-EDC-OIL-GAS,
 113271,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+113310,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
+113424,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 113428,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
-113430,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+113474,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 113515,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
-113531,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
 113548,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
 113551,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
-113630,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+113568,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
+113612,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 113695,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
-113706,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
 114388,programme,CAN-SIF-EV-SUPPLY-CHAIN,
 117746,programme,CAN-ADCVD-WIND-TOWERS,
 119955,programme,CAN-BATTERY-PRODUCTION-SUBSIDIES,
 119957,programme,CAN-BATTERY-PRODUCTION-SUBSIDIES,
 120315,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+120508,excluded,,"Outside these cells (shipbuilding and shipyards, renewable fuels, quantum, broadcast video, oil-sands tailings remediation, provincial climate fund)"
 120516,programme,CAN-QUEBEC-BATTERY-MINERALS,
 120529,programme,CAN-ALUMINIUM-SUPPORT,
 121322,programme,CAN-BATTERY-PRODUCTION-SUBSIDIES,
@@ -73,10 +76,12 @@ entry_id,decision,record_id,reason
 122447,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
 122453,programme,CAN-EDC-OIL-GAS,
 122456,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122474,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 122478,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
 122488,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
 122489,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
 122490,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+122491,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 122493,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
 122498,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
 122511,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
@@ -93,6 +98,7 @@ entry_id,decision,record_id,reason
 122556,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
 122559,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
 122563,excluded,,"EDC finance for Canadian investors' assets abroad or foreign export deals; supports outward investment, not the domestic cell"
+123126,programme,CAN-NUCLEAR-EXPORT-FINANCE,
 129122,excluded,,Northvolt filed for bankruptcy (2025) and the Quebec plant was abandoned; Umicore paused its Ontario plant (2024); Lion Electric entered insolvency (2024) (verify)
 129125,excluded,,Northvolt filed for bankruptcy (2025) and the Quebec plant was abandoned; Umicore paused its Ontario plant (2024); Lion Electric entered insolvency (2024) (verify)
 129126,excluded,,Northvolt filed for bankruptcy (2025) and the Quebec plant was abandoned; Umicore paused its Ontario plant (2024); Lion Electric entered insolvency (2024) (verify)
@@ -103,9 +109,13 @@ entry_id,decision,record_id,reason
 129746,programme,CAN-PROVINCIAL-H2,
 130323,programme,CAN-BATTERY-PRODUCTION-SUBSIDIES,
 130325,programme,CAN-BATTERY-PRODUCTION-SUBSIDIES,
+131502,programme,CAN-CIB,
+133709,excluded,,"Outside these cells (shipbuilding and shipyards, renewable fuels, quantum, broadcast video, oil-sands tailings remediation, provincial climate fund)"
 134132,programme,CAN-SIF-EV-SUPPLY-CHAIN,
 134173,programme,CAN-CLEANBC-INDUSTRY-FUND,
 134251,programme,CAN-CLEANBC-INDUSTRY-FUND,
+136476,excluded,,"Outside these cells (shipbuilding and shipyards, renewable fuels, quantum, broadcast video, oil-sands tailings remediation, provincial climate fund)"
+136768,excluded,,"Investment screening, divestment or dissolution order; not a support instrument"
 138266,excluded,,Investment-review conditions on one acquisition (Glencore-Teck coal)
 138267,excluded,,Investment-review conditions on one acquisition (Glencore-Teck coal)
 138380,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
@@ -123,21 +133,32 @@ entry_id,decision,record_id,reason
 143574,programme,CAN-CRITICAL-MINERALS-PROGRAMS,
 143673,programme,CAN-CRITICAL-MINERALS-PROGRAMS,
 143732,excluded,,Naval and coast-guard shipbuilding procurement
+143751,excluded,,"Investment screening, divestment or dissolution order; not a support instrument"
+144069,programme,CAN-LNG-SUPPORT,
+144315,excluded,,"Retaliatory tariff on US automobiles; trade dispute, not a cell instrument"
 144816,programme,CAN-ADCVD-WIND-TOWERS,
+145096,programme,CAN-CANADA-GROWTH-FUND,
+145097,programme,CAN-CANADA-GROWTH-FUND,
 145152,programme,CAN-CANADA-GROWTH-FUND,
 145270,programme,CAN-CANADA-GROWTH-FUND,
 145924,programme,CAN-ADCVD-SILICON-METAL,
+146127,excluded,,"Outside these cells (shipbuilding and shipyards, renewable fuels, quantum, broadcast video, oil-sands tailings remediation, provincial climate fund)"
 146363,programme,CAN-CIB,
+147904,excluded,,"Outside these cells (shipbuilding and shipyards, renewable fuels, quantum, broadcast video, oil-sands tailings remediation, provincial climate fund)"
+147905,excluded,,"Outside these cells (shipbuilding and shipyards, renewable fuels, quantum, broadcast video, oil-sands tailings remediation, provincial climate fund)"
 148064,programme,CAN-LNG-SUPPORT,
 148808,programme,CAN-CLEANBC-INDUSTRY-FUND,
 148809,programme,CAN-CLEANBC-INDUSTRY-FUND,
 148810,programme,CAN-CLEANBC-INDUSTRY-FUND,
 148811,programme,CAN-CLEANBC-INDUSTRY-FUND,
+149192,excluded,,"Outside these cells (shipbuilding and shipyards, renewable fuels, quantum, broadcast video, oil-sands tailings remediation, provincial climate fund)"
 149263,programme,CAN-SIF-EV-SUPPLY-CHAIN,
 149637,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+150001,excluded,,"Outside these cells (shipbuilding and shipyards, renewable fuels, quantum, broadcast video, oil-sands tailings remediation, provincial climate fund)"
 150040,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
 150111,programme,CAN-AUTO-REMISSION,
 150112,programme,CAN-AUTO-REMISSION,
+150340,programme,CAN-CRITICAL-MINERALS-PROGRAMS,
 150342,programme,CAN-CRITICAL-MINERALS-PROGRAMS,
 151094,programme,CAN-METHANE,
 152023,programme,CAN-CANADA-GROWTH-FUND,
@@ -163,3 +184,11 @@ entry_id,decision,record_id,reason
 157782,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
 158098,programme,CAN-SIF-EV-SUPPLY-CHAIN,
 158971,excluded,,"Not one of the 11 technologies (aerospace, robotics, semiconductors and photonics, windows, renewable diesel, synthetic fuels, renewable natural gas, petrochemicals, carbon capture)"
+159352,excluded,,"Outside these cells (shipbuilding and shipyards, renewable fuels, quantum, broadcast video, oil-sands tailings remediation, provincial climate fund)"
+159718,excluded,,"Outside these cells (shipbuilding and shipyards, renewable fuels, quantum, broadcast video, oil-sands tailings remediation, provincial climate fund)"
+161352,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+161726,programme,CAN-ALUMINIUM-SUPPORT,
+161727,programme,CAN-ALUMINIUM-SUPPORT,
+162686,programme,CAN-LNG-SUPPORT,
+162687,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+162688,programme,CAN-SIF-EV-SUPPLY-CHAIN,

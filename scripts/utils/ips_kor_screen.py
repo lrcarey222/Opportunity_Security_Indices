@@ -32,6 +32,12 @@ nipo.excl("General tariff schedule or rate change; not a targeted measure", [152
 nipo.excl("Tax relief on imported fuels; consumer price relief, not a cell instrument", [19108])
 nipo.excl("Purpose not specific to a cell (industrial carbon-reduction R&D; carbon-neutral transition loan to an energy holding company)", [119418, 108872])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("KOR-EXPORT-FINANCE", [156807])
+nipo.excl("Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded", [161827, 158742, 156862, 151066, 116387, 113927, 117564, 148069, 153894, 153895])
+nipo.excl("Semiconductor, AI, shipbuilding or aviation-fuel measure; not these cells", [152386, 161643, 138036, 155469, 160185, 148157, 148217])
+nipo.excl("General tariff, consumer fuel-price compensation or regional SME guarantee; not a targeted measure", [158045, 151928, 15349, 108451, 107175])
+
 pams = Screen()
 pams.fold("KOR-BATTERY-POLICY-FINANCE", [10629])
 pams.fold("KOR-MINERALS-SUPPLY", [8325, 6692])

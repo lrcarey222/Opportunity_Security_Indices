@@ -19,6 +19,12 @@ nipo.excl("Motorcycle, bus or car programme not specific to EVs", [20708, 15364,
 nipo.excl("Product outside the 11 technologies sharing HS codes (electrical connection terminals)", [17097])
 nipo.excl("Old or general measure (public procurement of fuels, shipping credit line)", [17705, 99954])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("ARG-RIGI", [145828, 138391, 145006, 144085, 161658, 161097, 161899, 156248, 154290, 149107, 156081, 158213, 159201, 158053, 162676])
+nipo.fold("ARG-ADCVD-TRANSFORMERS", [19573, 16768])
+nipo.excl("Outside these cells, terminated or old (single-phase motors, boilers, Pan American export tax break 2010s)", [15737, 145928, 19907])
+nipo.excl("Credit lines of the previous government (CreaAr, SME export and import-substitution lines)", [121687, 104359])
+
 pams = Screen()
 pams.fold("ARG-RENEWABLES-LAW", [2513])
 pams.fold("ARG-DISTRIBUTED-GENERATION", [6159, 8055])

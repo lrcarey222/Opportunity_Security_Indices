@@ -15,6 +15,13 @@ nipo.excl("Trade licensing or prior-authorisation regime for monitoring (hydroca
           [62067, 58672, 14697, 14696, 60411])
 nipo.excl("2013-14 electricity opening, superseded by the 2025 electricity laws", [12262])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("MEX-PEMEX-STATE", [100893, 121670, 138586, 121919, 71938])
+nipo.fold("MEX-LITHIUM-NATIONALISATION", [129259, 102181, 116546])
+nipo.excl("Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded", [102166])
+nipo.excl("Trade authorisation, import monitoring, IMMEX rule or consumer fuel subsidy; not a support instrument", [60414, 60412, 154202, 61666, 162948])
+nipo.excl("Undisclosed borrower or landfill biogas; not these cells", [121690, 121943])
+
 pams = Screen()
 pams.fold("MEX-EV-INCENTIVES", [11101, 1842, 4254, 4255, 1917])
 pams.fold("MEX-ELECTRICITY-LAW-2025", [12306])

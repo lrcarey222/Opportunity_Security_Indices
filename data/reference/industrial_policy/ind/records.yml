@@ -39,7 +39,7 @@ records:
     policy_name: "Local content in the power sector: ALMM lists for modules (cells from 2026), DCR in government schemes, RLMM for wind, Make-in-India public procurement preference and 2020 limits on Chinese power equipment"
     source_database: gta_nipo
     source_ids: ["ALMM Order 2019; PPP-MII Order 2017"]
-    nipo_ids: [13891, 14836, 20633, 20634, 55798, 55816, 77961, 98949, 141298, 141408, 148433, 149839, 154237, 155984, 156072, 159186]
+    nipo_ids: [13891, 14836, 20633, 20634, 55798, 55816, 77961, 98949, 141298, 141407, 141408, 148433, 148434, 148632, 148636, 149839, 152337, 154237, 155619, 155984, 156072, 156161, 159186, 159205, 160903, 161567, 161609, 161946, 161947, 161963, 162009, 162028]
     status: in_force
     instrument_type_raw: "domestic content rule"
     instrument_archetype: domestic_content_rule
@@ -69,7 +69,7 @@ records:
     policy_name: "Basic customs duty on solar cells (25%) and modules (40%) from 2022, withdrawn project concessions, and duties on transformer parts"
     source_database: gta_nipo
     source_ids: ["Customs Tariff Act"]
-    nipo_ids: [100450, 111245, 120932, 152384]
+    nipo_ids: [100450, 111245, 152384]
     announcement_date: 2022-04-01
     status: in_force
     instrument_type_raw: "import tariff or restriction"
@@ -216,7 +216,7 @@ records:
     policy_name: "PM E-DRIVE (INR 10,900 crore, 2024-26) after FAME I and II: purchase incentives for EV two- and three-wheelers, buses and trucks, charging, and PM e-Bus procurement with local-content rules"
     source_database: gta_nipo
     source_ids: ["PM E-DRIVE"]
-    nipo_ids: [119741]
+    nipo_ids: [119741, 161573, 161575]
     announcement_date: 2024-10-01
     status: in_force
     instrument_type_raw: "capital grant"
@@ -332,7 +332,7 @@ records:
     policy_name: "Trade remedies on clean-tech inputs: aluminium foil and flat-rolled products, solar frames, CRNO electrical steel, ferrite cores, wind castings, copper and aluminium wire"
     source_database: gta_nipo
     source_ids: ["DGTR"]
-    nipo_ids: [19407, 63099, 79949, 80494, 81281, 121000, 129466, 140280, 144947]
+    nipo_ids: [18292, 19407, 63099, 79949, 80494, 81281, 121000, 129466, 140280, 144947]
     status: in_force
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
@@ -381,7 +381,7 @@ records:
     policy_name: "Anti-dumping duty on low-ash metallurgical coke"
     source_database: gta_nipo
     source_ids: ["DGTR"]
-    nipo_ids: [13760, 149365]
+    nipo_ids: [13760, 122836, 149365]
     status: in_force
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
@@ -427,6 +427,7 @@ records:
     policy_name: "National Critical Mineral Mission (2025; INR 16,300 crore plus PSU investment): exploration, overseas assets (KABIL), processing parks and recycling incentives"
     source_database: statute
     source_ids: ["National Critical Mineral Mission"]
+    nipo_ids: [148937, 148938, 162301]
     announcement_date: 2025-01-29
     status: in_force
     instrument_type_raw: "public equity"
@@ -638,6 +639,7 @@ records:
     policy_name: "Viability gap funding for battery storage (4,000 MWh 2023; 30 GWh 2025)"
     source_database: iea_pams
     source_ids: ["BESS VGF Scheme"]
+    nipo_ids: [122820, 162302, 162303]
     announcement_date: 2023-09-06
     status: in_force
     instrument_type_raw: "capital grant"
@@ -825,6 +827,7 @@ records:
     policy_name: "Battery Waste Management Rules (2022): extended producer responsibility with recovery and recycled-content targets"
     source_database: iea_pams
     source_ids: ["Battery Waste Management Rules 2022"]
+    nipo_ids: [162511]
     status: in_force
     instrument_type_raw: "circularity mandate"
     instrument_archetype: circularity_mandate

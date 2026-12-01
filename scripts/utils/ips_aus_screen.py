@@ -40,6 +40,22 @@ nipo.excl("Building or structural steel and aluminium products sharing HS codes 
 nipo.excl("Not one of the 11 technologies (quantum computing; renewable diesel)", [153918, 156562])
 nipo.excl("General skilled-migration change; not a cell instrument", [60585])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("AUS-NRFC", [152444, 142408])
+nipo.fold("AUS-REFINERY-PRODUCTION-PAYMENT", [131162, 143213, 143301, 106152])
+nipo.fold("AUS-ARENA-RDD", [152726, 120671])
+nipo.fold("AUS-DRIVING-THE-NATION", [140515, 117610])
+nipo.fold("AUS-BATTERY-BREAKTHROUGH", [156965])
+nipo.fold("AUS-CRITICAL-MINERALS-GRANTS", [120447, 103059, 116043])
+nipo.fold("AUS-CEFC", [151350, 109370, 139233])
+nipo.fold("AUS-CRITICAL-MINERALS-FINANCE", [129774, 102421, 101358, 101372, 141186, 134408, 134409, 138681, 138682, 138683, 115146, 101004])
+nipo.fold("AUS-COPPER-SMELTER-SUPPORT", [149938, 150055])
+nipo.excl("Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded", [153621, 116448])
+nipo.excl("Investment screening or divestment order; not a support instrument", [141555, 141550, 155499, 139738])
+nipo.excl("Outside these cells or not specific (mobile reception, aviation, alternative-fuel and aviation-fuel duties, CEFC property and environmental-services finance)",
+          [152390, 121114, 17848, 16268, 62029, 62362])
+nipo.excl("Transformer duty mostly terminated in the same entry, or an export guarantee whose beneficiary is unclear (verify)", [17996, 146611])
+
 pams = Screen()
 pams.fold("AUS-NVES", [8989])
 pams.fold("AUS-FMIA-INNOVATION-FUND", [11121, 9501])

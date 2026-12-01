@@ -21,6 +21,14 @@ nipo.excl("General tariff change on steel, aluminium, heat exchangers or mixed l
 nipo.excl("Outside these cells or unclear (solar water heaters, pumps and motors, renewable fuels, unidentified automotive loan)", [55769, 60098, 55853,
           149711, 149712])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("ZAF-TARIFFS-CLEANTECH", [160694])
+nipo.fold("ZAF-EPR", [56697])
+nipo.fold("ZAF-BESIPPPP", [145818])
+nipo.fold("ZAF-DESIGNATED-PROCUREMENT", [57122])
+nipo.fold("ZAF-IDC-CRITICAL-MINERALS", [159734])
+nipo.excl("Petroleum import permit or logistics tax allowance; not these cells", [153322, 61518])
+
 pams = Screen()
 pams.fold("ZAF-REIPPPP", [8264])
 pams.fold("ZAF-RENEWABLE-TAX-INCENTIVES", [7902])

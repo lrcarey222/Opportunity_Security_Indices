@@ -44,6 +44,10 @@ def eu_nipo(country):
     s.excl_title("Tariff suspension, tariff-rate quota or general import-duty change; liberalising or general, not support for the cell",
                  r"reduction of import duties|Import restriction changes|tariff-rate quota")
     s.excl_title("EIB fleet-leasing finance; not a cell instrument", r"ALD Pan-European")
+    # December 2026 extract (as of 2026-11-23): entries new to the EU candidates
+    s.fold("EU-ADCVD-ALUMINIUM-FOIL", [80771])
+    s.excl("EIB or EIF general green-transition, venture or infrastructure fund finance; not specific to these cells",
+           [141354, 141289, 139134, 137339, 140490])
     return s
 
 

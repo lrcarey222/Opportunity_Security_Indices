@@ -37,7 +37,6 @@ records:
     policy_name: "EU AD/CVD on solar glass from China"
     source_database: gta_nipo
     source_ids: ["EU trade defence"]
-    eu_nipo_ids: [16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 16836, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147, 17147]
     status: in_force
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
@@ -83,7 +82,7 @@ records:
     policy_name: "EU anti-dumping duty on grain-oriented electrical steel (China, Japan, Korea, Russia, US)"
     source_database: gta_nipo
     source_ids: ["EU trade defence"]
-    eu_nipo_ids: [18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927, 18927]
+    eu_nipo_ids: [18927, 154058]
     status: in_force
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
@@ -154,7 +153,7 @@ records:
     policy_name: "EU AD/CVD on aluminium foil and converter foil from China (battery foil among the products)"
     source_database: gta_nipo
     source_ids: ["EU trade defence"]
-    eu_nipo_ids: [16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 16170, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 19389, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 82299, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 83403, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99006, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008, 99008]
+    eu_nipo_ids: [16170, 19389, 80771, 82299, 83403, 99006, 99008]
     status: in_force
     instrument_type_raw: "trade remedy"
     instrument_archetype: trade_remedy
@@ -389,7 +388,7 @@ records:
     policy_name: "EU Innovation Fund grants to first-of-a-kind projects in Germany (and its battery and hydrogen auctions)"
     source_database: gta_nipo
     source_ids: ["EU Innovation Fund"]
-    eu_nipo_ids: [121451, 121608, 145370, 145412, 145427, 146705, 150800, 154081, 159241, 159342]
+    eu_nipo_ids: [121451, 121607, 121608, 145370, 145403, 145412, 145427, 146705, 150800, 154081, 159241, 159342, 160219]
     eu_pams_ids: [5425, 6682]
     status: in_force
     instrument_type_raw: "foak commercial support"
@@ -663,7 +662,7 @@ records:
     source_database: gta_nipo
     source_ids: ["European Investment Bank"]
     nipo_ids: [109900, 109902, 116083, 116134, 116156, 132052, 140889, 143671]
-    eu_nipo_ids: [139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139598, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 139599, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 150471, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151940, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 151942, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 154849, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752, 158752]
+    eu_nipo_ids: [139598, 139599, 150471, 151940, 151942, 158752, 160496]
     eu_pams_ids: [6315, 11420, 11438]
     status: in_force
     instrument_type_raw: "concessional loan"
@@ -884,6 +883,7 @@ records:
     policy_name: "EV charging programmes (Deutschlandnetz, truck fast-charging network, charging-station ordinance, private charging subsidies)"
     source_database: iea_pams
     source_ids: ["Masterplan Ladeinfrastruktur II"]
+    nipo_ids: [121985]
     status: in_force
     instrument_type_raw: "enabling infrastructure"
     instrument_archetype: enabling_infrastructure
@@ -1195,7 +1195,7 @@ records:
     policy_name: "Euler Hermes export credit guarantees and KfW IPEX financing for German wind turbines, grid equipment and turbines"
     source_database: gta_nipo
     source_ids: ["Euler Hermes / KfW IPEX"]
-    nipo_ids: [100314, 101176, 108162, 111912, 119751, 120374, 121115, 121116, 121117, 121119, 121841, 122824, 122825, 129207, 134512, 134796, 136555, 137265, 138471, 139325, 139443, 139970, 140348, 140349, 141132, 143737, 145502, 146855, 148949, 152584, 152588, 152913, 152915, 157482, 159865, 159871]
+    nipo_ids: [101176, 101825, 108162, 111912, 119751, 120374, 121115, 121116, 121117, 121119, 121841, 122824, 122825, 129207, 134512, 134796, 136554, 136555, 137265, 138471, 139325, 139443, 139970, 140348, 140349, 140435, 141132, 143737, 145502, 146855, 148949, 149947, 149949, 152584, 152588, 152913, 152915, 156873, 157482, 159865, 159871, 161468, 162429]
     status: in_force
     instrument_type_raw: "export finance promotion"
     instrument_archetype: export_finance_promotion
@@ -1302,4 +1302,29 @@ records:
     spillovers:
       - {tech: Nuclear, stage: Deployment, direction: negative, mechanism: "Nuclear power generation is prohibited.", source: analyst}
     analyst_notes: "Recorded for context only; no mappings."
+    record_status: pilot_unreviewed
+
+  - policy_id: DEU-UNIPER-RESCUE
+    country: DEU
+    policy_name: "Uniper rescue: EUR 34.5bn recapitalisation and KfW credit lines (2022) after the loss of Russian gas, with state majority ownership"
+    source_database: gta_nipo
+    source_ids: ["Uniper stabilisation package"]
+    nipo_ids: [106598, 116710]
+    announcement_date: 2022-09-21
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    financial_value_usd: 4.14e+10
+    mappings:
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Gas, stage: Extraction, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Uniper stabilisation package"}
+      targeted_constraints: {value: [counterparty_credit_risk, price_volatility_forward_markets, external_constraints], confidence: high, source: "Uniper stabilisation package"}
+      legal_form: {value: statute, confidence: high, source: "Uniper stabilisation package"}
+      coverage_band: {value: majority, confidence: medium, source: "Uniper stabilisation package"}
+      owner: {value: "BMWK / KfW", confidence: high, source: "Uniper stabilisation package"}
+    spillovers: []
+    analyst_notes: "Crisis rescue of a gas importer; the state is to sell down by 2028 (verify)."
     record_status: pilot_unreviewed

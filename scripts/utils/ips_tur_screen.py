@@ -24,6 +24,11 @@ nipo.excl("General licensing, tariff or excise change outside these cells (doped
           "wall coverings, boilers, aluminium, duty reductions, fuel excise, sodium percarbonate, welding consumables)",
           [146841, 77759, 78805, 79034, 139280, 72120, 20481, 105477, 138341, 153814, 56587, 115498])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("TUR-TRADE-REMEDIES", [149979])
+nipo.fold("TUR-EV-IMPORT-DUTIES", [149384, 149386])
+nipo.fold("TUR-DOMESTIC-GAS", [115483, 115486])
+
 pams = Screen()
 pams.fold("TUR-GRID-INVESTMENT", [8931])
 pams.fold("TUR-YEKA", [9513, 5796, 8167])

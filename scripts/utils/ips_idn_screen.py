@@ -19,6 +19,11 @@ nipo.excl("General export or import procedure (letters of credit, fuel trade lic
 nipo.excl("Not one of the 11 technologies or a minor measure (kratom, revoked coal licence, used lithium battery import ban, general aluminium foil "
           "safeguard, firm-specific duty exemption)", [139670, 11434, 83635, 66637, 82851])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("IDN-PERTAMINA-STATE", [63074, 63075])
+nipo.fold("IDN-COAL-SUPPORT", [145009, 145010])
+nipo.excl("Shipping and port restrictions; not these cells", [142897])
+
 pams = Screen()
 pams.fold("IDN-TKDN-POWER", [9388])
 pams.fold("IDN-ROOFTOP-SOLAR", [8979, 6395])

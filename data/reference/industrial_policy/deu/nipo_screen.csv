@@ -1,11 +1,12 @@
 entry_id,decision,record_id,reason
 13266,excluded,,"Not one of the 11 technologies (synthetic fuels, chemicals, aircraft, fusion, shipbuilding and cruise ships, industrial decarbonisation grants, industrial gases, trucks, air separation, tunnel boring, chemical plant exports)"
 63170,excluded,,"Semiconductor, chips, lithography, wafer or dual-use measure"
-100314,programme,DEU-EXPORT-CREDIT-ENERGY,
 101176,programme,DEU-EXPORT-CREDIT-ENERGY,
+101825,programme,DEU-EXPORT-CREDIT-ENERGY,
 102236,excluded,,Northvolt Heide gigafactory paused after Northvolt's 2025 bankruptcy (verify)
-107380,excluded,,"Semiconductor, chips, lithography, wafer or dual-use measure"
+106598,programme,DEU-UNIPER-RESCUE,
 108162,programme,DEU-EXPORT-CREDIT-ENERGY,
+109289,excluded,,"Outside these cells (semiconductor equipment, district heating, polyamide plant, tunnel boring machine, investment screening)"
 109900,programme,EU-EIB-CLEAN-ENERGY,
 109902,programme,EU-EIB-CLEAN-ENERGY,
 111912,programme,DEU-EXPORT-CREDIT-ENERGY,
@@ -15,6 +16,7 @@ entry_id,decision,record_id,reason
 116083,programme,EU-EIB-CLEAN-ENERGY,
 116134,programme,EU-EIB-CLEAN-ENERGY,
 116156,programme,EU-EIB-CLEAN-ENERGY,
+116710,programme,DEU-UNIPER-RESCUE,
 119751,programme,DEU-EXPORT-CREDIT-ENERGY,
 119924,excluded,,Northvolt Heide gigafactory paused after Northvolt's 2025 bankruptcy (verify)
 120374,programme,DEU-EXPORT-CREDIT-ENERGY,
@@ -24,6 +26,7 @@ entry_id,decision,record_id,reason
 121117,programme,DEU-EXPORT-CREDIT-ENERGY,
 121119,programme,DEU-EXPORT-CREDIT-ENERGY,
 121841,programme,DEU-EXPORT-CREDIT-ENERGY,
+121985,programme,DEU-EV-CHARGING,
 122824,programme,DEU-EXPORT-CREDIT-ENERGY,
 122825,programme,DEU-EXPORT-CREDIT-ENERGY,
 129207,programme,DEU-EXPORT-CREDIT-ENERGY,
@@ -37,9 +40,11 @@ entry_id,decision,record_id,reason
 134798,excluded,,"Not one of the 11 technologies (synthetic fuels, chemicals, aircraft, fusion, shipbuilding and cruise ships, industrial decarbonisation grants, industrial gases, trucks, air separation, tunnel boring, chemical plant exports)"
 134862,excluded,,"Not one of the 11 technologies (synthetic fuels, chemicals, aircraft, fusion, shipbuilding and cruise ships, industrial decarbonisation grants, industrial gases, trucks, air separation, tunnel boring, chemical plant exports)"
 135395,excluded,,"Not one of the 11 technologies (synthetic fuels, chemicals, aircraft, fusion, shipbuilding and cruise ships, industrial decarbonisation grants, industrial gases, trucks, air separation, tunnel boring, chemical plant exports)"
+136554,programme,DEU-EXPORT-CREDIT-ENERGY,
 136555,programme,DEU-EXPORT-CREDIT-ENERGY,
 137265,programme,DEU-EXPORT-CREDIT-ENERGY,
 137386,excluded,,"Semiconductor, chips, lithography, wafer or dual-use measure"
+138306,excluded,,"Outside these cells (semiconductor equipment, district heating, polyamide plant, tunnel boring machine, investment screening)"
 138471,programme,DEU-EXPORT-CREDIT-ENERGY,
 138478,excluded,,"Not one of the 11 technologies (synthetic fuels, chemicals, aircraft, fusion, shipbuilding and cruise ships, industrial decarbonisation grants, industrial gases, trucks, air separation, tunnel boring, chemical plant exports)"
 139317,excluded,,"Not one of the 11 technologies (synthetic fuels, chemicals, aircraft, fusion, shipbuilding and cruise ships, industrial decarbonisation grants, industrial gases, trucks, air separation, tunnel boring, chemical plant exports)"
@@ -54,10 +59,12 @@ entry_id,decision,record_id,reason
 140193,excluded,,"Semiconductor, chips, lithography, wafer or dual-use measure"
 140348,programme,DEU-EXPORT-CREDIT-ENERGY,
 140349,programme,DEU-EXPORT-CREDIT-ENERGY,
+140435,programme,DEU-EXPORT-CREDIT-ENERGY,
 140889,programme,EU-EIB-CLEAN-ENERGY,
 141132,programme,DEU-EXPORT-CREDIT-ENERGY,
 141351,excluded,,"Not one of the 11 technologies (synthetic fuels, chemicals, aircraft, fusion, shipbuilding and cruise ships, industrial decarbonisation grants, industrial gases, trucks, air separation, tunnel boring, chemical plant exports)"
 143175,excluded,,"Semiconductor, chips, lithography, wafer or dual-use measure"
+143183,excluded,,"Outside these cells (semiconductor equipment, district heating, polyamide plant, tunnel boring machine, investment screening)"
 143671,programme,EU-EIB-CLEAN-ENERGY,
 143737,programme,DEU-EXPORT-CREDIT-ENERGY,
 143744,excluded,,"Not one of the 11 technologies (synthetic fuels, chemicals, aircraft, fusion, shipbuilding and cruise ships, industrial decarbonisation grants, industrial gases, trucks, air separation, tunnel boring, chemical plant exports)"
@@ -66,6 +73,8 @@ entry_id,decision,record_id,reason
 147813,programme,DEU-VULCAN-LITHIUM,
 147892,programme,DEU-VULCAN-LITHIUM,
 148949,programme,DEU-EXPORT-CREDIT-ENERGY,
+149947,programme,DEU-EXPORT-CREDIT-ENERGY,
+149949,programme,DEU-EXPORT-CREDIT-ENERGY,
 149951,excluded,,"Not one of the 11 technologies (synthetic fuels, chemicals, aircraft, fusion, shipbuilding and cruise ships, industrial decarbonisation grants, industrial gases, trucks, air separation, tunnel boring, chemical plant exports)"
 151283,excluded,,"Semiconductor, chips, lithography, wafer or dual-use measure"
 151587,programme,DEU-COAL-REGIONS,
@@ -81,9 +90,11 @@ entry_id,decision,record_id,reason
 152588,programme,DEU-EXPORT-CREDIT-ENERGY,
 152913,programme,DEU-EXPORT-CREDIT-ENERGY,
 152915,programme,DEU-EXPORT-CREDIT-ENERGY,
+154258,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 155310,excluded,,"Semiconductor, chips, lithography, wafer or dual-use measure"
 155574,excluded,,"Semiconductor, chips, lithography, wafer or dual-use measure"
 156702,excluded,,"Semiconductor, chips, lithography, wafer or dual-use measure"
+156873,programme,DEU-EXPORT-CREDIT-ENERGY,
 157460,excluded,,"Semiconductor, chips, lithography, wafer or dual-use measure"
 157461,excluded,,"Semiconductor, chips, lithography, wafer or dual-use measure"
 157462,excluded,,"Semiconductor, chips, lithography, wafer or dual-use measure"
@@ -97,3 +108,8 @@ entry_id,decision,record_id,reason
 159871,programme,DEU-EXPORT-CREDIT-ENERGY,
 159873,excluded,,"Not one of the 11 technologies (synthetic fuels, chemicals, aircraft, fusion, shipbuilding and cruise ships, industrial decarbonisation grants, industrial gases, trucks, air separation, tunnel boring, chemical plant exports)"
 159884,excluded,,"Not one of the 11 technologies (synthetic fuels, chemicals, aircraft, fusion, shipbuilding and cruise ships, industrial decarbonisation grants, industrial gases, trucks, air separation, tunnel boring, chemical plant exports)"
+161277,excluded,,"Outside these cells (semiconductor equipment, district heating, polyamide plant, tunnel boring machine, investment screening)"
+161468,programme,DEU-EXPORT-CREDIT-ENERGY,
+161475,excluded,,"Outside these cells (semiconductor equipment, district heating, polyamide plant, tunnel boring machine, investment screening)"
+162429,programme,DEU-EXPORT-CREDIT-ENERGY,
+162723,excluded,,"Outside these cells (semiconductor equipment, district heating, polyamide plant, tunnel boring machine, investment screening)"

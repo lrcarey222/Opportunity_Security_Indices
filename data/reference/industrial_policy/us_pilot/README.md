@@ -7,7 +7,7 @@ were the NEIS-reviewed pilot; the other 48 cells and their records were added on
 |---|---|
 | `contexts.csv` | The 66 cells (11 technologies x six stages): industrial-maturity call (of the US capability or market, not the technology), confidence, rationale, evidence ids, objectives. The 18 Batteries / Solar / Grid calls were accepted by NEIS 2026-11-25; the other 48 are drafts. |
 | `records.yml` | 123 US policy records (60 from the pilot, 63 added for the other eight technologies, 7 of them oil and gas instruments that NIPO and PAMS do not log: tax preferences, SPR purchases, trade-deal purchase pledges, pipeline certificates and permitting; pilot battery-chain, permitting, RPS and transmission records also map to the new cells) (programmes or instruments), each with mappings to cells and structured evidence citing `policy_evidence.csv` ids, `adcvd_orders.csv`, GTA NIPO entry ids or statute, or IEA PAMS record ids (`pams_ids`). Unknown design features are left out. Facts from statute that are not in the repo's evidence say "verify". |
-| `nipo_screen.csv` | Every US NIPO measure (counted, in force, Oct 2026 extract) that the six-stage NIPO layer links to these cells (513): 315 folded into a programme record (`record_id`), 198 excluded with a reason (semiconductor measures linked through chip HS codes, unrelated products sharing an HS code, technologies outside the 11, pre-2017 firm-specific state packages, expired or unverified measures). |
+| `nipo_screen.csv` | Every US NIPO measure (counted, in force, December 2026 extract as of 2026-11-23) that the six-stage NIPO layer links to these cells (564): 331 folded into a programme record (`record_id`), 233 excluded with a reason (semiconductor measures linked through chip HS codes, unrelated products sharing an HS code, technologies outside the 11, pre-2017 firm-specific state packages, expired or unverified measures). |
 | `pams_screen.csv` | Every in-force US IEA PAMS record tagged to the Deployment cell of one of the 11 technologies or matching a deployment-gateway keyword (296): 115 folded into records, 181 excluded with a reason (CCS, oil and gas or air permits matched by keyword, building codes, efficiency obligations, trade agreements, EVs, other technologies, and measures not in force such as the American Jobs Plan, Clean Power Plan and the expired Section 201 extension). |
 
 Objectives follow the AIB strategic choice for the US cell (`strategic_position_tbl`, scripts/26): Secure and Partner ->
@@ -28,7 +28,7 @@ the cell's needs; it is not netted against hostile measures, so read Wind | Depl
 **Rebuild the screen** (needs the GTA extract and the stages NIPO tables):
 
 ```
-OPSI_NIPO_PROCESSED_DIR=<stages>/data/processed OPSI_NIPO_RAW="<raw>/GTA NIPO - October 2026.xlsx" OPSI_NIPO_TITLES_OUT=<tmp>/titles.csv OPSI_IPS_TECHS="Batteries;Solar;Electric Grid;Electric Vehicles;Wind;Nuclear;Gas;Oil;Coal;Geothermal;Green Hydrogen" Rscript scripts/utils/ips_us_pilot_nipo_extract.R
+OPSI_NIPO_PROCESSED_DIR=<stages>/data/processed OPSI_NIPO_RAW="<raw>/GTA NIPO - December 2026.xlsx" OPSI_NIPO_TITLES_OUT=<tmp>/titles.csv OPSI_IPS_TECHS="Batteries;Solar;Electric Grid;Electric Vehicles;Wind;Nuclear;Gas;Oil;Coal;Geothermal;Green Hydrogen" Rscript scripts/utils/ips_us_pilot_nipo_extract.R
 python scripts/utils/ips_us_pilot_nipo_screen.py <tmp>/titles.csv data/reference/industrial_policy/us_pilot/nipo_screen.csv
 ```
 

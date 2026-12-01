@@ -67,7 +67,7 @@ records:
     policy_name: "Export Finance Australia Critical Minerals Facility (AUD 4bn) and NAIF and CEFC loans to critical-mineral projects (Liontown, Element 25, Alpha HPA)"
     source_database: gta_nipo
     source_ids: ["Export Finance Australia"]
-    nipo_ids: [116449, 134441, 134539, 135535, 138468, 145878, 152102]
+    nipo_ids: [101004, 101358, 101372, 102421, 115146, 116449, 129774, 134408, 134409, 134441, 134539, 135535, 138468, 138681, 138682, 138683, 141186, 145878, 152102]
     status: in_force
     instrument_type_raw: "concessional loan"
     instrument_archetype: concessional_loan
@@ -93,7 +93,7 @@ records:
     policy_name: "Critical Minerals Development Program, Accelerator Initiative and Modern Manufacturing Initiative grants to minerals projects"
     source_database: gta_nipo
     source_ids: ["Department of Industry"]
-    nipo_ids: [102561, 102771, 103065, 108767, 108768, 139224]
+    nipo_ids: [102561, 102771, 103059, 103065, 108767, 108768, 116043, 120447, 139224]
     status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant
@@ -119,7 +119,7 @@ records:
     policy_name: "National Reconstruction Fund Corporation (AUD 15bn) equity and loans: Liontown lithium, Alpha HPA, Intellihub"
     source_database: gta_nipo
     source_ids: ["National Reconstruction Fund Corporation Act 2023"]
-    nipo_ids: [148426, 151159, 152296]
+    nipo_ids: [142408, 148426, 151159, 152296, 152444]
     status: in_force
     instrument_type_raw: "public equity"
     instrument_archetype: public_equity
@@ -212,6 +212,7 @@ records:
     policy_name: "National Battery Strategy (2024): Battery Breakthrough Initiative (AUD 523m production incentives through ARENA) and Building Blocks for battery manufacturing"
     source_database: iea_pams
     source_ids: ["National Battery Strategy"]
+    nipo_ids: [156965]
     status: in_force
     instrument_type_raw: "production incentive"
     instrument_archetype: production_incentive
@@ -281,7 +282,7 @@ records:
     policy_name: "ARENA research, development and demonstration: PV research, Advancing Renewables, battery materials (VSPC, Pilbara Minerals), hydrogen in alumina, solar-hydro"
     source_database: gta_nipo
     source_ids: ["ARENA"]
-    nipo_ids: [100847, 105478, 121182, 137504, 143281, 150574, 154761, 157121]
+    nipo_ids: [100847, 105478, 120671, 121182, 137504, 143281, 150574, 152726, 154761, 157121]
     status: in_force
     instrument_type_raw: "rd grant mission"
     instrument_archetype: rd_grant_mission
@@ -329,7 +330,7 @@ records:
     policy_name: "Clean Energy Finance Corporation investments in renewable, storage, grid and EV projects (2012-)"
     source_database: gta_nipo
     source_ids: ["CEFC"]
-    nipo_ids: [61200, 61201, 61202, 61203, 61204, 61205, 61206, 61207, 61210, 61218, 61222, 61224, 61230, 61232, 61526, 61605, 61607, 61609, 62233, 62282, 62314, 62554, 69438, 70715, 71669, 72020, 72183, 72757, 77845, 78638, 120746, 133139, 133219, 133574, 138870, 157043, 157044]
+    nipo_ids: [61200, 61201, 61202, 61203, 61204, 61205, 61206, 61207, 61210, 61218, 61222, 61224, 61230, 61232, 61526, 61605, 61607, 61609, 62233, 62282, 62314, 62554, 69438, 70715, 71669, 72020, 72183, 72757, 77845, 78638, 109370, 120746, 133139, 133219, 133574, 138870, 139233, 151350, 157043, 157044]
     status: in_force
     instrument_type_raw: "concessional loan"
     instrument_archetype: concessional_loan
@@ -681,6 +682,7 @@ records:
     policy_name: "Driving the Nation Program: charging network, hydrogen highways and heavy-vehicle charging"
     source_database: iea_pams
     source_ids: ["Driving the Nation"]
+    nipo_ids: [117610, 140515]
     status: in_force
     instrument_type_raw: "enabling infrastructure"
     instrument_archetype: enabling_infrastructure
@@ -842,7 +844,7 @@ records:
     policy_name: "Fuel Security Services Payment to the two remaining refineries (2021-2027) and the minimum stockholding obligation"
     source_database: gta_nipo
     source_ids: ["Fuel Security Act 2021"]
-    nipo_ids: [88416]
+    nipo_ids: [88416, 106152, 131162, 143213, 143301]
     status: in_force
     instrument_type_raw: "production incentive"
     instrument_archetype: production_incentive
@@ -993,4 +995,29 @@ records:
       - {tech: Nuclear, stage: Refining, direction: negative, mechanism: "Conversion and enrichment are prohibited.", source: analyst}
       - {tech: Nuclear, stage: Extraction, direction: negative, mechanism: "Several states bar new uranium mines.", source: analyst}
     analyst_notes: "Recorded for context only: a prohibition is not coverage of any constraint, so it has no mappings and is not scored."
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-COPPER-SMELTER-SUPPORT
+    country: AUS
+    policy_name: "AUD 600m support (Commonwealth and Queensland, 2025) to keep Glencore's Mount Isa copper smelter and Townsville refinery open"
+    source_database: gta_nipo
+    source_ids: ["Mount Isa smelter package"]
+    nipo_ids: [149938, 150055]
+    announcement_date: 2025-10-01
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security, competitiveness]
+    financial_value_usd: 3.86e+8
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Extraction, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Mount Isa smelter package"}
+      targeted_constraints: {value: [import_price_competition, high_capital_cost], confidence: high, source: "Mount Isa smelter package"}
+      legal_form: {value: administrative_award, confidence: high, source: "Mount Isa smelter package"}
+      duration_years: {value: 3, confidence: medium, source: "Mount Isa smelter package"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Mount Isa smelter package"}
+      owner: {value: "DISR / Queensland", confidence: high, source: "Mount Isa smelter package"}
+    spillovers: []
     record_status: pilot_unreviewed

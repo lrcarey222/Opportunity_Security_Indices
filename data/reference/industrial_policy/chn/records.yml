@@ -12,7 +12,7 @@ records:
     policy_name: "Government grants to listed battery, battery-materials, lithium, rare-earth magnet, motor and EV companies (BYD, EVE, Gotion, Sunwoda, Ganfeng, BTR, Ronbay, CMOC, JL Mag and others)"
     source_database: gta_nipo
     source_ids: ["GTA NIPO listed-company subsidies"]
-    nipo_ids: [75316, 75317, 118021, 118046, 118056, 118706, 118725, 118727, 118788, 134986, 134989, 134996, 135015, 135023, 135063, 135067, 135074, 135080, 135101, 135137, 135187, 135232, 135322, 135338, 135384, 135385, 135673, 135706, 135756, 135762, 135766, 135780, 135784, 135805, 135806, 135835, 135897, 135899, 135902, 135930, 135932, 136993, 137001, 137006, 137013, 137024, 137074, 137112, 137174, 147098, 147123, 147149, 147215, 147220, 147221, 147225, 147233, 147265, 147330, 147341, 147407, 147500, 147691, 147699, 147718, 147734, 147799]
+    nipo_ids: [75316, 75317, 118021, 118046, 118056, 118706, 118725, 118727, 118788, 134986, 134989, 134996, 135015, 135023, 135063, 135067, 135074, 135080, 135101, 135137, 135187, 135232, 135322, 135338, 135384, 135385, 135673, 135706, 135756, 135762, 135766, 135780, 135784, 135805, 135806, 135835, 135897, 135899, 135902, 135930, 135932, 136993, 137001, 137006, 137013, 137024, 137074, 137112, 137174, 147098, 147123, 147134, 147149, 147215, 147220, 147221, 147225, 147233, 147265, 147330, 147341, 147407, 147500, 147691, 147699, 147718, 147734, 147799]
     status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant
@@ -207,6 +207,7 @@ records:
     policy_name: "State bank and policy bank credit to strategic emerging industries (CDB, ICBC and others; manufacturing loans growing about 20-30% a year)"
     source_database: statute
     source_ids: ["PBoC / CBIRC guidance (verify)"]
+    nipo_ids: [162390]
     status: in_force
     instrument_type_raw: "concessional loan"
     instrument_archetype: concessional_loan
@@ -325,6 +326,7 @@ records:
     policy_name: "New-energy storage policy: 2021 guiding opinions, provincial storage-pairing requirements (ended for new projects in 2025), capacity compensation and the 2025-27 storage manufacturing action plan"
     source_database: iea_pams
     source_ids: ["NDRC / NEA 2021; MIIT 2025"]
+    nipo_ids: [145496]
     status: in_force
     instrument_type_raw: "demand mandate"
     instrument_archetype: demand_mandate
@@ -566,7 +568,7 @@ records:
     policy_name: "Upstream oil and gas support: seven-year production push by the state oil companies (2019-25), import tax exemptions for offshore exploration (15th Five-Year Plan), coalbed-methane subsidies and gas-import VAT rebates"
     source_database: gta_nipo
     source_ids: ["NEA; MOF tax notices"]
-    nipo_ids: [72250, 72251, 72397, 72398, 72401, 152919]
+    nipo_ids: [56440, 72250, 72251, 72397, 72398, 72401, 152918, 152919]
     status: in_force
     instrument_type_raw: "production incentive"
     instrument_archetype: production_incentive
@@ -589,7 +591,7 @@ records:
     policy_name: "Coal support: CNY 300bn special relending for clean and efficient coal use (2021-22), coal-power low-carbon transformation plan and coal import duties"
     source_database: gta_nipo
     source_ids: ["PBoC special relending; NDRC / NEA 2024"]
-    nipo_ids: [19241, 103637, 103638]
+    nipo_ids: [19241, 103638]
     status: in_force
     instrument_type_raw: "concessional loan"
     instrument_archetype: concessional_loan

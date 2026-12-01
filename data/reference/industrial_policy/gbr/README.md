@@ -4,7 +4,7 @@
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of United Kingdom's capability, low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
 | `records.yml` | 27 policy records from GTA NIPO, IEA PAMS and statute, generated from compact definitions; "verify" marks facts not in the repo's evidence. |
-| `nipo_screen.csv` | All 98 United Kingdom NIPO measures linked to these cells: 49 folded, 49 excluded. |
+| `nipo_screen.csv` | All 114 United Kingdom NIPO measures linked to these cells (December 2026 extract): 53 folded, 61 excluded. |
 | `pams_screen.csv` | All 91 IEA PAMS candidates: 33 folded, 58 excluded. |
 
 Biomethane awards (Green Gas Support Scheme) are excluded as renewable gas; Britishvolt is excluded (administration 2023). The end of coal power is a no-mapping context record.

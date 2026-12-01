@@ -34,6 +34,16 @@ nipo.excl("JBIC or DBJ loan for a Japanese firm's overseas operation or unrelate
 nipo.excl("Budget listing; its programmes are recorded separately", [152302])
 nipo.excl("Not one of the 11 technologies (next-generation ships, CO2-to-plastics)", [153406, 153443])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("JPN-GI-AUTO", [115101])
+nipo.fold("JPN-GI-OFFSHORE-WIND", [153428, 153452])
+nipo.excl("Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded", [143928, 142834, 144469, 148874, 152834, 141014, 136073, 154232, 153355, 135403, 150250, 134849, 100853, 150401, 153720,
+          153721, 150859, 158617, 138298, 138299, 138300, 154492, 100854, 115186, 116575, 158659])
+nipo.excl("Budget listing; its programmes are recorded separately", [153479])
+nipo.excl("Semiconductor or emerging-technology export control, investment screening, aircraft or waste recycling; not these cells",
+          [153636, 141089, 88047, 153458, 161410])
+nipo.excl("Old tariff change, consumer fuel-price subsidy or general export credit line and ship export", [68465, 68466, 101914, 144412, 144554, 119554])
+
 pams = Screen()
 pams.fold("JPN-ECONSEC-BATTERY", [9330])
 pams.fold("JPN-GX-RE-SUPPLY-CHAIN", [9522])

@@ -113,6 +113,34 @@ excl("P.L. 119-21 provision outside these cells, linked through HS codes (45Z cl
 excl("Umbrella statute entry (IRA) linked through fuel HS codes; its instruments are recorded separately", [113850])
 excl("Instrument unclear (2017 designation of products as critical to national defence)", [60409])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+assign("US-ADCVD-OCTG-PIPE", [147907, 147908, 154867, 161558])
+assign("US-ADCVD-ALUMINIUM-FOIL", [160577])
+assign("US-ADCVD-SILICON-METAL", [154548, 105686])
+assign("US-USG-EQUITY-MINERALS", [152666, 152669, 158421])
+assign("US-FCC-COVERED-INVERTERS", [157953])
+assign("US-STATE-EV-INCENTIVES", [137481])
+assign("US-STATE-BATTERY-INCENTIVES", [140984, 160698])
+assign("US-ENERGY-ACT-2020-MINERALS", [140977, 134609, 122067])
+assign("US-DOE-GRID-RDD", [142853])
+assign("US-DOE-REE-GRANTS", [152702])
+assign("US-DOE-NUCLEAR-RDD", [160733])
+assign("US-DOE-GEN3-SMR", [151142])
+assign("US-DOE-IDP-GRID-MATERIALS", [162151, 162152])
+assign("US-DOE-GTO-RDD", [101241])
+assign("US-232-POLYSILICON", [160211, 160212])
+assign("US-DPA-FOSSIL-2026", [154674, 154672])
+assign("US-STATE-COPPER-MINE", [137840])
+excl("Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded", [137728, 137724, 129756, 129758, 131091, 100369])
+excl("Unrelated product sharing an HS code (flexible fridge magnets, steel cylinders, van trailers) or steelmaking graphite electrodes",
+     [106010, 105599, 105982, 105675, 161861, 153822])
+excl("Investment screening, drones or IT manufacturing; not these cells", [84981, 151799, 151922, 142399])
+excl("Carbon storage (CarbonSAFE) or sustainable aviation fuel grants; not one of the 11 technologies",
+     [120164, 133746, 133753, 133754, 133760, 130494, 139146, 139144, 139138, 139136])
+excl("Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)",
+     [139461, 70334, 133125, 139472, 137743, 158640, 133725, 117158, 162704])
+excl("Subnational incentive from before 2017 to a named plant or firm; likely lapsed and not verified in force", [19741, 13484, 19738])
+
 semi = re.compile(r"CHIPS|semiconductor|Semiconductor|quantum|Intel|TSMC|GlobalFoundr|Micron|SK Hynix|Natcast|microelectronics|Huawei|SMIC|Qualcomm|"
                   r"Lattice|Applied Materials|Polar Semiconductor|Bosch|Powerex|Infinera|Rocket Lab|Coherent|BAE Syst|GlobalWafers|SK Siltron|I-Pulse|Oregon CHIPS|Texas CHIPS|"
                   r"export controls on semiconductor|high-technology goods|Commerce Department awards Applied|Department of Commerce awards USD 77|Bae Syst")

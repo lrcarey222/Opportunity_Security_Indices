@@ -98,7 +98,7 @@ records:
     policy_name: "Government localisation agreements for steel towers, heat recovery systems and other equipment (2024-25)"
     source_database: gta_nipo
     source_ids: ["Localisation agreements"]
-    nipo_ids: [140366, 140367, 141010, 145619]
+    nipo_ids: [140366, 140367, 141010, 145619, 162516, 162517, 162533]
     status: in_force
     instrument_type_raw: "government procurement"
     instrument_archetype: government_procurement
@@ -164,6 +164,7 @@ records:
     policy_name: "Saudi Industrial Development Fund loans (up to 75% of project cost) for manufacturing, including EVs, batteries and clean-tech equipment"
     source_database: statute
     source_ids: ["SIDF"]
+    nipo_ids: [162544]
     status: in_force
     instrument_type_raw: "concessional loan"
     instrument_archetype: concessional_loan

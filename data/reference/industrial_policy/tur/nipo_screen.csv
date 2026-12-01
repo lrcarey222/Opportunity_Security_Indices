@@ -33,6 +33,8 @@ entry_id,decision,record_id,reason
 107022,programme,TUR-EV-IMPORT-DUTIES,
 111621,programme,TUR-COAL-STATE,
 111622,programme,TUR-COAL-STATE,
+115483,programme,TUR-DOMESTIC-GAS,
+115486,programme,TUR-DOMESTIC-GAS,
 115498,excluded,,"General licensing, tariff or excise change outside these cells (doped elements, gas containers, hydraulic pumps, electrical apparatus, wall coverings, boilers, aluminium, duty reductions, fuel excise, sodium percarbonate, welding consumables)"
 117748,programme,TUR-TOGG,
 129337,programme,TUR-TOGG,
@@ -60,9 +62,12 @@ entry_id,decision,record_id,reason
 145287,programme,TUR-TRADE-REMEDIES,
 146839,programme,TUR-IMPORT-LICENSING-CLEANTECH,
 146841,excluded,,"General licensing, tariff or excise change outside these cells (doped elements, gas containers, hydraulic pumps, electrical apparatus, wall coverings, boilers, aluminium, duty reductions, fuel excise, sodium percarbonate, welding consumables)"
+149384,programme,TUR-EV-IMPORT-DUTIES,
+149386,programme,TUR-EV-IMPORT-DUTIES,
 149389,programme,TUR-EV-IMPORT-DUTIES,
 149391,programme,TUR-EV-IMPORT-DUTIES,
 149394,programme,TUR-EV-IMPORT-DUTIES,
+149979,programme,TUR-TRADE-REMEDIES,
 149980,programme,TUR-TRADE-REMEDIES,
 150239,excluded,,Semiconductor or robotics programme; not these cells
 150240,excluded,,Semiconductor or robotics programme; not these cells

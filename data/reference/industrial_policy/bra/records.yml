@@ -13,7 +13,7 @@ records:
     policy_name: "BNDES finance for wind and solar farms conditional on Finame-accredited local equipment (progressive local-content methodology for turbines and PV)"
     source_database: gta_nipo
     source_ids: ["BNDES Finame / Climate Fund"]
-    nipo_ids: [19082, 20088, 69287, 69385, 69387, 78250, 78251, 78719, 79719, 80389, 82311, 83555, 83574, 85110, 86054, 86059, 86138, 101035, 101043, 109340, 111444, 115568, 115569, 115571, 116798, 117483, 132321, 139299, 139300]
+    nipo_ids: [19082, 20088, 69287, 69385, 69387, 78250, 78251, 78719, 79719, 80389, 82311, 83555, 83574, 85110, 86054, 86059, 86138, 101035, 101043, 109340, 111444, 115568, 115569, 115571, 116798, 117483, 117484, 128652, 128654, 128656, 128658, 128660, 128662, 128664, 128666, 128668, 128670, 128672, 128674, 128706, 128708, 128714, 128716, 128718, 128720, 128830, 129014, 132321, 139299, 139300]
     status: in_force
     instrument_type_raw: "concessional loan"
     instrument_archetype: concessional_loan
@@ -80,6 +80,7 @@ records:
     policy_name: "Transmission concession auctions (ANEEL), BRL 40bn+ in 2023-24 rounds"
     source_database: statute
     source_ids: ["ANEEL transmission auctions"]
+    nipo_ids: [128738, 128754, 128758]
     status: in_force
     instrument_type_raw: "enabling infrastructure"
     instrument_archetype: enabling_infrastructure
@@ -218,7 +219,7 @@ records:
     policy_name: "Tariffs on clean-tech imports: EV import duty phased back to 35% (2024-26), solar module and cell duties raised, wind turbine tariff-rate quota, silicon and copper foil increases"
     source_database: gta_nipo
     source_ids: ["GECEX resolutions"]
-    nipo_ids: [19896, 121522, 121523, 138506, 140878, 145605, 145606, 155584, 156316]
+    nipo_ids: [19896, 103157, 121522, 121523, 138506, 140878, 145605, 145606, 146811, 155584, 156316]
     announcement_date: 2024-01-01
     status: in_force
     instrument_type_raw: "import tariff or restriction"
@@ -291,7 +292,7 @@ records:
     policy_name: "Mover programme (Law 14.902/2024): R&D tax credits for carmakers (about BRL 19bn 2024-28), IPI rates by efficiency, plus BNDES and FINEP loans for hybrid and electric models"
     source_database: gta_nipo
     source_ids: ["Law 14.902/2024"]
-    nipo_ids: [133180, 133859, 140441, 143951, 145925, 147936, 147939, 150345, 151896]
+    nipo_ids: [133180, 133859, 140441, 143951, 145925, 147936, 147939, 150345, 151896, 161311]
     announcement_date: 2024-06-27
     status: in_force
     instrument_type_raw: "investment tax credit"
@@ -537,6 +538,7 @@ records:
     policy_name: "REPETRO-SPED: suspension of federal taxes on oil and gas exploration and production equipment (to 2040)"
     source_database: statute
     source_ids: ["Law 13.586/2017"]
+    nipo_ids: [58872, 69665]
     status: in_force
     instrument_type_raw: "investment tax credit"
     instrument_archetype: investment_tax_credit
@@ -579,6 +581,7 @@ records:
     policy_name: "State control of Petrobras and pre-salt production-sharing (PPSA)"
     source_database: statute
     source_ids: ["Law 12.351/2010"]
+    nipo_ids: [60238]
     status: in_force
     instrument_type_raw: "public equity"
     instrument_archetype: public_equity

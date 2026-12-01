@@ -57,6 +57,15 @@ nipo.excl("Finance for assets abroad or ship exports (Sinosure); excluded", [148
 nipo.excl("Outside these cells or minor (water cannons, EV export licensing, Tesla plates, LNG resale suspension, crude purchase loan)",
           [130016, 149503, 73531, 111327, 148783])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("CHN-NEW-ENERGY-STORAGE", [145496])
+nipo.fold("CHN-UPSTREAM-SUPPORT", [56440, 152918])
+nipo.fold("CHN-POLICY-BANK-CREDIT", [162390])
+nipo.excl("Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments",
+          [161344, 15835, 153309, 61969, 61970, 17590, 14495, 19876])
+nipo.excl("AI, fisheries, steel, methanol fuel or general regional and industrial aid; not these cells", [145209, 138634, 160241, 131926, 149626, 162357, 162388])
+nipo.excl("Finance for assets or ship exports abroad (Sinosure); excluded", [129529])
+
 pams = Screen()
 pams.fold("CHN-NEV-PURCHASE-TAX", [8487, 9760, 4159, 7744, 4810, 1920, 5021, 1777])
 pams.fold("CHN-DUAL-CREDIT", [6897])

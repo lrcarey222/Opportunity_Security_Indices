@@ -3,6 +3,7 @@ entry_id,decision,record_id,reason
 12910,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
 12913,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
 13405,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
+13484,excluded,,Subnational incentive from before 2017 to a named plant or firm; likely lapsed and not verified in force
 13948,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 13956,excluded,,"Unrelated product sharing an HS code (countertops, abrasives, steel grating, door parts, trailers, concrete strand, barium chloride, alloy sheet, PTFE, pipe fittings, gazebos, gas cylinders, brass sheet, artist canvas)"
 14103,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
@@ -33,7 +34,9 @@ entry_id,decision,record_id,reason
 19726,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
 19735,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
 19736,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
+19738,excluded,,Subnational incentive from before 2017 to a named plant or firm; likely lapsed and not verified in force
 19740,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
+19741,excluded,,Subnational incentive from before 2017 to a named plant or firm; likely lapsed and not verified in force
 19742,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
 19743,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
 19747,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
@@ -55,10 +58,10 @@ entry_id,decision,record_id,reason
 61539,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
 62006,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
 69643,excluded,,"Old MFN reclassification, GSP change or general tariff schedule; not a targeted measure in force"
+70334,excluded,,"Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)"
 70790,programme,US-STATE-LNG-INCENTIVES,
 70817,programme,US-STATE-LNG-INCENTIVES,
 71757,programme,US-DFARS-MAGNET-RESTRICTION,
-72261,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
 72869,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
 72886,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
 72887,excluded,,Subnational incentive from 2009-2017 to a named plant or firm; likely lapsed and not verified in force
@@ -75,14 +78,14 @@ entry_id,decision,record_id,reason
 79480,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 80754,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 83511,programme,US-232-ALUMINIUM,
+84981,excluded,,"Investment screening, drones or IT manufacturing; not these cells"
 90120,excluded,,Section 201 safeguard expired in Feb 2026 (CSOL-04); NIPO in-force flag is stale
 99790,programme,US-STATE-LNG-INCENTIVES,
+100369,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 100575,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 100622,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 100623,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
-100760,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
-100763,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
-100780,programme,US-BIL-BATTERY-GRANTS,
+101241,programme,US-DOE-GTO-RDD,
 101392,programme,US-DOD-REE-MAGNETS,
 102072,excluded,,"Old MFN reclassification, GSP change or general tariff schedule; not a targeted measure in force"
 103479,programme,US-STATE-EV-INCENTIVES,
@@ -97,10 +100,6 @@ entry_id,decision,record_id,reason
 104187,programme,US-DPA-DETERMINATIONS,
 104188,programme,US-DPA-DETERMINATIONS,
 104189,programme,US-DPA-DETERMINATIONS,
-104307,programme,US-DOE-SUPERTRUCK3,
-104308,programme,US-DOE-SUPERTRUCK3,
-104310,programme,US-DOE-SUPERTRUCK3,
-104313,programme,US-DOE-SUPERTRUCK3,
 104353,programme,US-DOD-REE-MAGNETS,
 104400,excluded,,Beneficiary (Canoo) filed for bankruptcy in Jan 2025; incentive not in effect (verify)
 105533,programme,US-ADCVD-OCTG-PIPE,
@@ -112,6 +111,7 @@ entry_id,decision,record_id,reason
 105578,programme,US-ADCVD-WIND-TOWERS,
 105586,programme,US-ADCVD-OCTG-PIPE,
 105593,programme,US-ADCVD-OCTG-PIPE,
+105599,excluded,,"Unrelated product sharing an HS code (flexible fridge magnets, steel cylinders, van trailers) or steelmaking graphite electrodes"
 105604,programme,US-ADCVD-SOLAR,
 105608,programme,US-ADCVD-OCTG-PIPE,
 105631,programme,US-ADCVD-ALUMINIUM-FOIL,
@@ -124,8 +124,10 @@ entry_id,decision,record_id,reason
 105658,excluded,,"Unrelated product sharing an HS code (countertops, abrasives, steel grating, door parts, trailers, concrete strand, barium chloride, alloy sheet, PTFE, pipe fittings, gazebos, gas cylinders, brass sheet, artist canvas)"
 105666,excluded,,"Unrelated product sharing an HS code (countertops, abrasives, steel grating, door parts, trailers, concrete strand, barium chloride, alloy sheet, PTFE, pipe fittings, gazebos, gas cylinders, brass sheet, artist canvas)"
 105668,programme,US-ADCVD-WIND-TOWERS,
+105675,excluded,,"Unrelated product sharing an HS code (flexible fridge magnets, steel cylinders, van trailers) or steelmaking graphite electrodes"
 105680,excluded,,"Unrelated product sharing an HS code (countertops, abrasives, steel grating, door parts, trailers, concrete strand, barium chloride, alloy sheet, PTFE, pipe fittings, gazebos, gas cylinders, brass sheet, artist canvas)"
 105685,programme,US-ADCVD-WIND-TOWERS,
+105686,programme,US-ADCVD-SILICON-METAL,
 105687,programme,US-ADCVD-OCTG-PIPE,
 105690,programme,US-ADCVD-ALUMINIUM-FOIL,
 105694,programme,US-ADCVD-OCTG-PIPE,
@@ -155,10 +157,12 @@ entry_id,decision,record_id,reason
 105958,programme,US-ADCVD-SILICON-METAL,
 105965,programme,US-RUSSIA-URANIUM-BAN,
 105975,programme,US-ADCVD-OCTG-PIPE,
+105982,excluded,,"Unrelated product sharing an HS code (flexible fridge magnets, steel cylinders, van trailers) or steelmaking graphite electrodes"
 105996,programme,US-ADCVD-SILICON-METAL,
 106002,programme,US-ADCVD-EMD,
 106004,programme,US-ADCVD-WIND-TOWERS,
 106005,programme,US-ADCVD-OCTG-PIPE,
+106010,excluded,,"Unrelated product sharing an HS code (flexible fridge magnets, steel cylinders, van trailers) or steelmaking graphite electrodes"
 106016,programme,US-ADCVD-SOLAR,
 106021,programme,US-ADCVD-OCTG-PIPE,
 106047,programme,US-ADCVD-ALUMINIUM-FOIL,
@@ -172,9 +176,6 @@ entry_id,decision,record_id,reason
 106072,programme,US-ADCVD-WIND-TOWERS,
 106102,programme,US-ADCVD-OCTG-PIPE,
 106106,programme,US-ADCVD-ALUMINIUM-FOIL,
-106662,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
-107526,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
-107527,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 107528,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 107641,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 108922,programme,US-DOE-REE-GRANTS,
@@ -182,7 +183,6 @@ entry_id,decision,record_id,reason
 109422,excluded,,"Sanctions on the Iranian oil trade; a foreign-policy measure, not support for the US oil chain"
 109426,excluded,,"Sanctions on the Iranian oil trade; a foreign-policy measure, not support for the US oil chain"
 109509,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
-109576,programme,US-ADCVD-ALUMINIUM-FOIL,
 109992,excluded,,"Unrelated product sharing an HS code (countertops, abrasives, steel grating, door parts, trailers, concrete strand, barium chloride, alloy sheet, PTFE, pipe fittings, gazebos, gas cylinders, brass sheet, artist canvas)"
 110742,excluded,,"Old MFN reclassification, GSP change or general tariff schedule; not a targeted measure in force"
 111267,programme,US-ADCVD-WIND-TOWERS,
@@ -215,12 +215,6 @@ entry_id,decision,record_id,reason
 114096,programme,US-STATE-BATTERY-INCENTIVES,
 114100,programme,US-STATE-BATTERY-INCENTIVES,
 116206,programme,US-DOE-LOANS-BATT,
-116221,programme,US-BIL-BATTERY-GRANTS,
-116237,programme,US-DOE-REE-GRANTS,
-116247,programme,US-STATE-BATTERY-INCENTIVES,
-116248,programme,US-STATE-BATTERY-INCENTIVES,
-116268,programme,US-STATE-BATTERY-INCENTIVES,
-116269,programme,US-STATE-BATTERY-INCENTIVES,
 116288,programme,US-STATE-BATTERY-INCENTIVES,
 116289,programme,US-STATE-BATTERY-INCENTIVES,
 116290,programme,US-STATE-BATTERY-INCENTIVES,
@@ -243,6 +237,7 @@ entry_id,decision,record_id,reason
 117069,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 117070,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 117071,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
+117158,excluded,,"Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)"
 117714,programme,US-STATE-BATTERY-INCENTIVES,
 119745,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 119746,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
@@ -255,9 +250,9 @@ entry_id,decision,record_id,reason
 119997,programme,US-STATE-SOLAR-INCENTIVES,
 119999,programme,US-STATE-SOLAR-INCENTIVES,
 120020,excluded,,"Unrelated product sharing an HS code (countertops, abrasives, steel grating, door parts, trailers, concrete strand, barium chloride, alloy sheet, PTFE, pipe fittings, gazebos, gas cylinders, brass sheet, artist canvas)"
-120139,programme,US-DOE-REE-GRANTS,
 120157,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 120159,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
+120164,excluded,,Carbon storage (CarbonSAFE) or sustainable aviation fuel grants; not one of the 11 technologies
 120176,excluded,,"Unrelated product sharing an HS code (countertops, abrasives, steel grating, door parts, trailers, concrete strand, barium chloride, alloy sheet, PTFE, pipe fittings, gazebos, gas cylinders, brass sheet, artist canvas)"
 120440,programme,US-STATE-BATTERY-INCENTIVES,
 120460,programme,US-STATE-BATTERY-INCENTIVES,
@@ -272,6 +267,7 @@ entry_id,decision,record_id,reason
 121455,programme,US-DOE-H2-RDD,
 121568,programme,US-STATE-BATTERY-INCENTIVES,
 121570,programme,US-STATE-EV-INCENTIVES,
+122067,programme,US-ENERGY-ACT-2020-MINERALS,
 122068,programme,US-DOE-STORAGE-RDD,
 122744,programme,US-DOE-EV-MFG-GRANTS,
 122886,programme,US-DPA-T3-MATERIALS,
@@ -282,7 +278,9 @@ entry_id,decision,record_id,reason
 123118,programme,US-DOE-STORAGE-RDD,
 129101,programme,US-DOE-LPO-SOLAR,
 129111,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
+129756,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 129757,programme,US-STATE-EV-INCENTIVES,
+129758,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 129838,programme,US-STATE-BATTERY-INCENTIVES,
 129869,programme,US-STATE-EV-INCENTIVES,
 129871,programme,US-STATE-BATTERY-INCENTIVES,
@@ -292,23 +290,33 @@ entry_id,decision,record_id,reason
 130411,programme,US-DOE-MFG-GRANTS-OTHER,
 130419,programme,US-DOE-MFG-GRANTS-OTHER,
 130421,programme,US-DOE-MFG-GRANTS-OTHER,
+130494,excluded,,Carbon storage (CarbonSAFE) or sustainable aviation fuel grants; not one of the 11 technologies
 131028,programme,US-STATE-SOLAR-INCENTIVES,
+131091,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
 131655,programme,US-DOE-STORAGE-RDD,
 131769,programme,US-STATE-BATTERY-INCENTIVES,
 131786,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 132009,programme,US-REE-MAGNET-FINANCE,
 132226,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
+133125,excluded,,"Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)"
 133182,programme,US-DOE-STORAGE-RDD,
 133192,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 133351,programme,US-DOE-STORAGE-RDD,
 133511,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
+133694,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
+133725,excluded,,"Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)"
 133726,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
+133746,excluded,,Carbon storage (CarbonSAFE) or sustainable aviation fuel grants; not one of the 11 technologies
+133753,excluded,,Carbon storage (CarbonSAFE) or sustainable aviation fuel grants; not one of the 11 technologies
+133754,excluded,,Carbon storage (CarbonSAFE) or sustainable aviation fuel grants; not one of the 11 technologies
+133760,excluded,,Carbon storage (CarbonSAFE) or sustainable aviation fuel grants; not one of the 11 technologies
 133795,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 133796,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 133797,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 134219,programme,US-STATE-BATTERY-INCENTIVES,
 134357,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 134431,programme,US-DOE-LOANS-BATT,
+134609,programme,US-ENERGY-ACT-2020-MINERALS,
 134717,programme,US-DOE-IDP-GRID-MATERIALS,
 134719,programme,US-DOE-IDP-GRID-MATERIALS,
 134733,programme,US-DOE-MFG-GRANTS-OTHER,
@@ -329,8 +337,13 @@ entry_id,decision,record_id,reason
 136754,programme,US-ADCVD-SOLAR,
 137217,programme,US-DPA-T3-MATERIALS,
 137443,programme,US-STATE-COPPER-MINE,
+137481,programme,US-STATE-EV-INCENTIVES,
 137501,programme,US-STATE-SOLAR-INCENTIVES,
 137503,programme,US-STATE-SOLAR-INCENTIVES,
+137724,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
+137728,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
+137743,excluded,,"Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)"
+137840,programme,US-STATE-COPPER-MINE,
 137864,programme,US-DOE-STORAGE-RDD,
 138071,programme,US-DOE-STORAGE-RDD,
 138077,programme,US-DOE-STORAGE-RDD,
@@ -348,11 +361,17 @@ entry_id,decision,record_id,reason
 138466,programme,US-DOE-NUCLEAR-RDD,
 138484,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 139135,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
+139136,excluded,,Carbon storage (CarbonSAFE) or sustainable aviation fuel grants; not one of the 11 technologies
 139137,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
+139138,excluded,,Carbon storage (CarbonSAFE) or sustainable aviation fuel grants; not one of the 11 technologies
+139144,excluded,,Carbon storage (CarbonSAFE) or sustainable aviation fuel grants; not one of the 11 technologies
+139146,excluded,,Carbon storage (CarbonSAFE) or sustainable aviation fuel grants; not one of the 11 technologies
 139452,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 139455,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 139456,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 139458,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
+139461,excluded,,"Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)"
+139472,excluded,,"Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)"
 139478,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 139643,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 139711,programme,US-BIL-BATTERY-GRANTS,
@@ -391,6 +410,8 @@ entry_id,decision,record_id,reason
 140513,programme,US-STATE-BATTERY-INCENTIVES,
 140518,programme,US-ARPAE-HVDC,
 140907,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
+140977,programme,US-ENERGY-ACT-2020-MINERALS,
+140984,programme,US-STATE-BATTERY-INCENTIVES,
 140986,programme,US-HEMLOCK-POLYSILICON,
 141028,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 141061,excluded,,"Unrelated product sharing an HS code (countertops, abrasives, steel grating, door parts, trailers, concrete strand, barium chloride, alloy sheet, PTFE, pipe fittings, gazebos, gas cylinders, brass sheet, artist canvas)"
@@ -402,7 +423,9 @@ entry_id,decision,record_id,reason
 141398,programme,US-ADCVD-OCTG-PIPE,
 141399,programme,US-ADCVD-OCTG-PIPE,
 141462,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
+141614,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 141673,programme,US-HEMLOCK-POLYSILICON,
+142399,excluded,,"Investment screening, drones or IT manufacturing; not these cells"
 142491,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 142493,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 142731,programme,US-DOE-LOANS-BATT,
@@ -410,6 +433,7 @@ entry_id,decision,record_id,reason
 142777,programme,US-DOE-LPO-SOLAR,
 142778,programme,US-DOE-LOANS-BATT,
 142779,programme,US-DOE-LOANS-EV,
+142853,programme,US-DOE-GRID-RDD,
 144084,excluded,,"Unrelated product sharing an HS code (countertops, abrasives, steel grating, door parts, trailers, concrete strand, barium chloride, alloy sheet, PTFE, pipe fittings, gazebos, gas cylinders, brass sheet, artist canvas)"
 144099,programme,US-AUTO-232,
 144390,excluded,,"Unrelated product sharing an HS code (countertops, abrasives, steel grating, door parts, trailers, concrete strand, barium chloride, alloy sheet, PTFE, pipe fittings, gazebos, gas cylinders, brass sheet, artist canvas)"
@@ -431,6 +455,8 @@ entry_id,decision,record_id,reason
 146607,excluded,,"P.L. 119-21 provision outside these cells, linked through HS codes (45Z clean-fuel credit; steel procurement rule)"
 146609,excluded,,"P.L. 119-21 provision outside these cells, linked through HS codes (45Z clean-fuel credit; steel procurement rule)"
 146766,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
+147907,programme,US-ADCVD-OCTG-PIPE,
+147908,programme,US-ADCVD-OCTG-PIPE,
 148197,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 148485,programme,US-ADCVD-SOLAR,
 148486,programme,US-ADCVD-SOLAR,
@@ -448,28 +474,38 @@ entry_id,decision,record_id,reason
 150987,programme,US-FTA-LOW-NO,
 150989,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 151099,programme,US-DOE-REE-GRANTS,
+151142,programme,US-DOE-GEN3-SMR,
 151436,programme,US-USG-EQUITY-MINERALS,
 151609,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 151797,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
+151799,excluded,,"Investment screening, drones or IT manufacturing; not these cells"
 151800,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
+151922,excluded,,"Investment screening, drones or IT manufacturing; not these cells"
 151930,programme,US-DOE-LEU-HALEU,
 151946,programme,US-DOE-LEU-HALEU,
 151947,programme,US-DOE-LEU-HALEU,
 151948,programme,US-DOE-LEU-HALEU,
 152150,excluded,,"Unrelated product sharing an HS code (countertops, abrasives, steel grating, door parts, trailers, concrete strand, barium chloride, alloy sheet, PTFE, pipe fittings, gazebos, gas cylinders, brass sheet, artist canvas)"
 152151,excluded,,"Unrelated product sharing an HS code (countertops, abrasives, steel grating, door parts, trailers, concrete strand, barium chloride, alloy sheet, PTFE, pipe fittings, gazebos, gas cylinders, brass sheet, artist canvas)"
+152666,programme,US-USG-EQUITY-MINERALS,
+152669,programme,US-USG-EQUITY-MINERALS,
 152698,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
+152702,programme,US-DOE-REE-GRANTS,
 152717,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 153167,programme,US-REE-MAGNET-FINANCE,
 153168,programme,US-REE-MAGNET-FINANCE,
+153822,excluded,,"Unrelated product sharing an HS code (flexible fridge magnets, steel cylinders, van trailers) or steelmaking graphite electrodes"
 153823,excluded,,"Steelmaking graphite electrodes, not battery anode material (HS code shared)"
 154126,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 154193,programme,US-AUTO-232,
 154490,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
+154548,programme,US-ADCVD-SILICON-METAL,
 154667,programme,US-DPA-DETERMINATIONS,
 154668,programme,US-DPA-DETERMINATIONS,
 154669,programme,US-DPA-DETERMINATIONS,
+154672,programme,US-DPA-FOSSIL-2026,
 154673,programme,US-DPA-FOSSIL-2026,
+154674,programme,US-DPA-FOSSIL-2026,
 154679,programme,US-DPA-FOSSIL-2026,
 154680,programme,US-DPA-FOSSIL-2026,
 154681,programme,US-DPA-FOSSIL-2026,
@@ -479,6 +515,7 @@ entry_id,decision,record_id,reason
 154686,programme,US-DPA-DETERMINATIONS,
 154688,programme,US-DPA-DETERMINATIONS,
 154689,programme,US-DPA-DETERMINATIONS,
+154867,programme,US-ADCVD-OCTG-PIPE,
 154869,programme,US-ADCVD-OCTG-PIPE,
 154898,programme,US-DOE-NUCLEAR-RDD,
 155672,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
@@ -495,11 +532,14 @@ entry_id,decision,record_id,reason
 157665,programme,US-ADCVD-AL-WIRE-CABLE,
 157681,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 157952,programme,US-FCC-COVERED-INVERTERS,
+157953,programme,US-FCC-COVERED-INVERTERS,
 158023,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 158024,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
 158276,programme,US-BIS-BLACKMASS-EXPORTS,
+158421,programme,US-USG-EQUITY-MINERALS,
 158606,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
 158608,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
+158640,excluded,,"Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)"
 158691,programme,US-FORCED-LABOUR-EXCLUSIONS,
 158938,programme,US-DOE-2026-BATTERY-MATERIALS-GRANTS,
 158940,programme,US-DOE-2026-BATTERY-MATERIALS-GRANTS,
@@ -512,3 +552,14 @@ entry_id,decision,record_id,reason
 159045,programme,US-DOW-SERRA-VERDE-OFFTAKE,
 159312,programme,US-USG-EQUITY-MINERALS,
 159617,excluded,,"Not one of the 11 technologies, linked through shared HS codes (fuel cells, fusion, drones, optical glass, rad-hard and defence electronics, circuit boards, industrial drives and motors, defence aluminium, munitions, gallium and scandium, ore characterisation, carbon storage, sustainable aviation fuel, renewable natural gas, aero-engines, linear generators, specialty materials)"
+160211,programme,US-232-POLYSILICON,
+160212,programme,US-232-POLYSILICON,
+160577,programme,US-ADCVD-ALUMINIUM-FOIL,
+160698,programme,US-STATE-BATTERY-INCENTIVES,
+160733,programme,US-DOE-NUCLEAR-RDD,
+161340,excluded,,"Semiconductor, CHIPS, quantum or microelectronics measure linked through semiconductor HS codes, not PV"
+161558,programme,US-ADCVD-OCTG-PIPE,
+161861,excluded,,"Unrelated product sharing an HS code (flexible fridge magnets, steel cylinders, van trailers) or steelmaking graphite electrodes"
+162151,programme,US-DOE-IDP-GRID-MATERIALS,
+162152,programme,US-DOE-IDP-GRID-MATERIALS,
+162704,excluded,,"Old tariff reclassification, AGOA change, binational bank loans, biogas, shipbuilding, coal export insurance or unclear state and DOE loans (verify)"

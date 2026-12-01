@@ -33,6 +33,15 @@ nipo.excl("Not one of the 11 technologies (maritime, agri-tech, self-driving, ch
 nipo.excl("UKEF support for a UK developer's projects abroad; outward investment", [148690])
 nipo.excl("Import licensing of nuclear materials (safeguards); not support for the cell", [83605])
 
+# December 2026 extract (as of 2026-11-23): entries new to the candidates
+nipo.fold("UK-LDES", [136267])
+nipo.fold("UK-NATIONAL-WEALTH-FUND", [138488])
+nipo.fold("UK-DRIVE35-ATF", [146891])
+nipo.fold("UK-UKEF-ENERGY-EXPORTS", [148693, 145853, 148253])
+nipo.excl("UKEF support for projects abroad or exports outside these cells (ports, bridges, dams, construction equipment, foreign solar and wind farms)",
+          [154116, 145930, 104852, 138817, 148680, 148678, 145776])
+nipo.excl("Outside these cells (engine oils, wafer fab, aviation fuel, materials R&D, retail energy supplier bailout)", [141824, 130082, 161823, 160489, 100153])
+
 pams = Screen()
 pams.fold("UK-CFD", [3413, 6932, 3414])
 pams.fold("UK-LDES", [10922, 11301, 11581])
