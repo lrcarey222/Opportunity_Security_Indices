@@ -115,10 +115,12 @@ test_that("NEIS-coverage comparison keeps RD&D, drops only out-of-scope lines, a
   expect_equal(as_spread_fund(100, 2021:2030)$usd, rep(10, 10))
 })
 
-test_that("support to oil, gas and coal becomes its own segment, except RD&D", {
-  expect_equal(as_fossil_type(c("Grants", "RD&D", "Loans and equity (subsidy value)", "Tax credits", "Grants"), c("Oil", "Coal", "Gas", "Solar", NA)),
-               c("Fossil fuel producer support", "RD&D", "Fossil fuel producer support", "Tax credits", "Grants"))
-  expect_true("Fossil fuel producer support" %in% AS_SUPPORT_TYPES)
+test_that("support to fossil fuels and to non-EV transport become their own segments, except RD&D", {
+  expect_equal(as_segment_type(c("Grants", "RD&D", "Loans and equity (subsidy value)", "Tax credits", "Grants", "Tax credits", "RD&D"),
+                               c("Oil", "Coal", "Gas", "Solar", NA, "Transport (non-EV)", "Transport (non-EV)")),
+               c("Fossil fuel producer support", "RD&D", "Fossil fuel producer support", "Tax credits", "Grants",
+                 "Non-EV vehicles and transport", "RD&D"))
+  expect_true(all(AS_SET_ASIDE_TYPES %in% AS_SUPPORT_TYPES))
 })
 
 test_that("IEA RD&D in national currency keeps public RD&D rows only", {

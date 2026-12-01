@@ -65,10 +65,10 @@ countries <- names_all[c("USA", toupper(built$iso))]
 b <- rd(file.path(fs_dir, "file_b_lines.csv"))
 b <- b[as.logical(b$counts_as_support) & !startsWith(b$federal_account_symbol, "020-"), , drop = FALSE]
 us <- data.frame(year = as.integer(b$fiscal_year), scope = b$scope, archetype = b$archetype, stage = b$stage,
-                 type = as_fossil_type(as_support_type("", b$archetype), b$tech), usd = num(b$obligations))
+                 type = as_segment_type(as_support_type("", b$archetype), b$tech), usd = num(b$obligations))
 te <- rd(file.path(fs_dir, "tax_expenditures.csv")); te <- te[te$first_year == "TRUE", , drop = FALSE]
 us <- rbind(us, data.frame(year = as.integer(te$fiscal_year), scope = te$scope, archetype = te$archetype, stage = te$stage,
-                           type = as_fossil_type(ifelse(grepl("^25D$|30D", te$provision), "Purchase and deployment incentives", "Tax credits"), te$tech),
+                           type = as_segment_type(ifelse(grepl("^25D$|30D", te$provision), "Purchase and deployment incentives", "Tax credits"), te$tech),
                            usd = num(te$amount)))
 rows <- list(USA = us)
 
@@ -82,7 +82,7 @@ ledger <- function(iso) {
   r <- rd(p("data", "processed", paste0(tolower(iso), "_subsidies"), paste0(tolower(iso), "_subsidy_records.csv"))); y <- as.integer(r$year)
   dem <- if (is.null(r$demand_side)) rep(FALSE, nrow(r)) else r$demand_side == "TRUE"
   d <- data.frame(year = y, scope = r$scope, archetype = r$archetype, stage = r$stage,
-                  type = as_fossil_type(ifelse(dem, "Purchase and deployment incentives", as_support_type(r$instrument, r$archetype)), r$tech),
+                  type = as_segment_type(ifelse(dem, "Purchase and deployment incentives", as_support_type(r$instrument, r$archetype)), r$tech),
                   usd = num(r[[paste0("subsidy_", lc)]]) * usd_per[[iso]](y), program = r$program)
   has_iea <- any(iea$iso3 == iso & iea$tech == "TOTAL")
   if (!has_iea) return(d[, 1:6])
@@ -162,21 +162,25 @@ utils::write.csv(qc_ceepr, file.path(out_dir, "qc_ceepr_overlap.csv"), row.names
 
 # Chart: horizontal stacked bars, one panel per measure (each panel its own axis), countries ordered by support excluding fossil fuel producer support.
 pal <- c("RD&D" = "#2a78d6", "Grants" = "#eb6834", "Tax credits" = "#1baf7a", "Purchase and deployment incentives" = "#eda100",
-         "Loans and equity (subsidy value)" = "#e87ba4", "Fossil fuel producer support" = "#5f5a54")   # slots 1-5 + a neutral for fossil
+         "Loans and equity (subsidy value)" = "#e87ba4", "Non-EV vehicles and transport" = "#aab4be",
+         "Fossil fuel producer support" = "#5f5a54")   # slots 1-5 + two neutrals for the set-aside segments
 res$type <- factor(res$type, levels = rev(AS_SUPPORT_TYPES))
 m1 <- "All energy and minerals industrial policy support"
-k1 <- res$measure == m1 & res$type != "Fossil fuel producer support"
+k1 <- res$measure == m1 & !(res$type %in% AS_SET_ASIDE_TYPES)   # sort by net support (set-aside segments excluded)
 ord <- names(sort(tapply(res$pct_gdp[k1], res$country[k1], sum)))
 res$country <- factor(res$country, levels = ord)
 res$measure <- factor(res$measure, levels = c(m1, "Manufacturing (refining, components, assembly)"))
 lab <- stats::aggregate(pct_gdp ~ country + measure, data = res, FUN = sum)
 lab$text <- sprintf("%.3f%%", lab$pct_gdp)
-# Bars that are mostly fossil producer support also show the rest, so clean support is legible (Mexico: Pemex).
-fos <- stats::aggregate(pct_gdp ~ country + measure, data = res[res$type == "Fossil fuel producer support", , drop = FALSE], FUN = sum)
+# Bars that are at least a quarter set-aside support also show the net value (Mexico: Pemex; South Africa: APDP and Eskom).
+fos <- stats::aggregate(pct_gdp ~ country + measure, data = res[res$type %in% AS_SET_ASIDE_TYPES, , drop = FALSE], FUN = sum)
 fk <- match(paste(lab$country, lab$measure), paste(fos$country, fos$measure)); fv <- ifelse(is.na(fk), 0, fos$pct_gdp[fk])
 big <- fv >= 0.25 * lab$pct_gdp & fv > 0 & lab$pct_gdp >= 0.0005   # skip bars that round to 0.000%
 ex <- lab$pct_gdp - fv
-lab$text[big] <- ifelse(ex[big] < 0.0005, paste0(lab$text[big], ", all fossil"), sprintf("%s (%.3f%% ex-fossil)", lab$text[big], ex[big]))
+fo <- stats::aggregate(pct_gdp ~ country + measure, data = res[res$type == "Fossil fuel producer support", , drop = FALSE], FUN = sum)
+fo_v <- fo$pct_gdp[match(paste(lab$country, lab$measure), paste(fo$country, fo$measure))]; fo_v[is.na(fo_v)] <- 0
+lab$text[big] <- ifelse(ex[big] < 0.0005, paste0(lab$text[big], ifelse(fo_v[big] >= fv[big] - 0.0005, ", all fossil", ", all set aside")),
+                        sprintf("%s (%.3f%% net)", lab$text[big], ex[big]))
 # Outliers (Italy's Superbonus): a bar above 2x the second-highest total in its panel is drawn to 1.5x that total with its
 # segments scaled in proportion; the label keeps the full value and says the bar is truncated.
 res$draw <- res$pct_gdp
@@ -201,7 +205,8 @@ g <- ggplot(res, aes(x = draw, y = country, fill = type)) +
        subtitle = "Annual average as a share of GDP, at subsidy value: RD&D, grants (incl. production payments), tax credits and purchase incentives in full; loans and equity at their below-market value",
        x = NULL, y = NULL,
        caption = paste("National government; NEIS policy-framework coverage (all fiscal instruments, technologies and stages; consumer energy-price relief excluded). Manufacturing panel excludes RD&D (no stage).",
-                       "Fossil fuel producer support: all non-RD&D support to oil, gas and coal (Pemex, REPETRO, Trans Mountain, coal transfers).",
+                       "Set aside as their own segments (any instrument except RD&D): fossil fuel producer support (oil, gas and coal: Pemex, REPETRO, Trans Mountain, Eskom's coal share)",
+                       "and non-EV vehicles and transport (South Africa's APDP, Brazil's automotive regimes). Net = total excluding both; countries are sorted by net support.",
                        "RD&D: IEA public energy RD&D where the IEA reports the country (plus Japan's Green Innovation Fund), else the ledger's R&D; US federal R&D and demonstration obligations. GDP: IMF WEO.",
                        "Country notes (certified maximums, forward estimates, Trans Mountain, Germany's EEG budget transfers) and sources: docs/subsidy-comparison-methodology.md and each country's ledger doc.", sep = "\n")) +
   theme_minimal(base_size = 11) +

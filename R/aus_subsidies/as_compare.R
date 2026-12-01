@@ -14,13 +14,20 @@ AS_DROP_ARCHETYPES <- c("out_of_scope", "program_administration")
 AS_RDD_ARCHETYPES <- c("rd_grant_mission", "demonstration_funding")
 AS_MANUFACTURING_STAGES <- c("Refining", "Components", "Assembly")
 AS_SUPPORT_TYPES <- c("RD&D", "Grants", "Tax credits", "Purchase and deployment incentives", "Loans and equity (subsidy value)",
-                      "Fossil fuel producer support")
+                      "Non-EV vehicles and transport", "Fossil fuel producer support")
+AS_SET_ASIDE_TYPES <- c("Non-EV vehicles and transport", "Fossil fuel producer support")
 AS_FOSSIL_TECHS <- c("Oil", "Gas", "Coal")
+AS_TRANSPORT_TECHS <- c("Transport (non-EV)")
 
-# Support to oil, gas and coal (any instrument except RD&D) becomes its own segment, so fossil producer support (Pemex,
-# REPETRO, Trans Mountain, coal transfers) is not read as clean industrial strategy. RD&D stays RD&D: IEA totals carry
-# their small fossil share without a split.
-as_fossil_type <- function(type, tech) ifelse(!is.na(tech) & tech %in% AS_FOSSIL_TECHS & type != "RD&D", "Fossil fuel producer support", type)
+# Two kinds of support are set aside as their own segments (any instrument except RD&D), so they are not read as clean
+# industrial strategy: support to oil, gas and coal (Pemex, REPETRO, Trans Mountain, Eskom's coal fleet), and support to
+# combustion vehicles and other non-EV transport (South Africa's APDP, Brazil's automotive regimes). RD&D stays RD&D:
+# IEA totals carry their small fossil share without a split.
+as_segment_type <- function(type, tech) {
+  keep <- is.na(tech) | type == "RD&D"
+  ifelse(!keep & tech %in% AS_FOSSIL_TECHS, "Fossil fuel producer support",
+    ifelse(!keep & tech %in% AS_TRANSPORT_TECHS, "Non-EV vehicles and transport", type))
+}
 
 as_support_type <- function(instrument, archetype) {
   ifelse(archetype %in% AS_RDD_ARCHETYPES, "RD&D",

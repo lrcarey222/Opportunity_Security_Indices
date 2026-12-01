@@ -31,13 +31,19 @@ subsidy ledgers on one basis (`R/aus_subsidies/as_compare.R`).
 
 The manufacturing panel leaves RD&D out: IEA budgets carry a technology but no supply-chain stage.
 
-## Fossil fuel producer support
+## Set-aside segments: fossil fuel producer support and non-EV vehicles and transport
 
-All non-RD&D support to oil, gas and coal (any instrument) is shown as its own segment, so producer support such as
-Pemex capital injections, Brazil's REPETRO, Trans Mountain, Uniper and coal-company transfers is not read as clean
-industrial strategy. RD&D stays in the RD&D segment (IEA totals carry a small fossil share without a split). Bars that are
-at least a quarter fossil also carry their ex-fossil value in the label. Countries are sorted by support excluding fossil
-fuel producer support (the table below too).
+Two kinds of support are shown as their own segments (any instrument except RD&D), so they are not read as clean
+industrial strategy, and countries are sorted by **net** support (total excluding both):
+
+- **Fossil fuel producer support:** support to oil, gas and coal (Pemex capital injections, Brazil's REPETRO, Trans
+  Mountain, Uniper, Eskom's coal share, Argentina's gas production payments, coal-company transfers).
+- **Non-EV vehicles and transport** (the `Transport (non-EV)` cells, adjacent scope): general vehicle-assembly
+  programmes (South Africa's APDP and AIS, Brazil's regional automotive regime, Rota 2030 and 70% of Mover, Hyundai's
+  Saudi plant) plus small rail, freight and waterway lines.
+
+RD&D stays in the RD&D segment (IEA totals carry a small fossil share without a split). Bars that are at least a
+quarter set-aside support carry their net value in the label.
 
 ## Demand side
 
@@ -48,31 +54,30 @@ the ledgers already hold them.
 
 ## Results (2021-2025, annual average share of GDP)
 
-| | RD&D | Grants | Tax credits | Purchase and deployment incentives | Loans and equity | Fossil fuel producer support | Total | Ex-fossil |
-|---|---|---|---|---|---|---|---|---|
-| Italy | 0.016% | 0.130% | 0.024% | 1.701% | 0.003% | 0.000% | **1.875%** | 1.874% |
-| Germany | 0.062% | 0.298% | 0.000% | 0.276% | 0.002% | 0.031% | **0.670%** | 0.639% |
-| South Africa | 0.000% | 0.000% | 0.429% | 0.011% | 0.180% | 0.622% | **1.241%** | 0.619% |
-| France | 0.083% | 0.126% | 0.026% | 0.090% | 0.000% | 0.000% | **0.325%** | 0.325% |
-| United States | 0.041% | 0.090% | 0.106% | 0.048% | 0.006% | 0.013% | **0.305%** | 0.292% |
-| Indonesia | 0.000% | 0.178% | 0.049% | 0.007% | 0.017% | 0.005% | **0.257%** | 0.251% |
-| Canada | 0.058% | 0.053% | 0.041% | 0.040% | 0.019% | 0.044% | **0.254%** | 0.211% |
-| Japan | 0.084% | 0.046% | 0.000% | 0.068% | 0.000% | 0.001% | **0.198%** | 0.197% |
-| Brazil | 0.039% | 0.000% | 0.139% | 0.000% | 0.014% | 0.118% | **0.310%** | 0.192% |
-| Korea | 0.035% | 0.007% | 0.002% | 0.101% | 0.000% | 0.000% | **0.145%** | 0.145% |
-| Argentina | 0.024% | 0.043% | 0.074% | 0.001% | 0.000% | 0.246% | **0.387%** | 0.141% |
-| United Kingdom | 0.049% | 0.064% | 0.000% | 0.017% | 0.000% | 0.000% | **0.130%** | 0.130% |
-| Australia | 0.014% | 0.023% | 0.000% | 0.055% | 0.026% | 0.007% | **0.125%** | 0.118% |
-| Türkiye | 0.003% | 0.009% | 0.039% | 0.000% | 0.002% | 0.055% | **0.107%** | 0.052% |
-| India | 0.010% | 0.019% | 0.000% | 0.015% | 0.005% | 0.007% | **0.055%** | 0.048% |
-| Mexico | 0.002% | 0.000% | 0.031% | 0.010% | 0.000% | 1.200% | **1.242%** | 0.042% |
-| Saudi Arabia | 0.000% | 0.003% | 0.000% | 0.000% | 0.017% | 0.001% | **0.021%** | 0.020% |
+| | RD&D | Grants | Tax credits | Purchase and deployment incentives | Loans and equity | Non-EV vehicles and transport | Fossil fuel producer support | Total | Net |
+|---|---|---|---|---|---|---|---|---|---|
+| Italy | 0.016% | 0.130% | 0.024% | 1.701% | 0.003% | 0.000% | 0.000% | 1.875% | **1.874%** |
+| Germany | 0.062% | 0.298% | 0.000% | 0.276% | 0.002% | 0.000% | 0.031% | 0.670% | **0.639%** |
+| France | 0.083% | 0.126% | 0.026% | 0.090% | 0.000% | 0.000% | 0.000% | 0.325% | **0.325%** |
+| United States | 0.041% | 0.088% | 0.106% | 0.048% | 0.006% | 0.002% | 0.013% | 0.305% | **0.290%** |
+| Indonesia | 0.000% | 0.178% | 0.049% | 0.007% | 0.017% | 0.000% | 0.005% | 0.257% | **0.251%** |
+| Canada | 0.058% | 0.053% | 0.041% | 0.040% | 0.019% | 0.000% | 0.044% | 0.254% | **0.211%** |
+| South Africa | 0.000% | 0.000% | 0.015% | 0.011% | 0.180% | 0.414% | 0.622% | 1.241% | **0.206%** |
+| Japan | 0.084% | 0.046% | 0.000% | 0.068% | 0.000% | 0.000% | 0.001% | 0.198% | **0.197%** |
+| Korea | 0.035% | 0.007% | 0.002% | 0.101% | 0.000% | 0.000% | 0.000% | 0.145% | **0.145%** |
+| Argentina | 0.024% | 0.043% | 0.074% | 0.001% | 0.000% | 0.000% | 0.246% | 0.387% | **0.141%** |
+| Brazil | 0.039% | 0.000% | 0.087% | 0.000% | 0.013% | 0.053% | 0.118% | 0.310% | **0.139%** |
+| United Kingdom | 0.049% | 0.064% | 0.000% | 0.017% | 0.000% | 0.000% | 0.000% | 0.130% | **0.130%** |
+| Australia | 0.014% | 0.023% | 0.000% | 0.055% | 0.026% | 0.000% | 0.007% | 0.125% | **0.118%** |
+| Türkiye | 0.003% | 0.009% | 0.039% | 0.000% | 0.002% | 0.000% | 0.055% | 0.107% | **0.052%** |
+| India | 0.010% | 0.019% | 0.000% | 0.015% | 0.005% | 0.000% | 0.007% | 0.055% | **0.048%** |
+| Mexico | 0.002% | 0.000% | 0.031% | 0.010% | 0.000% | 0.000% | 1.200% | 1.242% | **0.042%** |
+| Saudi Arabia | 0.000% | 0.003% | 0.000% | 0.000% | 0.017% | 0.000% | 0.001% | 0.021% | **0.020%** |
 
 Manufacturing stages only (RD&D excluded): Mexico 0.248% (all fossil), France 0.049%, Japan 0.032%, Indonesia 0.031%,
-Italy 0.022%, Canada 0.021%, United States 0.017%, Germany 0.014%, Brazil 0.012% (0.004% ex-fossil), Australia 0.011%
-(0.008% ex-fossil), Saudi Arabia 0.010%, United Kingdom 0.004%, India 0.003% (all fossil), Korea 0.003%, Argentina
-0.001%, South Africa 0.000% (all fossil), Türkiye 0.000%. Mexico's manufacturing bar is Pemex refining support (cut on
-the chart).
+Italy 0.022%, Canada 0.021%, United States 0.017%, Germany 0.014%, Brazil 0.012% (0.004% net), Australia 0.011%
+(0.008% net), Saudi Arabia 0.010%, United Kingdom 0.004%, India 0.003% (all fossil), Korea 0.003%, Argentina 0.001%,
+South Africa 0.000%, Türkiye 0.000%. Mexico's manufacturing bar is Pemex refining support (cut on the chart).
 
 ## Country notes
 
