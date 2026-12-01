@@ -1,6 +1,6 @@
 "tech","supply_chain","small","medium","large","mixed_high_medium","mixed_medium_low","mixed_high_low","mixed_high_medium_low","not_assessed","n_cells","n_layers_per_cell"
 "Batteries","Extraction",0,57,147,0,0,0,0,10,214,0
-"Batteries","Refining",0,90,114,0,0,0,0,10,214,3
+"Batteries","Refining",0,75,113,16,0,0,0,10,214,3
 "Batteries","Components",0,78,125,0,0,0,0,11,214,0
 "Batteries","Assembly",0,0,110,3,20,17,54,10,214,4
 "Batteries","Deployment",0,58,140,0,0,0,0,16,214,0

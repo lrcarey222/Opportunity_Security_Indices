@@ -22,17 +22,20 @@
 "Batteries","Assembly","bess-enclosure","deploy","deploy",127
 "Batteries","Assembly","bess-enclosure","not_assessed","not_assessed",10
 "Batteries","Assembly","bess-enclosure",,,5
-"Batteries","Refining","bess-anode","compete","compete",90
-"Batteries","Refining","bess-anode","deploy","deploy",114
+"Batteries","Refining","bess-anode","compete","compete",75
+"Batteries","Refining","bess-anode","deploy","deploy",113
 "Batteries","Refining","bess-anode","not_assessed","not_assessed",10
+"Batteries","Refining","bess-anode","secure","secure",16
 "Batteries","Refining","bess-anode",,,5
-"Batteries","Refining","bess-cathode","compete","compete",90
-"Batteries","Refining","bess-cathode","deploy","deploy",114
+"Batteries","Refining","bess-cathode","compete","compete",75
+"Batteries","Refining","bess-cathode","compete","secure",16
+"Batteries","Refining","bess-cathode","deploy","deploy",113
 "Batteries","Refining","bess-cathode","not_assessed","not_assessed",10
 "Batteries","Refining","bess-cathode",,,5
-"Batteries","Refining","li-chemicals","compete","compete",90
-"Batteries","Refining","li-chemicals","deploy","deploy",114
+"Batteries","Refining","li-chemicals","compete","compete",75
+"Batteries","Refining","li-chemicals","deploy","deploy",113
 "Batteries","Refining","li-chemicals","not_assessed","not_assessed",10
+"Batteries","Refining","li-chemicals","secure","secure",16
 "Batteries","Refining","li-chemicals",,,5
 "Electric Grid","Assembly","bess-pcs","compete","compete",75
 "Electric Grid","Assembly","bess-pcs","compete","secure",24
