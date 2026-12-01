@@ -40,7 +40,7 @@ T = [
  (r"aircraft|aviation propulsion|marine propulsion", "Transport (non-EV)|All", ""),
  (r"potash|fertili[sz]er mine", "Out of scope|All", ""),
  (r"clean.?tech(nology)?.{0,30}(and critical.mineral )?manufactur", "Batteries|Assembly:0.3;Electric Vehicles|Assembly:0.2;Solar|Assembly:0.1;Wind|Assembly:0.1;Critical minerals (other)|Refining:0.3", "mixed_mfg"),
- (r"mineral exploration|exploration and development", "Critical minerals (other)|Extraction", ""),
+ (r"mineral exploration|exploration and development|metal and mineral mining|(metal|mineral) mining", "Critical minerals (other)|Extraction", ""),
  (r"\bfusion", "Nuclear|Deployment", ""),
  (r"waste.to.fuel|waste.to.energy", "Bioenergy and fuels|All", ""),
  (r"(wind).{0,30}(blade|nacelle|tower|turbine manufactur|component)", "Wind|{stage}", "wind"),

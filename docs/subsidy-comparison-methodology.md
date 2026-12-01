@@ -43,6 +43,7 @@ the ledgers already hold them.
 | | RD&D | Grants | Tax credits | Purchase and deployment incentives | Loans and equity | Total |
 |---|---|---|---|---|---|---|
 | Italy | 0.016% | 0.131% | 0.024% | 1.701% | 0.003% | **1.875%** |
+| Mexico | 0.002% | 0.014% | 0.417% | 0.010% | 0.799% | **1.242%** |
 | Germany | 0.062% | 0.329% | 0.000% | 0.276% | 0.002% | **0.670%** |
 | France | 0.083% | 0.126% | 0.026% | 0.090% | 0.000% | **0.325%** |
 | Brazil | 0.039% | 0.000% | 0.257% | 0.000% | 0.014% | **0.310%** |
@@ -54,7 +55,7 @@ the ledgers already hold them.
 | Australia | 0.014% | 0.030% | 0.000% | 0.055% | 0.026% | **0.125%** |
 | India | 0.010% | 0.026% | 0.000% | 0.015% | 0.005% | **0.055%** |
 
-Manufacturing stages only (RD&D excluded): France 0.049%, Japan 0.032%, Italy 0.022%, Canada 0.021%, United States
+Manufacturing stages only (RD&D excluded): Mexico 0.248% (Pemex refining share; bar cut), France 0.049%, Japan 0.032%, Italy 0.022%, Canada 0.021%, United States
 0.017%, Germany 0.014%, Brazil 0.012% (REIQ petrochemical feedstock relief, filed as oil refining), Australia 0.011%,
 United Kingdom 0.004%, India 0.003%, Korea 0.003%.
 
@@ -69,13 +70,15 @@ United Kingdom 0.004%, India 0.003%, Korea 0.003%.
   incentives are mostly BEG building grants and the Umweltbonus.
 - **France:** grants include renewable support paid from the State budget, net of the 2022-23 paybacks.
 - **United Kingdom:** CfDs and the Renewables Obligation are consumer levies (not counted); NWF finance for Sizewell C is on commercial terms (0%).
-- **Italy:** purchase incentives are dominated by the Superbonus and Ecobonus building tax credits (1.70% of GDP); the chart truncates Italy's bar (any bar above twice the next is drawn to 1.5x it and labelled "axis cut").
+- **Italy:** purchase incentives are dominated by the Superbonus and Ecobonus building tax credits (1.70% of GDP). Any bar above twice the next in its panel is drawn to 1.5x that bar and labelled "axis cut".
 - **Brazil:** almost all tax expenditures (REPETRO oil and gas relief, regional income-tax relief at assumed energy
   shares, automotive regimes); BNDES loans at subsidy value. REPETRO has no figure for 2022, 2024 or 2025; filling them
   at the 2021/2023 average would add about 0.15 points.
+- **Mexico:** about 97% is fossil producer support to Pemex (capital contributions at 100%, DUC tax relief, development-bank
+  and P-Caps financing); everything else is about 0.04% of GDP. Fuel-price and electricity-tariff relief is consumer relief (excluded).
 - **India:** Union budget cash only (fiscal years dated at 31 March); manufacturing PLI and green-hydrogen awards had
   paid little by end-2025, so their ceilings are not counted; no tax expenditures extracted yet (tax-credit segment empty).
-- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind>-subsidy-ledger-methodology.md`.
+- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex>-subsidy-ledger-methodology.md`.
 
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 
