@@ -17,7 +17,10 @@ import { InfoTip } from '../../../components/InfoTip.tsx';
 import { PageHead, Tag } from '../../../components/ui.tsx';
 import { DATA_FRESHNESS_NOTE, MODULE_QUESTION } from '../../../content/vocabulary.ts';
 import { downloadText, fileSlug } from '../../../lib/download.ts';
-import { countryPostureRows, postureCsvText, postureProvenance, strategySentence } from '../../../posture/index.ts';
+// Leaf imports, not the posture/index.ts barrel: the memo view mounts this header, and Vite 8 (Rolldown) would
+// bring the barrel's whole chunk (drawer, matrix, Plot) with it.
+import { countryPostureRows, postureCsvText, postureProvenance } from '../../../posture/derive.ts';
+import { strategySentence } from '../../../posture/strategy.ts';
 import { POSTURE_CSV_COLS, postureCsvRows } from '../../../posture/derive.ts';
 import { networkOf } from '../../../posture/partnerEligibility.ts';
 import { ALLIANCE_TAG, allianceTier } from '../../../posture/trustedNetwork.ts';

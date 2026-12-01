@@ -36,6 +36,10 @@ change_data_relation <- function(a, b) {
   if (length(a[["inputs"]]) && length(b[["inputs"]])) return(if (nrow(change_input_diff(a[["inputs"]], b[["inputs"]]))) "changed" else "same")
   has_led <- !is.null(a$inputs_id) && !is.null(b$inputs_id) && !is.na(a$inputs_id) && !is.na(b$inputs_id)
   if (has_led && identical(a$inputs_id, b$inputs_id)) return("same")
+  # a ledger on one side only: the engine's processed inputs cannot be compared, so agreeing raw-input stamps do not
+  # show the data is the same (a run on other processed tables, e.g. another allied scope, keeps the raw vintages)
+  led1 <- function(x) !is.null(x$inputs_id) && !is.na(x$inputs_id)
+  if (xor(led1(a), led1(b))) return(if (identical(a$id, b$id)) "unknown" else "changed")
   if (isTRUE(a$verified) && isTRUE(b$verified) && !has_led) return(if (identical(a$id, b$id)) "same" else "changed")
   if (has_led) return("changed")
   # one side carries a richer stamp than the other (raw-input vintages recorded on one side only): their ids differ by

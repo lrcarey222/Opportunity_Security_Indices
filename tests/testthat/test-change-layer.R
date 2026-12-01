@@ -139,6 +139,9 @@ test_that("identical engine input ledgers make the data verifiably the same; dif
   expect_equal(change_data_relation(led(H1, "i-1")$data, led(H2m, "i-2")$data), "changed")
   expect_equal(change_data_relation(list(id = "d-1"), list(id = "d-1")), "unknown")
   expect_equal(change_data_relation(list(id = "d-1"), list(id = "d-2")), "changed")
+  # a ledger on one side only cannot verify the processed inputs: agreeing raw stamps are "unknown", not "same"
+  expect_equal(change_data_relation(list(id = "d-1", verified = TRUE, inputs_id = "i-1"), list(id = "d-1", verified = TRUE)), "unknown")
+  expect_equal(change_data_relation(list(id = "d-1", verified = TRUE, inputs_id = "i-1"), list(id = "d-2", verified = TRUE)), "changed")
   # a stamp added on one side only is not a data change; moved windows are
   w <- list(benchmark_period = "2022-2024", momentum_period = "2025", momentum_through = "Dec 2025")
   expect_equal(change_data_relation(c(list(id = "d-1"), w), c(list(id = "d-9", verified = TRUE), w)), "unknown")

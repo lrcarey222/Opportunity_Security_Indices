@@ -985,6 +985,66 @@
       },
       "n_cells": 14124,
       "sha256": "b0037981006fa0a303d7c1dc73f85dae102226c428c8f8b45b055f6a87882d91"
+    },
+    {
+      "vintage_id": "2026-12-01-fc146037",
+      "created": "2026-12-01T19:46:22Z",
+      "git_commit": "15bb9a91-dirty",
+      "commit_dirty": true,
+      "stamp_source": "bundle",
+      "provisional": true,
+      "core_file": "dashboard/public/data/posture/posture-core.fc146037.json",
+      "core_commit": null,
+      "method": {
+        "id": "m-d2723682",
+        "engine": "m-38322979",
+        "upstream": "m-173bc6ad",
+        "presentation": "m-9fc18f6a",
+        "label": "decision framework (2026-10-30)",
+        "n_files": 48,
+        "unverified": false,
+        "source": "manifest"
+      },
+      "data": {
+        "id": "d-a09ff558",
+        "benchmark_period": "2022-2024",
+        "momentum_period": "Jan 2025 - Dec 2025",
+        "momentum_through": "Dec 2025",
+        "verified": true,
+        "inputs_id": null,
+        "n_inputs": null,
+        "n_raw_inputs": 11,
+        "inputs": null
+      },
+      "techs": [
+        "Batteries",
+        "Coal",
+        "Electric Grid",
+        "Electric Vehicles",
+        "Gas",
+        "Geothermal",
+        "Green Hydrogen",
+        "Nuclear",
+        "Oil",
+        "Solar",
+        "Wind"
+      ],
+      "stages": [
+        "Extraction",
+        "Refining",
+        "Components",
+        "Assembly",
+        "Deployment",
+        "Recovery"
+      ],
+      "bars": {
+        "need": 0.67,
+        "deployment": 0.6,
+        "prize": 0.6,
+        "cp": 0.75
+      },
+      "n_cells": 14124,
+      "sha256": "f11e64cd5dc5bc5074c2099f39e08652cc19087b1d7ab2661038e328c87f92bc"
     }
   ]
 }
