@@ -62,7 +62,10 @@ T = [
  (r"\bLNG\b|natural gas|gas pipeline|\bgas\b", "Gas|{stage}", ""),
  (r"\bcoal\b", "Coal|{stage}", ""),
  (r"carbon capture|CCUS|CCS|direct air capture", "Industrial decarbonisation|All", ""),
- (r"biofuel|renewable diesel|SAF|sustainable aviation|RNG|biogas|biomethane|biomass|bioenergy", "Bioenergy and fuels|All", ""),
+ (r"biofuel|renewable diesel|SAF|sustainable aviation|RNG|biogas|biomethane|biomass|bioenergy|ethanol|biodiesel", "Bioenergy and fuels|All", ""),
+ (r"general automotive|auto.?parts|freight|waterway|\brail(way)?\b|port decarbon", "Transport (non-EV)|All", ""),
+ (r"industrial (efficiency|gases)|chlor.alkali", "Industrial decarbonisation|All", ""),
+ (r"power generation \(cogeneration|climate.related investment", "Cross-cutting energy|All", ""),
  (r"HVDC|power cables?|submarine cable", "Electric Grid|Deployment", ""),
  (r"raw material|fluorspar|fluorite|graphite mine", "Critical minerals (other)|{stage}", ""),
  (r"skills|training|workforce", "Cross-cutting energy|All", ""),
@@ -130,7 +133,7 @@ for i, r in enumerate(rows):
     for o in overrides:
         if re.search(o["match_regex"], key, re.I):
             for f in ("cells", "archetype", "cim_group", "policy_id", "counts", "subsidy_ratio", "ratio_basis"):
-                if o.get(f): rec[f] = o[f]
+                if o.get(f): rec[f] = "" if o[f] == "none" else o[f]   # "none" clears a field (e.g. cim_group)
             if o.get("amount") == "disbursed" and r["disbursed_amount"]: rec["face_value"] = r["disbursed_amount"]   # e.g. approval ceiling vs amount injected
             if o.get("note"): rec["notes"] = "Override: " + o["note"] + " " + rec["notes"]
             if o.get("counts") == "FALSE": rec["excluded_because"] = "override: " + (o.get("note") or "")
