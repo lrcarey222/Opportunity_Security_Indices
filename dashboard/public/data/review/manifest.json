@@ -1,8 +1,8 @@
 {
   "schema": "aib-review-manifest",
   "schema_version": 1,
-  "built_at": "2026-12-01T02:20:52.438Z",
-  "app_commit": "60e21e55",
+  "built_at": "2026-12-01T08:02:18.215Z",
+  "app_commit": "d6613e90",
   "data_release": {
     "id": "rel-5a2cff95eea6",
     "stamps": {
@@ -135,28 +135,28 @@
   "files": [
     {
       "file": "cases.aib_qc_2027_round1.json",
-      "sha256": "7f47ffff45fa50bb96fd59bf94b7c63a91aef0001bd5228b64bd32e46272af7a",
-      "bytes": 605237
+      "sha256": "913e0a312cb75373de0a6de28782b78658ae0ae91060f592e92e94d603d07e7b",
+      "bytes": 605360
     },
     {
       "file": "fixtures/demo_submissions.json",
-      "sha256": "1ed7f628120ef11d140560d5237ed580b40e8a21b7d3a69c849d898fc3b09b7a",
+      "sha256": "94b4f39eade4649820a26e980d3e25f1630f9fd26358bb579219de47738d8b57",
       "bytes": 101869
     },
     {
       "file": "framework_scenarios.json",
-      "sha256": "8c4de111d64d19c7e7f85cbd392f4a7f92e461411c4c158c665c1e7a8157bce4",
+      "sha256": "34770aaf3b32068340c5961151e37735500d7a8ad8cd83d5b53042033573c17b",
       "bytes": 26319
     },
     {
       "file": "method_cards.json",
-      "sha256": "b9f2aeb9b86e8d2c1613b213ca407781b47b2e862b1c264fbe9e40dfdb3173bf",
-      "bytes": 44147
+      "sha256": "8c4efc95078bc03c9edd86bdb1e65da2bfaeee57b08aaa88a880de24ff735713",
+      "bytes": 44264
     },
     {
       "file": "qc_summary.json",
-      "sha256": "bb411b7990b1b5013ed11dfc6f94006c9330ec24df576b0b31dbc80ceed2a8e5",
-      "bytes": 35809
+      "sha256": "1d3d24253fe205464be1895c287109f1ccf35661631c661ee471bd566ed6c40a",
+      "bytes": 34287
     },
     {
       "file": "robustness.json",
@@ -258,9 +258,9 @@
   ],
   "qc": {
     "status": {
-      "pass": 30,
+      "pass": 31,
       "warn": 8,
-      "fail": 1,
+      "fail": 0,
       "info": 5
     },
     "reproduction": {
@@ -269,8 +269,8 @@
       "rate": 0.9998583970546587
     },
     "golden": {
-      "pass": 21,
-      "fail": 14,
+      "pass": 35,
+      "fail": 0,
       "missing": 0,
       "not_applicable": 0
     }

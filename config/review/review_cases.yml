@@ -287,7 +287,7 @@ cases:
     stage: Components
     assignment_group: electric-grid
     anchor: false
-    why_selected: "Globally competitive but not strategically indispensable: Watch with Competitive Position 0.948 and 9.2% of world supply, because need (0.31) and prize (0.467, the same value in every economy) are both low."
+    why_selected: "A competitive incumbent whose call turns on the node-level prize: Preserve with Competitive Position 0.948 and 9.2% of world supply and low need (0.31), because the prize (0.642, the same value in every economy) is above the bar since the 2026-11-30 score-scale prize and grid Components learning evidence; it was Watch at 0.467."
     explorer_path: "/countries/DEU?node=Electric%20Grid|Components"
     context_fields: [home_share, imports_to_gdp, top_supplier, top_supplier_share, china_share, coercive_import_share, trusted_share, benchmark_share, benchmark_rca, benchmark_exports, export_trend, demand_outlook]
     reveal_fields: [choice, posture, fence, reason, confidence, borderline, need, prize, market, cp, pathway, large_yard_signals, import_dependence, import_hhi, china_bloc, trusted_alternatives, policy_alignment, coercive_top, coercive_top_share, opposite_bloc_share, outlook, prize_note]

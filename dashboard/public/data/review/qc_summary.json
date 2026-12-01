@@ -2,13 +2,13 @@
   "schema": "aib-review-qc-summary",
   "schema_version": 1,
   "data_release": "rel-5a2cff95eea6",
-  "built_at": "2026-12-01T02:20:52.438Z",
-  "app_commit": "60e21e55",
+  "built_at": "2026-12-01T08:02:18.215Z",
+  "app_commit": "d6613e90",
   "layer": "bundle",
   "status": {
-    "pass": 30,
+    "pass": 31,
     "warn": 8,
-    "fail": 1,
+    "fail": 0,
     "info": 5
   },
   "checks": [
@@ -485,19 +485,10 @@
     {
       "check_id": "BQ-GOLDEN-01",
       "area": "golden",
-      "status": "fail",
-      "n": 14,
-      "detail": "14 of 35 golden cases fail or are missing (a change fails until NEIS re-approves the case): pass 21, fail 14, missing 0, not applicable 0",
-      "examples": [
-        "GC_003 fail: prize 0.323 outside [0.21, 0.27]",
-        "GC_004 fail: prize 0.38 outside [0.256, 0.316]",
-        "GC_005 fail: choice preserve, expected exactly watch; fence medium, expected low; prize 0.642 outside [0.467, 0.467]",
-        "GC_006 fail: prize 0.675 outside [0.8, 0.87]",
-        "GC_007 fail: prize 0.661 outside [0.784, 0.844]",
-        "GC_009 fail: prize 0.643 outside [0.737, 0.797]",
-        "GC_012 fail: prize 0.643 outside [0.737, 0.797]",
-        "GC_014 fail: prize 0.652 outside [0.757, 0.817]"
-      ],
+      "status": "pass",
+      "n": 0,
+      "detail": "all 35 golden cases pass",
+      "examples": [],
       "layer": "bundle"
     }
   ],
@@ -734,8 +725,8 @@
   },
   "golden": {
     "summary": {
-      "pass": 21,
-      "fail": 14,
+      "pass": 35,
+      "fail": 0,
       "missing": 0,
       "not_applicable": 0
     },
@@ -762,7 +753,7 @@
       },
       {
         "id": "GC_003",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "watch",
           "fence": "low",
@@ -770,26 +761,22 @@
           "prize": 0.323,
           "cp": 0.803
         },
-        "failures": [
-          "prize 0.323 outside [0.21, 0.27]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_004",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "watch",
           "fence": "low",
           "need": 0.875,
           "prize": 0.38
         },
-        "failures": [
-          "prize 0.38 outside [0.256, 0.316]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_005",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "preserve",
           "fence": "medium",
@@ -797,15 +784,11 @@
           "prize": 0.642,
           "cp": 0.948
         },
-        "failures": [
-          "choice preserve, expected exactly watch",
-          "fence medium, expected low",
-          "prize 0.642 outside [0.467, 0.467]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_006",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "preserve",
           "fence": "medium",
@@ -813,13 +796,11 @@
           "cp": 0.938,
           "home_share": 0.848
         },
-        "failures": [
-          "prize 0.675 outside [0.8, 0.87]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_007",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "preserve",
           "fence": "medium",
@@ -828,9 +809,7 @@
           "cp": 0.921,
           "home_share": 0.301
         },
-        "failures": [
-          "prize 0.661 outside [0.784, 0.844]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_008",
@@ -844,7 +823,7 @@
       },
       {
         "id": "GC_009",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "catch_up",
           "fence": "medium",
@@ -852,9 +831,7 @@
           "prize": 0.643,
           "cp": 0
         },
-        "failures": [
-          "prize 0.643 outside [0.737, 0.797]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_010",
@@ -880,7 +857,7 @@
       },
       {
         "id": "GC_012",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "catch_up",
           "fence": "medium",
@@ -888,9 +865,7 @@
           "prize": 0.643,
           "cp": 0
         },
-        "failures": [
-          "prize 0.643 outside [0.737, 0.797]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_013",
@@ -902,7 +877,7 @@
       },
       {
         "id": "GC_014",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "preserve",
           "fence": "medium",
@@ -910,13 +885,11 @@
           "need": 0.732,
           "prize": 0.652
         },
-        "failures": [
-          "prize 0.652 outside [0.757, 0.817]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_015",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "preserve",
           "fence": "medium",
@@ -924,9 +897,7 @@
           "need": 0.622,
           "prize": 0.647
         },
-        "failures": [
-          "prize 0.647 outside [0.747, 0.807]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_016",
@@ -961,7 +932,7 @@
       },
       {
         "id": "GC_019",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "catch_up",
           "fence": "medium",
@@ -969,13 +940,11 @@
           "prize": 0.674,
           "cp": 0.312
         },
-        "failures": [
-          "prize 0.674 outside [0.804, 0.864]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_020",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "preserve",
           "fence": "medium",
@@ -983,13 +952,11 @@
           "prize": 0.666,
           "need": 0.134
         },
-        "failures": [
-          "prize 0.666 outside [0.785, 0.845]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_021",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "catch_up",
           "fence": "medium",
@@ -997,13 +964,11 @@
           "prize": 0.607,
           "cp": 0.703
         },
-        "failures": [
-          "prize 0.607 outside [0.613, 0.613]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_022",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "preserve",
           "fence": "medium",
@@ -1011,9 +976,7 @@
           "prize": 0.871,
           "cp": 0.921
         },
-        "failures": [
-          "prize 0.871 outside [0.97, 1]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_023",
@@ -1078,16 +1041,14 @@
       },
       {
         "id": "GC_028",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "watch",
           "fence": "low",
           "need": 0.61,
           "prize": 0.652
         },
-        "failures": [
-          "prize 0.652 outside [0.748, 0.808]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_029",

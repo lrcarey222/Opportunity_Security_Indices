@@ -123,11 +123,18 @@ describe.skipIf(!HAVE_REAL)('reasoning of the shipped campaign', () => {
     expect(m.alternatives[0]).toMatchObject({ value: 'watch' });
     expect(m.alternatives[0].margin).toMatch(/Commodity signals 4 of 5/);
   });
-  it('triage Watch (DEU grid components) and Deployment Watch (USA nuclear, 0.597 vs 0.6)', () => {
-    const w = post('DEU', 'Electric Grid', 'Components');
+  it('triage Watch (NLD oil refining), Preserve (DEU grid components) and Deployment Watch (USA nuclear, 0.597 vs 0.6)', () => {
+    // a strong position with low need and a low prize stays open (golden case GC_003)
+    const w = post('NLD', 'Oil', 'Refining');
     expect(w.conclusion.value).toBe('watch');
     expect(w.rule).toMatch(/a strong position alone does not justify intervention/);
     wellFormed({ ...w, technical_path: '/x' });
+    // since the 2026-11-30 score-scale prize and grid Components learning evidence, the node's prize (0.642) is above
+    // the bar, so Germany's top-quarter position is kept and strengthened (golden case GC_005; it was Watch at 0.467)
+    const g = post('DEU', 'Electric Grid', 'Components');
+    expect(g.conclusion.value).toBe('preserve');
+    expect(g.rule).toMatch(/High value and a top-quarter position/);
+    wellFormed({ ...g, technical_path: '/x' });
     const d = post('USA', 'Nuclear', 'Deployment');
     expect(d.alternatives[0]).toMatchObject({ value: 'accelerate', margin: 'Deployment need 0.597 vs bar 0.6 (−0.003)' });
   });
