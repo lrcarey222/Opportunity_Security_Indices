@@ -58,7 +58,8 @@ Manufacturing stages only (RD&D excluded): Japan 0.032%, United States 0.017%, A
 - **Canada:** loans and equity are mostly Trans Mountain at subsidy value; EV battery production contracts at amounts paid.
 - **Germany:** grants include the EEG account transfers from the federal budget (production payments); purchase
   incentives are mostly BEG building grants and the Umweltbonus.
-- Ledger docs: `docs/<aus|jpn|kor|can|deu>-subsidy-ledger-methodology.md`.
+- **France:** grants include renewable support paid from the State budget, net of the 2022-23 paybacks.
+- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra>-subsidy-ledger-methodology.md`.
 
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 

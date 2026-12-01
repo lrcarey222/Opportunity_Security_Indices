@@ -183,7 +183,14 @@ as_ledger <- function(records, fxt) {
 # Totals for comparison with CEEPR RC-2026-10 (Australia: about USD 0.1bn of manufacturing subsidies 2018-2025 for
 # batteries, EVs, rare earths and wind; rare earths USD 91m; grants 78% of the subsidy value).
 AS_CIM_GROUPS <- c("battery", "ev", "rare_earth", "wind")   # CEEPR's scope; battery_flow is reported beside it
+# Records tagged "mixed_mfg" (multi-technology manufacturing credits) count only their in-scope cells: battery cells at
+# manufacturing stages, EV assembly, wind manufacturing.
 as_cim_summary <- function(ledger, years = 2018:2025) {
+  mfg <- c("Refining", "Components", "Assembly")
+  mx <- ledger$cim_group == "mixed_mfg"
+  ledger$cim_group[mx] <- ifelse(ledger$tech[mx] == "Batteries" & ledger$stage[mx] %in% mfg, "battery",
+                                 ifelse(ledger$tech[mx] == "Electric Vehicles" & ledger$stage[mx] == "Assembly", "ev",
+                                        ifelse(ledger$tech[mx] == "Wind" & ledger$stage[mx] %in% mfg, "wind", "")))
   x <- ledger[nzchar(ledger$cim_group) & ledger$year %in% years & ledger$archetype != "rd_grant_mission", , drop = FALSE]
   if (!nrow(x)) return(data.frame())
   stats::aggregate(cbind(face_value_usd2024, subsidy_usd2024) ~ cim_group + instrument, data = x, FUN = sum)
