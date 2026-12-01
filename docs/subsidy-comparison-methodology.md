@@ -59,7 +59,8 @@ Manufacturing stages only (RD&D excluded): Japan 0.032%, United States 0.017%, A
 - **Germany:** grants include the EEG account transfers from the federal budget (production payments); purchase
   incentives are mostly BEG building grants and the Umweltbonus.
 - **France:** grants include renewable support paid from the State budget, net of the 2022-23 paybacks.
-- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra>-subsidy-ledger-methodology.md`.
+- **United Kingdom:** CfDs and the Renewables Obligation are consumer levies (not counted); NWF finance for Sizewell C is on commercial terms (0%).
+- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr>-subsidy-ledger-methodology.md`.
 
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 

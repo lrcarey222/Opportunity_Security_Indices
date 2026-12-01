@@ -35,7 +35,8 @@ T = [
  (r"charg(ing|er)|ZEVIP|EV infrastructure", "Electric Vehicles|Deployment", ""),
  (r"(electric|zero.emission|EV|battery.electric).{0,40}(vehicle|bus|truck).{0,30}(assembl|manufactur|plant|retool|production)|EV assembly|vehicle assembly|retool", "Electric Vehicles|Assembly", "ev"),
  (r"microelectronic|semiconductor|chip fab", "Out of scope|All", ""),
- (r"(electric|fuel.cell|battery).{0,25}bus|electric bus|zero.emission (school )?bus|zero.emission vehicle|electric vehicle|delivery van|bus platform|EV\b", "Electric Vehicles|{stage}", ""),
+ (r"carbon fib(re|er)|lightweight", "Electric Vehicles|Components", ""),
+ (r"(electric|fuel.cell|battery).{0,25}bus|electric (cars?|vans?)|plug.in (cars?|hybrid)|light commercial vehicle|electric bus|zero.emission (school )?bus|zero.emission vehicle|electric vehicle|delivery van|bus platform|EV\b", "Electric Vehicles|{stage}", ""),
  (r"aircraft|aviation propulsion|marine propulsion", "Transport (non-EV)|All", ""),
  (r"potash|fertili[sz]er mine", "Out of scope|All", ""),
  (r"clean.?tech(nology)?.{0,30}(and critical.mineral )?manufactur", "Batteries|Assembly:0.3;Electric Vehicles|Assembly:0.2;Solar|Assembly:0.1;Wind|Assembly:0.1;Critical minerals (other)|Refining:0.3", "mixed_mfg"),
@@ -65,9 +66,12 @@ T = [
  (r"geotherm", "Geothermal|Deployment", ""),
  (r"hydro(power|electric)|pumped storage", "Hydropower|Deployment", ""),
  (r"energy storage|battery storage|BESS", "Batteries|Deployment", ""),
+ (r"flow batter|\bbatter(y|ies)\b", "Batteries|{stage}", ""),
+ (r"heat network|district heat", "Buildings efficiency|Deployment", ""),
+ (r"\btin\b", "Critical minerals (other)|{stage}", ""),
  (r"critical mineral|tungsten|gallium|germanium|antimony|scandium|niobium|tantalum|titanium|zinc|magnesium", "Critical minerals (other)|{stage}", ""),
  (r"renewable|clean (power|electricity|energy)", "Solar|Deployment:0.4;Wind|Deployment:0.4;Hydropower|Deployment:0.2", ""),
- (r"energy R&D|energy technolog|clean ?tech|clean technology|energy research|energy transition|venture capital|growth equity|natural resources", "Cross-cutting energy|All", ""),
+ (r"energy R&D|energy technolog|clean growth|clean ?tech|clean technology|energy research|energy transition|venture capital|growth equity|natural resources", "Cross-cutting energy|All", ""),
 ]
 # Stage from stage_note (first match); used to fill {stage} and to set R&D / demonstration archetypes.
 S = [(r"R&D|research", "R&D"), (r"demonstrat|pilot", "Demo"), (r"consumer|household|purchase", "Deployment"),
