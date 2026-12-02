@@ -69,6 +69,7 @@ the ledgers already hold them.
 | Brazil | 0.039% | 0.000% | 0.087% | 0.000% | 0.013% | 0.053% | 0.118% | 0.310% | **0.139%** |
 | United Kingdom | 0.049% | 0.064% | 0.000% | 0.017% | 0.000% | 0.000% | 0.000% | 0.130% | **0.130%** |
 | Australia | 0.014% | 0.023% | 0.000% | 0.055% | 0.026% | 0.000% | 0.007% | 0.125% | **0.118%** |
+| European Union | 0.011% | 0.068% | 0.000% | 0.021% | 0.007% | 0.000% | 0.004% | 0.110% | **0.106%** |
 | Türkiye | 0.003% | 0.009% | 0.039% | 0.000% | 0.002% | 0.000% | 0.055% | 0.107% | **0.052%** |
 | India | 0.010% | 0.019% | 0.000% | 0.015% | 0.005% | 0.000% | 0.007% | 0.055% | **0.048%** |
 | Mexico | 0.002% | 0.000% | 0.031% | 0.010% | 0.000% | 0.000% | 1.200% | 1.242% | **0.042%** |
@@ -91,6 +92,7 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 | Brazil | 0.000% (0.008%) | 0.004% | 0.092% (0.202%) | 0.042% (0.095%) |
 | United Kingdom | 0.000% | 0.004% | 0.070% | 0.057% |
 | Australia | 0.006% (0.010%) | 0.003% | 0.091% (0.093%) | 0.019% |
+| European Union | 0.001% | 0.004% | 0.083% (0.087%) | 0.019% |
 | Türkiye | 0.003% (0.058%) | 0.000% | 0.010% | 0.038% |
 | India | 0.000% (0.004%) | 0.000% | 0.038% (0.040%) | 0.010% |
 | Mexico | 0.001% (1.198%) | 0.000% | 0.040% (0.043%) | 0.002% |
@@ -125,9 +127,12 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 - **Saudi Arabia:** PIF stakes (Lucid, ACWA Power, Vale Base Metals) count at 0% (commercial-return mandate) and the SEC
   mudaraba conversion at its 5.2% fair-value concession; Aramco's domestic price equalisation (about SAR 160bn a year) is
   consumer relief, which is why Saudi Arabia is lowest.
+- **European Union:** EU budget, EU funds and the EIB Group, as a share of EU-27 GDP; RRF energy spending in Germany,
+  France and Italy is in their ledgers (recorded, not counted here), the other 24 member states' RRF energy spending is
+  in the EU bar, so the EU and member-state bars add up. Uses its own Horizon rows, not the IEA European Commission series.
 - **India:** Union budget cash only (fiscal years dated at 31 March); manufacturing PLI and green-hydrogen awards had
   paid little by end-2025, so their ceilings are not counted; no tax expenditures extracted yet (tax-credit segment empty).
-- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau>-subsidy-ledger-methodology.md`.
+- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau|eu>-subsidy-ledger-methodology.md`.
 
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 

@@ -50,7 +50,7 @@ rate_fn <- function(tab, invert) { force(tab); force(invert); function(y) {   # 
 # Countries: the US tracker plus every country ledger built so far (Australia's own build, then scripts/52 countries).
 names_all <- c(USA = "United States", AUS = "Australia", JPN = "Japan", KOR = "Korea", CAN = "Canada", DEU = "Germany", FRA = "France",
                ITA = "Italy", GBR = "United Kingdom", IND = "India", BRA = "Brazil", ARG = "Argentina", MEX = "Mexico", IDN = "Indonesia",
-               SAU = "Saudi Arabia", ZAF = "South Africa", TUR = "Turkiye")
+               SAU = "Saudi Arabia", ZAF = "South Africa", TUR = "Turkiye", EU = "European Union")
 cur <- rd(p("config", "subsidy_currencies.csv")); fxs <- rd(p("config", "fx_series.csv"))
 cur <- rbind(data.frame(iso = "aus", currency = "AUD"), cur)
 built <- cur[file.exists(p("data", "processed", paste0(cur$iso, "_subsidies"), paste0(cur$iso, "_subsidy_records.csv"))), ]
@@ -84,7 +84,9 @@ ledger <- function(iso) {
   d <- data.frame(year = y, scope = r$scope, archetype = r$archetype, stage = r$stage,
                   type = as_segment_type(ifelse(dem, "Purchase and deployment incentives", as_support_type(r$instrument, r$archetype)), r$tech),
                   usd = num(r[[paste0("subsidy_", lc)]]) * usd_per[[iso]](y), program = r$program)
-  has_iea <- any(iea$iso3 == iso & iea$tech == "TOTAL")
+  # The EU keeps its own Horizon rows: the IEA European Commission series more than doubles after 2020 and appears to
+  # include demonstration programmes (Innovation Fund) that the EU ledger counts as grants (qc_rdd_vs_gbard-style check in docs).
+  has_iea <- any(iea$iso3 == iso & iea$tech == "TOTAL") && iso != "EU"
   if (!has_iea) return(d[, 1:6])
   gi <- d[grepl("グリーンイノベーション", d$program), , drop = FALSE]
   d <- d[d$type != "RD&D", , drop = FALSE]
@@ -205,7 +207,8 @@ g <- ggplot(res, aes(x = draw, y = country, fill = type)) +
   labs(title = "Energy and minerals industrial policy support relative to GDP, by supply-chain stage, 2021-2025",
        subtitle = "Annual average as a share of GDP, at subsidy value: RD&D, grants (incl. production payments), tax credits and purchase incentives in full; loans and equity at their below-market value",
        x = NULL, y = NULL,
-       caption = paste("National government; NEIS policy-framework coverage (all fiscal instruments, technologies and stages; consumer energy-price relief excluded). The four panels add up to the total.",
+       caption = paste("National government (European Union: EU budget, EU funds and the EIB Group, as a share of EU-27 GDP; RRF energy spending in Germany, France and Italy sits in their bars, not twice).",
+                       "NEIS policy-framework coverage (all fiscal instruments, technologies and stages; consumer energy-price relief excluded). The four panels add up to the total.",
                        "RD&D (IEA budgets carry no stage) and support filed to a technology as a whole (cross-cutting energy, bioenergy, industrial decarbonisation) sit in the fourth panel.",
                        "Set aside as their own segments (any instrument except RD&D): fossil fuel producer support (oil, gas and coal: Pemex, REPETRO, Trans Mountain, Eskom's coal share)",
                        "and non-EV vehicles and transport (South Africa's APDP, Brazil's automotive regimes). Net = total excluding both; countries are sorted by net support (shown with each name).",

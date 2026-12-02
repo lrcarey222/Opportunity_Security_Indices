@@ -8,7 +8,7 @@
 # (R/utils/iea_rdd.R iea_rdd_allocate). Techs overlap (on-board batteries sit in Batteries and EVs), so never sum them.
 # The IEA has no United States data after 2015.
 #
-# Usage:   Rscript scripts/54_extract_iea_rdd_lcu.R [--countries AUS,CAN,DEU,FRA,ITA,GBR,JPN,KOR,MEX,TUR,BRA,USA]
+# Usage:   Rscript scripts/54_extract_iea_rdd_lcu.R [--countries AUS,CAN,DEU,FRA,ITA,GBR,JPN,KOR,MEX,TUR,BRA,USA,EU]
 # Environment: OPSI_IEA_RDD (path to RDDPUBLIC.zip or RDDPUBLIC.csv; default data/raw/iea_rdd/RDDPUBLIC.zip),
 #              OPSI_SUBSIDY_CHART_DIR (default data/processed/subsidy_comparison)
 
@@ -28,7 +28,7 @@ repo_root <- local({
 source(file.path(repo_root, "R", "utils", "iea_rdd.R"))
 args <- commandArgs(trailingOnly = TRUE)
 arg_val <- function(flag, default) { i <- match(flag, args); if (is.na(i) || i == length(args)) default else args[i + 1] }
-countries <- strsplit(arg_val("--countries", "AUS,CAN,DEU,FRA,ITA,GBR,JPN,KOR,MEX,TUR,BRA,USA"), ",")[[1]]
+countries <- strsplit(arg_val("--countries", "AUS,CAN,DEU,FRA,ITA,GBR,JPN,KOR,MEX,TUR,BRA,USA,EU"), ",")[[1]]
 src <- Sys.getenv("OPSI_IEA_RDD", file.path(repo_root, "data", "raw", "iea_rdd", "RDDPUBLIC.zip"))
 out_dir <- Sys.getenv("OPSI_SUBSIDY_CHART_DIR", file.path(repo_root, "data", "processed", "subsidy_comparison"))
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)

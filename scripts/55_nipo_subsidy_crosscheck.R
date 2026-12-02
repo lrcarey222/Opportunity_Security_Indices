@@ -28,7 +28,8 @@ args <- commandArgs(trailingOnly = TRUE)
 iso <- { i <- match("--country", args); if (is.na(i) || i == length(args)) stop("Usage: --country <iso3>") else tolower(args[i + 1]) }
 names_all <- c(usa = "United States of America", aus = "Australia", jpn = "Japan", kor = "Republic of Korea", can = "Canada", deu = "Germany",
                fra = "France", ita = "Italy", gbr = "United Kingdom", ind = "India", bra = "Brazil", arg = "Argentina", mex = "Mexico",
-               idn = "Indonesia", sau = "Saudi Arabia", zaf = "South Africa", tur = "T\u00fcrkiye")
+               idn = "Indonesia", sau = "Saudi Arabia", zaf = "South Africa", tur = "T\u00fcrkiye",
+               eu = "European Union")
 out_dir <- Sys.getenv("OPSI_SUBSIDY_CHART_DIR", file.path(repo_root, "data", "processed", "subsidy_comparison"))
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 nipo_f <- Sys.getenv("OPSI_NIPO_XLSX", "")
@@ -48,12 +49,16 @@ as_day <- function(x) {   # readxl hands dates over as Excel serial numbers when
 }
 nipo[["Announcement Date"]] <- as_day(nipo[["Announcement Date"]]); nipo[["Implementation Date"]] <- as_day(nipo[["Implementation Date"]])
 yr <- function(x) suppressWarnings(as.integer(substr(x, 1, 4)))
-x <- nipo[nipo[["Implementing Jurisdiction"]] %in% c(juris, sub("Republic of Korea", "South Korea", juris)) & truthy(nipo[["Is Subsidy"]]) &
-            nipo[[lvl_col]] %in% c("National", "NFI") &
+# EU-level measures are entered once per member state (Implementing Jurisdiction = each member state) at level
+# "Supra-national"; the Entry ID de-duplication below keeps one row per measure.
+in_scope <- if (iso == "eu") nipo[[lvl_col]] == "Supra-national" & grepl("^EU", nipo$Title) else
+  nipo[["Implementing Jurisdiction"]] %in% c(juris, sub("Republic of Korea", "South Korea", juris)) & nipo[[lvl_col]] %in% c("National", "NFI")
+x <- nipo[in_scope & truthy(nipo[["Is Subsidy"]]) &
             (truthy(nipo[["Sector: Energy"]]) | truthy(nipo[["Sector: Low Carbon Technology"]]) | truthy(nipo[["Sector: Minerals"]])), , drop = FALSE]
 y <- pmax(yr(x[["Announcement Date"]]), yr(x[["Implementation Date"]]), na.rm = TRUE)
 x <- x[!is.na(y) & y >= 2018 & y <= 2025, , drop = FALSE]
 x <- x[!duplicated(x[["Entry ID"]]), , drop = FALSE]
+if (iso == "eu") x <- x[!duplicated(paste(x$Title, x[["Announcement Date"]])), , drop = FALSE]   # one row per EU measure
 
 # The ledger's text: recipients, programmes, projects.
 led_f <- file.path(repo_root, "config", paste0(iso, "_subsidies"), "awards.csv")
