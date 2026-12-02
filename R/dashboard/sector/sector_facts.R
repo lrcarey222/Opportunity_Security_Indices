@@ -687,7 +687,7 @@ sector_facts_mfg <- function(fd, mss, eu_members) {
 # yet to come online", 2025), in the product's unit; the share is of the economies CIM lists
 # (world_basis sum_listed). capacity: the output of sector_cim_capacity().
 SECTOR_CIM_SHARE_PRODUCTS <- c(`solar-refining` = "Polysilicon", `solar-components` = "Wafers", `solar-assembly` = "Modules",
-                               `batteries-components` = "Cells", `batteries-assembly` = "Modules")
+                               `batteries-assembly` = "Cells")
 SECTOR_CIM_SHARE_UNITS <- c(GW = "gw", GWh = "gwh")
 sector_facts_cim_capacity <- function(capacity, products = SECTOR_CIM_SHARE_PRODUCTS) {
   op <- capacity[capacity$cap_status == "operational", , drop = FALSE]

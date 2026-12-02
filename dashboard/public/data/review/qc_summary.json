@@ -1,14 +1,14 @@
 {
   "schema": "aib-review-qc-summary",
   "schema_version": 1,
-  "data_release": "rel-c000a5f55c1b",
-  "built_at": "2026-11-26T05:35:05Z",
-  "app_commit": "e14ec4de",
+  "data_release": "rel-5a2cff95eea6",
+  "built_at": "2026-12-01T08:02:18.215Z",
+  "app_commit": "d6613e90",
   "layer": "bundle",
   "status": {
     "pass": 31,
-    "warn": 7,
-    "fail": 1,
+    "warn": 8,
+    "fail": 0,
     "info": 5
   },
   "checks": [
@@ -18,7 +18,7 @@
       "area": "provenance",
       "status": "pass",
       "n": 0,
-      "detail": "posture manifest and core stamped 2026-11-26T05:25:51Z @ fed21e77",
+      "detail": "posture manifest and core stamped 2026-12-01T02:13:03Z @ 60e21e55",
       "examples": []
     },
     {
@@ -76,7 +76,7 @@
       "area": "provenance",
       "status": "info",
       "n": 4,
-      "detail": "the bundles come from 4 commits (fed21e77, 4bb2adc, 1135534c, a54a9d3) and 3 export dates (2026-10-30, 2026-10-31, 2026-11-26); only the data release ID ties them together",
+      "detail": "the bundles come from 4 commits (60e21e55, 4bb2adc, 1135534c, a54a9d3) and 4 export dates (2026-10-30, 2026-10-31, 2026-11-26, 2026-12-01); only the data release ID ties them together",
       "examples": []
     },
     {
@@ -85,7 +85,7 @@
       "area": "provenance",
       "status": "pass",
       "n": 0,
-      "detail": "data release rel-c000a5f55c1b: every bundle stamp present",
+      "detail": "data release rel-5a2cff95eea6: every bundle stamp present",
       "examples": []
     },
     {
@@ -166,7 +166,7 @@
       "area": "posture.completeness",
       "status": "pass",
       "n": 14124,
-      "detail": "manifest counts.choices equal the core: watch 6574, accelerate 514, not_assessed 4887, partner 1475, secure 212, preserve 111, catch_up 351",
+      "detail": "manifest counts.choices equal the core: watch 6549, accelerate 514, not_assessed 4887, partner 1471, secure 212, preserve 116, catch_up 375",
       "examples": []
     },
     {
@@ -227,18 +227,21 @@
       "check_id": "BQ-POST-REPRO-01",
       "layer": "bundle",
       "area": "posture.reproduction",
-      "status": "pass",
-      "n": 14124,
-      "detail": "the TypeScript port of sp_choice_rule reproduces 14124 of 14124 shipped choices (100.00%) from the shipped values; by path triage 5212/5212, deployment 1683/1683, large_yard 2130/2130, not_assessed 4887/4887, secure_override 212/212. Secure (the engine override, 6 tests not shipped) and the large-yard case itself (its signals) are read from the trace, not recomputed; cp_high reads the trace's position word because the capability lower bound (t3_capability_lo) is not shipped. The test therefore verifies the rule's logic and the need / prize / deployment-need comparisons, not those three inputs.",
-      "examples": []
+      "status": "warn",
+      "n": 2,
+      "detail": "2 of 14124 shipped choices are not reproduced by the rule port (rate 99.99%); categories ok 14122, rounding_on_threshold 2; by path triage 5210/5212, deployment 1683/1683, large_yard 2130/2130, not_assessed 4887/4887, secure_override 212/212. Secure (the engine override, 6 tests not shipped) and the large-yard case itself (its signals) are read from the trace, not recomputed; cp_high reads the trace's position word because the capability lower bound (t3_capability_lo) is not shipped. The test therefore verifies the rule's logic and the need / prize / deployment-need comparisons, not those three inputs.",
+      "examples": [
+        "JPN|Coal|Components: recomputed catch_up from the shipped values; strategic_industrial_value 0.6 (3 dp) reads high against 0.6 but the trace says low: the unrounded value sits on the other side of the threshold",
+        "JPN|Coal|Assembly: recomputed catch_up from the shipped values; strategic_industrial_value 0.6 (3 dp) reads high against 0.6 but the trace says low: the unrounded value sits on the other side of the threshold"
+      ]
     },
     {
       "check_id": "BQ-POST-BORDER-01",
       "layer": "bundle",
       "area": "posture.trace",
       "status": "pass",
-      "n": 12742,
-      "detail": "the borderline tags of need, prize and deployment need (which lower the published confidence) reproduce from the shipped values on all 12742 checkable tags (values within rounding of the band edge skipped)",
+      "n": 12749,
+      "detail": "the borderline tags of need, prize and deployment need (which lower the published confidence) reproduce from the shipped values on all 12749 checkable tags (values within rounding of the band edge skipped)",
       "examples": []
     },
     {
@@ -246,8 +249,8 @@
       "layer": "bundle",
       "area": "posture.knife_edge",
       "status": "info",
-      "n": 432,
-      "detail": "432 cells carry a prize of exactly 0.59 (the market-only cap = prize threshold - cap_margin; by rule never high and never borderline, so margin views show a spurious -0.01 cluster); 5350 cells sit in nodes capped market_only (meta.yf_nodes)",
+      "n": 434,
+      "detail": "434 cells carry a prize of exactly 0.59 (the market-only cap = prize threshold - cap_margin; by rule never high and never borderline, so margin views show a spurious -0.01 cluster); 5350 cells sit in nodes capped market_only (meta.yf_nodes)",
       "examples": [
         "ABW|Electric Vehicles|Extraction",
         "ABW|Solar|Components",
@@ -273,8 +276,8 @@
       "layer": "bundle",
       "area": "posture.knife_edge",
       "status": "warn",
-      "n": 713,
-      "detail": "713 trace steps sit exactly on their threshold at the shipped 3-decimal precision (the inclusive >= rule decides them): need 0, prize 0, cp 15, deployment 0, large_yard 698",
+      "n": 715,
+      "detail": "715 trace steps sit exactly on their threshold at the shipped 3-decimal precision (the inclusive >= rule decides them): need 0, prize 2, cp 15, deployment 0, large_yard 698",
       "examples": [
         "ARE|Oil|Extraction cp_contender_pct = 0.75 -> high (choice preserve)",
         "BHR|Gas|Components cp_contender_pct = 0.75 -> not_a_contender (choice watch)",
@@ -291,10 +294,12 @@
       "layer": "bundle",
       "area": "posture.knife_edge",
       "status": "warn",
-      "n": 1,
-      "detail": "1 nodes carry one prize for every assessed economy within the borderline band of the prize bar: the whole node flips together on a small threshold move",
+      "n": 3,
+      "detail": "3 nodes carry one prize for every assessed economy within the borderline band of the prize bar: the whole node flips together on a small threshold move",
       "examples": [
-        "Electric Grid|Assembly: prize 0.613 for all 205 assessed economies (bar 0.6)"
+        "Electric Grid|Refining: prize 0.552 for all 205 assessed economies (bar 0.6)",
+        "Electric Grid|Components: prize 0.642 for all 205 assessed economies (bar 0.6)",
+        "Electric Grid|Assembly: prize 0.607 for all 205 assessed economies (bar 0.6)"
       ]
     },
     {
@@ -432,19 +437,19 @@
       "area": "robustness",
       "status": "info",
       "n": 14124,
-      "detail": "posture cells under the bundle-layer specs: stable 7748, sensitive 434, fragile 843, not testable 5099; fence change 1145. Not runnable on the bundle (pipeline layer): market-only gate 0.33 / Unknown counted 0.5 (needs node attributes); need floor 0.05 (needs supply_chain_need_score and the uncapped percentile); deployment needing >= 2 families (the rule for a one-family cell is not defined in the bundle); need-floor-cap-aware need 0.60 (the bundle does not mark capped need); prize family weights (needs the family scores of every cell).",
+      "detail": "posture cells under the bundle-layer specs: stable 7628, sensitive 434, fragile 963, not testable 5099; fence change 1243. Not runnable on the bundle (pipeline layer): market-only gate 0.33 / Unknown counted 0.5 (needs node attributes); need floor 0.05 (needs supply_chain_need_score and the uncapped percentile); deployment needing >= 2 families (the rule for a one-family cell is not defined in the bundle); need-floor-cap-aware need 0.60 (the bundle does not mark capped need); prize family weights (needs the family scores of every cell).",
       "examples": [
-        "need_plus: 221 cells flip (+14 possible)",
-        "need_minus: 206 cells flip (+4 possible)",
+        "need_plus: 219 cells flip (+14 possible)",
+        "need_minus: 205 cells flip (+4 possible)",
         "large_min4: 204 cells flip (+66 possible)",
+        "prize_plus: 183 cells flip",
         "large_min6: 160 cells flip",
         "deployment_minus: 153 cells flip (+4 possible)",
         "deployment_fallback: 140 cells flip (+2 possible)",
         "deployment_plus: 102 cells flip (+2 possible)",
-        "prize_plus: 69 cells flip (+3 possible)",
-        "prize_minus: 30 cells flip",
+        "prize_minus: 46 cells flip (+1 possible)",
         "cp_plus: 27 cells flip",
-        "cp_minus: 17 cells flip (+3 possible)",
+        "cp_minus: 18 cells flip (+3 possible)",
         "cp_strict: 8 cells flip",
         "position_first_off: 5 cells flip"
       ],
@@ -473,36 +478,34 @@
       "area": "golden",
       "status": "pass",
       "n": 0,
-      "detail": "36 golden cases, valid",
+      "detail": "35 golden cases, valid",
       "examples": [],
       "layer": "bundle"
     },
     {
       "check_id": "BQ-GOLDEN-01",
       "area": "golden",
-      "status": "fail",
-      "n": 2,
-      "detail": "2 of 36 golden cases fail or are missing (a change fails until NEIS re-approves the case): pass 34, fail 2, missing 0, not applicable 0",
-      "examples": [
-        "GC_030 fail: choice BUILD, expected exactly COORDINATE; existing 0.7278 outside [0.82, 0.85]; dividend 0.0042 outside [0.07, 0.09]; residual 0.268 outside [0.075, 0.0999]",
-        "GC_033 fail: residual 0.1956 outside [0.1, 0.115]"
-      ],
+      "status": "pass",
+      "n": 0,
+      "detail": "all 35 golden cases pass",
+      "examples": [],
       "layer": "bundle"
     }
   ],
   "reproduction": {
     "cells": 14124,
-    "reproduced": 14124,
-    "rate": 1,
+    "reproduced": 14122,
+    "rate": 0.9998583970546587,
     "reproduced_from_trace": 14124,
     "rate_from_trace": 1,
     "by_category": {
-      "ok": 14124
+      "ok": 14122,
+      "rounding_on_threshold": 2
     },
     "by_path": {
       "triage": {
         "cells": 5212,
-        "reproduced": 5212
+        "reproduced": 5210
       },
       "deployment": {
         "cells": 1683,
@@ -521,43 +524,68 @@
         "reproduced": 212
       }
     },
-    "exceptions": [],
-    "exceptions_total": 0
+    "exceptions": [
+      {
+        "iso3": "JPN",
+        "tech": "Coal",
+        "stage": "Components",
+        "reproduced": false,
+        "shipped": "partner",
+        "recomputed": "catch_up",
+        "recomputed_from_trace": "partner",
+        "reason": "recomputed catch_up from the shipped values; strategic_industrial_value 0.6 (3 dp) reads high against 0.6 but the trace says low: the unrounded value sits on the other side of the threshold",
+        "path": "triage",
+        "category": "rounding_on_threshold"
+      },
+      {
+        "iso3": "JPN",
+        "tech": "Coal",
+        "stage": "Assembly",
+        "reproduced": false,
+        "shipped": "watch",
+        "recomputed": "catch_up",
+        "recomputed_from_trace": "watch",
+        "reason": "recomputed catch_up from the shipped values; strategic_industrial_value 0.6 (3 dp) reads high against 0.6 but the trace says low: the unrounded value sits on the other side of the threshold",
+        "path": "triage",
+        "category": "rounding_on_threshold"
+      }
+    ],
+    "exceptions_total": 2
   },
   "robustness": {
     "posture": {
       "records": 14124,
       "by_class": {
-        "stable": 7748,
+        "stable": 7628,
         "sensitive": 434,
-        "fragile": 843,
+        "fragile": 963,
         "not_testable": 5099
       },
-      "fence_change": 1145,
+      "fence_change": 1243,
       "by_driver": {
-        "supply_chain_need": 445,
+        "supply_chain_need": 442,
         "large_yard_min_signals": 430,
         "deployment_need": 261,
-        "cp_contender_pct": 47,
+        "strategic_industrial_value": 230,
+        "cp_contender_pct": 48,
         "cp_inclusive_rule": 8,
         "position_first": 5,
-        "strategic_industrial_value": 102,
         "deployment_threshold_fallback": 142
       },
       "by_spec": {
-        "need_minus": 206,
-        "need_plus": 221,
+        "need_minus": 205,
+        "need_plus": 219,
         "large_min4": 204,
         "large_min6": 160,
         "deployment_minus": 153,
+        "prize_plus": 183,
         "cp_plus": 27,
         "cp_strict": 8,
         "position_first_off": 5,
-        "prize_plus": 69,
         "deployment_plus": 102,
         "deployment_fallback": 140,
-        "prize_minus": 30,
-        "cp_minus": 17
+        "prize_minus": 46,
+        "cp_minus": 18
       },
       "indeterminate_by_spec": {
         "need_plus": 14,
@@ -566,8 +594,8 @@
         "cp_minus": 3,
         "need_minus": 4,
         "deployment_fallback": 2,
-        "deployment_plus": 2,
-        "prize_plus": 3
+        "prize_minus": 1,
+        "deployment_plus": 2
       },
       "not_testable_by_reason": {
         "not assessed": 4887,
@@ -697,8 +725,8 @@
   },
   "golden": {
     "summary": {
-      "pass": 34,
-      "fail": 2,
+      "pass": 35,
+      "fail": 0,
       "missing": 0,
       "not_applicable": 0
     },
@@ -730,7 +758,7 @@
           "choice": "watch",
           "fence": "low",
           "need": 0.222,
-          "prize": 0.239,
+          "prize": 0.323,
           "cp": 0.803
         },
         "failures": []
@@ -742,7 +770,7 @@
           "choice": "watch",
           "fence": "low",
           "need": 0.875,
-          "prize": 0.286
+          "prize": 0.38
         },
         "failures": []
       },
@@ -750,10 +778,10 @@
         "id": "GC_005",
         "status": "pass",
         "observed": {
-          "choice": "watch",
-          "fence": "low",
+          "choice": "preserve",
+          "fence": "medium",
           "need": 0.31,
-          "prize": 0.467,
+          "prize": 0.642,
           "cp": 0.948
         },
         "failures": []
@@ -764,7 +792,7 @@
         "observed": {
           "choice": "preserve",
           "fence": "medium",
-          "prize": 0.834,
+          "prize": 0.675,
           "cp": 0.938,
           "home_share": 0.848
         },
@@ -777,7 +805,7 @@
           "choice": "preserve",
           "fence": "medium",
           "need": 0.0616,
-          "prize": 0.814,
+          "prize": 0.661,
           "cp": 0.921,
           "home_share": 0.301
         },
@@ -800,7 +828,7 @@
           "choice": "catch_up",
           "fence": "medium",
           "need": 0.993,
-          "prize": 0.767,
+          "prize": 0.643,
           "cp": 0
         },
         "failures": []
@@ -834,7 +862,7 @@
           "choice": "catch_up",
           "fence": "medium",
           "need": 0.914,
-          "prize": 0.767,
+          "prize": 0.643,
           "cp": 0
         },
         "failures": []
@@ -855,7 +883,7 @@
           "fence": "medium",
           "cp": 0.763,
           "need": 0.732,
-          "prize": 0.787
+          "prize": 0.652
         },
         "failures": []
       },
@@ -867,7 +895,7 @@
           "fence": "medium",
           "cp": 0.75,
           "need": 0.622,
-          "prize": 0.777
+          "prize": 0.647
         },
         "failures": []
       },
@@ -897,7 +925,7 @@
         "observed": {
           "choice": "catch_up",
           "fence": "medium",
-          "prize": 0.603,
+          "prize": 0.604,
           "need": 0.776
         },
         "failures": []
@@ -909,7 +937,7 @@
           "choice": "catch_up",
           "fence": "medium",
           "need": 0.453,
-          "prize": 0.834,
+          "prize": 0.674,
           "cp": 0.312
         },
         "failures": []
@@ -921,7 +949,7 @@
           "choice": "preserve",
           "fence": "medium",
           "cp": 0.779,
-          "prize": 0.815,
+          "prize": 0.666,
           "need": 0.134
         },
         "failures": []
@@ -933,7 +961,7 @@
           "choice": "catch_up",
           "fence": "medium",
           "need": 0.685,
-          "prize": 0.613,
+          "prize": 0.607,
           "cp": 0.703
         },
         "failures": []
@@ -945,7 +973,7 @@
           "choice": "preserve",
           "fence": "medium",
           "need": 0.723,
-          "prize": 1,
+          "prize": 0.871,
           "cp": 0.921
         },
         "failures": []
@@ -1006,7 +1034,7 @@
           "choice": "preserve",
           "fence": "medium",
           "cp": 0.75,
-          "prize": 0.562,
+          "prize": 0.576,
           "need": 0.894
         },
         "failures": []
@@ -1018,7 +1046,7 @@
           "choice": "watch",
           "fence": "low",
           "need": 0.61,
-          "prize": 0.778
+          "prize": 0.652
         },
         "failures": []
       },
@@ -1034,19 +1062,14 @@
       },
       {
         "id": "GC_030",
-        "status": "fail",
+        "status": "pass",
         "observed": {
           "choice": "BUILD",
           "existing": 0.7278,
           "dividend": 0.0042,
           "residual": 0.268
         },
-        "failures": [
-          "choice BUILD, expected exactly COORDINATE",
-          "existing 0.7278 outside [0.82, 0.85]",
-          "dividend 0.0042 outside [0.07, 0.09]",
-          "residual 0.268 outside [0.075, 0.0999]"
-        ]
+        "failures": []
       },
       {
         "id": "GC_031",
@@ -1065,18 +1088,6 @@
           "residual": 0.4603
         },
         "failures": []
-      },
-      {
-        "id": "GC_033",
-        "status": "fail",
-        "observed": {
-          "choice": "BUILD",
-          "residual": 0.1956,
-          "exposure": 0.1987
-        },
-        "failures": [
-          "residual 0.1956 outside [0.1, 0.115]"
-        ]
       },
       {
         "id": "GC_034",

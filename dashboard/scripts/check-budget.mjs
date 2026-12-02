@@ -31,7 +31,7 @@
 //   Compacts data           public/data/aib/* (manifest + the compacts document + the scenario
 //                           files)                                                             <= 2 MB
 //   Review case view        (2026-11-20, /review/case/:id; reviewers only) entry + ReviewLayout + the case
-//                           review view + data/review/manifest.json + the largest cases file   <= 320 kB
+//                           review view + data/review/manifest.json + the largest cases file   <= 321 kB
 //   Review data             public/data/review/** (manifest, cases, method cards, framework
 //                           scenarios, robustness, QC summary, synthetic demo fixtures)         <= 80 kB
 //   All data                Strategic + Sector + Country + Compacts + Posture + Review          <= 57 MB
@@ -106,7 +106,8 @@ const LIMITS = {
   // never load. Case view 270.6 kB measured (199.1 kB code), review data 65.7 kB (7 files), 2026-11-20 build: measured + ~15% (design E4).
   // Review data 125 kB since 2026-11-21 (UX v2): the neutral case briefs and reasoning reveals took the cases file
   // from 28 kB to 66 kB gzipped (23 cases, now written as compact JSON) and the data to 110 kB: measured + ~15%.
-  reviewCase: 320 * KB,
+  // 321 kB since 2026-11-30: react-router 8 (PR #377) adds 0.5 kB to this reviewers-only route (320.5 kB measured).
+  reviewCase: 321 * KB,
   reviewData: 125 * KB,
   // the posture bundle (scripts/91, schema 2, 2026-10-29): manifest + core + 214 drawer documents measured
   // 1.87 MB on the wire; the measured size + ~15% (design E4). 2.4 MB since 2026-10-31: the rebuilt bundle

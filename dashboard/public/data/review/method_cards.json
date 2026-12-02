@@ -1,8 +1,8 @@
 {
   "schema": "aib-review-method-cards",
   "schema_version": 1,
-  "data_release": "rel-c000a5f55c1b",
-  "built_at": "2026-11-26T05:35:05Z",
+  "data_release": "rel-5a2cff95eea6",
+  "built_at": "2026-12-01T08:02:18.215Z",
   "cards": [
     {
       "card_id": "MC_001",
@@ -11,7 +11,7 @@
       "current_choice": "When supply-chain need is low (below 0.67) and the prize is low (below 0.6, or capped below it), the choice is Watch even if the economy ranks in the top quarter of the node's producers (Competitive Position 0.75 or more). Preserve needs a strong position together with a high prize or a high need.",
       "why": "Watch is meant as a positive conclusion, not neglect: \"Watch is a positive conclusion, 'domestic industrial priority: low'\" (docs/strategic_position.md). An economy that is already competitive in a node that is neither strategically valuable nor a dependence does not need industrial policy to stay there; it keeps access open and buys competitively.",
       "example": {
-        "text": "Australia, battery-mineral extraction: Watch with Competitive Position 0.864, 16% of world supply and an export RCA of 25.2, because need is 0.115 and the prize is capped at 0.59. Germany's grid components are Watch with position 0.948 and 9.2% of world supply (need 0.31, prize 0.467). In all, 101 producing cells are Watch with a contender-ranked position of 0.75 or more.",
+        "text": "Australia, battery-mineral extraction: Watch with Competitive Position 0.864, 16% of world supply and an export RCA of 25.2, because need is 0.115 and the prize is capped at 0.59. The Netherlands' oil refining is Watch with position 0.803 and an export RCA of 2.33 (need 0.222, prize 0.323). In all, 96 producing cells are Watch with a contender-ranked position of 0.75 or more.",
         "explorer_path": "/countries/AUS?node=Batteries|Extraction"
       },
       "alternatives": [
@@ -45,7 +45,7 @@
       "current_choice": "The prize (Strategic Industrial Value) is capped at 0.59, just below the 0.6 bar, wherever neither the industrial-commons score nor the future-option score reaches 0.5. An attribute that is unknown counts as 0. The attributes are set per node, not per country, so the cap applies to every economy in that node.",
       "why": "\"Market size alone never makes a prize\" (docs/strategic_position.md). The gate of 0.5 sits between the paper's moderate and strong learning; counting an unknown as 0 means that \"less evidence never lifts the cap\" (R/strategic_position/strategic_value.R). The config marks the gate as a calibration choice.",
       "example": {
-        "text": "Solar component manufacturing has a prize of exactly 0.59 in all 214 economies, so China (Competitive Position 0.983, 25.9% of world supply) is Watch and India (position 0.948, need 0.851) is Partner. No Extraction cell in any economy has a prize above 0.59, so no Extraction cell can be Catch Up (none is). 432 cells carry exactly 0.59.",
+        "text": "Solar component manufacturing has a prize of exactly 0.59 in all 214 economies, so China (Competitive Position 0.983, 25.9% of world supply) is Watch and India (position 0.948, need 0.851) is Partner. No Extraction cell in any economy has a prize above 0.59, so no Extraction cell can be Catch Up (none is). 444 cells carry exactly 0.59.",
         "explorer_path": "/countries/CHN?node=Solar|Components"
       },
       "alternatives": [
@@ -76,10 +76,10 @@
       "card_id": "MC_003",
       "title": "The prize threshold acts on whole nodes, not on countries",
       "area": "prize",
-      "current_choice": "The prize is a percentile of a score built from node attributes (commons, option) and the world market for the node, lifted by the national home market where that is larger. Where no home market lifts it, every economy gets the same prize, so the 0.6 bar classifies whole nodes at once.",
+      "current_choice": "The prize puts a score built from node attributes (commons, option) and the world market for the node, lifted by the national home market where that is larger, on a fixed 0-1 scale (a score of 0.3658 sits at the 0.6 bar; since 2026-11-30, before which it was a percentile across cells). Where no home market lifts it, every economy gets the same prize, so the 0.6 bar classifies whole nodes at once.",
       "why": "The prize answers \"is this capability strategically valuable\", which the method treats as a property of the technology and stage; only the home-market lift is national (docs/strategic_position.md, Prize).",
       "example": {
-        "text": "Grid equipment assembly has a prize of 0.613 for all 214 economies, 0.013 over the bar: the United States, Germany, India and Korea are Preserve there, Japan is Catch Up (borderline on need, prize and position) and Australia is Partner. A bar of 0.62 would turn all four Preserve cells into Watch and Japan's Catch Up into Partner at once (Australia stays Partner on need alone). 20 producing nodes carry a single prize value in every economy (Green Hydrogen Refining 0.632, Grid Components 0.467 among them).",
+        "text": "Grid equipment assembly has a prize of 0.607 for all 214 economies, 0.007 over the bar: the United States, Germany, India and Korea are Preserve there, Japan is Catch Up (borderline on need, prize and position) and Australia is Partner. A bar of 0.62 would turn all four Preserve cells into Watch and Japan's Catch Up into Partner at once (Australia stays Partner on need alone). 21 producing nodes carry a single prize value in every economy (Green Hydrogen Refining 0.608, Grid Components 0.642 among them).",
         "explorer_path": "/countries/JPN?node=Electric%20Grid|Assembly"
       },
       "alternatives": [

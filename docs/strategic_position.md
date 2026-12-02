@@ -211,9 +211,15 @@ sensitive layer:
 - `siv_score` = the weighted mean of the three families (`decision_framework.strategic_value.weights`, 1:1:1;
   renormalised only where the market prize is missing and `require_market` is false). **Calibration choice
   to report**: equal weights are a neutral prior, not an estimate.
-- `strategic_industrial_value` = the mid-rank percentile of `siv_score` across the assessed producing-stage
-  cells (as the node prize is a percentile across the producing nodes), so `prize_threshold` (0.6) keeps its
-  selectivity: about the top 40% of producing cells. Layers are placed among the cells' scores.
+- `strategic_industrial_value` = `siv_score` on a **fixed score scale** (`strategic_value.scale: score`, user
+  decision 2026-11-17): a monotone piecewise-linear map with 0 -> 0, `score_threshold` (0.3658) -> `prize_threshold`
+  (0.6) and 1 -> 1 (`sp_siv_score_scale()`), so a cell or layer is high exactly when its score reaches 0.3658.
+  **Calibration choice to report**: 0.3658 reproduces the earlier percentile rule's cut exactly on the 2026-11-17
+  run (every cell and layer kept its side; about the top 40% of producing cells are high). Until 2026-11-17 the value
+  was the mid-rank percentile of `siv_score` across the assessed producing-stage cells (`scale: percentile`, kept as
+  an option). The percentile was zero-sum: scores tie across countries within a node, so new learning evidence on
+  one node (Electric Grid Components, 219 cells) pushed another whole node (Electric Grid Assembly, 0.613 -> 0.595)
+  below the threshold. On the score scale no row's value depends on another row's score.
 - **Market-only cap** (`siv_cap = market_only`): where neither commons nor option reaches
   `strategic_value.gate` (0.5), observed or not (an unobserved family counts 0, so less evidence never
   lifts the cap), the value is capped at `prize_threshold - cap_margin` (0.59). Market size alone never makes
@@ -757,6 +763,73 @@ supply (the country's own plus same-bloc partners'). Coercive suppliers of count
 partners, plus China (with Hong Kong and Macao) and Russia unless i shares their bloc. A nonaligned
 country trusts every partner that is not coercive to it. On the import side: the share of the
 country's own imports from coercive suppliers.
+
+#### Ownership, embedded exposure and export controls in use (2026-12-01)
+
+Three additions adopted from the CTPI UK battery supply-chain risk assessment (November 2026). Each has a
+switch in `config/strategic_position.yml` (`strategic_posture$ownership`, `$embedded_need`,
+`$export_controls`) and a pure module in `R/strategic_position/`.
+
+**Ownership (`ownership.R`).** The supply structure reads world supply by location. For coercion and
+trusted alternatives the controller matters, so a second supply-structure run reads a *control* listing:
+each host's share is split between the host and the headquarters economies of the companies that own
+its capacity (majority owner; minority stakes do not count). The coercion and trusted columns
+(`coercive_top_*`, `coercive_world_share`, `trusted_world_share`, `world_top_*`) come from the control
+run; `home_share` stays located, so capability, Test 3 and the Catch Up anchors still ask where plants
+are. The located values are kept as `*_located`; `home_controlled_share` is the share the country
+itself controls. Partner capability is discounted by the share a candidate's capacity is owned by a
+coercive power, so a host of Chinese-owned plants is not recommended for what those plants make. The
+register is `data/reference/ownership/capacity_owner_shares.csv` (sourced rows only; rows below
+`min_confidence`, default moderate, are kept but not applied). No free plant-level ownership database
+exists (Benchmark, SNE, Wood Mackenzie are paid), so the register is curated from company filings,
+IEA and trade press. It is supplemented by rows derived from CM-FDI (`ownership$cm_fdi`): for hosts whose
+battery-cell industry is built almost wholly by foreign investors (Hungary, Poland, Slovakia, Czechia,
+Spain, Portugal, Romania, Serbia, Morocco, Thailand, Indonesia, Malaysia, Vietnam, Mexico), the
+parent-headquarters split of completed and operational foreign-invested capex stands in for the split of
+cell capacity. Curated rows win wherever both cover a host and node (Hungary's curated 2026 reading
+stands over CM-FDI's, which counts CATL Debrecen's full capex before it produced). Vehicle and solar
+ownership are not derived: CM-FDI's capex there does not track output.
+
+**Embedded exposure (`embedded_need.R`).** Need reads direct imports, which miss a country that uses an
+upstream node through its own downstream production: a cell maker importing cells less after it builds
+a plant, while its need for cathode, anode and lithium rises. For an upstream node U consumed by D
+(`embedded_need$consumers`, e.g. Batteries Refining <- Batteries Assembly):
+`embedded_gap = 1 - min(1, U share / D share)`, with the D share taken from GCIM operating capacity where
+the monitor covers D and the located supply share otherwise, and 0 where the D share is under
+`min_consumer_share`. The ratio of world shares stands in for a material-intensity table because world
+U supply roughly meets world D use; for mixed-use materials (nickel for stainless) it is an
+approximation. `coercive_embedded_share = embedded_gap x coercive_world_share` (control basis) is the
+share of the country's U use that would come from coercive-controlled supply. It enters (a) need, as the
+family `sn_embedded_exposure` (within-cell percentile among countries whose downstream use is material, NA elsewhere so it never dilutes the direct-import families; self-supply guard applies),
+and (b) Test 2's own-exposure leg, which reads the larger of direct and embedded exposure and no longer
+fails on immaterial direct imports when downstream use is material. `embedded_trusted_cover` (trusted
+foreign supply over the shortfall) is CTPI's capacity balance, reported only.
+
+**Export controls in use (`export_controls.R`).** A primary-source ledger
+(`data/reference/export_controls/export_controls_ledger.csv`; MOFCOM/GAC announcements and national
+gazettes; Global Trade Alert used as a cross-check only, as its terms forbid a derivative database)
+records each measure x layer (product, technology, equipment) x node with dates and status. A node's
+layers under control by a controller: in force or quota 1, suspended 0.5, lifted 0, no stacking within a
+layer (0-3). `ec_layers_now` reads the as-of date; `ec_layers_horizon` reads the horizon (3 years) with
+legislated measures in force and suspensions that end before it lapsed. Where the node's largest
+coercive supplier has at least `min_layers` under control, leverage is demonstrated and Test 2's world
+leg passes at the coercion marginal line (0.4) instead of the threshold (0.5). Rows whose controlled item
+is not a product of the node's basket (gallium, germanium, antimony and tellurium against Solar; GaN
+against Grid) carry `applies_to_node = no` and are kept for reference only.
+
+**Value at risk (`value_at_risk.R`, `strategic_posture$value_at_risk`).** Test 1's consequence was a curated,
+country-blind node rating, and battery materials and cells are rated moderate, so they could not be Secure
+anywhere. Following CTPI, the consequence is now also measured per country: the value added of the
+production a cut would stop (`dependents`, e.g. Batteries Assembly -> Electric Vehicles Assembly), read as
+the 2022-24 mean exports of those baskets (a lower bound on output) x `value_added_share` (0.18: UK
+vehicle manufacturing value added over output, from the ONS and SMMT figures in the CTPI deck; to be
+replaced by OECD TiVA ratios), x the share of supply a coercive cut stops (the larger of the direct and
+embedded coercive shares), x the months of stop beyond stock cover (the node's stockpile class) / 12.
+Where the six-month value at risk reaches `gdp_share` of GDP (0.01%, about GBP 250 million for the UK,
+CTPI's line), Test 1 reads the consequence as acute for that country; the curated rating decides
+elsewhere. `var_months_to_threshold` gives CTPI's "passes the line after N weeks" reading. Re-export hubs (`exclude_output_iso3`: Hong Kong, plus Singapore and the Netherlands, which have no
+battery-cell or EV production in GCIM) are not measured, so their exports of the dependents never read as
+output at risk.
 
 #### The five tests (tri-state, unknowns bracketed)
 
