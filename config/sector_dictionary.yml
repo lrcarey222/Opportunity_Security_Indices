@@ -168,7 +168,6 @@ item_units:
   - {var: manufacturing.capacity_now, axis: cell, item: solar-refining, unit: gw}
   - {var: manufacturing.capacity_now, axis: cell, item: solar-components, unit: gw}
   - {var: manufacturing.capacity_now, axis: cell, item: solar-assembly, unit: gw}
-  - {var: manufacturing.capacity_now, axis: cell, item: batteries-components, unit: gwh}
   - {var: manufacturing.capacity_now, axis: cell, item: batteries-assembly, unit: gwh}
   - {var: production.fuels, axis: fuel, item: oil, unit: kbd}
   - {var: production.fuels, axis: fuel, item: gas, unit: ej}
@@ -816,8 +815,8 @@ techs:
 cells:
   - {slug: batteries-extraction, cell_blurb: "Battery minerals as mined: lithium, nickel, cobalt, graphite and manganese ores and concentrates, their mining and their reserves."}
   - {slug: batteries-refining, cell_blurb: "Refined battery materials: lithium chemicals, nickel and cobalt refining, cathode and anode materials and their precursors, electrolytes, separators and foils; the refining of the battery minerals, lithium, nickel and cobalt chemicals capacity, and critical-minerals investment (split with Electric Vehicles Refining)."}
-  - {slug: batteries-components, cell_blurb: "Battery packs, parts and battery-management systems; cell and electrode-material manufacturing capacity, the IEA's battery manufacturing-capacity shares and manufacturing investment (the same figures as Batteries Assembly)."}
-  - {slug: batteries-assembly, cell_blurb: "Battery cells and packs; battery-module manufacturing capacity, manufacturing investment and the IEA's manufacturing-capacity shares (the same figures as Batteries Components)."}
+  - {slug: batteries-components, cell_blurb: "Battery packs, parts and battery-management systems; the IEA's battery manufacturing-capacity shares and manufacturing investment (the same figures as Batteries Assembly)."}
+  - {slug: batteries-assembly, cell_blurb: "Battery cells and packs; battery-cell and module manufacturing capacity, manufacturing investment and the IEA's manufacturing-capacity shares (the same figures as Batteries Components)."}
   - {slug: batteries-deployment, cell_blurb: "Stationary battery storage: deployment investment."}
   - {slug: batteries-recovery, cell_blurb: "Battery recycling: trade in battery waste and scrap and in materials recovered from them."}
   - {slug: coal-extraction, cell_blurb: "Coal mining, reserves and trade in coal and lignite."}
@@ -1933,7 +1932,7 @@ vars:
     family: capacity
     label: "Operational manufacturing capacity (one product per sector)"
     short: "Plant capacity"
-    definition: "The economy's operational manufacturing capacity of the sector's main product in 2025, in the product's unit: polysilicon at Solar Refining, wafers at Solar Components, modules at Solar Assembly, cells at Batteries Components, modules at Batteries Assembly. Operational includes plants still ramping up ('operational yet to come online'). Shares are of the economies the Clean Investment Monitor lists."
+    definition: "The economy's operational manufacturing capacity of the sector's main product in 2025, in the product's unit: polysilicon at Solar Refining, wafers at Solar Components, modules at Solar Assembly, cells at Batteries Assembly (Batteries Components, HS 8507.90 parts, has no monitor product). Operational includes plants still ramping up ('operational yet to come online'). Shares are of the economies the Clean Investment Monitor lists."
     unit: native
     data_year: "2025 (operational)"
     years: [2025]
