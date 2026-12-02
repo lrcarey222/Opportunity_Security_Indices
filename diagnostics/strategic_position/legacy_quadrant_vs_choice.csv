@@ -16,7 +16,7 @@
 "insufficient_data","partner","competitive_position",391
 "insufficient_data","watch","supply_chain_need",132
 "insufficient_data","partner","supply_chain_need",108
-"insufficient_data","catch_up","competitive_position",23
+"insufficient_data","catch_up","competitive_position",24
 "insufficient_data","catch_up","supply_chain_need",1
 "insufficient_data","preserve","supply_chain_need",1
 "partner","partner","agree",764
@@ -34,7 +34,7 @@
 "preserve","partner","strategic_industrial_value",9
 "preserve","catch_up","supply_chain_need",4
 "preserve","partner","supply_chain_need",3
-"secure","secure","agree",228
+"secure","secure","agree",227
 "watch","watch","agree",2581
 "watch","catch_up","strategic_industrial_value",192
 "watch","partner","strategic_industrial_value",80

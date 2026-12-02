@@ -1,7 +1,7 @@
 "tech","supply_chain","layer_id","layer_type","n_countries","secure","preserve","catch_up","partner","accelerate","watch","not_assessed","yard_small","yard_medium","yard_large","yard_none","large_yard_case_true"
-"Batteries","Refining","bess-anode","material",214,16,2,23,50,0,113,10,16,75,113,10,0
+"Batteries","Refining","bess-anode","material",214,15,2,24,50,0,113,10,15,76,113,10,0
 "Batteries","Refining","bess-cathode","material",214,0,2,34,55,0,113,10,0,91,113,10,0
-"Batteries","Refining","li-chemicals","material",214,16,2,23,50,0,113,10,16,75,113,10,0
+"Batteries","Refining","li-chemicals","material",214,15,2,24,50,0,113,10,15,76,113,10,0
 "Batteries","Assembly","bess-cells","hardware",214,0,5,15,57,0,127,10,0,77,127,10,0
 "Batteries","Assembly","bess-comms","control",214,74,0,0,17,0,113,10,74,17,113,10,0
 "Batteries","Assembly","bess-control","control",214,74,0,0,17,0,113,10,74,17,113,10,0

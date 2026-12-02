@@ -1,7 +1,7 @@
 "strategic_posture","posture_variant","posture_confidence","n_cells"
 "compete","compete_catch_up","high",149
 "compete","compete_catch_up","low",25
-"compete","compete_catch_up","moderate",190
+"compete","compete_catch_up","moderate",191
 "compete","compete_partner","high",517
 "compete","compete_partner","low",263
 "compete","compete_partner","moderate",687
@@ -21,7 +21,7 @@
 "not_assessed",,"low",4887
 "secure","secure_dual_use","high",2
 "secure","secure_dual_use","moderate",2
-"secure","secure_input","moderate",45
+"secure","secure_input","moderate",44
 "secure","secure_resilience","high",87
 "secure","secure_resilience","moderate",92
 ,,,330

@@ -827,7 +827,9 @@ replaced by OECD TiVA ratios), x the share of supply a coercive cut stops (the l
 embedded coercive shares), x the months of stop beyond stock cover (the node's stockpile class) / 12.
 Where the six-month value at risk reaches `gdp_share` of GDP (0.01%, about GBP 250 million for the UK,
 CTPI's line), Test 1 reads the consequence as acute for that country; the curated rating decides
-elsewhere. `var_months_to_threshold` gives CTPI's "passes the line after N weeks" reading.
+elsewhere. `var_months_to_threshold` gives CTPI's "passes the line after N weeks" reading. Re-export hubs (`exclude_output_iso3`: Hong Kong, plus Singapore and the Netherlands, which have no
+battery-cell or EV production in GCIM) are not measured, so their exports of the dependents never read as
+output at risk.
 
 #### The five tests (tri-state, unknowns bracketed)
 

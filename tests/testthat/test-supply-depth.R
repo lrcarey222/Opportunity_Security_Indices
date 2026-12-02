@@ -305,3 +305,21 @@ test_that("CM-FDI owner rows: foreign-built hosts only, operating projects with 
   expect_equal(nrow(sp_owner_combine(other, d)), 2)
   expect_equal(nrow(sp_owner_read_check(sp_owner_combine(other, d), "moderate")), 2)
 })
+
+test_that("value at risk is not measured for re-export hubs", {
+  deps <- sp_var_dependents(list("Batteries/Assembly" = list("Electric Vehicles/Assembly")))
+  x <- data.frame(iso3 = c("GBR", "SGP"), tech = "Batteries", supply_chain = "Assembly", coercive_import_share = 0.6, stockpile = "lt3m")
+  out <- data.frame(iso3 = c("GBR", "SGP"), tech = "Electric Vehicles", supply_chain = "Assembly", output_usd = c(12e9, 5e9))
+  gdp <- data.frame(iso3 = c("GBR", "SGP"), gdp_usd = c(3.6e12, 5e11))
+  v <- sp_value_at_risk(x, out, gdp, deps, list(value_added_share = 0.2, exclude_output_iso3 = list("SGP")),
+                        list(stockpile = list(lt3m = 2)))
+  expect_equal(v$var_output_usd[v$iso3 == "GBR"], 12e9)
+  expect_true(is.na(v$var_output_usd[v$iso3 == "SGP"]))
+  expect_true(is.na(v$var_strategic[v$iso3 == "SGP"]))
+  expect_equal(v$var_dependents[v$iso3 == "SGP"], "Electric Vehicles Assembly")
+  t1 <- sp_test_consequence(data.frame(consequence = "moderate", exposed = TRUE, critical_function = "Cells",
+                                       var_strategic = v$var_strategic[v$iso3 == "SGP"], var_va_6m_usd = NA_real_,
+                                       var_threshold_usd = NA_real_, var_dependents = "Electric Vehicles Assembly"),
+                            list(value_at_risk = list(in_test1 = TRUE)))
+  expect_equal(t1$state, "no")
+})

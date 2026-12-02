@@ -439,6 +439,11 @@ strategic_posture:
     value_added_share: 0.18      # value added / output; UK vehicle manufacturing (ONS GBP 9.16bn over GBP 38.6bn exports / 0.77 export share), CTPI deck
     gdp_share: 0.0001            # 0.01% of GDP: about GBP 250m for the UK, CTPI's threshold
     default_cover_months: 1      # where the node's stockpile class is unknown (CTPI: 26 days at Nissan UK)
+    # Re-export hubs: exports of the dependent baskets are goods made elsewhere, so value at risk is not measured
+    # there (Test 1 keeps the curated rating). Hong Kong (index_definition trade.re_export_hubs) plus Singapore
+    # and the Netherlands, which have no battery-cell or EV production in GCIM (checked 2026-12-02; Belgium has
+    # 245,000 ZEVs a year operating and stays).
+    exclude_output_iso3: [HKG, SGP, NLD]
     # Node -> the nodes its disruption stops in the same economy. Output = 2022-24 mean exports of their baskets.
     dependents:
       "Batteries/Extraction": ["Batteries/Refining"]

@@ -1,5 +1,5 @@
 "strategic_posture","mode","policy_alignment","policy_alignment_flag","n_cells"
-"compete","catch_up","aligned",,105
+"compete","catch_up","aligned",,106
 "compete","catch_up","insufficient_data",,1
 "compete","catch_up","mixed","fence_without_build",5
 "compete","catch_up","mixed","sources_disagree",72
@@ -24,7 +24,7 @@
 "deploy",,"deployment_gap","weak_deployment_policy",182
 "deploy",,"insufficient_data",,59
 "not_assessed",,"insufficient_data",,4887
-"secure",,"aligned",,62
+"secure",,"aligned",,61
 "secure",,"insufficient_data",,41
 "secure",,"mixed","sources_disagree",13
 "secure",,"under_prioritized",,112

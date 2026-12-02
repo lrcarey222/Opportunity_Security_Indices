@@ -11,6 +11,8 @@
 #   var_output_usd     the country's annual output of the dependents, read as its 2022-24 mean exports of
 #                      their baskets (sp_trade_benchmark() bench_exports): a lower bound on output, as
 #                      domestic sales are left out (CTPI's reading is a lower bound too).
+#                      Re-export hubs (exclude_output_iso3: Hong Kong from the trade themes' hub list plus
+#                      economies with no cell or EV production in GCIM) are not measured (NA).
 #   var_value_added    var_output_usd x value_added_share: gross output to value added (config; default
 #                      0.18, UK vehicle manufacturing value added over output from the CTPI deck's ONS
 #                      and SMMT figures; replace with OECD TiVA ratios by country when staged).
@@ -80,6 +82,10 @@ sp_value_at_risk <- function(x, output, gdp, dependents, cfg = list(), months = 
   x$var_dependents[has_dep] <- labels$var_dependents[k_lab[has_dep]]
   # a country with no recorded exports of the dependents has an observed zero output
   x$var_output_usd[has_dep] <- ifelse(is.na(k_out[has_dep]), 0, per_node$var_output_usd[k_out[has_dep]])
+  # Re-export hubs (cfg$exclude_output_iso3): their exports of the dependents are goods made elsewhere, so
+  # their output is not measured (NA, and Test 1 keeps the curated rating), never a false positive.
+  hubs <- toupper(as.character(unlist(cfg$exclude_output_iso3 %||% character())))
+  x$var_output_usd[has_dep & toupper(x$iso3) %in% hubs] <- NA_real_
   x$var_value_added_usd <- x$var_output_usd * va_share
   imp <- if ("coercive_import_share" %in% names(x)) x$coercive_import_share else rep(NA_real_, nrow(x))
   emb <- if ("coercive_embedded_share" %in% names(x)) ifelse(x$embedded_material %in% TRUE, x$coercive_embedded_share, NA_real_) else rep(NA_real_, nrow(x))
