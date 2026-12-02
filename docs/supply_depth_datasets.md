@@ -27,6 +27,9 @@ anl.gov refused automated requests, so those entries need a browser check before
 
 No free source of plant-level ownership exists for batteries. The register
 (`data/reference/ownership/capacity_owner_shares.csv`) is therefore curated from company filings, IEA and
-trade press, and its first version is thin (10 rows; 5 at moderate confidence or better). The rows that
-could not be sourced are listed in `data/reference/ownership/README.md`. The largest gaps are graphite and
-anode material, cobalt refining, Argentine lithium and Southeast Asian cell plants.
+trade press: 11 rows, 6 at moderate confidence or better (DR Congo copper refining added 2026-12-01 at
+0.55: Caixin's ">70% run by Chinese firms" less Kamoa-Kakula, which is not Chinese-majority). CM-FDI adds
+derived battery-cell rows for foreign-built hosts (Indonesia 0.72, Malaysia 1.0 in the December 2026 run;
+Morocco and Hungary are curated). The rows that could not be sourced are listed in
+`data/reference/ownership/README.md`. The largest gaps are graphite and anode material, cobalt refining
+and Argentine lithium.

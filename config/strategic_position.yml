@@ -400,6 +400,18 @@ strategic_posture:
     register: data/reference/ownership/capacity_owner_shares.csv
     min_confidence: moderate
     discount_partner_capability: true
+    # Rows derived from CM-FDI (raw cm_fdi_projects.csv) for hosts whose battery-cell industry is built almost
+    # wholly by foreign investors: the parent-HQ split of foreign-invested capex stands in for the capacity
+    # split. Battery cells only: CM-FDI's vehicle and solar coverage is too patchy to read as capacity.
+    # Curated register rows win where both cover a host and node.
+    cm_fdi:
+      enabled: true
+      tech_map: {Battery: Batteries}
+      stage: Assembly
+      statuses: [Completed, Operational]
+      hosts: [HUN, POL, SVK, CZE, ESP, PRT, ROU, SRB, MAR, THA, IDN, MYS, VNM, MEX]
+      min_host_capex_usd_m: 500
+      evidence_confidence: moderate
   # Embedded (consumption-based) exposure (R/strategic_position/embedded_need.R): a country's use of an
   # upstream node through its own downstream production. "Upstream": "its consumer".
   embedded_need:

@@ -356,7 +356,32 @@ supply <- sp_supply_structure(major_supplier_shares, coercive_pairs, post_cfg$mi
 own_cfg <- post_cfg$ownership %||% list()
 owner_register <- NULL
 if (isTRUE(own_cfg$enabled)) {
-  owner_register <- sp_owner_read_check(read_ref(own_cfg$register), own_cfg$min_confidence %||% "moderate")
+  owner_rows <- read_ref(own_cfg$register)
+  # Rows derived from CM-FDI for foreign-built hosts (ownership$cm_fdi); curated rows win.
+  fdi_cfg <- own_cfg$cm_fdi %||% list()
+  fdi_path <- file.path(raw_data_path, "cm_fdi_projects.csv")
+  if (isTRUE(fdi_cfg$enabled)) {
+    if (file.exists(fdi_path)) {
+      fdi_raw <- utils::read.csv(fdi_path, check.names = FALSE, fileEncoding = "UTF-8-BOM", colClasses = "character")
+      fdi_rows <- sp_owner_from_cm_fdi(
+        data.frame(host_iso3 = country_name_to_iso3(fdi_raw[["Destination Country"]]),
+                   owner_iso3 = country_name_to_iso3(fdi_raw[["Company Country (HQ)"]]),
+                   technology = fdi_raw[["Technology"]], activity = fdi_raw[["Industry activity"]],
+                   status = fdi_raw[["Project Status"]], capex_usd_m = fdi_raw[["Capital Investment (US$m)"]], stringsAsFactors = FALSE),
+        hosts = unlist(fdi_cfg$hosts), tech_map = fdi_cfg$tech_map, stage = fdi_cfg$stage %||% "Assembly",
+        statuses = unlist(fdi_cfg$statuses %||% c("Completed", "Operational")),
+        min_host_capex_usd_m = fdi_cfg$min_host_capex_usd_m %||% 500,
+        evidence_confidence = fdi_cfg$evidence_confidence %||% "moderate"
+      )
+      n_cur <- nrow(owner_rows)
+      owner_rows <- sp_owner_combine(owner_rows, fdi_rows)
+      message("Ownership: ", nrow(fdi_rows), " rows derived from CM-FDI, ", nrow(owner_rows) - n_cur, " kept (curated rows win).")
+      rm(fdi_raw, fdi_rows)
+    } else {
+      warning("cm_fdi_projects.csv not found: ownership uses the curated register only.")
+    }
+  }
+  owner_register <- sp_owner_read_check(owner_rows, own_cfg$min_confidence %||% "moderate")
   supply_ctrl <- sp_supply_structure(sp_owner_control_shares(major_supplier_shares, owner_register), coercive_pairs,
                                      post_cfg$mineral_min_demand_share, measure_priority = measure_priority, techs = techs)
   supply <- sp_supply_merge_control(supply, supply_ctrl)

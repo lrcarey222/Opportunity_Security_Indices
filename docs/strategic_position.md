@@ -782,7 +782,13 @@ coercive power, so a host of Chinese-owned plants is not recommended for what th
 register is `data/reference/ownership/capacity_owner_shares.csv` (sourced rows only; rows below
 `min_confidence`, default moderate, are kept but not applied). No free plant-level ownership database
 exists (Benchmark, SNE, Wood Mackenzie are paid), so the register is curated from company filings,
-IEA and trade press; it is thin and should grow.
+IEA and trade press. It is supplemented by rows derived from CM-FDI (`ownership$cm_fdi`): for hosts whose
+battery-cell industry is built almost wholly by foreign investors (Hungary, Poland, Slovakia, Czechia,
+Spain, Portugal, Romania, Serbia, Morocco, Thailand, Indonesia, Malaysia, Vietnam, Mexico), the
+parent-headquarters split of completed and operational foreign-invested capex stands in for the split of
+cell capacity. Curated rows win wherever both cover a host and node (Hungary's curated 2026 reading
+stands over CM-FDI's, which counts CATL Debrecen's full capex before it produced). Vehicle and solar
+ownership are not derived: CM-FDI's capex there does not track output.
 
 **Embedded exposure (`embedded_need.R`).** Need reads direct imports, which miss a country that uses an
 upstream node through its own downstream production: a cell maker importing cells less after it builds

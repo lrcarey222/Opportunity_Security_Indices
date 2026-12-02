@@ -54,16 +54,19 @@ sp_embedded_consumers <- function(cfg) {
 # trusted_world_share). capacity: iso3, tech, supply_chain, operating_share (or NULL). consumers:
 # sp_embedded_consumers(). capacity_alias: a named list "Tech/Stage" = "Tech/Stage" saying which capacity
 # node holds a consumer's product in the monitor's own mapping (GCIM files battery cells under Batteries
-# Components, so the cell-making consumer Batteries Assembly reads its capacity from there). Returns one row
-# per country x upstream cell with SP_EMBEDDED_COLUMNS.
+# Components, so the cell-making consumer Batteries Assembly reads its capacity from there). An alias applies
+# only while its target node has capacity rows, so it lapses by itself once the monitor's mapping files cells
+# at Assembly. Returns one row per country x upstream cell with SP_EMBEDDED_COLUMNS.
 sp_embedded_exposure <- function(cells, capacity, consumers, min_consumer_share = 0.005, capacity_alias = NULL) {
   if (!nrow(consumers)) return(NULL)
   cap_tech <- consumers$consumer_tech
   cap_stage <- consumers$consumer_stage
-  if (length(capacity_alias)) {
+  if (length(capacity_alias) && !is.null(capacity) && nrow(capacity)) {
     from <- names(capacity_alias)
     to <- strsplit(as.character(unlist(capacity_alias)), "/", fixed = TRUE)
+    cap_nodes <- unique(paste(capacity$tech, capacity$supply_chain, sep = "/"))
     for (i in seq_along(from)) {
+      if (!paste(to[[i]], collapse = "/") %in% cap_nodes) next
       hit <- paste(cap_tech, cap_stage, sep = "/") == from[i]
       cap_tech[hit] <- to[[i]][1]
       cap_stage[hit] <- to[[i]][2]

@@ -155,3 +155,51 @@ sp_owner_discount_capability <- function(capability, owner, owners = c("CHN", "H
   out[[capability_col]] <- out[[capability_col]] * (1 - out$owner_coercive_share)
   out
 }
+
+# Owner rows derived from CM-FDI (Net Zero Industrial Policy Lab, CC BY 4.0), for hosts whose industry at a
+# node is built almost wholly by foreign investors (config ownership$cm_fdi$hosts): there the parent-HQ split
+# of foreign-invested capex stands in for the split of the host's capacity. Elsewhere (Korea, Japan, China,
+# the US, Germany, France...) domestic makers hold capacity CM-FDI does not record, so no row is derived.
+# fdi: one row per project with host_iso3, owner_iso3, technology, activity, status, capex_usd_m.
+# tech_map: named list CM-FDI Technology -> OSI tech. Counts manufacturing projects in `statuses` with a
+# disclosed capex; a host needs at least min_host_capex_usd_m of them. Returns register rows (SP_OWNER_COLUMNS)
+# for each owner in `owners`, owned_share = its share of the host's counted capex.
+sp_owner_from_cm_fdi <- function(fdi, hosts, tech_map, stage = "Assembly", statuses = c("Completed", "Operational"),
+                                 owners = c("CHN", "HKG", "MAC", "RUS"), min_host_capex_usd_m = 500,
+                                 evidence_confidence = "moderate", as_of_year = NA_character_,
+                                 source_title = "CM-FDI (Net Zero Industrial Policy Lab, Johns Hopkins University)",
+                                 source_url = "https://cmfdi.netzeropolicylab.com/") {
+  empty <- as.data.frame(stats::setNames(replicate(length(SP_OWNER_COLUMNS), character(), simplify = FALSE), SP_OWNER_COLUMNS))
+  if (is.null(fdi) || !nrow(fdi) || !length(hosts) || !length(tech_map)) return(empty)
+  f <- data.frame(host_iso3 = toupper(fdi$host_iso3), owner_iso3 = toupper(fdi$owner_iso3),
+                  tech = unname(unlist(tech_map)[as.character(fdi$technology)]),
+                  manufacturing = grepl("Manufacturing", as.character(fdi$activity), fixed = TRUE),
+                  status = as.character(fdi$status), capex = suppressWarnings(as.numeric(fdi$capex_usd_m)), stringsAsFactors = FALSE)
+  f <- f[f$host_iso3 %in% toupper(hosts) & !is.na(f$tech) & f$manufacturing & f$status %in% statuses & !is.na(f$capex) & f$capex > 0 &
+           !is.na(f$owner_iso3) & f$owner_iso3 != f$host_iso3, , drop = FALSE]
+  if (!nrow(f)) return(empty)
+  tot <- stats::aggregate(capex ~ host_iso3 + tech, data = f, FUN = sum)
+  tot <- tot[tot$capex >= min_host_capex_usd_m, , drop = FALSE]
+  by <- stats::aggregate(capex ~ host_iso3 + tech + owner_iso3, data = f[f$owner_iso3 %in% owners, , drop = FALSE], FUN = sum)
+  if (!nrow(by) || !nrow(tot)) return(empty)
+  names(by)[names(by) == "capex"] <- "owned"
+  out <- merge(by, tot, by = c("host_iso3", "tech"))
+  if (!nrow(out)) return(empty)
+  data.frame(
+    host_iso3 = out$host_iso3, tech = out$tech, supply_chain = stage, mineral = NA_character_, owner_iso3 = out$owner_iso3,
+    owned_share = round(out$owned / out$capex, 4), basis = "capex", as_of_year = as.character(as_of_year),
+    source_title = source_title, source_url = source_url, evidence_confidence = evidence_confidence,
+    notes = sprintf("Derived: %s-HQ parents hold USD %.0fm of USD %.0fm foreign-invested %s manufacturing capex (%s projects) in %s.",
+                    out$owner_iso3, out$owned, out$capex, out$tech, paste(statuses, collapse = "/"), out$host_iso3),
+    stringsAsFactors = FALSE
+  )
+}
+
+# Curated rows win: a derived row is dropped wherever the curated register already covers the same host x
+# technology x stage x mineral (for any owner).
+sp_owner_combine <- function(curated, derived) {
+  if (is.null(derived) || !nrow(derived)) return(curated)
+  key <- function(d) paste(toupper(d$host_iso3), d$tech, d$supply_chain, ifelse(is.na(d$mineral) | !nzchar(as.character(d$mineral)), "*", d$mineral))
+  derived <- derived[!key(derived) %in% key(curated), , drop = FALSE]
+  rbind(curated[, SP_OWNER_COLUMNS], derived[, SP_OWNER_COLUMNS])
+}

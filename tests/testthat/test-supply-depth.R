@@ -272,3 +272,36 @@ test_that("Test 1: a strategic value at risk makes the consequence acute for tha
   expect_equal(on$state, c("yes", "no", "yes"))
   expect_match(on$detail[1], "$500 million of value added in Electric Vehicles Assembly", fixed = TRUE)
 })
+
+test_that("the capacity alias lapses once the monitor files the consumer's product at its own stage", {
+  cells <- tibble::tibble(iso3 = c("HUN", "HUN"), tech = "Batteries", supply_chain = c("Refining", "Assembly"),
+                          home_share_lo = c(0, 0.001), coercive_world_share = c(0.9, 0.5), trusted_world_share = c(0.1, 0.4))
+  cons <- sp_embedded_consumers(list("Batteries/Refining" = "Batteries/Assembly"))
+  alias <- list("Batteries/Assembly" = "Batteries/Components")
+  remapped <- data.frame(iso3 = "HUN", tech = "Batteries", supply_chain = "Assembly", operating_share = 0.03)
+  e <- sp_embedded_exposure(cells, remapped, cons, capacity_alias = alias)
+  expect_equal(e$embedded_consumer_share, 0.03)
+  expect_equal(e$embedded_consumer_basis, "operating_capacity")
+})
+
+test_that("CM-FDI owner rows: foreign-built hosts only, operating projects with disclosed capex, curated rows win", {
+  fdi <- data.frame(
+    host_iso3 = c("HUN", "HUN", "HUN", "HUN", "KOR", "MYS"),
+    owner_iso3 = c("CHN", "KOR", "CHN", "CHN", "CHN", "CHN"),
+    technology = c("Battery", "Battery", "Battery", "EV", "Battery", "Battery"),
+    activity = "Manufacturing",
+    status = c("Operational", "Completed", "Under Construction", "Operational", "Operational", "Completed"),
+    capex_usd_m = c("600", "400", "5000", "900", "800", "300"), stringsAsFactors = FALSE)
+  d <- sp_owner_from_cm_fdi(fdi, hosts = c("HUN", "MYS"), tech_map = list(Battery = "Batteries"), min_host_capex_usd_m = 500)
+  expect_equal(nrow(d), 1)                       # MYS under the capex floor, KOR not a listed host, EV not mapped
+  expect_equal(d$host_iso3, "HUN")
+  expect_equal(d$owned_share, 0.6)               # under-construction capex left out
+  expect_equal(d$basis, "capex")
+  curated <- sd_owner(list(host = "HUN", stage = "Assembly", owner = "CHN", share = 0.25, conf = "low"))
+  both <- sp_owner_combine(curated, d)
+  expect_equal(nrow(both), 1)
+  expect_equal(both$owned_share, 0.25)
+  other <- sd_owner(list(host = "GBR", stage = "Assembly", owner = "CHN", share = 1))
+  expect_equal(nrow(sp_owner_combine(other, d)), 2)
+  expect_equal(nrow(sp_owner_read_check(sp_owner_combine(other, d), "moderate")), 2)
+})

@@ -2,10 +2,10 @@
 "Australia","Batteries","Refining","bess-anode","material","compete","compete_catch_up","moderate","no","yes","physical","CHN",0.944041592557121,0.542398658940333,"domestic","compete","strategic_industrial_value"
 "Australia","Batteries","Refining","bess-cathode","material","compete","compete_catch_up","high","no","no","none","CHN",0.244416333805768,0.542398658940333,"mixed","compete",
 "Australia","Batteries","Refining","li-chemicals","material","compete","compete_catch_up","high","no","yes","physical","CHN",0.736792600721116,0.542398658940333,"domestic","compete",
-"Australia","Batteries","Assembly","bess-cells","hardware","compete","compete_partner","high","no","no","none","CHN",0.556540446510893,0.786917013311975,"allied","compete",
-"Australia","Batteries","Assembly","bess-comms","control","secure","secure_control","high","yes","yes","digital","CHN",0.556540446510893,0.786917013311975,"allied","secure",
-"Australia","Batteries","Assembly","bess-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.556540446510893,0.786917013311975,"allied","secure",
-"Australia","Batteries","Assembly","bess-enclosure","structure","deploy","deploy_diversify","high","no","no","none","CHN",0.556540446510893,0.786917013311975,"allied","deploy",
+"Australia","Batteries","Assembly","bess-cells","hardware","compete","compete_partner","high","no","no","none","CHN",0.570742901253719,0.786917013311975,"allied","compete",
+"Australia","Batteries","Assembly","bess-comms","control","secure","secure_control","high","yes","yes","digital","CHN",0.570742901253719,0.786917013311975,"allied","secure",
+"Australia","Batteries","Assembly","bess-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.570742901253719,0.786917013311975,"allied","secure",
+"Australia","Batteries","Assembly","bess-enclosure","structure","deploy","deploy_diversify","high","no","no","none","CHN",0.570742901253719,0.786917013311975,"allied","deploy",
 "Australia","Electric Grid","Refining","goes","material","compete","compete_catch_up","moderate","yes","no","none","RUS",0.0487646296651499,0.323282395748788,"mixed","compete",
 "Australia","Electric Grid","Assembly","bess-pcs","hardware","compete","compete_partner","low","no","no","none","CHN",0.232719237413604,0.52276845653803,"allied","compete|deploy","supply_chain_need"
 "Australia","Electric Grid","Assembly","grid-ami","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.232719237413604,0.52276845653803,"allied","secure",
@@ -72,10 +72,10 @@
 "Germany","Batteries","Refining","bess-anode","material","compete","compete_catch_up","moderate","yes","no","none","CHN",0.944041592557121,0.13730956364352,"domestic","compete|deploy","strategic_industrial_value"
 "Germany","Batteries","Refining","bess-cathode","material","compete","compete_catch_up","high","yes","no","none","CHN",0.244416333805768,0.13730956364352,"mixed","compete",
 "Germany","Batteries","Refining","li-chemicals","material","compete","compete_catch_up","high","yes","no","none","CHN",0.736792600721116,0.13730956364352,"domestic","compete",
-"Germany","Batteries","Assembly","bess-cells","hardware","compete","compete_catch_up","high","yes","no","none","CHN",0.556540446510893,0.639135493639877,"mixed","compete",
-"Germany","Batteries","Assembly","bess-comms","control","secure","secure_control","high","yes","yes","digital","CHN",0.556540446510893,0.639135493639877,"mixed","secure",
-"Germany","Batteries","Assembly","bess-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.556540446510893,0.639135493639877,"mixed","secure",
-"Germany","Batteries","Assembly","bess-enclosure","structure","deploy","deploy_diversify","high","yes","no","none","CHN",0.556540446510893,0.639135493639877,"allied","deploy",
+"Germany","Batteries","Assembly","bess-cells","hardware","compete","compete_catch_up","high","yes","no","none","CHN",0.570742901253719,0.639135493639877,"mixed","compete",
+"Germany","Batteries","Assembly","bess-comms","control","secure","secure_control","high","yes","yes","digital","CHN",0.570742901253719,0.639135493639877,"mixed","secure",
+"Germany","Batteries","Assembly","bess-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.570742901253719,0.639135493639877,"mixed","secure",
+"Germany","Batteries","Assembly","bess-enclosure","structure","deploy","deploy_diversify","high","yes","no","none","CHN",0.570742901253719,0.639135493639877,"allied","deploy",
 "Germany","Electric Grid","Refining","goes","material","secure","secure_resilience","high","yes","yes","resilience","RUS",0.0487646296651499,0.0726245404280686,"mixed","secure",
 "Germany","Electric Grid","Assembly","bess-pcs","hardware","compete","compete_preserve","moderate","no","no","none","CHN",0.232719237413604,0.184629845902563,"domestic","compete|deploy","strategic_industrial_value"
 "Germany","Electric Grid","Assembly","grid-ami","control","deploy","deploy","high","yes","no","none","CHN",0.232719237413604,0.184629845902563,"diversified_global","deploy",
@@ -107,10 +107,10 @@
 "India","Batteries","Refining","bess-anode","material","compete","compete_catch_up","moderate","no","yes","physical","CHN",0.944041592557121,0.445886184409343,"domestic","compete","strategic_industrial_value"
 "India","Batteries","Refining","bess-cathode","material","compete","compete_catch_up","high","no","no","none","CHN",0.244416333805768,0.445886184409343,"mixed","compete",
 "India","Batteries","Refining","li-chemicals","material","compete","compete_catch_up","high","no","yes","physical","CHN",0.736792600721116,0.445886184409343,"domestic","compete",
-"India","Batteries","Assembly","bess-cells","hardware","compete","compete_catch_up","high","no","no","none","CHN",0.556540446510893,0.917501160731623,"mixed","compete",
-"India","Batteries","Assembly","bess-comms","control","secure","secure_control","high","yes","yes","digital","CHN",0.556540446510893,0.917501160731623,"allied","secure",
-"India","Batteries","Assembly","bess-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.556540446510893,0.917501160731623,"allied","secure",
-"India","Batteries","Assembly","bess-enclosure","structure","deploy","deploy_diversify","high","no","no","none","CHN",0.556540446510893,0.917501160731623,"allied","deploy",
+"India","Batteries","Assembly","bess-cells","hardware","compete","compete_catch_up","high","no","no","none","CHN",0.570742901253719,0.917501160731623,"mixed","compete",
+"India","Batteries","Assembly","bess-comms","control","secure","secure_control","high","yes","yes","digital","CHN",0.570742901253719,0.917501160731623,"allied","secure",
+"India","Batteries","Assembly","bess-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.570742901253719,0.917501160731623,"allied","secure",
+"India","Batteries","Assembly","bess-enclosure","structure","deploy","deploy_diversify","high","no","no","none","CHN",0.570742901253719,0.917501160731623,"allied","deploy",
 "India","Electric Grid","Refining","goes","material","compete","compete_catch_up","high","yes","no","none","RUS",0.0487646296651499,0.0917470390111829,"mixed","compete",
 "India","Electric Grid","Assembly","bess-pcs","hardware","compete","compete_preserve","low","no","no","none","CHN",0.232719237413604,0.45740843697074,"domestic","compete|deploy","strategic_industrial_value;cp_contender_pct"
 "India","Electric Grid","Assembly","grid-ami","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.232719237413604,0.45740843697074,"allied","secure",
@@ -142,10 +142,10 @@
 "Japan","Batteries","Refining","bess-anode","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.944041592557121,0.436788176051771,"mixed","secure",
 "Japan","Batteries","Refining","bess-cathode","material","compete","compete_catch_up","moderate","yes","no","none","CHN",0.244416333805768,0.436788176051771,"mixed","compete",
 "Japan","Batteries","Refining","li-chemicals","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.736792600721116,0.436788176051771,"mixed","secure",
-"Japan","Batteries","Assembly","bess-cells","hardware","compete","compete_preserve","moderate","yes","no","none","CHN",0.556540446510893,0.835354822980272,"domestic","compete","cp_contender_pct"
-"Japan","Batteries","Assembly","bess-comms","control","secure","secure_control","high","yes","yes","digital","CHN",0.556540446510893,0.835354822980272,"mixed","secure",
-"Japan","Batteries","Assembly","bess-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.556540446510893,0.835354822980272,"mixed","secure",
-"Japan","Batteries","Assembly","bess-enclosure","structure","compete","compete_preserve","low","yes","no","none","CHN",0.556540446510893,0.835354822980272,"domestic","compete|deploy","cp_contender_pct"
+"Japan","Batteries","Assembly","bess-cells","hardware","compete","compete_preserve","moderate","yes","no","none","CHN",0.570742901253719,0.835354822980272,"domestic","compete","cp_contender_pct"
+"Japan","Batteries","Assembly","bess-comms","control","secure","secure_control","high","yes","yes","digital","CHN",0.570742901253719,0.835354822980272,"mixed","secure",
+"Japan","Batteries","Assembly","bess-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.570742901253719,0.835354822980272,"mixed","secure",
+"Japan","Batteries","Assembly","bess-enclosure","structure","compete","compete_preserve","low","yes","no","none","CHN",0.570742901253719,0.835354822980272,"domestic","compete|deploy","cp_contender_pct"
 "Japan","Electric Grid","Refining","goes","material","compete","compete_catch_up","high","yes","no","none","RUS",0.0487646296651499,0.351410188718109,"mixed","compete",
 "Japan","Electric Grid","Assembly","bess-pcs","hardware","compete","compete_catch_up","low","no","no","none","CHN",0.232719237413604,0.592174766268963,"mixed","compete","strategic_industrial_value;cp_contender_pct"
 "Japan","Electric Grid","Assembly","grid-ami","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.232719237413604,0.592174766268963,"allied","secure",
@@ -177,10 +177,10 @@
 "South Korea","Batteries","Refining","bess-anode","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.944041592557121,0.436666785893472,"mixed","secure",
 "South Korea","Batteries","Refining","bess-cathode","material","compete","compete_catch_up","high","yes","no","none","CHN",0.244416333805768,0.436666785893472,"mixed","compete",
 "South Korea","Batteries","Refining","li-chemicals","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.736792600721116,0.436666785893472,"mixed","secure",
-"South Korea","Batteries","Assembly","bess-cells","hardware","compete","compete_preserve","high","yes","no","none","CHN",0.556540446510893,0.955510370062702,"domestic","compete",
-"South Korea","Batteries","Assembly","bess-comms","control","secure","secure_control","high","yes","yes","digital","CHN",0.556540446510893,0.955510370062702,"mixed","secure",
-"South Korea","Batteries","Assembly","bess-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.556540446510893,0.955510370062702,"mixed","secure",
-"South Korea","Batteries","Assembly","bess-enclosure","structure","compete","compete_preserve","moderate","yes","no","none","CHN",0.556540446510893,0.955510370062702,"domestic","compete",
+"South Korea","Batteries","Assembly","bess-cells","hardware","compete","compete_preserve","high","yes","no","none","CHN",0.570742901253719,0.955510370062702,"domestic","compete",
+"South Korea","Batteries","Assembly","bess-comms","control","secure","secure_control","high","yes","yes","digital","CHN",0.570742901253719,0.955510370062702,"mixed","secure",
+"South Korea","Batteries","Assembly","bess-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.570742901253719,0.955510370062702,"mixed","secure",
+"South Korea","Batteries","Assembly","bess-enclosure","structure","compete","compete_preserve","moderate","yes","no","none","CHN",0.570742901253719,0.955510370062702,"domestic","compete",
 "South Korea","Electric Grid","Refining","goes","material","secure","secure_resilience","high","yes","yes","resilience","RUS",0.0487646296651499,0.262172137920604,"allied","secure",
 "South Korea","Electric Grid","Assembly","bess-pcs","hardware","compete","compete_preserve","moderate","no","no","none","CHN",0.232719237413604,0.477405435407206,"domestic","compete|deploy","strategic_industrial_value"
 "South Korea","Electric Grid","Assembly","grid-ami","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.232719237413604,0.477405435407206,"mixed","secure",
@@ -212,10 +212,10 @@
 "United Kingdom","Batteries","Refining","bess-anode","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.944041592557121,0.401093073503515,"mixed","secure",
 "United Kingdom","Batteries","Refining","bess-cathode","material","compete","compete_catch_up","high","yes","no","none","CHN",0.244416333805768,0.401093073503515,"mixed","compete",
 "United Kingdom","Batteries","Refining","li-chemicals","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.736792600721116,0.401093073503515,"mixed","secure",
-"United Kingdom","Batteries","Assembly","bess-cells","hardware","compete","compete_partner","high","yes","no","none","CHN",0.556540446510893,0.68038435416119,"allied","compete",
-"United Kingdom","Batteries","Assembly","bess-comms","control","secure","secure_control","high","yes","yes","digital","CHN",0.556540446510893,0.68038435416119,"allied","secure",
-"United Kingdom","Batteries","Assembly","bess-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.556540446510893,0.68038435416119,"allied","secure",
-"United Kingdom","Batteries","Assembly","bess-enclosure","structure","deploy","deploy_diversify","high","yes","no","none","CHN",0.556540446510893,0.68038435416119,"allied","deploy",
+"United Kingdom","Batteries","Assembly","bess-cells","hardware","compete","compete_partner","high","yes","no","none","CHN",0.570742901253719,0.68038435416119,"allied","compete",
+"United Kingdom","Batteries","Assembly","bess-comms","control","secure","secure_control","high","yes","yes","digital","CHN",0.570742901253719,0.68038435416119,"allied","secure",
+"United Kingdom","Batteries","Assembly","bess-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.570742901253719,0.68038435416119,"allied","secure",
+"United Kingdom","Batteries","Assembly","bess-enclosure","structure","deploy","deploy_diversify","high","yes","no","none","CHN",0.570742901253719,0.68038435416119,"allied","deploy",
 "United Kingdom","Electric Grid","Refining","goes","material","compete","compete_partner","high","yes","no","none","RUS",0.0487646296651499,0.162087236669315,"allied","compete",
 "United Kingdom","Electric Grid","Assembly","bess-pcs","hardware","compete","compete_catch_up","moderate","no","no","none","CHN",0.232719237413604,0.246697541711365,"mixed","compete|deploy","strategic_industrial_value"
 "United Kingdom","Electric Grid","Assembly","grid-ami","control","deploy","deploy","high","yes","no","none","CHN",0.232719237413604,0.246697541711365,"diversified_global","deploy",
@@ -247,10 +247,10 @@
 "United States","Batteries","Refining","bess-anode","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.944041592557121,0.152134702248052,"mixed","secure",
 "United States","Batteries","Refining","bess-cathode","material","compete","compete_catch_up","high","yes","no","none","CHN",0.244416333805768,0.152134702248052,"mixed","compete",
 "United States","Batteries","Refining","li-chemicals","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.736792600721116,0.152134702248052,"mixed","secure",
-"United States","Batteries","Assembly","bess-cells","hardware","compete","compete_preserve","high","no","no","none","CHN",0.556540446510893,0.587525830421974,"domestic","compete",
-"United States","Batteries","Assembly","bess-comms","control","secure","secure_control","high","yes","yes","digital","CHN",0.556540446510893,0.587525830421974,"mixed","secure",
-"United States","Batteries","Assembly","bess-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.556540446510893,0.587525830421974,"mixed","secure",
-"United States","Batteries","Assembly","bess-enclosure","structure","compete","compete_preserve","moderate","no","no","none","CHN",0.556540446510893,0.587525830421974,"domestic","compete",
+"United States","Batteries","Assembly","bess-cells","hardware","compete","compete_preserve","high","no","no","none","CHN",0.570742901253719,0.587525830421974,"domestic","compete",
+"United States","Batteries","Assembly","bess-comms","control","secure","secure_control","high","yes","yes","digital","CHN",0.570742901253719,0.587525830421974,"mixed","secure",
+"United States","Batteries","Assembly","bess-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.570742901253719,0.587525830421974,"mixed","secure",
+"United States","Batteries","Assembly","bess-enclosure","structure","compete","compete_preserve","moderate","no","no","none","CHN",0.570742901253719,0.587525830421974,"domestic","compete",
 "United States","Electric Grid","Refining","goes","material","secure","secure_resilience","high","yes","yes","resilience","RUS",0.0487646296651499,0.0585599559059122,"allied","secure",
 "United States","Electric Grid","Assembly","bess-pcs","hardware","compete","compete_preserve","moderate","no","no","none","CHN",0.232719237413604,0.173904463623235,"domestic","compete|deploy","strategic_industrial_value"
 "United States","Electric Grid","Assembly","grid-ami","control","deploy","deploy","high","yes","no","none","CHN",0.232719237413604,0.173904463623235,"diversified_global","deploy",
