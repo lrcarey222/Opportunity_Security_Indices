@@ -300,3 +300,10 @@ Rules:
 
 The return path ("this event contributed to a material change in our assessment") is a read of OSI's change bundle,
 joined on `event_id`. NEIS Intelligence never copies AIB scores.
+
+**The rest of the bridge (2026-11-29 to 12-02).** NEIS Intelligence reads the Explorer, and asks it for review, without copying or changing a score:
+
+- **Cell context.** scripts/91 publishes `dashboard/public/data/changes/cell-context.<md5>.json`. It holds every cell's choice, confidence, position, partners and trade trends, plus the Explorer's labels, for NEIS's AIB lens on item pages. The change bundle carries the Explorer's words for choices and attributions.
+- **One vocabulary.** NEIS's value-chain taxonomy is the Explorer's six stages, so `config/neis_intelligence_crosswalk.yml` maps it one to one. NEIS's own frameworks that overlapped the Explorer's were retired (NEIS migrations 011 and 012).
+- **Review flags.** NEIS exports `config/review/intelligence_flags.yml`: cells that several editor-reviewed items read as questioning (schema `schemas/intelligence_flag.schema.json`). The review build publishes them, and the QC admin's Intelligence flags tab lists them for a person to write a review case. See `config/review/README.md`.
+- **The reverse view.** NEIS has a signed-in page per assessment that lists the intelligence on it. The public Explorer shows no NEIS items. A build that sets `VITE_NEIS_URL` adds a link from the cell drawer ("Intelligence on this step in NEIS Intelligence ↗", `dashboard/src/changes/IntelligenceLink.tsx`, lazy); without it, nothing shows.
