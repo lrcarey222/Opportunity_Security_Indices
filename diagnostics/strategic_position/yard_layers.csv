@@ -1,11 +1,11 @@
 "tech","supply_chain","layer_id","layer_type","n_countries","secure","preserve","catch_up","partner","accelerate","watch","not_assessed","yard_small","yard_medium","yard_large","yard_none","large_yard_case_true"
-"Batteries","Refining","bess-anode","material",214,15,2,24,50,0,113,10,15,76,113,10,0
-"Batteries","Refining","bess-cathode","material",214,0,2,34,55,0,113,10,0,91,113,10,0
-"Batteries","Refining","li-chemicals","material",214,15,2,24,50,0,113,10,15,76,113,10,0
-"Batteries","Assembly","bess-cells","hardware",214,0,5,15,57,0,127,10,0,77,127,10,0
+"Batteries","Refining","bess-anode","material",214,16,2,23,50,0,113,10,16,75,113,10,0
+"Batteries","Refining","bess-cathode","material",214,0,2,35,54,0,113,10,0,91,113,10,0
+"Batteries","Refining","li-chemicals","material",214,16,2,23,50,0,113,10,16,75,113,10,0
+"Batteries","Assembly","bess-cells","hardware",214,0,5,18,54,0,127,10,0,77,127,10,0
 "Batteries","Assembly","bess-comms","control",214,74,0,0,17,0,113,10,74,17,113,10,0
 "Batteries","Assembly","bess-control","control",214,74,0,0,17,0,113,10,74,17,113,10,0
-"Batteries","Assembly","bess-enclosure","structure",214,0,3,0,0,0,201,10,0,3,201,10,214
+"Batteries","Assembly","bess-enclosure","structure",214,0,2,0,0,0,202,10,0,2,202,10,214
 "Electric Grid","Refining","goes","material",214,38,1,26,33,0,107,9,38,60,107,9,0
 "Electric Grid","Assembly","bess-pcs","hardware",214,0,8,25,66,0,106,9,0,99,106,9,0
 "Electric Grid","Assembly","grid-ami","control",214,94,0,0,32,0,79,9,94,32,79,9,0

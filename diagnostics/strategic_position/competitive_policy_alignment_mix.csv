@@ -334,10 +334,10 @@
 "Canada","latent_advantage","not_assessed",5
 "Canada","low_priority","compete",3
 "Canada","low_priority","deploy",4
-"Canada","policy_led_bet","compete",9
+"Canada","policy_led_bet","compete",8
 "Canada","policy_led_bet","deploy",6
 "Canada","policy_led_bet","not_assessed",2
-"Canada","policy_led_bet","secure",1
+"Canada","policy_led_bet","secure",2
 "Cayman Islands","insufficient_data","compete",1
 "Cayman Islands","insufficient_data","deploy",39
 "Cayman Islands","insufficient_data","not_assessed",26
@@ -1466,20 +1466,19 @@
 "Norway","policy_led_bet","compete",1
 "Norway","policy_led_bet","deploy",9
 "Norway","policy_led_bet","not_assessed",1
-"Oman","aligned_strength","compete",4
-"Oman","aligned_strength","deploy",6
+"Oman","aligned_strength","compete",5
+"Oman","aligned_strength","deploy",5
 "Oman","insufficient_data","deploy",4
 "Oman","insufficient_data","not_assessed",15
 "Oman","latent_advantage","compete",3
-"Oman","latent_advantage","deploy",10
+"Oman","latent_advantage","deploy",9
 "Oman","latent_advantage","secure",1
 "Oman","low_priority","compete",7
-"Oman","low_priority","deploy",7
+"Oman","low_priority","deploy",8
 "Oman","low_priority","not_assessed",2
-"Oman","policy_led_bet","compete",1
-"Oman","policy_led_bet","deploy",5
+"Oman","policy_led_bet","deploy",6
 "Oman","policy_led_bet","not_assessed",1
-"Pakistan","aligned_strength","compete",6
+"Pakistan","aligned_strength","compete",5
 "Pakistan","aligned_strength","deploy",7
 "Pakistan","insufficient_data","deploy",4
 "Pakistan","insufficient_data","not_assessed",11
@@ -1488,7 +1487,7 @@
 "Pakistan","low_priority","compete",3
 "Pakistan","low_priority","deploy",1
 "Pakistan","low_priority","not_assessed",7
-"Pakistan","policy_led_bet","compete",5
+"Pakistan","policy_led_bet","compete",6
 "Pakistan","policy_led_bet","deploy",9
 "Palau","insufficient_data","compete",3
 "Palau","insufficient_data","deploy",34
@@ -1636,11 +1635,11 @@
 "Saudi Arabia","insufficient_data","compete",1
 "Saudi Arabia","insufficient_data","deploy",3
 "Saudi Arabia","insufficient_data","not_assessed",11
-"Saudi Arabia","latent_advantage","compete",2
-"Saudi Arabia","latent_advantage","deploy",3
+"Saudi Arabia","latent_advantage","compete",1
+"Saudi Arabia","latent_advantage","deploy",4
 "Saudi Arabia","latent_advantage","not_assessed",2
-"Saudi Arabia","low_priority","compete",4
-"Saudi Arabia","low_priority","deploy",4
+"Saudi Arabia","low_priority","compete",5
+"Saudi Arabia","low_priority","deploy",3
 "Saudi Arabia","low_priority","not_assessed",5
 "Saudi Arabia","policy_led_bet","compete",3
 "Saudi Arabia","policy_led_bet","deploy",9
@@ -1754,7 +1753,7 @@
 "South Africa","policy_led_bet","compete",1
 "South Africa","policy_led_bet","deploy",9
 "South Africa","policy_led_bet","not_assessed",1
-"South Korea","aligned_strength","compete",9
+"South Korea","aligned_strength","compete",8
 "South Korea","aligned_strength","deploy",6
 "South Korea","aligned_strength","not_assessed",2
 "South Korea","insufficient_data","compete",1
@@ -1762,13 +1761,12 @@
 "South Korea","insufficient_data","not_assessed",11
 "South Korea","latent_advantage","compete",5
 "South Korea","latent_advantage","deploy",3
-"South Korea","latent_advantage","not_assessed",1
 "South Korea","latent_advantage","secure",1
 "South Korea","low_priority","compete",2
 "South Korea","low_priority","deploy",7
-"South Korea","low_priority","not_assessed",2
+"South Korea","low_priority","not_assessed",3
 "South Korea","low_priority","secure",4
-"South Korea","policy_led_bet","compete",4
+"South Korea","policy_led_bet","compete",5
 "South Korea","policy_led_bet","deploy",2
 "South Korea","policy_led_bet","not_assessed",2
 "South Korea","policy_led_bet","secure",1
@@ -1926,16 +1924,16 @@
 "Tonga","insufficient_data","compete",1
 "Tonga","insufficient_data","deploy",39
 "Tonga","insufficient_data","not_assessed",26
-"Trinidad and Tobago","aligned_strength","deploy",2
+"Trinidad and Tobago","aligned_strength","deploy",3
 "Trinidad and Tobago","insufficient_data","deploy",4
 "Trinidad and Tobago","insufficient_data","not_assessed",15
 "Trinidad and Tobago","latent_advantage","compete",5
-"Trinidad and Tobago","latent_advantage","deploy",16
+"Trinidad and Tobago","latent_advantage","deploy",15
 "Trinidad and Tobago","latent_advantage","not_assessed",1
 "Trinidad and Tobago","low_priority","compete",3
-"Trinidad and Tobago","low_priority","deploy",16
+"Trinidad and Tobago","low_priority","deploy",17
 "Trinidad and Tobago","low_priority","not_assessed",2
-"Trinidad and Tobago","policy_led_bet","deploy",2
+"Trinidad and Tobago","policy_led_bet","deploy",1
 "Tunisia","aligned_strength","compete",1
 "Tunisia","aligned_strength","deploy",2
 "Tunisia","aligned_strength","secure",1
@@ -1946,19 +1944,19 @@
 "Tunisia","low_priority","deploy",16
 "Tunisia","low_priority","not_assessed",4
 "Tunisia","policy_led_bet","deploy",3
-"Turkiye","aligned_strength","compete",6
+"Turkiye","aligned_strength","compete",5
 "Turkiye","aligned_strength","deploy",10
 "Turkiye","aligned_strength","not_assessed",1
 "Turkiye","insufficient_data","compete",1
 "Turkiye","insufficient_data","deploy",3
 "Turkiye","insufficient_data","not_assessed",11
 "Turkiye","latent_advantage","compete",6
-"Turkiye","latent_advantage","deploy",2
+"Turkiye","latent_advantage","deploy",3
 "Turkiye","latent_advantage","secure",1
 "Turkiye","low_priority","compete",1
-"Turkiye","low_priority","deploy",8
+"Turkiye","low_priority","deploy",7
 "Turkiye","low_priority","not_assessed",4
-"Turkiye","policy_led_bet","compete",4
+"Turkiye","policy_led_bet","compete",5
 "Turkiye","policy_led_bet","deploy",5
 "Turkiye","policy_led_bet","not_assessed",2
 "Turkiye","policy_led_bet","secure",1

@@ -1,4 +1,5 @@
 "Country","tech","supply_chain","posture_variant","posture_confidence","t2_path","coercive_top_iso3","coercive_top_share","coercive_import_share","home_share","trusted_world_share","delivery_mode","policy_alignment"
+"Canada","Batteries","Refining","secure_input","moderate","physical","CHN",0.944041592557121,0.258678164351095,0.00869546900122969,0.0404274005975841,"mixed","aligned"
 "Czech Republic","Batteries","Refining","secure_input","moderate","physical","CHN",0.944041592557121,0.333798472572311,0.00869546900122969,0.0404274005975841,"mixed","under_prioritized"
 "Finland","Batteries","Refining","secure_input","moderate","physical","CHN",0.944041592557121,0.886366903814981,0.00869546900122969,0.0404274005975841,"mixed","aligned"
 "France","Batteries","Refining","secure_input","moderate","physical","CHN",0.944041592557121,0.141657943289751,0.00869546900122969,0.0404274005975841,"mixed","aligned"
