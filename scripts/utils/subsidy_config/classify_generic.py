@@ -24,6 +24,7 @@ RE2 = lambda stage: f"Electric Vehicles|{stage}:0.5;Wind|{stage}:0.5"
 # Technology rules: (regex over technology_note + project + program, tech cells by stage key, cim group if manufacturing).
 # Cells are written with a {stage} placeholder filled from the stage rules below, unless fixed.
 T = [
+ (r"combustion.engine|internal combustion|fuel.(car|vehicle)s? purchase", "Transport (non-EV)|All", ""),
  (r"rare.?earth|NdPr|permanent magnet|magnet manufactur", "RE", "rare_earth"),
  (r"(battery|li-ion|lithium.ion).{0,30}recycl|recycl.{0,30}(battery|lithium)|black mass", "Batteries|Recovery:0.5;Batteries|Refining:0.5", "battery"),
  (r"battery value chain", "Batteries|Refining:0.4;Batteries|Assembly:0.4;Batteries|Recovery:0.2", "battery"),

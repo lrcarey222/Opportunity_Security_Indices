@@ -63,6 +63,7 @@ the ledgers already hold them.
 | Indonesia | 0.000% | 0.178% | 0.049% | 0.007% | 0.017% | 0.000% | 0.005% | 0.257% | **0.251%** |
 | Canada | 0.058% | 0.053% | 0.041% | 0.040% | 0.019% | 0.000% | 0.044% | 0.254% | **0.211%** |
 | South Africa | 0.000% | 0.000% | 0.015% | 0.011% | 0.180% | 0.414% | 0.622% | 1.241% | **0.206%** |
+| China | 0.000% | 0.041% | 0.008% | 0.149% | 0.002% | 0.012% | 0.010% | 0.222% | **0.200%** |
 | Japan | 0.084% | 0.046% | 0.000% | 0.068% | 0.000% | 0.000% | 0.001% | 0.198% | **0.197%** |
 | Korea | 0.035% | 0.007% | 0.002% | 0.101% | 0.000% | 0.000% | 0.000% | 0.145% | **0.145%** |
 | Argentina | 0.024% | 0.043% | 0.074% | 0.001% | 0.000% | 0.000% | 0.246% | 0.387% | **0.141%** |
@@ -86,6 +87,7 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 | Indonesia | 0.012% (0.015%) | 0.018% | 0.034% (0.036%) | 0.187% |
 | Canada | 0.020% | 0.018% | 0.109% (0.153%) | 0.063% |
 | South Africa | 0.000% | 0.000% | 0.206% (0.827%) | 0.000% (0.414%) |
+| China | 0.000% (0.005%) | 0.000% | 0.200% (0.205%) | 0.000% (0.012%) |
 | Japan | 0.002% | 0.030% | 0.071% (0.072%) | 0.094% |
 | Korea | 0.001% | 0.002% | 0.108% | 0.035% |
 | Argentina | 0.016% (0.037%) | 0.000% | 0.058% (0.282%) | 0.068% |
@@ -130,9 +132,12 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 - **European Union:** EU budget, EU funds and the EIB Group, as a share of EU-27 GDP; RRF energy spending in Germany,
   France and Italy is in their ledgers (recorded, not counted here), the other 24 member states' RRF energy spending is
   in the EU bar, so the EU and member-state bars add up. Uses its own Horizon rows, not the IEA European Commission series.
+- **China:** central government only; NEV purchase subsidies, the purchase-tax exemption and the trade-in dominate (deployment);
+  central support to midstream manufacturing is nil. Provincial programmes and firm-reported grants (a partial 0.02% of GDP)
+  are a sensitivity; CEEPR's USD 119.7bn China manufacturing figure rests on local equity and grants outside this scope.
 - **India:** Union budget cash only (fiscal years dated at 31 March); manufacturing PLI and green-hydrogen awards had
   paid little by end-2025, so their ceilings are not counted; no tax expenditures extracted yet (tax-credit segment empty).
-- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau|eu>-subsidy-ledger-methodology.md`.
+- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau|eu|chn>-subsidy-ledger-methodology.md`.
 
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 

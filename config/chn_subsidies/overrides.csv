@@ -1,0 +1,7 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+Carbon Emission Reduction,Solar|Deployment:0.4;Wind|Deployment:0.4;Electric Grid|Deployment:0.2,,,,,,,,,"PBOC facility for clean energy, efficiency and emission-reduction lending; split indicative"
+clearance of renewable,Solar|Deployment:0.5;Wind|Deployment:0.5,,,,,,,,,Renewable subsidy arrears cleared in 2022 (wind and solar feed-in claims)
+CEXIM green credit,Solar|Deployment:0.3;Wind|Deployment:0.3;Electric Grid|Deployment:0.2;Batteries|Assembly:0.2,,none,,,,,,,CEXIM green credit stock across clean energy and manufacturing; split indicative
+overseas energy loan,Hydropower|Deployment:0.3;Coal|Deployment:0.2;Electric Grid|Deployment:0.2;Gas|Deployment:0.1;Solar|Deployment:0.1;Wind|Deployment:0.1,,,,,,,,,"CDB/CEXIM overseas energy commitments (BU Global Energy Finance): hydro, coal (to 2021), grids, gas and renewables; split indicative"
+Air pollution prevention,Buildings efficiency|Deployment:0.6;Gas|Deployment:0.4,,,,,,,,,Northern clean-heating conversions: coal-to-electric and coal-to-gas; split indicative
+Mission Innovation|clean-energy RD&D,Cross-cutting energy|All,,,,,,,,,Central clean-energy RD&D (2018 Mission Innovation baseline)

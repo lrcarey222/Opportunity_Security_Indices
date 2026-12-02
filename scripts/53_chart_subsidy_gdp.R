@@ -50,7 +50,7 @@ rate_fn <- function(tab, invert) { force(tab); force(invert); function(y) {   # 
 # Countries: the US tracker plus every country ledger built so far (Australia's own build, then scripts/52 countries).
 names_all <- c(USA = "United States", AUS = "Australia", JPN = "Japan", KOR = "Korea", CAN = "Canada", DEU = "Germany", FRA = "France",
                ITA = "Italy", GBR = "United Kingdom", IND = "India", BRA = "Brazil", ARG = "Argentina", MEX = "Mexico", IDN = "Indonesia",
-               SAU = "Saudi Arabia", ZAF = "South Africa", TUR = "Turkiye", EU = "European Union")
+               SAU = "Saudi Arabia", ZAF = "South Africa", TUR = "Turkiye", EU = "European Union", CHN = "China")
 cur <- rd(p("config", "subsidy_currencies.csv")); fxs <- rd(p("config", "fx_series.csv"))
 cur <- rbind(data.frame(iso = "aus", currency = "AUD"), cur)
 built <- cur[file.exists(p("data", "processed", paste0(cur$iso, "_subsidies"), paste0(cur$iso, "_subsidy_records.csv"))), ]
@@ -159,6 +159,13 @@ if (file.exists(cim_can_f)) {
   cc <- rd(cim_can_f)
   qc_ceepr <- rbind(qc_ceepr, data.frame(country = "Canada", item = "All four groups", ledger_usd_m = sum(num(cc$subsidy_usd2024)[cc$cim_group %in% core]) / 1e6,
                                          ceepr_usd_m = 2600, note = "CEEPR: USD 2.6bn, grants 87%, production contracts paid about USD 30m"))
+}
+cim_chn_f <- p("data", "processed", "chn_subsidies", "chn_subsidy_cim.csv")
+if (file.exists(cim_chn_f)) {   # CEEPR's China total rests on below-market equity and firm-level (largely local) grants
+  cc <- if (file.size(cim_chn_f) > 20) rd(cim_chn_f) else data.frame(subsidy_usd2024 = character(), cim_group = character())   # no rows in scope
+  qc_ceepr <- rbind(qc_ceepr, data.frame(country = "China", item = "All four groups (central government only)",
+                                         ledger_usd_m = sum(num(cc$subsidy_usd2024)[cc$cim_group %in% core]) / 1e6, ceepr_usd_m = 119700,
+                                         note = "CEEPR: USD 119.7bn 2018-2025 (EV about 70, batteries about 32, wind 14, rare earths 3.9), mostly below-market equity and local grants outside central scope"))
 }
 utils::write.csv(qc_ceepr, file.path(out_dir, "qc_ceepr_overlap.csv"), row.names = FALSE)
 
