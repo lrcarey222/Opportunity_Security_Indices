@@ -1,8 +1,8 @@
 {
   "schema": "aib-review-framework-scenarios",
   "schema_version": 1,
-  "data_release": "rel-5a2cff95eea6",
-  "built_at": "2026-12-01T08:02:18.215Z",
+  "data_release": "rel-a8737bdf3cce",
+  "built_at": "2026-12-02T17:49:40.690Z",
   "scenarios": [
     {
       "scenario_id": "FS_001",

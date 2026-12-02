@@ -1,9 +1,9 @@
 {
   "schema": "aib-review-qc-summary",
   "schema_version": 1,
-  "data_release": "rel-5a2cff95eea6",
-  "built_at": "2026-12-01T08:02:18.215Z",
-  "app_commit": "d6613e90",
+  "data_release": "rel-a8737bdf3cce",
+  "built_at": "2026-12-02T17:49:40.690Z",
+  "app_commit": "356fdcc2",
   "layer": "bundle",
   "status": {
     "pass": 31,
@@ -18,7 +18,7 @@
       "area": "provenance",
       "status": "pass",
       "n": 0,
-      "detail": "posture manifest and core stamped 2026-12-01T02:13:03Z @ 60e21e55",
+      "detail": "posture manifest and core stamped 2026-12-01T19:46:22Z @ 15bb9a91-dirty",
       "examples": []
     },
     {
@@ -76,7 +76,7 @@
       "area": "provenance",
       "status": "info",
       "n": 4,
-      "detail": "the bundles come from 4 commits (60e21e55, 4bb2adc, 1135534c, a54a9d3) and 4 export dates (2026-10-30, 2026-10-31, 2026-11-26, 2026-12-01); only the data release ID ties them together",
+      "detail": "the bundles come from 4 commits (15bb9a91-dirty, 4bb2adc, 1135534c, a54a9d3) and 4 export dates (2026-10-30, 2026-10-31, 2026-11-26, 2026-12-01); only the data release ID ties them together",
       "examples": []
     },
     {
@@ -85,7 +85,7 @@
       "area": "provenance",
       "status": "pass",
       "n": 0,
-      "detail": "data release rel-5a2cff95eea6: every bundle stamp present",
+      "detail": "data release rel-a8737bdf3cce: every bundle stamp present",
       "examples": []
     },
     {
@@ -121,7 +121,7 @@
       "area": "posture.schema",
       "status": "pass",
       "n": 0,
-      "detail": "posture core: 28 columns, 14124 rows, every column full length",
+      "detail": "posture core: 29 columns, 14124 rows, every column full length",
       "examples": []
     },
     {
