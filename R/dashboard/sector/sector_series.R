@@ -149,14 +149,15 @@ sector_cim_power <- function(pw, country_iso3) {
 # Each product is staged as the pipeline stages it (product_stage: investment_product_to_stage() of
 # R/categories/investment/investment_momentum.R): polysilicon and the critical-minerals chemicals at
 # Refining, wafers, cells, blades and electrode active materials at Components, modules, nacelles
-# and ZEVs at Assembly. The critical-minerals plants are the Batteries Refining cell. A product the
+# and ZEVs at Assembly; battery cells at Batteries Assembly and battery electrode active materials at
+# Batteries Refining (the HS basket's stages, since 2026-12-01). The critical-minerals plants are the Batteries Refining cell. A product the
 # rule does not stage stops (a new CIM product must be reviewed).
 SECTOR_CIM_CAPACITY_TECH <- c(Batteries = "batteries", Solar = "solar", Wind = "wind", `Zero Emission Vehicles` = "electric-vehicles",
                               `Critical Minerals` = "batteries")
 sector_cim_capacity <- function(cap, country_iso3, product_stage, year = 2025L) {
   tech <- SECTOR_CIM_CAPACITY_TECH[cap$Technology]
   x <- cap[!is.na(tech) & !is.na(cap$Value), , drop = FALSE]
-  stage <- product_stage(x$Product)
+  stage <- product_stage(x$Product, x$Technology)
   if (anyNA(stage)) stop("CIM capacity: products the stage rule does not know: ", paste(unique(paste(x$Technology, x$Product)[is.na(stage)]), collapse = ", "))
   x$cell <- paste0(unname(SECTOR_CIM_CAPACITY_TECH[x$Technology]), "-", tolower(stage))
   cat <- tolower(x$Category)
