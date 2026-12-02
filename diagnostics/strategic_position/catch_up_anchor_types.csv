@@ -1,7 +1,7 @@
 "strategic_choice","n_cells","anchor","no_anchor","anchor_unobserved","direct_supply_share","direct_export_share","operating_capacity","committed_pipeline","adjacent_stage_share","resource_base","greenfield_option"
-"catch_up",375,375,0,0,274,322,42,29,51,0,0
+"catch_up",365,365,0,0,272,312,40,27,48,0,0
 "not_assessed",4216,96,3250,870,19,15,0,0,37,48,0
-"partner",1471,81,1390,0,27,56,3,2,11,27,856
+"partner",1467,81,1386,0,27,56,3,2,11,27,852
 "preserve",116,116,0,0,116,112,41,23,53,4,0
-"secure",212,47,165,0,15,19,5,5,10,26,0
-"watch",5380,606,4774,0,320,422,7,3,100,240,1846
+"secure",227,57,170,0,17,29,7,7,13,26,0
+"watch",5379,606,4773,0,320,422,7,3,100,240,1845

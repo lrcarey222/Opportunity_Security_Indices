@@ -959,7 +959,7 @@
 "Chad","Coal","Extraction",0.495412844036697,0.877777777777778,0.241379310344828,0.46969696969697,"pams",0.422222222222222,0.666666666666667,"latent_advantage","deploy","deploy","aligned"
 "Australia","Electric Grid","Extraction",0.979357798165138,0.862745098039216,0.741379310344828,0.492424242424242,"nipo+pams",0.42156862745098,1,"latent_advantage","deploy","deploy_floor","mixed"
 "Germany","Wind","Components",0.960280373831776,0.647058823529412,0.21219512195122,0.310606060606061,"nipo+pams",0.42156862745098,0.5,"latent_advantage","compete","compete_preserve","aligned"
-"Morocco","Batteries","Refining",0.80045871559633,0.833333333333333,0.747549019607843,0.477272727272727,"nipo+pams",0.42156862745098,1,"latent_advantage","compete","compete_partner","aligned"
+"Morocco","Batteries","Refining",0.80045871559633,0.833333333333333,0.747549019607843,0.477272727272727,"nipo+pams",0.42156862745098,1,"latent_advantage","secure","secure_input","under_prioritized"
 "Belgium","Solar","Refining",0.869266055045872,0.754901960784314,0.470443349753695,0.393939393939394,"nipo+pams",0.42156862745098,1,"latent_advantage","deploy","deploy_floor","aligned"
 "Iceland","Nuclear","Extraction",0.690366972477064,0.754901960784314,0.364532019704433,0.325757575757576,"pams",0.42156862745098,1,"latent_advantage","deploy","deploy_floor","aligned"
 "Philippines","Electric Vehicles","Refining",0.9337899543379,0.813725490196078,0.977832512315271,0.46969696969697,"nipo+pams",0.42156862745098,1,"latent_advantage","compete","compete_catch_up","under_prioritized"

@@ -1,17 +1,17 @@
 "perturbation","n_nodes","share_changed","to_secure","to_compete","to_deploy"
 "coercion_0.4",14124,0,0,0,0
 "coercion_0.6",14124,0,0,0,0
-"coercive_imports_0.15",14124,0.000212404418011895,3,0,0
-"coercive_imports_0.35",14124,0,0,0,0
+"coercive_imports_0.15",14124,0.000424808836023789,6,0,0
+"coercive_imports_0.35",14124,0.000141602945341263,0,2,0
 "position_strong_0.05",14124,0,0,0,0
 "position_strong_0.15",14124,0,0,0,0
 "position_moderate_0.05",14124,0,0,0,0
 "allied_alternative_0.4",14124,0,0,0,0
 "allied_alternative_0.6",14124,0,0,0,0
-"acute_includes_moderate",14124,0.00283205890682526,40,0,0
-"acute_severe_only",14124,0.00672613990371,0,50,45
+"acute_includes_moderate",14124,0.00191163976210705,27,0,0
+"acute_severe_only",14124,0.00601812517700368,0,40,45
 "dual_use_imports_0.15",14124,0.000283205890682526,4,0,0
 "dual_use_imports_0.35",14124,0,0,0,0
 "resilience_alternatives_0.4",14124,0.00509770603228547,0,0,72
 "resilience_alternatives_0.6",14124,0.00254885301614274,36,0,0
-"coercive_powers_only (world shares; import shares unchanged)",14124,0,0,0,0
+"coercive_powers_only (world shares; import shares unchanged)",14124,0.00106202209005947,0,15,0
