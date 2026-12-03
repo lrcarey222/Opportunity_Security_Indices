@@ -59,7 +59,11 @@ for (k in seq_len(nrow(built))) {   # USD per local currency unit, from the FRED
   x <- fxs[fxs$currency == built$currency[k], ]
   usd_per[[toupper(built$iso[k])]] <- rate_fn(fred(p("data", "raw", paste0(built$iso[k], "_subsidies"), paste0("fred_", x$fred_series, ".csv"))), x$quote == "lcu_per_usd")
 }
-countries <- names_all[c("USA", toupper(built$iso))]
+# Subnational ledgers (iso "<parent>_sub", e.g. chn_sub) are not bars of their own: each adds a "<country> incl.
+# subnational" bar (national plus provincial and local support) next to the national one.
+is_sub <- grepl("_sub$", built$iso)
+countries <- names_all[c("USA", toupper(built$iso[!is_sub]))]
+for (s in toupper(built$iso[is_sub])) countries[[s]] <- paste(names_all[[sub("_SUB$", "", s)]], "incl. subnational")
 
 # United States.
 b <- rd(file.path(fs_dir, "file_b_lines.csv"))
@@ -98,7 +102,7 @@ ledger <- function(iso) {
   }
   out
 }
-for (iso in toupper(built$iso)) rows[[iso]] <- ledger(iso)
+for (iso in toupper(built$iso[!is_sub])) rows[[iso]] <- ledger(iso)
 
 # Demand-side purchase and deployment incentives (curated national budget lines; loans are left out: no subsidy value).
 ds_f <- p("data", "reference", "demand_side", "demand_side.csv")
@@ -114,14 +118,16 @@ if (file.exists(ds_f)) {
                                                  type = "Purchase and deployment incentives", usd = num(x$amount_lcu) * usd_per[[iso]](y)))
   }
 } else message("No demand-side file (", ds_f, "): purchase incentives counted for the US only.")
+for (iso in toupper(built$iso[is_sub])) rows[[iso]] <- rbind(rows[[sub("_SUB$", "", iso)]], ledger(iso))   # national (incl. demand side) + subnational
 tot <- do.call(rbind, lapply(names(rows), function(iso) as_country_totals(rows[[iso]], countries[[iso]], years)))
 
 # GDP (IMF WEO, USD bn).
 gf <- file.path(out_dir, "imf_ngdpd.json")
 if (!file.exists(gf)) curl::curl_download("https://www.imf.org/external/datamapper/api/v1/NGDPD", gf, handle = curl::new_handle(useragent = "curl/8.0"))
 gj <- jsonlite::fromJSON(gf)$values$NGDPD
-if (any(!names(countries) %in% names(gj))) stop("IMF GDP missing for ", paste(setdiff(names(countries), names(gj)), collapse = ", "), "; delete ", gf, " to refetch")
-gdp <- do.call(rbind, lapply(names(countries), function(iso) { v <- gj[[iso]]; data.frame(country = countries[[iso]], year = as.integer(names(v)), gdp_usd = 1e9 * unlist(v)) }))
+gdp_iso <- sub("_SUB$", "", names(countries))
+if (any(!gdp_iso %in% names(gj))) stop("IMF GDP missing for ", paste(setdiff(gdp_iso, names(gj)), collapse = ", "), "; delete ", gf, " to refetch")
+gdp <- do.call(rbind, lapply(names(countries), function(iso) { v <- gj[[sub("_SUB$", "", iso)]]; data.frame(country = countries[[iso]], year = as.integer(names(v)), gdp_usd = 1e9 * unlist(v)) }))
 res <- as_share_of_gdp(tot, gdp, years)
 utils::write.csv(res, file.path(out_dir, "subsidy_gdp_comparison.csv"), row.names = FALSE)
 
@@ -166,6 +172,17 @@ if (file.exists(cim_chn_f)) {   # CEEPR's China total rests on below-market equi
   qc_ceepr <- rbind(qc_ceepr, data.frame(country = "China", item = "All four groups (central government only)",
                                          ledger_usd_m = sum(num(cc$subsidy_usd2024)[cc$cim_group %in% core]) / 1e6, ceepr_usd_m = 119700,
                                          note = "CEEPR: USD 119.7bn 2018-2025 (EV about 70, batteries about 32, wind 14, rare earths 3.9), mostly below-market equity and local grants outside central scope"))
+}
+cim_sub_f <- p("data", "processed", "chn_sub_subsidies", "chn_sub_subsidy_cim.csv")
+if (file.exists(cim_chn_f) && file.exists(cim_sub_f)) {   # central + provincial/local, firm-reported grants as the backbone
+  cs <- rd(cim_sub_f)
+  for (g in c(core, "all")) {
+    k <- if (g == "all") core else g
+    v <- (sum(num(cc$subsidy_usd2024)[cc$cim_group %in% k]) + sum(num(cs$subsidy_usd2024)[cs$cim_group %in% k])) / 1e6
+    qc_ceepr <- rbind(qc_ceepr, data.frame(country = "China incl. subnational", item = if (g == "all") "All four groups" else g, ledger_usd_m = v,
+                                           ceepr_usd_m = c(battery = 31600, ev = 70300, rare_earth = 3850, wind = 14000, all = 119700)[[g]],
+                                           note = "Ledger: firm-reported grants of 42 listed firms, local equity at a below-market element, local programmes; CEEPR adds SOE-carmaker equity shortfalls, tax and loan benefits, and extrapolates to unlisted firms"))
+  }
 }
 utils::write.csv(qc_ceepr, file.path(out_dir, "qc_ceepr_overlap.csv"), row.names = FALSE)
 
@@ -214,7 +231,7 @@ g <- ggplot(res, aes(x = draw, y = country, fill = type)) +
   labs(title = "Energy and minerals industrial policy support relative to GDP, by supply-chain stage, 2021-2025",
        subtitle = "Annual average as a share of GDP, at subsidy value: RD&D, grants (incl. production payments), tax credits and purchase incentives in full; loans and equity at their below-market value",
        x = NULL, y = NULL,
-       caption = paste("National government (European Union: EU budget, EU funds and the EIB Group, as a share of EU-27 GDP; RRF energy spending in Germany, France and Italy sits in their bars, not twice).",
+       caption = paste("National government (European Union: EU budget, EU funds and the EIB Group, as a share of EU-27 GDP; RRF energy spending in Germany, France and Italy sits in their bars, not twice). \"incl. subnational\" bars add provincial and local support (China: grants reported by 42 listed firms, local equity, local programmes).",
                        "NEIS policy-framework coverage (all fiscal instruments, technologies and stages; consumer energy-price relief excluded). The four panels add up to the total.",
                        "RD&D (IEA budgets carry no stage) and support filed to a technology as a whole (cross-cutting energy, bioenergy, industrial decarbonisation) sit in the fourth panel.",
                        "Set aside as their own segments (any instrument except RD&D): fossil fuel producer support (oil, gas and coal: Pemex, REPETRO, Trans Mountain, Eskom's coal share)",

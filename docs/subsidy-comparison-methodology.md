@@ -61,6 +61,7 @@ the ledgers already hold them.
 | France | 0.083% | 0.126% | 0.026% | 0.090% | 0.000% | 0.000% | 0.000% | 0.325% | **0.325%** |
 | United States | 0.041% | 0.088% | 0.106% | 0.048% | 0.006% | 0.002% | 0.013% | 0.305% | **0.290%** |
 | Indonesia | 0.000% | 0.178% | 0.049% | 0.007% | 0.017% | 0.000% | 0.005% | 0.257% | **0.251%** |
+| China incl. subnational | 0.000% | 0.062% | 0.015% | 0.151% | 0.002% | 0.013% | 0.011% | 0.255% | **0.231%** |
 | Canada | 0.058% | 0.053% | 0.041% | 0.040% | 0.019% | 0.000% | 0.044% | 0.254% | **0.211%** |
 | South Africa | 0.000% | 0.000% | 0.015% | 0.011% | 0.180% | 0.414% | 0.622% | 1.241% | **0.206%** |
 | China | 0.000% | 0.041% | 0.008% | 0.149% | 0.002% | 0.012% | 0.010% | 0.222% | **0.200%** |
@@ -85,6 +86,7 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 | France | 0.016% | 0.035% | 0.153% | 0.122% |
 | United States | 0.004% (0.011%) | 0.013% (0.017%) | 0.204% (0.205%) | 0.070% (0.072%) |
 | Indonesia | 0.012% (0.015%) | 0.018% | 0.034% (0.036%) | 0.187% |
+| China incl. subnational | 0.002% (0.008%) | 0.018% | 0.210% (0.215%) | 0.000% (0.013%) |
 | Canada | 0.020% | 0.018% | 0.109% (0.153%) | 0.063% |
 | South Africa | 0.000% | 0.000% | 0.206% (0.827%) | 0.000% (0.414%) |
 | China | 0.000% (0.005%) | 0.000% | 0.200% (0.205%) | 0.000% (0.012%) |
@@ -135,6 +137,10 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 - **China:** central government only; NEV purchase subsidies, the purchase-tax exemption and the trade-in dominate (deployment);
   central support to midstream manufacturing is nil. Provincial programmes and firm-reported grants (a partial 0.02% of GDP)
   are a sensitivity; CEEPR's USD 119.7bn China manufacturing figure rests on local equity and grants outside this scope.
+- **China incl. subnational:** adds provincial and local support from a separate `chn_sub` ledger: grants reported by 42 listed
+  manufacturers (all levels of government), local equity at a below-market element and local programmes; 0.231% of GDP
+  net, with midstream manufacturing at 0.018%. Still well below CEEPR (USD 17.8bn vs 119.7bn on the manufacturing
+  overlap) because SOE-carmaker equity shortfalls, high-tech tax rates and unlisted firms are not estimated.
 - **India:** Union budget cash only (fiscal years dated at 31 March); manufacturing PLI and green-hydrogen awards had
   paid little by end-2025, so their ceilings are not counted; no tax expenditures extracted yet (tax-credit segment empty).
 - Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau|eu|chn>-subsidy-ledger-methodology.md`.

@@ -48,3 +48,26 @@ NIPO check (December 2026): 1,414 of 1,691 national / NFI entries match on title
 - Not quantified: reduced corporate tax for qualifying firms, the advanced-manufacturing VAT super-deduction, large-hydro
   refunds; PBOC 2021-23 balances are recalled from reports, 2024 is a September figure, 2025 and coal relending balances
   are missing; CDB and CEXIM are 2024 stocks only; central SOE capital injections have no energy share (memo only).
+
+## Provincial and local support ("China incl. subnational", 2026-12-02)
+
+A separate ledger, `chn_sub` (`data/reference/chn_sub_subsidies/awards_source.csv`, `config/chn_sub_subsidies/`, built
+with `scripts/52_build_country_subsidies.R --country chn_sub`), adds subnational support; the chart shows it as a
+"China incl. subnational" bar beside the central one (`scripts/53` adds any `<iso>_sub` ledger to its parent).
+
+| Channel (CNY bn, 2018-2025) | Coverage |
+|---|---|
+| Firm-reported government grants | 309 firm-years for 42 listed firms (batteries and materials, EVs, solar, wind, rare earths): 152.1 bn, taken from the grants note or other income (full totals, including grants moved to "recurring" lines by BYD, SAIC, Tongwei and CATL); 104 firm-years use only the non-recurring line (lower bounds). Multi-segment firms count their EV / battery / solar share only (BYD split 60% vehicles, 40% batteries). These mix all levels of government; central money paid through sales (NEV purchase subsidies) is not in them |
+| Local equity and loans | Hefei in NIO (2020 at 0%: redemption floor, exited at a gain; 2024 at 2.5%), Guangzhou GET loans to XPeng (12%), Shanghai state-bank loans to Tesla (2%), Xiamen in CALB and Guangdong in XPeng (10% default): 25.1 bn face, 0.7 bn subsidy |
+| Local programmes | Local NEV purchase top-ups 2018-19 (11.7 bn, estimated at 15% of central), fuel-cell local matching (1.1 bn); local VAT halves for wind, solar and nuclear, the local trade-in share and the shale-gas resource-tax cut carried from the central ledger's devolved rows |
+
+**Results.** China incl. subnational is **0.255% of GDP, 0.231% net** (central only: 0.222% / 0.200%); midstream
+manufacturing rises from nil to 0.018% net, about Canada's level. CEEPR QC on the battery, EV, wind and rare-earth
+manufacturing overlap (2018-2025, 2024 USD): batteries USD 10.2bn vs CEEPR's 31.6bn, EVs 6.5bn vs 70.3bn, wind 0.7bn vs
+14.0bn, rare earths 0.4bn vs 3.9bn; all four 17.8bn vs 119.7bn. CEEPR adds what this ledger does not: the return-on-capital
+shortfall at state-owned carmakers (45.7bn of its EV figure), the 15% high-tech tax rate, the VAT super-deduction,
+loan-cost gaps, and extrapolation to unlisted firms. Wind is the largest relative gap and should be checked.
+
+**Gaps.** SOE-carmaker equity shortfall not estimated; uncovered firms (SVOLT, REPT, Farasis, Hithium, Envision, Changan,
+BAIC, Dongfeng, Leapmotor); local equity only illustrative (CATL's local joint ventures, CALB's other bases); no
+published outturn for local NEV vouchers, charging, distributed PV, storage or hydrogen programmes.
