@@ -15,6 +15,7 @@
 // "show names", and never for an anonymous reviewer.
 
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { Link } from 'react-router';
 import { Checkbox, EmptyState, Loading, Notice, StatTile, Tag } from '../../components/ui.tsx';
 import { useTitle } from '../../shell/title.ts';
 import { useOptionalReviewCtx } from '../ReviewLayout.tsx';
@@ -57,6 +58,7 @@ import {
 import { reviewStorage, type ReviewStorage } from '../storage.ts';
 import { campaignOf, pickCampaign, reviewStore, type ReviewCampaignEntry, type ReviewManifestDoc } from '../data/store.ts';
 import type { RobustnessMap } from '../qc/reports.ts';
+import { FLAG_READING_LABEL, flagExplorerPath, type FlagReading, type FlagsDoc } from '../flags.ts';
 import { Field, TextArea } from '../components/form.tsx';
 
 // ---- pure helpers (exported for tests) ----------------------------------------------------------------------
@@ -143,6 +145,8 @@ interface Loaded {
   scenarios: FrameworkScenario[];
   qc: QcSummaryLike | null;
   robustness: RobustnessMap | null;
+  /** NEIS Intelligence's review flags; null in a release built before flags existed (not an error) */
+  flags: FlagsDoc | null;
   errors: string[];
 }
 
@@ -159,14 +163,15 @@ async function loadAll(): Promise<Loaded> {
   };
   const manifest = await settle(rs.manifest(), 'manifest');
   const entry = manifest ? pickCampaign(manifest) : null;
-  const [cases, cards, scen, qc, rob] = await Promise.all([
+  const [cases, cards, scen, qc, rob, flags] = await Promise.all([
     entry ? settle(rs.cases(entry), 'cases') : Promise.resolve(null),
     settle(rs.methodCards(), 'method cards'),
     settle(rs.frameworkScenarios(), 'framework scenarios'),
     settle(rs.qcSummary(), 'QC summary'),
     settle(rs.robustness(), 'robustness'),
+    rs.intelligenceFlags().catch(() => null),
   ]);
-  return { manifest, entry, cases, cards: cards?.cards ?? [], scenarios: scen?.scenarios ?? [], qc: (qc as QcSummaryLike) ?? null, robustness: (rob as RobustnessMap) ?? null, errors };
+  return { manifest, entry, cases, cards: cards?.cards ?? [], scenarios: scen?.scenarios ?? [], qc: (qc as QcSummaryLike) ?? null, robustness: (rob as RobustnessMap) ?? null, flags, errors };
 }
 
 const TABS = [
@@ -180,6 +185,7 @@ const TABS = [
   ['dataqc', 'Data QC'],
   ['robustness', 'Robustness'],
   ['priority', 'Priority fixes'],
+  ['flags', 'Intelligence flags'],
 ] as const;
 type TabId = (typeof TABS)[number][0];
 
@@ -365,6 +371,7 @@ export default function AdminDashboardView({ storage }: { storage?: ReviewStorag
             {tab === 'taxonomy' && <TaxonomyTab dash={dash} />}
             {tab === 'dataqc' && <DataQcTab qc={data.qc} dash={dash} />}
             {tab === 'robustness' && <RobustnessTab map={data.robustness} qc={data.qc} dash={dash} />}
+            {tab === 'flags' && <FlagsTab doc={data.flags} />}
             {tab === 'priority' && <PriorityTab dash={dash} subs={subs} showNames={showNames} decidedBy={decidedBy} onDecidedBy={setDecidedBy} onSave={saveAdj} />}
           </div>
         </>
@@ -1038,6 +1045,56 @@ function CheckList({ checks, empty }: { checks: QcCheck[]; empty: string }) {
         </li>
       ))}
     </ul>
+  );
+}
+
+/**
+ * NEIS Intelligence's review flags (review/flags.ts): cells where several items a NEIS editor linked read as
+ * questioning the recommendation. Each is a request to write a review case, never a case or a verdict; the table says
+ * which cases already cover the cell.
+ */
+export function FlagsTab({ doc }: { doc: FlagsDoc | null }) {
+  const flags = doc?.flags ?? [];
+  return (
+    <div className="space-y-4" data-testid="admin-flags">
+      <p className="max-w-3xl text-sm text-paper-mute">
+        Raised by NEIS Intelligence when several items its editors linked to one
+        assessment, within a window, read as testing the recommendation, setting it back, bearing on a Secure step or
+        partnering outside the suggested partners (NEIS&rsquo;s fixed rule table). A flag asks a person to look; write a
+        review case in config/review/review_cases.yml to put the cell in front of reviewers. Flags never change a score.
+      </p>
+      {!doc || !doc.present ? (
+        <EmptyState>NEIS Intelligence has not exported flags (config/review/intelligence_flags.yml) for this release.</EmptyState>
+      ) : flags.length === 0 ? (
+        <EmptyState>No assessment met the threshold in NEIS Intelligence&rsquo;s latest export.</EmptyState>
+      ) : (
+        <ul className="divide-y divide-ink-700">
+          {flags.map((f) => (
+            <li key={f.flag_id} className="py-3">
+              <p className="text-sm text-paper">
+                <Link className="link" to={flagExplorerPath(f)}>
+                  {f.summary}
+                </Link>
+              </p>
+              <p className="mt-1 text-xs text-paper-mute">
+                {Object.entries(f.readings)
+                  .map(([k, n]) => `${n} ${FLAG_READING_LABEL[k as FlagReading] ?? k}`)
+                  .join(' · ')}{' '}
+                · raised {f.raised_at.slice(0, 10)} against vintage {f.vintage} · {f.window.days}-day window
+              </p>
+              <p className="mt-1 text-xs">
+                {f.covered_by.length ? (
+                  <span className="text-paper-dim">Covered by {f.covered_by.join(', ')}</span>
+                ) : (
+                  <Tag accent>No review case yet</Tag>
+                )}
+              </p>
+              <p className="mt-1 text-xs text-paper-mute">NEIS items: {f.items.map((i) => i.event_slug).join(', ')}</p>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
   );
 }
 

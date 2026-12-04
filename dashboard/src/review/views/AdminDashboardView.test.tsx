@@ -324,9 +324,13 @@ describe('AdminDashboardView: UX v2 tabs', () => {
       'Data QC',
       'Robustness',
       'Priority fixes',
+      'Intelligence flags',
     ]);
     expect(screen.getByTestId('admin-overview').textContent).toMatch(/with the new questions/);
-    for (const name of ['Verdicts', 'Prior, validity and persuasion', 'Evidence gaps', 'Product questions', 'Agreement']) {
+    // a release without NEIS Intelligence's export: the tab says so, and nothing else breaks
+    fireEvent.click(screen.getByRole('tab', { name: 'Intelligence flags' }));
+    expect(screen.getByTestId('admin-flags').textContent).toMatch(/has not exported flags/);
+    for (const name of ['Verdicts', 'Prior, validity and persuasion', 'Evidence gaps', 'Product questions', 'Agreement', 'Intelligence flags']) {
       fireEvent.click(screen.getByRole('tab', { name }));
       expect(bareAcronyms(container)).toEqual([]);
       expect(AVOID_RE.test(container.textContent ?? '')).toBe(false);
