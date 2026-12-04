@@ -1,0 +1,40 @@
+{
+  "id": "01D_hormuz_crisis_comparison_analytical",
+  "family": "01_hormuz",
+  "title": "In most markets EV-share growth slowed after the 2022 shock but sped up after 2026's",
+  "subtitle": "Acceleration in EV share of new car sales after the onset month, 2022 vs 2026 (pp)",
+  "notes": [
+    "Note: same alignment as Chart 1D. EU big four = Germany, France, Italy, Spain."
+  ],
+  "source": "Source: NEIS analysis of Ember Monthly EV Sales.",
+  "files": {
+    "white": {
+      "png": "figures/01_hormuz/white/01D_hormuz_crisis_comparison_analytical.png",
+      "svg": "figures/01_hormuz/white/01D_hormuz_crisis_comparison_analytical.svg",
+      "pdf": "figures/01_hormuz/white/01D_hormuz_crisis_comparison_analytical.pdf"
+    },
+    "blue": {
+      "png": "figures/01_hormuz/blue/01D_hormuz_crisis_comparison_analytical.png",
+      "svg": "figures/01_hormuz/blue/01D_hormuz_crisis_comparison_analytical.svg"
+    },
+    "data": "figures/01_hormuz/data/01D_hormuz_crisis_comparison_analytical.csv"
+  },
+  "height_in": {
+    "white": 5.7829,
+    "blue": 5.7829
+  },
+  "rendered": "2026-12-02 18:55",
+  "measures": "Summary of 1D for nine markets.",
+  "finding": "World: 2022 -1.1, 2026 +0.0; World excl. China: 2022 -1.9, 2026 +0.8; China: 2022 +1.0, 2026 +4.9; EU big four: 2022 -6.7, 2026 +1.6; UK: 2022 -7.3, 2026 +2.5; US: 2022 -0.5, 2026 -1.1; Japan: 2022 +0.9, 2026 +2.3; Korea: 2022 -0.8, 2026 +5.4; India: 2022 +0.2, 2026 +0.4",
+  "coverage": "Nine markets",
+  "vintage": "Retrieved 2026-12-02",
+  "caveats": [
+    "Different pre-existing trends; see 1D."
+  ],
+  "publication": false,
+  "recommended": false,
+  "variant_of": "01D_hormuz_crisis_comparison",
+  "data_quality": "High",
+  "originality": "High",
+  "suitability": "Analytical"
+}

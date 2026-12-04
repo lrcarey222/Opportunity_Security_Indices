@@ -1,0 +1,40 @@
+{
+  "id": "01A_hormuz_china_exports_by_region_analytical",
+  "family": "01_hormuz",
+  "title": "China's clean-tech export growth after Hormuz, by destination region",
+  "subtitle": "Growth in China's export value: Sep 2025-Feb 2026 (circle) vs Mar-Oct 2026 (dot), each vs the same months a year earlier",
+  "notes": [
+    "Note: nominal USD export values from Chinese customs (shipments, not installations). Solar includes cells, modules and wafers; the 1 Apr 2026 end of the PV export VAT rebate pulled shipments into March. North American values are small for EVs and batteries because of US tariffs."
+  ],
+  "source": "Source: NEIS analysis of Ember China Cleantech Exports (Chinese customs).",
+  "files": {
+    "white": {
+      "png": "figures/01_hormuz/white/01A_hormuz_china_exports_by_region_analytical.png",
+      "svg": "figures/01_hormuz/white/01A_hormuz_china_exports_by_region_analytical.svg",
+      "pdf": "figures/01_hormuz/white/01A_hormuz_china_exports_by_region_analytical.pdf"
+    },
+    "blue": {
+      "png": "figures/01_hormuz/blue/01A_hormuz_china_exports_by_region_analytical.png",
+      "svg": "figures/01_hormuz/blue/01A_hormuz_china_exports_by_region_analytical.svg"
+    },
+    "data": "figures/01_hormuz/data/01A_hormuz_china_exports_by_region_analytical.csv"
+  },
+  "height_in": {
+    "white": 5.9131,
+    "blue": 5.9131
+  },
+  "rendered": "2026-12-02 18:56",
+  "measures": "Destination pattern of China's clean-tech export growth before vs after the shock.",
+  "finding": "Electric cars to Africa: +282% -> +162%; Electric cars to Asia: +94% -> +64%; Electric cars to Europe: +60% -> +82%; Electric cars to Latin America: +210% -> +94%; Electric cars to Middle East: +140% -> +26%; Electric cars to North America: -76% -> +757%; Electric cars to Oceania: +103% -> +177%; Solar PV to Africa: +71% -> +120%; Solar PV to Asia: +25% -> +6%; Solar PV to Europe: +12% -> +6%; Solar PV to Latin America: -27% -> +14%; Solar PV to Middle East: +22% -> -1%; Solar PV to North America: +45% -> +274%; Solar PV to Oceania: +8% -> +47%",
+  "coverage": "Regions as defined by Ember",
+  "vintage": "Retrieved 2026-12-02",
+  "caveats": [
+    "Value not volume; solar module prices changed over the period."
+  ],
+  "publication": false,
+  "recommended": false,
+  "variant_of": "01A_hormuz_electrification_response",
+  "data_quality": "Medium",
+  "originality": "Medium",
+  "suitability": "Analytical"
+}

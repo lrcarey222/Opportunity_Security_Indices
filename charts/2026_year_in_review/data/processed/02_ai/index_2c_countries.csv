@@ -1,0 +1,286 @@
+"series_id","quarter","value","unit","kind","note","index","iso","indicator","date"
+"eq_NQUSB10","2022Q1",6171.40049949491,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",116.058323964025,"USA","equity",2022-02-15
+"eq_NQUSB10","2022Q2",5340.54608849307,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",100.43341509498,"USA","equity",2022-05-15
+"eq_NQUSB10","2022Q3",5130.26817508394,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",96.4789638810431,"USA","equity",2022-08-15
+"eq_NQUSB10","2022Q4",4627.78221330304,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",87.0292970599519,"USA","equity",2022-11-15
+"eq_NQUSB10","2023Q1",5018.75405012968,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",94.3818479279356,"USA","equity",2023-02-15
+"eq_NQUSB10","2023Q2",5952.6866094107,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",111.945227185927,"USA","equity",2023-05-15
+"eq_NQUSB10","2023Q3",6584.92617996375,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",123.835018637337,"USA","equity",2023-08-15
+"eq_NQUSB10","2023Q4",6863.00810523592,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",129.064580739881,"USA","equity",2023-11-15
+"eq_NQUSB10","2024Q1",7932.84558739636,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",149.183765210828,"USA","equity",2024-02-15
+"eq_NQUSB10","2024Q2",8665.86209416282,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",162.968750842573,"USA","equity",2024-05-15
+"eq_NQUSB10","2024Q3",9258.82933662784,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",174.119993470837,"USA","equity",2024-08-15
+"eq_NQUSB10","2024Q4",9966.95603285042,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",187.436905495021,"USA","equity",2024-11-15
+"eq_NQUSB10","2025Q1",9876.24684952661,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",185.731043788983,"USA","equity",2025-02-15
+"eq_NQUSB10","2025Q2",9530.37309708098,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",179.226599941064,"USA","equity",2025-05-15
+"eq_NQUSB10","2025Q3",11657.8163164883,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",219.234940737169,"USA","equity",2025-08-15
+"eq_NQUSB10","2025Q4",12850.3895940022,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",241.662274014903,"USA","equity",2025-11-15
+"eq_NQUSB10","2026Q1",12442.597188847,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",233.993398356704,"USA","equity",2026-02-15
+"eq_NQUSB10","2026Q2",14289.6106559154,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",268.728024207755,"USA","equity",2026-05-15
+"eq_NQUSB10","2026Q3",15182.4737212658,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",285.519057442825,"USA","equity",2026-08-15
+"semi_northamerica","2022Q1",8.89e+09,"USD, trailing four quarters","flow_t4q",,84.909264565425,"USA","semi",2022-02-15
+"semi_northamerica","2022Q2",9.85e+09,"USD, trailing four quarters","flow_t4q",,94.0783190066858,"USA","semi",2022-05-15
+"semi_northamerica","2022Q3",1.017e+10,"USD, trailing four quarters","flow_t4q",,97.134670487106,"USA","semi",2022-08-15
+"semi_northamerica","2022Q4",1.047e+10,"USD, trailing four quarters","flow_t4q",,100,"USA","semi",2022-11-15
+"semi_northamerica","2023Q1",1.18e+10,"USD, trailing four quarters","flow_t4q",,112.702960840497,"USA","semi",2023-02-15
+"semi_northamerica","2023Q2",1.211e+10,"USD, trailing four quarters","flow_t4q",,115.663801337154,"USA","semi",2023-05-15
+"semi_northamerica","2023Q3",1.2e+10,"USD, trailing four quarters","flow_t4q",,114.613180515759,"USA","semi",2023-08-15
+"semi_northamerica","2023Q4",1.205e+10,"USD, trailing four quarters","flow_t4q",,115.090735434575,"USA","semi",2023-11-15
+"semi_northamerica","2024Q1",9.99e+09,"USD, trailing four quarters","flow_t4q",,95.4154727793696,"USA","semi",2024-02-15
+"semi_northamerica","2024Q2",9.44e+09,"USD, trailing four quarters","flow_t4q",,90.1623686723973,"USA","semi",2024-05-15
+"semi_northamerica","2024Q3",1.137e+10,"USD, trailing four quarters","flow_t4q",,108.595988538682,"USA","semi",2024-08-15
+"semi_northamerica","2024Q4",1.37e+10,"USD, trailing four quarters","flow_t4q",,130.850047755492,"USA","semi",2024-11-15
+"semi_northamerica","2025Q1",1.474e+10,"USD, trailing four quarters","flow_t4q",,140.783190066858,"USA","semi",2025-02-15
+"semi_northamerica","2025Q2",1.51e+10,"USD, trailing four quarters","flow_t4q",,144.22158548233,"USA","semi",2025-05-15
+"semi_northamerica","2025Q3",1.278e+10,"USD, trailing four quarters","flow_t4q",,122.063037249284,"USA","semi",2025-08-15
+"semi_northamerica","2025Q4",1.089e+10,"USD, trailing four quarters","flow_t4q",,104.011461318052,"USA","semi",2025-11-15
+"semi_northamerica","2026Q1",1.124e+10,"USD, trailing four quarters","flow_t4q",,107.354345749761,"USA","semi",2026-02-15
+"semi_northamerica","2026Q2",1.198e+10,"USD, trailing four quarters","flow_t4q",,114.422158548233,"USA","semi",2026-05-15
+"semi_northamerica","2026Q3",,"USD, trailing four quarters","flow_t4q",,,"USA","semi",2026-08-15
+"ember_usa_demand","2022Q1",4.229593e+12,"kWh, trailing 12 months","flow_t4q",,97.7238096360327,"USA","demand",2022-02-15
+"ember_usa_demand","2022Q2",4.268636e+12,"kWh, trailing 12 months","flow_t4q",,98.6258895050933,"USA","demand",2022-05-15
+"ember_usa_demand","2022Q3",4.297864e+12,"kWh, trailing 12 months","flow_t4q",,99.3011959726523,"USA","demand",2022-08-15
+"ember_usa_demand","2022Q4",4.328109e+12,"kWh, trailing 12 months","flow_t4q",,100,"USA","demand",2022-11-15
+"ember_usa_demand","2023Q1",4.299725e+12,"kWh, trailing 12 months","flow_t4q",,99.3441939655401,"USA","demand",2023-02-15
+"ember_usa_demand","2023Q2",4.263955e+12,"kWh, trailing 12 months","flow_t4q",,98.5177360366848,"USA","demand",2023-05-15
+"ember_usa_demand","2023Q3",4.276988e+12,"kWh, trailing 12 months","flow_t4q",,98.8188606155714,"USA","demand",2023-08-15
+"ember_usa_demand","2023Q4",4.272825e+12,"kWh, trailing 12 months","flow_t4q",,98.7226754224535,"USA","demand",2023-11-15
+"ember_usa_demand","2024Q1",4.307466e+12,"kWh, trailing 12 months","flow_t4q",,99.5230480563221,"USA","demand",2024-02-15
+"ember_usa_demand","2024Q2",4.367821e+12,"kWh, trailing 12 months","flow_t4q",,100.917536965913,"USA","demand",2024-05-15
+"ember_usa_demand","2024Q3",4.378519e+12,"kWh, trailing 12 months","flow_t4q",,101.164711886877,"USA","demand",2024-08-15
+"ember_usa_demand","2024Q4",4.404855e+12,"kWh, trailing 12 months","flow_t4q",,101.77319933486,"USA","demand",2024-11-15
+"ember_usa_demand","2025Q1",4.456612e+12,"kWh, trailing 12 months","flow_t4q",,102.969033358448,"USA","demand",2025-02-15
+"ember_usa_demand","2025Q2",4.470766e+12,"kWh, trailing 12 months","flow_t4q",,103.296058394093,"USA","demand",2025-05-15
+"ember_usa_demand","2025Q3",4.492431e+12,"kWh, trailing 12 months","flow_t4q",,103.796623421453,"USA","demand",2025-08-15
+"ember_usa_demand","2025Q4",4.532149e+12,"kWh, trailing 12 months","flow_t4q",,104.714299016037,"USA","demand",2025-11-15
+"ember_usa_demand","2026Q1",4.545352e+12,"kWh, trailing 12 months","flow_t4q",,105.019351407277,"USA","demand",2026-02-15
+"ember_usa_demand","2026Q2",4.575796e+12,"kWh, trailing 12 months","flow_t4q",,105.722753285557,"USA","demand",2026-05-15
+"ember_usa_demand","2026Q3",4.644573e+12,"kWh, trailing 12 months","flow_t4q",,107.311830640125,"USA","demand",2026-08-15
+"eq_NQCN10","2022Q1",6353.54315659561,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",121.170455841716,"CHN","equity",2022-02-15
+"eq_NQCN10","2022Q2",5388.60469031978,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",102.7678053936,"CHN","equity",2022-05-15
+"eq_NQCN10","2022Q3",4964.45153171449,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",94.678644698822,"CHN","equity",2022-08-15
+"eq_NQCN10","2022Q4",4267.30259264014,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",81.3830940658629,"CHN","equity",2022-11-15
+"eq_NQCN10","2023Q1",5410.09625201801,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",103.177677847999,"CHN","equity",2023-02-15
+"eq_NQCN10","2023Q2",4924.14361012348,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",93.909919420212,"CHN","equity",2023-05-15
+"eq_NQCN10","2023Q3",4808.07055573459,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",91.6962530352372,"CHN","equity",2023-08-15
+"eq_NQCN10","2023Q4",4296.2596178397,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",81.9353427650173,"CHN","equity",2023-11-15
+"eq_NQCN10","2024Q1",3819.73588118114,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",72.8474060079694,"CHN","equity",2024-02-15
+"eq_NQCN10","2024Q2",4694.28316803248,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",89.5261773314797,"CHN","equity",2024-05-15
+"eq_NQCN10","2024Q3",4828.68135710019,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",92.0893282273275,"CHN","equity",2024-08-15
+"eq_NQCN10","2024Q4",5753.70383980299,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",109.730728172267,"CHN","equity",2024-11-15
+"eq_NQCN10","2025Q1",6032.55386990578,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",115.048766379649,"CHN","equity",2025-02-15
+"eq_NQCN10","2025Q2",6130.04137159249,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",116.907981738246,"CHN","equity",2025-05-15
+"eq_NQCN10","2025Q3",6906.4436624542,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",131.71499841879,"CHN","equity",2025-08-15
+"eq_NQCN10","2025Q4",7297.62785451073,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",139.175397396383,"CHN","equity",2025-11-15
+"eq_NQCN10","2026Q1",6616.26172629877,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",126.180845802783,"CHN","equity",2026-02-15
+"eq_NQCN10","2026Q2",5674.30509771432,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",108.216489339694,"CHN","equity",2026-05-15
+"eq_NQCN10","2026Q3",5425.53911118292,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",103.472193559688,"CHN","equity",2026-08-15
+"semi_china","2022Q1",3.124e+10,"USD, trailing four quarters","flow_t4q",,110.505836575875,"CHN","semi",2022-02-15
+"semi_china","2022Q2",2.958e+10,"USD, trailing four quarters","flow_t4q",,104.633887513265,"CHN","semi",2022-05-15
+"semi_china","2022Q3",3.009e+10,"USD, trailing four quarters","flow_t4q",,106.437920056597,"CHN","semi",2022-08-15
+"semi_china","2022Q4",2.827e+10,"USD, trailing four quarters","flow_t4q",,100,"CHN","semi",2022-11-15
+"semi_china","2023Q1",2.657e+10,"USD, trailing four quarters","flow_t4q",,93.9865581888928,"CHN","semi",2023-02-15
+"semi_china","2023Q2",2.756e+10,"USD, trailing four quarters","flow_t4q",,97.4885037141846,"CHN","semi",2023-05-15
+"semi_china","2023Q3",3.083e+10,"USD, trailing four quarters","flow_t4q",,109.055535903785,"CHN","semi",2023-08-15
+"semi_china","2023Q4",3.66e+10,"USD, trailing four quarters","flow_t4q",,129.465864874425,"CHN","semi",2023-11-15
+"semi_china","2024Q1",4.325e+10,"USD, trailing four quarters","flow_t4q",,152.989034311992,"CHN","semi",2024-02-15
+"semi_china","2024Q2",4.791e+10,"USD, trailing four quarters","flow_t4q",,169.47293951185,"CHN","semi",2024-05-15
+"semi_china","2024Q3",4.979e+10,"USD, trailing four quarters","flow_t4q",,176.123098691192,"CHN","semi",2024-08-15
+"semi_china","2024Q4",4.954e+10,"USD, trailing four quarters","flow_t4q",,175.238769013088,"CHN","semi",2024-11-15
+"semi_china","2025Q1",4.728e+10,"USD, trailing four quarters","flow_t4q",,167.244428723028,"CHN","semi",2025-02-15
+"semi_china","2025Q2",4.643e+10,"USD, trailing four quarters","flow_t4q",,164.237707817474,"CHN","semi",2025-05-15
+"semi_china","2025Q3",4.806e+10,"USD, trailing four quarters","flow_t4q",,170.003537318712,"CHN","semi",2025-08-15
+"semi_china","2025Q4",4.931e+10,"USD, trailing four quarters","flow_t4q",,174.425185709232,"CHN","semi",2025-11-15
+"semi_china","2026Q1",5.004e+10,"USD, trailing four quarters","flow_t4q",,177.007428369296,"CHN","semi",2026-02-15
+"semi_china","2026Q2",5.059e+10,"USD, trailing four quarters","flow_t4q",,178.952953661125,"CHN","semi",2026-05-15
+"semi_china","2026Q3",,"USD, trailing four quarters","flow_t4q",,,"CHN","semi",2026-08-15
+"ember_chn_demand","2022Q1",8.440434e+12,"kWh, trailing 12 months","flow_t4q",,97.292940088728,"CHN","demand",2022-02-15
+"ember_chn_demand","2022Q2",8.451209e+12,"kWh, trailing 12 months","flow_t4q",,97.4171435869671,"CHN","demand",2022-05-15
+"ember_chn_demand","2022Q3",8.603905e+12,"kWh, trailing 12 months","flow_t4q",,99.1772714168616,"CHN","demand",2022-08-15
+"ember_chn_demand","2022Q4",8.675279e+12,"kWh, trailing 12 months","flow_t4q",,100,"CHN","demand",2022-11-15
+"ember_chn_demand","2023Q1",8.769772e+12,"kWh, trailing 12 months","flow_t4q",,101.089221453281,"CHN","demand",2023-02-15
+"ember_chn_demand","2023Q2",8.912955e+12,"kWh, trailing 12 months","flow_t4q",,102.739692867515,"CHN","demand",2023-05-15
+"ember_chn_demand","2023Q3",9.064038e+12,"kWh, trailing 12 months","flow_t4q",,104.481227635446,"CHN","demand",2023-08-15
+"ember_chn_demand","2023Q4",9.285211e+12,"kWh, trailing 12 months","flow_t4q",,107.030690309787,"CHN","demand",2023-11-15
+"ember_chn_demand","2024Q1",9.48003e+12,"kWh, trailing 12 months","flow_t4q",,109.276370246997,"CHN","demand",2024-02-15
+"ember_chn_demand","2024Q2",9.616205e+12,"kWh, trailing 12 months","flow_t4q",,110.846060397596,"CHN","demand",2024-05-15
+"ember_chn_demand","2024Q3",9.817828e+12,"kWh, trailing 12 months","flow_t4q",,113.170170089054,"CHN","demand",2024-08-15
+"ember_chn_demand","2024Q4",9.893841e+12,"kWh, trailing 12 months","flow_t4q",,114.046372456724,"CHN","demand",2024-11-15
+"ember_chn_demand","2025Q1",9.953112e+12,"kWh, trailing 12 months","flow_t4q",,114.729589676597,"CHN","demand",2025-02-15
+"ember_chn_demand","2025Q2",1.0071789e+13,"kWh, trailing 12 months","flow_t4q",,116.09758026226,"CHN","demand",2025-05-15
+"ember_chn_demand","2025Q3",1.0229722e+13,"kWh, trailing 12 months","flow_t4q",,117.918075026751,"CHN","demand",2025-08-15
+"ember_chn_demand","2025Q4",1.0371293e+13,"kWh, trailing 12 months","flow_t4q",,119.549964906028,"CHN","demand",2025-11-15
+"ember_chn_demand","2026Q1",1.0485815e+13,"kWh, trailing 12 months","flow_t4q",,120.870060778449,"CHN","demand",2026-02-15
+"ember_chn_demand","2026Q2",1.0608756e+13,"kWh, trailing 12 months","flow_t4q",,122.287202521095,"CHN","demand",2026-05-15
+"ember_chn_demand","2026Q3",1.0639121e+13,"kWh, trailing 12 months","flow_t4q",,122.63722008249,"CHN","demand",2026-08-15
+"eq_NQJP10","2022Q1",2693.66534558652,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",117.626228037832,"JPN","equity",2022-02-15
+"eq_NQJP10","2022Q2",2308.55764392681,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",100.809452186752,"JPN","equity",2022-05-15
+"eq_NQJP10","2022Q3",2122.90171427954,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",92.7022807621178,"JPN","equity",2022-08-15
+"eq_NQJP10","2022Q4",2034.95937106217,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",88.8620390132991,"JPN","equity",2022-11-15
+"eq_NQJP10","2023Q1",2169.54131014116,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",94.7389256435616,"JPN","equity",2023-02-15
+"eq_NQJP10","2023Q2",2331.47294359967,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",101.810111110211,"JPN","equity",2023-05-15
+"eq_NQJP10","2023Q3",2414.7454103591,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",105.446429994577,"JPN","equity",2023-08-15
+"eq_NQJP10","2023Q4",2414.45326290428,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",105.433672580892,"JPN","equity",2023-11-15
+"eq_NQJP10","2024Q1",2834.40033571707,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",123.771804387589,"JPN","equity",2024-02-15
+"eq_NQJP10","2024Q2",2794.58767512903,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",122.033276214149,"JPN","equity",2024-05-15
+"eq_NQJP10","2024Q3",2817.36214655249,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",123.027785488839,"JPN","equity",2024-08-15
+"eq_NQJP10","2024Q4",2677.48399229148,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",116.919625209176,"JPN","equity",2024-11-15
+"eq_NQJP10","2025Q1",2699.02636591525,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",117.860331580328,"JPN","equity",2025-02-15
+"eq_NQJP10","2025Q2",2714.99291374764,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",118.557554343871,"JPN","equity",2025-05-15
+"eq_NQJP10","2025Q3",3037.0305801131,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",132.620205460774,"JPN","equity",2025-08-15
+"eq_NQJP10","2025Q4",3450.57852449424,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",150.678901909483,"JPN","equity",2025-11-15
+"eq_NQJP10","2026Q1",3757.01422038615,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",164.060250525402,"JPN","equity",2026-02-15
+"eq_NQJP10","2026Q2",4705.5204152903,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",205.47935485471,"JPN","equity",2026-05-15
+"eq_NQJP10","2026Q3",5048.84231012225,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",220.471439731939,"JPN","equity",2026-08-15
+"semi_japan","2022Q1",8.05e+09,"USD, trailing four quarters","flow_t4q",,96.4071856287425,"JPN","semi",2022-02-15
+"semi_japan","2022Q2",7.93e+09,"USD, trailing four quarters","flow_t4q",,94.9700598802395,"JPN","semi",2022-05-15
+"semi_japan","2022Q3",8.37e+09,"USD, trailing four quarters","flow_t4q",,100.239520958084,"JPN","semi",2022-08-15
+"semi_japan","2022Q4",8.35e+09,"USD, trailing four quarters","flow_t4q",,100,"JPN","semi",2022-11-15
+"semi_japan","2023Q1",8.35e+09,"USD, trailing four quarters","flow_t4q",,100,"JPN","semi",2023-02-15
+"semi_japan","2023Q2",8.22e+09,"USD, trailing four quarters","flow_t4q",,98.4431137724551,"JPN","semi",2023-05-15
+"semi_japan","2023Q3",7.47e+09,"USD, trailing four quarters","flow_t4q",,89.4610778443114,"JPN","semi",2023-08-15
+"semi_japan","2023Q4",7.93e+09,"USD, trailing four quarters","flow_t4q",,94.9700598802395,"JPN","semi",2023-11-15
+"semi_japan","2024Q1",7.85e+09,"USD, trailing four quarters","flow_t4q",,94.0119760479042,"JPN","semi",2024-02-15
+"semi_japan","2024Q2",7.94e+09,"USD, trailing four quarters","flow_t4q",,95.0898203592814,"JPN","semi",2024-05-15
+"semi_japan","2024Q3",7.88e+09,"USD, trailing four quarters","flow_t4q",,94.3712574850299,"JPN","semi",2024-08-15
+"semi_japan","2024Q4",7.83e+09,"USD, trailing four quarters","flow_t4q",,93.7724550898204,"JPN","semi",2024-11-15
+"semi_japan","2025Q1",8.19e+09,"USD, trailing four quarters","flow_t4q",,98.0838323353293,"JPN","semi",2025-02-15
+"semi_japan","2025Q2",9.26e+09,"USD, trailing four quarters","flow_t4q",,110.898203592814,"JPN","semi",2025-05-15
+"semi_japan","2025Q3",9.35e+09,"USD, trailing four quarters","flow_t4q",,111.976047904192,"JPN","semi",2025-08-15
+"semi_japan","2025Q4",9.51e+09,"USD, trailing four quarters","flow_t4q",,113.892215568862,"JPN","semi",2025-11-15
+"semi_japan","2026Q1",9.49e+09,"USD, trailing four quarters","flow_t4q",,113.652694610778,"JPN","semi",2026-02-15
+"semi_japan","2026Q2",9.25e+09,"USD, trailing four quarters","flow_t4q",,110.778443113772,"JPN","semi",2026-05-15
+"semi_japan","2026Q3",,"USD, trailing four quarters","flow_t4q",,,"JPN","semi",2026-08-15
+"ember_jpn_demand","2022Q1",9.4073e+11,"kWh, trailing 12 months","flow_t4q",,100.314465744134,"JPN","demand",2022-02-15
+"ember_jpn_demand","2022Q2",9.40607e+11,"kWh, trailing 12 months","flow_t4q",,100.301349675457,"JPN","demand",2022-05-15
+"ember_jpn_demand","2022Q3",9.46462e+11,"kWh, trailing 12 months","flow_t4q",,100.925695871424,"JPN","demand",2022-08-15
+"ember_jpn_demand","2022Q4",9.37781e+11,"kWh, trailing 12 months","flow_t4q",,100,"JPN","demand",2022-11-15
+"ember_jpn_demand","2023Q1",9.19329e+11,"kWh, trailing 12 months","flow_t4q",,98.0323764290383,"JPN","demand",2023-02-15
+"ember_jpn_demand","2023Q2",9.12527e+11,"kWh, trailing 12 months","flow_t4q",,97.3070471677289,"JPN","demand",2023-05-15
+"ember_jpn_demand","2023Q3",9.19154e+11,"kWh, trailing 12 months","flow_t4q",,98.0137153557174,"JPN","demand",2023-08-15
+"ember_jpn_demand","2023Q4",9.14828e+11,"kWh, trailing 12 months","flow_t4q",,97.5524136232233,"JPN","demand",2023-11-15
+"ember_jpn_demand","2024Q1",9.19632e+11,"kWh, trailing 12 months","flow_t4q",,98.0646867445598,"JPN","demand",2024-02-15
+"ember_jpn_demand","2024Q2",9.17802e+11,"kWh, trailing 12 months","flow_t4q",,97.8695452349749,"JPN","demand",2024-05-15
+"ember_jpn_demand","2024Q3",9.20991e+11,"kWh, trailing 12 months","flow_t4q",,98.2096033082351,"JPN","demand",2024-08-15
+"ember_jpn_demand","2024Q4",9.22817e+11,"kWh, trailing 12 months","flow_t4q",,98.4043182790012,"JPN","demand",2024-11-15
+"ember_jpn_demand","2025Q1",9.25866e+11,"kWh, trailing 12 months","flow_t4q",,98.7294474936046,"JPN","demand",2025-02-15
+"ember_jpn_demand","2025Q2",9.31503e+11,"kWh, trailing 12 months","flow_t4q",,99.3305473239488,"JPN","demand",2025-05-15
+"ember_jpn_demand","2025Q3",9.32913e+11,"kWh, trailing 12 months","flow_t4q",,99.4809022575633,"JPN","demand",2025-08-15
+"ember_jpn_demand","2025Q4",9.34365e+11,"kWh, trailing 12 months","flow_t4q",,99.6357358487749,"JPN","demand",2025-11-15
+"ember_jpn_demand","2026Q1",9.3162e+11,"kWh, trailing 12 months","flow_t4q",,99.3430235843976,"JPN","demand",2026-02-15
+"ember_jpn_demand","2026Q2",9.26636e+11,"kWh, trailing 12 months","flow_t4q",,98.8115562162168,"JPN","demand",2026-05-15
+"ember_jpn_demand","2026Q3",9.09668e+11,"kWh, trailing 12 months","flow_t4q",,97.0021785470168,"JPN","demand",2026-08-15
+"eq_NQKR10","2022Q1",2423.35065583459,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",122.1062224912,"KOR","equity",2022-02-15
+"eq_NQKR10","2022Q2",2089.67230674795,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",105.293054064265,"KOR","equity",2022-05-15
+"eq_NQKR10","2022Q3",1749.33849524313,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",88.1445345098082,"KOR","equity",2022-08-15
+"eq_NQKR10","2022Q4",1676.13866573434,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",84.4561889347268,"KOR","equity",2022-11-15
+"eq_NQKR10","2023Q1",1862.45745310662,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",93.8442992564396,"KOR","equity",2023-02-15
+"eq_NQKR10","2023Q2",1955.18330798018,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",98.5165095445451,"KOR","equity",2023-05-15
+"eq_NQKR10","2023Q3",2002.58727656179,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",100.905069995199,"KOR","equity",2023-08-15
+"eq_NQKR10","2023Q4",1960.98440714812,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",98.8088115702501,"KOR","equity",2023-11-15
+"eq_NQKR10","2024Q1",2089.50310296616,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",105.284528333754,"KOR","equity",2024-02-15
+"eq_NQKR10","2024Q2",2288.01509268459,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",115.28702183397,"KOR","equity",2024-05-15
+"eq_NQKR10","2024Q3",2145.63582700312,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",108.112907657973,"KOR","equity",2024-08-15
+"eq_NQKR10","2024Q4",1969.00527867586,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",99.2129620471864,"KOR","equity",2024-11-15
+"eq_NQKR10","2025Q1",2097.40797829856,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",105.682834069566,"KOR","equity",2025-02-15
+"eq_NQKR10","2025Q2",2170.48902997729,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",109.365194744316,"KOR","equity",2025-05-15
+"eq_NQKR10","2025Q3",2857.23872874146,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",143.968693545104,"KOR","equity",2025-08-15
+"eq_NQKR10","2025Q4",4230.97392633596,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",213.187572487614,"KOR","equity",2025-11-15
+"eq_NQKR10","2026Q1",6154.41091914148,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",310.104469275062,"KOR","equity",2026-02-15
+"eq_NQKR10","2026Q2",11228.0075661142,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",565.749569382334,"KOR","equity",2026-05-15
+"eq_NQKR10","2026Q3",11596.8721473017,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",584.335678871343,"KOR","equity",2026-08-15
+"semi_korea","2022Q1",2.284e+10,"USD, trailing four quarters","flow_t4q",,106.183170618317,"KOR","semi",2022-02-15
+"semi_korea","2022Q2",2.2e+10,"USD, trailing four quarters","flow_t4q",,102.278010227801,"KOR","semi",2022-05-15
+"semi_korea","2022Q3",2.12e+10,"USD, trailing four quarters","flow_t4q",,98.558809855881,"KOR","semi",2022-08-15
+"semi_korea","2022Q4",2.151e+10,"USD, trailing four quarters","flow_t4q",,100,"KOR","semi",2022-11-15
+"semi_korea","2023Q1",2.198e+10,"USD, trailing four quarters","flow_t4q",,102.185030218503,"KOR","semi",2023-02-15
+"semi_korea","2023Q2",2.185e+10,"USD, trailing four quarters","flow_t4q",,101.580660158066,"KOR","semi",2023-05-15
+"semi_korea","2023Q3",2.092e+10,"USD, trailing four quarters","flow_t4q",,97.257089725709,"KOR","semi",2023-08-15
+"semi_korea","2023Q4",1.993e+10,"USD, trailing four quarters","flow_t4q",,92.6545792654579,"KOR","semi",2023-11-15
+"semi_korea","2024Q1",1.951e+10,"USD, trailing four quarters","flow_t4q",,90.7019990701999,"KOR","semi",2024-02-15
+"semi_korea","2024Q2",1.838e+10,"USD, trailing four quarters","flow_t4q",,85.4486285448629,"KOR","semi",2024-05-15
+"semi_korea","2024Q3",1.905e+10,"USD, trailing four quarters","flow_t4q",,88.5634588563459,"KOR","semi",2024-08-15
+"semi_korea","2024Q4",2.046e+10,"USD, trailing four quarters","flow_t4q",,95.118549511855,"KOR","semi",2024-11-15
+"semi_korea","2025Q1",2.295e+10,"USD, trailing four quarters","flow_t4q",,106.694560669456,"KOR","semi",2025-02-15
+"semi_korea","2025Q2",2.434e+10,"USD, trailing four quarters","flow_t4q",,113.156671315667,"KOR","semi",2025-05-15
+"semi_korea","2025Q3",2.489e+10,"USD, trailing four quarters","flow_t4q",,115.713621571362,"KOR","semi",2025-08-15
+"semi_korea","2025Q4",2.575e+10,"USD, trailing four quarters","flow_t4q",,119.711761971176,"KOR","semi",2025-11-15
+"semi_korea","2026Q1",2.699e+10,"USD, trailing four quarters","flow_t4q",,125.476522547652,"KOR","semi",2026-02-15
+"semi_korea","2026Q2",3.016e+10,"USD, trailing four quarters","flow_t4q",,140.213854021385,"KOR","semi",2026-05-15
+"semi_korea","2026Q3",,"USD, trailing four quarters","flow_t4q",,,"KOR","semi",2026-08-15
+"ember_kor_demand","2022Q1",5.80155e+11,"kWh, trailing 12 months","flow_t4q",,98.2480948348857,"KOR","demand",2022-02-15
+"ember_kor_demand","2022Q2",5.85104e+11,"kWh, trailing 12 months","flow_t4q",,99.0861981371719,"KOR","demand",2022-05-15
+"ember_kor_demand","2022Q3",5.8904e+11,"kWh, trailing 12 months","flow_t4q",,99.7527519051651,"KOR","demand",2022-08-15
+"ember_kor_demand","2022Q4",5.905e+11,"kWh, trailing 12 months","flow_t4q",,100,"KOR","demand",2022-11-15
+"ember_kor_demand","2023Q1",5.87524e+11,"kWh, trailing 12 months","flow_t4q",,99.4960203217612,"KOR","demand",2023-02-15
+"ember_kor_demand","2023Q2",5.85488e+11,"kWh, trailing 12 months","flow_t4q",,99.1512277730737,"KOR","demand",2023-05-15
+"ember_kor_demand","2023Q3",5.86812e+11,"kWh, trailing 12 months","flow_t4q",,99.3754445385267,"KOR","demand",2023-08-15
+"ember_kor_demand","2023Q4",5.84355e+11,"kWh, trailing 12 months","flow_t4q",,98.9593564775614,"KOR","demand",2023-11-15
+"ember_kor_demand","2024Q1",5.85118e+11,"kWh, trailing 12 months","flow_t4q",,99.0885690093141,"KOR","demand",2024-02-15
+"ember_kor_demand","2024Q2",5.8497e+11,"kWh, trailing 12 months","flow_t4q",,99.0635055038103,"KOR","demand",2024-05-15
+"ember_kor_demand","2024Q3",5.92149e+11,"kWh, trailing 12 months","flow_t4q",,100.279254868755,"KOR","demand",2024-08-15
+"ember_kor_demand","2024Q4",5.9102e+11,"kWh, trailing 12 months","flow_t4q",,100.088060965284,"KOR","demand",2024-11-15
+"ember_kor_demand","2025Q1",5.90144e+11,"kWh, trailing 12 months","flow_t4q",,99.9397121083827,"KOR","demand",2025-02-15
+"ember_kor_demand","2025Q2",5.90704e+11,"kWh, trailing 12 months","flow_t4q",,100.034546994073,"KOR","demand",2025-05-15
+"ember_kor_demand","2025Q3",5.91612e+11,"kWh, trailing 12 months","flow_t4q",,100.188314987299,"KOR","demand",2025-08-15
+"ember_kor_demand","2025Q4",5.90519e+11,"kWh, trailing 12 months","flow_t4q",,100.003217612193,"KOR","demand",2025-11-15
+"ember_kor_demand","2026Q1",5.90008e+11,"kWh, trailing 12 months","flow_t4q",,99.9166807790008,"KOR","demand",2026-02-15
+"ember_kor_demand","2026Q2",5.9073e+11,"kWh, trailing 12 months","flow_t4q",,100.038950042337,"KOR","demand",2026-05-15
+"ember_kor_demand","2026Q3",5.87783e+11,"kWh, trailing 12 months","flow_t4q",,99.5398814563929,"KOR","demand",2026-08-15
+"eq_NQEU10","2022Q1",2756.66039214813,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",120.001058813716,"EU","equity",2022-02-15
+"eq_NQEU10","2022Q2",2262.74971860304,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",98.5004764592022,"EU","equity",2022-05-15
+"eq_NQEU10","2022Q3",2061.06406815154,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",89.7208343710257,"EU","equity",2022-08-15
+"eq_NQEU10","2022Q4",2108.31271814441,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",91.7776303560563,"EU","equity",2022-11-15
+"eq_NQEU10","2023Q1",2501.59464139152,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",108.897710630134,"EU","equity",2023-02-15
+"eq_NQEU10","2023Q2",2649.69334090123,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",115.344642142163,"EU","equity",2023-05-15
+"eq_NQEU10","2023Q3",2645.7438167694,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",115.172714153144,"EU","equity",2023-08-15
+"eq_NQEU10","2023Q4",2672.03514302663,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",116.317210224358,"EU","equity",2023-11-15
+"eq_NQEU10","2024Q1",3161.81745048217,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",137.638079363806,"EU","equity",2024-02-15
+"eq_NQEU10","2024Q2",3298.56226611054,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",143.590761351558,"EU","equity",2024-05-15
+"eq_NQEU10","2024Q3",3273.7845060307,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",142.512152810193,"EU","equity",2024-08-15
+"eq_NQEU10","2024Q4",3093.39110345045,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",134.659390324724,"EU","equity",2024-11-15
+"eq_NQEU10","2025Q1",3286.08413467567,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",143.047571850063,"EU","equity",2025-02-15
+"eq_NQEU10","2025Q2",3373.20629995579,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",146.840114489533,"EU","equity",2025-05-15
+"eq_NQEU10","2025Q3",3551.00603616759,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",154.579971260787,"EU","equity",2025-08-15
+"eq_NQEU10","2025Q4",3733.96934789945,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",162.544605277521,"EU","equity",2025-11-15
+"eq_NQEU10","2026Q1",3839.3227027861,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",167.130775620442,"EU","equity",2026-02-15
+"eq_NQEU10","2026Q2",4167.6764234742,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",181.424445693196,"EU","equity",2026-05-15
+"eq_NQEU10","2026Q3",4391.0620630587,"index level (quarterly average of daily closes)","price","last obs 2026-12-02",191.14871689841,"EU","equity",2026-08-15
+"semi_europe","2022Q1",3.95e+09,"USD, trailing four quarters","flow_t4q",,62.9984051036683,"EU","semi",2022-02-15
+"semi_europe","2022Q2",5.1e+09,"USD, trailing four quarters","flow_t4q",,81.3397129186603,"EU","semi",2022-05-15
+"semi_europe","2022Q3",5.9e+09,"USD, trailing four quarters","flow_t4q",,94.0988835725678,"EU","semi",2022-08-15
+"semi_europe","2022Q4",6.27e+09,"USD, trailing four quarters","flow_t4q",,100,"EU","semi",2022-11-15
+"semi_europe","2023Q1",6.52e+09,"USD, trailing four quarters","flow_t4q",,103.987240829346,"EU","semi",2023-02-15
+"semi_europe","2023Q2",6.29e+09,"USD, trailing four quarters","flow_t4q",,100.318979266348,"EU","semi",2023-05-15
+"semi_europe","2023Q3",6.32e+09,"USD, trailing four quarters","flow_t4q",,100.797448165869,"EU","semi",2023-08-15
+"semi_europe","2023Q4",6.46e+09,"USD, trailing four quarters","flow_t4q",,103.030303030303,"EU","semi",2023-11-15
+"semi_europe","2024Q1",6.82e+09,"USD, trailing four quarters","flow_t4q",,108.771929824561,"EU","semi",2024-02-15
+"semi_europe","2024Q2",6.13e+09,"USD, trailing four quarters","flow_t4q",,97.7671451355662,"EU","semi",2024-05-15
+"semi_europe","2024Q3",5.48e+09,"USD, trailing four quarters","flow_t4q",,87.4003189792663,"EU","semi",2024-08-15
+"semi_europe","2024Q4",4.85e+09,"USD, trailing four quarters","flow_t4q",,77.3524720893142,"EU","semi",2024-11-15
+"semi_europe","2025Q1",3.83e+09,"USD, trailing four quarters","flow_t4q",,61.0845295055821,"EU","semi",2025-02-15
+"semi_europe","2025Q2",3.61e+09,"USD, trailing four quarters","flow_t4q",,57.5757575757576,"EU","semi",2025-05-15
+"semi_europe","2025Q3",3.08e+09,"USD, trailing four quarters","flow_t4q",,49.1228070175439,"EU","semi",2025-08-15
+"semi_europe","2025Q4",2.85e+09,"USD, trailing four quarters","flow_t4q",,45.4545454545455,"EU","semi",2025-11-15
+"semi_europe","2026Q1",2.93e+09,"USD, trailing four quarters","flow_t4q",,46.7304625199362,"EU","semi",2026-02-15
+"semi_europe","2026Q2",3.44e+09,"USD, trailing four quarters","flow_t4q",,54.8644338118022,"EU","semi",2026-05-15
+"semi_europe","2026Q3",,"USD, trailing four quarters","flow_t4q",,,"EU","semi",2026-08-15
+"ember_eu_demand","2022Q1",2.708028e+12,"kWh, trailing 12 months","flow_t4q",,102.852728417672,"EU","demand",2022-02-15
+"ember_eu_demand","2022Q2",2.702762e+12,"kWh, trailing 12 months","flow_t4q",,102.652722188841,"EU","demand",2022-05-15
+"ember_eu_demand","2022Q3",2.692582e+12,"kWh, trailing 12 months","flow_t4q",,102.266078928398,"EU","demand",2022-08-15
+"ember_eu_demand","2022Q4",2.632918e+12,"kWh, trailing 12 months","flow_t4q",,100,"EU","demand",2022-11-15
+"ember_eu_demand","2023Q1",2.591107e+12,"kWh, trailing 12 months","flow_t4q",,98.4119900429865,"EU","demand",2023-02-15
+"ember_eu_demand","2023Q2",2.549773e+12,"kWh, trailing 12 months","flow_t4q",,96.84209686743,"EU","demand",2023-05-15
+"ember_eu_demand","2023Q3",2.527904e+12,"kWh, trailing 12 months","flow_t4q",,96.0114975096072,"EU","demand",2023-08-15
+"ember_eu_demand","2023Q4",2.536021e+12,"kWh, trailing 12 months","flow_t4q",,96.3197866397662,"EU","demand",2023-11-15
+"ember_eu_demand","2024Q1",2.546614e+12,"kWh, trailing 12 months","flow_t4q",,96.722115918536,"EU","demand",2024-02-15
+"ember_eu_demand","2024Q2",2.560255e+12,"kWh, trailing 12 months","flow_t4q",,97.2402102913953,"EU","demand",2024-05-15
+"ember_eu_demand","2024Q3",2.577923e+12,"kWh, trailing 12 months","flow_t4q",,97.9112528381059,"EU","demand",2024-08-15
+"ember_eu_demand","2024Q4",2.58826e+12,"kWh, trailing 12 months","flow_t4q",,98.3038590643537,"EU","demand",2024-11-15
+"ember_eu_demand","2025Q1",2.598891e+12,"kWh, trailing 12 months","flow_t4q",,98.7076316087322,"EU","demand",2025-02-15
+"ember_eu_demand","2025Q2",2.602236e+12,"kWh, trailing 12 months","flow_t4q",,98.8346769629742,"EU","demand",2025-05-15
+"ember_eu_demand","2025Q3",2.596569e+12,"kWh, trailing 12 months","flow_t4q",,98.6194404839042,"EU","demand",2025-08-15
+"ember_eu_demand","2025Q4",2.603906e+12,"kWh, trailing 12 months","flow_t4q",,98.8981046884104,"EU","demand",2025-11-15
+"ember_eu_demand","2026Q1",2.618962e+12,"kWh, trailing 12 months","flow_t4q",,99.4699417148578,"EU","demand",2026-02-15
+"ember_eu_demand","2026Q2",2.631331e+12,"kWh, trailing 12 months","flow_t4q",,99.9397246704987,"EU","demand",2026-05-15
+"ember_eu_demand","2026Q3",2.657776e+12,"kWh, trailing 12 months","flow_t4q",,100.944123592151,"EU","demand",2026-08-15

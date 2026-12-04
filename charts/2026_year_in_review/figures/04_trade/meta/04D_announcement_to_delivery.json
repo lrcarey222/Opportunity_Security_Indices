@@ -1,0 +1,46 @@
+{
+  "id": "04D_announcement_to_delivery",
+  "family": "04_trade",
+  "title": "Trillion-dollar pledges, billion-dollar delivery",
+  "subtitle": "Of $940bn in headline investment pledges, $140bn has been assigned to named projects and $14.9bn of finance signed, $4.9bn outside the domestic Project Vault loan",
+  "notes": [
+    "Note: Panel A shows each package's stages separately and never adds them up; totals in the subtitle sum one stage across packages and exclude amounts nested in a larger pledge (Korea's US$120bn nuclear and US$150bn shipbuilding earmarks). 'Finance signed' = loan, equity or grant agreements signed or board-approved; private co-finance is excluded except where shown. Purchase pledges (India's US$500bn, China's US$17bn a year of farm goods) are not investment and are not shown. C$ at 0.71 and EUR at 1.16 US$."
+  ],
+  "source": "Sources: NEIS 2026 agreements database (77 records verified against government, institution or company sources, Nov-Dec 2026), built on the NEIS partnership-agreements layer; World Bank WDI (manufacturing value added). Amounts from US Commerce, MOTIR, JBIC, EXIM, EIB, Natural Resources Canada, DFC and company filings (see data).",
+  "files": {
+    "white": {
+      "png": "figures/04_trade/white/04D_announcement_to_delivery.png",
+      "svg": "figures/04_trade/white/04D_announcement_to_delivery.svg",
+      "pdf": "figures/04_trade/white/04D_announcement_to_delivery.pdf"
+    },
+    "blue": {
+      "png": "figures/04_trade/blue/04D_announcement_to_delivery.png",
+      "svg": "figures/04_trade/blue/04D_announcement_to_delivery.svg"
+    },
+    "data": "figures/04_trade/data/04D_announcement_to_delivery.csv"
+  },
+  "height_in": {
+    "white": 10.0666,
+    "blue": 10.0666
+  },
+  "rendered": "2026-12-02 18:57",
+  "event_link": "The 2026 trade war (IEEPA tariffs struck down in Feb, Section 122/301 replacements) and China's rare-earth export controls pushed governments toward minerals frameworks, investment packages and managed-trade deals rather than conventional FTAs.",
+  "data_quality": "Medium: every 2026 record cites a primary or authoritative source, but the database is a curated census, not a complete enumeration; China-led and South-South agreements are under-captured.",
+  "vintage": "Agreements verified 2026-11-06 (NEIS layer) and 2026-12-02 (web checks); WDI MVA latest year per country (mostly 2023-2024).",
+  "measures": "For each investment or finance package: headline pledge, amount assigned to named projects, and finance actually signed; plus agreement status by type.",
+  "finding": "Headline pledges total $940bn; $140bn (15%) is assigned to named projects and $14.9bn (1.6%) is signed finance, of which $10bn is Project Vault's domestic EXIM loan. Only 6 of 76 international agreements have reached financed or built projects.",
+  "coverage": "Packages with disclosed amounts; 77 records",
+  "caveats": [
+    "Selected-project values are announced costs, not capital spent",
+    "JBIC amounts are JBIC's share only",
+    "No disbursement data are published for any package"
+  ],
+  "publication": true,
+  "recommended": true,
+  "why_it_matters": "Separates diplomatic headline numbers from industrial outcomes, the core question of the family.",
+  "question_2027": "How much of the US$109bn of Japanese-selected projects and Korea's US$22bn Project Star reaches financial close, and do the selected projects shift from gas plants to manufacturing?",
+  "originality": "High: stage-separated ladder from primary sources",
+  "suitability": "High",
+  "headline": "Trillion-dollar pledges, billion-dollar delivery",
+  "subhead": "2026 industrial cooperation packages: pledged vs assigned to projects vs finance signed"
+}

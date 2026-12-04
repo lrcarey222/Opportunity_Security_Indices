@@ -1,0 +1,40 @@
+{
+  "id": "04D_delivery_examples",
+  "family": "04_trade",
+  "title": "What 2026 agreements actually delivered",
+  "subtitle": "Dated delivery milestones linked to 2026 agreements: project selection, signed finance, final investment decisions and construction (dot area = amount where disclosed)",
+  "notes": [
+    "Note: Amounts are the value of the milestone (selected-project cost, JBIC's or the lender's share, or equity); they are not additive. The Alcoa-Sojitz gallium project is both a US-Australia and a Japan-Australia pipeline project and is shown once."
+  ],
+  "source": "Sources: NEIS 2026 agreements database (77 records verified against government, institution or company sources, Nov-Dec 2026), built on the NEIS partnership-agreements layer; World Bank WDI (manufacturing value added).",
+  "files": {
+    "white": {
+      "png": "figures/04_trade/white/04D_delivery_examples.png",
+      "svg": "figures/04_trade/white/04D_delivery_examples.svg",
+      "pdf": "figures/04_trade/white/04D_delivery_examples.pdf"
+    },
+    "blue": {
+      "png": "figures/04_trade/blue/04D_delivery_examples.png",
+      "svg": "figures/04_trade/blue/04D_delivery_examples.svg"
+    },
+    "data": "figures/04_trade/data/04D_delivery_examples.csv"
+  },
+  "height_in": {
+    "white": 7.5964,
+    "blue": 7.5964
+  },
+  "rendered": "2026-12-02 18:59",
+  "event_link": "The 2026 trade war (IEEPA tariffs struck down in Feb, Section 122/301 replacements) and China's rare-earth export controls pushed governments toward minerals frameworks, investment packages and managed-trade deals rather than conventional FTAs.",
+  "data_quality": "Medium: every 2026 record cites a primary or authoritative source, but the database is a curated census, not a complete enumeration; China-led and South-South agreements are under-captured.",
+  "vintage": "Agreements verified 2026-11-06 (NEIS layer) and 2026-12-02 (web checks); WDI MVA latest year per country (mostly 2023-2024).",
+  "measures": "Concrete delivery events linked to 2026 agreements.",
+  "finding": "Only four minerals projects tied to the frameworks (Arafura, Alcoa gallium, Sunrise scandium, Rincon lithium) reached FID, construction or signed finance in 2026; the largest signed sums finance US gas generation under the Japan initiative.",
+  "coverage": "Delivery evidence table (29 items, 20 shown)",
+  "caveats": [
+    "Selection of verifiable milestones, not a census"
+  ],
+  "publication": true,
+  "variant_of": "04D_announcement_to_delivery",
+  "originality": "Medium",
+  "suitability": "High"
+}

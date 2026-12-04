@@ -1,0 +1,40 @@
+{
+  "id": "01A_hormuz_electrification_response_analytical",
+  "family": "01_hormuz",
+  "title": "Analytical view: the 2026 shock in physical units and EV shares in 16 markets since 2022",
+  "subtitle": "Monthly, January 2022 to Nov 2026",
+  "notes": [
+    "Note: free y-axes in panels A and B. Mexico excluded (its official series omits BYD and Tesla). World is Ember's estimate scaled to IEA annual totals. Panel C uses 3-month sums to smooth Lunar New Year and one-off months."
+  ],
+  "source": "Sources: U.S. EIA and IMF via FRED; Ember Monthly EV Sales (CC BY 4.0).",
+  "files": {
+    "white": {
+      "png": "figures/01_hormuz/white/01A_hormuz_electrification_response_analytical.png",
+      "svg": "figures/01_hormuz/white/01A_hormuz_electrification_response_analytical.svg",
+      "pdf": "figures/01_hormuz/white/01A_hormuz_electrification_response_analytical.pdf"
+    },
+    "blue": {
+      "png": "figures/01_hormuz/blue/01A_hormuz_electrification_response_analytical.png",
+      "svg": "figures/01_hormuz/blue/01A_hormuz_electrification_response_analytical.svg"
+    },
+    "data": "figures/01_hormuz/data/01A_hormuz_electrification_response_analytical.csv"
+  },
+  "height_in": {
+    "white": 13.0318,
+    "blue": 13.0318
+  },
+  "rendered": "2026-12-02 18:50",
+  "measures": "Same indicators as 1A in physical units for 2022-2026, 16 EV markets, plus EV vs non-EV sales growth.",
+  "finding": "China's EV share rose from 44.9% in Feb 2026 to 67.6% in Oct 2026 while its EV sales fell year on year in 8 of the 8 months after February: combustion sales fell faster. World excl. China EV share: 12.9% -> 19.4%.",
+  "coverage": "2022-01 to latest month",
+  "vintage": "Retrieved 2026-12-02",
+  "caveats": [
+    "Free y scales: compare shapes, not levels, across facets."
+  ],
+  "publication": false,
+  "recommended": false,
+  "variant_of": "01A_hormuz_electrification_response",
+  "data_quality": "High",
+  "originality": "Medium",
+  "suitability": "Low for publication (dense); for analysts"
+}

@@ -1,0 +1,6 @@
+"spec","x","y","n","spearman","us_rank_y_low_is_1","n_ranked"
+"Base: generation per person vs USD price","gen_pc","price_usd",31,-0.282258064516129,2,31
+"A. Supply growth vs price","gen_cagr","price_usd",31,0.0306451612903226,2,31
+"B. Supply relative to industry vs price","gen_per_mva","price_usd",30,-0.34238042269188,2,30
+"C. Electricity-to-gas price ratio","gen_pc","ratio",26,-0.153504273504273,26,26
+"D. Price at purchasing-power parity","gen_pc","price_ppp",30,-0.417575083426029,1,30

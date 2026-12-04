@@ -1,0 +1,43 @@
+{
+  "id": "02A_ai_common_index_analytical",
+  "family": "02_ai",
+  "title": "The full set: every AI-economy indicator we tracked, 2022 = 100",
+  "subtitle": "Quarterly, index 2022 = 100, common logarithmic scale (equal vertical distances = equal growth rates)",
+  "notes": [
+    "Note: Electricity sales and construction series are trailing-12-month or seasonally adjusted annual rates; capacity is quarter-end net summer MW from the EIA-860M inventory (uprates/derates not tracked). Dispatchable = gas, coal, nuclear, hydro, geothermal, oil/other (not accredited capacity). Data-centre states: VA, TX, GA, OH, AZ, IL, OR, IA, NV, NE."
+  ],
+  "source": "Sources: Nasdaq Global Indexes (SOX); S&P Dow Jones Indices via FRED; SEC EDGAR 10-Q/10-K (cash capex); US Census Bureau (construction put in place); SEMI/SEAJ (equipment billings); EIA-861M, EIA-860M. Nasdaq (CTA AI index); Ember; EIA-930.",
+  "files": {
+    "white": {
+      "png": "figures/02_ai/white/02A_ai_common_index_analytical.png",
+      "svg": "figures/02_ai/white/02A_ai_common_index_analytical.svg",
+      "pdf": "figures/02_ai/white/02A_ai_common_index_analytical.pdf"
+    },
+    "blue": {
+      "png": "figures/02_ai/blue/02A_ai_common_index_analytical.png",
+      "svg": "figures/02_ai/blue/02A_ai_common_index_analytical.svg"
+    },
+    "data": "figures/02_ai/data/02A_ai_common_index_analytical.csv"
+  },
+  "height_in": {
+    "white": 10.8034,
+    "blue": 10.8034
+  },
+  "rendered": "2026-12-02 18:56",
+  "measures": "All tracked AI-economy indicators, 2022 = 100, by category on a common log scale.",
+  "finding": "Largest gains: data-centre construction 711, hyperscaler capex 407, chip stocks 410; smallest: US dispatchable capacity 99, US generation 108, peak demand 103.",
+  "coverage": "United States except world chip-equipment sales; 2022Q1-2026Q3",
+  "vintage": "Retrieved 02 Dec 2026; equities to 2026-12-02; SEC 10-Q filings to Sep 2026 quarter; Census VIP to Oct 2026 (p); SEMI to 2026Q2; EIA-861M to Sep 2026; EIA-860M Oct 2026.",
+  "caveats": [
+    "Index levels are not comparable as magnitudes: they measure growth of very different things (prices, spending flows, physical stocks).",
+    "Equity indices are price returns (no dividends). Capex is company-wide cash capex (not AI-specific), worldwide.",
+    "2022 was an equity bear market: indexing to 2022 average flatters later equity gains less than a Q1-2022 base does (see sensitivity).",
+    "Construction and capex are nominal USD; electricity and capacity are physical units."
+  ],
+  "publication": false,
+  "recommended": false,
+  "variant_of": "02A_ai_common_index",
+  "data_quality": "high (official / filings)",
+  "originality": "medium",
+  "suitability": "analytical only (dense)"
+}

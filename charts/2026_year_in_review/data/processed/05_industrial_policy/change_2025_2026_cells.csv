@@ -1,0 +1,1255 @@
+"country","tech","stage","strength_2025","strength_2026","change"
+"ARG","Batteries","Assembly",0,0,0
+"ARG","Batteries","Components",0,0,0
+"ARG","Batteries","Deployment",9.42222222222222,9.42222222222222,0
+"ARG","Batteries","Extraction",16,16,0
+"ARG","Batteries","Recovery",0,0,0
+"ARG","Batteries","Refining",11.1666666666667,11.1666666666667,0
+"ARG","Coal","Assembly",0,0,0
+"ARG","Coal","Components",0,0,0
+"ARG","Coal","Deployment",0,0,0
+"ARG","Coal","Extraction",0,0,0
+"ARG","Coal","Recovery",0,0,0
+"ARG","Coal","Refining",0,0,0
+"ARG","Electric Grid","Assembly",0,0,0
+"ARG","Electric Grid","Components",0,0,0
+"ARG","Electric Grid","Deployment",0,0,0
+"ARG","Electric Grid","Extraction",11.1,11.1,0
+"ARG","Electric Grid","Recovery",0,0,0
+"ARG","Electric Grid","Refining",0,0,0
+"ARG","Electric Vehicles","Assembly",0,0,0
+"ARG","Electric Vehicles","Components",0,0,0
+"ARG","Electric Vehicles","Deployment",0,0,0
+"ARG","Electric Vehicles","Extraction",12,12,0
+"ARG","Electric Vehicles","Recovery",0,0,0
+"ARG","Electric Vehicles","Refining",9.42962962962963,9.42962962962963,0
+"ARG","Gas","Assembly",0,0,0
+"ARG","Gas","Components",0,0,0
+"ARG","Gas","Deployment",16.5972222222222,16.5972222222222,0
+"ARG","Gas","Extraction",52.33735670194,52.33735670194,0
+"ARG","Gas","Recovery",0,0,0
+"ARG","Gas","Refining",0,0,0
+"ARG","Geothermal","Assembly",0,0,0
+"ARG","Geothermal","Components",0,0,0
+"ARG","Geothermal","Deployment",0,0,0
+"ARG","Geothermal","Extraction",0,0,0
+"ARG","Geothermal","Recovery",0,0,0
+"ARG","Geothermal","Refining",0,0,0
+"ARG","Green Hydrogen","Assembly",0,0,0
+"ARG","Green Hydrogen","Components",0,0,0
+"ARG","Green Hydrogen","Deployment",0,0,0
+"ARG","Green Hydrogen","Extraction",0,0,0
+"ARG","Green Hydrogen","Recovery",0,0,0
+"ARG","Green Hydrogen","Refining",0,0,0
+"ARG","Nuclear","Assembly",0,0,0
+"ARG","Nuclear","Components",0,0,0
+"ARG","Nuclear","Deployment",0,0,0
+"ARG","Nuclear","Extraction",6.25,6.25,0
+"ARG","Nuclear","Recovery",0,0,0
+"ARG","Nuclear","Refining",0,0,0
+"ARG","Oil","Assembly",0,0,0
+"ARG","Oil","Components",0,0,0
+"ARG","Oil","Deployment",0,0,0
+"ARG","Oil","Extraction",22.0634920634921,22.0634920634921,0
+"ARG","Oil","Recovery",0,0,0
+"ARG","Oil","Refining",15.9559523809524,15.9559523809524,0
+"ARG","Solar","Assembly",0,0,0
+"ARG","Solar","Components",0,0,0
+"ARG","Solar","Deployment",34.8213888888889,34.8213888888889,0
+"ARG","Solar","Extraction",0,0,0
+"ARG","Solar","Recovery",0,0,0
+"ARG","Solar","Refining",0,0,0
+"ARG","Wind","Assembly",0,0,0
+"ARG","Wind","Components",0,0,0
+"ARG","Wind","Deployment",18.3333333333333,18.3333333333333,0
+"ARG","Wind","Extraction",0,0,0
+"ARG","Wind","Recovery",0,0,0
+"ARG","Wind","Refining",0,0,0
+"AUS","Batteries","Assembly",32.5400515873016,32.5400515873016,0
+"AUS","Batteries","Components",9.88119047619048,9.88119047619048,0
+"AUS","Batteries","Deployment",54.2244172335601,54.2244172335601,0
+"AUS","Batteries","Extraction",15.8801587301587,15.8801587301587,0
+"AUS","Batteries","Recovery",0,0,0
+"AUS","Batteries","Refining",44.7269760285066,44.7269760285066,0
+"AUS","Coal","Assembly",0,0,0
+"AUS","Coal","Components",0,0,0
+"AUS","Coal","Deployment",0,0,0
+"AUS","Coal","Extraction",0,0,0
+"AUS","Coal","Recovery",0,0,0
+"AUS","Coal","Refining",0,0,0
+"AUS","Electric Grid","Assembly",29.4556760204082,29.4556760204082,0
+"AUS","Electric Grid","Components",0,0,0
+"AUS","Electric Grid","Deployment",36.27,36.27,0
+"AUS","Electric Grid","Extraction",9.93714285714286,9.93714285714286,0
+"AUS","Electric Grid","Recovery",0,0,0
+"AUS","Electric Grid","Refining",32.9200267392113,32.9200267392113,0
+"AUS","Electric Vehicles","Assembly",0,0,0
+"AUS","Electric Vehicles","Components",0,0,0
+"AUS","Electric Vehicles","Deployment",45.7083333333333,45.7083333333333,0
+"AUS","Electric Vehicles","Extraction",14.9989459325397,14.9989459325397,0
+"AUS","Electric Vehicles","Recovery",0,0,0
+"AUS","Electric Vehicles","Refining",31.0787414965986,31.0787414965986,0
+"AUS","Gas","Assembly",0,0,0
+"AUS","Gas","Components",0,0,0
+"AUS","Gas","Deployment",2.08333333333333,2.08333333333333,0
+"AUS","Gas","Extraction",0,0,0
+"AUS","Gas","Recovery",13.4166666666667,13.4166666666667,0
+"AUS","Gas","Refining",0,0,0
+"AUS","Geothermal","Assembly",0,0,0
+"AUS","Geothermal","Components",0,0,0
+"AUS","Geothermal","Deployment",0,0,0
+"AUS","Geothermal","Extraction",0,0,0
+"AUS","Geothermal","Recovery",0,0,0
+"AUS","Geothermal","Refining",0,0,0
+"AUS","Green Hydrogen","Assembly",18.1324968434343,18.1324968434343,0
+"AUS","Green Hydrogen","Components",0,0,0
+"AUS","Green Hydrogen","Deployment",46.3861400462963,46.3861400462963,0
+"AUS","Green Hydrogen","Extraction",0,0,0
+"AUS","Green Hydrogen","Recovery",0,0,0
+"AUS","Green Hydrogen","Refining",0,0,0
+"AUS","Nuclear","Assembly",0,0,0
+"AUS","Nuclear","Components",0,0,0
+"AUS","Nuclear","Deployment",0,0,0
+"AUS","Nuclear","Extraction",0,0,0
+"AUS","Nuclear","Recovery",0,0,0
+"AUS","Nuclear","Refining",0,0,0
+"AUS","Oil","Assembly",0,0,0
+"AUS","Oil","Components",0,0,0
+"AUS","Oil","Deployment",0,0,0
+"AUS","Oil","Extraction",0,0,0
+"AUS","Oil","Recovery",0,0,0
+"AUS","Oil","Refining",0,0,0
+"AUS","Solar","Assembly",19.7459523809524,19.7459523809524,0
+"AUS","Solar","Components",32.6849761904762,32.6849761904762,0
+"AUS","Solar","Deployment",26.1331963340892,26.1331963340892,0
+"AUS","Solar","Extraction",0,0,0
+"AUS","Solar","Recovery",0,0,0
+"AUS","Solar","Refining",20.8928571428571,20.8928571428571,0
+"AUS","Wind","Assembly",3.2,3.2,0
+"AUS","Wind","Components",0,0,0
+"AUS","Wind","Deployment",70.9125850340136,70.9125850340136,0
+"AUS","Wind","Extraction",0,0,0
+"AUS","Wind","Recovery",0,0,0
+"AUS","Wind","Refining",27.0654761904762,27.0654761904762,0
+"BRA","Batteries","Assembly",21.8002215608466,21.8002215608466,0
+"BRA","Batteries","Components",0,0,0
+"BRA","Batteries","Deployment",22.34,22.34,0
+"BRA","Batteries","Extraction",32.0793650793651,32.0793650793651,0
+"BRA","Batteries","Recovery",18.5333333333333,18.5333333333333,0
+"BRA","Batteries","Refining",5.95238095238095,5.95238095238095,0
+"BRA","Coal","Assembly",0,0,0
+"BRA","Coal","Components",0,0,0
+"BRA","Coal","Deployment",0,0,0
+"BRA","Coal","Extraction",10.75,10.75,0
+"BRA","Coal","Recovery",0,0,0
+"BRA","Coal","Refining",0,0,0
+"BRA","Electric Grid","Assembly",19.5428902116402,19.5428902116402,0
+"BRA","Electric Grid","Components",0,0,0
+"BRA","Electric Grid","Deployment",26.475,26.475,0
+"BRA","Electric Grid","Extraction",16.6,16.6,0
+"BRA","Electric Grid","Recovery",0,0,0
+"BRA","Electric Grid","Refining",36.9583333333333,36.9583333333333,0
+"BRA","Electric Vehicles","Assembly",46.3067680776014,46.3067680776014,0
+"BRA","Electric Vehicles","Components",28.641544973545,28.641544973545,0
+"BRA","Electric Vehicles","Deployment",0,0,0
+"BRA","Electric Vehicles","Extraction",32.0793650793651,32.0793650793651,0
+"BRA","Electric Vehicles","Recovery",0,0,0
+"BRA","Electric Vehicles","Refining",18.5515873015873,18.5515873015873,0
+"BRA","Gas","Assembly",0,0,0
+"BRA","Gas","Components",24.0366666666667,24.0366666666667,0
+"BRA","Gas","Deployment",10,10,0
+"BRA","Gas","Extraction",19.6688988095238,19.6688988095238,0
+"BRA","Gas","Recovery",0,0,0
+"BRA","Gas","Refining",0,0,0
+"BRA","Geothermal","Assembly",0,0,0
+"BRA","Geothermal","Components",0,0,0
+"BRA","Geothermal","Deployment",0,0,0
+"BRA","Geothermal","Extraction",0,0,0
+"BRA","Geothermal","Recovery",0,0,0
+"BRA","Geothermal","Refining",0,0,0
+"BRA","Green Hydrogen","Assembly",16.0416666666667,16.0416666666667,0
+"BRA","Green Hydrogen","Components",0,0,0
+"BRA","Green Hydrogen","Deployment",27.9714285714286,27.9714285714286,0
+"BRA","Green Hydrogen","Extraction",0,0,0
+"BRA","Green Hydrogen","Recovery",0,0,0
+"BRA","Green Hydrogen","Refining",0,0,0
+"BRA","Nuclear","Assembly",7.5234375,7.5234375,0
+"BRA","Nuclear","Components",0,0,0
+"BRA","Nuclear","Deployment",6.97916666666667,6.97916666666667,0
+"BRA","Nuclear","Extraction",27.1289682539683,27.1289682539683,0
+"BRA","Nuclear","Recovery",0,0,0
+"BRA","Nuclear","Refining",35.0952380952381,35.0952380952381,0
+"BRA","Oil","Assembly",13.3745238095238,13.3745238095238,0
+"BRA","Oil","Components",30.5067857142857,30.5067857142857,0
+"BRA","Oil","Deployment",0,0,0
+"BRA","Oil","Extraction",21.3839285714286,21.3839285714286,0
+"BRA","Oil","Recovery",0,0,0
+"BRA","Oil","Refining",15.9559523809524,15.9559523809524,0
+"BRA","Solar","Assembly",19.0571428571429,19.0571428571429,0
+"BRA","Solar","Components",21.4285714285714,21.4285714285714,0
+"BRA","Solar","Deployment",48.9288888888889,48.9288888888889,0
+"BRA","Solar","Extraction",0,0,0
+"BRA","Solar","Recovery",0,0,0
+"BRA","Solar","Refining",24.5039682539683,24.5039682539683,0
+"BRA","Wind","Assembly",28.2609126984127,28.2609126984127,0
+"BRA","Wind","Components",13.5416666666667,13.5416666666667,0
+"BRA","Wind","Deployment",35.5251234567901,35.5251234567901,0
+"BRA","Wind","Extraction",0,0,0
+"BRA","Wind","Recovery",0,0,0
+"BRA","Wind","Refining",11.8055555555556,11.8055555555556,0
+"CAN","Batteries","Assembly",50,50,0
+"CAN","Batteries","Components",30.534980952381,30.534980952381,0
+"CAN","Batteries","Deployment",17.6,17.6,0
+"CAN","Batteries","Extraction",50,50,0
+"CAN","Batteries","Recovery",0,0,0
+"CAN","Batteries","Refining",28.1174603174603,28.1174603174603,0
+"CAN","Coal","Assembly",0,0,0
+"CAN","Coal","Components",0,0,0
+"CAN","Coal","Deployment",0,0,0
+"CAN","Coal","Extraction",0,0,0
+"CAN","Coal","Recovery",0,0,0
+"CAN","Coal","Refining",0,0,0
+"CAN","Electric Grid","Assembly",21.010119047619,21.010119047619,0
+"CAN","Electric Grid","Components",0,0,0
+"CAN","Electric Grid","Deployment",26.1536111111111,26.1536111111111,0
+"CAN","Electric Grid","Extraction",43.8797619047619,43.8797619047619,0
+"CAN","Electric Grid","Recovery",0,0,0
+"CAN","Electric Grid","Refining",0,0,0
+"CAN","Electric Vehicles","Assembly",35.1225814150576,35.1225814150576,0
+"CAN","Electric Vehicles","Components",37.0053641975309,37.0053641975309,0
+"CAN","Electric Vehicles","Deployment",37.0275555555556,37.0275555555556,0
+"CAN","Electric Vehicles","Extraction",50,50,0
+"CAN","Electric Vehicles","Recovery",0,0,0
+"CAN","Electric Vehicles","Refining",17.6126984126984,17.6126984126984,0
+"CAN","Gas","Assembly",38.3519345238095,38.3519345238095,0
+"CAN","Gas","Components",32.1602380952381,32.1602380952381,0
+"CAN","Gas","Deployment",0,0,0
+"CAN","Gas","Extraction",18.2651821145125,18.2651821145125,0
+"CAN","Gas","Recovery",42.6296296296296,42.6296296296296,0
+"CAN","Gas","Refining",27.7857142857143,27.7857142857143,0
+"CAN","Geothermal","Assembly",0,0,0
+"CAN","Geothermal","Components",0,0,0
+"CAN","Geothermal","Deployment",16.6666666666667,16.6666666666667,0
+"CAN","Geothermal","Extraction",0,0,0
+"CAN","Geothermal","Recovery",0,0,0
+"CAN","Geothermal","Refining",0,0,0
+"CAN","Green Hydrogen","Assembly",7.77777777777778,7.77777777777778,0
+"CAN","Green Hydrogen","Components",0,0,0
+"CAN","Green Hydrogen","Deployment",26.75,26.75,0
+"CAN","Green Hydrogen","Extraction",0,0,0
+"CAN","Green Hydrogen","Recovery",0,0,0
+"CAN","Green Hydrogen","Refining",0,0,0
+"CAN","Nuclear","Assembly",34.8697916666667,34.8697916666667,0
+"CAN","Nuclear","Components",46.4334774925595,46.4334774925595,0
+"CAN","Nuclear","Deployment",36.3433641975309,36.3433641975309,0
+"CAN","Nuclear","Extraction",11.25,11.25,0
+"CAN","Nuclear","Recovery",0,0,0
+"CAN","Nuclear","Refining",0,0,0
+"CAN","Oil","Assembly",48.2179464285714,48.2179464285714,0
+"CAN","Oil","Components",34.1385119047619,34.1385119047619,0
+"CAN","Oil","Deployment",0,0,0
+"CAN","Oil","Extraction",16.5263073979592,16.5263073979592,0
+"CAN","Oil","Recovery",0,0,0
+"CAN","Oil","Refining",0,0,0
+"CAN","Solar","Assembly",5.68119047619047,5.68119047619047,0
+"CAN","Solar","Components",21.5146428571429,21.5146428571429,0
+"CAN","Solar","Deployment",21.25,21.25,0
+"CAN","Solar","Extraction",0,0,0
+"CAN","Solar","Recovery",0,0,0
+"CAN","Solar","Refining",18.75,18.75,0
+"CAN","Wind","Assembly",22.0793650793651,22.0793650793651,0
+"CAN","Wind","Components",29.6686507936508,29.6686507936508,0
+"CAN","Wind","Deployment",36.0277777777778,36.0277777777778,0
+"CAN","Wind","Extraction",10,10,0
+"CAN","Wind","Recovery",0,0,0
+"CAN","Wind","Refining",17.6126984126984,17.6126984126984,0
+"CHN","Batteries","Assembly",27.4920391156463,27.4920391156463,0
+"CHN","Batteries","Components",25.9541995464853,25.9541995464853,0
+"CHN","Batteries","Deployment",15.45,15.45,0
+"CHN","Batteries","Extraction",11.1964285714286,11.1964285714286,0
+"CHN","Batteries","Recovery",33.2586666666667,33.2586666666667,0
+"CHN","Batteries","Refining",22.2692063492063,22.2692063492063,0
+"CHN","Coal","Assembly",0,0,0
+"CHN","Coal","Components",0,0,0
+"CHN","Coal","Deployment",18,18,0
+"CHN","Coal","Extraction",27.3707482993197,27.3707482993197,0
+"CHN","Coal","Recovery",0,0,0
+"CHN","Coal","Refining",14.9069206349206,14.9069206349206,0
+"CHN","Electric Grid","Assembly",21.5612118921643,21.5612118921643,0
+"CHN","Electric Grid","Components",11.0933333333333,11.0933333333333,0
+"CHN","Electric Grid","Deployment",18.2888888888889,18.2888888888889,0
+"CHN","Electric Grid","Extraction",12.0514285714286,12.0514285714286,0
+"CHN","Electric Grid","Recovery",0,0,0
+"CHN","Electric Grid","Refining",29.7982857142857,29.7982857142857,0
+"CHN","Electric Vehicles","Assembly",25.8864795918367,25.8864795918367,0
+"CHN","Electric Vehicles","Components",11.7003174603175,11.7003174603175,0
+"CHN","Electric Vehicles","Deployment",38.4880952380952,38.4880952380952,0
+"CHN","Electric Vehicles","Extraction",6.19047619047619,6.19047619047619,0
+"CHN","Electric Vehicles","Recovery",0,0,0
+"CHN","Electric Vehicles","Refining",27.0595238095238,27.0595238095238,0
+"CHN","Gas","Assembly",0,0,0
+"CHN","Gas","Components",10.548,10.548,0
+"CHN","Gas","Deployment",1.66666666666667,1.66666666666667,0
+"CHN","Gas","Extraction",13.3860544217687,13.3860544217687,0
+"CHN","Gas","Recovery",0,0,0
+"CHN","Gas","Refining",0,0,0
+"CHN","Geothermal","Assembly",0,0,0
+"CHN","Geothermal","Components",0,0,0
+"CHN","Geothermal","Deployment",2.5,2.5,0
+"CHN","Geothermal","Extraction",0,0,0
+"CHN","Geothermal","Recovery",0,0,0
+"CHN","Geothermal","Refining",0,0,0
+"CHN","Green Hydrogen","Assembly",11.3207142857143,11.3207142857143,0
+"CHN","Green Hydrogen","Components",11.6517857142857,11.6517857142857,0
+"CHN","Green Hydrogen","Deployment",6.22222222222222,6.22222222222222,0
+"CHN","Green Hydrogen","Extraction",0,0,0
+"CHN","Green Hydrogen","Recovery",0,0,0
+"CHN","Green Hydrogen","Refining",0,0,0
+"CHN","Nuclear","Assembly",7.125,7.125,0
+"CHN","Nuclear","Components",15.6041666666667,15.6041666666667,0
+"CHN","Nuclear","Deployment",24.5111111111111,24.5111111111111,0
+"CHN","Nuclear","Extraction",0,0,0
+"CHN","Nuclear","Recovery",0,0,0
+"CHN","Nuclear","Refining",0,0,0
+"CHN","Oil","Assembly",0,0,0
+"CHN","Oil","Components",0,0,0
+"CHN","Oil","Deployment",7,7,0
+"CHN","Oil","Extraction",14.1734693877551,14.1734693877551,0
+"CHN","Oil","Recovery",0,0,0
+"CHN","Oil","Refining",28.9981428571429,28.9981428571429,0
+"CHN","Solar","Assembly",11.2144761904762,11.2144761904762,0
+"CHN","Solar","Components",21.4252244897959,21.4252244897959,0
+"CHN","Solar","Deployment",27.2290740740741,27.2290740740741,0
+"CHN","Solar","Extraction",0,0,0
+"CHN","Solar","Recovery",0,0,0
+"CHN","Solar","Refining",38.1042729591837,38.1042729591837,0
+"CHN","Wind","Assembly",18.9119455782313,18.9119455782313,0
+"CHN","Wind","Components",12.1428571428571,12.1428571428571,0
+"CHN","Wind","Deployment",22.1388888888889,22.1388888888889,0
+"CHN","Wind","Extraction",0,0,0
+"CHN","Wind","Recovery",0,0,0
+"CHN","Wind","Refining",7.14285714285714,7.14285714285714,0
+"DEU","Batteries","Assembly",33.9533960600907,36.5813648100907,2.62796875
+"DEU","Batteries","Components",37.9112006802721,37.9112006802721,0
+"DEU","Batteries","Deployment",37.01,37.01,0
+"DEU","Batteries","Extraction",39.0102040816327,39.0102040816327,0
+"DEU","Batteries","Recovery",23.1666666666667,23.1666666666667,0
+"DEU","Batteries","Refining",42.2500874635569,42.2500874635569,0
+"DEU","Coal","Assembly",0,0,0
+"DEU","Coal","Components",0,0,0
+"DEU","Coal","Deployment",0,0,0
+"DEU","Coal","Extraction",0,0,0
+"DEU","Coal","Recovery",0,0,0
+"DEU","Coal","Refining",0,0,0
+"DEU","Electric Grid","Assembly",28.9174107142857,28.9174107142857,0
+"DEU","Electric Grid","Components",0,0,0
+"DEU","Electric Grid","Deployment",25.8766666666667,25.8766666666667,0
+"DEU","Electric Grid","Extraction",0,0,0
+"DEU","Electric Grid","Recovery",0,0,0
+"DEU","Electric Grid","Refining",25.756875,29.9916964285714,4.2348214285714
+"DEU","Electric Vehicles","Assembly",20.0095238095238,20.0095238095238,0
+"DEU","Electric Vehicles","Components",12.6214965986395,12.6214965986395,0
+"DEU","Electric Vehicles","Deployment",56.7,56.7,0
+"DEU","Electric Vehicles","Extraction",14.5,14.5,0
+"DEU","Electric Vehicles","Recovery",29.1666666666667,29.1666666666667,0
+"DEU","Electric Vehicles","Refining",28.0357142857143,28.0357142857143,0
+"DEU","Gas","Assembly",0,0,0
+"DEU","Gas","Components",22.658125,22.658125,0
+"DEU","Gas","Deployment",18.0833333333333,18.0833333333333,0
+"DEU","Gas","Extraction",2.38095238095238,2.38095238095238,0
+"DEU","Gas","Recovery",41.2847222222222,41.2847222222222,0
+"DEU","Gas","Refining",0,0,0
+"DEU","Geothermal","Assembly",0,0,0
+"DEU","Geothermal","Components",0,0,0
+"DEU","Geothermal","Deployment",39.4222222222222,39.4222222222222,0
+"DEU","Geothermal","Extraction",25,25,0
+"DEU","Geothermal","Recovery",0,0,0
+"DEU","Geothermal","Refining",13.5,13.5,0
+"DEU","Green Hydrogen","Assembly",11.3891666666667,13.1544661458333,1.7652994791666
+"DEU","Green Hydrogen","Components",18.060582010582,18.060582010582,0
+"DEU","Green Hydrogen","Deployment",72.2644841269841,72.2644841269841,0
+"DEU","Green Hydrogen","Extraction",0,0,0
+"DEU","Green Hydrogen","Recovery",0,0,0
+"DEU","Green Hydrogen","Refining",0,0,0
+"DEU","Nuclear","Assembly",0,0,0
+"DEU","Nuclear","Components",0,0,0
+"DEU","Nuclear","Deployment",0,0,0
+"DEU","Nuclear","Extraction",0,0,0
+"DEU","Nuclear","Recovery",0,0,0
+"DEU","Nuclear","Refining",0,0,0
+"DEU","Oil","Assembly",0,0,0
+"DEU","Oil","Components",23.445,23.445,0
+"DEU","Oil","Deployment",3.33333333333333,3.33333333333333,0
+"DEU","Oil","Extraction",0,0,0
+"DEU","Oil","Recovery",0,0,0
+"DEU","Oil","Refining",16.6733333333333,16.6733333333333,0
+"DEU","Solar","Assembly",2.79904761904762,9.88290178571429,7.08385416666667
+"DEU","Solar","Components",9.4375,13.2135416666667,3.7760416666667
+"DEU","Solar","Deployment",28.3796296296296,28.3796296296296,0
+"DEU","Solar","Extraction",0,0,0
+"DEU","Solar","Recovery",41.2,41.2,0
+"DEU","Solar","Refining",30.2455357142857,30.2455357142857,0
+"DEU","Wind","Assembly",21.8245535714286,22.7403250558036,0.915771484375
+"DEU","Wind","Components",37.2451814058957,37.2451814058957,0
+"DEU","Wind","Deployment",65.6430555555555,65.6430555555555,0
+"DEU","Wind","Extraction",0,0,0
+"DEU","Wind","Recovery",0,0,0
+"DEU","Wind","Refining",7.25,7.25,0
+"FRA","Batteries","Assembly",41.2197530864198,42.6797357253086,1.4599826388888
+"FRA","Batteries","Components",50.5995421245421,50.5995421245421,0
+"FRA","Batteries","Deployment",23.5,23.5,0
+"FRA","Batteries","Extraction",47.2974404761905,47.2974404761905,0
+"FRA","Batteries","Recovery",41.832380952381,41.832380952381,0
+"FRA","Batteries","Refining",52.6589829099257,52.6589829099257,0
+"FRA","Coal","Assembly",0,0,0
+"FRA","Coal","Components",0,0,0
+"FRA","Coal","Deployment",0,0,0
+"FRA","Coal","Extraction",0,0,0
+"FRA","Coal","Recovery",0,0,0
+"FRA","Coal","Refining",0,0,0
+"FRA","Electric Grid","Assembly",22.3511904761905,22.3511904761905,0
+"FRA","Electric Grid","Components",0,0,0
+"FRA","Electric Grid","Deployment",21.96,21.96,0
+"FRA","Electric Grid","Extraction",0,0,0
+"FRA","Electric Grid","Recovery",0,0,0
+"FRA","Electric Grid","Refining",21.409375,25.6441964285714,4.2348214285714
+"FRA","Electric Vehicles","Assembly",30.808,30.808,0
+"FRA","Electric Vehicles","Components",24.0642941043084,24.0642941043084,0
+"FRA","Electric Vehicles","Deployment",56.7,56.7,0
+"FRA","Electric Vehicles","Extraction",34.55,34.55,0
+"FRA","Electric Vehicles","Recovery",29.1666666666667,29.1666666666667,0
+"FRA","Electric Vehicles","Refining",28.9595238095238,28.9595238095238,0
+"FRA","Gas","Assembly",0,0,0
+"FRA","Gas","Components",17.58,17.58,0
+"FRA","Gas","Deployment",0,9,9
+"FRA","Gas","Extraction",0,0,0
+"FRA","Gas","Recovery",41.2847222222222,41.2847222222222,0
+"FRA","Gas","Refining",0,0,0
+"FRA","Geothermal","Assembly",0,0,0
+"FRA","Geothermal","Components",0,0,0
+"FRA","Geothermal","Deployment",15.8333333333333,15.8333333333333,0
+"FRA","Geothermal","Extraction",27.0833333333333,27.0833333333333,0
+"FRA","Geothermal","Recovery",0,0,0
+"FRA","Geothermal","Refining",0,0,0
+"FRA","Green Hydrogen","Assembly",9.20733333333334,13.1105625,3.90322916666666
+"FRA","Green Hydrogen","Components",17.0742956349206,17.0742956349206,0
+"FRA","Green Hydrogen","Deployment",59.6463888888889,59.6463888888889,0
+"FRA","Green Hydrogen","Extraction",0,0,0
+"FRA","Green Hydrogen","Recovery",0,0,0
+"FRA","Green Hydrogen","Refining",0,0,0
+"FRA","Nuclear","Assembly",18.45703125,18.45703125,0
+"FRA","Nuclear","Components",18.45703125,18.45703125,0
+"FRA","Nuclear","Deployment",25.3472222222222,25.3472222222222,0
+"FRA","Nuclear","Extraction",0,0,0
+"FRA","Nuclear","Recovery",0,0,0
+"FRA","Nuclear","Refining",25.7174603174603,25.7174603174603,0
+"FRA","Oil","Assembly",0,0,0
+"FRA","Oil","Components",23.445,23.445,0
+"FRA","Oil","Deployment",7.77777777777778,7.77777777777778,0
+"FRA","Oil","Extraction",0,0,0
+"FRA","Oil","Recovery",0,0,0
+"FRA","Oil","Refining",11.1155555555556,11.1155555555556,0
+"FRA","Solar","Assembly",10.0980692918193,19.9503262362637,9.8522569444444
+"FRA","Solar","Components",45.5859317765568,55.0390567765568,9.453125
+"FRA","Solar","Deployment",38.5,38.5,0
+"FRA","Solar","Extraction",0,0,0
+"FRA","Solar","Recovery",41.2,41.2,0
+"FRA","Solar","Refining",18.75,18.75,0
+"FRA","Wind","Assembly",26.6666666666667,33.4729166666667,6.80625
+"FRA","Wind","Components",42.440293040293,42.440293040293,0
+"FRA","Wind","Deployment",76.96,76.96,0
+"FRA","Wind","Extraction",0,0,0
+"FRA","Wind","Recovery",0,0,0
+"FRA","Wind","Refining",28.9595238095238,28.9595238095238,0
+"GBR","Batteries","Assembly",37.7044043209877,37.7044043209877,0
+"GBR","Batteries","Components",24.8127671957672,24.8127671957672,0
+"GBR","Batteries","Deployment",42.0266666666667,42.0266666666667,0
+"GBR","Batteries","Extraction",0,0,0
+"GBR","Batteries","Recovery",0,0,0
+"GBR","Batteries","Refining",28.1632653061224,28.1632653061224,0
+"GBR","Coal","Assembly",0,0,0
+"GBR","Coal","Components",0,0,0
+"GBR","Coal","Deployment",0,0,0
+"GBR","Coal","Extraction",0,0,0
+"GBR","Coal","Recovery",0,0,0
+"GBR","Coal","Refining",0,0,0
+"GBR","Electric Grid","Assembly",29.2992176870748,29.2992176870748,0
+"GBR","Electric Grid","Components",24.5210952380952,24.5210952380952,0
+"GBR","Electric Grid","Deployment",24.5,24.5,0
+"GBR","Electric Grid","Extraction",0,0,0
+"GBR","Electric Grid","Recovery",0,0,0
+"GBR","Electric Grid","Refining",0,0,0
+"GBR","Electric Vehicles","Assembly",43.9028187279541,43.9028187279541,0
+"GBR","Electric Vehicles","Components",20.9590061728395,20.9590061728395,0
+"GBR","Electric Vehicles","Deployment",33.8333333333333,33.8333333333333,0
+"GBR","Electric Vehicles","Extraction",0,0,0
+"GBR","Electric Vehicles","Recovery",0,0,0
+"GBR","Electric Vehicles","Refining",13.5714285714286,13.5714285714286,0
+"GBR","Gas","Assembly",0,0,0
+"GBR","Gas","Components",4.01785714285714,4.01785714285714,0
+"GBR","Gas","Deployment",0,0,0
+"GBR","Gas","Extraction",10.1333333333333,10.1333333333333,0
+"GBR","Gas","Recovery",33,33,0
+"GBR","Gas","Refining",0,0,0
+"GBR","Geothermal","Assembly",0,0,0
+"GBR","Geothermal","Components",0,0,0
+"GBR","Geothermal","Deployment",0,0,0
+"GBR","Geothermal","Extraction",0,0,0
+"GBR","Geothermal","Recovery",0,0,0
+"GBR","Geothermal","Refining",0,0,0
+"GBR","Green Hydrogen","Assembly",0,0,0
+"GBR","Green Hydrogen","Components",7.23333333333333,7.23333333333333,0
+"GBR","Green Hydrogen","Deployment",14.1583333333333,14.1583333333333,0
+"GBR","Green Hydrogen","Extraction",0,0,0
+"GBR","Green Hydrogen","Recovery",0,0,0
+"GBR","Green Hydrogen","Refining",0,0,0
+"GBR","Nuclear","Assembly",27.2065263605442,27.2065263605442,0
+"GBR","Nuclear","Components",27.2065263605442,27.2065263605442,0
+"GBR","Nuclear","Deployment",50.8083333333333,50.8083333333333,0
+"GBR","Nuclear","Extraction",0,0,0
+"GBR","Nuclear","Recovery",0,0,0
+"GBR","Nuclear","Refining",19.5833333333333,19.5833333333333,0
+"GBR","Oil","Assembly",0,0,0
+"GBR","Oil","Components",0,0,0
+"GBR","Oil","Deployment",8.88888888888889,8.88888888888889,0
+"GBR","Oil","Extraction",10.1333333333333,10.1333333333333,0
+"GBR","Oil","Recovery",0,0,0
+"GBR","Oil","Refining",11.1155555555556,11.1155555555556,0
+"GBR","Solar","Assembly",0,0,0
+"GBR","Solar","Components",11.25,11.25,0
+"GBR","Solar","Deployment",49.4067361111111,49.4067361111111,0
+"GBR","Solar","Extraction",0,0,0
+"GBR","Solar","Recovery",0,0,0
+"GBR","Solar","Refining",0,0,0
+"GBR","Wind","Assembly",20.9888571428571,20.9888571428571,0
+"GBR","Wind","Components",24.3099562872024,24.3099562872024,0
+"GBR","Wind","Deployment",47.9375,47.9375,0
+"GBR","Wind","Extraction",0,0,0
+"GBR","Wind","Recovery",0,0,0
+"GBR","Wind","Refining",13.5714285714286,13.5714285714286,0
+"IDN","Batteries","Assembly",19.9347619047619,19.9347619047619,0
+"IDN","Batteries","Components",16.2183673469388,16.2183673469388,0
+"IDN","Batteries","Deployment",7.94861111111111,7.94861111111111,0
+"IDN","Batteries","Extraction",0,0,0
+"IDN","Batteries","Recovery",4.175,4.175,0
+"IDN","Batteries","Refining",9.81904761904762,9.81904761904762,0
+"IDN","Coal","Assembly",0,0,0
+"IDN","Coal","Components",0,0,0
+"IDN","Coal","Deployment",18,18,0
+"IDN","Coal","Extraction",0,0,0
+"IDN","Coal","Recovery",0,0,0
+"IDN","Coal","Refining",0,0,0
+"IDN","Electric Grid","Assembly",6.35428571428571,6.35428571428571,0
+"IDN","Electric Grid","Components",0,0,0
+"IDN","Electric Grid","Deployment",0,0,0
+"IDN","Electric Grid","Extraction",0,0,0
+"IDN","Electric Grid","Recovery",0,0,0
+"IDN","Electric Grid","Refining",0,0,0
+"IDN","Electric Vehicles","Assembly",10.4761904761905,10.4761904761905,0
+"IDN","Electric Vehicles","Components",9.18428571428571,9.18428571428571,0
+"IDN","Electric Vehicles","Deployment",22.5,22.5,0
+"IDN","Electric Vehicles","Extraction",0,0,0
+"IDN","Electric Vehicles","Recovery",0,0,0
+"IDN","Electric Vehicles","Refining",16.0714285714286,16.0714285714286,0
+"IDN","Gas","Assembly",0,0,0
+"IDN","Gas","Components",0,0,0
+"IDN","Gas","Deployment",0,0,0
+"IDN","Gas","Extraction",18.4552154195011,18.4552154195011,0
+"IDN","Gas","Recovery",0,0,0
+"IDN","Gas","Refining",0,0,0
+"IDN","Geothermal","Assembly",0,0,0
+"IDN","Geothermal","Components",0,0,0
+"IDN","Geothermal","Deployment",27.5694444444444,27.5694444444444,0
+"IDN","Geothermal","Extraction",20.8333333333333,20.8333333333333,0
+"IDN","Geothermal","Recovery",0,0,0
+"IDN","Geothermal","Refining",0,0,0
+"IDN","Green Hydrogen","Assembly",0,0,0
+"IDN","Green Hydrogen","Components",0,0,0
+"IDN","Green Hydrogen","Deployment",0,0,0
+"IDN","Green Hydrogen","Extraction",0,0,0
+"IDN","Green Hydrogen","Recovery",0,0,0
+"IDN","Green Hydrogen","Refining",0,0,0
+"IDN","Nuclear","Assembly",0,0,0
+"IDN","Nuclear","Components",0,0,0
+"IDN","Nuclear","Deployment",0,0,0
+"IDN","Nuclear","Extraction",0,0,0
+"IDN","Nuclear","Recovery",0,0,0
+"IDN","Nuclear","Refining",0,0,0
+"IDN","Oil","Assembly",0,0,0
+"IDN","Oil","Components",0,0,0
+"IDN","Oil","Deployment",4.99074074074074,4.99074074074074,0
+"IDN","Oil","Extraction",19.5408163265306,19.5408163265306,0
+"IDN","Oil","Recovery",0,0,0
+"IDN","Oil","Refining",24.1999126984127,24.1999126984127,0
+"IDN","Solar","Assembly",7.77142857142857,7.77142857142857,0
+"IDN","Solar","Components",7.61904761904762,7.61904761904762,0
+"IDN","Solar","Deployment",23.4222222222222,23.4222222222222,0
+"IDN","Solar","Extraction",0,0,0
+"IDN","Solar","Recovery",0,0,0
+"IDN","Solar","Refining",0,0,0
+"IDN","Wind","Assembly",0,0,0
+"IDN","Wind","Components",0,0,0
+"IDN","Wind","Deployment",13.75,13.75,0
+"IDN","Wind","Extraction",0,0,0
+"IDN","Wind","Recovery",0,0,0
+"IDN","Wind","Refining",0,0,0
+"IND","Batteries","Assembly",52.2133616402116,52.2133616402116,0
+"IND","Batteries","Components",13.4517975,13.4517975,0
+"IND","Batteries","Deployment",37.4018518518518,37.4018518518518,0
+"IND","Batteries","Extraction",21.247619047619,21.247619047619,0
+"IND","Batteries","Recovery",36.4675,36.4675,0
+"IND","Batteries","Refining",39.7761904761905,39.7761904761905,0
+"IND","Coal","Assembly",0,0,0
+"IND","Coal","Components",0,0,0
+"IND","Coal","Deployment",0,0,0
+"IND","Coal","Extraction",8.33333333333333,8.33333333333333,0
+"IND","Coal","Recovery",0,0,0
+"IND","Coal","Refining",24.645,24.645,0
+"IND","Electric Grid","Assembly",24.3939393939394,24.3939393939394,0
+"IND","Electric Grid","Components",18.5272727272727,18.5272727272727,0
+"IND","Electric Grid","Deployment",16.0027777777778,16.0027777777778,0
+"IND","Electric Grid","Extraction",0,0,0
+"IND","Electric Grid","Recovery",0,0,0
+"IND","Electric Grid","Refining",39.2013257575758,39.2013257575758,0
+"IND","Electric Vehicles","Assembly",59.0040462018141,59.0040462018141,0
+"IND","Electric Vehicles","Components",38.2746158730159,38.2746158730159,0
+"IND","Electric Vehicles","Deployment",30.8333333333333,30.8333333333333,0
+"IND","Electric Vehicles","Extraction",21.247619047619,21.247619047619,0
+"IND","Electric Vehicles","Recovery",26.25,26.25,0
+"IND","Electric Vehicles","Refining",25.5649673091459,25.5649673091459,0
+"IND","Gas","Assembly",0,0,0
+"IND","Gas","Components",17.58,17.58,0
+"IND","Gas","Deployment",0,0,0
+"IND","Gas","Extraction",15,15,0
+"IND","Gas","Recovery",0,0,0
+"IND","Gas","Refining",0,0,0
+"IND","Geothermal","Assembly",0,0,0
+"IND","Geothermal","Components",0,0,0
+"IND","Geothermal","Deployment",0,0,0
+"IND","Geothermal","Extraction",0,0,0
+"IND","Geothermal","Recovery",0,0,0
+"IND","Geothermal","Refining",0,0,0
+"IND","Green Hydrogen","Assembly",24.9444,24.9444,0
+"IND","Green Hydrogen","Components",22.971,22.971,0
+"IND","Green Hydrogen","Deployment",26.3333333333333,26.3333333333333,0
+"IND","Green Hydrogen","Extraction",0,0,0
+"IND","Green Hydrogen","Recovery",0,0,0
+"IND","Green Hydrogen","Refining",0,0,0
+"IND","Nuclear","Assembly",33.6989795918367,33.6989795918367,0
+"IND","Nuclear","Components",24.2920918367347,24.2920918367347,0
+"IND","Nuclear","Deployment",40,40,0
+"IND","Nuclear","Extraction",5.45634920634921,5.45634920634921,0
+"IND","Nuclear","Recovery",0,0,0
+"IND","Nuclear","Refining",0,0,0
+"IND","Oil","Assembly",0,0,0
+"IND","Oil","Components",23.445,23.445,0
+"IND","Oil","Deployment",5.35802469135803,5.35802469135803,0
+"IND","Oil","Extraction",15,15,0
+"IND","Oil","Recovery",0,0,0
+"IND","Oil","Refining",11.4860740740741,11.4860740740741,0
+"IND","Solar","Assembly",69.0772578088578,69.0772578088578,0
+"IND","Solar","Components",67.2934806526806,67.2934806526806,0
+"IND","Solar","Deployment",40.5234066358025,40.5234066358025,0
+"IND","Solar","Extraction",0,0,0
+"IND","Solar","Recovery",0,0,0
+"IND","Solar","Refining",15.8974358974359,15.8974358974359,0
+"IND","Wind","Assembly",9.27878787878788,9.27878787878788,0
+"IND","Wind","Components",53.7301948051948,53.7301948051948,0
+"IND","Wind","Deployment",34.3142361111111,34.3142361111111,0
+"IND","Wind","Extraction",0,0,0
+"IND","Wind","Recovery",0,0,0
+"IND","Wind","Refining",24.7512093726379,24.7512093726379,0
+"ITA","Batteries","Assembly",24.2316371882086,27.7355955215419,3.5039583333333
+"ITA","Batteries","Components",25.4483979591837,25.4483979591837,0
+"ITA","Batteries","Deployment",39.3791111111111,39.3791111111111,0
+"ITA","Batteries","Extraction",0,0,0
+"ITA","Batteries","Recovery",23.1666666666667,23.1666666666667,0
+"ITA","Batteries","Refining",18.0357142857143,18.0357142857143,0
+"ITA","Coal","Assembly",0,0,0
+"ITA","Coal","Components",0,0,0
+"ITA","Coal","Deployment",0,0,0
+"ITA","Coal","Extraction",0,0,0
+"ITA","Coal","Recovery",0,0,0
+"ITA","Coal","Refining",0,0,0
+"ITA","Electric Grid","Assembly",34.6303146258503,34.6303146258503,0
+"ITA","Electric Grid","Components",15.6,15.6,0
+"ITA","Electric Grid","Deployment",18.2888888888889,18.2888888888889,0
+"ITA","Electric Grid","Extraction",0,0,0
+"ITA","Electric Grid","Recovery",0,0,0
+"ITA","Electric Grid","Refining",14.2729166666667,21.1741071428571,6.9011904761904
+"ITA","Electric Vehicles","Assembly",31.8735634920635,31.8735634920635,0
+"ITA","Electric Vehicles","Components",14.017306122449,14.017306122449,0
+"ITA","Electric Vehicles","Deployment",50.9444444444444,50.9444444444444,0
+"ITA","Electric Vehicles","Extraction",0,0,0
+"ITA","Electric Vehicles","Recovery",29.1666666666667,29.1666666666667,0
+"ITA","Electric Vehicles","Refining",0,0,0
+"ITA","Gas","Assembly",3.7202380952381,3.7202380952381,0
+"ITA","Gas","Components",34.6014285714286,34.6014285714286,0
+"ITA","Gas","Deployment",22.5,22.5,0
+"ITA","Gas","Extraction",0,0,0
+"ITA","Gas","Recovery",41.2847222222222,41.2847222222222,0
+"ITA","Gas","Refining",0,0,0
+"ITA","Geothermal","Assembly",0,0,0
+"ITA","Geothermal","Components",0,0,0
+"ITA","Geothermal","Deployment",5.83333333333333,5.83333333333333,0
+"ITA","Geothermal","Extraction",0,0,0
+"ITA","Geothermal","Recovery",0,0,0
+"ITA","Geothermal","Refining",0,0,0
+"ITA","Green Hydrogen","Assembly",16.9949208333333,20.89815,3.9032291666667
+"ITA","Green Hydrogen","Components",9.01214285714286,9.01214285714286,0
+"ITA","Green Hydrogen","Deployment",60.3597222222222,60.3597222222222,0
+"ITA","Green Hydrogen","Extraction",0,0,0
+"ITA","Green Hydrogen","Recovery",0,0,0
+"ITA","Green Hydrogen","Refining",0,0,0
+"ITA","Nuclear","Assembly",0,0,0
+"ITA","Nuclear","Components",0,0,0
+"ITA","Nuclear","Deployment",0,0,0
+"ITA","Nuclear","Extraction",0,0,0
+"ITA","Nuclear","Recovery",0,0,0
+"ITA","Nuclear","Refining",0,0,0
+"ITA","Oil","Assembly",0,0,0
+"ITA","Oil","Components",23.9978571428571,23.9978571428571,0
+"ITA","Oil","Deployment",7.77777777777778,7.77777777777778,0
+"ITA","Oil","Extraction",0,0,0
+"ITA","Oil","Recovery",0,0,0
+"ITA","Oil","Refining",16.6142222222222,16.6142222222222,0
+"ITA","Solar","Assembly",10.3972341269841,20.2494910714286,9.8522569444445
+"ITA","Solar","Components",49.298428968254,58.751553968254,9.453125
+"ITA","Solar","Deployment",44.2131944444444,44.2131944444444,0
+"ITA","Solar","Extraction",0,0,0
+"ITA","Solar","Recovery",41.2,41.2,0
+"ITA","Solar","Refining",12.5,12.5,0
+"ITA","Wind","Assembly",0,3.78125,3.78125
+"ITA","Wind","Components",32.2262457482993,32.2262457482993,0
+"ITA","Wind","Deployment",69.375,69.375,0
+"ITA","Wind","Extraction",0,0,0
+"ITA","Wind","Recovery",0,0,0
+"ITA","Wind","Refining",0,0,0
+"JPN","Batteries","Assembly",9.08220238095238,9.08220238095238,0
+"JPN","Batteries","Components",13.1585119047619,13.1585119047619,0
+"JPN","Batteries","Deployment",29.083024691358,29.083024691358,0
+"JPN","Batteries","Extraction",26.8904320987654,26.8904320987654,0
+"JPN","Batteries","Recovery",25.8850793650794,25.8850793650794,0
+"JPN","Batteries","Refining",55.3380521262003,55.3380521262003,0
+"JPN","Coal","Assembly",0,0,0
+"JPN","Coal","Components",0,0,0
+"JPN","Coal","Deployment",0,0,0
+"JPN","Coal","Extraction",9.1820987654321,9.1820987654321,0
+"JPN","Coal","Recovery",0,0,0
+"JPN","Coal","Refining",0,0,0
+"JPN","Electric Grid","Assembly",3.17142857142857,3.17142857142857,0
+"JPN","Electric Grid","Components",3.97619047619048,3.97619047619048,0
+"JPN","Electric Grid","Deployment",37.6857076719577,37.6857076719577,0
+"JPN","Electric Grid","Extraction",23.2962962962963,23.2962962962963,0
+"JPN","Electric Grid","Recovery",0,0,0
+"JPN","Electric Grid","Refining",0,0,0
+"JPN","Electric Vehicles","Assembly",37.3354761904762,37.3354761904762,0
+"JPN","Electric Vehicles","Components",9.52888888888889,9.52888888888889,0
+"JPN","Electric Vehicles","Deployment",34.72,34.72,0
+"JPN","Electric Vehicles","Extraction",26.8904320987654,26.8904320987654,0
+"JPN","Electric Vehicles","Recovery",12.9305555555556,12.9305555555556,0
+"JPN","Electric Vehicles","Refining",37.2833333333333,37.2833333333333,0
+"JPN","Gas","Assembly",3.7202380952381,3.7202380952381,0
+"JPN","Gas","Components",4.28571428571428,4.28571428571428,0
+"JPN","Gas","Deployment",10.6481481481481,10.6481481481481,0
+"JPN","Gas","Extraction",23.2831790123457,23.2831790123457,0
+"JPN","Gas","Recovery",8.3125,8.3125,0
+"JPN","Gas","Refining",32.3001543209877,32.3001543209877,0
+"JPN","Geothermal","Assembly",0,0,0
+"JPN","Geothermal","Components",3.75,3.75,0
+"JPN","Geothermal","Deployment",16.1111111111111,16.1111111111111,0
+"JPN","Geothermal","Extraction",23.9583333333333,23.9583333333333,0
+"JPN","Geothermal","Recovery",0,0,0
+"JPN","Geothermal","Refining",0,0,0
+"JPN","Green Hydrogen","Assembly",38.4398453817178,38.4398453817178,0
+"JPN","Green Hydrogen","Components",32.3591514795219,32.3591514795219,0
+"JPN","Green Hydrogen","Deployment",50.4832818930041,50.4832818930041,0
+"JPN","Green Hydrogen","Extraction",0,0,0
+"JPN","Green Hydrogen","Recovery",0,0,0
+"JPN","Green Hydrogen","Refining",0,0,0
+"JPN","Nuclear","Assembly",11.9047619047619,11.9047619047619,0
+"JPN","Nuclear","Components",7.93650793650794,7.93650793650794,0
+"JPN","Nuclear","Deployment",24.4675925925926,24.4675925925926,0
+"JPN","Nuclear","Extraction",0,0,0
+"JPN","Nuclear","Recovery",40.8680555555556,40.8680555555556,0
+"JPN","Nuclear","Refining",18.192784992785,18.192784992785,0
+"JPN","Oil","Assembly",0,0,0
+"JPN","Oil","Components",0,0,0
+"JPN","Oil","Deployment",3.33333333333333,3.33333333333333,0
+"JPN","Oil","Extraction",25.5787037037037,25.5787037037037,0
+"JPN","Oil","Recovery",0,0,0
+"JPN","Oil","Refining",11.1155555555556,11.1155555555556,0
+"JPN","Solar","Assembly",13.6323058704963,13.6323058704963,0
+"JPN","Solar","Components",8.67723456790123,8.67723456790123,0
+"JPN","Solar","Deployment",6.18055555555555,6.18055555555555,0
+"JPN","Solar","Extraction",0,0,0
+"JPN","Solar","Recovery",0,0,0
+"JPN","Solar","Refining",0,0,0
+"JPN","Wind","Assembly",26.1700470311581,26.1700470311581,0
+"JPN","Wind","Components",25.2501175778954,25.2501175778954,0
+"JPN","Wind","Deployment",46.6666666666667,46.6666666666667,0
+"JPN","Wind","Extraction",22.2993827160494,22.2993827160494,0
+"JPN","Wind","Recovery",0,0,0
+"JPN","Wind","Refining",34.6777777777778,34.6777777777778,0
+"KOR","Batteries","Assembly",40.2641447625346,40.2641447625346,0
+"KOR","Batteries","Components",39.846832010582,39.846832010582,0
+"KOR","Batteries","Deployment",10.9666666666667,10.9666666666667,0
+"KOR","Batteries","Extraction",34.7435185185185,34.7435185185185,0
+"KOR","Batteries","Recovery",43.3071428571429,43.3071428571429,0
+"KOR","Batteries","Refining",33.1753333333333,33.1753333333333,0
+"KOR","Coal","Assembly",0,0,0
+"KOR","Coal","Components",0,0,0
+"KOR","Coal","Deployment",0,0,0
+"KOR","Coal","Extraction",0,0,0
+"KOR","Coal","Recovery",0,0,0
+"KOR","Coal","Refining",0,0,0
+"KOR","Electric Grid","Assembly",33.0137235449735,33.0137235449735,0
+"KOR","Electric Grid","Components",15.6,15.6,0
+"KOR","Electric Grid","Deployment",25.8391666666667,25.8391666666667,0
+"KOR","Electric Grid","Extraction",0,0,0
+"KOR","Electric Grid","Recovery",0,0,0
+"KOR","Electric Grid","Refining",0,0,0
+"KOR","Electric Vehicles","Assembly",31.9767573696145,31.9767573696145,0
+"KOR","Electric Vehicles","Components",25.1066530612245,25.1066530612245,0
+"KOR","Electric Vehicles","Deployment",33.7166666666667,33.7166666666667,0
+"KOR","Electric Vehicles","Extraction",34.7435185185185,34.7435185185185,0
+"KOR","Electric Vehicles","Recovery",35,35,0
+"KOR","Electric Vehicles","Refining",40.9634920634921,40.9634920634921,0
+"KOR","Gas","Assembly",20.162037037037,20.162037037037,0
+"KOR","Gas","Components",0,0,0
+"KOR","Gas","Deployment",0,0,0
+"KOR","Gas","Extraction",11.6071428571429,22.9910714285714,11.3839285714285
+"KOR","Gas","Recovery",0,0,0
+"KOR","Gas","Refining",9.28571428571429,9.28571428571429,0
+"KOR","Geothermal","Assembly",0,0,0
+"KOR","Geothermal","Components",0,0,0
+"KOR","Geothermal","Deployment",0,0,0
+"KOR","Geothermal","Extraction",0,0,0
+"KOR","Geothermal","Recovery",0,0,0
+"KOR","Geothermal","Refining",0,0,0
+"KOR","Green Hydrogen","Assembly",0,0,0
+"KOR","Green Hydrogen","Components",15.8936507936508,15.8936507936508,0
+"KOR","Green Hydrogen","Deployment",45.366911300505,45.366911300505,0
+"KOR","Green Hydrogen","Extraction",0,0,0
+"KOR","Green Hydrogen","Recovery",0,0,0
+"KOR","Green Hydrogen","Refining",0,0,0
+"KOR","Nuclear","Assembly",33.2380217519106,33.2380217519106,0
+"KOR","Nuclear","Components",30.1508487654321,30.1508487654321,0
+"KOR","Nuclear","Deployment",20.3571428571429,20.3571428571429,0
+"KOR","Nuclear","Extraction",0,0,0
+"KOR","Nuclear","Recovery",18.5763888888889,18.5763888888889,0
+"KOR","Nuclear","Refining",0,0,0
+"KOR","Oil","Assembly",15.0069444444444,15.0069444444444,0
+"KOR","Oil","Components",0,0,0
+"KOR","Oil","Deployment",7.77777777777778,7.77777777777778,0
+"KOR","Oil","Extraction",0,12.0535714285714,12.0535714285714
+"KOR","Oil","Recovery",0,0,0
+"KOR","Oil","Refining",16.6733333333333,16.6733333333333,0
+"KOR","Solar","Assembly",8.85,8.85,0
+"KOR","Solar","Components",9.04285714285714,9.04285714285714,0
+"KOR","Solar","Deployment",23.3319304152637,23.3319304152637,0
+"KOR","Solar","Extraction",0,0,0
+"KOR","Solar","Recovery",0,0,0
+"KOR","Solar","Refining",0,0,0
+"KOR","Wind","Assembly",3.625,3.625,0
+"KOR","Wind","Components",20.0546461640212,20.0546461640212,0
+"KOR","Wind","Deployment",41.5435606060606,45.8664772727273,4.3229166666667
+"KOR","Wind","Extraction",0,0,0
+"KOR","Wind","Recovery",0,0,0
+"KOR","Wind","Refining",16.0111111111111,16.0111111111111,0
+"MEX","Batteries","Assembly",0,0,0
+"MEX","Batteries","Components",0,0,0
+"MEX","Batteries","Deployment",0,0,0
+"MEX","Batteries","Extraction",15.3125,15.3125,0
+"MEX","Batteries","Recovery",0,0,0
+"MEX","Batteries","Refining",6.25,6.25,0
+"MEX","Coal","Assembly",0,0,0
+"MEX","Coal","Components",0,0,0
+"MEX","Coal","Deployment",0,0,0
+"MEX","Coal","Extraction",0,0,0
+"MEX","Coal","Recovery",0,0,0
+"MEX","Coal","Refining",0,0,0
+"MEX","Electric Grid","Assembly",31.3810714285714,31.3810714285714,0
+"MEX","Electric Grid","Components",0,0,0
+"MEX","Electric Grid","Deployment",17.6,17.6,0
+"MEX","Electric Grid","Extraction",0,0,0
+"MEX","Electric Grid","Recovery",0,0,0
+"MEX","Electric Grid","Refining",0,0,0
+"MEX","Electric Vehicles","Assembly",12.5357142857143,31.8214285714286,19.2857142857143
+"MEX","Electric Vehicles","Components",12.8365714285714,26.0022857142857,13.1657142857143
+"MEX","Electric Vehicles","Deployment",13.3333333333333,13.3333333333333,0
+"MEX","Electric Vehicles","Extraction",15.3125,15.3125,0
+"MEX","Electric Vehicles","Recovery",0,0,0
+"MEX","Electric Vehicles","Refining",0,0,0
+"MEX","Gas","Assembly",0,0,0
+"MEX","Gas","Components",17.58,17.58,0
+"MEX","Gas","Deployment",10,10,0
+"MEX","Gas","Extraction",16.4434523809524,16.4434523809524,0
+"MEX","Gas","Recovery",0,0,0
+"MEX","Gas","Refining",0,0,0
+"MEX","Geothermal","Assembly",0,0,0
+"MEX","Geothermal","Components",0,0,0
+"MEX","Geothermal","Deployment",28.2638888888889,28.2638888888889,0
+"MEX","Geothermal","Extraction",20.8333333333333,20.8333333333333,0
+"MEX","Geothermal","Recovery",0,0,0
+"MEX","Geothermal","Refining",0,0,0
+"MEX","Green Hydrogen","Assembly",0,0,0
+"MEX","Green Hydrogen","Components",0,0,0
+"MEX","Green Hydrogen","Deployment",0,0,0
+"MEX","Green Hydrogen","Extraction",0,0,0
+"MEX","Green Hydrogen","Recovery",0,0,0
+"MEX","Green Hydrogen","Refining",0,0,0
+"MEX","Nuclear","Assembly",0,0,0
+"MEX","Nuclear","Components",0,0,0
+"MEX","Nuclear","Deployment",7.80208333333333,7.80208333333333,0
+"MEX","Nuclear","Extraction",0,0,0
+"MEX","Nuclear","Recovery",0,0,0
+"MEX","Nuclear","Refining",0,0,0
+"MEX","Oil","Assembly",0,0,0
+"MEX","Oil","Components",23.445,23.445,0
+"MEX","Oil","Deployment",0,0,0
+"MEX","Oil","Extraction",17.4107142857143,17.4107142857143,0
+"MEX","Oil","Recovery",0,0,0
+"MEX","Oil","Refining",15.9559523809524,15.9559523809524,0
+"MEX","Solar","Assembly",0,0,0
+"MEX","Solar","Components",0,0,0
+"MEX","Solar","Deployment",42.4258333333333,42.4258333333333,0
+"MEX","Solar","Extraction",0,0,0
+"MEX","Solar","Recovery",0,0,0
+"MEX","Solar","Refining",0,0,0
+"MEX","Wind","Assembly",0,0,0
+"MEX","Wind","Components",0,0,0
+"MEX","Wind","Deployment",21.1458333333333,21.1458333333333,0
+"MEX","Wind","Extraction",0,0,0
+"MEX","Wind","Recovery",0,0,0
+"MEX","Wind","Refining",0,0,0
+"RUS","Batteries","Assembly",8.72357142857143,8.72357142857143,0
+"RUS","Batteries","Components",8.51464285714286,8.51464285714286,0
+"RUS","Batteries","Deployment",0,0,0
+"RUS","Batteries","Extraction",14.7321428571429,14.7321428571429,0
+"RUS","Batteries","Recovery",0,0,0
+"RUS","Batteries","Refining",15.46875,15.46875,0
+"RUS","Coal","Assembly",0,0,0
+"RUS","Coal","Components",18.75,18.75,0
+"RUS","Coal","Deployment",0,0,0
+"RUS","Coal","Extraction",0,0,0
+"RUS","Coal","Recovery",0,0,0
+"RUS","Coal","Refining",0,0,0
+"RUS","Electric Grid","Assembly",35.1645833333333,35.1645833333333,0
+"RUS","Electric Grid","Components",16.0128571428571,16.0128571428571,0
+"RUS","Electric Grid","Deployment",0,0,0
+"RUS","Electric Grid","Extraction",11.8928571428571,11.8928571428571,0
+"RUS","Electric Grid","Recovery",0,0,0
+"RUS","Electric Grid","Refining",0,0,0
+"RUS","Electric Vehicles","Assembly",3.61904761904762,3.61904761904762,0
+"RUS","Electric Vehicles","Components",16.937380952381,16.937380952381,0
+"RUS","Electric Vehicles","Deployment",0,0,0
+"RUS","Electric Vehicles","Extraction",14.7321428571429,14.7321428571429,0
+"RUS","Electric Vehicles","Recovery",0,0,0
+"RUS","Electric Vehicles","Refining",0,0,0
+"RUS","Gas","Assembly",0,0,0
+"RUS","Gas","Components",41.2942857142857,41.2942857142857,0
+"RUS","Gas","Deployment",10,10,0
+"RUS","Gas","Extraction",3.03571428571428,3.03571428571428,0
+"RUS","Gas","Recovery",0,0,0
+"RUS","Gas","Refining",0,0,0
+"RUS","Geothermal","Assembly",0,0,0
+"RUS","Geothermal","Components",0,0,0
+"RUS","Geothermal","Deployment",0,0,0
+"RUS","Geothermal","Extraction",0,0,0
+"RUS","Geothermal","Recovery",0,0,0
+"RUS","Geothermal","Refining",0,0,0
+"RUS","Green Hydrogen","Assembly",0,0,0
+"RUS","Green Hydrogen","Components",0,0,0
+"RUS","Green Hydrogen","Deployment",0,0,0
+"RUS","Green Hydrogen","Extraction",0,0,0
+"RUS","Green Hydrogen","Recovery",0,0,0
+"RUS","Green Hydrogen","Refining",0,0,0
+"RUS","Nuclear","Assembly",37.2066326530612,37.2066326530612,0
+"RUS","Nuclear","Components",39.359056122449,39.359056122449,0
+"RUS","Nuclear","Deployment",17.5,17.5,0
+"RUS","Nuclear","Extraction",21.875,21.875,0
+"RUS","Nuclear","Recovery",6.66666666666667,6.66666666666667,0
+"RUS","Nuclear","Refining",26.7857142857143,26.7857142857143,0
+"RUS","Oil","Assembly",0,0,0
+"RUS","Oil","Components",34.6021428571429,34.6021428571429,0
+"RUS","Oil","Deployment",0,0,0
+"RUS","Oil","Extraction",3.21428571428571,3.21428571428571,0
+"RUS","Oil","Recovery",0,0,0
+"RUS","Oil","Refining",4.90952380952381,4.90952380952381,0
+"RUS","Solar","Assembly",14.9037037037037,14.9037037037037,0
+"RUS","Solar","Components",19.916049382716,19.916049382716,0
+"RUS","Solar","Deployment",10.7142857142857,10.7142857142857,0
+"RUS","Solar","Extraction",0,0,0
+"RUS","Solar","Recovery",0,0,0
+"RUS","Solar","Refining",0,0,0
+"RUS","Wind","Assembly",23.7037037037037,23.7037037037037,0
+"RUS","Wind","Components",23.2098765432099,23.2098765432099,0
+"RUS","Wind","Deployment",12.8571428571429,12.8571428571429,0
+"RUS","Wind","Extraction",0,0,0
+"RUS","Wind","Recovery",0,0,0
+"RUS","Wind","Refining",0,0,0
+"SAU","Batteries","Assembly",3.96428571428572,3.96428571428572,0
+"SAU","Batteries","Components",0,0,0
+"SAU","Batteries","Deployment",13.0733333333333,13.0733333333333,0
+"SAU","Batteries","Extraction",13.3333333333333,13.3333333333333,0
+"SAU","Batteries","Recovery",0,0,0
+"SAU","Batteries","Refining",0,0,0
+"SAU","Coal","Assembly",0,0,0
+"SAU","Coal","Components",0,0,0
+"SAU","Coal","Deployment",0,0,0
+"SAU","Coal","Extraction",0,0,0
+"SAU","Coal","Recovery",0,0,0
+"SAU","Coal","Refining",0,0,0
+"SAU","Electric Grid","Assembly",28.6085714285714,28.6085714285714,0
+"SAU","Electric Grid","Components",10.2531972789116,10.2531972789116,0
+"SAU","Electric Grid","Deployment",0,0,0
+"SAU","Electric Grid","Extraction",33.2,33.2,0
+"SAU","Electric Grid","Recovery",0,0,0
+"SAU","Electric Grid","Refining",0,0,0
+"SAU","Electric Vehicles","Assembly",8.97959183673469,8.97959183673469,0
+"SAU","Electric Vehicles","Components",0,0,0
+"SAU","Electric Vehicles","Deployment",16.6666666666667,16.6666666666667,0
+"SAU","Electric Vehicles","Extraction",13.3333333333333,13.3333333333333,0
+"SAU","Electric Vehicles","Recovery",0,0,0
+"SAU","Electric Vehicles","Refining",0,0,0
+"SAU","Gas","Assembly",0,0,0
+"SAU","Gas","Components",31.7665816326531,31.7665816326531,0
+"SAU","Gas","Deployment",4.5,4.5,0
+"SAU","Gas","Extraction",16.4434523809524,16.4434523809524,0
+"SAU","Gas","Recovery",0,0,0
+"SAU","Gas","Refining",0,0,0
+"SAU","Geothermal","Assembly",0,0,0
+"SAU","Geothermal","Components",0,0,0
+"SAU","Geothermal","Deployment",0,0,0
+"SAU","Geothermal","Extraction",0,0,0
+"SAU","Geothermal","Recovery",0,0,0
+"SAU","Geothermal","Refining",0,0,0
+"SAU","Green Hydrogen","Assembly",0,0,0
+"SAU","Green Hydrogen","Components",0,0,0
+"SAU","Green Hydrogen","Deployment",6.25,6.25,0
+"SAU","Green Hydrogen","Extraction",0,0,0
+"SAU","Green Hydrogen","Recovery",0,0,0
+"SAU","Green Hydrogen","Refining",0,0,0
+"SAU","Nuclear","Assembly",0,0,0
+"SAU","Nuclear","Components",0,0,0
+"SAU","Nuclear","Deployment",0,0,0
+"SAU","Nuclear","Extraction",0,0,0
+"SAU","Nuclear","Recovery",0,0,0
+"SAU","Nuclear","Refining",0,0,0
+"SAU","Oil","Assembly",13.3745238095238,13.3745238095238,0
+"SAU","Oil","Components",30.5067857142857,30.5067857142857,0
+"SAU","Oil","Deployment",0,0,0
+"SAU","Oil","Extraction",10.2857142857143,10.2857142857143,0
+"SAU","Oil","Recovery",0,0,0
+"SAU","Oil","Refining",0,0,0
+"SAU","Solar","Assembly",5.13988095238095,5.13988095238095,0
+"SAU","Solar","Components",9.82142857142857,9.82142857142857,0
+"SAU","Solar","Deployment",8.75,8.75,0
+"SAU","Solar","Extraction",0,0,0
+"SAU","Solar","Recovery",0,0,0
+"SAU","Solar","Refining",0,0,0
+"SAU","Wind","Assembly",14.2857142857143,14.2857142857143,0
+"SAU","Wind","Components",22.0436507936508,22.0436507936508,0
+"SAU","Wind","Deployment",12.8333333333333,12.8333333333333,0
+"SAU","Wind","Extraction",0,0,0
+"SAU","Wind","Recovery",0,0,0
+"SAU","Wind","Refining",0,0,0
+"TUR","Batteries","Assembly",36.021619047619,36.021619047619,0
+"TUR","Batteries","Components",13.1111111111111,13.1111111111111,0
+"TUR","Batteries","Deployment",12.5333333333333,12.5333333333333,0
+"TUR","Batteries","Extraction",0,0,0
+"TUR","Batteries","Recovery",0,0,0
+"TUR","Batteries","Refining",6.25,6.25,0
+"TUR","Coal","Assembly",0,0,0
+"TUR","Coal","Components",0,0,0
+"TUR","Coal","Deployment",18,18,0
+"TUR","Coal","Extraction",21.2797619047619,21.2797619047619,0
+"TUR","Coal","Recovery",0,0,0
+"TUR","Coal","Refining",0,0,0
+"TUR","Electric Grid","Assembly",25.0333333333333,25.0333333333333,0
+"TUR","Electric Grid","Components",0,0,0
+"TUR","Electric Grid","Deployment",15.6666666666667,15.6666666666667,0
+"TUR","Electric Grid","Extraction",0,0,0
+"TUR","Electric Grid","Recovery",0,0,0
+"TUR","Electric Grid","Refining",17.6466666666667,17.6466666666667,0
+"TUR","Electric Vehicles","Assembly",49.4400510204082,49.4400510204082,0
+"TUR","Electric Vehicles","Components",22.9253095238095,22.9253095238095,0
+"TUR","Electric Vehicles","Deployment",20,20,0
+"TUR","Electric Vehicles","Extraction",0,0,0
+"TUR","Electric Vehicles","Recovery",0,0,0
+"TUR","Electric Vehicles","Refining",0,0,0
+"TUR","Gas","Assembly",0,0,0
+"TUR","Gas","Components",14.625,14.625,0
+"TUR","Gas","Deployment",9,9,0
+"TUR","Gas","Extraction",7.85714285714286,7.85714285714286,0
+"TUR","Gas","Recovery",0,0,0
+"TUR","Gas","Refining",0,0,0
+"TUR","Geothermal","Assembly",0,0,0
+"TUR","Geothermal","Components",0,0,0
+"TUR","Geothermal","Deployment",23.0555555555556,23.0555555555556,0
+"TUR","Geothermal","Extraction",20.8333333333333,20.8333333333333,0
+"TUR","Geothermal","Recovery",0,0,0
+"TUR","Geothermal","Refining",0,0,0
+"TUR","Green Hydrogen","Assembly",0,0,0
+"TUR","Green Hydrogen","Components",0,0,0
+"TUR","Green Hydrogen","Deployment",0,0,0
+"TUR","Green Hydrogen","Extraction",0,0,0
+"TUR","Green Hydrogen","Recovery",0,0,0
+"TUR","Green Hydrogen","Refining",0,0,0
+"TUR","Nuclear","Assembly",0,0,0
+"TUR","Nuclear","Components",0,0,0
+"TUR","Nuclear","Deployment",18.6666666666667,18.6666666666667,0
+"TUR","Nuclear","Extraction",0,0,0
+"TUR","Nuclear","Recovery",0,0,0
+"TUR","Nuclear","Refining",0,0,0
+"TUR","Oil","Assembly",0,0,0
+"TUR","Oil","Components",19.5,19.5,0
+"TUR","Oil","Deployment",0,0,0
+"TUR","Oil","Extraction",0,0,0
+"TUR","Oil","Recovery",0,0,0
+"TUR","Oil","Refining",0,0,0
+"TUR","Solar","Assembly",31.0595238095238,31.0595238095238,0
+"TUR","Solar","Components",21.3942857142857,21.3942857142857,0
+"TUR","Solar","Deployment",20.482962962963,20.482962962963,0
+"TUR","Solar","Extraction",0,0,0
+"TUR","Solar","Recovery",0,0,0
+"TUR","Solar","Refining",0,0,0
+"TUR","Wind","Assembly",39.0349206349206,39.0349206349206,0
+"TUR","Wind","Components",28.9285714285714,28.9285714285714,0
+"TUR","Wind","Deployment",17.5555555555556,17.5555555555556,0
+"TUR","Wind","Extraction",0,0,0
+"TUR","Wind","Recovery",0,0,0
+"TUR","Wind","Refining",0,0,0
+"USA","Batteries","Assembly",80.0998220619658,81.0732066773504,0.973384615384603
+"USA","Batteries","Components",50,50,0
+"USA","Batteries","Deployment",34.345,34.345,0
+"USA","Batteries","Extraction",49.4336366758242,58.265545507733,8.83190883190881
+"USA","Batteries","Recovery",13.6692592592593,15.616164021164,1.9469047619047
+"USA","Batteries","Refining",42.8647878787879,50,7.1352121212121
+"USA","Coal","Assembly",0,0,0
+"USA","Coal","Components",0,0,0
+"USA","Coal","Deployment",16.3555555555556,16.3555555555556,0
+"USA","Coal","Extraction",4.66666666666667,4.66666666666667,0
+"USA","Coal","Recovery",3.6,3.6,0
+"USA","Coal","Refining",7.16666666666667,7.16666666666667,0
+"USA","Electric Grid","Assembly",27.4403846153846,40.7603846153846,13.32
+"USA","Electric Grid","Components",30.8228571428571,30.8228571428571,0
+"USA","Electric Grid","Deployment",59.4091666666667,59.4091666666667,0
+"USA","Electric Grid","Extraction",48.0930952380952,48.0930952380952,0
+"USA","Electric Grid","Recovery",8.57266666666667,8.57266666666667,0
+"USA","Electric Grid","Refining",64.0147537202381,64.8779788284632,0.863225108225095
+"USA","Electric Vehicles","Assembly",40.8506424162257,40.8506424162257,0
+"USA","Electric Vehicles","Components",75.9606681014562,78.9837450245331,3.0230769230769
+"USA","Electric Vehicles","Deployment",29.1849206349206,29.1849206349206,0
+"USA","Electric Vehicles","Extraction",69.607985475173,69.607985475173,0
+"USA","Electric Vehicles","Recovery",12.2777777777778,14.031746031746,1.7539682539682
+"USA","Electric Vehicles","Refining",64.7878787878788,68.3574514820199,3.5695726941411
+"USA","Gas","Assembly",46.097900390625,46.097900390625,0
+"USA","Gas","Components",15.8745,15.8745,0
+"USA","Gas","Deployment",30.4166666666667,30.4166666666667,0
+"USA","Gas","Extraction",39.4093549679487,39.4093549679487,0
+"USA","Gas","Recovery",38.8055555555556,38.8055555555556,0
+"USA","Gas","Refining",37.5958485958486,37.5958485958486,0
+"USA","Geothermal","Assembly",0,0,0
+"USA","Geothermal","Components",2.66666666666667,2.66666666666667,0
+"USA","Geothermal","Deployment",45.5982905982906,45.5982905982906,0
+"USA","Geothermal","Extraction",22.5,22.5,0
+"USA","Geothermal","Recovery",0,0,0
+"USA","Geothermal","Refining",0,0,0
+"USA","Green Hydrogen","Assembly",23.2811447811448,23.2811447811448,0
+"USA","Green Hydrogen","Components",11.4888888888889,11.4888888888889,0
+"USA","Green Hydrogen","Deployment",33.7934913548753,33.7934913548753,0
+"USA","Green Hydrogen","Extraction",0,0,0
+"USA","Green Hydrogen","Recovery",12,12,0
+"USA","Green Hydrogen","Refining",0,0,0
+"USA","Nuclear","Assembly",38.0170512820513,38.0170512820513,0
+"USA","Nuclear","Components",31.8550824175824,31.8550824175824,0
+"USA","Nuclear","Deployment",56.7599348568099,56.7599348568099,0
+"USA","Nuclear","Extraction",24.3760683760684,24.3760683760684,0
+"USA","Nuclear","Recovery",4.5,4.5,0
+"USA","Nuclear","Refining",53.4177520271751,53.4177520271751,0
+"USA","Oil","Assembly",24.08815625,24.08815625,0
+"USA","Oil","Components",11.917875,11.917875,0
+"USA","Oil","Deployment",0,0,0
+"USA","Oil","Extraction",36.1152061480187,36.1152061480187,0
+"USA","Oil","Recovery",0,0,0
+"USA","Oil","Refining",19.2655795454545,19.2655795454545,0
+"USA","Solar","Assembly",66.6232324358974,68.7371523076923,2.11391987179489
+"USA","Solar","Components",74.0667156898657,76.1439508547008,2.0772351648351
+"USA","Solar","Deployment",48.3461965811966,48.3461965811966,0
+"USA","Solar","Extraction",0,0,0
+"USA","Solar","Recovery",15.8696296296296,15.8696296296296,0
+"USA","Solar","Refining",39.9975715112434,42.8894652078246,2.8918936965812
+"USA","Wind","Assembly",30.2777777777778,30.2777777777778,0
+"USA","Wind","Components",65.6352324594565,65.6352324594565,0
+"USA","Wind","Deployment",48.7371794871795,48.7371794871795,0
+"USA","Wind","Extraction",20.1666666666667,20.1666666666667,0
+"USA","Wind","Recovery",0,0,0
+"USA","Wind","Refining",46.8876923076923,53.3066442261445,6.4189519184522
+"ZAF","Batteries","Assembly",0,8.58928571428571,8.58928571428571
+"ZAF","Batteries","Components",0,0,0
+"ZAF","Batteries","Deployment",31.7583333333333,31.7583333333333,0
+"ZAF","Batteries","Extraction",16.3690476190476,16.3690476190476,0
+"ZAF","Batteries","Recovery",0,0,0
+"ZAF","Batteries","Refining",11.7857142857143,11.7857142857143,0
+"ZAF","Coal","Assembly",0,0,0
+"ZAF","Coal","Components",0,0,0
+"ZAF","Coal","Deployment",0,0,0
+"ZAF","Coal","Extraction",17.4107142857143,17.4107142857143,0
+"ZAF","Coal","Recovery",0,0,0
+"ZAF","Coal","Refining",0,0,0
+"ZAF","Electric Grid","Assembly",3.64047619047619,3.64047619047619,0
+"ZAF","Electric Grid","Components",2.89142857142857,2.89142857142857,0
+"ZAF","Electric Grid","Deployment",18.2888888888889,18.2888888888889,0
+"ZAF","Electric Grid","Extraction",0,0,0
+"ZAF","Electric Grid","Recovery",0,0,0
+"ZAF","Electric Grid","Refining",15.7559523809524,15.7559523809524,0
+"ZAF","Electric Vehicles","Assembly",0,9.80416666666667,9.80416666666667
+"ZAF","Electric Vehicles","Components",0,11.8857142857143,11.8857142857143
+"ZAF","Electric Vehicles","Deployment",0,0,0
+"ZAF","Electric Vehicles","Extraction",0,0,0
+"ZAF","Electric Vehicles","Recovery",0,0,0
+"ZAF","Electric Vehicles","Refining",13.3928571428571,13.3928571428571,0
+"ZAF","Gas","Assembly",0,0,0
+"ZAF","Gas","Components",14.625,14.625,0
+"ZAF","Gas","Deployment",0,0,0
+"ZAF","Gas","Extraction",0,0,0
+"ZAF","Gas","Recovery",0,0,0
+"ZAF","Gas","Refining",0,0,0
+"ZAF","Geothermal","Assembly",0,0,0
+"ZAF","Geothermal","Components",0,0,0
+"ZAF","Geothermal","Deployment",0,0,0
+"ZAF","Geothermal","Extraction",0,0,0
+"ZAF","Geothermal","Recovery",0,0,0
+"ZAF","Geothermal","Refining",0,0,0
+"ZAF","Green Hydrogen","Assembly",0,0,0
+"ZAF","Green Hydrogen","Components",0,0,0
+"ZAF","Green Hydrogen","Deployment",0,0,0
+"ZAF","Green Hydrogen","Extraction",0,0,0
+"ZAF","Green Hydrogen","Recovery",0,0,0
+"ZAF","Green Hydrogen","Refining",0,0,0
+"ZAF","Nuclear","Assembly",0,0,0
+"ZAF","Nuclear","Components",0,0,0
+"ZAF","Nuclear","Deployment",0,0,0
+"ZAF","Nuclear","Extraction",0,0,0
+"ZAF","Nuclear","Recovery",0,0,0
+"ZAF","Nuclear","Refining",0,0,0
+"ZAF","Oil","Assembly",0,0,0
+"ZAF","Oil","Components",19.5,19.5,0
+"ZAF","Oil","Deployment",0,0,0
+"ZAF","Oil","Extraction",0,0,0
+"ZAF","Oil","Recovery",0,0,0
+"ZAF","Oil","Refining",0,0,0
+"ZAF","Solar","Assembly",19.5740357142857,19.5740357142857,0
+"ZAF","Solar","Components",0,0,0
+"ZAF","Solar","Deployment",42.1298148148148,42.1298148148148,0
+"ZAF","Solar","Extraction",0,0,0
+"ZAF","Solar","Recovery",0,0,0
+"ZAF","Solar","Refining",0,0,0
+"ZAF","Wind","Assembly",0,0,0
+"ZAF","Wind","Components",36.4541666666667,36.4541666666667,0
+"ZAF","Wind","Deployment",38.9722222222222,38.9722222222222,0
+"ZAF","Wind","Extraction",0,0,0
+"ZAF","Wind","Recovery",0,0,0
+"ZAF","Wind","Refining",8.92857142857143,8.92857142857143,0
