@@ -59,6 +59,7 @@ the ledgers already hold them.
 | Italy | 0.016% | 0.130% | 0.024% | 1.701% | 0.003% | 0.000% | 0.000% | 1.875% | **1.874%** |
 | Germany | 0.062% | 0.298% | 0.000% | 0.276% | 0.002% | 0.000% | 0.031% | 0.670% | **0.639%** |
 | France | 0.083% | 0.126% | 0.026% | 0.090% | 0.000% | 0.000% | 0.000% | 0.325% | **0.325%** |
+| United States incl. subnational | 0.041% | 0.097% | 0.110% | 0.050% | 0.006% | 0.002% | 0.018% | 0.324% | **0.305%** |
 | United States | 0.041% | 0.088% | 0.106% | 0.048% | 0.006% | 0.002% | 0.013% | 0.305% | **0.290%** |
 | Indonesia | 0.000% | 0.178% | 0.049% | 0.007% | 0.017% | 0.000% | 0.005% | 0.257% | **0.251%** |
 | China incl. subnational | 0.000% | 0.062% | 0.015% | 0.151% | 0.002% | 0.013% | 0.011% | 0.255% | **0.231%** |
@@ -84,6 +85,7 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 | Italy | 0.004% | 0.021% | 1.808% | 0.042% |
 | Germany | 0.001% | 0.013% | 0.544% (0.575%) | 0.081% |
 | France | 0.016% | 0.035% | 0.153% | 0.122% |
+| United States incl. subnational | 0.004% (0.016%) | 0.023% (0.027%) | 0.208% (0.209%) | 0.070% (0.072%) |
 | United States | 0.004% (0.011%) | 0.013% (0.017%) | 0.204% (0.205%) | 0.070% (0.072%) |
 | Indonesia | 0.012% (0.015%) | 0.018% | 0.034% (0.036%) | 0.187% |
 | China incl. subnational | 0.002% (0.008%) | 0.018% | 0.210% (0.215%) | 0.000% (0.013%) |
@@ -141,9 +143,12 @@ By supply-chain stage, net (total including set-aside segments in brackets where
   manufacturers (all levels of government), local equity at a below-market element and local programmes; 0.231% of GDP
   net, with midstream manufacturing at 0.018%. Still well below CEEPR (USD 17.8bn vs 119.7bn on the manufacturing
   overlap) because SOE-carmaker equity shortfalls, high-tech tax rates and unlisted firms are not estimated.
+- **United States incl. subnational:** adds state and local support from a `usa_sub` ledger (megadeal packages at award value,
+  state tax expenditures incl. fossil severance incentives, Texas Chapter 313, state-funded EV rebates; federal pass-through
+  and ratepayer-funded programmes excluded): 0.305% of GDP net, midstream 0.023% (federal only 0.013%).
 - **India:** Union budget cash only (fiscal years dated at 31 March); manufacturing PLI and green-hydrogen awards had
   paid little by end-2025, so their ceilings are not counted; no tax expenditures extracted yet (tax-credit segment empty).
-- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau|eu|chn>-subsidy-ledger-methodology.md`.
+- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau|eu|chn|usa-sub>-subsidy-ledger-methodology.md`.
 
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 

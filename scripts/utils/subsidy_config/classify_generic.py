@@ -37,7 +37,7 @@ T = [
  (r"(electric|zero.emission|EV|battery.electric).{0,40}(vehicle|bus|truck).{0,30}(assembl|manufactur|plant|retool|production)|EV assembly|vehicle assembly|retool", "Electric Vehicles|Assembly", "ev"),
  (r"microelectronic|semiconductor|chip fab", "Out of scope|All", ""),
  (r"carbon fib(re|er)|lightweight", "Electric Vehicles|Components", ""),
- (r"(electric|fuel.cell|battery).{0,25}bus|electric (cars?|vans?)|plug.in (cars?|hybrid)|light commercial vehicle|electric bus|zero.emission (school )?bus|zero.emission vehicle|electric vehicle|delivery van|bus platform|EV\b", "Electric Vehicles|{stage}", ""),
+ (r"(electric|fuel.cell|battery).{0,25}bus|electric (cars?|vans?)|plug.in (cars?|hybrid)|light commercial vehicle|electric bus|zero.emission (school )?bus|zero.emission (truck|heavy)|zero.emission vehicle|electric vehicle|delivery van|bus platform|EV\b", "Electric Vehicles|{stage}", ""),
  (r"aircraft|aviation propulsion|marine propulsion", "Transport (non-EV)|All", ""),
  (r"potash|fertili[sz]er mine", "Out of scope|All", ""),
  (r"clean.?tech(nology)?.{0,30}(and critical.mineral )?manufactur", "Batteries|Assembly:0.3;Electric Vehicles|Assembly:0.2;Solar|Assembly:0.1;Wind|Assembly:0.1;Critical minerals (other)|Refining:0.3", "mixed_mfg"),

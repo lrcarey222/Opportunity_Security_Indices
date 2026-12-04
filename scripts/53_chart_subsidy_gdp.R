@@ -56,6 +56,7 @@ cur <- rbind(data.frame(iso = "aus", currency = "AUD"), cur)
 built <- cur[file.exists(p("data", "processed", paste0(cur$iso, "_subsidies"), paste0(cur$iso, "_subsidy_records.csv"))), ]
 usd_per <- list()
 for (k in seq_len(nrow(built))) {   # USD per local currency unit, from the FRED file that country's build saved
+  if (built$currency[k] == "USD") { usd_per[[toupper(built$iso[k])]] <- function(y) rep(1, length(y)); next }   # US subnational ledger
   x <- fxs[fxs$currency == built$currency[k], ]
   usd_per[[toupper(built$iso[k])]] <- rate_fn(fred(p("data", "raw", paste0(built$iso[k], "_subsidies"), paste0("fred_", x$fred_series, ".csv"))), x$quote == "lcu_per_usd")
 }
@@ -231,7 +232,7 @@ g <- ggplot(res, aes(x = draw, y = country, fill = type)) +
   labs(title = "Energy and minerals industrial policy support relative to GDP, by supply-chain stage, 2021-2025",
        subtitle = "Annual average as a share of GDP, at subsidy value: RD&D, grants (incl. production payments), tax credits and purchase incentives in full; loans and equity at their below-market value",
        x = NULL, y = NULL,
-       caption = paste("National government (European Union: EU budget, EU funds and the EIB Group, as a share of EU-27 GDP; RRF energy spending in Germany, France and Italy sits in their bars, not twice). \"incl. subnational\" bars add provincial and local support (China: grants reported by 42 listed firms, local equity, local programmes).",
+       caption = paste("National government (European Union: EU budget, EU funds and the EIB Group, as a share of EU-27 GDP; RRF energy spending in Germany, France and Italy sits in their bars, not twice). \"incl. subnational\" bars add provincial, state and local support (China: grants reported by 42 listed firms, local equity, local programmes; US: state and local megadeal packages, state tax expenditures, Texas Chapter 313 abatements, state EV rebates).",
                        "NEIS policy-framework coverage (all fiscal instruments, technologies and stages; consumer energy-price relief excluded). The four panels add up to the total.",
                        "RD&D (IEA budgets carry no stage) and support filed to a technology as a whole (cross-cutting energy, bioenergy, industrial decarbonisation) sit in the fourth panel.",
                        "Set aside as their own segments (any instrument except RD&D): fossil fuel producer support (oil, gas and coal: Pemex, REPETRO, Trans Mountain, Eskom's coal share)",
