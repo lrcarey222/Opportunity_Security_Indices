@@ -7,6 +7,10 @@
 
 module_version: "0.1.0"
 
+# The extract the policy records were screened from (shown beside the Explorer's policy-strength cards).
+sources:
+  nipo_extract: "GTA NIPO, December 2026 extract (as of 23 November 2026)"
+
 # How a gap is classed, whatever the lens (gap = max(0, required - measured); excess = measured - required).
 classes:
   thresholds: {beyond_excess_min: 20, little_required_max: 25, large_gap_min: 30, partial_gap_min: 10}

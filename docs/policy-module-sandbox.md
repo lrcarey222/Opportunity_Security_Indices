@@ -67,3 +67,19 @@ dashboard (through their manifests). It writes `dashboard/public/data/policy-mod
   PAMS / NIPO percentiles. The panel shows it beside the new reading, so the two can be compared.
 - **Coverage:** 19 countries (the G20 members; no EU-level set). The policy records are drafts, and many facts are
   marked "verify".
+
+## In the Explorer's Country and Sector pages (2026-12-04)
+
+scripts/46 also writes small slices to `dashboard/public/data/policy-strength/explorer/`: an `index.json`, one
+`country-<ISO3>.<hash>.json` per economy and one `sector-<slug>.<hash>.json` per technology (pure functions in
+`R/policy_module/pmod_explorer.R`). The Explorer reads them in two existing sections; neither adds a module:
+
+- **Country profile, "Is policy focused on the right places?":** a card under "What government is doing", showing
+  policy strength or support intensity for each step. Each step is coloured by its gap to the economy's own choice.
+  The card also lists the steps furthest short of the choice and the steps with heavy support but a weak fit. Picking
+  a step reads it against every goal and lists the programmes doing the most there.
+- **Sector profile, Policy activity:** for the technology and stage, every G20 economy's policy strength (with its
+  range), its support intensity, and its gap to its choice. On a country-in-sector page, only that economy's reading.
+
+Both cards load lazily (their own code chunk and data), so the profiles' first-view budgets do not grow. Economies
+outside the G20 get a one-line note.

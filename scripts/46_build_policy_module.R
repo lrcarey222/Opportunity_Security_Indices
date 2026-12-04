@@ -7,11 +7,14 @@
 #   dashboard/public/data/policy-strength/policy-strength-sets.json and the set bundles (top policies per cell),
 #   dashboard/public/data/posture/manifest.json -> posture core, dashboard/public/data/aib/manifest.json -> compacts.
 # Environment: OPSI_IPS_PROCESSED_DIR  optional; the folder holding <set>/cell_scores.csv (default data/processed/industrial_policy)
+# Also writes the slices the AIB Explorer's Country and Sector policy sections read:
+#   dashboard/public/data/policy-strength/explorer/index.json + country-<ISO3>.<hash>.json + sector-<slug>.<hash>.json
 # Usage: Rscript scripts/46_build_policy_module.R
 
 suppressMessages({ library(jsonlite); library(yaml) })
 repo_root <- normalizePath(file.path(dirname(sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE)[1])), ".."), winslash = "/")
 source(file.path(repo_root, "R", "policy_module", "pmod.R"))
+source(file.path(repo_root, "R", "policy_module", "pmod_explorer.R"))
 p <- function(...) file.path(repo_root, ...)
 pub <- p("dashboard", "public", "data")
 proc_dir <- Sys.getenv("OPSI_IPS_PROCESSED_DIR", p("data", "processed", "industrial_policy"))
@@ -70,3 +73,28 @@ message(sprintf("Policy module: %d countries, %d cells, %d AIB role placements; 
                 length(sets), nrow(joined), nrow(roles), miss,
                 sum(!is.na(joined$verb) & !is.na(joined$aib_choice) & joined$verb != joined$aib_choice & joined$aib_choice != "not_assessed"),
                 out, file.size(out) / 1024))
+
+# ---- slices for the Explorer's Country and Sector policy sections ----------------------------------------------
+xdir <- file.path(pub, "policy-strength", "explorer")
+dir.create(xdir, showWarnings = FALSE, recursive = TRUE)
+for (f in list.files(xdir, pattern = "^(country|sector)-.*\\.json$", full.names = TRUE)) file.remove(f)
+xmeta <- list(methodology_version = unique(cells$methodology_version)[1], nipo_extract = lenses$sources$nipo_extract,
+              created = bundle$created)
+b2 <- jsonlite::fromJSON(out, simplifyVector = FALSE)   # the bundle as the dashboard reads it (lists, not frames)
+write_hashed <- function(obj, stem) {
+  tmp <- tempfile(fileext = ".json")
+  jsonlite::write_json(obj, tmp, auto_unbox = TRUE, na = "null", null = "null", digits = NA)
+  h <- substr(unname(tools::md5sum(tmp)), 1, 8)
+  name <- sprintf("%s.%s.json", stem, h)
+  file.copy(tmp, file.path(xdir, name), overwrite = TRUE); unlink(tmp)
+  name
+}
+cfiles <- list(); sfiles <- list()
+for (ct in b2$countries) cfiles[[ct$iso3]] <- write_hashed(pmod_explorer_country(b2, ct$iso3, xmeta), paste0("country-", ct$iso3))
+for (t in unlist(b2$techs)) sfiles[[t]] <- write_hashed(pmod_explorer_sector(b2, t, xmeta), paste0("sector-", pmod_tech_slug(t)))
+index <- list(schema = "osi-policy-strength-explorer-index", schema_version = 1L, created = b2$created, methodology_version = xmeta$methodology_version,
+              nipo_extract = xmeta$nipo_extract, countries = cfiles, techs = sfiles,
+              slugs = as.list(setNames(names(sfiles), vapply(names(sfiles), pmod_tech_slug, character(1)))))
+jsonlite::write_json(index, file.path(xdir, "index.json"), auto_unbox = TRUE, na = "null", null = "null")
+sz <- sum(file.size(list.files(xdir, full.names = TRUE)))
+message(sprintf("Explorer slices: %d countries, %d technologies -> %s (%.0f KB in all)", length(cfiles), length(sfiles), xdir, sz / 1024))
