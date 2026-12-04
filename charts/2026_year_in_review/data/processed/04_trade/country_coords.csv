@@ -1,0 +1,300 @@
+"iso3","name","region","lon","lat"
+"ABW","Aruba","Latin America & Caribbean ",-70.0167,12.5167
+"AFE","Africa Eastern and Southern","Aggregates",,
+"AFG","Afghanistan","Middle East, North Africa, Afghanistan & Pakistan",69.1761,34.5228
+"AFR","Africa","Aggregates",,
+"AFW","Africa Western and Central","Aggregates",,
+"AGO","Angola","Sub-Saharan Africa ",13.242,-8.81155
+"ALB","Albania","Europe & Central Asia",19.8172,41.3317
+"AND","Andorra","Europe & Central Asia",1.5218,42.5075
+"ARB","Arab World","Aggregates",,
+"ARE","United Arab Emirates","Middle East, North Africa, Afghanistan & Pakistan",54.3705,24.4764
+"ARG","Argentina","Latin America & Caribbean ",-58.4173,-34.6118
+"ARM","Armenia","Europe & Central Asia",44.509,40.1596
+"ASM","American Samoa","East Asia & Pacific",-170.691,-14.2846
+"ATG","Antigua and Barbuda","Latin America & Caribbean ",-61.8456,17.1175
+"AUS","Australia","East Asia & Pacific",149.129,-35.282
+"AUT","Austria","Europe & Central Asia",16.3798,48.2201
+"AZE","Azerbaijan","Europe & Central Asia",49.8932,40.3834
+"BDI","Burundi","Sub-Saharan Africa ",29.3639,-3.3784
+"BEA","East Asia & Pacific (IBRD-only countries)","Aggregates",,
+"BEC","Europe & Central Asia (IBRD-only countries)","Aggregates",,
+"BEL","Belgium","Europe & Central Asia",4.36761,50.8371
+"BEN","Benin","Sub-Saharan Africa ",2.6323,6.4779
+"BFA","Burkina Faso","Sub-Saharan Africa ",-1.53395,12.3605
+"BGD","Bangladesh","South Asia",90.4113,23.7055
+"BGR","Bulgaria","Europe & Central Asia",23.3238,42.7105
+"BHI","IBRD countries classified as high income","Aggregates",,
+"BHR","Bahrain","Middle East, North Africa, Afghanistan & Pakistan",50.5354,26.1921
+"BHS","Bahamas, The","Latin America & Caribbean ",-77.339,25.0661
+"BIH","Bosnia and Herzegovina","Europe & Central Asia",18.4214,43.8607
+"BLA","Latin America & the Caribbean (IBRD-only countries)","Aggregates",,
+"BLR","Belarus","Europe & Central Asia",27.5766,53.9678
+"BLZ","Belize","Latin America & Caribbean ",-88.7713,17.2534
+"BMN","Middle East, North Africa, Afghanistan & Pakistan (IBRD only)","Aggregates",,
+"BMU","Bermuda","North America",-64.706,32.3293
+"BOL","Bolivia","Latin America & Caribbean ",-66.1936,-13.9908
+"BRA","Brazil","Latin America & Caribbean ",-47.9292,-15.7801
+"BRB","Barbados","Latin America & Caribbean ",-59.6105,13.0935
+"BRN","Brunei Darussalam","East Asia & Pacific",114.946,4.94199
+"BSS","Sub-Saharan Africa (IBRD-only countries)","Aggregates",,
+"BTN","Bhutan","South Asia",89.6177,27.5768
+"BWA","Botswana","Sub-Saharan Africa ",25.9201,-24.6544
+"CAA","Sub-Saharan Africa (IFC classification)","Aggregates",,
+"CAF","Central African Republic","Sub-Saharan Africa ",21.6407,5.63056
+"CAN","Canada","North America",-75.6919,45.4215
+"CEA","East Asia and the Pacific (IFC classification)","Aggregates",,
+"CEB","Central Europe and the Baltics","Aggregates",,
+"CEU","Europe and Central Asia (IFC classification)","Aggregates",,
+"CHE","Switzerland","Europe & Central Asia",7.44821,46.948
+"CHI","Channel Islands","Europe & Central Asia",,
+"CHL","Chile","Latin America & Caribbean ",-70.6475,-33.475
+"CHN","China","East Asia & Pacific",116.286,40.0495
+"CIV","Cote d'Ivoire","Sub-Saharan Africa ",-4.0305,5.332
+"CLA","Latin America and the Caribbean (IFC classification)","Aggregates",,
+"CME","Middle East and North Africa (IFC classification)","Aggregates",,
+"CMR","Cameroon","Sub-Saharan Africa ",11.5174,3.8721
+"COD","Congo, Dem. Rep.","Sub-Saharan Africa ",15.3222,-4.325
+"COG","Congo, Rep.","Sub-Saharan Africa ",15.2662,-4.2767
+"COL","Colombia","Latin America & Caribbean ",-74.082,4.60987
+"COM","Comoros","Sub-Saharan Africa ",43.2418,-11.6986
+"CPV","Cabo Verde","Sub-Saharan Africa ",-23.5087,14.9218
+"CRI","Costa Rica","Latin America & Caribbean ",-84.0089,9.63701
+"CSA","South Asia (IFC classification)","Aggregates",,
+"CSS","Caribbean small states","Aggregates",,
+"CUB","Cuba","Latin America & Caribbean ",-82.3667,23.1333
+"CUW","Curacao","Latin America & Caribbean ",,
+"CYM","Cayman Islands","Latin America & Caribbean ",-81.3857,19.3022
+"CYP","Cyprus","Europe & Central Asia",33.3736,35.1676
+"CZE","Czechia","Europe & Central Asia",14.4205,50.0878
+"DEA","East Asia & Pacific (IDA-eligible countries)","Aggregates",,
+"DEC","Europe & Central Asia (IDA-eligible countries)","Aggregates",,
+"DEU","Germany","Europe & Central Asia",13.4115,52.5235
+"DJI","Djibouti","Middle East, North Africa, Afghanistan & Pakistan",43.1425,11.5806
+"DLA","Latin America & the Caribbean (IDA-eligible countries)","Aggregates",,
+"DMA","Dominica","Latin America & Caribbean ",-61.39,15.2976
+"DMN","Middle East, North Africa, Afghanistan & Pakistan (IDA total)","Aggregates",,
+"DNK","Denmark","Europe & Central Asia",12.5681,55.6763
+"DNS","IDA countries in Sub-Saharan Africa not classified as fragile situations ","Aggregates",,
+"DOM","Dominican Republic","Latin America & Caribbean ",-69.8908,18.479
+"DSA","South Asia (IDA-eligible countries)","Aggregates",,
+"DSF","IDA countries in Sub-Saharan Africa classified as fragile situations ","Aggregates",,
+"DSS","Sub-Saharan Africa (IDA-eligible countries)","Aggregates",,
+"DZA","Algeria","Middle East, North Africa, Afghanistan & Pakistan",3.05097,36.7397
+"EAP","East Asia & Pacific (excluding high income)","Aggregates",,
+"EAR","Early-demographic dividend","Aggregates",,
+"EAS","East Asia & Pacific","Aggregates",,
+"ECA","Europe & Central Asia (excluding high income)","Aggregates",,
+"ECS","Europe & Central Asia","Aggregates",,
+"ECU","Ecuador","Latin America & Caribbean ",-78.5243,-0.229498
+"EGY","Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",31.2461,30.0982
+"EMU","Euro area","Aggregates",,
+"ERI","Eritrea","Sub-Saharan Africa ",38.9183,15.3315
+"ESP","Spain","Europe & Central Asia",-3.70327,40.4167
+"EST","Estonia","Europe & Central Asia",24.7586,59.4392
+"ETH","Ethiopia","Sub-Saharan Africa ",38.7468,9.02274
+"EU","European Union","Europe & Central Asia",4.36761,50.8371
+"FCV","Fragility, Conflict, and Violence (FCV) situations","Aggregates",,
+"FIN","Finland","Europe & Central Asia",24.9525,60.1608
+"FJI","Fiji","East Asia & Pacific",178.399,-18.1149
+"FRA","France","Europe & Central Asia",2.35097,48.8566
+"FRO","Faroe Islands","Europe & Central Asia",-6.91181,61.8926
+"FSM","Micronesia, Fed. Sts.","East Asia & Pacific",158.185,6.91771
+"FXS","IDA countries classified as fragile situations, excluding Sub-Saharan Africa","Aggregates",,
+"GAB","Gabon","Sub-Saharan Africa ",9.45162,0.38832
+"GBR","United Kingdom","Europe & Central Asia",-0.126236,51.5002
+"GEO","Georgia","Europe & Central Asia",44.793,41.71
+"GHA","Ghana","Sub-Saharan Africa ",-0.20795,5.57045
+"GIB","Gibraltar","Europe & Central Asia",,
+"GIN","Guinea","Sub-Saharan Africa ",-13.7,9.51667
+"GMB","Gambia, The","Sub-Saharan Africa ",-16.5885,13.4495
+"GNB","Guinea-Bissau","Sub-Saharan Africa ",-15.1804,11.8037
+"GNQ","Equatorial Guinea","Sub-Saharan Africa ",8.7741,3.7523
+"GRC","Greece","Europe & Central Asia",23.7166,37.9792
+"GRD","Grenada","Latin America & Caribbean ",-61.7449,12.0653
+"GRL","Greenland","Europe & Central Asia",-51.7214,64.1836
+"GTM","Guatemala","Latin America & Caribbean ",-90.5328,14.6248
+"GUM","Guam","East Asia & Pacific",144.794,13.4443
+"GUY","Guyana","Latin America & Caribbean ",-58.1548,6.80461
+"HIC","High income","Aggregates",,
+"HKG","Hong Kong SAR, China","East Asia & Pacific",114.109,22.3964
+"HND","Honduras","Latin America & Caribbean ",-87.4667,15.1333
+"HPC","Heavily indebted poor countries (HIPC)","Aggregates",,
+"HRV","Croatia","Europe & Central Asia",15.9614,45.8069
+"HTI","Haiti","Latin America & Caribbean ",-72.3288,18.5392
+"HUN","Hungary","Europe & Central Asia",19.0408,47.4984
+"IBB","IBRD, including blend","Aggregates",,
+"IBD","IBRD only","Aggregates",,
+"IBT","IDA & IBRD total","Aggregates",,
+"IDA","IDA total","Aggregates",,
+"IDB","IDA blend","Aggregates",,
+"IDN","Indonesia","East Asia & Pacific",106.83,-6.19752
+"IDX","IDA only","Aggregates",,
+"IMN","Isle of Man","Europe & Central Asia",-4.47928,54.1509
+"IND","India","South Asia",77.225,28.6353
+"INX","Not classified","Aggregates",,
+"IRL","Ireland","Europe & Central Asia",-6.26749,53.3441
+"IRN","Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",51.4447,35.6878
+"IRQ","Iraq","Middle East, North Africa, Afghanistan & Pakistan",44.394,33.3302
+"ISL","Iceland","Europe & Central Asia",-21.8952,64.1353
+"ISR","Israel","Middle East, North Africa, Afghanistan & Pakistan",35.2035,31.7717
+"ITA","Italy","Europe & Central Asia",12.4823,41.8955
+"JAM","Jamaica","Latin America & Caribbean ",-76.792,17.9927
+"JOR","Jordan","Middle East, North Africa, Afghanistan & Pakistan",35.9263,31.9497
+"JPN","Japan","East Asia & Pacific",139.77,35.67
+"KAZ","Kazakhstan","Europe & Central Asia",71.4382,51.1879
+"KEN","Kenya","Sub-Saharan Africa ",36.8126,-1.27975
+"KGZ","Kyrgyz Republic","Europe & Central Asia",74.6057,42.8851
+"KHM","Cambodia","East Asia & Pacific",104.874,11.5556
+"KIR","Kiribati","East Asia & Pacific",172.979,1.32905
+"KNA","St. Kitts and Nevis","Latin America & Caribbean ",-62.7309,17.3
+"KOR","Korea, Rep.","East Asia & Pacific",126.957,37.5323
+"KWT","Kuwait","Middle East, North Africa, Afghanistan & Pakistan",47.9824,29.3721
+"LAC","Latin America & Caribbean (excluding high income)","Aggregates",,
+"LAO","Lao PDR","East Asia & Pacific",102.177,18.5826
+"LBN","Lebanon","Middle East, North Africa, Afghanistan & Pakistan",35.5134,33.8872
+"LBR","Liberia","Sub-Saharan Africa ",-10.7957,6.30039
+"LBY","Libya","Middle East, North Africa, Afghanistan & Pakistan",13.1072,32.8578
+"LCA","St. Lucia","Latin America & Caribbean ",-60.9832,14
+"LCN","Latin America & Caribbean ","Aggregates",,
+"LDC","Least developed countries: UN classification","Aggregates",,
+"LIC","Low income","Aggregates",,
+"LIE","Liechtenstein","Europe & Central Asia",9.52148,47.1411
+"LKA","Sri Lanka","South Asia",79.8528,6.92148
+"LMC","Lower middle income","Aggregates",,
+"LMY","Low & middle income","Aggregates",,
+"LSO","Lesotho","Sub-Saharan Africa ",27.7167,-29.5208
+"LTE","Late-demographic dividend","Aggregates",,
+"LTU","Lithuania","Europe & Central Asia",25.2799,54.6896
+"LUX","Luxembourg","Europe & Central Asia",6.1296,49.61
+"LVA","Latvia","Europe & Central Asia",24.1048,56.9465
+"MAC","Macao SAR, China","East Asia & Pacific",113.55,22.1667
+"MAF","St. Martin (French part)","Latin America & Caribbean ",,
+"MAR","Morocco","Middle East, North Africa, Afghanistan & Pakistan",-6.8704,33.9905
+"MCO","Monaco","Europe & Central Asia",7.41891,43.7325
+"MDA","Moldova","Europe & Central Asia",28.8497,47.0167
+"MDE","Middle East (developing only)","Aggregates",,
+"MDG","Madagascar","Sub-Saharan Africa ",45.7167,-20.4667
+"MDV","Maldives","South Asia",73.5109,4.1742
+"MEA","Middle East, North Africa, Afghanistan & Pakistan","Aggregates",,
+"MEX","Mexico","Latin America & Caribbean ",-99.1276,19.427
+"MHL","Marshall Islands","East Asia & Pacific",171.135,7.11046
+"MIC","Middle income","Aggregates",,
+"MKD","North Macedonia","Europe & Central Asia",21.4361,42.0024
+"MLI","Mali","Sub-Saharan Africa ",-7.50034,13.5667
+"MLT","Malta","Middle East, North Africa, Afghanistan & Pakistan",14.5189,35.9042
+"MMR","Myanmar","East Asia & Pacific",95.9562,21.914
+"MNA","Middle East, North Africa, Afghanistan & Pakistan (excluding high income)","Aggregates",,
+"MNE","Montenegro","Europe & Central Asia",19.2595,42.4602
+"MNG","Mongolia","East Asia & Pacific",106.937,47.9129
+"MNP","Northern Mariana Islands","East Asia & Pacific",145.765,15.1935
+"MOZ","Mozambique","Sub-Saharan Africa ",32.5713,-25.9664
+"MRT","Mauritania","Sub-Saharan Africa ",-15.9824,18.2367
+"MUS","Mauritius","Sub-Saharan Africa ",57.4977,-20.1605
+"MWI","Malawi","Sub-Saharan Africa ",33.7703,-13.9899
+"MYS","Malaysia","East Asia & Pacific",101.684,3.12433
+"NAC","North America","Aggregates",,
+"NAF","North Africa","Aggregates",,
+"NAM","Namibia","Sub-Saharan Africa ",17.0931,-22.5648
+"NCL","New Caledonia","East Asia & Pacific",166.464,-22.2677
+"NER","Niger","Sub-Saharan Africa ",2.1073,13.514
+"NGA","Nigeria","Sub-Saharan Africa ",7.48906,9.05804
+"NIC","Nicaragua","Latin America & Caribbean ",-86.2734,12.1475
+"NLD","Netherlands","Europe & Central Asia",4.89095,52.3738
+"NOR","Norway","Europe & Central Asia",10.7387,59.9138
+"NPL","Nepal","South Asia",85.3157,27.6939
+"NRS","Non-resource rich Sub-Saharan Africa countries","Aggregates",,
+"NRU","Naoero","East Asia & Pacific",166.920867,-0.5477
+"NXS","IDA countries not classified as fragile situations, excluding Sub-Saharan Africa","Aggregates",,
+"NZL","New Zealand","East Asia & Pacific",174.776,-41.2865
+"OED","OECD members","Aggregates",,
+"OMN","Oman","Middle East, North Africa, Afghanistan & Pakistan",58.5874,23.6105
+"OSS","Other small states","Aggregates",,
+"PAK","Pakistan","Middle East, North Africa, Afghanistan & Pakistan",72.8,30.5167
+"PAN","Panama","Latin America & Caribbean ",-79.5188,8.99427
+"PER","Peru","Latin America & Caribbean ",-77.0465,-12.0931
+"PHL","Philippines","East Asia & Pacific",121.035,14.5515
+"PLW","Palau","East Asia & Pacific",134.479,7.34194
+"PNG","Papua New Guinea","East Asia & Pacific",147.194,-9.47357
+"POL","Poland","Europe & Central Asia",21.02,52.26
+"PRE","Pre-demographic dividend","Aggregates",,
+"PRI","Puerto Rico (US)","Latin America & Caribbean ",-66,18.23
+"PRK","Korea, Dem. People's Rep.","East Asia & Pacific",125.754,39.0319
+"PRT","Portugal","Europe & Central Asia",-9.13552,38.7072
+"PRY","Paraguay","Latin America & Caribbean ",-57.6362,-25.3005
+"PSE","West Bank and Gaza","Middle East, North Africa, Afghanistan & Pakistan",,
+"PSS","Pacific island small states","Aggregates",,
+"PST","Post-demographic dividend","Aggregates",,
+"PYF","French Polynesia","East Asia & Pacific",-149.57,-17.535
+"QAT","Qatar","Middle East, North Africa, Afghanistan & Pakistan",51.5082,25.2948
+"ROU","Romania","Europe & Central Asia",26.0979,44.4479
+"RRS","Resource rich Sub-Saharan Africa countries","Aggregates",,
+"RUS","Russian Federation","Europe & Central Asia",37.6176,55.7558
+"RWA","Rwanda","Sub-Saharan Africa ",30.0587,-1.95325
+"SAS","South Asia","Aggregates",,
+"SAU","Saudi Arabia","Middle East, North Africa, Afghanistan & Pakistan",46.6977,24.6748
+"SDN","Sudan","Sub-Saharan Africa ",32.5363,15.5932
+"SEN","Senegal","Sub-Saharan Africa ",-17.4734,14.7247
+"SGP","Singapore","East Asia & Pacific",103.85,1.28941
+"SLB","Solomon Islands","East Asia & Pacific",159.949,-9.42676
+"SLE","Sierra Leone","Sub-Saharan Africa ",-13.2134,8.4821
+"SLV","El Salvador","Latin America & Caribbean ",-89.2073,13.7034
+"SMR","San Marino","Europe & Central Asia",12.4486,43.9322
+"SOM","Somalia, Fed. Rep.","Sub-Saharan Africa ",45.3254,2.07515
+"SRB","Serbia","Europe & Central Asia",20.4656,44.8024
+"SSA","Sub-Saharan Africa (excluding high income)","Aggregates",,
+"SSD","South Sudan","Sub-Saharan Africa ",31.6,4.85
+"SSF","Sub-Saharan Africa ","Aggregates",,
+"SST","Small states","Aggregates",,
+"STP","Sao Tome and Principe","Sub-Saharan Africa ",6.6071,0.20618
+"SUR","Suriname","Latin America & Caribbean ",-55.1679,5.8232
+"SVK","Slovak Republic","Europe & Central Asia",17.1073,48.1484
+"SVN","Slovenia","Europe & Central Asia",14.5044,46.0546
+"SWE","Sweden","Europe & Central Asia",18.0645,59.3327
+"SWZ","Eswatini","Sub-Saharan Africa ",31.4659,-26.5225
+"SXM","Sint Maarten (Dutch part)","Latin America & Caribbean ",,
+"SXZ","Sub-Saharan Africa excluding South Africa","Aggregates",,
+"SYC","Seychelles","Sub-Saharan Africa ",55.4466,-4.6309
+"SYR","Syrian Arab Republic","Middle East, North Africa, Afghanistan & Pakistan",36.3119,33.5146
+"TCA","Turks and Caicos Islands","Latin America & Caribbean ",-71.141389,21.4602778
+"TCD","Chad","Sub-Saharan Africa ",15.0445,12.1048
+"TEA","East Asia & Pacific (IDA & IBRD countries)","Aggregates",,
+"TEC","Europe & Central Asia (IDA & IBRD countries)","Aggregates",,
+"TGO","Togo","Sub-Saharan Africa ",1.2255,6.1228
+"THA","Thailand","East Asia & Pacific",100.521,13.7308
+"TJK","Tajikistan","Europe & Central Asia",68.7864,38.5878
+"TKM","Turkmenistan","Europe & Central Asia",58.3794,37.9509
+"TLA","Latin America & the Caribbean (IDA & IBRD countries)","Aggregates",,
+"TLS","Timor-Leste","East Asia & Pacific",125.567,-8.56667
+"TMN","Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)","Aggregates",,
+"TON","Tonga","East Asia & Pacific",-175.216,-21.136
+"TSA","South Asia (IDA & IBRD)","Aggregates",,
+"TSS","Sub-Saharan Africa (IDA & IBRD countries)","Aggregates",,
+"TTO","Trinidad and Tobago","Latin America & Caribbean ",-61.4789,10.6596
+"TUN","Tunisia","Middle East, North Africa, Afghanistan & Pakistan",10.21,36.7899
+"TUR","Turkiye","Europe & Central Asia",32.3606,39.7153
+"TUV","Tuvalu","East Asia & Pacific",179.089567,-8.6314877
+"TZA","Tanzania","Sub-Saharan Africa ",35.7382,-6.17486
+"UGA","Uganda","Sub-Saharan Africa ",32.5729,0.314269
+"UKR","Ukraine","Europe & Central Asia",30.5038,50.4536
+"UMC","Upper middle income","Aggregates",,
+"URY","Uruguay","Latin America & Caribbean ",-56.0675,-34.8941
+"USA","United States","North America",-77.032,38.8895
+"UZB","Uzbekistan","Europe & Central Asia",69.269,41.3052
+"VCT","St. Vincent and the Grenadines","Latin America & Caribbean ",-61.2653,13.2035
+"VEN","Venezuela, RB","Latin America & Caribbean ",-69.8371,9.08165
+"VGB","British Virgin Islands","Latin America & Caribbean ",-64.623056,18.431389
+"VIR","Virgin Islands (U.S.)","Latin America & Caribbean ",-64.8963,18.3358
+"VNM","Viet Nam","East Asia & Pacific",105.825,21.0069
+"VUT","Vanuatu","East Asia & Pacific",168.321,-17.7404
+"WLD","World","Aggregates",,
+"WSM","Samoa","East Asia & Pacific",-171.752,-13.8314
+"XKX","Kosovo","Europe & Central Asia",20.926,42.565
+"XZN","Sub-Saharan Africa excluding South Africa and Nigeria","Aggregates",,
+"YEM","Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",44.2075,15.352
+"ZAF","South Africa","Sub-Saharan Africa ",28.1871,-25.746
+"ZMB","Zambia","Sub-Saharan Africa ",28.2937,-15.3982
+"ZWE","Zimbabwe","Sub-Saharan Africa ",31.0672,-17.8312
+"COK","Cook Islands","East Asia & Pacific",-159.78,-21.21
+"TWN","Taiwan","East Asia & Pacific",121.56,25.04
+"AFR53","53 African countries","Sub-Saharan Africa",20,3

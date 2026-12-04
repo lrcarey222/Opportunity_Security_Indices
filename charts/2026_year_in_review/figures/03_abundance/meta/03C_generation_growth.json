@@ -1,0 +1,40 @@
+{
+  "id": "03C_generation_growth",
+  "family": "03_abundance",
+  "title": "Energy, not just capacity: where the new electricity came from",
+  "subtitle": "Change in annual electricity generation by source, 2021 to 2025 (or latest year)",
+  "notes": [
+    "Note: Segments left of zero are sources whose output fell (e.g. fossil generation displaced). Tick and label = net change. Weather, hydrology and demand also move year-to-year generation."
+  ],
+  "source": "Source: Ember Yearly Electricity Data (Dec 2026 release, CC BY 4.0).",
+  "files": {
+    "white": {
+      "png": "figures/03_abundance/white/03C_generation_growth.png",
+      "svg": "figures/03_abundance/white/03C_generation_growth.svg",
+      "pdf": "figures/03_abundance/white/03C_generation_growth.pdf"
+    },
+    "blue": {
+      "png": "figures/03_abundance/blue/03C_generation_growth.png",
+      "svg": "figures/03_abundance/blue/03C_generation_growth.svg"
+    },
+    "data": "figures/03_abundance/data/03C_generation_growth.csv"
+  },
+  "height_in": {
+    "white": 8.5215,
+    "blue": 8.5215
+  },
+  "rendered": "2026-12-02 19:10",
+  "measures": "Incremental annual generation by source between 2021 and the latest year.",
+  "finding": "Annual generation grew 2,010 TWh in China between 2021 and 2025 vs 366 TWh in the US; relative to 2021 output the fastest growth was Vietnam (+29%), India (+24%), China (+24%).",
+  "coverage": "As 03C_capacity_additions",
+  "vintage": "Ember release of 1 Dec 2026; IEA highlights Oct 2026 edition; WDI API Nov 2026; Eurostat Oct 2026; EIA EPA Oct 2026; METI Apr 2026; EPSIS retrieved 2 Dec 2026",
+  "publication": true,
+  "recommended": false,
+  "variant_of": "03C_capacity_additions",
+  "caveats": [
+    "Generation change mixes new capacity with utilisation, weather and demand."
+  ],
+  "data_quality": "high",
+  "originality": "medium",
+  "suitability": "high"
+}

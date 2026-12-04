@@ -1,0 +1,40 @@
+{
+  "id": "01B_hormuz_country_acceleration_analytical",
+  "family": "01_hormuz",
+  "title": "The sign of the EV response is stable across windows for most markets; a linear trend flatters Europe",
+  "subtitle": "Acceleration in EV share of new car sales after 28 Feb 2026 under four specifications (pp)",
+  "notes": [
+    "Note: columns 1-3: change in EV share vs a year earlier after the onset minus the same before it, for 3, 6 and 8-month windows. Column 4: mean gap between the observed share and a linear trend with calendar-month effects fitted Jan 2023-Feb 2026. The linear trend understates growth where adoption was already curving upward (EU, UK), so it overstates their response. EU members are covered by the EU aggregate; Mexico and Ukraine (wartime market) excluded."
+  ],
+  "source": "Source: NEIS analysis of Ember Monthly EV Sales (CC BY 4.0).",
+  "files": {
+    "white": {
+      "png": "figures/01_hormuz/white/01B_hormuz_country_acceleration_analytical.png",
+      "svg": "figures/01_hormuz/white/01B_hormuz_country_acceleration_analytical.svg",
+      "pdf": "figures/01_hormuz/white/01B_hormuz_country_acceleration_analytical.pdf"
+    },
+    "blue": {
+      "png": "figures/01_hormuz/blue/01B_hormuz_country_acceleration_analytical.png",
+      "svg": "figures/01_hormuz/blue/01B_hormuz_country_acceleration_analytical.svg"
+    },
+    "data": "figures/01_hormuz/data/01B_hormuz_country_acceleration_analytical.csv"
+  },
+  "height_in": {
+    "white": 9.1977,
+    "blue": 9.1977
+  },
+  "rendered": "2026-12-02 18:58",
+  "measures": "Robustness of the acceleration measure across windows and methods.",
+  "finding": "Signs agree across all five specifications (3/6/8-month windows, trend Mar-Aug and Mar-Oct) for 11 of 17 large markets (sensitivity_ranking.csv). EU: +0.3 pp (6-month YoY) vs +5.2 pp (trend).",
+  "coverage": "All non-EU countries with monthly data to Aug 2026 + EU + aggregates",
+  "vintage": "Retrieved 2026-12-02",
+  "caveats": [
+    "Trend fits use 38 months; Korea's and Thailand's series have subsidy-driven spikes that add noise."
+  ],
+  "publication": false,
+  "recommended": false,
+  "variant_of": "01B_hormuz_country_acceleration",
+  "data_quality": "High",
+  "originality": "High",
+  "suitability": "Analytical"
+}

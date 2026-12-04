@@ -1,0 +1,153 @@
+"series_id","label","category","quarter","value","index"
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2022Q1",3486.56951448682,119.186931231679
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2022Q2",2946.17178737239,100.713659303004
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2022Q3",2733.36805881541,93.4390521982328
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2022Q4",2535.07122500391,86.6603572670836
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2023Q1",2958.86382391051,101.147531302336
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2023Q2",3259.9583371306,111.440322222548
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2023Q3",3607.0627430277,123.305942220651
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2023Q4",3649.78572721018,124.766409696378
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2024Q1",4525.56377452043,154.704518621289
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2024Q2",5014.06911820118,171.403870967963
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2024Q3",5121.225651763,175.066972576461
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2024Q4",5095.06993473292,174.172850249622
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2025Q1",4902.63380293989,167.594500983615
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2025Q2",4628.97817021762,158.239696800618
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2025Q3",5809.76207204044,198.604304223839
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2025Q4",6951.2495603642,237.625580067436
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2026Q1",7887.96763499337,269.646898523991
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2026Q2",11507.6571241438,393.384480818232
+"eq_SOX","Semiconductor stocks (SOX)","Financial","2026Q3",12005.2568441102,410.394720642252
+"eq_SPX","S&P 500","Financial","2022Q1",4463.85548387097,108.86226261148
+"eq_SPX","S&P 500","Financial","2022Q2",4105.66709677419,100.126944364417
+"eq_SPX","S&P 500","Financial","2022Q3",3980.35109375,97.0708007056599
+"eq_SPX","S&P 500","Financial","2022Q4",3851.97349206349,93.9399923184426
+"eq_SPX","S&P 500","Financial","2023Q1",4000.06451612903,97.5515617365112
+"eq_SPX","S&P 500","Financial","2023Q2",4206.07290322581,102.575590676814
+"eq_SPX","S&P 500","Financial","2023Q3",4458.13746031746,108.722814328724
+"eq_SPX","S&P 500","Financial","2023Q4",4464.90761904762,108.887921555037
+"eq_SPX","S&P 500","Financial","2024Q1",4992.54098360656,121.755578696433
+"eq_SPX","S&P 500","Financial","2024Q2",5246.62650793651,127.95208868098
+"eq_SPX","S&P 500","Financial","2024Q3",5543.46921875,135.19133942636
+"eq_SPX","S&P 500","Financial","2024Q4",5907.04296875,144.057993195541
+"eq_SPX","S&P 500","Financial","2025Q1",5894.81783333333,143.759852741174
+"eq_SPX","S&P 500","Financial","2025Q2",5732.06048387097,139.790608355207
+"eq_SPX","S&P 500","Financial","2025Q3",6427.73875,156.756460044197
+"eq_SPX","S&P 500","Financial","2025Q4",6777.5671875,165.287900044818
+"eq_SPX","S&P 500","Financial","2026Q1",6819.04885245902,166.299534028187
+"eq_SPX","S&P 500","Financial","2026Q2",7270.94967741935,177.320264080701
+"eq_SPX","S&P 500","Financial","2026Q3",7618.51484375,185.796508562271
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2022Q1",1.35701e+11,89.8182468031029
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2022Q2",1.41819e+11,93.867649784226
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2022Q3",1.48408e+11,98.2287998729184
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2022Q4",1.51084e+11,100
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2023Q1",1.49492e+11,98.9462815387467
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2023Q2",1.45917e+11,96.5800481851156
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2023Q3",1.43552e+11,95.0146938127135
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2023Q4",1.47227e+11,97.4471155119007
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2024Q1",1.5759e+11,104.306213761881
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2024Q2",1.77022e+11,117.167933070345
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2024Q3",1.98937e+11,131.673108998967
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2024Q4",2.28342e+11,151.135792009743
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2025Q1",2.55955e+11,169.412379868153
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2025Q2",2.91349e+11,192.839082894284
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2025Q3",3.29758e+11,218.261364538932
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2025Q4",3.76051e+11,248.901935347224
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2026Q1",4.33899e+11,287.190569484525
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2026Q2",5.10703e+11,338.025866405443
+"capex_big4","Hyperscaler capex (MSFT, GOOGL, AMZN, META)","Investment","2026Q3",6.15355e+11,407.293293796828
+"semi_world","Chip-equipment sales (world)","Investment","2022Q1",1.0376e+11,96.3864375290293
+"semi_world","Chip-equipment sales (world)","Investment","2022Q2",1.0532e+11,97.835578262889
+"semi_world","Chip-equipment sales (world)","Investment","2022Q3",1.0728e+11,99.6562935438922
+"semi_world","Chip-equipment sales (world)","Investment","2022Q4",1.0765e+11,100
+"semi_world","Chip-equipment sales (world)","Investment","2023Q1",1.0981e+11,102.006502554575
+"semi_world","Chip-equipment sales (world)","Investment","2023Q2",1.0918e+11,101.421272642824
+"semi_world","Chip-equipment sales (world)","Investment","2023Q3",1.0599e+11,98.4579656293544
+"semi_world","Chip-equipment sales (world)","Investment","2023Q4",1.0625e+11,98.6994890849977
+"semi_world","Chip-equipment sales (world)","Investment","2024Q1",1.0582e+11,98.3000464468184
+"semi_world","Chip-equipment sales (world)","Investment","2024Q2",1.068e+11,99.21040408732
+"semi_world","Chip-equipment sales (world)","Investment","2024Q3",1.1162e+11,103.687877380399
+"semi_world","Chip-equipment sales (world)","Investment","2024Q4",1.1714e+11,108.81560613098
+"semi_world","Chip-equipment sales (world)","Investment","2025Q1",1.2277e+11,114.045517882025
+"semi_world","Chip-equipment sales (world)","Investment","2025Q2",1.2906e+11,119.888527635857
+"semi_world","Chip-equipment sales (world)","Investment","2025Q3",1.3234e+11,122.935438922434
+"semi_world","Chip-equipment sales (world)","Investment","2025Q4",1.3505e+11,125.452856479331
+"semi_world","Chip-equipment sales (world)","Investment","2026Q1",1.3955e+11,129.633070134696
+"semi_world","Chip-equipment sales (world)","Investment","2026Q2",1.4701e+11,136.562935438922
+"semi_world","Chip-equipment sales (world)","Investment","2026Q3",,
+"vip_data_center","US data-centre construction","Investment","2022Q1",10943333333.3333,87.1486876596872
+"vip_data_center","US data-centre construction","Investment","2022Q2",12158666666.6667,96.8271559876567
+"vip_data_center","US data-centre construction","Investment","2022Q3",1.3488e+10,107.413478448419
+"vip_data_center","US data-centre construction","Investment","2022Q4",13638333333.3333,108.610677904237
+"vip_data_center","US data-centre construction","Investment","2023Q1",17174666666.6667,136.772737830574
+"vip_data_center","US data-centre construction","Investment","2023Q2",18303333333.3333,145.76102465408
+"vip_data_center","US data-centre construction","Investment","2023Q3",20474666666.6667,163.052725885125
+"vip_data_center","US data-centre construction","Investment","2023Q4",23940666666.6667,190.654676975147
+"vip_data_center","US data-centre construction","Investment","2024Q1",2.8301e+10,225.378770282377
+"vip_data_center","US data-centre construction","Investment","2024Q2",31881333333.3333,253.891230049441
+"vip_data_center","US data-centre construction","Investment","2024Q3",36789333333.3333,292.976739556027
+"vip_data_center","US data-centre construction","Investment","2024Q4",41900666666.6667,333.681521053855
+"vip_data_center","US data-centre construction","Investment","2025Q1",46114333333.3333,367.237614891993
+"vip_data_center","US data-centre construction","Investment","2025Q2",49292666666.6667,392.548694296049
+"vip_data_center","US data-centre construction","Investment","2025Q3",49187333333.3333,391.709858313701
+"vip_data_center","US data-centre construction","Investment","2025Q4",54254666666.6667,432.064239970801
+"vip_data_center","US data-centre construction","Investment","2026Q1",5.7231e+10,455.766665560607
+"vip_data_center","US data-centre construction","Investment","2026Q2",66747333333.3333,531.551249294887
+"vip_data_center","US data-centre construction","Investment","2026Q3",89284666666.6667,711.03029498623
+"cap_us_total","US generating capacity","Electricity","2022Q1",1152883800,99.550277525447
+"cap_us_total","US generating capacity","Electricity","2022Q2",1157436200,99.9433723745609
+"cap_us_total","US generating capacity","Electricity","2022Q3",1158338400,100.021276375279
+"cap_us_total","US generating capacity","Electricity","2022Q4",1163709600,100.485073724713
+"cap_us_total","US generating capacity","Electricity","2023Q1",1167461100,100.809011719276
+"cap_us_total","US generating capacity","Electricity","2023Q2",1170975900,101.112510923139
+"cap_us_total","US generating capacity","Electricity","2023Q3",1176878800,101.622219996339
+"cap_us_total","US generating capacity","Electricity","2023Q4",1191722700,102.903974813745
+"cap_us_total","US generating capacity","Electricity","2024Q1",1198489700,103.488297993596
+"cap_us_total","US generating capacity","Electricity","2024Q2",1207099800,104.231770878307
+"cap_us_total","US generating capacity","Electricity","2024Q3",1216035800,105.003384877885
+"cap_us_total","US generating capacity","Electricity","2024Q4",1232731400,106.445032000912
+"cap_us_total","US generating capacity","Electricity","2025Q1",1242044600,107.249216815244
+"cap_us_total","US generating capacity","Electricity","2025Q2",1254671500,108.339536064492
+"cap_us_total","US generating capacity","Electricity","2025Q3",1265898300,109.308958182942
+"cap_us_total","US generating capacity","Electricity","2025Q4",1284296900,110.897657526345
+"cap_us_total","US generating capacity","Electricity","2026Q1",1293303700,111.675385029859
+"cap_us_total","US generating capacity","Electricity","2026Q2",1313197400,113.393184651997
+"cap_us_total","US generating capacity","Electricity","2026Q3",1324497000,114.368892972234
+"elec_us_sales","US electricity sales","Electricity","2022Q1",3838153887850,97.7333498037088
+"elec_us_sales","US electricity sales","Electricity","2022Q2",3878635364620,98.7641553538087
+"elec_us_sales","US electricity sales","Electricity","2022Q3",3906588049730,99.475932325664
+"elec_us_sales","US electricity sales","Electricity","2022Q4",3927169073360,100
+"elec_us_sales","US electricity sales","Electricity","2023Q1",3903164179570,99.3887481455067
+"elec_us_sales","US electricity sales","Electricity","2023Q2",3869742822950,98.5377189182011
+"elec_us_sales","US electricity sales","Electricity","2023Q3",3876527106990,98.7104714509612
+"elec_us_sales","US electricity sales","Electricity","2023Q4",3874253362490,98.6525736508531
+"elec_us_sales","US electricity sales","Electricity","2024Q1",3893692255850,99.1475585368328
+"elec_us_sales","US electricity sales","Electricity","2024Q2",3941477674580,100.36434899931
+"elec_us_sales","US electricity sales","Electricity","2024Q3",3950451844820,100.592863995032
+"elec_us_sales","US electricity sales","Electricity","2024Q4",3975381837590,101.227672232323
+"elec_us_sales","US electricity sales","Electricity","2025Q1",4023969365060,102.464887299013
+"elec_us_sales","US electricity sales","Electricity","2025Q2",4037886071010,102.819257220196
+"elec_us_sales","US electricity sales","Electricity","2025Q3",4054729730590,103.248158020374
+"elec_us_sales","US electricity sales","Electricity","2025Q4",4079909359910,103.889322911665
+"elec_us_sales","US electricity sales","Electricity","2026Q1",4082858083330,103.964408128647
+"elec_us_sales","US electricity sales","Electricity","2026Q2",4099141109850,104.379033173198
+"elec_us_sales","US electricity sales","Electricity","2026Q3",4154256515650,105.782471751228
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2022Q1",61104342100,89.130446661173
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2022Q2",63473172600,92.585764454859
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2022Q3",65967639200,96.2243425754698
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2022Q4",68556082000,100
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2023Q1",69591558000,101.510407202092
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2023Q2",70734855900,103.178089873922
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2023Q3",72525456800,105.789967402163
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2023Q4",73807034800,107.659353695271
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2024Q1",75437425600,110.037539193094
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2024Q2",76986386300,112.296945878558
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2024Q3",78033321800,113.824068592485
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2024Q4",78710662100,114.812077650529
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2025Q1",80681108500,117.686288577577
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2025Q2",82662921100,120.577078923501
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2025Q3",84569833700,123.358615651344
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2025Q4",86624448200,126.35559920125
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2026Q1",86890954900,126.744341807631
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2026Q2",87396612600,127.481924360847
+"elec_va_commercial","Virginia commercial electricity sales","Electricity","2026Q3",89053421000,129.898644149472

@@ -1,0 +1,41 @@
+{
+  "id": "02A_ai_common_index_sensitivity",
+  "family": "02_ai",
+  "title": "The base period reshuffles the leaders, not the gap between AI spending and the grid",
+  "subtitle": "Latest value of each Chart 2A series under three specifications",
+  "notes": [
+    "Note: Real = deflated by CPI-U (all items; up 14% from the 2022 average to 2026Q3); physical series (electricity, capacity) are not deflated. A Q1-2022 base raises flows indexed to the year to Q1 2022 and lowers equities (SOX 410 -> 344), because 2022 was a bear market."
+  ],
+  "source": "Sources: as Chart 2A; BLS CPI-U via FRED (CPIAUCSL).",
+  "files": {
+    "white": {
+      "png": "figures/02_ai/white/02A_ai_common_index_sensitivity.png",
+      "svg": "figures/02_ai/white/02A_ai_common_index_sensitivity.svg",
+      "pdf": "figures/02_ai/white/02A_ai_common_index_sensitivity.pdf"
+    },
+    "blue": {
+      "png": "figures/02_ai/blue/02A_ai_common_index_sensitivity.png",
+      "svg": "figures/02_ai/blue/02A_ai_common_index_sensitivity.svg"
+    },
+    "data": "figures/02_ai/data/02A_ai_common_index_sensitivity.csv"
+  },
+  "height_in": {
+    "white": 6.1211,
+    "blue": 6.1211
+  },
+  "rendered": "2026-12-02 18:50",
+  "measures": "Robustness of the 2A index to base period (2022 average vs Q1 2022) and to deflation.",
+  "finding": "Data-centre construction, hyperscaler capex and chip stocks stay between 344 and 816 under every specification, against 106-146 for the electricity series. A Q1-2022 base puts capex (453) above chip stocks (344) and Virginia commercial sales (146) above chip-equipment sales (142). CPI deflation lowers USD series by about 12%. Finance-lease assets move the MSFT+AMZN capex index from 397 to 408.",
+  "coverage": "As Chart 2A",
+  "vintage": "As Chart 2A",
+  "publication": false,
+  "recommended": false,
+  "variant_of": "02A_ai_common_index",
+  "caveats": [
+    "CPI is a consumer deflator; investment-goods deflators (e.g. for data-centre construction) rose differently.",
+    "Equity series are price returns; total returns would add roughly 1 percentage point a year for the S&P 500."
+  ],
+  "data_quality": "high",
+  "originality": "n/a (robustness)",
+  "suitability": "analytical"
+}

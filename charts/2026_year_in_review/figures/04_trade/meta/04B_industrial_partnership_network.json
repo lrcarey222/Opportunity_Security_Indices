@@ -1,0 +1,46 @@
+{
+  "id": "04B_industrial_partnership_network",
+  "family": "04_trade",
+  "title": "The US is the hub of 2026's new industrial deals, but China cut its own",
+  "subtitle": "Industrial cooperation agreements announced, concluded or put into effect in 2026 among 24 major economies and China's partners. Squares are plurilateral agreements; circles sized by manufacturing value added",
+  "notes": [
+    "Note: Lines are bilateral agreements (colour = main instrument, width = number of agreements, style = status); thin spokes join members to a plurilateral agreement rather than assuming bilateral ties. Schematic positions (west to east), not a map. Omitted here and shown in the analytical version: 31 smaller partners (mostly single US critical-minerals frameworks) and 10 smaller plurilateral agreements."
+  ],
+  "source": "Sources: NEIS 2026 agreements database (77 records verified against government, institution or company sources, Nov-Dec 2026), built on the NEIS partnership-agreements layer; World Bank WDI (manufacturing value added).",
+  "files": {
+    "white": {
+      "png": "figures/04_trade/white/04B_industrial_partnership_network.png",
+      "svg": "figures/04_trade/white/04B_industrial_partnership_network.svg",
+      "pdf": "figures/04_trade/white/04B_industrial_partnership_network.pdf"
+    },
+    "blue": {
+      "png": "figures/04_trade/blue/04B_industrial_partnership_network.png",
+      "svg": "figures/04_trade/blue/04B_industrial_partnership_network.svg"
+    },
+    "data": "figures/04_trade/data/04B_industrial_partnership_network.csv"
+  },
+  "height_in": {
+    "white": 8.8817,
+    "blue": 8.8817
+  },
+  "rendered": "2026-12-02 19:19",
+  "event_link": "The 2026 trade war (IEEPA tariffs struck down in Feb, Section 122/301 replacements) and China's rare-earth export controls pushed governments toward minerals frameworks, investment packages and managed-trade deals rather than conventional FTAs.",
+  "data_quality": "Medium: every 2026 record cites a primary or authoritative source, but the database is a curated census, not a complete enumeration; China-led and South-South agreements are under-captured.",
+  "vintage": "Agreements verified 2026-11-06 (NEIS layer) and 2026-12-02 (web checks); WDI MVA latest year per country (mostly 2023-2024).",
+  "measures": "Who signed what with whom in 2026: bilateral agreements as edges and plurilateral agreements as their own nodes.",
+  "finding": "The US appears in 47 of 76 international records, 37 of them bilateral; Japan, Korea, Australia and India form a dense allied core, while China's links run through managed-trade deals with the US, Canada and the EU and through its own ASEAN, Africa and Egypt arrangements.",
+  "coverage": "International agreements in the NEIS 2026 database; reduced to G20 economies plus actors in 3+ agreements",
+  "caveats": [
+    "A curated census: the count reflects what NEIS verified, not every agreement signed",
+    "Node area uses the latest WDI manufacturing value added (current US$); grey placeholders have no WDI value",
+    "Schematic west-to-east positions, not a map; smaller partners and plurilaterals are left to the analytical version"
+  ],
+  "publication": true,
+  "recommended": false,
+  "why_it_matters": "Shows the architecture forming under the tariff war is US-centred and minerals-heavy, with China pursuing a parallel set of trade arrangements.",
+  "question_2027": "Will the allied frameworks converge into the plurilateral ATCM with price floors, or stay a set of US bilateral spokes?",
+  "originality": "High: hypergraph treatment of plurilaterals on a hand-verified 2026 database",
+  "suitability": "Medium-high: legible at 800 px, dense centre",
+  "headline": "The US is the hub of 2026's new industrial deals, but China cut its own",
+  "subhead": "Industrial cooperation agreements of 2026 by partner, instrument and status"
+}

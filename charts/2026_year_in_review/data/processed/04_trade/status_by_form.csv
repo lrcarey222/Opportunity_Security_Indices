@@ -1,0 +1,11 @@
+"key","status","n","total","n_implementing","share_implementing"
+"Bilateral","announced",8,60,17,0.283333333333333
+"Bilateral","negotiation",1,60,17,0.283333333333333
+"Bilateral","signed",34,60,17,0.283333333333333
+"Bilateral","implementation",12,60,17,0.283333333333333
+"Bilateral","operational",5,60,17,0.283333333333333
+"Plurilateral or unilateral","announced",4,16,6,0.375
+"Plurilateral or unilateral","negotiation",1,16,6,0.375
+"Plurilateral or unilateral","signed",5,16,6,0.375
+"Plurilateral or unilateral","implementation",5,16,6,0.375
+"Plurilateral or unilateral","operational",1,16,6,0.375

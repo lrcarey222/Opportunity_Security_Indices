@@ -1,0 +1,72 @@
+"id","type","label","mva_usd","mva_year","n_agreements","region"
+"AFR53","bloc","Africa (53)",,,1,"Sub-Saharan Africa"
+"ARE","country","UAE",51773020762.1122,2024,3,"Middle East, North Africa, Afghanistan & Pakistan"
+"ARG","country","Argentina",92789674938.8777,2025,5,"Latin America & Caribbean "
+"ARM","country","Armenia",3214430893.25857,2025,1,"Europe & Central Asia"
+"AUS","country","Australia",95629870629.9839,2025,15,"East Asia & Pacific"
+"BHR","country","Bahrain",9741488297.87234,2025,1,"Middle East, North Africa, Afghanistan & Pakistan"
+"BRA","country","Brazil",268398195760.876,2025,1,"Latin America & Caribbean "
+"BRN","country","Brunei",1493366027.87865,2025,2,"East Asia & Pacific"
+"CAN","country","Canada",205190749695.971,2022,7,"North America"
+"CHN","country","China",4822731276479.18,2025,6,"East Asia & Pacific"
+"COD","country","DR Congo",7187046625.33024,2025,1,"Sub-Saharan Africa "
+"COK","country","Cook Islands",,,1,"East Asia & Pacific"
+"COL","country","Colombia",45261991593.3619,2025,1,"Latin America & Caribbean "
+"DEU","country","Germany",889626684095.685,2025,6,"Europe & Central Asia"
+"ECU","country","Ecuador",17249286900,2025,1,"Latin America & Caribbean "
+"EGY","country","Egypt",52958009070.0409,2025,2,"Middle East, North Africa, Afghanistan & Pakistan"
+"EU","bloc","EU",3031607091312.37,2025,17,"Europe & Central Asia"
+"FIN","country","Finland",45148476249.0195,2025,1,"Europe & Central Asia"
+"FRA","country","France",319336285542.705,2025,5,"Europe & Central Asia"
+"GBR","country","UK",307302176387.788,2025,9,"Europe & Central Asia"
+"GIN","country","Guinea",2537658127.78817,2022,1,"Sub-Saharan Africa "
+"HUN","country","Hungary",37328054029.5633,2025,1,"Europe & Central Asia"
+"IDN","country","Indonesia",275613348601.304,2025,4,"East Asia & Pacific"
+"IND","country","India",532923979711.023,2025,14,"South Asia"
+"ISR","country","Israel",60964810946.6201,2024,1,"Middle East, North Africa, Afghanistan & Pakistan"
+"ITA","country","Italy",382774103859.764,2025,3,"Europe & Central Asia"
+"JPN","country","Japan",788452296563.8,2024,23,"East Asia & Pacific"
+"KAZ","country","Kazakhstan",38909956336.9063,2025,1,"Europe & Central Asia"
+"KHM","country","Cambodia",14879481985.2565,2025,2,"East Asia & Pacific"
+"KOR","country","Korea",513523784647.99,2025,9,"East Asia & Pacific"
+"KWT","country","Kuwait",12172421773.2032,2025,1,"Middle East, North Africa, Afghanistan & Pakistan"
+"LAO","country","Laos",1668145078.6347,2025,2,"East Asia & Pacific"
+"LTU","country","Lithuania",12504690582.4278,2025,1,"Europe & Central Asia"
+"MAR","country","Morocco",27231992652.6422,2025,1,"Middle East, North Africa, Afghanistan & Pakistan"
+"MEX","country","Mexico",366082864474.962,2025,3,"Latin America & Caribbean "
+"MMR","country","Myanmar",20498109226.1905,2025,1,"East Asia & Pacific"
+"MYS","country","Malaysia",104334217154.978,2025,2,"East Asia & Pacific"
+"NCL","country","New Caledonia",,,1,"East Asia & Pacific"
+"OMN","country","Oman",10281849002.4231,2025,1,"Middle East, North Africa, Afghanistan & Pakistan"
+"PER","country","Peru",35713857587.31,2024,1,"Latin America & Caribbean "
+"PHL","country","Philippines",74671977425.2529,2025,3,"East Asia & Pacific"
+"POL","country","Poland",155796970736.434,2025,3,"Europe & Central Asia"
+"PRY","country","Paraguay",9573481296.64192,2025,2,"Latin America & Caribbean "
+"QAT","country","Qatar",16983791208.7912,2025,2,"Middle East, North Africa, Afghanistan & Pakistan"
+"RUS","country","Russia",349767677482.14,2025,2,"Europe & Central Asia"
+"SAU","country","Saudi Arabia",201969600000,2025,2,"Middle East, North Africa, Afghanistan & Pakistan"
+"SGP","country","Singapore",105251979043.176,2025,3,"East Asia & Pacific"
+"SVK","country","Slovakia",25025198668.8109,2025,1,"Europe & Central Asia"
+"THA","country","Thailand",137002985359.31,2025,2,"East Asia & Pacific"
+"TUR","country","Türkiye",228910150844.692,2024,1,"Europe & Central Asia"
+"UKR","country","Ukraine",17821420946.9622,2025,1,"Europe & Central Asia"
+"URY","country","Uruguay",8498386073.32418,2025,1,"Latin America & Caribbean "
+"USA","country","US",2497131582000,2021,47,"North America"
+"UZB","country","Uzbekistan",30542340852.927,2025,1,"Europe & Central Asia"
+"VNM","country","Vietnam",126245015106.721,2025,3,"East Asia & Pacific"
+"AG:ATCM-2026","agreement","Critical-minerals trade agreement (ATCM) talks",,,,
+"AG:QUAD-CMI-2026","agreement","Quad Critical Minerals Framework",,,,
+"AG:FORGE-2026","agreement","FORGE (successor to the MSP)",,,,
+"AG:G7-CMPA-2026","agreement","G7 Critical Minerals Production Alliance (round 2)",,,,
+"AG:G7-EVIAN-CM-2026","agreement","G7 Evian minerals declaration",,,,
+"AG:IEA-CMSP-2026","agreement","IEA Critical Minerals Security Programme",,,,
+"AG:EU-US-JPN-CM-2026","agreement","EU-US-Japan minerals statement",,,,
+"AG:QUAD-ENSEC-2026","agreement","Quad energy security initiative",,,,
+"AG:EXCESSCAP-2026","agreement","Excess-capacity platforms (15 economies)",,,,
+"AG:PAXSILICA-2026","agreement","Pax Silica (AI and chip supply chains)",,,,
+"AG:EU-MERCOSUR-2026","agreement","EU-Mercosur agreement",,,,
+"AG:GCC-GBR-FTA-2026","agreement","UK-GCC FTA",,,,
+"AG:ACFTA-3-2026","agreement","China-ASEAN FTA 3.0",,,,
+"AG:CHN-AFR-ZT-2026","agreement","China zero tariffs for Africa (53)",,,,
+"AG:JBIC-RINCON-2026","agreement","Rincon lithium co-financing (JBIC/EFA)",,,,
+"AG:AZEC-2026","agreement","AZEC (2026 oil-stockpiling work programme)",,,,

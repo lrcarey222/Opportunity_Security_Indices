@@ -1,0 +1,44 @@
+{
+  "id": "05F_capability_vs_strength_analytical",
+  "family": "05_industrial_policy",
+  "title": "Cell by cell: preserve, secure and catch-up cells carry the strongest policy",
+  "subtitle": "Strength vs capability for every country x technology x producing stage, coloured by the AIB strategic choice",
+  "notes": [
+    "Note: Country-technology pairs, 7 technologies, means over Extraction, Refining, Components and Assembly (the stages where the AIB competitive position applies). Capability = rank on the AIB competitive-position score among the 19 countries in each cell (0 weakest, 100 strongest). Bubble area = producing-stage subsidy value 2021-25 (diamonds: none measured; Russia unknown). Weak capability does not imply poor policy: catching up or securing supply can justify support exactly where capability is thin. Strength is need-coverage, so leaders (China) need less.",
+    "Colours: catch up orange, preserve blue, accelerate green, secure rose, partner purple, watch grey. Mean strength by choice: catch_up 22, not_assessed 4, partner 16, preserve 30, secure 24, watch 10."
+  ],
+  "source": "Sources: NEIS Industrial Policy Strength module (0.9.0); AIB Explorer strategic position table (competitive position, strategic need, industrial opportunity); NEIS subsidy-value ledgers.",
+  "files": {
+    "white": {
+      "png": "figures/05_industrial_policy/white/05F_capability_vs_strength_analytical.png",
+      "svg": "figures/05_industrial_policy/white/05F_capability_vs_strength_analytical.svg",
+      "pdf": "figures/05_industrial_policy/white/05F_capability_vs_strength_analytical.pdf"
+    },
+    "blue": {
+      "png": "figures/05_industrial_policy/blue/05F_capability_vs_strength_analytical.png",
+      "svg": "figures/05_industrial_policy/blue/05F_capability_vs_strength_analytical.svg"
+    },
+    "data": "figures/05_industrial_policy/data/05F_capability_vs_strength_analytical.csv"
+  },
+  "height_in": {
+    "white": 7.4127,
+    "blue": 7.4127
+  },
+  "rendered": "2026-12-02 18:58",
+  "coverage": "19 countries x 7 technologies x 4 producing stages",
+  "vintage": "IPS 0.9.0 (2026-11-30); AIB strategic_position_tbl (stages worktree, the table IPS used)",
+  "caveats": [
+    "Strength is need-coverage: by construction leaders with few uncovered constraints score lower.",
+    "Record depth differs by country.",
+    "Capability is a within-sample rank (19 countries) of the AIB competitive-position score; with the AIB percentile over ~220 countries instead the correlation is similar or stronger (see finding)."
+  ],
+  "event_link": "Moment 5: whether 2026 strategies reinforce strengths (Korea batteries, Japan materials) or try to build new capability (US, EU, India).",
+  "question_2027": "Will countries with strong policy but weak capability (US and EU in batteries and solar midstream) show capacity additions in 2027?",
+  "data_quality": "medium",
+  "originality": "high: joins two NEIS frameworks that are built to be independent (need never enters strength)",
+  "measures": "Cell-level strength vs capability, by stage, coloured by AIB choice.",
+  "finding": "Mean strength by AIB choice: catch_up 21.7, not_assessed 4.1, partner 15.5, preserve 29.6, secure 23.6, watch 9.6",
+  "publication": false,
+  "variant_of": "05F_capability_vs_strength",
+  "headline": "Cell by cell: preserve, secure and catch-up cells carry the strongest policy"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "01D_hormuz_crisis_comparison",
+  "family": "01_hormuz",
+  "title": "The 2026 oil shock was bigger than 2022's, and EV-share gains sped up after it rather than slowing",
+  "subtitle": "2022 energy crisis vs 2026 Hormuz crisis, aligned on the onset month (February); 6 months before to 9 months after",
+  "notes": [
+    "Note: month 0 = February 2022 (invasion 24 Feb) and February 2026 (war 28 Feb). Gas prices had already risen through late 2021, so the 2022 base is elevated. 2026 prices run to month 9 and EV data to month 8. EU big four = Germany, France, Italy, Spain (the EU aggregate starts in 2023). 2022 EV sales were also constrained by chip and supply shortages."
+  ],
+  "source": "Sources: NEIS analysis of EIA and IMF prices via FRED and Ember Monthly EV Sales.",
+  "files": {
+    "white": {
+      "png": "figures/01_hormuz/white/01D_hormuz_crisis_comparison.png",
+      "svg": "figures/01_hormuz/white/01D_hormuz_crisis_comparison.svg",
+      "pdf": "figures/01_hormuz/white/01D_hormuz_crisis_comparison.pdf"
+    },
+    "blue": {
+      "png": "figures/01_hormuz/blue/01D_hormuz_crisis_comparison.png",
+      "svg": "figures/01_hormuz/blue/01D_hormuz_crisis_comparison.svg"
+    },
+    "data": "figures/01_hormuz/data/01D_hormuz_crisis_comparison.csv"
+  },
+  "height_in": {
+    "white": 7.7068,
+    "blue": 7.7068
+  },
+  "rendered": "2026-12-02 18:59",
+  "measures": "Price shock size and EV-share response relative to onset, 2022 vs 2026.",
+  "finding": "Brent peak index 193 (2026) vs 152 (2022); European gas 270 vs 227. Mean YoY EV-share gain, months -6..-1 -> 1..8: World excl. China 2022 +4.0 -> +2.1 pp, 2026 +2.7 -> +3.5 pp; EU big four 2022 +8.2 -> +1.6, 2026 +8.3 -> +9.8; China 2022 +12.5 -> +13.5, 2026 +4.0 -> +8.9.",
+  "coverage": "2021-08 to 2022-11 and 2025-08 to latest",
+  "vintage": "Retrieved 2026-12-02",
+  "caveats": [
+    "Two episodes only; 2022 coincided with chip shortages and followed 2021's subsidy-driven EV boom in Europe; the EV share base differs (World excl. China ~7% vs ~13%).",
+    "2022 was primarily a gas/electricity shock in Europe, which raised EV running costs too; 2026 is primarily an oil shock, which widens EVs' running-cost advantage."
+  ],
+  "publication": true,
+  "recommended": false,
+  "variant_of": null,
+  "why_it_matters": "Tests the 'different response in the age of electricity' hypothesis against the last comparable shock.",
+  "event_link": "Aligns 28 Feb 2026 with 24 Feb 2022.",
+  "question_2027": "Does the 2026 gain persist, unlike 2022 when EV-share growth slowed in Europe after the shock?",
+  "data_quality": "High",
+  "originality": "High",
+  "suitability": "Medium-high"
+}
