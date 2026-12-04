@@ -1,0 +1,15 @@
+"estimand","group","dim","runs","p_min","dropped_at_min","p_max","dropped_at_max","share_p_below_05","est_min","est_max","sign_flips"
+"change","geopolitics","policy unit",21,0.124,"ISR",0.8745,"CHN",0,-1.41862436010556,-0.139538568563756,0
+"change","vulnerability","technology",9,0.087,"Electric Vehicles",0.871,"Solar",0,-1.45755052772684,2.82193139180731,3
+"change","competition","technology",9,0.003,"Electric Grid",0.515,"Batteries",0.888888888888889,-7.45691483623746,0.559803114676579,1
+"change","market_access","policy unit",21,0.003,"CHN",0.023,"CAN",1,2.480436549521,3.35729266120369,0
+"change","deployment","technology",9,0.3545,"Nuclear",0.882,"Electric Grid",0,-1.67164998466472,2.20179311549802,2
+"change","balance","policy unit",21,0.101,"BRA",0.9785,"MYS",0,-0.0762932042042621,1.36760430738197,1
+"change","leverage","policy unit",21,0.146,"VNM",0.412,"KOR",0,0.36723347592862,1.34727080549368,0
+"level","geopolitics","policy unit",21,0.1815,"CAN",0.7135,"CHN",0,0.42155204747914,2.00821961873985,0
+"level","vulnerability","technology",9,0.059,"Electric Vehicles",1,"Wind",0,-1.65328206258291,2.41329293981758,3
+"level","competition","technology",9,0.004,"Electric Grid",0.433,"Batteries",0.888888888888889,-7.46297222554775,0.697717044511984,1
+"level","market_access","policy unit",21,0.0155,"RUS",0.084,"KOR",0.714285714285714,2.25751682273243,3.25069465428898,0
+"level","deployment","technology",9,0.308,"Nuclear",0.822,"Electric Grid",0,-1.50854230864639,2.31443200929012,2
+"level","balance","policy unit",21,0.0035,"EU",0.053,"MYS",0.904761904761905,2.48051586422624,3.84448299186285,0
+"level","leverage","policy unit",21,0.4485,"JPN",0.9155,"CAN",0,-0.826323963875142,0.224536209236678,1

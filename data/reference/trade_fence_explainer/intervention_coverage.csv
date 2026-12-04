@@ -1,0 +1,57 @@
+entry_id,row_id,short_label,instrument,coverage_rule,cells,coverage_note
+1,1,232 polysilicon: price floor (polysilicon),232 polysilicon: duty and price floors,hs,,HS codes in the snapshot
+2,2,232 polysilicon: price floor (ingots and wafers),232 polysilicon: duty and price floors,hs,,HS codes in the snapshot
+3,3,232 polysilicon: price floor (cells),232 polysilicon: duty and price floors,hs,,HS codes in the snapshot
+4,4,232 polysilicon: price floor (modules),232 polysilicon: duty and price floors,hs,,HS codes in the snapshot
+5,5,232 polysilicon: 15% duty on derivatives,232 polysilicon: duty and price floors,hs,,HS codes in the snapshot
+6,6,232 polysilicon: deal-partner 15% cap,232 polysilicon: partner caps,hs,,HS codes in the snapshot
+7,7,232 polysilicon: UK 10% rate,232 polysilicon: partner caps,hs,,HS codes in the snapshot
+8,8,232 polysilicon: onshoring tariff offsets,232 polysilicon: onshoring offsets,cells,Solar|Refining; Solar|Components,Covered Products: polysilicon; ingots; wafers; cells (modules excluded)
+9,9,232 polysilicon: partner price-floor equivalence,232 polysilicon: partner caps,cells,Solar|Refining; Solar|Components; Solar|Assembly,All Annex I/II codes
+10,10,232 polysilicon: import ban for false price documents,232 polysilicon: administration,hs,,HS codes in the snapshot
+11,11,232 polysilicon: anti-stockpiling rule,232 polysilicon: anti-stockpiling rule,hs,,HS codes in the snapshot
+12,12,232 polysilicon: drawback and FTZ conditions,232 polysilicon: administration,cells,Solar|Refining; Solar|Components; Solar|Assembly,All Annex I/II codes
+13,13,Solar AD/CVD: India,Solar AD/CVD 2026,hs,,HS codes in the snapshot
+14,14,Solar AD/CVD: Indonesia,Solar AD/CVD 2026,hs,,HS codes in the snapshot
+15,15,Solar AD/CVD: Laos,Solar AD/CVD 2026,hs,,HS codes in the snapshot
+16,16,OCTG AD: Austria (prelim.),OCTG AD 2026,hs,,HS codes in the snapshot
+17,17,OCTG AD: Taiwan (prelim.),OCTG AD 2026,cells,Oil|Assembly; Gas|Assembly,Same OCTG scope as the Austria and UAE cases
+18,18,OCTG AD: UAE (prelim.),OCTG AD 2026,hs,,HS codes in the snapshot
+19,19,Line pipe AD/CVD (initiation),Pipe AD/CVD 2026,hs,,HS codes in the snapshot
+20,20,Stainless line pipe AD (prelim.),Pipe AD/CVD 2026,cells,Oil|Assembly; Gas|Assembly,Line and pressure pipe sits in the oil and gas Assembly baskets (as row 19)
+21,21,Graphite electrodes AD/CVD (prelim.),Graphite electrodes AD/CVD,cells,,Large-diameter electrodes (HS 8545.11) are not in the basket
+22,22,Wind towers AD/CVD (sunset),Wind towers AD/CVD,cells,Wind|Components,HS 7308.20 sits in Wind Components
+23,23,Steel strand AD/CVD (sunset),Steel strand AD/CVD,cells,Electric Grid|Components,HS 7312.10 sits in Grid Components
+24,24,Copper tube AD (sunset),Copper tube AD,cells,,Refined copper tube (HS 7411.10) is not in the basket
+25,25,Power transformers AD (review),Power transformers AD,hs_row,49,Same order as row 49
+26,26,China 301 exclusions extended (incl. solar equipment),China 301 exclusions,cells,Solar|Components; Solar|Assembly,14 solar-manufacturing-equipment exclusions (HS 8486 in Solar Components and Assembly)
+27,27,China 301 maritime and shipbuilding,China 301 maritime,cells,,Cranes and maritime equipment are not in the basket
+28,28,BIS Affiliates Rule,BIS Affiliates Rule,all,,Export controls on EAR items to listed parties' affiliates (all stages)
+29,29,232 wind turbines (no tariff),232 wind turbines,cells,Wind|Components; Wind|Assembly,Plan of action; no duty
+30,30,232 robotics and machinery (no tariff),232 robotics and machinery,cells,,Industrial machinery is not in the basket
+31,31,232 drones,232 drones,cells,,Drone-specific parts; not in the basket as such
+32,32,232 processed critical minerals (no tariff),232 critical minerals,cells,Batteries|Refining; Electric Vehicles|Refining,Processed critical minerals and derivatives (no follow-on duty)
+33,33,232 metals: 14 proposed derivatives,232 metals derivatives (proposed),hs,,HS codes in the snapshot
+34,34,DPAS allocation order: black mass and tungsten scrap,DPAS black mass order,hs,,HS codes in the snapshot
+35,35,CBP withhold release order: Serbian copper,CBP copper WRO,cells,Electric Grid|Refining,Copper cathode and products sit in Grid Refining
+36,36,Graham Act Russia and Iran sanctions,Graham Act,cells,Oil|Extraction; Oil|Refining; Gas|Extraction; Gas|Refining; Nuclear|Refining,Oil; gas and nuclear fuel trade
+37,37,Outbound investment security program,Outbound investment (COINS Act),cells,,Semiconductors; quantum; AI (not in the basket)
+38,38,Securities-investment national emergency,IEEPA securities-investment ban,all,,Listed Chinese military-industrial companies (all stages)
+39,39,Vietnam 301 IP investigation,Vietnam 301 investigation,partner,VNM,All goods from Vietnam
+40,40,Section 337: PVDF resins,Section 337 PVDF,cells,Batteries|Refining,PVDF binder (HS 3904.69) sits in Batteries Refining
+41,41,CBP importer requirements rule,CBP importer rule,all,,All imports
+42,42,232 steel aluminium and copper,232 metals,s232,232 metals,Lines tagged 232 metals in the audit line table
+43,43,232 autos and parts,232 autos,s232,232 autos & parts,Lines tagged 232 autos and parts in the audit line table
+44,44,301 forced-labour action (60 economies),301 forced labour,all,,All goods from 60 economies except Section 232 goods and an exemption list
+45a,45,China 301 (lists 1-4A and 2024 increases),China 301 (lists 1-4A),partner,CHN,Goods from China: lists 1-4A (7.5-25%) cover most lines in every technology
+45b,45,China 301 2024 four-year-review increases,China 301 2024 increases,cells,Electric Vehicles|Assembly; Electric Vehicles|Components; Electric Vehicles|Refining; Batteries|Assembly; Batteries|Components; Batteries|Refining; Solar|Refining; Solar|Components; Solar|Assembly; Wind|Components; Batteries|Extraction; Electric Vehicles|Extraction,"2024 increases: EVs 100%; lithium-ion EV and non-EV batteries and battery parts 25%; natural graphite, permanent magnets and other critical minerals 25%; solar cells 50%; polysilicon and wafers 50% (magnets also in Wind Components; natural graphite in battery and EV Extraction)"
+46,46,Brazil 301 25%,Brazil 301,partner,BRA,All goods from Brazil except exemptions and Section 232 goods
+47,47,Canada 338,Canada 338,s338,,Basket codes in the Canada 338 autos basket (HTSUS note 51(b)(3))
+48,48,AD/CVD orders in the audit,AD/CVD (audit orders),adcvd,,Lines with an AD/CVD deposit in the audit line table
+49,49,Power transformers AD (Korea),Power transformers AD,hs,,HS codes in the snapshot
+50,50,232 semiconductors and trucks,232 semiconductors and trucks,cells,Electric Vehicles|Assembly,Medium and heavy trucks (electric trucks); chips are not in the basket
+51,51,201 solar safeguard (ended),201 solar safeguard,hs,,HS codes in the snapshot
+52,52,122 import surcharge (ended),122 surcharge,all,,All goods
+53,53,IEEPA tariffs (ended),IEEPA tariffs,all,,All goods
+54,54,Russian uranium import ban,Russian uranium ban,hs,,HS codes in the snapshot
+55,55,Graphite anode material AD/CVD (negative ITC),Graphite AAM AD/CVD,hs,,HS codes in the snapshot

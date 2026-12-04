@@ -48,7 +48,12 @@ module_origins: {"5520": Vietnam, "5490": Thailand, "5570": Malaysia, "5330": In
 battery_origins: {"5700": China, "5800": Korea, "5880": Japan, "5570": Malaysia, "5490": Thailand, "5520": Vietnam}
 # Battery ownership annotation: CM-FDI project table (processed directory) and destinations shown.
 cm_fdi_projects: cm_fdi_projects_tbl.rds
-ownership_destinations: [MYS, THA, IDN, KOR, HUN, USA]
+ownership_destinations: [MYS, THA, IDN, KOR, JPN, VNM, HUN, USA]
+# Chart 8B compares January-August of these two years (Census monthly files reach back to 2013).
+battery_compare_years: [2022, 2026]
+# Origins whose battery output comes mainly from domestic producers: there the CM-FDI projects are inbound investment
+# only (e.g. materials joint ventures), so the ownership column says so.
+ownership_domestic_led: [KOR, JPN]
 domestic_response: data/reference/trade_fence_explainer/us_domestic_response.csv
 policy_events: data/reference/trade_fence_explainer/chart8_policy_events.csv
 
@@ -94,3 +99,150 @@ datawrapper:
   folder_name: Trade fence explainer (Dec 2026)
   theme: neis
   registry: outputs/trade_fence_explainer/datawrapper_charts.csv
+
+# Chart 00d: global export growth by technology since 2020 (scripts/trade_fence_explainer/fetch_comtrade_world.R,
+# 03_build_trade_overview.R). UN Comtrade monthly exports of each technology's producing-stage HS6 basket by the
+# reporters below (Comtrade numeric codes; Hong Kong left out because its exports are mostly re-exports; Taiwan does
+# not report to Comtrade). The chart keeps a balanced panel: reporters with every month from 12 months before the
+# base month to the end month, where the end month is the latest one at which that panel still covers at least
+# `coverage` of the candidates' base-year exports. Index: 12-month rolling total, 12 months to `base_month` = 100.
+world_exports:
+  first_year: 2019
+  base_month: "2020-01"
+  coverage: 0.85
+  # Coverage is measured on clean-energy and grid exports (fuel exporters such as Russia, the UAE and Qatar stop
+  # reporting monthly, so the fuel lines cover reporting exporters only).
+  coverage_basis: clean
+  mirror_first_year: 2023
+  reporters: [156, 842, 276, 392, 410, 484, 528, 380, 251, 56, 124, 704, 458, 764, 699, 702, 826, 724, 616, 203, 682, 579,
+              36, 784, 76, 360, 152, 757, 752, 208, 246, 348, 703, 642, 792, 376, 608, 398, 634, 620, 372, 554, 710, 32, 170,
+              604, 818, 504, 512, 414, 566, 643, 40, 300, 100, 705, 191, 440, 428, 233, 442, 804, 31, 12, 218, 48, 400, 586,
+              50, 144, 116]
+
+# Chart 00e: global distortive policy interventions in electro-industrial sectors since 2010
+# (scripts/trade_fence_explainer/05_build_nipo_timeseries.R). Global Trade Alert New Industrial Policy Observatory
+# export; one count per GTA intervention (Entry ID), by announcement year. In scope: GTA initial assessment
+# "Distortive"; names at least one HS6 code of the nine technologies' producing-stage basket; names no more than
+# max_hs_codes codes (broader entries are economy-wide sanction lists and tariff schedules, counted apart); not
+# implemented by an international financial institution (multilateral development banks).
+nipo:
+  extract: data/raw/GTA NIPO - October 2026.xlsx
+  as_of: "2026-10-05"
+  label: October 2026 extract (as of 5 October 2026)
+  attribution: New Industrial Policy Observatory by Global Trade Alert, October 2026 extract
+  # Earlier extracts, used only to show how much recent years change between extracts (new entries, re-coding, removals).
+  vintages:
+    - {label: February 2026, file: data/raw/GTA NIPO - February 2026.xlsx}
+    - {label: June 2026, file: data/raw/GTA NIPO - June 2026.xlsx}
+    - {label: July 2026, file: data/raw/GTA NIPO - July 2026.xlsx}
+  assessment: Distortive
+  first_year: 2010
+  # The chart's bars run to last_full_year; years from provisional_from are still filling in (drawn on a shaded band).
+  # The partial current year is compared over the same 1 January - as_of window instead of drawn as a bar.
+  last_full_year: 2025
+  provisional_from: 2025
+  max_hs_codes: 500
+  exclude_levels: [IFI]
+  # A title whose actor is a multilateral bank is an IFI measure whatever level GTA records (EIB loans appear both as
+  # IFI and as supra-national twins).
+  ifi_title: '^[^:]+: (EIB|EIF|NIB|EBRD|AIIB|European Investment (Bank|Fund)|Nordic Investment Bank)\b'
+  # Share of an intervention's named HS6 codes that must be electro-industrial for the "focused" series.
+  focused_share: 0.25
+  # NIPO lists HS 2022 codes; HS 2017 basket codes are matched through their successors (6815.10 carbon fibre, Wind).
+  hs2022_successors: {"681510": ["681511", "681512", "681513"]}
+  # Entry-level list (titles, dates, GTA ids) for traceability: written under data/processed (not published).
+  entries_out: trade_fence_explainer/nipo_00e_entries.csv
+  # Reviewed sector-targeted measures the product match misses (no or wrong HS codes, or economy-wide code lists).
+  include_list: data/reference/trade_fence_explainer/nipo_include_list.csv
+  # Documented misfit signatures (audit of 2026-11-11, scratch sample of 90 entries): each removes a family of entries
+  # that name a basket code for reasons unrelated to the nine technologies. Order matters only for labelling.
+  exclusions:
+    - id: china_listed_company
+      label: Chinese listed-company firm-year subsidy disclosures (documented only to 2024)
+      title: 'for listed compan(y|ies) .* in year [0-9]{4}'
+    - id: buy_america_steel
+      label: Buy America iron-and-steel conditions on transport, water and other grants
+      family: ["Localisation, procurement and FDI rules"]
+      min_codes: 100
+      hits_chapters: ["72", "73"]
+      keep_title: 'wind|transmission|solar|Low-No|zero.emission|critical mineral|battery|grid|electric|nuclear|hydrogen|energy'
+    - id: broadband
+      label: broadband grants (ReConnect and similar)
+      title: 'ReConnect|broadband'
+    - id: aircraft_engines
+      label: aircraft engines matched through gas-turbine codes
+      hits_within: ["841181", "841182", "841199"]
+      keep_title: 'power plant|power station|electricity|generation|utility|LNG|pipeline'
+    - id: semiconductors
+      label: chip programmes matched through generic semiconductor codes
+      hits_within: ["854129", "854130", "854190", "381800", "848610", "848620", "848690"]
+      title: 'semiconductor|\bchips?\b|CHIPS|microelectronic|foundry|integrated circuit|artificial intelligence|\bAI\b|wafer fab'
+      keep_title: 'power semiconductor|power electronic|silicon carbide|\bSiC\b|solar|photovoltaic'
+    - id: general_vehicles
+      label: support for vehicles in general (no electric-vehicle reference)
+      hits_chapters: ["87"]
+      exempt_families: [Import tariffs and barriers, Trade defence, Export restrictions]
+      keep_title: 'electric|\bEVs?\b|battery|new energy|\bNEVs?\b|zero.emission|hybrid|charging|plug.in|electrification|clean mobility'
+  eu_members: [Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece,
+               Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania,
+               Slovakia, Slovenia, Spain, Sweden]
+
+# Charts 05c-05e: the posture question in three lenses (scripts/trade_fence_explainer/07_build_posture_lenses.R). The
+# posture engine table (USA rows) is read from the processed directory; thresholds are the engine and audit lines.
+posture_lenses:
+  posture_table: outputs/strategic_position_tbl.csv
+  # Chart 05c reads US supply-chain need recomputed on the latest US trade (06_update_us_need.R): latest | engine.
+  need_basis: latest
+  high_fence: 15
+  high_deploy: 0.6
+  # Chart 05e x-axis: deployment_need (all three families) or one family: dn_demand (demand adequacy), dn_policy_gap,
+  # dn_system. The family scores are percentiles within the technology across economies, like deployment_need.
+  deploy_x: dn_demand
+  high_need: 0.67
+  high_prize: 0.6
+
+# Chart 05c: US supply-chain need recomputed on January-August 2026 US trade (scripts/trade_fence_explainer/06_update_us_need.R).
+# Engine inputs as of the engine run (copied from the stages worktree into data/processed); the US value of each
+# trade-based measure is the engine value moved by its January-August change between baseline_year and latest_year.
+need_update:
+  index_outputs: outputs/index_outputs.rds
+  import_exposure: import_exposure_tbl.rds
+  trade_balance: trade_concentration_tbl.rds
+  baseline_year: 2024
+  latest_year: 2026
+
+# Chart 09: US interventions mapped to technologies, stages and stated objectives (scripts/trade_fence_explainer/
+# 08_build_objective_map.R). Objectives are read from each instrument's own text (reviewed table); coverage rules per
+# snapshot row (reviewed table). Line-tagged rules count a cell when the measure reaches this share of its 2024 imports.
+objective_map:
+  coverage: data/reference/trade_fence_explainer/intervention_coverage.csv
+  objectives: data/reference/trade_fence_explainer/intervention_objectives.csv
+  s338_check: data/reference/trade_fence_explainer/s338_hts_check.csv
+  min_import_share: 0.01
+  carveouts: data/reference/trade_fence_explainer/intervention_carveouts.csv
+
+# TRI regression (scripts/trade_fence_explainer/10_tri_regression.R; plan in outputs/trade_fence_explainer/regression/ANALYSIS_PLAN.md).
+tri_regression:
+  trade_year: 2024
+  partners_iso3: [CHN, MEX, CAN, JPN, DEU, KOR, VNM, TWN, IRL, IND, GBR, ITA, FRA, CHE, MYS, THA, BRA, SGP, NLD, IDN, ISR, BEL, SAU, ESP, RUS, COL, AUT, AUS, SWE, CHL]
+  partners_m49: [156, 484, 124, 392, 276, 410, 704, 490, 372, 699, 826, 380, 251, 757, 458, 764, 76, 702, 528, 360, 376, 56, 682, 724, 643, 170, 40, 36, 752, 152]
+  eu_members: [DEU, IRL, ITA, FRA, NLD, BEL, ESP, AUT, SWE]
+  min_dyad_imports: 1000000
+  min_rate_coverage: 0.5
+  bootstrap_draws: 99999
+  robustness_bootstrap_draws: 1999
+  output_dir: outputs/trade_fence_explainer/regression
+  # fitted models and the estimation frame for 11 and 12 (under the processed directory; not published)
+  models_out: trade_fence_explainer/tri_regression_models.rds
+  reference_dir: data/reference/trade_fence_explainer/regression
+  partner_totals_file: data/raw/comtrade_us_partner_2024/us_partner_trade_2024.json
+  bilateral_dir: data/raw/comtrade_us_bilateral
+  eu27: [AUT, BEL, BGR, HRV, CYP, CZE, DNK, EST, FIN, FRA, DEU, GRC, HUN, IRL, ITA, LVA, LTU, LUX, MLT, NLD, POL, PRT, ROU, SVK, SVN, ESP, SWE]
+  # US free trade agreements in force (USTR), among the 30 partners; checked against the market-access research file.
+  fta_partners: [AUS, CAN, CHL, COL, ISR, KOR, MEX, SGP]
+
+# 25 November 2026 USTR determinations and proposed actions in the 14 Section 301 structural-excess-capacity
+# investigations (proposed, not in force): reference tables from scripts/trade_fence_explainer/fetch_ustr_301_secp.py and
+# build_ustr_301_secp_reference.py; scenarios in 01b_ustr_proposal.R (sourced by 01_build_data.R).
+ustr_proposal:
+  reference_dir: data/reference/trade_fence_explainer
