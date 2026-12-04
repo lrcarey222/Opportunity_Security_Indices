@@ -1,9 +1,9 @@
 "variant","scenario","tech_prior","tech","supply_chain","n_top","n_countries","share_top","n_top_baseline","share_top_baseline","change_share"
-"none","none",TRUE,"Batteries","Extraction",50,176,0.284090909090909,45,0.255681818181818,0.0284090909090909
-"none","none",TRUE,"Nuclear","Extraction",40,176,0.227272727272727,32,0.181818181818182,0.0454545454545454
+"none","none",TRUE,"Batteries","Extraction",50,176,0.284090909090909,46,0.261363636363636,0.0227272727272728
+"none","none",TRUE,"Nuclear","Extraction",39,176,0.221590909090909,31,0.176136363636364,0.0454545454545454
 "none","none",TRUE,"Solar","Deployment",21,176,0.119318181818182,30,0.170454545454545,-0.0511363636363636
-"none","none",TRUE,"Solar","Extraction",19,176,0.107954545454545,18,0.102272727272727,0.00568181818181818
-"none","none",TRUE,"Batteries","Deployment",14,176,0.0795454545454545,17,0.0965909090909091,-0.0170454545454545
+"none","none",TRUE,"Solar","Extraction",20,176,0.113636363636364,19,0.107954545454545,0.00568181818181818
+"none","none",TRUE,"Batteries","Deployment",14,176,0.0795454545454545,16,0.0909090909090909,-0.0113636363636364
 "none","none",TRUE,"Green Hydrogen","Deployment",13,176,0.0738636363636364,15,0.0852272727272727,-0.0113636363636364
 "none","none",TRUE,"Batteries","Recovery",4,176,0.0227272727272727,4,0.0227272727272727,0
 "none","none",TRUE,"Batteries","Refining",4,176,0.0227272727272727,3,0.0170454545454545,0.00568181818181818
@@ -27,6 +27,7 @@
 "none","none",TRUE,"Gas","Deployment",0,176,0,0,0,0
 "none","none",TRUE,"Gas","Extraction",0,176,0,0,0,0
 "none","none",TRUE,"Gas","Refining",0,176,0,0,0,0
+"none","none",TRUE,"Green Hydrogen","Assembly",0,176,0,0,0,0
 "none","none",TRUE,"Green Hydrogen","Refining",0,176,0,0,0,0
 "none","none",TRUE,"Nuclear","Components",0,176,0,0,0,0
 "none","none",TRUE,"Nuclear","Deployment",0,176,0,0,0,0
@@ -36,12 +37,12 @@
 "none","none",TRUE,"Solar","Components",0,176,0,0,0,0
 "none","none",TRUE,"Solar","Refining",0,176,0,0,0,0
 "none","none",TRUE,"Wind","Refining",0,176,0,0,0,0
-"none_no_tech","none",FALSE,"Batteries","Extraction",47,176,0.267045454545455,45,0.255681818181818,0.0113636363636364
-"none_no_tech","none",FALSE,"Nuclear","Extraction",24,176,0.136363636363636,32,0.181818181818182,-0.0454545454545455
+"none_no_tech","none",FALSE,"Batteries","Extraction",47,176,0.267045454545455,46,0.261363636363636,0.00568181818181818
+"none_no_tech","none",FALSE,"Nuclear","Extraction",24,176,0.136363636363636,31,0.176136363636364,-0.0397727272727273
 "none_no_tech","none",FALSE,"Green Hydrogen","Deployment",23,176,0.130681818181818,15,0.0852272727272727,0.0454545454545455
 "none_no_tech","none",FALSE,"Solar","Deployment",19,176,0.107954545454545,30,0.170454545454545,-0.0625
-"none_no_tech","none",FALSE,"Solar","Extraction",16,176,0.0909090909090909,18,0.102272727272727,-0.0113636363636364
-"none_no_tech","none",FALSE,"Batteries","Deployment",13,176,0.0738636363636364,17,0.0965909090909091,-0.0227272727272727
+"none_no_tech","none",FALSE,"Solar","Extraction",16,176,0.0909090909090909,19,0.107954545454545,-0.0170454545454545
+"none_no_tech","none",FALSE,"Batteries","Deployment",13,176,0.0738636363636364,16,0.0909090909090909,-0.0170454545454545
 "none_no_tech","none",FALSE,"Electric Vehicles","Deployment",6,176,0.0340909090909091,0,0,0.0340909090909091
 "none_no_tech","none",FALSE,"Green Hydrogen","Extraction",5,176,0.0284090909090909,4,0.0227272727272727,0.00568181818181818
 "none_no_tech","none",FALSE,"Batteries","Recovery",4,176,0.0227272727272727,4,0.0227272727272727,0
@@ -66,6 +67,7 @@
 "none_no_tech","none",FALSE,"Electric Grid","Refining",0,176,0,2,0.0113636363636364,-0.0113636363636364
 "none_no_tech","none",FALSE,"Electric Vehicles","Refining",0,176,0,0,0,0
 "none_no_tech","none",FALSE,"Gas","Assembly",0,176,0,0,0,0
+"none_no_tech","none",FALSE,"Green Hydrogen","Assembly",0,176,0,0,0,0
 "none_no_tech","none",FALSE,"Green Hydrogen","Refining",0,176,0,0,0,0
 "none_no_tech","none",FALSE,"Nuclear","Components",0,176,0,0,0,0
 "none_no_tech","none",FALSE,"Nuclear","Deployment",0,176,0,0,0,0
@@ -73,11 +75,11 @@
 "none_no_tech","none",FALSE,"Solar","Components",0,176,0,0,0,0
 "none_no_tech","none",FALSE,"Solar","Refining",0,176,0,0,0,0
 "none_no_tech","none",FALSE,"Wind","Refining",0,176,0,0,0,0
-"equal_share","equal_share",TRUE,"Batteries","Extraction",45,176,0.255681818181818,45,0.255681818181818,0
-"equal_share","equal_share",TRUE,"Nuclear","Extraction",32,176,0.181818181818182,32,0.181818181818182,0
+"equal_share","equal_share",TRUE,"Batteries","Extraction",46,176,0.261363636363636,46,0.261363636363636,0
+"equal_share","equal_share",TRUE,"Nuclear","Extraction",31,176,0.176136363636364,31,0.176136363636364,0
 "equal_share","equal_share",TRUE,"Solar","Deployment",30,176,0.170454545454545,30,0.170454545454545,0
-"equal_share","equal_share",TRUE,"Solar","Extraction",18,176,0.102272727272727,18,0.102272727272727,0
-"equal_share","equal_share",TRUE,"Batteries","Deployment",17,176,0.0965909090909091,17,0.0965909090909091,0
+"equal_share","equal_share",TRUE,"Solar","Extraction",19,176,0.107954545454545,19,0.107954545454545,0
+"equal_share","equal_share",TRUE,"Batteries","Deployment",16,176,0.0909090909090909,16,0.0909090909090909,0
 "equal_share","equal_share",TRUE,"Green Hydrogen","Deployment",15,176,0.0852272727272727,15,0.0852272727272727,0
 "equal_share","equal_share",TRUE,"Batteries","Recovery",4,176,0.0227272727272727,4,0.0227272727272727,0
 "equal_share","equal_share",TRUE,"Green Hydrogen","Extraction",4,176,0.0227272727272727,4,0.0227272727272727,0
@@ -101,6 +103,7 @@
 "equal_share","equal_share",TRUE,"Gas","Deployment",0,176,0,0,0,0
 "equal_share","equal_share",TRUE,"Gas","Extraction",0,176,0,0,0,0
 "equal_share","equal_share",TRUE,"Gas","Refining",0,176,0,0,0,0
+"equal_share","equal_share",TRUE,"Green Hydrogen","Assembly",0,176,0,0,0,0
 "equal_share","equal_share",TRUE,"Green Hydrogen","Refining",0,176,0,0,0,0
 "equal_share","equal_share",TRUE,"Nuclear","Components",0,176,0,0,0,0
 "equal_share","equal_share",TRUE,"Nuclear","Deployment",0,176,0,0,0,0
@@ -110,12 +113,12 @@
 "equal_share","equal_share",TRUE,"Solar","Components",0,176,0,0,0,0
 "equal_share","equal_share",TRUE,"Solar","Refining",0,176,0,0,0,0
 "equal_share","equal_share",TRUE,"Wind","Refining",0,176,0,0,0,0
-"equal_share_no_tech","equal_share",FALSE,"Batteries","Extraction",40,176,0.227272727272727,45,0.255681818181818,-0.0284090909090909
+"equal_share_no_tech","equal_share",FALSE,"Batteries","Extraction",41,176,0.232954545454545,46,0.261363636363636,-0.0284090909090909
 "equal_share_no_tech","equal_share",FALSE,"Green Hydrogen","Deployment",29,176,0.164772727272727,15,0.0852272727272727,0.0795454545454545
 "equal_share_no_tech","equal_share",FALSE,"Solar","Deployment",26,176,0.147727272727273,30,0.170454545454545,-0.0227272727272727
-"equal_share_no_tech","equal_share",FALSE,"Nuclear","Extraction",19,176,0.107954545454545,32,0.181818181818182,-0.0738636363636364
-"equal_share_no_tech","equal_share",FALSE,"Solar","Extraction",16,176,0.0909090909090909,18,0.102272727272727,-0.0113636363636364
-"equal_share_no_tech","equal_share",FALSE,"Batteries","Deployment",15,176,0.0852272727272727,17,0.0965909090909091,-0.0113636363636364
+"equal_share_no_tech","equal_share",FALSE,"Nuclear","Extraction",19,176,0.107954545454545,31,0.176136363636364,-0.0681818181818182
+"equal_share_no_tech","equal_share",FALSE,"Solar","Extraction",16,176,0.0909090909090909,19,0.107954545454545,-0.0170454545454545
+"equal_share_no_tech","equal_share",FALSE,"Batteries","Deployment",14,176,0.0795454545454545,16,0.0909090909090909,-0.0113636363636364
 "equal_share_no_tech","equal_share",FALSE,"Electric Vehicles","Deployment",6,176,0.0340909090909091,0,0,0.0340909090909091
 "equal_share_no_tech","equal_share",FALSE,"Oil","Deployment",6,176,0.0340909090909091,1,0.00568181818181818,0.0284090909090909
 "equal_share_no_tech","equal_share",FALSE,"Electric Vehicles","Components",3,176,0.0170454545454545,0,0,0.0170454545454545
@@ -140,6 +143,7 @@
 "equal_share_no_tech","equal_share",FALSE,"Electric Grid","Refining",0,176,0,2,0.0113636363636364,-0.0113636363636364
 "equal_share_no_tech","equal_share",FALSE,"Electric Vehicles","Refining",0,176,0,0,0,0
 "equal_share_no_tech","equal_share",FALSE,"Gas","Assembly",0,176,0,0,0,0
+"equal_share_no_tech","equal_share",FALSE,"Green Hydrogen","Assembly",0,176,0,0,0,0
 "equal_share_no_tech","equal_share",FALSE,"Green Hydrogen","Refining",0,176,0,0,0,0
 "equal_share_no_tech","equal_share",FALSE,"Nuclear","Components",0,176,0,0,0,0
 "equal_share_no_tech","equal_share",FALSE,"Nuclear","Deployment",0,176,0,0,0,0
@@ -147,14 +151,14 @@
 "equal_share_no_tech","equal_share",FALSE,"Solar","Components",0,176,0,0,0,0
 "equal_share_no_tech","equal_share",FALSE,"Solar","Refining",0,176,0,0,0,0
 "equal_share_no_tech","equal_share",FALSE,"Wind","Refining",0,176,0,0,0,0
-"parent","parent",TRUE,"Batteries","Extraction",53,176,0.301136363636364,45,0.255681818181818,0.0454545454545455
-"parent","parent",TRUE,"Nuclear","Extraction",46,176,0.261363636363636,32,0.181818181818182,0.0795454545454545
-"parent","parent",TRUE,"Solar","Extraction",23,176,0.130681818181818,18,0.102272727272727,0.0284090909090909
+"parent","parent",TRUE,"Batteries","Extraction",53,176,0.301136363636364,46,0.261363636363636,0.0397727272727273
+"parent","parent",TRUE,"Nuclear","Extraction",45,176,0.255681818181818,31,0.176136363636364,0.0795454545454545
+"parent","parent",TRUE,"Solar","Extraction",24,176,0.136363636363636,19,0.107954545454545,0.0284090909090909
 "parent","parent",TRUE,"Solar","Deployment",11,176,0.0625,30,0.170454545454545,-0.107954545454545
 "parent","parent",TRUE,"Batteries","Refining",8,176,0.0454545454545455,3,0.0170454545454545,0.0284090909090909
 "parent","parent",TRUE,"Green Hydrogen","Deployment",8,176,0.0454545454545455,15,0.0852272727272727,-0.0397727272727273
 "parent","parent",TRUE,"Batteries","Recovery",6,176,0.0340909090909091,4,0.0227272727272727,0.0113636363636364
-"parent","parent",TRUE,"Batteries","Deployment",5,176,0.0284090909090909,17,0.0965909090909091,-0.0681818181818182
+"parent","parent",TRUE,"Batteries","Deployment",5,176,0.0284090909090909,16,0.0909090909090909,-0.0625
 "parent","parent",TRUE,"Green Hydrogen","Extraction",4,176,0.0227272727272727,4,0.0227272727272727,0
 "parent","parent",TRUE,"Electric Grid","Refining",2,176,0.0113636363636364,2,0.0113636363636364,0
 "parent","parent",TRUE,"Wind","Refining",2,176,0.0113636363636364,0,0,0.0113636363636364
@@ -176,6 +180,7 @@
 "parent","parent",TRUE,"Gas","Deployment",0,176,0,0,0,0
 "parent","parent",TRUE,"Gas","Extraction",0,176,0,0,0,0
 "parent","parent",TRUE,"Gas","Refining",0,176,0,0,0,0
+"parent","parent",TRUE,"Green Hydrogen","Assembly",0,176,0,0,0,0
 "parent","parent",TRUE,"Green Hydrogen","Refining",0,176,0,0,0,0
 "parent","parent",TRUE,"Nuclear","Components",0,176,0,0,0,0
 "parent","parent",TRUE,"Nuclear","Deployment",0,176,0,0,0,0
@@ -184,14 +189,14 @@
 "parent","parent",TRUE,"Oil","Deployment",0,176,0,1,0.00568181818181818,-0.00568181818181818
 "parent","parent",TRUE,"Oil","Extraction",0,176,0,0,0,0
 "parent","parent",TRUE,"Wind","Deployment",0,176,0,1,0.00568181818181818,-0.00568181818181818
-"parent_no_tech","parent",FALSE,"Batteries","Extraction",50,176,0.284090909090909,45,0.255681818181818,0.0284090909090909
-"parent_no_tech","parent",FALSE,"Nuclear","Extraction",35,176,0.198863636363636,32,0.181818181818182,0.0170454545454545
-"parent_no_tech","parent",FALSE,"Solar","Extraction",21,176,0.119318181818182,18,0.102272727272727,0.0170454545454545
+"parent_no_tech","parent",FALSE,"Batteries","Extraction",50,176,0.284090909090909,46,0.261363636363636,0.0227272727272728
+"parent_no_tech","parent",FALSE,"Nuclear","Extraction",35,176,0.198863636363636,31,0.176136363636364,0.0227272727272727
+"parent_no_tech","parent",FALSE,"Solar","Extraction",21,176,0.119318181818182,19,0.107954545454545,0.0113636363636364
 "parent_no_tech","parent",FALSE,"Green Hydrogen","Deployment",13,176,0.0738636363636364,15,0.0852272727272727,-0.0113636363636364
 "parent_no_tech","parent",FALSE,"Green Hydrogen","Extraction",8,176,0.0454545454545455,4,0.0227272727272727,0.0227272727272727
 "parent_no_tech","parent",FALSE,"Solar","Deployment",7,176,0.0397727272727273,30,0.170454545454545,-0.130681818181818
 "parent_no_tech","parent",FALSE,"Batteries","Refining",6,176,0.0340909090909091,3,0.0170454545454545,0.0170454545454545
-"parent_no_tech","parent",FALSE,"Batteries","Deployment",5,176,0.0284090909090909,17,0.0965909090909091,-0.0681818181818182
+"parent_no_tech","parent",FALSE,"Batteries","Deployment",5,176,0.0284090909090909,16,0.0909090909090909,-0.0625
 "parent_no_tech","parent",FALSE,"Batteries","Recovery",5,176,0.0284090909090909,4,0.0227272727272727,0.00568181818181818
 "parent_no_tech","parent",FALSE,"Electric Vehicles","Deployment",4,176,0.0227272727272727,0,0,0.0227272727272727
 "parent_no_tech","parent",FALSE,"Oil","Components",4,176,0.0227272727272727,0,0,0.0227272727272727
@@ -217,29 +222,30 @@
 "parent_no_tech","parent",FALSE,"Electric Vehicles","Refining",0,176,0,0,0,0
 "parent_no_tech","parent",FALSE,"Gas","Assembly",0,176,0,0,0,0
 "parent_no_tech","parent",FALSE,"Gas","Deployment",0,176,0,0,0,0
+"parent_no_tech","parent",FALSE,"Green Hydrogen","Assembly",0,176,0,0,0,0
 "parent_no_tech","parent",FALSE,"Nuclear","Components",0,176,0,0,0,0
 "parent_no_tech","parent",FALSE,"Nuclear","Deployment",0,176,0,0,0,0
 "parent_no_tech","parent",FALSE,"Solar","Refining",0,176,0,0,0,0
 "parent_no_tech","parent",FALSE,"Wind","Deployment",0,176,0,1,0.00568181818181818,-0.00568181818181818
-"manufacturing_focused","manufacturing_focused",TRUE,"Batteries","Extraction",29,176,0.164772727272727,45,0.255681818181818,-0.0909090909090909
-"manufacturing_focused","manufacturing_focused",TRUE,"Nuclear","Extraction",21,176,0.119318181818182,32,0.181818181818182,-0.0625
-"manufacturing_focused","manufacturing_focused",TRUE,"Nuclear","Assembly",17,176,0.0965909090909091,1,0.00568181818181818,0.0909090909090909
+"manufacturing_focused","manufacturing_focused",TRUE,"Batteries","Extraction",29,176,0.164772727272727,46,0.261363636363636,-0.0965909090909091
+"manufacturing_focused","manufacturing_focused",TRUE,"Nuclear","Extraction",20,176,0.113636363636364,31,0.176136363636364,-0.0625
+"manufacturing_focused","manufacturing_focused",TRUE,"Nuclear","Assembly",16,176,0.0909090909090909,1,0.00568181818181818,0.0852272727272727
 "manufacturing_focused","manufacturing_focused",TRUE,"Electric Grid","Components",13,176,0.0738636363636364,1,0.00568181818181818,0.0681818181818182
-"manufacturing_focused","manufacturing_focused",TRUE,"Solar","Components",12,176,0.0681818181818182,0,0,0.0681818181818182
-"manufacturing_focused","manufacturing_focused",TRUE,"Solar","Extraction",12,176,0.0681818181818182,18,0.102272727272727,-0.0340909090909091
+"manufacturing_focused","manufacturing_focused",TRUE,"Solar","Components",13,176,0.0738636363636364,0,0,0.0738636363636364
+"manufacturing_focused","manufacturing_focused",TRUE,"Batteries","Assembly",12,176,0.0681818181818182,0,0,0.0681818181818182
+"manufacturing_focused","manufacturing_focused",TRUE,"Solar","Extraction",12,176,0.0681818181818182,19,0.107954545454545,-0.0397727272727273
 "manufacturing_focused","manufacturing_focused",TRUE,"Batteries","Refining",11,176,0.0625,3,0.0170454545454545,0.0454545454545455
-"manufacturing_focused","manufacturing_focused",TRUE,"Batteries","Assembly",10,176,0.0568181818181818,0,0,0.0568181818181818
 "manufacturing_focused","manufacturing_focused",TRUE,"Nuclear","Components",10,176,0.0568181818181818,0,0,0.0568181818181818
 "manufacturing_focused","manufacturing_focused",TRUE,"Solar","Deployment",9,176,0.0511363636363636,30,0.170454545454545,-0.119318181818182
 "manufacturing_focused","manufacturing_focused",TRUE,"Green Hydrogen","Deployment",8,176,0.0454545454545455,15,0.0852272727272727,-0.0397727272727273
 "manufacturing_focused","manufacturing_focused",TRUE,"Batteries","Components",7,176,0.0397727272727273,1,0.00568181818181818,0.0340909090909091
 "manufacturing_focused","manufacturing_focused",TRUE,"Electric Vehicles","Components",4,176,0.0227272727272727,0,0,0.0227272727272727
-"manufacturing_focused","manufacturing_focused",TRUE,"Batteries","Deployment",3,176,0.0170454545454545,17,0.0965909090909091,-0.0795454545454545
+"manufacturing_focused","manufacturing_focused",TRUE,"Batteries","Deployment",3,176,0.0170454545454545,16,0.0909090909090909,-0.0738636363636364
 "manufacturing_focused","manufacturing_focused",TRUE,"Batteries","Recovery",3,176,0.0170454545454545,4,0.0227272727272727,-0.00568181818181818
-"manufacturing_focused","manufacturing_focused",TRUE,"Oil","Components",2,176,0.0113636363636364,0,0,0.0113636363636364
 "manufacturing_focused","manufacturing_focused",TRUE,"Electric Grid","Assembly",1,176,0.00568181818181818,0,0,0.00568181818181818
 "manufacturing_focused","manufacturing_focused",TRUE,"Geothermal","Deployment",1,176,0.00568181818181818,1,0.00568181818181818,0
 "manufacturing_focused","manufacturing_focused",TRUE,"Green Hydrogen","Extraction",1,176,0.00568181818181818,4,0.0227272727272727,-0.0170454545454545
+"manufacturing_focused","manufacturing_focused",TRUE,"Oil","Components",1,176,0.00568181818181818,0,0,0.00568181818181818
 "manufacturing_focused","manufacturing_focused",TRUE,"Wind","Deployment",1,176,0.00568181818181818,1,0.00568181818181818,0
 "manufacturing_focused","manufacturing_focused",TRUE,"Wind","Refining",1,176,0.00568181818181818,0,0,0.00568181818181818
 "manufacturing_focused","manufacturing_focused",TRUE,"Coal","Deployment",0,176,0,0,0,0
@@ -252,6 +258,7 @@
 "manufacturing_focused","manufacturing_focused",TRUE,"Gas","Deployment",0,176,0,0,0,0
 "manufacturing_focused","manufacturing_focused",TRUE,"Gas","Extraction",0,176,0,0,0,0
 "manufacturing_focused","manufacturing_focused",TRUE,"Gas","Refining",0,176,0,0,0,0
+"manufacturing_focused","manufacturing_focused",TRUE,"Green Hydrogen","Assembly",0,176,0,0,0,0
 "manufacturing_focused","manufacturing_focused",TRUE,"Green Hydrogen","Refining",0,176,0,0,0,0
 "manufacturing_focused","manufacturing_focused",TRUE,"Nuclear","Deployment",0,176,0,0,0,0
 "manufacturing_focused","manufacturing_focused",TRUE,"Oil","Assembly",0,176,0,0,0,0
@@ -259,18 +266,18 @@
 "manufacturing_focused","manufacturing_focused",TRUE,"Oil","Extraction",0,176,0,0,0,0
 "manufacturing_focused","manufacturing_focused",TRUE,"Solar","Refining",0,176,0,0,0,0
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Oil","Components",32,176,0.181818181818182,0,0,0.181818181818182
-"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Batteries","Extraction",26,176,0.147727272727273,45,0.255681818181818,-0.107954545454545
+"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Batteries","Extraction",26,176,0.147727272727273,46,0.261363636363636,-0.113636363636364
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Electric Vehicles","Components",14,176,0.0795454545454545,0,0,0.0795454545454545
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Green Hydrogen","Deployment",13,176,0.0738636363636364,15,0.0852272727272727,-0.0113636363636364
-"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Nuclear","Extraction",11,176,0.0625,32,0.181818181818182,-0.119318181818182
-"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Batteries","Assembly",10,176,0.0568181818181818,0,0,0.0568181818181818
-"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Nuclear","Assembly",10,176,0.0568181818181818,1,0.00568181818181818,0.0511363636363636
-"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Solar","Components",10,176,0.0568181818181818,0,0,0.0568181818181818
-"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Batteries","Components",6,176,0.0340909090909091,1,0.00568181818181818,0.0284090909090909
+"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Batteries","Assembly",11,176,0.0625,0,0,0.0625
+"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Nuclear","Extraction",11,176,0.0625,31,0.176136363636364,-0.113636363636364
+"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Solar","Components",11,176,0.0625,0,0,0.0625
+"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Nuclear","Assembly",9,176,0.0511363636363636,1,0.00568181818181818,0.0454545454545455
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Oil","Assembly",6,176,0.0340909090909091,0,0,0.0340909090909091
-"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Solar","Extraction",6,176,0.0340909090909091,18,0.102272727272727,-0.0681818181818182
+"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Solar","Extraction",6,176,0.0340909090909091,19,0.107954545454545,-0.0738636363636364
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Batteries","Refining",5,176,0.0284090909090909,3,0.0170454545454545,0.0113636363636364
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Solar","Deployment",5,176,0.0284090909090909,30,0.170454545454545,-0.142045454545455
+"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Batteries","Components",4,176,0.0227272727272727,1,0.00568181818181818,0.0170454545454545
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Nuclear","Components",4,176,0.0227272727272727,0,0,0.0227272727272727
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Electric Grid","Components",3,176,0.0170454545454545,1,0.00568181818181818,0.0113636363636364
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Electric Vehicles","Deployment",3,176,0.0170454545454545,0,0,0.0170454545454545
@@ -279,10 +286,11 @@
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Gas","Deployment",1,176,0.00568181818181818,0,0,0.00568181818181818
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Gas","Extraction",1,176,0.00568181818181818,0,0,0.00568181818181818
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Geothermal","Deployment",1,176,0.00568181818181818,1,0.00568181818181818,0
+"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Green Hydrogen","Assembly",1,176,0.00568181818181818,0,0,0.00568181818181818
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Oil","Deployment",1,176,0.00568181818181818,1,0.00568181818181818,0
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Oil","Extraction",1,176,0.00568181818181818,0,0,0.00568181818181818
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Wind","Deployment",1,176,0.00568181818181818,1,0.00568181818181818,0
-"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Batteries","Deployment",0,176,0,17,0.0965909090909091,-0.0965909090909091
+"manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Batteries","Deployment",0,176,0,16,0.0909090909090909,-0.0909090909090909
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Batteries","Recovery",0,176,0,4,0.0227272727272727,-0.0227272727272727
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Coal","Deployment",0,176,0,0,0,0
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Coal","Extraction",0,176,0,0,0,0
@@ -295,9 +303,9 @@
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Nuclear","Deployment",0,176,0,0,0,0
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Solar","Refining",0,176,0,0,0,0
 "manufacturing_focused_no_tech","manufacturing_focused",FALSE,"Wind","Refining",0,176,0,0,0,0
-"resource_security_focused","resource_security_focused",TRUE,"Nuclear","Extraction",61,176,0.346590909090909,32,0.181818181818182,0.164772727272727
-"resource_security_focused","resource_security_focused",TRUE,"Batteries","Extraction",56,176,0.318181818181818,45,0.255681818181818,0.0625
-"resource_security_focused","resource_security_focused",TRUE,"Solar","Extraction",26,176,0.147727272727273,18,0.102272727272727,0.0454545454545455
+"resource_security_focused","resource_security_focused",TRUE,"Nuclear","Extraction",60,176,0.340909090909091,31,0.176136363636364,0.164772727272727
+"resource_security_focused","resource_security_focused",TRUE,"Batteries","Extraction",56,176,0.318181818181818,46,0.261363636363636,0.0568181818181818
+"resource_security_focused","resource_security_focused",TRUE,"Solar","Extraction",27,176,0.153409090909091,19,0.107954545454545,0.0454545454545455
 "resource_security_focused","resource_security_focused",TRUE,"Batteries","Refining",15,176,0.0852272727272727,3,0.0170454545454545,0.0681818181818182
 "resource_security_focused","resource_security_focused",TRUE,"Green Hydrogen","Extraction",6,176,0.0340909090909091,4,0.0227272727272727,0.0113636363636364
 "resource_security_focused","resource_security_focused",TRUE,"Electric Grid","Refining",3,176,0.0170454545454545,2,0.0113636363636364,0.00568181818181818
@@ -308,7 +316,7 @@
 "resource_security_focused","resource_security_focused",TRUE,"Solar","Deployment",1,176,0.00568181818181818,30,0.170454545454545,-0.164772727272727
 "resource_security_focused","resource_security_focused",TRUE,"Batteries","Assembly",0,176,0,0,0,0
 "resource_security_focused","resource_security_focused",TRUE,"Batteries","Components",0,176,0,1,0.00568181818181818,-0.00568181818181818
-"resource_security_focused","resource_security_focused",TRUE,"Batteries","Deployment",0,176,0,17,0.0965909090909091,-0.0965909090909091
+"resource_security_focused","resource_security_focused",TRUE,"Batteries","Deployment",0,176,0,16,0.0909090909090909,-0.0909090909090909
 "resource_security_focused","resource_security_focused",TRUE,"Batteries","Recovery",0,176,0,4,0.0227272727272727,-0.0227272727272727
 "resource_security_focused","resource_security_focused",TRUE,"Coal","Deployment",0,176,0,0,0,0
 "resource_security_focused","resource_security_focused",TRUE,"Coal","Extraction",0,176,0,0,0,0
@@ -322,6 +330,7 @@
 "resource_security_focused","resource_security_focused",TRUE,"Gas","Extraction",0,176,0,0,0,0
 "resource_security_focused","resource_security_focused",TRUE,"Gas","Refining",0,176,0,0,0,0
 "resource_security_focused","resource_security_focused",TRUE,"Geothermal","Deployment",0,176,0,1,0.00568181818181818,-0.00568181818181818
+"resource_security_focused","resource_security_focused",TRUE,"Green Hydrogen","Assembly",0,176,0,0,0,0
 "resource_security_focused","resource_security_focused",TRUE,"Green Hydrogen","Deployment",0,176,0,15,0.0852272727272727,-0.0852272727272727
 "resource_security_focused","resource_security_focused",TRUE,"Nuclear","Assembly",0,176,0,1,0.00568181818181818,-0.00568181818181818
 "resource_security_focused","resource_security_focused",TRUE,"Nuclear","Components",0,176,0,0,0,0
@@ -332,9 +341,9 @@
 "resource_security_focused","resource_security_focused",TRUE,"Oil","Extraction",0,176,0,0,0,0
 "resource_security_focused","resource_security_focused",TRUE,"Solar","Components",0,176,0,0,0,0
 "resource_security_focused","resource_security_focused",TRUE,"Wind","Deployment",0,176,0,1,0.00568181818181818,-0.00568181818181818
-"resource_security_focused_no_tech","resource_security_focused",FALSE,"Nuclear","Extraction",54,176,0.306818181818182,32,0.181818181818182,0.125
-"resource_security_focused_no_tech","resource_security_focused",FALSE,"Batteries","Extraction",53,176,0.301136363636364,45,0.255681818181818,0.0454545454545455
-"resource_security_focused_no_tech","resource_security_focused",FALSE,"Solar","Extraction",25,176,0.142045454545455,18,0.102272727272727,0.0397727272727273
+"resource_security_focused_no_tech","resource_security_focused",FALSE,"Nuclear","Extraction",54,176,0.306818181818182,31,0.176136363636364,0.130681818181818
+"resource_security_focused_no_tech","resource_security_focused",FALSE,"Batteries","Extraction",53,176,0.301136363636364,46,0.261363636363636,0.0397727272727273
+"resource_security_focused_no_tech","resource_security_focused",FALSE,"Solar","Extraction",25,176,0.142045454545455,19,0.107954545454545,0.0340909090909091
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Batteries","Refining",13,176,0.0738636363636364,3,0.0170454545454545,0.0568181818181818
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Green Hydrogen","Extraction",10,176,0.0568181818181818,4,0.0227272727272727,0.0340909090909091
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Oil","Extraction",4,176,0.0227272727272727,0,0,0.0227272727272727
@@ -349,7 +358,7 @@
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Electric Vehicles","Refining",1,176,0.00568181818181818,0,0,0.00568181818181818
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Batteries","Assembly",0,176,0,0,0,0
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Batteries","Components",0,176,0,1,0.00568181818181818,-0.00568181818181818
-"resource_security_focused_no_tech","resource_security_focused",FALSE,"Batteries","Deployment",0,176,0,17,0.0965909090909091,-0.0965909090909091
+"resource_security_focused_no_tech","resource_security_focused",FALSE,"Batteries","Deployment",0,176,0,16,0.0909090909090909,-0.0909090909090909
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Batteries","Recovery",0,176,0,4,0.0227272727272727,-0.0227272727272727
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Coal","Deployment",0,176,0,0,0,0
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Electric Grid","Assembly",0,176,0,0,0,0
@@ -360,6 +369,7 @@
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Gas","Assembly",0,176,0,0,0,0
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Gas","Deployment",0,176,0,0,0,0
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Geothermal","Deployment",0,176,0,1,0.00568181818181818,-0.00568181818181818
+"resource_security_focused_no_tech","resource_security_focused",FALSE,"Green Hydrogen","Assembly",0,176,0,0,0,0
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Nuclear","Assembly",0,176,0,1,0.00568181818181818,-0.00568181818181818
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Nuclear","Components",0,176,0,0,0,0
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Nuclear","Deployment",0,176,0,0,0,0
@@ -370,14 +380,14 @@
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Solar","Deployment",0,176,0,30,0.170454545454545,-0.170454545454545
 "resource_security_focused_no_tech","resource_security_focused",FALSE,"Wind","Deployment",0,176,0,1,0.00568181818181818,-0.00568181818181818
 "deployment_focused","deployment_focused",TRUE,"Solar","Deployment",66,176,0.375,30,0.170454545454545,0.204545454545455
-"deployment_focused","deployment_focused",TRUE,"Batteries","Deployment",38,176,0.215909090909091,17,0.0965909090909091,0.119318181818182
+"deployment_focused","deployment_focused",TRUE,"Batteries","Deployment",38,176,0.215909090909091,16,0.0909090909090909,0.125
 "deployment_focused","deployment_focused",TRUE,"Green Hydrogen","Deployment",35,176,0.198863636363636,15,0.0852272727272727,0.113636363636364
-"deployment_focused","deployment_focused",TRUE,"Nuclear","Extraction",9,176,0.0511363636363636,32,0.181818181818182,-0.130681818181818
-"deployment_focused","deployment_focused",TRUE,"Batteries","Extraction",6,176,0.0340909090909091,45,0.255681818181818,-0.221590909090909
+"deployment_focused","deployment_focused",TRUE,"Nuclear","Extraction",9,176,0.0511363636363636,31,0.176136363636364,-0.125
+"deployment_focused","deployment_focused",TRUE,"Batteries","Extraction",6,176,0.0340909090909091,46,0.261363636363636,-0.227272727272727
 "deployment_focused","deployment_focused",TRUE,"Geothermal","Deployment",4,176,0.0227272727272727,1,0.00568181818181818,0.0170454545454545
 "deployment_focused","deployment_focused",TRUE,"Wind","Deployment",4,176,0.0227272727272727,1,0.00568181818181818,0.0170454545454545
 "deployment_focused","deployment_focused",TRUE,"Electric Vehicles","Deployment",3,176,0.0170454545454545,0,0,0.0170454545454545
-"deployment_focused","deployment_focused",TRUE,"Solar","Extraction",3,176,0.0170454545454545,18,0.102272727272727,-0.0852272727272727
+"deployment_focused","deployment_focused",TRUE,"Solar","Extraction",3,176,0.0170454545454545,19,0.107954545454545,-0.0909090909090909
 "deployment_focused","deployment_focused",TRUE,"Electric Grid","Refining",2,176,0.0113636363636364,2,0.0113636363636364,0
 "deployment_focused","deployment_focused",TRUE,"Batteries","Refining",1,176,0.00568181818181818,3,0.0170454545454545,-0.0113636363636364
 "deployment_focused","deployment_focused",TRUE,"Electric Grid","Components",1,176,0.00568181818181818,1,0.00568181818181818,0
@@ -397,6 +407,7 @@
 "deployment_focused","deployment_focused",TRUE,"Gas","Assembly",0,176,0,0,0,0
 "deployment_focused","deployment_focused",TRUE,"Gas","Extraction",0,176,0,0,0,0
 "deployment_focused","deployment_focused",TRUE,"Gas","Refining",0,176,0,0,0,0
+"deployment_focused","deployment_focused",TRUE,"Green Hydrogen","Assembly",0,176,0,0,0,0
 "deployment_focused","deployment_focused",TRUE,"Green Hydrogen","Extraction",0,176,0,4,0.0227272727272727,-0.0227272727272727
 "deployment_focused","deployment_focused",TRUE,"Green Hydrogen","Refining",0,176,0,0,0,0
 "deployment_focused","deployment_focused",TRUE,"Nuclear","Components",0,176,0,0,0,0
@@ -408,14 +419,14 @@
 "deployment_focused","deployment_focused",TRUE,"Wind","Refining",0,176,0,0,0,0
 "deployment_focused_no_tech","deployment_focused",FALSE,"Solar","Deployment",56,176,0.318181818181818,30,0.170454545454545,0.147727272727273
 "deployment_focused_no_tech","deployment_focused",FALSE,"Green Hydrogen","Deployment",43,176,0.244318181818182,15,0.0852272727272727,0.159090909090909
-"deployment_focused_no_tech","deployment_focused",FALSE,"Batteries","Deployment",31,176,0.176136363636364,17,0.0965909090909091,0.0795454545454546
-"deployment_focused_no_tech","deployment_focused",FALSE,"Nuclear","Extraction",9,176,0.0511363636363636,32,0.181818181818182,-0.130681818181818
+"deployment_focused_no_tech","deployment_focused",FALSE,"Batteries","Deployment",31,176,0.176136363636364,16,0.0909090909090909,0.0852272727272727
+"deployment_focused_no_tech","deployment_focused",FALSE,"Nuclear","Extraction",9,176,0.0511363636363636,31,0.176136363636364,-0.125
 "deployment_focused_no_tech","deployment_focused",FALSE,"Electric Vehicles","Deployment",8,176,0.0454545454545455,0,0,0.0454545454545455
 "deployment_focused_no_tech","deployment_focused",FALSE,"Oil","Deployment",7,176,0.0397727272727273,1,0.00568181818181818,0.0340909090909091
-"deployment_focused_no_tech","deployment_focused",FALSE,"Batteries","Extraction",5,176,0.0284090909090909,45,0.255681818181818,-0.227272727272727
+"deployment_focused_no_tech","deployment_focused",FALSE,"Batteries","Extraction",5,176,0.0284090909090909,46,0.261363636363636,-0.232954545454545
 "deployment_focused_no_tech","deployment_focused",FALSE,"Gas","Deployment",5,176,0.0284090909090909,0,0,0.0284090909090909
 "deployment_focused_no_tech","deployment_focused",FALSE,"Geothermal","Deployment",2,176,0.0113636363636364,1,0.00568181818181818,0.00568181818181818
-"deployment_focused_no_tech","deployment_focused",FALSE,"Solar","Extraction",2,176,0.0113636363636364,18,0.102272727272727,-0.0909090909090909
+"deployment_focused_no_tech","deployment_focused",FALSE,"Solar","Extraction",2,176,0.0113636363636364,19,0.107954545454545,-0.0965909090909091
 "deployment_focused_no_tech","deployment_focused",FALSE,"Wind","Deployment",2,176,0.0113636363636364,1,0.00568181818181818,0.00568181818181818
 "deployment_focused_no_tech","deployment_focused",FALSE,"Batteries","Refining",1,176,0.00568181818181818,3,0.0170454545454545,-0.0113636363636364
 "deployment_focused_no_tech","deployment_focused",FALSE,"Coal","Deployment",1,176,0.00568181818181818,0,0,0.00568181818181818
@@ -433,6 +444,7 @@
 "deployment_focused_no_tech","deployment_focused",FALSE,"Electric Vehicles","Refining",0,176,0,0,0,0
 "deployment_focused_no_tech","deployment_focused",FALSE,"Gas","Assembly",0,176,0,0,0,0
 "deployment_focused_no_tech","deployment_focused",FALSE,"Gas","Extraction",0,176,0,0,0,0
+"deployment_focused_no_tech","deployment_focused",FALSE,"Green Hydrogen","Assembly",0,176,0,0,0,0
 "deployment_focused_no_tech","deployment_focused",FALSE,"Green Hydrogen","Extraction",0,176,0,4,0.0227272727272727,-0.0227272727272727
 "deployment_focused_no_tech","deployment_focused",FALSE,"Green Hydrogen","Refining",0,176,0,0,0,0
 "deployment_focused_no_tech","deployment_focused",FALSE,"Nuclear","Assembly",0,176,0,1,0.00568181818181818,-0.00568181818181818

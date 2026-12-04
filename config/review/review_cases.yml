@@ -53,7 +53,7 @@ cases:
     stage: Components
     assignment_group: batteries
     anchor: true
-    why_selected: "Central to NEIS and near a threshold: Preserve with Competitive Position 0.763 against the 0.75 bar (Catch Up is the other possible choice); the node has 19 contenders, so one rank step moves the position by 0.053. Korea holds 6.2% of world supply and an export RCA of 3.48, with China 76.6% of its imports."
+    why_selected: "Central to NEIS: Preserve with Competitive Position 0.816 against the 0.75 bar (Catch Up is the other possible choice; the case sat at 0.763 until battery cells were staged at Assembly on 2026-12-02); the node has 19 contenders, so one rank step moves the position by 0.053. Korea holds 6.2% of world supply and an export RCA of 3.48, with China 76.6% of its imports."
     explorer_path: "/countries/KOR?node=Batteries|Components"
     context_fields: [home_share, imports_to_gdp, top_supplier, top_supplier_share, china_share, coercive_import_share, trusted_share, benchmark_share, benchmark_rca, benchmark_exports, export_trend, demand_outlook]
     reveal_fields: [choice, posture, fence, reason, confidence, borderline, need, prize, market, cp, pathway, large_yard_signals, import_dependence, import_hhi, china_bloc, trusted_alternatives, policy_alignment, coercive_top, coercive_top_share, opposite_bloc_share, outlook, prize_note]
@@ -112,7 +112,7 @@ cases:
     stage: Refining
     assignment_group: batteries
     anchor: false
-    why_selected: "Central to NEIS: Catch Up on a high prize (0.834) and a credible pathway, with need only 0.453 (below the 0.67 bar) although China, the largest coercive supplier, holds 94.4% of world supply of the node; tests whether a within-node percentile reads US dependence correctly. The pathway rests partly on a 0.51% world-supply share, on the 0.5% anchor line."
+    why_selected: "Central to NEIS and on a knife-edge: Secure because a cut of coercive supply would put USD 3.16 billion of value added in US cell and EV production at risk within six months, against a USD 3.08 billion threshold (0.01% of GDP); without that, Catch Up on prize 0.674 and a credible pathway, with need only 0.434 (below the 0.67 bar) although China, the largest coercive supplier, holds 94.4% of world supply of the node. Tests whether value at risk and a within-node need percentile read US dependence correctly."
     explorer_path: "/countries/USA?node=Batteries|Refining"
     context_fields: [home_share, imports_to_gdp, top_supplier, top_supplier_share, china_share, coercive_import_share, trusted_share, benchmark_share, benchmark_rca, benchmark_exports, export_trend, demand_outlook]
     reveal_fields: [choice, posture, fence, reason, confidence, borderline, need, prize, market, cp, pathway, large_yard_signals, import_dependence, import_hhi, china_bloc, trusted_alternatives, policy_alignment, coercive_top, coercive_top_share, opposite_bloc_share, outlook, prize_note]

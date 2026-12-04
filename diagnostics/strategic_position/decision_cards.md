@@ -11,7 +11,7 @@ The posture is categorical: no score or index is computed for it. Observed polic
 
 **Caveat on observed policy.** Revealed Policy Priority rests on GTA NIPO and IEA PAMS records. A low observed policy priority is low observed NIPO/PAMS intervention, not proof that the government gives the node no priority: GTA does not record standards, technical regulation, most domestic regulation or agreed international measures, and NIPO has no Deployment evidence.
 
-The table holds 14454 nodes: 212 Secure, 1962 Compete, 7063 Deploy, 330 not classified.
+The table holds 14454 nodes: 228 Secure, 1947 Compete, 7062 Deploy, 330 not classified.
 
 ## Secure
 
@@ -67,7 +67,7 @@ _A producing node with a capability case, a credible strategy and a proportionat
 **Decision tests**
 
 - Critical consequence: **No**. A moderate consequence does not reach the acute threshold, however concentrated supply is.
-- Exploitable vulnerability (physical path): **Yes** (marginal). CHN holds 94% of world supply, the country takes 54% of its imports from coercive suppliers, substitution is hard, and trusted supply could not be restored before harm becomes intolerable.
+- Exploitable vulnerability (physical path): **Yes** (marginal). CHN holds 94% of world supply and already controls exports of it (2.5 of 3 layers), the country takes 54% of its imports from coercive suppliers, substitution is hard, and trusted supply could not be restored before harm becomes intolerable.
 - Competitive capability: **None**. Little present position (1% of world supply) and no base for a learning or leap case.
 - Credible strategy: **No**. No credible path: no present position, no established adjacent stage, and no catch-up or leap case.
 - Proportionality: **Pass**. Premium not measured; trusted partners hold only 3% of world supply.
@@ -107,11 +107,11 @@ A layer's posture never changes the cell's posture: the layer gets its own fence
 
 _A node with neither a security case nor a capability case: openness is the recommendation._
 
-### India - Batteries - Deployment
+### Japan - Batteries - Deployment
 
-**Recommended posture: DEPLOY** (deploy_accelerate) | Confidence: High (100% of relevant inputs known) | Primary rationale: Deployment | Delivery: Diversified global
+**Recommended posture: DEPLOY** (deploy) | Confidence: High (100% of relevant inputs known) | Primary rationale: Openness | Delivery: Diversified global
 
-- **Evidence:** Competitive Position 97th percentile (across countries) | Strategic Need 93rd percentile (across countries) | Observed Policy Priority 86th percentile (within the country) | Evidence specificity: High
+- **Evidence:** Competitive Position 93rd percentile (across countries) | Strategic Need 59th percentile (across countries) | Observed Policy Priority 96th percentile (within the country) | Evidence specificity: High
 
 **Decision tests**
 
@@ -128,19 +128,19 @@ _A node with neither a security case nor a capability case: openness is the reco
 
 **Policy design**
 
-- Fence (moderate, cross cutting): A medium, permeable fence: the energy system needs more of it, so the market stays open to every trusted supplier the build-out needs, with trusted-supplier and security conditions on public deployment support and on connected equipment; no barrier that slows deployment.
-- Gate (open): Open: diversified imports and investment from trusted suppliers; competition keeps the build-out cheap and fast. Delivery (diversified global): The gate stays wide open to a broad supplier base.
-- Build: Build what accelerates deployment at the pace the energy system needs (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.
+- Fence (low, cross cutting): A low fence: cross-cutting safeguards only (genuine trade remedies, forced-labour restrictions, basic security and safety standards).
+- Gate (wide open): Wide open: diversified imports, broad supplier access and competition keep the good cheap and fast to deploy. Delivery (diversified global): The gate stays wide open to a broad supplier base.
+- Build: Build what enables deployment (infrastructure, permitting, interoperability, procurement efficiency, supply-chain transparency), not domestic production. Delivery (diversified global): Supply comes from a diversified global base; the build is enabling infrastructure, not production.
 
 **Evaluation**
 
-- **Benchmark:** Deployment closes the gap the energy system needs at a delivered cost that matches or beats peers, with diversified trusted supply. Domestic production share is not a benchmark.
-- **Exit condition:** Re-test when deployment need falls below the acceleration bar (Watch), a control layer or physical chokepoint is identified, or concentration rises past its watch line.
-- **Review:** every 3 years
+- **Benchmark:** Delivered cost and deployment pace match or beat peers, with diversified supply and adequate resilience. Domestic production share is not a benchmark.
+- **Exit condition:** Re-test if concentration rises (the largest coercive supplier or the import HHI crosses its watch line), a control layer or physical chokepoint is identified, or a credible capability case emerges.
+- **Review:** every 5 years
 - **Success metrics:**
-  - Deployment against the need (the gap to the energy-system requirement closes)
   - Delivered cost and pace of deployment
   - Supplier diversity (HHI) and the share held by any potentially coercive supplier
+  - Compliance with cross-cutting safeguards (forced labour, safety, trade law)
 
 ## Under-prioritized Secure
 
@@ -193,20 +193,20 @@ A layer's posture never changes the cell's posture: the layer gets its own fence
 
 _A Compete node whose observed policy priority is below the matched line._
 
-### United Kingdom - Batteries - Refining
+### China - Nuclear - Components
 
-**Recommended posture: COMPETE** (compete_catch_up) | Confidence: High (91% of relevant inputs known) | Primary rationale: Capability | Compete strategy: Catch up | Delivery: Domestic
+**Recommended posture: COMPETE** (compete_preserve) | Confidence: High (91% of relevant inputs known) | Primary rationale: Capability | Compete strategy: Preserve | Delivery: Domestic
 
-- **Evidence:** Competitive Position 75th percentile (across countries) | Strategic Need 43rd percentile (across countries) | Observed Policy Priority 49th percentile (within the country) | Evidence specificity: High
-- **Supply:** world share 0.9% | largest potentially coercive supplier China (CHN) with 94% of world supply | trusted supply (home and same-bloc partners) 4.0% of world supply
+- **Evidence:** Competitive Position 99th percentile (across countries) | Strategic Need 47th percentile (across countries) | Observed Policy Priority 14th percentile (within the country) | Evidence specificity: Medium
+- **Supply:** world share 16% | largest potentially coercive supplier Germany (DEU) with 9.6% of world supply | trusted supply (home and same-bloc partners) 32% of world supply
 
 **Decision tests**
 
-- Critical consequence: **No**. A moderate consequence does not reach the acute threshold, however concentrated supply is.
-- Exploitable vulnerability (physical path): **Yes** (marginal). CHN holds 94% of world supply, the country takes 40% of its imports from coercive suppliers, substitution is hard, and trusted supply could not be restored before harm becomes intolerable.
+- Critical consequence: **Yes**. Disruption would have a high consequence (Reloads and spares for operating reactors) and the country depends on the node.
+- Exploitable vulnerability (no path): **No** (marginal). The country itself holds 16% of world supply: it is not exposed through its imports.
 - Competitive capability: **Strong**. A strong capability case: established position, strong transferable learning on a domestic base, or two rationales together.
-- Credible strategy: **No**. No credible path: no present position, no established adjacent stage, and no catch-up or leap case.
-- Proportionality: **Pass**. Premium not measured; trusted partners hold only 3% of world supply.
+- Credible strategy: **Preserve**. Preserve: the country already holds a meaningful share of world supply that could be hollowed out.
+- Proportionality: **Pass**. Premium not measured; trusted partners hold only 16% of world supply.
 
 **Alignment**
 
@@ -215,14 +215,14 @@ _A Compete node whose observed policy priority is below the matched line._
 
 **Policy design**
 
-- Fence (moderate, product): Calibrated, temporary protection for the learning base, with the gate left open to the frontier.
-- Gate (open): Open: licensing and joint ventures on terms that transfer capability. Learning from the frontier is the point of catching up. Delivery (domestic): The gate stays open to foreign technology, capital and talent on terms that deepen domestic capability.
-- Build: Close the gap to the frontier: time-limited production incentives, first-of-a-kind finance, workforce and supplier development and demand creation, all tied to benchmarks. Delivery (domestic): Build at home: production support, finance, workforce and supplier development for the domestic industry, tied to benchmarks.
+- Fence (moderate, product): Calibrated, temporary protection only where unfair competition threatens an established base.
+- Gate (open): Open with conditions: allied and conditional investment, equipment imports, talent and import competition keep the industry at the frontier. Delivery (domestic): The gate stays open to foreign technology, capital and talent on terms that deepen domestic capability.
+- Build: Keep the established position competitive: process and next-generation R&D, workforce and supplier development, and finance for expansion, tied to benchmarks. Delivery (domestic): Build at home: production support, finance, workforce and supplier development for the domestic industry, tied to benchmarks.
 
 **Evaluation**
 
-- **Benchmark:** The cost and quality gap to the frontier narrows on a stated schedule while support per unit falls.
-- **Exit condition:** Support sunsets on the stated schedule unless the gap is narrowing. Move to Deploy if benchmarks are missed at successive reviews or the capability case fails, and re-test for Secure if a control layer or coercive chokepoint is identified.
+- **Benchmark:** Yields, cost and quality stay at the global frontier while public support per unit falls.
+- **Exit condition:** Support sunsets at each review unless the benchmarks are met. Move to Deploy if the capability case fails, and re-test for Secure if a control layer or coercive chokepoint is identified.
 - **Review:** every 3 years
 - **Success metrics:**
   - Yields, costs and quality relative to the global frontier
@@ -233,9 +233,7 @@ _A Compete node whose observed policy priority is below the matched line._
 
 **Sensitive layers in this cell**
 
-- Anode materials (natural and synthetic graphite) (material): Compete (compete_catch_up)
-- Cathode active materials and precursors (material): Compete (compete_catch_up)
-- Battery-grade lithium hydroxide and carbonate (material): Compete (compete_catch_up)
+- Fuel assemblies (design-specific fabrication) (fuel): Compete (compete_preserve)
 
 A layer's posture never changes the cell's posture: the layer gets its own fence.
 
@@ -243,24 +241,24 @@ A layer's posture never changes the cell's posture: the layer gets its own fence
 
 _A Deploy node where observed intervention sits among the country's most targeted cells._
 
-### China - Coal - Extraction
+### India - Coal - Extraction
 
 **Recommended posture: DEPLOY** (deploy_diversify) | Confidence: High (91% of relevant inputs known) | Primary rationale: Openness | Delivery: Allied
 
-- **Evidence:** Competitive Position 98th percentile (across countries) | Strategic Need 67th percentile (across countries) | Observed Policy Priority 98th percentile (within the country) | Evidence specificity: High
-- **Supply:** world share 0.8% | largest potentially coercive supplier Australia (AUS) with 33% of world supply | trusted supply (home and same-bloc partners) 36% of world supply
+- **Evidence:** Competitive Position 97th percentile (across countries) | Strategic Need 73rd percentile (across countries) | Observed Policy Priority 92nd percentile (within the country) | Evidence specificity: High
+- **Supply:** world share 0.1% | largest potentially coercive supplier Russia (RUS) with 12% of world supply | trusted supply (home and same-bloc partners) 87% of world supply
 
 **Decision tests**
 
 - Critical consequence: **Yes**. Disruption would have a high consequence (Thermal coal for power and heat; coking coal for steel) and the country depends on the node.
-- Exploitable vulnerability (no path): **No** (marginal). No potentially coercive supplier holds half of world supply (largest 33%): concentration alone does not create coercive leverage.
-- Competitive capability: **None**. Little present position (1% of world supply) and no base for a learning or leap case.
+- Exploitable vulnerability (no path): **No** (marginal). No potentially coercive supplier holds half of world supply (largest 12%): concentration alone does not create coercive leverage.
+- Competitive capability: **None**. Little present position (0% of world supply) and no base for a learning or leap case.
 - Credible strategy: **No**. No credible path: no present position, no established adjacent stage, and no catch-up or leap case.
 - Proportionality: **Fail**. A high-emission technology: building or protecting it has a climate cost that a moderate capability case does not justify.
 
 **Alignment**
 
-- Competitive-policy alignment (diagnostic): Policy-led bet (observed priority high, position low)
+- Competitive-policy alignment (diagnostic): Aligned strength (position and observed priority both high)
 - Policy alignment (observed vs recommended): Over-prioritized: observed intervention sits among the country's most targeted cells although the recommendation is Deploy.
 
 **Policy design**

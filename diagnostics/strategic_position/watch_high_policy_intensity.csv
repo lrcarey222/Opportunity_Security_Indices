@@ -330,7 +330,7 @@
 "France","Solar","Components",0.689393939393939,0.705128205128205,0.435897435897436,,"aligned",,"high","low_need;low_prize;ample_diversified_supply",0.182926829268293,0.882793856308708,0.59,FALSE,,0.844827586206897
 "Malaysia","Electric Grid","Refining",0.689393939393939,0.423076923076923,0.435897435897436,,"aligned",,"high","large_yard_case",0.45609756097561,0.509090909090909,0.551717282171082,TRUE,,0
 "France","Solar","Deployment",0.674242424242424,,,0.435897435897436,"aligned",,"medium","low_deployment_need;strong_momentum",,,,,0.373148148148148,0.864678899082569
-"Philippines","Batteries","Components",0.674242424242424,0.461538461538462,0.435897435897436,,"aligned",,"high","low_need;weak_domestic_case",0.637931034482759,0.845454545454545,0.652150645528129,FALSE,,0
+"Philippines","Batteries","Components",0.674242424242424,0.461538461538462,0.435897435897436,,"aligned",,"high","low_need;weak_domestic_case",0.633004926108374,0.845454545454545,0.652150645528129,FALSE,,0
 "Nigeria","Gas","Deployment",0.977272727272727,,,0.423076923076923,"aligned",,"medium","low_deployment_need",,,,,0.214643686590881,0.722222222222222
 "Nigeria","Oil","Extraction",0.931818181818182,0.961538461538462,0.423076923076923,,"aligned",,"high","large_yard_case",0.785714285714286,0.0909090909090909,0.140828735689315,TRUE,,0.634615384615385
 "Nigeria","Wind","Deployment",0.825757575757576,,,0.423076923076923,"aligned",,"medium","low_deployment_need;strong_deployment_case",,,,,0.445969498910675,0.461009174311927
@@ -341,7 +341,7 @@
 "Nigeria","Wind","Refining",0.689393939393939,0.435897435897436,0.423076923076923,,"aligned",,"high","low_need;low_prize",0.549261083743842,0.327272727272727,0.452308762860977,FALSE,,0
 "Italy","Electric Vehicles","Deployment",0.977272727272727,,,0.41025641025641,"aligned",,"medium","low_deployment_need;strong_deployment_case;strong_momentum",,,,,0.460606060606061,0.951388888888889
 "Italy","Gas","Deployment",0.946969696969697,,,0.41025641025641,"aligned",,"medium","low_deployment_need;strong_deployment_case;phase_down",,,,,0.367742329788534,0.924242424242424
-"Italy","Batteries","Assembly",0.810606060606061,0.628205128205128,0.41025641025641,,"aligned",,"high","low_need;weak_domestic_case",0.625,0.845454545454545,0.862389266362776,FALSE,,0
+"Italy","Batteries","Assembly",0.810606060606061,0.628205128205128,0.41025641025641,,"aligned",,"high","low_need;weak_domestic_case",0.625,0.845454545454545,0.862389266362776,FALSE,,0.0526315789473684
 "Italy","Coal","Deployment",0.75,,,0.41025641025641,"aligned",,"medium","low_deployment_need;phase_down",,,,,0.176561365286855,0.823232323232323
 "United Arab Emirates","Batteries","Deployment",0.931818181818182,,,0.397435897435897,"aligned",,"medium","low_deployment_need;strong_deployment_case",,,,,0.577552662673675,0.454128440366972
 "United Arab Emirates","Gas","Deployment",0.871212121212121,,,0.397435897435897,"aligned",,"medium","low_deployment_need;phase_down",,,,,0.463146314631463,0.904040404040404
@@ -350,7 +350,7 @@
 "Morocco","Solar","Extraction",0.689393939393939,0.461538461538462,0.397435897435897,,"aligned",,"high","large_yard_case;ample_diversified_supply",0.208333333333333,0.395696877380046,0.307470499752166,TRUE,,0
 "United Arab Emirates","Oil","Refining",0.689393939393939,,0.397435897435897,,"aligned",,"high","low_need;low_prize",0.558536585365854,0.460011507479862,0.524883273635791,TRUE,,0.984848484848485
 "Morocco","Solar","Components",0.674242424242424,0.461538461538462,0.397435897435897,,"aligned",,"high","low_need;low_prize;ample_diversified_supply",0.104878048780488,0.85,0.59,FALSE,,0.189655172413793
-"United Arab Emirates","Batteries","Assembly",0.674242424242424,,0.397435897435897,,"aligned",,"high","low_need;weak_domestic_case",0.610294117647059,0.845454545454545,0.862389266362776,FALSE,,0.210526315789474
+"United Arab Emirates","Batteries","Assembly",0.674242424242424,,0.397435897435897,,"aligned",,"high","low_need;weak_domestic_case",0.610294117647059,0.845454545454545,0.862389266362776,FALSE,,0.157894736842105
 "South Korea","Batteries","Deployment",0.992424242424242,,,0.384615384615385,"aligned",,"medium","low_deployment_need",,,,,0.558545206372489,0.942660550458716
 "Saudi Arabia","Oil","Extraction",0.886363636363636,0.67948717948718,0.384615384615385,,"aligned",,"high","low_need;low_prize;ample_diversified_supply",0.268472906403941,0.523302646720368,0.377238552972682,TRUE,,0.980769230769231
 "South Korea","Coal","Deployment",0.886363636363636,,,0.384615384615385,"aligned",,"medium","low_deployment_need;phase_down",,,,,0.523692810457516,0.934343434343434
@@ -514,7 +514,7 @@
 "Chad","Batteries","Extraction",0.977272727272727,,,,"over_prioritized","watch_attention","low","low_need;low_prize",0.286764705882353,0.727272727272727,0.579883029308945,FALSE,,0
 "Colombia","Geothermal","Deployment",0.977272727272727,,,,"aligned",,"low","low_deployment_need",,,,,0.542858259102985,0.892201834862385
 "Comoros","Batteries","Extraction",0.977272727272727,,,,"over_prioritized","watch_attention","low","large_yard_case;ample_diversified_supply",0.0416666666666667,0.727272727272727,0.579883029308945,TRUE,,0
-"Costa Rica","Batteries","Refining",0.977272727272727,,,,"insufficient_data","watch_attention","low","low_need;weak_domestic_case",0.654411764705882,0.632954545454545,0.642514708739874,FALSE,,0
+"Costa Rica","Batteries","Refining",0.977272727272727,,,,"insufficient_data","watch_attention","low","low_need;weak_domestic_case",0.659313725490196,0.632954545454545,0.642514708739874,FALSE,,0
 "Cote d'Ivoire","Electric Grid","Extraction",0.977272727272727,,,,"over_prioritized","watch_attention","low","large_yard_case;ample_diversified_supply",0.445812807881773,0.509090909090909,0.460592806136819,TRUE,,0
 "Croatia","Green Hydrogen","Deployment",0.977272727272727,,,,"aligned",,"low","low_deployment_need;strong_deployment_case",,,,,0.598901098901099,
 "Czech Republic","Nuclear","Deployment",0.977272727272727,,,,"aligned",,"low","low_deployment_need;strong_momentum",,,,,0.424623639110278,0.892201834862385
@@ -614,7 +614,7 @@
 "Montenegro","Solar","Deployment",0.962121212121212,,,,"aligned",,"low","low_deployment_need;strong_deployment_case",,,,,0.467955700798838,0.341743119266055
 "Mozambique","Batteries","Components",0.962121212121212,,,,"aligned",,"medium","low_need;ample_diversified_supply;weak_domestic_case",0.480295566502463,0.845454545454545,0.652150645528129,FALSE,,0
 "Nauru","Wind","Components",0.962121212121212,,,,"over_prioritized","watch_attention","low","low_need;ample_diversified_supply;weak_domestic_case",0.0317073170731707,0.636363636363636,0.678271201450009,FALSE,,0
-"Nicaragua","Batteries","Refining",0.962121212121212,,,,"insufficient_data","watch_attention","low","low_need;weak_domestic_case",0.659313725490196,0.632954545454545,0.642514708739874,FALSE,,0
+"Nicaragua","Batteries","Refining",0.962121212121212,,,,"insufficient_data","watch_attention","low","low_need;weak_domestic_case",0.66421568627451,0.632954545454545,0.642514708739874,FALSE,,0
 "North Korea","Wind","Components",0.962121212121212,,,,"over_prioritized","watch_attention","low","low_need;ample_diversified_supply;weak_domestic_case",0.0048780487804878,0.636363636363636,0.678271201450009,FALSE,,0
 "Norway","Green Hydrogen","Deployment",0.962121212121212,,,,"aligned",,"low","low_deployment_need",,,,,0.181318681318681,
 "Peru","Oil","Extraction",0.962121212121212,0.935897435897436,,,"aligned",,"high","large_yard_case",0.652709359605911,0.377733026467204,0.297648820740224,TRUE,,0.0769230769230769
@@ -721,7 +721,7 @@
 "Taiwan","Nuclear","Components",0.946969696969697,,,,"aligned",,"medium","low_need;ample_diversified_supply;weak_domestic_case",0.592682926829268,0.363636363636364,0.620933395767833,FALSE,,0.318181818181818
 "Tanzania","Gas","Refining",0.946969696969697,,,,"over_prioritized","watch_attention","low","large_yard_case",0.339024390243902,0.437481861177545,0.33031630828005,TRUE,,0.48
 "Togo","Oil","Recovery",0.946969696969697,,,,"over_prioritized","watch_attention","low","low_need;low_prize;ample_diversified_supply",0.423645320197044,0.136363636363636,0.0745563894825786,,,
-"Trinidad and Tobago","Batteries","Components",0.946969696969697,,,,"insufficient_data","watch_attention","low","low_need;weak_domestic_case",0.62807881773399,0.845454545454545,0.652150645528129,FALSE,,0
+"Trinidad and Tobago","Batteries","Components",0.946969696969697,,,,"insufficient_data","watch_attention","low","low_need;weak_domestic_case",0.623152709359606,0.845454545454545,0.652150645528129,FALSE,,0
 "Tunisia","Solar","Refining",0.946969696969697,,,,"aligned",,"medium","large_yard_case",0.687192118226601,0.44529702970297,0.516838179170569,TRUE,,0
 "Turkmenistan","Oil","Deployment",0.946969696969697,,,,"aligned",,"low","low_deployment_need;phase_down",,,,,0.474683544303797,0.343434343434343
 "Uruguay","Solar","Assembly",0.946969696969697,,,,"over_prioritized","watch_attention","low","low_need;weak_domestic_case",0.304878048780488,0.85,0.653106275622832,FALSE,,0
@@ -909,7 +909,7 @@
 "Uzbekistan","Electric Grid","Deployment",0.901515151515151,,,,"aligned",,"low","low_deployment_need;strong_deployment_case",,,,,0.507781532121466,
 "Zambia","Batteries","Components",0.901515151515151,,,,"over_prioritized","watch_attention","low","low_need;ample_diversified_supply;weak_domestic_case",0.475369458128079,0.845454545454545,0.652150645528129,FALSE,,0
 "Zimbabwe","Batteries","Extraction",0.901515151515151,,,,"over_prioritized","watch_attention","low","large_yard_case",0.610294117647059,0.727272727272727,0.579883029308945,TRUE,,0.590909090909091
-"Belarus","Batteries","Refining",0.886363636363636,,,,"over_prioritized","watch_attention","low","low_need;weak_domestic_case",0.433823529411765,0.632954545454545,0.642514708739874,FALSE,,0
+"Belarus","Batteries","Refining",0.886363636363636,,,,"over_prioritized","watch_attention","low","low_need;weak_domestic_case",0.428921568627451,0.632954545454545,0.642514708739874,FALSE,,0
 "Belize","Batteries","Components",0.886363636363636,,,,"over_prioritized","watch_attention","low","low_need;ample_diversified_supply;weak_domestic_case",0.4064039408867,0.845454545454545,0.652150645528129,FALSE,,0
 "Benin","Oil","Components",0.886363636363636,,,,"over_prioritized","watch_attention","low","low_need;low_prize;ample_diversified_supply",0.178048780487805,0.0909090909090909,0.231953211723578,,,0
 "Bulgaria","Electric Grid","Refining",0.886363636363636,0.987179487179487,,,"mixed","sources_disagree","high","large_yard_case",0.490243902439024,0.509090909090909,0.551717282171082,TRUE,,0
@@ -1027,7 +1027,7 @@
 "Netherlands","Oil","Refining",0.856060606060606,0.858974358974359,,,"aligned",,"high","low_need;low_prize;ample_diversified_supply",0.221951219512195,0.0909090909090909,0.323077687757841,TRUE,,0.803030303030303
 "New Zealand","Green Hydrogen","Deployment",0.856060606060606,,,,"aligned",,"low","low_deployment_need",,,,,0.181318681318681,
 "Niger","Batteries","Recovery",0.856060606060606,,,,"over_prioritized","watch_attention","low","low_need;ample_diversified_supply;weak_domestic_case",0.541666666666667,0.936363636363636,0.671263247422188,FALSE,,
-"Norway","Batteries","Assembly",0.856060606060606,0.858974358974359,,,"aligned",,"high","low_need;weak_domestic_case",0.492647058823529,0.845454545454545,0.862389266362776,FALSE,,0
+"Norway","Batteries","Assembly",0.856060606060606,0.858974358974359,,,"aligned",,"high","low_need;weak_domestic_case",0.492647058823529,0.845454545454545,0.862389266362776,FALSE,,0.263157894736842
 "Paraguay","Solar","Deployment",0.856060606060606,,,,"aligned",,"low","low_deployment_need",,,,,0.345679012345679,0.38302752293578
 "Romania","Green Hydrogen","Deployment",0.856060606060606,,,,"aligned",,"low","low_deployment_need",,,,,0.368131868131868,
 "Senegal","Batteries","Components",0.856060606060606,,,,"over_prioritized","watch_attention","low","low_need;ample_diversified_supply;weak_domestic_case",0.376847290640394,0.845454545454545,0.652150645528129,FALSE,,0
@@ -1047,7 +1047,7 @@
 "Congo","Batteries","Components",0.840909090909091,,,,"over_prioritized","watch_attention","low","low_need;ample_diversified_supply;weak_domestic_case",0.179802955665025,0.845454545454545,0.652150645528129,FALSE,,0
 "Costa Rica","Batteries","Components",0.840909090909091,,,,"over_prioritized","watch_attention","low","low_need;ample_diversified_supply;weak_domestic_case",0.194581280788177,0.845454545454545,0.652150645528129,FALSE,,0
 "Cote d'Ivoire","Electric Vehicles","Components",0.840909090909091,,,,"over_prioritized","watch_attention","low","low_need;weak_domestic_case",0.329268292682927,0.645454545454546,0.715222231778523,FALSE,,0
-"Cuba","Batteries","Refining",0.840909090909091,,,,"over_prioritized","watch_attention","low","low_need;weak_domestic_case",0.330882352941176,0.632954545454545,0.642514708739874,FALSE,,0
+"Cuba","Batteries","Refining",0.840909090909091,,,,"over_prioritized","watch_attention","low","low_need;weak_domestic_case",0.325980392156863,0.632954545454545,0.642514708739874,FALSE,,0
 "Czech Republic","Batteries","Deployment",0.840909090909091,,,,"aligned",,"low","low_deployment_need",,,,,0.418153124836293,0.454128440366972
 "El Salvador","Oil","Recovery",0.840909090909091,,,,"over_prioritized","watch_attention","low","low_need;low_prize;ample_diversified_supply",0.423645320197044,0.136363636363636,0.0745563894825786,,,
 "Estonia","Gas","Assembly",0.840909090909091,,,,"aligned",,"medium","low_need;low_prize",0.158536585365854,0.306920968478757,0.532305978756383,FALSE,,0.0909090909090909
@@ -1346,7 +1346,7 @@
 "Romania","Coal","Extraction",0.704545454545455,0.41025641025641,,,"aligned",,"high","large_yard_case",0.642857142857143,0.0363636363636364,0.111006179896284,TRUE,,0.0833333333333333
 "Spain","Electric Grid","Extraction",0.704545454545455,0.884615384615385,,,"aligned",,"high","large_yard_case",0.938423645320197,0.509090909090909,0.460592806136819,TRUE,,0
 "Sweden","Electric Grid","Extraction",0.704545454545455,0.961538461538462,,,"mixed","sources_disagree","high","large_yard_case",0.889162561576355,0.509090909090909,0.460592806136819,TRUE,,0
-"Uruguay","Batteries","Refining",0.704545454545455,,,,"over_prioritized","watch_attention","low","low_need;weak_domestic_case",0.463235294117647,0.632954545454545,0.642514708739874,FALSE,,0
+"Uruguay","Batteries","Refining",0.704545454545455,,,,"over_prioritized","watch_attention","low","low_need;weak_domestic_case",0.458333333333333,0.632954545454545,0.642514708739874,FALSE,,0
 "Chile","Nuclear","Deployment",0.689393939393939,,,,"aligned",,"low","low_deployment_need",,,,,0.558720112517581,0.692660550458716
 "Cote d'Ivoire","Solar","Components",0.689393939393939,,,,"over_prioritized","watch_attention","low","low_need;low_prize;ample_diversified_supply",0.270731707317073,0.85,0.59,FALSE,,0
 "El Salvador","Wind","Deployment",0.689393939393939,,,,"aligned",,"low","low_deployment_need",,,,,0.305555555555556,0.341743119266055
@@ -1362,7 +1362,7 @@
 "Norway","Gas","Components",0.689393939393939,0.358974358974359,,,"aligned",,"high","low_need;low_prize;ample_diversified_supply",0.446341463414634,0.254545454545455,0.503669831171198,FALSE,,0.589285714285714
 "Peru","Coal","Deployment",0.689393939393939,,,,"aligned",,"low","low_deployment_need;phase_down",,,,,0.456336238198983,0.373737373737374
 "Portugal","Solar","Extraction",0.689393939393939,0.461538461538462,,,"aligned",,"high","large_yard_case;ample_diversified_supply",0.232843137254902,0.525901243970551,0.378659327849764,TRUE,,0
-"Romania","Batteries","Assembly",0.689393939393939,0.858974358974359,,,"aligned",,"high","low_need;weak_domestic_case",0.580882352941177,0.845454545454545,0.862389266362776,FALSE,,0.0526315789473684
+"Romania","Batteries","Assembly",0.689393939393939,0.858974358974359,,,"aligned",,"high","low_need;weak_domestic_case",0.580882352941177,0.845454545454545,0.862389266362776,FALSE,,0.315789473684211
 "Senegal","Oil","Extraction",0.689393939393939,,,,"over_prioritized","watch_attention","low","large_yard_case",0.672413793103448,0.0909090909090909,0.140828735689315,TRUE,,0
 "Slovak Republic","Oil","Assembly",0.689393939393939,0.884615384615385,,,"mixed","sources_disagree","high","low_need;low_prize;ample_diversified_supply",0.0658536585365854,0.13722669735328,0.439526169502431,FALSE,,0
 "Sweden","Coal","Assembly",0.689393939393939,0.320512820512821,,,"mixed","sources_disagree","high","low_need;low_prize;ample_diversified_supply",0.41421568627451,0.350853714813106,0.556326069699165,FALSE,,0.296296296296296
