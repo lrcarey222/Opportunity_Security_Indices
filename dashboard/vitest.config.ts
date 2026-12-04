@@ -22,8 +22,9 @@ export default defineConfig({
         },
       },
       {
-        // the React 17+ JSX runtime, as @vitejs/plugin-react compiles it for the app
-        esbuild: { jsx: 'automatic' },
+        // the React 17+ JSX runtime, as @vitejs/plugin-react compiles it for the app (Vite 8 transforms with Oxc;
+        // vitest 5 no longer accepts the deprecated `esbuild` option here)
+        oxc: { jsx: { runtime: 'automatic' } },
         test: {
           name: 'ui',
           environment: 'jsdom',
