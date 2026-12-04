@@ -1,8 +1,8 @@
 {
   "schema": "aib-review-manifest",
   "schema_version": 1,
-  "built_at": "2026-12-02T22:45:52.475Z",
-  "app_commit": "0c79f765",
+  "built_at": "2026-12-04T16:19:58.998Z",
+  "app_commit": "764cfd5d",
   "data_release": {
     "id": "rel-966a771163d2",
     "stamps": {
@@ -135,28 +135,28 @@
   "files": [
     {
       "file": "cases.aib_qc_2027_round1.json",
-      "sha256": "b241f98243b3ca9aa40e64cbd5cfa99ce9af52ba66230e54c39c17ab365b6c8a",
-      "bytes": 604110
+      "sha256": "04d730e4e240d58a845ca5e599cd3f8a2ded09c1bd080be0ea75c6fd4a587816",
+      "bytes": 604327
     },
     {
       "file": "fixtures/demo_submissions.json",
-      "sha256": "80e1f2fcdbeb92063dd8886af2448ea156535f629b90e7b34161bcd719bc31ac",
+      "sha256": "07face45b218f649e3ee8d1b47d9d4a4df742d4f520140f84018da51784d310f",
       "bytes": 101869
     },
     {
       "file": "framework_scenarios.json",
-      "sha256": "5a0aaf153910512754dd755f38c2a29ee11c4a411a81491a514d9825445db192",
+      "sha256": "7c359d05c4298d81880182863bd4cd2981394540865aef19e80b9e6017c87d51",
       "bytes": 26319
     },
     {
       "file": "method_cards.json",
-      "sha256": "a24c1ca357b876e0c32d22364ca90234b07609b152ceead9a89a5a9a9d4422ed",
+      "sha256": "0c6e51f3a5ece8135a9ace88b285a669a4560cba5146cb40a8afc00731ccb1c6",
       "bytes": 44264
     },
     {
       "file": "qc_summary.json",
-      "sha256": "a702185b1669a4b68c36f5b89ac6516a3bf42bcee4de6ce28f687e0bd06a964f",
-      "bytes": 35035
+      "sha256": "1305d97f6173b1667d5171a02356d6cc3c087468c9599074bbde9898f6781c14",
+      "bytes": 34269
     },
     {
       "file": "robustness.json",
@@ -258,9 +258,9 @@
   ],
   "qc": {
     "status": {
-      "pass": 30,
+      "pass": 31,
       "warn": 8,
-      "fail": 1,
+      "fail": 0,
       "info": 5
     },
     "reproduction": {
@@ -269,8 +269,8 @@
       "rate": 0.9998583970546587
     },
     "golden": {
-      "pass": 32,
-      "fail": 3,
+      "pass": 35,
+      "fail": 0,
       "missing": 0,
       "not_applicable": 0
     }
