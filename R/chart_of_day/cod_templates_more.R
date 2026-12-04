@@ -246,8 +246,10 @@ cod_build_export_share_trend <- function(c, d, cfg) {
   who <- cod_country_name(c$iso3, d$countries)
   cell <- cod_cell_phrase(c$tech, c$stage)
   shown <- setdiff(tr$shown, c$iso3)
+  # small shares keep a decimal; under half a percent reads "almost none" (never "0%")
+  sh <- function(v) if (v < 0.005) "almost none" else cod_pct(v, if (v < 0.1) 1 else 0)
   title <- sprintf("%s share of world exports of %s %s from %s in %s to %s in %s", cod_cap1(cod_poss(who)), cell,
-                   if (now > then) "rose" else "fell", cod_pct(then), last - 10, cod_pct(now), last)
+                   if (now > then) "rose" else "fell", sh(then), last - 10, sh(now), last)
   s <- cod_spec(c, title, sprintf("Share of world exports of %s, %s-%s: %s, neighbours and comparable exporters", cell, min(tr$rows$x), last, who),
                 list(type = "lines", format = "pct", y_label = "Share of world exports"), tr$rows,
                 paste(sprintf("Compared with %s: neighbours and exporters of similar size.", cod_and(cod_country_label(shown, d$countries))),

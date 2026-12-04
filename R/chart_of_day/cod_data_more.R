@@ -92,5 +92,22 @@ cod_prepare_more <- function(d, more) {
   if (!is.null(more$atlas)) d$atlas <- more$atlas
   if (!is.null(more$nipo_measures) && !is.null(more$nipo_links)) d$nipo <- cod_nipo_rows(more$nipo_measures, more$nipo_links)
   if (!is.null(more$fdi)) d$fdi <- cod_fdi_rows(more$fdi)
+  # module inputs (cod_mod_<name>.R): each module's cod_prep_<name>(more, d) returns the element it adds to d, or NULL
+  for (m in cod_module_names()) {
+    prep <- paste0("cod_prep_", m)
+    if (exists(prep, mode = "function")) d[[paste0("mod_", m)]] <- get(prep, mode = "function")(more, d)
+  }
   d
+}
+
+#' Names of the plug-in modules: every COD_MODULE_<NAME> list defined by an R/chart_of_day/cod_mod_<name>.R file,
+#' each list(templates = <chart template names>, label = <short source name>).
+cod_module_names <- function() {
+  v <- ls(envir = globalenv(), pattern = "^COD_MODULE_")
+  tolower(sub("^COD_MODULE_", "", v))
+}
+
+#' Template names the modules add.
+cod_module_templates <- function() {
+  unlist(lapply(cod_module_names(), function(m) get(paste0("COD_MODULE_", toupper(m)), envir = globalenv())$templates))
 }

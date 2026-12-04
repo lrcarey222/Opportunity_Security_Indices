@@ -2,7 +2,7 @@
 
 #' All candidates from every template, with their interest scores.
 cod_candidates <- function(d, cfg) {
-  all_t <- c(COD_TEMPLATES, if (exists("COD_TEMPLATES_MORE")) COD_TEMPLATES_MORE)
+  all_t <- c(COD_TEMPLATES, if (exists("COD_TEMPLATES_MORE")) COD_TEMPLATES_MORE, cod_module_templates())
   tmpl <- intersect(names(cfg$templates), all_t)
   out <- lapply(tmpl, function(t) get(paste0("cod_cand_", t))(d, cfg))
   out <- do.call(rbind, out)

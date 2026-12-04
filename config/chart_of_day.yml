@@ -39,6 +39,15 @@ templates:
   policy_leaders: 1.2     # governments with the most support measures for one technology since 2023
   # clean-tech factory FDI
   fdi_projects: 1.5       # foreign-owned factories in a country, or a country's factories abroad
+  # subsidy-value ledgers (CEEPR method; R/chart_of_day/cod_mod_subsidies.R; optional input --subsidy-dir)
+  subsidy_mix: 1.0        # a country's clean-tech subsidy value by technology or step, 2018-2025
+  subsidy_leaders: 1.2    # G20 ranking by clean-energy support (% of GDP, manufacturing, mining and refining)
+  # IEA Global EV Outlook (cod_mod_ev.R; raw IEA_EVDataExplorer2025.xlsx)
+  ev_trend: 1.2           # EV share of new car sales vs neighbours / comparable markets
+  ev_leaders: 0.8         # car markets ranked by EV share
+  ev_sales_mix: 0.8       # electric-car sales by type (BEV / PHEV)
+  # IEA Critical Minerals Dataset 2026 (cod_mod_minerals_outlook.R): producers' share 2025 -> 2035, base case
+  mineral_outlook: 1.2
 
 # Fresh data first: a candidate built on 2024 annual trade (a world ranking, or a country with no monthly reports)
 # is multiplied by `annual`; one built on the latest 12 months, or on 2025 data, by `current`.
@@ -160,7 +169,7 @@ thresholds:
   china_share_min_cells: 8
   # the headline cell must have at least this much imports, and China must hold 25%+ of it
   china_share_headline_usd: 5.0e+8
-  leaderboard_max_rank: 15
+  leaderboard_max_rank: 12
   # China-shift charts: both periods need this much imports, and a step must move by this many points to show
   china_shift_min_usd: 2.0e+8
   china_shift_min_points: 0.08
