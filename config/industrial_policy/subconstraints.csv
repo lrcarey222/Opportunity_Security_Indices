@@ -1,0 +1,30 @@
+subconstraint_id,constraint_id,label,description,source
+upfront_capex,high_capital_cost,Upfront capex,"Plant or project capex is large relative to firm size.",Handbook ch.1; CATF construction cost
+cost_of_capital,high_capital_cost,Cost of capital,"Lenders price the risk so high that returns fall below the hurdle rate.",Handbook ch.1
+foak_construction_risk,high_capital_cost,FOAK construction and cost-overrun risk,"First plants of a kind overrun cost and schedule, so they cannot be project-financed.",CATF construction cost overrun; GABRIEL stage 2
+single_buyer_risk,counterparty_credit_risk,Single or weak buyer,"One off-taker (a defence buyer, one OEM, a weak utility) carries the whole revenue risk.",Handbook ch.9
+orderbook_depth,demand_creation,Thin orderbooks,"Orders are too few or too short to justify serial production lines.",Workbook MG risks (SMR orderbooks)
+anchor_buyer,demand_creation,No anchor buyer,"No credible first customer at scale.",Handbook ch.2 and 6.2
+commodity_price_volatility,price_volatility_forward_markets,Commodity price volatility,"Prices swing more than margins can absorb.",Handbook ch.21; Workbook (Li price cycle)
+predatory_pricing,price_volatility_forward_markets,Price setting by a dominant supplier,"A dominant foreign producer can lower prices to keep entrants out.",Workbook (Chinese REE price undercutting)
+green_premium,learning_curve_cost,Green or secure premium,"The clean or trusted product costs more per unit than the incumbent's.",Handbook ch.3
+scale_economies,learning_curve_cost,Scale disadvantage,"Plants are sub-scale against the dominant producer.",Handbook ch.3 and 8
+first_plant_performance,technology_performance_risk,Unproven first plant,"Yield, uptime or quality of the first commercial plant is unknown.",CATF technology performance
+qualification,technology_performance_risk,Qualification and certification of new suppliers,"Buyers will not switch until a new supplier's product is qualified.",Workbook MG risks (nuclear-grade suppliers)
+adversarial_concentration,import_dependence,Concentration in a non-trusted supplier,"A single non-trusted country controls most supply.",AIB supply structure
+single_domestic_supplier,import_dependence,Single domestic supplier,"Domestic supply rests on one plant or firm.",policy_evidence UJ-017 (GOES)
+dumping_overcapacity,import_price_competition,Dumping or subsidised overcapacity,"Imports below cost of production.",Handbook ch.8.2
+export_controls_abroad,external_constraints,Export controls of other states,"Inputs or technology are restricted at source.",Handbook ch.15
+technology_access,external_constraints,Technology and IP access,"Know-how sits with foreign firms who will not license or transfer it.",Handbook ch.15.8-15.11
+collection_and_recycling,end_of_life_circularity,Collection and recycling,"End-of-life products are not collected or recycled at scale.",Handbook ch.13
+grid_and_transmission,network_coordination,Grid and transmission,"Interconnection and transmission are missing or slow.",Handbook ch.10.8
+industrial_sites_utilities,network_coordination,"Industrial sites, power, water and logistics","Plants lack serviced sites, firm power, water or port and rail access.",CATF enabling infrastructure
+cluster_coordination,first_mover_coordination,Supplier-buyer co-location,"Suppliers will not locate until buyers do, and vice versa.",Handbook ch.6
+origin_traceability,information_quality,Origin and traceability,"Buyers cannot verify where inputs came from (FEOC, forced labour, security).",Handbook ch.7.7
+resource_mapping,public_data_gaps,Resource mapping,"Geological or resource surveys are missing.",Handbook ch.12.1
+skilled_workforce,state_capacity_workforce,Skilled workforce,"Technicians, engineers and trades are scarce.",Handbook ch.16.2; CATF delivery system
+administrative_capacity,state_capacity_workforce,Administrative capacity,"Agencies lack staff, systems or authority to run the instrument.",Handbook ch.16; Handbook principle 4
+epc_capacity,state_capacity_workforce,EPC and supplier depth,"Engineering, construction and supplier firms able to deliver are few.",CATF delivery system
+policy_reversal,regulatory_uncertainty,Policy reversal risk,"Support or rules may be withdrawn before payback.",Handbook ch.18; policy_evidence CBAT-16
+permitting_delay,land_permits_consent,Permitting delay,"Approvals take years.",Handbook ch.17.5-17.10
+community_consent,land_permits_consent,Community consent,"Host communities can block or delay projects.",Handbook ch.17.8 and 17.11

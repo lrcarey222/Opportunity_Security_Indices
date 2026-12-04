@@ -1,0 +1,45 @@
+policy_id,decision,record_id,reason
+109,excluded,,"Strategy, roadmap, plan or general law implemented through instruments recorded elsewhere"
+1195,excluded,,"Strategy, roadmap, plan or general law implemented through instruments recorded elsewhere"
+1317,excluded,,"Budget, access, biofuels, waste, air-quality, lighting, multilateral fund or superseded measure"
+2602,excluded,,"Strategy, roadmap, plan or general law implemented through instruments recorded elsewhere"
+2715,programme,IDN-GEOTHERMAL,
+2806,excluded,,"Budget, access, biofuels, waste, air-quality, lighting, multilateral fund or superseded measure"
+2807,programme,IDN-GEOTHERMAL,
+3229,excluded,,"Budget, access, biofuels, waste, air-quality, lighting, multilateral fund or superseded measure"
+3387,programme,IDN-GEOTHERMAL,
+3389,programme,IDN-GEOTHERMAL,
+3390,excluded,,"Strategy, roadmap, plan or general law implemented through instruments recorded elsewhere"
+3392,excluded,,"Budget, access, biofuels, waste, air-quality, lighting, multilateral fund or superseded measure"
+3395,programme,IDN-GEOTHERMAL,
+3398,excluded,,"Budget, access, biofuels, waste, air-quality, lighting, multilateral fund or superseded measure"
+3868,programme,IDN-RE-PRICING,
+3869,programme,IDN-RUPTL-PROCUREMENT,
+5156,excluded,,"Budget, access, biofuels, waste, air-quality, lighting, multilateral fund or superseded measure"
+6395,programme,IDN-ROOFTOP-SOLAR,
+6396,programme,IDN-EV-CHARGING,
+6398,excluded,,"Budget, access, biofuels, waste, air-quality, lighting, multilateral fund or superseded measure"
+7687,excluded,,"Budget, access, biofuels, waste, air-quality, lighting, multilateral fund or superseded measure"
+7951,excluded,,"Budget, access, biofuels, waste, air-quality, lighting, multilateral fund or superseded measure"
+8476,programme,IDN-CARBON-PRICING,
+8482,excluded,,"Budget, access, biofuels, waste, air-quality, lighting, multilateral fund or superseded measure"
+8562,excluded,,Trade agreement
+8806,excluded,,"Budget, access, biofuels, waste, air-quality, lighting, multilateral fund or superseded measure"
+8970,excluded,,Trade agreement
+8979,programme,IDN-ROOFTOP-SOLAR,
+9126,excluded,,Trade agreement
+9132,excluded,,Trade agreement
+9176,programme,IDN-RE-PRICING,
+9388,programme,IDN-TKDN-POWER,
+9614,excluded,,"Budget, access, biofuels, waste, air-quality, lighting, multilateral fund or superseded measure"
+9880,excluded,,Trade agreement
+10256,programme,IDN-ENERGY-BUFFER-RESERVES,
+10295,programme,IDN-CARBON-PRICING,
+10543,programme,IDN-EV-CHARGING,
+10545,programme,IDN-RUPTL-PROCUREMENT,
+10548,excluded,,"Strategy, roadmap, plan or general law implemented through instruments recorded elsewhere"
+11562,excluded,,"Budget, access, biofuels, waste, air-quality, lighting, multilateral fund or superseded measure"
+12030,excluded,,"Budget, access, biofuels, waste, air-quality, lighting, multilateral fund or superseded measure"
+12037,programme,IDN-COAL-SUPPORT,
+12238,excluded,,"Strategy, roadmap, plan or general law implemented through instruments recorded elsewhere"
+12305,excluded,,"Strategy, roadmap, plan or general law implemented through instruments recorded elsewhere"

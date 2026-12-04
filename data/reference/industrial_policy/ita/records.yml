@@ -1,0 +1,1238 @@
+# Italy policy records: the 11 headline technologies x six stages (methodology 0.8.0). Draft, unreviewed (2026-11-26).
+#
+# Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
+# GTA NIPO and IEA PAMS entries folded in (ita/nipo_screen.csv and ita/pams_screen.csv record every candidate as
+# folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
+# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+
+records:
+
+  - policy_id: EU-BEV-CVD
+    country: ITA
+    policy_name: "EU countervailing duties on battery electric vehicles from China (Oct 2024; up to 35.3% on top of the 10% tariff)"
+    source_database: gta_nipo
+    source_ids: ["Commission Implementing Regulation (EU) 2024/2754"]
+    eu_nipo_ids: [129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132]
+    announcement_date: 2024-10-29
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Commission Implementing Regulation (EU) 2024/2754"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "Commission Implementing Regulation (EU) 2024/2754"}
+      legal_form: {value: regulation, confidence: high, source: "Commission Implementing Regulation (EU) 2024/2754"}
+      coverage_band: {value: segment, confidence: medium, source: "Commission Implementing Regulation (EU) 2024/2754"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "Commission Implementing Regulation (EU) 2024/2754"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "Commission Implementing Regulation (EU) 2024/2754"}
+    spillovers:
+      - {tech: Electric Vehicles, stage: Deployment, direction: negative, mechanism: "Raises prices of Chinese-made EVs for buyers.", source: analyst}
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ADCVD-SOLAR-GLASS
+    country: ITA
+    policy_name: "EU AD/CVD on solar glass from China"
+    source_database: gta_nipo
+    source_ids: ["EU trade defence"]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Components, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
+      legal_form: {value: regulation, confidence: high, source: "EU trade defence"}
+      coverage_band: {value: segment, confidence: medium, source: "EU trade defence"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ADCVD-SILICON
+    country: ITA
+    policy_name: "EU anti-dumping duty on silicon from China (extended to Korea and Chinese Taipei)"
+    source_database: gta_nipo
+    source_ids: ["EU trade defence"]
+    eu_nipo_ids: [16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Refining, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
+      legal_form: {value: regulation, confidence: high, source: "EU trade defence"}
+      coverage_band: {value: segment, confidence: medium, source: "EU trade defence"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ADCVD-GOES
+    country: ITA
+    policy_name: "EU anti-dumping duty on grain-oriented electrical steel (China, Japan, Korea, Russia, US)"
+    source_database: gta_nipo
+    source_ids: ["EU trade defence"]
+    eu_nipo_ids: [18927, 154058]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
+      legal_form: {value: regulation, confidence: high, source: "EU trade defence"}
+      coverage_band: {value: majority, confidence: medium, source: "EU trade defence"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
+    spillovers:
+      - {tech: Electric Grid, stage: Assembly, direction: negative, mechanism: "Raises electrical-steel costs for transformer makers.", source: analyst}
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ADCVD-WIND-TOWERS
+    country: ITA
+    policy_name: "EU anti-dumping duty on steel wind towers from China"
+    source_database: gta_nipo
+    source_ids: ["EU trade defence"]
+    eu_nipo_ids: [81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Wind, stage: Components, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
+      legal_form: {value: regulation, confidence: high, source: "EU trade defence"}
+      coverage_band: {value: segment, confidence: medium, source: "EU trade defence"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ADCVD-SEAMLESS-PIPES
+    country: ITA
+    policy_name: "EU anti-dumping duties on seamless pipes and tubes (China, Russia, Ukraine; stainless from China)"
+    source_database: gta_nipo
+    source_ids: ["EU trade defence"]
+    eu_nipo_ids: [13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Oil, stage: Components, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
+      legal_form: {value: regulation, confidence: high, source: "EU trade defence"}
+      coverage_band: {value: segment, confidence: medium, source: "EU trade defence"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ADCVD-ALUMINIUM-FOIL
+    country: ITA
+    policy_name: "EU AD/CVD on aluminium foil and converter foil from China (battery foil among the products)"
+    source_database: gta_nipo
+    source_ids: ["EU trade defence"]
+    eu_nipo_ids: [16170, 19389, 80771, 82299, 83403, 99006, 99008]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
+      legal_form: {value: regulation, confidence: high, source: "EU trade defence"}
+      coverage_band: {value: segment, confidence: medium, source: "EU trade defence"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ADCVD-EMD
+    country: ITA
+    policy_name: "EU anti-dumping duty on manganese dioxides from China"
+    source_database: gta_nipo
+    source_ids: ["EU trade defence"]
+    eu_nipo_ids: [116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
+      legal_form: {value: regulation, confidence: high, source: "EU trade defence"}
+      coverage_band: {value: segment, confidence: medium, source: "EU trade defence"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-SOLAR-RULES-OF-ORIGIN
+    country: ITA
+    policy_name: "Amended EU non-preferential rules of origin for solar modules (origin follows the cell)"
+    source_database: gta_nipo
+    source_ids: ["EU rules of origin"]
+    eu_nipo_ids: [12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773]
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Components, reach: indirect, confidence: medium}
+      - {tech: Solar, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU rules of origin"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU rules of origin"}
+      legal_form: {value: regulation, confidence: high, source: "EU rules of origin"}
+      coverage_band: {value: market_wide, confidence: medium, source: "EU rules of origin"}
+      owner: {value: "European Commission (DG TAXUD)", confidence: high, source: "EU rules of origin"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-NZIA-PERMITTING
+    country: ITA
+    policy_name: "Net-Zero Industry Act (2024): strategic projects for net-zero manufacturing with 9-18 month permitting deadlines and one-stop shops; 40% domestic-manufacturing benchmark"
+    source_database: iea_pams
+    source_ids: ["Regulation (EU) 2024/1735"]
+    eu_pams_ids: [9321]
+    announcement_date: 2024-06-13
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: medium}
+      - {tech: Green Hydrogen, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Nuclear, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2024/1735"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "Regulation (EU) 2024/1735"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1735"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2024/1735"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1735"}
+      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735", evidence: "Member-state one-stop shops being set up (verify)."}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-NZIA-RESILIENCE-CRITERIA
+    country: ITA
+    policy_name: "Net-Zero Industry Act resilience and sustainability criteria in at least 30% of renewable auctions and in public procurement (from Dec 2025)"
+    source_database: statute
+    source_ids: ["Regulation (EU) 2024/1735 art. 25-26"]
+    announcement_date: 2025-12-30
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [security]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: indirect, confidence: medium}
+      - {tech: Wind, stage: Assembly, reach: indirect, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: low}
+      - {tech: Solar, stage: Components, reach: indirect, confidence: low}
+      - {tech: Green Hydrogen, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2024/1735 art. 25-26"}
+      targeted_constraints: {value: [import_dependence, demand_creation], confidence: high, source: "Regulation (EU) 2024/1735 art. 25-26"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1735 art. 25-26"}
+      reversal_risk: {value: medium, confidence: low, source: "Regulation (EU) 2024/1735 art. 25-26"}
+      coverage_band: {value: segment, confidence: medium, source: "Regulation (EU) 2024/1735 art. 25-26"}
+      owner: {value: "Member states", confidence: high, source: "Regulation (EU) 2024/1735 art. 25-26"}
+      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735 art. 25-26", evidence: "Implementing act adopted 2025; first auctions with criteria 2026 (verify)."}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-CRMA
+    country: ITA
+    policy_name: "Critical Raw Materials Act (2024): strategic projects with permitting deadlines and finance coordination, 10/40/25% capacity benchmarks, joint purchasing"
+    source_database: iea_pams
+    source_ids: ["Regulation (EU) 2024/1252"]
+    eu_pams_ids: [11108]
+    announcement_date: 2024-05-23
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2024/1252"}
+      targeted_constraints: {value: [land_permits_consent, import_dependence], confidence: high, source: "Regulation (EU) 2024/1252"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1252"}
+      coverage_band: {value: segment, confidence: medium, source: "Regulation (EU) 2024/1252"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1252"}
+      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1252", evidence: "60 strategic projects selected 2025 (verify)."}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-BATTERY-REGULATION
+    country: ITA
+    policy_name: "EU Batteries Regulation (2023): carbon-footprint declaration, recycled-content and recovery targets, due diligence, battery passport"
+    source_database: iea_pams
+    source_ids: ["Regulation (EU) 2023/1542"]
+    eu_pams_ids: [7198, 7635, 11116]
+    announcement_date: 2023-08-17
+    status: in_force
+    instrument_type_raw: "circularity mandate"
+    instrument_archetype: circularity_mandate
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Recovery, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2023/1542"}
+      targeted_constraints: {value: [end_of_life_circularity, information_quality], confidence: high, source: "Regulation (EU) 2023/1542"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2023/1542"}
+      materiality_stringency_band: {value: high, confidence: low, source: "Regulation (EU) 2023/1542", evidence: "Recovery and recycled-content targets from 2027-2031."}
+      coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2023/1542"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2023/1542"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ETS
+    pams_ids: [608]
+    country: ITA
+    policy_name: "EU Emissions Trading System (with the Market Stability Reserve; free allocation phasing out as CBAM phases in)"
+    source_database: iea_pams
+    source_ids: ["Directive 2003/87/EC"]
+    status: in_force
+    instrument_type_raw: "carbon pricing"
+    instrument_archetype: carbon_pricing
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: medium}
+      - {tech: Gas, stage: Recovery, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Directive 2003/87/EC"}
+      targeted_constraints: {value: [pricing_externalities], confidence: high, source: "Directive 2003/87/EC"}
+      legal_form: {value: statute, confidence: high, source: "Directive 2003/87/EC"}
+      materiality_stringency_band: {value: high, confidence: low, source: "Directive 2003/87/EC", evidence: "About EUR 70-80/t (verify)."}
+      coverage_band: {value: majority, confidence: medium, source: "Directive 2003/87/EC"}
+      owner: {value: "European Commission", confidence: high, source: "Directive 2003/87/EC"}
+      durability: {value: stable, confidence: low, source: "Directive 2003/87/EC"}
+    spillovers:
+      - {tech: Coal, stage: Deployment, direction: negative, mechanism: "Carbon cost on coal generation.", source: analyst}
+      - {tech: Gas, stage: Deployment, direction: negative, mechanism: "Carbon cost on gas generation.", source: analyst}
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-CBAM
+    country: ITA
+    policy_name: "Carbon Border Adjustment Mechanism (definitive from 2026): carbon price on imports of aluminium, steel, hydrogen, cement, fertiliser and electricity"
+    source_database: statute
+    source_ids: ["Regulation (EU) 2023/956"]
+    announcement_date: 2026-01-01
+    status: in_force
+    instrument_type_raw: "import tariff or restriction"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: medium, note: "Aluminium and steel inputs."}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2023/956"}
+      targeted_constraints: {value: [import_price_competition, pricing_externalities], confidence: high, source: "Regulation (EU) 2023/956"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2023/956"}
+      coverage_band: {value: segment, confidence: medium, source: "Regulation (EU) 2023/956"}
+      owner: {value: "European Commission", confidence: high, source: "Regulation (EU) 2023/956"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-INNOVATION-FUND
+    country: ITA
+    policy_name: "EU Innovation Fund grants to first-of-a-kind projects in Italy (and its battery and hydrogen auctions)"
+    source_database: gta_nipo
+    source_ids: ["EU Innovation Fund"]
+    eu_nipo_ids: [145378]
+    eu_pams_ids: [5425, 6682]
+    status: in_force
+    instrument_type_raw: "foak commercial support"
+    instrument_archetype: foak_commercial_support
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high, note: "Enel 3Sun gigafactory, Futurasun."}
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU Innovation Fund"}
+      targeted_constraints: {value: [high_capital_cost, technology_performance_risk], confidence: high, source: "EU Innovation Fund"}
+      legal_form: {value: administrative_award, confidence: high, source: "EU Innovation Fund"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "EU Innovation Fund"}
+      owner: {value: "European Commission (CINEA)", confidence: high, source: "EU Innovation Fund"}
+      conditionality: {value: performance_linked, confidence: medium, source: "EU Innovation Fund", evidence: "Milestone-based disbursement."}
+    spillovers: []
+    analyst_notes: "EU-level programme; only grants to projects in this country are folded."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-HYDROGEN-BANK
+    country: ITA
+    policy_name: "European Hydrogen Bank: fixed-premium auctions for renewable hydrogen (10-year support; limits on Chinese stacks)"
+    source_database: iea_pams
+    source_ids: ["European Hydrogen Bank"]
+    eu_pams_ids: [11427, 12080]
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "European Hydrogen Bank"}
+      targeted_constraints: {value: [learning_curve_cost, price_volatility_forward_markets, demand_creation], confidence: high, source: "European Hydrogen Bank"}
+      legal_form: {value: administrative_award, confidence: high, source: "European Hydrogen Bank"}
+      duration_years: {value: 10, confidence: medium, source: "European Hydrogen Bank"}
+      coverage_band: {value: segment, confidence: medium, source: "European Hydrogen Bank"}
+      owner: {value: "European Commission (CINEA)", confidence: high, source: "European Hydrogen Bank"}
+    spillovers: []
+    analyst_notes: "EU-level instrument; member states can top up through auctions-as-a-service."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-IPCEI
+    pams_ids: [9518]
+    country: ITA
+    policy_name: "Important Projects of Common European Interest (batteries 2019 and 2021; hydrogen Hy2Tech, Hy2Use, Hy2Infra): national aid approved under EU rules"
+    source_database: iea_pams
+    source_ids: ["IPCEI"]
+    eu_pams_ids: [5221, 11636]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: medium, note: "Hy2Tech projects (De Nora Italy and others)."}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IPCEI"}
+      targeted_constraints: {value: [high_capital_cost, technology_performance_risk], confidence: high, source: "IPCEI"}
+      legal_form: {value: administrative_award, confidence: high, source: "IPCEI"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "IPCEI"}
+      owner: {value: "Member state / European Commission", confidence: high, source: "IPCEI"}
+    spillovers: []
+    analyst_notes: "Funded by the member state; approved at EU level."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-RED-III
+    country: ITA
+    policy_name: "Renewable Energy Directive III: 42.5% renewables by 2030, renewables acceleration areas, 42% renewable hydrogen in industrial hydrogen by 2030"
+    source_database: iea_pams
+    source_ids: ["Directive (EU) 2023/2413"]
+    eu_pams_ids: [10701, 11602, 11603, 11604, 11640]
+    status: in_force
+    instrument_type_raw: "demand mandate"
+    instrument_archetype: demand_mandate
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Geothermal, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Directive (EU) 2023/2413"}
+      targeted_constraints: {value: [demand_creation, land_permits_consent], confidence: high, source: "Directive (EU) 2023/2413"}
+      legal_form: {value: statute, confidence: high, source: "Directive (EU) 2023/2413"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Directive (EU) 2023/2413"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Directive (EU) 2023/2413"}
+      durability: {value: stable, confidence: low, source: "Directive (EU) 2023/2413"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-AFIR
+    country: ITA
+    policy_name: "Alternative Fuels Infrastructure Regulation (charging every 60 km on core TEN-T roads; hydrogen stations) and the AFIF grants"
+    source_database: iea_pams
+    source_ids: ["Regulation (EU) 2023/1804"]
+    eu_pams_ids: [11347, 11732]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2023/1804"}
+      targeted_constraints: {value: [network_coordination], confidence: high, source: "Regulation (EU) 2023/1804"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2023/1804"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2023/1804"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2023/1804"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-CO2-CARS
+    country: ITA
+    policy_name: "EU CO2 standards for cars and vans (100% zero-emission new cars from 2035; 2025-27 averaging)"
+    source_database: statute
+    source_ids: ["Regulation (EU) 2019/631 as amended"]
+    status: in_force
+    instrument_type_raw: "performance standard"
+    instrument_archetype: performance_standard
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Assembly, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2019/631 as amended"}
+      targeted_constraints: {value: [demand_creation, pricing_externalities], confidence: high, source: "Regulation (EU) 2019/631 as amended"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2019/631 as amended"}
+      reversal_risk: {value: medium, confidence: low, source: "Regulation (EU) 2019/631 as amended", evidence: "Flexibility added 2025; 2035 review (verify)."}
+      materiality_stringency_band: {value: high, confidence: low, source: "Regulation (EU) 2019/631 as amended"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2019/631 as amended"}
+      owner: {value: "European Commission", confidence: high, source: "Regulation (EU) 2019/631 as amended"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-METHANE-REGULATION
+    country: ITA
+    policy_name: "EU Methane Regulation (2024): leak detection, venting and flaring bans, coal-mine methane rules and import equivalence"
+    source_database: iea_pams
+    source_ids: ["Regulation (EU) 2024/1787"]
+    eu_pams_ids: [8478]
+    status: in_force
+    instrument_type_raw: "performance standard"
+    instrument_archetype: performance_standard
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Gas, stage: Recovery, reach: direct, confidence: high}
+      - {tech: Coal, stage: Recovery, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Extraction, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2024/1787"}
+      targeted_constraints: {value: [pricing_externalities, information_quality], confidence: high, source: "Regulation (EU) 2024/1787"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1787"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2024/1787"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1787"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-GAS-SECURITY
+    country: ITA
+    policy_name: "EU gas security and storage rules (90% storage filling targets, solidarity, joint purchasing through AggregateEU)"
+    source_database: iea_pams
+    source_ids: ["Regulation (EU) 2017/1938 and 2022/1032"]
+    eu_pams_ids: [10246]
+    status: in_force
+    instrument_type_raw: "strategic stockpile"
+    instrument_archetype: strategic_stockpile
+    stated_objectives: [security]
+    mappings:
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2017/1938 and 2022/1032"}
+      targeted_constraints: {value: [price_volatility_forward_markets, external_constraints], confidence: high, source: "Regulation (EU) 2017/1938 and 2022/1032"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2017/1938 and 2022/1032"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2017/1938 and 2022/1032"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2017/1938 and 2022/1032"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-OIL-STOCKS
+    pams_ids: [10222]
+    country: ITA
+    policy_name: "EU directive requiring minimum oil stocks (90 days of net imports)"
+    source_database: iea_pams
+    source_ids: ["Directive 2009/119/EC"]
+    eu_pams_ids: [10245]
+    status: in_force
+    instrument_type_raw: "strategic stockpile"
+    instrument_archetype: strategic_stockpile
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Refining, reach: direct, confidence: high}
+      - {tech: Oil, stage: Deployment, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Directive 2009/119/EC"}
+      targeted_constraints: {value: [price_volatility_forward_markets, external_constraints], confidence: high, source: "Directive 2009/119/EC"}
+      legal_form: {value: statute, confidence: high, source: "Directive 2009/119/EC"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Directive 2009/119/EC"}
+      owner: {value: "Member states", confidence: high, source: "Directive 2009/119/EC"}
+      durability: {value: stable, confidence: low, source: "Directive 2009/119/EC"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ELECTRICITY-MARKET-DESIGN
+    country: ITA
+    policy_name: "EU electricity market design (2019, reformed 2024): two-way CfDs for new public support, PPAs, flexibility support schemes"
+    source_database: iea_pams
+    source_ids: ["Regulation (EU) 2024/1747"]
+    eu_pams_ids: [6513]
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2024/1747"}
+      targeted_constraints: {value: [market_design, price_volatility_forward_markets], confidence: high, source: "Regulation (EU) 2024/1747"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1747"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2024/1747"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1747"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-CEF-ENERGY
+    country: ITA
+    policy_name: "Connecting Europe Facility for energy and Projects of Common Interest (cross-border grids, offshore grids, hydrogen networks)"
+    source_database: gta_nipo
+    source_ids: ["Regulation (EU) 2021/1153; TEN-E"]
+    eu_nipo_ids: [100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726]
+    eu_pams_ids: [6743]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment, security]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: medium}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2021/1153; TEN-E"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "Regulation (EU) 2021/1153; TEN-E"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2021/1153; TEN-E"}
+      coverage_band: {value: segment, confidence: medium, source: "Regulation (EU) 2021/1153; TEN-E"}
+      owner: {value: "European Commission (CINEA)", confidence: high, source: "Regulation (EU) 2021/1153; TEN-E"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-EIB-CLEAN-ENERGY
+    country: ITA
+    policy_name: "European Investment Bank lending and guarantees for clean-energy manufacturing, grids and projects (EU wind package guarantees, FOAK loans) in Italy"
+    source_database: gta_nipo
+    source_ids: ["European Investment Bank"]
+    nipo_ids: [116133, 116150, 132090, 132145, 142932, 142955, 149794, 149801, 158751]
+    eu_nipo_ids: [139598, 139599, 150471, 151940, 151942, 158752, 160496]
+    eu_pams_ids: [6315, 11420, 11438]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [competitiveness, deployment]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high, note: "3Sun Catania."}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: low, note: "BeDimensional."}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium, note: "Energy Dome."}
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium, note: "Piaggio."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium, note: "Tau motors."}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium, note: "UniCredit wind risk-sharing."}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "European Investment Bank"}
+      targeted_constraints: {value: [high_capital_cost, counterparty_credit_risk], confidence: high, source: "European Investment Bank"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "European Investment Bank"}
+      coverage_band: {value: segment, confidence: medium, source: "European Investment Bank"}
+      owner: {value: "EIB / EIF", confidence: high, source: "European Investment Bank"}
+    spillovers: []
+    analyst_notes: "EU-level lender; country-specific loans folded from GTA NIPO."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-BATTERY-BOOSTER
+    country: ITA
+    policy_name: "EU Battery Booster: EUR 1.5bn of loans for European battery cell makers (2025-26)"
+    source_database: gta_nipo
+    source_ids: ["Industrial Action Plan for the automotive sector"]
+    eu_nipo_ids: [156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459]
+    announcement_date: 2025-03-05
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium, note: "Cells and packs for EVs."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Industrial Action Plan for the automotive sector"}
+      targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "Industrial Action Plan for the automotive sector"}
+      legal_form: {value: board_approved_financing, confidence: medium, source: "Industrial Action Plan for the automotive sector"}
+      coverage_band: {value: segment, confidence: medium, source: "Industrial Action Plan for the automotive sector"}
+      owner: {value: "European Commission / EIB", confidence: high, source: "Industrial Action Plan for the automotive sector"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-HORIZON-BATTERY-RDD
+    country: ITA
+    policy_name: "Horizon Europe battery research (Battery 2030+, Batt4EU partnership) and the European Battery Alliance"
+    source_database: iea_pams
+    source_ids: ["Horizon Europe"]
+    eu_pams_ids: [7052, 7197, 11377]
+    status: in_force
+    instrument_type_raw: "rd grant mission"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Horizon Europe"}
+      targeted_constraints: {value: [rd_underinvestment, technology_performance_risk], confidence: high, source: "Horizon Europe"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Horizon Europe"}
+      coverage_band: {value: segment, confidence: medium, source: "Horizon Europe"}
+      owner: {value: "European Commission", confidence: high, source: "Horizon Europe"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-HYDROGEN-GAS-PACKAGE
+    country: ITA
+    policy_name: "EU hydrogen and decarbonised gas market package (2024): hydrogen network operators (ENNOH), network unbundling and tariff rules"
+    source_database: iea_pams
+    source_ids: ["Directive (EU) 2024/1788"]
+    eu_pams_ids: [6633, 11634]
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Directive (EU) 2024/1788"}
+      targeted_constraints: {value: [network_coordination, market_design], confidence: high, source: "Directive (EU) 2024/1788"}
+      legal_form: {value: statute, confidence: high, source: "Directive (EU) 2024/1788"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Directive (EU) 2024/1788"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Directive (EU) 2024/1788"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-WEEE
+    country: ITA
+    policy_name: "Waste Electrical and Electronic Equipment Directive: collection and recovery targets for PV panels"
+    source_database: iea_pams
+    source_ids: ["Directive 2012/19/EU"]
+    eu_pams_ids: [10179]
+    status: in_force
+    instrument_type_raw: "circularity mandate"
+    instrument_archetype: circularity_mandate
+    stated_objectives: [security]
+    mappings:
+      - {tech: Solar, stage: Recovery, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Directive 2012/19/EU"}
+      targeted_constraints: {value: [end_of_life_circularity], confidence: high, source: "Directive 2012/19/EU"}
+      legal_form: {value: statute, confidence: high, source: "Directive 2012/19/EU"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Directive 2012/19/EU"}
+      owner: {value: "Member states", confidence: high, source: "Directive 2012/19/EU"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-UK-EV-ROO
+    country: ITA
+    policy_name: "EU-UK Trade and Cooperation Agreement rules of origin for EVs and batteries (local-content thresholds rising in 2027)"
+    source_database: iea_pams
+    source_ids: ["EU-UK TCA Annex ORIG-2B"]
+    eu_pams_ids: [10504]
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU-UK TCA Annex ORIG-2B"}
+      targeted_constraints: {value: [import_dependence, import_price_competition], confidence: high, source: "EU-UK TCA Annex ORIG-2B"}
+      legal_form: {value: statute, confidence: high, source: "EU-UK TCA Annex ORIG-2B"}
+      coverage_band: {value: market_wide, confidence: medium, source: "EU-UK TCA Annex ORIG-2B"}
+      owner: {value: "European Commission", confidence: high, source: "EU-UK TCA Annex ORIG-2B"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-SOLAR-MFG
+    country: ITA
+    policy_name: "Support for PV manufacturing: 3Sun Catania gigafactory (EUR 89.5m grant, SACE guarantees), MISE and MIMIT grants, Invitalia stake"
+    source_database: gta_nipo
+    source_ids: ["MIMIT / SACE / Invitalia"]
+    nipo_ids: [116737, 120083, 121366, 132954, 152884]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Solar, stage: Components, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MIMIT / SACE / Invitalia"}
+      targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "MIMIT / SACE / Invitalia"}
+      legal_form: {value: administrative_award, confidence: high, source: "MIMIT / SACE / Invitalia"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "MIMIT / SACE / Invitalia"}
+      owner: {value: "MIMIT / SACE / Invitalia", confidence: high, source: "MIMIT / SACE / Invitalia"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-TRANSIZIONE-5
+    pams_ids: [11187]
+    country: ITA
+    policy_name: "Transizione 5.0 tax credit (2024-25) with higher rates for PV modules made in the EU, and Transizione 4.0"
+    source_database: iea_pams
+    source_ids: ["DL 19/2024"]
+    announcement_date: 2024-03-02
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness, deployment]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: indirect, confidence: medium, note: "Bonus for EU-made modules creates demand for 3Sun and others."}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "DL 19/2024"}
+      targeted_constraints: {value: [demand_creation, high_capital_cost], confidence: high, source: "DL 19/2024"}
+      legal_form: {value: statute, confidence: high, source: "DL 19/2024"}
+      reversal_risk: {value: medium, confidence: low, source: "DL 19/2024"}
+      coverage_band: {value: segment, confidence: medium, source: "DL 19/2024"}
+      owner: {value: "MIMIT / GSE", confidence: high, source: "DL 19/2024"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-RRF-CLEANTECH-MFG
+    pams_ids: [9725]
+    country: ITA
+    policy_name: "Recovery plan funding for battery, electrolyser, PV and wind manufacturing (M2C2 investment 5.1)"
+    source_database: iea_pams
+    source_ids: ["PNRR M2C2 5.1"]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: medium}
+      - {tech: Green Hydrogen, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Components, reach: direct, confidence: low}
+      - {tech: Wind, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PNRR M2C2 5.1"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "PNRR M2C2 5.1"}
+      legal_form: {value: administrative_award, confidence: high, source: "PNRR M2C2 5.1"}
+      duration_years: {value: 3, confidence: medium, source: "PNRR M2C2 5.1"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "PNRR M2C2 5.1"}
+      owner: {value: "MIMIT", confidence: high, source: "PNRR M2C2 5.1"}
+      durability: {value: cliff_risk, confidence: low, source: "PNRR M2C2 5.1"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-BATTERY-MFG
+    country: ITA
+    policy_name: "Support for battery manufacturing (Midac development contract and others)"
+    source_database: gta_nipo
+    source_ids: ["MIMIT development contracts"]
+    nipo_ids: [104733, 149491, 162663]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: low}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MIMIT development contracts"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "MIMIT development contracts"}
+      legal_form: {value: administrative_award, confidence: high, source: "MIMIT development contracts"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "MIMIT development contracts"}
+      owner: {value: "MIMIT / Invitalia", confidence: high, source: "MIMIT development contracts"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-AUTOMOTIVE-FUND
+    pams_ids: [7477]
+    country: ITA
+    policy_name: "Automotive Fund 2022-2030 (supply-chain conversion and purchase incentives)"
+    source_database: iea_pams
+    source_ids: ["DL 17/2022"]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "DL 17/2022"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "DL 17/2022"}
+      legal_form: {value: statute, confidence: high, source: "DL 17/2022"}
+      reversal_risk: {value: high, confidence: low, source: "DL 17/2022", evidence: "Fund cut in the 2025 budget (verify)."}
+      coverage_band: {value: segment, confidence: medium, source: "DL 17/2022"}
+      owner: {value: "MIMIT", confidence: high, source: "DL 17/2022"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-SACE-CDP-FINANCE
+    country: ITA
+    policy_name: "SACE guarantees and CDP / MCC loans to energy-equipment firms (Prysmian, Pietro Fiorentini, Amenduni pipes, Comisa wind parts, Milazzo refinery)"
+    source_database: gta_nipo
+    source_ids: ["SACE / CDP"]
+    nipo_ids: [100520, 107065, 112525, 116580, 120365, 133266, 146278]
+    status: in_force
+    instrument_type_raw: "loan guarantee"
+    instrument_archetype: loan_guarantee
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Components, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Components, reach: direct, confidence: low}
+      - {tech: Wind, stage: Components, reach: direct, confidence: low}
+      - {tech: Oil, stage: Refining, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "SACE / CDP"}
+      targeted_constraints: {value: [high_capital_cost, counterparty_credit_risk], confidence: high, source: "SACE / CDP"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "SACE / CDP"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "SACE / CDP"}
+      owner: {value: "SACE / CDP / MCC", confidence: high, source: "SACE / CDP"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-SACE-EXPORTS
+    country: ITA
+    policy_name: "SACE export credit lines for Italian energy-equipment exporters"
+    source_database: gta_nipo
+    source_ids: ["SACE"]
+    nipo_ids: [101540, 145574, 146757, 151109, 151110]
+    status: in_force
+    instrument_type_raw: "export finance promotion"
+    instrument_archetype: export_finance_promotion
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "SACE"}
+      targeted_constraints: {value: [demand_creation, counterparty_credit_risk], confidence: high, source: "SACE"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "SACE"}
+      coverage_band: {value: segment, confidence: medium, source: "SACE"}
+      owner: {value: "SACE", confidence: high, source: "SACE"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-GOLDEN-POWER
+    country: ITA
+    policy_name: "Golden power screening of foreign takeovers (Ansaldo Energia and others)"
+    source_database: gta_nipo
+    source_ids: ["DL 21/2012"]
+    nipo_ids: [11208]
+    status: in_force
+    instrument_type_raw: "export investment controls"
+    instrument_archetype: export_investment_controls
+    stated_objectives: [security]
+    mappings:
+      - {tech: Gas, stage: Components, reach: indirect, confidence: medium, note: "Ansaldo gas turbines."}
+      - {tech: Gas, stage: Assembly, reach: indirect, confidence: low}
+      - {tech: Nuclear, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "DL 21/2012"}
+      targeted_constraints: {value: [external_constraints], confidence: high, source: "DL 21/2012"}
+      legal_form: {value: statute, confidence: high, source: "DL 21/2012"}
+      coverage_band: {value: market_wide, confidence: medium, source: "DL 21/2012"}
+      owner: {value: "Presidency of the Council of Ministers", confidence: high, source: "DL 21/2012"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-FER-X
+    pams_ids: [5730, 11180]
+    country: ITA
+    policy_name: "FER-X (2025-28) two-way contracts for difference for wind and solar, after FER-1"
+    source_database: iea_pams
+    source_ids: ["DM FER-X 2024"]
+    announcement_date: 2025-02-28
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "DM FER-X 2024"}
+      targeted_constraints: {value: [price_volatility_forward_markets, counterparty_credit_risk], confidence: high, source: "DM FER-X 2024"}
+      legal_form: {value: regulation, confidence: high, source: "DM FER-X 2024"}
+      duration_years: {value: 20, confidence: medium, source: "DM FER-X 2024"}
+      coverage_band: {value: market_wide, confidence: medium, source: "DM FER-X 2024"}
+      owner: {value: "MASE / GSE", confidence: high, source: "DM FER-X 2024"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-FER-2
+    pams_ids: [10680]
+    country: ITA
+    policy_name: "FER-2 incentives for innovative renewables (floating offshore wind, geothermal, others)"
+    source_database: iea_pams
+    source_ids: ["DM FER-2 2024"]
+    announcement_date: 2024-06-01
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "DM FER-2 2024"}
+      targeted_constraints: {value: [price_volatility_forward_markets, technology_performance_risk], confidence: high, source: "DM FER-2 2024"}
+      legal_form: {value: regulation, confidence: high, source: "DM FER-2 2024"}
+      duration_years: {value: 20, confidence: medium, source: "DM FER-2 2024"}
+      coverage_band: {value: segment, confidence: medium, source: "DM FER-2 2024"}
+      owner: {value: "MASE / GSE", confidence: high, source: "DM FER-2 2024"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-RRF-RENEWABLES
+    pams_ids: [5732, 6420, 6421, 8206, 11196, 11200, 11223]
+    country: ITA
+    policy_name: "Recovery plan funding for renewables, storage, agrivoltaics, energy communities and green islands"
+    source_database: iea_pams
+    source_ids: ["PNRR M2C2"]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PNRR M2C2"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "PNRR M2C2"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "PNRR M2C2"}
+      coverage_band: {value: segment, confidence: medium, source: "PNRR M2C2"}
+      owner: {value: "MASE", confidence: high, source: "PNRR M2C2"}
+      durability: {value: cliff_risk, confidence: low, source: "PNRR M2C2"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-PERMITTING-RES
+    pams_ids: [11195, 11197]
+    country: ITA
+    policy_name: "Renewable permitting reforms (suitable areas decree 2024, simplified authorisations, single text 2025)"
+    source_database: iea_pams
+    source_ids: ["DM Aree idonee 2024"]
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "DM Aree idonee 2024"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "DM Aree idonee 2024"}
+      legal_form: {value: regulation, confidence: high, source: "DM Aree idonee 2024"}
+      coverage_band: {value: market_wide, confidence: medium, source: "DM Aree idonee 2024"}
+      owner: {value: "MASE / regions", confidence: high, source: "DM Aree idonee 2024"}
+      implementation_capacity: {value: thin, confidence: low, source: "DM Aree idonee 2024", evidence: "Regional limits and court challenges (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-CAPACITY-MARKET-MACSE
+    pams_ids: [1329, 11216]
+    country: ITA
+    policy_name: "Capacity market and MACSE long-term storage auctions (first auction 2025, 10 GWh)"
+    source_database: iea_pams
+    source_ids: ["Terna capacity market; MACSE"]
+    nipo_ids: [131583]
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment, security]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Terna capacity market; MACSE"}
+      targeted_constraints: {value: [market_design, price_volatility_forward_markets, high_capital_cost], confidence: high, source: "Terna capacity market; MACSE"}
+      legal_form: {value: regulation, confidence: high, source: "Terna capacity market; MACSE"}
+      duration_years: {value: 15, confidence: medium, source: "Terna capacity market; MACSE"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Terna capacity market; MACSE"}
+      owner: {value: "ARERA / Terna", confidence: high, source: "Terna capacity market; MACSE"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-EV-INCENTIVES
+    pams_ids: [687, 4156, 4275, 4276, 4277, 9519]
+    country: ITA
+    policy_name: "EV purchase incentives (Ecobonus; 2025 income-based incentive of EUR 597m) and regional schemes"
+    source_database: iea_pams
+    source_ids: ["Ecobonus"]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Ecobonus"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Ecobonus"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Ecobonus"}
+      coverage_band: {value: segment, confidence: medium, source: "Ecobonus"}
+      owner: {value: "MIMIT / MASE", confidence: high, source: "Ecobonus"}
+      durability: {value: cliff_risk, confidence: low, source: "Ecobonus"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-EV-CHARGING
+    pams_ids: [1898, 3888, 4091, 11085, 11154, 11219, 11220]
+    country: ITA
+    policy_name: "EV charging plans and subsidies (PNRR charging points, building mandates, national charging plan)"
+    source_database: iea_pams
+    source_ids: ["PNIRE"]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PNIRE"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "PNIRE"}
+      legal_form: {value: regulation, confidence: high, source: "PNIRE"}
+      coverage_band: {value: market_wide, confidence: medium, source: "PNIRE"}
+      owner: {value: "MASE / MIT", confidence: high, source: "PNIRE"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-H2-VALLEYS
+    pams_ids: [7806, 11788]
+    country: ITA
+    policy_name: "Hydrogen valleys on brownfield sites and hydrogen refuelling stations (recovery plan)"
+    source_database: iea_pams
+    source_ids: ["PNRR M2C2 3.1"]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PNRR M2C2 3.1"}
+      targeted_constraints: {value: [high_capital_cost, first_mover_coordination], confidence: high, source: "PNRR M2C2 3.1"}
+      legal_form: {value: administrative_award, confidence: high, source: "PNRR M2C2 3.1"}
+      coverage_band: {value: segment, confidence: medium, source: "PNRR M2C2 3.1"}
+      owner: {value: "MASE", confidence: high, source: "PNRR M2C2 3.1"}
+      durability: {value: cliff_risk, confidence: low, source: "PNRR M2C2 3.1"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-COAL-PHASEOUT
+    pams_ids: [8601]
+    country: ITA
+    policy_name: "Coal power phase-out (mainland by 2025, Sardinia by 2028)"
+    source_database: iea_pams
+    source_ids: ["SEN 2017 / PNIEC"]
+    status: in_force
+    instrument_type_raw: "performance standard"
+    instrument_archetype: performance_standard
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Coal, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "SEN 2017 / PNIEC"}
+      targeted_constraints: {value: [incumbent_resistance, market_design], confidence: high, source: "SEN 2017 / PNIEC"}
+      legal_form: {value: executive_action, confidence: high, source: "SEN 2017 / PNIEC"}
+      coverage_band: {value: market_wide, confidence: medium, source: "SEN 2017 / PNIEC"}
+      owner: {value: "MASE", confidence: high, source: "SEN 2017 / PNIEC"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-LNG-FSRU
+    country: ITA
+    policy_name: "State-backed floating LNG terminals (Piombino, Ravenna) and gas supply diversification"
+    source_database: statute
+    source_ids: ["DL 50/2022"]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [security]
+    mappings:
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "DL 50/2022"}
+      targeted_constraints: {value: [network_coordination, external_constraints], confidence: high, source: "DL 50/2022"}
+      legal_form: {value: statute, confidence: high, source: "DL 50/2022"}
+      coverage_band: {value: market_wide, confidence: medium, source: "DL 50/2022"}
+      owner: {value: "MASE / Snam", confidence: high, source: "DL 50/2022"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: ITA-NUCLEAR-RETURN
+    country: ITA
+    policy_name: "Draft law delegating the return of nuclear power (2025; SMRs and advanced reactors)"
+    source_database: statute
+    source_ids: ["DDL nucleare 2025"]
+    status: announced
+    instrument_type_raw: "strategy or announcement"
+    instrument_archetype: strategy_or_announcement
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "DDL nucleare 2025"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "DDL nucleare 2025"}
+      legal_form: {value: strategy_or_announcement, confidence: high, source: "DDL nucleare 2025"}
+      coverage_band: {value: market_wide, confidence: medium, source: "DDL nucleare 2025"}
+      owner: {value: "MASE", confidence: high, source: "DDL nucleare 2025"}
+    spillovers: []
+    record_status: pilot_unreviewed

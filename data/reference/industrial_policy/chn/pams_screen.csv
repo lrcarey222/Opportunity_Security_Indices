@@ -1,0 +1,128 @@
+policy_id,decision,record_id,reason
+78,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+82,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+103,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+223,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+427,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+482,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+752,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+1154,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+1283,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+1341,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+1777,programme,CHN-NEV-PURCHASE-TAX,
+1886,programme,CHN-RE-LAW-PRICING,
+1920,programme,CHN-NEV-PURCHASE-TAX,
+2632,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+2871,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+2873,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+2874,programme,CHN-RE-LAW-PRICING,
+2875,programme,CHN-RE-LAW-PRICING,
+2880,programme,CHN-RE-LAW-PRICING,
+2881,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+2882,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+3235,programme,CHN-RE-LAW-PRICING,
+3238,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+3243,programme,CHN-GRID-CONNECTION-RULES,
+3245,programme,CHN-GRID-CONNECTION-RULES,
+3247,programme,CHN-GRID-CONNECTION-RULES,
+3299,programme,CHN-RE-LAW-PRICING,
+3330,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+3334,programme,CHN-GRID-CONNECTION-RULES,
+3337,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+3341,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+3343,programme,CHN-GRID-CONNECTION-RULES,
+3346,programme,CHN-GRID-CONNECTION-RULES,
+3598,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+3599,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+3601,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+3602,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+3603,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+3604,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+3608,programme,CHN-GRID-CONNECTION-RULES,
+3611,programme,CHN-GRID-CONNECTION-RULES,
+3808,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+3809,programme,CHN-RE-LAW-PRICING,
+3810,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+3980,excluded,,"Old or superseded deployment notice (2008-2018 solar and wind notices, demonstration cities, equipment entry standards, removal of local content, investment warnings)"
+3984,programme,CHN-GRID-CONNECTION-RULES,
+3985,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+4159,programme,CHN-NEV-PURCHASE-TAX,
+4464,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+4465,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+4605,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+4801,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+4808,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+4810,programme,CHN-NEV-PURCHASE-TAX,
+4878,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+4880,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+5020,programme,CHN-EV-CHARGING,
+5021,programme,CHN-NEV-PURCHASE-TAX,
+5024,programme,CHN-EV-CHARGING,
+5532,excluded,,"Coal overcapacity cuts, mining-right fees, appliance vouchers or mineral-law rules"
+5533,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+6127,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+6134,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+6145,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+6147,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+6688,programme,CHN-NEW-ENERGY-STORAGE,
+6689,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+6690,programme,CHN-RE-LAW-PRICING,
+6691,programme,CHN-RE-LAW-PRICING,
+6750,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+6752,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+6816,programme,CHN-COAL-SUPPORT,
+6858,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+6897,programme,CHN-DUAL-CREDIT,
+6905,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+6979,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+7032,programme,CHN-NUCLEAR-APPROVALS,
+7743,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+7744,programme,CHN-NEV-PURCHASE-TAX,
+7746,programme,CHN-EV-CHARGING,
+7771,excluded,,"Coal overcapacity cuts, mining-right fees, appliance vouchers or mineral-law rules"
+7799,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+8128,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+8249,excluded,,"Coal overcapacity cuts, mining-right fees, appliance vouchers or mineral-law rules"
+8289,excluded,,"Coal overcapacity cuts, mining-right fees, appliance vouchers or mineral-law rules"
+8480,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+8487,programme,CHN-NEV-PURCHASE-TAX,
+8542,excluded,,"Trade agreement, tariff adjustment or consumption tax"
+8571,excluded,,"Trade agreement, tariff adjustment or consumption tax"
+8946,excluded,,"Trade agreement, tariff adjustment or consumption tax"
+9019,excluded,,"Trade agreement, tariff adjustment or consumption tax"
+9166,programme,CHN-RE-LAW-PRICING,
+9175,programme,CHN-HYDROGEN-SUPPORT,
+9289,excluded,,"Trade agreement, tariff adjustment or consumption tax"
+9604,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+9760,programme,CHN-NEV-PURCHASE-TAX,
+9799,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+10001,programme,CHN-EV-CHARGING,
+10002,programme,CHN-EV-CHARGING,
+10012,excluded,,"Trade agreement, tariff adjustment or consumption tax"
+10048,excluded,,"Coal overcapacity cuts, mining-right fees, appliance vouchers or mineral-law rules"
+10062,programme,CHN-RE-LAW-PRICING,
+10133,programme,CHN-BATTERY-RECYCLING,
+10139,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+10185,programme,CHN-BATTERY-RECYCLING,
+10191,programme,CHN-STRATEGIC-RESERVES,
+10199,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+10860,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+10863,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+10870,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"
+10875,programme,CHN-RE-LAW-PRICING,
+10936,programme,CHN-HYDROGEN-SUPPORT,
+10937,programme,CHN-NEW-ENERGY-STORAGE,
+11445,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+11618,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+11663,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+11892,programme,CHN-HYDROGEN-SUPPORT,
+11953,programme,CHN-HYDROGEN-SUPPORT,
+11970,programme,CHN-HYDROGEN-SUPPORT,
+12006,programme,CHN-HYDROGEN-SUPPORT,
+12014,programme,CHN-HYDROGEN-SUPPORT,
+12103,programme,CHN-HYDROGEN-SUPPORT,
+12312,programme,CHN-HYDROGEN-SUPPORT,
+12340,programme,CHN-COAL-SUPPORT,
+12342,excluded,,"Strategy, plan, opinion, white paper, NDC or declaration implemented through instruments recorded elsewhere"
+12373,programme,CHN-HYDROGEN-SUPPORT,
+12394,excluded,,"Energy-efficiency, emissions, air-quality or labelling standard"

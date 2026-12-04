@@ -1,0 +1,1272 @@
+# France policy records: the 11 headline technologies x six stages (methodology 0.8.0). Draft, unreviewed (2026-11-26).
+#
+# Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
+# GTA NIPO and IEA PAMS entries folded in (fra/nipo_screen.csv and fra/pams_screen.csv record every candidate as
+# folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
+# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+
+records:
+
+  - policy_id: EU-BEV-CVD
+    country: FRA
+    policy_name: "EU countervailing duties on battery electric vehicles from China (Oct 2024; up to 35.3% on top of the 10% tariff)"
+    source_database: gta_nipo
+    source_ids: ["Commission Implementing Regulation (EU) 2024/2754"]
+    eu_nipo_ids: [129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132, 129132]
+    announcement_date: 2024-10-29
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Commission Implementing Regulation (EU) 2024/2754"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "Commission Implementing Regulation (EU) 2024/2754"}
+      legal_form: {value: regulation, confidence: high, source: "Commission Implementing Regulation (EU) 2024/2754"}
+      coverage_band: {value: segment, confidence: medium, source: "Commission Implementing Regulation (EU) 2024/2754"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "Commission Implementing Regulation (EU) 2024/2754"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "Commission Implementing Regulation (EU) 2024/2754"}
+    spillovers:
+      - {tech: Electric Vehicles, stage: Deployment, direction: negative, mechanism: "Raises prices of Chinese-made EVs for buyers.", source: analyst}
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ADCVD-SOLAR-GLASS
+    country: FRA
+    policy_name: "EU AD/CVD on solar glass from China"
+    source_database: gta_nipo
+    source_ids: ["EU trade defence"]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Components, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
+      legal_form: {value: regulation, confidence: high, source: "EU trade defence"}
+      coverage_band: {value: segment, confidence: medium, source: "EU trade defence"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ADCVD-SILICON
+    country: FRA
+    policy_name: "EU anti-dumping duty on silicon from China (extended to Korea and Chinese Taipei)"
+    source_database: gta_nipo
+    source_ids: ["EU trade defence"]
+    eu_nipo_ids: [16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 16646, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 58561, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192, 108192]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Refining, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
+      legal_form: {value: regulation, confidence: high, source: "EU trade defence"}
+      coverage_band: {value: segment, confidence: medium, source: "EU trade defence"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ADCVD-GOES
+    country: FRA
+    policy_name: "EU anti-dumping duty on grain-oriented electrical steel (China, Japan, Korea, Russia, US)"
+    source_database: gta_nipo
+    source_ids: ["EU trade defence"]
+    eu_nipo_ids: [18927, 154058]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
+      legal_form: {value: regulation, confidence: high, source: "EU trade defence"}
+      coverage_band: {value: majority, confidence: medium, source: "EU trade defence"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
+    spillovers:
+      - {tech: Electric Grid, stage: Assembly, direction: negative, mechanism: "Raises electrical-steel costs for transformer makers.", source: analyst}
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ADCVD-WIND-TOWERS
+    country: FRA
+    policy_name: "EU anti-dumping duty on steel wind towers from China"
+    source_database: gta_nipo
+    source_ids: ["EU trade defence"]
+    eu_nipo_ids: [81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850, 81850]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Wind, stage: Components, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
+      legal_form: {value: regulation, confidence: high, source: "EU trade defence"}
+      coverage_band: {value: segment, confidence: medium, source: "EU trade defence"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ADCVD-SEAMLESS-PIPES
+    country: FRA
+    policy_name: "EU anti-dumping duties on seamless pipes and tubes (China, Russia, Ukraine; stainless from China)"
+    source_database: gta_nipo
+    source_ids: ["EU trade defence"]
+    eu_nipo_ids: [13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 13594, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 15554, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 16638, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748, 141748]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Oil, stage: Components, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
+      legal_form: {value: regulation, confidence: high, source: "EU trade defence"}
+      coverage_band: {value: segment, confidence: medium, source: "EU trade defence"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ADCVD-ALUMINIUM-FOIL
+    country: FRA
+    policy_name: "EU AD/CVD on aluminium foil and converter foil from China (battery foil among the products)"
+    source_database: gta_nipo
+    source_ids: ["EU trade defence"]
+    eu_nipo_ids: [16170, 19389, 80771, 82299, 83403, 99006, 99008]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
+      legal_form: {value: regulation, confidence: high, source: "EU trade defence"}
+      coverage_band: {value: segment, confidence: medium, source: "EU trade defence"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ADCVD-EMD
+    country: FRA
+    policy_name: "EU anti-dumping duty on manganese dioxides from China"
+    source_database: gta_nipo
+    source_ids: ["EU trade defence"]
+    eu_nipo_ids: [116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211, 116211]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU trade defence"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU trade defence"}
+      legal_form: {value: regulation, confidence: high, source: "EU trade defence"}
+      coverage_band: {value: segment, confidence: medium, source: "EU trade defence"}
+      owner: {value: "European Commission (DG TRADE)", confidence: high, source: "EU trade defence"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-SOLAR-RULES-OF-ORIGIN
+    country: FRA
+    policy_name: "Amended EU non-preferential rules of origin for solar modules (origin follows the cell)"
+    source_database: gta_nipo
+    source_ids: ["EU rules of origin"]
+    eu_nipo_ids: [12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773, 12773]
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Components, reach: indirect, confidence: medium}
+      - {tech: Solar, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU rules of origin"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "EU rules of origin"}
+      legal_form: {value: regulation, confidence: high, source: "EU rules of origin"}
+      coverage_band: {value: market_wide, confidence: medium, source: "EU rules of origin"}
+      owner: {value: "European Commission (DG TAXUD)", confidence: high, source: "EU rules of origin"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-NZIA-PERMITTING
+    country: FRA
+    policy_name: "Net-Zero Industry Act (2024): strategic projects for net-zero manufacturing with 9-18 month permitting deadlines and one-stop shops; 40% domestic-manufacturing benchmark"
+    source_database: iea_pams
+    source_ids: ["Regulation (EU) 2024/1735"]
+    eu_pams_ids: [9321]
+    announcement_date: 2024-06-13
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: medium}
+      - {tech: Green Hydrogen, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Nuclear, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2024/1735"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "Regulation (EU) 2024/1735"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1735"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2024/1735"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1735"}
+      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735", evidence: "Member-state one-stop shops being set up (verify)."}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-NZIA-RESILIENCE-CRITERIA
+    country: FRA
+    policy_name: "Net-Zero Industry Act resilience and sustainability criteria in at least 30% of renewable auctions and in public procurement (from Dec 2025)"
+    source_database: statute
+    source_ids: ["Regulation (EU) 2024/1735 art. 25-26"]
+    announcement_date: 2025-12-30
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [security]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: indirect, confidence: medium}
+      - {tech: Wind, stage: Assembly, reach: indirect, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: low}
+      - {tech: Solar, stage: Components, reach: indirect, confidence: low}
+      - {tech: Green Hydrogen, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2024/1735 art. 25-26"}
+      targeted_constraints: {value: [import_dependence, demand_creation], confidence: high, source: "Regulation (EU) 2024/1735 art. 25-26"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1735 art. 25-26"}
+      reversal_risk: {value: medium, confidence: low, source: "Regulation (EU) 2024/1735 art. 25-26"}
+      coverage_band: {value: segment, confidence: medium, source: "Regulation (EU) 2024/1735 art. 25-26"}
+      owner: {value: "Member states", confidence: high, source: "Regulation (EU) 2024/1735 art. 25-26"}
+      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735 art. 25-26", evidence: "Implementing act adopted 2025; first auctions with criteria 2026 (verify)."}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-CRMA
+    country: FRA
+    policy_name: "Critical Raw Materials Act (2024): strategic projects with permitting deadlines and finance coordination, 10/40/25% capacity benchmarks, joint purchasing"
+    source_database: iea_pams
+    source_ids: ["Regulation (EU) 2024/1252"]
+    eu_pams_ids: [11108]
+    announcement_date: 2024-05-23
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2024/1252"}
+      targeted_constraints: {value: [land_permits_consent, import_dependence], confidence: high, source: "Regulation (EU) 2024/1252"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1252"}
+      coverage_band: {value: segment, confidence: medium, source: "Regulation (EU) 2024/1252"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1252"}
+      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1252", evidence: "60 strategic projects selected 2025 (verify)."}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-BATTERY-REGULATION
+    country: FRA
+    policy_name: "EU Batteries Regulation (2023): carbon-footprint declaration, recycled-content and recovery targets, due diligence, battery passport"
+    source_database: iea_pams
+    source_ids: ["Regulation (EU) 2023/1542"]
+    eu_pams_ids: [7198, 7635, 11116]
+    announcement_date: 2023-08-17
+    status: in_force
+    instrument_type_raw: "circularity mandate"
+    instrument_archetype: circularity_mandate
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Recovery, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2023/1542"}
+      targeted_constraints: {value: [end_of_life_circularity, information_quality], confidence: high, source: "Regulation (EU) 2023/1542"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2023/1542"}
+      materiality_stringency_band: {value: high, confidence: low, source: "Regulation (EU) 2023/1542", evidence: "Recovery and recycled-content targets from 2027-2031."}
+      coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2023/1542"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2023/1542"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ETS
+    country: FRA
+    policy_name: "EU Emissions Trading System (with the Market Stability Reserve; free allocation phasing out as CBAM phases in)"
+    source_database: statute
+    source_ids: ["Directive 2003/87/EC"]
+    status: in_force
+    instrument_type_raw: "carbon pricing"
+    instrument_archetype: carbon_pricing
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: medium}
+      - {tech: Gas, stage: Recovery, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Directive 2003/87/EC"}
+      targeted_constraints: {value: [pricing_externalities], confidence: high, source: "Directive 2003/87/EC"}
+      legal_form: {value: statute, confidence: high, source: "Directive 2003/87/EC"}
+      materiality_stringency_band: {value: high, confidence: low, source: "Directive 2003/87/EC", evidence: "About EUR 70-80/t (verify)."}
+      coverage_band: {value: majority, confidence: medium, source: "Directive 2003/87/EC"}
+      owner: {value: "European Commission", confidence: high, source: "Directive 2003/87/EC"}
+      durability: {value: stable, confidence: low, source: "Directive 2003/87/EC"}
+    spillovers:
+      - {tech: Coal, stage: Deployment, direction: negative, mechanism: "Carbon cost on coal generation.", source: analyst}
+      - {tech: Gas, stage: Deployment, direction: negative, mechanism: "Carbon cost on gas generation.", source: analyst}
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-CBAM
+    country: FRA
+    policy_name: "Carbon Border Adjustment Mechanism (definitive from 2026): carbon price on imports of aluminium, steel, hydrogen, cement, fertiliser and electricity"
+    source_database: statute
+    source_ids: ["Regulation (EU) 2023/956"]
+    announcement_date: 2026-01-01
+    status: in_force
+    instrument_type_raw: "import tariff or restriction"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: medium, note: "Aluminium and steel inputs."}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2023/956"}
+      targeted_constraints: {value: [import_price_competition, pricing_externalities], confidence: high, source: "Regulation (EU) 2023/956"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2023/956"}
+      coverage_band: {value: segment, confidence: medium, source: "Regulation (EU) 2023/956"}
+      owner: {value: "European Commission", confidence: high, source: "Regulation (EU) 2023/956"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-INNOVATION-FUND
+    country: FRA
+    policy_name: "EU Innovation Fund grants to first-of-a-kind projects in France (and its battery and hydrogen auctions)"
+    source_database: gta_nipo
+    source_ids: ["EU Innovation Fund"]
+    eu_nipo_ids: [112545, 145420, 150757, 150758, 150759, 150760, 150836, 154068, 154069, 154073, 154079, 154098, 159114, 159343]
+    eu_pams_ids: [5425, 6682]
+    status: in_force
+    instrument_type_raw: "foak commercial support"
+    instrument_archetype: foak_commercial_support
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high, note: "ACC, Verkor."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Imerys lithium, Neomat precursor."}
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium, note: "Imerys Emili lithium mine."}
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: medium, note: "Orano battery recycling."}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium, note: "REC Solar Hambach."}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium, note: "Siemens Gamesa Le Havre; Eolink floating wind."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU Innovation Fund"}
+      targeted_constraints: {value: [high_capital_cost, technology_performance_risk], confidence: high, source: "EU Innovation Fund"}
+      legal_form: {value: administrative_award, confidence: high, source: "EU Innovation Fund"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "EU Innovation Fund"}
+      owner: {value: "European Commission (CINEA)", confidence: high, source: "EU Innovation Fund"}
+      conditionality: {value: performance_linked, confidence: medium, source: "EU Innovation Fund", evidence: "Milestone-based disbursement."}
+    spillovers: []
+    analyst_notes: "EU-level programme; only grants to projects in this country are folded."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-HYDROGEN-BANK
+    country: FRA
+    policy_name: "European Hydrogen Bank: fixed-premium auctions for renewable hydrogen (10-year support; limits on Chinese stacks)"
+    source_database: iea_pams
+    source_ids: ["European Hydrogen Bank"]
+    eu_pams_ids: [11427, 12080]
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "European Hydrogen Bank"}
+      targeted_constraints: {value: [learning_curve_cost, price_volatility_forward_markets, demand_creation], confidence: high, source: "European Hydrogen Bank"}
+      legal_form: {value: administrative_award, confidence: high, source: "European Hydrogen Bank"}
+      duration_years: {value: 10, confidence: medium, source: "European Hydrogen Bank"}
+      coverage_band: {value: segment, confidence: medium, source: "European Hydrogen Bank"}
+      owner: {value: "European Commission (CINEA)", confidence: high, source: "European Hydrogen Bank"}
+    spillovers: []
+    analyst_notes: "EU-level instrument; member states can top up through auctions-as-a-service."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-IPCEI
+    country: FRA
+    policy_name: "Important Projects of Common European Interest (batteries 2019 and 2021; hydrogen Hy2Tech, Hy2Use, Hy2Infra): national aid approved under EU rules"
+    source_database: iea_pams
+    source_ids: ["IPCEI"]
+    eu_pams_ids: [5221, 11636]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high, note: "ACC and other battery IPCEI projects."}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium}
+      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: medium, note: "Hy2Tech electrolyser projects."}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IPCEI"}
+      targeted_constraints: {value: [high_capital_cost, technology_performance_risk], confidence: high, source: "IPCEI"}
+      legal_form: {value: administrative_award, confidence: high, source: "IPCEI"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "IPCEI"}
+      owner: {value: "Member state / European Commission", confidence: high, source: "IPCEI"}
+    spillovers: []
+    analyst_notes: "Funded by the member state; approved at EU level."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-RED-III
+    country: FRA
+    policy_name: "Renewable Energy Directive III: 42.5% renewables by 2030, renewables acceleration areas, 42% renewable hydrogen in industrial hydrogen by 2030"
+    source_database: iea_pams
+    source_ids: ["Directive (EU) 2023/2413"]
+    eu_pams_ids: [10701, 11602, 11603, 11604, 11640]
+    status: in_force
+    instrument_type_raw: "demand mandate"
+    instrument_archetype: demand_mandate
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Geothermal, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Directive (EU) 2023/2413"}
+      targeted_constraints: {value: [demand_creation, land_permits_consent], confidence: high, source: "Directive (EU) 2023/2413"}
+      legal_form: {value: statute, confidence: high, source: "Directive (EU) 2023/2413"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Directive (EU) 2023/2413"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Directive (EU) 2023/2413"}
+      durability: {value: stable, confidence: low, source: "Directive (EU) 2023/2413"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-AFIR
+    country: FRA
+    policy_name: "Alternative Fuels Infrastructure Regulation (charging every 60 km on core TEN-T roads; hydrogen stations) and the AFIF grants"
+    source_database: iea_pams
+    source_ids: ["Regulation (EU) 2023/1804"]
+    eu_pams_ids: [11347, 11732]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2023/1804"}
+      targeted_constraints: {value: [network_coordination], confidence: high, source: "Regulation (EU) 2023/1804"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2023/1804"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2023/1804"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2023/1804"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-CO2-CARS
+    country: FRA
+    policy_name: "EU CO2 standards for cars and vans (100% zero-emission new cars from 2035; 2025-27 averaging)"
+    source_database: statute
+    source_ids: ["Regulation (EU) 2019/631 as amended"]
+    status: in_force
+    instrument_type_raw: "performance standard"
+    instrument_archetype: performance_standard
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Assembly, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2019/631 as amended"}
+      targeted_constraints: {value: [demand_creation, pricing_externalities], confidence: high, source: "Regulation (EU) 2019/631 as amended"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2019/631 as amended"}
+      reversal_risk: {value: medium, confidence: low, source: "Regulation (EU) 2019/631 as amended", evidence: "Flexibility added 2025; 2035 review (verify)."}
+      materiality_stringency_band: {value: high, confidence: low, source: "Regulation (EU) 2019/631 as amended"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2019/631 as amended"}
+      owner: {value: "European Commission", confidence: high, source: "Regulation (EU) 2019/631 as amended"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-METHANE-REGULATION
+    country: FRA
+    policy_name: "EU Methane Regulation (2024): leak detection, venting and flaring bans, coal-mine methane rules and import equivalence"
+    source_database: iea_pams
+    source_ids: ["Regulation (EU) 2024/1787"]
+    eu_pams_ids: [8478]
+    status: in_force
+    instrument_type_raw: "performance standard"
+    instrument_archetype: performance_standard
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Gas, stage: Recovery, reach: direct, confidence: high}
+      - {tech: Coal, stage: Recovery, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Extraction, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2024/1787"}
+      targeted_constraints: {value: [pricing_externalities, information_quality], confidence: high, source: "Regulation (EU) 2024/1787"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1787"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2024/1787"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1787"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-GAS-SECURITY
+    country: FRA
+    policy_name: "EU gas security and storage rules (90% storage filling targets, solidarity, joint purchasing through AggregateEU)"
+    source_database: iea_pams
+    source_ids: ["Regulation (EU) 2017/1938 and 2022/1032"]
+    eu_pams_ids: [10246]
+    status: in_force
+    instrument_type_raw: "strategic stockpile"
+    instrument_archetype: strategic_stockpile
+    stated_objectives: [security]
+    mappings:
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2017/1938 and 2022/1032"}
+      targeted_constraints: {value: [price_volatility_forward_markets, external_constraints], confidence: high, source: "Regulation (EU) 2017/1938 and 2022/1032"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2017/1938 and 2022/1032"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2017/1938 and 2022/1032"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2017/1938 and 2022/1032"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-OIL-STOCKS
+    country: FRA
+    policy_name: "EU directive requiring minimum oil stocks (90 days of net imports)"
+    source_database: iea_pams
+    source_ids: ["Directive 2009/119/EC"]
+    eu_pams_ids: [10245]
+    status: in_force
+    instrument_type_raw: "strategic stockpile"
+    instrument_archetype: strategic_stockpile
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Refining, reach: direct, confidence: high}
+      - {tech: Oil, stage: Deployment, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Directive 2009/119/EC"}
+      targeted_constraints: {value: [price_volatility_forward_markets, external_constraints], confidence: high, source: "Directive 2009/119/EC"}
+      legal_form: {value: statute, confidence: high, source: "Directive 2009/119/EC"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Directive 2009/119/EC"}
+      owner: {value: "Member states", confidence: high, source: "Directive 2009/119/EC"}
+      durability: {value: stable, confidence: low, source: "Directive 2009/119/EC"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-ELECTRICITY-MARKET-DESIGN
+    country: FRA
+    policy_name: "EU electricity market design (2019, reformed 2024): two-way CfDs for new public support, PPAs, flexibility support schemes"
+    source_database: iea_pams
+    source_ids: ["Regulation (EU) 2024/1747"]
+    eu_pams_ids: [6513]
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2024/1747"}
+      targeted_constraints: {value: [market_design, price_volatility_forward_markets], confidence: high, source: "Regulation (EU) 2024/1747"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1747"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2024/1747"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1747"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-CEF-ENERGY
+    country: FRA
+    policy_name: "Connecting Europe Facility for energy and Projects of Common Interest (cross-border grids, offshore grids, hydrogen networks)"
+    source_database: gta_nipo
+    source_ids: ["Regulation (EU) 2021/1153; TEN-E"]
+    eu_nipo_ids: [100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726, 100726]
+    eu_pams_ids: [6743]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment, security]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: medium}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2021/1153; TEN-E"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "Regulation (EU) 2021/1153; TEN-E"}
+      legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2021/1153; TEN-E"}
+      coverage_band: {value: segment, confidence: medium, source: "Regulation (EU) 2021/1153; TEN-E"}
+      owner: {value: "European Commission (CINEA)", confidence: high, source: "Regulation (EU) 2021/1153; TEN-E"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-EIB-CLEAN-ENERGY
+    country: FRA
+    policy_name: "European Investment Bank lending and guarantees for clean-energy manufacturing, grids and projects (EU wind package guarantees, FOAK loans) in France"
+    source_database: gta_nipo
+    source_ids: ["European Investment Bank"]
+    nipo_ids: [109897, 116109, 129544, 129550, 134783, 143730, 151841]
+    eu_nipo_ids: [139598, 139599, 150471, 151940, 151942, 158752, 160496]
+    eu_pams_ids: [6315, 11420, 11438]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [competitiveness, deployment]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high, note: "AESC Douai, Verkor."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium, note: "Nidec-Stellantis e-motors, Valeo."}
+      - {tech: Nuclear, stage: Refining, reach: direct, confidence: high, note: "Orano Georges Besse II extension (EUR 400m)."}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium, note: "Natixis wind supply-chain guarantee."}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "European Investment Bank"}
+      targeted_constraints: {value: [high_capital_cost, counterparty_credit_risk], confidence: high, source: "European Investment Bank"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "European Investment Bank"}
+      coverage_band: {value: segment, confidence: medium, source: "European Investment Bank"}
+      owner: {value: "EIB / EIF", confidence: high, source: "European Investment Bank"}
+    spillovers: []
+    analyst_notes: "EU-level lender; country-specific loans folded from GTA NIPO."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-BATTERY-BOOSTER
+    country: FRA
+    policy_name: "EU Battery Booster: EUR 1.5bn of loans for European battery cell makers (2025-26)"
+    source_database: gta_nipo
+    source_ids: ["Industrial Action Plan for the automotive sector"]
+    eu_nipo_ids: [156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459, 156459]
+    announcement_date: 2025-03-05
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium, note: "Cells and packs for EVs."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Industrial Action Plan for the automotive sector"}
+      targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "Industrial Action Plan for the automotive sector"}
+      legal_form: {value: board_approved_financing, confidence: medium, source: "Industrial Action Plan for the automotive sector"}
+      coverage_band: {value: segment, confidence: medium, source: "Industrial Action Plan for the automotive sector"}
+      owner: {value: "European Commission / EIB", confidence: high, source: "Industrial Action Plan for the automotive sector"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-HORIZON-BATTERY-RDD
+    country: FRA
+    policy_name: "Horizon Europe battery research (Battery 2030+, Batt4EU partnership) and the European Battery Alliance"
+    source_database: iea_pams
+    source_ids: ["Horizon Europe"]
+    eu_pams_ids: [7052, 7197, 11377]
+    status: in_force
+    instrument_type_raw: "rd grant mission"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Horizon Europe"}
+      targeted_constraints: {value: [rd_underinvestment, technology_performance_risk], confidence: high, source: "Horizon Europe"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Horizon Europe"}
+      coverage_band: {value: segment, confidence: medium, source: "Horizon Europe"}
+      owner: {value: "European Commission", confidence: high, source: "Horizon Europe"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-HYDROGEN-GAS-PACKAGE
+    country: FRA
+    policy_name: "EU hydrogen and decarbonised gas market package (2024): hydrogen network operators (ENNOH), network unbundling and tariff rules"
+    source_database: iea_pams
+    source_ids: ["Directive (EU) 2024/1788"]
+    eu_pams_ids: [6633, 11634]
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Directive (EU) 2024/1788"}
+      targeted_constraints: {value: [network_coordination, market_design], confidence: high, source: "Directive (EU) 2024/1788"}
+      legal_form: {value: statute, confidence: high, source: "Directive (EU) 2024/1788"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Directive (EU) 2024/1788"}
+      owner: {value: "European Commission / member states", confidence: high, source: "Directive (EU) 2024/1788"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-WEEE
+    country: FRA
+    policy_name: "Waste Electrical and Electronic Equipment Directive: collection and recovery targets for PV panels"
+    source_database: iea_pams
+    source_ids: ["Directive 2012/19/EU"]
+    eu_pams_ids: [10179]
+    status: in_force
+    instrument_type_raw: "circularity mandate"
+    instrument_archetype: circularity_mandate
+    stated_objectives: [security]
+    mappings:
+      - {tech: Solar, stage: Recovery, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Directive 2012/19/EU"}
+      targeted_constraints: {value: [end_of_life_circularity], confidence: high, source: "Directive 2012/19/EU"}
+      legal_form: {value: statute, confidence: high, source: "Directive 2012/19/EU"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Directive 2012/19/EU"}
+      owner: {value: "Member states", confidence: high, source: "Directive 2012/19/EU"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: EU-UK-EV-ROO
+    country: FRA
+    policy_name: "EU-UK Trade and Cooperation Agreement rules of origin for EVs and batteries (local-content thresholds rising in 2027)"
+    source_database: iea_pams
+    source_ids: ["EU-UK TCA Annex ORIG-2B"]
+    eu_pams_ids: [10504]
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EU-UK TCA Annex ORIG-2B"}
+      targeted_constraints: {value: [import_dependence, import_price_competition], confidence: high, source: "EU-UK TCA Annex ORIG-2B"}
+      legal_form: {value: statute, confidence: high, source: "EU-UK TCA Annex ORIG-2B"}
+      coverage_band: {value: market_wide, confidence: medium, source: "EU-UK TCA Annex ORIG-2B"}
+      owner: {value: "European Commission", confidence: high, source: "EU-UK TCA Annex ORIG-2B"}
+    spillovers: []
+    analyst_notes: "EU-level instrument."
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-C3IV
+    country: FRA
+    policy_name: "Green industry investment tax credit (C3IV, 2024): 20-60% of investment in batteries, wind, solar and heat-pump manufacturing (Imerys lithium EUR 200m)"
+    source_database: gta_nipo
+    source_ids: ["Loi industrie verte 2023, CGI art. 244 quater I"]
+    nipo_ids: [149037]
+    announcement_date: 2024-01-01
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Loi industrie verte 2023, CGI art. 244 quater I"}
+      targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "Loi industrie verte 2023, CGI art. 244 quater I"}
+      legal_form: {value: statute, confidence: high, source: "Loi industrie verte 2023, CGI art. 244 quater I"}
+      materiality_gap_coverage: {value: 0.3, confidence: low, source: "Loi industrie verte 2023, CGI art. 244 quater I", evidence: "20-60% by firm size and region (verify)."}
+      coverage_band: {value: market_wide, confidence: medium, source: "Loi industrie verte 2023, CGI art. 244 quater I"}
+      owner: {value: "DGFiP / DGE", confidence: high, source: "Loi industrie verte 2023, CGI art. 244 quater I"}
+      conditionality: {value: eligibility_only, confidence: medium, source: "Loi industrie verte 2023, CGI art. 244 quater I"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-BATTERY-GIGAFACTORY-AID
+    pams_ids: [7025]
+    country: FRA
+    policy_name: "France 2030 aid to battery gigafactories (ProLogium EUR 1.5bn, Verkor EUR 659m, AESC Douai, ITEN) and clean-transport investment"
+    source_database: gta_nipo
+    source_ids: ["France 2030"]
+    nipo_ids: [109493, 121739, 129938, 131501, 142881]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "France 2030"}
+      targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "France 2030"}
+      legal_form: {value: administrative_award, confidence: high, source: "France 2030"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "France 2030"}
+      owner: {value: "SGPI / Bpifrance", confidence: high, source: "France 2030"}
+    spillovers: []
+    analyst_notes: "ProLogium delayed its Dunkirk plant (verify)."
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-SOLAR-MFG
+    pams_ids: [7023]
+    country: FRA
+    policy_name: "France 2030 support for PV manufacturing (Holosolis, Carbon) and renewable-energy innovation"
+    source_database: gta_nipo
+    source_ids: ["France 2030"]
+    nipo_ids: [136677]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "France 2030"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "France 2030"}
+      legal_form: {value: administrative_award, confidence: high, source: "France 2030"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "France 2030"}
+      owner: {value: "SGPI / ADEME", confidence: high, source: "France 2030"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-EV-BONUS-ECOSCORE
+    pams_ids: [7967, 9515, 11345]
+    country: FRA
+    policy_name: "EV purchase bonus restricted by an environmental score that favours low-carbon (mostly European) production; social leasing; commercial-vehicle and taxi bonuses"
+    source_database: gta_nipo
+    source_ids: ["Décret 2023-1239 (score environnemental)"]
+    nipo_ids: [121973, 156674, 156675, 159367]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Assembly, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Décret 2023-1239 (score environnemental)"}
+      targeted_constraints: {value: [high_capital_cost, import_price_competition], confidence: high, source: "Décret 2023-1239 (score environnemental)"}
+      legal_form: {value: regulation, confidence: high, source: "Décret 2023-1239 (score environnemental)"}
+      reversal_risk: {value: medium, confidence: low, source: "Décret 2023-1239 (score environnemental)", evidence: "Funded through energy-saving certificates from 2025 (verify)."}
+      coverage_band: {value: segment, confidence: medium, source: "Décret 2023-1239 (score environnemental)"}
+      owner: {value: "DGEC / ADEME", confidence: high, source: "Décret 2023-1239 (score environnemental)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-EV-TAX
+    pams_ids: [1955, 11348]
+    country: FRA
+    policy_name: "Company-car benefit-in-kind and tax advantages for EVs"
+    source_database: iea_pams
+    source_ids: ["CGI"]
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "CGI"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "CGI"}
+      legal_form: {value: statute, confidence: high, source: "CGI"}
+      coverage_band: {value: segment, confidence: medium, source: "CGI"}
+      owner: {value: "DGFiP", confidence: high, source: "CGI"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-EV-CHARGING
+    pams_ids: [709, 1784, 1799, 1956, 5017, 6728, 10849, 11352]
+    country: FRA
+    policy_name: "EV charging support and rules (ADVENIR, rapid-charging aid, charging tax credit, building pre-equipment, network tariff for charging)"
+    source_database: iea_pams
+    source_ids: ["ADVENIR"]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ADVENIR"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost, split_incentives], confidence: high, source: "ADVENIR"}
+      legal_form: {value: regulation, confidence: high, source: "ADVENIR"}
+      coverage_band: {value: market_wide, confidence: medium, source: "ADVENIR"}
+      owner: {value: "DGEC", confidence: high, source: "ADVENIR"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-FLEET-MANDATE
+    pams_ids: [4095, 5214]
+    country: FRA
+    policy_name: "Low-emission vehicle quotas for public and corporate fleets (Mobility Orientation Law)"
+    source_database: iea_pams
+    source_ids: ["Loi d'orientation des mobilités 2019"]
+    status: in_force
+    instrument_type_raw: "demand mandate"
+    instrument_archetype: demand_mandate
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Loi d'orientation des mobilités 2019"}
+      targeted_constraints: {value: [demand_creation], confidence: high, source: "Loi d'orientation des mobilités 2019"}
+      legal_form: {value: statute, confidence: high, source: "Loi d'orientation des mobilités 2019"}
+      coverage_band: {value: segment, confidence: medium, source: "Loi d'orientation des mobilités 2019"}
+      owner: {value: "Ministry of Transport", confidence: high, source: "Loi d'orientation des mobilités 2019"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-RENEWABLE-TENDERS
+    pams_ids: [2548, 2801, 3698, 3901, 6681]
+    country: FRA
+    policy_name: "Renewable tenders with two-way contracts for difference (complément de rémunération), offshore wind tenders and feed-in tariffs for small systems"
+    source_database: iea_pams
+    source_ids: ["Code de l'énergie"]
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Geothermal, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Code de l'énergie"}
+      targeted_constraints: {value: [price_volatility_forward_markets, counterparty_credit_risk], confidence: high, source: "Code de l'énergie"}
+      legal_form: {value: statute, confidence: high, source: "Code de l'énergie"}
+      duration_years: {value: 20, confidence: medium, source: "Code de l'énergie"}
+      reversal_risk: {value: medium, confidence: low, source: "Code de l'énergie", evidence: "Energy plan (PPE3) adopted late and contested (verify)."}
+      coverage_band: {value: market_wide, confidence: medium, source: "Code de l'énergie"}
+      owner: {value: "DGEC / CRE", confidence: high, source: "Code de l'énergie"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-APER
+    country: FRA
+    policy_name: "Renewables acceleration law (APER, 2023): acceleration zones and faster permitting"
+    source_database: statute
+    source_ids: ["Loi 2023-175"]
+    announcement_date: 2023-03-10
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Loi 2023-175"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "Loi 2023-175"}
+      legal_form: {value: statute, confidence: high, source: "Loi 2023-175"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Loi 2023-175"}
+      owner: {value: "DGEC / prefectures", confidence: high, source: "Loi 2023-175"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-NUCLEAR-ACCELERATION-LAW
+    pams_ids: [5171]
+    country: FRA
+    policy_name: "Nuclear acceleration law (2023): faster procedures for new reactors next to existing sites; removal of the 50% and 63.2 GW caps"
+    source_database: iea_pams
+    source_ids: ["Loi 2023-491"]
+    announcement_date: 2023-06-22
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Loi 2023-491"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "Loi 2023-491"}
+      legal_form: {value: statute, confidence: high, source: "Loi 2023-491"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Loi 2023-491"}
+      owner: {value: "DGEC / ASNR", confidence: high, source: "Loi 2023-491"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-EPR2
+    country: FRA
+    policy_name: "EPR2 programme (six reactors): subsidised state loan covering at least half of construction cost and a contract for difference capped near EUR 100/MWh"
+    source_database: statute
+    source_ids: ["EPR2 financing"]
+    status: announced
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EPR2 financing"}
+      targeted_constraints: {value: [high_capital_cost, counterparty_credit_risk, price_volatility_forward_markets], confidence: high, source: "EPR2 financing"}
+      legal_form: {value: executive_action, confidence: medium, source: "EPR2 financing", evidence: "Financing terms agreed 2025; EU state-aid approval and FID pending (verify)."}
+      coverage_band: {value: firm_specific, confidence: medium, source: "EPR2 financing"}
+      owner: {value: "State / EDF", confidence: high, source: "EPR2 financing"}
+      implementation_capacity: {value: adequate, confidence: low, source: "EPR2 financing"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-SMR-SUPPORT
+    country: FRA
+    policy_name: "France 2030 innovative and small reactors (Nuward R&D EUR 300m; calls for advanced reactor projects)"
+    source_database: gta_nipo
+    source_ids: ["France 2030"]
+    nipo_ids: [114545, 136037]
+    status: in_force
+    instrument_type_raw: "demonstration funding"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "France 2030"}
+      targeted_constraints: {value: [technology_performance_risk, rd_underinvestment], confidence: high, source: "France 2030"}
+      legal_form: {value: administrative_award, confidence: high, source: "France 2030"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "France 2030"}
+      owner: {value: "SGPI", confidence: high, source: "France 2030"}
+    spillovers: []
+    analyst_notes: "Nuward was redesigned in 2024; one supported start-up (Naarea) was liquidated in 2025 (verify)."
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-H2-SUPPORT
+    pams_ids: [6727, 11948, 12293]
+    country: FRA
+    policy_name: "Hydrogen support: production support mechanism (contract tenders), traceability guarantees, hydrogen ordinance and PEPR-H2 research"
+    source_database: iea_pams
+    source_ids: ["Ordonnance 2021-167"]
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Green Hydrogen, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Ordonnance 2021-167"}
+      targeted_constraints: {value: [learning_curve_cost, price_volatility_forward_markets], confidence: high, source: "Ordonnance 2021-167"}
+      legal_form: {value: statute, confidence: medium, source: "Ordonnance 2021-167"}
+      coverage_band: {value: segment, confidence: medium, source: "Ordonnance 2021-167"}
+      owner: {value: "DGEC", confidence: high, source: "Ordonnance 2021-167"}
+      implementation_capacity: {value: thin, confidence: low, source: "Ordonnance 2021-167", evidence: "First production-support tender delayed (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-GEOTHERMAL-GUARANTEE
+    pams_ids: [2256, 11483]
+    country: FRA
+    policy_name: "Geothermal drilling risk guarantee (fonds de garantie géothermie)"
+    source_database: iea_pams
+    source_ids: ["ADEME / SAF Environnement"]
+    status: in_force
+    instrument_type_raw: "loan guarantee"
+    instrument_archetype: loan_guarantee
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Geothermal, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ADEME / SAF Environnement"}
+      targeted_constraints: {value: [insurance_risk_transfer, technology_performance_risk], confidence: high, source: "ADEME / SAF Environnement"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "ADEME / SAF Environnement"}
+      coverage_band: {value: segment, confidence: medium, source: "ADEME / SAF Environnement"}
+      owner: {value: "ADEME", confidence: high, source: "ADEME / SAF Environnement"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-MINING-CODE-REFORM
+    pams_ids: [7787, 8414]
+    country: FRA
+    policy_name: "Mining code reform (2022) and online mining-rights register"
+    source_database: iea_pams
+    source_ids: ["Ordonnance 2022-534"]
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Geothermal, stage: Extraction, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Ordonnance 2022-534"}
+      targeted_constraints: {value: [land_permits_consent, public_data_gaps], confidence: high, source: "Ordonnance 2022-534"}
+      legal_form: {value: statute, confidence: high, source: "Ordonnance 2022-534"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Ordonnance 2022-534"}
+      owner: {value: "DGALN", confidence: high, source: "Ordonnance 2022-534"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-CRITICAL-METALS
+    pams_ids: [8395]
+    country: FRA
+    policy_name: "Critical metals call for projects and the strategic critical-metals investment fund (EUR 500m state anchor, InfraVia)"
+    source_database: iea_pams
+    source_ids: ["France 2030"]
+    nipo_ids: [157624, 157628]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: low}
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "France 2030"}
+      targeted_constraints: {value: [high_capital_cost, import_dependence], confidence: high, source: "France 2030"}
+      legal_form: {value: administrative_award, confidence: high, source: "France 2030"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "France 2030"}
+      owner: {value: "SGPI / DGE", confidence: high, source: "France 2030"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-FDI-SCREENING
+    pams_ids: [9574]
+    country: FRA
+    policy_name: "Foreign investment screening extended to renewable-energy storage and other sensitive technologies"
+    source_database: iea_pams
+    source_ids: ["Code monétaire et financier R151-3"]
+    nipo_ids: [101360]
+    status: in_force
+    instrument_type_raw: "export investment controls"
+    instrument_archetype: export_investment_controls
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: low}
+      - {tech: Batteries, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Code monétaire et financier R151-3"}
+      targeted_constraints: {value: [external_constraints], confidence: high, source: "Code monétaire et financier R151-3"}
+      legal_form: {value: regulation, confidence: high, source: "Code monétaire et financier R151-3"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Code monétaire et financier R151-3"}
+      owner: {value: "DG Trésor", confidence: high, source: "Code monétaire et financier R151-3"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-ORANO-STATE
+    country: FRA
+    policy_name: "State ownership and capital increases of Orano (EUR 300m subscribed, 2025) for enrichment and fuel-cycle expansion (Georges Besse II extension)"
+    source_database: gta_nipo
+    source_ids: ["Orano capital increase"]
+    nipo_ids: [144542]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security, competitiveness]
+    financial_value_usd: 3.25e+8
+    mappings:
+      - {tech: Nuclear, stage: Refining, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Recovery, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Orano capital increase"}
+      targeted_constraints: {value: [high_capital_cost, import_dependence], confidence: high, source: "Orano capital increase"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Orano capital increase"}
+      coverage_band: {value: majority, confidence: medium, source: "Orano capital increase"}
+      owner: {value: "APE (French state)", confidence: high, source: "Orano capital increase"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-CAPACITY-MECHANISM
+    country: FRA
+    policy_name: "Reformed electricity capacity mechanism (EUR 20bn, state aid approved 2026): central capacity auctions open to storage and flexible plants"
+    source_database: gta_nipo
+    source_ids: ["Capacity mechanism reform (verify)"]
+    nipo_ids: [151573]
+    announcement_date: 2026-01-01
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [security, deployment]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Capacity mechanism reform (verify)"}
+      targeted_constraints: {value: [market_design, price_volatility_forward_markets], confidence: high, source: "Capacity mechanism reform (verify)"}
+      legal_form: {value: regulation, confidence: high, source: "Capacity mechanism reform (verify)"}
+      duration_years: {value: 10, confidence: medium, source: "Capacity mechanism reform (verify)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Capacity mechanism reform (verify)"}
+      owner: {value: "RTE / CRE", confidence: high, source: "Capacity mechanism reform (verify)"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: FRA-NICKEL-NEW-CALEDONIA
+    country: FRA
+    policy_name: "State loans to Societe Le Nickel and the New Caledonia nickel rescue"
+    source_database: gta_nipo
+    source_ids: ["State loan to SLN"]
+    nipo_ids: [119456]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [security]
+    financial_value_usd: 4.29e+7
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "State loan to SLN"}
+      targeted_constraints: {value: [high_capital_cost, price_volatility_forward_markets], confidence: high, source: "State loan to SLN"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "State loan to SLN"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "State loan to SLN"}
+      owner: {value: "French state", confidence: high, source: "State loan to SLN"}
+      implementation_capacity: {value: thin, confidence: low, source: "State loan to SLN", evidence: "Several New Caledonia smelters closed in 2024 (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed

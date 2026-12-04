@@ -1,0 +1,85 @@
+policy_id,decision,record_id,reason
+74,excluded,,"Strategy, plan, coalition agreement or umbrella fund implemented through instruments recorded elsewhere"
+107,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+271,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+393,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+578,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+841,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+930,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+966,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+1210,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+1241,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+1326,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+1467,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+1793,programme,DEU-EV-PROCUREMENT,
+1800,programme,DEU-EV-CHARGING,
+1895,programme,DEU-EV-COMPANY-CAR-TAX,
+1904,programme,DEU-EV-CHARGING,
+2130,programme,DEU-EEG,
+2184,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+2334,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+2337,programme,DEU-EEG,
+2338,programme,DEU-ONSHORE-WIND-LAND,
+2340,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+2390,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+2457,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+2527,excluded,,"Strategy, plan, coalition agreement or umbrella fund implemented through instruments recorded elsewhere"
+2945,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+3568,programme,DEU-EEG,
+3588,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+3697,programme,DEU-EEG,
+4013,programme,DEU-POWER-PLANT-STRATEGY,
+4015,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+4018,programme,DEU-WINDSEEG,
+4019,programme,DEU-EEG,
+4412,programme,DEU-EV-PROCUREMENT,
+4669,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+4672,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+4673,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+4674,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+5011,programme,DEU-EV-PROCUREMENT,
+5019,programme,DEU-EV-CHARGING,
+5319,programme,DEU-WINDSEEG,
+5360,excluded,,"Strategy, plan, coalition agreement or umbrella fund implemented through instruments recorded elsewhere"
+5861,programme,DEU-EEG,
+6297,programme,DEU-COAL-EXIT,
+6370,excluded,,"Strategy, plan, coalition agreement or umbrella fund implemented through instruments recorded elsewhere"
+6387,programme,DEU-EEG,
+6551,excluded,,"Trade agreement, international partnership or research collaboration"
+6554,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+6710,programme,DEU-H2GLOBAL,
+6718,programme,EU-IPCEI,
+6819,excluded,,"Trade agreement, international partnership or research collaboration"
+7780,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+8062,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+8106,excluded,,"Strategy, plan, coalition agreement or umbrella fund implemented through instruments recorded elsewhere"
+8132,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+8454,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+9172,programme,DEU-EEG,
+9504,programme,DEU-EV-CHARGING,
+9602,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+9810,excluded,,"Trade agreement, international partnership or research collaboration"
+9851,programme,DEU-EEG,
+9852,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+9858,programme,DEU-EV-CHARGING,
+10065,programme,EU-IPCEI,
+10073,programme,DEU-EV-PROCUREMENT,
+10080,programme,DEU-GRID-EXPANSION,
+10086,programme,DEU-POWER-PLANT-STRATEGY,
+10728,programme,DEU-GAS-STORAGE,
+10853,excluded,,"Strategy, plan, coalition agreement or umbrella fund implemented through instruments recorded elsewhere"
+11135,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+11148,programme,DEU-EV-CHARGING,
+11390,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+11523,excluded,,"Industrial decarbonisation, green steel or aviation fuel measure; not specific to these cells"
+11570,excluded,,"Strategy, plan, coalition agreement or umbrella fund implemented through instruments recorded elsewhere"
+11654,excluded,,"Horizontal, old or ended measure (critical entities, SPRIN-D, energy and eco taxes, 2011 energy and climate fund, 2010 energy act, Länder support, solar development centre, PV-storage subsidy (ended), biogas register, hard-coal mine closures (ended 2018), mining law, heat market incentive programme)"
+11917,excluded,,"Energy-efficiency, buildings, heating, metering, sandbox or consulting measure"
+12087,programme,DEU-H2-CORE-NETWORK,
+12089,programme,DEU-EEG,
+12185,excluded,,"Strategy, plan, coalition agreement or umbrella fund implemented through instruments recorded elsewhere"
+12252,excluded,,"Strategy, plan, coalition agreement or umbrella fund implemented through instruments recorded elsewhere"
+12271,programme,DEU-H2-CORE-NETWORK,
+12290,excluded,,"Strategy, plan, coalition agreement or umbrella fund implemented through instruments recorded elsewhere"
+12353,excluded,,"Industrial decarbonisation, green steel or aviation fuel measure; not specific to these cells"
+12372,excluded,,"Strategy, plan, coalition agreement or umbrella fund implemented through instruments recorded elsewhere"

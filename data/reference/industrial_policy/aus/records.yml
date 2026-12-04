@@ -1,0 +1,1023 @@
+# Australia policy records: the 11 headline technologies x six stages (methodology 0.8.0). Draft, unreviewed (2026-11-26).
+#
+# Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
+# GTA NIPO and IEA PAMS entries folded in (aus/nipo_screen.csv and aus/pams_screen.csv record every candidate as
+# folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
+# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+
+records:
+
+  - policy_id: AUS-CRITICAL-MINERALS-PTI
+    country: AUS
+    policy_name: "Critical Minerals Production Tax Incentive: refundable credit of 10% of processing and refining costs, 2027-28 to 2039-40 (legislated 2025)"
+    source_database: statute
+    source_ids: ["Future Made in Australia (Production Tax Credits) Act 2025"]
+    announcement_date: 2024-05-14
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: high}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: low, note: "Copper and other listed minerals (verify list)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
+      targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
+      legal_form: {value: statute, confidence: high, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
+      duration_years: {value: 13, confidence: medium, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
+      reversal_risk: {value: low, confidence: low, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
+      materiality_stringency_band: {value: medium, confidence: low, source: "Future Made in Australia (Production Tax Credits) Act 2025", evidence: "10% of eligible processing costs; refundable (verify)."}
+      coverage_band: {value: market_wide, confidence: medium, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
+      owner: {value: "Treasury / ATO", confidence: high, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
+      conditionality: {value: eligibility_only, confidence: medium, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-CRITICAL-MINERALS-RESERVE
+    country: AUS
+    policy_name: "Critical Minerals Strategic Reserve (AUD 1.2bn, 2025): government offtake and stockpiling of critical minerals, rare earths first"
+    source_database: statute
+    source_ids: ["Critical Minerals Strategic Reserve"]
+    announcement_date: 2025-04-24
+    status: in_force
+    instrument_type_raw: "long term offtake"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: low}
+      - {tech: Electric Vehicles, stage: Extraction, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Critical Minerals Strategic Reserve"}
+      targeted_constraints: {value: [price_volatility_forward_markets, demand_creation], confidence: high, source: "Critical Minerals Strategic Reserve"}
+      legal_form: {value: executive_action, confidence: medium, source: "Critical Minerals Strategic Reserve", evidence: "Announced 2025; legislation and operating model under way (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: "Critical Minerals Strategic Reserve"}
+      coverage_band: {value: segment, confidence: medium, source: "Critical Minerals Strategic Reserve"}
+      owner: {value: "Department of Industry / EFA", confidence: high, source: "Critical Minerals Strategic Reserve"}
+      implementation_capacity: {value: thin, confidence: low, source: "Critical Minerals Strategic Reserve", evidence: "Not yet operating (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-CRITICAL-MINERALS-FINANCE
+    country: AUS
+    policy_name: "Export Finance Australia Critical Minerals Facility (AUD 4bn) and NAIF and CEFC loans to critical-mineral projects (Liontown, Element 25, Alpha HPA)"
+    source_database: gta_nipo
+    source_ids: ["Export Finance Australia"]
+    nipo_ids: [101004, 101358, 101372, 102421, 115146, 116449, 129774, 134408, 134409, 134441, 134539, 135535, 138468, 138681, 138682, 138683, 141186, 145878, 152102]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: low, note: "High-purity alumina."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Export Finance Australia"}
+      targeted_constraints: {value: [high_capital_cost, counterparty_credit_risk], confidence: high, source: "Export Finance Australia"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "Export Finance Australia"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Export Finance Australia"}
+      owner: {value: "EFA; NAIF; CEFC", confidence: high, source: "Export Finance Australia"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-CRITICAL-MINERALS-GRANTS
+    pams_ids: [8377]
+    country: AUS
+    policy_name: "Critical Minerals Development Program, Accelerator Initiative and Modern Manufacturing Initiative grants to minerals projects"
+    source_database: gta_nipo
+    source_ids: ["Department of Industry"]
+    nipo_ids: [102561, 102771, 103059, 103065, 108767, 108768, 116043, 120447, 139224]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Department of Industry"}
+      targeted_constraints: {value: [high_capital_cost, technology_performance_risk], confidence: high, source: "Department of Industry"}
+      legal_form: {value: administrative_award, confidence: high, source: "Department of Industry"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Department of Industry"}
+      owner: {value: "Department of Industry", confidence: high, source: "Department of Industry"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-NRFC
+    country: AUS
+    policy_name: "National Reconstruction Fund Corporation (AUD 15bn) equity and loans: Liontown lithium, Alpha HPA, Intellihub"
+    source_database: gta_nipo
+    source_ids: ["National Reconstruction Fund Corporation Act 2023"]
+    nipo_ids: [142408, 148426, 151159, 152296, 152444]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: low, note: "Intellihub smart meters."}
+      - {tech: Solar, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "National Reconstruction Fund Corporation Act 2023"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "National Reconstruction Fund Corporation Act 2023"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "National Reconstruction Fund Corporation Act 2023"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "National Reconstruction Fund Corporation Act 2023"}
+      owner: {value: "NRFC", confidence: high, source: "National Reconstruction Fund Corporation Act 2023"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-WA-LITHIUM-SUPPORT
+    country: AUS
+    policy_name: "Western Australia lithium industry support (AUD 140m, 2024): royalty and power-cost relief for lithium processors"
+    source_database: gta_nipo
+    source_ids: ["Government of Western Australia"]
+    nipo_ids: [141141, 141142]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Government of Western Australia"}
+      targeted_constraints: {value: [import_price_competition, high_capital_cost], confidence: high, source: "Government of Western Australia"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Government of Western Australia"}
+      reversal_risk: {value: medium, confidence: low, source: "Government of Western Australia"}
+      coverage_band: {value: segment, confidence: medium, source: "Government of Western Australia"}
+      owner: {value: "Government of Western Australia", confidence: high, source: "Government of Western Australia"}
+    spillovers: []
+    analyst_notes: "Lithium hydroxide plants (Kemerton, Kwinana) were curtailed in 2024-25 as prices fell."
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-ALUMINIUM-SUPPORT
+    country: AUS
+    policy_name: "Aluminium and alumina support: Green Aluminium Production Credit, Queensland and Commonwealth AUD 2bn for smelting (2026), Tomago AUD 2.5bn (2026), Queensland Alumina grant"
+    source_database: gta_nipo
+    source_ids: ["Green Aluminium Production Credit"]
+    nipo_ids: [143284, 153919, 153926, 158573]
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Green Aluminium Production Credit"}
+      targeted_constraints: {value: [import_price_competition, high_capital_cost], confidence: high, source: "Green Aluminium Production Credit"}
+      legal_form: {value: statute, confidence: medium, source: "Green Aluminium Production Credit", evidence: "Production credit legislated; 2026 smelter packages are agreements (verify)."}
+      coverage_band: {value: majority, confidence: medium, source: "Green Aluminium Production Credit"}
+      owner: {value: "Treasury / DCCEEW", confidence: high, source: "Green Aluminium Production Credit"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-QLD-MANUFACTURING
+    country: AUS
+    policy_name: "Queensland clean manufacturing support: Net Zero Manufacturing Initiative (AUD 275m), ESI flow batteries, Alpha HPA, local battery makers"
+    source_database: gta_nipo
+    source_ids: ["Queensland Government"]
+    nipo_ids: [121730, 138578, 139811, 141676, 144426]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Queensland Government"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Queensland Government"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Queensland Government"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Queensland Government"}
+      owner: {value: "Queensland Government", confidence: high, source: "Queensland Government"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-BATTERY-BREAKTHROUGH
+    pams_ids: [10193]
+    country: AUS
+    policy_name: "National Battery Strategy (2024): Battery Breakthrough Initiative (AUD 523m production incentives through ARENA) and Building Blocks for battery manufacturing"
+    source_database: iea_pams
+    source_ids: ["National Battery Strategy"]
+    nipo_ids: [156965]
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "National Battery Strategy"}
+      targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: "National Battery Strategy"}
+      legal_form: {value: administrative_award, confidence: medium, source: "National Battery Strategy", evidence: "First round awarded 2025 (verify)."}
+      coverage_band: {value: firm_specific, confidence: medium, source: "National Battery Strategy"}
+      owner: {value: "ARENA / Department of Industry", confidence: high, source: "National Battery Strategy"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-SOLAR-SUNSHOT
+    country: AUS
+    policy_name: "Solar Sunshot (AUD 1bn through ARENA, 2024): production and capex support for PV manufacturing (5B, polysilicon to modules)"
+    source_database: gta_nipo
+    source_ids: ["Solar Sunshot"]
+    nipo_ids: [134540, 145463]
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Components, reach: direct, confidence: high}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Solar, stage: Refining, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Solar Sunshot"}
+      targeted_constraints: {value: [learning_curve_cost, import_price_competition, high_capital_cost], confidence: high, source: "Solar Sunshot"}
+      legal_form: {value: administrative_award, confidence: high, source: "Solar Sunshot"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Solar Sunshot"}
+      owner: {value: "ARENA", confidence: high, source: "Solar Sunshot"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-FMIA-INNOVATION-FUND
+    pams_ids: [9501, 11121]
+    country: AUS
+    policy_name: "Future Made in Australia Innovation Fund (AUD 1.5bn through ARENA): green metals, low-carbon liquid fuels and clean-tech manufacturing"
+    source_database: iea_pams
+    source_ids: ["ARENA"]
+    status: in_force
+    instrument_type_raw: "demonstration funding"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: medium, note: "Green aluminium and iron."}
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: low}
+      - {tech: Solar, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ARENA"}
+      targeted_constraints: {value: [technology_performance_risk, high_capital_cost], confidence: high, source: "ARENA"}
+      legal_form: {value: administrative_award, confidence: high, source: "ARENA"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "ARENA"}
+      owner: {value: "ARENA", confidence: high, source: "ARENA"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-ARENA-RDD
+    pams_ids: [2952, 3319, 3557, 6552, 6563, 11382, 11536]
+    country: AUS
+    policy_name: "ARENA research, development and demonstration: PV research, Advancing Renewables, battery materials (VSPC, Pilbara Minerals), hydrogen in alumina, solar-hydro"
+    source_database: gta_nipo
+    source_ids: ["ARENA"]
+    nipo_ids: [100847, 105478, 120671, 121182, 137504, 143281, 150574, 152726, 154761, 157121]
+    status: in_force
+    instrument_type_raw: "rd grant mission"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [competitiveness, deployment]
+    mappings:
+      - {tech: Solar, stage: Components, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: indirect, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: low}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ARENA"}
+      targeted_constraints: {value: [rd_underinvestment, technology_performance_risk], confidence: high, source: "ARENA"}
+      legal_form: {value: statute, confidence: high, source: "ARENA", evidence: "ARENA Act 2011."}
+      coverage_band: {value: segment, confidence: medium, source: "ARENA"}
+      owner: {value: "ARENA", confidence: high, source: "ARENA"}
+      durability: {value: stable, confidence: low, source: "ARENA"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-ARENA-STORAGE
+    country: AUS
+    policy_name: "ARENA large-scale battery funding round (grid-forming batteries: AGL, Origin, others)"
+    source_database: gta_nipo
+    source_ids: ["ARENA"]
+    nipo_ids: [132189, 134261, 150114]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ARENA"}
+      targeted_constraints: {value: [high_capital_cost, technology_performance_risk], confidence: high, source: "ARENA"}
+      legal_form: {value: administrative_award, confidence: high, source: "ARENA"}
+      coverage_band: {value: segment, confidence: medium, source: "ARENA"}
+      owner: {value: "ARENA", confidence: high, source: "ARENA"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-CEFC
+    pams_ids: [2956, 5901, 6171]
+    country: AUS
+    policy_name: "Clean Energy Finance Corporation investments in renewable, storage, grid and EV projects (2012-)"
+    source_database: gta_nipo
+    source_ids: ["CEFC"]
+    nipo_ids: [61200, 61201, 61202, 61203, 61204, 61205, 61206, 61207, 61210, 61218, 61222, 61224, 61230, 61232, 61526, 61605, 61607, 61609, 62233, 62282, 62314, 62554, 69438, 70715, 71669, 72020, 72183, 72757, 77845, 78638, 109370, 120746, 133139, 133219, 133574, 138870, 139233, 151350, 157043, 157044]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Deployment, reach: indirect, confidence: medium}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low, note: "Advancing Hydrogen Fund."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "CEFC"}
+      targeted_constraints: {value: [high_capital_cost, counterparty_credit_risk], confidence: high, source: "CEFC"}
+      legal_form: {value: statute, confidence: high, source: "CEFC", evidence: "CEFC Act 2012."}
+      additionality: {value: partial, confidence: low, source: "CEFC"}
+      coverage_band: {value: majority, confidence: medium, source: "CEFC"}
+      owner: {value: "CEFC", confidence: high, source: "CEFC"}
+      durability: {value: stable, confidence: low, source: "CEFC"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-REWIRING-THE-NATION
+    country: AUS
+    policy_name: "Rewiring the Nation (AUD 20bn through the CEFC): concessional finance for transmission (VNI West, Marinus, CopperString)"
+    source_database: gta_nipo
+    source_ids: ["Rewiring the Nation"]
+    nipo_ids: [120626]
+    status: in_force
+    instrument_type_raw: "concessional loan"
+    instrument_archetype: concessional_loan
+    stated_objectives: [deployment, security]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: medium}
+      - {tech: Solar, stage: Deployment, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Rewiring the Nation"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "Rewiring the Nation"}
+      legal_form: {value: statute, confidence: high, source: "Rewiring the Nation"}
+      coverage_band: {value: majority, confidence: medium, source: "Rewiring the Nation"}
+      owner: {value: "CEFC / DCCEEW", confidence: high, source: "Rewiring the Nation"}
+      implementation_capacity: {value: adequate, confidence: low, source: "Rewiring the Nation", evidence: "Several lines delayed and over budget (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-CIS
+    pams_ids: [10095]
+    country: AUS
+    policy_name: "Capacity Investment Scheme (target 40 GW, 2023-): revenue underwriting for wind, solar and storage, scored partly on local content and jobs"
+    source_database: iea_pams
+    source_ids: ["Capacity Investment Scheme"]
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Assembly, reach: indirect, confidence: low, note: "Merit criteria reward Australian content."}
+      - {tech: Solar, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Capacity Investment Scheme"}
+      targeted_constraints: {value: [price_volatility_forward_markets, counterparty_credit_risk, demand_creation, market_design], confidence: high, source: "Capacity Investment Scheme"}
+      legal_form: {value: executive_action, confidence: high, source: "Capacity Investment Scheme", evidence: "Commonwealth-state agreements and tenders (verify)."}
+      duration_years: {value: 15, confidence: medium, source: "Capacity Investment Scheme"}
+      reversal_risk: {value: medium, confidence: low, source: "Capacity Investment Scheme", evidence: "Opposition pledged to end it (verify)."}
+      coverage_band: {value: majority, confidence: medium, source: "Capacity Investment Scheme"}
+      owner: {value: "DCCEEW / AEMO Services", confidence: high, source: "Capacity Investment Scheme"}
+      conditionality: {value: performance_linked, confidence: medium, source: "Capacity Investment Scheme"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-RET
+    pams_ids: [2387, 2561, 3558]
+    country: AUS
+    policy_name: "Renewable Energy Target: large-scale target (LRET) and small-scale scheme (SRES), which also funds home batteries from 2025"
+    source_database: iea_pams
+    source_ids: ["Renewable Energy (Electricity) Act 2000"]
+    status: in_force
+    instrument_type_raw: "demand mandate"
+    instrument_archetype: demand_mandate
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Deployment, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Renewable Energy (Electricity) Act 2000"}
+      targeted_constraints: {value: [demand_creation], confidence: high, source: "Renewable Energy (Electricity) Act 2000"}
+      legal_form: {value: statute, confidence: high, source: "Renewable Energy (Electricity) Act 2000"}
+      duration_years: {value: 5, confidence: medium, source: "Renewable Energy (Electricity) Act 2000", evidence: "LRET certificates to 2030."}
+      coverage_band: {value: market_wide, confidence: medium, source: "Renewable Energy (Electricity) Act 2000"}
+      owner: {value: "Clean Energy Regulator", confidence: high, source: "Renewable Energy (Electricity) Act 2000"}
+      durability: {value: cliff_risk, confidence: low, source: "Renewable Energy (Electricity) Act 2000"}
+      exit_logic: {value: scheduled_taper, confidence: medium, source: "Renewable Energy (Electricity) Act 2000"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-HOME-BATTERIES
+    pams_ids: [5686, 5687]
+    country: AUS
+    policy_name: "Cheaper Home Batteries Program (from July 2025, about 30% off through the SRES) and state home-battery schemes (South Australia, Victoria)"
+    source_database: gta_nipo
+    source_ids: ["Cheaper Home Batteries Program"]
+    nipo_ids: [68736]
+    announcement_date: 2025-07-01
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Cheaper Home Batteries Program"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Cheaper Home Batteries Program"}
+      legal_form: {value: statute, confidence: medium, source: "Cheaper Home Batteries Program", evidence: "Implemented through the SRES (verify)."}
+      materiality_gap_coverage: {value: 0.3, confidence: low, source: "Cheaper Home Batteries Program", evidence: "About 30% of installed cost (verify)."}
+      coverage_band: {value: market_wide, confidence: medium, source: "Cheaper Home Batteries Program"}
+      owner: {value: "DCCEEW / Clean Energy Regulator", confidence: high, source: "Cheaper Home Batteries Program"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-COMMUNITY-ENERGY
+    pams_ids: [7936, 7937]
+    country: AUS
+    policy_name: "Community Batteries for Household Solar and Community Solar Banks"
+    source_database: iea_pams
+    source_ids: ["Powering Australia"]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Powering Australia"}
+      targeted_constraints: {value: [high_capital_cost, split_incentives], confidence: high, source: "Powering Australia"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Powering Australia"}
+      coverage_band: {value: segment, confidence: medium, source: "Powering Australia"}
+      owner: {value: "DCCEEW", confidence: high, source: "Powering Australia"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-NEM-MARKET-RULES
+    pams_ids: [6573]
+    country: AUS
+    policy_name: "National Electricity Market rule changes for storage and flexibility (wholesale demand response; integrated resource provider)"
+    source_database: iea_pams
+    source_ids: ["AEMC rules"]
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "AEMC rules"}
+      targeted_constraints: {value: [market_design], confidence: high, source: "AEMC rules"}
+      legal_form: {value: regulation, confidence: high, source: "AEMC rules"}
+      coverage_band: {value: market_wide, confidence: medium, source: "AEMC rules"}
+      owner: {value: "AEMC", confidence: high, source: "AEMC rules"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-DER-STANDARDS
+    pams_ids: [6103]
+    country: AUS
+    policy_name: "Technical standards for distributed energy resources (AS/NZS 4777, 2021)"
+    source_database: iea_pams
+    source_ids: ["AS/NZS 4777"]
+    status: in_force
+    instrument_type_raw: "standards certification testing"
+    instrument_archetype: standards_certification_testing
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "AS/NZS 4777"}
+      targeted_constraints: {value: [information_quality, network_coordination], confidence: high, source: "AS/NZS 4777"}
+      legal_form: {value: regulation, confidence: high, source: "AS/NZS 4777"}
+      coverage_band: {value: market_wide, confidence: medium, source: "AS/NZS 4777"}
+      owner: {value: "Standards Australia / AEMO", confidence: high, source: "AS/NZS 4777"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-STATE-ENERGY-AGREEMENTS
+    pams_ids: [6002, 6312, 6579]
+    country: AUS
+    policy_name: "Commonwealth-state energy and emissions reduction agreements (NSW, South Australia, Tasmania): interconnectors and transmission"
+    source_database: iea_pams
+    source_ids: ["Energy and Emissions Reduction Agreements"]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Energy and Emissions Reduction Agreements"}
+      targeted_constraints: {value: [network_coordination], confidence: high, source: "Energy and Emissions Reduction Agreements"}
+      legal_form: {value: binding_contract, confidence: high, source: "Energy and Emissions Reduction Agreements"}
+      coverage_band: {value: segment, confidence: medium, source: "Energy and Emissions Reduction Agreements"}
+      owner: {value: "DCCEEW and states", confidence: high, source: "Energy and Emissions Reduction Agreements"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-STATE-RENEWABLE-AUCTIONS
+    pams_ids: [5685, 5688]
+    country: AUS
+    policy_name: "State renewable reverse auctions (ACT, Victoria VRET, NSW LTESAs)"
+    source_database: iea_pams
+    source_ids: ["State auctions"]
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "State auctions"}
+      targeted_constraints: {value: [price_volatility_forward_markets, counterparty_credit_risk], confidence: high, source: "State auctions"}
+      legal_form: {value: regulation, confidence: medium, source: "State auctions"}
+      coverage_band: {value: segment, confidence: medium, source: "State auctions"}
+      owner: {value: "State governments", confidence: high, source: "State auctions"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-OFFSHORE-WIND-ACT
+    pams_ids: [6584]
+    country: AUS
+    policy_name: "Offshore Electricity Infrastructure Act 2021: declared areas and feasibility licences for offshore wind"
+    source_database: iea_pams
+    source_ids: ["Offshore Electricity Infrastructure Act 2021"]
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Offshore Electricity Infrastructure Act 2021"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "Offshore Electricity Infrastructure Act 2021"}
+      legal_form: {value: statute, confidence: high, source: "Offshore Electricity Infrastructure Act 2021"}
+      coverage_band: {value: segment, confidence: medium, source: "Offshore Electricity Infrastructure Act 2021"}
+      owner: {value: "DCCEEW / NOPTA", confidence: high, source: "Offshore Electricity Infrastructure Act 2021"}
+      implementation_capacity: {value: thin, confidence: low, source: "Offshore Electricity Infrastructure Act 2021", evidence: "Several licence holders withdrew in 2025 (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-ENERGY-INFRASTRUCTURE-COMMISSIONER
+    pams_ids: [6578]
+    country: AUS
+    policy_name: "Australian Energy Infrastructure Commissioner (formerly National Wind Farm Commissioner): complaints and community engagement for wind, solar and transmission"
+    source_database: iea_pams
+    source_ids: ["AEIC"]
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "AEIC"}
+      targeted_constraints: {value: [land_permits_consent, information_quality], confidence: high, source: "AEIC"}
+      legal_form: {value: executive_action, confidence: high, source: "AEIC"}
+      coverage_band: {value: market_wide, confidence: medium, source: "AEIC"}
+      owner: {value: "AEIC", confidence: high, source: "AEIC"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-CLEAN-ENERGY-WORKFORCE
+    pams_ids: [8254, 8259]
+    country: AUS
+    policy_name: "Clean energy workforce programmes (training towers, Victorian Clean Energy Workforce initiative)"
+    source_database: iea_pams
+    source_ids: ["Clean energy workforce"]
+    status: in_force
+    instrument_type_raw: "workforce skills"
+    instrument_archetype: workforce_skills
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: low}
+      - {tech: Solar, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Clean energy workforce"}
+      targeted_constraints: {value: [state_capacity_workforce], confidence: high, source: "Clean energy workforce"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Clean energy workforce"}
+      coverage_band: {value: segment, confidence: medium, source: "Clean energy workforce"}
+      owner: {value: "Commonwealth and states", confidence: high, source: "Clean energy workforce"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-NVES
+    pams_ids: [8989]
+    country: AUS
+    policy_name: "New Vehicle Efficiency Standard (2025-2029)"
+    source_database: iea_pams
+    source_ids: ["New Vehicle Efficiency Standard Act 2024"]
+    announcement_date: 2025-01-01
+    status: in_force
+    instrument_type_raw: "performance standard"
+    instrument_archetype: performance_standard
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "New Vehicle Efficiency Standard Act 2024"}
+      targeted_constraints: {value: [pricing_externalities, demand_creation], confidence: high, source: "New Vehicle Efficiency Standard Act 2024"}
+      legal_form: {value: statute, confidence: high, source: "New Vehicle Efficiency Standard Act 2024"}
+      reversal_risk: {value: low, confidence: low, source: "New Vehicle Efficiency Standard Act 2024"}
+      materiality_stringency_band: {value: medium, confidence: low, source: "New Vehicle Efficiency Standard Act 2024"}
+      coverage_band: {value: market_wide, confidence: medium, source: "New Vehicle Efficiency Standard Act 2024"}
+      owner: {value: "DITRDCA", confidence: high, source: "New Vehicle Efficiency Standard Act 2024"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-EV-FBT-EXEMPTION
+    pams_ids: [7942]
+    country: AUS
+    policy_name: "Electric Car Discount: fringe-benefits tax exemption for EVs (2022-)"
+    source_database: iea_pams
+    source_ids: ["Treasury Laws Amendment (Electric Car Discount) Act 2022"]
+    status: in_force
+    instrument_type_raw: "investment tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Treasury Laws Amendment (Electric Car Discount) Act 2022"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Treasury Laws Amendment (Electric Car Discount) Act 2022"}
+      legal_form: {value: statute, confidence: high, source: "Treasury Laws Amendment (Electric Car Discount) Act 2022"}
+      reversal_risk: {value: medium, confidence: low, source: "Treasury Laws Amendment (Electric Car Discount) Act 2022"}
+      coverage_band: {value: segment, confidence: medium, source: "Treasury Laws Amendment (Electric Car Discount) Act 2022"}
+      owner: {value: "Treasury / ATO", confidence: high, source: "Treasury Laws Amendment (Electric Car Discount) Act 2022"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-DRIVING-THE-NATION
+    pams_ids: [1969, 7943, 10605, 11400]
+    country: AUS
+    policy_name: "Driving the Nation Program: charging network, hydrogen highways and heavy-vehicle charging"
+    source_database: iea_pams
+    source_ids: ["Driving the Nation"]
+    nipo_ids: [117610, 140515]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Driving the Nation"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "Driving the Nation"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Driving the Nation"}
+      coverage_band: {value: segment, confidence: medium, source: "Driving the Nation"}
+      owner: {value: "DCCEEW / ARENA", confidence: high, source: "Driving the Nation"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-HYDROGEN-PTI
+    country: AUS
+    policy_name: "Hydrogen Production Tax Incentive: AUD 2/kg for renewable hydrogen, 2027-28 to 2039-40 (legislated 2025)"
+    source_database: statute
+    source_ids: ["Future Made in Australia (Production Tax Credits) Act 2025"]
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Assembly, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
+      targeted_constraints: {value: [learning_curve_cost, pricing_externalities], confidence: high, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
+      legal_form: {value: statute, confidence: high, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
+      duration_years: {value: 10, confidence: medium, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
+      materiality_stringency_band: {value: high, confidence: low, source: "Future Made in Australia (Production Tax Credits) Act 2025", evidence: "AUD 2/kg against a cost gap of AUD 4-6/kg (verify)."}
+      coverage_band: {value: market_wide, confidence: medium, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
+      owner: {value: "Treasury / ATO", confidence: high, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-HYDROGEN-HEADSTART
+    pams_ids: [6710, 12217]
+    country: AUS
+    policy_name: "Hydrogen Headstart (AUD 4bn): 10-year production contracts for large renewable-hydrogen projects; earlier ARENA hydrogen round; H2Global participation"
+    source_database: iea_pams
+    source_ids: ["Hydrogen Headstart"]
+    status: in_force
+    instrument_type_raw: "price floor cfd"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Hydrogen Headstart"}
+      targeted_constraints: {value: [learning_curve_cost, demand_creation, price_volatility_forward_markets], confidence: high, source: "Hydrogen Headstart"}
+      legal_form: {value: administrative_award, confidence: high, source: "Hydrogen Headstart"}
+      duration_years: {value: 10, confidence: medium, source: "Hydrogen Headstart"}
+      reversal_risk: {value: medium, confidence: low, source: "Hydrogen Headstart"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Hydrogen Headstart"}
+      owner: {value: "ARENA", confidence: high, source: "Hydrogen Headstart"}
+      implementation_capacity: {value: thin, confidence: low, source: "Hydrogen Headstart", evidence: "Several shortlisted projects paused (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-GUARANTEE-OF-ORIGIN
+    pams_ids: [11222, 11568, 11688]
+    country: AUS
+    policy_name: "Guarantee of Origin scheme (2024) for renewable electricity and hydrogen, hydrogen gas-market rules and refuelling standards"
+    source_database: iea_pams
+    source_ids: ["Future Made in Australia (Guarantee of Origin) Act 2024"]
+    status: in_force
+    instrument_type_raw: "standards certification testing"
+    instrument_archetype: standards_certification_testing
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Deployment, reach: indirect, confidence: low}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Future Made in Australia (Guarantee of Origin) Act 2024"}
+      targeted_constraints: {value: [information_quality, market_design], confidence: high, source: "Future Made in Australia (Guarantee of Origin) Act 2024"}
+      legal_form: {value: statute, confidence: high, source: "Future Made in Australia (Guarantee of Origin) Act 2024"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Future Made in Australia (Guarantee of Origin) Act 2024"}
+      owner: {value: "Clean Energy Regulator", confidence: high, source: "Future Made in Australia (Guarantee of Origin) Act 2024"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-STATE-H2
+    pams_ids: [5701, 11687, 11709, 12214]
+    country: AUS
+    policy_name: "State hydrogen measures (South Australia Hydrogen and Renewable Energy Act, WA hydrogen fund, NT strategy)"
+    source_database: iea_pams
+    source_ids: ["State hydrogen measures"]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "State hydrogen measures"}
+      targeted_constraints: {value: [land_permits_consent, high_capital_cost], confidence: high, source: "State hydrogen measures"}
+      legal_form: {value: statute, confidence: medium, source: "State hydrogen measures"}
+      coverage_band: {value: segment, confidence: medium, source: "State hydrogen measures"}
+      owner: {value: "State governments", confidence: high, source: "State hydrogen measures"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-SAFEGUARD-MECHANISM
+    pams_ids: [1713, 5689]
+    country: AUS
+    policy_name: "Reformed Safeguard Mechanism (declining baselines for large emitters, 2023) and the ACCU crediting scheme"
+    source_database: iea_pams
+    source_ids: ["Safeguard Mechanism (Crediting) Amendment Act 2023"]
+    status: in_force
+    instrument_type_raw: "carbon pricing"
+    instrument_archetype: carbon_pricing
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Gas, stage: Recovery, reach: direct, confidence: medium, note: "Drives methane abatement at LNG and gas facilities."}
+      - {tech: Coal, stage: Recovery, reach: indirect, confidence: low}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Safeguard Mechanism (Crediting) Amendment Act 2023"}
+      targeted_constraints: {value: [pricing_externalities], confidence: high, source: "Safeguard Mechanism (Crediting) Amendment Act 2023"}
+      legal_form: {value: statute, confidence: high, source: "Safeguard Mechanism (Crediting) Amendment Act 2023"}
+      materiality_stringency_band: {value: medium, confidence: low, source: "Safeguard Mechanism (Crediting) Amendment Act 2023"}
+      coverage_band: {value: majority, confidence: medium, source: "Safeguard Mechanism (Crediting) Amendment Act 2023"}
+      owner: {value: "Clean Energy Regulator", confidence: high, source: "Safeguard Mechanism (Crediting) Amendment Act 2023"}
+    spillovers:
+      - {tech: Coal, stage: Extraction, direction: negative, mechanism: "Declining baselines raise compliance costs for coal mines.", source: analyst}
+      - {tech: Gas, stage: Refining, direction: negative, mechanism: "Baselines apply to LNG plants.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-POWERING-THE-REGIONS
+    country: AUS
+    policy_name: "Powering the Regions Fund: grants to cut emissions at safeguard facilities, coal mines among them"
+    source_database: gta_nipo
+    source_ids: ["Powering the Regions Fund"]
+    nipo_ids: [139026]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Coal, stage: Extraction, reach: direct, confidence: low}
+      - {tech: Coal, stage: Recovery, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Powering the Regions Fund"}
+      targeted_constraints: {value: [pricing_externalities, just_transition], confidence: high, source: "Powering the Regions Fund"}
+      legal_form: {value: administrative_award, confidence: high, source: "Powering the Regions Fund"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Powering the Regions Fund"}
+      owner: {value: "DCCEEW", confidence: high, source: "Powering the Regions Fund"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-REFINERY-PRODUCTION-PAYMENT
+    country: AUS
+    policy_name: "Fuel Security Services Payment to the two remaining refineries (2021-2027) and the minimum stockholding obligation"
+    source_database: gta_nipo
+    source_ids: ["Fuel Security Act 2021"]
+    nipo_ids: [88416, 106152, 131162, 143213, 143301]
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Refining, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Fuel Security Act 2021"}
+      targeted_constraints: {value: [price_volatility_forward_markets, import_price_competition], confidence: high, source: "Fuel Security Act 2021"}
+      legal_form: {value: statute, confidence: high, source: "Fuel Security Act 2021"}
+      duration_years: {value: 6, confidence: medium, source: "Fuel Security Act 2021"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Fuel Security Act 2021"}
+      owner: {value: "DCCEEW", confidence: high, source: "Fuel Security Act 2021"}
+      conditionality: {value: performance_linked, confidence: medium, source: "Fuel Security Act 2021", evidence: "Refiners must keep operating to 2027 (verify)."}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "Fuel Security Act 2021"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-FUEL-SECURITY-FACILITY
+    country: AUS
+    policy_name: "AUD 7.5bn Fuel and Fertiliser Security Facility (2026) and EFA guarantees of diesel and jet-fuel imports"
+    source_database: gta_nipo
+    source_ids: ["Fuel and Fertiliser Security Facility"]
+    nipo_ids: [155032, 155832, 155833, 155834, 155835, 157086, 157908, 157910, 158429, 158808, 158841]
+    announcement_date: 2026-01-01
+    status: in_force
+    instrument_type_raw: "loan guarantee"
+    instrument_archetype: loan_guarantee
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Fuel and Fertiliser Security Facility"}
+      targeted_constraints: {value: [price_volatility_forward_markets, external_constraints], confidence: high, source: "Fuel and Fertiliser Security Facility"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "Fuel and Fertiliser Security Facility"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Fuel and Fertiliser Security Facility"}
+      owner: {value: "EFA / Treasury", confidence: high, source: "Fuel and Fertiliser Security Facility"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-GAS-SUPPLY-INTERVENTIONS
+    pams_ids: [6748]
+    country: AUS
+    policy_name: "Domestic gas interventions: Australian Domestic Gas Security Mechanism, Mandatory Gas Code price cap (AUD 12/GJ), Gas-Fired Recovery plan and the Future Gas Strategy"
+    source_database: iea_pams
+    source_ids: ["Gas market interventions"]
+    status: in_force
+    instrument_type_raw: "export investment controls"
+    instrument_archetype: export_investment_controls
+    stated_objectives: [security]
+    mappings:
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Gas market interventions"}
+      targeted_constraints: {value: [price_volatility_forward_markets, external_constraints], confidence: high, source: "Gas market interventions"}
+      legal_form: {value: regulation, confidence: high, source: "Gas market interventions"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Gas market interventions"}
+      owner: {value: "DCCEEW / ACCC", confidence: high, source: "Gas market interventions"}
+    spillovers:
+      - {tech: Gas, stage: Refining, direction: negative, mechanism: "Export controls and price caps weigh on LNG export margins.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-KURRI-KURRI
+    pams_ids: [6997, 11701]
+    country: AUS
+    policy_name: "Government-owned gas peakers: Hunter Power Project (Snowy Hydro, Kurri Kurri) and NSW Tallawarra B"
+    source_database: iea_pams
+    source_ids: ["Snowy Hydro"]
+    status: in_force
+    instrument_type_raw: "government procurement"
+    instrument_archetype: government_procurement
+    stated_objectives: [security]
+    mappings:
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Snowy Hydro"}
+      targeted_constraints: {value: [market_design, high_capital_cost], confidence: high, source: "Snowy Hydro"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Snowy Hydro"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Snowy Hydro"}
+      owner: {value: "Snowy Hydro / NSW", confidence: high, source: "Snowy Hydro"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-ADCVD-SILICON-METAL
+    country: AUS
+    policy_name: "AD/CVD on silicon metal from China"
+    source_database: gta_nipo
+    source_ids: ["Anti-Dumping Commission"]
+    nipo_ids: [18042, 18089]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Refining, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Anti-Dumping Commission"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "Anti-Dumping Commission"}
+      legal_form: {value: regulation, confidence: high, source: "Anti-Dumping Commission"}
+      coverage_band: {value: segment, confidence: medium, source: "Anti-Dumping Commission"}
+      owner: {value: "Anti-Dumping Commission", confidence: high, source: "Anti-Dumping Commission"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "Anti-Dumping Commission"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-ADCVD-CABLES
+    country: AUS
+    policy_name: "AD/CVD on PVC flat electrical cables"
+    source_database: gta_nipo
+    source_ids: ["Anti-Dumping Commission"]
+    nipo_ids: [62414, 62416]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Anti-Dumping Commission"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "Anti-Dumping Commission"}
+      legal_form: {value: regulation, confidence: high, source: "Anti-Dumping Commission"}
+      coverage_band: {value: segment, confidence: medium, source: "Anti-Dumping Commission"}
+      owner: {value: "Anti-Dumping Commission", confidence: high, source: "Anti-Dumping Commission"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "Anti-Dumping Commission"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-NUCLEAR-PROHIBITION
+    country: AUS
+    policy_name: "Prohibitions on nuclear power (EPBC Act s140A, ARPANS Act) and state bans on uranium mining (WA new mines, NSW, Victoria, Queensland)"
+    source_database: statute
+    source_ids: ["EPBC Act 1999 s140A"]
+    status: in_force
+    instrument_type_raw: "strategy or announcement"
+    instrument_archetype: strategy_or_announcement
+    stated_objectives: []
+    mappings: []
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EPBC Act 1999 s140A"}
+      targeted_constraints: {value: [], confidence: low, source: "EPBC Act 1999 s140A"}
+      legal_form: {value: statute, confidence: high, source: "EPBC Act 1999 s140A"}
+      coverage_band: {value: market_wide, confidence: medium, source: "EPBC Act 1999 s140A"}
+      owner: {value: "EPBC Act 1999 s140A", confidence: high, source: "EPBC Act 1999 s140A"}
+    spillovers:
+      - {tech: Nuclear, stage: Deployment, direction: negative, mechanism: "Nuclear power plants are prohibited.", source: analyst}
+      - {tech: Nuclear, stage: Refining, direction: negative, mechanism: "Conversion and enrichment are prohibited.", source: analyst}
+      - {tech: Nuclear, stage: Extraction, direction: negative, mechanism: "Several states bar new uranium mines.", source: analyst}
+    analyst_notes: "Recorded for context only: a prohibition is not coverage of any constraint, so it has no mappings and is not scored."
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-COPPER-SMELTER-SUPPORT
+    country: AUS
+    policy_name: "AUD 600m support (Commonwealth and Queensland, 2025) to keep Glencore's Mount Isa copper smelter and Townsville refinery open"
+    source_database: gta_nipo
+    source_ids: ["Mount Isa smelter package"]
+    nipo_ids: [149938, 150055]
+    announcement_date: 2025-10-01
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security, competitiveness]
+    financial_value_usd: 3.86e+8
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Extraction, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Mount Isa smelter package"}
+      targeted_constraints: {value: [import_price_competition, high_capital_cost], confidence: high, source: "Mount Isa smelter package"}
+      legal_form: {value: administrative_award, confidence: high, source: "Mount Isa smelter package"}
+      duration_years: {value: 3, confidence: medium, source: "Mount Isa smelter package"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Mount Isa smelter package"}
+      owner: {value: "DISR / Queensland", confidence: high, source: "Mount Isa smelter package"}
+    spillovers: []
+    record_status: pilot_unreviewed

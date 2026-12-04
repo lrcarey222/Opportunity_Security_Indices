@@ -1,0 +1,6 @@
+rule_id,before_constraint,after_constraint,stages,rationale,source
+credit_before_demand,counterparty_credit_risk,demand_creation,all,"Address counterparty credit risk before scaling demand creation: offtake programmes without credit enhancement produce contracts lenders cannot finance.",Handbook Section B.2 rule 1
+demand_before_protection,demand_creation,import_price_competition,all,"Address demand creation before manufacturing protection: a protective tariff that arrives before domestic demand is established creates capacity without customers.",Handbook Section B.2 rule 2
+learning_before_protection,learning_curve_cost,import_price_competition,all,"Address the learning curve before protection: protection that shelters a producer who is not yet travelling down the cost curve entrenches a cost gap.",Handbook Section B.2 rule 2
+network_before_deep_deployment,network_coordination,demand_creation,Deployment,"Address network coordination before deep deployment: variable generation added without transmission and balancing produces curtailment that erodes investor confidence.",Handbook Section B.2 rule 3
+proof_before_scale,technology_performance_risk,learning_curve_cost,all,"Prove the technology before forcing scale: mass-manufacturing support before the process is proven builds stranded capacity.",GABRIEL playbook stage table (stage 1 common mistake)

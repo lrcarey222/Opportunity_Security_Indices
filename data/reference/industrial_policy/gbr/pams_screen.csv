@@ -1,0 +1,92 @@
+policy_id,decision,record_id,reason
+18,programme,UK-VAT-RELIEF,
+143,excluded,,"Closed or ended scheme (Renewable Heat Incentive, Renewables Obligation closed to new capacity 2017, Low Carbon Buildings, bio-energy grants, Energy Acts 2004/2008, EV excise exemption ended April 2025; verify)"
+189,excluded,,"Closed or ended scheme (Renewable Heat Incentive, Renewables Obligation closed to new capacity 2017, Low Carbon Buildings, bio-energy grants, Energy Acts 2004/2008, EV excise exemption ended April 2025; verify)"
+863,excluded,,"Energy-efficiency, buildings, heat, smart-meter, permitting or safety measure; not a supply-chain or deployment instrument for these cells"
+865,excluded,,"Energy-efficiency, buildings, heat, smart-meter, permitting or safety measure; not a supply-chain or deployment instrument for these cells"
+888,excluded,,"Energy-efficiency, buildings, heat, smart-meter, permitting or safety measure; not a supply-chain or deployment instrument for these cells"
+1084,excluded,,"Closed or ended scheme (Renewable Heat Incentive, Renewables Obligation closed to new capacity 2017, Low Carbon Buildings, bio-energy grants, Energy Acts 2004/2008, EV excise exemption ended April 2025; verify)"
+1330,excluded,,"Energy-efficiency, buildings, heat, smart-meter, permitting or safety measure; not a supply-chain or deployment instrument for these cells"
+1485,excluded,,"Closed or ended scheme (Renewable Heat Incentive, Renewables Obligation closed to new capacity 2017, Low Carbon Buildings, bio-energy grants, Energy Acts 2004/2008, EV excise exemption ended April 2025; verify)"
+1797,programme,UK-EV-CHARGING,
+1819,programme,UK-EV-CHARGING,
+1892,programme,UK-EV-CHARGING,
+1922,programme,UK-EV-CHARGING,
+1974,programme,UK-EV-CHARGING,
+2132,excluded,,"Closed or ended scheme (Renewable Heat Incentive, Renewables Obligation closed to new capacity 2017, Low Carbon Buildings, bio-energy grants, Energy Acts 2004/2008, EV excise exemption ended April 2025; verify)"
+2293,excluded,,"Closed or ended scheme (Renewable Heat Incentive, Renewables Obligation closed to new capacity 2017, Low Carbon Buildings, bio-energy grants, Energy Acts 2004/2008, EV excise exemption ended April 2025; verify)"
+2401,excluded,,"Closed or ended scheme (Renewable Heat Incentive, Renewables Obligation closed to new capacity 2017, Low Carbon Buildings, bio-energy grants, Energy Acts 2004/2008, EV excise exemption ended April 2025; verify)"
+2784,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+2916,excluded,,"Closed or ended scheme (Renewable Heat Incentive, Renewables Obligation closed to new capacity 2017, Low Carbon Buildings, bio-energy grants, Energy Acts 2004/2008, EV excise exemption ended April 2025; verify)"
+3413,programme,UK-CFD,
+3414,programme,UK-CFD,
+4075,programme,UK-EV-CHARGING,
+4250,programme,UK-EV-CHARGING,
+4719,excluded,,"Energy-efficiency, buildings, heat, smart-meter, permitting or safety measure; not a supply-chain or deployment instrument for these cells"
+5273,programme,UK-METHANE,
+5274,excluded,,"Energy-efficiency, buildings, heat, smart-meter, permitting or safety measure; not a supply-chain or deployment instrument for these cells"
+5276,excluded,,"Energy-efficiency, buildings, heat, smart-meter, permitting or safety measure; not a supply-chain or deployment instrument for these cells"
+5354,excluded,,Carbon capture and storage; not one of the 11 technologies
+5384,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+5386,excluded,,Carbon capture and storage; not one of the 11 technologies
+5387,excluded,,Carbon capture and storage; not one of the 11 technologies
+5413,programme,UK-DRIVE35-ATF,
+5423,excluded,,"Industrial decarbonisation, maritime, aviation, AI or generic R&D programme; not specific to these cells"
+5846,programme,UK-OIL-GAS-LICENSING,
+5847,programme,UK-OIL-GAS-LICENSING,
+5921,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+5922,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+5923,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+5924,programme,UK-DRIVE35-ATF,
+5926,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+5927,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+5928,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+5929,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+5943,excluded,,Carbon capture and storage; not one of the 11 technologies
+5983,excluded,,Trade agreement or international partnership
+6010,programme,UK-RIIO-NETWORKS,
+6246,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+6247,programme,UK-ZEV-MANDATE,
+6277,excluded,,"Industrial decarbonisation, maritime, aviation, AI or generic R&D programme; not specific to these cells"
+6366,excluded,,"Energy-efficiency, buildings, heat, smart-meter, permitting or safety measure; not a supply-chain or deployment instrument for these cells"
+6410,excluded,,"Industrial decarbonisation, maritime, aviation, AI or generic R&D programme; not specific to these cells"
+6678,excluded,,"Industrial decarbonisation, maritime, aviation, AI or generic R&D programme; not specific to these cells"
+6825,programme,UK-EV-CHARGING,
+6932,programme,UK-CFD,
+7348,excluded,,Trade agreement or international partnership
+7570,excluded,,"Energy-efficiency, buildings, heat, smart-meter, permitting or safety measure; not a supply-chain or deployment instrument for these cells"
+7676,programme,UK-VAT-RELIEF,
+7690,excluded,,Carbon capture and storage; not one of the 11 technologies
+7767,excluded,,Trade agreement or international partnership
+7833,programme,UK-METHANE,
+8000,programme,UK-EV-CHARGING,
+8050,programme,UK-EV-CHARGING,
+8261,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+8468,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+8471,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+8525,excluded,,"Industrial decarbonisation, maritime, aviation, AI or generic R&D programme; not specific to these cells"
+8561,excluded,,Trade agreement or international partnership
+8574,excluded,,Trade agreement or international partnership
+8893,excluded,,Trade agreement or international partnership
+9096,excluded,,"Energy-efficiency, buildings, heat, smart-meter, permitting or safety measure; not a supply-chain or deployment instrument for these cells"
+9269,excluded,,Trade agreement or international partnership
+9332,excluded,,Trade agreement or international partnership
+9836,excluded,,"Industrial decarbonisation, maritime, aviation, AI or generic R&D programme; not specific to these cells"
+9999,excluded,,Trade agreement or international partnership
+10000,excluded,,Trade agreement or international partnership
+10504,programme,UK-EU-EV-ROO,
+10643,programme,UK-FUEL-STOCKS,
+10922,programme,UK-LDES,
+11115,programme,UK-DRIVE35-ATF,
+11301,programme,UK-LDES,
+11312,programme,UK-EV-CHARGING,
+11314,programme,UK-EV-CHARGING,
+11323,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+11581,programme,UK-LDES,
+11613,excluded,,"Industrial decarbonisation, maritime, aviation, AI or generic R&D programme; not specific to these cells"
+11712,excluded,,"Industrial decarbonisation, maritime, aviation, AI or generic R&D programme; not specific to these cells"
+11943,programme,UK-H2-SUPPORT,
+11989,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+12140,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+12142,excluded,,"Strategy, plan, roadmap or consultation implemented through instruments recorded elsewhere"
+12226,programme,UK-H2-SUPPORT,

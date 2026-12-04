@@ -1,0 +1,891 @@
+# India policy records: the 11 headline technologies x six stages (methodology 0.8.0). Draft, unreviewed (2026-11-26).
+#
+# Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
+# GTA NIPO and IEA PAMS entries folded in (ind/nipo_screen.csv and ind/pams_screen.csv record every candidate as
+# folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
+# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+
+records:
+
+  - policy_id: IND-PLI-SOLAR
+    country: IND
+    policy_name: "Production-linked incentive for high-efficiency solar modules (INR 24,000 crore over two tranches; integrated polysilicon-to-module capacity scored higher)"
+    source_database: gta_nipo
+    source_ids: ["PLI Scheme for High Efficiency Solar PV Modules"]
+    nipo_ids: [85503, 85513, 108838, 108839, 131163, 131164, 131165, 131166, 131167, 131168, 131169, 131170]
+    announcement_date: 2021-04-28
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Solar, stage: Components, reach: direct, confidence: high}
+      - {tech: Solar, stage: Refining, reach: direct, confidence: medium, note: "Integrated polysilicon and wafer capacity in tranche 2."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PLI Scheme for High Efficiency Solar PV Modules"}
+      targeted_constraints: {value: [learning_curve_cost, import_price_competition, import_dependence], confidence: high, source: "PLI Scheme for High Efficiency Solar PV Modules"}
+      legal_form: {value: administrative_award, confidence: high, source: "PLI Scheme for High Efficiency Solar PV Modules"}
+      duration_years: {value: 5, confidence: medium, source: "PLI Scheme for High Efficiency Solar PV Modules"}
+      materiality_stringency_band: {value: medium, confidence: low, source: "PLI Scheme for High Efficiency Solar PV Modules"}
+      coverage_band: {value: majority, confidence: medium, source: "PLI Scheme for High Efficiency Solar PV Modules"}
+      owner: {value: "MNRE / IREDA", confidence: high, source: "PLI Scheme for High Efficiency Solar PV Modules"}
+      conditionality: {value: performance_linked, confidence: medium, source: "PLI Scheme for High Efficiency Solar PV Modules", evidence: "Paid on sales of modules with rising domestic value addition."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-LOCAL-CONTENT-POWER
+    country: IND
+    policy_name: "Local content in the power sector: ALMM lists for modules (cells from 2026), DCR in government schemes, RLMM for wind, Make-in-India public procurement preference and 2020 limits on Chinese power equipment"
+    source_database: gta_nipo
+    source_ids: ["ALMM Order 2019; PPP-MII Order 2017"]
+    nipo_ids: [13891, 14836, 20633, 20634, 55798, 55816, 77961, 98949, 141298, 141407, 141408, 148433, 148434, 148632, 148636, 149839, 152337, 154237, 155619, 155984, 156072, 156161, 159186, 159205, 160903, 161567, 161609, 161946, 161947, 161963, 162009, 162028]
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Solar, stage: Components, reach: direct, confidence: high}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ALMM Order 2019; PPP-MII Order 2017"}
+      targeted_constraints: {value: [import_dependence, import_price_competition, demand_creation], confidence: high, source: "ALMM Order 2019; PPP-MII Order 2017"}
+      legal_form: {value: regulation, confidence: high, source: "ALMM Order 2019; PPP-MII Order 2017"}
+      materiality_stringency_band: {value: high, confidence: low, source: "ALMM Order 2019; PPP-MII Order 2017"}
+      coverage_band: {value: majority, confidence: medium, source: "ALMM Order 2019; PPP-MII Order 2017"}
+      owner: {value: "MNRE / MoP / DPIIT", confidence: high, source: "ALMM Order 2019; PPP-MII Order 2017"}
+    spillovers:
+      - {tech: Solar, stage: Deployment, direction: negative, mechanism: "Raises module costs for developers while domestic supply catches up.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-BCD-SOLAR-POWER
+    pams_ids: [6167]
+    country: IND
+    policy_name: "Basic customs duty on solar cells (25%) and modules (40%) from 2022, withdrawn project concessions, and duties on transformer parts"
+    source_database: gta_nipo
+    source_ids: ["Customs Tariff Act"]
+    nipo_ids: [100450, 111245, 152384]
+    announcement_date: 2022-04-01
+    status: in_force
+    instrument_type_raw: "import tariff or restriction"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Solar, stage: Components, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Components, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Customs Tariff Act"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "Customs Tariff Act"}
+      legal_form: {value: statute, confidence: high, source: "Customs Tariff Act"}
+      materiality_price_wedge: {value: 0.4, confidence: low, source: "Customs Tariff Act"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Customs Tariff Act"}
+      owner: {value: "CBIC", confidence: high, source: "Customs Tariff Act"}
+    spillovers:
+      - {tech: Solar, stage: Deployment, direction: negative, mechanism: "Raises project costs.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-PLI-ACC
+    pams_ids: [6131]
+    country: IND
+    policy_name: "Production-linked incentive for Advanced Chemistry Cell batteries (INR 18,100 crore for 50 GWh; awards 2022 and rebid 2024)"
+    source_database: iea_pams
+    source_ids: ["PLI ACC Scheme"]
+    announcement_date: 2021-06-09
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Components, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PLI ACC Scheme"}
+      targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: "PLI ACC Scheme"}
+      legal_form: {value: administrative_award, confidence: high, source: "PLI ACC Scheme"}
+      duration_years: {value: 5, confidence: medium, source: "PLI ACC Scheme"}
+      coverage_band: {value: majority, confidence: medium, source: "PLI ACC Scheme"}
+      owner: {value: "Ministry of Heavy Industries", confidence: high, source: "PLI ACC Scheme"}
+      implementation_capacity: {value: thin, confidence: low, source: "PLI ACC Scheme", evidence: "Most awardees behind schedule in 2025 (verify)."}
+      conditionality: {value: performance_linked, confidence: medium, source: "PLI ACC Scheme", evidence: "Value-addition and capacity milestones with penalties (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-BATTERY-INPUT-DUTY
+    country: IND
+    policy_name: "Customs duty exemption on capital goods for lithium-ion cell manufacturing (extended to all Li-ion cells, 2025)"
+    source_database: gta_nipo
+    source_ids: ["Customs notification"]
+    nipo_ids: [143027, 157414]
+    status: in_force
+    instrument_type_raw: "import tariff or restriction"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Customs notification"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Customs notification"}
+      legal_form: {value: statute, confidence: high, source: "Customs notification"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Customs notification"}
+      owner: {value: "CBIC", confidence: high, source: "Customs notification"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-EV-PMP-TARIFFS
+    country: IND
+    policy_name: "Phased manufacturing duties on battery packs and EV parts (higher duties on imported packs and parts to push local assembly)"
+    source_database: gta_nipo
+    source_ids: ["Customs Tariff Act"]
+    nipo_ids: [70959, 70975, 84933]
+    status: in_force
+    instrument_type_raw: "import tariff or restriction"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Customs Tariff Act"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "Customs Tariff Act"}
+      legal_form: {value: statute, confidence: high, source: "Customs Tariff Act"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Customs Tariff Act"}
+      owner: {value: "CBIC", confidence: high, source: "Customs Tariff Act"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-PLI-AUTO
+    country: IND
+    policy_name: "Production-linked incentive for automobiles and components (INR 25,938 crore; advanced automotive technology including EVs)"
+    source_database: gta_nipo
+    source_ids: ["PLI Auto Scheme"]
+    nipo_ids: [151743, 151744, 151745, 151746, 151747, 151748, 151749]
+    announcement_date: 2021-09-15
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PLI Auto Scheme"}
+      targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: "PLI Auto Scheme"}
+      legal_form: {value: administrative_award, confidence: high, source: "PLI Auto Scheme"}
+      duration_years: {value: 5, confidence: medium, source: "PLI Auto Scheme"}
+      coverage_band: {value: majority, confidence: medium, source: "PLI Auto Scheme"}
+      owner: {value: "Ministry of Heavy Industries", confidence: high, source: "PLI Auto Scheme"}
+      conditionality: {value: performance_linked, confidence: medium, source: "PLI Auto Scheme", evidence: "50% domestic value addition required."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-SPMEPCI
+    country: IND
+    policy_name: "Scheme to Promote Manufacturing of Electric Passenger Cars (2024): 15% import duty for carmakers investing USD 500m with 25-50% domestic value addition"
+    source_database: gta_nipo
+    source_ids: ["SPMEPCI"]
+    nipo_ids: [134270, 134348]
+    announcement_date: 2024-03-15
+    status: in_force
+    instrument_type_raw: "domestic content rule"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "SPMEPCI"}
+      targeted_constraints: {value: [import_price_competition, high_capital_cost], confidence: high, source: "SPMEPCI"}
+      legal_form: {value: regulation, confidence: high, source: "SPMEPCI"}
+      coverage_band: {value: segment, confidence: medium, source: "SPMEPCI"}
+      owner: {value: "Ministry of Heavy Industries", confidence: high, source: "SPMEPCI"}
+      conditionality: {value: performance_linked, confidence: medium, source: "SPMEPCI", evidence: "Bank guarantee forfeited if investment and DVA targets are missed."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-PM-EDRIVE
+    pams_ids: [4562, 5919, 6132, 10886]
+    country: IND
+    policy_name: "PM E-DRIVE (INR 10,900 crore, 2024-26) after FAME I and II: purchase incentives for EV two- and three-wheelers, buses and trucks, charging, and PM e-Bus procurement with local-content rules"
+    source_database: gta_nipo
+    source_ids: ["PM E-DRIVE"]
+    nipo_ids: [119741, 161573, 161575]
+    announcement_date: 2024-10-01
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Assembly, reach: indirect, confidence: medium, note: "Eligibility requires phased local content."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PM E-DRIVE"}
+      targeted_constraints: {value: [high_capital_cost, demand_creation], confidence: high, source: "PM E-DRIVE"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "PM E-DRIVE"}
+      coverage_band: {value: majority, confidence: medium, source: "PM E-DRIVE"}
+      owner: {value: "Ministry of Heavy Industries", confidence: high, source: "PM E-DRIVE"}
+      conditionality: {value: eligibility_only, confidence: medium, source: "PM E-DRIVE"}
+      durability: {value: cliff_risk, confidence: low, source: "PM E-DRIVE"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-REPM-SCHEME
+    country: IND
+    policy_name: "Scheme to promote sintered rare-earth permanent magnet manufacturing (INR 7,280 crore, 2025; 6,000 t a year)"
+    source_database: gta_nipo
+    source_ids: ["REPM Scheme"]
+    nipo_ids: [150957, 150958]
+    announcement_date: 2025-11-26
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Refining, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "REPM Scheme"}
+      targeted_constraints: {value: [import_dependence, learning_curve_cost, high_capital_cost], confidence: high, source: "REPM Scheme"}
+      legal_form: {value: administrative_award, confidence: medium, source: "REPM Scheme"}
+      duration_years: {value: 7, confidence: medium, source: "REPM Scheme"}
+      coverage_band: {value: segment, confidence: medium, source: "REPM Scheme"}
+      owner: {value: "Ministry of Heavy Industries", confidence: high, source: "REPM Scheme"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-ECMS
+    country: IND
+    policy_name: "Electronics Component Manufacturing Scheme (INR 22,919 crore, 2025) including lithium-ion cells for electronics"
+    source_database: gta_nipo
+    source_ids: ["ECMS"]
+    nipo_ids: [144194, 145026, 150191]
+    announcement_date: 2025-04-08
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ECMS"}
+      targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: "ECMS"}
+      legal_form: {value: administrative_award, confidence: high, source: "ECMS"}
+      coverage_band: {value: segment, confidence: medium, source: "ECMS"}
+      owner: {value: "MeitY", confidence: high, source: "ECMS"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-STATE-EV-POLICIES
+    country: IND
+    policy_name: "State EV manufacturing incentives (Tamil Nadu EV Policy 2023 and others)"
+    source_database: gta_nipo
+    source_ids: ["State EV policies"]
+    nipo_ids: [98770, 98772, 121329]
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "State EV policies"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "State EV policies"}
+      legal_form: {value: regulation, confidence: high, source: "State EV policies"}
+      coverage_band: {value: segment, confidence: medium, source: "State EV policies"}
+      owner: {value: "State governments", confidence: high, source: "State EV policies"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-NIIF
+    country: IND
+    policy_name: "National Investment and Infrastructure Fund equity in EV makers (Ather)"
+    source_database: gta_nipo
+    source_ids: ["NIIF"]
+    nipo_ids: [157568, 158304]
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "NIIF"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "NIIF"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "NIIF"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "NIIF"}
+      owner: {value: "NIIF", confidence: high, source: "NIIF"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-ADCVD-CLEAN-TECH-INPUTS
+    country: IND
+    policy_name: "Trade remedies on clean-tech inputs: aluminium foil and flat-rolled products, solar frames, CRNO electrical steel, ferrite cores, wind castings, copper and aluminium wire"
+    source_database: gta_nipo
+    source_ids: ["DGTR"]
+    nipo_ids: [18292, 19407, 63099, 79949, 80494, 81281, 121000, 129466, 140280, 144947]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: low}
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: low}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "DGTR"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "DGTR"}
+      legal_form: {value: regulation, confidence: high, source: "DGTR"}
+      coverage_band: {value: segment, confidence: medium, source: "DGTR"}
+      owner: {value: "DGTR / CBIC", confidence: high, source: "DGTR"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "DGTR"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-ADCVD-PIPES
+    country: IND
+    policy_name: "Trade remedies on seamless and welded steel pipes and tubes"
+    source_database: gta_nipo
+    source_ids: ["DGTR"]
+    nipo_ids: [20487, 63100, 101103, 158413]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Oil, stage: Components, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "DGTR"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "DGTR"}
+      legal_form: {value: regulation, confidence: high, source: "DGTR"}
+      coverage_band: {value: segment, confidence: medium, source: "DGTR"}
+      owner: {value: "DGTR / CBIC", confidence: high, source: "DGTR"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "DGTR"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-ADCVD-MET-COKE
+    country: IND
+    policy_name: "Anti-dumping duty on low-ash metallurgical coke"
+    source_database: gta_nipo
+    source_ids: ["DGTR"]
+    nipo_ids: [13760, 122836, 149365]
+    status: in_force
+    instrument_type_raw: "trade remedy"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Coal, stage: Refining, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "DGTR"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "DGTR"}
+      legal_form: {value: regulation, confidence: high, source: "DGTR"}
+      coverage_band: {value: segment, confidence: medium, source: "DGTR"}
+      owner: {value: "DGTR / CBIC", confidence: high, source: "DGTR"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "DGTR"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-MINERAL-EXPORT-CONTROLS
+    country: IND
+    policy_name: "Mineral export controls: beach-sand minerals channelled through IREL (rare earths, thorium), export duties on bauxite, licensing for barytes"
+    source_database: gta_nipo
+    source_ids: ["Atomic Minerals Concession Rules; export policy"]
+    nipo_ids: [19077, 56309, 62569, 154622]
+    status: in_force
+    instrument_type_raw: "export investment controls"
+    instrument_archetype: export_investment_controls
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Vehicles, stage: Refining, reach: indirect, confidence: medium}
+      - {tech: Wind, stage: Refining, reach: indirect, confidence: low}
+      - {tech: Nuclear, stage: Extraction, reach: indirect, confidence: low}
+      - {tech: Electric Grid, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Atomic Minerals Concession Rules; export policy"}
+      targeted_constraints: {value: [import_dependence, external_constraints], confidence: high, source: "Atomic Minerals Concession Rules; export policy"}
+      legal_form: {value: regulation, confidence: high, source: "Atomic Minerals Concession Rules; export policy"}
+      coverage_band: {value: segment, confidence: medium, source: "Atomic Minerals Concession Rules; export policy"}
+      owner: {value: "DAE / DGFT", confidence: high, source: "Atomic Minerals Concession Rules; export policy"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-NCMM
+    country: IND
+    policy_name: "National Critical Mineral Mission (2025; INR 16,300 crore plus PSU investment): exploration, overseas assets (KABIL), processing parks and recycling incentives"
+    source_database: statute
+    source_ids: ["National Critical Mineral Mission"]
+    nipo_ids: [148937, 148938, 162301]
+    announcement_date: 2025-01-29
+    status: in_force
+    instrument_type_raw: "public equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: low}
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "National Critical Mineral Mission"}
+      targeted_constraints: {value: [import_dependence, public_data_gaps, high_capital_cost], confidence: high, source: "National Critical Mineral Mission"}
+      legal_form: {value: budget_appropriation, confidence: medium, source: "National Critical Mineral Mission"}
+      duration_years: {value: 7, confidence: medium, source: "National Critical Mineral Mission"}
+      coverage_band: {value: segment, confidence: medium, source: "National Critical Mineral Mission"}
+      owner: {value: "Ministry of Mines", confidence: high, source: "National Critical Mineral Mission"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-COMMERCIAL-COAL-MINING
+    pams_ids: [6125]
+    country: IND
+    policy_name: "Commercial coal-block auctions (2020-) and coal import duties"
+    source_database: gta_nipo
+    source_ids: ["Mines and Minerals (Development and Regulation) Amendment 2020"]
+    nipo_ids: [112047]
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Coal, stage: Extraction, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Mines and Minerals (Development and Regulation) Amendment 2020"}
+      targeted_constraints: {value: [land_permits_consent, demand_creation], confidence: high, source: "Mines and Minerals (Development and Regulation) Amendment 2020"}
+      legal_form: {value: statute, confidence: high, source: "Mines and Minerals (Development and Regulation) Amendment 2020"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Mines and Minerals (Development and Regulation) Amendment 2020"}
+      owner: {value: "Ministry of Coal", confidence: high, source: "Mines and Minerals (Development and Regulation) Amendment 2020"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-HELP-OALP
+    pams_ids: [7802]
+    country: IND
+    policy_name: "Hydrocarbon Exploration and Licensing Policy with open acreage licensing rounds (revenue sharing, pricing and marketing freedom)"
+    source_database: iea_pams
+    source_ids: ["HELP 2016"]
+    status: in_force
+    instrument_type_raw: "permitting reform"
+    instrument_archetype: permitting_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: medium}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "HELP 2016"}
+      targeted_constraints: {value: [land_permits_consent, price_volatility_forward_markets], confidence: high, source: "HELP 2016"}
+      legal_form: {value: regulation, confidence: high, source: "HELP 2016"}
+      coverage_band: {value: market_wide, confidence: medium, source: "HELP 2016"}
+      owner: {value: "MoPNG / DGH", confidence: high, source: "HELP 2016"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-SPR
+    country: IND
+    policy_name: "Strategic petroleum reserves (ISPRL caverns, 5.33 Mt; expansion planned)"
+    source_database: statute
+    source_ids: ["ISPRL"]
+    status: in_force
+    instrument_type_raw: "strategic stockpile"
+    instrument_archetype: strategic_stockpile
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Oil, stage: Deployment, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ISPRL"}
+      targeted_constraints: {value: [price_volatility_forward_markets, external_constraints], confidence: high, source: "ISPRL"}
+      legal_form: {value: statute, confidence: high, source: "ISPRL"}
+      materiality_stringency_band: {value: low, confidence: low, source: "ISPRL", evidence: "About 9.5 days of demand (verify)."}
+      coverage_band: {value: market_wide, confidence: medium, source: "ISPRL"}
+      owner: {value: "MoPNG / ISPRL", confidence: high, source: "ISPRL"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-EV-CHARGING
+    pams_ids: [1804, 5023, 5371, 7749]
+    country: IND
+    policy_name: "EV charging guidelines and standards, building bye-laws for charging, Delhi EV policy, transfer of charger technology to industry"
+    source_database: gta_nipo
+    source_ids: ["MoP charging guidelines"]
+    nipo_ids: [116337]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MoP charging guidelines"}
+      targeted_constraints: {value: [network_coordination, information_quality], confidence: high, source: "MoP charging guidelines"}
+      legal_form: {value: regulation, confidence: high, source: "MoP charging guidelines"}
+      coverage_band: {value: market_wide, confidence: medium, source: "MoP charging guidelines"}
+      owner: {value: "MoP / BEE / states", confidence: high, source: "MoP charging guidelines"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-SIGHT-ELECTROLYSER
+    pams_ids: [11760, 11794]
+    country: IND
+    policy_name: "SIGHT Component I: incentive for electrolyser manufacturing (National Green Hydrogen Mission; 3 GW a year awarded)"
+    source_database: iea_pams
+    source_ids: ["National Green Hydrogen Mission"]
+    announcement_date: 2023-07-01
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Assembly, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "National Green Hydrogen Mission"}
+      targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: "National Green Hydrogen Mission"}
+      legal_form: {value: administrative_award, confidence: high, source: "National Green Hydrogen Mission"}
+      duration_years: {value: 5, confidence: medium, source: "National Green Hydrogen Mission"}
+      coverage_band: {value: segment, confidence: medium, source: "National Green Hydrogen Mission"}
+      owner: {value: "MNRE / SECI", confidence: high, source: "National Green Hydrogen Mission"}
+      conditionality: {value: performance_linked, confidence: medium, source: "National Green Hydrogen Mission", evidence: "Tapering per-kW incentive tied to production and efficiency."}
+      exit_logic: {value: scheduled_taper, confidence: medium, source: "National Green Hydrogen Mission"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-SIGHT-H2-PRODUCTION
+    pams_ids: [11749, 11772, 11792, 12022, 12346]
+    country: IND
+    policy_name: "SIGHT Component II: incentives for green hydrogen and ammonia production, pilot projects, R&D and state tax incentives"
+    source_database: iea_pams
+    source_ids: ["National Green Hydrogen Mission"]
+    status: in_force
+    instrument_type_raw: "production incentive"
+    instrument_archetype: production_incentive
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "National Green Hydrogen Mission"}
+      targeted_constraints: {value: [learning_curve_cost, demand_creation], confidence: high, source: "National Green Hydrogen Mission"}
+      legal_form: {value: administrative_award, confidence: high, source: "National Green Hydrogen Mission"}
+      duration_years: {value: 3, confidence: medium, source: "National Green Hydrogen Mission"}
+      coverage_band: {value: segment, confidence: medium, source: "National Green Hydrogen Mission"}
+      owner: {value: "MNRE / SECI", confidence: high, source: "National Green Hydrogen Mission"}
+      exit_logic: {value: scheduled_taper, confidence: medium, source: "National Green Hydrogen Mission"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-H2-REFINERY-TENDERS
+    pams_ids: [11908]
+    country: IND
+    policy_name: "Green hydrogen procurement tenders by state oil refiners"
+    source_database: iea_pams
+    source_ids: ["Refinery tenders"]
+    status: in_force
+    instrument_type_raw: "government procurement"
+    instrument_archetype: government_procurement
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Refinery tenders"}
+      targeted_constraints: {value: [demand_creation], confidence: high, source: "Refinery tenders"}
+      legal_form: {value: administrative_award, confidence: high, source: "Refinery tenders"}
+      coverage_band: {value: segment, confidence: medium, source: "Refinery tenders"}
+      owner: {value: "MoPNG / PSU refiners", confidence: high, source: "Refinery tenders"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-ISTS-WAIVER
+    pams_ids: [6723, 9341, 11804]
+    country: IND
+    policy_name: "Waiver of inter-state transmission charges for renewables, storage, green hydrogen and offshore wind (tapering from 2025)"
+    source_database: iea_pams
+    source_ids: ["MoP orders"]
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MoP orders"}
+      targeted_constraints: {value: [market_design, high_capital_cost], confidence: high, source: "MoP orders"}
+      legal_form: {value: regulation, confidence: high, source: "MoP orders"}
+      coverage_band: {value: market_wide, confidence: medium, source: "MoP orders"}
+      owner: {value: "MoP / CERC", confidence: high, source: "MoP orders"}
+      exit_logic: {value: scheduled_taper, confidence: medium, source: "MoP orders"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-BESS-VGF
+    pams_ids: [9342]
+    country: IND
+    policy_name: "Viability gap funding for battery storage (4,000 MWh 2023; 30 GWh 2025)"
+    source_database: iea_pams
+    source_ids: ["BESS VGF Scheme"]
+    nipo_ids: [122820, 162302, 162303]
+    announcement_date: 2023-09-06
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "BESS VGF Scheme"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "BESS VGF Scheme"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "BESS VGF Scheme"}
+      materiality_gap_coverage: {value: 0.3, confidence: low, source: "BESS VGF Scheme", evidence: "Up to 30-40% of capital cost (verify)."}
+      coverage_band: {value: segment, confidence: medium, source: "BESS VGF Scheme"}
+      owner: {value: "Ministry of Power", confidence: high, source: "BESS VGF Scheme"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-GREEN-ENERGY-CORRIDOR
+    pams_ids: [7877]
+    country: IND
+    policy_name: "Green Energy Corridor (intra-state transmission phases I and II) and the inter-state transmission build-out for 500 GW"
+    source_database: iea_pams
+    source_ids: ["Green Energy Corridor"]
+    status: in_force
+    instrument_type_raw: "enabling infrastructure"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: indirect, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Green Energy Corridor"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "Green Energy Corridor"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Green Energy Corridor"}
+      coverage_band: {value: majority, confidence: medium, source: "Green Energy Corridor"}
+      owner: {value: "MNRE / CTUIL", confidence: high, source: "Green Energy Corridor"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-RDSS
+    pams_ids: [6130]
+    country: IND
+    policy_name: "Revamped Distribution Sector Scheme (INR 3 lakh crore): smart meters and distribution upgrades tied to discom reforms"
+    source_database: iea_pams
+    source_ids: ["RDSS"]
+    announcement_date: 2021-07-28
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Electric Grid, stage: Assembly, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "RDSS"}
+      targeted_constraints: {value: [counterparty_credit_risk, network_coordination], confidence: high, source: "RDSS"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "RDSS"}
+      coverage_band: {value: market_wide, confidence: medium, source: "RDSS"}
+      owner: {value: "Ministry of Power", confidence: high, source: "RDSS"}
+      conditionality: {value: performance_linked, confidence: medium, source: "RDSS", evidence: "Funds tied to loss-reduction milestones."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-RE-AUCTIONS
+    pams_ids: [2808, 3920, 3988]
+    country: IND
+    policy_name: "Central renewable auctions (SECI, NTPC, NHPC, SJVN) with 25-year PPAs: solar, wind, hybrid and firm-and-dispatchable power"
+    source_database: iea_pams
+    source_ids: ["MoP bidding guidelines"]
+    status: in_force
+    instrument_type_raw: "long term offtake"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "MoP bidding guidelines"}
+      targeted_constraints: {value: [counterparty_credit_risk, price_volatility_forward_markets, demand_creation], confidence: high, source: "MoP bidding guidelines"}
+      legal_form: {value: regulation, confidence: high, source: "MoP bidding guidelines"}
+      duration_years: {value: 25, confidence: medium, source: "MoP bidding guidelines"}
+      coverage_band: {value: majority, confidence: medium, source: "MoP bidding guidelines"}
+      owner: {value: "MNRE / SECI", confidence: high, source: "MoP bidding guidelines"}
+      implementation_capacity: {value: adequate, confidence: low, source: "MoP bidding guidelines", evidence: "About 40 GW of awarded capacity lacked signed sale agreements in 2025 (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-RPO
+    pams_ids: [2655]
+    country: IND
+    policy_name: "Renewable purchase obligations (Tariff Policy; Renewable Consumption Obligation under the Energy Conservation Act 2022)"
+    source_database: iea_pams
+    source_ids: ["Energy Conservation (Amendment) Act 2022"]
+    status: in_force
+    instrument_type_raw: "demand mandate"
+    instrument_archetype: demand_mandate
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Energy Conservation (Amendment) Act 2022"}
+      targeted_constraints: {value: [demand_creation], confidence: high, source: "Energy Conservation (Amendment) Act 2022"}
+      legal_form: {value: statute, confidence: high, source: "Energy Conservation (Amendment) Act 2022"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Energy Conservation (Amendment) Act 2022"}
+      owner: {value: "MoP / BEE", confidence: high, source: "Energy Conservation (Amendment) Act 2022"}
+      implementation_capacity: {value: thin, confidence: low, source: "Energy Conservation (Amendment) Act 2022", evidence: "Weak enforcement on discoms (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-PM-KUSUM
+    pams_ids: [7894]
+    country: IND
+    policy_name: "PM-KUSUM: solar pumps and farm solar plants with domestic-content modules"
+    source_database: iea_pams
+    source_ids: ["PM-KUSUM"]
+    announcement_date: 2019-03-08
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Assembly, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PM-KUSUM"}
+      targeted_constraints: {value: [high_capital_cost, split_incentives], confidence: high, source: "PM-KUSUM"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "PM-KUSUM"}
+      coverage_band: {value: segment, confidence: medium, source: "PM-KUSUM"}
+      owner: {value: "MNRE", confidence: high, source: "PM-KUSUM"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-PM-SURYA-GHAR
+    country: IND
+    policy_name: "PM Surya Ghar rooftop solar (INR 75,021 crore, 2024; 10 million homes) with domestic-content modules and cells"
+    source_database: statute
+    source_ids: ["PM Surya Ghar Muft Bijli Yojana"]
+    announcement_date: 2024-02-29
+    status: in_force
+    instrument_type_raw: "capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Assembly, reach: indirect, confidence: medium}
+      - {tech: Solar, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PM Surya Ghar Muft Bijli Yojana"}
+      targeted_constraints: {value: [high_capital_cost, demand_creation], confidence: high, source: "PM Surya Ghar Muft Bijli Yojana"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "PM Surya Ghar Muft Bijli Yojana"}
+      materiality_gap_coverage: {value: 0.4, confidence: low, source: "PM Surya Ghar Muft Bijli Yojana", evidence: "Up to INR 78,000 per home (verify)."}
+      coverage_band: {value: segment, confidence: medium, source: "PM Surya Ghar Muft Bijli Yojana"}
+      owner: {value: "MNRE", confidence: high, source: "PM Surya Ghar Muft Bijli Yojana"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-STATE-RE-POLICIES
+    pams_ids: [2717, 3400, 3401, 3403, 3703, 3704, 3705, 3715, 3748, 3750, 3753, 3755, 3756, 3757, 3760, 3762, 3766, 3767, 3968]
+    country: IND
+    policy_name: "State renewable policies, net metering and feed-in regulations (Gujarat, Rajasthan, Maharashtra, Tamil Nadu, Karnataka, Andhra Pradesh and others)"
+    source_database: iea_pams
+    source_ids: ["State policies"]
+    status: in_force
+    instrument_type_raw: "market design reform"
+    instrument_archetype: market_design_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "State policies"}
+      targeted_constraints: {value: [market_design, land_permits_consent], confidence: high, source: "State policies"}
+      legal_form: {value: regulation, confidence: high, source: "State policies"}
+      coverage_band: {value: majority, confidence: medium, source: "State policies"}
+      owner: {value: "State governments and commissions", confidence: high, source: "State policies"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-BATTERY-WASTE-RULES
+    pams_ids: [12038]
+    country: IND
+    policy_name: "Battery Waste Management Rules (2022): extended producer responsibility with recovery and recycled-content targets"
+    source_database: iea_pams
+    source_ids: ["Battery Waste Management Rules 2022"]
+    nipo_ids: [162511]
+    status: in_force
+    instrument_type_raw: "circularity mandate"
+    instrument_archetype: circularity_mandate
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Recovery, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Battery Waste Management Rules 2022"}
+      targeted_constraints: {value: [end_of_life_circularity], confidence: high, source: "Battery Waste Management Rules 2022"}
+      legal_form: {value: regulation, confidence: high, source: "Battery Waste Management Rules 2022"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Battery Waste Management Rules 2022"}
+      owner: {value: "MoEFCC / CPCB", confidence: high, source: "Battery Waste Management Rules 2022"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-PHWR-FLEET
+    country: IND
+    policy_name: "Fleet-mode construction of ten 700 MW PHWRs by NPCIL and the nuclear capacity target (100 GW by 2047)"
+    source_database: statute
+    source_ids: ["Cabinet approval 2017"]
+    announcement_date: 2017-05-17
+    status: in_force
+    instrument_type_raw: "government procurement"
+    instrument_archetype: government_procurement
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Nuclear, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Cabinet approval 2017"}
+      targeted_constraints: {value: [demand_creation, high_capital_cost, state_capacity_workforce], confidence: high, source: "Cabinet approval 2017"}
+      legal_form: {value: executive_action, confidence: high, source: "Cabinet approval 2017"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Cabinet approval 2017"}
+      owner: {value: "DAE / NPCIL", confidence: high, source: "Cabinet approval 2017"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: IND-NUCLEAR-MISSION
+    country: IND
+    policy_name: "Nuclear Energy Mission (Budget 2025: INR 20,000 crore for SMRs) and 2025 legislation opening nuclear power to private participation"
+    source_database: statute
+    source_ids: ["Union Budget 2025-26"]
+    announcement_date: 2025-02-01
+    status: in_force
+    instrument_type_raw: "foak commercial support"
+    instrument_archetype: foak_commercial_support
+    stated_objectives: [deployment, competitiveness]
+    mappings:
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Union Budget 2025-26"}
+      targeted_constraints: {value: [technology_performance_risk, high_capital_cost, insurance_risk_transfer], confidence: high, source: "Union Budget 2025-26"}
+      legal_form: {value: statute, confidence: medium, source: "Union Budget 2025-26", evidence: "Atomic energy reforms passed 2025 (verify)."}
+      coverage_band: {value: segment, confidence: medium, source: "Union Budget 2025-26"}
+      owner: {value: "DAE", confidence: high, source: "Union Budget 2025-26"}
+    spillovers: []
+    record_status: pilot_unreviewed
