@@ -15,6 +15,8 @@
 #   OPSI_CURRENT_DYADS, then <processed-dir>/current_trade_dyads_tbl.rds. --hs6-master: the stage crosswalk
 #   (energy_hs6_master.csv); defaults to OPSI_HS6_MASTER, then <processed-dir>/../raw/energy_hs6_master.csv. Without
 #   them every trade chart falls back to 2024 annual data (and says so).
+# --subsidy-dir (OPSI_SUBSIDY_DIR) holds the subsidy-value ledgers and --fedspend-dir (OPSI_FEDSPEND_DIR) the US federal
+#   spending ledger (both default to <processed-dir>); the IEA EV and Critical Minerals workbooks come from --raw-dir.
 # --raw-dir (default OPSI_RAW_DIR, then <processed-dir>/../raw) holds the non-trade sources: the Energy Institute
 #   Statistical Review (ei_stat_review_world_energy.csv), the Clean Investment Monitor
 #   (GCIM_Investment_Capacity_aggregated.xlsx) and the Atlas HS92 panel (hs92_country_product_year_6.csv, ~1 GB: its
@@ -96,7 +98,31 @@ for (t in c("nipo_stage_measures", "nipo_stage_links", "cm_fdi_projects")) {
   f <- file.path(processed, paste0(t, "_tbl.rds"))
   if (file.exists(f)) more[[sub("^nipo_stage_", "nipo_", sub("^cm_fdi_projects$", "fdi", t))]] <- readRDS(f)
 }
+# plug-in module inputs (each optional; a missing one switches its chart types off)
+# subsidy-value ledgers (CEEPR method): <subsidy-dir>/<iso>_subsidies/<iso>_subsidy_cells.csv and
+# <subsidy-dir>/subsidy_comparison/subsidy_gdp_comparison.csv; the US federal ledger from <fedspend-dir>/ledger_cells.csv
+sub_dir <- opt("subsidy-dir", Sys.getenv("OPSI_SUBSIDY_DIR", file.path(processed)))
+cells <- list.files(sub_dir, pattern = "_subsidy_cells[.]csv$", recursive = TRUE, full.names = TRUE)
+if (length(cells)) {
+  more$subsidy_cells <- do.call(rbind, lapply(cells, function(f) {
+    x <- utils::read.csv(f, stringsAsFactors = FALSE, check.names = FALSE)
+    data.frame(ledger = sub("_subsidy_cells[.]csv$", "", basename(f)), year = x$year, scope = x$scope, tech = x$tech, stage = x$stage,
+               archetype = x$archetype, instrument = x$instrument, face_value_usd2024 = x$face_value_usd2024,
+               subsidy_usd2024 = x$subsidy_usd2024, stringsAsFactors = FALSE)
+  }))
+  cmp <- file.path(sub_dir, "subsidy_comparison", "subsidy_gdp_comparison.csv")
+  if (file.exists(cmp)) more$subsidy_gdp <- utils::read.csv(cmp, stringsAsFactors = FALSE, check.names = FALSE)
+}
+fed <- file.path(opt("fedspend-dir", Sys.getenv("OPSI_FEDSPEND_DIR", file.path(processed, "federal_spending"))), "ledger_cells.csv")
+if (file.exists(fed)) more$us_federal <- utils::read.csv(fed, stringsAsFactors = FALSE, check.names = FALSE)
+# IEA Global EV Outlook data explorer and the IEA Critical Minerals Dataset (raw sheets; the modules parse them)
+f_ev <- file.path(raw_dir, "IEA_EVDataExplorer2025.xlsx")
+if (file.exists(f_ev)) more$ev <- suppressMessages(readxl::read_excel(f_ev, sheet = "GEVO_EV_2025"))
+f_cm <- file.path(raw_dir, "IEA Critical Minerals Dataset 2026.xlsx")
+if (file.exists(f_cm)) more$cm_supply <- suppressMessages(readxl::read_excel(f_cm, sheet = "2 Total supply for key minerals", col_names = FALSE))
 d <- cod_prepare_more(d, more)
+mods <- vapply(cod_module_names(), function(m) if (!is.null(d[[paste0("mod_", m)]])) m else NA_character_, "")
+message("modules with data: ", paste(stats::na.omit(mods), collapse = ", "))
 message("non-trade sources: ", paste(intersect(c("ei", "gcim_invest", "atlas", "nipo", "fdi"), names(d)), collapse = ", "))
 
 if (flag("mix")) {

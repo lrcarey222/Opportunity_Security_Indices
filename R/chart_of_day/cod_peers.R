@@ -51,9 +51,12 @@ cod_pick_peers <- function(focus, size, cfg, n = NULL) {
 }
 
 #' Size of each country in a long series (iso3, x, value): mean of its last three observations.
+#' Size of each country in a long series (iso3, x, value): the larger of the mean of its first three and of its last
+#' three observations, so a country in decline is compared with peers of its former scale (sizing on the recent end
+#' alone paired Chile's vanished silver-ore exports with near-zero exporters).
 cod_series_size <- function(s) {
   s <- s[order(s$x), ]
-  tapply(s$value, s$iso3, function(v) mean(utils::tail(v, 3)))
+  tapply(s$value, s$iso3, function(v) max(mean(utils::head(v, 3)), mean(utils::tail(v, 3))))
 }
 
 #' Rows for a trend chart of `focus` + `peers` from a long series (iso3, x, value). Indexes the chart (base = 100)
