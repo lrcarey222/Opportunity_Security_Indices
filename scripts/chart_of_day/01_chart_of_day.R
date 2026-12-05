@@ -8,7 +8,8 @@
 #
 # Usage:
 #   Rscript scripts/chart_of_day/01_chart_of_day.R --processed-dir <data/processed> [--current-dyads <rds>]
-#                [--hs6-master <csv>] [--start 2026-11-18] [--days 7] [--force] [--png] [--datawrapper] [--mix]
+#                [--hs6-master <csv>] [--start 2026-11-18] [--days 7] [--force] [--reroll N] [--png] [--datawrapper] [--mix]
+# --reroll N (with --force) draws a different chart for the same dates: same weights and cooldowns, another seed.
 # --processed-dir defaults to OPSI_PROCESSED_DIR, then to data/processed in this repo.
 # --current-dyads: the latest-12-month HS6 dyads (current_trade_dyads_tbl.rds, written by
 #   scripts/38_build_current_import_exposure.R from the scripts/37 monthly Comtrade pull); defaults to
@@ -151,7 +152,9 @@ history <- if (!is.null(index) && length(index) && nrow(index))
 if (!length(dates)) { message("nothing to do: every date is already in ", index_path, " (use --force)"); quit(save = "no") }
 history <- if (!is.null(history)) history[history$date < min(dates), , drop = FALSE]
 
-specs <- cod_run(d, cfg, dates, history)
+reroll <- as.integer(opt("reroll", "0"))
+specs <- cod_run(d, cfg, dates, history, reroll = reroll)
+if (reroll > 0) for (k in names(specs)) specs[[k]]$pick$reroll <- reroll
 
 write_spec <- function(s) jsonlite::write_json(s, file.path(out_dir, paste0(s$date, ".json")), auto_unbox = TRUE, digits = I(6),
                                                na = "null", null = "null", pretty = FALSE)
