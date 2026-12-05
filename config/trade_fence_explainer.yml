@@ -246,3 +246,31 @@ tri_regression:
 # build_ustr_301_secp_reference.py; scenarios in 01b_ustr_proposal.R (sourced by 01_build_data.R).
 ustr_proposal:
   reference_dir: data/reference/trade_fence_explainer
+
+# Carbon intensity of US imports and the implicit carbon tariff of US tariffs (scripts/trade_fence_explainer/
+# 20_fetch_carbon_inputs.R -> 21_build_carbon_tariff.R; method in outputs/trade_fence_explainer/carbon_tariff/README.md).
+carbon_tariff:
+  raw_dir: data/raw/carbon_intensity
+  output_dir: outputs/trade_fence_explainer/carbon_tariff
+  # line-level intensities (under the processed directory; not published)
+  lines_out: trade_fence_explainer/carbon_tariff_lines.rds
+  # OECD Greenhouse Gas Footprints 2025 edition (latest year 2022) and a pre-COVID sensitivity year
+  oecd_year: 2022
+  oecd_sensitivity_year: 2019
+  # Scopes counted as embodied (cradle to gate): direct, purchased energy, other upstream
+  scopes: [S1, S2, S3U]
+  # Census 2024 HS10 import quantities (international trade API, CENSUS_API_KEY) for the CBAM goods' unit values
+  census_month: "2024-12"
+  cbam_hs4: ["2507", "2523", "2716", "2804", "2808", "2814", "2834", "3102", "3105",
+             "7201", "7202", "7203", "7204", "7205", "7206", "7207", "7208", "7209", "7210", "7211", "7212", "7213", "7214",
+             "7215", "7216", "7217", "7218", "7219", "7220", "7221", "7222", "7223", "7224", "7225", "7226", "7227", "7228",
+             "7229", "7301", "7302", "7303", "7304", "7305", "7306", "7307", "7308", "7309", "7310", "7311", "7318", "7326",
+             "7601", "7602", "7603", "7604", "7605", "7606", "7607", "7608", "7609", "7610", "7611", "7612", "7613", "7614",
+             "7616"]
+  sources:
+    oecd_scope: https://webfs-sti.oecd.org/files/STI-PIE/GHG/2025/SCOPE_csv.zip
+    tiva_prod: https://webfs-sti.oecd.org/files/STI-PIE/TIVA/2025/MAINLV/PROD.zip
+    epa_sef: https://zenodo.org/api/records/17202747/files/SupplyChainGHGEmissionFactorsv1.4.0.xlsx/content
+    census_concordance: https://www.census.gov/foreign-trade/reference/codes/concordance/impconcord22.xlsx
+    cbam_default_values: https://taxation-customs.ec.europa.eu/document/download/1c05d211-80cb-4aaa-8ef0-e08005a95d7e_en?filename=DV%20correcting%20act_final%20update_06.08.xlsx
+    oecd_trade_ghg_usa: https://sdmx.oecd.org/public/rest/data/OECD.STI.PIE,DSD_ICIO_GHG_TRADE_2025@DF_ICIO_GHG_TRADE_2025,1.0/A.TRADE_GHG..USA._T.TTL.T_CO2E?startPeriod=2019&endPeriod=2022&format=csvfilewithlabels

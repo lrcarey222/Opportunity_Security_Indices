@@ -86,6 +86,10 @@ data/reference/trade_fence_explainer/regression/         reviewed partner tables
                                                          - China's four-year-review steps (FR 2024-21217)
                                                          - GDP per capita
 outputs/trade_fence_explainer/regression/                analysis plan (written before estimation), REPORT.md and every regression table
+scripts/trade_fence_explainer/20_fetch_carbon_inputs.R   OECD GHG footprints, TiVA output, EPA factors, Census concordance and quantities, CBAM defaults
+scripts/trade_fence_explainer/21_build_carbon_tariff.R   embodied carbon of US imports and the implicit carbon tariff (duty per tCO2e) by scenario
+R/trade_fence_explainer/carbon_tariff.R                  pure: HS-NAICS-ICIO bridge, exporter intensities, CBAM parsing, ICT totals, carbon-bias slopes
+outputs/trade_fence_explainer/carbon_tariff/             README (method), LITERATURE, FINDINGS and the ct_*.csv tables
 data/reference/trade_fence_explainer/intervention_*.csv  reviewed coverage rules, stated objectives (with quotes) and carve-outs per snapshot measure
 data/reference/trade_fence_explainer/nipo_include_list.csv  14 reviewed sector-targeted NIPO entries the product match misses
 scripts/trade_fence_explainer/04_datawrapper.R           creates or updates the Datawrapper charts (needs the API token)
