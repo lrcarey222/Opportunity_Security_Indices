@@ -5,7 +5,7 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 ## Japan
 
-4 Secure . 6 Preserve . 8 Catch Up . 4 Partner . 5 Accelerate . 21 Watch (18 not assessed)
+5 Secure . 5 Preserve . 8 Catch Up . 4 Partner . 5 Accelerate . 21 Watch (18 not assessed)
 
 **Secure**
 
@@ -16,13 +16,13 @@ the six choices with counts, and up to three clear examples of each with the rea
 **Compete . Preserve**
 
 - grid components (Electric Grid, Components): a high strategic industrial value (0.64; market 0.46, commons 0.83, option 0.00) and a top-quarter position among contenders (0.84): Preserve and extend it. [delivery domestic; policy aligned; confidence moderate]
-- battery cells and packs (Batteries, Assembly): a high strategic industrial value (0.86; market 0.85, commons 1.00, option 0.50) and a top-quarter position among contenders (0.76): Preserve and extend it. [delivery domestic; policy aligned; confidence moderate]
 - reactors and steam generators (Nuclear, Assembly): a high strategic industrial value (0.76; market 0.49, commons 1.00, option 0.38) and a top-quarter position among contenders (0.83): Preserve and extend it. [delivery domestic; policy under prioritized; confidence moderate]
+- EV drivetrain components (Electric Vehicles, Components): a high strategic industrial value (0.72; market 0.65, commons 1.00, option 0.00) and a top-quarter position among contenders (0.79): Preserve and extend it. [delivery domestic; policy mixed; confidence low]
 
 **Compete . Catch Up**
 
 - uranium conversion and enrichment (Nuclear, Refining): a high strategic industrial value (0.65; market 0.51, commons 0.83, option 0.00), a position below the top quarter (0.20) and a credible pathway (capability anchor: adjacent stage share; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery mixed; policy mixed; confidence high]
-- battery materials refining (Batteries, Refining): a high strategic industrial value (0.65; market 0.66, commons 0.67, option 0.00), a position below the top quarter (0.19) and a credible pathway (capability anchor: direct supply share, direct export share, adjacent stage share; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery domestic; policy aligned; confidence moderate]
+- battery cells and packs (Batteries, Assembly): a high strategic industrial value (0.86; market 0.85, commons 1.00, option 0.50), a position below the top quarter (0.50) and a credible pathway (capability anchor: direct supply share, direct export share, operating capacity, adjacent stage share; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery mixed; policy aligned; confidence high]
 - wind turbines (Wind, Assembly): a high strategic industrial value (0.68; market 0.66, commons 0.83, option 0.00), a position below the top quarter (0.44) and a credible pathway (capability anchor: direct supply share, direct export share, adjacent stage share; corroborated by feasibility, learning): Catch Up. [delivery mixed; policy under prioritized; confidence high]
 
 **Compete . Partner**
@@ -45,10 +45,11 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 ## United States
 
-1 Secure . 14 Preserve . 3 Catch Up . 4 Partner . 2 Accelerate . 24 Watch (18 not assessed)
+2 Secure . 14 Preserve . 2 Catch Up . 4 Partner . 2 Accelerate . 24 Watch (18 not assessed)
 
 **Secure**
 
+- battery materials refining (Batteries, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner KOR; AIB covered; policy mixed; confidence moderate]
 - rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner JPN; AIB covered; policy mixed; confidence moderate]
 
 **Compete . Preserve**
@@ -59,7 +60,6 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 **Compete . Catch Up**
 
-- battery materials refining (Batteries, Refining): a high strategic industrial value (0.67; market 0.78, commons 0.67, option 0.00), a position below the top quarter (0.31) and a credible pathway (capability anchor: direct supply share, direct export share, operating capacity, committed pipeline, adjacent stage share; corroborated by feasibility, adjacent stage relative, learning, announced pipeline): Catch Up. [delivery domestic; policy mixed; confidence high]
 - uranium conversion and enrichment (Nuclear, Refining): a high strategic industrial value (0.64; market 0.46, commons 0.83, option 0.00), a position below the top quarter (0.50) and a credible pathway (capability anchor: direct export share, adjacent stage share; corroborated by feasibility, learning): Catch Up. [delivery mixed; policy aligned; confidence moderate]
 - battery recycling (Batteries, Recovery): a high strategic industrial value (0.67; market 0.94, commons 0.50, option 0.00), Competitive Position not measured and a credible pathway (capability anchor: direct export share; corroborated by feasibility, learning): Catch Up. [delivery domestic; policy under prioritized; confidence moderate]
 
@@ -98,8 +98,8 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 **Compete . Catch Up**
 
-- battery materials refining (Batteries, Refining): a high strategic industrial value (0.67; market 0.76, commons 0.67, option 0.00), a position below the top quarter (0.06) and a credible pathway (capability anchor: direct supply share, direct export share, operating capacity, committed pipeline; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery domestic; policy aligned; confidence high]
 - gas turbines and LNG plant (Gas, Assembly): a high strategic industrial value (0.63; market 0.59, commons 0.67, option 0.00), a position below the top quarter (0.35) and a credible pathway (capability anchor: direct supply share, direct export share, adjacent stage share; corroborated by feasibility, learning): Catch Up. [delivery mixed; policy aligned; confidence moderate]
+- battery materials refining (Batteries, Refining): a high strategic industrial value (0.67; market 0.76, commons 0.67, option 0.00), a position below the top quarter (0.19) and a credible pathway (capability anchor: direct supply share, direct export share, operating capacity, committed pipeline; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery domestic; policy aligned; confidence high]
 - rare-earth and wind materials refining (Wind, Refining): a high strategic industrial value (0.61; market 0.66, commons 0.50, option 0.00), a position below the top quarter (0.00) and a credible pathway (capability anchor: direct export share, adjacent stage share; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery domestic; policy under prioritized; confidence moderate]
 
 **Compete . Partner**
@@ -122,7 +122,7 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 ## South Korea
 
-5 Secure . 9 Preserve . 9 Catch Up . 4 Partner . 6 Accelerate . 15 Watch (18 not assessed)
+6 Secure . 9 Preserve . 8 Catch Up . 4 Partner . 6 Accelerate . 15 Watch (18 not assessed)
 
 **Secure**
 
@@ -138,9 +138,9 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 **Compete . Catch Up**
 
-- battery materials refining (Batteries, Refining): a high strategic industrial value (0.64; market 0.63, commons 0.67, option 0.00), a position below the top quarter (0.00) and a credible pathway (capability anchor: direct export share, adjacent stage share; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery domestic; policy under prioritized; confidence moderate]
 - gas-turbine and drilling components (Gas, Components): a high strategic industrial value (0.64; market 0.61, commons 0.67, option 0.00), a position below the top quarter (0.16) and a credible pathway (capability anchor: direct supply share, direct export share, adjacent stage share; corroborated by feasibility, learning): Catch Up. [delivery mixed; policy aligned; confidence moderate]
 - drilling rigs, tankers and oil equipment (Oil, Assembly): a high strategic industrial value (0.60; market 0.43, commons 0.67, option 0.00), a position below the top quarter (0.51) and a credible pathway (capability anchor: direct supply share, direct export share; corroborated by feasibility, learning): Catch Up. [delivery mixed; policy aligned; confidence moderate]
+- gas turbines and LNG plant (Gas, Assembly): a high strategic industrial value (0.64; market 0.61, commons 0.67, option 0.00), a position below the top quarter (0.59) and a credible pathway (capability anchor: direct supply share, direct export share; corroborated by feasibility, learning): Catch Up. [delivery mixed; policy aligned; confidence moderate]
 
 **Compete . Partner**
 
@@ -162,7 +162,7 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 ## India
 
-1 Secure . 11 Preserve . 7 Catch Up . 4 Partner . 9 Accelerate . 16 Watch (18 not assessed)
+1 Secure . 11 Preserve . 6 Catch Up . 5 Partner . 9 Accelerate . 16 Watch (18 not assessed)
 
 **Secure**
 
@@ -178,7 +178,7 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 - battery materials refining (Batteries, Refining): a high strategic industrial value (0.64; market 0.63, commons 0.67, option 0.00), a position below the top quarter (0.00) and a credible pathway (capability anchor: direct export share; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery domestic; policy aligned; confidence moderate]
 - rare-earth and wind materials refining (Wind, Refining): a high strategic industrial value (0.60; market 0.62, commons 0.50, option 0.00), a position below the top quarter (0.00) and a credible pathway (capability anchor: direct export share; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery domestic; policy under prioritized; confidence moderate]
-- battery cells and packs (Batteries, Assembly): a high strategic industrial value (0.86; market 0.85, commons 1.00, option 0.50), a top-quarter score (0.79) without a contender share and a credible pathway (capability anchor: committed pipeline; corroborated by feasibility, adjacent stage relative, learning, announced pipeline): Catch Up. [delivery mixed; policy mixed; confidence high]
+- battery cells and packs (Batteries, Assembly): a high strategic industrial value (0.86; market 0.85, commons 1.00, option 0.50), a position below the top quarter (0.58) and a credible pathway (capability anchor: committed pipeline; corroborated by feasibility, adjacent stage relative, learning, announced pipeline): Catch Up. [delivery mixed; policy mixed; confidence high]
 
 **Compete . Partner**
 
@@ -217,7 +217,7 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 - battery cells and packs (Batteries, Assembly): High supply-chain need (0.75) and a high strategic industrial value (0.86; market 0.85, commons 1.00, option 0.50), but no top-quarter position and no capability anchor: Partner with trusted suppliers. [delivery allied; partner USA; AIB gap; policy misaligned; confidence high]
 - PV modules and inverters (Solar, Assembly): High supply-chain need (0.76) and a high strategic industrial value (0.65; market 0.85, commons 0.50, option 0.00), but no top-quarter position and no capability anchor: Partner with trusted suppliers. [delivery allied; partner USA; AIB covered; policy misaligned; confidence moderate]
-- battery components (Batteries, Components): High supply-chain need (0.69) and a high strategic industrial value (0.65; market 0.85, commons 0.50, option 0.00), but no top-quarter position and a capability anchor (direct export share) without independent corroboration: Partner with trusted suppliers. [delivery allied; partner KOR; AIB covered; policy aligned; confidence moderate]
+- battery components (Batteries, Components): High supply-chain need (0.70) and a high strategic industrial value (0.65; market 0.85, commons 0.50, option 0.00), but no top-quarter position and a capability anchor (direct export share) without independent corroboration: Partner with trusted suppliers. [delivery allied; partner KOR; AIB covered; policy aligned; confidence moderate]
 
 **Deploy . Accelerate**
 

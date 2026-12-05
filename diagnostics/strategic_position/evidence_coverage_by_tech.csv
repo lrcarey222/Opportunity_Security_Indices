@@ -1,5 +1,5 @@
 "index","tech","n_cells","mean_evidence_specificity","mean_exact_evidence_share","mean_split_evidence_share","mean_shared_evidence_share","mean_proxy_evidence_share","mean_tech_wide_evidence_share","mean_no_data_share","mean_observed_share","mean_global_share","n_high","n_medium","n_low","n_none"
-"competitive_position","Batteries",1082,0.664664202094886,0.653857494938826,0.187635331396884,0.15850717366429,0,0,0,0.786198398028343,0,431,633,18,0
+"competitive_position","Batteries",1082,0.628388786198398,0.678881700554529,0.120145673796321,0.200972625649151,0,0,0,0.770178681454097,0,431,573,65,13
 "competitive_position","Coal",1075,0.544108527131783,0.965324384787472,0,0.034675615212528,0,0,0,0.572945736434109,0,338,435,121,181
 "competitive_position","Electric Grid",864,0.657118055555556,0.931623931623932,0,0.0683760683760684,0,0,0,0.713831018518518,0,372,346,138,8
 "competitive_position","Electric Vehicles",1085,0.714554531490015,0.676442835198596,0.123232389730086,0.200324775071319,0,0,0,0.857027649769585,0,632,372,75,6

@@ -26,6 +26,9 @@
 #   learning evidence (release rel-5a2cff95eea6): GC_003, GC_004, GC_005, GC_006, GC_007, GC_009, GC_012, GC_014,
 #   GC_015, GC_019, GC_020, GC_021, GC_022, GC_028. Only GC_005 changes choice (Watch -> Preserve); the others
 #   keep their choice and fence and move only their prize value, now on the fixed score scale.
+# 2026-12-04: GC_009, GC_014 and GC_019 re-approved on value at risk, embedded need and ownership (PR #382) and
+#   the GCIM battery stages (PR #383), release rel-966a771163d2. GC_009 and GC_019 change choice (Catch Up -> Secure);
+#   GC_014 keeps Preserve and moves off the position bar (0.816, was 0.763).
 
 cases:
   # ---------------------------------------------------------------------------------------------- obvious_secure
@@ -177,9 +180,9 @@ cases:
     kind: posture_cell
     key: {iso3: KOR, tech: Batteries, stage: Refining}
     expect:
-      choice: catch_up
-      fence: medium
-      numeric: {need: [0.96, 1.0], prize: [0.613, 0.673], cp: [0.0, 0.03]}
+      choice: secure
+      fence: high
+      numeric: {need: [0.909, 0.969], prize: [0.613, 0.673], cp: [0.0, 0.03]}
     exact: true
     change_requires_review: false
     rationale: >-
@@ -188,7 +191,11 @@ cases:
       importer.
       Re-approved 2026-11-30 on the score-scale prize: prize 0.643 (was [0.737, 0.797] on the percentile prize);
       choice and fence unchanged.
-    approved: {by: "L. Carey (lrcarey222)", on: "2026-11-30", release: "rel-5a2cff95eea6"}
+      Re-approved 2026-12-04: Secure (was Catch Up). Korea's cell plants use battery materials it does not make
+      (embedded exposure 0.852 from coercive-controlled supply), and a cut would put USD 2.30 billion of value
+      added in cells and EV assembly at risk within six months, far above its USD 187 million threshold (value at
+      risk), so the consequence is acute. Need 0.939 (was [0.96, 1.0]) with the embedded-need family.
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-04", release: "rel-966a771163d2"}
 
   - id: GC_010
     category: surprising
@@ -267,7 +274,7 @@ cases:
     expect:
       choice: preserve
       fence: medium
-      numeric: {cp: [0.75, 0.775], need: [0.70, 0.76], prize: [0.622, 0.682]}
+      numeric: {cp: [0.801, 0.831], need: [0.652, 0.712], prize: [0.622, 0.682]}
     exact: true
     change_requires_review: true
     rationale: >-
@@ -276,7 +283,10 @@ cases:
       Catch Up. Anchor case CASE_001.
       Re-approved 2026-11-30 on the score-scale prize: prize 0.652 (was [0.757, 0.817] on the percentile prize);
       choice and fence unchanged.
-    approved: {by: "L. Carey (lrcarey222)", on: "2026-11-30", release: "rel-5a2cff95eea6"}
+      Re-approved 2026-12-04: still Preserve. Position 0.816 (was 0.763) since GCIM battery cells are staged at
+      Assembly and this node (HS 8507.90 parts) lost the capacity family; need 0.682 (was [0.70, 0.76]). The
+      case is no longer near the position bar (+0.066); review whether it stays in near_threshold.
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-04", release: "rel-966a771163d2"}
 
   - id: GC_015
     category: near_threshold
@@ -346,8 +356,8 @@ cases:
     kind: posture_cell
     key: {iso3: USA, tech: Batteries, stage: Refining}
     expect:
-      choice: catch_up
-      fence: medium
+      choice: secure
+      fence: high
       numeric: {need: [0.423, 0.483], prize: [0.644, 0.704], cp: [0.282, 0.342]}
     exact: true
     change_requires_review: true
@@ -357,7 +367,11 @@ cases:
       import mix. Review case CASE_004.
       Re-approved 2026-11-30 on the score-scale prize: prize 0.674 (was [0.804, 0.864] on the percentile prize);
       choice and fence unchanged.
-    approved: {by: "L. Carey (lrcarey222)", on: "2026-11-30", release: "rel-5a2cff95eea6"}
+      Re-approved 2026-12-04: Secure (was Catch Up) on value at risk. A cut of coercive supply would put USD 3.16
+      billion of value added in cells and EV assembly at risk within six months against a USD 3.08 billion
+      threshold (0.01% of GDP): a margin of under 3%, so this choice is a knife-edge. Embedded exposure 0.902
+      (US cell plants use materials made mostly under coercive control). Need, prize and position unchanged.
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-04", release: "rel-966a771163d2"}
 
   - id: GC_020
     category: neis_central
