@@ -156,3 +156,59 @@ tfe_fence_vs_diversification <- function(tri, div, fence_line = 10, dep_line = -
     ifelse(d$coercive_share_change_pts <= dep_line, "Low fence change + reduced dependence anyway", "Low fence change + persistent dependence"))
   d
 }
+
+# Months "YYYY-MM" from `from` to `to`.
+tfe_month_seq <- function(from, to) format(seq(as.Date(paste0(from, "-01")), as.Date(paste0(to, "-01")), by = "month"), "%Y-%m")
+
+# Global export index by technology (chart 00d). `w`: tech, reporter, time ("YYYY-MM"), flow, value (one row per
+# reporter, technology, month and flow, summed over the technology's codes). A reporter counts as reporting a month
+# when it has any technology that month. The panel keeps reporters that report every month from 11 months before
+# `base_month` to the end month; the end month is the latest one at which the panel still holds `coverage` of all
+# candidates' exports in the 12 months to the base month. Returns the panel, the end month and, per technology and
+# month, the panel's value, its 12-month rolling total and the index (12 months to the base month = 100).
+tfe_world_index <- function(w, base_month, coverage = 0.9, flow = "X", coverage_techs = NULL) {
+  x <- w[w$flow == flow & w$value > 0, , drop = FALSE]
+  start <- format(seq(as.Date(paste0(base_month, "-01")), by = "-1 month", length.out = 12)[12], "%Y-%m")
+  base_win <- tfe_month_seq(start, base_month)
+  xb <- x[x$time %in% base_win & (is.null(coverage_techs) | x$tech %in% coverage_techs), , drop = FALSE]
+  wb <- tapply(xb$value, xb$reporter, sum)
+  rep_months <- split(x$time, x$reporter)
+  ends <- rev(tfe_month_seq(base_month, max(x$time)))
+  end <- NA_character_
+  panel <- character(0)
+  for (t in ends) {
+    need <- tfe_month_seq(start, t)
+    ok <- names(rep_months)[vapply(rep_months, function(m) all(need %in% m), logical(1))]
+    cov <- sum(wb[intersect(ok, names(wb))]) / sum(wb)
+    if (cov >= coverage) { end <- t; panel <- ok; break }
+  }
+  if (is.na(end)) stop("tfe_world_index(): no end month reaches the coverage threshold.")
+  months <- tfe_month_seq(start, end)
+  p <- x[x$reporter %in% panel & x$time %in% months, ]
+  s <- stats::aggregate(value ~ tech + time, data = p, FUN = sum)
+  s <- s[order(s$tech, s$time), ]
+  s$roll12 <- stats::ave(s$value, s$tech, FUN = function(v) as.numeric(stats::filter(v, rep(1, 12), sides = 1)))
+  base <- s[s$time == base_month, c("tech", "roll12", "value")]
+  s$index <- 100 * s$roll12 / base$roll12[match(s$tech, base$tech)]
+  s$index_monthly <- 100 * s$value / base$value[match(s$tech, base$tech)]
+  s <- s[s$time >= base_month, ]
+  list(series = s, panel = panel, end = end, start = start,
+       coverage = sum(wb[intersect(panel, names(wb))]) / sum(wb), base_weights = wb)
+}
+
+# Extend one reporter's exports past its last reported month with mirror data (partners' reported imports from it),
+# scaled per technology so that the mirror matches the reporter's own exports over the `overlap` months.
+# `own`: tech, time, value (the reporter's exports); `mirror`: tech, time, value (sum of partners' imports from it,
+# from a fixed set of importers). Returns the extension rows (months after the last own month that the mirror covers)
+# and the scaling factors.
+tfe_mirror_splice <- function(own, mirror, overlap) {
+  last_own <- max(own$time)
+  k <- vapply(split(own, own$tech), function(o) {
+    m <- mirror[mirror$tech == o$tech[1] & mirror$time %in% overlap, ]
+    if (!nrow(m) || sum(m$value) <= 0) return(NA_real_)
+    sum(o$value[o$time %in% overlap]) / sum(m$value)
+  }, numeric(1))
+  ext <- mirror[mirror$time > last_own & mirror$tech %in% names(k), , drop = FALSE]
+  ext$value <- ext$value * unname(k[ext$tech])
+  list(rows = ext[!is.na(ext$value), c("tech", "time", "value")], k = k, last_own = last_own)
+}

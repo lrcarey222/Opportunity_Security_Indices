@@ -1,0 +1,190 @@
+"label","spec","p"
+"1 Geopolitical conflict","collected",0.401
+"4a Market access (reciprocity)","collected",0.0055
+"5 Balance of trade","collected",0.705
+"6 Investment leverage","collected",0.1895
+"2 Supply-chain vulnerability","collected",0.962
+"3 Industrial competition","collected",0.023
+"4b Deployment need","collected",0.792
+"1 Geopolitical conflict","stat_aug",0.4605
+"4a Market access (reciprocity)","stat_aug",0.043
+"5 Balance of trade","stat_aug",0.9935
+"6 Investment leverage","stat_aug",0.529
+"2 Supply-chain vulnerability","stat_aug",0.691
+"3 Industrial competition","stat_aug",0.003
+"4b Deployment need","stat_aug",0.9635
+"1 Geopolitical conflict","adcvd",0.8165
+"4a Market access (reciprocity)","adcvd",0.201
+"5 Balance of trade","adcvd",0.403
+"6 Investment leverage","adcvd",0.5245
+"2 Supply-chain vulnerability","adcvd",0.876
+"3 Industrial competition","adcvd",0.194
+"4b Deployment need","adcvd",0.889
+"1 Geopolitical conflict","no_china",0.523
+"4a Market access (reciprocity)","no_china",0.0475
+"5 Balance of trade","no_china",0.814
+"6 Investment leverage","no_china",0.725
+"2 Supply-chain vulnerability","no_china",1
+"3 Industrial competition","no_china",0.013
+"4b Deployment need","no_china",0.9305
+"1 Geopolitical conflict","no_usmca",0.414
+"4a Market access (reciprocity)","no_usmca",0.207
+"5 Balance of trade","no_usmca",0.8745
+"6 Investment leverage","no_usmca",0.7365
+"2 Supply-chain vulnerability","no_usmca",1
+"3 Industrial competition","no_usmca",0.029
+"4b Deployment need","no_usmca",0.9165
+"1 Geopolitical conflict","no_russia",0.5405
+"4a Market access (reciprocity)","no_russia",0.024
+"5 Balance of trade","no_russia",0.862
+"6 Investment leverage","no_russia",0.9405
+"2 Supply-chain vulnerability","no_russia",0.742
+"3 Industrial competition","no_russia",0.011
+"4b Deployment need","no_russia",0.9725
+"1 Geopolitical conflict","unweighted",0.537
+"4a Market access (reciprocity)","unweighted",0.048
+"5 Balance of trade","unweighted",0.395
+"6 Investment leverage","unweighted",0.9715
+"2 Supply-chain vulnerability","unweighted",0.764
+"3 Industrial competition","unweighted",0.011
+"4b Deployment need","unweighted",0.894
+"1 Geopolitical conflict","geo_fp2024",0.5085
+"4a Market access (reciprocity)","geo_fp2024",0.053
+"5 Balance of trade","geo_fp2024",0.9615
+"6 Investment leverage","geo_fp2024",0.8965
+"2 Supply-chain vulnerability","geo_fp2024",0.728
+"3 Industrial competition","geo_fp2024",0.008
+"4b Deployment need","geo_fp2024",0.9785
+"1 Geopolitical conflict","geo_fp2025",0.608
+"4a Market access (reciprocity)","geo_fp2025",0.0275
+"5 Balance of trade","geo_fp2025",0.984
+"6 Investment leverage","geo_fp2025",0.94
+"2 Supply-chain vulnerability","geo_fp2025",0.728
+"3 Industrial competition","geo_fp2025",0.008
+"4b Deployment need","geo_fp2025",0.9785
+"1 Geopolitical conflict","geo_country",0.545
+"4a Market access (reciprocity)","geo_country",0.037
+"5 Balance of trade","geo_country",0.9675
+"6 Investment leverage","geo_country",0.9085
+"2 Supply-chain vulnerability","geo_country",0.728
+"3 Industrial competition","geo_country",0.008
+"4b Deployment need","geo_country",0.9785
+"1 Geopolitical conflict","access_china_mfn",0.274
+"4a Market access (reciprocity)","access_china_mfn",0.0305
+"5 Balance of trade","access_china_mfn",0.6865
+"6 Investment leverage","access_china_mfn",0.6595
+"2 Supply-chain vulnerability","access_china_mfn",0.728
+"3 Industrial competition","access_china_mfn",0.008
+"4b Deployment need","access_china_mfn",0.9785
+"1 Geopolitical conflict","access_manuf",0.288
+"4a Market access (reciprocity)","access_manuf",0.062
+"5 Balance of trade","access_manuf",0.123
+"6 Investment leverage","access_manuf",0.335
+"2 Supply-chain vulnerability","access_manuf",0.728
+"3 Industrial competition","access_manuf",0.008
+"4b Deployment need","access_manuf",0.9785
+"1 Geopolitical conflict","access_simple",0.3065
+"4a Market access (reciprocity)","access_simple",0.3445
+"5 Balance of trade","access_simple",0.059
+"6 Investment leverage","access_simple",0.345
+"2 Supply-chain vulnerability","access_simple",0.728
+"3 Industrial competition","access_simple",0.008
+"4b Deployment need","access_simple",0.9785
+"1 Geopolitical conflict","access_wdi",0.233
+"4a Market access (reciprocity)","access_wdi",0.1845
+"5 Balance of trade","access_wdi",0.108
+"6 Investment leverage","access_wdi",0.3445
+"2 Supply-chain vulnerability","access_wdi",0.728
+"3 Industrial competition","access_wdi",0.008
+"4b Deployment need","access_wdi",0.9785
+"1 Geopolitical conflict","access_mfn",0.284
+"4a Market access (reciprocity)","access_mfn",0.8445
+"5 Balance of trade","access_mfn",0.595
+"6 Investment leverage","access_mfn",0.695
+"2 Supply-chain vulnerability","access_mfn",0.728
+"3 Industrial competition","access_mfn",0.008
+"4b Deployment need","access_mfn",0.9785
+"1 Geopolitical conflict","balance_share",0.507
+"4a Market access (reciprocity)","balance_share",0.043
+"5 Balance of trade","balance_share",0.893
+"6 Investment leverage","balance_share",0.882
+"2 Supply-chain vulnerability","balance_share",0.728
+"3 Industrial competition","balance_share",0.008
+"4b Deployment need","balance_share",0.9785
+"1 Geopolitical conflict","balance_country",0.4915
+"4a Market access (reciprocity)","balance_country",0.048
+"5 Balance of trade","balance_country",0.2385
+"6 Investment leverage","balance_country",0.905
+"2 Supply-chain vulnerability","balance_country",0.728
+"3 Industrial competition","balance_country",0.008
+"4b Deployment need","balance_country",0.9785
+"1 Geopolitical conflict","deal",0.551
+"4a Market access (reciprocity)","deal",0.064
+"5 Balance of trade","deal",0.926
+"6 Investment leverage","deal",0.8525
+"2 Supply-chain vulnerability","deal",0.728
+"3 Industrial competition","deal",0.008
+"4b Deployment need","deal",0.9785
+"1 Geopolitical conflict","pledge_linked",0.524
+"4a Market access (reciprocity)","pledge_linked",0.0505
+"5 Balance of trade","pledge_linked",0.9085
+"6 Investment leverage","pledge_linked",0.8725
+"2 Supply-chain vulnerability","pledge_linked",0.728
+"3 Industrial competition","pledge_linked",0.008
+"4b Deployment need","pledge_linked",0.9785
+"1 Geopolitical conflict","fdi_log",0.6615
+"4a Market access (reciprocity)","fdi_log",0.042
+"5 Balance of trade","fdi_log",0.9085
+"6 Investment leverage","fdi_log",0.9705
+"2 Supply-chain vulnerability","fdi_log",0.728
+"3 Industrial competition","fdi_log",0.008
+"4b Deployment need","fdi_log",0.9785
+"1 Geopolitical conflict","fdi_immediate",0.5145
+"4a Market access (reciprocity)","fdi_immediate",0.0325
+"5 Balance of trade","fdi_immediate",0.911
+"6 Investment leverage","fdi_immediate",0.969
+"2 Supply-chain vulnerability","fdi_immediate",0.728
+"3 Industrial competition","fdi_immediate",0.008
+"4b Deployment need","fdi_immediate",0.9785
+"1 Geopolitical conflict","fdi_asinh",0.709
+"4a Market access (reciprocity)","fdi_asinh",0.033
+"5 Balance of trade","fdi_asinh",0.8825
+"6 Investment leverage","fdi_asinh",0.975
+"2 Supply-chain vulnerability","fdi_asinh",0.728
+"3 Industrial competition","fdi_asinh",0.008
+"4b Deployment need","fdi_asinh",0.9785
+"1 Geopolitical conflict","cmfdi_all",0.5
+"4a Market access (reciprocity)","cmfdi_all",0.0505
+"5 Balance of trade","cmfdi_all",0.926
+"6 Investment leverage","cmfdi_all",0.8815
+"2 Supply-chain vulnerability","cmfdi_all",0.728
+"3 Industrial competition","cmfdi_all",0.008
+"4b Deployment need","cmfdi_all",0.9785
+"1 Geopolitical conflict","cp_engine",0.496
+"4a Market access (reciprocity)","cp_engine",0.0485
+"5 Balance of trade","cp_engine",0.9255
+"6 Investment leverage","cp_engine",0.882
+"2 Supply-chain vulnerability","cp_engine",0.727
+"3 Industrial competition","cp_engine",0.003
+"4b Deployment need","cp_engine",0.998
+"1 Geopolitical conflict","need_2026",0.4995
+"4a Market access (reciprocity)","need_2026",0.0495
+"5 Balance of trade","need_2026",0.924
+"6 Investment leverage","need_2026",0.883
+"2 Supply-chain vulnerability","need_2026",0.609
+"3 Industrial competition","need_2026",0.008
+"4b Deployment need","need_2026",0.8985
+"1 Geopolitical conflict","vuln_china_share",0.4995
+"4a Market access (reciprocity)","vuln_china_share",0.0495
+"5 Balance of trade","vuln_china_share",0.924
+"6 Investment leverage","vuln_china_share",0.883
+"2 Supply-chain vulnerability","vuln_china_share",0.267
+"3 Industrial competition","vuln_china_share",0.008
+"4b Deployment need","vuln_china_share",0.9675
+"1 Geopolitical conflict","deploy_demand",0.4995
+"4a Market access (reciprocity)","deploy_demand",0.0495
+"5 Balance of trade","deploy_demand",0.924
+"6 Investment leverage","deploy_demand",0.883
+"2 Supply-chain vulnerability","deploy_demand",0.728
+"3 Industrial competition","deploy_demand",0.008
+"4b Deployment need","deploy_demand",0.966

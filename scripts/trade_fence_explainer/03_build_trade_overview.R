@@ -232,6 +232,76 @@ s338 <- utils::read.csv(need(file.path(repo_root, cfg$s338_hts_check)), colClass
 add_qc("T14. Section 338 coverage verified", all(toupper(s338$in_hts_note51b3[s338$source == "tracker"]) == "TRUE"),
        "Every code of the tracker's Canada autos basket (591) appears in HTSUS Revision 23 (2026) chapter 99 U.S. note 51(b)(3); note 51(c) limits the Section 232 exemption to heading 9903.03.13 (scripts/trade_fence_explainer/check_s338_hts.py)")
 
+# --- chart 00d: global export growth by technology ----------------------------------------------------------------
+wx_cfg <- cfg$world_exports
+wx_dir <- file.path(raw_dir, "comtrade_world_monthly")
+wx_files <- list.files(wx_dir, pattern = "[.]json$", full.names = TRUE)
+wx_out <- NULL
+if (length(wx_files)) {
+  slug <- stats::setNames(techs, gsub(" ", "_", tolower(techs)))
+  wraw <- do.call(rbind, lapply(wx_files, function(f) {
+    dj <- jsonlite::fromJSON(f)$data
+    if (!NROW(dj)) return(NULL)
+    data.frame(tech = unname(slug[sub("_[0-9]{4}[.]json$", "", basename(f))]), reporter = as.character(dj$reporterCode),
+               time = paste0(substr(dj$period, 1, 4), "-", substr(dj$period, 5, 6)), flow = dj$flowCode, value = dj$primaryValue)
+  }))
+  wraw <- wraw[!is.na(wraw$tech), ]
+  # China stops reporting monthly after December 2024: extend its exports with partners' imports from China, from
+  # importers that report every month from the overlap window to the latest month, scaled on the 12 overlap months.
+  mf <- list.files(wx_dir, pattern = "^china_mirror_.*[.]json$", full.names = TRUE)
+  splice_info <- NULL
+  if (length(mf)) {
+    mir <- do.call(rbind, lapply(mf, function(f) {
+      dj <- jsonlite::fromJSON(f)$data
+      if (!NROW(dj)) return(NULL)
+      data.frame(tech = unname(slug[sub("^china_mirror_(.*)_[0-9]{4}[.]json$", "\\1", basename(f))]), reporter = as.character(dj$reporterCode),
+                 time = paste0(substr(dj$period, 1, 4), "-", substr(dj$period, 5, 6)), value = dj$primaryValue)
+    }))
+    own <- wraw[wraw$reporter == "156" & wraw$flow == "X", c("tech", "time", "value")]
+    own <- stats::aggregate(value ~ tech + time, data = own, FUN = sum)
+    last_own <- max(own$time)
+    overlap <- tfe_month_seq(format(seq(as.Date(paste0(last_own, "-01")), by = "-1 month", length.out = 12)[12], "%Y-%m"), last_own)
+    rm_months <- split(mir$time, mir$reporter)
+    mir_end <- rev(tfe_month_seq(last_own, max(mir$time)))
+    imp_set <- NULL
+    for (t in mir_end) {
+      ok <- names(rm_months)[vapply(rm_months, function(m) all(tfe_month_seq(overlap[1], t) %in% m), logical(1))]
+      base_mir <- sum(mir$value[mir$time %in% overlap]); cov_mir <- sum(mir$value[mir$time %in% overlap & mir$reporter %in% ok]) / base_mir
+      if (cov_mir >= wx_cfg$coverage) { imp_set <- ok; mir_last <- t; break }
+    }
+    msum <- stats::aggregate(value ~ tech + time, data = mir[mir$reporter %in% imp_set & mir$time <= mir_last, ], FUN = sum)
+    sp <- tfe_mirror_splice(own, msum, overlap)
+    wraw <- rbind(wraw, data.frame(tech = sp$rows$tech, reporter = "156", time = sp$rows$time, flow = "X", value = sp$rows$value))
+    splice_info <- list(k = sp$k, last_own = last_own, mirror_last = mir_last, importers = length(imp_set), coverage = cov_mir)
+  }
+  clean_techs <- if (identical(wx_cfg$coverage_basis, "clean")) TFE_CLEAN_TECHS else NULL
+  wi <- tfe_world_index(wraw, wx_cfg$base_month, wx_cfg$coverage, "X", clean_techs)
+  wm <- tfe_world_index(wraw, wx_cfg$base_month, 0.75, "M", clean_techs)
+  wx_out <- wi$series
+  wx_out$index_imports_mirror <- wm$series$index[match(paste(wx_out$tech, wx_out$time), paste(wm$series$tech, wm$series$time))]
+  wx_out$group <- ifelse(wx_out$tech %in% TFE_FUEL_TECHS, "Fuels (oil, gas, coal)", "Clean energy and grid")
+  wx_out$panel_reporters <- length(wi$panel)
+  wx_out$end_month <- wi$end
+  wx_out$china_spliced_from <- if (is.null(splice_info)) NA_character_ else splice_info$last_own
+  wx_out$china_mirror_factor <- if (is.null(splice_info)) NA_real_ else unname(splice_info$k[wx_out$tech])
+  wx_out$china_estimated <- !is.null(splice_info) & wx_out$time > (if (is.null(splice_info)) "9999" else splice_info$last_own)
+  iso <- suppressWarnings(countrycode::countrycode(as.numeric(names(wi$base_weights)), "un", "iso3c", warn = FALSE))
+  iso[names(wi$base_weights) %in% c("251", "699", "757", "579", "842", "380")] <- c(`251` = "FRA", `699` = "IND", `757` = "CHE", `579` = "NOR", `842` = "USA", `380` = "ITA")[names(wi$base_weights)[names(wi$base_weights) %in% c("251", "699", "757", "579", "842", "380")]]
+  wpanel <- data.frame(reporter_code = names(wi$base_weights), iso3 = iso, exports_12m_to_base_usd = as.numeric(wi$base_weights),
+                       share_of_candidates = as.numeric(wi$base_weights) / sum(wi$base_weights), in_panel = names(wi$base_weights) %in% wi$panel)
+  wpanel <- wpanel[order(-wpanel$exports_12m_to_base_usd), ]
+  missing_rep <- setdiff(as.character(unlist(wx_cfg$reporters)), names(wi$base_weights))
+  base_ok <- all(abs(wx_out$index[wx_out$time == wx_cfg$base_month] - 100) < 1e-9)
+  add_qc("T15. World export index (chart 00d)", base_ok && wi$coverage >= wx_cfg$coverage && length(unique(wx_out$tech)) == length(techs),
+         sprintf("Balanced panel of %d reporters with every month %s to %s (%.1f%% of the %d candidates' clean-energy and grid exports in the 12 months to %s); China after %s estimated from %d importers' reports of imports from China (%.0f%% of mirror value), scaled per technology on the 12 months to %s (factors %s); no data from %d listed reporters (%s); index = 100 at %s for all %d technologies",
+                 length(wi$panel), wi$start, wi$end, 100 * wi$coverage, length(wi$base_weights), wx_cfg$base_month,
+                 splice_info$last_own, splice_info$importers, 100 * splice_info$coverage, splice_info$last_own,
+                 paste(sprintf("%s %.2f", names(splice_info$k), splice_info$k), collapse = ", "),
+                 length(missing_rep), paste(utils::head(missing_rep, 12), collapse = " "), wx_cfg$base_month, length(unique(wx_out$tech))))
+} else {
+  message("No Comtrade world monthly files in ", wx_dir, "; chart 00d is skipped (run fetch_comtrade_world.R).")
+}
+
 # --- write -------------------------------------------------------------------------------------------------------------
 wcsv(ov_long, "00a_electro_industrial_trade_overview.csv")
 wcsv(bt, "00a_trade_by_technology.csv")
@@ -241,6 +311,7 @@ wcsv(b00, "00b_trade_rewiring.csv")
 mt2 <- stats::aggregate(value ~ time + group, data = pm[pm$hs6 %in% codes_clean, ], FUN = sum)
 wcsv(mt2[order(mt2$time, mt2$group), ], "00b_monthly_imports.csv")
 wcsv(tl, "00_policy_timeline.csv")
+if (!is.null(wx_out)) { wcsv(wx_out, "00d_world_exports_index.csv"); wcsv(wpanel, "00d_world_exports_panel.csv") }
 wcsv(fvd, "fence_change_vs_diversification.csv")
 wcsv(data.frame(measure = names(fvd_cor), correlation = unname(fvd_cor), n_cells = nrow(fvd)), "fence_change_vs_diversification_correlation.csv")
 # Chart 5 threshold sensitivity: aligned cells at each open-gate line (the audit's sensitivity table).

@@ -1,0 +1,8 @@
+"id","check","pass","detail"
+"R1","Decomposition identity: composition + partner-specific = total change",TRUE,"max abs difference 7.11e-15"
+"R2","Shared-line weights in (0, 1]",TRUE,"range 0.251-1.000"
+"R3","Primary p-values: Monte Carlo s.e. below 0.002",TRUE,"max 0.00158"
+"R4","Verdicts reproduce from p, Holm, sign and stability",TRUE,"21 of 21 match"
+"R5","Every primary test has a p-value and an interval",TRUE,"7 tests"
+"R6","Estimation sample as documented (pairs, policy units, cells)",TRUE,"622 pairs, 29 partners, 21 policy units, 35 cells"
+"R7","China's Section 301 four-year-review steps entered: China's partner-specific 2025-26 premium is positive",TRUE,"tri_2024 13.3; d_tri_stat 1.8; d_comp -2.4; d_spec 4.2; tri_stat 15.0; tri 19.6"
