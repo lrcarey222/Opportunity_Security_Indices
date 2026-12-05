@@ -65,9 +65,10 @@ source_register_raw_patterns <- function(repo_root) {
   unname(pats[!is.na(pats)])
 }
 
-# Names under data/raw that are bookkeeping, not sources.
+# Names under data/raw that are bookkeeping, not sources. `_archive/` holds files moved out of use
+# (each subfolder has a README saying what superseded them), so the check leaves it alone.
 SOURCE_REGISTER_RAW_IGNORE <- c(
-  "README.md", "raw_inputs_resolved.yml", ".gitkeep", "desktop.ini", "Thumbs.db"
+  "README.md", "raw_inputs_resolved.yml", ".gitkeep", "desktop.ini", "Thumbs.db", "_archive"
 )
 
 write_source_register_csv <- function(register, path) {

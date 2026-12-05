@@ -42,5 +42,6 @@ curation gaps, not errors.
 ## Unregistered raw data
 
 The build lists every top-level file or folder in the raw-data folder (`OPSI_RAW_DIR`, else
-`data/raw`) that no row accounts for. Register each one or delete it. `--strict` turns errors and
+`data/raw`) that no row accounts for. Register each one, or move it to `data/raw/_archive/<label>/`
+with a README saying what superseded it (the check skips `_archive`). `--strict` turns errors and
 unregistered entries into a non-zero exit. CI has no raw data, so this check runs only locally.

@@ -61,7 +61,7 @@ if (dir.exists(raw_dir) && length(list.files(raw_dir)) > 0) {
       "\n", length(unregistered), " entr(ies) in ", raw_dir, " have no register row:\n",
       paste0("  - ", unregistered, collapse = "\n"),
       "\nAdd each to config/source_register.yml (or the manifest, if the pipeline reads it),",
-      "\nor delete it if it is a leftover."
+      "\nor move a leftover to data/raw/_archive/<label>/ with a README saying what superseded it."
     )
   } else {
     message("\nEvery entry in ", raw_dir, " is registered.")
