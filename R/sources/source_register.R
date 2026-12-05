@@ -27,7 +27,9 @@ SOURCE_REDISTRIBUTION <- c("open", "cite_only", "internal")
 #   integrated  - read by the pipeline on main (manifest entries, or folder inputs of a main script).
 #   chart_only  - read on main, but only by a chart or memo module.
 #   branch_only - staged only on an unmerged branch (named in `branch`).
-SOURCE_STATUS <- c("integrated", "chart_only", "branch_only")
+#   archived    - kept in the raw-data folder but read by no live code on main: a previous vintage
+#                 kept for comparison, or an input of Legacy Scripts/ only.
+SOURCE_STATUS <- c("integrated", "chart_only", "branch_only", "archived")
 
 source_register_chr <- function(x) {
   if (is.null(x) || length(x) == 0) return(NA_character_)

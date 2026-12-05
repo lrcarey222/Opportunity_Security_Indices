@@ -4,7 +4,9 @@
 # here instead when it is:
 #   - a folder input of a main script (the manifest needs a file path);
 #   - read on main only by a chart or memo module (status: chart_only);
-#   - staged so far only on an unmerged branch (status: branch_only, with `branch`).
+#   - staged so far only on an unmerged branch (status: branch_only, with `branch`);
+#   - kept in the raw-data folder although no live code reads it: a previous vintage, or an input
+#     of Legacy Scripts/ only (status: archived).
 # A chart or memo project with its own <project>/data/sources.csv (Year in Review format) does not
 # need entries here; scripts/03_build_source_register.R merges those files.
 #
@@ -13,7 +15,7 @@
 #   licence, redistribution (open | cite_only | internal), retrieved, published, coverage, units,
 #   frequency, limitations, consumers (list), location (list of repo-relative paths; data/raw/...
 #   paths are what the unregistered-data check matches), status (integrated | chart_only |
-#   branch_only), branch.
+#   branch_only | archived), branch.
 # Leave a field out rather than guess: missing licence and redistribution are reported as gaps.
 #
 # Rebuild docs/source_register.csv: Rscript scripts/03_build_source_register.R
@@ -62,6 +64,17 @@ sources:
       - chart:Investment_index.R
     location:
       - data/raw/CIM_Global_Data_Download_2026_q1
+    status: chart_only
+
+  - source_id: gcim_investment_capacity_workbook
+    name: Clean Investment Monitor, investment and capacity workbook (facility sheet)
+    publisher: Rhodium Group and MIT CEEPR
+    url: https://www.cleaninvestmentmonitor.org/
+    limitations: Read through a hard-coded data/raw path, so manifest discovery cannot see it; the pipeline reads the aggregated file (gcim_investment_capacity) instead.
+    consumers:
+      - chart:battery_manufacturing_capacity.R
+    location:
+      - data/raw/GCIM_Investment_Capacity.xlsx
     status: chart_only
 
   - source_id: yahoo_finance_equities
@@ -219,3 +232,97 @@ sources:
       - data/raw/federal_spending/treasury_te
     status: branch_only
     branch: feat/federal-spending-tracker
+
+  # --- Archived: kept on disk, read by no live code on main ------------------------------------
+
+  - source_id: atlas_hs92_2023_vintage
+    name: Atlas of Economic Complexity HS92 tables, 2023 release (previous vintage)
+    publisher: Growth Lab at Harvard University
+    url: https://atlas.hks.harvard.edu/
+    limitations: Kept as *_2023.csv for comparison when the 2024 release (Dataverse V18) replaced it in the pipeline; about 1.3 GB.
+    location:
+      - data/raw/hs92_country_product_year_4_2023.csv
+      - data/raw/hs92_country_product_year_6_2023.csv
+      - data/raw/hs92_product_year_6_2023.csv
+    status: archived
+
+  - source_id: legacy_environmental_impact_inputs
+    name: US environmental-impact inputs of the legacy index (eGRID 2023, NEI 2022 co-pollutants, 2020 facility-level point emissions, GHG emissions by fossil combustion fuel, clean and fossil NAICS crosswalks)
+    publisher: U.S. Environmental Protection Agency; NAICS crosswalks authored by this project
+    url: https://www.epa.gov/
+    limitations: US only. Read only by the Environmental Impact Indices block of Legacy Scripts/Global Security and Opportunity Indices.R.
+    consumers:
+      - legacy:Global Security and Opportunity Indices.R
+    location:
+      - data/raw/egrid2023_data_metric_rev2.xlsx
+      - data/raw/2022-NEI-Co-pollutant data.xlsx
+      - data/raw/2022-NEI-Co-pollutant-data-onroad.xlsx
+      - data/raw/2020 Facility-Level Data for Point  Emissions (70f61977-e493-46d2-b03d-b62a6e683153).xlsx
+      - data/raw/ghg_ems_fossil_combustion_fuel.csv
+      - data/raw/clean_industry_naics_test.xlsx
+      - data/raw/fossil_industry_naics.xlsx
+    status: archived
+
+  - source_id: bnef_energy_transition_investment_trends_2025
+    name: BloombergNEF, Energy Transition Investment Trends 2025, countries annex
+    publisher: BloombergNEF
+    licence: BloombergNEF subscription terms
+    redistribution: internal
+    published: 2025-06-03
+    consumers:
+      - legacy:Global Security and Opportunity Indices.R
+    location:
+      - data/raw/2025-06-03 - Energy Transition Investment Trends 2025 Countries Annex.xlsx
+    status: archived
+
+  - source_id: bis_debt_service_ratios
+    name: BIS debt service ratios for the private non-financial sector
+    publisher: Bank for International Settlements
+    url: https://data.bis.org/
+    consumers:
+      - legacy:Global Security and Opportunity Indices.R
+    location:
+      - data/raw/bis_debtserviceratio.csv
+    status: archived
+
+  - source_id: wipo_indicator_trends_2025
+    name: WIPO IP statistics, indicator trends 2025 (treated)
+    publisher: World Intellectual Property Organization
+    url: https://www.wipo.int/ipstats/
+    limitations: The live innovation inputs are USPTO patents (uspto_y02_patents) and IEA RD&D.
+    consumers:
+      - legacy:Global Security and Opportunity Indices.R
+    location:
+      - data/raw/wipo_treated_indicator_trends_2025.csv
+    status: archived
+
+  - source_id: bea_us_outbound_fdi_2015_2024
+    name: US direct investment position abroad by country, 2015-2024
+    publisher: U.S. Bureau of Economic Analysis
+    url: https://www.bea.gov/
+    licence: US government work, public domain
+    redistribution: open
+    consumers:
+      - legacy:Global Security and Opportunity Indices.R
+    location:
+      - data/raw/us_outbound_15_24.csv
+    status: archived
+
+  - source_id: harvard_greenplexity
+    name: Greenplexity scrape, green products at HS4 (Growth Lab at Harvard)
+    publisher: Growth Lab at Harvard University
+    consumers:
+      - legacy:Global Security and Opportunity Indices.R
+      - legacy:Trade.R
+    location:
+      - data/raw/greenplexity_scrape_full.csv
+    status: archived
+
+  - source_id: yao_etal_supply_chains
+    name: Yao et al. (Nature) supply-chain supplementary workbook, component demand
+    publisher: Yao et al., Nature
+    consumers:
+      - legacy:Global Security and Opportunity Indices.R
+    location:
+      - data/raw/yao_etal_nature_supplychains.xlsx
+    status: archived

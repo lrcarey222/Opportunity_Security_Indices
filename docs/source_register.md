@@ -19,6 +19,7 @@ The test `tests/testthat/test-source-register.R` fails when the committed CSV is
 | a file the pipeline reads (`file.path(raw_data_path, ...)`) | `config/raw_inputs_manifest.yml` (scripts/01 discovers it; you add the provenance) |
 | a folder a main script reads, or a file only a chart module reads | `config/source_register.yml` |
 | staged only on an unmerged branch | `config/source_register.yml` with `status: branch_only` and `branch:` |
+| kept on disk but read by no live code (a previous vintage, a `Legacy Scripts/` input) | `config/source_register.yml` with `status: archived` |
 | part of a chart or memo project with its own register | `<project>/data/sources.csv` (Year in Review format), merged automatically |
 
 Every source gets one `source_id` across all three. The build stops on duplicates.
@@ -33,7 +34,7 @@ Every source gets one `source_id` across all three. The build stops on duplicate
 | `coverage`, `units`, `frequency`, `limitations` | What the data cover and the caveats a reader needs. |
 | `consumers` | `script:<file>`, `chart:<file>` or `project:<name>`: who reads it. |
 | `location` | Repo-relative paths. `data/raw/...` paths are what the unregistered-data check matches. |
-| `status` | `integrated` (pipeline on main), `chart_only` (read on main by chart or memo code only) or `branch_only`. |
+| `status` | `integrated` (pipeline on main), `chart_only` (read on main by chart or memo code only), `branch_only` or `archived` (kept, but no live code reads it). |
 
 Leave a field out rather than guess. The build reports missing licence, redistribution and URL as
 curation gaps, not errors.
