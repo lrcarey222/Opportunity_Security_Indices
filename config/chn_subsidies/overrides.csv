@@ -1,4 +1,8 @@
 match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+BYD,Electric Vehicles|Assembly:0.6;Batteries|Assembly:0.4,,mixed_mfg,,,,,,,BYD split between vehicle assembly and batteries (indicative)
+Tongwei,Solar|Refining:0.5;Solar|Components:0.5,,none,,,,,,,Tongwei polysilicon and solar cells
+TCL Zhonghuan|Zhonghuan,Solar|Refining,,none,,,,,,,Solar wafers
+Ganfeng|Tianqi,Batteries|Refining,,none,,,,,,,Lithium refining: outside the CEEPR battery scope
 Carbon Emission Reduction,Solar|Deployment:0.4;Wind|Deployment:0.4;Electric Grid|Deployment:0.2,,,,,,,,,"PBOC facility for clean energy, efficiency and emission-reduction lending; split indicative"
 clearance of renewable,Solar|Deployment:0.5;Wind|Deployment:0.5,,,,,,,,,Renewable subsidy arrears cleared in 2022 (wind and solar feed-in claims)
 CEXIM green credit,Solar|Deployment:0.3;Wind|Deployment:0.3;Electric Grid|Deployment:0.2;Batteries|Assembly:0.2,,none,,,,,,,CEXIM green credit stock across clean energy and manufacturing; split indicative

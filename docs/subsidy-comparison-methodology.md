@@ -61,11 +61,11 @@ the ledgers already hold them.
 | France | 0.083% | 0.126% | 0.026% | 0.090% | 0.000% | 0.000% | 0.000% | 0.325% | **0.325%** |
 | United States incl. subnational | 0.041% | 0.097% | 0.110% | 0.050% | 0.006% | 0.002% | 0.018% | 0.324% | **0.305%** |
 | United States | 0.041% | 0.088% | 0.106% | 0.048% | 0.006% | 0.002% | 0.013% | 0.305% | **0.290%** |
+| China incl. subnational | 0.000% | 0.069% | 0.034% | 0.151% | 0.002% | 0.013% | 0.011% | 0.281% | **0.257%** |
 | Indonesia | 0.000% | 0.178% | 0.049% | 0.007% | 0.017% | 0.000% | 0.005% | 0.257% | **0.251%** |
-| China incl. subnational | 0.000% | 0.062% | 0.015% | 0.151% | 0.002% | 0.013% | 0.011% | 0.255% | **0.231%** |
+| China | 0.000% | 0.042% | 0.019% | 0.149% | 0.002% | 0.012% | 0.010% | 0.235% | **0.212%** |
 | Canada | 0.058% | 0.053% | 0.041% | 0.040% | 0.019% | 0.000% | 0.044% | 0.254% | **0.211%** |
 | South Africa | 0.000% | 0.000% | 0.015% | 0.011% | 0.180% | 0.414% | 0.622% | 1.241% | **0.206%** |
-| China | 0.000% | 0.041% | 0.008% | 0.149% | 0.002% | 0.012% | 0.010% | 0.222% | **0.200%** |
 | Japan | 0.084% | 0.046% | 0.000% | 0.068% | 0.000% | 0.000% | 0.001% | 0.198% | **0.197%** |
 | Korea | 0.035% | 0.007% | 0.002% | 0.101% | 0.000% | 0.000% | 0.000% | 0.145% | **0.145%** |
 | Argentina | 0.024% | 0.043% | 0.074% | 0.001% | 0.000% | 0.000% | 0.246% | 0.387% | **0.141%** |
@@ -87,11 +87,11 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 | France | 0.016% | 0.035% | 0.153% | 0.122% |
 | United States incl. subnational | 0.004% (0.016%) | 0.023% (0.027%) | 0.208% (0.209%) | 0.070% (0.072%) |
 | United States | 0.004% (0.011%) | 0.013% (0.017%) | 0.204% (0.205%) | 0.070% (0.072%) |
+| China incl. subnational | 0.007% (0.013%) | 0.040% | 0.210% (0.215%) | 0.000% (0.013%) |
 | Indonesia | 0.012% (0.015%) | 0.018% | 0.034% (0.036%) | 0.187% |
-| China incl. subnational | 0.002% (0.008%) | 0.018% | 0.210% (0.215%) | 0.000% (0.013%) |
+| China | 0.003% (0.008%) | 0.009% | 0.200% (0.205%) | 0.000% (0.012%) |
 | Canada | 0.020% | 0.018% | 0.109% (0.153%) | 0.063% |
 | South Africa | 0.000% | 0.000% | 0.206% (0.827%) | 0.000% (0.414%) |
-| China | 0.000% (0.005%) | 0.000% | 0.200% (0.205%) | 0.000% (0.012%) |
 | Japan | 0.002% | 0.030% | 0.071% (0.072%) | 0.094% |
 | Korea | 0.001% | 0.002% | 0.108% | 0.035% |
 | Argentina | 0.016% (0.037%) | 0.000% | 0.058% (0.282%) | 0.068% |
@@ -136,13 +136,14 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 - **European Union:** EU budget, EU funds and the EIB Group, as a share of EU-27 GDP; RRF energy spending in Germany,
   France and Italy is in their ledgers (recorded, not counted here), the other 24 member states' RRF energy spending is
   in the EU bar, so the EU and member-state bars add up. Uses its own Horizon rows, not the IEA European Commission series.
-- **China:** central government only; NEV purchase subsidies, the purchase-tax exemption and the trade-in dominate (deployment);
-  central support to midstream manufacturing is nil. Provincial programmes and firm-reported grants (a partial 0.02% of GDP)
-  are a sensitivity; CEEPR's USD 119.7bn China manufacturing figure rests on local equity and grants outside this scope.
+- **China:** central government only; NEV purchase subsidies, the purchase-tax exemption and the trade-in dominate (deployment).
+  Manufacturers' central support runs through the central 60% of corporate-tax preferences (15% high-tech rate, R&D
+  deduction), the VAT additional deduction and below-market equity in central SOEs (Changan, Dongfeng): midstream 0.009%.
 - **China incl. subnational:** adds provincial and local support from a separate `chn_sub` ledger: grants reported by 42 listed
-  manufacturers (all levels of government), local equity at a below-market element and local programmes; 0.231% of GDP
-  net, with midstream manufacturing at 0.018%. Still well below CEEPR (USD 17.8bn vs 119.7bn on the manufacturing
-  overlap) because SOE-carmaker equity shortfalls, high-tech tax rates and unlisted firms are not estimated.
+  manufacturers (all levels of government), the local 40% of their corporate-tax preferences and half of the VAT deduction,
+  below-market equity in local SOE carmakers and CALB, local equity at a below-market element and local programmes:
+  0.257% of GDP net, midstream 0.040%. CEEPR overlap USD 40.2bn vs 119.7bn (CEEPR's wider equity measure, undisclosed VAT
+  deductions, unlisted firms and wind explain most of the rest).
 - **United States incl. subnational:** adds state and local support from a `usa_sub` ledger (megadeal packages at award value,
   state tax expenditures incl. fossil severance incentives, Texas Chapter 313, state-funded EV rebates; federal pass-through
   and ratepayer-funded programmes excluded): 0.305% of GDP net, midstream 0.023% (federal only 0.013%).

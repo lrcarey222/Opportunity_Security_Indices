@@ -71,3 +71,28 @@ loan-cost gaps, and extrapolation to unlisted firms. Wind is the largest relativ
 **Gaps.** SOE-carmaker equity shortfall not estimated; uncovered firms (SVOLT, REPT, Farasis, Hithium, Envision, Changan,
 BAIC, Dongfeng, Leapmotor); local equity only illustrative (CATL's local joint ventures, CALB's other bases); no
 published outturn for local NEV vouchers, charging, distributed PV, storage or hydrogen programmes.
+
+## Tax breaks for manufacturers and state-owned equity (2026-12-05)
+
+Both China ledgers now carry the two largest manufacturing channels CEEPR counts (`tax_equity_summary.md`):
+
+- **Corporate income tax preferences** of the 42 listed firms, from each firm's income-tax reconciliation: the 15%
+  high-tech rate (estimated at 10% of adjusted profit where the note starts at the parent's 15% rate) and the R&D
+  additional deduction, capped at 25% of profit and nil in loss years (NIO and XPeng are nil), at each firm's
+  EV / battery / solar share. CNY 128.3bn over 2018-2025, split by revenue sharing: 60% central, 40% local. 57 firm-year
+  pairs (CNY 6.4bn) are estimates for missing reports.
+- **VAT 5% additional deduction** (2023-27, advanced manufacturers) where firms disclose it: CNY 6.5bn, split 50/50. The
+  2022 excess-VAT-credit refunds are timing (memo only, not counted).
+- **Below-market equity in state-owned manufacturers** (CEEPR's largest China component), shortfall = (10% cost of
+  equity x average parent equity - attributable profit) x state share x NEV / battery share, losses counted as forgone
+  return: CNY 53.6bn. Central SOEs (Changan, Dongfeng 2018-24, COSCO's stake in SAIC) to the central ledger; local SOEs
+  (SAIC, GAC, BAIC BluePark, JAC, CALB 2022-25) to the subnational ledger. Sensitivity: 8% cost of equity CNY 42.8bn, 12%
+  CNY 65.0bn; losses floored at zero CNY 36.6bn.
+
+**Results.** China (central) **0.235% of GDP, 0.212% net**, midstream 0.009% net; China incl. subnational **0.281%,
+0.257% net**, midstream **0.040%** (above France's 0.035%). CEEPR overlap (2018-2025, 2024 USD): central USD 9.7bn;
+including subnational USD 40.2bn vs CEEPR's 119.7bn (batteries 19.1 vs 31.6, EVs 18.2 vs 70.3, wind 1.8 vs 14.0, rare
+earths 1.1 vs 3.9). The remaining gap: CEEPR's equity measure (returns on capital against a global sector benchmark, USD
+45.7bn for EVs against 7.1bn here), the VAT deduction for firms that do not disclose it (CATL, BYD, Tongwei, EVE, Gotion,
+JA, Trina, SAIC, GAC), unlisted firms and SOEs (FAW, BAIC Motor, Chery before 2024, rare-earth and wind SOEs), and wind
+(still the largest relative gap).
