@@ -1,0 +1,47 @@
+{
+  "id": "03B_abundance_geography",
+  "family": "03_abundance",
+  "title": "The US pairs abundant electricity with the cheapest industrial power among major peers",
+  "subtitle": "Generation per person vs industrial electricity price at market exchange rates, latest common year (2024)",
+  "notes": [
+    "Note: Bubble area = manufacturing value added (current USD, latest year to 2024); colour = electricity share of total final consumption. Prices are not identically defined: US and Korea average revenue per kWh; EU Eurostat band ID (2-20 GWh/yr) excl. VAT; Japan METI fiscal-year average incl. renewable surcharge. Grey = no comparable data, not zero."
+  ],
+  "source": "Sources: Ember Yearly Electricity Data (Dec 2026 release, CC BY 4.0); IEA World Energy Balances Highlights 2026 (free data, via IEA data browser); EIA (Electric Power Annual table 2.4; avgprice_annual); Eurostat nrg_pc_205 band ID excl. VAT; METI/ANRE 'Japan's Energy 2025' fig. 3-1 (fiscal years); KEPCO via KPX EPSIS; World Bank WDI (population, MVA, FX).",
+  "files": {
+    "white": {
+      "png": "figures/03_abundance/white/03B_abundance_geography.png",
+      "svg": "figures/03_abundance/white/03B_abundance_geography.svg",
+      "pdf": "figures/03_abundance/white/03B_abundance_geography.pdf"
+    },
+    "blue": {
+      "png": "figures/03_abundance/blue/03B_abundance_geography.png",
+      "svg": "figures/03_abundance/blue/03B_abundance_geography.svg"
+    },
+    "data": "figures/03_abundance/data/03B_abundance_geography.csv"
+  },
+  "height_in": {
+    "white": 8.9333,
+    "blue": 8.9333
+  },
+  "rendered": "2026-12-02 19:10",
+  "measures": "Cross-country bubble scatter: electricity availability (generation per person) vs industrial affordability, with manufacturing scale and electrification.",
+  "finding": "In 2024 the US combined the highest generation per person among economies with comparable industrial price data (12.9 MWh) with the cheapest industrial power ($81/MWh), against Korea $123, Japan $173 (FY) and the EU $181 (band ID, excl. VAT); China and India lack comparable official industrial price series.",
+  "coverage": "US, EU-27, Japan, Korea plotted; China, India, Australia, Canada, Brazil, UK, Mexico, Indonesia, Vietnam on the availability axis only; 2024",
+  "vintage": "Ember release of 1 Dec 2026; IEA highlights Oct 2026 edition; WDI API Nov 2026; Eurostat Oct 2026; EIA EPA Oct 2026; METI Apr 2026; EPSIS retrieved 2 Dec 2026",
+  "publication": true,
+  "recommended": false,
+  "variant_of": null,
+  "caveats": [
+    "Only four economies have comparable official industrial price series; China and India cannot be placed.",
+    "Market-FX levels swing with exchange rates (yen, won).",
+    "Generation per person reflects climate, income and industrial structure, not only abundance."
+  ],
+  "why_it_matters": "Abundance and affordability are distinct; the chart shows where they coincide.",
+  "event_link": "BAAJA framed around US affordability; the US is already the cheapest of the four on industrial power.",
+  "question_2027": "Will US industrial prices stay below peers as load growth tightens supply?",
+  "data_quality": "medium (price definitions differ; four economies)",
+  "originality": "medium-high",
+  "suitability": "medium: honest but sparse",
+  "headline": "The US pairs abundant electricity with the cheapest industrial power among major peers",
+  "subhead": "Generation per person vs industrial electricity price, 2024"
+}

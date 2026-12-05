@@ -1,0 +1,40 @@
+{
+  "id": "04C_partnership_matrix_analytical",
+  "family": "04_trade",
+  "title": "Partnership matrices: what is being implemented, and by technology",
+  "subtitle": "Bilateral 2026 agreements by pair; same encoding as Chart 4C",
+  "notes": [
+    "Note: Technology panels count an agreement in every technology it covers. Grid is not shown as a panel: it has two agreements (JBIC's loan for India's Khavda HVDC line; the EU-Egypt grid package), both bilateral finance deals."
+  ],
+  "source": "Sources: NEIS 2026 agreements database (77 records verified against government, institution or company sources, Nov-Dec 2026), built on the NEIS partnership-agreements layer; World Bank WDI (manufacturing value added).",
+  "files": {
+    "white": {
+      "png": "figures/04_trade/white/04C_partnership_matrix_analytical.png",
+      "svg": "figures/04_trade/white/04C_partnership_matrix_analytical.svg",
+      "pdf": "figures/04_trade/white/04C_partnership_matrix_analytical.pdf"
+    },
+    "blue": {
+      "png": "figures/04_trade/blue/04C_partnership_matrix_analytical.png",
+      "svg": "figures/04_trade/blue/04C_partnership_matrix_analytical.svg"
+    },
+    "data": "figures/04_trade/data/04C_partnership_matrix_analytical.csv"
+  },
+  "height_in": {
+    "white": 18.6255,
+    "blue": 18.6255
+  },
+  "rendered": "2026-12-02 19:04",
+  "event_link": "The 2026 trade war (IEEPA tariffs struck down in Feb, Section 122/301 replacements) and China's rare-earth export controls pushed governments toward minerals frameworks, investment packages and managed-trade deals rather than conventional FTAs.",
+  "data_quality": "Medium: every 2026 record cites a primary or authoritative source, but the database is a curated census, not a complete enumeration; China-led and South-South agreements are under-captured.",
+  "vintage": "Agreements verified 2026-11-06 (NEIS layer) and 2026-12-02 (web checks); WDI MVA latest year per country (mostly 2023-2024).",
+  "measures": "Matrix variants: implementation only and per technology.",
+  "finding": "Implementation is concentrated in a few pairs (US-Japan, US-Australia, US-Korea, Japan-Australia) and in managed-trade deals with China; nuclear and batteries are mostly signed-not-implemented.",
+  "coverage": "Top actors per panel",
+  "caveats": [
+    "Grid and batteries are sparse"
+  ],
+  "publication": false,
+  "variant_of": "04C_partnership_matrix",
+  "originality": "Medium",
+  "suitability": "Low (long analytical card)"
+}

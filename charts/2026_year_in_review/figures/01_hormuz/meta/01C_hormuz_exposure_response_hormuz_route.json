@@ -1,0 +1,47 @@
+{
+  "id": "01C_hormuz_exposure_response_hormuz_route",
+  "family": "01_hormuz",
+  "title": "Direct exposure to Gulf supply does not predict the EV response either",
+  "subtitle": "Hormuz-route exposure (2024) vs acceleration in EV share of new car sales (Mar-Aug 2026 vs Sep 2025-Feb 2026, each vs a year earlier). Bubble = 2025 car sales. Rank correlation -0.06 (n = 25)",
+  "notes": [
+    "Note: Hormuz-route exposure = share of oil and gas consumption met by net imports, times the share of crude, oil-product and LNG imports (by value, UN Comtrade 2024) declared as from Saudi Arabia, Iraq, Kuwait, Qatar, UAE, Iran and Bahrain. Misses indirect exposure via products refined in Asia from Gulf crude (e.g. Australia) and relabelled Iranian crude (China).",
+    "Correlation is not causation: model launches, subsidies, income and Chinese brand entry differ across markets."
+  ],
+  "source": "Sources: NEIS analysis of Ember Monthly EV Sales; Energy Institute Statistical Review via Our World in Data; UN Comtrade.",
+  "files": {
+    "white": {
+      "png": "figures/01_hormuz/white/01C_hormuz_exposure_response_hormuz_route.png",
+      "svg": "figures/01_hormuz/white/01C_hormuz_exposure_response_hormuz_route.svg",
+      "pdf": "figures/01_hormuz/white/01C_hormuz_exposure_response_hormuz_route.pdf"
+    },
+    "blue": {
+      "png": "figures/01_hormuz/blue/01C_hormuz_exposure_response_hormuz_route.png",
+      "svg": "figures/01_hormuz/blue/01C_hormuz_exposure_response_hormuz_route.svg"
+    },
+    "data": "figures/01_hormuz/data/01C_hormuz_exposure_response_hormuz_route.csv"
+  },
+  "height_in": {
+    "white": 7.6597,
+    "blue": 7.6597
+  },
+  "rendered": "2026-12-02 18:51",
+  "measures": "Whether more energy-import-exposed economies saw a stronger EV response.",
+  "finding": "No meaningful relationship: Spearman -0.06, Pearson -0.02 (n = 25). Across 4 exposure definitions x 5 response measures, unweighted Spearman correlations range -0.07 to 0.22 (sensitivity_correlations.csv). Brazil and Colombia (net oil exporters) accelerated as much as Japan and Korea.",
+  "coverage": "25 economies",
+  "vintage": "Retrieved 2026-12-02",
+  "caveats": [
+    "Small n; one cross-section; acceleration measured over six months only.",
+    "Exposure is pre-crisis structural exposure, not realised retail price pass-through (fuel subsidies and price caps in several Asian markets blunted retail changes)."
+  ],
+  "publication": false,
+  "recommended": false,
+  "variant_of": "01C_hormuz_exposure_response",
+  "why_it_matters": "The article hypothesis predicts a positive slope; the data do not show one.",
+  "event_link": "Exposure to Gulf oil and gas is the transmission channel of the Hormuz shock.",
+  "question_2027": "Does retail fuel price pass-through (not import exposure) explain which markets switched?",
+  "data_quality": "Medium: exposure measures are approximations; EV data high.",
+  "originality": "High",
+  "suitability": "Medium: a null result, best as supporting chart.",
+  "headline": "Direct exposure to Gulf supply does not predict the EV response either",
+  "subhead": "Pre-crisis import exposure vs post-crisis EV acceleration"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "02C_ai_country_race",
+  "family": "02_ai",
+  "title": "Korea's chip boom, China's power growth: the AI build-out differs by economy",
+  "subtitle": "Three comparable indicators by economy, quarterly, index 2022 = 100 (log scale)",
+  "notes": [
+    "Note: Tech stocks = Nasdaq ICB Technology index in USD, price return. Chip-equipment sales = SEMI billings for equipment installed in the economy (US = North America; EU = Europe region), trailing four quarters, to 2026Q2. Electricity demand = Ember, trailing 12 months."
+  ],
+  "source": "Sources: Nasdaq Global Indexes (ICB Technology indices, USD); SEMI WWSEMS via SEAJ (equipment billings by region); Ember monthly electricity data.",
+  "files": {
+    "white": {
+      "png": "figures/02_ai/white/02C_ai_country_race.png",
+      "svg": "figures/02_ai/white/02C_ai_country_race.svg",
+      "pdf": "figures/02_ai/white/02C_ai_country_race.pdf"
+    },
+    "blue": {
+      "png": "figures/02_ai/blue/02C_ai_country_race.png",
+      "svg": "figures/02_ai/blue/02C_ai_country_race.svg"
+    },
+    "data": "figures/02_ai/data/02C_ai_country_race.csv"
+  },
+  "height_in": {
+    "white": 9.2594,
+    "blue": 9.2594
+  },
+  "rendered": "2026-12-02 19:00",
+  "measures": "Comparable country indicators of the AI build-out: technology equities, chip-equipment installed in-country, electricity demand.",
+  "finding": "Latest vs 2022 = 100. Tech stocks: Korea 584, Japan 220, US 286, China 103, Europe 191. Chip equipment installed: Korea 140, North America 114, Japan 111, China 179, Europe 55. Electricity demand: China 123, US 107, Korea 100, EU 101, Japan 97.",
+  "coverage": "US, China, Japan, South Korea, EU/Europe; 2022Q1-2026Q3 (chip equipment to 2026Q2)",
+  "vintage": "Retrieved 02 Dec 2026; equities to 2026-12-02; SEC 10-Q filings to Sep 2026 quarter; Census VIP to Oct 2026 (p); SEMI to 2026Q2; EIA-861M to Sep 2026; EIA-860M Oct 2026.",
+  "caveats": [
+    "Tech stocks: Nasdaq Global ICB Technology indices in USD (price return); same methodology in every country, so currency moves are included.",
+    "Chip equipment: SEMI billings by location of installation (where fabs are built), not by company nationality; 'US' = North America; 'EU' = SEMI Europe region.",
+    "Electricity demand: Ember (generation + net imports), trailing 12 months; EU-27.",
+    "No comparable cross-country data on AI/data-centre investment or data-centre electricity for Japan and Korea; not forced."
+  ],
+  "publication": true,
+  "recommended": false,
+  "variant_of": null,
+  "data_quality": "medium-high: comparable definitions, but regions differ slightly (North America, Europe)",
+  "originality": "high: location-based chip-equipment billings distinguish where fabs are built from who owns them",
+  "suitability": "medium-high",
+  "question_2027": "Does Korea's and Taiwan's equipment surge translate into electricity demand growth in 2027, and does China's equipment spending fall under export controls?"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "05G_portfolio_similarity",
+  "family": "05_industrial_policy",
+  "title": "Most major economies rank their technologies alike; Japan and Italy are the outliers",
+  "subtitle": "Similarity of countries' relative policy priorities across seven clean technologies (1 = same ranking of technologies, -1 = opposite)",
+  "notes": [
+    "Note: Each country's strength profile across batteries, solar, grid, nuclear, wind, EVs and hydrogen is centred on its own mean, so similarity compares relative priorities, not overall strength (centred cosine = Pearson correlation). Ordered by average-linkage clustering. Mean pairwise similarity 0.47; uncentred cosine 0.86 (inflated because every country scores above zero almost everywhere); stage-level (42 cells) 0.37.",
+    "Descriptive similarity is not evidence of wasteful duplication: countries can rationally pursue the same technology for security, jobs or climate reasons."
+  ],
+  "source": "Source: NEIS Industrial Policy Strength module (methodology 0.9.0); NEIS analysis.",
+  "files": {
+    "white": {
+      "png": "figures/05_industrial_policy/white/05G_portfolio_similarity.png",
+      "svg": "figures/05_industrial_policy/white/05G_portfolio_similarity.svg",
+      "pdf": "figures/05_industrial_policy/white/05G_portfolio_similarity.pdf"
+    },
+    "blue": {
+      "png": "figures/05_industrial_policy/blue/05G_portfolio_similarity.png",
+      "svg": "figures/05_industrial_policy/blue/05G_portfolio_similarity.svg"
+    },
+    "data": "figures/05_industrial_policy/data/05G_portfolio_similarity.csv"
+  },
+  "height_in": {
+    "white": 8.2979,
+    "blue": 8.2979
+  },
+  "rendered": "2026-12-02 19:03",
+  "measures": "Pairwise similarity of centred technology strength profiles (11 major economies).",
+  "finding": "Most similar pairs: Canada-Korea 0.92, Canada-UK 0.92, Australia-Germany 0.89. Least similar: Canada-Italy -0.02, Italy-Japan -0.13, UK-Italy -0.22. Lowest average similarity to the other ten: Japan 0.30, Italy 0.37. Mean off-diagonal 0.47 (all 19 countries).",
+  "coverage": "11 economies (analytical: 19) x 7 clean technologies",
+  "vintage": "IPS 0.9.0 (2026-11-30)",
+  "caveats": [
+    "Seven-element profiles: similarity values are noisy.",
+    "Record depth differs by country.",
+    "Similarity is descriptive, not duplication."
+  ],
+  "publication": true,
+  "recommended": false,
+  "variant_of": null,
+  "event_link": "Moment 5: do the 2026 strategies chase the same sectors?",
+  "question_2027": "Will 2027 strategies converge further on batteries and EVs, or differentiate (nuclear, grid)?",
+  "data_quality": "medium",
+  "originality": "high",
+  "headline": "Most major economies rank their technologies alike; Japan and Italy are the outliers"
+}

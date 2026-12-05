@@ -1,0 +1,46 @@
+{
+  "id": "03D_elec_gas_ratio",
+  "family": "03_abundance",
+  "title": "Gas, not electricity, still sets the terms of industrial electrification",
+  "subtitle": "Industrial electricity price per kWh relative to industrial gas, and the share of industrial energy met by electricity",
+  "notes": [
+    "Note: Ratios per kWh of energy (gas on gross calorific value). US: EIA industrial electricity / EIA industrial gas delivered by utilities (excludes cheaper direct purchases, so the US ratio is understated). EU: Eurostat band ID electricity / band I3 gas, both excl. VAT. Below ~3.3 a COP-3 heat pump beats a gas boiler on running cost; motors and EVs compete at far higher ratios. Japan, Korea, China, India: no comparable industrial gas price series."
+  ],
+  "source": "Sources: EIA; Eurostat nrg_pc_205, nrg_pc_203; IEA World Energy Balances Highlights 2026 (free data, via IEA data browser).",
+  "files": {
+    "white": {
+      "png": "figures/03_abundance/white/03D_elec_gas_ratio.png",
+      "svg": "figures/03_abundance/white/03D_elec_gas_ratio.svg",
+      "pdf": "figures/03_abundance/white/03D_elec_gas_ratio.pdf"
+    },
+    "blue": {
+      "png": "figures/03_abundance/blue/03D_elec_gas_ratio.png",
+      "svg": "figures/03_abundance/blue/03D_elec_gas_ratio.svg"
+    },
+    "data": "figures/03_abundance/data/03D_elec_gas_ratio.csv"
+  },
+  "height_in": {
+    "white": 8.99,
+    "blue": 8.99
+  },
+  "rendered": "2026-12-02 19:12",
+  "measures": "Industrial electricity-to-gas price ratio over time (US, EU) and against industrial electrification across EU members and the US.",
+  "finding": "Industrial electricity cost 5.2x gas per kWh in the US and 2.6x in the EU in 2025 (US 5.3x, EU 3.2x in 2019). Across the EU members and the US, a lower 2022-24 ratio goes with a higher industrial electricity share (Spearman -0.33; -0.17 for total final consumption).",
+  "coverage": "US and EU 2008-2025; EU-27 members 2022-24",
+  "vintage": "Ember release of 1 Dec 2026; IEA highlights Oct 2026 edition; WDI API Nov 2026; Eurostat Oct 2026; EIA EPA Oct 2026; METI Apr 2026; EPSIS retrieved 2 Dec 2026",
+  "publication": true,
+  "recommended": false,
+  "variant_of": null,
+  "caveats": [
+    "US gas price covers only LDC-delivered gas.",
+    "Cross-section dominated by Europe; correlation is not causation (hydro-rich Nordics have both cheap power and electrified industry)."
+  ],
+  "why_it_matters": "Relative energy prices decide whether process heat electrifies.",
+  "event_link": "Hormuz and gas shocks raised gas more than power in 2022, then reversed.",
+  "question_2027": "Does the post-2023 fall in gas prices re-widen the ratio and stall industrial electrification in Europe?",
+  "data_quality": "medium",
+  "originality": "medium-high",
+  "suitability": "high",
+  "headline": "Gas, not electricity, still sets the terms of industrial electrification",
+  "subhead": "Industrial electricity-to-gas price ratio and industrial electrification"
+}

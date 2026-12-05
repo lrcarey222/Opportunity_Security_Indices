@@ -1,0 +1,41 @@
+{
+  "id": "03A_electricity_divergence_analytical",
+  "family": "03_abundance",
+  "title": "Consumption, industrial electrification and price levels behind the divergence",
+  "subtitle": "Analytical companion to Chart 3A: alternative availability, electrification and affordability measures",
+  "notes": [
+    "Note: Panel B: IEA industry sector (excl. non-energy use and energy-industry own use). Price levels are not like-for-like: US/Korea average revenue per kWh; EU band ID excl. VAT; Japan fiscal-year average incl. renewable surcharge. PPP = WDI GDP PPP conversion factor."
+  ],
+  "source": "Sources: Ember Yearly Electricity Data (Dec 2026 release, CC BY 4.0); IEA World Energy Balances Highlights 2026 (free data, via IEA data browser); EIA (Electric Power Annual table 2.4; avgprice_annual); Eurostat nrg_pc_205 band ID excl. VAT; METI/ANRE 'Japan's Energy 2025' fig. 3-1 (fiscal years); KEPCO via KPX EPSIS; World Bank WDI (FX, PPP).",
+  "files": {
+    "white": {
+      "png": "figures/03_abundance/white/03A_electricity_divergence_analytical.png",
+      "svg": "figures/03_abundance/white/03A_electricity_divergence_analytical.svg",
+      "pdf": "figures/03_abundance/white/03A_electricity_divergence_analytical.pdf"
+    },
+    "blue": {
+      "png": "figures/03_abundance/blue/03A_electricity_divergence_analytical.png",
+      "svg": "figures/03_abundance/blue/03A_electricity_divergence_analytical.svg"
+    },
+    "data": "figures/03_abundance/data/03A_electricity_divergence_analytical.csv"
+  },
+  "height_in": {
+    "white": 11.9637,
+    "blue": 11.9637
+  },
+  "rendered": "2026-12-02 19:13",
+  "measures": "Demand per person, industrial electricity share and industrial price levels (market FX and PPP).",
+  "finding": "Industrial electricity shares: US 26%, China 35%, EU 33%, Japan 37%, Korea 47%, India 19%, Australia 31%, Canada 35% (latest). At market FX the US paid $81/MWh in 2024 vs EU $181, Japan $173, Korea $123.",
+  "coverage": "As 3A",
+  "vintage": "Ember release of 1 Dec 2026; IEA highlights Oct 2026 edition; WDI API Nov 2026; Eurostat Oct 2026; EIA EPA Oct 2026; METI Apr 2026; EPSIS retrieved 2 Dec 2026",
+  "publication": false,
+  "recommended": false,
+  "variant_of": "03A_electricity_divergence",
+  "caveats": [
+    "PPP conversion uses the whole-economy GDP PPP, not an energy-specific PPP.",
+    "Japan FY2024 = Apr 2024-Mar 2025."
+  ],
+  "data_quality": "medium",
+  "originality": "medium",
+  "suitability": "analytical (dense)"
+}

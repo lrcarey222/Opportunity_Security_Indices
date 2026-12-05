@@ -1,0 +1,187 @@
+"by","key","status","n","total","n_implementing","share_implementing"
+"country","USA","announced",8,47,12,0.25531914893617
+"country","USA","negotiation",2,47,12,0.25531914893617
+"country","USA","signed",25,47,12,0.25531914893617
+"country","USA","implementation",9,47,12,0.25531914893617
+"country","USA","operational",3,47,12,0.25531914893617
+"country","JPN","announced",7,23,7,0.304347826086957
+"country","JPN","negotiation",1,23,7,0.304347826086957
+"country","JPN","signed",8,23,7,0.304347826086957
+"country","JPN","implementation",3,23,7,0.304347826086957
+"country","JPN","operational",4,23,7,0.304347826086957
+"country","EU","announced",4,17,5,0.294117647058824
+"country","EU","negotiation",1,17,5,0.294117647058824
+"country","EU","signed",7,17,5,0.294117647058824
+"country","EU","implementation",5,17,5,0.294117647058824
+"country","AUS","announced",3,15,6,0.4
+"country","AUS","signed",6,15,6,0.4
+"country","AUS","implementation",3,15,6,0.4
+"country","AUS","operational",3,15,6,0.4
+"country","IND","announced",3,14,3,0.214285714285714
+"country","IND","negotiation",1,14,3,0.214285714285714
+"country","IND","signed",7,14,3,0.214285714285714
+"country","IND","implementation",2,14,3,0.214285714285714
+"country","IND","operational",1,14,3,0.214285714285714
+"country","GBR","announced",1,9,3,0.333333333333333
+"country","GBR","signed",5,9,3,0.333333333333333
+"country","GBR","implementation",3,9,3,0.333333333333333
+"country","KOR","announced",1,9,3,0.333333333333333
+"country","KOR","signed",5,9,3,0.333333333333333
+"country","KOR","implementation",3,9,3,0.333333333333333
+"country","CAN","announced",1,7,3,0.428571428571429
+"country","CAN","signed",3,7,3,0.428571428571429
+"country","CAN","implementation",3,7,3,0.428571428571429
+"country","CHN","announced",1,6,4,0.666666666666667
+"country","CHN","signed",1,6,4,0.666666666666667
+"country","CHN","implementation",4,6,4,0.666666666666667
+"country","DEU","announced",2,6,2,0.333333333333333
+"country","DEU","signed",2,6,2,0.333333333333333
+"country","DEU","implementation",2,6,2,0.333333333333333
+"country","ARG","signed",3,5,2,0.4
+"country","ARG","implementation",1,5,2,0.4
+"country","ARG","operational",1,5,2,0.4
+"country","FRA","announced",1,5,2,0.4
+"country","FRA","signed",2,5,2,0.4
+"country","FRA","implementation",2,5,2,0.4
+"country","IDN","signed",3,4,1,0.25
+"country","IDN","implementation",1,4,1,0.25
+"country","ARE","signed",3,3,0,0
+"country","ITA","announced",1,3,1,0.333333333333333
+"country","ITA","signed",1,3,1,0.333333333333333
+"country","ITA","implementation",1,3,1,0.333333333333333
+"country","MEX","announced",1,3,0,0
+"country","MEX","negotiation",1,3,0,0
+"country","MEX","signed",1,3,0,0
+"country","PHL","signed",2,3,1,0.333333333333333
+"country","PHL","implementation",1,3,1,0.333333333333333
+"country","POL","signed",2,3,1,0.333333333333333
+"country","POL","implementation",1,3,1,0.333333333333333
+"country","SGP","signed",2,3,1,0.333333333333333
+"country","SGP","implementation",1,3,1,0.333333333333333
+"country","VNM","signed",2,3,1,0.333333333333333
+"country","VNM","implementation",1,3,1,0.333333333333333
+"country","BRN","signed",1,2,1,0.5
+"country","BRN","implementation",1,2,1,0.5
+"country","EGY","announced",1,2,1,0.5
+"country","EGY","implementation",1,2,1,0.5
+"country","KHM","signed",1,2,1,0.5
+"country","KHM","implementation",1,2,1,0.5
+"country","LAO","signed",1,2,1,0.5
+"country","LAO","implementation",1,2,1,0.5
+"country","MYS","signed",1,2,1,0.5
+"country","MYS","implementation",1,2,1,0.5
+"country","PRY","signed",1,2,1,0.5
+"country","PRY","implementation",1,2,1,0.5
+"country","QAT","signed",2,2,0,0
+"country","RUS","signed",2,2,0,0
+"country","SAU","signed",2,2,0,0
+"country","THA","signed",1,2,1,0.5
+"country","THA","implementation",1,2,1,0.5
+"country","AFR53","implementation",1,1,1,1
+"country","ARM","signed",1,1,0,0
+"country","BHR","signed",1,1,0,0
+"country","BRA","implementation",1,1,1,1
+"country","COD","implementation",1,1,1,1
+"country","COK","signed",1,1,0,0
+"country","COL","signed",1,1,0,0
+"country","ECU","signed",1,1,0,0
+"country","FIN","signed",1,1,0,0
+"country","GIN","signed",1,1,0,0
+"country","HUN","signed",1,1,0,0
+"country","ISR","signed",1,1,0,0
+"country","KAZ","signed",1,1,0,0
+"country","KWT","signed",1,1,0,0
+"country","LTU","signed",1,1,0,0
+"country","MAR","signed",1,1,0,0
+"country","MMR","signed",1,1,0,0
+"country","NCL","signed",1,1,0,0
+"country","OMN","signed",1,1,0,0
+"country","PER","signed",1,1,0,0
+"country","SVK","implementation",1,1,1,1
+"country","TUR","signed",1,1,0,0
+"country","UKR","operational",1,1,1,1
+"country","URY","implementation",1,1,1,1
+"country","UZB","signed",1,1,0,0
+"technology","Critical minerals","announced",10,50,9,0.18
+"technology","Critical minerals","negotiation",1,50,9,0.18
+"technology","Critical minerals","signed",30,50,9,0.18
+"technology","Critical minerals","implementation",5,50,9,0.18
+"technology","Critical minerals","operational",4,50,9,0.18
+"technology","Economy-wide and other industry","announced",4,25,9,0.36
+"technology","Economy-wide and other industry","negotiation",1,25,9,0.36
+"technology","Economy-wide and other industry","signed",11,25,9,0.36
+"technology","Economy-wide and other industry","implementation",7,25,9,0.36
+"technology","Economy-wide and other industry","operational",2,25,9,0.36
+"technology","Nuclear","announced",1,10,5,0.5
+"technology","Nuclear","signed",4,10,5,0.5
+"technology","Nuclear","implementation",4,10,5,0.5
+"technology","Nuclear","operational",1,10,5,0.5
+"technology","Batteries and EVs","announced",1,8,3,0.375
+"technology","Batteries and EVs","signed",4,8,3,0.375
+"technology","Batteries and EVs","implementation",2,8,3,0.375
+"technology","Batteries and EVs","operational",1,8,3,0.375
+"technology","Chips and AI","announced",3,8,2,0.25
+"technology","Chips and AI","negotiation",1,8,2,0.25
+"technology","Chips and AI","signed",2,8,2,0.25
+"technology","Chips and AI","implementation",1,8,2,0.25
+"technology","Chips and AI","operational",1,8,2,0.25
+"technology","Oil, gas and coal","announced",1,6,3,0.5
+"technology","Oil, gas and coal","negotiation",1,6,3,0.5
+"technology","Oil, gas and coal","signed",1,6,3,0.5
+"technology","Oil, gas and coal","implementation",2,6,3,0.5
+"technology","Oil, gas and coal","operational",1,6,3,0.5
+"technology","Other clean energy","announced",2,6,2,0.333333333333333
+"technology","Other clean energy","signed",2,6,2,0.333333333333333
+"technology","Other clean energy","implementation",1,6,2,0.333333333333333
+"technology","Other clean energy","operational",1,6,2,0.333333333333333
+"technology","Grid","implementation",1,2,2,1
+"technology","Grid","operational",1,2,2,1
+"instrument","Economic security arrangements","announced",8,38,4,0.105263157894737
+"instrument","Economic security arrangements","negotiation",1,38,4,0.105263157894737
+"instrument","Economic security arrangements","signed",25,38,4,0.105263157894737
+"instrument","Economic security arrangements","implementation",3,38,4,0.105263157894737
+"instrument","Economic security arrangements","operational",1,38,4,0.105263157894737
+"instrument","Public finance and guarantees","announced",2,29,13,0.448275862068966
+"instrument","Public finance and guarantees","signed",14,29,13,0.448275862068966
+"instrument","Public finance and guarantees","implementation",7,29,13,0.448275862068966
+"instrument","Public finance and guarantees","operational",6,29,13,0.448275862068966
+"instrument","Strategic investment","announced",5,27,8,0.296296296296296
+"instrument","Strategic investment","signed",14,27,8,0.296296296296296
+"instrument","Strategic investment","implementation",4,27,8,0.296296296296296
+"instrument","Strategic investment","operational",4,27,8,0.296296296296296
+"instrument","Offtake and demand commitments","announced",4,23,7,0.304347826086957
+"instrument","Offtake and demand commitments","negotiation",2,23,7,0.304347826086957
+"instrument","Offtake and demand commitments","signed",10,23,7,0.304347826086957
+"instrument","Offtake and demand commitments","implementation",4,23,7,0.304347826086957
+"instrument","Offtake and demand commitments","operational",3,23,7,0.304347826086957
+"instrument","Trade and market access","announced",3,23,9,0.391304347826087
+"instrument","Trade and market access","negotiation",2,23,9,0.391304347826087
+"instrument","Trade and market access","signed",9,23,9,0.391304347826087
+"instrument","Trade and market access","implementation",9,23,9,0.391304347826087
+"instrument","Dialogue and coordination only","announced",2,17,5,0.294117647058824
+"instrument","Dialogue and coordination only","signed",10,17,5,0.294117647058824
+"instrument","Dialogue and coordination only","implementation",4,17,5,0.294117647058824
+"instrument","Dialogue and coordination only","operational",1,17,5,0.294117647058824
+"instrument","Infrastructure and project development","announced",2,12,7,0.583333333333333
+"instrument","Infrastructure and project development","signed",3,12,7,0.583333333333333
+"instrument","Infrastructure and project development","implementation",5,12,7,0.583333333333333
+"instrument","Infrastructure and project development","operational",2,12,7,0.583333333333333
+"instrument","Standards and regulatory alignment","announced",1,12,2,0.166666666666667
+"instrument","Standards and regulatory alignment","negotiation",1,12,2,0.166666666666667
+"instrument","Standards and regulatory alignment","signed",8,12,2,0.166666666666667
+"instrument","Standards and regulatory alignment","implementation",1,12,2,0.166666666666667
+"instrument","Standards and regulatory alignment","operational",1,12,2,0.166666666666667
+"instrument","R&D cooperation","announced",1,6,0,0
+"instrument","R&D cooperation","signed",5,6,0,0
+"instrument","Stockpiling","announced",1,3,2,0.666666666666667
+"instrument","Stockpiling","implementation",2,3,2,0.666666666666667
+"form","Bilateral","announced",8,60,17,0.283333333333333
+"form","Bilateral","negotiation",1,60,17,0.283333333333333
+"form","Bilateral","signed",34,60,17,0.283333333333333
+"form","Bilateral","implementation",12,60,17,0.283333333333333
+"form","Bilateral","operational",5,60,17,0.283333333333333
+"form","Plurilateral or unilateral","announced",4,16,6,0.375
+"form","Plurilateral or unilateral","negotiation",1,16,6,0.375
+"form","Plurilateral or unilateral","signed",5,16,6,0.375
+"form","Plurilateral or unilateral","implementation",5,16,6,0.375
+"form","Plurilateral or unilateral","operational",1,16,6,0.375

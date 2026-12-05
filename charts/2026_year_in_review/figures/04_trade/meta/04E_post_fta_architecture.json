@@ -1,0 +1,44 @@
+{
+  "id": "04E_post_fta_architecture",
+  "family": "04_trade",
+  "title": "The new deals are not FTAs, and most of them date from 2025-26",
+  "subtitle": "Panel A: regional trade agreements per year (WTO entry into force; DESTA signatures). Panel B: minerals, investment, sector, finance and security arrangements in the NEIS records",
+  "notes": [
+    "Note: WTO 2021 spike = UK post-Brexit continuity agreements. 2026 counts run to 2 Dec (WTO notifications lag). DESTA v2.3 ends Sep 2025 (no 2026 value, not zero). Panel B is not a census: NEIS began systematic collection in 2025-26, so earlier years are lower bounds and the rise partly reflects collection; EU raw-materials partnerships (2021-26) and US minerals frameworks are complete series. 62 records in 2026 vs 18 in 2025."
+  ],
+  "source": "Sources: WTO RTA database (export retrieved 2 Dec 2026); DESTA v2.3 (Dur, Baccini and Elsig); NEIS partnership-agreements layer and 2026 agreements database.",
+  "files": {
+    "white": {
+      "png": "figures/04_trade/white/04E_post_fta_architecture.png",
+      "svg": "figures/04_trade/white/04E_post_fta_architecture.svg",
+      "pdf": "figures/04_trade/white/04E_post_fta_architecture.pdf"
+    },
+    "blue": {
+      "png": "figures/04_trade/blue/04E_post_fta_architecture.png",
+      "svg": "figures/04_trade/blue/04E_post_fta_architecture.svg"
+    },
+    "data": "figures/04_trade/data/04E_post_fta_architecture.csv"
+  },
+  "height_in": {
+    "white": 9.045,
+    "blue": 9.045
+  },
+  "rendered": "2026-12-02 18:59",
+  "event_link": "The 2026 trade war (IEEPA tariffs struck down in Feb, Section 122/301 replacements) and China's rare-earth export controls pushed governments toward minerals frameworks, investment packages and managed-trade deals rather than conventional FTAs.",
+  "data_quality": "Medium: every 2026 record cites a primary or authoritative source, but the database is a curated census, not a complete enumeration; China-led and South-South agreements are under-captured.",
+  "vintage": "Agreements verified 2026-11-06 (NEIS layer) and 2026-12-02 (web checks); WDI MVA latest year per country (mostly 2023-2024).",
+  "measures": "Conventional trade agreements per year vs NEIS-recorded post-FTA arrangements by type, 2015-2026.",
+  "finding": "RTAs entering into force stayed flat (7 so far in 2026 vs a 2022-25 average of 6.5) while NEIS-recorded post-FTA arrangements rose to 62 in 2026, dominated by critical-minerals frameworks; but pre-2025 coverage is incomplete, so the rise is partly a collection artefact.",
+  "coverage": "2015-2026 (2026 YTD)",
+  "caveats": [
+    "Coverage bias in panel B: database built in 2026",
+    "WTO notification lags understate 2026",
+    "GSP strategic-partnership documents averaged ~120 a year in 2015-2020, so partnership diplomacy is not new (see data)"
+  ],
+  "publication": true,
+  "recommended": false,
+  "why_it_matters": "Tests whether the architecture is really shifting away from FTAs or just being measured more.",
+  "question_2027": "Do the 2026 minerals frameworks harden into binding agreements (ATCM) that would show up in the WTO register?",
+  "originality": "Medium",
+  "suitability": "Medium: needs the caveat"
+}
