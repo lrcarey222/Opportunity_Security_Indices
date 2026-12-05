@@ -51,3 +51,27 @@ test_that("each lens sets a required level from its goal", {
   expect_equal(j$required_aib_role, c(60, NA, 50))
   expect_equal(j$n_aib_roles, c(1L, 0L, 2L))
 })
+
+test_that("the Explorer slices keep one economy's steps and one technology's rows, with short fields", {
+  source(file.path(pm_root(), "R", "policy_module", "pmod_explorer.R"))
+  mk <- function(iso, tech, stage, s) list(iso3 = iso, tech = tech, stage = stage, strength = s, strength_lower = s - 5, strength_upper = s + 5,
+                                           intensity = s + 10, support_pattern = "light", n_records = 2L, competitive_position = NA, verb = "watch",
+                                           posture_need = 0.2, required = list(choice = 15, need = 15, competitiveness = NA, aib_role = NA),
+                                           roles = list(list(role = "Bridge partner", role_class = "none", compact = "C1"),
+                                                        list(role = "Scaling host", role_class = "build", compact = "C2")),
+                                           top = list(list(policy_id = "P1", name = "Programme", strength_contribution = 3.21, intensity_contribution = 40)))
+  b <- list(module_version = "0.1.0", classes = list(thresholds = list()), lenses = list(list(id = "choice", label = "Choice", question = "?")),
+            countries = list(list(iso3 = "AAA", label = "Aland", set = "aaa", records = 3, mean_strength = 10, mean_intensity = 20),
+                             list(iso3 = "BBB", label = "Bland", set = "bbb", records = 1, mean_strength = 5, mean_intensity = 9)),
+            cells = list(mk("AAA", "Solar", "Assembly", 40), mk("AAA", "Wind", "Assembly", 10), mk("BBB", "Solar", "Assembly", 20)))
+  meta <- list(methodology_version = "0.9.0", nipo_extract = "X", created = "now")
+  ct <- pmod_explorer_country(b, "AAA", meta)
+  expect_equal(length(ct$cells), 2)
+  expect_equal(ct$cells[[1]]$s, 40)
+  expect_equal(as.character(ct$cells[[1]]$roles), "Scaling host (C2)")       # roles with no requirement are left out
+  expect_equal(ct$cells[[1]]$top[[1]]$s, 3.2)
+  se <- pmod_explorer_sector(b, "Solar", meta)
+  expect_equal(se$slug, "solar")
+  expect_equal(vapply(se$rows, `[[`, character(1), "label"), c("Aland", "Bland"))
+  expect_equal(pmod_tech_slug("Electric Grid"), "electric-grid")
+})
