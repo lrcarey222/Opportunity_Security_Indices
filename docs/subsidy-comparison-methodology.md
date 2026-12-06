@@ -61,6 +61,7 @@ the ledgers already hold them.
 | France | 0.083% | 0.126% | 0.026% | 0.090% | 0.000% | 0.000% | 0.000% | 0.325% | **0.325%** |
 | United States incl. subnational | 0.041% | 0.097% | 0.110% | 0.050% | 0.006% | 0.002% | 0.018% | 0.324% | **0.305%** |
 | United States | 0.041% | 0.088% | 0.106% | 0.048% | 0.006% | 0.002% | 0.013% | 0.305% | **0.290%** |
+| Canada incl. subnational | 0.068% | 0.075% | 0.047% | 0.053% | 0.024% | 0.000% | 0.094% | 0.361% | **0.267%** |
 | China incl. subnational | 0.000% | 0.069% | 0.034% | 0.151% | 0.002% | 0.013% | 0.011% | 0.281% | **0.257%** |
 | Indonesia | 0.000% | 0.178% | 0.049% | 0.007% | 0.017% | 0.000% | 0.005% | 0.257% | **0.251%** |
 | China | 0.000% | 0.042% | 0.019% | 0.149% | 0.002% | 0.012% | 0.010% | 0.235% | **0.212%** |
@@ -87,6 +88,7 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 | France | 0.016% | 0.035% | 0.153% | 0.122% |
 | United States incl. subnational | 0.004% (0.016%) | 0.023% (0.027%) | 0.208% (0.209%) | 0.070% (0.072%) |
 | United States | 0.004% (0.011%) | 0.013% (0.017%) | 0.204% (0.205%) | 0.070% (0.072%) |
+| Canada incl. subnational | 0.028% (0.066%) | 0.037% | 0.127% (0.183%) | 0.075% |
 | China incl. subnational | 0.007% (0.013%) | 0.040% | 0.210% (0.215%) | 0.000% (0.013%) |
 | Indonesia | 0.012% (0.015%) | 0.018% | 0.034% (0.036%) | 0.187% |
 | China | 0.003% (0.008%) | 0.009% | 0.200% (0.205%) | 0.000% (0.012%) |
@@ -147,9 +149,13 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 - **United States incl. subnational:** adds state and local support from a `usa_sub` ledger (megadeal packages at award value,
   state tax expenditures incl. fossil severance incentives, Texas Chapter 313, state-funded EV rebates; federal pass-through
   and ratepayer-funded programmes excluded): 0.305% of GDP net, midstream 0.023% (federal only 0.013%).
+- **Canada incl. subnational:** adds provincial support from a `can_sub` ledger (provincial shares of the battery deals,
+  Investissement Québec at below-market or realised-loss ratios, Alberta TIER grants, provincial EV rebates; Alberta and BC
+  fossil support: Sturgeon losses, crude-by-rail, Keystone XL, gas royalty credits): 0.267% of GDP net, fossil 0.094%,
+  midstream 0.037% (federal only 0.018%).
 - **India:** Union budget cash only (fiscal years dated at 31 March); manufacturing PLI and green-hydrogen awards had
   paid little by end-2025, so their ceilings are not counted; no tax expenditures extracted yet (tax-credit segment empty).
-- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau|eu|chn|usa-sub>-subsidy-ledger-methodology.md`.
+- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau|eu|chn|usa-sub|can-sub>-subsidy-ledger-methodology.md`.
 
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 
