@@ -13,6 +13,7 @@
 
 import { CASES_SCHEMA, REVIEW_MANIFEST_SCHEMA, type AssignmentRules, type Campaign, type CampaignStatus, type CasesFile, type FrameworkScenario, type MethodCard, type ReviewType, type Submission } from '../model.ts';
 import type { ReleaseStamps } from '../release.ts';
+import { FLAGS_FILE, FLAGS_SCHEMA, type FlagsDoc } from '../flags.ts';
 
 export const REVIEW_DATA_DIR = 'data/review/';
 export const REVIEW_MANIFEST_FILE = 'manifest.json';
@@ -280,6 +281,11 @@ export class ReviewStore {
 
   qcSummary(): Promise<unknown> {
     return this.load('qc_summary.json', 'The QC summary', (x) => (isObj(x) ? [] : ['not an object']));
+  }
+
+  /** NEIS Intelligence's review flags (review/flags.ts); a release built before flags existed has none. */
+  intelligenceFlags(): Promise<FlagsDoc> {
+    return this.load(FLAGS_FILE, 'The intelligence flags', (x) => (isObj(x) && x.schema === FLAGS_SCHEMA && Array.isArray(x.flags) ? [] : ['an aib-intelligence-flags document required']));
   }
 
   /** The synthetic demo submissions (the admin's demo; never real reviewer data). */
