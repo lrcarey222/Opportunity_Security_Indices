@@ -55,7 +55,14 @@ export type CodSpec = CodBase &
     | { chart: { type: 'stacked_bar'; format: CodFormat; y_label: string; series: string[]; colors: Record<string, string> }; rows: SeriesRow[] }
     | { chart: { type: 'scatter'; format: CodFormat; x_label: string; y_label: string; log: boolean }; rows: ScatterRow[] }
     | { chart: { type: 'tiles'; format: CodFormat; rows_order: string[]; cols_order: string[] }; rows: TileRow[] }
-    | { chart: { type: 'dumbbell'; format: CodFormat; from_label: string; to_label: string }; rows: DumbbellRow[] }
+    | {
+        chart: {
+          type: 'dumbbell'; format: CodFormat; from_label: string; to_label: string;
+          /** legend texts (default: the China-shift wording); tooltip label and format for each row's `imports` value */
+          key_from?: string; key_to?: string; imports_label?: string; imports_format?: CodFormat;
+        };
+        rows: DumbbellRow[];
+      }
   );
 
 function base(): string {

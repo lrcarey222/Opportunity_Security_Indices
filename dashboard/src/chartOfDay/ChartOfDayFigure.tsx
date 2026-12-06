@@ -103,6 +103,21 @@ export function ChartOfDayFigure({ spec, compact = false, textScale = 1 }: { spe
           const pts = rows.filter((r) => r.series === s).sort((a, b) => a.x - b.x);
           return pts[pts.length - 1];
         });
+        // end labels pushed apart vertically so lines ending close together (e.g. several near zero) stay readable:
+        // place each label at its line's end, then enforce a minimum pixel gap, top to bottom
+        const vals = rows.map((r) => r.value);
+        const y0 = Math.min(0, ...vals);
+        const y1 = Math.max(...vals);
+        const plotH = Math.max(40, h - 30 - 36);
+        const toPx = (v: number) => ((y1 - v) / (y1 - y0 || 1)) * plotH;
+        const gap = fs(11) * 1.35;
+        const placed = [...last].sort((a, b) => toPx(a.value) - toPx(b.value));
+        let prev = -Infinity;
+        const labels = placed.map((d) => {
+          const p = Math.max(toPx(d.value), prev + gap);
+          prev = p;
+          return { ...d, ly: y1 - (p / plotH) * (y1 - y0 || 1) };
+        });
         return {
           marginLeft: 56,
           marginRight: narrow ? 90 : 120,
@@ -113,7 +128,7 @@ export function ChartOfDayFigure({ spec, compact = false, textScale = 1 }: { spe
             Plot.line(rows.filter((r) => !r.highlight), { x: 'x', y: 'value', z: 'series', stroke: PAPER_MUTE, strokeWidth: 1.5, strokeOpacity: 0.7 }),
             Plot.line(rows.filter((r) => r.highlight), { x: 'x', y: 'value', stroke: SIGNAL, strokeWidth: 3 }),
             Plot.dot(rows.filter((r) => r.highlight), { x: 'x', y: 'value', fill: SIGNAL, r: 3 }),
-            Plot.text(last, { x: 'x', y: 'value', text: 'series', textAnchor: 'start', dx: 6, fill: (d: LineRow) => (d.highlight ? SIGNAL : PAPER_DIM), fontSize: fs(11) }),
+            Plot.text(labels, { x: 'x', y: 'ly', text: 'series', textAnchor: 'start', dx: 6, fill: (d: LineRow) => (d.highlight ? SIGNAL : PAPER_DIM), fontSize: fs(11) }),
             Plot.tip(rows, Plot.pointer({
               x: 'x', y: 'value',
               title: (d: LineRow) => {
@@ -168,6 +183,10 @@ export function ChartOfDayFigure({ spec, compact = false, textScale = 1 }: { spe
       if (c.type === 'dumbbell') {
         const rows = spec.rows as DumbbellRow[];
         const col = (d: DumbbellRow) => (d.to >= d.from ? SIGNAL : IMPORTS);
+        // the focus country's row, when the rows are countries (the minerals outlook); none on the China-shift chart
+        const focusRows = rows.filter((r) => r.label === spec.focus.name);
+        const third = c.imports_label ?? 'Imports, latest';
+        const thirdFmt = c.imports_format ?? 'usd';
         return {
           marginLeft: narrow ? 170 : 230,
           marginRight: 24,
@@ -175,11 +194,17 @@ export function ChartOfDayFigure({ spec, compact = false, textScale = 1 }: { spe
           x: { domain: [0, 1], label: null, tickFormat: (v: number) => `${Math.round(v * 100)}%`, grid: true, axis: 'top' },
           y: { domain: rows.map((r) => r.label), label: null, tickSize: 0 },
           marks: [
+            Plot.barX(focusRows, { x1: 0, x2: 1, y: 'label', fill: 'rgb(245 130 41 / 0.12)' }),
             Plot.link(rows, { x1: 'from', x2: 'to', y: 'label', stroke: col, strokeWidth: 2.5, markerEnd: 'arrow' }),
             Plot.dot(rows, { x: 'from', y: 'label', fill: PAPER_MUTE, r: 4 }),
-            Plot.text(rows, { x: 'from', y: 'label', text: (d: DumbbellRow) => fmtValue(d.from, 'pct'), dy: -11, fill: PAPER_MUTE, fontSize: fs(10) }),
-            Plot.text(rows, { x: 'to', y: 'label', text: (d: DumbbellRow) => fmtValue(d.to, 'pct'), dy: -11, fill: col, fontSize: fs(11), fontWeight: 600 }),
-            Plot.tip(rows, Plot.pointerY({ x: 'to', y: 'label', title: (d: DumbbellRow) => `${d.label}\n${c.from_label}: ${fmtValue(d.from, 'pct')}\n${c.to_label}: ${fmtValue(d.to, 'pct')}\nImports, latest: ${fmtValue(d.imports, 'usd')}` })),
+            // a move under 3 points: one label to the right of the pair, so the two values do not overprint
+            Plot.text(rows.filter((d) => Math.abs(d.to - d.from) >= 0.03), { x: 'from', y: 'label', text: (d: DumbbellRow) => fmtValue(d.from, 'pct'), dy: -11, fill: PAPER_MUTE, fontSize: fs(10) }),
+            Plot.text(rows.filter((d) => Math.abs(d.to - d.from) >= 0.03), { x: 'to', y: 'label', text: (d: DumbbellRow) => fmtValue(d.to, 'pct'), dy: -11, fill: col, fontSize: fs(11), fontWeight: 600 }),
+            Plot.text(rows.filter((d) => Math.abs(d.to - d.from) < 0.03), {
+              x: (d: DumbbellRow) => Math.max(d.from, d.to), y: 'label', dx: 10, textAnchor: 'start',
+              text: (d: DumbbellRow) => `${fmtValue(d.from, 'pct')} → ${fmtValue(d.to, 'pct')}`, fill: PAPER_DIM, fontSize: fs(10),
+            }),
+            Plot.tip(rows, Plot.pointerY({ x: 'to', y: 'label', title: (d: DumbbellRow) => `${d.label}\n${c.from_label}: ${fmtValue(d.from, 'pct')}\n${c.to_label}: ${fmtValue(d.to, 'pct')}${d.imports ? `\n${third}: ${fmtValue(d.imports, thirdFmt)}` : ''}` })),
           ],
         };
       }
@@ -207,9 +232,29 @@ export function ChartOfDayFigure({ spec, compact = false, textScale = 1 }: { spe
   return <PlotFigure build={build} height={h} ariaLabel={`${spec.title}. ${spec.subtitle}`} />;
 }
 
-/** Key for the China-shift chart: grey dot = 2024, arrowhead = latest 12 months. */
+/** Key for the arrow (dumbbell) charts: grey dot = the earlier value, arrowhead = the later one. The China-shift chart
+ *  keeps its own wording; other dumbbells (the minerals outlook) pass key_from / key_to. */
 export function ShiftLegend({ spec, className = 'text-xs' }: { spec: CodSpec; className?: string }) {
   if (spec.chart.type !== 'dumbbell') return null;
+  const c = spec.chart;
+  if (c.key_from || c.key_to) {
+    return (
+      <div className={`mt-2 flex flex-wrap gap-4 text-paper-dim ${className}`} aria-label="Colour key">
+        <span className="inline-flex items-center gap-1.5">
+          <span aria-hidden="true" className="inline-block h-2.5 w-2.5 rounded-full" style={{ background: PAPER_MUTE }} />
+          {c.key_from ?? c.from_label}
+        </span>
+        <span className="inline-flex items-center gap-1.5">
+          <span aria-hidden="true" className="inline-block h-0.5 w-5" style={{ background: SIGNAL }} />
+          {c.key_to ?? c.to_label}: higher
+        </span>
+        <span className="inline-flex items-center gap-1.5">
+          <span aria-hidden="true" className="inline-block h-0.5 w-5" style={{ background: IMPORTS }} />
+          lower
+        </span>
+      </div>
+    );
+  }
   return (
     <div className={`mt-2 flex flex-wrap gap-4 text-paper-dim ${className}`} aria-label="Colour key">
       <span className="inline-flex items-center gap-1.5">

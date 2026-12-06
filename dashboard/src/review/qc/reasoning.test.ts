@@ -89,13 +89,15 @@ describe('the class rule of an AIB node (R aib_classify_nodes, first match wins)
 describe.skipIf(!HAVE_REAL)('reasoning of the shipped campaign', () => {
   const { decoded } = loadReal();
   const post = (iso3: string, tech: string, stage: string) => reason('posture_cell', { iso3, tech, stage }, decoded);
-  it('triage Preserve (KOR battery components): Catch Up on position 0.763 vs 0.75', () => {
+  // Korea's battery components moved off the position bar on 2026-12-02 (GCIM battery cells staged at Assembly,
+  // HS-basket stages): 0.816, was 0.763 (golden case GC_014, re-approved 2026-12-04)
+  it('triage Preserve (KOR battery components): Catch Up on position 0.816 vs 0.75', () => {
     const r = post('KOR', 'Batteries', 'Components');
     expect(r.conclusion.value).toBe('preserve');
     expect(r.steps.map((s) => s.id)).toEqual(['secure', 'large_yard', 'need', 'prize', 'position']);
-    expect(r.steps.find((s) => s.id === 'position')).toMatchObject({ value: 0.763, threshold: 0.75 });
+    expect(r.steps.find((s) => s.id === 'position')).toMatchObject({ value: 0.816, threshold: 0.75 });
     expect(r.rule).toContain(CHOICE_NAME.preserve);
-    expect(r.alternatives[0]).toMatchObject({ value: 'catch_up', margin: 'Position 0.763 vs bar 0.75 (+0.013)' });
+    expect(r.alternatives[0]).toMatchObject({ value: 'catch_up', margin: 'Position 0.816 vs bar 0.75 (+0.066)' });
     wellFormed({ ...r, technical_path: '/x' });
   });
   it('Secure (JPN EV refining): the override, and the triage result with it off', () => {
@@ -109,11 +111,15 @@ describe.skipIf(!HAVE_REAL)('reasoning of the shipped campaign', () => {
   it('Secure (BEL oil): without the override the step is a commodity, so Watch', () => {
     expect(post('BEL', 'Oil', 'Extraction').alternatives[0].value).toBe('watch');
   });
-  it('triage Catch Up (USA battery refining): the pathway anchor on the 0.5% line is the nearest neighbour', () => {
+  // US battery refining has been Secure since 2026-12-02: a coercive cut would put more value added at risk within
+  // six months than 0.01% of GDP (value at risk), so Test 1 reads the consequence as acute (golden case GC_019,
+  // re-approved 2026-12-04). With the override off, the triage still gives Catch Up.
+  it('Secure (USA battery refining): the value-at-risk override, and Catch Up with it off', () => {
     const r = post('USA', 'Batteries', 'Refining');
-    expect(r.conclusion.value).toBe('catch_up');
-    expect(r.alternatives[0]).toMatchObject({ value: 'watch' });
-    expect(r.alternatives[0].margin).toMatch(/0\.5% anchor line/);
+    expect(r.conclusion.value).toBe('secure');
+    expect(r.steps[0]).toMatchObject({ id: 'secure', level: 'Yes' });
+    expect(r.alternatives[0].value).toBe('catch_up');
+    wellFormed(r);
   });
   it('triage Partner (IND solar components) and the commodity neighbour (IND battery minerals)', () => {
     const r = post('IND', 'Solar', 'Components');

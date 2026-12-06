@@ -1,12 +1,12 @@
 {
   "schema": "osi-changes",
   "schema_version": 2,
-  "created": "2026-12-01T20:14:06Z",
-  "git_commit": "9d9d3da0",
-  "changes": "changes.8c22c1d2.json",
-  "assessments": "assessments.32ad8c34.json",
-  "context": "cell-context.6114190b.json",
-  "latest": "2026-12-01-fc146037",
-  "n_vintages": 15,
-  "n_changes": 38829
+  "created": "2026-12-06T00:14:47Z",
+  "git_commit": "073a8e07",
+  "changes": "changes.51d8d167.json",
+  "assessments": "assessments.126b1981.json",
+  "context": "cell-context.9e5e191c.json",
+  "latest": "2026-12-06-c48dc295",
+  "n_vintages": 16,
+  "n_changes": 38991
 }

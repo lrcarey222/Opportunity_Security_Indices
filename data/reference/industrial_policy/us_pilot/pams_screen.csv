@@ -1,0 +1,297 @@
+policy_id,decision,record_id,reason
+12,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+44,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+52,programme,US-RGGI,
+71,programme,US-FUEL-ECONOMY-LABEL,
+93,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+130,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+147,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+172,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+209,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+302,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+318,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+329,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+346,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+372,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+422,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+444,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+470,programme,US-DOE-STORAGE-RDD,
+519,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+553,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+554,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+556,programme,US-STATE-RPS,
+609,excluded,,Umbrella statute or budget; its instruments are recorded separately
+612,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+648,programme,US-PURPA,
+659,programme,US-FUEL-ECONOMY-LABEL,
+677,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+721,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+724,programme,US-FED-TRANSMISSION-SITING,
+730,programme,US-DOE-VTO-RDD,
+737,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+811,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+832,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+834,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+859,programme,US-RURAL-TRIBAL-ENERGY-FINANCE,
+903,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+914,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+932,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+955,excluded,,"Other technology (biofuels, bioenergy, aviation, diesel, hydropower, offshore-wind siting guidance, industrial CHP, semiconductors)"
+957,excluded,,Umbrella statute or budget; its instruments are recorded separately
+980,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+1006,excluded,,"Cancelled or ended programme (FutureGen 2015, EV Everywhere challenge, FTA Clean Fuels grants repealed 2012, American Jobs Plan proposals; verify)"
+1029,excluded,,Programme-level loan office entry; project loans are recorded in the DOE loan records
+1090,excluded,,"Other technology (biofuels, bioenergy, aviation, diesel, hydropower, offshore-wind siting guidance, industrial CHP, semiconductors)"
+1147,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+1169,programme,US-48E45Y-SOLAR,
+1171,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+1262,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+1265,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+1266,excluded,,"Cancelled or ended programme (FutureGen 2015, EV Everywhere challenge, FTA Clean Fuels grants repealed 2012, American Jobs Plan proposals; verify)"
+1319,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+1327,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+1367,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+1385,programme,US-RURAL-TRIBAL-ENERGY-FINANCE,
+1390,programme,US-DOE-VTO-RDD,
+1404,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+1413,excluded,,Building energy code; not a deployment instrument for these cells
+1415,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+1450,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+1463,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+1466,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+1601,programme,US-RURAL-TRIBAL-ENERGY-FINANCE,
+2041,programme,US-RURAL-TRIBAL-ENERGY-FINANCE,
+2065,programme,US-48E45Y-SOLAR,
+2067,programme,US-STATE-RPS,
+2071,programme,US-DOE-WIND-RDD,
+2096,excluded,,"Other technology (biofuels, bioenergy, aviation, diesel, hydropower, offshore-wind siting guidance, industrial CHP, semiconductors)"
+2097,programme,US-DOE-WIND-RDD,
+2098,programme,US-STATE-RPS,
+2099,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+2105,programme,US-STATE-RPS,
+2112,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+2136,programme,US-STATE-RPS,
+2137,programme,US-STATE-RPS,
+2192,programme,US-CA-SGIP,
+2314,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+2315,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+2407,programme,US-DOE-H2-RDD,
+2520,excluded,,"Other technology (biofuels, bioenergy, aviation, diesel, hydropower, offshore-wind siting guidance, industrial CHP, semiconductors)"
+2594,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+2605,excluded,,Residential clean energy credit (25D and predecessor): terminated for expenditures after 2025 by P.L. 119-21 (verify)
+2725,programme,US-DOE-GTO-RDD,
+2862,programme,US-DOE-SETO-RDD,
+2865,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+2867,programme,US-FERC-INTERCONNECTION,
+2940,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+3325,excluded,,"Voluntary recognition programme or description of a business model, not an instrument"
+3326,excluded,,"Other technology (biofuels, bioenergy, aviation, diesel, hydropower, offshore-wind siting guidance, industrial CHP, semiconductors)"
+3327,programme,US-FED-ENERGY-PERMITTING,
+3787,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+3790,programme,US-DOE-SETO-RDD,
+3791,excluded,,"Other technology (biofuels, bioenergy, aviation, diesel, hydropower, offshore-wind siting guidance, industrial CHP, semiconductors)"
+3793,programme,US-DOE-H2-RDD,
+3794,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+3795,excluded,,"Cancelled or ended programme (FutureGen 2015, EV Everywhere challenge, FTA Clean Fuels grants repealed 2012, American Jobs Plan proposals; verify)"
+4330,excluded,,Building energy code; not a deployment instrument for these cells
+4338,excluded,,Building energy code; not a deployment instrument for these cells
+4351,excluded,,Building energy code; not a deployment instrument for these cells
+4352,excluded,,Building energy code; not a deployment instrument for these cells
+4369,excluded,,Building energy code; not a deployment instrument for these cells
+4376,excluded,,Building energy code; not a deployment instrument for these cells
+4379,excluded,,Building energy code; not a deployment instrument for these cells
+4381,excluded,,Building energy code; not a deployment instrument for these cells
+4383,excluded,,Building energy code; not a deployment instrument for these cells
+4384,excluded,,Building energy code; not a deployment instrument for these cells
+4387,excluded,,Building energy code; not a deployment instrument for these cells
+4390,excluded,,Building energy code; not a deployment instrument for these cells
+4391,excluded,,Building energy code; not a deployment instrument for these cells
+4394,excluded,,Building energy code; not a deployment instrument for these cells
+4395,excluded,,Building energy code; not a deployment instrument for these cells
+4397,excluded,,Building energy code; not a deployment instrument for these cells
+4400,excluded,,Building energy code; not a deployment instrument for these cells
+4402,excluded,,Building energy code; not a deployment instrument for these cells
+4404,excluded,,Building energy code; not a deployment instrument for these cells
+4405,excluded,,Building energy code; not a deployment instrument for these cells
+4409,excluded,,Building energy code; not a deployment instrument for these cells
+4715,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+4718,excluded,,Vehicle GHG and fuel-efficiency standards: EPA proposed rescinding the endangerment finding and vehicle standards in 2025; status in 2026 not verified (verify)
+5075,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+5224,programme,US-STATE-METHANE-RULES,
+5226,excluded,,"Oil, gas or air-quality rule not aimed at a constraint in the gas or oil profiles (general air permits, well and pipeline safety, local drilling control, gas-demand targets, voluntary methane partnership)"
+5228,programme,US-STATE-METHANE-RULES,
+5229,programme,US-STATE-METHANE-RULES,
+5238,programme,US-STATE-METHANE-RULES,
+5239,excluded,,"Oil, gas or air-quality rule not aimed at a constraint in the gas or oil profiles (general air permits, well and pipeline safety, local drilling control, gas-demand targets, voluntary methane partnership)"
+5240,excluded,,"Oil, gas or air-quality rule not aimed at a constraint in the gas or oil profiles (general air permits, well and pipeline safety, local drilling control, gas-demand targets, voluntary methane partnership)"
+5294,excluded,,Building energy code; not a deployment instrument for these cells
+5299,excluded,,Building energy code; not a deployment instrument for these cells
+5318,programme,US-48E45Y-SOLAR,
+5380,excluded,,Advanced coal project credit (48A): allocation rounds closed; no new allocations (verify)
+5381,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+5382,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+5587,programme,US-STATE-METHANE-RULES,
+5855,excluded,,"Other technology (biofuels, bioenergy, aviation, diesel, hydropower, offshore-wind siting guidance, industrial CHP, semiconductors)"
+6011,programme,US-DOE-SETO-RDD,
+6095,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+6160,excluded,,"Review, report, plan or action list implemented through instruments recorded elsewhere"
+6161,programme,US-DOE-GTO-RDD,
+6177,programme,US-DOE-STORAGE-RDD,
+6178,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+6180,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+6223,excluded,,"Oil, gas or air-quality rule not aimed at a constraint in the gas or oil profiles (general air permits, well and pipeline safety, local drilling control, gas-demand targets, voluntary methane partnership)"
+6230,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+6231,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+6251,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+6252,excluded,,"Cancelled or ended programme (FutureGen 2015, EV Everywhere challenge, FTA Clean Fuels grants repealed 2012, American Jobs Plan proposals; verify)"
+6267,programme,US-DOE-SETO-RDD,
+6291,excluded,,Withdrawn: 30 GW offshore wind target and leasing push (Presidential memorandum of 20 Jan 2025 withdrew the OCS from wind leasing; verify)
+6298,excluded,,"Oil, gas or air-quality rule not aimed at a constraint in the gas or oil profiles (general air permits, well and pipeline safety, local drilling control, gas-demand targets, voluntary methane partnership)"
+6307,programme,US-DOE-SUPERTRUCK3,
+6313,programme,US-DOE-VTO-RDD,
+6316,programme,US-DOE-GTO-RDD,
+6337,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+6367,excluded,,"Oil, gas or air-quality rule not aimed at a constraint in the gas or oil profiles (general air permits, well and pipeline safety, local drilling control, gas-demand targets, voluntary methane partnership)"
+6393,programme,US-DOE-H2-RDD,
+6416,programme,US-SOLSMART,
+6417,programme,US-DOE-GTO-RDD,
+6418,programme,US-FED-TRANSMISSION-LOANS,
+6458,excluded,,"State GHG reporting rule; information for regulators, not a cell instrument"
+6460,excluded,,"Oil, gas or air-quality rule not aimed at a constraint in the gas or oil profiles (general air permits, well and pipeline safety, local drilling control, gas-demand targets, voluntary methane partnership)"
+6495,programme,US-DOE-NUCLEAR-RDD,
+6500,programme,US-DOE-H2-RDD,
+6538,excluded,,Umbrella statute or budget; its instruments are recorded separately
+6544,excluded,,"Review, report, plan or action list implemented through instruments recorded elsewhere"
+6568,programme,US-DOE-NUCLEAR-RDD,
+6649,programme,US-DOE-H2-RDD,
+6650,programme,US-DOE-H2-RDD,
+6694,programme,US-DOE-STORAGE-RDD,
+6695,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+6696,programme,US-DOE-STORAGE-RDD,
+6697,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+6805,excluded,,"Other technology (biofuels, bioenergy, aviation, diesel, hydropower, offshore-wind siting guidance, industrial CHP, semiconductors)"
+6829,excluded,,"Generic R&D, education, voluntary or private programme not specific to the cell (incl. ENERGY STAR, SmartWay, Climate Savers, Save Energy Now, industrial assessment centres, state energy programmes)"
+6934,programme,US-GRIP,
+6935,programme,US-DOE-GRID-RDD,
+6979,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+6993,programme,US-H2HUBS,
+6998,programme,US-NEVI-CFI,
+7008,excluded,,Umbrella statute or budget; its instruments are recorded separately
+7016,programme,US-NEVI-CFI,
+7017,programme,US-DOE-GTO-RDD,
+7045,excluded,,Umbrella statute or budget; its instruments are recorded separately
+7063,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+7066,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+7070,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+7072,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+7073,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+7086,programme,US-DOE-SETO-RDD,
+7169,excluded,,"Oil, gas or air-quality rule not aimed at a constraint in the gas or oil profiles (general air permits, well and pipeline safety, local drilling control, gas-demand targets, voluntary methane partnership)"
+7170,excluded,,"Energy-efficiency obligation or utility efficiency programme; demand-side, not a supply-chain or deployment instrument for these cells"
+7173,programme,US-STATE-METHANE-RULES,
+7176,programme,US-STATE-METHANE-RULES,
+7178,programme,US-MINERALS-PERMITTING,
+7179,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+7185,programme,US-DOE-H2-RDD,
+7203,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+7209,programme,US-MINERALS-PERMITTING,
+7226,excluded,,"State GHG reporting rule; information for regulators, not a cell instrument"
+7228,programme,US-DOE-LPO-H2,
+7229,programme,US-NEVI-CFI,
+7236,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+7317,programme,US-ENERGY-ACT-2020-MINERALS,
+7339,programme,US-DPA-DETERMINATIONS,
+7348,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+7365,programme,US-48E45Y-SOLAR,
+7366,programme,US-45Q,
+7368,programme,US-STATE-METHANE-RULES,
+7371,excluded,,"Other technology (biofuels, bioenergy, aviation, diesel, hydropower, offshore-wind siting guidance, industrial CHP, semiconductors)"
+7375,excluded,,Residential clean energy credit (25D and predecessor): terminated for expenditures after 2025 by P.L. 119-21 (verify)
+7379,excluded,,Clean vehicle credit (30D): terminated for vehicles acquired after 30 Sep 2025 by P.L. 119-21 (verify)
+7382,excluded,,Alternative fuel refuelling property credit (30C): terminated for property placed in service after 30 Jun 2026 by P.L. 119-21 (verify)
+7383,programme,US-48C-ALLOCATIONS,
+7384,programme,US-45X-BATT,
+7385,programme,US-48E45Y-SOLAR,
+7386,programme,US-48E-STORAGE,
+7387,programme,US-48E45Y-SOLAR,
+7389,programme,US-RURAL-TRIBAL-ENERGY-FINANCE,
+7392,programme,US-RURAL-TRIBAL-ENERGY-FINANCE,
+7407,programme,US-FED-TRANSMISSION-SITING,
+7408,programme,US-IRA-TRANSMISSION-PLANNING,
+7414,excluded,,Low-carbon materials procurement (Buy Clean) and outreach programmes; not specific to these cells
+7527,programme,US-RURAL-TRIBAL-ENERGY-FINANCE,
+7553,excluded,,Request for information; the resulting award is recorded under US-DOE-REE-GRANTS (NIPO 108922)
+7688,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+7692,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+7767,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+7825,programme,US-STATE-RPS,
+7835,excluded,,"Review, report, plan or action list implemented through instruments recorded elsewhere"
+7839,excluded,,"Oil, gas or air-quality rule not aimed at a constraint in the gas or oil profiles (general air permits, well and pipeline safety, local drilling control, gas-demand targets, voluntary methane partnership)"
+7953,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8146,excluded,,Revoked: Interagency Working Group on Coal and Power Plant Communities (EO 14008 revoked Jan 2025; verify)
+8210,excluded,,"Voluntary recognition programme or description of a business model, not an instrument"
+8241,programme,US-DOE-BATTERY-WORKFORCE,
+8247,programme,US-ARC-POWER,
+8250,programme,US-DOE-H2-RDD,
+8318,programme,US-DOE-COAL-BYPRODUCT-MINERALS,
+8320,programme,US-BIL-BATTERY-GRANTS,
+8344,programme,US-FED-ENERGY-PERMITTING,
+8349,excluded,,"Review, report, plan or action list implemented through instruments recorded elsewhere"
+8350,programme,US-FED-ENERGY-PERMITTING,
+8352,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8371,programme,US-FED-ENERGY-PERMITTING,
+8436,programme,US-EPA-OOOOB-METHANE,
+8480,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8522,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8550,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8597,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8624,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8625,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8627,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8628,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8629,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8630,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8631,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8632,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8634,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8635,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8637,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+8813,excluded,,"Not in force: expired, repealed, superseded or never enacted (American Jobs Plan, Clean Power Plan, Section 201 extension, Renew300, ARRA, California Solar Initiative, Hardrock Leasing bill, budget proposal)"
+8902,excluded,,General tariff schedule revision; not a targeted measure
+8963,excluded,,"Other technology (biofuels, bioenergy, aviation, diesel, hydropower, offshore-wind siting guidance, industrial CHP, semiconductors)"
+9113,excluded,,General investment screening; not specific to the cell
+9541,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+9620,excluded,,"Power-plant GHG standards (CAA 111, 2024): EPA proposed repeal in Jun 2025; status in 2026 not verified (verify)"
+9763,programme,US-48E45Y-SOLAR,
+9765,programme,US-DOE-STORAGE-RDD,
+9766,excluded,,Clean energy demonstrations on mine land; not a constraint of the coal chain
+9767,programme,US-DOE-GRID-RDD,
+9770,programme,US-NEVI-CFI,
+9771,programme,US-NEVI-CFI,
+9773,excluded,,General air-quality transport funding (CMAQ); charging is one eligible use among many
+10120,programme,US-NJ-SOLAR-DECOMMISSIONING,
+10177,programme,US-BIL-BATTERY-GRANTS,
+10180,excluded,,Covered electronic devices exclude lithium-ion batteries
+10244,excluded,,Umbrella statute or budget; its instruments are recorded separately
+11020,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"
+11126,programme,US-MINERALS-PERMITTING,
+11379,programme,US-DOE-STORAGE-RDD,
+11392,programme,US-DOE-GEN3-SMR,
+11393,excluded,,"Keyword false positive: carbon capture and storage, CO2 storage or injection"
+11395,programme,US-DOE-STORAGE-RDD,
+11440,excluded,,Programme-level loan office entry; project loans are recorded in the DOE loan records
+11446,programme,US-DOE-STORAGE-RDD,
+11466,programme,US-DOE-GRID-RDD,
+11484,programme,US-EXIM-NUCLEAR,
+11512,programme,US-DOE-H2-RDD,
+11588,excluded,,Bill not enacted (Hydrogen for Trucks Act; verify)
+11595,programme,US-DOE-H2-RDD,
+11779,programme,US-DOE-H2-RDD,
+11812,excluded,,"Power-plant GHG standards (CAA 111, 2024): EPA proposed repeal in Jun 2025; status in 2026 not verified (verify)"
+11816,programme,US-STATE-H2,
+11818,excluded,,Low-carbon materials procurement (Buy Clean) and outreach programmes; not specific to these cells
+11884,programme,US-NEVI-CFI,
+11982,programme,US-H2HUBS,
+12109,programme,US-STATE-H2,
+12133,programme,US-STATE-H2,
+12454,excluded,,"Trade agreement, international partnership, declaration or list; partnerships are scored by the partnership framework"

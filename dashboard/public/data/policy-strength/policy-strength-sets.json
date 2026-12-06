@@ -1,0 +1,214 @@
+{
+  "schema": "osi-policy-strength-sets",
+  "sets": [
+    {
+      "set": "us_pilot",
+      "country": "USA",
+      "label": "United States",
+      "file": "policy-strength.json",
+      "records": 123,
+      "cells": 66,
+      "mean_strength": 30.5,
+      "mean_intensity": 49.2,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "jpn",
+      "country": "JPN",
+      "label": "Japan",
+      "file": "policy-strength-jpn.json",
+      "records": 40,
+      "cells": 66,
+      "mean_strength": 14.7,
+      "mean_intensity": 27.4,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "kor",
+      "country": "KOR",
+      "label": "Korea",
+      "file": "policy-strength-kor.json",
+      "records": 37,
+      "cells": 66,
+      "mean_strength": 14,
+      "mean_intensity": 26.7,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "aus",
+      "country": "AUS",
+      "label": "Australia",
+      "file": "policy-strength-aus.json",
+      "records": 43,
+      "cells": 66,
+      "mean_strength": 9.7,
+      "mean_intensity": 17.8,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "can",
+      "country": "CAN",
+      "label": "Canada",
+      "file": "policy-strength-can.json",
+      "records": 46,
+      "cells": 66,
+      "mean_strength": 16.1,
+      "mean_intensity": 31,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "gbr",
+      "country": "GBR",
+      "label": "United Kingdom",
+      "file": "policy-strength-gbr.json",
+      "records": 27,
+      "cells": 66,
+      "mean_strength": 10.8,
+      "mean_intensity": 15.2,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "fra",
+      "country": "FRA",
+      "label": "France",
+      "file": "policy-strength-fra.json",
+      "records": 52,
+      "cells": 66,
+      "mean_strength": 18.5,
+      "mean_intensity": 34.2,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "deu",
+      "country": "DEU",
+      "label": "Germany",
+      "file": "policy-strength-deu.json",
+      "records": 55,
+      "cells": 66,
+      "mean_strength": 15.6,
+      "mean_intensity": 34.7,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "ind",
+      "country": "IND",
+      "label": "India",
+      "file": "policy-strength-ind.json",
+      "records": 37,
+      "cells": 66,
+      "mean_strength": 16.9,
+      "mean_intensity": 23.3,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "ita",
+      "country": "ITA",
+      "label": "Italy",
+      "file": "policy-strength-ita.json",
+      "records": 51,
+      "cells": 66,
+      "mean_strength": 13.3,
+      "mean_intensity": 31.8,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "arg",
+      "country": "ARG",
+      "label": "Argentina",
+      "file": "policy-strength-arg.json",
+      "records": 11,
+      "cells": 66,
+      "mean_strength": 3.6,
+      "mean_intensity": 10.2,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "bra",
+      "country": "BRA",
+      "label": "Brazil",
+      "file": "policy-strength-bra.json",
+      "records": 29,
+      "cells": 66,
+      "mean_strength": 12.1,
+      "mean_intensity": 18.8,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "chn",
+      "country": "CHN",
+      "label": "China",
+      "file": "policy-strength-chn.json",
+      "records": 30,
+      "cells": 66,
+      "mean_strength": 10.8,
+      "mean_intensity": 24.4,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "idn",
+      "country": "IDN",
+      "label": "Indonesia",
+      "file": "policy-strength-idn.json",
+      "records": 16,
+      "cells": 66,
+      "mean_strength": 4.7,
+      "mean_intensity": 15.4,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "mex",
+      "country": "MEX",
+      "label": "Mexico",
+      "file": "policy-strength-mex.json",
+      "records": 10,
+      "cells": 66,
+      "mean_strength": 5.7,
+      "mean_intensity": 10.5,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "rus",
+      "country": "RUS",
+      "label": "Russia",
+      "file": "policy-strength-rus.json",
+      "records": 15,
+      "cells": 66,
+      "mean_strength": 7.8,
+      "mean_intensity": 15.9,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "sau",
+      "country": "SAU",
+      "label": "Saudi Arabia",
+      "file": "policy-strength-sau.json",
+      "records": 15,
+      "cells": 66,
+      "mean_strength": 5,
+      "mean_intensity": 8.6,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "zaf",
+      "country": "ZAF",
+      "label": "South Africa",
+      "file": "policy-strength-zaf.json",
+      "records": 15,
+      "cells": 66,
+      "mean_strength": 5.2,
+      "mean_intensity": 9.9,
+      "methodology_version": "0.9.0"
+    },
+    {
+      "set": "tur",
+      "country": "TUR",
+      "label": "Türkiye",
+      "file": "policy-strength-tur.json",
+      "records": 18,
+      "cells": 66,
+      "mean_strength": 8,
+      "mean_intensity": 13.9,
+      "methodology_version": "0.9.0"
+    }
+  ]
+}

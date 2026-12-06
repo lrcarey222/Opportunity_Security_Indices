@@ -1,0 +1,35 @@
+policy_id,decision,record_id,reason
+122,excluded,,"Plan, strategy, roadmap or declaration implemented through instruments recorded elsewhere"
+392,excluded,,"Fuel tax, biofuels, chrome ore, emissions rules, solar water heating, efficiency or old measure"
+825,excluded,,"Plan, strategy, roadmap or declaration implemented through instruments recorded elsewhere"
+1395,excluded,,"Fuel tax, biofuels, chrome ore, emissions rules, solar water heating, efficiency or old measure"
+1860,excluded,,"Fuel tax, biofuels, chrome ore, emissions rules, solar water heating, efficiency or old measure"
+2017,excluded,,"Fuel tax, biofuels, chrome ore, emissions rules, solar water heating, efficiency or old measure"
+2487,excluded,,"Fuel tax, biofuels, chrome ore, emissions rules, solar water heating, efficiency or old measure"
+2524,excluded,,"Plan, strategy, roadmap or declaration implemented through instruments recorded elsewhere"
+2532,excluded,,"Plan, strategy, roadmap or declaration implemented through instruments recorded elsewhere"
+2550,excluded,,"Fuel tax, biofuels, chrome ore, emissions rules, solar water heating, efficiency or old measure"
+2637,excluded,,"Fuel tax, biofuels, chrome ore, emissions rules, solar water heating, efficiency or old measure"
+2921,excluded,,"Plan, strategy, roadmap or declaration implemented through instruments recorded elsewhere"
+3998,excluded,,"Plan, strategy, roadmap or declaration implemented through instruments recorded elsewhere"
+6227,excluded,,"Fuel tax, biofuels, chrome ore, emissions rules, solar water heating, efficiency or old measure"
+6229,excluded,,"Fuel tax, biofuels, chrome ore, emissions rules, solar water heating, efficiency or old measure"
+6322,excluded,,"Fuel tax, biofuels, chrome ore, emissions rules, solar water heating, efficiency or old measure"
+6709,programme,ZAF-EMBEDDED-GENERATION,
+7603,excluded,,"Fuel tax, biofuels, chrome ore, emissions rules, solar water heating, efficiency or old measure"
+7762,excluded,,"Plan, strategy, roadmap or declaration implemented through instruments recorded elsewhere"
+7766,excluded,,"Fuel tax, biofuels, chrome ore, emissions rules, solar water heating, efficiency or old measure"
+7796,excluded,,"Plan, strategy, roadmap or declaration implemented through instruments recorded elsewhere"
+7902,programme,ZAF-RENEWABLE-TAX-INCENTIVES,
+8244,excluded,,"Plan, strategy, roadmap or declaration implemented through instruments recorded elsewhere"
+8264,programme,ZAF-REIPPPP,
+8893,excluded,,Trade agreement
+8914,excluded,,"Fuel tax, biofuels, chrome ore, emissions rules, solar water heating, efficiency or old measure"
+9324,programme,ZAF-TRANSMISSION-IPP,
+9619,excluded,,"Fuel tax, biofuels, chrome ore, emissions rules, solar water heating, efficiency or old measure"
+9829,excluded,,"Plan, strategy, roadmap or declaration implemented through instruments recorded elsewhere"
+9921,excluded,,Trade agreement
+10183,programme,ZAF-EPR,
+10446,excluded,,"Plan, strategy, roadmap or declaration implemented through instruments recorded elsewhere"
+10448,excluded,,"Plan, strategy, roadmap or declaration implemented through instruments recorded elsewhere"
+12418,excluded,,"Fuel tax, biofuels, chrome ore, emissions rules, solar water heating, efficiency or old measure"

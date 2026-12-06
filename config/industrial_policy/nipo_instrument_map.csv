@@ -1,0 +1,76 @@
+gta_intervention_type,instrument_id,mapping_confidence,note
+Financial grant,capital_grant,low,"GTA grants mix capital grants, R&D grants and demonstration funding; the record text decides. Default capital_grant."
+In-kind grant,capital_grant,low,"Land, equipment or services: closest to a capital grant."
+Production subsidy,production_incentive,medium,Per-unit or output-linked support.
+Price stabilisation,price_floor_cfd,medium,"Feed-in tariffs, CfDs, reference prices."
+Tax or social insurance relief,investment_tax_credit,low,"GTA does not separate investment from production credits; the record text decides."
+State loan,concessional_loan,medium,
+Lending support,concessional_loan,medium,
+Loan guarantee,loan_guarantee,high,
+Interest payment subsidy,concessional_loan,medium,
+Equity stake,public_equity,high,
+Debt purchase,public_equity,low,State purchase of corporate debt: risk capital rather than a loan programme.
+Financial investment support,public_equity,low,Public investment in funds and projects; may be a loan or equity.
+"State aid, unspecified",capital_grant,low,Form unspecified.
+"State aid, nes",capital_grant,low,Form unspecified.
+Import incentive,,low,"Supports importing users, not producers; no archetype (mostly Liberalising)."
+Trade finance,export_finance_promotion,high,
+Financial assistance in foreign market,export_finance_promotion,medium,
+Other export incentive,export_finance_promotion,medium,
+Tax-based export incentive,export_finance_promotion,medium,
+Export subsidy,export_finance_promotion,medium,
+Local content incentive,domestic_content_rule,medium,Incentive conditioned on domestic inputs.
+Local value added incentive,domestic_content_rule,medium,
+Local operations incentive,supplier_development_cluster,low,Incentive to locate operations domestically.
+Local labour incentive,workforce_skills,low,
+"Localisation, nes",domestic_content_rule,low,Mixes incentives and requirements.
+Local content requirement,domestic_content_rule,high,
+Local value added requirement,domestic_content_rule,high,
+Local operations requirement,domestic_content_rule,medium,
+Local labour requirement,domestic_content_rule,low,
+Trade balancing measure,domestic_content_rule,low,
+Public procurement localisation,domestic_content_rule,medium,Buy-domestic rule in public purchasing (not procurement as demand creation).
+Public procurement access,domestic_content_rule,medium,
+Public procurement preference margin,domestic_content_rule,medium,
+"Public procurement, nes",government_procurement,low,Includes offtake deals that are closer to demand creation (e.g. US DoD and MP Materials).
+Import tariff,import_tariff_or_restriction,high,
+Import tariff quota,import_tariff_or_restriction,high,
+Other import charges,import_tariff_or_restriction,high,
+Internal taxation of imports,import_tariff_or_restriction,medium,
+Minimum import price (tariff-based),import_tariff_or_restriction,medium,
+Import ban,import_tariff_or_restriction,high,
+Import quota,import_tariff_or_restriction,high,
+Import licensing requirement,import_tariff_or_restriction,medium,
+"Import-related non-tariff measure, nes",import_tariff_or_restriction,low,
+Import monitoring,import_tariff_or_restriction,low,
+Minimum import price (absolute floor),import_tariff_or_restriction,medium,
+Selective import channel restriction,import_tariff_or_restriction,low,
+Port restriction,import_tariff_or_restriction,low,
+Trade payment measure,import_tariff_or_restriction,low,
+Distribution restriction,import_tariff_or_restriction,low,
+Anti-dumping,trade_remedy,high,
+Anti-subsidy,trade_remedy,high,
+Anti-circumvention,trade_remedy,high,
+Safeguard,trade_remedy,high,
+Export ban,export_investment_controls,high,
+Export quota,export_investment_controls,high,
+Export licensing requirement,export_investment_controls,high,
+Export tax,export_investment_controls,medium,
+"Export-related non-tariff measure, nes",export_investment_controls,low,
+Export price benchmark,export_investment_controls,low,
+Local supply requirement for exports,export_investment_controls,medium,
+Export tariff quota,export_investment_controls,medium,
+FDI: Financial incentive,capital_grant,low,Investment incentive to foreign investors.
+FDI: Entry and ownership rule,export_investment_controls,medium,Investment screening and ownership limits.
+"FDI: Treatment and operations, nes",export_investment_controls,low,
+Corporate control order,export_investment_controls,medium,
+Controls on commercial transactions and investment instruments,export_investment_controls,low,
+Foreign customer limit,export_investment_controls,low,
+Controls on credit operations,,low,No archetype.
+Control on personal transactions,,low,No archetype.
+Labour market access,,low,No archetype.
+Intellectual property protection,,low,No archetype.
+Post-migration treatment,,low,No archetype.
+Repatriation & surrender requirements,,low,No archetype.
+Competitive devaluation,,low,No archetype.
+Instrument unclear,,low,No archetype.

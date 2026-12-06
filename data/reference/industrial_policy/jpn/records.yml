@@ -1,0 +1,1029 @@
+# Japan policy records: the 11 headline technologies x six stages (methodology 0.5.0). Draft, unreviewed (2026-11-25).
+#
+# Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
+# GTA NIPO and IEA PAMS entries folded in (jpn/nipo_screen.csv and jpn/pams_screen.csv record every candidate as folded
+# or excluded). Facts from statute or agency practice that are not in the repo's evidence say "verify". JBIC loans to
+# Japanese firms' overseas plants are excluded: they support outward investment, not the domestic cell.
+# Policies working against a cell are spillovers, never coverage.
+
+records:
+
+# ---- Batteries, minerals and Electric Vehicles -----------------------------------------------------------------------
+
+  - policy_id: JPN-ECONSEC-BATTERY
+    pams_ids: [9330]
+    country: JPN
+    policy_name: "Economic Security Promotion Act supply-assurance subsidies for storage batteries and battery materials (specified critical materials; JPY 350bn+ rounds 2022-25)"
+    source_database: gta_nipo
+    source_ids: ["ESPA 2022", "GTA NIPO"]
+    nipo_ids: [139484, 139486, 139487, 139983, 122904, 122906, 121317, 158187, 122903, 122908, 122909, 122989, 122893, 142815]
+    announcement_date: 2023-04-28
+    status: awarded
+    instrument_type_raw: "Financial grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security, competitiveness]
+    financial_value_usd: 4.65e+09
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high, note: "Toyota, Honda/GS Yuasa, Panasonic, Nissan, GS Yuasa cell plants (NIPO sum USD 4.65bn)."}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: high, note: "Separators (Asahi Kasei), cell cases (Aisan)."}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Binders, electrolyte additives, graphite (Kureha, Kanto Denka, Mitsubishi Chemical)."}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ESPA 2022", evidence: "Target of 150 GWh domestic cell capacity by 2030 (verify)."}
+      targeted_constraints: {value: [high_capital_cost, import_dependence], confidence: high, source: "ESPA 2022"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      reversal_risk: {value: low, confidence: medium, source: analyst, evidence: "Economic-security framing has cross-party support."}
+      materiality_gap_coverage: {value: 0.33, confidence: low, source: "ESPA 2022", evidence: "Subsidy up to one third of capex for cell plants (verify)."}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "METI", confidence: high, source: "ESPA 2022"}
+      implementation_capacity: {value: strong, confidence: medium, source: analyst}
+      conditionality: {value: performance_linked, confidence: medium, source: "ESPA 2022", evidence: "Supply-assurance plans with production and supply obligations (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-ECONSEC-MINERALS
+    country: JPN
+    policy_name: "Economic Security Promotion Act supply-assurance grants for critical minerals and magnets (nickel matte, nickel, rare earths, Shin-Etsu permanent magnets, recycling tests)"
+    source_database: gta_nipo
+    source_ids: ["ESPA 2022", "GTA NIPO"]
+    nipo_ids: [142832, 147895, 142833, 158452, 142860, 142862, 145146, 145147]
+    announcement_date: 2024-04-09
+    status: awarded
+    instrument_type_raw: "Financial grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    financial_value_usd: 3.788e+08
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: high, note: "Hyuga nickel matte, Japan Metals and Chemicals nickel (NIPO sum USD 379m)."}
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: high, note: "Shin-Etsu rare-earth production (USD 110m, 2026)."}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high, note: "Shin-Etsu permanent magnets, including a Vietnam subsidiary."}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: low, note: "Nippon Chemical recycling test (USD 10.5m)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ESPA 2022"}
+      targeted_constraints: {value: [import_dependence, high_capital_cost], confidence: high, source: "ESPA 2022"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      reversal_risk: {value: low, confidence: medium, source: analyst}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "METI / JOGMEC", confidence: high, source: "ESPA 2022"}
+      conditionality: {value: performance_linked, confidence: low, source: "ESPA 2022"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-JOGMEC-MINERALS
+    pams_ids: [10140, 5734]
+    country: JPN
+    policy_name: "JOGMEC risk money for overseas mineral equity, smelting and offtake (JOGMEC Act 2020 revision; 2023 policy for stable supply of important minerals)"
+    source_database: iea_pams
+    source_ids: ["JOGMEC Act", "IEA PAMS 10140"]
+    status: in_force
+    instrument_type_raw: "Equity and debt guarantees"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: high, note: "Equity in overseas lithium, nickel and graphite projects."}
+      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Wind, stage: Extraction, reach: direct, confidence: medium, note: "Lynas rare-earth investment with Sojitz (verify)."}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: medium, note: "Copper equity."}
+      - {tech: Batteries, stage: Refining, reach: indirect, confidence: medium, note: "The 2020 revision lets JOGMEC invest in overseas smelting."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 10140"}
+      targeted_constraints: {value: [import_dependence, high_capital_cost, external_constraints], confidence: high, source: "IEA PAMS 10140"}
+      legal_form: {value: statute, confidence: high, source: "JOGMEC Act"}
+      duration_years: {value: 10, confidence: high, source: "JOGMEC Act"}
+      reversal_risk: {value: low, confidence: medium, source: analyst}
+      coverage_band: {value: majority, confidence: medium, source: analyst}
+      owner: {value: "JOGMEC", confidence: high, source: "JOGMEC Act"}
+      implementation_capacity: {value: strong, confidence: medium, source: analyst, evidence: "Decades of upstream investing."}
+      additionality: {value: catalytic, confidence: low, source: analyst, evidence: "Takes risk shares trading houses would not hold alone (verify)."}
+      durability: {value: stable, confidence: high, source: "JOGMEC Act"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-RARE-METAL-STOCKPILE
+    country: JPN
+    policy_name: "National rare-metal stockpile held by JOGMEC (about 60 days of consumption for 34 metals, rare earths among them)"
+    source_database: statute
+    source_ids: ["JOGMEC Act"]
+    status: in_force
+    instrument_type_raw: "Strategic stockpile"
+    instrument_archetype: strategic_stockpile
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Lithium, cobalt, nickel (verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "JOGMEC Act"}
+      targeted_constraints: {value: [price_volatility_forward_markets, import_dependence], confidence: high, source: "JOGMEC Act"}
+      legal_form: {value: statute, confidence: high, source: "JOGMEC Act"}
+      duration_years: {value: 10, confidence: high, source: "JOGMEC Act"}
+      materiality_stringency_band: {value: medium, confidence: low, source: analyst, evidence: "About 60 days, more for some metals (verify)."}
+      coverage_band: {value: market_wide, confidence: medium, source: "JOGMEC Act"}
+      owner: {value: "JOGMEC", confidence: high, source: "JOGMEC Act"}
+      durability: {value: stable, confidence: high, source: "JOGMEC Act"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-ADCVD-EMD
+    country: JPN
+    policy_name: "Anti-dumping duty on electrolytic manganese dioxide from China"
+    source_database: gta_nipo
+    source_ids: ["GTA NIPO"]
+    nipo_ids: [18648]
+    announcement_date: 2008-09-01
+    status: in_force
+    instrument_type_raw: "Anti-dumping duty"
+    instrument_archetype: trade_remedy
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: implicit, confidence: high, source: "GTA NIPO"}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: regulation, confidence: high, source: "GTA NIPO"}
+      coverage_band: {value: segment, confidence: high, source: "GTA NIPO"}
+      owner: {value: "MOF / METI", confidence: high, source: "GTA NIPO"}
+      exit_logic: {value: sunset_or_review, confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-GI-AUTO
+    pams_ids: [9539]
+    country: JPN
+    policy_name: "Green Innovation Fund: next-generation batteries and motors for vehicles, and smart mobility"
+    source_database: gta_nipo
+    source_ids: ["GI Fund"]
+    nipo_ids: [115101, 115154]
+    announcement_date: 2022-07-19
+    status: awarded
+    instrument_type_raw: "R&D and demonstration grants"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [competitiveness]
+    financial_value_usd: 9.888e+08
+    mappings:
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high, note: "All-solid-state batteries, motors (NIPO USD 989m)."}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 9539"}
+      targeted_constraints: {value: [technology_performance_risk, learning_curve_cost], confidence: high, source: "IEA PAMS 9539"}
+      legal_form: {value: administrative_award, confidence: high, source: "GI Fund"}
+      duration_years: {value: 10, confidence: medium, source: "GI Fund", evidence: "Fund runs to 2030 (verify)."}
+      coverage_band: {value: firm_specific, confidence: high, source: "GI Fund"}
+      owner: {value: "NEDO / METI", confidence: high, source: "GI Fund"}
+      conditionality: {value: performance_linked, confidence: high, source: "GI Fund", evidence: "Stage gates with CEO commitments; funds can be clawed back (verify)."}
+      monitoring: {value: metrics_review_adjust, confidence: medium, source: "GI Fund"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-STRATEGIC-PRODUCTION-TAX
+    country: JPN
+    policy_name: "Strategic sectors domestic production promotion tax credit (2024): production-based credits for EVs (JPY 400,000 per vehicle), green steel, green chemicals, SAF and semiconductors for 10 years"
+    source_database: statute
+    source_ids: ["FY2024 tax reform"]
+    announcement_date: 2023-12-14
+    implementation_date: 2024-04-01
+    status: in_force
+    instrument_type_raw: "Production tax credit"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: high, note: "JPY 400,000 per EV or PHEV, JPY 200,000 per light EV (verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "FY2024 tax reform"}
+      targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: "FY2024 tax reform"}
+      legal_form: {value: statute, confidence: high, source: "FY2024 tax reform"}
+      duration_years: {value: 10, confidence: medium, source: "FY2024 tax reform", evidence: "Credit for 10 years from plan approval, tapering after year 7 (verify)."}
+      reversal_risk: {value: low, confidence: low, source: analyst}
+      materiality_stringency_band: {value: medium, confidence: low, source: analyst, evidence: "About 10% of an EV's production cost (verify)."}
+      coverage_band: {value: market_wide, confidence: high, source: "FY2024 tax reform"}
+      owner: {value: "MOF / METI", confidence: high, source: "FY2024 tax reform"}
+      conditionality: {value: eligibility_only, confidence: medium, source: "FY2024 tax reform", evidence: "Investment-plan approval; capped at a share of corporate tax (verify)."}
+      exit_logic: {value: scheduled_taper, confidence: medium, source: "FY2024 tax reform"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-CEV-SUBSIDY
+    country: JPN
+    policy_name: "Clean Energy Vehicle (CEV) purchase subsidy (up to about JPY 900,000 per EV, tied since 2024 to makers' charging, repair and supply-security commitments)"
+    source_database: statute
+    source_ids: ["METI CEV"]
+    status: in_force
+    instrument_type_raw: "Purchase subsidy"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Electric Vehicles, stage: Assembly, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "METI CEV", evidence: "100% electrified new car sales by 2035 (verify)."}
+      targeted_constraints: {value: [high_capital_cost, behavioural_inertia], confidence: high, source: "METI CEV"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "METI CEV"}
+      reversal_risk: {value: medium, confidence: low, source: analyst, evidence: "Annual budget; criteria revised each year."}
+      materiality_stringency_band: {value: medium, confidence: low, source: analyst}
+      coverage_band: {value: market_wide, confidence: high, source: "METI CEV"}
+      owner: {value: "METI", confidence: high, source: "METI CEV"}
+      conditionality: {value: performance_linked, confidence: medium, source: "METI CEV", evidence: "Amount scored on the maker's charging, after-sales and supply-chain commitments (verify)."}
+      durability: {value: cliff_risk, confidence: low, source: analyst}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-EV-CHARGING
+    pams_ids: [11137, 1831]
+    country: JPN
+    policy_name: "Subsidies for EV chargers and hydrogen refuelling stations (target 300,000 chargers by 2030)"
+    source_database: iea_pams
+    source_ids: ["IEA PAMS 11137"]
+    status: in_force
+    instrument_type_raw: "Infrastructure subsidy"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low, note: "Refuelling stations."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 11137"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "IEA PAMS 11137"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "IEA PAMS 11137"}
+      coverage_band: {value: market_wide, confidence: medium, source: "IEA PAMS 11137"}
+      owner: {value: "METI", confidence: high, source: "IEA PAMS 11137"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-ECO-CAR-TAX
+    pams_ids: [1286, 6586]
+    country: JPN
+    policy_name: "Eco-car tax reductions (vehicle weight tax and environmental performance tax exemptions for EVs)"
+    source_database: iea_pams
+    source_ids: ["IEA PAMS 1286"]
+    status: in_force
+    instrument_type_raw: "Tax exemption"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 1286"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "IEA PAMS 1286"}
+      legal_form: {value: statute, confidence: high, source: "IEA PAMS 1286"}
+      reversal_risk: {value: medium, confidence: low, source: analyst, evidence: "Renewed in each tax reform, criteria tightened over time."}
+      materiality_stringency_band: {value: low, confidence: low, source: analyst}
+      coverage_band: {value: market_wide, confidence: high, source: "IEA PAMS 1286"}
+      owner: {value: "MOF / MLIT", confidence: high, source: "IEA PAMS 1286"}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: "IEA PAMS 1286"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-BATTERY-COLLECTION
+    country: JPN
+    policy_name: "Small rechargeable battery collection under the Act on the Promotion of Effective Utilization of Resources (JBRC) and the 2025 amendment on recycled-material use"
+    source_database: statute
+    source_ids: ["Resources Utilization Act"]
+    status: in_force
+    instrument_type_raw: "Producer take-back obligation"
+    instrument_archetype: circularity_mandate
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Recovery, reach: indirect, confidence: low, note: "EV packs are collected under the automobile recycling scheme (verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: "Resources Utilization Act"}
+      targeted_constraints: {value: [end_of_life_circularity], confidence: high, source: "Resources Utilization Act"}
+      legal_form: {value: statute, confidence: high, source: "Resources Utilization Act"}
+      materiality_stringency_band: {value: low, confidence: low, source: analyst, evidence: "Collection duty without recovery-rate or recycled-content targets for EV cells (verify)."}
+      coverage_band: {value: majority, confidence: low, source: analyst}
+      owner: {value: "METI / MOE", confidence: high, source: "Resources Utilization Act"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+# ---- Solar, Wind, Grid ---------------------------------------------------------------------------------------------
+
+  - policy_id: JPN-GI-PEROVSKITE
+    pams_ids: [9532]
+    country: JPN
+    policy_name: "Green Innovation Fund next-generation (perovskite and tandem) solar cell development and demonstration projects"
+    source_database: gta_nipo
+    source_ids: ["GI Fund"]
+    nipo_ids: [115237, 153429, 153413, 153449, 158284]
+    announcement_date: 2021-11-01
+    status: awarded
+    instrument_type_raw: "R&D and demonstration grants"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [competitiveness]
+    financial_value_usd: 1.186e+09
+    mappings:
+      - {tech: Solar, stage: Components, reach: direct, confidence: high, note: "Perovskite and tandem cells (NIPO sum USD 1.19bn)."}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 9532", evidence: "20 GW of perovskite by 2040 (verify)."}
+      targeted_constraints: {value: [technology_performance_risk, learning_curve_cost], confidence: high, source: "IEA PAMS 9532"}
+      legal_form: {value: administrative_award, confidence: high, source: "GI Fund"}
+      duration_years: {value: 8, confidence: medium, source: "GI Fund"}
+      coverage_band: {value: firm_specific, confidence: high, source: "GI Fund"}
+      owner: {value: "NEDO / METI", confidence: high, source: "GI Fund"}
+      conditionality: {value: performance_linked, confidence: high, source: "GI Fund"}
+      monitoring: {value: metrics_review_adjust, confidence: medium, source: "GI Fund"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-GX-RE-SUPPLY-CHAIN
+    pams_ids: [9522]
+    country: JPN
+    policy_name: "GX supply-chain capital subsidies for perovskite solar, offshore wind components and water electrolysers (FY2024-)"
+    source_database: iea_pams
+    source_ids: ["IEA PAMS 9522"]
+    announcement_date: 2024-01-01
+    status: in_force
+    instrument_type_raw: "Capital subsidy"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Wind, stage: Components, reach: direct, confidence: high, note: "Floating foundations, blades, generators (verify)."}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Assembly, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 9522"}
+      targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "IEA PAMS 9522"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "IEA PAMS 9522", evidence: "Funded from GX transition bonds."}
+      reversal_risk: {value: low, confidence: low, source: analyst}
+      coverage_band: {value: segment, confidence: medium, source: "IEA PAMS 9522"}
+      owner: {value: "METI", confidence: high, source: "IEA PAMS 9522"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-FIT-FIP
+    pams_ids: [2996, 6550]
+    country: JPN
+    policy_name: "Renewable feed-in tariff (2012) and feed-in premium (2022) with solar auctions (Renewable Energy Special Measures Act)"
+    source_database: iea_pams
+    source_ids: ["IEA PAMS 6550"]
+    announcement_date: 2011-08-30
+    implementation_date: 2012-07-01
+    status: in_force
+    instrument_type_raw: "Feed-in tariff / premium"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: high, note: "Highest tariffs for small geothermal (verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 6550"}
+      targeted_constraints: {value: [price_volatility_forward_markets, demand_creation, counterparty_credit_risk], confidence: high, source: "IEA PAMS 6550"}
+      legal_form: {value: statute, confidence: high, source: "IEA PAMS 6550"}
+      duration_years: {value: 20, confidence: high, source: "IEA PAMS 6550", evidence: "20-year support per project (15 for geothermal; verify)."}
+      reversal_risk: {value: low, confidence: medium, source: analyst}
+      coverage_band: {value: market_wide, confidence: high, source: "IEA PAMS 6550"}
+      owner: {value: "METI / OCCTO", confidence: high, source: "IEA PAMS 6550"}
+      implementation_capacity: {value: strong, confidence: medium, source: analyst}
+      exit_logic: {value: scheduled_taper, confidence: medium, source: "IEA PAMS 6550", evidence: "Tariffs fall each year; large projects moved to auctions and the premium."}
+      monitoring: {value: metrics_review_adjust, confidence: medium, source: "IEA PAMS 6550"}
+      durability: {value: stable, confidence: medium, source: analyst}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-OFFSHORE-WIND-ACT
+    pams_ids: [4056]
+    country: JPN
+    policy_name: "Act on Promoting the Utilization of Sea Areas for Renewable Energy (2018): promotion zones, centralised auctions with 30-year occupancy, extended to the EEZ in 2025"
+    source_database: iea_pams
+    source_ids: ["IEA PAMS 4056"]
+    announcement_date: 2018-11-30
+    status: in_force
+    instrument_type_raw: "Site designation and auctions"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 4056", evidence: "10 GW of offshore wind awarded by 2030, 30-45 GW by 2040 (verify)."}
+      targeted_constraints: {value: [land_permits_consent, demand_creation], confidence: high, source: "IEA PAMS 4056"}
+      legal_form: {value: statute, confidence: high, source: "IEA PAMS 4056"}
+      duration_years: {value: 30, confidence: high, source: "IEA PAMS 4056"}
+      reversal_risk: {value: low, confidence: medium, source: analyst}
+      coverage_band: {value: market_wide, confidence: high, source: "IEA PAMS 4056"}
+      owner: {value: "METI / MLIT", confidence: high, source: "IEA PAMS 4056"}
+      implementation_capacity: {value: thin, confidence: medium, source: analyst, evidence: "Round 1 winner (Mitsubishi) withdrew in 2025 on cost; auction rules revised (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-GI-OFFSHORE-WIND
+    pams_ids: [9531]
+    country: JPN
+    policy_name: "Green Innovation Fund offshore wind project (JPY 120bn): floating foundations, next-generation turbines and demonstrations"
+    source_database: gta_nipo
+    source_ids: ["GI Fund"]
+    nipo_ids: [115157, 153428, 153452]
+    announcement_date: 2021-12-01
+    status: awarded
+    instrument_type_raw: "R&D and demonstration grants"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [competitiveness, deployment]
+    financial_value_usd: 1.051e+09
+    mappings:
+      - {tech: Wind, stage: Components, reach: direct, confidence: high, note: "Floating foundations, blades, mooring (NIPO USD 1.05bn)."}
+      - {tech: Wind, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: medium, note: "Floating demonstration farms."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 9531"}
+      targeted_constraints: {value: [technology_performance_risk, learning_curve_cost], confidence: high, source: "IEA PAMS 9531"}
+      legal_form: {value: administrative_award, confidence: high, source: "GI Fund"}
+      coverage_band: {value: firm_specific, confidence: high, source: "GI Fund"}
+      owner: {value: "NEDO / METI", confidence: high, source: "GI Fund"}
+      conditionality: {value: performance_linked, confidence: high, source: "GI Fund"}
+      monitoring: {value: metrics_review_adjust, confidence: medium, source: "GI Fund"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-OCCTO-MASTER-PLAN
+    country: JPN
+    policy_name: "OCCTO wide-area grid master plan (2023; JPY 6-7tn of inter-regional links, HVDC from Hokkaido) with the grid-investment cost recovery scheme"
+    source_database: statute
+    source_ids: ["Electricity Business Act", OCCTO]
+    announcement_date: 2023-03-29
+    status: in_force
+    instrument_type_raw: "Grid planning and cost recovery"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment, security]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: medium, note: "Links offshore-wind areas in Hokkaido and Tohoku to demand."}
+      - {tech: Electric Grid, stage: Assembly, reach: indirect, confidence: medium, note: "Demand for HVDC cables and converters."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: OCCTO}
+      targeted_constraints: {value: [network_coordination, first_mover_coordination], confidence: high, source: OCCTO}
+      legal_form: {value: statute, confidence: medium, source: "Electricity Business Act", evidence: "Statutory planning duty; individual links approved one by one (verify)."}
+      reversal_risk: {value: low, confidence: low, source: analyst}
+      coverage_band: {value: market_wide, confidence: high, source: OCCTO}
+      owner: {value: "OCCTO / METI", confidence: high, source: OCCTO}
+      implementation_capacity: {value: adequate, confidence: low, source: analyst}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-LTDA
+    pams_ids: [11672, 11855]
+    country: JPN
+    policy_name: "Long-Term Decarbonisation Power Source Auction (from FY2023): 20-year fixed capacity payments for new storage, nuclear, hydrogen/ammonia co-firing, geothermal and transitional LNG"
+    source_database: iea_pams
+    source_ids: ["IEA PAMS 11672", OCCTO]
+    announcement_date: 2023-04-01
+    status: in_force
+    instrument_type_raw: "Capacity auction with long-term revenue"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment, security]
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high, note: "Storage took a large share of the first rounds (verify)."}
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium, note: "New build and safety upgrades eligible (verify)."}
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium, note: "Transitional LNG and co-firing retrofits."}
+      - {tech: Coal, stage: Deployment, reach: indirect, confidence: low, note: "Ammonia co-firing retrofits of coal units."}
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low, note: "Hydrogen co-firing creates offtake."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 11672"}
+      targeted_constraints: {value: [price_volatility_forward_markets, high_capital_cost, counterparty_credit_risk, market_design], confidence: high, source: OCCTO}
+      legal_form: {value: regulation, confidence: high, source: OCCTO}
+      duration_years: {value: 20, confidence: high, source: OCCTO}
+      reversal_risk: {value: low, confidence: low, source: analyst}
+      materiality_gap_coverage: {value: 0.9, confidence: low, source: OCCTO, evidence: "Fixed payment sized to recover capex; about 90% of other market revenue is returned (verify)."}
+      coverage_band: {value: market_wide, confidence: medium, source: OCCTO}
+      owner: {value: "OCCTO / METI", confidence: high, source: OCCTO}
+      implementation_capacity: {value: strong, confidence: low, source: analyst}
+      conditionality: {value: performance_linked, confidence: medium, source: OCCTO, evidence: "Availability obligations with penalties (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+# ---- Nuclear -------------------------------------------------------------------------------------------------------
+
+  - policy_id: JPN-GX-POWER-SUPPLY-ACT
+    pams_ids: [9536]
+    country: JPN
+    policy_name: "GX Decarbonisation Power Supply Act (2023): operation beyond 60 years by excluding shutdown periods, state support for restarts, and the 2025 plan's maximum use of nuclear"
+    source_database: iea_pams
+    source_ids: ["IEA PAMS 9536"]
+    announcement_date: 2023-05-31
+    implementation_date: 2025-06-06
+    status: in_force
+    instrument_type_raw: "Statute"
+    instrument_archetype: permitting_reform
+    stated_objectives: [deployment, security]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 9536"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "IEA PAMS 9536", evidence: "Licensing and lifetime rules; local consent still binds restarts."}
+      legal_form: {value: statute, confidence: high, source: "IEA PAMS 9536"}
+      reversal_risk: {value: low, confidence: medium, source: analyst}
+      coverage_band: {value: market_wide, confidence: high, source: "IEA PAMS 9536"}
+      owner: {value: "METI; Nuclear Regulation Authority", confidence: high, source: "IEA PAMS 9536"}
+      implementation_capacity: {value: thin, confidence: medium, source: analyst, evidence: "Restarts depend on prefectural consent and NRA review; 14 of 33 units running (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-NEXTGEN-REACTOR-RDD
+    country: JPN
+    policy_name: "Next-generation reactor development: innovative light-water reactor, JAEA high-temperature gas reactor demonstration, fast reactor design (GX budget)"
+    source_database: statute
+    source_ids: ["GX Basic Policy 2023"]
+    status: in_force
+    instrument_type_raw: "R&D and demonstration funding"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [competitiveness, deployment]
+    mappings:
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GX Basic Policy 2023"}
+      targeted_constraints: {value: [technology_performance_risk, state_capacity_workforce], confidence: medium, source: "GX Basic Policy 2023", evidence: "Keeping the supply chain and skills alive."}
+      legal_form: {value: budget_appropriation, confidence: high, source: "GX Basic Policy 2023"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "GX Basic Policy 2023"}
+      owner: {value: "METI / MEXT / JAEA", confidence: high, source: "GX Basic Policy 2023"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-NUCLEAR-FUEL
+    country: JPN
+    policy_name: "Economic Security Promotion Act grant to Japan Nuclear Fuel Limited for enriched-uranium production (JPY 10bn, 2024)"
+    source_database: gta_nipo
+    source_ids: ["ESPA 2022", "GTA NIPO"]
+    nipo_ids: [142831]
+    announcement_date: 2024-12-23
+    status: awarded
+    instrument_type_raw: "Financial grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    financial_value_usd: 6.37e+07
+    mappings:
+      - {tech: Nuclear, stage: Refining, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO"}
+      targeted_constraints: {value: [import_dependence, high_capital_cost], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      materiality_stringency_band: {value: low, confidence: low, source: analyst, evidence: "USD 64m against a multi-billion expansion (verify)."}
+      coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
+      owner: {value: "METI", confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-REPROCESSING-FUND
+    country: JPN
+    policy_name: "Spent Fuel Reprocessing Implementation Act (2016): utilities' mandatory contributions to the Nuclear Reprocessing Organization funding Rokkasho reprocessing and MOX"
+    source_database: statute
+    source_ids: ["Reprocessing Implementation Act 2016"]
+    status: in_force
+    instrument_type_raw: "Mandatory funding levy"
+    instrument_archetype: circularity_mandate
+    stated_objectives: [security]
+    mappings:
+      - {tech: Nuclear, stage: Recovery, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Reprocessing Implementation Act 2016"}
+      targeted_constraints: {value: [end_of_life_circularity, fiscal_sustainability], confidence: high, source: "Reprocessing Implementation Act 2016"}
+      legal_form: {value: statute, confidence: high, source: "Reprocessing Implementation Act 2016"}
+      duration_years: {value: 10, confidence: high, source: "Reprocessing Implementation Act 2016"}
+      coverage_band: {value: market_wide, confidence: high, source: "Reprocessing Implementation Act 2016"}
+      owner: {value: "NuRO / METI", confidence: high, source: "Reprocessing Implementation Act 2016"}
+      implementation_capacity: {value: thin, confidence: medium, source: analyst, evidence: "Rokkasho completion postponed 27 times; now targeted for FY2026 (verify)."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-NUMO-DISPOSAL
+    country: JPN
+    policy_name: "Final Disposal Act (2000) siting process for high-level waste: NUMO literature surveys (Suttsu, Kamoenai, Genkai) with grants to host municipalities"
+    source_database: statute
+    source_ids: ["Final Disposal Act 2000"]
+    status: in_force
+    instrument_type_raw: "Siting process and host grants"
+    instrument_archetype: permitting_reform
+    stated_objectives: [security]
+    mappings:
+      - {tech: Nuclear, stage: Recovery, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Final Disposal Act 2000"}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "Final Disposal Act 2000"}
+      legal_form: {value: statute, confidence: high, source: "Final Disposal Act 2000"}
+      coverage_band: {value: market_wide, confidence: high, source: "Final Disposal Act 2000"}
+      owner: {value: "NUMO / METI", confidence: high, source: "Final Disposal Act 2000"}
+      implementation_capacity: {value: thin, confidence: medium, source: analyst, evidence: "25 years without a site past the literature survey."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+# ---- Gas, oil, coal ------------------------------------------------------------------------------------------------
+
+  - policy_id: JPN-JOGMEC-UPSTREAM
+    country: JPN
+    policy_name: "JOGMEC risk money for overseas oil, gas and LNG equity (target 60% self-developed supply by 2040) and NEXI/JBIC upstream finance"
+    source_database: statute
+    source_ids: ["JOGMEC Act"]
+    status: in_force
+    instrument_type_raw: "Equity, debt guarantees and loans"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    mappings:
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: high, note: "Equity in Australian, US and Mozambique LNG upstream (verify)."}
+      - {tech: Gas, stage: Refining, reach: direct, confidence: medium, note: "Liquefaction equity abroad."}
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Coal, stage: Extraction, reach: indirect, confidence: low, note: "Coal equity mostly by trading houses without JOGMEC support."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "JOGMEC Act"}
+      targeted_constraints: {value: [external_constraints, import_dependence, high_capital_cost, price_volatility_forward_markets], confidence: high, source: "JOGMEC Act", evidence: "Equity supply hedges price spikes and supply shocks."}
+      legal_form: {value: statute, confidence: high, source: "JOGMEC Act"}
+      duration_years: {value: 10, confidence: high, source: "JOGMEC Act"}
+      reversal_risk: {value: low, confidence: medium, source: analyst}
+      coverage_band: {value: majority, confidence: medium, source: analyst}
+      owner: {value: "JOGMEC; JBIC; NEXI", confidence: high, source: "JOGMEC Act"}
+      implementation_capacity: {value: strong, confidence: medium, source: analyst}
+      durability: {value: stable, confidence: high, source: "JOGMEC Act"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-STRATEGIC-BUFFER-LNG
+    country: JPN
+    policy_name: "Strategic Buffer LNG (from Dec 2023): METI-funded reserve of LNG cargoes held by JERA for supply emergencies"
+    source_database: gta_nipo
+    source_ids: ["GTA NIPO"]
+    nipo_ids: [142888, 142889]
+    announcement_date: 2023-11-24
+    status: in_force
+    instrument_type_raw: "Financial grant"
+    instrument_archetype: strategic_stockpile
+    stated_objectives: [security]
+    financial_value_usd: 1.776e+08
+    mappings:
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: high, note: "At least one cargo a month in winter (verify)."}
+      - {tech: Gas, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO"}
+      targeted_constraints: {value: [price_volatility_forward_markets, external_constraints], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: administrative_award, confidence: high, source: "GTA NIPO"}
+      materiality_stringency_band: {value: low, confidence: low, source: analyst, evidence: "A few cargoes against about 65 Mt a year of imports."}
+      coverage_band: {value: market_wide, confidence: medium, source: "GTA NIPO"}
+      owner: {value: "METI / JERA", confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-OIL-STOCKPILE
+    pams_ids: [10638]
+    country: JPN
+    policy_name: "Oil stockpiling (Oil Stockpiling Act): national reserve and mandatory private stocks (over 200 days), with 2026 releases to refiners"
+    source_database: gta_nipo
+    source_ids: ["Oil Stockpiling Act", "GTA NIPO"]
+    nipo_ids: [153902, 154581]
+    status: in_force
+    instrument_type_raw: "Strategic stockpile"
+    instrument_archetype: strategic_stockpile
+    stated_objectives: [security]
+    mappings:
+      - {tech: Oil, stage: Refining, reach: direct, confidence: high}
+      - {tech: Oil, stage: Deployment, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Oil Stockpiling Act"}
+      targeted_constraints: {value: [price_volatility_forward_markets, external_constraints], confidence: high, source: "Oil Stockpiling Act"}
+      legal_form: {value: statute, confidence: high, source: "Oil Stockpiling Act"}
+      duration_years: {value: 10, confidence: high, source: "Oil Stockpiling Act"}
+      materiality_stringency_band: {value: high, confidence: medium, source: "Oil Stockpiling Act", evidence: "Over 200 days of net imports (verify)."}
+      coverage_band: {value: market_wide, confidence: high, source: "Oil Stockpiling Act"}
+      owner: {value: "METI / JOGMEC", confidence: high, source: "Oil Stockpiling Act"}
+      implementation_capacity: {value: strong, confidence: medium, source: analyst}
+      durability: {value: stable, confidence: high, source: "Oil Stockpiling Act"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-JBIC-NEXI-ENERGY-EXPORTS
+    country: JPN
+    policy_name: "NEXI insurance and JBIC loans for exports of Japanese power equipment (gas turbines, geothermal turbines, nuclear components)"
+    source_database: gta_nipo
+    source_ids: ["GTA NIPO"]
+    nipo_ids: [134850, 134864]
+    status: in_force
+    instrument_type_raw: "Export credit insurance"
+    instrument_archetype: export_finance_promotion
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Gas, stage: Assembly, reach: direct, confidence: medium, note: "MHI gas turbines to Mexico (NIPO)."}
+      - {tech: Gas, stage: Components, reach: direct, confidence: medium}
+      - {tech: Geothermal, stage: Components, reach: indirect, confidence: low, note: "Geothermal turbine exports (verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GTA NIPO"}
+      targeted_constraints: {value: [demand_creation, counterparty_credit_risk], confidence: high, source: "GTA NIPO"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "GTA NIPO"}
+      coverage_band: {value: segment, confidence: medium, source: "GTA NIPO"}
+      owner: {value: "NEXI; JBIC", confidence: high, source: "GTA NIPO"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-COAL-EFFICIENCY-STANDARD
+    country: JPN
+    policy_name: "Energy Conservation Act generation-efficiency benchmark (43% for coal by FY2030), phasing down inefficient coal units, with ammonia co-firing counted"
+    source_database: statute
+    source_ids: ["Energy Conservation Act"]
+    announcement_date: 2021-04-01
+    status: in_force
+    instrument_type_raw: "Efficiency standard"
+    instrument_archetype: performance_standard
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Coal, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Energy Conservation Act"}
+      targeted_constraints: {value: [pricing_externalities, incumbent_resistance], confidence: medium, source: "Energy Conservation Act"}
+      legal_form: {value: regulation, confidence: high, source: "Energy Conservation Act"}
+      materiality_stringency_band: {value: low, confidence: low, source: analyst, evidence: "Counts co-firing and averages across fleets, so few units close (verify)."}
+      coverage_band: {value: market_wide, confidence: high, source: "Energy Conservation Act"}
+      owner: {value: "METI", confidence: high, source: "Energy Conservation Act"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-GX-ETS
+    country: JPN
+    policy_name: "GX emissions trading (GX League; mandatory for large emitters from FY2026) and the fossil-fuel levy from FY2028 (GX Promotion Act)"
+    source_database: statute
+    source_ids: ["GX Promotion Act 2023"]
+    announcement_date: 2023-05-12
+    status: in_force
+    instrument_type_raw: "Emissions trading and carbon levy"
+    instrument_archetype: carbon_pricing
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low}
+      - {tech: Gas, stage: Recovery, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "GX Promotion Act 2023"}
+      targeted_constraints: {value: [pricing_externalities], confidence: high, source: "GX Promotion Act 2023"}
+      legal_form: {value: statute, confidence: high, source: "GX Promotion Act 2023"}
+      reversal_risk: {value: low, confidence: low, source: analyst}
+      materiality_stringency_band: {value: low, confidence: medium, source: analyst, evidence: "Price ceiling and free allocation keep the early price low (verify)."}
+      coverage_band: {value: majority, confidence: medium, source: "GX Promotion Act 2023"}
+      owner: {value: "METI", confidence: high, source: "GX Promotion Act 2023"}
+      exit_logic: {value: none, confidence: low, source: analyst}
+    spillovers:
+      - {tech: Coal, stage: Deployment, direction: negative, mechanism: "Carbon cost on coal generation from FY2026 and a levy from FY2028.", source: "GX Promotion Act 2023"}
+      - {tech: Gas, stage: Deployment, direction: negative, mechanism: "Carbon cost on gas generation.", source: "GX Promotion Act 2023"}
+    record_status: pilot_unreviewed
+
+# ---- Geothermal, Green Hydrogen ------------------------------------------------------------------------------------
+
+  - policy_id: JPN-JOGMEC-GEOTHERMAL
+    country: JPN
+    policy_name: "JOGMEC geothermal exploration: government surveys, exploration subsidies, equity and debt guarantees, and the 2021 easing of natural-park rules"
+    source_database: statute
+    source_ids: ["JOGMEC Act", "Natural Parks Act guidance 2021"]
+    status: in_force
+    instrument_type_raw: "Surveys, subsidies and risk money"
+    instrument_archetype: public_data_information
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Geothermal, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Geothermal, stage: Deployment, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "JOGMEC Act", evidence: "Double geothermal capacity by 2030 (verify)."}
+      targeted_constraints: {value: [public_data_gaps, technology_performance_risk, land_permits_consent], confidence: high, source: "JOGMEC Act"}
+      legal_form: {value: statute, confidence: high, source: "JOGMEC Act"}
+      duration_years: {value: 10, confidence: high, source: "JOGMEC Act"}
+      coverage_band: {value: market_wide, confidence: medium, source: "JOGMEC Act"}
+      owner: {value: "JOGMEC / MOE", confidence: high, source: "JOGMEC Act"}
+      implementation_capacity: {value: adequate, confidence: low, source: analyst}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-H2-CFD
+    pams_ids: [11428, 11949]
+    country: JPN
+    policy_name: "Hydrogen Society Promotion Act (2024): 15-year price-gap support (about JPY 3tn) for low-carbon hydrogen and ammonia supply"
+    source_database: iea_pams
+    source_ids: ["Hydrogen Society Promotion Act 2024"]
+    announcement_date: 2024-05-17
+    status: in_force
+    instrument_type_raw: "Contract for difference"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: high, note: "Includes imported and blue hydrogen and ammonia; not green-only."}
+      - {tech: Green Hydrogen, stage: Assembly, reach: indirect, confidence: low}
+      - {tech: Coal, stage: Deployment, reach: indirect, confidence: low, note: "Ammonia for co-firing."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Hydrogen Society Promotion Act 2024", evidence: "3 Mt by 2030, 12 Mt by 2040 (verify)."}
+      targeted_constraints: {value: [learning_curve_cost, demand_creation, price_volatility_forward_markets], confidence: high, source: "Hydrogen Society Promotion Act 2024"}
+      legal_form: {value: statute, confidence: high, source: "Hydrogen Society Promotion Act 2024"}
+      duration_years: {value: 15, confidence: high, source: "Hydrogen Society Promotion Act 2024"}
+      reversal_risk: {value: low, confidence: low, source: analyst}
+      materiality_stringency_band: {value: high, confidence: low, source: analyst, evidence: "Covers the full gap to the fossil reference price (verify)."}
+      coverage_band: {value: segment, confidence: medium, source: "Hydrogen Society Promotion Act 2024", evidence: "A handful of selected supply chains."}
+      owner: {value: "METI / JOGMEC", confidence: high, source: "Hydrogen Society Promotion Act 2024"}
+      conditionality: {value: performance_linked, confidence: medium, source: "Hydrogen Society Promotion Act 2024", evidence: "Carbon-intensity threshold and supply plans."}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-H2-HUB-INFRA
+    pams_ids: [11645]
+    country: JPN
+    policy_name: "Support for shared hydrogen and ammonia supply infrastructure (hubs and terminals) under the Hydrogen Society Promotion Act"
+    source_database: iea_pams
+    source_ids: ["IEA PAMS 11645"]
+    announcement_date: 2024-05-17
+    status: in_force
+    instrument_type_raw: "Infrastructure subsidy"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 11645"}
+      targeted_constraints: {value: [network_coordination, first_mover_coordination], confidence: high, source: "IEA PAMS 11645"}
+      legal_form: {value: statute, confidence: high, source: "IEA PAMS 11645"}
+      coverage_band: {value: segment, confidence: medium, source: "IEA PAMS 11645"}
+      owner: {value: "METI", confidence: high, source: "IEA PAMS 11645"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-GI-HYDROGEN
+    pams_ids: [6390]
+    country: JPN
+    policy_name: "Green Innovation Fund hydrogen projects: large-scale supply chain and water electrolysis using renewable power"
+    source_database: gta_nipo
+    source_ids: ["GI Fund"]
+    nipo_ids: [153410]
+    announcement_date: 2021-08-01
+    status: awarded
+    instrument_type_raw: "R&D and demonstration grants"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [competitiveness]
+    financial_value_usd: 2.279e+08
+    mappings:
+      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 6390"}
+      targeted_constraints: {value: [technology_performance_risk, learning_curve_cost], confidence: high, source: "IEA PAMS 6390"}
+      legal_form: {value: administrative_award, confidence: high, source: "GI Fund"}
+      coverage_band: {value: firm_specific, confidence: high, source: "GI Fund"}
+      owner: {value: "NEDO / METI", confidence: high, source: "GI Fund"}
+      conditionality: {value: performance_linked, confidence: high, source: "GI Fund"}
+      monitoring: {value: metrics_review_adjust, confidence: medium, source: "GI Fund"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+# ---- Added 2026-11-26 after the competitiveness-gap review (web-checked where noted) ----------------------------------
+
+  - policy_id: JPN-GRID-STORAGE-SUBSIDY
+    country: JPN
+    policy_name: "METI grid-scale battery storage subsidy (FY2025: JPY 36.3bn to 37 projects; up to 50% of costs, JPY 4bn cap) and Tokyo's grid-storage subsidy"
+    source_database: statute
+    source_ids: ["METI / SII grid storage subsidy"]
+    source_url: https://japanenergyhub.com/news/meti-fy2025-grid-scale-bess-subsidy
+    announcement_date: 2025-12-01
+    status: awarded
+    instrument_type_raw: "Capital subsidy"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    financial_value_usd: 2.28e+08
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "METI / SII grid storage subsidy"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "METI / SII grid storage subsidy"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "METI / SII grid storage subsidy"}
+      materiality_gap_coverage: {value: 0.5, confidence: medium, source: "METI / SII grid storage subsidy", evidence: "Up to 50% of eligible costs for systems of 10 MW or more."}
+      coverage_band: {value: segment, confidence: medium, source: "METI / SII grid storage subsidy", evidence: "37 projects in FY2025."}
+      owner: {value: "METI / SII; Tokyo Metropolitan Government", confidence: high, source: "METI / SII grid storage subsidy"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-NUCLEAR-SUPPLY-CHAIN
+    country: JPN
+    policy_name: "Nuclear industrial-base strengthening subsidies (原子力産業基盤強化事業) and the METI-JAIF Nuclear Supply Chain Platform (2023-): supplier skills, equipment and domestic fuel and component supply for next-generation reactors"
+    source_database: statute
+    source_ids: ["METI nuclear supply chain"]
+    source_url: https://www.meti.go.jp/english/press/2023/0929_001.html
+    announcement_date: 2023-09-29
+    status: in_force
+    instrument_type_raw: "Supplier subsidies and platform"
+    instrument_archetype: supplier_development_cluster
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Nuclear, stage: Components, reach: direct, confidence: high, note: "About 200 platform members (2025)."}
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Nuclear, stage: Refining, reach: indirect, confidence: low, note: "Domestic fuel assemblies for next-generation reactors."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "METI nuclear supply chain"}
+      targeted_constraints: {value: [state_capacity_workforce, technology_performance_risk, information_quality], confidence: high, source: "METI nuclear supply chain", evidence: "Capacity lost after 2011."}
+      legal_form: {value: budget_appropriation, confidence: high, source: "METI nuclear supply chain"}
+      coverage_band: {value: segment, confidence: medium, source: "METI nuclear supply chain"}
+      owner: {value: "METI / ANRE; JAIF", confidence: high, source: "METI nuclear supply chain"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-NUCLEAR-COST-RECOVERY
+    country: JPN
+    policy_name: "June 2025 rule letting nuclear operators recover regulatory-driven construction cost increases (up to 50%) from the market"
+    source_database: statute
+    source_ids: ["METI 2025 nuclear cost recovery"]
+    announcement_date: 2025-06-01
+    status: in_force
+    instrument_type_raw: "Cost-recovery rule"
+    instrument_archetype: market_design_reform
+    stated_objectives: [deployment]
+    mappings:
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: "METI 2025 nuclear cost recovery"}
+      targeted_constraints: {value: [insurance_risk_transfer, high_capital_cost, market_design], confidence: medium, source: "METI 2025 nuclear cost recovery", evidence: "Shifts cost-overrun risk away from the operator (verify details)."}
+      legal_form: {value: regulation, confidence: medium, source: "METI 2025 nuclear cost recovery"}
+      coverage_band: {value: market_wide, confidence: medium, source: "METI 2025 nuclear cost recovery"}
+      owner: {value: "METI", confidence: high, source: "METI 2025 nuclear cost recovery"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-TSO-REVENUE-CAP
+    country: JPN
+    policy_name: "Revenue-cap regulation for transmission and distribution operators (from 2023), funding approved grid investment plans"
+    source_database: statute
+    source_ids: ["Electricity Business Act"]
+    implementation_date: 2023-04-01
+    status: in_force
+    instrument_type_raw: "Network tariff regulation"
+    instrument_archetype: market_design_reform
+    stated_objectives: [deployment, security]
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Assembly, reach: indirect, confidence: medium, note: "Funds utilities' orders for transformers, switchgear and cable."}
+      - {tech: Electric Grid, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Electricity Business Act"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost, market_design], confidence: medium, source: "Electricity Business Act"}
+      legal_form: {value: regulation, confidence: high, source: "Electricity Business Act"}
+      duration_years: {value: 5, confidence: medium, source: "Electricity Business Act", evidence: "Five-year regulatory periods (verify)."}
+      coverage_band: {value: market_wide, confidence: high, source: "Electricity Business Act"}
+      owner: {value: "METI / EGC", confidence: high, source: "Electricity Business Act"}
+      monitoring: {value: metrics_review_adjust, confidence: low, source: "Electricity Business Act"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-ESPA-INFRA-SCREENING
+    country: JPN
+    policy_name: "Economic Security Promotion Act pre-screening of equipment for core infrastructure, electricity included (from 2024)"
+    source_database: statute
+    source_ids: ["ESPA 2022"]
+    implementation_date: 2024-05-17
+    status: in_force
+    instrument_type_raw: "Equipment security screening"
+    instrument_archetype: export_investment_controls
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Grid, stage: Assembly, reach: indirect, confidence: medium, note: "Steers utilities to trusted suppliers of control and grid equipment."}
+      - {tech: Electric Grid, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "ESPA 2022"}
+      targeted_constraints: {value: [external_constraints, import_dependence], confidence: medium, source: "ESPA 2022"}
+      legal_form: {value: statute, confidence: high, source: "ESPA 2022"}
+      coverage_band: {value: segment, confidence: medium, source: "ESPA 2022", evidence: "Designated operators and equipment classes."}
+      owner: {value: "Cabinet Office / METI", confidence: high, source: "ESPA 2022"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-PEROVSKITE-DEPLOYMENT
+    country: JPN
+    policy_name: "Next-generation solar strategy (2024): 20 GW of perovskite by 2040, installation on public buildings and a dedicated FIT/FIP category"
+    source_database: statute
+    source_ids: ["METI next-generation solar strategy 2024"]
+    announcement_date: 2024-11-26
+    status: in_force
+    instrument_type_raw: "Public procurement and demand support"
+    instrument_archetype: government_procurement
+    stated_objectives: [competitiveness, deployment]
+    mappings:
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium, note: "Creates first buyers for domestic perovskite modules."}
+      - {tech: Solar, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "METI next-generation solar strategy 2024"}
+      targeted_constraints: {value: [demand_creation, learning_curve_cost], confidence: medium, source: "METI next-generation solar strategy 2024"}
+      legal_form: {value: executive_action, confidence: medium, source: "METI next-generation solar strategy 2024", evidence: "Cabinet strategy with ministry procurement plans (verify)."}
+      coverage_band: {value: segment, confidence: medium, source: "METI next-generation solar strategy 2024"}
+      owner: {value: "METI; Ministry of Environment", confidence: high, source: "METI next-generation solar strategy 2024"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: JPN-OFFSHORE-WIND-INDUSTRY-VISION
+    country: JPN
+    policy_name: "Offshore wind industry vision (2020): 60% domestic procurement by 2040, reflected in auction supply-chain criteria"
+    source_database: statute
+    source_ids: ["Offshore wind industry vision 2020"]
+    announcement_date: 2020-12-15
+    status: in_force
+    instrument_type_raw: "Industry target"
+    instrument_archetype: strategy_or_announcement
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Wind, stage: Components, reach: indirect, confidence: medium}
+      - {tech: Wind, stage: Assembly, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Offshore wind industry vision 2020"}
+      targeted_constraints: {value: [demand_creation, first_mover_coordination], confidence: medium, source: "Offshore wind industry vision 2020"}
+      legal_form: {value: strategy_or_announcement, confidence: high, source: "Offshore wind industry vision 2020"}
+      coverage_band: {value: market_wide, confidence: low, source: "Offshore wind industry vision 2020"}
+      owner: {value: "METI / MLIT public-private council", confidence: high, source: "Offshore wind industry vision 2020"}
+    spillovers: []
+    record_status: pilot_unreviewed

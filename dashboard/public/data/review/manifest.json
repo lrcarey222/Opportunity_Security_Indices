@@ -1,21 +1,21 @@
 {
   "schema": "aib-review-manifest",
   "schema_version": 1,
-  "built_at": "2026-12-02T17:49:40.690Z",
-  "app_commit": "356fdcc2",
+  "built_at": "2026-12-06T00:15:28.653Z",
+  "app_commit": "073a8e07",
   "data_release": {
-    "id": "rel-a8737bdf3cce",
+    "id": "rel-988f8bd6511d",
     "stamps": {
       "posture": {
-        "created": "2026-12-01T19:46:22Z",
-        "git_commit": "15bb9a91-dirty"
+        "created": "2026-12-06T00:09:07Z",
+        "git_commit": "073a8e07-dirty"
       },
       "country": {
         "created": "2026-10-31T15:58:15Z",
         "git_commit": "4bb2adc"
       },
       "sector": {
-        "bundle_id": "b3b7eb49ee8fa243f84ab65cc82eeb2e"
+        "bundle_id": "65a1ab08454d9d82688e97ed7aaee06b"
       },
       "aib": {
         "created": "2026-11-26T00:36:29Z"
@@ -135,17 +135,17 @@
   "files": [
     {
       "file": "cases.aib_qc_2027_round1.json",
-      "sha256": "2f79e1db743dad6f520d1234c056f0129d0fc6d2ac02b9742daeb77c00aafe52",
-      "bytes": 605618
+      "sha256": "3f7acc777b8cc0f338a6612d2b81155e58192c394cc621c19bdf4409b146e58d",
+      "bytes": 604585
     },
     {
       "file": "fixtures/demo_submissions.json",
-      "sha256": "bc64611d1122d4e2e8635eb4bbdd007f0596ea31f020f813120144b7fb382796",
+      "sha256": "e215a5928f1dde1a76768a98d801b777382bbe0df27640f49265b92fe4011a88",
       "bytes": 101869
     },
     {
       "file": "framework_scenarios.json",
-      "sha256": "016236ab17a158a46bafa2556e67be1647c81934786dc23ed484488e1384175b",
+      "sha256": "fdd4b5cca9eaece6a819cba4fd15337ef42c98a24419936d23b9639a1440df6a",
       "bytes": 26319
     },
     {
@@ -155,18 +155,18 @@
     },
     {
       "file": "method_cards.json",
-      "sha256": "eeb73040c5df7d87c1f6742ead6ddc6b68542d20bc867d25c7c83e4c02e19c12",
+      "sha256": "e188188ba6163852c7d295a1e5961b3bab5f9c1dbe64a5f1f8f5befc695d20cd",
       "bytes": 44264
     },
     {
       "file": "qc_summary.json",
-      "sha256": "750d6f8faf30c50064b48d8f45d13ba32a1e3810aa9f1daad0e031fddf4da2b8",
-      "bytes": 34299
+      "sha256": "a206f35f45095ffd68070c3731893bc6030763a6e1130dbd32cc6386e1b47803",
+      "bytes": 34303
     },
     {
       "file": "robustness.json",
-      "sha256": "253b1789e46f39232108942261581467da3f946ad41d1c7e01319abe2ef6767e",
-      "bytes": 51182
+      "sha256": "5a75ab1eb62530033e7ac9550a8c33fbc2992b695ee42310da82b749edc6fb54",
+      "bytes": 51001
     }
   ],
   "bundle_files": [
@@ -202,63 +202,63 @@
     },
     {
       "file": "posture/manifest.json",
-      "sha256": "bf40ec439a57dd927ee83abab20689d80574be403d857e611bdb41bf5481cd61",
-      "created": "2026-12-01T19:46:22Z",
-      "git_commit": "15bb9a91-dirty"
+      "sha256": "9dc46ccb676857d6546367eb4ae240c75940aeb8caecc2e8c8dffba93bd21f97",
+      "created": "2026-12-06T00:09:07Z",
+      "git_commit": "073a8e07-dirty"
     },
     {
-      "file": "posture/posture-core.fc146037.json",
-      "sha256": "6f89d4c0211f84a2619382bdc1043039e7cc2e60704d230129e0e37df754ae87",
-      "created": "2026-12-01T19:46:22Z",
-      "git_commit": "15bb9a91-dirty"
+      "file": "posture/posture-core.c48dc295.json",
+      "sha256": "53e5171cb78d1c1e6f2c03f5f64c32c90221d2d63d0341e8bca9c70a18849519",
+      "created": "2026-12-06T00:09:07Z",
+      "git_commit": "073a8e07-dirty"
     },
     {
-      "file": "posture/posture-detail-AUS.afd2706d.json",
-      "sha256": "65fc63197fcc82b4f5c2574d7f6ac3ca82245cc007cdcbc954a082cb688356b2",
-      "created": "2026-12-01T19:46:22Z",
-      "git_commit": "15bb9a91-dirty"
+      "file": "posture/posture-detail-AUS.e7a0e9f7.json",
+      "sha256": "b666820dacb0371ebf8bc2ea5457464865c24a28320b9dec9c54a72b7bf21966",
+      "created": "2026-12-06T00:09:07Z",
+      "git_commit": "073a8e07-dirty"
     },
     {
-      "file": "posture/posture-detail-BEL.9d069cef.json",
-      "sha256": "89dbea9a0a5d65a8c6a1a4f0bff271de7d97c8eb58e788b328d9c3087825598d",
-      "created": "2026-12-01T19:46:22Z",
-      "git_commit": "15bb9a91-dirty"
+      "file": "posture/posture-detail-BEL.0f16a68c.json",
+      "sha256": "6b99a3dec3adc70a5647f2bb30778b630ac220e8ebccc942d36fc3d60d87ecf8",
+      "created": "2026-12-06T00:09:07Z",
+      "git_commit": "073a8e07-dirty"
     },
     {
-      "file": "posture/posture-detail-CHN.21a4adef.json",
-      "sha256": "9b1f995d46abefe9c9de81eb16302b36fb6b853105159760bde2b3f8c299d59a",
-      "created": "2026-12-01T19:46:22Z",
-      "git_commit": "15bb9a91-dirty"
+      "file": "posture/posture-detail-CHN.15c99d91.json",
+      "sha256": "3d9d7661a66351ae6668d3af1a9abd7255f4a2e0656a19c7a0595119b3256109",
+      "created": "2026-12-06T00:09:07Z",
+      "git_commit": "073a8e07-dirty"
     },
     {
-      "file": "posture/posture-detail-DEU.7c91115c.json",
-      "sha256": "3d6f4ecf948a90cafd3165d9f07e49eb971693468f309fc0c6e3905849af4304",
-      "created": "2026-12-01T19:46:22Z",
-      "git_commit": "15bb9a91-dirty"
+      "file": "posture/posture-detail-DEU.8535dcec.json",
+      "sha256": "c291953a1f3397d2fefae4f6d676568fdcb4184a42dea3a90524de1cd3a63bac",
+      "created": "2026-12-06T00:09:07Z",
+      "git_commit": "073a8e07-dirty"
     },
     {
-      "file": "posture/posture-detail-IND.9e4fb409.json",
-      "sha256": "e3256ce12af34b0b69f5ca615f0e2f53b2ee900aed2c8d3493b3f0542db50203",
-      "created": "2026-12-01T19:46:22Z",
-      "git_commit": "15bb9a91-dirty"
+      "file": "posture/posture-detail-IND.fe89c0c8.json",
+      "sha256": "1c825ef19e449c9eceb37fce71fc12dec880e476e9e198eb1d8633b3d1eb7740",
+      "created": "2026-12-06T00:09:07Z",
+      "git_commit": "073a8e07-dirty"
     },
     {
-      "file": "posture/posture-detail-JPN.9e4cad6c.json",
-      "sha256": "2475c8d23098da84cfe36ac0ea9744832cc32b0ff06ac4b9a80ef12b37f6cc51",
-      "created": "2026-12-01T19:46:22Z",
-      "git_commit": "15bb9a91-dirty"
+      "file": "posture/posture-detail-JPN.6343ca93.json",
+      "sha256": "cbc6285af492848b20f5c35fc566d8ff8b80f2baad7f468c8aa0794cab912eae",
+      "created": "2026-12-06T00:09:07Z",
+      "git_commit": "073a8e07-dirty"
     },
     {
-      "file": "posture/posture-detail-KOR.dff84d7a.json",
-      "sha256": "e9f2a80a48bd15819b00725ddcc954c1bc6611c4a9dd5eab460c93bed272d174",
-      "created": "2026-12-01T19:46:22Z",
-      "git_commit": "15bb9a91-dirty"
+      "file": "posture/posture-detail-KOR.8df5d1e7.json",
+      "sha256": "0a62125e3bbe4a35128f79c4d7ab183bdf1feb565f28c574a33375fabe979b00",
+      "created": "2026-12-06T00:09:07Z",
+      "git_commit": "073a8e07-dirty"
     },
     {
-      "file": "posture/posture-detail-USA.8e2b9a9e.json",
-      "sha256": "395fbd5399ecea9f8d5303ffbea0852f35892809c146cd42f57fbfe49b33ca1c",
-      "created": "2026-12-01T19:46:22Z",
-      "git_commit": "15bb9a91-dirty"
+      "file": "posture/posture-detail-USA.7f9e7606.json",
+      "sha256": "72e35b0e9b71a5dfd6b5b0106afad7453169c1e8ee67935cc0202498c8e714f6",
+      "created": "2026-12-06T00:09:07Z",
+      "git_commit": "073a8e07-dirty"
     }
   ],
   "qc": {

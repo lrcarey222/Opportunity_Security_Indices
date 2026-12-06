@@ -190,7 +190,10 @@ Script numbers 36, 41 and 95 are each used twice; the file names tell them apart
 (legacy index bundle), `86` (engine fixtures), `87` (sector), `88` (country), `84` (AIB), `93` (development
 partnerships), then `scripts/92 --iso3 <ISO3>` for each brief and `scripts/34`-`36` for the memos. The agreements
 bundle comes from `scripts/41_ingest_agreements.R` -> `42` -> `43`
-([docs/partnership_agreements.md](docs/partnership_agreements.md)). After any bundle changes, rebuild the review
+([docs/partnership_agreements.md](docs/partnership_agreements.md)). The Industrial Policy Strength prototype
+(`/lab/policy-strength`, no tab) comes from `scripts/44_build_industrial_policy_strength.R --set us_pilot`
+([docs/industrial-policy-strength-methodology.md](docs/industrial-policy-strength-methodology.md); US pilot
+records, not yet expert-reviewed). After any bundle changes, rebuild the review
 release (`node scripts/review/build-review-data.mjs`, then `node scripts/review/run-bundle-qc.mjs`, both from
 `dashboard/`). Commit the R code before
 exporting: each manifest records `created` and `git_commit`, and the posture and AIB stamps add `-dirty` when

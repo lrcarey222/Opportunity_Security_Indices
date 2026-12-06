@@ -582,7 +582,8 @@ test_that("manufacturing capacity is split into Refining, Components and Assembl
       "Solar Refining", "Solar Components", "Solar Assembly",
       "Wind Components", "Wind Assembly",
       "Electric Vehicles Assembly",
-      "Batteries Components", "Batteries Assembly"
+      # battery EAM is Refining and cells Assembly (the HS basket's stages, 2026-12-01)
+      "Batteries Refining", "Batteries Assembly"
     )
   )
 
@@ -596,10 +597,24 @@ test_that("manufacturing capacity is split into Refining, Components and Assembl
 
 test_that("a stage's capacity index averages per-product indices instead of summing units", {
   fx <- stage_fixture()
-  out <- investment_momentum(fx$annual, fx$capacity)
+  # Two products at one stage on very different scales (solar wafers and cells both sit at Components):
+  # US and Canada mirror each other across them, so a raw sum (US 1001, Mexico 550, Canada 110) ranks them
+  # apart while the per-product indices tie them. (Battery EAM and cells, the earlier pair, are now on
+  # different stages.)
+  op <- "Current operational capacity"
+  cap <- tibble::tribble(
+    ~Country, ~Segment,        ~Technology, ~Product, ~Category, ~Value,
+    "US",     "Manufacturing", "Solar",     "Wafers", op,        1000,
+    "US",     "Manufacturing", "Solar",     "Cells",  op,           1,
+    "Canada", "Manufacturing", "Solar",     "Wafers", op,          10,
+    "Canada", "Manufacturing", "Solar",     "Cells",  op,         100,
+    "Mexico", "Manufacturing", "Solar",     "Wafers", op,         500,
+    "Mexico", "Manufacturing", "Solar",     "Cells",  op,          50
+  )
+  out <- investment_momentum(fx$annual, cap)
 
   comp <- out %>%
-    dplyr::filter(variable == "Operating Capacity Index", tech == "Batteries", supply_chain == "Components")
+    dplyr::filter(variable == "Operating Capacity Index", tech == "Solar", supply_chain == "Components")
   value_of <- function(country) comp$value[comp$Country == country]
 
   expect_equal(value_of("United States"), value_of("Canada"))
@@ -657,4 +672,16 @@ test_that("capacity shares are per product of world operating capacity, by statu
   expect_equal(kr$announced_share, 0.2)
   # modules have no operating capacity anywhere: no world denominator, so no share
   expect_false(any(s$supply_chain == "Assembly"))
+})
+
+test_that("battery products follow the HS basket's stages when the technology is known", {
+  products <- c("Cells", "EAM", "Modules", "Cells", "Wafers", "Lithium Hydroxide")
+  tech <- c("Batteries", "Batteries", "Batteries", "Solar", "Solar", "Critical Minerals")
+  expect_equal(investment_product_to_stage(products, tech),
+               c("Assembly", "Refining", "Assembly", "Components", "Components", "Refining"))
+  # without the technology the generic rule stands
+  expect_equal(investment_product_to_stage(c("Cells", "EAM")), c("Components", "Components"))
+  expect_error(investment_product_to_stage(c("Cells", "EAM"), "Batteries"), "as long as")
+  expect_equal(investment_segment_to_supply_chain(c("Manufacturing", "Manufacturing"), c("Cells", "EAM"), c("Batteries", "Batteries")),
+               c("Assembly", "Refining"))
 })

@@ -184,9 +184,22 @@ sp_posture_check_inputs <- function(x) {
 sp_test_consequence <- function(x, cfg) {
   acute_levels <- unlist(cfg$acute_consequence %||% c("high", "severe"))
   acute <- sp_tri(ifelse(is.na(x$consequence), NA, x$consequence %in% acute_levels))
+  # Value at risk (value_at_risk.R): where a coercive cut would put at least the threshold of downstream
+  # value added at risk within six months, the consequence is acute for this country whatever the
+  # curated node rating.
+  var_on <- isTRUE((cfg$value_at_risk %||% list())$in_test1) && "var_strategic" %in% names(x)
+  by_var <- if (var_on) x$var_strategic %in% TRUE & acute != "yes" else rep(FALSE, nrow(x))
+  acute[by_var] <- "yes"
   exposed <- sp_tri(x$exposed)
   state <- sp_and3(acute, exposed)
+  usd <- function(v) ifelse(is.na(v), "an unknown amount", ifelse(v >= 1e9, paste0("$", formatC(v / 1e9, format = "f", digits = 1), " billion"),
+                                                                  paste0("$", round(v / 1e6), " million")))
   detail <- dplyr::case_when(
+    by_var & exposed == "yes" ~ paste0(
+      "A cut of coercive supply would put ", usd(if (var_on) x$var_va_6m_usd else NA), " of value added in ",
+      if (var_on) dplyr::coalesce(x$var_dependents, "dependent production") else "dependent production",
+      " at risk within six months, above the ", usd(if (var_on) x$var_threshold_usd else NA), " threshold for this economy: a strategic consequence."
+    ),
     acute == "unknown" ~ "The consequence of disrupting this node has not been assessed.",
     acute == "no" ~ paste0("A ", x$consequence, " consequence does not reach the acute threshold, however concentrated supply is."),
     exposed == "no" ~ "The country neither imports, produces nor deploys this node materially, so its disruption has no acute consequence here.",
@@ -279,14 +292,29 @@ sp_test_physical <- function(x, cfg) {
   material <- sp_material_imports(x, cfg, gdp_line = FALSE)
   material_gdp <- sp_material_imports(x, cfg, gdp_line = TRUE)
   world_share <- ifelse(regional, ifelse(material_gdp %in% FALSE, 0, x$coercive_import_share), x$coercive_top_share)
-  world <- sp_share_test(world_share, coer$threshold, coer$marginal)
-  own <- sp_share_test(x$coercive_import_share, imp$threshold, imp$marginal)
+  # Export controls in use (export_controls.R): where the largest coercive supplier already has
+  # min_layers of the node under control, its leverage is demonstrated and the world leg passes at the
+  # marginal line (not for regional markets, whose leg reads the country's own imports).
+  ec_cfg <- cfg$export_controls %||% list()
+  demonstrated <- isTRUE(ec_cfg$enabled) && !isFALSE(ec_cfg$demonstrated_lowers_world_threshold) && "ec_layers_now" %in% names(x)
+  demo <- if (demonstrated) !regional & dplyr::coalesce(x$ec_layers_now, 0) >= (ec_cfg$min_layers %||% 1) else rep(FALSE, nrow(x))
+  world <- sp_share_test(world_share, ifelse(demo, coer$marginal, coer$threshold), coer$marginal)
+  # Embedded exposure (embedded_need.R): the share of the country's use of the node, through its
+  # downstream production, that would come from coercive-controlled supply. Own exposure is the larger
+  # of that and the coercive share of its direct imports; downstream use that is material counts as
+  # exposure even where direct imports are below the floor.
+  emb_on <- isTRUE((cfg$embedded_need %||% list())$in_test2) && "coercive_embedded_share" %in% names(x)
+  emb_share <- if (emb_on) x$coercive_embedded_share else rep(NA_real_, nrow(x))
+  emb_material <- if (emb_on) x$embedded_material %in% TRUE else rep(FALSE, nrow(x))
+  via_embedded <- emb_material & !is.na(emb_share) & (is.na(x$coercive_import_share) | emb_share > x$coercive_import_share)
+  own_share <- ifelse(via_embedded, emb_share, x$coercive_import_share)
+  own <- sp_share_test(own_share, imp$threshold, imp$marginal)
   # A major world supplier of the node is not exposed through its (small) imports, and imports below
   # the exposure floor do not describe the country's supply. (Whether the country depends on the
   # node at all is Test 1's exposure condition.)
   self <- sp_self_supplied(x, cfg)
   own$state[self] <- "no"
-  own$state[material %in% FALSE & !self] <- "no"
+  own$state[material %in% FALSE & !emb_material & !self] <- "no"
   coercion <- sp_and3(world$state, own$state)
   subst <- sp_tri(ifelse(is.na(x$substitutability), NA, x$substitutability %in% c("hard", "impossible")))
   lo <- sp_timing_gap(x, cfg, "low")
@@ -304,8 +332,14 @@ sp_test_physical <- function(x, cfg) {
       ", and trusted supply could not be restored before harm becomes intolerable."
     ),
     state == "yes" ~ paste0(
-      who, " holds ", sp_pct(world_share), " of world supply, the country takes ", sp_pct(x$coercive_import_share),
-      " of its imports from coercive suppliers, substitution is ", x$substitutability,
+      who, " holds ", sp_pct(world_share), " of world supply",
+      ifelse(demo, paste0(" and already controls exports of it (", x$ec_layers_now, " of 3 layers)"), ""),
+      ", ",
+      ifelse(via_embedded,
+             paste0("the country's own production downstream would draw ", sp_pct(own_share),
+                    " of what it uses of this node from coercive-controlled supply"),
+             paste0("the country takes ", sp_pct(x$coercive_import_share), " of its imports from coercive suppliers")),
+      ", substitution is ", x$substitutability,
       ", and trusted supply could not be restored before harm becomes intolerable."
     ),
     self ~ paste0("The country itself holds ", sp_pct(x$home_share), " of world supply: it is not exposed through its imports."),
@@ -318,8 +352,10 @@ sp_test_physical <- function(x, cfg) {
       "No potentially coercive supplier holds half of world supply (largest ", sp_pct(world_share),
       "): concentration alone does not create coercive leverage."
     ),
-    material %in% FALSE ~ "The country's imports of this node are below the exposure floor: they do not describe its supply.",
-    own$state == "no" ~ paste0("Only ", sp_pct(x$coercive_import_share), " of the country's imports come from potentially coercive suppliers."),
+    material %in% FALSE & !emb_material ~ "The country's imports of this node are below the exposure floor: they do not describe its supply.",
+    own$state == "no" ~ paste0("Only ", sp_pct(own_share), " of the country's ",
+                               ifelse(via_embedded, "use of this node, through its downstream production,", "imports"),
+                               " would come from potentially coercive suppliers."),
     subst == "no" ~ paste0("Substitution is ", x$substitutability, ", so users have a way around a cutoff."),
     timing == "no" ~ "Trusted supply could be restored, or inventories bridge the gap, before harm becomes intolerable.",
     TRUE ~ "Coercive leverage cannot be confirmed or ruled out on the evidence available."

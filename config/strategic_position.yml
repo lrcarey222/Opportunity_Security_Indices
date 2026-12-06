@@ -392,6 +392,76 @@ strategic_posture:
   # Confidence (rules.ts): high needs a determinate posture, no marginal decisive answer and this
   # share of relevant inputs known; below low_completeness, or with two marginal decisive answers, low.
   confidence: {high_completeness: 0.75, low_completeness: 0.4}
+  # Ownership-adjusted supply (R/strategic_position/ownership.R; adopted 2026-12-01 from the CTPI UK battery
+  # assessment). The coercion and trusted-supply shares read who CONTROLS supply (majority owner's
+  # headquarters), not where it sits; home_share stays located. Rows below min_confidence are not applied.
+  ownership:
+    enabled: true
+    register: data/reference/ownership/capacity_owner_shares.csv
+    min_confidence: moderate
+    discount_partner_capability: true
+    # Rows derived from CM-FDI (raw cm_fdi_projects.csv) for hosts whose battery-cell industry is built almost
+    # wholly by foreign investors: the parent-HQ split of foreign-invested capex stands in for the capacity
+    # split. Battery cells only: CM-FDI's vehicle and solar coverage is too patchy to read as capacity.
+    # Curated register rows win where both cover a host and node.
+    cm_fdi:
+      enabled: true
+      tech_map: {Battery: Batteries}
+      stage: Assembly
+      statuses: [Completed, Operational]
+      hosts: [HUN, POL, SVK, CZE, ESP, PRT, ROU, SRB, MAR, THA, IDN, MYS, VNM, MEX]
+      min_host_capex_usd_m: 500
+      evidence_confidence: moderate
+  # Embedded (consumption-based) exposure (R/strategic_position/embedded_need.R): a country's use of an
+  # upstream node through its own downstream production. "Upstream": "its consumer".
+  embedded_need:
+    enabled: true
+    in_test2: true                # Test 2's own-exposure leg reads max(direct, embedded)
+    min_consumer_share: 0.005     # downstream production share of world below which the use is immaterial
+    # Only links whose consumer measure is the node that uses the input. Left out on 2026-12-01 after the
+    # first run: Extraction <- Refining (mineral cells weight different mineral sets, so the share ratio
+    # compares unlike things; needs a per-mineral version) and EV Refining <- EV Components (the
+    # Components basket is mostly wiring harnesses and chargers, so Honduras read as a rare-earth user;
+    # needs a motor-and-magnet consumer measure).
+    consumers:
+      "Batteries/Refining": "Batteries/Assembly"
+      "Batteries/Components": "Batteries/Assembly"
+    # GCIM's own stage mapping files battery CELLS under Components (only modules reach Assembly), so the
+    # cell-making consumer reads its operating capacity from the GCIM Components rows.
+    capacity_alias:
+      "Batteries/Assembly": "Batteries/Components"
+  # Value at risk (R/strategic_position/value_at_risk.R; CTPI UK battery assessment, adopted 2026-12-01): the
+  # value added of dependent production a coercive cut would stop. Where it passes gdp_share of GDP within six
+  # months, Test 1 reads the consequence as acute for that country.
+  value_at_risk:
+    enabled: true
+    in_test1: true
+    value_added_share: 0.18      # value added / output; UK vehicle manufacturing (ONS GBP 9.16bn over GBP 38.6bn exports / 0.77 export share), CTPI deck
+    gdp_share: 0.0001            # 0.01% of GDP: about GBP 250m for the UK, CTPI's threshold
+    default_cover_months: 1      # where the node's stockpile class is unknown (CTPI: 26 days at Nissan UK)
+    # Re-export hubs: exports of the dependent baskets are goods made elsewhere, so value at risk is not measured
+    # there (Test 1 keeps the curated rating). Hong Kong (index_definition trade.re_export_hubs) plus Singapore
+    # and the Netherlands, which have no battery-cell or EV production in GCIM (checked 2026-12-02; Belgium has
+    # 245,000 ZEVs a year operating and stays).
+    exclude_output_iso3: [HKG, SGP, NLD]
+    # Node -> the nodes its disruption stops in the same economy. Output = 2022-24 mean exports of their baskets.
+    dependents:
+      "Batteries/Extraction": ["Batteries/Refining"]
+      "Batteries/Refining": ["Batteries/Assembly", "Electric Vehicles/Assembly"]
+      "Batteries/Components": ["Batteries/Assembly"]
+      "Batteries/Assembly": ["Electric Vehicles/Assembly"]
+      "Electric Vehicles/Extraction": ["Electric Vehicles/Refining"]
+      "Electric Vehicles/Refining": ["Electric Vehicles/Assembly"]
+  # Export controls in use (R/strategic_position/export_controls.R): a primary-source ledger, one row per
+  # measure x layer (product / technology / equipment) x node. A suspended measure counts 0.5.
+  export_controls:
+    enabled: true
+    ledger: data/reference/export_controls/export_controls_ledger.csv
+    min_confidence: moderate
+    as_of: "2026-12-01"
+    horizon_years: 3
+    min_layers: 1                              # layers the largest coercive supplier controls for leverage to count as demonstrated
+    demonstrated_lowers_world_threshold: true  # Test 2's world leg then passes at coercion$marginal
   # Secure routes (docs/strategic_position.md 7.2). The rule table names the routes each node may take;
   # data decide whether a country meets one. No quota: any number of nodes may be Secure.
   security_routes:
@@ -478,6 +548,8 @@ decision_framework:
   capability_floor: [moderate, strong]
   self_supply_share: 0.10
   supply_chain_need:
+    # embedded exposure (strategic_posture$embedded_need) is a need family in the cells that have a consumer
+    embedded_in_need: true
     # trusted alternatives (trusted partners' share of world supply, less the country's own) is a fourth
     # need family only if observed for at least this share of the assessed producing cells
     trusted_alternatives_min_coverage: 0.8

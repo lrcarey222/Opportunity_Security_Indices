@@ -1,0 +1,459 @@
+entry_id,decision,record_id,reason
+13727,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+14495,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
+15740,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+15835,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
+15939,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+16118,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+16265,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+16490,programme,CHN-TRADE-REMEDIES,
+16933,programme,CHN-TRADE-REMEDIES,
+17343,programme,CHN-RARE-EARTH-CONSOLIDATION,
+17590,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
+18839,programme,CHN-TRADE-REMEDIES,
+19241,programme,CHN-COAL-SUPPORT,
+19876,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
+19879,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+20489,programme,CHN-TRADE-REMEDIES,
+56440,programme,CHN-UPSTREAM-SUPPORT,
+56498,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+56545,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+57222,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+58159,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+58170,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+58649,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+58651,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+58653,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+58808,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+59083,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+59084,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+59087,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+60371,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+60377,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+60378,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+60432,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+60437,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+60440,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+60441,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+60482,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+60487,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+60495,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+60712,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+61969,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
+61970,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
+62562,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+70022,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+71581,programme,CHN-RECYCLING-VAT-REBATE,
+71583,programme,CHN-RECYCLING-VAT-REBATE,
+72101,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+72250,programme,CHN-UPSTREAM-SUPPORT,
+72251,programme,CHN-UPSTREAM-SUPPORT,
+72397,programme,CHN-UPSTREAM-SUPPORT,
+72398,programme,CHN-UPSTREAM-SUPPORT,
+72401,programme,CHN-UPSTREAM-SUPPORT,
+73531,excluded,,"Outside these cells or minor (water cannons, EV export licensing, Tesla plates, LNG resale suspension, crude purchase loan)"
+73787,excluded,,"Export or import catalogue, licensing list, processing-trade ban or rare-earth export tax from before 2017 (superseded)"
+75316,programme,CHN-SUBSIDIES-BATTERY-EV,
+75317,programme,CHN-SUBSIDIES-BATTERY-EV,
+77754,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+80674,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+85189,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+98570,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+101020,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+103638,programme,CHN-COAL-SUPPORT,
+111327,excluded,,"Outside these cells or minor (water cannons, EV export licensing, Tesla plates, LNG resale suspension, crude purchase loan)"
+115904,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+117660,programme,CHN-CRITICAL-MINERAL-EXPORT-CONTROLS,
+117800,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+117852,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+117855,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+117882,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+117886,programme,CHN-SUBSIDIES-METALS,
+117936,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+117948,programme,CHN-SUBSIDIES-SOLAR,
+117970,programme,CHN-SUBSIDIES-WIND,
+118019,programme,CHN-SUBSIDIES-SOLAR,
+118021,programme,CHN-SUBSIDIES-BATTERY-EV,
+118035,programme,CHN-SUBSIDIES-METALS,
+118039,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+118046,programme,CHN-SUBSIDIES-BATTERY-EV,
+118056,programme,CHN-SUBSIDIES-BATTERY-EV,
+118076,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+118085,programme,CHN-SUBSIDIES-METALS,
+118089,programme,CHN-SUBSIDIES-NUCLEAR-POWER-EQUIPMENT,
+118223,programme,CHN-SUBSIDIES-OIL-GAS,
+118288,programme,CHN-SUBSIDIES-COAL,
+118336,programme,CHN-SUBSIDIES-COAL,
+118364,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+118416,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+118457,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+118469,programme,CHN-SUBSIDIES-SOLAR,
+118474,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+118499,programme,CHN-SUBSIDIES-OIL-GAS,
+118503,programme,CHN-SUBSIDIES-COAL,
+118522,programme,CHN-SUBSIDIES-COAL,
+118570,programme,CHN-SUBSIDIES-METALS,
+118595,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+118624,programme,CHN-SUBSIDIES-OIL-GAS,
+118627,programme,CHN-SUBSIDIES-SOLAR,
+118642,programme,CHN-SUBSIDIES-COAL,
+118643,programme,CHN-SUBSIDIES-METALS,
+118706,programme,CHN-SUBSIDIES-BATTERY-EV,
+118725,programme,CHN-SUBSIDIES-BATTERY-EV,
+118727,programme,CHN-SUBSIDIES-BATTERY-EV,
+118744,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+118754,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+118788,programme,CHN-SUBSIDIES-BATTERY-EV,
+118805,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+119963,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+120119,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+120834,programme,CHN-CRITICAL-MINERAL-EXPORT-CONTROLS,
+121292,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+121401,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+129184,excluded,,General or regional industrial fund or aid not specific to these cells
+129198,programme,CHN-NEV-SUPPORT,
+129529,excluded,,Finance for assets or ship exports abroad (Sinosure); excluded
+129576,programme,CHN-CRITICAL-MINERAL-EXPORT-CONTROLS,
+129964,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+130016,excluded,,"Outside these cells or minor (water cannons, EV export licensing, Tesla plates, LNG resale suspension, crude purchase loan)"
+130035,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+130484,excluded,,General or regional industrial fund or aid not specific to these cells
+131251,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+131926,excluded,,"AI, fisheries, steel, methanol fuel or general regional and industrial aid; not these cells"
+131955,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+131957,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+131987,excluded,,General or regional industrial fund or aid not specific to these cells
+132259,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+133303,programme,CHN-NEV-SUPPORT,
+133519,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+133668,excluded,,General or regional industrial fund or aid not specific to these cells
+134186,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+134206,excluded,,Finance for assets abroad or ship exports (Sinosure); excluded
+134914,programme,CHN-SUBSIDIES-METALS,
+134915,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+134926,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+134942,programme,CHN-SUBSIDIES-METALS,
+134943,programme,CHN-SUBSIDIES-COAL,
+134948,programme,CHN-SUBSIDIES-COAL,
+134959,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+134961,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+134966,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+134986,programme,CHN-SUBSIDIES-BATTERY-EV,
+134989,programme,CHN-SUBSIDIES-BATTERY-EV,
+134996,programme,CHN-SUBSIDIES-BATTERY-EV,
+135000,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135013,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135015,programme,CHN-SUBSIDIES-BATTERY-EV,
+135020,programme,CHN-SUBSIDIES-SOLAR,
+135023,programme,CHN-SUBSIDIES-BATTERY-EV,
+135032,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135035,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135042,programme,CHN-SUBSIDIES-OIL-GAS,
+135054,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135055,programme,CHN-SUBSIDIES-NUCLEAR-POWER-EQUIPMENT,
+135057,programme,CHN-SUBSIDIES-COAL,
+135060,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+135063,programme,CHN-SUBSIDIES-BATTERY-EV,
+135065,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135067,programme,CHN-SUBSIDIES-BATTERY-EV,
+135074,programme,CHN-SUBSIDIES-BATTERY-EV,
+135080,programme,CHN-SUBSIDIES-BATTERY-EV,
+135083,programme,CHN-SUBSIDIES-SOLAR,
+135086,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135095,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135097,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135101,programme,CHN-SUBSIDIES-BATTERY-EV,
+135115,programme,CHN-SUBSIDIES-WIND,
+135131,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+135137,programme,CHN-SUBSIDIES-BATTERY-EV,
+135142,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135164,programme,CHN-SUBSIDIES-COAL,
+135170,programme,CHN-SUBSIDIES-COAL,
+135186,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+135187,programme,CHN-SUBSIDIES-BATTERY-EV,
+135192,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+135198,programme,CHN-SUBSIDIES-OIL-GAS,
+135199,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135201,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135208,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135232,programme,CHN-SUBSIDIES-BATTERY-EV,
+135244,programme,CHN-SUBSIDIES-SOLAR,
+135248,programme,CHN-SUBSIDIES-COAL,
+135249,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135255,programme,CHN-SUBSIDIES-METALS,
+135256,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+135257,programme,CHN-SUBSIDIES-COAL,
+135263,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+135267,programme,CHN-SUBSIDIES-WIND,
+135273,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135275,programme,CHN-SUBSIDIES-COAL,
+135277,programme,CHN-SUBSIDIES-SOLAR,
+135279,programme,CHN-SUBSIDIES-OIL-GAS,
+135281,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+135282,programme,CHN-SUBSIDIES-METALS,
+135290,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135296,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135300,programme,CHN-SUBSIDIES-SOLAR,
+135302,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135306,programme,CHN-SUBSIDIES-SOLAR,
+135322,programme,CHN-SUBSIDIES-BATTERY-EV,
+135338,programme,CHN-SUBSIDIES-BATTERY-EV,
+135339,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135345,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135352,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135354,programme,CHN-SUBSIDIES-SOLAR,
+135358,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135361,programme,CHN-SUBSIDIES-WIND,
+135362,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135363,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135368,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135369,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135372,programme,CHN-SUBSIDIES-SOLAR,
+135382,programme,CHN-SUBSIDIES-SOLAR,
+135384,programme,CHN-SUBSIDIES-BATTERY-EV,
+135385,programme,CHN-SUBSIDIES-BATTERY-EV,
+135645,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135650,programme,CHN-SUBSIDIES-COAL,
+135663,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135666,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135667,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135669,programme,CHN-SUBSIDIES-COAL,
+135673,programme,CHN-SUBSIDIES-BATTERY-EV,
+135675,programme,CHN-SUBSIDIES-COAL,
+135683,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135684,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+135693,programme,CHN-SUBSIDIES-WIND,
+135706,programme,CHN-SUBSIDIES-BATTERY-EV,
+135710,programme,CHN-SUBSIDIES-METALS,
+135713,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135718,programme,CHN-SUBSIDIES-WIND,
+135724,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135730,programme,CHN-SUBSIDIES-SOLAR,
+135731,programme,CHN-SUBSIDIES-COAL,
+135746,programme,CHN-SUBSIDIES-METALS,
+135756,programme,CHN-SUBSIDIES-BATTERY-EV,
+135762,programme,CHN-SUBSIDIES-BATTERY-EV,
+135766,programme,CHN-SUBSIDIES-BATTERY-EV,
+135770,programme,CHN-SUBSIDIES-SOLAR,
+135775,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135780,programme,CHN-SUBSIDIES-BATTERY-EV,
+135784,programme,CHN-SUBSIDIES-BATTERY-EV,
+135803,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+135805,programme,CHN-SUBSIDIES-BATTERY-EV,
+135806,programme,CHN-SUBSIDIES-BATTERY-EV,
+135822,programme,CHN-SUBSIDIES-COAL,
+135827,programme,CHN-SUBSIDIES-COAL,
+135834,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135835,programme,CHN-SUBSIDIES-BATTERY-EV,
+135859,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+135863,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135864,programme,CHN-SUBSIDIES-OIL-GAS,
+135866,programme,CHN-SUBSIDIES-COAL,
+135873,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+135885,programme,CHN-SUBSIDIES-COAL,
+135897,programme,CHN-SUBSIDIES-BATTERY-EV,
+135899,programme,CHN-SUBSIDIES-BATTERY-EV,
+135902,programme,CHN-SUBSIDIES-BATTERY-EV,
+135906,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+135907,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135915,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135916,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135918,programme,CHN-SUBSIDIES-SOLAR,
+135919,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135929,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+135930,programme,CHN-SUBSIDIES-BATTERY-EV,
+135932,programme,CHN-SUBSIDIES-BATTERY-EV,
+135951,excluded,,General or regional industrial fund or aid not specific to these cells
+136118,excluded,,General or regional industrial fund or aid not specific to these cells
+136667,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+136868,programme,CHN-NEV-SUPPORT,
+136971,programme,CHN-SUBSIDIES-METALS,
+136972,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+136993,programme,CHN-SUBSIDIES-BATTERY-EV,
+136998,programme,CHN-SUBSIDIES-SOLAR,
+137001,programme,CHN-SUBSIDIES-BATTERY-EV,
+137006,programme,CHN-SUBSIDIES-BATTERY-EV,
+137007,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+137011,programme,CHN-SUBSIDIES-SOLAR,
+137013,programme,CHN-SUBSIDIES-BATTERY-EV,
+137014,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+137024,programme,CHN-SUBSIDIES-BATTERY-EV,
+137032,programme,CHN-SUBSIDIES-NUCLEAR-POWER-EQUIPMENT,
+137033,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+137040,programme,CHN-SUBSIDIES-SOLAR,
+137043,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+137050,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+137066,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+137074,programme,CHN-SUBSIDIES-BATTERY-EV,
+137079,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+137085,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+137088,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+137094,programme,CHN-SUBSIDIES-OIL-GAS,
+137096,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+137103,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+137107,programme,CHN-SUBSIDIES-SOLAR,
+137112,programme,CHN-SUBSIDIES-BATTERY-EV,
+137120,programme,CHN-SUBSIDIES-SOLAR,
+137128,programme,CHN-SUBSIDIES-COAL,
+137131,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+137139,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+137144,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+137147,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+137149,programme,CHN-SUBSIDIES-SOLAR,
+137152,programme,CHN-SUBSIDIES-SOLAR,
+137167,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+137174,programme,CHN-SUBSIDIES-BATTERY-EV,
+137176,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+137183,programme,CHN-SUBSIDIES-WIND,
+137184,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+137188,programme,CHN-SUBSIDIES-SOLAR,
+137192,programme,CHN-SUBSIDIES-SOLAR,
+138634,excluded,,"AI, fisheries, steel, methanol fuel or general regional and industrial aid; not these cells"
+138959,programme,CHN-CRITICAL-MINERAL-EXPORT-CONTROLS,
+138973,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+139424,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+141145,programme,CHN-HYDROGEN-SUPPORT,
+144320,programme,CHN-CRITICAL-MINERAL-EXPORT-CONTROLS,
+144518,programme,CHN-SUBSIDIES-SOLAR,
+145209,excluded,,"AI, fisheries, steel, methanol fuel or general regional and industrial aid; not these cells"
+145496,programme,CHN-NEW-ENERGY-STORAGE,
+146235,programme,CHN-NEV-SUPPORT,
+146244,programme,CHN-NEV-SUPPORT,
+146245,programme,CHN-NEV-SUPPORT,
+146784,programme,CHN-CRITICAL-MINERAL-EXPORT-CONTROLS,
+146999,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147007,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147012,programme,CHN-SUBSIDIES-COAL,
+147020,programme,CHN-SUBSIDIES-METALS,
+147023,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147040,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147061,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147063,programme,CHN-SUBSIDIES-METALS,
+147069,programme,CHN-SUBSIDIES-COAL,
+147086,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+147095,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+147098,programme,CHN-SUBSIDIES-BATTERY-EV,
+147108,programme,CHN-SUBSIDIES-SOLAR,
+147116,programme,CHN-SUBSIDIES-WIND,
+147123,programme,CHN-SUBSIDIES-BATTERY-EV,
+147134,programme,CHN-SUBSIDIES-BATTERY-EV,
+147146,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147148,programme,CHN-SUBSIDIES-SOLAR,
+147149,programme,CHN-SUBSIDIES-BATTERY-EV,
+147157,programme,CHN-SUBSIDIES-METALS,
+147159,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147187,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147191,programme,CHN-SUBSIDIES-WIND,
+147197,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147208,programme,CHN-SUBSIDIES-NUCLEAR-POWER-EQUIPMENT,
+147210,programme,CHN-SUBSIDIES-NUCLEAR-POWER-EQUIPMENT,
+147212,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+147215,programme,CHN-SUBSIDIES-BATTERY-EV,
+147220,programme,CHN-SUBSIDIES-BATTERY-EV,
+147221,programme,CHN-SUBSIDIES-BATTERY-EV,
+147225,programme,CHN-SUBSIDIES-BATTERY-EV,
+147233,programme,CHN-SUBSIDIES-BATTERY-EV,
+147243,programme,CHN-SUBSIDIES-SOLAR,
+147253,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147265,programme,CHN-SUBSIDIES-BATTERY-EV,
+147273,programme,CHN-SUBSIDIES-WIND,
+147306,programme,CHN-SUBSIDIES-OIL-GAS,
+147323,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+147330,programme,CHN-SUBSIDIES-BATTERY-EV,
+147337,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147341,programme,CHN-SUBSIDIES-BATTERY-EV,
+147350,programme,CHN-SUBSIDIES-COAL,
+147356,programme,CHN-SUBSIDIES-OIL-GAS,
+147368,programme,CHN-SUBSIDIES-COAL,
+147378,programme,CHN-SUBSIDIES-COAL,
+147405,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+147406,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147407,programme,CHN-SUBSIDIES-BATTERY-EV,
+147434,programme,CHN-SUBSIDIES-OIL-GAS,
+147438,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147453,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147455,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147500,programme,CHN-SUBSIDIES-BATTERY-EV,
+147501,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+147514,programme,CHN-SUBSIDIES-OIL-GAS,
+147516,programme,CHN-SUBSIDIES-COAL,
+147523,programme,CHN-SUBSIDIES-SOLAR,
+147529,programme,CHN-SUBSIDIES-COAL,
+147547,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+147555,programme,CHN-SUBSIDIES-COAL,
+147573,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+147577,programme,CHN-SUBSIDIES-METALS,
+147583,programme,CHN-SUBSIDIES-WIND,
+147600,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147605,programme,CHN-SUBSIDIES-COAL,
+147607,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147622,programme,CHN-SUBSIDIES-OIL-GAS,
+147630,programme,CHN-SUBSIDIES-GRID-EQUIPMENT,
+147634,programme,CHN-SUBSIDIES-COAL,
+147635,programme,CHN-SUBSIDIES-METALS,
+147663,programme,CHN-SUBSIDIES-COAL,
+147676,programme,CHN-SUBSIDIES-SOLAR,
+147687,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147688,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147691,programme,CHN-SUBSIDIES-BATTERY-EV,
+147695,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147696,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147699,programme,CHN-SUBSIDIES-BATTERY-EV,
+147716,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147718,programme,CHN-SUBSIDIES-BATTERY-EV,
+147725,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147734,programme,CHN-SUBSIDIES-BATTERY-EV,
+147737,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147739,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147740,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147746,programme,CHN-SUBSIDIES-SOLAR,
+147749,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147756,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147765,programme,CHN-SUBSIDIES-WIND,
+147767,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147768,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147771,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147774,programme,CHN-SUBSIDIES-SOLAR,
+147779,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147781,programme,CHN-SUBSIDIES-SOLAR,
+147783,programme,CHN-SUBSIDIES-SOLAR,
+147790,programme,CHN-SUBSIDIES-SOLAR,
+147792,programme,CHN-SUBSIDIES-SOLAR,
+147795,excluded,,"Listed-company subsidy to a firm outside these cells (appliances, semiconductors and electronics, PCBs, auto electronics and parts, steel structures and pipes, shipbuilding, petrochemicals, lubricants, hydraulics, HVAC, mixed utility)"
+147799,programme,CHN-SUBSIDIES-BATTERY-EV,
+147935,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+148122,excluded,,Finance for assets abroad or ship exports (Sinosure); excluded
+148776,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+148778,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+148783,excluded,,"Outside these cells or minor (water cannons, EV export licensing, Tesla plates, LNG resale suspension, crude purchase loan)"
+149323,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+149503,excluded,,"Outside these cells or minor (water cannons, EV export licensing, Tesla plates, LNG resale suspension, crude purchase loan)"
+149626,excluded,,"AI, fisheries, steel, methanol fuel or general regional and industrial aid; not these cells"
+151679,excluded,,"General tariff plan, consumption tax or waste-import rule; not targeted"
+151750,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+151777,programme,CHN-CRITICAL-MINERAL-EXPORT-CONTROLS,
+151848,programme,CHN-TRADE-REMEDIES,
+152225,programme,CHN-NEV-SUPPORT,
+152226,programme,CHN-NEV-SUPPORT,
+152229,programme,CHN-NEV-SUPPORT,
+152232,programme,CHN-NEV-SUPPORT,
+152233,programme,CHN-NEV-SUPPORT,
+152918,programme,CHN-UPSTREAM-SUPPORT,
+152919,programme,CHN-UPSTREAM-SUPPORT,
+153309,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
+154640,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+154643,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+154645,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+155108,excluded,,General or regional industrial fund or aid not specific to these cells
+155416,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+155432,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+155797,excluded,,General or regional industrial fund or aid not specific to these cells
+156106,excluded,,General or regional industrial fund or aid not specific to these cells
+156726,programme,CHN-NEV-SUPPORT,
+156727,programme,CHN-NEV-SUPPORT,
+157006,excluded,,"Semiconductor, integrated-circuit, AI, robotics, 5G, space or low-altitude programme; not these cells"
+160241,excluded,,"AI, fisheries, steel, methanol fuel or general regional and industrial aid; not these cells"
+161344,excluded,,"Proposed export-catalogue revision, refined-fuel export suspension, old importer lists or fuel and lignite duties; not support instruments"
+162357,excluded,,"AI, fisheries, steel, methanol fuel or general regional and industrial aid; not these cells"
+162388,excluded,,"AI, fisheries, steel, methanol fuel or general regional and industrial aid; not these cells"
+162390,programme,CHN-POLICY-BANK-CREDIT,
