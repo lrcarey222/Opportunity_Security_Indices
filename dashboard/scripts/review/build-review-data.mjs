@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // The review data build (docs/QC_SYSTEM_DESIGN.md 3, 4): authored YAML (config/review/campaigns/*.yml,
-// review_cases.yml, method_cards.yml, framework_scenarios.yml) + the shipped bundles (dashboard/public/data,
+// review_cases.yml, method_cards.yml, framework_scenarios.yml, rapid_fire.yml) + the shipped bundles (dashboard/public/data,
 // every file read is sha256-hashed) -> dashboard/public/data/review/:
 //   manifest.json                 schema aib-review-manifest: campaigns, the data release (ID, stamps,
 //                                 completeness), every file written (sha256, bytes) and every bundle file read
@@ -8,7 +8,10 @@
 //   method_cards.json, framework_scenarios.json (canonical option sets filled from the vocabulary constants)
 //   robustness.json               compact class map of every posture cell and AIB node (bundle layer)
 //   qc_summary.json               bundle checks, reproduction, robustness and golden status (admin dashboard)
-//   fixtures/demo_submissions.json  SYNTHETIC demo submissions (review/demo.ts), labelled so
+//   rapid_fire.json               the rapid-fire statements (src/review/qc/rapidFire.ts): each assertion checked
+//                                 against the bundles and its basis written from them; the build fails when an
+//                                 assertion is false or a statement concerns the subject of any review case
+//   fixtures/demo_submissions.json  SYNTHETIC demo submissions (review/demo.ts, rapid-fire rounds included), labelled so
 // Every authored file is validated (src/review/manifest.ts) and the built cases again; any error stops the build
 // with exit code 1 and nothing is written. Deterministic: the same inputs, app commit and --built-at give
 // byte-identical files. IO only: the logic is src/review/qc/reviewData.ts (TypeScript; Node >= 24 strips types).
@@ -26,6 +29,8 @@ import { parse } from 'yaml';
 
 import { makeDemoSubmissions, SYNTHETIC } from '../../src/review/demo.ts';
 import { dataReleaseId, releaseCompleteness } from '../../src/review/release.ts';
+import { validateRapidFireFile } from '../../src/review/manifest.ts';
+import { buildRapidFire, RAPID_FIRE_FILE, snapshotContextOf } from '../../src/review/qc/rapidFire.ts';
 import { buildReviewData, reviewManifest, validateReviewContent } from '../../src/review/qc/reviewData.ts';
 import { qcFailed } from '../../src/review/qc/run.ts';
 import { parseArgs as parseQcArgs, runQc } from './run-bundle-qc.mjs';
@@ -105,6 +110,7 @@ export function readContent(configDir) {
     catalogue: readYaml(resolve(dir, 'review_cases.yml')),
     cards: readYaml(resolve(dir, 'method_cards.yml')),
     scenarios: readYaml(resolve(dir, 'framework_scenarios.yml')),
+    rapidFire: readYaml(resolve(dir, 'rapid_fire.yml')),
   };
 }
 
@@ -123,6 +129,12 @@ export async function build(o) {
   const builtAt = o.builtAt ?? new Date().toISOString();
   const built = buildReviewData({ content: v.content, decoded, run, releaseId, appCommit: commit, builtAt });
   if (built.errors.length) throw Object.assign(new Error(`the review data build failed:\n  ${built.errors.join('\n  ')}`), { warnings: [...v.warnings, ...built.warnings] });
+  // the rapid-fire statements: every assertion checked against these bundles, none on the subject of any case
+  // (every case of the catalogue, any campaign and scenario), then the built file validated as the app reads it
+  const rf = buildRapidFire({ authored: raw.rapidFire, decoded, cases: v.content.cases, releaseId, builtAt, ctx: snapshotContextOf(run) });
+  const rfErrors = rf.file ? validateRapidFireFile(rf.file, { cases: v.content.cases, doc: decoded.aib?.doc ?? null }).errors : [];
+  if (rf.errors.length || rfErrors.length)
+    throw Object.assign(new Error(`config/review/rapid_fire.yml: the rapid-fire build failed:\n  ${[...rf.errors, ...rfErrors].join('\n  ')}`), { warnings: [...v.warnings, ...built.warnings, ...rf.warnings] });
   const texts = new Map();
   // compact JSON (UX v2): the case briefs and reasoning reveals more than doubled the file, and indented JSON
   // gzips about twice as large as compact JSON at this size (147 kB vs 66 kB for round 1)
@@ -131,10 +143,14 @@ export async function build(o) {
   texts.set('framework_scenarios.json', json(built.frameworkScenarios));
   texts.set('robustness.json', json(built.robustness, 0));
   texts.set('qc_summary.json', json(built.qcSummary));
+  texts.set(RAPID_FIRE_FILE, json(rf.file, 0));
   if (o.demo) {
     const cases = built.casesFiles.flatMap((f) => f.cases);
     const camp = built.casesFiles[0]?.campaign_id ?? 'demo';
-    const subs = makeDemoSubmissions(cases, built.methodCards.cards, built.frameworkScenarios.scenarios, o.seed, camp);
+    const subs = makeDemoSubmissions(cases, built.methodCards.cards, built.frameworkScenarios.scenarios, o.seed, camp, {
+      rapidFire: rf.file.statements,
+      rapidFireSetSha256: rf.file.set_sha256,
+    });
     texts.set(
       'fixtures/demo_submissions.json',
       json({
@@ -145,9 +161,16 @@ export async function build(o) {
     );
   }
   const outputs = [...texts].map(([file, text]) => ({ file, sha256: sha(text), bytes: Buffer.byteLength(text, 'utf8') }));
-  const manifest = reviewManifest({ releaseId, stamps: decoded.stamps, completeness, appCommit: commit, builtAt, content: v.content, casesFiles: built.casesFiles, outputs, bundleFiles: built.bundleFiles, run });
+  // the bundle files read: the cases' and the rapid-fire statements' (union, sorted)
+  const read = new Map(built.bundleFiles.map((f) => [f.file, f]));
+  for (const s of rf.file.statements) for (const file of Object.keys(s.bundle_stamps)) {
+    const stamp = decoded.files.find((f) => f.file === file);
+    if (stamp && !read.has(file)) read.set(file, stamp);
+  }
+  const bundleFiles = [...read.values()].sort((a, b) => (a.file < b.file ? -1 : a.file > b.file ? 1 : 0));
+  const manifest = reviewManifest({ releaseId, stamps: decoded.stamps, completeness, appCommit: commit, builtAt, content: v.content, casesFiles: built.casesFiles, outputs, bundleFiles, run });
   texts.set('manifest.json', json(manifest));
-  return { texts, manifest, run, warnings: [...v.warnings, ...built.warnings, ...load.problems.map((p) => `bundle load: ${p}`)] };
+  return { texts, manifest, run, rapidFire: rf.file, warnings: [...v.warnings, ...built.warnings, ...rf.warnings, ...load.problems.map((p) => `bundle load: ${p}`)] };
 }
 
 /** Write the built documents under out. */
@@ -181,6 +204,8 @@ async function main() {
     const m = res.manifest;
     console.log(`data release ${m.data_release.id}${m.data_release.complete ? '' : ` (stamps missing: ${m.data_release.missing.join(', ')})`}; app ${m.app_commit}; built ${m.built_at}`);
     for (const c of m.campaigns) console.log(`campaign ${c.campaign_id} (${c.status}): ${c.n_cases} cases -> ${c.cases_file}`);
+    const rfs = res.rapidFire.statements;
+    console.log(`rapid fire: ${rfs.length} statements (${rfs.filter((x) => x.polarity === 'restraint').length} restraint), set ${res.rapidFire.set_sha256.slice(0, 12)} -> ${RAPID_FIRE_FILE}`);
     console.log(`bundle QC: pass ${m.qc.status.pass}, warn ${m.qc.status.warn}, fail ${m.qc.status.fail}, info ${m.qc.status.info}${qcFailed(res.run) ? ' (FAILING CHECKS: see qc_summary.json)' : ''}`);
     console.log(`wrote ${res.texts.size} files to ${o.out}`);
   }

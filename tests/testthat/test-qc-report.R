@@ -6,7 +6,7 @@ qr_root <- function() normalizePath(test_path("..", ".."), winslash = "/", mustW
 source(file.path(qr_root(), "R", "qc", "qc_report.R"))
 
 QR_SECTIONS <- c("Scope", "Reviewers", "Coverage", "Findings", "Strongest validations", "Unresolved disagreements",
-                 "Post-reveal verdicts (taxonomy)", "Prior, validity and persuasion", "Evidence gaps", "Critical data issues",
+                 "Post-reveal verdicts (taxonomy)", "Prior, validity and persuasion", "Evidence gaps", "Rapid-fire statements", "Critical data issues",
                  "Sensitive and fragile conclusions", "Methodological issues", "Changes made because of peer review", "Remaining limitations")
 
 qr_results <- function() {
@@ -229,4 +229,64 @@ test_that("exports written before UX v2 make the v2 sections say there is no dat
   demo[["qc_evidence_gaps.csv"]]$text[1] <- "[synthetic] demo gap"
   expect_equal(qc_report_synthetic_rows(demo["qc_evidence_gaps.csv"]), 1)
   expect_identical(qc_report_build(qr_results(), demo, qr_cases(), NULL, meta = list(date = "2026-11-20"))[3], QC_REPORT_SYNTHETIC_BANNER)
+})
+
+qr_rapid <- function(prefix = "S") {
+  st <- c("RF_001", "RF_002", "RF_003")
+  row <- function(sub, who, id, answer, latest = TRUE, open = 0, product = "country", polarity = "action", match = "outside", comment = NA) {
+    data.frame(submission_id = sub, campaign_id = "c1", reviewer_code = who, reviewer_name = paste("Secret", who), set_sha256 = "abc", latest_round = latest,
+               completed = TRUE, open_cases_at_start = open, after_cases = open == 0, statement_id = id, statement_sha256 = "s",
+               statement_current = TRUE, statement_text = paste("Statement text", id), product = product, polarity = polarity,
+               subject_label = "x", answer = answer, score = NA, skipped = answer == "skip", position = 1, response_ms = 900,
+               expertise_match = match, comment = comment, data_release = "rel-1", app_commit = "a", created_at = "2026-11-21",
+               submitted_at = "2026-11-21", stringsAsFactors = FALSE)
+  }
+  rbind(
+    row(paste0(prefix, "0"), "R-AAA", "RF_001", "strongly_agree", latest = FALSE),
+    row(paste0(prefix, "1"), "R-AAA", "RF_001", "disagree", match = "in", comment = "too high"),
+    row(paste0(prefix, "1"), "R-AAA", "RF_002", "agree", polarity = "restraint"),
+    row(paste0(prefix, "1"), "R-AAA", "RF_003", "skip", product = "sector"),
+    row(paste0(prefix, "2"), "R-BBB", "RF_001", "strongly_disagree", open = 2, match = "in"),
+    row(paste0(prefix, "2"), "R-BBB", "RF_002", "strongly_agree", open = 2, polarity = "restraint"),
+    row(paste0(prefix, "2"), "R-BBB", "RF_003", "agree", open = 2, product = "sector"),
+    row(paste0(prefix, "3"), "R-CCC", "RF_001", "agree"),
+    row(paste0(prefix, "3"), "R-CCC", "RF_002", "strongly_disagree", polarity = "restraint"),
+    row(paste0(prefix, "3"), "R-CCC", "RF_003", "agree", product = "sector")
+  )
+}
+
+test_that("the rapid-fire section summarises the latest rounds, flags contested and polarised statements, and never names anyone", {
+  md <- qc_report_build(qr_results(), list(qc_rapid_fire.csv = qr_rapid()), NULL, NULL, meta = list(date = "2026-11-21"))
+  heads <- md[grepl("^## [0-9]+\\. ", md)]
+  expect_equal(sub("^## [0-9]+\\. ", "", heads), QR_SECTIONS)
+  rf <- qr_section(md, "Rapid-fire statements")
+  txt <- paste(rf, collapse = "\n")
+  expect_true(grepl("3 reviewer(s); 8 ratings, 1 skip)", txt, fixed = TRUE))
+  # RF_001: disagree, strongly_disagree, agree (the earlier strongly_agree round is replaced) -> contested and polarised
+  l1 <- rf[grepl("| RF_001 |", rf, fixed = TRUE)]
+  expect_length(l1, 1)
+  expect_true(grepl("contested, polarised", l1, fixed = TRUE))
+  expect_true(grepl("67%", l1, fixed = TRUE))
+  # most contested first
+  rows <- rf[grepl("^\\| RF_", rf)]
+  expect_equal(sub("^\\| (RF_[0-9]+) .*$", "\\1", rows), c("RF_001", "RF_002", "RF_003"))
+  expect_true(any(grepl("Habit-of-agreeing check", rf, fixed = TRUE)))
+  expect_true(any(grepl("By part of the Explorer", rf, fixed = TRUE)))
+  expect_true(any(grepl("before finishing the cases", rf, fixed = TRUE)))
+  all <- paste(md, collapse = "\n")
+  expect_false(grepl("Secret", all, fixed = TRUE))
+  expect_false(grepl("R-AAA", all, fixed = TRUE))
+  # rapid fire alone is not a case review: the case sections still say there are none
+  expect_true(any(qr_section(md, "Unresolved disagreements") == QC_REPORT_NO_REVIEWS))
+})
+
+test_that("without rapid-fire answers the section says so; synthetic rounds trip the synthetic guard", {
+  md <- qc_report_build(qr_results(), qr_exports(), NULL, NULL, meta = list(date = "2026-11-21"))
+  expect_true(any(qr_section(md, "Rapid-fire statements") == QC_REPORT_NO_RAPID))
+  expect_equal(QC_REPORT_NO_RAPID, "No rapid-fire answers recorded yet.")
+  syn <- qr_rapid("SUB-DEMO-")
+  expect_gt(qc_report_synthetic_rows(list(qc_rapid_fire.csv = syn)), 0)
+  md2 <- qc_report_build(qr_results(), list(qc_rapid_fire.csv = syn), NULL, NULL, meta = list(date = "2026-11-21"))
+  expect_true(any(md2 == QC_REPORT_SYNTHETIC_BANNER))
+  expect_equal(qc_report_synthetic_rows(list(qc_rapid_fire.csv = qr_rapid())), 0)
 })

@@ -6,7 +6,7 @@
 // head "Expert review" carries the reviewer's journey (profile, the one-minute calibration, the assigned cases)
 // and the page links: the reviewer's own pages first; the optional deeper work (methodology, a case we got
 // wrong, the framework) demoted to a quieter second row (the routes stay reachable; the admin dashboard is
-// deliberately not linked). Drafts autosave from the views on every change; the head offers to resume an
+// deliberately not linked; the rapid-fire round is the last optional link). Drafts autosave from the views on every change; the head offers to resume an
 // unfinished case. The campaign is ?campaign=<id> when given, else the first active one, else the first listed.
 // A build without review data says so with the command that builds it. Nothing here sends anything anywhere.
 
@@ -40,6 +40,7 @@ export const REVIEW_PATH = {
   methods: '/review/methods',
   framework: '/review/framework',
   break: '/review/break',
+  rapid: '/review/rapid',
 } as const;
 export const casePath = (caseId: string): string => `/review/case/${encodeURIComponent(caseId)}`;
 
@@ -243,6 +244,7 @@ export const REVIEW_DEEPER_LINKS: readonly { to: string; label: string; blurb: s
   { to: REVIEW_PATH.methods, label: 'Challenge the methodology', blurb: 'Read how each measure is built and say where a choice is weak.' },
   { to: REVIEW_PATH.break, label: 'Find a case we got wrong', blurb: 'Point to a country, sector or partnership where the Explorer misleads.' },
   { to: REVIEW_PATH.framework, label: 'Review the framework', blurb: 'Test whether the strategic choices are clear and distinct.' },
+  { to: REVIEW_PATH.rapid, label: 'Rapid fire', blurb: 'About 30 short statements from the Explorer’s results: agree or disagree on instinct, in about 5 minutes.' },
 ];
 
 function Head({ ctx, children }: { ctx: Pick<ReviewCtx, 'carry'> | null; children?: ReactNode }) {

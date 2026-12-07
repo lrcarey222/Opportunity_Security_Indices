@@ -11,6 +11,8 @@
 // evidence / outside expertise) are counted and reported but, like "I don't know", kept out of every agreement
 // denominator; the verdict taxonomy, prior x validity x persuasion, evidence gaps, product questions, notes and
 // drivers are summarised beside the v1 outputs (section "UX v2" below), and v1 submissions aggregate unchanged.
+// Rapid fire (section "rapid fire" at the end): per statement, by product, by expertise match and by whether the
+// round started before or after the reviewer's cases; the latest round per reviewer; skips kept out of every share.
 // Pure: no IO.
 
 import {
@@ -27,6 +29,8 @@ import {
   REVIEWER_STATES,
   REVIEW_VERDICT_CODES,
   REVIEW_VERDICT_ISSUE_TYPE,
+  RAPID_FIRE_RATING_SCORE,
+  RAPID_FIRE_SKIP,
   MATCH_WEIGHT,
   SEVERITY_WEIGHT,
   VERDICT_ISSUE_TYPE,
@@ -46,6 +50,11 @@ import {
   type MethodFeedbackPayload,
   type NoteConversion,
   type Persuasion,
+  type RapidFireAnswer,
+  type RapidFirePayload,
+  type RapidFirePolarity,
+  type RapidFireProduct,
+  type RapidFireStatement,
   type ReviewCase,
   type ReviewProduct,
   type ReviewVerdictCode,
@@ -885,6 +894,8 @@ export interface DashboardInput {
   adjudications?: readonly Adjudication[];
   cards?: readonly MethodCard[];
   scenarios?: readonly FrameworkScenario[];
+  /** The rapid-fire statements (public/data/review/rapid_fire.json), for their text, product and polarity. */
+  rapidFire?: readonly RapidFireStatement[];
 }
 
 export interface Dashboard {
@@ -903,6 +914,8 @@ export interface Dashboard {
   robustness: RobustnessSummary;
   /** UX v2 summaries (empty when no v2 review is in). */
   v2: V2Summaries;
+  /** The rapid-fire statements (empty when no round is in). */
+  rapid_fire: RapidFireSummary;
 }
 
 /** Everything the admin dashboard shows, from one call. Missing inputs give empty sections, never a throw. */
@@ -914,7 +927,7 @@ export function buildDashboard(input: DashboardInput): Dashboard {
   const anchors = anchorCoverage(subs, cases, input.campaign);
   const priorities = priorityFixes(subs, cases, adjs, { cards: input.cards });
   const crit = unresolvedCritical(priorities);
-  const byKind = { case_review: 0, method_feedback: 0, framework_answer: 0, decision_use: 0, threat_review: 0, data_issue: 0, break_model: 0 } as Record<SubmissionKind, number>;
+  const byKind: Record<SubmissionKind, number> = { case_review: 0, method_feedback: 0, framework_answer: 0, decision_use: 0, threat_review: 0, data_issue: 0, break_model: 0, rapid_fire: 0 };
   for (const s of subs) byKind[s.kind] = (byKind[s.kind] ?? 0) + 1;
   const reviewed = agreement.filter((a) => a.n_reviews > 0);
   const caseById = new Map(cases.map((c) => [c.case_id, c]));
@@ -962,6 +975,7 @@ export function buildDashboard(input: DashboardInput): Dashboard {
     threat: threatSummary(subs),
     robustness: robustnessSummary(cases),
     v2: v2Summaries(subs, cases),
+    rapid_fire: rapidFireSummary(subs, input.rapidFire ?? []),
   };
 }
 
@@ -1491,3 +1505,246 @@ export function reviewerSummary(subs: readonly Submission[], cases: readonly Rev
 
 /** The v2 blind answer of a payload, typed (own_recommendation is the v2 extension; flow.ts BlindAnswerV2). */
 export const blindV2 = (p: CaseReviewPayload): BlindAnswerV2 => p.blind as BlindAnswerV2;
+
+// ---- rapid fire ---------------------------------------------------------------------------------------------
+// The rapid-fire round (rapidFireFlow.ts): short statements the Explorer's results support, rated -2..2 (agreement
+// with the Explorer positive) or skipped. Only the latest round per reviewer counts (a reviewer who does the round
+// twice counts once). A skip is not an opinion: it is kept out of every share and mean and reported as the skip
+// rate. Agreement is with the statement, which the build checked is what the Explorer says: disagreement is a lead
+// to investigate, not a vote. The acquiescence check compares the mean on statements that call for action with the
+// mean on statements that call for restraint: agreeing strongly with both can be a habit of agreeing rather than
+// agreement with the Explorer.
+
+/** Ratings a statement needs before it can be flagged contested or polarised. */
+export const RAPID_FIRE_MIN_N = 3;
+/** Contested: at least this share of ratings disagree (strongly or not). */
+export const RAPID_FIRE_CONTESTED_SHARE = 0.4;
+/** Polarised: at least this share of ratings at each end (disagree side and agree side). */
+export const RAPID_FIRE_POLARISED_SHARE = 0.25;
+
+export type RapidFireCounts = Record<RapidFireAnswer, number>;
+const emptyRapidCounts = (): RapidFireCounts => ({ strongly_disagree: 0, disagree: 0, neutral: 0, agree: 0, strongly_agree: 0, skip: 0 });
+
+/** A rapid-fire statement's expertise match for a reviewer: 'no_subject' when the statement names no sector or country. */
+export type RapidFireMatch = ExpertiseMatch | 'no_subject';
+
+/** The subject tags of a statement, read from its assertion key (iso3 / country, tech / sector, stage, pair). */
+export function rapidFireStatementTags(st: Pick<RapidFireStatement, 'assertion'> | null | undefined): { sectors: string[]; countries: string[]; stage: string | null } {
+  const k = (st?.assertion?.key ?? {}) as Record<string, unknown>;
+  const sectors: string[] = [];
+  for (const raw of [k.tech, k.sector]) {
+    const t = normaliseSectorTag(raw);
+    if (t && !sectors.includes(t)) sectors.push(t);
+  }
+  const countries: string[] = [];
+  for (const raw of [k.iso3, k.country, ...(typeof k.pair === 'string' ? k.pair.split(/[^A-Za-z]+/) : [])]) {
+    const c = normaliseCountryTag(raw);
+    if (c && !countries.includes(c)) countries.push(c);
+  }
+  return { sectors, countries, stage: normaliseStageTag(k.stage) };
+}
+
+/** How a reviewer's stated expertise (the stamp the submission carries) matches a statement's subject. */
+export function rapidFireExpertiseMatch(reviewer: Pick<Submission['reviewer'], 'expertise'> | null | undefined, st: Pick<RapidFireStatement, 'assertion'> | null | undefined): RapidFireMatch {
+  const t = rapidFireStatementTags(st);
+  if (!t.sectors.length && !t.countries.length) return 'no_subject';
+  const e = reviewer?.expertise;
+  if (!e) return 'outside';
+  return profileMatchesCase(
+    { sectors: e.sectors ?? [], countries: e.countries ?? [], stages: e.stages ?? [], methods: e.methods ?? [], confidence: e.confidence ?? {} },
+    { sector_groups: t.sectors, country_groups: t.countries, stage: t.stage, key: {} },
+    DEFAULT_MIN_CONFIDENCE,
+  );
+}
+
+const isRapidPayload = (p: unknown): p is RapidFirePayload => !!p && typeof p === 'object' && Array.isArray((p as RapidFirePayload).entries);
+const isRapidAnswer = (a: unknown): a is RapidFireAnswer => a === RAPID_FIRE_SKIP || (typeof a === 'string' && a in RAPID_FIRE_RATING_SCORE);
+
+/** Rapid-fire rounds, the latest per reviewer (by submission time); a payload without entries is left out. */
+export function latestRapidFireRounds(subs: readonly Submission[]): Sub<'rapid_fire'>[] {
+  const by = new Map<string, Sub<'rapid_fire'>>();
+  for (const s of ofKind(dedupeSubmissions(subs), 'rapid_fire')) {
+    if (!s.reviewer || !isRapidPayload(s.payload)) continue;
+    const prev = by.get(s.reviewer.reviewer_id);
+    if (!prev || when(s) >= when(prev)) by.set(s.reviewer.reviewer_id, s);
+  }
+  return [...by.values()].sort((a, b) => (a.reviewer.reviewer_id < b.reviewer.reviewer_id ? -1 : 1));
+}
+
+/** Ratings (no skips) summarised: n, mean -2..2, the shares agreeing / neutral / disagreeing, the skip rate. */
+export interface RapidFireStats {
+  n: number;
+  n_skip: number;
+  mean: number | null;
+  share_agree: number | null;
+  share_neutral: number | null;
+  share_disagree: number | null;
+  /** skips / (ratings + skips) */
+  skip_rate: number | null;
+}
+
+export function rapidFireStats(c: RapidFireCounts): RapidFireStats {
+  const n = c.strongly_disagree + c.disagree + c.neutral + c.agree + c.strongly_agree;
+  const sum = -2 * c.strongly_disagree - c.disagree + c.agree + 2 * c.strongly_agree;
+  const shown = n + c.skip;
+  return {
+    n,
+    n_skip: c.skip,
+    mean: n ? sum / n : null,
+    share_agree: n ? (c.agree + c.strongly_agree) / n : null,
+    share_neutral: n ? c.neutral / n : null,
+    share_disagree: n ? (c.disagree + c.strongly_disagree) / n : null,
+    skip_rate: shown ? c.skip / shown : null,
+  };
+}
+
+export interface RapidFireStatementRow extends RapidFireStats {
+  statement_id: string;
+  /** The statement as built (null when the loaded statement set does not have it). */
+  text: string | null;
+  product: RapidFireProduct | null;
+  polarity: RapidFirePolarity | null;
+  subject_label: string | null;
+  counts: RapidFireCounts;
+  /** At least RAPID_FIRE_MIN_N ratings and at least 40% disagree. */
+  contested: boolean;
+  /** At least RAPID_FIRE_MIN_N ratings and at least 25% at each end. */
+  polarised: boolean;
+  n_comments: number;
+  /** Answers given to a different version of the statement (its sha256 differs from the loaded set's). */
+  n_other_version: number;
+  /** Ratings by reviewers whose expertise matches the statement's subject ('in'), and their mean. */
+  n_expert: number;
+  mean_expert: number | null;
+}
+
+export interface RapidFireGroupRow extends RapidFireStats {
+  group: string;
+  n_statements: number;
+}
+
+export interface RapidFireSummary {
+  /** Latest round per reviewer. */
+  n_rounds: number;
+  /** Every round loaded, earlier ones included (only the latest per reviewer is summarised). */
+  n_rounds_all: number;
+  n_completed: number;
+  n_ratings: number;
+  n_skips: number;
+  /** Most contested first: share disagreeing, then ratings, then id. */
+  statements: RapidFireStatementRow[];
+  by_product: RapidFireGroupRow[];
+  /** Mean on action vs restraint statements; `gap` = action minus restraint. */
+  acquiescence: { action: RapidFireStats; restraint: RapidFireStats; gap: number | null };
+  /** By whether the reviewer's expertise matches the statement's subject: in / adjacent / outside / no_subject. */
+  by_expertise: RapidFireGroupRow[];
+  /** Rounds started with assigned cases still open ('before_cases') or with none open ('after_cases'). */
+  by_timing: RapidFireGroupRow[];
+  /** Statement sets the rounds were made against: more than one means the rounds mix versions of the statements. */
+  set_sha256s: string[];
+}
+
+const RAPID_GROUP_ORDER = ['country', 'sector', 'partnership', 'compact', 'framework', 'in', 'adjacent', 'outside', 'no_subject', 'before_cases', 'after_cases', 'unknown'];
+type RapidGroups = Map<string, { c: RapidFireCounts; ids: Set<string> }>;
+const groupRows = (m: RapidGroups): RapidFireGroupRow[] =>
+  [...m.entries()]
+    .sort((a, b) => {
+      const ia = RAPID_GROUP_ORDER.indexOf(a[0]);
+      const ib = RAPID_GROUP_ORDER.indexOf(b[0]);
+      return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || (a[0] < b[0] ? -1 : 1);
+    })
+    .map(([group, v]) => ({ group, n_statements: v.ids.size, ...rapidFireStats(v.c) }));
+
+/** The admin's rapid-fire summary. The statements give the text, product and polarity of each id. */
+export function rapidFireSummary(subs: readonly Submission[], statements: readonly RapidFireStatement[] = []): RapidFireSummary {
+  const all = ofKind(dedupeSubmissions(subs), 'rapid_fire');
+  const rounds = latestRapidFireRounds(subs);
+  const byId = new Map(statements.map((s) => [s.id, s]));
+  const rows = new Map<string, { c: RapidFireCounts; comments: number; other: number; expert: RapidFireCounts }>();
+  const product: RapidGroups = new Map();
+  const action = emptyRapidCounts();
+  const restraint = emptyRapidCounts();
+  const expertise: RapidGroups = new Map();
+  const timing: RapidGroups = new Map();
+  const bump = (m: RapidGroups, k: string, id: string, a: RapidFireAnswer) => {
+    const v = m.get(k) ?? { c: emptyRapidCounts(), ids: new Set<string>() };
+    v.c[a] += 1;
+    v.ids.add(id);
+    m.set(k, v);
+  };
+  let ratings = 0;
+  let skips = 0;
+  for (const r of rounds) {
+    const p = r.payload;
+    const t = typeof p.open_cases_at_start === 'number' ? (p.open_cases_at_start > 0 ? 'before_cases' : 'after_cases') : 'unknown';
+    const seen = new Set<string>();
+    for (const e of p.entries) {
+      if (!e || typeof e.statement_id !== 'string' || seen.has(e.statement_id) || !isRapidAnswer(e.answer)) continue;
+      const a = e.answer;
+      seen.add(e.statement_id);
+      const st = byId.get(e.statement_id) ?? null;
+      const row = rows.get(e.statement_id) ?? { c: emptyRapidCounts(), comments: 0, other: 0, expert: emptyRapidCounts() };
+      row.c[a] += 1;
+      if (typeof e.comment === 'string' && e.comment.trim()) row.comments += 1;
+      if (st && e.statement_sha256 !== st.statement_sha256) row.other += 1;
+      const match = rapidFireExpertiseMatch(r.reviewer, st);
+      if (match === 'in') row.expert[a] += 1;
+      rows.set(e.statement_id, row);
+      if (a === RAPID_FIRE_SKIP) skips += 1;
+      else ratings += 1;
+      bump(product, st?.product ?? 'unknown', e.statement_id, a);
+      if (st?.polarity === 'action') action[a] += 1;
+      else if (st?.polarity === 'restraint') restraint[a] += 1;
+      bump(expertise, st ? match : 'unknown', e.statement_id, a);
+      bump(timing, t, e.statement_id, a);
+    }
+  }
+  const out: RapidFireStatementRow[] = [...rows.entries()].map(([id, v]) => {
+    const st = byId.get(id) ?? null;
+    const s = rapidFireStats(v.c);
+    const enough = s.n >= RAPID_FIRE_MIN_N;
+    const low = s.n ? (v.c.disagree + v.c.strongly_disagree) / s.n : 0;
+    const high = s.n ? (v.c.agree + v.c.strongly_agree) / s.n : 0;
+    const ex = rapidFireStats(v.expert);
+    return {
+      statement_id: id,
+      text: st?.text ?? null,
+      product: st?.product ?? null,
+      polarity: st?.polarity ?? null,
+      subject_label: st?.subject_label ?? null,
+      counts: v.c,
+      ...s,
+      contested: enough && low >= RAPID_FIRE_CONTESTED_SHARE,
+      polarised: enough && low >= RAPID_FIRE_POLARISED_SHARE && high >= RAPID_FIRE_POLARISED_SHARE,
+      n_comments: v.comments,
+      n_other_version: v.other,
+      n_expert: ex.n,
+      mean_expert: ex.mean,
+    };
+  });
+  out.sort((a, b) => (b.share_disagree ?? -1) - (a.share_disagree ?? -1) || b.n - a.n || (a.statement_id < b.statement_id ? -1 : 1));
+  const act = rapidFireStats(action);
+  const res = rapidFireStats(restraint);
+  return {
+    n_rounds: rounds.length,
+    n_rounds_all: all.length,
+    n_completed: rounds.filter((r) => r.payload.completed === true).length,
+    n_ratings: ratings,
+    n_skips: skips,
+    statements: out,
+    by_product: groupRows(product),
+    acquiescence: { action: act, restraint: res, gap: act.mean !== null && res.mean !== null ? act.mean - res.mean : null },
+    by_expertise: groupRows(expertise),
+    by_timing: groupRows(timing),
+    set_sha256s: [...new Set(rounds.map((r) => r.payload.set_sha256).filter((x): x is string => typeof x === 'string' && !!x))].sort(),
+  };
+}
+
+/** What the reviewer's own completion screen says about rapid fire: statements rated and skipped in the latest round. */
+export function reviewerRapidFireCounts(subs: readonly Submission[]): { n_rated: number; n_skipped: number; completed: boolean } | null {
+  const rounds = latestRapidFireRounds(subs);
+  if (!rounds.length) return null;
+  const last = rounds.reduce((a, b) => (when(b) >= when(a) ? b : a));
+  const entries = last.payload.entries.filter((e) => !!e && isRapidAnswer(e.answer));
+  return { n_rated: entries.filter((e) => e.answer !== RAPID_FIRE_SKIP).length, n_skipped: entries.filter((e) => e.answer === RAPID_FIRE_SKIP).length, completed: last.payload.completed === true };
+}

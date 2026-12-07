@@ -11,6 +11,7 @@
 //   /review/methods         MethodCardsView: the methodology red team
 //   /review/framework       FrameworkView: the framework comprehension scenarios
 //   /review/break           BreakModelView: "Break the model"
+//   /review/rapid           RapidFireView: the optional rapid-fire round (short statements, agree or disagree)
 //   /review/summary         CompletionView: the reviewer's completion summary and the optional next steps
 //   /review/admin           AdminDashboardView: the internal QC dashboard (not linked from the reviewer pages)
 // Anything else under /review goes to /review.
@@ -31,6 +32,7 @@ export const reviewRoute: RouteObject = {
     { path: 'methods', lazy: view(() => import('./views/MethodCardsView.tsx')) },
     { path: 'framework', lazy: view(() => import('./views/FrameworkView.tsx')) },
     { path: 'break', lazy: view(() => import('./views/BreakModelView.tsx')) },
+    { path: 'rapid', lazy: view(() => import('./views/RapidFireView.tsx')) },
     { path: 'summary', lazy: view(() => import('./views/CompletionView.tsx')) },
     { path: 'admin', lazy: view(() => import('./views/AdminDashboardView.tsx')) },
     { path: '*', element: <Navigate to="/review" replace /> },

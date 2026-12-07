@@ -118,7 +118,7 @@ describe('row builders', () => {
 describe('csvFiles', () => {
   it('writes every file with a header even when empty, in a fixed order', () => {
     const files = csvFiles([], [], []);
-    expect(files.map((f) => f.name)).toEqual(['qc_review_responses.csv', 'qc_case_results.csv', 'qc_method_feedback.csv', 'qc_data_issues.csv', 'qc_framework_answers.csv', 'qc_decision_use.csv', 'qc_threat_reviews.csv', 'qc_priority_fixes.csv', 'qc_evidence_gaps.csv']);
+    expect(files.map((f) => f.name)).toEqual(['qc_review_responses.csv', 'qc_case_results.csv', 'qc_method_feedback.csv', 'qc_data_issues.csv', 'qc_framework_answers.csv', 'qc_decision_use.csv', 'qc_threat_reviews.csv', 'qc_priority_fixes.csv', 'qc_evidence_gaps.csv', 'qc_rapid_fire.csv']);
     expect(header(files[0].text)).toBe(REVIEW_RESPONSE_ALL_COLUMNS.join(','));
     expect(header(files[8].text)).toBe(EVIDENCE_GAP_COLUMNS.join(','));
     for (const f of files) expect(f.rows).toBe(0);
