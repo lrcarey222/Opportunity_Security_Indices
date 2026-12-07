@@ -1,6 +1,7 @@
 // ReviewStore: the reviewer app's data (docs/QC_SYSTEM_DESIGN.md 3, 5): public/data/review/manifest.json
 // (no-cache) and the files it names: cases.<campaign>.json, method_cards.json, framework_scenarios.json,
-// robustness.json, qc_summary.json and the synthetic fixtures/demo_submissions.json. All of them are built by
+// robustness.json, qc_summary.json, rapid_fire.json (the rapid-fire statements) and the synthetic
+// fixtures/demo_submissions.json. All of them are built by
 // dashboard/scripts/review/build-review-data.mjs from config/review/*.yml and the shipped bundles; nothing
 // private is ever here. Same pattern as aib/data/store.ts: one promise per file shared by concurrent callers,
 // dropped on failure so a retry refetches, a light shape check per file, setReviewStoreForTests() for tests.
@@ -11,13 +12,16 @@
 // config/review/campaigns/*.yml), and campaignOf() applies them. FALLBACK_ASSIGNMENT is used only for an older
 // manifest that lacks them (the rules of design 4.1), and the fallback is reported so the page can say so.
 
-import { CASES_SCHEMA, REVIEW_MANIFEST_SCHEMA, type AssignmentRules, type Campaign, type CampaignStatus, type CasesFile, type FrameworkScenario, type MethodCard, type ReviewType, type Submission } from '../model.ts';
+import { CASES_SCHEMA, REVIEW_MANIFEST_SCHEMA, type AssignmentRules, type Campaign, type CampaignStatus, type CasesFile, type FrameworkScenario, type MethodCard, type RapidFireFile, type ReviewType, type Submission } from '../model.ts';
 import type { ReleaseStamps } from '../release.ts';
 import { FLAGS_FILE, FLAGS_SCHEMA, type FlagsDoc } from '../flags.ts';
 
 export const REVIEW_DATA_DIR = 'data/review/';
 export const REVIEW_MANIFEST_FILE = 'manifest.json';
 export const DEMO_SUBMISSIONS_FILE = 'fixtures/demo_submissions.json';
+export const RAPID_FIRE_FILE = 'rapid_fire.json';
+/** The rapid-fire file's schema (typed against model.ts RapidFireFile, so the two cannot drift). */
+export const RAPID_FIRE_SCHEMA_ID: RapidFireFile['schema'] = 'aibx-review-rapid-fire';
 
 export type ReviewLoadCode = 'NO_DATA' | 'CONTRACT' | 'NETWORK';
 
@@ -167,6 +171,29 @@ export function checkCasesFile(x: unknown): string[] {
 }
 
 /**
+ * Problems with the rapid-fire file (empty when usable): the shape the rapid-fire page reads. The full check (lengths,
+ * wording, hashes, assertions, case subjects) is review/qc/rapidFireValidate.ts validateRapidFireFile, run by the build.
+ */
+export function checkRapidFireFile(x: unknown): string[] {
+  const e: string[] = [];
+  if (!isObj(x)) return ['not an object'];
+  if (x.schema !== RAPID_FIRE_SCHEMA_ID) e.push(`schema: expected ${RAPID_FIRE_SCHEMA_ID}`);
+  if (!isStr(x.set_sha256)) e.push('set_sha256: required');
+  if (!Array.isArray(x.statements) || x.statements.length === 0) return [...e, 'statements: a non-empty list'];
+  const seen = new Set<string>();
+  x.statements.forEach((s, i) => {
+    if (!isObj(s) || !isStr(s.id) || !isStr(s.text) || !isStr(s.statement_sha256)) {
+      e.push(`statements[${i}]: {id, text, statement_sha256} required`);
+      return;
+    }
+    if (seen.has(s.id)) e.push(`${s.id}: listed twice`);
+    seen.add(s.id);
+    if (!isStr(s.basis) || !isStr(s.explorer_path)) e.push(`${s.id}: basis and explorer_path required`);
+  });
+  return e;
+}
+
+/**
  * The assignment rules used only for an older manifest that does not carry a campaign's own (design 4.1; the values
  * of config/review/campaigns/aib_qc_2027_round1.yml when it was first built).
  */
@@ -286,6 +313,11 @@ export class ReviewStore {
   /** NEIS Intelligence's review flags (review/flags.ts); a release built before flags existed has none. */
   intelligenceFlags(): Promise<FlagsDoc> {
     return this.load(FLAGS_FILE, 'The intelligence flags', (x) => (isObj(x) && x.schema === FLAGS_SCHEMA && Array.isArray(x.flags) ? [] : ['an aib-intelligence-flags document required']));
+  }
+
+  /** The rapid-fire statements (/review/rapid; optional work, so a missing file is a NETWORK error the page can explain). */
+  rapidFire(): Promise<RapidFireFile> {
+    return this.load(RAPID_FIRE_FILE, 'The rapid-fire statements', checkRapidFireFile);
   }
 
   /** The synthetic demo submissions (the admin's demo; never real reviewer data). */

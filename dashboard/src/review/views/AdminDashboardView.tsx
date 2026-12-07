@@ -9,7 +9,9 @@
 // Verdicts (the ten post-reveal statements, by case; the answers kept out of agreement; the drivers), Prior,
 // validity and persuasion (the "expert prior differed, evidence persuaded" group highlighted), Evidence gaps (by
 // category, case and product, with the insufficient-evidence rate per case and repeated inability flagged) and
-// Product questions (the tailored post-reveal questions and the reviewer notes). Every
+// Product questions (the tailored post-reveal questions and the reviewer notes). Rapid fire: the short statements,
+// most contested first, with their rating distributions, flags, the summary by product, expertise match and timing,
+// and the habit-of-agreeing check (rapid_fire.json gives the statements; without it they are listed by id). Every
 // number comes from review/aggregate.ts buildDashboard; this file lays it out. Exports: the CSVs of
 // review/exports.ts (a zip) and the adjudications JSON. Reviewer names are never shown unless the admin ticks
 // "show names", and never for an anonymous reviewer.
@@ -20,7 +22,21 @@ import { Checkbox, EmptyState, Loading, Notice, StatTile, Tag } from '../../comp
 import { useTitle } from '../../shell/title.ts';
 import { useOptionalReviewCtx } from '../ReviewLayout.tsx';
 import { downloadBlob, downloadText } from '../../lib/download.ts';
-import { buildDashboard, breadthOf, MIN_REVIEWS_TO_SUMMARISE, REPEATED_INABILITY_MIN, TOO_FEW_LABEL, type CaseAgreement, type Dashboard, type PriorBucket, type PriorityItem } from '../aggregate.ts';
+import {
+  buildDashboard,
+  breadthOf,
+  MIN_REVIEWS_TO_SUMMARISE,
+  RAPID_FIRE_CONTESTED_SHARE,
+  RAPID_FIRE_MIN_N,
+  RAPID_FIRE_POLARISED_SHARE,
+  REPEATED_INABILITY_MIN,
+  TOO_FEW_LABEL,
+  type CaseAgreement,
+  type Dashboard,
+  type PriorBucket,
+  type PriorityItem,
+  type RapidFireGroupRow,
+} from '../aggregate.ts';
 import { csvFiles } from '../exports.ts';
 import { validateSubmission } from '../manifest.ts';
 import { exportableName, pseudonymReviewerCode } from '../privacy.ts';
@@ -48,6 +64,8 @@ import {
   type MethodCard,
   type NoteConversion,
   type Persuasion,
+  type RapidFireAnswer,
+  type RapidFireStatement,
   type ReviewCase,
   type ReviewProduct,
   type ReviewVerdictCode,
@@ -145,6 +163,9 @@ interface Loaded {
   scenarios: FrameworkScenario[];
   qc: QcSummaryLike | null;
   robustness: RobustnessMap | null;
+  /** The rapid-fire statements; empty when the build has none (that is not an error). */
+  rapidFire: RapidFireStatement[];
+  rapidFireLoaded: boolean;
   /** NEIS Intelligence's review flags; null in a release built before flags existed (not an error) */
   flags: FlagsDoc | null;
   errors: string[];
@@ -171,7 +192,17 @@ async function loadAll(): Promise<Loaded> {
     settle(rs.robustness(), 'robustness'),
     rs.intelligenceFlags().catch(() => null),
   ]);
-  return { manifest, entry, cases, cards: cards?.cards ?? [], scenarios: scen?.scenarios ?? [], qc: (qc as QcSummaryLike) ?? null, robustness: (rob as RobustnessMap) ?? null, flags, errors };
+  // the rapid-fire statements are optional: a build without them is not an error
+  let rapidFire: RapidFireStatement[] = [];
+  let rapidFireLoaded = false;
+  try {
+    rapidFire = (await rs.rapidFire()).statements ?? [];
+    rapidFireLoaded = true;
+  } catch (e) {
+    const m = String((e as Error)?.message ?? e);
+    if (!/404|does not exist/.test(m)) errors.push(`rapid-fire statements: ${m}`);
+  }
+  return { manifest, entry, cases, cards: cards?.cards ?? [], scenarios: scen?.scenarios ?? [], qc: (qc as QcSummaryLike) ?? null, robustness: (rob as RobustnessMap) ?? null, rapidFire, rapidFireLoaded, flags, errors };
 }
 
 const TABS = [
@@ -181,6 +212,7 @@ const TABS = [
   ['prior', 'Prior, validity and persuasion'],
   ['gaps', 'Evidence gaps'],
   ['product', 'Product questions'],
+  ['rapid', 'Rapid fire'],
   ['taxonomy', 'Disagreement taxonomy'],
   ['dataqc', 'Data QC'],
   ['robustness', 'Robustness'],
@@ -266,7 +298,7 @@ export default function AdminDashboardView({ storage }: { storage?: ReviewStorag
   const campaign = useMemo(() => (data?.entry ? campaignOf(data.entry, data.cases).campaign : null), [data]);
   const cases: ReviewCase[] = useMemo(() => data?.cases?.cases ?? [], [data]);
   const dash = useMemo(
-    () => (data ? buildDashboard({ submissions: subs, cases, campaign, adjudications: adjs, cards: data.cards, scenarios: data.scenarios }) : null),
+    () => (data ? buildDashboard({ submissions: subs, cases, campaign, adjudications: adjs, cards: data.cards, scenarios: data.scenarios, rapidFire: data.rapidFire }) : null),
     [data, subs, cases, campaign, adjs],
   );
   const synthetic = sets.some((s) => s.synthetic);
@@ -277,7 +309,7 @@ export default function AdminDashboardView({ storage }: { storage?: ReviewStorag
   };
 
   const exportCsv = async () => {
-    const files = csvFiles(subs, cases, adjs, { includeNames: showNames, cards: data?.cards, scenarios: data?.scenarios });
+    const files = csvFiles(subs, cases, adjs, { includeNames: showNames, cards: data?.cards, scenarios: data?.scenarios, rapidFire: data?.rapidFire });
     const { zipTexts } = await import('../../lib/zip.ts');
     const bytes = zipTexts(Object.fromEntries(files.map((f) => [f.name, f.text])));
     downloadBlob(new Blob([bytes as BlobPart], { type: 'application/zip' }), `aib-review-exports${synthetic ? '-SYNTHETIC' : ''}.zip`);
@@ -368,6 +400,7 @@ export default function AdminDashboardView({ storage }: { storage?: ReviewStorag
             {tab === 'prior' && <PriorTab dash={dash} cases={cases} />}
             {tab === 'gaps' && <GapsTab dash={dash} cases={cases} />}
             {tab === 'product' && <ProductTab dash={dash} cases={cases} />}
+            {tab === 'rapid' && <RapidFireTab dash={dash} loaded={data.rapidFireLoaded && data.rapidFire.length > 0} />}
             {tab === 'taxonomy' && <TaxonomyTab dash={dash} />}
             {tab === 'dataqc' && <DataQcTab qc={data.qc} dash={dash} />}
             {tab === 'robustness' && <RobustnessTab map={data.robustness} qc={data.qc} dash={dash} />}
@@ -1029,6 +1062,161 @@ function ProductTab({ dash, cases }: { dash: Dashboard; cases: ReviewCase[] }) {
           </p>
         )}
       </section>
+    </div>
+  );
+}
+
+// ---- rapid fire ----------------------------------------------------------------------------------------------
+
+export const RAPID_GROUP_LABEL: Readonly<Record<string, string>> = {
+  country: 'Country',
+  sector: 'Sector',
+  partnership: 'Partnership',
+  compact: 'Compact',
+  framework: 'The results as a whole',
+  in: 'Within the reviewer’s expertise',
+  adjacent: 'Next to the reviewer’s expertise',
+  outside: 'Outside the reviewer’s expertise',
+  no_subject: 'No single subject (counts and shares)',
+  before_cases: 'Round started with assigned cases still open',
+  after_cases: 'Round started after the assigned cases',
+  unknown: 'Statement not in the loaded set',
+};
+const RAPID_SEGMENTS: readonly [RapidFireAnswer, string, string][] = [
+  ['strongly_disagree', 'Strongly disagree', 'var(--color-div-neg-3)'],
+  ['disagree', 'Disagree', 'var(--color-div-neg-1)'],
+  ['neutral', 'Neutral', 'var(--color-div-mid)'],
+  ['agree', 'Agree', 'var(--color-div-pos-3)'],
+  ['strongly_agree', 'Strongly agree', 'var(--color-div-pos-1)'],
+];
+const signed = (x: number | null): string => (x === null ? '–' : `${x > 0 ? '+' : ''}${n2(x)}`);
+
+/** A stacked bar of the ratings (skips left out, as in every share); the counts are in its label and title. */
+function RapidBar({ counts, n }: { counts: Record<RapidFireAnswer, number>; n: number }) {
+  const label = RAPID_SEGMENTS.map(([k, l]) => `${l} ${counts[k]}`).join(', ');
+  return (
+    <span className="flex h-3 w-40 overflow-hidden bg-ink-700" role="img" aria-label={label} title={label}>
+      {n > 0 && RAPID_SEGMENTS.map(([k, , c]) => (counts[k] ? <span key={k} className="h-3" style={{ width: `${(100 * counts[k]) / n}%`, background: c }} /> : null))}
+    </span>
+  );
+}
+
+function RapidGroupTable({ rows, caption, testId }: { rows: RapidFireGroupRow[]; caption: string; testId: string }) {
+  if (!rows.length) return null;
+  return (
+    <div className="overflow-x-auto">
+      <table className="data-table" data-testid={testId}>
+        <caption className="label text-left">{caption}</caption>
+        <thead>
+          <tr>
+            <th>Group</th>
+            <th>Statements</th>
+            <th>Ratings</th>
+            <th>Mean (−2 to 2)</th>
+            <th>Agree</th>
+            <th>Disagree</th>
+            <th>Skipped</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr key={r.group} data-group={r.group}>
+              <td>{RAPID_GROUP_LABEL[r.group] ?? r.group}</td>
+              <td className="tabular">{r.n_statements}</td>
+              <td className="tabular">{r.n}</td>
+              <td className="tabular">{signed(r.mean)}</td>
+              <td className="tabular">{pct(r.share_agree)}</td>
+              <td className="tabular">{pct(r.share_disagree)}</td>
+              <td className="tabular">{pct(r.skip_rate)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+function RapidFireTab({ dash, loaded }: { dash: Dashboard; loaded: boolean }) {
+  const r = dash.rapid_fire;
+  if (!r.n_rounds) return <NoData>No rapid-fire answers loaded.</NoData>;
+  const a = r.acquiescence;
+  return (
+    <div className="space-y-6" data-testid="admin-rapid">
+      <p className="max-w-3xl text-sm text-paper-dim">
+        Short statements the shipped Explorer makes, rated from strongly disagree (−2) to strongly agree (+2), or skipped. {r.n_rounds} reviewers&apos; latest rounds ({r.n_completed} complete
+        {r.n_rounds_all > r.n_rounds ? `; ${r.n_rounds_all - r.n_rounds} earlier ${r.n_rounds_all - r.n_rounds === 1 ? 'round' : 'rounds'} replaced` : ''}): {r.n_ratings} ratings and {r.n_skips} skips. Skips are kept out of every share and mean. A
+        statement is contested when at least {Math.round(RAPID_FIRE_CONTESTED_SHARE * 100)}% of at least {RAPID_FIRE_MIN_N} ratings disagree, and polarised when at least{' '}
+        {Math.round(RAPID_FIRE_POLARISED_SHARE * 100)}% sit at each end. Disagreement is a lead to investigate, not a vote.
+      </p>
+      {!loaded && <Notice kind="warning">The statement set did not load: the statements are listed by id only, without product, direction or expertise match.</Notice>}
+      {r.set_sha256s.length > 1 && <Notice kind="warning">The rounds were answered against {r.set_sha256s.length} versions of the statement set.</Notice>}
+      <p className="text-sm text-paper-dim" data-testid="admin-rapid-acquiescence">
+        Habit-of-agreeing check: mean {signed(a.action.mean)} on statements that call for action ({a.action.n} ratings) and {signed(a.restraint.mean)} on statements that call for restraint (
+        {a.restraint.n} ratings)
+        {a.gap === null
+          ? '.'
+          : a.action.mean !== null && a.restraint.mean !== null && a.action.mean > 0.5 && a.restraint.mean > 0.5
+            ? `: strong agreement with both directions; read the agreement as partly a habit of agreeing (gap ${signed(a.gap)}).`
+            : `: gap ${signed(a.gap)}.`}
+      </p>
+      <div className="overflow-x-auto">
+        <table className="data-table" data-testid="admin-rapid-statements">
+          <caption className="label text-left">Statements, most contested first</caption>
+          <thead>
+            <tr>
+              <th>Statement</th>
+              <th>Ratings</th>
+              <th>Distribution</th>
+              <th>Mean</th>
+              <th>Agree</th>
+              <th>Disagree</th>
+              <th>Skipped</th>
+              <th>Experts (mean)</th>
+              <th>Flags</th>
+            </tr>
+          </thead>
+          <tbody>
+            {r.statements.map((s) => (
+              <tr key={s.statement_id} data-statement={s.statement_id} data-contested={s.contested || undefined} data-polarised={s.polarised || undefined}>
+                <td className="max-w-md">
+                  <span className="block text-paper">{s.text ?? s.statement_id}</span>
+                  <span className="block text-xs text-paper-mute">
+                    {s.statement_id}
+                    {s.product ? ` · ${RAPID_GROUP_LABEL[s.product] ?? s.product}` : ''}
+                    {s.polarity ? ` · calls for ${s.polarity}` : ''}
+                    {s.n_comments ? ` · ${s.n_comments} comments` : ''}
+                    {s.n_other_version ? ` · ${s.n_other_version} answers to an earlier version` : ''}
+                  </span>
+                </td>
+                <td className="tabular">{s.n}</td>
+                <td>
+                  <RapidBar counts={s.counts} n={s.n} />
+                </td>
+                <td className="tabular">{signed(s.mean)}</td>
+                <td className="tabular">{pct(s.share_agree)}</td>
+                <td className="tabular">{pct(s.share_disagree)}</td>
+                <td className="tabular">{pct(s.skip_rate)}</td>
+                <td className="tabular">{s.n_expert ? `${s.n_expert} (${signed(s.mean_expert)})` : '–'}</td>
+                <td>
+                  {s.contested && <Tag accent>Contested</Tag>} {s.polarised && <Tag>Polarised</Tag>}
+                  {s.n < RAPID_FIRE_MIN_N && <span className="text-xs text-paper-mute">{TOO_FEW_LABEL}</span>}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-paper-mute" aria-hidden="true">
+        {RAPID_SEGMENTS.map(([k, l, c]) => (
+          <span key={k} className="inline-flex items-center gap-1">
+            <span className="inline-block h-2 w-3" style={{ background: c }} />
+            {l}
+          </span>
+        ))}
+      </p>
+      <RapidGroupTable rows={r.by_product} caption="By part of the Explorer" testId="admin-rapid-product" />
+      <RapidGroupTable rows={r.by_expertise} caption="By whether the statement is in the reviewer’s expertise" testId="admin-rapid-expertise" />
+      <RapidGroupTable rows={r.by_timing} caption="By when the round was done" testId="admin-rapid-timing" />
     </div>
   );
 }

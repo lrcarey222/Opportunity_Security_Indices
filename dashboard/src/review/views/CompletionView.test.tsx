@@ -86,7 +86,9 @@ describe('/review/summary', () => {
       ['Review another case', '/review/cases'],
       ['Challenge the methodology', '/review/methods'],
       ['Report another problematic case', '/review/break'],
+      ['Try the rapid-fire round', '/review/rapid'],
     ]);
+    expect(screen.queryByTestId('summary-rapid')).toBeNull();
     expect(main().textContent).toContain('Nothing more is required');
     expect(screen.queryByTestId('summary-open')).toBeNull();
     expect(main().textContent).not.toContain('Someone Else');
@@ -116,6 +118,28 @@ describe('/review/summary', () => {
     await screen.findByRole('heading', { level: 2, name: 'Your summary' }, T);
     expect(main().textContent).toContain('You have not submitted a case review in this browser yet.');
     expect(screen.getByRole('link', { name: 'See your cases' }).getAttribute('href')).toBe('/review/cases');
+  });
+
+  it('says how many rapid-fire statements the reviewer rated, and offers the round again', async () => {
+    const { storage } = useReviewFixture();
+    const me = koreaBatteriesProfile();
+    storage.saveProfile(me);
+    save(storage, me, 'CASE_001', { choice: 'preserve' }, { verdict_code: 'same_same', verdict: 1, validity: 'supported', persuasion: 'unchanged' });
+    const sha = 'a'.repeat(64);
+    const entries = [
+      { statement_id: 'RF_001', statement_sha256: sha, answer: 'agree' as const, position: 1, response_ms: 900, comment: null },
+      { statement_id: 'RF_002', statement_sha256: sha, answer: 'skip' as const, position: 2, response_ms: 700, comment: null },
+      { statement_id: 'RF_003', statement_sha256: sha, answer: 'strongly_disagree' as const, position: 3, response_ms: 800, comment: null },
+    ];
+    storage.saveSubmission(
+      newSubmission('rapid_fire', { set_sha256: sha, order: ['RF_001', 'RF_002', 'RF_003', 'RF_004'], entries, completed: false, open_cases_at_start: 1 }, { profile: me, campaign_id: CAMPAIGN_ID, release: { data_release: RELEASE, app_commit: 'test' }, now: '2026-11-21T00:00:00Z', uuid: () => 'rf-sum' }),
+    );
+    renderAt('/review/summary');
+    await screen.findByRole('heading', { level: 2, name: 'Your summary' }, T);
+    expect(screen.getByTestId('summary-rapid').textContent).toBe('In the rapid-fire round you rated 2 statements and skipped 1.');
+    expect(screen.getByRole('link', { name: 'Do the rapid-fire round again' }).getAttribute('href')).toBe('/review/rapid');
+    expect(bareAcronyms(main())).toEqual([]);
+    expect(document.body.textContent).not.toMatch(AVOID_RE);
   });
 
   it('summaryLines words the counts (singular and plural)', () => {

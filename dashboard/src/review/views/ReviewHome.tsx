@@ -4,7 +4,7 @@
 // primary action, "Review your assigned cases": to the profile when there is none, through the one-minute
 // calibration when it has not been read, else to the next open case (an unfinished one first; the resume state is
 // said under the button). Only once every assigned case is in does it offer "Want to go deeper?" (methodology, a
-// case we got wrong, the framework). Lower down: the campaign, what happens to the answers (getSink().mode said
+// case we got wrong, the framework, the rapid-fire round). Lower down: the campaign, what happens to the answers (getSink().mode said
 // plainly: Demo stays in this browser / Packet you download and send a file / Live sent to NEIS's endpoint), and a
 // download of this browser's answers as one packet file for NEIS.
 
@@ -149,7 +149,7 @@ export default function ReviewHome() {
             Want to go deeper?
           </h2>
           <p className="mt-1 max-w-3xl text-sm text-paper-mute">Optional. Each is useful on its own; do as much or as little as you like.</p>
-          <ul className="mt-3 grid gap-3 sm:grid-cols-3">
+          <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {REVIEW_DEEPER_LINKS.map((l) => (
               <li key={l.to} className="card p-4">
                 <Link className="text-base font-medium text-paper hover:underline" to={withQuery(l.to, ctx.carry)}>
@@ -160,7 +160,8 @@ export default function ReviewHome() {
             ))}
           </ul>
           <p className="mt-2 text-xs text-paper-mute tabular">
-            So far: {count('method_feedback')} methodology answers, {count('framework_answer')} framework answers, {count('break_model') + count('data_issue')} problems reported.
+            So far: {count('method_feedback')} methodology answers, {count('framework_answer')} framework answers, {count('break_model') + count('data_issue')} problems reported
+            {count('rapid_fire') > 0 ? `, ${count('rapid_fire')} rapid-fire ${count('rapid_fire') === 1 ? 'round' : 'rounds'}` : ''}.
           </p>
         </section>
       )}

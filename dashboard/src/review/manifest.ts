@@ -1,6 +1,6 @@
 // Validators of the review system's authored and built files (docs/QC_SYSTEM_DESIGN.md 4): campaigns,
-// the case catalogue, built cases files, method cards, framework scenarios, golden cases and reviewer
-// submissions. Each returns {ok, errors, warnings}; the build (build-review-data.mjs) and the export CLI
+// the case catalogue, built cases files, method cards, framework scenarios, golden cases, the built rapid-fire
+// statements and reviewer submissions. Each returns {ok, errors, warnings}; the build (build-review-data.mjs) and the export CLI
 // fail on errors. The blind-first guarantee starts here: a case whose context_fields name a REVEALING fact
 // (the conclusion, or anything that gives it away) is rejected. Canonical answer keys are the values of
 // review/qc/answerOptions.ts answerOptions (the one source the case builder writes answer_options from), which
@@ -28,6 +28,7 @@ import { ASSUMPTIONS, BRIEF_FACT_IDS_BY_KIND } from './qc/brief.ts';
 import { lintAuthoredText, lintBriefNeutrality } from './qc/briefLint.ts';
 import type { AnswerOption, CaseBrief, CaseConclusion } from './model.ts';
 import { normaliseCountryTag, normaliseSectorTag, normaliseStageTag, METHOD_TAGS } from './tags.ts';
+import { rapidFirePayloadErrors } from './rapidFireFlow.ts';
 
 export interface ValidationResult {
   ok: boolean;
@@ -36,7 +37,7 @@ export interface ValidationResult {
   warnings: string[];
 }
 
-const result = (errors: string[], warnings: string[] = []): ValidationResult => ({ ok: errors.length === 0, errors, warnings });
+export const result = (errors: string[], warnings: string[] = []): ValidationResult => ({ ok: errors.length === 0, errors, warnings });
 
 // ---- fact vocabularies ------------------------------------------------------------------------------------
 
@@ -122,8 +123,8 @@ const SCENARIOS = ['decoupling', 'managed', 'baseline'];
 
 // ---- small checkers -----------------------------------------------------------------------------------------
 
-const isObj = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
-const isStr = (x: unknown): x is string => typeof x === 'string' && x.trim().length > 0;
+export const isObj = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
+export const isStr = (x: unknown): x is string => typeof x === 'string' && x.trim().length > 0;
 const isStrArr = (x: unknown): x is string[] => Array.isArray(x) && x.every((v) => typeof v === 'string');
 const isInt = (x: unknown): x is number => typeof x === 'number' && Number.isInteger(x);
 const isDateLike = (x: unknown): boolean => x === null || x === undefined || x instanceof Date || (typeof x === 'string' && /^\d{4}-\d{2}-\d{2}/.test(x));
@@ -132,10 +133,10 @@ export const CASE_ID_RE = /^CASE_\d{3,}$/;
 export const GOLDEN_ID_RE = /^GC_\d{3,}$/;
 export const CARD_ID_RE = /^MC_\d{3,}$/;
 export const SCENARIO_ID_RE = /^FS_\d{3,}$/;
-const RELEASE_RE = /^rel-[0-9a-f]{12}$/;
-const SHA_RE = /^[0-9a-f]{64}$/;
+export const RELEASE_RE = /^rel-[0-9a-f]{12}$/;
+export const SHA_RE = /^[0-9a-f]{64}$/;
 
-function dupes(ids: string[]): string[] {
+export function dupes(ids: string[]): string[] {
   const seen = new Set<string>();
   const out = new Set<string>();
   for (const i of ids) (seen.has(i) ? out : seen).add(i);
@@ -489,7 +490,7 @@ export function validateGoldenCases(obj: unknown): ValidationResult {
 
 // ---- submissions --------------------------------------------------------------------------------------------
 
-export const SUBMISSION_KINDS: readonly SubmissionKind[] = ['case_review', 'method_feedback', 'framework_answer', 'decision_use', 'threat_review', 'data_issue', 'break_model'];
+export const SUBMISSION_KINDS: readonly SubmissionKind[] = ['case_review', 'method_feedback', 'framework_answer', 'decision_use', 'threat_review', 'data_issue', 'break_model', 'rapid_fire'];
 const SEVERITIES = ['cosmetic', 'minor', 'material', 'critical'];
 const ISSUE_TYPES = ['data', 'method', 'context', 'framework', 'actionability', 'insufficient_evidence', 'decision_rule'];
 
@@ -542,8 +543,12 @@ export function validateSubmission(obj: unknown): ValidationResult {
       if (!isObj(obj.page_context)) e.push(`${at}.page_context: required for ${kind}`);
       if (kind === 'break_model' && !isStr(p.break_type)) e.push(`${at}.payload.break_type: required for break_model`);
       break;
+    case 'rapid_fire':
+      e.push(...rapidFirePayloadErrors(p, `${at}.payload`));
+      break;
     default:
       break;
   }
   return result(e);
 }
+

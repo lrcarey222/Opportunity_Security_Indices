@@ -313,6 +313,30 @@ Under **Framework**, short scenarios ask what the Explorer's framework would con
 situation. You answer before you see the intended reading. A mismatch tells us the framework is unclear,
 not that you were wrong. You can also mark the terms you found confusing.
 
+## Rapid fire (optional)
+
+Under **Rapid fire** (in the "Optional" row), about 30 short statements drawn from the Explorer's results
+come up one at a time, for example that a country should secure a stage of a supply chain, or that a stage
+needs no special action. Answer on instinct, in about five minutes: **1** strongly disagree, **2** disagree,
+**3** neutral, **4** agree, **5** strongly agree. Click a button or press its number; the next statement
+follows at once.
+
+- **Neutral** is an opinion: your view sits in the middle. **Skip** (or the S key) means you would rather
+  not say, and is counted apart from every answer.
+- **Back** returns to the previous statement if you want to change an answer.
+- **End here and review my answers** is always there. Stopping early is a pause: the Explorer's reasons stay
+  hidden and **Continue answering** takes you back to where you stopped. When you are done, choose **Finish
+  and see why the Explorer says these**; you can then send what you gave, but not add to it.
+
+The Explorer's reasons are not shown during the round, so they do not colour your later answers. At the
+end you see each statement you answered, your answer, **why the Explorer says this** (with numbers), a
+link to the Explorer page, an optional comment box and **Report a problem**. Once you have seen the
+reasons, the round is closed and your answers are final. **Send my answers** records the round as one submission;
+nothing more is required. The round is saved in this browser as you go, so you can leave and come back.
+Your statements appear in a different order from other reviewers', and none is about the subject of a
+review case, so you can do the round before or after your cases. If you do it again, only your latest
+round counts.
+
 ---
 
 ## Break the model, and report a data issue

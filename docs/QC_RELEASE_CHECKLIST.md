@@ -44,7 +44,7 @@ The checks below are strictest for these. NEIS confirms or amends the definition
   - `/review/admin` Overview: "Unresolved critical issues" is 0 for high-consequence outputs; in the
     exported `qc_priority_fixes.csv`, no row with `severity` critical (or material, in a high-consequence
     output) has `unresolved` true.
-  - `reports/AIB_VALIDATION_REPORT.md` section 7 (critical data issues) lists nothing open for them.
+  - `reports/AIB_VALIDATION_REPORT.md` section 11 (critical data issues) lists nothing open for them.
 - **Sign-off:** data lead.
 - **Evidence:** the two checks CSVs and `pipeline_qc_summary.md` for the release; the filtered
   `qc_priority_fixes.csv`; the explanations of the warnings.
@@ -87,13 +87,13 @@ The checks below are strictest for these. NEIS confirms or amends the definition
   is reported, never used as the test.
 - **Sign-off:** methodology lead (method and framework issues), data lead (data issues).
 - **Evidence:** `aib-review-adjudications.json` (private), `qc_priority_fixes.csv`, report sections 6
-  and 9.
+  and 13.
 
 ### 6. Fragile conclusions are improved or visibly flagged
 
 - **How to check:** list the high-consequence outputs classed **fragile** (and, separately, those whose
   fence would change) in both layers: `qc_sensitivity_bundle.csv` and `qc_sensitivity_pipeline.csv`
-  (`row_type`/class rows), the Robustness tab, report section 8. Each one is either changed through a
+  (`row_type`/class rows), the Robustness tab, report section 12. Each one is either changed through a
   reviewed method or data fix, or shown to users with its caveat (for example the borderline / low
   confidence marking already in the Explorer, or text in the relevant memo or page). Flags are not a
   methodology change; any threshold change goes through the methodology lead.
@@ -119,7 +119,7 @@ The checks below are strictest for these. NEIS confirms or amends the definition
 
 ### 8. Data and methodology limitations are disclosed
 
-- **How to check:** report section 11 (remaining limitations) and the Explorer's methods and data pages
+- **How to check:** report section 15 (remaining limitations) and the Explorer's methods and data pages
   state the limitations found: provenance gaps (sources without vintage or licence), licence
   conflicts, structurally missing measures (not-assessed cells), trade-versus-production cases, entrepot
   handling, knife-edges, and anything a reviewer could not check because it is not shipped (see "Why

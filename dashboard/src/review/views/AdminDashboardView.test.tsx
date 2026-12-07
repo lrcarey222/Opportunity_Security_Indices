@@ -15,8 +15,9 @@ import { createMemoryRouter, RouterProvider } from 'react-router';
 import { createReviewStorage, type KeyValueBackend, type ReviewStorage } from '../storage.ts';
 import { memoryReviewSource, ReviewStore, setReviewStoreForTests } from '../data/store.ts';
 import { newSubmission } from '../context.ts';
-import { buildDashboard, TOO_FEW_LABEL } from '../aggregate.ts';
-import { makeDemoSubmissions } from '../demo.ts';
+import { buildDashboard, rapidFireSummary, TOO_FEW_LABEL } from '../aggregate.ts';
+import { makeDemoRapidFire, makeDemoSubmissions } from '../demo.ts';
+import { rapidFireFile, RF_STATEMENTS } from './__fixtures__/rapidFireFixture.ts';
 import { REVIEW_VERDICT_CODES, REVIEW_VERDICT_LABEL } from '../model.ts';
 import { pseudonymReviewerCode } from '../privacy.ts';
 import { answerOptions } from '../qc/answerOptions.ts';
@@ -320,6 +321,7 @@ describe('AdminDashboardView: UX v2 tabs', () => {
       'Prior, validity and persuasion',
       'Evidence gaps',
       'Product questions',
+      'Rapid fire',
       'Disagreement taxonomy',
       'Data QC',
       'Robustness',
@@ -404,5 +406,87 @@ describe('AdminDashboardView: UX v2 tabs', () => {
       fireEvent.click(screen.getByRole('tab', { name }));
       expect(container.textContent).not.toMatch(/DEMO-\d\d/);
     }
+  });
+});
+
+// ---- rapid fire ----------------------------------------------------------------------------------------------
+// The Rapid fire tab: the statements most contested first with their distributions and flags, the summaries by part
+// of the Explorer, expertise and timing, the habit-of-agreeing line; codes never names; without rounds it says so.
+
+const RF_DEMO = { schema: 'aib-review-demo-submissions', synthetic: true, marker: '[synthetic]', submissions: makeDemoRapidFire(RF_STATEMENTS, 'admin-rf', 'c1', { set_sha256: rapidFireFile().set_sha256 }) };
+
+describe('AdminDashboardView: Rapid fire', () => {
+  const withRapid = (rapid: boolean) =>
+    setReviewStoreForTests(
+      new ReviewStore(
+        memoryReviewSource({
+          'manifest.json': MANIFEST,
+          'cases.c1.json': CASES,
+          'method_cards.json': { cards: [] },
+          'framework_scenarios.json': { scenarios: [] },
+          'qc_summary.json': QC,
+          'robustness.json': ROBUSTNESS,
+          'fixtures/demo_submissions.json': RF_DEMO,
+          ...(rapid ? { 'rapid_fire.json': rapidFireFile() } : {}),
+        }),
+      ),
+    );
+
+  it('lists the statements most contested first, with flags, distributions and the summaries', async () => {
+    withRapid(true);
+    const { container } = await loadDemo();
+    fireEvent.click(screen.getByRole('tab', { name: 'Rapid fire' }));
+    const panel = screen.getByTestId('admin-rapid');
+    const rows = [...screen.getByTestId('admin-rapid-statements').querySelectorAll('tbody tr')];
+    expect(rows.length).toBe(RF_STATEMENTS.length);
+    expect(rows[0].getAttribute('data-statement')).toBe('RF_001');
+    expect(rows[0].getAttribute('data-contested')).toBe('true');
+    expect(rows[0].textContent).toContain(RF_STATEMENTS[0].text);
+    expect(rows.find((r) => r.getAttribute('data-statement') === 'RF_002')?.getAttribute('data-polarised')).toBe('true');
+    expect(rows[0].querySelector('[role="img"]')?.getAttribute('aria-label')).toMatch(/^Strongly disagree \d+, Disagree \d+, Neutral \d+, Agree \d+, Strongly agree \d+$/);
+    expect(screen.getByTestId('admin-rapid-acquiescence').textContent).toMatch(/^Habit-of-agreeing check: mean [+-]?\d\.\d\d on statements that call for action/);
+    expect(screen.getByTestId('admin-rapid-product').textContent).toContain('Partnership');
+    expect(screen.getByTestId('admin-rapid-expertise').textContent).toContain('Within the reviewer’s expertise');
+    expect(screen.getByTestId('admin-rapid-timing').textContent).toContain('Round started with assigned cases still open');
+    expect(panel.textContent).toContain('1 earlier round replaced');
+    expect(container.textContent).not.toMatch(/DEMO-RF-\d\d/);
+    expect(bareAcronyms(container)).toEqual([]);
+    expect(AVOID_RE.test(container.textContent ?? '')).toBe(false);
+  });
+
+  it('shows exactly the numbers of aggregate.ts rapidFireSummary on the demo rounds, row by row', async () => {
+    withRapid(true);
+    await loadDemo();
+    fireEvent.click(screen.getByRole('tab', { name: 'Rapid fire' }));
+    const sum = rapidFireSummary(RF_DEMO.submissions, RF_STATEMENTS);
+    const signedOf = (x: number | null) => (x === null ? '–' : `${x > 0 ? '+' : ''}${(Math.round(x * 100) / 100).toFixed(2)}`);
+    const pctOf = (x: number | null) => (x === null ? '–' : `${Math.round(x * 100)}%`);
+    const rows = [...screen.getByTestId('admin-rapid-statements').querySelectorAll('tbody tr')];
+    expect(rows.map((r) => r.getAttribute('data-statement'))).toEqual(sum.statements.map((s) => s.statement_id));
+    rows.forEach((r, i) => {
+      const s = sum.statements[i];
+      const cells = [...r.querySelectorAll('td')].map((td) => td.textContent);
+      expect([cells[1], cells[3], cells[4], cells[5], cells[6]], s.statement_id).toEqual([String(s.n), signedOf(s.mean), pctOf(s.share_agree), pctOf(s.share_disagree), pctOf(s.skip_rate)]);
+      expect(r.getAttribute('data-contested') === 'true').toBe(s.contested);
+      expect(r.getAttribute('data-polarised') === 'true').toBe(s.polarised);
+    });
+    const lede = screen.getByTestId('admin-rapid').textContent ?? '';
+    expect(lede).toContain(`${sum.n_rounds} reviewers`);
+    expect(lede).toContain(`${sum.n_ratings} ratings and ${sum.n_skips} skips`);
+    expect(screen.getByTestId('admin-rapid-acquiescence').textContent).toContain(`mean ${signedOf(sum.acquiescence.action.mean)} on statements that call for action (${sum.acquiescence.action.n} ratings)`);
+  });
+
+  it('without the statement set the rounds are listed by id with a warning; with no rounds the tab says so', async () => {
+    withRapid(false);
+    await loadDemo();
+    fireEvent.click(screen.getByRole('tab', { name: 'Rapid fire' }));
+    expect(screen.getByTestId('admin-rapid').textContent).toContain('The statement set did not load');
+    expect(screen.queryByText(/Some review files could not be loaded/)).toBeNull();
+    cleanup();
+    withRapid(true);
+    show();
+    await screen.findByRole('tablist');
+    fireEvent.click(screen.getByRole('tab', { name: 'Rapid fire' }));
+    expect(screen.getByText('No rapid-fire answers loaded.')).toBeTruthy();
   });
 });
