@@ -69,6 +69,7 @@ the ledgers already hold them.
 | Canada | 0.058% | 0.053% | 0.041% | 0.040% | 0.019% | 0.000% | 0.044% | 0.254% | **0.211%** |
 | South Africa | 0.000% | 0.000% | 0.015% | 0.011% | 0.180% | 0.414% | 0.622% | 1.241% | **0.206%** |
 | Japan | 0.084% | 0.046% | 0.000% | 0.068% | 0.000% | 0.000% | 0.001% | 0.198% | **0.197%** |
+| Australia incl. subnational | 0.015% | 0.026% | 0.001% | 0.064% | 0.047% | 0.000% | 0.008% | 0.161% | **0.153%** |
 | Brazil incl. subnational (partial) | 0.039% | 0.000% | 0.096% | 0.001% | 0.013% | 0.054% | 0.119% | 0.322% | **0.149%** |
 | Korea | 0.035% | 0.007% | 0.002% | 0.101% | 0.000% | 0.000% | 0.000% | 0.145% | **0.145%** |
 | Argentina | 0.024% | 0.043% | 0.074% | 0.001% | 0.000% | 0.000% | 0.246% | 0.387% | **0.141%** |
@@ -99,6 +100,7 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 | Canada | 0.020% | 0.018% | 0.109% (0.153%) | 0.063% |
 | South Africa | 0.000% | 0.000% | 0.206% (0.827%) | 0.000% (0.414%) |
 | Japan | 0.002% | 0.030% | 0.071% (0.072%) | 0.094% |
+| Australia incl. subnational | 0.008% (0.014%) | 0.003% | 0.121% (0.123%) | 0.022% |
 | Brazil incl. subnational (partial) | 0.000% (0.009%) | 0.004% | 0.096% (0.206%) | 0.049% (0.103%) |
 | Korea | 0.001% | 0.002% | 0.108% | 0.035% |
 | Argentina | 0.016% (0.037%) | 0.000% | 0.058% (0.282%) | 0.068% |
@@ -169,9 +171,12 @@ By supply-chain stage, net (total including set-aside segments in brackets where
   steel projects, Schleswig-Holstein's half of the Northvolt bond loss (the federal ledger now carries the Bund half), Länder
   awards of EUR 10m+ and main storage and charging programmes: 0.657% of GDP net against 0.638% federal; smaller Länder
   schemes are incomplete.
+- **Australia incl. subnational:** adds an `aus_sub` ledger: state energy-company capital at below-market ratios (CopperString,
+  Collie battery, NSW Transmission Acceleration Facility, Queensland generators, SEC Victoria, Marinus Link), Victoria Solar
+  Homes, state hydrogen and minerals funds, SA's Whyalla share: 0.153% of GDP net against 0.118% federal.
 - **India:** Union budget cash only (fiscal years dated at 31 March); manufacturing PLI and green-hydrogen awards had
   paid little by end-2025, so their ceilings are not counted; no tax expenditures extracted yet (tax-credit segment empty).
-- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau|eu|chn|usa-sub|can-sub|bra-sub|ind-sub|deu-sub>-subsidy-ledger-methodology.md`.
+- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau|eu|chn|usa-sub|can-sub|bra-sub|ind-sub|deu-sub|aus-sub>-subsidy-ledger-methodology.md`.
 
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 

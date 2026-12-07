@@ -1,0 +1,19 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+brown coal|HESC|Hydrogen Energy Supply Chain,Coal|Refining,,,,,,,,,Hydrogen from brown-coal gasification: fossil
+[Bb]iomethane|renewable gas,Bioenergy and fuels|All,,,,,,,,,Biomethane is renewable gas
+Stanwell Power Station big battery|Swanbank Clean Energy Hub battery,Batteries|Deployment,,,,,0.30,Queensland Renewable Energy and Hydrogen Jobs Fund money to state generators: below-commercial returns expected (1.0 would add about AUD 0.64bn),,,Grid battery
+Renewable Energy Hub battery,Batteries|Deployment,,,,,0.20,"SEC Victoria: state-owned, set up to earn commercial returns; projects co-owned",,,Grid battery
+Collie Battery,Batteries|Deployment,,,,,0.30,Synergy Collie battery: state-owned utility capital for system needs with weak commercial returns,,,Grid battery
+[Vv]anadium,Critical minerals (other)|Refining,,,,,,,,,Vanadium processing
+Renewable Energy and Hydrogen,,,,,,0.30,Queensland Renewable Energy and Hydrogen Jobs Fund money to state generators: below-commercial returns expected,,,
+CopperString,,,,,,0.50,"CopperString 2032 state investment: written down, not expected to earn a commercial return",,,
+Critical Minerals and Battery,,,,,,0.25,Queensland Critical Minerals Fund venture equity,,,
+Transmission Acceleration,,,,,,0.15,NSW Transmission Acceleration Facility: early works recovered through Roadmap and network charges,,,
+SEC investment,,,,,,0.20,"SEC Victoria: state-owned, set up to earn commercial returns",,,
+Marinus Link equity,,,,,,0.35,Marinus Link state equity: regulated returns below the cost of equity for the risk,,,
+Tarraleah,,,,,,0.0,Hydro Tasmania early works on commercial terms,,,
+Synergy,,,,,,0.30,Synergy wind and storage: state-owned utility capital with weak commercial returns,,,
+Nickel Financial Assistance,,,,,,0.25,WA nickel royalty rebate repaid over 24 months,,,
+Whyalla,,,,,,0.90,SA share of Whyalla administration funding: secured advances repayable only from sale proceeds,,,
+Solar Homes Program: interest-free loans,,,,,,0.18,Victoria Solar Homes interest-free loans,,,
+Sustainable Household Scheme,,,,,,0.33,ACT Sustainable Household Scheme zero-interest loans,,,
