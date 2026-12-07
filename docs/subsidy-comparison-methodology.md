@@ -57,7 +57,8 @@ the ledgers already hold them.
 | | RD&D | Grants | Tax credits | Purchase and deployment incentives | Loans and equity | Non-EV vehicles and transport | Fossil fuel producer support | Total | Net |
 |---|---|---|---|---|---|---|---|---|---|
 | Italy | 0.016% | 0.130% | 0.024% | 1.701% | 0.003% | 0.000% | 0.000% | 1.875% | **1.874%** |
-| Germany | 0.062% | 0.298% | 0.000% | 0.276% | 0.002% | 0.000% | 0.031% | 0.670% | **0.639%** |
+| Germany incl. subnational (partial) | 0.063% | 0.316% | 0.000% | 0.276% | 0.002% | 0.000% | 0.033% | 0.690% | **0.657%** |
+| Germany | 0.062% | 0.298% | 0.000% | 0.276% | 0.001% | 0.000% | 0.031% | 0.669% | **0.638%** |
 | France | 0.083% | 0.126% | 0.026% | 0.090% | 0.000% | 0.000% | 0.000% | 0.325% | **0.325%** |
 | United States incl. subnational | 0.041% | 0.097% | 0.110% | 0.050% | 0.006% | 0.002% | 0.018% | 0.324% | **0.305%** |
 | United States | 0.041% | 0.088% | 0.106% | 0.048% | 0.006% | 0.002% | 0.013% | 0.305% | **0.290%** |
@@ -86,7 +87,8 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 | | Upstream (extraction, refining) | Midstream (components, assembly, recovery) | Deployment | Not stage-specific (RD&D, cross-cutting) |
 |---|---|---|---|---|
 | Italy | 0.004% | 0.021% | 1.808% | 0.042% |
-| Germany | 0.001% | 0.013% | 0.544% (0.575%) | 0.081% |
+| Germany incl. subnational (partial) | 0.001% (0.003%) | 0.018% | 0.548% (0.580%) | 0.089% |
+| Germany | 0.001% | 0.012% | 0.544% (0.575%) | 0.081% |
 | France | 0.016% | 0.035% | 0.153% | 0.122% |
 | United States incl. subnational | 0.004% (0.016%) | 0.023% (0.027%) | 0.208% (0.209%) | 0.070% (0.072%) |
 | United States | 0.004% (0.011%) | 0.013% (0.017%) | 0.204% (0.205%) | 0.070% (0.072%) |
@@ -103,7 +105,7 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 | Brazil | 0.000% (0.008%) | 0.004% | 0.092% (0.202%) | 0.042% (0.095%) |
 | United Kingdom | 0.000% | 0.004% | 0.070% | 0.057% |
 | Australia | 0.006% (0.010%) | 0.003% | 0.091% (0.093%) | 0.019% |
-| European Union | 0.001% | 0.004% | 0.083% (0.087%) | 0.019% |
+| European Union | 0.001% | 0.004% | 0.082% (0.086%) | 0.020% |
 | India incl. subnational (partial) | 0.000% (0.004%) | 0.000% | 0.042% (0.044%) | 0.010% |
 | Türkiye | 0.003% (0.058%) | 0.000% | 0.010% | 0.038% |
 | India | 0.000% (0.004%) | 0.000% | 0.038% (0.040%) | 0.010% |
@@ -163,9 +165,13 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 - **India incl. subnational (partial):** adds a thin `ind_sub` ledger: a modelled all-India estimate of state EV road-tax
   waivers plus Delhi and Odisha EV incentives; no state payments to named plants were disclosed: 0.052% of GDP net against
   0.048% Union only; labelled partial. State tariff subsidies to DISCOMs (about 77 times larger) are consumer relief.
+- **Germany incl. subnational (partial):** adds a `deu_sub` ledger: the Länder 30% of IPCEI awards, Land co-funding of the
+  steel projects, Schleswig-Holstein's half of the Northvolt bond loss (the federal ledger now carries the Bund half), Länder
+  awards of EUR 10m+ and main storage and charging programmes: 0.657% of GDP net against 0.638% federal; smaller Länder
+  schemes are incomplete.
 - **India:** Union budget cash only (fiscal years dated at 31 March); manufacturing PLI and green-hydrogen awards had
   paid little by end-2025, so their ceilings are not counted; no tax expenditures extracted yet (tax-credit segment empty).
-- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau|eu|chn|usa-sub|can-sub|bra-sub|ind-sub>-subsidy-ledger-methodology.md`.
+- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau|eu|chn|usa-sub|can-sub|bra-sub|ind-sub|deu-sub>-subsidy-ledger-methodology.md`.
 
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 

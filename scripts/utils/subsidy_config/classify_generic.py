@@ -49,6 +49,8 @@ T = [
  (r"polysilicon|ingot|wafer", "Solar|Refining", ""),
  (r"solar.{0,30}(module|cell|panel manufactur|manufactur)", "Solar|Components:0.5;Solar|Assembly:0.5", ""),
  (r"solar|photovoltaic|\bPV\b", "Solar|Deployment", ""),
+ (r"direct.reduced iron|\bDRI\b|green steel|hydrogen.based steel|electric arc furnace", "Industrial decarbonisation|All", ""),
+ (r"shore.side electricity|shore power", "Electric Grid|Deployment", ""),
  (r"electroly[sz]er", "Green Hydrogen|Assembly", ""),
  (r"hydrogen|ammonia", "Green Hydrogen|Deployment", ""),
  (r"uranium|nuclear fuel|enrichment", "Nuclear|Refining", ""),
