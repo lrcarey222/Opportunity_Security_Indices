@@ -589,12 +589,16 @@ function partnershipResolve(a: RapidFireAssertion, b: DecodedBundles): (Omit<Res
     return `is ${/^[aeiou]/.test(role) ? 'an' : 'a'} ${role}${share}`;
   };
   const first = t.compacts[0];
+  const nShared = compacts.length + t.moreShared.length;
+  // with a digit, as every basis has one (the count is the figure here)
+  const sharedWords = nShared === 0 ? 'Both take part in 0 compacts.' : nShared === 1 ? `Both take part in 1 compact, ${listWords(cn)}.` : `Both take part in ${nShared} compacts, among them ${listWords(cn)}.`;
+  const links = t.logic.map((l) => l.title.toLowerCase());
   const basis =
     t.state === 'thesis'
-      ? `${A} and ${B}: ${cn.length === 1 ? 'the priority compact is' : 'the priority compacts are'} ${listWords(cn)}, and the links the analysis finds between them are ${listWords(t.logic.map((l) => l.title.toLowerCase()))}.` +
+      ? `${A} and ${B}: ${cn.length === 1 ? 'the priority compact is' : 'the priority compacts are'} ${listWords(cn)}, and ${links.length === 1 ? 'the only link the analysis finds between them is' : 'the links the analysis finds between them are'} ${listWords(links)}.` +
         (first ? ` In ${first.compact.name.toLowerCase()}, ${prose(b, x)} ${roleOf(first.a)} and ${B} ${roleOf(first.b)}.` : '')
       : t.state === 'no-relationship'
-        ? `The analysis finds no trade or investment link between ${B} and ${prose(b, x)} either if China stops supplying or if no supplier may dominate, so it writes no partnership case for them. Both take part in ${compacts.length + t.moreShared.length} compacts, among them ${listWords(cn)}.`
+        ? `The analysis finds no trade or investment link between ${B} and ${prose(b, x)} either if China stops supplying or if no supplier may dominate, so it writes no partnership case for them. ${sharedWords}`
         : `Partnership cases are written for pairs of allied economies only, and ${listWords([t.a, t.b].filter((side) => !side.allied).map((side) => prose(b, side.iso3)))} is not one of them.`;
   return { observed, subject_label: label, basis, found: true };
 }

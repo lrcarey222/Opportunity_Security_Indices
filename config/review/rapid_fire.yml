@@ -161,13 +161,6 @@ statements:
     why_selected: "Counter-intuitive restraint: existing trade restores every product the model could test, three could not be tested."
 
   # ---- Partnerships (relationship theses) ---------------------------------------------------------------------------
-  - id: RF_018
-    text: "If China stopped supplying, the United States and Taiwan would need no new trade or investment ties with each other to cope."
-    product: partnership
-    polarity: restraint
-    assertion: {kind: partnership, key: {pair: USA_TWN}, field: state, equals: no-relationship}
-    why_selected: "Counter-intuitive: no modelled trade or investment link under either stress, so no partnership case is written."
-
   - id: RF_019
     text: "A partnership between Spain and South Korea should centre on electric vehicles, heat pumps and wind equipment."
     product: partnership
@@ -175,19 +168,26 @@ statements:
     assertion: {kind: partnership, key: {pair: ESP_KOR}, field: priority_compacts, equals: "SC-EV;SC-HEAT;SC-WIND"}
     why_selected: "A less obvious pair with three priority compacts, none of them a review-case subject."
 
-  - id: RF_020
-    text: "Norway and Sweden need only coordinated trade with each other, not joint investment or technology ties."
-    product: partnership
-    polarity: restraint
-    assertion: {kind: partnership, key: {pair: NOR_SWE}, field: logic, equals: "trade"}
-    why_selected: "A narrow thesis between two close neighbours and allies."
-
   - id: RF_021
     text: "A partnership between Germany and Norway should centre on electric vehicles."
     product: partnership
     polarity: action
     assertion: {kind: partnership, key: {pair: DEU_NOR}, field: priority_compacts, equals: "SC-EV"}
     why_selected: "A pair usually framed around energy (gas, hydropower) whose one priority compact is electric vehicles."
+
+  - id: RF_031
+    text: "Even if China stopped supplying, the United Kingdom and Ireland would need no new trade or investment ties with each other to cope."
+    product: partnership
+    polarity: restraint
+    assertion: {kind: partnership, key: {pair: GBR_IRL}, field: state, equals: no-relationship}
+    why_selected: "Counter-intuitive restraint between close neighbours with linked power markets: no modelled trade or investment link under either stress, so no partnership case is written. Replaces RF_018 (the United States and Taiwan now have a thesis whose priority compacts are review-case subjects)."
+
+  - id: RF_032
+    text: "Poland and Sweden need only coordinated trade in electric vehicles with each other, not joint investment or technology ties."
+    product: partnership
+    polarity: restraint
+    assertion: {kind: partnership, key: {pair: POL_SWE}, field: logic, equals: "trade"}
+    why_selected: "A narrow thesis (one priority compact, trade the only link) for a pair often cited for Swedish battery investment in Poland. Replaces RF_020 (Norway and Sweden no longer have a thesis)."
 
   # ---- Compacts -----------------------------------------------------------------------------------------------------
   - id: RF_022
@@ -211,12 +211,12 @@ statements:
     assertion: {kind: compact, key: {sid: SC-HEAT, scenario: managed}, field: decision, equals: narrower}
     why_selected: "The only strategic compact with a targeted call under the milder stress."
 
-  - id: RF_025
-    text: "If China stopped supplying, gallium, germanium and indium would need only a two-country deal, not a wider allied compact."
+  - id: RF_033
+    text: "If China stopped supplying, motor and generator parts would need a compact among several allies, not a two-country deal."
     product: compact
-    polarity: restraint
-    assertion: {kind: compact, key: {sid: AIB-C30, scenario: decoupling}, field: decision, equals: bilateral arrangement sufficient}
-    why_selected: "A smaller arrangement for critical semiconductor materials, although the product itself still needs new capacity."
+    polarity: action
+    assertion: {kind: compact, key: {sid: AIB-C09, scenario: decoupling}, field: decision, equals: candidate compact}
+    why_selected: "A commodity-like part (about US$8.1bn lost, a third of allied demand) where only a group of six allies, and new capacity, restores supply. Replaces RF_025 (AIB-C30 is now a candidate compact on graphite electrodes, a review-case subject). Action, not restraint: every compact record with a restraint call is already in the set (RF_022, RF_024), restates RF_017 (chips and power electronics, milder stress) or touches a review case (nuclear, lithium chemicals)."
 
   # ---- Framework (aggregate claims) ---------------------------------------------------------------------------------
   - id: RF_026
