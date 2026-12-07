@@ -75,6 +75,7 @@ the ledgers already hold them.
 | United Kingdom | 0.049% | 0.064% | 0.000% | 0.017% | 0.000% | 0.000% | 0.000% | 0.130% | **0.130%** |
 | Australia | 0.014% | 0.023% | 0.000% | 0.055% | 0.026% | 0.000% | 0.007% | 0.125% | **0.118%** |
 | European Union | 0.011% | 0.068% | 0.000% | 0.021% | 0.007% | 0.000% | 0.004% | 0.110% | **0.106%** |
+| India incl. subnational (partial) | 0.010% | 0.019% | 0.000% | 0.019% | 0.005% | 0.000% | 0.007% | 0.059% | **0.052%** |
 | Türkiye | 0.003% | 0.009% | 0.039% | 0.000% | 0.002% | 0.000% | 0.055% | 0.107% | **0.052%** |
 | India | 0.010% | 0.019% | 0.000% | 0.015% | 0.005% | 0.000% | 0.007% | 0.055% | **0.048%** |
 | Mexico | 0.002% | 0.000% | 0.031% | 0.010% | 0.000% | 0.000% | 1.200% | 1.242% | **0.042%** |
@@ -103,6 +104,7 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 | United Kingdom | 0.000% | 0.004% | 0.070% | 0.057% |
 | Australia | 0.006% (0.010%) | 0.003% | 0.091% (0.093%) | 0.019% |
 | European Union | 0.001% | 0.004% | 0.083% (0.087%) | 0.019% |
+| India incl. subnational (partial) | 0.000% (0.004%) | 0.000% | 0.042% (0.044%) | 0.010% |
 | Türkiye | 0.003% (0.058%) | 0.000% | 0.010% | 0.038% |
 | India | 0.000% (0.004%) | 0.000% | 0.038% (0.040%) | 0.010% |
 | Mexico | 0.001% (1.198%) | 0.000% | 0.040% (0.043%) | 0.002% |
@@ -158,9 +160,12 @@ By supply-chain stage, net (total including set-aside segments in brackets where
 - **Brazil incl. subnational (partial):** adds state support from a `bra_sub` ledger, but only Rio Grande do Sul publishes
   item-level ICMS breaks that could be read (São Paulo, Rio de Janeiro, Bahia and Minas Gerais are missing): 0.149% of GDP
   net against 0.139% federal, a substantial understatement; labelled partial on the chart.
+- **India incl. subnational (partial):** adds a thin `ind_sub` ledger: a modelled all-India estimate of state EV road-tax
+  waivers plus Delhi and Odisha EV incentives; no state payments to named plants were disclosed: 0.052% of GDP net against
+  0.048% Union only; labelled partial. State tariff subsidies to DISCOMs (about 77 times larger) are consumer relief.
 - **India:** Union budget cash only (fiscal years dated at 31 March); manufacturing PLI and green-hydrogen awards had
   paid little by end-2025, so their ceilings are not counted; no tax expenditures extracted yet (tax-credit segment empty).
-- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau|eu|chn|usa-sub|can-sub|bra-sub>-subsidy-ledger-methodology.md`.
+- Ledger docs: `docs/<aus|jpn|kor|can|deu|fra|gbr|ita|bra|ind|mex|tur|zaf|idn|arg|sau|eu|chn|usa-sub|can-sub|bra-sub|ind-sub>-subsidy-ledger-methodology.md`.
 
 ## Quality checks (outputs in `data/processed/subsidy_comparison/`)
 

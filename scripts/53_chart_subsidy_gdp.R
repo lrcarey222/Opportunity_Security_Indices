@@ -64,7 +64,7 @@ for (k in seq_len(nrow(built))) {   # USD per local currency unit, from the FRED
 # subnational" bar (national plus provincial and local support) next to the national one.
 is_sub <- grepl("_sub$", built$iso)
 countries <- names_all[c("USA", toupper(built$iso[!is_sub]))]
-partial_sub <- c("BRA_SUB")   # subnational ledgers missing most states' data: labelled partial on the chart
+partial_sub <- c("BRA_SUB", "IND_SUB")   # subnational ledgers missing most states' data: labelled partial on the chart
 for (s in toupper(built$iso[is_sub])) countries[[s]] <- paste0(names_all[[sub("_SUB$", "", s)]], " incl. subnational", if (s %in% partial_sub) " (partial)" else "")
 
 # United States.
@@ -236,7 +236,7 @@ g <- ggplot(res, aes(x = draw, y = country, fill = type)) +
        caption = paste("National government (European Union: EU budget, EU funds and the EIB Group, as a share of EU-27 GDP; RRF energy spending in Germany, France and Italy sits in their bars, not twice).",
                        "\"incl. subnational\" bars add provincial, state and local support. China: grants reported by 42 listed firms, local tax shares, local SOE equity, local programmes. US: state and local megadeal packages, state tax expenditures,",
                        "Texas Chapter 313 abatements, state EV rebates. Canada: provincial battery-deal shares, Investissement Quebec, Alberta TIER and fossil support, provincial EV rebates.",
-                       "Brazil (partial): Rio Grande do Sul ICMS breaks, state-bank loans, Sao Paulo and Federal District EV vehicle-tax relief; other states' data unpublished.",
+                       "Brazil (partial): Rio Grande do Sul ICMS breaks, state-bank loans, Sao Paulo and Federal District EV vehicle-tax relief; other states' data unpublished. India (partial): modelled state EV road-tax waivers, Delhi and Odisha EV incentives.",
                        "NEIS policy-framework coverage (all fiscal instruments, technologies and stages; consumer energy-price relief excluded). The four panels add up to the total.",
                        "RD&D (IEA budgets carry no stage) and support filed to a technology as a whole (cross-cutting energy, bioenergy, industrial decarbonisation) sit in the fourth panel.",
                        "Set aside as their own segments (any instrument except RD&D): fossil fuel producer support (oil, gas and coal: Pemex, REPETRO, Trans Mountain, Eskom's coal share)",

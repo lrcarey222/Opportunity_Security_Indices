@@ -1,0 +1,4 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+SGST reimbursement,,,,,FALSE,,,,,SGST reimbursement ceiling with no disbursement disclosed
+Delhi Electric Vehicle Policy 2020,,,,,,,,,disbursed,"Count amounts disbursed, not the budget allocation"
+HPCL Rajasthan|HRRL,Oil|Refining,,,,,,,,,Rajasthan state support to the HPCL Barmer refinery: fossil
