@@ -1,5 +1,5 @@
-# Subsidy-value chart pack: nine NEIS cards (seven on 2021-2025 levels, two on change over time and governments) (white ground) from scripts/53's subsidy_gdp_comparison.csv, their data,
-# and slides.json (headlines and takeaways with the numbers filled in from the data) for
+# Subsidy-value chart pack (part 1 of the deck): nine NEIS cards on the white ground (seven on 2021-2025 levels, two on
+# change over time and governments) from scripts/53's subsidy_gdp_comparison.csv, their data, and slides.json (headlines and takeaways with the numbers filled in from the data) for
 # scripts/57_subsidy_chart_pack_pptx.py, which assembles the deck.
 #
 #   Rscript scripts/56_subsidy_chart_pack.R
@@ -31,18 +31,9 @@ out_dir <- file.path(in_dir, "chart_pack"); dir.create(file.path(out_dir, "data"
 res_f <- file.path(in_dir, "subsidy_gdp_comparison.csv")
 if (!file.exists(res_f)) stop("Run scripts/53_chart_subsidy_gdp.R first (no ", res_f, ")")
 
-FAM <- "Arial"; FAM_MEDIUM <- "Arial"
-fd <- Sys.getenv("OPSI_FONT_DIR", "")
-roboto <- file.path(fd, paste0("Roboto-", c("Regular", "Bold", "Italic", "Medium"), ".ttf"))
-if (nzchar(fd) && all(file.exists(roboto))) {
-  systemfonts::register_font("Roboto", plain = roboto[1], bold = roboto[2], italic = roboto[3], bolditalic = roboto[2])
-  systemfonts::register_font("Roboto Medium", plain = roboto[4], bold = roboto[2])
-  FAM <- "Roboto"; FAM_MEDIUM <- "Roboto Medium"
-} else message("OPSI_FONT_DIR has no Roboto files: cards use Arial")
-
-INK <- c(primary = "#111827", secondary = "#374151", muted = "#6b7280", grid = "#e5e7eb", faint = "#f3f4f6",
-         surface = "#ffffff", hairline = "#d1d5db", placeholder = "#9ca3af")
-EYEBROW <- "Energy industrial policy support"
+source(file.path(repo_root, "scripts", "utils", "chart_pack_render.R"))
+cp <- chart_pack_renderer(out_dir, eyebrow = "Energy industrial policy support")
+INK <- cp$ink; FAM <- cp$family
 
 res <- acp_prepare(utils::read.csv(res_f, check.names = FALSE, stringsAsFactors = FALSE))
 cs <- acp_country_summary(res)
@@ -77,31 +68,15 @@ loans <- type_mix[type_mix$type == "Loans and equity (subsidy value)" & type_mix
 note_base <- paste("Note: subsidy value, 2021-2025 annual average in 2024 US dollars. Grants, production payments, tax benefits, RD&D and purchase",
                    "incentives count in full; loans, guarantees and equity at their below-market element; announcements and unpaid ceilings excluded.",
                    "National governments (EU: EU budget, EU funds and EIB Group, share of EU-27 GDP).")
-note_net <- "Net excludes fossil fuel producer support and non-EV vehicle and transport support, shown separately on slide 7."
+note_net <- "Net excludes fossil fuel producer support and non-EV vehicle and transport support, shown separately in chart 1.6."
 src <- paste("Source: NEIS Center subsidy-value ledgers built from budget, programme, tax-expenditure and award records for each economy;",
              "IEA energy RD&D budgets; IMF World Economic Outlook (GDP). Method: docs/subsidy-comparison-methodology.md.")
 
 # ---- Cards --------------------------------------------------------------------------------------------------------
-render_card <- function(id, plot, body_h, title, subtitle, notes, data, label) {
-  ragg::agg_capture(width = COD_CARD$width, height = 16, units = "in", res = 72)
-  card <- tryCatch({
-    b <- cod_card_body(plot, body_h)
-    cod_card(b$grob, b$height, title, subtitle, notes, ink = INK, family = FAM, family_medium = FAM_MEDIUM,
-             eyebrow = EYEBROW, label = label)
-  }, finally = grDevices::dev.off())
-  f <- file.path(out_dir, paste0(id, ".png"))
-  ragg::agg_png(f, width = card$width, height = card$height, units = "in", res = 300, background = INK[["surface"]])
-  grid::grid.draw(card$grob); grDevices::dev.off()
-  utils::write.csv(data, file.path(out_dir, "data", paste0(id, ".csv")), row.names = FALSE)
-  message(sprintf("%s: %.2f x %.2f in", id, card$width, card$height))
-  list(png = basename(f), width_in = card$width, height_in = card$height)
-}
-
 slides <- list()
 add <- function(id, plot, body_h, title, subtitle, notes, data, kicker, bullets, implication) {
   notes <- c(notes, src)
-  k <- length(slides) + 2   # slide 1 is the title slide
-  img <- render_card(id, plot, body_h, title, subtitle, notes, data, label = sprintf("Slide %d", k))
+  img <- cp$render(id, plot, body_h, title, subtitle, notes, data, label = sprintf("Chart 1.%d", length(slides) + 1))
   slides[[length(slides) + 1]] <<- c(list(kind = "chart", id = id, kicker = kicker, bullets = I(bullets), implication = implication), img)
 }
 
@@ -251,8 +226,10 @@ if (file.exists(by_f) && file.exists(ex_f)) {
 # ---- Deck text --------------------------------------------------------------------------------------------------------
 deck <- list(
   title = "Paying for the energy industrial race",
-  subtitle = sprintf("Subsidy value of energy and minerals industrial policy in %d G20 economies and the EU, 2021-2025", n_nat - 1),
+  subtitle = sprintf("Subsidy value and policy strength of energy and minerals industrial policy in %d G20 economies and the EU", n_nat - 1),
   date = format(Sys.Date(), "%B %Y"),
+  part_title = "Part 1: What governments spend",
+  part_subtitle = sprintf("Subsidy value of energy and minerals industrial policy, %d G20 economies and the EU, 2018-2025", n_nat - 1),
   stats = I(list(list(value = bn(tot_usd), label = "net support a year across the 19 ledgers"),
                  list(value = sprintf("%.0f%%", 100 * ws("Deployment")), label = "of it goes to deployment"),
                  list(value = sprintf("%.0f%%", 100 * ws("Midstream")), label = "to midstream manufacturing"))),

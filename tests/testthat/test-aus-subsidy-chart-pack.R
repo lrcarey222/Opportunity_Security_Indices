@@ -16,3 +16,17 @@ test_that("chart-pack summary splits net, set-aside, midstream and subnational",
   sf <- acp_subnational_frame(cs)
   expect_equal(sf$national, 0.3); expect_equal(sf$with_sub, 0.5)
 })
+
+test_that("policy-strength records are counted per country, so shared EU records reach every member set", {
+  root <- testthat::test_path("..", "..")
+  source(file.path(root, "R", "aus_subsidies", "as_compare.R"), local = TRUE)
+  source(file.path(root, "R", "aus_subsidies", "as_chart_pack.R"), local = TRUE)
+  source(file.path(root, "R", "industrial_policy", "ips_chart_pack.R"), local = TRUE)
+  pol <- data.frame(policy_id = c("EU-CBAM", "EU-CBAM", "EU-CBAM", "DEU-X"), country = c("DEU", "FRA", "FRA", "DEU"),
+                    tech = c("Solar", "Solar", "Wind", "Solar"), stage = "Assembly",
+                    instrument_archetype = c("import_tariff_or_restriction", "import_tariff_or_restriction", "import_tariff_or_restriction", "capital_grant"))
+  r <- ipp_records(pol)
+  expect_equal(nrow(r), 3)
+  expect_equal(r$n_tech[r$country == "FRA"], 2); expect_equal(r$n_tech[r$country == "DEU" & r$policy_id == "EU-CBAM"], 1)
+  expect_equal(sort(unique(r$type)), c("Capital and production subsidies", "Trade and security measures"))
+})

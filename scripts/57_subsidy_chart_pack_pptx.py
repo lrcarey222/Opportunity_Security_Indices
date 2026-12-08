@@ -2,7 +2,8 @@
 
 Reads chart_pack/slides.json and the card PNGs written by scripts/56_subsidy_chart_pack.R and writes
 chart_pack/subsidy_value_chart_pack.pptx: a navy title slide, one slide per card (card left, takeaways and
-"why it matters" right, as editable text) and a closing implications slide.
+"why it matters" right, as editable text) and a closing implications slide. When scripts/58 has written
+slides_ips.json, the deck has two parts (spending; policy strength), each with a divider and its own closing slide.
 
     python scripts/57_subsidy_chart_pack_pptx.py [chart_pack_dir]
 
@@ -84,12 +85,21 @@ def chart_slide(prs, sl, d, k):
     text(s, W - 1.0, 7.08, 0.6, 0.3, [(str(k), 10, MUTED, False, 0, False)])
 
 
-def closing_slide(prs, deck, d, k):
+def divider_slide(prs, title, subtitle, k):
+    s = prs.slides.add_slide(prs.slide_layouts[6])
+    rect(s, 0, 0, W, H, NAVY); rect(s, 0, 0, W, 0.09, ORANGE)
+    rect(s, 0.6, 2.6, 0.95, 0.07, ORANGE)
+    text(s, 0.6, 2.85, 12, 1.0, [(title, 36, "ffffff", True, 0, False)])
+    text(s, 0.6, 3.75, 10.5, 1.2, [(subtitle, 18, "d1d5db", False, 0, False)])
+    text(s, W - 1.0, 7.08, 0.6, 0.3, [(str(k), 10, "9ca3af", False, 0, False)])
+
+
+def closing_slide(prs, deck, d, k, title="What this means"):
     s = prs.slides.add_slide(prs.slide_layouts[6])
     rect(s, 0, 0, W, 0.06, ORANGE)
     s.shapes.add_picture(str(d / "logo_ink.png"), Inches(0.6), Inches(0.35), height=Inches(0.5))
     rect(s, 0.6, 1.05, 0.6, 0.05, ORANGE)
-    text(s, 0.6, 1.2, 12, 0.8, [("What this means", 30, INK, True, 0, False)])
+    text(s, 0.6, 1.2, 12, 0.8, [(title, 30, INK, True, 0, False)])
     big = len(deck["implications"]) > 5 or len(deck["caveats"]) > 5   # longer decks get smaller closing type
     text(s, 0.6, 2.0, 7.0, 5.2, [(t, 13.5 if big else 15, INK, False, 9 if big else 12, True) for t in deck["implications"]])
     rect(s, 8.0, 1.95, 4.75, 5.15, "f3f4f6")
@@ -107,9 +117,19 @@ def main():
     deck = json.loads((d / "slides.json").read_text(encoding="utf-8"))
     prs = Presentation(); prs.slide_width = Inches(W); prs.slide_height = Inches(H)
     title_slide(prs, deck, d)
-    for i, sl in enumerate(deck["slides"]):
-        chart_slide(prs, sl, d, i + 2)
-    closing_slide(prs, deck, d, len(deck["slides"]) + 2)
+    ips_f = d / "slides_ips.json"   # part 2 (scripts/58), optional
+    ips = json.loads(ips_f.read_text(encoding="utf-8")) if ips_f.exists() else None
+    k = 2
+    if ips:
+        divider_slide(prs, deck.get("part_title", "Part 1: What governments spend"), deck.get("part_subtitle", deck["subtitle"]), k); k += 1
+    for sl in deck["slides"]:
+        chart_slide(prs, sl, d, k); k += 1
+    closing_slide(prs, deck, d, k, "What this means: spending" if ips else "What this means"); k += 1
+    if ips:
+        divider_slide(prs, ips["part_title"], ips["part_subtitle"], k); k += 1
+        for sl in ips["slides"]:
+            chart_slide(prs, sl, d, k); k += 1
+        closing_slide(prs, ips, d, k, "What this means: policy strength")
     out = d / "subsidy_value_chart_pack.pptx"
     prs.save(out)
     print(f"{len(prs.slides)} slides -> {out}")
