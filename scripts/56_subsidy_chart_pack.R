@@ -201,6 +201,8 @@ if (file.exists(by_f) && file.exists(ex_f)) {
   filled <- unique(ser$country[ser$rdd_filled])
   turns <- ap_turnovers(ex[ex$country %in% nat$country, ])
   eff <- ap_turnover_effects(ser, turns)
+  eff2 <- ap_turnover_effects(ser, turns, lag = 2)   # the same comparison two years later (payments trail enactment)
+  utils::write.csv(eff2, file.path(out_dir, "data", "09_governments_lag2.csv"), row.names = FALSE)
   pan <- rbind(ap_panel(ser, ex, 0), ap_panel(ser, ex, 1), ap_panel(ser, ex, 0, "Italy"), ap_panel(ser, ex, 1, "Italy"))
   utils::write.csv(pan, file.path(out_dir, "data", "09_panel_tests.csv"), row.names = FALSE)
   ex_of <- function(cn, y) round(eff$excess[eff$country == cn & eff$year == y])
@@ -210,7 +212,7 @@ if (file.exists(by_f) && file.exists(ex_f)) {
       sprintf("Net support at least doubled from 2018-20 to 2023-25 in %d of %d economies", n2x, nboth),
       "Net support, share of GDP, 2018-2025 (each panel on its own scale); shading shows the head of government's political leaning",
       c(note_ts, note_net,
-        paste("Unshaded: China and Saudi Arabia (no party competition) and the EU. United States before 2021 dashed: the federal tracker's tax expenditures start in FY2021, so earlier years are incomplete.",
+        paste("Unshaded: China and Saudi Arabia (no party competition) and the EU. US tax expenditures are Treasury estimates for the current fiscal year from each year's budget (FY2020-FY2027 editions).",
               "India's ledger starts in 2019. 2025 includes estimates (US Treasury tax-expenditure estimates, Australian forward estimates).",
               sprintf("IEA RD&D carried forward from its last reported year for %s.", paste(filled, collapse = ", ")),
               "Leaning: whoever held office for most of the calendar year (data/reference/political/executive_orientation.csv).")),
@@ -218,21 +220,21 @@ if (file.exists(by_f) && file.exists(ex_f)) {
       bullets = c(sprintf("Median economy: %.2f%% of GDP in 2018-20, %.2f%% in 2023-25.", stats::median(early[both]), stats::median(late[both])),
                   sprintf("Steepest rises: Italy (Superbonus, 2021-23), Australia (x%.0f, mostly 2024-25), Germany (x%.1f: renewable support moved onto the budget from 2021), Japan (x%.1f).",
                           ratio[["Australia"]], ratio[["Germany"]], ratio[["Japan"]]),
-                  sprintf("United States: %.2f%% in 2021, %.2f%% in 2025 as IRA credits were claimed.", ser$net_pct[ser$country == "United States" & ser$year == 2021],
+                  sprintf("United States: about %.2f%% a year in 2018-22 under both parties, then %.2f%% by 2025 as IRA credits were claimed.", mean(ser$net_pct[ser$country == "United States" & ser$year <= 2022]),
                           ser$net_pct[ser$country == "United States" & ser$year == 2025]),
                   sprintf("Falls: Argentina (%+.0f%%) and France (%+.0f%%; renewable support payments shrank when 2022-23 wholesale prices ran above contract prices).",
                           100 * (ratio[["Argentina"]] - 1), 100 * (ratio[["France"]] - 1))),
       implication = "The rise is shared and well timed to common shocks (recovery funds, the 2022 energy crisis, the IRA and Europe's response) rather than to any one country's politics.")
 
   pr <- pan[pan$lag == 0 & pan$dropped == "", ]; pr1 <- pan[pan$lag == 1 & pan$dropped == "", ]
-  pol_caveat <- sprintf("Over time: ledgers start in 2018 (US federal tax expenditures in FY2021) and 2025 includes estimates; %d changes of governing bloc in %d economies are too few for firm conclusions about parties.",
+  pol_caveat <- sprintf("Over time: ledgers start in 2018 (India 2019) and 2025 includes estimates; %d changes of governing bloc in %d economies are too few for firm conclusions about parties.",
                         nrow(eff), length(unique(eff$country)))
   add("09_governments", ap_plot_turnovers(eff, INK, FAM), 3.6,
       "Changes of government show no consistent partisan pattern",
       "Each change in the governing bloc: net support in the two years from the change vs the two years before, relative to the median change elsewhere",
       c(note_ts, note_net,
         paste("L: left or centre-left; C: centrist or technocratic; R: right or centre-right head of government. Hollow markers: only one year after the change (2025).",
-              "Not shown: US 2021 (earlier US years incomplete); China and Saudi Arabia (no party competition); France (centrist throughout).",
+              "Not shown: China and Saudi Arabia (no party competition); France (centrist throughout).",
               sprintf("Panel test (log net share of GDP, country and year fixed effects, errors clustered by country, %d economies of which %d change bloc): right-led years %+.0f%% vs left-led (95%% CI %+.0f%% to %+.0f%%, p = %.2f); with a one-year lag %+.0f%% (p = %.2f).",
                       pr$countries, pr$switchers, pr$pct, pr$lo, pr$hi, pr$p, pr1$pct, pr1$p))),
       data = eff, kicker = "Politics",
@@ -240,7 +242,8 @@ if (file.exists(by_f) && file.exists(ex_f)) {
                           pct_s(ex_of("Australia", 2022)), pct_s(ex_of("Brazil", 2023)), pct_s(ex_of("Argentina", 2020)), pct_s(ex_of("Mexico", 2019))),
                   sprintf("Shifts right: up after Korea 2022 (%s); down after Italy 2023 (%s) and Argentina 2024 (%s), where Meloni and Milei cut programmes.",
                           pct_s(ex_of("Korea", 2022)), pct_s(ex_of("Italy", 2023)), pct_s(ex_of("Argentina", 2024))),
-                  "Payments trail politics: Draghi paid out Conte's Superbonus, and US credits kept rising in 2025 because claims follow the IRA.",
+                  sprintf("Payments trail politics: US support ran %s against trend in Biden's first two years, then %s in 2023-24 as IRA claims arrived; Draghi paid out Conte's Superbonus.",
+                          pct_s(ex_of("United States", 2021)), pct_s(round(eff2$excess[eff2$country == "United States" & eff2$year == 2021]))),
                   sprintf("Across all economies and years, right- and left-led years differ by %+.0f%% (not significant, p = %.2f).", pr$pct, pr$p)),
       implication = "Party labels predict little. Enacting or repealing a large programme moves the numbers, one to three years later, so 2025 data do not yet show the OBBBA rollback or Germany's new government.")
 } else message("No ", by_f, " or ", ex_f, ": over-time and politics slides skipped")

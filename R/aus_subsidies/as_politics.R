@@ -4,7 +4,7 @@
 # N no competitive party system; coded for whoever held office for most of the calendar year).
 
 AP_YEARS <- 2018:2025                     # ledgers are researched from 2018; before that only IEA RD&D exists
-AP_SERIES_START <- c("United States" = 2021, "India" = 2019)   # US tracker tax expenditures begin FY2021; India's ledger and RD&D begin 2019
+AP_SERIES_START <- c("India" = 2019)   # India's ledger and RD&D begin 2019 (US tax expenditures run from FY2018 since fedspend 96a00f15)
 AP_BLOC_LABEL <- c(L = "Left / centre-left", C = "Centrist or technocratic", R = "Right / centre-right", N = "No party competition")
 
 # Net support (set-aside segments excluded) by country and year, share of GDP. RD&D: a country's RD&D is used only if
