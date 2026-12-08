@@ -13,6 +13,7 @@ records:
     policy_name: "Contracts for Difference (allocation rounds; AR6 2024, AR7 2025) with the Clean Industry Bonus for supply-chain investment"
     source_database: iea_pams
     source_ids: ["Energy Act 2013"]
+    nipo_ids: [148169, 152323, 152324, 161855]
     status: in_force
     instrument_type_raw: "price floor cfd"
     instrument_archetype: price_floor_cfd
@@ -64,7 +65,7 @@ records:
     policy_name: "Automotive Transformation Fund and DRIVE35 (GBP 2.5bn to 2035): gigafactories (AESC Sunderland, Agratas Somerset), EV lines (BMW, Nissan) and components"
     source_database: gta_nipo
     source_ids: ["DRIVE35"]
-    nipo_ids: [104472, 115972, 115973, 115974, 121272, 122872, 130042, 130043, 130044, 132956, 145822, 145824, 146890, 146891, 148524, 148727, 150297, 151653]
+    nipo_ids: [104472, 115972, 115973, 115974, 121272, 122872, 130042, 130043, 130044, 132956, 143950, 145822, 145824, 146890, 146891, 148524, 148727, 150297, 151653]
     status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant
@@ -180,7 +181,7 @@ records:
     policy_name: "National Wealth Fund (GBP 27.8bn; formerly UK Infrastructure Bank): lithium (Cornish Lithium, Green Lithium), silicon anode (Nexeon), subsea cable (XLCC)"
     source_database: gta_nipo
     source_ids: ["National Wealth Fund"]
-    nipo_ids: [122994, 138488, 139778, 149655, 149657, 159976]
+    nipo_ids: [122994, 138488, 139778, 149655, 149657, 152309, 159976]
     status: in_force
     instrument_type_raw: "public equity"
     instrument_archetype: public_equity
@@ -387,7 +388,7 @@ records:
     policy_name: "Critical minerals support (UK Critical Minerals Strategy 2025; refining and recycling grants)"
     source_database: gta_nipo
     source_ids: ["UK Critical Minerals Strategy"]
-    nipo_ids: [119932]
+    nipo_ids: [119932, 150887, 151506]
     status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant
@@ -628,4 +629,25 @@ records:
     spillovers:
       - {tech: Coal, stage: Extraction, direction: negative, mechanism: "No new coal mine licences.", source: analyst}
     analyst_notes: "Recorded for context only; no mappings."
+    record_status: pilot_unreviewed
+
+  - policy_id: UK-CEIS
+    country: GBR
+    policy_name: "Innovate UK Clean Energy Investment and Scale scheme (GBP 2bn, November 2026): grants and technical assistance to take clean-energy technology businesses from feasibility to commercial operation"
+    source_database: gta_nipo
+    source_ids: [162827]
+    nipo_ids: [162827]
+    announcement_date: 2026-11-17
+    status: announced
+    instrument_type_raw: "Financial grant"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [competitiveness, deployment]
+    mappings: []
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: "GTA NIPO 162827"}
+      targeted_constraints: {value: [high_capital_cost], confidence: low, source: "GTA NIPO 162827"}
+      legal_form: {value: budget_appropriation, confidence: low, source: "GTA NIPO 162827"}
+      owner: {value: "UKRI Innovate UK", confidence: high, source: "GTA NIPO 162827"}
+    spillovers: []
+    analyst_notes: "No-mapping record: eligible technologies and stages not yet published (December 2026). Map once the scheme guidance names them."
     record_status: pilot_unreviewed

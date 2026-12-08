@@ -230,7 +230,7 @@ records:
     policy_name: "Canada Growth Fund (CAD 15bn): equity and structured finance (Nouveau Monde Graphite, Foran, Exiro, Sayona, Mangrove, dcbel) and carbon contracts"
     source_database: gta_nipo
     source_ids: ["Canada Growth Fund"]
-    nipo_ids: [145096, 145097, 145152, 145270, 152023, 153239, 154405, 154406, 155451]
+    nipo_ids: [145096, 145097, 145152, 145270, 145286, 152023, 153239, 154405, 154406, 155451, 157856]
     status: in_force
     instrument_type_raw: "public equity"
     instrument_archetype: public_equity
@@ -351,6 +351,7 @@ records:
     policy_name: "100% surtax on Chinese EVs and 25% on Chinese steel and aluminium (Oct 2024)"
     source_database: statute
     source_ids: ["Chinese EV surtax order"]
+    nipo_ids: [145954, 146870, 148008, 150980]
     announcement_date: 2024-10-01
     status: in_force
     instrument_type_raw: "import tariff or restriction"
@@ -375,7 +376,7 @@ records:
     policy_name: "Auto tariff remission framework: quotas cut for GM and Stellantis after they reduced Canadian production (2025)"
     source_database: gta_nipo
     source_ids: ["Remission framework"]
-    nipo_ids: [150111, 150112]
+    nipo_ids: [150111, 150112, 152705, 152706]
     status: in_force
     instrument_type_raw: "import tariff or restriction"
     instrument_archetype: import_tariff_or_restriction
@@ -765,6 +766,7 @@ records:
     policy_name: "Ontario Protect Ontario by Unleashing our Economy Act (Bill 5, 2025): special economic zones and faster mine permits (Ring of Fire)"
     source_database: iea_pams
     source_ids: ["Ontario Bill 5"]
+    nipo_ids: [144763, 144764]
     status: in_force
     instrument_type_raw: "permitting reform"
     instrument_archetype: permitting_reform
@@ -1100,5 +1102,28 @@ records:
       legal_form: {value: board_approved_financing, confidence: high, source: "EDC / Government of Canada"}
       coverage_band: {value: firm_specific, confidence: medium, source: "EDC / Government of Canada"}
       owner: {value: "EDC / Global Affairs Canada", confidence: high, source: "EDC / Government of Canada"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: CAN-ONTARIO-CRITICAL-MINERALS-PROCESSING-FUND
+    country: CAN
+    policy_name: "Ontario Critical Minerals Processing Fund (CAD 500m, December 2025): support for critical-mineral processing projects in Ontario"
+    source_database: gta_nipo
+    source_ids: [151366]
+    nipo_ids: [151366]
+    announcement_date: 2025-12-12
+    status: in_force
+    instrument_type_raw: "Financial grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Processing of battery minerals (verify eligible minerals)."}
+      - {tech: Electric Vehicles, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: "NIPO 151366"}
+      targeted_constraints: {value: [high_capital_cost], confidence: medium, source: "NIPO 151366"}
+      legal_form: {value: budget_appropriation, confidence: medium, source: "NIPO 151366"}
+      coverage_band: {value: segment, confidence: medium, source: "NIPO 151366"}
+      owner: {value: "Ontario Ministry of Mines", confidence: low, source: "NIPO 151366 (verify)"}
     spillovers: []
     record_status: pilot_unreviewed

@@ -16,7 +16,7 @@ records:
     policy_name: "National strategic technology investment tax credit (Restriction of Special Taxation Act; K-Chips Act 2023, raised 2025): 15-25% for large firms, 25-30% for SMEs, covering secondary batteries, EVs and hydrogen as well as chips"
     source_database: gta_nipo
     source_ids: ["RSTA art. 24", "GTA NIPO"]
-    nipo_ids: [144135, 144137]
+    nipo_ids: [144135, 144137, 154389, 154392]
     announcement_date: 2023-03-30
     status: in_force
     instrument_type_raw: "Investment tax credit"
@@ -49,7 +49,7 @@ records:
     policy_name: "National Growth Fund (KRW 150tn from 2025): low-rate loans and equity for strategic industries (battery, cathode, cable and solar projects so far; critical minerals eligible, none approved by Dec 2026)"
     source_database: gta_nipo
     source_ids: ["GTA NIPO"]
-    nipo_ids: [159431, 159433, 154980, 156898]
+    nipo_ids: [143593, 143596, 148900, 154980, 156898, 159431, 159433]
     announcement_date: 2025-12-01
     status: awarded
     instrument_type_raw: "State loans"
@@ -80,7 +80,7 @@ records:
     policy_name: "Policy finance for battery and eco-friendly vehicle makers (2023 IRA-response package; 2025 competitiveness measures with KDB, KEXIM and K-Sure loans and guarantees)"
     source_database: gta_nipo
     source_ids: ["IEA PAMS 10629", "GTA NIPO"]
-    nipo_ids: [117625, 107562]
+    nipo_ids: [107562, 117625, 144198, 144401, 144404, 144406, 144410, 144411]
     announcement_date: 2022-11-01
     status: in_force
     instrument_type_raw: "Policy loans and guarantees"
@@ -592,7 +592,7 @@ records:
     policy_name: "KEXIM and K-Sure export finance for Korean-made energy goods: LNG carriers and offshore plant, power equipment (K-Grid MOU), nuclear, batteries and overseas projects using Korean suppliers"
     source_database: gta_nipo
     source_ids: ["IEA PAMS 8612", "GTA NIPO"]
-    nipo_ids: [117563, 121947, 121950, 137470, 137471, 137472, 138314, 146464, 154309, 156265, 156807, 158882]
+    nipo_ids: [117563, 121947, 121950, 137470, 137471, 137472, 138314, 146464, 151068, 154309, 156265, 156807, 158882]
     status: in_force
     instrument_type_raw: "Export credit, guarantees and project finance"
     instrument_archetype: export_finance_promotion
@@ -698,7 +698,7 @@ records:
     policy_name: "2026 export restrictions on gasoline, diesel, kerosene and marine diesel"
     source_database: gta_nipo
     source_ids: ["GTA NIPO"]
-    nipo_ids: [153810, 154127]
+    nipo_ids: [153810, 154037, 154127, 154153]
     announcement_date: 2026-03-01
     status: in_force
     instrument_type_raw: "Export quota"
@@ -837,6 +837,7 @@ records:
     policy_name: "Supply Chain Stabilization Fund (KEXIM, under the 2024 Supply Chain Stabilization Support Act): KRW 10tn in 2025 for batteries, critical minerals and other strategic sectors, with loan benefits for firms that buy core materials at home"
     source_database: statute
     source_ids: ["Supply Chain Stabilization Support Act", "IEA PAMS 31699"]
+    nipo_ids: [143177, 143178]
     source_url: https://www.iea.org/policies/31699-lifecycle-financial-support-direction-for-supply-chain-stabilization
     announcement_date: 2024-09-05
     status: in_force
@@ -894,6 +895,7 @@ records:
     policy_name: "Proposed domestic production tax credit ('Korean IRA', 2026 tax reform proposal): per-unit credit from 2027 for batteries, solar, wind, core materials and chips made in Korea; EVs excluded"
     source_database: statute
     source_ids: ["2026 tax reform proposal"]
+    nipo_ids: [158454]
     source_url: https://www.koreajoongangdaily.com/korea/make-it-here-pay-less-tax-govt-unveils-production-credit-for-chips-batteries/12805902
     announcement_date: 2026-08-03
     implementation_date: 2027-01-01
