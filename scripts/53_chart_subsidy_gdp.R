@@ -132,6 +132,16 @@ if (any(!gdp_iso %in% names(gj))) stop("IMF GDP missing for ", paste(setdiff(gdp
 gdp <- do.call(rbind, lapply(names(countries), function(iso) { v <- gj[[sub("_SUB$", "", iso)]]; data.frame(country = countries[[iso]], year = as.integer(names(v)), gdp_usd = 1e9 * unlist(v)) }))
 res <- as_share_of_gdp(tot, gdp, years)
 utils::write.csv(res, file.path(out_dir, "subsidy_gdp_comparison.csv"), row.names = FALSE)
+# The same totals year by year (2016-2025), each over that year's GDP: the time-series view (scripts/58). Early years are
+# thinner in most ledgers (research centred on 2018 onward), so read levels before 2018 with care.
+ts_years <- 2016:2025
+by_year <- do.call(rbind, lapply(ts_years, function(y) {
+  t1 <- do.call(rbind, lapply(names(rows), function(iso) as_country_totals(rows[[iso]], countries[[iso]], y)))
+  if (is.null(t1) || !nrow(t1)) return(NULL)
+  t1$year <- y; t1$pct_gdp <- 100 * t1$usd / gdp$gdp_usd[match(paste(t1$country, y), paste(gdp$country, gdp$year))]
+  t1
+}))
+utils::write.csv(by_year, file.path(out_dir, "subsidy_gdp_by_year.csv"), row.names = FALSE)
 
 # QC 1: RD&D against OECD GBARD energy R&D budgets (national currency; GBARD has no demonstration and a wider energy scope).
 gb_f <- file.path(out_dir, "oecd_gbard_energy.csv")

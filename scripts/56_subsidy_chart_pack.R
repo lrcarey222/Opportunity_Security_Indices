@@ -1,4 +1,4 @@
-# Subsidy-value chart pack: seven NEIS cards (white ground) from scripts/53's subsidy_gdp_comparison.csv, their data,
+# Subsidy-value chart pack: nine NEIS cards (seven on 2021-2025 levels, two on change over time and governments) (white ground) from scripts/53's subsidy_gdp_comparison.csv, their data,
 # and slides.json (headlines and takeaways with the numbers filled in from the data) for
 # scripts/57_subsidy_chart_pack_pptx.py, which assembles the deck.
 #
@@ -22,6 +22,7 @@ repo_root <- local({
 })
 source(file.path(repo_root, "R", "aus_subsidies", "as_compare.R"))
 source(file.path(repo_root, "R", "aus_subsidies", "as_chart_pack.R"))
+source(file.path(repo_root, "R", "aus_subsidies", "as_politics.R"))
 source(file.path(repo_root, "R", "chart_of_day", "cod_card.R"))
 suppressPackageStartupMessages(library(ggplot2))
 
@@ -184,6 +185,66 @@ add("07_subnational", acp_plot_subnational(sf, INK, FAM), 2.75,
                 sprintf("United States +%.0f%%: large state megadeals, but small next to federal IRA credits.", 100 * sf$uplift[sf$country == "United States"])),
     implication = "Federations and China cannot be compared on national budgets alone; where provinces own utilities or co-fund factories, subnational money changes the picture.")
 
+# ---- Over time and across governments ----------------------------------------------------------------------------------
+pol_caveat <- character()
+note_ts <- sub("2021-2025 annual average in 2024 US dollars", "each year in 2024 US dollars", note_base)
+by_f <- file.path(in_dir, "subsidy_gdp_by_year.csv")
+ex_f <- file.path(repo_root, "data", "reference", "political", "executive_orientation.csv")
+if (file.exists(by_f) && file.exists(ex_f)) {
+  ex <- utils::read.csv(ex_f, stringsAsFactors = FALSE); ex$country <- sub("^Turkiye$", "Türkiye", ex$country)
+  ser <- ap_net_series(utils::read.csv(by_f, stringsAsFactors = FALSE))
+  ser <- ser[ser$country %in% nat$country, ]
+  per <- function(yrs) { x <- ser[ser$complete & ser$year %in% yrs, ]; tapply(x$net_pct, x$country, mean) }
+  early <- per(2018:2020); late <- per(2023:2025); both <- intersect(names(early), names(late))
+  ratio <- late[both] / early[both]; n2x <- sum(ratio >= 2); nboth <- length(both)
+  ord <- names(sort(per(2023:2025), decreasing = TRUE)); ord <- c(ord, setdiff(unique(ser$country), ord))
+  filled <- unique(ser$country[ser$rdd_filled])
+  turns <- ap_turnovers(ex[ex$country %in% nat$country, ])
+  eff <- ap_turnover_effects(ser, turns)
+  pan <- rbind(ap_panel(ser, ex, 0), ap_panel(ser, ex, 1), ap_panel(ser, ex, 0, "Italy"), ap_panel(ser, ex, 1, "Italy"))
+  utils::write.csv(pan, file.path(out_dir, "data", "09_panel_tests.csv"), row.names = FALSE)
+  ex_of <- function(cn, y) round(eff$excess[eff$country == cn & eff$year == y])
+  pct_s <- function(v) sprintf("%+d%%", v)
+
+  add("08_over_time", ap_plot_series(ser, ex, INK, FAM, order = ord), 4.3,
+      sprintf("Net support at least doubled from 2018-20 to 2023-25 in %d of %d economies", n2x, nboth),
+      "Net support, share of GDP, 2018-2025 (each panel on its own scale); shading shows the head of government's political leaning",
+      c(note_ts, note_net,
+        paste("Unshaded: China and Saudi Arabia (no party competition) and the EU. United States before 2021 dashed: the federal tracker's tax expenditures start in FY2021, so earlier years are incomplete.",
+              "India's ledger starts in 2019. 2025 includes estimates (US Treasury tax-expenditure estimates, Australian forward estimates).",
+              sprintf("IEA RD&D carried forward from its last reported year for %s.", paste(filled, collapse = ", ")),
+              "Leaning: whoever held office for most of the calendar year (data/reference/political/executive_orientation.csv).")),
+      data = ser, kicker = "Over time",
+      bullets = c(sprintf("Median economy: %.2f%% of GDP in 2018-20, %.2f%% in 2023-25.", stats::median(early[both]), stats::median(late[both])),
+                  sprintf("Steepest rises: Italy (Superbonus, 2021-23), Australia (x%.0f, mostly 2024-25), Germany (x%.1f: renewable support moved onto the budget from 2021), Japan (x%.1f).",
+                          ratio[["Australia"]], ratio[["Germany"]], ratio[["Japan"]]),
+                  sprintf("United States: %.2f%% in 2021, %.2f%% in 2025 as IRA credits were claimed.", ser$net_pct[ser$country == "United States" & ser$year == 2021],
+                          ser$net_pct[ser$country == "United States" & ser$year == 2025]),
+                  sprintf("Falls: Argentina (%+.0f%%) and France (%+.0f%%; renewable support payments shrank when 2022-23 wholesale prices ran above contract prices).",
+                          100 * (ratio[["Argentina"]] - 1), 100 * (ratio[["France"]] - 1))),
+      implication = "The rise is shared and well timed to common shocks (recovery funds, the 2022 energy crisis, the IRA and Europe's response) rather than to any one country's politics.")
+
+  pr <- pan[pan$lag == 0 & pan$dropped == "", ]; pr1 <- pan[pan$lag == 1 & pan$dropped == "", ]
+  pol_caveat <- sprintf("Over time: ledgers start in 2018 (US federal tax expenditures in FY2021) and 2025 includes estimates; %d changes of governing bloc in %d economies are too few for firm conclusions about parties.",
+                        nrow(eff), length(unique(eff$country)))
+  add("09_governments", ap_plot_turnovers(eff, INK, FAM), 3.6,
+      "Changes of government show no consistent partisan pattern",
+      "Each change in the governing bloc: net support in the two years from the change vs the two years before, relative to the median change elsewhere",
+      c(note_ts, note_net,
+        paste("L: left or centre-left; C: centrist or technocratic; R: right or centre-right head of government. Hollow markers: only one year after the change (2025).",
+              "Not shown: US 2021 (earlier US years incomplete); China and Saudi Arabia (no party competition); France (centrist throughout).",
+              sprintf("Panel test (log net share of GDP, country and year fixed effects, errors clustered by country, %d economies of which %d change bloc): right-led years %+.0f%% vs left-led (95%% CI %+.0f%% to %+.0f%%, p = %.2f); with a one-year lag %+.0f%% (p = %.2f).",
+                      pr$countries, pr$switchers, pr$pct, pr$lo, pr$hi, pr$p, pr1$pct, pr1$p))),
+      data = eff, kicker = "Politics",
+      bullets = c(sprintf("Shifts left: faster than trend after Australia 2022 (%s) and Italy 2020; slower after Brazil 2023 (%s), Argentina 2020 (%s) and Mexico 2019 (%s).",
+                          pct_s(ex_of("Australia", 2022)), pct_s(ex_of("Brazil", 2023)), pct_s(ex_of("Argentina", 2020)), pct_s(ex_of("Mexico", 2019))),
+                  sprintf("Shifts right: up after Korea 2022 (%s); down after Italy 2023 (%s) and Argentina 2024 (%s), where Meloni and Milei cut programmes.",
+                          pct_s(ex_of("Korea", 2022)), pct_s(ex_of("Italy", 2023)), pct_s(ex_of("Argentina", 2024))),
+                  "Payments trail politics: Draghi paid out Conte's Superbonus, and US credits kept rising in 2025 because claims follow the IRA.",
+                  sprintf("Across all economies and years, right- and left-led years differ by %+.0f%% (not significant, p = %.2f).", pr$pct, pr$p)),
+      implication = "Party labels predict little. Enacting or repealing a large programme moves the numbers, one to three years later, so 2025 data do not yet show the OBBBA rollback or Germany's new government.")
+} else message("No ", by_f, " or ", ex_f, ": over-time and politics slides skipped")
+
 # ---- Deck text --------------------------------------------------------------------------------------------------------
 deck <- list(
   title = "Paying for the energy industrial race",
@@ -198,7 +259,8 @@ deck <- list(
     sprintf("Money flows to demand, not capacity: %.0f%% to deployment, %.0f%% to manufacturing. Supply-chain goals lean on tools these ledgers do not count: tariffs, local-content rules, state finance.", 100 * ws("Deployment"), 100 * ws("Midstream")),
     "China's central budget looks ordinary; its manufacturing push runs through provincial grants, tax shares and SOE equity, which ledgers only partly capture (about a third of CEEPR's estimate).",
     "Instrument design matters as much as size: purchase incentives reach importers as well as domestic producers; production credits and grants reach only producers.",
-    sprintf("Fossil and legacy-auto support still outweighs clean support in %s.", paste(c(paste(head(sa$country, -1), collapse = ", "), tail(sa$country, 1)), collapse = " and ")))),
+    sprintf("Fossil and legacy-auto support still outweighs clean support in %s.", paste(c(paste(head(sa$country, -1), collapse = ", "), tail(sa$country, 1)), collapse = " and ")),
+    "Support rose in most economies after 2020, under left and right governments alike; parties matter through the programmes they enact or repeal, with payments lagging by one to three years.")),
   caveats = I(c(
     "Ledgers count paid support at subsidy value; announcements, unpaid ceilings, consumer energy-price relief and trade measures are excluded.",
     "Subnational coverage is partial for Brazil, India and Germany; other G20 members have national ledgers only.",
@@ -207,6 +269,7 @@ deck <- list(
             bn(qcv("Australia")[1]), bn(qcv("Australia")[2]), bn(qcv("Canada")[1]), bn(qcv("Canada")[2]),
             if (qcv("China incl. subnational")[1] / qcv("China incl. subnational")[2] < 0.4) "a third" else "half",
             bn(qcv("China incl. subnational")[1]), bn(qcv("China incl. subnational")[2])),
+    pol_caveat,
     "Exchange rates are annual averages; values are 2024 US dollars."))
 )
 # NEIS logo for the deck's title slide (white wordmark on the navy ground) and closing slide (ink wordmark).

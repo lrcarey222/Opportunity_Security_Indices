@@ -90,10 +90,11 @@ def closing_slide(prs, deck, d, k):
     s.shapes.add_picture(str(d / "logo_ink.png"), Inches(0.6), Inches(0.35), height=Inches(0.5))
     rect(s, 0.6, 1.05, 0.6, 0.05, ORANGE)
     text(s, 0.6, 1.2, 12, 0.8, [("What this means", 30, INK, True, 0, False)])
-    text(s, 0.6, 2.1, 7.0, 5.0, [(t, 15, INK, False, 12, True) for t in deck["implications"]])
-    rect(s, 8.0, 2.05, 4.75, 4.95, "f3f4f6")
-    text(s, 8.2, 2.2, 4.35, 4.7, [("Read with care", 13, SECONDARY, True, 6, False)] +
-         [(t, 11, SECONDARY, False, 7, True) for t in deck["caveats"]])
+    big = len(deck["implications"]) > 5 or len(deck["caveats"]) > 5   # longer decks get smaller closing type
+    text(s, 0.6, 2.0, 7.0, 5.2, [(t, 13.5 if big else 15, INK, False, 9 if big else 12, True) for t in deck["implications"]])
+    rect(s, 8.0, 1.95, 4.75, 5.15, "f3f4f6")
+    text(s, 8.2, 2.08, 4.35, 4.95, [("Read with care", 12, SECONDARY, True, 5, False)] +
+         [(t, 9.5 if big else 11, SECONDARY, False, 5 if big else 7, True) for t in deck["caveats"]])
     text(s, W - 1.0, 7.08, 0.6, 0.3, [(str(k), 10, MUTED, False, 0, False)])
 
 
