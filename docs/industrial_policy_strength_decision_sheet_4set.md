@@ -1,4 +1,4 @@
-# Industrial Policy Strength: India, Canada, United Kingdom and Australia decisions for NEIS (methodology 0.9.0, 2026-12-08)
+# Industrial Policy Strength: India, Canada, United Kingdom and Australia decisions for NEIS (methodology 0.9.0, 2026-12-08; answered the same day)
 
 Third batch beyond the US pilot, after Japan and Korea and after Germany, France and Italy. Same treatment: every
 "verify" fact checked against sources, the subsidy-value ledgers crosswalked against the records, and every competitive-
@@ -48,3 +48,9 @@ All other derived positions were reviewed and kept.
 
 Verdicts and sources in `{ind,can,gbr,aus}/fact_checks.csv`. Several Indian (PIB) and Australian (industry.gov.au)
 pages refused automated access; those rows rest on mirrors, search summaries or press, as their notes say.
+
+## NEIS answers (2026-12-08), applied
+
+All 11 items accepted (B1-B8, D1-D3). Scores are those reported above; the overridden cells' `context_note` now reads
+"Position accepted by NEIS 2026-12-08 (item)", every context in the four sets reads "Reviewed 2026-12-08", and records
+carry `record_status: source_checked`.
