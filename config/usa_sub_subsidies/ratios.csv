@@ -1,0 +1,4 @@
+agency_regex,instrument,subsidy_ratio,basis
+*,loan,0.3,State economic-development loans at 0% or forgivable on job targets (grant-equivalent about 30% at 5-6% market rates over 10-15 years; usa_sub ratios_evidence.md)
+*,equity,0,Market terms unless evidence otherwise
+*,guarantee,0,Guarantees at 0% unless called
