@@ -1,9 +1,9 @@
-# Germany inputs: 11 headline technologies x six stages (methodology 0.9.0; analyst-reviewed 2026-12-08, awaiting NEIS)
+# Germany inputs: 11 headline technologies x six stages (methodology 0.9.0; reviewed 2026-12-08)
 
-**Review status (2026-12-08): analyst-reviewed, awaiting NEIS.** Every "verify" fact was checked against sources
+**Review status (2026-12-08): reviewed.** Every "verify" fact was checked against sources
 (`fact_checks.csv`; the shared EU-* records were checked once for Germany, France and Italy), the subsidy-value ledger was
-crosswalked against the records (6 programmes added), and every maturity and competitive-position call was reviewed. Proposed changes
-are applied and listed for NEIS sign-off in `docs/industrial_policy_strength_decision_sheet_eu3.md` (cells overridden there
+crosswalked against the records (6 programmes added), and every maturity and competitive-position call was reviewed. NEIS accepted every
+proposed change the same day; they are listed in `docs/industrial_policy_strength_decision_sheet_eu3.md` (cells overridden there
 carry `position_source = analyst` and the item number in `context_note`).
 
 | File | What it holds |

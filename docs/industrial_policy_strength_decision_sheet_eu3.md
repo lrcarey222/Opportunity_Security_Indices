@@ -1,4 +1,4 @@
-# Industrial Policy Strength: Germany, France and Italy decisions for NEIS (methodology 0.9.0, 2026-12-08)
+# Industrial Policy Strength: Germany, France and Italy decisions for NEIS (methodology 0.9.0, 2026-12-08; answered the same day)
 
 Second batch beyond the US pilot, after Japan and Korea (`industrial_policy_strength_decision_sheet_jpn_kor.md`). Same
 treatment: every "verify" fact checked against sources (the shared EU-* records once, applied to all three sets), the
@@ -57,3 +57,9 @@ All other derived positions were reviewed and kept.
 24 distinct claims (6 of them shared EU-layer claims). Verdicts and sources in `{deu,fra,ita}/fact_checks.csv`. Press
 sources are flagged in the note column (ETS prices, ProLogium, New Caledonia, the Italian automotive fund, Naarea, the
 German capacity-mechanism tender).
+
+## NEIS answers (2026-12-08), applied
+
+All 19 items accepted (B1-B13, D1-D6). Scores are those reported above; the overridden cells' `context_note` now reads
+"Position accepted by NEIS 2026-12-08 (item)", every context in the three sets reads "Reviewed 2026-12-08", and records
+carry `record_status: source_checked`.
