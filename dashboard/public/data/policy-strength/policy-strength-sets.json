@@ -17,9 +17,9 @@
       "country": "JPN",
       "label": "Japan",
       "file": "policy-strength-jpn.json",
-      "records": 40,
+      "records": 41,
       "cells": 66,
-      "mean_strength": 14.7,
+      "mean_strength": 15,
       "mean_intensity": 27.4,
       "methodology_version": "0.9.0"
     },
@@ -30,8 +30,8 @@
       "file": "policy-strength-kor.json",
       "records": 37,
       "cells": 66,
-      "mean_strength": 14,
-      "mean_intensity": 26.7,
+      "mean_strength": 13.4,
+      "mean_intensity": 26.5,
       "methodology_version": "0.9.0"
     },
     {
