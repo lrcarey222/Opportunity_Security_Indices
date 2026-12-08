@@ -2,22 +2,22 @@
 
 *What to secure, build, source from partners, and deploy*
 
-*Generated from Allied Industrial Base Explorer data; evidence, sources and caveats in the appendix. Data as of 26 November 2026.*
+*Generated from Allied Industrial Base Explorer data; evidence, sources and caveats in the appendix. Data as of 2 December 2026.*
 
 ## 1. Bottom line — the United States' strategic role
 
-In the Allied Industrial Base the United States is the demand and market anchor, with a core seat in all ten strategic compacts. It also supplies fab equipment, automatic controllers and hydrogen, ammonia and methanol, and it is the largest allied holder of gas liquids, refined fuels and gas-turbine and drilling components. Nationally, its task is to keep the broad manufacturing base where it holds a top-quarter position, from battery cells, EV drivetrains and reactors to large power transformers, wind turbines and PV modules. It should catch up in battery materials refining, its best-anchored gap. The fence that matters is narrow: the rare-earth chain, the electrical steel inside transformers, and the control software of the battery systems it imports mostly from China. It should source battery and EV minerals from trusted producers, and use development cooperation to add trusted capacity in EV drivetrains and battery cells. Much of the map is left open: mining, fuels and basic processing are large, commoditized yards, and only battery storage and gas networks clear the bar for faster deployment. [1, 2]
+In the Allied Industrial Base the United States is the demand and market anchor, with a core seat in all ten strategic compacts. It also supplies fab equipment, automatic controllers and hydrogen, ammonia and methanol, and it is the largest allied holder of gas liquids, refined fuels and gas-turbine and drilling components. Nationally, its task is to keep the broad manufacturing base where it holds a top-quarter position, from battery cells, EV drivetrains and reactors to large power transformers, wind turbines and PV modules. The fence that matters is narrow: the rare-earth chain, graphite and lithium chemicals for batteries, the electrical steel inside transformers, and the control software of the battery systems it imports mostly from China. It should source battery and EV minerals from trusted producers, and use development cooperation to add trusted capacity in EV drivetrains and battery cells. Much of the map is left open: mining, fuels and basic processing are large, commoditized yards, and only battery storage and gas networks clear the bar for faster deployment. [1, 2]
 
-- **Secure.** The rare-earth chain from refining to traction magnets, where China holds 94% of world refining supply; grain-oriented electrical steel for transformers; and the firmware and communications of imported battery systems. The answer is qualified trusted supply, stocks and control of command paths, not self-sufficiency. [2]
-- **Build / preserve.** Preserve the top-quarter positions in battery cells and components, EV drivetrains and vehicles, reactors and nuclear fuel, large power transformers, wind turbines and their parts, PV modules and inverters, and gas and oil equipment. Catch Up in battery materials refining.
+- **Secure.** The rare-earth chain from refining to traction magnets, where China holds 94% of world refining supply; graphite anode materials and battery-grade lithium chemicals; grain-oriented electrical steel for transformers; and the firmware and communications of imported battery systems. The answer is qualified trusted supply, stocks and control of command paths, not self-sufficiency. [2]
+- **Build / preserve.** Preserve the top-quarter positions in battery cells and components, EV drivetrains and vehicles, reactors and nuclear fuel, large power transformers and grid components, wind turbines and their parts, PV modules and inverters, and gas and oil equipment. Catch Up in cathode materials.
 - **Partner.** Source battery and EV minerals from Australia and Canada, where allied supply covers the need, and the wider wind-materials refining step from the allied holders Germany, Belgium and Spain. Allied supply of that step falls short of need, so new capacity is also required. With developing partners, development finance and offtake can add capacity in battery cells and, over a longer horizon, in rare-earth and wind materials. [1, 2, 3]
-- **Deploy / stay open.** Accelerate battery storage and gas networks, with the market open to every trusted supplier. Keep the Watch mining steps, fuels processing and grid components open. Keep supply reliable in gas liquids, which allies rely on most, and in refined fuels, which they rely on less.
+- **Deploy / stay open.** Accelerate battery storage and gas networks, with the market open to every trusted supplier. Keep the Watch mining steps and fuels processing open. Keep supply reliable in gas liquids, which allies rely on most, and in refined fuels, which they rely on less.
 
-In Figure 1, color sits in the manufacturing columns, where the United States holds top-quarter positions in most technologies. Mining, processing and deployment are mostly Watch, and the few Catch Up calls sit in refining and recycling. The orange corner flags mark the High-fence parts: battery software, EV magnets and electrical steel.
+In Figure 1, color sits in the manufacturing columns, where the United States holds top-quarter positions in most technologies. Mining, processing and deployment are mostly Watch, and the few Catch Up calls sit in refining and recycling. Battery materials refining is Secure as a step, for its graphite and lithium chemicals; the orange corner flags mark the other High-fence parts: battery software, EV magnets and electrical steel.
 
 **Figure 1. Where the United States should secure, build, partner or stay open**
 
-![Strategy Map of the United States: 11 technologies by six supply-chain stages. 1 Secure, 13 Preserve, 3 Catch Up, 4 Partner, 2 Accelerate, 25 Watch and 18 not assessed; 12 steps mixed.](memo-USA-f1.4f01b9de.png)
+![Strategy Map of the United States: 11 technologies by six supply-chain stages. 2 Secure, 14 Preserve, 2 Catch Up, 4 Partner, 2 Accelerate, 24 Watch and 18 not assessed; 13 steps mixed.](memo-USA-f1.ea2491d4.png)
 
 *Each cell is a supply-chain step of a technology, colored by its strategic choice. A corner flag marks a mixed step whose named parts sit behind a different fence: in battery cells and packs, the battery software is Secure while the cells and enclosures are Preserve. A dotted outline marks a review case, a call resting on low confidence, a review flag, a thin anchor or a known data artifact; this brief does not turn those calls into recommendations. Steps marked n.a. lack the data for a call. [3]*
 
@@ -25,23 +25,24 @@ In Figure 1, color sits in the manufacturing columns, where the United States ho
 
 ### High fence — what cannot fail
 
-Secure is a narrow call for the United States: one whole step and four layers inside other steps, which group into the three capabilities below. Secure does not mean making everything at home. It means being able to survive a prolonged cutoff or a hostile command, through qualified trusted supply, stocks, redundancy or control of the command path. [3]
+Secure is a narrow call for the United States: two whole steps and four layers inside other steps, which group into the four capabilities below. Secure does not mean making everything at home. It means being able to survive a prolonged cutoff or a hostile command, through qualified trusted supply, stocks, redundancy or control of the command path. [3]
 
 | Capability | Why it matters | Main vulnerability | Recommended response |
 |---|---|---|---|
 | The rare-earth chain: separation, metals and magnets | Feeds the traction motors of electric vehicles. The United States holds 18% of world exports in the refining step's trade but only 1% of world supply, so the export share is a trade position to build from, not proven separation capacity. | China holds 94% of world refining supply and trusted suppliers 4%; substitution is hard and rebuilding takes more than three years. | **Mixed.** Build separation and metal-making at home where a foothold exists; add trusted refining and magnet capacity with allies through co-investment and offtake; hold stocks until trusted supply qualifies, and phase in adversary-source restrictions as it does. |
+| Graphite and lithium chemicals for batteries | Anode graphite and battery-grade lithium hydroxide and carbonate go into the cells the United States Preserves; cathode materials, the rest of battery materials refining, read Catch Up. | China holds 94% of world supply and trusted suppliers 4%; substitution is hard and rebuilding takes one to three years. | **Mixed.** Qualify trusted supply at home and with allies such as South Korea, Finland and Japan through co-investment and offtake; hold stocks until it qualifies, and phase in adversary-source restrictions as it does. |
 | Grain-oriented electrical steel | The core steel of power and distribution transformers, on which every grid expansion depends; it sits inside grid metals refining, a step otherwise left open. | Essential, import-dependent and slow to rebuild, in a step whose supply-chain need is 85; the need is measured for grid metals refining as a whole, not for the steel alone. | **Resilience, not replacement.** Stocks and spares pools sized to the rebuild time, long-lead procurement frameworks and capacity-reservation agreements with trusted producers; screening of foreign control of essential supply assets. |
 | Control software of battery systems | Battery-management firmware, energy-management software, gateways and cloud fleet management can command, update or disable storage from abroad. | China supplies 56% of US imports of battery cells and packs, and the control is built partly into the hardware. | **Trusted control.** Trusted-source and certification rules for firmware, communications and remote access; limits on remote access and over-the-air updates by untrusted vendors; a deadline to replace untrusted control in the installed base. Where control is built into the hardware, trusted-source rules for that hardware and support for redesigns that separate the control layer. |
 
-Sources: 2, 3, 4.
+Sources: 1, 2, 3, 4.
 
 ### Medium fence — where industrial capability matters
 
-**Preserve.** The United States holds a top-quarter position in 13 high-value producing steps, across batteries and vehicles, reactors and nuclear fuel, transformers, wind and solar equipment, and gas and oil equipment. For most, need is low and the task is to stay at the frontier. In battery cells and packs, where need is still high (72), keeping the position means expanding it, with support tied to benchmarks and the gate open to allied investment. Reactors and steam generators (90), nuclear fuel and reactor parts (84) and transformers, switchgear and cables (92) clear the top quarter on moderate evidence; large transformers read Preserve with their step. The AIB's separate measure of reactor parts, 29% of world exports or production, corroborates the reactor-parts side of both nuclear steps; it does not test fuel fabrication. Gas turbines and LNG plant and drilling rigs, tankers and oil equipment sit above the line (80 and 81). The magnets of blades, towers and nacelle parts read Preserve on that step's measures but Secure in EV drivetrains; this brief treats them as part of the rare-earth chain. [1, 2, 3]
+**Preserve.** The United States holds a top-quarter position in 14 high-value producing steps, across batteries and vehicles, reactors and nuclear fuel, transformers, wind and solar equipment, and gas and oil equipment. For most, need is low and the task is to stay at the frontier. In battery cells and packs, where need is still high (72), keeping the position means expanding it, with support tied to benchmarks and the gate open to allied investment. Reactors and steam generators (90), nuclear fuel and reactor parts (84) and transformers, switchgear and cables (92) clear the top quarter on moderate evidence; large transformers read Preserve with their step. The AIB's separate measure of reactor parts, 29% of world exports or production, corroborates the reactor-parts side of both nuclear steps; it does not test fuel fabrication. Gas turbines and LNG plant and drilling rigs, tankers and oil equipment sit above the line (80 and 81). The magnets of blades, towers and nacelle parts read Preserve on that step's measures but Secure in EV drivetrains; this brief treats them as part of the rare-earth chain. [1, 2, 3]
 
-**Catch Up.** Battery materials refining is the best-anchored case for building: high value, a low position and five capability anchors, from operating capacity to committed investment. China holds 94% of world supply, so trusted capacity here is scarce for every ally. [2, 3]
+**Catch Up.** Cathode materials, a layer of battery materials refining, are the best-anchored case for building: the step has high value, a low position and five capability anchors, from operating capacity to committed investment. Its graphite and lithium chemicals are Secure, because China holds 94% of world supply. [2, 3]
 
-The other Catch Up calls rest on the weakest anchors, and this brief does not build on them. Uranium conversion and enrichment rests on a small share of world exports, about 1%, and on the position in fuel and reactor parts next to it; no conversion or enrichment capacity is measured. Battery recycling rests only on a share of world exports (12%) of what the AIB analysis calls battery recycling feed. [2, 3]
+The Catch Up calls on whole steps rest on the weakest anchors, and this brief does not build on them. Uranium conversion and enrichment rests on a small share of world exports, about 1%, and on the position in fuel and reactor parts next to it; no conversion or enrichment capacity is measured. Battery recycling rests only on a share of world exports (12%) of what the AIB analysis calls battery recycling feed. [2, 3]
 
 **Partner.** Battery mineral mining and EV mineral mining have high need and no top-quarter position, and allied supply covers the need: source them from Australia and Canada. In rare-earth and wind materials refining, allied supply falls short, and the recommended partners are Germany, Belgium and Spain. Most of that step's trade by value is copper wire rod, not rare earths; its rare-earth separation layer reads Catch Up and belongs with the Secure chain, so partnering applies to the wider basket. [1, 2, 3]
 
@@ -49,32 +50,32 @@ The other Catch Up calls rest on the weakest anchors, and this brief does not bu
 
 | Shared capability | Steps and their choices | National reading | AIB role |
 |---|---|---|---|
-| Semiconductor manufacturing equipment | wafers and PV cells (Watch) and PV modules and inverters (Preserve) | The choices differ within the same technology with each step's own measures (wafers and PV cells: need 21, value 59, position 91; PV modules and inverters: need 17, value 81, position 96) | Supplier: 15% of world exports or production of semiconductor manufacturing equipment (the AIB measure of the product, not a step's share) |
-| Insulators & bushings | grid components (Watch); wafers and PV cells (Watch); and blades, towers and nacelle parts (Preserve) | The choices differ across technologies with each step's own measures (grid components: need 30, value 47, position 91; wafers and PV cells: need 21, value 59, position 91; blades, towers and nacelle parts: need 24, value 89, position 92) | Allies need new capacity here (BUILD); no supplier role |
-| Power electronics components | grid components (Watch); EV drivetrain components (Preserve); wafers and PV cells (Watch); and blades, towers and nacelle parts (Preserve) | The choices differ across technologies with each step's own measures (grid components: need 30, value 47, position 91; EV drivetrain components: need 58, value 95, position 99; wafers and PV cells: need 21, value 59, position 91; blades, towers and nacelle parts: need 24, value 89, position 92) | Allies need new capacity here (BUILD); no supplier role |
-| Rare-earth metals | rare-earth and battery-metal refining (Secure) and rare-earth and wind materials refining (Partner) | The choices differ across technologies with each step's own measures (rare-earth and battery-metal refining: need 89, value 89, position 68; rare-earth and wind materials refining: need 94, value 58, position 50) | Allies need new capacity here (BUILD); no supplier role |
+| Semiconductor manufacturing equipment | wafers and PV cells (Watch) and PV modules and inverters (Preserve) | The choices differ within the same technology with each step's own measures (wafers and PV cells: need 21, value 59, position 91; PV modules and inverters: need 17, value 65, position 96) | Supplier: 15% of world exports or production of semiconductor manufacturing equipment (the AIB measure of the product, not a step's share) |
+| Insulators & bushings | grid components (Preserve); wafers and PV cells (Watch); and blades, towers and nacelle parts (Preserve) | The choices differ across technologies with each step's own measures (grid components: need 30, value 64, position 91; wafers and PV cells: need 21, value 59, position 91; blades, towers and nacelle parts: need 24, value 70, position 92) | Allies need new capacity here (BUILD); no supplier role |
+| Power electronics components | grid components (Preserve); EV drivetrain components (Preserve); wafers and PV cells (Watch); and blades, towers and nacelle parts (Preserve) | The choices differ across technologies with each step's own measures (grid components: need 30, value 64, position 91; EV drivetrain components: need 58, value 74, position 99; wafers and PV cells: need 21, value 59, position 91; blades, towers and nacelle parts: need 24, value 70, position 92) | Allies need new capacity here (BUILD); no supplier role |
+| Power semiconductors | grid components (Preserve) and wafers and PV cells (Watch) | The choices differ across technologies with each step's own measures (grid components: need 30, value 64, position 91; wafers and PV cells: need 21, value 59, position 91) | Allies need new capacity here (BUILD); no supplier role |
 
 Sources: 1, 3.
 
 **Figure 2. Which producing capabilities are worth holding, and where the United States is strong today**
 
-![Scatter of the United States's producing steps by Strategic Industrial Value and Competitive Position, marked by strategic choice.](memo-USA-f2.e5b75ff0.png)
+![Scatter of the United States's producing steps by Strategic Industrial Value and Competitive Position, marked by strategic choice.](memo-USA-f2.6bfde96f.png)
 
 *Producing steps with both measures (recovery has no position measure). Dashed lines mark the value bar (60) and the top quarter (75). The Preserve steps cluster at the top right. Gas turbines and oil equipment sit above the top-quarter line, and wafers and PV cells just left of the value bar, where its value is capped because it rests on market size alone. Most mining, fuels and basic processing steps are Watch as large, commoditized yards, whatever their position; battery and EV mineral mining are Partner. [3]*
 
 ### Low fence — what not to prioritize
 
-Watch is not a failure: it means affordable, diversified access matters more than domestic production. Of the 25 Watch steps, 9 are deployment steps below the Accelerate bar. Most others are large, commoditized yards in mining and basic processing, left open even where need is high. [3]
+Watch is not a failure: it means affordable, diversified access matters more than domestic production. Of the 24 Watch steps, 9 are deployment steps below the Accelerate bar. Most others are large, commoditized yards in mining and basic processing, left open even where need is high. [3]
 
 - **Gas liquids processing and oil refining.** The United States holds 38% and 16% of world supply, the largest allied positions; in gas liquids it is a single point of failure for allies. Keep them open: the obligation is reliable supply to allies, not a domestic fence. [1, 2, 3]
 - **Uranium, copper and bauxite, and PV mineral mining.** Need is high (99, 91 and 88), but these are large, commoditized yards. The configured answer is diversified trusted imports and at most a limited, stated capability floor. [2, 3]
-- **Drilling and pump components, coal-plant components and grid components.** Supply-chain need and value are low, even where the position is in the top quarter: buy competitively.
+- **Drilling and pump components and coal-plant components.** Supply-chain need and value are low, even where the position is in the top quarter: buy competitively.
 
 Wafers and PV cells and polysilicon refining are not Low-fence cases: they read Watch as whole steps, but their cell, wafer and polysilicon layers read Preserve and Catch Up. [3]
 
 ## 3. The United States' allied bargain
 
-**What the United States contributes.** The Allied Industrial Base analysis protects the demand of a trusted network of 64 economies; the United States is a core member of the trusted network. In that analysis it is a Demand & Market Anchor with resource & processing and capital & investment roles. It ranks first among allies on these measures: share of allied demand, net imports of end-use goods, resource & processing positions, share of world resource & processing supply, outward direct investment. It is the best-placed trusted partner of 119 economies worldwide somewhere in their supply chains, 49 of them for battery cells and packs. It holds 15% of world exports or production of semiconductor manufacturing equipment, 15% of automatic controllers and 12% of hydrogen, ammonia and methanol. In AC generators it holds 24%, yet allies need new capacity there, and the United States is the first-placed host for it. It is the largest allied holder in gas liquids processing (43%, with the United Arab Emirates and Canada next) and in gas-turbine and drilling components (20%). It is also the largest allied holder in drilling rigs, tankers and oil equipment (27%) and in battery cells and packs (6% of world supply). [1, 2, 3]
+**What the United States contributes.** The Allied Industrial Base analysis protects the demand of a trusted network of 64 economies; the United States is a core member of the trusted network. In that analysis it is a Demand & Market Anchor with resource & processing and capital & investment roles. It ranks first among allies on these measures: share of allied demand, net imports of end-use goods, resource & processing positions, share of world resource & processing supply, outward direct investment. It is the best-placed trusted partner of 118 economies worldwide somewhere in their supply chains, 47 of them for battery cells and packs. It holds 15% of world exports or production of semiconductor manufacturing equipment, 15% of automatic controllers and 12% of hydrogen, ammonia and methanol. In AC generators it holds 24%, yet allies need new capacity there, and the United States is the first-placed host for it. It is the largest allied holder in gas liquids processing (43%, with the United Arab Emirates and Canada next) and in gas-turbine and drilling components (20%). It is also the largest allied holder in drilling rigs, tankers and oil equipment (27%) and in battery cells and packs (6% of world supply). [1, 2, 3]
 
 **What the United States needs.** If China's supply stopped, as in the Decoupling scenario, the United States would lose US$20.4 billion a year of imports across the Allied Industrial Base basket. New capacity at the best-placed hosts, led by Singapore, would restore about US$9.8 billion of it a year. [1, 2]
 
@@ -91,7 +92,7 @@ Sources: 1, 2, 3.
 
 **Figure 3. The United States' role in the Allied Industrial Base**
 
-![Matrix of the United States's roles in the strategic compacts of the Allied Industrial Base: where it is essential, holds a substitutable role, or relies on trusted partners.](memo-USA-f3.e90e79aa.png)
+![Matrix of the United States's roles in the strategic compacts of the Allied Industrial Base: where it is essential, holds a substitutable role, or relies on trusted partners.](memo-USA-f3.19f0d911.png)
 
 *Each row is a strategic compact in which the United States holds a role or relies on partners. Dark cells are roles allies cannot easily replace; light cells are roles others could fill; dashed cells mark where the United States relies on trusted partners, orange where allied supply still falls short of what allies need. In the wind and grid compacts the core seat is a demand-anchor seat, and the share printed for it is the AIB's share of world imports, not of supply.*
 
@@ -139,7 +140,7 @@ Nuclear power and grid networks sit just below the bar, nuclear on demand adequa
 
 **Figure 4. What the United States needs to deploy faster**
 
-![Bar chart of the United States's deployment need by technology, marking Accelerate and Watch and the main driver of each.](memo-USA-f4.6d1ce1b4.png)
+![Bar chart of the United States's deployment need by technology, marking Accelerate and Watch and the main driver of each.](memo-USA-f4.ced4c536.png)
 
 *Deployment need by technology, with the largest of its three measures: demand adequacy, the gap to national targets, or system need. Nuclear power rounds to the bar but sits just below it, so it reads Watch. Review cases, which rest on a single indicator of low confidence, are shown apart in grey and are not deployment priorities.*
 
@@ -147,22 +148,51 @@ High deployment priority does not imply high manufacturing priority, but in batt
 
 ## 6. Is current policy pointed in the right direction?
 
-Policy never decides a choice here; it is compared with it afterwards, using the United States' own recorded industrial-policy measures. Protection is a rank within the country, not a level.
+Policy is compared with the choices, never used to make them. The Explorer's policy-strength module scores 123 American programmes on how well they cover each step's constraints. Strength measures fit, not money. [13, 14, 15]
 
-| Capability | Strategic choice | Current policy | Gap |
-|---|---|---|---|
-| Rare-earth and wind materials refining | Partner | Protection or localization in the top third | Domestic duplication where trusted specialization is the answer |
-| Wind turbines | Preserve | Needs more attention | Capability case without enough policy attention |
-| Battery recycling | Catch Up | Needs more attention | Capability case without enough policy attention |
-| Nuclear power | Watch | Heavy local-content protection on the equipment of a Watch deployment | Localizing what is not a domestic priority |
-| Wafers and PV cells | Watch | Heavy protection or localization | Localizing what is not a domestic priority |
-| Polysilicon refining | Watch | Heavy protection or localization | Localizing what is not a domestic priority |
+### Strongest policies
 
-Sources: 3, 13, 14.
+At a mean strength of 31, the United States ranks 1st of the 19 major economies the module covers, against a median of 11. Policy is strongest in the battery and EV chain: battery cells and packs (81) and EV drivetrain components (79) lead, carried by the advanced manufacturing production credit (45X) and the Section 301 tariffs on Chinese batteries and graphite. The Secure rare-earth chain roughly meets its level (68 against 70). In all, eight steps reach the strong bar of 60. [3, 13, 14, 15]
 
-Government should change course in wind turbines and in solar wafers and polysilicon. First, the call on wind turbines is Preserve, but recorded policy priority is low (16 within the country). It needs the R&D, workforce and finance for expansion a Preserve call sets. Second, protection sits in the top third of the country's steps for wafers and PV cells (68) and polysilicon refining (96) as whole steps, while only their cell, wafer and polysilicon layers read Preserve and Catch Up. Protection should narrow to those layers, calibrated and temporary. [3, 13, 14]
+### Where spending is concentrated
 
-The flag on rare-earth and wind materials refining is recorded at the step, so the data cannot tell whether it targets rare-earth separation, which this brief supports, or the wider basket. Nuclear power reads Watch by a fraction, and its local-content measures overlap with the reactor Preserve call. The gap in battery recycling rests on an export anchor that does not measure recycling; the row is a data flag, not a call for new support. [3]
+Federal support, counting obligations and tax expenditures, averaged US$73.8 billion a year in FY2022-FY2025, 3.6 times the US$20.5 billion of FY2018-FY2021. Deployment took 83% of it. Solar power took 32%, EV adoption and charging 18% and battery storage 11%. Manufacturing steps received 8% and refining 3%; 68% came as tax expenditures. [3, 16, 17]
+
+Money and strength do not line up. Battery storage receives US$8.4 billion a year yet scores only 34, while the strongest manufacturing steps draw their strength from credits, tariffs and content rules. [3, 13, 14, 15, 16, 17]
+
+| Step | Choice | Federal support a year, earlier window | Federal support a year, later window | Share of the later window | Policy strength |
+|---|---|---|---|---|---|
+| Solar power | Watch | US$6.7 billion | US$23.3 billion | 32% | 48 |
+| EV adoption and charging | Watch | US$786 million | US$13.2 billion | 18% | 29 |
+| Battery storage | Accelerate | US$2.0 billion | US$8.4 billion | 11% | 34 |
+
+Sources: 3, 13, 14, 15, 16, 17.
+
+### Where the gaps are clearest
+
+Among gaps resting on solid evidence, the largest are in deployment. Battery storage and gas networks and use, the two Accelerate steps, score 34 and 30 against the 70 the call asks. Battery materials refining, Secure for its graphite and lithium chemicals, sits at 50 against 70. On competitiveness, the Preserve calls in drilling rigs, tankers and oil equipment; wind turbines; and reactors and steam generators lack the policy a global competitor needs: wind turbines score 30 and reactors 38, against 70. The battery recycling gap is a data flag: its export anchor does not measure recycling. [3, 13, 14, 15]
+
+Policy also runs well beyond the choice in ten Watch or Partner producing steps. The largest excess is in wafers and PV cells (78 against 15), though only its cell-and-wafer and next-generation PV layers read Preserve. In grid metals refining, strength (65) comes from the Section 232 aluminium tariffs and the Section 232 copper tariffs, while the call there is resilience for electrical steel. [3, 13, 14, 15]
+
+| Step | Choice | Policy strength | Level the choice asks | Reading | Leading programmes |
+|---|---|---|---|---|---|
+| Battery cells and packs | Preserve | 81 | 45 | Beyond the goal | The advanced manufacturing production credit (45X) and the Section 301 tariffs on Chinese batteries and graphite |
+| EV drivetrain components | Preserve | 79 | 45 | Beyond the goal | The advanced manufacturing production credit (45X) and the Section 301 tariffs on Chinese batteries and graphite |
+| Wafers and PV cells | Watch | 78 | 15 | Beyond the goal | The advanced manufacturing production credit (45X) and the Section 232 polysilicon action |
+| Grid metals refining | Watch | 65 | 15 | Beyond the goal | The Section 232 aluminium tariffs and the Section 232 copper tariffs |
+| Battery recycling | Catch Up | 16 | 70 | Large gap | The Energy Department's battery materials, manufacturing and recycling grants and Energy Department loans to the battery supply chain |
+| Gas networks and use | Accelerate | 30 | 70 | Large gap | The resumption of LNG export approvals and federal pipeline certificates |
+| Battery storage | Accelerate | 34 | 70 | Large gap | FERC interconnection rules and rural and tribal clean-energy finance |
+
+Sources: 3, 13, 14, 15.
+
+### How this has changed
+
+Spending rose after the infrastructure law and the IRA, peaking at US$112.7 billion in FY2024; it was US$93.2 billion in FY2025. Treasury's latest estimates, which reflect last year's reconciliation law and its cuts to the clean-energy credits, project in-scope energy tax expenditures to fall from US$61.8 billion in FY2025 to US$39.0 billion in FY2027, 37% lower. [16, 17]
+
+The strength now comes from different tools. Of the ten programmes that add most to a step's strength, only one, the advanced manufacturing production credit (45X), was last changed in the IRA years; the others are dated by their latest action. Since 2024, seven were adopted or last changed. Of those, five are trade and security tools: the Section 232 polysilicon action; the Section 232 aluminium tariffs; the Defense Department's price floor and offtake with MP Materials; the Section 232 copper tariffs; and federal equity stakes in minerals firms. The module holds no earlier score, so this shift is read from the programmes' dates. [13, 14, 15]
+
+Government should change course where the gaps are clearest: storage, gas networks, wind turbines and reactors, and solar, where protection should narrow to the Preserve and Catch Up layers.
 
 ## 7. Strategic agenda — what should the United States do next?
 
@@ -174,13 +204,13 @@ Build separation and metal-making at home where a foothold exists or can be buil
 
 Hold stocks and spares of grain-oriented electrical steel sized to the rebuild time, set long-lead procurement frameworks, and sign capacity-reservation agreements with trusted producers. Keep the large-transformer base competitive at home through finance for expansion and workforce and supplier development, tied to benchmarks, with the gate open to allied investment from makers such as Germany and India. [1]
 
-### 3. Keep battery manufacturing at home and fence its control software
+### 3. Keep battery manufacturing at home and fence its control software and materials
 
-Expand cell and pack production with time-limited support tied to milestones, open to allied and conditional investment. Require certified, trusted firmware and communications for battery systems, and replace untrusted control in the installed base on a deadline. In battery materials refining, tie time-limited incentives to benchmarks and welcome joint ventures that transfer capability.
+Expand cell and pack production with time-limited support tied to milestones, open to allied and conditional investment. Require certified, trusted firmware and communications for battery systems, and replace untrusted control in the installed base on a deadline. In battery materials refining, qualify trusted graphite and lithium chemicals at home and with allies, hold stocks until they qualify, and tie incentives for cathode materials to benchmarks.
 
 ### 4. Keep reactors and nuclear fuel competitive and source enrichment from allies
 
-Keep the reactor, fuel and reactor-parts base at the frontier through process and next-generation R&D, workforce and supplier development, and finance for expansion, tied to benchmarks. Source conversion and enrichment from trusted processors through co-investment and offtake; the compact's raw-material and processing seats, Australia and India, are model seats, not measured enrichment supply. A domestic enrichment build is outside this call: it rests on a small export share with no capacity measured, so it waits until domestic capacity shows in the data. [1]
+Keep the reactor, fuel and reactor-parts base at the frontier through process and next-generation R&D, workforce and supplier development, and finance for expansion, tied to benchmarks. Policy behind reactors and steam generators is short of what competitiveness asks (38 against 70). Source conversion and enrichment from trusted processors through co-investment and offtake; the compact's raw-material and processing seats, Australia and India, are model seats, not measured enrichment supply. A domestic enrichment build is outside this call: it rests on a small export share with no capacity measured, so it waits until domestic capacity shows in the data. [1, 3, 13, 14, 15]
 
 ### 5. Build trusted cell and rare-earth capacity with developing partners
 
@@ -194,7 +224,7 @@ Deploy storage and gas networks faster through infrastructure, permitting and pr
 
 1. Allied Industrial Base model: roles, compacts, trade restored and new capacity across the trusted network (core members, partners and economies treated as allied), computed by the Explorer's authors (run of 26 November 2026); CC BY 4.0.
 2. United Nations, UN Comtrade Database, HS6 bilateral trade (all reporters); reconciled by the authors (2022-2024 data); attribution; https://comtradeplus.un.org/.
-3. Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors (dashboard data of 26 November 2026); CC BY 4.0.
+3. Country strategy choices by technology and supply-chain step (supply-chain need, Strategic Industrial Value, Competitive Position, deployment need, policy alignment), computed by the Explorer's authors (dashboard data of 2 December 2026); CC BY 4.0.
 4. Yards & Fences node attributes: standardization, learning, industrial commons and control layers, curated by the authors from public sources (2026-10-30); CC BY 4.0.
 5. OECD Creditor Reporting System: official development assistance by donor, recipient and purpose code, gross disbursements at constant prices, energy, industry and mining purpose codes only, mapped to supply-chain steps by the authors (Components and Assembly share purpose codes; no code funds recycling) (2020-2024 data); attribution; https://data-explorer.oecd.org/.
 6. Clean Investment Monitor: clean-technology manufacturing investment and capacity (aggregated), world capital expenditure 2021-22 to 2024-25; attribution; https://www.cleaninvestmentmonitor.org/.
@@ -204,12 +234,15 @@ Deploy storage and gas networks faster through infrastructure, permitting and pr
 10. Oil Change International, Public Finance for Energy: export-credit and development-lender energy finance (not aid) (2013-2025 data); attribution; https://energyfinance.org/.
 11. Ember, electricity generation and capacity data (2020-2025) and 2030 Renewable Target Tracker; CC BY 4.0; https://ember-energy.org/.
 12. International Energy Agency, World Energy Outlook 2025 (Stated Policies Scenario) and Global Critical Minerals Outlook: demand 2024-2035 (2025); CC BY-NC-SA 4.0 (free dataset); https://www.iea.org/.
-13. Global Trade Alert, New Industrial Policy Observatory: industrial-policy interventions, strength scored by the authors, October 2026 extract (as of 5 October 2026); subscription (titles, dates and links only); https://www.globaltradealert.org/.
-14. International Energy Agency, Policies and Measures Database (export of 2026-10-26); attribution; https://www.iea.org/policies.
+13. Industrial Policy Strength module: policy records by technology and supply-chain step, scored for need-weighted coverage of each step's constraints and read against the brief's choices with the policy module's goal lenses, computed by the Explorer's authors, methodology 0.9.0; records screened from the GTA NIPO, December 2026 extract (as of 23 November 2026); CC BY 4.0.
+14. Global Trade Alert, New Industrial Policy Observatory: industrial-policy interventions, strength scored by the authors, October 2026 extract (as of 5 October 2026); subscription (titles, dates and links only); https://www.globaltradealert.org/.
+15. International Energy Agency, Policies and Measures Database (export of 2026-10-26); attribution; https://www.iea.org/policies.
+16. Federal spending tracker: USAspending.gov account data (File B obligations) by programme, mapped to technology and supply-chain step by the authors (obligations, fiscal years 2018-2025); public domain (USAspending.gov); https://www.usaspending.gov/.
+17. U.S. Department of the Treasury, Office of Tax Analysis, Tax Expenditures (revenue loss and outlay effects), mapped to technology and supply-chain step by the authors, FY2020 to FY2027 editions (first-year estimates; projections from the FY2027 edition); public domain; https://home.treasury.gov/policy-issues/tax-policy/tax-expenditures.
 
 ## Appendix — evidence and method
 
-**How this brief is built.** Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 26 November 2026) and from the Allied Industrial Base analysis. Each technology is split into six supply-chain stages, and each step gets a strategic choice by fixed rules applied in order: [3]
+**How this brief is built.** Every number comes from the Country page data of the Allied Industrial Base Explorer (the data release of 2 December 2026) and from the Allied Industrial Base analysis. The policy section also draws on the Explorer's policy-strength module, federal obligations from USAspending.gov and Treasury's tax expenditure estimates. Each technology is split into six supply-chain stages, and each step gets a strategic choice by fixed rules applied in order: [3]
 
 - Secure where an acute vulnerability is measured;
 - at deployment, Accelerate where deployment need reaches 60; [3]
@@ -231,7 +264,7 @@ Named layers inside a step, such as control software or magnets, take their own 
 
 Sources: 3.
 
-**Evidence and caveats.** The rare-earth chokepoint rests on measured supply concentration, and the battery-materials Catch Up has high confidence. The Secure refining step and battery materials refining show the same 94% share of world supply, which suggests overlapping trade codes. Nuclear power sits just under the Accelerate bar. The uranium conversion and battery recycling Catch Ups rest on export shares that do not measure capacity, and the AIB's 44% share in battery recycling measures recycling feed. The capacity anchors of rare-earth and battery-metal refining come from battery-metal facility data, so the rare-earth foothold is the export share. The nuclear fuel, parts and reactor baskets mix nuclear lines with generic boiler and steam-turbine parts, so their top-quarter positions rest partly on generic parts; the AIB's reactor-parts measure is the cleaner signal. The transformer Preserve call rests on shares that also cover switchgear and cables, on moderate evidence and on a value just above the bar. The AIB analysis counts the United States as the only allied holder of electrolyser systems, at 19% of world supply, but the national map cannot assess hydrogen manufacturing, so this brief builds on neither reading. In Figure 3, the shares printed for the demand-anchor seats measure imports, not supply. 18 steps lack the data for a call, including geothermal supply-chain steps other than power and heat, green hydrogen manufacturing, wind mineral mining and most recycling. Competitive Position ranks the United States among economies that already supply a step, so a zero means no measurable position. Partner lists name where allied capacity sits, which can include trading hubs, not who owns it. The AIB status 'allied supply covers the need' for rare-earth and battery-metal refining describes the allied model, not ample trusted supply: the Secure call rests on a 4% trusted share of world supply. [1, 2, 3]
+**Evidence and caveats.** The rare-earth chokepoint rests on measured supply concentration, and the battery-materials call has moderate confidence. Rare-earth refining and battery materials refining show the same 94% share of world supply, which suggests overlapping trade codes. Nuclear power sits just under the Accelerate bar. The uranium conversion and battery recycling Catch Ups rest on export shares that do not measure capacity, and the AIB's 44% share in battery recycling measures recycling feed. The capacity anchors of rare-earth and battery-metal refining come from battery-metal facility data, so the rare-earth foothold is the export share. The nuclear fuel, parts and reactor baskets mix nuclear lines with generic boiler and steam-turbine parts, so their top-quarter positions rest partly on generic parts; the AIB's reactor-parts measure is the cleaner signal. The transformer Preserve call rests on shares that also cover switchgear and cables, on moderate evidence and on a value just above the bar. The AIB analysis counts the United States as the only allied holder of electrolyser systems, at 19% of world supply, but the national map cannot assess hydrogen manufacturing, so this brief builds on neither reading. In Figure 3, the shares printed for the demand-anchor seats measure imports, not supply. 18 steps lack the data for a call, including geothermal supply-chain steps other than power and heat, green hydrogen manufacturing, wind mineral mining and most recycling. Competitive Position ranks the United States among economies that already supply a step, so a zero means no measurable position. Partner lists name where allied capacity sits, which can include trading hubs, not who owns it. The AIB status 'allied supply covers the need' for rare-earth and battery-metal refining describes the allied model, not ample trusted supply: the Secure call rests on a 4% trusted share of world supply. [1, 2, 3]
 
 **Development partnerships.** A pair joins a US step with a strategic reason for more allied capacity and a developing economy (not high income) whose same step is a Catch Up. The partner needs an anchor corroborated beyond context signals, sufficient evidence and confidence, and a place inside the AIB trust screen; on a step whose data describe different products, the anchor must measure the product the need is about. A partner that already hosts the step's new capacity in the AIB, or Preserves it, is a commercial case. Own-need pairs are those where the US step itself needs more trusted capacity; the others rest on the allied gap alone. Aid comes from the OECD Creditor Reporting System by purpose code. Components and Assembly share codes, no code funds recycling, and many codes name a stage rather than a technology, so aid at a step is not aid for that technology. A constraint on a partner is named only where the data observe its input; otherwise the table says the data do not cover it. In the relationship table an observed zero is stated as nothing recorded, data that do not cover a pair are left out, and the direct investment position is economy-wide, not tied to the step. Export-credit finance is reported apart and never counted as aid. Development Potential, an older partner score, is a supporting indicator only. The full list of pairs, with every field, is in the development-partnership export.
 
@@ -261,81 +294,81 @@ Sources: 1, 3, 5.
 | Step | Stage | Choice | Fence | Need | Value | Position | Evidence | Policy |
 |---|---|---|---|---|---|---|---|---|
 | Battery mineral mining | Extraction | Partner | Medium | 81 | 59 | 9 | strong | broadly aligned |
-| Battery materials refining | Refining | Catch Up | Medium | 45 | 83 | 31 | strong | mixed signals |
-| Battery components | Components | Preserve | Medium | 6 | 81 | 92 | moderate | mixed signals |
-| Battery cells and packs | Assembly | Preserve | Mixed High/Medium | 72 | 100 | 92 | moderate | broadly aligned |
+| Battery materials refining | Refining | Secure | Mixed High/Medium | 43 | 67 | 31 | strong | mixed signals |
+| Battery components | Components | Preserve | Medium | 6 | 66 | 92 | moderate | mixed signals |
+| Battery cells and packs | Assembly | Preserve | Mixed High/Medium | 72 | 87 | 92 | moderate | broadly aligned |
 | Battery storage | Deployment | Accelerate | Medium | 64 | – | – | strong | broadly aligned |
-| Battery recycling | Recovery | Catch Up | Medium | 89 | 82 | – | – | needs more attention |
-| Coal mining | Extraction | Watch | Low | 63 | 4 | 96 | strong | mixed signals |
-| Coke and coal processing | Refining | Watch | Low | 69 | 9 | 42 | strong | broadly aligned |
-| Coal-plant components | Components | Watch | Low | 45 | 39 | 74 | moderate | broadly aligned |
-| Coal-plant equipment | Assembly | Watch | Low | 40 | 39 | 57 | moderate | broadly aligned |
+| Battery recycling | Recovery | Catch Up | Medium | 89 | 67 | – | – | needs more attention |
+| Coal mining | Extraction | Watch | Low | 63 | 11 | 96 | strong | mixed signals |
+| Coke and coal processing | Refining | Watch | Low | 69 | 20 | 42 | strong | broadly aligned |
+| Coal-plant components | Components | Watch | Low | 45 | 45 | 74 | moderate | broadly aligned |
+| Coal-plant equipment | Assembly | Watch | Low | 40 | 45 | 57 | moderate | broadly aligned |
 | Coal power and use | Deployment | Watch | Low | 41 | – | – | strong | broadly aligned |
 | Coal recovery | Recovery | Not assessed | – | – | 1 | – | – | not enough policy evidence |
-| Copper and bauxite mining | Extraction | Watch | Low | 91 | 41 | 25 | strong | broadly aligned |
-| Grid metals refining | Refining | Watch | Mixed High/Low | 85 | 53 | 0 | strong | broadly aligned |
-| Grid components | Components | Watch | Low | 30 | 47 | 91 | moderate | mixed signals |
+| Copper and bauxite mining | Extraction | Watch | Low | 91 | 46 | 25 | strong | broadly aligned |
+| Grid metals refining | Refining | Watch | Mixed High/Low | 85 | 55 | 0 | strong | broadly aligned |
+| Grid components | Components | Preserve | Medium | 30 | 64 | 91 | moderate | mixed signals |
 | Transformers, switchgear and cables | Assembly | Preserve | Mixed Medium/Low | 25 | 61 | 92 | moderate | mixed signals |
 | Grid networks | Deployment | Watch | Low | 58 | – | – | – | broadly aligned |
-| Grid-equipment recycling | Recovery | Not assessed | – | – | 14 | – | – | not enough policy evidence |
+| Grid-equipment recycling | Recovery | Not assessed | – | – | 25 | – | – | not enough policy evidence |
 | EV mineral mining | Extraction | Partner | Medium | 82 | 59 | 60 | strong | broadly aligned |
-| Rare-earth and battery-metal refining | Refining | Secure | High | 89 | 89 | 68 | strong | mixed signals |
-| EV drivetrain components | Components | Preserve | Mixed High/Medium | 58 | 95 | 99 | moderate | broadly aligned |
-| EV and charger manufacturing | Assembly | Preserve | Mixed Medium/Low | 14 | 95 | 95 | moderate | broadly aligned |
+| Rare-earth and battery-metal refining | Refining | Secure | High | 89 | 70 | 68 | strong | mixed signals |
+| EV drivetrain components | Components | Preserve | Mixed High/Medium | 58 | 74 | 99 | moderate | broadly aligned |
+| EV and charger manufacturing | Assembly | Preserve | Mixed Medium/Low | 14 | 74 | 95 | moderate | broadly aligned |
 | EV adoption and charging | Deployment | Watch | Low | 9 | – | – | strong | broadly aligned |
-| EV recycling | Recovery | Not assessed | – | – | 40 | – | – | not enough policy evidence |
-| Gas production | Extraction | Watch | Low | 30 | 30 | 94 | strong | broadly aligned |
-| Gas liquids processing | Refining | Watch | Low | 8 | 30 | 78 | strong | broadly aligned |
-| Gas-turbine and drilling components | Components | Preserve | Medium | 3 | 67 | 88 | moderate | broadly aligned |
-| Gas turbines and LNG plant | Assembly | Preserve | Mixed Medium/Low | 16 | 67 | 80 | moderate | mixed signals |
+| EV recycling | Recovery | Not assessed | – | – | 46 | – | – | not enough policy evidence |
+| Gas production | Extraction | Watch | Low | 30 | 40 | 94 | strong | broadly aligned |
+| Gas liquids processing | Refining | Watch | Low | 8 | 40 | 78 | strong | broadly aligned |
+| Gas-turbine and drilling components | Components | Preserve | Medium | 3 | 63 | 88 | moderate | broadly aligned |
+| Gas turbines and LNG plant | Assembly | Preserve | Mixed Medium/Low | 16 | 63 | 80 | moderate | mixed signals |
 | Gas networks and use | Deployment | Accelerate | Medium | 62 | – | – | strong | broadly aligned |
-| Gas recovery | Recovery | Not assessed | – | – | 23 | – | – | not enough policy evidence |
-| Geothermal resource development | Extraction | Not assessed | – | – | 20 | – | – | not enough policy evidence |
-| Geothermal refining | Refining | Not assessed | – | – | 20 | – | – | not enough policy evidence |
-| Geothermal plant components | Components | Not assessed | – | – | 69 | 99 | none | not enough policy evidence |
-| Geothermal power-plant equipment | Assembly | Not assessed | – | – | 69 | 99 | none | not enough policy evidence |
+| Gas recovery | Recovery | Not assessed | – | – | 32 | – | – | not enough policy evidence |
+| Geothermal resource development | Extraction | Not assessed | – | – | 31 | – | – | not enough policy evidence |
+| Geothermal refining | Refining | Not assessed | – | – | 31 | – | – | not enough policy evidence |
+| Geothermal plant components | Components | Not assessed | – | – | 63 | 99 | none | not enough policy evidence |
+| Geothermal power-plant equipment | Assembly | Not assessed | – | – | 63 | 99 | none | not enough policy evidence |
 | Geothermal power and heat | Deployment | Watch | Low | 42 | – | – | strong | broadly aligned |
-| Geothermal recovery | Recovery | Not assessed | – | – | 20 | – | – | not enough policy evidence |
-| Electrolyser mineral mining | Extraction | Not assessed | – | – | 35 | 50 | strong | not enough policy evidence |
-| PGM and catalyst refining | Refining | Not assessed | – | – | 63 | 91 | strong | not enough policy evidence |
-| Electrolyser stacks | Components | Not assessed | – | – | 99 | 93 | none | not enough policy evidence |
-| Electrolyser systems | Assembly | Not assessed | – | – | 90 | 93 | none | not enough policy evidence |
+| Geothermal recovery | Recovery | Not assessed | – | – | 31 | – | – | not enough policy evidence |
+| Electrolyser mineral mining | Extraction | Not assessed | – | – | 44 | 50 | strong | not enough policy evidence |
+| PGM and catalyst refining | Refining | Not assessed | – | – | 61 | 91 | strong | not enough policy evidence |
+| Electrolyser stacks | Components | Not assessed | – | – | 86 | 93 | none | not enough policy evidence |
+| Electrolyser systems | Assembly | Not assessed | – | – | 71 | 93 | none | not enough policy evidence |
 | Clean hydrogen production and use | Deployment | Watch | Low | 18 | – | – | – | broadly aligned |
-| Stack and catalyst recycling | Recovery | Not assessed | – | – | 49 | – | – | not enough policy evidence |
-| Uranium mining | Extraction | Watch | Low | 99 | 34 | 30 | strong | not enough policy evidence |
-| Uranium conversion and enrichment | Refining | Catch Up | Medium | 99 | 76 | 50 | strong | broadly aligned |
-| Nuclear fuel and reactor parts | Components | Preserve | Medium | 45 | 73 | 84 | moderate | broadly aligned |
-| Reactors and steam generators | Assembly | Preserve | Mixed Medium/Low | 45 | 96 | 90 | moderate | broadly aligned |
+| Stack and catalyst recycling | Recovery | Not assessed | – | – | 53 | – | – | not enough policy evidence |
+| Uranium mining | Extraction | Watch | Low | 99 | 44 | 30 | strong | not enough policy evidence |
+| Uranium conversion and enrichment | Refining | Catch Up | Medium | 99 | 64 | 50 | strong | broadly aligned |
+| Nuclear fuel and reactor parts | Components | Preserve | Medium | 45 | 64 | 84 | moderate | broadly aligned |
+| Reactors and steam generators | Assembly | Preserve | Mixed Medium/Low | 45 | 75 | 90 | moderate | broadly aligned |
 | Nuclear power | Deployment | Watch | Low | 60 | – | – | strong | too much intervention |
-| Spent-fuel reprocessing | Recovery | Not assessed | – | – | 76 | – | – | not enough policy evidence |
-| Oil production | Extraction | Watch | Low | 47 | 29 | 83 | strong | broadly aligned |
-| Oil refining | Refining | Watch | Low | 0 | 56 | 86 | strong | broadly aligned |
-| Drilling and pump components | Components | Watch | Low | 5 | 42 | 71 | moderate | broadly aligned |
-| Drilling rigs, tankers and oil equipment | Assembly | Preserve | Mixed Medium/Low | 11 | 65 | 81 | moderate | mixed signals |
+| Spent-fuel reprocessing | Recovery | Not assessed | – | – | 64 | – | – | not enough policy evidence |
+| Oil production | Extraction | Watch | Low | 47 | 38 | 83 | strong | broadly aligned |
+| Oil refining | Refining | Watch | Low | 0 | 57 | 86 | strong | broadly aligned |
+| Drilling and pump components | Components | Watch | Low | 5 | 48 | 71 | moderate | broadly aligned |
+| Drilling rigs, tankers and oil equipment | Assembly | Preserve | Mixed Medium/Low | 11 | 62 | 81 | moderate | mixed signals |
 | Oil use | Deployment | Watch | Low | 44 | – | – | strong | too much intervention |
-| Waste-oil recovery | Recovery | Partner | Medium | 89 | 18 | – | – | broadly aligned |
-| PV mineral mining | Extraction | Watch | Low | 88 | 29 | 8 | strong | too much intervention |
+| Waste-oil recovery | Recovery | Partner | Medium | 89 | 31 | – | – | broadly aligned |
+| PV mineral mining | Extraction | Watch | Low | 88 | 38 | 8 | strong | too much intervention |
 | Polysilicon refining | Refining | Watch | Mixed Medium/Low | 72 | 56 | 67 | strong | too much intervention |
 | Wafers and PV cells | Components | Watch | Mixed Medium/Low | 21 | 59 | 91 | moderate | too much intervention |
-| PV modules and inverters | Assembly | Preserve | Mixed Medium/Low | 17 | 81 | 96 | moderate | mixed signals |
+| PV modules and inverters | Assembly | Preserve | Mixed Medium/Low | 17 | 65 | 96 | moderate | mixed signals |
 | Solar power | Deployment | Watch | Low | 47 | – | – | strong | too much intervention |
-| PV module recycling | Recovery | Not assessed | – | – | 44 | – | – | not enough policy evidence |
-| Wind mineral mining | Extraction | Not assessed | – | – | 45 | 88 | strong | not enough policy evidence |
-| Rare-earth and wind materials refining | Refining | Partner | Medium | 94 | 58 | 50 | strong | wrong tool for the problem |
-| Blades, towers and nacelle parts | Components | Preserve | Medium | 24 | 89 | 92 | moderate | broadly aligned |
-| Wind turbines | Assembly | Preserve | Mixed Medium/Low | 31 | 89 | 93 | moderate | needs more attention |
+| PV module recycling | Recovery | Not assessed | – | – | 49 | – | – | not enough policy evidence |
+| Wind mineral mining | Extraction | Not assessed | – | – | 50 | 88 | strong | not enough policy evidence |
+| Rare-earth and wind materials refining | Refining | Partner | Medium | 94 | 59 | 50 | strong | wrong tool for the problem |
+| Blades, towers and nacelle parts | Components | Preserve | Medium | 24 | 70 | 92 | moderate | broadly aligned |
+| Wind turbines | Assembly | Preserve | Mixed Medium/Low | 31 | 70 | 93 | moderate | needs more attention |
 | Wind power | Deployment | Watch | Low | 37 | – | – | strong | broadly aligned |
-| Wind-turbine recycling | Recovery | Not assessed | – | – | 32 | – | – | not enough policy evidence |
+| Wind-turbine recycling | Recovery | Not assessed | – | – | 42 | – | – | not enough policy evidence |
 
-Sources: 2, 3, 4, 6, 11, 12, 13, 14.
+Sources: 2, 3, 4, 6, 11, 12, 14, 15.
 
 **Named layers.**
 
 | Layer | Step | Choice | Fence |
 |---|---|---|---|
-| Anode materials (natural and synthetic graphite) | battery materials refining | Catch Up | Medium |
+| Anode materials (natural and synthetic graphite) | battery materials refining | Secure | High |
 | Cathode active materials and precursors | battery materials refining | Catch Up | Medium |
-| Battery-grade lithium hydroxide and carbonate | battery materials refining | Catch Up | Medium |
+| Battery-grade lithium hydroxide and carbonate | battery materials refining | Secure | High |
 | Battery cells (LFP and NMC) | battery cells and packs | Preserve | Medium |
 | Communications gateway and cloud fleet management | battery cells and packs | Secure | High |
 | Battery-management firmware, energy-management software and remote updates | battery cells and packs | Secure | High |
@@ -376,6 +409,7 @@ Sources: 3, 4.
 | Step | Choice | Trusted partners | Allied supply | Evidence |
 |---|---|---|---|---|
 | Battery mineral mining | Partner | Australia and Canada | Allied supply covers the need | moderate |
+| Battery materials refining | Secure | South Korea, Finland and Japan | Allied supply covers the need | moderate |
 | EV mineral mining | Partner | Australia and Canada | Allied supply covers the need | moderate |
 | Rare-earth and battery-metal refining | Secure | Japan and Australia | Allied supply covers the need | moderate |
 | Waste-oil recovery | Partner | No credible allied solution yet | – | none |
@@ -404,7 +438,7 @@ Sources: 1.
 
 | Item | Value |
 |---|---|
-| Data release | 26 November 2026 |
+| Data release | 2 December 2026 |
 | Steps with a choice | 48 |
 | Steps not assessed | 18 |
 | Named layers with a choice | 34 |

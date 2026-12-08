@@ -54,6 +54,7 @@ abs_path <- function(p) normalizePath(if (grepl("^([A-Za-z]:)?[/\\]", p)) p else
 for (f in c("R/dashboard/country/country_util.R", "R/dashboard/country/country_check.R", "R/dashboard/country/country_memo.R", "R/dashboard/country/country_memo_lint.R",
             "R/strategic_position/pathway.R", "R/dashboard/country/country_devpart.R",
             "R/dashboard/country/country_brief.R", "R/dashboard/country/country_brief_objects.R", "R/dashboard/country/country_brief_dev.R",
+            "R/dashboard/country/country_brief_policy.R",
             "R/dashboard/country/country_brief_doc.R", "R/dashboard/country/country_brief_charts.R",
             "scripts/utils/country_memos.R")) source(file.path(repo_root, f))
 
@@ -100,7 +101,51 @@ if (is.null(entry$devpart) || !file.exists(file.path(out_dir, entry$devpart))) s
 dev <- read_json(file.path(out_dir, entry$devpart))
 # the trusted network (the one allied set): the coalition tiers plus the economies treated as allied
 treat_as_allied <- as.character(unlist(yaml::read_yaml(file.path(repo_root, "config", "aib_strategic_layer.yml"))$allied$treat_as_allied))
-facts <- country_brief_facts(core, detail, aib, managed, iso3, cfg, brief_as_of_label, editions, am$created, ppd, dcfg, dev, treat_as_allied)
+# the policy-strength module (2026-12-08): the Explorer's country slice (scripts/46), the set's records and the
+# policy module's goal lenses; and, where given, the federal spending tracker's outputs (scripts/47-49, the US
+# only): --spending-dir or OPSI_FS_OUT_DIR, holding file_b_lines.csv and tax_expenditures.csv
+pol_in <- NULL
+ps_dir <- abs_path(arg_value("--policy-dir", "dashboard/public/data/policy-strength/explorer"))
+ps_ix_p <- file.path(ps_dir, "index.json")
+if (file.exists(ps_ix_p)) {
+  ps_ix <- read_json(ps_ix_p)
+  if (!is.null(ps_ix$countries[[iso3]])) {
+    slice <- read_json(file.path(ps_dir, ps_ix$countries[[iso3]]))
+    means <- vapply(names(ps_ix$countries), function(k) as.numeric(read_json(file.path(ps_dir, ps_ix$countries[[k]]))$mean_strength %||% NA), 0)
+    rec_p <- file.path(repo_root, "data", "reference", "industrial_policy", slice$set, "records.yml")
+    records <- if (file.exists(rec_p)) yaml::read_yaml(rec_p)$records else list()
+    lenses <- yaml::read_yaml(file.path(repo_root, "config", "policy_module", "goal_lenses.yml"))
+    pol_in <- list(slice = slice, means = means, records = records, lenses = lenses)
+    editions$ips_edition <- sprintf("methodology %s; records screened from the %s", slice$methodology_version, slice$nipo_extract)
+  }
+}
+fs_dir <- arg_value("--spending-dir", Sys.getenv("OPSI_FS_OUT_DIR", ""))
+if (!is.null(pol_in) && iso3 == "USA" && nzchar(fs_dir) && file.exists(file.path(fs_dir, "file_b_lines.csv"))) {
+  step("reading the federal spending tracker (", fs_dir, ")")
+  hdr <- names(utils::read.csv(file.path(fs_dir, "file_b_lines.csv"), nrows = 1, check.names = FALSE))
+  keep <- c("fiscal_year", "federal_account_symbol", "counts_as_support", "scope", "tech", "stage", "obligations")
+  b <- utils::read.csv(file.path(fs_dir, "file_b_lines.csv"), stringsAsFactors = FALSE, check.names = FALSE,
+                       colClasses = ifelse(hdr %in% keep, "character", "NULL"))
+  # support lines only, Treasury accounts left out (their credits are counted as tax expenditures), as scripts/53
+  b <- b[toupper(b$counts_as_support) == "TRUE" & !startsWith(b$federal_account_symbol, "020-") & b$scope == "in", , drop = FALSE]
+  te <- utils::read.csv(file.path(fs_dir, "tax_expenditures.csv"), stringsAsFactors = FALSE)
+  te <- te[te$scope == "in", , drop = FALSE]
+  te1 <- te[as.character(te$first_year) == "TRUE", , drop = FALSE]
+  spend <- rbind(data.frame(year = as.integer(b$fiscal_year), tech = b$tech, stage = b$stage, kind = "spend", usd = as.numeric(b$obligations)),
+                 data.frame(year = as.integer(te1$fiscal_year), tech = te1$tech, stage = te1$stage, kind = "tax", usd = as.numeric(te1$amount)))
+  spend <- spend[!is.na(spend$usd) & !is.na(spend$year), , drop = FALSE]
+  w <- cfg$policy_module$spend_windows %||% list(early = c(2018L, 2021L), late = c(2022L, 2025L))
+  spend <- spend[spend$year >= w$early[1] & spend$year <= w$late[2], , drop = FALSE]
+  ed <- sort(unique(te$edition))
+  latest <- ed[length(ed)]
+  tl <- te[te$edition == latest, , drop = FALSE]
+  te_proj <- stats::aggregate(usd ~ year, data.frame(year = as.integer(tl$fiscal_year), usd = as.numeric(tl$amount)), sum)
+  pol_in$spend <- spend
+  pol_in$te_proj <- te_proj
+  editions$spend_edition <- sprintf("obligations, fiscal years %d-%d", min(spend$year[spend$kind == "spend"]), max(spend$year[spend$kind == "spend"]))
+  editions$te_edition <- sprintf("%s to %s editions (first-year estimates; projections from the %s edition)", ed[1], latest, latest)
+}
+facts <- country_brief_facts(core, detail, aib, managed, iso3, cfg, brief_as_of_label, editions, am$created, ppd, dcfg, dev, treat_as_allied, pol_in)
 facts_txt <- as.character(country_json(facts))
 facts_sha <- country_sha256(facts_txt)
 country_memo_write_text(as.character(country_json(facts, pretty = TRUE)), file.path(dir_c, "brief.facts.json"))
@@ -119,7 +164,7 @@ fill$development_title <- country_fill(cfg$brief$development_titles[[dev$perspec
 src <- country_memo_read_text(src_path)
 src_sha <- country_sha256(src)
 cd <- country_brief_chart_data(core, detail, iso3, aib, managed, cfg, dcfg)
-gen <- c(country_brief_generated_tables(facts, cd, cfg), country_brief_dev_tables(facts, dev, cfg, country_brief_name_fn(core)))
+gen <- c(country_brief_generated_tables(facts, cd, cfg), country_brief_dev_tables(facts, dev, cfg, country_brief_name_fn(core)), country_brief_policy_tables(facts))
 parsed <- country_brief_expand_tables(country_brief_parse(src, cfg, fill), gen)
 res <- country_brief_resolve(parsed, facts)
 sents <- country_brief_sentences(res)
@@ -239,6 +284,7 @@ pt <- jsonlite::fromJSON(pt_path)
 norm <- function(x) gsub("[[:space:]]+", " ", gsub("­", "", x))
 text <- norm(pt$text)
 pg <- unlist(cfg$brief$pdf_pages %||% list(4, 14))
+if (!is.null(facts$pol)) pg[2] <- pg[2] + (cfg$brief$policy_module$extra_pages %||% 0)
 chk(sprintf("PDF: %d pages (%d-%d: about 8-9 of main text, then the appendix)", pt$pages, pg[1], pg[2]), pt$pages >= pg[1] && pt$pages <= pg[2], NA)
 chk("PDF: contains the title and the label", grepl(norm(doc$title), text, fixed = TRUE) && grepl(norm(doc$label), text, fixed = TRUE))
 squash <- gsub(" ", "", text, fixed = TRUE)

@@ -1,24 +1,24 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "USA",
-  "src_sha256": "1321b8435ef6026aca596c8c95494b45789d9b1160ea1d5dfb8ac3c9efe9f031",
-  "facts_sha256": "963048361cd01d58d4a8d59fef98095e622207f679144b4c56e75106a04547f6",
-  "claims_sha256": "0ba6869be9dfc5416344a03a2dc18f99e0922b5a72b91c614abc3d7735d8a0fc",
-  "words": 2630,
-  "words_tables": 1841,
+  "src_sha256": "d24bff6735fd4fd0f51a90afee6946cfdfa3f6ba03b85632f39557166e95029b",
+  "facts_sha256": "027a3670abb6a34d42653fb3122741986e6f7f0e0d0a1e94f168dc49de504fe4",
+  "claims_sha256": "30d71b809ad2bbfd039b556d95e5c34c394d8d1917ad3aec5644dde5d932bcb8",
+  "words": 3034,
+  "words_tables": 2034,
   "words_sections": {
-    "1": 432,
-    "2": 651,
+    "1": 449,
+    "2": 658,
     "3": 346,
     "4": 403,
     "5": 150,
-    "6": 195,
-    "7": 453
+    "6": 548,
+    "7": 480
   },
-  "n_claims": 1105,
-  "n_sentences": 1226,
+  "n_claims": 1216,
+  "n_sentences": 1304,
   "n_errors": 0,
-  "n_warnings": 5,
+  "n_warnings": 3,
   "items": [
     {
       "id": "l1",
@@ -40,25 +40,9 @@
       "id": "l3",
       "severity": "warning",
       "check": "number_word",
-      "detail": "'third' outside a token: \"Second, protection sits in the top third of the country's steps for wafers and PV cells (6\"",
-      "section": 6,
-      "sentence_id": "s6.34"
-    },
-    {
-      "id": "l4",
-      "severity": "warning",
-      "check": "number_word",
       "detail": "'six' outside a token: \"Each technology is split into six supply-chain stages, and each step gets a strategic choi\"",
       "section": 0,
-      "sentence_id": "a.3"
-    },
-    {
-      "id": "l5",
-      "severity": "warning",
-      "check": "words",
-      "detail": "main text 2630 words (aim 1800-2600)",
-      "section": null,
-      "sentence_id": null
+      "sentence_id": "a.4"
     }
   ]
 }
