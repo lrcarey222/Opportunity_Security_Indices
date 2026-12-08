@@ -1,9 +1,9 @@
-# Japan inputs: 11 headline technologies x six stages (methodology 0.9.0; analyst-reviewed 2026-12-08, awaiting NEIS)
+# Japan inputs: 11 headline technologies x six stages (methodology 0.9.0; reviewed 2026-12-08)
 
-**Review status (2026-12-08): analyst-reviewed, awaiting NEIS.** The first sets taken beyond the US pilot. Every "verify"
+**Review status (2026-12-08): reviewed.** The first sets taken beyond the US pilot. Every "verify"
 fact was checked against sources (`fact_checks.csv`: claim, verdict, source and date per row; no "verify" flags remain),
 the subsidy-value ledger was crosswalked against the records, and every maturity, competitive-position and demand-base
-call was reviewed. Proposed changes are applied and listed for NEIS sign-off in
+call was reviewed. NEIS answered the resulting decisions the same day; answers and their effects are in
 `docs/industrial_policy_strength_decision_sheet_jpn_kor.md` (cells overridden there carry `position_source = analyst` and the
 item number in `context_note`).
 

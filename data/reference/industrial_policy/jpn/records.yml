@@ -40,7 +40,7 @@ records:
       implementation_capacity: {value: strong, confidence: medium, source: analyst}
       conditionality: {value: performance_linked, confidence: medium, source: "ESPA 2022", evidence: "Approved supply-assurance plans with production and supply commitments."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-BATTERY-PRODUCTION-BASE-FY2021
     country: JPN
@@ -69,7 +69,7 @@ records:
       owner: {value: "METI", confidence: high, source: "METI FY2021 supplementary budget"}
       duration_years: {value: 3, confidence: low, source: analyst, evidence: "One supplementary-budget fund disbursed over the projects' build-out; succeeded by the Economic Security Promotion Act rounds."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
     analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub jpn_subsidies, 23 award rows; per-firm amounts unpublished, so the JPY 100bn is split evenly there). Precedes JPN-ECONSEC-BATTERY; no NIPO or PAMS entry."
 
   - policy_id: JPN-ECONSEC-MINERALS
@@ -100,7 +100,7 @@ records:
       owner: {value: "METI / JOGMEC", confidence: high, source: "ESPA 2022"}
       conditionality: {value: performance_linked, confidence: low, source: "ESPA 2022"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-JOGMEC-MINERALS
     pams_ids: [10140, 5734]
@@ -130,7 +130,7 @@ records:
       additionality: {value: catalytic, confidence: low, source: analyst, evidence: "Takes risk shares trading houses would not hold alone."}
       durability: {value: stable, confidence: high, source: "JOGMEC Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-RARE-METAL-STOCKPILE
     country: JPN
@@ -155,7 +155,7 @@ records:
       owner: {value: "JOGMEC", confidence: high, source: "JOGMEC Act"}
       durability: {value: stable, confidence: high, source: "JOGMEC Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-ADCVD-EMD
     country: JPN
@@ -178,7 +178,7 @@ records:
       owner: {value: "MOF / METI", confidence: high, source: "GTA NIPO"}
       exit_logic: {value: sunset_or_review, confidence: high, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-GI-AUTO
     pams_ids: [9539]
@@ -206,7 +206,7 @@ records:
       conditionality: {value: performance_linked, confidence: high, source: "GI Fund", evidence: "Stage gates with CEO commitments; projects can be halted and funds partly repaid, plus achievement-linked incentive payments."}
       monitoring: {value: metrics_review_adjust, confidence: medium, source: "GI Fund"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-STRATEGIC-PRODUCTION-TAX
     country: JPN
@@ -233,7 +233,7 @@ records:
       conditionality: {value: eligibility_only, confidence: medium, source: "FY2024 tax reform", evidence: "Business-adaptation plan approval; credit capped at 40% of corporate tax (20% for chips), with carryforward."}
       exit_logic: {value: scheduled_taper, confidence: medium, source: "FY2024 tax reform"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-CEV-SUBSIDY
     country: JPN
@@ -258,7 +258,7 @@ records:
       conditionality: {value: performance_linked, confidence: medium, source: "METI CEV", evidence: "Amount scored (200 points) on vehicle performance and the maker's charging, after-sales and supply-chain commitments."}
       durability: {value: cliff_risk, confidence: low, source: analyst}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-EV-CHARGING
     pams_ids: [11137, 1831]
@@ -280,7 +280,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "IEA PAMS 11137"}
       owner: {value: "METI", confidence: high, source: "IEA PAMS 11137"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-ECO-CAR-TAX
     pams_ids: [1286, 6586]
@@ -304,7 +304,7 @@ records:
       owner: {value: "MOF / MLIT", confidence: high, source: "IEA PAMS 1286"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "IEA PAMS 1286"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-BATTERY-COLLECTION
     country: JPN
@@ -326,7 +326,7 @@ records:
       coverage_band: {value: majority, confidence: low, source: analyst}
       owner: {value: "METI / MOE", confidence: high, source: "Resources Utilization Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Solar, Wind, Grid ---------------------------------------------------------------------------------------------
 
@@ -356,7 +356,7 @@ records:
       conditionality: {value: performance_linked, confidence: high, source: "GI Fund"}
       monitoring: {value: metrics_review_adjust, confidence: medium, source: "GI Fund"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-GX-RE-SUPPLY-CHAIN
     pams_ids: [9522]
@@ -383,7 +383,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "IEA PAMS 9522"}
       owner: {value: "METI", confidence: high, source: "IEA PAMS 9522"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-FIT-FIP
     pams_ids: [2996, 6550]
@@ -414,7 +414,7 @@ records:
       monitoring: {value: metrics_review_adjust, confidence: medium, source: "IEA PAMS 6550"}
       durability: {value: stable, confidence: medium, source: analyst}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-OFFSHORE-WIND-ACT
     pams_ids: [4056]
@@ -439,7 +439,7 @@ records:
       owner: {value: "METI / MLIT", confidence: high, source: "IEA PAMS 4056"}
       implementation_capacity: {value: thin, confidence: medium, source: analyst, evidence: "Round 1 winner (Mitsubishi) quit all three sites (1.7 GW) in Aug 2025 on cost; auction rules revised."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-GI-OFFSHORE-WIND
     pams_ids: [9531]
@@ -467,7 +467,7 @@ records:
       conditionality: {value: performance_linked, confidence: high, source: "GI Fund"}
       monitoring: {value: metrics_review_adjust, confidence: medium, source: "GI Fund"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-OCCTO-MASTER-PLAN
     country: JPN
@@ -492,7 +492,7 @@ records:
       owner: {value: "OCCTO / METI", confidence: high, source: OCCTO}
       implementation_capacity: {value: adequate, confidence: low, source: analyst}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-LTDA
     pams_ids: [11672, 11855]
@@ -524,7 +524,7 @@ records:
       implementation_capacity: {value: strong, confidence: low, source: analyst}
       conditionality: {value: performance_linked, confidence: medium, source: OCCTO, evidence: "Availability obligations with penalties."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Nuclear -------------------------------------------------------------------------------------------------------
 
@@ -551,7 +551,7 @@ records:
       owner: {value: "METI; Nuclear Regulation Authority", confidence: high, source: "IEA PAMS 9536"}
       implementation_capacity: {value: thin, confidence: medium, source: analyst, evidence: "Restarts depend on prefectural consent and NRA review; 15 of 33 operable units restarted (KK-6 in 2026)."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-NEXTGEN-REACTOR-RDD
     country: JPN
@@ -572,7 +572,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "GX Basic Policy 2023"}
       owner: {value: "METI / MEXT / JAEA", confidence: high, source: "GX Basic Policy 2023"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-NUCLEAR-FUEL
     country: JPN
@@ -596,7 +596,7 @@ records:
       coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
       owner: {value: "METI", confidence: high, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-REPROCESSING-FUND
     country: JPN
@@ -618,7 +618,7 @@ records:
       owner: {value: "NuRO / METI", confidence: high, source: "Reprocessing Implementation Act 2016"}
       implementation_capacity: {value: thin, confidence: medium, source: analyst, evidence: "Rokkasho completion postponed 27 times; now targeted for FY2026."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-NUMO-DISPOSAL
     country: JPN
@@ -639,7 +639,7 @@ records:
       owner: {value: "NUMO / METI", confidence: high, source: "Final Disposal Act 2000"}
       implementation_capacity: {value: thin, confidence: medium, source: analyst, evidence: "25 years without a site past the literature survey."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Gas, oil, coal ------------------------------------------------------------------------------------------------
 
@@ -668,7 +668,7 @@ records:
       implementation_capacity: {value: strong, confidence: medium, source: analyst}
       durability: {value: stable, confidence: high, source: "JOGMEC Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-STRATEGIC-BUFFER-LNG
     country: JPN
@@ -693,7 +693,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "GTA NIPO"}
       owner: {value: "METI / JERA", confidence: high, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-OIL-STOCKPILE
     pams_ids: [10638]
@@ -720,7 +720,7 @@ records:
       implementation_capacity: {value: strong, confidence: medium, source: analyst}
       durability: {value: stable, confidence: high, source: "Oil Stockpiling Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-JBIC-NEXI-ENERGY-EXPORTS
     country: JPN
@@ -743,7 +743,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "GTA NIPO"}
       owner: {value: "NEXI; JBIC", confidence: high, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-COAL-EFFICIENCY-STANDARD
     country: JPN
@@ -765,7 +765,7 @@ records:
       coverage_band: {value: market_wide, confidence: high, source: "Energy Conservation Act"}
       owner: {value: "METI", confidence: high, source: "Energy Conservation Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-GX-ETS
     country: JPN
@@ -792,7 +792,7 @@ records:
     spillovers:
       - {tech: Coal, stage: Deployment, direction: negative, mechanism: "Carbon cost on coal generation from FY2026 and a levy from FY2028.", source: "GX Promotion Act 2023"}
       - {tech: Gas, stage: Deployment, direction: negative, mechanism: "Carbon cost on gas generation.", source: "GX Promotion Act 2023"}
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Geothermal, Green Hydrogen ------------------------------------------------------------------------------------
 
@@ -817,7 +817,7 @@ records:
       owner: {value: "JOGMEC / MOE", confidence: high, source: "JOGMEC Act"}
       implementation_capacity: {value: adequate, confidence: low, source: analyst}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-H2-CFD
     pams_ids: [11428, 11949]
@@ -845,7 +845,7 @@ records:
       owner: {value: "METI / JOGMEC", confidence: high, source: "Hydrogen Society Promotion Act 2024"}
       conditionality: {value: performance_linked, confidence: medium, source: "Hydrogen Society Promotion Act 2024", evidence: "Carbon-intensity threshold and supply plans."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-H2-HUB-INFRA
     pams_ids: [11645]
@@ -867,7 +867,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "IEA PAMS 11645"}
       owner: {value: "METI", confidence: high, source: "IEA PAMS 11645"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-GI-HYDROGEN
     pams_ids: [6390]
@@ -895,7 +895,7 @@ records:
       conditionality: {value: performance_linked, confidence: high, source: "GI Fund"}
       monitoring: {value: metrics_review_adjust, confidence: medium, source: "GI Fund"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Added 2026-11-26 after the competitiveness-gap review (web-checked where noted) ----------------------------------
 
@@ -921,7 +921,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "METI / SII grid storage subsidy", evidence: "37 projects in FY2025."}
       owner: {value: "METI / SII; Tokyo Metropolitan Government", confidence: high, source: "METI / SII grid storage subsidy"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-NUCLEAR-SUPPLY-CHAIN
     country: JPN
@@ -945,7 +945,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "METI nuclear supply chain"}
       owner: {value: "METI / ANRE; JAIF", confidence: high, source: "METI nuclear supply chain"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-NUCLEAR-COST-RECOVERY
     country: JPN
@@ -966,7 +966,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "METI 2025 nuclear cost recovery"}
       owner: {value: "METI", confidence: high, source: "METI 2025 nuclear cost recovery"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-TSO-REVENUE-CAP
     country: JPN
@@ -991,7 +991,7 @@ records:
       owner: {value: "METI / EGC", confidence: high, source: "Electricity Business Act"}
       monitoring: {value: metrics_review_adjust, confidence: low, source: "Electricity Business Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-ESPA-INFRA-SCREENING
     country: JPN
@@ -1013,7 +1013,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "ESPA 2022", evidence: "Designated operators and equipment classes."}
       owner: {value: "Cabinet Office / METI", confidence: high, source: "ESPA 2022"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-PEROVSKITE-DEPLOYMENT
     country: JPN
@@ -1035,7 +1035,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "METI next-generation solar strategy 2024"}
       owner: {value: "METI; Ministry of Environment", confidence: high, source: "METI next-generation solar strategy 2024"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: JPN-OFFSHORE-WIND-INDUSTRY-VISION
     country: JPN
@@ -1057,4 +1057,4 @@ records:
       coverage_band: {value: market_wide, confidence: low, source: "Offshore wind industry vision 2020"}
       owner: {value: "METI / MLIT public-private council", confidence: high, source: "Offshore wind industry vision 2020"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked

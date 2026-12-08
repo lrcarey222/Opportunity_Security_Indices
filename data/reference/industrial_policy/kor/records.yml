@@ -42,7 +42,7 @@ records:
       conditionality: {value: eligibility_only, confidence: high, source: "RSTA art. 24"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "RSTA art. 24"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-NATIONAL-GROWTH-FUND
     country: KOR
@@ -72,7 +72,7 @@ records:
       coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
       owner: {value: "KDB / FSC", confidence: high, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-BATTERY-POLICY-FINANCE
     pams_ids: [10629]
@@ -98,7 +98,7 @@ records:
       coverage_band: {value: majority, confidence: low, source: analyst}
       owner: {value: "MOTIE; KDB; KEXIM; K-Sure", confidence: high, source: "IEA PAMS 10629"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-BATTERY-RDD
     country: KOR
@@ -122,7 +122,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "GTA NIPO"}
       owner: {value: "MOTIE", confidence: high, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-MINERALS-SUPPLY
     pams_ids: [8325, 6692]
@@ -151,7 +151,7 @@ records:
       owner: {value: "KOMIR / MOTIE", confidence: high, source: "IEA PAMS 8325"}
       implementation_capacity: {value: thin, confidence: low, source: analyst}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-EV-PURCHASE-SUBSIDY
     pams_ids: [9309, 4107]
@@ -177,7 +177,7 @@ records:
       conditionality: {value: performance_linked, confidence: medium, source: "IEA PAMS 9309"}
       exit_logic: {value: scheduled_taper, confidence: medium, source: "IEA PAMS 9309", evidence: "Per-vehicle amounts cut each year."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-EV-TAX
     pams_ids: [1957]
@@ -201,7 +201,7 @@ records:
       owner: {value: "MOEF", confidence: high, source: "IEA PAMS 1957"}
       durability: {value: cliff_risk, confidence: medium, source: analyst}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-ECO-VEHICLE-MANDATE
     pams_ids: [6381]
@@ -225,7 +225,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "IEA PAMS 6381"}
       owner: {value: "MOTIE / MOE", confidence: high, source: "IEA PAMS 6381"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-EV-CHARGING
     pams_ids: [1830, 1859]
@@ -247,7 +247,7 @@ records:
       owner: {value: "MOE / MOTIE", confidence: high, source: "IEA PAMS 1830"}
       implementation_capacity: {value: strong, confidence: low, source: analyst, evidence: "One of the densest charger networks per EV."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-BATTERY-RECYCLING
     pams_ids: [10181]
@@ -269,7 +269,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "IEA PAMS 10181"}
       owner: {value: "MOE / MOTIE", confidence: high, source: "IEA PAMS 10181"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-TECH-PROTECTION-ACT
     pams_ids: [9114]
@@ -291,7 +291,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "IEA PAMS 9114"}
       owner: {value: "MOTIE", confidence: high, source: "IEA PAMS 9114"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Power: renewables, storage, grid ------------------------------------------------------------------------------
 
@@ -306,10 +306,7 @@ records:
     instrument_type_raw: "Portfolio standard"
     instrument_archetype: demand_mandate
     stated_objectives: [deployment]
-    mappings:
-      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
-      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
-      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low, note: "Fuel cells earned RECs until moved to the hydrogen bidding market."}
+    mappings: []
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 2742"}
       targeted_constraints: {value: [demand_creation], confidence: high, source: "IEA PAMS 2742"}
@@ -321,7 +318,8 @@ records:
       owner: {value: "MOTIE / KEA", confidence: high, source: "IEA PAMS 2742"}
       monitoring: {value: metrics_review_adjust, confidence: medium, source: "IEA PAMS 2742"}
     spillovers: []
-    record_status: pilot_unreviewed
+    analyst_notes: "Dropped from scoring by NEIS decision D1 (2026-12-08): abolished from 1 January 2027 and replaced by auctions (KOR-WIND-SOLAR-AUCTIONS); kept as a record with no mappings."
+    record_status: source_checked
 
   - policy_id: KOR-WIND-SOLAR-AUCTIONS
     pams_ids: [9112]
@@ -349,7 +347,7 @@ records:
       owner: {value: "MOTIE / KEA", confidence: high, source: "IEA PAMS 9112"}
       implementation_capacity: {value: adequate, confidence: low, source: analyst, evidence: "Offshore rounds mostly oversubscribed (bids 1.2-2x volume) but awards sometimes below volume; permitting and grid delay builds after award."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-OFFSHORE-WIND-ACT
     country: KOR
@@ -373,7 +371,7 @@ records:
       owner: {value: "MOTIE / Prime Minister's committee", confidence: medium, source: "Offshore Wind Special Act 2025"}
       implementation_capacity: {value: thin, confidence: low, source: analyst, evidence: "New (in force 26 Mar 2026); first preliminary zones not yet designated."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-NET-METERING
     pams_ids: [4060]
@@ -394,7 +392,7 @@ records:
       coverage_band: {value: segment, confidence: high, source: "IEA PAMS 4060"}
       owner: {value: "KEPCO / MOTIE", confidence: high, source: "IEA PAMS 4060"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-PUBLIC-BUILDING-RE
     pams_ids: [2933]
@@ -416,7 +414,7 @@ records:
       coverage_band: {value: segment, confidence: high, source: "IEA PAMS 2933"}
       owner: {value: "MOTIE", confidence: high, source: "IEA PAMS 2933"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-RE-CERTIFICATION
     pams_ids: [2612]
@@ -437,7 +435,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "IEA PAMS 2612"}
       owner: {value: "KEA", confidence: high, source: "IEA PAMS 2612"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-BESS-AUCTION
     country: KOR
@@ -458,7 +456,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: KPX}
       owner: {value: "KPX / MOTIE", confidence: high, source: KPX}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-POLICY-BANK-CABLES
     country: KOR
@@ -483,7 +481,7 @@ records:
       coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
       owner: {value: "KDB", confidence: high, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-FUTURE-ENERGY-FUND
     country: KOR
@@ -508,7 +506,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "GTA NIPO"}
       owner: {value: "MOTIE / policy banks", confidence: medium, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Nuclear -------------------------------------------------------------------------------------------------------
 
@@ -538,7 +536,7 @@ records:
       implementation_capacity: {value: strong, confidence: medium, source: analyst, evidence: "On-time, on-budget APR-1400 builds."}
       durability: {value: cliff_risk, confidence: medium, source: analyst}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-NUCLEAR-ECOSYSTEM
     country: KOR
@@ -562,7 +560,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "GTA NIPO"}
       owner: {value: "MOTIE", confidence: high, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-HLW-ACT
     country: KOR
@@ -584,7 +582,7 @@ records:
       owner: {value: "MOTIE", confidence: high, source: "HLW Special Act 2025"}
       implementation_capacity: {value: thin, confidence: low, source: analyst, evidence: "No site yet; on-site storage fills from about 2030 (Hanbit 2030, Hanul 2031, Kori 2032)."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Exports -------------------------------------------------------------------------------------------------------
 
@@ -617,13 +615,13 @@ records:
       implementation_capacity: {value: strong, confidence: medium, source: analyst}
       durability: {value: stable, confidence: medium, source: analyst}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Oil, gas, coal ------------------------------------------------------------------------------------------------
 
   - policy_id: KOR-KNOC-UPSTREAM
     country: KOR
-    policy_name: "State liquidity for KNOC (KDB USD 1.5bn, April 2026; with KEXIM about USD 3bn) framed as crisis liquidity and crude-import payment support"
+    policy_name: "State finance for KNOC (KDB USD 1.5bn, April 2026; with KEXIM about USD 3bn), scored as support for its upstream and supply role"
     source_database: gta_nipo
     source_ids: ["GTA NIPO"]
     nipo_ids: [154577, 154588]
@@ -634,15 +632,16 @@ records:
     stated_objectives: [security]
     financial_value_usd: 1.5e+09
     mappings:
-      - {tech: Oil, stage: Deployment, reach: direct, confidence: medium, note: "Crude-import payments and liquidity for the state oil company (supply security). Two GTA entries (state act 97361, intervention 154588) are the same KDB package; no link to upstream or the East Sea programme found (fact check 2026-12-08)."}
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: medium, note: "Two GTA entries (state act 97361, intervention 154588) are the same KDB package; the 2026 finance is framed as crisis liquidity and crude-import payments, kept on upstream by NEIS decision D2 (2026-12-08)."}
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "GTA NIPO"}
-      targeted_constraints: {value: [external_constraints, import_dependence], confidence: medium, source: "GTA NIPO"}
+      targeted_constraints: {value: [high_capital_cost, external_constraints, import_dependence], confidence: medium, source: "GTA NIPO"}
       legal_form: {value: board_approved_financing, confidence: high, source: "GTA NIPO"}
       coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
       owner: {value: "KDB; KEXIM; KNOC", confidence: high, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-OIL-STOCKPILE
     pams_ids: [10225]
@@ -667,7 +666,7 @@ records:
       owner: {value: "KNOC / MOTIE", confidence: high, source: "IEA PAMS 10225"}
       durability: {value: stable, confidence: high, source: "IEA PAMS 10225"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-KOGAS-LNG
     country: KOR
@@ -692,7 +691,7 @@ records:
       implementation_capacity: {value: strong, confidence: low, source: analyst}
       durability: {value: stable, confidence: high, source: "Urban Gas Business Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-FUEL-EXPORT-RESTRICTIONS
     country: KOR
@@ -711,7 +710,7 @@ records:
     spillovers:
       - {tech: Oil, stage: Refining, direction: negative, mechanism: "Caps monthly gasoline, diesel and kerosene exports at 100% of the same month of 2025 from 13 Mar 2026 (diesel 110% from Nov 2026); no end date.", source: "GTA NIPO"}
     analyst_notes: "Recorded for context only: a restriction on the cell's exports is not coverage of any of its constraints."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-COAL-PHASEDOWN
     pams_ids: [6099]
@@ -733,7 +732,7 @@ records:
       coverage_band: {value: market_wide, confidence: high, source: "IEA PAMS 6099"}
       owner: {value: "MOTIE / MOE", confidence: high, source: "IEA PAMS 6099"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-MINE-REHAB
     pams_ids: [8312]
@@ -755,7 +754,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "IEA PAMS 8312"}
       owner: {value: "KOMIR / MOTIE", confidence: high, source: "IEA PAMS 8312"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-K-ETS
     country: KOR
@@ -779,7 +778,7 @@ records:
       owner: {value: "MOE", confidence: high, source: "ETS Act 2012"}
     spillovers:
       - {tech: Coal, stage: Deployment, direction: negative, mechanism: "Carbon cost on coal generation.", source: "ETS Act 2012"}
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Green Hydrogen ------------------------------------------------------------------------------------------------
 
@@ -808,7 +807,7 @@ records:
       implementation_capacity: {value: thin, confidence: low, source: analyst, evidence: "Round 1 undersubscribed: 6,172 GWh bid and 750 GWh awarded against 6,500 GWh offered."}
       conditionality: {value: performance_linked, confidence: medium, source: "IEA PAMS 11656", evidence: "Emissions-intensity tiers under the certification scheme."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-H2-HUBS
     pams_ids: [11862, 9350, 7148]
@@ -829,7 +828,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "IEA PAMS 11862"}
       owner: {value: "MOTIE / MOLIT", confidence: high, source: "IEA PAMS 11862"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Added 2026-11-26 after the competitiveness-gap review (web-checked) -----------------------------------------------
 
@@ -862,7 +861,7 @@ records:
       owner: {value: "KEXIM / MOEF", confidence: high, source: "Supply Chain Stabilization Support Act"}
       conditionality: {value: performance_linked, confidence: low, source: "Supply Chain Stabilization Support Act", evidence: "Better terms tied to domestic sourcing of core materials."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-STRATEGIC-INDUSTRY-ACT
     country: KOR
@@ -888,7 +887,7 @@ records:
       coverage_band: {value: majority, confidence: medium, source: analyst, evidence: "Industry planned KRW 30tn of investment in the complexes by 2030."}
       owner: {value: "MOTIE and local governments", confidence: high, source: "National Advanced Strategic Industry Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-DOMESTIC-PRODUCTION-TAX-CREDIT
     country: KOR
@@ -917,7 +916,7 @@ records:
       owner: {value: "MOEF", confidence: high, source: "2026 tax reform proposal"}
     spillovers: []
     analyst_notes: "Scored as an announcement (capped at 40) until enacted; rescore when the enforcement decree is out."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-POWER-GRID-SPECIAL-ACT
     country: KOR
@@ -944,4 +943,4 @@ records:
       owner: {value: "MOTIE / KEPCO / national grid committee", confidence: high, source: "Power Grid Expansion Special Act 2025"}
       implementation_capacity: {value: thin, confidence: medium, source: "FN News / Newsis 2026-11-16", evidence: "Resident opposition still the main cause of line delays; most KEPCO mega-projects not yet designated under the Act (Oct 2026)."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked

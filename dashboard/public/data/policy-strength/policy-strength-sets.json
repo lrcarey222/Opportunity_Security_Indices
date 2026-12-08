@@ -30,8 +30,8 @@
       "file": "policy-strength-kor.json",
       "records": 37,
       "cells": 66,
-      "mean_strength": 13.4,
-      "mean_intensity": 26.5,
+      "mean_strength": 13.5,
+      "mean_intensity": 26.1,
       "methodology_version": "0.9.0"
     },
     {

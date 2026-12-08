@@ -1,4 +1,4 @@
-# Industrial Policy Strength: Japan and Korea decisions for NEIS (methodology 0.9.0, 2026-12-08)
+# Industrial Policy Strength: Japan and Korea decisions for NEIS (methodology 0.9.0, 2026-12-08; answered the same day)
 
 Japan and Korea are the first sets taken beyond the US pilot: every "verify" fact checked against sources, the subsidy-value
 ledger crosswalked against the records, and every maturity, competitive-position and demand-base call reviewed. The
@@ -70,3 +70,21 @@ confirmations rest on reputable press because METI and MOTIE pages refused autom
   (Korea's legacy feed-in tariff is a closed scheme and stays out).
 - Korea's EV consumption-tax relief ends 31 Dec 2026 unless the proposed extension to 2028 passes; reversal risk unchanged until it does.
 - Japan's maturity calls for minerals, oil, gas and coal (overseas equity called mature) and Korea's demand-base calls were reviewed and kept.
+
+## NEIS answers (2026-12-08), applied
+
+| Item | Answer | Applied |
+|---|---|---|
+| A1, B1-B10 | Accept | Positions kept as analyst calls; `context_note` now reads "Position accepted by NEIS 2026-12-08 (item)" |
+| B11 | Alternative | KOR Geothermal Components and Assembly back to the derived call (lagging) |
+| C1, C3, C4 | Accept | Noted in `context_note` |
+| C2 | Alternative | JPN and KOR Wind \| Deployment judged on all wind: maturity FOAK -> scale-up, rationale rewritten |
+| D1 | Alternative | KOR-RPS dropped from scoring now (kept as a record with no mappings) |
+| D2 | Alternative | KOR-KNOC keeps its Oil and Gas Extraction mappings; the corrected facts stay in the name and note |
+| D3-D6 | Accept | As proposed |
+
+Scores after the answers (against the published 0.9.0 run): clean-technology mean strength Japan 17.5 -> 18.0, Korea
+17.1 -> 16.4. Dropping the RPS moves Korea Wind Deployment 45.9 -> 37.0, Solar Deployment 23.3 -> 22.0 and Green Hydrogen
+Deployment 45.4 -> 36.3; Oil and Gas Extraction return to 12.1 and 23.0. Japan Wind Deployment is unchanged by the
+all-wind basis. Korea's cells classed needed but missing: 11 -> 8. Records in both sets now carry
+`record_status: source_checked`.
