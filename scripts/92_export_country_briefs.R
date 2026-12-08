@@ -103,7 +103,8 @@ dev <- read_json(file.path(out_dir, entry$devpart))
 treat_as_allied <- as.character(unlist(yaml::read_yaml(file.path(repo_root, "config", "aib_strategic_layer.yml"))$allied$treat_as_allied))
 # the policy-strength module (2026-12-08): the Explorer's country slice (scripts/46), the set's records and the
 # policy module's goal lenses; and, where given, the federal spending tracker's outputs (scripts/47-49, the US
-# only): --spending-dir or OPSI_FS_OUT_DIR, holding file_b_lines.csv and tax_expenditures.csv
+# only): --spending-dir or OPSI_FS_OUT_DIR, holding file_b_lines.csv and tax_expenditures.csv (or their .csv.gz);
+# by default the versioned snapshot in outputs/federal_spending (gzipped, see its README)
 pol_in <- NULL
 ps_dir <- abs_path(arg_value("--policy-dir", "dashboard/public/data/policy-strength/explorer"))
 ps_ix_p <- file.path(ps_dir, "index.json")
@@ -119,16 +120,22 @@ if (file.exists(ps_ix_p)) {
     editions$ips_edition <- sprintf("methodology %s; records screened from the %s", slice$methodology_version, slice$nipo_extract)
   }
 }
-fs_dir <- arg_value("--spending-dir", Sys.getenv("OPSI_FS_OUT_DIR", ""))
-if (!is.null(pol_in) && iso3 == "USA" && nzchar(fs_dir) && file.exists(file.path(fs_dir, "file_b_lines.csv"))) {
+fs_dir <- arg_value("--spending-dir", Sys.getenv("OPSI_FS_OUT_DIR", file.path(repo_root, "outputs", "federal_spending")))
+# a tracker file as built (.csv) or as versioned (.csv.gz; read.csv reads gzip transparently); "" when absent
+fs_file <- function(name) {
+  p <- file.path(fs_dir, c(name, paste0(name, ".gz")))
+  p <- p[file.exists(p)]
+  if (length(p)) p[1] else ""
+}
+if (!is.null(pol_in) && iso3 == "USA" && nzchar(fs_dir) && nzchar(fs_file("file_b_lines.csv")) && nzchar(fs_file("tax_expenditures.csv"))) {
   step("reading the federal spending tracker (", fs_dir, ")")
-  hdr <- names(utils::read.csv(file.path(fs_dir, "file_b_lines.csv"), nrows = 1, check.names = FALSE))
+  hdr <- names(utils::read.csv(fs_file("file_b_lines.csv"), nrows = 1, check.names = FALSE))
   keep <- c("fiscal_year", "federal_account_symbol", "counts_as_support", "scope", "tech", "stage", "obligations")
-  b <- utils::read.csv(file.path(fs_dir, "file_b_lines.csv"), stringsAsFactors = FALSE, check.names = FALSE,
+  b <- utils::read.csv(fs_file("file_b_lines.csv"), stringsAsFactors = FALSE, check.names = FALSE,
                        colClasses = ifelse(hdr %in% keep, "character", "NULL"))
   # support lines only, Treasury accounts left out (their credits are counted as tax expenditures), as scripts/53
   b <- b[toupper(b$counts_as_support) == "TRUE" & !startsWith(b$federal_account_symbol, "020-") & b$scope == "in", , drop = FALSE]
-  te <- utils::read.csv(file.path(fs_dir, "tax_expenditures.csv"), stringsAsFactors = FALSE)
+  te <- utils::read.csv(fs_file("tax_expenditures.csv"), stringsAsFactors = FALSE)
   te <- te[te$scope == "in", , drop = FALSE]
   te1 <- te[as.character(te$first_year) == "TRUE", , drop = FALSE]
   spend <- rbind(data.frame(year = as.integer(b$fiscal_year), tech = b$tech, stage = b$stage, kind = "spend", usd = as.numeric(b$obligations)),
