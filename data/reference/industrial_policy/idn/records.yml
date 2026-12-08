@@ -3,7 +3,7 @@
 # Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
 # GTA NIPO and IEA PAMS entries folded in (idn/nipo_screen.csv and idn/pams_screen.csv record every candidate as
 # folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
-# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+# evidence were source-checked on 2026-12-08 (fact_checks.csv in this folder). Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
 
 records:
 
@@ -34,7 +34,7 @@ records:
       owner: {value: "MEMR / Ministry of Trade", confidence: high, source: "Mining Law 3/2020"}
     spillovers: []
     analyst_notes: "Built the world's largest nickel refining base, mostly Chinese-owned."
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: IDN-SMELTER-TAX-HOLIDAY
     country: IDN
     policy_name: "Tax holidays (up to 20 years) and industrial-park incentives for nickel smelters and battery materials (pioneer industry, PMK 130/2020)"
@@ -56,7 +56,7 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "PMK 130/2020"}
       owner: {value: "Ministry of Finance / BKPM", confidence: high, source: "PMK 130/2020"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: IDN-BATTERY-CORP
     country: IDN
     policy_name: "Indonesia Battery Corporation (state holding of MIND ID, Pertamina, PLN and Antam) and Danantara joint ventures for cells and precursors"
@@ -78,7 +78,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "IBC"}
       owner: {value: "Ministry of SOEs / Danantara", confidence: high, source: "IBC"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: IDN-EV-PROGRAMME
     country: IDN
     policy_name: "EV acceleration (Perpres 55/2019 and 79/2023): local-content (TKDN) path to 40-60%, VAT borne by government for qualifying EVs, duty-free CBU imports for investors committing to local production"
@@ -103,7 +103,7 @@ records:
       owner: {value: "Ministry of Industry / Ministry of Finance", confidence: high, source: "Perpres 55/2019; 79/2023"}
       conditionality: {value: performance_linked, confidence: medium, source: "Perpres 55/2019; 79/2023", evidence: "Import incentive repaid if local production commitments are missed."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: IDN-EV-CHARGING
     pams_ids: [6396, 10543]
     country: IDN
@@ -123,7 +123,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "MEMR Regulation 13/2020"}
       owner: {value: "MEMR / PLN", confidence: high, source: "MEMR Regulation 13/2020"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: IDN-TKDN-POWER
     pams_ids: [9388]
     country: IDN
@@ -146,7 +146,7 @@ records:
       owner: {value: "Ministry of Industry", confidence: high, source: "Ministry of Industry TKDN rules"}
     spillovers:
       - {tech: Solar, stage: Deployment, direction: negative, mechanism: "Raises module costs and has delayed projects.", source: analyst}
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: IDN-RE-PRICING
     pams_ids: [3868, 9176]
     country: IDN
@@ -170,7 +170,7 @@ records:
       owner: {value: "MEMR / PLN", confidence: high, source: "Perpres 112/2022"}
     spillovers: []
     analyst_notes: "Also bars new coal plants outside industrial captive use."
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: IDN-RUPTL-PROCUREMENT
     pams_ids: [3869, 10545]
     country: IDN
@@ -193,9 +193,9 @@ records:
       legal_form: {value: regulation, confidence: high, source: "RUPTL"}
       coverage_band: {value: market_wide, confidence: medium, source: "RUPTL"}
       owner: {value: "PLN / MEMR", confidence: high, source: "RUPTL"}
-      implementation_capacity: {value: thin, confidence: low, source: "RUPTL", evidence: "Earlier plans slipped badly (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "RUPTL", evidence: "Earlier plans slipped badly: under RUPTL 2021-30 less than a third of 2021-24 renewable additions were built, and the 2030 RE target was cut in RUPTL 2025-34."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: IDN-ROOFTOP-SOLAR
     pams_ids: [6395, 8979]
     country: IDN
@@ -216,7 +216,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "MEMR Regulation 2/2024"}
       owner: {value: "MEMR / PLN", confidence: high, source: "MEMR Regulation 2/2024"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: IDN-GEOTHERMAL
     pams_ids: [2715, 2807, 3387, 3389, 3395]
     country: IDN
@@ -237,7 +237,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Law 21/2014"}
       owner: {value: "MEMR / PT SMI", confidence: high, source: "Law 21/2014"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: IDN-CARBON-PRICING
     pams_ids: [8476, 10295]
     country: IDN
@@ -260,7 +260,7 @@ records:
     spillovers:
       - {tech: Coal, stage: Deployment, direction: negative, mechanism: "Intensity caps on coal plants; prices very low.", source: analyst}
     analyst_notes: "Intensity-based with very low prices; weak coverage."
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: IDN-COAL-SUPPORT
     pams_ids: [12037]
     country: IDN
@@ -282,7 +282,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "MEMR 25/2018; Kepmen 13/2022"}
       owner: {value: "MEMR", confidence: high, source: "MEMR 25/2018; Kepmen 13/2022"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: IDN-PERTAMINA-STATE
     country: IDN
     policy_name: "State ownership and capital injections for Pertamina"
@@ -305,7 +305,7 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "State capital injection"}
       owner: {value: "Ministry of Finance", confidence: high, source: "State capital injection"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: IDN-UPSTREAM-FISCAL
     country: IDN
     policy_name: "Upstream oil and gas fiscal incentives (VAT and import exemptions, flexible cost-recovery and gross-split contracts)"
@@ -326,7 +326,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "PP 27/2017; PP 53/2017"}
       owner: {value: "SKK Migas / MEMR", confidence: high, source: "PP 27/2017; PP 53/2017"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: IDN-GAS-PRICE-CAP
     country: IDN
     policy_name: "Gas price cap for industry and power (HGBT, USD 6/MMBtu) and domestic market obligation for gas"
@@ -345,7 +345,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Perpres 121/2020"}
       owner: {value: "MEMR", confidence: high, source: "Perpres 121/2020"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: IDN-ENERGY-BUFFER-RESERVES
     pams_ids: [10256]
     country: IDN
@@ -366,6 +366,52 @@ records:
       legal_form: {value: regulation, confidence: high, source: "Perpres 96/2024"}
       coverage_band: {value: segment, confidence: medium, source: "Perpres 96/2024"}
       owner: {value: "DEN / MEMR", confidence: high, source: "Perpres 96/2024"}
-      implementation_capacity: {value: thin, confidence: low, source: "Perpres 96/2024", evidence: "Reserves not yet built (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Perpres 96/2024", evidence: "Reserves not yet built: the storage project was still at feasibility stage in 2026 and the government is revising Perpres 96/2024; targets run to 2035."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
+
+  - policy_id: IDN-PLN-CAPITAL
+    country: IDN
+    policy_name: "State capital injections (PMN) into PLN for transmission, distribution and rural electrification"
+    source_database: national_budget
+    source_ids: ["PMN, Ministry of Finance (DJKN)"]
+    announcement_date: 2019-01-01
+    status: in_force
+    instrument_type_raw: "State equity"
+    instrument_archetype: public_equity
+    stated_objectives: [deployment, security]
+    financial_value_usd: 2.49e+09
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PMN, Ministry of Finance (DJKN)"}
+      targeted_constraints: {value: [high_capital_cost, network_coordination], confidence: medium, source: "PMN, Ministry of Finance (DJKN)"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "PMN, Ministry of Finance (DJKN)"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "PMN, Ministry of Finance (DJKN)"}
+      owner: {value: "Ministry of Finance / Ministry of SOEs / PLN", confidence: high, source: "PMN, Ministry of Finance (DJKN)"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub idn_subsidies; cash injections 2019-25); no NIPO or PAMS entry folded."
+    record_status: source_checked
+
+  - policy_id: IDN-GEOTHERMAL-TAX
+    country: IDN
+    policy_name: "Government-borne income tax for geothermal operators (PPh DTP, PMK 179/2013), mainly holders of pre-2003 geothermal contracts"
+    source_database: national_budget
+    source_ids: ["PMK 179/2013", "Ministry of Finance subsidi pajak DTP"]
+    announcement_date: 2013-01-01
+    status: in_force
+    instrument_type_raw: "Tax borne by government"
+    instrument_archetype: production_incentive
+    stated_objectives: [deployment]
+    financial_value_usd: 2.0e+09
+    mappings:
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PMK 179/2013"}
+      targeted_constraints: {value: [high_capital_cost], confidence: medium, source: "PMK 179/2013"}
+      legal_form: {value: regulation, confidence: high, source: "PMK 179/2013"}
+      coverage_band: {value: segment, confidence: medium, source: "PMK 179/2013"}
+      owner: {value: "Ministry of Finance", confidence: high, source: "PMK 179/2013"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub idn_subsidies; tax borne 2018-26); no NIPO or PAMS entry folded."
+    record_status: source_checked
