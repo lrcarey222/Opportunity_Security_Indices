@@ -39,10 +39,10 @@
       "country": "AUS",
       "label": "Australia",
       "file": "policy-strength-aus.json",
-      "records": 43,
+      "records": 44,
       "cells": 66,
-      "mean_strength": 9.7,
-      "mean_intensity": 17.8,
+      "mean_strength": 9.9,
+      "mean_intensity": 18.1,
       "methodology_version": "0.9.0"
     },
     {
@@ -50,9 +50,9 @@
       "country": "CAN",
       "label": "Canada",
       "file": "policy-strength-can.json",
-      "records": 46,
+      "records": 48,
       "cells": 66,
-      "mean_strength": 16.1,
+      "mean_strength": 16,
       "mean_intensity": 31,
       "methodology_version": "0.9.0"
     },
@@ -61,10 +61,10 @@
       "country": "GBR",
       "label": "United Kingdom",
       "file": "policy-strength-gbr.json",
-      "records": 27,
+      "records": 29,
       "cells": 66,
-      "mean_strength": 10.8,
-      "mean_intensity": 15.2,
+      "mean_strength": 11,
+      "mean_intensity": 15.8,
       "methodology_version": "0.9.0"
     },
     {
@@ -94,10 +94,10 @@
       "country": "IND",
       "label": "India",
       "file": "policy-strength-ind.json",
-      "records": 37,
+      "records": 40,
       "cells": 66,
-      "mean_strength": 16.9,
-      "mean_intensity": 23.3,
+      "mean_strength": 16.8,
+      "mean_intensity": 23.7,
       "methodology_version": "0.9.0"
     },
     {

@@ -3,7 +3,7 @@
 # Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
 # GTA NIPO and IEA PAMS entries folded in (ind/nipo_screen.csv and ind/pams_screen.csv record every candidate as
 # folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
-# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+# evidence were source-checked on 2026-12-08 (fact_checks.csv in this folder). Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
 
 records:
 
@@ -32,7 +32,7 @@ records:
       owner: {value: "MNRE / IREDA", confidence: high, source: "PLI Scheme for High Efficiency Solar PV Modules"}
       conditionality: {value: performance_linked, confidence: medium, source: "PLI Scheme for High Efficiency Solar PV Modules", evidence: "Paid on sales of modules with rising domestic value addition."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-LOCAL-CONTENT-POWER
     country: IND
@@ -61,7 +61,7 @@ records:
       owner: {value: "MNRE / MoP / DPIIT", confidence: high, source: "ALMM Order 2019; PPP-MII Order 2017"}
     spillovers:
       - {tech: Solar, stage: Deployment, direction: negative, mechanism: "Raises module costs for developers while domestic supply catches up.", source: analyst}
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-BCD-SOLAR-POWER
     pams_ids: [6167]
@@ -88,7 +88,7 @@ records:
       owner: {value: "CBIC", confidence: high, source: "Customs Tariff Act"}
     spillovers:
       - {tech: Solar, stage: Deployment, direction: negative, mechanism: "Raises project costs.", source: analyst}
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-PLI-ACC
     pams_ids: [6131]
@@ -112,10 +112,10 @@ records:
       duration_years: {value: 5, confidence: medium, source: "PLI ACC Scheme"}
       coverage_band: {value: majority, confidence: medium, source: "PLI ACC Scheme"}
       owner: {value: "Ministry of Heavy Industries", confidence: high, source: "PLI ACC Scheme"}
-      implementation_capacity: {value: thin, confidence: low, source: "PLI ACC Scheme", evidence: "Most awardees behind schedule in 2025 (verify)."}
-      conditionality: {value: performance_linked, confidence: medium, source: "PLI ACC Scheme", evidence: "Value-addition and capacity milestones with penalties (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "PLI ACC Scheme", evidence: "Most awardees behind schedule in 2025: Ola, Reliance and Rajesh Exports missed 2022-award milestones; MHI levied daily penalties; about 1 of 40 GWh awarded installed by early 2026."}
+      conditionality: {value: performance_linked, confidence: medium, source: "PLI ACC Scheme", evidence: "Value-addition and capacity milestones with penalties: 25% DVA and INR 225 cr/GWh within 2 years, 60% DVA within 5 years, min 5 GWh; delay penalty 0.1% of performance security per day."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-BATTERY-INPUT-DUTY
     country: IND
@@ -137,7 +137,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Customs notification"}
       owner: {value: "CBIC", confidence: high, source: "Customs notification"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-EV-PMP-TARIFFS
     country: IND
@@ -160,7 +160,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Customs Tariff Act"}
       owner: {value: "CBIC", confidence: high, source: "Customs Tariff Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-PLI-AUTO
     country: IND
@@ -185,7 +185,7 @@ records:
       owner: {value: "Ministry of Heavy Industries", confidence: high, source: "PLI Auto Scheme"}
       conditionality: {value: performance_linked, confidence: medium, source: "PLI Auto Scheme", evidence: "50% domestic value addition required."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-SPMEPCI
     country: IND
@@ -208,7 +208,7 @@ records:
       owner: {value: "Ministry of Heavy Industries", confidence: high, source: "SPMEPCI"}
       conditionality: {value: performance_linked, confidence: medium, source: "SPMEPCI", evidence: "Bank guarantee forfeited if investment and DVA targets are missed."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-PM-EDRIVE
     pams_ids: [4562, 5919, 6132, 10886]
@@ -234,7 +234,7 @@ records:
       conditionality: {value: eligibility_only, confidence: medium, source: "PM E-DRIVE"}
       durability: {value: cliff_risk, confidence: low, source: "PM E-DRIVE"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-REPM-SCHEME
     country: IND
@@ -259,7 +259,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "REPM Scheme"}
       owner: {value: "Ministry of Heavy Industries", confidence: high, source: "REPM Scheme"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-ECMS
     country: IND
@@ -282,7 +282,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "ECMS"}
       owner: {value: "MeitY", confidence: high, source: "ECMS"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-STATE-EV-POLICIES
     country: IND
@@ -304,7 +304,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "State EV policies"}
       owner: {value: "State governments", confidence: high, source: "State EV policies"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-NIIF
     country: IND
@@ -325,7 +325,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "NIIF"}
       owner: {value: "NIIF", confidence: high, source: "NIIF"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-ADCVD-CLEAN-TECH-INPUTS
     country: IND
@@ -351,7 +351,7 @@ records:
       owner: {value: "DGTR / CBIC", confidence: high, source: "DGTR"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "DGTR"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-ADCVD-PIPES
     country: IND
@@ -374,7 +374,7 @@ records:
       owner: {value: "DGTR / CBIC", confidence: high, source: "DGTR"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "DGTR"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-ADCVD-MET-COKE
     country: IND
@@ -396,7 +396,7 @@ records:
       owner: {value: "DGTR / CBIC", confidence: high, source: "DGTR"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "DGTR"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-MINERAL-EXPORT-CONTROLS
     country: IND
@@ -420,7 +420,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Atomic Minerals Concession Rules; export policy"}
       owner: {value: "DAE / DGFT", confidence: high, source: "Atomic Minerals Concession Rules; export policy"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-NCMM
     country: IND
@@ -448,7 +448,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "National Critical Mineral Mission"}
       owner: {value: "Ministry of Mines", confidence: high, source: "National Critical Mineral Mission"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-COMMERCIAL-COAL-MINING
     pams_ids: [6125]
@@ -470,7 +470,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Mines and Minerals (Development and Regulation) Amendment 2020"}
       owner: {value: "Ministry of Coal", confidence: high, source: "Mines and Minerals (Development and Regulation) Amendment 2020"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-HELP-OALP
     pams_ids: [7802]
@@ -492,7 +492,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "HELP 2016"}
       owner: {value: "MoPNG / DGH", confidence: high, source: "HELP 2016"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-SPR
     country: IND
@@ -510,11 +510,11 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "ISPRL"}
       targeted_constraints: {value: [price_volatility_forward_markets, external_constraints], confidence: high, source: "ISPRL"}
       legal_form: {value: statute, confidence: high, source: "ISPRL"}
-      materiality_stringency_band: {value: low, confidence: low, source: "ISPRL", evidence: "About 9.5 days of demand (verify)."}
+      materiality_stringency_band: {value: low, confidence: low, source: "ISPRL", evidence: "About 9.5 days of crude requirement at full fill (5.33 MMT); stock was about 3.37 MMT (64% full) in March 2026."}
       coverage_band: {value: market_wide, confidence: medium, source: "ISPRL"}
       owner: {value: "MoPNG / ISPRL", confidence: high, source: "ISPRL"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-EV-CHARGING
     pams_ids: [1804, 5023, 5371, 7749]
@@ -536,7 +536,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "MoP charging guidelines"}
       owner: {value: "MoP / BEE / states", confidence: high, source: "MoP charging guidelines"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-SIGHT-ELECTROLYSER
     pams_ids: [11760, 11794]
@@ -562,7 +562,7 @@ records:
       conditionality: {value: performance_linked, confidence: medium, source: "National Green Hydrogen Mission", evidence: "Tapering per-kW incentive tied to production and efficiency."}
       exit_logic: {value: scheduled_taper, confidence: medium, source: "National Green Hydrogen Mission"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-SIGHT-H2-PRODUCTION
     pams_ids: [11749, 11772, 11792, 12022, 12346]
@@ -585,7 +585,7 @@ records:
       owner: {value: "MNRE / SECI", confidence: high, source: "National Green Hydrogen Mission"}
       exit_logic: {value: scheduled_taper, confidence: medium, source: "National Green Hydrogen Mission"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-H2-REFINERY-TENDERS
     pams_ids: [11908]
@@ -606,7 +606,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Refinery tenders"}
       owner: {value: "MoPNG / PSU refiners", confidence: high, source: "Refinery tenders"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-ISTS-WAIVER
     pams_ids: [6723, 9341, 11804]
@@ -631,7 +631,7 @@ records:
       owner: {value: "MoP / CERC", confidence: high, source: "MoP orders"}
       exit_logic: {value: scheduled_taper, confidence: medium, source: "MoP orders"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-BESS-VGF
     pams_ids: [9342]
@@ -651,11 +651,11 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "BESS VGF Scheme"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "BESS VGF Scheme"}
       legal_form: {value: budget_appropriation, confidence: high, source: "BESS VGF Scheme"}
-      materiality_gap_coverage: {value: 0.3, confidence: low, source: "BESS VGF Scheme", evidence: "Up to 30-40% of capital cost (verify)."}
+      materiality_gap_coverage: {value: 0.3, confidence: low, source: "BESS VGF Scheme", evidence: "Up to 40% of capital cost under the 2023 scheme (INR 3,760 cr, 4 GWh); 2025 tranche pays INR 18 lakh/MWh, capped at 30% of capex (INR 5,400 cr, 30 GWh)."}
       coverage_band: {value: segment, confidence: medium, source: "BESS VGF Scheme"}
       owner: {value: "Ministry of Power", confidence: high, source: "BESS VGF Scheme"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-GREEN-ENERGY-CORRIDOR
     pams_ids: [7877]
@@ -678,7 +678,7 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "Green Energy Corridor"}
       owner: {value: "MNRE / CTUIL", confidence: high, source: "Green Energy Corridor"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-RDSS
     pams_ids: [6130]
@@ -702,7 +702,7 @@ records:
       owner: {value: "Ministry of Power", confidence: high, source: "RDSS"}
       conditionality: {value: performance_linked, confidence: medium, source: "RDSS", evidence: "Funds tied to loss-reduction milestones."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-RE-AUCTIONS
     pams_ids: [2808, 3920, 3988]
@@ -725,9 +725,9 @@ records:
       duration_years: {value: 25, confidence: medium, source: "MoP bidding guidelines"}
       coverage_band: {value: majority, confidence: medium, source: "MoP bidding guidelines"}
       owner: {value: "MNRE / SECI", confidence: high, source: "MoP bidding guidelines"}
-      implementation_capacity: {value: adequate, confidence: low, source: "MoP bidding guidelines", evidence: "About 40 GW of awarded capacity lacked signed sale agreements in 2025 (verify)."}
+      implementation_capacity: {value: adequate, confidence: low, source: "MoP bidding guidelines", evidence: "About 44 GW (43,942 MW) of capacity awarded by central REIAs lacked signed power sale agreements as of 30 Sep 2025; MNRE ruled out blanket cancellation."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-RPO
     pams_ids: [2655]
@@ -748,9 +748,9 @@ records:
       legal_form: {value: statute, confidence: high, source: "Energy Conservation (Amendment) Act 2022"}
       coverage_band: {value: market_wide, confidence: medium, source: "Energy Conservation (Amendment) Act 2022"}
       owner: {value: "MoP / BEE", confidence: high, source: "Energy Conservation (Amendment) Act 2022"}
-      implementation_capacity: {value: thin, confidence: low, source: "Energy Conservation (Amendment) Act 2022", evidence: "Weak enforcement on discoms (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Energy Conservation (Amendment) Act 2022", evidence: "Weak enforcement on discoms: most states carry RPO shortfall backlogs and SERC penalties are rare or token; RCO buyout route criticised as diluting SERC penalty powers."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-PM-KUSUM
     pams_ids: [7894]
@@ -773,7 +773,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "PM-KUSUM"}
       owner: {value: "MNRE", confidence: high, source: "PM-KUSUM"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-PM-SURYA-GHAR
     country: IND
@@ -793,11 +793,11 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "PM Surya Ghar Muft Bijli Yojana"}
       targeted_constraints: {value: [high_capital_cost, demand_creation], confidence: high, source: "PM Surya Ghar Muft Bijli Yojana"}
       legal_form: {value: budget_appropriation, confidence: high, source: "PM Surya Ghar Muft Bijli Yojana"}
-      materiality_gap_coverage: {value: 0.4, confidence: low, source: "PM Surya Ghar Muft Bijli Yojana", evidence: "Up to INR 78,000 per home (verify)."}
+      materiality_gap_coverage: {value: 0.4, confidence: low, source: "PM Surya Ghar Muft Bijli Yojana", evidence: "Up to INR 78,000 per home: INR 30,000/kW for first 2 kW plus INR 18,000 for the third kW; capped at 3 kW."}
       coverage_band: {value: segment, confidence: medium, source: "PM Surya Ghar Muft Bijli Yojana"}
       owner: {value: "MNRE", confidence: high, source: "PM Surya Ghar Muft Bijli Yojana"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-STATE-RE-POLICIES
     pams_ids: [2717, 3400, 3401, 3403, 3703, 3704, 3705, 3715, 3748, 3750, 3753, 3755, 3756, 3757, 3760, 3762, 3766, 3767, 3968]
@@ -819,7 +819,7 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "State policies"}
       owner: {value: "State governments and commissions", confidence: high, source: "State policies"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-BATTERY-WASTE-RULES
     pams_ids: [12038]
@@ -842,7 +842,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Battery Waste Management Rules 2022"}
       owner: {value: "MoEFCC / CPCB", confidence: high, source: "Battery Waste Management Rules 2022"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-PHWR-FLEET
     country: IND
@@ -865,7 +865,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Cabinet approval 2017"}
       owner: {value: "DAE / NPCIL", confidence: high, source: "Cabinet approval 2017"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: IND-NUCLEAR-MISSION
     country: IND
@@ -884,8 +884,82 @@ records:
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Union Budget 2025-26"}
       targeted_constraints: {value: [technology_performance_risk, high_capital_cost, insurance_risk_transfer], confidence: high, source: "Union Budget 2025-26"}
-      legal_form: {value: statute, confidence: medium, source: "Union Budget 2025-26", evidence: "Atomic energy reforms passed 2025 (verify)."}
+      legal_form: {value: statute, confidence: medium, source: "Union Budget 2025-26", evidence: "SHANTI Act passed Parliament 18 Dec 2025, assent 20 Dec 2025: licensed private build-own-operate of nuclear plants; repeals Atomic Energy Act 1962 and CLNDA 2010."}
       coverage_band: {value: segment, confidence: medium, source: "Union Budget 2025-26"}
       owner: {value: "DAE", confidence: high, source: "Union Budget 2025-26"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
+
+  - policy_id: IND-SOLAR-GRID-PROGRAMME
+    country: IND
+    policy_name: "MNRE Solar Power (Grid) programme: solar park infrastructure, CPSU Scheme Phase II viability-gap funding for public producers using domestic cells and modules, and grid-rooftop Phase II assistance (before PM Surya Ghar)"
+    source_database: national_budget
+    source_ids: ["Union Budget, MNRE Solar Power (Grid)"]
+    announcement_date: 2019-03-31
+    status: in_force
+    instrument_type_raw: "Capital and viability-gap grants"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment, competitiveness]
+    financial_value_usd: 2.04e+09
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high, note: "Solar parks and CPSU Phase II plants."}
+      - {tech: Solar, stage: Assembly, reach: indirect, confidence: medium, note: "CPSU Phase II requires domestic modules."}
+      - {tech: Solar, stage: Components, reach: indirect, confidence: medium, note: "CPSU Phase II requires domestic cells."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Union Budget, MNRE Solar Power (Grid)"}
+      targeted_constraints: {value: [high_capital_cost, land_permits_consent, demand_creation], confidence: medium, source: "Union Budget, MNRE Solar Power (Grid)"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Union Budget, MNRE Solar Power (Grid)"}
+      coverage_band: {value: segment, confidence: medium, source: "Union Budget, MNRE Solar Power (Grid)"}
+      owner: {value: "MNRE / SECI", confidence: high, source: "Union Budget, MNRE Solar Power (Grid)"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub ind_subsidies; Union budget outturn FY2018-19 to FY2025-26); no NIPO or PAMS entry folded."
+    record_status: source_checked
+
+  - policy_id: IND-DAE-NUCLEAR-RD
+    country: IND
+    policy_name: "Department of Atomic Energy research and development (BARC, IGCAR, RRCAT, AMD): reactor, fast-breeder, fuel-cycle and uranium-exploration research"
+    source_database: national_budget
+    source_ids: ["Union Budget, DAE R&D"]
+    announcement_date: 2019-03-31
+    status: in_force
+    instrument_type_raw: "Research funding"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [security, competitiveness]
+    financial_value_usd: 1.64e+09
+    mappings:
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium, note: "Reactor and fast-breeder design (BARC, IGCAR)."}
+      - {tech: Nuclear, stage: Recovery, reach: direct, confidence: medium, note: "Reprocessing and waste research."}
+      - {tech: Nuclear, stage: Extraction, reach: indirect, confidence: low, note: "Atomic Minerals Directorate exploration."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Union Budget, DAE R&D"}
+      targeted_constraints: {value: [rd_underinvestment, technology_performance_risk], confidence: high, source: "Union Budget, DAE R&D"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Union Budget, DAE R&D"}
+      duration_years: {value: 10, confidence: medium, source: "Union Budget, DAE R&D", evidence: "Recurring annual outlay."}
+      coverage_band: {value: firm_specific, confidence: high, source: "Union Budget, DAE R&D"}
+      owner: {value: "Department of Atomic Energy", confidence: high, source: "Union Budget, DAE R&D"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub ind_subsidies; Union budget outturn FY2018-19 to FY2025-26); no NIPO or PAMS entry folded."
+    record_status: source_checked
+
+  - policy_id: IND-COAL-EXPLORATION
+    country: IND
+    policy_name: "Ministry of Coal scheme for regional and detailed exploration of coal and lignite (CMPDI and GSI), supplying geological data for block auctions"
+    source_database: national_budget
+    source_ids: ["Union Budget, Exploration of Coal and Lignite"]
+    announcement_date: 2019-03-31
+    status: in_force
+    instrument_type_raw: "Public exploration"
+    instrument_archetype: public_data_information
+    stated_objectives: [security]
+    financial_value_usd: 5.6e+08
+    mappings:
+      - {tech: Coal, stage: Extraction, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Union Budget, Exploration of Coal and Lignite"}
+      targeted_constraints: {value: [public_data_gaps, information_quality], confidence: high, source: "Union Budget, Exploration of Coal and Lignite"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Union Budget, Exploration of Coal and Lignite"}
+      coverage_band: {value: market_wide, confidence: medium, source: "Union Budget, Exploration of Coal and Lignite"}
+      owner: {value: "Ministry of Coal / CMPDI", confidence: high, source: "Union Budget, Exploration of Coal and Lignite"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub ind_subsidies; Union budget outturn FY2018-19 to FY2025-26); no NIPO or PAMS entry folded."
+    record_status: source_checked
