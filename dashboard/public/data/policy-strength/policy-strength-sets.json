@@ -72,10 +72,10 @@
       "country": "FRA",
       "label": "France",
       "file": "policy-strength-fra.json",
-      "records": 52,
+      "records": 53,
       "cells": 66,
-      "mean_strength": 18.5,
-      "mean_intensity": 34.2,
+      "mean_strength": 18.6,
+      "mean_intensity": 34.3,
       "methodology_version": "0.9.0"
     },
     {
@@ -83,10 +83,10 @@
       "country": "DEU",
       "label": "Germany",
       "file": "policy-strength-deu.json",
-      "records": 55,
+      "records": 61,
       "cells": 66,
-      "mean_strength": 15.6,
-      "mean_intensity": 34.7,
+      "mean_strength": 15.8,
+      "mean_intensity": 35.1,
       "methodology_version": "0.9.0"
     },
     {
@@ -105,10 +105,10 @@
       "country": "ITA",
       "label": "Italy",
       "file": "policy-strength-ita.json",
-      "records": 51,
+      "records": 53,
       "cells": 66,
-      "mean_strength": 13.3,
-      "mean_intensity": 31.8,
+      "mean_strength": 13.4,
+      "mean_intensity": 32,
       "methodology_version": "0.9.0"
     },
     {
