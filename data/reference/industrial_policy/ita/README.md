@@ -1,9 +1,15 @@
-# Italy inputs: 11 headline technologies x six stages (methodology 0.8.0; draft, unreviewed)
+# Italy inputs: 11 headline technologies x six stages (methodology 0.9.0; reviewed 2026-12-08)
+
+**Review status (2026-12-08): reviewed.** Every "verify" fact was checked against sources
+(`fact_checks.csv`; the shared EU-* records were checked once for Germany, France and Italy), the subsidy-value ledger was
+crosswalked against the records (2 programmes added), and every maturity and competitive-position call was reviewed. NEIS accepted every
+proposed change the same day; they are listed in `docs/industrial_policy_strength_decision_sheet_eu3.md` (cells overridden there
+carry `position_source = analyst` and the item number in `context_note`).
 
 | File | What it holds |
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of Italy's capability, low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
-| `records.yml` | 51 policy records from GTA NIPO, IEA PAMS and statute, generated from compact definitions; "verify" marks facts not in the repo's evidence. |
+| `records.yml` | 53 policy records from GTA NIPO, IEA PAMS, statute and the subsidy-value ledger; facts source-checked 2026-12-08 (`fact_checks.csv`). |
 | `nipo_screen.csv` | All 53 Italy NIPO measures linked to these cells (December 2026 extract): 31 folded, 22 excluded. |
 | `pams_screen.csv` | All 88 IEA PAMS candidates: 36 folded, 52 excluded. |
 | `eu_nipo_screen.csv` | All 2,278 EU-level (EUU) NIPO rows linked to these cells (December 2026 extract): 788 folded, 1490 excluded. |
