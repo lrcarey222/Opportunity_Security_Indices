@@ -3,7 +3,7 @@
 # Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
 # GTA NIPO and IEA PAMS entries folded in (fra/nipo_screen.csv and fra/pams_screen.csv record every candidate as
 # folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
-# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+# evidence were source-checked on 2026-12-08 (fact_checks.csv in this folder). Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
 
 records:
 
@@ -30,7 +30,7 @@ records:
     spillovers:
       - {tech: Electric Vehicles, stage: Deployment, direction: negative, mechanism: "Raises prices of Chinese-made EVs for buyers.", source: analyst}
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-SOLAR-GLASS
     country: FRA
@@ -52,7 +52,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-SILICON
     country: FRA
@@ -75,7 +75,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-GOES
     country: FRA
@@ -99,7 +99,7 @@ records:
     spillovers:
       - {tech: Electric Grid, stage: Assembly, direction: negative, mechanism: "Raises electrical-steel costs for transformer makers.", source: analyst}
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-WIND-TOWERS
     country: FRA
@@ -122,7 +122,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-SEAMLESS-PIPES
     country: FRA
@@ -146,7 +146,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-ALUMINIUM-FOIL
     country: FRA
@@ -170,7 +170,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-EMD
     country: FRA
@@ -193,7 +193,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-SOLAR-RULES-OF-ORIGIN
     country: FRA
@@ -216,7 +216,7 @@ records:
       owner: {value: "European Commission (DG TAXUD)", confidence: high, source: "EU rules of origin"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-NZIA-PERMITTING
     country: FRA
@@ -246,10 +246,10 @@ records:
       legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1735"}
       coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2024/1735"}
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1735"}
-      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735", evidence: "Member-state one-stop shops being set up (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735", evidence: "Single points of contact were due by 30 Dec 2024; Germany (per Land) and France (DGE) are designated, Italy is still listed as none on the Commission page."}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-NZIA-RESILIENCE-CRITERIA
     country: FRA
@@ -274,14 +274,14 @@ records:
       reversal_risk: {value: medium, confidence: low, source: "Regulation (EU) 2024/1735 art. 25-26"}
       coverage_band: {value: segment, confidence: medium, source: "Regulation (EU) 2024/1735 art. 25-26"}
       owner: {value: "Member states", confidence: high, source: "Regulation (EU) 2024/1735 art. 25-26"}
-      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735 art. 25-26", evidence: "Implementing act adopted 2025; first auctions with criteria 2026 (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735 art. 25-26", evidence: "Implementing Regulation (EU) 2025/1176 (23 May 2025) set auction non-price criteria; they apply from 30 Dec 2025 to 30% of auctioned volume or 6 GW a year."}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-CRMA
     country: FRA
-    policy_name: "Critical Raw Materials Act (2024): strategic projects with permitting deadlines and finance coordination, 10/40/25% capacity benchmarks, joint purchasing"
+    policy_name: "Critical Raw Materials Act (2024): strategic projects with permitting deadlines and finance coordination (60 EU projects selected in 2025, 46 more in October 2026), 10/40/25% capacity benchmarks, joint purchasing"
     source_database: iea_pams
     source_ids: ["Regulation (EU) 2024/1252"]
     eu_pams_ids: [11108]
@@ -303,10 +303,10 @@ records:
       legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1252"}
       coverage_band: {value: segment, confidence: medium, source: "Regulation (EU) 2024/1252"}
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1252"}
-      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1252", evidence: "60 strategic projects selected 2025 (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1252", evidence: "60 strategic projects selected in 2025 (47 in the EU, Mar; 13 abroad, Jun); 46 more EU projects added 9 Oct 2026 (106 in total)."}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-BATTERY-REGULATION
     country: FRA
@@ -332,7 +332,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2023/1542"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ETS
     country: FRA
@@ -350,7 +350,7 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "Directive 2003/87/EC"}
       targeted_constraints: {value: [pricing_externalities], confidence: high, source: "Directive 2003/87/EC"}
       legal_form: {value: statute, confidence: high, source: "Directive 2003/87/EC"}
-      materiality_stringency_band: {value: high, confidence: low, source: "Directive 2003/87/EC", evidence: "About EUR 70-80/t (verify)."}
+      materiality_stringency_band: {value: high, confidence: low, source: "Directive 2003/87/EC", evidence: "About EUR 75-90/t in 2026 (EUA Dec-26 about EUR 73-76 in April, EUR 85-88 in Sep-Oct, about EUR 81 in late Nov)."}
       coverage_band: {value: majority, confidence: medium, source: "Directive 2003/87/EC"}
       owner: {value: "European Commission", confidence: high, source: "Directive 2003/87/EC"}
       durability: {value: stable, confidence: low, source: "Directive 2003/87/EC"}
@@ -358,7 +358,7 @@ records:
       - {tech: Coal, stage: Deployment, direction: negative, mechanism: "Carbon cost on coal generation.", source: analyst}
       - {tech: Gas, stage: Deployment, direction: negative, mechanism: "Carbon cost on gas generation.", source: analyst}
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-CBAM
     country: FRA
@@ -381,7 +381,7 @@ records:
       owner: {value: "European Commission", confidence: high, source: "Regulation (EU) 2023/956"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-INNOVATION-FUND
     country: FRA
@@ -411,7 +411,7 @@ records:
       conditionality: {value: performance_linked, confidence: medium, source: "EU Innovation Fund", evidence: "Milestone-based disbursement."}
     spillovers: []
     analyst_notes: "EU-level programme; only grants to projects in this country are folded."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-HYDROGEN-BANK
     country: FRA
@@ -435,7 +435,7 @@ records:
       owner: {value: "European Commission (CINEA)", confidence: high, source: "European Hydrogen Bank"}
     spillovers: []
     analyst_notes: "EU-level instrument; member states can top up through auctions-as-a-service."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-IPCEI
     country: FRA
@@ -461,7 +461,7 @@ records:
       owner: {value: "Member state / European Commission", confidence: high, source: "IPCEI"}
     spillovers: []
     analyst_notes: "Funded by the member state; approved at EU level."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-RED-III
     country: FRA
@@ -487,7 +487,7 @@ records:
       durability: {value: stable, confidence: low, source: "Directive (EU) 2023/2413"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-AFIR
     country: FRA
@@ -510,7 +510,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2023/1804"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-CO2-CARS
     country: FRA
@@ -528,13 +528,13 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2019/631 as amended"}
       targeted_constraints: {value: [demand_creation, pricing_externalities], confidence: high, source: "Regulation (EU) 2019/631 as amended"}
       legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2019/631 as amended"}
-      reversal_risk: {value: medium, confidence: low, source: "Regulation (EU) 2019/631 as amended", evidence: "Flexibility added 2025; 2035 review (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: "Regulation (EU) 2019/631 as amended", evidence: "3-year averaging for 2025-2027 added in 2025 (Reg. 2025/1214); Dec 2025 proposal cuts 2035 target to 90%; EP committees backed 87.5% in Nov 2026, not final."}
       materiality_stringency_band: {value: high, confidence: low, source: "Regulation (EU) 2019/631 as amended"}
       coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2019/631 as amended"}
       owner: {value: "European Commission", confidence: high, source: "Regulation (EU) 2019/631 as amended"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-METHANE-REGULATION
     country: FRA
@@ -558,7 +558,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1787"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-GAS-SECURITY
     country: FRA
@@ -580,7 +580,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2017/1938 and 2022/1032"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-OIL-STOCKS
     country: FRA
@@ -604,7 +604,7 @@ records:
       durability: {value: stable, confidence: low, source: "Directive 2009/119/EC"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ELECTRICITY-MARKET-DESIGN
     country: FRA
@@ -629,7 +629,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1747"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-CEF-ENERGY
     country: FRA
@@ -654,7 +654,7 @@ records:
       owner: {value: "European Commission (CINEA)", confidence: high, source: "Regulation (EU) 2021/1153; TEN-E"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-EIB-CLEAN-ENERGY
     country: FRA
@@ -684,7 +684,7 @@ records:
       owner: {value: "EIB / EIF", confidence: high, source: "European Investment Bank"}
     spillovers: []
     analyst_notes: "EU-level lender; country-specific loans folded from GTA NIPO."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-BATTERY-BOOSTER
     country: FRA
@@ -709,7 +709,7 @@ records:
       owner: {value: "European Commission / EIB", confidence: high, source: "Industrial Action Plan for the automotive sector"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-HORIZON-BATTERY-RDD
     country: FRA
@@ -732,7 +732,7 @@ records:
       owner: {value: "European Commission", confidence: high, source: "Horizon Europe"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-HYDROGEN-GAS-PACKAGE
     country: FRA
@@ -754,7 +754,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Directive (EU) 2024/1788"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-WEEE
     country: FRA
@@ -776,7 +776,7 @@ records:
       owner: {value: "Member states", confidence: high, source: "Directive 2012/19/EU"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-UK-EV-ROO
     country: FRA
@@ -800,11 +800,11 @@ records:
       owner: {value: "European Commission", confidence: high, source: "EU-UK TCA Annex ORIG-2B"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-C3IV
     country: FRA
-    policy_name: "Green industry investment tax credit (C3IV, 2024): 20-60% of investment in batteries, wind, solar and heat-pump manufacturing (Imerys lithium EUR 200m)"
+    policy_name: "Green industry investment tax credit (C3IV, 2024; 2026 finance law cut rates to 15-55% and extended it to end-2028): investment in batteries, wind, solar and heat-pump manufacturing (Imerys lithium EUR 200m)"
     source_database: gta_nipo
     source_ids: ["Loi industrie verte 2023, CGI art. 244 quater I"]
     nipo_ids: [149037]
@@ -825,12 +825,12 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "Loi industrie verte 2023, CGI art. 244 quater I"}
       targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "Loi industrie verte 2023, CGI art. 244 quater I"}
       legal_form: {value: statute, confidence: high, source: "Loi industrie verte 2023, CGI art. 244 quater I"}
-      materiality_gap_coverage: {value: 0.3, confidence: low, source: "Loi industrie verte 2023, CGI art. 244 quater I", evidence: "20-60% by firm size and region (verify)."}
+      materiality_gap_coverage: {value: 0.3, confidence: low, source: "Loi industrie verte 2023, CGI art. 244 quater I", evidence: "20-60% by firm size and region under the 2024 law; LF 2026 cut the base rate to 15% (up to 55%) and extended the credit to end-2028."}
       coverage_band: {value: market_wide, confidence: medium, source: "Loi industrie verte 2023, CGI art. 244 quater I"}
       owner: {value: "DGFiP / DGE", confidence: high, source: "Loi industrie verte 2023, CGI art. 244 quater I"}
       conditionality: {value: eligibility_only, confidence: medium, source: "Loi industrie verte 2023, CGI art. 244 quater I"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-BATTERY-GIGAFACTORY-AID
     pams_ids: [7025]
@@ -854,8 +854,8 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "France 2030"}
       owner: {value: "SGPI / Bpifrance", confidence: high, source: "France 2030"}
     spillovers: []
-    analyst_notes: "ProLogium delayed its Dunkirk plant (verify)."
-    record_status: pilot_unreviewed
+    analyst_notes: "ProLogium delayed its Dunkirk plant: it switched to 4th-generation cells, began construction only in Feb 2026, and now targets production in 2028."
+    record_status: source_checked
 
   - policy_id: FRA-SOLAR-MFG
     pams_ids: [7023]
@@ -878,7 +878,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "France 2030"}
       owner: {value: "SGPI / ADEME", confidence: high, source: "France 2030"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-EV-BONUS-ECOSCORE
     pams_ids: [7967, 9515, 11345]
@@ -898,11 +898,11 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "Décret 2023-1239 (score environnemental)"}
       targeted_constraints: {value: [high_capital_cost, import_price_competition], confidence: high, source: "Décret 2023-1239 (score environnemental)"}
       legal_form: {value: regulation, confidence: high, source: "Décret 2023-1239 (score environnemental)"}
-      reversal_risk: {value: medium, confidence: low, source: "Décret 2023-1239 (score environnemental)", evidence: "Funded through energy-saving certificates from 2025 (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: "Décret 2023-1239 (score environnemental)", evidence: "Since 1 Jul 2025 the EV bonus is paid as a CEE coup de pouce by energy suppliers (TRA-EQ-117), not from the state budget."}
       coverage_band: {value: segment, confidence: medium, source: "Décret 2023-1239 (score environnemental)"}
       owner: {value: "DGEC / ADEME", confidence: high, source: "Décret 2023-1239 (score environnemental)"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-EV-TAX
     pams_ids: [1955, 11348]
@@ -923,7 +923,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "CGI"}
       owner: {value: "DGFiP", confidence: high, source: "CGI"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-EV-CHARGING
     pams_ids: [709, 1784, 1799, 1956, 5017, 6728, 10849, 11352]
@@ -944,7 +944,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "ADVENIR"}
       owner: {value: "DGEC", confidence: high, source: "ADVENIR"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-FLEET-MANDATE
     pams_ids: [4095, 5214]
@@ -965,7 +965,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Loi d'orientation des mobilités 2019"}
       owner: {value: "Ministry of Transport", confidence: high, source: "Loi d'orientation des mobilités 2019"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-RENEWABLE-TENDERS
     pams_ids: [2548, 2801, 3698, 3901, 6681]
@@ -986,11 +986,11 @@ records:
       targeted_constraints: {value: [price_volatility_forward_markets, counterparty_credit_risk], confidence: high, source: "Code de l'énergie"}
       legal_form: {value: statute, confidence: high, source: "Code de l'énergie"}
       duration_years: {value: 20, confidence: medium, source: "Code de l'énergie"}
-      reversal_risk: {value: medium, confidence: low, source: "Code de l'énergie", evidence: "Energy plan (PPE3) adopted late and contested (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: "Code de l'énergie", evidence: "PPE3 (2026-2035) was adopted by decree 2026-76 of 12 Feb 2026, years late and without a prior programming law; legal challenges were filed."}
       coverage_band: {value: market_wide, confidence: medium, source: "Code de l'énergie"}
       owner: {value: "DGEC / CRE", confidence: high, source: "Code de l'énergie"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-APER
     country: FRA
@@ -1012,7 +1012,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Loi 2023-175"}
       owner: {value: "DGEC / prefectures", confidence: high, source: "Loi 2023-175"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-NUCLEAR-ACCELERATION-LAW
     pams_ids: [5171]
@@ -1034,11 +1034,11 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Loi 2023-491"}
       owner: {value: "DGEC / ASNR", confidence: high, source: "Loi 2023-491"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-EPR2
     country: FRA
-    policy_name: "EPR2 programme (six reactors): subsidised state loan covering at least half of construction cost and a contract for difference capped near EUR 100/MWh"
+    policy_name: "EPR2 programme (six reactors): subsidised state loan covering up to 60% of construction cost and a contract for difference capped near EUR 100/MWh (EU in-depth investigation since March 2026; EDF final investment decision due 15 Dec 2026)"
     source_database: statute
     source_ids: ["EPR2 financing"]
     status: announced
@@ -1052,12 +1052,12 @@ records:
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "EPR2 financing"}
       targeted_constraints: {value: [high_capital_cost, counterparty_credit_risk, price_volatility_forward_markets], confidence: high, source: "EPR2 financing"}
-      legal_form: {value: executive_action, confidence: medium, source: "EPR2 financing", evidence: "Financing terms agreed 2025; EU state-aid approval and FID pending (verify)."}
+      legal_form: {value: executive_action, confidence: medium, source: "EPR2 financing", evidence: "Terms set 2025 (state loan up to 60%, CfD capped at EUR 100/MWh in 2024 euros); EU in-depth probe since 31 Mar 2026; approval and FID (EDF board 15 Dec 2026) pending."}
       coverage_band: {value: firm_specific, confidence: medium, source: "EPR2 financing"}
       owner: {value: "State / EDF", confidence: high, source: "EPR2 financing"}
       implementation_capacity: {value: adequate, confidence: low, source: "EPR2 financing"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-SMR-SUPPORT
     country: FRA
@@ -1079,13 +1079,13 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "France 2030"}
       owner: {value: "SGPI", confidence: high, source: "France 2030"}
     spillovers: []
-    analyst_notes: "Nuward was redesigned in 2024; one supported start-up (Naarea) was liquidated in 2025 (verify)."
-    record_status: pilot_unreviewed
+    analyst_notes: "Nuward was redesigned in 2024; Naarea entered receivership in Sept 2025, was sold to Eneris by court order in Jan 2026, and Eneris then filed for its bankruptcy."
+    record_status: source_checked
 
   - policy_id: FRA-H2-SUPPORT
     pams_ids: [6727, 11948, 12293]
     country: FRA
-    policy_name: "Hydrogen support: production support mechanism (contract tenders), traceability guarantees, hydrogen ordinance and PEPR-H2 research"
+    policy_name: "Hydrogen support: production support mechanism (first round awarded July 2026: 161 MW, EUR 778m over 15 years), traceability guarantees, hydrogen ordinance and PEPR-H2 research"
     source_database: iea_pams
     source_ids: ["Ordonnance 2021-167"]
     status: in_force
@@ -1101,9 +1101,9 @@ records:
       legal_form: {value: statute, confidence: medium, source: "Ordonnance 2021-167"}
       coverage_band: {value: segment, confidence: medium, source: "Ordonnance 2021-167"}
       owner: {value: "DGEC", confidence: high, source: "Ordonnance 2021-167"}
-      implementation_capacity: {value: thin, confidence: low, source: "Ordonnance 2021-167", evidence: "First production-support tender delayed (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Ordonnance 2021-167", evidence: "First production-support tender slipped to Dec 2025; three winners (161.4 MW, EUR 778m over 15 years) announced 29 Jul 2026, short of the ~1 GW goal."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-GEOTHERMAL-GUARANTEE
     pams_ids: [2256, 11483]
@@ -1125,7 +1125,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "ADEME / SAF Environnement"}
       owner: {value: "ADEME", confidence: high, source: "ADEME / SAF Environnement"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-MINING-CODE-REFORM
     pams_ids: [7787, 8414]
@@ -1148,7 +1148,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Ordonnance 2022-534"}
       owner: {value: "DGALN", confidence: high, source: "Ordonnance 2022-534"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-CRITICAL-METALS
     pams_ids: [8395]
@@ -1173,7 +1173,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "France 2030"}
       owner: {value: "SGPI / DGE", confidence: high, source: "France 2030"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-FDI-SCREENING
     pams_ids: [9574]
@@ -1196,7 +1196,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Code monétaire et financier R151-3"}
       owner: {value: "DG Trésor", confidence: high, source: "Code monétaire et financier R151-3"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-ORANO-STATE
     country: FRA
@@ -1219,13 +1219,13 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "Orano capital increase"}
       owner: {value: "APE (French state)", confidence: high, source: "Orano capital increase"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-CAPACITY-MECHANISM
     country: FRA
-    policy_name: "Reformed electricity capacity mechanism (EUR 20bn, state aid approved 2026): central capacity auctions open to storage and flexible plants"
+    policy_name: "Reformed electricity capacity mechanism (from 1 Nov 2026; SA.117564 approved Dec 2025): RTE as single buyer runs central auctions 4 and 1 years ahead, open to storage and flexible plants"
     source_database: gta_nipo
-    source_ids: ["Capacity mechanism reform (verify)"]
+    source_ids: ["Loi 2025-127 art. 19; decree 2025-1441 (SA.117564)"]
     nipo_ids: [151573]
     announcement_date: 2026-01-01
     status: in_force
@@ -1237,14 +1237,14 @@ records:
       - {tech: Gas, stage: Deployment, reach: direct, confidence: medium}
       - {tech: Nuclear, stage: Deployment, reach: indirect, confidence: low}
     evidence:
-      objective_statement: {value: explicit, confidence: high, source: "Capacity mechanism reform (verify)"}
-      targeted_constraints: {value: [market_design, price_volatility_forward_markets], confidence: high, source: "Capacity mechanism reform (verify)"}
-      legal_form: {value: regulation, confidence: high, source: "Capacity mechanism reform (verify)"}
-      duration_years: {value: 10, confidence: medium, source: "Capacity mechanism reform (verify)"}
-      coverage_band: {value: market_wide, confidence: medium, source: "Capacity mechanism reform (verify)"}
-      owner: {value: "RTE / CRE", confidence: high, source: "Capacity mechanism reform (verify)"}
+      objective_statement: {value: explicit, confidence: high, source: "Loi 2025-127 art. 19; decree 2025-1441 (SA.117564)"}
+      targeted_constraints: {value: [market_design, price_volatility_forward_markets], confidence: high, source: "Loi 2025-127 art. 19; decree 2025-1441 (SA.117564)"}
+      legal_form: {value: regulation, confidence: high, source: "Loi 2025-127 art. 19; decree 2025-1441 (SA.117564)"}
+      duration_years: {value: 15, confidence: medium, source: "Loi 2025-127 art. 19; decree 2025-1441 (SA.117564)", evidence: "Contracts for new capacity up to 15 years (12 for upgrades), within a ten-year approval (CRE deliberation 2025-236)."}
+      coverage_band: {value: market_wide, confidence: medium, source: "Loi 2025-127 art. 19; decree 2025-1441 (SA.117564)"}
+      owner: {value: "RTE / CRE", confidence: high, source: "Loi 2025-127 art. 19; decree 2025-1441 (SA.117564)"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: FRA-NICKEL-NEW-CALEDONIA
     country: FRA
@@ -1267,6 +1267,32 @@ records:
       legal_form: {value: budget_appropriation, confidence: high, source: "State loan to SLN"}
       coverage_band: {value: firm_specific, confidence: medium, source: "State loan to SLN"}
       owner: {value: "French state", confidence: high, source: "State loan to SLN"}
-      implementation_capacity: {value: thin, confidence: low, source: "State loan to SLN", evidence: "Several New Caledonia smelters closed in 2024 (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "State loan to SLN", evidence: "KNS (Koniambo) closed in 2024; Prony (Goro) stopped for about seven months after the May 2024 unrest and SLN cut output; both survive on state loans."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
+
+  - policy_id: FRA-CEA-ENERGY-RESEARCH
+    country: FRA
+    policy_name: "State subsidy to the CEA for energy research (budget programme 190): nuclear reactor, fuel-cycle and waste research"
+    source_database: national_budget
+    source_ids: ["Loi de finances, programme 190"]
+    announcement_date: 2018-01-01
+    status: in_force
+    instrument_type_raw: "Research subsidy"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [competitiveness, security]
+    financial_value_usd: 1.84e+09
+    mappings:
+      - {tech: Nuclear, stage: Assembly, reach: direct, confidence: medium, note: "Reactor design and qualification research."}
+      - {tech: Nuclear, stage: Recovery, reach: direct, confidence: medium, note: "Fuel-cycle and waste research."}
+      - {tech: Nuclear, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Loi de finances, programme 190"}
+      targeted_constraints: {value: [rd_underinvestment, technology_performance_risk], confidence: high, source: "Loi de finances, programme 190"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Loi de finances, programme 190"}
+      duration_years: {value: 10, confidence: medium, source: "Loi de finances, programme 190", evidence: "Recurring annual subsidy."}
+      coverage_band: {value: firm_specific, confidence: high, source: "Loi de finances, programme 190"}
+      owner: {value: "MESR / DGRI", confidence: high, source: "Loi de finances, programme 190"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub fra_subsidies; programme 190 outturn 2018-24); no NIPO or PAMS entry folded."
+    record_status: source_checked

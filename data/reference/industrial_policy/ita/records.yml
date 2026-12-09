@@ -3,7 +3,7 @@
 # Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
 # GTA NIPO and IEA PAMS entries folded in (ita/nipo_screen.csv and ita/pams_screen.csv record every candidate as
 # folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
-# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+# evidence were source-checked on 2026-12-08 (fact_checks.csv in this folder). Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
 
 records:
 
@@ -30,7 +30,7 @@ records:
     spillovers:
       - {tech: Electric Vehicles, stage: Deployment, direction: negative, mechanism: "Raises prices of Chinese-made EVs for buyers.", source: analyst}
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-SOLAR-GLASS
     country: ITA
@@ -52,7 +52,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-SILICON
     country: ITA
@@ -75,7 +75,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-GOES
     country: ITA
@@ -99,7 +99,7 @@ records:
     spillovers:
       - {tech: Electric Grid, stage: Assembly, direction: negative, mechanism: "Raises electrical-steel costs for transformer makers.", source: analyst}
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-WIND-TOWERS
     country: ITA
@@ -122,7 +122,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-SEAMLESS-PIPES
     country: ITA
@@ -146,7 +146,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-ALUMINIUM-FOIL
     country: ITA
@@ -170,7 +170,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-EMD
     country: ITA
@@ -193,7 +193,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-SOLAR-RULES-OF-ORIGIN
     country: ITA
@@ -216,7 +216,7 @@ records:
       owner: {value: "European Commission (DG TAXUD)", confidence: high, source: "EU rules of origin"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-NZIA-PERMITTING
     country: ITA
@@ -246,10 +246,10 @@ records:
       legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1735"}
       coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2024/1735"}
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1735"}
-      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735", evidence: "Member-state one-stop shops being set up (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735", evidence: "Single points of contact were due by 30 Dec 2024; Germany (per Land) and France (DGE) are designated, Italy is still listed as none on the Commission page."}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-NZIA-RESILIENCE-CRITERIA
     country: ITA
@@ -274,14 +274,14 @@ records:
       reversal_risk: {value: medium, confidence: low, source: "Regulation (EU) 2024/1735 art. 25-26"}
       coverage_band: {value: segment, confidence: medium, source: "Regulation (EU) 2024/1735 art. 25-26"}
       owner: {value: "Member states", confidence: high, source: "Regulation (EU) 2024/1735 art. 25-26"}
-      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735 art. 25-26", evidence: "Implementing act adopted 2025; first auctions with criteria 2026 (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735 art. 25-26", evidence: "Implementing Regulation (EU) 2025/1176 (23 May 2025) set auction non-price criteria; they apply from 30 Dec 2025 to 30% of auctioned volume or 6 GW a year."}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-CRMA
     country: ITA
-    policy_name: "Critical Raw Materials Act (2024): strategic projects with permitting deadlines and finance coordination, 10/40/25% capacity benchmarks, joint purchasing"
+    policy_name: "Critical Raw Materials Act (2024): strategic projects with permitting deadlines and finance coordination (60 EU projects selected in 2025, 46 more in October 2026), 10/40/25% capacity benchmarks, joint purchasing"
     source_database: iea_pams
     source_ids: ["Regulation (EU) 2024/1252"]
     eu_pams_ids: [11108]
@@ -303,10 +303,10 @@ records:
       legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1252"}
       coverage_band: {value: segment, confidence: medium, source: "Regulation (EU) 2024/1252"}
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1252"}
-      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1252", evidence: "60 strategic projects selected 2025 (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1252", evidence: "60 strategic projects selected in 2025 (47 in the EU, Mar; 13 abroad, Jun); 46 more EU projects added 9 Oct 2026 (106 in total)."}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-BATTERY-REGULATION
     country: ITA
@@ -332,7 +332,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2023/1542"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ETS
     pams_ids: [608]
@@ -351,7 +351,7 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "Directive 2003/87/EC"}
       targeted_constraints: {value: [pricing_externalities], confidence: high, source: "Directive 2003/87/EC"}
       legal_form: {value: statute, confidence: high, source: "Directive 2003/87/EC"}
-      materiality_stringency_band: {value: high, confidence: low, source: "Directive 2003/87/EC", evidence: "About EUR 70-80/t (verify)."}
+      materiality_stringency_band: {value: high, confidence: low, source: "Directive 2003/87/EC", evidence: "About EUR 75-90/t in 2026 (EUA Dec-26 about EUR 73-76 in April, EUR 85-88 in Sep-Oct, about EUR 81 in late Nov)."}
       coverage_band: {value: majority, confidence: medium, source: "Directive 2003/87/EC"}
       owner: {value: "European Commission", confidence: high, source: "Directive 2003/87/EC"}
       durability: {value: stable, confidence: low, source: "Directive 2003/87/EC"}
@@ -359,7 +359,7 @@ records:
       - {tech: Coal, stage: Deployment, direction: negative, mechanism: "Carbon cost on coal generation.", source: analyst}
       - {tech: Gas, stage: Deployment, direction: negative, mechanism: "Carbon cost on gas generation.", source: analyst}
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-CBAM
     country: ITA
@@ -382,7 +382,7 @@ records:
       owner: {value: "European Commission", confidence: high, source: "Regulation (EU) 2023/956"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-INNOVATION-FUND
     country: ITA
@@ -407,7 +407,7 @@ records:
       conditionality: {value: performance_linked, confidence: medium, source: "EU Innovation Fund", evidence: "Milestone-based disbursement."}
     spillovers: []
     analyst_notes: "EU-level programme; only grants to projects in this country are folded."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-HYDROGEN-BANK
     country: ITA
@@ -431,7 +431,7 @@ records:
       owner: {value: "European Commission (CINEA)", confidence: high, source: "European Hydrogen Bank"}
     spillovers: []
     analyst_notes: "EU-level instrument; member states can top up through auctions-as-a-service."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-IPCEI
     pams_ids: [9518]
@@ -457,7 +457,7 @@ records:
       owner: {value: "Member state / European Commission", confidence: high, source: "IPCEI"}
     spillovers: []
     analyst_notes: "Funded by the member state; approved at EU level."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-RED-III
     country: ITA
@@ -483,7 +483,7 @@ records:
       durability: {value: stable, confidence: low, source: "Directive (EU) 2023/2413"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-AFIR
     country: ITA
@@ -506,7 +506,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2023/1804"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-CO2-CARS
     country: ITA
@@ -524,13 +524,13 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2019/631 as amended"}
       targeted_constraints: {value: [demand_creation, pricing_externalities], confidence: high, source: "Regulation (EU) 2019/631 as amended"}
       legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2019/631 as amended"}
-      reversal_risk: {value: medium, confidence: low, source: "Regulation (EU) 2019/631 as amended", evidence: "Flexibility added 2025; 2035 review (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: "Regulation (EU) 2019/631 as amended", evidence: "3-year averaging for 2025-2027 added in 2025 (Reg. 2025/1214); Dec 2025 proposal cuts 2035 target to 90%; EP committees backed 87.5% in Nov 2026, not final."}
       materiality_stringency_band: {value: high, confidence: low, source: "Regulation (EU) 2019/631 as amended"}
       coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2019/631 as amended"}
       owner: {value: "European Commission", confidence: high, source: "Regulation (EU) 2019/631 as amended"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-METHANE-REGULATION
     country: ITA
@@ -554,7 +554,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1787"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-GAS-SECURITY
     country: ITA
@@ -576,7 +576,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2017/1938 and 2022/1032"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-OIL-STOCKS
     pams_ids: [10222]
@@ -601,7 +601,7 @@ records:
       durability: {value: stable, confidence: low, source: "Directive 2009/119/EC"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ELECTRICITY-MARKET-DESIGN
     country: ITA
@@ -626,7 +626,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1747"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-CEF-ENERGY
     country: ITA
@@ -651,7 +651,7 @@ records:
       owner: {value: "European Commission (CINEA)", confidence: high, source: "Regulation (EU) 2021/1153; TEN-E"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-EIB-CLEAN-ENERGY
     country: ITA
@@ -682,7 +682,7 @@ records:
       owner: {value: "EIB / EIF", confidence: high, source: "European Investment Bank"}
     spillovers: []
     analyst_notes: "EU-level lender; country-specific loans folded from GTA NIPO."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-BATTERY-BOOSTER
     country: ITA
@@ -707,7 +707,7 @@ records:
       owner: {value: "European Commission / EIB", confidence: high, source: "Industrial Action Plan for the automotive sector"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-HORIZON-BATTERY-RDD
     country: ITA
@@ -730,7 +730,7 @@ records:
       owner: {value: "European Commission", confidence: high, source: "Horizon Europe"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-HYDROGEN-GAS-PACKAGE
     country: ITA
@@ -752,7 +752,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Directive (EU) 2024/1788"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-WEEE
     country: ITA
@@ -774,7 +774,7 @@ records:
       owner: {value: "Member states", confidence: high, source: "Directive 2012/19/EU"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-UK-EV-ROO
     country: ITA
@@ -798,7 +798,7 @@ records:
       owner: {value: "European Commission", confidence: high, source: "EU-UK TCA Annex ORIG-2B"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-SOLAR-MFG
     country: ITA
@@ -820,7 +820,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "MIMIT / SACE / Invitalia"}
       owner: {value: "MIMIT / SACE / Invitalia", confidence: high, source: "MIMIT / SACE / Invitalia"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-TRANSIZIONE-5
     pams_ids: [11187]
@@ -844,7 +844,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "DL 19/2024"}
       owner: {value: "MIMIT / GSE", confidence: high, source: "DL 19/2024"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-RRF-CLEANTECH-MFG
     pams_ids: [9725]
@@ -872,7 +872,7 @@ records:
       owner: {value: "MIMIT", confidence: high, source: "PNRR M2C2 5.1"}
       durability: {value: cliff_risk, confidence: low, source: "PNRR M2C2 5.1"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-BATTERY-MFG
     country: ITA
@@ -895,7 +895,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "MIMIT development contracts"}
       owner: {value: "MIMIT / Invitalia", confidence: high, source: "MIMIT development contracts"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-AUTOMOTIVE-FUND
     pams_ids: [7477]
@@ -914,11 +914,11 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "DL 17/2022"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "DL 17/2022"}
       legal_form: {value: statute, confidence: high, source: "DL 17/2022"}
-      reversal_risk: {value: high, confidence: low, source: "DL 17/2022", evidence: "Fund cut in the 2025 budget (verify)."}
+      reversal_risk: {value: high, confidence: low, source: "DL 17/2022", evidence: "The 2025 budget law (L. 207/2024) cut about EUR 4.6bn from the 2025-2030 Automotive Fund (original EUR 8.7bn), mostly redirected to defence."}
       coverage_band: {value: segment, confidence: medium, source: "DL 17/2022"}
       owner: {value: "MIMIT", confidence: high, source: "DL 17/2022"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-SACE-CDP-FINANCE
     country: ITA
@@ -944,7 +944,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "SACE / CDP"}
       owner: {value: "SACE / CDP / MCC", confidence: high, source: "SACE / CDP"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-SACE-EXPORTS
     country: ITA
@@ -967,7 +967,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "SACE"}
       owner: {value: "SACE", confidence: high, source: "SACE"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-GOLDEN-POWER
     country: ITA
@@ -990,7 +990,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "DL 21/2012"}
       owner: {value: "Presidency of the Council of Ministers", confidence: high, source: "DL 21/2012"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-FER-X
     pams_ids: [5730, 11180]
@@ -1014,7 +1014,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "DM FER-X 2024"}
       owner: {value: "MASE / GSE", confidence: high, source: "DM FER-X 2024"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-FER-2
     pams_ids: [10680]
@@ -1038,7 +1038,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "DM FER-2 2024"}
       owner: {value: "MASE / GSE", confidence: high, source: "DM FER-2 2024"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-RRF-RENEWABLES
     pams_ids: [5732, 6420, 6421, 8206, 11196, 11200, 11223]
@@ -1062,7 +1062,7 @@ records:
       owner: {value: "MASE", confidence: high, source: "PNRR M2C2"}
       durability: {value: cliff_risk, confidence: low, source: "PNRR M2C2"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-PERMITTING-RES
     pams_ids: [11195, 11197]
@@ -1083,9 +1083,9 @@ records:
       legal_form: {value: regulation, confidence: high, source: "DM Aree idonee 2024"}
       coverage_band: {value: market_wide, confidence: medium, source: "DM Aree idonee 2024"}
       owner: {value: "MASE / regions", confidence: high, source: "DM Aree idonee 2024"}
-      implementation_capacity: {value: thin, confidence: low, source: "DM Aree idonee 2024", evidence: "Regional limits and court challenges (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "DM Aree idonee 2024", evidence: "TAR Lazio partly annulled the suitable-areas decree (May 2025); DL 175/2025 replaced it; Constitutional Court rulings on Sardinia limits continued in 2026."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-CAPACITY-MARKET-MACSE
     pams_ids: [1329, 11216]
@@ -1109,7 +1109,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Terna capacity market; MACSE"}
       owner: {value: "ARERA / Terna", confidence: high, source: "Terna capacity market; MACSE"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-EV-INCENTIVES
     pams_ids: [687, 4156, 4275, 4276, 4277, 9519]
@@ -1131,7 +1131,7 @@ records:
       owner: {value: "MIMIT / MASE", confidence: high, source: "Ecobonus"}
       durability: {value: cliff_risk, confidence: low, source: "Ecobonus"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-EV-CHARGING
     pams_ids: [1898, 3888, 4091, 11085, 11154, 11219, 11220]
@@ -1152,7 +1152,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "PNIRE"}
       owner: {value: "MASE / MIT", confidence: high, source: "PNIRE"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-H2-VALLEYS
     pams_ids: [7806, 11788]
@@ -1174,7 +1174,7 @@ records:
       owner: {value: "MASE", confidence: high, source: "PNRR M2C2 3.1"}
       durability: {value: cliff_risk, confidence: low, source: "PNRR M2C2 3.1"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-COAL-PHASEOUT
     pams_ids: [8601]
@@ -1195,7 +1195,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "SEN 2017 / PNIEC"}
       owner: {value: "MASE", confidence: high, source: "SEN 2017 / PNIEC"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-LNG-FSRU
     country: ITA
@@ -1215,7 +1215,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "DL 50/2022"}
       owner: {value: "MASE / Snam", confidence: high, source: "DL 50/2022"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ITA-NUCLEAR-RETURN
     country: ITA
@@ -1235,4 +1235,56 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "DDL nucleare 2025"}
       owner: {value: "MASE", confidence: high, source: "DDL nucleare 2025"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
+
+  - policy_id: ITA-SUPERBONUS
+    country: ITA
+    policy_name: "Superbonus (Decree-Law 34/2020, art. 119): transferable tax credit of 110% for building energy retrofits, extended to rooftop PV and storage installed with them; cut to 90% (2023), 70% (2024) and 65% (2025), credit transfers stopped in 2023"
+    source_database: statute
+    source_ids: ["DL 34/2020 art. 119", "DL 11/2023", "DL 212/2023"]
+    implementation_date: 2020-07-01
+    status: revised
+    instrument_type_raw: "Tax credit"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [deployment]
+    financial_value_usd: 1.73e+11
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: medium, note: "Rooftop PV qualified when installed with a driving retrofit (art. 119 c.5)."}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium, note: "Behind-the-meter storage with the PV (art. 119 c.6)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "DL 34/2020 art. 119"}
+      targeted_constraints: {value: [high_capital_cost, split_incentives], confidence: high, source: "DL 34/2020 art. 119"}
+      legal_form: {value: statute, confidence: high, source: "DL 34/2020 art. 119"}
+      materiality_gap_coverage: {value: 1.0, confidence: high, source: "DL 34/2020 art. 119", evidence: "110% of eligible cost at first, more than the full cost."}
+      reversal_risk: {value: high, confidence: high, source: "DL 11/2023; DL 212/2023", evidence: "Rates cut each year since 2023 and credit transfers stopped; closed to most new works."}
+      coverage_band: {value: market_wide, confidence: high, source: "DL 34/2020 art. 119"}
+      owner: {value: "MEF / Agenzia delle Entrate (ENEA monitoring)", confidence: high, source: "DL 34/2020 art. 119"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub ita_subsidies; annual state cost 2020-23, EUR 160bn+; most of it is building works, PV and storage a minority); no NIPO or PAMS entry folded."
+    record_status: source_checked
+
+  - policy_id: ITA-PNRR-GRIDS
+    country: ITA
+    policy_name: "Recovery plan (PNRR) grid investments: smart grids (M2C2 I2.1, reinforced under REPowerEU M7 I1.1), climate resilience (M2C2 I2.2), the Tyrrhenian Link (M7 I4.1) and smart transmission (M7 I7.1)"
+    source_database: national_budget
+    source_ids: ["PNRR M2C2 I2.1, I2.2; M7 I1.1, I4.1, I7.1"]
+    announcement_date: 2022-01-01
+    status: allocated
+    instrument_type_raw: "Grant to grid operators"
+    instrument_archetype: enabling_infrastructure
+    stated_objectives: [deployment, security]
+    financial_value_usd: 5.8e+09
+    mappings:
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: high, note: "Distribution smart grids and hosting capacity; Terna's Tyrrhenian Link."}
+      - {tech: Solar, stage: Deployment, reach: indirect, confidence: medium, note: "Raises grid hosting capacity for distributed renewables."}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "PNRR"}
+      targeted_constraints: {value: [network_coordination, high_capital_cost], confidence: high, source: "PNRR"}
+      legal_form: {value: administrative_award, confidence: high, source: "PNRR"}
+      duration_years: {value: 5, confidence: high, source: "PNRR", evidence: "Recovery plan runs to 2026."}
+      coverage_band: {value: segment, confidence: high, source: "PNRR"}
+      owner: {value: "MASE / Terna / DSOs", confidence: high, source: "PNRR"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub ita_subsidies; PNRR allocations 2022-24, about EUR 5.4bn); no NIPO or PAMS entry folded."
+    record_status: source_checked

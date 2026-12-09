@@ -3,7 +3,7 @@
 # Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
 # GTA NIPO and IEA PAMS entries folded in (zaf/nipo_screen.csv and zaf/pams_screen.csv record every candidate as
 # folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
-# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+# evidence were source-checked on 2026-12-08 (fact_checks.csv in this folder). Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
 
 records:
 
@@ -30,9 +30,9 @@ records:
       duration_years: {value: 20, confidence: medium, source: "IPP Office / DMRE determinations"}
       coverage_band: {value: majority, confidence: medium, source: "IPP Office / DMRE determinations"}
       owner: {value: "DMRE / IPP Office", confidence: high, source: "IPP Office / DMRE determinations"}
-      implementation_capacity: {value: thin, confidence: low, source: "IPP Office / DMRE determinations", evidence: "Grid limits stalled later bid windows (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "IPP Office / DMRE determinations", evidence: "Grid limits stalled later bid windows: BW6 named only 860 MW of solar and no wind, as Cape grid capacity had run out."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ZAF-BESIPPPP
     country: ZAF
     policy_name: "Battery Energy Storage IPP Procurement Programme (bid windows 1-3, 2023-25) and Eskom storage"
@@ -54,7 +54,7 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "BESIPPPP"}
       owner: {value: "DMRE / IPP Office", confidence: high, source: "BESIPPPP"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ZAF-EMBEDDED-GENERATION
     pams_ids: [6709]
     country: ZAF
@@ -77,7 +77,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Electricity Regulation Amendment Act 2024"}
       owner: {value: "DMRE / NERSA", confidence: high, source: "Electricity Regulation Amendment Act 2024"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ZAF-TRANSMISSION-IPP
     pams_ids: [9324]
     country: ZAF
@@ -99,11 +99,11 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "ITP programme"}
       owner: {value: "DEE / NTCSA", confidence: high, source: "ITP programme"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ZAF-RENEWABLE-TAX-INCENTIVES
     pams_ids: [7902]
     country: ZAF
-    policy_name: "Section 12B renewable energy capital allowance (enhanced 125% for 2023-25) and rooftop solar rebate"
+    policy_name: "Section 12B renewable energy capital allowance and the enhanced 125% section 12BA allowance (assets in use Mar 2023-Feb 2025) and rooftop solar rebate"
     source_database: iea_pams
     source_ids: ["Income Tax Act s.12B"]
     status: in_force
@@ -121,8 +121,8 @@ records:
       owner: {value: "SARS / National Treasury", confidence: high, source: "Income Tax Act s.12B"}
       exit_logic: {value: scheduled_taper, confidence: medium, source: "Income Tax Act s.12B"}
     spillovers: []
-    analyst_notes: "The enhanced allowance expired in February 2025 (verify)."
-    record_status: pilot_unreviewed
+    analyst_notes: "The enhanced 125% allowance (section 12BA) expired for assets brought into use after 28 February 2025."
+    record_status: source_checked
   - policy_id: ZAF-DESIGNATED-PROCUREMENT
     country: ZAF
     policy_name: "Designated-sector local content in public procurement: transformers, shunt reactors and MV switchgear"
@@ -143,7 +143,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "PPPFA designations"}
       owner: {value: "DTIC / National Treasury", confidence: high, source: "PPPFA designations"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ZAF-TARIFFS-CLEANTECH
     country: ZAF
     policy_name: "Tariffs on solar panels (10% from 2024), transformer cores, power-line towers and cables, and anti-dumping on wire and cable"
@@ -167,7 +167,7 @@ records:
       owner: {value: "ITAC / SARS", confidence: high, source: "ITAC"}
     spillovers:
       - {tech: Solar, stage: Deployment, direction: negative, mechanism: "Raises module costs.", source: analyst}
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ZAF-TRADE-REMEDIES-PIPES
     country: ZAF
     policy_name: "Duties on steel tubes and pipes"
@@ -189,7 +189,7 @@ records:
       owner: {value: "ITAC", confidence: high, source: "ITAC"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "ITAC"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ZAF-AUTO-EV
     country: ZAF
     policy_name: "Automotive Production and Development Programme (APDP) and the 150% investment allowance for EV and hydrogen vehicle production (from March 2026); IDC equity in BAIC SA"
@@ -213,7 +213,7 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "Income Tax Act s.12V (2024)"}
       owner: {value: "DTIC / SARS", confidence: high, source: "Income Tax Act s.12V (2024)"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ZAF-IDC-CRITICAL-MINERALS
     country: ZAF
     policy_name: "IDC and PIC finance for critical minerals: rare earths (Frontier, Zandkopsdrift), manganese (Giyani), phosphates (Foskor), copper (Palabora) and aluminium"
@@ -238,7 +238,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "IDC"}
       owner: {value: "IDC / PIC", confidence: high, source: "IDC"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ZAF-IDC-COMPONENT-FINANCE
     country: ZAF
     policy_name: "IDC loans to wind-component and casting makers (Naledi RingRollers, Cast Products)"
@@ -259,7 +259,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "IDC"}
       owner: {value: "IDC", confidence: high, source: "IDC"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ZAF-IDC-COAL
     country: ZAF
     policy_name: "IDC loan to a coal mine (Wonderfontein)"
@@ -280,7 +280,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "IDC"}
       owner: {value: "IDC", confidence: high, source: "IDC"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ZAF-ESKOM-DEBT-RELIEF
     country: ZAF
     policy_name: "Eskom debt relief (ZAR 254bn, 2023-26) keeping the coal-heavy utility solvent"
@@ -302,7 +302,7 @@ records:
       owner: {value: "National Treasury", confidence: high, source: "Eskom Debt Relief Act 2023"}
       conditionality: {value: performance_linked, confidence: medium, source: "Eskom Debt Relief Act 2023", evidence: "Conditions on capex and municipal debt."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ZAF-KOEBERG-LTO
     country: ZAF
     policy_name: "Koeberg life extension to 2044-45"
@@ -321,7 +321,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "NNR licence decisions 2024-25"}
       owner: {value: "NNR / Eskom", confidence: high, source: "NNR licence decisions 2024-25"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ZAF-EPR
     pams_ids: [10183]
     country: ZAF
@@ -342,4 +342,27 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "NEMWA EPR regulations"}
       owner: {value: "DFFE", confidence: high, source: "NEMWA EPR regulations"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
+
+  - policy_id: ZAF-DIESEL-REFUND
+    country: ZAF
+    policy_name: "Diesel fuel-levy and Road Accident Fund levy refund for primary producers (mining, agriculture, electricity generation) under Schedule 6 of the Customs and Excise Act"
+    source_database: national_budget
+    source_ids: ["Customs and Excise Act Schedule 6", "National Treasury tax-expenditure statement"]
+    announcement_date: 2001-07-01
+    status: in_force
+    instrument_type_raw: "Fuel tax refund"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [security]
+    financial_value_usd: 3.08e+09
+    mappings:
+      - {tech: Oil, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Customs and Excise Act Schedule 6"}
+      targeted_constraints: {value: [high_capital_cost], confidence: medium, source: "Customs and Excise Act Schedule 6"}
+      legal_form: {value: statute, confidence: high, source: "Customs and Excise Act Schedule 6"}
+      coverage_band: {value: segment, confidence: medium, source: "Customs and Excise Act Schedule 6"}
+      owner: {value: "National Treasury / SARS", confidence: high, source: "Customs and Excise Act Schedule 6"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub zaf_subsidies; tax expenditure 2017/18-2023/24); no NIPO or PAMS entry folded."
+    record_status: source_checked
