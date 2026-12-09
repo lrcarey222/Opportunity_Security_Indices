@@ -26,6 +26,7 @@ import { compactTypeInfo } from '../aib/derive/types.ts';
 import { conclusionOptions, MODEL_STATE_VALUES, STRATEGIC_COMPACT_DECISIONS } from './qc/answerOptions.ts';
 import { ASSUMPTIONS, BRIEF_FACT_IDS_BY_KIND } from './qc/brief.ts';
 import { lintAuthoredText, lintBriefNeutrality } from './qc/briefLint.ts';
+import { REVEALING_FACT_IDS } from './revealingFacts.ts';
 import type { AnswerOption, CaseBrief, CaseConclusion } from './model.ts';
 import { normaliseCountryTag, normaliseSectorTag, normaliseStageTag, METHOD_TAGS } from './tags.ts';
 import { rapidFirePayloadErrors } from './rapidFireFlow.ts';
@@ -71,11 +72,8 @@ export const FACT_IDS_BY_KIND: Readonly<Record<CaseKind, readonly string[]>> = {
   sector_chain: ['steps', 'demand_usd', 'lost_usd', 'exposure', 'coverage_existing', 'node_classes', 'explorer_stages', 'lead_stage', 'missions', 'chokepoint'],
 };
 
-/** Fact ids that give the conclusion away: never allowed in context_fields. */
-export const REVEALING_FACT_IDS: readonly string[] = [
-  'choice', 'fence', 'posture', 'reason', 'confidence', 'borderline', 'partner', 'policy_alignment', 'class', 'decision', 'missions', 'choices_summary', 'headline',
-  'lead_stage', 'explorer_stages', 'node_classes',
-];
+/** Fact ids that give the conclusion away: never allowed in context_fields (defined in revealingFacts.ts). */
+export { REVEALING_FACT_IDS };
 
 /**
  * The operational compact types of main's AIB bundle (aib/contract.ts AIB_COMPACT_TYPES: the data's `type`
