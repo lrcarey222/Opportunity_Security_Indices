@@ -8,8 +8,13 @@
 #
 # Usage:
 #   Rscript scripts/chart_of_day/01_chart_of_day.R --processed-dir <data/processed> [--current-dyads <rds>]
-#                [--hs6-master <csv>] [--start 2026-11-18] [--days 7] [--force] [--reroll N] [--png] [--datawrapper] [--mix]
+#                [--hs6-master <csv>] [--start 2026-11-18] [--days 7] [--force] [--reroll N] [--neis-brief <dir>]
+#                [--png] [--datawrapper] [--mix]
 # --reroll N (with --force) draws a different chart for the same dates: same weights and cooldowns, another seed.
+# --neis-brief (OPSI_NEIS_BRIEF_DIR): a folder of NEIS Brief exports (neis-intelligence `npm run brief:export`,
+#   <edition_date>.json) or one such file. A day with an edition (dated that day or news.max_age_days before) picks its
+#   chart from what the Brief ranks as news and shows the lead story's headline (R/chart_of_day/cod_news.R); other
+#   days use the usual draw.
 # --processed-dir defaults to OPSI_PROCESSED_DIR, then to data/processed in this repo.
 # --current-dyads: the latest-12-month HS6 dyads (current_trade_dyads_tbl.rds, written by
 #   scripts/38_build_current_import_exposure.R from the scripts/37 monthly Comtrade pull); defaults to
@@ -147,13 +152,26 @@ dates <- as.character(seq(start, by = "day", length.out = days))
 if (!is.null(index) && length(index) && nrow(index)) {
   if (flag("force")) index <- index[!index$date %in% dates, , drop = FALSE] else dates <- setdiff(dates, index$date)
 }
+if (!is.null(index) && length(index) && nrow(index) && is.null(index$news_event)) index$news_event <- ""
 history <- if (!is.null(index) && length(index) && nrow(index))
-  data.frame(date = index$date, key = index$key, template = index$template, iso3 = index$iso3, tech = index$tech, stringsAsFactors = FALSE)
+  data.frame(date = index$date, key = index$key, template = index$template, iso3 = index$iso3, tech = index$tech,
+             news_event = index$news_event, stringsAsFactors = FALSE)
 if (!length(dates)) { message("nothing to do: every date is already in ", index_path, " (use --force)"); quit(save = "no") }
 history <- if (!is.null(history)) history[history$date < min(dates), , drop = FALSE]
 
 reroll <- as.integer(opt("reroll", "0"))
-specs <- cod_run(d, cfg, dates, history, reroll = reroll)
+news <- NULL
+brief_path <- opt("neis-brief", Sys.getenv("OPSI_NEIS_BRIEF_DIR", ""))
+if (nzchar(brief_path)) {
+  files <- if (dir.exists(brief_path)) list.files(brief_path, pattern = "^[0-9]{4}-[0-9]{2}-[0-9]{2}[.]json$", full.names = TRUE) else brief_path
+  editions <- Filter(function(e) identical(e$schema, "neis-brief-export"),
+                     lapply(files[file.exists(files)], jsonlite::read_json, simplifyVector = FALSE))
+  news <- Filter(Negate(is.null), lapply(stats::setNames(dates, dates), function(dt)
+    cod_news_edition(editions, dt, if (is.null(cfg$news$max_age_days)) 1 else cfg$news$max_age_days)))
+  message("NEIS Brief: ", length(editions), " edition(s) in ", brief_path, "; news for ",
+          if (length(news)) paste(names(news), collapse = ", ") else "no date in this run")
+}
+specs <- cod_run(d, cfg, dates, history, reroll = reroll, news = news)
 if (reroll > 0) for (k in names(specs)) specs[[k]]$pick$reroll <- reroll
 
 write_spec <- function(s) jsonlite::write_json(s, file.path(out_dir, paste0(s$date, ".json")), auto_unbox = TRUE, digits = I(6),
@@ -209,12 +227,16 @@ if (flag("datawrapper")) {
 for (s in specs) write_spec(s)
 new_rows <- do.call(rbind, lapply(specs, function(s) data.frame(
   date = s$date, title = s$title, template = s$template, period = if (is.null(s$period)) "" else s$period, chart = s$chart$type, iso3 = s$focus$iso3, country = s$focus$name,
-  tech = s$tech, stage = s$stage, key = s$key, file = paste0(s$date, ".json"), stringsAsFactors = FALSE)))
+  tech = s$tech, stage = s$stage, key = s$key, file = paste0(s$date, ".json"),
+  news_event = if (is.null(s$news)) "" else s$news$event_id, stringsAsFactors = FALSE)))
 all_rows <- if (!is.null(index) && length(index) && nrow(index)) rbind(index[, names(new_rows)], new_rows) else new_rows
 all_rows <- all_rows[order(all_rows$date, decreasing = TRUE), ]
 rownames(all_rows) <- NULL
 jsonlite::write_json(list(schema = "osi-chart-of-day-index", version = 1L, days = all_rows), index_path, auto_unbox = TRUE, pretty = TRUE)
-for (s in specs) message(sprintf("%s  %-17s %-4s %s", s$date, s$template, s$focus$iso3, s$title))
+for (s in specs) {
+  message(sprintf("%s  %-17s %-4s %s", s$date, s$template, s$focus$iso3, s$title))
+  if (!is.null(s$news)) message(sprintf("            in the news (Brief #%s, score %s): %s", s$news$rank, s$news$score, s$news$headline))
+}
 
 if (flag("png")) {
   # OPSI_COD_PNG_DIR (e.g. a shared team folder) wins over output.png_dir in the config

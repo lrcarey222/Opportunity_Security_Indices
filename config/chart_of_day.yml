@@ -205,6 +205,162 @@ cooldown:
   same_template: {days: 2, factor: 0.1}
   same_tech: {days: 3, factor: 0.5}
 
+# News mode (R/chart_of_day/cod_news.R): when a NEIS Brief is available for the day (--neis-brief, a folder of
+# `npm run brief:export` files from neis-intelligence), the chart comes from what the Brief ranks as news instead of
+# the plain weighted draw. Each Brief item scores each candidate on the item's rank x country x technology x stage x
+# kind of chart; candidates scoring `min_score` or more form the pool, drawn with weight score^score_power x (usual
+# weight)^base_power, so the usual weights (and cooldowns) still steer within the news. The card shows the lead
+# story's headline, publisher, date and link (all a metadata-only source allows). No Brief, or nothing in it that
+# matches a chart, and the day falls back to the usual draw.
+news:
+  # the newest edition dated on or up to this many days before the chart's date
+  max_age_days: 1
+  min_score: 0.2
+  score_power: 2
+  base_power: 0.3
+  # rank r in the Brief weighs r^-rank_decay; Worth Reading items weigh worth_reading x that
+  rank_decay: 0.6
+  worth_reading: 0.25
+  # country factor: the item names the focus country = 1; a China story, for a chart where China is the counterpart =
+  # china; a global (or untagged) story = global; a story about other countries = 0
+  china: 0.8
+  global: 0.4
+  china_templates: [suppliers, china_share, china_shift, stage_balance, leaderboard, trade_map, mineral_outlook]
+  # technology factor: the chart's technology is the item's = 1; the chart covers every technology ("All") = all;
+  # the item names no technology = untagged; otherwise 0
+  tech_all: 0.8
+  tech_untagged: 0.3
+  # stage factor: same step (or either side has none) = 1; same technology, another step = other_stage
+  other_stage: 0.35
+  # kind-of-chart factor: a chart type the item's signal points to = 1, any other = off_kind
+  off_kind: 0.5
+  # the same lead story within this many days weighs story_cooldown_factor (stories run for days)
+  story_cooldown_days: 3
+  story_cooldown_factor: 0.2
+  # chart stage labels that span the six steps
+  stage_aliases:
+    Manufacturing: [Components, Assembly]
+    Mining and refining: [Extraction, Refining]
+  # NEIS taxonomy slug -> Explorer terms. Follows config/neis_intelligence_crosswalk.yml (feat/change-layer) and adds
+  # the Chart of the Day's mineral "technologies" and the pre-2026-11 NEIS vocabulary (auto-evs, manufacturing,
+  # processing, materials, recycling) still in older databases.
+  geography:
+    united-states: [USA]
+    japan: [JPN]
+    south-korea: [KOR]
+    india: [IND]
+    australia: [AUS]
+    canada: [CAN]
+    brazil: [BRA]
+    united-kingdom: [GBR]
+    indonesia: [IDN]
+    vietnam: [VNM]
+    southeast-asia: [IDN, MYS, PHL, SGP, THA, VNM]
+    european-union: [DEU, FRA, ITA, ESP, NLD, POL, SWE, AUT, BEL, CZE, DNK, FIN, IRL, PRT, ROU, HUN, GRC, SVK]
+  global_slugs: [global]
+  china_slugs: [china]
+  sector:
+    batteries: [Batteries]
+    battery-anode: [Batteries, Graphite]
+    battery-cathode: [Batteries, Lithium, Nickel, Cobalt, Manganese]
+    battery-cells: [Batteries]
+    grid: [Electric Grid]
+    grid-equipment: [Electric Grid]
+    transmission: [Electric Grid, Copper]
+    solar: [Solar]
+    solar-wafers: [Solar, Silicon]
+    solar-cells: [Solar]
+    wind: [Wind]
+    electric-vehicles: [Electric Vehicles]
+    auto-evs: [Electric Vehicles]
+    nuclear-energy: [Nuclear]
+    nuclear-fuel: [Nuclear, Uranium]
+    smr: [Nuclear]
+    hydrogen: [Green Hydrogen]
+    geothermal: [Geothermal]
+    lng: [Gas]
+    oil-gas: [Oil, Gas]
+    oil-refining: [Oil]
+    semiconductors: [Semiconductors]
+    critical-minerals: [Lithium, Cobalt, Nickel, Graphite, Rare Earths, Copper, Manganese]
+    rare-earths: [Rare Earths, Wind, Electric Vehicles]
+    permanent-magnets: [Rare Earths, Wind, Electric Vehicles]
+    lithium: [Lithium, Batteries]
+    graphite: [Graphite, Batteries]
+    copper: [Copper, Electric Grid]
+  # sectors that point at a kind of chart rather than a technology (the power mix covers every source)
+  sector_kinds:
+    electricity: [ei_power_mix, gcim_power, ei_trend]
+    power: [ei_power_mix, gcim_power, ei_trend]
+    electric-vehicles: [ev_trend, ev_leaders, ev_sales_mix]
+    auto-evs: [ev_trend, ev_leaders, ev_sales_mix]
+    critical-minerals: [mineral_outlook, leaderboard]
+    rare-earths: [mineral_outlook, leaderboard]
+    lithium: [mineral_outlook, leaderboard]
+    graphite: [mineral_outlook, leaderboard]
+    copper: [mineral_outlook, leaderboard]
+  value_chain_node:
+    extraction: [Extraction]
+    refining: [Refining]
+    components: [Components]
+    assembly: [Assembly]
+    deployment: [Deployment]
+    recovery: [Recovery]
+    manufacturing: [Components, Assembly]
+    processing: [Refining]
+    materials: [Refining]
+    recycling: [Recovery]
+  # signal types and policy instruments -> the kinds of chart that tell that story
+  kinds:
+    trade: [suppliers, china_share, china_shift, customers, stage_balance, trade_map, policy_mix, policy_leaders]
+    supply: [suppliers, china_share, china_shift, mineral_outlook, leaderboard]
+    money: [investment_trend, gcim_mix, subsidy_mix, subsidy_leaders, fdi_projects]
+    build: [fdi_projects, investment_trend, gcim_mix, gcim_power, export_share_trend]
+    policy: [policy_mix, policy_leaders, subsidy_mix, subsidy_leaders]
+    power: [gcim_power, ei_power_mix, ei_trend]
+    market: [leaderboard, export_share_trend, customers, ev_trend, ev_leaders, ev_sales_mix, ei_trend]
+    partners: [customers, suppliers, trade_map, stage_balance]
+  signal_type:
+    trade_action: trade
+    tariff: trade
+    export_control: trade
+    supply_disruption: supply
+    funding: money
+    investment: money
+    facility_announcement: build
+    facility_construction: build
+    facility_commissioning: build
+    policy_announcement: policy
+    legislation: policy
+    regulation: policy
+    offtake: power
+    contract: power
+    market_signal: market
+    company_strategy: market
+    international_agreement: partners
+    partnership: partners
+  policy_instrument:
+    tariff: trade
+    trade_remedy: trade
+    quota: trade
+    export_control: trade
+    local_content: trade
+    stockpile: supply
+    grant: money
+    loan: money
+    loan_guarantee: money
+    tax_credit: money
+    equity: money
+    price_support: money
+    contract_for_difference: money
+    development_finance: money
+    export_finance: money
+    offtake: power
+    public_procurement: power
+    regulation: policy
+    standards: policy
+    permitting: policy
+
 datawrapper:
   team_id: tbtM5ZLH
   theme: neis

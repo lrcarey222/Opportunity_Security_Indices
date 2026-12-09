@@ -132,13 +132,39 @@ cod_explore_href <- function(spec) {
 
 #' Pick and build charts for a run of dates, carrying the history forward so cooldowns apply within the run.
 #' `rebuild` lets a failing build (e.g. thin data) fall through to the next draw for that date.
-cod_run <- function(d, cfg, dates, history = NULL, reroll = 0L) {
+#' `news`: NEIS Brief exports by date (cod_news.R; NULL or a missing date = the usual draw). With one, the day's chart
+#' is drawn from the candidates that match the Brief and carries the lead story in `spec$news`; nothing buildable
+#' that matches falls back to the usual draw.
+cod_run <- function(d, cfg, dates, history = NULL, reroll = 0L, news = NULL) {
   cand <- cod_candidates(d, cfg)
+  if (!is.null(history) && nrow(history) && is.null(history$news_event)) history$news_event <- ""
   out <- list()
   for (dt in as.character(dates)) {
     w <- cod_weights(cand, d, cfg, history, dt)
     spec <- NULL
-    for (salt in 0:9) {
+    brief <- news[[dt]]
+    if (!is.null(brief) && !is.null(cfg$news)) {
+      items <- cod_news_items(brief, cfg$news)
+      m <- cod_news_matrix(cand, items, cfg$news, history, dt)
+      # first the story (odds from its rank and best fit), then the chart within it
+      for (salt in 0:9) {
+        sw <- cod_news_story_weights(m, w, cfg$news)
+        if (!any(sw > 0)) break
+        k <- which(cumsum(sw / sum(sw)) > cod_uniform(dt, 100L + salt, reroll))[1]
+        wn <- cod_news_weights(w, m[, k], cfg$news)
+        c <- cod_pick(cand, wn, dt, salt, reroll)
+        i <- which(cand$key == c$key)[1]
+        c$probability <- c$probability * sw[k] / sum(sw)
+        spec <- tryCatch(cod_build(c, d, cfg), error = function(e) NULL)
+        if (!is.null(spec)) {
+          spec$news <- cod_news_card(items[[k]], brief, m[i, k])
+          spec$pick$mode <- "news"
+          break
+        }
+        w[i] <- 0
+      }
+    }
+    if (is.null(spec)) for (salt in 0:9) {
       c <- cod_pick(cand, w, dt, salt, reroll)
       spec <- tryCatch(cod_build(c, d, cfg), error = function(e) NULL)
       if (!is.null(spec)) break
@@ -149,7 +175,8 @@ cod_run <- function(d, cfg, dates, history = NULL, reroll = 0L) {
     spec$explore <- cod_explore_href(spec)
     out[[dt]] <- spec
     history <- rbind(history, data.frame(date = dt, key = spec$key, template = spec$template, iso3 = spec$focus$iso3,
-                                         tech = spec$tech, stringsAsFactors = FALSE))
+                                         tech = spec$tech, news_event = if (is.null(spec$news)) "" else spec$news$event_id,
+                                         stringsAsFactors = FALSE))
   }
   out
 }
