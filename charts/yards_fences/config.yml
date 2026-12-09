@@ -1,0 +1,24 @@
+# Yards & Fences publication charts: input roots.
+# Each key is a folder that chart scripts read through yf_in("<key>", "<file>") (scripts/lib_render.R), which logs the
+# exact file, size, timestamp and md5 to data/inputs_used/<figure>.csv. Override any key with an environment variable
+# YF_<KEY> (e.g. YF_POSTURE_OUTPUTS=/path/to/outputs). "~" expands to the user's home; relative paths resolve against
+# the repository root. "repo" (this checkout) is always available and needs no entry.
+#
+# Vintage pinned 2026-12-09: the canonical posture run is the supply-depth rebuild merged to main as c1bbb369
+# (PR #385, 2026-12-05; 64-economy trusted network, 2024 trade, GCIM battery remap). The Explorer's AIB bundle is the
+# current-trade 64-scope run. The tariff inputs are the trade-fence explainer's Aug 2026 observed + Dec 4 2026 snapshot.
+inputs:
+  # strategic_position_tbl.rds, strategic_posture_layers_tbl.rds, aib/ (2024-trade 64-scope AIB run used by the posture)
+  posture_outputs: ~/osi-worktrees/rebuild/data/rb/processed/outputs
+  # processed theme tables of the same run (geo_alignment_tbl.rds, critical_minerals_*, market shares, LCOE, FDI ...)
+  processed: ~/osi-worktrees/rebuild/data/rb/processed
+  # AIB run behind the published Explorer bundle (current trade, 64-economy scope)
+  aib_current: ~/osi-worktrees/xreview/data/processed/outputs/aib_current64
+  # US trade restrictiveness cells/goods (scripts/28)
+  tri_outputs: ~/osi-worktrees/tri/data/processed/outputs
+  # trade-fence explainer package (05_yards_fences_audit.csv etc.; Dec 4 2026 snapshot)
+  tri_explainer: ~/osi-worktrees/tri/outputs/trade_fence_explainer
+  # raw data of the canonical stages worktree (Atlas, Comtrade, IEA, GCIM ...)
+  raw: ~/osi-worktrees/stages/data/raw
+  # cached Atlas HS92 export panel built by Chart of the Day
+  atlas_cache: ~/osi-worktrees/cod/outputs/chart_of_day/cache
