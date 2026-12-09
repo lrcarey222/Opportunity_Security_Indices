@@ -132,9 +132,13 @@ for (codes in list(c("Z", "1"))) {
 
 # Treasury OTA tax expenditure workbooks.
 te_dir <- file.path(raw_dir, "treasury_te"); dir.create(te_dir, recursive = TRUE, showWarnings = FALSE)
-for (ed in c("FY2023", "FY2024-update", "FY2025", "FY2026", "FY2027")) {
+# FY2020-FY2022 editions give FY2018-FY2020 as their first (current-law) year, so the series starts in FY2018. Treasury
+# posts the FY2021 edition without the "FY" (Tax-Expenditures-2021.xlsx); it is saved under the FY name scripts/48 reads.
+te_src <- c("FY2020" = "FY2020", "FY2021" = "2021", "FY2022" = "FY2022", "FY2023" = "FY2023", "FY2024-update" = "FY2024-update",
+            "FY2025" = "FY2025", "FY2026" = "FY2026", "FY2027" = "FY2027")
+for (ed in names(te_src)) {
   f <- file.path(te_dir, paste0("Tax-Expenditures-", ed, ".xlsx"))
   if (file.exists(f) && !refresh) next
-  writeBin(fetch(paste0("https://home.treasury.gov/system/files/131/Tax-Expenditures-", ed, ".xlsx")), f)
+  writeBin(fetch(paste0("https://home.treasury.gov/system/files/131/Tax-Expenditures-", te_src[[ed]], ".xlsx")), f)
 }
 message("Raw files in ", raw_dir)

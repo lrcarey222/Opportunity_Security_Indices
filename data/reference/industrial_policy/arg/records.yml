@@ -3,7 +3,7 @@
 # Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
 # GTA NIPO and IEA PAMS entries folded in (arg/nipo_screen.csv and arg/pams_screen.csv record every candidate as
 # folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
-# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+# evidence were source-checked on 2026-12-08 (fact_checks.csv in this folder). Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
 
 records:
 
@@ -23,7 +23,7 @@ records:
       - {tech: Batteries, stage: Refining, reach: direct, confidence: medium}
       - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: medium}
       - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
-      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: medium, note: "Copper projects (Los Azules, Vicuna) approved or applying (verify)."}
+      - {tech: Electric Grid, stage: Extraction, reach: direct, confidence: medium, note: "Copper projects approved under RIGI: Los Azules (Res. 1553/2025, Oct 2025) and Vicuna (approved Jun 2026, Res. 1154/2026, Boletin Oficial 30 Jul 2026)."}
       - {tech: Oil, stage: Extraction, reach: direct, confidence: medium}
       - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
       - {tech: Gas, stage: Deployment, reach: indirect, confidence: low, note: "Export pipeline and LNG."}
@@ -32,12 +32,12 @@ records:
       targeted_constraints: {value: [high_capital_cost, external_constraints], confidence: high, source: "Law 27.742 (Ley Bases), Title VII"}
       legal_form: {value: statute, confidence: high, source: "Law 27.742 (Ley Bases), Title VII"}
       duration_years: {value: 30, confidence: medium, source: "Law 27.742 (Ley Bases), Title VII"}
-      reversal_risk: {value: medium, confidence: low, source: "Law 27.742 (Ley Bases), Title VII", evidence: "Opposition parties have pledged to review it (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: "Law 27.742 (Ley Bases), Title VII", evidence: "Kirchnerist opposition opposes RIGI; Maximo Kirchner has made auditing it a 2027 campaign banner, though other Peronist governors disagree."}
       coverage_band: {value: segment, confidence: medium, source: "Law 27.742 (Ley Bases), Title VII"}
       owner: {value: "Ministry of Economy", confidence: high, source: "Law 27.742 (Ley Bases), Title VII"}
       conditionality: {value: eligibility_only, confidence: medium, source: "Law 27.742 (Ley Bases), Title VII", evidence: "USD 200m minimum and 40% invested within two years."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ARG-MINING-INVESTMENT-LAW
     country: ARG
     policy_name: "Mining Investment Law 24.196: 30-year fiscal stability, provincial royalty cap of 3% at mine mouth, double deduction of exploration costs and import duty exemption"
@@ -60,7 +60,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Law 24.196 (1993)"}
       owner: {value: "Secretariat of Mining", confidence: high, source: "Law 24.196 (1993)"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ARG-YPF-STATE
     country: ARG
     policy_name: "State majority ownership of YPF (51% since the 2012 expropriation) and state bank investment"
@@ -83,7 +83,7 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "Law 26.741"}
       owner: {value: "Federal government / provinces", confidence: high, source: "Law 26.741"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ARG-PLAN-GAS
     pams_ids: [6273]
     country: ARG
@@ -103,11 +103,11 @@ records:
       targeted_constraints: {value: [price_volatility_forward_markets, demand_creation], confidence: high, source: "Decree 892/2020"}
       legal_form: {value: executive_action, confidence: high, source: "Decree 892/2020"}
       duration_years: {value: 8, confidence: medium, source: "Decree 892/2020"}
-      reversal_risk: {value: medium, confidence: low, source: "Decree 892/2020", evidence: "The 2024 government is moving gas pricing to the market (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: "Decree 892/2020", evidence: "Milei government is deregulating gas: Decree 26/2026 kept Plan Gas.Ar contracts but set a uniform annual price and moved to targeted subsidies."}
       coverage_band: {value: majority, confidence: medium, source: "Decree 892/2020"}
       owner: {value: "Secretariat of Energy", confidence: high, source: "Decree 892/2020"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ARG-HYDROCARBON-EXPORT-REGIME
     country: ARG
     policy_name: "Hydrocarbon export regime: export tax credit certificates and free export of crude and gas under the 2024 Bases Law"
@@ -128,7 +128,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Law 27.742; Decree 929/2013"}
       owner: {value: "Secretariat of Energy", confidence: high, source: "Law 27.742; Decree 929/2013"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ARG-GAS-PIPELINE-BUILD
     country: ARG
     policy_name: "State-built gas transport: Perito Moreno (Nestor Kirchner) pipeline and reversal of the Northern pipeline to carry Vaca Muerta gas"
@@ -149,7 +149,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "ENARSA"}
       owner: {value: "ENARSA", confidence: high, source: "ENARSA"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ARG-RENEWABLES-LAW
     pams_ids: [2513]
     country: ARG
@@ -173,7 +173,7 @@ records:
       owner: {value: "Secretariat of Energy / CAMMESA", confidence: high, source: "Law 27.191 (2015)"}
     spillovers: []
     analyst_notes: "RenovAr rounds ended in 2019; MATER corporate contracting continues."
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ARG-DISTRIBUTED-GENERATION
     pams_ids: [6159, 8055]
     country: ARG
@@ -192,9 +192,9 @@ records:
       legal_form: {value: statute, confidence: high, source: "Law 27.424 (2017)"}
       coverage_band: {value: market_wide, confidence: medium, source: "Law 27.424 (2017)"}
       owner: {value: "Secretariat of Energy", confidence: high, source: "Law 27.424 (2017)"}
-      implementation_capacity: {value: thin, confidence: low, source: "Law 27.424 (2017)", evidence: "Only some provinces have adhered (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Law 27.424 (2017)", evidence: "Most provinces have adhered: 18 provincial jurisdictions were in the regime per the 2024 Secretaria de Energia progress report; some holdouts remain."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ARG-STORAGE-AUCTION
     pams_ids: [10349]
     country: ARG
@@ -216,11 +216,11 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Resolution 67/2025"}
       owner: {value: "Secretariat of Energy / CAMMESA", confidence: high, source: "Resolution 67/2025"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: ARG-NUCLEAR-PROGRAMME
     pams_ids: [9873]
     country: ARG
-    policy_name: "CNEA nuclear programmes: CAREM small reactor (paused 2024), RA-10, Atucha I life extension and the Argentine Nuclear Plan for SMRs (2024)"
+    policy_name: "CNEA nuclear programmes: CAREM small reactor (suspended early 2025 at 63% progress), RA-10, Atucha I life extension and the Argentine Nuclear Plan for SMRs (2024)"
     source_database: iea_pams
     source_ids: ["CNEA budget programme"]
     status: in_force
@@ -238,10 +238,10 @@ records:
       legal_form: {value: budget_appropriation, confidence: high, source: "CNEA budget programme"}
       coverage_band: {value: majority, confidence: medium, source: "CNEA budget programme"}
       owner: {value: "CNEA / NASA", confidence: high, source: "CNEA budget programme"}
-      implementation_capacity: {value: thin, confidence: low, source: "CNEA budget programme", evidence: "CAREM construction halted in 2024 (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "CNEA budget programme", evidence: "CAREM civil works wound down with layoffs in 2024; CNEA suspended construction in early 2025 at 63% progress and the site is now in conservation."}
       durability: {value: cliff_risk, confidence: low, source: "CNEA budget programme"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: ARG-ADCVD-TRANSFORMERS
     country: ARG
@@ -263,4 +263,52 @@ records:
       owner: {value: "Ministry of Economy", confidence: high, source: "CNCE / Ministry of Economy"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "CNCE / Ministry of Economy"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
+
+  - policy_id: ARG-UNCONVENTIONAL-GAS-INCENTIVE
+    country: ARG
+    policy_name: "Programme to stimulate unconventional gas production (Resolution MINEM 46/2017): guaranteed minimum price for new Vaca Muerta gas, paid by the Treasury (2018-21)"
+    source_database: national_budget
+    source_ids: ["Resolucion MINEM 46/2017"]
+    announcement_date: 2017-03-06
+    status: revised
+    instrument_type_raw: "Production price support"
+    instrument_archetype: production_incentive
+    stated_objectives: [security]
+    financial_value_usd: 2.77e+09
+    mappings:
+      - {tech: Gas, stage: Extraction, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Resolucion MINEM 46/2017"}
+      targeted_constraints: {value: [price_volatility_forward_markets, high_capital_cost], confidence: medium, source: "Resolucion MINEM 46/2017"}
+      legal_form: {value: regulation, confidence: high, source: "Resolucion MINEM 46/2017"}
+      coverage_band: {value: segment, confidence: medium, source: "Resolucion MINEM 46/2017"}
+      owner: {value: "Secretaria de Energia", confidence: high, source: "Resolucion MINEM 46/2017"}
+      reversal_risk: {value: high, confidence: medium, source: "Resolucion MINEM 46/2017", evidence: "Payments capped in 2018 and the scheme superseded by Plan Gas.Ar."}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub arg_subsidies; Treasury payments 2018-22); no NIPO or PAMS entry folded."
+    record_status: source_checked
+
+  - policy_id: ARG-YCRT
+    country: ARG
+    policy_name: "Treasury transfers to the state coal company Yacimientos Carboniferos Rio Turbio (mine and the Rio Turbio coal power plant)"
+    source_database: national_budget
+    source_ids: ["Presupuesto Nacional, transferencias a YCRT"]
+    announcement_date: 2018-01-01
+    status: in_force
+    instrument_type_raw: "Operating transfers"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    financial_value_usd: 5.1e+08
+    mappings:
+      - {tech: Coal, stage: Extraction, reach: direct, confidence: high}
+      - {tech: Coal, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Presupuesto Nacional, transferencias a YCRT"}
+      targeted_constraints: {value: [high_capital_cost], confidence: medium, source: "Presupuesto Nacional, transferencias a YCRT"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Presupuesto Nacional, transferencias a YCRT"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Presupuesto Nacional, transferencias a YCRT"}
+      owner: {value: "Secretaria de Energia / YCRT", confidence: high, source: "Presupuesto Nacional, transferencias a YCRT"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub arg_subsidies; transfers 2018-26); no NIPO or PAMS entry folded."
+    record_status: source_checked

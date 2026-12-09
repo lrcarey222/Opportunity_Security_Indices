@@ -3,7 +3,7 @@
 # Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
 # GTA NIPO and IEA PAMS entries folded in (gbr/nipo_screen.csv and gbr/pams_screen.csv record every candidate as
 # folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
-# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+# evidence were source-checked on 2026-12-08 (fact_checks.csv in this folder). Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
 
 records:
 
@@ -34,7 +34,7 @@ records:
       monitoring: {value: metrics_review_adjust, confidence: low, source: "Energy Act 2013"}
       durability: {value: stable, confidence: low, source: "Energy Act 2013"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-LDES
     pams_ids: [10922, 11301, 11581]
@@ -57,7 +57,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Ofgem LDES cap and floor"}
       owner: {value: "Ofgem / DESNZ", confidence: high, source: "Ofgem LDES cap and floor"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-DRIVE35-ATF
     pams_ids: [5413, 5924, 11115]
@@ -84,7 +84,7 @@ records:
       owner: {value: "DBT / Advanced Propulsion Centre", confidence: high, source: "DRIVE35"}
       conditionality: {value: performance_linked, confidence: medium, source: "DRIVE35"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-UKEF-AUTO
     country: GBR
@@ -105,7 +105,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "UK Export Finance"}
       owner: {value: "UKEF", confidence: high, source: "UK Export Finance"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-ZEV-MANDATE
     pams_ids: [6247]
@@ -125,12 +125,12 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "Vehicle Emissions Trading Schemes Order 2023"}
       targeted_constraints: {value: [demand_creation], confidence: high, source: "Vehicle Emissions Trading Schemes Order 2023"}
       legal_form: {value: statute, confidence: high, source: "Vehicle Emissions Trading Schemes Order 2023"}
-      reversal_risk: {value: medium, confidence: low, source: "Vehicle Emissions Trading Schemes Order 2023", evidence: "Flexibilities added April 2025 (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: "Vehicle Emissions Trading Schemes Order 2023", evidence: "Flexibilities added April 2025: CO2-credit transfers extended to 2029, higher 2025-26 borrowing caps, fine cut to GBP 12,000 per car, full and plug-in hybrids allowed to 2035."}
       materiality_stringency_band: {value: high, confidence: low, source: "Vehicle Emissions Trading Schemes Order 2023"}
       coverage_band: {value: market_wide, confidence: medium, source: "Vehicle Emissions Trading Schemes Order 2023"}
       owner: {value: "DfT", confidence: high, source: "Vehicle Emissions Trading Schemes Order 2023"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-ELECTRIC-CAR-GRANT
     country: GBR
@@ -153,7 +153,7 @@ records:
       owner: {value: "DfT / OZEV", confidence: high, source: "Electric Car Grant"}
       conditionality: {value: eligibility_only, confidence: medium, source: "Electric Car Grant"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-EV-CHARGING
     pams_ids: [1797, 1819, 1892, 1922, 1974, 4075, 4250, 6825, 8000, 8050, 11312, 11314]
@@ -174,7 +174,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "OZEV programmes"}
       owner: {value: "DfT / OZEV", confidence: high, source: "OZEV programmes"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-NATIONAL-WEALTH-FUND
     country: GBR
@@ -198,7 +198,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "National Wealth Fund"}
       owner: {value: "NWF", confidence: high, source: "National Wealth Fund"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-GREAT-BRITISH-ENERGY
     country: GBR
@@ -212,16 +212,16 @@ records:
     mappings:
       - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
       - {tech: Solar, stage: Deployment, reach: direct, confidence: medium}
-      - {tech: Wind, stage: Components, reach: direct, confidence: low, note: "Supply-chain investments (verify)."}
+      - {tech: Wind, stage: Components, reach: direct, confidence: low, note: "Supply-chain investments: GBP 1bn Energy Engineered in the UK, incl GBP 300m Supply Chain Fund (offshore wind, networks; opened Dec 2025) and GBP 40m ITM Power equity (Apr 2026)."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Great British Energy Act 2025"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Great British Energy Act 2025"}
       legal_form: {value: statute, confidence: high, source: "Great British Energy Act 2025"}
       coverage_band: {value: segment, confidence: medium, source: "Great British Energy Act 2025"}
       owner: {value: "Great British Energy", confidence: high, source: "Great British Energy Act 2025"}
-      implementation_capacity: {value: thin, confidence: low, source: "Great British Energy Act 2025", evidence: "New body (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Great British Energy Act 2025", evidence: "New body: Great British Energy Act 2025 (Royal Assent 15 May 2025); HQ Aberdeen; permanent CEO Dan McGrail from June 2025; first annual report covers Oct 2024 to Mar 2026."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-WIND-GRID-MFG
     country: GBR
@@ -245,7 +245,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Offshore wind manufacturing support"}
       owner: {value: "DESNZ / Scottish Enterprise / UKEF", confidence: high, source: "Offshore wind manufacturing support"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-GRID-CONNECTIONS-REFORM
     country: GBR
@@ -268,7 +268,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Ofgem connections reform"}
       owner: {value: "Ofgem / NESO", confidence: high, source: "Ofgem connections reform"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-PLANNING-REFORM
     country: GBR
@@ -291,7 +291,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Planning and Infrastructure Act 2025"}
       owner: {value: "MHCLG / DESNZ", confidence: high, source: "Planning and Infrastructure Act 2025"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-RIIO-NETWORKS
     pams_ids: [6010]
@@ -314,7 +314,7 @@ records:
       owner: {value: "Ofgem", confidence: high, source: "Ofgem RIIO"}
       monitoring: {value: metrics_review_adjust, confidence: low, source: "Ofgem RIIO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-SIZEWELL-RAB
     country: GBR
@@ -337,7 +337,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Nuclear Energy (Financing) Act 2022"}
       owner: {value: "DESNZ / NWF", confidence: high, source: "Nuclear Energy (Financing) Act 2022"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-SMR-PROGRAMME
     country: GBR
@@ -360,7 +360,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Great British Energy - Nuclear"}
       owner: {value: "GBE-N / DESNZ", confidence: high, source: "Great British Energy - Nuclear"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-NUCLEAR-FUEL
     country: GBR
@@ -381,7 +381,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Nuclear Fuel Fund"}
       owner: {value: "DESNZ", confidence: high, source: "Nuclear Fuel Fund"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-CRITICAL-MINERALS
     country: GBR
@@ -404,7 +404,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "UK Critical Minerals Strategy"}
       owner: {value: "DBT", confidence: high, source: "UK Critical Minerals Strategy"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-H2-SUPPORT
     pams_ids: [11943, 12226]
@@ -428,7 +428,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Hydrogen Production Business Model"}
       owner: {value: "DESNZ", confidence: high, source: "Hydrogen Production Business Model"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-VAT-RELIEF
     pams_ids: [18, 7676]
@@ -451,7 +451,7 @@ records:
       owner: {value: "HMRC", confidence: high, source: "VAT Act 1994 Sch 7A"}
       durability: {value: cliff_risk, confidence: low, source: "VAT Act 1994 Sch 7A"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-METHANE
     pams_ids: [5273, 7833]
@@ -472,7 +472,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "NSTA"}
       owner: {value: "NSTA", confidence: high, source: "NSTA"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-OIL-GAS-LICENSING
     pams_ids: [5846, 5847]
@@ -497,7 +497,7 @@ records:
     spillovers:
       - {tech: Oil, stage: Extraction, direction: negative, mechanism: "No new exploration licences; windfall levy on profits.", source: analyst}
       - {tech: Gas, stage: Extraction, direction: negative, mechanism: "No new exploration licences; windfall levy on profits.", source: analyst}
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-FUEL-STOCKS
     pams_ids: [10643]
@@ -519,7 +519,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Oil Stocking Order 2012"}
       owner: {value: "DESNZ", confidence: high, source: "Oil Stocking Order 2012"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-UKEF-ENERGY-EXPORTS
     country: GBR
@@ -542,7 +542,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "UK Export Finance"}
       owner: {value: "UKEF", confidence: high, source: "UK Export Finance"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-ADCVD-SOLAR-BATTERY-INPUTS
     country: GBR
@@ -565,7 +565,7 @@ records:
       owner: {value: "TRA", confidence: high, source: "Trade Remedies Authority"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "Trade Remedies Authority"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-ETS
     country: GBR
@@ -586,7 +586,7 @@ records:
       owner: {value: "UK ETS Authority", confidence: high, source: "Greenhouse Gas Emissions Trading Scheme Order 2020"}
     spillovers:
       - {tech: Gas, stage: Deployment, direction: negative, mechanism: "Carbon cost on gas generation.", source: analyst}
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-EU-EV-ROO
     pams_ids: [10504]
@@ -608,7 +608,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "EU-UK TCA"}
       owner: {value: "DBT", confidence: high, source: "EU-UK TCA"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: UK-COAL-PHASEOUT
     country: GBR
@@ -629,7 +629,61 @@ records:
     spillovers:
       - {tech: Coal, stage: Extraction, direction: negative, mechanism: "No new coal mine licences.", source: analyst}
     analyst_notes: "Recorded for context only; no mappings."
-    record_status: pilot_unreviewed
+    record_status: source_checked
+
+  - policy_id: UK-NZIP
+    country: GBR
+    policy_name: "Net Zero Innovation Portfolio (GBP 1bn, 2021-25): competitions for long-duration storage, hydrogen supply, floating offshore wind and other clean-energy innovation"
+    source_database: national_budget
+    source_ids: ["DESNZ Net Zero Innovation Portfolio"]
+    source_url: "https://www.gov.uk/government/collections/net-zero-innovation-portfolio"
+    announcement_date: 2021-04-01
+    status: in_force
+    instrument_type_raw: "Innovation competitions"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [competitiveness, deployment]
+    financial_value_usd: 1.27e+09
+    mappings:
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium, note: "Longer-duration storage demonstration competitions."}
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium, note: "Low-carbon hydrogen supply competitions."}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium, note: "Floating offshore wind demonstration."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "DESNZ Net Zero Innovation Portfolio"}
+      targeted_constraints: {value: [technology_performance_risk, rd_underinvestment], confidence: high, source: "DESNZ Net Zero Innovation Portfolio"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "DESNZ Net Zero Innovation Portfolio"}
+      duration_years: {value: 4, confidence: high, source: "DESNZ Net Zero Innovation Portfolio", evidence: "2021-25 portfolio."}
+      coverage_band: {value: firm_specific, confidence: medium, source: "DESNZ Net Zero Innovation Portfolio"}
+      owner: {value: "DESNZ", confidence: high, source: "DESNZ Net Zero Innovation Portfolio"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub gbr_subsidies; GBP 1bn portfolio 2021-25); no NIPO or PAMS entry folded."
+    record_status: source_checked
+
+  - policy_id: UK-FARADAY
+    country: GBR
+    policy_name: "Faraday Battery Challenge (UKRI, 2017-): battery research, scale-up and the UK Battery Industrialisation Centre"
+    source_database: national_budget
+    source_ids: ["UKRI Faraday Battery Challenge"]
+    announcement_date: 2017-07-24
+    status: in_force
+    instrument_type_raw: "Research and scale-up funding"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [competitiveness]
+    financial_value_usd: 7.8e+08
+    mappings:
+      - {tech: Batteries, stage: Components, reach: direct, confidence: high, note: "Materials and cell research."}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high, note: "UK Battery Industrialisation Centre scale-up lines."}
+      - {tech: Batteries, stage: Recovery, reach: indirect, confidence: low}
+      - {tech: Electric Vehicles, stage: Components, reach: indirect, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "UKRI Faraday Battery Challenge"}
+      targeted_constraints: {value: [rd_underinvestment, technology_performance_risk], confidence: high, source: "UKRI Faraday Battery Challenge"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "UKRI Faraday Battery Challenge"}
+      duration_years: {value: 8, confidence: medium, source: "UKRI Faraday Battery Challenge", evidence: "Phases 2017-22 and 2022-25."}
+      coverage_band: {value: segment, confidence: medium, source: "UKRI Faraday Battery Challenge"}
+      owner: {value: "UKRI Innovate UK", confidence: high, source: "UKRI Faraday Battery Challenge"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub gbr_subsidies; programme spend 2018-23); no NIPO or PAMS entry folded."
+    record_status: source_checked
 
   - policy_id: UK-CEIS
     country: GBR
