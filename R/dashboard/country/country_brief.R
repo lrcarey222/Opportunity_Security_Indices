@@ -564,7 +564,7 @@ country_brief_division <- function(core, iso3, tb) {
 
 # The full facts object of one economy's brief.
 country_brief_facts <- function(core, detail, aib, managed, iso3, cfg, as_of_label, editions = list(), aib_created = NULL, policy_design = NULL,
-                                dcfg = NULL, dev = NULL, treat_as_allied = character()) {
+                                dcfg = NULL, dev = NULL, treat_as_allied = character(), pol_in = NULL) {
   core_cells <- country_brief_core_cells(core)
   tb <- country_brief_tables(core, detail, iso3, core_cells)
   # evidence gating (2026-11-03): the review cases, kept out of every headline
@@ -662,6 +662,14 @@ country_brief_facts <- function(core, detail, aib, managed, iso3, cfg, as_of_lab
               high_fence_order = I(names(high)), lists = lists, policy_gaps_order = I(gp$key), low_cases_order = I(lc$key),
               deploy_order = I(dr$key), review_order = I(rvk), shared = shared, shared_order = I(names(shared)), aib = aibf)
   if (!is.null(dvf)) out$dev <- dvf
+  # the policy-strength module and public spending (2026-12-08; country_brief_policy.R): pol_in = list(slice,
+  # means, records, lenses, spend, te_proj), each optional
+  if (!is.null(pol_in$slice)) {
+    pf <- country_brief_policy_facts(pol_in$slice, pol_in$means, pol_in$records %||% list(), pol_in$lenses, tb, cfg)
+    if (!is.null(pf)) { out$pol <- pf$pol; out$pol_order <- I(pf$order) }
+    sf <- country_brief_spend_facts(pol_in$spend, pol_in$te_proj, tb, cfg)
+    if (!is.null(sf)) out$spend <- sf
+  }
   out
 }
 

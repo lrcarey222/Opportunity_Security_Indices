@@ -1,9 +1,15 @@
-# Australia inputs: 11 headline technologies x six stages (methodology 0.8.0; draft, unreviewed)
+# Australia inputs: 11 headline technologies x six stages (methodology 0.9.0; reviewed 2026-12-08)
+
+**Review status (2026-12-08): reviewed.** Every "verify" fact was checked against sources
+(`fact_checks.csv`), the subsidy-value ledger was
+crosswalked against the records (1 programme added), and every maturity and competitive-position call was reviewed. NEIS accepted every
+proposed change the same day; they are listed in `docs/industrial_policy_strength_decision_sheet_4set.md` (cells overridden there
+carry `position_source = analyst` and the item number in `context_note`).
 
 | File | What it holds |
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of Australia's capability, not the technology, all low confidence), rationale, objectives from the AIB strategic choice, competitive position (derived) and demand base (producing stages). |
-| `records.yml` | 42 policy records from GTA NIPO, IEA PAMS and statute, generated from compact definitions; "verify" marks facts not in the repo's evidence. |
+| `records.yml` | 44 policy records from GTA NIPO, IEA PAMS, statute and the subsidy-value ledger; facts source-checked 2026-12-08 (`fact_checks.csv`). |
 | `nipo_screen.csv` | All 236 Australia NIPO measures linked to these cells (December 2026 extract): 127 folded, 109 excluded. |
 | `pams_screen.csv` | All 130 IEA PAMS candidates: 53 folded, 77 excluded. |
 

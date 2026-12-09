@@ -33,6 +33,8 @@ output*/
 !outputs/
 outputs/*
 !outputs/trade_fence_explainer/
+# The federal spending tracker outputs are versioned, gzipped (outputs/federal_spending/README.md).
+!outputs/federal_spending/
 !data/raw/2026-01-10/
 !data/raw/2026-01-10/GTA NIPO - February 2026.xlsx
 

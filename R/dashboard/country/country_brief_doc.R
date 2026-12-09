@@ -345,7 +345,10 @@ country_brief_lint <- function(parsed, res, sents, cfg, fill, names = character(
   for (tid in names(cfg$brief$tables)) {
     tc <- cfg$brief$tables[[tid]]
     at <- names(gen_at)[gen_at == tid]
-    if (!length(at)) { if (isTRUE(tc$required)) add("error", "structure", sprintf("generated table '%s' is missing", tid)) }
+    # required_unless: another generated table that takes its place (the policy module's table replaces the
+    # alignment table, 2026-12-08)
+    alt <- tc$required_unless
+    if (!length(at)) { if (isTRUE(tc$required) && !(!is.null(alt) && alt %in% gen_at)) add("error", "structure", sprintf("generated table '%s' is missing", tid)) }
     else if (!identical(at[1], tc$section)) add("error", "structure", sprintf("generated table '%s' must sit in section '%s'", tid, tc$section))
   }
   for (s in parsed$sections) for (b in s$blocks) if (identical(b$type, "figure") && !b$id %in% names(cfg$brief$figures)) add("error", "structure", sprintf("unknown figure '%s'", b$id), s$n)
@@ -415,6 +418,8 @@ country_brief_lint <- function(parsed, res, sents, cfg, fill, names = character(
   wc <- country_brief_word_counts(res)
   hard <- unlist(cfg$brief$words_total_hard)
   soft <- unlist(cfg$brief$words_total)
+  # a brief that carries the policy-strength module's section gets its extra words (config brief.policy_module)
+  if ("policy_module" %in% gen_at) { xw <- cfg$brief$policy_module$extra_words %||% 0; hard[2] <- hard[2] + xw; soft[2] <- soft[2] + xw }
   if (wc$main < hard[1] || wc$main > hard[2]) add("error", "words", sprintf("main text %d words (hard bounds %d-%d)", wc$main, hard[1], hard[2]))
   else if (wc$main < soft[1] || wc$main > soft[2]) add("warning", "words", sprintf("main text %d words (aim %d-%d)", wc$main, soft[1], soft[2]))
   sev <- vapply(items, function(x) x$severity, "")
