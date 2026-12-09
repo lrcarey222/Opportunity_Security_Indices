@@ -1,4 +1,4 @@
-# Industrial Policy Strength: Brazil, Mexico, Argentina, Indonesia, Saudi Arabia, South Africa, Turkiye and Russia decisions for NEIS (methodology 0.9.0, 2026-12-08)
+# Industrial Policy Strength: Brazil, Mexico, Argentina, Indonesia, Saudi Arabia, South Africa, Turkiye and Russia decisions for NEIS (methodology 0.9.0, 2026-12-08; answered 2026-12-09)
 
 Fourth batch beyond the US pilot; with it every G20 set except China has had the full treatment. Every "verify" fact
 checked against sources, the subsidy-value ledgers crosswalked against the records (Russia has no ledger), and every
@@ -45,3 +45,9 @@ All other derived positions were reviewed and kept.
 15 distinct claims (8 confirmed, 5 partly, 2 corrected, 0 unverifiable), by set: Brazil 3 (2 of them composite records),
 Mexico 1, Argentina 5, Indonesia 2, Saudi Arabia 1, South Africa 2, Turkiye 1; Russia had none. Verdicts and sources in
 each set's `fact_checks.csv`.
+
+## NEIS answers (2026-12-09), applied
+
+All 13 items accepted (B1-B9, D1-D4). Scores are those reported above; the overridden cells' `context_note` now reads
+"Position accepted by NEIS 2026-12-09 (item)", every context in the eight sets reads "Reviewed", and records carry
+`record_status: source_checked`. With this batch every G20 set except China has been reviewed.

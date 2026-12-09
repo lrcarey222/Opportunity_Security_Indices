@@ -1,9 +1,9 @@
-# Saudi Arabia inputs: 11 headline technologies x six stages (methodology 0.9.0; analyst-reviewed 2026-12-08, awaiting NEIS)
+# Saudi Arabia inputs: 11 headline technologies x six stages (methodology 0.9.0; reviewed 2026-12-08/09)
 
-**Review status (2026-12-08): analyst-reviewed, awaiting NEIS.** Every "verify" fact was checked against sources
+**Review status (2026-12-09): reviewed.** Every "verify" fact was checked against sources
 (`fact_checks.csv`), the subsidy-value ledger was
-crosswalked against the records (nothing missing), and every maturity and competitive-position call was reviewed. Proposed changes
-are applied and listed for NEIS sign-off in `docs/industrial_policy_strength_decision_sheet_8set.md` (cells overridden there
+crosswalked against the records (nothing missing), and every maturity and competitive-position call was reviewed. NEIS accepted every
+proposed change on 2026-12-09; they are listed in `docs/industrial_policy_strength_decision_sheet_8set.md` (cells overridden there
 carry `position_source = analyst` and the item number in `context_note`).
 
 | File | What it holds |
