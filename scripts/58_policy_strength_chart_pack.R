@@ -89,7 +89,7 @@ rho <- if (!is.null(sc)) stats::cor(sc$strength, sc$net_pct, method = "spearman"
 note_ips <- paste(sprintf("Note: NEIS Industrial Policy Strength, methodology %s, records to 30 November 2026.", paste(version, collapse = "/")),
                   "Strength (0-100) scores how well recorded policies cover the binding constraints of each technology x stage cell given its maturity and competitive position;",
                   "it measures design fit, not money. Clean technologies: batteries, EVs, solar, wind, grid, nuclear, hydrogen, geothermal.")
-note_depth <- sprintf("Record depth is uneven (United States %d programmes, Argentina %d), and judgements are draft outside the US pilot and the nine reviewed sets (Japan, Korea, Germany, France, Italy, India, Canada, UK, Australia: facts source-checked, calls signed off by NEIS, December 2026).",
+note_depth <- sprintf("Record depth is uneven (United States %d programmes, Argentina %d), and judgements are draft only for China and the US cells outside the pilot (the other 17 sets were source-checked and signed off by NEIS in December 2026).",
                       g("USA", "records"), g("ARG", "records"))
 note_china <- "China scores low by design: its mature, export-leading cells need little, so large deployment subsidies earn little fit."
 src <- "Source: NEIS Industrial Policy Strength records (GTA NIPO, IEA Policies and Measures, national sources); AIB Explorer need. Method: docs/industrial-policy-strength-methodology.md."
@@ -221,7 +221,7 @@ deck <- list(
     "Targeting by technology and stage is the norm; heavy but poorly fitted support is common in big spenders.",
     sprintf("Of %d high-need cells, only %d have strong policy: the biggest gains are well-aimed instruments where need is highest.", n_high, ngv(IPP_BAND[4])))),
   caveats = I(c(
-    sprintf("Strength is a design-fit score (methodology %s), proposed and not yet externally reviewed; beyond the US pilot, nine sets are reviewed (Japan, Korea, Germany, France, Italy, India, Canada, UK, Australia: facts source-checked, calls signed off by NEIS); China and the other eight sets are draft.", paste(version, collapse = "/")),
+    sprintf("Strength is a design-fit score (methodology %s), proposed and not yet externally reviewed; beyond the US pilot, 17 sets are reviewed (facts source-checked, calls signed off by NEIS, December 2026); only China and the US cells outside the pilot are draft.", paste(version, collapse = "/")),
     sprintf("Record depth is uneven: %d programmes for the United States, %d to %d elsewhere; a thin record lowers the score.", g("USA", "records"),
             min(sm$records[sm$country != "USA"]), max(sm$records[sm$country != "USA"])),
     "China scores low by design (mature leaders need little); it is not a measure of how much China supports its industries.",
