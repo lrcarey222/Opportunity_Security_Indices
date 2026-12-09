@@ -3,7 +3,7 @@
 # Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
 # GTA NIPO and IEA PAMS entries folded in (rus/nipo_screen.csv and rus/pams_screen.csv record every candidate as
 # folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
-# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+# evidence were source-checked on 2026-12-08 (fact_checks.csv in this folder). Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
 
 records:
 
@@ -30,7 +30,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Federal Law 317-FZ (2007)"}
       owner: {value: "Rosatom", confidence: high, source: "Federal Law 317-FZ (2007)"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: RUS-NUCLEAR-EXPORT-FINANCE
     country: RUS
     policy_name: "State loans for Rosatom reactor exports (Rooppur, El Dabaa, Paks II) and build-own-operate (Akkuyu)"
@@ -50,7 +50,7 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "Intergovernmental agreements"}
       owner: {value: "Ministry of Finance / Rosatom", confidence: high, source: "Intergovernmental agreements"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: RUS-RES-CSA
     pams_ids: [3263]
     country: RUS
@@ -79,7 +79,7 @@ records:
       owner: {value: "Government / ATS", confidence: high, source: "Decree 449 (2013)"}
       conditionality: {value: performance_linked, confidence: medium, source: "Decree 449 (2013)", evidence: "Payments cut if localisation thresholds are missed."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: RUS-OIL-GAS-TAX-REGIME
     country: RUS
     policy_name: "Oil and gas tax regime: tax manoeuvre with damper and reverse excise for refiners, extraction-tax and export-duty preferences for offshore, Arctic and hard-to-recover reserves, and the profit-based tax"
@@ -101,7 +101,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Tax Code ch. 26 (2018 manoeuvre)"}
       owner: {value: "Ministry of Finance", confidence: high, source: "Tax Code ch. 26 (2018 manoeuvre)"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: RUS-LNG-EXPORT
     country: RUS
     policy_name: "LNG export liberalisation (2013) and tax holidays for Arctic LNG"
@@ -121,7 +121,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Federal Law 318-FZ (2013)"}
       owner: {value: "Government", confidence: high, source: "Federal Law 318-FZ (2013)"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: RUS-GAS-SUPPLY
     pams_ids: [5207]
     country: RUS
@@ -142,7 +142,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Federal Law 69-FZ (1999)"}
       owner: {value: "Government / Gazprom", confidence: high, source: "Federal Law 69-FZ (1999)"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: RUS-FUEL-EXPORT-BANS
     country: RUS
     policy_name: "Temporary bans on gasoline, diesel and jet fuel exports (2024-27) and obligations to sell fuel domestically"
@@ -164,7 +164,7 @@ records:
       owner: {value: "Government", confidence: high, source: "Government decrees"}
     spillovers:
       - {tech: Oil, stage: Refining, direction: negative, mechanism: "Cuts refiners' export revenues.", source: analyst}
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: RUS-OILFIELD-EQUIPMENT
     country: RUS
     policy_name: "Subsidies for domestically made drilling rigs and oilfield equipment (import substitution)"
@@ -185,7 +185,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Ministry of Industry programme"}
       owner: {value: "Minpromtorg", confidence: high, source: "Ministry of Industry programme"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: RUS-IDF-ENERGY-EQUIPMENT
     country: RUS
     policy_name: "Industrial Development Fund loans for power-equipment makers (Power Machines, ODK-STAR, Konar)"
@@ -209,7 +209,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "FRP"}
       owner: {value: "FRP", confidence: high, source: "FRP"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: RUS-PROCUREMENT-LOCALISATION
     country: RUS
     policy_name: "Public procurement localisation for electrical equipment (2026)"
@@ -230,7 +230,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Government decree on procurement"}
       owner: {value: "Government", confidence: high, source: "Government decree on procurement"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: RUS-AUTO-LOCALISATION
     country: RUS
     policy_name: "Automotive localisation: industrial assembly agreements, recycling fee (utilsbor) on imports, procurement preferences, EV purchase subsidies and VEB / IDF loans (Avtotor, Kama, Atom EV)"
@@ -252,7 +252,7 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "Decree 719; utilisation fee rules"}
       owner: {value: "Minpromtorg / VEB.RF / FRP", confidence: high, source: "Decree 719; utilisation fee rules"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: RUS-BATTERY-GIGAFACTORY
     country: RUS
     policy_name: "State aid for lithium-ion cell manufacturing (Rosatom Renera gigafactory, Kaliningrad) and energy-storage R&D"
@@ -275,7 +275,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Government decrees"}
       owner: {value: "Minpromtorg / FRP", confidence: high, source: "Government decrees"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: RUS-CRITICAL-MINERALS
     country: RUS
     policy_name: "State finance for metals projects (VEB / VTB loan for Russian Platinum; energy infrastructure for a new processing plant)"
@@ -298,7 +298,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "VEB.RF"}
       owner: {value: "VEB.RF", confidence: high, source: "VEB.RF"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: RUS-COAL-EXPORT-INFRA
     country: RUS
     policy_name: "Eastern rail corridor expansion for coal exports and coal rail-tariff discounts"
@@ -317,7 +317,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Eastern Polygon programme"}
       owner: {value: "RZD / Government", confidence: high, source: "Eastern Polygon programme"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: RUS-TRADE-REMEDIES
     country: RUS
     policy_name: "EAEU anti-dumping duties on oil-country pipes and aluminium foil"
@@ -340,4 +340,4 @@ records:
       owner: {value: "Eurasian Economic Commission", confidence: high, source: "EEC"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EEC"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked

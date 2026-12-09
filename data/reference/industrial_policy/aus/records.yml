@@ -3,7 +3,7 @@
 # Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
 # GTA NIPO and IEA PAMS entries folded in (aus/nipo_screen.csv and aus/pams_screen.csv record every candidate as
 # folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
-# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+# evidence were source-checked on 2026-12-08 (fact_checks.csv in this folder). Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
 
 records:
 
@@ -21,24 +21,23 @@ records:
       - {tech: Batteries, stage: Refining, reach: direct, confidence: high}
       - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: high}
       - {tech: Wind, stage: Refining, reach: direct, confidence: medium}
-      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: low, note: "Copper and other listed minerals (verify list)."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
       targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
       legal_form: {value: statute, confidence: high, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
       duration_years: {value: 13, confidence: medium, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
       reversal_risk: {value: low, confidence: low, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
-      materiality_stringency_band: {value: medium, confidence: low, source: "Future Made in Australia (Production Tax Credits) Act 2025", evidence: "10% of eligible processing costs; refundable (verify)."}
+      materiality_stringency_band: {value: medium, confidence: low, source: "Future Made in Australia (Production Tax Credits) Act 2025", evidence: "10% of eligible processing and refining expenditure; refundable tax offset, up to 10 years per project between 2027-28 and 2039-40."}
       coverage_band: {value: market_wide, confidence: medium, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
       owner: {value: "Treasury / ATO", confidence: high, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
       conditionality: {value: eligibility_only, confidence: medium, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-CRITICAL-MINERALS-RESERVE
     country: AUS
-    policy_name: "Critical Minerals Strategic Reserve (AUD 1.2bn, 2025): government offtake and stockpiling of critical minerals, rare earths first"
+    policy_name: "Critical Minerals Strategic Reserve (AUD 1bn of offtake plus AUD 150m for stockpiling; legislated April 2026, run by Export Finance Australia): government offtake and stockpiling, rare earths first"
     source_database: statute
     source_ids: ["Critical Minerals Strategic Reserve"]
     announcement_date: 2025-04-24
@@ -54,13 +53,13 @@ records:
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Critical Minerals Strategic Reserve"}
       targeted_constraints: {value: [price_volatility_forward_markets, demand_creation], confidence: high, source: "Critical Minerals Strategic Reserve"}
-      legal_form: {value: executive_action, confidence: medium, source: "Critical Minerals Strategic Reserve", evidence: "Announced 2025; legislation and operating model under way (verify)."}
+      legal_form: {value: statute, confidence: high, source: "Critical Minerals Strategic Reserve", evidence: "Legislated: Export Finance and Insurance Corporation Amendment (Strategic Reserve) Act 2026 passed 31 Mar 2026, in force 1 Apr 2026; delivered via Export Finance Australia."}
       reversal_risk: {value: medium, confidence: low, source: "Critical Minerals Strategic Reserve"}
       coverage_band: {value: segment, confidence: medium, source: "Critical Minerals Strategic Reserve"}
       owner: {value: "Department of Industry / EFA", confidence: high, source: "Critical Minerals Strategic Reserve"}
-      implementation_capacity: {value: thin, confidence: low, source: "Critical Minerals Strategic Reserve", evidence: "Not yet operating (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Critical Minerals Strategic Reserve", evidence: "Legislated Apr 2026; first commitment a non-binding 500 t rare-earth offtake for Arafura Nolans (May 2026); full operation targeted for end-2026."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-CRITICAL-MINERALS-FINANCE
     country: AUS
@@ -85,7 +84,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Export Finance Australia"}
       owner: {value: "EFA; NAIF; CEFC", confidence: high, source: "Export Finance Australia"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-CRITICAL-MINERALS-GRANTS
     pams_ids: [8377]
@@ -112,7 +111,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Department of Industry"}
       owner: {value: "Department of Industry", confidence: high, source: "Department of Industry"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-NRFC
     country: AUS
@@ -137,7 +136,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "National Reconstruction Fund Corporation Act 2023"}
       owner: {value: "NRFC", confidence: high, source: "National Reconstruction Fund Corporation Act 2023"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-WA-LITHIUM-SUPPORT
     country: AUS
@@ -160,11 +159,11 @@ records:
       owner: {value: "Government of Western Australia", confidence: high, source: "Government of Western Australia"}
     spillovers: []
     analyst_notes: "Lithium hydroxide plants (Kemerton, Kwinana) were curtailed in 2024-25 as prices fell."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-ALUMINIUM-SUPPORT
     country: AUS
-    policy_name: "Aluminium and alumina support: Green Aluminium Production Credit, Queensland and Commonwealth AUD 2bn for smelting (2026), Tomago AUD 2.5bn (2026), Queensland Alumina grant"
+    policy_name: "Aluminium and alumina support: Green Aluminium Production Credit (AUD 2bn from 2028-29, not yet legislated), Commonwealth-NSW Tomago package (AUD 2.5bn, Aug 2026), Queensland smelting and alumina support"
     source_database: gta_nipo
     source_ids: ["Green Aluminium Production Credit"]
     nipo_ids: [143284, 153919, 153926, 158573]
@@ -177,11 +176,11 @@ records:
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Green Aluminium Production Credit"}
       targeted_constraints: {value: [import_price_competition, high_capital_cost], confidence: high, source: "Green Aluminium Production Credit"}
-      legal_form: {value: statute, confidence: medium, source: "Green Aluminium Production Credit", evidence: "Production credit legislated; 2026 smelter packages are agreements (verify)."}
+      legal_form: {value: executive_action, confidence: medium, source: "Green Aluminium Production Credit", evidence: "Production credit not legislated: AUD 2bn program from 2028-29, design consulted Oct 2025. Tomago AUD 2.5bn (Aug 2026) is a Commonwealth-NSW agreement."}
       coverage_band: {value: majority, confidence: medium, source: "Green Aluminium Production Credit"}
       owner: {value: "Treasury / DCCEEW", confidence: high, source: "Green Aluminium Production Credit"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-QLD-MANUFACTURING
     country: AUS
@@ -204,7 +203,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Queensland Government"}
       owner: {value: "Queensland Government", confidence: high, source: "Queensland Government"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-BATTERY-BREAKTHROUGH
     pams_ids: [10193]
@@ -224,11 +223,11 @@ records:
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "National Battery Strategy"}
       targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: "National Battery Strategy"}
-      legal_form: {value: administrative_award, confidence: medium, source: "National Battery Strategy", evidence: "First round awarded 2025 (verify)."}
+      legal_form: {value: administrative_award, confidence: medium, source: "National Battery Strategy", evidence: "ARENA program opened Aug 2025 as open, rolling (not rounds); first awards Apr 2026 (about AUD 4m to PowerPlus Energy and Firebird Metals)."}
       coverage_band: {value: firm_specific, confidence: medium, source: "National Battery Strategy"}
       owner: {value: "ARENA / Department of Industry", confidence: high, source: "National Battery Strategy"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-SOLAR-SUNSHOT
     country: AUS
@@ -251,7 +250,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Solar Sunshot"}
       owner: {value: "ARENA", confidence: high, source: "Solar Sunshot"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-FMIA-INNOVATION-FUND
     pams_ids: [9501, 11121]
@@ -274,7 +273,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "ARENA"}
       owner: {value: "ARENA", confidence: high, source: "ARENA"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-ARENA-RDD
     pams_ids: [2952, 3319, 3557, 6552, 6563, 11382, 11536]
@@ -301,7 +300,7 @@ records:
       owner: {value: "ARENA", confidence: high, source: "ARENA"}
       durability: {value: stable, confidence: low, source: "ARENA"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-ARENA-STORAGE
     country: AUS
@@ -322,7 +321,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "ARENA"}
       owner: {value: "ARENA", confidence: high, source: "ARENA"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-CEFC
     pams_ids: [2956, 5901, 6171]
@@ -350,7 +349,7 @@ records:
       owner: {value: "CEFC", confidence: high, source: "CEFC"}
       durability: {value: stable, confidence: low, source: "CEFC"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-REWIRING-THE-NATION
     country: AUS
@@ -372,9 +371,9 @@ records:
       legal_form: {value: statute, confidence: high, source: "Rewiring the Nation"}
       coverage_band: {value: majority, confidence: medium, source: "Rewiring the Nation"}
       owner: {value: "CEFC / DCCEEW", confidence: high, source: "Rewiring the Nation"}
-      implementation_capacity: {value: adequate, confidence: low, source: "Rewiring the Nation", evidence: "Several lines delayed and over budget (verify)."}
+      implementation_capacity: {value: adequate, confidence: low, source: "Rewiring the Nation", evidence: "Several lines delayed and over budget: VNI West now Nov 2031 at about AUD 7.6bn (from 3.2bn); CopperString up to AUD 13.9bn; Marinus costs revised up."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-CIS
     pams_ids: [10095]
@@ -395,14 +394,14 @@ records:
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Capacity Investment Scheme"}
       targeted_constraints: {value: [price_volatility_forward_markets, counterparty_credit_risk, demand_creation, market_design], confidence: high, source: "Capacity Investment Scheme"}
-      legal_form: {value: executive_action, confidence: high, source: "Capacity Investment Scheme", evidence: "Commonwealth-state agreements and tenders (verify)."}
+      legal_form: {value: statute, confidence: high, source: "Capacity Investment Scheme", evidence: "Legislated in the Climate Change Act 2022 by the Electricity Infrastructure Legislation Amendment Act 2025; AEMO Services tenders lead to CIS Agreements, with Commonwealth-state agreements."}
       duration_years: {value: 15, confidence: medium, source: "Capacity Investment Scheme"}
-      reversal_risk: {value: medium, confidence: low, source: "Capacity Investment Scheme", evidence: "Opposition pledged to end it (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: "Capacity Investment Scheme", evidence: "Coalition pledges to repeal the Climate Change Act 2022 (the CIS legal basis) and wants technology-neutral underwriting incl. gas and coal; no explicit pledge to end the CIS found."}
       coverage_band: {value: majority, confidence: medium, source: "Capacity Investment Scheme"}
       owner: {value: "DCCEEW / AEMO Services", confidence: high, source: "Capacity Investment Scheme"}
       conditionality: {value: performance_linked, confidence: medium, source: "Capacity Investment Scheme"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-RET
     pams_ids: [2387, 2561, 3558]
@@ -428,7 +427,7 @@ records:
       durability: {value: cliff_risk, confidence: low, source: "Renewable Energy (Electricity) Act 2000"}
       exit_logic: {value: scheduled_taper, confidence: medium, source: "Renewable Energy (Electricity) Act 2000"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-HOME-BATTERIES
     pams_ids: [5686, 5687]
@@ -447,12 +446,12 @@ records:
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Cheaper Home Batteries Program"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Cheaper Home Batteries Program"}
-      legal_form: {value: statute, confidence: medium, source: "Cheaper Home Batteries Program", evidence: "Implemented through the SRES (verify)."}
-      materiality_gap_coverage: {value: 0.3, confidence: low, source: "Cheaper Home Batteries Program", evidence: "About 30% of installed cost (verify)."}
+      legal_form: {value: statute, confidence: medium, source: "Cheaper Home Batteries Program", evidence: "Implemented through the Small-scale Renewable Energy Scheme: eligible home batteries earn STCs; settings changed by regulation from 1 May 2026."}
+      materiality_gap_coverage: {value: 0.3, confidence: low, source: "Cheaper Home Batteries Program", evidence: "About 30% of installed cost at launch (Jul 2025); from 1 May 2026 support tapers above 14 kWh and the STC factor falls every six months."}
       coverage_band: {value: market_wide, confidence: medium, source: "Cheaper Home Batteries Program"}
       owner: {value: "DCCEEW / Clean Energy Regulator", confidence: high, source: "Cheaper Home Batteries Program"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-COMMUNITY-ENERGY
     pams_ids: [7936, 7937]
@@ -474,7 +473,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Powering Australia"}
       owner: {value: "DCCEEW", confidence: high, source: "Powering Australia"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-NEM-MARKET-RULES
     pams_ids: [6573]
@@ -495,7 +494,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "AEMC rules"}
       owner: {value: "AEMC", confidence: high, source: "AEMC rules"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-DER-STANDARDS
     pams_ids: [6103]
@@ -517,7 +516,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "AS/NZS 4777"}
       owner: {value: "Standards Australia / AEMO", confidence: high, source: "AS/NZS 4777"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-STATE-ENERGY-AGREEMENTS
     pams_ids: [6002, 6312, 6579]
@@ -539,7 +538,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Energy and Emissions Reduction Agreements"}
       owner: {value: "DCCEEW and states", confidence: high, source: "Energy and Emissions Reduction Agreements"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-STATE-RENEWABLE-AUCTIONS
     pams_ids: [5685, 5688]
@@ -562,7 +561,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "State auctions"}
       owner: {value: "State governments", confidence: high, source: "State auctions"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-OFFSHORE-WIND-ACT
     pams_ids: [6584]
@@ -582,9 +581,9 @@ records:
       legal_form: {value: statute, confidence: high, source: "Offshore Electricity Infrastructure Act 2021"}
       coverage_band: {value: segment, confidence: medium, source: "Offshore Electricity Infrastructure Act 2021"}
       owner: {value: "DCCEEW / NOPTA", confidence: high, source: "Offshore Electricity Infrastructure Act 2021"}
-      implementation_capacity: {value: thin, confidence: low, source: "Offshore Electricity Infrastructure Act 2021", evidence: "Several licence holders withdrew in 2025 (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Offshore Electricity Infrastructure Act 2021", evidence: "Several licence holders withdrew in 2025: BlueFloat (Gippsland Dawn), RWE (Kent), AGL (Gippsland Skies), Equinor (Novocastrian, Hunter)."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-ENERGY-INFRASTRUCTURE-COMMISSIONER
     pams_ids: [6578]
@@ -606,7 +605,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "AEIC"}
       owner: {value: "AEIC", confidence: high, source: "AEIC"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-CLEAN-ENERGY-WORKFORCE
     pams_ids: [8254, 8259]
@@ -628,7 +627,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Clean energy workforce"}
       owner: {value: "Commonwealth and states", confidence: high, source: "Clean energy workforce"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-NVES
     pams_ids: [8989]
@@ -652,7 +651,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "New Vehicle Efficiency Standard Act 2024"}
       owner: {value: "DITRDCA", confidence: high, source: "New Vehicle Efficiency Standard Act 2024"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-EV-FBT-EXEMPTION
     pams_ids: [7942]
@@ -674,7 +673,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Treasury Laws Amendment (Electric Car Discount) Act 2022"}
       owner: {value: "Treasury / ATO", confidence: high, source: "Treasury Laws Amendment (Electric Car Discount) Act 2022"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-DRIVING-THE-NATION
     pams_ids: [1969, 7943, 10605, 11400]
@@ -697,7 +696,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Driving the Nation"}
       owner: {value: "DCCEEW / ARENA", confidence: high, source: "Driving the Nation"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-HYDROGEN-PTI
     country: AUS
@@ -716,16 +715,16 @@ records:
       targeted_constraints: {value: [learning_curve_cost, pricing_externalities], confidence: high, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
       legal_form: {value: statute, confidence: high, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
       duration_years: {value: 10, confidence: medium, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
-      materiality_stringency_band: {value: high, confidence: low, source: "Future Made in Australia (Production Tax Credits) Act 2025", evidence: "AUD 2/kg against a cost gap of AUD 4-6/kg (verify)."}
+      materiality_stringency_band: {value: high, confidence: low, source: "Future Made in Australia (Production Tax Credits) Act 2025", evidence: "AUD 2/kg refundable offset covers only part of the gap; renewable hydrogen costs about AUD 5-10/kg (2024 National Hydrogen Strategy)."}
       coverage_band: {value: market_wide, confidence: medium, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
       owner: {value: "Treasury / ATO", confidence: high, source: "Future Made in Australia (Production Tax Credits) Act 2025"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-HYDROGEN-HEADSTART
     pams_ids: [6710, 12217]
     country: AUS
-    policy_name: "Hydrogen Headstart (AUD 4bn): 10-year production contracts for large renewable-hydrogen projects; earlier ARENA hydrogen round; H2Global participation"
+    policy_name: "Hydrogen Headstart (about AUD 3bn after Round 2 was halved in the 2026-27 Budget): 10-year production contracts for large renewable-hydrogen projects; earlier ARENA hydrogen round; H2Global participation"
     source_database: iea_pams
     source_ids: ["Hydrogen Headstart"]
     status: in_force
@@ -743,9 +742,9 @@ records:
       reversal_risk: {value: medium, confidence: low, source: "Hydrogen Headstart"}
       coverage_band: {value: firm_specific, confidence: medium, source: "Hydrogen Headstart"}
       owner: {value: "ARENA", confidence: high, source: "Hydrogen Headstart"}
-      implementation_capacity: {value: thin, confidence: low, source: "Hydrogen Headstart", evidence: "Several shortlisted projects paused (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Hydrogen Headstart", evidence: "Round 1: 2 of 6 shortlisted funded (Murchison AUD 814m, Orica AUD 432m); Origin and Stanwell CQ-H2 withdrew. Round 2 cut to AUD 1bn, 7 shortlisted May 2026."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-GUARANTEE-OF-ORIGIN
     pams_ids: [11222, 11568, 11688]
@@ -768,7 +767,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Future Made in Australia (Guarantee of Origin) Act 2024"}
       owner: {value: "Clean Energy Regulator", confidence: high, source: "Future Made in Australia (Guarantee of Origin) Act 2024"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-STATE-H2
     pams_ids: [5701, 11687, 11709, 12214]
@@ -789,7 +788,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "State hydrogen measures"}
       owner: {value: "State governments", confidence: high, source: "State hydrogen measures"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-SAFEGUARD-MECHANISM
     pams_ids: [1713, 5689]
@@ -815,7 +814,7 @@ records:
     spillovers:
       - {tech: Coal, stage: Extraction, direction: negative, mechanism: "Declining baselines raise compliance costs for coal mines.", source: analyst}
       - {tech: Gas, stage: Refining, direction: negative, mechanism: "Baselines apply to LNG plants.", source: analyst}
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-POWERING-THE-REGIONS
     country: AUS
@@ -837,11 +836,11 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Powering the Regions Fund"}
       owner: {value: "DCCEEW", confidence: high, source: "Powering the Regions Fund"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-REFINERY-PRODUCTION-PAYMENT
     country: AUS
-    policy_name: "Fuel Security Services Payment to the two remaining refineries (2021-2027) and the minimum stockholding obligation"
+    policy_name: "Fuel Security Services Payment to the two remaining refineries (2021-2030, extended March 2026) and the minimum stockholding obligation"
     source_database: gta_nipo
     source_ids: ["Fuel Security Act 2021"]
     nipo_ids: [88416, 106152, 131162, 143213, 143301]
@@ -855,13 +854,13 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "Fuel Security Act 2021"}
       targeted_constraints: {value: [price_volatility_forward_markets, import_price_competition], confidence: high, source: "Fuel Security Act 2021"}
       legal_form: {value: statute, confidence: high, source: "Fuel Security Act 2021"}
-      duration_years: {value: 6, confidence: medium, source: "Fuel Security Act 2021"}
+      duration_years: {value: 9, confidence: medium, source: "Fuel Security Act 2021", evidence: "Payment extended to 30 June 2030 (March 2026; press: Argus)."}
       coverage_band: {value: market_wide, confidence: medium, source: "Fuel Security Act 2021"}
       owner: {value: "DCCEEW", confidence: high, source: "Fuel Security Act 2021"}
-      conditionality: {value: performance_linked, confidence: medium, source: "Fuel Security Act 2021", evidence: "Refiners must keep operating to 2027 (verify)."}
+      conditionality: {value: performance_linked, confidence: medium, source: "Fuel Security Act 2021", evidence: "Refiners must commit to keep refining (to at least mid-2027); the payment was extended to 30 June 2030 and access eased in March 2026."}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "Fuel Security Act 2021"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-FUEL-SECURITY-FACILITY
     country: AUS
@@ -884,7 +883,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Fuel and Fertiliser Security Facility"}
       owner: {value: "EFA / Treasury", confidence: high, source: "Fuel and Fertiliser Security Facility"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-GAS-SUPPLY-INTERVENTIONS
     pams_ids: [6748]
@@ -906,7 +905,7 @@ records:
       owner: {value: "DCCEEW / ACCC", confidence: high, source: "Gas market interventions"}
     spillovers:
       - {tech: Gas, stage: Refining, direction: negative, mechanism: "Export controls and price caps weigh on LNG export margins.", source: analyst}
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-KURRI-KURRI
     pams_ids: [6997, 11701]
@@ -927,7 +926,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Snowy Hydro"}
       owner: {value: "Snowy Hydro / NSW", confidence: high, source: "Snowy Hydro"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-ADCVD-SILICON-METAL
     country: AUS
@@ -949,7 +948,7 @@ records:
       owner: {value: "Anti-Dumping Commission", confidence: high, source: "Anti-Dumping Commission"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "Anti-Dumping Commission"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-ADCVD-CABLES
     country: AUS
@@ -972,7 +971,7 @@ records:
       owner: {value: "Anti-Dumping Commission", confidence: high, source: "Anti-Dumping Commission"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "Anti-Dumping Commission"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-NUCLEAR-PROHIBITION
     country: AUS
@@ -995,7 +994,7 @@ records:
       - {tech: Nuclear, stage: Refining, direction: negative, mechanism: "Conversion and enrichment are prohibited.", source: analyst}
       - {tech: Nuclear, stage: Extraction, direction: negative, mechanism: "Several states bar new uranium mines.", source: analyst}
     analyst_notes: "Recorded for context only: a prohibition is not coverage of any constraint, so it has no mappings and is not scored."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: AUS-COPPER-SMELTER-SUPPORT
     country: AUS
@@ -1020,4 +1019,27 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Mount Isa smelter package"}
       owner: {value: "DISR / Queensland", confidence: high, source: "Mount Isa smelter package"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
+
+  - policy_id: AUS-H2-HUBS
+    country: AUS
+    policy_name: "Activating a Regional Hydrogen Industry: Regional Hydrogen Hubs grants (Pilbara, Townsville, Kwinana, Bell Bay and others) and hub development studies"
+    source_database: national_budget
+    source_ids: ["DCCEEW grant awards (GrantConnect)"]
+    announcement_date: 2021-06-01
+    status: awarded
+    instrument_type_raw: "Capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment, competitiveness]
+    financial_value_usd: 3.2e+08
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "DCCEEW grant awards (GrantConnect)"}
+      targeted_constraints: {value: [first_mover_coordination, high_capital_cost], confidence: high, source: "DCCEEW grant awards (GrantConnect)"}
+      legal_form: {value: administrative_award, confidence: high, source: "DCCEEW grant awards (GrantConnect)"}
+      coverage_band: {value: firm_specific, confidence: high, source: "DCCEEW grant awards (GrantConnect)"}
+      owner: {value: "DCCEEW", confidence: high, source: "DCCEEW grant awards (GrantConnect)"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub aus_subsidies; 12 award rows 2021-23); no NIPO or PAMS entry folded."
+    record_status: source_checked

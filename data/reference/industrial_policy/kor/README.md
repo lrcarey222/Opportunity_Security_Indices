@@ -1,9 +1,16 @@
-# Korea inputs: 11 headline technologies x six stages (methodology 0.8.0; draft, unreviewed)
+# Korea inputs: 11 headline technologies x six stages (methodology 0.9.0; reviewed 2026-12-08)
+
+**Review status (2026-12-08): reviewed.** The first sets taken beyond the US pilot. Every "verify"
+fact was checked against sources (`fact_checks.csv`: claim, verdict, source and date per row; no "verify" flags remain),
+the subsidy-value ledger was crosswalked against the records, and every maturity, competitive-position and demand-base
+call was reviewed. NEIS answered the resulting decisions the same day; answers and their effects are in
+`docs/industrial_policy_strength_decision_sheet_jpn_kor.md` (cells overridden there carry `position_source = analyst` and the
+item number in `context_note`).
 
 | File | What it holds |
 |---|---|
 | `contexts.csv` | 66 cells: maturity call (of Korea's capability, not the technology), confidence, rationale, objectives from the AIB strategic choice (`strategic_position_tbl`). Where Korea has no domestic production (minerals, oil, gas, coal), the capability is overseas equity and offtake and is called mature. |
-| `records.yml` | 37 policy records from GTA NIPO, IEA PAMS and statute (4 added 2026-11-26 after the competitiveness-gap review) ("verify" marks facts not in the repo's evidence). |
+| `records.yml` | 37 policy records from GTA NIPO, IEA PAMS and statute (4 added 2026-11-26 after the competitiveness-gap review). |
 | `nipo_screen.csv` | All 80 Korea NIPO measures linked to these cells (December 2026 extract): 30 folded, 50 excluded (finance for plants abroad including the 2025 US investment fund, semiconductors, general tariff changes). |
 | `pams_screen.csv` | All 83 IEA PAMS candidates: 33 folded, 50 excluded (strategies, FTAs, efficiency measures, ended programmes). |
 
