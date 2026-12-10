@@ -33,8 +33,90 @@ country_brief_cell_extra <- function(row, d, design, cfg) {
     fam <- c("dn_demand", "dn_policy_gap", "dn_system")
     vals <- vapply(fam, function(k) country_brief_num(d[[k]][["value"]]), 0)
     if (any(!is.na(vals))) f$dn_driver <- country_brief_word(fam[which.max(vals)], w$dn_family, c(S, "ember", "iea_weo"), sprintf("the largest of the deployment-need measures of %s", cell))
+    f <- c(f, country_brief_deploy_case_facts(row, d, cfg))
   }
   f
+}
+
+# ---- Deployment cases and kinds of Watch -----------------------------------------------------------------
+
+# The four deployment cases (R decision_engine.R SP_DEPLOY_CASES; the Explorer's grammar.ts DEPLOY_CASE_LABEL):
+# why a country needs more of a technology. A descriptive tag on Accelerate and Watch, never a choice.
+COUNTRY_BRIEF_DEPLOY_CASES <- c("security", "climate", "demand", "integration")
+
+# The case scores of the compact dn_cases string ("nm;49;49;79": security;climate;demand;integration, 0-100;
+# "*" marks a score below the material bar, "x" not applicable, "nm" not measured) as 0-1 values (NA unscored).
+country_brief_deploy_case_scores <- function(x) {
+  out <- stats::setNames(rep(NA_real_, 4), COUNTRY_BRIEF_DEPLOY_CASES)
+  x <- country_brief_chr(x)
+  if (is.na(x)) return(out)
+  t <- strsplit(x, ";", fixed = TRUE)[[1]]
+  if (length(t) != 4) return(out)
+  out[] <- suppressWarnings(as.numeric(sub("[*]$", "", t))) / 100
+  out
+}
+
+# The deployment case code ("integration", "climate+security"; "none") in words, stronger first.
+country_brief_deploy_case_words <- function(code, words) {
+  code <- country_brief_chr(code)
+  if (is.na(code) || code == "none") return(NA_character_)
+  country_brief_join(vapply(strsplit(code, "+", fixed = TRUE)[[1]], function(k) words[[k]] %||% k, "", USE.NAMES = FALSE))
+}
+
+# The kind of a deployment Watch from its Watch reasons (decision_engine.R; grammar.ts WATCH_REASON_LABEL): a
+# phase-down, already growing fast, falling, a strong case below the bar, or low need; NA for Accelerate.
+country_brief_watch_kind <- function(reasons) {
+  r <- country_brief_split(reasons)
+  for (k in c("phase_down", "strong_momentum", "declining", "strong_deployment_case")) if (k %in% r) return(k)
+  if ("low_deployment_need" %in% r) "low_need" else NA_character_
+}
+
+# The yearly growth of an observed deployment trend ("75.8 -> 211.6 GW (2020-2025)" -> 0.228); NA otherwise.
+country_brief_trend_growth <- function(x) {
+  x <- country_brief_chr(x)
+  if (is.na(x)) return(NA_real_)
+  m <- regmatches(x, regexec("([0-9.]+) -> ([0-9.]+)[^(]*[(]([0-9]{4})-([0-9]{4})[)]$", x))[[1]]
+  if (length(m) != 5) return(NA_real_)
+  a <- as.numeric(m[2]); b <- as.numeric(m[3]); n <- as.numeric(m[5]) - as.numeric(m[4])
+  if (is.na(a) || is.na(b) || a <= 0 || n <= 0) NA_real_ else (b / a)^(1 / n) - 1
+}
+
+# The deployment-case facts of a Deployment step: case (why more is needed), its scores, the kind of Watch,
+# the yearly growth of observed deployment, and how much less a climate-aligned pathway deploys by 2035.
+country_brief_deploy_case_facts <- function(row, d, cfg) {
+  w <- cfg$words
+  S <- c("neis_strategy", "ember", "iea_weo")
+  cell <- row$name
+  f <- list()
+  code <- country_brief_chr(d[["deploy_case"]])
+  cw <- country_brief_deploy_case_words(code, w$deploy_case)
+  if (!is.na(cw)) f$case <- country_brief_fv(code, cw, S, sprintf("why %s needs more deployment (the deployment case, strongest first)", cell))
+  sc <- country_brief_deploy_case_scores(d[["dn_cases"]])
+  for (k in names(sc)) if (!is.na(sc[[k]])) f[[paste0("case_", k)]] <- country_brief_score(sc[[k]], S, sprintf("the %s case for deploying %s (0-100)", w$deploy_case[[k]] %||% k, cell))
+  if (identical(row$choice, "watch")) {
+    wk <- country_brief_watch_kind(d[["watch_reasons"]])
+    if (!is.na(wk)) f$watch_kind <- country_brief_word(wk, w$watch_kind, S, sprintf("the kind of Watch of %s", cell))
+  }
+  g <- country_brief_trend_growth(d[["deployment_trend"]])
+  if (!is.na(g)) f$growth <- country_brief_pct(g, switch(row$tech, Oil = "ei", `Electric Vehicles` = "iea_ev", "ember"), sprintf("yearly growth of the observed deployment of %s", cell))
+  ca <- country_brief_num(d[["dn_climate_aligned"]][["value"]])
+  if (!is.na(ca) && ca < 0) {
+    yr <- suppressWarnings(as.integer(regmatches(country_brief_chr(d[["dn_climate_aligned"]][["note"]]) %||% "", regexpr("[0-9]{4}", country_brief_chr(d[["dn_climate_aligned"]][["note"]]) %||% ""))))
+    f$climate_less <- country_brief_pct(-ca, "iea_weo", sprintf("how much less %s a climate-aligned pathway deploys worldwide by %s than current policies (IEA Net Zero vs Current Policies)", row$tech, if (length(yr)) yr else "its horizon"))
+    if (length(yr) && !is.na(yr)) f$climate_year <- country_brief_fv(yr, as.character(yr), "iea_weo", sprintf("the year the climate-aligned comparison for %s refers to", row$tech))
+  }
+  f
+}
+
+# The label of a step in Figure 4: why more is needed and, for a Watch that is not simply low need, its kind.
+country_brief_deploy_label <- function(d, choice, cfg) {
+  w <- cfg$words
+  cw <- country_brief_deploy_case_words(d[["deploy_case"]], w$deploy_case)
+  wk <- if (identical(choice, "watch")) country_brief_watch_kind(d[["watch_reasons"]]) else NA_character_
+  kw <- if (!is.na(wk) && wk != "low_need") w$watch_kind[[wk]] %||% wk else NA_character_
+  x <- c(cw, kw)
+  x <- x[!is.na(x)]
+  if (length(x)) paste(x, collapse = "; ") else (w$watch_kind$low_need %||% "low need")
 }
 
 # The gap of a step's choice against recorded policy: Secure or a build choice with weak policy, Partner with
@@ -48,15 +130,14 @@ country_brief_gap_code <- function(choice, alignment) {
 
 # ---- Rankings and selections ------------------------------------------------------------------------------
 
-# The deployment steps by deployment need, with their choice, main driver and confidence (Figure 4).
+# The deployment steps by deployment need, with their choice, why more is needed (the deployment case), the
+# kind of Watch and confidence (Figure 4).
 country_brief_deployment_rank <- function(tb, cfg) {
   cc <- tb$cells[tb$cells$stage == "Deployment" & !is.na(tb$cells$need), , drop = FALSE]
-  fam <- c("dn_demand", "dn_policy_gap", "dn_system")
   out <- do.call(rbind, lapply(seq_len(nrow(cc)), function(i) {
     d <- tb$detail[[cc$node[i]]]
-    vals <- vapply(fam, function(k) country_brief_num(d[[k]][["value"]]), 0)
     data.frame(key = cc$key[i], node = cc$node[i], tech = cc$tech[i], name = cc$name[i], dn = cc$need[i], choice = cc$choice[i],
-               driver = if (any(!is.na(vals))) unname(unlist(cfg$words$dn_family[fam[which.max(vals)]])) else NA_character_,
+               driver = country_brief_deploy_label(d, cc$choice[i], cfg),
                families = country_brief_num(d[["dn_families_observed"]]), confidence = country_brief_chr(d[["dn_confidence"]]),
                review = if (is.null(cc$review)) NA_character_ else cc$review[i], stringsAsFactors = FALSE)
   }))
@@ -294,7 +375,11 @@ country_brief_field_origin <- function(path) {
     c("^cells\\.[^.]+\\.share$", "posture detail cells[].home_share"),
     c("^cells\\.[^.]+\\.(anchors|supports|pathway)$", "posture detail cells[].pathway_basis, pathway_credible"),
     c("^cells\\.[^.]+\\.(dn|dn_demand|dn_policy_gap|dn_system|dn_families|dn_confidence|dn_driver)$", "posture detail cells[].need, dn_demand, dn_policy_gap, dn_system, dn_confidence"),
-    c("^cells\\.[^.]+\\.target\\.", "posture detail cells[].dn_policy_gap.note (national target)"),
+    c("^cells\\.[^.]+\\.(case|case_security|case_climate|case_demand|case_integration)$", "posture detail cells[].deploy_case, dn_cases (deployment case)"),
+    c("^cells\\.[^.]+\\.watch_kind$", "posture detail cells[].watch_reasons (kind of deployment Watch)"),
+    c("^cells\\.[^.]+\\.growth$", "posture detail cells[].deployment_trend (yearly growth)"),
+    c("^cells\\.[^.]+\\.(climate_less|climate_year)$","posture detail cells[].dn_climate_aligned (world, Net Zero vs Current Policies)"),
+    c("^cells\\.[^.]+\\.target\\.","posture detail cells[].dn_policy_gap.note (national target)"),
     c("^cells\\.[^.]+\\.deployment_(trend|years)$", "posture detail cells[].deployment_trend"),
     c("^cells\\.[^.]+\\.(alignment|protection|policy_priority|policy_flag|gap)$", "posture detail cells[].policy (alignment, priority, protection, flag)"),
     c("^cells\\.[^.]+\\.(partners|partner_1|aib_status|partner_gap|partner_evidence)$", "posture detail cells[].partners, partner_aib_status, partner_gap, partner_evidence"),

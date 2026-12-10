@@ -1,22 +1,22 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "USA",
-  "src_sha256": "d24bff6735fd4fd0f51a90afee6946cfdfa3f6ba03b85632f39557166e95029b",
-  "facts_sha256": "027a3670abb6a34d42653fb3122741986e6f7f0e0d0a1e94f168dc49de504fe4",
-  "claims_sha256": "30d71b809ad2bbfd039b556d95e5c34c394d8d1917ad3aec5644dde5d932bcb8",
-  "words": 3034,
+  "src_sha256": "8894abff123a4879b880280387726f92e2e9b24a586d41abccb2ec4d5fad2baf",
+  "facts_sha256": "06244734e1d9d24f117746c65dd6a5ed5604b06315392674e36cb96b8e9834f2",
+  "claims_sha256": "fc1324d09a55220457de8da070d1071c684689de6e851be9b7f1f713347aab6b",
+  "words": 3038,
   "words_tables": 2034,
   "words_sections": {
     "1": 449,
-    "2": 658,
+    "2": 610,
     "3": 346,
     "4": 403,
-    "5": 150,
+    "5": 232,
     "6": 548,
-    "7": 480
+    "7": 450
   },
-  "n_claims": 1216,
-  "n_sentences": 1304,
+  "n_claims": 1227,
+  "n_sentences": 1306,
   "n_errors": 0,
   "n_warnings": 3,
   "items": [
@@ -32,9 +32,9 @@
       "id": "l2",
       "severity": "warning",
       "check": "number_word",
-      "detail": "'three' outside a token: \"Deployment need by technology, with the largest of its three measures: demand adequacy, th\"",
+      "detail": "'one' outside a token: \"Each deployment step gets a deployment need and, where one applies, a case for why more is\"",
       "section": 5,
-      "sentence_id": "s5.6"
+      "sentence_id": "s5.1"
     },
     {
       "id": "l3",

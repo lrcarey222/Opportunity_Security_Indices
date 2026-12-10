@@ -385,6 +385,7 @@ country_brief_lists <- function(tb, cfg) {
   wsup <- cc[cc$choice == "watch" & cc$stage != "Deployment", , drop = FALSE]; wsup <- wsup[order(-wsup$prize), , drop = FALSE]
   wdep <- cc[cc$choice == "watch" & cc$stage == "Deployment", , drop = FALSE]; wdep <- wdep[order(-wdep$need), , drop = FALSE]
   na <- cc[cc$choice == "not_assessed", , drop = FALSE]
+  wkind <- function(x, k) x[vapply(x$node, function(n) identical(country_brief_watch_kind(tb$detail[[n]][["watch_reasons"]]), k), TRUE), , drop = FALSE]
   al <- function(code) { x <- cc[!is.na(cc$al) & cc$al == code, , drop = FALSE]; x[order(-x$prize), , drop = FALSE] }
   lay_of <- function(ch) { x <- ly[ly$choice == ch, , drop = FALSE]; paste0(tolower(substr(x$label, 1, 1)), substr(x$label, 2, nchar(x$label))) }
   list(
@@ -398,6 +399,10 @@ country_brief_lists <- function(tb, cfg) {
     accelerate = L(acc, S, "Accelerate steps, by deployment need"),
     watch_top = L(utils::head(wsup, 6), S, "the most valuable producing steps left open (Watch), by Strategic Industrial Value"),
     watch_deploy = L(wdep, S, "deployment steps below the Accelerate bar, by deployment need"),
+    watch_phase_down = L(wkind(wdep, "phase_down"), S, "deployment Watch steps to plan a phase-down of (a climate-aligned pathway deploys substantially less by 2035)"),
+    watch_momentum = L(wkind(wdep, "strong_momentum"), S, "deployment Watch steps already growing fast (or meeting their national target)"),
+    watch_strong_case = L(wkind(wdep, "strong_deployment_case"), S, "deployment Watch steps with a strong case on one ground, though overall need is below the bar"),
+    watch_low_need = L(wkind(wdep, "low_need"), S, "deployment Watch steps with low need and no strong case"),
     not_assessed = country_brief_list(nm(na), S, "steps not assessed"),
     misaligned = L(al("misaligned"), c(S, "gta_nipo", "iea_pams"), "steps where policy uses the wrong tool (protection of a Partner step)"),
     over_prioritized = L(al("over_prioritized"), c(S, "gta_nipo", "iea_pams"), "steps with too much intervention (protection of a Watch step)"),
