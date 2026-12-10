@@ -1,6 +1,7 @@
 // The reviewer profile (/review/profile, review/views/ProfileView.tsx): the shared tags with a 1-5 rating per
 // chosen one, an unrated choice blocks saving, the form autosaves as a draft and resumes after a reload, saving
-// stores a normalised profile with a random reviewer id and goes to the calibration (first time) or the cases,
+// stores a normalised profile with a random reviewer id and goes to the rapid-fire round on the first save (owner
+// decision 2026-12-07: rapid fire comes first), later to the calibration (unread) or the cases,
 // a saved profile reloads into the form, and the review mode (decision by default, or technical) is saved on the
 // profile and as the stored mode. Plus the pure form helpers. No bare acronyms or banned words.
 
@@ -86,7 +87,7 @@ describe('the profile form', () => {
     expect(storage.loadProfile()?.reviewer_id).toBe(p?.reviewer_id);
   });
 
-  it('the first save goes to the calibration; once it has been read, saving goes to the cases, which then list assignments', async () => {
+  it('the first save goes to the rapid-fire round (even with the calibration read); a later save goes to the calibration, or to the cases once it has been read', async () => {
     const { storage } = useReviewFixture();
     const fill = () => {
       fireEvent.click(box('Batteries'));
@@ -98,13 +99,30 @@ describe('the profile form', () => {
     await screen.findByRole('heading', { level: 2, name: 'Your profile' }, T);
     fill();
     fireEvent.click(screen.getByRole('button', { name: 'Save profile' }));
+    await waitFor(() => expect(router.state.location.pathname).toBe('/review/rapid'));
+    expect(await screen.findByRole('heading', { level: 2, name: 'Rapid fire' }, T)).toBeTruthy();
+    cleanup();
+    // a later save (a profile exists) goes to the cases, through the calibration when it has not been read
+    router = renderAt('/review/profile');
+    await screen.findByRole('heading', { level: 2, name: 'Your profile' }, T);
+    fireEvent.click(box('Refining'));
+    fireEvent.change(screen.getByRole('combobox', { name: 'Refining' }), { target: { value: '3' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Save profile' }));
     await waitFor(() => expect(router.state.location.pathname).toBe('/review/start'));
     cleanup();
+    // the first save goes to rapid fire even when the calibration was read
     storage.clearProfile();
     storage.markCalibrationSeen('2026-11-20T00:00:00Z', CAMPAIGN_ID);
     router = renderAt('/review/profile');
     await screen.findByRole('heading', { level: 2, name: 'Your profile' }, T);
     fill();
+    fireEvent.click(screen.getByRole('button', { name: 'Save profile' }));
+    await waitFor(() => expect(router.state.location.pathname).toBe('/review/rapid'));
+    cleanup();
+    router = renderAt('/review/profile');
+    await screen.findByRole('heading', { level: 2, name: 'Your profile' }, T);
+    fireEvent.click(box('Refining'));
+    fireEvent.change(screen.getByRole('combobox', { name: 'Refining' }), { target: { value: '3' } });
     fireEvent.click(screen.getByRole('button', { name: 'Save profile' }));
     await waitFor(() => expect(router.state.location.pathname).toBe('/review/cases'));
     expect(await screen.findByTestId('assignment-CASE_001', {}, T)).toBeTruthy();

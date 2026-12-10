@@ -11,7 +11,7 @@
 //   /review/methods         MethodCardsView: the methodology red team
 //   /review/framework       FrameworkView: the framework comprehension scenarios
 //   /review/break           BreakModelView: "Break the model"
-//   /review/rapid           RapidFireView: the optional rapid-fire round (short statements, agree or disagree)
+//   /review/rapid           RapidFireView: the rapid-fire round, step 2 after the profile (skippable; short statements)
 //   /review/summary         CompletionView: the reviewer's completion summary and the optional next steps
 //   /review/admin           AdminDashboardView: the internal QC dashboard (not linked from the reviewer pages)
 // Anything else under /review goes to /review.

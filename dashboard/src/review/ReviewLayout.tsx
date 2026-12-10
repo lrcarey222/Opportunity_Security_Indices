@@ -2,13 +2,16 @@
 // data/review/manifest.json and the campaign's cases file (review/data/store.ts), reads the reviewer's profile,
 // drafts and submissions from this browser (review/storage.ts), and gives every review view one context
 // (useReviewCtx): the campaign, its cases, the profile, the assignments (review/assign.ts), the progress of each
-// case (v2 drafts, v1 drafts still read), the review mode and whether the calibration screen was seen. The page
-// head "Expert review" carries the reviewer's journey (profile, the one-minute calibration, the assigned cases)
-// and the page links: the reviewer's own pages first; the optional deeper work (methodology, a case we got
-// wrong, the framework) demoted to a quieter second row (the routes stay reachable; the admin dashboard is
-// deliberately not linked; the rapid-fire round is the last optional link). Drafts autosave from the views on every change; the head offers to resume an
-// unfinished case. The campaign is ?campaign=<id> when given, else the first active one, else the first listed.
-// A build without review data says so with the command that builds it. Nothing here sends anything anywhere.
+// case (v2 drafts, v1 drafts still read), where the rapid-fire round stands, the review mode and whether the
+// calibration screen was seen. The page head "Expert review" carries the reviewer's journey (owner decision,
+// 2026-12-07, docs/QC_UX_REVIEW.md "Rapid fire comes first"): the profile, the rapid-fire round (never a gate), the
+// one-minute calibration, the assigned cases. The page links: the reviewer's own pages first (Overview, Your
+// profile, Rapid fire, Your cases); the optional deeper work (methodology, a case we got wrong, the framework)
+// demoted to a quieter second row (the routes stay reachable; the admin dashboard is deliberately not linked).
+// No time per case is estimated or shown (owner decision, 2026-12-07: unlimited time per case). Drafts autosave
+// from the views on every change; the head offers to resume an unfinished case. The campaign is ?campaign=<id>
+// when given, else the first active one, else the first listed. A build without review data says so with the
+// command that builds it. Nothing here sends anything anywhere.
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useReducer, useState, type ReactNode } from 'react';
 import { Link, NavLink, Outlet, useLocation, useSearchParams } from 'react-router';
@@ -16,9 +19,9 @@ import { Loading, Notice, ProgressBar } from '../components/ui.tsx';
 import { useTitle } from '../shell/title.ts';
 import { assignCases } from './assign.ts';
 import { campaignOf, pickCampaign, reviewStore, type ReviewCampaignEntry, type ReviewLoadError, type ReviewManifestDoc } from './data/store.ts';
-import { FLOW_STEPS, FLOW_STEPS_V2, productOf, type CaseFlowState, type CaseFlowStateV2 } from './flow.ts';
+import { FLOW_STEPS, FLOW_STEPS_V2, type CaseFlowState, type CaseFlowStateV2 } from './flow.ts';
 import type { Assignment, Campaign, CasesFile, ReviewCase, ReviewerProfile, ReviewMode, Submission } from './model.ts';
-import { ANY_CAMPAIGN, effectiveReviewMode, reviewStorage, type ReviewStorage } from './storage.ts';
+import { ANY_CAMPAIGN, effectiveReviewMode, rapidFireDraftSlot, reviewStorage, type ReviewStorage } from './storage.ts';
 import { profileMatchesCase } from './tags.ts';
 
 export const PAGE = 'mx-auto w-full max-w-5xl px-4 py-6 sm:px-6 lg:px-8 lg:py-8';
@@ -99,20 +102,20 @@ export function safeReturnPath(raw: string | null | undefined): string | null {
   }
 }
 
-/** Minutes a case takes, roughly: the brief, the blind answer and the reveal; more for the extra question sets. */
-export function caseMinutes(c: Pick<ReviewCase, 'kind' | 'decision_use' | 'threat'>): number {
-  let m = 6;
-  if (productOf(c.kind) === 'partnership') m += 2;
-  if (c.decision_use) m += 2;
-  if (c.threat) m += 2;
-  return m;
-}
+/**
+ * Where the reviewer's rapid-fire round stands in this campaign: submitted (a rapid_fire submission of theirs), in
+ * progress (an unsent round with at least one answer saved in this browser, rapidFireFlow.ts draftOf), else not
+ * started.
+ */
+export type RapidFireStatus = 'not_started' | 'in_progress' | 'submitted';
 
-/** The time a set of cases takes, rounded to five minutes (at least five; zero for no case). */
-export function estimateMinutes(cases: readonly Pick<ReviewCase, 'kind' | 'decision_use' | 'threat'>[]): number {
-  if (!cases.length) return 0;
-  const total = cases.reduce((n, c) => n + caseMinutes(c), 0);
-  return Math.max(5, Math.round(total / 5) * 5);
+/** The rapid-fire status from the reviewer's own submissions and the stored draft of their round. */
+export function rapidFireStatus(mine: readonly Pick<Submission, 'kind'>[], draft: unknown): RapidFireStatus {
+  if (mine.some((s) => s.kind === 'rapid_fire')) return 'submitted';
+  if (!draft || typeof draft !== 'object') return 'not_started';
+  const d = draft as { phase?: unknown; answers?: unknown };
+  if (d.phase === 'submitted' || !d.answers || typeof d.answers !== 'object') return 'not_started';
+  return Object.keys(d.answers).length > 0 ? 'in_progress' : 'not_started';
 }
 
 export interface ReviewCtx {
@@ -144,6 +147,10 @@ export interface ReviewCtx {
   nextCase: ReviewCase | null;
   /** Every required assigned case is submitted (false when there are none). */
   allAssignedDone: boolean;
+  /** Any case (assigned or not) has a draft, notes or a submission: the reviewer has gone on to the cases. */
+  anyCaseStarted: boolean;
+  /** Where the reviewer's rapid-fire round stands ('not_started' without a profile). */
+  rapidFire: RapidFireStatus;
   /** Decision review (default) or technical review (storage.ts effectiveReviewMode). */
   reviewMode: ReviewMode;
   setReviewMode: (m: ReviewMode) => boolean;
@@ -170,25 +177,54 @@ export function useOptionalReviewCtx(): ReviewCtx | null {
 }
 
 /** What the home page's one primary button does. */
-export type JourneyState = 'no_profile' | 'no_cases' | 'calibration' | 'resume' | 'next' | 'all_done';
+export type JourneyState = 'no_profile' | 'rapid' | 'rapid_resume' | 'no_cases' | 'calibration' | 'resume' | 'next' | 'all_done';
 export interface PrimaryAction {
   state: JourneyState;
   to: string;
   label: string;
   caseId: string | null;
 }
+export const START_LABEL = 'Start the review';
+export const RAPID_LABEL = 'Start with rapid fire';
+export const RAPID_RESUME_LABEL = 'Resume rapid fire';
 export const PRIMARY_LABEL = 'Review your assigned cases';
 export const SUMMARY_LABEL = 'See your summary';
+/** The way on from the rapid-fire round (its end screen). */
+export const CONTINUE_LABEL = 'Continue to your cases';
+/** The quiet link past the rapid-fire round (home page, rapid-fire page): rapid fire is never a gate for the cases. */
+export const SKIP_LABEL = 'Skip to your cases';
 
-/** The primary action of the review home: the profile, the calibration, the next open case, or the summary when every assigned case is in. */
-export function primaryAction(ctx: Pick<ReviewCtx, 'profile' | 'statusOf' | 'nextCase' | 'allAssignedDone' | 'calibrationSeen' | 'carry'>): PrimaryAction {
-  if (!ctx.profile) return { state: 'no_profile', to: withQuery(REVIEW_PATH.profile, ctx.carry), label: PRIMARY_LABEL, caseId: null };
+type JourneyCtx = Pick<ReviewCtx, 'profile' | 'statusOf' | 'nextCase' | 'allAssignedDone' | 'calibrationSeen' | 'carry'>;
+
+/**
+ * The way to the cases, whatever the rapid-fire round: the profile when there is none; the summary when every
+ * assigned case is in; else the next open case (an unfinished one first), through the calibration when it has not
+ * been read; else the cases page.
+ */
+export function casesAction(ctx: JourneyCtx): PrimaryAction {
+  if (!ctx.profile) return { state: 'no_profile', to: withQuery(REVIEW_PATH.profile, ctx.carry), label: START_LABEL, caseId: null };
   if (ctx.allAssignedDone) return { state: 'all_done', to: withQuery(REVIEW_PATH.summary, ctx.carry), label: SUMMARY_LABEL, caseId: null };
   const next = ctx.nextCase;
   if (!next) return { state: 'no_cases', to: withQuery(REVIEW_PATH.cases, ctx.carry), label: PRIMARY_LABEL, caseId: null };
   const target = withQuery(casePath(next.case_id), ctx.carry);
   if (!ctx.calibrationSeen) return { state: 'calibration', to: withQuery(REVIEW_PATH.calibration, ctx.carry, { next: target }), label: PRIMARY_LABEL, caseId: next.case_id };
   return { state: ctx.statusOf(next.case_id) === 'in_progress' ? 'resume' : 'next', to: target, label: PRIMARY_LABEL, caseId: next.case_id };
+}
+
+/**
+ * The primary action of the review home (owner decision 2026-12-07: rapid fire comes first): the profile; then the
+ * rapid-fire round (resumed when one is under way) until the reviewer has sent a round or gone on to the cases
+ * (rapid fire is never a gate: the home page offers SKIP_LABEL beside it); then casesAction: the calibration when
+ * unread, the next open case, or the summary when every assigned case is in.
+ */
+export function primaryAction(ctx: JourneyCtx & Partial<Pick<ReviewCtx, 'rapidFire' | 'anyCaseStarted'>>): PrimaryAction {
+  if (!ctx.profile) return casesAction(ctx);
+  const rapid = ctx.rapidFire ?? 'not_started';
+  if (rapid !== 'submitted' && !ctx.anyCaseStarted && !ctx.allAssignedDone) {
+    const resume = rapid === 'in_progress';
+    return { state: resume ? 'rapid_resume' : 'rapid', to: withQuery(REVIEW_PATH.rapid, ctx.carry), label: resume ? RAPID_RESUME_LABEL : RAPID_LABEL, caseId: null };
+  }
+  return casesAction(ctx);
 }
 
 interface Loaded {
@@ -236,15 +272,16 @@ function ModuleTitle() {
 export const REVIEW_LINKS: readonly { to: string; label: string; end?: boolean }[] = [
   { to: REVIEW_PATH.home, label: 'Overview', end: true },
   { to: REVIEW_PATH.profile, label: 'Your profile' },
+  { to: REVIEW_PATH.rapid, label: 'Rapid fire' },
   { to: REVIEW_PATH.cases, label: 'Your cases' },
 ];
 
-/** The optional deeper work, demoted to a second row (same names as the home page's "Want to go deeper?"). */
+/** The optional deeper work, demoted to a second row (same names as the home page's "Want to go deeper?"). The
+ *  rapid-fire round is not here: it is part of the main journey (REVIEW_LINKS). */
 export const REVIEW_DEEPER_LINKS: readonly { to: string; label: string; blurb: string }[] = [
   { to: REVIEW_PATH.methods, label: 'Challenge the methodology', blurb: 'Read how each measure is built and say where a choice is weak.' },
   { to: REVIEW_PATH.break, label: 'Find a case we got wrong', blurb: 'Point to a country, sector or partnership where the Explorer misleads.' },
   { to: REVIEW_PATH.framework, label: 'Review the framework', blurb: 'Test whether the strategic choices are clear and distinct.' },
-  { to: REVIEW_PATH.rapid, label: 'Rapid fire', blurb: 'About 30 short statements from the Explorer’s results: agree or disagree on instinct, in about 5 minutes.' },
 ];
 
 function Head({ ctx, children }: { ctx: Pick<ReviewCtx, 'carry'> | null; children?: ReactNode }) {
@@ -282,14 +319,16 @@ function Head({ ctx, children }: { ctx: Pick<ReviewCtx, 'carry'> | null; childre
   );
 }
 
-/** The journey indicator: profile, the calibration screen, the assigned cases. The optional work is not counted. */
+/** The journey indicator: profile, the rapid-fire round, the calibration screen, the assigned cases. The optional
+ *  deeper work is not counted. */
 function Progress({ ctx }: { ctx: ReviewCtx }) {
   const required = ctx.assignments.filter((a) => !a.optional);
   const done = required.filter((a) => ctx.statusOf(a.case_id) === 'submitted').length;
   const steps: { label: string; state: string; done: boolean }[] = [
     { label: '1. Your profile', state: ctx.profile ? 'saved' : 'to do', done: !!ctx.profile },
-    { label: '2. Before you start', state: ctx.calibrationSeen ? 'read' : 'one minute', done: ctx.calibrationSeen },
-    { label: '3. Your cases', state: ctx.profile ? `${done} of ${required.length} submitted` : 'after the profile', done: required.length > 0 && done === required.length },
+    { label: '2. Rapid fire', state: ctx.rapidFire === 'submitted' ? 'sent' : ctx.rapidFire === 'in_progress' ? 'in progress' : 'about 5 minutes', done: ctx.rapidFire === 'submitted' },
+    { label: '3. Before you start', state: ctx.calibrationSeen ? 'read' : 'one minute', done: ctx.calibrationSeen },
+    { label: '4. Your cases', state: ctx.profile ? `${done} of ${required.length} submitted` : 'after the profile', done: required.length > 0 && done === required.length },
   ];
   return (
     <div className="mt-4 space-y-3" data-testid="review-progress">
@@ -385,6 +424,8 @@ export default function ReviewLayout() {
     const required = assignments.filter((a) => !a.optional && byId.has(a.case_id));
     const open = required.filter((a) => statusOf(a.case_id) !== 'submitted');
     const nextId = (open.find((a) => statusOf(a.case_id) === 'in_progress') ?? open[0])?.case_id ?? null;
+    const anyCaseStarted = cases.some((c) => statusOf(c.case_id) !== 'not_started');
+    const rapidFire = profile ? rapidFireStatus(mySubmissions, storage.loadDraft(...rapidFireDraftSlot(cid, profile.reviewer_id))) : 'not_started';
     // read for this campaign (what this layout writes) or for any campaign (storage.ts's default)
     const calibrationSeen = storage.loadCalibrationSeen(cid) !== null || storage.loadCalibrationSeen(ANY_CAMPAIGN) !== null;
     return {
@@ -422,6 +463,8 @@ export default function ReviewLayout() {
       statusOf,
       nextCase: nextId ? (byId.get(nextId) ?? null) : null,
       allAssignedDone: required.length > 0 && open.length === 0,
+      anyCaseStarted,
+      rapidFire,
       reviewMode: effectiveReviewMode(storage, profile),
       setReviewMode: (m) => {
         const ok = storage.saveReviewMode(m);

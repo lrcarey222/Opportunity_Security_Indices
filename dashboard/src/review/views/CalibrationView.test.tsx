@@ -2,7 +2,8 @@
 // interdependence, dependence and domestic production not automatically good or bad, Partner and Watch (keep open)
 // as successes, surprises, both kinds of error, the reviewer's job), no methods tutorial; "Continue" records the
 // flag for the campaign and goes to the return path (?next=, review pages only), else the next open case, else
-// the profile; afterwards the home page and the case links go straight to the case. One h1, no bare acronyms or
+// the profile; afterwards the home page's way to the cases (past the rapid-fire round, which comes first) and the
+// case links go straight to the case. One h1, no bare acronyms or
 // banned words.
 
 import { afterAll, afterEach, beforeAll, describe, expect, it } from 'vitest';
@@ -71,7 +72,9 @@ describe('/review/start', () => {
     cleanup();
     renderAt('/review');
     const cta = await screen.findByTestId('home-primary', {}, T);
-    expect(cta.getAttribute('href')).toBe('/review/case/CASE_001');
+    // rapid fire comes first (owner decision 2026-12-07); the way past it goes straight to the case
+    expect(cta.getAttribute('href')).toBe('/review/rapid');
+    expect(screen.getByTestId('home-skip-rapid').getAttribute('href')).toBe('/review/case/CASE_001');
     cleanup();
     renderAt('/review/cases');
     await screen.findByRole('list', { name: 'Your assigned cases' }, T);

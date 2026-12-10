@@ -296,6 +296,28 @@ export function caseOverlaps(a: Pick<RapidFireAssertion, 'kind' | 'key'>, cases:
   return out;
 }
 
+/**
+ * The Secure country cases a posture statement mirrors: the statement's call is Secure and a posture case at the same
+ * stage is Secure too, in any technology, country or route (Secure is rare, under 3% of supply-chain calls, so one
+ * Secure example at a stage is a strong hint for every Secure case there). The subject rule (caseOverlaps) cannot see
+ * this: Germany's gas supply and Belgium's crude oil are different cells, but a reviewer told that the first is Secure
+ * has been told the answer to the second.
+ */
+export function secureAnalogues(a: Pick<RapidFireAssertion, 'kind' | 'key'>, observed: unknown, cases: readonly Pick<CaseDefinition, 'case_id' | 'kind' | 'key'>[], b: DecodedBundles): string[] {
+  if (a.kind !== 'posture_cell' || observed !== 'secure' || !b.posture) return [];
+  const stage = (a.key as Record<string, unknown> | null)?.stage;
+  const cells = b.posture.core.cells;
+  const out: string[] = [];
+  for (const c of cases) {
+    if (c.kind !== 'posture_cell') continue;
+    const k = (c.key ?? {}) as Record<string, unknown>;
+    if (k.stage !== stage) continue;
+    const theirs = cells.find((x) => x.iso3 === k.iso3 && x.tech === k.tech && x.stage === k.stage);
+    if (theirs?.posture === 'S') out.push(`${c.case_id} (${theirs.iso3} ${theirs.tech} ${theirs.stage})`);
+  }
+  return out;
+}
+
 // ---- hashes ------------------------------------------------------------------------------------------------------
 
 /** sha256 of canonicalJson(the statement without statement_sha256). */
@@ -460,12 +482,19 @@ function postureResolve(a: RapidFireAssertion, s: CaseSnapshot, b: DecodedBundle
       parts.push(`the step judged mature and commodity-like (${t.value} of 8 commodity signals hold; ${t.threshold} are enough)`);
   }
   const ctx: string[] = [];
+  // Blind-first (docs/QC_UX_REVIEW.md "Rapid fire comes first"): a Secure call by the whole-energy-system route rests
+  // on the country's dependence on imports, not on who supplies them, so its basis gives the route and the country's
+  // own share of world supply only. The largest supplier (an ally dominating imports) and the partner named would let
+  // a reviewer carry the call by close analogy to a review case with the same route at the same stage (RF_008,
+  // Germany's gas supply, beside CASE_010, Belgium's crude oil, where the largest supplier is the review's question;
+  // RF_008 itself has since been retired, and secureAnalogues refuses a Secure statement at a Secure case's stage).
+  const systemic = v === 'secure' && cell?.rationale === 'systemic_resilience';
   if (typeof f.home_share?.value === 'number') ctx.push(`${cap(prose(b, iso))} holds ${fmtShare(f.home_share.value)} of world supply`);
-  if (typeof f.top_supplier?.value === 'string' && typeof f.top_supplier_share?.value === 'number')
+  if (!systemic && typeof f.top_supplier?.value === 'string' && typeof f.top_supplier_share?.value === 'number')
     ctx.push(`its largest supplier, ${prose(b, f.top_supplier.value)}, provides ${fmtShare(f.top_supplier_share.value)} of its imports`);
   if (typeof f.benchmark_share?.value === 'number' && ['Components', 'Assembly'].includes(stage)) ctx.push(`it has ${fmtShare(f.benchmark_share.value)} of world exports`);
   if (typeof f.deployment_trend?.value === 'string') ctx.push(`installed capacity ${f.deployment_trend.value.replace('->', 'to')}`);
-  if (typeof f.partner?.value === 'string' && (v === 'partner' || v === 'secure')) ctx.push(`the first partner named is ${prose(b, f.partner.value)}`);
+  if (typeof f.partner?.value === 'string' && (v === 'partner' || (v === 'secure' && !systemic))) ctx.push(`the first partner named is ${prose(b, f.partner.value)}`);
   const s1 = `Explorer call: ${call}${parts.length ? `, with ${parts.join(', ')}` : ''}.`;
   const s2 = ctx.length || s.robustness ? `${cap([ctx.join('; '), robustWords(s.robustness).replace(/^; /, '')].filter(Boolean).join('; '))}.` : '';
   return { subject_label: label, basis: [s1, s2].filter((x) => x && x !== '.').join(' ') };
@@ -548,8 +577,12 @@ function chainResolve(a: RapidFireAssertion, b: DecodedBundles): Omit<Resolved, 
   if (!rec) return { subject_label: label, basis: `The chain has no record ${SCENARIO_SHORT[scn]}.` };
   const stages = an.explorerStages.map((s) => STAGE_DISPLAY[s].toLowerCase());
   const s1 = `${SCENARIO_IF[scn]}, ${shareOr(rec.exposure)} of allied demand across the ${an.compact.name.toLowerCase()} chain (${usdOr(rec.lostUsd)} of ${usdOr(rec.demandUsd)}) ${lostWord(scn)}.`;
+  // Blind-first (docs/QC_UX_REVIEW.md "Rapid fire comes first"): the rule that picks the lead stage (the largest gap
+  // in the lead mission) answers the "which stage first" half of every sector-chain review case, so a basis states it
+  // only when the statement is about the lead stage itself; a statement about which stages need action gets the stages.
+  const lead = a.field === 'lead_stage';
   const s2 = an.leadStage
-    ? `Explorer call: allied action at ${listWords(stages)}; the largest gap in the lead mission is at ${STAGE_DISPLAY[an.leadStage].toLowerCase()}${an.leadNode ? ` (${lowerFirst(an.leadNode.label)}, ${usdOr(an.leadNode.lostUsd)} ${lostWord(scn)})` : ''}.`
+    ? `Explorer call: allied action at ${listWords(stages)}${lead ? `; the largest gap in the lead mission is at ${STAGE_DISPLAY[an.leadStage].toLowerCase()}${an.leadNode ? ` (${lowerFirst(an.leadNode.label)}, ${usdOr(an.leadNode.lostUsd)} ${lostWord(scn)})` : ''}` : ''}.`
     : `Explorer call: no stage needs allied action; ${lowerFirst(plainWords(noStop(rec.statement ?? '')))}.`;
   return { subject_label: label, basis: `${s1} ${s2}` };
 }
@@ -808,6 +841,9 @@ export function buildRapidFire(input: RapidFireBuildInput): { file: RapidFireFil
     for (const m of r.errors) e(m);
     if (r.errors.length) return;
     if (!assertionHolds(a, r.observed)) e(`the assertion is false for this release: ${a.field} is ${JSON.stringify(r.observed)}, expected ${a.equals !== undefined ? JSON.stringify(a.equals) : `${a.at_least ?? '-inf'}..${a.at_most ?? 'inf'}`}`);
+    // blind-first by analogy (rapid fire comes first, docs/QC_UX_REVIEW.md): a Secure call at the same stage as a
+    // Secure review case would hand the reviewer that case's answer
+    for (const c of secureAnalogues(a, r.observed, cases, b)) e(`a Secure call at the same stage as review case ${c}, which is Secure too: the cases must stay unanswered`);
     for (const m of rapidFireTextErrors(r.basis, 'basis')) e(`basis: ${m} ("${r.basis.slice(0, 100)}")`);
     const subject = isStr(x.subject_label) ? x.subject_label.trim() : r.subject_label;
     for (const m of rapidFireTextErrors(subject, 'label')) e(`subject_label: ${m}`);

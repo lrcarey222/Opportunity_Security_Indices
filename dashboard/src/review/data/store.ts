@@ -309,7 +309,7 @@ export class ReviewStore {
     return this.load('qc_summary.json', 'The QC summary', (x) => (isObj(x) ? [] : ['not an object']));
   }
 
-  /** The rapid-fire statements (/review/rapid; optional work, so a missing file is a NETWORK error the page can explain). */
+  /** The rapid-fire statements (/review/rapid; step 2 of the journey but never a gate, so a missing file is a NETWORK error the page can explain and step past). */
   rapidFire(): Promise<RapidFireFile> {
     return this.load(RAPID_FIRE_FILE, 'The rapid-fire statements', checkRapidFireFile);
   }

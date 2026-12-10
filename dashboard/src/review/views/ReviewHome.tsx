@@ -1,20 +1,25 @@
 // /review: the campaign's start page (UX v2, docs/QC_UX_REVIEW.md 14). It leads with "Help us break the AIB
 // Explorer" and three short paragraphs (what is being tested, what NEIS wants to learn, how a case works), the
-// time the reviewer's own assignment takes ("~N minutes · N cases", ReviewLayout.tsx estimateMinutes), and ONE
-// primary action, "Review your assigned cases": to the profile when there is none, through the one-minute
-// calibration when it has not been read, else to the next open case (an unfinished one first; the resume state is
-// said under the button). Only once every assigned case is in does it offer "Want to go deeper?" (methodology, a
-// case we got wrong, the framework, the rapid-fire round). Lower down: the campaign, what happens to the answers (getSink().mode said
-// plainly: Demo stays in this browser / Packet you download and send a file / Live sent to NEIS's endpoint), and a
-// download of this browser's answers as one packet file for NEIS.
+// reviewer's own cases ("3 cases. Take as long as you need.": no time per case is shown, owner decision 2026-12-07),
+// and ONE primary action (ReviewLayout.tsx primaryAction): to the profile when there is none; then "Start with rapid
+// fire" (owner decision 2026-12-07: rapid fire comes first), with a quiet "Skip to your cases" beside it so the round
+// is never a gate; then through the one-minute calibration when it has not been read to the next open case (an
+// unfinished one first; the resume state is said under the button). Only once every assigned case is in does it
+// offer "Want to go deeper?" (methodology, a case we got wrong, the framework). Lower down: the campaign, what happens to the answers (getSink().mode said
+// plainly: Demo stays in this browser / Packet you download and send a file / Live sent to private RMI storage; the
+// endpoint URL and the service behind it are never shown), in Live mode a "Send them again" notice for answers whose
+// sending was never confirmed (sink.ts pendingSubmissions; re-sent with the same ids), and a download of this
+// browser's answers as one packet file for NEIS (in Live mode it also carries the reviewer's unconfirmed sends from
+// outside the campaign, such as an issue reported on an Explorer page: downloadableSubmissions).
 
+import { useState } from 'react';
 import { Link } from 'react-router';
 import { Notice } from '../../components/ui.tsx';
 import { downloadText } from '../../lib/download.ts';
 import { useTitle } from '../../shell/title.ts';
-import type { ReviewCase } from '../model.ts';
-import { caseMinutes, estimateMinutes, MODULE, primaryAction, REVIEW_DEEPER_LINKS, REVIEW_PATH, useReviewCtx, withQuery, type PrimaryAction } from '../ReviewLayout.tsx';
-import { buildPacket, packetFileName, sinkMode, type SinkMode } from '../sink.ts';
+import type { ReviewCase, Submission } from '../model.ts';
+import { casesAction, MODULE, primaryAction, REVIEW_DEEPER_LINKS, REVIEW_PATH, SKIP_LABEL, useReviewCtx, withQuery, type PrimaryAction } from '../ReviewLayout.tsx';
+import { buildPacket, getSink, packetFileName, pendingSubmissions, sinkMode, type SinkMode } from '../sink.ts';
 
 /** What each storage mode means for the reviewer (design 5 step 1). */
 export const SINK_MODE_TEXT: Readonly<Record<SinkMode, { title: string; body: string }>> = {
@@ -27,10 +32,18 @@ export const SINK_MODE_TEXT: Readonly<Record<SinkMode, { title: string; body: st
     body: 'Each time you submit, your browser downloads a small file with your answers. Send the files to NEIS. A copy also stays in this browser.',
   },
   http: {
-    title: 'Live mode: answers are sent to NEIS',
-    body: 'Each submission is sent to the review service NEIS configured for this build. A copy stays in this browser, so nothing is lost if sending fails.',
+    title: 'Live mode: your answers are sent to NEIS',
+    body: 'Each answer is sent, when you submit it, to private RMI storage that only the NEIS team can open. Nothing is published. A copy also stays in this browser, so nothing is lost if sending fails: an answer that did not go through can be sent again from this page.',
   },
 };
+
+/** Live mode only: answers kept in this browser whose sending was never confirmed. */
+export const PENDING_TEXT = {
+  title: (n: number) => `${n === 1 ? '1 answer has' : `${n} answers have`} not reached NEIS yet`,
+  body: 'They are safe in this browser. Send them again now; sending an answer twice is harmless. If it keeps failing, download your answers below and send the file to NEIS.',
+  button: 'Send them again',
+  sending: 'Sending…',
+} as const;
 
 export const CAMPAIGN_STATUS_TEXT = {
   draft: 'This campaign is a draft: answers given now are for testing the review pages.',
@@ -47,20 +60,30 @@ export const HOME_LEAD = {
   toSelect: 'We select cases based on your expertise, from a two-minute profile. You’ll first make your own assessment, then see how the Explorer reached its conclusion.',
 } as const;
 
-/** "~N minutes · N cases" for the reviewer's assigned cases (what is left once some are in). */
-export function estimateLine(required: readonly ReviewCase[], isSubmitted: (id: string) => boolean): string {
-  const open = required.filter((c) => !isSubmitted(c.case_id));
+/** No time per case is given (owner decision 2026-12-07: unlimited time per case). */
+export const TAKE_YOUR_TIME = 'Take as long as you need.';
+/** Before the profile: the two quick steps, then the cases with no time limit. */
+export const HOME_PLAN = 'About two minutes for your profile and five for the rapid-fire round, then your cases. Take as long as you need on each case.';
+
+/** "3 cases. Take as long as you need." for the reviewer's assigned cases (how many are in once some are). */
+export function casesLine(required: readonly ReviewCase[], isSubmitted: (id: string) => boolean): string {
   const n = required.length;
+  const done = required.filter((c) => isSubmitted(c.case_id)).length;
   const cases = (k: number) => `${k} ${k === 1 ? 'case' : 'cases'}`;
-  if (!open.length) return `${n} of ${cases(n)} submitted`;
-  if (open.length === n) return `~${estimateMinutes(required)} minutes · ${cases(n)}`;
-  return `~${estimateMinutes(open)} minutes left · ${n - open.length} of ${cases(n)} submitted`;
+  if (done === n) return `${done} of ${cases(n)} submitted.`;
+  if (done === 0) return `${cases(n)}. ${TAKE_YOUR_TIME}`;
+  return `${done} of ${cases(n)} submitted. ${TAKE_YOUR_TIME}`;
 }
 
-function ActionNote({ action, next }: { action: PrimaryAction; next: ReviewCase | null }) {
+function ActionNote({ action, next, nCases }: { action: PrimaryAction; next: ReviewCase | null; nCases: number }) {
+  const then = nCases ? `Then your ${nCases === 1 ? 'case' : `${nCases} cases`}.` : 'Then your cases.';
   switch (action.state) {
     case 'no_profile':
       return <>First, a two-minute profile of what you know. It decides which cases you are given and stays in this browser.</>;
+    case 'rapid':
+      return <>First, about 5 minutes of short statements from the Explorer&rsquo;s results: agree or disagree on instinct. {then}</>;
+    case 'rapid_resume':
+      return <>You have an unfinished rapid-fire round. Your answers so far are saved in this browser. {then}</>;
     case 'no_cases':
       return <>No case in this campaign matches your profile yet. Your cases page lets you add areas or choose a case yourself.</>;
     case 'calibration':
@@ -78,6 +101,57 @@ function ActionNote({ action, next }: { action: PrimaryAction; next: ReviewCase 
   }
 }
 
+/**
+ * What "Download your answers" puts in the packet: the reviewer's answers in this campaign, then any of their
+ * unconfirmed sends not among them (live mode; e.g. an issue reported on an Explorer page, which has no campaign).
+ * Only the reviewer's own (a packet holds one reviewer), each id once.
+ */
+export function downloadableSubmissions(mine: readonly Submission[], pending: readonly Submission[], reviewerId: string | null): Submission[] {
+  if (!reviewerId) return [...mine];
+  const seen = new Set(mine.map((s) => s.submission_id));
+  const extra: Submission[] = [];
+  for (const s of pending) {
+    if (s.reviewer?.reviewer_id !== reviewerId || seen.has(s.submission_id)) continue;
+    seen.add(s.submission_id);
+    extra.push(s);
+  }
+  return [...mine, ...extra];
+}
+
+/** Live mode: the answers whose sending was never confirmed, with one button that sends them again (same ids). */
+function PendingNotice() {
+  const ctx = useReviewCtx();
+  const [, setVersion] = useState(0);
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState<string | null>(null);
+  const pending = pendingSubmissions(ctx.storage);
+  if (!pending.length && !msg) return null;
+  const resend = async () => {
+    const sink = getSink(import.meta.env, ctx.storage);
+    if (!sink.resendPending || busy) return;
+    setBusy(true);
+    const r = await sink.resendPending();
+    setBusy(false);
+    setMsg(r.message);
+    setVersion((v) => v + 1);
+  };
+  return (
+    <div data-testid="home-pending" aria-live="polite">
+      {pending.length > 0 && (
+        <Notice kind="warning" title={PENDING_TEXT.title(pending.length)}>
+          {PENDING_TEXT.body}
+          <span className="mt-2 block">
+            <button type="button" className="btn btn-ghost btn-sm" onClick={() => void resend()} disabled={busy} data-testid="home-resend">
+              {busy ? PENDING_TEXT.sending : PENDING_TEXT.button}
+            </button>
+          </span>
+        </Notice>
+      )}
+      {msg && <p className="mt-2 text-sm text-paper-dim" data-testid="home-resend-result">{msg}</p>}
+    </div>
+  );
+}
+
 export default function ReviewHome() {
   useTitle('Overview', MODULE);
   const ctx = useReviewCtx();
@@ -91,12 +165,17 @@ export default function ReviewHome() {
   const next = action.caseId ? ctx.caseById(action.caseId) : null;
   const mine = ctx.mySubmissions;
   const count = (k: string) => mine.filter((s) => s.kind === k).length;
-  const perCase = ctx.cases.map(caseMinutes);
-  const range = perCase.length ? [Math.min(...perCase), Math.max(...perCase)] : [6, 6];
+  const rapidStep = action.state === 'rapid' || action.state === 'rapid_resume';
+  // the quiet way past the rapid-fire round: the same way on as its end screen
+  const skip = rapidStep ? casesAction(ctx) : null;
+
+  // live mode: this reviewer's unconfirmed sends travel in the download too, also those outside this campaign (an
+  // issue reported from an Explorer page carries no campaign, and the intake may refuse it)
+  const toDownload = downloadableSubmissions(mine, mode === 'http' ? pendingSubmissions(ctx.storage) : [], ctx.profile?.reviewer_id ?? null);
 
   const download = () => {
-    if (!mine.length) return;
-    const packet = buildPacket(mine);
+    if (!toDownload.length) return;
+    const packet = buildPacket(toDownload);
     downloadText(JSON.stringify(packet, null, 2), packetFileName(packet), 'application/json');
   };
 
@@ -111,20 +190,23 @@ export default function ReviewHome() {
           <p>{HOME_LEAD.wantToKnow}</p>
           <p>{ctx.profile ? HOME_LEAD.selected : HOME_LEAD.toSelect}</p>
         </div>
-        <p className="mt-4 text-sm font-medium text-paper tabular" data-testid="home-estimate">
-          {ctx.profile && required.length
-            ? estimateLine(required, (id) => ctx.statusOf(id) === 'submitted')
-            : range[0] === range[1]
-              ? `~2 minutes for your profile, then about ${range[0]} minutes per case`
-              : `~2 minutes for your profile, then about ${range[0]} to ${range[1]} minutes per case`}
+        <p className="mt-4 text-sm font-medium text-paper tabular" data-testid="home-cases-line">
+          {ctx.profile && required.length ? casesLine(required, (id) => ctx.statusOf(id) === 'submitted') : HOME_PLAN}
         </p>
         <div className="mt-5">
           <Link className="btn btn-primary" to={action.to} data-testid="home-primary" data-state={action.state}>
             {action.label}
           </Link>
           <p className="mt-2 text-sm text-paper-dim" data-testid="home-resume">
-            <ActionNote action={action} next={next} />
+            <ActionNote action={action} next={next} nCases={required.length} />
           </p>
+          {skip && (
+            <p className="mt-1 text-sm">
+              <Link className="text-paper-mute underline hover:text-paper" to={skip.to} data-testid="home-skip-rapid">
+                {SKIP_LABEL}
+              </Link>
+            </p>
+          )}
           {ctx.profile && (
             <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-paper-mute">
               <Link className="link" to={withQuery(REVIEW_PATH.cases, ctx.carry)}>
@@ -149,7 +231,7 @@ export default function ReviewHome() {
             Want to go deeper?
           </h2>
           <p className="mt-1 max-w-3xl text-sm text-paper-mute">Optional. Each is useful on its own; do as much or as little as you like.</p>
-          <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {REVIEW_DEEPER_LINKS.map((l) => (
               <li key={l.to} className="card p-4">
                 <Link className="text-base font-medium text-paper hover:underline" to={withQuery(l.to, ctx.carry)}>
@@ -185,10 +267,12 @@ export default function ReviewHome() {
           {text.body}
         </Notice>
 
+        {mode === 'http' && <PendingNotice />}
+
         {ctx.profile && (
           <div>
-            <button type="button" className="btn btn-ghost btn-sm" onClick={download} disabled={!mine.length}>
-              Download your answers ({mine.length})
+            <button type="button" className="btn btn-ghost btn-sm" onClick={download} disabled={!toDownload.length} data-testid="home-download">
+              Download your answers ({toDownload.length})
             </button>
             <p className="mt-1 text-xs text-paper-mute">One file with every answer you submitted in this browser, to send to NEIS. It carries your random reviewer code, and your name only if you gave one and did not choose to stay anonymous.</p>
           </div>
