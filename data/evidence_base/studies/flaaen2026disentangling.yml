@@ -1,0 +1,283 @@
+study:
+  study_id: flaaen2026disentangling
+  title: "Disentangling the Effects of the 2018-2019 Tariffs on a Globally Connected U.S. Manufacturing Sector"
+  authors: ["Flaaen, Aaron", "Pierce, Justin"]
+  year: 2026
+  journal_or_publisher: "Review of Economics and Statistics, 108(5), 1289-1303"
+  doi: "10.1162/rest_a_01498"
+  working_paper_id: "FEDS 2019-086"
+  url: "https://www.federalreserve.gov/econres/feds/files/2019086pap.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Finance and Economics Discussion Series 2019-086 (December 2019), version read", url: "https://doi.org/10.17016/FEDS.2019.086", relation: earlier_working_paper}
+  summary: "The paper asks whether the 2018 US tariff increases, which were partly justified as a boost to manufacturing, actually raised manufacturing activity once global supply chains are taken into account. It builds three industry-level exposure measures (import protection on an industry's output, tariffs on its imported inputs, and foreign retaliation against its exports) and relates them to monthly employment, industrial production and producer prices in a difference-in-differences and event-study framework with pre-trend adjustments. The protective channel gives only a small positive employment effect, which is more than offset by the input-cost and retaliation channels, so more-exposed industries lose jobs on net. Output shows no significant response, while producer prices rise through the input-cost channel. Results are short-run, relative (not general-equilibrium) effects. The published 2026 version adds county labour-market outcomes that were not read here."
+  research_designs: [difference_in_differences, event_study]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [political_economy, resilience]
+  countries: [USA]
+  technologies: [manufacturing_general, steel, aluminium]
+  study_period: "2017-01 to 2019-08 (monthly)"
+  funding_conflicts: "Authors are Federal Reserve Board staff; no external funding or conflicts reported."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://www.federalreserve.gov/econres/feds/files/2019086pap.pdf", "https://api.crossref.org/works/10.1162/rest_a_01498"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref, which shows the FEDS 2019-086 working paper and the 2026 REStat publication. Read the open FEDS December 2019 version (abstract, introduction, Section 3 results, Table 4, conclusion). Estimates are from the FEDS version and may differ from the published article, which also adds county labour-market results (seen only in the Crossref abstract)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Continuous-exposure DiD across about 80 industries; the three channels are correlated and identification rests on parallel trends after detrending."}
+    identification_strategy: {rating: moderate, note: "Variation in pre-determined industry exposure to tariff lists; tariff selection was not random (intermediate inputs were targeted deliberately)."}
+    measurement_quality: {rating: moderate, note: "Exposure built from input-output tables and trade shares; tariff coverage measured as shares rather than rates."}
+    counterfactual_credibility: {rating: moderate, note: "Less-exposed industries serve as controls; event-study plots and two pre-trend corrections support this."}
+    sample_coverage: {rating: high, note: "Covers the US manufacturing sector at NAICS industry level."}
+    statistical_uncertainty: {rating: moderate, note: "Robust SEs reported; with 76-84 industries several channel estimates are imprecise."}
+    robustness: {rating: moderate, note: "Two pre-trend approaches; working-paper version has limited further robustness checks."}
+    external_validity: {rating: moderate, note: "Specific to a broad, rapidly imposed tariff programme with retaliation and heavy input coverage."}
+    transparency_reproducibility: {rating: moderate, note: "Public data sources (BLS, FRB, Census trade); code availability not stated in the version read."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Directly tests whether tariffs boost domestic manufacturing given supply-chain linkages."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Products on tariff lists were chosen partly to avoid consumer goods, so exposure correlates with input intensity."}
+    policy_endogeneity: {level: some_concerns, note: "Tariffs may have targeted industries with distinct prior trajectories (e.g. steel, aluminium)."}
+    reverse_causality: {level: low, note: "Exposure is fixed from pre-period shares."}
+    omitted_variables: {level: some_concerns, note: "Concurrent shocks (2018 tax changes, dollar, global slowdown) could differ by trade exposure; partly addressed by import and export share controls."}
+    pre_trend_violation: {level: some_concerns, note: "Authors detect and adjust for pre-trends, which signals some underlying divergence."}
+    anticipation_effects: {level: some_concerns, note: "Tariffs were announced in waves during 2018; some response could precede implementation."}
+    treatment_heterogeneity: {level: some_concerns, note: "Net effect averages opposing channels; heterogeneity within channels not explored."}
+    spillovers_to_controls: {level: some_concerns, note: "Input-output linkages mean less-exposed industries are also indirectly affected, which biases relative estimates."}
+    survivorship_bias: {level: low, note: "Industry aggregates, not firms."}
+    publication_bias: {level: low, note: "Reports null output effects and positive protection effects alongside the negatives."}
+    model_dependence: {level: some_concerns, note: "Interquartile magnitudes depend on linear exposure specification and detrending choice."}
+  us_applicability: {rating: high, note: "Contemporary US tariffs on a globally integrated manufacturing base; highly transferable to current US tariff debates, though only short-run."}
+
+policy_cases:
+  - policy_case_id: flaaen2026disentangling-pc1
+    program: "2018 US tariffs (Section 232 steel and aluminium, Section 201 washers and solar, Section 301 China lists 1-3) and partner retaliation"
+    instrument_ids: [tariff, safeguard]
+    objective: "Protect and expand US manufacturing activity against what were deemed unfair trade practices, principally by China."
+    rationales: [none_identified]
+    rationale_evidence: "The study takes the stated objective as given and does not establish a market failure or security externality; it evaluates outcomes only."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [manufacturing_general, steel, aluminium]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Mature US industries; tariffs targeted largely intermediate inputs used by US manufacturers."
+    implementation_period: "2018-02 to 2018-09 (waves studied); outcomes to 2019-08"
+    policy_intensity: "Tariffs of 10-25 percent on roughly $250bn of imports from China plus steel, aluminium, washers and solar; retaliation on US exports."
+    eligibility: "Product lists by HS code; country-specific (China) and global (232, 201)."
+    conditionality: "None."
+    design_features: [targeting_precision]
+    complementary_policies: "None identified; no accompanying domestic capacity or input-cost relief measures studied."
+    institutional_arrangements: "Executive trade authorities (Sections 232, 201, 301)."
+
+findings:
+  - finding_id: flaaen2026disentangling-f1
+    policy_case_id: flaaen2026disentangling-pc1
+    research_question: "Do import tariffs raise employment in protected US manufacturing industries?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Industries whose output gained import protection saw a small relative rise in employment, significant only at the 10 percent level; an interquartile shift in protection is associated with about 0.3 percent higher employment."
+    mechanism: "Tariffs shift domestic demand from foreign to domestic producers of the protected good."
+    conditions: "Short run (to August 2019); relative to less-protected industries."
+    limitations: "Weakly significant; partial-equilibrium relative effect; does not net out economy-wide effects."
+    design_features_tested: []
+    source_location: "FEDS version, Table 4 col. 1 and Section 3.2, pp. 18-19"
+    strategic_choices: [preserve, secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at FEDS 2019-086 Table 4 col. 1 (0.080*, SE 0.049) and pp. 18-19 interquartile effects (+0.3 percent)"
+  - finding_id: flaaen2026disentangling-f2
+    policy_case_id: flaaen2026disentangling-pc1
+    research_question: "Do tariffs on imported inputs harm downstream domestic manufacturers?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Industries more exposed to tariffs on their imported inputs saw relative employment declines (about 1.1 percent for an interquartile shift), larger than the gain from protection."
+    mechanism: "Higher costs of tariffed intermediates reduce competitiveness of downstream producers in domestic and export markets."
+    conditions: "Applies where tariffs fall heavily on intermediate inputs, as in the 2018 lists."
+    limitations: "Relative effect; channels are estimated jointly and are correlated across industries."
+    design_features_tested: [{feature: targeting_precision, result: "Tariff lists deliberately weighted toward intermediates to spare consumers shifted costs onto downstream manufacturers."}]
+    source_location: "FEDS version, Table 4 col. 1 and Section 3.2, pp. 18-19"
+    strategic_choices: [preserve, secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at FEDS 2019-086 Table 4 col. 1 (-0.463***) and p. 19 (-1.1 percent interquartile)"
+  - finding_id: flaaen2026disentangling-f3
+    policy_case_id: flaaen2026disentangling-pc1
+    research_question: "Does foreign retaliation offset the gains from protection?"
+    pillar: tools
+    outcome_id: retaliation
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Industries more exposed to retaliatory tariffs on their exports saw relative employment declines (about 0.7 percent for an interquartile shift); together with input costs this produced a net 1.4 percent relative employment loss."
+    mechanism: "Retaliatory tariffs reduce competitiveness of US exporters abroad."
+    conditions: "Retaliation by China, EU, Canada, Mexico and others in 2018."
+    limitations: "Significant at 5 percent only; relative, short-run effect."
+    design_features_tested: []
+    source_location: "FEDS version, Table 4 col. 1, p. 19; introduction p. 3"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at FEDS 2019-086 Table 4 col. 1 (-0.506**) and p. 19 (-0.7 percent; net -1.4 percent)"
+  - finding_id: flaaen2026disentangling-f4
+    policy_case_id: flaaen2026disentangling-pc1
+    research_question: "Did the tariffs increase domestic manufacturing output?"
+    pillar: tools
+    outcome_id: production
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "None of the three tariff channels has a statistically significant cumulative effect on industrial production; the authors conclude the tariffs had not boosted manufacturing output."
+    mechanism: "Protection gains are not visible in output within the horizon."
+    conditions: "Short run, to August 2019."
+    limitations: "Imprecise estimates; longer-run supply-chain relocation could differ, as authors note."
+    design_features_tested: []
+    source_location: "FEDS version, Table 4 col. 2 and Figure 4 panel B, p. 19; Conclusion p. 21"
+    strategic_choices: [preserve, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at FEDS 2019-086 Table 4 col. 2 (all channels insignificant), Figure 4 panel B, p. 19; conclusion p. 21 says tariffs have not boosted employment or output"
+  - finding_id: flaaen2026disentangling-f5
+    policy_case_id: flaaen2026disentangling-pc1
+    research_question: "Do tariffs raise prices faced by downstream users of manufactured goods?"
+    pillar: tools
+    outcome_id: input_prices
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Producer (factory-gate) prices rose in industries exposed to tariffs on their inputs, about 4.1 percent for an interquartile shift; import-protection and retaliation channels show no significant price effect."
+    mechanism: "Input tariff costs pass through to output prices, which are in turn input prices for further downstream users."
+    conditions: "Short run; input-heavy tariff lists."
+    limitations: "Producer price index coverage differs from employment sample (81 industries)."
+    design_features_tested: []
+    source_location: "FEDS version, Table 4 col. 3 and Figure 4 panel C, p. 19"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at FEDS 2019-086 Table 4 col. 3 (1.780***) and p. 19 (4.1 percent interquartile); other channels insignificant"
+
+effect_estimates:
+  - estimate_id: flaaen2026disentangling-e1
+    finding_id: flaaen2026disentangling-f1
+    outcome_measure: "Log manufacturing employment (cumulative effect)"
+    treatment_measure: "Import protection exposure: share of domestic absorption covered by new US tariffs"
+    estimate: 0.080
+    unit: "coefficient on exposure share"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.049
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "76 industries, 2,440 observations"
+    estimation_method: "Difference-in-differences with industry fixed effects, detrended outcome"
+    specification: "Equations (7)-(8); three channels jointly"
+    time_horizon: "Through August 2019"
+    baseline: "Less-exposed manufacturing industries"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "US manufacturing under broad tariffs with retaliation."
+    source_location: "FEDS 2019-086, Table 4, Employment column, p. 19"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at FEDS 2019-086 Table 4, Employment, Import Protection 0.080* (0.049), 76 industries, 2,440 obs, p. 19"
+  - estimate_id: flaaen2026disentangling-e2
+    finding_id: flaaen2026disentangling-f2
+    outcome_measure: "Log manufacturing employment (cumulative effect)"
+    treatment_measure: "Rising input cost exposure: share of industry costs subject to new tariffs"
+    estimate: -0.463
+    unit: "coefficient on exposure share"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.122
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "76 industries, 2,440 observations"
+    estimation_method: "Difference-in-differences with industry fixed effects, detrended outcome"
+    specification: "Equations (7)-(8); three channels jointly"
+    time_horizon: "Through August 2019"
+    baseline: "Less-exposed manufacturing industries"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "US manufacturing under broad tariffs with retaliation."
+    source_location: "FEDS 2019-086, Table 4, Employment column, p. 19"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at FEDS 2019-086 Table 4, Employment, Rising Input Costs -0.463*** (0.122), p. 19"
+  - estimate_id: flaaen2026disentangling-e3
+    finding_id: flaaen2026disentangling-f3
+    outcome_measure: "Log manufacturing employment (cumulative effect)"
+    treatment_measure: "Foreign retaliation exposure: share of industry exports subject to retaliatory tariffs"
+    estimate: -0.506
+    unit: "coefficient on exposure share"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.249
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "76 industries, 2,440 observations"
+    estimation_method: "Difference-in-differences with industry fixed effects, detrended outcome"
+    specification: "Equations (7)-(8); three channels jointly"
+    time_horizon: "Through August 2019"
+    baseline: "Less-exposed manufacturing industries"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "US manufacturing under broad tariffs with retaliation."
+    source_location: "FEDS 2019-086, Table 4, Employment column, p. 19"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at FEDS 2019-086 Table 4, Employment, Foreign Retaliation -0.506** (0.249), p. 19"
+  - estimate_id: flaaen2026disentangling-e4
+    finding_id: flaaen2026disentangling-f5
+    outcome_measure: "Log producer price index (cumulative effect)"
+    treatment_measure: "Rising input cost exposure: share of industry costs subject to new tariffs"
+    estimate: 1.780
+    unit: "coefficient on exposure share"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.486
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "81 industries, 2,586 observations"
+    estimation_method: "Difference-in-differences with industry fixed effects, detrended outcome"
+    specification: "Equations (7)-(8); three channels jointly"
+    time_horizon: "Through August 2019"
+    baseline: "Less-exposed manufacturing industries"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "US manufacturing under broad tariffs with retaliation."
+    source_location: "FEDS 2019-086, Table 4, Producer Prices column, p. 19"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at FEDS 2019-086 Table 4, Producer Prices, Rising Input Costs 1.780*** (0.486), 81 industries, 2,586 obs, p. 19"

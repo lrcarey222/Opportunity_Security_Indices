@@ -1,0 +1,242 @@
+study:
+  study_id: helveston2022quantifying
+  title: "Quantifying the cost savings of global solar photovoltaic supply chains"
+  authors: ["Helveston, John Paul", "He, Gang", "Davidson, Michael R."]
+  year: 2022
+  journal_or_publisher: "Nature 612(7938): 83-87"
+  doi: "10.1038/s41586-022-05316-6"
+  working_paper_id: ""
+  url: "https://escholarship.org/uc/item/2nk1b0k6"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Author Correction, Nature 618, E24 (2023)", url: "https://doi.org/10.1038/s41586-023-06262-7", relation: correction}
+  summary: >-
+    Estimates national two-factor learning curves for solar module prices in the US, Germany and China (cumulative
+    capacity plus polysilicon price) and compares history with a counterfactual in which each country's learning
+    increasingly depends on its own installations over ten years, mimicking a shift to fully domestic supply. Under
+    that counterfactual, 2020 module prices would have been substantially higher in all three countries, and the
+    globalised supply chain saved installers tens of billions of dollars over 2008-2020. Projecting the same shift
+    from 2020 implies 2030 module prices roughly 20-25 percent higher. Results are a stylised modelled scenario: learning
+    rates are not decomposed, subsidies and tariffs are not modelled, and savings may be overstated if domestic
+    producers could have reached Chinese scale.
+  research_designs: [observational_regression, calibrated_model]
+  primary_design: calibrated_model
+  pillars: [tools]
+  themes: [interoperability, resilience]
+  countries: [USA, DEU, CHN]
+  technologies: [solar]
+  study_period: "2006-2020 (projections 2020-2030)"
+  funding_conflicts: "Authors declare no competing interests; no specific grant reported in the manuscript acknowledgements."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.crossref.org/works?query.bibliographic=Quantifying%20the%20cost%20savings", "https://escholarship.org/content/qt2nk1b0k6/qt2nk1b0k6.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref/OpenAlex. Read the accepted manuscript on eScholarship (UC San Diego); page numbers are manuscript pages. A 2023 Author Correction exists (Nature 618, E24); its content could not be read (paywall redirect) and should be checked."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Counterfactual rests on assuming national learning scales with national cumulative installations."}
+    identification_strategy: {rating: low, note: "Learning curves are time-series regressions of price on cumulative capacity; not causal."}
+    measurement_quality: {rating: moderate, note: "Module prices and capacity from established sources; polysilicon price control."}
+    counterfactual_credibility: {rating: low, note: "Stylised full-onshoring scenario; installations held fixed despite higher prices."}
+    sample_coverage: {rating: moderate, note: "Three largest markets, about half of global capacity."}
+    statistical_uncertainty: {rating: moderate, note: "Parameter uncertainty propagated by simulation to 95 percent intervals; structural uncertainty not."}
+    robustness: {rating: moderate, note: "Alternative models in appendix; interactive tool to vary scenario parameters."}
+    external_validity: {rating: moderate, note: "PV-specific; other technologies with less global learning may differ."}
+    transparency_reproducibility: {rating: high, note: "Open data and code with a public app."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Directly quantifies the cost side of onshoring and supply-chain decoupling."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No treatment assignment."}
+    policy_endogeneity: {level: some_concerns, note: "Historical prices embed subsidies and trade measures not modelled."}
+    reverse_causality: {level: high, note: "Falling prices drive cumulative installations as well as the reverse."}
+    omitted_variables: {level: high, note: "Learning coefficient absorbs scale, R&D, Chinese subsidies and other factors."}
+    pre_trend_violation: {level: not_applicable, note: "No panel design."}
+    anticipation_effects: {level: not_applicable, note: "No panel design."}
+    treatment_heterogeneity: {level: some_concerns, note: "Same scenario parameter implies different national learning shares by country."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "Market-level prices."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: high, note: "Savings depend on transition speed and the national-learning assumption."}
+  us_applicability: {rating: high, note: "Directly models US module prices under onshoring; scenario is more extreme than current US policy, which favours partial or allied sourcing."}
+
+policy_cases:
+  - policy_case_id: helveston2022quantifying-pc1
+    program: "Hypothetical transition to strictly domestic PV module supply (nationalistic onshoring) in the US, Germany and China"
+    instrument_ids: [local_content_requirement, import_quota]
+    objective: "Localise manufacturing benefits (employment, growth, trade balance)"
+    rationales: [distributional_regional, supply_chain_resilience]
+    rationale_evidence: "Not evaluated; study quantifies costs only."
+    barriers: [foreign_trade_distortion, insufficient_scale]
+    country: USA
+    geographic_scale: national
+    technologies: [solar]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US and German module manufacturing lag China's scale."
+    implementation_period: "Counterfactual 2006/2007-2020; projection 2020-2030"
+    policy_intensity: "Domestic share of learning rises from 0.1 to 1.0 over ten years"
+    eligibility: ""
+    conditionality: ""
+    design_features: [domestic_content, duration]
+    complementary_policies: "Not modelled"
+    institutional_arrangements: "National"
+
+findings:
+  - finding_id: helveston2022quantifying-f1
+    policy_case_id: helveston2022quantifying-pc1
+    research_question: "How much did globalised PV supply chains lower costs relative to national supply?"
+    pillar: tools
+    outcome_id: consumer_prices
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Under the national-markets scenario, 2020 module prices would have been 54 percent higher in China, 83 percent in Germany and 107 percent in the US; cumulative 2008-2020 savings from global markets across the three countries total about 67 billion USD."
+    mechanism: "National learning draws on a much smaller cumulative capacity, slowing price declines."
+    conditions: "Ten-year gradual transition to full domestic supply; installations held at historical levels."
+    limitations: "Holding installations fixed ignores the demand response to higher prices; learning drivers not decomposed."
+    design_features_tested: [{feature: domestic_content, result: "Full domestic supply sharply raises module prices in a stylised scenario."}]
+    source_location: "Results, pp. 4-5; Figures 2-3 (manuscript)"
+    strategic_choices: [partner, watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Results pp. 4-5 (54, 83 and 107 percent higher 2020 prices; 67 billion USD, 95% CI 50-84) after a ten-year gradual transition"
+  - finding_id: helveston2022quantifying-f2
+    policy_case_id: helveston2022quantifying-pc1
+    research_question: "What would onshoring cost going forward?"
+    pillar: tools
+    outcome_id: consumer_prices
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Projecting a gradual shift to national supply from 2020 implies 2030 module prices about 20 percent higher under National Trends and 25 percent higher under Sustainable Development deployment, with cumulative 2020-2030 costs of about 15 to 36 billion USD across the three countries."
+    mechanism: "Same national-learning mechanism applied to projected deployment."
+    conditions: "Projected deployment targets; nation-specific learning rates held constant."
+    limitations: "Learning rates may not persist; ignores capital-cost effects which authors say could raise costs further."
+    design_features_tested: []
+    source_location: "Results, pp. 5-6; Table 1; Figure 4; Appendix Figure A1 (manuscript)"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Results p. 6 (2030 prices about 20 percent higher under National Trends, 25 percent under Sustainable Development; 15 (13-16) and 36 (33-39) billion USD)"
+  - finding_id: helveston2022quantifying-f3
+    policy_case_id: helveston2022quantifying-pc1
+    research_question: "Are the costs of onshoring overstated if domestic producers could reach scale?"
+    pillar: tools
+    outcome_id: unit_cost
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "The authors caution that national learning coefficients bundle scale economies, R&D and policy; if US and German producers could have achieved Chinese-scale economies, the estimated savings from global markets are overstated, while capital-flow restrictions could make them understated."
+    mechanism: "Uncertainty about whether learning is location-specific or scale-specific."
+    conditions: "Applies to all scenario results."
+    limitations: "Not quantified; data gaps prevent decomposition."
+    design_features_tested: []
+    source_location: "Methods, Limitations, pp. 12-13; Discussion, p. 8 (manuscript)"
+    strategic_choices: [catch_up, watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: helveston2022quantifying-f4
+    policy_case_id: helveston2022quantifying-pc1
+    research_question: "How fast do module prices fall with cumulative deployment in each country?"
+    pillar: sectors
+    outcome_id: learning
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Estimated learning rates (price decline per doubling of cumulative capacity, controlling for polysilicon prices) were about 20 percent in Germany, 26 percent in the US and 33 percent in China."
+    mechanism: "Learning curve as a reduced-form summary of all cost-reducing factors."
+    conditions: "Historical global-market conditions, 2006/2007-2020."
+    limitations: "Time-series correlation; does not isolate learning-by-doing from other drivers."
+    design_features_tested: []
+    source_location: "Results, pp. 3-4; Appendix Table A1 (manuscript)"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: helveston2022quantifying-e1
+    finding_id: helveston2022quantifying-f1
+    outcome_measure: "Cumulative savings to installers from global versus national markets, US+Germany+China"
+    treatment_measure: "Global markets versus national-markets counterfactual"
+    estimate: 67
+    unit: "billion 2020 USD, 2008-2020"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: 50
+    ci_upper: 84
+    ci_level: 0.95
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Two-factor learning model with simulation of parameter uncertainty"
+    specification: "Baseline ten-year transition"
+    time_horizon: "2008-2020"
+    baseline: "National-markets scenario"
+    geography: WLD
+    technology: solar
+    transferability: "Interval reflects parameter uncertainty only."
+    source_location: "Results, p. 5; Figure 3 (manuscript)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Results p. 5 and Figure 3 (67 billion 2020 USD, 95% CI 50-84)"
+  - estimate_id: helveston2022quantifying-e2
+    finding_id: helveston2022quantifying-f1
+    outcome_measure: "US 2020 module price, national-markets versus historical"
+    treatment_measure: "National-markets counterfactual"
+    estimate: 107
+    unit: "percent higher price (877 vs 424 USD per kW)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Two-factor learning model"
+    specification: "Baseline ten-year transition"
+    time_horizon: "2020"
+    baseline: "Modelled global-markets price"
+    geography: USA
+    technology: solar
+    transferability: "Stylised full-onshoring scenario."
+    source_location: "Results, pp. 4-5; Figure 2 (manuscript)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Results pp. 4-5 (US 877 vs 424 USD per kW, 107 percent)"
+  - estimate_id: helveston2022quantifying-e3
+    finding_id: helveston2022quantifying-f2
+    outcome_measure: "Cumulative 2020-2030 additional module costs from national markets, three countries"
+    treatment_measure: "National-markets projection"
+    estimate: 15
+    unit: "billion 2020 USD, 2020-2030 (National Trends scenario)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: 13
+    ci_upper: 16
+    ci_level: 0.95
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Two-factor learning model projection"
+    specification: "National Trends deployment (Sustainable Development: 36, 33-39)"
+    time_horizon: "2020-2030"
+    baseline: "Global-markets projection"
+    geography: WLD
+    technology: solar
+    transferability: "Projection; learning rates assumed constant."
+    source_location: "Results, p. 6; Appendix Figure A1 (manuscript)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Results p. 6 and Appendix Figure A1 (15 billion, 95% CI 13-16, National Trends)"

@@ -1,0 +1,262 @@
+study:
+  study_id: liu2019industrial
+  title: "Industrial Policies in Production Networks"
+  authors: ["Liu, Ernest"]
+  year: 2019
+  journal_or_publisher: "The Quarterly Journal of Economics, 134(4), 1883-1948"
+  doi: "10.1093/qje/qjz024"
+  working_paper_id: ""
+  url: "https://ernestliu.scholar.princeton.edu/document/33"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Earlier version 'Industrial Policies and Economic Development' (SSRN 2962695; NBER conference paper 2017)", url: "https://conference.nber.org/conf_papers/f91850/f91850.pdf", relation: earlier_working_paper}
+  summary: "Develops a production-network model in which market imperfections (e.g. financial frictions) raise input costs and compound through backward demand linkages, so that upstream sectors become sinks for distortions. A sector's 'distortion centrality' (influence divided by Domar weight) is a sufficient statistic for the marginal social value of subsidising it, and to first order the aggregate effect of a subsidy programme equals the covariance between spending and distortion centrality. Uniform promotion yields no first-order gain; promoting large, influential or most-distorted sectors can amplify misallocation. In hierarchical networks the ranking is insensitive to how imperfections are estimated. Applied to input-output data, Korea's 1970s HCI sectors and sectors favoured by Chinese credit, tax and SOE policy have high distortion centrality, implying first-order output gains in China of about 2-6.7%. The author stresses the results are first-order, static, ignore political economy and do not show policies were optimal."
+  research_designs: [theoretical, structural_model, observational_regression, descriptive_statistics]
+  primary_design: structural_model
+  pillars: [sectors, tools]
+  themes: [political_economy]
+  countries: [KOR, CHN]
+  technologies: [heavy_industry, chemicals, steel, machinery, electronics, automotive, shipbuilding, manufacturing_general]
+  study_period: "South Korea 1970s input-output data; China 2000s firm and input-output data"
+  funding_conflicts: "Not reported in the sections read."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1093/qje/qjz024", "https://ernestliu.scholar.princeton.edu/document/33"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex and web search; read the author-hosted copy of the published QJE article (Princeton site). Read abstract, introduction, Section V.B (Korea HCI, Table VII; China, Table XIII) and Section VI conclusion. Online appendix not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Valid within the model for marginal, first-order effects; not an observed policy effect."}
+    identification_strategy: {rating: moderate, note: "Sufficient-statistic approach; imperfections estimated several ways and simulated; China policy-centrality links are conditional correlations."}
+    measurement_quality: {rating: moderate, note: "National input-output tables; policy measures from firm data for China; HCI targeting list for Korea."}
+    counterfactual_credibility: {rating: moderate, note: "Counterfactual is the no-intervention decentralised economy in the model."}
+    sample_coverage: {rating: moderate, note: "Two economies; all IO sectors."}
+    statistical_uncertainty: {rating: low, note: "Point values across specifications; little formal uncertainty on aggregate gains."}
+    robustness: {rating: high, note: "Distortion centrality nearly perfectly correlated across estimation and simulation strategies."}
+    external_validity: {rating: low, note: "Hierarchical network structure of developing economies; marginal policy changes only."}
+    transparency_reproducibility: {rating: moderate, note: "Formulas transparent; replication package not checked."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Gives a network rationale for targeting upstream inputs and a way to target with limited information."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Model-based evaluation, not treatment comparison."}
+    policy_endogeneity: {level: some_concerns, note: "Imperfections assumed policy-invariant; author lists this as a caveat."}
+    reverse_causality: {level: some_concerns, note: "Policy may shape IO structure (Lee et al. argue HCI made targeted sectors more central)."}
+    omitted_variables: {level: some_concerns, note: "China policy-centrality correlations control for several non-network motives but remain observational."}
+    pre_trend_violation: {level: not_applicable, note: "No DiD."}
+    anticipation_effects: {level: not_applicable, note: "Static model."}
+    treatment_heterogeneity: {level: some_concerns, note: "Gains vary from 2.0 to 6.65 pp by specification."}
+    spillovers_to_controls: {level: not_applicable, note: "Network spillovers are modelled explicitly."}
+    survivorship_bias: {level: not_applicable, note: "Sector-level analysis."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: high, note: "Aggregate gains are first-order model counterfactuals that depend on the imperfection estimates."}
+  us_applicability: {rating: low, note: "Developing-economy hierarchical networks; for the US the logic informs upstream-input targeting but magnitudes do not transfer."}
+
+policy_cases:
+  - policy_case_id: liu2019industrial-pc1
+    program: "South Korea Heavy and Chemical Industry (HCI) drive"
+    instrument_ids: [sectoral_policy_package, concessional_loan, investment_tax_credit]
+    objective: "Build heavy and chemical industries (metals, machinery, electronics, petrochemicals, automobiles, ships)"
+    rationales: [coordination_failure, financial_market_failure]
+    rationale_evidence: "Paper shows targeted sectors had high distortion centrality, consistent with a network-imperfection rationale; does not show the government acted on that rationale (security motives are noted elsewhere in the literature)."
+    barriers: [high_cost_of_capital, limited_access_to_finance, coordination_failure]
+    country: KOR
+    geographic_scale: national
+    technologies: [heavy_industry, chemicals, steel, machinery, electronics, automotive, shipbuilding]
+    supply_chain_nodes: [Refining, Components]
+    technical_maturity: mature_competition
+    commercial_maturity: first_commercial
+    industrial_maturity: first_commercial
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Globally mature industries new to Korea."
+    implementation_period: "1973-1979"
+    policy_intensity: "38 targeted three-digit industries; HCI sectors were 5.6% of value added in 1970 (as reported)."
+    eligibility: "Firms in targeted sectors"
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: ""
+    institutional_arrangements: ""
+  - policy_case_id: liu2019industrial-pc2
+    program: "Chinese sectoral credit, tax incentives and funds to state-owned enterprises (2000s)"
+    instrument_ids: [concessional_loan, rd_tax_incentive, public_equity]
+    objective: "Promote favoured industrial sectors"
+    rationales: [financial_market_failure, coordination_failure]
+    rationale_evidence: "Assumed; paper shows policy correlates with distortion centrality."
+    barriers: [high_cost_of_capital, limited_access_to_finance]
+    country: CHN
+    geographic_scale: national
+    technologies: [manufacturing_general, heavy_industry]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2000s"
+    policy_intensity: "Policy expenditures about 6% of sectoral revenue and 23% of sectoral value added on average (as reported)."
+    eligibility: ""
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: ""
+    institutional_arrangements: "State-owned banks and SOEs"
+
+findings:
+  - finding_id: liu2019industrial-f1
+    policy_case_id: ""
+    research_question: "Which sectors should a government with limited fiscal capacity promote when distortions propagate through input-output links?"
+    pillar: sectors
+    outcome_id: social_return
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "Distortion centrality is a sufficient statistic for the marginal social value of subsidising a sector; it averages one, so uniform promotion yields no first-order gain, and the best targets are upstream suppliers to many distorted users rather than the largest, most influential or most distorted sectors, whose promotion can amplify misallocation."
+    mechanism: "Imperfections depress input demand, which transmits upstream through backward demand linkages."
+    conditions: "Marginal interventions starting from the no-intervention economy; policy-invariant imperfections."
+    limitations: "First-order and static; silent on optimal subsidy size and on political economy."
+    design_features_tested: [{feature: targeting_precision, result: "Gains depend on covariance of spending with distortion centrality; uncorrelated spending yields zero first-order gain."}]
+    source_location: "Introduction, pp. 1884-1885; Section VI, pp. 1943-1944"
+    strategic_choices: [secure, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at introduction pp. 1884-1885 (sufficient statistic; averages to 1; not necessarily the most distorted or largest sectors)"
+  - finding_id: liu2019industrial-f2
+    policy_case_id: liu2019industrial-pc1
+    research_question: "Did Korea's HCI drive target sectors where subsidies raise aggregate output?"
+    pillar: sectors
+    outcome_id: social_return
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "All HCI-targeted sectors have distortion centrality above one in every specification, versus about 45-48% of non-targeted sectors, implying that marginal subsidies to them raised aggregate output while promoting non-HCI sectors would often have had negative net value."
+    mechanism: "HCI sectors are upstream suppliers in a hierarchical network."
+    conditions: "Marginal, first-order evaluation using 1970s input-output data."
+    limitations: "Does not show the scale of HCI support was optimal or that misallocation was avoided; Lee et al. argue HCI may itself have made these sectors more central."
+    design_features_tested: []
+    source_location: "Table VII and text, p. 1926"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table VII p. 1926 and text (100% of HCI vs 45.1-47.8% of non-HCI sectors above 1)"
+  - finding_id: liu2019industrial-f3
+    policy_case_id: liu2019industrial-pc2
+    research_question: "Did Chinese sectoral credit, tax and SOE support raise aggregate output?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "Sectors with higher distortion centrality receive better credit access, lower rates and taxes, and more SOE presence; the model implies first-order output gains of about 2.0 to 6.65 percentage points depending on how imperfections are measured, entirely due to positive selection of spending into high-centrality sectors."
+    mechanism: "Positive covariance between policy spending and distortion centrality."
+    conditions: "First-order, static; preferred specification uses firm-level markup-based imperfections."
+    limitations: "Not a welfare optimum; ignores the efficiency costs of SOE favouritism documented elsewhere; magnitudes vary threefold across specifications."
+    design_features_tested: []
+    source_location: "Table XIII and text, pp. 1937-1938"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table XIII p. 1937 (totals 2.02-6.65) and text p. 1938 (gains entirely due to positive selection)"
+  - finding_id: liu2019industrial-f4
+    policy_case_id: ""
+    research_question: "Can governments target well without measuring market imperfections precisely?"
+    pillar: institutions
+    outcome_id: social_return
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: causal_structural
+    principal_result: "In hierarchical networks such as Korea and China, the distortion-centrality ranking is almost perfectly correlated across very different estimates and simulations of imperfections and aligns with standard upstreamness, so the ranking can be read from input-output structure alone, weakening the informational critique."
+    mechanism: "Upstream sectors accumulate distortions regardless of where imperfections originate."
+    conditions: "Hierarchical (pecking-order) input-output structure."
+    limitations: "Ranking robustness does not extend to the size of gains or to non-hierarchical economies; does not address capture."
+    design_features_tested: [{feature: targeting_precision, result: "Upstream targeting robust to imperfection estimates in hierarchical networks."}]
+    source_location: "Introduction p. 1886; Section V.A and Section VI, p. 1944"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at introduction p. 1886 (distortion centrality almost perfectly correlated across specifications, correlates with upstreamness)"
+
+effect_estimates:
+  - estimate_id: liu2019industrial-e1
+    finding_id: liu2019industrial-f2
+    outcome_measure: "Mean distortion centrality of HCI-targeted sectors (marginal aggregate gain per unit of subsidy spending)"
+    treatment_measure: "HCI targeting (38 three-digit industries)"
+    estimate: 1.16
+    unit: "ratio of sectoral influence to Domar weight (1 = no gain); author reads 1.16 as 16 cents aggregate gain per dollar of subsidy"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Korean IO sectors, 1970s"
+    estimation_method: "Sufficient-statistic calculation from input-output table and estimated imperfections"
+    specification: "Benchmark specification"
+    time_horizon: "Static, first-order"
+    baseline: "No-intervention decentralised economy"
+    geography: KOR
+    technology: heavy_industry
+    transferability: "Hierarchical developing-economy network; low transfer to US."
+    source_location: "Table VII, benchmark row, p. 1926"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table VII benchmark row p. 1926: 1.16; text reads it as 16 cents per dollar; 38 targeted three-digit industries per text"
+  - estimate_id: liu2019industrial-e2
+    finding_id: liu2019industrial-f3
+    outcome_measure: "Aggregate gains in output (change in ln Y), total across subsidised credit, tax incentives and SOE funds"
+    treatment_measure: "Observed sectoral policy spending in China"
+    estimate: 6.65
+    unit: "percentage points of ln Y (first-order)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Chinese IO sectors"
+    estimation_method: "First-order covariance formula with distortion centrality"
+    specification: "B1 De Loecker and Warzynski markups (author's preferred)"
+    time_horizon: "Static, first-order"
+    baseline: "No-intervention economy"
+    geography: CHN
+    technology: manufacturing_general
+    transferability: "Low; model-based and China-specific."
+    source_location: "Table XIII, row B1, Total column, p. 1937"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table XIII row B1 Total p. 1937: 6.65; preferred specification per p. 1938"
+  - estimate_id: liu2019industrial-e3
+    finding_id: liu2019industrial-f3
+    outcome_measure: "Aggregate gains in output (change in ln Y), total"
+    treatment_measure: "Observed sectoral policy spending in China"
+    estimate: 3.60
+    unit: "percentage points of ln Y (first-order)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Chinese IO sectors"
+    estimation_method: "First-order covariance formula with distortion centrality"
+    specification: "Benchmark (10%) specification"
+    time_horizon: "Static, first-order"
+    baseline: "No-intervention economy"
+    geography: CHN
+    technology: manufacturing_general
+    transferability: "Low; model-based and China-specific."
+    source_location: "Table XIII, Benchmark row, Total column, p. 1937"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table XIII Benchmark row Total p. 1937: 3.60"

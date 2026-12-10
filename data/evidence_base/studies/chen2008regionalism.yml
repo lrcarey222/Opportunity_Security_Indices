@@ -1,0 +1,296 @@
+study:
+  study_id: chen2008regionalism
+  title: "Regionalism in standards: good or bad for trade?"
+  authors: ["Chen, Maggie Xiaoyang", "Mattoo, Aaditya"]
+  year: 2008
+  journal_or_publisher: "Canadian Journal of Economics"
+  doi: "10.1111/j.1540-5982.2008.00488.x"
+  working_paper_id: "World Bank Policy Research Working Paper 3458; GWU IIEP WP 2009-14"
+  url: "https://www.gwu.edu/~iiep/assets/docs/papers/Chen_IIEPWP2009-14.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "World Bank Policy Research Working Paper 3458 (2004)", url: "https://hdl.handle.net/10986/13999", relation: earlier_working_paper}
+    - {label: "GWU IIEP Working Paper 2009-14 (dated August 2008; version read, pagination used for locations)", url: "https://www.gwu.edu/~iiep/assets/docs/papers/Chen_IIEPWP2009-14.pdf", relation: working_paper_version_of_published_article}
+  summary: >-
+    Builds an industry-level panel (42 exporting and importing countries, SITC 3-digit manufacturing, 1986-2001) coding EU/EFTA
+    harmonisation directives and mutual recognition agreements (MRAs) on standards and conformity assessment, and estimates their
+    effect on the probability and volume of bilateral trade with a Heckman two-stage gravity model and rich fixed effects, plus an
+    adjacent-industry instrumental-variable check. Regional harmonisation raises trade among participants but on average lowers
+    imports from excluded countries, especially poorer and less R&D-intensive exporters. MRAs open to third-country firms raise trade
+    with everyone; MRAs with restrictive rules of origin divert trade away from outsiders. The study is directly relevant to whether
+    allied standards cooperation creates a club that disadvantages outsiders, and shows that the openness design of a recognition
+    agreement decides whether it creates or diverts trade.
+  research_designs: [observational_regression, instrumental_variables]
+  primary_design: observational_regression
+  pillars: [institutions, tools]
+  themes: [interoperability]
+  countries: [EUU, WLD]
+  technologies: [manufacturing_general]
+  study_period: "1986-2001"
+  funding_conflicts: "Not reported in the working-paper version read; second author was World Bank staff."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://api.crossref.org/works?query.bibliographic=Regionalism+in+standards+good+or+bad+for+trade+Chen+Mattoo"
+    - "https://api.openalex.org/works/doi:10.1111/j.1540-5982.2008.00488.x"
+    - "https://www.gwu.edu/~iiep/assets/docs/papers/Chen_IIEPWP2009-14.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and OpenAlex. Read the GWU IIEP WP 2009-14 (August 2008) open version, which appears to be the accepted CJE text; abstract, introduction, Section 5 results text, Table 2 and conclusion read. Page/table numbers refer to the IIEP WP pagination, not the CJE pages 838-863. CJE version is paywalled and not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Exporter/importer-industry-year, pair-industry and pair-year fixed effects absorb much confounding, but which industries get harmonised is not random."}
+    identification_strategy: {rating: moderate, note: "Panel timing plus an adjacent-industry IV; the exclusion restriction (adjacent-industry harmonisation affects trade only via own harmonisation) is debatable."}
+    measurement_quality: {rating: moderate, note: "Harmonisation counted as directives in force; no measure of how stringent the harmonised standard is relative to prior national standards (authors flag this)."}
+    counterfactual_credibility: {rating: moderate, note: "Counterfactual is unharmonised industries and non-participating pairs in a gravity framework."}
+    sample_coverage: {rating: moderate, note: "42 countries, manufacturing only, EU/EFTA initiatives only, ends 2001."}
+    statistical_uncertainty: {rating: high, note: "Very large N; clustered SEs reported."}
+    robustness: {rating: moderate, note: "IV and heterogeneity extensions reported; limited alternative specifications."}
+    external_validity: {rating: moderate, note: "EU single-market harmonisation is a deep form of integration not easily replicated by allied clubs."}
+    transparency_reproducibility: {rating: moderate, note: "Data construction described; no replication package seen."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: high, note: "Direct evidence on standards cooperation, recognition design and effects on outsiders."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Industries selected for harmonisation may differ in trade potential."}
+    policy_endogeneity: {level: some_concerns, note: "Harmonisation may respond to anticipated intra-regional trade growth; IV addresses partly."}
+    reverse_causality: {level: some_concerns, note: "Trade interests may drive harmonisation."}
+    omitted_variables: {level: some_concerns, note: "Concurrent single-market measures in the same industries."}
+    pre_trend_violation: {level: unclear, note: "No event-study pre-trend tests reported."}
+    anticipation_effects: {level: unclear, note: "Directives negotiated over years before entry into force."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects differ sharply by importer stringency and exporter income, which the paper documents."}
+    spillovers_to_controls: {level: some_concerns, note: "Third-country exports are the outcome of interest, so diversion is measured rather than assumed away."}
+    survivorship_bias: {level: low, note: "Selection into trading handled by Heckman first stage."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: some_concerns, note: "Heckman exclusion relies on lagged market presence."}
+  us_applicability: {rating: moderate, note: "Bears on US allied standards and mutual-recognition deals; EU-style harmonisation depth is unusual for US partnerships."}
+
+policy_cases:
+  - policy_case_id: chen2008regionalism-pc1
+    program: "EU/EFTA harmonisation directives and mutual recognition agreements on product standards and conformity assessment"
+    instrument_ids: [mutual_recognition_standards, rules_of_origin]
+    objective: "Reduce standards-related trade costs within a region"
+    rationales: [coordination_failure, network_externalities]
+    rationale_evidence: "Assumed: divergent national standards impose fixed compliance costs; not separately established."
+    barriers: [supplier_qualification_cost, coordination_failure]
+    country: EUU
+    geographic_scale: regional_bloc
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1986-2001 (sample)"
+    policy_intensity: "Count of harmonisation directives in force by industry; MRA indicators"
+    eligibility: "MRA benefits either restricted by rules of origin to products of participating countries or open to third-country firms"
+    conditionality: ""
+    design_features: [trusted_partner_eligibility, eligibility]
+    complementary_policies: "EU single-market programme"
+    institutional_arrangements: "EU directives; EU-third-country MRAs"
+
+findings:
+  - finding_id: chen2008regionalism-f1
+    policy_case_id: chen2008regionalism-pc1
+    research_question: "Does regional harmonisation of standards increase trade among participants?"
+    pillar: institutions
+    outcome_id: trade_creation
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Harmonisation directives raise both the probability and volume of trade among participating countries in affected industries."
+    mechanism: "Common standard lets firms spread fixed compliance costs over an integrated market."
+    conditions: "EU/EFTA, manufacturing, 1986-2001; effect larger for importers whose initial standards were already strict (Table 3)."
+    limitations: "Identification from panel fixed effects and a contestable IV; stringency of harmonised standard unmeasured."
+    design_features_tested: []
+    source_location: "Section 5, pp. 14-15; Table 2, p. 32 (IIEP WP)"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 5, pp. 14-15 and Table 2, p. 32 (IIEP WP); stage 1 +1 pp probability, stage 2 HAR 0.19***. Associational designation kept although Section 6 IV (Table 7) is reported as confirming"
+  - finding_id: chen2008regionalism-f2
+    policy_case_id: chen2008regionalism-pc1
+    research_question: "Does regional standards harmonisation hurt excluded countries?"
+    pillar: institutions
+    outcome_id: trade_diversion
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "On average harmonisation lowers both the probability and volume of participants' imports from the rest of the world, i.e. it diverts trade from excluded exporters."
+    mechanism: "Harmonised standards are often set near the strictest members' level, raising compliance costs for outsiders."
+    conditions: "Average effect; outsiders with higher income or R&D intensity are less harmed (Tables 5-6)."
+    limitations: "Associational; magnitudes depend on Heckman model."
+    design_features_tested: []
+    source_location: "Section 5, pp. 14-15; Table 2, p. 32 (IIEP WP)"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 5, pp. 14-15 and Table 2, p. 32 (IIEP WP); stage 1 HAR_M -0.007 (-0.7 pp), stage 2 -0.44***"
+  - finding_id: chen2008regionalism-f3
+    policy_case_id: chen2008regionalism-pc1
+    research_question: "Does the openness of a mutual recognition agreement determine whether it creates or diverts trade?"
+    pillar: institutions
+    outcome_id: trade_diversion
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "MRAs with restrictive rules of origin raise intra-regional trade but reduce imports from excluded countries."
+    mechanism: "Only products of member countries can use the recognised conformity assessment, so outsiders keep paying duplicate testing costs."
+    conditions: "MRAs in the EU/EFTA context; outsiders with lower income are hurt more."
+    limitations: "Few MRAs; associational."
+    design_features_tested:
+      - {feature: trusted_partner_eligibility, result: "Restricting recognition benefits to member-origin products diverts trade from outsiders."}
+    source_location: "Section 5, p. 15; Table 2, p. 32 (IIEP WP)"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 5, p. 15 and Table 2, p. 32 (IIEP WP); MRA_RO 0.35***, MRA_RO_M -0.14***, authors' 13% decline"
+  - finding_id: chen2008regionalism-f4
+    policy_case_id: chen2008regionalism-pc1
+    research_question: "Can recognition agreements be designed to expand trade for members and non-members alike?"
+    pillar: institutions
+    outcome_id: trade_creation
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "MRAs without restrictive rules of origin raise imports from both member and third countries, with the largest boost for lower-income outsiders."
+    mechanism: "Open recognition lowers conformity-assessment costs regardless of origin."
+    conditions: "Open MRAs; EU context."
+    limitations: "Associational; large coefficients on a small number of agreements."
+    design_features_tested:
+      - {feature: eligibility, result: "Open eligibility (no restrictive origin rule) turns diversion into trade creation for outsiders."}
+    source_location: "Section 5, p. 15 and p. 18; Table 2, p. 32 (IIEP WP)"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 5, p. 15 and p. 18; Table 2, p. 32 and Table 5, p. 35 (IIEP WP)"
+  - finding_id: chen2008regionalism-f5
+    policy_case_id: chen2008regionalism-pc1
+    research_question: "Who bears the costs of regional standards clubs among excluded countries?"
+    pillar: institutions
+    outcome_id: gains_distribution_countries
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Excluded countries with higher GDP per capita or R&D intensity are more likely to increase exports to harmonising markets and are less hurt by restrictive MRAs; poorer outsiders bear most of the diversion."
+    mechanism: "Capability to meet stricter standards varies across exporters."
+    conditions: "Interaction terms with exporter GDP per capita and R&D/GDP."
+    limitations: "Proxies for compliance capability are coarse; multinational ownership not captured (authors note)."
+    design_features_tested: []
+    source_location: "Section 5, p. 18; Tables 5 and 6, pp. 35-36 (IIEP WP)"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: content confirmed, but source_location corrected: the third-country heterogeneity text is on p. 18 (p. 17 covers Table 4), Tables 5-6 on pp. 35-36."
+
+effect_estimates:
+  - estimate_id: chen2008regionalism-e1
+    finding_id: chen2008regionalism-f1
+    outcome_measure: "Bilateral industry import volume between harmonising countries (stage 2, log)"
+    treatment_measure: "Harmonisation directives in force (HAR)"
+    estimate: 0.19
+    unit: "stage-2 coefficient on log trade volume per additional harmonisation directive in force"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.013
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "2,796,489 observations (stage 2)"
+    estimation_method: "Heckman two-stage gravity, OLS second stage"
+    specification: "Exporter/importer-industry-year, pair-industry and pair-year fixed effects; SEs clustered by pair-industry"
+    time_horizon: "Contemporaneous, annual"
+    baseline: ""
+    geography: EUU
+    technology: manufacturing_general
+    transferability: "EU harmonisation depth"
+    source_location: "Table 2, stage 2 column, row HAR, p. 32 (IIEP WP)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 2, stage 2, HAR 0.19 (0.013)***, N 2,796,489, p. 32 (IIEP WP); unit wording clarified to per directive (HAR counts directives, 0-7)"
+  - estimate_id: chen2008regionalism-e2
+    finding_id: chen2008regionalism-f2
+    outcome_measure: "Harmonising countries' industry imports from rest of world (stage 2, log)"
+    treatment_measure: "Harmonisation directives in force in the importer's industry that do not cover the exporter (HAR_M)"
+    estimate: -0.44
+    unit: "stage-2 coefficient on log trade volume per additional harmonisation directive in force"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.009
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "2,796,489 observations (stage 2)"
+    estimation_method: "Heckman two-stage gravity, OLS second stage"
+    specification: "As Table 2"
+    time_horizon: "Contemporaneous, annual"
+    baseline: ""
+    geography: EUU
+    technology: manufacturing_general
+    transferability: "EU harmonisation depth"
+    source_location: "Table 2, stage 2 column, row HAR_M, p. 32 (IIEP WP)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 2, stage 2, HAR_M -0.44 (0.009)***, p. 32 (IIEP WP); treatment and unit wording clarified"
+  - estimate_id: chen2008regionalism-e3
+    finding_id: chen2008regionalism-f3
+    outcome_measure: "Imports from excluded countries in industries under an MRA with restrictive rules of origin (stage 2, log)"
+    treatment_measure: "MRA with rules of origin (MRA_RO_M)"
+    estimate: -0.14
+    unit: "stage-2 coefficient on log trade volume (indicator)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.028
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "2,796,489 observations (stage 2)"
+    estimation_method: "Heckman two-stage gravity, OLS second stage"
+    specification: "As Table 2; authors convert to a 13% decline in text, p. 15"
+    time_horizon: "Contemporaneous, annual"
+    baseline: ""
+    geography: EUU
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 2, stage 2 column, row MRA_RO_M, p. 32; text p. 15 (IIEP WP)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 2, stage 2, MRA_RO_M -0.14 (0.028)***, p. 32; 13% = 1-exp(-0.14) on p. 15 (IIEP WP)"
+  - estimate_id: chen2008regionalism-e4
+    finding_id: chen2008regionalism-f4
+    outcome_measure: "Imports from excluded countries in industries under an MRA without restrictive rules of origin (stage 2, log)"
+    treatment_measure: "MRA without rules of origin (MRA_NRO_M)"
+    estimate: 0.84
+    unit: "stage-2 coefficient on log trade volume (indicator)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.056
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "2,796,489 observations (stage 2)"
+    estimation_method: "Heckman two-stage gravity, OLS second stage"
+    specification: "As Table 2"
+    time_horizon: "Contemporaneous, annual"
+    baseline: ""
+    geography: EUU
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 2, stage 2 column, row MRA_NRO_M, p. 32 (IIEP WP)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 2, stage 2, MRA_NRO_M 0.84 (0.056)***, p. 32 (IIEP WP)"

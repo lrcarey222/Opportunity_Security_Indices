@@ -1,0 +1,317 @@
+study:
+  study_id: barwick2025industrial
+  title: "Industrial Policy Implementation: Empirical Evidence from China's Shipbuilding Industry"
+  authors: ["Barwick, Panle Jia", "Kalouptsidi, Myrto", "Zahur, Nahim Bin"]
+  year: 2025
+  journal_or_publisher: "Review of Economic Studies"
+  doi: "10.1093/restud/rdaf011"
+  working_paper_id: "NBER w26165"
+  url: "https://www.restud.com/wp-content/uploads/2025/02/MS31140manuscript.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 26165 (2019)", url: "https://www.nber.org/papers/w26165", relation: earlier_working_paper}
+    - {label: "Accepted manuscript MS31140 (February 2025), read for this record", url: "https://www.restud.com/wp-content/uploads/2025/02/MS31140manuscript.pdf", relation: accepted_manuscript}
+  summary: >-
+    Estimates a dynamic structural model of shipyard entry, exit, investment and production on Chinese firm data
+    (1998-2014) to recover the size of production, investment and entry subsidies under China's 2006-2013
+    shipbuilding push, then simulates the industry with each instrument switched on or off. The policy was very
+    large (discounted subsidies of roughly RMB 624 bn, mostly entry subsidies) and sharply raised Chinese
+    investment, entry and world market share, mostly by taking share from Japan and South Korea. But returns were
+    low: lifetime profit gains were a small fraction of subsidy outlays, and the policy attracted inefficient
+    entrants, fragmentation, idle capacity and lower world ship prices. Entry subsidies performed worst;
+    counter-cyclical, temporary and firm-targeted support performed better. The authors find no evidence of
+    learning-by-doing and limited spillovers, and the government's consolidation White List favoured state-owned
+    yards over the most efficient firms.
+  research_designs: [structural_model, descriptive_statistics]
+  primary_design: structural_model
+  pillars: [sectors, tools, institutions]
+  themes: [additionality, political_economy]
+  countries: [CHN]
+  technologies: [shipbuilding]
+  study_period: "1998-2014 (data); simulations to 2050"
+  funding_conflicts: "Kalouptsidi acknowledges NSF grant SES-1426933; Barwick acknowledges sabbatical support from the National University of Singapore. No conflicts disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://www.restud.com/wp-content/uploads/2025/02/MS31140manuscript.pdf"
+    - "https://api.crossref.org/works/10.1093/restud/rdaf011"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and web search; published in RES 92(6):3611-3648. NBER host was unavailable; read the February 2025 accepted manuscript on restud.com: abstract, introduction pp. 3-5, Section 5.4 p. 23, Section 6.3 p. 29, Tables 5-7 pp. 46-47. Page numbers refer to that manuscript."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Subsidies are inferred from shifts in estimated cost and entry parameters around policy dates, not observed directly."}
+    identification_strategy: {rating: moderate, note: "Structural identification from policy timing and firm behaviour; plausible but model-dependent."}
+    measurement_quality: {rating: moderate, note: "Firm-level industrial survey data matched to shipyard orders; subsidies estimated as residual shifts."}
+    counterfactual_credibility: {rating: moderate, note: "No-subsidy world simulated within the model, including foreign shipyards' responses."}
+    sample_coverage: {rating: high, note: "Covers Chinese shipyards in the industrial survey and world demand."}
+    statistical_uncertainty: {rating: moderate, note: "Parameter SEs reported; counterfactual tables report means across simulations without intervals."}
+    robustness: {rating: moderate, note: "Section 5.4 robustness checks; results depend on cost-function and expectation assumptions."}
+    external_validity: {rating: moderate, note: "Mature, cyclical, globally fragmented industry; lessons on instrument choice likely transfer to similar sectors."}
+    transparency_reproducibility: {rating: moderate, note: "RES replication package expected; proprietary order data."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Directly compares instruments and design features for a strategic manufacturing sector, including shipbuilding relevant to US policy."}
+  bias_risks:
+    selection_bias: {level: low, note: "Industry-wide model, not a treated-control comparison."}
+    policy_endogeneity: {level: some_concerns, note: "Policy timing coincided with the 2006-2008 shipping boom; model separates demand from subsidy but relies on structure."}
+    reverse_causality: {level: low, note: "Not a regression of outcomes on policy."}
+    omitted_variables: {level: some_concerns, note: "Unmodelled cost shocks could be attributed to subsidies."}
+    pre_trend_violation: {level: not_applicable, note: "Structural model."}
+    anticipation_effects: {level: some_concerns, note: "Zhejiang entry subsidies assumed to start 2004, others 2006."}
+    treatment_heterogeneity: {level: some_concerns, note: "Subsidy rates assumed common within period; White List shows heterogeneous treatment later."}
+    spillovers_to_controls: {level: not_applicable, note: "Foreign rivals' responses modelled explicitly."}
+    survivorship_bias: {level: low, note: "Entry and exit modelled."}
+    publication_bias: {level: unclear, note: "Not assessable for a single study."}
+    model_dependence: {level: high, note: "Returns and instrument rankings are model counterfactuals that hinge on cost convexity and expectations."}
+  us_applicability: {rating: moderate, note: "Instrument and design lessons (avoid entry subsidies, prefer temporary, targeted, counter-cyclical support) are relevant to US shipbuilding and other capacity programmes, though China's scale and state ownership differ."}
+
+policy_cases:
+  - policy_case_id: barwick2025industrial-pc1
+    program: "China's shipbuilding industrial policy (Medium-to-Long-Term Development Plan 2006 and Restructuring and Revitalization Plan 2009, including the 2014 White List)"
+    instrument_ids: [output_subsidy, capital_grant, firm_specific_incentive_deal, sectoral_policy_package]
+    objective: "Make China the world's largest shipbuilder by market share."
+    rationales: [none_identified]
+    rationale_evidence: "The authors test classic rationales and find little support: no industry-wide learning-by-doing, limited domestic spillovers and little market power; a back-of-envelope freight-cost and military-production motive is suggested but not established."
+    barriers: [insufficient_scale, high_upfront_capital, high_cost_of_capital]
+    country: CHN
+    geographic_scale: national
+    technologies: [shipbuilding]
+    supply_chain_nodes: [Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Bulk-carrier and tanker technology mature globally; China expanding capacity against Japanese and Korean incumbents."
+    implementation_period: "2006-2013 (entry subsidies to 2009); White List from 2014"
+    policy_intensity: "Discounted subsidies about RMB 624 bn (2000 RMB): entry 431 bn, production 156 bn, investment 37 bn (p. 3)."
+    eligibility: "Open to all shipyards until the 2009 entry moratorium; then prioritised White List firms."
+    conditionality: "White List after 2014 used performance-based criteria but favoured SOEs."
+    design_features: [eligibility, duration, targeting_precision, performance_conditionality]
+    complementary_policies: "Entry moratorium and consolidation after the financial crisis."
+    institutional_arrangements: "Central plans implemented with provincial support; SOE conglomerates (CSSC, CSIC)."
+
+findings:
+  - finding_id: barwick2025industrial-f1
+    policy_case_id: barwick2025industrial-pc1
+    research_question: "Did the shipbuilding policy achieve its capacity and market-share objective?"
+    pillar: sectors
+    outcome_id: capital_expenditure
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "Support from 2006 to 2013 raised Chinese investment by about 140%, entry by about 120% and world market share by over 40% relative to the no-policy counterfactual."
+    mechanism: "Subsidies lowered entry, investment and production costs."
+    conditions: "Coincided with a demand boom followed by a deep recession."
+    limitations: "Counterfactual within the structural model."
+    design_features_tested: []
+    source_location: "Introduction p. 3; Section 6.1"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at introduction p. 3 (investment +140%, entry +120%, world market share +40%)"
+  - finding_id: barwick2025industrial-f2
+    policy_case_id: barwick2025industrial-pc1
+    research_question: "Where did the induced expansion come from?"
+    pillar: sectors
+    outcome_id: cross_border_spillovers
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "About 70% of China's subsidised expansion came from business stealing from rival producers in Japan and South Korea, and the policy depressed world ship prices."
+    mechanism: "Subsidised capacity displaces foreign output in a globally competitive market."
+    conditions: "Fragmented global industry with limited market power."
+    limitations: "Model counterfactual; welfare effects for foreign producers and buyers not fully quantified in sections read."
+    design_features_tested: []
+    source_location: "Introduction pp. 3-4; Section 6.1"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at introduction pp. 3-4 (70% business stealing from Japan and Korea) and abstract (depressed world ship prices)"
+  - finding_id: barwick2025industrial-f3
+    policy_case_id: barwick2025industrial-pc1
+    research_question: "What return did the subsidies deliver?"
+    pillar: tools
+    outcome_id: net_fiscal_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "The adopted policy mix returned lifetime profit gains to domestic firms equal to only about 18% of subsidy outlays, and revenue gains of about 72%; it drew in many inefficient producers and worsened excess capacity."
+    mechanism: "Entry of high-cost firms, idleness under fixed costs, and convex costs of boom-time expansion."
+    conditions: "Volatile, cyclical industry; policy expanded capacity during a boom."
+    limitations: "Return metric excludes possible non-classical benefits (freight costs, military production) the authors discuss."
+    design_features_tested: []
+    source_location: "Introduction p. 4; Table 5, col. 1, p. 46"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at introduction p. 4 and Table 5 col. 1 p. 46 (net profit/subsidy 18%, revenue/subsidy 72%)"
+  - finding_id: barwick2025industrial-f4
+    policy_case_id: barwick2025industrial-pc1
+    research_question: "Which industrial policy instruments perform best?"
+    pillar: tools
+    outcome_id: capacity_utilization
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "Entry subsidies were wasteful even on a revenue metric and increased fragmentation and idleness, whereas production and investment subsidies each raised industry revenue by more than their cost; combining instruments lowered the return because distortions are convex."
+    mechanism: "Entry subsidies attract small, inefficient yards; production and investment subsidies favour large, efficient firms with scale economies."
+    conditions: "Industry with scale economies in production and heterogeneous firm efficiency."
+    limitations: "Revenue/subsidy is not a welfare measure; model-dependent."
+    design_features_tested: [{feature: eligibility, result: "Open entry subsidies attracted inefficient entrants; production and investment subsidies performed better."}]
+    source_location: "Introduction p. 4; Table 5, p. 46"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at introduction p. 4 and Table 5 p. 46 (entry revenue/subsidy 66%; production and investment 153% each; convexity text p. 27)"
+  - finding_id: barwick2025industrial-f5
+    policy_case_id: barwick2025industrial-pc1
+    research_question: "Do timing, duration and firm targeting change industrial policy returns?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "Counter-cyclical support roughly doubled the net-profit return relative to boom-time support; temporary and firm-targeted subsidies outperformed permanent, untargeted ones. The actual White List was suboptimal and favoured SOEs over the most efficient firms."
+    mechanism: "More low-cost firms operate in busts; expansion is cheaper outside booms; temporary, targeted support limits inefficient entry."
+    conditions: "Cyclical industry with convex production and investment costs."
+    limitations: "Alternative designs are simulated, not observed; targeted scenario picks firms with model-known profitability that a government may not observe."
+    design_features_tested:
+      - {feature: duration, result: "Temporary 2006-2013 subsidies had a higher net-profit return than permanent ones (Table 7)."}
+      - {feature: targeting_precision, result: "Targeting the 50 most profitable firms gave the highest return (Table 7)."}
+      - {feature: performance_conditionality, result: "Returns rose once support shifted to performance-based White List firms, but the list was biased toward SOEs."}
+    source_location: "Introduction p. 4; Section 6.3, pp. 28-30; Tables 6-7, p. 47"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: location corrected: the policy-design discussion is Section 6.3, pp. 28-30 (counter-cyclical p. 28, Table 6 38% vs 70%; temporary/targeted p. 30, Table 7 47/55/75%), not p. 29 alone; content otherwise matches"
+  - finding_id: barwick2025industrial-f6
+    policy_case_id: barwick2025industrial-pc1
+    research_question: "Is there evidence for the learning or spillover rationales for the policy?"
+    pillar: sectors
+    outcome_id: learning
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_structural
+    principal_result: "No evidence of within-firm or industry-wide learning-by-doing (marginal costs tend to rise with past production), and limited evidence of spillovers to steel or labour markets."
+    mechanism: "Mature bulk-carrier and tanker technology leaves little scope for learning."
+    conditions: "Mature product segments."
+    limitations: "Learning tested within the cost-function specification; spillover analysis is limited in scope."
+    design_features_tested: []
+    source_location: "Section 5.4, p. 23; Introduction p. 5; Section 7"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 5.4 p. 23 (marginal costs rise with past production) and introduction p. 5 (limited spillovers to steel or labour markets)"
+
+effect_estimates:
+  - estimate_id: barwick2025industrial-e1
+    finding_id: barwick2025industrial-f3
+    outcome_measure: "Discounted lifetime net profit of Chinese shipyards (2006-2050) relative to no-subsidy scenario, divided by discounted subsidies"
+    treatment_measure: "All subsidies as estimated (entry subsidy ending 2009)"
+    estimate: 18
+    unit: "percent"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Dynamic structural model simulation, averaged across simulations"
+    specification: "Baseline policy mix"
+    time_horizon: "2006-2050"
+    baseline: "No subsidies"
+    geography: CHN
+    technology: shipbuilding
+    transferability: "Model-specific return for a mature cyclical industry."
+    source_location: "Table 5, col. 1, p. 46"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 5 col. 1 p. 46: net profit/subsidy 18%, 2006-2050, entry subsidy ends 2009"
+  - estimate_id: barwick2025industrial-e2
+    finding_id: barwick2025industrial-f4
+    outcome_measure: "Discounted revenue gain relative to no-subsidy scenario, divided by discounted subsidies"
+    treatment_measure: "Entry subsidy only"
+    estimate: 66
+    unit: "percent"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Dynamic structural model simulation"
+    specification: "Entry subsidy only, others shut down"
+    time_horizon: "2006-2050"
+    baseline: "No subsidies"
+    geography: CHN
+    technology: shipbuilding
+    transferability: "Model-specific."
+    source_location: "Table 5, col. 4, p. 46"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 5 col. 4 p. 46: entry subsidy revenue/subsidy 66%"
+  - estimate_id: barwick2025industrial-e3
+    finding_id: barwick2025industrial-f4
+    outcome_measure: "Discounted revenue gain relative to no-subsidy scenario, divided by discounted subsidies"
+    treatment_measure: "Production subsidy only"
+    estimate: 153
+    unit: "percent"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Dynamic structural model simulation"
+    specification: "Production subsidy only, others shut down"
+    time_horizon: "2006-2050"
+    baseline: "No subsidies"
+    geography: CHN
+    technology: shipbuilding
+    transferability: "Model-specific."
+    source_location: "Table 5, col. 2, p. 46"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 5 col. 2 p. 46: production subsidy revenue/subsidy 153%"
+  - estimate_id: barwick2025industrial-e4
+    finding_id: barwick2025industrial-f5
+    outcome_measure: "Discounted net profit gain (2014-2050) relative to no subsidies, divided by discounted subsidies"
+    treatment_measure: "Temporary 2006-2013 production and investment subsidy to the 50 most profitable firms"
+    estimate: 75
+    unit: "percent"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Dynamic structural model simulation"
+    specification: "Targeted temporary subsidy; compare 47% permanent and 55% untargeted temporary in the same table"
+    time_horizon: "2014-2050"
+    baseline: "No subsidies"
+    geography: CHN
+    technology: shipbuilding
+    transferability: "Model-specific; assumes government can identify the most profitable firms."
+    source_location: "Table 7, col. 3, p. 47"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 7 col. 3 p. 47: targeted temporary net profit/subsidy 75% (permanent 47%, temporary 55%), 2014-2050"

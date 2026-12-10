@@ -1,0 +1,147 @@
+study:
+  study_id: rotunno2024trade
+  title: "Trade Spillovers of Domestic Subsidies"
+  authors: ["Rotunno, Lorenzo", "Ruta, Michele"]
+  year: 2024
+  journal_or_publisher: "IMF Working Papers"
+  doi: "10.5089/9798400269486.001"
+  working_paper_id: "IMF WP/24/41"
+  url: "https://www.imf.org/en/Publications/WP/Issues/2024/03/01/Trade-Spillovers-of-Domestic-Subsidies-545453"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    Uses product-level data on subsidies across many advanced and emerging economies to ask whether domestic subsidies spill over into
+    international trade. A difference-in-differences comparison of subsidised and unsubsidised products finds that, on average,
+    subsidised products see higher exports and also higher imports, but the authors attribute part of this to selection: governments
+    tend to subsidise products that are already export-oriented or import-competing. Among G20 emerging markets, exports of subsidised
+    products rise faster than other products with no evidence of selection. Gravity estimates indicate subsidies shift trade toward
+    international rather than domestic sales, with effects concentrated in sectors such as electrical machinery and stronger for tax
+    breaks than other instruments. The authors argue the resulting trade spillovers create retaliation risks that call for
+    international cooperation on subsidies. Only the abstract was read for this record.
+  research_designs: [difference_in_differences, observational_regression]
+  primary_design: difference_in_differences
+  pillars: [tools, institutions]
+  themes: [interoperability, political_economy]
+  countries: [WLD]
+  technologies: [manufacturing_general]
+  study_period: "not verified (abstract only)"
+  funding_conflicts: "IMF staff working paper; views of the authors. No conflicts noted in the material read."
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://api.crossref.org/works?query.bibliographic=Trade+Spillovers+of+Domestic+Subsidies+Rotunno+Ruta"
+    - "https://api.openalex.org/works/doi:10.5089/9798400269486.001"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and OpenAlex. The paper is open access on imf.org, but the IMF site and eLibrary refused automated download (403/bot check) and the VoxEU summary also returned 403, so only the OpenAlex abstract was read. No effect estimates recorded; magnitudes in the abstract deliberately not transcribed. A human reviewer should read the PDF and add table-located estimates."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Authors themselves report that average effects are partly driven by selection of products into subsidies."}
+    identification_strategy: {rating: moderate, note: "Difference-in-differences across products; credibility depends on pre-trend evidence not read."}
+    measurement_quality: {rating: unclear, note: "Subsidy data source and coding not read; subsidy inventories typically measure incidence not value."}
+    counterfactual_credibility: {rating: moderate, note: "Unsubsidised products in the same country; plausible for EM subset where selection is not detected."}
+    sample_coverage: {rating: moderate, note: "Large set of advanced and emerging economies per abstract."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Not read; abstract mentions gravity confirmation."}
+    external_validity: {rating: moderate, note: "Multi-country recent period; heterogeneous by country group."}
+    transparency_reproducibility: {rating: unclear, note: "Not assessed."}
+    conflicts_of_interest: {rating: high, note: "No concern identified; IMF institutional view favours cooperation."}
+    neis_relevance: {rating: high, note: "Directly measures cross-border trade spillovers of domestic subsidies."}
+  bias_risks:
+    selection_bias: {level: high, note: "Acknowledged by the authors for the pooled sample."}
+    policy_endogeneity: {level: high, note: "Governments target products by trade orientation."}
+    reverse_causality: {level: some_concerns, note: "Rising exports can attract subsidies."}
+    omitted_variables: {level: some_concerns, note: "Concurrent trade measures or demand shocks by product."}
+    pre_trend_violation: {level: unclear, note: "Not read."}
+    anticipation_effects: {level: unclear, note: "Not read."}
+    treatment_heterogeneity: {level: high, note: "Abstract reports significant differences across countries and instruments."}
+    spillovers_to_controls: {level: some_concerns, note: "Subsidies to one product can affect related unsubsidised products."}
+    survivorship_bias: {level: unclear, note: "Not read."}
+    publication_bias: {level: unclear, note: "Single working paper."}
+    model_dependence: {level: unclear, note: "Not read."}
+  us_applicability: {rating: moderate, note: "Speaks to how US and partner subsidy programmes (IRA, CHIPS, EU and Chinese subsidies) spill into trade and provoke responses; not US-specific."}
+
+policy_cases:
+  - policy_case_id: rotunno2024trade-pc1
+    program: "Domestic subsidies to products across advanced and emerging economies (as recorded in the authors' subsidy database)"
+    instrument_ids: [output_subsidy, capital_grant, investment_tax_credit]
+    objective: "National economic and non-economic objectives of industrial policy"
+    rationales: [none_identified]
+    rationale_evidence: "The paper studies effects on trade, not the rationale for subsidies."
+    barriers: [foreign_trade_distortion]
+    country: WLD
+    geographic_scale: global
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "not verified (abstract only)"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: rotunno2024trade-f1
+    policy_case_id: rotunno2024trade-pc1
+    research_question: "Do domestic subsidies spill over into international trade?"
+    pillar: tools
+    outcome_id: cross_border_spillovers
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "On average, subsidised products show higher exports and higher imports, but the authors attribute part of this to governments selecting export-oriented and import-competing products for support."
+    mechanism: "Subsidies raise supply of targeted products; selection on trade orientation."
+    conditions: "Pooled advanced and emerging economies."
+    limitations: "Abstract only; pooled estimate not causal by the authors' own account."
+    design_features_tested: []
+    source_location: "Abstract (IMF WP/24/41, OpenAlex record)"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: could not check full text (IMF site and eLibrary return 403). Claim matches the OpenAlex abstract; status left at abstract_reviewed."
+  - finding_id: rotunno2024trade-f2
+    policy_case_id: rotunno2024trade-pc1
+    research_question: "Do subsidies raise exports of targeted products in emerging markets?"
+    pillar: tools
+    outcome_id: exports
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "For G20 emerging markets, exports of subsidised products rise more than exports of other products, and the authors find no evidence of selection in this group."
+    mechanism: "Subsidies lower costs of targeted exporters; the rise in exports is a cross-border spillover onto competitors abroad."
+    conditions: "G20 emerging markets only; not found uniformly across countries."
+    limitations: "Abstract only; favourable relative to the subsidising country's export objective, adverse for foreign competitors."
+    design_features_tested: []
+    source_location: "Abstract (IMF WP/24/41, OpenAlex record)"
+    strategic_choices: [partner, catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: could not check full text (IMF site and eLibrary return 403). Claim matches the OpenAlex abstract (G20 EM subsidised-product exports rise about 8% more, no selection); causal_quasi_experimental rests on the abstract's DiD description and needs a table check; status left at abstract_reviewed."
+  - finding_id: rotunno2024trade-f3
+    policy_case_id: rotunno2024trade-pc1
+    research_question: "Which subsidies generate the largest trade spillovers?"
+    pillar: tools
+    outcome_id: trade_diversion
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Gravity estimates indicate subsidies shift sales toward international relative to domestic trade; spillovers concentrate in some industries such as electrical machinery and are stronger for tax breaks than for other instruments."
+    mechanism: "Subsidised output displaces foreign producers in third markets and at home."
+    conditions: "Sector and instrument heterogeneity."
+    limitations: "Abstract only; outcome coded as trade_diversion because effects are cross-border displacement, not verified against tables."
+    design_features_tested: []
+    source_location: "Abstract (IMF WP/24/41, OpenAlex record)"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: could not check full text (IMF site and eLibrary return 403). Claim matches the OpenAlex abstract; outcome coding trade_diversion not verifiable from the abstract; status left at abstract_reviewed."
+
+effect_estimates: []

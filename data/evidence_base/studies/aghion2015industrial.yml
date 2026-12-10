@@ -1,0 +1,230 @@
+study:
+  study_id: aghion2015industrial
+  title: "Industrial Policy and Competition"
+  authors: ["Aghion, Philippe", "Cai, Jing", "Dewatripont, Mathias", "Du, Luosha", "Harrison, Ann", "Legros, Patrick"]
+  year: 2015
+  journal_or_publisher: "American Economic Journal: Macroeconomics, 7(4), 1-32"
+  doi: "10.1257/mac.20120103"
+  working_paper_id: ""
+  url: "https://faculty.wharton.upenn.edu/wp-content/uploads/2015/09/IndustrialPolicyAndCompetition.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 18048 (2012, rev. 2013)", url: "https://www.nber.org/papers/w18048", relation: earlier_working_paper}
+    - {label: "CEPR Discussion Paper 8619 (2011)", url: "https://repec.cepr.org/repec/cpr/ceprdp/DP8619.pdf", relation: earlier_working_paper}
+  summary: "Uses the census of Chinese medium and large manufacturers (1998-2007) to ask whether industrial policy works better when it preserves competition. Policies are subsidies, tax holidays, below-median interest rates and tariffs. City-year measures capture how widely support is spread across firms within a sector (one minus a Herfindahl index) and whether it is aimed at initially competitive sectors; firm TFP is regressed on these with firm fixed effects. More dispersed subsidies, tax holidays and cheap credit are associated with higher firm TFP. Targeting subsidies to competitive sectors shows no significant effect, and tariffs concentrated in competitive sectors are associated with lower TFP. In a reallocation decomposition, dispersed subsidies are associated with less reallocation toward productive firms. Identification is observational (fixed effects and predetermined competition), so the results are conditional associations."
+  research_designs: [observational_regression, theoretical]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [complementarity]
+  countries: [CHN]
+  technologies: [manufacturing_general]
+  study_period: "1998-2007"
+  funding_conflicts: "Not reported in the version read; one author (Du) affiliated with China Development Bank."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1257/mac.20120103", "https://faculty.wharton.upenn.edu/wp-content/uploads/2015/09/IndustrialPolicyAndCompetition.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex and web search. Read the author-hosted accepted manuscript in AEJ template (Wharton faculty page, page placeholders 'MONTH YEAR'); page numbers below are from that manuscript (1-50+), not the published pp. 1-32. Read abstract, introduction, Section III estimation, Table 4 and text, Table 7 and text. Table 4 text layout is scrambled by PDF conversion; only the first-row coefficient is recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Policy allocation within city-sectors is not exogenous; dispersion of subsidies may proxy for local governance quality."}
+    identification_strategy: {rating: low, note: "Firm and year fixed effects plus predetermined initial competition; no instrument or quasi-random variation."}
+    measurement_quality: {rating: moderate, note: "Administrative firm census; TFP by OLS-FE and Olley-Pakes; policy dispersion measured at city-industry-year."}
+    counterfactual_credibility: {rating: low, note: "Comparison across city-years with different allocation patterns."}
+    sample_coverage: {rating: high, note: "All medium and large Chinese industrial firms, about 0.8-0.96 million observations."}
+    statistical_uncertainty: {rating: moderate, note: "Clustered SEs reported; very large samples make small effects significant."}
+    robustness: {rating: moderate, note: "OLS-FE vs Olley-Pakes; tariff result loses significance under OP; size and age weighting."}
+    external_validity: {rating: low, note: "Chinese transition economy with SOEs and local-government discretion."}
+    transparency_reproducibility: {rating: moderate, note: "Data are the NBS firm census (licensed); code availability not checked."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Directly on whether competition-preserving design improves industrial policy outcomes."}
+  bias_risks:
+    selection_bias: {level: high, note: "Which firms receive subsidies, holidays and cheap loans is chosen by officials."}
+    policy_endogeneity: {level: high, note: "Allocation patterns may respond to local productivity prospects."}
+    reverse_causality: {level: some_concerns, note: "More productive local sectors may attract broader support."}
+    omitted_variables: {level: high, note: "Local institutional quality could drive both dispersion and TFP."}
+    pre_trend_violation: {level: unclear, note: "Not a DiD design; no pre-trend tests."}
+    anticipation_effects: {level: not_applicable, note: "Continuous policy measures."}
+    treatment_heterogeneity: {level: some_concerns, note: "Signs differ by instrument and by intensive vs reallocation margin."}
+    spillovers_to_controls: {level: some_concerns, note: "Policies in one city-sector may affect competitors elsewhere."}
+    survivorship_bias: {level: some_concerns, note: "Firms enter and exit the above-scale census threshold."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: some_concerns, note: "TFP estimation method matters for the tariff result."}
+  us_applicability: {rating: low, note: "Design lesson (spread support, preserve competition) transfers; the Chinese institutional setting does not."}
+
+policy_cases:
+  - policy_case_id: aghion2015industrial-pc1
+    program: "Chinese firm-level subsidies, tax holidays, below-market interest rates and sector tariffs, 1998-2007"
+    instrument_ids: [output_subsidy, investment_tax_credit, concessional_loan, tariff]
+    objective: "Promote industrial development and productivity growth"
+    rationales: [none_identified]
+    rationale_evidence: "The paper models a competition-innovation rationale (escaping the monopoly replacement effect) but does not establish which market failure Chinese policies addressed."
+    barriers: [limited_access_to_finance, high_cost_of_capital]
+    country: CHN
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "China behind the global frontier in most sectors over the period."
+    implementation_period: "1998-2007"
+    policy_intensity: "Average tariffs fell from about 20% (1998) to about 10% (2007), as reported."
+    eligibility: "Firm-level allocation by central and local authorities"
+    conditionality: ""
+    design_features: [competition_discipline, market_concentration, targeting_precision]
+    complementary_policies: "WTO accession in 2001 lowered tariffs"
+    institutional_arrangements: "Local government discretion over subsidies and tax holidays; state banks for credit"
+
+findings:
+  - finding_id: aghion2015industrial-f1
+    policy_case_id: aghion2015industrial-pc1
+    research_question: "Does spreading support across firms in a sector (preserving competition) improve outcomes?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Within-sector dispersion of subsidies, tax holidays and subsidised interest is positively and significantly associated with firm TFP; for subsidies, moving from fully concentrated to fully dispersed allocation is associated with about 3.9 percentage points higher TFP."
+    mechanism: "Support spread across competing firms keeps them neck-and-neck and strengthens escape-competition incentives to innovate."
+    conditions: "Chinese manufacturing, firm fixed effects, OLS-FE TFP; similar with Olley-Pakes."
+    limitations: "Dispersion is chosen by officials and may proxy for less captured local governments; associational."
+    design_features_tested: [{feature: competition_discipline, result: "Dispersed, competition-preserving allocation associated with higher within-firm TFP."}]
+    source_location: "Table 4 col. 1 and text, pp. 23-24 (accepted manuscript)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 col. 1 and text pp. 23-26 (subsidies 3.9 pp; tax holidays 8.6-10.3 pp; interest 5.7-8.5 pp), accepted manuscript"
+  - finding_id: aghion2015industrial-f2
+    policy_case_id: aghion2015industrial-pc1
+    research_question: "Does directing subsidies to initially more competitive sectors raise productivity?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "The city-level correlation between subsidies and initial sector competition has a positive but statistically insignificant association with firm TFP in all specifications."
+    mechanism: ""
+    conditions: "Chinese manufacturing 1998-2007."
+    limitations: "Measured at city-year level; low power to detect sector-selection effects."
+    design_features_tested: [{feature: targeting_precision, result: "Targeting competitive sectors with subsidies: no significant effect."}]
+    source_location: "Table 4, second row, and text p. 25 (accepted manuscript)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 second row and text p. 25 (positive, not significant in all specifications)"
+  - finding_id: aghion2015industrial-f3
+    policy_case_id: aghion2015industrial-pc1
+    research_question: "Does trade protection aimed at competitive sectors support productivity?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Tariffs concentrated in initially more competitive sectors are associated with lower firm TFP (roughly 2 to 4 percentage points if perfectly correlated); the coefficient stays negative but becomes insignificant with Olley-Pakes TFP."
+    mechanism: "Protection dampens competitive pressure, undoing the escape-competition channel."
+    conditions: "Tariffs vary only by sector nationally; effect identified through city sector composition."
+    limitations: "Tariffs cannot be tested for within-sector dispersion; result not robust to TFP method; tariff levels fell sharply around WTO accession."
+    design_features_tested: []
+    source_location: "Footnote 12 and robustness paragraph, p. 26 (accepted manuscript); Table 4"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at footnote 12 (-0.0199 to -0.0411, 2-4 pp) and robustness paragraph p. 26 (insignificant with Olley-Pakes)"
+  - finding_id: aghion2015industrial-f4
+    policy_case_id: aghion2015industrial-pc1
+    research_question: "Do subsidies reallocate market share toward more productive firms?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "In the reallocation decomposition, broader dispersion of subsidies is negatively associated with the reallocation component of city-sector productivity, while dispersed tax holidays and low-interest loans are positively associated with it; subsidies appear to act on within-firm improvement rather than on shifting share to better firms."
+    mechanism: "Subsidies spread evenly may keep less productive firms alive."
+    conditions: "City-sector-year aggregation, about 64,000 observations; age-weighted dispersion of subsidies turns positive."
+    limitations: "Associational; sign for subsidies depends on weighting (size-weighted insignificant, age-weighted positive)."
+    design_features_tested: [{feature: competition_discipline, result: "Even dispersion of subsidies associated with less reallocation to productive firms; age-targeted dispersion positive."}]
+    source_location: "Table 7 cols. 1-6 and text, pp. 34-35 (accepted manuscript)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 7 p. 35 (subsidy dispersion -0.0116***, tax +0.0283***, interest +0.0528***; size-weighted subsidy -0.00199 n.s., age-weighted +0.0668***) and text pp. 34-35"
+  - finding_id: aghion2015industrial-f5
+    policy_case_id: ""
+    research_question: "Through what mechanism can sectoral policy and competition be complements?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "In the model, innovative firms without policy may spread across sectors to avoid competition, raising concentration and lowering innovation incentives; sectoral taxes or subsidies that induce firms to compete in the same sector can raise innovation, so targeted policy and competition can be complements."
+    mechanism: "Monopoly replacement effect versus escape-competition effect."
+    conditions: "Stylised two-sector model with Bertrand competition and possible collusion."
+    limitations: "Theoretical; the empirical tests do not isolate this mechanism."
+    design_features_tested: []
+    source_location: "Introduction pp. 1-2 and Section I (theoretical argument)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: aghion2015industrial-e1
+    finding_id: aghion2015industrial-f1
+    outcome_measure: "Firm log TFP (OLS with firm fixed effects)"
+    treatment_measure: "Competition-friendly dispersion of subsidies: 1 minus Herfindahl of subsidies across firms, city-industry-year"
+    estimate: 0.0388
+    unit: "change in log TFP per unit change in (1 - Herfindahl) of subsidies"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.00976
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "810,740 firm-year observations"
+    estimation_method: "OLS with firm fixed effects and year dummies; clustered SEs"
+    specification: "Table 4 col. 1 (subsidy measures only)"
+    time_horizon: "Annual, 1998-2007"
+    baseline: ""
+    geography: CHN
+    technology: manufacturing_general
+    transferability: "Chinese local-government allocation; low transfer to US programme design."
+    source_location: "Table 4, col. 1, first row, p. 24 (accepted manuscript)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 col. 1 first row p. 24: 0.0388 (0.00976), 810,740 obs, firm FE and year dummies, clustered SE"
+  - estimate_id: aghion2015industrial-e2
+    finding_id: aghion2015industrial-f4
+    outcome_measure: "Reallocation component of city-sector TFP (OLS-FE TFP)"
+    treatment_measure: "1 minus Herfindahl of subsidies across firms, city-industry-year"
+    estimate: -0.0116
+    unit: "change in reallocation component of log TFP per unit change in (1 - Herfindahl) of subsidies"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.00207
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "64,455 city-sector-year observations"
+    estimation_method: "OLS with controls as in Table 4"
+    specification: "Table 7 col. 1"
+    time_horizon: "Annual, 1998-2007"
+    baseline: ""
+    geography: CHN
+    technology: manufacturing_general
+    transferability: "As above."
+    source_location: "Table 7, col. 1, first row, p. 35 (accepted manuscript)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 7 col. 1 first row p. 35: -0.0116 (0.00207), 64,455 obs"

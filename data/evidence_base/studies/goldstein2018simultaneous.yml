@@ -1,0 +1,191 @@
+study:
+  study_id: goldstein2018simultaneous
+  title: "Simultaneous pursuit of discovery and invention in the US Department of Energy"
+  authors: ["Goldstein, Anna P.", "Narayanamurti, Venkatesh"]
+  year: 2018
+  journal_or_publisher: "Research Policy"
+  doi: "10.1016/j.respol.2018.05.005"
+  working_paper_id: "HKS Faculty Research Working Paper RWP17-046"
+  url: "https://research.hks.harvard.edu/publications/getFile.aspx?Id=1604"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "HKS Faculty Research Working Paper RWP17-046 (2017), version read", url: "https://www.hks.harvard.edu/publications/simultaneous-pursuit-discovery-and-invention-us-department-energy", relation: earlier_working_paper}
+  summary: "The authors assemble nearly 4,000 extramural DOE awards from 2010-2015 and link them to early publications and patents, comparing ARPA-E with similar awards from the applied Office of Energy Efficiency and Renewable Energy (EERE) and the basic-science Office of Science. Controlling for award size, recipient type and fiscal year, ARPA-E awards are markedly more likely to yield both a patent and a publication and more likely to patent at all, while publishing at rates no lower than Office of Science awards. They read this as evidence that one agency can fund discovery and invention together. The comparison is associational: ARPA-E selects different projects and performers, outputs are early counts only, and commercial or market outcomes are not measured."
+  research_designs: [observational_regression, descriptive_statistics]
+  primary_design: observational_regression
+  pillars: [tools, institutions]
+  themes: []
+  countries: [USA]
+  technologies: [clean_energy_general]
+  study_period: "Awards 2010-2015"
+  funding_conflicts: "Not reviewed in sections read; authors at the Harvard Kennedy School Belfer Center."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://api.crossref.org/works?query.bibliographic=Goldstein%20Narayanamurti%20Simultaneously%20pursuing%20scientific%20and%20commercial%20innovation"
+    - "https://research.hks.harvard.edu/publications/getFile.aspx?Id=1604"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "The hint title 'Simultaneously pursuing scientific and commercial innovation' does not exist; Crossref shows the Research Policy 47(8):1505-1512 paper is titled 'Simultaneous pursuit of discovery and invention in the US Department of Energy'. Read the HKS RWP17-046 working paper (April 2017 draft, November 2017 cover): abstract, Section 4 Tables 3-5, discussion. Page numbers are printed WP pages. Published version paywalled, not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Cross-office comparison with controls; no design for selection of projects and performers."}
+    identification_strategy: {rating: low, note: "No exogenous variation in which office funds a project."}
+    measurement_quality: {rating: moderate, note: "Patents and Web of Science publications linked to award acknowledgements; early window only; some non-R&D awards included."}
+    counterfactual_credibility: {rating: low, note: "EERE and Office of Science awards are not a counterfactual for ARPA-E projects."}
+    sample_coverage: {rating: moderate, note: "Grants and cooperative agreements only; contracts (main mechanism at national labs) excluded."}
+    statistical_uncertainty: {rating: moderate, note: "Robust SEs reported; some interaction terms imprecise."}
+    robustness: {rating: moderate, note: "Results hold across logit, linear and negative binomial forms and with recipient-type interactions."}
+    external_validity: {rating: moderate, note: "One agency in its first years."}
+    transparency_reproducibility: {rating: moderate, note: "Data construction described; public sources."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Evidence on the ARPA model as an institutional design for energy innovation."}
+  bias_risks:
+    selection_bias: {level: high, note: "ARPA-E chooses project types and performers likely to produce patents."}
+    policy_endogeneity: {level: some_concerns, note: "ARPA-E program managers may encourage IP filing, which the authors acknowledge."}
+    reverse_causality: {level: low, note: "Outputs follow awards."}
+    omitted_variables: {level: high, note: "Project ambition, performer quality and topic differ across offices."}
+    pre_trend_violation: {level: not_applicable, note: "Not a DiD design."}
+    anticipation_effects: {level: not_applicable, note: "No policy event."}
+    treatment_heterogeneity: {level: some_concerns, note: "Differences by recipient type and output category."}
+    spillovers_to_controls: {level: unclear, note: "Shared performers across offices possible."}
+    survivorship_bias: {level: some_concerns, note: "Office of Science awards often still active at data cutoff, biasing their output counts down."}
+    publication_bias: {level: unclear, note: "No assessment possible."}
+    model_dependence: {level: low, note: "Consistent across functional forms."}
+  us_applicability: {rating: high, note: "Directly about a US agency model widely proposed for replication; credibility, not transferability, is the limit."}
+
+policy_cases:
+  - policy_case_id: goldstein2018simultaneous-pc1
+    program: "ARPA-E extramural R&D awards, compared with EERE and Office of Science awards"
+    instrument_ids: [applied_rd_grant, basic_research_funding]
+    objective: "Fund high-potential, transformational energy technologies and move them toward use."
+    rationales: [knowledge_spillovers, technological_option_value]
+    rationale_evidence: "Assumed; the study measures outputs, not market failure."
+    barriers: [technical_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: discovery
+    commercial_maturity: discovery
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2010-2015"
+    policy_intensity: "Nearly 4,000 DOE awards; award size controlled as log net obligation"
+    eligibility: "Universities, firms, non-profits responding to DOE solicitations"
+    conditionality: ""
+    design_features: [competitive_allocation, milestone_disbursement]
+    complementary_policies: ""
+    institutional_arrangements: "ARPA-E is a separate DOE agency whose director reports directly to the Secretary of Energy; EERE (applied) and Office of Science (basic) are organisationally separate"
+
+findings:
+  - finding_id: goldstein2018simultaneous-f1
+    policy_case_id: goldstein2018simultaneous-pc1
+    research_question: "Can an ARPA-style agency produce both scientific and technological outputs?"
+    pillar: institutions
+    outcome_id: innovation
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "ARPA-E awards have about five times the odds of producing at least one patent and one publication compared with similar EERE or Office of Science awards, about 10 percentage points in the linear model."
+    mechanism: "Program design that spans basic and applied research; possibly active program management encouraging IP."
+    conditions: "Early outputs of 2010-2015 awards; holds across recipient types."
+    limitations: "Selection of projects by office not addressed; output counts not market outcomes."
+    design_features_tested: []
+    source_location: "Table 3, WP p. 17; text Section 4.1, WP pp. 16-17"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.1 WP pp. 16-17 (odds of joint output roughly 5 times higher for ARPA-E; OLS about 10 percent lower for EERE and Office of Science; no differences across awardee types) and Table 3 p. 17"
+  - finding_id: goldstein2018simultaneous-f2
+    policy_case_id: goldstein2018simultaneous-pc1
+    research_question: "Do ARPA-E awards generate more inventions than other DOE R&D funding?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "EERE and Office of Science awards have significantly lower odds of patenting than ARPA-E; the gap in cited patents is smaller and not significant for EERE, so evidence on patent quality is weak."
+    mechanism: ""
+    conditions: "Company awardees patent more than academic awardees."
+    limitations: "Cited-patent comparison imprecise; early window."
+    design_features_tested: []
+    source_location: "Table 4, WP p. 18"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: goldstein2018simultaneous-f3
+    policy_case_id: goldstein2018simultaneous-pc1
+    research_question: "Does mission-oriented applied funding sacrifice scientific output?"
+    pillar: institutions
+    outcome_id: innovation
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Office of Science awards have the same odds of producing a publication as comparable ARPA-E awards, while EERE awards are less likely to publish; no trade-off between patenting and publishing is detected, but ARPA-E also shows no scientific-output advantage over the basic-science office."
+    mechanism: ""
+    conditions: "Some high-impact publication measures favour Office of Science academic awards."
+    limitations: "Associational; Office of Science awards are often still active at cutoff."
+    design_features_tested: []
+    source_location: "Table 5 and text Section 4.3, WP pp. 18-19"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: goldstein2018simultaneous-e1
+    finding_id: goldstein2018simultaneous-f1
+    outcome_measure: "Indicator of at least one patent and at least one publication from the award"
+    treatment_measure: "EERE award relative to ARPA-E award (base)"
+    estimate: -0.101
+    unit: "change in probability (0-1 scale), linear probability model"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.034
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "3775"
+    estimation_method: "OLS with robust SEs"
+    specification: "Model 4: log net obligation, recipient type and office x type interactions, fiscal-year fixed effects"
+    time_horizon: "Outputs to data cutoff (2015-2016)"
+    baseline: "ARPA-E awards"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Associational comparison across DOE offices"
+    source_location: "Table 3, Model 4, WP p. 17"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 3 Model 4 (linear), WP p. 17 (EERE -0.101***, SE 0.034, N 3775)"
+  - estimate_id: goldstein2018simultaneous-e2
+    finding_id: goldstein2018simultaneous-f1
+    outcome_measure: "Indicator of at least one patent and at least one publication"
+    treatment_measure: "Office of Science award relative to ARPA-E award (base)"
+    estimate: 0.127
+    unit: "odds ratio"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.067
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "3197"
+    estimation_method: "Logit, exponentiated coefficients, robust SEs"
+    specification: "Model 3: log net obligation, recipient type, office x type interactions, fiscal-year fixed effects"
+    time_horizon: "Outputs to data cutoff"
+    baseline: "ARPA-E awards"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Associational comparison across DOE offices"
+    source_location: "Table 3, Model 3, WP p. 17"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 3 Model 3 (logit, odds ratios), WP p. 17 (Office of Science 0.127***, SE 0.067, N 3197)"

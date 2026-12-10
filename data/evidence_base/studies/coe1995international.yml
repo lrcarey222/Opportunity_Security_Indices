@@ -1,0 +1,150 @@
+study:
+  study_id: coe1995international
+  title: "International R&D spillovers"
+  authors: ["Coe, David T.", "Helpman, Elhanan"]
+  year: 1995
+  journal_or_publisher: "European Economic Review"
+  doi: "10.1016/0014-2921(94)00100-E"
+  working_paper_id: "NBER w4444; IMF WP/93/84"
+  url: "https://ideas.repec.org/a/eee/eecrev/v39y1995i5p859-887.html"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 4444 (1993)", url: "https://doi.org/10.3386/w4444", relation: earlier_working_paper}
+    - {label: "IMF Working Paper 93/84 (1993)", url: "https://doi.org/10.5089/9781451954401.001", relation: earlier_working_paper}
+  summary: >-
+    A cross-country panel study relating total factor productivity in 22 industrial countries to their own cumulative R&D spending
+    and to the R&D capital stocks of their trading partners, with foreign R&D weighted by bilateral import shares. It reports that
+    both domestic and partner R&D are strongly associated with productivity, that partner R&D matters most for smaller economies, and
+    that a substantial share of the productivity benefit of R&D in the largest economies accrues to their trading partners. It is
+    the founding empirical reference for the claim that innovation spillovers cross borders through trade, and hence that national
+    R&D and industrial policies have international externalities. Its identification is correlational, and later work questioned
+    whether the trade-weighting, rather than any weighting, drives the foreign-spillover result.
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [institutions]
+  themes: [interoperability]
+  countries: [WLD]
+  technologies: [economy_wide]
+  study_period: "not verified (abstract only; 22 industrial countries)"
+  funding_conflicts: "Not reported in the material read."
+  full_text_availability: paywalled_not_read
+  sources_consulted:
+    - "https://api.crossref.org/works/10.1016/0014-2921(94)00100-E"
+    - "https://api.openalex.org/works/doi:10.1016/0014-2921(94)00100-E"
+    - "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/0014-2921(94)00100-E"
+    - "https://ideas.repec.org/a/eee/eecrev/v39y1995i5p859-887.html"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref, OpenAlex and RePEc. Journal version is paywalled (Semantic Scholar: closed). NBER w4444 PDF unavailable (NBER site down) and IMF eLibrary copy blocked automated download. Only the RePEc abstract was read; no effect estimates recorded. A human reviewer should read NBER w4444 or IMF WP/93/84."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Country-level productivity regressions on R&D stocks; productivity and R&D co-move with many unobservables."}
+    identification_strategy: {rating: low, note: "No exogenous source of variation identified in the material read."}
+    measurement_quality: {rating: unclear, note: "TFP and R&D capital construction not read; import-share weighting later criticised."}
+    counterfactual_credibility: {rating: low, note: "No explicit counterfactual."}
+    sample_coverage: {rating: moderate, note: "22 industrial countries per abstract; no developing countries."}
+    statistical_uncertainty: {rating: unclear, note: "Not read; later work questions inference with non-stationary panels."}
+    robustness: {rating: unclear, note: "Not read; subsequent studies with random trade weights and panel cointegration estimators challenge the result."}
+    external_validity: {rating: moderate, note: "Aggregate OECD economies in an earlier era of globalisation."}
+    transparency_reproducibility: {rating: moderate, note: "Dataset widely reused in replications."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: moderate, note: "Supports the existence of cross-border knowledge spillovers; does not evaluate any policy instrument."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No treatment assignment."}
+    policy_endogeneity: {level: some_concerns, note: "R&D investment responds to productivity prospects."}
+    reverse_causality: {level: high, note: "More productive economies can afford more R&D and import more from R&D-intensive partners."}
+    omitted_variables: {level: high, note: "Human capital, institutions and FDI omitted in the material read (later added by Coe, Helpman and Hoffmaister 2009)."}
+    pre_trend_violation: {level: not_applicable, note: "Not an event design."}
+    anticipation_effects: {level: not_applicable, note: "Not an event design."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects differ by country size per abstract."}
+    spillovers_to_controls: {level: not_applicable, note: "Spillovers are the object of study."}
+    survivorship_bias: {level: low, note: "Country panel."}
+    publication_bias: {level: unclear, note: "Influential result with contested replications."}
+    model_dependence: {level: high, note: "Results sensitive to the weighting scheme and to panel-cointegration inference."}
+  us_applicability: {rating: moderate, note: "Implies that a share of US R&D benefits leaks to partners and vice versa, relevant to allied R&D collaboration; aggregate and dated."}
+
+policy_cases:
+  - policy_case_id: coe1995international-pc1
+    program: "National R&D investment and trade openness (aggregate; no specific programme evaluated)"
+    instrument_ids: [horizontal_policy_reference, trade_liberalization]
+    objective: "Raise productivity through R&D and access to foreign knowledge via imports"
+    rationales: [knowledge_spillovers]
+    rationale_evidence: "The study provides correlational evidence that R&D benefits cross borders, consistent with but not proving a spillover rationale."
+    barriers: [coordination_failure]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: ""
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: coe1995international-f1
+    policy_case_id: coe1995international-pc1
+    research_question: "Is domestic R&D associated with national productivity?"
+    pillar: institutions
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "A country's own R&D capital stock is strongly and positively associated with its total factor productivity."
+    mechanism: "Accumulated knowledge raises efficiency."
+    conditions: "22 industrial countries."
+    limitations: "Abstract only; correlational; reverse causality likely."
+    design_features_tested: []
+    source_location: "Abstract (RePEc record)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: could not check full text (journal paywalled; NBER site down). Claim matches the RePEc abstract; status left at abstract_reviewed."
+  - finding_id: coe1995international-f2
+    policy_case_id: coe1995international-pc1
+    research_question: "Do R&D benefits cross borders through trade?"
+    pillar: institutions
+    outcome_id: cross_border_spillovers
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Trading partners' import-weighted R&D stocks are also positively associated with a country's productivity, with particularly large associations for smaller economies."
+    mechanism: "Imports of goods embodying foreign knowledge."
+    conditions: "Smaller, more open industrial economies."
+    limitations: "Abstract only. Later work (Keller 1998, randomly matched partners; Kao, Chiang and Chen 1999, panel cointegration) is reported to question the trade channel and its significance; not read for this record."
+    design_features_tested: []
+    source_location: "Abstract (RePEc record)"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: could not check full text (journal paywalled; NBER site down). Claim matches the RePEc abstract; status left at abstract_reviewed."
+  - finding_id: coe1995international-f3
+    policy_case_id: coe1995international-pc1
+    research_question: "How are the benefits of large economies' R&D distributed across countries?"
+    pillar: institutions
+    outcome_id: gains_distribution_countries
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "The authors estimate that about a quarter of the worldwide productivity benefit of R&D in the seven largest economies is captured by their trading partners."
+    mechanism: "Cross-border spillovers mean national R&D investors do not appropriate all returns."
+    conditions: "G7 R&D, 22-country sample."
+    limitations: "Abstract only; derived from correlational elasticities; share not verified against tables."
+    design_features_tested: []
+    source_location: "Abstract (RePEc record)"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: could not check full text (journal paywalled; NBER site down). Claim matches the RePEc abstract; status left at abstract_reviewed."
+
+effect_estimates: []

@@ -1,0 +1,276 @@
+study:
+  study_id: howell2017financing
+  title: "Financing Innovation: Evidence from R&D Grants"
+  authors: ["Howell, Sabrina T."]
+  year: 2017
+  journal_or_publisher: "American Economic Review"
+  doi: "10.1257/aer.20150808"
+  working_paper_id: ""
+  url: "https://www.suomenpankki.fi/globalassets/en/research/seminars-and-conferences/conferences-and-workshops/documents/bofcepr2014/howell_innovation_finance_jmp_oct14.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Job market paper 'Financing Constraints as Barriers to Innovation: Evidence from R&D Grants to Energy Startups' (October 2014), the version read", url: "https://www.suomenpankki.fi/globalassets/en/research/seminars-and-conferences/conferences-and-workshops/documents/bofcepr2014/howell_innovation_finance_jmp_oct14.pdf", relation: earlier_working_paper}
+    - {label: "SSRN working paper 2687457", url: "https://doi.org/10.2139/ssrn.2687457", relation: earlier_working_paper}
+  summary: "Howell exploits the fact that the US Department of Energy funds SBIR applicants strictly in rank order within competitions, with a cutoff set independently of the rankers, to run a sharp regression discontinuity on several thousand applicants to the EERE and Fossil Energy offices. Small Phase 1 awards sharply raise the chance a firm later raises venture capital and are associated with more patenting and a higher chance of reaching revenue; effects are largest for young firms, immature technologies and periods of scarce private capital. The larger Phase 2 awards show no detectable effect on venture finance, revenue, survival or exit, and Phase 1 shows no robust survival effect. Mechanism tests argue against pure certification and favour the grant funding proof-of-concept work that reduces investor uncertainty. The evidence is local to marginal applicants and says nothing about aggregate innovation or program cost-effectiveness."
+  research_designs: [regression_discontinuity]
+  primary_design: regression_discontinuity
+  pillars: [tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [clean_energy_general, gas, coal]
+  study_period: "1983-2013 (main RD sample of ranked competitions 1995-2013)"
+  funding_conflicts: "Draft acknowledges funding from the Harvard Lab for Economic Applications and Policy and an NSF Graduate Research Fellowship; DOE staff assisted with data access. No conflicts declared in the version read."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://api.openalex.org/works?search=Financing%20Innovation%3A%20Evidence%20from%20R%26D%20Grants"
+    - "https://www.suomenpankki.fi/globalassets/en/research/seminars-and-conferences/conferences-and-workshops/documents/bofcepr2014/howell_innovation_finance_jmp_oct14.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex and web search. The AER 2017 published version is paywalled and was not read; findings and estimates come from the open October 2014 job market paper (different title, earlier sample and specification). Page numbers are PDF pages of that draft. Published coefficients may differ; check against AER before promoting."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Sharp RD on agency rank order with an externally set cutoff; covariate balance and rank-uninformativeness tests reported."}
+    identification_strategy: {rating: high, note: "Rank-order funding with exogenous award counts gives a credible discontinuity."}
+    measurement_quality: {rating: moderate, note: "VC and patents well measured; revenue indicator is not dated relative to the award and survival is partly unobserved."}
+    counterfactual_credibility: {rating: high, note: "Near-cutoff losers applied to the same competition and were judged similar quality."}
+    sample_coverage: {rating: moderate, note: "Only DOE EERE and Fossil Energy SBIR applicants; marginal applicants only."}
+    statistical_uncertainty: {rating: moderate, note: "Phase 1 VC effect precise; Phase 2 and survival estimates imprecise; narrow bandwidths leave modest samples."}
+    robustness: {rating: high, note: "Effect stable across bandwidths, linear and quadratic rank controls, and with and without rank controls."}
+    external_validity: {rating: moderate, note: "Local average effect for marginal DOE applicants in energy; other agencies and inframarginal winners may differ."}
+    transparency_reproducibility: {rating: high, note: "Replication package deposited with the AER (openICPSR)."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; academic funding, DOE provided data."}
+    neis_relevance: {rating: high, note: "Directly tests additionality of early-stage R&D grants for energy start-ups."}
+  bias_risks:
+    selection_bias: {level: low, note: "RD compares near-cutoff winners and losers; no evidence of sorting on rank."}
+    policy_endogeneity: {level: low, note: "Cutoff set by budget, not by rankers."}
+    reverse_causality: {level: low, note: "Outcomes measured after award decision (except revenue indicator)."}
+    omitted_variables: {level: low, note: "Balance of prior VC and prior SBIR awards around cutoff."}
+    pre_trend_violation: {level: not_applicable, note: "Not a DiD design."}
+    anticipation_effects: {level: low, note: "Applicants do not know their rank or the cutoff."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects vary strongly by firm age, technology maturity and period; average hides near-zero effects for incumbent-technology firms."}
+    spillovers_to_controls: {level: some_concerns, note: "Author tests for reallocation within competitions and finds no harm to losers, but cannot rule out market-level displacement."}
+    survivorship_bias: {level: some_concerns, note: "Survival and revenue data partly collected after the fact; dissolved firms may be under-observed."}
+    publication_bias: {level: unclear, note: "Single prominent study; reports null Phase 2 results, which lowers concern."}
+    model_dependence: {level: low, note: "Results similar with and without polynomial rank controls."}
+  us_applicability: {rating: high, note: "Evaluates a live US federal program (DOE SBIR) whose design levers (award size, phase structure) are directly adjustable; applies to energy start-ups at the margin of selection."}
+
+policy_cases:
+  - policy_case_id: howell2017financing-pc1
+    program: "US Department of Energy SBIR Phase 1 grants (EERE and Fossil Energy offices)"
+    instrument_ids: [applied_rd_grant]
+    objective: "Fund early-stage R&D by small firms and help them commercialise technology."
+    rationales: [financial_market_failure, information_asymmetry, knowledge_spillovers]
+    rationale_evidence: "Partly established: larger effects for younger firms and in tight capital markets are consistent with financing constraints; knowledge spillovers are assumed, not measured."
+    barriers: [limited_access_to_finance, technical_uncertainty, commercial_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general, gas, coal]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: prototype
+    commercial_maturity: prototype
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1983-2013 (ranked competitions 1995-2013)"
+    policy_intensity: "About USD 150,000 per Phase 1 award (draft, p. 3)"
+    eligibility: "US small businesses responding to DOE topic solicitations"
+    conditionality: "None beyond the proposed work; Phase 1 winners may apply for Phase 2"
+    design_features: [competitive_allocation, firm_size, generosity, milestone_disbursement]
+    complementary_policies: "Phase 2 follow-on grant; private venture capital market"
+    institutional_arrangements: "Topic-level competitions scored by DOE technical reviewers; cutoff set by budget"
+  - policy_case_id: howell2017financing-pc2
+    program: "US Department of Energy SBIR Phase 2 grants"
+    instrument_ids: [applied_rd_grant]
+    objective: "Fund later-stage prototype development for Phase 1 winners."
+    rationales: [financial_market_failure, knowledge_spillovers]
+    rationale_evidence: "Not established; null effects suggest financing constraint is less binding by Phase 2 for applicants."
+    barriers: [limited_access_to_finance, technical_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general, gas, coal]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: prototype
+    commercial_maturity: prototype
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1995-2013"
+    policy_intensity: "About USD 1 million per Phase 2 award (draft, p. 4)"
+    eligibility: "Phase 1 winners only"
+    conditionality: "Must have completed Phase 1"
+    design_features: [competitive_allocation, firm_size, generosity, milestone_disbursement]
+    complementary_policies: "Follows Phase 1"
+    institutional_arrangements: "DOE ranks Phase 2 applicants within competitions"
+
+findings:
+  - finding_id: howell2017financing-f1
+    policy_case_id: howell2017financing-pc1
+    research_question: "Do early-stage R&D grants crowd in private finance for start-ups?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Winning a Phase 1 award at the cutoff raises the probability of later venture capital investment by roughly 9 to 10 percentage points from a base near 10 percent; the author finds no average crowding out of private capital."
+    mechanism: "Grant funds proof-of-concept work that reduces investor uncertainty (prototyping); rank-based tests argue against pure certification."
+    conditions: "Largest for young firms, immature technologies (solar, wind, geothermal) and periods of low clean-energy Tobin's Q or low VC deal flow (Sections 4.1.1-4.1.3, PDF pp. 16-18); weak for incumbent technologies such as coal and gas."
+    limitations: "Local to marginal applicants at DOE; draft-version estimates; venture capital is an intermediate outcome, not innovation or social return."
+    design_features_tested: [{feature: firm_size, result: "Effect decreases monotonically with firm age; strongest for youngest firms."}]
+    source_location: "Table 4, PDF p. 41; text Section 4.1, PDF p. 15 (2014 draft)"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 col. II (PDF p. 41; 0.09, SE 0.025, N 2836), Introduction PDF p. 4 (10 to 19 percent; no crowding out on average) and Section 4.1 (preferred 9 pp)"
+  - finding_id: howell2017financing-f2
+    policy_case_id: howell2017financing-pc1
+    research_question: "Do early-stage R&D grants increase innovation output?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Phase 1 winners file substantially more successful patent applications in the three years after the award than near-cutoff losers, an effect concentrated in young firms and firms with no prior patents."
+    mechanism: "Grant money funds R&D the firm would not otherwise undertake."
+    conditions: "Young firms without previous patents."
+    limitations: "Patent counts are a proxy for innovation; author notes some firms may time applications around award (Section 4.2, PDF p. 24). The author also reports the three-year effect is less robust: weaker when the control function is estimated separately either side of the cutoff, and about 1.6 times (significant only at 10 percent) without covariates; no significant effect on long-run patenting."
+    design_features_tested: []
+    source_location: "Introduction, PDF p. 4; Section 4.2, PDF p. 24; Table 11, PDF p. 48 (2014 draft)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Introduction PDF p. 4 and Section 4.2 PDF pp. 23-24 (preferred IRR 2.7; concentrated in young firms and firms without prior patents); limitations extended with the author's own robustness caveats"
+  - finding_id: howell2017financing-f3
+    policy_case_id: howell2017financing-pc1
+    research_question: "Do early-stage R&D grants help firms commercialise?"
+    pillar: tools
+    outcome_id: commercialization
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Phase 1 winners are more likely to report ever achieving revenue and slightly more likely to exit via IPO or acquisition."
+    mechanism: "Follow-on private finance and prototype development."
+    conditions: "Same applicant population as f1."
+    limitations: "The revenue indicator is not dated relative to the award, so some revenue may predate it; author says the magnitude is not interpretable as a direct grant effect."
+    design_features_tested: []
+    source_location: "Table 14 top and bottom panels, PDF p. 51; text Section 4.3, PDF p. 27 (2014 draft)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.3 text (about 11 pp, 52 to 63 percent; magnitude not interpretable as a direct grant effect) and Table 14 top/bottom panels PDF p. 51"
+  - finding_id: howell2017financing-f4
+    policy_case_id: howell2017financing-pc1
+    research_question: "Do early-stage R&D grants keep start-ups alive?"
+    pillar: tools
+    outcome_id: firm_entry_exit
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Survival coefficients are small and imprecise and lose significance once rank controls are added; the author concludes no survival effect can be measured."
+    mechanism: ""
+    conditions: "Survival observed through 2014."
+    limitations: "Survival data incomplete; low power."
+    design_features_tested: []
+    source_location: "Table 14 middle panel, PDF p. 51; text Section 4.3, PDF p. 27 (2014 draft)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.3 text (coefficients about 4 pp, imprecise, lose significance with rank controls; 'I cannot measure an effect on survival') and Table 14 middle panel PDF p. 51"
+  - finding_id: howell2017financing-f5
+    policy_case_id: howell2017financing-pc2
+    research_question: "Do larger follow-on R&D grants add to private finance mobilisation?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Phase 2 awards, though several times larger, show no consistently positive effect on later venture capital; joint estimates are zero to negative and imprecise, and Phase 2 also shows no effect on revenue, survival or exit."
+    mechanism: "Adverse selection into Phase 2 application: many Phase 1 winners that already raised VC do not apply; information has been revealed by then."
+    conditions: "Phase 1 winners who apply to Phase 2."
+    limitations: "Imprecise estimates; smaller sample; cannot exclude modest positive effects."
+    design_features_tested: [{feature: generosity, result: "Larger later-stage award had no detectable per-dollar advantage over the small Phase 1 award; author suggests reallocating toward more Phase 1 awards."}]
+    source_location: "Section 4.1.4, PDF p. 22; Table 10, PDF p. 47 (2014 draft)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.1.4 (no consistently positive Phase 2 effect) and Table 10 PDF p. 47 (Phase 2 coefficients -0.042 to -0.003, imprecise); Section 4.3 (no Phase 2 effect on revenue, survival or exit)"
+  - finding_id: howell2017financing-f6
+    policy_case_id: howell2017financing-pc1
+    research_question: "Do early-stage R&D grants raise the quality or spillover value of innovation?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Phase 1 awards show no short- or long-term effect on the normalized patent citation metric; the author reads this as suggesting limited knowledge spillovers from the grants."
+    mechanism: ""
+    conditions: "Same marginal DOE SBIR applicant population as f1-f2."
+    limitations: "Citation-weighted metric is a rough proxy for quality and spillovers; two-part model, early citation window."
+    design_features_tested: []
+    source_location: "Section 4.2, PDF p. 24; Introduction, PDF p. 5 (2014 draft)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: added by second pass: null citation result stated in Section 4.2 and Introduction but not recorded by the first extraction"
+
+effect_estimates:
+  - estimate_id: howell2017financing-e1
+    finding_id: howell2017financing-f1
+    outcome_measure: "Indicator that firm ever received VC after the award decision"
+    treatment_measure: "Phase 1 award at the rank cutoff (1 | R > 0)"
+    estimate: 0.09
+    unit: "change in probability (0-1 scale; 9 percentage points)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.025
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "2836"
+    estimation_method: "Sharp RD, linear probability model, SE clustered at topic-year"
+    specification: "Bandwidth 2 ranks, no rank control, competition fixed effects; author's preferred (col. II)"
+    time_horizon: "Any time after award through data end (2013-2014)"
+    baseline: "About 10 percent of near-cutoff losers receive VC"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Marginal DOE SBIR applicants; 2014 draft, not the published AER table"
+    source_location: "Table 4, col. II, PDF p. 41 (2014 draft)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 col. II, PDF p. 41 (0.09***, SE 0.025, N 2836, bandwidth 2, competition FE, SE clustered topic-year)"
+  - estimate_id: howell2017financing-e2
+    finding_id: howell2017financing-f3
+    outcome_measure: "Indicator that firm ever reached revenue"
+    treatment_measure: "Phase 1 award at the rank cutoff"
+    estimate: 0.11
+    unit: "change in probability (0-1 scale)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.038
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "1872"
+    estimation_method: "Sharp RD, linear probability model"
+    specification: "Bandwidth 1, no rank controls, competition fixed effects (col. I)"
+    time_horizon: "Ever, not dated relative to award"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Revenue timing not tied to award; treat as indicative"
+    source_location: "Table 14, top panel, col. I, PDF p. 51 (2014 draft)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 14 top panel col. I, PDF p. 51 (0.11***, SE 0.038, N 1872, bandwidth 1, no rank controls)"

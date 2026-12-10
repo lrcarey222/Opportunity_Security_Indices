@@ -1,0 +1,238 @@
+study:
+  study_id: bonadio2021global
+  title: "Global supply chains in the pandemic"
+  authors: ["Bonadio, Barthelemy", "Huo, Zhen", "Levchenko, Andrei A.", "Pandalai-Nayar, Nitya"]
+  year: 2021
+  journal_or_publisher: "Journal of International Economics 133: 103534"
+  doi: "10.1016/j.jinteco.2021.103534"
+  working_paper_id: "NBER w27224"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8633421/"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 27224 (2020)", url: "https://doi.org/10.3386/w27224", relation: earlier_working_paper}
+  summary: >-
+    A calibrated 64-country, 33-sector general-equilibrium production-network model (OECD ICIO) simulates the 2020
+    lockdowns as labour-supply shocks scaled by work-from-home feasibility and lockdown stringency. About a quarter of
+    the modelled GDP fall comes through foreign shocks transmitted along supply chains. But a counterfactual in which
+    supply chains are fully renationalised does not, on average, make countries more resilient: GDP falls slightly
+    more, because domestic inputs are hit by the same lockdown. Countries with milder lockdowns than their partners
+    (Japan, Taiwan, US) would gain from renationalisation; those with harsher lockdowns lose. Renationalising sectors
+    one at a time, including health, has negligible effects. The result is specific to a synchronised global shock
+    and is a model counterfactual, not an observed effect.
+  research_designs: [general_equilibrium_model, calibrated_model]
+  primary_design: general_equilibrium_model
+  pillars: [tools]
+  themes: [resilience]
+  countries: [WLD, USA]
+  technologies: [economy_wide, pharmaceuticals_vaccines]
+  study_period: "2020 (calibrated to 2015 ICIO tables and 2020 lockdown stringency)"
+  funding_conflicts: "Not reported in the PMC version read."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8633421/fullTextXML", "https://api.openalex.org/works?search=global%20supply%20chains%20in%20the%20pandemic"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex; read the published JIE version from PubMed Central / Europe PMC full-text XML (Elsevier COVID-19 open access): abstract, introduction, Sections 4.1-4.8."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Counterfactuals are internally consistent within the model; no observed treatment."}
+    identification_strategy: {rating: low, note: "Shock size disciplined by matching mean and dispersion of IP declines; no causal identification of transmission."}
+    measurement_quality: {rating: moderate, note: "Labour shock built from US-based work-from-home shares and a non-cardinal stringency index."}
+    counterfactual_credibility: {rating: low, note: "Renationalisation is full autarky via infinite trade costs, an extreme and non-policy-realistic benchmark."}
+    sample_coverage: {rating: high, note: "64 countries and 33 sectors covering the world economy."}
+    statistical_uncertainty: {rating: not_applicable, note: "Deterministic simulation; no sampling uncertainty reported."}
+    robustness: {rating: moderate, note: "Results stable to intermediate-only renationalisation, country-specific WFH and Frisch elasticity variants (Sections 4.5-4.8)."}
+    external_validity: {rating: low, note: "Specific to a synchronised labour-supply shock hitting home and abroad; not to idiosyncratic foreign or coercive shocks."}
+    transparency_reproducibility: {rating: high, note: "Public ICIO data and analytical solution; method well documented."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Directly tests the claim that reshoring improves resilience."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Simulation."}
+    policy_endogeneity: {level: not_applicable, note: "Simulation."}
+    reverse_causality: {level: not_applicable, note: "Simulation."}
+    omitted_variables: {level: some_concerns, note: "Omits demand shocks, health effects, inventories and logistics bottlenecks."}
+    pre_trend_violation: {level: not_applicable, note: "Simulation."}
+    anticipation_effects: {level: not_applicable, note: "Simulation."}
+    treatment_heterogeneity: {level: some_concerns, note: "Average null hides gains for mild-lockdown countries and losses for harsh-lockdown ones."}
+    spillovers_to_controls: {level: not_applicable, note: "Simulation."}
+    survivorship_bias: {level: not_applicable, note: "Simulation."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: high, note: "Results depend on low substitution elasticities, shock calibration and the autarky construction."}
+  us_applicability: {rating: moderate, note: "US is in the sample and would have gained modestly from renationalisation under its relatively mild lockdown; the finding is about pandemic-type shocks, not strategic coercion."}
+
+policy_cases:
+  - policy_case_id: bonadio2021global-pc1
+    program: "Counterfactual renationalisation of global supply chains (all sectors, or one sector at a time)"
+    instrument_ids: [tariff, import_quota]
+    objective: "Insulate national GDP from pandemic-induced supply shocks"
+    rationales: [supply_chain_resilience]
+    rationale_evidence: "Model tests the rationale and finds it does not hold on average for synchronised shocks."
+    barriers: [concentrated_upstream_supply]
+    country: WLD
+    geographic_scale: global
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Hypothetical"
+    policy_intensity: "Prohibitive iceberg trade costs (full autarky) or forced domestic sourcing in one sector"
+    eligibility: ""
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: bonadio2021global-f1
+    policy_case_id: bonadio2021global-pc1
+    research_question: "Does reshoring supply chains make economies more resilient to large shocks?"
+    pillar: tools
+    outcome_id: downstream_output_in_disruption
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: modelled
+    principal_result: "Across 64 countries the modelled lockdown GDP drop is slightly larger with fully renationalised supply chains than with current trade, so renationalisation yields no average resilience gain."
+    mechanism: "Removing foreign inputs raises reliance on domestic inputs that are hit by the same domestic shock; trade also lets harsh-lockdown countries draw on less-disrupted partners."
+    conditions: "Synchronised global labour-supply shock of pandemic type."
+    limitations: "Full autarky benchmark; deterministic calibration; omits inventories and demand shocks."
+    design_features_tested: []
+    source_location: "Section 4.2, Fig. 2, Appendix Table A7"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at JIE 2021 (PMC8633421 full text) Section 4.2 and Fig. 2 (mean -30.2 percent renationalised vs -29.6 percent with trade; no average resilience benefit), Table A7"
+  - finding_id: bonadio2021global-f2
+    policy_case_id: bonadio2021global-pc1
+    research_question: "Who would gain from renationalisation?"
+    pillar: tools
+    outcome_id: downstream_output_in_disruption
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Countries with milder lockdowns than their partners, including Japan, Taiwan, Sweden and the US, would fall less under renationalisation, while harsh-lockdown countries such as India and Argentina would fall more; lockdown stringency explains most of the variation."
+    mechanism: "Gains depend on whether domestic shocks are smaller or larger than partners' shocks."
+    conditions: "Depends on the relative size of home versus foreign shocks, which policy cannot know in advance."
+    limitations: "Model counterfactual; country ranking specific to the 2020 lockdown pattern."
+    design_features_tested: []
+    source_location: "Section 4.2, Fig. 2 bottom panel and Fig. 3"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.2 and Fig. 3 (Japan, Taiwan, Sweden, US more resilient if renationalised; Peru, Argentina, Colombia, Philippines, India less; GE terms vs stringency R2 about 0.9)"
+  - finding_id: bonadio2021global-f3
+    policy_case_id: bonadio2021global-pc1
+    research_question: "Does reshoring specific sectors improve resilience?"
+    pillar: tools
+    outcome_id: downstream_output_in_disruption
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: modelled
+    principal_result: "Renationalising any single sector's supply chain, one at a time, changes the GDP and sectoral value-added response negligibly; health shows the largest but still small benefit."
+    mechanism: "Sector-level domestic sourcing shifts exposure rather than removing it."
+    conditions: "Pandemic-type labour shock; aggregate sectors (33)."
+    limitations: "Sector aggregation is coarse; critical inputs within sectors (e.g. specific minerals, chips) are not resolved."
+    design_features_tested: [{feature: targeting_precision, result: "Sector-targeted renationalisation brings no notable resilience benefit."}]
+    source_location: "Section 4.3, Fig. 4"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.3 and Fig. 4 (sector-by-sector renationalisation: GDP differences a small fraction of a percent; Health largest but negligible; 33 sectors)"
+  - finding_id: bonadio2021global-f4
+    policy_case_id: ""
+    research_question: "How much of a national downturn is transmitted through global supply chains?"
+    pillar: tools
+    outcome_id: shock_propagation
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: modelled
+    principal_result: "About a quarter of the modelled lockdown GDP decline on average comes from foreign shocks transmitted through supply chains."
+    mechanism: "Input-output linkages transmit foreign labour-supply contractions to domestic output."
+    conditions: "Calibrated to 2020 lockdowns."
+    limitations: "Transmission share does not by itself imply supply chains worsened outcomes (see f1)."
+    design_features_tested: []
+    source_location: "Section 4.1, Fig. 2"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.1 and Fig. 2 (foreign shocks 23.3 percent of the GDP contraction on average)"
+  - finding_id: bonadio2021global-f5
+    policy_case_id: bonadio2021global-pc1
+    research_question: "Does renationalising supply chains protect household real consumption in a pandemic-type shock?"
+    pillar: tools
+    outcome_id: consumer_welfare
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Measured by real consumption rather than real GDP, renationalisation is more harmful: at the mean, real consumption falls about 2.5 percentage points more under renationalised supply chains than with current trade, against about 0.5 points for GDP."
+    mechanism: "Under trade, terms-of-trade movements favour countries with harsher lockdowns; autarky removes that cushion, and dispersion across countries widens."
+    conditions: "Full renationalisation of final and intermediate trade; pandemic-type labour-supply shock calibrated to 2020 lockdowns."
+    limitations: "Model counterfactual; real consumption ignores the labour-disutility component of welfare; a scenario keeping final-goods trade attenuates the terms-of-trade effect."
+    design_features_tested: []
+    source_location: "Section 4.6, Fig. 7; Appendix Table A7"
+    strategic_choices: [secure, partner]
+    relevance: medium
+    verification_status: draft_extraction
+    check_note: "Added by AI second-pass check 2026-12-09: f1 reports the GDP null; the paper's real-consumption comparison (Section 4.6) is an adverse result for renationalisation that deserves its own finding."
+
+effect_estimates:
+  - estimate_id: bonadio2021global-e1
+    finding_id: bonadio2021global-f1
+    outcome_measure: "Mean real GDP change following the lockdown shock, renationalised supply chains"
+    treatment_measure: "Full renationalisation (prohibitive trade costs)"
+    estimate: -30.2
+    unit: "percent change in real GDP, mean across 64 countries"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "64 countries"
+    estimation_method: "Calibrated multi-country multi-sector GE model"
+    specification: "Baseline renationalisation scenario"
+    time_horizon: "Duration of the lockdown shock"
+    baseline: "-29.6 percent mean GDP change with current trade (Section 4.1)"
+    geography: WLD
+    technology: economy_wide
+    transferability: "Pandemic-type synchronised shock only."
+    source_location: "Section 4.2, Fig. 2 top panel"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.2, Fig. 2 top panel: mean renationalised GDP change -30.2 percent across 64 countries, baseline -29.6 percent"
+  - estimate_id: bonadio2021global-e2
+    finding_id: bonadio2021global-f4
+    outcome_measure: "Share of GDP contraction due to foreign shocks"
+    treatment_measure: "Global lockdown shock"
+    estimate: 23.3
+    unit: "percent of total GDP contraction, mean across 64 countries"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "64 countries"
+    estimation_method: "Calibrated GE model decomposition"
+    specification: "Baseline"
+    time_horizon: "Duration of the lockdown shock"
+    baseline: ""
+    geography: WLD
+    technology: economy_wide
+    transferability: "Pandemic-type shock."
+    source_location: "Section 4.1, Fig. 2"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.1, Fig. 2: mean contribution of foreign shocks 23.3 percent of the total GDP fall"

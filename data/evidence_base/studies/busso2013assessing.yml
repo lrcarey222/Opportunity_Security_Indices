@@ -1,0 +1,282 @@
+study:
+  study_id: busso2013assessing
+  title: "Assessing the Incidence and Efficiency of a Prominent Place Based Policy"
+  authors: ["Busso, Matias", "Gregory, Jesse", "Kline, Patrick"]
+  year: 2013
+  journal_or_publisher: "American Economic Review 103(2): 897-947"
+  doi: "10.1257/aer.103.2.897"
+  working_paper_id: "NBER w16096"
+  url: "https://users.ssc.wisc.edu/~jmgregory/EZ_AER.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 16096 (2010)", url: "https://www.nber.org/papers/w16096", relation: earlier_working_paper}
+  summary: "Evaluates Round I of the federal urban Empowerment Zone programme (six zones designated 1994), which combined a 20 percent wage credit for zone residents working in the zone with $100 million block grants per zone. Rejected and later-round applicant tracts serve as controls in an adjusted difference-in-differences design with wild-bootstrap inference. Designation raised zone employment substantially and raised weekly wages of zone residents working in the zone, with no detectable change in population or rents, so benefits went largely to local workers rather than landlords. A spatial-equilibrium sufficient-statistics calculation puts deadweight loss of the wage credit at a modest share of its cost. Gains did not appear for very small establishments or for nonresident workers, estimates are imprecise with only six treated zones, and the effect of the block grants cannot be separated from the credits."
+  research_designs: [difference_in_differences, calibrated_model]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [place_based, additionality]
+  countries: [USA]
+  technologies: [economy_wide]
+  study_period: "1990-2000 (Census); 1992-2000 (LBD)"
+  funding_conflicts: "Support from the Center for Equitable Growth and NSF (ITR-0427889) for RDC access; no conflicts noted."
+  full_text_availability: open_access
+  sources_consulted: ["https://users.ssc.wisc.edu/~jmgregory/EZ_AER.pdf", "https://api.crossref.org/works/10.1257/aer.103.2.897"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and web search; read the published AER version hosted on Gregory's site (intro, Tables 2, 4, 6-8, 10, welfare section, conclusion)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Applicant-based controls with balanced pre-trends; covariate adjustment raises estimates, suggesting zones were declining."}
+    identification_strategy: {rating: moderate, note: "Rejected and future applicants share the nomination process; not random."}
+    measurement_quality: {rating: high, note: "Confidential Census Journey-to-Work and LBD data separate residents and commuters."}
+    counterfactual_credibility: {rating: moderate, note: "Placebo zones give small insignificant effects."}
+    sample_coverage: {rating: moderate, note: "Six Round I urban zones."}
+    statistical_uncertainty: {rating: low, note: "Only six treated zones; wild bootstrap; authors stress imprecision."}
+    robustness: {rating: moderate, note: "Placebo and percentile-rank checks; estimates vary across estimators."}
+    external_validity: {rating: moderate, note: "Urban distressed neighbourhoods; later rounds were less generous."}
+    transparency_reproducibility: {rating: low, note: "Confidential microdata."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Incidence and efficiency of a major US place-based subsidy."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Winners selected from applicants on unobserved merit of plans."}
+    policy_endogeneity: {level: some_concerns, note: "Zones awarded to more distressed areas."}
+    reverse_causality: {level: low, note: "Designation precedes outcomes."}
+    omitted_variables: {level: some_concerns, note: "City-wide shocks; addressed via placebo zones."}
+    pre_trend_violation: {level: low, note: "Pre-treatment trends similar after adjustment (Table 3B)."}
+    anticipation_effects: {level: low, note: "Not indicated."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects concentrated in larger establishments and zone residents."}
+    spillovers_to_controls: {level: some_concerns, note: "Controls in other cities; within-city displacement not fully measured."}
+    survivorship_bias: {level: low, note: "Tract-level aggregates."}
+    publication_bias: {level: unclear, note: "Earlier enterprise-zone literature is mixed."}
+    model_dependence: {level: some_concerns, note: "Deadweight loss depends on assumed share of credits that were inframarginal."}
+  us_applicability: {rating: high, note: "US federal place-based tax credit; relevant to Opportunity Zones and IRA energy-community bonuses, though those target capital not wages."}
+
+policy_cases:
+  - policy_case_id: busso2013assessing-pc1
+    program: "Federal urban Empowerment Zones, Round I (Atlanta, Baltimore, Chicago, Detroit, New York, Philadelphia-Camden)"
+    instrument_ids: [place_based_incentive, regional_development_program]
+    objective: "Raise employment and earnings of residents of distressed urban neighbourhoods."
+    rationales: [distributional_regional]
+    rationale_evidence: "Distributional rationale assumed; the paper tests whether benefits reach residents rather than landlords."
+    barriers: [operating_cost_disadvantage, coordination_failure]
+    country: USA
+    geographic_scale: local
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1994-2004"
+    policy_intensity: "credit of up to 20 percent of the first $15,000 of wages of zone residents working in zone; $100 million SSBG block grant per zone; about $200 million in employment credits claimed 1994-2000."
+    eligibility: "Employers in designated census tracts hiring zone residents."
+    conditionality: "Credit conditional on employing zone residents."
+    design_features: [geographic_restriction, eligibility, competitive_allocation]
+    complementary_policies: "Block grants for business assistance, infrastructure and training; outside money leveraged."
+    institutional_arrangements: "HUD competitive designation of locally nominated zones."
+
+findings:
+  - finding_id: busso2013assessing-f1
+    policy_case_id: busso2013assessing-pc1
+    research_question: "Did place-based wage credits and grants raise jobs in the targeted neighbourhoods?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Zone designation raised employment in zone neighbourhoods by roughly 12 to 21 percent relative to rejected and future applicant tracts, with some increase in establishments."
+    mechanism: "Wage subsidy for resident hiring plus block-grant spending raising local labour demand."
+    conditions: "Six large urban zones in the 1990s boom."
+    limitations: "Imprecise with six treated zones; credits and block grants not separately identified."
+    design_features_tested: []
+    source_location: "Table 4, p. 920; text p. 918"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4, p. 920 (log jobs 0.122 naive, 0.179 OLS, 0.213 PW; establishments 0.041**)"
+  - finding_id: busso2013assessing-f2
+    policy_case_id: busso2013assessing-pc1
+    research_question: "Who captured the gains from the place-based subsidy?"
+    pillar: tools
+    outcome_id: earnings
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Weekly wages of zone residents working inside the zone rose by roughly 8 to 13 percent; nonresidents commuting into the zone showed no detectable wage gain, and zone residents working outside the zone showed small gains significant only in some specifications."
+    mechanism: "Credit tied to residence channels gains to local workers."
+    conditions: "Gains concentrated among the roughly 10 percent of zone workers who are residents."
+    limitations: "Wide confidence intervals; lower 90 percent bound of resident wage gains near the credit cost."
+    design_features_tested: [{feature: eligibility, result: "Residence-based eligibility targeted gains to residents; commuters saw no wage gain."}]
+    source_location: "Table 6, p. 922; text p. 921"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: corrected. The original said residents working outside the zone had no detectable wage gain; Table 6 panel B (p. 922) and text p. 921 report gains for resident commuters in some specifications (PW 0.047*, composition-adjusted PW 0.045*). Resident-in-zone 8-13 percent and nonresident null confirmed."
+  - finding_id: busso2013assessing-f3
+    policy_case_id: busso2013assessing-pc1
+    research_question: "Were subsidies capitalised into rents or offset by in-migration?"
+    pillar: tools
+    outcome_id: land_housing_costs
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Rents and population showed small, statistically insignificant changes, contrary to full capitalisation, though house values rose significantly in some specifications."
+    mechanism: "Most workers view zone neighbourhoods as poor substitutes for residence, limiting arbitrage."
+    conditions: "Distressed neighbourhoods with elastic housing supply."
+    limitations: "House value rise suggests some capitalisation for owners."
+    design_features_tested: []
+    source_location: "Tables 7-8, p. 923-924"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 7, p. 923 (log rent 0.006-0.029, none significant; log house value 0.28-0.37, significant in 4 of 6 columns, which the authors suspect partly reflects self-reported values) and Table 8, p. 924 (population and households not significant)"
+  - finding_id: busso2013assessing-f4
+    policy_case_id: busso2013assessing-pc1
+    research_question: "What is the efficiency cost of the place-based wage credit?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: not_applicable
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "Deadweight loss of the employment credit is estimated at about 13 percent of its flow cost, rising to an upper bound near 48 percent with pessimistic hiring responses and a high marginal cost of public funds."
+    mechanism: "Few agents are marginal in residence and commuting decisions, so distortions are small."
+    conditions: "Sufficient-statistics approximation from a spatial equilibrium model."
+    limitations: "Depends on assumed share of inframarginal credits; block-grant efficiency not assessed."
+    design_features_tested: []
+    source_location: "Section VII, p. 930; Table 10, p. 927-928"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Introduction p. 899 and Section VII, p. 930 (deadweight loss about 13 percent of flow cost; pessimistic 18 percent; upper bound about 48 percent with marginal cost of funds)"
+  - finding_id: busso2013assessing-f5
+    policy_case_id: busso2013assessing-pc1
+    research_question: "Did small and incumbent establishments benefit?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "No detectable job gains at establishments with five or fewer employees, and smaller, less precise gains among establishments already present in 1992."
+    mechanism: "Credit take-up concentrated among larger firms with taxable income."
+    conditions: "LBD establishment data 1992-2000."
+    limitations: "Imprecise subgroup estimates."
+    design_features_tested: [{feature: firm_size, result: "Benefits concentrated in larger establishments."}]
+    source_location: "Table 4, lower panels, p. 920; Section I, p. 901"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4, p. 920 (five or fewer employees: log jobs -0.155/-0.048/-0.035, not significant; firms present in 1992: 0.042/0.107/0.143*)"
+
+effect_estimates:
+  - estimate_id: busso2013assessing-e1
+    finding_id: busso2013assessing-f1
+    outcome_measure: "Log jobs in zone tracts (LBD)"
+    treatment_measure: "EZ designation versus rejected and future applicant tracts"
+    estimate: 0.179
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.051
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "1,651 tracts"
+    estimation_method: "Difference-in-differences with lagged covariates; wild cluster bootstrap significance"
+    specification: "Col. 2 (OLS), all firms"
+    time_horizon: "1992-2000"
+    baseline: "Rejected and later-round applicant tracts"
+    geography: USA
+    technology: economy_wide
+    transferability: ""
+    source_location: "Table 4, col. 2, p. 920"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4, col. 2, p. 920 (0.179, SE 0.051, ***; 1,651 tracts; 1992-2000 DD)"
+  - estimate_id: busso2013assessing-e2
+    finding_id: busso2013assessing-f3
+    outcome_measure: "Log rent"
+    treatment_measure: "EZ designation"
+    estimate: 0.019
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.030
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: ""
+    estimation_method: "Difference-in-differences"
+    specification: "Col. 2 (OLS), unadjusted for composition"
+    time_horizon: "1990-2000"
+    baseline: "Applicant control tracts"
+    geography: USA
+    technology: economy_wide
+    transferability: ""
+    source_location: "Table 7, col. 2, p. 923"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 7, col. 2, p. 923 (log rent 0.019, SE 0.030; 1990-2000 DD)"
+  - estimate_id: busso2013assessing-e3
+    finding_id: busso2013assessing-f5
+    outcome_measure: "Log jobs, establishments with five or fewer employees"
+    treatment_measure: "EZ designation"
+    estimate: -0.048
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.086
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "1,577 tracts"
+    estimation_method: "Difference-in-differences"
+    specification: "Col. 2 (OLS)"
+    time_horizon: "1992-2000"
+    baseline: "Applicant control tracts"
+    geography: USA
+    technology: economy_wide
+    transferability: ""
+    source_location: "Table 4, col. 2, p. 920"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4, col. 2, p. 920 (five or fewer employees, log jobs -0.048, SE 0.086; 1,577 tracts)"
+  - estimate_id: busso2013assessing-e4
+    finding_id: busso2013assessing-f4
+    outcome_measure: "Deadweight loss of employment tax credit"
+    treatment_measure: "EZ wage credit"
+    estimate: 13
+    unit: "percent of flow cost of the subsidy (baseline)"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Sufficient-statistics welfare approximation"
+    specification: "Baseline; pessimistic 18 percent; upper bound with marginal cost of funds about 48 percent"
+    time_horizon: "Annual flow, 2000"
+    baseline: ""
+    geography: USA
+    technology: economy_wide
+    transferability: ""
+    source_location: "Section VII, p. 930"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section VII, p. 930 (about 13 percent baseline; 18 percent pessimistic; about 48 percent upper bound)"

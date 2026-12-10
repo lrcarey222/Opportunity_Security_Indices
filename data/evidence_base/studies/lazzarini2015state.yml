@@ -1,0 +1,164 @@
+study:
+  study_id: lazzarini2015state
+  title: "What Do State-Owned Development Banks Do? Evidence from BNDES, 2002-09"
+  authors: ["Lazzarini, Sergio G.", "Musacchio, Aldo", "Bandeira-de-Mello, Rodrigo", "Marcon, Rosilene"]
+  year: 2015
+  journal_or_publisher: "World Development"
+  doi: "10.1016/j.worlddev.2014.08.016"
+  working_paper_id: "HBS Working Paper 12-047"
+  url: "https://www.hbs.edu/ris/Publication%20Files/12-047_15dd5b3e-0a08-4b42-a6b6-2a8c4c6e0b8e.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "HBS Working Paper 12-047 (December 2011), 'What Do Development Banks Do? Evidence from Brazil, 2002-2009'", url: "https://www.hbs.edu/ris/Publication%20Files/12-047_15dd5b3e-0a08-4b42-a6b6-2a8c4c6e0b8e.pdf", relation: earlier_working_paper}
+    - {label: "SSRN 1969843", url: "https://doi.org/10.2139/ssrn.1969843", relation: earlier_working_paper}
+  summary: >-
+    Tests competing views of development banks (filling credit gaps for productive investment versus channelling
+    cheap credit to connected firms) using loan and equity allocations by Brazil's BNDES to 286 listed firms over
+    2002-2009. Firm fixed-effect regressions find that BNDES loans lower firms' financial expenses, consistent with
+    the interest subsidy, but do not consistently change investment, profitability or market valuation. On
+    allocation, BNDES lends more to firms with stronger past operating performance, and more to firms that donated
+    to winning (not losing) candidates, yet there is no sign of systematic bailouts of weak firms. The picture is a
+    bank that behaves prudently but transfers subsidies to large firms that could likely have financed themselves,
+    with little evidence of additionality. Read from the 2011 working paper; the published version is paywalled.
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [tools, institutions]
+  themes: [additionality, political_economy]
+  countries: [BRA]
+  technologies: [economy_wide]
+  study_period: "2002-2009"
+  funding_conflicts: "Not reported in the working paper read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://api.crossref.org/works?query.bibliographic=What+Do+State-Owned+Development+Banks+Do+BNDES", "https://api.openalex.org/works/doi:10.1016/j.worlddev.2014.08.016", "https://www.hbs.edu/ris/Publication%20Files/12-047_15dd5b3e-0a08-4b42-a6b6-2a8c4c6e0b8e.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and OpenAlex. Published World Development version paywalled (Harvard DASH copy not retrievable); read HBS Working Paper 12-047 (Dec 2011): abstract, introduction and results text pp. 19-24. Page numbers are WP printed pages. Results may differ from the published version, so no effect estimates recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Firm fixed effects absorb time-invariant selection but not time-varying reasons BNDES lends to a firm."}
+    identification_strategy: {rating: low, note: "No exogenous source of variation in BNDES allocations."}
+    measurement_quality: {rating: moderate, note: "Allocations hand-collected from annual reports; donations only declared amounts."}
+    counterfactual_credibility: {rating: low, note: "Non-recipient listed firms differ systematically from recipients."}
+    sample_coverage: {rating: low, note: "Only publicly listed firms, the largest Brazilian firms; most BNDES lending to smaller and unlisted firms not covered."}
+    statistical_uncertainty: {rating: moderate, note: "SEs reported; investment results inconsistent in sign across specifications."}
+    robustness: {rating: moderate, note: "Several specifications; capex effect changes sign across measures."}
+    external_validity: {rating: low, note: "Large listed firms in a credit-constrained emerging market with a dominant state bank."}
+    transparency_reproducibility: {rating: moderate, note: "Data from public sources (annual reports, electoral donations) in principle replicable."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Direct evidence on development-bank additionality and political capture of public finance."}
+  bias_risks:
+    selection_bias: {level: high, note: "BNDES selects firms on performance, which is the central concern for additionality."}
+    policy_endogeneity: {level: some_concerns, note: "Lending may respond to firm investment plans."}
+    reverse_causality: {level: some_concerns, note: "Authors argue causation runs from performance to loans."}
+    omitted_variables: {level: high, note: "Time-varying firm opportunities drive both loans and outcomes."}
+    pre_trend_violation: {level: not_applicable, note: "Not an event or DiD design."}
+    anticipation_effects: {level: not_applicable, note: "Not applicable to the design."}
+    treatment_heterogeneity: {level: some_concerns, note: "Average effects on large listed firms may hide effects on constrained recipients."}
+    spillovers_to_controls: {level: unclear, note: "Not assessed."}
+    survivorship_bias: {level: some_concerns, note: "Firms listed through the period are survivors."}
+    publication_bias: {level: unclear, note: "Not assessable from a single study."}
+    model_dependence: {level: some_concerns, note: "Investment result sensitive to how loans are scaled."}
+  us_applicability: {rating: low, note: "Brazil's dominant subsidised state bank lending to listed incumbents differs from US LPO project finance, though the additionality and capture questions transfer."}
+
+policy_cases:
+  - policy_case_id: lazzarini2015state-pc1
+    program: "BNDES loans and BNDESPAR equity allocations to listed firms"
+    instrument_ids: [development_finance, concessional_loan, public_equity]
+    objective: "Relieve credit constraints and finance productive investment and national champions."
+    rationales: [financial_market_failure]
+    rationale_evidence: "Rationale assumed by the industrial-policy view; the study finds little evidence that recipients were credit constrained or that loans changed investment."
+    barriers: [limited_access_to_finance, high_cost_of_capital]
+    country: BRA
+    geographic_scale: national
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2002-2009"
+    policy_intensity: "Average loan about USD 166 million among recipient firms (WP p. 22); subsidised interest rates."
+    eligibility: "Discretionary allocation by BNDES."
+    conditionality: "Not documented as performance-conditional in the parts read."
+    design_features: [eligibility, firm_size, risk_sharing]
+    complementary_policies: ""
+    institutional_arrangements: "State-owned development bank with technocratic credit staff; equity arm BNDESPAR."
+
+findings:
+  - finding_id: lazzarini2015state-f1
+    policy_case_id: lazzarini2015state-pc1
+    research_question: "Do development bank loans lower recipients' cost of capital?"
+    pillar: tools
+    outcome_id: input_prices
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "BNDES loans and equity are associated with lower financial expenses for recipient firms, by a magnitude in line with the interest subsidy embedded in BNDES rates."
+    mechanism: "Below-market interest rates; equity stakes may act as an implicit repayment guarantee to other creditors."
+    conditions: "Large listed Brazilian firms, 2002-2009."
+    limitations: "Lower financing cost is a transfer, not evidence of additional investment."
+    design_features_tested: []
+    source_location: "WP Table 7 and text p. 20"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: lazzarini2015state-f2
+    policy_case_id: lazzarini2015state-pc1
+    research_question: "Does development-bank finance increase investment by recipients (additionality)?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "BNDES allocations do not consistently change firms' capital expenditure or investment: the loan effect on capex is positive in one specification and negative in another, and no effect is found on investment-to-assets."
+    mechanism: "Funds substitute for finance large firms could obtain elsewhere."
+    conditions: "Listed firms with access to capital markets."
+    limitations: "Weak identification; cannot speak to smaller unlisted borrowers where constraints bind more."
+    design_features_tested: []
+    source_location: "WP Table 7 and text p. 21"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at HBS WP text pp. 20-21 on Table 7 (capex positive col. 6, negative col. 7, no effect on investment/assets)."
+  - finding_id: lazzarini2015state-f3
+    policy_case_id: lazzarini2015state-pc1
+    research_question: "Does development-bank finance improve firm performance?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "With firm and industry controls, BNDES loans show no effect on profitability (ROA, EBITDA/assets) or market valuation."
+    mechanism: ""
+    conditions: "Listed firms, 2002-2009."
+    limitations: "Outcome is profitability, not productivity per se; weak identification."
+    design_features_tested: []
+    source_location: "WP Table 6 and text p. 20"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: lazzarini2015state-f4
+    policy_case_id: lazzarini2015state-pc1
+    research_question: "Is development-bank allocation shaped by political connections?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Firms that donated to winning candidates received larger BNDES loans, while donations to losing candidates were associated with smaller loans; however, BNDES also favoured firms with good past operating performance and there is no evidence of systematic bailouts of weak firms."
+    mechanism: "Connected firms, often government contractors or designated champions, secure cheaper credit; technocratic screening limits lending to weak firms."
+    conditions: "Brazilian electoral finance context."
+    limitations: "Winner-loser contrast offers partial protection against self-selection but is not a clean design; only declared donations."
+    design_features_tested: [{feature: competitive_allocation, result: "Discretionary allocation allowed politically connected firms to capture subsidy without evident additionality."}]
+    source_location: "WP Table 8 and text pp. 22-24"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at HBS WP text pp. 21-23 on Table 8 (winner +US$28.2m, loser -US$24.4m; no systematic bailouts; lends to good past performers)."
+effect_estimates: []

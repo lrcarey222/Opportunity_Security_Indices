@@ -1,0 +1,236 @@
+study:
+  study_id: eca2022eu
+  title: "EU COVID-19 vaccine procurement: Sufficient doses secured after initial challenges, but performance of the process not sufficiently assessed"
+  authors: ["European Court of Auditors"]
+  year: 2022
+  journal_or_publisher: "European Court of Auditors, Special Report 19/2022"
+  doi: ""
+  working_paper_id: "ECA Special Report 19/2022"
+  url: "https://www.eca.europa.eu/Lists/ECADocuments/SR22_19/SR_EU_COVID_vaccine_procurement_EN.pdf"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "ECA press release, 12 September 2022", url: "https://www.eca.europa.eu/Lists/ECADocuments/INSR22_19/INSR_EU_COVID_vaccine_procurement_EN.pdf", relation: summary}
+  summary: >-
+    Performance audit of the European Commission's centralised, joint procurement of COVID-19 vaccines on behalf of Member States up
+    to end-2021, mainly through advance purchase agreements with upfront payments that shared development risk with manufacturers.
+    The auditors judge that the pooled approach secured enough doses and an initially diversified portfolio across technologies and
+    firms, but that the EU started later than the UK and US, that 2020 contracts gave weak remedies for supply shortfalls, that
+    production and supply-chain risks were analysed only after most contracts were signed, and that the portfolio came to rely on one
+    supplier for 2022-2023. The industrial scale-up task force arrived late and its effect on capacity is unclear. The Commission had
+    not evaluated or benchmarked the process. It is evidence on what joint procurement among allies can and cannot deliver when
+    contract design and industrial-capacity analysis lag.
+  research_designs: [government_audit_evaluation, institutional_case_study, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools]
+  themes: [interoperability, resilience]
+  countries: [EUU]
+  technologies: [pharmaceuticals_vaccines]
+  study_period: "2020-2021"
+  funding_conflicts: "Independent EU audit institution auditing the Commission; Commission replies annexed."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.eca.europa.eu/Lists/ECADocuments/SR22_19/SR_EU_COVID_vaccine_procurement_EN.pdf"
+    - "https://www.eca.europa.eu/Lists/ECADocuments/INSR22_19/INSR_EU_COVID_vaccine_procurement_EN.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via web search (ECA site). Read the English special report PDF: executive summary, paragraphs 51-53 and 57-71, Figure 8 and conclusions (paras 72-78). Page numbers are the report's printed page numbers."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Audit judgement on process compliance and outcomes; no counterfactual for what national or alternative procurement would have achieved."}
+    identification_strategy: {rating: not_applicable, note: "Audit, not causal design."}
+    measurement_quality: {rating: high, note: "Based on contracts, Commission records, ECDC delivery data and a Member State survey."}
+    counterfactual_credibility: {rating: low, note: "Informal comparisons with UK and US timelines only."}
+    sample_coverage: {rating: high, note: "Covers all 11 contracts concluded by the Commission."}
+    statistical_uncertainty: {rating: not_applicable, note: "Descriptive."}
+    robustness: {rating: moderate, note: "Commission replies annexed; access to preliminary negotiations for the largest contract was not granted."}
+    external_validity: {rating: moderate, note: "Pandemic emergency with a single product class; lessons for crisis joint procurement, less for routine industrial procurement."}
+    transparency_reproducibility: {rating: moderate, note: "Methods described; contracts partly confidential."}
+    conflicts_of_interest: {rating: high, note: "Independent auditor."}
+    neis_relevance: {rating: high, note: "Rare evaluation of multi-country joint procurement for a strategic good."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Single programme audit."}
+    policy_endogeneity: {level: not_applicable, note: "No estimate."}
+    reverse_causality: {level: not_applicable, note: "No estimate."}
+    omitted_variables: {level: some_concerns, note: "Delivery shortfalls also reflect global input shortages and US priority orders outside EU control."}
+    pre_trend_violation: {level: not_applicable, note: "No estimate."}
+    anticipation_effects: {level: not_applicable, note: "No estimate."}
+    treatment_heterogeneity: {level: some_concerns, note: "Outcomes differed sharply across manufacturers."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Portfolio judged after the fact; candidates that failed are part of the hedging logic."}
+    publication_bias: {level: low, note: "Mandated audit published regardless of findings."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: moderate, note: "Bears on US participation in allied joint procurement or stockpiles; EU supranational procurement differs from US-led plurilateral arrangements."}
+
+policy_cases:
+  - policy_case_id: eca2022eu-pc1
+    program: "EU Vaccines Strategy: centralised procurement of COVID-19 vaccines by the Commission on behalf of Member States (advance purchase agreements and purchase agreements, 2020-2021)"
+    instrument_ids: [joint_procurement, advance_market_commitment, demand_aggregation, export_control]
+    objective: "Secure sufficient, timely vaccine supplies for all Member States and support EU production"
+    rationales: [coordination_failure, supply_chain_resilience]
+    rationale_evidence: "Commission strategy argued pooling hedges bets, shares risk and achieves economies of scale; the audit does not test this against national procurement."
+    barriers: [technical_uncertainty, demand_uncertainty, insufficient_scale, coordination_failure]
+    country: EUU
+    geographic_scale: regional_bloc
+    technologies: [pharmaceuticals_vaccines]
+    supply_chain_nodes: [Assembly, Deployment]
+    technical_maturity: demonstration
+    commercial_maturity: first_commercial
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2020-2021"
+    policy_intensity: "Contracts worth 71 billion euro for up to 4.6 billion doses (Executive summary I)"
+    eligibility: "All Member States via agreement with the Commission"
+    conditionality: "Upfront payments under advance purchase agreements; delivery schedules strengthened in 2021 contracts"
+    design_features: [risk_sharing, performance_conditionality, review_mechanism]
+    complementary_policies: "Export authorisation scheme (Jan-Dec 2021); Task Force for Industrial Scale-up (Feb 2021); EU-US joint manufacturing and supply chain taskforce (Sep 2021)"
+    institutional_arrangements: "Steering board and Joint Negotiation Team of Commission and Member State officials"
+
+findings:
+  - finding_id: eca2022eu-f1
+    policy_case_id: eca2022eu-pc1
+    research_question: "Can joint procurement among partners secure supply of a strategic good in a crisis?"
+    pillar: institutions
+    outcome_id: collective_resilience
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "The pooled EU procurement secured enough doses to vaccinate all EU adults and to donate to third countries by end-2021; the auditors conclude the EU procured the vaccines it needed."
+    mechanism: "Pooled demand and upfront risk-sharing across a portfolio of candidates."
+    conditions: "Emergency, high scientific uncertainty, supranational negotiator."
+    limitations: "No counterfactual for national or alternative procurement; outcome measured by volume, not timing or price."
+    design_features_tested:
+      - {feature: risk_sharing, result: "Upfront payments sharing development risk accompanied sufficient eventual supply."}
+    source_location: "Executive summary II, p. 4; para 69, p. 38; para 73, p. 40"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Executive summary II, p. 4 (nearly 952 million doses, 80% of adults fully vaccinated); para 69, p. 38; para 73, p. 40"
+  - finding_id: eca2022eu-f2
+    policy_case_id: eca2022eu-pc1
+    research_question: "Did joint procurement diversify supply?"
+    pillar: tools
+    outcome_id: supplier_diversification
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "The initial portfolio spread bets across eight candidates and four technologies, but by 2022-2023 it depended mainly on one supplier, Pfizer/BioNTech, which the Commission justified on reliability grounds."
+    mechanism: "Hedging under uncertainty, then concentration on the supplier that proved able to deliver."
+    conditions: "Several candidates failed or under-delivered."
+    limitations: "Descriptive."
+    design_features_tested: []
+    source_location: "Paras 51-53, pp. 30-32; Figure 8, p. 31; para 75, p. 40"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at para 51, p. 30 (eight candidates, four technologies); para 53, p. 32; Figure 8, p. 31; para 75, p. 40"
+  - finding_id: eca2022eu-f3
+    policy_case_id: eca2022eu-pc1
+    research_question: "Did joint procurement protect members from supply disruption?"
+    pillar: tools
+    outcome_id: disruption_exposure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The EU started procurement later than the UK and US and faced severe shortfalls in the first half of 2021, with two suppliers delivering about a third of contracted volumes by end-June 2021; vaccination was slower than in the UK and US in that period."
+    mechanism: "Late start and contracts without delivery priority left the EU behind other buyers."
+    conditions: "First half of 2021; supplementary deliveries from one supplier later covered the gap."
+    limitations: "Descriptive; global input shortages and US priority orders also contributed."
+    design_features_tested: []
+    source_location: "Paras 57-59, pp. 34-35; para 74, p. 40; Figure 4, p. 16"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at paras 57-59, pp. 34-35 (AstraZeneca and Janssen each delivered a third by end-June 2021); para 74, p. 40; Figure 4, p. 16"
+  - finding_id: eca2022eu-f4
+    policy_case_id: eca2022eu-pc1
+    research_question: "Does contract design give a joint purchaser leverage over suppliers?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Most contracts lacked specific provisions to prioritise EU deliveries or address disruptions, leaving litigation as the main remedy; contracts signed in 2021 had stronger delivery and production-location terms than those of 2020."
+    mechanism: "Weak enforceable delivery terms limit the purchaser's leverage; negotiators learned over successive contracts."
+    conditions: "Advance purchase agreements under high uncertainty."
+    limitations: "Auditors were not given information on preliminary negotiations for the largest contract."
+    design_features_tested:
+      - {feature: performance_conditionality, result: "Absence of enforceable delivery priority left the Commission with limited leverage during shortfalls."}
+    source_location: "Para 58, p. 34; para 76, p. 40; para 77, p. 41"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at para 58, p. 34; para 76, p. 40; para 77, p. 41; JNT excluded from preliminary Pfizer/BioNTech negotiations at para 48, p. 29"
+  - finding_id: eca2022eu-f5
+    policy_case_id: eca2022eu-pc1
+    research_question: "Was joint procurement coordinated with industrial capacity building?"
+    pillar: tools
+    outcome_id: production_capacity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "The Commission did not fully analyse production and supply-chain challenges until after most contracts were signed (its detailed capacity assessments of four manufacturers were completed, in all but one case, just days before signature), the industrial scale-up task force was created in February 2021, and its effect on capacity ramp-up is unclear; capacity growth largely reflected firms' commercial responses to contracts."
+    mechanism: "Procurement ran ahead of industrial-capacity analysis; the task force facilitated bottleneck resolution (bioreactor bags, filters, tubes) and EU-US coordination."
+    conditions: "Contrast with UK and US, which funded or monitored capacity earlier."
+    limitations: "Auditors could not quantify the task force's contribution."
+    design_features_tested: []
+    source_location: "Paras 62-64, pp. 36-37; paras 66-68, p. 38; para 77, p. 41"
+    strategic_choices: [secure, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: principal_result corrected: para 63 (p. 37) says the detailed TFIS assessments of four manufacturers finished days before signature; the 'not analysed until after most contracts' wording is para 77 (p. 41). Rest confirmed at paras 62-68, pp. 36-38."
+  - finding_id: eca2022eu-f6
+    policy_case_id: eca2022eu-pc1
+    research_question: "Do joint procurement institutions learn from performance?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Neither the Commission nor the Council lessons-learned reports examined procurement performance beyond its overall outcome, and the Commission had not benchmarked the process against other systems, even though the framework is proposed for future crises."
+    mechanism: "No built-in evaluation of a model being institutionalised."
+    conditions: "As of the audit (2022)."
+    limitations: "Process finding; no outcome measure."
+    design_features_tested:
+      - {feature: review_mechanism, result: "No evaluation or benchmarking was built in or carried out."}
+    source_location: "Paras 70-71, p. 39; para 78, p. 41"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at paras 70-71, p. 39; para 78, p. 41"
+
+effect_estimates:
+  - estimate_id: eca2022eu-e1
+    finding_id: eca2022eu-f1
+    outcome_measure: "COVID-19 vaccine doses delivered to EU Member States by 31 December 2021"
+    treatment_measure: "EU centralised procurement contracts"
+    estimate: 952
+    unit: "million doses"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "11 contracts"
+    estimation_method: "Audit tabulation of ECDC and contract data"
+    specification: ""
+    time_horizon: "2020-2021"
+    baseline: "Up to 4.6 billion doses contracted (Executive summary I, p. 4)"
+    geography: EUU
+    technology: pharmaceuticals_vaccines
+    transferability: ""
+    source_location: "Executive summary II, p. 4; para 52, p. 30"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Executive summary II, p. 4 and para 52, p. 30 (nearly 952 million doses by 31 Dec 2021); 11 contracts at para 06, p. 8; 4.6 billion doses at Executive summary I, p. 4"

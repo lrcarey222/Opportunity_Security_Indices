@@ -1,0 +1,221 @@
+study:
+  study_id: muehlegger2022subsidizing
+  title: "Subsidizing low- and middle-income adoption of electric vehicles: Quasi-experimental evidence from California"
+  authors: ["Muehlegger, Erich", "Rapson, David S."]
+  year: 2022
+  journal_or_publisher: "Journal of Public Economics 216: 104752"
+  doi: "10.1016/j.jpubeco.2022.104752"
+  working_paper_id: "NBER w25359"
+  url: "https://wpcarey.asu.edu/sites/default/files/documents/mr_mass_ev_adoption.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 25359 (December 2018, revised 2021)", url: "https://www.nber.org/papers/w25359", relation: earlier_working_paper}
+    - {label: "Draft 'Subsidizing Mass Adoption of Electric Vehicles' (6 December 2018), the version read", url: "https://wpcarey.asu.edu/sites/default/files/documents/mr_mass_ev_adoption.pdf", relation: earlier_working_paper}
+  summary: >-
+    Evaluates California's Enhanced Fleet Modernization Program pilot, which from 2015 offered low- and
+    middle-income households in two air districts large, means-tested incentives to scrap an old car for an EV.
+    Using transaction-level sales and a matched triple-difference design with instruments based on programme
+    take-up, the authors find that subsidies were passed almost fully to buyers and that sales responded strongly in
+    percentage terms, implying a price-elastic demand among these households. Because the baseline number of EV
+    buyers was small, the absolute number of extra EVs was modest; scaling the elasticities to the state's 1.5
+    million ZEV goal implies a subsidy bill of many billions of dollars. Regional differences in programme
+    administration did not produce statistically distinguishable effects. The version read is a 2018 draft whose
+    preferred numbers differ from later versions.
+  research_designs: [difference_in_differences, instrumental_variables, natural_experiment, calibrated_model]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [electric_vehicles]
+  study_period: "Quarters before and after the July 2015 pilot launch, through 2017 (exact start not verified)"
+  funding_conflicts: "Financial support from the California Air Resources Board, which runs the programme (draft title page)."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://wpcarey.asu.edu/sites/default/files/documents/mr_mass_ev_adoption.pdf"
+    - "https://api.crossref.org/works?query.bibliographic=Subsidizing+low+and+middle+income+adoption+electric+vehicles+Muehlegger+Rapson"
+    - "https://api.openalex.org/works/doi:10.1016/j.jpubeco.2022.104752"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and web search. Journal version is closed access and nber.org was in maintenance, so the December 2018 draft (ASU-hosted) was read: intro pp. 2-4, Section 4 pp. 14-17, Tables 3-6. Later versions reportedly give a demand elasticity near -3.3 (not read); all estimates here are from the 2018 draft and should be re-checked against the published article."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Triple difference across zip codes, time and subsidy exposure with matched controls; parallel pre-trends shown."}
+    identification_strategy: {rating: moderate, note: "Programme-intensity instruments based on take-up in other zips; shift-share IV alternative is imprecise."}
+    measurement_quality: {rating: high, note: "Universe of California EV transactions with prices."}
+    counterfactual_credibility: {rating: moderate, note: "Matched non-programme zips; scrappage requirement and targeted marketing complicate construct validity."}
+    sample_coverage: {rating: moderate, note: "Two air districts and eligible lower-income households only."}
+    statistical_uncertainty: {rating: moderate, note: "Clustered SEs reported; elasticity range wide across instruments."}
+    robustness: {rating: moderate, note: "Several instruments and matched/unmatched samples; estimates vary from 0.15 to 0.30 log points per $1,000."}
+    external_validity: {rating: moderate, note: "Marginal responses at high existing subsidies; authors caution on inframarginal ranges."}
+    transparency_reproducibility: {rating: low, note: "Proprietary transaction data."}
+    conflicts_of_interest: {rating: moderate, note: "Funded by the agency that administers the programme; results not uniformly favourable to it."}
+    neis_relevance: {rating: moderate, note: "Demand-side deployment subsidy design and pass-through; indirect for industrial capability."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Programme targeted disadvantaged communities; matching on pre-period."}
+    policy_endogeneity: {level: low, note: "Pilot timing set administratively."}
+    reverse_causality: {level: low, note: "Zip-level sales cannot set subsidy schedule."}
+    omitted_variables: {level: some_concerns, note: "Targeted marketing and dealer guidance coincide with subsidies."}
+    pre_trend_violation: {level: low, note: "Authors report parallel trends in the pre-period for matched differences."}
+    anticipation_effects: {level: low, note: "Pilot launch not widely anticipated by buyers."}
+    treatment_heterogeneity: {level: some_concerns, note: "Differs by district and administrative requirements."}
+    spillovers_to_controls: {level: some_concerns, note: "Dealers serve both treated and control zips."}
+    survivorship_bias: {level: not_applicable, note: "Transaction data."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: some_concerns, note: "Subsidy-bill projections depend on baseline growth and price assumptions."}
+  us_applicability: {rating: moderate, note: "US state programme; relevant to IRA income caps and point-of-sale credit transfer, but small, targeted pilot."}
+
+policy_cases:
+  - policy_case_id: muehlegger2022subsidizing-pc1
+    program: "California Enhanced Fleet Modernization Program (EFMP) pilot, retire-and-replace EV incentives"
+    instrument_ids: [consumer_subsidy]
+    objective: "Raise EV adoption among low- and middle-income households in disadvantaged communities."
+    rationales: [environmental_externalities, distributional_regional]
+    rationale_evidence: "Assumed; the study measures behavioural parameters, not the externality."
+    barriers: [high_upfront_capital]
+    country: USA
+    geographic_scale: subnational
+    technologies: [electric_vehicles]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: industrial_scaling
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "July 2015 onward (pilot)"
+    policy_intensity: "Up to $5,000 for households below 225 percent of the federal poverty line; about $72m state funding over two years (p. 6)."
+    eligibility: "Households at or below 400 percent of FPL in or near disadvantaged communities in two air districts, scrapping a qualifying vehicle."
+    conditionality: "Scrappage of an old vehicle; means testing."
+    design_features: [eligibility, generosity, geographic_restriction, administrative_burden]
+    complementary_policies: "Stacks with federal tax credit, state rebate and ZEV mandate."
+    institutional_arrangements: "California Air Resources Board with South Coast and San Joaquin Valley air districts."
+
+findings:
+  - finding_id: muehlegger2022subsidizing-f1
+    policy_case_id: muehlegger2022subsidizing-pc1
+    research_question: "Do EV purchase subsidies reach buyers or are they captured by sellers?"
+    pillar: tools
+    outcome_id: consumer_prices
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Transaction prices for eligible buyers fell by close to the full subsidy; in all specifications pass-through is statistically indistinguishable from 100 percent."
+    mechanism: "Competitive retail and posted-price dealers limit seller capture."
+    conditions: "Means-tested scrappage incentive in two California air districts."
+    limitations: "2018 draft numbers; pass-through for broad, non-targeted credits may differ."
+    design_features_tested: []
+    source_location: "Table 3, col. 4, p. 30; text p. 3"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 3 (p. 30) and text p. 3: IV pass-through -0.89 to -1.05, no column distinguishable from full pass-through."
+  - finding_id: muehlegger2022subsidizing-f2
+    policy_case_id: muehlegger2022subsidizing-pc1
+    research_question: "How strongly do lower-income households' EV purchases respond to subsidies?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Each additional $1,000 of average subsidy raised zip-level EV sales by about 15 percent in the preferred IV, implying a demand elasticity of about -3.9 among eligible buyers (OLS implies about -2.4)."
+    mechanism: "Price-sensitive buyers at the margin of affordability."
+    conditions: "Matched sample, preferred instrument; elasticities vary across instruments."
+    limitations: "Construct validity: scrappage requirement and marketing; marginal not inframarginal response."
+    design_features_tested: []
+    source_location: "Table 4, col. 4, p. 30; Section 4.1, p. 15"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 col. 4 (p. 30) and Section 4.1 (elasticity -3.9 preferred IV, -2.4 OLS)."
+  - finding_id: muehlegger2022subsidizing-f3
+    policy_case_id: muehlegger2022subsidizing-pc1
+    research_question: "What would subsidies cost to reach California's 1.5 million ZEV target?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Despite elastic demand, the small baseline means few extra EVs per programme; extrapolating, the authors put the state subsidy bill to reach the 2025 target at upwards of $9-14 billion and suggest mandates or feebates as alternatives."
+    mechanism: "Large percentage response on a small base, plus inframarginal payments."
+    conditions: "Assumes generalisability of pilot elasticities and conservative baseline growth."
+    limitations: "Projection with substantial uncertainty acknowledged by the authors."
+    design_features_tested: []
+    source_location: "Table 6, p. 31; Section 5, pp. 19-21; text p. 3"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: muehlegger2022subsidizing-f4
+    policy_case_id: muehlegger2022subsidizing-pc1
+    research_question: "Does administrative design (in-person requirements, dealer guidance) change programme effects?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Sales responses were somewhat larger in South Coast than in the more restrictive San Joaquin Valley programme (about 19 versus 14 percent per $1,000), but differences in sales and pass-through between districts are not statistically distinguishable."
+    mechanism: "In-person event attendance may deter take-up; no-haggle dealer guidance may raise pass-through."
+    conditions: "Two districts only."
+    limitations: "Low power to detect design differences."
+    design_features_tested: [{feature: administrative_burden, result: "No statistically distinguishable effect of the more burdensome district rules."}]
+    source_location: "Table 5, p. 31; Section 4.2, p. 16"
+    strategic_choices: [accelerate]
+    relevance: low
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: muehlegger2022subsidizing-e1
+    finding_id: muehlegger2022subsidizing-f1
+    outcome_measure: "Average residual EV transaction price in zip-quarter"
+    treatment_measure: "Average per-unit EFMP subsidy"
+    estimate: -0.99
+    unit: "change in price per unit of subsidy (pass-through rate; authors read 1.0 as full pass-through)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.25
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "22,600 zip-quarters (matched)"
+    estimation_method: "Triple difference, IV with preferred instrument"
+    specification: "Matched sample; make x model x model-year x sale-year FE; SEs clustered by zip"
+    time_horizon: "Zip-quarters, post period from Q3 2015"
+    baseline: "Matched non-programme zip codes"
+    geography: USA
+    technology: electric_vehicles
+    transferability: "Targeted point-of-sale incentives in competitive retail."
+    source_location: "Table 3, lower panel, col. 4, p. 30 (December 2018 draft)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 3 lower panel col. 4 (p. 30): -0.99 (0.25), N 22,600, matched preferred IV, SEs clustered by zip."
+  - estimate_id: muehlegger2022subsidizing-e2
+    finding_id: muehlegger2022subsidizing-f2
+    outcome_measure: "Log EV sales in zip-quarter"
+    treatment_measure: "Average per-unit EFMP subsidy ($1,000)"
+    estimate: 0.15
+    unit: "log points per $1,000 of subsidy"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.024
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "27,554 zip-quarters (matched)"
+    estimation_method: "Triple difference, IV with preferred instrument"
+    specification: "Matched sample; make x model x model-year x sale-year FE; SEs clustered by zip"
+    time_horizon: "Zip-quarters, post period from Q3 2015"
+    baseline: "Matched non-programme zip codes"
+    geography: USA
+    technology: electric_vehicles
+    transferability: "Lower-income buyers with stacked federal and state subsidies."
+    source_location: "Table 4, lower panel, col. 4, p. 30 (December 2018 draft)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 lower panel col. 4 (p. 30): 0.15 (0.024), N 27,554; per-$1,000 reading matches Section 4.1."

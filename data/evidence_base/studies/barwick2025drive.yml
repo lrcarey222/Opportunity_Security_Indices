@@ -1,0 +1,334 @@
+study:
+  study_id: barwick2025drive
+  title: "Drive Down the Cost: Learning by Doing and Government Policies in the Global EV Battery Industry"
+  authors: ["Barwick, Panle Jia", "Kwon, Hyuk-soo", "Li, Shanjun", "Zahur, Nahim Bin"]
+  year: 2025
+  journal_or_publisher: "NBER Working Paper Series"
+  doi: "10.3386/w33378"
+  working_paper_id: "NBER w33378"
+  url: "https://bfi.uchicago.edu/wp-content/uploads/2025/01/BFI_WP_2025-15.pdf"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "BFI Working Paper 2025-15 (January 2025), the version read", url: "https://bfi.uchicago.edu/wp-content/uploads/2025/01/BFI_WP_2025-15.pdf", relation: same_working_paper_other_series}
+    - {label: "SSRN 5069182 / 5112625 (2025)", url: "https://doi.org/10.2139/ssrn.5069182", relation: same_working_paper_other_series}
+    - {label: "CEPR Discussion Paper 19852", url: "https://econpapers.repec.org/RePEc:cpr:ceprdp:19852", relation: same_working_paper_other_series}
+  summary: >-
+    Builds and estimates a structural model of the global EV and battery industry (consumer demand, EV makers and
+    battery suppliers bargaining over prices) for 2013-2020 to recover model-level battery costs and separate
+    learning-by-doing from industry-wide technical progress, scale and input prices. The preferred learning rate is
+    modest, well below industry learning-curve figures, but learning still explains about a third of the battery
+    cost decline. Simulations show consumer EV subsidies and learning reinforce each other, that subsidies leak
+    abroad through global battery supply chains in proportions set by trade patterns, that battery suppliers capture
+    only a minority of the surplus from their own learning, and that China's 2016-2019 battery whitelist helped
+    Chinese suppliers at a net global loss and would have lowered Chinese welfare had it come five years later.
+  research_designs: [structural_model, instrumental_variables]
+  primary_design: structural_model
+  pillars: [sectors, tools]
+  themes: [sequencing, complementarity, interoperability]
+  countries: [CHN, USA, CAN, JPN, KOR, EUU]
+  technologies: [batteries, electric_vehicles]
+  study_period: "2013-2020 (counterfactuals to 2025)"
+  funding_conflicts: "Not reported in the sections read."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://bfi.uchicago.edu/wp-content/uploads/2025/01/BFI_WP_2025-15.pdf"
+    - "https://api.openalex.org/works?search=drive%20down%20the%20cost%20learning%20by%20doing%20EV%20battery"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex and web search; nber.org was in maintenance. Read BFI WP 2025-15 (January 2025): abstract, introduction findings (pp. 3-5), Section 5 learning estimates (p. 24) and Tables 3, 6, 7, 8. A later revision's abstract reportedly gives a 9.2 percent learning rate; that revision was not read and its numbers are not used. No published journal version found."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Learning identified within a full equilibrium model; robust across supply-side variants but conditional on model structure."}
+    identification_strategy: {rating: moderate, note: "Experience instrumented with predicted experience from subsidy variation and China's whitelist shock."}
+    measurement_quality: {rating: moderate, note: "Battery costs are recovered from the model, not observed directly."}
+    counterfactual_credibility: {rating: moderate, note: "Policy counterfactuals are model simulations with fixed network formation assumptions."}
+    sample_coverage: {rating: high, note: "Global EV models and battery suppliers in the main markets."}
+    statistical_uncertainty: {rating: moderate, note: "Learning parameter SEs reported; welfare counterfactuals reported without uncertainty."}
+    robustness: {rating: moderate, note: "Learning rate sensitive to bargaining parameter (Table 4) and specification (13 percent to 7.5 percent)."}
+    external_validity: {rating: moderate, note: "Period of steep learning; later stages of the curve may differ, as the authors' delay counterfactual shows."}
+    transparency_reproducibility: {rating: unclear, note: "Proprietary model-level data; code availability not checked."}
+    conflicts_of_interest: {rating: unclear, note: "Funding not reported in sections read."}
+    neis_relevance: {rating: high, note: "Learning, subsidy spillovers and local content in batteries bear directly on IRA design."}
+  bias_risks:
+    selection_bias: {level: low, note: "Market-wide coverage of models and suppliers."}
+    policy_endogeneity: {level: some_concerns, note: "Subsidies used as instruments may respond to expected cost declines."}
+    reverse_causality: {level: some_concerns, note: "Lower costs raise output and thus experience; addressed by IVs."}
+    omitted_variables: {level: some_concerns, note: "Firm innovation and chemistry changes partly controlled; time trend absorbs global learning."}
+    pre_trend_violation: {level: not_applicable, note: "Not a DiD design."}
+    anticipation_effects: {level: some_concerns, note: "Suppliers treated as largely myopic; dynamic pricing tested only partially."}
+    treatment_heterogeneity: {level: some_concerns, note: "Single average learning rate; spillovers to small firms differ."}
+    spillovers_to_controls: {level: not_applicable, note: "Spillovers modelled explicitly rather than biasing a control group."}
+    survivorship_bias: {level: low, note: "Entrants and exits within global panel."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: high, note: "Welfare splits and whitelist effects depend on bargaining, demand and network-formation assumptions."}
+  us_applicability: {rating: high, note: "Directly informs IRA consumer credits and battery sourcing requirements, though US supply chains in 2013-20 were dominated by Japanese and Korean suppliers."}
+
+policy_cases:
+  - policy_case_id: barwick2025drive-pc1
+    program: "Consumer EV purchase subsidies in the US, Europe and China, 2013-2020"
+    instrument_ids: [consumer_subsidy]
+    objective: "Accelerate EV adoption and lower battery costs."
+    rationales: [environmental_externalities, learning_externalities]
+    rationale_evidence: "Establishes a learning externality: suppliers capture only about a fifth of the surplus from their own added experience."
+    barriers: [limited_production_experience, demand_uncertainty]
+    country: WLD
+    geographic_scale: global
+    technologies: [electric_vehicles, batteries]
+    supply_chain_nodes: [Components, Deployment]
+    technical_maturity: industrial_scaling
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US and Europe relied on Japanese, Korean and Chinese battery suppliers."
+    implementation_period: "2013-2020"
+    policy_intensity: "US subsidies about $13.10bn and European about $16.44bn over the period (introduction, pp. 4-5)."
+    eligibility: "EV buyers; US subsidies scale with battery capacity, many European ones are uniform."
+    conditionality: ""
+    design_features: [generosity, targeting_precision]
+    complementary_policies: "Learning-by-doing in battery production amplifies subsidy effects."
+    institutional_arrangements: "National and regional consumer incentive programmes."
+  - policy_case_id: barwick2025drive-pc2
+    program: "China battery whitelist (de facto local content requirement), 2016-2019"
+    instrument_ids: [local_content_requirement, consumer_subsidy]
+    objective: "Build domestic battery suppliers by restricting subsidised EVs to whitelisted (Chinese) battery makers."
+    rationales: [learning_externalities]
+    rationale_evidence: "Learning externality estimated; whether it justifies favouring domestic suppliers is assessed through welfare counterfactuals."
+    barriers: [limited_production_experience, insufficient_scale]
+    country: CHN
+    geographic_scale: national
+    technologies: [batteries, electric_vehicles]
+    supply_chain_nodes: [Components]
+    technical_maturity: industrial_scaling
+    commercial_maturity: early_replication
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Chinese suppliers were then higher-cost than Japanese and Korean leaders."
+    implementation_period: "January 2016 - June 2019"
+    policy_intensity: ""
+    eligibility: "EV models qualified for subsidies only with batteries from government-approved suppliers, all Chinese."
+    conditionality: "Subsidy eligibility conditional on domestic battery sourcing."
+    design_features: [domestic_content, duration, foreign_investment_treatment]
+    complementary_policies: "Paired with generous Chinese consumer subsidies; the combination is evaluated in Table 6 panel (b)."
+    institutional_arrangements: "Ministry of Industry and Information Technology approval list."
+
+findings:
+  - finding_id: barwick2025drive-f1
+    policy_case_id: barwick2025drive-pc1
+    research_question: "How large is learning-by-doing in battery production once technical progress and scale are controlled?"
+    pillar: sectors
+    outcome_id: learning
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: causal_structural
+    principal_result: "Doubling a supplier's cumulative output cuts its battery cost by about 7.5 percent, far below the 20-28 percent of aggregate industry learning curves, yet learning accounts for about 35 percent of the 2013-2020 cost decline; suppliers capture only about 22 percent of the surplus their added experience creates."
+    mechanism: "Firm-level learning with weak appropriability through an oligopolistic supply chain, implying under-provision of learning."
+    conditions: "2013-2020, steep part of the learning curve; preferred specification with time trend, scale and EV-assembly experience."
+    limitations: "Estimate falls from 13 percent to 7.5 percent as controls are added and is sensitive to the bargaining parameter."
+    design_features_tested: []
+    source_location: "Table 3, col. 4 (PDF p. 43); Section 5, p. 24; introduction pp. 3-4"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: 7.5 percent, 20-28 percent, 35.5 percent and CATL 22.0 / Panasonic 21.7 percent confirmed (Table 3 col. 4; intro pp. 3-4; Section 6). Removed the claim that a later revision gives 9.2 percent: the revision file in sources is not a readable PDF and the number was not verified."
+  - finding_id: barwick2025drive-f2
+    policy_case_id: barwick2025drive-pc1
+    research_question: "Does learning spill over to rival domestic firms?"
+    pillar: sectors
+    outcome_id: learning
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "Learning from rivals is worth only about 4 percent of learning from own experience, and the estimate is imprecise; it matters little for the top six suppliers but makes up about 56 percent of overall learning for firms outside the top six by the end of the sample. Cross-country learning spillovers could not be identified."
+    mechanism: "Mostly firm-internal learning; limited intra-industry knowledge diffusion."
+    conditions: "Limited variation in rival experience."
+    limitations: "Imprecise; global learning indistinguishable from the time trend."
+    design_features_tested: []
+    source_location: "Section 5.3, p. 28 and Appendix Table A5"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: corrected: Section 5.3 reports rival learning at 4.4 percent of own learning and 56 percent (not about half) of overall learning for firms outside the top six; cross-country learning not estimable because global LBD is collinear with the time trend (confirmed)."
+  - finding_id: barwick2025drive-f3
+    policy_case_id: barwick2025drive-pc1
+    research_question: "Do consumer subsidies and learning-by-doing complement each other?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "Without learning, subsidies raise cumulative global EV sales by about 30 percent; with learning and subsidies together sales rise about 170 percent over a no-subsidy no-learning baseline, 60 percent more than the sum of the separate effects."
+    mechanism: "Subsidy-driven volume lowers battery costs, which lowers prices and raises volume further."
+    conditions: "Steep learning phase 2013-2020."
+    limitations: "Model simulation; no uncertainty bands reported for counterfactuals."
+    design_features_tested: []
+    source_location: "Introduction p. 3; Section 6 counterfactual text (printed p. 27)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed in introduction (printed p. 3) and Section 6 text (29.9 percent, 170 percent, nearly 60 percent larger); Table 5 does not itself report these numbers, location clarified."
+  - finding_id: barwick2025drive-f4
+    policy_case_id: barwick2025drive-pc1
+    research_question: "Who captures the gains from a country's EV subsidies when battery supply chains are global?"
+    pillar: tools
+    outcome_id: cross_border_spillovers
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "US subsidies of about $13.1bn produced about $16.5bn of global net gains, 49 percent kept by the US and Canada and 28 percent going to Japanese and Korean battery suppliers; Europe kept only 26 percent of gains from its subsidies, while China kept about 93 percent."
+    mechanism: "Learning embodied in imported batteries and EVs transmits subsidy benefits abroad; capture rises with supply-chain localisation."
+    conditions: "Trade and sourcing patterns of 2013-2020."
+    limitations: "Welfare accounting depends on model structure; leakage shares are not a test of security benefits."
+    design_features_tested: [{feature: targeting_precision, result: "Battery-capacity-based US subsidies generate more consumer surplus than Europe's uniform subsidies."}]
+    source_location: "Introduction pp. 4-5; Table 5 (PDF p. 45)"
+    strategic_choices: [partner, accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 5 panels a-c (PDF p. 45) and text: US gov't expenditure 13.10, global welfare 16.47, US share 49 percent, JP/KR battery suppliers 28 percent, EU 26 percent, China 29.89 of 32.27; uniform vs battery-capacity subsidy contrast stated in text."
+  - finding_id: barwick2025drive-f5
+    policy_case_id: barwick2025drive-pc2
+    research_question: "What did China's battery whitelist (local content requirement) do to domestic and global welfare?"
+    pillar: tools
+    outcome_id: domestic_foreign_distribution
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "Holding subsidies fixed, the whitelist raised Chinese welfare by about $3.7bn, mostly battery supplier profit, while Chinese consumers lost; other regions lost about $5.9bn and the global net effect was negative (about -$2.2bn), as production shifted from lower-cost Japanese and Korean suppliers."
+    mechanism: "Protected domestic suppliers gained volume and learning; consumers paid higher EV prices."
+    conditions: "Introduced when the learning curve was steep and paired with large consumer subsidies."
+    limitations: "Network formation model for supplier choice; no uncertainty reported."
+    design_features_tested: [{feature: domestic_content, result: "Domestic gains came at consumer and foreign expense and lowered global welfare."}]
+    source_location: "Table 6, panel (a) (PDF p. 46); Table 8 (PDF p. 47); introduction p. 4"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 6 panel a (China 3.65, battery profit 3.17, consumer surplus -0.80, global -2.23) and Table 8 (rest of world -5.88)."
+  - finding_id: barwick2025drive-f6
+    policy_case_id: barwick2025drive-pc2
+    research_question: "Does the timing of a local content requirement relative to the learning curve matter?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "Had the whitelist been applied in 2021-2024 instead, China would have suffered a net loss (about -$1.7bn), as consumer losses outweigh supplier gains once the learning curve has flattened."
+    mechanism: "Late in the learning curve, protection buys little extra learning but still raises costs."
+    conditions: "Counterfactual five-year delay with subsidies held fixed."
+    limitations: "Model extrapolation to 2025."
+    design_features_tested: [{feature: duration, result: "Protection is beneficial domestically only early on the learning curve."}]
+    source_location: "Table 7 (PDF p. 47); introduction p. 4"
+    strategic_choices: [catch_up, watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 7 (China welfare -1.65; consumer surplus -3.39 vs battery profit 0.29; 2013-2025 aggregation)."
+effect_estimates:
+  - estimate_id: barwick2025drive-e1
+    finding_id: barwick2025drive-f1
+    outcome_measure: "Battery cost (learning parameter on log experience)"
+    treatment_measure: "Battery supplier cumulative production experience"
+    estimate: -0.113
+    unit: "learning elasticity (author-implied learning rate 1-2^-0.113 = 7.5 percent)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.052
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "4,556 EV model-year-country observations, 2013-2020"
+    estimation_method: "Structural supply model with instrumented experience and Nash bargaining"
+    specification: "Preferred: time trend, plant capacity, chemistry, lithium prices, EV assembly experience, fixed effects"
+    time_horizon: "2013-2020"
+    baseline: "Baseline cost about $858/kWh at unit experience in this column"
+    geography: WLD
+    technology: batteries
+    transferability: "Steep-learning phase of lithium-ion; later phases likely lower."
+    source_location: "Table 3, col. 4 (PDF p. 43)"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: value -0.113 (0.052), baseline 0.858 ($1000/kWh) and col. 4 controls confirmed at Table 3 (PDF p. 43). Corrected estimate_type to observed_causal (a GMM-estimated structural parameter, not a counterfactual simulation) and added N = 4,556 from the table notes."
+  - estimate_id: barwick2025drive-e2
+    finding_id: barwick2025drive-f5
+    outcome_measure: "Chinese welfare (consumer surplus + profits - government expenditure), 2013-2020"
+    treatment_measure: "China whitelist 2016-2019 versus no whitelist, subsidies held fixed"
+    estimate: 3.65
+    unit: "US$ billion"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Counterfactual simulation from estimated structural model"
+    specification: "Panel (a): whitelist versus none, with subsidies"
+    time_horizon: "Aggregated 2013-2020"
+    baseline: "No-whitelist scenario"
+    geography: CHN
+    technology: batteries
+    transferability: "Depends on China's scale and steep learning at the time."
+    source_location: "Table 6, panel (a) (PDF p. 46)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 6 panel a, China column: 3.65 ($ bn, 2013-2020)."
+  - estimate_id: barwick2025drive-e3
+    finding_id: barwick2025drive-f5
+    outcome_measure: "Global welfare, 2013-2020"
+    treatment_measure: "China whitelist 2016-2019 versus no whitelist, subsidies held fixed"
+    estimate: -2.23
+    unit: "US$ billion"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Counterfactual simulation from estimated structural model"
+    specification: "Panel (a), global column; matches Table 8 'With LBD' row"
+    time_horizon: "Aggregated 2013-2020"
+    baseline: "No-whitelist scenario"
+    geography: WLD
+    technology: batteries
+    transferability: ""
+    source_location: "Table 6, panel (a) and Table 8 (PDF pp. 46-47)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 6 panel a global column and Table 8 With LBD row: -2.23."
+  - estimate_id: barwick2025drive-e4
+    finding_id: barwick2025drive-f6
+    outcome_measure: "Chinese welfare, 2013-2025"
+    treatment_measure: "Counterfactual whitelist delayed to 2021-2024"
+    estimate: -1.65
+    unit: "US$ billion"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Counterfactual simulation from estimated structural model"
+    specification: "Delayed whitelist versus none, subsidies held fixed"
+    time_horizon: "Aggregated 2013-2025"
+    baseline: "No delayed whitelist"
+    geography: CHN
+    technology: batteries
+    transferability: ""
+    source_location: "Table 7, China column (PDF p. 47)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 7 China column: -1.65 ($ bn, 2013-2025)."

@@ -1,0 +1,147 @@
+# NEIS Industrial Policy Evidence Base: controlled vocabularies.
+# Larger vocabularies live in the CSVs beside this file (instruments, barriers, rationales, designs,
+# outcomes, technologies, maturity phases). See docs/evidence_base/EVIDENCE_BASE_ARCHITECTURE.md.
+
+schema_version: "0.1.0"
+
+# Ordered: the position in the list is the rank used by the verification gate.
+verification_statuses:
+  - discovered
+  - screened
+  - abstract_reviewed
+  - full_text_reviewed
+  - draft_extraction
+  - source_checked
+  - researcher_verified
+  - approved_for_model_calibration
+
+# Statuses that only a named human reviewer may set (validator checks verified_by).
+human_only_statuses: [researcher_verified, approved_for_model_calibration]
+# Minimum status for a finding to count in synthesis at all.
+synthesis_min_status: draft_extraction
+# Minimum status for an effect estimate to feed an exported model parameter.
+model_min_status: approved_for_model_calibration
+
+publication_status: [journal_article, working_paper, book, book_chapter, report, government_evaluation, audit, dataset]
+peer_review_status: [peer_reviewed, not_peer_reviewed, editor_reviewed, unclear]
+full_text_availability: [open_access, open_working_paper_version, paywalled_not_read, abstract_only, book_not_read]
+geographic_scale: [firm, project, local, subnational, national, regional_bloc, multilateral, global]
+pillars: [sectors, tools, institutions]
+cross_cutting_themes: [interoperability, place_based, sequencing, complementarity, additionality, political_economy, resilience]
+
+strategic_choices: [secure, preserve, catch_up, partner, accelerate, watch]
+
+supply_chain_nodes: [Extraction, Refining, Components, Assembly, Deployment, Recovery, cross_stage]
+
+# effect_sign: what happened to the outcome. assessment: whether that is good for the policy's objective.
+effect_sign: [increase, decrease, no_detectable_effect, mixed, not_applicable]
+assessment: [favourable, adverse, "null", mixed, mechanism_only]
+
+causal_designation:
+  causal_experimental: "Randomised assignment."
+  causal_quasi_experimental: "Credible quasi-experimental identification (RD, DiD, IV, event study, synthetic control, natural experiment)."
+  causal_structural: "Counterfactual from an estimated structural model; causal only within the model."
+  modelled: "Calibrated, engineering or simulation model; not an observed effect."
+  associational: "Conditional correlation without a credible identification strategy."
+  descriptive: "Patterns and magnitudes with no counterfactual."
+  theoretical_mechanism: "A mechanism derived under stated assumptions."
+  qualitative_mechanism: "Mechanism documented through case study, process tracing or interviews."
+  synthesis: "A conclusion drawn from reviewing other studies."
+
+# Designations that may be used only when the study records one of these designs.
+causal_design_requirements:
+  causal_experimental: [rct]
+  causal_quasi_experimental: [regression_discontinuity, difference_in_differences, event_study, instrumental_variables, synthetic_control, natural_experiment]
+  causal_structural: [structural_model]
+
+estimate_type: [observed_causal, observed_associational, modelled_counterfactual, calibrated_simulation, descriptive_statistic, pooled_estimate]
+# Estimate types compatible with each causal designation (validator: contradictory classifications).
+estimate_type_by_designation:
+  causal_experimental: [observed_causal, descriptive_statistic]
+  causal_quasi_experimental: [observed_causal, descriptive_statistic]
+  causal_structural: [modelled_counterfactual, observed_causal, descriptive_statistic]
+  modelled: [calibrated_simulation, modelled_counterfactual, descriptive_statistic]
+  associational: [observed_associational, descriptive_statistic]
+  descriptive: [descriptive_statistic]
+  theoretical_mechanism: [calibrated_simulation]
+  qualitative_mechanism: [descriptive_statistic]
+  synthesis: [pooled_estimate, descriptive_statistic]
+
+significance: [p_lt_0.01, p_lt_0.05, p_lt_0.10, not_significant, not_reported, not_applicable]
+relevance: [high, medium, low]
+
+# Quality: separate dimensions, never summed.
+quality_dimensions:
+  internal_validity: "Would the design recover the effect it claims under plausible violations of its assumptions?"
+  identification_strategy: "How credible is the source of variation?"
+  measurement_quality: "Are treatment and outcome measured accurately and on the right concept?"
+  counterfactual_credibility: "Is the comparison group or modelled baseline believable?"
+  sample_coverage: "Does the sample cover the population the conclusion refers to?"
+  statistical_uncertainty: "Are estimates precise and uncertainty reported?"
+  robustness: "Do results survive reasonable alternative specifications?"
+  external_validity: "Would the result transfer to other industries, countries or periods?"
+  transparency_reproducibility: "Are data and code available; is the method replicable?"
+  conflicts_of_interest: "Funding or affiliations that could bias the result."
+  neis_relevance: "How directly does the study bear on NEIS research questions?"
+quality_ratings: [high, moderate, low, very_low, not_applicable, unclear]
+
+bias_risks:
+  selection_bias: "Treated units chose or were chosen for treatment on unobservables."
+  policy_endogeneity: "The policy responded to the outcome or its drivers."
+  reverse_causality: "The outcome caused the treatment."
+  omitted_variables: "A third factor drives both."
+  pre_trend_violation: "Treated and control diverged before treatment."
+  anticipation_effects: "Behaviour changed before implementation."
+  treatment_heterogeneity: "The average hides opposing effects."
+  spillovers_to_controls: "Treatment affected the control group (SUTVA)."
+  survivorship_bias: "Only surviving firms or programmes observed."
+  publication_bias: "Selective reporting of significant results."
+  model_dependence: "Results hinge on functional form or calibration."
+bias_levels: [low, some_concerns, high, unclear, not_applicable]
+us_applicability: [high, moderate, low, very_low, unclear]
+
+# Section 15: policy interactions.
+interaction_types:
+  necessary_prerequisite: "A cannot achieve its objective unless B (or a condition B provides) is in place."
+  positive_complementarity: "A is more effective when B is present."
+  substitution: "A and B address the same barrier; either can do the job."
+  overlapping_support: "A and B compensate for the same cost gap, risking excessive support."
+  negative_interaction: "A undermines B."
+  shared_enabling_investment: "One intervention improves the economics of several industries."
+  dynamic_interaction: "A changes future costs, market structure or political incentives relevant to B."
+interaction_evidence_basis: [empirically_established, plausible_mechanism_with_evidence, theoretical_hypothesis, expert_judgement, unverified_assumption]
+
+# Section 16: sequencing.
+sequencing_types: [technical, commercial, infrastructure, supply_chain, trade_industrial, institutional, political_economy]
+sequencing_evidence_basis: [direct_empirical_comparison, historical_observation, structural_modelling, theoretical_reasoning, project_implementation_experience]
+
+# Section 17: design characteristics.
+design_features:
+  generosity: "Subsidy rate or value relative to cost gap."
+  duration: "Length of the support window."
+  predictability: "Stability and advance notice of the support."
+  eligibility: "Who qualifies."
+  competitive_allocation: "Awarded by competition or auction."
+  firm_size: "Targeting by firm size."
+  market_concentration: "Market structure of recipients."
+  targeting_precision: "How narrowly the support targets the binding constraint."
+  performance_conditionality: "Support conditional on performance (exports, output, cost)."
+  milestone_disbursement: "Paid on milestones."
+  domestic_content: "Domestic-content or local-content conditions."
+  trusted_partner_eligibility: "Eligibility extended to allied or trusted partners."
+  technology_neutrality: "Neutral across technologies."
+  geographic_restriction: "Restricted to places."
+  clawbacks: "Recovery of support on failure."
+  sunset_clause: "Scheduled expiry."
+  review_mechanism: "Built-in evaluation or review."
+  risk_sharing: "Allocation of downside risk between public and private."
+  foreign_investment_treatment: "Treatment of foreign-owned firms."
+  administrative_burden: "Compliance and application costs."
+  competition_discipline: "Support tied to competition among recipients or market contestability."
+
+# Claim registry stances.
+claim_stance: [supports, contradicts, qualifies, context]
+claim_confidence: [high, moderate, low, very_low, insufficient_evidence]
+
+parameter_calibration_status: [observed_estimate, calibrated_assumption, illustrative, data_gap]
+parameter_approval_status: [not_reviewed, under_review, approved, rejected]

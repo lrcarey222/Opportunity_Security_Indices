@@ -1,0 +1,263 @@
+study:
+  study_id: aghion2016carbon
+  title: "Carbon Taxes, Path Dependency, and Directed Technical Change: Evidence from the Auto Industry"
+  authors: ["Aghion, Philippe", "Dechezleprêtre, Antoine", "Hémous, David", "Martin, Ralf", "Van Reenen, John"]
+  year: 2016
+  journal_or_publisher: "Journal of Political Economy 124(1): 1-51"
+  doi: "10.1086/684581"
+  working_paper_id: "CEP Discussion Paper 1178"
+  url: "https://cep.lse.ac.uk/pubs/download/dp1178.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 18596 (2012)", url: "https://doi.org/10.3386/w18596", relation: earlier_working_paper}
+    - {label: "CEP Discussion Paper 1178, updated September 2014 (version read)", url: "https://cep.lse.ac.uk/pubs/download/dp1178.pdf", relation: earlier_working_paper}
+  summary: >-
+    Uses firm-level patent data for 3,412 auto-sector applicants across 80 patent offices (1965-2005) to test whether
+    the direction of innovation responds to energy prices. Firm exposure to tax-inclusive fuel prices is built from each
+    firm's pre-sample geographic patenting footprint. Higher fuel prices are associated with more clean (electric,
+    hybrid, hydrogen) and less dirty (combustion-engine) patenting. Public R&D subsidies for clean transport show no
+    detectable association with clean patenting; they are associated only with incremental fuel-efficiency (grey)
+    innovation. Innovation is strongly path dependent: firms' own past innovation and spillovers from other firms push
+    future innovation in the same direction, so the larger dirty knowledge stock locks in dirty innovation. Simulations
+    from the estimated equations suggest a large, permanent fuel price rise (around 40 percent) would be needed for clean
+    knowledge stocks to overtake dirty ones by about 2020.
+  research_designs: [observational_regression, calibrated_model]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [complementarity, sequencing]
+  countries: [WLD]
+  technologies: [automotive, electric_vehicles]
+  study_period: "1965-2005 (regressions 1986-2005)"
+  funding_conflicts: "British Academy and ESRC via the Centre for Economic Performance (CEP DP acknowledgements). No conflicts disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://api.openalex.org/works?search=Carbon%20Taxes%20Path%20Dependency", "https://cep.lse.ac.uk/pubs/download/dp1178.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref/OpenAlex (JPE DOI 10.1086/684581). JPE version not read; read the September 2014 CEP DP 1178 update, which acknowledges the editor and referees and appears to be the near-final version. Page/table numbers refer to the CEP DP, not the JPE pagination."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Firm fixed effects and pre-sample exposure weights help, but fuel-price variation is not randomly assigned."}
+    identification_strategy: {rating: moderate, note: "Shift-share-style exposure of firms to country fuel prices; plausible but untested exclusion of other country-level shocks."}
+    measurement_quality: {rating: moderate, note: "Patents as innovation proxy with IPC-based clean/dirty/grey classification; quality-weighting tested only partly."}
+    counterfactual_credibility: {rating: moderate, note: "Counterfactual is firms with different market exposure; simulations extrapolate estimated equations to 2030."}
+    sample_coverage: {rating: high, note: "Near-universe of auto patenting applicants across 80 offices."}
+    statistical_uncertainty: {rating: high, note: "Firm-clustered standard errors reported; main fuel-price coefficients significant."}
+    robustness: {rating: high, note: "Alternative count-data estimators, price measures (taxes only), weights and dynamics reported (Tables 5-10)."}
+    external_validity: {rating: moderate, note: "One sector (autos) and pre-2005; patents may not translate to deployed clean vehicles."}
+    transparency_reproducibility: {rating: moderate, note: "Data assembled from PATSTAT and IEA; replication depends on proprietary assembly."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Directly tests demand-side price signals versus R&D subsidies for redirecting innovation."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Sample is firms that patent at all; non-innovating entrants unobserved."}
+    policy_endogeneity: {level: some_concerns, note: "Fuel taxes may respond to national industrial interests in autos."}
+    reverse_causality: {level: low, note: "Single firm's innovation unlikely to move national fuel prices."}
+    omitted_variables: {level: some_concerns, note: "Other country-level policies correlated with fuel prices could drive clean patenting."}
+    pre_trend_violation: {level: unclear, note: "No event-study pre-trend test; panel with fixed effects."}
+    anticipation_effects: {level: unclear, note: "Lagged and dynamic price specifications tested but expectations not modelled."}
+    treatment_heterogeneity: {level: some_concerns, note: "Grey innovation responds differently from clean and purely dirty."}
+    spillovers_to_controls: {level: some_concerns, note: "Knowledge spillovers explicitly modelled; residual cross-firm spillovers possible."}
+    survivorship_bias: {level: low, note: "Long panel includes firms that stop patenting."}
+    publication_bias: {level: unclear, note: "Single high-profile study; no pre-registration."}
+    model_dependence: {level: some_concerns, note: "Simulation results depend on extrapolating count-data coefficients for decades."}
+  us_applicability: {rating: moderate, note: "Global auto market including US; informs whether US R&D subsidies alone redirect innovation, but carbon pricing is not a current US instrument."}
+
+policy_cases:
+  - policy_case_id: aghion2016carbon-pc1
+    program: "Tax-inclusive fuel prices (fuel taxes as a carbon-tax proxy) across 80 patent-office countries"
+    instrument_ids: [carbon_pricing]
+    objective: "Redirect auto-sector innovation from combustion-engine to clean technologies"
+    rationales: [environmental_externalities, knowledge_spillovers]
+    rationale_evidence: "Environmental externality assumed; path-dependent knowledge spillovers established empirically within the sample."
+    barriers: [demand_uncertainty, commercial_uncertainty]
+    country: WLD
+    geographic_scale: global
+    technologies: [automotive, electric_vehicles]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: demonstration
+    commercial_maturity: first_commercial
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Clean vehicle technology was pre-commercial for most of the sample while combustion engines were mature."
+    implementation_period: "1965-2005"
+    policy_intensity: "Varies by country; tax-inclusive fuel price entered in logs"
+    eligibility: "Economy-wide price signal"
+    conditionality: "None"
+    design_features: [technology_neutrality, predictability]
+    complementary_policies: "R&D subsidies and tailpipe emission regulation entered as controls"
+    institutional_arrangements: "National fuel taxation"
+  - policy_case_id: aghion2016carbon-pc2
+    program: "Public R&D expenditure on energy-efficient transport (IEA Energy Technology RD&D database)"
+    instrument_ids: [applied_rd_grant]
+    objective: "Stimulate clean transport innovation"
+    rationales: [knowledge_spillovers]
+    rationale_evidence: "Assumed."
+    barriers: [technical_uncertainty]
+    country: WLD
+    geographic_scale: national
+    technologies: [automotive, electric_vehicles]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: demonstration
+    commercial_maturity: first_commercial
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1978-2005"
+    policy_intensity: "Public RD&D spending, entered in logs"
+    eligibility: "Not analysed"
+    conditionality: "Not analysed"
+    design_features: [targeting_precision]
+    complementary_policies: "Fuel prices"
+    institutional_arrangements: "National energy RD&D budgets"
+
+findings:
+  - finding_id: aghion2016carbon-f1
+    policy_case_id: aghion2016carbon-pc1
+    research_question: "Do price signals on dirty inputs redirect innovation toward clean technologies?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Firms more exposed to higher tax-inclusive fuel prices file more clean auto patents; the coefficient implies roughly a one-for-one elasticity in the baseline count model."
+    mechanism: "Higher fuel prices raise the expected market for clean vehicles, raising returns to clean R&D (market size effect)."
+    conditions: "Global auto industry, 1986-2005 regression window; patents rather than deployed products."
+    limitations: "Fuel price variation is not experimental; patents are an imperfect proxy for useful innovation."
+    design_features_tested: []
+    source_location: "Section 5.1, pp. 21-22; Table 3 col. 1, p. 64 (CEP DP 1178)"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 5.1 pp. 21-22 (elasticity 0.97: 10 percent higher fuel price, about 10 percent more clean patents) and Table 3 col. 1 p. 64"
+  - finding_id: aghion2016carbon-f2
+    policy_case_id: aghion2016carbon-pc1
+    research_question: "Do price signals on dirty inputs reduce innovation in incumbent dirty technologies?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Higher fuel prices are associated with fewer dirty (combustion-engine) patents; a 10 percent higher fuel price corresponds to about 6 percent less dirty patenting."
+    mechanism: "Price effect shifts research away from the input whose market is being taxed."
+    conditions: "Same sample; grey fuel-efficiency patents respond weakly and insignificantly positively (Table 4)."
+    limitations: "Associational panel estimate; grey innovation sits between clean and dirty."
+    design_features_tested: []
+    source_location: "Section 5.1, p. 22; Table 3 col. 4, p. 64"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 5.1 p. 22 (10 percent fuel price rise, about 6 percent less dirty innovation), Table 3 col. 4 p. 64; grey coefficient 0.282 insignificant in Section 5.2"
+  - finding_id: aghion2016carbon-f3
+    policy_case_id: aghion2016carbon-pc2
+    research_question: "Do public R&D subsidies redirect innovation toward radical clean technologies?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Public R&D subsidies for energy-efficient transport show no statistically significant association with clean or purely dirty patenting; they are positively associated only with grey (combustion-engine efficiency) patents."
+    mechanism: "Authors attribute this to most subsidy spending targeting energy efficiency rather than radical clean technologies."
+    conditions: "Country-level aggregate RD&D budgets mapped to firms by exposure; 1978-2005."
+    limitations: "Coarse measure of R&D support; null could reflect measurement error rather than ineffectiveness."
+    design_features_tested: [{feature: targeting_precision, result: "Subsidies that funded efficiency improvements moved grey, not clean, innovation."}]
+    source_location: "Section 5.1, p. 22; Section 5.2, p. 23; Tables 3 cols. 2-3 and 4, pp. 64-65"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 5.1 p. 22 (R&D subsidy not significant, 'absence of an R&D subsidy effect is surprising'), Table 3 cols. 2-3 and 5-6 p. 64, Section 5.2 p. 23 (positive and significant only for grey)"
+  - finding_id: aghion2016carbon-f4
+    policy_case_id: aghion2016carbon-pc1
+    research_question: "Is the direction of innovation path dependent, creating lock-in?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Firms' own past clean (dirty) patent stocks and spillovers from other firms' clean (dirty) stocks predict more future clean (dirty) innovation; exposure to dirty spillovers lowers clean patenting."
+    mechanism: "Building on existing knowledge stocks makes innovation self-reinforcing, so the larger dirty stock locks the industry into dirty innovation absent strong policy."
+    conditions: "Holds for both firm-level own stocks and economy-level spillovers."
+    limitations: "Stocks may proxy for unobserved firm capabilities; lagged-dependent-variable concerns addressed by CFX estimator."
+    design_features_tested: []
+    source_location: "Section 5.1, pp. 21-22; Table 3, p. 64; Conclusion, p. 32"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 3 p. 64 (own stocks and same-type spillovers positive; dirty spillover -0.168** in clean equation) and Section 5.1 summary p. 23"
+  - finding_id: aghion2016carbon-f5
+    policy_case_id: aghion2016carbon-pc1
+    research_question: "How large must a price intervention be to overcome lock-in?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Simulations from the estimated equations suggest a 10 percent permanent fuel price rise does not bring clean knowledge stocks to parity with dirty stocks before 2030; about a 40 percent rise is needed for parity around 2020. Switching off path dependence makes innovation less responsive to the tax."
+    mechanism: "Path dependence is double edged: it locks in dirty innovation but amplifies an effective policy once clean stocks grow."
+    conditions: "Global uniform permanent fuel price increase from 2006; GDP per capita growth assumptions varied."
+    limitations: "Decades-long extrapolation of reduced-form coefficients; no general-equilibrium or entry response."
+    design_features_tested: [{feature: generosity, result: "Small price rises are insufficient to overcome lock-in within 25 years."}]
+    source_location: "Section 6, pp. 30-31; Figures 6-8"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: aghion2016carbon-e1
+    finding_id: aghion2016carbon-f1
+    outcome_measure: "Flow of clean auto patents per firm"
+    treatment_measure: "ln tax-inclusive fuel price faced by firm (exposure-weighted)"
+    estimate: 0.970
+    unit: "coefficient on ln(fuel price) in count model (elasticity)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.374
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "68,240 firm-years; 3,412 firms"
+    estimation_method: "Control Function Fixed Effect (CFX) count model"
+    specification: "Baseline with spillovers, own stocks, GDP per capita, year dummies, firm FE"
+    time_horizon: "Annual flows, 1986-2005"
+    baseline: ""
+    geography: WLD
+    technology: electric_vehicles
+    transferability: "Auto sector only; firm-level exposure weights."
+    source_location: "Table 3, col. 1, p. 64 (CEP DP 1178)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 3 col. 1, p. 64 (0.970***, SE 0.374, 68,240 obs, 3,412 firms, CFX)"
+  - estimate_id: aghion2016carbon-e2
+    finding_id: aghion2016carbon-f2
+    outcome_measure: "Flow of dirty auto patents per firm"
+    treatment_measure: "ln tax-inclusive fuel price faced by firm (exposure-weighted)"
+    estimate: -0.565
+    unit: "coefficient on ln(fuel price) in count model (elasticity)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.146
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "68,240 firm-years; 3,412 firms"
+    estimation_method: "Control Function Fixed Effect (CFX) count model"
+    specification: "Baseline dirty equation"
+    time_horizon: "Annual flows, 1986-2005"
+    baseline: ""
+    geography: WLD
+    technology: automotive
+    transferability: "Auto sector only."
+    source_location: "Table 3, col. 4, p. 64 (CEP DP 1178)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 3 col. 4, p. 64 (-0.565***, SE 0.146)"

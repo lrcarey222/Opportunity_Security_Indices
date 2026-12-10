@@ -1,0 +1,552 @@
+# Policy interactions (brief section 15). AI-provisional; not researcher-verified.
+# Written 2026-12-10 from the v0.1.0 corpus (57 studies). Each record cites corpus finding ids only.
+# evidence_basis = empirically_established is used only where a corpus finding directly estimates the joint or
+# incremental effect from observed variation. Structural-model counterfactuals that simulate combinations never
+# observed are recorded as plausible_mechanism_with_evidence. Simultaneous implementation is never read as
+# complementarity. See docs/evidence_base/POLICY_COMPLEMENTARITIES_AND_CONFLICTS.md.
+policy_interactions:
+- interaction_id: INT-001
+  intervention_a: tariff
+  intervention_b: tariff
+  interaction_type: negative_interaction
+  evidence_basis: empirically_established
+  outcome_affected: manufacturing employment and producer prices (activity outcomes); aggregate real income
+  description: >-
+    Within one tariff package, tariffs on intermediate inputs (A) and the partner retaliation they provoked
+    offset the protection that tariffs on competing imports (B) gave to US manufacturing. Flaaen and Pierce
+    estimate the three channels jointly across industries: protection is associated with a small relative
+    employment rise (significant only at 10 percent), while input-cost and retaliation exposure are associated
+    with larger relative declines, and none of the channels moved industrial production. Fajgelbaum et al.
+    estimate the retaliation channel and a near-zero aggregate real-income change.
+  interaction_effect: >-
+    Not a superadditive interaction term: the channels enter additively. Interquartile shifts: protection about
+    +0.3 percent relative employment, input costs about -1.1 percent, retaliation about -0.7 percent; net about
+    -1.4 percent relative employment; input-exposed producer prices about +4.1 percent (Flaaen-Pierce). Aggregate
+    US real income about -0.04 percent of GDP, 90 percent interval includes zero (Fajgelbaum et al.).
+  necessary_conditions: >-
+    Tariff lists weighted toward intermediate inputs (as in 2018) and trading partners able and willing to
+    retaliate.
+  timing: Short run, 2018 to August 2019; longer-run relocation not observed.
+  context: United States, 2018-2019 Section 232/301/201 tariffs and partner retaliation; all manufacturing.
+  evidence_quality: >-
+    moderate - causal quasi-experimental, source_checked; relative (not economy-wide) effects; protection
+    estimate weakly significant; short horizon.
+  source_finding_ids: [flaaen2026disentangling-f1, flaaen2026disentangling-f2, flaaen2026disentangling-f3, flaaen2026disentangling-f4, flaaen2026disentangling-f5, fajgelbaum2020return-f2, fajgelbaum2020return-f5]
+  source_study_ids: [flaaen2026disentangling, fajgelbaum2020return]
+- interaction_id: INT-002
+  intervention_a: tariff
+  intervention_b: output_subsidy
+  additional_interventions: [sectoral_policy_package]
+  interaction_type: negative_interaction
+  evidence_basis: plausible_mechanism_with_evidence
+  outcome_affected: downstream productivity, costs, employment and exports
+  description: >-
+    Protection that raises the price of an input works against support for the industries that use it. The corpus
+    shows the mechanism but never estimates a tariff on inputs jointly with a subsidy to downstream users.
+    Mechanism evidence - input-tariff cuts raised importing plants' productivity (Amiti-Konings); input tariffs
+    raised producer prices and cut employment (Flaaen-Pierce). Direction depends on how the upstream sector is
+    supported - Korean HCI support via credit and tax measures lowered prices for downstream users and raised
+    their output (Lane), while steel policies in developing countries are reported to worsen downstream export
+    performance (Blonigen 2016, cited second hand by Juhasz-Lane-Rodrik, draft extraction). The working
+    hypothesis is that upstream support that lowers input prices helps downstream users and upstream support
+    that raises them hurts; this is not tested in one design.
+  interaction_effect: not estimated
+  necessary_conditions: >-
+    Downstream users import or buy the protected input; protection raises its domestic price (full pass-through
+    was found for 2018 US tariffs, fajgelbaum2020return-f1, not cited here as an interaction estimate).
+  timing: Ongoing while the input protection lasts.
+  context: Indonesia 1991-2001 (input tariff cuts); US 2018-2019; Korea 1973-1979 HCI; developing-country steel.
+  evidence_quality: >-
+    moderate for the mechanism (causal designs, source_checked); low for the interaction itself (not jointly
+    estimated; Blonigen result second hand and draft).
+  source_finding_ids: [amiti2007trade-f1, amiti2007trade-f3, flaaen2026disentangling-f2, flaaen2026disentangling-f5, lane2025manufacturing-f5, juhasz2024new-f6]
+  source_study_ids: [amiti2007trade, flaaen2026disentangling, lane2025manufacturing, juhasz2024new]
+- interaction_id: INT-003
+  intervention_a: output_subsidy
+  intervention_b: capital_grant
+  additional_interventions: [firm_specific_incentive_deal]
+  interaction_type: overlapping_support
+  evidence_basis: plausible_mechanism_with_evidence
+  outcome_affected: industry revenue and net profit per unit of subsidy; capacity utilisation; fragmentation
+  description: >-
+    In a structural model of China's 2006-2013 shipbuilding push, production and investment subsidies each
+    raised industry revenue by more than their cost when used alone, entry subsidies did not, and stacking the
+    instruments lowered the return because distortions are convex. The adopted mix (mostly entry subsidies)
+    returned net profit of about 18 percent of outlays. This is direct counter-evidence to the presumption that
+    packages beat single instruments (claim C07). Entry subsidies have no exact crosswalk id; they are carried
+    under capital_grant (subsidised capital for new yards) and firm_specific_incentive_deal in the policy case.
+  interaction_effect: >-
+    Revenue gain per subsidy: production subsidy alone 153 percent, entry subsidy alone 66 percent (Table 5);
+    actual combined mix about 72 percent revenue and 18 percent lifetime net profit. The investment-only figure
+    and the full combination grid were not extracted, so outcome(A,B)-outcome(A)-outcome(B)+outcome(none) cannot
+    be computed from the corpus.
+  necessary_conditions: Scale economies in production, heterogeneous firm efficiency, convex costs, no learning-by-doing.
+  timing: Support during a demand boom followed by a deep recession.
+  context: China, commercial shipbuilding, mature product segments, 2006-2013.
+  evidence_quality: >-
+    moderate - structural model, source_checked; high model dependence; revenue/subsidy is not a welfare measure;
+    combinations simulated, never observed.
+  source_finding_ids: [barwick2025industrial-f4, barwick2025industrial-f3, barwick2025industrial-f1, barwick2025industrial-f6]
+  source_study_ids: [barwick2025industrial]
+- interaction_id: INT-004
+  intervention_a: consumer_subsidy
+  intervention_b: local_content_requirement
+  interaction_type: dynamic_interaction
+  evidence_basis: plausible_mechanism_with_evidence
+  outcome_affected: national and global welfare; battery supplier profit; consumer surplus
+  description: >-
+    China's battery whitelist (a de facto local-content rule) captured for domestic suppliers the learning that
+    large consumer EV subsidies were generating. Holding subsidies fixed, it raised Chinese welfare but lowered
+    welfare elsewhere by more, so the global effect was negative. The domestic payoff depended on timing: the same
+    rule applied after the learning curve flattened would have cost China money. Subsidy leakage abroad (US
+    subsidies partly benefiting Japanese and Korean suppliers) is the motive such rules respond to. Note that the
+    widely cited 60 percent superadditivity in the same paper (barwick2025drive-f3) is between subsidies and
+    market learning-by-doing, not between two policies.
+  interaction_effect: >-
+    Whitelist with subsidies held fixed, 2013-2020 - China +3.65 bn USD, global -2.23 bn USD. Applied 2021-2024
+    instead - China -1.65 bn USD (structural counterfactuals, no uncertainty reported).
+  necessary_conditions: >-
+    Large domestic subsidised demand; steep learning on the supply side (learning elasticity itself is a draft
+    extraction and falls from 13 to 7.5 percent as controls are added).
+  timing: Pays domestically only during the steep part of the learning curve.
+  context: Global EV batteries, 2013-2020; China, US, Europe, Japan, Korea.
+  evidence_quality: >-
+    moderate - structural model; welfare findings source_checked, learning parameter draft_extraction; no
+    uncertainty bands on counterfactuals.
+  source_finding_ids: [barwick2025drive-f5, barwick2025drive-f6, barwick2025drive-f4, barwick2025drive-f3, barwick2025drive-f1]
+  source_study_ids: [barwick2025drive]
+- interaction_id: INT-005
+  intervention_a: antidumping_cvd
+  intervention_b: investment_tax_credit
+  additional_interventions: [safeguard, tariff]
+  interaction_type: negative_interaction
+  evidence_basis: plausible_mechanism_with_evidence
+  outcome_affected: residential solar deployment, installed prices, consumer and installer surplus, emissions
+  description: >-
+    US solar duties raised installed prices by more than the tariff and cut residential demand by about 17-18
+    percent, working against demand-side support (the federal solar ITC and state incentives in place at the
+    time) while giving US module makers negligible gains. Wang models the duties with the demand-side incentives
+    as background, so the conflict with the ITC is an implication of the estimates, not a jointly estimated
+    interaction.
+  interaction_effect: >-
+    Not estimated as an interaction. Duties alone - residential demand about 17-18 percent lower; pass-through to
+    installed prices about 1.16 or more; US manufacturer gain negligible.
+  necessary_conditions: Domestic manufacturing unable to expand (the model allows no capacity expansion or learning).
+  timing: Duties imposed with no domestic manufacturing support in place.
+  context: US residential solar, 2012-2018 trade remedies and the 2018 safeguard.
+  evidence_quality: >-
+    moderate - structural model, f1/f2/f4 source_checked; static; utility-scale excluded; no uncertainty reported.
+  source_finding_ids: [wang2026incidence-f1, wang2026incidence-f2, wang2026incidence-f4, wang2026incidence-f3]
+  source_study_ids: [wang2026incidence]
+- interaction_id: INT-006
+  intervention_a: local_content_requirement
+  intervention_b: competitive_auction
+  interaction_type: negative_interaction
+  evidence_basis: empirically_established
+  outcome_affected: auction bid price (system cost) and public cost; domestic market share
+  description: >-
+    Adding a local-content requirement to India's solar auctions raised winning bids relative to parallel open
+    auctions with the same eligible bidders. This directly estimates the incremental cost of the requirement
+    given the auction (outcome(A,B) - outcome(B)). Project realisation was the same in both auction types. The
+    requirement did not close the module cost gap, exports did not rise, and domestic firms did not gain market
+    share; module output rose but the authors cannot attribute it to the requirement.
+  interaction_effect: >-
+    Bids about 5-6 percent higher per kWh after selection correction; implied domestic modules about 14 percent
+    dearer and public cost about 69-88 m USD per GW of LCR capacity (modelled).
+  necessary_conditions: Domestic modules cost more than imports in a globally mature market.
+  timing: 2014-2017; requirement ended 2017.
+  context: India National Solar Mission central auctions.
+  evidence_quality: >-
+    moderate for the bid premium (causal quasi-experimental, source_checked); low for capability outcomes
+    (descriptive; f4 and f6 draft_extraction).
+  source_finding_ids: [probst2020shortterm-f1, probst2020shortterm-f2, probst2020shortterm-f3, probst2020shortterm-f4, probst2020shortterm-f5, probst2020shortterm-f6]
+  source_study_ids: [probst2020shortterm]
+- interaction_id: INT-007
+  intervention_a: production_tax_credit
+  intervention_b: capital_grant
+  interaction_type: substitution
+  evidence_basis: empirically_established
+  outcome_affected: electricity output per installed MW; public cost per MWh
+  description: >-
+    The 1603 cash grant and the per-MWh production tax credit were alternative ways to cover the same wind cost
+    gap. Plants that took the upfront grant produced about 10 percent less electricity than comparable credit
+    claimants, raising public cost per lifetime MWh. They are substitutes for the investment decision but not
+    equivalent for output. The published version's abstract adds that output subsidies are more cost-effective
+    over a large range of targets once entry is included (abstract only; the range where the ranking reverses
+    was not read).
+  interaction_effect: >-
+    Grant versus credit - about -3 capacity-factor points (fuzzy RD); public cost per lifetime MWh about +12
+    percent (modelled).
+  necessary_conditions: Capital and siting already fixed (local RD around January 2009 eligibility).
+  timing: Plants entering within 12 months of January 2009.
+  context: US wind, 2009 ARRA Section 1603.
+  evidence_quality: >-
+    moderate - causal quasi-experimental for output (source_checked); f6 abstract_reviewed; extensive-margin result
+    unverified.
+  source_finding_ids: [aldy2023investment-f1, aldy2023investment-f2, aldy2023investment-f3, aldy2023investment-f6]
+  source_study_ids: [aldy2023investment]
+- interaction_id: INT-008
+  intervention_a: accelerated_depreciation
+  intervention_b: capital_grant
+  interaction_type: substitution
+  evidence_basis: theoretical_hypothesis
+  outcome_affected: capital investment of firms without taxable income
+  description: >-
+    Firms with no current taxable income showed no detectable investment response to bonus depreciation, even
+    though deductions carry forward. This suggests a refundable or cash instrument (capital grant, direct pay)
+    would be needed to reach loss-making firms. The corpus contains no study testing that substitution.
+  interaction_effect: not estimated
+  necessary_conditions: Non-refundable tax incentive; a material share of target firms in tax-loss positions.
+  timing: Any.
+  context: US bonus depreciation 2001-2004 and 2008-2010.
+  evidence_quality: >-
+    low - the null for tax-loss firms is causal but draft_extraction; the substitution itself is untested.
+  source_finding_ids: [zwick2017tax-f3, zwick2017tax-f1]
+  source_study_ids: [zwick2017tax]
+- interaction_id: INT-009
+  intervention_a: carbon_pricing
+  intervention_b: applied_rd_grant
+  interaction_type: positive_complementarity
+  evidence_basis: theoretical_hypothesis
+  outcome_affected: direction of innovation; consumption-equivalent welfare
+  description: >-
+    In a directed-technical-change model, a carbon tax plus a clean research subsidy beats the tax alone, which
+    would need a much higher initial rate. The only empirical test in the corpus does not find the research-
+    subsidy half working: in autos, fuel prices are associated with clean patenting but public energy R&D budgets
+    show no association with clean patents (possibly measurement error from coarse country budgets). The
+    complementarity is a model result, with contrary associational evidence on one of its two legs.
+  interaction_effect: >-
+    Model only - tax-only policy lowers welfare by about 1-3 percent of consumption relative to tax plus subsidy
+    and needs an initial tax about 40 times the first-best level (one calibration).
+  necessary_conditions: Clean and dirty inputs strong substitutes (elasticity above a threshold not estimated).
+  timing: Early action; see SEQ-012.
+  context: Stylised two-sector model; global auto patents 1978-2005.
+  evidence_quality: >-
+    low - theory and calibration (source_checked) against associational evidence (source_checked) that does not
+    support the subsidy leg.
+  source_finding_ids: [acemoglu2012environment-f1, acemoglu2012environment-f3, aghion2016carbon-f1, aghion2016carbon-f3]
+  source_study_ids: [acemoglu2012environment, aghion2016carbon]
+- interaction_id: INT-010
+  intervention_a: output_subsidy
+  intervention_b: tariff
+  additional_interventions: [investment_tax_credit, concessional_loan]
+  interaction_type: negative_interaction
+  evidence_basis: theoretical_hypothesis
+  outcome_affected: firm total factor productivity
+  description: >-
+    Industrial policy and competition look like complements in Chinese firm data. Subsidies spread across many
+    firms in a sector are associated with higher TFP, and tariffs on initially competitive sectors are associated
+    with lower TFP. The hypothesis that tariffs remove the competitive discipline that makes subsidies productive
+    follows from these two associations and the authors' model. No finding estimates subsidies and tariffs
+    jointly.
+  interaction_effect: not estimated
+  necessary_conditions: Initially competitive sectors; local officials free to choose how widely to spread support.
+  timing: China 1998-2007, around WTO accession.
+  context: Chinese manufacturing firms.
+  evidence_quality: >-
+    low - associational (source_checked); tariff result not robust to the Olley-Pakes TFP measure; dispersion may
+    proxy for less captured local government.
+  source_finding_ids: [aghion2015industrial-f1, aghion2015industrial-f3, aghion2015industrial-f4, aghion2015industrial-f5]
+  source_study_ids: [aghion2015industrial]
+- interaction_id: INT-011
+  intervention_a: operating_cost_subsidy
+  intervention_b: tariff
+  interaction_type: positive_complementarity
+  evidence_basis: plausible_mechanism_with_evidence
+  outcome_affected: national welfare (share of GDP)
+  description: >-
+    In a quantitative trade model with estimated scale elasticities, industrial policy used alone while ignoring
+    terms-of-trade effects can lose welfare, and gains from optimal policy are sometimes below those from trade
+    policy alone; so the two instruments are complements for a benevolent, fully informed planner. This sits in
+    tension with INT-001 - the model's tariffs are unilateral and optimal with no retaliation, while the observed
+    2018 tariffs met retaliation and fell on inputs. The result does not license tariffs in general.
+  interaction_effect: >-
+    Not reported as an interaction term. Optimal policy gains about 1.08 percent of GDP on average (0.59 percent
+    for the US), about 4.06 percent with input-output linkages and capital.
+  necessary_conditions: Unilateral policy, no retaliation, full information, trade policy available.
+  timing: Static optimum.
+  context: Cross-country quantitative model, two-digit manufacturing.
+  evidence_quality: >-
+    moderate - structural (source_checked), but best-case assumptions; optimal sector ranking very sensitive to
+    elasticities (bartelme2025textbook-f4, draft).
+  source_finding_ids: [bartelme2025textbook-f5, bartelme2025textbook-f2, bartelme2025textbook-f3, bartelme2025textbook-f4]
+  source_study_ids: [bartelme2025textbook]
+- interaction_id: INT-012
+  intervention_a: loan_guarantee
+  intervention_b: long_term_offtake
+  interaction_type: necessary_prerequisite
+  evidence_basis: plausible_mechanism_with_evidence
+  outcome_affected: loan default (public financial exposure)
+  description: >-
+    In the DOE loan portfolio none of the defaulted projects had a long-term power purchase or offtake agreement,
+    and none of the 21 projects with one had defaulted. Offtake looks close to a prerequisite for low default, but
+    offtake presence coincides with technology type (generation versus manufacturing) and initial credit rating,
+    and there were only five defaults.
+  interaction_effect: Not estimated; 0 of 21 projects with offtake defaulted against 5 of 34 loans overall.
+  necessary_conditions: Construction and early-operation phase, where defaults clustered.
+  timing: Loans issued 2009-2014.
+  context: US DOE Loan Programs Office (1703, 1705, ATVM).
+  evidence_quality: >-
+    very_low - descriptive, small number of defaults, confounded; the key finding gao2015doe-f3 is
+    draft_extraction (unchecked).
+  source_finding_ids: [gao2015doe-f3, gao2015doe-f2]
+  source_study_ids: [gao2015doe]
+- interaction_id: INT-013
+  intervention_a: consumer_subsidy
+  intervention_b: charging_infrastructure
+  interaction_type: positive_complementarity
+  evidence_basis: plausible_mechanism_with_evidence
+  outcome_affected: EV adoption
+  description: >-
+    Purchase subsidies and charging stations are linked through two-sided network effects - more stations raise
+    EV demand and more EVs raise station investment, so each instrument's effect partly runs through the other.
+    Per dollar, the abstract reports a station subsidy could have been more than twice as effective as the
+    purchase credit at launch, which also makes them partial substitutes for a fixed budget.
+  interaction_effect: >-
+    Abstract only - about 40 percent of 2011-13 EV sales attributed to the federal credit, with feedback loops
+    explaining about 40 percent of that increase; equal-cost station subsidy more than twice as effective.
+  necessary_conditions: Launch phase with sparse charging; leverage likely falls as networks densify.
+  timing: Early market, 2011-2013.
+  context: 353 US metro areas.
+  evidence_quality: low - structural, but abstract_reviewed only; identification not verified.
+  source_finding_ids: [li2017market-f1, li2017market-f2, li2017market-f3]
+  source_study_ids: [li2017market]
+- interaction_id: INT-014
+  intervention_a: consumer_subsidy
+  intervention_b: mandate
+  additional_interventions: [performance_standard]
+  interaction_type: substitution
+  evidence_basis: theoretical_hypothesis
+  outcome_affected: EV adoption per public dollar
+  description: >-
+    California's income-targeted EV subsidies were passed through almost fully and raised sales, but the small
+    base means the subsidy bill to hit the 2025 target would be very large; the authors suggest mandates or
+    feebates as alternatives. The substitution is the authors' suggestion, not a tested comparison.
+  interaction_effect: not estimated
+  necessary_conditions: Low baseline adoption among targeted households.
+  timing: 2015-2018 pilots; projection to 2025.
+  context: California South Coast and San Joaquin Valley programmes.
+  evidence_quality: >-
+    low - pass-through and sales response causal (source_checked); cost projection and alternatives draft and
+    untested.
+  source_finding_ids: [muehlegger2022subsidizing-f1, muehlegger2022subsidizing-f2, muehlegger2022subsidizing-f3]
+  source_study_ids: [muehlegger2022subsidizing]
+- interaction_id: INT-015
+  intervention_a: place_based_incentive
+  intervention_b: regional_development_program
+  interaction_type: positive_complementarity
+  evidence_basis: unverified_assumption
+  outcome_affected: zone employment and resident wages
+  description: >-
+    Federal Empowerment Zones bundled wage credits with block grants of about 100 m USD. Designation raised zone
+    employment and resident wages; the authors note resident wage gains could exceed credit costs if the grants
+    were productive, but the two instruments are not separately identified. Any complementarity is assumed, not
+    shown - a clear case of simultaneous implementation that must not be read as complementarity.
+  interaction_effect: not identified
+  necessary_conditions: not established
+  timing: 1994 designation, 1990-2000 outcomes.
+  context: US first-round urban Empowerment Zones.
+  evidence_quality: >-
+    moderate for the bundle effect (causal quasi-experimental, f1 source_checked); none for the interaction.
+  source_finding_ids: [busso2013assessing-f1, busso2013assessing-f2, busso2013assessing-f4]
+  source_study_ids: [busso2013assessing]
+- interaction_id: INT-016
+  intervention_a: strategic_stockpile
+  intervention_b: supplier_diversification_support
+  interaction_type: positive_complementarity
+  evidence_basis: unverified_assumption
+  outcome_affected: material shortfall coverage
+  description: >-
+    The Defense Logistics Agency paired stockpiling with supplier qualification funding and recycling, but
+    officials described these as small, the stockpile kept holding about the same 50 materials while identified
+    shortfalls rose from 37 to 99, and funding was a small fraction of the estimated requirement. The audit gives
+    no evidence on whether the instruments complement each other.
+  interaction_effect: not estimated
+  necessary_conditions: not established
+  timing: FY2019-FY2023.
+  context: US National Defense Stockpile.
+  evidence_quality: very_low - descriptive audit; f2 and f3 draft_extraction.
+  source_finding_ids: [gao2024national-f1, gao2024national-f2, gao2024national-f4]
+  source_study_ids: [gao2024national]
+- interaction_id: INT-017
+  intervention_a: supplier_diversification_support
+  intervention_b: capital_grant
+  interaction_type: substitution
+  evidence_basis: theoretical_hypothesis
+  outcome_affected: expected consumer welfare under supply disruption risk
+  description: >-
+    In a model of a single critical input, a subsidy to diversifying across a home and a foreign supplier
+    achieves the constrained optimum and dominates reshoring subsidies (here proxied by capital_grant for
+    domestic capacity) under CES demand. In general two instruments are needed, one on each margin, and
+    reshoring can sometimes win. The ranking is parameter-dependent and uncalibrated; the model has no
+    stockpiles, coercion, learning or security value of domestic capacity.
+  interaction_effect: not estimated (analytical)
+  necessary_conditions: CES or sufficiently elastic demand; one critical input; home and foreign sources.
+  timing: One period.
+  context: Theory.
+  evidence_quality: low - theory only; f1 draft_extraction, f3 source_checked.
+  source_finding_ids: [grossman2023supply-f1, grossman2023supply-f3, grossman2023supply-f2]
+  source_study_ids: [grossman2023supply]
+- interaction_id: INT-018
+  intervention_a: export_control
+  intervention_b: supplier_diversification_support
+  interaction_type: dynamic_interaction
+  evidence_basis: plausible_mechanism_with_evidence
+  outcome_affected: target's disruption exposure; effectiveness of the restriction
+  description: >-
+    An export restriction triggers adjustment by the target that reduces its own future bite. Japan adjusted to
+    China's 2010 rare-earth embargo and avoided most of its cost (abstract only). Short-run substitution of
+    disrupted inputs is close to zero, so the restriction bites in months and fades over years. Which Japanese
+    government measures helped is not recorded in the corpus.
+  interaction_effect: not estimated
+  necessary_conditions: Downstream target with adjustment options; enough time.
+  timing: Months (little substitution) versus years (adjustment).
+  context: 2010 China rare-earth episode; 2011 Tohoku shock (for short-run substitution).
+  evidence_quality: >-
+    low - gholz2021market-f1 abstract_reviewed single case; boehm2019input-f2 structural but draft_extraction.
+  source_finding_ids: [gholz2021market-f1, boehm2019input-f2, boehm2019input-f1]
+  source_study_ids: [gholz2021market, boehm2019input]
+- interaction_id: INT-019
+  intervention_a: electricity_infrastructure
+  intervention_b: regional_development_program
+  additional_interventions: [logistics_transport_infrastructure]
+  interaction_type: shared_enabling_investment
+  evidence_basis: plausible_mechanism_with_evidence
+  outcome_affected: manufacturing employment and national manufacturing productivity
+  description: >-
+    The TVA's cheap power and transport investment raised manufacturing employment in TVA counties for decades,
+    and the structural decomposition attributes national productivity gains to the direct infrastructure channel
+    rather than agglomeration. Gains persisted only in manufacturing; agricultural gains reversed when transfers
+    ended. The design estimates the whole programme, so the enabling role of the power investment relative to
+    the other components is inferred.
+  interaction_effect: >-
+    Not an interaction estimate. National manufacturing productivity about +0.3 percent; present-value benefits
+    23.8-36.5 bn USD against 17.3 bn USD transfers (structural).
+  necessary_conditions: Conditions of the 1930s programme inception (authors' caveat); agglomerating sector.
+  timing: 1933 onward; persistence after 1958 transfers lapsed.
+  context: US Tennessee Valley.
+  evidence_quality: moderate - causal quasi-experimental plus structural, source_checked; one historical programme.
+  source_finding_ids: [kline2014local-f1, kline2014local-f2, kline2014local-f5]
+  source_study_ids: [kline2014local]
+- interaction_id: INT-020
+  intervention_a: industrial_park_sez
+  intervention_b: industrial_park_sez
+  interaction_type: negative_interaction
+  evidence_basis: plausible_mechanism_with_evidence
+  outcome_affected: foreign direct investment per capita; firm location
+  description: >-
+    Special economic zones divert investment from each other. A nearby zone is associated with less FDI per
+    capita in a municipality, a diversion smaller than the own-zone creation effect; later waves of zones produced
+    smaller benefits and larger location distortions (abstract only).
+  interaction_effect: Diversion coefficient reported in the thesis version; magnitude not carried into the corpus.
+  necessary_conditions: Zones offering rights unavailable elsewhere; proliferation.
+  timing: Later waves after the initial coastal zones.
+  context: China reform era.
+  evidence_quality: >-
+    low - quasi-experimental, but f6 is draft_extraction from the thesis version and f4 abstract_reviewed.
+  source_finding_ids: [wang2013economic-f6, wang2013economic-f4, wang2013economic-f1]
+  source_study_ids: [wang2013economic]
+- interaction_id: INT-021
+  intervention_a: mutual_recognition_standards
+  intervention_b: rules_of_origin
+  interaction_type: negative_interaction
+  evidence_basis: plausible_mechanism_with_evidence
+  outcome_affected: trade creation and diversion for non-members
+  description: >-
+    Mutual recognition agreements without restrictive rules of origin raised imports from members and third
+    countries; with restrictive rules of origin they raised intra-regional trade but reduced imports from excluded
+    countries. Restrictive origin rules turn an open standards club into a diverting one. The split is estimated,
+    but associationally and on few agreements.
+  interaction_effect: Sign reversal for third-country imports; magnitudes not carried into the corpus.
+  necessary_conditions: EU/EFTA context; lower-income outsiders most affected.
+  timing: Post-agreement.
+  context: EU harmonisation directives and MRAs.
+  evidence_quality: low - associational (source_checked); few MRAs; large coefficients.
+  source_finding_ids: [chen2008regionalism-f3, chen2008regionalism-f4, chen2008regionalism-f2]
+  source_study_ids: [chen2008regionalism]
+- interaction_id: INT-022
+  intervention_a: rules_of_origin
+  intervention_b: reciprocal_market_access
+  interaction_type: positive_complementarity
+  evidence_basis: plausible_mechanism_with_evidence
+  outcome_affected: sourcing of intermediates from non-members (regional sourcing objective only)
+  description: >-
+    NAFTA rules of origin on final goods diverted Mexican input sourcing away from non-members only where the
+    preference margin made compliance worth it; rules with zero preference margin had no effect, and diversion
+    grew with the margin. Complementary only for the regional-sourcing objective; the paper measures no cost,
+    welfare or productivity effects.
+  interaction_effect: >-
+    Average about 48 log points lower growth of restricted third-country inputs; above 100 log points at the
+    90th percentile of preference margins (combined coefficients, not all individually significant).
+  necessary_conditions: Positive preference margin on the downstream good; strict rule without value-added alternative.
+  timing: Post-1994.
+  context: NAFTA, Mexico.
+  evidence_quality: >-
+    moderate for the average effect (causal quasi-experimental, source_checked); low for the margin interaction
+    (f3 draft_extraction, imprecise).
+  source_finding_ids: [conconi2018final-f1, conconi2018final-f2, conconi2018final-f3]
+  source_study_ids: [conconi2018final]
+- interaction_id: INT-023
+  intervention_a: plurilateral_industrial_agreement
+  intervention_b: trade_liberalization
+  additional_interventions: [coordinated_trade_restrictions]
+  interaction_type: negative_interaction
+  evidence_basis: theoretical_hypothesis
+  outcome_affected: efficiency of the multilateral trading system; trade diversion
+  description: >-
+    Discriminatory club arrangements conflict with an efficient reciprocity-based multilateral system in theory;
+    free trade areas are incompatible with it and customs unions compatible only among natural partners. One
+    associational result (harmonisation diverts imports from outsiders) is consistent with one implication. The
+    theory ignores security motives for clubs, so it does not settle whether allied coordination is net harmful.
+  interaction_effect: not estimated
+  necessary_conditions: Many countries; terms-of-trade motive for tariffs.
+  timing: Not applicable.
+  context: Theory; EU harmonisation.
+  evidence_quality: low - theory (draft_extraction) plus associational evidence.
+  source_finding_ids: [bagwell1999economic-f3, bagwell1999economic-f4, chen2008regionalism-f2]
+  source_study_ids: [bagwell1999economic, chen2008regionalism]
+- interaction_id: INT-024
+  intervention_a: concessional_loan
+  intervention_b: conditional_operating_support
+  additional_interventions: [output_subsidy]
+  interaction_type: positive_complementarity
+  evidence_basis: theoretical_hypothesis
+  outcome_affected: productivity of supported activities; exit of high-cost entrants
+  description: >-
+    Promotion needs discipline. In theory, optimal policy encourages entry ex ante and prunes high-cost entrants
+    ex post; temporary protection is judged a poor tool because it rewards copycats. Historical characterisations
+    (Korea freezing credit to poor performers, Taiwan pruning textile entrants) are stylised and uncontrolled.
+    Juhasz-Lane-Rodrik call letting losers go the decisive capability. Counter-evidence on implementation - China's
+    performance-based shipbuilding White List favoured state-owned yards over the most efficient firms, and
+    Brazil's BNDES lending tracked political donations as well as past performance.
+  interaction_effect: not estimated
+  necessary_conditions: State capacity and political room to withdraw support; observable performance benchmarks.
+  timing: Promotion first, discipline later; see SEQ-008.
+  context: Theory; East Asia, Latin America; China shipbuilding; Brazil.
+  evidence_quality: >-
+    low - theory and synthesis (source_checked); historical evidence qualitative; counter-evidence structural
+    (barwick2025industrial-f5 draft) and associational.
+  source_finding_ids: [hausmann2003economic-f1, hausmann2003economic-f2, hausmann2003economic-f3, juhasz2024new-f2, barwick2025industrial-f5, lazzarini2015state-f4]
+  source_study_ids: [hausmann2003economic, juhasz2024new, barwick2025industrial, lazzarini2015state]
+- interaction_id: INT-025
+  intervention_a: applied_rd_grant
+  intervention_b: public_venture_capital
+  interaction_type: positive_complementarity
+  evidence_basis: unverified_assumption
+  outcome_affected: firm growth; follow-on private finance
+  description: >-
+    Early-stage R&D grants appear to work through follow-on private venture finance. SBIR awardees outgrew
+    matched firms only in zip codes with substantial VC activity (abstract only, associational), and a DOE Phase 1
+    award raised the probability of later VC by about 9-10 points at the cutoff (regression discontinuity). The
+    complement in the evidence is a private VC market, not a public instrument. Whether public venture capital
+    can stand in where private VC is absent is untested in the corpus; one abstract-only study reports SBIR crowding
+    out firm R&D roughly dollar for dollar, contradicting the RD crowding-in result.
+  interaction_effect: Not estimated for public VC. Phase 1 award at cutoff +9 to 10 percentage points probability of VC.
+  necessary_conditions: Active local private VC market; young firms and immature technologies.
+  timing: Grant before VC round.
+  context: US SBIR (1980s-1990s) and DOE SBIR (1983-2013).
+  evidence_quality: >-
+    low - RD evidence (source_checked) is for the private-VC channel only; lerner1999government and
+    wallsten2000effects are abstract_reviewed.
+  source_finding_ids: [lerner1999government-f2, howell2017financing-f1, wallsten2000effects-f1]
+  source_study_ids: [lerner1999government, howell2017financing, wallsten2000effects]

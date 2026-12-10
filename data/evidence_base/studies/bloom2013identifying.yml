@@ -1,0 +1,221 @@
+study:
+  study_id: bloom2013identifying
+  title: "Identifying Technology Spillovers and Product Market Rivalry"
+  authors: ["Bloom, Nicholas", "Schankerman, Mark", "Van Reenen, John"]
+  year: 2013
+  journal_or_publisher: "Econometrica"
+  doi: "10.3982/ECTA9466"
+  working_paper_id: ""
+  url: "https://researchonline.lse.ac.uk/id/eprint/46852"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 13060 (2007)", url: "https://doi.org/10.3386/w13060", relation: earlier_working_paper}
+    - {label: "CEP Discussion Paper 675 (revised December 2012)", url: "https://cep.lse.ac.uk/pubs/download/dp0675.pdf", relation: earlier_working_paper}
+    - {label: "LSE Research Online author accepted manuscript (version read)", url: "https://researchonline.lse.ac.uk/id/eprint/46852", relation: accepted_manuscript}
+  summary: "The paper separates two opposing effects of other firms' R&D on a firm: positive technology spillovers from firms working in similar technology fields and negative business stealing from firms competing in the same product markets. Using a 1981-2001 panel of US listed firms with patent-based technology closeness and segment-based product closeness, the authors find both effects but technology spillovers dominate. Federal and state R&D tax-price changes serve as instruments for R&D. From the estimates they compute that the gross marginal social return to R&D is well above the private return, implying under-investment. They also find that larger firms generate more spillovers than small firms because small firms work in technology niches, which cuts against size-targeted R&D subsidies on spillover grounds, though the sample says little about financing constraints of small firms."
+  research_designs: [observational_regression, instrumental_variables, structural_model]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [manufacturing_general, electronics, pharmaceuticals_vaccines]
+  study_period: "1981-2001"
+  funding_conflicts: "Not reviewed in the accepted manuscript sections read; academic authors, no conflicts identified."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://api.openalex.org/works?search=Identifying%20Technology%20Spillovers%20and%20Product%20Market%20Rivalry"
+    - "https://researchonline.lse.ac.uk/id/eprint/46852"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex and web search; read the LSE Research Online author accepted manuscript of the Econometrica article (introduction, Section 6.5, Table 9). Page numbers are PDF pages of that manuscript. Only text and Table 9 were read; Tables 3-7 were not read in detail."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Fixed-effects panel with tax-price IV for R&D; reflection problem addressed but not eliminated."}
+    identification_strategy: {rating: moderate, note: "Federal and state R&D tax-price changes are plausible instruments; baseline relies on fixed effects."}
+    measurement_quality: {rating: moderate, note: "Technology and product closeness proxied by patent classes and business segments."}
+    counterfactual_credibility: {rating: moderate, note: "Social and private returns derived from estimated equations plus oligopoly scaling assumptions."}
+    sample_coverage: {rating: moderate, note: "Large listed Compustat firms; very few small firms."}
+    statistical_uncertainty: {rating: moderate, note: "Coefficients reported with SEs; return calculations in Table 9 have no standard errors."}
+    robustness: {rating: moderate, note: "Mahalanobis distance and IV versions keep the social-private wedge, but its size varies widely."}
+    external_validity: {rating: moderate, note: "US listed firms 1981-2001; small-firm and start-up spillovers not covered."}
+    transparency_reproducibility: {rating: moderate, note: "Compustat and USPTO data; replication materials not checked."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Core evidence for the knowledge-spillover rationale for R&D subsidies and their targeting by firm size."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Firms choose their technology position."}
+    policy_endogeneity: {level: some_concerns, note: "State R&D credits could respond to local R&D conditions."}
+    reverse_causality: {level: some_concerns, note: "Spillover terms lagged and instrumented to address this."}
+    omitted_variables: {level: some_concerns, note: "Common technology-opportunity shocks (reflection problem) are the main threat."}
+    pre_trend_violation: {level: not_applicable, note: "Not a DiD design."}
+    anticipation_effects: {level: not_applicable, note: "No discrete policy event evaluated."}
+    treatment_heterogeneity: {level: some_concerns, note: "Returns differ strongly by firm size and sector."}
+    spillovers_to_controls: {level: not_applicable, note: "Spillovers are the estimand."}
+    survivorship_bias: {level: some_concerns, note: "Unbalanced panel of listed firms; exits not modelled."}
+    publication_bias: {level: unclear, note: "No assessment possible."}
+    model_dependence: {level: high, note: "Return calculations depend on symmetric/asymmetric firm assumptions, amplification and an oligopoly scaling parameter."}
+  us_applicability: {rating: moderate, note: "US firms, but large incumbents in 1981-2001; relevance to contemporary targeted clean-tech or start-up programs is indirect."}
+
+policy_cases:
+  - policy_case_id: bloom2013identifying-pc1
+    program: "US federal and state R&D tax credits (used as instruments and as the policy frame for the implied optimal R&D subsidy)"
+    instrument_ids: [rd_tax_incentive]
+    objective: "Raise private R&D toward the socially optimal level."
+    rationales: [knowledge_spillovers]
+    rationale_evidence: "Established within the model: estimated technology spillovers exceed business-stealing effects, so social returns exceed private returns."
+    barriers: [technical_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [manufacturing_general, electronics, pharmaceuticals_vaccines]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1981-2001"
+    policy_intensity: "Federal and state R&D tax-price variation; implied price elasticities -0.70 (federal) and -2.0 (state) per footnote 46"
+    eligibility: "R&D-performing firms"
+    conditionality: ""
+    design_features: [firm_size, technology_neutrality]
+    complementary_policies: ""
+    institutional_arrangements: "Federal R&D credit plus state-level credits"
+
+findings:
+  - finding_id: bloom2013identifying-f1
+    policy_case_id: bloom2013identifying-pc1
+    research_question: "Does R&D generate knowledge spillovers that justify public support?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "R&D by firms close in technology space raises a firm's productivity, patenting and market value, while R&D by product-market rivals lowers its market value; the technology spillover effect is much larger."
+    mechanism: "Knowledge diffusion among firms in overlapping technology fields, offset in part by business stealing among product-market rivals."
+    conditions: "Large US listed firms; spillovers present in computers, pharmaceuticals and telecommunications."
+    limitations: "Baseline estimates rely on fixed effects; instrumented versions are fewer; closeness measures are proxies."
+    design_features_tested: []
+    source_location: "Introduction, PDF p. 3; text discussing Table 5 production function results, PDF p. 22"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Introduction PDF p. 3 (technology and product-market spillovers both present, technology effects much larger) and Section 5.3 text on Table 5 (p. 22; positive significant technology spillover with fixed effects). Note: productivity result is fixed-effects; the tax-credit IV is used for the R&D equation and Table 7"
+  - finding_id: bloom2013identifying-f2
+    policy_case_id: bloom2013identifying-pc1
+    research_question: "How large is the gap between social and private returns to R&D?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: causal_structural
+    principal_result: "The gross marginal social return to R&D is roughly two to three times the private return in the baseline, implying R&D well below the social optimum; the wedge is smallest in the instrumented version."
+    mechanism: "Technology spillovers enter the social return but not the private return; business stealing inflates private relative to social returns."
+    conditions: "Assumes an oligopoly scaling parameter the authors argue is conservative; gross returns before depreciation."
+    limitations: "Model-based calculation without standard errors; magnitude varies across closeness metric and IV."
+    design_features_tested: []
+    source_location: "Section 6.5.2, PDF pp. 31-32; Table 9 row 1, PDF p. 74"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 6.5 pp. 31-32 (social returns two to three times private; IV row shows the smallest gap, social almost twice private) and Table 9 PDF p. 74"
+  - finding_id: bloom2013identifying-f3
+    policy_case_id: bloom2013identifying-pc1
+    research_question: "Should R&D subsidies be more generous for small firms?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: decrease
+    assessment: mechanism_only
+    causal_designation: causal_structural
+    principal_result: "Smaller firms generate lower marginal social returns than large firms because they operate in technology niches with fewer neighbours; on spillover grounds alone the authors say this suggests reconsidering the more generous R&D tax credits for small firms that are standard in many countries."
+    mechanism: "Spillovers scale with connectivity in technology space, which is higher for large firms."
+    conditions: "Spillover rationale only; authors note financing constraints may still justify support for young or small firms, which their sample cannot test."
+    limitations: "Compustat contains few small firms; the smallest quartile still has hundreds of employees."
+    design_features_tested: [{feature: firm_size, result: "Social-private wedge rises with firm size; authors suggest reconsidering small-firm preferences on spillover grounds."}]
+    source_location: "Section 6.5.2, PDF p. 33; Table 9 rows 4-7, PDF p. 74"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: Table 9 rows 4-7 and p. 33 text confirmed, but the authors only say the result 'suggests a reconsideration' of more generous small-firm credits; principal_result softened from 'argues against'"
+
+effect_estimates:
+  - estimate_id: bloom2013identifying-e1
+    finding_id: bloom2013identifying-f2
+    outcome_measure: "Gross marginal social return to a dollar of R&D"
+    treatment_measure: "Marginal increase in own R&D"
+    estimate: 55.0
+    unit: "percent"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Firms with non-zero R&D stocks"
+    estimation_method: "Simulation from preferred system of equations (Table 7) with Jaffe closeness, asymmetric firms and amplification"
+    specification: "Row 1, all firms, Jaffe measure, exogenous R&D"
+    time_horizon: "Gross annual return"
+    baseline: "Private return 20.7 percent (same row)"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Large US listed firms 1981-2001"
+    source_location: "Table 9, row 1, col. 3, PDF p. 74"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 9 row 1 col. 3, PDF p. 74 (55.0 percent; Jaffe, exogenous R&D)"
+  - estimate_id: bloom2013identifying-e2
+    finding_id: bloom2013identifying-f2
+    outcome_measure: "Gross marginal private return to a dollar of R&D"
+    treatment_measure: "Marginal increase in own R&D"
+    estimate: 20.7
+    unit: "percent"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Firms with non-zero R&D stocks"
+    estimation_method: "Simulation from preferred system of equations (Table 7)"
+    specification: "Row 1, all firms, Jaffe measure, exogenous R&D"
+    time_horizon: "Gross annual return"
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Large US listed firms 1981-2001"
+    source_location: "Table 9, row 1, col. 2, PDF p. 74"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 9 row 1 col. 2, PDF p. 74 (20.7 percent)"
+  - estimate_id: bloom2013identifying-e3
+    finding_id: bloom2013identifying-f3
+    outcome_measure: "Gross marginal social return to R&D, smallest size quartile"
+    treatment_measure: "Marginal increase in own R&D"
+    estimate: 47.3
+    unit: "percent"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Smallest size quartile (median about 370 employees)"
+    estimation_method: "Simulation from preferred system of equations (Table 7)"
+    specification: "Row 7, smallest size quartile, Jaffe measure"
+    time_horizon: "Gross annual return"
+    baseline: "Largest size quartile social return 67.1 percent (row 4)"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Smallest quartile of listed firms, not start-ups; row alignment re-checked against the PDF layout in the second pass"
+    source_location: "Table 9, row 7, col. 3, PDF p. 74"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: value confirmed at Table 9 row 7 col. 3, PDF p. 74 (smallest quartile 47.3 percent, median 370 employees; largest quartile 67.1); status held at draft because parent finding f3 was corrected"

@@ -1,0 +1,231 @@
+study:
+  study_id: garciamacia2025industrial
+  title: "Industrial Policies for Innovation: A Cost-Benefit Framework"
+  authors: ["Garcia-Macia, Daniel", "Sollaci, Alexandre"]
+  year: 2025
+  journal_or_publisher: "IMF Economic Review (published online 24 July 2025; Crossref lists vol. 74, no. 3, pp. 941-964)"
+  doi: "10.1057/s41308-025-00284-z"
+  working_paper_id: "IMF WP/24/176"
+  url: "https://www.imf.org/en/publications/wp/issues/2024/08/15/industrial-policies-for-innovation-a-cost-benefit-framework-553520"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "IMF Working Paper WP/24/176 (August 2024), DOI 10.5089/9798400288401.001 (version read)", url: "https://www.imf.org/en/publications/wp/issues/2024/08/15/industrial-policies-for-innovation-a-cost-benefit-framework-553520", relation: earlier_working_paper}
+  summary: "Builds a cost-benefit framework for sector-targeted innovation subsidies on an endogenous-growth model with a sectoral network of patent-citation knowledge spillovers (Liu and Ma), adding implementation frictions (random mistakes, political capture proxied by markups or lobbying) and alternative goals (green innovation). For the United States, frictionless optimal targeting beats equally sized sector-neutral support by just under 3% of consumption, and up to 6% with green goals. Gains turn into losses once the weight on political influence reaches about 0.3, and they shrink sharply in smaller or more open economies that rely on foreign knowledge. Comparing actual inventor allocation with the model optimum, existing policies point broadly the right way but are over-concentrated in most economies, including the US and China. The authors conclude that targeted innovation support pays only under restrictive conditions."
+  research_designs: [calibrated_model, theoretical]
+  primary_design: calibrated_model
+  pillars: [tools, institutions]
+  themes: [political_economy, interoperability]
+  countries: [USA, CHN, JPN, KOR, TWN, DEU, NLD]
+  technologies: [economy_wide, clean_energy_general, semiconductors]
+  study_period: "Calibration on patent citations and input-output data; policy snapshot 2023"
+  funding_conflicts: "IMF staff paper; views stated as the authors' own. No conflicts reported."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://api.crossref.org/works?query.bibliographic=Industrial+Policies+for+Innovation+A+Cost-Benefit+Framework", "https://api.openalex.org/works/doi:10.1057/s41308-025-00284-z", "https://www.imf.org/-/media/files/publications/wp/2024/english/wpiea2024176-print-pdf.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Crossref shows the IMF Economic Review publication (2025, closed access per OpenAlex). Read the open IMF WP/24/176 PDF (fetched via web tool): abstract, introduction, Section IV (results A-E), Table 2, Section V conclusions. Locations refer to the WP; published-version numbers may differ."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Simulation results are causal only within the calibrated model."}
+    identification_strategy: {rating: not_applicable, note: "Calibrated model; no identification of policy effects."}
+    measurement_quality: {rating: moderate, note: "Spillovers proxied by patent citations; political capture proxied by markups or lobbying shares; actual policy proxied by inventor allocation."}
+    counterfactual_credibility: {rating: low, note: "Counterfactual is sector-neutral support in the model; green-goal weights are set by assumption."}
+    sample_coverage: {rating: moderate, note: "Seven technologically advanced economies."}
+    statistical_uncertainty: {rating: low, note: "No uncertainty bands on welfare effects."}
+    robustness: {rating: moderate, note: "Two capture proxies, random mistakes, alternative green calibrations."}
+    external_validity: {rating: moderate, note: "Long-run allocation of innovation inputs only; abstracts from strategic interaction and non-R&D instruments."}
+    transparency_reproducibility: {rating: moderate, note: "Model and calibration documented; code availability not checked."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; institutional IMF view of caution toward industrial policy is a context to note."}
+    neis_relevance: {rating: high, note: "Directly quantifies when sector targeting beats neutral support and how capacity and capture flip the sign."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No treated sample."}
+    policy_endogeneity: {level: some_concerns, note: "Observed inventor concentration attributed to policy may reflect sector patentability (authors' caveat)."}
+    reverse_causality: {level: not_applicable, note: "Model-based."}
+    omitted_variables: {level: some_concerns, note: "Ignores security, resilience and production-side objectives."}
+    pre_trend_violation: {level: not_applicable, note: "No DiD."}
+    anticipation_effects: {level: not_applicable, note: "Steady-state model."}
+    treatment_heterogeneity: {level: some_concerns, note: "Gains vary sharply by economy and by green-spillover correlation."}
+    spillovers_to_controls: {level: some_concerns, note: "Welfare is economy-bound; cross-border spillovers modelled only through citation shares."}
+    survivorship_bias: {level: not_applicable, note: "Model-based."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: high, note: "All headline numbers are calibrated-simulation outputs."}
+  us_applicability: {rating: high, note: "US is the central calibration; directly relevant to CHIPS/IRA-style innovation targeting, though it omits security goals."}
+
+policy_cases:
+  - policy_case_id: garciamacia2025industrial-pc1
+    program: "Sector-targeted fiscal support for innovation (stylised; contemporary CHIPS Act, IRA, EU Green Deal Industrial Plan, K-Chips Act, Chinese policies)"
+    instrument_ids: [applied_rd_grant, rd_tax_incentive, horizontal_policy_reference]
+    objective: "Raise economy-wide innovation and welfare by reallocating research effort across sectors"
+    rationales: [knowledge_spillovers, environmental_externalities]
+    rationale_evidence: "Cross-sector knowledge spillovers are measured from patent citations; green externality entered by assumption."
+    barriers: [technical_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [economy_wide, clean_energy_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Long-run steady state; policy snapshot 2023"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [targeting_precision, technology_neutrality]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: garciamacia2025industrial-f1
+    policy_case_id: garciamacia2025industrial-pc1
+    research_question: "Can sector-targeted innovation support beat sector-neutral support when implemented perfectly?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "Without implementation frictions, targeting support to sectors with larger knowledge spillovers raises US welfare by just under 3% in consumption-equivalent terms relative to an equal amount of sector-neutral support."
+    mechanism: "Aligning research effort with the spillovers each sector generates raises economy-wide productivity growth."
+    conditions: "Large economy with high domestic citation share (about 70% for the US); no misallocation."
+    limitations: "Upper bound; assumes perfect information and no capture; long-run allocation only."
+    design_features_tested: [{feature: technology_neutrality, result: "Neutral support dominated only under frictionless targeting."}]
+    source_location: "Section IV.A, p. 17, Figure 5 (WP)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section IV.A p. 17 and Figure 5 (just under 3 percent CE vs sector-neutral support)"
+  - finding_id: garciamacia2025industrial-f2
+    policy_case_id: garciamacia2025industrial-pc1
+    research_question: "How do political capture and implementation mistakes change the net benefit of targeting?"
+    pillar: institutions
+    outcome_id: social_return
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "As the weight on political influence in allocating support rises, welfare gains shrink and turn into losses at a weight of about 0.3; random allocation mistakes likewise erode gains, so sector-neutral support becomes preferable under modest frictions."
+    mechanism: "Misallocation toward high-markup or high-lobbying sectors rather than high-spillover sectors."
+    conditions: "US calibration; capture proxied by markups or lobbying shares; a weight of 0.5 corresponds to 10% of the US-emerging market misallocation gap."
+    limitations: "Capture weight is a modelling device, not an estimate of actual US capture."
+    design_features_tested: [{feature: targeting_precision, result: "Small degrees of capture or error reverse the gains from targeting."}]
+    source_location: "Section IV.A, pp. 17-18, Figure 5 and footnote 8 (WP)"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at pp. 17-18, Figure 5 and footnote 8 (losses at weight ~0.3; mistakes 'just as harmful' as capture)"
+  - finding_id: garciamacia2025industrial-f3
+    policy_case_id: garciamacia2025industrial-pc1
+    research_question: "Do smaller or more open economies gain as much from innovation targeting?"
+    pillar: institutions
+    outcome_id: social_return
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Potential gains are largest for the United States, followed by Korea and Japan, and much smaller for economies whose knowledge spillovers come mostly from abroad; the authors suggest smaller economies can coordinate policies across borders (e.g. Horizon Europe) to internalise shared spillovers."
+    mechanism: "Domestic policy cannot influence foreign knowledge flows; welfare is economy-bound."
+    conditions: "Share of domestic patent citations ranges from about 70% (US) to about 10% in many European economies."
+    limitations: "Coordination benefit asserted, not modelled; strategic interaction between economies is excluded."
+    design_features_tested: []
+    source_location: "Section IV.B, pp. 19-20, Figures 3 and 6 (WP)"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section IV.B p. 20 (US ~70% domestic citations, then Korea and Japan; Horizon Europe example)"
+  - finding_id: garciamacia2025industrial-f4
+    policy_case_id: garciamacia2025industrial-pc1
+    research_question: "Does adding a green-innovation goal strengthen the case for targeting?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "Adding green innovation to the objective raises potential gains to up to 6% absent frictions, but this depends on green-intensive sectors also having strong knowledge spillovers; with a sufficiently negative correlation, green goals could reduce welfare."
+    mechanism: "Well-measured externality (emissions) adds a second justified reason to reallocate research."
+    conditions: "Green goal calibrated to add 1-2 percentage points of welfare gain; no frictions."
+    limitations: "Green weights assumed rather than estimated."
+    design_features_tested: []
+    source_location: "Section IV.C, p. 21, Figure 7 (WP)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section IV.C p. 21 (up to 6 percent; negative correlation could lower welfare)"
+  - finding_id: garciamacia2025industrial-f5
+    policy_case_id: garciamacia2025industrial-pc1
+    research_question: "Are existing industrial policies for innovation well calibrated?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Existing allocations point broadly toward the right sectors but are too concentrated: optimal sectoral concentration of inventors is about half the observed level in the US and China, and China has the lowest correlation between observed and optimal allocation; Germany and the Netherlands are at or below the optimum."
+    mechanism: "Over-targeting a few chosen sectors relative to their spillovers."
+    conditions: "Inventor allocation by 3-digit IPC sector as a proxy for policy outcome."
+    limitations: "Some excess concentration may reflect differences in sector patentability rather than policy (authors' caveat)."
+    design_features_tested: [{feature: targeting_precision, result: "Observed support over-concentrated relative to model optimum in US and China."}]
+    source_location: "Section IV.E, pp. 25-26, Table 2 (WP)"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section IV.E p. 25 and Table 2 p. 26 (US/China HHI ratio 0.50; China lowest correlation 0.31; DEU 1.07, NLD 1.03)"
+
+effect_estimates:
+  - estimate_id: garciamacia2025industrial-e1
+    finding_id: garciamacia2025industrial-f5
+    outcome_measure: "Ratio of HHI of inventor allocation under optimal policy to observed HHI (3-digit IPC sectors)"
+    treatment_measure: "Model-optimal vs current industrial policy"
+    estimate: 0.50
+    unit: "ratio (optimal HHI / observed HHI); observed 528, optimal 264"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Calibrated endogenous-growth model with knowledge-spillover network"
+    specification: "Table 2, United States row"
+    time_horizon: "Long-run steady state"
+    baseline: "Observed inventor distribution"
+    geography: USA
+    technology: economy_wide
+    transferability: "Direct for US; depends on patent-based proxies."
+    source_location: "Table 2, United States row, p. 26 (WP)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 2 p. 26: United States observed HHI 528, optimal 264, ratio 0.50"
+  - estimate_id: garciamacia2025industrial-e2
+    finding_id: garciamacia2025industrial-f5
+    outcome_measure: "Correlation between optimal and observed inventor allocation across sectors"
+    treatment_measure: "Model-optimal vs current industrial policy"
+    estimate: 0.31
+    unit: "correlation coefficient"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Calibrated endogenous-growth model"
+    specification: "Table 2, China row (US value 0.56)"
+    time_horizon: "Long-run steady state"
+    baseline: ""
+    geography: CHN
+    technology: economy_wide
+    transferability: ""
+    source_location: "Table 2, China row, Correlation column, p. 26 (WP)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 2 p. 26: China correlation 0.31 (US 0.56)"

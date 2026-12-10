@@ -1,0 +1,204 @@
+# NEIS claim registry (section 24). Confidence, qualifications and revised formulations are AI-provisional
+# (review 2026-12-09 against a 57-study purposive seed corpus); not researcher-verified. See
+# docs/evidence_base/NEIS_CLAIM_ASSESSMENT.md. Finding ids in brackets point to the findings table.
+claim_registry:
+- claim_id: C01
+  statement: Strategic importance establishes a rationale for assessing intervention.
+  pillar: sectors
+  product: Yards & Fences; AIB decision framework
+  confidence: low
+  qualifications: 'The corpus supports specific market-failure rationales, not ''strategic importance'' as such: knowledge spillovers with social returns two to three times private returns [bloom2013identifying-f2], directed-innovation externalities (theory) [acemoglu2012environment-f1], and short-run disruption from concentrated input sources, where substitution elasticities are near zero [boehm2019input-f1, boehm2019input-f2]. The same studies limit the inference: the aggregate effect of a very large source shock was small and short-lived [boehm2019input-f3]; market adjustment blunted the 2010 rare earth embargo (abstract-only) [gholz2021market-f1]; renationalisation gives no average resilience gain (modelled) [bonadio2021global-f1]; private resilience investment can be excessive (theory) [grossman2023supply-f2]. Size or salience is the wrong targeting screen; network position matters [liu2019industrial-f1]. A rationale is not a net benefit once capture and information limits enter [garciamacia2025industrial-f2,
+    pack2006case-f3, juhasz2024new-f2].'
+  boundary_conditions: Disruption rationales are supported for short-run shocks to specific inputs with few substitutes [boehm2019input-f2]; not for sustained embargoes or for whole sectors. Spillover rationales are supported for R&D, measured among large US listed firms [bloom2013identifying-f2].
+  evidence_gaps: No study tests whether a strategic-importance screen (as used in Yards & Fences) selects cases with larger market failures or better policy returns. No causal evidence on sustained embargo costs; the rare earth case is abstract-only. Security externalities (defence, coercion) are not quantified anywhere in the corpus.
+  revised_formulation: A specific, named failure (unpriced spillover, concentrated input exposure with low short-run substitutability, coordination failure, or security externality) establishes a reason to assess intervention. Strategic importance on its own does not; the assessment must then test additionality, cost and implementation risk.
+  methodology_implications: Yards & Fences and the AIB decision framework should record which failure a 'strategic' label rests on and test market structure (substitutes, inventories, alternative suppliers) before treating concentration as vulnerability. Upstream network position [liu2019industrial-f1] is a better targeting screen than size. Keep 'rationale' separate from 'recommend intervention' in all products.
+  research_priorities: Extract Carvalho et al. (2021) and Barrot-Sauvagnat (2016) on input specificity and shock propagation, Caselli et al. (2020) on diversification through trade, and Mancheri et al. (2019) on the rare earth case (all outside corpus, not extracted; citation leads). Read Gholz-Hughes (2021) in full.
+  last_review_date: '2026-12-09'
+  review_status: ai_provisional
+  history: '2026-12-09 ai_synthesis: links audited and claim assessed against the 57-study seed corpus; AI-provisional, not researcher-verified.'
+- claim_id: C02
+  statement: Domestic manufacturing can generate innovation and learning spillovers.
+  pillar: sectors
+  product: Opportunity Index; AIB Explorer
+  confidence: low
+  qualifications: 'Spillovers of some kind are found, but their type, direction and location vary. Causal: incumbent plants near large new plants gained TFP [greenstone2010identifying-f1], but per-case effects are negative in about 40 percent of openings [greenstone2010identifying-f4]; Korean HCI raised output and lowered prices for downstream users [lane2025manufacturing-f5] but not upstream suppliers [lane2025manufacturing-f6], while an abstract-only firm study finds upstream gains [choi2025longterm-f2]. Several ''supporting'' findings are pecuniary or network gains, not knowledge spillovers [liu2019industrial-f2]. Learning-by-doing in batteries is mostly within-firm (7.5 percent per doubling; rival learning about 4 percent of own) [barwick2025drive-f1, barwick2025drive-f2]. Against: no learning-by-doing in Chinese shipbuilding [barwick2025industrial-f6]; no TFP gain from subsidised UK manufacturing expansion [criscuolo2019causal-f4]; negative learning in French nuclear (descriptive) [grubler2010costs-f2];
+    routine learning explains about 7 percent of PV cost decline (modelled) [kavlak2018evaluating-f2]. Spillovers often cross borders [gerarden2023demanding-f3, coe1995international-f2] and agglomeration gains offset nationally [kline2014local-f4].'
+  boundary_conditions: Stronger where plants share workers and technology with neighbours [greenstone2010identifying-f2], downstream of targeted intermediates [lane2025manufacturing-f5], and early on steep learning curves [barwick2025drive-f1]. Weak or absent in mature segments [barwick2025industrial-f6] and lumpy, design-unstable technologies [grubler2010costs-f2].
+  evidence_gaps: No causal estimate of knowledge spillovers from domestic cleantech manufacturing in an advanced economy. No study separates local from national net spillovers for cleantech. Aggregate learning curves (20-33 percent [helveston2022quantifying-f4]) are not firm-level learning and bundle scale, R&D and input prices.
+  revised_formulation: Some manufacturing activity generates local productivity spillovers and downstream price benefits, but the effect is uneven, often negative for a given project, frequently captured abroad, and absent in mature segments. Spillovers must be shown for the specific technology and stage, not assumed from manufacturing presence.
+  methodology_implications: The Opportunity Index and AIB Explorer should not score domestic manufacturing presence as a proxy for spillovers. Learning-curve parameters should use firm-level estimates where available (Barwick et al. 7.5 percent per doubling for batteries) rather than aggregate industry curves, and should state where the learning accrues. Distinguish forward-linkage (downstream user) benefits from knowledge spillovers.
+  research_priorities: Extract Kim-Lee-Shin (2021) on HCI plant-level effects and Hanlon (2019) on persistence in shipbuilding (outside corpus, not extracted; citation leads). Seek firm-level learning and spillover estimates for solar, wind and electrolysers in OECD producers. Resolve the Lane versus Choi upstream conflict by reading Choi and Levchenko in full.
+  last_review_date: '2026-12-09'
+  review_status: ai_provisional
+  history: '2026-12-09 ai_synthesis: links audited and claim assessed against the 57-study seed corpus; AI-provisional, not researcher-verified.'
+- claim_id: C03
+  statement: Industrial policy can create new comparative advantages.
+  pillar: sectors
+  product: Yards & Fences (Catch Up, Accelerate)
+  confidence: low
+  qualifications: 'Two credible causal historical studies show industrial policy can shift comparative advantage in follower economies: Korea''s HCI drive raised targeted-sector RCA, exports and labour productivity [lane2025manufacturing-f2, lane2025manufacturing-f3], and Napoleonic-era protection left persistent mechanised spinning in France [juhasz2018temporary-f2]; Choi and Levchenko (abstract-only) report 30 years of faster growth for subsidised firms [choi2025longterm-f1]. Against or limiting: the French regional advantage faded after 1896 [juhasz2018temporary-f4]; China''s shipbuilding share gain was bought at low returns and mostly by business stealing [barwick2025industrial-f3, barwick2025industrial-f2]; India''s LCR did not close the cost gap or create exports (descriptive, short window) [probst2020shortterm-f5]; steel policies worsened downstream exports in developing countries (review citing outside study) [juhasz2024new-f6]. Older survey evidence of no TFP gain in Japan and Korea [pack2006case-f1]
+    conflicts with Lane, but correlational designs cannot settle the question [juhasz2024new-f3]. Gains are modest even under best-case assumptions (about 0.6 percent of GDP for the US) [bartelme2025textbook-f2].'
+  boundary_conditions: Follower economies adopting known technologies, with prerequisites already present [juhasz2018temporary-f1], growing global demand, and support that ended [lane2025manufacturing-f2]. Not shown for frontier technologies or advanced economies; persistence can be era-bound [juhasz2018temporary-f4].
+  evidence_gaps: No causal evidence on creating new comparative advantage in an advanced economy or a cleantech product. No welfare evaluation of the successful episodes; reduced-form designs cannot assess efficiency [juhasz2024new-f1]. Share gains and efficiency-based advantage are rarely distinguished.
+  revised_formulation: In follower economies with the prerequisites in place, time-limited industrial policy has shifted comparative advantage in targeted sectors, with gains that can persist after support ends. Whether this transfers to advanced economies and cleantech is untested, and market share bought with subsidy is not comparative advantage.
+  methodology_implications: Yards & Fences 'Catch Up' and 'Accelerate' should require evidence of prerequisites (skills, inputs, demand) and should track productivity and unit cost, not only market share or RCA, as success measures. A share gain with falling returns (shipbuilding) should be scored as a warning, not a success.
+  research_priorities: Extract Irwin (2000) on US tariffs and infant industries, Kalouptsidi (2018) on Chinese shipbuilding subsidies, Beason-Weinstein (1996) and Lee (1996) on Japan and Korea, and Lashkaripour-Lugovskyy (2023) on scale economies (all outside corpus, not extracted; citation leads). Read Choi and Levchenko and Rotunno-Ruta (2024) in full.
+  last_review_date: '2026-12-09'
+  review_status: ai_provisional
+  history: '2026-12-09 ai_synthesis: links audited and claim assessed against the 57-study seed corpus; AI-provisional, not researcher-verified.'
+- claim_id: C04
+  statement: Narrowly targeted security interventions outperform broad self-sufficiency.
+  pillar: sectors
+  product: Yards & Fences (small yards, high fences)
+  confidence: very_low
+  qualifications: 'No study in the corpus compares narrowly targeted security interventions with broad self-sufficiency. The supporting links establish only that broad measures are costly: 2018 tariffs passed fully to US buyers [fajgelbaum2020return-f4], input tariffs and retaliation cut employment [flaaen2026disentangling-f2, flaaen2026disentangling-f3], and national PV supply chains or full renationalisation would raise prices or lower consumption (modelled) [helveston2022quantifying-f1, bonadio2021global-f5]. Narrow measures do not perform well either: single-sector renationalisation gives negligible resilience gains (modelled) [bonadio2021global-f3]; product-specific solar duties gave negligible producer gains [wang2026incidence-f2]; a sector whitelist lowered global welfare [barwick2025drive-f5]; the stockpile could not release material [gao2024national-f3]. Theory favours diversification over reshoring under CES demand [grossman2023supply-f1] but not in general [grossman2023supply-f3].'
+  boundary_conditions: Cost evidence on broad measures is short-run (2018-2019 tariffs) or modelled. Nothing in the corpus tests export controls, investment screening or narrow security fences.
+  evidence_gaps: The comparative claim is untested. No evaluation of export controls, outbound investment screening, targeted stockpiles or narrowly scoped domestic-content rules against a broad alternative. No measure of security benefit in any study.
+  revised_formulation: Broad self-sufficiency is costly in the cases studied (mostly short-run or modelled). Whether narrowly targeted security measures do better is untested; narrow measures can also fail, and their value depends on execution and on the specific exposure.
+  methodology_implications: '''Small yards, high fences'' should be presented as a design hypothesis, not an evidence-based finding. Yards & Fences fence recommendations should carry an explicit cost estimate and an execution-capacity check, and the trade-fence work should evaluate its own narrow measures ex post.'
+  research_priorities: Find or commission evaluations of export controls and targeted security measures (none in corpus). Extract Mancheri et al. (2019) on rare earth policy and Amiti-Redding-Weinstein (2019) on 2018 tariffs (outside corpus, not extracted; citation leads).
+  last_review_date: '2026-12-09'
+  review_status: ai_provisional
+  history: '2026-12-09 ai_synthesis: links audited and claim assessed against the 57-study seed corpus; AI-provisional, not researcher-verified.'
+- claim_id: C05
+  statement: Industrial policy instruments should match underlying investment barriers.
+  pillar: tools
+  product: NEIS policy framework; IPS binding-constraint fit
+  confidence: moderate
+  qualifications: 'Several causal studies show instrument effects concentrate where the targeted constraint binds: R&D grants raised VC and patents mainly for young firms and immature technologies [howell2017financing-f1], while later, larger grants did nothing [howell2017financing-f5]; bonus depreciation worked for small, cash-constrained and taxable firms but not for firms without tax liability [zwick2017tax-f2, zwick2017tax-f3]; capital grants moved employment only in small firms [criscuolo2019causal-f2, draft]. Structural: entry subsidies that did not address the scale problem were wasteful [barwick2025industrial-f4]. This is ex-post heterogeneity, not a test of ex-ante barrier diagnosis. Contradiction on additionality: SBIR grants crowded out firm R&D roughly one for one in one abstract-only study [wallsten2000effects-f1], while the DOE RD found no crowding out of VC [howell2017financing-f1]; outcomes and estimands differ. Instrument choice also changes output for the same barrier [aldy2023investment-f1].'
+  boundary_conditions: Evidence is for finance and tax constraints on firms in the US and UK, and for capacity subsidies in one Chinese industry. Not tested for demand, coordination, permitting or skills constraints.
+  evidence_gaps: No study tests whether diagnosing barriers ex ante, as the IPS binding-constraint fit matrix does, improves outcomes. Fit scores in fit_instrument_constraint.csv are handbook judgements, not estimates. Little evidence on non-financial barriers.
+  revised_formulation: Instrument effects are larger where the constraint the instrument relaxes actually binds for the recipient, and small where it does not (large, unconstrained, or non-taxable firms). Matching instruments to diagnosed barriers is a reasonable design principle; its ex-ante application has not been evaluated.
+  methodology_implications: The IPS binding-constraint fit matrix should cite these studies where fit is rated high for finance and tax instruments, and should mark other cells as judgement. IPS should add a recipient-constraint test (firm size, cash, tax position) for grant and tax instruments, since additionality depends on it.
+  research_priorities: Extract Lach (2002) and David-Hall-Toole (2000) on R&D additionality, Yagan (2015) on dividend tax and investment, and Ottaviano-Sousa (2014) on public credit (outside corpus, not extracted; citation leads). Read Wallsten (2000) in full to resolve the SBIR conflict.
+  last_review_date: '2026-12-09'
+  review_status: ai_provisional
+  history: '2026-12-09 ai_synthesis: links audited and claim assessed against the 57-study seed corpus; AI-provisional, not researcher-verified.'
+- claim_id: C06
+  statement: Policy effectiveness varies with technological and commercial maturity.
+  pillar: tools
+  product: IPS maturity fit; GABRIEL playbook
+  confidence: low
+  qualifications: 'Within-study variation supports the claim: a localisation rule that paid off on the steep part of the battery learning curve would have lost money five years later [barwick2025drive-f6]; grant effects concentrate in immature technologies [howell2017financing-f1]; mature shipbuilding segments show no learning [barwick2025industrial-f6]; charging support had high leverage at launch (abstract-only) [li2017market-f3]; cost drivers shift from R&D to scale as PV matures (modelled) [kavlak2018evaluating-f3]. Howell''s Phase 2 result varies by firm stage, not technology maturity [howell2017financing-f5]. Substitutability, not maturity, decides whether temporary support works in theory [acemoglu2012environment-f2].'
+  boundary_conditions: Shown for batteries, ships, early-stage energy firms and PV. Maturity effects run through learning-curve slope and information problems.
+  evidence_gaps: No study compares the same instrument across technologies at different maturity. The GABRIEL playbook's best-fit tools by stage and the IPS fit_instrument_maturity scores are untested.
+  revised_formulation: 'The returns to some instruments change as a technology moves along its learning curve: learning-based and early-stage finance rationales weaken with maturity. Stage-specific instrument prescriptions remain judgement.'
+  methodology_implications: IPS maturity fit and the GABRIEL stage table should be labelled as untested design guidance. Where NEIS uses learning-based arguments (Catch Up, Accelerate), it should check the learning-curve slope at the current stage; a rule good on the steep part can be loss-making on the flat part [barwick2025drive-f6].
+  research_priorities: Extract Nemet (2006, 2009), Peters et al. (2012) and Hoppmann et al. (2013) on demand-pull versus technology-push by stage (outside corpus, not extracted; citation leads).
+  last_review_date: '2026-12-09'
+  review_status: ai_provisional
+  history: '2026-12-09 ai_synthesis: links audited and claim assessed against the 57-study seed corpus; AI-provisional, not researcher-verified.'
+- claim_id: C07
+  statement: Complementary policy packages can outperform isolated interventions.
+  pillar: tools
+  product: NEIS policy framework; sectoral compacts
+  confidence: very_low
+  qualifications: 'The only support is theoretical and modelled: a carbon tax plus a clean research subsidy beats the tax alone [acemoglu2012environment-f3]. The only empirical evaluation of a real package contradicts the claim: in Chinese shipbuilding, combining entry, production and investment subsidies lowered the return because distortions are convex [barwick2025industrial-f4]. Other ''package'' findings are complements with markets or endowments, not with policies: subsidies with steep learning [barwick2025drive-f3], grants with venture capital ecosystems (abstract-only) [lerner1999government-f2], protection with existing prerequisites [juhasz2018temporary-f1], loans with offtake contracts [gao2015doe-f3]. Bundled programmes cannot separate their components [busso2013assessing-f1, wang2013economic-f1].'
+  boundary_conditions: Barwick et al.'s contradiction applies to subsidies stacked on overlapping margins (entry, capacity, output) in one industry. Packages addressing different barriers are not tested.
+  evidence_gaps: No empirical study isolates the effect of combining instruments that address distinct barriers. No evaluation of a sectoral compact or package in an advanced economy.
+  revised_formulation: Stacking subsidies on overlapping margins can make a package worse than its best single instrument. Packages that pair instruments addressing different binding constraints may outperform, as theory suggests, but this is untested empirically.
+  methodology_implications: NEIS policy framework and sectoral compacts should not assert that packages outperform. Packages should be built from instruments that address distinct constraints, with an explicit check for overlapping subsidies on the same margin. The policy_interactions table should record Barwick et al. as a negative interaction.
+  research_priorities: Search for evaluations of combined push-pull programmes and for structural models with several instruments (none in corpus). Peters et al. (2012) and Hoppmann et al. (2013) are leads (outside corpus, not extracted).
+  last_review_date: '2026-12-09'
+  review_status: ai_provisional
+  history: '2026-12-09 ai_synthesis: links audited and claim assessed against the 57-study seed corpus; AI-provisional, not researcher-verified.'
+- claim_id: C08
+  statement: Trade restrictions should be coordinated with capacity development.
+  pillar: tools
+  product: Trade fence work; IPS sequencing rules
+  confidence: low
+  qualifications: 'Evidence shows trade restriction without capacity development is costly in the short run: 2018 tariffs did not raise US manufacturing output and cut employment through input costs [flaaen2026disentangling-f4, flaaen2026disentangling-f2]; solar duties cut deployment with negligible gains to US makers (static model that assumes no capacity response) [wang2026incidence-f1, wang2026incidence-f2]. But no study compares coordinated with uncoordinated restriction. Pairing restriction with a domestic market did not remove the cost penalty of India''s LCR within three years [probst2020shortterm-f1, probst2020shortterm-f6]. Napoleonic-era protection built capacity with no separate capacity programme, because prerequisites already existed [juhasz2018temporary-f1]. Theory doubts protection as a tool [hausmann2003economic-f2]; industrial policy without trade policy can lose welfare through terms of trade [bartelme2025textbook-f5].'
+  boundary_conditions: Cost evidence is short-run (to 2019) and US-focused, or from a short Indian window. Historical success depended on prerequisites.
+  evidence_gaps: The coordination counterfactual is untested. IPS sequencing rules demand_before_protection and learning_before_protection have no direct test in the corpus.
+  revised_formulation: Trade restrictions imposed without domestic capacity or demand have raised costs without raising output in the cases studied. Whether coordinating them with capacity development produces better results is plausible but untested; prerequisites (skills, inputs, demand) appear to matter more than the restriction.
+  methodology_implications: IPS sequencing rules (demand_before_protection, learning_before_protection) should be labelled as handbook rules without direct empirical test. Trade-fence work should estimate downstream input-cost exposure before recommending restrictions [flaaen2026disentangling-f2].
+  research_priorities: Extract Flaaen-Hortacsu-Tintelnot (2020), Handley-Kamal-Monarch (2020) and Head-Mayer-Melitz (2024) (outside corpus, not extracted; citation leads). Seek long-run evaluations of 2018 tariffs and of IRA-era tariff-plus-subsidy combinations.
+  last_review_date: '2026-12-09'
+  review_status: ai_provisional
+  history: '2026-12-09 ai_synthesis: links audited and claim assessed against the 57-study seed corpus; AI-provisional, not researcher-verified.'
+- claim_id: C09
+  statement: Deployment support can create industrial capabilities.
+  pillar: tools
+  product: AIB deployment case; US memo
+  confidence: low
+  qualifications: 'Deployment subsidies induced manufacturer innovation and cost reduction, but mostly outside the subsidising country: German solar subsidies induced efficiency investment by (largely foreign) manufacturers [gerarden2023demanding-f2, gerarden2023demanding-f3], and about 28 percent of US EV subsidy gains went to Japanese and Korean battery suppliers [barwick2025drive-f4]. Firm innovation explains only 3-32 percent of panel cost decline [gerarden2023demanding-f5]. France''s state-led nuclear build created a domestic industry (descriptive) [grubler2010costs-f1] but with rising unit costs [grubler2010costs-f2]; other countries saw milder escalation (abstract-only) [lovering2016historical-f1]. The 60 percent PV attribution to market-stimulating policies is assumed, not estimated [kavlak2018evaluating-f4]. India''s LCR-backed deployment raised domestic output but not share (descriptive) [probst2020shortterm-f4].'
+  boundary_conditions: Capability accrues where production is located and learning is steep [barwick2025drive-f3]. Domestic capture needs domestic production; trade restrictions on the deployed product cut deployment [wang2026incidence-f1].
+  evidence_gaps: No causal study shows domestic deployment support creating domestic manufacturing capability in an open economy. GAO did not assess additionality of LPO deployment projects [gao2015doe-f1].
+  revised_formulation: Deployment support can drive global cost reduction and manufacturer innovation, but the capability it creates locates where production is cheapest, often abroad. Domestic capability from domestic deployment is not shown and needs other conditions.
+  methodology_implications: The AIB deployment case tag and US memo should not present deployment support as building domestic capability without a separate production-side mechanism. Deployment rationales should be framed as climate and cost benefits, with capability benefits attributed to the producing countries, which supports the AIB allied framing.
+  research_priorities: Extract Nemet (2009), Hoppmann et al. (2013), Johnson (2015) on LCRs, and Escobar Rangel-Leveque (2015) and Berthelemy-Escobar Rangel (2015) on nuclear costs (outside corpus, not extracted; citation leads).
+  last_review_date: '2026-12-09'
+  review_status: ai_provisional
+  history: '2026-12-09 ai_synthesis: links audited and claim assessed against the 57-study seed corpus; AI-provisional, not researcher-verified.'
+- claim_id: C10
+  statement: Place-based coordination can address investment barriers.
+  pillar: tools
+  product: Clusters and corridors research
+  confidence: low
+  qualifications: 'Causal studies agree that place-based incentives raise local activity: area capital grants raised manufacturing jobs [criscuolo2019causal-f1], Empowerment Zones raised jobs and resident wages [busso2013assessing-f1, busso2013assessing-f2], TVA manufacturing persisted after transfers ended [kline2014local-f1], Chinese zones raised FDI with partial diversion [wang2013economic-f1, wang2013economic-f6], and winning a large plant raised incumbents'' TFP [greenstone2010identifying-f1]. They disagree on what this means nationally: TVA agglomeration gains were offset elsewhere, with national benefit coming only from infrastructure [kline2014local-f4, kline2014local-f5]; firm-specific deals show no spillovers beyond the target industry [slattery2020evaluating-f2] at about $108,000 per promised job [slattery2020evaluating-f4]; but Criscuolo et al. find no large displacement from neighbouring areas [criscuolo2019causal-f1]. No productivity gain from UK grants [criscuolo2019causal-f4].
+    None of these studies tests ''coordination'' as such; they test incentives, zones and infrastructure.'
+  boundary_conditions: Local job gains are robust; national net gains depend on displacement and on whether the policy relaxes a real constraint (infrastructure) rather than relocating activity. Gains are absent at the smallest establishments [busso2013assessing-f5] and fall in later zone waves (abstract-only) [wang2013economic-f4].
+  evidence_gaps: No evaluation of place-based coordination (cluster bodies, corridor planning, shared infrastructure for cleantech). National net effects are rarely identified. LaPoint-Sakabe on Japan's Technopolis leakage (cited in [juhasz2024new-f4]) is outside corpus, not extracted.
+  revised_formulation: Place-based incentives have raised local activity in every causal evaluation in this corpus (activity, not productivity or welfare); whether they create net national investment, rather than relocate it, is contested and depends on whether they relax a real constraint such as infrastructure. Coordination mechanisms themselves are untested.
+  methodology_implications: Clusters and corridors research should report local and national effects separately and treat firm-specific deals as high-cost with uncertain spillovers. Infrastructure that relaxes a binding constraint has the clearest national case [kline2014local-f5].
+  research_priorities: Extract Patrick (2016), Neumark-Kolko (2010) and Lu-Wang-Zhu (2019) (outside corpus, not extracted; citation leads). Seek evaluations of cleantech cluster or hub programmes.
+  last_review_date: '2026-12-09'
+  review_status: ai_provisional
+  history: '2026-12-09 ai_synthesis: links audited and claim assessed against the 57-study seed corpus; AI-provisional, not researcher-verified.'
+- claim_id: C11
+  statement: Conditional support can improve industrial policy effectiveness.
+  pillar: tools
+  product: IPS Delivery & discipline pillar
+  confidence: low
+  qualifications: Results depend on what the condition targets. Payment conditional on output raised output per unit of capacity [aldy2023investment-f1] and, per the published abstract, is more cost-effective [aldy2023investment-f6]. Hiring conditions channelled wage gains to residents [busso2013assessing-f2, draft]. Simulated performance-based, temporary designs doubled returns in shipbuilding [barwick2025industrial-f5, draft]. But local content conditions raised solar power costs 5-6 percent [probst2020shortterm-f1], and need-based approval did not stop large firms taking grants without additional activity [criscuolo2019causal-f2, draft]. Job promises remain costly and dispersed [slattery2020evaluating-f4]. Discipline arguments (withdrawing support from losers) rest on qualitative and synthesis evidence [hausmann2003economic-f3, juhasz2024new-f2].
+  boundary_conditions: Conditions that pay for measured performance have causal support; conditions that restrict sourcing or rely on self-reported need do not.
+  evidence_gaps: No causal evaluation of clawbacks, milestone-based disbursement or sunset clauses. Discipline mechanisms in East Asia are documented qualitatively only.
+  revised_formulation: Tying payment to measured performance (output, delivery) can improve cost-effectiveness. Conditions that restrict sourcing or rely on stated need have raised costs or failed to secure additionality. 'Conditionality' is not one thing and should not be scored as uniformly positive.
+  methodology_implications: The IPS Delivery & discipline pillar should split conditionality into performance-based payment (evidence-backed), sourcing conditions such as local content (evidence of cost) and need or job promises (weak). It should not award strength points for local content conditions without a cost check.
+  research_priorities: Seek evaluations of clawback and milestone provisions (none in corpus). Extract Johnson (2015) on LCRs and Head-Mayer-Melitz (2024) on rules of origin (outside corpus, not extracted; citation leads).
+  last_review_date: '2026-12-09'
+  review_status: ai_provisional
+  history: '2026-12-09 ai_synthesis: links audited and claim assessed against the 57-study seed corpus; AI-provisional, not researcher-verified.'
+- claim_id: C12
+  statement: Institutional capacity constrains feasible policy design.
+  pillar: institutions
+  product: NEIS policy framework; country memos
+  confidence: low
+  qualifications: 'The direction is consistent but the designs are weak: mostly audits, qualitative cases and models. Italian public bodies'' prices for identical goods vary up to about 40 percent with governance type (associational, draft) and waste is mostly passive (structural) [bandiera2009active-f1, bandiera2009active-f3]; the US stockpile lacked data and release criteria [gao2024national-f3, gao2024national-f4]; EU contracts lacked delivery remedies [eca2022eu-f4]; DARPA-style steering depends on expert programme managers (qualitative) [fuchs2010rethinking-f1]; modest capture turns targeting gains into losses (modelled) [garciamacia2025industrial-f2]. Several links concern capture or funding rather than administrative capacity [fajgelbaum2020return-f6, gao2024national-f2]. Some designs reduce information demands: upstream targeting can be read from input-output structure [liu2019industrial-f4], and a small central agency can substitute for weak local capacity [bandiera2009active-f4].'
+  boundary_conditions: Applies most to discretionary, selective instruments [pack2006case-f3]; less to rule-based, network-based targeting.
+  evidence_gaps: No causal study varies institutional capacity and measures policy outcomes. Capacity and political capture are often conflated. Best-Hjort-Szakonyi on bureaucrat effectiveness is outside corpus, not extracted.
+  revised_formulation: Weak administrative capacity is associated with higher costs and failed delivery in audits and case studies, and discretionary, selective instruments demand most capacity. Rule-based or network-based designs are argued to reduce that demand, but this is untested. Causal evidence is absent.
+  methodology_implications: Country memos and IPS should treat capacity as a design constraint on selective instruments and distinguish capacity (data, staff, contracts) from capture (political allocation). Prefer rule-based designs where capacity is weak.
+  research_priorities: Extract Best-Hjort-Szakonyi (2017/2023) and Howell et al. (2021) on military procurement reform (outside corpus, not extracted; citation leads).
+  last_review_date: '2026-12-09'
+  review_status: ai_provisional
+  history: '2026-12-09 ai_synthesis: links audited and claim assessed against the 57-study seed corpus; AI-provisional, not researcher-verified.'
+- claim_id: C13
+  statement: Allied specialization can reduce economic and fiscal costs.
+  pillar: sectors
+  product: AIB Explorer; partnership memos
+  confidence: low
+  qualifications: 'The corpus compares global integration with national supply, not allied specialisation. Global PV supply chains saved about $67bn versus national ones (modelled; China was the low-cost supplier) [helveston2022quantifying-f1], possibly overstated [helveston2022quantifying-f3]; cheaper imported inputs raised productivity [amiti2007trade-f1]; China''s whitelist cut global welfare by excluding lower-cost Japanese and Korean suppliers [barwick2025drive-f5]. Against an allied-only arrangement: club standards harmonisation and restrictive mutual recognition divert trade from outsiders (associational) [chen2008regionalism-f2, chen2008regionalism-f3]; FTAs conflict with efficient multilateral cooperation (theory, draft) [bagwell1999economic-f4]; rules of origin shift sourcing to members, with efficiency unassessed [conconi2018final-f1]. Gains from foreign sourcing depend on partners'' shocks [bonadio2021global-f2]. Fiscal costs are not measured anywhere.'
+  boundary_conditions: Cost savings are shown against autarky. Relative to open global sourcing, allied-only specialisation is likely more costly, by an unknown amount.
+  evidence_gaps: No study estimates the cost of allied-only specialisation relative to both autarky and open trade. No evidence on fiscal savings from coordinated subsidies. No resilience valuation for allied sourcing.
+  revised_formulation: Specialisation across countries lowers costs relative to national self-sufficiency (mostly modelled evidence); restricting it to allies may forgo some of these savings, and closed club arrangements have been associated with trade diversion from outsiders (associational). The cost of allied-only sourcing and the fiscal savings of allied specialisation are unmeasured.
+  methodology_implications: AIB Explorer and partnership memos should present allied specialisation as cheaper than autarky but costlier than open trade, and should not claim fiscal savings without estimates. Choices about the scope of the trusted network imply a cost trade-off that the AIB should quantify.
+  research_priorities: 'Extract Caselli et al. (2020) and Bagwell-Staiger (2011) (outside corpus, not extracted; citation leads). Commission an AIB counterfactual: allied-only versus open versus national for two or three technologies.'
+  last_review_date: '2026-12-09'
+  review_status: ai_provisional
+  history: '2026-12-09 ai_synthesis: links audited and claim assessed against the 57-study seed corpus; AI-provisional, not researcher-verified.'
+- claim_id: C14
+  statement: International interoperability can improve collective strategic outcomes.
+  pillar: institutions
+  product: Interoperable industrial strategy; sectoral compacts
+  confidence: very_low
+  qualifications: 'The outcomes measured are trade flows, innovation spillovers and procurement volumes, not strategic outcomes. Supporting: standards harmonisation and open mutual recognition raise trade (associational) [chen2008regionalism-f1, chen2008regionalism-f4]; rules of origin moved sourcing to partners [conconi2018final-f1]; national subsidies spill across borders, which gives a coordination rationale [gerarden2023demanding-f3, barwick2025industrial-f2]; EU pooled procurement secured enough vaccine (descriptive, no counterfactual) [eca2022eu-f1]. Limiting: pooling did not prevent a late start and early shortfalls [eca2022eu-f3] and ended concentrated on one supplier [eca2022eu-f2]; restrictive arrangements divert trade from outsiders [chen2008regionalism-f2, chen2008regionalism-f3]; efficient cooperation in theory requires non-discrimination [bagwell1999economic-f3].'
+  boundary_conditions: Trade gains hold for open designs; restrictive designs shift gains to members at outsiders' expense. The procurement case was an emergency with one supranational negotiator.
+  evidence_gaps: No study measures a strategic outcome (security of supply, resilience, reduced coercion) from interoperability. No evaluation of allied industrial coordination beyond the EU vaccine case.
+  revised_formulation: Interoperability measures such as harmonised standards and mutual recognition are associated with higher trade among participants (associational, one study), and national subsidies create cross-border spillovers that coordination could internalise. Effects on collective strategic outcomes are unmeasured.
+  methodology_implications: Interoperable industrial strategy and sectoral compacts should present the strategic benefit as a hypothesis. AIB should track a measurable strategic outcome (supply concentration, disruption exposure) for each compact so the claim can be tested.
+  research_priorities: Extract Bagwell-Staiger (2011) and Head-Mayer-Melitz (2024) (outside corpus, not extracted; citation leads). Seek evaluations of joint stockpiling, the Minerals Security Partnership and EU joint procurement beyond vaccines.
+  last_review_date: '2026-12-09'
+  review_status: ai_provisional
+  history: '2026-12-09 ai_synthesis: links audited and claim assessed against the 57-study seed corpus; AI-provisional, not researcher-verified.'

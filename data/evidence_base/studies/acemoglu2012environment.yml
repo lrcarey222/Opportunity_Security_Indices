@@ -1,0 +1,247 @@
+study:
+  study_id: acemoglu2012environment
+  title: "The Environment and Directed Technical Change"
+  authors: ["Acemoglu, Daron", "Aghion, Philippe", "Bursztyn, Leonardo", "Hémous, David"]
+  year: 2012
+  journal_or_publisher: "American Economic Review 102(1): 131-166"
+  doi: "10.1257/aer.102.1.131"
+  working_paper_id: "NBER w15451"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4692283/"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 15451 (2009)", url: "https://doi.org/10.3386/w15451", relation: earlier_working_paper}
+    - {label: "FEEM Nota di Lavoro 93.2010", url: "https://ageconsearch.umn.edu/record/92839/files/NDL2010-093.pdf", relation: earlier_working_paper}
+  summary: >-
+    A growth model in which a final good is produced from clean and dirty inputs and scientists choose which sector to
+    improve. Because dirty technologies start ahead, laissez-faire directs innovation to them and can lead to
+    environmental disaster. When the two inputs are strong substitutes, temporary carbon taxes and clean research
+    subsidies can redirect innovation permanently, after which policy can be withdrawn; when they are weak substitutes
+    or complements, temporary intervention cannot prevent disaster. The optimal policy combines a carbon tax with a
+    clean research subsidy, and relying on the carbon tax alone requires a much higher tax and costs welfare. Delay
+    widens the technology gap and lengthens the slow-growth transition. A stylised calibration shows the size of these
+    effects is highly sensitive to the assumed elasticity of substitution and discount rate.
+  research_designs: [theoretical, calibrated_model]
+  primary_design: theoretical
+  pillars: [tools]
+  themes: [complementarity, sequencing]
+  countries: [WLD]
+  technologies: [clean_energy_general, economy_wide]
+  study_period: "Not applicable (theory; calibration from 2002-2007 energy data)"
+  funding_conflicts: "Toulouse Network for Information Technology, CIFAR and Bruegel (acknowledgements). No conflicts disclosed."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.openalex.org/works?search=The%20Environment%20and%20Directed%20Technical%20Change", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4692283/"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex (AER 102(1):131-166; OpenAlex lists 2009 because of the WP). Read the PubMed Central author manuscript of the AER article (HTML, no page numbers), so locations are by section, proposition and table."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Theory paper; results follow from stated assumptions."}
+    identification_strategy: {rating: not_applicable, note: "No empirical identification."}
+    measurement_quality: {rating: low, note: "Calibration is illustrative; key elasticity of substitution not estimated."}
+    counterfactual_credibility: {rating: low, note: "Counterfactuals are within a stylised two-sector model."}
+    sample_coverage: {rating: not_applicable, note: "No sample."}
+    statistical_uncertainty: {rating: not_applicable, note: "No statistical estimates."}
+    robustness: {rating: moderate, note: "Results shown for two elasticities and two discount rates; qualitative results reverse for complements."}
+    external_validity: {rating: low, note: "Single global economy, two sectors, no trade or country heterogeneity."}
+    transparency_reproducibility: {rating: high, note: "Model fully specified with proofs."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Foundational argument for combining price signals with clean R&D support and for early action."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Theory."}
+    policy_endogeneity: {level: not_applicable, note: "Theory."}
+    reverse_causality: {level: not_applicable, note: "Theory."}
+    omitted_variables: {level: not_applicable, note: "Theory."}
+    pre_trend_violation: {level: not_applicable, note: "Theory."}
+    anticipation_effects: {level: not_applicable, note: "Theory."}
+    treatment_heterogeneity: {level: not_applicable, note: "Theory."}
+    spillovers_to_controls: {level: not_applicable, note: "Theory."}
+    survivorship_bias: {level: not_applicable, note: "Theory."}
+    publication_bias: {level: not_applicable, note: "Theory."}
+    model_dependence: {level: high, note: "Policy conclusions flip with the elasticity of substitution; quantitative costs range from 0.04 to 16.5 percent of consumption."}
+  us_applicability: {rating: moderate, note: "Conceptual guidance on combining pricing and R&D support; abstracts from trade, national policy and political feasibility."}
+
+policy_cases:
+  - policy_case_id: acemoglu2012environment-pc1
+    program: "Optimal combination of a carbon (dirty input) tax and a clean research subsidy (theoretical)"
+    instrument_ids: [carbon_pricing, applied_rd_grant]
+    objective: "Avoid environmental disaster while sustaining long-run growth"
+    rationales: [environmental_externalities, knowledge_spillovers]
+    rationale_evidence: "Both externalities are assumed in the model rather than established empirically."
+    barriers: [technical_uncertainty, operating_cost_disadvantage]
+    country: WLD
+    geographic_scale: global
+    technologies: [clean_energy_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Clean technology assumed initially less advanced than dirty."
+    implementation_period: "Not applicable"
+    policy_intensity: "Optimal path of tax and subsidy from the model"
+    eligibility: ""
+    conditionality: ""
+    design_features: [duration, sunset_clause]
+    complementary_policies: "Carbon tax and research subsidy analysed jointly and separately"
+    institutional_arrangements: "Single global planner"
+
+findings:
+  - finding_id: acemoglu2012environment-f1
+    policy_case_id: acemoglu2012environment-pc1
+    research_question: "Can temporary intervention permanently redirect innovation toward clean technologies?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "If clean and dirty inputs are strong substitutes, a temporary clean research subsidy (or carbon tax) redirects innovation to the clean sector, and once clean technology is advanced enough the market keeps innovating there without further support."
+    mechanism: "Directed technical change with building-on-shoulders: relative productivity determines where research is profitable."
+    conditions: "Requires elasticity of substitution above 1/(1-alpha) and sufficient initial environmental quality."
+    limitations: "Stylised two-sector model; elasticity not estimated."
+    design_features_tested: [{feature: sunset_clause, result: "Support can be temporary only under strong substitutability."}]
+    source_location: "Section II.B (proposition on strong versus weak substitutes) and Introduction"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section II.B, Proposition on strong versus weak substitutes (temporary subsidy suffices when epsilon >= 1/(1-alpha) and initial environmental quality is high) and Introduction"
+  - finding_id: acemoglu2012environment-f2
+    policy_case_id: acemoglu2012environment-pc1
+    research_question: "When does temporary support fail?"
+    pillar: tools
+    outcome_id: emissions
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: theoretical_mechanism
+    principal_result: "When inputs are only weak substitutes or are complements, a temporary research subsidy cannot prevent environmental disaster; with complements the model gives the pessimistic conclusion that growth itself must be curtailed."
+    mechanism: "Dirty input output keeps growing with aggregate productivity even after research switches to clean."
+    conditions: "Elasticity of substitution between 1 and 1/(1-alpha), or below 1."
+    limitations: "Theoretical; which regime applies is an empirical question the paper leaves open."
+    design_features_tested: []
+    source_location: "Section II.B (weak substitutes) and Section II.D (complementary inputs)"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section II.B (weak substitutes: temporary intervention insufficient) and Section II.D / Introduction (complements: only way to avoid disaster is to stop long-run growth)"
+  - finding_id: acemoglu2012environment-f3
+    policy_case_id: acemoglu2012environment-pc1
+    research_question: "Is a carbon tax alone as good as a tax plus a clean research subsidy?"
+    pillar: tools
+    outcome_id: consumer_welfare
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Relying solely on the carbon tax requires a much higher initial tax (40 times the first-best level in one calibration) and lowers welfare by about 1 to 3 percent of consumption relative to combining the tax with a clean research subsidy."
+    mechanism: "The tax must do double duty, correcting the emissions externality and indirectly subsidising clean research, which distorts production."
+    conditions: "Calibrations with elasticity 3 or 10 and discount rate 0.001 or 0.015."
+    limitations: "Illustrative calibration; ignores fiscal costs and administration of subsidies."
+    design_features_tested: []
+    source_location: "Section V, Table 2"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section V text (second-best initial tax 40 times first-best at epsilon 10, rho 0.015) and Table 2 (1.02, 1.66, 1.92, 3.15 percent)"
+  - finding_id: acemoglu2012environment-f4
+    policy_case_id: acemoglu2012environment-pc1
+    research_question: "How costly is delaying intervention?"
+    pillar: tools
+    outcome_id: consumer_welfare
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Delaying optimal intervention lowers welfare, from negligible amounts (0.04 percent of consumption for a 10-year delay with low substitutability and a high discount rate) to large ones (8.5 percent with high substitutability and a low discount rate)."
+    mechanism: "Delay widens the dirty-clean technology gap, lengthening the slow-growth catch-up period."
+    conditions: "Cost rises with delay length and substitutability and falls with the discount rate."
+    limitations: "Two-orders-of-magnitude range across parameters shows high model dependence."
+    design_features_tested: [{feature: duration, result: "Later start implies longer required subsidy period."}]
+    source_location: "Section II.C (Corollary on cost of delay); Section V, Table 1"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section V Table 1 (10-year delay 8.50, 0.69, 2.30, 0.04 percent) and Corollary 1, Section II.C"
+
+effect_estimates:
+  - estimate_id: acemoglu2012environment-e1
+    finding_id: acemoglu2012environment-f3
+    outcome_measure: "Welfare cost of carbon-tax-only (second-best) policy relative to first-best"
+    treatment_measure: "Carbon tax without clean research subsidy"
+    estimate: 1.66
+    unit: "percent reduction in per-period consumption"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Calibrated two-sector directed technical change model"
+    specification: "Elasticity of substitution 10, discount rate 0.015 (range 1.02-3.15 across four calibrations)"
+    time_horizon: "Infinite horizon, consumption equivalent"
+    baseline: "First-best tax plus research subsidy"
+    geography: WLD
+    technology: clean_energy_general
+    transferability: "Illustrative; not an estimate of real-world policy cost."
+    source_location: "Section V, Table 2"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section V Table 2 (1.66 percent at epsilon 10, rho 0.015; range 1.02-3.15)"
+  - estimate_id: acemoglu2012environment-e2
+    finding_id: acemoglu2012environment-f4
+    outcome_measure: "Welfare cost of a 10-year delay in optimal intervention"
+    treatment_measure: "10-year delay"
+    estimate: 8.50
+    unit: "percent reduction in per-period consumption"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Calibrated two-sector directed technical change model"
+    specification: "Elasticity of substitution 10, discount rate 0.001"
+    time_horizon: "Infinite horizon, consumption equivalent"
+    baseline: "Immediate optimal intervention"
+    geography: WLD
+    technology: clean_energy_general
+    transferability: "Upper end of reported range; same delay costs 0.04 percent with elasticity 3 and discount rate 0.015."
+    source_location: "Section V, Table 1"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section V Table 1 (8.50 percent, 10-year delay, epsilon 10, rho 0.001)"
+  - estimate_id: acemoglu2012environment-e3
+    finding_id: acemoglu2012environment-f4
+    outcome_measure: "Welfare cost of a 10-year delay in optimal intervention"
+    treatment_measure: "10-year delay"
+    estimate: 0.04
+    unit: "percent reduction in per-period consumption"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Calibrated two-sector directed technical change model"
+    specification: "Elasticity of substitution 3, discount rate 0.015"
+    time_horizon: "Infinite horizon, consumption equivalent"
+    baseline: "Immediate optimal intervention"
+    geography: WLD
+    technology: clean_energy_general
+    transferability: "Lower end of reported range; shows sensitivity to parameters."
+    source_location: "Section V, Table 1"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section V Table 1 (0.04 percent, 10-year delay, epsilon 3, rho 0.015)"

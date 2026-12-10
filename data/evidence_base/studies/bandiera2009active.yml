@@ -1,0 +1,236 @@
+study:
+  study_id: bandiera2009active
+  title: "Active and Passive Waste in Government Spending: Evidence from a Policy Experiment"
+  authors: ["Bandiera, Oriana", "Prat, Andrea", "Valletti, Tommaso"]
+  year: 2009
+  journal_or_publisher: "American Economic Review"
+  doi: "10.1257/aer.99.4.1278"
+  working_paper_id: ""
+  url: "https://art.torvergata.it/bitstream/2108/37070/1/AER.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "SSRN working paper (2008)", url: "https://doi.org/10.2139/ssrn.1115339", relation: earlier_working_paper}
+  summary: "Uses purchase records of standardised goods (paper, desktops, fuel, phones and similar) by Italian public bodies, and the staggered availability of framework contracts from the national central purchasing agency Consip, to separate procurement overpayment that benefits the official (active waste, e.g. corruption) from overpayment that reflects plain inefficiency (passive waste). Prices for identical goods vary widely across bodies and line up with governance type: semi-autonomous bodies such as universities and health authorities pay least and ministries most. Bodies that overpaid on the open market were more likely to switch to Consip when it became available, which under the authors' model implies waste is mainly passive; their structural estimates put passive waste at roughly four-fifths of total waste. The study is about administrative capacity in routine purchasing rather than industrial policy, but it is direct evidence that implementation capacity, not only capture, drives the cost of public programmes."
+  research_designs: [natural_experiment, structural_model, observational_regression]
+  primary_design: natural_experiment
+  pillars: [institutions]
+  themes: [political_economy]
+  countries: [ITA]
+  technologies: [economy_wide]
+  study_period: "2000-2005"
+  funding_conflicts: "Not reported in the sections read; no conflicts disclosed."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.crossref.org/works?query.bibliographic=Active+and+Passive+Waste+in+Government+Spending", "https://api.openalex.org/works/doi:10.1257/aer.99.4.1278", "https://art.torvergata.it/bitstream/2108/37070/1/AER.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and OpenAlex (green OA copy of the published AER article in the Tor Vergata repository). Read the published version: introduction (pp. 1278-1281), institutional background, Tables 2-4 and the policy discussion (pp. 1297-1306)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "The active/passive split relies on a revealed-preference argument and model assumptions (Consip treats all bodies alike, no idiosyncratic Consip aversion correlated with waste)."}
+    identification_strategy: {rating: moderate, note: "Variation comes from staggered Consip agreement availability by good and time; the reduced-form switching test is a correlation, not an exogenous assignment."}
+    measurement_quality: {rating: high, note: "Transaction-level prices for narrowly specified standardised goods with quantity and characteristic controls."}
+    counterfactual_credibility: {rating: moderate, note: "Waste is measured against a reference price (Consip or bottom-decile buyers); results move in level with the reference but the passive share is stable."}
+    sample_coverage: {rating: moderate, note: "Representative sample of Italian public bodies but only standardised goods, about 40 percent of procurement spend."}
+    statistical_uncertainty: {rating: high, note: "Clustered standard errors reported for reduced-form estimates; structural shares reported without standard errors."}
+    robustness: {rating: moderate, note: "Results robust across fixed effects, trends, clustering levels and three reference prices."}
+    external_validity: {rating: low, note: "Routine purchasing in one country's bureaucracy; transfer to complex industrial-policy contracts is by analogy."}
+    transparency_reproducibility: {rating: moderate, note: "Data from an Italian statistical survey; replication availability not checked."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: moderate, note: "Speaks to implementation capacity of procuring agencies, a constraint on procurement-based industrial policy."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Bodies choose whether to buy from Consip; the method exploits this choice but relies on model structure."}
+    policy_endogeneity: {level: low, note: "Timing of Consip agreements is set nationally by good, not by individual body prices."}
+    reverse_causality: {level: low, note: "Pre-Consip prices precede the switching decision."}
+    omitted_variables: {level: some_concerns, note: "Governance-type price differences could reflect unobserved product needs or delivery terms."}
+    pre_trend_violation: {level: not_applicable, note: "Not a difference-in-differences design."}
+    anticipation_effects: {level: unclear, note: "Out-of-Consip prices may respond to the presence of a Consip reference price, which the model allows for."}
+    treatment_heterogeneity: {level: some_concerns, note: "About a quarter of bodies show positive active waste; the average hides this."}
+    spillovers_to_controls: {level: some_concerns, note: "Consip prices can discipline open-market prices for non-switchers."}
+    survivorship_bias: {level: low, note: "Administrative bodies, not firms."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: some_concerns, note: "The 83 percent passive share is a structural-model output."}
+  us_applicability: {rating: moderate, note: "US federal procurement already uses GSA schedules and category management; the general point that implementation inefficiency can dominate corruption transfers, the magnitudes do not."}
+
+policy_cases:
+  - policy_case_id: bandiera2009active-pc1
+    program: "Consip framework agreements (Italian central public procurement agency)"
+    instrument_ids: [public_procurement, demand_aggregation]
+    objective: "Lower prices and transaction costs of standard goods bought by public bodies through centralised contracts and buyer power."
+    rationales: [none_identified]
+    rationale_evidence: "No market-failure rationale; the agency exists to cut transaction costs and exploit buyer power. The study tests the government-failure side (waste) rather than a market failure."
+    barriers: [coordination_failure]
+    country: ITA
+    geographic_scale: national
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2000-2005 (pilots 2000)"
+    policy_intensity: "70 framework agreements over 40+ product categories to end-2005; about 14 billion euro purchased through the catalogue, 12 percent of 2005 procurement spend (p. 1283)."
+    eligibility: "All Italian public bodies; purchase was optional for most, compulsory for central administration in some years and for all bodies in 2003."
+    conditionality: "Compulsory regime allowed opt-out if the Consip good did not meet the body's needs."
+    design_features: [competitive_allocation, eligibility, competition_discipline]
+    complementary_policies: ""
+    institutional_arrangements: "Consip runs tenders and sets framework terms; individual public bodies order from the catalogue. Bodies differ in governance: ministries and social security (centralised), regional and town councils (local), universities and health authorities (semi-autonomous)."
+
+findings:
+  - finding_id: bandiera2009active-f1
+    policy_case_id: bandiera2009active-pc1
+    research_question: "Does the governance and administrative capacity of the purchasing body affect what the state pays?"
+    pillar: institutions
+    outcome_id: procurement_efficiency
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Public bodies pay very different prices for the same standard goods, and the gaps line up with governance type: relative to semi-autonomous bodies, the average town government pays about 13 percent more, regions about 21, social security about 22 and ministries about 40 percent more. The body at the 90th percentile pays about 55 percent more than the one at the 10th."
+    mechanism: "Bodies with more managerial autonomy and accountability for budgets appear to buy more efficiently."
+    conditions: "Standardised goods in Italian public administration, 2000-2005."
+    limitations: "Governance type is not randomly assigned; differences could partly reflect unobserved delivery or specification needs. Social-capital and geography controls explain little."
+    design_features_tested: []
+    source_location: "Introduction, pp. 1280-1281; Table 2, p. 1297; text p. 1298"
+    strategic_choices: [catch_up, secure]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: bandiera2009active-f2
+    policy_case_id: bandiera2009active-pc1
+    research_question: "Is government overpayment mainly corruption (active waste) or inefficiency (passive waste)?"
+    pillar: institutions
+    outcome_id: procurement_efficiency
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Bodies that paid more on the open market before a Consip agreement existed were more likely to buy through Consip once it did; moving from the 10th to the 90th percentile of estimated overpayment raised the probability of using Consip by about 9.7 percentage points (25 percent of the mean). Under the authors' model this pattern indicates that price gaps reflect inefficiency rather than rents."
+    mechanism: "If overpayment benefited the official, high payers would avoid the central agency; instead they opted in, consistent with inefficiency they were glad to escape."
+    conditions: "Holds when the central agency offers the same price to all bodies and buying through it yields no private benefit."
+    limitations: "Relies on the revealed-preference model; the opt-in correlation is not itself an exogenous effect estimate."
+    design_features_tested: []
+    source_location: "Table 3, p. 1299; text p. 1298"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 3, col. 3, p. 1299 and text p. 1298 (10th to 90th percentile of out-of-Consip price raises Consip use by 9.7 pp, 25 percent of the 0.37 mean)"
+  - finding_id: bandiera2009active-f3
+    policy_case_id: bandiera2009active-pc1
+    research_question: "How much of procurement waste is passive inefficiency versus active rent-seeking?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: causal_structural
+    principal_result: "Structural estimates attribute at least about 82 percent of estimated waste to passive inefficiency, whatever reference price is used; active waste is zero for most bodies but positive for roughly 19-29 percent of them depending on the reference price, and can add up to about 11 percent to costs."
+    mechanism: "Passive waste arises from weak skills, incentives or effort in purchasing units rather than corruption."
+    conditions: "Standardised goods; Italy."
+    limitations: "Model-dependent decomposition with no reported standard errors; specialised goods, where both kinds of waste are likely larger, are not covered."
+    design_features_tested: []
+    source_location: "Table 4, p. 1305; text pp. 1304-1305"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4, p. 1305 (passive share 0.822-0.833; share of bodies with positive active waste 0.192-0.288; average active waste 0.053-0.113)"
+  - finding_id: bandiera2009active-f4
+    policy_case_id: bandiera2009active-pc1
+    research_question: "Does centralised procurement capacity reduce public cost, and should use be mandatory?"
+    pillar: institutions
+    outcome_id: government_expenditure
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "A small central agency (about 160 procurement staff) delivers large savings: bodies that switch save about 28 percent of the purchase price. Making use compulsory would add roughly 6 percent savings by back-of-envelope, but at the cost of forcing unsuitable specifications and weakening the agency's own incentive to find low prices if it became a monopoly."
+    mechanism: "Pooled demand and specialised staff substitute for weak purchasing capacity in individual bodies; competition for users disciplines the agency."
+    conditions: "Standardised goods with an optional or soft-compulsory regime."
+    limitations: "Savings are price comparisons, not a causal estimate; litigation and administrative savings not quantified; the mandate trade-off is argued, not estimated."
+    design_features_tested: [{feature: competition_discipline, result: "Authors argue the agency's savings depend on having to compete for public bodies' purchases; a monopoly mandate could erode them (argued, not tested)."}]
+    source_location: "Concluding discussion, p. 1305; footnote 26"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at concluding discussion, p. 1305 (160 procurement staff; switchers save 28 percent; compulsory use about 6 percent extra saving, fn. 26; specification and Consip-incentive costs of a mandate)"
+
+effect_estimates:
+  - estimate_id: bandiera2009active-e1
+    finding_id: bandiera2009active-f2
+    outcome_measure: "Indicator = 1 if the good is bought via Consip when an agreement is active"
+    treatment_measure: "Public body's estimated out-of-Consip log price fixed effect"
+    estimate: 0.219
+    unit: "change in purchase probability per unit of log-price fixed effect (linear probability model)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.059
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "3,122 purchases"
+    estimation_method: "Linear probability model, SE clustered by public body x good"
+    specification: "Good fixed effects and good-specific trends (Table 3, column 3)"
+    time_horizon: "2000-2005"
+    baseline: "Mean probability of buying from Consip 0.37"
+    geography: ITA
+    technology: economy_wide
+    transferability: "Procurement of standardised goods only."
+    source_location: "Table 3, col. 3, p. 1299"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 3, col. 3 (good FE and good-specific trends), p. 1299 (0.219***, SE 0.059, N 3,122); mean 0.37 and 9.7 pp in text p. 1298"
+  - estimate_id: bandiera2009active-e2
+    finding_id: bandiera2009active-f3
+    outcome_measure: "Share of estimated total waste that is passive"
+    treatment_measure: "Structural decomposition, Consip price as reference"
+    estimate: 0.833
+    unit: "share of total waste"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Structural price and selection equations (Section V.C)"
+    specification: "Reference price = estimated Consip price; alternative references give 0.822 and 0.829"
+    time_horizon: "2000-2005"
+    baseline: ""
+    geography: ITA
+    technology: economy_wide
+    transferability: "Standardised goods."
+    source_location: "Table 4, row 1, col. 4, p. 1305"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4, row 1 (Consip reference), col. 4, p. 1305 (0.833; bottom-decile 0.822; minimum 0.829)"
+  - estimate_id: bandiera2009active-e3
+    finding_id: bandiera2009active-f4
+    outcome_measure: "Purchase price saving for bodies switching to Consip"
+    treatment_measure: "Buying through Consip rather than the open market"
+    estimate: 28
+    unit: "percent of purchase price"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Price comparison reported in the conclusions"
+    specification: ""
+    time_horizon: "2000-2005"
+    baseline: "Out-of-Consip price"
+    geography: ITA
+    technology: economy_wide
+    transferability: "Standardised goods; not a causal estimate."
+    source_location: "Concluding discussion, p. 1305"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at concluding discussion, p. 1305 (bodies that switch to Consip save 28 percent of the purchase price)"

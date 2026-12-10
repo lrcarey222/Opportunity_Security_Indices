@@ -1,0 +1,278 @@
+# NEIS Industrial Policy Evidence Base: interoperability cases (brief section 18).
+# AI-provisional; not researcher-verified. Drafted 2026-12-10 from the v0.1.0 seed corpus (57 studies).
+# evidence_kind separates trade_integration (evidence on what integrated or disintegrated markets do) from
+# active_coordination (evidence on negotiated rules, pooled purchasing or agreed policy). Evidence that integration
+# yields gains does NOT establish that coordinating industrial policies yields gains; keep the two apart.
+# mechanism is prefixed positive / negative / compatibility. (draft) = draft_extraction; (abstract-only) = abstract_reviewed.
+# Narrative: docs/evidence_base/INTEROPERABILITY_EVIDENCE_REVIEW.md.
+
+interoperability_cases:
+  - case_id: IOP-001
+    countries: [USA, DEU, CHN]
+    sector: "Solar PV modules"
+    instruments: [local_content_requirement, import_quota]
+    mechanism: "positive: shared learning and scale economies in an integrated global module market; the counterfactual is fully national supply chains."
+    evidence_kind: trade_integration
+    reciprocal_commitments: "None; integration was market-driven, not agreed."
+    rationale: "Learning and scale economies are partly global, so national markets forgo them."
+    benefits: "Under national markets, 2020 module prices would have been 54 percent higher in China, 83 percent in Germany and 107 percent in the US [helveston2022quantifying-f1]; a gradual shift to national supply from 2020 implies 2030 prices about 20-25 percent higher [helveston2022quantifying-f2]."
+    distribution: "Savings accrue to buyers in all three countries; learning rates differ (about 20 percent Germany, 26 US, 33 China) [helveston2022quantifying-f4, draft, associational]."
+    burden_sharing: "Not addressed."
+    trade_investment_effects: "Concentration of manufacturing in the lowest-cost location; not modelled as an investment outcome."
+    resilience_effects: "Not assessed: the model does not price concentration or coercion risk."
+    costs_barriers: "Savings are overstated if US and German producers could have reached Chinese scale [helveston2022quantifying-f3, draft]; installations are held fixed, ignoring the demand response."
+    evidence_quality: "Modelled counterfactual, one study; f1-f2 source_checked, f3-f4 draft. Integration evidence only: says nothing about the cost of coordinated allied supply."
+    source_study_ids: [helveston2022quantifying]
+    source_finding_ids: [helveston2022quantifying-f1, helveston2022quantifying-f2, helveston2022quantifying-f3, helveston2022quantifying-f4]
+
+  - case_id: IOP-002
+    countries: [DEU, JPN, USA]
+    sector: "Solar PV (demand subsidies and upstream innovation)"
+    instruments: [feed_in_tariff, consumer_subsidy, investment_tax_credit]
+    mechanism: "positive: national demand subsidies induce upstream innovation whose adoption benefits occur mostly abroad (cross-border spillover)."
+    evidence_kind: trade_integration
+    reciprocal_commitments: "None; national programmes were uncoordinated."
+    rationale: "Cross-border innovation spillovers may cause national governments to underinvest, which the author reads as a case for international coordination [gerarden2023demanding-f3, draft]."
+    benefits: "Subsidies raised global adoption by about 49 percent over 2010-2015, with German subsidies over a third of the increase [gerarden2023demanding-f1]; removing German subsidies lowers efficiency investment, and 32 percent of efficiency-driven adoption would not have occurred [gerarden2023demanding-f2]; induced innovation raises estimated external benefits by about 22 percent [gerarden2023demanding-f4]."
+    distribution: "Most additional adoption from German-induced innovation occurs outside Germany [gerarden2023demanding-f3, draft]: the subsidising country bears the cost, others gain."
+    burden_sharing: "Uncoordinated: the largest subsidiser carried a disproportionate share."
+    trade_investment_effects: "Domestic manufacturing location effects not modelled [gerarden2023demanding-f3 limitation]."
+    resilience_effects: "Not assessed."
+    costs_barriers: "Efficiency gains explain only 3-32 percent of cost declines depending on specification [gerarden2023demanding-f5, draft]."
+    evidence_quality: "Structural model; f1, f2, f4 source_checked; the coordination implication (f3) is draft and is the author's argument, not a result."
+    source_study_ids: [gerarden2023demanding]
+    source_finding_ids: [gerarden2023demanding-f1, gerarden2023demanding-f2, gerarden2023demanding-f3, gerarden2023demanding-f4, gerarden2023demanding-f5]
+
+  - case_id: IOP-003
+    countries: [USA, CAN, JPN, KOR, CHN, EUU]
+    sector: "EV batteries"
+    instruments: [consumer_subsidy]
+    mechanism: "positive: consumer subsidies and supplier learning-by-doing interact; subsidy benefits leak to foreign battery suppliers through supply chains."
+    evidence_kind: trade_integration
+    reciprocal_commitments: "None."
+    rationale: "Learning is supplier-specific and transmitted through sourcing networks."
+    benefits: "With learning, subsidies raise cumulative global EV sales about 170 percent over a no-subsidy, no-learning baseline, 60 percent more than the sum of the separate effects [barwick2025drive-f3]; US subsidies of about $13.1bn produced about $16.5bn of global net gains [barwick2025drive-f4]."
+    distribution: "49 percent of US-subsidy gains stayed in the US and Canada and 28 percent went to Japanese and Korean suppliers; Europe kept 26 percent of gains from its subsidies, China about 93 percent [barwick2025drive-f4]."
+    burden_sharing: "Uncoordinated: retention shares differ widely, so subsidisers have unequal incentives."
+    trade_investment_effects: "Supplier learning is mostly own-experience; learning from rivals is about 4 percent of own learning and imprecise [barwick2025drive-f2, draft]; supplier learning explains about 35 percent of the 2013-2020 cost decline [barwick2025drive-f1, draft]."
+    resilience_effects: "Not assessed; leakage shares are not a test of security benefits [barwick2025drive-f4 limitation]."
+    costs_barriers: "Welfare accounting depends on model structure."
+    evidence_quality: "Structural model, one study; f3-f4 source_checked, f1-f2 draft."
+    source_study_ids: [barwick2025drive]
+    source_finding_ids: [barwick2025drive-f1, barwick2025drive-f2, barwick2025drive-f3, barwick2025drive-f4]
+
+  - case_id: IOP-004
+    countries: [CHN, JPN, KOR]
+    sector: "EV batteries"
+    instruments: [local_content_requirement, consumer_subsidy]
+    mechanism: "negative: a unilateral localisation mandate (China's battery whitelist) shifts production from lower-cost partner suppliers to domestic ones."
+    evidence_kind: trade_integration
+    reciprocal_commitments: "None; unilateral."
+    rationale: "Capture learning-by-doing for domestic suppliers while the learning curve is steep."
+    benefits: "Holding subsidies fixed, the whitelist raised Chinese welfare by about $3.7bn, mostly supplier profit [barwick2025drive-f5]."
+    distribution: "Chinese consumers lost; other regions lost about $5.9bn; global net effect about -$2.2bn [barwick2025drive-f5]."
+    burden_sharing: "Costs exported to partners' suppliers."
+    trade_investment_effects: "Production shifted from Japanese and Korean suppliers to Chinese ones [barwick2025drive-f5]."
+    resilience_effects: "Not assessed."
+    costs_barriers: "Applied in 2021-2024 instead, the same whitelist would have produced a net Chinese loss of about $1.7bn as the learning curve flattened [barwick2025drive-f6]."
+    evidence_quality: "Structural model, source_checked; no uncertainty reported for f5."
+    source_study_ids: [barwick2025drive]
+    source_finding_ids: [barwick2025drive-f5, barwick2025drive-f6]
+
+  - case_id: IOP-005
+    countries: [CHN, JPN, KOR]
+    sector: "Shipbuilding"
+    instruments: [output_subsidy, capital_grant, firm_specific_incentive_deal, sectoral_policy_package]
+    mechanism: "negative: subsidy competition; one producer's subsidised expansion takes business from rival producing nations and depresses world prices."
+    evidence_kind: trade_integration
+    reciprocal_commitments: "None."
+    rationale: "Domestic capacity and market share."
+    benefits: "Chinese investment up about 140 percent and world market share up over 40 percent [barwick2025industrial-f1]."
+    distribution: "About 70 percent of the subsidised expansion came from business stealing from Japanese and Korean producers; world ship prices fell [barwick2025industrial-f2]."
+    burden_sharing: "Costs fall on rival producers; buyers of ships gain from lower prices."
+    trade_investment_effects: "Reallocation of global market share rather than market growth."
+    resilience_effects: "Not assessed."
+    costs_barriers: "Domestic profit gains equal only about 18 percent of subsidy outlays [barwick2025industrial-f3]."
+    evidence_quality: "Structural model, source_checked. The strongest corpus evidence of a negative international spillover from industrial subsidies, in one sector."
+    source_study_ids: [barwick2025industrial]
+    source_finding_ids: [barwick2025industrial-f1, barwick2025industrial-f2, barwick2025industrial-f3]
+
+  - case_id: IOP-006
+    countries: [WLD]
+    sector: "Cross-sector (G20 subsidies; strongest in electrical machinery)"
+    instruments: [output_subsidy, investment_tax_credit]
+    mechanism: "negative: domestic subsidies shift sales toward international markets, displacing foreign producers; stronger for tax breaks."
+    evidence_kind: trade_integration
+    reciprocal_commitments: "None."
+    rationale: "Not applicable."
+    benefits: "Exports of subsidised products rise more in G20 emerging markets [rotunno2024trade-f2, abstract-only]."
+    distribution: "Spillovers concentrate in some industries such as electrical machinery [rotunno2024trade-f3, abstract-only]."
+    burden_sharing: "Not addressed."
+    trade_investment_effects: "Subsidised products show higher exports and imports, partly because governments select export-oriented and import-competing products [rotunno2024trade-f1, abstract-only]."
+    resilience_effects: "Not assessed."
+    costs_barriers: "Selection of products for support confounds the averages."
+    evidence_quality: "Abstract-only; findings not checked against tables. Weak."
+    source_study_ids: [rotunno2024trade]
+    source_finding_ids: [rotunno2024trade-f1, rotunno2024trade-f2, rotunno2024trade-f3]
+
+  - case_id: IOP-007
+    countries: [USA, CHN]
+    sector: "Cross-sector (2018-2019 US tariffs and partner retaliation)"
+    instruments: [tariff, safeguard]
+    mechanism: "negative: retaliation; unilateral protection triggers partner tariffs on exports, and input tariffs raise costs downstream."
+    evidence_kind: trade_integration
+    reciprocal_commitments: "None; the episode is a breakdown of reciprocity."
+    rationale: "Domestic protection of targeted industries."
+    benefits: "Small producer gains (about 0.05 percent of GDP) [fajgelbaum2020return-f3]; a small employment rise in protected industries, significant only at 10 percent [flaaen2026disentangling-f1]."
+    distribution: "Buyers of imports lost about 0.27 percent of GDP [fajgelbaum2020return-f4]; retaliation targeted agriculture in Republican-leaning counties [fajgelbaum2020return-f6, draft]."
+    burden_sharing: "Not applicable."
+    trade_investment_effects: "Retaliation cut targeted US exports by about 9.9 percent within product [fajgelbaum2020return-f2]; retaliation-exposed industries lost about 0.7 percent employment and input-cost exposure about 1.1 percent, a net 1.4 percent loss [flaaen2026disentangling-f2, flaaen2026disentangling-f3]; no significant effect on industrial production [flaaen2026disentangling-f4]; input-exposed producer prices rose about 4.1 percent [flaaen2026disentangling-f5]."
+    resilience_effects: "Not assessed."
+    costs_barriers: "Aggregate real income change is a small loss whose interval includes zero [fajgelbaum2020return-f5]."
+    evidence_quality: "Causal (quasi-experimental and structural), mostly source_checked; two independent studies agree on direction."
+    source_study_ids: [fajgelbaum2020return, flaaen2026disentangling]
+    source_finding_ids: [fajgelbaum2020return-f2, fajgelbaum2020return-f3, fajgelbaum2020return-f4, fajgelbaum2020return-f5, fajgelbaum2020return-f6, flaaen2026disentangling-f1, flaaen2026disentangling-f2, flaaen2026disentangling-f3, flaaen2026disentangling-f4, flaaen2026disentangling-f5]
+
+  - case_id: IOP-008
+    countries: [MEX, USA, CAN]
+    sector: "Intermediate inputs to manufactured final goods (NAFTA)"
+    instruments: [rules_of_origin]
+    mechanism: "negative and compatibility: product-specific rules of origin on final goods redirect input sourcing to members, at the expense of non-members."
+    evidence_kind: active_coordination
+    reciprocal_commitments: "Trilateral preferential tariffs conditional on origin rules."
+    rationale: "Prevent trade deflection; in effect, protection of member input producers."
+    benefits: "Strict rules cut Mexican imports of restricted intermediates from non-members by about 48 log points relative to members, about 45 percent of the observed change [conconi2018final-f1]; larger where preference margins and dependence on NAFTA markets are higher [conconi2018final-f3, draft]."
+    distribution: "Gains to member input suppliers; losses to non-member suppliers."
+    burden_sharing: "Not addressed."
+    trade_investment_effects: "Input sourcing diverted toward members; zero-margin rules and rules with a value-added alternative had no effect [conconi2018final-f2, draft]."
+    resilience_effects: "Not measured; the redirection could raise or lower resilience depending on members' shock exposure."
+    costs_barriers: "No welfare, cost or productivity effects are measured; favourable only relative to a regional-sourcing objective [conconi2018final-f1 limitation]. A citation lead (Head, Mayer and Melitz 2024, outside corpus, not extracted) suggests stricter rules can push firms out of preferential use altogether."
+    evidence_quality: "Causal (difference-in-differences), f1 source_checked, f2-f3 draft. Shows the rule works as a sourcing lever; silent on net benefit."
+    source_study_ids: [conconi2018final]
+    source_finding_ids: [conconi2018final-f1, conconi2018final-f2, conconi2018final-f3]
+
+  - case_id: IOP-009
+    countries: [EUU, WLD]
+    sector: "Regulated manufactured goods (EU/EFTA harmonisation and mutual recognition)"
+    instruments: [mutual_recognition_standards, rules_of_origin]
+    mechanism: "compatibility: harmonised standards and mutual recognition raise trade among participants; restrictive origin rules in recognition agreements turn creation into diversion."
+    evidence_kind: active_coordination
+    reciprocal_commitments: "EU directives (harmonisation); EU-third-country mutual recognition agreements."
+    rationale: "Lower duplicated conformity-assessment costs."
+    benefits: "Harmonisation raises the probability and volume of intra-participant trade [chen2008regionalism-f1]; MRAs without restrictive origin rules raise imports from members and third countries, most for lower-income outsiders [chen2008regionalism-f4]."
+    distribution: "Harmonisation lowers imports from the rest of the world [chen2008regionalism-f2]; MRAs with restrictive origin rules reduce imports from excluded countries [chen2008regionalism-f3]; poorer outsiders bear most diversion [chen2008regionalism-f5, draft]."
+    burden_sharing: "Not addressed."
+    trade_investment_effects: "Creation inside, diversion outside, with design (origin rules) deciding the balance."
+    resilience_effects: "Not assessed."
+    costs_barriers: "Few MRAs in the sample."
+    evidence_quality: "Associational; f1-f4 source_checked, f5 draft. The clearest corpus evidence that a compatibility design choice (open vs restrictive origin) is associated with who gains; few agreements, not causal."
+    source_study_ids: [chen2008regionalism]
+    source_finding_ids: [chen2008regionalism-f1, chen2008regionalism-f2, chen2008regionalism-f3, chen2008regionalism-f4, chen2008regionalism-f5]
+
+  - case_id: IOP-010
+    countries: [WLD]
+    sector: "Tariff agreements (GATT/WTO)"
+    instruments: [reciprocal_market_access, trade_liberalization]
+    mechanism: "compatibility: reciprocity plus non-discrimination neutralise the terms-of-trade externality that makes unilateral policy inefficient; discriminatory arrangements let externalities pass through."
+    evidence_kind: active_coordination
+    reciprocal_commitments: "Reciprocal tariff concessions under MFN."
+    rationale: "Non-cooperative tariffs shift costs onto foreign exporters via world prices, so unilateral outcomes are inefficient [bagwell1999economic-f1, draft]."
+    benefits: "Agreements that remove only the terms-of-trade motive are efficient even if governments keep domestic distributional goals [bagwell1999economic-f2, draft]."
+    distribution: "With many countries, reciprocity delivers efficiency only together with MFN [bagwell1999economic-f3, draft]."
+    burden_sharing: "Reciprocity is the burden-sharing rule."
+    trade_investment_effects: "Free trade areas are incompatible with an efficient reciprocity-based system; customs unions only among similar partners with MFN external tariffs [bagwell1999economic-f4, draft]."
+    resilience_effects: "Not modelled."
+    costs_barriers: "Tariffs only: no subsidies, standards, imperfect competition or security externalities [bagwell1999economic-f1 limitation]."
+    evidence_quality: "Theory (draft). Bears on whether coordination is incentive-compatible; does not show that industrial-policy coordination is."
+    source_study_ids: [bagwell1999economic]
+    source_finding_ids: [bagwell1999economic-f1, bagwell1999economic-f2, bagwell1999economic-f3, bagwell1999economic-f4]
+
+  - case_id: IOP-011
+    countries: [EUU]
+    sector: "COVID-19 vaccines (pooled emergency procurement)"
+    instruments: [joint_procurement, advance_market_commitment, demand_aggregation, export_control]
+    mechanism: "positive and negative: pooled purchasing gives bargaining weight and equal access across members, but slow joint decisions and weak contract terms cost time, and the portfolio concentrated on one supplier (new dependency)."
+    evidence_kind: active_coordination
+    reciprocal_commitments: "Member States delegated negotiation to a Joint Negotiation Team; an export authorisation scheme ran in 2021 (study policy-case record, not a finding)."
+    rationale: "Avoid intra-EU bidding and secure equal access."
+    benefits: "Doses for all EU adults plus donations by end-2021 [eca2022eu-f1]."
+    distribution: "Equal access across members (design intent); not evaluated against national procurement."
+    burden_sharing: "Commission-led contracts on behalf of Member States; cost shares not examined in the findings."
+    trade_investment_effects: "Capacity growth largely reflected firms' commercial responses; the industrial scale-up task force's effect is unclear [eca2022eu-f5, draft]."
+    resilience_effects: "Portfolio spread across eight candidates and four technologies but by 2022-2023 depended mainly on one supplier [eca2022eu-f2]; shortfalls in early 2021, with procurement later than the UK and US [eca2022eu-f3]."
+    costs_barriers: "Most contracts lacked delivery-priority or disruption terms [eca2022eu-f4]; no evaluation or benchmarking built in [eca2022eu-f6]."
+    evidence_quality: "Descriptive audit, no counterfactual; mostly source_checked, f5 draft. The only corpus case of active coordination of an industrial-supply objective."
+    source_study_ids: [eca2022eu]
+    source_finding_ids: [eca2022eu-f1, eca2022eu-f2, eca2022eu-f3, eca2022eu-f4, eca2022eu-f5, eca2022eu-f6]
+
+  - case_id: IOP-012
+    countries: [WLD]
+    sector: "Economy-wide R&D"
+    instruments: [basic_research_funding, applied_rd_grant]
+    mechanism: "positive: knowledge spillovers through imports from R&D-intensive partners."
+    evidence_kind: trade_integration
+    reciprocal_commitments: "None."
+    rationale: "Partners' R&D raises domestic productivity, especially for small economies."
+    benefits: "Own R&D stock and import-weighted partner R&D stocks are positively associated with TFP [coe1995international-f1, coe1995international-f2, abstract-only]."
+    distribution: "About a quarter of the productivity benefit of G7 R&D is captured by trading partners [coe1995international-f3, abstract-only]."
+    burden_sharing: "Not addressed; large economies fund, partners benefit."
+    trade_investment_effects: "Import channel assumed."
+    resilience_effects: "Not assessed."
+    costs_barriers: "Correlational; the spillover share is derived from elasticities and not checked against tables."
+    evidence_quality: "Associational and abstract-only. Weak; contested literature (curation note)."
+    source_study_ids: [coe1995international]
+    source_finding_ids: [coe1995international-f1, coe1995international-f2, coe1995international-f3]
+
+  - case_id: IOP-013
+    countries: [USA, KOR, JPN, DEU, NLD, TWN, CHN]
+    sector: "Innovation-intensive sectors (targeted R&D support)"
+    instruments: [international_rd_collaboration, applied_rd_grant]
+    mechanism: "positive (proposed): coordinating innovation support across borders could internalise spillovers that unilateral targeting leaves to others."
+    evidence_kind: active_coordination
+    reciprocal_commitments: "Proposed only (e.g. Horizon Europe cited as an example by the authors)."
+    rationale: "Unilateral targeting pays mainly where knowledge spillovers are mostly domestic."
+    benefits: "Modelled gains from targeting are largest for the US, then Korea and Japan, and much smaller for economies whose spillovers come mostly from abroad [garciamacia2025industrial-f3]; just under 3 percent welfare for the US absent frictions [garciamacia2025industrial-f1]."
+    distribution: "Domestic citation shares range from about 70 percent (US) to about 10 percent in many European economies [garciamacia2025industrial-f3 conditions], so the US gains most from acting alone and has the weakest incentive to coordinate."
+    burden_sharing: "Not modelled."
+    trade_investment_effects: "Not modelled."
+    resilience_effects: "Not modelled."
+    costs_barriers: "Coordination benefit asserted, not modelled; strategic interaction between economies excluded [garciamacia2025industrial-f3 limitation]; capture and allocation errors erode gains [garciamacia2025industrial-f2]."
+    evidence_quality: "Modelled; source_checked. A normative proposal, not evidence that coordination works."
+    source_study_ids: [garciamacia2025industrial]
+    source_finding_ids: [garciamacia2025industrial-f1, garciamacia2025industrial-f2, garciamacia2025industrial-f3]
+
+  - case_id: IOP-014
+    countries: [WLD, USA, JPN, CHN]
+    sector: "Supply-chain resilience (cross-sector)"
+    instruments: [supplier_diversification_support]
+    mechanism: "positive and negative: integration insures against idiosyncratic domestic shocks and transmits foreign shocks; low short-run substitutability makes specific foreign inputs a dependency; diversification across home and foreign suppliers is a compatibility option."
+    evidence_kind: trade_integration
+    reciprocal_commitments: "None."
+    rationale: "Resilience to disruption."
+    benefits: "Fully renationalised supply chains give no average resilience gain in the 2020 lockdown model [bonadio2021global-f1]; renationalising any single sector changes little [bonadio2021global-f3]; with CES demand, a subsidy to diversification across a home and a foreign supplier dominates reshoring or offshoring subsidies [grossman2023supply-f1, draft, theory]."
+    distribution: "Countries with milder shocks than partners would fall less under renationalisation; harsh-lockdown countries more [bonadio2021global-f2]; real consumption falls about 2.5 points more under renationalisation [bonadio2021global-f5, draft]."
+    burden_sharing: "Not addressed."
+    trade_investment_effects: "About a quarter of the modelled lockdown GDP decline came from foreign shocks transmitted through supply chains [bonadio2021global-f4]."
+    resilience_effects: "After the 2011 Tohoku shock, US affiliates of Japanese firms cut output roughly in proportion to lost Japanese inputs [boehm2019input-f1]; short-run substitution elasticities are about 0.2-0.6 [boehm2019input-f2, draft]; the aggregate US dip was small [boehm2019input-f3, draft]. Japan adjusted to China's 2010 rare-earth embargo and avoided most of its bite [gholz2021market-f1, abstract-only]. Firms may over-invest in resilience in some demand conditions, so the optimal policy can be a tax [grossman2023supply-f2]."
+    costs_barriers: "Two instruments are generally needed, one for diversification and one for location [grossman2023supply-f3]; renationalisation helps only when the home shock is milder than partners', which policy cannot know in advance [bonadio2021global-f2 conditions]."
+    evidence_quality: "Mixed: causal (Boehm et al.), modelled (Bonadio et al.), theory (Grossman et al.), abstract-only case (Gholz and Hughes). Allied sourcing evidence is inferred, not tested."
+    source_study_ids: [bonadio2021global, boehm2019input, grossman2023supply, gholz2021market]
+    source_finding_ids: [bonadio2021global-f1, bonadio2021global-f2, bonadio2021global-f3, bonadio2021global-f4, bonadio2021global-f5, boehm2019input-f1, boehm2019input-f2, boehm2019input-f3, grossman2023supply-f1, grossman2023supply-f2, grossman2023supply-f3, gholz2021market-f1]
+
+  - case_id: IOP-015
+    countries: [IDN, LTU]
+    sector: "Manufacturing inputs and foreign direct investment"
+    instruments: [trade_liberalization, supplier_development]
+    mechanism: "positive: access to foreign inputs and partly foreign-owned investment raises domestic productivity; ownership structure decides whether suppliers benefit."
+    evidence_kind: trade_integration
+    reciprocal_commitments: "Indonesia's input-tariff cuts followed WTO (Uruguay Round) commitments (study policy-case record)."
+    rationale: "Inputs embody technology; foreign buyers transfer know-how to local suppliers."
+    benefits: "A 10 point input-tariff cut raised importing plants' TFP by about 12-13 percent [amiti2007trade-f1]; downstream foreign presence associated with higher supplier productivity [javorcik2004does-f1]."
+    distribution: "Gains accrue to input importers; the IV coefficient for non-importers is insignificant [amiti2007trade-f2]. Supplier spillovers come from partially foreign-owned affiliates, not wholly owned ones [javorcik2004does-f3]; no horizontal spillover [javorcik2004does-f2, draft]."
+    burden_sharing: "Not applicable."
+    trade_investment_effects: "Output-tariff competition effect shrinks once input tariffs are included [amiti2007trade-f3]; upstream foreign presence carries a negative coefficient [javorcik2004does-f4, draft]."
+    resilience_effects: "Not assessed."
+    costs_barriers: "Ownership structure is chosen by investors, so the joint-venture result is not a policy effect [javorcik2004does-f3 limitation]."
+    evidence_quality: "Amiti and Konings causal (IV), source_checked; Javorcik associational, mixed checked/draft. Mirror of the input-tariff cost in IOP-007."
+    source_study_ids: [amiti2007trade, javorcik2004does]
+    source_finding_ids: [amiti2007trade-f1, amiti2007trade-f2, amiti2007trade-f3, javorcik2004does-f1, javorcik2004does-f2, javorcik2004does-f3, javorcik2004does-f4]

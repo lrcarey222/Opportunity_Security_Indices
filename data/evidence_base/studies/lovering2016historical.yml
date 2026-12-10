@@ -1,0 +1,119 @@
+study:
+  study_id: lovering2016historical
+  title: "Historical construction costs of global nuclear power reactors"
+  authors: ["Lovering, Jessica R.", "Yip, Arthur", "Nordhaus, Ted"]
+  year: 2016
+  journal_or_publisher: "Energy Policy"
+  doi: "10.1016/j.enpol.2016.01.011"
+  working_paper_id: ""
+  url: "https://doi.org/10.1016/j.enpol.2016.01.011"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: "Assembles reactor-specific overnight construction cost data for 349 reactors in seven countries (US, France, Canada, West Germany, Japan, India, South Korea), covering 58 percent of reactors built worldwide between 1960 and 2010, to widen an evidence base that had relied on US and French cost series from the 1970s and 1980s. Per the abstract, cost trends differ by era, country and experience; the steep US escalation is not universal, other countries show much milder escalation and some show absolute declines, and the authors conclude there is no inherent escalation trend in nuclear construction. This directly challenges the generality of Grubler's negative-learning finding for France. The paper was contested in a published reply by Koomey, Hultman and Grubler (2017); the main dispute, as summarised in sources consulted, is the use of overnight costs that exclude financing during construction. The full text was not read, so no estimates are recorded."
+  research_designs: [descriptive_statistics, historical_comparative]
+  primary_design: descriptive_statistics
+  pillars: [sectors, institutions]
+  themes: [sequencing]
+  countries: [USA, FRA, CAN, DEU, JPN, IND, KOR]
+  technologies: [nuclear]
+  study_period: "1960-2010"
+  funding_conflicts: "Not checked (full text not read). Authors were affiliated with the Breakthrough Institute, a pro-nuclear advocacy research organisation (affiliation from public sources)."
+  full_text_availability: abstract_only
+  sources_consulted: ["https://api.crossref.org/works?query.bibliographic=Historical+construction+costs+of+global+nuclear+power+reactors", "https://api.openalex.org/works/doi:10.1016/j.enpol.2016.01.011", "https://thebreakthrough.org/articles/historical-construction-costs-of-global-nuclear-power-reactors"]
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and OpenAlex. The article is listed as hybrid open access on ScienceDirect, but automated download was blocked (403) and the CORE and DiVA copies were unreachable; only the abstract (OpenAlex) and the authors' institute blog summary were read. Full text should be read before verification; a public cost dataset is linked from the blog."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Full text not read; descriptive cost series."}
+    identification_strategy: {rating: not_applicable, note: "Descriptive; no causal identification."}
+    measurement_quality: {rating: unclear, note: "Reactor-level overnight costs from mixed national sources; excluding interest during construction was the central criticism in the published reply."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: high, note: "349 reactors in seven countries, 58 percent of reactors built 1960-2010 (abstract)."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Not read; contested in a published reply."}
+    external_validity: {rating: moderate, note: "Multi-country coverage improves generality relative to single-country studies."}
+    transparency_reproducibility: {rating: high, note: "Cost dataset published by the authors' institute."}
+    conflicts_of_interest: {rating: moderate, note: "Authors at a pro-nuclear advocacy research organisation; not a finding of bias, but relevant to a contested cost question."}
+    neis_relevance: {rating: high, note: "Tests whether cost escalation in nuclear scale-up is inherent or depends on institutions and era."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Countries included depend on data availability; countries with cost disclosure may differ."}
+    policy_endogeneity: {level: not_applicable, note: "No treatment effect estimated."}
+    reverse_causality: {level: not_applicable, note: "No treatment effect estimated."}
+    omitted_variables: {level: unclear, note: "Not read."}
+    pre_trend_violation: {level: not_applicable, note: "Not a panel causal design."}
+    anticipation_effects: {level: not_applicable, note: "Not applicable."}
+    treatment_heterogeneity: {level: some_concerns, note: "Country averages mix very different institutional settings and eras."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Only completed reactors have full cost histories; cancelled projects are excluded."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: some_concerns, note: "Currency conversion and the overnight-cost definition affect cross-country comparisons."}
+  us_applicability: {rating: moderate, note: "The US is the outlier with the steepest escalation; whether others' institutions (single vendor-utility, standard designs) transfer to the US is the open question."}
+
+policy_cases:
+  - policy_case_id: lovering2016historical-pc1
+    program: "National nuclear reactor construction programmes in seven countries"
+    instrument_ids: [sectoral_policy_package]
+    objective: "Build nuclear generating capacity."
+    rationales: [none_identified]
+    rationale_evidence: "Descriptive cost history; does not evaluate the rationale for state support."
+    barriers: [construction_risk, high_upfront_capital]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [nuclear]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Countries entered at different times; later entrants imported designs."
+    implementation_period: "1960-2010"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: ""
+    institutional_arrangements: "Varies by country; not read in detail."
+
+findings:
+  - finding_id: lovering2016historical-f1
+    policy_case_id: lovering2016historical-pc1
+    research_question: "Is cost escalation inherent to scaling up nuclear construction, or does it vary with institutions and era?"
+    pillar: sectors
+    outcome_id: cost_per_unit_capacity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Across 349 reactors in seven countries, overnight construction cost trends vary widely by era, country and experience; in contrast to the rapid US escalation, many countries saw much milder escalation and some countries and eras saw absolute cost declines, leading the authors to conclude that there is no inherent cost escalation trend in nuclear technology."
+    mechanism: "Not tested in the abstract; the authors' summary points to standardisation, multi-unit siting, single developers and regulatory stability."
+    conditions: "Overnight costs, excluding financing during construction."
+    limitations: "Abstract-level extraction. Overnight costs exclude interest during construction, which grows with construction delays; this was the focus of the published reply by Koomey, Hultman and Grubler (2017)."
+    design_features_tested: []
+    source_location: "Abstract, p. 371"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: softened 'outside the US escalation was much milder' to the abstract's 'much milder cost escalation in many countries' (OpenAlex abstract). Full text not accessible (ScienceDirect blocked); status left at abstract_reviewed."
+  - finding_id: lovering2016historical-f2
+    policy_case_id: lovering2016historical-pc1
+    research_question: "How did US nuclear construction costs evolve relative to other countries?"
+    pillar: sectors
+    outcome_id: cost_per_unit_capacity
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The United States experienced rapid cost escalation in nuclear construction, which the authors contrast with much milder escalation in many of the other six countries."
+    mechanism: "Not read."
+    conditions: "US reactors, especially those under construction around the late 1970s (per the authors' summary)."
+    limitations: "Abstract-level extraction; country-specific magnitudes not read."
+    design_features_tested: []
+    source_location: "Abstract, p. 371"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: softened 'the exception rather than the rule' to the abstract's contrast framing (OpenAlex abstract). Full text not accessible; status left at abstract_reviewed."
+
+effect_estimates: []

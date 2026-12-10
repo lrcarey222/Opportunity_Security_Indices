@@ -1,0 +1,279 @@
+study:
+  study_id: wang2026incidence
+  title: "The Incidence of the US-China Solar Trade War"
+  authors: ["Wang, Wenjun", "Houde, Sebastien"]
+  year: 2026
+  journal_or_publisher: "Journal of the Association of Environmental and Resource Economists, 13(1), 41-75"
+  doi: "10.1086/736763"
+  working_paper_id: "CER-ETH Economics Working Paper 22/372"
+  url: "https://doi.org/10.3929/ethz-b-000543961"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CER-ETH Economics Working Paper 22/372 (April 2022), Houde and Wang, version read", url: "https://doi.org/10.3929/ethz-b-000543961", relation: earlier_working_paper}
+    - {label: "SSRN version (2023)", url: "https://doi.org/10.2139/ssrn.4441906", relation: earlier_working_paper}
+  summary: "The study estimates who bore the costs of US anti-dumping and countervailing duties (and later safeguard and Section 301 tariffs) on Chinese solar panels between 2012 and 2018. It estimates a structural model of the US residential solar market on installation-level data, with random-coefficient household demand and a vertical oligopoly linking panel manufacturers and local installers, including inertia in installer-supplier relationships. Counterfactual removal of the tariffs raises US residential solar demand by about 17 percent, transfers large losses from Chinese manufacturers, US consumers and (in one model) installers, while US manufacturers gain almost nothing. Pass-through to installed-system prices exceeds one in all three supply models. Forgone emissions reductions add an environmental cost. Results are model-based and limited to the residential segment."
+  research_designs: [structural_model, descriptive_statistics]
+  primary_design: structural_model
+  pillars: [sectors, tools]
+  themes: [political_economy]
+  countries: [USA, CHN]
+  technologies: [solar]
+  study_period: "2012-2018"
+  funding_conflicts: "Not reported in the version read; Wang is employed by the Agricultural Bank of China; paper revises Wang's PhD chapter."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://www.research-collection.ethz.ch/handle/20.500.11850/543961", "https://api.crossref.org/works/10.1086/736763"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Hinted Houde and Wang study verified via Crossref: published in JAERE 2026 with Wang as first author, so the id uses wang2026. Read the open ETH Research Collection working paper (April 2022): abstract, introduction, background, model-fit discussion, Tables 5 and 8, conclusion. Published version not read; numbers may have changed."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Counterfactuals are internally consistent with an estimated model, but causal only within its assumptions."}
+    identification_strategy: {rating: moderate, note: "BLP-style instruments for price; supply conduct chosen among three models that fit similarly."}
+    measurement_quality: {rating: high, note: "LBNL Tracking the Sun installation-level prices, sizes and panel brands."}
+    counterfactual_credibility: {rating: moderate, note: "Assumes statutory tariffs are effective in the baseline; circumvention examined only in sensitivity tests."}
+    sample_coverage: {rating: moderate, note: "Residential segment only; utility-scale, where most imported modules go, is excluded."}
+    statistical_uncertainty: {rating: low, note: "Welfare counterfactuals reported without confidence intervals in the tables read."}
+    robustness: {rating: moderate, note: "Three vertical-conduct models, 50 percent effective tariff and no-inertia scenarios."}
+    external_validity: {rating: moderate, note: "Solar-specific; pre-IRA, before US module manufacturing expansion."}
+    transparency_reproducibility: {rating: moderate, note: "Public LBNL data; code availability not stated."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Directly on clean-energy trade remedies, downstream deployment and domestic manufacturer gains."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Structural counterfactual, no treatment assignment."}
+    policy_endogeneity: {level: some_concerns, note: "Tariff timing coincided with falling global module costs and Chinese subsidy changes absorbed by the model."}
+    reverse_causality: {level: not_applicable, note: "Simulation."}
+    omitted_variables: {level: some_concerns, note: "State incentives and net-metering changes enter as controls only as modelled."}
+    pre_trend_violation: {level: not_applicable, note: "No DiD."}
+    anticipation_effects: {level: unclear, note: "Static model ignores stockpiling ahead of duties."}
+    treatment_heterogeneity: {level: some_concerns, note: "Installer losses appear in one supply model only."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Manufacturers that exited (e.g. Suntech) are represented only through observed market shares."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: high, note: "Distribution of losses depends on vertical conduct; static model omits capacity investment and learning by US producers."}
+  us_applicability: {rating: high, note: "US solar trade remedies are ongoing; but the study predates IRA manufacturing credits that change the domestic response."}
+
+policy_cases:
+  - policy_case_id: wang2026incidence-pc1
+    program: "US anti-dumping and countervailing duties on Chinese solar cells and modules (2012, 2014), Section 201 safeguard (2018) and Section 301 tariffs (2018)"
+    instrument_ids: [antidumping_cvd, safeguard, tariff]
+    objective: "Offset Chinese subsidies and dumping and protect US solar manufacturers."
+    rationales: [none_identified]
+    rationale_evidence: "Study cites Chinese subsidies as the trigger but does not test a market-failure or security rationale for protection."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [solar]
+    supply_chain_nodes: [Components, Assembly, Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: industrial_scaling
+    industrial_maturity: transition_retooling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US module manufacturing small and shrinking relative to Chinese scale over the period."
+    implementation_period: "2012-2018"
+    policy_intensity: "AD duties 18-250 percent and CVD 15-16 percent by firm (2012 wave); 2014 wave CVD about 27.6-49.8 percent; 30 percent safeguard from 2018 stepping down; 25 percent Section 301."
+    eligibility: "Chinese-origin cells and modules; safeguard global."
+    conditionality: "None."
+    design_features: [targeting_precision]
+    complementary_policies: "No domestic manufacturing support modelled; federal ITC and state incentives on demand side."
+    institutional_arrangements: "Commerce/ITC trade-remedy process; presidential safeguard."
+
+findings:
+  - finding_id: wang2026incidence-f1
+    policy_case_id: wang2026incidence-pc1
+    research_question: "Did solar trade protection slow domestic deployment?"
+    pillar: sectors
+    outcome_id: deployment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "Without the duties, US residential solar demand would have been about 17-18 percent higher across the three supply models."
+    mechanism: "Duties raise panel costs, passed through with mark-ups to installed-system prices."
+    conditions: "Residential market; tariffs assumed fully effective."
+    limitations: "Excludes utility-scale; static model; no uncertainty reported."
+    design_features_tested: []
+    source_location: "Table 5 Panel A, p. 53; Introduction p. 4"
+    strategic_choices: [accelerate, preserve]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at ETH WP 22/372 Table 5 Panel A Total (17.2/18.0/18.1 percent), p. 53; Introduction p. 4; Section 7.2.1 pp. 31-32"
+  - finding_id: wang2026incidence-f2
+    policy_case_id: wang2026incidence-pc1
+    research_question: "Did the duties deliver gains to US solar manufacturers?"
+    pillar: sectors
+    outcome_id: producer_rents
+    effect_sign: mixed
+    assessment: "null"
+    causal_designation: causal_structural
+    principal_result: "US manufacturers' modelled gain from the duties is negligible (a few million 2015 dollars or zero, depending on the supply model), far below losses to US consumers and installers."
+    mechanism: "Small US market share; Korean and other producers, not US firms, capture diverted demand."
+    conditions: "Static model; no capacity expansion or learning by US firms."
+    limitations: "Cannot capture dynamic effects such as plant survival or new investment."
+    design_features_tested: []
+    source_location: "Table 5 Panel B, p. 53; Introduction p. 4"
+    strategic_choices: [preserve, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at ETH WP 22/372 Table 5 Panel B, U.S. Manufacturers -4.6/0/-3.8 (2015$ million), p. 53; p. 32 says US manufacturers gained little"
+  - finding_id: wang2026incidence-f3
+    policy_case_id: wang2026incidence-pc1
+    research_question: "Who bore the incidence of solar duties domestically?"
+    pillar: tools
+    outcome_id: consumer_welfare
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "In the estimation sample, US consumers lost roughly 330-370 million 2015 dollars of surplus; installers lost about 290 million under the linear-contract model and about 270 million under Model 2 but nothing under Model 3; tariff revenue does not offset the combined consumer and installer losses in the main model."
+    mechanism: "Pass-through of duties along the vertical chain."
+    conditions: "Distribution across consumers and installers depends on vertical conduct assumption."
+    limitations: "Model-dependent installer incidence. Welfare values are for the estimation sample, about 21.6 percent of US solar PV installations (p. 32), not national totals."
+    design_features_tested: []
+    source_location: "Table 5 Panel B, p. 53; Conclusion pp. 35-36"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: corrected. Table 5 Panel B (p. 53) gives installer losses of 291.8 (Model 1) and 266.1 (Model 2; the column is misaligned in the PDF text, recovered from the Total row) and 0 only under Model 3, so 'zero under the alternatives' was wrong. Added that the welfare values cover the estimation sample (21.6 percent of US installations, p. 32)."
+  - finding_id: wang2026incidence-f4
+    policy_case_id: wang2026incidence-pc1
+    research_question: "How fully do trade remedies on clean-energy components pass through to deployment prices?"
+    pillar: tools
+    outcome_id: consumer_prices
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "Pass-through of the tariff to final installed-system prices exceeds one in all supply models (about 1.16 to 1.35), so buyers pay more than the tariff."
+    mechanism: "Market power upstream and among local installers produces overshifting."
+    conditions: "Imperfectly competitive installer markets."
+    limitations: "Headline 1.35 is from Model 1; other models give about 1.16."
+    design_features_tested: []
+    source_location: "Table 8 col. 5, p. 56"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at ETH WP 22/372 Table 8 col. 5 (1.35 Model 1; 1.17 Model 2; 1.16 Model 3, with inertia), p. 56; p. 33 text"
+  - finding_id: wang2026incidence-f5
+    policy_case_id: wang2026incidence-pc1
+    research_question: "Do trade remedies on clean-energy goods carry environmental costs?"
+    pillar: sectors
+    outcome_id: emissions
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "Lower solar adoption meant forgone CO2 reductions of about 7 million tons in the main scenario, valued at roughly a quarter of a billion 2015 dollars."
+    mechanism: "Displaced fossil generation from installations that did not occur."
+    conditions: "Emission factors and social cost of carbon assumed."
+    limitations: "Residential only; displacement factors assumed. The Table 5 values cover the estimation sample (21.6 percent of US installations); the authors scale them to about $1.2 billion for the whole United States (pp. 4, 32)."
+    design_features_tested: []
+    source_location: "Table 5 Panel C, p. 53"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: Table 5 Panel C values (7.0 Mt, 253.3 million) confirmed at p. 53, but the limitation calling the $1.2 billion figure inconsistent was wrong: p. 32 explains it is the sample value scaled to the whole US (sample = 21.6 percent of installations). Limitation rewritten."
+
+effect_estimates:
+  - estimate_id: wang2026incidence-e1
+    finding_id: wang2026incidence-f1
+    outcome_measure: "Change in total US residential solar PV demand from removing all tariffs"
+    treatment_measure: "Removal of all modelled US tariffs on Chinese solar panels in the 2012-2018 sample (the paper describes them as the anti-dumping and countervailing duties; the July 2018 Section 301 tariff falls after the sample)"
+    estimate: 17.2
+    unit: "percent"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Structural demand and vertical supply model, counterfactual simulation"
+    specification: "Model 1 (linear vertical contracts), with inertia; Models 2-3 give 18.0 and 18.1"
+    time_horizon: "2012-2018"
+    baseline: "Observed tariffs at statutory rates"
+    geography: USA
+    technology: solar
+    transferability: "US residential solar."
+    source_location: "Table 5, Panel A, Total row, Model 1, p. 53"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: 17.2 percent (Models 2-3 18.0, 18.1) confirmed at Table 5 Panel A, p. 53. Corrected treatment_measure: the paper describes the scenario as removing the anti-dumping and countervailing duties on Chinese panels over 2012-2018; it does not model the July 2018 Section 301 tariff, which falls after the sample."
+  - estimate_id: wang2026incidence-e2
+    finding_id: wang2026incidence-f2
+    outcome_measure: "Change in US manufacturers' profits from removing all tariffs"
+    treatment_measure: "Removal of tariffs on Chinese panels"
+    estimate: -4.6
+    unit: "million 2015 USD"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Structural counterfactual simulation"
+    specification: "Model 1; Model 2 gives 0 and Model 3 gives -3.8; estimation sample covering about 21.6 percent of US installations (p. 32)"
+    time_horizon: "2012-2018"
+    baseline: "Observed tariffs"
+    geography: USA
+    technology: solar
+    transferability: "US residential solar."
+    source_location: "Table 5, Panel B, U.S. Manufacturers row, Model 1, p. 53"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: -4.6 (0, -3.8) confirmed at Table 5 Panel B, p. 53. Corrected population: values are for the estimation sample (21.6 percent of US installations, p. 32), now noted in specification."
+  - estimate_id: wang2026incidence-e3
+    finding_id: wang2026incidence-f3
+    outcome_measure: "Change in US consumer surplus from removing all tariffs"
+    treatment_measure: "Removal of tariffs on Chinese panels"
+    estimate: 369.6
+    unit: "million 2015 USD"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Structural counterfactual simulation"
+    specification: "Model 1; Models 2-3 give about 331; estimation sample covering about 21.6 percent of US installations (p. 32)"
+    time_horizon: "2012-2018"
+    baseline: "Observed tariffs"
+    geography: USA
+    technology: solar
+    transferability: "US residential solar."
+    source_location: "Table 5, Panel B, Consumer Surplus row, Model 1, p. 53"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: 369.6 (331.7, 331.0) confirmed at Table 5 Panel B, p. 53. Corrected population: values are for the estimation sample (21.6 percent of US installations, p. 32), now noted in specification."
+  - estimate_id: wang2026incidence-e4
+    finding_id: wang2026incidence-f4
+    outcome_measure: "Pass-through of tariff to final purchase price of PV systems with Chinese panels"
+    treatment_measure: "Tariff on Chinese manufacturers"
+    estimate: 1.35
+    unit: "dollars of final price per dollar of tariff"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Structural equilibrium simulation"
+    specification: "Model 1 with inertia term; Model 2 gives 1.17, Model 3 gives 1.16"
+    time_horizon: "2012-2018"
+    baseline: "No tariff"
+    geography: USA
+    technology: solar
+    transferability: "US residential solar."
+    source_location: "Table 8, col. 5, Model 1 with inertia, p. 56"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at ETH WP 22/372 Table 8 col. 5, Model 1 with inertia term, 1.35, p. 56"

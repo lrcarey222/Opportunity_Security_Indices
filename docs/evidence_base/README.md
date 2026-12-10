@@ -1,0 +1,64 @@
+# NEIS Industrial Policy Evidence Base
+
+A structured, extensible evidence base on which industrial-policy instruments work, against which investment barriers,
+under which conditions, in which combinations, and with what consequences. It is built to test NEIS's own claims and
+can conclude that they are unsupported.
+
+**Status (v0.1.0, 2026-12-09):** minimum viable corpus of foundational studies extracted by AI agents with an
+independent AI second-pass check of estimates and headline findings. **Nothing is researcher-verified yet.** Treat all
+categories, quality ratings and claim confidences as provisional.
+
+## Documents
+
+| Document | Contents |
+|---|---|
+| [EVIDENCE_BASE_ARCHITECTURE.md](EVIDENCE_BASE_ARCHITECTURE.md) | Purpose, repository audit, place among NEIS products, data model, code layout, verification, integration contracts |
+| [LITERATURE_REVIEW_PROTOCOL.md](LITERATURE_REVIEW_PROTOCOL.md) | Sources, search protocol, screening, citation tracing, update workflow |
+| [EVIDENCE_QUALITY_FRAMEWORK.md](EVIDENCE_QUALITY_FRAMEWORK.md) | Designs, credibility dimensions, bias risks, applicability, synthesis categories |
+| [POLICY_TAXONOMY_CROSSWALKS.md](POLICY_TAXONOMY_CROSSWALKS.md) | Instruments, barriers, rationales, maturity, outcomes mapped to the IPS ontology; proposed extensions |
+| [DATA_DICTIONARY.md](DATA_DICTIONARY.md) | Every table and column |
+| [PAM_EXPORT_SPECIFICATION.md](PAM_EXPORT_SPECIFICATION.md) | Portfolio Allocation Model contract and the verification gate |
+| [INSTRUMENT_EFFECTIVENESS_REVIEW.md](INSTRUMENT_EFFECTIVENESS_REVIEW.md) | Instrument-by-barrier synthesis, additionality, design features |
+| [POLICY_COMPLEMENTARITIES_AND_CONFLICTS.md](POLICY_COMPLEMENTARITIES_AND_CONFLICTS.md) | Interaction module |
+| [POLICY_SEQUENCING_REVIEW.md](POLICY_SEQUENCING_REVIEW.md) | Sequencing module and gateway conditions |
+| [INSTITUTIONAL_EVIDENCE_REVIEW.md](INSTITUTIONAL_EVIDENCE_REVIEW.md) | State capacity and political economy |
+| [INTEROPERABILITY_EVIDENCE_REVIEW.md](INTEROPERABILITY_EVIDENCE_REVIEW.md) | International consequences and coordination |
+| [NEIS_CLAIM_ASSESSMENT.md](NEIS_CLAIM_ASSESSMENT.md) | The 14 NEIS propositions against the evidence |
+| [sectors/](sectors/) | Sector evidence reviews |
+| [RESEARCH_GAPS_AND_PRIORITIES.md](RESEARCH_GAPS_AND_PRIORITIES.md) | What is missing and what to do next |
+| [NEWSROOM_REQUEST_LIST.md](NEWSROOM_REQUEST_LIST.md) | 190 studies to add next (incl. 65 on ARP, IRA, IIJA and CHIPS), with full-text request status (CSV in `data/evidence_base/discovery/`) |
+| [IMPLEMENTATION_REPORT.md](IMPLEMENTATION_REPORT.md) | What was built in v0.1.0 |
+
+## Running it
+
+R only needs `yaml`, `jsonlite` and `curl` (Rscript path on the NEIS Windows machines:
+`C:/Users/<you>/AppData/Local/Programs/R/R-4.4.1/bin/Rscript.exe`).
+
+```
+Rscript scripts/50_build_evidence_base.R --check                 # validate everything, write nothing
+Rscript scripts/50_build_evidence_base.R --files zwick2017tax.yml # validate one record while editing
+Rscript scripts/50_build_evidence_base.R                         # compile, validate, synthesise, export
+Rscript scripts/52_build_evidence_explorer.R                     # outputs/evidence_base/explorer.html
+Rscript scripts/53_query_evidence.R --preset all                 # the nine example policy questions
+Rscript scripts/53_query_evidence.R --barrier demand_uncertainty --maturity first_commercial
+Rscript scripts/51_discover_literature.R                         # run the search protocol (appends the log)
+```
+
+Tests: `testthat::test_file("tests/testthat/test-evidence-base.R")`.
+
+## Research workflow
+
+1. **Discover**: `scripts/51` (OpenAlex) and citation leads (`data/evidence_base/discovery/`). Check
+   `possible_version_of` before adding anything: a published version updates the existing record.
+2. **Extract**: copy `data/evidence_base/STUDY_TEMPLATE.yml` to `studies/<study_id>.yml`. Separate findings for what
+   a policy achieved and what it did not. Estimates only with a precise source location. Write `"null"` in quotes.
+3. **Validate**: `scripts/50 --files <file>` until there are no errors.
+4. **Second-pass check**: someone other than the extractor checks every estimate (sign, magnitude, units, population,
+   treatment, horizon, uncertainty, design, the authors' own interpretation) and sets `source_checked`.
+5. **Researcher verification**: a named researcher sets `researcher_verified` with `verified_by: <name>`; quality
+   ratings change `assessed_by` from `ai_provisional` to their name.
+6. **Curate**: add or update interactions, sequencing, institutional, interoperability cases and claim links in
+   `data/evidence_base/curated/`; update the claim's `last_review_date` and add a `history` line.
+7. **Parameters**: a researcher may approve a parameter only after its source estimates reach
+   `approved_for_model_calibration`.
+8. **Rebuild** (`scripts/50`, `scripts/52`) and commit. Git history keeps earlier assessments.

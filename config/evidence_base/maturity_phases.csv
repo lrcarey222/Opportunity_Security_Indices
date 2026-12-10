@@ -1,0 +1,10 @@
+phase_id,order,label,ips_maturity_id,description
+discovery,1,Discovery,research,Basic and applied research; no working prototype.
+prototype,2,Prototype,research,Working prototype; performance at scale unknown.
+demonstration,3,Demonstration,pilot_demo,Pilot or demonstration plants.
+first_commercial,4,First commercial deployment,foak,First commercial-scale plants of a kind.
+early_replication,5,Early replication,foak,"Second to nth plants; costs and contracts not yet routine."
+industrial_scaling,6,Industrial scaling,scale_up,"Repeatable plants; volume, cost-down and supplier depth."
+mature_competition,7,Mature competition,mature,Established competitive industry.
+transition_retooling,8,Technological transition or retooling,transition,Industry shrinking or converting to a new technology.
+unknown,9,Unknown / not reported,,

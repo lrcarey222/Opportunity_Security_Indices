@@ -1,0 +1,244 @@
+study:
+  study_id: kavlak2018evaluating
+  title: "Evaluating the causes of cost reduction in photovoltaic modules"
+  authors: ["Kavlak, Goksin", "McNerney, James", "Trancik, Jessika E."]
+  year: 2018
+  journal_or_publisher: "Energy Policy 123: 700-710"
+  doi: "10.1016/j.enpol.2018.08.015"
+  working_paper_id: "SSRN 2891516"
+  url: "https://www.osti.gov/biblio/1613333"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "SSRN preprint (2016)", url: "https://doi.org/10.2139/ssrn.2891516", relation: earlier_working_paper}
+  summary: >-
+    Builds an engineering cost equation for crystalline-silicon PV modules and decomposes the roughly 28 dollar-per-watt
+    module cost decline between 1980 and 2012 into changes in its variables (efficiency, materials, silicon price and
+    use, wafer area, plant size, yield). Efficiency gains were the largest single contributor, but the decline was spread
+    across many variables. The authors then assign each variable to higher-level mechanisms by judgement: R&D (public
+    and private together) accounts for most of the decline, scale economies became much more important after 2001, and
+    routine learning-by-doing contributed only a small share. Attributing roughly 60 percent of the decline to
+    market-stimulating policies rests on an assumption that half of R&D was private. The study is an accounting
+    decomposition, not a causal policy evaluation.
+  research_designs: [engineering_economic_model, descriptive_statistics]
+  primary_design: engineering_economic_model
+  pillars: [sectors, tools]
+  themes: [complementarity]
+  countries: [WLD]
+  technologies: [solar]
+  study_period: "1980-2012"
+  funding_conflicts: "US Department of Energy grant DE-EE0006131 (acknowledgements). No conflicts disclosed."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.openalex.org/works?search=Evaluating%20the%20causes%20of%20cost%20reduction", "https://www.osti.gov/servlets/purl/1613333"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex. Read the OSTI-hosted accepted author manuscript (Elsevier user licence); page numbers are manuscript pages, not Energy Policy pagination."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Cost-equation decomposition is internally consistent and avoids double counting; mapping to mechanisms is judgemental."}
+    identification_strategy: {rating: very_low, note: "No identification of policy effects; policy attribution is by assumption."}
+    measurement_quality: {rating: moderate, note: "Compiled engineering and price data from many sources with sensitivity bands."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual without policy."}
+    sample_coverage: {rating: moderate, note: "Global c-Si module industry; three benchmark years."}
+    statistical_uncertainty: {rating: moderate, note: "Uncertainty in input variables propagated; mapping uncertainty shown as ranges."}
+    robustness: {rating: moderate, note: "Alternative mechanism assignments in Fig. S20; conclusions said robust."}
+    external_validity: {rating: moderate, note: "Method transferable; magnitudes specific to PV."}
+    transparency_reproducibility: {rating: high, note: "Cost model and data sources documented in SI."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Bears directly on whether deployment-driven learning or R&D drives clean-tech cost decline."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No treatment assignment."}
+    policy_endogeneity: {level: not_applicable, note: "No policy estimation."}
+    reverse_causality: {level: some_concerns, note: "Cost declines may have caused market growth, not only the reverse."}
+    omitted_variables: {level: some_concerns, note: "Residual 'other' category and p0 lump several drivers."}
+    pre_trend_violation: {level: not_applicable, note: "No panel design."}
+    anticipation_effects: {level: not_applicable, note: "No panel design."}
+    treatment_heterogeneity: {level: some_concerns, note: "Global averages hide country differences."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Technology that succeeded chosen ex post."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: high, note: "Policy share depends on the assumed 50 percent private R&D split and mechanism assignments."}
+  us_applicability: {rating: moderate, note: "Global industry lesson; informs US choices between R&D and deployment support but not domestic manufacturing location."}
+
+policy_cases:
+  - policy_case_id: kavlak2018evaluating-pc1
+    program: "Market-stimulating policies (feed-in tariffs, renewable portfolio standards) and public R&D for PV, globally"
+    instrument_ids: [feed_in_tariff, mandate, basic_research_funding]
+    objective: "Reduce PV module costs"
+    rationales: [learning_externalities, knowledge_spillovers]
+    rationale_evidence: "Assumed; study shows routine learning-by-doing was a small contributor, weakening a pure learning-externality rationale."
+    barriers: [insufficient_scale, technical_uncertainty]
+    country: WLD
+    geographic_scale: global
+    technologies: [solar]
+    supply_chain_nodes: [Refining, Components, Assembly]
+    technical_maturity: early_replication
+    commercial_maturity: industrial_scaling
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1980-2012"
+    policy_intensity: "Not quantified"
+    eligibility: "Not analysed"
+    conditionality: "Not analysed"
+    design_features: [technology_neutrality]
+    complementary_policies: "Public R&D alongside market-stimulating policies"
+    institutional_arrangements: "Multiple national programmes"
+
+findings:
+  - finding_id: kavlak2018evaluating-f1
+    policy_case_id: kavlak2018evaluating-pc1
+    research_question: "Which technical variables drove PV module cost decline?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: decrease
+    assessment: mechanism_only
+    causal_designation: modelled
+    principal_result: "Module efficiency improvement was the largest single contributor to the 1980-2012 cost decline (about a quarter), with the rest spread across non-silicon materials, silicon price, silicon use, wafer area, plant size and yield."
+    mechanism: "Efficiency raises output per unit of every cost component."
+    conditions: "Crystalline-silicon modules; benchmark years 1980, 2001, 2012."
+    limitations: "Accounting decomposition, not a causal estimate."
+    design_features_tested: []
+    source_location: "Section 4.1 and Table 3, p. 16; Conclusions, p. 26"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 3 p. 16 (efficiency -6.30 USD/W, 23 percent of 1980-2012 decline) and Conclusions p. 26"
+  - finding_id: kavlak2018evaluating-f2
+    policy_case_id: kavlak2018evaluating-pc1
+    research_question: "Did routine learning-by-doing drive clean-tech cost decline?"
+    pillar: tools
+    outcome_id: learning
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Public and private R&D together account for about 59 percent of the 1980-2012 decline and scale economies about 22 percent, while routine learning-by-doing accounts for only about 7 percent."
+    mechanism: "Non-routine R&D drove efficiency and materials gains; repeated production mainly improved yield."
+    conditions: "Mechanism assignments by the authors with sensitivity analysis."
+    limitations: "Assignment of variables to R&D versus learning-by-doing is judgemental; public and private R&D cannot be separated."
+    design_features_tested: []
+    source_location: "Section 4.2, Fig. 4, pp. 18-22; Conclusions, p. 26"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Conclusions p. 26 (R&D 59 percent, scale economies 22 percent, routine learning-by-doing 7 percent) and Section 4.2 p. 22 (LBD could be higher under alternative assignments, Fig. S20)"
+  - finding_id: kavlak2018evaluating-f3
+    policy_case_id: kavlak2018evaluating-pc1
+    research_question: "Does the importance of cost-reduction mechanisms change with industrial maturity?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: decrease
+    assessment: mechanism_only
+    causal_designation: modelled
+    principal_result: "After 2001 larger plant size (scale economies) became the largest single contributor, about 36 percent of the smaller 2001-2012 decline, as scale economies moved from a minor to a significant contributor; authors note scale gains may be exhausted as plants reach gigawatt size."
+    mechanism: "Spreading shared infrastructure and fixed costs over larger output; polysilicon capacity scale-up."
+    conditions: "Industrial scaling phase, 2001-2012, as manufacturing concentrated in large Chinese plants."
+    limitations: "Plant size treated as exogenous; scale economies assumed for all non-material costs."
+    design_features_tested: []
+    source_location: "Table 3, p. 16; Conclusions, p. 26"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: Table 3 p. 16 (plant size -1.08 USD/W, 36 percent of 2001-2012 decline) and Conclusions p. 26 confirmed; removed 'approaching R&D in importance', which the readable text does not state (Fig. 4 bar values not legible in the text layer)"
+  - finding_id: kavlak2018evaluating-f4
+    policy_case_id: kavlak2018evaluating-pc1
+    research_question: "How much of PV cost decline is attributable to market-stimulating (deployment) policies?"
+    pillar: tools
+    outcome_id: unit_cost
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "By treating private R&D, scale economies and learning-by-doing as catalysed by market-stimulating policies, the authors attribute about 60 percent of the 1980-2012 decline to those policies, with public R&D a necessary complement."
+    mechanism: "Deployment policies expand markets, inducing private R&D and larger plants."
+    conditions: "Assumes 50 percent of R&D contributions were private."
+    limitations: "Attribution to policy is assumed, not identified; no counterfactual market without policy."
+    design_features_tested: []
+    source_location: "Section 4.2, Fig. 5, p. 19; Conclusions, p. 27"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Fig. 5 p. 19, Section 4.2 p. 22 (about 60 percent under the 50 percent private R&D assumption) and Conclusions p. 27"
+
+effect_estimates:
+  - estimate_id: kavlak2018evaluating-e1
+    finding_id: kavlak2018evaluating-f1
+    outcome_measure: "Module cost change due to efficiency, 1980-2012"
+    treatment_measure: "Change in module efficiency"
+    estimate: -6.30
+    unit: "2015 USD per W (23 percent of total decline)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Cost-change equations from engineering cost model"
+    specification: "Baseline decomposition"
+    time_horizon: "1980-2012"
+    baseline: "Total module cost decline of 27.99 USD per W"
+    geography: WLD
+    technology: solar
+    transferability: "PV-specific."
+    source_location: "Table 3, p. 16 (manuscript)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 3 p. 16 (efficiency -6.30 2015 USD/W, 23 percent; total -27.99)"
+  - estimate_id: kavlak2018evaluating-e2
+    finding_id: kavlak2018evaluating-f3
+    outcome_measure: "Module cost change due to plant size, 2001-2012"
+    treatment_measure: "Change in plant size"
+    estimate: -1.08
+    unit: "2015 USD per W (36 percent of 2001-2012 decline)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Cost-change equations from engineering cost model"
+    specification: "Baseline decomposition"
+    time_horizon: "2001-2012"
+    baseline: "Module cost decline of 3.00 USD per W over 2001-2012"
+    geography: WLD
+    technology: solar
+    transferability: "PV-specific."
+    source_location: "Table 3, p. 16 (manuscript)"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: value confirmed at Table 3 p. 16 (plant size -1.08 2015 USD/W, 36 percent of -3.00); status held at draft because parent finding f3 was corrected"
+  - estimate_id: kavlak2018evaluating-e3
+    finding_id: kavlak2018evaluating-f2
+    outcome_measure: "Share of module cost decline attributed to learning-by-doing, 1980-2012"
+    treatment_measure: "Routine manufacturing experience"
+    estimate: 7
+    unit: "percent of 1980-2012 module cost decline"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Assignment of low-level mechanisms to high-level mechanisms"
+    specification: "Baseline assignment (R&D 59 percent, scale economies 22 percent)"
+    time_horizon: "1980-2012"
+    baseline: ""
+    geography: WLD
+    technology: solar
+    transferability: "Depends on the authors' definition of learning-by-doing as routine and incremental."
+    source_location: "Section 5 Conclusions, p. 26 (manuscript)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Conclusions p. 26 (learning-by-doing 7 percent of 1980-2012 decline)"

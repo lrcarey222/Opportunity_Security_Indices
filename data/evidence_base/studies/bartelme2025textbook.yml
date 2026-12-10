@@ -1,0 +1,295 @@
+study:
+  study_id: bartelme2025textbook
+  title: "The Textbook Case for Industrial Policy: Theory Meets Data"
+  authors: ["Bartelme, Dominick", "Costinot, Arnaud", "Donaldson, Dave", "Rodríguez-Clare, Andrés"]
+  year: 2025
+  journal_or_publisher: "Journal of Political Economy"
+  doi: "10.1086/734129"
+  working_paper_id: "NBER w26193"
+  url: "https://andres.econ.berkeley.edu/papers/BCDR_published.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 26193 (2019)", url: "https://www.nber.org/papers/w26193", relation: earlier_working_paper}
+    - {label: "CEPR Discussion Paper 13931 (2019)", url: "https://repec.cepr.org/repec/cpr/ceprdp/DP13931.pdf", relation: earlier_working_paper}
+  summary: >-
+    Asks how large the welfare gains are from the classic Pigouvian case for industrial policy: subsidising sectors
+    with stronger external economies of scale. The authors estimate sector-level scale elasticities from bilateral
+    trade data for 61 large countries in 2010, using demand-side instruments within a multisector gravity model,
+    and then compute each country's gains from unilateral optimal policy under best-case assumptions (benevolent,
+    fully informed government with trade policy to offset terms-of-trade losses). Scale economies are statistically
+    significant in every two-digit manufacturing sector, but the welfare gains from optimal industrial policy are
+    small, about 1% of GDP on average and about 4% with capital and input-output linkages, because low demand and
+    trade elasticities limit reallocation. The optimal pattern of subsidies is highly sensitive to which trade
+    elasticity estimates are used, which bears on whether governments can identify the right sectors.
+  research_designs: [structural_model, instrumental_variables, general_equilibrium_model]
+  primary_design: structural_model
+  pillars: [sectors]
+  themes: []
+  countries: [WLD, USA]
+  technologies: [manufacturing_general]
+  study_period: "2010 cross-section"
+  funding_conflicts: "Not reported in the sections read; no conflicts disclosed."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://andres.econ.berkeley.edu/papers/BCDR_published.pdf"
+    - "https://api.crossref.org/works/10.1086/734129"
+    - "https://api.openalex.org/works?search=Textbook%20Case%20for%20Industrial%20Policy"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex, Crossref and web search; JPE 133(5):1527-1573 (2025). Read the published version posted on the author's Berkeley page: abstract, introduction pp. 1528-1532, Table 1 p. 1549, Table 2 p. 1557 and concluding remarks pp. 1568-1569."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Scale elasticities identified with demand-shifter IVs inside a gravity model; valid only if model restrictions hold."}
+    identification_strategy: {rating: moderate, note: "Instruments (population x sectoral demand shifters) have strong first stages; exclusion relies on the model."}
+    measurement_quality: {rating: moderate, note: "Standard trade and production data at two-digit level; external trade elasticities imported from literature."}
+    counterfactual_credibility: {rating: moderate, note: "Gains are model counterfactuals relative to laissez-faire."}
+    sample_coverage: {rating: high, note: "61 of the largest economies in 2010."}
+    statistical_uncertainty: {rating: moderate, note: "Clustered SEs adjusted for trade elasticity uncertainty; welfare gains reported without intervals."}
+    robustness: {rating: moderate, note: "Gains fairly robust across trade elasticity sets; optimal policy structure is not."}
+    external_validity: {rating: moderate, note: "Applies to the external-economies rationale only, at two-digit aggregation; other market failures excluded."}
+    transparency_reproducibility: {rating: high, note: "Public data and JPE replication standards."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Quantifies the upper bound of gains from scale-economy targeting, the core sector-targeting rationale."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No treatment assignment."}
+    policy_endogeneity: {level: not_applicable, note: "No observed policy."}
+    reverse_causality: {level: some_concerns, note: "Sector size and productivity jointly determined; addressed with demand-side IVs."}
+    omitted_variables: {level: some_concerns, note: "Supply-side shocks correlated with demand shifters would bias scale elasticities."}
+    pre_trend_violation: {level: not_applicable, note: "Cross-section."}
+    anticipation_effects: {level: not_applicable, note: "No policy event."}
+    treatment_heterogeneity: {level: some_concerns, note: "Two-digit aggregation may average over narrow segments with stronger externalities."}
+    spillovers_to_controls: {level: not_applicable, note: "General equilibrium model."}
+    survivorship_bias: {level: not_applicable, note: "Aggregate data."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: high, note: "Results depend on gravity-model restrictions and imported trade elasticities."}
+  us_applicability: {rating: moderate, note: "Reports US gains from optimal industrial policy directly; but excludes security, resilience, coordination and finance rationales central to NEIS."}
+
+policy_cases:
+  - policy_case_id: bartelme2025textbook-pc1
+    program: "Hypothetical optimal sector-specific (Pigouvian) employment subsidies, with optimal trade taxes, computed country by country"
+    instrument_ids: [operating_cost_subsidy, horizontal_policy_reference]
+    objective: "Correct external economies of scale across manufacturing sectors to maximise national welfare."
+    rationales: [learning_externalities]
+    rationale_evidence: "The study estimates the external scale economies that underpin the rationale and finds them significant but too weakly differentiated, given low elasticities, to yield large gains."
+    barriers: [insufficient_scale]
+    country: WLD
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: ""
+    policy_intensity: "Subsidy equal to the sector's scale elasticity gk/(1+gk) (p. 1557)."
+    eligibility: "All two-digit manufacturing sectors."
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: "Optimal export taxes to neutralise terms-of-trade effects."
+    institutional_arrangements: "Assumes benevolent, fully informed government and no retaliation."
+
+findings:
+  - finding_id: bartelme2025textbook-f1
+    policy_case_id: bartelme2025textbook-pc1
+    research_question: "Are there external economies of scale in manufacturing sectors that justify targeting?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: causal_structural
+    principal_result: "Scale elasticities are positive and statistically significant in every two-digit manufacturing sector, averaging about 0.21 and ranging from 0.11 to 0.31."
+    mechanism: "Demand-driven increases in sector size raise sector productivity, revealed by higher bilateral exports."
+    conditions: "Two-digit sectors; depends on imported trade elasticities."
+    limitations: "Heterogeneity across sectors mostly driven by differences in existing trade elasticity estimates."
+    design_features_tested: []
+    source_location: "Introduction p. 1530; Table 1, p. 1549"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at introduction p. 1530 (average 0.21, range 0.11-0.31), Table 1 p. 1549 and text p. 1551 (significant in every sector)"
+  - finding_id: bartelme2025textbook-f2
+    policy_case_id: bartelme2025textbook-pc1
+    research_question: "How large are the welfare gains from targeting sectors with stronger scale economies?"
+    pillar: sectors
+    outcome_id: social_return
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "Even under best-case assumptions, gains from optimal industrial policy average about 1.08% of GDP (0.59% to 2.06%), larger for more open economies, and about 0.59% for the United States."
+    mechanism: "Low elasticities of substitution between sectors and low trade elasticities mean little labour reallocates toward high-wedge sectors, despite large wedges."
+    conditions: "Unilateral policy, no retaliation, full information, trade policy available."
+    limitations: "Covers only the external-economies rationale at two-digit level; other market failures could yield larger gains."
+    design_features_tested: []
+    source_location: "Introduction p. 1531; Table 2, col. 3, p. 1557"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at introduction p. 1531 (0.59%-2.06%, average 1.08%) and Table 2 col. 3 p. 1557 (US .59)"
+  - finding_id: bartelme2025textbook-f3
+    policy_case_id: bartelme2025textbook-pc1
+    research_question: "Do input-output linkages and capital change the gains from industrial policy?"
+    pillar: sectors
+    outcome_id: social_return
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "Adding input-output linkages and physical capital raises the average gain to about 4.06% of GDP; the authors describe this as meaningful but not miraculous."
+    mechanism: "Larger tax base when gross output is subsidised and cheaper inputs for downstream sectors."
+    conditions: "General environment of Section VI."
+    limitations: "Still assumes benevolent, fully informed governments."
+    design_features_tested: []
+    source_location: "Introduction p. 1532; Concluding remarks p. 1569"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at introduction p. 1532 (1.08% to 4.06%) and concluding remarks p. 1569 ('nothing to spit at, but a miracle it is not')"
+  - finding_id: bartelme2025textbook-f4
+    policy_case_id: bartelme2025textbook-pc1
+    research_question: "Can governments reliably identify which sectors to target?"
+    pillar: sectors
+    outcome_id: social_return
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: causal_structural
+    principal_result: "The structure of optimal industrial policy (which sectors to subsidise most) is very sensitive to the choice of trade elasticity estimates, although the size of the gains is fairly robust."
+    mechanism: "Sectors with higher trade elasticities are estimated to have lower scale elasticities, so different elasticity sets reorder sectors."
+    conditions: ""
+    limitations: "Concerns identification of targets within this framework, not real-world targeting performance."
+    design_features_tested: [{feature: targeting_precision, result: "Ranking of sectors to target is not robust to plausible alternative parameter estimates."}]
+    source_location: "Introduction pp. 1530-1531"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: location corrected: the sensitivity statement is in the introduction text, pp. 1530-1531; footnote 3 is a Pigou quotation, not this result; content otherwise matches"
+  - finding_id: bartelme2025textbook-f5
+    policy_case_id: bartelme2025textbook-pc1
+    research_question: "Does industrial policy pursued without regard to trade effects risk losses?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "Using industrial policy alone while ignoring its terms-of-trade implications leads to large welfare losses in some countries, so gains from fully optimal policy are sometimes below those from trade policy alone."
+    mechanism: "Expanding high-scale sectors lowers their export prices, transferring gains abroad unless offset."
+    conditions: "Open economies facing finite export demand elasticities."
+    limitations: "Stylised optimal-policy comparison."
+    design_features_tested: []
+    source_location: "Section V, Table 2 discussion, p. 1557"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 2 discussion p. 1557"
+
+effect_estimates:
+  - estimate_id: bartelme2025textbook-e1
+    finding_id: bartelme2025textbook-f1
+    outcome_measure: "Scale elasticity (elasticity of sector productivity to sector employment), average across two-digit manufacturing sectors"
+    treatment_measure: "Sector size"
+    estimate: 0.21
+    unit: "elasticity"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "61 countries, 2010"
+    estimation_method: "IV (demand shifters) within multisector gravity model"
+    specification: "Baseline trade elasticities from Giri, Yi and Yilmazkuday (2021); sector range 0.11-0.31"
+    time_horizon: "2010 cross-section"
+    baseline: ""
+    geography: WLD
+    technology: manufacturing_general
+    transferability: "Structural parameter valid within the model's restrictions."
+    source_location: "Introduction p. 1530; Table 1, p. 1549"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at introduction p. 1530, Table 1 col. 2 p. 1549 (IV, 15 sectors, average 0.21) and sample of 61 countries in 2010 (p. 1530)"
+  - estimate_id: bartelme2025textbook-e2
+    finding_id: bartelme2025textbook-f2
+    outcome_measure: "Welfare gain from optimal industrial policy, unweighted average across countries"
+    treatment_measure: "Optimal sector-specific employment subsidies vs laissez-faire"
+    estimate: 1.08
+    unit: "percent of initial income"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "61 countries"
+    estimation_method: "Counterfactual in estimated gravity model"
+    specification: "Baseline Ricardian environment"
+    time_horizon: "Long-run steady state"
+    baseline: "Laissez-faire"
+    geography: WLD
+    technology: manufacturing_general
+    transferability: "Upper bound for the scale-economies rationale only."
+    source_location: "Table 2, col. 3, p. 1557"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 2 col. 3 p. 1557: unweighted average 1.08% of initial income"
+  - estimate_id: bartelme2025textbook-e3
+    finding_id: bartelme2025textbook-f2
+    outcome_measure: "Welfare gain from optimal industrial policy, United States"
+    treatment_measure: "Optimal sector-specific employment subsidies vs laissez-faire"
+    estimate: 0.59
+    unit: "percent of initial income"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Counterfactual in estimated gravity model"
+    specification: "Baseline Ricardian environment"
+    time_horizon: "Long-run steady state"
+    baseline: "Laissez-faire"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Directly US; scale-economies rationale only."
+    source_location: "Table 2, col. 3, p. 1557"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 2 col. 3 p. 1557: United States .59%"
+  - estimate_id: bartelme2025textbook-e4
+    finding_id: bartelme2025textbook-f3
+    outcome_measure: "Welfare gain from optimal industrial policy, average across countries, with capital and input-output linkages"
+    treatment_measure: "Optimal sector-specific subsidies vs laissez-faire"
+    estimate: 4.06
+    unit: "percent of GDP"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "61 countries"
+    estimation_method: "Counterfactual in estimated general model (Section VI)"
+    specification: "Multiple factors and input-output linkages"
+    time_horizon: "Long-run steady state"
+    baseline: "Laissez-faire"
+    geography: WLD
+    technology: manufacturing_general
+    transferability: "Scale-economies rationale only."
+    source_location: "Introduction p. 1532; Concluding remarks p. 1569"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at introduction p. 1532 and concluding remarks p. 1569: 4.06%"

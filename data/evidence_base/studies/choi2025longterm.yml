@@ -1,0 +1,154 @@
+study:
+  study_id: choi2025longterm
+  title: "The Long-Term Effects of Industrial Policy"
+  authors: ["Choi, Jaedo", "Levchenko, Andrei A."]
+  year: 2025
+  journal_or_publisher: "Journal of Monetary Economics"
+  doi: "10.1016/j.jmoneco.2025.103779"
+  working_paper_id: "NBER w29263; CEPR DP16534"
+  url: "https://econpapers.repec.org/RePEc:nbr:nberwo:29263"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 29263 (September 2021, revised)", url: "https://www.nber.org/papers/w29263", relation: earlier_working_paper}
+    - {label: "CEPR Discussion Paper 16534 (2021, revised 2023)", url: "https://ideas.repec.org/p/cpr/ceprdp/16534.html", relation: earlier_working_paper}
+  summary: >-
+    Studies South Korea's Heavy and Chemical Industry drive using historical data on firm-level subsidies (policy
+    loans) and a natural experiment, then embeds the reduced-form estimates in a calibrated heterogeneous-firm model
+    with learning-by-doing and financial frictions. According to the abstracts, subsidised firms kept growing faster
+    than never-subsidised firms for about 30 years after subsidies ended, and a later version reports that firms
+    upstream of subsidised firms also benefited. The model attributes most of the welfare gain to long-run
+    learning-by-doing rather than relief of financial constraints and finds benefits exceeding costs, but the size
+    of the welfare gain differs markedly across versions of the paper. This record is based on abstracts only;
+    the full text could not be retrieved, so no estimates are recorded and costs, misallocation and null results
+    could not be checked.
+  research_designs: [natural_experiment, calibrated_model]
+  primary_design: natural_experiment
+  pillars: [sectors, tools]
+  themes: [sequencing]
+  countries: [KOR]
+  technologies: [heavy_industry, steel, chemicals, machinery, shipbuilding, electronics]
+  study_period: "1970s HCI drive; firm outcomes over roughly 30 years after"
+  funding_conflicts: "Not read (abstract only)."
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://econpapers.repec.org/RePEc:nbr:nberwo:29263"
+    - "https://ideas.repec.org/p/cpr/ceprdp/16534.html"
+    - "https://api.openalex.org/works/doi:10.1016/j.jmoneco.2025.103779"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex and web search; published JME vol. 152 (2025) article 103779. Open working-paper versions exist but could not be retrieved on 2026-12-09 (NBER site under maintenance, CEPR PDF returned 403, NBER conference server unreachable); JME version is paywalled. Read only the NBER w29263 abstract (EconPapers) and the CEPR DP16534 abstract (IDEAS). Welfare magnitudes differ across versions (3-4% in the NBER listing, 10-17% in the CEPR listing), so no number is recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Natural-experiment design described in abstract; not inspected."}
+    identification_strategy: {rating: unclear, note: "Source of variation in firm-level subsidies not read."}
+    measurement_quality: {rating: unclear, note: "Universe of firm-level subsidies claimed; data construction not read."}
+    counterfactual_credibility: {rating: unclear, note: "Comparison is never-subsidised firms; credibility not assessed."}
+    sample_coverage: {rating: unclear, note: "Not read."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Not read; welfare figure changes across versions, signalling sensitivity."}
+    external_validity: {rating: low, note: "1970s Korean developmental state with directed credit."}
+    transparency_reproducibility: {rating: unclear, note: "Not read."}
+    conflicts_of_interest: {rating: unclear, note: "Disclosures not read."}
+    neis_relevance: {rating: high, note: "Long-run firm-level persistence of temporary sector subsidies."}
+  bias_risks:
+    selection_bias: {level: unclear, note: "Subsidised firms may differ from never-subsidised firms; design not inspected."}
+    policy_endogeneity: {level: unclear, note: "Not assessed."}
+    reverse_causality: {level: unclear, note: "Not assessed."}
+    omitted_variables: {level: unclear, note: "Not assessed."}
+    pre_trend_violation: {level: unclear, note: "Not assessed."}
+    anticipation_effects: {level: unclear, note: "Not assessed."}
+    treatment_heterogeneity: {level: unclear, note: "Not assessed."}
+    spillovers_to_controls: {level: some_concerns, note: "Abstract reports upstream benefits, which could contaminate comparisons."}
+    survivorship_bias: {level: some_concerns, note: "Thirty-year firm-growth comparisons may condition on survival; not checked."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: high, note: "Welfare result comes from a calibrated model and changes materially across versions."}
+  us_applicability: {rating: low, note: "Directed credit in a 1970s developmental state; welfare claims model-dependent and unchecked."}
+
+policy_cases:
+  - policy_case_id: choi2025longterm-pc1
+    program: "Heavy and Chemical Industry (HCI) drive, South Korea: firm-level subsidies"
+    instrument_ids: [concessional_loan, sectoral_policy_package]
+    objective: "Build heavy and chemical industries."
+    rationales: [learning_externalities, financial_market_failure]
+    rationale_evidence: "The model rationalises effects through learning-by-doing and financial frictions; whether learning is external to the firm was not checked."
+    barriers: [limited_access_to_finance, limited_production_experience]
+    country: KOR
+    geographic_scale: national
+    technologies: [heavy_industry]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: first_commercial
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Technologies mature globally; Korean industry nascent."
+    implementation_period: "1973-1979"
+    policy_intensity: ""
+    eligibility: "Firms in targeted sectors receiving subsidies."
+    conditionality: ""
+    design_features: [duration]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: choi2025longterm-f1
+    policy_case_id: choi2025longterm-pc1
+    research_question: "Do temporary firm-level industrial subsidies have lasting effects on firm growth?"
+    pillar: sectors
+    outcome_id: production
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "According to the abstract, subsidised firms grew faster than never-subsidised firms for about 30 years after subsidies ended."
+    mechanism: "Learning-by-doing and relaxed financial constraints (model interpretation)."
+    conditions: "Korean HCI drive; firms in targeted sectors."
+    limitations: "Abstract only; identification, outcome definition and survivorship handling not checked."
+    design_features_tested: []
+    source_location: "Abstract (NBER w29263 via EconPapers)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at abstract (NBER w29263 via EconPapers): subsidised firms grew faster for 30 years after subsidies ended; abstract-level check only"
+  - finding_id: choi2025longterm-f2
+    policy_case_id: choi2025longterm-pc1
+    research_question: "Do firm subsidies spill over to suppliers?"
+    pillar: sectors
+    outcome_id: supplier_capability
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "The CEPR revision's abstract reports that firms upstream of subsidised firms also benefited."
+    mechanism: "Demand from subsidised downstream firms."
+    conditions: ""
+    limitations: "Abstract only. Contrasts with Lane (2025), who finds no backward-linkage effect at industry level."
+    design_features_tested: []
+    source_location: "Abstract (CEPR DP16534 via IDEAS)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at abstract (CEPR DP16534 via IDEAS): firms upstream of subsidised firms also benefited; abstract-level check only"
+  - finding_id: choi2025longterm-f3
+    policy_case_id: choi2025longterm-pc1
+    research_question: "Did the HCI drive raise national welfare net of its costs?"
+    pillar: sectors
+    outcome_id: social_return
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "The calibrated model finds benefits larger than costs, with welfare lower without the policy; the reported magnitude varies substantially across versions of the paper."
+    mechanism: "Mostly long-run learning-by-doing productivity gains rather than short-run relief of financial constraints."
+    conditions: "Depends on how long-lived learning benefits are assumed to be."
+    limitations: "Abstract only; welfare figure is model-dependent and not stable across versions; magnitude not recorded."
+    design_features_tested: []
+    source_location: "Abstract (NBER w29263 and CEPR DP16534)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at abstracts: welfare 3-4% lower without HCI (NBER w29263) vs 10-17% (CEPR DP16534); benefits larger than costs; abstract-level check only"
+
+effect_estimates: []

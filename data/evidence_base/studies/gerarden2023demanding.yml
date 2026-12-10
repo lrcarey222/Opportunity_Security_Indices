@@ -1,0 +1,263 @@
+study:
+  study_id: gerarden2023demanding
+  title: "Demanding Innovation: The Impact of Consumer Subsidies on Solar Panel Production Costs"
+  authors: ["Gerarden, Todd D."]
+  year: 2023
+  journal_or_publisher: "Management Science 69(12): 7799-7820"
+  doi: "10.1287/mnsc.2022.4662"
+  working_paper_id: "Harvard Environmental Economics Program DP 18-77"
+  url: "https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/15587"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Job market paper, 15 November 2017 (version read)", url: "https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/15587", relation: earlier_working_paper}
+    - {label: "Harvard Environmental Economics Program Discussion Paper 18-77 (2018)", url: "https://heep.hks.harvard.edu/publications/demanding-innovation-impact-consumer-subsidies-solar-panel-production-costs", relation: earlier_working_paper}
+  summary: >-
+    Estimates a dynamic structural model of global solar panel manufacturers that choose prices and investments in
+    technical efficiency, using proprietary IHS Markit firm data and demand in Germany, Japan, the US and the rest of the
+    world. Holding costs fixed, national consumer subsidies raised global panel adoption by about half over 2010-2015.
+    Letting firms re-optimise innovation without German subsidies shows those subsidies also induced cost-reducing
+    investment, and counting the resulting future adoption raises estimated external benefits by roughly a fifth.
+    Most of the induced adoption occurs outside Germany, so the subsidising country captures little of the innovation
+    benefit. Technical efficiency explains a wide and uncertain share (3 to 32 percent) of observed cost decline,
+    so most cost reduction came from other sources. The version read is the 2017 job market paper.
+  research_designs: [structural_model]
+  primary_design: structural_model
+  pillars: [tools]
+  themes: [interoperability, additionality]
+  countries: [DEU, JPN, USA, WLD]
+  technologies: [solar]
+  study_period: "2010-2015 (projections to 2040)"
+  funding_conflicts: "US EPA STAR Fellowship FP-91769401-0 and Harvard Joseph Crump Fellowship; firm data via data use agreement with IHS Markit (2017 version)."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://api.openalex.org/works?search=Demanding%20Innovation%20Consumer%20Subsidies", "https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/15587"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex and web search. Management Science version is paywalled; the 2022 working paper link returned 404 and HEEP DP blocked automated access. Read the November 2017 job market paper. Published figures may differ; the published abstract (seen via search) repeats the at-least-22-percent result. Locations refer to the 2017 JMP."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Structural estimates credible within model; cost-efficiency link identified from cross-section under a no-confounding assumption."}
+    identification_strategy: {rating: moderate, note: "Demand elasticities from subsidy variation; innovation costs from revealed firm investment."}
+    measurement_quality: {rating: moderate, note: "Technical efficiency proxies innovation; only one innovation margin modelled."}
+    counterfactual_credibility: {rating: moderate, note: "Counterfactual removes German subsidies only, with other policies held fixed."}
+    sample_coverage: {rating: high, note: "Global panel of manufacturers and four markets covering most demand."}
+    statistical_uncertainty: {rating: moderate, note: "Parameter SEs reported; counterfactual benefits shown as assumption ranges, not CIs."}
+    robustness: {rating: moderate, note: "Share of cost decline due to efficiency ranges 3-32 percent across specifications."}
+    external_validity: {rating: moderate, note: "Global commodity market with strong cross-border spillovers; may not transfer to localised industries."}
+    transparency_reproducibility: {rating: low, note: "Proprietary IHS Markit data."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Directly tests demand-pull subsidies as a driver of manufacturing innovation and who captures it."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Firm entry and exit simplified."}
+    policy_endogeneity: {level: some_concerns, note: "Subsidy levels responded to falling panel prices (e.g., German FIT cuts)."}
+    reverse_causality: {level: some_concerns, note: "Cost declines influence subsidy generosity and demand."}
+    omitted_variables: {level: some_concerns, note: "Unobserved Chinese production subsidies proxied by location effects."}
+    pre_trend_violation: {level: not_applicable, note: "Structural design."}
+    anticipation_effects: {level: some_concerns, note: "Firms' expectations of future subsidies are modelled with simplifying assumptions."}
+    treatment_heterogeneity: {level: some_concerns, note: "Benefits differ sharply by country."}
+    spillovers_to_controls: {level: not_applicable, note: "Cross-border spillovers are the object of study rather than contamination."}
+    survivorship_bias: {level: some_concerns, note: "Firms observed in IHS data are those that survived to be tracked."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: high, note: "Counterfactuals rest on dynamic model structure and external-damage assumptions (benefit range 8-69.5 billion USD)."}
+  us_applicability: {rating: moderate, note: "US is one of the modelled markets; key lesson is that national demand subsidies leak innovation benefits abroad in globally traded goods."}
+
+policy_cases:
+  - policy_case_id: gerarden2023demanding-pc1
+    program: "National consumer subsidies for solar adoption (German and Japanese feed-in tariffs and subsidies; US tax credits) 2010-2015"
+    instrument_ids: [feed_in_tariff, consumer_subsidy, investment_tax_credit]
+    objective: "Increase solar adoption to displace polluting generation; induce cost reductions"
+    rationales: [environmental_externalities, learning_externalities]
+    rationale_evidence: "Environmental externality assumed from external damage estimates; innovation inducement established within the model; spillovers across firms not modelled."
+    barriers: [operating_cost_disadvantage, demand_uncertainty]
+    country: WLD
+    geographic_scale: global
+    technologies: [solar]
+    supply_chain_nodes: [Components, Assembly, Deployment]
+    technical_maturity: industrial_scaling
+    commercial_maturity: industrial_scaling
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Manufacturing concentrated in China while subsidies were in Germany, Japan and the US."
+    implementation_period: "2010-2015"
+    policy_intensity: "Feed-in tariff levels and US credits by quarter (Table 1)"
+    eligibility: "Consumers installing solar in the subsidising country; no restriction on panel origin"
+    conditionality: "None on manufacturer location"
+    design_features: [generosity, eligibility, foreign_investment_treatment]
+    complementary_policies: "Not modelled (production subsidies in China treated as unobserved cost shifters)"
+    institutional_arrangements: "Uncoordinated national programmes"
+
+findings:
+  - finding_id: gerarden2023demanding-f1
+    policy_case_id: gerarden2023demanding-pc1
+    research_question: "How much did consumer subsidies raise solar deployment?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "Holding production costs fixed, subsidies raised global solar panel adoption by about 49 percent over 2010-2015; German subsidies account for over a third of the increase."
+    mechanism: "Demand shift from lower effective prices to adopters."
+    conditions: "Short-run demand response only."
+    limitations: "Structural model; demand elasticities depend on functional form."
+    design_features_tested: []
+    source_location: "Section 1, p. 3; Section 7 (2017 JMP)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 1 p. 3 (subsidies raised adoption 49 percent over 2010-2015 holding costs fixed; German subsidies over one-third)"
+  - finding_id: gerarden2023demanding-f2
+    policy_case_id: gerarden2023demanding-pc1
+    research_question: "Do demand-side subsidies induce cost-reducing innovation by manufacturers?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "Removing German subsidies lowers firm profits and investment in technical efficiency, raising production costs over time; 32 percent of adoption due to efficiency improvements would not have occurred without them."
+    mechanism: "Larger expected market raises returns to cost-reducing investment (demand-pull innovation)."
+    conditions: "Global market where firms sell into subsidised markets regardless of location."
+    limitations: "Only one innovation margin; ignores spillovers among firms and entry, which the author says likely understates effects."
+    design_features_tested: []
+    source_location: "Section 1, p. 3 (2017 JMP)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 1 p. 3 (removing German subsidies lowers profits and investment; 32 percent of efficiency-driven adoption would not occur) and p. 4 (one innovation margin, likely understates)"
+  - finding_id: gerarden2023demanding-f3
+    policy_case_id: gerarden2023demanding-pc1
+    research_question: "Does the subsidising country capture the innovation benefits of its demand subsidies?"
+    pillar: tools
+    outcome_id: cross_border_spillovers
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "Most of the additional adoption induced by German-subsidy innovation occurs outside Germany; the author argues these cross-border innovation spillovers may lead national governments to underinvest, strengthening the case for international coordination."
+    mechanism: "Internationally traded panels transmit cost reductions to all markets."
+    conditions: "Global, integrated product market."
+    limitations: "Welfare implications depend on further assumptions; domestic manufacturing location effects not modelled."
+    design_features_tested: [{feature: eligibility, result: "No origin restriction let foreign manufacturers capture induced innovation."}]
+    source_location: "Section 1, pp. 3-4; Section 8 Conclusion, p. 30 (2017 JMP)"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: Section 1 pp. 3-4 confirmed (vast majority of marginal adoption outside Germany), but the author says cross-border spillovers 'may lead governments to underinvest'; principal_result softened from 'cannot appropriate'"
+  - finding_id: gerarden2023demanding-f4
+    policy_case_id: gerarden2023demanding-pc1
+    research_question: "Do static evaluations understate the benefits of deployment subsidies?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "Including induced innovation and resulting adoption through 2040 raises estimated external benefits of subsidies by about 22 percent (14 to 24 percent across assumption sets) relative to demand-only estimates."
+    mechanism: "Cost reductions persist after subsidies end."
+    conditions: "Benefits from displaced fossil generation using external damage estimates."
+    limitations: "External benefit levels vary roughly eightfold across assumptions; subsidy fiscal cost not netted out here."
+    design_features_tested: []
+    source_location: "Table 5, p. 44; Section 1, p. 4 (2017 JMP)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 5 p. 44 (22.0 percent; low 14.4, high 23.9; 15.4 to 18.8 billion USD) and Section 7 text"
+  - finding_id: gerarden2023demanding-f5
+    policy_case_id: gerarden2023demanding-pc1
+    research_question: "How much of observed manufacturing cost decline came from firm innovation?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "Improvements in technical efficiency account for between 3 and 32 percent of total panel cost reductions over 2010-2015 depending on specification, so most cost decline came from other sources such as input prices, scale and unobserved supply shifters."
+    mechanism: "Cost function controls for learning-by-doing, scale and location proxies."
+    conditions: "2010-2015 panel of manufacturers."
+    limitations: "Wide specification range; identification relies on no unobserved cost determinants correlated with efficiency."
+    design_features_tested: []
+    source_location: "Section 1, p. 3 (2017 JMP)"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: gerarden2023demanding-e1
+    finding_id: gerarden2023demanding-f1
+    outcome_measure: "Global solar panel adoption (Watts)"
+    treatment_measure: "Observed national consumer subsidies versus none, costs held fixed"
+    estimate: 49
+    unit: "percent increase in adoption over 2010-2015"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Dynamic structural oligopoly model, short-run counterfactual"
+    specification: "Demand-only counterfactual"
+    time_horizon: "2010-2015"
+    baseline: "No subsidies"
+    geography: WLD
+    technology: solar
+    transferability: "2017 JMP figure; check against published version."
+    source_location: "Section 1, p. 3 (2017 JMP)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 1 p. 3 (49 percent, 2010-2015, demand-only counterfactual)"
+  - estimate_id: gerarden2023demanding-e2
+    finding_id: gerarden2023demanding-f4
+    outcome_measure: "External social benefits attributable to subsidies, long-run versus short-run"
+    treatment_measure: "Accounting for innovation induced by German subsidies"
+    estimate: 22.0
+    unit: "percent difference in PDV external benefits (18.8 vs 15.4 billion 2017 USD)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Dynamic structural model counterfactual plus external damage calculation"
+    specification: "Baseline assumptions (low 14.4, high 23.9 percent)"
+    time_horizon: "Benefits through 2040"
+    baseline: "Short-run demand-only benefits"
+    geography: WLD
+    technology: solar
+    transferability: "2017 JMP figure; published abstract reports at least 22 percent."
+    source_location: "Table 5, p. 44 (2017 JMP)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 5 p. 44 (baseline 22.0 percent; 15.4 vs 18.8 billion 2017 USD)"
+  - estimate_id: gerarden2023demanding-e3
+    finding_id: gerarden2023demanding-f2
+    outcome_measure: "Share of efficiency-driven solar adoption that would not occur without German subsidies"
+    treatment_measure: "Removal of German subsidies with firm re-optimisation"
+    estimate: 32
+    unit: "percent of adoption due to increased technical efficiency"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Dynamic structural model, long-run counterfactual"
+    specification: "Baseline"
+    time_horizon: "2010-2015 investment; adoption effects through 2040"
+    baseline: "Simulation with German subsidies"
+    geography: WLD
+    technology: solar
+    transferability: "2017 JMP figure; check against published version."
+    source_location: "Section 1, p. 3 (2017 JMP)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 1 p. 3 (32 percent of efficiency-driven adoption absent without German subsidies)"
