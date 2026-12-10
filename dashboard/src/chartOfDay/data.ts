@@ -2,7 +2,8 @@
 // every day and one JSON per day holding the chart, its data and how it was picked. The chart and its numbers are
 // frozen when the day is generated, so the Explorer and the Datawrapper draft show the same thing.
 
-export type CodFormat = 'usd' | 'pct' | 'pct2' | 'num' | 'usd_mwh' | 'count';
+/** pct1: one decimal (1.4%); usd_whole: whole dollars ($1,234), for per-person amounts */
+export type CodFormat = 'usd' | 'pct' | 'pct1' | 'pct2' | 'num' | 'usd_mwh' | 'usd_whole' | 'count';
 
 export interface CodIndexDay {
   date: string;
@@ -35,8 +36,36 @@ interface CodBase {
   explore: string;
   /** trade period of the data ("12 months to Aug 2026", "2024"); absent for non-trade charts */
   period?: string;
-  pick?: { probability: number; pool: number; interest: number };
+  pick?: { probability: number; pool: number; interest: number; mode?: 'news'; reroll?: number };
+  /** the NEIS Brief story that led a news-mode pick (R/chart_of_day/cod_news.R): headline, publisher, date and link
+   *  only, which is all a metadata-only source allows to be shown */
+  news?: CodNews;
   datawrapper?: { id: string; edit_url: string; status: string };
+}
+
+export interface CodNews {
+  headline: string;
+  publisher?: string | null;
+  url: string;
+  /** YYYY-MM-DD */
+  date?: string | null;
+  rank: number;
+  section: 'brief' | 'worth_reading';
+  event_id: string;
+  edition_date: string;
+  score: number;
+}
+
+/** "8 Dec 2026" */
+export function shortDate(iso: string): string {
+  const [y, m, d] = iso.split('-').map(Number);
+  if (!y || !m || !d) return iso;
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+}
+
+/** Only http(s) links are rendered as links. */
+export function safeUrl(url: string | null | undefined): string | null {
+  return url && /^https?:\/\//i.test(url) ? url : null;
 }
 
 export interface BarRow { label: string; iso3: string; value: number; highlight: boolean; group?: string }
@@ -108,6 +137,10 @@ export function fmtValue(v: number, f: CodFormat): string {
   switch (f) {
     case 'pct':
       return `${(v * 100).toFixed(v < 0.01 && v > 0 ? 1 : 0)}%`;
+    case 'pct1':
+      return `${(v * 100).toFixed(1)}%`;
+    case 'usd_whole':
+      return `${v < 0 ? '-' : ''}$${Math.round(Math.abs(v)).toLocaleString('en-US')}`;
     case 'pct2':
       return `${(v * 100).toFixed(2)}%`;
     case 'usd_mwh':

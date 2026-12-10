@@ -17,7 +17,7 @@ In Figure 1, color sits in the manufacturing columns, where the United States ho
 
 **Figure 1. Where the United States should secure, build, partner or stay open**
 
-![Strategy Map of the United States: 11 technologies by six supply-chain stages. 2 Secure, 14 Preserve, 2 Catch Up, 4 Partner, 2 Accelerate, 24 Watch and 18 not assessed; 13 steps mixed.](memo-USA-f1.ea2491d4.png)
+![Strategy Map of the United States: 11 technologies by six supply-chain stages. 2 Secure, 14 Preserve, 2 Catch Up, 4 Partner, 2 Accelerate, 24 Watch and 18 not assessed; 13 steps mixed.](memo-USA-f1.44dd1fe0.png)
 
 *Each cell is a supply-chain step of a technology, colored by its strategic choice. A corner flag marks a mixed step whose named parts sit behind a different fence: in battery cells and packs, the battery software is Secure while the cells and enclosures are Preserve. A dotted outline marks a review case, a call resting on low confidence, a review flag, a thin anchor or a known data artifact; this brief does not turn those calls into recommendations. Steps marked n.a. lack the data for a call. [3]*
 
@@ -38,13 +38,13 @@ Sources: 1, 2, 3, 4.
 
 ### Medium fence — where industrial capability matters
 
-**Preserve.** The United States holds a top-quarter position in 14 high-value producing steps, across batteries and vehicles, reactors and nuclear fuel, transformers, wind and solar equipment, and gas and oil equipment. For most, need is low and the task is to stay at the frontier. In battery cells and packs, where need is still high (72), keeping the position means expanding it, with support tied to benchmarks and the gate open to allied investment. Reactors and steam generators (90), nuclear fuel and reactor parts (84) and transformers, switchgear and cables (92) clear the top quarter on moderate evidence; large transformers read Preserve with their step. The AIB's separate measure of reactor parts, 29% of world exports or production, corroborates the reactor-parts side of both nuclear steps; it does not test fuel fabrication. Gas turbines and LNG plant and drilling rigs, tankers and oil equipment sit above the line (80 and 81). The magnets of blades, towers and nacelle parts read Preserve on that step's measures but Secure in EV drivetrains; this brief treats them as part of the rare-earth chain. [1, 2, 3]
+**Preserve.** The United States holds a top-quarter position in 14 high-value producing steps, across batteries and vehicles, reactors and nuclear fuel, transformers, wind and solar equipment, and gas and oil equipment. For most, need is low and the task is to stay at the frontier. In battery cells and packs, where need is still high (72), keeping the position means expanding it, with support tied to benchmarks and the gate open to allied investment. Reactors and steam generators (90), nuclear fuel and reactor parts (84) and transformers, switchgear and cables (92) clear the top quarter on moderate evidence; large transformers read Preserve with their step. Gas turbines and LNG plant and drilling rigs, tankers and oil equipment sit above the line (80 and 81). The magnets of blades, towers and nacelle parts read Preserve on that step's measures but Secure in EV drivetrains; this brief treats them as part of the rare-earth chain. [2, 3]
 
 **Catch Up.** Cathode materials, a layer of battery materials refining, are the best-anchored case for building: the step has high value, a low position and five capability anchors, from operating capacity to committed investment. Its graphite and lithium chemicals are Secure, because China holds 94% of world supply. [2, 3]
 
 The Catch Up calls on whole steps rest on the weakest anchors, and this brief does not build on them. Uranium conversion and enrichment rests on a small share of world exports, about 1%, and on the position in fuel and reactor parts next to it; no conversion or enrichment capacity is measured. Battery recycling rests only on a share of world exports (12%) of what the AIB analysis calls battery recycling feed. [2, 3]
 
-**Partner.** Battery mineral mining and EV mineral mining have high need and no top-quarter position, and allied supply covers the need: source them from Australia and Canada. In rare-earth and wind materials refining, allied supply falls short, and the recommended partners are Germany, Belgium and Spain. Most of that step's trade by value is copper wire rod, not rare earths; its rare-earth separation layer reads Catch Up and belongs with the Secure chain, so partnering applies to the wider basket. [1, 2, 3]
+**Partner.** Battery mineral mining and EV mineral mining have high need and no top-quarter position, and allied supply covers the need: source them from Australia and Canada. In rare-earth and wind materials refining, allied supply falls short, and the recommended partners are Germany, Belgium and Spain. Its rare-earth separation layer reads Catch Up and belongs with the Secure chain. [1, 2, 3]
 
 **Shared capabilities.** Some physical capabilities sit in several technology chains, and their calls differ because supply-chain need or evidence differs by technology. The table keeps the national reading apart from what allies rely on the United States for.
 
@@ -59,9 +59,9 @@ Sources: 1, 3.
 
 **Figure 2. Which producing capabilities are worth holding, and where the United States is strong today**
 
-![Scatter of the United States's producing steps by Strategic Industrial Value and Competitive Position, marked by strategic choice.](memo-USA-f2.6bfde96f.png)
+![Scatter of the United States's producing steps by Strategic Industrial Value and Competitive Position, marked by strategic choice.](memo-USA-f2.37ada97a.png)
 
-*Producing steps with both measures (recovery has no position measure). Dashed lines mark the value bar (60) and the top quarter (75). The Preserve steps cluster at the top right. Gas turbines and oil equipment sit above the top-quarter line, and wafers and PV cells just left of the value bar, where its value is capped because it rests on market size alone. Most mining, fuels and basic processing steps are Watch as large, commoditized yards, whatever their position; battery and EV mineral mining are Partner. [3]*
+*Producing steps with both measures (recovery has no position measure). Dashed lines mark the value bar (60) and the top quarter (75). The Preserve steps cluster at the top right. Gas turbines and oil equipment sit above the top-quarter line, and wafers and PV cells just left of the value bar, where its value is capped because it rests on market size alone. [3]*
 
 ### Low fence — what not to prioritize
 
@@ -92,7 +92,7 @@ Sources: 1, 2, 3.
 
 **Figure 3. The United States' role in the Allied Industrial Base**
 
-![Matrix of the United States's roles in the strategic compacts of the Allied Industrial Base: where it is essential, holds a substitutable role, or relies on trusted partners.](memo-USA-f3.19f0d911.png)
+![Matrix of the United States's roles in the strategic compacts of the Allied Industrial Base: where it is essential, holds a substitutable role, or relies on trusted partners.](memo-USA-f3.1327a4b9.png)
 
 *Each row is a strategic compact in which the United States holds a role or relies on partners. Dark cells are roles allies cannot easily replace; light cells are roles others could fill; dashed cells mark where the United States relies on trusted partners, orange where allied supply still falls short of what allies need. In the wind and grid compacts the core seat is a demand-anchor seat, and the share printed for it is the AIB's share of world imports, not of supply.*
 
@@ -134,17 +134,19 @@ Today's aid serves other aims and does not follow this map. Only India receives 
 
 ## 5. Energy-system priorities
 
-Only battery storage and gas networks and use clear the Accelerate bar of 60. Storage rests on all three measures of deployment need with high confidence, and grew from 3.2 to 56.6 GW between 2020 and 2025. Gas networks clear the bar narrowly, on two measures with moderate confidence, led by demand adequacy. [3, 11]
+Each deployment step gets a deployment need and, where one applies, a case for why more is needed: energy security, climate, demand growth or grid integration.
 
-Nuclear power and grid networks sit just below the bar, nuclear on demand adequacy (82) and the grid on system need (79). Solar and wind read lower: demand adequacy is high for both, but system need is low (18). [3, 11, 12]
+Only battery storage and gas networks and use clear the Accelerate bar of 60, and both on grid integration: a high wind and solar share that storage and flexible gas must firm. Storage, on all three measures with high confidence, grew from 3.2 to 56.6 GW between 2020 and 2025, about 78% a year. Gas networks clear the bar narrowly (62). A climate-aligned pathway deploys 67% less gas worldwide by 2035 than current policies, a risk to weigh in sizing the build. [3, 11, 12]
+
+For grid networks, the grid-integration case is strong (79), though overall need (58) sits below the bar. Solar power reads Watch because it is already growing fast, about 23% a year from 75.8 to 211.6 GW; its case is climate. Coal power and use is a phase-down: capacity fell from 233.8 to 188.9 GW between 2020 and 2025, and a climate-aligned pathway deploys 52% less coal worldwide by 2035. Nuclear power rests on demand growth (69) and rounds to the bar from below. [3, 11, 12]
 
 **Figure 4. What the United States needs to deploy faster**
 
-![Bar chart of the United States's deployment need by technology, marking Accelerate and Watch and the main driver of each.](memo-USA-f4.ced4c536.png)
+![Bar chart of the United States's deployment need by technology, marking Accelerate and Watch, why more of each is needed, and the kind of each Watch.](memo-USA-f4.203725fd.png)
 
-*Deployment need by technology, with the largest of its three measures: demand adequacy, the gap to national targets, or system need. Nuclear power rounds to the bar but sits just below it, so it reads Watch. Review cases, which rest on a single indicator of low confidence, are shown apart in grey and are not deployment priorities.*
+*Deployment need by technology, labelled with why more is needed and, for Watch, its kind where it is more than low need. Nuclear power rounds to the bar but sits just below it, so it reads Watch. Review cases, which rest on a single indicator of low confidence, are shown apart in grey and are not deployment priorities.*
 
-High deployment priority does not imply high manufacturing priority, but in batteries they meet: the United States Preserves cell and pack making while storage is its clearest deployment need. The configured build for Accelerate keeps the market open to every trusted supplier, so cell expansion at home should not close it; the fence belongs on the control software.
+In batteries, deployment and manufacturing priorities meet: the United States Preserves cell and pack making while storage is its clearest deployment need. Expanding cells at home should not close the market to trusted suppliers; the fence belongs on the control software.
 
 ## 6. Is current policy pointed in the right direction?
 
@@ -210,15 +212,15 @@ Expand cell and pack production with time-limited support tied to milestones, op
 
 ### 4. Keep reactors and nuclear fuel competitive and source enrichment from allies
 
-Keep the reactor, fuel and reactor-parts base at the frontier through process and next-generation R&D, workforce and supplier development, and finance for expansion, tied to benchmarks. Policy behind reactors and steam generators is short of what competitiveness asks (38 against 70). Source conversion and enrichment from trusted processors through co-investment and offtake; the compact's raw-material and processing seats, Australia and India, are model seats, not measured enrichment supply. A domestic enrichment build is outside this call: it rests on a small export share with no capacity measured, so it waits until domestic capacity shows in the data. [1, 3, 13, 14, 15]
+Keep the reactor, fuel and reactor-parts base at the frontier through process and next-generation R&D, workforce and supplier development, and finance for expansion, tied to benchmarks. Policy behind reactors and steam generators is short of what competitiveness asks (38 against 70). Source conversion and enrichment from trusted processors through co-investment and offtake; the compact's raw-material and processing seats, Australia and India, are model seats, not measured enrichment supply. A domestic enrichment build waits until measured capacity shows in the data. [1, 3, 13, 14, 15]
 
 ### 5. Build trusted cell and rare-earth capacity with developing partners
 
-Start with Mexico in battery cells and packs, an own-need step of the partnership data where a US factory project already sits. Lead with development finance, guarantees and offtake, and use project preparation and skills where the constraint is a public good. Prepare India in rare-earth and wind materials refining over a longer horizon. The objective is both an additional trusted supplier and a durable manufacturing capability in the partner economy. This supplements the home build rather than replacing it. The United States Preserves cells and packs with domestic delivery, and the policy design for Preserve sets no partner-country finance, so the case rests on the own-need reasons the partnership data record, not on a Preserve mechanism. [1, 3, 5]
+Start with Mexico in battery cells and packs, an own-need step of the partnership data where a US factory project already sits. Lead with development finance, guarantees and offtake, and use project preparation and skills where the constraint is a public good. Prepare India in rare-earth and wind materials refining over a longer horizon. The objective is both an additional trusted supplier and a durable manufacturing capability in the partner economy. This supplements the home build rather than replacing it. For cells and packs, the case rests on the own-need reasons the partnership data record, not on the Preserve design, which sets no partner-country finance. [1, 3, 5]
 
 ### 6. Accelerate storage and gas networks, back wind turbines, and keep commodity yards open
 
-Deploy storage and gas networks faster through infrastructure, permitting and procurement, with trusted-supplier and security conditions on public support. Give the wind-turbine base the build a Preserve call needs. Keep the Watch mining steps, fuels processing and grid components open. Keep supply reliable in gas liquids, which allies rely on most, and in refined fuels, which they rely on less.
+Deploy storage and gas networks faster through infrastructure, permitting and procurement, with trusted-supplier and security conditions on public support. Give the wind-turbine base the build a Preserve call needs. Keep the Watch mining steps and fuels processing open, and plan the phase-down of coal power, not its growth. Keep supply to allies reliable in gas liquids and refined fuels.
 
 ## Sources
 

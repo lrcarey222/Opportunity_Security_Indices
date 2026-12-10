@@ -79,17 +79,20 @@ cod_trend_rows <- function(s, focus, peers, base_year, d, cfg) {
   base <- NA_integer_
   if (indexed) {
     # base: the configured year, or the first later year in which the focus country is at a meaningful level (10% of
-    # its recent size: an index on a near-zero base reads as "5,000-fold") and at least one peer is positive
+    # its size: an index on a near-zero base reads as "5,000-fold") and at least one peer is too
     fsz <- sz[focus]
+    meaningful <- function(v, iso) { z <- sz[iso]; !is.na(z) & v >= 0.1 * z & v > 0 }
     ok <- function(y) { v <- grid$level[grid$x == y]; names(v) <- grid$iso3[grid$x == y]
-      !is.na(fsz) && v[focus] >= 0.1 * fsz && sum(v[peers] > 0) >= 1 }
+      !is.na(fsz) && v[focus] >= 0.1 * fsz && sum(meaningful(v[peers], peers)) >= 1 }
     cands <- years[years >= base_year]
     base <- cands[vapply(cands, ok, logical(1))][1]
     if (is.na(base)) indexed <- FALSE
   }
   if (indexed) {
     b <- grid$level[grid$x == base]; names(b) <- grid$iso3[grid$x == base]
-    drop <- names(b)[b <= 0]                      # a series that is zero in the base year cannot be indexed
+    # a peer near zero in the base year cannot be indexed: from a tiny base it reads as "160,000 = 100" and flattens
+    # every other line (9 Dec 2026: a battery-factory peer with almost nothing in 2020)
+    drop <- names(b)[!meaningful(b, names(b))]
     use <- c(focus, utils::head(setdiff(peers, drop), n))
     grid <- grid[grid$iso3 %in% use & grid$x >= base, ]
     grid$value <- 100 * grid$level / b[grid$iso3]
