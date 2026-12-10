@@ -71,7 +71,10 @@ brief:
   # the generated tables (first-class objects built from the facts; @table <id> in the source) and the section
   # each must sit in (appendix tables: section appendix)
   tables:
-    policy_gaps: {section: policy, required: true}
+    policy_gaps: {section: policy, required: true, required_unless: policy_module}
+    # 2026-12-08: the policy-strength module's reading (country_brief_policy.R) and the economy's public spending
+    policy_module: {section: policy}
+    spending: {section: policy}
     development: {section: development, required: true}
     shared_table: {section: fences}
     review_table: {section: appendix}
@@ -83,6 +86,9 @@ brief:
     compact_table: {section: appendix}
     coverage_table: {section: appendix}
   policy_gaps_max: 10
+  # a brief whose policy section reads the policy-strength module and public spending (2026-12-08, USA first)
+  # gets room for it: words added to both word bounds, pages to the PDF's upper bound
+  policy_module: {extra_words: 450, extra_pages: 2}
   high_fence_rows: [3, 5]
   # words of the main text (sections 1-7; tables, figure captions and the appendix are not counted). 2026-11-03:
   # the development section is paid for by tightening the others (aim of about 8-9 pages before the appendix)
@@ -173,6 +179,10 @@ words:
     over_prioritized: "Localizing what is not a domestic priority"
     deployment_gap: "Deployment needed faster than policy supports"
   dn_family: {dn_demand: "demand adequacy", dn_policy_gap: "target gap", dn_system: "system need"}
+  # why more deployment is needed (decision_engine.R SP_DEPLOY_CASE_LABEL; the Explorer's grammar.ts DEPLOY_CASE_LABEL)
+  deploy_case: {security: "energy security", climate: "climate", demand: "demand growth", integration: "grid integration"}
+  # the kind of a deployment Watch (deployment_need.R dn_watch_kind; grammar.ts WATCH_REASON_LABEL)
+  watch_kind: {phase_down: "phase-down", strong_momentum: "already growing fast", declining: "deployment falling", strong_deployment_case: "strong case below the bar", low_need: "low need"}
   partner_evidence: {high: "strong", moderate: "moderate", low: "weak", none: "none"}
   # the matrix levels of Figure 3
   matrix_level: {essential: "essential", role: "holds a role, substitutable", relies: "relies on partners", gap: "relies on partners; allied supply falls short"}
@@ -266,6 +276,20 @@ sources:
     edition: null
     licence: "CC BY 4.0"
     url: "https://ember-energy.org/"
+  neis_ips:
+    label: "Industrial Policy Strength module: policy records by technology and supply-chain step, scored for need-weighted coverage of each step's constraints and read against the brief's choices with the policy module's goal lenses, computed by the Explorer's authors"
+    edition: "{ips_edition}"
+    licence: "CC BY 4.0"
+  us_fed_spending:
+    label: "Federal spending tracker: USAspending.gov account data (File B obligations) by programme, mapped to technology and supply-chain step by the authors"
+    edition: "{spend_edition}"
+    licence: "public domain (USAspending.gov)"
+    url: "https://www.usaspending.gov/"
+  treasury_te:
+    label: "U.S. Department of the Treasury, Office of Tax Analysis, Tax Expenditures (revenue loss and outlay effects), mapped to technology and supply-chain step by the authors"
+    edition: "{te_edition}"
+    licence: "public domain"
+    url: "https://home.treasury.gov/policy-issues/tax-policy/tax-expenditures"
   gta_nipo:
     label: "Global Trade Alert, New Industrial Policy Observatory: industrial-policy interventions, strength scored by the authors"
     edition: "October 2026 extract (as of 5 October 2026)"
@@ -313,3 +337,68 @@ sources:
     label: "Yards & Fences node attributes: standardization, learning, industrial commons and control layers, curated by the authors from public sources"
     edition: "2026-10-30"
     licence: "CC BY 4.0"
+
+# The policy-strength module and public spending in the policy section (2026-12-08; country_brief_policy.R)
+policy_module:
+  # leading programmes: the programmes that contribute most to a step's strength (one per name)
+  top_programmes: 10
+  # recent policy action: a leading programme whose latest dated action (announcement or entry into force) is
+  # this year or later
+  recent_from: 2024
+  # the IRA credits and awards (enacted August 2022, in force from 2023)
+  ira_years: [2022, 2023]
+  trade_security_archetypes: [import_tariff_or_restriction, trade_remedy, domestic_content_rule, price_floor_cfd, public_equity,
+                              strategic_stockpile, export_investment_controls, long_term_offtake]
+  # the two windows of federal fiscal years compared (before and after the IIJA and IRA)
+  spend_windows: {early: [2018, 2021], late: [2022, 2025]}
+  spend_top: 3
+  # Treasury's projection horizon from its latest edition's first year
+  te_horizon: 2
+  # names in running text for records whose own name is too long (records.yml policy_name otherwise, up to its colon)
+  programme_names:
+    US-45X-BATT: "the advanced manufacturing production credit (45X)"
+    US-45X-SOLAR: "the advanced manufacturing production credit (45X)"
+    US-45X-WIND: "the advanced manufacturing production credit (45X)"
+    US-232-POLYSILICON: "the Section 232 polysilicon action"
+    US-232-ALUMINIUM: "the Section 232 aluminium tariffs"
+    US-232-COPPER: "the Section 232 copper tariffs"
+    US-DOD-MP-PRICE-FLOOR: "the Defense Department's price floor and offtake with MP Materials"
+    US-STATE-METHANE-RULES: "state methane rules for oil and gas"
+    US-DOE-ARDP: "the Advanced Reactor Demonstration Program"
+    US-48C-ALLOCATIONS: "the advanced energy project credit (48C) allocations"
+    US-USG-EQUITY-MINERALS: "federal equity stakes in minerals firms"
+    US-DOE-GEN3-SMR: "the Generation III+ small modular reactor program"
+    US-FEOC-SOLAR: "the foreign-entity rules for solar credits"
+    US-FEOC-45X-BATT: "the foreign-entity rules for battery credits"
+    US-ADCVD-OCTG-PIPE: "anti-dumping and countervailing duties on oil-country pipe"
+    US-301-CHINA-BATT: "the Section 301 tariffs on Chinese batteries and graphite"
+    US-301-CHINA-EV-MAGNETS: "the Section 301 tariffs on Chinese electric vehicles and magnets"
+    US-MINERALS-PERMITTING: "critical-minerals permitting reform"
+    US-DOMESTIC-CONTENT-BONUS: "the domestic-content bonus credit"
+    US-DOE-LPO-NUCLEAR: "Loan Programs Office nuclear lending"
+    US-ADCVD-SOLAR: "anti-dumping and countervailing duties on solar cells and modules"
+    US-FED-TRANSMISSION-SITING: "federal transmission siting support"
+    US-FED-ENERGY-PERMITTING: "federal energy permitting measures"
+    US-FERC-INTERCONNECTION: "FERC interconnection rules"
+    US-DPA-T3-MATERIALS: "Defense Production Act Title III awards for battery and grid materials"
+    US-DOE-LEU-HALEU: "the Energy Department's enriched-uranium purchases"
+    US-48E-STORAGE: "the clean electricity investment credit (48E) for storage"
+    US-48E45Y-SOLAR: "the clean electricity credits (48E and 45Y) for solar"
+    US-48E45Y-WIND: "the clean electricity credits (48E and 45Y) for wind"
+    US-ADCVD-SILICON-METAL: "anti-dumping and countervailing duties on silicon metal"
+    US-ADCVD-ALUMINIUM-FOIL: "anti-dumping and countervailing duties on aluminium foil"
+    US-BIL-BATTERY-GRANTS: "the Energy Department's battery materials, manufacturing and recycling grants"
+    US-BIS-BLACKMASS-EXPORTS: "export limits on black mass"
+    US-DOE-202C-COAL-ORDERS: "emergency orders keeping retiring coal units running"
+    US-DOE-LNG-EXPORT-APPROVALS: "the resumption of LNG export approvals"
+    US-DOE-LOANS-BATT: "Energy Department loans to the battery supply chain"
+    US-DOE-MFG-GRANTS-OTHER: "other Energy Department manufacturing grants"
+    US-EXIM-DFC-LNG: "export finance for overseas LNG projects"
+    US-EXIM-NUCLEAR: "Export-Import Bank finance for nuclear exports"
+    US-FERC-PIPELINE-CERTIFICATES: "federal pipeline certificates"
+    US-RURAL-TRIBAL-ENERGY-FINANCE: "rural and tribal clean-energy finance"
+  # the year of the latest action for leading records with no date in records.yml (announcement or entry into
+  # force; analyst-dated from the record's own evidence text)
+  programme_years:
+    US-USG-EQUITY-MINERALS: 2025
+    US-MINERALS-PERMITTING: 2025

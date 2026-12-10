@@ -1,0 +1,5 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,amount,note
+Regional automotive regime,Transport (non-EV)|All,,none,,,,,,"General (mostly combustion) vehicle assembly in the North/Northeast/Centre-West, not EV manufacturing"
+Programa Mover,Electric Vehicles|Assembly:0.3;Transport (non-EV)|All:0.7,,none,,,,,,"Mover credits cover all vehicle decarbonisation and efficiency R&D and investment; EV share assumed 30%, not in CEEPR scope"
+Lei do Bem,Cross-cutting energy|All,,,,,,,,"Energy-sector share of the general business R&D tax incentive (oil, gas and power companies)"
+REIQ,Oil|Refining,,,,,,,,"Petrochemical feedstock (naphtha) tax relief: fossil producer support"

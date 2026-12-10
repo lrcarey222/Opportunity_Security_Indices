@@ -2,7 +2,8 @@
 #
 # Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
 # GTA NIPO and IEA PAMS entries folded in (kor/nipo_screen.csv and kor/pams_screen.csv record every candidate as folded
-# or excluded). Facts from statute or agency practice that are not in the repo's evidence say "verify". Finance for
+# or excluded). Facts from statute or agency practice were checked against sources on 2026-12-08 (kor/fact_checks.csv
+# gives verdict and source per claim). Finance for
 # Korean firms' plants abroad (including the 2025 US investment fund) is excluded: it supports outward investment, not
 # the domestic cell. Export finance for goods made in Korea is kept. Policies working against a cell are spillovers.
 
@@ -15,7 +16,7 @@ records:
     policy_name: "National strategic technology investment tax credit (Restriction of Special Taxation Act; K-Chips Act 2023, raised 2025): 15-25% for large firms, 25-30% for SMEs, covering secondary batteries, EVs and hydrogen as well as chips"
     source_database: gta_nipo
     source_ids: ["RSTA art. 24", "GTA NIPO"]
-    nipo_ids: [144135, 144137]
+    nipo_ids: [144135, 144137, 154389, 154392]
     announcement_date: 2023-03-30
     status: in_force
     instrument_type_raw: "Investment tax credit"
@@ -23,32 +24,32 @@ records:
     stated_objectives: [competitiveness, security]
     mappings:
       - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
-      - {tech: Batteries, stage: Components, reach: direct, confidence: high, note: "Cathodes and other key materials are designated technologies (verify)."}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: high, note: "Cathodes and other key materials are designated technologies."}
       - {tech: Batteries, stage: Refining, reach: direct, confidence: high, note: "Lithium, nickel, cobalt and manganese material processing designated national strategic technology in 2025."}
       - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
       - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high}
-      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium, note: "EV drive and battery systems designated (verify)."}
-      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: low, note: "Hydrogen designated in 2023 (verify)."}
+      - {tech: Electric Vehicles, stage: Assembly, reach: direct, confidence: medium, note: "EV drive and battery systems designated."}
+      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: low, note: "Hydrogen designated in 2023."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "RSTA art. 24"}
       targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "RSTA art. 24"}
       legal_form: {value: statute, confidence: high, source: "RSTA art. 24"}
-      duration_years: {value: 5, confidence: medium, source: "RSTA art. 24", evidence: "Extended to 2029 (verify)."}
+      duration_years: {value: 5, confidence: medium, source: "RSTA art. 24", evidence: "Extended to end-2029."}
       reversal_risk: {value: low, confidence: medium, source: analyst}
-      materiality_gap_coverage: {value: 0.15, confidence: medium, source: "RSTA art. 24", evidence: "15% base credit for large firms, more for the increment (verify)."}
+      materiality_gap_coverage: {value: 0.15, confidence: medium, source: "RSTA art. 24", evidence: "15% base credit for large firms (20% for semiconductors), plus 10% on investment above the prior 3-year average."}
       coverage_band: {value: market_wide, confidence: high, source: "RSTA art. 24"}
       owner: {value: "MOEF / MOTIE", confidence: high, source: "RSTA art. 24"}
       conditionality: {value: eligibility_only, confidence: high, source: "RSTA art. 24"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "RSTA art. 24"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-NATIONAL-GROWTH-FUND
     country: KOR
-    policy_name: "National Growth Fund (KRW 150tn from 2025): low-rate loans and equity for strategic industries (battery, mineral, cable and solar projects so far)"
+    policy_name: "National Growth Fund (KRW 150tn from 2025): low-rate loans and equity for strategic industries (battery, cathode, cable and solar projects so far; critical minerals eligible, none approved by Dec 2026)"
     source_database: gta_nipo
     source_ids: ["GTA NIPO"]
-    nipo_ids: [159431, 159433, 154980, 156898]
+    nipo_ids: [143593, 143596, 148900, 154980, 156898, 159431, 159433]
     announcement_date: 2025-12-01
     status: awarded
     instrument_type_raw: "State loans"
@@ -57,8 +58,9 @@ records:
     financial_value_usd: 4.767e+08
     mappings:
       - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium, note: "NIPO sum USD 477m across first rounds."}
-      - {tech: Batteries, stage: Extraction, reach: direct, confidence: low, note: "Mineral projects (verify which)."}
-      - {tech: Electric Vehicles, stage: Extraction, reach: direct, confidence: low}
+      - {tech: Batteries, stage: Extraction, reach: indirect, confidence: low, note: "Critical minerals are an eligible sector; no mineral project approved by Dec 2026."}
+      - {tech: Electric Vehicles, stage: Extraction, reach: indirect, confidence: low}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium, note: "L&F Plus LFP cathode loan, KRW 220bn (May 2026)."}
       - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium, note: "LS Cable."}
       - {tech: Electric Grid, stage: Components, reach: direct, confidence: low}
       - {tech: Solar, stage: Components, reach: direct, confidence: low}
@@ -70,7 +72,7 @@ records:
       coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
       owner: {value: "KDB / FSC", confidence: high, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-BATTERY-POLICY-FINANCE
     pams_ids: [10629]
@@ -78,7 +80,7 @@ records:
     policy_name: "Policy finance for battery and eco-friendly vehicle makers (2023 IRA-response package; 2025 competitiveness measures with KDB, KEXIM and K-Sure loans and guarantees)"
     source_database: gta_nipo
     source_ids: ["IEA PAMS 10629", "GTA NIPO"]
-    nipo_ids: [117625, 107562]
+    nipo_ids: [107562, 117625, 144198, 144401, 144404, 144406, 144410, 144411]
     announcement_date: 2022-11-01
     status: in_force
     instrument_type_raw: "Policy loans and guarantees"
@@ -96,7 +98,7 @@ records:
       coverage_band: {value: majority, confidence: low, source: analyst}
       owner: {value: "MOTIE; KDB; KEXIM; K-Sure", confidence: high, source: "IEA PAMS 10629"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-BATTERY-RDD
     country: KOR
@@ -120,7 +122,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "GTA NIPO"}
       owner: {value: "MOTIE", confidence: high, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-MINERALS-SUPPLY
     pams_ids: [8325, 6692]
@@ -135,21 +137,21 @@ records:
     instrument_archetype: strategic_stockpile
     stated_objectives: [security]
     mappings:
-      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Stockpile of lithium, nickel, cobalt and other metals (verify)."}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Stockpile of lithium, nickel, cobalt, rare earths and other rare metals."}
       - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium, note: "Rare earths in the stockpile."}
       - {tech: Wind, stage: Refining, reach: direct, confidence: low}
       - {tech: Batteries, stage: Extraction, reach: indirect, confidence: medium, note: "Overseas equity and offtake (SQM lithium)."}
       - {tech: Electric Vehicles, stage: Extraction, reach: indirect, confidence: medium}
     evidence:
-      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 8325", evidence: "Cut dependence on any one country for key minerals to the 50% range by 2030 (verify)."}
+      objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 8325", evidence: "Cut dependence on any one country for key minerals to the 50% range by 2030 (from about 80%)."}
       targeted_constraints: {value: [price_volatility_forward_markets, import_dependence, external_constraints], confidence: high, source: "IEA PAMS 8325"}
-      legal_form: {value: statute, confidence: medium, source: "IEA PAMS 8325", evidence: "KOMIR stockpiling is statutory; the strategy and targets are plans (verify)."}
-      materiality_stringency_band: {value: low, confidence: low, source: analyst, evidence: "Stockpile well below the 100-day target (verify)."}
+      legal_form: {value: statute, confidence: medium, source: "IEA PAMS 8325", evidence: "KOMIR stockpiling is statutory; the strategy and targets are plans."}
+      materiality_stringency_band: {value: low, confidence: low, source: analyst, evidence: "Stockpile well below the 100-day target (about 51 days in 2024; 100 days now targeted by 2031)."}
       coverage_band: {value: market_wide, confidence: medium, source: "IEA PAMS 8325"}
       owner: {value: "KOMIR / MOTIE", confidence: high, source: "IEA PAMS 8325"}
       implementation_capacity: {value: thin, confidence: low, source: analyst}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-EV-PURCHASE-SUBSIDY
     pams_ids: [9309, 4107]
@@ -163,7 +165,7 @@ records:
     stated_objectives: [deployment, competitiveness]
     mappings:
       - {tech: Electric Vehicles, stage: Deployment, reach: direct, confidence: high}
-      - {tech: Electric Vehicles, stage: Components, reach: indirect, confidence: medium, note: "Criteria favour high-density NCM cells made by Korean firms over LFP imports (verify)."}
+      - {tech: Electric Vehicles, stage: Components, reach: indirect, confidence: medium, note: "Density and recyclability coefficients favour NCM over LFP, de facto favouring Korean-made cells; no explicit origin rule."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 9309"}
       targeted_constraints: {value: [high_capital_cost, behavioural_inertia], confidence: high, source: "IEA PAMS 9309"}
@@ -175,7 +177,7 @@ records:
       conditionality: {value: performance_linked, confidence: medium, source: "IEA PAMS 9309"}
       exit_logic: {value: scheduled_taper, confidence: medium, source: "IEA PAMS 9309", evidence: "Per-vehicle amounts cut each year."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-EV-TAX
     pams_ids: [1957]
@@ -193,13 +195,13 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 1957"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "IEA PAMS 1957"}
       legal_form: {value: statute, confidence: high, source: "IEA PAMS 1957"}
-      duration_years: {value: 1, confidence: medium, source: "IEA PAMS 1957", evidence: "Extended in short steps; current end-2026 (verify)."}
+      duration_years: {value: 1, confidence: medium, source: "IEA PAMS 1957", evidence: "Extended in short steps; current end-2026 (2026 tax plan proposes end-2028 with EV cap cut to KRW 2m in 2027, 1m in 2028)."}
       materiality_stringency_band: {value: low, confidence: low, source: analyst}
       coverage_band: {value: market_wide, confidence: high, source: "IEA PAMS 1957"}
       owner: {value: "MOEF", confidence: high, source: "IEA PAMS 1957"}
       durability: {value: cliff_risk, confidence: medium, source: analyst}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-ECO-VEHICLE-MANDATE
     pams_ids: [6381]
@@ -219,11 +221,11 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 6381"}
       targeted_constraints: {value: [demand_creation, behavioural_inertia], confidence: high, source: "IEA PAMS 6381"}
       legal_form: {value: regulation, confidence: high, source: "IEA PAMS 6381"}
-      materiality_stringency_band: {value: medium, confidence: low, source: analyst, evidence: "100% for public bodies; lower shares for private fleets (verify)."}
+      materiality_stringency_band: {value: medium, confidence: low, source: analyst, evidence: "100% for public bodies (EV/H2, converted basis); lower shares for private fleets (rental, large firms, bus, taxi, freight)."}
       coverage_band: {value: segment, confidence: medium, source: "IEA PAMS 6381"}
       owner: {value: "MOTIE / MOE", confidence: high, source: "IEA PAMS 6381"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-EV-CHARGING
     pams_ids: [1830, 1859]
@@ -243,9 +245,9 @@ records:
       legal_form: {value: regulation, confidence: high, source: "IEA PAMS 1859"}
       coverage_band: {value: market_wide, confidence: high, source: "IEA PAMS 1830"}
       owner: {value: "MOE / MOTIE", confidence: high, source: "IEA PAMS 1830"}
-      implementation_capacity: {value: strong, confidence: low, source: analyst, evidence: "One of the densest charger networks per EV (verify)."}
+      implementation_capacity: {value: strong, confidence: low, source: analyst, evidence: "One of the densest charger networks per EV."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-BATTERY-RECYCLING
     pams_ids: [10181]
@@ -267,7 +269,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "IEA PAMS 10181"}
       owner: {value: "MOE / MOTIE", confidence: high, source: "IEA PAMS 10181"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-TECH-PROTECTION-ACT
     pams_ids: [9114]
@@ -289,7 +291,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "IEA PAMS 9114"}
       owner: {value: "MOTIE", confidence: high, source: "IEA PAMS 9114"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Power: renewables, storage, grid ------------------------------------------------------------------------------
 
@@ -304,22 +306,20 @@ records:
     instrument_type_raw: "Portfolio standard"
     instrument_archetype: demand_mandate
     stated_objectives: [deployment]
-    mappings:
-      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
-      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
-      - {tech: Green Hydrogen, stage: Deployment, reach: indirect, confidence: low, note: "Fuel cells earned RECs until moved to the hydrogen bidding market."}
+    mappings: []
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 2742"}
       targeted_constraints: {value: [demand_creation], confidence: high, source: "IEA PAMS 2742"}
       legal_form: {value: statute, confidence: high, source: "IEA PAMS 2742"}
       duration_years: {value: 10, confidence: medium, source: "IEA PAMS 2742"}
-      reversal_risk: {value: medium, confidence: low, source: analyst, evidence: "Targets were cut in 2023 and a move to auctions is planned (verify)."}
+      reversal_risk: {value: high, confidence: high, source: "Renewable Energy Act amendment (promulgated 2026-09-15)", evidence: "Targets were cut in 2023; RPS abolished from 1 Jan 2027 (law promulgated Sep 2026), replaced by auctioned long-term fixed-price contracts (KOR-WIND-SOLAR-AUCTIONS); RECs of existing plants trade to end-2029."}
       materiality_stringency_band: {value: medium, confidence: low, source: analyst}
       coverage_band: {value: market_wide, confidence: high, source: "IEA PAMS 2742"}
       owner: {value: "MOTIE / KEA", confidence: high, source: "IEA PAMS 2742"}
       monitoring: {value: metrics_review_adjust, confidence: medium, source: "IEA PAMS 2742"}
     spillovers: []
-    record_status: pilot_unreviewed
+    analyst_notes: "Dropped from scoring by NEIS decision D1 (2026-12-08): abolished from 1 January 2027 and replaced by auctions (KOR-WIND-SOLAR-AUCTIONS); kept as a record with no mappings."
+    record_status: source_checked
 
   - policy_id: KOR-WIND-SOLAR-AUCTIONS
     pams_ids: [9112]
@@ -335,7 +335,7 @@ records:
     mappings:
       - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
       - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
-      - {tech: Wind, stage: Components, reach: indirect, confidence: medium, note: "Non-price criteria reward domestic towers, foundations and cables (verify)."}
+      - {tech: Wind, stage: Components, reach: indirect, confidence: medium, note: "Non-price criteria score supply-chain contribution for core equipment and materials (16 of 50 points in 2024)."}
       - {tech: Wind, stage: Assembly, reach: indirect, confidence: low}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 9112"}
@@ -345,9 +345,9 @@ records:
       reversal_risk: {value: low, confidence: low, source: analyst}
       coverage_band: {value: market_wide, confidence: medium, source: "IEA PAMS 9112"}
       owner: {value: "MOTIE / KEA", confidence: high, source: "IEA PAMS 9112"}
-      implementation_capacity: {value: adequate, confidence: low, source: analyst, evidence: "Offshore rounds undersubscribed on permitting delays (verify)."}
+      implementation_capacity: {value: adequate, confidence: low, source: analyst, evidence: "Offshore rounds mostly oversubscribed (bids 1.2-2x volume) but awards sometimes below volume; permitting and grid delay builds after award."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-OFFSHORE-WIND-ACT
     country: KOR
@@ -364,14 +364,14 @@ records:
       - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Offshore Wind Special Act 2025"}
-      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "Offshore Wind Special Act 2025", evidence: "Up to 29 permits under 10 laws were the main bottleneck (verify)."}
+      targeted_constraints: {value: [land_permits_consent], confidence: high, source: "Offshore Wind Special Act 2025", evidence: "42 permits under 28 laws were the main bottleneck."}
       legal_form: {value: statute, confidence: high, source: "Offshore Wind Special Act 2025"}
       reversal_risk: {value: low, confidence: low, source: analyst}
       coverage_band: {value: market_wide, confidence: high, source: "Offshore Wind Special Act 2025"}
       owner: {value: "MOTIE / Prime Minister's committee", confidence: medium, source: "Offshore Wind Special Act 2025"}
-      implementation_capacity: {value: thin, confidence: low, source: analyst, evidence: "New; first planned zones not yet designated (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: analyst, evidence: "New (in force 26 Mar 2026); first preliminary zones not yet designated."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-NET-METERING
     pams_ids: [4060]
@@ -392,7 +392,7 @@ records:
       coverage_band: {value: segment, confidence: high, source: "IEA PAMS 4060"}
       owner: {value: "KEPCO / MOTIE", confidence: high, source: "IEA PAMS 4060"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-PUBLIC-BUILDING-RE
     pams_ids: [2933]
@@ -414,7 +414,7 @@ records:
       coverage_band: {value: segment, confidence: high, source: "IEA PAMS 2933"}
       owner: {value: "MOTIE", confidence: high, source: "IEA PAMS 2933"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-RE-CERTIFICATION
     pams_ids: [2612]
@@ -427,7 +427,7 @@ records:
     instrument_archetype: standards_certification_testing
     stated_objectives: [competitiveness]
     mappings:
-      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium, note: "Carbon-footprint grades feed auction scores (verify)."}
+      - {tech: Solar, stage: Assembly, reach: direct, confidence: medium, note: "Carbon-footprint grades earn a price premium in solar auctions (grade 1 +KRW 16/kWh, grade 2 +7 in 2026), not points."}
     evidence:
       objective_statement: {value: implicit, confidence: medium, source: "IEA PAMS 2612"}
       targeted_constraints: {value: [information_quality, import_price_competition], confidence: medium, source: "IEA PAMS 2612"}
@@ -435,11 +435,11 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "IEA PAMS 2612"}
       owner: {value: "KEA", confidence: high, source: "IEA PAMS 2612"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-BESS-AUCTION
     country: KOR
-    policy_name: "Central contracting market for battery storage (Jeju from 2024, mainland 2025): long-term contracts for grid-scale BESS"
+    policy_name: "Central contracting market for battery storage (Jeju from November 2023, mainland 2025): long-term contracts for grid-scale BESS"
     source_database: statute
     source_ids: [KPX]
     announcement_date: 2024-05-01
@@ -452,11 +452,11 @@ records:
     evidence:
       objective_statement: {value: explicit, confidence: high, source: KPX}
       targeted_constraints: {value: [market_design, price_volatility_forward_markets], confidence: medium, source: KPX}
-      legal_form: {value: regulation, confidence: medium, source: KPX, evidence: "Run by the power exchange under ministry rules (verify)."}
+      legal_form: {value: regulation, confidence: medium, source: KPX, evidence: "Run by the power exchange (KPX) under ministry rules."}
       coverage_band: {value: segment, confidence: medium, source: KPX}
       owner: {value: "KPX / MOTIE", confidence: high, source: KPX}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-POLICY-BANK-CABLES
     country: KOR
@@ -481,7 +481,7 @@ records:
       coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
       owner: {value: "KDB", confidence: high, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-FUTURE-ENERGY-FUND
     country: KOR
@@ -506,7 +506,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "GTA NIPO"}
       owner: {value: "MOTIE / policy banks", confidence: medium, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Nuclear -------------------------------------------------------------------------------------------------------
 
@@ -530,13 +530,13 @@ records:
       targeted_constraints: {value: [demand_creation, counterparty_credit_risk, high_capital_cost], confidence: high, source: "IEA PAMS 12343", evidence: "KHNP is state-owned and recovers costs through KEPCO."}
       legal_form: {value: regulation, confidence: high, source: "IEA PAMS 12343"}
       duration_years: {value: 14, confidence: high, source: "IEA PAMS 12343"}
-      reversal_risk: {value: medium, confidence: medium, source: analyst, evidence: "Nuclear policy reversed in 2017 and again in 2022; the 2025 government kept the new builds (verify)."}
+      reversal_risk: {value: medium, confidence: medium, source: analyst, evidence: "Nuclear policy reversed in 2017 and again in 2022; the 2025 government kept the new builds (decided Jan 2026)."}
       coverage_band: {value: market_wide, confidence: high, source: "IEA PAMS 12343"}
       owner: {value: "MOTIE / KHNP", confidence: high, source: "IEA PAMS 12343"}
       implementation_capacity: {value: strong, confidence: medium, source: analyst, evidence: "On-time, on-budget APR-1400 builds."}
       durability: {value: cliff_risk, confidence: medium, source: analyst}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-NUCLEAR-ECOSYSTEM
     country: KOR
@@ -560,7 +560,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "GTA NIPO"}
       owner: {value: "MOTIE", confidence: high, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-HLW-ACT
     country: KOR
@@ -580,9 +580,9 @@ records:
       legal_form: {value: statute, confidence: high, source: "HLW Special Act 2025"}
       coverage_band: {value: market_wide, confidence: high, source: "HLW Special Act 2025"}
       owner: {value: "MOTIE", confidence: high, source: "HLW Special Act 2025"}
-      implementation_capacity: {value: thin, confidence: low, source: analyst, evidence: "No site yet; on-site storage fills from about 2030 (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: analyst, evidence: "No site yet; on-site storage fills from about 2030 (Hanbit 2030, Hanul 2031, Kori 2032)."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Exports -------------------------------------------------------------------------------------------------------
 
@@ -592,7 +592,7 @@ records:
     policy_name: "KEXIM and K-Sure export finance for Korean-made energy goods: LNG carriers and offshore plant, power equipment (K-Grid MOU), nuclear, batteries and overseas projects using Korean suppliers"
     source_database: gta_nipo
     source_ids: ["IEA PAMS 8612", "GTA NIPO"]
-    nipo_ids: [117563, 121947, 121950, 137470, 137471, 137472, 138314, 146464, 154309, 156265, 156807, 158882]
+    nipo_ids: [117563, 121947, 121950, 137470, 137471, 137472, 138314, 146464, 151068, 154309, 156265, 156807, 158882]
     status: in_force
     instrument_type_raw: "Export credit, guarantees and project finance"
     instrument_archetype: export_finance_promotion
@@ -615,13 +615,13 @@ records:
       implementation_capacity: {value: strong, confidence: medium, source: analyst}
       durability: {value: stable, confidence: medium, source: analyst}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Oil, gas, coal ------------------------------------------------------------------------------------------------
 
   - policy_id: KOR-KNOC-UPSTREAM
     country: KOR
-    policy_name: "State support for KNOC upstream (USD 1.5bn from KDB and KEXIM, 2026) including the East Sea deep-water exploration programme"
+    policy_name: "State finance for KNOC (KDB USD 1.5bn, April 2026; with KEXIM about USD 3bn), scored as support for its upstream and supply role"
     source_database: gta_nipo
     source_ids: ["GTA NIPO"]
     nipo_ids: [154577, 154588]
@@ -632,16 +632,16 @@ records:
     stated_objectives: [security]
     financial_value_usd: 1.5e+09
     mappings:
-      - {tech: Oil, stage: Extraction, reach: direct, confidence: high, note: "The two NIPO entries describe the same USD 1.5bn package (verify)."}
+      - {tech: Oil, stage: Extraction, reach: direct, confidence: medium, note: "Two GTA entries (state act 97361, intervention 154588) are the same KDB package; the 2026 finance is framed as crisis liquidity and crude-import payments, kept on upstream by NEIS decision D2 (2026-12-08)."}
       - {tech: Gas, stage: Extraction, reach: direct, confidence: medium}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "GTA NIPO"}
-      targeted_constraints: {value: [high_capital_cost, external_constraints, import_dependence], confidence: high, source: "GTA NIPO"}
+      targeted_constraints: {value: [high_capital_cost, external_constraints, import_dependence], confidence: medium, source: "GTA NIPO"}
       legal_form: {value: board_approved_financing, confidence: high, source: "GTA NIPO"}
       coverage_band: {value: firm_specific, confidence: high, source: "GTA NIPO"}
       owner: {value: "KDB; KEXIM; KNOC", confidence: high, source: "GTA NIPO"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-OIL-STOCKPILE
     pams_ids: [10225]
@@ -661,12 +661,12 @@ records:
       targeted_constraints: {value: [price_volatility_forward_markets, external_constraints], confidence: high, source: "IEA PAMS 10225"}
       legal_form: {value: statute, confidence: high, source: "IEA PAMS 10225"}
       duration_years: {value: 10, confidence: high, source: "IEA PAMS 10225"}
-      materiality_stringency_band: {value: high, confidence: low, source: analyst, evidence: "Government and private stocks above the IEA 90-day requirement (verify)."}
+      materiality_stringency_band: {value: high, confidence: low, source: analyst, evidence: "Government and private stocks above the IEA 90-day requirement (about 207 days, 2025)."}
       coverage_band: {value: market_wide, confidence: high, source: "IEA PAMS 10225"}
       owner: {value: "KNOC / MOTIE", confidence: high, source: "IEA PAMS 10225"}
       durability: {value: stable, confidence: high, source: "IEA PAMS 10225"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-KOGAS-LNG
     country: KOR
@@ -679,7 +679,7 @@ records:
     stated_objectives: [security]
     mappings:
       - {tech: Gas, stage: Deployment, reach: direct, confidence: high}
-      - {tech: Gas, stage: Extraction, reach: indirect, confidence: medium, note: "KOGAS equity in Australian, Mozambique and Canadian upstream (verify)."}
+      - {tech: Gas, stage: Extraction, reach: indirect, confidence: medium, note: "KOGAS equity in Australian (Prelude 10%, GLNG 15%), Mozambique (Area 4, 10%) and Canadian (LNG Canada 5%) projects."}
       - {tech: Gas, stage: Refining, reach: indirect, confidence: medium, note: "Equity in liquefaction abroad."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Urban Gas Business Act"}
@@ -691,14 +691,14 @@ records:
       implementation_capacity: {value: strong, confidence: low, source: analyst}
       durability: {value: stable, confidence: high, source: "Urban Gas Business Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-FUEL-EXPORT-RESTRICTIONS
     country: KOR
     policy_name: "2026 export restrictions on gasoline, diesel, kerosene and marine diesel"
     source_database: gta_nipo
     source_ids: ["GTA NIPO"]
-    nipo_ids: [153810, 154127]
+    nipo_ids: [153810, 154037, 154127, 154153]
     announcement_date: 2026-03-01
     status: in_force
     instrument_type_raw: "Export quota"
@@ -708,9 +708,9 @@ records:
     evidence:
       legal_form: {value: executive_action, confidence: medium, source: "GTA NIPO"}
     spillovers:
-      - {tech: Oil, stage: Refining, direction: negative, mechanism: "Caps export sales of Korea's export-oriented refiners to protect domestic supply (verify scope and duration).", source: "GTA NIPO"}
+      - {tech: Oil, stage: Refining, direction: negative, mechanism: "Caps monthly gasoline, diesel and kerosene exports at 100% of the same month of 2025 from 13 Mar 2026 (diesel 110% from Nov 2026); no end date.", source: "GTA NIPO"}
     analyst_notes: "Recorded for context only: a restriction on the cell's exports is not coverage of any of its constraints."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-COAL-PHASEDOWN
     pams_ids: [6099]
@@ -732,7 +732,7 @@ records:
       coverage_band: {value: market_wide, confidence: high, source: "IEA PAMS 6099"}
       owner: {value: "MOTIE / MOE", confidence: high, source: "IEA PAMS 6099"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-MINE-REHAB
     pams_ids: [8312]
@@ -754,7 +754,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "IEA PAMS 8312"}
       owner: {value: "KOMIR / MOTIE", confidence: high, source: "IEA PAMS 8312"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-K-ETS
     country: KOR
@@ -773,12 +773,12 @@ records:
       targeted_constraints: {value: [pricing_externalities], confidence: high, source: "ETS Act 2012"}
       legal_form: {value: statute, confidence: high, source: "ETS Act 2012"}
       duration_years: {value: 10, confidence: high, source: "ETS Act 2012"}
-      materiality_stringency_band: {value: low, confidence: medium, source: analyst, evidence: "Prices near USD 7-10/t with mostly free allocation (verify)."}
+      materiality_stringency_band: {value: low, confidence: medium, source: analyst, evidence: "Prices near USD 6-10/t with mostly free allocation; Phase 4 (2026-30) raises power-sector auctioning from 15% to 50%."}
       coverage_band: {value: majority, confidence: high, source: "ETS Act 2012"}
       owner: {value: "MOE", confidence: high, source: "ETS Act 2012"}
     spillovers:
       - {tech: Coal, stage: Deployment, direction: negative, mechanism: "Carbon cost on coal generation.", source: "ETS Act 2012"}
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Green Hydrogen ------------------------------------------------------------------------------------------------
 
@@ -794,7 +794,7 @@ records:
     instrument_archetype: price_floor_cfd
     stated_objectives: [deployment]
     mappings:
-      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium, note: "Round 1 (2024) awarded mostly ammonia co-firing at coal plants; little green hydrogen (verify)."}
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium, note: "Round 1 (2024) awarded only ammonia co-firing at a coal plant (KOSPO Samcheok); no green hydrogen."}
       - {tech: Coal, stage: Deployment, reach: indirect, confidence: low, note: "Ammonia co-firing at coal units."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "IEA PAMS 11673"}
@@ -804,10 +804,10 @@ records:
       reversal_risk: {value: medium, confidence: low, source: analyst}
       coverage_band: {value: segment, confidence: medium, source: "IEA PAMS 11673"}
       owner: {value: "MOTIE / KPX", confidence: high, source: "IEA PAMS 11673"}
-      implementation_capacity: {value: thin, confidence: low, source: analyst, evidence: "Round 1 undersubscribed (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: analyst, evidence: "Round 1 undersubscribed: 6,172 GWh bid and 750 GWh awarded against 6,500 GWh offered."}
       conditionality: {value: performance_linked, confidence: medium, source: "IEA PAMS 11656", evidence: "Emissions-intensity tiers under the certification scheme."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-H2-HUBS
     pams_ids: [11862, 9350, 7148]
@@ -828,7 +828,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "IEA PAMS 11862"}
       owner: {value: "MOTIE / MOLIT", confidence: high, source: "IEA PAMS 11862"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
 # ---- Added 2026-11-26 after the competitiveness-gap review (web-checked) -----------------------------------------------
 
@@ -837,6 +837,7 @@ records:
     policy_name: "Supply Chain Stabilization Fund (KEXIM, under the 2024 Supply Chain Stabilization Support Act): KRW 10tn in 2025 for batteries, critical minerals and other strategic sectors, with loan benefits for firms that buy core materials at home"
     source_database: statute
     source_ids: ["Supply Chain Stabilization Support Act", "IEA PAMS 31699"]
+    nipo_ids: [143177, 143178]
     source_url: https://www.iea.org/policies/31699-lifecycle-financial-support-direction-for-supply-chain-stabilization
     announcement_date: 2024-09-05
     status: in_force
@@ -861,7 +862,7 @@ records:
       owner: {value: "KEXIM / MOEF", confidence: high, source: "Supply Chain Stabilization Support Act"}
       conditionality: {value: performance_linked, confidence: low, source: "Supply Chain Stabilization Support Act", evidence: "Better terms tied to domestic sourcing of core materials."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-STRATEGIC-INDUSTRY-ACT
     country: KOR
@@ -887,13 +888,14 @@ records:
       coverage_band: {value: majority, confidence: medium, source: analyst, evidence: "Industry planned KRW 30tn of investment in the complexes by 2030."}
       owner: {value: "MOTIE and local governments", confidence: high, source: "National Advanced Strategic Industry Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-DOMESTIC-PRODUCTION-TAX-CREDIT
     country: KOR
     policy_name: "Proposed domestic production tax credit ('Korean IRA', 2026 tax reform proposal): per-unit credit from 2027 for batteries, solar, wind, core materials and chips made in Korea; EVs excluded"
     source_database: statute
     source_ids: ["2026 tax reform proposal"]
+    nipo_ids: [158454]
     source_url: https://www.koreajoongangdaily.com/korea/make-it-here-pay-less-tax-govt-unveils-production-credit-for-chips-batteries/12805902
     announcement_date: 2026-08-03
     implementation_date: 2027-01-01
@@ -916,7 +918,7 @@ records:
       owner: {value: "MOEF", confidence: high, source: "2026 tax reform proposal"}
     spillovers: []
     analyst_notes: "Scored as an announcement (capped at 40) until enacted; rescore when the enforcement decree is out."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: KOR-POWER-GRID-SPECIAL-ACT
     country: KOR
@@ -941,6 +943,6 @@ records:
       reversal_risk: {value: low, confidence: medium, source: analyst}
       coverage_band: {value: market_wide, confidence: high, source: "Power Grid Expansion Special Act 2025"}
       owner: {value: "MOTIE / KEPCO / national grid committee", confidence: high, source: "Power Grid Expansion Special Act 2025"}
-      implementation_capacity: {value: adequate, confidence: low, source: analyst, evidence: "Resident compensation still slows lines (verify)."}
+      implementation_capacity: {value: thin, confidence: medium, source: "FN News / Newsis 2026-11-16", evidence: "Resident opposition still the main cause of line delays; most KEPCO mega-projects not yet designated under the Act (Oct 2026)."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked

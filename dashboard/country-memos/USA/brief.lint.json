@@ -1,24 +1,24 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "USA",
-  "src_sha256": "1321b8435ef6026aca596c8c95494b45789d9b1160ea1d5dfb8ac3c9efe9f031",
-  "facts_sha256": "963048361cd01d58d4a8d59fef98095e622207f679144b4c56e75106a04547f6",
-  "claims_sha256": "0ba6869be9dfc5416344a03a2dc18f99e0922b5a72b91c614abc3d7735d8a0fc",
-  "words": 2630,
-  "words_tables": 1841,
+  "src_sha256": "8894abff123a4879b880280387726f92e2e9b24a586d41abccb2ec4d5fad2baf",
+  "facts_sha256": "06244734e1d9d24f117746c65dd6a5ed5604b06315392674e36cb96b8e9834f2",
+  "claims_sha256": "fc1324d09a55220457de8da070d1071c684689de6e851be9b7f1f713347aab6b",
+  "words": 3038,
+  "words_tables": 2034,
   "words_sections": {
-    "1": 432,
-    "2": 651,
+    "1": 449,
+    "2": 610,
     "3": 346,
     "4": 403,
-    "5": 150,
-    "6": 195,
-    "7": 453
+    "5": 232,
+    "6": 548,
+    "7": 450
   },
-  "n_claims": 1105,
-  "n_sentences": 1226,
+  "n_claims": 1227,
+  "n_sentences": 1306,
   "n_errors": 0,
-  "n_warnings": 5,
+  "n_warnings": 3,
   "items": [
     {
       "id": "l1",
@@ -32,33 +32,17 @@
       "id": "l2",
       "severity": "warning",
       "check": "number_word",
-      "detail": "'three' outside a token: \"Deployment need by technology, with the largest of its three measures: demand adequacy, th\"",
+      "detail": "'one' outside a token: \"Each deployment step gets a deployment need and, where one applies, a case for why more is\"",
       "section": 5,
-      "sentence_id": "s5.6"
+      "sentence_id": "s5.1"
     },
     {
       "id": "l3",
       "severity": "warning",
       "check": "number_word",
-      "detail": "'third' outside a token: \"Second, protection sits in the top third of the country's steps for wafers and PV cells (6\"",
-      "section": 6,
-      "sentence_id": "s6.34"
-    },
-    {
-      "id": "l4",
-      "severity": "warning",
-      "check": "number_word",
       "detail": "'six' outside a token: \"Each technology is split into six supply-chain stages, and each step gets a strategic choi\"",
       "section": 0,
-      "sentence_id": "a.3"
-    },
-    {
-      "id": "l5",
-      "severity": "warning",
-      "check": "words",
-      "detail": "main text 2630 words (aim 1800-2600)",
-      "section": null,
-      "sentence_id": null
+      "sentence_id": "a.4"
     }
   ]
 }

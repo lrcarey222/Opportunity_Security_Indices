@@ -1,0 +1,22 @@
+ota_line_regex,provision,archetype,cells,scope,note
+^Energy production credit,45 / 45Y,production_incentive,Wind|Deployment:0.6;Solar|Deployment:0.3;Geothermal|Deployment:0.05;Hydropower|Deployment:0.05,in,Includes technology-neutral 45Y from 2025; split assumed (wind-heavy PTC).
+^Energy investment credit,48 / 48E,investment_tax_credit,Solar|Deployment:0.6;Batteries|Deployment:0.3;Wind|Deployment:0.05;Geothermal|Deployment:0.05,in,Includes 48E; split assumed (solar and storage).
+^Advanced nuclear power production credit,45J,production_incentive,Nuclear|Deployment,in,
+^Zero-emission nuclear power production credit,45U,production_incentive,Nuclear|Deployment,in,
+^Clean hydrogen production credit,45V,production_incentive,Green Hydrogen|Deployment,in,
+^Tax credits? for clean vehicles,30D / 25E / 45W,investment_tax_credit,Electric Vehicles|Deployment,in,
+^Advanced energy property credit,48C,investment_tax_credit,Solar|Assembly:0.2;Wind|Assembly:0.15;Batteries|Assembly:0.2;Electric Vehicles|Assembly:0.15;Electric Grid|Assembly:0.1;Batteries|Refining:0.1;Industrial decarbonisation|All:0.1,in,Split assumed; the 48C allocation rounds can replace it.
+^Advanced manufacturing production credit,45X,production_incentive,Solar|Components:0.25;Solar|Assembly:0.1;Batteries|Components:0.3;Batteries|Assembly:0.15;Wind|Components:0.05;Wind|Assembly:0.05;Batteries|Refining:0.05;Electric Vehicles|Refining:0.05,in,Split assumed.
+^Advanced manufacturing investment credit,48D,investment_tax_credit,Semiconductors|All,out,Semiconductor manufacturing (CHIPS); outside the 11 technologies.
+^Credit for residential energy efficient property,25D,investment_tax_credit,Solar|Deployment:0.8;Batteries|Deployment:0.15;Geothermal|Deployment:0.05,in,
+^Credit for energy efficiency improvements to existing homes,25C,investment_tax_credit,Buildings efficiency|Deployment,out,
+^Credit for construction of new energy efficient homes,45L,investment_tax_credit,Buildings efficiency|Deployment,out,
+^Allowance of deduction for certain energy efficient commercial,179D,investment_tax_credit,Buildings efficiency|Deployment,out,
+^Carbon oxide sequestration credit|^Credit for carbon oxide,45Q,production_incentive,CCUS and carbon removal|All,out,
+^Alternative fuel|refueling property,30C,investment_tax_credit,Electric Vehicles|Deployment:0.9;Green Hydrogen|Deployment:0.1,in,
+^Clean fuel production credit|biodiesel|alcohol fuel|sustainable aviation,45Z / 40A / 40B,production_incentive,Bioenergy and fuels|All,out,
+^Credit for holding clean renewable energy bonds|^Qualified energy conservation bonds,CREBs / QECBs,concessional_loan,Solar|Deployment:0.5;Wind|Deployment:0.3;Buildings efficiency|Deployment:0.2,in,Legacy bonds.
+^Reduced tax rate for nuclear decommissioning,468A,investment_tax_credit,Nuclear|Recovery,in,
+"^Expensing of exploration and development costs, fuels|^Excess of percentage over cost depletion, fuels|^Amortize all geological",263(c) / 613A / 167(h),investment_tax_credit,Oil|Extraction:0.5;Gas|Extraction:0.5,in,Oil and gas preferences (also record US-OG-TAX-PREFERENCES).
+^Exception from passive loss limitation for working interests in oil and gas|^Capital gains treatment of royalties on coal|^Exclusion of interest on energy facility bonds|^Enhanced oil recovery|^Marginal wells,various,investment_tax_credit,Oil|Extraction:0.4;Gas|Extraction:0.4;Coal|Extraction:0.2,in,Fossil preferences; split assumed.
+^Natural gas distribution pipelines,168,investment_tax_credit,Gas|Deployment,in,

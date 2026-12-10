@@ -1,0 +1,219 @@
+# Portfolio allocation model (R/portfolio/): validation tests. Spec: docs/portfolio/PORTFOLIO_MODEL_SPEC.md s10.
+# Solver tests need Rglpk (not in CI's package list), so they skip there; pure tests always run.
+
+pm_root <- function() normalizePath(test_path("..", ".."), winslash = "/", mustWork = TRUE)
+for (f in sort(list.files(file.path(pm_root(), "R", "portfolio"), "\\.R$", full.names = TRUE))) source(f, local = FALSE)
+
+# ---- tiny dataset builder ----
+pm_tiny_iv <- function(id, cap = "C1", ...) {
+  base <- list(intervention_id = id, label = id, capability_id = cap, project_id = "", action = "add", instruments = "grant",
+               delivery = "domestic", partner_country = "", strategic_objective = "", market_failure = "", barrier = "", geography = "",
+               institution = "AG", authority = "", authority_status = "existing", exclusive_group = "", evidence_quality = "none",
+               param_status = "synthetic", source_ids = "", review_exit = "", earliest_start = 2027, lead_time_years = 0, ramp_years = 1,
+               life_years = 20, support_years = 0, gross_capacity = 0, additionality = 1, additionality_low = NA, additionality_high = NA,
+               grant = 0, equity_gross = 0, equity_recovery_rate = 0, loan_face = 0, credit_subsidy_rate = 0, guarantee_exposure = 0,
+               expected_loss_rate = 0, production_incentive_annual = 0, price_floor_expected_annual = 0, price_floor_tail_annual = 0,
+               tax_expenditure_annual = 0, procurement_incremental_annual = 0, admin_annual = 0, tariff_revenue_annual = 0,
+               econ_benefit_pv = 0, resource_cost_pv = 0, emissions_mt = 0, jobs = 0, afford_pv = 0, competitive_share = 0,
+               partner_benefit_pv = NA, partner_fiscal_pv = NA, partner_outside_pv = NA, partner_credibility = NA,
+               n_tranches = 1, tranche_decay = NA, institution_load = 0, learning = FALSE)
+  as.data.frame(utils::modifyList(base, list(...)), stringsAsFactors = FALSE)
+}
+pm_tiny <- function(ivs, caps = NULL, ...) {
+  caps <- caps %||% data.frame(capability_id = "C1", label = "C1", family = "f", tech_id = "", stage_id = "", aib_posture = "", strategic_choice = "",
+                               unit = "u", evidence_quality = "none", param_status = "synthetic", source_ids = "", demand_target = 100,
+                               baseline_domestic = 10, baseline_partner = 0, baseline_adversary = 90, demand_sensitive = FALSE)
+  pm_coerce(c(list(capabilities = caps, interventions = do.call(rbind, ivs)), list(...)))
+}
+pm_sc <- function(budget = 100, start = 2027, end = 2027, ...) {
+  pm_merge(pm_default_scenario(), utils::modifyList(list(horizon = list(start = start, end = end, last_start = end), discount_rate = 0, mcpf = 0,
+                                                         fiscal = list(budget = budget)), list(...)))
+}
+
+# ---- pure tests (run everywhere) ----
+test_that("synthetic dataset loads and validates; validation catches broken references", {
+  dir <- file.path(pm_root(), "config", "portfolio", "synthetic")
+  fs <- list.files(dir, "\\.csv$", full.names = TRUE)
+  d <- pm_coerce(stats::setNames(lapply(fs, utils::read.csv, colClasses = "character", na.strings = ""), sub("\\.csv$", "", basename(fs))))
+  expect_equal(nrow(pm_validate(d)), 0)
+  expect_true(all(d$interventions$param_status == "synthetic"))
+  expect_true(all(grepl("^SYN_", d$capabilities$capability_id)))
+  bad <- d; bad$prerequisites$requires_any[1] <- "NOPE"; bad$interventions$additionality[1] <- 1.5
+  p <- pm_validate(bad)
+  expect_true(any(grepl("unknown intervention NOPE", p$problem)))
+  expect_true(any(grepl("additionality outside", p$problem)))
+})
+
+test_that("profiles: grants spread over build years, loans scored at subsidy cost not face value", {
+  r <- pm_tiny_iv("A", grant = 90, lead_time_years = 3, loan_face = 1000, credit_subsidy_rate = 0.1, gross_capacity = 10, additionality = 0.5)
+  sc <- pm_sc(start = 2027, end = 2034)
+  p <- pm_profile(pm_coerce(list(interventions = r))$interventions[1, ], 2027, sc)
+  expect_equal(sum(p$fiscal), 90 + 100)               # grant + 10% subsidy cost, never 1000 face value
+  expect_equal(p$fiscal[1:3], rep(190 / 3, 3))
+  expect_equal(p$exposure, 1000)
+  expect_equal(p$capacity[3], 0); expect_equal(p$capacity[4], 5)   # operates after 3-year lead time; additional = 10 x 0.5
+})
+
+test_that("project economics: NPV/IRR, separate project and equity flows, subsidy cost, price floor", {
+  expect_equal(pm_npv(c(-100, 110), 0.1), 0, tolerance = 1e-12)
+  expect_equal(pm_irr(c(-100, 110)), 0.1, tolerance = 1e-8)
+  expect_equal(pm_credit_subsidy_rate(0.04, 10, 0, 0.5, 0.04), 0, tolerance = 1e-10)   # risk-free loan at Treasury rate costs nothing
+  expect_gt(pm_credit_subsidy_rate(0.04, 10, 0.03, 0.5, 0.04), 0)
+  expect_equal(pm_price_floor(1, 100, 0.2)$expected, 0)
+  pf <- pm_price_floor(100, 100, 0.3); expect_gt(pf$expected, 0); expect_gte(pf$tail, pf$expected)
+  p <- list(capex = 1000, build_years = 2, life = 20, capacity = 10, utilization = 0.9, price = 20, price_cv = 0.3, var_cost = 8,
+            fixed_opex = 30, tax_rate = 0.21, dep_years = 10, debt_share = 0.5, cost_of_debt = 0.07, cost_of_equity = 0.12, loan_tenor = 15)
+  a <- pm_project_cashflows(p, list()); b <- pm_project_cashflows(p, list(guarantee_rate = 0.045))
+  expect_equal(a$fcf, b$fcf)                       # financing never enters project-level flows
+  expect_gt(b$npv_equity, a$npv_equity)            # cheaper debt helps equity
+  g <- pm_project_cashflows(p, list(grant_share = 0.3)); expect_gt(g$npv_project, a$npv_project)
+  d <- pm_derive_intervention(p, list(grant_share = 0.3), list())
+  expect_true(d$additionality >= 0 && d$additionality <= 1)
+  expect_equal(d$grant, 300 * d$p_invest_policy)
+})
+
+test_that("infeasible-requirement diagnosis and eligibility reasons are explicit", {
+  d <- pm_tiny(list(pm_tiny_iv("A", authority_status = "comprehensive"), pm_tiny_iv("B", action = "discontinue", delivery = "baseline"),
+                    pm_tiny_iv("P", delivery = "partner", partner_benefit_pv = 10, partner_fiscal_pv = 0, partner_outside_pv = 50)))
+  e <- pm_eligibility(d, pm_sc())
+  expect_match(e$reason[e$intervention_id == "A"], "comprehensive")
+  expect_match(e$reason[e$intervention_id == "B"], "reallocation")
+  expect_match(e$reason[e$intervention_id == "P"], "outside option")
+  e2 <- pm_eligibility(d, pm_sc(institutional = list(env = "comprehensive")))
+  expect_true(e2$eligible[e2$intervention_id == "A"])
+})
+
+# ---- solver tests ----
+test_that("hand-calculated knapsack benchmark", {
+  skip_if_not_installed("Rglpk")
+  d <- pm_tiny(list(pm_tiny_iv("A", grant = 60, econ_benefit_pv = 50), pm_tiny_iv("B", grant = 50, econ_benefit_pv = 45),
+                    pm_tiny_iv("C", grant = 40, econ_benefit_pv = 30)))
+  r <- pm_run(d, pm_sc(budget = 100))
+  expect_equal(r$status, "optimal")
+  expect_setequal(r$results$portfolio$intervention_id, c("A", "C"))     # 80 beats B+C (75); A+B costs 110
+  expect_equal(r$results$totals$net_value_pv, 80)
+  r2 <- pm_run(d, pm_sc(budget = 100, mcpf = 0.2))                         # excess burden 0.2 x cost changes the ranking
+  expect_equal(r2$results$totals$net_value_pv, max(50 + 30 - 0.2 * 100, 45 + 30 - 0.2 * 90, 50 - 12, 45 - 10))
+})
+
+test_that("MILP matches exhaustive enumeration on a multi-year instance with prerequisites, substitutes and resources", {
+  skip_if_not_installed("Rglpk")
+  ivs <- list(
+    pm_tiny_iv("A", grant = 50, econ_benefit_pv = 70, lead_time_years = 1),
+    pm_tiny_iv("B", grant = 40, econ_benefit_pv = 55, project_id = "P1"),
+    pm_tiny_iv("B2", grant = 30, econ_benefit_pv = 40, project_id = "P1"),
+    pm_tiny_iv("C", grant = 60, econ_benefit_pv = 75, lead_time_years = 2, resource_cost_pv = 5),
+    pm_tiny_iv("D", grant = 20, econ_benefit_pv = 30, earliest_start = 2028),
+    pm_tiny_iv("E", procurement_incremental_annual = 10, support_years = 3, econ_benefit_pv = 35))
+  d <- pm_tiny(ivs, prerequisites = data.frame(intervention_id = "C", requires_any = "A", type = "necessary", note = "", min_lag_years = 1, baseline_satisfied = FALSE),
+               resources = data.frame(resource_id = "R", label = "", unit = "", year = 2027, available = 1),
+               resource_use = data.frame(intervention_id = c("B", "D"), resource_id = "R", use = 1, supply = 0))
+  for (b in c(30, 45, 60, 90)) {
+    sc <- pm_sc(budget = b, start = 2027, end = 2029); sc$discount_rate <- 0.05
+    m <- pm_build_model(d, sc); s <- pm_solve_model(m); en <- pm_enumerate(m)
+    expect_equal(s$status == "optimal", en$feasible)
+    if (en$feasible) expect_equal(s$objective, en$objective, tolerance = 1e-6, info = paste("budget", b))
+  }
+})
+
+test_that("no intervention is selected when nothing adds value or there is no money", {
+  skip_if_not_installed("Rglpk")
+  d <- pm_tiny(list(pm_tiny_iv("A", grant = 10, econ_benefit_pv = 5, resource_cost_pv = 6), pm_tiny_iv("B", grant = 10, econ_benefit_pv = 0)))
+  r <- pm_run(d, pm_sc(budget = 1000)); expect_equal(r$status, "optimal"); expect_equal(nrow(r$results$portfolio), 0)
+  d2 <- pm_tiny(list(pm_tiny_iv("A", grant = 10, econ_benefit_pv = 50)))
+  r2 <- pm_run(d2, pm_sc(budget = 0)); expect_equal(r2$status, "optimal"); expect_equal(nrow(r2$results$portfolio), 0)
+})
+
+test_that("monotonicity: less budget never helps; tighter floors never cost less or expand feasibility", {
+  skip_if_not_installed("Rglpk")
+  dir <- file.path(pm_root(), "config", "portfolio", "synthetic"); fs <- list.files(dir, "\\.csv$", full.names = TRUE)
+  d <- pm_coerce(stats::setNames(lapply(fs, utils::read.csv, colClasses = "character", na.strings = ""), sub("\\.csv$", "", basename(fs))))
+  cfg <- yaml::read_yaml(file.path(pm_root(), "config", "portfolio", "scenarios_synthetic.yml"))
+  base <- pm_compose_scenario(cfg, "S01_central")
+  vals <- sapply(c(300, 200, 100, 0), function(b) { s <- base; s$fiscal$budget <- b; r <- pm_run(d, s, duals = FALSE); if (r$status == "optimal") r$solution$objective else -Inf })
+  fin <- is.finite(vals)
+  expect_true(all(diff(vals[fin]) <= 1e-6))
+  expect_true(all(cummax(!fin) == !fin))                                  # once infeasible, a smaller budget stays infeasible
+  caps <- c("SYN_MAG", "SYN_GRA", "SYN_GOES", "SYN_XFMR")
+  mf <- pm_compose_scenario(cfg, "S03_min_fiscal_for_floors")
+  costs <- sapply(c(0.3, 0.5, 0.7, 0.95), function(f) { r <- pm_run(d, pm_set_floors(mf, caps, f), duals = FALSE); if (r$status == "optimal") r$solution$objective else Inf })
+  expect_true(all(diff(costs) >= -1e-6))
+  expect_true(is.infinite(costs[4]))                                    # 95% floors are infeasible in the synthetic data
+})
+
+test_that("prerequisites, sequencing, gateways, substitutes and project de-duplication hold in solutions", {
+  skip_if_not_installed("Rglpk")
+  dir <- file.path(pm_root(), "config", "portfolio", "synthetic"); fs <- list.files(dir, "\\.csv$", full.names = TRUE)
+  d <- pm_coerce(stats::setNames(lapply(fs, utils::read.csv, colClasses = "character", na.strings = ""), sub("\\.csv$", "", basename(fs))))
+  cfg <- yaml::read_yaml(file.path(pm_root(), "config", "portfolio", "scenarios_synthetic.yml"))
+  for (s in c("S01_central", "S06_incremental_reform", "S07_comprehensive_reform", "S09_trusted_disruption")) {
+    r <- pm_run(d, pm_compose_scenario(cfg, s), duals = FALSE); expect_equal(r$status, "optimal")
+    p <- r$results$portfolio; st <- stats::setNames(p$start_year, p$intervention_id)
+    for (q in seq_len(nrow(d$prerequisites))) {
+      id <- d$prerequisites$intervention_id[q]
+      if (id %in% names(st)) {
+        req <- pm_split(d$prerequisites$requires_any[q])
+        expect_true(any(req %in% names(st)), info = paste(s, id))
+        expect_true(min(st[intersect(req, names(st))]) <= st[[id]] - d$prerequisites$min_lag_years[q], info = paste(s, id))
+      }
+    }
+    expect_lte(sum(c("MAG_DOM_PF", "MAG_DOM_GRANT", "MAG_DOM_NIB") %in% names(st)), 1)    # one project, one package
+    cap <- r$results$capacity; mag <- cap[cap$capability_id == "SYN_MAG", ]
+    expect_lte(max(mag$additional_capacity), 35 * 0.8 + 20 + 45 * 0.9 + 15 * 0.6 + 1e-9)
+    # budget reconciliation: by-year cost within budget, and categories add up to the yearly total
+    fy <- r$results$fiscal_by_year; expect_true(all(fy$fiscal <= fy$budget + 1e-6))
+    fc <- r$results$fiscal_by_category
+    if (nrow(fc)) { agg <- tapply(fc$amount, fc$year, sum); expect_equal(as.numeric(agg), fy$fiscal[match(as.numeric(names(agg)), fy$year)] - fy$compact_coordination[match(as.numeric(names(agg)), fy$year)], tolerance = 1e-6) }
+  }
+})
+
+test_that("gateway: a gated restriction cannot start before trusted capacity reaches its threshold", {
+  skip_if_not_installed("Rglpk")
+  d <- pm_tiny(list(pm_tiny_iv("BUILD", grant = 10, econ_benefit_pv = 1, gross_capacity = 50, lead_time_years = 2),
+                    pm_tiny_iv("TARIFF", econ_benefit_pv = 100)),
+               gateways = data.frame(intervention_id = "TARIFF", capability_id = "C1", note = "", min_trusted_share = 0.5))
+  r <- pm_run(d, pm_sc(budget = 100, start = 2027, end = 2032))
+  st <- stats::setNames(r$results$portfolio$start_year, r$results$portfolio$intervention_id)
+  expect_true(all(c("BUILD", "TARIFF") %in% names(st)))
+  expect_gte(st[["TARIFF"]], st[["BUILD"]] + 2)           # trusted capacity 10 + 50 >= 50 only once BUILD operates
+})
+
+test_that("conflicts are charged whenever both interventions are chosen; complements only when both are", {
+  skip_if_not_installed("Rglpk")
+  ix <- data.frame(interaction_id = "X", a = "A", b = "B", type = "conflict", capability_id = "C1", evidence_quality = "none",
+                   param_status = "synthetic", note = "", d_capacity = 0, d_econ_pv = -25, d_emissions = 0, d_afford_pv = 0)
+  d <- pm_tiny(list(pm_tiny_iv("A", grant = 1, econ_benefit_pv = 20), pm_tiny_iv("B", grant = 1, econ_benefit_pv = 20)), interactions = ix)
+  r <- pm_run(d, pm_sc(budget = 10)); expect_equal(nrow(r$results$portfolio), 1)        # 20 + 20 - 25 < 20
+  ix$d_econ_pv <- 10; ix$type <- "complement"; d$interactions <- pm_coerce(list(interactions = ix))$interactions
+  r <- pm_run(d, pm_sc(budget = 10)); expect_equal(r$results$totals$net_value_pv, 50)
+})
+
+test_that("infeasible floors are reported with the unmet requirement, never silently relaxed", {
+  skip_if_not_installed("Rglpk")
+  d <- pm_tiny(list(pm_tiny_iv("A", grant = 50, econ_benefit_pv = 10, gross_capacity = 20)),
+               disruptions = data.frame(disruption_id = "CUT", capability_id = "*", source_class = "adversary", note = "", survival = 0))
+  sc <- pm_sc(budget = 100, security = list(disruptions = "CUT", resilience_years = 2027, floors = list(default = 0, C1 = 0.6)))
+  r <- pm_run(d, sc)
+  expect_equal(r$status, "infeasible")
+  expect_equal(r$diagnosis$constraint, "resilience[C1,CUT,2027]")
+  expect_equal(r$diagnosis$shortfall, 60 - 10 - 20, tolerance = 1e-6)
+})
+
+test_that("partner participation: a forced compact the partner would reject is infeasible", {
+  skip_if_not_installed("Rglpk")
+  d <- pm_tiny(list(pm_tiny_iv("J", delivery = "joint", partner_country = "P", grant = 10, econ_benefit_pv = 30, partner_benefit_pv = 40, partner_fiscal_pv = 0, partner_outside_pv = 0)),
+               compacts = data.frame(compact_id = "CP", partner_country = "P", members = "J", note = "", coordination_cost_pv = 0, coordination_fiscal_annual = 0, partner_outside_pv = 100))
+  sc <- pm_sc(budget = 100, international = list(compacts = list(CP = "forced")))
+  r <- pm_run(d, sc); expect_equal(r$status, "infeasible"); expect_match(r$diagnosis$constraint[1], "participation")
+  sc$international$compacts$CP <- "off"; r <- pm_run(d, sc)
+  expect_equal(r$status, "optimal"); expect_equal(nrow(r$results$portfolio), 0)        # joint delivery needs an active compact
+})
+
+test_that("identical scenarios give identical outputs", {
+  skip_if_not_installed("Rglpk")
+  dir <- file.path(pm_root(), "config", "portfolio", "synthetic"); fs <- list.files(dir, "\\.csv$", full.names = TRUE)
+  d <- pm_coerce(stats::setNames(lapply(fs, utils::read.csv, colClasses = "character", na.strings = ""), sub("\\.csv$", "", basename(fs))))
+  cfg <- yaml::read_yaml(file.path(pm_root(), "config", "portfolio", "scenarios_synthetic.yml"))
+  a <- pm_run(d, pm_compose_scenario(cfg, "S08_reallocation"), duals = FALSE); b <- pm_run(d, pm_compose_scenario(cfg, "S08_reallocation"), duals = FALSE)
+  expect_identical(a$results$portfolio, b$results$portfolio); expect_identical(a$results$fiscal_by_year, b$results$fiscal_by_year)
+})

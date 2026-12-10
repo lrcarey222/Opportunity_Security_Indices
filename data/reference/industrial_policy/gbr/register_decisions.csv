@@ -1,0 +1,39 @@
+register_policy_id,policy_name,decision,record_id,reason
+NIPO-GBR-ARMD-4-ZERO-EMISSION-VEHICLE-FUNDING,ARMD-4 zero emission vehicle funding,fold,UK-DRIVE35-ATF,Advanced Route to Market Demonstrator round of the automotive transformation funding (verify)
+NIPO-GBR-CLEAN-INDUSTRY-BONUS,Clean Industry Bonus,fold,UK-CFD,The record covers CfD rounds with the Clean Industry Bonus
+NIPO-GBR-CONTRACTS-FOR-DIFFERENCE-ALLOCATION-ROUND-7,Contracts for Difference Allocation Round 7,fold,UK-CFD,
+NIPO-GBR-CRITICAL-MINERALS-STRATEGY,Critical Minerals Strategy,fold,UK-CRITICAL-MINERALS,The record is the strategy's support programme
+NIPO-GBR-NATIONAL-WEALTH-FUND-STRATEGIC-PLAN,National Wealth Fund strategic plan,fold,UK-NATIONAL-WEALTH-FUND,
+NIPO-GBR-AGRI-TECH-MANUFACTURING-COMPETITION,Agri-tech manufacturing competition,exclude,,Agriculture
+NIPO-GBR-AGRICULTURAL-AUTOMATION-AND-ROBOTICS-GRANTS,Agricultural automation and robotics grants,exclude,,Agriculture
+NIPO-GBR-AGRICULTURAL-INNOVATION-FUNDING,Agricultural innovation funding,exclude,,Agriculture
+NIPO-GBR-AI-FOR-SCIENCE-STRATEGY,AI for Science Strategy,exclude,,Not one of the 11 technologies
+NIPO-GBR-BRITISH-BUSINESS-BANK-FUND-COMMITMENTS,British Business Bank fund commitments,exclude,,General venture and growth fund commitments; not specific to the 11 technologies
+NIPO-GBR-BRITISH-BUSINESS-BANK-LOAN-GUARANTEES,British Business Bank loan guarantees,exclude,,General SME guarantees; not specific to the 11 technologies
+NIPO-GBR-CLEAN-MARITIME-TECHNOLOGY-TRIALS-COMPETITION,Clean maritime technology trials competition,exclude,,Not one of the 11 technologies (maritime)
+NIPO-GBR-DEFENCE-EXPORT-FUND,Defence Export Fund,exclude,,Defence; not one of the 11 technologies
+NIPO-GBR-EARLY-CANCER-DIAGNOSIS-GRANTS,Early cancer diagnosis grants,exclude,,Health; not one of the 11 technologies
+NIPO-GBR-FARMING-INNOVATION-PROGRAMME,Farming Innovation Programme,exclude,,Agriculture
+NIPO-GBR-FUSION-ENERGY-STRATEGY,Fusion energy strategy,exclude,,Fusion research; not one of the 11 technologies
+NIPO-GBR-GOOD-GROWTH-FUND-GREATER-MANCHESTER,Good Growth Fund (Greater Manchester),exclude,,Regional general investment fund; not specific to the 11 technologies
+NIPO-GBR-INDUSTRIAL-STRATEGY-SME-GRANTS,Industrial Strategy SME grants,exclude,,General SME grants; not specific to the 11 technologies
+NIPO-GBR-INTEGRATED-NATURAL-RESOURCES-SCHEME-WALES,Integrated Natural Resources Scheme (Wales),exclude,,Land and nature management
+NIPO-GBR-LIFE-SCIENCES-LARGE-INVESTMENT-PORTFOLIO,Life Sciences Large Investment Portfolio,exclude,,Life sciences; not one of the 11 technologies
+NIPO-GBR-LIFE-SCIENCES-TRANSFORMATIONAL-R-D-INVESTMENT-FU,Life Sciences Transformational R&D Investment Fund,exclude,,Life sciences; not one of the 11 technologies
+NIPO-GBR-LOW-CARBON-FUELS-FUND,Low Carbon Fuels Fund,exclude,,Sustainable aviation fuel; not one of the 11 technologies
+NIPO-GBR-MODERN-INDUSTRIAL-STRATEGY,Modern Industrial Strategy,exclude,,Strategy implemented through instruments recorded elsewhere
+NIPO-GBR-NETWORK-CHARGING-COMPENSATION-SCHEME,Network Charging Compensation Scheme,exclude,,Electricity-cost relief for energy-intensive industry; not a cell instrument
+NIPO-GBR-PROPERTY-DEVELOPMENT-GRANT-WALES,Property Development Grant (Wales),exclude,,Property development; not specific to the 11 technologies
+NIPO-GBR-QUANTUM-SENSING-AND-PNT-ADOPTION-GRANTS,Quantum sensing and PNT adoption grants,exclude,,Not one of the 11 technologies
+NIPO-GBR-SPACE-TECHNOLOGY-R-D-FUNDING-CALL,Space technology R&D funding call,exclude,,Not one of the 11 technologies
+NIPO-GBR-STEEL-INDUSTRY-NATIONALISATION-ACT,Steel Industry (Nationalisation) Act,exclude,,Steel; not one of the 11 technologies
+NIPO-GBR-STEEL-INDUSTRY-SPECIAL-MEASURES-ACT-2025,Steel Industry (Special Measures) Act 2025,exclude,,Steel; not one of the 11 technologies
+NIPO-GBR-SUSTAINABLE-FARMING-SCHEME-WALES,Sustainable Farming Scheme (Wales),exclude,,Agriculture
+NIPO-GBR-TAY-CITIES-CREATIVE-TECHNOLOGY-FUNDING,Tay Cities creative technology funding,exclude,,Not one of the 11 technologies
+NIPO-GBR-TRADE-DEFENCE-CASE-GLASS-CONTAINERS,Trade defence case: glass containers,exclude,,Not one of the 11 technologies
+NIPO-GBR-TRADE-DEFENCE-CASE-HYDROTREATED-VEGETABLE-OIL,Trade defence case: hydrotreated vegetable oil,exclude,,Renewable diesel; not one of the 11 technologies
+NIPO-GBR-TRADE-DEFENCE-CASE-RUTILE-TITANIUM-DIOXIDE,Trade defence case: rutile titanium dioxide,exclude,,Pigment; not one of the 11 technologies
+NIPO-GBR-TSUK-ECONOMIC-GROWTH-AND-INVESTMENT-FUND-NEATH-P,TSUK Economic Growth and Investment Fund (Neath Port Talbot),exclude,,Regional fund after the Port Talbot steelworks transition; not specific to the 11 technologies
+NIPO-GBR-ZERO-EMISSION-MARITIME-TECHNOLOGIES-COMPETITION,Zero-emission maritime technologies competition,exclude,,Not one of the 11 technologies (maritime)
+NIPO-GBR-CLEAN-ENERGY-INVESTMENT-AND-SCALE-SCHEME,Clean Energy Investment and Scale scheme,new,UK-CEIS,No-mapping record until eligible technologies are published
+NIPO-GBR-CRITICAL-GOODS-EXPORT-DEVELOPMENT-GUARANTEE,Critical Goods Export Development Guarantee,fold,UK-CRITICAL-MINERALS,UKEF 80% guarantee for UK suppliers of critical minerals to UK exporters

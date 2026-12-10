@@ -7,6 +7,18 @@ source(file.path(ipt_root(), "scripts", "utils", "industrial_policy_io.R"))
 ips_source_engine(ipt_root())
 onto <- ips_read_config(ipt_root())
 
+# Entries folded by the policy register's screen (nipo_screen_register.csv, scripts/utils/ips_register_screen.py; also
+# copied into nipo_ids): checked for valid decisions and record ids, and returned so the nipo_ids comparison includes them.
+ipt_register_folded <- function(d, recs) {
+  f <- file.path(d, "nipo_screen_register.csv")
+  if (!file.exists(f)) return(character())
+  x <- utils::read.csv(f, stringsAsFactors = FALSE, colClasses = "character")
+  expect_true(all(x$decision %in% c("programme", "excluded", "review")))
+  expect_true(all(nzchar(x$reason[x$decision != "programme"])))
+  expect_true(all(x$record_id[x$decision == "programme"] %in% names(recs)))
+  x$entry_id[x$decision == "programme"]
+}
+
 ipt_need <- function(...) {
   w <- c(...)
   data.frame(profile_id = "test", constraint_id = names(w), weight = unname(w), gateway = FALSE, rationale = "",
@@ -346,7 +358,7 @@ test_that("the US records, contexts and NIPO and PAMS screens are consistent", {
   expect_true(all(nzchar(scr$reason[scr$decision == "excluded"])))
   expect_true(all(scr$record_id[scr$decision == "programme"] %in% names(recs)))
   folded <- unique(unlist(lapply(recs, `[[`, "nipo_ids")))
-  expect_setequal(folded, scr$entry_id[scr$decision == "programme"])
+  expect_setequal(folded, c(scr$entry_id[scr$decision == "programme"], ipt_register_folded(d, recs)))
   ps <- utils::read.csv(file.path(d, "pams_screen.csv"), stringsAsFactors = FALSE, colClasses = "character")
   expect_true(all(ps$decision %in% c("programme", "excluded")))
   expect_true(all(nzchar(ps$reason[ps$decision == "excluded"])))
@@ -372,7 +384,8 @@ test_that("the country sets (JPN, KOR, AUS, CAN, GBR, FRA, DEU, IND, ITA) are co
       expect_true(all(x$decision %in% c("programme", "excluded")))
       expect_true(all(nzchar(x$reason[x$decision == "excluded"])))
       expect_true(all(x$record_id[x$decision == "programme"] %in% names(recs)))
-      expect_setequal(unique(unlist(lapply(recs, `[[`, sc[3]))), x[[sc[2]]][x$decision == "programme"])
+      extra <- if (sc[1] == "nipo_screen.csv") ipt_register_folded(d, recs) else character()
+      expect_setequal(unique(unlist(lapply(recs, `[[`, sc[3]))), c(x[[sc[2]]][x$decision == "programme"], extra))
     }
     cells <- lapply(ctxs, ips_score_cell, records = recs, onto = onto)
     expect_true(all(vapply(cells, function(x) x$summary$strength >= 0 && x$summary$strength <= 100, logical(1))))

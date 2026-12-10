@@ -8,6 +8,7 @@ import { useParams } from 'react-router';
 import { Logo } from '../components/Logo.tsx';
 import { BlocLegend, ChartOfDayFigure, SeriesLegend, ShiftLegend, TradeLegend } from './ChartOfDayFigure.tsx';
 import { useCodDay, useCodIndex } from './ChartOfDayView.tsx';
+import { NewsHook } from './NewsHook.tsx';
 import { longDate } from './data.ts';
 
 export const EXPORT_WIDTH = 1200;
@@ -68,6 +69,7 @@ export default function ExportCard() {
         </div>
       </header>
       <div className="rule-neis" aria-hidden="true" style={{ marginBottom: 28 }} />
+      <NewsHook spec={spec} style={{ fontSize: 17, marginBottom: 18 }} plain />
       <h1 className="font-medium text-paper" style={{ fontSize: 38, lineHeight: 1.18, letterSpacing: '-0.01em', margin: 0 }}>
         {spec.title}
       </h1>

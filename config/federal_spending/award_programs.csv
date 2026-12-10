@@ -1,0 +1,7 @@
+priority,cfda_filter,field,regex,program,legislation
+1,^81[.]126,description,\bEIR0,LPO 1706 Energy Infrastructure Reinvestment (IRA; Energy Dominance Financing from 2025),IRA
+2,^81[.]126,recipient,FORD MOTOR|NISSAN|TESLA|FISKER|VEHICLE PRODUCTION GROUP,ATVM,Base
+3,^81[.]126,description,\bA10[0-9]{2}|\bLOAN A1|ATVM,ATVM,Base
+4,^81[.]126,description,\bTE10,Tribal Energy Loan Guarantee,Base
+5,^81[.]126,description,TAS::89 4455|TAS::89 4589|LOAN NUMBER 1[0-2][0-9]{2}\b|\b10[0-9]{2}\b,LPO 1703 / 1705 (pre-2021 commitments),Base
+6,^81[.]126,cfda,^81\.126,LPO Title 17 (1703 / 1705),Base

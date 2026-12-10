@@ -1,0 +1,6 @@
+agency_regex,instrument,subsidy_ratio,basis
+SACE,guarantee,0,"SACE Garanzia Green premiums about 0.46% a year, run as market-conform and not notified as aid (2-3% sensitivity)"
+Invitalia,loan,0.135,"Invitalia subsidised loans: EU TAM aid element 13.5% of nominal"
+*,loan,0,"Bridge loan to Acciaierie d'Italia at 11.6% (EC comfort letter): market terms"
+*,convertible_note,0.5,"Acciaierie d'Italia EUR 680m convertible shareholder loan: subsidy value unresolved, 50% placeholder (verify)"
+*,equity,0,"State equity (Invitalia, CDP) on market terms"

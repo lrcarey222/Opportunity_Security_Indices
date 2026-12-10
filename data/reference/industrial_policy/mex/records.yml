@@ -3,7 +3,7 @@
 # Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
 # GTA NIPO and IEA PAMS entries folded in (mex/nipo_screen.csv and mex/pams_screen.csv record every candidate as
 # folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
-# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+# evidence were source-checked on 2026-12-08 (fact_checks.csv in this folder). Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
 
 records:
 
@@ -28,7 +28,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Decree amending LIGIE (December 2025)"}
       owner: {value: "Secretaria de Economia", confidence: high, source: "Decree amending LIGIE (December 2025)"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: MEX-TRADE-REMEDIES
     country: MEX
     policy_name: "Anti-dumping duties on steel pipes and tubing and aluminium foil"
@@ -51,7 +51,7 @@ records:
       owner: {value: "Secretaria de Economia", confidence: high, source: "UPCI"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "UPCI"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: MEX-PLAN-MEXICO-INCENTIVES
     country: MEX
     policy_name: "Plan Mexico investment incentives (2025): immediate deduction of new fixed assets (up to 91%) and training deductions to 2030"
@@ -75,7 +75,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Decree of 21 January 2025"}
       owner: {value: "SHCP / Economia", confidence: high, source: "Decree of 21 January 2025"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: MEX-PEMEX-STATE
     country: MEX
     policy_name: "Pemex capitalisation (USD 13.8bn, 2025), the new petroleum duty for welfare replacing upstream taxes, and Pemex's reserved role"
@@ -98,7 +98,7 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "Ley de Ingresos sobre Hidrocarburos 2025"}
       owner: {value: "SHCP / Pemex", confidence: high, source: "Ley de Ingresos sobre Hidrocarburos 2025"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: MEX-ELECTRICITY-LAW-2025
     pams_ids: [12306]
     country: MEX
@@ -123,7 +123,7 @@ records:
       owner: {value: "SENER / CFE", confidence: high, source: "Ley del Sector Electrico (March 2025)"}
     spillovers: []
     analyst_notes: "Restores state dominance; private renewables depend on CFE partnership."
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: MEX-CEL-OBLIGATION
     pams_ids: [976, 1243]
     country: MEX
@@ -145,9 +145,9 @@ records:
       legal_form: {value: statute, confidence: high, source: "LTE 2015"}
       coverage_band: {value: market_wide, confidence: medium, source: "LTE 2015"}
       owner: {value: "SENER / CRE", confidence: high, source: "LTE 2015"}
-      implementation_capacity: {value: thin, confidence: low, source: "LTE 2015", evidence: "Certificates opened to legacy CFE plants in 2019, diluting the obligation (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "LTE 2015", evidence: "SENER 2019 accords (DOF 28 Oct and 10 Dec 2019) opened CELs to legacy plants but were suspended by courts and voided by SENER in March 2024."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: MEX-DISTRIBUTED-GENERATION
     pams_ids: [2438, 3458, 3459, 9140]
     country: MEX
@@ -167,7 +167,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "CRE resolutions"}
       owner: {value: "CRE / CFE", confidence: high, source: "CRE resolutions"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: MEX-GEOTHERMAL
     pams_ids: [3465]
     country: MEX
@@ -188,7 +188,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Ley de Energia Geotermica 2014"}
       owner: {value: "SENER", confidence: high, source: "Ley de Energia Geotermica 2014"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: MEX-EV-INCENTIVES
     pams_ids: [1842, 1917, 4254, 4255, 11101]
     country: MEX
@@ -208,7 +208,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "LISR Art. 28 and 34"}
       owner: {value: "SHCP / CFE / states", confidence: high, source: "LISR Art. 28 and 34"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
   - policy_id: MEX-LITHIUM-NATIONALISATION
     country: MEX
     policy_name: "Lithium reserved to the state (2022 mining law reform) through LitioMx"
@@ -232,4 +232,53 @@ records:
       implementation_capacity: {value: thin, confidence: low, source: "Mining Law reform 2022", evidence: "No production; clay deposits unproven."}
     spillovers: []
     analyst_notes: "Excludes private investment; scored as weak state support."
-    record_status: pilot_unreviewed
+    record_status: source_checked
+
+  - policy_id: MEX-RE-ACCELERATED-DEPRECIATION
+    country: MEX
+    policy_name: "Immediate (100%) income-tax deduction for machinery and equipment generating power from renewable sources or efficient cogeneration (LISR art. 34 XIII)"
+    source_database: national_budget
+    source_ids: ["LISR art. 34 fr. XIII", "SHCP Presupuesto de Gastos Fiscales"]
+    announcement_date: 2014-01-01
+    status: in_force
+    instrument_type_raw: "Accelerated depreciation"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [deployment]
+    financial_value_usd: 1.48e+09
+    mappings:
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Geothermal, stage: Deployment, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "LISR art. 34 fr. XIII"}
+      targeted_constraints: {value: [high_capital_cost], confidence: medium, source: "LISR art. 34 fr. XIII"}
+      legal_form: {value: statute, confidence: high, source: "LISR art. 34 fr. XIII"}
+      coverage_band: {value: market_wide, confidence: medium, source: "LISR art. 34 fr. XIII"}
+      owner: {value: "SHCP / SAT", confidence: high, source: "LISR art. 34 fr. XIII"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub mex_subsidies; tax expenditure 2018-26); no NIPO or PAMS entry folded."
+    record_status: source_checked
+
+  - policy_id: MEX-IBERDROLA-ACQUISITION
+    country: MEX
+    policy_name: "State purchase of 13 Iberdrola power plants (12 combined-cycle gas and 1 wind; USD 6.2bn, 2024) through a FONADIN-led trust with CFE as operator"
+    source_database: national_budget
+    source_ids: ["SHCP / Banobras-FONADIN"]
+    announcement_date: 2024-02-27
+    status: awarded
+    instrument_type_raw: "State equity"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    financial_value_usd: 2.46e+09
+    mappings:
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Wind, stage: Deployment, reach: indirect, confidence: low, note: "One wind farm in the portfolio."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "SHCP / Banobras-FONADIN"}
+      targeted_constraints: {value: [external_constraints], confidence: medium, source: "SHCP / Banobras-FONADIN"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "SHCP / Banobras-FONADIN"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "SHCP / Banobras-FONADIN"}
+      owner: {value: "SHCP / Banobras-FONADIN / CFE", confidence: high, source: "SHCP / Banobras-FONADIN"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub mex_subsidies; FONADIN 51% equity share, 2024); no NIPO or PAMS entry folded."
+    record_status: source_checked

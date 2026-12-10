@@ -3,7 +3,7 @@
 # Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
 # GTA NIPO and IEA PAMS entries folded in (deu/nipo_screen.csv and deu/pams_screen.csv record every candidate as
 # folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
-# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+# evidence were source-checked on 2026-12-08 (fact_checks.csv in this folder). Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
 
 records:
 
@@ -30,7 +30,7 @@ records:
     spillovers:
       - {tech: Electric Vehicles, stage: Deployment, direction: negative, mechanism: "Raises prices of Chinese-made EVs for buyers.", source: analyst}
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-SOLAR-GLASS
     country: DEU
@@ -52,7 +52,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-SILICON
     country: DEU
@@ -75,7 +75,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-GOES
     country: DEU
@@ -99,7 +99,7 @@ records:
     spillovers:
       - {tech: Electric Grid, stage: Assembly, direction: negative, mechanism: "Raises electrical-steel costs for transformer makers.", source: analyst}
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-WIND-TOWERS
     country: DEU
@@ -122,7 +122,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-SEAMLESS-PIPES
     country: DEU
@@ -146,7 +146,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-ALUMINIUM-FOIL
     country: DEU
@@ -170,7 +170,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ADCVD-EMD
     country: DEU
@@ -193,7 +193,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "EU trade defence"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-SOLAR-RULES-OF-ORIGIN
     country: DEU
@@ -216,7 +216,7 @@ records:
       owner: {value: "European Commission (DG TAXUD)", confidence: high, source: "EU rules of origin"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-NZIA-PERMITTING
     country: DEU
@@ -246,10 +246,10 @@ records:
       legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1735"}
       coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2024/1735"}
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1735"}
-      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735", evidence: "Member-state one-stop shops being set up (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735", evidence: "Single points of contact were due by 30 Dec 2024; Germany (per Land) and France (DGE) are designated, Italy is still listed as none on the Commission page."}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-NZIA-RESILIENCE-CRITERIA
     country: DEU
@@ -274,14 +274,14 @@ records:
       reversal_risk: {value: medium, confidence: low, source: "Regulation (EU) 2024/1735 art. 25-26"}
       coverage_band: {value: segment, confidence: medium, source: "Regulation (EU) 2024/1735 art. 25-26"}
       owner: {value: "Member states", confidence: high, source: "Regulation (EU) 2024/1735 art. 25-26"}
-      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735 art. 25-26", evidence: "Implementing act adopted 2025; first auctions with criteria 2026 (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1735 art. 25-26", evidence: "Implementing Regulation (EU) 2025/1176 (23 May 2025) set auction non-price criteria; they apply from 30 Dec 2025 to 30% of auctioned volume or 6 GW a year."}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-CRMA
     country: DEU
-    policy_name: "Critical Raw Materials Act (2024): strategic projects with permitting deadlines and finance coordination, 10/40/25% capacity benchmarks, joint purchasing"
+    policy_name: "Critical Raw Materials Act (2024): strategic projects with permitting deadlines and finance coordination (60 EU projects selected in 2025, 46 more in October 2026), 10/40/25% capacity benchmarks, joint purchasing"
     source_database: iea_pams
     source_ids: ["Regulation (EU) 2024/1252"]
     eu_pams_ids: [11108]
@@ -303,10 +303,10 @@ records:
       legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2024/1252"}
       coverage_band: {value: segment, confidence: medium, source: "Regulation (EU) 2024/1252"}
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1252"}
-      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1252", evidence: "60 strategic projects selected 2025 (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Regulation (EU) 2024/1252", evidence: "60 strategic projects selected in 2025 (47 in the EU, Mar; 13 abroad, Jun); 46 more EU projects added 9 Oct 2026 (106 in total)."}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-BATTERY-REGULATION
     country: DEU
@@ -332,7 +332,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2023/1542"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ETS
     country: DEU
@@ -350,7 +350,7 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "Directive 2003/87/EC"}
       targeted_constraints: {value: [pricing_externalities], confidence: high, source: "Directive 2003/87/EC"}
       legal_form: {value: statute, confidence: high, source: "Directive 2003/87/EC"}
-      materiality_stringency_band: {value: high, confidence: low, source: "Directive 2003/87/EC", evidence: "About EUR 70-80/t (verify)."}
+      materiality_stringency_band: {value: high, confidence: low, source: "Directive 2003/87/EC", evidence: "About EUR 75-90/t in 2026 (EUA Dec-26 about EUR 73-76 in April, EUR 85-88 in Sep-Oct, about EUR 81 in late Nov)."}
       coverage_band: {value: majority, confidence: medium, source: "Directive 2003/87/EC"}
       owner: {value: "European Commission", confidence: high, source: "Directive 2003/87/EC"}
       durability: {value: stable, confidence: low, source: "Directive 2003/87/EC"}
@@ -358,7 +358,7 @@ records:
       - {tech: Coal, stage: Deployment, direction: negative, mechanism: "Carbon cost on coal generation.", source: analyst}
       - {tech: Gas, stage: Deployment, direction: negative, mechanism: "Carbon cost on gas generation.", source: analyst}
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-CBAM
     country: DEU
@@ -381,7 +381,7 @@ records:
       owner: {value: "European Commission", confidence: high, source: "Regulation (EU) 2023/956"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-INNOVATION-FUND
     country: DEU
@@ -398,7 +398,7 @@ records:
       - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: medium, note: "De Nora electrolysers."}
       - {tech: Wind, stage: Components, reach: direct, confidence: medium, note: "Flender gearboxes, Voodin blades, Siemens Gamesa."}
       - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium, note: "Leclanche."}
-      - {tech: Solar, stage: Components, reach: direct, confidence: low, note: "Meyer Burger (insolvent 2025; verify)."}
+      - {tech: Solar, stage: Components, reach: direct, confidence: low, note: "Meyer Burger HOPE (EUR 200m Innovation Fund grant, 3.5 GW HJT, selected 2023); German units insolvent May 2025, parent rescue abandoned Sept 2025."}
       - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: low}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "EU Innovation Fund"}
@@ -409,7 +409,7 @@ records:
       conditionality: {value: performance_linked, confidence: medium, source: "EU Innovation Fund", evidence: "Milestone-based disbursement."}
     spillovers: []
     analyst_notes: "EU-level programme; only grants to projects in this country are folded."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-HYDROGEN-BANK
     country: DEU
@@ -433,7 +433,7 @@ records:
       owner: {value: "European Commission (CINEA)", confidence: high, source: "European Hydrogen Bank"}
     spillovers: []
     analyst_notes: "EU-level instrument; member states can top up through auctions-as-a-service."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-IPCEI
     pams_ids: [6718, 10065]
@@ -461,7 +461,7 @@ records:
       owner: {value: "Member state / European Commission", confidence: high, source: "IPCEI"}
     spillovers: []
     analyst_notes: "Funded by the member state; approved at EU level."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-RED-III
     country: DEU
@@ -487,7 +487,7 @@ records:
       durability: {value: stable, confidence: low, source: "Directive (EU) 2023/2413"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-AFIR
     country: DEU
@@ -510,7 +510,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2023/1804"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-CO2-CARS
     country: DEU
@@ -528,13 +528,13 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "Regulation (EU) 2019/631 as amended"}
       targeted_constraints: {value: [demand_creation, pricing_externalities], confidence: high, source: "Regulation (EU) 2019/631 as amended"}
       legal_form: {value: statute, confidence: high, source: "Regulation (EU) 2019/631 as amended"}
-      reversal_risk: {value: medium, confidence: low, source: "Regulation (EU) 2019/631 as amended", evidence: "Flexibility added 2025; 2035 review (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: "Regulation (EU) 2019/631 as amended", evidence: "3-year averaging for 2025-2027 added in 2025 (Reg. 2025/1214); Dec 2025 proposal cuts 2035 target to 90%; EP committees backed 87.5% in Nov 2026, not final."}
       materiality_stringency_band: {value: high, confidence: low, source: "Regulation (EU) 2019/631 as amended"}
       coverage_band: {value: market_wide, confidence: medium, source: "Regulation (EU) 2019/631 as amended"}
       owner: {value: "European Commission", confidence: high, source: "Regulation (EU) 2019/631 as amended"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-METHANE-REGULATION
     country: DEU
@@ -558,7 +558,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1787"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-GAS-SECURITY
     country: DEU
@@ -580,7 +580,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2017/1938 and 2022/1032"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-OIL-STOCKS
     country: DEU
@@ -604,7 +604,7 @@ records:
       durability: {value: stable, confidence: low, source: "Directive 2009/119/EC"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-ELECTRICITY-MARKET-DESIGN
     country: DEU
@@ -629,7 +629,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Regulation (EU) 2024/1747"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-CEF-ENERGY
     country: DEU
@@ -654,7 +654,7 @@ records:
       owner: {value: "European Commission (CINEA)", confidence: high, source: "Regulation (EU) 2021/1153; TEN-E"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-EIB-CLEAN-ENERGY
     country: DEU
@@ -688,7 +688,7 @@ records:
       owner: {value: "EIB / EIF", confidence: high, source: "European Investment Bank"}
     spillovers: []
     analyst_notes: "EU-level lender; country-specific loans folded from GTA NIPO."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-BATTERY-BOOSTER
     country: DEU
@@ -713,7 +713,7 @@ records:
       owner: {value: "European Commission / EIB", confidence: high, source: "Industrial Action Plan for the automotive sector"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-HORIZON-BATTERY-RDD
     country: DEU
@@ -736,7 +736,7 @@ records:
       owner: {value: "European Commission", confidence: high, source: "Horizon Europe"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-HYDROGEN-GAS-PACKAGE
     country: DEU
@@ -758,7 +758,7 @@ records:
       owner: {value: "European Commission / member states", confidence: high, source: "Directive (EU) 2024/1788"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-WEEE
     country: DEU
@@ -780,7 +780,7 @@ records:
       owner: {value: "Member states", confidence: high, source: "Directive 2012/19/EU"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: EU-UK-EV-ROO
     country: DEU
@@ -804,7 +804,7 @@ records:
       owner: {value: "European Commission", confidence: high, source: "EU-UK TCA Annex ORIG-2B"}
     spillovers: []
     analyst_notes: "EU-level instrument."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-EEG
     pams_ids: [2130, 2337, 3568, 3697, 4019, 5861, 6387, 9172, 9851, 12089]
@@ -831,12 +831,12 @@ records:
       monitoring: {value: metrics_review_adjust, confidence: low, source: "EEG 2023"}
       durability: {value: stable, confidence: low, source: "EEG 2023"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-WINDSEEG
     pams_ids: [4018, 5319]
     country: DEU
-    policy_name: "Offshore Wind Act (WindSeeG): central site development and auctions toward 30 GW by 2030"
+    policy_name: "Offshore Wind Act (WindSeeG): central site development and auctions toward 30 GW by 2030 (zero-bid round Aug 2025; reform with contracts for difference adopted by cabinet Sep 2026)"
     source_database: iea_pams
     source_ids: ["WindSeeG"]
     status: in_force
@@ -851,9 +851,9 @@ records:
       legal_form: {value: statute, confidence: high, source: "WindSeeG"}
       coverage_band: {value: market_wide, confidence: medium, source: "WindSeeG"}
       owner: {value: "BNetzA / BSH", confidence: high, source: "WindSeeG"}
-      implementation_capacity: {value: thin, confidence: low, source: "WindSeeG", evidence: "August 2025 auction received no bids; design under review (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "WindSeeG", evidence: "The 1 Aug 2025 auction (N-10.1/N-10.2, 2.5 GW) drew no bids; sites re-tendered for 1 Jun 2026; cabinet adopted a WindSeeG reform with CfDs on 2 Sep 2026."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-ONSHORE-WIND-LAND
     pams_ids: [2338]
@@ -873,9 +873,9 @@ records:
       legal_form: {value: statute, confidence: high, source: "Wind-an-Land-Gesetz 2022"}
       coverage_band: {value: market_wide, confidence: medium, source: "Wind-an-Land-Gesetz 2022"}
       owner: {value: "BMWE / Länder", confidence: high, source: "Wind-an-Land-Gesetz 2022"}
-      implementation_capacity: {value: adequate, confidence: low, source: "Wind-an-Land-Gesetz 2022", evidence: "Record permit volumes in 2024-25 (verify)."}
+      implementation_capacity: {value: adequate, confidence: low, source: "Wind-an-Land-Gesetz 2022", evidence: "Record permit volumes: about 15 GW approved in 2024 and over 20 GW in 2025 (BMWE); RED III acceleration-area law in force since 15 Aug 2025."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-EV-CHARGING
     pams_ids: [1800, 1904, 5019, 9504, 9858, 11148]
@@ -897,7 +897,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Masterplan Ladeinfrastruktur II"}
       owner: {value: "BMV", confidence: high, source: "Masterplan Ladeinfrastruktur II"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-EV-PROCUREMENT
     pams_ids: [1793, 4412, 5011, 10073]
@@ -915,11 +915,11 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "KTF"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "KTF"}
       legal_form: {value: budget_appropriation, confidence: high, source: "KTF"}
-      reversal_risk: {value: high, confidence: low, source: "KTF", evidence: "KTF budget cuts in 2024 (verify)."}
+      reversal_risk: {value: high, confidence: low, source: "KTF", evidence: "KTF cuts after the Nov 2023 court ruling ended the e-bus and clean commercial-vehicle (KsNI) programmes in Feb 2024; only approved grants are paid out."}
       coverage_band: {value: segment, confidence: medium, source: "KTF"}
       owner: {value: "BMV", confidence: high, source: "KTF"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-EV-COMPANY-CAR-TAX
     pams_ids: [1895]
@@ -940,7 +940,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "EStG §6"}
       owner: {value: "BMF", confidence: high, source: "EStG §6"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-EV-PURCHASE-2026
     country: DEU
@@ -961,13 +961,13 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "KTF 2026"}
       owner: {value: "BMUKN", confidence: high, source: "KTF 2026"}
     spillovers: []
-    analyst_notes: "Abrupt end of the Umweltbonus in 2023 makes durability a concern (verify)."
-    record_status: pilot_unreviewed
+    analyst_notes: "Abrupt end of the Umweltbonus in December 2023 (applications closed 17 Dec, days after the KTF budget deal) makes durability a concern."
+    record_status: source_checked
 
   - policy_id: DEU-POWER-PLANT-STRATEGY
     pams_ids: [4013, 10086]
     country: DEU
-    policy_name: "Power plant strategy: tenders for new hydrogen-ready gas plants and a planned capacity mechanism; existing capacity reserve"
+    policy_name: "Power plant strategy and capacity mechanism (Commission approval 2 Sep 2026; first tender Sep 2026, 11 awards Nov 2026) for new hydrogen-ready gas plants; existing capacity reserve"
     source_database: iea_pams
     source_ids: ["Kraftwerksstrategie"]
     status: in_force
@@ -980,12 +980,12 @@ records:
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Kraftwerksstrategie"}
       targeted_constraints: {value: [market_design, high_capital_cost], confidence: high, source: "Kraftwerksstrategie"}
-      legal_form: {value: executive_action, confidence: medium, source: "Kraftwerksstrategie"}
+      legal_form: {value: administrative_award, confidence: medium, source: "Kraftwerksstrategie", evidence: "State-aid approval and first awards in 2026 (press: pv magazine, ZDF; ministry site not reachable)."}
       coverage_band: {value: segment, confidence: medium, source: "Kraftwerksstrategie"}
       owner: {value: "BMWE", confidence: high, source: "Kraftwerksstrategie"}
-      implementation_capacity: {value: thin, confidence: low, source: "Kraftwerksstrategie", evidence: "First tenders 2026 after EU state-aid talks (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Kraftwerksstrategie", evidence: "Commission approved the capacity mechanism (EUR 15.6-35.2bn, StromVKG) on 2 Sep 2026; first long-term tender bid date 8 Sep 2026; 11 awards announced Nov 2026."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-H2-CORE-NETWORK
     pams_ids: [12087, 12271]
@@ -1007,7 +1007,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "EnWG §28q"}
       owner: {value: "BNetzA / FNB Gas", confidence: high, source: "EnWG §28q"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-H2GLOBAL
     pams_ids: [6710]
@@ -1030,7 +1030,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "H2Global / Hintco"}
       owner: {value: "BMWE / Hintco", confidence: high, source: "H2Global / Hintco"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-CCFD
     country: DEU
@@ -1052,7 +1052,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Förderrichtlinie Klimaschutzverträge"}
       owner: {value: "BMWE", confidence: high, source: "Förderrichtlinie Klimaschutzverträge"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-COAL-EXIT
     pams_ids: [6297]
@@ -1075,7 +1075,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Kohleverstromungsbeendigungsgesetz 2020"}
       owner: {value: "BMWE / BNetzA", confidence: high, source: "Kohleverstromungsbeendigungsgesetz 2020"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-COAL-REGIONS
     country: DEU
@@ -1099,7 +1099,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Strukturstärkungsgesetz Kohleregionen"}
       owner: {value: "BMWE / Länder", confidence: high, source: "Strukturstärkungsgesetz Kohleregionen"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-GAS-STORAGE
     pams_ids: [10728]
@@ -1120,7 +1120,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Gasspeichergesetz 2022"}
       owner: {value: "BMWE / THE", confidence: high, source: "Gasspeichergesetz 2022"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-LNG-TERMINALS
     country: DEU
@@ -1142,7 +1142,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "LNG-Beschleunigungsgesetz"}
       owner: {value: "BMWE / DET", confidence: high, source: "LNG-Beschleunigungsgesetz"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-GRID-EXPANSION
     pams_ids: [10080]
@@ -1164,7 +1164,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "NABEG / BBPlG"}
       owner: {value: "BNetzA / TSOs", confidence: high, source: "NABEG / BBPlG"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-SIEMENS-ENERGY-GUARANTEE
     country: DEU
@@ -1187,8 +1187,8 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Federal guarantee"}
       owner: {value: "BMF / KfW", confidence: high, source: "Federal guarantee"}
     spillovers: []
-    analyst_notes: "The Siemens Energy guarantee was released early in 2025 (verify)."
-    record_status: pilot_unreviewed
+    analyst_notes: "Siemens Energy replaced the federally backed guarantee line with a EUR 9bn bank facility in June 2025, ahead of plan; dividend curb lifted 30 Jul 2025."
+    record_status: source_checked
 
   - policy_id: DEU-EXPORT-CREDIT-ENERGY
     country: DEU
@@ -1212,7 +1212,7 @@ records:
       owner: {value: "BMWE / Euler Hermes / KfW", confidence: high, source: "Euler Hermes / KfW IPEX"}
       durability: {value: stable, confidence: low, source: "Euler Hermes / KfW IPEX"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-VULCAN-LITHIUM
     country: DEU
@@ -1237,7 +1237,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "BMWE / Rhineland-Palatinate"}
       owner: {value: "BMWE / Länder", confidence: high, source: "BMWE / Rhineland-Palatinate"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-RAW-MATERIALS-FUND
     country: DEU
@@ -1260,7 +1260,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "KfW Rohstofffonds"}
       owner: {value: "KfW / BMWE", confidence: high, source: "KfW Rohstofffonds"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-GEOTHERMAL-ACCELERATION
     country: DEU
@@ -1281,7 +1281,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Geothermie-Beschleunigungsgesetz"}
       owner: {value: "BMWE", confidence: high, source: "Geothermie-Beschleunigungsgesetz"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-NUCLEAR-PHASEOUT
     country: DEU
@@ -1302,7 +1302,7 @@ records:
     spillovers:
       - {tech: Nuclear, stage: Deployment, direction: negative, mechanism: "Nuclear power generation is prohibited.", source: analyst}
     analyst_notes: "Recorded for context only; no mappings."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: DEU-UNIPER-RESCUE
     country: DEU
@@ -1326,5 +1326,159 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "Uniper stabilisation package"}
       owner: {value: "BMWK / KfW", confidence: high, source: "Uniper stabilisation package"}
     spillovers: []
-    analyst_notes: "Crisis rescue of a gas importer; the state is to sell down by 2028 (verify)."
-    record_status: pilot_unreviewed
+    analyst_notes: "Crisis rescue of a gas importer; under EU state-aid commitments the state must cut its 99% stake to 25% plus one share by end-2028; sale process launched May 2026."
+    record_status: source_checked
+
+  - policy_id: DEU-TCTF-NET-ZERO-SCHEME
+    country: DEU
+    policy_name: "Federal net-zero manufacturing aid scheme under the EU Temporary Crisis and Transition Framework (SA.108068; awards 2024-25 to battery-cell, battery-material, recycling and lithium projects)"
+    source_database: national_budget
+    source_ids: ["EU State Aid Transparency Award Module SA.108068"]
+    source_url: "https://webgate.ec.europa.eu/competition/transparency/public?lang=en"
+    announcement_date: 2024-05-16
+    status: awarded
+    instrument_type_raw: "Financial grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [competitiveness, security]
+    financial_value_usd: 3.7e+08
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high, note: "ACC Kaiserslautern (EUR 149m; plant paused 2024), MAN Truck & Bus pack assembly."}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium, note: "LANXESS battery materials."}
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: high, note: "BASF Schwarzheide cathode materials; Vulcan lithium hydroxide."}
+      - {tech: Batteries, stage: Recovery, reach: direct, confidence: medium, note: "BASF Schwarzheide recycling."}
+      - {tech: Batteries, stage: Extraction, reach: direct, confidence: medium, note: "Naturlich Landau Lithium (geothermal lithium)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "SA.108068", evidence: "Aid for manufacturing of net-zero equipment and their key components and critical raw materials."}
+      targeted_constraints: {value: [high_capital_cost, import_price_competition], confidence: medium, source: "SA.108068"}
+      legal_form: {value: administrative_award, confidence: high, source: "SA.108068"}
+      coverage_band: {value: firm_specific, confidence: high, source: "SA.108068"}
+      owner: {value: "BMWK (BMWE from May 2025)", confidence: high, source: "SA.108068"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub deu_subsidies; 9 TAM awards, EUR 0.34bn); no NIPO or PAMS entry folded."
+    record_status: source_checked
+
+  - policy_id: DEU-NORTHVOLT-BOND
+    country: DEU
+    policy_name: "KfW convertible bond for Northvolt's Heide gigafactory (EUR 600m, 2024; federal guarantee, half counter-guaranteed by Schleswig-Holstein)"
+    source_database: national_budget
+    source_ids: ["Bundestag Drucksache 21/4927"]
+    source_url: "https://dserver.bundestag.de/btd/21/049/2104927.pdf"
+    announcement_date: 2024-01-01
+    status: awarded
+    instrument_type_raw: "Convertible bond"
+    instrument_archetype: public_equity
+    stated_objectives: [competitiveness, security]
+    financial_value_usd: 6.5e+08
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high, note: "Northvolt Drei, Heide."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Bundestag Drucksache 21/4927"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Bundestag Drucksache 21/4927"}
+      legal_form: {value: board_approved_financing, confidence: high, source: "Bundestag Drucksache 21/4927"}
+      coverage_band: {value: firm_specific, confidence: high, source: "Bundestag Drucksache 21/4927"}
+      owner: {value: "KfW / BMWK / Schleswig-Holstein", confidence: high, source: "Bundestag Drucksache 21/4927"}
+      implementation_capacity: {value: none, confidence: high, source: "Bundestag Drucksache 21/4927", evidence: "Northvolt AB filed for bankruptcy in Sweden in March 2025; the bond is largely lost and the Heide plant was not built by Northvolt."}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub deu_subsidies; subsidy value at the realised loss); no NIPO or PAMS entry folded."
+    record_status: source_checked
+
+  - policy_id: DEU-H2-FLAGSHIPS
+    country: DEU
+    policy_name: "Hydrogen flagship research projects H2Giga (electrolyser series production), H2Mare (offshore hydrogen) and TransHyDE (transport), federal research budget 2021-25"
+    source_database: national_budget
+    source_ids: ["Federal budget, KTF title 685 02 / 3004 685 41"]
+    announcement_date: 2021-01-01
+    status: in_force
+    instrument_type_raw: "Research grant"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [competitiveness]
+    financial_value_usd: 8.2e+08
+    mappings:
+      - {tech: Green Hydrogen, stage: Components, reach: direct, confidence: high, note: "H2Giga electrolyser stacks and series production."}
+      - {tech: Green Hydrogen, stage: Assembly, reach: direct, confidence: medium}
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium, note: "H2Mare offshore production and TransHyDE transport."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "National Hydrogen Strategy", evidence: "Industrialise electrolyser production and hydrogen transport."}
+      targeted_constraints: {value: [rd_underinvestment, technology_performance_risk], confidence: high, source: "Federal budget"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Federal budget"}
+      duration_years: {value: 4, confidence: medium, source: "Federal budget", evidence: "Project phases 2021-25."}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Federal budget"}
+      owner: {value: "BMBF (BMFTR from 2025)", confidence: high, source: "Federal budget"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub deu_subsidies; budget outturn 2021-25, about EUR 0.75bn); no NIPO or PAMS entry folded."
+    record_status: source_checked
+
+  - policy_id: DEU-EMOBILITY-BATTERY-RD
+    country: DEU
+    policy_name: "Further development of electromobility including battery research (Climate and Transformation Fund title 683 04), 2018-25"
+    source_database: national_budget
+    source_ids: ["Federal budget, KTF title 683 04"]
+    announcement_date: 2018-01-01
+    status: in_force
+    instrument_type_raw: "Research and demonstration grant"
+    instrument_archetype: rd_grant_mission
+    stated_objectives: [competitiveness]
+    financial_value_usd: 1.54e+09
+    mappings:
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium, note: "Battery materials and cell research."}
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium, note: "Cell production research."}
+      - {tech: Batteries, stage: Recovery, reach: indirect, confidence: low}
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: medium}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Federal budget"}
+      targeted_constraints: {value: [rd_underinvestment, technology_performance_risk], confidence: high, source: "Federal budget"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Federal budget"}
+      duration_years: {value: 8, confidence: medium, source: "Federal budget", evidence: "Outturn in every year 2018-25."}
+      coverage_band: {value: segment, confidence: medium, source: "Federal budget"}
+      owner: {value: "BMWK / BMBF", confidence: medium, source: "Federal budget"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub deu_subsidies; budget outturn 2018-25, about EUR 1.4bn); no NIPO or PAMS entry folded."
+    record_status: source_checked
+
+  - policy_id: DEU-NIP-HYDROGEN
+    country: DEU
+    policy_name: "National Innovation Programme Hydrogen and Fuel Cell Technology (NIP): market-activation grants for fuel-cell vehicles, refuelling stations and electrolysers in transport"
+    source_database: national_budget
+    source_ids: ["Federal budget, KTF title 892 05 and 1210 892 03"]
+    announcement_date: 2016-01-01
+    status: in_force
+    instrument_type_raw: "Capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    financial_value_usd: 6.6e+08
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: high}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Federal budget"}
+      targeted_constraints: {value: [high_capital_cost, demand_creation], confidence: medium, source: "Federal budget"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Federal budget"}
+      duration_years: {value: 10, confidence: medium, source: "Federal budget", evidence: "Programme phase 2016-26."}
+      coverage_band: {value: segment, confidence: medium, source: "Federal budget"}
+      owner: {value: "BMDV", confidence: high, source: "Federal budget"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub deu_subsidies; budget outturn 2019-25, about EUR 0.6bn); no NIPO or PAMS entry folded."
+    record_status: source_checked
+
+  - policy_id: DEU-REALLABORE
+    country: DEU
+    policy_name: "Energy transition living labs (Reallabore der Energiewende): large demonstrations of hydrogen, storage and heat systems"
+    source_database: national_budget
+    source_ids: ["Federal budget, title 0903 686 08"]
+    announcement_date: 2019-07-01
+    status: in_force
+    instrument_type_raw: "Demonstration grant"
+    instrument_archetype: demonstration_funding
+    stated_objectives: [competitiveness, deployment]
+    financial_value_usd: 3.6e+08
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Deployment, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Federal budget"}
+      targeted_constraints: {value: [technology_performance_risk, first_mover_coordination], confidence: medium, source: "Federal budget"}
+      legal_form: {value: budget_appropriation, confidence: high, source: "Federal budget"}
+      coverage_band: {value: firm_specific, confidence: medium, source: "Federal budget"}
+      owner: {value: "BMWK", confidence: high, source: "Federal budget"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub deu_subsidies; budget outturn 2021-25, about EUR 0.33bn); no NIPO or PAMS entry folded."
+    record_status: source_checked

@@ -3,7 +3,7 @@
 # Same conventions as us_pilot/records.yml: one record per programme or instrument; `nipo_ids` and `pams_ids` list the
 # GTA NIPO and IEA PAMS entries folded in (can/nipo_screen.csv and can/pams_screen.csv record every candidate as
 # folded or excluded). Generated from compact definitions; facts from statute or agency practice not in the repo's
-# evidence say "verify". Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
+# evidence were source-checked on 2026-12-08 (fact_checks.csv in this folder). Finance for assets abroad is excluded; restrictions are spillovers, never coverage.
 
 records:
 
@@ -35,7 +35,7 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "Income Tax Act s127.49"}
       targeted_constraints: {value: [high_capital_cost, learning_curve_cost], confidence: high, source: "Income Tax Act s127.49"}
       legal_form: {value: statute, confidence: high, source: "Income Tax Act s127.49"}
-      duration_years: {value: 7, confidence: medium, source: "Income Tax Act s127.49", evidence: "Phase-out from 2032 (verify)."}
+      duration_years: {value: 7, confidence: medium, source: "Income Tax Act s127.49", evidence: "Phase-out from 2032: 30% to end-2031, then 20% (2032), 10% (2033), 5% (2034), nil from 2035."}
       reversal_risk: {value: low, confidence: low, source: "Income Tax Act s127.49"}
       materiality_gap_coverage: {value: 0.3, confidence: low, source: "Income Tax Act s127.49"}
       coverage_band: {value: market_wide, confidence: medium, source: "Income Tax Act s127.49"}
@@ -43,7 +43,7 @@ records:
       conditionality: {value: eligibility_only, confidence: medium, source: "Income Tax Act s127.49"}
       exit_logic: {value: scheduled_taper, confidence: medium, source: "Income Tax Act s127.49"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-CLEAN-TECH-ITC
     pams_ids: [9637]
@@ -60,7 +60,7 @@ records:
       - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
       - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
       - {tech: Geothermal, stage: Deployment, reach: direct, confidence: high}
-      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium, note: "SMRs eligible (verify)."}
+      - {tech: Nuclear, stage: Deployment, reach: direct, confidence: medium, note: "SMRs eligible since 28 Mar 2023; Bill C-15 (Mar 2026) recast the item as small nuclear energy property (sites up to 1,400 MWt)."}
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Income Tax Act s127.45"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Income Tax Act s127.45"}
@@ -72,7 +72,7 @@ records:
       conditionality: {value: eligibility_only, confidence: medium, source: "Income Tax Act s127.45", evidence: "Labour requirements."}
       exit_logic: {value: scheduled_taper, confidence: medium, source: "Income Tax Act s127.45"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-CLEAN-ELECTRICITY-ITC
     country: CAN
@@ -91,12 +91,12 @@ records:
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Clean Electricity ITC"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Clean Electricity ITC"}
-      legal_form: {value: statute, confidence: medium, source: "Clean Electricity ITC", evidence: "Enacted 2025 (verify)."}
+      legal_form: {value: statute, confidence: medium, source: "Clean Electricity ITC", evidence: "Enacted 26 Mar 2026 via Bill C-15 (Budget 2025 Implementation Act, No. 1; S.C. 2026, c. 3), 15% retroactive to 16 Apr 2024."}
       materiality_gap_coverage: {value: 0.15, confidence: low, source: "Clean Electricity ITC"}
       coverage_band: {value: market_wide, confidence: medium, source: "Clean Electricity ITC"}
       owner: {value: "Finance Canada / CRA", confidence: high, source: "Clean Electricity ITC"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-CLEAN-H2-ITC
     country: CAN
@@ -118,7 +118,7 @@ records:
       owner: {value: "Finance Canada / CRA", confidence: high, source: "Income Tax Act s127.48"}
       conditionality: {value: performance_linked, confidence: medium, source: "Income Tax Act s127.48", evidence: "Rate tiers by lifecycle intensity."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-CMETC
     country: CAN
@@ -142,7 +142,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Income Tax Act"}
       owner: {value: "Finance Canada / CRA", confidence: high, source: "Income Tax Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-CCA-CLEAN-ENERGY
     pams_ids: [622, 2045]
@@ -167,7 +167,7 @@ records:
       owner: {value: "CRA", confidence: high, source: "Income Tax Act"}
       durability: {value: stable, confidence: low, source: "Income Tax Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-BATTERY-PRODUCTION-SUBSIDIES
     country: CAN
@@ -188,12 +188,12 @@ records:
       targeted_constraints: {value: [import_price_competition, learning_curve_cost, high_capital_cost], confidence: high, source: "Contribution agreements"}
       legal_form: {value: binding_contract, confidence: high, source: "Contribution agreements"}
       duration_years: {value: 10, confidence: medium, source: "Contribution agreements"}
-      reversal_risk: {value: medium, confidence: low, source: "Contribution agreements", evidence: "Subsidies tied to US 45X levels; projects slowed in 2025 (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: "Contribution agreements", evidence: "Subsidies tied to US 45X levels; projects slowed: VW slowed St Thomas ramp-up 2025 and delayed start to 2029 (Sep 2026); Stellantis exited NextStar Feb 2026; E-One Moli BC expansion halted."}
       coverage_band: {value: firm_specific, confidence: medium, source: "Contribution agreements"}
       owner: {value: "ISED / Ontario", confidence: high, source: "Contribution agreements"}
-      conditionality: {value: performance_linked, confidence: medium, source: "Contribution agreements", evidence: "Paid per unit produced, conditional on output (verify)."}
+      conditionality: {value: performance_linked, confidence: medium, source: "Contribution agreements", evidence: "Paid per unit produced, conditional on output: performance-based production incentives per kWh, mirroring US 45X."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-SIF-EV-SUPPLY-CHAIN
     pams_ids: [5862, 6461]
@@ -222,7 +222,7 @@ records:
       conditionality: {value: performance_linked, confidence: medium, source: "Strategic Innovation Fund", evidence: "Job and investment milestones."}
     spillovers: []
     analyst_notes: "Several projects were paused in 2025 (Honda EV value chain, Ford Oakville EVs); amounts are commitments."
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-CANADA-GROWTH-FUND
     pams_ids: [7965]
@@ -230,7 +230,7 @@ records:
     policy_name: "Canada Growth Fund (CAD 15bn): equity and structured finance (Nouveau Monde Graphite, Foran, Exiro, Sayona, Mangrove, dcbel) and carbon contracts"
     source_database: gta_nipo
     source_ids: ["Canada Growth Fund"]
-    nipo_ids: [145096, 145097, 145152, 145270, 152023, 153239, 154405, 154406, 155451]
+    nipo_ids: [145096, 145097, 145152, 145270, 145286, 152023, 153239, 154405, 154406, 155451, 157856]
     status: in_force
     instrument_type_raw: "public equity"
     instrument_archetype: public_equity
@@ -247,7 +247,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Canada Growth Fund"}
       owner: {value: "Canada Growth Fund / PSP", confidence: high, source: "Canada Growth Fund"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-CIB
     pams_ids: [5863, 5867, 5977, 11578, 11783]
@@ -273,7 +273,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Canada Infrastructure Bank Act"}
       owner: {value: "CIB", confidence: high, source: "Canada Infrastructure Bank Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-CRITICAL-MINERALS-PROGRAMS
     pams_ids: [7257]
@@ -298,7 +298,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Canadian Critical Minerals Strategy"}
       owner: {value: "NRCan", confidence: high, source: "Canadian Critical Minerals Strategy"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-QUEBEC-BATTERY-MINERALS
     pams_ids: [5962]
@@ -322,7 +322,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Investissement Quebec"}
       owner: {value: "Investissement Quebec", confidence: high, source: "Investissement Quebec"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-ICA-CRITICAL-MINERALS
     country: CAN
@@ -344,15 +344,16 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "Investment Canada Act"}
       owner: {value: "ISED", confidence: high, source: "Investment Canada Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-CHINA-EV-SURTAX
     country: CAN
-    policy_name: "100% surtax on Chinese EVs and 25% on Chinese steel and aluminium (Oct 2024)"
+    policy_name: "Chinese EV import quota (49,000 vehicles a year at the 6.1% MFN tariff from 1 Mar 2026, replacing the 100% surtax of Oct 2024) and the 25% surtax on Chinese steel and aluminium"
     source_database: statute
     source_ids: ["Chinese EV surtax order"]
+    nipo_ids: [145954, 146870, 148008, 150980]
     announcement_date: 2024-10-01
-    status: in_force
+    status: revised
     instrument_type_raw: "import tariff or restriction"
     instrument_archetype: import_tariff_or_restriction
     stated_objectives: [competitiveness, security]
@@ -363,19 +364,19 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "Chinese EV surtax order"}
       targeted_constraints: {value: [import_price_competition], confidence: high, source: "Chinese EV surtax order"}
       legal_form: {value: executive_action, confidence: high, source: "Chinese EV surtax order"}
-      reversal_risk: {value: medium, confidence: low, source: "Chinese EV surtax order", evidence: "Under review in China-Canada talks (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: "Chinese EV surtax order", evidence: "Reversed: Jan 2026 Canada-China deal; 100% EV surtax repealed 1 Mar 2026 for a 49,000-vehicle annual quota at 6.1% MFN; 25% steel and aluminium surtax kept."}
       materiality_price_wedge: {value: 1.0, confidence: low, source: "Chinese EV surtax order"}
       coverage_band: {value: segment, confidence: medium, source: "Chinese EV surtax order"}
       owner: {value: "Finance Canada", confidence: high, source: "Chinese EV surtax order"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-AUTO-REMISSION
     country: CAN
     policy_name: "Auto tariff remission framework: quotas cut for GM and Stellantis after they reduced Canadian production (2025)"
     source_database: gta_nipo
     source_ids: ["Remission framework"]
-    nipo_ids: [150111, 150112]
+    nipo_ids: [150111, 150112, 152705, 152706]
     status: in_force
     instrument_type_raw: "import tariff or restriction"
     instrument_archetype: import_tariff_or_restriction
@@ -390,12 +391,12 @@ records:
       owner: {value: "Finance Canada", confidence: high, source: "Remission framework"}
       conditionality: {value: performance_linked, confidence: medium, source: "Remission framework", evidence: "Remission tied to Canadian production."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-ZEV-MANDATES
     pams_ids: [1976]
     country: CAN
-    policy_name: "EV Availability Standard (federal, 2026 target paused in 2025) and Quebec and BC ZEV standards"
+    policy_name: "EV Availability Standard (federal; 2026 target waived in 2025, repeal proposed August 2026) and Quebec and BC ZEV standards"
     source_database: iea_pams
     source_ids: ["EV Availability Standard"]
     status: in_force
@@ -409,20 +410,20 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "EV Availability Standard"}
       targeted_constraints: {value: [demand_creation], confidence: high, source: "EV Availability Standard"}
       legal_form: {value: regulation, confidence: high, source: "EV Availability Standard"}
-      reversal_risk: {value: high, confidence: low, source: "EV Availability Standard", evidence: "Federal 2026 target suspended (verify)."}
+      reversal_risk: {value: high, confidence: low, source: "EV Availability Standard", evidence: "Federal 2026 target waived Sep 2025; repeal of EV Availability Standard announced Feb 2026 and proposed in Canada Gazette I Aug 2026, to be replaced by tighter GHG standards."}
       coverage_band: {value: market_wide, confidence: medium, source: "EV Availability Standard"}
       owner: {value: "ECCC; Quebec; BC", confidence: high, source: "EV Availability Standard"}
       durability: {value: fragile, confidence: low, source: "EV Availability Standard"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-IZEV
     pams_ids: [3891, 5013]
     country: CAN
-    policy_name: "Incentives for Zero-Emission Vehicles (iZEV, paused January 2025 when funds ran out) and BC and Quebec rebates"
+    policy_name: "Electric Vehicle Affordability Program (from 16 Feb 2026, CAD 2.3bn, up to CAD 5,000 per vehicle; replaced iZEV, paused January 2025) and BC and Quebec rebates"
     source_database: iea_pams
     source_ids: ["iZEV"]
-    status: revised
+    status: in_force
     instrument_type_raw: "capital grant"
     instrument_archetype: capital_grant
     stated_objectives: [deployment]
@@ -432,12 +433,12 @@ records:
       objective_statement: {value: explicit, confidence: high, source: "iZEV"}
       targeted_constraints: {value: [high_capital_cost], confidence: high, source: "iZEV"}
       legal_form: {value: budget_appropriation, confidence: high, source: "iZEV"}
-      reversal_risk: {value: high, confidence: low, source: "iZEV", evidence: "Federal rebate paused 2025 (verify)."}
+      reversal_risk: {value: medium, confidence: low, source: "iZEV", evidence: "Federal iZEV rebate paused Jan 2025 when funds ran out; replaced 16 Feb 2026 by the Electric Vehicle Affordability Program (CAD 2.3bn, up to CAD 5,000, FTA-country vehicles)."}
       coverage_band: {value: market_wide, confidence: medium, source: "iZEV"}
       owner: {value: "Transport Canada", confidence: high, source: "iZEV"}
       durability: {value: fragile, confidence: low, source: "iZEV"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-ZEVIP
     pams_ids: [1817, 4823, 4825, 5030, 5960, 6187, 11550, 11796]
@@ -459,7 +460,7 @@ records:
       coverage_band: {value: market_wide, confidence: medium, source: "ZEVIP"}
       owner: {value: "NRCan", confidence: high, source: "ZEVIP"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-ZETF
     pams_ids: [11799]
@@ -482,7 +483,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Zero Emission Transit Fund"}
       owner: {value: "Infrastructure Canada", confidence: high, source: "Zero Emission Transit Fund"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-ADCVD-OCTG-PIPE
     country: CAN
@@ -507,7 +508,7 @@ records:
       owner: {value: "CBSA / CITT", confidence: high, source: "CBSA / CITT"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "CBSA / CITT"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-ADCVD-TRANSFORMERS
     country: CAN
@@ -530,7 +531,7 @@ records:
       exit_logic: {value: sunset_or_review, confidence: medium, source: "CBSA / CITT"}
     spillovers:
       - {tech: Electric Grid, stage: Deployment, direction: negative, mechanism: "Raises transformer costs for utilities.", source: analyst}
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-ADCVD-WIND-TOWERS
     country: CAN
@@ -552,7 +553,7 @@ records:
       owner: {value: "CBSA / CITT", confidence: high, source: "CBSA / CITT"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "CBSA / CITT"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-ADCVD-SILICON-METAL
     country: CAN
@@ -574,7 +575,7 @@ records:
       owner: {value: "CBSA / CITT", confidence: high, source: "CBSA / CITT"}
       exit_logic: {value: sunset_or_review, confidence: medium, source: "CBSA / CITT"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-ADCVD-CABLES
     country: CAN
@@ -596,7 +597,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "CBSA / CITT"}
       owner: {value: "CBSA / CITT", confidence: high, source: "CBSA / CITT"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-GRID-EQUIPMENT-SUPPORT
     country: CAN
@@ -617,7 +618,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Strategic Innovation Fund"}
       owner: {value: "ISED; Quebec", confidence: high, source: "Strategic Innovation Fund"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-ALUMINIUM-SUPPORT
     pams_ids: [6543]
@@ -639,7 +640,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Strategic Innovation Fund"}
       owner: {value: "ISED; Quebec", confidence: high, source: "Strategic Innovation Fund"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-STEEL-PIPE-SUPPORT
     country: CAN
@@ -661,7 +662,7 @@ records:
       coverage_band: {value: firm_specific, confidence: medium, source: "Strategic Innovation Fund"}
       owner: {value: "ISED; Invest Ontario", confidence: high, source: "Strategic Innovation Fund"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-EDC-OIL-GAS
     country: CAN
@@ -684,7 +685,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Export Development Canada"}
       owner: {value: "EDC", confidence: high, source: "Export Development Canada"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-PIPELINE-SUPPORT
     pams_ids: [5963]
@@ -709,7 +710,7 @@ records:
       coverage_band: {value: majority, confidence: medium, source: "Trans Mountain Corporation"}
       owner: {value: "Finance Canada / CDEV / EDC", confidence: high, source: "Trans Mountain Corporation"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-LNG-SUPPORT
     country: CAN
@@ -730,11 +731,11 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "BC LNG framework"}
       owner: {value: "Government of British Columbia", confidence: high, source: "BC LNG framework"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-BUILDING-CANADA-ACT
     country: CAN
-    policy_name: "Building Canada Act (2025): national-interest projects with one-window approvals through the Major Projects Office (LNG Canada phase 2, Darlington SMR, mines, ports)"
+    policy_name: "Building Canada Act (2025): national-interest projects with one-window approvals through the Major Projects Office (first listings Oct 2026: Pacific Link oil pipeline, Roberts Bank Terminal 2; LNG Canada phase 2 and Darlington SMR referred)"
     source_database: statute
     source_ids: ["Building Canada Act"]
     announcement_date: 2025-06-26
@@ -752,12 +753,12 @@ records:
     evidence:
       objective_statement: {value: explicit, confidence: high, source: "Building Canada Act"}
       targeted_constraints: {value: [land_permits_consent], confidence: high, source: "Building Canada Act"}
-      legal_form: {value: statute, confidence: medium, source: "Building Canada Act", evidence: "Enacted June 2025 (verify)."}
+      legal_form: {value: statute, confidence: medium, source: "Building Canada Act", evidence: "Enacted 26 June 2025 as Part 2 of Bill C-5, the One Canadian Economy Act (Building Canada Act, S.C. 2025, c. 2, s. 4)."}
       coverage_band: {value: segment, confidence: medium, source: "Building Canada Act"}
       owner: {value: "Privy Council Office / Major Projects Office", confidence: high, source: "Building Canada Act"}
-      implementation_capacity: {value: thin, confidence: low, source: "Building Canada Act", evidence: "New office; first designations 2025 (verify)."}
+      implementation_capacity: {value: thin, confidence: low, source: "Building Canada Act", evidence: "Major Projects Office opened Aug 2025 with first referrals Sep 2025; first Schedule 1 listings came in 2026: West Coast Oil Pipeline (1 Oct) and Roberts Bank Terminal 2 (30 Oct)."}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-ONTARIO-BILL5
     pams_ids: [11342]
@@ -765,6 +766,7 @@ records:
     policy_name: "Ontario Protect Ontario by Unleashing our Economy Act (Bill 5, 2025): special economic zones and faster mine permits (Ring of Fire)"
     source_database: iea_pams
     source_ids: ["Ontario Bill 5"]
+    nipo_ids: [144763, 144764]
     status: in_force
     instrument_type_raw: "permitting reform"
     instrument_archetype: permitting_reform
@@ -780,7 +782,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Ontario Bill 5"}
       owner: {value: "Government of Ontario", confidence: high, source: "Ontario Bill 5"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-BC-MAJOR-PROJECTS
     pams_ids: [12085]
@@ -803,7 +805,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "BC Major Projects Office"}
       owner: {value: "Government of British Columbia", confidence: high, source: "BC Major Projects Office"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-INDIGENOUS-LOAN-GUARANTEES
     country: CAN
@@ -826,7 +828,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Canada Indigenous Loan Guarantee Corporation"}
       owner: {value: "Finance Canada / CDEV", confidence: high, source: "Canada Indigenous Loan Guarantee Corporation"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-SMR-SUPPORT
     pams_ids: [5964, 11164, 11452]
@@ -849,7 +851,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "NRCan"}
       owner: {value: "NRCan; AECL / CNL", confidence: high, source: "NRCan"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-DARLINGTON-SMR
     country: CAN
@@ -872,7 +874,7 @@ records:
       owner: {value: "CIB / Ontario / OPG", confidence: high, source: "OPG Darlington New Nuclear"}
       implementation_capacity: {value: adequate, confidence: low, source: "OPG Darlington New Nuclear"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-METHANE
     pams_ids: [5046, 5154, 5283, 5487, 7160, 8917]
@@ -897,7 +899,7 @@ records:
       owner: {value: "ECCC; AER; Saskatchewan", confidence: high, source: "SOR/2018-66"}
     spillovers:
       - {tech: Gas, stage: Extraction, direction: negative, mechanism: "Compliance costs for producers.", source: analyst}
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-CLEANBC-INDUSTRY-FUND
     pams_ids: [8590]
@@ -920,7 +922,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "CleanBC Industry Fund"}
       owner: {value: "Government of British Columbia", confidence: high, source: "CleanBC Industry Fund"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-ALBERTA-TIER
     pams_ids: [7165]
@@ -943,7 +945,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Emissions Reduction Alberta"}
       owner: {value: "Government of Alberta", confidence: high, source: "Emissions Reduction Alberta"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-CARBON-PRICING
     pams_ids: [3893]
@@ -967,7 +969,7 @@ records:
     spillovers:
       - {tech: Coal, stage: Deployment, direction: negative, mechanism: "Carbon cost on coal generation.", source: analyst}
       - {tech: Gas, stage: Deployment, direction: negative, mechanism: "Carbon cost on gas generation.", source: analyst}
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-COAL-PHASEOUT
     pams_ids: [5395]
@@ -990,7 +992,7 @@ records:
       owner: {value: "ECCC", confidence: high, source: "SOR/2018-263"}
     spillovers:
       - {tech: Gas, stage: Deployment, direction: negative, mechanism: "Clean Electricity Regulations limit unabated gas generation from 2035.", source: analyst}
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-PROVINCIAL-RPS
     pams_ids: [2903, 2904, 3564, 3565]
@@ -1012,7 +1014,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Provincial RPS"}
       owner: {value: "Provincial governments", confidence: high, source: "Provincial RPS"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-PROVINCIAL-H2
     pams_ids: [11580, 11784]
@@ -1034,7 +1036,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Provincial hydrogen funds"}
       owner: {value: "Alberta; Ontario", confidence: high, source: "Provincial hydrogen funds"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-NRCAN-RDD
     pams_ids: [5874, 6666]
@@ -1056,7 +1058,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "NRCan"}
       owner: {value: "NRCan", confidence: high, source: "NRCan"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-SUSTAINABLE-JOBS
     pams_ids: [11159]
@@ -1078,7 +1080,7 @@ records:
       coverage_band: {value: segment, confidence: medium, source: "Sustainable Jobs Act"}
       owner: {value: "ESDC", confidence: high, source: "Sustainable Jobs Act"}
     spillovers: []
-    record_status: pilot_unreviewed
+    record_status: source_checked
 
   - policy_id: CAN-NUCLEAR-EXPORT-FINANCE
     country: CAN
@@ -1100,5 +1102,79 @@ records:
       legal_form: {value: board_approved_financing, confidence: high, source: "EDC / Government of Canada"}
       coverage_band: {value: firm_specific, confidence: medium, source: "EDC / Government of Canada"}
       owner: {value: "EDC / Global Affairs Canada", confidence: high, source: "EDC / Government of Canada"}
+    spillovers: []
+    record_status: source_checked
+
+  - policy_id: CAN-SREPS
+    country: CAN
+    policy_name: "Smart Renewables and Electrification Pathways (SREPs, NRCan, 2021-): grants for wind, solar, storage and grid-modernisation projects"
+    source_database: national_budget
+    source_ids: ["NRCan grants and contributions registry"]
+    source_url: "https://search.open.canada.ca/grants/"
+    announcement_date: 2021-04-01
+    status: in_force
+    instrument_type_raw: "Capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    financial_value_usd: 1.23e+09
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: high}
+      - {tech: Electric Grid, stage: Deployment, reach: direct, confidence: medium, note: "Utility asset modernisation and metering."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "NRCan grants and contributions registry"}
+      targeted_constraints: {value: [high_capital_cost, network_coordination], confidence: medium, source: "NRCan grants and contributions registry"}
+      legal_form: {value: administrative_award, confidence: high, source: "NRCan grants and contributions registry"}
+      coverage_band: {value: segment, confidence: medium, source: "NRCan grants and contributions registry"}
+      owner: {value: "NRCan", confidence: high, source: "NRCan grants and contributions registry"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub can_subsidies; 35 award rows 2021-26); no NIPO or PAMS entry folded."
+    record_status: source_checked
+
+  - policy_id: CAN-CLEAN-FUELS-FUND
+    country: CAN
+    policy_name: "Clean Fuels Fund (NRCan, 2021-): capital support for domestic clean-fuel production, hydrogen projects among them (Atura H2, Novus Hydrogene)"
+    source_database: national_budget
+    source_ids: ["NRCan grants and contributions registry"]
+    source_url: "https://search.open.canada.ca/grants/"
+    announcement_date: 2021-06-01
+    status: in_force
+    instrument_type_raw: "Capital grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [deployment]
+    financial_value_usd: 3.7e+08
+    mappings:
+      - {tech: Green Hydrogen, stage: Deployment, reach: direct, confidence: medium, note: "Hydrogen production projects; most of the fund goes to biofuels."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "NRCan grants and contributions registry"}
+      targeted_constraints: {value: [high_capital_cost, first_mover_coordination], confidence: medium, source: "NRCan grants and contributions registry"}
+      legal_form: {value: administrative_award, confidence: high, source: "NRCan grants and contributions registry"}
+      coverage_band: {value: firm_specific, confidence: high, source: "NRCan grants and contributions registry"}
+      owner: {value: "NRCan", confidence: high, source: "NRCan grants and contributions registry"}
+    spillovers: []
+    analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub can_subsidies; 10 award rows 2023-26); no NIPO or PAMS entry folded."
+    record_status: source_checked
+
+  - policy_id: CAN-ONTARIO-CRITICAL-MINERALS-PROCESSING-FUND
+    country: CAN
+    policy_name: "Ontario Critical Minerals Processing Fund (CAD 500m, December 2025): support for critical-mineral processing projects in Ontario"
+    source_database: gta_nipo
+    source_ids: [151366]
+    nipo_ids: [151366]
+    announcement_date: 2025-12-12
+    status: in_force
+    instrument_type_raw: "Financial grant"
+    instrument_archetype: capital_grant
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: direct, confidence: medium, note: "Processing of battery minerals (verify eligible minerals)."}
+      - {tech: Electric Vehicles, stage: Refining, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: "NIPO 151366"}
+      targeted_constraints: {value: [high_capital_cost], confidence: medium, source: "NIPO 151366"}
+      legal_form: {value: budget_appropriation, confidence: medium, source: "NIPO 151366"}
+      coverage_band: {value: segment, confidence: medium, source: "NIPO 151366"}
+      owner: {value: "Ontario Ministry of Mines", confidence: low, source: "NIPO 151366 (verify)"}
     spillovers: []
     record_status: pilot_unreviewed

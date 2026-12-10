@@ -1,0 +1,50 @@
+priority,go_id_regex,program_regex,recipient_regex,activity_regex,agency_regex,archetype,cells,force_cells,policy_id,program_label,confidence,note
+1,,Cooperative Research Centre|CRC[ -]?P|\bCRC\b,,,,rd_grant_mission,,,,Cooperative Research Centres,high,
+2,,,,Cooperative Research Centre|^CRC|CRC Projects|CRC-P,,rd_grant_mission,,,,Cooperative Research Centres,high,
+3,,,UNIVERSIT|CSIRO|COMMONWEALTH SCIENTIFIC|ANSTO|AUSTRALIAN NUCLEAR SCIENCE|\bCRC\b|COOPERATIVE RESEARCH|INSTITUTE OF TECHNOLOGY,,,rd_grant_mission,,,,Research institutions,high,
+4,,Research|Science and Technology Diplomacy|Collaboration Fund|Indo-Pacific|Partnership|International Engagement|HyGATE|Incubator|End-of-Life,,,,rd_grant_mission,,,,Research grants,medium,
+5,,Solar Sunshot,,,,capital_grant,Solar|Components:0.5;Solar|Assembly:0.5,TRUE,AUS-SOLAR-SUNSHOT,Solar Sunshot (ARENA),high,Manufacturing Facility Boost grants count at award; production-incentive contracts would count at payments.
+6,,Battery Breakthrough,,,,capital_grant,,,AUS-BATTERY-BREAKTHROUGH,Battery Breakthrough (ARENA),high,
+7,,Industrial Energy Transformation Studies|National Industrial Transformation,,,,demonstration_funding,Industrial decarbonisation|All,,,ARENA industrial transformation,medium,
+8,,Sustainable Aviation Fuel,,,,demonstration_funding,Bioenergy and fuels|All,TRUE,,SAF Funding Initiative,high,
+9,,Advancing Renewables|Emerging Renewables|Large.scale Solar,,,,demonstration_funding,,,AUS-ARENA-RDD,ARENA Advancing Renewables Program,medium,"Demonstrations, pilots and first-of-a-kind deployments."
+10,,Entrepreneurs.? Programme|Accelerating Commercialisation|Industry Growth Program|Innovation Connections|Growth Grant|Business Research,,,,demonstration_funding,,,,Business innovation grants,medium,"Commercialisation of firm technologies; pilot plants count in CEEPR only when meant for commercial products, so cim_group is kept but these are small."
+11,,Critical Minerals Development|Critical Minerals Accelerator,,,,capital_grant,,,AUS-CRITICAL-MINERALS-GRANTS,Critical Minerals Development Program / Accelerator Initiative,high,
+12,,Modern Manufacturing|Supply Chain Resilience|Manufacturing Modernisation|Advanced Manufacturing,,,,capital_grant,,,,Modern Manufacturing Initiative and other manufacturing grants,high,Policy record set by the technology rule (critical minerals grants map to AUS-CRITICAL-MINERALS-GRANTS there).
+13,,Powering Australia|Industry Growth Centre,,,,supplier_development_cluster,,,,Powering Australia Industry Growth Centre,medium,
+14,,,,workforce|skills|training,,workforce_skills,,,,Workforce and skills,medium,
+15,,,,,Australian Renewable Energy Agency,capital_grant,,,,ARENA,medium,ARENA awards published on GrantConnect (2025 onward); the ARENA project list adds earlier ones.
+16,,Hydrogen Hub|Regional Hydrogen|Clean Hydrogen Industrial Hub,,,,enabling_infrastructure,Green Hydrogen|Deployment,TRUE,,Regional Hydrogen Hubs,high,
+17,,,,Hydrogen Hub|H2 Hub,,enabling_infrastructure,Green Hydrogen|Deployment,TRUE,,Regional Hydrogen Hubs,high,
+18,,Powering the Regions|Safeguard Transformation|Critical Inputs to Clean Energy,,,,capital_grant,Industrial decarbonisation|All,,AUS-POWERING-THE-REGIONS,Powering the Regions Fund,high,"Default industrial decarbonisation; technology rules pick out coal-mine methane, alumina and battery minerals."
+19,,Carbon Capture|CCUS|Carbon Capture Technologies,,,,demonstration_funding,Industrial decarbonisation|All,,,Carbon capture programmes,high,
+20,,Community Energy Upgrade,,,,capital_grant,Buildings efficiency|Deployment:0.5;Solar|Deployment:0.3;Batteries|Deployment:0.2,TRUE,,Community Energy Upgrades Fund,medium,
+21,,Community Batter,,,,capital_grant,Batteries|Deployment,TRUE,AUS-COMMUNITY-ENERGY,Community Batteries for Household Solar,high,
+22,,Energy Efficiency,,,,capital_grant,Buildings efficiency|Deployment,TRUE,,Energy Efficiency Grants,medium,
+23,,Microgrid|Remote Communities Reliability|Regional and Remote,,,,capital_grant,Solar|Deployment:0.4;Batteries|Deployment:0.3;Electric Grid|Deployment:0.3,TRUE,,Regional microgrids,medium,
+24,,Accelerated Connections|Transmission|Rewiring,,,,enabling_infrastructure,Electric Grid|Deployment,TRUE,AUS-REWIRING-THE-NATION,Grid connection and transmission,medium,
+25,,Driving the Nation|Electric Vehicle Charging|Future Fuels Fund,,,,capital_grant,Electric Vehicles|Deployment,,AUS-DRIVING-THE-NATION,Driving the Nation,medium,
+26,,Supporting Reliable Energy Infrastructure|Underwriting New Generation,,,,demonstration_funding,,,,Supporting Reliable Energy Infrastructure,medium,
+27,,,,Refinery Production Payment,,production_incentive,Oil|Refining,TRUE,AUS-REFINERY-PRODUCTION-PAYMENT,Temporary Refinery Production Payment,high,
+28,,Diesel Storage,,,,strategic_stockpile,Oil|Deployment,TRUE,AUS-FUEL-SECURITY-FACILITY,Boosting Australia's Diesel Storage,high,
+29,,,,Diesel Storage|Fuel Storage|Import Terminal,,strategic_stockpile,Oil|Deployment,TRUE,AUS-FUEL-SECURITY-FACILITY,Boosting Australia's Diesel Storage,high,
+30,^GO4572$,,,,,strategic_stockpile,Oil|Deployment,TRUE,AUS-FUEL-SECURITY-FACILITY,Boosting Australia's Diesel Storage,high,
+31,,Refinery Upgrade|Fuel Security|Future Fuels and|Refinery,,,,capital_grant,Oil|Refining,TRUE,AUS-REFINERY-PRODUCTION-PAYMENT,Fuel security: refinery upgrades and payments,high,
+32,,,AUSTRALIAN RAIL TRACK|INLAND RAIL,,,out_of_scope,Out of scope|All,TRUE,,Transport infrastructure,high,
+33,,Inland Rail|Rail Freight|Roads? (of|to|Safety)|Highway|Airport|Aerodrome|Aviation|Bridges Renewal|Freight,,,,out_of_scope,Out of scope|All,TRUE,,Transport infrastructure,medium,
+34,,Beetaloo|Cooperative Drilling,,,,capital_grant,Gas|Extraction,TRUE,AUS-GAS-SUPPLY-INTERVENTIONS,Beetaloo Cooperative Drilling Program,high,
+35,,Onshore Gas|Gas Acceleration|New Onshore Gas Supply,,,,capital_grant,Gas|Extraction,TRUE,AUS-GAS-SUPPLY-INTERVENTIONS,Gas Acceleration Program,high,
+36,,Gas Industry Social|GISERA,,,,rd_grant_mission,Gas|Extraction,TRUE,,GISERA,high,
+37,^GO(6310|6380)$,,,,,capital_grant,Industrial decarbonisation|All,,AUS-POWERING-THE-REGIONS,Powering the Regions Fund,high,
+38,^GO(6539|7511)$,,,,,capital_grant,Buildings efficiency|Deployment:0.5;Solar|Deployment:0.3;Batteries|Deployment:0.2,TRUE,,Community Energy Upgrades Fund,medium,
+39,^GO4630$,,,,,capital_grant,Gas|Extraction,TRUE,AUS-GAS-SUPPLY-INTERVENTIONS,Beetaloo Cooperative Drilling Program,high,
+40,^GO7582$,,,,,enabling_infrastructure,Electric Grid|Deployment,TRUE,,Accelerated Connections Fund,high,
+41,^GO(4869|6793)$,,,,,capital_grant,Oil|Refining,TRUE,AUS-REFINERY-PRODUCTION-PAYMENT,Fuel security: refinery upgrades,high,
+42,^GO4572$,,,,,strategic_stockpile,Oil|Deployment,TRUE,AUS-FUEL-SECURITY-FACILITY,Boosting Australia's Diesel Storage,high,
+43,^GO(4810|4804|5967)$,,,,,enabling_infrastructure,Green Hydrogen|Deployment,TRUE,,Regional Hydrogen Hubs,high,
+44,^GO(4483|2936|4950)$,,,,,capital_grant,Solar|Deployment:0.4;Batteries|Deployment:0.3;Electric Grid|Deployment:0.3,TRUE,,Regional microgrids,medium,
+45,^GO5882$,,,,,capital_grant,Batteries|Deployment,TRUE,AUS-COMMUNITY-ENERGY,Community Batteries for Household Solar,high,
+46,^GO6643$,,,,,capital_grant,Buildings efficiency|Deployment,TRUE,,Energy Efficiency Grants,medium,
+47,^GO(4579|6343)$,,,,,demonstration_funding,Industrial decarbonisation|All,,,Carbon capture programmes,medium,
+48,^GO(6048|6047|3141|6502|4504|4946|7232|6854|6357|6437|7520|7781|6210|6080)$,,,,,out_of_scope,Out of scope|All,TRUE,,Community and regional infrastructure,medium,"Building Better Regions, Growing Regions and similar: energy equipment is incidental."
+49,,Building Better Regions|Growing Regions|Community Development|Priority Community Infrastructure|Stronger Communities|Local Roads|Regional Airports|Remote Airstrip|Aerodrome|Black Summer|Bushfire|Disaster|Tourism|Sport|Safer Communities|Heritage|Murray.Darling|Natural Heritage|Reef|Environment Restoration|Urban Rivers|Landcare|Regional Development|Drought|Recovery,,,,out_of_scope,Out of scope|All,TRUE,,Community and regional infrastructure,medium,Solar panels or electrification inside a community facility upgrade are not targeted energy support.
