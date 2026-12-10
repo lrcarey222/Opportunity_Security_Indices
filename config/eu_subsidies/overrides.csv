@@ -1,0 +1,8 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+Modernisation Fund,Electric Grid|Deployment:0.35;Solar|Deployment:0.2;Wind|Deployment:0.1;Buildings efficiency|Deployment:0.25;Gas|Deployment:0.1,,,,,,,,,"Modernisation Fund disbursements to 13 lower-income member states: grids, renewables, efficiency and district heating, with some early gas-fired CHP and coal-to-gas switching; split indicative"
+Horizon,Cross-cutting energy|All,,,,,,,,,"Horizon 2020 / Horizon Europe energy, climate and mobility research"
+"RRF grants, energy measures \((Germany|France|Italy)\)",,,,,FALSE,,,,,"RRF-funded energy measures in Germany, France and Italy are already in those national ledgers (CEEPR counts RRF programmes as national); recorded here, not counted"
+Northvolt,,,,,,0.25,EIB loans to Northvolt: European Battery Alliance lending to a pre-profit start-up (25%; 75-100% after the 2025 bankruptcy),,,
+Verkor,,,,,,0.4,EIB loan to Verkor under InvestEU: CEEPR values it at about 40% (USD 145m on USD 360m),,,
+critical raw materials,,,,,,0.1,EIB Group critical raw materials financing: partly InvestEU-backed (placeholder 10%),,,
+Innovation Fund,,capital_grant,,,,,,,,"Innovation Fund awards are first-of-a-kind commercial-scale grants, filed as grants by technology and stage (not RD&D)"

@@ -1,0 +1,46 @@
+register_policy_id,policy_name,decision,record_id,reason
+NIPO-CAN-AUTOMOBILE-INDUSTRY-SUPPORT-MEASURES,Automobile industry support measures,fold,CAN-AUTO-REMISSION,October 2025 auto measures including the remission-quota cuts (verify)
+NIPO-CAN-CANADA-GROWTH-FUND-INVESTMENTS,Canada Growth Fund investments,fold,CAN-CANADA-GROWTH-FUND,
+NIPO-CAN-CRITICAL-MINERALS-PROCESSING-FUND-ONTARIO,Critical Minerals Processing Fund (Ontario),new,CAN-ONTARIO-CRITICAL-MINERALS-PROCESSING-FUND,
+NIPO-CAN-PROTECT-ONTARIO-BY-UNLEASHING-OUR-ECONOMY-ACT,Protect Ontario by Unleashing our Economy Act,fold,CAN-ONTARIO-BILL5,
+NIPO-CAN-STEEL-AND-ALUMINIUM-TRADE-PROTECTION-MEASURES,Steel and aluminium trade protection measures,fold,CAN-CHINA-EV-SURTAX,Includes the 25% surtax on Chinese steel and aluminium in the record; the 2025 steel quotas are steel-only (see worklist)
+NIPO-CAN-AGRI-FOOD-PROJECT-FINANCE-FUND,Agri-food Project Finance Fund,exclude,,Agriculture
+NIPO-CAN-AGRISTABILITY,AgriStability,exclude,,Agriculture
+NIPO-CAN-BDC-DEFENCE-PLATFORM,BDC Defence Platform,exclude,,Defence; not one of the 11 technologies
+NIPO-CAN-BDC-DEFENCE-SECTOR-FINANCING,BDC defence sector financing,exclude,,Defence; not one of the 11 technologies
+NIPO-CAN-BDC-INDUSTRIAL-INNOVATION-VENTURE-FUND-II,BDC Industrial Innovation Venture Fund II,exclude,,General venture fund; not specific to the 11 technologies
+NIPO-CAN-BUY-CANADIAN-FUNDING-FOR-NORTHWEST-TERRITORIES-H,Buy Canadian funding for Northwest Territories housing and infrastructure,exclude,,Housing and infrastructure; not specific to the 11 technologies
+NIPO-CAN-BUY-CANADIAN-POLICY,Buy Canadian Policy,exclude,,Horizontal procurement preference across sectors; not specific to the cells (verify coverage of clean-energy goods)
+NIPO-CAN-CANADA-QUEBEC-STATE-AID-TO-FARMERS,Canada-Quebec state aid to farmers,exclude,,Agriculture
+NIPO-CAN-CANADIAN-GENOMICS-STRATEGY,Canadian Genomics Strategy,exclude,,Not one of the 11 technologies
+NIPO-CAN-COUNTER-TARIFFS-ON-US-GOODS,Counter-tariffs on US goods,exclude,,Retaliatory tariffs on US goods; not support for the cells
+NIPO-CAN-DEFENCE-INDUSTRIAL-STRATEGY,Defence Industrial Strategy,exclude,,Defence; not one of the 11 technologies
+NIPO-CAN-DEFENCE-INDUSTRY-ASSIST-PROGRAMME,Defence Industry Assist programme,exclude,,Defence; not one of the 11 technologies
+NIPO-CAN-FDI-SCREENING-UPDATE-FOR-ECONOMIC-SECURITY,FDI screening update for economic security,exclude,,Investment screening; not a support instrument
+NIPO-CAN-FEDERAL-ONTARIO-SUPPORT-FOR-STEEL-AND-AUTOMOTIVE,Federal-Ontario support for steel and automotive industries,exclude,,Tariff-relief support for steel and general automotive; not specific to the cells
+NIPO-CAN-FINANCIAL-AID-FOR-COMPANIES-AFFECTED-BY-US-TARIF,Financial aid for companies affected by US tariffs,exclude,,General tariff-relief finance; not specific to the 11 technologies
+NIPO-CAN-FINANCING-FOR-METAL-INDUSTRIES-AND-SMES-HIT-BY-U,Financing for metal industries and SMEs hit by US tariffs,exclude,,General tariff-relief finance; not specific to the 11 technologies
+NIPO-CAN-FUNDING-FOR-NATURAL-PRODUCTS-CANADA,Funding for Natural Products Canada,exclude,,Agri-food
+NIPO-CAN-FUTURE-FUELS-CHALLENGE-ALBERTA,Future Fuels Challenge (Alberta),exclude,,Not one of the 11 technologies (as in nipo_screen.csv)
+NIPO-CAN-GREENHOUSE-INVESTMENT-TAX-DEDUCTIONS,Greenhouse investment tax deductions,exclude,,Agriculture
+NIPO-CAN-ICEBREAKER-CONSTRUCTION-CONTRACT-CHANTIER-DAVIE,Icebreaker construction contract (Chantier Davie),exclude,,Shipbuilding; not one of the 11 technologies
+NIPO-CAN-IMPULSION-FUND-QUEBEC,Impulsion Fund (Quebec),exclude,,General early-stage technology fund
+NIPO-CAN-LOCAL-SOURCING-DIRECTIVE-AND-US-PROCUREMENT-BAN-,Local sourcing directive and US procurement ban (New Brunswick),exclude,,Horizontal procurement preference across sectors; not specific to the cells
+NIPO-CAN-MANITOBA-AID-TO-FARMERS-HIT-BY-US-AND-CHINESE-TA,Manitoba aid to farmers hit by US and Chinese tariffs,exclude,,Agriculture
+NIPO-CAN-MANITOBA-CLIMATE-AND-ECONOMY-SOLUTIONS-PROGRAM,Manitoba Climate and Economy Solutions Program,exclude,,Outside these cells (as in nipo_screen.csv)
+NIPO-CAN-MANITOBA-TRADE-RESILIENCE-LOAN-PROGRAM,Manitoba Trade Resilience Loan Program,exclude,,General tariff-relief finance; not specific to the 11 technologies
+NIPO-CAN-MANUFACTURING-INVESTMENT-TAX-CREDIT-ONTARIO,Manufacturing Investment Tax Credit (Ontario),exclude,,General manufacturing investment credit; not specific to the 11 technologies
+NIPO-CAN-NATIONAL-FOOD-SECURITY-STRATEGY,National Food Security Strategy,exclude,,Agri-food
+NIPO-CAN-NRC-QUANTUM-AND-BIOMEDICAL-FUNDING,NRC quantum and biomedical funding,exclude,,Not one of the 11 technologies
+NIPO-CAN-NUCLEAR-ENERGY-STRATEGY,Nuclear Energy Strategy,exclude,,Strategy implemented through instruments recorded elsewhere
+NIPO-CAN-OIL-SANDS-TAILINGS-TECHNOLOGY-FUNDING-ALBERTA,Oil sands tailings technology funding (Alberta),exclude,,Outside these cells (as in nipo_screen.csv)
+NIPO-CAN-PACKAGE-OF-MEASURES-TO-SUPPORT-LOCAL-INDUSTRY-SE,Package of measures to support local industry (September 2025),exclude,,Umbrella package; its instruments are recorded separately
+NIPO-CAN-PROGRAMME-FRONTIERE-QUEBEC,Programme FRONTIERE (Quebec),exclude,,General tariff-relief finance; not specific to the 11 technologies
+NIPO-CAN-PROTECT-ONTARIO-FINANCING-PROGRAM,Protect Ontario Financing Program,exclude,,General tariff-relief finance; not specific to the 11 technologies
+NIPO-CAN-SAFEGUARD-WOOD-GOODS,Safeguard: wood goods,exclude,,Not one of the 11 technologies
+NIPO-CAN-STRATEGIC-RESPONSE-FUND-FOR-THE-FOOD-SECTOR,Strategic Response Fund for the food sector,exclude,,Agri-food
+NIPO-CAN-SUPPORT-FOR-AGRICULTURE-HIT-BY-CHINESE-TARIFFS,Support for agriculture hit by Chinese tariffs,exclude,,Agriculture
+NIPO-CAN-SUPPORT-PACKAGE-FOR-BUSINESSES-HIT-BY-US-TARIFFS,Support package for businesses hit by US tariffs,exclude,,General tariff-relief finance; not specific to the 11 technologies
+NIPO-CAN-SURCHARGE-ON-ELECTRICITY-EXPORTS-TO-THE-US-ONTAR,Surcharge on electricity exports to the US (Ontario),exclude,,Retaliatory export surcharge (since withdrawn); not support for the cells
+NIPO-CAN-TRADE-DEFENCE-CASE-RENEWABLE-DIESEL,Trade defence case: renewable diesel,exclude,,Renewable diesel; not one of the 11 technologies
+NIPO-CAN-VENTURE-AND-GROWTH-CAPITAL-PLAN,Venture and Growth Capital Plan,exclude,,General venture fund; not specific to the 11 technologies

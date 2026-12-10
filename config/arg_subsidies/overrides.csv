@@ -1,0 +1,11 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+Aprovechamiento,Hydropower|Deployment,,,,,,,,,Santa Cruz hydro dams (Presidente Kirchner and Cepernic)
+Evaluacion y Promocion de Infraestructura,Gas|Deployment,,,,,,,,,Natural gas distribution network expansion
+biodiesel blended,Bioenergy and fuels|All,,,,,,,,,Fuel-tax relief for biodiesel blending
+Investigacion y Aplicaciones no Nucleares,Cross-cutting energy|All,,,,,,,,,CNEA non-nuclear energy R&D
+Desarrollo Sustentable de la Mineria,Critical minerals (other)|Extraction,,,,,0.3,"Mining development transfers (geological survey, promotion) for all metals: lithium and copper share 30% assumed",,,Scaled to an assumed in-scope share
+fomento de energias renovables,Wind|Deployment:0.6;Solar|Deployment:0.3;Bioenergy and fuels|All:0.1,,,,,,,,,Renewables-regime tax benefits (mostly RenovAr wind and solar); split indicative
+FODER,,,,,,0,"FODER guarantee-fund capital: guarantee value not costed (memo, 0 in totals)",,,
+Regimen de Inversiones Mineras,Batteries|Extraction:0.6;Electric Grid|Extraction:0.4,,,,,0.3,"Lithium and copper share of the all-metal mining-regime tax expenditure (gold and silver dominate): 30% assumed, verify",,,All-metal mining line scaled to an assumed in-scope share
+Carboniferos Rio,Coal|Extraction:0.5;Coal|Deployment:0.5,,,,,,,,,YCRT coal mine and 240 MW coal power plant
+ENARSA|IEASA|Gasoduc|gas natural|Gas Natural,Gas|Deployment,,,,,,,,,"Gas pipelines and infrastructure (GPNK, Gasoducto Norte reversal)"

@@ -1,0 +1,4 @@
+agency_regex,instrument,subsidy_ratio,basis
+*,equity,0,"State equity (EDF rights issue and buyout, critical-metals fund) on market terms: the buyout premium went to selling shareholders, not EDF"
+*,guarantee,0,"Bpifrance Assurance Export guarantees priced at OECD premiums (about 0%)"
+Caisse des|CDC,loan,0,"Caisse des Dépôts loan on commercial terms (verify)"

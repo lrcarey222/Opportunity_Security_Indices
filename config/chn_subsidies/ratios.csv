@@ -1,0 +1,9 @@
+agency_regex,instrument,subsidy_ratio,basis
+People's Bank of China,loan,0.01,"PBOC carbon emission reduction facility and coal relending: 1.75% relending vs 2.0-2.95% market funding, about 1% of the year-end balance per year (rows are annual balances)"
+China Development Bank / Export,loan,0.10,"CDB / CEXIM overseas energy lending: mix of 2% concessional loans and near-commercial credits (10%, range 5-25%)"
+Export-Import Bank of China,loan,0.005,CEXIM domestic green credit: near-commercial pricing (2024 stock)
+China Development Bank,loan,0,"CDB domestic: 2024 loan yield 3.69%, at or above market corporate rates"
+Ministry of Finance,equity,0.15,"MOF stakes in national guidance funds: capped returns for state investors (15%, range 0-30%)"
+*,loan,0,Market terms unless evidence otherwise
+*,equity,0,Market terms unless evidence otherwise
+*,guarantee,0,Guarantees at 0% unless called
