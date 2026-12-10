@@ -1,0 +1,8 @@
+"constraint","relaxation","delta_objective","per_unit","method"
+"budget (all years)","+25 per year",3.49467047535927,0.0139786819014371,"scenario re-solve (MILP)"
+"resource interconnect_gw","+1 unit every year",0,0,"scenario re-solve (MILP)"
+"resource skilled_trades","+1 unit every year",0,0,"scenario re-solve (MILP)"
+"resilience floor SYN_MAG","-0.10 of demand",0,,"scenario re-solve (MILP)"
+"resilience floor SYN_GRA","-0.10 of demand",7.54559832976668,,"scenario re-solve (MILP)"
+"resilience floor SYN_GOES","-0.10 of demand",0,,"scenario re-solve (MILP)"
+"resilience floor SYN_XFMR","-0.10 of demand",0,,"scenario re-solve (MILP)"
