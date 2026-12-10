@@ -1,0 +1,106 @@
+"series","kind","premium","share","capex_change"
+"assumed share 20%","assumption",0,0.2,0
+"assumed share 20%","assumption",0.05,0.2,0.01
+"assumed share 20%","assumption",0.1,0.2,0.02
+"assumed share 20%","assumption",0.15,0.2,0.03
+"assumed share 20%","assumption",0.2,0.2,0.04
+"assumed share 20%","assumption",0.25,0.2,0.05
+"assumed share 20%","assumption",0.3,0.2,0.06
+"assumed share 20%","assumption",0.35,0.2,0.07
+"assumed share 20%","assumption",0.4,0.2,0.08
+"assumed share 20%","assumption",0.45,0.2,0.09
+"assumed share 20%","assumption",0.5,0.2,0.1
+"assumed share 20%","assumption",0.55,0.2,0.11
+"assumed share 20%","assumption",0.6,0.2,0.12
+"assumed share 20%","assumption",0.65,0.2,0.13
+"assumed share 20%","assumption",0.7,0.2,0.14
+"assumed share 20%","assumption",0.75,0.2,0.15
+"assumed share 20%","assumption",0.8,0.2,0.16
+"assumed share 20%","assumption",0.85,0.2,0.17
+"assumed share 20%","assumption",0.9,0.2,0.18
+"assumed share 20%","assumption",0.95,0.2,0.19
+"assumed share 20%","assumption",1,0.2,0.2
+"assumed share 30%","assumption",0,0.3,0
+"assumed share 30%","assumption",0.05,0.3,0.015
+"assumed share 30%","assumption",0.1,0.3,0.03
+"assumed share 30%","assumption",0.15,0.3,0.045
+"assumed share 30%","assumption",0.2,0.3,0.06
+"assumed share 30%","assumption",0.25,0.3,0.075
+"assumed share 30%","assumption",0.3,0.3,0.09
+"assumed share 30%","assumption",0.35,0.3,0.105
+"assumed share 30%","assumption",0.4,0.3,0.12
+"assumed share 30%","assumption",0.45,0.3,0.135
+"assumed share 30%","assumption",0.5,0.3,0.15
+"assumed share 30%","assumption",0.55,0.3,0.165
+"assumed share 30%","assumption",0.6,0.3,0.18
+"assumed share 30%","assumption",0.65,0.3,0.195
+"assumed share 30%","assumption",0.7,0.3,0.21
+"assumed share 30%","assumption",0.75,0.3,0.225
+"assumed share 30%","assumption",0.8,0.3,0.24
+"assumed share 30%","assumption",0.85,0.3,0.255
+"assumed share 30%","assumption",0.9,0.3,0.27
+"assumed share 30%","assumption",0.95,0.3,0.285
+"assumed share 30%","assumption",1,0.3,0.3
+"assumed share 40%","assumption",0,0.4,0
+"assumed share 40%","assumption",0.05,0.4,0.02
+"assumed share 40%","assumption",0.1,0.4,0.04
+"assumed share 40%","assumption",0.15,0.4,0.06
+"assumed share 40%","assumption",0.2,0.4,0.08
+"assumed share 40%","assumption",0.25,0.4,0.1
+"assumed share 40%","assumption",0.3,0.4,0.12
+"assumed share 40%","assumption",0.35,0.4,0.14
+"assumed share 40%","assumption",0.4,0.4,0.16
+"assumed share 40%","assumption",0.45,0.4,0.18
+"assumed share 40%","assumption",0.5,0.4,0.2
+"assumed share 40%","assumption",0.55,0.4,0.22
+"assumed share 40%","assumption",0.6,0.4,0.24
+"assumed share 40%","assumption",0.65,0.4,0.26
+"assumed share 40%","assumption",0.7,0.4,0.28
+"assumed share 40%","assumption",0.75,0.4,0.3
+"assumed share 40%","assumption",0.8,0.4,0.32
+"assumed share 40%","assumption",0.85,0.4,0.34
+"assumed share 40%","assumption",0.9,0.4,0.36
+"assumed share 40%","assumption",0.95,0.4,0.38
+"assumed share 40%","assumption",1,0.4,0.4
+"reference share low (tracking)","measured reference",0,0.096371798551666,0
+"reference share low (tracking)","measured reference",0.05,0.096371798551666,0.0048185899275833
+"reference share low (tracking)","measured reference",0.1,0.096371798551666,0.0096371798551666
+"reference share low (tracking)","measured reference",0.15,0.096371798551666,0.0144557697827499
+"reference share low (tracking)","measured reference",0.2,0.096371798551666,0.0192743597103332
+"reference share low (tracking)","measured reference",0.25,0.096371798551666,0.0240929496379165
+"reference share low (tracking)","measured reference",0.3,0.096371798551666,0.0289115395654998
+"reference share low (tracking)","measured reference",0.35,0.096371798551666,0.0337301294930831
+"reference share low (tracking)","measured reference",0.4,0.096371798551666,0.0385487194206664
+"reference share low (tracking)","measured reference",0.45,0.096371798551666,0.0433673093482497
+"reference share low (tracking)","measured reference",0.5,0.096371798551666,0.048185899275833
+"reference share low (tracking)","measured reference",0.55,0.096371798551666,0.0530044892034163
+"reference share low (tracking)","measured reference",0.6,0.096371798551666,0.0578230791309996
+"reference share low (tracking)","measured reference",0.65,0.096371798551666,0.0626416690585829
+"reference share low (tracking)","measured reference",0.7,0.096371798551666,0.0674602589861662
+"reference share low (tracking)","measured reference",0.75,0.096371798551666,0.0722788489137495
+"reference share low (tracking)","measured reference",0.8,0.096371798551666,0.0770974388413328
+"reference share low (tracking)","measured reference",0.85,0.096371798551666,0.0819160287689161
+"reference share low (tracking)","measured reference",0.9,0.096371798551666,0.0867346186964994
+"reference share low (tracking)","measured reference",0.95,0.096371798551666,0.0915532086240827
+"reference share low (tracking)","measured reference",1,0.096371798551666,0.096371798551666
+"reference share high (fixed-axis)","measured reference",0,0.105495903226693,0
+"reference share high (fixed-axis)","measured reference",0.05,0.105495903226693,0.00527479516133464
+"reference share high (fixed-axis)","measured reference",0.1,0.105495903226693,0.0105495903226693
+"reference share high (fixed-axis)","measured reference",0.15,0.105495903226693,0.0158243854840039
+"reference share high (fixed-axis)","measured reference",0.2,0.105495903226693,0.0210991806453386
+"reference share high (fixed-axis)","measured reference",0.25,0.105495903226693,0.0263739758066732
+"reference share high (fixed-axis)","measured reference",0.3,0.105495903226693,0.0316487709680078
+"reference share high (fixed-axis)","measured reference",0.35,0.105495903226693,0.0369235661293425
+"reference share high (fixed-axis)","measured reference",0.4,0.105495903226693,0.0421983612906771
+"reference share high (fixed-axis)","measured reference",0.45,0.105495903226693,0.0474731564520117
+"reference share high (fixed-axis)","measured reference",0.5,0.105495903226693,0.0527479516133464
+"reference share high (fixed-axis)","measured reference",0.55,0.105495903226693,0.058022746774681
+"reference share high (fixed-axis)","measured reference",0.6,0.105495903226693,0.0632975419360157
+"reference share high (fixed-axis)","measured reference",0.65,0.105495903226693,0.0685723370973503
+"reference share high (fixed-axis)","measured reference",0.7,0.105495903226693,0.0738471322586849
+"reference share high (fixed-axis)","measured reference",0.75,0.105495903226693,0.0791219274200196
+"reference share high (fixed-axis)","measured reference",0.8,0.105495903226693,0.0843967225813542
+"reference share high (fixed-axis)","measured reference",0.85,0.105495903226693,0.0896715177426888
+"reference share high (fixed-axis)","measured reference",0.9,0.105495903226693,0.0949463129040235
+"reference share high (fixed-axis)","measured reference",0.95,0.105495903226693,0.100221108065358
+"reference share high (fixed-axis)","measured reference",1,0.105495903226693,0.105495903226693

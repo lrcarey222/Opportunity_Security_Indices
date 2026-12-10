@@ -1,0 +1,46 @@
+{
+  "id": "fig03a_coordination_vs_capacity",
+  "figure": "fig03",
+  "title": "Coordinating trade closes some supply gaps; magnets, batteries and solar need new capacity",
+  "subtitle": "Share of the trusted network's 2024 imports still supplied if China's exports stop, and how the rest is or is not replaced",
+  "notes": [
+    "Note: Scenario: all exports from China (with Hong Kong and Macao re-exports) to the 64-economy trusted network stop; China keeps buying. Bars are shares of the network's observed 2024 imports of each product (domestic production used at home is outside the model). Suppliers anywhere except China may redirect observed exports to the network; existing relationships may at most double; where production data exist (marked *), only listed producers may expand. Recovered supply is drawn from buyers outside the network, not new production. A single-year snapshot with no time path: gaps are model results, not shortage forecasts."
+  ],
+  "source": "Source: NEIS Center Allied Industrial Base model (OSI), UN Comtrade 2024 bilateral trade, IEA and GCIM production and capacity shares.",
+  "files": {
+    "white": {
+      "png": "figures/png/fig03a_coordination_vs_capacity.png",
+      "svg": "figures/svg/fig03a_coordination_vs_capacity.svg",
+      "pdf": "figures/pdf/fig03a_coordination_vs_capacity.pdf"
+    },
+    "blue": {
+      "png": "figures/png/fig03a_coordination_vs_capacity_blue.png",
+      "svg": "figures/svg/fig03a_coordination_vs_capacity_blue.svg"
+    },
+    "data": "figures/data/fig03a_coordination_vs_capacity.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 7.7662,
+    "blue": 7.7662
+  },
+  "rendered": "2026-12-09 14:36",
+  "headline": "Coordinating trade closes some supply gaps; magnets, batteries and solar need new capacity",
+  "caption": "Coverage of the 64-economy trusted network's traded demand after a full stop of Chinese exports (AIB headline scenario: hold, reallocation, production-constrained). Grey: supply from other countries that continues unchanged; blues: supply recovered by redirecting other suppliers' observed exports (existing relationships up to 2x, then new relationships); orange: residual gap. Groups use the AIB classification thresholds (exposure < 15%; residual gap >= 10%).",
+  "finding": "Of 74 nodes the AIB optimizes, 24 have little exposure to China, 8 close the gap by reallocating trade and 42 keep a residual gap of 10% or more. For magnets, anode graphite, Li-ion cells and PV modules reallocation recovers 1 point or less: the binding constraint is capacity, not coordination. For transformers, overhead conductors and wind towers it closes the gap, but only by pulling supply from buyers outside the network.",
+  "caveats": [
+    "Recovery is reallocation of observed exports, not spare capacity; under the hold scenario all of it is diversion from buyers outside the 64 economies.",
+    "Trade-based demand omits domestic production consumed at home; coverage is of traded demand only.",
+    "No time horizon: a static reallocation of one year's (2024) flows; gaps are not shortage forecasts.",
+    "Candidate suppliers are global (any economy but China), not only trusted partners.",
+    "Rare-earth oxides & compounds mix concentrates and separated oxides; China's 84% share of refining is far above its 16% export share, so trade exposure understates dependence.",
+    "Under the release sensitivity (China also stops buying, freeing third-country supply) the rare-earth oxides gap falls from 38% to 11% and cathode materials (Figure 3B) from 36% to 0%; magnets, anode graphite, Li-ion cells and PV modules keep gaps of 52% or more.",
+    "The split between 'existing partners ship more' and 'new relationships' depends on the assumed 2x growth bound on existing relationships (allied_trade_growth_sensitivity.csv); their sum does not.",
+    "The shock tests China only: it says nothing about Russian enrichment supply; HS codes do not separate LEU from HALEU.",
+    "Under the Explorer's current-trade run (Nov 2026), overhead conductors, wind towers and transformers keep 15-19% gaps (see notes/fig03.md Discrepancies)."
+  ],
+  "vintage": "AIB stress test of the canonical posture run (supply-depth rebuild, main c1bbb369, 2026-12-05): 2024 Comtrade trade, 64-economy trusted network",
+  "status": "Requires targeted validation",
+  "placement": "Small yard, after vulnerability remediation",
+  "version": "A"
+}

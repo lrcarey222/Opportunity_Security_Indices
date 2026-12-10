@@ -1,0 +1,41 @@
+{
+  "id": "fig01b_objectives_and_intensity",
+  "figure": "fig01",
+  "title": "The yard sets the objective; the fence height sets how hard policy intervenes",
+  "subtitle": "Three strategic objectives, each with its own policy question and test of success, and a separate continuum of intervention intensity that applies to all of them.",
+  "notes": [
+    "Note: Conceptual framework. Intensity levels follow OSI's fence levels (low, moderate, high); the instruments under each level are examples abbreviated from OSI's policy design, not a complete toolkit."
+  ],
+  "source": "Source: NEIS Center, Yards & Fences framework. Instrument examples from the Opportunity & Security Indices policy design (config/posture_policy_design.csv).",
+  "files": {
+    "white": {
+      "png": "figures/png/fig01b_objectives_and_intensity.png",
+      "svg": "figures/svg/fig01b_objectives_and_intensity.svg"
+    },
+    "blue": {
+      "png": "figures/png/fig01b_objectives_and_intensity_blue.png",
+      "svg": "figures/svg/fig01b_objectives_and_intensity_blue.svg",
+      "pdf": "figures/pdf/fig01b_objectives_and_intensity_blue.pdf"
+    },
+    "data": "figures/data/fig01b_objectives_and_intensity.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 8.4724,
+    "blue": 8.4724
+  },
+  "rendered": "2026-12-09 14:50",
+  "version": "B",
+  "headline": "The yard sets the objective; the fence height sets how hard policy intervenes",
+  "caption": "Yard placement identifies the strategic objective (security, competitiveness or deployment); fence height is a separate choice along a continuum of intervention intensity, set at the minimum effective level. Protection and promotion work together, selective gates admit trusted sourcing, technology transfer and investment, affordability constrains every yard, and both placement and height are reassessed over time.",
+  "finding": "Framework exhibit: separating the objective (yard) from the intensity (fence) is the paper's refinement; OSI's current policy design still ties fence height to the yard.",
+  "caveats": [
+    "Conceptual diagram: yard widths and fence heights are illustrative, not measured counts of technologies or a score.",
+    "The usual fence heights shown (high / moderate / low) are OSI's current policy-design defaults, which tie fence height to the yard; the paper's refinement treats height as a separate choice, so OSI's rule is shown as a starting point, not a requirement.",
+    "Instrument examples are abbreviations of OSI policy-design text (verified against the CSV); they illustrate each intensity level and are not a complete toolkit.",
+    "Explorer places Accelerate at Deployment & Use in the medium yard (medium fence); this diagram follows the paper's three objectives and does not show that mapping."
+  ],
+  "vintage": "Conceptual; vocabulary from the Explorer and Draw the Fence (main f300635d); instruments from config/posture_policy_design.csv (main f300635d)",
+  "status": "Publication-ready",
+  "placement": "Introduction (conceptual framework); presentations and briefings"
+}

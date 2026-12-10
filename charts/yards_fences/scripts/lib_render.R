@@ -124,7 +124,7 @@ yf_svg_to_pdf <- function(svg, pdf, width_in, height_in) {
   writeLines(c("<!doctype html><html><head><meta charset='utf-8'><style>", css, "</style></head><body>", svg_txt, "</body></html>"), html, useBytes = TRUE)
   out <- normalizePath(pdf, winslash = "\\", mustWork = FALSE)
   if (file.exists(pdf)) unlink(pdf)
-  ud <- file.path(tempdir(), "yf_edge_profile")
+  ud <- tempfile("yf_edge_profile_")  # own profile per print: a hung Edge locks a shared one
   suppressWarnings(system2(edge, c("--headless", "--disable-gpu", "--no-pdf-header-footer", "--allow-file-access-from-files",
                                    paste0("--user-data-dir=", shQuote(ud)), paste0("--print-to-pdf=", shQuote(out)),
                                    paste0("file:///", normalizePath(html, winslash = "/"))), stdout = FALSE, stderr = FALSE, timeout = 60))

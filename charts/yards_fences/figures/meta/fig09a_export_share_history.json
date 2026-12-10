@@ -1,0 +1,46 @@
+{
+  "id": "fig09a_export_share_history",
+  "figure": "fig09",
+  "title": "Export leadership in clean-energy equipment changed hands within two decades",
+  "subtitle": "Share of world exports, by exporting economy, 1995-2024 (%, current-dollar values)",
+  "notes": [
+    "Note: * HS92 codes broader than the technology: 8541.40 includes LEDs and photodiodes; 8507.80 includes NiMH and other non-lead-acid accumulators; 8504.40 covers all static converters. Same five economies in every panel; panels have their own scales. Export shares show where goods ship from, not engineering capability or firm ownership."
+  ],
+  "source": "Source: Harvard Growth Lab, Atlas of Economic Complexity (HS92, 1995-2024); NEIS analysis.",
+  "files": {
+    "white": {
+      "png": "figures/png/fig09a_export_share_history.png",
+      "svg": "figures/svg/fig09a_export_share_history.svg",
+      "pdf": "figures/pdf/fig09a_export_share_history.pdf"
+    },
+    "blue": {
+      "png": "figures/png/fig09a_export_share_history_blue.png",
+      "svg": "figures/svg/fig09a_export_share_history_blue.svg",
+      "pdf": "figures/pdf/fig09a_export_share_history_blue.pdf"
+    },
+    "data": "figures/data/fig09a_export_share_history.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 6.8594,
+    "blue": 6.8594
+  },
+  "rendered": "2026-12-09 14:46",
+  "headline": "Export leadership in clean-energy equipment changed hands within two decades",
+  "caption": "Japan supplied about a third of world exports of solar cells and modules and over half of rechargeable-battery exports around 2000; by 2024 China held roughly half of both and Japan about 4%. The US share fell sharply in solar (13% in 1995 to 3%) and fell in transformers and static converters; in batteries it was roughly flat (6% to 5%).",
+  "finding": "Japan's export share peaked at 39% in solar cells/modules (2003) and 62% in Li-ion/other rechargeable batteries (1997) and fell to 4% and 4% by 2024; China rose from 3% and 2% (1995) to 47% and 55% (2024).",
+  "caveats": [
+    "Exports measure where goods are shipped from, not engineering capability, firm ownership or learning. Production by foreign-owned plants counts for the host economy (for example Korean-owned battery plants in Hungary and Poland, Chinese-owned solar plants in Southeast Asia); this is context, not something these data measure.",
+    "HS92 codes are broader than the technologies: 8541.40 also holds LEDs and photodiodes (PV cells and modules were 76% of its HS2022 successors' world exports in 2023, per the OSI basket note); 8507.80 holds NiMH and other non-lead, non-nickel-cadmium accumulators as well as Li-ion; 8504.40 is general-purpose power electronics.",
+    "Shares are ratios of current-dollar values in the same year, so general inflation cancels, but relative price differences between exporters and large price falls in some products (notably PV modules after 2010) mean a value share is not a volume or capacity share.",
+    "Atlas values reconcile exporter and importer reports; re-exports through hubs (Hong Kong, Singapore, Netherlands) are not removed and stay in the world total.",
+    "Wind is not shown: HS92 has no wind-turbine code (8502.31 exists only from HS1996 and maps back into 8502.30, other generating sets).",
+    "Trusted-partner and coercive labels are today's OSI classification applied to every year. Taiwan is outside the OSI 64-economy network in the canonical coalition table (tier none, bloc Nonaligned) and is shown as non-aligned.",
+    "Coverage check: 2024 Comtrade reporter exports of the narrow HS2022 PV codes 8541.42-43 equal 67% of Atlas world 8541.40 (the rest is LEDs/photodiodes plus reporter gaps); 2024 Comtrade reporter exports of Li-ion 8507.60 equal 104% of Atlas world 8507.80, so the Atlas reconciled values and raw reporter values differ by a few percent and Li-ion dominates the broad code.",
+    "Production shares (as opposed to export shares) are not shown: no consistent 1995-2024 production series is in the repository."
+  ],
+  "vintage": "Atlas of Economic Complexity HS92 6-digit (Harvard Dataverse doi:10.7910/DVN/T4CHWJ V18, released 2026-04-22), 1995-2024; trusted network = canonical coalition table (posture run c1bbb369, 2026-12-05)",
+  "status": "Exploratory or follow-up research",
+  "placement": "Section on reassessing yards over time (main text candidate, exploratory)",
+  "version": "A"
+}

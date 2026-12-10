@@ -1,0 +1,42 @@
+{
+  "id": "fig01a_three_yards_metaphor",
+  "figure": "fig01",
+  "title": "Three strategic objectives require different approaches to industrial policy",
+  "subtitle": "Small, medium and large yards answer different policy questions. The yard sets the objective; fence height, the intensity of intervention, is adjustable in every yard.",
+  "notes": [
+    "Note: Conceptual framework. Yard widths are illustrative (narrowly defined, more expansive, the default for most mature technologies), not counts of technologies. Solid fences show OSI's usual height for each yard; dashed lines show the same fence set higher or lower."
+  ],
+  "source": "Source: NEIS Center, Yards & Fences framework. Instrument examples from the Opportunity & Security Indices policy design (config/posture_policy_design.csv).",
+  "files": {
+    "white": {
+      "png": "figures/png/fig01a_three_yards_metaphor.png",
+      "svg": "figures/svg/fig01a_three_yards_metaphor.svg",
+      "pdf": "figures/pdf/fig01a_three_yards_metaphor.pdf"
+    },
+    "blue": {
+      "png": "figures/png/fig01a_three_yards_metaphor_blue.png",
+      "svg": "figures/svg/fig01a_three_yards_metaphor_blue.svg",
+      "pdf": "figures/pdf/fig01a_three_yards_metaphor_blue.pdf"
+    },
+    "data": "figures/data/fig01a_three_yards_metaphor.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 8.6394,
+    "blue": 8.6394
+  },
+  "rendered": "2026-12-09 14:50",
+  "version": "A",
+  "headline": "Three strategic objectives require different approaches to industrial policy",
+  "caption": "The three yards of clean energy industrial strategy. Each yard answers a different policy question with its own test of success. Fence height (the intensity of intervention) is drawn adjustable: it is set at the minimum effective level for the objective, gates admit trusted sourcing, technology transfer and investment, and affordability constrains all three.",
+  "finding": "Framework exhibit: yard placement (objective) and fence height (intensity) are separate choices; protection and promotion work together; affordability and reassessment apply in every yard.",
+  "caveats": [
+    "Conceptual diagram: yard widths and fence heights are illustrative, not measured counts of technologies or a score.",
+    "The usual fence heights shown (high / moderate / low) are OSI's current policy-design defaults, which tie fence height to the yard; the paper's refinement treats height as a separate choice, so OSI's rule is shown as a starting point, not a requirement.",
+    "Instrument examples are abbreviations of OSI policy-design text (verified against the CSV); they illustrate each intensity level and are not a complete toolkit.",
+    "Explorer places Accelerate at Deployment & Use in the medium yard (medium fence); this diagram follows the paper's three objectives and does not show that mapping."
+  ],
+  "vintage": "Conceptual; vocabulary from the Explorer and Draw the Fence (main f300635d); instruments from config/posture_policy_design.csv (main f300635d)",
+  "status": "Publication-ready",
+  "placement": "Introduction (conceptual framework)"
+}

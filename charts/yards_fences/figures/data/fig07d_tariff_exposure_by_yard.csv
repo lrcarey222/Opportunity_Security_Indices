@@ -1,0 +1,90 @@
+"tech","stage","yard","choice_label","group","tri","repeat_of_assembly"
+"Batteries","Extraction","medium","Partner","trusted",2.03293879684366,FALSE
+"Batteries","Refining","small","Secure","trusted",21.3151080058237,FALSE
+"Batteries","Components","medium","Preserve","trusted",7.17015999590749,FALSE
+"Batteries","Assembly","medium","Preserve","trusted",8.98699856860354,FALSE
+"Batteries","Deployment","medium","Accelerate","trusted",8.98699856860354,TRUE
+"Batteries","Recovery","medium","Catch Up","trusted",0.391322298619435,FALSE
+"Electric Vehicles","Extraction","medium","Partner","trusted",2.03293879684366,FALSE
+"Electric Vehicles","Refining","small","Secure","trusted",4.49574498793775,FALSE
+"Electric Vehicles","Components","medium","Preserve","trusted",11.8158043038351,FALSE
+"Electric Vehicles","Assembly","medium","Preserve","trusted",13.6886365635962,FALSE
+"Electric Vehicles","Deployment","large","Watch","trusted",13.6886365635962,TRUE
+"Solar","Extraction","large","Watch","trusted",5.37244978540848,FALSE
+"Solar","Refining","large","Watch","trusted",19.6347111555405,FALSE
+"Solar","Components","large","Watch","trusted",8.31120509494716,FALSE
+"Solar","Assembly","medium","Preserve","trusted",18.499184681524,FALSE
+"Solar","Deployment","large","Watch","trusted",18.499184681524,TRUE
+"Wind","Refining","medium","Partner","trusted",19.7124540679794,FALSE
+"Wind","Components","medium","Preserve","trusted",15.0131837953731,FALSE
+"Wind","Assembly","medium","Preserve","trusted",21.778941226213,FALSE
+"Wind","Deployment","large","Watch","trusted",21.778941226213,TRUE
+"Electric Grid","Extraction","large","Watch","trusted",0,FALSE
+"Electric Grid","Refining","large","Watch","trusted",41.2754296539003,FALSE
+"Electric Grid","Components","medium","Preserve","trusted",20.4808522906106,FALSE
+"Electric Grid","Assembly","medium","Preserve","trusted",12.0743121253504,FALSE
+"Electric Grid","Deployment","large","Watch","trusted",12.0743121253504,TRUE
+"Nuclear","Extraction","large","Watch","trusted",0.0171399806485773,FALSE
+"Nuclear","Refining","medium","Catch Up","trusted",0,FALSE
+"Nuclear","Components","medium","Preserve","trusted",12.1880654325424,FALSE
+"Nuclear","Assembly","medium","Preserve","trusted",7.38436526740464,FALSE
+"Nuclear","Deployment","large","Watch","trusted",7.38436526740464,TRUE
+"Gas","Extraction","large","Watch","trusted",0,FALSE
+"Gas","Refining","large","Watch","trusted",0.251662316996122,FALSE
+"Gas","Components","medium","Preserve","trusted",11.9825262972441,FALSE
+"Gas","Assembly","medium","Preserve","trusted",33.2455630686594,FALSE
+"Gas","Deployment","medium","Accelerate","trusted",33.2455630686594,TRUE
+"Oil","Extraction","large","Watch","trusted",0.0317055170454449,FALSE
+"Oil","Refining","large","Watch","trusted",1.12346877043782,FALSE
+"Oil","Components","large","Watch","trusted",20.7748636134255,FALSE
+"Oil","Assembly","medium","Preserve","trusted",32.4826316812393,FALSE
+"Oil","Deployment","large","Watch","trusted",32.4826316812393,TRUE
+"Oil","Recovery","medium","Partner","trusted",1.07429045936882,FALSE
+"Coal","Extraction","large","Watch","trusted",0,FALSE
+"Coal","Refining","large","Watch","trusted",0,FALSE
+"Coal","Components","large","Watch","trusted",12.706379403468,FALSE
+"Coal","Assembly","large","Watch","trusted",6.27297773358843,FALSE
+"Coal","Deployment","large","Watch","trusted",6.27297773358843,TRUE
+"Batteries","Extraction","medium","Partner","coercive",28.0661334930238,FALSE
+"Batteries","Refining","small","Secure","coercive",42.9028428184883,FALSE
+"Batteries","Components","medium","Preserve","coercive",37.3539641167467,FALSE
+"Batteries","Assembly","medium","Preserve","coercive",34.0967959871849,FALSE
+"Batteries","Deployment","medium","Accelerate","coercive",34.0967959871849,TRUE
+"Batteries","Recovery","medium","Catch Up","coercive",3.33194228960566,FALSE
+"Electric Vehicles","Extraction","medium","Partner","coercive",28.0661334930238,FALSE
+"Electric Vehicles","Refining","small","Secure","coercive",2.90830620365726,FALSE
+"Electric Vehicles","Components","medium","Preserve","coercive",33.2724244921744,FALSE
+"Electric Vehicles","Assembly","medium","Preserve","coercive",36.3902350291361,FALSE
+"Electric Vehicles","Deployment","large","Watch","coercive",36.3902350291361,TRUE
+"Solar","Extraction","large","Watch","coercive",28.4996331372096,FALSE
+"Solar","Refining","large","Watch","coercive",39.8464957394974,FALSE
+"Solar","Components","large","Watch","coercive",38.056039630082,FALSE
+"Solar","Assembly","medium","Preserve","coercive",63.6740894573922,FALSE
+"Solar","Deployment","large","Watch","coercive",63.6740894573922,TRUE
+"Wind","Refining","medium","Partner","coercive",16.3839826970167,FALSE
+"Wind","Components","medium","Preserve","coercive",36.8449452504565,FALSE
+"Wind","Assembly","medium","Preserve","coercive",42.4761959382015,FALSE
+"Wind","Deployment","large","Watch","coercive",42.4761959382015,TRUE
+"Electric Grid","Extraction","large","Watch","coercive",24.9537643262506,FALSE
+"Electric Grid","Refining","large","Watch","coercive",41.9245740557978,FALSE
+"Electric Grid","Components","medium","Preserve","coercive",44.3890646360412,FALSE
+"Electric Grid","Assembly","medium","Preserve","coercive",34.8132417139274,FALSE
+"Electric Grid","Deployment","large","Watch","coercive",34.8132417139274,TRUE
+"Nuclear","Refining","medium","Catch Up","coercive",0,FALSE
+"Nuclear","Components","medium","Preserve","coercive",25.4279681176151,FALSE
+"Nuclear","Assembly","medium","Preserve","coercive",42.510634923263,FALSE
+"Nuclear","Deployment","large","Watch","coercive",42.510634923263,TRUE
+"Gas","Refining","large","Watch","coercive",1.11850274112417,FALSE
+"Gas","Components","medium","Preserve","coercive",35.9668489217505,FALSE
+"Gas","Assembly","medium","Preserve","coercive",48.2042760001836,FALSE
+"Gas","Deployment","medium","Accelerate","coercive",48.2042760001836,TRUE
+"Oil","Extraction","large","Watch","coercive",0.10574763144079,FALSE
+"Oil","Refining","large","Watch","coercive",0.623202466769828,FALSE
+"Oil","Components","large","Watch","coercive",45.6195896279987,FALSE
+"Oil","Assembly","medium","Preserve","coercive",40.3868547934429,FALSE
+"Oil","Deployment","large","Watch","coercive",40.3868547934429,TRUE
+"Oil","Recovery","medium","Partner","coercive",0.893307002637131,FALSE
+"Coal","Refining","large","Watch","coercive",9.31926073822172,FALSE
+"Coal","Components","large","Watch","coercive",25.4253317707354,FALSE
+"Coal","Assembly","large","Watch","coercive",42.4230313309784,FALSE
+"Coal","Deployment","large","Watch","coercive",42.4230313309784,TRUE
