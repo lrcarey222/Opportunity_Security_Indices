@@ -184,7 +184,7 @@ scenarios:
           the demand anchors' demand after a shock, counting the new capacity (up to 10% of demand) that an eligible
           member host could add.
       - value: all_allies
-        label: Every economy in the 59-economy allied demand scope that trades in the chain.
+        label: Every economy in the 64-economy allied demand scope that trades in the chain.
       - value: agreements
         label: The economies already linked to the anchors by trade or investment agreements.
       - value: top_producers

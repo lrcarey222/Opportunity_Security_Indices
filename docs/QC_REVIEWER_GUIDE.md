@@ -23,11 +23,11 @@ give. Agreement is useful too, but only when it is your honest view.
 every disagreement is investigated on its merits, and the methodology is never changed just because
 several reviewers disliked a result. Nothing you write is published.
 
-**Time:** the first page tells you how long your own assignment should take (for example "~20 minutes · 3
-cases"). The estimate is about 6 minutes per case, plus 2 minutes for a partnership case and for each set of extra
-questions. A first case usually takes longer while you get used to the layout. Most reviewers get two to four
-cases. Everything else (methodology cards, framework questions, reporting problems) is optional. The first page
-offers it once your cases are in, and it is always reachable from the quieter "Optional:" row of the menu.
+**Time:** the profile takes about two minutes and the rapid-fire round about five. There is no time limit on a
+case: take as long as you need (the first page says how many cases you have, for example "3 cases. Take as long as
+you need."). Most reviewers get two to four cases. Everything else (methodology cards, framework questions,
+reporting problems) is optional. The first page offers it once your cases are in, and it is always reachable from
+the quieter "Optional:" row of the menu.
 
 ---
 
@@ -48,7 +48,7 @@ how the Explorer works before you start.
 
   For a deployment case the question is whether the country needs a major push to deploy the technology at home.
 - **Sector.** One product, or one whole supply chain, under a shock to allied supply (China stops supplying the
-  59 allied economies, or no supplier may hold more of the allied market than is normal for comparable products).
+  64 allied economies, or no supplier may hold more of the allied market than is normal for comparable products).
   - For a product: which kind of allied response it needs (build capacity, coordinate trade, manage specialization,
     or low intervention).
   - For a chain: at which of the six supply-chain stages allied intervention is warranted, and which you would act
@@ -67,10 +67,15 @@ Manufacturing, Final Assembly & Equipment, Deployment & Use, Recovery & Recyclin
 
 1. Open the review address NEIS sent you (it ends in `/review`). The review pages sit alongside the
    public Explorer but are not linked from its menus.
-2. The first page has one button: **Review your assigned cases**. It takes you, in turn, to:
-   - your profile, if you have none;
+2. The first page has one main button. It takes you, in turn, to:
+   - your profile, if you have none (**Start the review**);
+   - the **rapid fire** round, about five minutes of short statements to agree or disagree with on instinct
+     (**Start with rapid fire**, or **Resume rapid fire** if you stopped part way). It is the easiest part and the
+     most useful one to finish if you are short of time, but it is not required: **Skip to your cases**, just
+     under the button, goes straight on;
    - the one-minute **Before you start** page, if you have not read it;
-   - your next case, with any unfinished case first.
+   - your next case, with any unfinished case first;
+   - your summary, once every assigned case is in.
 
    The campaign details, the privacy notes, the storage mode and the answer download are lower down, under
    "About this review".
@@ -95,8 +100,11 @@ Manufacturing, Final Assembly & Equipment, Deployment & Use, Recovery & Recyclin
 5. You can **stay anonymous**. Your name, organisation and role are all optional. If you choose to stay
    anonymous, your name is never attached to your answers.
 
-The menu has three entries: **Overview**, **Your profile** and **Your cases**. A quieter "Optional:" row links to
-Challenge the methodology, Find a case we got wrong and Review the framework.
+Saving your profile for the first time takes you to the rapid-fire round. When you send it, **Continue to your
+cases** takes you on (through **Before you start** if you have not read it).
+
+The menu has four entries: **Overview**, **Your profile**, **Rapid fire** and **Your cases**. A quieter
+"Optional:" row links to Challenge the methodology, Find a case we got wrong and Review the framework.
 
 ### What is stored, and where
 
@@ -115,7 +123,7 @@ How your answers reach NEIS depends on the storage mode shown on the first page:
 |---|---|
 | **Demo** | Nothing is sent anywhere. Answers stay in this browser. When you finish, use "Download your answers" (on the summary page or the first page) and send the file to NEIS. |
 | **Packet** | Each time you submit a case or a report, your browser downloads a small file of your answers (`aib-review-R-....json`). Send these files to NEIS by the route NEIS gives you. A copy also stays in your browser. |
-| **Live** | Each submission is sent to a review service run for NEIS. A copy stays in your browser, so nothing is lost if sending fails. |
+| **Live** | Each answer is sent, when you submit it, to private RMI storage that only the NEIS team can open. A copy stays in your browser, so nothing is lost if sending fails: the first page then lists the answers that have not gone through, with a "Send them again" button (sending an answer twice is harmless). |
 
 Clearing your browser's site data for this address deletes everything stored there, including unsent
 answers. Use the same browser and computer for the whole review. If the first page warns that your
@@ -285,8 +293,9 @@ for your own submissions only:
 - how many changed your view after you reviewed the evidence;
 - how many raised a potential data issue (plus insufficient-evidence and outside-expertise answers, if you gave any).
 
-It ends with optional next steps (send or download your answers, review another case, challenge the methodology,
-report another problematic case) and "Nothing more is required."
+If you did the rapid-fire round, it also says how many statements you rated. It ends with optional next steps
+(send or download your answers, review another case, challenge the methodology, report another problematic case,
+and the rapid-fire round if you have not done it) and "Nothing more is required."
 
 ### Cases outside your expertise
 
@@ -313,9 +322,10 @@ Under **Framework**, short scenarios ask what the Explorer's framework would con
 situation. You answer before you see the intended reading. A mismatch tells us the framework is unclear,
 not that you were wrong. You can also mark the terms you found confusing.
 
-## Rapid fire (optional)
+## Rapid fire (first, about five minutes)
 
-Under **Rapid fire** (in the "Optional" row), about 30 short statements drawn from the Explorer's results
+**Rapid fire** comes right after your profile (it is also in the menu). It is quick, and it is the part we most
+hope everyone finishes, but you can skip it and go straight to your cases. About 30 short statements drawn from the Explorer's results
 come up one at a time, for example that a country should secure a stage of a supply chain, or that a stage
 needs no special action. Answer on instinct, in about five minutes: **1** strongly disagree, **2** disagree,
 **3** neutral, **4** agree, **5** strongly agree. Click a button or press its number; the next statement
@@ -332,10 +342,11 @@ The Explorer's reasons are not shown during the round, so they do not colour you
 end you see each statement you answered, your answer, **why the Explorer says this** (with numbers), a
 link to the Explorer page, an optional comment box and **Report a problem**. Once you have seen the
 reasons, the round is closed and your answers are final. **Send my answers** records the round as one submission;
-nothing more is required. The round is saved in this browser as you go, so you can leave and come back.
-Your statements appear in a different order from other reviewers', and none is about the subject of a
-review case, so you can do the round before or after your cases. If you do it again, only your latest
-round counts.
+nothing more is required. **Continue to your cases** then takes you on to your cases. The round is saved in this
+browser as you go, so you can leave and come back. Your statements appear in a different order from other
+reviewers', and none is about the subject of a review case. The Explorer's reasons you read at the end are about
+other countries and products: judge each of your cases on its own evidence. If you do the round again, only your
+latest round counts.
 
 ---
 

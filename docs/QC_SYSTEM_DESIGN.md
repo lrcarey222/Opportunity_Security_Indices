@@ -30,7 +30,9 @@ attributable to data, method, missing context, framework ambiguity or actionabil
   (`memos.html`, `data/partnerships/`), outside the app.
 - Hosting: static. The public site is published by hand to GitHub Pages (separate repository
   `lrcarey222/aib-explorer`) from main; a Netlify config with a strict CSP (`connect-src 'self'`,
-  `form-action 'none'`) is also in the repo. **There is no backend anywhere.**
+  `form-action 'none'`) is also in the repo. **The site has no backend of its own**; in live mode review answers are
+  sent to an external intake (round 1: a Firebase Realtime Database with add-only rules, QC_FIREBASE.md;
+  fallback: a Power Automate flow, QC_POWER_AUTOMATE.md).
 - Design system: tokens in `src/styles/globals.css` (`.panel`, `.card`, `.btn*`, `.field`, `.tag`,
   `.disclosure`, `.data-table`, `.eyebrow`, `.label`); React primitives in `src/components/ui.tsx`
   (`PageHead`, `Select`, `Segmented`, `Notice`, `Tag`, `Disclosure`, `StatTile`, ...). There is no
@@ -334,9 +336,11 @@ fields. They are never merged into one confidence score.
 `/review` (lazy route, own layout, not in the top navigation; the Explorer is unchanged for ordinary
 visitors).
 
-1. **Start** — campaign intro (what the exercise is, ~10-15 minutes per case, nothing is published,
+1. **Start** — campaign intro (what the exercise is, ~10-15 minutes per case (superseded 2026-12-07: no time
+   per case is shown; owner decision, unlimited time per case), nothing is published,
    how submissions travel). Storage mode is shown plainly (Demo: stays in this browser / Packet: you
-   download and send a file / Live: sent to NEIS's endpoint).
+   download and send a file / Live: sent to private RMI storage only NEIS can open; the endpoint is never
+   shown, and unconfirmed sends can be sent again with the same ids).
 2. **Profile** — the short profile of 4.3. Self-ratings per tag. "Anonymous" toggle.
 3. **Assignments** — `assign.ts` produces a deterministic list from the profile, the campaign and the
    reviewer's seed: 2-4 in-expertise cases (match = sector tag AND (country tag OR stage tag) with
@@ -458,13 +462,18 @@ reviews a case is labelled "too few reviews to summarise". No kappa or significa
   `**/review_submissions/` are git-ignored; demo fixtures are synthetic and labelled so.
 - **No credentials in the frontend.** The optional live endpoint is a public, write-only URL configured
   at build time (`VITE_REVIEW_ENDPOINT`); the receiving service must do its own validation, rate
-  limiting and storage access control. The CSP must be widened explicitly for it.
+  limiting and storage access control. The CSP must be widened explicitly for it where the host sets one.
+  Round 1 (owner decision 2026-12-07): a Firebase Realtime Database (`docs/QC_FIREBASE.md`) whose URL is not
+  secret: its rules, generated from the campaign config, allow adding a well-formed submission to an open campaign
+  and nothing else. The fallback is a Power Automate flow (`docs/QC_POWER_AUTOMATE.md`), whose signed trigger URL is
+  post-only and kept out of git by a test.
 - The `/review` URL is not a secret and is not treated as one: the public pages contain only public
   Explorer outputs and question text. Private data exist only in the reviewer's browser, in packets they
   send, and in NEIS's backend.
 - Reviewer identity: a random `reviewer_id`; the name is optional; exports pseudonymise by default.
 - Admin dashboard processes files locally; it never transmits them.
-- Deployment options and trade-offs: `docs/QC_DEPLOYMENT.md`. No external service is chosen in code.
+- Deployment options and trade-offs: `docs/QC_DEPLOYMENT.md`. No external service is hard-wired in code (the
+  endpoint is a build variable).
 
 ---
 
@@ -598,8 +607,9 @@ AIB node classes, the strategic compact view and the partnerships view; `ReviewT
     report.
 11. **Audits** exist for posture cells only; AIB-node, compact and partnership cases have none.
 12. **Hosting.** The CSP in `dashboard/netlify.toml` applies on Netlify only; the GitHub Pages copy sets
-    no headers and `index.html` has no CSP meta tag (see QC_DEPLOYMENT.md). No backend is configured;
-    the default sink is `local`.
+    no headers and `index.html` has no CSP meta tag (see QC_DEPLOYMENT.md). No endpoint is configured in the
+    repository and the default sink is `local`; round 1 builds the Pages copy with the `http` sink and the Firebase
+    intake (owner decision 2026-12-07, QC_FIREBASE.md), its database URL set only at build time.
 13. **Reviewer-facing wording** still contains a few upstream labels that break the house vocabulary
     ("optimized", bare "HHI" on AIB node facts); they are listed in `KNOWN_WORDING` in
     `views/CaseReviewView.real.test.tsx` so that a new one, or a fix, fails the test.

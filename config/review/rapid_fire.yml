@@ -7,6 +7,8 @@
 #   - a statement concerns the subject of any review case in config/review/review_cases.yml, in any scenario
 #     (blind-first: the cases must stay unanswered). A compact or chain statement collides with a case on any product
 #     in it, a product statement with a case on the compact that holds it, a pair in either order;
+#   - a country statement is a Secure call at a stage where a country case is Secure (blind-first by analogy: rapid fire
+#     comes before the cases, and Secure is rare enough that one example at a stage hints at every Secure case there);
 #   - a statement is longer than 140 characters, uses a model word (prize, percentile, posture, fence, node, score,
 #     threshold, "Catch Up", "Low intervention" ...), a banned word (content/vocabulary.ts AVOID_RE) or a bare
 #     acronym (write "electric vehicles", "the United States"), or its product does not match its kind.
@@ -89,12 +91,11 @@ statements:
     assertion: {kind: posture_cell, key: {iso3: CAN, tech: Gas, stage: Components}, field: choice, equals: preserve}
     why_selected: "Knife-edge (fragile): its standing among producers (0.77) sits just above the 0.75 top-quarter line. Replaces India polysilicon refining, which the polysilicon review case covers (Solar Refining is the polysilicon product)."
 
-  - id: RF_008
-    text: "Germany must treat its gas supply as an acute vulnerability to protect, not leave it to the market."
-    product: country
-    polarity: action
-    assertion: {kind: posture_cell, key: {iso3: DEU, tech: Gas, stage: Extraction}, field: choice, equals: secure}
-    why_selected: "One of the rare Secure calls (under 3% of supply-chain calls), on a fossil fuel: a risk to the whole energy system."
+  # RF_008 (Germany's gas supply is Secure, a risk to the whole energy system) was retired on 2026-12-07 when rapid
+  # fire moved ahead of the cases: it is the same stage and the same Secure route as CASE_010 (Belgium's crude oil),
+  # so a reviewer who rated it first had been told that case's answer. The build now refuses a Secure statement at a
+  # stage where a country case is Secure (qc/rapidFire.ts secureAnalogues): extraction (CASE_010) and refining
+  # (CASE_002, 004, 009). A Secure statement can come back at another stage. The id is not reused.
 
   - id: RF_009
     text: "The United Kingdom has a credible base to build up electric-vehicle and charger making, and should do so."

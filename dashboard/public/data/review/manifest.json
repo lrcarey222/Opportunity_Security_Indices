@@ -2,7 +2,7 @@
   "schema": "aib-review-manifest",
   "schema_version": 1,
   "built_at": "2026-12-07T00:00:00Z",
-  "app_commit": "15d17aaa",
+  "app_commit": "a889209e",
   "data_release": {
     "id": "rel-966a771163d2",
     "stamps": {
@@ -135,33 +135,33 @@
   "files": [
     {
       "file": "cases.aib_qc_2027_round1.json",
-      "sha256": "24621f5d72bd12f9634585635916d726fcf9b487fd4c18130c9118abf26b99c2",
-      "bytes": 604231
+      "sha256": "dd445bbbf88c14c3cf83391e3a6f88eaa639c58d1a15ed6a9cc73c3ae1bc7137",
+      "bytes": 604215
     },
     {
       "file": "fixtures/demo_submissions.json",
-      "sha256": "2d1d37dd2576e96263d324e9eb80f53bfdc82b989a2fdefb8a0e93e200589cef",
-      "bytes": 160519
+      "sha256": "265d8277b78c59a976aad5648b8ecfd8d0a22e44a9450284ece4adfcdab632c1",
+      "bytes": 159030
     },
     {
       "file": "framework_scenarios.json",
-      "sha256": "7a9782541e7338bd15f5850d723ebe568a960983e615e97e8b8dd41822e5be90",
+      "sha256": "928ea593d98086026141744a8e086ba94d208eafc0521e2a83ff6f9787a446c6",
       "bytes": 26315
     },
     {
       "file": "method_cards.json",
-      "sha256": "9e0d9e5d051a5f9093fb9d0e4329363cbd4de6586b94a591fc7fcbb8bc875703",
-      "bytes": 44260
+      "sha256": "9a152c9622c156f6cc7877abcb12912c6b0787e9ca75e7eace3b94caa1c16205",
+      "bytes": 44879
     },
     {
       "file": "qc_summary.json",
-      "sha256": "cd1acaeefc5a60593f0eb28edd5bc649501e30b91ee28fb85d36762f07724843",
+      "sha256": "7fe5fa7fefb7764c34064d24db504d25d5a8ab10683ca670e36bfae3f09b4e48",
       "bytes": 34265
     },
     {
       "file": "rapid_fire.json",
-      "sha256": "2225d458354468b543c461c6cc687951d0d68546cd6db2df4a35f3b89f3e6d23",
-      "bytes": 34445
+      "sha256": "fe2d7eace27cf65a42fe5f32dd7ca2b6092103e8a456f15bb234048420147ee3",
+      "bytes": 33236
     },
     {
       "file": "robustness.json",

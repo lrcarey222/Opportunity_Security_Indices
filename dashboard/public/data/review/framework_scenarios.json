@@ -456,7 +456,7 @@
         },
         {
           "value": "all_allies",
-          "label": "Every economy in the 59-economy allied demand scope that trades in the chain."
+          "label": "Every economy in the 64-economy allied demand scope that trades in the chain."
         },
         {
           "value": "agreements",

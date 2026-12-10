@@ -1,13 +1,15 @@
 // The review start page and layout (/review, review/views/ReviewHome.tsx, review/ReviewLayout.tsx): the page head
-// "Expert review" with the reviewer's own links first and the optional deeper work demoted (no admin link), the
-// journey indicator (profile, calibration, cases), "Help us break the AIB Explorer" with its three paragraphs, the
-// time of the reviewer's assignment, ONE primary action whose target follows the journey (profile -> calibration
-// -> the next open case, an unfinished one first -> the summary once every assigned case is in), "Want to go
-// deeper?" only after the assigned cases, the storage mode said plainly, the screens for a build without review
-// data and for a failed load, no top-level tab for /review, the document title, one h1, and no bare acronyms or
-// banned words. Plus the layout's pure journey helpers.
+// "Expert review" with the reviewer's own links first (Overview, Your profile, Rapid fire, Your cases) and the
+// optional deeper work demoted (no admin link), the journey indicator (profile, rapid fire, calibration, cases),
+// "Help us break the AIB Explorer" with its three paragraphs, the reviewer's cases with no time estimate (owner
+// decision 2026-12-07: unlimited time per case), ONE primary action whose target follows the journey (profile ->
+// rapid fire, resumed when under way, with a quiet "Skip to your cases" (owner decision 2026-12-07: rapid fire
+// comes first) -> calibration -> the next open case, an unfinished one first -> the summary once every assigned
+// case is in), "Want to go deeper?" only after the assigned cases, the storage mode said plainly, the screens for a
+// build without review data and for a failed load, no top-level tab for /review, the document title, one h1, and no
+// bare acronyms or banned words. Plus the layout's pure journey helpers.
 
-import { afterAll, afterEach, beforeAll, describe, expect, it } from 'vitest';
+import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { createMemoryRouter, RouterProvider } from 'react-router';
 import { routes } from '../../routes.tsx';
@@ -18,11 +20,12 @@ import { placeOf, tabOf } from '../../shell/modules.ts';
 import { pageTitle } from '../../shell/title.ts';
 import { newSubmission } from '../context.ts';
 import { ReviewStore, setReviewStoreForTests } from '../data/store.ts';
-import type { CaseReviewPayload, ReviewerProfile } from '../model.ts';
-import { draftStatus, estimateMinutes, primaryAction, REVIEW_DEEPER_LINKS, REVIEW_LINKS, safeReturnPath, withQuery } from '../ReviewLayout.tsx';
-import type { ReviewStorage } from '../storage.ts';
-import { HOME_LEAD, SINK_MODE_TEXT } from './ReviewHome.tsx';
-import { CAMPAIGN_ID, CASES, installDomStubs, koreaBatteriesProfile, manifest, RELEASE, resetReviewFixture, useReviewFixture } from './__fixtures__/reviewFixture.ts';
+import type { CaseReviewPayload, RapidFirePayload, ReviewerProfile } from '../model.ts';
+import { casesAction, draftStatus, primaryAction, rapidFireStatus, REVIEW_DEEPER_LINKS, REVIEW_LINKS, safeReturnPath, SKIP_LABEL, withQuery } from '../ReviewLayout.tsx';
+import { getSink, HTTP_TEXT, pendingSubmissionIds } from '../sink.ts';
+import { rapidFireDraftSlot, type ReviewStorage } from '../storage.ts';
+import { casesLine, downloadableSubmissions, HOME_LEAD, HOME_PLAN, PENDING_TEXT, SINK_MODE_TEXT } from './ReviewHome.tsx';
+import { CAMPAIGN_ID, CASES, installDomStubs, koreaBatteriesProfile, manifest, RELEASE, resetReviewFixture, SHA, useReviewFixture } from './__fixtures__/reviewFixture.ts';
 
 let restore: () => void = () => undefined;
 beforeAll(() => {
@@ -61,6 +64,21 @@ function submitReview(storage: ReviewStorage, p: ReviewerProfile, caseId: string
   storage.saveSubmission(newSubmission('case_review', payload, { profile: p, campaign_id: CAMPAIGN_ID, release: { data_release: RELEASE, app_commit: 'test' }, now: '2026-11-20T00:02:00Z', uuid: () => `home-${++n}` }));
 }
 
+/** A sent rapid-fire round by `p`, stored in this browser. */
+function submitRapid(storage: ReviewStorage, p: ReviewerProfile) {
+  const payload: RapidFirePayload = {
+    set_sha256: SHA(7),
+    order: ['RF_001'],
+    entries: [{ statement_id: 'RF_001', statement_sha256: SHA(8), answer: 'agree', position: 1, response_ms: 900, comment: null }],
+    completed: true,
+    open_cases_at_start: 3,
+  };
+  storage.saveSubmission(newSubmission('rapid_fire', payload, { profile: p, campaign_id: CAMPAIGN_ID, release: { data_release: RELEASE, app_commit: 'test' }, now: '2026-11-20T00:00:30Z', uuid: () => `rapid-${++n}` }));
+}
+
+/** No time per case anywhere (owner decision 2026-12-07); the rapid-fire round may say "about 5 minutes". */
+const noCaseMinutes = (text: string) => expect(text).not.toMatch(/minutes? (per case|left)|~\d+ minutes|\d+ minutes ·/);
+
 describe('/review', () => {
   it('without a profile: leads with "Help us break the AIB Explorer", one primary action to the profile, no deeper work yet', async () => {
     useReviewFixture();
@@ -72,15 +90,25 @@ describe('/review', () => {
     // the reviewer's own pages lead; the deeper work is a quieter second row; no admin link
     const nav = screen.getByRole('navigation', { name: 'Expert review pages' });
     expect(within(nav).getAllByRole('link').map((a) => a.textContent)).toEqual(REVIEW_LINKS.map((l) => l.label));
+    // rapid fire sits in the main journey, right after the profile (owner decision 2026-12-07)
+    expect(within(nav).getAllByRole('link').map((a) => [a.textContent, a.getAttribute('href')])).toEqual([
+      ['Overview', '/review'],
+      ['Your profile', '/review/profile'],
+      ['Rapid fire', '/review/rapid'],
+      ['Your cases', '/review/cases'],
+    ]);
     const optional = screen.getByRole('navigation', { name: 'Optional review pages' });
-    expect(within(optional).getAllByRole('link').map((a) => a.getAttribute('href'))).toEqual(['/review/methods', '/review/break', '/review/framework', '/review/rapid']);
+    expect(within(optional).getAllByRole('link').map((a) => a.getAttribute('href'))).toEqual(['/review/methods', '/review/break', '/review/framework']);
     expect(screen.queryByRole('link', { name: /admin/i })).toBeNull();
     // one primary action
-    expect(primary().textContent).toBe('Review your assigned cases');
+    expect(primary().textContent).toBe('Start the review');
     expect(primary().getAttribute('href')).toBe('/review/profile');
     expect(primary().getAttribute('data-state')).toBe('no_profile');
     expect(main().querySelectorAll('.btn-primary')).toHaveLength(1);
-    expect(screen.getByTestId('home-estimate').textContent).toMatch(/^~2 minutes for your profile, then about 6 to 8 minutes per case$/);
+    expect(screen.queryByTestId('home-skip-rapid')).toBeNull();
+    expect(screen.getByTestId('home-cases-line').textContent).toBe(HOME_PLAN);
+    noCaseMinutes(main().textContent ?? '');
+    expect(screen.getByTestId('review-progress').textContent).toContain('2. Rapid fire: about 5 minutes');
     expect(screen.queryByRole('heading', { name: 'Want to go deeper?' })).toBeNull();
     // lower down: the storage mode, the campaign, the release
     expect(screen.getByText(SINK_MODE_TEXT.local.title)).toBeTruthy();
@@ -99,21 +127,58 @@ describe('/review', () => {
     expect(document.body.textContent).not.toMatch(AVOID_RE);
   });
 
-  it('with a profile, before the calibration: the action goes through the calibration to the first case; the time comes from the assignment', async () => {
+  it('with a profile: rapid fire comes first, with a quiet skip to the cases; the cases carry no time estimate', async () => {
     const { storage } = useReviewFixture();
     storage.saveProfile(koreaBatteriesProfile());
     renderAt('/review');
     await lead();
     expect(screen.getByTestId('home-lead').textContent).toContain(HOME_LEAD.selected);
-    expect(primary().getAttribute('data-state')).toBe('calibration');
-    expect(primary().getAttribute('href')).toBe(`/review/start?next=${encodeURIComponent('/review/case/CASE_001')}`);
-    // CASE_001 has the decision-use questions (8 minutes), CASE_002 and CASE_003 6 each: 20
-    expect(screen.getByTestId('home-estimate').textContent).toBe('~20 minutes · 3 cases');
-    expect(screen.getByTestId('review-progress').textContent).toContain('2. Before you start: one minute');
+    expect(primary().getAttribute('data-state')).toBe('rapid');
+    expect(primary().textContent).toBe('Start with rapid fire');
+    expect(primary().getAttribute('href')).toBe('/review/rapid');
+    expect(screen.getByTestId('home-resume').textContent).toContain('Then your 3 cases.');
+    // never a gate: the skip goes the way the cases would (through the calibration to the first case)
+    const skip = screen.getByTestId('home-skip-rapid');
+    expect(skip.textContent).toBe(SKIP_LABEL);
+    expect(skip.getAttribute('href')).toBe(`/review/start?next=${encodeURIComponent('/review/case/CASE_001')}`);
+    expect(main().querySelectorAll('.btn-primary')).toHaveLength(1);
+    expect(screen.getByTestId('home-cases-line').textContent).toBe('3 cases. Take as long as you need.');
+    noCaseMinutes(main().textContent ?? '');
+    const progress = screen.getByTestId('review-progress').textContent ?? '';
+    expect(progress).toContain('2. Rapid fire: about 5 minutes');
+    expect(progress).toContain('3. Before you start: one minute');
+    expect(progress).toContain('4. Your cases: 0 of 3 submitted');
     expect(screen.queryByRole('heading', { name: 'Want to go deeper?' })).toBeNull();
+    expect(bareAcronyms(main())).toEqual([]);
+    expect(document.body.textContent).not.toMatch(AVOID_RE);
   });
 
-  it('in progress: resumes the unfinished case (a v2 draft), says so, and a v1 draft still counts as started', async () => {
+  it('a rapid-fire round under way is resumed; once sent, the action goes through the calibration to the first case', async () => {
+    const { storage } = useReviewFixture();
+    const p = koreaBatteriesProfile();
+    storage.saveProfile(p);
+    storage.saveDraft(...rapidFireDraftSlot(CAMPAIGN_ID, p.reviewer_id), { version: 1, set_sha256: SHA(7), order: ['RF_001', 'RF_002'], index: 1, phase: 'answering', answers: { RF_001: 'agree' } });
+    renderAt('/review');
+    await lead();
+    expect(primary().getAttribute('data-state')).toBe('rapid_resume');
+    expect(primary().textContent).toBe('Resume rapid fire');
+    expect(primary().getAttribute('href')).toBe('/review/rapid');
+    expect(screen.getByTestId('home-resume').textContent).toContain('unfinished rapid-fire round');
+    expect(screen.getByTestId('review-progress').textContent).toContain('2. Rapid fire: in progress');
+    expect(screen.getByTestId('home-skip-rapid')).toBeTruthy();
+    cleanup();
+    storage.deleteDraft(...rapidFireDraftSlot(CAMPAIGN_ID, p.reviewer_id));
+    submitRapid(storage, p);
+    renderAt('/review');
+    await lead();
+    expect(primary().getAttribute('data-state')).toBe('calibration');
+    expect(primary().textContent).toBe('Review your assigned cases');
+    expect(primary().getAttribute('href')).toBe(`/review/start?next=${encodeURIComponent('/review/case/CASE_001')}`);
+    expect(screen.queryByTestId('home-skip-rapid')).toBeNull();
+    expect(screen.getByTestId('review-progress').textContent).toContain('2. Rapid fire: sent');
+  });
+
+  it('in progress: resumes the unfinished case (a v2 draft), says so, and a v1 draft still counts as started; a reviewer already on the cases is not sent back to rapid fire', async () => {
     const { storage } = useReviewFixture();
     storage.saveProfile(koreaBatteriesProfile());
     storage.markCalibrationSeen('2026-11-20T00:00:00Z', CAMPAIGN_ID);
@@ -125,7 +190,8 @@ describe('/review', () => {
     expect(primary().getAttribute('href')).toBe('/review/case/CASE_002');
     expect(screen.getByTestId('home-resume').textContent).toContain('You have an unfinished case: KOR: Batteries refining');
     expect(screen.getByTestId('review-progress').textContent).toContain('0 of 3 submitted');
-    expect(screen.getByTestId('review-progress').textContent).toContain('2. Before you start: read');
+    expect(screen.getByTestId('review-progress').textContent).toContain('3. Before you start: read');
+    expect(screen.queryByTestId('home-skip-rapid')).toBeNull();
     expect((screen.getByRole('button', { name: /Download your answers \(0\)/ }) as HTMLButtonElement).disabled).toBe(true);
     // the cases page shows both drafts as started
     cleanup();
@@ -137,7 +203,7 @@ describe('/review', () => {
     expect(bareAcronyms(main())).toEqual([]);
   });
 
-  it('some submitted: the next open case, and the time left', async () => {
+  it('some submitted: the next open case, and how many are in (no time left)', async () => {
     const { storage } = useReviewFixture();
     const p = koreaBatteriesProfile();
     storage.saveProfile(p);
@@ -147,7 +213,8 @@ describe('/review', () => {
     await lead();
     expect(primary().getAttribute('data-state')).toBe('next');
     expect(primary().getAttribute('href')).toBe('/review/case/CASE_002');
-    expect(screen.getByTestId('home-estimate').textContent).toBe('~10 minutes left · 1 of 3 cases submitted');
+    expect(screen.getByTestId('home-cases-line').textContent).toBe('1 of 3 cases submitted. Take as long as you need.');
+    noCaseMinutes(main().textContent ?? '');
     expect(screen.getByRole('link', { name: 'Your summary so far' }).getAttribute('href')).toBe('/review/summary');
   });
 
@@ -161,14 +228,13 @@ describe('/review', () => {
     expect(primary().getAttribute('data-state')).toBe('all_done');
     expect(primary().textContent).toBe('See your summary');
     expect(primary().getAttribute('href')).toBe('/review/summary');
-    expect(screen.getByTestId('home-estimate').textContent).toBe('3 of 3 cases submitted');
+    expect(screen.getByTestId('home-cases-line').textContent).toBe('3 of 3 cases submitted.');
     const deeper = screen.getByTestId('home-deeper');
     expect(within(deeper).getByRole('heading', { level: 2, name: 'Want to go deeper?' })).toBeTruthy();
     expect(within(deeper).getAllByRole('link').map((a) => [a.textContent, a.getAttribute('href')])).toEqual([
       ['Challenge the methodology', '/review/methods'],
       ['Find a case we got wrong', '/review/break'],
       ['Review the framework', '/review/framework'],
-      ['Rapid fire', '/review/rapid'],
     ]);
     expect((screen.getByRole('button', { name: /Download your answers \(3\)/ }) as HTMLButtonElement).disabled).toBe(false);
     expect(main().querySelectorAll('.btn-primary')).toHaveLength(1);
@@ -185,7 +251,8 @@ describe('/review', () => {
     storage.saveProfile(koreaBatteriesProfile());
     renderAt(`/review?campaign=${CAMPAIGN_ID}`);
     await lead();
-    expect(primary().getAttribute('href')).toBe(`/review/start?campaign=${CAMPAIGN_ID}&next=${encodeURIComponent(`/review/case/CASE_001?campaign=${CAMPAIGN_ID}`)}`);
+    expect(primary().getAttribute('href')).toBe(`/review/rapid?campaign=${CAMPAIGN_ID}`);
+    expect(screen.getByTestId('home-skip-rapid').getAttribute('href')).toBe(`/review/start?campaign=${CAMPAIGN_ID}&next=${encodeURIComponent(`/review/case/CASE_001?campaign=${CAMPAIGN_ID}`)}`);
   });
 
   it('a build without review data says so with the command that builds it; a failed load offers Retry', async () => {
@@ -212,6 +279,97 @@ describe('/review', () => {
     expect(await screen.findByText(/The review cases could not be loaded/, {}, T)).toBeTruthy();
   });
 
+  it('live mode: says where answers go without naming the endpoint, lists unconfirmed sends and re-sends them with the same ids', async () => {
+    const endpoint = 'https://flow.example.test/invoke?api-version=1&sig=not-a-real-signature-0123456789';
+    vi.stubEnv('VITE_REVIEW_SINK', 'http');
+    vi.stubEnv('VITE_REVIEW_ENDPOINT', endpoint);
+    let online = false;
+    const fetcher = vi.fn(async (_u: string, _i: RequestInit) => {
+      if (!online) throw new TypeError('Failed to fetch');
+      return { ok: true, status: 202 };
+    });
+    vi.stubGlobal('fetch', fetcher);
+    try {
+      const { storage } = useReviewFixture();
+      const p = koreaBatteriesProfile();
+      storage.saveProfile(p);
+      submitReview(storage, p, 'CASE_001');
+      const [sub] = storage.listSubmissions();
+      const r = await getSink(import.meta.env, storage).submit(sub);
+      expect(r).toMatchObject({ ok: false, message: HTTP_TEXT.failed });
+      expect(pendingSubmissionIds(storage)).toEqual([sub.submission_id]);
+
+      renderAt('/review');
+      await lead();
+      expect(screen.getByText(SINK_MODE_TEXT.http.title)).toBeTruthy();
+      expect(main().textContent).toContain('private RMI storage that only the NEIS team can open');
+      const notice = screen.getByTestId('home-pending');
+      expect(notice.textContent).toContain(PENDING_TEXT.title(1));
+      // never the endpoint, its host or the service behind it
+      expect(document.body.textContent).not.toMatch(/https?:\/\/|sig=|flow\.example|logic\.azure|powerplatform|power automate|sharepoint/i);
+
+      online = true;
+      fireEvent.click(screen.getByTestId('home-resend'));
+      expect((await screen.findByTestId('home-resend-result', {}, T)).textContent).toBe('The answer was sent to NEIS.');
+      await waitFor(() => expect(screen.queryByTestId('home-resend')).toBeNull(), T);
+      expect(pendingSubmissionIds(storage)).toEqual([]);
+      const ids = fetcher.mock.calls.map(([, init]) => JSON.parse(init.body as string).submission_id);
+      expect(ids).toEqual([sub.submission_id, sub.submission_id]);
+      expect(storage.listSubmissions()).toHaveLength(1);
+    } finally {
+      vi.unstubAllGlobals();
+      vi.unstubAllEnvs();
+    }
+  });
+
+  it('live mode: a refused issue report from an Explorer page (no campaign) stays pending and is in the download', async () => {
+    vi.stubEnv('VITE_REVIEW_SINK', 'http');
+    vi.stubEnv('VITE_REVIEW_ENDPOINT', 'https://flow.example.test/invoke');
+    vi.stubGlobal('fetch', vi.fn(async () => ({ ok: false, status: 400 })));
+    try {
+      const { storage } = useReviewFixture();
+      const p = koreaBatteriesProfile();
+      storage.saveProfile(p);
+      submitReview(storage, p, 'CASE_001');
+      const issue = newSubmission('data_issue', { metric: null, what_is_wrong: 'x', corrected_value: null, citation: null, severity: 'minor' }, { profile: p, campaign_id: null, release: { data_release: RELEASE, app_commit: 'test' } });
+      expect((await getSink(import.meta.env, storage).submit(issue)).message).toBe(HTTP_TEXT.refused(400));
+      expect(pendingSubmissionIds(storage)).toEqual([issue.submission_id]);
+
+      renderAt('/review');
+      await lead();
+      expect(screen.getByTestId('home-pending').textContent).toContain(PENDING_TEXT.title(1));
+      // the campaign's case review and the campaign-less issue: both go in the file the notice tells them to send
+      expect(screen.getByTestId('home-download').textContent).toBe('Download your answers (2)');
+    } finally {
+      vi.unstubAllGlobals();
+      vi.unstubAllEnvs();
+    }
+  });
+
+  it('downloadableSubmissions adds the reviewer’s own pending sends once, never another reviewer’s', () => {
+    const p = koreaBatteriesProfile();
+    const other = koreaBatteriesProfile({ reviewer_id: 'rv-other' });
+    const mk = (profile: ReviewerProfile, campaign_id: string | null) =>
+      newSubmission('data_issue', { metric: null, what_is_wrong: 'x', corrected_value: null, citation: null, severity: 'minor' }, { profile, campaign_id, release: { data_release: RELEASE, app_commit: 'test' } });
+    const inCampaign = mk(p, CAMPAIGN_ID);
+    const noCampaign = mk(p, null);
+    const theirs = mk(other, null);
+    expect(downloadableSubmissions([inCampaign], [inCampaign, noCampaign, theirs, noCampaign], p.reviewer_id).map((s) => s.submission_id)).toEqual([
+      inCampaign.submission_id,
+      noCampaign.submission_id,
+    ]);
+    expect(downloadableSubmissions([inCampaign], [noCampaign], null)).toEqual([inCampaign]);
+  });
+
+  it('demo mode shows no pending notice', async () => {
+    const { storage } = useReviewFixture();
+    storage.saveProfile(koreaBatteriesProfile());
+    renderAt('/review');
+    await lead();
+    expect(screen.getByText(SINK_MODE_TEXT.local.title)).toBeTruthy();
+    expect(screen.queryByTestId('home-pending')).toBeNull();
+  });
+
   it('an unknown review path goes to /review', async () => {
     useReviewFixture();
     const router = renderAt('/review/nothing-here');
@@ -231,19 +389,50 @@ describe('journey helpers (ReviewLayout.tsx)', () => {
     ...o,
   });
 
-  it('primaryAction follows the journey', () => {
-    expect(primaryAction(ctx({ profile: null }))).toMatchObject({ state: 'no_profile', to: '/review/profile' });
-    expect(primaryAction(ctx({ nextCase: null }))).toMatchObject({ state: 'no_cases', to: '/review/cases' });
-    expect(primaryAction(ctx({ calibrationSeen: false }))).toMatchObject({ state: 'calibration', to: '/review/start?next=%2Freview%2Fcase%2FCASE_001', caseId: 'CASE_001' });
-    expect(primaryAction(ctx())).toMatchObject({ state: 'next', to: '/review/case/CASE_001' });
-    expect(primaryAction(ctx({ statusOf: () => 'in_progress' }))).toMatchObject({ state: 'resume', to: '/review/case/CASE_001' });
-    expect(primaryAction(ctx({ allAssignedDone: true, nextCase: null }))).toMatchObject({ state: 'all_done', to: '/review/summary', label: 'See your summary' });
+  it('primaryAction follows the journey once rapid fire is sent (or the reviewer has gone on to the cases)', () => {
+    const sent = { rapidFire: 'submitted' as const };
+    expect(primaryAction(ctx({ profile: null }))).toMatchObject({ state: 'no_profile', to: '/review/profile', label: 'Start the review' });
+    expect(primaryAction(ctx({ ...sent, nextCase: null }))).toMatchObject({ state: 'no_cases', to: '/review/cases' });
+    expect(primaryAction(ctx({ ...sent, calibrationSeen: false }))).toMatchObject({ state: 'calibration', to: '/review/start?next=%2Freview%2Fcase%2FCASE_001', caseId: 'CASE_001' });
+    expect(primaryAction(ctx(sent))).toMatchObject({ state: 'next', to: '/review/case/CASE_001' });
+    expect(primaryAction(ctx({ ...sent, statusOf: () => 'in_progress' }))).toMatchObject({ state: 'resume', to: '/review/case/CASE_001' });
+    expect(primaryAction(ctx({ ...sent, allAssignedDone: true, nextCase: null }))).toMatchObject({ state: 'all_done', to: '/review/summary', label: 'See your summary' });
+    // a reviewer who skipped rapid fire and started a case is not sent back to it
+    expect(primaryAction(ctx({ rapidFire: 'not_started', anyCaseStarted: true, statusOf: () => 'in_progress' }))).toMatchObject({ state: 'resume', to: '/review/case/CASE_001' });
+    expect(primaryAction(ctx({ rapidFire: 'in_progress', anyCaseStarted: true }))).toMatchObject({ state: 'next' });
+    // every assigned case in without a round: the summary (it offers the round)
+    expect(primaryAction(ctx({ rapidFire: 'not_started', allAssignedDone: true, nextCase: null }))).toMatchObject({ state: 'all_done' });
   });
 
-  it('estimateMinutes rounds to five minutes; withQuery keeps the campaign', () => {
-    expect(estimateMinutes([])).toBe(0);
-    expect(estimateMinutes([{ kind: 'posture_cell' }])).toBe(5);
-    expect(estimateMinutes([{ kind: 'partnership' }, { kind: 'compact', threat: true, decision_use: true }])).toBe(20);
+  it('primaryAction puts rapid fire first after the profile (owner decision 2026-12-07)', () => {
+    expect(primaryAction(ctx())).toMatchObject({ state: 'rapid', to: '/review/rapid', label: 'Start with rapid fire', caseId: null });
+    expect(primaryAction(ctx({ rapidFire: 'not_started', calibrationSeen: false }))).toMatchObject({ state: 'rapid' });
+    expect(primaryAction(ctx({ rapidFire: 'not_started', nextCase: null }))).toMatchObject({ state: 'rapid' });
+    expect(primaryAction(ctx({ rapidFire: 'in_progress' }))).toMatchObject({ state: 'rapid_resume', to: '/review/rapid', label: 'Resume rapid fire' });
+    expect(primaryAction(ctx({ rapidFire: 'not_started', carry: '?campaign=c' }))).toMatchObject({ to: '/review/rapid?campaign=c' });
+    // the skip (and rapid fire's way on) is casesAction: the cases whatever the round
+    expect(casesAction(ctx({ calibrationSeen: false }))).toMatchObject({ state: 'calibration', to: '/review/start?next=%2Freview%2Fcase%2FCASE_001' });
+    expect(casesAction(ctx())).toMatchObject({ state: 'next', to: '/review/case/CASE_001' });
+    expect(casesAction(ctx({ allAssignedDone: true, nextCase: null }))).toMatchObject({ state: 'all_done', to: '/review/summary' });
+    expect(casesAction(ctx({ nextCase: null }))).toMatchObject({ state: 'no_cases', to: '/review/cases' });
+  });
+
+  it('rapidFireStatus: sent, under way (an unsent round with an answer), or not started', () => {
+    expect(rapidFireStatus([], null)).toBe('not_started');
+    expect(rapidFireStatus([], { version: 1, phase: 'answering', answers: {} })).toBe('not_started');
+    expect(rapidFireStatus([], { version: 1, phase: 'answering', answers: { RF_001: 'agree' } })).toBe('in_progress');
+    expect(rapidFireStatus([], { version: 1, phase: 'review', revealed: true, answers: { RF_001: 'skip' } })).toBe('in_progress');
+    expect(rapidFireStatus([], { version: 1, phase: 'submitted', answers: { RF_001: 'agree' } })).toBe('not_started');
+    expect(rapidFireStatus([{ kind: 'case_review' }], 'junk')).toBe('not_started');
+    expect(rapidFireStatus([{ kind: 'rapid_fire' }], null)).toBe('submitted');
+  });
+
+  it('casesLine gives the cases and no time; withQuery keeps the campaign', () => {
+    const done = (ids: string[]) => (id: string) => ids.includes(id);
+    expect(casesLine(CASES.slice(0, 1), done([]))).toBe('1 case. Take as long as you need.');
+    expect(casesLine(CASES.slice(0, 3), done([]))).toBe('3 cases. Take as long as you need.');
+    expect(casesLine(CASES.slice(0, 3), done([CASES[0].case_id]))).toBe('1 of 3 cases submitted. Take as long as you need.');
+    expect(casesLine(CASES.slice(0, 2), done(CASES.slice(0, 2).map((c) => c.case_id)))).toBe('2 of 2 cases submitted.');
     expect(withQuery('/review/start', '?campaign=a b', { next: '/review/case/X?campaign=a' })).toBe('/review/start?campaign=a+b&next=%2Freview%2Fcase%2FX%3Fcampaign%3Da');
     expect(withQuery('/review', '')).toBe('/review');
   });
@@ -263,7 +452,8 @@ describe('journey helpers (ReviewLayout.tsx)', () => {
     expect(draftStatus({ version: 1, step: 'blind', blind: { choice: null, factors: [] } })).toBe('in_progress');
   });
 
-  it('the deeper links carry the names the home page uses', () => {
-    expect(REVIEW_DEEPER_LINKS.map((l) => l.label)).toEqual(['Challenge the methodology', 'Find a case we got wrong', 'Review the framework', 'Rapid fire']);
+  it('the deeper links carry the names the home page uses; rapid fire is in the main nav, right after the profile', () => {
+    expect(REVIEW_DEEPER_LINKS.map((l) => l.label)).toEqual(['Challenge the methodology', 'Find a case we got wrong', 'Review the framework']);
+    expect(REVIEW_LINKS.map((l) => l.label)).toEqual(['Overview', 'Your profile', 'Rapid fire', 'Your cases']);
   });
 });

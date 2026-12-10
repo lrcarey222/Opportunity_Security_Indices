@@ -1,0 +1,44 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "review": {
+      "$campaign": {
+        "$kind": {
+          "$id": {
+            ".write": false,
+            ".validate": "newData.hasChildren(['body', 'received_at']) && newData.getPriority() === null",
+            "body": {
+              ".validate": "newData.isString() && newData.val().length <= 262144 && newData.val().beginsWith('{')"
+            },
+            "received_at": {
+              ".validate": "newData.isNumber() && newData.val() === now"
+            },
+            "$other": {
+              ".validate": false
+            }
+          }
+        }
+      }
+    },
+    "review_test": {
+      "$campaign": {
+        "$kind": {
+          "$id": {
+            ".write": "$id.matches(/^SUB-TEST-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/) && $kind.matches(/^(case_review|method_feedback|framework_answer|decision_use|threat_review|data_issue|break_model|rapid_fire)$/) && (($campaign === 'aib_qc_2027_round1' && newData.child('body').val().contains('\"campaign_id\":\"aib_qc_2027_round1\"'))) && newData.child('body').val().contains('\"schema\":\"aib-review-submission\"') && newData.child('body').val().contains('\"submission_id\":\"' + $id + '\"') && newData.child('body').val().contains('\"kind\":\"' + $kind + '\"') && (!data.exists() || data.child('body').val() === newData.child('body').val())",
+            ".validate": "newData.hasChildren(['body', 'received_at']) && newData.getPriority() === null",
+            "body": {
+              ".validate": "newData.isString() && newData.val().length <= 262144 && newData.val().beginsWith('{')"
+            },
+            "received_at": {
+              ".validate": "newData.isNumber() && newData.val() === now"
+            },
+            "$other": {
+              ".validate": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

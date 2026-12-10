@@ -120,7 +120,7 @@ describe('/review/summary', () => {
     expect(screen.getByRole('link', { name: 'See your cases' }).getAttribute('href')).toBe('/review/cases');
   });
 
-  it('says how many rapid-fire statements the reviewer rated, and offers the round again', async () => {
+  it('says how many rapid-fire statements the reviewer rated, and no longer offers the round once it is done', async () => {
     const { storage } = useReviewFixture();
     const me = koreaBatteriesProfile();
     storage.saveProfile(me);
@@ -137,7 +137,9 @@ describe('/review/summary', () => {
     renderAt('/review/summary');
     await screen.findByRole('heading', { level: 2, name: 'Your summary' }, T);
     expect(screen.getByTestId('summary-rapid').textContent).toBe('In the rapid-fire round you rated 2 statements and skipped 1.');
-    expect(screen.getByRole('link', { name: 'Do the rapid-fire round again' }).getAttribute('href')).toBe('/review/rapid');
+    // rapid fire is in the main journey (owner decision 2026-12-07): the summary links to it only when it is not done
+    expect(screen.queryByTestId('summary-rapid-link')).toBeNull();
+    expect(within(screen.getByTestId('summary-actions')).queryByRole('link', { name: /rapid-fire/ })).toBeNull();
     expect(bareAcronyms(main())).toEqual([]);
     expect(document.body.textContent).not.toMatch(AVOID_RE);
   });

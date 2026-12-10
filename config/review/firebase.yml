@@ -1,0 +1,16 @@
+# The Firebase Realtime Database intake for reviewer submissions (docs/QC_FIREBASE.md). Together with the campaigns in
+# config/review/campaigns/*.yml (status, opens, closes) this file generates the database's security rules:
+#
+#   cd dashboard && node scripts/review/build-firebase-rules.mjs
+#
+# which writes docs/review_intake/database.rules.json. Paste that file into the Firebase console (Realtime Database ->
+# Rules -> Publish) after any change here or to a campaign's status or dates. A test fails while the committed rules
+# are stale. The database URL is NOT kept here: it goes in dashboard/.env.production.local (VITE_REVIEW_ENDPOINT).
+
+# Accept "Report a problem" submissions made outside a campaign (they carry no campaign). Off: the reviewer is told
+# the send failed and can download the report instead. On: they are filed under review/_none/<kind>/.
+accept_no_campaign: false
+# The kinds accepted with no campaign, when accept_no_campaign is on.
+no_campaign_kinds: [data_issue, break_model]
+# The largest submission accepted, in characters of its JSON text. The largest demo submission is far smaller.
+max_body_chars: 262144
