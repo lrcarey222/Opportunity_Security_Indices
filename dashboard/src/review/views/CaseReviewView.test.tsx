@@ -150,7 +150,10 @@ describe('blind first, for every product', () => {
     await ready('step-verdict');
     expect(screen.getByTestId('prior').textContent).toMatch(/They differ/);
     expect(screen.getByTestId('prior').textContent).toMatch(/Overlap 67%/);
-    radio(/^3\. Different initial conclusion, but the Explorer persuaded me/);
+    // the blind answer differed, so the "same conclusion" statements are not offered
+    const statements = screen.getByRole('group', { name: /which best describes your view/ });
+    expect(within(statements).queryByRole('radio', { name: /Same conclusion/ })).toBeNull();
+    radio(/^1\. Different initial conclusion, but the Explorer persuaded me/);
     radio('Supported');
     radio('Yes, it changed my view');
     click('Continue');
@@ -493,7 +496,7 @@ describe('notes', () => {
     await lock();
     click('Give your verdict');
     await ready('step-verdict');
-    radio(/^7\. I disagree with how the evidence is interpreted or weighted/);
+    radio(/^\d+\. I disagree with how the evidence is interpreted or weighted/);
     radio('Not supported');
     radio('No');
     fireEvent.change(screen.getByLabelText(/Describe it in a sentence or two/), { target: { value: 'Competition, not complementarity.' } });

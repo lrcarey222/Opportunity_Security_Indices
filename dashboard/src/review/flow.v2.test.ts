@@ -32,8 +32,10 @@ import {
   restoreFlowStateV2,
   stageJaccard,
   stepsForV2,
+  allowedVerdictCodes,
   toSubmissionPayloadV2,
   verdictCodeConsistency,
+  verdictErrorsV2,
   type CaseFlowState,
   type CaseFlowStateV2,
   type FlowAction,
@@ -224,7 +226,9 @@ describe('verdict, red team and product steps', () => {
 
   it('every verdict code maps to its legacy verdict', () => {
     for (const code of REVIEW_VERDICT_CODES) {
-      const s = run(revealed('partner'), { type: 'next' }, { type: 'set_verdict_code', code }, { type: 'set_reveal', patch: { validity: 'partly', persuasion: 'somewhat', issue_text: 'x', issue_type: 'context' } });
+      // a blind answer the statement fits: "same conclusion" needs a match with SNAP's preserve, the rest a difference
+      const blind = code === 'same_same' || code === 'same_different_reasons' ? 'preserve' : 'partner';
+      const s = run(revealed(blind), { type: 'next' }, { type: 'set_verdict_code', code }, { type: 'set_reveal', patch: { validity: 'partly', persuasion: 'somewhat', issue_text: 'x', issue_type: 'context' } });
       const d = run(s, { type: 'next' }, { type: 'next' }, { type: 'next', at: T2 });
       expect(d.step, code).toBe('done');
       expect(toSubmissionPayloadV2(d, PAYCASE).reveal.verdict).toBe(REVIEW_VERDICT_LEGACY[code]);
@@ -279,6 +283,17 @@ describe('verdict, red team and product steps', () => {
     expect(verdictCodeConsistency('same_same', true)).toBe('inconsistent');
     expect(verdictCodeConsistency('wrong_rule', true)).toBe('consistent');
     expect(verdictCodeConsistency('persuaded', null)).toBe('unknown');
+    // enforced: only fitting statements are offered, and a contradicting one is refused
+    expect(allowedVerdictCodes(true)).not.toContain('same_same');
+    expect(allowedVerdictCodes(true)).not.toContain('same_different_reasons');
+    expect(allowedVerdictCodes(true)).toContain('persuaded');
+    expect(allowedVerdictCodes(false)).not.toContain('persuaded');
+    expect(allowedVerdictCodes(false)).toContain('same_same');
+    expect(allowedVerdictCodes(null)).toHaveLength(10);
+    const done = run(revealed('partner'), { type: 'set_verdict_code', code: 'same_same' }, { type: 'set_reveal', patch: { validity: 'supported', persuasion: 'unchanged' } });
+    expect(verdictErrorsV2(done, null)).toEqual([]);
+    expect(verdictErrorsV2(done, false)).toEqual([]);
+    expect(verdictErrorsV2(done, true).join()).toMatch(/other than .same conclusion./);
     expect(stageJaccard(['a', 'b'], ['b', 'c'])).toBeCloseTo(1 / 3);
     expect(stageJaccard([], [])).toBe(1);
   });

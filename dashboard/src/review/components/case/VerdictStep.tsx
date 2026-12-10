@@ -10,10 +10,17 @@
 import { Select } from '../../../components/ui.tsx';
 import { STAGE_DISPLAY, isSupplyStage } from '../../../lib/stages.ts';
 import { ChoiceGrid, MultiCheck, TextArea } from '../form.tsx';
-import { verdictCodeConsistency, verdictCodeIssueType, verdictCodeNeedsIssue, type CaseFlowStateV2, type FlowActionV2 } from '../../flow.ts';
+import {
+  VERDICT_INCONSISTENT_TEXT,
+  allowedVerdictCodes,
+  verdictCodeConsistency,
+  verdictCodeIssueType,
+  verdictCodeNeedsIssue,
+  type CaseFlowStateV2,
+  type FlowActionV2,
+} from '../../flow.ts';
 import {
   ISSUE_TYPE_LABEL,
-  REVIEW_VERDICT_CODES,
   REVIEW_VERDICT_LABEL,
   VERDICT_LABEL,
   type IssueType,
@@ -93,7 +100,9 @@ export function VerdictStep({ c, s, dispatch, prior, tried }: VerdictStepProps) 
   const needs = verdictCodeNeedsIssue(code);
   const fixed = verdictCodeIssueType(code);
   const outside = code === 'outside_expertise';
-  const consistency = verdictCodeConsistency(code, prior.differs);
+  // only the statements that fit the prior are offered: "same conclusion" needs a match, "persuaded me" a difference
+  const allowed = allowedVerdictCodes(prior.differs);
+  const inconsistent = verdictCodeConsistency(code, prior.differs) === 'inconsistent';
   const set = (patch: Extract<FlowActionV2, { type: 'set_reveal' }>['patch']) => dispatch({ type: 'set_reveal', patch });
   return (
     <div data-testid="verdict-form">
@@ -106,16 +115,19 @@ export function VerdictStep({ c, s, dispatch, prior, tried }: VerdictStepProps) 
       <ChoiceGrid
         legend={VERDICT_LEGEND}
         name="verdict-code"
-        options={REVIEW_VERDICT_CODES.map((v, i) => ({ value: v, label: `${i + 1}. ${REVIEW_VERDICT_LABEL[v]}` }))}
-        value={code}
+        options={allowed.map((v, i) => ({ value: v, label: `${i + 1}. ${REVIEW_VERDICT_LABEL[v]}` }))}
+        value={inconsistent ? null : code}
         onChange={(v) => dispatch({ type: 'set_verdict_code', code: v as ReviewVerdictCode })}
-        error={tried && !code ? 'Choose the statement that best describes your view.' : null}
+        error={
+          inconsistent
+            ? prior.differs
+              ? VERDICT_INCONSISTENT_TEXT.differs
+              : VERDICT_INCONSISTENT_TEXT.matches
+            : tried && !code
+              ? 'Choose the statement that best describes your view.'
+              : null
+        }
       />
-      {consistency === 'inconsistent' && (
-        <p className="mb-4 text-xs text-paper-mute" role="status" data-testid="consistency-note">
-          {prior.differs ? 'Your initial answer differed from the Explorer’s, so a “same conclusion” statement may not fit.' : 'Your initial answer matched the Explorer’s, so “persuaded me” may not fit.'} Keep it if it is what you mean.
-        </p>
-      )}
       {code && !outside && (
         <div className="grid gap-x-6 md:grid-cols-2">
           <ChipChoice<Validity>
