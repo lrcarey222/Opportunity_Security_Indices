@@ -1,5 +1,5 @@
 # Portfolio allocation model: US empirical pilot assembly from existing repo outputs (pure; no IO).
-# Reads nothing itself: scripts/51_build_portfolio_pilot_us.R passes in the parsed US brief facts
+# Reads nothing itself: scripts/56_build_portfolio_pilot_us.R passes in the parsed US brief facts
 # (dashboard/country-memos/USA/brief.facts.json, 2 Dec 2026 release), the federal spending ledger and curated tables.
 
 pm_fact <- function(x) if (is.null(x)) NA else if (is.list(x) && !is.null(x$v)) { v <- x$v; if (is.list(v)) paste(unlist(v), collapse = ";") else v } else NA

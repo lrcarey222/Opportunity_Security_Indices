@@ -1,7 +1,7 @@
 # Portfolio allocation model: repository audit and data readiness
 
 Audit date 2026-12-09, against `origin/main` 443c53de. The audit was read-only: no existing data or methodology was changed.
-The machine-readable gap lists come from `scripts/51_build_portfolio_pilot_us.R` and are written to `outputs/portfolio/pilot_us/`:
+The machine-readable gap lists come from `scripts/56_build_portfolio_pilot_us.R` and are written to `outputs/portfolio/pilot_us/`:
 `data_gaps.csv`, `gap_catalogue.csv`, `capabilities_derived.csv` and `policy_baseline.csv`.
 
 ## 1. Where the inputs live

@@ -2,8 +2,8 @@
 # Method: docs/portfolio/PORTFOLIO_MODEL_SPEC.md. Engine: R/portfolio/ (pure). Solver: GLPK via Rglpk.
 #
 # Usage:
-#   Rscript scripts/50_build_portfolio_model.R                 # synthetic demonstration dataset (default)
-#   Rscript scripts/50_build_portfolio_model.R synthetic --quick   # scenarios only, skip frontiers/robustness
+#   Rscript scripts/55_build_portfolio_model.R                 # synthetic demonstration dataset (default)
+#   Rscript scripts/55_build_portfolio_model.R synthetic --quick   # scenarios only, skip frontiers/robustness
 # Environment: OPSI_PM_OUT_DIR (default outputs/portfolio)
 #
 # Writes outputs/portfolio/<dataset>/:

@@ -7,6 +7,8 @@ A constrained resource-allocation model. It chooses which policy interventions t
 | [PORTFOLIO_MODEL_SPEC.md](PORTFOLIO_MODEL_SPEC.md) | Architecture, MILP formulation, fiscal accounting, validation, limitations |
 | [DATA_READINESS.md](DATA_READINESS.md) | Repository audit and data readiness for the US pilot |
 | [RESEARCH_BACKLOG.md](RESEARCH_BACKLOG.md) | Prioritised research and data needs |
+| [GRAPHITE_NEIS_DECISIONS.md](GRAPHITE_NEIS_DECISIONS.md) | Judgement calls NEIS must make before graphite can be calibrated |
+| [GRAPHITE_INPUTS.md](GRAPHITE_INPUTS.md) | Graphite pilot: candidate inputs extracted from repo data, caveats, what is still missing |
 | [`config/portfolio/evidence_register.csv`](../../config/portfolio/evidence_register.csv) | Provenance, quality and status of every material parameter |
 
 ## Setup
@@ -22,13 +24,14 @@ Run from the repo root (use the full `Rscript.exe` path on this Windows machine)
 
 ```
 Rscript scripts/portfolio/make_synthetic_dataset.R        # (re)writes config/portfolio/synthetic/*.csv
-Rscript scripts/50_build_portfolio_model.R synthetic       # all scenarios, frontiers, dividend, robustness (~10 min)
-Rscript scripts/50_build_portfolio_model.R synthetic --quick   # scenarios only (~1 min)
-Rscript scripts/51_build_portfolio_pilot_us.R              # US pilot assembly + gap report
+Rscript scripts/55_build_portfolio_model.R synthetic       # all scenarios, frontiers, dividend, robustness (~10 min)
+Rscript scripts/55_build_portfolio_model.R synthetic --quick   # scenarios only (~1 min)
+Rscript scripts/56_build_portfolio_pilot_us.R              # US pilot assembly + gap report
+Rscript scripts/57_build_portfolio_graphite_inputs.R       # graphite candidate inputs (env vars: docs/portfolio/GRAPHITE_INPUTS.md)
 Rscript -e "testthat::test_file('tests/testthat/test-portfolio-model.R')"
 ```
 
-Outputs go to `outputs/portfolio/<dataset>/` (override with `OPSI_PM_OUT_DIR`). Each output file is described in the header of `scripts/50_build_portfolio_model.R`.
+Outputs go to `outputs/portfolio/<dataset>/` (override with `OPSI_PM_OUT_DIR`). Each output file is described in the header of `scripts/55_build_portfolio_model.R`.
 
 ## Layout
 
@@ -42,6 +45,7 @@ Outputs go to `outputs/portfolio/<dataset>/` (override with `OPSI_PM_OUT_DIR`). 
 | `R/portfolio/pm_analysis.R` | Frontiers, interoperability dividend, robustness, marginal values |
 | `R/portfolio/pm_charts.R` | ggplot builders |
 | `R/portfolio/pm_pilot.R` | US pilot assembly from repo outputs |
+| `R/portfolio/pm_inputs.R` | Candidate-input extractors (credit subsidy rates, GCIM capacity, AIB coverage, Evidence Base priors) |
 | `config/portfolio/synthetic/` | **Synthetic** demonstration tables (ids `SYN_*`, partners `PARTNER_A/B/C`) |
 | `config/portfolio/scenarios_synthetic.yml` | Scenario dimensions and combined scenarios |
 | `config/portfolio/pilot_us/` | Curated capability crosswalk and candidate packages for the US pilot |
