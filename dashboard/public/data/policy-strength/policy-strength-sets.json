@@ -6,9 +6,9 @@
       "country": "USA",
       "label": "United States",
       "file": "policy-strength.json",
-      "records": 123,
+      "records": 127,
       "cells": 66,
-      "mean_strength": 30.5,
+      "mean_strength": 30.8,
       "mean_intensity": 49.2,
       "methodology_version": "0.9.0"
     },
