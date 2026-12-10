@@ -48,6 +48,20 @@ templates:
   ev_sales_mix: 0.8       # electric-car sales by type (BEV / PHEV)
   # IEA Critical Minerals Dataset 2026 (cod_mod_minerals_outlook.R): producers' share 2025 -> 2035, base case
   mineral_outlook: 1.2
+  # US-only charts that news mode reaches for when a story names a state, a federal instrument or grid reliability
+  # (news.hooks); low weights in the plain draw, since every one is about the US
+  # US Clean Investment Monitor (cod_mod_us_states.R; raw cim_us/): states ranked, the focus state highlighted
+  state_clean_investment: 0.4   # clean investment as a share of state GDP, latest four quarters
+  state_federal_support: 0.3    # federal tax credits, grants and loan costs per resident
+  # NEIS federal spending tracker (cod_mod_us_federal.R; --fedspend-dir ledger_cells.csv)
+  fed_loans: 0.3                # federal loans and guarantees by technology (face value), last five fiscal years
+  fed_instruments: 0.3          # federal support by instrument, cost to the government
+  # Form EIA-861 (cod_mod_grid_reliability.R; raw eia861/f861<year>/Reliability_<year>.xlsx)
+  grid_reliability: 0.4         # minutes without power per customer, states ranked
+
+# The federal spending ledger runs into partial and future fiscal years; charts stop at the last complete one.
+us_federal:
+  last_complete_fy: 2025
 
 # Fresh data first: a candidate built on 2024 annual trade (a world ranking, or a country with no monthly reports)
 # is multiplied by `annual`; one built on the latest 12 months, or on 2025 data, by `current`.
@@ -237,6 +251,33 @@ news:
   # the same lead story within this many days weighs story_cooldown_factor (stories run for days)
   story_cooldown_days: 3
   story_cooldown_factor: 0.2
+  # Hooks: specific features of a story that point at a specific chart, so the chart is about the story rather than
+  # its sector (user, 2026-12-10: "a DOE loan for grid reliability in Hawaii" should get federal loans, Hawaii, or
+  # grid reliability, not US battery investment). A hooked chart counts as the right kind and technology and is
+  # multiplied by `factor`. A story that names a US state points the state charts at that state only.
+  hooks:
+    factor: 1.6
+    state_templates: [state_clean_investment, state_federal_support, grid_reliability]
+    # charts drawn one per technology: hooked, they still have to be about one of the story's technologies
+    per_technology: [fed_loans]
+    # a story that names a state (in the headline or the publisher, "Governor of California") hooks these charts for
+    # that state; the other state charts only when an instrument or keyword hooks them too
+    state_default: [state_clean_investment]
+    # federal-money charts need a federal story (2026-12-10: a California state tax credit drew the federal
+    # instrument chart): the headline or publisher must match this
+    federal_templates: [fed_loans, fed_instruments, state_federal_support]
+    federal_pattern: "Energy Department|Department of Energy|\\bDOE\\b|federal|Treasury|\\bIRS\\b|Congress|White House|\\bEPA\\b|US Department|U\\.S\\. Department|Loan Programs Office"
+    # policy instruments (NEIS tags) -> charts
+    instruments:
+      loan: [fed_loans, fed_instruments, state_federal_support]
+      loan_guarantee: [fed_loans, fed_instruments, state_federal_support]
+      grant: [fed_instruments, state_federal_support]
+      tax_credit: [fed_instruments, state_federal_support]
+    # headline words (case-insensitive regular expressions) -> charts
+    keywords:
+      - {pattern: "reliab|outage|blackout|power cut|resilien", templates: [grid_reliability]}
+      - {pattern: "\\bloans?\\b|loan guarantee", templates: [fed_loans, fed_instruments]}
+      - {pattern: "\\binvest", templates: [state_clean_investment]}
   # chart stage labels that span the six steps
   stage_aliases:
     Manufacturing: [Components, Assembly]

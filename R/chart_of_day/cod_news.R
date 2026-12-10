@@ -37,18 +37,53 @@ cod_news_items <- function(brief, nc) {
     rank <- as.numeric(it$rank %||% 99)
     w <- rank^(-nc$rank_decay) * if (identical(it$section, "worth_reading")) nc$worth_reading else 1
     countries <- cod_news_map(geo, nc$geography)
+    headline <- as.character(it$headline %||% "")
+    publisher <- as.character(it$link$publisher %||% "")
+    # the state can be in the publisher ("Governor of California") as well as the headline
+    states <- unique(c(cod_news_states(headline), cod_news_states(publisher)))
+    if (length(states)) countries <- unique(c(countries, "USA"))
     list(event_id = as.character(it$event_id %||% ""), rank = rank, section = as.character(it$section %||% "brief"),
          headline = as.character(it$headline %||% ""), weight = w,
          countries = countries,
          china = any(geo %in% unlist(nc$china_slugs)),
          global = !length(geo) || any(geo %in% unlist(nc$global_slugs)) || (!length(countries) && !any(geo %in% unlist(nc$china_slugs))),
          techs = cod_news_map(sec, nc$sector), stages = cod_news_map(vcn, nc$value_chain_node), kinds = kinds,
-         link = it$link, occurred_on = it$occurred_on)
+         link = it$link, occurred_on = it$occurred_on,
+         states = states, hooks = cod_news_hooks(headline, pol, nc$hooks, publisher))
   })
   Filter(function(x) nzchar(x$headline) && length(x$link$url %||% NULL), out)
 }
 
-#' How well one Brief item matches each candidate (0-1 times the item's weight).
+#' US states named in a headline (postal codes), also as "Californians". Longer names first, so "West Virginia" is not
+#' also "Virginia"; "Washington" alone usually means the federal government, so only "Washington State" counts.
+cod_news_states <- function(headline) {
+  if (!length(headline) || !nzchar(headline)) return(character())
+  st <- cod_us_states()
+  st <- st[order(-nchar(st))]
+  h <- headline; out <- character()
+  for (k in names(st)) {
+    nm <- if (k == "WA") "Washington State" else st[[k]]
+    pat <- paste0("\\b", nm, "(n|ns)?\\b")
+    if (grepl(pat, h, ignore.case = TRUE)) { out <- c(out, k); h <- gsub(pat, " ", h, ignore.case = TRUE) }
+  }
+  out
+}
+
+#' Charts a story points at directly: by its policy instruments and by words in its headline (config news.hooks).
+#' Federal-money charts only for a federal story (headline or publisher matches hooks$federal_pattern).
+cod_news_hooks <- function(headline, instruments, hk, publisher = "") {
+  if (is.null(hk)) return(character())
+  a <- cod_news_map(instruments, hk$instruments)
+  b <- unlist(lapply(hk$keywords, function(k) if (grepl(k$pattern, headline, ignore.case = TRUE, perl = TRUE)) unlist(k$templates)))
+  out <- unique(c(a, b))
+  fed <- !is.null(hk$federal_pattern) && grepl(hk$federal_pattern, paste(headline, publisher), ignore.case = TRUE, perl = TRUE)
+  if (!fed) out <- setdiff(out, unlist(hk$federal_templates))
+  out
+}
+
+#' How well one Brief item matches each candidate (the item's weight times 0-1, times hooks$factor for a hooked chart).
+#' A hooked chart (the story's instrument, a headline keyword, or the state it names) counts as the right kind,
+#' technology and step; a state chart for a state the story does not name scores 0.
 cod_news_match <- function(cand, it, nc) {
   geo <- ifelse(cand$iso3 %in% it$countries, 1,
          ifelse(it$china & cand$template %in% unlist(nc$china_templates), nc$china,
@@ -61,7 +96,24 @@ cod_news_match <- function(cand, it, nc) {
   stage <- if (!length(it$stages)) rep(1, nrow(cand)) else
     vapply(cstages, function(s) if (any(s %in% c("All", it$stages)) || all(is.na(s))) 1 else nc$other_stage, 0)
   kind <- ifelse(cand$template %in% it$kinds, 1, nc$off_kind)
-  it$weight * geo * tech * stage * kind
+  hk <- nc$hooks
+  st_t <- cand$template %in% unlist(hk$state_templates)
+  named <- length(it$states %||% character()) > 0
+  # a named state hooks its default chart (investment) and any other state chart the story's words or instrument hook
+  st_hook <- cand$template %in% c(it$hooks, unlist(hk$state_default))
+  hooked <- if (named) (st_t & cand$variable %in% it$states & st_hook) | (!st_t & cand$template %in% it$hooks) else
+    (!st_t & cand$template %in% it$hooks)
+  # a hooked chart fits the story's technology by construction, except a chart drawn per technology (loans to the
+  # grid, config hooks.per_technology), which still has to be about one of the story's technologies
+  if (any(hooked)) {
+    fit <- hooked & !(cand$template %in% unlist(hk$per_technology) & cand$tech != "All")
+    tech[fit] <- 1
+    stage[hooked] <- 1; kind[hooked] <- hk$factor %||% 1
+  }
+  out <- it$weight * geo * tech * stage * kind
+  if (named) out[st_t & !cand$variable %in% it$states] <- 0
+  attr(out, "hooked") <- hooked & out > 0
+  out
 }
 
 #' Each candidate's news score (its best match over the Brief) and which item gave it (index into `items`, NA if
@@ -83,20 +135,26 @@ cod_news_matrix <- function(cand, items, nc, history = NULL, date = NULL) {
     recent <- history$news_event[age > 0 & age <= nc$story_cooldown_days]
     recent <- recent[!is.na(recent) & nzchar(recent)]
   }
-  m <- vapply(items, function(it) {
+  cols <- lapply(items, function(it) {
     if (it$event_id %in% recent) it$weight <- it$weight * nc$story_cooldown_factor
     cod_news_match(cand, it, nc)
-  }, numeric(nrow(cand)))
-  if (is.null(dim(m))) m <- matrix(m, nrow = nrow(cand))
+  })
+  m <- matrix(unlist(cols), nrow = nrow(cand), ncol = length(cols))
+  # which candidates each story hooks (its state, instrument or headline words): cod_news_weights
+  attr(m, "hooked") <- matrix(unlist(lapply(cols, function(v) attr(v, "hooked") %||% rep(FALSE, length(v)))),
+                              nrow = nrow(cand), ncol = length(cols))
   m
 }
 
 #' News-mode draw weights within one story (a column of the match matrix): candidates scoring min_score or more,
 #' weighted score^score_power x (usual weight, relative to its largest)^base_power. A candidate the usual weights rule
-#' out (weight 0: an excluded country, a chart already used) stays out.
-cod_news_weights <- function(w, sc, nc) {
+#' out (weight 0: an excluded country, a chart already used) stays out. A chart the story hooks (`hooked`) skips the
+#' usual-weight factor: the US state charts split the US's share 51 ways, so their usual weights are tiny, and the
+#' story, not the long-run mix, is why they are in the pool.
+cod_news_weights <- function(w, sc, nc, hooked = NULL) {
   score <- if (is.data.frame(sc)) sc$score else sc
   rel <- if (any(w > 0)) w / max(w) else w
+  if (!is.null(hooked)) rel[hooked & w > 0] <- 1
   ifelse(score >= nc$min_score & w > 0, score^nc$score_power * rel^nc$base_power, 0)
 }
 

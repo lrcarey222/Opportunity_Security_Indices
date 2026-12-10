@@ -126,6 +126,18 @@ f_ev <- file.path(raw_dir, "IEA_EVDataExplorer2025.xlsx")
 if (file.exists(f_ev)) more$ev <- suppressMessages(readxl::read_excel(f_ev, sheet = "GEVO_EV_2025"))
 f_cm <- file.path(raw_dir, "IEA Critical Minerals Dataset 2026.xlsx")
 if (file.exists(f_cm)) more$cm_supply <- suppressMessages(readxl::read_excel(f_cm, sheet = "2 Total supply for key minerals", col_names = FALSE))
+# US Clean Investment Monitor (state investment, GDP, population, federal support by state): <raw-dir>/cim_us/
+cim_dir <- file.path(raw_dir, "cim_us")
+cim_files <- c(invest = "quarterly_actual_investment.csv", socio = "socioeconomics.csv", federal = "federal_actual_investment_by_state.csv")
+if (all(file.exists(file.path(cim_dir, cim_files[c("invest", "socio")])))) {
+  more$cim_us <- lapply(cim_files, function(f) { p <- file.path(cim_dir, f); if (file.exists(p)) readLines(p, warn = FALSE, encoding = "UTF-8") })
+}
+# Form EIA-861 reliability: <raw-dir>/eia861/f861<year>/Reliability_<year>.xlsx, every year present
+rel <- Sys.glob(file.path(raw_dir, "eia861", "f861*", "Reliability_*.xlsx"))
+if (length(rel)) {
+  more$eia861 <- stats::setNames(lapply(rel, function(f) suppressMessages(readxl::read_excel(f, sheet = "Reliability_States", col_names = FALSE))),
+                                 sub("^Reliability_([0-9]{4})[.]xlsx$", "\\1", basename(rel)))
+}
 d <- cod_prepare_more(d, more)
 mods <- vapply(cod_module_names(), function(m) if (!is.null(d[[paste0("mod_", m)]])) m else NA_character_, "")
 message("modules with data: ", paste(stats::na.omit(mods), collapse = ", "))

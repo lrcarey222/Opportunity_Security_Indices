@@ -151,7 +151,7 @@ cod_run <- function(d, cfg, dates, history = NULL, reroll = 0L, news = NULL) {
         sw <- cod_news_story_weights(m, w, cfg$news)
         if (!any(sw > 0)) break
         k <- which(cumsum(sw / sum(sw)) > cod_uniform(dt, 100L + salt, reroll))[1]
-        wn <- cod_news_weights(w, m[, k], cfg$news)
+        wn <- cod_news_weights(w, m[, k], cfg$news, attr(m, "hooked")[, k])
         c <- cod_pick(cand, wn, dt, salt, reroll)
         i <- which(cand$key == c$key)[1]
         c$probability <- c$probability * sw[k] / sum(sw)
