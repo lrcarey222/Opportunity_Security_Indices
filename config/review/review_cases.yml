@@ -300,7 +300,7 @@ cases:
     title: "Rare-earth permanent magnets if China's supply is cut off"
     question: "If China stopped supplying rare-earth permanent magnets to allied economies, what kind of allied response would be needed?"
     brief:
-      decision_question: "If China stopped supplying rare-earth permanent magnets to the 59 allied economies (while still buying from them), what kind of allied response would be needed: new production capacity, coordinated trade, managed reliance on a few suppliers with backup, or little intervention?"
+      decision_question: "If China stopped supplying rare-earth permanent magnets to the 64 allied economies (while still buying from them), what kind of allied response would be needed: new production capacity, coordinated trade, managed reliance on a few suppliers with backup, or little intervention?"
       decision_context: "This approximates a joint decision by allied economic-security and trade officials about one product group. It asks whether existing trade could absorb the shock, or whether coordination or new capacity is needed. It reads traded supply only and is immediate: it does not model how long new plants take, prices or firm-level constraints."
       objective: "Allied supply that survives the shock at reasonable cost, using trade before new capacity."
     sector_groups: [critical-minerals, electric-vehicles, wind]
@@ -320,7 +320,7 @@ cases:
     title: "Graphite electrodes if China's supply is cut off"
     question: "If China stopped supplying graphite electrodes to allied economies, what kind of allied response would be needed?"
     brief:
-      decision_question: "If China stopped supplying graphite electrodes (used in electric-arc steelmaking and furnaces) to the 59 allied economies, while still buying from them, what kind of allied response would be needed: new production capacity, coordinated trade, managed reliance on a few suppliers with backup, or little intervention?"
+      decision_question: "If China stopped supplying graphite electrodes (used in electric-arc steelmaking and furnaces) to the 64 allied economies, while still buying from them, what kind of allied response would be needed: new production capacity, coordinated trade, managed reliance on a few suppliers with backup, or little intervention?"
       decision_context: "This approximates a joint decision by allied economic-security and trade officials about one product group. It asks whether existing trade could absorb the shock, or whether coordination or new capacity is needed. It reads traded supply only and is immediate: it does not model how long new plants take, prices or firm-level constraints."
       objective: "Allied supply that survives the shock at reasonable cost, using trade before new capacity."
     sector_groups: [critical-minerals]
@@ -340,7 +340,7 @@ cases:
     title: "Polysilicon if China's supply is cut off"
     question: "If China stopped supplying polysilicon to allied economies, what kind of allied response would be needed?"
     brief:
-      decision_question: "If China stopped supplying polysilicon to the 59 allied economies (while still buying from them), what kind of allied response would be needed: new production capacity, coordinated trade, managed reliance on a few suppliers with backup, or little intervention?"
+      decision_question: "If China stopped supplying polysilicon to the 64 allied economies (while still buying from them), what kind of allied response would be needed: new production capacity, coordinated trade, managed reliance on a few suppliers with backup, or little intervention?"
       decision_context: "This approximates a joint decision by allied economic-security and trade officials about one product group. It asks whether existing trade could absorb the shock, or whether coordination or new capacity is needed. It reads traded supply only and is immediate: production that never crosses a border (for example polysilicon turned into wafers in the same country) is not counted as supply at risk."
       objective: "Allied supply that survives the shock at reasonable cost, using trade before new capacity."
     sector_groups: [solar, semiconductors]
@@ -382,7 +382,7 @@ cases:
     title: "Battery Materials & Cells compact if China's supply is cut off"
     question: "If China stopped supplying the battery chain to allied economies, do they need a standing multi-country arrangement across the whole chain, joint action on a few steps only, or no joint arrangement?"
     brief:
-      decision_question: "If China stopped supplying the battery chain (minerals to cells and packs) to the 59 allied economies, do they need a standing multi-country arrangement across the whole chain, joint action on a few steps only, or no joint arrangement?"
+      decision_question: "If China stopped supplying the battery chain (minerals to cells and packs) to the 64 allied economies, do they need a standing multi-country arrangement across the whole chain, joint action on a few steps only, or no joint arrangement?"
       decision_context: "This approximates a decision by a group of allied governments on whether to set up a lasting multi-country arrangement (coordinated investment, long-term offtake, stockpiles, common trade rules) for a whole supply chain. Such an arrangement is meant to be warranted only where joint action changes resilience materially compared with what countries would do alone. The analysis does not cost the arrangement or test its politics."
       objective: "Allied supply that survives the shock at reasonable cost, with joint action only where it changes the outcome."
     sector_groups: [batteries, critical-minerals, electric-vehicles]
@@ -390,7 +390,7 @@ cases:
     stage: null
     assignment_group: batteries
     anchor: false
-    why_selected: "Central to NEIS: the shock removes 59.4% of the chain's allied traded demand (US$108.3bn) and coordinated trade restores only 42.0%; 10 of 14 steps are BUILD. The proposed core lists the United States as a 'Resource supplier' for minerals and recycled feed, and Slovenia, an EU member, appears among the non-allied economies the chain relies on."
+    why_selected: "Central to NEIS: the shock removes 59.1% of the chain's allied traded demand (US$110.2bn) and coordinated trade restores only 41.5%; 10 of 14 steps are BUILD. The proposed core lists the United States as a 'Resource supplier' for minerals and recycled feed, and the one non-allied economy the chain still relies on is Mozambique."
     explorer_path: "/compacts/s/SC-BATTERIES?scn=decoupling"
     context_fields: [steps, lost_usd, exposure, coverage_existing]
     reveal_fields: [decision, missions, class_counts, core, purpose, coverage_static, coverage_coordinated, coverage_post_investment, build_hosts, non_allied_relied_on, critical_external]
@@ -467,7 +467,7 @@ cases:
     title: "Solar manufacturing chain if China's supply is cut off"
     question: "If China stopped supplying the solar manufacturing chain to allied economies, at which stages is allied intervention warranted, and where would you act first?"
     brief:
-      decision_question: "If China stopped supplying the solar manufacturing chain (polysilicon, wafers, cells, cover glass and modules) to the 59 allied economies, at which stages is allied intervention warranted? Select every stage that needs it, then the one you would act on first."
+      decision_question: "If China stopped supplying the solar manufacturing chain (polysilicon, wafers, cells, cover glass and modules) to the 64 allied economies, at which stages is allied intervention warranted? Select every stage that needs it, then the one you would act on first."
       decision_context: "This approximates a choice by allied economic-security officials about where in one supply chain to concentrate joint effort. The question is where existing trade cannot absorb the shock, which need not be where the market is largest. The analysis reads traded supply only and does not model how long new plants take, prices or firm-level constraints."
       objective: "Allied supply that survives the shock at reasonable cost, with joint effort where it changes the outcome."
     sector_groups: [solar]

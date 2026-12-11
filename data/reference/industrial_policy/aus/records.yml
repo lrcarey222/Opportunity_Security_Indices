@@ -66,7 +66,7 @@ records:
     policy_name: "Export Finance Australia Critical Minerals Facility (AUD 4bn) and NAIF and CEFC loans to critical-mineral projects (Liontown, Element 25, Alpha HPA)"
     source_database: gta_nipo
     source_ids: ["Export Finance Australia"]
-    nipo_ids: [101004, 101358, 101372, 102421, 115146, 116449, 129774, 134408, 134409, 134441, 134539, 135535, 138468, 138681, 138682, 138683, 141186, 145878, 152102]
+    nipo_ids: [101004, 101358, 101372, 102421, 115146, 116449, 129774, 134408, 134409, 134441, 134539, 135535, 138468, 138681, 138682, 138683, 141186, 145878, 150305, 152102, 153319]
     status: in_force
     instrument_type_raw: "concessional loan"
     instrument_archetype: concessional_loan
@@ -118,7 +118,7 @@ records:
     policy_name: "National Reconstruction Fund Corporation (AUD 15bn) equity and loans: Liontown lithium, Alpha HPA, Intellihub"
     source_database: gta_nipo
     source_ids: ["National Reconstruction Fund Corporation Act 2023"]
-    nipo_ids: [142408, 148426, 151159, 152296, 152444]
+    nipo_ids: [142408, 148426, 149555, 151159, 152296, 152444]
     status: in_force
     instrument_type_raw: "public equity"
     instrument_archetype: public_equity
@@ -166,7 +166,7 @@ records:
     policy_name: "Aluminium and alumina support: Green Aluminium Production Credit (AUD 2bn from 2028-29, not yet legislated), Commonwealth-NSW Tomago package (AUD 2.5bn, Aug 2026), Queensland smelting and alumina support"
     source_database: gta_nipo
     source_ids: ["Green Aluminium Production Credit"]
-    nipo_ids: [143284, 153919, 153926, 158573]
+    nipo_ids: [143054, 143284, 153919, 153926, 158573]
     status: in_force
     instrument_type_raw: "production incentive"
     instrument_archetype: production_incentive
@@ -211,7 +211,7 @@ records:
     policy_name: "National Battery Strategy (2024): Battery Breakthrough Initiative (AUD 523m production incentives through ARENA) and Building Blocks for battery manufacturing"
     source_database: iea_pams
     source_ids: ["National Battery Strategy"]
-    nipo_ids: [156965]
+    nipo_ids: [148616, 148617, 156965]
     status: in_force
     instrument_type_raw: "production incentive"
     instrument_archetype: production_incentive
@@ -258,6 +258,7 @@ records:
     policy_name: "Future Made in Australia Innovation Fund (AUD 1.5bn through ARENA): green metals, low-carbon liquid fuels and clean-tech manufacturing"
     source_database: iea_pams
     source_ids: ["ARENA"]
+    nipo_ids: [143846]
     status: in_force
     instrument_type_raw: "demonstration funding"
     instrument_archetype: demonstration_funding
@@ -329,7 +330,7 @@ records:
     policy_name: "Clean Energy Finance Corporation investments in renewable, storage, grid and EV projects (2012-)"
     source_database: gta_nipo
     source_ids: ["CEFC"]
-    nipo_ids: [61200, 61201, 61202, 61203, 61204, 61205, 61206, 61207, 61210, 61218, 61222, 61224, 61230, 61232, 61526, 61605, 61607, 61609, 62233, 62282, 62314, 62554, 69438, 70715, 71669, 72020, 72183, 72757, 77845, 78638, 109370, 120746, 133139, 133219, 133574, 138870, 139233, 151350, 157043, 157044]
+    nipo_ids: [61200, 61201, 61202, 61203, 61204, 61205, 61206, 61207, 61210, 61218, 61222, 61224, 61230, 61232, 61526, 61605, 61607, 61609, 62233, 62282, 62314, 62554, 69438, 70715, 71669, 72020, 72183, 72757, 77845, 78638, 109370, 120746, 133139, 133219, 133574, 138870, 139233, 151350, 152085, 154145, 157043, 157044, 158207]
     status: in_force
     instrument_type_raw: "concessional loan"
     instrument_archetype: concessional_loan
@@ -867,7 +868,7 @@ records:
     policy_name: "AUD 7.5bn Fuel and Fertiliser Security Facility (2026) and EFA guarantees of diesel and jet-fuel imports"
     source_database: gta_nipo
     source_ids: ["Fuel and Fertiliser Security Facility"]
-    nipo_ids: [155032, 155832, 155833, 155834, 155835, 157086, 157908, 157910, 158429, 158808, 158841]
+    nipo_ids: [154256, 154268, 155032, 155832, 155833, 155834, 155835, 157086, 157908, 157910, 158429, 158808, 158841]
     announcement_date: 2026-01-01
     status: in_force
     instrument_type_raw: "loan guarantee"
@@ -1043,3 +1044,50 @@ records:
     spillovers: []
     analyst_notes: "Added 2026-12-08 from the subsidy-value ledger (ausub aus_subsidies; 12 award rows 2021-23); no NIPO or PAMS entry folded."
     record_status: source_checked
+
+  - policy_id: AUS-GAS-RESERVATION
+    country: AUS
+    policy_name: "Proposed east-coast gas reservation: 20% of LNG export volumes reserved for the domestic market (May 2026 proposal)"
+    source_database: nipo
+    source_ids: [156296]
+    nipo_ids: [156296]
+    announcement_date: 2026-05-07
+    status: proposed
+    instrument_type_raw: "Export licensing requirement"
+    instrument_archetype: export_investment_controls
+    stated_objectives: [security]
+    mappings:
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: medium, note: "Domestic supply for power and industry (verify design)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: "NIPO 156296"}
+      targeted_constraints: {value: [price_volatility_forward_markets, external_constraints], confidence: medium, source: "NIPO 156296"}
+      legal_form: {value: regulation, confidence: low, source: "NIPO 156296 (proposal)"}
+      coverage_band: {value: market_wide, confidence: medium, source: "NIPO 156296"}
+    spillovers:
+      - {tech: Gas, stage: Refining, direction: negative, mechanism: "Reserved volumes reduce LNG export volumes and margins.", source: analyst}
+    record_status: pilot_unreviewed
+
+  - policy_id: AUS-QLD-NORTH-WEST-ENERGY-FUND
+    country: AUS
+    policy_name: "Queensland North West Energy Fund (AUD 200m, QIC): co-investment in generation and storage in the North West Minerals Province after the CopperString cost blowout (proposals from June 2026; first MoU a wind and battery project for Dugald River)"
+    source_database: gta_nipo
+    source_ids: [156565, "QIC North West Energy Fund"]
+    nipo_ids: [156565]
+    announcement_date: 2025-10-10
+    status: in_force
+    instrument_type_raw: "Public co-investment"
+    instrument_archetype: public_equity
+    stated_objectives: [security, deployment]
+    mappings:
+      - {tech: Wind, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Batteries, stage: Deployment, reach: direct, confidence: medium}
+      - {tech: Solar, stage: Deployment, reach: direct, confidence: low}
+      - {tech: Gas, stage: Deployment, reach: direct, confidence: low, note: "Gas generation is eligible (verify)."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "QIC North West Energy Fund"}
+      targeted_constraints: {value: [high_capital_cost], confidence: medium, source: "QIC North West Energy Fund"}
+      legal_form: {value: budget_appropriation, confidence: medium, source: "QIC North West Energy Fund"}
+      coverage_band: {value: segment, confidence: medium, source: "QIC North West Energy Fund", evidence: "One region off the main grid."}
+      owner: {value: "Queensland Investment Corporation", confidence: high, source: "QIC North West Energy Fund"}
+    spillovers: []
+    record_status: pilot_unreviewed

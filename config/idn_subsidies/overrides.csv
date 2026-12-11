@@ -1,0 +1,11 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+EV VAT borne by government 2025|Geothermal government drilling 2021,,,,,FALSE,,,,,"Budget ceiling or allocation, not outturn"
+loan book \(outstanding\),,,,,FALSE,,,,,"Loan-book stock, not new awards"
+Dieng 2 and Patuha 2,Geothermal|Deployment,,,,,0.3,Geo Dipa capital injection: state geothermal developer with weak returns (placeholder 0.3),,,
+gas networks|jargas|CNG,Gas|Deployment,,,,,0.8,Household gas networks built by ESDM and transferred to Pertamina/PGN as non-cash equity: little expected return,,,
+PPh DTP panas bumi,,,,,,0.5,"Geothermal income tax borne by government: old contracts already pay a 34% government share in lieu of taxes, so part is an accounting gross-up (half counted)",,,
+IV.A.2,Geothermal|Deployment,,,,,,,,,Land and building tax (PBB) reduction for geothermal exploration
+IV.A.1,Oil|Extraction:0.7;Gas|Extraction:0.3,,,,,,,,,Land and building tax (PBB) reduction for upstream oil and gas
+Tax holiday untuk industri pionir,Batteries|Refining:0.54;Cross-cutting energy|All:0.46,,,,,,,,,"Energy/minerals share of pioneer tax holidays: 34 basic-metals (mostly nickel) and 29 electricity projects of 63 in scope, by count"
+penelitian dan pengembangan ESDM,Cross-cutting energy|All,,,,,,,,,"ESDM research agency (oil and gas, minerals, electricity, renewables)"
+PLN,Electric Grid|Deployment,,,,,,,,,

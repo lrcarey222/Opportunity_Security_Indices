@@ -1582,6 +1582,36 @@
         "d": "system need",
         "src": ["neis_strategy", "ember", "iea_weo"],
         "m": "the largest of the deployment-need measures of battery storage"
+      },
+      "case": {
+        "v": "integration",
+        "d": "grid integration",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "why battery storage needs more deployment (the deployment case, strongest first)"
+      },
+      "case_climate": {
+        "v": 0.49,
+        "d": "49",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the climate case for deploying battery storage (0-100)"
+      },
+      "case_demand": {
+        "v": 0.49,
+        "d": "49",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the demand growth case for deploying battery storage (0-100)"
+      },
+      "case_integration": {
+        "v": 0.79,
+        "d": "79",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the grid integration case for deploying battery storage (0-100)"
+      },
+      "growth": {
+        "v": 0.7763694295646164,
+        "d": "78%",
+        "src": ["ember"],
+        "m": "yearly growth of the observed deployment of battery storage"
       }
     },
     "batteries-recovery": {
@@ -2882,6 +2912,42 @@
         "d": "system need",
         "src": ["neis_strategy", "ember", "iea_weo"],
         "m": "the largest of the deployment-need measures of coal power and use"
+      },
+      "case_security": {
+        "v": 0.44,
+        "d": "44",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the energy security case for deploying coal power and use (0-100)"
+      },
+      "case_demand": {
+        "v": 0.23,
+        "d": "23",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the demand growth case for deploying coal power and use (0-100)"
+      },
+      "watch_kind": {
+        "v": "phase_down",
+        "d": "phase-down",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the kind of Watch of coal power and use"
+      },
+      "growth": {
+        "v": -0.041752951582374354,
+        "d": "-4%",
+        "src": ["ember"],
+        "m": "yearly growth of the observed deployment of coal power and use"
+      },
+      "climate_less": {
+        "v": 0.515,
+        "d": "52%",
+        "src": ["iea_weo"],
+        "m": "how much less Coal a climate-aligned pathway deploys worldwide by 2035 than current policies (IEA Net Zero vs Current Policies)"
+      },
+      "climate_year": {
+        "v": 2035,
+        "d": "2035",
+        "src": ["iea_weo"],
+        "m": "the year the climate-aligned comparison for Coal refers to"
       }
     },
     "coal-recovery": {
@@ -4268,6 +4334,36 @@
         "d": "system need",
         "src": ["neis_strategy", "ember", "iea_weo"],
         "m": "the largest of the deployment-need measures of grid networks"
+      },
+      "case": {
+        "v": "integration",
+        "d": "grid integration",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "why grid networks needs more deployment (the deployment case, strongest first)"
+      },
+      "case_climate": {
+        "v": 0.41,
+        "d": "41",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the climate case for deploying grid networks (0-100)"
+      },
+      "case_demand": {
+        "v": 0.33,
+        "d": "33",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the demand growth case for deploying grid networks (0-100)"
+      },
+      "case_integration": {
+        "v": 0.79,
+        "d": "79",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the grid integration case for deploying grid networks (0-100)"
+      },
+      "watch_kind": {
+        "v": "strong_deployment_case",
+        "d": "strong case below the bar",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the kind of Watch of grid networks"
       }
     },
     "electric-grid-recovery": {
@@ -5601,6 +5697,36 @@
         "d": "system need",
         "src": ["neis_strategy", "ember", "iea_weo"],
         "m": "the largest of the deployment-need measures of EV adoption and charging"
+      },
+      "case": {
+        "v": "climate",
+        "d": "climate",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "why EV adoption and charging needs more deployment (the deployment case, strongest first)"
+      },
+      "case_security": {
+        "v": 0.16,
+        "d": "16",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the energy security case for deploying EV adoption and charging (0-100)"
+      },
+      "case_climate": {
+        "v": 0.28,
+        "d": "28",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the climate case for deploying EV adoption and charging (0-100)"
+      },
+      "case_demand": {
+        "v": 0.01,
+        "d": "1",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the demand growth case for deploying EV adoption and charging (0-100)"
+      },
+      "watch_kind": {
+        "v": "low_need",
+        "d": "low need",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the kind of Watch of EV adoption and charging"
       }
     },
     "electric-vehicles-recovery": {
@@ -6800,6 +6926,48 @@
         "d": "demand adequacy",
         "src": ["neis_strategy", "ember", "iea_weo"],
         "m": "the largest of the deployment-need measures of gas networks and use"
+      },
+      "case": {
+        "v": "integration",
+        "d": "grid integration",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "why gas networks and use needs more deployment (the deployment case, strongest first)"
+      },
+      "case_security": {
+        "v": 0.37,
+        "d": "37",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the energy security case for deploying gas networks and use (0-100)"
+      },
+      "case_demand": {
+        "v": 0.53,
+        "d": "53",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the demand growth case for deploying gas networks and use (0-100)"
+      },
+      "case_integration": {
+        "v": 0.79,
+        "d": "79",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the grid integration case for deploying gas networks and use (0-100)"
+      },
+      "growth": {
+        "v": 0.010199306474816039,
+        "d": "1%",
+        "src": ["ember"],
+        "m": "yearly growth of the observed deployment of gas networks and use"
+      },
+      "climate_less": {
+        "v": 0.674,
+        "d": "67%",
+        "src": ["iea_weo"],
+        "m": "how much less Gas a climate-aligned pathway deploys worldwide by 2035 than current policies (IEA Net Zero vs Current Policies)"
+      },
+      "climate_year": {
+        "v": 2035,
+        "d": "2035",
+        "src": ["iea_weo"],
+        "m": "the year the climate-aligned comparison for Gas refers to"
       }
     },
     "gas-recovery": {
@@ -7352,6 +7520,30 @@
         "d": "demand adequacy",
         "src": ["neis_strategy", "ember", "iea_weo"],
         "m": "the largest of the deployment-need measures of geothermal power and heat"
+      },
+      "case_security": {
+        "v": 0.33,
+        "d": "33",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the energy security case for deploying geothermal power and heat (0-100)"
+      },
+      "case_climate": {
+        "v": 0.24,
+        "d": "24",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the climate case for deploying geothermal power and heat (0-100)"
+      },
+      "case_demand": {
+        "v": 0.33,
+        "d": "33",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the demand growth case for deploying geothermal power and heat (0-100)"
+      },
+      "watch_kind": {
+        "v": "low_need",
+        "d": "low need",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the kind of Watch of geothermal power and heat"
       }
     },
     "geothermal-recovery": {
@@ -8000,6 +8192,24 @@
         "d": "system need",
         "src": ["neis_strategy", "ember", "iea_weo"],
         "m": "the largest of the deployment-need measures of clean hydrogen production and use"
+      },
+      "case_security": {
+        "v": 0.18,
+        "d": "18",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the energy security case for deploying clean hydrogen production and use (0-100)"
+      },
+      "case_climate": {
+        "v": 0.39,
+        "d": "39",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the climate case for deploying clean hydrogen production and use (0-100)"
+      },
+      "watch_kind": {
+        "v": "low_need",
+        "d": "low need",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the kind of Watch of clean hydrogen production and use"
       },
       "review": {
         "v": "single_indicator",
@@ -9278,6 +9488,42 @@
         "d": "demand adequacy",
         "src": ["neis_strategy", "ember", "iea_weo"],
         "m": "the largest of the deployment-need measures of nuclear power"
+      },
+      "case": {
+        "v": "demand",
+        "d": "demand growth",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "why nuclear power needs more deployment (the deployment case, strongest first)"
+      },
+      "case_security": {
+        "v": 0.33,
+        "d": "33",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the energy security case for deploying nuclear power (0-100)"
+      },
+      "case_climate": {
+        "v": 0.31,
+        "d": "31",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the climate case for deploying nuclear power (0-100)"
+      },
+      "case_demand": {
+        "v": 0.69,
+        "d": "69",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the demand growth case for deploying nuclear power (0-100)"
+      },
+      "watch_kind": {
+        "v": "low_need",
+        "d": "low need",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the kind of Watch of nuclear power"
+      },
+      "growth": {
+        "v": 0.0008276444191379628,
+        "d": "<1%",
+        "src": ["ember"],
+        "m": "yearly growth of the observed deployment of nuclear power"
       }
     },
     "nuclear-recovery": {
@@ -10545,6 +10791,36 @@
         "d": "demand adequacy",
         "src": ["neis_strategy", "ember", "iea_weo"],
         "m": "the largest of the deployment-need measures of oil use"
+      },
+      "case_demand": {
+        "v": 0.44,
+        "d": "44",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the demand growth case for deploying oil use (0-100)"
+      },
+      "watch_kind": {
+        "v": "phase_down",
+        "d": "phase-down",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the kind of Watch of oil use"
+      },
+      "growth": {
+        "v": 0.02284817739564793,
+        "d": "2%",
+        "src": ["ei"],
+        "m": "yearly growth of the observed deployment of oil use"
+      },
+      "climate_less": {
+        "v": 0.354,
+        "d": "35%",
+        "src": ["iea_weo"],
+        "m": "how much less Oil a climate-aligned pathway deploys worldwide by 2035 than current policies (IEA Net Zero vs Current Policies)"
+      },
+      "climate_year": {
+        "v": 2035,
+        "d": "2035",
+        "src": ["iea_weo"],
+        "m": "the year the climate-aligned comparison for Oil refers to"
       },
       "review": {
         "v": "single_indicator",
@@ -12087,6 +12363,42 @@
         "d": "demand adequacy",
         "src": ["neis_strategy", "ember", "iea_weo"],
         "m": "the largest of the deployment-need measures of solar power"
+      },
+      "case": {
+        "v": "climate",
+        "d": "climate",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "why solar power needs more deployment (the deployment case, strongest first)"
+      },
+      "case_security": {
+        "v": 0.12,
+        "d": "12",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the energy security case for deploying solar power (0-100)"
+      },
+      "case_climate": {
+        "v": 0.53,
+        "d": "53",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the climate case for deploying solar power (0-100)"
+      },
+      "case_demand": {
+        "v": 0.49,
+        "d": "49",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the demand growth case for deploying solar power (0-100)"
+      },
+      "watch_kind": {
+        "v": "strong_momentum",
+        "d": "already growing fast",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the kind of Watch of solar power"
+      },
+      "growth": {
+        "v": 0.22791779029136672,
+        "d": "23%",
+        "src": ["ember"],
+        "m": "yearly growth of the observed deployment of solar power"
       }
     },
     "solar-recovery": {
@@ -13346,6 +13658,42 @@
         "d": "demand adequacy",
         "src": ["neis_strategy", "ember", "iea_weo"],
         "m": "the largest of the deployment-need measures of wind power"
+      },
+      "case": {
+        "v": "demand",
+        "d": "demand growth",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "why wind power needs more deployment (the deployment case, strongest first)"
+      },
+      "case_security": {
+        "v": 0.12,
+        "d": "12",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the energy security case for deploying wind power (0-100)"
+      },
+      "case_climate": {
+        "v": 0.26,
+        "d": "26",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the climate case for deploying wind power (0-100)"
+      },
+      "case_demand": {
+        "v": 0.53,
+        "d": "53",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the demand growth case for deploying wind power (0-100)"
+      },
+      "watch_kind": {
+        "v": "low_need",
+        "d": "low need",
+        "src": ["neis_strategy", "ember", "iea_weo"],
+        "m": "the kind of Watch of wind power"
+      },
+      "growth": {
+        "v": 0.060294306944324916,
+        "d": "6%",
+        "src": ["ember"],
+        "m": "yearly growth of the observed deployment of wind power"
       }
     },
     "wind-recovery": {
@@ -13782,6 +14130,38 @@
       "src": ["neis_strategy"],
       "m": "deployment steps below the Accelerate bar, by deployment need",
       "k": ["nuclear-deployment", "electric-grid-deployment", "solar-deployment", "oil-deployment", "geothermal-deployment", "coal-deployment", "wind-deployment", "green-hydrogen-deployment", "electric-vehicles-deployment"]
+    },
+    "watch_phase_down": {
+      "v": ["oil use", "coal power and use"],
+      "d": "oil use and coal power and use",
+      "n": 2,
+      "src": ["neis_strategy"],
+      "m": "deployment Watch steps to plan a phase-down of (a climate-aligned pathway deploys substantially less by 2035)",
+      "k": ["oil-deployment", "coal-deployment"]
+    },
+    "watch_momentum": {
+      "v": ["solar power"],
+      "d": "solar power",
+      "n": 1,
+      "src": ["neis_strategy"],
+      "m": "deployment Watch steps already growing fast (or meeting their national target)",
+      "k": ["solar-deployment"]
+    },
+    "watch_strong_case": {
+      "v": ["grid networks"],
+      "d": "grid networks",
+      "n": 1,
+      "src": ["neis_strategy"],
+      "m": "deployment Watch steps with a strong case on one ground, though overall need is below the bar",
+      "k": ["electric-grid-deployment"]
+    },
+    "watch_low_need": {
+      "v": ["nuclear power", "geothermal power and heat", "wind power", "clean hydrogen production and use", "EV adoption and charging"],
+      "d": "nuclear power; geothermal power and heat; wind power; clean hydrogen production and use; and EV adoption and charging",
+      "n": 5,
+      "src": ["neis_strategy"],
+      "m": "deployment Watch steps with low need and no strong case",
+      "k": ["nuclear-deployment", "geothermal-deployment", "wind-deployment", "green-hydrogen-deployment", "electric-vehicles-deployment"]
     },
     "not_assessed": {
       "v": ["coal recovery", "grid-equipment recycling", "EV recycling", "gas recovery", "geothermal resource development", "geothermal refining", "geothermal plant components", "geothermal power-plant equipment", "geothermal recovery", "electrolyser mineral mining", "PGM and catalyst refining", "electrolyser stacks", "electrolyser systems", "stack and catalyst recycling", "spent-fuel reprocessing", "PV module recycling", "wind mineral mining", "wind-turbine recycling"],

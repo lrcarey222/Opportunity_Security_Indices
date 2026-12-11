@@ -1,0 +1,6 @@
+"scenario","status","net_value_pv","fiscal_pv","fiscal_total_nominal","exposure","emissions_mt","afford_pv","jobs","competitive_capacity","partner_benefit_pv","n_interventions","coverage_min","selected","total_shortfall_share","emissions_min"
+"S01_central|emissions_min=0","optimal",553.391156577177,1405.03942314458,1579,3920,18,-200,4500,67.1,340,12,,"GOES_DOM;GRA_FEED;TX_REGION;GRA_PARTNER_B;MAG_DOM_PF;GRA_DOM_LG;NUC_ORDERBOOK;XFMR_WORKFORCE;NUC_FORGINGS;MAG_SOURCE_A;RD_TESTBED;XFMR_PROC",0,0
+"S01_central|emissions_min=20","infeasible",,,,,,,,,,,,"",0.0952380952380952,20
+"S01_central|emissions_min=40","infeasible",,,,,,,,,,,,"",0.536585365853659,40
+"S01_central|emissions_min=60","infeasible",,,,,,,,,,,,"",0.688524590163934,60
+"S01_central|emissions_min=80","infeasible",,,,,,,,,,,,"",0.765432098765432,80

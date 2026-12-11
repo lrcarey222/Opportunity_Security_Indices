@@ -8,7 +8,8 @@ Usage: python scripts/utils/ips_sync_record_ids.py <set_dir> [--check]
 """
 import csv, os, re, sys, collections
 
-KINDS = (("nipo_screen.csv", "entry_id", "nipo_ids"), ("pams_screen.csv", "policy_id", "pams_ids"),
+KINDS = (("nipo_screen.csv", "entry_id", "nipo_ids"), ("nipo_screen_register.csv", "entry_id", "nipo_ids"),
+         ("pams_screen.csv", "policy_id", "pams_ids"),
          ("eu_nipo_screen.csv", "entry_id", "eu_nipo_ids"), ("eu_pams_screen.csv", "policy_id", "eu_pams_ids"))
 
 
@@ -18,7 +19,8 @@ def screen_ids(set_dir):
         p = os.path.join(set_dir, f)
         if not os.path.exists(p):
             continue
-        present.append(key)
+        if key not in present:
+            present.append(key)
         for r in csv.DictReader(open(p, encoding="utf-8")):
             if r["decision"] == "programme":
                 out[r["record_id"]].setdefault(key, set()).add(int(r[col]))

@@ -1,0 +1,8 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+Eskom guarantee framework,,,,,FALSE,,,,,Guarantee exposure is a memo item: the debt-relief advances already carry the support (avoid double counting)
+Eskom,Coal|Deployment:0.75;Electric Grid|Deployment:0.2;Nuclear|Deployment:0.05,,,,,,,,,"Eskom support split by asset base (coal fleet incl. Medupi and Kusile, transmission, Koeberg); indicative"
+Strategic industrial projects,,,,,FALSE,,,,,Section 12I is a general industrial allowance with no published energy share
+Diesel refund,Oil|Deployment,,,,,,,FALSE,,Fuel-levy refund to primary-sector diesel users: fossil fuel support
+Automotive Production and Development|Automotive Investment Scheme,Transport (non-EV)|All,,none,,,,,FALSE,,General vehicle assembly and components (as Brazil regional automotive regime)
+Solar energy tax credit,,,,,,,,TRUE,,Household rooftop solar credit
+Enhanced renewable energy incentive|Renewable energy allowance,Solar|Deployment:0.6;Wind|Deployment:0.4,,,,,,,,,Renewable capital allowances: mostly solar PV and wind; split indicative

@@ -1,0 +1,24 @@
+register_policy_id,policy_name,decision,record_id,reason
+NIPO-AUS-BATTERY-BREAKTHROUGH-INITIATIVE,Battery Breakthrough Initiative,fold,AUS-BATTERY-BREAKTHROUGH,
+NIPO-AUS-CEFC-FUND-INVESTMENTS,CEFC fund investments,fold,AUS-CEFC,CEFC commitments to infrastructure and climate funds
+NIPO-AUS-CRITICAL-MINERALS-FACILITY,Critical Minerals Facility,fold,AUS-CRITICAL-MINERALS-FINANCE,Budget increase of the EFA Critical Minerals Facility
+NIPO-AUS-GREEN-ALUMINIUM-PRODUCTION-CREDIT,Green Aluminium Production Credit,fold,AUS-ALUMINIUM-SUPPORT,Named in the aluminium support record (a bundle; see ips_granularity_worklist)
+NIPO-AUS-NET-ZERO-FUND,Net Zero Fund,fold,AUS-NRFC,AUD 5bn Net Zero Fund within the National Reconstruction Fund (verify scope)
+NIPO-AUS-ZERO-INTEREST-LOANS-FOR-FUEL-FERTILISER-AND-LOGI,"Zero-interest loans for fuel, fertiliser and logistics",fold,AUS-FUEL-SECURITY-FACILITY,2026 fuel-security response alongside the Fuel and Fertiliser Security Facility (verify)
+NIPO-AUS-GAS-RESERVATION-REQUIREMENT-FOR-LNG-EXPORTS,Gas reservation requirement for LNG exports,new,AUS-GAS-RESERVATION,
+NIPO-AUS-BIOSECURITY-COST-RECOVERY-CHARGE-ON-IMPORTS,Biosecurity cost recovery charge on imports,exclude,,General import charge; not an instrument for these cells
+NIPO-AUS-CLEANER-FUELS-PROGRAM,Cleaner Fuels Program,exclude,,Low-carbon liquid fuels; not one of the 11 technologies
+NIPO-AUS-DEFENCE-INDUSTRY-GROWTH-FACILITY,Defence Industry Growth Facility,exclude,,Defence industry; not one of the 11 technologies
+NIPO-AUS-EFA-EXPORT-FINANCE-GUARANTEE,EFA Export Finance Guarantee,exclude,,Already excluded in nipo_screen.csv (beneficiary unclear)
+NIPO-AUS-EFA-TRADE-FINANCE,EFA trade finance,exclude,,General export finance; not specific to the cells
+NIPO-AUS-FDI-REVIEW-THRESHOLDS,FDI review thresholds,exclude,,Investment screening; not a support instrument
+NIPO-AUS-FUNDING-FOR-FARMERS,Funding for farmers,exclude,,Agriculture
+NIPO-AUS-NORTH-QUEENSLAND-FLOOD-RECOVERY-SUPPORT,North Queensland flood recovery support,exclude,,Disaster relief
+NIPO-AUS-ON-FARM-CONNECTIVITY-PROGRAM,On Farm Connectivity Program,exclude,,Agriculture and telecoms
+NIPO-AUS-SOVEREIGN-INDUSTRY-DEVELOPMENT-FUND-QUEENSLAND,Sovereign Industry Development Fund (Queensland),exclude,,General industry fund; not specific to the 11 technologies
+NIPO-AUS-TARIFF-CONCESSION-ORDER-SYSTEM,Tariff Concession Order system,exclude,,Tariff Concession Order: removes duty where no Australian substitute is made; a liberalising measure
+NIPO-AUS-TEMPORARY-SKILLED-MIGRATION-INCOME-THRESHOLD,Temporary Skilled Migration income threshold,exclude,,General skilled-migration change; not a cell instrument
+NIPO-AUS-TRADE-DEFENCE-CASE-ALUMINIUM-WINDOWS-AND-DOORS,Trade defence case: aluminium windows and doors,exclude,,Building products sharing HS codes with cell goods
+NIPO-AUS-TRADE-DEFENCE-CASE-STEEL-CORNER-BEADS-AND-ANGLES,Trade defence case: steel corner beads and angles,exclude,,Building products sharing HS codes with cell goods
+NIPO-AUS-NORTH-WEST-ENERGY-FUND-QUEENSLAND,North West Energy Fund (Queensland),new,AUS-QLD-NORTH-WEST-ENERGY-FUND,QIC co-investment in generation and storage in north-west Queensland
+NIPO-AUS-SUPPORT-FOR-METAL-MANUFACTURERS,Support for metal manufacturers,fold,AUS-FMIA-INNOVATION-FUND,AUD 750m from the Future Made in Australia Innovation Fund for lower-emissions metals processing (March 2025)

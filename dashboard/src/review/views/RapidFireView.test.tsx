@@ -3,10 +3,12 @@
 // reasons are absent from the page during the round and shown on the review screen with the Explorer link, a comment
 // box and "Report a problem"; one rapid_fire submission per round (also when ended early, completed false) with the
 // open cases at the start; the draft resumes after a reload; a sent round offers to do it again; a build without
-// statements says so. One h1, no bare acronyms or banned words.
+// statements says so. Owner decision 2026-12-07 (rapid fire comes first): the round is step 2 of the main nav, it
+// offers a quiet skip to the cases, and once sent its main button is "Continue to your cases" (through the
+// calibration when unread, to the summary when every assigned case is in). One h1, no bare acronyms or banned words.
 
 import { afterAll, afterEach, beforeAll, describe, expect, it } from 'vitest';
-import { act, cleanup, fireEvent, render, screen, within } from '@testing-library/react';
+import { act, cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { createMemoryRouter, RouterProvider } from 'react-router';
 import { routes } from '../../routes.tsx';
 import { bareAcronyms } from '../../components/testing/acronyms.ts';
@@ -16,6 +18,7 @@ import { validateSubmission } from '../manifest.ts';
 import type { RapidFirePayload, Submission } from '../model.ts';
 import { assignCases } from '../assign.ts';
 import { campaignOf } from '../data/store.ts';
+import { CONTINUE_LABEL, SKIP_LABEL } from '../ReviewLayout.tsx';
 import { rapidFireDraftSlot } from '../storage.ts';
 import { RAPID_TEXT } from './RapidFireView.tsx';
 import { CAMPAIGN_ID, CASES, casesFile, installDomStubs, koreaBatteriesProfile, manifest, resetReviewFixture, useReviewFixture } from './__fixtures__/reviewFixture.ts';
@@ -160,6 +163,15 @@ describe('/review/rapid', () => {
     fireEvent.click(screen.getByTestId('rapid-send'));
     await screen.findByTestId('rapid-thanks');
     expect(screen.getByTestId('rapid-thanks').textContent).toContain(RAPID_TEXT.nothingMore);
+    // the main way on is the cases: through the calibration (unread here) to the first case, above and below the list
+    for (const id of ['rapid-continue', 'rapid-continue-bottom']) {
+      const go = screen.getByTestId(id);
+      expect(go.textContent).toBe(CONTINUE_LABEL);
+      expect(go.getAttribute('href')).toBe(`/review/start?next=${encodeURIComponent('/review/case/CASE_001')}`);
+    }
+    expect(within(screen.getByTestId('rapid-thanks')).getAllByRole('link').map((a) => a.textContent)).toEqual([CONTINUE_LABEL, 'Back to the overview']);
+    // a sent round needs no skip
+    expect(screen.queryByTestId('rapid-skip')).toBeNull();
     const subs = storage.listSubmissions(CAMPAIGN_ID).filter((s) => s.kind === 'rapid_fire') as Submission<'rapid_fire'>[];
     expect(subs).toHaveLength(1);
     expect(validateSubmission(subs[0]).errors).toEqual([]);
@@ -175,7 +187,8 @@ describe('/review/rapid', () => {
     const required = assignCases(p, campaign, CASES).filter((a) => !a.optional).length;
     expect(pl.open_cases_at_start).toBe(required);
     expect(required).toBeGreaterThan(0);
-    expect(storage.loadDraft(...rapidFireDraftSlot(CAMPAIGN_ID, p.reviewer_id))).toBeNull();
+    // an effect drops the draft after the sent screen renders: wait for it (it raced under load)
+    await waitFor(() => expect(storage.loadDraft(...rapidFireDraftSlot(CAMPAIGN_ID, p.reviewer_id))).toBeNull(), T);
     // the comment box is gone; the reasons stay
     expect(within(screen.getByTestId('rapid-list')).queryAllByRole('textbox')).toHaveLength(0);
     expect(screen.getByTestId('rapid-list').textContent).toContain('zqx-basis');
@@ -210,17 +223,53 @@ describe('/review/rapid', () => {
     expect(progress()).toMatch(new RegExp(`^1 of ${N}`));
   });
 
-  it('a build without statements says so', async () => {
+  it('a build without statements says so, and offers the way on to the cases', async () => {
     const { storage } = useReviewFixture(files({}));
     storage.saveProfile(koreaBatteriesProfile());
     renderAt('/review/rapid');
-    await screen.findByText(RAPID_TEXT.noData, {}, T);
+    await screen.findByText(new RegExp(RAPID_TEXT.noData), {}, T);
+    expect(screen.getAllByRole('link', { name: CONTINUE_LABEL })[0].getAttribute('href')).toBe(`/review/start?next=${encodeURIComponent('/review/case/CASE_001')}`);
   });
 
-  it('is linked from the optional row', async () => {
+  it('is step 2 of the main journey: in the main nav right after the profile, with a quiet skip to the cases', async () => {
     setUp();
-    renderAt('/review');
-    const optional = await screen.findByRole('navigation', { name: 'Optional review pages' }, T);
-    expect(within(optional).getByRole('link', { name: 'Rapid fire' }).getAttribute('href')).toBe('/review/rapid');
+    renderAt('/review/rapid');
+    await ready();
+    expect(main().textContent).toContain(RAPID_TEXT.eyebrow);
+    const skip = screen.getByTestId('rapid-skip');
+    expect(skip.textContent).toBe(SKIP_LABEL);
+    expect(skip.getAttribute('href')).toBe(`/review/start?next=${encodeURIComponent('/review/case/CASE_001')}`);
+    const nav = screen.getByRole('navigation', { name: 'Expert review pages' });
+    expect(within(nav).getAllByRole('link').map((a) => a.textContent)).toEqual(['Overview', 'Your profile', 'Rapid fire', 'Your cases']);
+    const optional = screen.getByRole('navigation', { name: 'Optional review pages' });
+    expect(within(optional).queryByRole('link', { name: 'Rapid fire' })).toBeNull();
+    expect(bareAcronyms(main())).toEqual([]);
+    expect(document.body.textContent).not.toMatch(AVOID_RE);
+  });
+
+  it('a sent round, opened again, leads on to the cases first; with every case in, the way on is the summary', async () => {
+    const { storage, p } = setUp();
+    storage.markCalibrationSeen('2026-11-20T00:00:00Z', CAMPAIGN_ID);
+    renderAt('/review/rapid');
+    await ready();
+    for (let i = 0; i < N; i++) press('4');
+    fireEvent.click(await screen.findByTestId('rapid-send'));
+    await screen.findByTestId('rapid-thanks');
+    // the calibration was read: straight to the first case
+    expect(screen.getByTestId('rapid-continue').getAttribute('href')).toBe('/review/case/CASE_001');
+    cleanup();
+    renderAt('/review/rapid');
+    const prev = await screen.findByTestId('rapid-previous', {}, T);
+    expect(within(prev).getAllByRole('link')[0].textContent).toBe(CONTINUE_LABEL);
+    expect(within(prev).getByTestId('rapid-continue').getAttribute('href')).toBe('/review/case/CASE_001');
+    cleanup();
+    // every assigned case in: the way on is the summary
+    const sent = storage.listSubmissions(CAMPAIGN_ID)[0] as Submission;
+    const { campaign } = campaignOf(manifest().campaigns[0], casesFile());
+    for (const a of assignCases(p, campaign, CASES).filter((x) => !x.optional))
+      storage.saveSubmission({ ...sent, submission_id: `SUB-${a.case_id}`, kind: 'case_review', payload: { case_id: a.case_id } } as unknown as Submission);
+    renderAt('/review/rapid');
+    await screen.findByTestId('rapid-previous', {}, T);
+    expect(screen.getByTestId('rapid-continue').getAttribute('href')).toBe('/review/summary');
   });
 });

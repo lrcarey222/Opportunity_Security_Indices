@@ -12,7 +12,16 @@ const OTHER = '#6b7280';
 /** Axis ticks in dollars without a trailing ".0" ($60bn, not $60.0bn). */
 const axisUsd = (v: number) => fmtValue(v, 'usd').replace('.0', '');
 /** Axis tick formatter for a value format. */
-const axisFmt = (f: CodFormat) => (f === 'usd' ? axisUsd : f === 'pct' || f === 'pct2' ? (v: number) => `${Math.round(v * 100)}%` : (v: number) => fmtValue(v, f === 'count' ? 'count' : 'num'));
+const axisFmt = (f: CodFormat) =>
+  f === 'usd'
+    ? axisUsd
+    : f === 'usd_whole'
+      ? (v: number) => fmtValue(v, 'usd_whole')
+      : f === 'pct1'
+        ? (v: number) => `${+(v * 100).toFixed(1)}%`
+        : f === 'pct' || f === 'pct2'
+          ? (v: number) => `${Math.round(v * 100)}%`
+          : (v: number) => fmtValue(v, f === 'count' ? 'count' : 'num');
 const EXPORTS = '#8b9d17';
 const IMPORTS = '#1889b0';
 const BLOC: Record<string, string> = {

@@ -1,0 +1,6 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+centrales de Iberdrola,Gas|Deployment,,,,,,,,,12 combined-cycle gas plants and one wind farm bought from Iberdrola: gas generation
+ISRE.DF.6,Solar|Deployment:0.4;Wind|Deployment:0.4;Geothermal|Deployment:0.2,,,,,,,,,"100% immediate deduction for renewable generation assets (solar, wind and other); split indicative"
+IE.E.3|ISRE.D.1.b,,,,,,,,TRUE,,"EV purchase tax treatment (ISAN exemption, higher ISR deduction): purchase incentive"
+Techos Solares,,,,,,,,TRUE,,Household rooftop solar
+Aportaciones patrimoniales a Pemex|Cobro anticipado de pagar|banca de desarrollo a Pe|Pre-capitalised securities,Oil|Extraction:0.7;Oil|Refining:0.3,,,,,,,,,"Whole-company Pemex support (mostly debt service): split 70% upstream / 30% refining (Dos Bocas and refinery share about 30-37% of injections); indicative"

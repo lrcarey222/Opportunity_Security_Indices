@@ -1,0 +1,11 @@
+{
+  "dataset": "synthetic",
+  "data_status": "synthetic",
+  "inputs_checksum": "194c8e1906ba621300558c8e00f9e76d00122fc90008dc8f0426a98c37f0ad1800968f2b009ef00f00149a27",
+  "git_commit": "443c53de",
+  "solver": "GLPK via Rglpk 0.6.5.1",
+  "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
+  "quick": false,
+  "runtime_seconds": 431.1,
+  "note": "ILLUSTRATIVE ONLY: synthetic inputs; outputs demonstrate model logic, not empirical findings."
+}

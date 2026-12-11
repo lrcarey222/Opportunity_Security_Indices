@@ -179,6 +179,10 @@ words:
     over_prioritized: "Localizing what is not a domestic priority"
     deployment_gap: "Deployment needed faster than policy supports"
   dn_family: {dn_demand: "demand adequacy", dn_policy_gap: "target gap", dn_system: "system need"}
+  # why more deployment is needed (decision_engine.R SP_DEPLOY_CASE_LABEL; the Explorer's grammar.ts DEPLOY_CASE_LABEL)
+  deploy_case: {security: "energy security", climate: "climate", demand: "demand growth", integration: "grid integration"}
+  # the kind of a deployment Watch (deployment_need.R dn_watch_kind; grammar.ts WATCH_REASON_LABEL)
+  watch_kind: {phase_down: "phase-down", strong_momentum: "already growing fast", declining: "deployment falling", strong_deployment_case: "strong case below the bar", low_need: "low need"}
   partner_evidence: {high: "strong", moderate: "moderate", low: "weak", none: "none"}
   # the matrix levels of Figure 3
   matrix_level: {essential: "essential", role: "holds a role, substitutable", relies: "relies on partners", gap: "relies on partners; allied supply falls short"}

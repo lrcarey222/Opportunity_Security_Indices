@@ -150,3 +150,17 @@ test_that("trend peers are neighbours or competitors, and small focus countries 
   expect_equal(tr$rows$value[tr$rows$iso3 == "HRV" & tr$rows$x == 2020], 100)
   expect_equal(tr$rows$level[tr$rows$iso3 == "HRV" & tr$rows$x == 2020], 4e8)
 })
+
+test_that("an indexed trend drops a peer that is near zero in the base year (no 160,000 = 100 lines)", {
+  cfg <- cod_cfg()
+  s <- expand.grid(iso3 = c("USA", "CHN", "TUR", "SWE"), x = 2020:2025, stringsAsFactors = FALSE)
+  lv <- list(USA = c(3, 5, 8, 15, 25, 28.5) * 1e9, CHN = c(60, 80, 90, 70, 50, 40) * 1e9,
+             TUR = c(1e5, 2e8, 2.6e8, 8e6, 1e7, 2e6), SWE = c(0.5, 1, 2, 3, 2, 1) * 1e9)
+  s$value <- unlist(lapply(seq_len(nrow(s)), function(i) lv[[s$iso3[i]]][s$x[i] - 2019]))
+  d <- list(countries = data.frame(iso3 = c("USA", "CHN", "TUR", "SWE"), country = c("United States", "China", "Türkiye", "Sweden")))
+  tr <- cod_trend_rows(s, "USA", c("CHN", "TUR", "SWE"), 2020L, d, cfg)
+  expect_true(tr$indexed)
+  expect_false("TUR" %in% tr$shown)                       # 100k in 2020 against 260m at its peak
+  expect_true(all(c("USA", "CHN", "SWE") %in% tr$shown))
+  expect_lt(max(tr$rows$value), 2000)
+})

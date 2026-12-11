@@ -5,7 +5,7 @@ COD_DW_COL <- list(navy = "#001f3e", orange = "#f58229", blue = "#1189b1", green
                    light = "#c9cfd4")
 COD_BLOC_COL <- c(`U.S.-leaning` = "#1189b1", `China-leaning` = "#f58229", Nonaligned = "#646e77", Others = "#c9cfd4")
 
-cod_dw_number_format <- function(fmt) switch(fmt, pct = "0%", pct2 = "0.00%", usd = "$0.[0]a", usd_mwh = "$0", num = "0,0.[0]", count = "0,0", "0,0")
+cod_dw_number_format <- function(fmt) switch(fmt, pct = "0%", pct2 = "0.00%", usd = "$0.[0]a", usd_mwh = "$0", pct1 = "0.0%", usd_whole = "$0,0", num = "0,0.[0]", count = "0,0", "0,0")
 
 cod_dw_spec <- function(spec, byline = "NEIS / RMI") {
   ch <- spec$chart; r <- spec$rows

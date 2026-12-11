@@ -488,7 +488,9 @@ export function validateGoldenCases(obj: unknown): ValidationResult {
 
 // ---- submissions --------------------------------------------------------------------------------------------
 
-export const SUBMISSION_KINDS: readonly SubmissionKind[] = ['case_review', 'method_feedback', 'framework_answer', 'decision_use', 'threat_review', 'data_issue', 'break_model', 'rapid_fire'];
+// re-exported from its own module so the submission sink does not import this file (submissionKinds.ts)
+export { SUBMISSION_KINDS } from './submissionKinds.ts';
+import { SUBMISSION_KINDS } from './submissionKinds.ts';
 const SEVERITIES = ['cosmetic', 'minor', 'material', 'critical'];
 const ISSUE_TYPES = ['data', 'method', 'context', 'framework', 'actionability', 'insufficient_evidence', 'decision_rule'];
 

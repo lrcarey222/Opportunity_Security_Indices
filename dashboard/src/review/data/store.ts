@@ -315,7 +315,7 @@ export class ReviewStore {
     return this.load(FLAGS_FILE, 'The intelligence flags', (x) => (isObj(x) && x.schema === FLAGS_SCHEMA && Array.isArray(x.flags) ? [] : ['an aib-intelligence-flags document required']));
   }
 
-  /** The rapid-fire statements (/review/rapid; optional work, so a missing file is a NETWORK error the page can explain). */
+  /** The rapid-fire statements (/review/rapid; step 2 of the journey but never a gate, so a missing file is a NETWORK error the page can explain and step past). */
   rapidFire(): Promise<RapidFireFile> {
     return this.load(RAPID_FIRE_FILE, 'The rapid-fire statements', checkRapidFireFile);
   }

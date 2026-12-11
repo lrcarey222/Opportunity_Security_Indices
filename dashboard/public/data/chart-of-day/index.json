@@ -13,7 +13,8 @@
       "tech": "All",
       "stage": "Deployment",
       "key": "ei_power_mix:electricity_by_source:share_of_total:All:Deployment:MYS",
-      "file": "2026-12-13.json"
+      "file": "2026-12-13.json",
+      "news_event": ""
     },
     {
       "date": "2026-12-12",
@@ -26,7 +27,8 @@
       "tech": "Electric Vehicles",
       "stage": "Deployment",
       "key": "ev_sales_mix:ev_car_sales:level:Electric Vehicles:Deployment:KOR",
-      "file": "2026-12-12.json"
+      "file": "2026-12-12.json",
+      "news_event": ""
     },
     {
       "date": "2026-12-11",
@@ -39,33 +41,36 @@
       "tech": "Wind",
       "stage": "Refining",
       "key": "export_share_trend:world_export_share:share_of_world:Wind:Refining:CAN",
-      "file": "2026-12-11.json"
+      "file": "2026-12-11.json",
+      "news_event": ""
     },
     {
       "date": "2026-12-10",
-      "title": "The UAE's investment in new solar projects grew 3.6-fold between 2020 and 2025, faster than Israel, Jordan and Lebanon",
-      "template": "investment_trend",
-      "period": "2020-2025",
-      "chart": "lines",
-      "iso3": "ARE",
-      "country": "United Arab Emirates",
-      "tech": "Solar",
-      "stage": "Deployment",
-      "key": "investment_trend:annual_investment:level:Solar:Deployment:ARE",
-      "file": "2026-12-10.json"
+      "title": "Clean investment in California came to 1.1% of its economy in the four quarters to June 2026, 19th of the 50 states and DC (US: 0.9%)",
+      "template": "state_clean_investment",
+      "period": "the four quarters to June 2026",
+      "chart": "bar",
+      "iso3": "USA",
+      "country": "California",
+      "tech": "All",
+      "stage": "All",
+      "key": "state_clean_investment:CA:per_gdp:All:All:USA",
+      "file": "2026-12-10.json",
+      "news_event": "cdba7a15-9035-4f0a-a0cb-ddaa21ef005e"
     },
     {
       "date": "2026-12-09",
-      "title": "Solar was 95% of the 3.9 GW of clean power South Korea added in 2025",
-      "template": "gcim_power",
-      "period": "2025",
-      "chart": "stacked_bar",
-      "iso3": "KOR",
-      "country": "South Korea",
-      "tech": "All",
-      "stage": "Deployment",
-      "key": "gcim_power:clean_power_additions:level:All:Deployment:KOR",
-      "file": "2026-12-09.json"
+      "title": "Grid projects got $41.4bn in federal loans and loan guarantees in FY2021-25, 37% of the total, the most of any technology",
+      "template": "fed_loans",
+      "period": "FY2021-FY2025",
+      "chart": "bar",
+      "iso3": "USA",
+      "country": "United States",
+      "tech": "Electric Grid",
+      "stage": "All",
+      "key": "fed_loans:loan_face_value:level:Electric Grid:All:USA",
+      "file": "2026-12-09.json",
+      "news_event": "7ec98ada-d0bb-4639-b744-4890de27af7c"
     },
     {
       "date": "2026-12-08",
@@ -78,7 +83,8 @@
       "tech": "Electric Vehicles",
       "stage": "Deployment",
       "key": "ev_sales_mix:ev_car_sales:level:Electric Vehicles:Deployment:USA",
-      "file": "2026-12-08.json"
+      "file": "2026-12-08.json",
+      "news_event": ""
     },
     {
       "date": "2026-12-07",
@@ -91,7 +97,8 @@
       "tech": "Solar",
       "stage": "Refining",
       "key": "customers:exports_by_partner:share_of_total:Solar:Refining:JPN",
-      "file": "2026-12-07.json"
+      "file": "2026-12-07.json",
+      "news_event": ""
     },
     {
       "date": "2026-12-06",
@@ -104,7 +111,8 @@
       "tech": "Wind",
       "stage": "All",
       "key": "stage_balance:exports_imports:level:Wind:All:DEU",
-      "file": "2026-12-06.json"
+      "file": "2026-12-06.json",
+      "news_event": ""
     },
     {
       "date": "2026-12-05",
@@ -117,7 +125,8 @@
       "tech": "All",
       "stage": "Deployment",
       "key": "ei_power_mix:electricity_by_source:share_of_total:All:Deployment:KOR",
-      "file": "2026-12-05.json"
+      "file": "2026-12-05.json",
+      "news_event": ""
     },
     {
       "date": "2026-12-04",
@@ -130,7 +139,8 @@
       "tech": "Semiconductors",
       "stage": "Assembly",
       "key": "suppliers:imports_by_partner:share_of_total:Semiconductors:Assembly:GBR",
-      "file": "2026-12-04.json"
+      "file": "2026-12-04.json",
+      "news_event": ""
     },
     {
       "date": "2026-12-03",
@@ -143,7 +153,8 @@
       "tech": "Solar",
       "stage": "Extraction",
       "key": "export_share_trend:world_export_share:share_of_world:Solar:Extraction:CHL",
-      "file": "2026-12-03.json"
+      "file": "2026-12-03.json",
+      "news_event": ""
     },
     {
       "date": "2026-12-02",
@@ -156,7 +167,8 @@
       "tech": "Batteries",
       "stage": "All",
       "key": "stage_balance:exports_imports:level:Batteries:All:IDN",
-      "file": "2026-12-02.json"
+      "file": "2026-12-02.json",
+      "news_event": ""
     },
     {
       "date": "2026-12-01",
@@ -169,7 +181,8 @@
       "tech": "Rare Earths",
       "stage": "Refining",
       "key": "mineral_outlook:world_supply_share_outlook:share_of_world:Rare Earths:Refining:USA",
-      "file": "2026-12-01.json"
+      "file": "2026-12-01.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-30",
@@ -182,7 +195,8 @@
       "tech": "All",
       "stage": "Deployment",
       "key": "ei_power_mix:electricity_by_source:share_of_total:All:Deployment:ZAF",
-      "file": "2026-11-30.json"
+      "file": "2026-11-30.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-29",
@@ -195,7 +209,8 @@
       "tech": "Electric Grid",
       "stage": "All",
       "key": "policy_leaders:support_measures_count:count:Electric Grid:All:AUS",
-      "file": "2026-11-29.json"
+      "file": "2026-11-29.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-28",
@@ -208,7 +223,8 @@
       "tech": "All",
       "stage": "All",
       "key": "fdi_projects:factories_abroad:count:All:All:FRA",
-      "file": "2026-11-28.json"
+      "file": "2026-11-28.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-27",
@@ -221,7 +237,8 @@
       "tech": "Gas",
       "stage": "Assembly",
       "key": "suppliers:imports_by_partner:share_of_total:Gas:Assembly:GBR",
-      "file": "2026-11-27.json"
+      "file": "2026-11-27.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-26",
@@ -234,7 +251,8 @@
       "tech": "All",
       "stage": "Deployment",
       "key": "gcim_power:clean_power_additions:level:All:Deployment:CHL",
-      "file": "2026-11-26.json"
+      "file": "2026-11-26.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-25",
@@ -247,7 +265,8 @@
       "tech": "Batteries",
       "stage": "All",
       "key": "stage_balance:exports_imports:level:Batteries:All:JPN",
-      "file": "2026-11-25.json"
+      "file": "2026-11-25.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-24",
@@ -260,7 +279,8 @@
       "tech": "Electric Vehicles",
       "stage": "Assembly",
       "key": "customers:exports_by_partner:share_of_total:Electric Vehicles:Assembly:ITA",
-      "file": "2026-11-24.json"
+      "file": "2026-11-24.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-23",
@@ -273,7 +293,8 @@
       "tech": "Electric Grid",
       "stage": "All",
       "key": "policy_mix:policy_measures_by_type:count:Electric Grid:All:AUS",
-      "file": "2026-11-23.json"
+      "file": "2026-11-23.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-22",
@@ -286,7 +307,8 @@
       "tech": "All",
       "stage": "All",
       "key": "china_shift:china_import_share_change:change:All:All:CAN",
-      "file": "2026-11-22.json"
+      "file": "2026-11-22.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-21",
@@ -299,7 +321,8 @@
       "tech": "Batteries",
       "stage": "Extraction",
       "key": "suppliers:imports_by_partner:share_of_total:Batteries:Extraction:USA",
-      "file": "2026-11-21.json"
+      "file": "2026-11-21.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-20",
@@ -312,7 +335,8 @@
       "tech": "All",
       "stage": "Deployment",
       "key": "ei_power_mix:electricity_by_source:share_of_total:All:Deployment:AUS",
-      "file": "2026-11-20.json"
+      "file": "2026-11-20.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-19",
@@ -325,7 +349,8 @@
       "tech": "Solar",
       "stage": "Deployment",
       "key": "investment_trend:annual_investment:level:Solar:Deployment:HRV",
-      "file": "2026-11-19.json"
+      "file": "2026-11-19.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-18",
@@ -338,7 +363,8 @@
       "tech": "Solar",
       "stage": "Components",
       "key": "leaderboard:trade_exports_share:share_of_world:Solar:Components:MYS",
-      "file": "2026-11-18.json"
+      "file": "2026-11-18.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-17",
@@ -351,7 +377,8 @@
       "tech": "Batteries",
       "stage": "All",
       "key": "stage_balance:exports_imports:level:Batteries:All:IND",
-      "file": "2026-11-17.json"
+      "file": "2026-11-17.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-16",
@@ -364,7 +391,8 @@
       "tech": "Batteries",
       "stage": "All",
       "key": "policy_leaders:support_measures_count:count:Batteries:All:GBR",
-      "file": "2026-11-16.json"
+      "file": "2026-11-16.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-15",
@@ -377,7 +405,8 @@
       "tech": "All",
       "stage": "All",
       "key": "fdi_projects:factories_hosted:count:All:All:USA",
-      "file": "2026-11-15.json"
+      "file": "2026-11-15.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-14",
@@ -390,7 +419,8 @@
       "tech": "Wind",
       "stage": "All",
       "key": "ei_trend:wind_twh:level:Wind:All:FRA",
-      "file": "2026-11-14.json"
+      "file": "2026-11-14.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-13",
@@ -403,7 +433,8 @@
       "tech": "Batteries",
       "stage": "Components",
       "key": "export_share_trend:world_export_share:share_of_world:Batteries:Components:CAN",
-      "file": "2026-11-13.json"
+      "file": "2026-11-13.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-12",
@@ -416,7 +447,8 @@
       "tech": "Batteries",
       "stage": "All",
       "key": "policy_leaders:support_measures_count:count:Batteries:All:KOR",
-      "file": "2026-11-12.json"
+      "file": "2026-11-12.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-11",
@@ -429,7 +461,8 @@
       "tech": "Electric Grid",
       "stage": "Extraction",
       "key": "export_share_trend:world_export_share:share_of_world:Electric Grid:Extraction:AUS",
-      "file": "2026-11-11.json"
+      "file": "2026-11-11.json",
+      "news_event": ""
     },
     {
       "date": "2026-11-10",
@@ -442,7 +475,8 @@
       "tech": "All",
       "stage": "All",
       "key": "china_shift:china_import_share_change:change:All:All:JPN",
-      "file": "2026-11-10.json"
+      "file": "2026-11-10.json",
+      "news_event": ""
     }
   ]
 }

@@ -7,6 +7,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router';
 import { useTitle } from '../shell/title.ts';
 import { BlocLegend, ChartOfDayFigure, SeriesLegend, ShiftLegend, TradeLegend } from './ChartOfDayFigure.tsx';
+import { NewsHook } from './NewsHook.tsx';
 import { loadDay, loadIndex, longDate, pickDay, publishedDays, todayIso, type CodIndexDay, type CodSpec } from './data.ts';
 
 type State = { status: 'loading' } | { status: 'error'; message: string } | { status: 'ready'; days: CodIndexDay[] };
@@ -44,6 +45,7 @@ export function useCodDay(day: CodIndexDay | null): CodSpec | null | 'error' {
 export function ChartCardBody({ spec, compact = false }: { spec: CodSpec; compact?: boolean }) {
   return (
     <>
+      <NewsHook spec={spec} className={compact ? 'mb-2 text-xs' : 'mb-3 text-sm'} />
       <h2 className={compact ? 'text-lg font-medium leading-snug text-paper' : 'text-xl font-medium leading-snug text-paper sm:text-2xl'} data-testid="cod-title">
         {spec.title}
       </h2>
@@ -132,9 +134,10 @@ export default function ChartOfDayView() {
               </>
             )}
           </article>
-          <p className="mt-3 text-xs text-paper-mute">
-            A new chart every day, chosen at random from raw data (trade, investment, minerals and costs), with more weight given to the countries,
-            technologies and supply-chain steps the allied industrial base analysis focuses on.
+          <p className="mt-3 text-xs text-paper-mute" data-testid="cod-about">
+            {spec && spec !== 'error' && spec.news
+              ? 'A new chart every day from raw data (trade, investment, minerals and costs). Today’s was chosen to match a top story in the NEIS Brief, the NEIS Center’s daily intelligence briefing; the chart shows the data behind the story, not the story itself.'
+              : 'A new chart every day, chosen at random from raw data (trade, investment, minerals and costs), with more weight given to the countries, technologies and supply-chain steps the allied industrial base analysis focuses on.'}
           </p>
         </>
       )}

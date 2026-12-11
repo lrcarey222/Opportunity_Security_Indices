@@ -49,6 +49,8 @@ Pilot records: [country_briefs_pilot_report.md](country_briefs_pilot_report.md),
 | [QC_REVIEWER_GUIDE.md](QC_REVIEWER_GUIDE.md) | For reviewers using `/review` |
 | [QC_ADMIN_GUIDE.md](QC_ADMIN_GUIDE.md) | Running a review campaign and `/review/admin` |
 | [QC_DEPLOYMENT.md](QC_DEPLOYMENT.md) | Hosting, storage modes, release identity |
+| [QC_FIREBASE.md](QC_FIREBASE.md) | The review intake for round 1: a Firebase Realtime Database with add-only rules generated from the campaign config, test sender, build, export |
+| [QC_POWER_AUTOMATE.md](QC_POWER_AUTOMATE.md) | The fallback review intake: Power Automate flow to a restricted SharePoint library (chosen, then replaced by Firebase, 2026-12-07) |
 | [QC_RELEASE_CHECKLIST.md](QC_RELEASE_CHECKLIST.md) | Gate a release passes before publication (draft) |
 | [QC_UX_REVIEW.md](QC_UX_REVIEW.md) | Review-flow UX notes and open decisions |
 | [qc_audit/](qc_audit/QC_EVIDENCE_CATALOGUE.md) | Audit notes behind the QC design |

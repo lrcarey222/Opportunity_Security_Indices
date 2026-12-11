@@ -121,7 +121,7 @@ records:
     policy_name: "DOE battery materials processing, manufacturing and recycling grants (Infrastructure Investment and Jobs Act), rounds 2022 and 2024"
     source_database: gta_nipo
     source_ids: [BIL-40207]
-    nipo_ids: [111372, 111375, 111380, 111381, 111384, 111385, 111386, 111387, 111388, 111393, 111395, 111396, 111397, 111399, 111400, 111401, 111402, 111403, 111404, 139711, 139712, 139713, 139714, 139718, 139719, 139720, 139721, 139722, 139723, 139724, 139725, 139726, 139727, 139728, 139729, 139730, 139731, 139732, 139733]
+    nipo_ids: [111372, 111375, 111380, 111381, 111384, 111385, 111386, 111387, 111388, 111393, 111395, 111396, 111397, 111399, 111400, 111401, 111402, 111403, 111404, 139711, 139712, 139713, 139714, 139718, 139719, 139720, 139721, 139722, 139723, 139724, 139725, 139726, 139727, 139728, 139729, 139730, 139731, 139732, 139733, 153672]
     announcement_date: 2021-11-15
     status: awarded
     instrument_type_raw: "Financial grants (DOE)"
@@ -318,7 +318,7 @@ records:
     policy_name: "BIS restriction on exports of black mass (and tungsten scrap)"
     source_database: gta_nipo
     source_ids: [USKR-28]
-    nipo_ids: [158276]
+    nipo_ids: [158080, 158276]
     implementation_date: 2026-08-27
     status: in_force
     instrument_type_raw: "Local supply requirement for exports"
@@ -900,6 +900,7 @@ records:
     policy_name: "Section 232 copper tariffs (50% on semi-finished products and certain articles; refined copper phased in from 2027)"
     source_database: neis_policy_evidence
     source_ids: [CCRM-38, USCA-11]
+    nipo_ids: [143389, 143390, 143391, 143392, 148010]
     implementation_date: 2025-08-01
     status: in_force
     instrument_type_raw: "Section 232 duty"
@@ -1345,6 +1346,7 @@ records:
     record_status: pilot_unreviewed
 
   - policy_id: US-RURAL-TRIBAL-ENERGY-FINANCE
+    nipo_ids: [154125]
     country: USA
     policy_name: "Federal rural and tribal clean-energy finance: USDA rural electric loans (IRA sec. 22001), REAP, Energy Efficiency and Conservation Loans, High Energy Cost Grants, Rural Clean Energy Initiative; DOE Tribal Energy Program"
     source_database: iea_pams
@@ -1434,6 +1436,7 @@ records:
     record_status: pilot_unreviewed
 
   - policy_id: US-MINERALS-PERMITTING
+    nipo_ids: [144762, 144768, 144769]
     country: USA
     policy_name: "Critical-minerals permitting: 2025 executive order on mineral production, IIJA BLM and Forest Service permitting provisions, Interagency Working Group on Mining Reform"
     source_database: iea_pams
@@ -1638,7 +1641,7 @@ records:
     policy_name: "Section 232 tariffs on imported automobiles, light trucks, parts and medium/heavy trucks (25%), with US-assembly offsets"
     source_database: gta_nipo
     source_ids: [PROC-10908]
-    nipo_ids: [144099, 146567, 144796, 154193, 150033]
+    nipo_ids: [144099, 144702, 144796, 146567, 150032, 150033, 150035, 154193]
     announcement_date: 2025-03-26
     implementation_date: 2025-04-03
     status: in_force
@@ -1751,7 +1754,7 @@ records:
     policy_name: "FTA Low or No Emission Vehicle Program: grants for zero-emission transit buses with Buy America rules"
     source_database: gta_nipo
     source_ids: [FTA-5339C]
-    nipo_ids: [150987, 150971, 150952]
+    nipo_ids: [150912, 150913, 150952, 150971, 150987]
     status: in_force
     instrument_type_raw: "Public procurement localisation"
     instrument_archetype: government_procurement
@@ -1927,7 +1930,7 @@ records:
     policy_name: "DOE rare-earth and critical-material grants: rare-earth demonstration refinery (USD 156m), separation demonstrations, 2025-26 rare-earth supply-chain awards (IIJA sec. 40205)"
     source_database: gta_nipo
     source_ids: [IIJA-40205]
-    nipo_ids: [108922, 151099, 152702, 155768]
+    nipo_ids: [108922, 150712, 151099, 152702, 155768]
     announcement_date: 2021-11-15
     status: awarded
     instrument_type_raw: "Financial grant"
@@ -1951,7 +1954,7 @@ records:
     policy_name: "Defense procurement prohibition on Chinese, Russian, North Korean and Iranian magnets and tungsten (10 USC 4872), extending to mining and refining from 2027"
     source_database: gta_nipo
     source_ids: ["10 USC 4872"]
-    nipo_ids: [71757]
+    nipo_ids: [71757, 157667]
     status: in_force
     instrument_type_raw: "Public procurement restriction"
     instrument_archetype: domestic_content_rule
@@ -2796,7 +2799,7 @@ records:
     policy_name: "DOE Geothermal Technologies Office: FORGE, enhanced-geothermal pilot demonstrations, drilling-cost and resource research"
     source_database: iea_pams
     source_ids: [DOE-GTO]
-    nipo_ids: [101241]
+    nipo_ids: [101241, 153164]
     status: in_force
     instrument_type_raw: "R&D and demonstration funding"
     instrument_archetype: rd_grant_mission
@@ -3151,4 +3154,99 @@ records:
       coverage_band: {value: firm_specific, confidence: high, source: "15 USC 720n"}
       owner: {value: "DOE", confidence: high, source: "15 USC 720n"}
     spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-232-ALUMINIUM-ONSHORING
+    country: USA
+    policy_name: "Section 232 aluminium smelter investment programme: approved smelter builders, expanders or refurbishers may import set volumes of primary aluminium at half the Section 232 rate (Proclamation of 20 July 2026)"
+    source_database: gta_nipo
+    source_ids: [157671, 157672, "Federal Register 2026-14990"]
+    nipo_ids: [157671, 157672]
+    announcement_date: 2026-07-20
+    status: signed
+    instrument_type_raw: "Conditional tariff-rate reduction tied to investment"
+    instrument_archetype: investment_tax_credit
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: high, note: "Primary aluminium, as in US-232-ALUMINIUM."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Federal Register 2026-14990"}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: "Federal Register 2026-14990"}
+      legal_form: {value: executive_action, confidence: high, source: "Federal Register 2026-14990"}
+      owner: {value: "US Department of Commerce", confidence: high, source: "Federal Register 2026-14990"}
+      bundle_design: {value: designed_bundle, confidence: high, source: "Federal Register 2026-14990", evidence: "Paired with the Section 232 aluminium tariff it relieves."}
+      conditionality: {value: performance_linked, confidence: high, source: "Federal Register 2026-14990", evidence: "Reduced-rate volumes tied to an approved onshoring plan."}
+    spillovers: []
+    analyst_notes: "Commerce guidance on applications was pending at announcement (verify)."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-BPS-EQUIPMENT-EO
+    country: USA
+    policy_name: "Executive order declaring a national emergency to secure the bulk-power system (26 August 2026): DOE may prohibit acquisition, import or installation of foreign-produced grid equipment and software with a covered-foreign-entity nexus (69 kV and above)"
+    source_database: gta_nipo
+    source_ids: [159221, 159222, "Federal Register 2026-17843"]
+    nipo_ids: [159221, 159222]
+    announcement_date: 2026-08-26
+    status: authorised
+    instrument_type_raw: "Import and installation prohibition (IEEPA)"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Grid, stage: Assembly, reach: direct, confidence: medium, note: "Transformers, switchgear, control systems for transmission at 69 kV and above."}
+      - {tech: Electric Grid, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "Federal Register 2026-17843"}
+      targeted_constraints: {value: [import_dependence, information_quality], confidence: medium, source: "Federal Register 2026-17843"}
+      legal_form: {value: executive_action, confidence: high, source: "Federal Register 2026-17843"}
+      coverage_band: {value: segment, confidence: medium, source: "Federal Register 2026-17843", evidence: "Not a blanket ban: case-by-case DOE prohibitions; distribution excluded."}
+      owner: {value: "US Department of Energy (CESER)", confidence: high, source: "Federal Register 2026-17843"}
+    spillovers: []
+    analyst_notes: "Successor to EO 13920 (2020, suspended 2021). Order number reported as 14420 or 14421 (verify)."
+    record_status: pilot_unreviewed
+
+  - policy_id: US-EXIM-SCRI
+    country: USA
+    policy_name: "EXIM Supply Chain Resiliency Initiative (January 2025): EXIM finance for overseas critical-mineral and rare-earth projects with long-term offtake to US manufacturers (domestic projects through Make More in America)"
+    source_database: gta_nipo
+    source_ids: [143032, "EXIM Supply Chain Resiliency Initiative"]
+    nipo_ids: [143032]
+    announcement_date: 2025-01-13
+    status: in_force
+    instrument_type_raw: "Export credit agency loans tied to offtake"
+    instrument_archetype: concessional_loan
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Refining, reach: indirect, confidence: medium, note: "Secures processed battery minerals for US plants; the projects are abroad."}
+      - {tech: Electric Vehicles, stage: Refining, reach: indirect, confidence: low, note: "Rare earths for magnets."}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "EXIM Supply Chain Resiliency Initiative"}
+      targeted_constraints: {value: [import_dependence, high_capital_cost], confidence: medium, source: "EXIM Supply Chain Resiliency Initiative"}
+      legal_form: {value: executive_action, confidence: medium, source: "EXIM Supply Chain Resiliency Initiative"}
+      coverage_band: {value: segment, confidence: medium, source: "EXIM Supply Chain Resiliency Initiative"}
+      owner: {value: "Export-Import Bank of the United States", confidence: high, source: "EXIM Supply Chain Resiliency Initiative"}
+    spillovers: []
+    record_status: pilot_unreviewed
+
+  - policy_id: US-NDAA-FY26-BATTERY-FEOC
+    country: USA
+    policy_name: "FY2026 NDAA sec. 842 (10 USC 4865): DoD may not procure advanced batteries, cells or key components from foreign entities of concern (from 2028 for new programmes, 2029 standard batteries, 2031 existing programmes); sec. 848 extends covered critical materials"
+    source_database: gta_nipo
+    source_ids: [151788, 151790, 151791, 151792, 151793, "10 USC 4865"]
+    nipo_ids: [151788, 151790, 151791, 151792, 151793]
+    announcement_date: 2025-12-18
+    status: signed
+    instrument_type_raw: "Public procurement restriction"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: indirect, confidence: medium, note: "Defence demand only; phased in from 2028."}
+      - {tech: Batteries, stage: Components, reach: indirect, confidence: low}
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: "10 USC 4865"}
+      targeted_constraints: {value: [import_dependence, demand_creation], confidence: high, source: "10 USC 4865"}
+      legal_form: {value: statute, confidence: high, source: "10 USC 4865"}
+      coverage_band: {value: segment, confidence: high, source: analyst, evidence: "Defence procurement only."}
+      owner: {value: "Department of War", confidence: high, source: "10 USC 4865"}
+    spillovers: []
+    analyst_notes: "Sec. 848 (covered critical materials mined, refined or separated in covered nations) extends US-DFARS-MAGNET-RESTRICTION; not recorded separately."
     record_status: pilot_unreviewed

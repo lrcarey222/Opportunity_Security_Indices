@@ -1,4 +1,7 @@
-// /review/rapid: the rapid-fire round (optional; docs/QC_REVIEWER_GUIDE.md "Rapid fire"). About 30 short statements
+// /review/rapid: the rapid-fire round (docs/QC_REVIEWER_GUIDE.md "Rapid fire"). Owner decision 2026-12-07: it comes
+// first, right after the profile (step 2 of the journey), but is never a gate: the page offers "Skip to your cases",
+// and once a round is sent the main button is "Continue to your cases" (ReviewLayout.tsx casesAction: through the
+// calibration when unread, to the summary when every assigned case is in). About 30 short statements
 // drawn from the Explorer's results (public/data/review/rapid_fire.json through ReviewStore.rapidFire()), one at a
 // time in an order shuffled per reviewer (rapidFireFlow.ts). Five answer buttons and a separate Skip (neutral is an
 // opinion, a skip is not); an answer moves on at once. Keys 1-5 answer, S skips; Back revises the previous answer;
@@ -9,6 +12,7 @@
 // The round autosaves to this browser after every answer (storage.ts rapidFireDraftSlot) and resumes on return.
 // It needs a saved reviewer profile but not the calibration screen, and is allowed at any time: no statement is
 // about the subject of a review case, so the cases stay unanswered; the open cases at the start are recorded.
+// Leaving the round re-reads the layout's state (ctx.refresh), so the home page knows a round is under way.
 
 import { useCallback, useEffect, useMemo, useReducer, useRef, useState } from 'react';
 import { Link } from 'react-router';
@@ -20,7 +24,7 @@ import { IssueReportDialog } from '../components/IssueReportDialog.tsx';
 import { newSubmission } from '../context.ts';
 import { reviewStore } from '../data/store.ts';
 import { RAPID_FIRE_RATING_LABEL, RAPID_FIRE_RATINGS, RAPID_FIRE_SKIP, type RapidFireAnswer, type RapidFireFile, type RapidFirePayload, type RapidFireRating, type RapidFireStatement, type Submission } from '../model.ts';
-import { MODULE, REVIEW_DEEPER_LINKS, REVIEW_PATH, useReviewCtx, withQuery } from '../ReviewLayout.tsx';
+import { casesAction, CONTINUE_LABEL, MODULE, REVIEW_PATH, SKIP_LABEL, useReviewCtx, withQuery } from '../ReviewLayout.tsx';
 import {
   draftOf,
   initialRapidFireState,
@@ -42,6 +46,7 @@ import { rapidFireDraftSlot } from '../storage.ts';
 /** The page's words (tests check them for banned words and bare acronyms). */
 export const RAPID_TEXT = {
   title: 'Rapid fire',
+  eyebrow: 'Step 2 of 4',
   lede: (n: number) => {
     const m = Math.max(1, Math.round(n / 6));
     return `${n} short statements drawn from the Explorer’s results. Answer on instinct: about ${m} ${m === 1 ? 'minute' : 'minutes'}.`;
@@ -62,9 +67,10 @@ export const RAPID_TEXT = {
   paused: 'The Explorer’s reasons are still hidden, so you can carry on where you stopped. Once you see them the round is closed: you can send what you have answered, but not add to it.',
   thanks: 'Thank you: your answers are recorded.',
   nothingMore: 'Nothing more is required.',
+  next: 'When you are ready, your assigned cases are next.',
   noProfile: 'The rapid-fire round uses your profile to group answers by expertise.',
   noData: 'This build has no rapid-fire statements.',
-  previous: (date: string) => `You sent a round on ${date}. Nothing more is required; you can do the round again, and only your latest round counts.`,
+  previous: (date: string) => `You sent a round on ${date}. Nothing more is required here; you can do the round again, and only your latest round counts.`,
   again: 'Do the round again',
 } as const;
 
@@ -116,7 +122,7 @@ export default function RapidFireView() {
   return (
     <section aria-labelledby="rapid-h" className="max-w-3xl" data-testid="rapid-fire">
       <header className="mb-5">
-        <p className="eyebrow">Optional</p>
+        <p className="eyebrow">{RAPID_TEXT.eyebrow}</p>
         <h2 id="rapid-h" className="mt-1 text-xl font-medium text-paper">
           {RAPID_TEXT.title}
         </h2>
@@ -129,6 +135,13 @@ export default function RapidFireView() {
               {RAPID_TEXT.scale}
             </p>
           </>
+        )}
+        {ctx.profile && ctx.rapidFire !== 'submitted' && (
+          <p className="mt-2 text-sm">
+            <Link className="text-paper-mute underline hover:text-paper" to={casesAction(ctx).to} data-testid="rapid-skip">
+              {SKIP_LABEL}
+            </Link>
+          </p>
         )}
       </header>
       {!ctx.profile ? (
@@ -145,12 +158,18 @@ export default function RapidFireView() {
         <Loading label="Loading the statements…" />
       ) : load.status === 'error' ? (
         load.missing ? (
-          <Notice kind="info">{RAPID_TEXT.noData}</Notice>
+          <Notice kind="info">
+            {RAPID_TEXT.noData} <ContinueLink />
+          </Notice>
         ) : (
-          <Notice kind="error">The statements could not be loaded: {load.message}</Notice>
+          <Notice kind="error">
+            The statements could not be loaded: {load.message} <ContinueLink />
+          </Notice>
         )
       ) : !load.file.statements.length ? (
-        <Notice kind="info">{RAPID_TEXT.noData}</Notice>
+        <Notice kind="info">
+          {RAPID_TEXT.noData} <ContinueLink />
+        </Notice>
       ) : (
         <Round key={`${ctx.profile.reviewer_id}|${load.file.set_sha256}`} file={load.file} reviewerId={ctx.profile.reviewer_id} />
       )}
@@ -158,8 +177,32 @@ export default function RapidFireView() {
   );
 }
 
+/** The way on from the round to the cases (ReviewLayout.tsx casesAction). */
+function ContinueLink() {
+  const ctx = useReviewCtx();
+  return (
+    <Link className="link" to={casesAction(ctx).to}>
+      {CONTINUE_LABEL}
+    </Link>
+  );
+}
+
+/** The main button once a round is sent: on to the cases, through the calibration when unread, or to the summary. */
+function ContinueButton({ testId }: { testId: string }) {
+  const ctx = useReviewCtx();
+  return (
+    <Link className="btn btn-primary btn-sm" to={casesAction(ctx).to} data-testid={testId}>
+      {CONTINUE_LABEL}
+    </Link>
+  );
+}
+
 function Round({ file, reviewerId }: { file: RapidFireFile; reviewerId: string }) {
   const ctx = useReviewCtx();
+  // leaving the round: let the layout re-read the stored draft (the home page offers to resume it)
+  const refreshOnLeave = useRef(ctx.refresh);
+  refreshOnLeave.current = ctx.refresh;
+  useEffect(() => () => refreshOnLeave.current(), []);
   const cid = ctx.campaign.campaign_id;
   const slot = rapidFireDraftSlot(cid, reviewerId);
   const byId = useMemo(() => new Map(file.statements.map((s) => [s.id, s])), [file]);
@@ -236,7 +279,8 @@ function Round({ file, reviewerId }: { file: RapidFireFile; reviewerId: string }
     return (
       <div className="panel p-5" data-testid="rapid-previous">
         <p className="text-sm text-paper-dim">{RAPID_TEXT.previous((previous.submitted_at ?? previous.created_at).slice(0, 10))}</p>
-        <div className="mt-4 flex flex-wrap gap-3">
+        <div className="mt-4 flex flex-wrap items-center gap-3">
+          <ContinueButton testId="rapid-continue" />
           <button
             type="button"
             className="btn btn-ghost btn-sm"
@@ -248,7 +292,7 @@ function Round({ file, reviewerId }: { file: RapidFireFile; reviewerId: string }
             {RAPID_TEXT.again}
           </button>
           <Link className="btn btn-quiet btn-sm" to={withQuery(REVIEW_PATH.home, ctx.carry)}>
-            Back to the review
+            Back to the overview
           </Link>
         </div>
       </div>
@@ -347,16 +391,14 @@ function Round({ file, reviewerId }: { file: RapidFireFile; reviewerId: string }
       {sent && (
         <div className="mb-6" data-testid="rapid-thanks">
           <Notice kind="info" title={RAPID_TEXT.thanks}>
-            <p>{RAPID_TEXT.nothingMore} You can still read why the Explorer says each statement below, and report a problem.</p>
-            <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
-              <Link className="link" to={withQuery(REVIEW_PATH.home, ctx.carry)}>
-                Back to the review
+            <p>
+              {RAPID_TEXT.nothingMore} {RAPID_TEXT.next} You can still read why the Explorer says each statement below, and report a problem.
+            </p>
+            <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+              <ContinueButton testId="rapid-continue" />
+              <Link className="text-sm text-paper-mute hover:text-paper" to={withQuery(REVIEW_PATH.home, ctx.carry)}>
+                Back to the overview
               </Link>
-              {REVIEW_DEEPER_LINKS.filter((l) => l.to !== REVIEW_PATH.rapid).map((l) => (
-                <Link key={l.to} className="link" to={withQuery(l.to, ctx.carry)}>
-                  {l.label}
-                </Link>
-              ))}
             </p>
           </Notice>
         </div>
@@ -413,6 +455,11 @@ function Round({ file, reviewerId }: { file: RapidFireFile; reviewerId: string }
             {busy ? 'Sending…' : complete ? RAPID_TEXT.send : `${RAPID_TEXT.send} (${done.length} of ${total})`}
           </button>
           {errors.length > 0 && <p className="mt-2 text-sm text-paper-mute">{errors[0]}</p>}
+        </div>
+      )}
+      {sent && (
+        <div className="mt-5">
+          <ContinueButton testId="rapid-continue-bottom" />
         </div>
       )}
       {msg && (

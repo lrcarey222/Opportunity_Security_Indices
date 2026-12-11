@@ -1,0 +1,5 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+Municipios,Solar|Deployment:0.7;Buildings efficiency|Deployment:0.3,,,,,0.05,Desenvolve SP municipal solar lines (5%),,,
+101/97,Wind|Deployment:0.5;Solar|Deployment:0.5,,,,,,,,,Convenio 101/97 ICMS exemption on wind and solar equipment
+Economia Verde \(LEV\),Solar|Deployment:0.5;Buildings efficiency|Deployment:0.5,,,,,,,,,"Desenvolve SP green credit (solar, efficiency)"
+hidrog|hydrogen passenger|IPVA,Electric Vehicles|Deployment,,,,,,,TRUE,,IPVA vehicle-tax relief for electric (and hybrid/hydrogen) cars

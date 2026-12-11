@@ -2,7 +2,7 @@
   "schema": "aib-review-method-cards",
   "schema_version": 1,
   "data_release": "rel-988f8bd6511d",
-  "built_at": "2026-12-09T19:24:53.801Z",
+  "built_at": "2026-12-10T20:05:45.369Z",
   "cards": [
     {
       "card_id": "MC_001",
@@ -217,7 +217,7 @@
       },
       "alternatives": [
         "An absolute import-dependence share (imports over apparent consumption).",
-        "A percentile within a peer group (for example the 59 AIB economies) instead of all economies.",
+        "A percentile within a peer group (for example the 64 allied economies) instead of all economies.",
         "Raise need when world supply is concentrated, whatever the economy's own rank."
       ],
       "affected_outputs": [
@@ -688,12 +688,12 @@
     },
     {
       "card_id": "MC_022",
-      "title": "Five different definitions of a trusted partner coexist",
+      "title": "Several definitions of a trusted partner coexist",
       "area": "aib_partners",
-      "current_choice": "The AIB protects a demand scope of 59 economies (the US-leaning UN voting bloc above a GDP floor, plus partners by agreement or supply); any exporter may supply it; investment hosts exclude the China-leaning bloc; the strategic layer also treats Taiwan and Switzerland as allied; partnership memos treat China, Hong Kong, Macao and Russia as the coercive suppliers.",
-      "why": "Each definition answers a different question (whom to protect, who can supply, who may host investment, whom to rely on), and no geopolitical alignment score enters the AIB objectives (config/aib.yml, config/coalition.yml).",
+      "current_choice": "The AIB protects the demand of one allied set of 64 economies, the trusted network: the coalition's core members (the US-leaning UN voting bloc above a GDP floor) and partners (by agreement or supply), 59 economies, plus Taiwan, Switzerland, Slovenia, Iceland and the United Arab Emirates, which are treated as allied. The same 64 hold the AIB roles. Any exporter may supply them; investment hosts are the allied set plus any economy outside the China-leaning bloc; country cells count the other UN voting group, China (with Hong Kong and Macao) and Russia as higher-risk suppliers; partnership memos treat China, Hong Kong, Macao and Russia as the coercive suppliers.",
+      "why": "Each definition answers a different question (whom to protect, who can supply, who may host investment, whom to rely on), and no geopolitical alignment score enters the AIB objectives (config/aib.yml, config/coalition.yml). Which economies count as allied is one list, used everywhere in the Explorer.",
       "example": {
-        "text": "Taiwan, Switzerland and Slovenia are outside the 59-economy demand scope (posture tier \"none\"); Taiwan is a build host for the semiconductors compact under Decoupling, and Slovenia, an EU member, is listed among the non-allied economies the battery compact relies on. Singapore, India, Saudi Arabia and Brazil are inside the scope as partners; the UAE is not.",
+        "text": "Taiwan, Switzerland, Slovenia, Iceland and the United Arab Emirates sit outside the coalition's core and partner tiers but inside the 64-economy demand scope, as economies treated as allied. If China stopped supplying, Taiwan is in the semiconductors compact's proposed core as a specialized supplier of chips, power devices and sensors, and Slovenia is in the battery compact's coalition; the one non-allied economy the battery compact still relies on is Mozambique. Singapore, India, Saudi Arabia and Brazil are in the scope as partners.",
         "explorer_path": "/compacts/s/SC-BATTERIES?scn=decoupling"
       },
       "alternatives": [
@@ -709,10 +709,11 @@
       ],
       "code_refs": [
         "config/coalition.yml:6-34",
-        "config/aib.yml:54-61",
-        "config/aib.yml:253-254",
-        "config/aib_strategic_layer.yml:102",
-        "config/partnership_memos.yml:26"
+        "config/aib.yml:44-63",
+        "config/aib.yml:245-261",
+        "config/aib_strategic_layer.yml:99-113",
+        "dashboard/src/posture/trustedNetwork.ts:1-15",
+        "config/partnership_memos.yml:231-232"
       ],
       "config_keys": [
         "config/aib.yml demand_scope.tiers",

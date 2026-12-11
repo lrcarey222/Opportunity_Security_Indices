@@ -17,8 +17,8 @@ import type { CaseDefinition, RapidFireFile, RapidFireStatement } from '../model
 import { checkRapidFireFile, memoryReviewSource, ReviewStore } from '../data/store.ts';
 import { HAVE_REAL, loadReal, mkAibDoc, mkDecoded, mkNode, mkPosture, triageTrace } from './__tests__/fixtures.ts';
 import {
-  AGGREGATE_METRICS, assertionHolds, plainWords, bareAcronyms, buildRapidFire, caseOverlaps, explorerPathOf, RAPID_FIRE_SCHEMA, rapidFireTextErrors, resolveAssertion, setSha256,
-  snapshotContextOf, statementSha256, subjectIdsOfStatement, type RapidFireAuthored,
+  AGGREGATE_METRICS, assertionHolds, plainWords, bareAcronyms, buildRapidFire, caseOverlaps, explorerPathOf, RAPID_FIRE_SCHEMA, rapidFireTextErrors, resolveAssertion, secureAnalogues,
+  setSha256, snapshotContextOf, statementSha256, subjectIdsOfStatement, type RapidFireAuthored,
 } from './rapidFire.ts';
 import { runShippedQc } from './run.ts';
 
@@ -278,9 +278,9 @@ describe.skipIf(!HAVE_REAL || !existsSync(YML))('config/review/rapid_fire.yml on
     expect(caseOverlaps({ kind: 'posture_cell', key: { iso3: 'DEU', tech: 'Nuclear', stage: 'Deployment' } }, cases, decoded.aib?.doc ?? null)).toEqual([]);
   });
 
-  it('keeps the designed mix: 30 statements, every product, at least 10 calling for restraint', () => {
+  it('keeps the designed mix: 29 statements (RF_008 retired), every product, at least 10 calling for restraint', () => {
     const s = built.file!.statements;
-    expect(s).toHaveLength(30);
+    expect(s).toHaveLength(29);
     const by = (p: string) => s.filter((x) => x.product === p).length;
     expect(by('country')).toBeGreaterThanOrEqual(8);
     expect(by('sector')).toBeGreaterThanOrEqual(5);
@@ -304,6 +304,37 @@ describe.skipIf(!HAVE_REAL || !existsSync(YML))('config/review/rapid_fire.yml on
       expect(x.basis.split(/(?<=\.)\s+(?=[A-Z])/).length, `${x.id}: ${x.basis}`).toBeLessThanOrEqual(2);
       expect(x.basis).toMatch(/\d/);
     }
+  });
+
+  it('blind-first by analogy (rapid fire comes first): no Secure statement at the stage of a Secure case; RF_008 stays retired', () => {
+    // RF_008 (Germany's gas supply, Secure as a risk to the whole energy system) mirrored CASE_010 (Belgium's crude oil,
+    // Secure by the same route at the same stage): the build now refuses it
+    const rf008: RapidFireAuthored = { id: 'RF_908', text: 'Germany must treat its gas supply as an acute vulnerability to protect, not leave it to the market.', product: 'country', polarity: 'action', assertion: { kind: 'posture_cell', key: { iso3: 'DEU', tech: 'Gas', stage: 'Extraction' }, field: 'choice', equals: 'secure' } };
+    const r = buildRapidFire({ authored: { statements: [rf008] }, decoded, cases, releaseId: 'rel-9c8f1877b5c6', builtAt: '2026-11-21T00:00:00Z', ctx: snapshotContextOf(run) });
+    expect(r.file).toBeNull();
+    expect(r.errors.join(' | ')).toMatch(/RF_908: a Secure call at the same stage as review case CASE_010 \(BEL Oil Extraction\)/);
+    // refining: the three Secure refining cases (Japan, the United States, South Korea)
+    const refining = secureAnalogues({ kind: 'posture_cell', key: { iso3: 'DEU', tech: 'Gas', stage: 'Refining' } }, 'secure', cases, decoded);
+    expect(refining.map((x) => x.slice(0, 8)).sort()).toEqual(['CASE_002', 'CASE_004', 'CASE_009']);
+    // not Secure, or a stage with no Secure case: allowed
+    expect(secureAnalogues({ kind: 'posture_cell', key: { iso3: 'DEU', tech: 'Gas', stage: 'Extraction' } }, 'watch', cases, decoded)).toEqual([]);
+    expect(secureAnalogues({ kind: 'posture_cell', key: { iso3: 'OMN', tech: 'Electric Grid', stage: 'Assembly' } }, 'secure', cases, decoded)).toEqual([]);
+    // the shipped set has no Secure country statement left at extraction or refining
+    for (const x of built.file!.statements) expect(secureAnalogues(x.assertion, x.observed, cases, decoded), x.id).toEqual([]);
+  });
+
+  it('blind-first in the basis (rapid fire comes first): no supply pattern for a whole-energy-system Secure call, no lead-stage rule unless the statement is about the lead stage', () => {
+    const s = built.file!.statements;
+    // a whole-energy-system Secure call (as RF_008 was) gives the route and the own share of world supply only
+    const sys = resolveAssertion({ kind: 'posture_cell', key: { iso3: 'DEU', tech: 'Gas', stage: 'Extraction' }, field: 'choice', equals: 'secure' }, decoded, snapshotContextOf(run));
+    expect(sys.observed).toBe('secure');
+    expect(sys.basis).toMatch(/^Explorer call: Secure .*a risk to the whole energy system/);
+    expect(sys.basis).toMatch(/holds [\d.]+% of world supply/);
+    expect(sys.basis).not.toMatch(/largest supplier|first partner/);
+    // other calls keep their supply context
+    expect(s.find((x) => x.id === 'RF_003')!.basis).toContain('largest supplier');
+    for (const x of s.filter((y) => y.assertion.kind === 'sector_chain' && y.assertion.field !== 'lead_stage')) expect(x.basis, x.id).not.toMatch(/lead mission/);
+    expect(s.find((x) => x.id === 'RF_016')!.basis).toMatch(/Explorer call: allied action at component manufacturing and final assembly & equipment\.$/);
   });
 
   it('links each statement to an Explorer route that exists', () => {

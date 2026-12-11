@@ -1,0 +1,10 @@
+agency_regex,instrument,subsidy_ratio,basis
+Hazine ve Maliye,equity,0.5,TPAO 2018 capital transfer: unremunerated capital to a profitable SOE (convention as Brazil ENBPar 0.5; verify)
+via TKYB/TSKB,loan,0.04,IFI on-lending via TKYB and TSKB with Treasury guarantee: blend of state-owned (3%) and private (6%) borrower spreads
+via TKYB|ILBANK|via Turkish development bank|Eximbank,loan,0.03,IFI pass-through via state-owned banks: Treasury guarantee saves about 0-100 bp over the sovereign (ratios_evidence.md)
+via TSKB,loan,0.06,IFI pass-through via TSKB (private): about 150 bp x 6-7 year average life
+Treasury guarantee,guarantee,0.02,"Sovereign guarantee on SOE borrowing (BOTAS gas storage, TEIAS grid)"
+EBRD,loan,0,EBRD lines through private banks without a sovereign guarantee
+*,loan,0,Market-rate lending unless evidence otherwise
+*,equity,0,State equity at market terms unless evidence otherwise
+*,guarantee,0,Guarantees at 0% unless called or budget-paid (Akkuyu and Togg off-take premiums are paid through EUAS / tariffs or unpublished)

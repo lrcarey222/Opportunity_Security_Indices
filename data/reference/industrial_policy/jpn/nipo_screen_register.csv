@@ -1,0 +1,35 @@
+entry_id,decision,record_id,reason,register_policy_id
+144134,excluded,,"Semiconductor or emerging-technology export control, investment screening, aircraft or waste recycling; not these cells",NIPO-JPN-EXPORT-CONTROLS-ON-ADVANCED-GOODS-AND-TECHNOLOGI
+144305,excluded,,General automotive supply-chain relief; not specific to EVs or batteries,NIPO-JPN-SUPPORT-FOR-AUTOMOTIVE-SMES-HIT-BY-US-TARIFFS
+144382,excluded,,Investment screening; not a support instrument,NIPO-JPN-FDI-RULES-FOR-CERTAIN-FOREIGN-INVESTORS
+144424,excluded,,"Semiconductor or emerging-technology export control, investment screening, aircraft or waste recycling; not these cells",NIPO-JPN-CATCH-ALL-EXPORT-CONTROLS-FOR-CONVENTIONAL-WEAPO
+144425,excluded,,"Semiconductor or emerging-technology export control, investment screening, aircraft or waste recycling; not these cells",NIPO-JPN-CATCH-ALL-EXPORT-CONTROLS-FOR-CONVENTIONAL-WEAPO
+144427,excluded,,"Semiconductor or emerging-technology export control, investment screening, aircraft or waste recycling; not these cells",NIPO-JPN-CATCH-ALL-EXPORT-CONTROLS-FOR-CONVENTIONAL-WEAPO
+147818,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework",NIPO-JPN-US-JAPAN-AGREEMENT-INVESTMENT-COMMITMENTS
+148271,excluded,,General industry fund; not specific to the 11 technologies,NIPO-JPN-JIC-BUSINESS-RESTRUCTURING-AND-GROWTH-FUND
+148968,excluded,,Plant-closure relief for suppliers; not a cell instrument,NIPO-JPN-SUPPORT-FOR-SMES-AFFECTED-BY-NISSAN-OPPAMA-CLOSU
+149524,excluded,,General venture and growth fund commitments; not specific to the 11 technologies,NIPO-JPN-JIC-FUND-INVESTMENTS
+149893,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework",NIPO-JPN-US-JAPAN-AGREEMENT-INVESTMENT-COMMITMENTS
+152298,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2026-BUDGET-PROGRAMMES
+152299,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2026-BUDGET-PROGRAMMES
+152303,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2026-BUDGET-PROGRAMMES
+152304,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2026-BUDGET-PROGRAMMES
+152396,excluded,,General venture and growth fund commitments; not specific to the 11 technologies,NIPO-JPN-JIC-FUND-INVESTMENTS
+152514,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2026-BUDGET-PROGRAMMES
+152515,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2026-BUDGET-PROGRAMMES
+152598,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2025-SUPPLEMENTARY-BUDGET-PROGRAMMES
+152599,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2025-SUPPLEMENTARY-BUDGET-PROGRAMMES
+152602,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2025-SUPPLEMENTARY-BUDGET-PROGRAMMES
+152606,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2025-SUPPLEMENTARY-BUDGET-PROGRAMMES
+152653,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2025-SUPPLEMENTARY-BUDGET-PROGRAMMES
+152655,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2025-SUPPLEMENTARY-BUDGET-PROGRAMMES
+152658,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2025-SUPPLEMENTARY-BUDGET-PROGRAMMES
+152691,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2025-SUPPLEMENTARY-BUDGET-PROGRAMMES
+152696,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2025-SUPPLEMENTARY-BUDGET-PROGRAMMES
+153561,excluded,,Budget listing; its programmes are recorded separately,NIPO-JPN-METI-FY2026-BUDGET-PROGRAMMES
+154536,excluded,,"Semiconductor or emerging-technology export control, investment screening, aircraft or waste recycling; not these cells",NIPO-JPN-EXPORT-CONTROL-LIST-ADDITIONS
+154784,excluded,,General venture and growth fund commitments; not specific to the 11 technologies,NIPO-JPN-JIC-FUND-INVESTMENTS
+155701,excluded,,General venture and growth fund commitments; not specific to the 11 technologies,NIPO-JPN-JIC-FUND-INVESTMENTS
+156793,excluded,,Strategy or roadmap implemented through instruments recorded elsewhere,NIPO-JPN-JAPAN-GROWTH-STRATEGY-INVESTMENT-ROADMAP
+162273,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded",NIPO-JPN-JBIC-OVERSEAS-ENERGY-LOANS
+162276,excluded,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded",NIPO-JPN-JBIC-OVERSEAS-ENERGY-LOANS

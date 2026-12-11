@@ -1,0 +1,12 @@
+agency_regex,instrument,subsidy_ratio,basis
+National Treasury$|^National Treasury \(,convertible_note,1.0,Eskom Debt Relief Act advances: interest-free subordinated loans converted to equity in a loss-making utility (not market-conform)
+Department of P,equity,1.0,"Eskom going-concern equity injections: losses every year, no expected return"
+^National Treasury$,guarantee,0.05,Central Energy Fund guarantee: below-market fee on a weak SOE (placeholder; verify)
+banks,guarantee,0.15,Energy Bounce Back first-loss guarantee on SME and household solar loans (placeholder)
+Industrial Development,loan,0.05,"IDC green-industries lending, about prime minus a small margin (verify)"
+Industrial Development,equity,0.2,IDC development equity (placeholder; verify)
+Development Bank of Southern Africa|World Bank,loan,0,"Donor-funded concession (Green Climate Fund, World Bank): no South African government cost"
+*,loan,0,Market-rate lending unless evidence otherwise
+*,equity,0,State equity at market terms unless evidence otherwise
+*,guarantee,0,Guarantees at 0% unless called
+*,convertible_note,0,Market terms unless evidence otherwise

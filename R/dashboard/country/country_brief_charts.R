@@ -196,7 +196,7 @@ country_brief_scatter_plot <- function(cells, layers, cfg, thresholds, base_fami
 # The alternative text of the two figures (the screen's <img alt>, Word's description).
 country_brief_alt <- function(id, cells, country) {
   if (id == "aib_roles") return(sprintf("Matrix of %s's roles in the strategic compacts of the Allied Industrial Base: where it is essential, holds a substitutable role, or relies on trusted partners.", country))
-  if (id == "deployment") return(sprintf("Bar chart of %s's deployment need by technology, marking Accelerate and Watch and the main driver of each.", country))
+  if (id == "deployment") return(sprintf("Bar chart of %s's deployment need by technology, marking Accelerate and Watch, why more of each is needed, and the kind of each Watch.", country))
   if (id == "strategy_map") {
     n <- table(factor(cells$choice, levels = names(COUNTRY_BRIEF_CHOICE_LABEL)))
     sprintf("Strategy Map of %s: %d technologies by six supply-chain stages. %d Secure, %d Preserve, %d Catch Up, %d Partner, %d Accelerate, %d Watch and %d not assessed; %d steps mixed.",
@@ -274,7 +274,8 @@ country_brief_matrix_plot <- function(mx, cfg, base_family = "sans") {
                    plot.margin = ggplot2::margin(4, 6, 4, 4), plot.background = ggplot2::element_rect(fill = "white", colour = NA))
 }
 
-# Figure 4: deployment need by technology, Accelerate or Watch, with the main driver and a lighter bar where
+# Figure 4: deployment need by technology, Accelerate or Watch, with why more is needed (the deployment case)
+# and the kind of Watch, and a lighter bar where
 # the measure rests on a single indicator or low confidence.
 country_brief_deployment_plot <- function(dep, cfg, thresholds, base_family = "sans") {
   cc <- cfg$charts

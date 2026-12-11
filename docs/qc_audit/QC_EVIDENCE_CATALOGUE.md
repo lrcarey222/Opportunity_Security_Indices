@@ -362,7 +362,7 @@ Example: **Rare-earth permanent magnets · Magnets · Component Manufacturing ·
 
 **Decision question** (what the model decides: one class per node and scenario, aib_compacts.R:15-31):
 
-- Decoupling: "If China stopped supplying {label} to the 59 allied economies (while still buying from them), what
+- Decoupling: "If China stopped supplying {label} to the 59 (now 64) allied economies (while still buying from them), what
   kind of allied response would be needed: new capacity, coordinated trade, managed reliance on a few suppliers, or
   little intervention?"
 - Managed: "If no supplier could hold more of the allied market for {label} than is normal for comparable products,
@@ -380,7 +380,7 @@ Example: **Rare-earth permanent magnets · Magnets · Component Manufacturing ·
 | Element | Value | Evidence |
 |---|---|---|
 | Trade period | **2025-26**: the latest 12 months of each economy's own monthly customs data (most windows Sep 2025-Aug 2026; 65% of the import value). Economies without monthly data keep 2024, with trade with China scaled by Ember. | compacts JSON `meta.tradePeriod`, `meta.tradeNote`; `meta.tradeYear` 2024 is the fallback (aib/contract.ts:469-476, `tradeWhen()` :1593); config/aib.yml:23 |
-| Demand scope / suppliers | 59 economies (`meta.nDemandScope`; coalition core + partner tiers); any economy may supply | aib.yml:54-61 |
+| Demand scope / suppliers | 59 economies, now 64 (`meta.nDemandScope`; since 2026-11-25 plus the five treated as allied; coalition core + partner tiers); any economy may supply | aib.yml:54-61 |
 | Decoupling | China supply removed (100%) under **hold** semantics (China keeps buying); reallocation (suppliers may redirect exports from outside buyers); production-constrained where physical data exist; existing links may at most double | aib.yml:68-73, :110-117, :119-126, :145-149, :169-176; `meta.shockSemantics`, `meta.supplyConstraint` |
 | Managed Interdependence | no supplier removed; a node more concentrated than its HS4 siblings (Atlas HS92 panel, latest year) is capped at the share that brings it to the benchmark; the excess shifts | aib.yml:94-108; `nodes[].diversify.{currentHhi, benchmarkHhi, basis, cap, capped, excess}` |
 | Time | no lead time: `time_to_capacity_years` is not modelled (threat.ts notes). Say "immediate re-sourcing; build times are not modelled". | |
@@ -440,7 +440,7 @@ Paths are relative to `compacts.c5643da1.json → nodes[id==X]`.
 | Suppliers may redirect exports away from buyers outside the allied group | :119-126 | MC_018 |
 | Round-number bars decide the class (low exposure < 15%; build gap ≥ 10%; coordination gain ≥ 5%; existing ≥ 90% adequate; largest after ≥ 40% or top-3 ≥ 75% "concentrated") | :277-297 | MC_019 |
 | "Normal" concentration is judged against sibling products in the same HS4 heading | :94-108 | MC_020 |
-| Who is an ally (demand scope = 59 coalition economies; hosts screened by UN-vote bloc) | :54-61, :252-255 | MC_022 |
+| Who is an ally (demand scope = 59 coalition economies, now 64; hosts screened by UN-vote bloc) | :54-61, :252-255 | MC_022 |
 | Where physical data cover ≥ 80% of world production, non-producers cannot expand supply | :145-149 | (no card) |
 | No build times, prices or firm capacity; new capacity = +10% of demand at one host, at most doubling it | :198-217 | (no card: propose one, "immediate re-sourcing") |
 
