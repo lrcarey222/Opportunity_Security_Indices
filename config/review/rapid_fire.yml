@@ -59,7 +59,14 @@ statements:
   # RF_003 (the United States should rely on trusted partners for refined wind-turbine materials) was retired on
   # 2026-12-11: the downstream-linkage leeway on the prize bar (NEIS decision of 2026-12-11) counts its 0.59 prize as
   # high because the US is Preserve in wind Components, so the cell is now Catch Up and the claim is false. Its own
-  # note had flagged the knife-edge. The id is not reused.
+  # note had flagged the knife-edge. The id is not reused. Replaced by RF_034 (NEIS 2026-12-11).
+
+  - id: RF_034
+    text: "The United Kingdom should rely on trusted partners for coal-power equipment rather than build it at home."
+    product: country
+    polarity: restraint
+    assertion: {kind: posture_cell, key: {iso3: GBR, tech: Coal, stage: Assembly}, field: choice, equals: partner}
+    why_selected: "Restraint on a declining technology: a stable, high-confidence Partner call (need 0.75, prize 0.49), replacing RF_003."
 
   - id: RF_004
     text: "Denmark should keep and strengthen its wind-turbine industry."
