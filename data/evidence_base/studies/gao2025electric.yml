@@ -1,0 +1,239 @@
+study:
+  study_id: gao2025electric
+  title: "Electric Vehicle Infrastructure: Improved Performance Management Needs to Be Part of Any Related Federal Efforts"
+  authors: ["U.S. Government Accountability Office"]
+  year: 2025
+  journal_or_publisher: "U.S. Government Accountability Office, GAO-25-106992"
+  doi: ""
+  working_paper_id: "GAO-25-106992"
+  url: "https://files.gao.gov/reports/GAO-25-106992/index.html"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A GAO performance audit (published July 22, 2025; fieldwork mostly completed by January 2025) of federal support for
+    public EV charging under the IIJA: the $5 billion NEVI formula programme and the $2.5 billion CFI discretionary
+    grants, administered by FHWA with technical help from the DOE-DOT Joint Office. Interagency collaboration followed
+    leading practices and most stakeholders found the Joint Office helpful, but by April 2025 only 384 funded ports
+    were open (300 of them NEVI ports at 68 stations in 16 states) and neither the Joint Office nor FHWA had measurable
+    performance goals; CFI had none at all. Stakeholders attribute slow build-out to unfamiliar highway-program
+    requirements, transformer lead times, missing grid power in rural corridors (utility upgrades are generally
+    ineligible costs) and the 20 percent non-federal share. A January 2025 executive order then paused disbursement.
+  research_designs: [government_audit_evaluation, qualitative, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools]
+  themes: [sequencing, complementarity]
+  countries: [USA]
+  technologies: [electric_vehicles, electric_grid]
+  study_period: "2021-April 2025"
+  funding_conflicts: "Congressional audit agency, mandated by the explanatory statement to the 2022 appropriations act. Joint Office and DOT took no position on the recommendations."
+  full_text_availability: open_access
+  sources_consulted: ["https://files.gao.gov/reports/GAO-25-106992/index.html"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-066. Read the free HTML report (files.gao.gov) with curl, stripped to text; read Highlights, Background (NEVI and CFI subsections, footnote 41), the stakeholder-challenges section and performance-management summaries. The HTML has no page numbers, so locations cite sections and footnotes. Note: the batch brief says 384 ports at 68 stations in 16 states; the report gives 384 NEVI+CFI ports, of which 300 NEVI ports at 68 stations in 16 states."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Performance-management audit; no causal claims."}
+    identification_strategy: {rating: not_applicable, note: "Comparison of agency practice with leading practices; 23 stakeholder interviews."}
+    measurement_quality: {rating: moderate, note: "Port counts from FHWA and a state clearinghouse dashboard; challenges are stakeholder testimony."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual for charging deployment without the programmes."}
+    sample_coverage: {rating: moderate, note: "All programmes for counts; 23 purposively chosen stakeholders for challenges."}
+    statistical_uncertainty: {rating: not_applicable, note: "Counts and interviews."}
+    robustness: {rating: low, note: "Stakeholder counts (e.g., 8 of 23 cite power service) are not representative samples."}
+    external_validity: {rating: moderate, note: "US highway-administered grants; early-stage snapshot of a five-year programme."}
+    transparency_reproducibility: {rating: moderate, note: "Methods appendix public; interview notes not."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent legislative audit."}
+    neis_relevance: {rating: high, note: "Official outcome count for the main US public charging deployment programme."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Stakeholders selected by GAO; challenge frequencies are not population shares."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No effect estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No effect estimate."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "No effect estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit-level sample."}
+    publication_bias: {level: low, note: "Mandated audit."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "Directly about US federal charging programmes; descriptive, early-stage evidence."}
+
+policy_cases:
+  - policy_case_id: gao2025electric-pc1
+    program: "National Electric Vehicle Infrastructure Formula Program (NEVI) and Charging and Fueling Infrastructure Discretionary Grant Program (CFI), FHWA with the Joint Office of Energy and Transportation"
+    legislation: ["IIJA NEVI", "IIJA CFI"]
+    instrument_ids: [charging_infrastructure, capital_grant]
+    objective: "Build a national network of publicly accessible EV chargers, first along designated alternative fuel corridors, to remove charging access as a barrier to EV adoption"
+    rationales: [network_externalities, coordination_failure, environmental_externalities]
+    rationale_evidence: "Asserted via CRS (limited charger network as a barrier to adoption); not tested."
+    barriers: [infrastructure_constraint, coordination_failure, workforce_capability_gap, permitting_delay]
+    country: USA
+    geographic_scale: national
+    technologies: [electric_vehicles, electric_grid]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "FY2022-FY2026 appropriations; NEVI standards rule effective March 2023; disbursement paused January 2025"
+    policy_intensity: "$7.5 billion appropriated FY2022-2026 ($5 billion NEVI formula, $2.5 billion CFI)"
+    eligibility: "NEVI: formula funds to state DOTs under approved plans; CFI: competitive grants"
+    conditionality: "Corridor stations at most 50 miles apart, within 1 mile of the corridor, at least four DC fast ports; 80 percent federal share; corridors must be certified fully built before other uses"
+    design_features: [geographic_restriction, competitive_allocation, review_mechanism, administrative_burden]
+    complementary_policies: "IRA 30C refuelling property credit and 30D consumer credits (not assessed)"
+    institutional_arrangements: "Projects treated as federal-aid highway projects under Title 23; state DOTs, not state energy offices, lead; privately built, owned and operated stations"
+
+findings:
+  - finding_id: gao2025electric-f1
+    policy_case_id: gao2025electric-pc1
+    research_question: "How fast did federal charging appropriations turn into operating infrastructure?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Three and a half years after the IIJA, the $7.5 billion programmes had produced 384 open public charging ports, 300 of them NEVI ports at 68 stations in 16 states, and only one state had fully built its corridors; Congress had raised concerns about the pace."
+    mechanism: "Multi-step state planning, Title 23 contracting, equipment lead times and grid connection delays."
+    conditions: "As of April 2025, partway through a five-year appropriation; most funds not yet spent, so this is not a cost per port."
+    limitations: "Snapshot count with no counterfactual; private charging growth over the period not assessed."
+    design_features_tested: [{feature: geographic_restriction, result: "Corridor-first rule meant states had to complete corridors before funding other locations."}]
+    source_location: "Highlights (What GAO Found); Letter introduction; Background, NEVI subsection and footnote 41"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Highlights (384 NEVI- and CFI-funded chargers open as of April 2025), Letter introduction (Congress expressed concern over pace) and Background NEVI subsection (300 ports, 68 stations, 16 states, footnote 41; only Rhode Island fully built). Adverse assessment rests on Congress's stated concern as reported by GAO; GAO itself sets no benchmark pace"
+  - finding_id: gao2025electric-f2
+    policy_case_id: gao2025electric-pc1
+    research_question: "Were the programmes set up so that their effectiveness could be judged?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The Joint Office generally lacked performance goals with measurable targets and time frames, and FHWA had not fully defined goals for NEVI's main purposes, such as improving charger access, and had defined none for CFI."
+    mechanism: "Programmes tracked outputs (charger counts) without goals that would show progress on access or adoption."
+    conditions: "Assessment against key performance-management practices; Joint Office aligned with one and partially with two."
+    limitations: "Process finding; does not show that goals would have improved outcomes."
+    design_features_tested: [{feature: review_mechanism, result: "No measurable performance goals; GAO recommended a full performance-management framework."}]
+    source_location: "Highlights; sections 'The Joint Office Has Not Fully Implemented a Performance Management Framework' (Table 2) and 'FHWA Has Not Fully Implemented a Performance Management Framework' (Table 3)"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Highlights and Tables 2 and 3 (Joint Office generally lacks measurable goals; FHWA has not fully defined NEVI goals and none for CFI)"
+  - finding_id: gao2025electric-f3
+    policy_case_id: gao2025electric-pc1
+    research_question: "What barriers slowed federally funded charging deployment?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: qualitative_mechanism
+    principal_result: "Stakeholders reported that treating chargers as highway projects imposed unfamiliar Title 23 requirements, that transformers could take up to two years to obtain, that many rural corridor sites lacked power and needed years of utility work whose costs are generally ineligible, and that the 20 percent non-federal share strained site hosts."
+    mechanism: "The grant financed chargers but not the binding grid-connection and equipment-supply constraints, and routed projects through highway procedures."
+    conditions: "11 of 23 stakeholders cited federal requirements, 8 cited limited power service, 6 cited supply chain constraints, 4 cited costs."
+    limitations: "Interview evidence from a purposive sample; not quantified."
+    design_features_tested: [{feature: administrative_burden, result: "Title 23 requirements slowed projects and required consultants."}, {feature: eligibility, result: "Utility-side upgrades generally not eligible costs."}]
+    source_location: "Section 'Stakeholders Described Planning, Cost, and Other Challenges to Implementing Federal Charging Infrastructure Programs'"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at section 'Stakeholders Described Planning, Cost, and Other Challenges' (11, 6, 8 and 4 of 23 stakeholders; transformers up to 2 years; utility equipment generally not eligible; 20 percent nonfederal share)"
+  - finding_id: gao2025electric-f4
+    policy_case_id: gao2025electric-pc1
+    research_question: "Did the interagency coordinating body help implementers?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: qualitative_mechanism
+    principal_result: "DOE and DOT collaboration through the Joint Office followed leading practices, and 16 of 23 stakeholders interviewed found its technical assistance and coordination helpful."
+    mechanism: "A joint office pooling energy and transport expertise supported state DOTs new to charging projects."
+    conditions: "Interviews in 2023-2024, before 2025 staff reductions at the Joint Office."
+    limitations: "Helpfulness is self-reported; no link to deployment speed shown."
+    design_features_tested: []
+    source_location: "Highlights; Table 1 (assessment of interagency collaboration)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Highlights (16 of 23 found the Joint Office helpful) and Table 1 (collaboration generally aligned with all eight leading practices)"
+  - finding_id: gao2025electric-f5
+    policy_case_id: gao2025electric-pc1
+    research_question: "Was federal charging support stable over its intended window?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "In January 2025 an executive order paused disbursement of NEVI and CFI funds, DOT began reviewing both programmes against new priorities, and Joint Office staff were cut, interrupting the programmes midway through their appropriation."
+    mechanism: "Change of administration priorities applied to appropriated but unspent formula funds."
+    conditions: "Events after most GAO fieldwork; GAO did not assess their effects."
+    limitations: "Describes actions, not their effect on deployment."
+    design_features_tested: [{feature: predictability, result: "Appropriated multi-year funds were paused by executive action."}]
+    source_location: "Highlights (Why GAO Did This Study); Letter introduction"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Highlights and Letter introduction (January 20, 2025 executive order pausing NEVI and CFI disbursement; most FHWA activities under review; Joint Office down to 17 staff from about 50)"
+
+effect_estimates:
+  - estimate_id: gao2025electric-e1
+    finding_id: gao2025electric-f1
+    outcome_measure: "Publicly available charging ports funded by NEVI and CFI"
+    treatment_measure: "$7.5 billion IIJA appropriation FY2022-2026"
+    estimate: 384
+    unit: "open charging ports, as of April 2025"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "GAO reporting of FHWA/clearinghouse counts"
+    specification: ""
+    time_horizon: "November 2021 - April 2025"
+    baseline: ""
+    geography: USA
+    technology: electric_vehicles
+    transferability: "Early-stage count; funds largely unspent."
+    source_location: "Highlights, What GAO Found section; Letter introduction section, paragraph on congressional concern"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Highlights and Letter introduction (384 charging ports as of April 2025)"
+  - estimate_id: gao2025electric-e2
+    finding_id: gao2025electric-f1
+    outcome_measure: "NEVI-funded public charging ports operating"
+    treatment_measure: "NEVI formula programme ($5 billion)"
+    estimate: 300
+    unit: "ports at 68 stations in 16 states, as of April 2025"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "68 stations"
+    estimation_method: "EV States Clearinghouse NEVI Awards Dashboard, accessed April 29, 2025"
+    specification: ""
+    time_horizon: "November 2021 - April 2025"
+    baseline: ""
+    geography: USA
+    technology: electric_vehicles
+    transferability: ""
+    source_location: "Background, NEVI subsection, footnote 41"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Background, NEVI subsection and footnote 41 (300 ports, 68 stations, 16 states, EV States Clearinghouse accessed April 29, 2025)"

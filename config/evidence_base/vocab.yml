@@ -24,7 +24,7 @@ model_min_status: approved_for_model_calibration
 
 publication_status: [journal_article, working_paper, book, book_chapter, report, government_evaluation, audit, dataset]
 peer_review_status: [peer_reviewed, not_peer_reviewed, editor_reviewed, unclear]
-full_text_availability: [open_access, open_working_paper_version, paywalled_not_read, abstract_only, book_not_read]
+full_text_availability: [open_access, open_working_paper_version, licensed_copy_read, paywalled_not_read, abstract_only, book_not_read]
 geographic_scale: [firm, project, local, subnational, national, regional_bloc, multilateral, global]
 pillars: [sectors, tools, institutions]
 cross_cutting_themes: [interoperability, place_based, sequencing, complementarity, additionality, political_economy, resilience]

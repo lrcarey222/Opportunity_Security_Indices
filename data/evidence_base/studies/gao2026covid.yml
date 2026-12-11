@@ -1,0 +1,144 @@
+study:
+  study_id: gao2026covid
+  title: "COVID-19 Relief: States' and Localities' Fiscal Recovery Funds Spending Update for 2025"
+  authors: ["U.S. Government Accountability Office"]
+  year: 2026
+  journal_or_publisher: "U.S. Government Accountability Office, GAO-26-108587"
+  doi: ""
+  working_paper_id: "GAO-26-108587"
+  url: "https://www.gao.gov/assets/gao-26-108587.pdf"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "Earlier GAO SLFRF spending updates (October 2023, April 2024, September 2024)", url: "", relation: related_report}
+  summary: >-
+    A GAO Q&A report (12 February 2026) summarising Treasury Project and Expenditure data on the $350 billion SLFRF as of
+    31 March 2025. Nearly all awards were obligated by the end-2024 deadline; states had spent 80 percent and localities 84
+    percent. The dominant use was revenue replacement, which Treasury guidance lets recipients apply to almost any
+    government service: 53 percent of state and 67 percent of local spending, and 78 percent of localities spent their
+    entire award this way. Addressing negative economic impacts was second, largely household assistance and
+    unemployment-insurance trust fund top-ups. Infrastructure was a minor share (small localities' second-largest use at 7
+    percent). The report is descriptive: it shows how a flexible transfer was used and how little of it can be traced to
+    specific investment purposes, but measures no outcomes.
+  research_designs: [government_audit_evaluation, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [economy_wide]
+  study_period: "2021 to 31 March 2025 (data); recoupment to November 2025"
+  funding_conflicts: "Congressional audit agency acting under the CARES Act monitoring mandate; Treasury reviewed the draft."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.gao.gov/assets/gao-26-108587.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located from the wave-2 batch list; direct curl returned an HTML block page, so the PDF was retrieved via WebFetch and converted with pdftotext. Read Key Takeaways (p. 1), obligations and recoupment (pp. 4-5), state uses (pp. 6-8), local uses (pp. 8-11) and the methods note on data reliability. Category shares that appear only in figure images (e.g. states' infrastructure share) were not readable and are not recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Descriptive audit; no causal claim."}
+    identification_strategy: {rating: not_applicable, note: "No identification."}
+    measurement_quality: {rating: moderate, note: "Self-reported recipient P&E data that GAO judged sufficiently reliable; revenue-replacement category hides actual uses."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: high, note: "All states and 30,507 reporting localities (135 non-reporters, $6.1m)."}
+    statistical_uncertainty: {rating: not_applicable, note: "Administrative totals."}
+    robustness: {rating: moderate, note: "Consistent with three earlier GAO updates."}
+    external_validity: {rating: moderate, note: "Shows how flexible transfers are used by US subnational governments; relevant to design of place-based funds."}
+    transparency_reproducibility: {rating: high, note: "Treasury P&E data are public."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent legislative audit."}
+    neis_relevance: {rating: moderate, note: "Institutional evidence on how unconditional federal money is spent; not an industrial-policy outcome study."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Census of recipients."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No effect estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No effect estimate."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "No effect estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No effect estimate."}
+    publication_bias: {level: low, note: "Mandated periodic report."}
+    model_dependence: {level: not_applicable, note: "Accounting totals."}
+  us_applicability: {rating: high, note: "US programme and institutions."}
+
+policy_cases:
+  - policy_case_id: gao2026covid-pc1
+    program: "ARPA Coronavirus State and Local Fiscal Recovery Funds (SLFRF)"
+    legislation: ["ARP SLFRF"]
+    instrument_ids: [horizontal_policy_reference]
+    objective: "Cover costs from the health and economic effects of COVID-19, including revenue loss and water, sewer and broadband investment."
+    rationales: [none_identified]
+    rationale_evidence: "Emergency fiscal support; the audit does not assess a rationale."
+    barriers: []
+    country: USA
+    geographic_scale: subnational
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2021-2026 (obligation deadline 31 Dec 2024; expenditure deadline 31 Dec 2026)"
+    policy_intensity: "$350 billion allocated; $195.8bn states and DC, $127.8bn reporting localities"
+    eligibility: "Formula allocations to states, cities, counties, small localities (NEUs), tribes and territories."
+    conditionality: "Use-of-funds categories with a broad revenue-replacement option and a $10m standard allowance; unobligated funds must be returned."
+    design_features: [eligibility, targeting_precision, clawbacks, administrative_burden]
+    complementary_policies: ""
+    institutional_arrangements: "Treasury administers and collects P&E reports; states pass funds through to NEUs."
+
+findings:
+  - finding_id: gao2026covid-f1
+    policy_case_id: gao2026covid-pc1
+    research_question: "How were flexible federal transfers to subnational governments actually used?"
+    pillar: institutions
+    outcome_id: government_expenditure
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Revenue replacement, usable for nearly any government service, accounted for 53 percent of state and 67 percent of local reported spending; 78 percent of localities spent their whole award this way, so most spending cannot be traced to specific investment purposes."
+    mechanism: "Broad eligibility plus a simplified standard allowance steered recipients to the least restrictive, least reported category."
+    conditions: "Data as of 31 March 2025."
+    limitations: "Self-reported categories; describes allocation, not effects."
+    design_features_tested: [{feature: targeting_precision, result: "When a flexible option exists, most money flows to general budget backfill rather than targeted investment."}, {feature: administrative_burden, result: "Treasury guidance framed revenue replacement as the most flexible, least burdensome reporting route."}]
+    source_location: "Key Takeaways, p. 1; pp. 3, 6-10 (Figures 4 and 7)"
+    strategic_choices: []
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gao2026covid-f2
+    policy_case_id: gao2026covid-pc1
+    research_question: "Did recipients obligate and spend the funds on time, and are unused funds recovered?"
+    pillar: institutions
+    outcome_id: procurement_efficiency
+    effect_sign: not_applicable
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "All but about $111 million of the awards were obligated by the deadline; states had spent 80 percent and localities 84 percent by March 2025, up from 60 percent a year earlier; Treasury had recovered $13.7 million of $59.5 million in unobligated funds it had asked 1,041 recipients to return."
+    mechanism: "Hard obligation deadline with recoupment."
+    conditions: "Expenditure deadline end-2026."
+    limitations: "Obligation is not completion; six states had spent under half of awards."
+    design_features_tested: [{feature: clawbacks, result: "Recoupment process in place but only partly collected by November 2025."}]
+    source_location: "Key Takeaways, p. 1; pp. 4-5"
+    strategic_choices: []
+    relevance: low
+    verification_status: draft_extraction
+  - finding_id: gao2026covid-f3
+    policy_case_id: gao2026covid-pc1
+    research_question: "How much of the transfer went to investment such as infrastructure?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Explicit infrastructure spending was small: for small localities it was the second-largest category at 7 percent, mostly water and sewer, while 'negative economic impacts' spending went mainly to household assistance and unemployment-insurance trust funds."
+    mechanism: "Recipients prioritised budget backfill and household support."
+    conditions: "As of March 2025; some infrastructure may be hidden inside revenue replacement."
+    limitations: "Infrastructure share for states only in a figure image not read; relative to investment objective, assessment is provisional."
+    design_features_tested: []
+    source_location: "pp. 7-8 (state negative-economic-impact uses); p. 10 (locality types, Figure 8)"
+    strategic_choices: []
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates: []

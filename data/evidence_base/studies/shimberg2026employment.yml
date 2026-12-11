@@ -1,0 +1,117 @@
+study:
+  study_id: shimberg2026employment
+  title: "Employment Effects of the Inflation Reduction Act"
+  authors: ["Shimberg, Naomi"]
+  year: 2026
+  journal_or_publisher: "SSRN working paper"
+  doi: "10.2139/ssrn.6809580"
+  working_paper_id: "SSRN 6809580"
+  url: "https://doi.org/10.2139/ssrn.6809580"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: "Ex-post evaluation of short-run employment effects of the IRA clean electricity tax credits using QCEW county-by-industry data. A synthetic difference-in-differences design compares counties with high propensity for solar and battery development, defined by solar irradiance and transmission capacity, against counties without. By mid-2025 the abstract reports gains concentrated in construction industries directly tied to solar and storage builds plus smaller spillovers into related construction, which the author scales up to a national total and to jobs per MW of new capacity. Gains were concentrated in populous counties whose residents already leaned toward climate policy, which the author argues limits the credits' capacity to build new political constituencies. Recorded from the abstract only; full text was behind an SSRN bot check and no author copy was found."
+  research_designs: [synthetic_control, difference_in_differences]
+  primary_design: synthetic_control
+  pillars: [tools]
+  themes: [place_based, political_economy]
+  countries: [USA]
+  technologies: [solar, batteries, clean_energy_general]
+  study_period: "Pre-IRA to 2025Q2"
+  funding_conflicts: "Not reported in the material read."
+  full_text_availability: abstract_only
+  sources_consulted: ["https://api.crossref.org/works/10.2139/ssrn.6809580"]
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Metadata and abstract via Crossref. SSRN landing and delivery pages returned a Cloudflare challenge (curl and WebFetch 403); web search found no author-hosted copy. Recorded from the abstract only; no effect estimates."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Abstract only."}
+    identification_strategy: {rating: unclear, note: "Treatment is resource-and-grid propensity, not policy exposure itself; any post-2022 shift toward high-irradiance counties is attributed to the IRA."}
+    measurement_quality: {rating: moderate, note: "QCEW is administrative; suppression in small counties is a known issue."}
+    counterfactual_credibility: {rating: unclear, note: "Synthetic DiD weights not reviewed."}
+    sample_coverage: {rating: moderate, note: "National county panel per abstract."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: moderate, note: "Short-run construction employment only."}
+    transparency_reproducibility: {rating: moderate, note: "Public QCEW data."}
+    conflicts_of_interest: {rating: unclear, note: "Not read."}
+    neis_relevance: {rating: high, note: "Ex-post IRA employment and political-geography evidence."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Treated counties chosen on resource and transmission, correlated with pre-existing solar trends."}
+    policy_endogeneity: {level: low, note: "Federal law not driven by county employment."}
+    reverse_causality: {level: low, note: "Unlikely."}
+    omitted_variables: {level: some_concerns, note: "Falling solar costs and state policies also favour high-irradiance counties."}
+    pre_trend_violation: {level: unclear, note: "Not read."}
+    anticipation_effects: {level: unclear, note: "Not read."}
+    treatment_heterogeneity: {level: some_concerns, note: "Gains concentrated in populous, pro-climate counties per abstract."}
+    spillovers_to_controls: {level: unclear, note: "Construction labour may be mobile across counties."}
+    survivorship_bias: {level: not_applicable, note: "County panel."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: unclear, note: "National total extrapolated from county estimates."}
+  us_applicability: {rating: high, note: "Direct evaluation of US policy."}
+
+policy_cases:
+  - policy_case_id: shimberg2026employment-pc1
+    program: "IRA clean electricity investment and production tax credits"
+    legislation: ["IRA 48", "IRA 45", "IRA 48E", "IRA 45Y"]
+    instrument_ids: [investment_tax_credit, production_tax_credit]
+    objective: "Expand clean electricity deployment and create jobs."
+    rationales: [environmental_externalities, distributional_regional]
+    rationale_evidence: "Job creation is cited as a key justification; not tested as a market failure."
+    barriers: [operating_cost_disadvantage, high_upfront_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [solar, batteries]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2022-2025Q2 (analysis window)"
+    policy_intensity: ""
+    eligibility: "Clean electricity and storage projects."
+    conditionality: ""
+    design_features: [generosity, technology_neutrality]
+    complementary_policies: ""
+    institutional_arrangements: "Treasury/IRS tax credits."
+
+findings:
+  - finding_id: shimberg2026employment-f1
+    policy_case_id: shimberg2026employment-pc1
+    research_question: "Do clean electricity deployment credits create local jobs?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "The abstract reports employment gains of roughly 100 jobs per high-propensity county in directly related construction industries by 2025Q2, plus spillovers of a similar order in related construction, aggregated to about 2.2 jobs per MW of new solar and storage."
+    mechanism: "Construction activity for solar and battery installations."
+    conditions: "Short run; construction sectors; high-irradiance, transmission-rich counties."
+    limitations: "Abstract only; construction jobs are temporary; treatment is resource propensity rather than a policy-specific shock."
+    design_features_tested: []
+    source_location: "Abstract (Crossref record)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-10: confirmed against the Crossref abstract (nearly 100 jobs per county, 18 percent, by 2025Q2; spillovers about 90 jobs, 17 percent; 190,000 jobs; 2.2 jobs per MW; synthetic DiD); full text not accessible, so status left at abstract_reviewed"
+  - finding_id: shimberg2026employment-f2
+    policy_case_id: shimberg2026employment-pc1
+    research_question: "Does deployment support build new political constituencies?"
+    pillar: institutions
+    outcome_id: regional_impact
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Local job gains were concentrated in populous counties whose residents already supported climate policy, limiting the credits' scope to build new constituencies."
+    mechanism: "Resource and grid geography channel gains to places already sympathetic."
+    conditions: "Heterogeneity of treatment effects across counties."
+    limitations: "Abstract only; method of heterogeneity analysis unknown."
+    design_features_tested: []
+    source_location: "Abstract (Crossref record)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: abstract_reviewed

@@ -1,0 +1,252 @@
+study:
+  study_id: balkir2026green
+  title: "Green Subsidies and Local Transitions: Evidence from Energy Communities"
+  authors: ["Balkir, Akcan"]
+  year: 2026
+  journal_or_publisher: "arXiv preprint (econ.GN)"
+  doi: ""
+  working_paper_id: "arXiv:2604.00582v2"
+  url: "https://arxiv.org/abs/2604.00582"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: "Uses the statistical-area criterion of the IRA Energy Community bonus to compare fossil-employment counties that were designated (above-average unemployment) with eligible-but-undesignated fossil-employment counties, dropping coal-closure areas. Poisson event studies with county and state-by-year fixed effects find designated counties gained roughly a third more renewable nameplate capacity and about 31 percent more renewable generation, implying net-of-incentive elasticities of about 1.6 (investment) and 6.1 (production). Subtracting projects already in EIA five-year planning data cuts the investment response by about two-thirds (to about 11 percent, elasticity about 0.6), a direct measure of inframarginal subsidy. Survey data show higher support for renewable portfolio standards in designated counties, concentrated among moderate Republicans and parents; construction wages rise about 7 percent with no significant construction employment change. A single-author, not yet peer-reviewed preprint with some internal inconsistencies."
+  research_designs: [difference_in_differences, event_study]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [place_based, additionality, political_economy]
+  countries: [USA]
+  technologies: [clean_energy_general, wind, solar]
+  study_period: "2017-2024"
+  funding_conflicts: "Berkeley Opportunity Lab, Fisher Center and Burch Center at UC Berkeley; no conflicts disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://arxiv.org/abs/2604.00582", "https://arxiv.org/pdf/2604.00582"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located from the batch list; no DOI on Crossref. Read arXiv v2 (24 May 2026): abstract, introduction, Sections 4-6 and Table 3. Internal inconsistencies noted: the text calls Table 3 Panel A production but the table prints investment in Panel A; the conclusion assigns 1.62 to the PTC and 6.11 to the ITC, the reverse of Section 4.3; the claim that investment was mainly wind-driven is not shown in the sections read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Restricting controls to eligible fossil-employment counties helps; treatment depends on unemployment, which may move with investment conditions."}
+    identification_strategy: {rating: moderate, note: "Within-eligible comparison using the unemployment threshold, but not an RD at the threshold."}
+    measurement_quality: {rating: moderate, note: "EIA-860/923 generator data are good; planned-project netting depends on EIA planning data quality."}
+    counterfactual_credibility: {rating: moderate, note: "Pre-trends flat in event studies; treated counties have lower corporate tax rates and higher manufacturing shares."}
+    sample_coverage: {rating: moderate, note: "Only statistical-area ECs; coal-closure ECs dropped; about 5,700 county-years in preferred spec."}
+    statistical_uncertainty: {rating: low, note: "Key coefficients are about 2 SEs from zero; elasticities have wide SEs."}
+    robustness: {rating: low, note: "Few alternative specifications shown; monthly event study addresses timing only."}
+    external_validity: {rating: moderate, note: "Short-run response to a specific US adder."}
+    transparency_reproducibility: {rating: moderate, note: "Public data sources; no replication package mentioned."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Directly measures additionality and inframarginality of IRA place-based credits."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Designation driven by unemployment above national average."}
+    policy_endogeneity: {level: some_concerns, note: "Annual re-designation based on unemployment."}
+    reverse_causality: {level: low, note: "Short window."}
+    omitted_variables: {level: some_concerns, note: "State-by-year FE and lagged LMP quartile; resource quality absorbed only by county FE."}
+    pre_trend_violation: {level: low, note: "Event studies show no significant pre-period differences."}
+    anticipation_effects: {level: some_concerns, note: "Planned projects may have been re-sited or accelerated; partly addressed by netting planned capacity."}
+    treatment_heterogeneity: {level: unclear, note: "Technology split not shown in sections read; conflicts with a solar-only response in another study."}
+    spillovers_to_controls: {level: unclear, note: "Not tested; nearby control counties could lose projects, inflating the estimate."}
+    survivorship_bias: {level: not_applicable, note: "County panel."}
+    publication_bias: {level: unclear, note: "Preprint."}
+    model_dependence: {level: some_concerns, note: "Elasticities rely on assumed 18 percent user-cost and 4.1 percent revenue changes."}
+  us_applicability: {rating: high, note: "Directly evaluates a US federal provision."}
+
+policy_cases:
+  - policy_case_id: balkir2026green-pc1
+    program: "IRA Energy Community bonus (statistical-area category) for ITC/PTC renewable projects"
+    legislation: ["IRA 45 energy community bonus", "IRA 48 energy community bonus"]
+    instrument_ids: [place_based_incentive, investment_tax_credit, production_tax_credit]
+    objective: "Encourage renewable investment in fossil-reliant communities."
+    rationales: [distributional_regional, environmental_externalities]
+    rationale_evidence: "Assumed from the legislation."
+    barriers: [operating_cost_disadvantage, high_upfront_capital]
+    country: USA
+    geographic_scale: subnational
+    technologies: [clean_energy_general]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2022-2024 (analysis window)"
+    policy_intensity: "+10 percentage points ITC or +10 percent of base PTC; author assumes an 18 percent user-cost reduction and a 4.1 percent marginal-revenue increase"
+    eligibility: "MSA/non-MSA with >=0.17 percent fossil employment since 2010 and prior-year unemployment at or above the national average."
+    conditionality: "Prevailing wage rates assumed."
+    design_features: [geographic_restriction, generosity]
+    complementary_policies: "Base IRA ITC/PTC; IIJA support for coal-closure areas (excluded)."
+    institutional_arrangements: "Treasury/IRS tax credits."
+
+findings:
+  - finding_id: balkir2026green-f1
+    policy_case_id: balkir2026green-pc1
+    research_question: "Did the place-based bonus raise realised renewable investment?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Designated counties added roughly 33 percent more renewable nameplate capacity than eligible undesignated counties (about 82 MW per county), starting within months of enactment."
+    mechanism: "Higher credit rates lower user cost of capital; shovel-ready projects respond quickly."
+    conditions: "Fossil-employment counties, statistical-area EC category, 2022-2024."
+    limitations: "Preprint; coefficient about two SEs from zero; no spillover test to nearby controls."
+    design_features_tested: [{feature: geographic_restriction, result: "Spatial adder associated with more realised capacity."}]
+    source_location: "Section 4.3.2, p. 12; Table 3 Panel A col. 2, p. 25; Figure 4b"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.3.2, p. 12 (roughly 33 percent, 82 MW) and Table 3 Panel A col. 2, p. 25 (0.29, SE 0.12; EC mean 248 MW); onset within four months per Introduction p. 3"
+  - finding_id: balkir2026green-f2
+    policy_case_id: balkir2026green-pc1
+    research_question: "Did the bonus raise renewable generation?"
+    pillar: tools
+    outcome_id: production
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Designated counties produced about 31 percent more renewable electricity by 2023-2024, roughly 159,300 MWh per county, with no significant pre-period difference; implied production elasticity about 6.1."
+    mechanism: "Generation follows capacity additions with a lag."
+    conditions: "Same sample; production responses concentrated in 2023-2024."
+    limitations: "Large elasticity with wide SE; the conclusion transposes the ITC/PTC elasticity labels."
+    design_features_tested: []
+    source_location: "Section 4.3.1, p. 11; Table 3 Panel B col. 2, p. 25"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.3.1, p. 11 (31 percent, about 159,300 MWh, no significant pre-2023 differences, responses concentrated in 2023-2024, elasticity 6.11) and Table 3 Panel B col. 2, p. 25; the conclusion p. 17 does transpose the PTC/ITC elasticity labels"
+  - finding_id: balkir2026green-f3
+    policy_case_id: balkir2026green-pc1
+    research_question: "How much of the subsidised investment was additional?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Netting out projects already in the EIA five-year planning pipeline before the IRA cuts the investment response by about two-thirds, to about 27 MW (11 percent; investment elasticity about 0.6). The author still reports this unplanned response as statistically and economically significant, but a large share of the headline response was inframarginal."
+    mechanism: "Inframarginal projects in the planning pipeline qualify for the higher credit."
+    conditions: "Depends on EIA five-year planned-generator data capturing the pipeline."
+    limitations: "Planned projects may have been planned elsewhere or cancelled absent the IRA; planning data quality unverified."
+    design_features_tested: [{feature: targeting_precision, result: "Geographic adder rewards pre-planned projects as well as marginal ones."}]
+    source_location: "Section 4.3.2, p. 12; Figure 5"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: numbers confirmed at Section 4.3.2, p. 12 and Introduction p. 3, but the direction was overstated. The author reports the unplanned response as a statistically and economically significant 11 percent increase, and does not say the bonus mainly paid for projects coming anyway. effect_sign changed from decrease to increase, assessment from adverse to mixed, principal_result reworded."
+  - finding_id: balkir2026green-f4
+    policy_case_id: balkir2026green-pc1
+    research_question: "Do place-based deployment subsidies create local labour-market benefits?"
+    pillar: tools
+    outcome_id: earnings
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Construction wages rose about 7 percent relative to control counties, but construction employment showed no statistically significant change."
+    mechanism: "Demand for construction labour bids up wages rather than expanding headcount."
+    conditions: "Triple-difference vs other industries, short run."
+    limitations: "Short-lived construction jobs; exact estimates are in figures only."
+    design_features_tested: []
+    source_location: "Section 5, p. 16-17; Figure 13a-b"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: balkir2026green-f5
+    policy_case_id: balkir2026green-pc1
+    research_question: "Does place-based green industrial policy build political support?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Support for state renewable requirements rose about 5 percentage points in designated counties, with no shift in support for carbon or clean air rules; gains concentrated among moderate Republicans and parents."
+    mechanism: "Wage spillovers and local tax revenue for public goods (schools) proposed as channels."
+    conditions: "Cooperative Election Survey respondents; within about a year of investment."
+    limitations: "Survey sample sizes per county small; channels are suggestive; contrasts with null voting effect in another IRA study."
+    design_features_tested: []
+    source_location: "Section 5, p. 14-15; Figures 9-10"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: balkir2026green-e1
+    finding_id: balkir2026green-f1
+    outcome_measure: "County renewable nameplate capacity"
+    treatment_measure: "Energy Community x Post"
+    estimate: 0.29
+    unit: "Poisson coefficient (log points); about 33 percent"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.12
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "5,701 county-years"
+    estimation_method: "QML conditional Poisson DiD"
+    specification: "County FE, state-by-year FE, lagged LMP quartile"
+    time_horizon: "2022-2024 pooled"
+    baseline: "EC mean 2021: 248 MW"
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Table 3 Panel A col. 2, p. 25"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 3 Panel A (Investment) col. 2, p. 25: 0.29 (0.12), N 5,701, EC mean 2021 248 MW; exp(0.29)-1 = 33 percent"
+  - estimate_id: balkir2026green-e2
+    finding_id: balkir2026green-f2
+    outcome_measure: "County renewable generation"
+    treatment_measure: "Energy Community x Post"
+    estimate: 0.27
+    unit: "Poisson coefficient (log points); about 31 percent"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.12
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "5,701 county-years"
+    estimation_method: "QML conditional Poisson DiD"
+    specification: "County FE, state-by-year FE, lagged LMP quartile"
+    time_horizon: "2022-2024 pooled"
+    baseline: "EC mean 2021: 589,990 MWh"
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Table 3 Panel B col. 2, p. 25; text p. 11"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 3 Panel B (Production) col. 2, p. 25: 0.27 (0.12), N 5,701, EC mean 589,990 MWh; text p. 11 gives 31 percent and 159,300 MWh but mislabels the production results as Panel A"
+  - estimate_id: balkir2026green-e3
+    finding_id: balkir2026green-f1
+    outcome_measure: "Net-of-incentive elasticity of renewable investment"
+    treatment_measure: "Assumed 18 percent reduction in user cost of capital"
+    estimate: 1.62
+    unit: "elasticity"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.69
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "5,701 county-years"
+    estimation_method: "Ratio of DiD response to assumed incentive change"
+    specification: "Before netting out pre-planned projects; netted value about 0.6 (text p. 12)"
+    time_horizon: "2022-2024"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Depends on the assumed user-cost change."
+    source_location: "Table 3 Panel A col. 2, p. 25; Section 4.3.2, p. 12"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 3 Panel A col. 2, p. 25 (implied elasticity 1.62, SE 0.69) and Section 4.3.2, p. 12 (18 percent user-cost assumption; 0.6 after netting planned projects)"

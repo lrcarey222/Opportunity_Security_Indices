@@ -1,0 +1,227 @@
+# NEIS Industrial Policy Evidence Base record (wave 3, batch AE). AI draft extraction; not source-checked.
+study:
+  study_id: gazmararian2026why
+  title: "Why Biden-era clean energy investment policies had limited political returns"
+  authors: ["Gazmararian, Alexander F.", "Jensen, Nathan M.", "Tingley, Dustin"]
+  year: 2026
+  journal_or_publisher: "Proceedings of the National Academy of Sciences 123(9), e2526802123"
+  doi: "10.1073/pnas.2526802123"
+  working_paper_id: ""
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12956879/"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: "Tests the policy-feedback logic behind the IRA's place-based clean-energy investment: that visible local projects would build durable political support for the federal government that enabled them. Three geolocated 2024 national surveys (about 5,000 adults) are linked to EIA-860M wind and solar projects and to operational clean-manufacturing plants. Within states, and adjusting for observable local differences, people nearest to new projects are about 6 percentage points more likely to notice them but no more likely to credit President Biden; equivalence tests rule out credit effects larger than about 7 points. Nationally, governors receive the most credit. An LLM-coded database of statements about 327 manufacturing projects shows governors speaking on more projects than the White House and companies spreading credit to state and local actors. Visible investment did not translate into traceable federal credit."
+  research_designs: [observational_regression, descriptive_statistics]
+  primary_design: observational_regression
+  pillars: [institutions]
+  themes: [political_economy, place_based]
+  countries: [USA]
+  technologies: [solar, wind, batteries, electric_vehicles, clean_energy_general]
+  study_period: "Projects August 2022 - December 2024; surveys March-November 2024"
+  funding_conflicts: "Financial support from the Harvard University Salata Institute (acknowledgement text truncated in the version read). Authors declare no competing interest."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://doi.org/10.1073/pnas.2526802123"
+    - "https://pmc.ncbi.nlm.nih.gov/articles/PMC12956879/"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located from the wave-3 request list (NR-143); bibliographic details checked on OpenAlex (vol. 123, issue 9, e2526802123). PNAS PDF blocked; read the open PMC HTML full text (Significance, Abstract, Research Design, Results, Discussion, Materials and Methods). SI appendix not read. Locations cite section headings and figures because the HTML has no page numbers."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Within-state comparison with covariate adjustment; causal reading needs proximity to be as-if random after adjustment, supported by sensitivity analysis in the SI (not read)."}
+    identification_strategy: {rating: low, note: "Selection on observables; project siting is not random."}
+    measurement_quality: {rating: moderate, note: "Objective distance measure, but ZIP-centroid geocoding and state-framed responsibility question may favour governors."}
+    counterfactual_credibility: {rating: moderate, note: "Farthest-quintile respondents in the same state as comparison."}
+    sample_coverage: {rating: moderate, note: "Three non-probability online quota samples, N = 5,026; weights validated."}
+    statistical_uncertainty: {rating: high, note: "Conley SEs, power analysis (80 per cent power for 10 points) and equivalence tests reported."}
+    robustness: {rating: high, note: "Continuous distance, one-year window, IP-verified locations and weighting reported robust."}
+    external_validity: {rating: moderate, note: "Two years after enactment; effects among direct job recipients or with longer exposure not captured."}
+    transparency_reproducibility: {rating: high, note: "Replication materials on Harvard Dataverse (10.7910/DVN/RV9AWF); precise coordinates restricted."}
+    conflicts_of_interest: {rating: high, note: "No competing interests declared; university funding."}
+    neis_relevance: {rating: high, note: "Policy durability and political returns of place-based industrial policy."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Projects sited non-randomly; respondents self-select into online panels."}
+    policy_endogeneity: {level: some_concerns, note: "Firms and governors choose where and how to announce."}
+    reverse_causality: {level: low, note: "Individual opinions unlikely to cause project siting."}
+    omitted_variables: {level: some_concerns, note: "Local media environment and economic conditions only partly controlled."}
+    pre_trend_violation: {level: not_applicable, note: "Cross-sectional surveys."}
+    anticipation_effects: {level: low, note: "Visibility examined by project phase."}
+    treatment_heterogeneity: {level: low, note: "No detectable heterogeneity by party, education, income, status or sector."}
+    spillovers_to_controls: {level: some_concerns, note: "Media coverage reaches distant respondents in the same state, attenuating proximity contrasts."}
+    survivorship_bias: {level: low, note: "Cancelled projects excluded from proximity analysis by design."}
+    publication_bias: {level: low, note: "Null result published with equivalence bounds."}
+    model_dependence: {level: some_concerns, note: "LLM classification of statements; validation reported in methods."}
+  us_applicability: {rating: high, note: "US IRA and governors in a federal system."}
+
+policy_cases:
+  - policy_case_id: gazmararian2026why-pc1
+    program: "IRA clean-electricity and clean-manufacturing tax incentives as a place-based policy-feedback strategy"
+    legislation: ["IRA 48E", "IRA 45Y", "IRA 45X", "IRA 30D", "IIJA 40207"]
+    instrument_ids: [investment_tax_credit, production_tax_credit, consumer_subsidy]
+    objective: "Deliver visible local economic benefits that build durable public support for climate policy and the officials who enacted it."
+    rationales: [environmental_externalities, distributional_regional]
+    rationale_evidence: "The political-durability objective is stated by policymakers; the study tests whether its first step (visibility and credit attribution) occurs."
+    barriers: [regulatory_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [solar, wind, batteries, electric_vehicles]
+    supply_chain_nodes: [Assembly, Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: industrial_scaling
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "August 2022 - 2024"
+    policy_intensity: "Clean electricity and manufacturing tax credits estimated at $161bn and $37bn over ten years (paper's figures)."
+    eligibility: "Private firms building qualifying generation or manufacturing facilities."
+    conditionality: ""
+    design_features: [predictability]
+    complementary_policies: "IIJA grants; state and local incentives, infrastructure and permitting."
+    institutional_arrangements: "Benefits delivered through private firms and tax returns rather than direct government contact; federal system with active governors."
+
+findings:
+  - finding_id: gazmararian2026why-f1
+    policy_case_id: gazmararian2026why-pc1
+    research_question: "Are IRA-era clean-energy projects visible to nearby residents?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Respondents in the nearest distance quintile are about 6 percentage points more likely to report seeing a new clean-energy project than the farthest quintile in the same state (manufacturing and renewables alike); manufacturing effects appear only for operational plants."
+    mechanism: "Physical presence and local coverage make projects noticeable."
+    conditions: "Within-state comparisons; projects in the two years before each survey."
+    limitations: "Selection on observables; only 27 per cent of adults report seeing a project at all."
+    design_features_tested: []
+    source_location: "Results, 'Proximity and visibility'; Fig. 2A"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gazmararian2026why-f2
+    policy_case_id: gazmararian2026why-pc1
+    research_question: "Does proximity to IRA-era projects increase credit to the federal government that enacted them?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Living near new projects does not raise the share crediting the Biden Administration; point estimates are near zero and equivalence tests reject effects larger than 6.7 points (manufacturing) and 6.6 points (renewables)."
+    mechanism: "Benefits flow through private firms and multiple levels of government, so they are visible but not traceable."
+    conditions: "Two years after enactment; no heterogeneity by party, education, income, project status or sector."
+    limitations: "Cross-sectional; small effects below the equivalence bounds cannot be ruled out; respondents not necessarily project employees."
+    design_features_tested: []
+    source_location: "Results, 'Proximity and credit attribution'; Fig. 2B"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gazmararian2026why-f3
+    policy_case_id: gazmararian2026why-pc1
+    research_question: "Whom does the public credit for clean-energy investment?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Governors receive the most credit for clean-energy investment in respondents' states; President Biden trails by eight points, and 41 per cent see him as responsible. Respondents credit governors more when they share the governor's party."
+    mechanism: "State actors claim credit more consistently and visibly."
+    conditions: "Pooled 2024 national samples; question framed at state level."
+    limitations: "State framing may favour governors; cross-sectional."
+    design_features_tested: []
+    source_location: "Results, Fig. 3A-D; Discussion, first paragraph"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gazmararian2026why-f4
+    policy_case_id: gazmararian2026why-pc1
+    research_question: "How do companies and politicians allocate credit for clean manufacturing projects?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Across 327 post-IRA manufacturing projects, governors issued statements on 17 points more projects than the White House; presidential statements peaked right after enactment and then declined; companies spread credit broadly, most often to governors and local actors; Republican governors never credited Biden."
+    mechanism: "Fragmented message supply dilutes traceability of federal policy; firms diffuse credit to manage bipartisan political risk."
+    conditions: "Statements August 2022 - December 2024; LLM-assisted coding."
+    limitations: "Cannot identify the causal effect of messaging on attribution; statements follow political strategy."
+    design_features_tested: []
+    source_location: "Results, 'Who speaks' and 'Who credits whom'; Figs. 4-5"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: gazmararian2026why-e1
+    finding_id: gazmararian2026why-f1
+    outcome_measure: "Probability of reporting a new clean-energy project in the community (manufacturing projects)"
+    treatment_measure: "Nearest vs farthest within-state distance quintile to operational clean manufacturing plant"
+    estimate: 6.3
+    unit: "percentage points"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Pooled surveys, N = 5,026"
+    estimation_method: "Linear probability model with state and sample fixed effects and respondent covariates; Conley SEs (95% CI shown only in figure)"
+    specification: "Fig. 2A, quintile 1"
+    time_horizon: "Projects in prior two years, 2024 surveys"
+    baseline: "27 per cent of adults report seeing a project"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Text reports the effect as an increase; 95% CI shown only graphically and not transcribed."
+    source_location: "Results, 'Proximity and visibility', first paragraph; Fig. 2A"
+    verification_status: draft_extraction
+  - estimate_id: gazmararian2026why-e2
+    finding_id: gazmararian2026why-f1
+    outcome_measure: "Probability of reporting a new clean-energy project in the community (renewable projects)"
+    treatment_measure: "Nearest vs farthest within-state distance quintile to wind or solar project"
+    estimate: 6.6
+    unit: "percentage points"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Pooled surveys, N = 5,026"
+    estimation_method: "Linear probability model with state and sample fixed effects; Conley SEs"
+    specification: "Fig. 2A, quintile 1"
+    time_horizon: "Projects in prior two years, 2024 surveys"
+    baseline: "27 per cent of adults report seeing a project"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "As e1."
+    source_location: "Results, 'Proximity and visibility', first paragraph; Fig. 2A"
+    verification_status: draft_extraction
+  - estimate_id: gazmararian2026why-e3
+    finding_id: gazmararian2026why-f3
+    outcome_measure: "Share of adults viewing President Biden as responsible for new clean-energy investment in their state"
+    treatment_measure: "None (national descriptive)"
+    estimate: 41
+    unit: "per cent of respondents (weighted)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Samples 1 and 3, pooled N = 3,034"
+    estimation_method: "Weighted share rating 'extremely' or 'very' responsible"
+    specification: ""
+    time_horizon: "2024"
+    baseline: "Governors receive the most credit"
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Discussion, first paragraph; Fig. 3A"
+    verification_status: draft_extraction

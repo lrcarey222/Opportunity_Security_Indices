@@ -1,0 +1,142 @@
+study:
+  study_id: fisher2025budgetary
+  title: "The Budgetary Cost of the Inflation Reduction Act's Energy Subsidies"
+  authors: ["Fisher, Travis", "Loucks, Joshua"]
+  year: 2025
+  journal_or_publisher: "Cato Institute, Policy Analysis No. 992"
+  doi: ""
+  working_paper_id: "Cato Policy Analysis 992"
+  url: "https://www.cato.org/policy-analysis/budgetary-cost-inflation-reduction-acts-energy-subsidies"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "Authors' FAQ companion post, March 17, 2025 (Substack)", url: "https://travisfisher.substack.com/p/answering-frequently-asked-questions", relation: commentary}
+  summary: >-
+    A March 2025 policy analysis from a libertarian think tank that re-estimates the budgetary cost of the IRA's energy
+    tax credits, arguing official scores understate it. As relayed by the authors' own companion post and press
+    coverage (the paper itself could not be retrieved), it gives lower- and upper-bound costs over 10-year and 25-year
+    windows, reaching up to about $4.7 trillion by 2050, against roughly $370 billion cited at passage. The driver is
+    that the largest credits are uncapped, and the clean electricity credits end only when power-sector emissions fall
+    to 25 percent of 2022 levels, a trigger the authors think may never be met. It also puts the implied abatement cost
+    well above standard social-cost-of-carbon values and recommends repeal. It is an advocacy upper bound on fiscal
+    exposure, not an outcome evaluation, and the authors concede some upper-bound assumptions have aged.
+  research_designs: [calibrated_model, descriptive_statistics]
+  primary_design: calibrated_model
+  pillars: [tools, institutions]
+  themes: [political_economy]
+  countries: [USA]
+  technologies: [clean_energy_general, solar, wind, electric_vehicles]
+  study_period: "2025-2034 and 2025-2050 (projection windows)"
+  funding_conflicts: "Cato Institute is a libertarian think tank; the authors advocate repeal of the subsidies analysed. No project-specific funding statement was seen because the full text could not be retrieved."
+  full_text_availability: abstract_only
+  sources_consulted: ["https://www.cato.org/policy-analysis/budgetary-cost-inflation-reduction-acts-energy-subsidies", "https://travisfisher.substack.com/p/answering-frequently-asked-questions", "https://reason.com/2025/03/27/federal-energy-tax-credits-will-cost-more-than-4-trillion-lawmakers-might-not-cut-them"]
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-136, wave 3 batch AD. The free full text on cato.org (landing page and PDF, Policy-Analysis-992-new.pdf) returned a bot-protection page to curl and empty content to WebFetch; no other legal free copy found. Recorded from the authors' FAQ post (March 17, 2025), a web-search excerpt of the Cato page and Reason coverage (March 27, 2025). Abstract-level record: no effect estimates; numbers in the findings are as reported in those summaries and must be checked against the paper's Table 1 by a reviewer. Batch hint's $936bn-$1.97tn ten-year range is consistent with Reason's report."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Cost projection; no causal claims about outcomes."}
+    identification_strategy: {rating: not_applicable, note: "Extrapolation of credit costs under bounding assumptions."}
+    measurement_quality: {rating: unclear, note: "Construction of bounds not seen; summaries indicate reliance on other scorers' estimates plus extended windows."}
+    counterfactual_credibility: {rating: low, note: "Upper bound assumes the emissions trigger is never met and credits run to 2050; the authors concede some wind assumptions are less realistic."}
+    sample_coverage: {rating: moderate, note: "Covers the IRA energy tax credits as a whole."}
+    statistical_uncertainty: {rating: low, note: "Ranges reflect scenario bounds, not statistical uncertainty."}
+    robustness: {rating: unclear, note: "Not verifiable without the full text."}
+    external_validity: {rating: low, note: "Projection specific to pre-OBBBA US law; the 2025 law terminated many of the credits it projects."}
+    transparency_reproducibility: {rating: moderate, note: "Authors state the method was made replicable; not checked."}
+    conflicts_of_interest: {rating: low, note: "Advocacy organisation with a stated policy goal of repeal; treat as an upper bound."}
+    neis_relevance: {rating: high, note: "Bears on open-ended fiscal exposure of uncapped industrial tax credits."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No sample."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No regression."}
+    pre_trend_violation: {level: not_applicable, note: "No panel comparison."}
+    anticipation_effects: {level: not_applicable, note: "No behavioural outcome estimated."}
+    treatment_heterogeneity: {level: not_applicable, note: "Aggregate projection."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit sample."}
+    publication_bias: {level: some_concerns, note: "Advocacy framing may select high-end assumptions; the headline uses the upper bound."}
+    model_dependence: {level: high, note: "Results hinge on take-up growth and on whether the emissions trigger is reached."}
+  us_applicability: {rating: high, note: "About US credits; low credibility as a central estimate, useful as a high-end bound on fiscal exposure."}
+
+policy_cases:
+  - policy_case_id: fisher2025budgetary-pc1
+    program: "Inflation Reduction Act energy tax credits, especially the uncapped clean electricity production and investment credits"
+    legislation: ["IRA 45Y", "IRA 48E", "IRA 45X", "IRA 30D", "IRA 25D"]
+    instrument_ids: [production_tax_credit, investment_tax_credit, consumer_subsidy]
+    objective: "Reduce greenhouse gas emissions and expand clean-energy deployment and manufacturing."
+    rationales: [environmental_externalities]
+    rationale_evidence: "The authors dispute the rationale on cost-benefit grounds; they do not establish or test it."
+    barriers: [operating_cost_disadvantage]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2023 onward (pre-OBBBA law)"
+    policy_intensity: "Roughly $370 billion over 10 years cited as the estimate at passage (as reported)"
+    eligibility: ""
+    conditionality: "Clean electricity credits phase down only after US power-sector emissions fall to 25 percent of 2022 levels"
+    design_features: [sunset_clause, generosity]
+    complementary_policies: ""
+    institutional_arrangements: "Uncapped tax expenditures scored by JCT and CBO"
+
+findings:
+  - finding_id: fisher2025budgetary-f1
+    policy_case_id: fisher2025budgetary-pc1
+    research_question: "How large could the fiscal cost of the IRA energy credits become relative to the enactment estimate?"
+    pillar: tools
+    outcome_id: tax_expenditure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "The authors' bounding re-estimate puts the IRA energy credits at several times the roughly $370 billion cited at passage: reported as $936 billion to $1.97 trillion over ten years and $2.04 to $4.67 trillion through 2050."
+    mechanism: "Uncapped credits whose take-up exceeded expectations, scored over longer windows."
+    conditions: "Pre-OBBBA law; upper bound assumes credits run to 2050."
+    limitations: "Not read in full; figures as reported by the authors' FAQ and Reason. Advocacy source; bounds are scenarios, not forecasts, and much of the projection was overtaken by the 2025 repeal."
+    design_features_tested: [{feature: generosity, result: "Uncapped per-unit credits produce open-ended fiscal cost."}]
+    source_location: "Summary as relayed by Reason (27 Mar 2025) and the authors' FAQ post; paper Table 1 not seen"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: abstract_reviewed
+  - finding_id: fisher2025budgetary-f2
+    policy_case_id: fisher2025budgetary-pc1
+    research_question: "Does an emissions-based termination trigger cap fiscal exposure?"
+    pillar: institutions
+    outcome_id: public_financial_exposure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Because the clean electricity credits end only when power-sector emissions fall to 25 percent of 2022 levels, the authors argue the exposure is effectively open-ended, with the two credits costing an estimated $70-180 billion a year just before the trigger is reached."
+    mechanism: "An outcome-based sunset can recede if demand growth or other policy slows decarbonisation."
+    conditions: "Pre-OBBBA law; the 2025 law replaced this trigger with near-term deadlines for wind and solar."
+    limitations: "Figure quoted by Reason from the paper; not checked against the source."
+    design_features_tested: [{feature: sunset_clause, result: "Outcome-based rather than date-based sunset leaves the end date and cost uncertain."}]
+    source_location: "Section on clean electricity credits as quoted by Reason (27 Mar 2025); paper page not seen"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: abstract_reviewed
+  - finding_id: fisher2025budgetary-f3
+    policy_case_id: fisher2025budgetary-pc1
+    research_question: "Is the abatement delivered by the IRA credits worth their fiscal cost?"
+    pillar: tools
+    outcome_id: cost_per_emissions
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Combining their cost bounds with others' emissions estimates, the authors put abatement at about $224-535 per ton of CO2, above social-cost-of-carbon values of about $50 and $190, and conclude the credits fail a cost-benefit test."
+    mechanism: "High fiscal cost per unit of induced abatement, including inframarginal subsidy payments."
+    conditions: "Depends on their upper-range cost figures and on borrowed emissions projections."
+    limitations: "Not read in full; ignores non-climate objectives (manufacturing, security) and treats tax expenditure as social cost."
+    design_features_tested: []
+    source_location: "Authors' FAQ post (17 Mar 2025), cost-benefit answer; paper section not seen"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: abstract_reviewed

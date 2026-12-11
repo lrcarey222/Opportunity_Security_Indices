@@ -1,0 +1,232 @@
+study:
+  study_id: barradale2010impact
+  title: "Impact of public policy uncertainty on renewable energy investment: Wind power and the production tax credit"
+  authors: ["Barradale, Merrill Jones"]
+  year: 2010
+  journal_or_publisher: "Energy Policy 38(12), 7698-7709"
+  doi: "10.1016/j.enpol.2010.08.021"
+  working_paper_id: ""
+  url: "https://doi.org/10.1016/j.enpol.2010.08.021"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: >-
+    A case study of the US wind industry in 1999-2007, when the federal production tax credit (PTC) repeatedly
+    lapsed and was renewed for one or two years at a time. Combining installation and PPA data, interviews and a 2006
+    online survey of wind-conference attendees (8-9% response rate), the paper argues that the boom-bust pattern of
+    installations was driven less by wind's dependence on the subsidy than by uncertainty over its renewal: buyers
+    and sellers of long-term power purchase agreements made opposite assumptions about renewal and negotiations
+    stalled. Survey respondents thought a third of PTC-supported projects would proceed without the credit, and they
+    rated state renewable portfolio standards as the most durable instrument. The paper establishes a plausible
+    mechanism and descriptive patterns, not a causal estimate of the PTC's effect on investment.
+  research_designs: [qualitative, descriptive_statistics, theoretical]
+  primary_design: qualitative
+  pillars: [tools, institutions]
+  themes: [political_economy, additionality]
+  countries: [USA]
+  technologies: [wind]
+  study_period: "1999-2007"
+  funding_conflicts: "Supported by the Link Energy Foundation and the Climate Decision Making Center (Carnegie Mellon). No industry funding reported. Survey sample drawn from wind-industry conference attendees, a group with an interest in continued support."
+  full_text_availability: licensed_copy_read
+  sources_consulted: ["https://doi.org/10.1016/j.enpol.2010.08.021", "https://api.crossref.org/works/10.1016/j.enpol.2010.08.021"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Bibliographic details verified via Crossref. Full text read from the licensed copy via RMI Newsroom (request NR-011; published Energy Policy version). Read abstract, introduction, Sections 2, 4-5 (Figs. 1-4, Tables 2 and 4) and conclusions."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "The claim that uncertainty, not subsidy absence, drives off-year downturns rests on a qualitative negotiation model, interviews and timing; no counterfactual test."}
+    identification_strategy: {rating: very_low, note: "No source of exogenous variation; PTC lapses coincide with other market changes (merchant power, turbine shortages)."}
+    measurement_quality: {rating: moderate, note: "Installation and PPA-share data from AWEA are standard; survey items measure perceptions, not behaviour."}
+    counterfactual_credibility: {rating: very_low, note: "The no-PTC counterfactual is respondents' hypothetical judgement."}
+    sample_coverage: {rating: low, note: "Survey response rate about 8-9% of ~4,000 invitees; self-selected conference attendees."}
+    statistical_uncertainty: {rating: not_applicable, note: "No inferential statistics reported."}
+    robustness: {rating: low, note: "No alternative explanations tested formally; author notes merchant-power trend after 2005 confounds the PPA pattern."}
+    external_validity: {rating: moderate, note: "Mechanism (contract negotiation under policy uncertainty) plausibly general to PPA-financed renewables; specific to 1999-2007 market."}
+    transparency_reproducibility: {rating: low, note: "Survey microdata and interview notes not available."}
+    conflicts_of_interest: {rating: moderate, note: "Foundation funding; survey population is industry insiders who benefit from the credit, which may bias views of PTC dependence and policy stability."}
+    neis_relevance: {rating: high, note: "Directly on predictability and durability of US production tax credits (relevant to IRA 45Y/45X durability)."}
+  bias_risks:
+    selection_bias: {level: high, note: "Low-response, self-selected industry survey."}
+    policy_endogeneity: {level: some_concerns, note: "Renewal timing responded to industry lobbying and budget cycles."}
+    reverse_causality: {level: some_concerns, note: "Industry slowdowns may themselves have prompted renewal efforts."}
+    omitted_variables: {level: high, note: "Turbine supply constraints, gas prices, state RPS timing and the merchant shift are not controlled."}
+    pre_trend_violation: {level: not_applicable, note: "No comparison-group design."}
+    anticipation_effects: {level: high, note: "The mechanism is itself anticipation of renewal; cannot be separated from rush-to-qualify effects before expiry."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects differ between IPPs and utility-owned projects; not quantified."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Respondents are those still in the industry."}
+    publication_bias: {level: unclear, note: "Single case study."}
+    model_dependence: {level: some_concerns, note: "Interpretation depends on the qualitative bargaining model."}
+  us_applicability: {rating: high, note: "US federal tax-credit case; the budget-scoring reason for short renewals and the PPA mechanism remain relevant to IRA credits, though IRA's long window and transferability change the setting."}
+
+policy_cases:
+  - policy_case_id: barradale2010impact-pc1
+    program: "Federal renewable electricity production tax credit for wind, with repeated short-term extensions and lapses (1999-2007)"
+    legislation: ["IRC 45 PTC (Energy Policy Act of 1992)"]
+    instrument_ids: [production_tax_credit]
+    objective: "Expand US wind power generation."
+    rationales: [environmental_externalities]
+    rationale_evidence: "Assumed; the study does not assess the rationale."
+    barriers: [regulatory_uncertainty, demand_uncertainty, limited_access_to_finance]
+    country: USA
+    geographic_scale: national
+    technologies: [wind]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US wind relied substantially on foreign turbine manufacturing in this period (paper cites prior work)."
+    implementation_period: "1992-; lapses in 1999, 2001, 2003 with retroactive renewals"
+    policy_intensity: "About 2 cents/kWh (text, p. 7701)"
+    eligibility: "Qualifying wind facilities placed in service before each statutory deadline"
+    conditionality: "Placed-in-service deadline; output-based"
+    design_features: [predictability, duration, sunset_clause]
+    complementary_policies: "State renewable portfolio standards; accelerated depreciation"
+    institutional_arrangements: "Congressional extensions of one to two years; paper attributes short horizons partly to budget scoring of multi-year costs."
+
+findings:
+  - finding_id: barradale2010impact-f1
+    policy_case_id: barradale2010impact-pc1
+    research_question: "Does an on-off, short-horizon production tax credit create boom-bust deployment?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "US annual wind additions fell sharply in 2000, 2002 and 2004, years in which the PTC had lapsed or was renewed too late to allow a construction window, even though every lapse was later covered retroactively."
+    mechanism: "Investment pauses while renewal is uncertain; after renewal, an estimated 8-12 months of ramp-up is needed before capacity comes online."
+    conditions: "Short (1-2 year) extensions with lapses; industry reliant on tax-equity and PPA financing."
+    limitations: "Descriptive timing evidence; no control for turbine supply, gas prices or state policy; cannot separate deferral from lost investment."
+    design_features_tested: [{feature: predictability, result: "Unpredictable renewal associated with deployment troughs in off-years."}]
+    source_location: "Fig. 1 and Section 2, pp. 7699-7700"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: barradale2010impact-f2
+    policy_case_id: barradale2010impact-pc1
+    research_question: "Through what mechanism does policy uncertainty depress investment?"
+    pillar: tools
+    outcome_id: final_investment_decision
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Renewal uncertainty stalls power purchase agreement negotiations: developers price as if the credit will not return while utilities assume it will, so contracts are deferred. The PPA share of new wind capacity was markedly lower in off-years than on-years."
+    mechanism: "Asymmetric assumptions between investor-dependent developers and least-cost-obligated utilities; two-part contracts that would resolve the impasse are avoided for complexity and signalling reasons."
+    conditions: "Applies where projects depend on negotiated long-term offtake contracts."
+    limitations: "Author notes the post-2005 shift toward merchant wind confounds the PPA-share pattern; mechanism supported by interviews, not a test."
+    design_features_tested: [{feature: predictability, result: "Uncertainty over renewal, rather than subsidy level, blocks contracting."}]
+    source_location: "Sections 3-4, pp. 7702-7706; PPA shares p. 7706"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: barradale2010impact-f3
+    policy_case_id: barradale2010impact-pc1
+    research_question: "How additional is the PTC to wind investment?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Fewer than 10% of surveyed professionals thought wind development would stop entirely without the PTC; on average they judged that about a third of PTC-supported US projects would still proceed, implying substantial but partial additionality."
+    mechanism: "Some projects were competitive with wholesale prices or driven by state mandates; off-year troughs overstate dependence."
+    conditions: "Hypothetical survey judgement in 2006, before the 2008 financial crisis."
+    limitations: "Stated beliefs of a self-selected industry sample; respondents have an interest in the credit; not a behavioural estimate."
+    design_features_tested: []
+    source_location: "Table 2 and text, p. 7701"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: barradale2010impact-f4
+    policy_case_id: barradale2010impact-pc1
+    research_question: "Which renewable support instruments do investors regard as durable?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Respondents rated state renewable portfolio standards as most likely to stay in effect long enough to guide long-term investment, above depreciation rules, production tax credits, production subsidies and pricing mechanisms; a majority expected the PTC to end within five years."
+    mechanism: "Congress renewed the PTC for one or two years at a time; the paper cites budget scoring of multi-year costs as a reason, making the tax credit inherently short-term."
+    conditions: "US political economy of tax expenditures circa 2006."
+    limitations: "Perceptions, not observed durability; the ranking reflects US experience with particular programmes rather than instrument types per se, as the author notes."
+    design_features_tested: [{feature: duration, result: "Short statutory horizons reduce perceived stability."}]
+    source_location: "Section 5, Figs. 3-4, pp. 7706-7707"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: barradale2010impact-e1
+    finding_id: barradale2010impact-f2
+    outcome_measure: "Share of annual US wind capacity additions under power purchase agreement"
+    treatment_measure: "PTC off-year (2004)"
+    estimate: 51
+    unit: "percent of capacity additions (2004), versus 90-98% in on-years 1999, 2001, 2003"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "National annual capacity additions"
+    estimation_method: "Descriptive share"
+    specification: "Off-years 2000, 2002, 2004: 77%, 85%, 51%"
+    time_horizon: "Annual"
+    baseline: "On-years 1999, 2001, 2003: 90%, 97%, 98%"
+    geography: USA
+    technology: wind
+    transferability: "PPA-financed markets only."
+    source_location: "Text, p. 7706 (with Figs. 1-2)"
+    verification_status: draft_extraction
+  - estimate_id: barradale2010impact-e2
+    finding_id: barradale2010impact-f3
+    outcome_measure: "Respondents' estimated share of US PTC-supported projects (capacity basis) that would proceed without the PTC"
+    treatment_measure: "Hypothetical permanent removal of the PTC"
+    estimate: 33.3
+    unit: "percent of projects (mean of respondents)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Respondents answering 'Yes, at least some' (274 of 300); see Table 2"
+    estimation_method: "Survey mean"
+    specification: "Developers estimated 42% of their own projects, utility off-takers 48%"
+    time_horizon: "Stated 2006"
+    baseline: "Projects that went forward with the PTC"
+    geography: USA
+    technology: wind
+    transferability: "Perception data; low."
+    source_location: "Text, p. 7701; Table 2"
+    verification_status: draft_extraction
+  - estimate_id: barradale2010impact-e3
+    finding_id: barradale2010impact-f4
+    outcome_measure: "Share of respondents expecting the PTC to end within five years"
+    treatment_measure: "Survey question on PTC durability"
+    estimate: 58
+    unit: "percent of respondents"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "292 respondents"
+    estimation_method: "Survey share"
+    specification: ""
+    time_horizon: "Stated 2006"
+    baseline: ""
+    geography: USA
+    technology: wind
+    transferability: "Perception data."
+    source_location: "Section 5, Fig. 3, p. 7706"
+    verification_status: draft_extraction

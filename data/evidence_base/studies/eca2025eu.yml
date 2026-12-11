@@ -1,0 +1,217 @@
+study:
+  study_id: eca2025eu
+  title: "The EU's strategy for microchips: Reasonable progress in its implementation but the Chips Act is very unlikely to be sufficient to reach the overly ambitious Digital Decade target"
+  authors: ["European Court of Auditors"]
+  year: 2025
+  journal_or_publisher: "European Court of Auditors, Special Report 12/2025"
+  doi: ""
+  working_paper_id: "ECA Special Report 12/2025"
+  url: "https://www.eca.europa.eu/ECAPublications/SR-2025-12/SR-2025-12_EN.pdf"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    Performance audit of EU microchip policy, from the 2013 micro- and nano-electronics strategy to the 2022-2023 Chips Act
+    (research and pilot lines, first-of-a-kind state aid, crisis monitoring). Under the 2013 strategy EU capacity rose
+    substantially but its global share kept falling. The Chips Act was prepared in urgency without an evaluation of the
+    earlier strategy or an impact assessment, and its targets and monitoring are unclear. The Commission controls only about
+    a tenth of the public funding, has no mandate to coordinate national state aid, and has partial information on what is
+    spent. The Commission's own forecast puts the EU share at 11.7 percent in 2030 against the 20 percent Digital Decade
+    target. The auditors also flag deadweight risk, concentration on a few large firms and competing foreign subsidy
+    programmes, and recommend an urgent reality check.
+  research_designs: [government_audit_evaluation, institutional_case_study, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools, sectors]
+  themes: [additionality, interoperability]
+  countries: [EUU]
+  technologies: [semiconductors]
+  study_period: "2013-2024"
+  funding_conflicts: "Independent EU audit institution auditing the Commission; Commission replies annexed."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.eca.europa.eu/ECAPublications/SR-2025-12/SR-2025-12_EN.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via the batch link (ECA site). Read the English special report PDF: main messages paras 01-14 and recommendations (pp. 5-12), paras 18-20 (pp. 13-14), and paras 88-95 (pp. 35-39). Page numbers are the report's printed page numbers. Figures predate Intel's suspension of the Magdeburg project, which the batch note mentions but this report does not cover in the parts read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Audit judgement; the 2030 share is a Commission-contracted forecast, not an observed outcome."}
+    identification_strategy: {rating: not_applicable, note: "Audit, not causal design."}
+    measurement_quality: {rating: moderate, note: "Relies on Commission, JRC, industry association and consultancy capacity data with differing definitions."}
+    counterfactual_credibility: {rating: low, note: "No counterfactual for EU capacity without the Chips Act."}
+    sample_coverage: {rating: moderate, note: "Programme-wide review plus a sample of 14 large beneficiaries and selected projects."}
+    statistical_uncertainty: {rating: not_applicable, note: "Descriptive."}
+    robustness: {rating: moderate, note: "Commission replies annexed; forecasts from multiple sources broadly agree."}
+    external_validity: {rating: moderate, note: "EU supranational-national split differs from the US federal CHIPS structure."}
+    transparency_reproducibility: {rating: moderate, note: "Methods described in Annex I; some beneficiary data confidential."}
+    conflicts_of_interest: {rating: high, note: "Independent auditor."}
+    neis_relevance: {rating: high, note: "Official audit of the main allied counterpart to CHIPS and of headline capacity-share targets."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Programme audit."}
+    policy_endogeneity: {level: not_applicable, note: "No estimate."}
+    reverse_causality: {level: not_applicable, note: "No estimate."}
+    omitted_variables: {level: some_concerns, note: "EU share trends also reflect energy costs, foreign subsidies and firm strategies outside the programme."}
+    pre_trend_violation: {level: not_applicable, note: "No estimate."}
+    anticipation_effects: {level: not_applicable, note: "No estimate."}
+    treatment_heterogeneity: {level: some_concerns, note: "Pillar I progressing while Pillars II and III lag."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "Not applicable to an audit of approved projects."}
+    publication_bias: {level: low, note: "Audit published regardless of findings."}
+    model_dependence: {level: some_concerns, note: "2030 share depends on a consultancy forecast model."}
+  us_applicability: {rating: moderate, note: "A comparator for CHIPS: shows the gap between capacity-share targets and fundable investment, and the cost of weak central coordination of subsidies."}
+
+policy_cases:
+  - policy_case_id: eca2025eu-pc1
+    program: "EU Chips Act package (2022, regulation in force September 2023): Chips for Europe Initiative, first-of-a-kind facility state aid, and monitoring and crisis response; preceded by the 2013 micro- and nano-electronics strategy"
+    legislation: ["EU Chips Act (Regulation (EU) 2023/1781)"]
+    instrument_ids: [collaborative_research_program, capital_grant, foak_project_support, firm_specific_incentive_deal, sectoral_policy_package]
+    objective: "Reach 20 percent of world production by value in cutting-edge and sustainable chips by 2030, address shortages and strengthen technological leadership"
+    rationales: [supply_chain_resilience, coercion_exposure]
+    rationale_evidence: "The pandemic shortage (e.g. German car output falling to 1975 levels) is cited; no impact assessment established the rationale or target."
+    barriers: [high_upfront_capital, operating_cost_disadvantage, foreign_trade_distortion, coordination_failure]
+    country: EUU
+    geographic_scale: regional_bloc
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "EU strong in equipment (ASML) and research (IMEC) but weak in leading-edge fabrication."
+    implementation_period: "2022-2030 (audit covers to 2024)"
+    policy_intensity: "At least 43 billion euro in policy-driven investment announced, plus similar private investment (about 86 billion euro total); Commission controls about 10 percent of public funding"
+    eligibility: "First-of-a-kind facilities under state aid rules; consortia for research and pilot lines"
+    conditionality: "IPCEI claw-back linked to profits since 2021"
+    design_features: [clawbacks, review_mechanism, market_concentration, generosity]
+    complementary_policies: "National state aid; IPCEIs; Horizon Europe; Chips Joint Undertaking"
+    institutional_arrangements: "Commission sets strategy but member states fund most state aid; no EU mandate to coordinate national investment"
+
+findings:
+  - finding_id: eca2025eu-f1
+    policy_case_id: eca2025eu-pc1
+    research_question: "Will the Chips Act deliver the EU capacity-share target?"
+    pillar: sectors
+    outcome_id: production_capacity
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Capacity is expected to grow, but the Commission's own July 2024 forecast puts the EU share of the global value chain at only 11.7 percent in 2030 against the 20 percent target. The auditors judge the target very unlikely to be met and overly ambitious given the Commission's mandate and resources."
+    mechanism: "Mobilised funding (about 86 billion euro) is small relative to industry investment ($425 billion budgeted by top firms in 2020-2023) and to the roughly $264 billion an ASML paper estimates a 20 percent share would require."
+    conditions: "Forecasts as of 2024, before later project delays."
+    limitations: "Forecast-based; no counterfactual."
+    design_features_tested: []
+    source_location: "Main messages para 07, p. 8; para 13, p. 10; paras 89-91, pp. 36-37; Figure 11, p. 38"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at para 07, p. 8 (very unlikely to reach 20%, forecast 11.7%, overly ambitious given mandate and resources), para 13, p. 10, and paras 89-91, pp. 36-37 (86 billion euro, $425bn, ASML $264bn); paras 89-91 run to p. 37, location tightened"
+  - finding_id: eca2025eu-f2
+    policy_case_id: eca2025eu-pc1
+    research_question: "Did the earlier EU semiconductor strategy raise the EU's global share?"
+    pillar: sectors
+    outcome_id: production_capacity
+    effect_sign: mixed
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Under the 2013 strategy, EU semiconductor capacity rose about 63 percent over 2012-2022, but this did not stop the EU share of global production from falling, and its share of global capital expenditure dropped from about 10 percent in 2000 to 4 percent in 2010 without recovering."
+    mechanism: "Faster capacity growth and subsidies elsewhere, especially in Asia."
+    conditions: "2013-2022."
+    limitations: "Descriptive; capacity data come from an industry-association and consultancy study."
+    design_features_tested: []
+    source_location: "Paras 19-20, p. 14; Figure 3, p. 14; Figure 4, p. 15"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at paras 19-20, p. 14 (capacity +63% 2012-2022 but EU share of global production fell; capex share about 10% in 2000 to 4% in 2010, not improved by end of decade). The report states the 63% for 2012-2022 rather than attributing it to the 2013 Strategy. Page corrected from pp. 13-14."
+  - finding_id: eca2025eu-f3
+    policy_case_id: eca2025eu-pc1
+    research_question: "Was the policy designed with evaluation and monitoring capacity?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "The Chips Act was prepared in urgency without evaluating the 2013 strategy or an impact assessment. Its targets and monitoring are unclear, and the Commission has only partial information on total funding and incomplete information on what state-aid projects contribute."
+    mechanism: "Skipping evaluation risks repeating the earlier strategy's shortfalls; poor information limits detection of gaps and overlaps."
+    conditions: "Crisis-driven policymaking in 2022."
+    limitations: "Process finding."
+    design_features_tested:
+      - {feature: review_mechanism, result: "Absent ex-ante assessment and weak monitoring; the auditors recommend systematic monitoring and a reality check."}
+    source_location: "Main messages paras 09-11, pp. 9-10; Recommendation 1, p. 11"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at main messages paras 09-11, pp. 9-10 (no evaluation of previous strategies or impact analysis; unclear targets and monitoring; partial funding information; incomplete state-aid contribution information) and Recommendation 1, p. 11"
+  - finding_id: eca2025eu-f4
+    policy_case_id: eca2025eu-pc1
+    research_question: "Can a bloc reach a shared industrial target when funding sits with member states?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Most Chips Act money is industry's own resources or member-state budgets; the Commission manages about 10 percent of public funding and has no mandate to coordinate national investments, so achievement of the EU target depends on actors it cannot steer."
+    mechanism: "Split competence between the supranational strategy-setter and national funders."
+    conditions: "EU state-aid framework."
+    limitations: "Process finding."
+    design_features_tested: []
+    source_location: "Main messages para 10, p. 9"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at para 10, p. 9 (majority industry or member-state funds; Commission about 10% of public funding; no mandate to coordinate national investments) and para 07, p. 8 (success largely reliant on member states and private investment)"
+  - finding_id: eca2025eu-f5
+    policy_case_id: eca2025eu-pc1
+    research_question: "What risks of deadweight and concentration arise in semiconductor subsidies?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Allowing projects to start before state-aid decisions favours projects able to proceed without aid, raising deadweight risk. Public funding approved for 14 large beneficiaries in 2021-2027 is four times that of 2014-2020, while their own contributions rose proportionally less, so the cancellation or delay of a single large project can derail the objectives."
+    mechanism: "Capital-intensive industry with a few large firms concentrates subsidies and project risk."
+    conditions: "Funding status as of June 2024."
+    limitations: "Deadweight is flagged as a risk, not measured; the profit-linked claw-back's effect is not yet known."
+    design_features_tested:
+      - {feature: clawbacks, result: "IPCEI profit-linked claw-back introduced in 2021 to limit over-subsidy; effectiveness against deadweight not yet seen."}
+      - {feature: market_concentration, result: "Funding concentrated on 14 large beneficiaries; single-project failure risk."}
+    source_location: "Paras 92-95, pp. 38-40; Figure 12, p. 39"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at para 92, p. 38 (pre-decision start-up raises deadweight risk; 2021 IPCEI profit-linked claw-back, effectiveness yet to be seen), paras 93-94 and Figure 12, p. 39 (14 beneficiaries, public funding x4, own contribution x2.3) and para 95, p. 40; page range extended to p. 40"
+
+effect_estimates:
+  - estimate_id: eca2025eu-e1
+    finding_id: eca2025eu-f1
+    outcome_measure: "Forecast EU-27 share of the global semiconductor value chain in 2030"
+    treatment_measure: "Chips Act and planned investment (forecast)"
+    estimate: 11.7
+    unit: "percent of global value chain by revenue"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Commission-contracted IDC market forecast, as reported by the auditors"
+    specification: "COM(2024) 260 Annex II"
+    time_horizon: "2030"
+    baseline: "20 percent Digital Decade target"
+    geography: EUU
+    technology: semiconductors
+    transferability: "Forecast, not an observed effect."
+    source_location: "Para 91, p. 37; Figure 11, p. 38"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at para 91, p. 37 and Figure 11, p. 38 (11.7% EU-27 share of global market value chain by revenue in 2030; source COM(2024) 260 Annex II, IDC study) and para 07, p. 8"

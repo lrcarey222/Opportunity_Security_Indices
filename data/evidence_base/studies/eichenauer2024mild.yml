@@ -1,0 +1,252 @@
+study:
+  study_id: eichenauer2024mild
+  title: "Mild Deglobalization: Foreign Investment Screening and Cross-Border Investment"
+  authors: ["Eichenauer, Vera Z.", "Wang, Feicheng"]
+  year: 2024
+  journal_or_publisher: "Kiel Institute for the World Economy, Kiel Working Paper No. 2265"
+  doi: "10.2139/ssrn.5054315"
+  working_paper_id: "Kiel Working Paper 2265"
+  url: "https://hdl.handle.net/10419/287757"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "SSRN working paper (2024)", url: "https://doi.org/10.2139/ssrn.5054315", relation: same_working_paper_other_series}
+    - {label: "SSRN revised version (2026), not read", url: "https://doi.org/10.2139/ssrn.7538001", relation: later_revision}
+  summary: >-
+    First cross-country panel estimate of how foreign investment screening affects cross-border mergers and acquisitions.
+    The authors hand-code when 43 OECD and European countries began screening each four-digit NACE sector and match this to
+    Zephyr deal data for 2007-2022. A staggered triple-difference PPML design with country-year, sector-year and
+    country-sector fixed effects compares newly screened sectors with security-sensitive sectors not yet screened. Screening
+    cuts the number of inbound deals by roughly 12-16 percent, concentrated in the adoption year and the year after, with
+    no sign the deals are merely delayed. The fall is in minority stakes, while majority deals and average deal size rise,
+    and private as well as state-linked investors are deterred. Intra-EU/EFTA deals, largely exempt, do not fall. Security
+    benefits are not measured.
+  research_designs: [difference_in_differences, event_study]
+  primary_design: difference_in_differences
+  pillars: [tools, institutions]
+  themes: [interoperability]
+  countries: [EUU, USA, JPN, GBR, CAN, AUS]
+  technologies: [economy_wide]
+  study_period: "2007-2022"
+  funding_conflicts: "Not reported in the sections read; PRISM screening data shared by Bauerle Danzman and Meunier."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://www.econstor.eu/bitstream/10419/287757/1/1884464165.pdf"
+    - "https://api.crossref.org/works?query.bibliographic=Mild%20deglobalization%20foreign%20investment%20screening"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via the batch link (EconStor) and Crossref, which lists SSRN 2024 and a 2026 SSRN revision; no journal version found. Read the Kiel WP 2265 (March 2024) via EconStor: abstract, introduction pp. 1-4, section 5.1 pp. 23-26, Tables 2, 4, 5, 7, the investor-type discussion p. 33 and conclusion pp. 36-37. The 2026 revision was not read and its estimates may differ."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Triple-difference with demanding fixed effects and flat pre-trends, but staggered PPML DDD may suffer from heterogeneous-timing bias not addressed in the parts read."}
+    identification_strategy: {rating: moderate, note: "Timing of sector screening plausibly driven by security debates rather than sector M&A shocks, but adoption may respond to foreign (Chinese) deal surges."}
+    measurement_quality: {rating: moderate, note: "Hand-coded sector-level screening dates; Zephyr deal counts; deal values imputed where missing."}
+    counterfactual_credibility: {rating: moderate, note: "Controls are security-sensitive sectors screened elsewhere; diversion of deals to unscreened sectors or countries would inflate estimates."}
+    sample_coverage: {rating: high, note: "43 OECD and European countries, 2007-2022, all screened sectors."}
+    statistical_uncertainty: {rating: moderate, note: "Clustered SEs; baseline significant at 5% or 1%; dynamic effects significant only in years 0-1."}
+    robustness: {rating: moderate, note: "Robust to sample periods, all sectors, and excluding never-screening countries per the authors."}
+    external_validity: {rating: moderate, note: "Average across many screening regimes; US CFIUS predates the sample and is a small part of the variation."}
+    transparency_reproducibility: {rating: moderate, note: "Commercial Zephyr data; screening coding described."}
+    conflicts_of_interest: {rating: high, note: "High = no concern identified."}
+    neis_relevance: {rating: high, note: "Only causal cross-country estimate of screening costs found for the corpus."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Countries choose which sectors to screen and when."}
+    policy_endogeneity: {level: some_concerns, note: "Screening often adopted after controversial foreign takeovers in a sector."}
+    reverse_causality: {level: some_concerns, note: "A rise in sensitive inbound deals can trigger screening, then mean-revert."}
+    omitted_variables: {level: some_concerns, note: "Concurrent China outbound capital controls after 2016 and COVID could coincide with adoption."}
+    pre_trend_violation: {level: low, note: "Event study shows no significant pre-treatment differences (Figure 5)."}
+    anticipation_effects: {level: low, note: "No significant pre-period effects."}
+    treatment_heterogeneity: {level: some_concerns, note: "Minority deals fall while majority deals rise; heterogeneous regimes pooled."}
+    spillovers_to_controls: {level: some_concerns, note: "Deals diverted to unscreened sectors would bias the estimate upward."}
+    survivorship_bias: {level: not_applicable, note: "Deal flows, not firms."}
+    publication_bias: {level: unclear, note: "Working paper."}
+    model_dependence: {level: some_concerns, note: "Staggered DDD with PPML; no heterogeneity-robust estimator reported in the parts read."}
+  us_applicability: {rating: moderate, note: "Speaks to the cost side of CFIUS expansion and allied screening; US regime and its 2018 FIRRMA expansion are a small share of the identifying variation."}
+
+policy_cases:
+  - policy_case_id: eichenauer2024mild-pc1
+    program: "National foreign investment screening mechanisms extended to security-sensitive sectors in OECD and European countries"
+    legislation: ["EU FDI Screening Regulation (EU) 2019/452", "FIRRMA 2018"]
+    instrument_ids: [investment_screening]
+    objective: "Protect national security and public order from risky foreign acquisitions, especially by state-linked investors"
+    rationales: [coercion_exposure, technological_option_value]
+    rationale_evidence: "Security rationale assumed; the paper measures only economic costs."
+    barriers: [foreign_trade_distortion]
+    country: EUU
+    geographic_scale: multilateral
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Staggered adoption across countries and sectors, mostly mid-2010s to 2022"
+    policy_intensity: "Sector coverage and acquisition-share thresholds vary by country"
+    eligibility: "Foreign acquirers of stakes above national thresholds in screened sectors; intra-EU/EFTA investors largely exempt"
+    conditionality: "Approval, mitigation conditions, or prohibition"
+    design_features: [eligibility, administrative_burden, foreign_investment_treatment, trusted_partner_eligibility]
+    complementary_policies: ""
+    institutional_arrangements: "National screening authorities; EU cooperation mechanism from 2020"
+
+findings:
+  - finding_id: eichenauer2024mild-f1
+    policy_case_id: eichenauer2024mild-pc1
+    research_question: "How much does investment screening reduce inbound cross-border investment?"
+    pillar: tools
+    outcome_id: investment_displacement
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Screening a sector reduces the annual number of inbound cross-border M&A deals by roughly 12-16 percent, or about 20-27 deals per country on average. Blocked deals are few, so most of the fall likely reflects uncertainty and transaction costs rather than intended prohibition."
+    mechanism: "Deterrence, prohibition and mitigation, plus uncertainty and fixed compliance costs on all deals."
+    conditions: "Security-sensitive sectors in 43 OECD/European countries, 2007-2022."
+    limitations: "Cannot separate intended deterrence from unintended chilling; diversion to other locations not measured."
+    design_features_tested:
+      - {feature: administrative_burden, result: "Fixed compliance costs and uncertainty are the authors' leading explanation for the size of the fall."}
+    source_location: "Section 5.1, pp. 23-24; Table 2, p. 24"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 5.1, p. 23 (11.7-16.0 percent fewer deals, 20-27 deals; few blocked deals so uncertainty and transaction costs more likely, p. 24) and Table 2, p. 24"
+  - finding_id: eichenauer2024mild-f2
+    policy_case_id: eichenauer2024mild-pc1
+    research_question: "Is the chilling effect of screening persistent?"
+    pillar: institutions
+    outcome_id: investment_displacement
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "The reduction is significant only in the adoption year and the year after, then becomes insignificant. The authors find no sign that the deals are delayed and conclude they are permanently lost."
+    mechanism: "Uncertainty falls as investors and lawyers learn how authorities apply screening and that most deals are approved."
+    conditions: "Event-study estimates; later years rest on early adopters."
+    limitations: "Later-period estimates are imprecise."
+    design_features_tested:
+      - {feature: predictability, result: "The effect fades as the regime becomes known, consistent with uncertainty as a channel."}
+    source_location: "Figure 5 and text, pp. 25-26; conclusion p. 37"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: eichenauer2024mild-f3
+    policy_case_id: eichenauer2024mild-pc1
+    research_question: "Which deals does screening deter: risky ones or small and private ones?"
+    pillar: tools
+    outcome_id: investment_displacement
+    effect_sign: mixed
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Minority acquisitions fall sharply while majority acquisitions rise and full acquisitions are unchanged, so total deal value does not fall but average deal size rises. Deals with foreign government or state-owned participation fall, but private deals also fall, and the difference between investor types is not significant."
+    mechanism: "Largely fixed screening costs weigh more on small deals; screening does not discriminate cleanly by investor risk."
+    conditions: "Pooled regimes; minority-stake thresholds vary by country."
+    limitations: "Deal values imputed for missing data; investor-type differences imprecise."
+    design_features_tested:
+      - {feature: targeting_precision, result: "Screening hit private and small minority deals as well as state-linked ones, so targeting of risky investors was imprecise."}
+    source_location: "Table 4, p. 30; Table 5, p. 32 and text p. 31; Table 6 and text, pp. 33-34"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, p. 30 (minor -0.318***, major +0.173**, full and unknown insignificant), text p. 31 and Table 5, p. 32 (total value insignificant, average value up), text p. 33 and Table 6 Panel B, p. 34 (government/SOE and private deals both fall; difference insignificant; authors call the private-deal effect likely unintended)"
+  - finding_id: eichenauer2024mild-f4
+    policy_case_id: eichenauer2024mild-pc1
+    research_question: "Does exempting trusted partners from screening preserve allied investment flows?"
+    pillar: institutions
+    outcome_id: investment_creation
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "In the European sample, screening does not significantly reduce deals where all investors come from the EU/EFTA, which are largely exempt, but it does reduce deals with non-EU/EFTA participants, and the gap is marginally significant."
+    mechanism: "Exemption of trusted-bloc investors removes the screening cost for intra-bloc deals."
+    conditions: "European countries only."
+    limitations: "Intra-EU estimate is negative but imprecise; the null is not proof of zero effect."
+    design_features_tested:
+      - {feature: trusted_partner_eligibility, result: "Exempted intra-EU/EFTA deals show no significant decline."}
+    source_location: "Table 7, p. 37 and text p. 36"
+    strategic_choices: [partner, secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at text p. 36 and Table 7, p. 37 (intra-EU/EFTA -0.095, SE 0.073, insignificant; non-EU/EFTA -0.225***; difference -0.130* marginally significant)"
+
+effect_estimates:
+  - estimate_id: eichenauer2024mild-e1
+    finding_id: eichenauer2024mild-f1
+    outcome_measure: "Annual number of cross-border M&A deals at country-sector level"
+    treatment_measure: "Investment screening mechanism in place for the sector (ISM)"
+    estimate: -0.124
+    unit: "PPML coefficient (log points)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.056
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "64,363 country-sector-year observations"
+    estimation_method: "Staggered triple difference, PPML"
+    specification: "All 43 OECD and European countries; country-year, sector-year, country-sector FE; trade and initial-M&A controls; SE clustered by NACE 4-digit sector"
+    time_horizon: "Average post-adoption effect"
+    baseline: "Security-sensitive sectors not (yet) screened"
+    geography: WLD
+    technology: economy_wide
+    transferability: "Pooled across heterogeneous national regimes."
+    source_location: "Table 2, col. 1, p. 24"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, col. 1, p. 24 (-0.124**, SE 0.056, 64,363 obs, PPML, SEs clustered at NACE 4-digit sector, 2007-2022)"
+  - estimate_id: eichenauer2024mild-e2
+    finding_id: eichenauer2024mild-f3
+    outcome_measure: "Annual number of minority-stake cross-border M&A deals"
+    treatment_measure: "ISM in place for the sector"
+    estimate: -0.318
+    unit: "PPML coefficient (log points)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.116
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "32,590 observations"
+    estimation_method: "Staggered triple difference, PPML"
+    specification: "OECD and European countries; same FE and controls as baseline"
+    time_horizon: "Average post-adoption effect"
+    baseline: "Security-sensitive sectors not (yet) screened"
+    geography: WLD
+    technology: economy_wide
+    transferability: "Pooled regimes."
+    source_location: "Table 4, col. 1, p. 30"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, col. 1, p. 30 (minor deals -0.318***, SE 0.116, 32,590 obs)"
+  - estimate_id: eichenauer2024mild-e3
+    finding_id: eichenauer2024mild-f4
+    outcome_measure: "Annual number of cross-border M&A deals with all investors from EU/EFTA"
+    treatment_measure: "ISM in place for the sector"
+    estimate: -0.095
+    unit: "PPML coefficient (log points)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.073
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "36,132 observations"
+    estimation_method: "Staggered triple difference, PPML"
+    specification: "European country sample; same FE and controls as baseline"
+    time_horizon: "Average post-adoption effect"
+    baseline: "Security-sensitive sectors not (yet) screened"
+    geography: EUU
+    technology: economy_wide
+    transferability: "Intra-bloc exemption context."
+    source_location: "Table 7, col. 1, p. 37"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 7, col. 1, p. 37 (-0.095, SE 0.073, 36,132 obs, European country sample, which includes EFTA countries)"

@@ -1,0 +1,324 @@
+study:
+  study_id: tavarez2026clean
+  title: "Clean Investment Monitor: US Q3 2026 Update"
+  authors: ["Tavarez, Harold", "Chan, Eden", "Hess, Hannah", "McClintock, Charlotte", "Delgado, Michael", "Pitt, Hannah"]
+  year: 2026
+  journal_or_publisher: "Rhodium Group and MIT Center for Energy and Environmental Policy Research, Clean Investment Monitor"
+  doi: ""
+  working_paper_id: ""
+  url: "https://www.cleaninvestmentmonitor.org/reports/us-q3-2026-update"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    The quarterly Clean Investment Monitor update (November 19, 2026) from a facility-level tracker that separates
+    actual capital spending, new announcements and cancellations across manufacturing, energy and industry, and retail
+    purchases. Actual US clean investment was $59 billion in Q3 2026, the fourth straight year-on-year fall, and its
+    share of private investment fell from a 5.0 percent peak in Q3 2024 to 3.9 percent. Manufacturing spending dropped
+    to its lowest since early 2023, with batteries, wind and charging equipment falling sharply and solar the exception.
+    Zero-emission vehicle purchases fell 42 percent from the record quarter that coincided with the expiry of consumer
+    credits. Utility-scale solar and storage held up while wind fell for a fourth quarter. New manufacturing
+    announcements nearly dried up and billions of industrial-decarbonisation projects were cancelled. The data show
+    activity after the 2025 rollback of IRA credits; they do not attribute changes to policy or measure output.
+  research_designs: [descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [tools, sectors]
+  themes: [sequencing, complementarity]
+  countries: [USA]
+  technologies: [clean_energy_general, batteries, electric_vehicles, solar, wind, critical_minerals, green_hydrogen]
+  study_period: "2018-2026 (focus Q3 2026)"
+  funding_conflicts: "Supported by Invest in Our Future and the William and Flora Hewlett Foundation (climate-focused philanthropies); Rhodium Group describes the research as nonpartisan and independent."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.cleaninvestmentmonitor.org/", "https://www.cleaninvestmentmonitor.org/reports/us-q3-2026-update", "https://cdn.prod.website-files.com/6980f98b3ac99646cf221b98/6afe1be137d9b4d69a53c9ae_Clean%20Investment%20Monitor_US%20Q3%202026%20Update.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-144. Located via the cleaninvestmentmonitor.org reports page; downloaded the free 10-page PDF and converted with pdftotext; read all text pages (chart values read only where stated in text). Authors listed on p. 1, so study_id uses the first author rather than the organisation. Earlier 2025 quarterly updates not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Descriptive tracker; no causal claim about policy."}
+    identification_strategy: {rating: not_applicable, note: "No identification; time series of tracked investment."}
+    measurement_quality: {rating: moderate, note: "Actual capex estimated by spreading project costs over construction timelines; distinguishes announcements, actual spending and cancellations; revisions occur (e.g. FPL battery data)."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: high, note: "Facility-level coverage of US manufacturing and energy projects plus retail purchases since 2018."}
+    statistical_uncertainty: {rating: not_applicable, note: "No estimation; no error bands on capex estimates."}
+    robustness: {rating: not_applicable, note: "No estimation."}
+    external_validity: {rating: moderate, note: "US only; quarter-to-quarter volatility is high."}
+    transparency_reproducibility: {rating: high, note: "Methodology published; facility-level data downloadable on ClimateDeck."}
+    conflicts_of_interest: {rating: moderate, note: "Climate philanthropy funding; the data are descriptive and show declines as readily as gains."}
+    neis_relevance: {rating: high, note: "The main project-level evidence on whether IRA-era investment persisted after the 2025 changes."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Population tracker rather than a sample."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No effect estimate; readers must not attribute declines to policy alone (rates, tariffs, EV demand also changed)."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: some_concerns, note: "Credit deadlines (vehicle credit expiry, July 2026 begin-construction cutoff) pull spending forward, so quarterly drops partly reflect timing."}
+    treatment_heterogeneity: {level: not_applicable, note: "No effect estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "Cancellations are tracked explicitly."}
+    publication_bias: {level: low, note: "Regular quarterly series published whatever the direction."}
+    model_dependence: {level: some_concerns, note: "Actual capex depends on assumed spending profiles over construction."}
+  us_applicability: {rating: high, note: "Directly on US clean investment; activity, not operating outcomes."}
+
+policy_cases:
+  - policy_case_id: tavarez2026clean-pc1
+    program: "IRA clean manufacturing incentives (advanced manufacturing production credit and related credits) after the 2025 reconciliation-law changes"
+    legislation: ["IRA 45X", "IRA 48C", "OBBBA 2025"]
+    instrument_ids: [production_tax_credit, investment_tax_credit]
+    objective: "Build US manufacturing capacity for batteries, solar, wind, critical minerals and EVs"
+    rationales: [supply_chain_resilience, learning_externalities]
+    rationale_evidence: "Not examined by the tracker."
+    barriers: [operating_cost_disadvantage, insufficient_scale, demand_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [batteries, solar, wind, critical_minerals, electric_vehicles]
+    supply_chain_nodes: [Refining, Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US manufacturing lags global (Chinese) scale in batteries, solar and minerals."
+    implementation_period: "From August 2022; amended in 2025"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [predictability, duration, sunset_clause]
+    complementary_policies: "Demand-side vehicle and deployment credits, tariffs"
+    institutional_arrangements: "Treasury/IRS"
+  - policy_case_id: tavarez2026clean-pc2
+    program: "Consumer clean vehicle purchase tax credits, expired in 2025"
+    legislation: ["IRA 30D", "IRA 25E", "OBBBA 2025"]
+    instrument_ids: [consumer_subsidy]
+    objective: "Raise zero-emission vehicle adoption and create demand for domestic EV and battery supply chains"
+    rationales: [environmental_externalities, network_externalities]
+    rationale_evidence: "Not examined by the tracker."
+    barriers: [demand_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [electric_vehicles, batteries]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "To Q3 2025 (expiry); data through Q3 2026"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [sunset_clause, predictability]
+    complementary_policies: "Battery and EV manufacturing credits"
+    institutional_arrangements: ""
+  - policy_case_id: tavarez2026clean-pc3
+    program: "Clean electricity investment and production tax credits with the July 4, 2026 begin-construction deadline for wind and solar"
+    legislation: ["IRA 45Y/48E", "OBBBA 2025"]
+    instrument_ids: [investment_tax_credit, production_tax_credit]
+    objective: "Deploy clean electricity generation and storage"
+    rationales: [environmental_externalities]
+    rationale_evidence: "Not examined by the tracker."
+    barriers: [high_cost_of_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [solar, wind, batteries, green_hydrogen]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Wind and solar projects starting construction after July 4, 2026 must be placed in service by end-2027"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: "Begin-construction and placed-in-service deadlines"
+    design_features: [sunset_clause, predictability, technology_neutrality]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: tavarez2026clean-f1
+    policy_case_id: tavarez2026clean-pc1
+    research_question: "Has total US clean investment been sustained after the 2025 changes to IRA credits?"
+    pillar: tools
+    outcome_id: capital_expenditure
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Actual US clean investment was $59 billion in Q3 2026, down 22 percent year on year and the fourth consecutive year-on-year decline; its share of total private investment fell to 3.9 percent from a 5.0 percent peak in Q3 2024."
+    mechanism: "Consistent with, but not shown to result from, credit expirations and tighter deadlines."
+    conditions: "Quarterly actual spending in constant 2025 dollars."
+    limitations: "No attribution: interest rates, tariffs and demand also changed; quarter-level volatility is high."
+    design_features_tested: [{feature: predictability, result: "Rollback period coincides with sustained year-on-year declines; not tested."}]
+    source_location: "p. 1, Figure 1; p. 2, Figure 2"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: tavarez2026clean-f2
+    policy_case_id: tavarez2026clean-pc1
+    research_question: "Is clean manufacturing investment continuing, and in which technologies?"
+    pillar: sectors
+    outcome_id: capital_expenditure
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Actual clean manufacturing investment fell to $7 billion in Q3 2026, the lowest since Q1 2023; battery manufacturing hit its lowest since Q4 2022 (down 43 percent year on year), wind manufacturing fell 93 percent and charging equipment 92 percent, while solar manufacturing rose to about $1 billion and EV assembly reached a record."
+    mechanism: "A shrinking battery project pipeline as earlier projects finish and few new ones start."
+    conditions: "Actual spending; the EV supply chain was 79 percent of manufacturing investment."
+    limitations: "Spending decline partly reflects completion of earlier plants; capacity and output are not measured."
+    design_features_tested: []
+    source_location: "p. 4, text and Figure 5"
+    strategic_choices: [catch_up, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: tavarez2026clean-f3
+    policy_case_id: tavarez2026clean-pc2
+    research_question: "What happened to EV purchases after consumer purchase credits expired?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Zero-emission vehicle purchases were about $17 billion in Q3 2026, 42 percent below Q3 2025, the record quarter that coincided with the expiry of consumer purchase credits; total retail clean investment fell 29 percent year on year."
+    mechanism: "Purchases pulled forward ahead of expiry, then fell once the subsidy ended."
+    conditions: "One year after expiry."
+    limitations: "Comparison is against a pull-forward peak, which overstates the underlying decline."
+    design_features_tested: [{feature: sunset_clause, result: "Abrupt expiry produced a spike and then a sharp drop in ZEV spending."}]
+    source_location: "p. 3, text; Figure 4"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: tavarez2026clean-f4
+    policy_case_id: tavarez2026clean-pc3
+    research_question: "Has clean electricity deployment held up under the new credit deadlines, and for which technologies?"
+    pillar: sectors
+    outcome_id: deployment
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Utility-scale solar and storage investment was $18 billion, up 3 percent year on year, while wind investment fell for a fourth straight quarter, 40 percent below Q3 2025; energy and industry overall was down 10 percent."
+    mechanism: "Mature, fast-to-build solar and storage can meet construction deadlines; the report does not explain the wind decline."
+    conditions: "Just after the July 4, 2026 begin-construction deadline."
+    limitations: "Deadline pull-forward means current solar spending may not persist."
+    design_features_tested: [{feature: sunset_clause, result: "Deadline coincides with sustained solar/storage spending and falling wind."}]
+    source_location: "p. 5, text; Figure 6"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: tavarez2026clean-f5
+    policy_case_id: tavarez2026clean-pc1
+    research_question: "Is the pipeline of new projects being replenished or cancelled?"
+    pillar: tools
+    outcome_id: announced_investment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "New manufacturing announcements fell to about $2 billion in Q3 2026 from $11 billion the prior quarter, with no new wind or EV assembly projects; about $8 billion of energy and industry projects were cancelled, 89 percent industrial (mainly SAF, carbon management and hydrogen), after $16 billion the previous quarter."
+    mechanism: "Less mature industrial-decarbonisation projects are most exposed to credit changes and demand uncertainty."
+    conditions: "Q3 2026; manufacturing cancellations were a single $450 million minerals project."
+    limitations: "One very large cancelled project dominates the industrial total."
+    design_features_tested: []
+    source_location: "pp. 7-8, text and announcements vs cancellations figure"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: tavarez2026clean-e1
+    finding_id: tavarez2026clean-f1
+    outcome_measure: "Actual US clean investment in the quarter"
+    treatment_measure: "None (descriptive)"
+    estimate: 59
+    unit: "billion 2025 USD per quarter"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Facility-level tracker plus retail sales data"
+    estimation_method: "Sum of tracked actual capex and retail purchases"
+    specification: ""
+    time_horizon: "Q3 2026"
+    baseline: "22 percent lower than Q3 2025"
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "p. 1, text and Figure 1"
+    verification_status: draft_extraction
+  - estimate_id: tavarez2026clean-e2
+    finding_id: tavarez2026clean-f2
+    outcome_measure: "Actual US clean technology manufacturing investment"
+    treatment_measure: "None (descriptive)"
+    estimate: 7
+    unit: "billion 2025 USD per quarter"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Tracked capex"
+    specification: ""
+    time_horizon: "Q3 2026"
+    baseline: "Down 11 percent quarter on quarter; lowest since Q1 2023"
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "p. 4, text"
+    verification_status: draft_extraction
+  - estimate_id: tavarez2026clean-e3
+    finding_id: tavarez2026clean-f3
+    outcome_measure: "Year-on-year change in zero-emission vehicle purchase spending"
+    treatment_measure: "One year after consumer purchase credit expiry"
+    estimate: -42
+    unit: "percent change vs Q3 2025"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Retail spending series"
+    specification: ""
+    time_horizon: "Q3 2026 vs Q3 2025"
+    baseline: "Q3 2025 record quarter for ZEV sales"
+    geography: USA
+    technology: electric_vehicles
+    transferability: "Comparison against a pull-forward peak."
+    source_location: "p. 3, text"
+    verification_status: draft_extraction
+  - estimate_id: tavarez2026clean-e4
+    finding_id: tavarez2026clean-f5
+    outcome_measure: "New announced investment across all clean manufacturing technologies"
+    treatment_measure: "None (descriptive)"
+    estimate: 2
+    unit: "billion USD per quarter (around)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Tracked announcements"
+    specification: ""
+    time_horizon: "Q3 2026"
+    baseline: "$11 billion in Q2 2026"
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "p. 7, text"
+    verification_status: draft_extraction

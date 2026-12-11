@@ -1,0 +1,240 @@
+study:
+  study_id: seiler2021china
+  title: "China-to-FOB price transmission in the rare earth elements market and the end of Chinese export restrictions"
+  authors: ["Seiler, Volker"]
+  year: 2021
+  journal_or_publisher: "Energy Economics, vol. 102, article 105485"
+  doi: "10.1016/j.eneco.2021.105485"
+  working_paper_id: ""
+  url: "https://hal.science/hal-04079246"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Author accepted manuscript on HAL (hal-04079246, CC BY-NC 4.0)", url: "https://hal.science/hal-04079246", relation: accepted_manuscript}
+  summary: >-
+    A monthly time-series study of how Chinese domestic prices for cerium, lanthanum and neodymium (about 80 percent of
+    REE use) passed through to export (FOB) prices before and after China ended its rare-earth export quota scheme in
+    January 2015, following the WTO case brought jointly by the EU, Japan and the US. During the quota period FOB prices
+    sat far above domestic prices; afterwards the wedge almost disappeared, export prices responded to smaller domestic
+    price changes and deviations closed within a few months rather than about a year. Contrary to the author's
+    hypothesis, the study finds no consistent asymmetric (rockets-and-feathers) adjustment during the quota period, so
+    it does not show that quotas were used to extract rents through asymmetric pricing. The before-after design has no
+    control market, and the author flags smuggling, stockpiles and Chinese industry consolidation as possible confounders.
+  research_designs: [observational_regression, descriptive_statistics]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [resilience, interoperability]
+  countries: [CHN, WLD]
+  technologies: [rare_earths]
+  study_period: "July 2008-February 2020 (quota period to January 2015; post-quota from February 2015)"
+  funding_conflicts: "Author states no specific grant funding and no declarations of interest (acknowledgements, p. 0 of the manuscript)."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1016/j.eneco.2021.105485", "https://hal.science/hal-04079246/document"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-104. Located via OpenAlex; the ScienceDirect accepted-manuscript link returned a captcha page, so read the author accepted manuscript on HAL (hal-04079246, CC BY-NC 4.0) with pdftotext: abstract, introduction, sections 3-6 and Tables 1 and 3. Page numbers are the manuscript's own. Estimates in Table 3 are reported with t-statistics, not standard errors."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Before-after comparison of price dynamics; the quota's end coincides with falling prices, Chinese consolidation and smuggling changes."}
+    identification_strategy: {rating: low, note: "Structural break dated by policy announcement; no control market or counterfactual."}
+    measurement_quality: {rating: moderate, note: "Asian Metal monthly quotes via Bloomberg; assessed prices rather than transaction prices."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual for what export prices would have done had quotas continued."}
+    sample_coverage: {rating: moderate, note: "Three light/medium elements covering about 80 percent of usage; heavy REEs (Dy, Tb) excluded."}
+    statistical_uncertainty: {rating: moderate, note: "t-statistics and test p-values reported; about 60-78 monthly observations per regime."}
+    robustness: {rating: moderate, note: "TAR, consistent TAR, MTAR and TECM variants; asymmetry results flip across specifications."}
+    external_validity: {rating: low, note: "One supplier-dominated market and one policy episode."}
+    transparency_reproducibility: {rating: moderate, note: "Data source named but proprietary; no code."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; no funding, no declared interests."}
+    neis_relevance: {rating: high, note: "Direct evidence on how a foreign export restriction on a critical mineral created a domestic-versus-world price wedge."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Aggregate price series."}
+    policy_endogeneity: {level: some_concerns, note: "Quota removal followed a WTO ruling, but timing also tracked market conditions after the 2011 price spike."}
+    reverse_causality: {level: low, note: "Removal was forced by the WTO ruling."}
+    omitted_variables: {level: high, note: "Smuggling, stockpiles, demand shifts and Chinese consolidation change over the same period; the author cannot control for them."}
+    pre_trend_violation: {level: unclear, note: "No pre-trend analysis; prices were falling from the 2011 peak."}
+    anticipation_effects: {level: some_concerns, note: "Prior work cited shows the 2012 WTO filing already changed market dynamics."}
+    treatment_heterogeneity: {level: some_concerns, note: "Asymmetry results differ by element."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit-level sample."}
+    publication_bias: {level: low, note: "Reports a null on the main hypothesis."}
+    model_dependence: {level: some_concerns, note: "Threshold choice and lag selection matter; MTAR robustness flips lanthanum asymmetry."}
+  us_applicability: {rating: moderate, note: "US users faced the FOB price; informs how Chinese export restrictions transmit to US buyers, not US policy itself."}
+
+policy_cases:
+  - policy_case_id: seiler2021china-pc1
+    program: "China's rare-earth export quota scheme (MOFCOM quotas and qualified-exporter licensing) and its abolition on 7 January 2015 after the joint EU-Japan-US WTO dispute"
+    legislation: []
+    instrument_ids: [export_control, trade_liberalization]
+    objective: "For the complainants: end the export restriction so that users outside China pay world prices integrated with Chinese domestic prices"
+    rationales: [coercion_exposure, supply_chain_resilience]
+    rationale_evidence: "The paper motivates the case through supply-cut fears and alleged strategic price manipulation; it tests the manipulation channel and does not find asymmetric pricing."
+    barriers: [concentrated_upstream_supply, foreign_trade_distortion]
+    country: CHN
+    geographic_scale: multilateral
+    technologies: [rare_earths]
+    supply_chain_nodes: [Extraction, Refining]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "China held a quasi-monopoly on supply; qualified exporters cut from 47 (2006) to 28 (2013)."
+    implementation_period: "Quotas to January 2015; post-quota period February 2015-February 2020"
+    policy_intensity: ""
+    eligibility: "Only MOFCOM-qualified export enterprises could export REEs"
+    conditionality: ""
+    design_features: [eligibility, market_concentration]
+    complementary_policies: "WTO dispute filed jointly by the EU, Japan and the US on 13 March 2012; Chinese consolidation into six state-owned groups"
+    institutional_arrangements: "WTO dispute settlement; MOFCOM export licensing"
+
+findings:
+  - finding_id: seiler2021china-f1
+    policy_case_id: seiler2021china-pc1
+    research_question: "Did China's export restriction create a wedge between domestic and world prices for a critical mineral, and did it close when the restriction ended?"
+    pillar: tools
+    outcome_id: input_prices
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "During the quota period FOB export prices for cerium, lanthanum and neodymium were far above Chinese domestic prices; after the quotas ended the mean gap shrank to a small fraction of its earlier level for all three elements."
+    mechanism: "Export quotas restricted supply to foreign buyers, giving users inside China cheaper inputs and an incentive to locate downstream production in China."
+    conditions: "Light and medium REEs; the post-quota period also saw a general fall in REE prices."
+    limitations: "Descriptive comparison of means; the narrowing cannot be attributed to the quota removal alone."
+    design_features_tested: []
+    source_location: "Section 4 (Data and Sample), p. 8; Table 1"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: seiler2021china-f2
+    policy_case_id: seiler2021china-pc1
+    research_question: "Did ending the export restriction integrate Chinese and world markets?"
+    pillar: tools
+    outcome_id: input_prices
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "After the quotas ended, export prices adjusted to deviations from the long-run domestic-export relationship much faster (positive shocks absorbed in about 1-4 months instead of 6-12) and smaller domestic price changes were enough to trigger adjustment."
+    mechanism: "Removing the quota lowered the transaction-cost band within which export and domestic prices could drift apart."
+    conditions: "Holds for all three elements in TAR and consistent TAR models; robust in MTAR variants on threshold size."
+    limitations: "Before-after structural comparison with no control market; confounders named by the author not modelled."
+    design_features_tested: []
+    source_location: "Section 5.1, pp. 9-11; Table 3; Section 5.4, p. 14"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: seiler2021china-f3
+    policy_case_id: seiler2021china-pc1
+    research_question: "Did China use the export quotas to extract rents through asymmetric price transmission?"
+    pillar: tools
+    outcome_id: producer_rents
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "The study cannot reject symmetric price adjustment for cerium and lanthanum, and neodymium results are inconsistent across models, so it finds no evidence that the quotas produced rockets-and-feathers pricing against foreign users."
+    mechanism: "The author suggests smuggling, illegal mining and buyer stockpiles let actual shipments exceed quotas, blunting any strategic pricing."
+    conditions: "Monthly assessed prices, 2008-2020."
+    limitations: "A null on one channel of market power; it does not rule out level effects (the large wedge in f1)."
+    design_features_tested: []
+    source_location: "Section 5.1, pp. 9-11; Section 5.2 and Table 4; Section 5.4 and Section 6, pp. 14-15"
+    strategic_choices: [secure, watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: seiler2021china-e1
+    finding_id: seiler2021china-f1
+    outcome_measure: "Difference between mean FOB export price and mean Chinese domestic price, neodymium"
+    treatment_measure: "Export quota period (July 2008-January 2015)"
+    estimate: 215031
+    unit: "CNY per tonne"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Monthly observations, quota period"
+    estimation_method: "Difference of sample means"
+    specification: ""
+    time_horizon: "July 2008-January 2015"
+    baseline: "Compare e2 (post-quota period)"
+    geography: CHN
+    technology: rare_earths
+    transferability: "Element-specific; neodymium is the main magnet REE."
+    source_location: "Section 4, p. 8 (Table 1 descriptive statistics)"
+    verification_status: draft_extraction
+  - estimate_id: seiler2021china-e2
+    finding_id: seiler2021china-f1
+    outcome_measure: "Difference between mean FOB export price and mean Chinese domestic price, neodymium"
+    treatment_measure: "Post-quota period (February 2015-February 2020)"
+    estimate: 6806
+    unit: "CNY per tonne"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Monthly observations, post-quota period"
+    estimation_method: "Difference of sample means"
+    specification: ""
+    time_horizon: "February 2015-February 2020"
+    baseline: "Compare e1 (quota period)"
+    geography: CHN
+    technology: rare_earths
+    transferability: ""
+    source_location: "Section 4, p. 8 (Table 1 descriptive statistics)"
+    verification_status: draft_extraction
+  - estimate_id: seiler2021china-e3
+    finding_id: seiler2021china-f2
+    outcome_measure: "Adjustment coefficient on positive deviations from the long-run FOB-domestic equilibrium, lanthanum (log prices)"
+    treatment_measure: "Quota period (EQS)"
+    estimate: -0.098
+    unit: "share of deviation closed per month"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "Monthly, July 2008-January 2015"
+    estimation_method: "Consistent threshold autoregression (Enders-Siklos)"
+    specification: "Table 3 Panel B, consistent TAR, EQS column; t-statistic 2.434 reported in parentheses"
+    time_horizon: "Monthly"
+    baseline: ""
+    geography: CHN
+    technology: rare_earths
+    transferability: ""
+    source_location: "Table 3, Panel B (consistent TAR, EQS); Section 5.1, p. 10"
+    verification_status: draft_extraction
+  - estimate_id: seiler2021china-e4
+    finding_id: seiler2021china-f2
+    outcome_measure: "Adjustment coefficient on positive deviations from the long-run FOB-domestic equilibrium, lanthanum (log prices)"
+    treatment_measure: "Post-quota period"
+    estimate: -0.377
+    unit: "share of deviation closed per month"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "Monthly, February 2015-February 2020"
+    estimation_method: "Consistent threshold autoregression (Enders-Siklos)"
+    specification: "Table 3 Panel B, consistent TAR, Post-EQS column; t-statistic 5.224 reported in parentheses"
+    time_horizon: "Monthly"
+    baseline: "Compare e3 (quota period)"
+    geography: CHN
+    technology: rare_earths
+    transferability: ""
+    source_location: "Table 3, Panel B (consistent TAR, Post-EQS); Section 5.1, p. 10"
+    verification_status: draft_extraction

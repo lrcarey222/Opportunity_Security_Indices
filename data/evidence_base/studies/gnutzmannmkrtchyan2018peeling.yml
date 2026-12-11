@@ -1,0 +1,259 @@
+study:
+  study_id: gnutzmannmkrtchyan2018peeling
+  title: "Peeling away the layers: Impacts of durable tariff elimination"
+  authors: ["Gnutzmann-Mkrtchyan, Arevik", "Henn, Christian"]
+  year: 2018
+  journal_or_publisher: "Journal of International Economics 115, 259-276"
+  doi: "10.1016/j.jinteco.2018.09.003"
+  working_paper_id: ""
+  url: "https://doi.org/10.1016/j.jinteco.2018.09.003"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "IMF Working Paper (2018), Peeling Away the Layers: Impacts of Durable Tariff Elimination", url: "https://doi.org/10.5089/9781484353684.001", relation: earlier_working_paper}
+  summary: >-
+    Uses the WTO Information Technology Agreement (ITA), a plurilateral that bound MFN tariffs on about half of IT products at zero,
+    to separate four trade effects: the tariff cut itself, a nonlinear gain from going all the way to zero, and "commitment" effects
+    on imports and exports from making the elimination durable through WTO bindings. Identification comes from comparing ITA
+    products with non-covered ICT or machinery products and from "passive" signatories that joined as a by-product of WTO accession,
+    EU accession or a US FTA. The binding commitment raised imports and especially final-goods exports of passive signatories,
+    helping them become downstream IT exporters, while active (mostly advanced) signatories saw no significant export or import
+    commitment effect. The results show what a durable sectoral plurilateral can add beyond the tariff cut, and that gains accrue
+    unevenly.
+  research_designs: [natural_experiment, difference_in_differences, observational_regression]
+  primary_design: natural_experiment
+  pillars: [institutions, tools]
+  themes: [interoperability]
+  countries: [WLD]
+  technologies: [electronics, semiconductors]
+  study_period: "Late 1990s-2010s (ITA accession waves from 1997)"
+  funding_conflicts: "Authors were WTO and IMF staff; the copyright line is the IMF's. Not reported otherwise. Both institutions administer or promote such agreements, a mild institutional-view concern."
+  full_text_availability: licensed_copy_read
+  sources_consulted:
+    - "https://api.crossref.org/works?query.bibliographic=Peeling+away+the+layers+impacts+of+durable+tariff+elimination"
+    - "Local licensed PDF (RMI Newsroom): data/evidence_base/fulltext/Peeling away the layers - Impacts of durable tariff elimination.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Bibliographic details verified via Crossref (JIE version; IMF WP 2018 listed as related version). Licensed copy via RMI Newsroom; published JIE version read (abstract, introduction, Sections 6.3, 6.4, 8 and Table 2). Table 2 reports t-statistics in parentheses, not SEs, so standard_error is left blank and t-stats are given in the specification."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Within-country comparison of ITA vs non-ITA products with rich fixed effects; passive-signatory accession is plausibly exogenous to IT trade."}
+    identification_strategy: {rating: moderate, note: "Quasi-natural experiment of passive signatories plus a product control group; commitment effect is identified relative to equivalent unilateral tariff changes."}
+    measurement_quality: {rating: high, note: "Product-level bilateral trade and applied/bound tariff data."}
+    counterfactual_credibility: {rating: moderate, note: "Non-ITA ICT or machinery products may be indirectly affected through value chains."}
+    sample_coverage: {rating: high, note: "Near-global importer and exporter coverage."}
+    statistical_uncertainty: {rating: high, note: "Large samples; t-statistics reported; several key effects strongly significant."}
+    robustness: {rating: moderate, note: "Passive-only sample, lagged tariffs and excluding China reported; magnitudes differ between ICT and machinery control samples."}
+    external_validity: {rating: moderate, note: "ITA is a single sector and a liberalising plurilateral; transfer to clean-tech or minerals deals is by analogy."}
+    transparency_reproducibility: {rating: moderate, note: "Public data; online appendix; no code seen."}
+    conflicts_of_interest: {rating: moderate, note: "WTO/IMF staff evaluating a WTO agreement."}
+    neis_relevance: {rating: high, note: "Direct evidence that durable plurilateral commitments add trade and capability effects beyond tariff cuts."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Active signatories self-selected; addressed by passive-signatory subsample."}
+    policy_endogeneity: {level: some_concerns, note: "ITA product coverage was negotiated; covered products may have had different trends."}
+    reverse_causality: {level: low, note: "Passive signatories joined for reasons unrelated to IT trade."}
+    omitted_variables: {level: some_concerns, note: "WTO/EU accession brings other reforms at the same time; fixed effects absorb country-time shocks but not product-specific ones."}
+    pre_trend_violation: {level: unclear, note: "Pre-trend tests not read in this extraction."}
+    anticipation_effects: {level: some_concerns, note: "Accession negotiations are lengthy."}
+    treatment_heterogeneity: {level: high, note: "Effects are concentrated in passive signatories and final goods; null for active signatories."}
+    spillovers_to_controls: {level: some_concerns, note: "Control products share value chains with ITA products."}
+    survivorship_bias: {level: low, note: "Country-product panel."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: some_concerns, note: "Two-stage structural gravity; the commitment effect is a residual after tariff terms."}
+  us_applicability: {rating: moderate, note: "Bears on US participation in clean-tech or critical-mineral plurilaterals; the US was an active ITA signatory, the group with no significant commitment effect."}
+
+policy_cases:
+  - policy_case_id: gnutzmannmkrtchyan2018peeling-pc1
+    program: "WTO Information Technology Agreement (1996/97): MFN tariff elimination bound under WTO schedules for covered IT products"
+    legislation: []
+    instrument_ids: [plurilateral_industrial_agreement, trade_liberalization, sectoral_agreement]
+    objective: "Eliminate tariffs on IT products on a durable, non-discriminatory basis"
+    rationales: [coordination_failure]
+    rationale_evidence: "Assumed: a binding multilateral commitment raises trade policy certainty; the paper tests effects rather than establishing a market failure."
+    barriers: [regulatory_uncertainty, foreign_trade_distortion]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [electronics, semiconductors]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Passive signatories (largely developing and emerging) had small IT sectors on joining; active signatories had mature ones."
+    implementation_period: "1997 onward, staggered accession"
+    policy_intensity: "MFN tariffs bound at zero for about half of IT products"
+    eligibility: "WTO members acceding to the ITA"
+    conditionality: ""
+    design_features: [predictability, duration]
+    complementary_policies: "For passive signatories, accession was part of WTO accession, EU accession or a US FTA"
+    institutional_arrangements: "WTO bindings make the elimination hard to reverse"
+
+findings:
+  - finding_id: gnutzmannmkrtchyan2018peeling-f1
+    policy_case_id: gnutzmannmkrtchyan2018peeling-pc1
+    research_question: "Does a durable plurilateral commitment raise trade beyond the effect of the tariff cut itself?"
+    pillar: institutions
+    outcome_id: trade_creation
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "For passive signatories, binding tariff elimination through the ITA raised imports of covered products beyond what equivalent unilateral tariff changes would predict, driven by intermediate goods."
+    mechanism: "Trade policy certainty from hard-to-reverse WTO bindings encourages value-chain fragmentation and supplier investment."
+    conditions: "Countries that joined as a by-product of a larger accession; IT sector with dense value chains."
+    limitations: "Magnitude differs between ICT and machinery control samples; commitment effect is a residual after tariff terms."
+    design_features_tested: [{feature: predictability, result: "Durable bound commitment adds import gains over unilateral liberalisation of the same depth."}]
+    source_location: "Section 6.3, p. 270; Table 2, Stage 2 importers, cols. 1-2"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gnutzmannmkrtchyan2018peeling-f2
+    policy_case_id: gnutzmannmkrtchyan2018peeling-pc1
+    research_question: "Can a sectoral plurilateral help late joiners build an export industry?"
+    pillar: sectors
+    outcome_id: exports
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Passive signatories' exports of ITA products rose relative to control products after accession, largely in final goods, and the effect holds when China is excluded; the authors read this as development of downstream IT assembly sectors."
+    mechanism: "Reliable duty-free access to imported intermediates supports downstream assembly for export."
+    conditions: "Developing and emerging late joiners; downstream (final-goods) stage."
+    limitations: "Upstream intermediate exports did not expand significantly; capability gains are inferred from trade flows, not production data."
+    design_features_tested: []
+    source_location: "Section 6.4, p. 270; Table 2, Stage 2 exporters, cols. 1-2 and 5-6"
+    strategic_choices: [partner, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gnutzmannmkrtchyan2018peeling-f3
+    policy_case_id: gnutzmannmkrtchyan2018peeling-pc1
+    research_question: "Do incumbent advanced signatories gain export capacity from the commitment?"
+    pillar: institutions
+    outcome_id: exports
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Active signatories' ITA exports showed no statistically significant commitment effect, with weak evidence of a contraction in final-goods exports as assembly moved to passive signatories."
+    mechanism: "Already mature IT sectors; production relocated downstream to new members."
+    conditions: "Mostly advanced economies, including the US, that initiated the ITA."
+    limitations: "Active signatories self-selected into the agreement."
+    design_features_tested: []
+    source_location: "Section 6.4, p. 270; Table 2, Stage 2 exporters, active ITA exporters row"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gnutzmannmkrtchyan2018peeling-f4
+    policy_case_id: gnutzmannmkrtchyan2018peeling-pc1
+    research_question: "Is going all the way to a zero tariff different from cutting tariffs?"
+    pillar: tools
+    outcome_id: trade_creation
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Beyond a moderate linear effect of MFN tariff cuts, complete elimination to zero raises imports further, more so for intermediates; the authors attribute this to lighter customs inspection of zero-tariff goods."
+    mechanism: "Risk-based customs systems inspect zero-duty shipments less, cutting clearance time and administrative cost."
+    conditions: "Machinery control sample shows the larger and more precise effect."
+    limitations: "Customs mechanism is argued from the border-administration literature, not tested directly."
+    design_features_tested: []
+    source_location: "Introduction, p. 260; Table 2, Stage 2 importers, tariff elimination effect row"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: gnutzmannmkrtchyan2018peeling-e1
+    finding_id: gnutzmannmkrtchyan2018peeling-f1
+    outcome_measure: "Importer-product-time fixed effects from stage-1 PPML gravity (all goods)"
+    treatment_measure: "Commitment effect: passive ITA importers"
+    estimate: 0.131
+    unit: "coefficient (log points of importer-product-time effect)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "367,521"
+    estimation_method: "Two-stage structural gravity; second stage OLS, SEs clustered by importer-product"
+    specification: "Table 2 col. 1, ICT control sample, all goods; t = 3.38 (*** = 0.1% level)"
+    time_horizon: "Post-accession"
+    baseline: "Non-ITA ICT products"
+    geography: WLD
+    technology: electronics
+    transferability: "Plurilateral sectoral tariff commitments among trading partners."
+    source_location: "Table 2, Stage 2 for importers, col. 1"
+    verification_status: draft_extraction
+  - estimate_id: gnutzmannmkrtchyan2018peeling-e2
+    finding_id: gnutzmannmkrtchyan2018peeling-f2
+    outcome_measure: "Exporter-product-time fixed effects from stage-1 PPML gravity (all goods)"
+    treatment_measure: "Commitment effect: passive ITA exporters"
+    estimate: 0.210
+    unit: "coefficient (log points of exporter-product-time effect)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "1,389,361"
+    estimation_method: "Two-stage structural gravity; second stage OLS, SEs clustered by exporter-product"
+    specification: "Table 2 col. 2, machinery control sample, all goods; t = 4.95 (*** = 0.1% level)"
+    time_horizon: "Post-accession"
+    baseline: "Non-ITA machinery products"
+    geography: WLD
+    technology: electronics
+    transferability: "Late joiners with small initial sectors."
+    source_location: "Table 2, Stage 2 for exporters, col. 2"
+    verification_status: draft_extraction
+  - estimate_id: gnutzmannmkrtchyan2018peeling-e3
+    finding_id: gnutzmannmkrtchyan2018peeling-f3
+    outcome_measure: "Exporter-product-time fixed effects from stage-1 PPML gravity (all goods)"
+    treatment_measure: "Commitment effect: active ITA exporters"
+    estimate: -0.049
+    unit: "coefficient (log points of exporter-product-time effect)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "1,389,361"
+    estimation_method: "Two-stage structural gravity; second stage OLS, SEs clustered by exporter-product"
+    specification: "Table 2 col. 2, machinery control sample, all goods; t = -0.98"
+    time_horizon: "Post-accession"
+    baseline: "Non-ITA machinery products"
+    geography: WLD
+    technology: electronics
+    transferability: "Advanced initiating members, including the US."
+    source_location: "Table 2, Stage 2 for exporters, col. 2"
+    verification_status: draft_extraction
+  - estimate_id: gnutzmannmkrtchyan2018peeling-e4
+    finding_id: gnutzmannmkrtchyan2018peeling-f4
+    outcome_measure: "Importer-product-time fixed effects from stage-1 PPML gravity (all goods)"
+    treatment_measure: "Tariff elimination effect (MFN tariff set to zero)"
+    estimate: 0.121
+    unit: "coefficient (log points of importer-product-time effect)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "1,729,821"
+    estimation_method: "Two-stage structural gravity; second stage OLS, SEs clustered by importer-product"
+    specification: "Table 2 col. 2, machinery control sample, all goods; t = 14.75 (*** = 0.1% level)"
+    time_horizon: "Post-elimination"
+    baseline: "Products with positive MFN tariffs"
+    geography: WLD
+    technology: electronics
+    transferability: "Zero-tariff thresholds in any sector with risk-based customs."
+    source_location: "Table 2, Stage 2 for importers, col. 2"
+    verification_status: draft_extraction

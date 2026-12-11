@@ -1,0 +1,225 @@
+study:
+  study_id: sovacool2014international
+  title: "An international comparative assessment of construction cost overruns for electricity infrastructure"
+  authors: ["Sovacool, Benjamin K.", "Gilbert, Alex", "Nugent, Daniel"]
+  year: 2014
+  journal_or_publisher: "Energy Research & Social Science 3: 152-160"
+  doi: "10.1016/j.erss.2014.07.016"
+  working_paper_id: ""
+  url: "https://doi.org/10.1016/j.erss.2014.07.016"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Sovacool, Nugent and Gilbert (2014), Construction cost overruns and electricity infrastructure: an unavoidable risk?, The Electricity Journal 27(4) (companion article on the same database)", url: "https://doi.org/10.1016/j.tej.2014.03.015", relation: related_work}
+  summary: "Builds a reference-class database of 401 completed electricity projects in 57 countries (1936-2014), covering about USD 820 billion of investment, with both budgeted and actual construction costs, and compares overrun frequency and size across six project classes. Overruns are near universal for nuclear and frequent for hydro, with mean escalation well above budget for both; thermal plants overrun moderately, mainly at first-of-a-kind IGCC and supercritical coal units; wind, solar and transmission overrun little on average and often come in under budget. The ranking survives normalising overruns per installed MW. The authors read short build times, factory pre-assembly and modular units as protective, but these mechanisms are not tested. The dataset takes estimates at face value from heterogeneous sources, excludes cancelled projects, searches only English sources, and does not adjust for PPP."
+  research_designs: [descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [sectors]
+  themes: [resilience]
+  countries: [WLD, USA]
+  technologies: [nuclear, wind, solar, electric_grid, coal, gas, clean_energy_general]
+  study_period: "1936-2014 (project completion)"
+  funding_conflicts: "No funding statement in the article; acknowledgments thank reviewers only (p. 159). No conflicts disclosed."
+  full_text_availability: licensed_copy_read
+  sources_consulted: ["https://doi.org/10.1016/j.erss.2014.07.016", "https://api.crossref.org/works?query.bibliographic=Construction+Cost+Overruns+and+Electricity+Infrastructure"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via the wave-3 batch list; bibliographic details confirmed from the published PDF and Crossref (companion article). Licensed copy via RMI Newsroom (published version, pp. 152-160). Read abstract, section 2 (methods and six qualifications), section 3 (each technology class, normalization) and section 4 (conclusions). Table 1 columns were scrambled by text extraction, so estimates are taken from the running text only."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Comparison of means across classes that differ in era, country, size and data source; no controls."}
+    identification_strategy: {rating: not_applicable, note: "Descriptive reference-class comparison."}
+    measurement_quality: {rating: low, note: "Budget and actual costs taken at face value from mixed sources with different definitions; no PPP or national-inflation correction; official exchange rates (Section 2)."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: moderate, note: "401 projects, but about 400 of the world's projects had both quoted and actual costs; two-thirds North American and European; English-only search."}
+    statistical_uncertainty: {rating: moderate, note: "Means and standard deviations by class reported; no tests of differences."}
+    robustness: {rating: moderate, note: "Ranking checked by normalising per installed MW (Section 3.7)."}
+    external_validity: {rating: moderate, note: "Nuclear overruns concentrated in 1980s US; solar and wind observed in a period of falling equipment prices."}
+    transparency_reproducibility: {rating: moderate, note: "Project-level appendix published with the companion article."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: high, note: "Base rates of construction risk by technology for guarantee and FOAK support design."}
+  bias_risks:
+    selection_bias: {level: high, note: "Only projects with both quoted and actual costs published; reporting likely differs by technology and owner."}
+    policy_endogeneity: {level: not_applicable, note: "No treatment effect estimated."}
+    reverse_causality: {level: not_applicable, note: "No treatment effect estimated."}
+    omitted_variables: {level: high, note: "Technology class is confounded with era, country, project size and ownership."}
+    pre_trend_violation: {level: not_applicable, note: "Not a panel design."}
+    anticipation_effects: {level: not_applicable, note: "Not applicable."}
+    treatment_heterogeneity: {level: some_concerns, note: "Class averages pool very different projects (e.g. PV and CSP; coal and gas)."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: high, note: "Cancelled projects excluded; the authors note 48 of 117 US private reactors begun in the 1960s-70s were cancelled (Section 2)."}
+    publication_bias: {level: unclear, note: "Single dataset."}
+    model_dependence: {level: some_concerns, note: "Overrun depends on which budget estimate is taken as the baseline."}
+  us_applicability: {rating: moderate, note: "Heavily US-weighted for nuclear and transmission; base rates relevant to DOE loan and guarantee exposure, but solar/wind results reflect a period of falling module prices."}
+
+policy_cases:
+  - policy_case_id: sovacool2014international-pc1
+    program: "Construction of electricity generation and transmission infrastructure, 57 countries (reference-class comparison)"
+    legislation: []
+    instrument_ids: [horizontal_policy_reference]
+    objective: "Deliver power infrastructure on budget and schedule."
+    rationales: [none_identified]
+    rationale_evidence: "No policy evaluated; the paper documents construction risk relevant to public backing of large projects."
+    barriers: [construction_risk, high_upfront_capital]
+    country: WLD
+    geographic_scale: global
+    technologies: [nuclear, wind, solar, electric_grid, coal, gas]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1936-2014"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: ""
+    institutional_arrangements: "Mixed public, utility and private ownership; not analysed."
+
+findings:
+  - finding_id: sovacool2014international-f1
+    policy_case_id: sovacool2014international-pc1
+    research_question: "How large and frequent are construction cost overruns for nuclear reactors?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Among 180 completed nuclear reactors, more than 97 percent overran budget, with a mean cost escalation of 117 percent per project and about USD 231 billion of total overruns; the most severe cases were US reactors completed in the 1980s."
+    mechanism: "Authors point to time overruns from engineering problems and public opposition raising interest charges; not tested."
+    conditions: "Completed reactors only; construction cost including financing (not overnight cost); USD 2012."
+    limitations: "Heavily weighted to 1980s US plants; cancelled reactors (often the worst) excluded; heterogeneous budget baselines."
+    design_features_tested: []
+    source_location: "Section 3.2, p. 155"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: sovacool2014international-f2
+    policy_case_id: sovacool2014international-pc1
+    research_question: "How large and frequent are construction cost overruns for hydroelectric dams?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Sixty-one hydroelectric dams overran in about three-quarters of cases, with a mean escalation of about 71 percent, the longest mean build time (about 118 months) and the largest mean overrun per project of any class."
+    mechanism: "Long lead times expose projects to geological, weather, exchange-rate and political shocks (authors' interpretation)."
+    conditions: "Completed dams in the sample."
+    limitations: "Descriptive; English-language sources; no PPP correction."
+    design_features_tested: []
+    source_location: "Section 3.1, pp. 153-154"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: sovacool2014international-f3
+    policy_case_id: sovacool2014international-pc1
+    research_question: "Do modular, factory-built technologies carry less construction risk than site-built ones?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: mixed
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "Wind farms had a mean escalation of about 8 percent with the lowest dispersion, solar facilities about 1 percent with a net underrun for the class, and transmission lines about 8 percent; per installed MW, overruns were roughly USD 0.13-0.24 million for solar, wind and thermal against 0.89 million for hydro and 1.2 million for nuclear."
+    mechanism: "Short build times, factory pre-assembly and repeat developers (CSP duplicates showed smaller overruns) are offered as explanations, not tested."
+    conditions: "Utility-scale projects; solar observed largely during a period of rapidly falling module prices, which may have pushed actual costs below budgets."
+    limitations: "Falling equipment prices, not better construction management, may explain solar underruns; transmission sample is US-weighted and post-2002."
+    design_features_tested: []
+    source_location: "Sections 3.3, 3.4, 3.6 and 3.7, pp. 156-158"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: sovacool2014international-f4
+    policy_case_id: sovacool2014international-pc1
+    research_question: "Do first-of-a-kind fossil plants show the same construction risk as nuclear?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Thermal plants overran by about 13 percent on average, and most of the largest thermal overruns were at newer first-of-a-kind IGCC and supercritical coal plants or costly retrofits rather than combined-cycle gas units."
+    mechanism: "Novelty of design at first deployment (authors' interpretation)."
+    conditions: "36 thermal plants, mostly coal."
+    limitations: "Small class; descriptive."
+    design_features_tested: []
+    source_location: "Section 3.5, p. 157"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: sovacool2014international-e1
+    finding_id: sovacool2014international-f1
+    outcome_measure: "Mean cost escalation per project (actual over budgeted construction cost)"
+    treatment_measure: "Nuclear reactor reference class"
+    estimate: 117
+    unit: "percent of budget, mean per project"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "180 reactors"
+    estimation_method: "Unweighted mean across projects"
+    specification: "Construction cost incl. financing, USD 2012"
+    time_horizon: "Completed projects to January 2014"
+    baseline: "Quoted or estimated construction cost"
+    geography: WLD
+    technology: nuclear
+    transferability: "Dominated by 1980s US reactors."
+    source_location: "Section 3.2, p. 155"
+    verification_status: draft_extraction
+  - estimate_id: sovacool2014international-e2
+    finding_id: sovacool2014international-f3
+    outcome_measure: "Mean cost escalation per project"
+    treatment_measure: "Wind farm reference class"
+    estimate: 7.7
+    unit: "percent of budget, mean per project"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "35 wind farms"
+    estimation_method: "Unweighted mean across projects (SD 13.1 percent)"
+    specification: "USD 2012"
+    time_horizon: "Completed projects to January 2014"
+    baseline: "Quoted or estimated construction cost"
+    geography: WLD
+    technology: wind
+    transferability: "Onshore and offshore pooled."
+    source_location: "Section 3.3, p. 156"
+    verification_status: draft_extraction
+  - estimate_id: sovacool2014international-e3
+    finding_id: sovacool2014international-f3
+    outcome_measure: "Mean cost overrun per installed MW"
+    treatment_measure: "Nuclear reference class"
+    estimate: 1.2
+    unit: "million USD 2012 per installed MW"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "351 generation projects (transmission excluded)"
+    estimation_method: "Mean overrun normalized by capacity; compares with 0.89 hydro, 0.24 thermal, 0.20 wind, 0.13 solar"
+    specification: "USD 2012"
+    time_horizon: "Completed projects to January 2014"
+    baseline: "Quoted or estimated construction cost"
+    geography: WLD
+    technology: nuclear
+    transferability: ""
+    source_location: "Section 3.7 and Fig. 5, p. 158"
+    verification_status: draft_extraction

@@ -1,0 +1,262 @@
+study:
+  study_id: duchin2012politics
+  title: "The politics of government investment"
+  authors: ["Duchin, Ran", "Sosyura, Denis"]
+  year: 2012
+  journal_or_publisher: "Journal of Financial Economics 106(1): 24-48"
+  doi: "10.1016/j.jfineco.2012.04.009"
+  working_paper_id: "Ross School of Business Working Paper 1127"
+  url: "https://hdl.handle.net/2027.42/63451"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Ross School of Business Working Paper 1127, November 2011 revision marked 'forthcoming' in JFE, Deep Blue repository (the version read)", url: "https://hdl.handle.net/2027.42/63451", relation: accepted_manuscript}
+    - {label: "SSRN 1426219, earlier circulated as 'TARP Investments: Financials and Politics'", url: "https://doi.org/10.2139/ssrn.1426219", relation: earlier_working_paper}
+  summary: >-
+    Uses hand-collected data on which of about 530 eligible public financial firms applied for, and were approved
+    for, capital injections under the US Treasury's Capital Purchase Program (TARP, 2008-2009) to test whether
+    political connections shaped the allocation of federal equity capital. Connections (board members with regulator
+    or Treasury experience, location in the district of a House Financial Services Committee member, lobbying and
+    campaign contributions) did not predict whether firms applied, but did predict approval, conditional on the
+    financial criteria regulators said they used. Placebo connection measures had little effect. After the
+    injections, better-connected recipients had weaker accounting and stock-market performance than less-connected
+    recipients, with no difference beforehand. The authors read this as political influence lowering the efficiency
+    of government investment, while noting that unmeasured social benefits are outside the analysis.
+  research_designs: [observational_regression, difference_in_differences, descriptive_statistics]
+  primary_design: observational_regression
+  pillars: [institutions, tools]
+  themes: [political_economy]
+  countries: [USA]
+  technologies: [economy_wide]
+  study_period: "Applications 2008-2009; performance panel 2006Q2-2010Q2"
+  funding_conflicts: "No funding or conflict statement in the working-paper version read; authors at the University of Michigan Ross School of Business."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://hdl.handle.net/2027.42/63451"
+    - "https://api.openalex.org/works/doi:10.1016/j.jfineco.2012.04.009"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via the batch link and OpenAlex; the Deep Blue page is a JavaScript app, so the PDF (1127_duchin_nov11.pdf) was fetched through the repository's public DSpace REST endpoint. Read the November 2011 working paper marked forthcoming in JFE: abstract, introduction (pp. 1-5), section 4.1 (pp. 16-18), section 4.4 on performance (pp. 25-28), conclusion (p. 28), Table 3 and Table 6. Page numbers are the working paper's; the published JFE pagination was not checked. Table text extraction was garbled; coefficients recorded below were cross-checked against the authors' footnotes 12-13 and text on p. 27."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Rich controls for the regulators' stated CAMELS criteria and placebo connection measures, but connections are not randomly assigned."}
+    identification_strategy: {rating: moderate, note: "Selection-on-observables with placebo tests; the performance test is a difference-in-differences by connection intensity with no pre-period difference."}
+    measurement_quality: {rating: moderate, note: "Application status hand-collected from filings for about 90 percent of eligible public firms; connection measures are proxies for influence."}
+    counterfactual_credibility: {rating: moderate, note: "Unconnected applicants with similar financials form the comparison; unobserved systemic importance could still differ."}
+    sample_coverage: {rating: moderate, note: "Public firms only (about 530 of 600 eligible public firms); private banks, which were most CPP recipients by count, are excluded."}
+    statistical_uncertainty: {rating: moderate, note: "Robust or bank-clustered standard errors reported; several coefficients significant only at 5 or 10 percent."}
+    robustness: {rating: high, note: "Results survive alternative financial measures, matched samples, CoVaR systemic-risk controls and exclusions of large or New York firms."}
+    external_validity: {rating: low, note: "Emergency bank recapitalisation differs from industrial investment programmes in criteria, speed and recipient type."}
+    transparency_reproducibility: {rating: moderate, note: "Data sources documented; hand-collected application data not posted with the version read."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: moderate, note: "Direct US evidence on political allocation of federal equity, relevant to equity stakes and loan programmes, but in finance not manufacturing."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Connected firms may differ on unobservables relevant to approval; placebo tests mitigate but do not eliminate this."}
+    policy_endogeneity: {level: low, note: "The programme was a common shock; the question is allocation within it."}
+    reverse_causality: {level: low, note: "Connections measured before or during the programme; directors hired in anticipation cannot be fully ruled out."}
+    omitted_variables: {level: some_concerns, note: "Unmeasured local systemic importance could correlate with congressional connections."}
+    pre_trend_violation: {level: low, note: "Table 6 Panel A shows no pre-CPP performance difference by connection index."}
+    anticipation_effects: {level: unclear, note: "Lobbying intensified during the programme; timing of influence relative to decisions is coarse."}
+    treatment_heterogeneity: {level: some_concerns, note: "Different connection types have different estimated effects."}
+    spillovers_to_controls: {level: unclear, note: "Approval of connected banks could affect competitors' performance."}
+    survivorship_bias: {level: some_concerns, note: "Performance sample is recipients with data through 2010; failures and exits may be unevenly distributed."}
+    publication_bias: {level: unclear, note: "Not assessable for a single study."}
+    model_dependence: {level: some_concerns, note: "Logit marginal effects are computed at means and depend on the chosen connection scaling."}
+  us_applicability: {rating: moderate, note: "US federal programme with disclosed lobbying and audit oversight, so directly relevant to CHIPS awards, DOE loans and equity stakes; but bank rescue criteria differ from industrial project selection."}
+
+policy_cases:
+  - policy_case_id: duchin2012politics-pc1
+    program: "Troubled Asset Relief Program (TARP) Capital Purchase Program: Treasury purchases of preferred equity in financial institutions, October 2008 to December 2009"
+    legislation: ["Emergency Economic Stabilization Act of 2008 (TARP)"]
+    instrument_ids: [public_equity]
+    objective: "Recapitalise viable financial institutions during the financial crisis"
+    rationales: [financial_market_failure]
+    rationale_evidence: "Assumed (crisis capital rationing); the study tests allocation, not the rationale."
+    barriers: [limited_access_to_finance]
+    country: USA
+    geographic_scale: national
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2008-2009"
+    policy_intensity: "About $205 billion invested under CPP"
+    eligibility: "Qualifying financial institutions; applications reviewed by the primary banking regulator then the Treasury using CAMELS-type criteria"
+    conditionality: "Not analysed in the study"
+    design_features: [eligibility, targeting_precision]
+    complementary_policies: "Other TARP programmes; Treasury restriction on lobbyist contacts from January 2009"
+    institutional_arrangements: "Banking regulators screened applications and the Treasury made final decisions; applications were not disclosed"
+
+findings:
+  - finding_id: duchin2012politics-f1
+    policy_case_id: duchin2012politics-pc1
+    research_question: "Is federal investment capital allocated on political connections rather than stated criteria?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Conditional on applying and on the financial criteria regulators reported using, politically connected firms were more likely to be approved: about 9.1 percentage points for a director with regulator or Treasury experience, 6.3 points for a House Financial Services Committee member's district, and 7.1 points per standard deviation of the combined index."
+    mechanism: "Political influence over regulators and the Treasury in the later stages of review, consistent with Shleifer-Vishny style political allocation."
+    conditions: "Crisis programme with fast, discretionary, undisclosed application review."
+    limitations: "Not randomised; placebo connections (former, lapsed or unrelated) showing little effect is the main defence against omitted variables."
+    design_features_tested:
+      - {feature: eligibility, result: "Discretionary approval against loosely specified criteria left room for connections to matter."}
+    source_location: "Section 4.1, pp. 17-18; Table 3 Panel B; placebo tests Table 4 Panel C (WP pagination)"
+    strategic_choices: [secure, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: duchin2012politics-f2
+    policy_case_id: duchin2012politics-pc1
+    research_question: "Do connected firms self-select into federal capital programmes?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Political connections were not reliably associated with the decision to apply; about 80 percent of eligible firms applied, and applying was driven by capital need (lower capital adequacy, higher leverage, more foreclosures)."
+    mechanism: "Low application cost and wide awareness meant the connection effect arose at the approval stage, not through better information about the programme."
+    conditions: "Simple application with an option to refuse funds after approval."
+    limitations: "Associational."
+    design_features_tested: []
+    source_location: "Introduction p. 3; Section 4.1 p. 17; Table 3 Panel A"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: duchin2012politics-f3
+    policy_case_id: duchin2012politics-pc1
+    research_question: "Do politically influenced public investments perform worse?"
+    pillar: institutions
+    outcome_id: public_financial_exposure
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "After the capital injections, recipients with higher political-connection scores had lower ROA, Tobin's Q and market-adjusted stock returns than less-connected recipients, with no significant difference in the pre-programme period; the authors interpret this as lower investment efficiency."
+    mechanism: "Connections helped weaker or less efficient firms obtain capital, so the government's portfolio underperformed."
+    conditions: "Performance measured to mid-2010, before most repayments."
+    limitations: "Difference-in-differences by a non-random connection index; firm performance is a proxy for the taxpayer's return and ignores social benefits such as lending or stability."
+    design_features_tested: []
+    source_location: "Section 4.4, pp. 25-28; Table 6 Panels A-C"
+    strategic_choices: [secure, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: duchin2012politics-f4
+    policy_case_id: duchin2012politics-pc1
+    research_question: "Did allocation also follow the programme's stated criteria?"
+    pillar: tools
+    outcome_id: capture_rent_seeking
+    effect_sign: not_applicable
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Alongside the connection effect, approval was more likely for larger, older and more profitable applicants, broadly consistent with the declared mandate to support viable and systemically important institutions; capture operated at the margin rather than replacing the criteria."
+    mechanism: "Stated financial criteria remained the dominant predictors of approval."
+    conditions: "As above."
+    limitations: "Associational; the relative size of criteria versus connection effects depends on scaling."
+    design_features_tested: []
+    source_location: "Section 4.1, p. 18; Table 3 column 6"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: duchin2012politics-e1
+    finding_id: duchin2012politics-f1
+    outcome_measure: "Probability that a CPP application is approved"
+    treatment_measure: "Employing a director with current or former experience at a banking regulator or the Treasury (average connection versus none)"
+    estimate: 9.1
+    unit: "percentage points"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "424 applicant public firms"
+    estimation_method: "Logit marginal effect at means, regulator and industry fixed effects, heteroskedasticity-consistent SEs"
+    specification: "Models (1)-(4) of Table 3 Panel B, excluding the largest initial CPP investments"
+    time_horizon: "2008-2009 programme"
+    baseline: ""
+    geography: USA
+    technology: economy_wide
+    transferability: "Applies to discretionary federal capital allocation with regulator involvement."
+    source_location: "Section 4.1, p. 18 (WP); Table 3 Panel B"
+    verification_status: draft_extraction
+  - estimate_id: duchin2012politics-e2
+    finding_id: duchin2012politics-f1
+    outcome_measure: "Probability that a CPP application is approved"
+    treatment_measure: "One standard deviation increase in the political connections index"
+    estimate: 7.1
+    unit: "percentage points"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "424 applicant public firms"
+    estimation_method: "Logit marginal effect from -0.5 SD to +0.5 SD around the mean"
+    specification: "Index specification, Table 3 Panel B"
+    time_horizon: "2008-2009 programme"
+    baseline: ""
+    geography: USA
+    technology: economy_wide
+    transferability: ""
+    source_location: "Section 4.1, p. 18 (WP)"
+    verification_status: draft_extraction
+  - estimate_id: duchin2012politics-e3
+    finding_id: duchin2012politics-f3
+    outcome_measure: "Quarterly return on assets (percent)"
+    treatment_measure: "After CPP Investment x Political connections index (index SD = 0.108)"
+    estimate: -1.604
+    unit: "coefficient: percentage points of quarterly ROA per unit of the index; about -0.17 pp per index SD"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.688
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "5,906 bank-quarters (294 public CPP recipients)"
+    estimation_method: "Panel difference-in-differences with bank fixed effects and time-varying bank controls, SEs clustered by bank"
+    specification: "Table 6 Panel C, column 1"
+    time_horizon: "2006Q2-2010Q2; post period from January 2009"
+    baseline: "Text reports the 1-SD effect as 49.6 percent of mean ROA"
+    geography: USA
+    technology: economy_wide
+    transferability: ""
+    source_location: "Table 6 Panel C, col. 1; text p. 27 (WP)"
+    verification_status: draft_extraction
+  - estimate_id: duchin2012politics-e4
+    finding_id: duchin2012politics-f3
+    outcome_measure: "Quarterly market-adjusted stock return"
+    treatment_measure: "After CPP Investment x Political connections index (index SD = 0.108)"
+    estimate: -0.111
+    unit: "coefficient: quarterly return (fraction) per unit of the index; about -1.20 pp per index SD"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.053
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "5,254 bank-quarters"
+    estimation_method: "Panel difference-in-differences with bank fixed effects and controls, SEs clustered by bank"
+    specification: "Table 6 Panel C, column 5"
+    time_horizon: "2006Q2-2010Q2"
+    baseline: ""
+    geography: USA
+    technology: economy_wide
+    transferability: ""
+    source_location: "Table 6 Panel C, col. 5; text p. 27 (WP)"
+    verification_status: draft_extraction

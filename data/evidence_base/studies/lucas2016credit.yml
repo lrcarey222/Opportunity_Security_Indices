@@ -1,0 +1,201 @@
+study:
+  study_id: lucas2016credit
+  title: "Credit Policy as Fiscal Policy"
+  authors: ["Lucas, Deborah"]
+  year: 2016
+  journal_or_publisher: "Brookings Papers on Economic Activity (Spring 2016)"
+  doi: "10.1353/eca.2016.0012"
+  working_paper_id: ""
+  url: "https://www.brookings.edu/wp-content/uploads/2016/03/lucastextspring16bpea.pdf"
+  publication_status: journal_article
+  peer_review_status: editor_reviewed
+  related_versions:
+    - {label: "Project MUSE journal page (BPEA 2016 issue 1)", url: "https://muse.jhu.edu/article/629295", relation: related_work}
+  summary: >-
+    Lucas treats federal direct loans and loan guarantees as a form of fiscal policy and prices them on a fair-value
+    basis rather than under the Federal Credit Reform Act (FCRA) rules used in the federal budget, which discount at
+    Treasury rates and so leave out the cost of market risk (and most administrative cost). For the 2010 cohort of
+    about USD 1.6 trillion in federally backed household and business borrowing, her fair-value subsidy totals about
+    USD 70.6 billion, while the budget recorded net savings. A calibrated model with intensive (price) and extensive
+    (credit-rationing) margins, combined with CBO-style fiscal multipliers, then yields a large 2010 stimulus
+    estimate. The stimulus figure rests on subjective extensive-margin assumptions. The paper does not assess the
+    welfare costs of credit programmes in normal times, though it lists them (mis-targeting, opacity, crowding out,
+    excess leverage and risk taking).
+  research_designs: [calibrated_model, theoretical, descriptive_statistics]
+  primary_design: calibrated_model
+  pillars: [tools, institutions]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [economy_wide]
+  study_period: "2010 (loan cohort originated in fiscal/calendar 2010)"
+  funding_conflicts: "Author discloses she co-authored or reviewed all the CBO fair-value studies cited (excluding multiplier and ARRA work); no other funding disclosed in the pages read."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.brookings.edu/wp-content/uploads/2016/03/lucastextspring16bpea.pdf", "https://api.crossref.org/works?query.bibliographic=Credit+Policy+as+Fiscal+Policy+Lucas"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "DOI verified via Crossref; the Project MUSE link in the batch hit a bot check, so read the free Brookings-hosted conference text (Spring 2016 BPEA, before discussant comments). Read abstract, introduction (pp. 1-5), section III.A on subsidy rates (pp. 17-25), section IV (pp. 30-33, Table 2) and conclusions (pp. 35-37). Pagination is the Brookings conference draft and may differ from the MUSE version."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "The stimulus estimate is a calibration; the extensive-margin shares are, in the author's words, by necessity subjective."}
+    identification_strategy: {rating: not_applicable, note: "No causal identification; the multipliers are borrowed from CBO/literature ranges."}
+    measurement_quality: {rating: moderate, note: "Fair-value subsidy rates come from CBO option-pricing work for large programmes, with a flat Baa-spread risk charge for the smaller programmes, where the agency data are of mixed quality."}
+    counterfactual_credibility: {rating: low, note: "The no-programme borrowing counterfactual is assumed (constrained shares of 50-85 percent), not observed."}
+    sample_coverage: {rating: high, note: "Covers essentially all federal credit programmes plus the GSEs for the 2010 cohort."}
+    statistical_uncertainty: {rating: low, note: "Only scenario bounds (normal vs distressed); no formal uncertainty quantification."}
+    robustness: {rating: moderate, note: "Sensitivity analysis shows a 3-fold range of stimulus estimates; the finding that FCRA understates cost holds across programmes."}
+    external_validity: {rating: moderate, note: "The 2010 crisis-year conditions (no crowding out) favour large effects; the accounting point generalises to all FCRA-scored programmes, including LPO and Ex-Im."}
+    transparency_reproducibility: {rating: moderate, note: "Inputs and assumptions tabulated by programme; online appendix on methods."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; author co-wrote the CBO fair-value methods she uses, which she discloses."}
+    neis_relevance: {rating: high, note: "Directly bears on how the fiscal cost of loan guarantees (LPO, Ex-Im, SBA) is reported."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No treatment comparison."}
+    policy_endogeneity: {level: not_applicable, note: "No estimation of effects from data variation."}
+    reverse_causality: {level: not_applicable, note: "No estimation."}
+    omitted_variables: {level: not_applicable, note: "No regression."}
+    pre_trend_violation: {level: not_applicable, note: "No panel comparison."}
+    anticipation_effects: {level: not_applicable, note: "Not relevant to a single-cohort calibration."}
+    treatment_heterogeneity: {level: some_concerns, note: "Totals dominated by housing and student loans; business and energy programmes are a small, roughly calibrated slice."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "Covers whole loan cohort."}
+    publication_bias: {level: unclear, note: "Single invited paper; no selective reporting evident."}
+    model_dependence: {level: high, note: "Stimulus scales directly with assumed multipliers and constrained-borrower shares; fair values depend on the chosen risk premium."}
+  us_applicability: {rating: high, note: "US federal credit budgeting rules (FCRA) still govern how LPO, Ex-Im and SBA costs are scored."}
+
+policy_cases:
+  - policy_case_id: lucas2016credit-pc1
+    program: "US federal direct loan and loan guarantee programmes (FHA, VA, RHS, student loans, SBA, other traditional credit incl. agriculture, trade and energy) and GSE mortgage guarantees, 2010 cohort"
+    legislation: ["Federal Credit Reform Act of 1990"]
+    instrument_ids: [loan_guarantee, concessional_loan]
+    objective: "Expand access to credit for households and businesses that private lenders would not serve on the same terms."
+    rationales: [financial_market_failure, information_asymmetry]
+    rationale_evidence: "Credit rationing under asymmetric information is modelled theoretically (Rothschild-Stiglitz style); the size of the constrained population is assumed rather than measured."
+    barriers: [limited_access_to_finance, high_cost_of_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2010 loan cohort"
+    policy_intensity: "About USD 585bn in traditional federal credit plus USD 1,011bn of GSE-guaranteed mortgages in 2010 (Table 2)"
+    eligibility: "Programme-specific; SBA 7(a) requires that borrowers cannot obtain credit elsewhere."
+    conditionality: ""
+    design_features: [risk_sharing, generosity, eligibility]
+    complementary_policies: ""
+    institutional_arrangements: "Costs scored under FCRA by OMB/agencies at Treasury discount rates; CBO produces separate fair-value estimates."
+
+findings:
+  - finding_id: lucas2016credit-f1
+    policy_case_id: lucas2016credit-pc1
+    research_question: "Does federal budget accounting capture the true fiscal cost of loans and loan guarantees?"
+    pillar: tools
+    outcome_id: net_fiscal_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "On a fair-value basis the 2010 cohort of federal credit carried subsidies of about USD 70.6bn (USD 29.7bn for traditional programmes plus USD 40.9bn for the GSEs), whereas the federal budget reported a total subsidy cost of about minus USD 11.7bn, i.e. savings (footnote 27, attached to the USD 29.7bn traditional-programme figure, so the GSEs are not part of that budget comparison). FCRA scoring omits the market-risk charge and most administrative costs."
+    mechanism: "FCRA discounts expected cash flows at Treasury rates, so the price taxpayers are paid for bearing correlated default risk is not counted."
+    conditions: "Applies to any programme scored under FCRA; the gap is largest for long-maturity, risky loans."
+    limitations: "Fair values for smaller programmes rely on a uniform Baa risk spread and agency data the author calls of mixed quality."
+    design_features_tested: []
+    source_location: "Section IV.A and footnote 27, pp. 30-31; Table 2, p. 31"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: corrected: footnote 27 (p. 30) attaches the -11.7bn budget figure to the 29.7bn traditional-programme subtotal, not to the 70.6bn total incl. GSEs; principal_result no longer says 'for the same programmes'. 70.6/29.7/40.9 and the omission of most administrative costs (p. 4) confirmed."
+  - finding_id: lucas2016credit-f2
+    policy_case_id: lucas2016credit-pc1
+    research_question: "How large is the gap between budget-scored and fair-value subsidy rates for business and other credit programmes?"
+    pillar: tools
+    outcome_id: public_financial_exposure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "For the SBA the 2010 FCRA subsidy rate of 3.53 percent rises to an assumed 6.5 percent once a market-risk charge is added. For the USD 64bn of other traditional programmes (agriculture, trade, energy and others) the weighted FCRA rate is close to zero while the fair-value rate is taken to be about 6 percent of principal."
+    mechanism: "Market-risk charge of roughly 3-6 percent of principal omitted by budget rules."
+    conditions: "2010 cohort; credit-market stress raises the charge."
+    limitations: "Other-programme rates are averages across heterogeneous programmes; energy loans (LPO) are not separately priced."
+    design_features_tested: [{feature: risk_sharing, result: "Shifting default risk to the government carries a market-risk cost that budget scoring does not record."}]
+    source_location: "Section III.A, pp. 23-25 (SBA; other traditional credit programmes)"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at pp. 23-24 (SBA FCRA 3.53 percent + 3 percent market-risk charge = 6.5 percent; other programmes USD 64bn, weighted FCRA rate close to 0, risk charge 6 percent) and Table 2, p. 31"
+  - finding_id: lucas2016credit-f3
+    policy_case_id: lucas2016credit-pc1
+    research_question: "Can federal credit programmes expand borrowing and activity cheaply when private credit markets are distressed?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "Calibrated estimates put the 2010 stimulus from federal credit programmes at about USD 344bn (midpoint of a USD 101bn normal-conditions and USD 587bn distressed-conditions scenario), or about USD 4.86 of output per USD 1 of fair-value subsidy. The author stresses large uncertainty."
+    mechanism: "Relaxing credit rationing on the extensive margin raises borrowing far more than the small subsidy would through price effects alone."
+    conditions: "Holds in a year with slack bank reserves and distressed private credit (crowding out assumed zero)."
+    limitations: "Extensive-margin shares and multipliers are assumed; the author notes credit programmes have significant costs in normal times (distorted capital allocation, excess leverage, risk taking) that are not quantified."
+    design_features_tested: []
+    source_location: "Section IV.B-C, pp. 32-33; abstract"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at abstract (roughly USD 344bn stimulus, considerable uncertainty, significant costs in more normal times) and Section IV.B-C, pp. 32-33 (101bn normal and 587bn distressed scenarios, midpoint 344bn); crowding out C set to 0 at Section IV.A, p. 31"
+
+effect_estimates:
+  - estimate_id: lucas2016credit-e1
+    finding_id: lucas2016credit-f1
+    outcome_measure: "Total fair-value subsidy cost of federally assisted credit originated in 2010"
+    treatment_measure: "Federal direct loans, guarantees and GSE guarantees, 2010 cohort (USD 1,596bn)"
+    estimate: 70.6
+    unit: "billions of USD (fair value)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "All major federal credit programmes plus Fannie Mae and Freddie Mac, 2010"
+    estimation_method: "Fair-value (risk-adjusted) present value; CBO estimates plus a market-risk charge added to OMB FCRA rates"
+    specification: "Of the 70.6bn, 29.7bn is traditional credit programmes and 40.9bn the GSEs. The federal budget reported -11.7bn (n. 27, attached to the traditional-programme subtotal), so the like-for-like budget comparison is 29.7bn vs -11.7bn."
+    time_horizon: "Lifetime cost of 2010 originations"
+    baseline: "FCRA budget estimate"
+    geography: USA
+    technology: economy_wide
+    transferability: "The direction of the FCRA understatement applies to LPO and Ex-Im scoring; magnitudes are programme-specific."
+    source_location: "Table 2, p. 31; footnote 27, p. 30"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: 70.6bn total confirmed at Table 2, p. 31 and text p. 30; corrected the specification, which compared it with the -11.7bn budget figure 'for the same programmes' although footnote 27 ties that figure to the 29.7bn traditional-programme subtotal."
+  - estimate_id: lucas2016credit-e2
+    finding_id: lucas2016credit-f3
+    outcome_measure: "Incremental output (fiscal stimulus) in 2010"
+    treatment_measure: "Federal credit programmes, 2010 cohort"
+    estimate: 344
+    unit: "billions of USD of incremental output"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Calibrated intensive and extensive margins times CBO-range multipliers"
+    specification: "Midpoint of normal-conditions (101bn) and distressed-conditions (587bn) scenarios; no confidence interval reported"
+    time_horizon: "2010"
+    baseline: "No federal credit programmes"
+    geography: USA
+    technology: economy_wide
+    transferability: "Crisis-year conditions; not informative about normal-times effects."
+    source_location: "Section IV.B, p. 32; scenario bounds p. 33"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section IV.B, p. 32 (midpoint of 587bn distressed and 101bn normal scenarios = 344bn; 4.86 per USD 1 of 70.6bn cost) and p. 33 range"

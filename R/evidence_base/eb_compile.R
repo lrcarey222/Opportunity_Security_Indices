@@ -52,7 +52,7 @@ STUDY_COLS <- c("study_id", "title", "authors", "year", "journal_or_publisher", 
                 "full_text_availability", "sources_consulted", "review_status", "related_versions",
                 "extracted_by", "extraction_date", "verified_by", "source_file")
 
-POLICY_CASE_COLS <- c("policy_case_id", "study_id", "program", "instrument_ids", "objective", "rationales",
+POLICY_CASE_COLS <- c("policy_case_id", "study_id", "program", "legislation", "instrument_ids", "objective", "rationales",
                       "rationale_evidence", "barriers", "country", "geographic_scale", "technologies",
                       "supply_chain_nodes", "technical_maturity", "commercial_maturity", "industrial_maturity",
                       "trl", "mrl", "global_vs_domestic_maturity", "implementation_period", "policy_intensity",
@@ -92,6 +92,7 @@ eb_compile_study <- function(rec, source_file = NA_character_) {
   )
   pcs <- lapply(rec$policy_cases %||% list(), function(p) {
     list(policy_case_id = eb_scalar(p$policy_case_id), study_id = sid, program = eb_scalar(p$program),
+         legislation = eb_pipe(p$legislation),
          instrument_ids = eb_pipe(p$instrument_ids), objective = eb_scalar(p$objective),
          rationales = eb_pipe(p$rationales), rationale_evidence = eb_scalar(p$rationale_evidence),
          barriers = eb_pipe(p$barriers), country = eb_scalar(p$country), geographic_scale = eb_scalar(p$geographic_scale),

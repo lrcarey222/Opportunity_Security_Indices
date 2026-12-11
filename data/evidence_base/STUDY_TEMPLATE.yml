@@ -74,6 +74,7 @@ quality:                             # PROVISIONAL until reviewed by a researche
 policy_cases:
   - policy_case_id: surname2020word-pc1
     program: ""                      # the programme or intervention evaluated
+    legislation: []                  # optional: enabling laws/provisions, e.g. ["IRA 45X"], ["IIJA NEVI"], ["CHIPS Act"], ["ARP SLFRF"]
     instrument_ids: [accelerated_depreciation]   # instrument_crosswalk.csv eb_instrument_id
     objective: ""
     rationales: [financial_market_failure]        # rationales.csv; use none_identified if the study shows none

@@ -1,0 +1,271 @@
+study:
+  study_id: kim2021plantlevel
+  title: "The Plant-Level View of an Industrial Policy: The Korean Heavy Industry Drive of 1973"
+  authors: ["Kim, Minho", "Lee, Munseob", "Shin, Yongseok"]
+  year: 2021
+  journal_or_publisher: "National Bureau of Economic Research Working Paper Series"
+  doi: "10.3386/w29252"
+  working_paper_id: "NBER w29252"
+  url: "https://ccd.ucsd.edu/_files/papers/lee_the-plant-level-view-of-an-industrial-policy.pdf"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 29252 (September 2021)", url: "https://doi.org/10.3386/w29252", relation: same_working_paper_other_series}
+    - {label: "SSRN posting (2021)", url: "https://doi.org/10.2139/ssrn.3926933", relation: same_working_paper_other_series}
+  summary: >-
+    Re-examines South Korea's 1973-1979 Heavy and Chemical Industry drive with confidential plant-level census data,
+    comparing targeted industries located in the three provinces that hosted new industrial complexes with
+    non-targeted industries in non-targeted provinces in an event-study difference-in-differences design. Targeted
+    industry-region pairs grew much faster in value added, employment, capital and labour productivity, with no
+    divergent pre-trend, and the gaps persisted to 1990. Plant-level TFP rose too, but industry-region TFP did not,
+    because dispersion of revenue productivity (misallocation) rose sharply within targeted cells, especially among
+    plants that entered during the drive. The authors link this to preferential treatment of large business groups.
+    A Hsieh-Klenow accounting exercise puts the TFP cost of the extra misallocation at about 40 percent by 1980,
+    while an input-output accounting exercise credits rising multipliers of targeted industries with about a third
+    of manufacturing TFP growth in 1970-1980. No cost-benefit or welfare analysis is attempted.
+  research_designs: [difference_in_differences, event_study, descriptive_statistics, calibrated_model]
+  primary_design: difference_in_differences
+  pillars: [sectors, tools, institutions]
+  themes: [place_based, political_economy]
+  countries: [KOR]
+  technologies: [heavy_industry, steel, machinery, shipbuilding, electronics, chemicals]
+  study_period: "1967-1990 (plant census; no microdata for 1970 and 1972)"
+  funding_conflicts: "Uses confidential Statistics Korea data under an agreement that involves review of findings before release (title-page note); first author at the Korea Development Institute. No other funding or conflicts stated in the pages read."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://ccd.ucsd.edu/_files/papers/lee_the-plant-level-view-of-an-industrial-policy.pdf"
+    - "https://api.crossref.org/works?query.bibliographic=Plant-Level+View+of+an+Industrial+Policy+Korean+Heavy+Industry+Drive&rows=3"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via Crossref (NBER report DOI and SSRN posting; no journal version found in Crossref as of 2026-12-10). The NBER PDF was blocked to automated download, so read the identical September 2021 version hosted on the UCSD Center for Commerce and Diplomacy site: abstract, introduction pp. 1-3, background pp. 3-5, Section 4.1 pp. 6-9, Section 4.2 pp. 10-13, Section 4.4 pp. 17-18 and conclusion p. 18. Figure coefficients are only plotted, so no DiD point estimates were recorded. Page numbers are the printed page numbers of the working paper."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Event-study DiD with flat 1967-1971 pre-trends for value added, employment and labour productivity; targeting was chosen by planners and capital-based outcomes lack pre-period years."}
+    identification_strategy: {rating: moderate, note: "Abrupt 1973 policy shift and industry-by-region targeting; controls are non-targeted industries in non-targeted regions, excluding pre-supported chemicals, petroleum and cement."}
+    measurement_quality: {rating: moderate, note: "Plant census microdata, but capital is missing 1969-1977, no plant ownership data, and treatment is a binary indicator rather than subsidy intensity."}
+    counterfactual_credibility: {rating: moderate, note: "Non-targeted cells may have lost resources to targeted ones, inflating relative effects; the authors also argue IO linkages make the DiD an underestimate."}
+    sample_coverage: {rating: high, note: "Census of Korean manufacturing plants across 28 harmonised industries and 11 provinces."}
+    statistical_uncertainty: {rating: moderate, note: "95% CIs with two-way clustering by industry and region, but few clusters; coefficients only shown graphically."}
+    robustness: {rating: moderate, note: "Appendix level plots and alternative productivity measures; limited alternative control groups in the pages read."}
+    external_validity: {rating: low, note: "1970s authoritarian developmental state with chaebol-dominated industry."}
+    transparency_reproducibility: {rating: low, note: "Confidential Statistics Korea data subject to pre-release review; not publicly replicable."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; data-provider review clause noted."}
+    neis_relevance: {rating: high, note: "Direct adverse counterweight on whether output gains from targeting translate into productivity."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Planners chose industries and complex locations, possibly on unobserved prospects."}
+    policy_endogeneity: {level: some_concerns, note: "Security and export goals drove targeting; may correlate with sector growth potential."}
+    reverse_causality: {level: low, note: "Targeting fixed in 1973 before outcomes."}
+    omitted_variables: {level: some_concerns, note: "Concurrent global heavy-industry and oil-shock conditions differ by sector."}
+    pre_trend_violation: {level: low, note: "Flat pre-trends 1967-1971 for main outcomes (Figure 2); capital outcomes only have a 1968 baseline."}
+    anticipation_effects: {level: low, note: "Policy announced January 1973."}
+    treatment_heterogeneity: {level: some_concerns, note: "Averages over steel, machinery, shipbuilding, electronics; entrants and incumbents differ."}
+    spillovers_to_controls: {level: some_concerns, note: "IO linkages and factor reallocation affect non-targeted cells."}
+    survivorship_bias: {level: some_concerns, note: "Entrant/incumbent decomposition uses 1980 ages and misses plants that exited before 1980 (p. 12)."}
+    publication_bias: {level: unclear, note: "Not assessable for a single study."}
+    model_dependence: {level: some_concerns, note: "Misallocation cost relies on Hsieh-Klenow assumptions (joint log-normal TFPQ/TFPR, CES)."}
+  us_applicability: {rating: low, note: "Main lesson transfers (output growth from targeting can coexist with worse allocation when support favours incumbents/large groups), but instruments, state form and era differ greatly from contemporary US policy."}
+
+policy_cases:
+  - policy_case_id: kim2021plantlevel-pc1
+    program: "Heavy and Chemical Industry drive (1973-1979), South Korea"
+    legislation: []
+    instrument_ids: [sectoral_policy_package, investment_tax_credit, accelerated_depreciation, industrial_park_sez]
+    objective: "Promote heavy and chemical industries (steel, shipbuilding, machinery, electronics, petrochemicals) and reach a USD 10 billion annual export target by the early 1980s."
+    rationales: [supply_chain_resilience, learning_externalities]
+    rationale_evidence: "Motivations are described as security (Nixon doctrine, North Korean provocations) and export promotion (p. 3); the study does not test any externality rationale."
+    barriers: [high_upfront_capital, insufficient_scale, infrastructure_constraint]
+    country: KOR
+    geographic_scale: national
+    technologies: [heavy_industry, steel, machinery, shipbuilding, electronics]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Technologies mature globally; Korea's heavy industry small before 1973."
+    implementation_period: "1973-1979 (reversed after October 1979)"
+    policy_intensity: "Lower effective corporate tax rates for targeted industries (investment deduction, accelerated depreciation, tax holidays, reserve allowance; Figure 1a); KRW 100 billion (USD 247 million, 1974) invested in the Korean Industrial Complex Corporation (p. 5)."
+    eligibility: "Plants in targeted industries; industrial complexes in three provinces (Changwon, Ulsan, Pohang, Gumi among nine sites)."
+    conditionality: "Not analysed in the paper; anecdotal preferential treatment of leading chaebols (p. 11)."
+    design_features: [targeting_precision, geographic_restriction, duration, market_concentration]
+    complementary_policies: "Industrial complex construction with land appropriation rights; policy loans not analysed. Followed by 1980s rationalisation (forced mergers)."
+    institutional_arrangements: "Centralised developmental state; Korean Industrial Complex Corporation (1974) with tax exemption and land-appropriation powers."
+
+findings:
+  - finding_id: kim2021plantlevel-f1
+    policy_case_id: kim2021plantlevel-pc1
+    research_question: "Did sector-and-place targeting expand output and investment in targeted industries?"
+    pillar: sectors
+    outcome_id: production
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Real value added, employment and real capital stock of targeted industry-region pairs grew significantly faster than in non-targeted pairs after 1973, with gaps persisting through the 1980s; the number of plants did not grow differentially."
+    mechanism: "Tax preferences and new industrial complexes channelled capital into targeted cells, largely via the entry of large plants rather than more plants."
+    conditions: "Targeted industries in the three complex-hosting provinces versus non-targeted industries in non-targeted provinces; pre-supported chemicals, petroleum and cement excluded."
+    limitations: "Selection of sectors and sites by planners; capital outcomes lack pre-period years; coefficients shown only in plots."
+    design_features_tested: [{feature: geographic_restriction, result: "Effects measured for industry-in-complex-region cells; authors read this as supporting place-based plus sector policy (p. 18)."}]
+    source_location: "Section 4.1, pp. 7-9; Figure 2 panels (a)-(c), p. 8"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, pp. 7-9 and Figure 2 panels (a)-(c), p. 8 (parallel pre-trends 1967-1971; gaps persist through 1980s; no differential growth in establishments)"
+  - finding_id: kim2021plantlevel-f2
+    policy_case_id: kim2021plantlevel-pc1
+    research_question: "Did targeting raise productivity of targeted plants?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Labour productivity and the unweighted average of plant-level TFP rose significantly more in targeted industry-region pairs than in non-targeted ones."
+    mechanism: "Capital deepening (capital grew much more than labour) and entry of larger plants."
+    conditions: "Plant-level averages; labour productivity driven partly by capital deepening rather than efficiency."
+    limitations: "Labour productivity gains largely mechanical from capital deepening; TFP baseline is 1968 because capital is missing 1969-1977."
+    design_features_tested: []
+    source_location: "Section 4.1, p. 9; Figure 2 panels (d) and (f), p. 8"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, p. 9 (labour productivity and unweighted plant TFP rose significantly more; capital growth much larger)"
+  - finding_id: kim2021plantlevel-f3
+    policy_case_id: kim2021plantlevel-pc1
+    research_question: "Did targeting raise aggregate (industry-level) productivity in targeted sectors?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Value-added-weighted TFP at the industry-region level showed no differential growth in targeted cells relative to non-targeted cells, despite the output and plant-TFP gains."
+    mechanism: "Gains in plant-level TFP were offset by worsening allocation of capital and labour across plants within targeted cells."
+    conditions: "Industry-region TFP aggregated from plant TFP with value-added weights."
+    limitations: "Null relies on graphical CIs; capital-based TFP has a single pre-period year."
+    design_features_tested: []
+    source_location: "Section 4.1, p. 9; Figure 2 panel (e), p. 8"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, p. 9 (value-added-weighted industry/region TFP does not show differential growth)"
+  - finding_id: kim2021plantlevel-f4
+    policy_case_id: kim2021plantlevel-pc1
+    research_question: "What were the allocative costs of the targeting?"
+    pillar: institutions
+    outcome_id: productivity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Dispersion of plant revenue productivity rose in targeted cells while falling in non-targeted ones between 1968 and 1980; holding relative misallocation at its 1968 level, targeted-cell TFP would have been about 0.34 log points higher in 1980. Plants that entered during the drive account for most of the dispersion."
+    mechanism: "Discriminatory support and cross-subsidies within large business groups (chaebols) steered resources to plants that were not the most productive (pp. 11-12)."
+    conditions: "Hsieh-Klenow accounting framework; misallocation partially reversed after the 1980s rationalisation but stayed above its pre-policy level."
+    limitations: "Counterfactual depends on Hsieh-Klenow assumptions; TFPR dispersion can also reflect measurement error or markups; no ownership data to test the chaebol channel directly; entrant analysis misses pre-1980 exits."
+    design_features_tested: [{feature: market_concentration, result: "Rising concentration in targeted cells coincided with worse allocation; authors attribute part to favouritism toward large groups (suggestive)."}]
+    source_location: "Section 4.2, pp. 10-13; Figure 3, p. 11; counterfactual p. 12; entrant decomposition pp. 12-13"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.2, pp. 10-12 (TFPR variance +34 vs -24 percent; counterfactual 0.34 log point, about 40 percent, 2.8 percent a year)"
+  - finding_id: kim2021plantlevel-f5
+    policy_case_id: kim2021plantlevel-pc1
+    research_question: "Did targeting generate economy-wide gains through input-output linkages?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "Output multipliers of targeted industries rose much more than those of non-targeted industries between 1970 and 1980; an accounting formula attributes over a third of manufacturing TFP growth in that decade to the change in IO structure."
+    mechanism: "Targeted heavy industries became more central suppliers of intermediate inputs to the rest of the economy."
+    conditions: "Bank of Korea IO tables; Fadinger et al. aggregation formula."
+    limitations: "Accounting decomposition, not a causal estimate of the policy; the change in multipliers is not itself identified as policy-caused, and it does not net out the misallocation cost."
+    design_features_tested: []
+    source_location: "Section 4.4, pp. 17-18"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.4, p. 18 (multipliers 21.6 vs 1.9 percent; TFP 56.4 vs 35.7 percent; more than one third)"
+
+effect_estimates:
+  - estimate_id: kim2021plantlevel-e1
+    finding_id: kim2021plantlevel-f4
+    outcome_measure: "Counterfactual average TFP of targeted industry-region pairs in 1980 relative to actual, if relative misallocation had stayed at 1968 level"
+    treatment_measure: "Relative rise in within-cell TFPR variance in targeted vs non-targeted cells, 1968-1980"
+    estimate: 0.34
+    unit: "log points (authors: about 40 percent; about 2.8 percent per year over 12 years)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Hsieh-Klenow (2009) accounting under joint log-normal TFPQ/TFPR"
+    specification: "Targeted vs non-targeted industry-region pairs, 1968 vs 1980"
+    time_horizon: "1968-1980"
+    baseline: "Actual 1980 average TFP of targeted cells"
+    geography: KOR
+    technology: heavy_industry
+    transferability: "Magnitude specific to Korean HCI and model assumptions."
+    source_location: "Section 4.2, 'Economic Impact of the Worsened Misallocation', p. 12"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.2, 'Economic Impact of the Worsened Misallocation', p. 12 (0.34 log point, about 40 percent, 2.8 percent a year over 12 years)"
+  - estimate_id: kim2021plantlevel-e2
+    finding_id: kim2021plantlevel-f4
+    outcome_measure: "Change in variance of plant-level log TFPR, targeted industry-region pairs (average)"
+    treatment_measure: "Targeted cells; comparison: non-targeted cells fell 24 percent"
+    estimate: 34
+    unit: "percent change in variance, 1968-1980"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Descriptive average across cells"
+    specification: ""
+    time_horizon: "1968-1980"
+    baseline: "1968 variance"
+    geography: KOR
+    technology: heavy_industry
+    transferability: ""
+    source_location: "Section 4.2, p. 12"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.2, p. 12 (variance of log TFPR +34 percent targeted, -24 percent non-targeted, 1968-1980)"
+  - estimate_id: kim2021plantlevel-e3
+    finding_id: kim2021plantlevel-f5
+    outcome_measure: "Manufacturing TFP growth 1970-1980 if targeted-industry multipliers had grown like non-targeted ones"
+    treatment_measure: "Targeted multipliers grew 21.6 percent vs 1.9 percent for non-targeted"
+    estimate: 35.7
+    unit: "percent TFP growth over 1970-1980 (counterfactual; actual 56.4 percent)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Fadinger et al. multiplier-weighted aggregation of sector TFP"
+    specification: "Bank of Korea IO tables 1970 and 1980"
+    time_horizon: "1970-1980"
+    baseline: "Actual manufacturing TFP growth of 56.4 percent"
+    geography: KOR
+    technology: manufacturing_general
+    transferability: "Accounting result; not a causal policy estimate."
+    source_location: "Section 4.4, p. 18"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.4, p. 18 (35.7 vs actual 56.4 percent)"

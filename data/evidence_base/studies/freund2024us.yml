@@ -1,0 +1,259 @@
+study:
+  study_id: freund2024us
+  title: "Is US trade policy reshaping global supply chains?"
+  authors: ["Freund, Caroline", "Mattoo, Aaditya", "Mulabdic, Alen", "Ruta, Michele"]
+  year: 2024
+  journal_or_publisher: "Journal of International Economics 152, 104011"
+  doi: "10.1016/j.jinteco.2024.104011"
+  working_paper_id: ""
+  url: "https://doi.org/10.1016/j.jinteco.2024.104011"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "World Bank Policy Research Working Paper 10593 (2023)", url: "https://doi.org/10.1596/1813-9450-10593", relation: earlier_working_paper}
+  summary: >-
+    Uses US 10-digit import data for 2017-2022 to ask whether the 2018-19 Section 301 tariffs on China reshaped sourcing. A
+    difference-in-differences comparison of tariffed and untariffed products shows imports from China of tariffed goods grew far
+    more slowly than imports from other partners, so bilateral decoupling is real; but total US imports of tariffed products grew
+    almost as fast as untariffed ones, so there is little sign of reshoring. Third countries filled the gap: large developing
+    countries, those with comparative advantage, and in strategic sectors countries bordering the US or already deeply integrated
+    with Chinese supply chains. UN voting alignment with the US does not predict who gained. In strategic industries, countries that
+    expanded exports to the US also increased imports from China of the same products, consistent with indirect dependence and some
+    transshipment.
+  research_designs: [difference_in_differences, observational_regression, descriptive_statistics]
+  primary_design: difference_in_differences
+  pillars: [tools, institutions]
+  themes: [resilience, interoperability]
+  countries: [USA, CHN, MEX, VNM]
+  technologies: [manufacturing_general, electronics]
+  study_period: "2017-2022"
+  funding_conflicts: "Authors declare no competing interests. Authors are at UC San Diego, the World Bank and the IMF."
+  full_text_availability: licensed_copy_read
+  sources_consulted:
+    - "https://api.crossref.org/works?query.bibliographic=Is+US+trade+policy+reshaping+global+supply+chains+Freund+Mattoo"
+    - "Local licensed PDF (RMI Newsroom): data/evidence_base/fulltext/Is US trade policy reshaping global supply chains.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Bibliographic details verified via Crossref (JIE version; World Bank PRWP 10593 and SSRN versions exist). Licensed copy via RMI Newsroom; published JIE version read (abstract, introduction, Sections 3-5, Tables 1-3). Table 2 columns were garbled by pdftotext; estimates taken only where the column assignment could be reconstructed and matches the text."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Long-difference DiD with country and product fixed effects for the tariff effect; the who-gains regressions are conditional correlations."}
+    identification_strategy: {rating: moderate, note: "Tariff lists were not random; strategic-sector results may also pick up other US non-tariff measures, as the authors note."}
+    measurement_quality: {rating: moderate, note: "Customs data by origin cannot see transshipment or Chinese value added directly; product codes that changed between HTS vintages (about 18% of imports) are dropped."}
+    counterfactual_credibility: {rating: moderate, note: "Untariffed products and non-China suppliers as comparison; COVID-era demand shocks are common to both."}
+    sample_coverage: {rating: high, note: "All US imports at HTS10 from countries above 1 million population."}
+    statistical_uncertainty: {rating: high, note: "Clustered SEs reported; the tariff-by-China effect is very precise."}
+    robustness: {rating: moderate, note: "Robustness mostly in the 2023 working paper; strategic vs other split shows heterogeneity."}
+    external_validity: {rating: moderate, note: "One country's tariffs on one rival over five years; medium-term effects open."}
+    transparency_reproducibility: {rating: high, note: "Replication dataset posted on Mendeley Data."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; no competing interests declared."}
+    neis_relevance: {rating: high, note: "Directly tests whether trade restrictions without allied capacity measures achieve de-risking."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Products on the tariff lists were chosen on strategic and political grounds."}
+    policy_endogeneity: {level: some_concerns, note: "Lists targeted sectors where China was growing, especially MIC2025 sectors."}
+    reverse_causality: {level: low, note: "2017 tariff assignment precedes the 2017-2022 growth."}
+    omitted_variables: {level: some_concerns, note: "Export controls, entity listings and COVID shocks overlap with strategic tariffed products."}
+    pre_trend_violation: {level: unclear, note: "Long-difference design; pre-trends not shown in the published paper."}
+    anticipation_effects: {level: some_concerns, note: "Tariffs were announced before 2018 implementation; 2017 baseline may already reflect anticipation."}
+    treatment_heterogeneity: {level: high, note: "Effects differ sharply between strategic and other industries."}
+    spillovers_to_controls: {level: some_concerns, note: "Untariffed products share supply chains with tariffed ones."}
+    survivorship_bias: {level: some_concerns, note: "Log growth drops zero-trade cells; new and disappeared HTS codes excluded."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: low, note: "Simple reduced-form specifications."}
+  us_applicability: {rating: high, note: "A direct evaluation of US tariffs on China; bears on current tariff and rules-of-origin design."}
+
+policy_cases:
+  - policy_case_id: freund2024us-pc1
+    program: "US Section 301 tariffs on imports from China (2018-2019 lists)"
+    legislation: ["Trade Act of 1974 Section 301"]
+    instrument_ids: [tariff]
+    objective: "Reduce US dependence on imports from China, especially in strategic (MIC2025) sectors"
+    rationales: [supply_chain_resilience, coercion_exposure]
+    rationale_evidence: "Assumed by the policy; the paper tests whether dependence actually fell."
+    barriers: [concentrated_upstream_supply, foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [manufacturing_general, electronics]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "China retains comparative advantage and scale in many tariffed products."
+    implementation_period: "2018-2022 (tariffs in force through the sample)"
+    policy_intensity: "Tariffs covering over 60% of US imports from China, mostly at 25% (Introduction, p. 1)"
+    eligibility: "Products on the China tariff lists"
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: "No allied capacity-building or rules-of-origin measures in the period studied; the authors note later rules of origin on Mexican steel and aluminium."
+    institutional_arrangements: "Unilateral US measure"
+
+findings:
+  - finding_id: freund2024us-f1
+    policy_case_id: freund2024us-pc1
+    research_question: "Did US tariffs reduce direct imports from China?"
+    pillar: tools
+    outcome_id: dependency_reduction
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "US imports from China of tariffed products grew much more slowly than imports of the same products from other partners over 2017-2022, with a larger effect in strategic industries; China's share of US imports fell from about 22% to 16%."
+    mechanism: "Tariffs raise the landed cost of Chinese goods, shifting sourcing to other suppliers."
+    conditions: "Applies to direct bilateral import shares measured by customs origin."
+    limitations: "Direct shares only; the strategic-sector coefficient may also capture other US non-tariff measures."
+    design_features_tested: []
+    source_location: "Section 3, pp. 4-5; Table 1, cols. 3-6, p. 6"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: freund2024us-f2
+    policy_case_id: freund2024us-pc1
+    research_question: "Did the tariffs bring production back to the US?"
+    pillar: tools
+    outcome_id: production
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Total US imports of tariffed products grew only slightly more slowly than imports of untariffed products, a small effect relative to the drop in Chinese imports, offering little evidence of reshoring; where China retreated most, total imports did not fall significantly."
+    mechanism: "Other foreign suppliers, not domestic producers, replaced China."
+    conditions: "2017-2022 long difference; products with stable HTS codes."
+    limitations: "Domestic production is inferred from total imports, not measured directly."
+    design_features_tested: []
+    source_location: "Section 3, p. 5; Table 1, cols. 7-12, p. 6"
+    strategic_choices: [secure, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: freund2024us-f3
+    policy_case_id: freund2024us-pc1
+    research_question: "Did trade restrictions reduce indirect dependence on China in strategic sectors?"
+    pillar: tools
+    outcome_id: trade_diversion
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "In strategic industries, the countries gaining US market share where China exited were those more integrated with China through intra-industry trade, and those expanding exports to the US also raised imports from China of the same products, consistent with Chinese value added reaching the US via third countries."
+    mechanism: "Final assembly relocates to third countries that keep sourcing inputs from China; some transshipment."
+    conditions: "Strategic (MIC2025-related) industries; not found for other goods."
+    limitations: "Conditional correlations; customs data cannot separate transshipment from genuine processing. The authors judge the transshipment effect economically small."
+    design_features_tested: []
+    source_location: "Section 4, pp. 6-8; Table 2, col. 5, p. 7; Table 3, col. 2, p. 8"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: freund2024us-f4
+    policy_case_id: freund2024us-pc1
+    research_question: "Did sourcing shift toward allies (friendshoring)?"
+    pillar: institutions
+    outcome_id: supplier_diversification
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Political alignment with the US, measured by UN voting, does not predict which countries replaced China; gainers were large developing countries, countries with revealed comparative advantage, and bordering countries in strategic sectors (nearshoring to Mexico)."
+    mechanism: "Market forces route sourcing to the most competitive non-China suppliers absent allied-sourcing incentives."
+    conditions: "Tariffed products where China's share fell more than the median."
+    limitations: "Associational; UN voting is a coarse proxy for alliance."
+    design_features_tested: []
+    source_location: "Section 4, pp. 6-7; Table 2, cols. 4-6, p. 7"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: freund2024us-e1
+    finding_id: freund2024us-f1
+    outcome_measure: "Growth (log change) of US imports by country and HTS10 product, 2017-2022"
+    treatment_measure: "I(China) x I(tariff list)"
+    estimate: -0.530
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.023
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "203,335"
+    estimation_method: "OLS long difference with country and product fixed effects; SEs clustered by country"
+    specification: "Table 1 col. 4, all products"
+    time_horizon: "2017-2022"
+    baseline: "Import growth from non-China partners in the same product"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "US tariffs on a single rival; direct bilateral flows only."
+    source_location: "Table 1, col. 4, p. 6"
+    verification_status: draft_extraction
+  - estimate_id: freund2024us-e2
+    finding_id: freund2024us-f2
+    outcome_measure: "Growth (log change) of total US imports by HTS10 product, 2017-2022"
+    treatment_measure: "I(tariff list)"
+    estimate: -0.055
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.031
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "16,357"
+    estimation_method: "OLS with robust SEs"
+    specification: "Table 1 col. 7, all products"
+    time_horizon: "2017-2022"
+    baseline: "Untariffed products"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Small aggregate import effect; reshoring not evident."
+    source_location: "Table 1, col. 7, p. 6"
+    verification_status: draft_extraction
+  - estimate_id: freund2024us-e3
+    finding_id: freund2024us-f3
+    outcome_measure: "Growth (log change) of US imports by country and HTS10 product (China excluded), 2017-2022"
+    treatment_measure: "I(China share decline > median) x intra-industry trade index with China (2017)"
+    estimate: 0.135
+    unit: "coefficient on Grubel-Lloyd index (0-1) interaction"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.076
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "46,208"
+    estimation_method: "OLS with country and product fixed effects; SEs clustered by country and HS4"
+    specification: "Table 2 col. 5, strategic industries, all variables"
+    time_horizon: "2017-2022"
+    baseline: "Tariffed products where China's share fell less than the median"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Strategic sectors with deep Chinese supply-chain linkages."
+    source_location: "Table 2, col. 5, p. 7"
+    verification_status: draft_extraction
+  - estimate_id: freund2024us-e4
+    finding_id: freund2024us-f4
+    outcome_measure: "Growth (log change) of US imports by country and HTS10 product (China excluded), 2017-2022"
+    treatment_measure: "I(China share decline > median) x UN voting alignment with the US"
+    estimate: 0.023
+    unit: "coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.028
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "134,797"
+    estimation_method: "OLS with country and product fixed effects; SEs clustered by country and HS4"
+    specification: "Table 2 col. 4, all tariffed products, all variables"
+    time_horizon: "2017-2022"
+    baseline: "Tariffed products where China's share fell less than the median"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Proxy for political alignment; coarse."
+    source_location: "Table 2, col. 4, p. 7"
+    verification_status: draft_extraction

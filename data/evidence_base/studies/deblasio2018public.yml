@@ -1,0 +1,236 @@
+study:
+  study_id: deblasio2018public
+  title: "Public guarantees to SME borrowing. A RDD evaluation"
+  authors: ["de Blasio, Guido", "De Mitri, Stefania", "D'Ignazio, Alessio", "Finaldi Russo, Paolo", "Stoppani, Lavinia"]
+  year: 2018
+  journal_or_publisher: "Journal of Banking & Finance 96: 73-86"
+  doi: "10.1016/j.jbankfin.2018.08.003"
+  working_paper_id: "Banca d'Italia Temi di discussione 1111"
+  url: "https://www.bancaditalia.it/pubblicazioni/temi-discussione/2017/2017-1111/en_tema_1111.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Banca d'Italia Temi di discussione No. 1111 (April 2017), 'Public guarantees on loans to SMEs: an RDD evaluation', the version read", url: "https://www.bancaditalia.it/pubblicazioni/temi-discussione/2017/2017-1111/en_tema_1111.pdf", relation: earlier_working_paper}
+    - {label: "SSRN 2964813", url: "https://doi.org/10.2139/ssrn.2964813", relation: earlier_working_paper}
+  summary: >-
+    Evaluates Italy's Fondo di Garanzia, a public guarantee covering up to 80 percent of bank loans to SMEs, using
+    the scoring rule that decides eligibility as a regression discontinuity. The authors rebuild the score for the
+    universe of limited-liability SMEs from balance sheets and link it to the Bank of Italy credit register for
+    2005-2010 guarantees, mostly granted after the 2008 crisis. At the threshold, the guarantee raised two-year
+    growth in bank credit but did not lower interest rates. It raised the probability that a firm's loans became bad
+    debts. It had no detectable effect on investment or sales: the extra credit went into inventories and trade
+    credit to customers. Extrapolation away from the cutoff (Angrist-Rokkanen conditional independence) suggests the
+    credit effect holds for firms within a band covering about a fifth of the sample, and lower rates appear only
+    for firms well above the cutoff. The authors argue official fiscal cost estimates miss the treatment-induced
+    rise in default.
+  research_designs: [regression_discontinuity, instrumental_variables]
+  primary_design: regression_discontinuity
+  pillars: [tools]
+  themes: [additionality]
+  countries: [ITA]
+  technologies: [economy_wide]
+  study_period: "Guarantees 2005-2010; outcomes over two years after each guarantee"
+  funding_conflicts: "Four authors at the Bank of Italy; one at Catholic University of Milan (intern at the Bank). Official programme data supplied by the Italian Ministry of Economic Development, whose staff commented. No external funding reported."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://www.bancaditalia.it/pubblicazioni/temi-discussione/2017/2017-1111/en_tema_1111.pdf", "https://api.openalex.org/works/doi:10.1016/j.jbankfin.2018.08.003"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via the wave-3 batch list and OpenAlex (published JBF 2018 metadata). Read the open Banca d'Italia Temi di discussione 1111 (April 2017): abstract, introduction pp. 5-6, programme rules pp. 10-11, sample p. 13, results Sections 6-7 pp. 17-23, conclusions p. 24, Tables 4-5 pp. 39-40. The published JBF version was not read; its numbers may differ from the working paper."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Fuzzy RDD on a known administrative score; balancing tests and bandwidth, kernel and polynomial checks reported."}
+    identification_strategy: {rating: high, note: "Eligibility set by a deterministic balance-sheet score the authors can reconstruct; manipulation limited because the score uses prior-year accounts."}
+    measurement_quality: {rating: moderate, note: "Credit register covers loans above 30,000 euros only; score rebuilt from CERVED data that may differ from what banks used."}
+    counterfactual_credibility: {rating: high, note: "Firms just below the eligibility threshold are credible counterfactuals for those just above."}
+    sample_coverage: {rating: moderate, note: "Limited-liability SMEs only; sole proprietors and very small borrowers excluded; top-rated Type-2 firms outside the extrapolation range."}
+    statistical_uncertainty: {rating: moderate, note: "SEs reported; LATEs are imprecise (several significant only at 10 percent) and first-stage F around 8-10."}
+    robustness: {rating: high, note: "Manufacturing-only sample, larger sample, counter-guarantees, pre/post Lehman, alternative bandwidths and kernels all reported to confirm."}
+    external_validity: {rating: moderate, note: "Crisis-period SME working-capital lending in Italy; local to the eligibility margin."}
+    transparency_reproducibility: {rating: low, note: "Confidential credit register and ministry data."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; central-bank authors evaluating a ministry programme."}
+    neis_relevance: {rating: moderate, note: "Clean test of guarantee additionality and default risk, but for SME liquidity rather than strategic manufacturing."}
+  bias_risks:
+    selection_bias: {level: low, note: "RDD at the score threshold; non-applicants included in controls by rebuilding the score."}
+    policy_endogeneity: {level: low, note: "Score rule fixed in advance by the programme."}
+    reverse_causality: {level: low, note: "Outcomes measured after the guarantee."}
+    omitted_variables: {level: low, note: "Continuity of covariates at the threshold tested (Table 3)."}
+    pre_trend_violation: {level: some_concerns, note: "Some pre-treatment imbalance in investment; authors add lagged investment as a control."}
+    anticipation_effects: {level: low, note: "Score based on accounts from two prior years."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects are local; interest-rate effects differ far above the cutoff."}
+    spillovers_to_controls: {level: unclear, note: "Banks could reallocate credit from ineligible to eligible firms; not tested."}
+    survivorship_bias: {level: some_concerns, note: "Balance-sheet outcomes require firms to keep filing accounts."}
+    publication_bias: {level: low, note: "Null and adverse results reported prominently."}
+    model_dependence: {level: low, note: "Parametric and non-parametric estimates broadly agree."}
+  us_applicability: {rating: moderate, note: "Mechanism (partial guarantees raising credit but also default, with little real investment) is directly relevant to SBA-type and DOE-style guarantees, but this is crisis-era SME liquidity lending in Italy."}
+
+policy_cases:
+  - policy_case_id: deblasio2018public-pc1
+    program: "Fondo di Garanzia per le PMI (Italian central public guarantee fund for SMEs)"
+    legislation: []
+    instrument_ids: [loan_guarantee]
+    objective: "Improve SME access to bank credit, especially during the 2008-09 credit crunch."
+    rationales: [financial_market_failure, information_asymmetry]
+    rationale_evidence: "Assumed (SME credit constraints during the crisis); the study shows credit rose at the margin but investment did not, so binding investment constraints are not established."
+    barriers: [limited_access_to_finance, high_cost_of_capital]
+    country: ITA
+    geographic_scale: national
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Programme rules of 2005-2010 analysed"
+    policy_intensity: "About 54 billion euros of loans guaranteed 2009-2014 (authors' figure, p. 6); guarantee up to 80 percent of a loan, maximum 1.5 million euros per firm."
+    eligibility: "SMEs passing a balance-sheet scoring system based on four indicators over the two prior years; Type-0 firms ineligible."
+    conditionality: "No restriction on use of funds; first-demand guarantee callable immediately on default."
+    design_features: [risk_sharing, eligibility, firm_size, targeting_precision]
+    complementary_policies: "Counter-guarantees through mutual guarantee institutions (Confidi) in some cases."
+    institutional_arrangements: "Banks apply on the firm's behalf using a ministry-provided scoring tool; administered for the Ministry of Economic Development."
+
+findings:
+  - finding_id: deblasio2018public-f1
+    policy_case_id: deblasio2018public-pc1
+    research_question: "Do public loan guarantees increase credit to eligible firms (credit additionality)?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "At the eligibility threshold the guarantee raised the two-year cumulative growth of bank credit (disbursed and granted) of treated firms by roughly 50 percent (LATE), with ITT effects of about 3-5 percent for all eligible SMEs. Extrapolation suggests the credit effect persists for firms comfortably above the cutoff, so the authors see no deadweight on credit access within that band."
+    mechanism: "Public collateral reduces bank credit risk and regulatory capital, so banks lend more to marginal firms."
+    conditions: "Crisis-era credit crunch (about 65 percent of treated firms received guarantees from 2008); limited-liability SMEs near the eligibility score."
+    limitations: "Local to the cutoff; LATE significant only at 10 percent in the parametric model; extrapolation limited to scores within +/-0.9 of the cutoff (about 20 percent of firms)."
+    design_features_tested: [{feature: eligibility, result: "Authors infer that loosening the eligibility threshold would raise programme credit effects; criteria were relaxed in 2014."}]
+    source_location: "Table 4, panels A-B, p. 39; Section 6.1, p. 18; Section 7, p. 23"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: deblasio2018public-f2
+    policy_case_id: deblasio2018public-pc1
+    research_question: "Do guarantees lower the cost of credit for supported firms?"
+    pillar: tools
+    outcome_id: input_prices
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "At the threshold the guarantee had no detectable effect on short-term interest rates charged by banks (and no effect on long-term rates); CIA-based extrapolation suggests lower rates only for firms well above the cutoff."
+    mechanism: "Banks may retain the value of the guarantee rather than pass it through to marginal borrowers."
+    conditions: "Average short-term rate across all of the firm's banks."
+    limitations: "Rate outcome has fewer observations; above-cutoff result relies on conditional independence."
+    design_features_tested: []
+    source_location: "Table 4, panel C, p. 39; Section 6.1, pp. 18-19 and fn. 19; Section 7, p. 23"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: deblasio2018public-f3
+    policy_case_id: deblasio2018public-pc1
+    research_question: "Do public guarantees raise default risk and hence the public's fiscal exposure?"
+    pillar: tools
+    outcome_id: public_financial_exposure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "The guarantee raised the probability that a firm's loans were classified as bad debts within two years (ITT about 3 percentage points; LATE about 0.5). The authors warn that fiscal cost estimates based on average default rates of eligible firms understate cost because the guarantee itself raises default."
+    mechanism: "Adverse selection and moral hazard under limited liability; banks screen less on guaranteed loans."
+    conditions: "Effect fades at the extremes of the score distribution (very strong and very weak firms)."
+    limitations: "Cannot separate moral hazard from bank opportunism; bad-loan status is a bank classification."
+    design_features_tested: [{feature: risk_sharing, result: "High public risk share (up to 80 percent, first-demand) coincides with higher default among guaranteed firms."}]
+    source_location: "Table 4, panel D, p. 39; Section 6.1, p. 19; conclusions p. 24"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: deblasio2018public-f4
+    policy_case_id: deblasio2018public-pc1
+    research_question: "Does guarantee-backed credit translate into firm investment and growth?"
+    pillar: tools
+    outcome_id: capital_expenditure
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "No detectable effect of the guarantee on investment or sales; the extra credit financed inventories and trade credit extended to customers, consistent with liquidity support rather than capacity expansion."
+    mechanism: "During the crisis firms used guaranteed credit for working capital, not new capital spending."
+    conditions: "Crisis years when firms were cutting investment plans; two-year horizon."
+    limitations: "Short horizon; investment imbalance before treatment addressed only by controls."
+    design_features_tested: []
+    source_location: "Table 5, panels A-C, p. 40; Section 6.2, pp. 19-20; conclusions p. 24"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: deblasio2018public-e1
+    finding_id: deblasio2018public-f1
+    outcome_measure: "Two-year cumulative growth rate of disbursed bank loans"
+    treatment_measure: "Receipt of a Fondo di Garanzia guarantee (fuzzy RDD LATE, eligibility instrument)"
+    estimate: 0.563
+    unit: "change in two-year growth rate (fraction)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.300
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "57,632 firms"
+    estimation_method: "Fuzzy regression discontinuity, parametric third-degree polynomial"
+    specification: "Table 4 panel A, column 2 (parametric LATE); non-parametric LATE 0.457 (SE 0.275)"
+    time_horizon: "Two years after guarantee"
+    baseline: ""
+    geography: ITA
+    technology: economy_wide
+    transferability: "Local to the eligibility margin; crisis-era SME credit."
+    source_location: "Table 4, panel A, col. 2, p. 39 (working paper)"
+    verification_status: draft_extraction
+  - estimate_id: deblasio2018public-e2
+    finding_id: deblasio2018public-f3
+    outcome_measure: "Probability that the firm enters bad loans within two years"
+    treatment_measure: "Receipt of a Fondo di Garanzia guarantee (fuzzy RDD LATE)"
+    estimate: 0.503
+    unit: "change in probability, as reported (authors describe as about 50 percent)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.254
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "57,502 firms"
+    estimation_method: "Fuzzy regression discontinuity, parametric third-degree polynomial"
+    specification: "Table 4 panel D, column 2 (parametric LATE); ITT 0.0325 (SE 0.0125)"
+    time_horizon: "Two years after guarantee"
+    baseline: ""
+    geography: ITA
+    technology: economy_wide
+    transferability: "Local to the eligibility margin."
+    source_location: "Table 4, panel D, col. 2, p. 39 (working paper)"
+    verification_status: draft_extraction
+  - estimate_id: deblasio2018public-e3
+    finding_id: deblasio2018public-f4
+    outcome_measure: "Investment (two-year, as defined by authors)"
+    treatment_measure: "Receipt of a Fondo di Garanzia guarantee (fuzzy RDD LATE)"
+    estimate: 0.002
+    unit: "as reported in Table 5 (two-year change)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.389
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "59,930 firms"
+    estimation_method: "Fuzzy regression discontinuity, parametric third-degree polynomial"
+    specification: "Table 5 panel A, column 2 (parametric LATE); non-parametric LATE -0.175 (SE 0.240)"
+    time_horizon: "Two years after guarantee"
+    baseline: ""
+    geography: ITA
+    technology: economy_wide
+    transferability: "Local to the eligibility margin; crisis period."
+    source_location: "Table 5, panel A, col. 2, p. 40 (working paper)"
+    verification_status: draft_extraction

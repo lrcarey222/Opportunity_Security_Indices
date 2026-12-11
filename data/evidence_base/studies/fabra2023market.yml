@@ -1,0 +1,234 @@
+study:
+  study_id: fabra2023market
+  title: "Market Power and Price Exposure: Learning from Changes in Renewable Energy Regulation"
+  authors: ["Fabra, Natalia", "Imelda"]
+  year: 2023
+  journal_or_publisher: "American Economic Journal: Economic Policy 15(4): 323-358"
+  doi: "10.1257/pol.20210221"
+  working_paper_id: "EPRG Working Paper 2117 / Cambridge Working Paper in Economics 2146"
+  url: "https://jbs.cam.ac.uk/wp-content/uploads/2023/12/eprg-wp2117.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "EPRG Working Paper 2117 (May 2021; draft dated 31 March 2021), the version read", url: "https://jbs.cam.ac.uk/wp-content/uploads/2023/12/eprg-wp2117.pdf", relation: earlier_working_paper}
+    - {label: "CEPR Discussion Paper DP14729 (2020)", url: "https://econpapers.repec.org/RePEc:cpr:ceprdp:14729", relation: earlier_working_paper}
+    - {label: "Graduate Institute Geneva HEIDWP31-2022 (October 2022)", url: "https://repository.graduateinstitute.ch/record/301040/files/HEIDWP31-2022.pdf", relation: earlier_working_paper}
+  summary: >-
+    Uses Spain's surprise switches in how existing wind farms were paid (market price plus premium until early 2013,
+    a fixed regulated price until mid-2014, then market exposure again) to test how revenue design affects wholesale
+    market power. Two channels pull in opposite directions. A fixed price works like a forward contract, so dominant
+    firms that own wind no longer gain from pushing up prices on that output; but it also removes fringe wind
+    producers' incentive to arbitrage day-ahead versus intraday prices, which otherwise disciplines withholding.
+    Structural estimates of bidding incentives and a difference-in-differences on fringe overselling show both channels
+    operated, and the forward-contract effect dominated: average day-ahead markups were lowest in the fixed-price
+    regime. The authors stress the ranking depends on how much wind the dominant firms own and leave investment
+    effects to future work.
+  research_designs: [natural_experiment, difference_in_differences, structural_model, theoretical]
+  primary_design: natural_experiment
+  pillars: [tools]
+  themes: [complementarity]
+  countries: [ESP]
+  technologies: [wind, electric_grid]
+  study_period: "February 2012 - early 2015"
+  funding_conflicts: "European Research Council grant 772331 (Horizon 2020). No conflicts disclosed in the version read."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://jbs.cam.ac.uk/wp-content/uploads/2023/12/eprg-wp2117.pdf"
+    - "https://jbs.cam.ac.uk/wp-content/uploads/2023/12/eprg-nts2117.pdf"
+    - "https://api.crossref.org/works?query.bibliographic=Market+Power+and+Price+Exposure+Renewable+Energy+Regulation+Fabra"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via web search and Crossref (journal DOI, volume and pages confirmed). Journal version is paywalled; SSRN and the Geneva copy did not download, so the EPRG WP 2117 draft (31 March 2021) was read: abstract, introduction pp. 1-4, Table 3 (p. 29), Table 5 (p. 32) and conclusions pp. 33-34. Numbers should be re-checked against the published AEJ:EP article, which may differ."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Two surprise regulatory switches give clean before-after variation; the markup comparison across regimes still relies on a structural first-order condition and on regimes being otherwise comparable."}
+    identification_strategy: {rating: moderate, note: "DiD on fringe overselling with two control groups (non-wind renewables, independent retailers) and a reversal; markup channel identified structurally with weather instruments for residual-demand slopes."}
+    measurement_quality: {rating: high, note: "Detailed hourly bid data from the Spanish day-ahead and intraday markets."}
+    counterfactual_credibility: {rating: moderate, note: "Controls faced the same market; non-wind renewables were also affected in the third regime and are dropped there."}
+    sample_coverage: {rating: moderate, note: "One market, three dominant firms, about three years."}
+    statistical_uncertainty: {rating: moderate, note: "Clustered and bootstrap SEs reported for regressions; markups reported as means and SDs without formal tests in Table 5."}
+    robustness: {rating: moderate, note: "Markup ranking holds by firm, peak/off-peak and wind quartile and with engineering-cost markups (noisier)."}
+    external_validity: {rating: low, note: "Ranking explicitly depends on the dominant firms' share of wind output; markets with fragmented renewable ownership could rank the regimes the other way."}
+    transparency_reproducibility: {rating: high, note: "Replication package on openICPSR (project 171462) for the published version."}
+    conflicts_of_interest: {rating: high, note: "Public research funding; no concern identified."}
+    neis_relevance: {rating: moderate, note: "Directly informs fixed-price (CfD-like) versus market-exposed revenue support; says nothing on investment or industrial capability."}
+  bias_risks:
+    selection_bias: {level: low, note: "All existing wind plants were switched by regulation."}
+    policy_endogeneity: {level: some_concerns, note: "Switches were fiscal responses to the tariff deficit, which may correlate with market conditions."}
+    reverse_causality: {level: low, note: "Bidding outcomes did not set the regime dates."}
+    omitted_variables: {level: some_concerns, note: "Fuel prices, demand and hydro conditions differ across the three regimes; handled with controls and fixed effects."}
+    pre_trend_violation: {level: low, note: "Authors show parallel pre-trends for overselling in figures."}
+    anticipation_effects: {level: low, note: "Changes were implemented by surprise according to the authors."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects differ between dominant and fringe firms by construction."}
+    spillovers_to_controls: {level: some_concerns, note: "Controls trade in the same market whose prices respond to treated bids."}
+    survivorship_bias: {level: not_applicable, note: "Existing plant stock; no entry or exit analysed."}
+    publication_bias: {level: unclear, note: "Single-study result."}
+    model_dependence: {level: some_concerns, note: "Markups depend on the structural pricing model and on using expected spot price as shadow cost."}
+  us_applicability: {rating: moderate, note: "US wind and solar get market-exposed production credits (a premium), so the trade-off applies to any move toward CfD-style support; US wholesale markets are less concentrated in renewable ownership, which weakens the forward-contract channel."}
+
+policy_cases:
+  - policy_case_id: fabra2023market-pc1
+    program: "Spanish remuneration of existing wind generation: feed-in premium on top of market price (to Jan 2013), fixed regulated tariff (Feb 2013 - June 2014), market price plus regulated-return payment (from June 2014)"
+    legislation: []
+    instrument_ids: [feed_in_tariff, output_subsidy, market_design_reform]
+    objective: "Remunerate renewable producers while containing the cost of support; the study evaluates wholesale market performance."
+    rationales: [environmental_externalities]
+    rationale_evidence: "Assumed; the paper studies design of support once plants exist, not whether support is warranted."
+    barriers: [commodity_price_volatility]
+    country: ESP
+    geographic_scale: national
+    technologies: [wind]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Spain was a mature wind market with wind a large share of output."
+    implementation_period: "2012-2015 (regime switches February 2013 and June 2014)"
+    policy_intensity: "Regulator-set tariff or premium per MWh; levels not extracted."
+    eligibility: "Existing wind producers."
+    conditionality: "None beyond generation."
+    design_features: [risk_sharing, market_concentration, predictability]
+    complementary_policies: "Sequential wholesale markets (day-ahead, intraday) with dominant vertically integrated firms owning much of the wind fleet."
+    institutional_arrangements: "Central regulator sets remuneration; market operator runs sequential auctions."
+
+findings:
+  - finding_id: fabra2023market-f1
+    policy_case_id: fabra2023market-pc1
+    research_question: "Does fixed-price revenue support for renewables (CfD/FiT-style) reduce or raise wholesale market power relative to market-exposed premiums?"
+    pillar: tools
+    outcome_id: producer_rents
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "Average day-ahead markups of the dominant firms were lowest while wind was paid fixed prices and higher in both market-exposed regimes; the forward-contract effect outweighed the loss of fringe arbitrage."
+    mechanism: "A fixed price acts like a forward contract on the firm's wind output, so raising the market price no longer pays on that output and withholding incentives weaken."
+    conditions: "Holds when dominant firms own a large share of renewable output (about 60-70% of wind here)."
+    limitations: "Markups computed from a structural pricing condition with expected spot price as shadow cost; engineering-cost markups are noisy; investment and entry not analysed."
+    design_features_tested: [{feature: risk_sharing, result: "Fixed prices (full price insurance) lowered markups relative to market-exposed premiums in this market structure."}]
+    source_location: "Introduction pp. 3-4; Table 5, p. 32; Conclusions p. 34 (EPRG WP 2117 draft)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Introduction pp. 3-4 (markups significantly lower under fixed prices, 6.3 vs 8.3 and 10.7 percent), Table 5 and text pp. 31-32 (forward-contract effect played a stronger role than the absence of arbitrage) and Table 1 (dominant firms' wind share 0.6-0.7)"
+  - finding_id: fabra2023market-f2
+    policy_case_id: fabra2023market-pc1
+    research_question: "What market discipline is lost when renewable producers are shielded from prices?"
+    pillar: tools
+    outcome_id: producer_rents
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Wind producers stopped overselling in the day-ahead market to arbitrage price gaps once moved to fixed prices, and resumed after re-exposure; fixed prices thus remove an arbitrage channel that limits dominant firms' withholding."
+    mechanism: "Only price-exposed producers gain from selling where prices are higher, so price insulation removes their arbitrage."
+    conditions: "Sequential day-ahead and intraday markets where dominant firms withhold day-ahead."
+    limitations: "Measures bidding behaviour, not welfare; one market."
+    design_features_tested: [{feature: risk_sharing, result: "Price insulation removed fringe arbitrage, a cost that offsets part of its market-power benefit."}]
+    source_location: "Table 3, cols. 1-3, p. 29; Introduction p. 3"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Introduction p. 3 (wind producers stopped arbitraging after the switch to fixed prices and resumed once re-exposed) and Table 3, p. 29 (-0.071***, -0.069***, +0.059***)"
+  - finding_id: fabra2023market-f3
+    policy_case_id: fabra2023market-pc1
+    research_question: "Under what market structure does fixed-price support outperform market-exposed support?"
+    pillar: tools
+    outcome_id: producer_rents
+    effect_sign: mixed
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "The more renewable output is owned by dominant firms, the stronger the forward-contract effect and the weaker the arbitrage effect, so fixed prices win in concentrated markets and may lose where renewables are held by fringe firms."
+    mechanism: "Ownership of the price-insulated output determines whose incentives change."
+    conditions: "Oligopolistic sequential electricity markets."
+    limitations: "Theoretical prediction tested only in one concentrated market; the price-gap regressions are consistent with it."
+    design_features_tested: [{feature: market_concentration, result: "Relative merit of fixed versus market prices depends on how concentrated renewable ownership is."}]
+    source_location: "Introduction p. 3; Section 2 (model); Table 4 discussion p. 4"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Introduction p. 3 (higher dominant-firm wind share strengthens the forward-contract effect and weakens the arbitrage effect, so shielding is more effective in concentrated markets) and p. 4 (price-difference evidence consistent)"
+
+effect_estimates:
+  - estimate_id: fabra2023market-e1
+    finding_id: fabra2023market-f1
+    outcome_measure: "Average day-ahead markup of the three dominant firms (structural, simple average)"
+    treatment_measure: "Fixed-price regime for wind (R II, Feb 2013 - June 2014)"
+    estimate: 6.3
+    unit: "percent markup (mean; SD 3.3)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Hours Feb 2012 - early 2015 with prices above 25 EUR/MWh, marginal bids"
+    estimation_method: "Structural markups from first-order conditions with estimated residual-demand slopes"
+    specification: "Table 5, day-ahead structural, simple average"
+    time_horizon: "Regime averages"
+    baseline: "8.3% under the earlier market-exposed regime (R I) and 10.7% under the later one (R III)"
+    geography: ESP
+    technology: wind
+    transferability: "Specific to a market where dominant firms own most wind output."
+    source_location: "Table 5, row 'Day-Ahead (structural)', p. 32 (EPRG WP 2117)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, p. 32 and text p. 31 of EPRG WP 2117 (day-ahead structural simple average 6.3 percent, SD 3.3, in R II vs 8.3 in R I and 10.7 in R III; markup distributions differ by KS test at 1 percent, so significance of the mean difference itself is not reported)"
+  - estimate_id: fabra2023market-e2
+    finding_id: fabra2023market-f2
+    outcome_measure: "Log overselling by wind producers (coefficient on predicted price differential x wind x regime)"
+    treatment_measure: "Switch from market-exposed to fixed-price regime (R II)"
+    estimate: -0.071
+    unit: "coefficient on predicted price differential in log overselling regression"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0068
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "41,080"
+    estimation_method: "Difference-in-differences, non-wind renewables as control, week-clustered SEs"
+    specification: "Table 3 col. 1, sample Feb 2012 - Feb 2014, seasonality, hour and week fixed effects"
+    time_horizon: "One year either side of February 2013"
+    baseline: "Arbitrage responsiveness under the market-exposed regime"
+    geography: ESP
+    technology: wind
+    transferability: "Sequential markets with a liquid intraday segment."
+    source_location: "Table 3, col. 1, p. 29 (EPRG WP 2117)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 3, col. 1, p. 29 of EPRG WP 2117 (-0.071***, s.e. 0.0068, N 41,080; non-wind renewables control; Feb 2012 - Feb 2014; week-clustered SEs)"
+  - estimate_id: fabra2023market-e3
+    finding_id: fabra2023market-f2
+    outcome_measure: "Log overselling by wind producers (coefficient on predicted price differential x wind x regime)"
+    treatment_measure: "Switch back from fixed-price to market-exposed regime (R III)"
+    estimate: 0.059
+    unit: "coefficient on predicted price differential in log overselling regression"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.011
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "34,194"
+    estimation_method: "Difference-in-differences, independent retailers as control, week-clustered SEs"
+    specification: "Table 3 col. 3, sample Feb 2013 - Jan 2015"
+    time_horizon: "Around June 2014"
+    baseline: "Arbitrage responsiveness under the fixed-price regime"
+    geography: ESP
+    technology: wind
+    transferability: "Sequential markets with a liquid intraday segment."
+    source_location: "Table 3, col. 3, p. 29 (EPRG WP 2117)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 3, col. 3, p. 29 of EPRG WP 2117 (0.059***, s.e. 0.011, N 34,194; retailers control; Feb 2013 - Jan 2015, R III after 22 June 2014)"

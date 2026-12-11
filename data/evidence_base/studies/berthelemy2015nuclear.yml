@@ -1,0 +1,293 @@
+study:
+  study_id: berthelemy2015nuclear
+  title: "Nuclear reactors' construction costs: The role of lead-time, standardization and technological progress"
+  authors: ["Berthelemy, Michel", "Escobar Rangel, Lina"]
+  year: 2015
+  journal_or_publisher: "Energy Policy 82, 118-130"
+  doi: "10.1016/j.enpol.2015.03.015"
+  working_paper_id: "CERNA/i3 Working Paper 14-ME-01"
+  url: "https://hal.science/hal-00956292"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CERNA/i3 Working Paper 14-ME-01 (October 2013), HAL hal-00956292 (version read)", url: "https://hal.science/hal-00956292", relation: earlier_working_paper}
+  summary: >-
+    Compares overnight construction costs of 128 French and US reactors (1966-2002) in a two-equation system for
+    cost and construction lead time, with expected electricity demand as the instrument for lead time. Learning shows
+    up only for repeat units of the same reactor model built by the same architect-engineer; experience with other
+    models or other firms does not reduce cost and tends to lengthen lead times. A more diverse mix of models under
+    construction lengthens lead times, which drives cost, and this lead-time result holds in a wider OECD sample.
+    Larger reactors are cheaper per MW net of their longer build. Utilities acting as their own architect-engineer
+    build more cheaply. The stock of nuclear patents is associated with higher cost, which the authors attribute to
+    safety-driven innovation. The experience and diversity effects are conditional correlations; only lead time is
+    instrumented.
+  research_designs: [observational_regression, instrumental_variables]
+  primary_design: observational_regression
+  pillars: [sectors, institutions]
+  themes: [sequencing]
+  countries: [FRA, USA]
+  technologies: [nuclear]
+  study_period: "1966-2002 (construction starts); OECD lead-time sample wider"
+  funding_conflicts: "Not reported in the working paper; authors at CERNA, MINES ParisTech."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://hal.science/hal-00956292/file/I3WP_14-ME-01.pdf", "https://api.crossref.org/works/10.1016/j.enpol.2015.03.015"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Crossref confirms Energy Policy 82 (2015) 118-130. Read the open HAL working paper 14-ME-01 (October 2013): abstract, Section 3.2 results (pp. 13-18), Table 2 (p. 15), Section 4 lead-time text (pp. 21-22) and conclusion (pp. 22-23). Table 2 was garbled by text extraction; row assignment reconstructed and cross-checked against the worked calculations in the text (p. 14 and p. 17). Published coefficients may differ."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Experience, diversity and patent variables are treated as exogenous; only lead time is instrumented."}
+    identification_strategy: {rating: low, note: "Expected demand as an instrument for lead time is plausible but the exclusion restriction (demand affects cost only via lead time) is untested."}
+    measurement_quality: {rating: moderate, note: "Overnight costs exclude financing; French costs come from the contested Cour des Comptes pair data."}
+    counterfactual_credibility: {rating: low, note: "Comparison across reactors and countries, not policy variation."}
+    sample_coverage: {rating: high, note: "Near-complete French and US fleets; 286 reactors in the OECD lead-time model."}
+    statistical_uncertainty: {rating: moderate, note: "128 observations with robust standard errors; several key effects are precisely estimated."}
+    robustness: {rating: moderate, note: "Four learning specifications, alternative functional forms and country-specific trends in the appendix."}
+    external_validity: {rating: moderate, note: "Two contrasting institutional settings and an OECD check strengthen transfer for large LWRs; less clear for SMRs."}
+    transparency_reproducibility: {rating: moderate, note: "Data sources described; code not provided."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Directly tests standardisation, learning and construction risk in a FOAK-heavy technology."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Only completed reactors; cancelled US units are absent."}
+    policy_endogeneity: {level: some_concerns, note: "Programme choices about model diversity responded to cost and regulatory conditions."}
+    reverse_causality: {level: some_concerns, note: "Cost overruns could themselves change subsequent model choices."}
+    omitted_variables: {level: some_concerns, note: "Input prices, country fixed effects and trends controlled; firm quality and site conditions not."}
+    pre_trend_violation: {level: not_applicable, note: "No difference-in-differences design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: some_concerns, note: "Pools France and the US, whose institutions differ sharply."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: high, note: "Cancelled and abandoned US projects, the worst outcomes, are excluded."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: some_concerns, note: "Learning results appear only under one definition of experience (same model, same A-E)."}
+  us_applicability: {rating: moderate, note: "The US data are in-sample, but a liberalised market with several vendors would need deliberate standardisation to reproduce the learning channel."}
+
+policy_cases:
+  - policy_case_id: berthelemy2015nuclear-pc1
+    program: "National nuclear new-build programmes in France (state-owned EDF, standardised paliers) and the US (regulated utilities, multiple vendors and architect-engineers)"
+    legislation: []
+    instrument_ids: [sectoral_policy_package, public_equity]
+    objective: "Low-cost expansion of nuclear generation."
+    rationales: [learning_externalities]
+    rationale_evidence: "Tested indirectly: learning spillovers exist only within a model and A-E firm, so a learning rationale holds only for standardised series."
+    barriers: [construction_risk, limited_production_experience, regulatory_uncertainty, high_upfront_capital]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [nuclear]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1966-2002"
+    policy_intensity: "128 reactors in the cost sample"
+    eligibility: ""
+    conditionality: ""
+    design_features: [market_concentration, targeting_precision]
+    complementary_policies: "Nuclear safety regulation; electricity demand planning."
+    institutional_arrangements: "France: single utility and A-E. US: many utilities, some acting as their own A-E."
+
+findings:
+  - finding_id: berthelemy2015nuclear-f1
+    policy_case_id: berthelemy2015nuclear-pc1
+    research_question: "Under what conditions does construction experience reduce nuclear costs?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Cost-reducing learning appears only for repeat units of the same reactor model built by the same architect-engineer; the authors' combined direct and lead-time effect implies roughly a 12 percent lower cost for the second such unit. Experience with other models or other firms gives no cost benefit."
+    mechanism: "Knowledge is specific to the design and to the A-E firm and does not transfer across models or firms."
+    conditions: "Standardised series with continuity of the A-E firm."
+    limitations: "Experience variables are not instrumented; overnight costs exclude financing; completed reactors only."
+    design_features_tested: [{feature: targeting_precision, result: "Learning is confined to same-model, same-A-E repeats."}]
+    source_location: "Table 2, Model 1, p. 15; text p. 14"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, Model 1, p. 15 (ExpArqMo -0.142***) and text p. 14 (12.4 percent second-unit reduction; only same-model A-E experience significant)"
+  - finding_id: berthelemy2015nuclear-f2
+    policy_case_id: berthelemy2015nuclear-pc1
+    research_question: "Does diversity of reactor designs under construction raise construction time and cost?"
+    pillar: institutions
+    outcome_id: construction
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Lower diversity of models under construction (a higher HHI) is associated with shorter lead times, and lead time is a main driver of cost; the lead-time result is confirmed in a 286-reactor OECD sample. Experience with other models lengthens lead times."
+    mechanism: "Many designs at once strain supply chains and the safety regulator's licensing capacity."
+    conditions: "Large LWR programmes; effect strongest where regulators must assess several designs at once."
+    limitations: "Associational; regulator workload is an interpretation, not measured."
+    design_features_tested: [{feature: market_concentration, result: "Fewer concurrent designs associated with shorter build times."}]
+    source_location: "Table 2, lead-time equation, p. 15; text pp. 16-17; Section 4 and Table 5, pp. 20-22"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, Model 1 lead-time column, p. 15 (HHI -0.566***; other-model experience raises lead time), text pp. 14-17, and Table 5 (286 OECD reactors, HHI -0.291**/-0.472***)"
+  - finding_id: berthelemy2015nuclear-f3
+    policy_case_id: berthelemy2015nuclear-pc1
+    research_question: "Does innovation lower nuclear construction costs, as in other energy technologies?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "The discounted stock of nuclear priority patents is associated with higher construction costs, the opposite of the pattern in renewables, so modelled learning-by-searching cost declines for nuclear are not supported."
+    mechanism: "Innovation has been driven by safety requirements, adding complexity rather than cutting cost."
+    conditions: "Incremental innovation in Gen II LWRs."
+    limitations: "Patents capture incremental, not radical (Gen IV) innovation; patent stock trends with time and regulation."
+    design_features_tested: []
+    source_location: "Table 2, Model 2, p. 15; text p. 17; Conclusion p. 23"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, Model 2 cost column, p. 15 (Know 1.416***) and text p. 17"
+  - finding_id: berthelemy2015nuclear-f4
+    policy_case_id: berthelemy2015nuclear-pc1
+    research_question: "Do economies of scale exist in nuclear construction?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Larger reactors cost less per MW even after netting out their longer build times (net elasticity about -0.53), but scale-up also lengthens lead times, which matters more under merchant financing."
+    mechanism: "Fixed cost spread over more capacity versus longer construction exposure."
+    conditions: "Overnight cost basis; liberalised markets with high discount rates would weigh the lead-time penalty more."
+    limitations: "Contradicts Escobar Rangel and Leveque's French-only finding that scale-up raised cost; different cost basis and sample."
+    design_features_tested: []
+    source_location: "Table 2, Model 1, p. 15; text p. 17"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, Model 1, p. 15 (ln Cap -0.769*** cost, 0.125** lead time) and text p. 17 (net -0.527)"
+  - finding_id: berthelemy2015nuclear-f5
+    policy_case_id: berthelemy2015nuclear-pc1
+    research_question: "Does vertical integration of utility and architect-engineer reduce construction costs?"
+    pillar: institutions
+    outcome_id: unit_cost
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Reactors where the utility acted as its own architect-engineer had lower construction costs than those managed by an outside firm."
+    mechanism: "Integration reduces information asymmetry between owner and constructor."
+    conditions: "Utilities with in-house engineering capability."
+    limitations: "Utilities that chose to self-manage may have been more capable for other reasons."
+    design_features_tested: []
+    source_location: "Table 2, Model 1 (ArqUtility row), p. 15; text p. 17"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, Model 1, p. 15 (ArqUtility -0.256***, s.e. 0.093) and text p. 17"
+
+effect_estimates:
+  - estimate_id: berthelemy2015nuclear-e1
+    finding_id: berthelemy2015nuclear-f1
+    outcome_measure: "ln overnight construction cost per MW, cost equation"
+    treatment_measure: "Experience of the A-E firm with the same reactor model (ExpArqMo)"
+    estimate: -0.142
+    unit: "coefficient (direct effect in cost equation)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.038
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "128 reactors (France and US)"
+    estimation_method: "Simultaneous equations for cost and lead time; lead time instrumented with expected demand"
+    specification: "Model 1 with input prices, country FE, trend and trend squared"
+    time_horizon: "Construction starts 1966-2002"
+    baseline: ""
+    geography: WLD
+    technology: nuclear
+    transferability: "Working-paper estimate; authors combine with the lead-time channel to get about a 12.4 percent second-unit reduction."
+    source_location: "Table 2, Model 1, cost column, p. 15; calculation p. 14"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, Model 1 cost column, p. 15 (-0.142, s.e. 0.038, 128 obs.) and p. 14 calculation (-0.142+1.933*0.009)"
+  - estimate_id: berthelemy2015nuclear-e2
+    finding_id: berthelemy2015nuclear-f2
+    outcome_measure: "ln construction lead time"
+    treatment_measure: "HHI of reactor models under construction in the start year (higher = less diverse)"
+    estimate: -0.566
+    unit: "coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.160
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "128 reactors"
+    estimation_method: "Lead-time equation of the simultaneous system"
+    specification: "Model 1"
+    time_horizon: ""
+    baseline: ""
+    geography: WLD
+    technology: nuclear
+    transferability: "Working-paper estimate."
+    source_location: "Table 2, Model 1, lead-time column, p. 15"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, Model 1 lead-time column, p. 15 (HHI.Mo -0.566, s.e. 0.160)"
+  - estimate_id: berthelemy2015nuclear-e3
+    finding_id: berthelemy2015nuclear-f3
+    outcome_measure: "ln overnight construction cost per MW, cost equation with patent stock"
+    treatment_measure: "Discounted stock of nuclear priority patent applications (Know)"
+    estimate: 1.416
+    unit: "coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.522
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "128 reactors"
+    estimation_method: "Simultaneous equations"
+    specification: "Model 2 (Model 1 plus patent stock)"
+    time_horizon: ""
+    baseline: ""
+    geography: WLD
+    technology: nuclear
+    transferability: "Working-paper estimate."
+    source_location: "Table 2, Model 2, cost column, p. 15"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, Model 2 cost column, p. 15 (Know 1.416, s.e. 0.522)"
+  - estimate_id: berthelemy2015nuclear-e4
+    finding_id: berthelemy2015nuclear-f4
+    outcome_measure: "ln overnight construction cost per MW, direct effect of size"
+    treatment_measure: "ln reactor capacity"
+    estimate: -0.769
+    unit: "elasticity (direct effect; authors' net effect including lead time -0.527)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.192
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "128 reactors"
+    estimation_method: "Simultaneous equations"
+    specification: "Model 1"
+    time_horizon: ""
+    baseline: ""
+    geography: WLD
+    technology: nuclear
+    transferability: "Working-paper estimate."
+    source_location: "Table 2, Model 1, cost column, p. 15; net effect text p. 17"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, Model 1 cost column, p. 15 (-0.769, s.e. 0.192) and p. 17 (net -0.527)"

@@ -1,0 +1,253 @@
+study:
+  study_id: irwin2004airbus
+  title: "Airbus versus Boeing revisited: international competition in the aircraft market"
+  authors: ["Irwin, Douglas A.", "Pavcnik, Nina"]
+  year: 2004
+  journal_or_publisher: "Journal of International Economics 64(2), 223-245"
+  doi: "10.1016/j.jinteco.2003.08.006"
+  working_paper_id: ""
+  url: "https://doi.org/10.1016/j.jinteco.2003.08.006"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 8648 (2001)", url: "https://doi.org/10.3386/w8648", relation: earlier_working_paper}
+  summary: >-
+    Estimates a nested-logit, differentiated-products demand system for wide-body aircraft (1969-1998) and uses it to back out
+    markups and to evaluate two US-EU disputes. Its main policy test asks what happened to aircraft prices after the 1992 bilateral
+    agreement that capped launch aid and banned production subsidies. A before/after regression with product fixed effects finds
+    prices of both Airbus and Boeing aircraft rose after 1992, with no differential effect for Airbus; the authors read this as the
+    agreement raising effective marginal costs by roughly 5%. They are explicit that the before/after comparison cannot cleanly
+    identify the agreement's effect and that, lacking subsidy data, they cannot judge the welfare case for launch aid. Markups fall
+    over time as rivalry intensifies, but multi-product firms soften price competition. A simulation of A380 entry predicts it
+    cannibalises Airbus's own wide-bodies more than the Boeing 747.
+  research_designs: [structural_model, observational_regression]
+  primary_design: structural_model
+  pillars: [tools, institutions]
+  themes: [interoperability, political_economy]
+  countries: [USA, EUU]
+  technologies: [aerospace_defence]
+  study_period: "1969-1998 (agreement regressions 1985-1998)"
+  funding_conflicts: "Not reported in the article read; academic authors (Dartmouth, NBER, CEPR)."
+  full_text_availability: licensed_copy_read
+  sources_consulted:
+    - "https://api.crossref.org/works?query.bibliographic=Airbus+versus+Boeing+revisited+international+competition+aircraft+market"
+    - "Local licensed PDF (RMI Newsroom): data/evidence_base/fulltext/Airbus versus Boeing revisited - international competition in the aircraft market.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Bibliographic details verified via Crossref (journal version and NBER w8648). Licensed copy via RMI Newsroom; published JIE version read (abstract, introduction, Sections 2.3, 3.1, 4, Table 5a). Table 5a column layout was garbled by pdftotext; estimates taken from rows whose column assignment is unambiguous and cross-checked against the text."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "The agreement effect is a before/after dummy; the authors state they can never truly identify it."}
+    identification_strategy: {rating: low, note: "Single national-level break in 1992 with no control market; time-varying controls and a trend only."}
+    measurement_quality: {rating: moderate, note: "Average transaction prices from an industry publication; no data on subsidy amounts."}
+    counterfactual_credibility: {rating: low, note: "Counterfactual is the pre-1992 price path adjusted for GDP growth, oil price, concentration and trend."}
+    sample_coverage: {rating: high, note: "Covers essentially all wide- and narrow-body models sold 1969-1998."}
+    statistical_uncertainty: {rating: moderate, note: "Clustered SEs reported; the fully controlled treaty coefficient is significant only at 10%."}
+    robustness: {rating: moderate, note: "Year-by-year coefficients and dropping 1985 keep the sign; magnitude falls from about 9% to under 4% with controls."}
+    external_validity: {rating: low, note: "A global duopoly with extreme scale economies; few clean-tech markets resemble it."}
+    transparency_reproducibility: {rating: moderate, note: "Data sources documented in an appendix; code not provided."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: moderate, note: "The main empirical test of an allied bilateral subsidy-discipline deal, but prices only, not welfare or fiscal cost."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "The agreement applies to the whole market."}
+    policy_endogeneity: {level: some_concerns, note: "The deal followed a dispute and Airbus's commercial success; demand conditions in the early 1990s may coincide."}
+    reverse_causality: {level: low, note: "Prices after 1992 cannot cause the 1992 deal."}
+    omitted_variables: {level: high, note: "Early-1990s airline downturn, new model launches and exits (Lockheed, McDonnell Douglas) coincide with the break."}
+    pre_trend_violation: {level: some_concerns, note: "Fig. 2 year effects relative to 1991 are positive after 1992, but a single-break design cannot rule out trend shifts."}
+    anticipation_effects: {level: unclear, note: "Negotiations ran before 1992; not tested."}
+    treatment_heterogeneity: {level: low, note: "No differential Airbus effect detected (Treaty x Airbus insignificant)."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Exiting firms and models drop out of the price panel."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: high, note: "The 5% marginal-cost translation depends on nested-logit demand and Bertrand conduct assumptions."}
+  us_applicability: {rating: moderate, note: "Directly a US-EU allied subsidy-discipline agreement, relevant to any US-ally deal limiting clean-tech subsidy races; but aircraft duopoly economics differ from most clean-tech markets."}
+
+policy_cases:
+  - policy_case_id: irwin2004airbus-pc1
+    program: "1992 US-EC Agreement on Trade in Large Civil Aircraft (limits on launch aid, ban on production subsidies, reporting and repayment rules)"
+    legislation: []
+    instrument_ids: [sectoral_agreement, coordinated_public_finance]
+    objective: "End a transatlantic subsidy dispute by capping government support to Airbus and Boeing"
+    rationales: [none_identified]
+    rationale_evidence: "The paper evaluates the effect of the subsidy limits; it does not establish a market-failure case for or against the subsidies."
+    barriers: [foreign_trade_distortion]
+    country: WLD
+    geographic_scale: regional_bloc
+    technologies: [aerospace_defence]
+    supply_chain_nodes: [Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1992 onward"
+    policy_intensity: "Subsidy amounts not publicly available (Section 3.1)."
+    eligibility: "Large civil aircraft producers in the US and EC"
+    conditionality: "Launch aid subject to limits, per-plane repayment provisions and detailed reporting"
+    design_features: [review_mechanism, competition_discipline]
+    complementary_policies: ""
+    institutional_arrangements: "Bilateral US-EC agreement with reporting and monitoring procedures"
+  - policy_case_id: irwin2004airbus-pc2
+    program: "European government launch aid for the Airbus A380 (simulated entry)"
+    legislation: []
+    instrument_ids: [foak_project_support, coordinated_public_finance]
+    objective: "Launch a super-jumbo to compete with the Boeing 747"
+    rationales: [none_identified]
+    rationale_evidence: "Not assessed; the paper simulates market-share effects of entry only."
+    barriers: [high_upfront_capital, insufficient_scale]
+    country: EUU
+    geographic_scale: regional_bloc
+    technologies: [aerospace_defence]
+    supply_chain_nodes: [Assembly]
+    technical_maturity: demonstration
+    commercial_maturity: first_commercial
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Announced 2000; first deliveries expected 2006"
+    policy_intensity: "France, Germany and the UK expected to cover about one third of an estimated $12 billion development cost (Section 3.2)."
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: ""
+    institutional_arrangements: "Joint funding by several European governments"
+
+findings:
+  - finding_id: irwin2004airbus-f1
+    policy_case_id: irwin2004airbus-pc1
+    research_question: "What happens to prices when allies agree to limit subsidies to a strategic industry?"
+    pillar: institutions
+    outcome_id: consumer_prices
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Aircraft prices of both Airbus and Boeing were higher after the 1992 subsidy-limitation agreement; with all controls the treaty coefficient is about 3.7% and significant only at the 10% level, down from about 9% without controls."
+    mechanism: "Limits on launch aid and production subsidies, plus repayment obligations, raise the effective marginal cost of each aircraft."
+    conditions: "Global duopoly with large scale economies; prices pooled across narrow- and wide-body models, 1985-1998."
+    limitations: "Before/after design with no control market; the authors say the agreement's effect cannot truly be identified. Higher prices mean lower fiscal outlays but higher costs for airline buyers, so the assessment is mixed."
+    design_features_tested: [{feature: competition_discipline, result: "Bilateral discipline on subsidies coincided with higher prices for both firms rather than a shift in relative pricing."}]
+    source_location: "Section 3.1, pp. 236-238; Table 5a, cols. 1-4, p. 237"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: irwin2004airbus-f2
+    policy_case_id: irwin2004airbus-pc1
+    research_question: "Did the subsidy agreement shift competitive advantage between the allied rivals?"
+    pillar: institutions
+    outcome_id: competitiveness
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "The agreement had no statistically detectable differential effect on Airbus prices relative to Boeing prices, so the deal did not visibly tilt the rivalry toward either side."
+    mechanism: "Both producers' marginal costs appear to rise together under the agreement."
+    conditions: "Interaction of the treaty dummy with an Airbus indicator, 1985-1998."
+    limitations: "Low power; same identification limits as f1."
+    design_features_tested: []
+    source_location: "Section 3.1, p. 238; Table 5a, cols. 6-10, p. 237"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: irwin2004airbus-f3
+    policy_case_id: irwin2004airbus-pc1
+    research_question: "How large an implied subsidy cut is consistent with the post-agreement price rise?"
+    pillar: institutions
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: causal_structural
+    principal_result: "Simulations with the estimated demand system and multi-product Bertrand pricing show the observed 3.7-7.5% price rise corresponds to roughly a 5-10% increase in firms' marginal costs, i.e. the implied size of the subsidy withdrawal."
+    mechanism: "Pass-through of a marginal-cost shock in a differentiated-products oligopoly."
+    conditions: "1992 aircraft characteristics and marginal costs; learning effects assumed exhausted for mature models."
+    limitations: "Inference about subsidy size is model-dependent; no observed subsidy data. The authors say they cannot address the dynamic strategic case for launch aid."
+    design_features_tested: []
+    source_location: "Section 3.1, p. 239; Table 5b, p. 239; Section 4, pp. 243-244"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: irwin2004airbus-f4
+    policy_case_id: irwin2004airbus-pc2
+    research_question: "Does subsidised entry of a new product mainly take share from the foreign rival?"
+    pillar: tools
+    outcome_id: competitiveness
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "Simulated A380 entry cuts the Boeing 747's long-range wide-body share substantially, depending on discounts, but reduces demand for Airbus's own existing wide-bodies by an even larger margin, so much of the subsidised product's gain is self-cannibalisation."
+    mechanism: "Multi-product firms internalise substitution between their own models; close substitutes within a market segment."
+    conditions: "Ex ante simulation using announced A380 prices and characteristics, unobserved quality assumed."
+    limitations: "Forecast before entry; not an observed outcome."
+    design_features_tested: []
+    source_location: "Abstract; Section 3.2, pp. 239-243; Section 4, pp. 243-244"
+    strategic_choices: [catch_up]
+    relevance: low
+    verification_status: draft_extraction
+  - finding_id: irwin2004airbus-f5
+    policy_case_id: ""
+    research_question: "Did subsidised entry raise competition in a concentrated strategic market?"
+    pillar: sectors
+    outcome_id: consumer_prices
+    effect_sign: decrease
+    assessment: mechanism_only
+    causal_designation: descriptive
+    principal_result: "Estimated price-cost margins in wide-body aircraft fall from about 0.36 in the early 1970s to about 0.15 in the late 1990s, indicating intensifying rivalry over the Airbus era, while multi-product firms keep margins around 12% above single-product levels in the 1990s."
+    mechanism: "Entry of new varieties raises demand elasticities; multi-product firms soften price cuts."
+    conditions: "Static Bertrand margins at zero learning rate."
+    limitations: "Not attributed causally to Airbus subsidies; margins sensitive to learning-rate assumptions."
+    design_features_tested: []
+    source_location: "Section 2.3, pp. 231-235; Table 4, p. 234"
+    strategic_choices: [catch_up]
+    relevance: low
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: irwin2004airbus-e1
+    finding_id: irwin2004airbus-f1
+    outcome_measure: "ln aircraft price (narrow- and wide-body pooled)"
+    treatment_measure: "Treaty indicator = 1 from 1992"
+    estimate: 0.037
+    unit: "log points"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.021
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "160"
+    estimation_method: "OLS with product fixed effects, SEs clustered on products"
+    specification: "Table 5a col. 4: Herfindahl index, GDP growth, oil price and time trend controls"
+    time_horizon: "1985-1998"
+    baseline: "Pre-1992 prices"
+    geography: WLD
+    technology: aerospace_defence
+    transferability: "Global aircraft duopoly; low transferability."
+    source_location: "Table 5a, col. 4, p. 237"
+    verification_status: draft_extraction
+  - estimate_id: irwin2004airbus-e2
+    finding_id: irwin2004airbus-f1
+    outcome_measure: "ln aircraft price (narrow- and wide-body pooled)"
+    treatment_measure: "Treaty indicator = 1 from 1992"
+    estimate: 0.094
+    unit: "log points"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.015
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "160"
+    estimation_method: "OLS with product fixed effects, SEs clustered on products"
+    specification: "Table 5a col. 1: Herfindahl index control only"
+    time_horizon: "1985-1998"
+    baseline: "Pre-1992 prices"
+    geography: WLD
+    technology: aerospace_defence
+    transferability: "Shows sensitivity of the estimate to controls; compare with e1."
+    source_location: "Table 5a, col. 1, p. 237"
+    verification_status: draft_extraction

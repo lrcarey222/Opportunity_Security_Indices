@@ -1,0 +1,293 @@
+# NEIS Industrial Policy Evidence Base record (wave 3, batch AE). AI draft extraction; not source-checked.
+study:
+  study_id: allan2026us
+  title: "U.S. clean energy supply chains after the Inflation Reduction Act"
+  authors: ["Allan, Bentley", "Goldman, Jonas", "Shende, Shreyas"]
+  year: 2026
+  journal_or_publisher: "Environmental Research Letters 21, 034019"
+  doi: "10.1088/1748-9326/ae2698"
+  working_paper_id: ""
+  url: "https://doi.org/10.1088/1748-9326/ae2698"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: "Stage-by-stage accounting of the US solar and battery manufacturing project pipeline as of August 2024, built by merging the Rhodium Clean Investment Monitor, Turner's Big Green Machine, BloombergNEF data and company statements. Projects are coded as pre- or post-IRA by announcement date, and an optimistic scenario (every announced project completed on time and run at nameplate) is compared with deliberately low demand projections for 2025 and 2030. The post-IRA pipeline multiplies projected module, cell and battery capacity, but even under these best-case assumptions the US would import most solar cells, wafers, ingots and polysilicon and most battery cathode, anode and precursor material. The authors read the gap as global demand-pull for partners and argue that 2024 tariffs on Chinese and Southeast Asian cells would raise US module costs; they propose tariff-rate quotas or contracts for difference instead. The evidence is announced capacity, not observed production."
+  research_designs: [descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [sectors, tools]
+  themes: [resilience, sequencing, interoperability]
+  countries: [USA]
+  technologies: [solar, batteries]
+  study_period: "Pipeline as of 31 August 2024; projections for 2025 and 2030"
+  funding_conflicts: "No funding statement found in the article; authors are at the Net Zero Industrial Policy Lab, Johns Hopkins University. No conflicts declared."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://doi.org/10.1088/1748-9326/ae2698"
+    - "https://iopscience.iop.org/article/10.1088/1748-9326/ae2698/pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located from the wave-3 request list (NR-140); DOI resolved at IOP. Read the open-access published PDF (CC BY 4.0) in full (7 pp.). Correction to the request note: the paper measures announced pipeline capacity under a 100% completion and full-utilisation scenario, not realised production. The abstract's 2025 solar shares (61% modules, 37% cells) do not match Table 4 (80% modules, 40% cells); estimates below use the tables."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Pre/post-IRA comparison of announcements attributes all post-August-2022 announcements to the IRA with no counterfactual."}
+    identification_strategy: {rating: not_applicable, note: "Descriptive accounting; no causal identification."}
+    measurement_quality: {rating: low, note: "Announced and planned capacity assumed fully built and run at nameplate; abstract and tables disagree on some shares; methods state an August 2024 cutoff for pre/post IRA that appears to be a typo for 2022."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual pipeline without the IRA; pre-IRA pipeline used as a baseline."}
+    sample_coverage: {rating: high, note: "Merges several project trackers covering operating, under-construction and announced facilities."}
+    statistical_uncertainty: {rating: not_applicable, note: "Point projections; no uncertainty ranges."}
+    robustness: {rating: low, note: "Single optimistic supply scenario and single low demand scenario."}
+    external_validity: {rating: moderate, note: "US solar and batteries at the IRA's high-water mark; superseded by OBBBA changes."}
+    transparency_reproducibility: {rating: moderate, note: "Supplementary data files published; underlying trackers partly proprietary (BNEF)."}
+    conflicts_of_interest: {rating: high, note: "No concern identified; academic policy lab with stated policy preferences (contracts for difference)."}
+    neis_relevance: {rating: high, note: "Stage-level onshoring gaps and demand-pull for partners bear directly on secure/partner choices."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Announced projects over-represent firms seeking publicity; cancellations after August 2024 excluded."}
+    policy_endogeneity: {level: some_concerns, note: "Announcements respond to tariffs, IIJA grants and EV demand as well as the IRA."}
+    reverse_causality: {level: not_applicable, note: "Descriptive."}
+    omitted_variables: {level: high, note: "Pre/post comparison attributes all change to the IRA."}
+    pre_trend_violation: {level: unclear, note: "Pipeline growth before August 2022 not examined."}
+    anticipation_effects: {level: unclear, note: "Not addressed."}
+    treatment_heterogeneity: {level: some_concerns, note: "Stage-level differences are the point of the paper; firm-level not shown."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: high, note: "Optimistic scenario assumes no project attrition, delays or under-utilisation."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: some_concerns, note: "Demand indexed to projected module and cell output; stoichiometric precursor assumptions."}
+  us_applicability: {rating: high, note: "US policy at the end of the Biden administration; OBBBA and FEOC rules change the outlook."}
+
+policy_cases:
+  - policy_case_id: allan2026us-pc1
+    program: "IRA manufacturing and demand incentives for the solar and battery supply chains"
+    legislation: ["IRA 45X", "IRA 30D", "IRA 48C", "CHIPS Act 48D", "IIJA battery manufacturing grants"]
+    instrument_ids: [production_tax_credit, consumer_subsidy, investment_tax_credit, local_content_requirement]
+    objective: "Onshore an end-to-end solar and battery supply chain and make it resilient to geopolitical shocks."
+    rationales: [supply_chain_resilience, environmental_externalities]
+    rationale_evidence: "Assumed from stated IRA goals; the paper measures progress against them rather than testing the rationale."
+    barriers: [concentrated_upstream_supply, operating_cost_disadvantage, weak_supplier_ecosystem]
+    country: USA
+    geographic_scale: national
+    technologies: [solar, batteries]
+    supply_chain_nodes: [Refining, Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Technologies mature globally (China-led); US had no ingot or wafer production before the IRA."
+    implementation_period: "August 2022 - August 2024 (pipeline snapshot)"
+    policy_intensity: "45X: modules $0.07/W, cells $0.04/W, wafers $12/m2, polysilicon $3/kg, battery cells $35/kWh, modules $10/kWh, active materials and critical minerals 10% of production cost."
+    eligibility: "Domestic production of listed components; 30D sourcing requirements for battery components (North America) and critical minerals (FTA partners)."
+    conditionality: "30D half-credit tied to rising component and mineral sourcing shares."
+    design_features: [domestic_content, trusted_partner_eligibility, generosity]
+    complementary_policies: "IIJA battery grants; Section 301 tariffs (pc2); DOE loans not separated."
+    institutional_arrangements: "Treasury guidance; FEOC rules later added by OBBBA."
+  - policy_case_id: allan2026us-pc2
+    program: "May 2024 Section 301 tariff increases on Chinese solar cells and panels (with AD/CVD on Southeast Asian supply) to protect US manufacturing"
+    legislation: ["Trade Act of 1974 Section 301"]
+    instrument_ids: [tariff, antidumping_cvd]
+    objective: "Defend nascent US solar manufacturing from low-priced imports."
+    rationales: [supply_chain_resilience]
+    rationale_evidence: "Not tested; the paper argues the tariff is misaligned with the import needs its own data show."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [solar]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US upstream (cells, wafers, ingots) far behind Chinese and Southeast Asian supply."
+    implementation_period: "2024-"
+    policy_intensity: "50 per cent tariffs on Chinese and Southeast Asian panels and cells as described by the authors."
+    eligibility: ""
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: "Coexists with 45X production credits."
+    institutional_arrangements: "USTR; tariff-rate quota and CfD alternatives proposed."
+
+findings:
+  - finding_id: allan2026us-f1
+    policy_case_id: allan2026us-pc1
+    research_question: "How much did the announced US solar and battery manufacturing pipeline grow after the IRA?"
+    pillar: sectors
+    outcome_id: announced_investment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "Projects announced after the IRA raised projected 2030 US capacity from 19 to 87 GW of modules, 9 to 31 GW of cells and 5 to 15 GW of wafers, and from 571 to 1,057 GWh of battery cells, with large increases in cathode, anode and precursor pipelines."
+    mechanism: "45X production credits and demand-side credits improve project economics at each stage."
+    conditions: "Pipeline snapshot August 2024, before OBBBA; all announced projects counted."
+    limitations: "Announcements, not production; no counterfactual, so the pre/post change is not an IRA effect; later cancellations ignored."
+    design_features_tested: []
+    source_location: "Section 3.1, p. 3; Table 3, p. 4; Section 3.2 and Table 6, pp. 4-5"
+    strategic_choices: [catch_up, secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: allan2026us-f2
+    policy_case_id: allan2026us-pc1
+    research_question: "Would the IRA pipeline have onshored upstream supply-chain stages?"
+    pillar: sectors
+    outcome_id: dependency_reduction
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Even assuming every announced project is built on time and run at full capacity, 2030 US supply would meet only 44 per cent of cell, 21 per cent of wafer, 18 per cent of ingot and 31 per cent of polysilicon needs for US-made modules, and 48 per cent of cathode, 28 per cent of anode and 26 per cent of precursor needs for US battery cells."
+    mechanism: "Upstream chemical processing and wafer stages are complex and capital-intensive; a structural hole between polysilicon and ingot/wafer capacity."
+    conditions: "Optimistic supply, conservative demand; before OBBBA and FEOC rules."
+    limitations: "Projection; realised capacity likely lower, which would widen the gap."
+    design_features_tested: []
+    source_location: "Tables 5 and 8, pp. 4-5; Section 4, p. 5"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: allan2026us-f3
+    policy_case_id: allan2026us-pc1
+    research_question: "Which supply-chain stages onshore first?"
+    pillar: sectors
+    outcome_id: production_capacity
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Downstream stages onshore fastest: announced US battery cell capacity for 2025 (848 GWh) is several times projected 2025 demand (193 GWh) and module capacity covers 2030 demand, while upstream stages lag far behind."
+    mechanism: "Assembly is quicker to build and closer to customers; upstream needs longer lead times and chemical know-how."
+    conditions: "Announced capacity at nameplate."
+    limitations: "The cell overshoot implies either large cancellations or low utilisation; the paper treats it as 100 per cent self-sufficiency rather than overcapacity risk (extractor's reading)."
+    design_features_tested: []
+    source_location: "Tables 4 and 7, pp. 4-5; Section 4, p. 5"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: allan2026us-f4
+    policy_case_id: allan2026us-pc1
+    research_question: "Did US onshoring crowd out partner production?"
+    pillar: sectors
+    outcome_id: trade_creation
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "The gap between US downstream capacity and upstream supply implies import demand from partners: about $9.3bn (2025) and $17bn (2030) of foreign solar capex, and about 60 battery-material facilities ($35.7bn capex) in 2030; partners would supply about 65 per cent of midstream material."
+    mechanism: "Downstream onshoring pulls upstream demand that domestic capacity cannot meet."
+    conditions: "Optimistic US supply; partners able and eligible to supply."
+    limitations: "Implied demand, not observed trade; FEOC and tariff rules could redirect sourcing; much of the gap may be filled from China rather than partners."
+    design_features_tested: []
+    source_location: "Section 3.1, p. 4; Section 3.2, p. 4; Section 5, pp. 5-6"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: allan2026us-f5
+    policy_case_id: allan2026us-pc2
+    research_question: "Were 2024 solar tariffs coordinated with domestic capacity?"
+    pillar: tools
+    outcome_id: input_prices
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Because US module plants must import most cells, wafers and ingots, the authors argue the 2024 tariffs on Chinese and Southeast Asian cells would likely raise costs for US module makers without adding upstream production, and propose tariff-rate quotas or contracts for difference sized to the measured gaps."
+    mechanism: "Tariffs tax the imported inputs of protected downstream producers."
+    conditions: "Upstream gaps as projected."
+    limitations: "Argument from descriptive gaps; price effects not estimated."
+    design_features_tested: [{feature: targeting_precision, result: "Broad tariffs on inputs the US cannot yet make are poorly targeted; quotas indexed to gaps proposed."}]
+    source_location: "Section 3.1, p. 4; Section 4, p. 5; Section 5, p. 6"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: allan2026us-e1
+    finding_id: allan2026us-f1
+    outcome_measure: "Projected 2030 US solar module capacity, post-IRA pipeline"
+    treatment_measure: "Pipeline after vs before IRA (pre-IRA 19 GW)"
+    estimate: 87
+    unit: "GW per year"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "All announced, under-construction and operating projects"
+    estimation_method: "Merged project trackers; 100% completion assumed"
+    specification: "Table 3, Modules column"
+    time_horizon: "2030"
+    baseline: "19 GW pre-IRA pipeline"
+    geography: USA
+    technology: solar
+    transferability: "Announced capacity."
+    source_location: "Table 3, p. 4"
+    verification_status: draft_extraction
+  - estimate_id: allan2026us-e2
+    finding_id: allan2026us-f2
+    outcome_measure: "US supply share of 2030 solar cell needs"
+    treatment_measure: "Optimistic post-IRA pipeline"
+    estimate: 44
+    unit: "per cent of demand from US module plants"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Cells: 31 GW supply vs 72 GW demand"
+    estimation_method: "Projected supply over projected demand"
+    specification: "Table 5, Cells row"
+    time_horizon: "2030"
+    baseline: ""
+    geography: USA
+    technology: solar
+    transferability: "Upper bound on realised share."
+    source_location: "Table 5, p. 4"
+    verification_status: draft_extraction
+  - estimate_id: allan2026us-e3
+    finding_id: allan2026us-f2
+    outcome_measure: "US supply share of 2030 cathode active material needs"
+    treatment_measure: "Optimistic post-IRA pipeline"
+    estimate: 48
+    unit: "per cent of demand from US cell plants"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "CAM: 860,579 t supply vs 1,788,163 t demand"
+    estimation_method: "Projected supply over projected demand"
+    specification: "Table 8, CAM row"
+    time_horizon: "2030"
+    baseline: ""
+    geography: USA
+    technology: batteries
+    transferability: "Upper bound on realised share."
+    source_location: "Table 8, p. 5"
+    verification_status: draft_extraction
+  - estimate_id: allan2026us-e4
+    finding_id: allan2026us-f3
+    outcome_measure: "Announced US battery cell capacity available in 2025"
+    treatment_measure: "Post-IRA pipeline"
+    estimate: 848
+    unit: "GWh"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Merged project trackers; 100% completion assumed"
+    specification: "Table 7, Cells row"
+    time_horizon: "2025"
+    baseline: "Projected 2025 demand 193 GWh"
+    geography: USA
+    technology: batteries
+    transferability: "Nameplate; far above demand."
+    source_location: "Table 7, p. 5"
+    verification_status: draft_extraction

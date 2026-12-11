@@ -1,0 +1,211 @@
+study:
+  study_id: cong2019credit
+  title: "Credit Allocation Under Economic Stimulus: Evidence from China"
+  authors: ["Cong, Lin William", "Gao, Haoyu", "Ponticelli, Jacopo", "Yang, Xiaoguang"]
+  year: 2019
+  journal_or_publisher: "The Review of Financial Studies 32(9): 3412-3460"
+  doi: "10.1093/rfs/hhz008"
+  working_paper_id: "SSRN 2862101"
+  url: "https://www.kellogg.northwestern.edu/faculty/ponticelli/files/Ponticelli_06_CreditAllocationChina_RFS.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "SSRN working paper 2862101", url: "https://doi.org/10.2139/ssrn.2862101", relation: earlier_working_paper}
+  summary: >-
+    Uses confidential China Banking Regulatory Commission loan-level data from the 19 largest banks matched to the
+    Annual Industrial Survey to study who received credit during China's 2009-2010 stimulus, which cut reserve
+    requirements and benchmark rates to push bank lending. Firm exposure to the credit-supply shock is the lending
+    growth of a firm's pre-existing banks elsewhere (a Chodorow-Reich style shift-share), validated with firm-by-year
+    fixed effects. More credit raised firm borrowing, investment and employment. But the new credit went
+    disproportionately to state-owned firms and to firms with lower initial average product of capital, reversing the
+    pre-2008 shift of credit toward more productive private firms. About 70 percent of the added misallocation came
+    from the SOE versus private split. The tilt did not reverse straight after the stimulus. The authors point to
+    implicit government guarantees of state-connected firms, supported by converging non-performing-loan rates and a
+    model.
+  research_designs: [instrumental_variables, observational_regression, structural_model]
+  primary_design: instrumental_variables
+  pillars: [tools, institutions]
+  themes: [political_economy]
+  countries: [CHN]
+  technologies: [manufacturing_general]
+  study_period: "Loan data 2006-2013; stimulus 2009-2010; firm data from 1998"
+  funding_conflicts: "Fama-Miller Center, IGM, Polsky Center and Cohen and Keenoy fund (University of Chicago); National Science Foundation of China grants 71532013 and 71702207. No conflicts stated."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.kellogg.northwestern.edu/faculty/ponticelli/files/Ponticelli_06_CreditAllocationChina_RFS.pdf", "https://api.openalex.org/works/doi:10.1093/rfs/hhz008"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex and web search; SSRN delivery returned a bot page. Read the published RFS version posted on the third author's Kellogg faculty page: abstract, introduction pp. 3413-3417, Table 4 p. 3434, Section 4.1-4.2.1 pp. 3434-3437, Table 5 p. 3436, Table 7 pp. 3442-3443, conclusions p. 3448. Table layouts in the text conversion were misaligned; estimates recorded only where the text confirms them."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Shift-share credit-supply exposure with city, industry and year FE; Khwaja-Mian check; heterogeneity coefficients are interactions, not separately identified shocks."}
+    identification_strategy: {rating: moderate, note: "Relies on persistent bank relationships and on bank-level lending growth (outside the firm's city and sector) being unrelated to firm demand."}
+    measurement_quality: {rating: high, note: "Supervisory loan-level data covering about 80 percent of bank lending to firms, matched to firm surveys."}
+    counterfactual_credibility: {rating: moderate, note: "Comparison is firms less exposed to the supply shock; there is no no-stimulus counterfactual for aggregate allocation."}
+    sample_coverage: {rating: moderate, note: "Matched manufacturing firms only (about 11,000 firm-years in stimulus years); construction and utilities excluded."}
+    statistical_uncertainty: {rating: high, note: "City-clustered SEs, 330 clusters."}
+    robustness: {rating: moderate, note: "Robust to excluding firms linked to construction and utilities; pre/post stimulus comparison."}
+    external_validity: {rating: moderate, note: "State-bank-led credit push in China; mechanism generalises to state-directed credit with implicit guarantees."}
+    transparency_reproducibility: {rating: low, note: "Confidential CBRC data."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Direct evidence on misallocation from state-directed credit in the main competitor economy."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Firm-bank matching is not random, though relationships predate the stimulus."}
+    policy_endogeneity: {level: some_concerns, note: "Banks that expanded most may have done so because their client base had more SOEs."}
+    reverse_causality: {level: low, note: "Exposure built from pre-existing lenders' aggregate lending elsewhere."}
+    omitted_variables: {level: some_concerns, note: "Local government favouritism could drive both bank lending and firm outcomes."}
+    pre_trend_violation: {level: some_concerns, note: "Pre-stimulus allocation patterns used as a comparison; no formal pre-trend test of the interactions read."}
+    anticipation_effects: {level: low, note: "Stimulus announced late 2008."}
+    treatment_heterogeneity: {level: some_concerns, note: "The study is about heterogeneity; SOE effect independent of productivity."}
+    spillovers_to_controls: {level: some_concerns, note: "Credit flowing to SOEs may crowd out less exposed private firms."}
+    survivorship_bias: {level: some_concerns, note: "Survey covers firms above a size threshold."}
+    publication_bias: {level: low, note: "Prominent adverse result."}
+    model_dependence: {level: some_concerns, note: "Mechanism (implicit guarantees) rests on indirect NPL evidence and a calibrated model."}
+  us_applicability: {rating: low, note: "Credibility is reasonable but the setting is state-owned banks lending to SOEs; for the US it mainly informs competitor analysis and the risk of politically directed public credit."}
+
+policy_cases:
+  - policy_case_id: cong2019credit-pc1
+    program: "China 2009-2010 credit expansion under the economic stimulus plan (lower reserve requirements and benchmark lending rates; bank lending push)"
+    legislation: []
+    instrument_ids: [concessional_loan, horizontal_policy_reference]
+    objective: "Sustain growth and employment through the global financial crisis by expanding bank credit to the real economy."
+    rationales: [none_identified]
+    rationale_evidence: "Macroeconomic stabilisation, not a market-failure rationale; the study evaluates allocation, not the rationale."
+    barriers: [limited_access_to_finance, demand_uncertainty]
+    country: CHN
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2009-2010"
+    policy_intensity: "New bank loans roughly doubled relative to 2008 (Figure 1); accompanying fiscal plan of 4 trillion RMB, 12.6 percent of 2008 GDP (p. 3413)."
+    eligibility: "No firm-level eligibility; allocation left to (largely state-owned) banks."
+    conditionality: "None documented."
+    design_features: [targeting_precision, competition_discipline]
+    complementary_policies: "Fiscal stimulus financed through local government financing vehicles."
+    institutional_arrangements: "State-owned and state-influenced banks; implicit government guarantees for state-connected borrowers."
+
+findings:
+  - finding_id: cong2019credit-f1
+    policy_case_id: cong2019credit-pc1
+    research_question: "Did the stimulus credit supply raise firm borrowing, investment and employment?"
+    pillar: tools
+    outcome_id: capital_expenditure
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Firms more exposed to the credit-supply increase borrowed more (roughly one-for-one with the supply shock), invested more relative to assets and grew employment faster in 2009-2010."
+    mechanism: "Bank-lending channel through persistent bank-firm relationships."
+    conditions: "Matched manufacturing firms during the stimulus years."
+    limitations: "Partial-equilibrium cross-firm comparison; does not measure aggregate effects or crowding out."
+    design_features_tested: []
+    source_location: "Table 4, cols. 2, 4, 6, p. 3434; text p. 3434"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: cong2019credit-f2
+    policy_case_id: cong2019credit-pc1
+    research_question: "Does state-directed credit expansion flow to productive firms or to state-connected firms?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "The borrowing response to the credit-supply shock was larger for state-owned firms (about 39 percent larger than for fully private firms, independent of productivity) and for firms with lower initial average product of capital, including among private firms."
+    mechanism: "Implicit government guarantees make state-connected and local-government-favoured borrowers safer for banks in a downturn."
+    conditions: "Stimulus years 2009-2010; holds controlling for initial productivity."
+    limitations: "Introduction gives 38 percent and text 39 percent for the SOE gap; heterogeneity relies on interaction terms."
+    design_features_tested: [{feature: targeting_precision, result: "Untargeted volume push through state banks allocated credit by state connection rather than productivity."}]
+    source_location: "Table 5, cols. 2-5, p. 3436; text pp. 3435-3437; introduction p. 3415"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: cong2019credit-f3
+    policy_case_id: cong2019credit-pc1
+    research_question: "Did the stimulus reverse China's pre-2008 reallocation of capital toward productive private firms, and persistently?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Before 2008 credit-supply increases went more to high-productivity firms; during the stimulus this reversed. About 70 percent of the added misallocation came from credit shifting from private firms to SOEs and 30 percent from less productive private firms; the tilt toward SOEs did not reverse immediately after 2010."
+    mechanism: "Between-ownership and within-private reallocation toward low-productivity borrowers."
+    conditions: "Pre-stimulus 2006-2008, stimulus 2009-2010, post 2011-2013."
+    limitations: "Misallocation decomposition depends on average product of capital as a proxy for marginal product."
+    design_features_tested: []
+    source_location: "Introduction pp. 3415-3416; Section 4.2, pp. 3435-3437; conclusions p. 3448"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: cong2019credit-f4
+    policy_case_id: cong2019credit-pc1
+    research_question: "Is the preference for state-connected borrowers explained by state ownership of banks or by implicit guarantees?"
+    pillar: institutions
+    outcome_id: public_financial_exposure
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: associational
+    principal_result: "Bank state ownership does not correlate with bank credit growth during the stimulus. Loans to SOEs and low-productivity private firms had higher non-performing rates before the stimulus, but the gap closed during it, consistent with implicit government support preventing distress of state-connected firms."
+    mechanism: "Implicit bailout guarantees shift lender risk toward the state and favour connected borrowers in recessions."
+    conditions: "Indirect test; the authors say they cannot test the mechanism directly."
+    limitations: "Associational evidence plus a calibrated model."
+    design_features_tested: []
+    source_location: "Introduction pp. 3416-3417; Table 7, pp. 3442-3443"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: cong2019credit-e1
+    finding_id: cong2019credit-f1
+    outcome_measure: "Yearly change in log employment"
+    treatment_measure: "Firm exposure to bank credit-supply change (log change in lending by pre-existing lenders)"
+    estimate: 0.297
+    unit: "elasticity"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.100
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "11,068 firm-years"
+    estimation_method: "OLS with shift-share credit-supply exposure; city-clustered SEs"
+    specification: "Table 4, column 6 (year, industry, city FE and firm characteristics)"
+    time_horizon: "Stimulus years 2009-2010"
+    baseline: ""
+    geography: CHN
+    technology: manufacturing_general
+    transferability: "Bank-lending channel in a state-bank system."
+    source_location: "Table 4, col. 6, p. 3434"
+    verification_status: draft_extraction
+  - estimate_id: cong2019credit-e2
+    finding_id: cong2019credit-f2
+    outcome_measure: "Yearly change in log bank loans"
+    treatment_measure: "Credit-supply exposure interacted with initial state ownership share"
+    estimate: 0.376
+    unit: "interaction coefficient (log points per unit exposure x state share)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.119
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "11,068 firm-years"
+    estimation_method: "OLS with shift-share credit-supply exposure; city-clustered SEs"
+    specification: "Table 5, column 5, controlling for initial log APK"
+    time_horizon: "Stimulus years 2009-2010"
+    baseline: "Authors translate to 15.7 vs 11.3 percent borrowing increase for fully state-owned vs fully private firms per one-SD supply shock (p. 3437)"
+    geography: CHN
+    technology: manufacturing_general
+    transferability: "State-bank-dominated credit system."
+    source_location: "Table 5, col. 5, p. 3436; text p. 3437"
+    verification_status: draft_extraction

@@ -1,0 +1,262 @@
+study:
+  study_id: mancheri2019effect
+  title: "Effect of Chinese policies on rare earth supply chain resilience"
+  authors: ["Mancheri, Nabeel A.", "Sprecher, Benjamin", "Bailey, Gwendolyn", "Ge, Jianping", "Tukker, Arnold"]
+  year: 2019
+  journal_or_publisher: "Resources, Conservation and Recycling 142: 101-112"
+  doi: "10.1016/j.resconrec.2018.11.017"
+  working_paper_id: ""
+  url: "https://scholarlypublications.universiteitleiden.nl/download/1887/85153/1?col=81522199420002711"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Publisher open-access version (ScienceDirect, CC BY-NC-ND), available online November 2018", url: "https://www.sciencedirect.com/science/article/pii/S092134491830435X", relation: published_version}
+  summary: >-
+    A qualitative resilience-framework review of Chinese rare earth policies after the 2010-11 crisis, drawing on
+    literature, stakeholder interviews and UN Comtrade series rather than a causal design. It tracks export quotas and
+    taxes, the WTO case brought by the US, EU and Japan, Chinese standard-setting, imports and overseas mine investment,
+    industry consolidation, environmental enforcement and state stockpiling, scoring each by its direction of effect on
+    global supply, prices and resilience. Export restrictions raised world prices and spurred non-Chinese projects, but
+    none became a durable alternative once restrictions were relaxed and prices fell; meanwhile smuggling grew sharply,
+    with partner-reported imports from China far above China's reported exports in 2011. The authors judge that
+    international rules strengthened resilience while national Chinese measures weakened it, and stress that their
+    scoring is not quantitative.
+  research_designs: [institutional_case_study, qualitative, descriptive_statistics]
+  primary_design: institutional_case_study
+  pillars: [sectors, tools]
+  themes: [resilience, interoperability]
+  countries: [CHN, USA, JPN, EUU, AUS]
+  technologies: [rare_earths, critical_minerals]
+  study_period: "2008-2018"
+  funding_conflicts: "Not reported in the sections read."
+  full_text_availability: open_access
+  sources_consulted: ["https://scholarlypublications.universiteitleiden.nl/download/1887/85153/1?col=81522199420002711", "https://api.openalex.org/works/doi:10.1016/j.resconrec.2018.11.017"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex (hybrid OA). Read the publisher's version from the Leiden repository: abstract, introduction, Section 2 methods, Section 3 results, Table 6 and Section 4 discussion. Journal volume year is 2019 (online 2018), so the id uses 2019."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Directional judgements from narrative and price/trade series; other drivers of prices acknowledged but not separated."}
+    identification_strategy: {rating: very_low, note: "No identification strategy; qualitative resilience framework."}
+    measurement_quality: {rating: moderate, note: "Comtrade mirror data reveal unreported exports; prices from trade press."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual for what prices or supply would have been without each policy."}
+    sample_coverage: {rating: moderate, note: "Covers the main Chinese REE policies 2010-2018 but one commodity group."}
+    statistical_uncertainty: {rating: not_applicable, note: "No estimation."}
+    robustness: {rating: low, note: "Authors note Table 6 is not based on any quantitative assessment."}
+    external_validity: {rating: moderate, note: "Rare earth market structure (illegal supply, Chinese dominance of separation) is specific but relevant to other critical minerals."}
+    transparency_reproducibility: {rating: low, note: "Interview evidence unattributed; scoring rules not documented."}
+    conflicts_of_interest: {rating: unclear, note: "Funding not identified in the sections read."}
+    neis_relevance: {rating: high, note: "Bears on the durability of export-restriction leverage and the role of coordinated international responses."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Policies chosen by the authors for their disruptive tendencies."}
+    policy_endogeneity: {level: high, note: "Chinese policy shifts responded to prices, WTO rulings and illegal mining, the same outcomes discussed."}
+    reverse_causality: {level: some_concerns, note: "Price declines and policy relaxation co-evolved."}
+    omitted_variables: {level: high, note: "Demand shifts, substitution and inventory cycles are not separated from policy effects."}
+    pre_trend_violation: {level: not_applicable, note: "No difference-in-differences."}
+    anticipation_effects: {level: some_concerns, note: "Hoarding and emergency stockpiling by buyers in 2010-11 discussed qualitatively."}
+    treatment_heterogeneity: {level: some_concerns, note: "Light and heavy rare earths responded differently."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Discussion focuses on projects that reached operation (e.g. Mount Weld)."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: some_concerns, note: "Conclusions follow from the authors' resilience framework and causal-loop diagram."}
+  us_applicability: {rating: moderate, note: "US is a target of the export restrictions and a WTO complainant; informs how far coordinated legal action and non-Chinese supply can blunt export controls."}
+
+policy_cases:
+  - policy_case_id: mancheri2019effect-pc1
+    program: "China rare earth export quotas, export taxes and licensing (quotas cut about half from 2008 until abolished in 2015; export taxes up to 27% removed May 2015)"
+    legislation: []
+    instrument_ids: [export_control]
+    objective: "Secure supply for domestic downstream industry, raise value added, influence prices and, as stated, conserve resources and the environment."
+    rationales: [environmental_externalities]
+    rationale_evidence: "China's stated conservation rationale; the WTO ruled against it because domestic extraction continued. The study does not establish a market failure."
+    barriers: []
+    country: CHN
+    geographic_scale: national
+    technologies: [rare_earths]
+    supply_chain_nodes: [Extraction, Refining]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "China leads globally in extraction and separation; non-Chinese separation capacity is thin."
+    implementation_period: "2008-2015"
+    policy_intensity: "Export quota about 30,000 t a year 2010-2014 against production quotas of 89,000-105,000 t (Table 4)"
+    eligibility: "Quotas allotted to companies by MOFCOM"
+    conditionality: ""
+    design_features: []
+    complementary_policies: "Production quotas, resource tax reform, consolidation, stockpiling."
+    institutional_arrangements: "MOFCOM quota allocation; later licensing system after the WTO ruling."
+  - policy_case_id: mancheri2019effect-pc2
+    program: "WTO dispute brought jointly by the US, EU and Japan (2012) against China's rare earth export restrictions; ruling August 2014"
+    legislation: []
+    instrument_ids: [reciprocal_market_access]
+    objective: "Remove Chinese export quotas and taxes on rare earths, tungsten and molybdenum."
+    rationales: [coercion_exposure, supply_chain_resilience]
+    rationale_evidence: "Asserted by complainants; the study describes rather than tests it."
+    barriers: [foreign_trade_distortion, concentrated_upstream_supply]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [rare_earths]
+    supply_chain_nodes: [Extraction, Refining]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2012-2015"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: ""
+    institutional_arrangements: "WTO dispute settlement; coordinated filing by three complainants with other members as third parties."
+  - policy_case_id: mancheri2019effect-pc3
+    program: "China state and commercial stockpiling and consolidation of rare earth producers into six state-owned groups"
+    legislation: []
+    instrument_ids: [strategic_stockpile, sectoral_policy_package]
+    objective: "Control supply and prices, curb illegal mining, support industrial upgrading."
+    rationales: [none_identified]
+    rationale_evidence: "Stated objectives only; no market failure established."
+    barriers: []
+    country: CHN
+    geographic_scale: national
+    technologies: [rare_earths]
+    supply_chain_nodes: [Extraction, Refining]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2012-2018"
+    policy_intensity: "Over 90% of production quotas allocated to six groups; 22 of 23 mines and 54 of 59 separation plants integrated by June 2016"
+    eligibility: ""
+    conditionality: ""
+    design_features: [market_concentration]
+    complementary_policies: "Environmental enforcement, production quotas, resource tax."
+    institutional_arrangements: "MIIT planning; state-owned conglomerates."
+
+findings:
+  - finding_id: mancheri2019effect-f1
+    policy_case_id: mancheri2019effect-pc1
+    research_question: "Do producer export restrictions create durable leverage, or do they induce lasting alternative supply?"
+    pillar: tools
+    outcome_id: qualified_alternative_capacity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "The 2010-11 price spike from export curbs spurred mine openings or restarts in the US, Australia and Canada, but none became an alternative to Chinese supply; after China relaxed restrictions and illegal supply flooded in, low prices made new non-Chinese projects financially unviable."
+    mechanism: "Restriction raises prices and invites entry; relaxation and smuggling then collapse prices, stranding the entrants and restoring concentration."
+    conditions: "Market where the restricting producer can reverse policy quickly and has large low-cost and informal supply."
+    limitations: "Narrative; no counterfactual for prices or entry; other drivers of the price fall acknowledged."
+    design_features_tested: []
+    source_location: "Section 3.1.1, p. 105"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.1.1, p. 105 (price spike prompted US/Australia/Canada mines; none an alternative; low prices make new ROW projects unviable)"
+  - finding_id: mancheri2019effect-f2
+    policy_case_id: mancheri2019effect-pc1
+    research_question: "How leaky are producer export restrictions on critical minerals?"
+    pillar: tools
+    outcome_id: exports
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Export restrictions coincided with a surge in illegal mining and smuggling: trade partners reported importing far more rare earths from China in 2011 than China reported exporting, and illegal output reached up to 40 percent of world production; the gap narrowed as restrictions were relaxed."
+    mechanism: "Restrictions create a price wedge that rewards unrecorded exports, undermining the restriction and, the authors argue, cushioning importers."
+    conditions: "Fragmented, weakly regulated mining in southern China."
+    limitations: "Mirror-data gap can include misclassification; the 40 percent figure is cited from trade statistics rather than independently estimated."
+    design_features_tested: []
+    source_location: "Section 3.3.1 and Fig. 6, p. 108"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.3.1 and Fig. 6, p. 108 (illegal output up to 40 percent of world production; 2011 mirror gap; smaller gap after relaxation). Authors themselves word it more strongly ('clearly lead to'); descriptive designation is appropriate."
+  - finding_id: mancheri2019effect-f3
+    policy_case_id: mancheri2019effect-pc2
+    research_question: "Can coordinated international legal action counter a producer's export restrictions?"
+    pillar: institutions
+    outcome_id: input_prices
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: qualitative_mechanism
+    principal_result: "After the 2014 WTO ruling, China abolished export quotas (January 2015) and export taxes (May 2015); prices fell sharply and Chinese export volumes rose, which the authors read as international rules strengthening resilience, though with a long lag. China replaced quotas with a stricter licensing system."
+    mechanism: "Joint complaint by major importers raised the legal cost of formal export quotas and taxes."
+    conditions: "Formal, WTO-justiciable measures; does not reach licensing, consolidation or informal controls."
+    limitations: "Authors note other factors also lowered prices; the dispute took about three years; no counterfactual."
+    design_features_tested: []
+    source_location: "Section 3.1.2-3.1.3 and Fig. 4, p. 106"
+    strategic_choices: [partner, secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Sections 3.1.2-3.1.3, p. 106 (quotas abolished Jan 2015, taxes removed May 2015, export quantities rose, WTO strengthened resilience 'albeit with a significant time-lag'; stricter licensing). The licensing substitution is split out as finding f5."
+  - finding_id: mancheri2019effect-f4
+    policy_case_id: mancheri2019effect-pc3
+    research_question: "Do producer-side stockpiling and consolidation tighten supply to importers?"
+    pillar: tools
+    outcome_id: collective_resilience
+    effect_sign: decrease
+    assessment: mechanism_only
+    causal_designation: qualitative_mechanism
+    principal_result: "The authors judge that stockpiling, consolidation into six state groups, environmental enforcement and production quotas will tighten supply and keep heavy rare earth prices high and uncertain, deterring diversification investment; they rate national Chinese policies as weakening and international rules as strengthening global resilience."
+    mechanism: "Concentrated state control of quotas and inventories raises price uncertainty, a deterrent to non-Chinese investment."
+    conditions: "Applies while Chinese firms control most separation capacity."
+    limitations: "Authors state Table 6 is not based on any quantitative assessment and has no scale."
+    design_features_tested: []
+    source_location: "Section 3.3, pp. 108-109; Table 6, p. 110; Section 4, pp. 110-111"
+    strategic_choices: [secure, partner]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: mancheri2019effect-f5
+    policy_case_id: mancheri2019effect-pc2
+    research_question: "Can coordinated international legal action counter a producer's export restrictions?"
+    pillar: institutions
+    outcome_id: collective_resilience
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "The WTO win removed formal quotas and taxes but not China's control over exports: in January 2015 China replaced the quota system with a more stringent licensing system for exporters, and exporters, including foreign firms, faced stricter supervision. The ruling also took years to bite."
+    mechanism: "A producer can substitute a harder-to-challenge administrative control (licensing, supervision) for a formal quota once the formal measure is ruled out."
+    conditions: "Applies where the restricting state retains administrative discretion over exporters."
+    limitations: "Narrative; the authors do not measure how restrictive the licensing system was in practice."
+    design_features_tested: []
+    source_location: "Sections 3.1.2-3.1.3, p. 106"
+    strategic_choices: [partner, secure]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: added as a separate finding so the favourable WTO headline (f3) does not hide the substitution into stricter licensing (p. 106)."
+
+effect_estimates:
+  - estimate_id: mancheri2019effect-e1
+    finding_id: mancheri2019effect-f2
+    outcome_measure: "Rare earth imports from China reported by trade partners, 2011"
+    treatment_measure: "Chinese export quota regime"
+    estimate: 37615
+    unit: "tonnes"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "UN Comtrade mirror statistics"
+    specification: ""
+    time_horizon: "2011"
+    baseline: "China-reported rare earth exports in 2011: 16,860 tonnes"
+    geography: CHN
+    technology: rare_earths
+    transferability: "Gap is an upper bound on smuggling; may include misclassification."
+    source_location: "Section 3.3.1, p. 108"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.3.1, p. 108 (2011: China-reported exports 16,860 t; partner-reported imports 37,615 t)"

@@ -1,0 +1,127 @@
+study:
+  study_id: shi2026financing
+  title: "Financing the Energy Transition: Private Credit and Syndicated Lending after the Inflation Reduction Act"
+  authors: ["Shi, Mengjie", "Xiong, Yuni"]
+  year: 2026
+  journal_or_publisher: "SSRN working paper"
+  doi: "10.2139/ssrn.7756739"
+  working_paper_id: "SSRN 7756739"
+  url: "https://doi.org/10.2139/ssrn.7756739"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A 2026 working paper on how credit markets transmitted the IRA to firms. It builds a continuous borrower-level
+    measure of exposure to the IRA and compares two lender types. According to the abstract, syndicated lending
+    responded mainly on the extensive margin, extending credit to new borrowers with greater IRA exposure, while
+    private credit from business development companies responded mainly on price, lowering spreads for more exposed
+    existing borrowers. The authors attribute the difference to lender expertise and relationship capital. Only the
+    abstract could be read (SSRN blocked automated download and no other free copy was found), so the design, sample,
+    magnitudes and robustness are unverified and no estimates are recorded. If confirmed, it shows that the finance
+    channel of a tax credit works differently across lenders, and that some benefit may accrue to incumbents as
+    cheaper credit rather than new investment.
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [clean_energy_general]
+  study_period: "Not verified (post-2022 IRA period)"
+  funding_conflicts: "Not reported in abstract."
+  full_text_availability: abstract_only
+  sources_consulted: ["https://api.crossref.org/works/10.2139/ssrn.7756739", "https://api.openalex.org/works/doi:10.2139/ssrn.7756739"]
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-145. Metadata and abstract from Crossref (DOI 10.2139/ssrn.7756739) and OpenAlex (flags green OA at SSRN). SSRN abstract and delivery pages returned 403 (Cloudflare) to curl and WebFetch; a web search found no author or repository copy. Recorded from the abstract only; no estimates. The design is likely an exposure-based difference-in-differences but is recorded conservatively as observational regression until the full text is read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Full text not read."}
+    identification_strategy: {rating: unclear, note: "Continuous exposure measure against a common policy shock; construction and assumptions not checked."}
+    measurement_quality: {rating: unclear, note: "How IRA exposure is measured is not known."}
+    counterfactual_credibility: {rating: unclear, note: "Less-exposed borrowers presumably serve as comparison; not checked."}
+    sample_coverage: {rating: unclear, note: "Syndicated loans and BDC holdings; coverage not checked."}
+    statistical_uncertainty: {rating: unclear, note: "Not checked."}
+    robustness: {rating: unclear, note: "Not checked."}
+    external_validity: {rating: moderate, note: "US credit markets under the IRA; lender-type mechanism plausibly general."}
+    transparency_reproducibility: {rating: unclear, note: "Not checked."}
+    conflicts_of_interest: {rating: unclear, note: "Not reported in abstract."}
+    neis_relevance: {rating: high, note: "Finance channel through which tax credits reach projects, including possible incumbent capture."}
+  bias_risks:
+    selection_bias: {level: unclear, note: "Not assessable from abstract."}
+    policy_endogeneity: {level: unclear, note: "Exposure may correlate with pre-existing clean-energy growth."}
+    reverse_causality: {level: unclear, note: "Not assessable from abstract."}
+    omitted_variables: {level: unclear, note: "2022-23 rate rises hit sectors differently; not assessable."}
+    pre_trend_violation: {level: unclear, note: "Not assessable from abstract."}
+    anticipation_effects: {level: unclear, note: "Not assessable from abstract."}
+    treatment_heterogeneity: {level: some_concerns, note: "The abstract itself reports opposite margins for different lenders."}
+    spillovers_to_controls: {level: unclear, note: "Lenders may reallocate credit from less-exposed borrowers."}
+    survivorship_bias: {level: unclear, note: "Not assessable from abstract."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: unclear, note: "Not assessable from abstract."}
+  us_applicability: {rating: high, note: "About US IRA credit transmission; credibility unknown until full text is read."}
+
+policy_cases:
+  - policy_case_id: shi2026financing-pc1
+    program: "Inflation Reduction Act clean energy tax credits (as a package), via their effect on borrowers' credit access"
+    legislation: ["IRA"]
+    instrument_ids: [sectoral_policy_package, investment_tax_credit, production_tax_credit]
+    objective: "Mobilise private investment in clean energy"
+    rationales: [environmental_externalities, financial_market_failure]
+    rationale_evidence: "Not assessable from abstract."
+    barriers: [limited_access_to_finance, high_cost_of_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "From August 2022"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [generosity]
+    complementary_policies: ""
+    institutional_arrangements: "Transmission through syndicated bank lending and business development companies"
+
+findings:
+  - finding_id: shi2026financing-f1
+    policy_case_id: shi2026financing-pc1
+    research_question: "Did the IRA expand credit to firms exposed to its incentives?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Per the abstract, syndicated lending adjusted mainly by extending credit to new borrowers with greater IRA exposure."
+    mechanism: "Tax credits raise expected cash flows of exposed firms, drawing new syndicated lending relationships."
+    conditions: "Syndicated loan market; post-IRA period."
+    limitations: "Abstract only; magnitudes, design and robustness unverified; increased lending is not shown to fund additional real investment."
+    design_features_tested: []
+    source_location: "Abstract (Crossref record)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: shi2026financing-f2
+    policy_case_id: shi2026financing-pc1
+    research_question: "Did private credit transmit the IRA through new lending or through cheaper credit to incumbents?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Per the abstract, private credit (BDCs) responded mainly by cutting spreads for more exposed existing borrowers rather than by adding new borrowers, so the benefit took the form of cheaper credit for incumbents."
+    mechanism: "Relationship lenders with sector expertise reprice existing loans to reflect credit-enhanced cash flows."
+    conditions: "BDC private-credit portfolios."
+    limitations: "Abstract only; lower spreads for incumbents may be rents rather than additional investment, which the abstract does not address."
+    design_features_tested: []
+    source_location: "Abstract (Crossref record)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: abstract_reviewed
+
+effect_estimates: []

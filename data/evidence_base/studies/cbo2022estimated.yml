@@ -1,0 +1,128 @@
+study:
+  study_id: cbo2022estimated
+  title: "Estimated Budgetary Effects of H.R. 4346, as Amended by the Senate and as Posted by the Senate Committee on Commerce, Science, and Transportation on July 20, 2022"
+  authors: ["Congressional Budget Office"]
+  year: 2022
+  journal_or_publisher: "Congressional Budget Office cost estimate"
+  doi: ""
+  working_paper_id: ""
+  url: "https://www.cbo.gov/system/files/2022-07/hr4346_chip.pdf"
+  publication_status: government_evaluation
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "Third-party copy (spendingtracker.org), unreachable during extraction", url: "https://spendingtracker.org/download-file-files/bill-documents/6657/hr4346-cbo-score.pdf", relation: related_report}
+    - {label: "CRFB summary of the CBO estimate (22 July 2022), read as a secondary source", url: "https://www.crfb.org/blogs/cbo-estimates-chips-plus-bill-would-cost-79-billion", relation: summary}
+  summary: >-
+    CBO's ex-ante score of the CHIPS-plus bill as it passed the Senate in July 2022. As relayed by a contemporaneous
+    secondary summary, CBO estimated the bill would add about $79 billion to deficits through 2031, with roughly $48
+    billion in the first five years: the CHIPS for America Fund (about $50 billion of outlays through 2031 against $52.7
+    billion appropriated), wireless supply-chain innovation, research funds, and about $24 billion of revenue loss from
+    the temporary 25 percent advanced manufacturing investment credit. The score assumes the credit expires as scheduled;
+    the summary notes it would cost far more if made permanent. Most of the bill's roughly $200 billion of research
+    authorisations is subject to future appropriation and largely outside the score. It is a fiscal-cost baseline, not
+    an outcome evaluation. The CBO document itself could not be retrieved, so this record is abstract-level.
+  research_designs: [government_audit_evaluation, calibrated_model]
+  primary_design: government_audit_evaluation
+  pillars: [tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [semiconductors]
+  study_period: "FY2022-FY2031 (projection)"
+  funding_conflicts: "Nonpartisan congressional scorekeeper; no conflicts."
+  full_text_availability: abstract_only
+  sources_consulted: ["https://www.crfb.org/blogs/cbo-estimates-chips-plus-bill-would-cost-79-billion", "https://www.cbo.gov/publication/58319 (HTTP 403)", "https://www.cbo.gov/system/files/2022-07/hr4346_chip.pdf (HTTP 403)", "https://spendingtracker.org/download-file-files/bill-documents/6657/hr4346-cbo-score.pdf (DNS failure)"]
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "The batch link (spendingtracker.org) failed to resolve and cbo.gov returned 403 to both the publication page and PDF; no other free copy found by web search. Recorded from the CRFB secondary summary of the CBO table (read via WebFetch) and the batch description. No effect estimates recorded; numbers must be checked against the CBO PDF before use."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Ex-ante cost projection, not an effect study."}
+    identification_strategy: {rating: not_applicable, note: "No identification."}
+    measurement_quality: {rating: moderate, note: "CBO baseline methods; credit cost depends on projected take-up of an uncapped credit."}
+    counterfactual_credibility: {rating: moderate, note: "Current-law baseline; credit cost assumes scheduled expiry."}
+    sample_coverage: {rating: high, note: "Whole bill (Divisions A and B)."}
+    statistical_uncertainty: {rating: unclear, note: "Point projections without ranges."}
+    robustness: {rating: unclear, note: "Not assessed; full document not read."}
+    external_validity: {rating: moderate, note: "Baseline for comparing realised CHIPS spending and 48D take-up."}
+    transparency_reproducibility: {rating: moderate, note: "Methods summarised by CBO; models internal."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; nonpartisan scorekeeper."}
+    neis_relevance: {rating: moderate, note: "Fiscal-cost baseline for CHIPS cost-effectiveness comparisons."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No effect estimate."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No effect estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No effect estimate."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "No effect estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No effect estimate."}
+    publication_bias: {level: low, note: "Statutorily required score."}
+    model_dependence: {level: some_concerns, note: "Credit cost depends on projected investment and the expiry assumption; later ex-post 48D take-up has run well above the score per batch notes (not verified here)."}
+  us_applicability: {rating: high, note: "Scores the US law itself."}
+
+policy_cases:
+  - policy_case_id: cbo2022estimated-pc1
+    program: "CHIPS Act of 2022 (Divisions A and B of H.R. 4346): CHIPS for America Fund appropriations and the advanced manufacturing investment credit"
+    legislation: ["CHIPS Act", "IRC 48D"]
+    instrument_ids: [capital_grant, investment_tax_credit, applied_rd_grant]
+    objective: "Expand domestic semiconductor manufacturing and research."
+    rationales: [supply_chain_resilience]
+    rationale_evidence: "Not addressed; a budget score."
+    barriers: [high_upfront_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: transition_retooling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Projection FY2022-FY2031; credit for construction begun before 2027"
+    policy_intensity: "$52.7 billion appropriated to the CHIPS for America funds; 25 percent investment credit"
+    eligibility: "Semiconductor manufacturing investment."
+    conditionality: "Not reviewed."
+    design_features: [generosity, sunset_clause]
+    complementary_policies: "Research authorisations subject to appropriation."
+    institutional_arrangements: "Commerce administers the fund; Treasury the credit."
+
+findings:
+  - finding_id: cbo2022estimated-f1
+    policy_case_id: cbo2022estimated-pc1
+    research_question: "What was the expected fiscal cost of CHIPS at enactment?"
+    pillar: tools
+    outcome_id: net_fiscal_cost
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: modelled
+    principal_result: "CBO projected the bill would raise deficits by roughly $79 billion through 2031, front-loaded, of which around $24 billion was revenue loss from the temporary investment credit (per a secondary summary; not checked against the CBO table)."
+    mechanism: "Mandatory appropriations plus an uncapped investment credit."
+    conditions: "Assumes the credit expires as scheduled and excludes discretionary authorisations not yet appropriated."
+    limitations: "Abstract-level record from a secondary source; ex-ante projection only."
+    design_features_tested: [{feature: sunset_clause, result: "The scored credit cost rests on expiry; a secondary summary says a permanent credit would cost more than twice as much."}]
+    source_location: "CBO summary table as relayed in the CRFB post of 22 July 2022 (CBO PDF not retrieved)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: cbo2022estimated-f2
+    policy_case_id: cbo2022estimated-pc1
+    research_question: "How does uncapped tax-credit support compare with appropriated grants for fiscal predictability?"
+    pillar: tools
+    outcome_id: tax_expenditure
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: modelled
+    principal_result: "The appropriated fund has a fixed ceiling, while the credit's cost is an open-ended projection that depends on investment take-up and on the sunset holding; the score therefore fixes a baseline against which realised credit claims can be compared."
+    mechanism: "Entitlement-style tax credit versus capped appropriations."
+    conditions: "Ex-ante score."
+    limitations: "Interpretive finding from the score's structure; full document not read."
+    design_features_tested: []
+    source_location: "CBO summary table as relayed in the CRFB post of 22 July 2022 (component rows)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: abstract_reviewed
+
+effect_estimates: []

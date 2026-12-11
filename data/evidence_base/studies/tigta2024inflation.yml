@@ -1,0 +1,192 @@
+study:
+  study_id: tigta2024inflation
+  title: "Inflation Reduction Act: Implementation of the Elective Payment and Transfer of Credit Provision"
+  authors: ["Treasury Inspector General for Tax Administration"]
+  year: 2024
+  journal_or_publisher: "Treasury Inspector General for Tax Administration, Final Audit Report 2024-408-066"
+  doi: ""
+  working_paper_id: "TIGTA 2024-408-066"
+  url: "https://www.oversight.gov/sites/default/files/documents/reports/2024-09/2024408066fr.pdf"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A September 2024 inspector-general audit of how the IRS built the machinery for the IRA's two credit-monetisation
+    routes: elective (direct) payment for tax-exempt and public entities and certain credits, and sale of credits to
+    unrelated buyers. The IRS had to revise 30 forms and 9 publications, build a pre-filing registration tool on a new
+    online portal, and design manual risk reviews before issuing registration numbers. TIGTA found the access controls
+    and review procedures broadly in place, and reports early registration volumes in the thousands of entities and
+    tens of thousands of facilities. But filed returns using the routes were still few and small by May 2024, the
+    registration data did not capture credit amounts, and a redacted control gap involving 191 entities led to a
+    recommendation the IRS accepted. It is evidence on administrative build-out and early take-up, not on whether
+    monetisation changed investment.
+  research_designs: [government_audit_evaluation, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [clean_energy_general, solar, wind, electric_vehicles, green_hydrogen]
+  study_period: "August 2022 - May 2024"
+  funding_conflicts: "Statutory inspector general for the IRS; no funding conflicts. IRS management agreed with the recommendation; its response is appended. Several findings are redacted under TIGTA disclosure review."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.oversight.gov/sites/default/files/documents/reports/2024-09/2024408066fr.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-147, wave 3 batch AD. Official PDF downloaded directly from oversight.gov (free government publication), converted with pdftotext -layout; read Highlights (p. i), Background (p. 1, Figure 1), Results pp. 6-9. Page numbers are the report's printed page numbers. Heavy redactions on pp. 7-9 mean the nature of the 191-entity control gap cannot be extracted."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Implementation audit; no causal claims."}
+    identification_strategy: {rating: not_applicable, note: "Analysis of registration and return-processing data plus review of 36 completed registration reviews."}
+    measurement_quality: {rating: moderate, note: "Administrative counts from IRS systems; credit amounts are not captured at registration and return counts are very early."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: moderate, note: "Full registration data to May 2024 but only the first filing season; 36 reviewed registrations is a small check."}
+    statistical_uncertainty: {rating: not_applicable, note: "Administrative counts; no sampling inference."}
+    robustness: {rating: low, note: "Snapshot early in the first filing season; TIGTA itself says volumes were too low to evaluate impact."}
+    external_validity: {rating: low, note: "Specific to the first months of a new US mechanism."}
+    transparency_reproducibility: {rating: low, note: "Key control findings redacted; underlying data not public."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent inspector general."}
+    neis_relevance: {rating: moderate, note: "Monetisation design is central to how US tax credits reach non-taxpaying and smaller developers and manufacturers."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No inferential sample."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No regression."}
+    pre_trend_violation: {level: not_applicable, note: "No panel comparison."}
+    anticipation_effects: {level: not_applicable, note: "No behavioural outcome."}
+    treatment_heterogeneity: {level: not_applicable, note: "No treatment effect."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit sample."}
+    publication_bias: {level: some_concerns, note: "Redactions remove some findings from the public record."}
+    model_dependence: {level: low, note: "Counts only; the CBO $213 billion figure is quoted, not modelled by TIGTA."}
+  us_applicability: {rating: high, note: "Directly about the US mechanism; early-stage and descriptive."}
+
+policy_cases:
+  - policy_case_id: tigta2024inflation-pc1
+    program: "IRA elective payment (IRC 6417) and transfer of credits (IRC 6418) with IRS pre-filing registration through the Energy Credits Online portal"
+    legislation: ["IRA 6417", "IRA 6418", "IRA 45X", "IRA 48C", "IRA 45Y", "IRA 48E"]
+    instrument_ids: [production_tax_credit, investment_tax_credit]
+    objective: "Let entities without tax liability, and taxpayers unable to use credits, monetise clean-energy credits for cash, widening access to the IRA incentives."
+    rationales: [financial_market_failure, environmental_externalities]
+    rationale_evidence: "Assumed; the audit does not examine whether tax-equity constraints were binding."
+    barriers: [limited_access_to_finance, high_cost_of_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general]
+    supply_chain_nodes: [Components, Deployment]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Taxable years beginning after December 31, 2022; final regulations March and April 2024; first returns from March 2024"
+    policy_intensity: "CBO estimated the eligible clean-energy credits at about $213 billion over 10 years through 2031 (no separate estimate for the monetisation provision) (p. 1)"
+    eligibility: "Elective payment for tax-exempt entities, states and political subdivisions and, for some credits, other taxpayers; transfer for eligible taxpayers to unrelated buyers"
+    conditionality: "Mandatory pre-filing registration of each property or facility before electing"
+    design_features: [administrative_burden, eligibility]
+    complementary_policies: "The underlying credits (45X, 48C, 45Y, 48E, 45V, 45W and others listed in Figure 1)"
+    institutional_arrangements: "IRS Large Business and International and Tax-Exempt and Government Entities divisions review registrations manually; ID.me authentication; Dependent Database screens returns before refunds"
+
+findings:
+  - finding_id: tigta2024inflation-f1
+    policy_case_id: tigta2024inflation-pc1
+    research_question: "Could the tax agency build the administrative machinery for credit monetisation quickly?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "Within about two years of enactment the IRS revised 30 forms and 9 publications, launched a pre-filing registration tool with identity checks, and set up manual risk reviews; by May 2024 more than 1,700 entities had entered about 62,500 properties, and registration numbers had been issued to almost 760 entities covering about 58,200 properties, nearly all for transfers. TIGTA agreed with the IRS high-risk designations it checked."
+    mechanism: "New portal plus registration requirement lets the IRS screen entities before cash leaves."
+    conditions: "First filing season; registration activity is not evidence of investment or of additional projects."
+    limitations: "Activity measure only. Registration counts include many small facilities per entity (e.g., individual turbines)."
+    design_features_tested: [{feature: administrative_burden, result: "Every facility needs its own registration number before an election."}]
+    source_location: "Highlights p. i; p. 6 (registration counts and footnote 9); p. 7"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: tigta2024inflation-f2
+    policy_case_id: tigta2024inflation-pc1
+    research_question: "How much was monetisation used in its first filing season?"
+    pillar: tools
+    outcome_id: tax_expenditure
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: descriptive
+    principal_result: "By May 21, 2024 only 130 returns had reported elective payments or transfers, totalling almost $381 million, most of it elective payments on 16 returns; transfers on 119 returns totalled just over $23 million. TIGTA said volumes were too low to evaluate the effect on tax administration."
+    mechanism: "Monetisation channel operating but at small scale relative to registrations and projected credit cost."
+    conditions: "Early in the first season in which elections could be made; many calendar-year filers had not yet filed."
+    limitations: "Snapshot, not an annual total; says nothing about additionality or pricing of transferred credits."
+    design_features_tested: []
+    source_location: "p. 9, first paragraph after the redacted section heading and footnote 10"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: tigta2024inflation-f3
+    policy_case_id: tigta2024inflation-pc1
+    research_question: "Were controls adequate to prevent improper or duplicate monetisation claims?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Controls existed but had gaps: the registration tool does not record the credit amount, so the IRS sees the value only at filing; TIGTA identified a (redacted) return-processing weakness affecting 191 registered entities, and the IRS agreed to develop a fix."
+    mechanism: "Registration validates entities and properties, not claimed amounts; production-based credits cannot be sized at registration."
+    conditions: "Processing year 2024."
+    limitations: "Nature and scale of the 191-entity issue is redacted."
+    design_features_tested: [{feature: administrative_burden, result: "Adding credit amounts at registration was rejected by the IRS as impractical for production credits."}]
+    source_location: "Highlights p. i; p. 7 (credit amount not in registration data); p. 8 (191 entities); p. 9 (Recommendation 1 and response)"
+    strategic_choices: [accelerate]
+    relevance: low
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: tigta2024inflation-e1
+    finding_id: tigta2024inflation-f2
+    outcome_measure: "Elective payments and credit transfers reported on filed tax returns"
+    treatment_measure: "IRC 6417 and 6418 elections"
+    estimate: 381
+    unit: "million USD (almost), cumulative as of May 21, 2024, on 130 returns"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "130 tax returns"
+    estimation_method: "IRS administrative count reported by TIGTA"
+    specification: "Includes almost $358 million elective payments (16 returns) and over $23 million transfers (119 returns)"
+    time_horizon: "Returns filed to May 21, 2024"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Partial first-season count; not an annual figure."
+    source_location: "p. 9, paragraph beginning 'As of May 21, 2024'"
+    verification_status: draft_extraction
+  - estimate_id: tigta2024inflation-e2
+    finding_id: tigta2024inflation-f1
+    outcome_measure: "Properties or facilities entered in the pre-filing registration tool"
+    treatment_measure: "Pre-filing registration requirement"
+    estimate: 62500
+    unit: "properties or facilities (about), from more than 1,700 entities, as of May 21, 2024"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "more than 1,700 entities"
+    estimation_method: "TIGTA analysis of registration data"
+    specification: "About 58,200 properties (600 elective payment, 57,600 transfer) had registration numbers issued"
+    time_horizon: "To May 21, 2024"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Activity measure; one entity can register hundreds of facilities."
+    source_location: "p. 6, first paragraph and footnote 9"
+    verification_status: draft_extraction

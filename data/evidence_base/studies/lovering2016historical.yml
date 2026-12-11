@@ -3,63 +3,65 @@ study:
   title: "Historical construction costs of global nuclear power reactors"
   authors: ["Lovering, Jessica R.", "Yip, Arthur", "Nordhaus, Ted"]
   year: 2016
-  journal_or_publisher: "Energy Policy"
+  journal_or_publisher: "Energy Policy 91: 371-382"
   doi: "10.1016/j.enpol.2016.01.011"
   working_paper_id: ""
   url: "https://doi.org/10.1016/j.enpol.2016.01.011"
   publication_status: journal_article
   peer_review_status: peer_reviewed
-  related_versions: []
-  summary: "Assembles reactor-specific overnight construction cost data for 349 reactors in seven countries (US, France, Canada, West Germany, Japan, India, South Korea), covering 58 percent of reactors built worldwide between 1960 and 2010, to widen an evidence base that had relied on US and French cost series from the 1970s and 1980s. Per the abstract, cost trends differ by era, country and experience; the steep US escalation is not universal, other countries show much milder escalation and some show absolute declines, and the authors conclude there is no inherent escalation trend in nuclear construction. This directly challenges the generality of Grubler's negative-learning finding for France. The paper was contested in a published reply by Koomey, Hultman and Grubler (2017); the main dispute, as summarised in sources consulted, is the use of overnight costs that exclude financing during construction. The full text was not read, so no estimates are recorded."
+  related_versions:
+    - {label: "Lovering, Nordhaus and Yip (2017), Apples and oranges (authors' rejoinder), Energy Policy 102: 650-654", url: "https://doi.org/10.1016/j.enpol.2016.11.004", relation: related_work}
+  summary: "Compiles reactor-level overnight construction costs (OCC) for 349 reactors in seven countries (US, France, Canada, West Germany, Japan, India, South Korea), about 58 percent of reactors built worldwide, and splits each national history into eras rather than fitting one learning rate. Early demonstration and turnkey eras saw steep cost declines in several countries; commercial eras then show escalation that is extreme in the US (especially for reactors under construction during Three Mile Island), milder in France, Canada and Japan, and absent in South Korea, where costs fell through its standardized domestic programme. The authors conclude there is no intrinsic nuclear learning rate and that institutions (standardization, multi-unit siting, utility structure, regulatory stability) dominate. The design is purely descriptive; drivers are discussed but not tested, and OCC excludes interest during construction, the main point of the published reply."
   research_designs: [descriptive_statistics, historical_comparative]
   primary_design: descriptive_statistics
   pillars: [sectors, institutions]
   themes: [sequencing]
   countries: [USA, FRA, CAN, DEU, JPN, IND, KOR]
   technologies: [nuclear]
-  study_period: "1960-2010"
-  funding_conflicts: "Not checked (full text not read). Authors were affiliated with the Breakthrough Institute, a pro-nuclear advocacy research organisation (affiliation from public sources)."
-  full_text_availability: abstract_only
-  sources_consulted: ["https://api.crossref.org/works?query.bibliographic=Historical+construction+costs+of+global+nuclear+power+reactors", "https://api.openalex.org/works/doi:10.1016/j.enpol.2016.01.011", "https://thebreakthrough.org/articles/historical-construction-costs-of-global-nuclear-power-reactors"]
-  review_status: abstract_reviewed
-  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and OpenAlex. The article is listed as hybrid open access on ScienceDirect, but automated download was blocked (403) and the CORE and DiVA copies were unreachable; only the abstract (OpenAlex) and the authors' institute blog summary were read. Full text should be read before verification; a public cost dataset is linked from the blog."}
+  study_period: "1954-2010 (construction starts)"
+  funding_conflicts: "Acknowledgments state the authors received no specific funding for this research (p. 381). Authors were affiliated with the Breakthrough Institute, a pro-nuclear advocacy research organisation (affiliation from public sources)."
+  full_text_availability: licensed_copy_read
+  sources_consulted: ["https://doi.org/10.1016/j.enpol.2016.01.011", "https://api.crossref.org/works?query.bibliographic=Historical+construction+costs+of+global+nuclear+power+reactors", "https://api.openalex.org/works/doi:10.1016/j.enpol.2016.01.011", "https://thebreakthrough.org/articles/historical-construction-costs-of-global-nuclear-power-reactors"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "RE-EXTRACT (wave 3). Originally extracted 2026-12-09 from the abstract (Crossref/OpenAlex). Full text now read from a licensed copy via RMI Newsroom (published Energy Policy version, pp. 371-382): sections 3.1-3.2 (data, metrics), 4.1-4.4 (country histories, Table 1, global trends) and 5 (conclusions). Table 1 signs did not survive text extraction, so era estimates are taken from the running text only. Existing finding and policy-case ids kept; f1 and f2 corrected and upgraded from abstract to full text."}
 
 quality:
   assessed_by: ai_provisional
   dimensions:
-    internal_validity: {rating: unclear, note: "Full text not read; descriptive cost series."}
+    internal_validity: {rating: low, note: "Descriptive era trends; the explanations offered (TMI, standardization, pairs) are post hoc and untested."}
     identification_strategy: {rating: not_applicable, note: "Descriptive; no causal identification."}
-    measurement_quality: {rating: unclear, note: "Reactor-level overnight costs from mixed national sources; excluding interest during construction was the central criticism in the published reply."}
+    measurement_quality: {rating: moderate, note: "Reactor-level OCC from mixed national sources (Cour des comptes for France, IAEA/USAEC for early US); excludes interest during construction, so delay-driven financing costs are missed (Section 3.2, p. 375)."}
     counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
-    sample_coverage: {rating: high, note: "349 reactors in seven countries, 58 percent of reactors built 1960-2010 (abstract)."}
-    statistical_uncertainty: {rating: unclear, note: "Not read."}
-    robustness: {rating: unclear, note: "Not read; contested in a published reply."}
-    external_validity: {rating: moderate, note: "Multi-country coverage improves generality relative to single-country studies."}
-    transparency_reproducibility: {rating: high, note: "Cost dataset published by the authors' institute."}
-    conflicts_of_interest: {rating: moderate, note: "Authors at a pro-nuclear advocacy research organisation; not a finding of bias, but relevant to a contested cost question."}
-    neis_relevance: {rating: high, note: "Tests whether cost escalation in nuclear scale-up is inherent or depends on institutions and era."}
+    sample_coverage: {rating: high, note: "349 reactors, 58 percent of reactors built worldwide; UK, Russia and China missing (Section 5.2)."}
+    statistical_uncertainty: {rating: low, note: "No uncertainty or dispersion statistics reported for era trends."}
+    robustness: {rating: low, note: "No sensitivity tests; the OCC choice and Korean data were contested in a published reply."}
+    external_validity: {rating: moderate, note: "Multi-country coverage, but almost all reactors began construction before 1990."}
+    transparency_reproducibility: {rating: high, note: "Reactor-level data provided as supplementary material and on the authors' institute site."}
+    conflicts_of_interest: {rating: moderate, note: "No specific funding, but authors at a pro-nuclear advocacy organisation on a contested cost question."}
+    neis_relevance: {rating: high, note: "Directly tests whether nuclear scale-up inherently escalates costs, central to FOAK/NOAK and deployment-support claims."}
   bias_risks:
-    selection_bias: {level: some_concerns, note: "Countries included depend on data availability; countries with cost disclosure may differ."}
+    selection_bias: {level: some_concerns, note: "Countries and reactors included depend on cost disclosure."}
     policy_endogeneity: {level: not_applicable, note: "No treatment effect estimated."}
     reverse_causality: {level: not_applicable, note: "No treatment effect estimated."}
-    omitted_variables: {level: unclear, note: "Not read."}
+    omitted_variables: {level: high, note: "Attributions to standardization, pairs or later entry are not separated from wages, regulation, reactor size or currency."}
     pre_trend_violation: {level: not_applicable, note: "Not a panel causal design."}
     anticipation_effects: {level: not_applicable, note: "Not applicable."}
-    treatment_heterogeneity: {level: some_concerns, note: "Country averages mix very different institutional settings and eras."}
+    treatment_heterogeneity: {level: some_concerns, note: "Country eras pool very different designs and institutional settings."}
     spillovers_to_controls: {level: not_applicable, note: "No control group."}
-    survivorship_bias: {level: some_concerns, note: "Only completed reactors have full cost histories; cancelled projects are excluded."}
+    survivorship_bias: {level: high, note: "Only completed reactors; cancelled US reactors, which had large overruns, are excluded."}
     publication_bias: {level: unclear, note: "Single study."}
-    model_dependence: {level: some_concerns, note: "Currency conversion and the overnight-cost definition affect cross-country comparisons."}
-  us_applicability: {rating: moderate, note: "The US is the outlier with the steepest escalation; whether others' institutions (single vendor-utility, standard designs) transfer to the US is the open question."}
+    model_dependence: {level: some_concerns, note: "Currency deflation and the OCC definition drive cross-country comparisons; Table 1 rates depend on chosen era boundaries."}
+  us_applicability: {rating: moderate, note: "The US is the outlier with the steepest escalation; whether Korean or French institutions (single vendor-utility, one standard design, multi-unit sites) can be reproduced in the US market is not addressed."}
 
 policy_cases:
   - policy_case_id: lovering2016historical-pc1
     program: "National nuclear reactor construction programmes in seven countries"
+    legislation: []
     instrument_ids: [sectoral_policy_package]
-    objective: "Build nuclear generating capacity."
+    objective: "Build nuclear generating capacity at falling cost."
     rationales: [none_identified]
     rationale_evidence: "Descriptive cost history; does not evaluate the rationale for state support."
-    barriers: [construction_risk, high_upfront_capital]
+    barriers: [construction_risk, high_upfront_capital, regulatory_uncertainty]
     country: WLD
     geographic_scale: multilateral
     technologies: [nuclear]
@@ -69,14 +71,39 @@ policy_cases:
     industrial_maturity: industrial_scaling
     trl: ""
     mrl: ""
-    global_vs_domestic_maturity: "Countries entered at different times; later entrants imported designs."
-    implementation_period: "1960-2010"
+    global_vs_domestic_maturity: "Pioneers (US, France, Canada, Germany) built from demonstration plants; later entrants (Japan, India, Korea) imported designs first and then indigenised them."
+    implementation_period: "1954-2010"
     policy_intensity: ""
     eligibility: ""
     conditionality: ""
     design_features: []
     complementary_policies: ""
-    institutional_arrangements: "Varies by country; not read in detail."
+    institutional_arrangements: "Varies: regulated US utilities with many vendors and architect-engineers; French vertically integrated EDF-Framatome with standardized series; Korean state utility with a domestically standardized design."
+  - policy_case_id: lovering2016historical-pc2
+    program: "South Korea's nuclear build programme: imported designs (1972-1993) followed by the domestically standardized OPR-1000 series (from 1989)"
+    legislation: []
+    instrument_ids: [sectoral_policy_package, technology_transfer]
+    objective: "Build nuclear capacity and indigenise reactor design and construction."
+    rationales: [learning_externalities]
+    rationale_evidence: "Assumed; the paper describes cost outcomes but does not test the learning rationale."
+    barriers: [limited_production_experience, construction_risk]
+    country: KOR
+    geographic_scale: national
+    technologies: [nuclear]
+    supply_chain_nodes: [Deployment, Components]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Korea entered after the US, France and Japan and skipped the demonstration phase by importing a large Westinghouse reactor."
+    implementation_period: "1972-2008 (construction starts)"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: "Not analysed in the paper."
+    institutional_arrangements: "Most reactors built in pairs; a single domestic standard design from 1989 (Section 4.3)."
 
 findings:
   - finding_id: lovering2016historical-f1
@@ -87,16 +114,16 @@ findings:
     effect_sign: mixed
     assessment: mixed
     causal_designation: descriptive
-    principal_result: "Across 349 reactors in seven countries, overnight construction cost trends vary widely by era, country and experience; in contrast to the rapid US escalation, many countries saw much milder escalation and some countries and eras saw absolute cost declines, leading the authors to conclude that there is no inherent cost escalation trend in nuclear technology."
-    mechanism: "Not tested in the abstract; the authors' summary points to standardisation, multi-unit siting, single developers and regulatory stability."
-    conditions: "Overnight costs, excluding financing during construction."
-    limitations: "Abstract-level extraction. Overnight costs exclude interest during construction, which grows with construction delays; this was the focus of the published reply by Koomey, Hultman and Grubler (2017)."
+    principal_result: "Across seven countries, overnight construction cost histories diverge widely: demonstration-era costs fell in several countries, commercial-era costs rose in most but at very different rates, and Korea saw sustained declines. The authors reject a single intrinsic nuclear learning rate and Grubler's 'rhythm' of escalation."
+    mechanism: "Asserted, not tested: utility structure, reactor size, regulatory regime, standardization, multi-unit siting and international collaboration."
+    conditions: "Overnight costs, excluding interest during construction; reactors with construction starts 1954-2008."
+    limitations: "Descriptive; no drivers estimated. OCC excludes financing during construction, which rises with delays (the core of the Koomey-Hultman-Grubler reply). Only completed reactors."
     design_features_tested: []
-    source_location: "Abstract, p. 371"
+    source_location: "Section 4.4.1, p. 378; Section 5, p. 380"
     strategic_choices: [accelerate, catch_up]
     relevance: high
-    verification_status: abstract_reviewed
-    check_note: "AI second-pass check 2026-12-09: softened 'outside the US escalation was much milder' to the abstract's 'much milder cost escalation in many countries' (OpenAlex abstract). Full text not accessible (ScienceDirect blocked); status left at abstract_reviewed."
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: softened wording to the abstract. Re-extracted 2026-12-10 from the full text; source location moved from the abstract to sections 4.4.1 and 5."
   - finding_id: lovering2016historical-f2
     policy_case_id: lovering2016historical-pc1
     research_question: "How did US nuclear construction costs evolve relative to other countries?"
@@ -105,15 +132,138 @@ findings:
     effect_sign: increase
     assessment: adverse
     causal_designation: descriptive
-    principal_result: "The United States experienced rapid cost escalation in nuclear construction, which the authors contrast with much milder escalation in many of the other six countries."
-    mechanism: "Not read."
-    conditions: "US reactors, especially those under construction around the late 1970s (per the authors' summary)."
-    limitations: "Abstract-level extraction; country-specific magnitudes not read."
+    principal_result: "US costs fell during the demonstration and turnkey eras, then rose steeply; reactors under construction during the 1979 Three Mile Island accident and completed afterwards had median overnight costs 2.8 times, and median build durations 2.2 times, those of pre-TMI reactors. Overnight cost rose with build duration even though it excludes interest."
+    mechanism: "The authors infer duration-related regulatory changes, licensing delays and back-fit requirements, citing earlier literature; not tested."
+    conditions: "US reactors beginning construction 1968-1978 and completed after 1979."
+    limitations: "Pre/post-TMI comparison is descriptive; TMI coincides with high inflation and interest rates, wage growth and other regulatory changes. Cancelled reactors excluded."
     design_features_tested: []
-    source_location: "Abstract, p. 371"
+    source_location: "Section 4.1.1 and Fig. 3, p. 375"
     strategic_choices: [watch]
     relevance: high
-    verification_status: abstract_reviewed
-    check_note: "AI second-pass check 2026-12-09: softened 'the exception rather than the rule' to the abstract's contrast framing (OpenAlex abstract). Full text not accessible; status left at abstract_reviewed."
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09 on abstract. Re-extracted 2026-12-10 from the full text: added the pre/post-TMI comparison and the earlier US cost declines, which the abstract-only version omitted."
+  - finding_id: lovering2016historical-f3
+    policy_case_id: lovering2016historical-pc2
+    research_question: "Can a later entrant achieve falling nuclear construction costs through a standardized domestic programme?"
+    pillar: sectors
+    outcome_id: cost_per_unit_capacity
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "Korea's overnight costs fell about 25 percent within its imported-design era and stayed in a narrow band for its domestic standard design, so that costs fell by about half from its first reactor; it is the only country in the sample with sustained declines throughout."
+    mechanism: "Suggested, not tested: design standardization, building in pairs and learning from earlier entrants' experience."
+    conditions: "State-utility programme with a single domestic design and paired units, construction starts 1972-2008."
+    limitations: "Korean cost data come from a limited set of secondary sources and were disputed in the published reply; costs deflated in KRW; descriptive only."
+    design_features_tested: []
+    source_location: "Section 4.3 and Fig. 10, p. 378"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: lovering2016historical-f4
+    policy_case_id: lovering2016historical-pc1
+    research_question: "Which institutional features are associated with stable nuclear construction costs?"
+    pillar: institutions
+    outcome_id: cost_per_unit_capacity
+    effect_sign: mixed
+    assessment: mechanism_only
+    causal_designation: descriptive
+    principal_result: "Countries that emphasised design standardization (France, Korea) show more stable costs, and countries that consistently built reactors in pairs or larger sets at one site (France, Canada, Korea) show lower costs than the US, Japan and Germany. The authors stress the paper presents cost histories, not tests of drivers."
+    mechanism: "Repeat construction of one design at one site lets crews and suppliers reuse engineering and site experience."
+    conditions: "Cross-country comparison of completed reactors."
+    limitations: "Seven-country comparison with many confounders; no regression or control for size, wages or regulation."
+    design_features_tested: []
+    source_location: "Section 4.4.2, p. 379"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: lovering2016historical-f5
+    policy_case_id: lovering2016historical-pc1
+    research_question: "Did the French standardized fleet escape cost escalation?"
+    pillar: sectors
+    outcome_id: cost_per_unit_capacity
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Even France's standardized PWR build-out (1971-1991) saw overnight costs rise by about 50 to 100 percent, roughly 2 to 4 percent a year, with the later N4 units at Chooz-B deviating upward from an otherwise stable series. The escalation was far milder than in the US but it was still escalation, not learning."
+    mechanism: "Cited from Escobar-Rangel and Leveque (2015): wage growth, regulatory change and larger, more complex reactors."
+    conditions: "Cour des comptes (2012) cost data for French reactors."
+    limitations: "Descriptive; overnight costs exclude financing."
+    design_features_tested: []
+    source_location: "Section 4.1.2 and Fig. 4, p. 376"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
 
-effect_estimates: []
+effect_estimates:
+  - estimate_id: lovering2016historical-e1
+    finding_id: lovering2016historical-f2
+    outcome_measure: "Median overnight construction cost of US reactors under construction during TMI and completed afterwards, relative to pre-TMI reactors"
+    treatment_measure: "Under construction during the 1979 Three Mile Island accident (descriptive grouping)"
+    estimate: 2.8
+    unit: "ratio of medians (times higher)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "US completed reactors (51 under construction at TMI vs pre-TMI completions)"
+    estimation_method: "Comparison of medians"
+    specification: "Overnight construction cost, excluding interest during construction"
+    time_horizon: "Construction starts 1967-1978"
+    baseline: "Reactors licensed before TMI"
+    geography: USA
+    technology: nuclear
+    transferability: "Historical US regulatory shock; not a forecast for new builds."
+    source_location: "Section 4.1.1, p. 375"
+    verification_status: draft_extraction
+  - estimate_id: lovering2016historical-e2
+    finding_id: lovering2016historical-f2
+    outcome_measure: "Median construction duration (construction start to grid connection), post-TMI completions relative to pre-TMI"
+    treatment_measure: "Under construction during the 1979 Three Mile Island accident (descriptive grouping)"
+    estimate: 2.2
+    unit: "ratio of medians (times longer)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "US completed reactors"
+    estimation_method: "Comparison of medians"
+    specification: ""
+    time_horizon: "Construction starts 1967-1978"
+    baseline: "Reactors licensed before TMI"
+    geography: USA
+    technology: nuclear
+    transferability: "Historical US regulatory shock."
+    source_location: "Section 4.1.1, p. 375"
+    verification_status: draft_extraction
+  - estimate_id: lovering2016historical-e3
+    finding_id: lovering2016historical-f3
+    outcome_measure: "Change in overnight construction cost per kW, Korea's first reactor to its latest standardized units"
+    treatment_measure: "Korean national build programme, 1971 onward"
+    estimate: -50
+    unit: "percent total change (about -2 percent per year)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Korean reactors with construction starts 1972-2008"
+    estimation_method: "Comparison of OCC levels in constant KRW"
+    specification: "Overnight construction cost, constant KRW"
+    time_horizon: "1971-2008"
+    baseline: "First Korean power reactor (about 4,000,000 KRW/kW)"
+    geography: KOR
+    technology: nuclear
+    transferability: "Single state-led programme with a standardized design; contested data."
+    source_location: "Section 4.3, p. 378"
+    verification_status: draft_extraction

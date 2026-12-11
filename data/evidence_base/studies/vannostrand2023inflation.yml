@@ -1,0 +1,243 @@
+study:
+  study_id: vannostrand2023inflation
+  title: "The Inflation Reduction Act: A Place-Based Analysis"
+  authors: ["Van Nostrand, Eric", "Ashenfarb, Matthew"]
+  year: 2023
+  journal_or_publisher: "U.S. Department of the Treasury, Office of Economic Policy (blog/analysis)"
+  doi: ""
+  working_paper_id: ""
+  url: "https://home.treasury.gov/policy-issues/economic-policy/economic-policy-archive/news/the-inflation-reduction-act-a-place-based-analysis"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "Treasury, The Inflation Reduction Act and U.S. Business Investment (August 2023), the earlier place-based analysis using Invest.gov announcements", url: "", relation: related_report}
+  summary: >-
+    A Treasury Office of Economic Policy analysis (November 29, 2023) of where clean investment went after the IRA,
+    using Rhodium/MIT Clean Investment Monitor project data merged with county wage, income, employment and education
+    data. It compares monthly bonus-eligible announced investment in IRA Energy Communities and elsewhere before and
+    after August 2022, finding faster growth in Energy Communities, and reports that roughly 80 percent of post-IRA
+    clean investment dollars sit in counties below the national average on wages, incomes or college attainment. The
+    design is a raw before-after comparison with no controls, the outcome is announced and in-progress investment
+    rather than jobs or earnings, and the pre-IRA share of investment in low-income counties was already high, so the
+    pattern largely reflects where capital-intensive energy projects locate. The authors concede that most counties
+    are below average. It is an official activity snapshot from an administration advocating the law, not an
+    evaluation.
+  research_designs: [descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [tools]
+  themes: [place_based]
+  countries: [USA]
+  technologies: [clean_energy_general, solar, wind, batteries]
+  study_period: "2018-2023"
+  funding_conflicts: "Written by Treasury officials of the administration that enacted and promoted the IRA; framed as supporting the administration's economic agenda."
+  full_text_availability: open_access
+  sources_consulted: ["https://home.treasury.gov/policy-issues/economic-policy/economic-policy-archive/news/the-inflation-reduction-act-a-place-based-analysis"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-149. Fetched the Treasury archive web page via curl and read the full text, figure captions and footnotes (figures themselves are images and were not read). No DOI; no journal version."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: very_low, note: "Before-after comparison of raw monthly totals; the Energy Community gap is not adjusted for any siting fundamentals."}
+    identification_strategy: {rating: very_low, note: "No identification strategy; Energy Community status correlates with grid access, land and resource quality."}
+    measurement_quality: {rating: low, note: "Announcements and in-progress investment, not completed capacity or jobs; brownfield Energy Communities omitted; a figure note dates the pre/post split to July/August 2023, apparently an error for 2022."}
+    counterfactual_credibility: {rating: very_low, note: "Pre-IRA period (2018 onward) as the only comparison; no trend adjustment shown."}
+    sample_coverage: {rating: high, note: "All CIM announcements, about 5,161 projects, $624 billion."}
+    statistical_uncertainty: {rating: not_applicable, note: "No inference reported."}
+    robustness: {rating: low, note: "One check: an 11-month symmetric window gives a smaller Energy Community gap ($1.0bn vs $1.3bn per month)."}
+    external_validity: {rating: low, note: "Early post-IRA window (to mid-2023) before many cancellations and the 2025 law changes."}
+    transparency_reproducibility: {rating: moderate, note: "Data sources public (CIM, QCEW, ACS); code not provided."}
+    conflicts_of_interest: {rating: low, note: "Administration analysis of its own flagship law, explicitly advocacy-framed."}
+    neis_relevance: {rating: high, note: "Official claim that the IRA delivers place-based investment; useful mainly to test what activity data can and cannot show."}
+  bias_risks:
+    selection_bias: {level: high, note: "Projects choose sites; Energy Communities and low-wage rural counties host land- and interconnection-intensive projects regardless of policy."}
+    policy_endogeneity: {level: some_concerns, note: "Energy Community definitions follow fossil employment and closures, which also bring transmission access."}
+    reverse_causality: {level: low, note: "Investment does not plausibly cause the historical county characteristics used."}
+    omitted_variables: {level: high, note: "No controls for resource quality, land cost, interconnection, state incentives or the 2021-22 investment cycle."}
+    pre_trend_violation: {level: unclear, note: "Pre-period trends not tested."}
+    anticipation_effects: {level: some_concerns, note: "Energy Community guidance came after enactment; announcements may lag or lead the bonus rules."}
+    treatment_heterogeneity: {level: some_concerns, note: "Large projects dominate dollar shares."}
+    spillovers_to_controls: {level: unclear, note: "Not considered."}
+    survivorship_bias: {level: some_concerns, note: "Cancelled announcements dropped; later cancellations not observed."}
+    publication_bias: {level: some_concerns, note: "Agency publication promoting its own policy."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "Directly about the US IRA; credibility is low, kept separate."}
+
+policy_cases:
+  - policy_case_id: vannostrand2023inflation-pc1
+    program: "IRA Energy Community bonus on the clean electricity investment and production tax credits"
+    legislation: ["IRA Energy Community bonus (45/45Y/48/48E)"]
+    instrument_ids: [place_based_incentive, investment_tax_credit, production_tax_credit]
+    objective: "Shift clean energy investment toward communities historically reliant on fossil fuel employment"
+    rationales: [distributional_regional, environmental_externalities]
+    rationale_evidence: "Stated distributional objective; no market failure examined."
+    barriers: [high_cost_of_capital]
+    country: USA
+    geographic_scale: subnational
+    technologies: [solar, wind, batteries, clean_energy_general]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "From August 2022"
+    policy_intensity: "Bonus credit in qualifying Energy Communities (amount not stated in the analysis)"
+    eligibility: "Coal mine or plant closure tracts, MSAs with high fossil employment and recent high unemployment, brownfields"
+    conditionality: "Location-based"
+    design_features: [geographic_restriction, generosity]
+    complementary_policies: "Base IRA clean electricity credits"
+    institutional_arrangements: "Treasury/IRS guidance defines qualifying areas"
+  - policy_case_id: vannostrand2023inflation-pc2
+    program: "IRA clean energy, manufacturing and vehicle tax credits as a package (geographic distribution of investment)"
+    legislation: ["IRA 45X", "IRA 48C", "IRA 45Y/48E"]
+    instrument_ids: [sectoral_policy_package]
+    objective: "Grow clean investment broadly, including in places left behind by recent growth"
+    rationales: [distributional_regional, environmental_externalities]
+    rationale_evidence: "Asserted."
+    barriers: [high_cost_of_capital, operating_cost_disadvantage]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "From August 2022"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [technology_neutrality]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: vannostrand2023inflation-f1
+    policy_case_id: vannostrand2023inflation-pc1
+    research_question: "Did the Energy Community bonus shift clean electricity investment toward fossil-fuel communities?"
+    pillar: tools
+    outcome_id: announced_investment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "Bonus-eligible announced investment rose from about $2 billion to $5 billion a month in Energy Communities after the IRA, versus about $2.5 billion to $4 billion elsewhere, a faster rise in Energy Communities."
+    mechanism: "A location-specific bonus raises after-tax returns in qualifying areas."
+    conditions: "Announcements August 2022 to June 2023; brownfield sites excluded."
+    limitations: "Raw before-after totals with no controls; Energy Communities may offer interconnection and land advantages independent of the bonus; announcements are not completed projects or jobs."
+    design_features_tested: [{feature: geographic_restriction, result: "Faster raw growth of announcements in eligible areas; not attributable to the bonus."}]
+    source_location: "Figure 1 and text below it; footnote on symmetric 11-month windows"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: vannostrand2023inflation-f2
+    policy_case_id: vannostrand2023inflation-pc2
+    research_question: "Where is post-IRA clean investment locating relative to local economic conditions?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "About 81 percent of post-IRA clean investment dollars were in counties with below-average weekly wages, 78 percent below-average household income, 86 percent below-average college attainment and 70 percent below-average employment rates, a pattern seen in every Census region and technology."
+    mechanism: "Capital-intensive energy and manufacturing projects locate where land is cheap and sites are available, often in lower-wage rural counties."
+    conditions: "County-level shares of announced investment dollars."
+    limitations: "The authors note most counties are below the national average, so the shares partly mirror the county distribution; dollars of investment say nothing about local jobs, wages or who captures earnings."
+    design_features_tested: []
+    source_location: "Figures 2-5 captions and text; final footnote"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: vannostrand2023inflation-f3
+    policy_case_id: vannostrand2023inflation-pc2
+    research_question: "Did the IRA change the geographic tilt of clean investment toward low-income places?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "The share of clean investment dollars in below-median-income counties rose from 68 percent before the IRA to 78 percent after, so most of the tilt toward poorer counties predates the law and the post-IRA change is a modest shift."
+    mechanism: "Pre-existing siting economics plus possibly the bonus and new manufacturing credits."
+    conditions: "Pre period from 2018; post period from August 2022."
+    limitations: "No attribution; composition shifted toward manufacturing and storage after 2022; the figure note misdates the split as 2023."
+    design_features_tested: []
+    source_location: "Figure 7 caption and source note; Figure 6"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: vannostrand2023inflation-e1
+    finding_id: vannostrand2023inflation-f1
+    outcome_measure: "Difference in growth of monthly bonus-eligible announced investment, Energy Communities minus other areas, post- vs pre-IRA"
+    treatment_measure: "Energy Community location x post-IRA period"
+    estimate: 1.3
+    unit: "billion USD per month"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "4,729 announcements; 713 post-IRA"
+    estimation_method: "Raw difference in before-after monthly means (no controls)"
+    specification: "Pre-IRA 2018 to July 2022; post-IRA August 2022 to June 2023. A symmetric 11-month window gives about 1.0."
+    time_horizon: "First 11 months after enactment"
+    baseline: "About $2 billion per month in Energy Communities pre-IRA"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Not a causal estimate of the bonus."
+    source_location: "Footnote to Figure 1 discussion"
+    verification_status: draft_extraction
+  - estimate_id: vannostrand2023inflation-e2
+    finding_id: vannostrand2023inflation-f2
+    outcome_measure: "Share of post-IRA clean investment dollars in counties with below-average weekly wages"
+    treatment_measure: "None (descriptive)"
+    estimate: 81
+    unit: "percent of announced/active clean investment dollars"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "5,161 announcements ($624bn), 869 post-IRA ($199bn)"
+    estimation_method: "County match of CIM projects to QCEW 2022 average weekly wages"
+    specification: ""
+    time_horizon: "August 2022 to late 2023"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Figure 2 caption and text"
+    verification_status: draft_extraction
+  - estimate_id: vannostrand2023inflation-e3
+    finding_id: vannostrand2023inflation-f3
+    outcome_measure: "Share of clean investment dollars in below-average median household income counties, post-IRA"
+    treatment_measure: "Post-IRA period"
+    estimate: 78
+    unit: "percent"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "County match to ACS 2021 median household income"
+    specification: ""
+    time_horizon: "Post-IRA to late 2023"
+    baseline: "68 percent pre-IRA (2018 to enactment)"
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Figure 7 caption"
+    verification_status: draft_extraction

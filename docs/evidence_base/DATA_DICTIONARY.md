@@ -28,6 +28,7 @@ Compiled tables are written by `scripts/50` to `outputs/evidence_base/tables/`. 
 |---|---|
 | policy_case_id | `<study_id>-pc<n>` |
 | program, objective | The intervention and its stated objective |
+| legislation | Enabling law and provision where relevant (e.g. `IRA 45X`, `IIJA NEVI`, `CHIPS Act`, `ARP SLFRF`); used to filter recent US policy evidence |
 | instrument_ids | `instrument_crosswalk.csv` (link table `policy_case_instruments`) |
 | rationales, rationale_evidence | Public rationale(s) and whether the study establishes them |
 | barriers | Private investment barriers (link table `policy_case_barriers`) |

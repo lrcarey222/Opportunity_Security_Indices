@@ -1,0 +1,242 @@
+study:
+  study_id: eashgates2020sources
+  title: "Sources of Cost Overrun in Nuclear Power Plant Construction Call for a New Approach to Engineering Design"
+  authors: ["Eash-Gates, Philip", "Klemun, Magdalena M.", "Kavlak, Goksin", "McNerney, James", "Buongiorno, Jacopo", "Trancik, Jessika E."]
+  year: 2020
+  journal_or_publisher: "Joule 4(11): 2348-2373"
+  doi: "10.1016/j.joule.2020.10.001"
+  working_paper_id: ""
+  url: "https://hdl.handle.net/1721.1/133049"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Author's final manuscript, MIT Open Access Articles (DSpace), CC BY-NC-ND 4.0", url: "https://hdl.handle.net/1721.1/133049", relation: accepted_manuscript}
+  summary: "Combines five decades of US cost data (DOE Energy Economic Data Base accounts for a Westinghouse four-loop plant, recent AP1000 reports for Vogtle and VC Summer) with a bottom-up cost model of the containment building to ask why US nuclear costs kept exceeding projections. Costs rose with experience even within each of the four main standard designs, so first-of-a-kind units were usually the cheapest. Most of the 1976-1987 increase came from indirect, soft costs (engineering, supervision, temporary facilities) rather than hardware. Containment costs more than doubled over 1976-2017, driven first by collapsing on-site labour productivity and later by the AP1000 design change; directly regulation-linked interference explains roughly a third. Recent site productivity is far below the rates assumed in industry cost guidelines, and modular steel-composite construction did not close the gap. Attributions rest on model assumptions and a single component."
+  research_designs: [engineering_economic_model, descriptive_statistics, historical_comparative]
+  primary_design: engineering_economic_model
+  pillars: [sectors, institutions]
+  themes: [sequencing]
+  countries: [USA]
+  technologies: [nuclear]
+  study_period: "1967-2017"
+  funding_conflicts: "Funded by the David and Lucile Packard Foundation and the MIT Energy Initiative; authors declare no competing interests (manuscript Acknowledgements and Declaration of Interests, p. 10-11)."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1016/j.joule.2020.10.001", "https://hdl.handle.net/1721.1/133049", "https://www.cell.com/article/S254243512030458X/pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex (bronze OA). The cell.com PDF returned a Cloudflare challenge, so the author's final manuscript was read from MIT DSpace (hdl 1721.1/133049) via the repository's public API. Read abstract, introduction, Results 2.1-2.6, Discussion and data notes. Page numbers cite the manuscript's own pagination, not the Joule page range. Supplemental Information not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Accounting decomposition is mechanically sound, but assigning indirect costs to components and low-level variables to high-level mechanisms (R&D, regulation, worsening-despite-doing) rests on assumptions."}
+    identification_strategy: {rating: low, note: "No causal identification; attribution to regulation is by expert assignment supported by patents and literature."}
+    measurement_quality: {rating: moderate, note: "EEDB is a modelled 'typical plant' cost database, not audited project costs; 2017 Vogtle data incomplete for indirect costs."}
+    counterfactual_credibility: {rating: low, note: "Prospective scenarios are engineering what-ifs, not observed counterfactuals."}
+    sample_coverage: {rating: moderate, note: "US only; detailed mechanism analysis covers the containment building, about 3-4 percent of plant cost."}
+    statistical_uncertainty: {rating: moderate, note: "Sensitivity analysis on data uncertainty in the SI; main conclusions said to be unaffected."}
+    robustness: {rating: moderate, note: "Sensitivity tests reported; single component and single plant model limit generality."}
+    external_validity: {rating: moderate, note: "US regulatory and labour context; authors note shorter schedules in China, Japan and Korea when one firm builds repeatedly."}
+    transparency_reproducibility: {rating: high, note: "Equations and tabular data in SI; materials on request."}
+    conflicts_of_interest: {rating: high, note: "Foundation and university funding; no competing interests declared."}
+    neis_relevance: {rating: high, note: "Tests the NOAK learning assumption behind FOAK and deployment-support arguments for nuclear."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Standard-design trajectories cover four designs with over 8 GWe; completed plants only."}
+    policy_endogeneity: {level: not_applicable, note: "No treatment effect estimated."}
+    reverse_causality: {level: not_applicable, note: "No treatment effect estimated."}
+    omitted_variables: {level: some_concerns, note: "Productivity declines may reflect unmeasured site, management or labour-market factors that the mechanism assignment cannot separate."}
+    pre_trend_violation: {level: not_applicable, note: "Not a panel causal design."}
+    anticipation_effects: {level: not_applicable, note: "Not applicable."}
+    treatment_heterogeneity: {level: some_concerns, note: "Plants of one design are not identical; site differences may drive within-design escalation."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Cancelled plants absent; VC Summer abandoned but used for productivity data."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: high, note: "Indirect-cost allocation, the log-mean decomposition and mechanism assignments drive the shares reported."}
+  us_applicability: {rating: high, note: "Directly about US plants, including Vogtle 3-4 and VC Summer, the reference cases for current US nuclear support."}
+
+policy_cases:
+  - policy_case_id: eashgates2020sources-pc1
+    program: "US commercial nuclear plant construction under NRC regulation, 1967-2017, including the AP1000 builds at Vogtle 3-4 and VC Summer 2-3"
+    legislation: []
+    instrument_ids: [performance_standard, sectoral_policy_package]
+    objective: "Build nuclear capacity at costs that fall with standardized repeat construction."
+    rationales: [none_identified]
+    rationale_evidence: "Not evaluated; the paper tests the cost-learning premise rather than the case for support."
+    barriers: [construction_risk, workforce_capability_gap, limited_production_experience, regulatory_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [nuclear]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: first_commercial
+    industrial_maturity: transition_retooling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "The AP1000 builds followed a roughly 30-year US construction hiatus; Chinese AP1000 units were built in parallel."
+    implementation_period: "1967-2017"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: "Not analysed (federal loan guarantees and state cost-recovery for the AP1000 projects are not discussed)."
+    institutional_arrangements: "Multiple vendors and architect-engineers; NRC resident inspectors and quality-assurance standards from the 1970s."
+
+findings:
+  - finding_id: eashgates2020sources-f1
+    policy_case_id: eashgates2020sources-pc1
+    research_question: "Do nth-of-a-kind nuclear plants become cheaper than first-of-a-kind plants with repeat construction of a standard design?"
+    pillar: sectors
+    outcome_id: learning
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "US plant costs rose with cumulative capacity, an industry experience rate of -115 percent (costs more than doubling with each doubling of capacity). Disaggregating the four standard reactor designs with over 8 GWe each, costs still rose as more were built, and the first-of-a-kind plant was the cheapest in three of the four designs."
+    mechanism: "Site-specific design differences and on-site productivity losses outweighed any learning (developed in later sections)."
+    conditions: "US plants with construction starts 1967 onward; overnight costs."
+    limitations: "Plants of one design are not identical; US-only; does not test whether a different institutional setting would produce learning."
+    design_features_tested: []
+    source_location: "Section 2.1 and Fig. 1, p. 3 (author manuscript)"
+    strategic_choices: [watch, accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: eashgates2020sources-f2
+    policy_case_id: eashgates2020sources-pc1
+    research_question: "Which cost components drove the rise in US nuclear construction costs?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Decomposing 61 cost accounts for a Westinghouse four-loop plant, indirect costs (home-office engineering, field supervision, temporary facilities, payroll costs) caused about 72 percent of the 1976-1987 cost increase, while the reactor design itself was unchanged; most of these are soft, non-hardware costs."
+    mechanism: "Rework, changing designs, quality-assurance demands and regulatory inspection raised engineering and supervision hours; few accounts showed any learning."
+    conditions: "EEDB modelled plant, 1976 vs 1987."
+    limitations: "EEDB is a reference-plant estimate, not audited project costs; allocation of indirect costs to components assumes constant indirect-to-direct ratios."
+    design_features_tested: []
+    source_location: "Section 2.2 and Fig. 2, p. 4 (author manuscript)"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: eashgates2020sources-f3
+    policy_case_id: eashgates2020sources-pc1
+    research_question: "Has on-site labour productivity in nuclear construction matched industry expectations?"
+    pillar: institutions
+    outcome_id: productivity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Material deployment rates in nuclear construction fell five to six times faster than in US construction overall, with a sharp drop after Three Mile Island. At Vogtle and VC Summer, rates were three to four times slower for steel and eight to thirteen times slower for concrete than industry cost guidelines assume; modular steel-composite construction did not lift average productivity."
+    mechanism: "Workforce surveys cite idle time from material and tool shortages, crowding and crew scheduling conflicts; skills gaps and extra quality-control steps for modules."
+    conditions: "US sites; post-TMI period and recent AP1000 builds."
+    limitations: "Aggregated productivity data across tasks; recent-plant data from engineering reports during construction."
+    design_features_tested: []
+    source_location: "Section 2.4 and Fig. 6, p. 6 (author manuscript)"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: eashgates2020sources-f4
+    policy_case_id: eashgates2020sources-pc1
+    research_question: "How much of nuclear construction cost escalation is attributable to safety regulation?"
+    pillar: institutions
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "For the containment building over 1976-2017, regulation-linked on-site process interference accounts for roughly 30 percent of the cost increase, R&D-driven design change roughly 30 percent, and on-site procedural causes together about 70 percent. Regulation matters but is not the dominant driver."
+    mechanism: "NRC quality-assurance and resident inspection slowed workflows; 'worsening despite doing' (morale, supply-chain management) is separate from regulation."
+    conditions: "Containment building only (3-4 percent of plant cost); mechanism shares from the authors' assignment."
+    limitations: "Attribution to high-level mechanisms is judgement-based; the authors call it a starting point."
+    design_features_tested: []
+    source_location: "Section 2.5 and Fig. 7, p. 8; Discussion, p. 9 (author manuscript)"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: eashgates2020sources-f5
+    policy_case_id: eashgates2020sources-pc1
+    research_question: "Did the new-generation AP1000 design reduce construction costs relative to earlier plants?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Over 1987-2017 the passive-safety AP1000 containment design raised costs: a free-standing steel shell five times thicker made the single largest contribution (about 70 percent) to that period's increase, which in turn was about 80 percent of the 1976-2017 rise; avoiding it would have required roughly tenfold steel and rebar productivity gains."
+    mechanism: "Design innovation that changed many variables at once; cheaper steel and faster shell deployment were offset by thicker structures and more material."
+    conditions: "Direct containment costs; indirect 2017 costs unavailable because Vogtle was under construction."
+    limitations: "Single component; design change also pursued safety goals not valued in the cost model."
+    design_features_tested: []
+    source_location: "Section 2.3 and Figs. 4-5, p. 6 (author manuscript)"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: eashgates2020sources-e1
+    finding_id: eashgates2020sources-f1
+    outcome_measure: "Experience (learning) rate of US nuclear plant overnight cost with cumulative US capacity"
+    treatment_measure: "Doubling of cumulative US installed nuclear capacity"
+    estimate: -115
+    unit: "percent cost change per doubling (learning rate; negative = cost increase)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "US nuclear plants, all designs"
+    estimation_method: "Power-law experience curve fit"
+    specification: "LR = 100(1 - 2^-b)"
+    time_horizon: "1967 onward construction starts"
+    baseline: "Industry-guideline learning rates of 1-10 percent"
+    geography: USA
+    technology: nuclear
+    transferability: "US institutional context."
+    source_location: "Section 2.1, p. 3 (author manuscript)"
+    verification_status: draft_extraction
+  - estimate_id: eashgates2020sources-e2
+    finding_id: eashgates2020sources-f2
+    outcome_measure: "Share of the 1976-1987 overnight cost increase attributable to indirect cost accounts"
+    treatment_measure: "Change in EEDB cost accounts, 1976 to 1987"
+    estimate: 72
+    unit: "percent of total cost increase"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "61 EEDB cost accounts, Westinghouse four-loop PWR"
+    estimation_method: "Account-level cost-change decomposition (Eqs. 1-2)"
+    specification: ""
+    time_horizon: "1976-1987"
+    baseline: "1976 EEDB plant cost"
+    geography: USA
+    technology: nuclear
+    transferability: "Reference-plant model, not audited project costs."
+    source_location: "Section 2.2, p. 4 (author manuscript)"
+    verification_status: draft_extraction
+  - estimate_id: eashgates2020sources-e3
+    finding_id: eashgates2020sources-f4
+    outcome_measure: "Share of containment building cost increase attributed to safety-related process interference"
+    treatment_measure: "Mechanism assignment of low-level cost drivers, 1976-2017"
+    estimate: 30
+    unit: "percent of containment cost increase (approximate)"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Containment building cost model"
+    estimation_method: "Log-mean decomposition with expert mechanism assignment"
+    specification: ""
+    time_horizon: "1976-2017"
+    baseline: "1976 containment cost"
+    geography: USA
+    technology: nuclear
+    transferability: "One component; judgement-based attribution."
+    source_location: "Section 2.5, p. 8 (author manuscript)"
+    verification_status: draft_extraction

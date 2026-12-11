@@ -1,0 +1,166 @@
+study:
+  study_id: gao2025doe
+  title: "DOE Loan Programs: Actions Needed to Address Authority and Improve Application Reviews"
+  authors: ["U.S. Government Accountability Office"]
+  year: 2025
+  journal_or_publisher: "U.S. Government Accountability Office (GAO-25-106631)"
+  doi: ""
+  working_paper_id: "GAO-25-106631"
+  url: "https://files.gao.gov/reports/GAO-25-106631/index.html"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "GAO-25-106631 product page", url: "https://www.gao.gov/products/gao-25-106631", relation: related_report}
+  summary: >-
+    Mandated GAO review (May 2025) of the five programmes run by DOE's Loan Programs Office (Section 1703, Section
+    1706 Energy Infrastructure Reinvestment, ATVM, Tribal Energy Financing and CIFIA). The IIJA and IRA raised LPO's
+    loan authority from about USD 40 billion to over USD 400 billion, and much of it expires in 2026-2028. LPO grew
+    from 104 to 412 staff but missed its own conditional-commitment and financial-close targets every year from 2022
+    to 2024. Median review phases ran 19-41 percent longer than in 2006-2011, and Section 1706 had closed one loan
+    (about USD 1.4 billion) against USD 250 billion of authority. In a sample of 23 applications, GAO found
+    application-review guidance that was outdated, contradictory and in places inconsistent with law. It also found
+    incomplete and erroneous review documents and credit-rating templates with overlapping scales. Innovativeness
+    was checked only at intake, not when the term sheet is issued. GAO asks Congress to consider cutting authority.
+    DOE rejected the innovativeness recommendation. The audit does not evaluate project outcomes or additionality.
+  research_designs: [government_audit_evaluation, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools]
+  themes: [additionality, political_economy]
+  countries: [USA]
+  technologies: [clean_energy_general, nuclear, electric_vehicles, electric_grid, batteries]
+  study_period: "2016-September 2024 (applications); programme history from 2005"
+  funding_conflicts: "Statutory GAO review; no external funding. DOE reviewed a draft and disagreed with one of four recommendations."
+  full_text_availability: open_access
+  sources_consulted: ["https://files.gao.gov/reports/GAO-25-106631/index.html"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Free HTML version from files.gao.gov (the gao.gov PDF returned Access Denied). Read Highlights, background on authority, sections on application targets (Table 1), pipeline (Tables 2-3), review times (Table 4), guidance and documentation errors, innovativeness, Conclusions, Matter for Congressional Consideration and agency comments. HTML has no page numbers, so locations cite sections and tables."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Descriptive audit; no causal claim."}
+    identification_strategy: {rating: not_applicable, note: "No causal design."}
+    measurement_quality: {rating: moderate, note: "Uses LPO administrative data and document review; document sample (23 applications, 283 documents) is nongeneralizable."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual intended."}
+    sample_coverage: {rating: moderate, note: "Full pipeline statistics but a purposive sample for document quality."}
+    statistical_uncertainty: {rating: not_applicable, note: "Counts and medians; no inference."}
+    robustness: {rating: moderate, note: "Snapshot to September 2024; GAO notes closings accelerated in late 2024."}
+    external_validity: {rating: moderate, note: "Specific to LPO's 2022-2024 scale-up; lessons on absorptive capacity generalise to other rapidly expanded credit agencies."}
+    transparency_reproducibility: {rating: high, note: "Scope and methodology appendix; data tables by programme."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent auditor."}
+    neis_relevance: {rating: high, note: "Direct official evidence on US public-credit implementation capacity after the IRA/IIJA."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Nongeneralizable document sample."}
+    policy_endogeneity: {level: not_applicable, note: "No estimation."}
+    reverse_causality: {level: not_applicable, note: "No estimation."}
+    omitted_variables: {level: not_applicable, note: "No estimation."}
+    pre_trend_violation: {level: not_applicable, note: "No estimation."}
+    anticipation_effects: {level: not_applicable, note: "No estimation."}
+    treatment_heterogeneity: {level: some_concerns, note: "Programme-level totals mix very different programmes (Vogtle-dominated 1703 vs new 1706)."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "Includes inactive, withdrawn and on-hold applications in counts."}
+    publication_bias: {level: low, note: "Mandated review."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "The US federal energy credit programme itself."}
+
+policy_cases:
+  - policy_case_id: gao2025doe-pc1
+    program: "DOE Loan Programs Office: Title XVII Sections 1703 and 1706, ATVM, Tribal Energy Financing Program, CIFIA"
+    legislation: ["EPAct 2005 Title XVII", "IIJA CIFIA", "IRA Section 1706", "EISA 2007 Section 136 (ATVM)"]
+    instrument_ids: [loan_guarantee, concessional_loan]
+    objective: "Provide a bridge to bankability for innovative and high-impact energy projects that private lenders cannot or will not finance."
+    rationales: [financial_market_failure, technological_option_value]
+    rationale_evidence: "Statutory rationale; GAO does not test whether projects lacked private finance."
+    barriers: [limited_access_to_finance, technical_uncertainty, high_upfront_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general, nuclear, electric_vehicles, electric_grid, batteries]
+    supply_chain_nodes: [Components, Assembly, Deployment]
+    technical_maturity: first_commercial
+    commercial_maturity: first_commercial
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2005-2024; IIJA (2021) and IRA (2022) expansion"
+    policy_intensity: "Loan authority raised from about USD 40bn to over USD 400bn; about USD 43.9bn of loans and guarantees made through September 2024"
+    eligibility: "Section 1703 projects must be innovative (new or significantly improved vs general US commercial use); 1706 for reinvestment in energy infrastructure."
+    conditionality: "Community benefits plans required; credit subsidy appropriations or borrower-paid subsidy."
+    design_features: [risk_sharing, eligibility, sunset_clause, administrative_burden, review_mechanism]
+    complementary_policies: "IRA tax credits and grants; state energy financing institutions."
+    institutional_arrangements: "LPO staff grew from 104 (2020) to 412 (2024); credit subsidy and underwriting under FCRA; Federal Financing Bank."
+
+findings:
+  - finding_id: gao2025doe-f1
+    policy_case_id: gao2025doe-pc1
+    research_question: "Can a rapidly expanded public lender deploy the credit authority it is given?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "LPO is not on track to use the authority Congress provided before nearly USD 350bn expires in 2026 and 2028; Section 1706 had closed one loan of about USD 1.4bn against USD 250bn of authority by September 2024, and LPO missed its conditional-commitment targets each year 2022-2024 (e.g. 12 vs more than 36 in 2024)."
+    mechanism: "High application volume, incomplete applications, complex projects and new programmes outpaced review capacity despite a fourfold staff increase."
+    conditions: "Snapshot to 30 September 2024; closings accelerated in the last quarter of 2024."
+    limitations: "Absorption shortfall is not evidence about project quality or additionality."
+    design_features_tested: [{feature: sunset_clause, result: "Large authority with near-term expiry created pressure to approve that GAO says warrants a measured pace."}]
+    source_location: "Highlights; Table 1 and accompanying text; Table 2 (section 'LPO Has Not Met Its Application Review Targets')"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1 and text (section 'LPO Has Not Met Its Application Review Targets': conditional-commitment targets missed 2022-2024, 12 vs more than 36 in 2024; nearly USD 350bn expiring 2026 and 2028; one Section 1706 loan of about USD 1.4bn against USD 250bn by 30 Sep 2024) and Highlights"
+  - finding_id: gao2025doe-f2
+    policy_case_id: gao2025doe-pc1
+    research_question: "How long do public loan reviews take, and has scale-up slowed them?"
+    pillar: institutions
+    outcome_id: procurement_efficiency
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Median time to complete each review phase in 2016-2024 was 19-41 percent longer than in 2006-2011 (intake 8.7 vs 6.1 months; due diligence 11.7 vs 9.8; conditional commitment to close 5.4 vs 4.2), although the seven applications that closed after full review went faster than in 2012."
+    mechanism: "Officials cite application volume and quality, project complexity and applicant response times."
+    conditions: "Medians among applications completing each phase."
+    limitations: "No benchmark for appropriate review length; small numbers in later phases."
+    design_features_tested: [{feature: administrative_burden, result: "Review times lengthened during scale-up."}]
+    source_location: "Table 4 and accompanying text"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gao2025doe-f3
+    policy_case_id: gao2025doe-pc1
+    research_question: "Do public lenders' underwriting procedures ensure consistent, lawful selection of projects?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Application-review guidance was outdated, at times contradictory or unclear, and in one case did not follow the law; credit-rating templates had overlapping or incomplete score scales; and of 283 review documents from 23 sampled applications, 23 were incomplete, with others missing, unclearly signed or containing technical errors. LPO did not comprehensively evaluate its review process."
+    mechanism: "Rapid growth and new staff relying on unclear guidance; review process not treated as high risk."
+    conditions: "Nongeneralizable sample of applications."
+    limitations: "GAO does not show that errors led to bad lending decisions."
+    design_features_tested: [{feature: review_mechanism, result: "Absence of annual comprehensive review allowed errors to persist after a 2022-2024 guidance update."}]
+    source_location: "Section on guidance errors ('LPO is updating its guidance, but errors remain') and 'Application Review Documents Were Incomplete, Missing, and Contained Errors'"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: corrected: GAO says guidance was outdated, contradictory or unclear, and that 'in one case LPO guidance does not follow the law' (section 'LPO Guidance and Procedures Cannot Ensure Consistent and Accurate Application Reviews'), not 'at times inconsistent with law'. 283 documents from 23 sampled applications, 23 incomplete, overlapping/incomplete ATVM and 1703 rating scales, and no comprehensive review of the process confirmed."
+  - finding_id: gao2025doe-f4
+    policy_case_id: gao2025doe-pc1
+    research_question: "Are innovation-conditioned loan guarantees enforced at the point of commitment?"
+    pillar: tools
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "LPO assesses Section 1703 innovativeness at intake, at least 11 months before the term sheet in the two sampled projects, with no re-check; in one project the software features experts had deemed innovative were not implemented, yet the technology was not re-reviewed. DOE did not concur with GAO's recommendation to re-check at term sheet."
+    mechanism: "Eligibility condition applied early and not re-verified."
+    conditions: "Section 1703 innovative-technology requirement."
+    limitations: "Based on two sampled projects."
+    design_features_tested: [{feature: eligibility, result: "Innovation eligibility condition weakly enforced at commitment."}]
+    source_location: "Section 'Confirm Innovativeness at the Time of Commitment'; Agency Comments and Our Evaluation"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at section on reviewing innovativeness at term sheet (two 1703 projects, at least 11 months between part I review and term sheet; NREL-deemed innovative software features not implemented and not re-reviewed) and Highlights (DOE did not concur)"

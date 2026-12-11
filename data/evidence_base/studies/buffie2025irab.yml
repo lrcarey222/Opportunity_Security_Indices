@@ -1,0 +1,257 @@
+study:
+  study_id: buffie2025irab
+  title: "IRA Tax Credit Repeal in the FY2025 Reconciliation Law: Part 2"
+  authors: ["Buffie, Nicholas E."]
+  year: 2025
+  journal_or_publisher: "Congressional Research Service, Insight IN12625"
+  doi: ""
+  working_paper_id: "CRS IN12625 (version 2)"
+  url: "https://www.congress.gov/crs_external_products/IN/PDF/IN12625/IN12625.2.pdf"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    The second of two December 2025 CRS explainers on the FY2025 reconciliation law (OBBBA, P.L. 119-21), covering the
+    IRA's demand-side and fuel credits. It records that all three clean vehicle credits were terminated for vehicles
+    acquired after September 30, 2025, together with the charging-equipment credit and the residential and building
+    efficiency credits, and gives JCT's ten-year savings for each, plus IRS 2023 counts and average values for the
+    vehicle credits. In contrast, the clean fuel production credit was extended and loosened at a cost to the deficit,
+    and the clean hydrogen credit was curtailed through a construction-start deadline. For NEIS the main lesson is that
+    the consumer-side pull behind the IRA's battery and vehicle manufacturing strategy was the part removed first and
+    most completely.
+  research_designs: [descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [institutions, tools]
+  themes: [political_economy, complementarity]
+  countries: [USA]
+  technologies: [electric_vehicles, solar, green_hydrogen, clean_energy_general]
+  study_period: "FY2026-FY2034 (scoring window); IRS data for 2023"
+  funding_conflicts: "Nonpartisan congressional research staff; no funding conflicts. Figures from JCT (JCX-35-25), IRS SOI clean energy credit statistics (January 2025) and CRS In Focus IF12600."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.congress.gov/crs_external_products/IN/PDF/IN12625/IN12625.2.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-138, wave 3 batch AD. Official PDF (version 2, December 12, 2025) downloaded from congress.gov, converted with pdftotext -layout (and -raw to check Table 1 column alignment) and read in full. study_id carries suffix 'b' to distinguish it from Part 1 (buffie2025iraa)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Compilation; no causal claims."}
+    identification_strategy: {rating: not_applicable, note: "No identification; secondary reporting of JCT and IRS figures."}
+    measurement_quality: {rating: moderate, note: "Accurate transcription of official figures; JCT savings are model outputs, IRS recipient counts are administrative."}
+    counterfactual_credibility: {rating: moderate, note: "Savings measured against the July 2025 present-law baseline."}
+    sample_coverage: {rating: moderate, note: "Vehicles, buildings and fuels; electricity and manufacturing are in Part 1."}
+    statistical_uncertainty: {rating: low, note: "Point estimates only."}
+    robustness: {rating: unclear, note: "No sensitivity reported."}
+    external_validity: {rating: low, note: "Specific to US 2025 legislation."}
+    transparency_reproducibility: {rating: high, note: "Sources cited; underlying JCT models not public."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; nonpartisan CRS."}
+    neis_relevance: {rating: high, note: "Documents removal of the demand-side lever for EV and battery industrial policy."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No sample."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No regression."}
+    pre_trend_violation: {level: not_applicable, note: "No panel comparison."}
+    anticipation_effects: {level: some_concerns, note: "IRS treated 'acquired' as 'paid for', allowing pull-forward of EV purchases before October 2025; not reflected in the figures shown."}
+    treatment_heterogeneity: {level: not_applicable, note: "Line-item aggregates."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit sample."}
+    publication_bias: {level: low, note: "Reports credits extended as well as repealed."}
+    model_dependence: {level: high, note: "Savings depend on JCT take-up assumptions."}
+  us_applicability: {rating: high, note: "Directly about US credits; durability evidence, not outcome evidence."}
+
+policy_cases:
+  - policy_case_id: buffie2025irab-pc1
+    program: "IRA clean vehicle credits (30D, 25E, 45W) and alternative fuel refueling property credit (30C), terminated by the FY2025 reconciliation law"
+    legislation: ["IRA 30D", "IRA 25E", "IRA 45W", "IRA 30C", "OBBBA (P.L. 119-21)"]
+    instrument_ids: [consumer_subsidy, charging_infrastructure]
+    objective: "IRA: increase clean vehicle purchases and charging deployment and, via 30D sourcing rules, pull battery supply chains to North America; OBBBA: end these credits early."
+    rationales: [environmental_externalities, supply_chain_resilience]
+    rationale_evidence: "Not assessed."
+    barriers: [demand_uncertainty, infrastructure_constraint]
+    country: USA
+    geographic_scale: national
+    technologies: [electric_vehicles]
+    supply_chain_nodes: [Assembly, Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: industrial_scaling
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "EVs mature globally; US EV and battery manufacturing was scaling."
+    implementation_period: "IRA credits from 2023 (scheduled to 2032); terminated for vehicles acquired after September 30, 2025; 30C for property placed in service after June 2026"
+    policy_intensity: "Up to $7,500 per new EV, $4,000 per used EV, $40,000 per heavy commercial vehicle; 2023 average values $6,709 (new) and $3,392 (used) (Table 1)"
+    eligibility: "Income and price caps for individuals; businesses and tax-exempt entities for 45W"
+    conditionality: "30D North American assembly and battery sourcing requirements"
+    design_features: [sunset_clause, predictability, domestic_content]
+    complementary_policies: "45X battery component credit (retained, phased); 48C"
+    institutional_arrangements: "Budget reconciliation; IRS administration via point-of-sale transfer portal"
+  - policy_case_id: buffie2025irab-pc2
+    program: "IRA building energy credits (25D, 25C, 45L, 179D) and fuel credits (45Z clean fuel production, 45V clean hydrogen) as modified by the FY2025 reconciliation law"
+    legislation: ["IRA 25D", "IRA 25C", "IRA 45L", "IRA 179D", "IRA 45Z", "IRA 45V", "OBBBA (P.L. 119-21)"]
+    instrument_ids: [consumer_subsidy, production_tax_credit]
+    objective: "IRA: residential solar and efficiency, low-carbon fuels and clean hydrogen; OBBBA: repeal building credits, extend fuels credit, curtail hydrogen."
+    rationales: [environmental_externalities]
+    rationale_evidence: "Not assessed."
+    barriers: [operating_cost_disadvantage, regulatory_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [solar, green_hydrogen, clean_energy_general]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Clean hydrogen is early commercial; residential solar and efficiency mature."
+    implementation_period: "Building credits end after 2025 or mid-2026; 45Z extended to end-2029; 45V requires construction start before 2028 (previously 2033)"
+    policy_intensity: "45V up to $3.11/kg (2024 dollars); 45Z up to $1.00/gal (highway) and aviation cut from $1.75 to $1.00/gal"
+    eligibility: ""
+    conditionality: "45Z lifecycle emissions now exclude indirect land-use change"
+    design_features: [sunset_clause, predictability]
+    complementary_policies: "IIJA hydrogen hubs (not discussed by CRS)"
+    institutional_arrangements: "Budget reconciliation"
+
+findings:
+  - finding_id: buffie2025irab-f1
+    policy_case_id: buffie2025irab-pc1
+    research_question: "How durable was the IRA's demand-side support for electric vehicles?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "All three clean vehicle credits were terminated for vehicles acquired after September 30, 2025, about seven years early. JCT scores the savings over FY2026-2034 at $77.8 billion (new), $7.4 billion (used) and $104.5 billion (commercial); in 2023 the new-vehicle credit had about 488,000 recipients at an average $6,709."
+    mechanism: "Demand-side credits, including the one carrying the battery sourcing conditions, were removed while the 45X supply-side credit was only partly cut."
+    conditions: "IRS let buyers who paid before October 1, 2025 qualify even with later delivery."
+    limitations: "Scores and uptake counts only; no evidence on effects on EV sales or battery investment."
+    design_features_tested: [{feature: sunset_clause, result: "Scheduled 2032 expiry replaced by September 2025 termination."}, {feature: domestic_content, result: "The credit carrying North American sourcing conditions was terminated outright."}]
+    source_location: "pp. 1-2, Table 1 and following paragraph"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: buffie2025irab-f2
+    policy_case_id: buffie2025irab-pc1
+    research_question: "Was charging-infrastructure support retained?"
+    pillar: tools
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The refueling property credit, which the IRA had revived through 2032 and extended to EV chargers, ends for property placed in service after June 2026; JCT scores the revenue gain at $2.0 billion over FY2026-2034."
+    mechanism: "Infrastructure complement to the vehicle credits removed at the same time."
+    conditions: "Property placed in service by June 30, 2026 keeps the credit."
+    limitations: "Score only."
+    design_features_tested: [{feature: sunset_clause, result: "2032 expiry cut to mid-2026."}]
+    source_location: "p. 2, paragraph on the Alternative Fuel Vehicle Refueling Property Credit"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: buffie2025irab-f3
+    policy_case_id: buffie2025irab-pc2
+    research_question: "Were building-sector and residential solar credits retained?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The residential clean energy credit (extended by the IRA to 2034), the home-improvement efficiency credit, the new energy-efficient homes credit and the commercial buildings deduction were all repealed from end-2025 or mid-2026; JCT scores savings of $77.4 billion, $21.2 billion, $5.4 billion and $134 million through FY2034. CRS notes the commercial deduction had low take-up."
+    mechanism: "Household and building credits cut in full."
+    conditions: "Through FY2034."
+    limitations: "Scores only."
+    design_features_tested: [{feature: sunset_clause, result: "Credits ending 2032-2034 terminated after 2025-2026."}]
+    source_location: "p. 2, section 'Residential and Commercial Building Energy Use', last paragraph"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: buffie2025irab-f4
+    policy_case_id: buffie2025irab-pc2
+    research_question: "Was the reversal uniform across fuels and early-stage technologies?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Fuel support moved the other way: the clean fuel production credit was extended from 2027 to 2029, lost its aviation premium, and no longer counts indirect land-use change, at a deficit cost of $25.7 billion (with a small biodiesel credit). The clean hydrogen credit was curtailed by requiring construction before 2028, saving $5.9 billion through FY2034."
+    mechanism: "Agricultural fuel interests protected; an early-stage technology lost its long credit window."
+    conditions: "FY2025-2034 for fuels; through FY2034 for hydrogen."
+    limitations: "Scores only; CRS flags possible higher agricultural emissions from the land-use change rule without quantifying it."
+    design_features_tested: [{feature: sunset_clause, result: "Hydrogen construction-start window cut from 2033 to 2028."}]
+    source_location: "p. 3, section 'Clean Fuel Production'"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: buffie2025irab-e1
+    finding_id: buffie2025irab-f1
+    outcome_measure: "Fiscal savings from repeal of the Clean Vehicle Credit (30D)"
+    treatment_measure: "Termination for vehicles acquired after September 30, 2025"
+    estimate: 77.8
+    unit: "billion USD, FY2026-2034 total"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "JCT conventional estimate (JCX-35-25) as tabulated by CRS"
+    specification: ""
+    time_horizon: "FY2026-2034"
+    baseline: "Present law in July 2025"
+    geography: USA
+    technology: electric_vehicles
+    transferability: "Matches the jct2025estimated-e4 figure (FY2025-2034)."
+    source_location: "p. 1, Table 1, Clean Vehicle Credit row, Fiscal Savings column; note b p. 2"
+    verification_status: draft_extraction
+  - estimate_id: buffie2025irab-e2
+    finding_id: buffie2025irab-f1
+    outcome_measure: "Fiscal savings from repeal of the Credit for Qualified Commercial Clean Vehicles (45W)"
+    treatment_measure: "Termination for vehicles acquired after September 30, 2025"
+    estimate: 104.5
+    unit: "billion USD, FY2026-2034 total"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "JCT conventional estimate (JCX-35-25) as tabulated by CRS"
+    specification: "Column alignment in the PDF table checked with a raw text extraction"
+    time_horizon: "FY2026-2034"
+    baseline: "Present law in July 2025"
+    geography: USA
+    technology: electric_vehicles
+    transferability: "CBO's August 2022 estimate for all three vehicle credits was about $12.5 billion over ten years (tigta2025inflation); windows and baselines differ."
+    source_location: "p. 1, Table 1, Credit for Qualified Commercial Clean Vehicles row, Fiscal Savings column"
+    verification_status: draft_extraction
+  - estimate_id: buffie2025irab-e3
+    finding_id: buffie2025irab-f1
+    outcome_measure: "Recipients of the Clean Vehicle Credit"
+    treatment_measure: "30D credit, tax year 2023"
+    estimate: 487990
+    unit: "recipients (2023); average credit $6,709"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "IRS SOI clean energy tax credit statistics (January 2025) as reported by CRS"
+    specification: ""
+    time_horizon: "Tax year 2023"
+    baseline: ""
+    geography: USA
+    technology: electric_vehicles
+    transferability: "Uptake count; not additional purchases."
+    source_location: "p. 1, Table 1, Clean Vehicle Credit row, Number of Recipients and Credit Value columns"
+    verification_status: draft_extraction

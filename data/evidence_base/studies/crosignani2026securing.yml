@@ -1,0 +1,295 @@
+study:
+  study_id: crosignani2026securing
+  title: "Securing technological leadership? The cost of export controls on firms"
+  authors: ["Crosignani, Matteo", "Han, Lina", "Macchiavelli, Marco", "Silva, Andre F."]
+  year: 2026
+  journal_or_publisher: "Journal of Financial Economics, vol. 175, article 104192"
+  doi: "10.1016/j.jfineco.2025.104192"
+  working_paper_id: "Federal Reserve Bank of New York Staff Report 1096"
+  url: "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1096.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Federal Reserve Bank of New York Staff Report 1096 (April 2024, revised February 2025); the version read", url: "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1096.pdf", relation: earlier_working_paper}
+    - {label: "SSRN working paper, earlier title 'Geopolitical Risk and Decoupling: Evidence from U.S. Export Controls'", url: "https://doi.org/10.2139/ssrn.4563485", relation: earlier_working_paper}
+  summary: >-
+    Firm-level evaluation of US Bureau of Industry and Security export controls that add Chinese firms to the Entity,
+    Military End Use and Unverified lists (events 2010-2022). Using FactSet supplier-customer links, the authors compare
+    US suppliers whose Chinese customers were listed with similar China-exporting suppliers in the same industry and size
+    class, in a stacked difference-in-differences and an event study of stock returns. Controls work as intended in that
+    affected suppliers drop listed customers, but they also cut non-listed Chinese customers, form fewer new Chinese
+    relations, and do not replace them with US or allied customers within three years. Affected suppliers lose market
+    value, revenue, profitability and employment, though not capital expenditure, and face tighter bank credit. Targeted
+    Chinese firms substitute toward domestic Chinese suppliers and toward non-US (notably allied) suppliers. The paper
+    measures costs to US firms only; it does not estimate any security benefit.
+  research_designs: [difference_in_differences, event_study]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [interoperability, resilience]
+  countries: [USA, CHN]
+  technologies: [semiconductors, electronics, manufacturing_general]
+  study_period: "2010-2022 (events); balance sheets 2007-2022; bank loans 2012Q3-2023Q3"
+  funding_conflicts: "Authors at the Federal Reserve Bank of New York, Federal Reserve Board and UMass Amherst; views not those of the Federal Reserve System. Disclosure statements on the FRBNY page; no conflicts noted in the text read."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1096.pdf"
+    - "https://api.crossref.org/works/10.1016/j.jfineco.2025.104192"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via the batch link and Crossref (published JFE version, vol. 175, 2026, confirmed). Read the open FRBNY Staff Report 1096 (revised Feb 2025): abstract, introduction pp. 1-4, sections 4.2-4.3 pp. 20-23, 5.1-5.3 pp. 25-27, section 6 pp. 28-30, Tables 4 and 7. The paywalled JFE version was not read; page numbers refer to the staff report."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Stacked DiD with cohort-specific never/not-yet-treated controls within industry-size cells; event-study pre-periods flat (Figure 2)."}
+    identification_strategy: {rating: moderate, note: "Listing of a customer is plausibly exogenous to the US supplier, but suppliers to listed firms may differ in unobserved China exposure or technology intensity."}
+    measurement_quality: {rating: moderate, note: "FactSet Revere links capture disclosed relations of listed firms only; customer counts, not sales volumes."}
+    counterfactual_credibility: {rating: moderate, note: "Controls are other China exporters; spillovers from controls to them (general China-risk repricing) would bias toward zero."}
+    sample_coverage: {rating: moderate, note: "156 affected publicly listed US suppliers; private firms and small exporters absent."}
+    statistical_uncertainty: {rating: moderate, note: "Standard errors double-clustered by firm and year; several real-outcome effects significant only at 5-10%."}
+    robustness: {rating: moderate, note: "Results hold for TWFE and for the restrictive Entity/MEU list sample; aggregate $130bn is an average times count extrapolation."}
+    external_validity: {rating: moderate, note: "Covers entity-list style controls through 2022, before the October 2022 and later country-wide semiconductor rules."}
+    transparency_reproducibility: {rating: moderate, note: "Hand-collected listing data and commercial FactSet/Compustat data; confidential Y-14Q loan data not replicable outside the Fed."}
+    conflicts_of_interest: {rating: high, note: "High = no concern identified."}
+    neis_relevance: {rating: high, note: "Rare causal evidence on the domestic cost side of export controls and on target substitution."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Treatment depends on having a customer later listed; such suppliers may sell more sensitive goods."}
+    policy_endogeneity: {level: some_concerns, note: "Listings respond to Chinese firms' military links, which may correlate with US supplier trajectories."}
+    reverse_causality: {level: low, note: "US supplier outcomes are unlikely to cause BIS listings."}
+    omitted_variables: {level: some_concerns, note: "Concurrent US-China tariffs and general decoupling after 2018 could affect treated firms differently despite FE."}
+    pre_trend_violation: {level: low, note: "No pre-trends in event-study plots (Figure 2, Figure 4)."}
+    anticipation_effects: {level: low, note: "No significant abnormal returns in the 10 days before announcements (footnote 14, p. 25)."}
+    treatment_heterogeneity: {level: some_concerns, note: "Pools entity-list, MEU and unverified-list events across industries."}
+    spillovers_to_controls: {level: some_concerns, note: "Untreated China exporters may also have been chilled by the policy, understating effects."}
+    survivorship_bias: {level: low, note: "Listed firms followed through the panel; delisting not discussed in the parts read."}
+    publication_bias: {level: unclear, note: "Single study; no pre-registration."}
+    model_dependence: {level: low, note: "Reduced-form; CARs rely on standard factor models but are similar across 3- and 5-factor models."}
+  us_applicability: {rating: high, note: "Directly evaluates US export controls on US firms; the newer, broader semiconductor rules may have larger or different effects."}
+
+policy_cases:
+  - policy_case_id: crosignani2026securing-pc1
+    program: "US Bureau of Industry and Security additions of Chinese firms to the Entity List, Military End Use list and Unverified List"
+    legislation: ["Export Control Reform Act of 2018", "Export Administration Regulations"]
+    instrument_ids: [export_control]
+    objective: "Restrict transfers of US strategic technology to Chinese entities deemed national security or foreign policy risks, preserving US technological leadership"
+    rationales: [coercion_exposure]
+    rationale_evidence: "Security rationale assumed; the paper notes no systematic cost-benefit evidence exists and does not measure security gains."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors, electronics, manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US suppliers at or near the frontier; Chinese targets catching up."
+    implementation_period: "2010-2022"
+    policy_intensity: "Firm-level listings; 156 affected listed US suppliers in the sample"
+    eligibility: "Applies to US exporters selling covered items to listed entities"
+    conditionality: "Licence requirement for exports to listed firms, with re-export liability"
+    design_features: [targeting_precision]
+    complementary_policies: "Not coordinated with allied controls during the sample; the Netherlands restricted ASML exports only years later."
+    institutional_arrangements: "Bureau of Industry and Security, US Department of Commerce"
+
+findings:
+  - finding_id: crosignani2026securing-f1
+    policy_case_id: crosignani2026securing-pc1
+    research_question: "Do export controls cut technology flows to targeted firms, and how far do they spill over to untargeted customers?"
+    pillar: tools
+    outcome_id: dependency_reduction
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "After a Chinese customer is listed, affected US suppliers terminate more relations with Chinese customers, including non-listed ones, and form fewer new Chinese relations. The intended decoupling from targets happens, but it extends well beyond the targeted firms."
+    mechanism: "Re-export liability and a geopolitical-risk wake-up call lead suppliers to exit China more broadly than the list requires."
+    conditions: "Entity/MEU/Unverified list events 2010-2022; publicly listed US suppliers already exporting to China."
+    limitations: "Counts of disclosed relations, not sales values; broad decoupling could be either over-compliance or a sensible risk response."
+    design_features_tested:
+      - {feature: targeting_precision, result: "Firm-specific listings had effects well beyond the listed firms, so precise targeting on paper did not yield narrow effects in practice."}
+    source_location: "Section 4.2, pp. 19-22; Table 4, p. 42; Figure 2"
+    strategic_choices: [secure, preserve]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.2, pp. 20-21 (terminations up incl. non-targeted Chinese customers, fewer new Chinese relations, wake-up-call/re-export interpretation, no pre-trends in Figure 2) and Table 4, p. 42"
+  - finding_id: crosignani2026securing-f2
+    policy_case_id: crosignani2026securing-pc1
+    research_question: "Do export controls lead to reshoring or friendshoring of affected suppliers' customer base?"
+    pillar: tools
+    outcome_id: supplier_diversification
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "In the three years after controls, affected suppliers' total customer counts fall, and the authors find no significant gain in US customers or in customer shares from allied Asia (Korea, Japan, Taiwan, Australia) or the EU. They find no reshoring or friendshoring on the US side."
+    mechanism: "Short-run supply-chain rigidities; lost Chinese customers are hard to replace."
+    conditions: "Three-year horizon after listing."
+    limitations: "Longer-run reallocation not observed; customer counts may miss changes in volume with existing customers."
+    design_features_tested: []
+    source_location: "Section 4.3, pp. 22-23; Tables 5 and 6"
+    strategic_choices: [partner, secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.3, pp. 22-23 (total customers fall; domestic customer count insignificant; Asia-ally and EU shares negative and insignificant; no reshoring or friend-shoring in 3 years)"
+  - finding_id: crosignani2026securing-f3
+    policy_case_id: crosignani2026securing-pc1
+    research_question: "What do export controls cost the domestic firms that make the controlled technologies?"
+    pillar: tools
+    outcome_id: producer_rents
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Affected US suppliers suffer a 2.5% cumulative abnormal stock return over 20 days after the listing announcement, about $857 million per firm and roughly $130 billion across 156 affected firms. Revenues, cash flow, EBIT and employment fall relative to controls, and bank credit terms tighten."
+    mechanism: "Loss of Chinese sales that cannot be quickly replaced."
+    conditions: "Listed US suppliers with Chinese customers added to BIS lists."
+    limitations: "Market-value losses are private costs, not welfare; the aggregate multiplies the average by the number of firms; security benefits are not measured."
+    design_features_tested: []
+    source_location: "Section 5.1, pp. 24-26 (CAR and $857m/$130bn, p. 25, fn. 15); Table 7, p. 45; Section 5.3 and Table 8"
+    strategic_choices: [preserve, secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 5.1, p. 25 and fn. 15 (-2.5% CAR over 20 days, $857m per firm, $130bn across 156 firms), Section 5.2 and Table 7 Panel A, p. 45 (cash flow, revenue, EBIT, employment down), Section 5.3, p. 27 (bank credit tighter)"
+  - finding_id: crosignani2026securing-f4
+    policy_case_id: crosignani2026securing-pc1
+    research_question: "Do export controls reduce the investment of affected domestic firms?"
+    pillar: tools
+    outcome_id: capital_expenditure
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Capital expenditure of affected suppliers does not change significantly, while employment falls. The authors read this as a short-run adjustment rather than a change in long-term investment opportunities."
+    mechanism: "Firms adjust labour, not capital, to the loss of Chinese customers."
+    conditions: "Annual balance-sheet panel 2007-2022."
+    limitations: "Imprecise; a small CapEx effect cannot be ruled out."
+    design_features_tested: []
+    source_location: "Section 5.2, pp. 26-27; Table 7, col. 4, p. 45"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: crosignani2026securing-f5
+    policy_case_id: crosignani2026securing-pc1
+    research_question: "Can targets circumvent unilateral export controls through domestic or third-country suppliers?"
+    pillar: tools
+    outcome_id: trade_diversion
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Targeted Chinese firms keep their total number of suppliers steady by adding domestic Chinese suppliers. Non-US suppliers to targeted firms, especially those in US-allied countries, see revenues rise, consistent with substitution toward uncontrolled foreign sources such as ASML before Dutch restrictions."
+    mechanism: "Unilateral controls leave substitute suppliers in allied countries outside the restriction; state-coordinated Chinese firms reshore quickly."
+    conditions: "Allied export rules not aligned with US listings during the sample."
+    limitations: "Revenue effect for non-US suppliers significant for revenues only, not EBIT; the ASML case is anecdotal."
+    design_features_tested: []
+    source_location: "Section 6, pp. 27-30; Tables 9-11"
+    strategic_choices: [partner, secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 6, pp. 28-30 (targets add domestic Chinese suppliers, total suppliers unchanged; non-US suppliers' revenues rise, EBIT insignificant, stronger for US-allied firms; ASML anecdote). Section 6 starts on p. 27; page range corrected."
+
+effect_estimates:
+  - estimate_id: crosignani2026securing-e1
+    finding_id: crosignani2026securing-f1
+    outcome_measure: "Number of terminated relations with Chinese customers (PPML)"
+    treatment_measure: "Affected x Post (supplier had a customer added to BIS lists in prior year)"
+    estimate: 0.571
+    unit: "PPML coefficient (log points)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.21
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "18,375 observations"
+    estimation_method: "Stacked difference-in-differences, Poisson pseudo maximum likelihood"
+    specification: "Cohort-firm and cohort-SIC-year fixed effects; SE double-clustered by firm and year; significance level read from coefficient/SE because table stars were not legible in the text extraction"
+    time_horizon: "Up to 3 years after listing"
+    baseline: "Never- and not-yet-treated China-exporting US suppliers"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Firm-level entity listings, not country-wide technology rules."
+    source_location: "Table 4, col. 1, p. 42"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, col. 1, p. 42 (0.571, SE 0.21, 18,375 obs; SEs double-clustered by firm and year). Stars not legible; p<0.01 inferred from t of about 2.7 and text calls it significant (p. 21)."
+  - estimate_id: crosignani2026securing-e2
+    finding_id: crosignani2026securing-f3
+    outcome_measure: "Log revenues"
+    treatment_measure: "Affected x Post"
+    estimate: -0.087
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.031
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "32,079 firm-year observations"
+    estimation_method: "Stacked difference-in-differences, OLS"
+    specification: "Cohort-firm and cohort-SIC-size-year FE; full sample"
+    time_horizon: "Post-listing years"
+    baseline: "Never- and not-yet-treated China-exporting US firms"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Listed US firms only."
+    source_location: "Table 7, Panel A, col. 2, p. 45"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 7, Panel A, col. 2, p. 45 (-0.087**, SE 0.031, 32,079 obs); text p. 26 reports an 8.6% revenue decline"
+  - estimate_id: crosignani2026securing-e3
+    finding_id: crosignani2026securing-f3
+    outcome_measure: "Log number of employees"
+    treatment_measure: "Affected x Post"
+    estimate: -0.069
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.031
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "31,899 firm-year observations"
+    estimation_method: "Stacked difference-in-differences, OLS"
+    specification: "Cohort-firm and cohort-SIC-size-year FE; full sample"
+    time_horizon: "Post-listing years"
+    baseline: "Never- and not-yet-treated China-exporting US firms"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Listed US firms only."
+    source_location: "Table 7, Panel A, col. 5, p. 45"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 7, Panel A, col. 5, p. 45 (-0.069**, SE 0.031, 31,899 obs); text p. 26 reports a 6.6% employment decline"
+  - estimate_id: crosignani2026securing-e4
+    finding_id: crosignani2026securing-f3
+    outcome_measure: "Market capitalization loss per affected US supplier"
+    treatment_measure: "Announcement that a Chinese customer is added to BIS lists"
+    estimate: 857
+    unit: "USD million per affected supplier (implied by -2.5% CAR over 20 days)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "156 affected suppliers"
+    estimation_method: "Event study of cumulative abnormal returns (Fama-French factor models)"
+    specification: "Estimation window [-150,-50] days, event window [-10,20]"
+    time_horizon: "20 trading days after announcement"
+    baseline: "Factor-model expected returns"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Private valuation loss, not social cost."
+    source_location: "Section 5.1, p. 25 and footnotes 13 and 15"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 5.1, p. 25, fns. 13 and 15 (-2.5% CAR in 20 days implies $857m per supplier; [-150,-50] estimation and [-10,20] event windows; 156 suppliers, 250 events)"

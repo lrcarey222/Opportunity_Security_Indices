@@ -1,0 +1,286 @@
+study:
+  study_id: branstetter2002research
+  title: "When Do Research Consortia Work Well and Why? Evidence from Japanese Panel Data"
+  authors: ["Branstetter, Lee G.", "Sakakibara, Mariko"]
+  year: 2002
+  journal_or_publisher: "American Economic Review"
+  doi: "10.1257/000282802760015649"
+  working_paper_id: ""
+  url: "https://www.heinz.cmu.edu/faculty-research/profiles/profiles/lee-branstetter/_files/lee_branstetter_aer.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 7972 (2000)", url: "https://doi.org/10.3386/w7972", relation: earlier_working_paper}
+  summary: >-
+    Uses a near-exhaustive list of Japanese government-sponsored inter-firm R&D consortia formed in 1980-1992 and
+    patent counts of participating and comparable non-participating R&D-intensive firms in the targeted technology
+    classes, before, during and after each consortium. Participants' patenting in targeted areas rose relative to the
+    benchmark, but in the specification closest to a difference-in-differences with fixed effects the gain is small
+    (about 5 percent in US patents). Patenting by participants dipped near the official end of consortia and rose
+    afterwards, consistent with firms delaying patents because consortium results had to be assigned to the
+    consortium. Across consortia, outcomes rise with technological proximity (spillover potential) and basic-research
+    orientation; product-market overlap is weakly negative and not robust, and the size of the R&D budget explains
+    little. Participation and consortium design are not randomly assigned.
+  research_designs: [event_study, observational_regression]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [complementarity, additionality]
+  countries: [JPN]
+  technologies: [manufacturing_general]
+  study_period: "Consortia formed 1980-1992; patents 1980-1994 (Japanese and US)"
+  funding_conflicts: "Funded by the Sloan Foundation, Center for Global Partnership, Social Science Research Council, UCLA CIBER and the University of California Academic Senate; part of an NBER project for the US Department of Commerce Advanced Technology Program (p. 143 footnote). No conflicts stated."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.heinz.cmu.edu/faculty-research/profiles/profiles/lee-branstetter/_files/lee_branstetter_aer.pdf"
+    - "https://ideas.repec.org/a/aea/aecrev/v92y2002i1p143-159.html"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via web search (IDEAS/RePEc, NBER listing); the NBER w7972 PDF was blocked to automated download, so read the published AER article (JSTOR copy) posted on the first author's Carnegie Mellon faculty page: abstract, Sections II-III pp. 145-151 (Table 2, Figure 2, fixed-effects text), Section IV pp. 151-156 (Tables 3-4 text and Table 4), and conclusions p. 157. The pdftotext layout of Table 2 is garbled, so only Table 4 coefficients (cleanly aligned) and a textual estimate were recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Participants were chosen by ministries to bring together firms with complementary assets; controls are other R&D-intensive firms, so selection on research prospects is likely."}
+    identification_strategy: {rating: low, note: "Event-time dummies relative to non-participants and a firm/consortium fixed-effects model; no exogenous source of variation in participation or consortium design."}
+    measurement_quality: {rating: moderate, note: "Patents in targeted IPC classes are a partial output proxy; firm-level R&D inputs to consortia are imputed; design characteristics come from a small survey."}
+    counterfactual_credibility: {rating: low, note: "Non-participating 'technologically elite' firms may themselves benefit from consortium spillovers (authors note this in fn. 20)."}
+    sample_coverage: {rating: high, note: "Near-exhaustive list of government-sponsored consortia 1980-1992; nearly 500 firms."}
+    statistical_uncertainty: {rating: moderate, note: "Standard errors reported; characteristic regressions use 531 observations, less than a third of the main sample."}
+    robustness: {rating: moderate, note: "Spillover and basic-research effects survive fixed effects and alternative patent measures; product-market effect does not."}
+    external_validity: {rating: moderate, note: "Japanese 1980s consortia among large incumbents; design lessons plausibly transfer to other research consortia."}
+    transparency_reproducibility: {rating: low, note: "Hand-collected consortium list and survey data; no replication files in the version read."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Tests which design features make publicly organised research consortia productive."}
+  bias_risks:
+    selection_bias: {level: high, note: "Government selected participants and technologies; firms chose to join."}
+    policy_endogeneity: {level: some_concerns, note: "Consortia may be formed in 'hot' technologies; partly absorbed by the common time path for non-participants."}
+    reverse_causality: {level: some_concerns, note: "Firms with rising research capability may be more likely to join."}
+    omitted_variables: {level: some_concerns, note: "Consortium characteristics may proxy for participant quality (authors discuss, p. 155)."}
+    pre_trend_violation: {level: unclear, note: "Pre-project patenting controlled as a level; no formal pre-trend test in sections read."}
+    anticipation_effects: {level: unclear, note: "Not examined."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects differ strongly by consortium design, which is the paper's point."}
+    spillovers_to_controls: {level: some_concerns, note: "Non-participants also raise patenting after inception, possibly from spillovers (fn. 20)."}
+    survivorship_bias: {level: low, note: "Sample of large listed firms with continuous R&D and patent data."}
+    publication_bias: {level: unclear, note: "Not assessable for a single study."}
+    model_dependence: {level: some_concerns, note: "Large time-path effects in Table 2 shrink to about 5 percent in the fixed-effects specification."}
+  us_applicability: {rating: moderate, note: "Relevant to US pre-competitive consortia (e.g. SEMATECH-type, Manufacturing USA, CHIPS NSTC), but Japanese consortia were among large incumbents with a rule assigning patents to the consortium."}
+
+policy_cases:
+  - policy_case_id: branstetter2002research-pc1
+    program: "Japanese government-sponsored inter-firm R&D consortia (MITI and other ministries), formed 1980-1992"
+    legislation: []
+    instrument_ids: [collaborative_research_program, applied_rd_grant]
+    objective: "Raise participating firms' research productivity in targeted technologies by internalising R&D spillovers."
+    rationales: [knowledge_spillovers, coordination_failure]
+    rationale_evidence: "Theory-based rationale (Katz 1986 and successors); the study tests the predicted conditions (spillover potential, product-market rivalry) rather than establishing the market failure itself."
+    barriers: [technical_uncertainty, coordination_failure]
+    country: JPN
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: prototype
+    commercial_maturity: unknown
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Participants were Japan's technologically leading firms."
+    implementation_period: "1980-1992 (consortium duration 1 to 13 years)"
+    policy_intensity: "Government subsidies to consortium R&D; budgets measured per consortium in 1990 yen (Table 1); total not reported in sections read."
+    eligibility: "Firms selected into consortia; since the early 1980s the government sought firms with complementary research assets (p. 145)."
+    conditionality: "Patents arising directly from consortium research were to be assigned to the consortium (p. 150)."
+    design_features: [targeting_precision, competition_discipline, duration]
+    complementary_policies: ""
+    institutional_arrangements: "Ministry-organised consortia (data from Porter et al. 2000 and Sakakibara 1997); varying centralisation of governance."
+
+findings:
+  - finding_id: branstetter2002research-f1
+    policy_case_id: branstetter2002research-pc1
+    research_question: "Do government-sponsored research consortia raise participating firms' innovative output?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Participants' patenting in targeted technologies rises relative to non-participants after consortium inception, but in the fixed-effects specification closest to a difference-in-differences the boost, while statistically significant and persistent, is small."
+    mechanism: "Pooling of complementary research and dissemination of results among members."
+    conditions: "Large R&D-intensive Japanese firms; patents counted in targeted classes."
+    limitations: "Participation not random; the large Table 2 time-path effects overstate the impact relative to the fixed-effects model; non-participants also raise patenting."
+    design_features_tested: []
+    source_location: "Section III.D, pp. 149-151; Table 2, p. 149; Figure 2, p. 150; fixed-effects result p. 151"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section III.D, p. 151 (fixed-effects: statistically significant, persistent boost, on the order of 5 percent; Table 2 implies larger effects)"
+  - finding_id: branstetter2002research-f2
+    policy_case_id: branstetter2002research-pc1
+    research_question: "Do consortium IP rules create perverse incentives?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Participants' relative patenting levels off or declines around years four to eight, when most consortia end, and rises afterwards, which the authors read as firms delaying patents to avoid assigning them to the consortium."
+    mechanism: "Rule assigning consortium-derived patents to the consortium prevented firms appropriating results, inviting strategic delay (moral hazard)."
+    conditions: "Applies where IP from collaborative work must be shared or assigned collectively."
+    limitations: "Interpretation of the time path; alternative explanation that consortium knowledge was absorbed into firms' own programmes after the consortium (fn. 22)."
+    design_features_tested: []
+    source_location: "Section III.D, pp. 150-151; Figure 2, p. 150"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: branstetter2002research-f3
+    policy_case_id: branstetter2002research-pc1
+    research_question: "Does spillover potential among members condition consortium success?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Consortium outcomes are positively and robustly associated with members' technological proximity (spillover potential), including with firm and consortium fixed effects."
+    mechanism: "Members with overlapping research capabilities can absorb each other's results."
+    conditions: "Cross-consortium variation; firm-consortium level with fixed effects."
+    limitations: "Proximity may proxy for participant quality; product-market and technological proximity measured with error."
+    design_features_tested: [{feature: targeting_precision, result: "Consortia that grouped technologically proximate firms performed better."}]
+    source_location: "Section IV, pp. 154-156; Table 3 col. 4 text p. 155; Table 4, p. 156"
+    strategic_choices: [accelerate, partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at text p. 155 (Table 3 col. 4 with firm and consortium fixed effects: technological proximity positive and significant) and Table 4, p. 156 (1.26-1.56 across cols. 1-4)"
+  - finding_id: branstetter2002research-f4
+    policy_case_id: branstetter2002research-pc1
+    research_question: "Does the type of research targeted (basic vs applied) condition consortium success?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Basic-research orientation is the only organisational attribute with a robust positive association with consortium outcomes; centralisation of governance and industry mix are not robust."
+    mechanism: "Basic research lowers effective ex post product-market rivalry among members, so firms cooperate more fully."
+    conditions: "Survey-based consortium averages available for under a third of the main sample."
+    limitations: "Small subsample; survey Likert measures; no consortium fixed effects possible."
+    design_features_tested: [{feature: targeting_precision, result: "Consortia targeting more basic, generic research had better patent outcomes than applied ones."}]
+    source_location: "Section IV, p. 156; Table 4, cols. 1-4, p. 156; conclusions p. 157"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, p. 156 (basic orientation 0.604/0.534, s.e. 0.104/0.122) and text p. 156 ('the only organizational attribute with robust effects')"
+  - finding_id: branstetter2002research-f5
+    policy_case_id: branstetter2002research-pc1
+    research_question: "Does product-market rivalry among members undermine consortia?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Product-market proximity among members is negatively but not significantly related to outcomes with fixed effects, and turns positive and insignificant when organisational characteristics are added."
+    mechanism: "Theory predicts rivals under-invest in shared R&D; the data do not robustly confirm it."
+    conditions: "Firm-consortium level regressions with fixed effects."
+    limitations: "Authors suggest product-market proximity may be measured with more error than technological proximity."
+    design_features_tested: [{feature: competition_discipline, result: "No robust evidence that grouping product-market rivals hurt outcomes."}]
+    source_location: "Section IV, p. 155 (Table 3 col. 4 text, fn. 34); Table 4, p. 156"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, p. 156 (product-market proximity 0.190-0.685, s.e. about 0.5) and text pp. 155-156 (switches sign, indistinguishable from zero)"
+  - finding_id: branstetter2002research-f6
+    policy_case_id: branstetter2002research-pc1
+    research_question: "Does more public money per consortium produce more innovation?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Coefficients on consortium R&D inputs (budget and indirect inputs) are small in magnitude and significance in many specifications; the authors conclude design matters more than the resources spent."
+    mechanism: "Extra money cannot compensate for low spillover potential, rivalry or weak prior capability in the targeted field."
+    conditions: "Imputed firm-level budgets."
+    limitations: "Authors note small coefficients could reflect measurement error in R&D inputs (fn. 36)."
+    design_features_tested: [{feature: generosity, result: "Larger budgets not associated with materially better outcomes."}]
+    source_location: "Section IV, p. 156 (text and fns. 35-36); Table 2 rows for real budget, p. 149; conclusions p. 157"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 156 text and fns. 35-36 (R&D input coefficients small in magnitude and significance; design matters more than resources)"
+
+effect_estimates:
+  - estimate_id: branstetter2002research-e1
+    finding_id: branstetter2002research-f1
+    outcome_measure: "Participants' US patenting in targeted classes relative to non-participants during the consortium"
+    treatment_measure: "Consortium participation"
+    estimate: 5
+    unit: "percent (approximate; 'on the order of 5 percent' as stated in text)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Fixed-effects model with participant-specific consortium-duration dummy and time trends"
+    specification: "Firm-consortium panel, US patents"
+    time_horizon: "Consortium duration"
+    baseline: "Non-participant benchmark time path"
+    geography: JPN
+    technology: manufacturing_general
+    transferability: "Large incumbent firms in 1980s Japan."
+    source_location: "Section III.D, p. 151 (text)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section III.D, p. 151 ('on the order of 5 percent using U.S. patents')"
+  - estimate_id: branstetter2002research-e2
+    finding_id: branstetter2002research-f4
+    outcome_measure: "Change in log firm patenting in targeted area before vs after consortium inception"
+    treatment_measure: "Basic technological orientation index (consortium average, 5-point scale)"
+    estimate: 0.534
+    unit: "coefficient on index (log patents per index point)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.122
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "531"
+    estimation_method: "Linear fixed-effects model (firm fixed effects)"
+    specification: "Table 4 col. 4, with technological and product-market proximity, centralisation and industry mix"
+    time_horizon: "15-year cumulative horizon"
+    baseline: ""
+    geography: JPN
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 4, col. 4, p. 156"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, col. 4, p. 156 (0.534, s.e. 0.122, 531 obs.)"
+  - estimate_id: branstetter2002research-e3
+    finding_id: branstetter2002research-f3
+    outcome_measure: "Change in log firm patenting in targeted area before vs after consortium inception"
+    treatment_measure: "Technological proximity among consortium members"
+    estimate: 1.27
+    unit: "coefficient on proximity measure"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.342
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "531"
+    estimation_method: "Linear fixed-effects model (firm fixed effects)"
+    specification: "Table 4 col. 4"
+    time_horizon: "15-year cumulative horizon"
+    baseline: ""
+    geography: JPN
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 4, col. 4, p. 156"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, col. 4, p. 156 (1.27, s.e. 0.342, 531 obs.)"

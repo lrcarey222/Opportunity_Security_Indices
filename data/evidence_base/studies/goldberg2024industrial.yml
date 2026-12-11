@@ -1,0 +1,224 @@
+study:
+  study_id: goldberg2024industrial
+  title: "Industrial Policy in the Global Semiconductor Sector"
+  authors: ["Goldberg, Pinelopi Koujianou", "Juhasz, Reka", "Lane, Nathaniel", "Lo Forte, Giulia", "Thurk, Jeff"]
+  year: 2024
+  journal_or_publisher: "National Bureau of Economic Research"
+  doi: "10.3386/w32651"
+  working_paper_id: "NBER w32651"
+  url: "https://osf.io/ny3eq/"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "OSF preprint, version dated 28 June 2024 (the version read)", url: "https://doi.org/10.31219/osf.io/ny3eq", relation: same_working_paper_other_series}
+    - {label: "SSRN versions (2024)", url: "https://doi.org/10.2139/ssrn.4888031", relation: same_working_paper_other_series}
+  summary: >-
+    A mixed-method study of semiconductor industrial policy worldwide. It combines a historical review of state support
+    in the US, Japan, Korea, Taiwan, China and others; a natural-language classification of Global Trade Alert policy
+    entries for 2010-2022; and a structural dynamic model of foundry pricing and learning-by-doing estimated on confidential
+    Global Semiconductor Alliance wafer price data for 2004-2014. The history and text analysis show that subsidies are
+    the dominant instrument everywhere and that China is a large but not exceptional subsidiser once market or economy
+    size is accounted for. Outside the US, no semiconductor industry developed without substantial foreign technology. The
+    model finds learning-by-doing far smaller than industry lore at the plant-technology level, larger within firms, and
+    largest across borders, implying much of any subsidy's learning benefit leaks to other countries. The authors call the
+    model a proof of concept.
+  research_designs: [structural_model, historical_comparative, descriptive_statistics]
+  primary_design: structural_model
+  pillars: [sectors, tools]
+  themes: [interoperability]
+  countries: [WLD, USA, CHN, TWN, KOR, JPN]
+  technologies: [semiconductors]
+  study_period: "Policy history to 2024; GTA entries 2010-2022; model data 2004-2014"
+  funding_conflicts: "Juhasz and Lane acknowledge Alfred P. Sloan Foundation funding; proprietary data from the Global Semiconductor Alliance (an industry association)."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://osf.io/ny3eq/download"
+    - "https://api.crossref.org/works?query.bibliographic=Industrial%20Policy%20in%20the%20Global%20Semiconductor%20Sector"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via Crossref (NBER DOI and OSF preprint). The NBER PDF link was unavailable (NBER site IT outage notice), so the identical-title OSF preprint dated 28 June 2024 was read: abstract, introduction pp. 2-6, section 3 lesson on technology transfer p. 14, China comparison pp. 24-25, learning-by-doing results pp. 43-46, conclusion p. 47. Appendix Table I (learning rates) was not read directly; rates are taken from the main text."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Learning rates are identified from price declines inside a dynamic model; the authors say results are driven by pricing trends and warrant skepticism."}
+    identification_strategy: {rating: low, note: "Structural identification; subsidies recovered as country cost residuals relative to Taiwan."}
+    measurement_quality: {rating: moderate, note: "GTA under-covers Chinese subnational finance; wafer price data proprietary and limited to 2004-2014."}
+    counterfactual_credibility: {rating: low, note: "Counterfactual (no learning internalisation) rests on the model; subsidy counterfactuals not yet run."}
+    sample_coverage: {rating: moderate, note: "Global policy coverage, but model data cover foundries only and end in 2014."}
+    statistical_uncertainty: {rating: unclear, note: "Standard errors in the appendix table were not read."}
+    robustness: {rating: low, note: "Authors describe estimates as preliminary; little overlap between GTA and model periods."}
+    external_validity: {rating: moderate, note: "Foundry business model of 2004-2014; leading-edge and post-2020 subsidy race not covered by the model."}
+    transparency_reproducibility: {rating: low, note: "Confidential GSA data; GTA public."}
+    conflicts_of_interest: {rating: high, note: "High = no concern identified; industry data provider is not a funder."}
+    neis_relevance: {rating: high, note: "Directly tests the learning-spillover rationale for semiconductor subsidies and its national capture."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No treatment assignment."}
+    policy_endogeneity: {level: some_concerns, note: "Country cost residuals attributed to subsidies may reflect other country factors."}
+    reverse_causality: {level: not_applicable, note: "No reduced-form treatment effect."}
+    omitted_variables: {level: high, note: "Unobserved cost determinants load onto the subsidy residual and learning terms."}
+    pre_trend_violation: {level: not_applicable, note: "No DiD design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: some_concerns, note: "Learning rates averaged across technologies and countries."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Foundries observed in the GSA data are survivors."}
+    publication_bias: {level: low, note: "Reports results against the authors' and industry priors."}
+    model_dependence: {level: high, note: "Learning and subsidy estimates depend on the dynamic pricing model."}
+  us_applicability: {rating: moderate, note: "Bears on whether CHIPS-era subsidies capture national learning benefits; the model data predate the US leading-edge fab push."}
+
+policy_cases:
+  - policy_case_id: goldberg2024industrial-pc1
+    program: "Government support for the semiconductor industry across major producing countries (subsidies, tax incentives, loans, equity, research programmes), 2010-2022 and historical"
+    legislation: []
+    instrument_ids: [capital_grant, investment_tax_credit, concessional_loan, public_equity, applied_rd_grant, sectoral_policy_package]
+    objective: "Growth, international competitiveness, supply-chain resilience and national security in semiconductors"
+    rationales: [learning_externalities, knowledge_spillovers, supply_chain_resilience]
+    rationale_evidence: "The study tests the learning-by-doing rationale and finds it weaker and less nationally appropriable than assumed."
+    barriers: [high_upfront_capital, limited_production_experience, concentrated_upstream_supply]
+    country: WLD
+    geographic_scale: global
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Followers (China, India, the US at the leading edge of fabrication) lag Taiwan and Korea."
+    implementation_period: "2010-2022 (GTA); history from the 1950s"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [generosity, foreign_investment_treatment]
+    complementary_policies: "Technology transfer via FDI, licensing and research collaboration identified as a necessary complement."
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: goldberg2024industrial-f1
+    policy_case_id: goldberg2024industrial-pc1
+    research_question: "How large are learning-by-doing externalities in semiconductor manufacturing?"
+    pillar: sectors
+    outcome_id: learning
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "Learning-by-doing exists but is much smaller than industry lore and earlier DRAM estimates: about 3.4% for a specific technology, rising to about 4.7% once learning across technologies within a firm is allowed."
+    mechanism: "Experience lowers foundry marginal cost; most is economies of scope within firms."
+    conditions: "Foundry wafer pricing 2004-2014; integrated circuits more heterogeneous than DRAM."
+    limitations: "Identified from slow price declines in the data; authors flag the estimate as preliminary."
+    design_features_tested: []
+    source_location: "Section 6.4, pp. 43-44; Appendix B Table I (last row), cited in text"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 6.4, pp. 43-44 (ca. 3.37% technology-specific, about 4.7% firm-specific, vs 20-30% lore and Irwin-Klenow; low estimate driven by slow price declines) and conclusion p. 47 (results preliminary, 'warrant skepticism')"
+  - finding_id: goldberg2024industrial-f2
+    policy_case_id: goldberg2024industrial-pc1
+    research_question: "Are learning benefits of subsidised production captured nationally?"
+    pillar: sectors
+    outcome_id: cross_border_spillovers
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "Allowing cross-border spillovers nearly doubles the estimated learning rate to around 8%. Much of the learning from production in one country lowers costs elsewhere, so a national subsidy's learning benefit partly accrues to foreign firms."
+    mechanism: "Fabless customers and equipment makers carry process knowledge across foundries in different countries; FDI and licensing."
+    conditions: "Open fabless-foundry model; spillovers can be cut off by deliberate restriction of technology access."
+    limitations: "Model cannot separate channels; identification draws on Chinese entry at the 90nm node."
+    design_features_tested: []
+    source_location: "Section 6.4, p. 44; Section 6.4.2, p. 46; conclusion p. 47"
+    strategic_choices: [partner, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 6.4, p. 44 (learning rate nearly doubles to around 8% with cross-border spillovers, 90nm Chinese entry) and Section 6.4.2, p. 46 (subsidy benefits partly captured abroad; spillovers not automatic, can be cut off). Section 6.4.2 is on p. 46 only; location corrected."
+  - finding_id: goldberg2024industrial-f3
+    policy_case_id: goldberg2024industrial-pc1
+    research_question: "Can subsidies alone build a semiconductor industry without foreign technology?"
+    pillar: sectors
+    outcome_id: competitiveness
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: qualitative_mechanism
+    principal_result: "The historical review finds no case outside the US where a domestic semiconductor industry developed without substantial foreign technology. This helps explain why China, despite generous support, has struggled to reach the frontier compared with US-allied Asian economies."
+    mechanism: "Access to foreign technology through FDI, licensing and research collaboration is a precondition that subsidies cannot replace."
+    conditions: "Historical cases from Japan, Korea, Taiwan and China."
+    limitations: "Historical comparison without a counterfactual."
+    design_features_tested:
+      - {feature: foreign_investment_treatment, result: "Openness to foreign technology accompanied every successful follower case reviewed."}
+    source_location: "Section 3, p. 15; introduction p. 4"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at introduction p. 4 (no case outside the US without substantial foreign technology; explains China's struggle vs US-allied Asian economies) and Section 3, p. 15. Location corrected from p. 14 to p. 15."
+  - finding_id: goldberg2024industrial-f4
+    policy_case_id: goldberg2024industrial-pc1
+    research_question: "Is China an outlier in semiconductor subsidies?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Support rose sharply after 2020 and subsidies are the main form of support in all producing countries. China's support is the largest in absolute terms, but relative to the size of the economy India and Korea spend more, and the model's cost residuals also do not single China out. Measuring support is hard, especially for Chinese subnational finance."
+    mechanism: "Subsidy competition is general, not specific to China."
+    conditions: "GTA 2010-2022 announced values; model residuals 2004-2014."
+    limitations: "GTA misses much Chinese provincial support; announced, not disbursed, amounts."
+    design_features_tested: []
+    source_location: "Section 4, pp. 24-25; Section 6.4, p. 43; conclusion p. 47"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: goldberg2024industrial-e1
+    finding_id: goldberg2024industrial-f1
+    outcome_measure: "Learning rate (cost reduction per doubling of experience) for a specific foundry technology"
+    treatment_measure: "Cumulative production experience, technology-specific"
+    estimate: 3.37
+    unit: "percent learning rate"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Dynamic structural model of foundry pricing with learning-by-doing"
+    specification: "Experience internal to technology; uncertainty in Appendix B Table I not read"
+    time_horizon: "2004-2014"
+    baseline: "No learning"
+    geography: WLD
+    technology: semiconductors
+    transferability: "Structural parameter; foundry integrated circuits only. Text gives 'ca. 3.37%'."
+    source_location: "Section 6.4, p. 43"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 6.4, p. 43 ('ca. 3.37%', technology-specific; pricing data 2004-2014, p. 3). A structural-model parameter estimated from observed prices; no SE given in text."
+  - estimate_id: goldberg2024industrial-e2
+    finding_id: goldberg2024industrial-f2
+    outcome_measure: "Learning rate allowing cross-border spillovers"
+    treatment_measure: "Cumulative production experience, including other countries"
+    estimate: 8
+    unit: "percent learning rate (approximate, 'around 8%')"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Dynamic structural model of foundry pricing with learning-by-doing"
+    specification: "Experience pooled across borders"
+    time_horizon: "2004-2014"
+    baseline: "Firm-specific learning rate of about 4.7%"
+    geography: WLD
+    technology: semiconductors
+    transferability: "Structural parameter; text value is approximate."
+    source_location: "Section 6.4, p. 44"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 6.4, p. 44 ('nearly doubles to around 8%' relative to the about 4.7% firm-specific rate)"

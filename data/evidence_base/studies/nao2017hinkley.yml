@@ -1,0 +1,208 @@
+study:
+  study_id: nao2017hinkley
+  title: "Hinkley Point C"
+  authors: ["National Audit Office"]
+  year: 2017
+  journal_or_publisher: "UK National Audit Office, Report by the Comptroller and Auditor General, HC 40, Session 2017-18"
+  doi: ""
+  working_paper_id: "HC 40, Session 2017-18"
+  url: "https://www.nao.org.uk/reports/hinkley-point-c/"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    The UK audit office's value-for-money review of the government's 2016 deal to support Hinkley Point C, a 3.2 GW
+    two-unit EPR, through a 35-year contract for difference at GBP 92.50/MWh (2012 prices, CPI-indexed). The deal put
+    construction risk on the developer in return for a guaranteed long-term price, a first for nuclear anywhere. NAO
+    finds the department's economic case marginal and weakening: falling fossil-fuel price forecasts raised the
+    expected value of consumer top-up payments roughly fivefold between 2013 and 2016, alternatives became cheaper,
+    and the price was negotiated bilaterally without competition. Loading all construction risk on private investors
+    raised the required return and strike price, and the department did not assess alternative risk-sharing models.
+    The EPR design had no operating reference plant and the strategic benefits claimed had no realisation plan. This is
+    an ex ante audit; it cannot say how the project turned out.
+  research_designs: [government_audit_evaluation, descriptive_statistics, project_finance_model]
+  primary_design: government_audit_evaluation
+  pillars: [tools, institutions]
+  themes: [additionality, political_economy]
+  countries: [GBR]
+  technologies: [nuclear]
+  study_period: "2010-2017"
+  funding_conflicts: "Statutory audit by the independent NAO; no external funding."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.nao.org.uk/wp-content/uploads/2017/06/Hinkley-Point-C.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Not indexed in Crossref/OpenAlex; details taken from the report itself (HC 40, Session 2017-18, June 2017). Read the full Summary (paras 1-26, pp. 6-13), Part One paras 1.16-1.22 and Figure 4 (pp. 22-25), and Part Two paras 2.8 and 2.21-2.23 with footnote 26 (pp. 30, 38-39)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Ex ante audit; no causal claim about outcomes."}
+    identification_strategy: {rating: not_applicable, note: "No causal design."}
+    measurement_quality: {rating: moderate, note: "Top-up payment values are model forecasts very sensitive to wholesale price paths and the discount rate."}
+    counterfactual_credibility: {rating: low, note: "Alternative financing scenarios are illustrative; NAO did not test their feasibility."}
+    sample_coverage: {rating: high, note: "Covers the whole deal and its appraisal."}
+    statistical_uncertainty: {rating: low, note: "Forecast ranges are given but probabilities are not."}
+    robustness: {rating: moderate, note: "Shows sensitivity of payments to discount rates and of strike price to investor returns."}
+    external_validity: {rating: moderate, note: "One FOAK project and one contract design, but the risk-allocation logic applies to any long-term revenue guarantee."}
+    transparency_reproducibility: {rating: high, note: "Methods, data sources and assumptions set out in appendices."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent auditor."}
+    neis_relevance: {rating: high, note: "Direct evidence on long-term revenue guarantees for a FOAK low-carbon technology."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Single case."}
+    policy_endogeneity: {level: not_applicable, note: "No estimation."}
+    reverse_causality: {level: not_applicable, note: "No estimation."}
+    omitted_variables: {level: not_applicable, note: "No estimation."}
+    pre_trend_violation: {level: not_applicable, note: "No estimation."}
+    anticipation_effects: {level: not_applicable, note: "No estimation."}
+    treatment_heterogeneity: {level: not_applicable, note: "Single project."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "Single project."}
+    publication_bias: {level: low, note: "Mandated audit."}
+    model_dependence: {level: high, note: "The GBP 30bn figure uses a 0.7 percent discount rate; the department's 3.5 percent Green Book rate gives GBP 11-21bn."}
+  us_applicability: {rating: moderate, note: "US nuclear support uses tax credits and loan guarantees, not CfDs, but the lessons on risk allocation, bilateral pricing and FOAK construction risk transfer."}
+
+policy_cases:
+  - policy_case_id: nao2017hinkley-pc1
+    program: "Hinkley Point C contract for difference with NNB Generation Company (EDF and CGN)"
+    legislation: ["Energy Act 2013 (UK) CfD regime"]
+    instrument_ids: [contract_for_difference, revenue_guarantee]
+    objective: "Secure new low-carbon, firm generating capacity to meet decarbonisation and security-of-supply goals at least cost."
+    rationales: [environmental_externalities, supply_chain_resilience, financial_market_failure]
+    rationale_evidence: "The department's strategic case is described; NAO notes most independent views support some nuclear in a least-cost route but finds the economic case for this deal marginal."
+    barriers: [construction_risk, high_cost_of_capital, high_upfront_capital, commercial_uncertainty]
+    country: GBR
+    geographic_scale: project
+    technologies: [nuclear]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: first_commercial
+    commercial_maturity: first_commercial
+    industrial_maturity: first_commercial
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "No EPR was operating anywhere at the time; EPRs in France and Finland were late and over budget. First UK new build in a generation."
+    implementation_period: "Terms agreed October 2013; deal signed 2016; 35-year CfD from operation"
+    policy_intensity: "Strike price GBP 92.50/MWh (2012 prices, CPI-indexed) for 35 years; about GBP 18bn construction cost"
+    eligibility: "Bilateral deal with the only developer ready in 2012."
+    conditionality: "Payments only on generation, so the developer bears construction risk; construction and equity gain-share clauses; capped waste-transfer price."
+    design_features: [risk_sharing, duration, generosity, competitive_allocation, clawbacks]
+    complementary_policies: "Funded Decommissioning Programme; proposed Infrastructure UK guarantee; carbon price floor."
+    institutional_arrangements: "Department for Business, Energy and Industrial Strategy negotiated; Low Carbon Contracts Company is counterparty and oversees construction."
+
+findings:
+  - finding_id: nao2017hinkley-f1
+    policy_case_id: nao2017hinkley-pc1
+    research_question: "How exposed are consumers to a long-term revenue guarantee for a FOAK technology?"
+    pillar: tools
+    outcome_id: public_financial_exposure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Because projected wholesale and fossil-fuel prices fell, the present value of expected CfD top-up payments rose from about GBP 6bn when terms were agreed in October 2013 to GBP 30bn in March 2016; the department's own range at its higher discount rate was GBP 11-21bn."
+    mechanism: "A fixed strike price over 35 years leaves consumers paying the gap whenever market prices fall below it."
+    conditions: "Long contract term, fixed real price, falling market prices."
+    limitations: "Forecast values, highly sensitive to the discount rate and price path; NAO noted it will be decades before value for money is known."
+    design_features_tested: [{feature: duration, result: "The 35-year term spread costs but locked consumers in as alternatives became cheaper."}]
+    source_location: "Summary para 14, p. 10; Part Two para 2.22 and footnote 26, p. 37"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: content confirmed (GBP 6bn to 30bn; department range 11-21bn at 3.5 percent); corrected source_location: para 2.22 and footnote 26 are on printed p. 37, not pp. 38-39."
+  - finding_id: nao2017hinkley-f2
+    policy_case_id: nao2017hinkley-pc1
+    research_question: "Does placing all FOAK construction risk on private investors give value for money?"
+    pillar: tools
+    outcome_id: consumer_prices
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "NAO's sensitivity analysis shows the strike price rises steeply with investors' required return, so financing and risk-sharing models with more public risk could have cut consumer costs substantially; the department did not assess whether the lower cost would outweigh the extra public exposure."
+    mechanism: "Investors bearing construction risk need about a 9 percent return (against near-gilt rates if the public bears risk), and the strike price must cover it."
+    conditions: "Capital-intensive projects where financing cost dominates lifetime cost."
+    limitations: "Illustrative; NAO did not assess feasibility, state-aid compliance or balance-sheet treatment of alternatives."
+    design_features_tested: [{feature: risk_sharing, result: "Full private construction risk protected taxpayers from overruns but raised the price consumers pay."}]
+    source_location: "Summary para 9, p. 8; Part One paras 1.16-1.19 and Figure 4, pp. 22-23"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: content confirmed at Summary para 9 and paras 1.16-1.19, Figure 4 (pp. 22-23); corrected source_location: para 9 is on printed p. 8 only."
+  - finding_id: nao2017hinkley-f3
+    policy_case_id: nao2017hinkley-pc1
+    research_question: "What did bilateral, non-competitive price setting cost?"
+    pillar: institutions
+    outcome_id: procurement_efficiency
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The government negotiated bilaterally with EDF instead of waiting for competing nuclear developers; renewables auctions from 2014 showed competition delivers much lower strike prices. HPC looked competitive partly because the contract was longer than the standard 15 years; a standard-length CfD would have needed about GBP 113/MWh."
+    mechanism: "A single ready developer and fear of delay left the government little bargaining power; once terms were agreed, walking away carried investor-confidence and diplomatic costs."
+    conditions: "Thin supplier market for FOAK nuclear."
+    limitations: "NAO accepts there was no competing developer ready in 2012."
+    design_features_tested: [{feature: competitive_allocation, result: "Absent; NAO contrasts with lower prices from competitive renewables auctions."}]
+    source_location: "Summary paras 10 and 15, pp. 8 and 10; Part Two para 2.8, p. 29"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: content confirmed (bilateral negotiation; renewables auctions since 2014; 15-year CfD would need about GBP 113/MWh, 2012 prices); corrected source_location: para 10 is on p. 8, para 15 on p. 10, para 2.8 on p. 29."
+  - finding_id: nao2017hinkley-f4
+    policy_case_id: nao2017hinkley-pc1
+    research_question: "Does a revenue-only contract really transfer FOAK construction risk?"
+    pillar: tools
+    outcome_id: construction
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The EPR design had no operating reference plant and earlier EPRs in France and Finland ran late and over budget; with EDF's finances weakened, NAO judged there was a risk the developer would seek more support and that construction risk could shift back to consumers or taxpayers."
+    mechanism: "If an energy-security-critical project falters, government faces pressure to renegotiate or fund alternatives."
+    conditions: "FOAK design, single financially stretched sponsor."
+    limitations: "Prospective risk assessment, not an observed outcome."
+    design_features_tested: [{feature: risk_sharing, result: "Contractual risk transfer may not hold in practice for strategically critical projects."}]
+    source_location: "Summary paras 18-21 and 25, pp. 11-12"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: content confirmed (no operating EPR; EPRs in France, Finland and China delayed; EDF finances; risk of further support); corrected source_location: paras 18-21 and 25 are on printed pp. 11-12."
+  - finding_id: nao2017hinkley-f5
+    policy_case_id: nao2017hinkley-pc1
+    research_question: "Were claimed industrial and strategic benefits planned for and tracked?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "As the economic case weakened, the department leaned more on unquantified strategic benefits such as a follow-on pipeline and UK supply-chain development, yet had no benefit-realisation plan and could not oblige the developer to use UK suppliers."
+    mechanism: "Competition rules limited supply-chain conditions; benefits were asserted rather than designed into the contract."
+    conditions: "Single-project support justified by programme-level benefits."
+    limitations: "Audit judgement; no measurement of supply-chain outcomes."
+    design_features_tested: [{feature: domestic_content, result: "Not available to the department under competition rules."}, {feature: review_mechanism, result: "No benefit-realisation plan."}]
+    source_location: "Summary para 17, p. 11"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: content confirmed; corrected source_location: Summary para 17 is on printed p. 11."
+
+effect_estimates:
+  - estimate_id: nao2017hinkley-e1
+    finding_id: nao2017hinkley-f1
+    outcome_measure: "Present value of expected future CfD top-up payments for HPC"
+    treatment_measure: "None (forecast under the agreed CfD)"
+    estimate: 30
+    unit: "billion GBP, present value discounted to 2015 in 2015-16 prices at 0.7 percent"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "One project"
+    estimation_method: "NAO forecast using BEIS wholesale price projections (March 2016)"
+    specification: "Department's own range GBP 11-21bn at the Green Book 3.5 percent rate"
+    time_horizon: "35-year contract"
+    baseline: "About GBP 6bn when terms were agreed (October 2013)"
+    geography: GBR
+    technology: nuclear
+    transferability: "Project-specific forecast."
+    source_location: "Part Two para 2.22 and footnote 26, p. 37; Summary para 14, p. 10"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: value, units, discount rates and baseline confirmed; corrected source_location: para 2.22 and footnote 26 are on printed p. 37."

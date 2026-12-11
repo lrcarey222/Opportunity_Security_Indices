@@ -1,0 +1,222 @@
+study:
+  study_id: brown2017finance
+  title: "Finance and Growth at the Firm Level: Evidence from SBA Loans"
+  authors: ["Brown, J. David", "Earle, John S."]
+  year: 2017
+  journal_or_publisher: "The Journal of Finance 72(3): 1039-1080"
+  doi: "10.1111/jofi.12492"
+  working_paper_id: "IZA DP No. 9267"
+  url: "https://docs.iza.org/dp9267.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "IZA Discussion Paper 9267 (August 2015), the version read", url: "https://docs.iza.org/dp9267.pdf", relation: earlier_working_paper}
+    - {label: "SSRN 2641184 (July 2016 accepted version, hosted by SBA)", url: "https://www.sba.gov/sites/default/files/2020-11/SSRN-id2641184.pdf", relation: accepted_manuscript}
+  summary: >-
+    Links every SBA 7(a) and 504 loan from 1991-2009 to the Census Longitudinal Business Database and compares
+    recipients with controls matched exactly on age, size, industry and year and by propensity score on
+    employment history. Treatment intensity is the loan amount. Instruments capture local access to SBA Preferred
+    Lender Program banks through their branch networks. OLS and IV estimates agree: about 3-4 extra jobs per USD 1
+    million of loans over the first three years, rising further by year five. Effects are smaller where local credit
+    is plentiful. Displacement of nearby competitors is modest. Exit does not drive the results. Estimated job
+    creation is only 21-37 percent of the jobs applicants claimed. The rough cost to government (defaults plus
+    administration minus fees) is USD 8,200-18,000 per job. The authors say this is not a cost-benefit analysis.
+  research_designs: [instrumental_variables, observational_regression]
+  primary_design: instrumental_variables
+  pillars: [tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [economy_wide]
+  study_period: "1991-2009 loans; employment tracked to t+5"
+  funding_conflicts: "First author at the US Census Bureau; IZA DP disclaimer. Funding not stated in pages read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://docs.iza.org/dp9267.pdf", "https://api.crossref.org/works?query.bibliographic=Brown+Earle+Finance+and+Growth+at+the+Firm+Level+SBA", "https://econpapers.repec.org/RePEc:iza:izadps:dp9267"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via web search (IZA, EconPapers listing the JF 2017 publication); SSRN/SBA copy returned a bot page. Read the IZA DP 9267 (Aug 2015): abstract, introduction pp. 1-4, results pp. 20-25, conclusion p. 25, Tables 5-7 pp. 39-41. The published JF version may differ in numbers; estimates here are from the DP."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Matching plus firm-control FE plus IV; OLS and IV agree, but IV pre-trends are clean for only one of five instruments."}
+    identification_strategy: {rating: moderate, note: "Instruments assume PLP banks do not choose locations to pursue SBA business; plausible but untestable."}
+    measurement_quality: {rating: high, note: "Administrative universe of loans and employer records."}
+    counterfactual_credibility: {rating: moderate, note: "Exact and propensity-score matching on pre-loan employment history; unobserved project quality may differ."}
+    sample_coverage: {rating: high, note: "All 7(a) and 504 loans 1992-2009 linked to the LBD."}
+    statistical_uncertainty: {rating: high, note: "SEs reported; strong first stages (F 600-2,484)."}
+    robustness: {rating: high, note: "Stable across five instruments, controls for local growth and credit, exit imputation, programme split."}
+    external_validity: {rating: moderate, note: "Small-business working-capital and real-estate loans; not large first-of-a-kind industrial projects."}
+    transparency_reproducibility: {rating: low, note: "Confidential Census and SBA data; replication requires FSRDC access."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: moderate, note: "Best US causal estimate of loan-guarantee additionality, but for small firms rather than strategic industries."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Lenders and borrowers select into SBA loans; matching and IV address observable and some unobservable selection."}
+    policy_endogeneity: {level: low, note: "Loan supply instruments based on bank networks set outside the local market."}
+    reverse_causality: {level: low, note: "Pre-loan trends examined; growth measured after loan."}
+    omitted_variables: {level: some_concerns, note: "Local demand shocks controlled with county-industry growth; residual firm-level shocks possible."}
+    pre_trend_violation: {level: some_concerns, note: "Some IV specifications show significant pre-loan coefficients."}
+    anticipation_effects: {level: low, note: "Pre-period defined as t-3 to t-1."}
+    treatment_heterogeneity: {level: some_concerns, note: "Cyclical heterogeneity inconsistent between OLS and IV."}
+    spillovers_to_controls: {level: some_concerns, note: "Displacement tested in non-tradables: about 10 percent of effect, imprecise."}
+    survivorship_bias: {level: low, note: "Exit imputed as zero employment; results similar."}
+    publication_bias: {level: low, note: "Large administrative study; estimate not selected on significance."}
+    model_dependence: {level: low, note: "OLS, matched-sample and IV estimates bracket each other."}
+  us_applicability: {rating: high, note: "US federal guarantee programme; mechanism relevant to guarantee design, though recipients are small firms, not strategic manufacturers."}
+
+policy_cases:
+  - policy_case_id: brown2017finance-pc1
+    program: "SBA 7(a) and 504 loan guarantee programmes"
+    legislation: ["Small Business Act 7(a)", "Small Business Investment Act 504"]
+    instrument_ids: [loan_guarantee]
+    objective: "Increase access to credit for small businesses that cannot obtain conventional loans, to grow businesses and create jobs."
+    rationales: [financial_market_failure, information_asymmetry]
+    rationale_evidence: "Positive employment effects of loan amount, larger where local credit is scarce, are consistent with pre-loan credit constraints (indirect test)."
+    barriers: [limited_access_to_finance]
+    country: USA
+    geographic_scale: national
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1992-2009"
+    policy_intensity: "USD 230bn (2010 dollars) of 7(a) and 504 loans in FY1992-2007"
+    eligibility: "Firms below SBA size standards that have exhausted conventional sources ('credit elsewhere' test)."
+    conditionality: "Guarantee of 50-85 percent of 7(a) loans; 504 combines bank loan, SBA-guaranteed debenture (40 percent) and borrower equity."
+    design_features: [risk_sharing, eligibility, firm_size]
+    complementary_policies: ""
+    institutional_arrangements: "Delegated underwriting to Preferred Lender Program banks."
+
+findings:
+  - finding_id: brown2017finance-f1
+    policy_case_id: brown2017finance-pc1
+    research_question: "Do government loan guarantees raise recipient employment (are they additional)?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Each USD 1 million of SBA-backed loans raised recipient employment by about 3-4 jobs on average over the first three post-loan years; IV estimates (2.8-4.2) bracket the OLS estimate (3.0), and effects rise to roughly 4-9 jobs by year five."
+    mechanism: "Relaxing pre-existing credit constraints; capital and labour act as complements."
+    conditions: "Small US firms with delegated bank underwriting."
+    limitations: "Identification relies on PLP bank branch geography being unrelated to SBA demand; firm-level only."
+    design_features_tested: []
+    source_location: "Table 5, p. 39; Table 6, p. 40; text pp. 20-21; conclusion p. 25"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, p. 39 (OLS 2.999, IV 4.159), Table 6, p. 40 (IV 2.764-3.911) and text p. 21 (IV 2.8-4.2 bracket OLS 3.0; t+5 effects 4.2 to 9, most near 6)"
+  - finding_id: brown2017finance-f2
+    policy_case_id: brown2017finance-pc1
+    research_question: "Are guarantee effects smaller where private credit is plentiful (additionality varies with market conditions)?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Employment effects of SBA loans are smaller in counties where local small-business credit (CRA lending per firm) is more plentiful; evidence on business-cycle variation is inconsistent between OLS (counter-cyclical) and IV (mostly pro-cyclical)."
+    mechanism: "Declining marginal benefit of guarantees as private credit availability rises."
+    conditions: "Heterogeneity by county-year CRA lending measures."
+    limitations: "CRA measures imperfectly capture credit access; cyclical results conflict."
+    design_features_tested: [{feature: targeting_precision, result: "Additionality is higher where local credit is scarce."}]
+    source_location: "Tables 8-9 discussed in Section 5, p. 22; conclusion p. 25"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 5 text p. 22 (Table 8: OLS counter-cyclical, IV mostly pro-cyclical, inconsistent; Table 9: smaller effects where CRA credit per firm is higher) and Table 9, p. 43 (interactions -1.047 to -8.827, all negative)"
+  - finding_id: brown2017finance-f3
+    policy_case_id: brown2017finance-pc1
+    research_question: "Do official programme job claims match estimated causal job creation?"
+    pillar: institutions
+    outcome_id: employment
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Estimated total job creation from 1992-2007 loans (1.0-2.1 million by year five, about 0.9-1.9 million net of displacement) is only 21-37 percent of the 5.6 million jobs applicants projected, which underlie SBA's reported jobs-supported figures."
+    mechanism: "Self-reported applicant job projections overstate additional jobs."
+    conditions: "Applies to programme reporting that sums applicant projections."
+    limitations: "Aggregation applies average coefficients to total loan volume; rough calculation."
+    design_features_tested: [{feature: review_mechanism, result: "Programme self-reporting substantially overstates causal job effects."}]
+    source_location: "Section 5, p. 24 (Figure 6 discussion)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 24 (t+5 jobs 1.2-2.1 million IV, 1.0 million OLS; applicants projected 5.6 million; 21-37 percent; net 0.9-1.9 million after 10 percent displacement) and footnote 30 (SBA jobs figure based on applicant projections)"
+  - finding_id: brown2017finance-f4
+    policy_case_id: brown2017finance-pc1
+    research_question: "What is the fiscal cost per job of loan guarantees?"
+    pillar: tools
+    outcome_id: cost_per_job
+    effect_sign: not_applicable
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Defaults (USD 18.9bn) plus administration (about USD 2.3bn) minus guarantee fees (about USD 3.6bn) imply a net government cost of about USD 17.6bn for 1992-2007 loans, or roughly USD 8,200-18,000 per job created within five years; displacement appears small (about 10 percent of the effect in non-tradables)."
+    mechanism: ""
+    conditions: "Cost on cash default basis, not fair value; fees imputed at post-2008 schedules."
+    limitations: "Not a cost-benefit analysis; cost excludes the market-risk cost highlighted by fair-value accounting and any cost of capital."
+    design_features_tested: [{feature: risk_sharing, result: "Partial guarantees with fees produced a modest net fiscal cost per job relative to other job programmes."}]
+    source_location: "Section 5, pp. 23-25 (Table 10 discussion, Figure 7)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at pp. 24-25 (defaults 18.934bn, admin 2.262bn, fees 3.643bn, net 17.553bn, 2010 USD; USD 8,200-18,000 per job, Figure 7) and p. 23 (displacement about 10 percent, Table 10)"
+
+effect_estimates:
+  - estimate_id: brown2017finance-e1
+    finding_id: brown2017finance-f1
+    outcome_measure: "Change in average employment (t+1..t+3 minus t-3..t-1)"
+    treatment_measure: "SBA loan amount, millions of 2010 USD"
+    estimate: 2.999
+    unit: "jobs per USD 1 million of loans"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.067
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "4,738,900 observations; 161,600 SBA firms"
+    estimation_method: "Kernel-weighted matched regression with treated-control FE (OLS)"
+    specification: "Base specification, no extra controls"
+    time_horizon: "First three post-loan years"
+    baseline: "Matched non-recipient firms"
+    geography: USA
+    technology: economy_wide
+    transferability: "Small-firm credit; not first-of-a-kind industrial project finance."
+    source_location: "Table 5, OLS col. 1, p. 39 (IZA DP 9267)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, OLS col. 1, p. 39 (2.999, s.e. 0.067; N 4,738,900; 161,600 SBA firms)"
+  - estimate_id: brown2017finance-e2
+    finding_id: brown2017finance-f1
+    outcome_measure: "Change in average employment (t+1..t+3 minus t-3..t-1)"
+    treatment_measure: "SBA loan amount, millions of 2010 USD, instrumented"
+    estimate: 4.159
+    unit: "jobs per USD 1 million of loans"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 1.054
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "4,738,900 observations; 161,600 SBA firms"
+    estimation_method: "IV with BranchShareCounty*SumSharesIV instrument; first-stage F 882.84"
+    specification: "Base IV specification; other IVs give 2.8-3.9 (Table 6)"
+    time_horizon: "First three post-loan years"
+    baseline: "Matched non-recipient firms"
+    geography: USA
+    technology: economy_wide
+    transferability: ""
+    source_location: "Table 5, IV panel col. 1, p. 39 (IZA DP 9267)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, IV col. 1, p. 39 (4.159, s.e. 1.054; first-stage F 882.84) and Table 6, p. 40 (2.764-3.911)"

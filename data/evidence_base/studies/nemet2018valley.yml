@@ -1,0 +1,241 @@
+study:
+  study_id: nemet2018valley
+  title: "The valley of death, the technology pork barrel, and public support for large demonstration projects"
+  authors: ["Nemet, Gregory F.", "Zipperer, Vera", "Kraus, Martina"]
+  year: 2018
+  journal_or_publisher: "Energy Policy 119, 154-167"
+  doi: "10.1016/j.enpol.2018.04.008"
+  working_paper_id: "DIW Berlin Discussion Paper 1601"
+  url: "https://ideas.repec.org/p/diw/diwwpp/dp1601.html"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "DIW Berlin Discussion Paper 1601 (2016) (version read)", url: "https://www.diw.de/documents/publikationen/73/diw_01.c.540709.de/dp1601.pdf", relation: earlier_working_paper}
+    - {label: "SSRN 2818837 (2016)", url: "https://doi.org/10.2139/ssrn.2818837", relation: earlier_working_paper}
+  summary: >-
+    Weighs two opposing heuristics for public support of large demonstrations: the 'valley of death' (private
+    investment is too weak because of low appropriability, lumpy capital, unproven reliability and uncertain markets)
+    and the 'technology pork barrel' (governments run such projects badly). The authors code 511 demonstration
+    projects from 1940-2015 across nine areas, including nuclear, wind, solar thermal, power and industrial CCS, steel,
+    cement, synfuels and cellulosic biofuels. Over a third were cancelled, nuclear most often; demonstrations
+    repeatedly came online just as their target market prices collapsed; public shares varied widely with no
+    detectable determinants; and almost no project performance data are public. Upscaling everywhere took years, and
+    the authors favour iterative upscaling, learning objectives, private co-investment and robust demand pull. The
+    pork-barrel hypothesis is discussed from the literature rather than tested on the data.
+  research_designs: [descriptive_statistics, literature_review, historical_comparative, observational_regression]
+  primary_design: descriptive_statistics
+  pillars: [tools, institutions]
+  themes: [sequencing, political_economy, complementarity]
+  countries: [WLD]
+  technologies: [nuclear, wind, solar, coal, steel, heavy_industry, oil, clean_energy_general]
+  study_period: "1940-2015"
+  funding_conflicts: "Not reported in the discussion paper; authors at University of Wisconsin-Madison and DIW Berlin."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://www.diw.de/documents/publikationen/73/diw_01.c.540709.de/dp1601.pdf", "https://api.crossref.org/works/10.1016/j.enpol.2018.04.008", "https://api.openalex.org/works/doi:10.1016/j.enpol.2018.04.008"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Crossref/OpenAlex confirm Energy Policy 119 (2018). The SSRN link in the batch was not used; read the open DIW Discussion Paper 1601 (2016) found via RePEc: abstract, data section (pp. 19-20), Section 4 results (pp. 21-30) and Section 5 conclusions (pp. 31-34). The published version may differ. The batch description says the paper tests pork-barrel selection; the DP does not test it empirically."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Descriptive coding; no causal claims beyond descriptive patterns."}
+    identification_strategy: {rating: not_applicable, note: "No identification strategy."}
+    measurement_quality: {rating: low, note: "Cancellation coding is coarse (nuclear lifetimes under 30 years count as cancellations); public-share data exist for about 100 projects; performance data essentially unavailable."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: moderate, note: "511 projects over 75 years, but selected from well-documented government efforts in nine areas."}
+    statistical_uncertainty: {rating: low, note: "Fractional logit on about 100 observations with eight technology dummies; authors flag type II error risk."}
+    robustness: {rating: low, note: "Few sensitivity checks reported."}
+    external_validity: {rating: moderate, note: "Broad cross-technology base rates, but older projects dominate."}
+    transparency_reproducibility: {rating: moderate, note: "Project list in supporting information; coding rules described."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Gives base rates of cancellation and market-timing failure for FOAK demonstrations."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Well-documented projects are over-represented; obscure failures may be missing."}
+    policy_endogeneity: {level: not_applicable, note: "No estimation of policy effects."}
+    reverse_causality: {level: not_applicable, note: "No estimation of policy effects."}
+    omitted_variables: {level: some_concerns, note: "Bivariate comparisons of public share omit project-level differences."}
+    pre_trend_violation: {level: not_applicable, note: "No difference-in-differences design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: high, note: "Pools nuclear plants, wind turbines and biofuel plants with very different scales and risks."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "Cancelled projects are explicitly coded."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: some_concerns, note: "Cancellation definitions drive the headline rate."}
+  us_applicability: {rating: high, note: "Many cases are US programmes (synfuels, CCS, nuclear, wind) and the lessons map onto OCED demonstrations."}
+
+policy_cases:
+  - policy_case_id: nemet2018valley-pc1
+    program: "Public support for large energy and industrial demonstration projects in nine technology areas, 1940-2015"
+    legislation: []
+    instrument_ids: [technology_demonstration_grant, foak_project_support]
+    objective: "Move non-incremental low-carbon or energy-security technologies from pilot to commercial scale."
+    rationales: [knowledge_spillovers, financial_market_failure, technological_option_value]
+    rationale_evidence: "Argued from the literature (low appropriability, lumpy investment, unproven reliability, uncertain markets); not tested."
+    barriers: [technical_uncertainty, commercial_uncertainty, demand_uncertainty, high_upfront_capital, commodity_price_volatility]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [nuclear, wind, solar, coal, steel, heavy_industry, oil, clean_energy_general]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: demonstration
+    commercial_maturity: demonstration
+    industrial_maturity: prototype
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1940-2015"
+    policy_intensity: "Median public share of project cost 64 percent where known"
+    eligibility: ""
+    conditionality: ""
+    design_features: [risk_sharing, milestone_disbursement]
+    complementary_policies: "Demand-pull policies (carbon prices, production targets) varied across cases."
+    institutional_arrangements: "National governments, mainly US and European."
+
+findings:
+  - finding_id: nemet2018valley-f1
+    policy_case_id: nemet2018valley-pc1
+    research_question: "How often do publicly supported large demonstrations fail to complete or keep operating?"
+    pillar: tools
+    outcome_id: operating_facilities
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "36 percent of the 511 projects were cancelled, with nuclear plants the most often; 27 percent of cancelled projects never came online, and those cancelled after coming online had taken more than twice the mean time to build."
+    mechanism: "Long construction exposes projects to market and political change before they can prove themselves."
+    conditions: "Large, lumpy, first-of-a-kind projects."
+    limitations: "Coarse cancellation coding (nuclear lifetimes under 30 years counted as cancellations); no comparison with privately funded projects."
+    design_features_tested: []
+    source_location: "Section 4.1, p. 21"
+    strategic_choices: [watch, accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, p. 21 (36 percent cancelled; 27 percent before online; 5.3 years, more than double mean construction time)"
+  - finding_id: nemet2018valley-f2
+    policy_case_id: nemet2018valley-pc1
+    research_question: "Why do technically successful demonstrations fail commercially?"
+    pillar: tools
+    outcome_id: commercialization
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Demonstrations were repeatedly planned when prices and expectations were high and came online as markets collapsed: synfuels with the oil price fall (one project survived), solar thermal and cellulosic biofuels, and CCS with the EU ETS price crash. For synfuels the authors attribute the failure to the oil price drop rather than to technical underperformance."
+    mechanism: "Lags between project start and operation make demonstrations vulnerable to volatile commodity and carbon prices."
+    conditions: "Technologies whose viability depends on oil, gas or carbon prices."
+    limitations: "Pattern read from price charts for a few technology areas; not a statistical test."
+    design_features_tested: []
+    source_location: "Section 4.6 and Figures 8-10, pp. 28-30"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: pattern confirmed at Section 4.6 and Figures 8-10, pp. 28-30; corrected principal_result: the 'not technical, but commercial' attribution is made for synfuels only, not for all demonstration failures."
+  - finding_id: nemet2018valley-f3
+    policy_case_id: nemet2018valley-pc1
+    research_question: "How much do public funds carry in demonstrations, and what explains the share?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "The median public share of project spending was 64 percent (interquartile range 29-80 percent), with wide dispersion in every area; fractional logit models found no significant determinants of the public share, including project budget or market prices."
+    mechanism: ""
+    conditions: "Projects with public-share data (about 100); nuclear excluded for lack of data."
+    limitations: "Small sample and low power; the authors note type II error risk."
+    design_features_tested: [{feature: risk_sharing, result: "Public share is not systematically related to project size or market conditions."}]
+    source_location: "Section 4.3 and Figures 3-4, pp. 23-24"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.3, pp. 23-24 (median 64 percent, 25-75th 29-80 percent; fractional logit no significant results, budget slightly significant at 10 percent in two of seven)"
+  - finding_id: nemet2018valley-f4
+    policy_case_id: nemet2018valley-pc1
+    research_question: "Do public demonstrations generate and disclose learning?"
+    pillar: institutions
+    outcome_id: learning
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The authors could not obtain performance data for anything near a representative sample, and only about 60 percent of projects with coded motivations named learning as an objective; production and proving goals were as common as learning goals."
+    mechanism: "Programmes set production-oriented goals and did not require monitoring or public reporting of performance."
+    conditions: "Historical programmes without disclosure requirements."
+    limitations: "Absence of public data does not prove learning did not occur."
+    design_features_tested: [{feature: review_mechanism, result: "Performance reporting largely absent; authors recommend it as a condition of support."}]
+    source_location: "Section 4.5, p. 25; Section 5.1, pp. 31-32"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.5, p. 25 (no representative performance data) and Section 5.1, p. 31 (only 60 percent named learning)"
+  - finding_id: nemet2018valley-f5
+    policy_case_id: nemet2018valley-pc1
+    research_question: "Does building at commercial scale immediately speed commercialisation?"
+    pillar: sectors
+    outcome_id: competitiveness
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: synthesis
+    principal_result: "No technology area built demonstrations at commercial scale from the start; nuclear took about 15 years from first demonstrations to commercial-scale plants. US and German MW-scale wind demonstrations failed while Denmark's gradual upscaling led it to dominate the industry."
+    mechanism: "Iterative upscaling allows learning and correction; jumping to full scale concentrates risk."
+    conditions: "Technologies needing large unit scale to be economic."
+    limitations: "The wind contrast draws on secondary case literature; selection of illustrative cases."
+    design_features_tested: []
+    source_location: "Section 4.4 and Figures 5-6, pp. 24-25; Section 5.2, pp. 32-33"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.4, pp. 24-25 (no area started at commercial scale; nuclear 15 years; US/German MW-scale wind vs Danish gradual upscaling)"
+
+effect_estimates:
+  - estimate_id: nemet2018valley-e1
+    finding_id: nemet2018valley-f1
+    outcome_measure: "Share of demonstration projects cancelled"
+    treatment_measure: "None (descriptive)"
+    estimate: 36
+    unit: "percent of projects"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "511 projects, nine technology areas"
+    estimation_method: "Coding of start, completion and cancellation dates"
+    specification: "Nuclear lifetimes under 30 years coded as cancellations"
+    time_horizon: "1940-2015"
+    baseline: ""
+    geography: WLD
+    technology: clean_energy_general
+    transferability: "Cross-technology base rate."
+    source_location: "Section 4.1, p. 21"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, p. 21 (36 percent; nuclear lifetimes under 30 years coded as cancellations)"
+  - estimate_id: nemet2018valley-e2
+    finding_id: nemet2018valley-f3
+    outcome_measure: "Public share of demonstration project expenditure"
+    treatment_measure: "None (descriptive)"
+    estimate: 64
+    unit: "percent (median; interquartile range 29-80)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Projects with cost-share data (nuclear excluded)"
+    estimation_method: "Median across projects"
+    specification: ""
+    time_horizon: "1940-2015"
+    baseline: ""
+    geography: WLD
+    technology: clean_energy_general
+    transferability: "Cross-technology."
+    source_location: "Section 4.3, p. 23"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.3, p. 23 (median 64 percent, 25-75th percentile 29-80 percent)"

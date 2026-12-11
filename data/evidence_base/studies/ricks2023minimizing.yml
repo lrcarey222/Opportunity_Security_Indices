@@ -1,0 +1,237 @@
+# NEIS Industrial Policy Evidence Base record (wave 3, batch AE). AI draft extraction; not source-checked.
+study:
+  study_id: ricks2023minimizing
+  title: "Minimizing emissions from grid-based hydrogen production in the United States"
+  authors: ["Ricks, Wilson", "Xu, Qingyu", "Jenkins, Jesse D."]
+  year: 2023
+  journal_or_publisher: "Environmental Research Letters 18, 014025"
+  doi: "10.1088/1748-9326/acacb5"
+  working_paper_id: ""
+  url: "https://doi.org/10.1088/1748-9326/acacb5"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: "Ex-ante power-system study of how the rules for the IRA 45V clean-hydrogen production tax credit determine its emissions effect. Using the GenX capacity-expansion model of the 2030 Western Interconnection, the authors add 1-5 GW of grid-connected electrolysis in six zones under six accounting regimes. With no procurement requirement, the up-to-$3/kg credit makes electrolysers run nearly year-round, drawing on existing fossil units; consequential emissions exceed those of unabated steam-methane reforming in every zone. Annual or weekly matching and marginal-emissions offsets barely change the real generation mix, because post-IRA clean supply makes certificates nearly free. Only hourly matching with local (deliverable) and new (additional) clean supply cuts attributional emissions to zero and minimises consequential ones, at an added cost of up to about $1/kg. Even then, competition for scarce high-quality sites can raise emissions."
+  research_designs: [engineering_economic_model]
+  primary_design: engineering_economic_model
+  pillars: [tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [green_hydrogen, electric_grid]
+  study_period: "Modelled 2030 Western Interconnection"
+  funding_conflicts: "Funded by Princeton's Low-Carbon Technology Consortium, which is funded by gifts from Google, GE and ClearPath. Google publicly promotes 24/7 (hourly) clean-energy matching, the rule the paper favours."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://doi.org/10.1088/1748-9326/acacb5"
+    - "https://iopscience.iop.org/article/10.1088/1748-9326/acacb5/pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located from the wave-3 request list (NR-139); DOI resolved at IOP. Read the open-access published PDF (CC BY 4.0): abstract, sections 1-4 and acknowledgements. Figure values not transcribed; only numbers stated in the text are used."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Model-consistent counterfactuals (with vs without electrolysis load) are clean within GenX; real-world validity depends on model structure."}
+    identification_strategy: {rating: not_applicable, note: "Simulation, no empirical identification."}
+    measurement_quality: {rating: moderate, note: "Six-zone copperplate representation, step-wise resource supply curves and continuous retirements simplify the real grid."}
+    counterfactual_credibility: {rating: moderate, note: "Baseline is a modelled 2030 post-IRA grid; results hinge on assumed policy, costs and saturated state REC markets."}
+    sample_coverage: {rating: moderate, note: "Western Interconnection only; 1-5 GW electrolysis scenarios."}
+    statistical_uncertainty: {rating: not_applicable, note: "Deterministic model; sensitivity cases instead."}
+    robustness: {rating: moderate, note: "Sensitivities on sales price, electrolyser size, excess sales, deliverability and additionality; qualitative ranking stable."}
+    external_validity: {rating: moderate, note: "Mechanisms general to grid-connected electrolysis; magnitudes region-specific."}
+    transparency_reproducibility: {rating: high, note: "Open GenX model; inputs and results deposited on Zenodo (10.5281/zenodo.7141069)."}
+    conflicts_of_interest: {rating: moderate, note: "Consortium funding includes Google, an advocate of hourly matching; no direct evidence of influence."}
+    neis_relevance: {rating: high, note: "Shows how credit design (time matching, additionality, deliverability) decides whether a subsidy delivers its environmental objective."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Simulation."}
+    policy_endogeneity: {level: not_applicable, note: "Simulation."}
+    reverse_causality: {level: not_applicable, note: "Simulation."}
+    omitted_variables: {level: some_concerns, note: "Transmission expansion, demand flexibility and new clean-firm technologies limited or excluded."}
+    pre_trend_violation: {level: not_applicable, note: "Simulation."}
+    anticipation_effects: {level: not_applicable, note: "Simulation."}
+    treatment_heterogeneity: {level: some_concerns, note: "Results differ sharply by zone resource mix (e.g. hydro-heavy Pacific Northwest)."}
+    spillovers_to_controls: {level: not_applicable, note: "Simulation."}
+    survivorship_bias: {level: not_applicable, note: "Simulation."}
+    publication_bias: {level: unclear, note: "Policy-engaged research group; findings consistent with other modelling groups at the time."}
+    model_dependence: {level: high, note: "Magnitudes depend on GenX supply curves, fuel prices and assumed 2030 policy."}
+  us_applicability: {rating: high, note: "Designed for the US 45V rule; Treasury's final rule adopted the three pillars with phase-ins."}
+
+policy_cases:
+  - policy_case_id: ricks2023minimizing-pc1
+    program: "Section 45V clean hydrogen production tax credit: alternative rules for grid-connected electrolysis"
+    legislation: ["IRA 45V"]
+    instrument_ids: [production_tax_credit]
+    objective: "Subsidise low-lifecycle-emission hydrogen to scale electrolysis and reduce emissions in hard-to-abate sectors."
+    rationales: [environmental_externalities, learning_externalities]
+    rationale_evidence: "Assumed; the paper tests whether the credit as designed achieves its emissions objective, not whether a learning rationale holds."
+    barriers: [operating_cost_disadvantage, limited_production_experience]
+    country: USA
+    geographic_scale: subnational
+    technologies: [green_hydrogen, electric_grid]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: first_commercial
+    commercial_maturity: demonstration
+    industrial_maturity: demonstration
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Electrolysis costs $5-6/kg vs $1-3/kg for fossil pathways at the time."
+    implementation_period: "Credit available for facilities beginning construction before 2033 (as enacted); modelled year 2030"
+    policy_intensity: "$0.60/kg (below 4 kgCO2e/kgH2) up to $3/kg (below 0.45 kgCO2e/kgH2)"
+    eligibility: "Lifecycle well-to-gate emissions thresholds; grid electricity accounting rules under study."
+    conditionality: "Credit tier depends on embodied emissions; scenarios vary time matching, deliverability and additionality requirements."
+    design_features: [performance_conditionality, generosity, eligibility, targeting_precision]
+    complementary_policies: "IRA clean-electricity credits expand clean supply; state RPS/capacity mandates; carbon pricing discussed as alternative."
+    institutional_arrangements: "Treasury/IRS defines emissions accounting; depends on time-stamped energy attribute certificate markets."
+
+findings:
+  - finding_id: ricks2023minimizing-f1
+    policy_case_id: ricks2023minimizing-pc1
+    research_question: "Does a large hydrogen production credit without procurement rules buy abatement?"
+    pillar: tools
+    outcome_id: emissions
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "With no clean-procurement requirement, subsidised grid electrolysis in 2030 has consequential emissions above 10 kgCO2e/kgH2 in every zone and nearly 40 in Wyoming-Colorado, worse than conventional steam-methane reforming (about 10)."
+    mechanism: "The credit makes electrolysers profitable at power prices up to and above $60/MWh, so they run year-round and keep existing coal and gas units operating more."
+    conditions: "1 GW electrolysis per zone; sales revenue $3-5/kg including credit; outcomes very different without the credit ($1/kg revenue)."
+    limitations: "Modelled; 2030 Western Interconnection only; step-wise supply curves."
+    design_features_tested: [{feature: performance_conditionality, result: "Without enforceable time-matched accounting, the emissions condition does not hold in practice."}]
+    source_location: "Section 3.1, pp. 5-6; Figure 2"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ricks2023minimizing-f2
+    policy_case_id: ricks2023minimizing-pc1
+    research_question: "Which eligibility rule minimises the emissions effect of grid-based hydrogen?"
+    pillar: tools
+    outcome_id: emissions
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "Requiring 100 per cent hourly matching with new, locally deliverable clean supply gives zero attributional emissions and consequential emissions lower than every alternative rule, often near zero where the alternatives exceed steam-methane reforming."
+    mechanism: "Electrolysers curtail in hours of clean scarcity and procurement actually changes the generation mix."
+    conditions: "All three pillars enforced; benefits larger at higher electrolysis volumes."
+    limitations: "Cannot guarantee zero long-run emissions; real-world enforcement depends on immature hourly certificate markets."
+    design_features_tested: [{feature: performance_conditionality, result: "Hourly, deliverable, additional procurement is the only tested rule that aligns the credit with its emissions objective."}]
+    source_location: "Section 3.2, pp. 6-7; Figure 2, cols. 2-3; Section 4, pp. 11-12"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ricks2023minimizing-f3
+    policy_case_id: ricks2023minimizing-pc1
+    research_question: "Do looser offset-based rules (annual or weekly matching, marginal-emissions netting) reduce emissions?"
+    pillar: tools
+    outcome_id: emissions
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: modelled
+    principal_result: "Weekly matching, annual matching and net-zero short-run marginal emissions accounting are ineffective: the generation actually serving new hydrogen load is almost identical to the no-requirements case."
+    mechanism: "Post-IRA clean build saturates certificate markets, so producers buy certificates from plants that would be built anyway at near-zero price."
+    conditions: "Post-IRA 2030 grid with high clean penetration."
+    limitations: "Modelled; depends on assumed saturation of state compliance markets."
+    design_features_tested: [{feature: performance_conditionality, result: "Volumetric offsets without time matching do not change real generation."}]
+    source_location: "Section 3.3, pp. 8-9; Figures 2-4"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ricks2023minimizing-f4
+    policy_case_id: ricks2023minimizing-pc1
+    research_question: "Are additionality and deliverability each necessary?"
+    pillar: tools
+    outcome_id: emissions
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Dropping the additionality requirement removes all of hourly matching's consequential benefit, and allowing procurement from a transmission-constrained zone produces very large consequential emissions even with full hourly matching on paper."
+    mechanism: "Contracts with existing or mandated clean plants do not change their operation; congestion means the producer consumes local fossil power while claiming matched clean supply."
+    conditions: "Controlled test cases with and without each pillar."
+    limitations: "Zones are idealised copperplates; real deliverability boundaries are fuzzier."
+    design_features_tested: [{feature: eligibility, result: "Each of hourly matching, deliverability and additionality is required; removing one undoes the benefit."}]
+    source_location: "Sections 3.4-3.5, pp. 9-10; supplementary figures 18-19 (not read)"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ricks2023minimizing-f5
+    policy_case_id: ricks2023minimizing-pc1
+    research_question: "Can grid hydrogen avoid indirect emissions even under strict rules?"
+    pillar: tools
+    outcome_id: emissions
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Even with hourly matching, electrolysis can raise system emissions by using up scarce high-quality wind sites, leading the system to retire less coal rather than build costlier clean supply."
+    mechanism: "Competition for limited clean resources; likely worse where permitting or interconnection bottlenecks limit clean build."
+    conditions: "Scarce high-quality resources (notably Wyoming-Colorado wind); larger electrolysis volumes."
+    limitations: "Discrete supply-curve steps may exaggerate; authors note early emissions may be a cost of scaling electrolysis."
+    design_features_tested: []
+    source_location: "Section 3.2, pp. 6-7; Section 4, p. 12"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: ricks2023minimizing-f6
+    policy_case_id: ricks2023minimizing-pc1
+    research_question: "What does a strict emissions rule cost producers?"
+    pillar: tools
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Hourly matching generally adds $0-1/kg to the levelised cost of hydrogen, near zero where clean firm power such as geothermal is available, and the full credit appears large enough to support investment despite this."
+    mechanism: "Procuring storage and over-building clean supply to cover more hours."
+    conditions: "Electrolyser costs $300-1,200/kW; costs higher when excess sales forbidden or volumes larger."
+    limitations: "Modelled costs; market for hourly certificates assumed to function."
+    design_features_tested: [{feature: performance_conditionality, result: "Strict condition has modest compliance cost relative to the $3/kg credit."}]
+    source_location: "Section 3.6, p. 10; Figure 5, p. 11"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: ricks2023minimizing-e1
+    finding_id: ricks2023minimizing-f1
+    outcome_measure: "Consequential emissions intensity of grid electrolysis, No Requirements policy (lower bound across zones)"
+    treatment_measure: "45V credit with no clean-procurement requirement vs no added electrolysis load"
+    estimate: 10
+    unit: "kgCO2e per kgH2 (stated as 'greater than 10' in all zones)"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Six model zones, 1 GW electrolysis"
+    estimation_method: "GenX capacity expansion model, 2030"
+    specification: "Lower bound stated in text; zone values only in Figure 2 (not transcribed)"
+    time_horizon: "2030"
+    baseline: "SMR roughly 10 kgCO2e/kgH2 (section 1)"
+    geography: USA
+    technology: green_hydrogen
+    transferability: "Western Interconnection; grids with more coal margin likely similar or worse."
+    source_location: "Section 3.1, p. 5"
+    verification_status: draft_extraction
+  - estimate_id: ricks2023minimizing-e2
+    finding_id: ricks2023minimizing-f6
+    outcome_measure: "Added levelised cost of hydrogen from 100% hourly matching vs no requirements (upper end of range)"
+    treatment_measure: "Hourly matching with deliverability and additionality"
+    estimate: 1
+    unit: "USD per kgH2 (text: 'generally adds $0-1')"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Six model zones"
+    estimation_method: "GenX capacity expansion model, 2030"
+    specification: "Range 0-1; near zero with clean firm resources"
+    time_horizon: "2030"
+    baseline: "No Requirements LCOH"
+    geography: USA
+    technology: green_hydrogen
+    transferability: "Depends on regional clean firm resources."
+    source_location: "Section 3.6, p. 10"
+    verification_status: draft_extraction
