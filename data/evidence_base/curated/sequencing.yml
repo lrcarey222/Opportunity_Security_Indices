@@ -251,3 +251,240 @@ sequencing_cases:
   counter_evidence: Municipalities with several zones saw larger effects (same abstract, wang2013economic-f4).
   conditions: wang2013economic-f4 abstract_reviewed; wang2013economic-f6 draft_extraction.
   source_finding_ids: [wang2013economic-f1, wang2013economic-f4, wang2013economic-f6]
+# ---------------------------------------------------------------- appended 2026-12-10 from waves 2-3 curation notes
+- sequence_id: SEQ-015
+  sequencing_type: political_economy
+  earlier: Credible legislative announcement (USICA Senate passage, 2021)
+  later: Grant disbursement (CHIPS awards paid late 2024)
+  gateway_condition: Firms believe support will arrive.
+  evidence_basis: historical_observation
+  finding: >-
+    Semiconductor employment in treated counties rose from USICA Senate passage in 2021, more than three years
+    before CHIPS grants were paid, so announcement credibility, not disbursement, drove early hiring and
+    construction. Evaluations timed to disbursement will understate or misattribute effects.
+  counter_evidence: >-
+    Manufacturing planning starts surged in 2021 before the laws and the 2022 construction peak came from projects
+    planned earlier; capacity gains stayed narrow and continued pre-boom trends (brandsaas2025plans-f1,
+    barbiero2024manufacturing-f3, cakirmelek2026investment-f2, all draft, descriptive). Anticipation and
+    pre-existing trends are hard to separate.
+  conditions: Event-study DiD, draft (erten2025employment-f1, -f2); semiconductors only.
+  source_finding_ids: [erten2025employment-f1, erten2025employment-f2, brandsaas2025plans-f1, barbiero2024manufacturing-f3, cakirmelek2026investment-f2]
+- sequence_id: SEQ-016
+  sequencing_type: supply_chain
+  earlier: Construction phase of a subsidised mega-site
+  later: Local supplier manufacturing
+  gateway_condition: Operating scale passes the threshold at which suppliers relocate.
+  evidence_basis: historical_observation
+  finding: >-
+    At Arizona fabs, construction jobs came first, then equipment wholesale and technical services; local supplier
+    manufacturing gains were modest, which the authors link to a relocation threshold not yet reached. Net local
+    semiconductor employment showed no significant divergence from its synthetic control because incumbent
+    contraction offset the entrant's hiring.
+  counter_evidence: Supplier-sector employment rose in one design but not another (erten2025employment-f3).
+  conditions: Synthetic control, one region, early phase (wu2026where-f1, -f3 source_checked; -f2).
+  source_finding_ids: [wu2026where-f1, wu2026where-f2, wu2026where-f3, erten2025employment-f3]
+- sequence_id: SEQ-017
+  sequencing_type: infrastructure
+  earlier: Grid connection, utility upgrades and transformers
+  later: Funded end assets (EV chargers)
+  gateway_condition: Power is available at the site when the asset is built.
+  evidence_basis: project_implementation_experience
+  finding: >-
+    NEVI chargers needed grid power, utility upgrades that were generally ineligible, and transformers with up to
+    two-year lead times. Three and a half years after the IIJA, $7.5bn had produced 384 open ports. Funding the end
+    asset before the enabling connection slowed deployment.
+  counter_evidence: None in the corpus; stakeholders also cited unfamiliar highway-programme rules, a separate cause.
+  conditions: GAO audit and stakeholder interviews (gao2025electric-f3, -f1 source_checked).
+  source_finding_ids: [gao2025electric-f3, gao2025electric-f1]
+- sequence_id: SEQ-018
+  sequencing_type: technical
+  earlier: Standardising one reactor design and architect-engineer
+  later: Replicating units at scale
+  gateway_condition: The design is stable before a series is built.
+  evidence_basis: historical_observation
+  finding: >-
+    Cost-reducing learning in French and US nuclear appears only for repeat units of the same model built by the
+    same architect-engineer, and it is small; more concurrent designs went with longer lead times. Across energy
+    demonstrations, no technology built at commercial scale from the start, and iterative upscaling (Danish wind)
+    built leadership.
+  counter_evidence: >-
+    The French cost data are contested: Koomey et al. argue the Cour des Comptes figures understate costs by more
+    than 30 percent (koomey2017reply-f2), and scale effects differ between the French-only and France-plus-US
+    models (berthelemy2015nuclear-f4). Treat nuclear learning parameters as unresolved.
+  conditions: Associational cost regressions (escobarrangel2015revisiting-f3, berthelemy2015nuclear-f1, -f2 source_checked); synthesis (nemet2018valley-f5).
+  source_finding_ids: [escobarrangel2015revisiting-f3, berthelemy2015nuclear-f1, berthelemy2015nuclear-f2, nemet2018valley-f5, koomey2017reply-f2, berthelemy2015nuclear-f4]
+- sequence_id: SEQ-019
+  sequencing_type: technical
+  earlier: Completed detailed design and verified technical references
+  later: First-of-a-kind construction
+  gateway_condition: Design maturity before pouring concrete.
+  evidence_basis: project_implementation_experience
+  finding: >-
+    Both first EPRs were rushed into construction on incomplete design and erroneous references about 15 years
+    after the last French build; Flamanville's schedule stretched at least 3.5-fold and every EPR overran.
+    Redesigning to EPR2 instead of iterating the existing design resets learning; the court asks for a full
+    lessons-learned review before any new build.
+  counter_evidence: Taishan 1-2 entered service in 2018-2019, though also late (ccomptes2020filiere-f4).
+  conditions: Court of audit report (ccomptes2020filiere-f1, -f4, draft).
+  source_finding_ids: [ccomptes2020filiere-f1, ccomptes2020filiere-f4]
+- sequence_id: SEQ-020
+  sequencing_type: commercial
+  earlier: Deployment support at early replication
+  later: Scheduled phase-down at mature competition
+  gateway_condition: Falling costs make a rising share of supported projects inframarginal.
+  evidence_basis: historical_observation
+  finding: >-
+    About half of US solar additions look inframarginal against 31 percent for wind, and solar costs fell faster;
+    in multi-model projections more than half of with-IRA clean additions also occur without the IRA. Offshore wind
+    CfD subsidies implied by auctions fell about EUR 10/MWh a year towards zero. Support buys less extra deployment
+    as a technology matures, which argues for scheduled phase-down.
+  counter_evidence: >-
+    Partial market exposure already shows in shorter tenors and higher coverage ratios, and rising rates may keep
+    revenue stability valuable for mature technologies (egli2018dynamic-f4, draft).
+  conditions: Associational and fragile (bistline2025inframarginal-f2), modelled (bistline2023economic-f2; jansen2020offshore-f2, draft).
+  source_finding_ids: [bistline2025inframarginal-f2, bistline2023economic-f2, jansen2020offshore-f2, egli2018dynamic-f4]
+- sequence_id: SEQ-021
+  sequencing_type: trade_industrial
+  earlier: Collapse of domestic producers under import price war
+  later: Trade defence (EU duties and minimum prices on Chinese modules, 2013)
+  gateway_condition: Trade defence arrives while capacity still exists and is paired with a capacity or consolidation plan.
+  evidence_basis: historical_observation
+  finding: >-
+    German PV makers failed in waves from 2010; EU provisional duties and minimum prices came in 2013, after most
+    had failed, were opposed domestically and were detached from any capacity plan. Late, uncoordinated trade
+    defence did not restore capacity.
+  counter_evidence: None in the corpus.
+  conditions: Historical case study (ergen2026industrial-f5, -f2 source_checked).
+  source_finding_ids: [ergen2026industrial-f5, ergen2026industrial-f2]
+- sequence_id: SEQ-022
+  sequencing_type: infrastructure
+  earlier: Grid access reform (interconnection, transmission)
+  later: Time-limited deployment credits
+  gateway_condition: Projects can clear interconnection before credits expire.
+  evidence_basis: historical_observation
+  finding: >-
+    Median time from interconnection request to operation reached 61 months for projects built in 2025 (22 months
+    in 2008); of capacity requested in 2000-2020 only 13 percent was operating by end-2025 and 41 percent of
+    capacity with signed agreements later withdrew. Time-limited credits can expire before projects connect, so
+    grid access reform should precede or accompany deployment subsidies.
+  counter_evidence: Some ISOs executed record numbers of agreements in 2025; reform effects are not yet measurable (rand2026queued-f4).
+  conditions: Descriptive queue data, draft (rand2026queued-f1, -f2, -f3).
+  source_finding_ids: [rand2026queued-f1, rand2026queued-f2, rand2026queued-f3, rand2026queued-f4]
+- sequence_id: SEQ-023
+  sequencing_type: trade_industrial
+  earlier: Domestic inverter capacity
+  later: Domestic procurement preferences (Build America, Buy America)
+  gateway_condition: Domestic supply exists to meet the preference.
+  evidence_basis: project_implementation_experience
+  finding: >-
+    BABA preferences applied before domestic inverter capacity existed led to reliance on waivers, reported cost
+    rises and bottlenecks in materials and skilled labour; about 80 percent of inverters were still imported and
+    US-made units rely on imported sub-components.
+  counter_evidence: None in the corpus; unquantified.
+  conditions: Industry and lab report (barlow2024analysis-f3, -f1, draft).
+  source_finding_ids: [barlow2024analysis-f3, barlow2024analysis-f1]
+- sequence_id: SEQ-024
+  sequencing_type: institutional
+  earlier: Eligibility rules and demand mandates
+  later: Targets and funding announcements
+  gateway_condition: Investors know what qualifies before committing.
+  evidence_basis: project_implementation_experience
+  finding: >-
+    EU renewable hydrogen targets and funding were announced before the delegated act defining eligible hydrogen
+    (June 2023), and stakeholders deferred investment decisions until it existed. Demand mandates set later will
+    not reach even 10 Mt by 2030 against the target.
+  counter_evidence: None in the corpus.
+  conditions: Court of auditors report and stakeholder interviews (eca2024eu-f3, -f2, draft).
+  source_finding_ids: [eca2024eu-f3, eca2024eu-f2]
+- sequence_id: SEQ-025
+  sequencing_type: institutional
+  earlier: Award system (office, rules, due diligence) in place
+  later: Legislative announcement of subsidies
+  gateway_condition: Awards can be made promptly after enactment.
+  evidence_basis: project_implementation_experience
+  finding: >-
+    Expected CHIPS recipients began building before any award, publicly anticipating funding, which raises
+    additionality doubts; several then postponed production or construction while waiting for awards, citing
+    funding uncertainty. The order of legislation, office build-up and awards produced both deadweight risk and
+    schedule slippage.
+  counter_evidence: Announcement effects on employment (SEQ-015) show early commitment also brought activity forward.
+  conditions: Qualitative (crs2026semiconductor-f1, bown2024semiconductors-f1, draft).
+  source_finding_ids: [crs2026semiconductor-f1, bown2024semiconductors-f1]
+- sequence_id: SEQ-026
+  sequencing_type: trade_industrial
+  earlier: Foreign technology access (FDI, licensing, collaboration)
+  later: Catch-up subsidies for a domestic semiconductor industry
+  gateway_condition: Access to frontier technology.
+  evidence_basis: historical_observation
+  finding: >-
+    No domestic semiconductor industry outside the US developed without substantial foreign technology; subsidies
+    without technology access (China under controls) struggled. Learning spills heavily across borders, so access
+    to foreign producers' experience matters.
+  counter_evidence: None in the corpus.
+  conditions: Historical review (goldberg2024industrial-f3) and structural estimate (goldberg2024industrial-f2), source_checked.
+  source_finding_ids: [goldberg2024industrial-f3, goldberg2024industrial-f2]
+- sequence_id: SEQ-027
+  sequencing_type: supply_chain
+  earlier: Price spike from a dominant producer's export curbs
+  later: Relaxation, smuggling and price collapse stranding new entrants
+  gateway_condition: Importer diversification support anticipates the reversal (offtake or price-floor support) rather than relying on the price signal.
+  evidence_basis: historical_observation
+  finding: >-
+    China's 2010-11 rare earth curbs spurred mine openings in the US, Australia and Canada, but none became an
+    alternative once prices fell; smuggling meant partner-reported imports were more than twice China's reported
+    exports in 2011.
+  counter_evidence: None in the corpus.
+  conditions: Qualitative and descriptive (mancheri2019effect-f1, -f2 source_checked).
+  source_finding_ids: [mancheri2019effect-f1, mancheri2019effect-f2]
+- sequence_id: SEQ-028
+  sequencing_type: technical
+  earlier: Technology push for early-stage R&D
+  later: Demand pull for late-stage products, with a deliberate hand-off
+  gateway_condition: The product is technically ready before a pull instrument is offered.
+  evidence_basis: historical_observation
+  finding: >-
+    The vaccine AMC did not accelerate R&D: qualifying vaccines were already late-stage and early-stage complex
+    candidates did not move. ARPA-E raised patenting but awardees showed no business-outcome advantage over
+    comparable start-ups (abstract only). Together they suggest stage-specific instruments rather than one tool
+    spanning discovery to scale.
+  counter_evidence: None in the corpus.
+  conditions: Evaluation judgement (bcg2015advance-f1, draft); abstract-only (goldstein2020patenting-f1, -f3).
+  source_finding_ids: [bcg2015advance-f1, goldstein2020patenting-f1, goldstein2020patenting-f3]
+- sequence_id: SEQ-029
+  sequencing_type: supply_chain
+  earlier: Short-run buffers (inventory, stockpiles)
+  later: Medium-run supplier diversification
+  gateway_condition: Not an ordering of policies but of horizons; each addresses a different horizon.
+  evidence_basis: historical_observation
+  finding: >-
+    Quarterly disaster evidence shows near-Leontief losses through specific inputs, while one-year estimates show
+    weak gross substitutability among intermediates (about 1.18); modelled diversification gains assume flexible
+    ex-post sourcing. Buffers and diversification should not be scored as substitutes.
+  counter_evidence: Firms re-optimised supplier networks within six months of a lockdown shock (khanna2022supply-f4, draft).
+  conditions: Causal estimates (carvalho2021supply-f3, barrot2016input-f1 draft) and model (caselli2020diversification-f2, draft).
+  source_finding_ids: [carvalho2021supply-f3, barrot2016input-f1, caselli2020diversification-f2, khanna2022supply-f4]
+- sequence_id: SEQ-030
+  sequencing_type: trade_industrial
+  earlier: Convergence of domestic input costs with the foreign leader
+  later: Infant-industry protection
+  gateway_condition: Input-cost conditions make the industry viable.
+  evidence_basis: historical_observation
+  finding: >-
+    Per the abstract, US tinplate became viable when US iron and steel prices converged with Britain's; the
+    McKinley tariff only advanced entry by about a decade and failed a cost-benefit test.
+  counter_evidence: None in the corpus.
+  conditions: Abstract only (irwin2000did-f1, -f2).
+  source_finding_ids: [irwin2000did-f1, irwin2000did-f2]
+- sequence_id: SEQ-031
+  sequencing_type: institutional
+  earlier: Broad locational investment programme (Bavaria 1994-1999)
+  later: Targeted cluster programme (1999)
+  gateway_condition: Finance obstacles already eased by the earlier programme.
+  evidence_basis: historical_observation
+  finding: >-
+    The 1999 cluster programme, estimated on top of the earlier broad programme, reduced coordination and skills
+    obstacles but not finance obstacles; the earlier programme is the one that eased finance. Cluster effects are
+    conditional on what preceded them.
+  counter_evidence: The simple DD against the same industries elsewhere is null (falck2010industrial-f2, draft).
+  conditions: Triple-difference, draft (falck2010industrial-f1, -f4).
+  source_finding_ids: [falck2010industrial-f1, falck2010industrial-f4, falck2010industrial-f2]

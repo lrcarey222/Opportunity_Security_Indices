@@ -214,6 +214,34 @@ the corpus has no evaluation of allied specialisation as a policy.
   Bagwell and Staiger (2011) as an empirical test of the terms-of-trade theory; Carvalho, Nirei, Saito and
   Tahbaz-Salehi (2021) on propagation of the 2011 Japan shock.
 
+## 9. Update after waves 2-3 (2026-12-10)
+
+Nine interoperability cases added (IOP-016 to IOP-024); AI-provisional.
+
+- **First causal evidence on a strategic outcome.** Unilateral US entity listings leaked: targeted Chinese firms added
+  domestic and allied suppliers, and allied suppliers' revenues rose, until allies aligned (IOP-016)
+  [crosignani2026securing-f5]; semiconductor controls bit only through the foreign direct product rule and allied
+  alignment (qualitative, draft) [bown2024semiconductors-f3]. This supports coordination for export controls
+  specifically; it is not evidence for coordination in general.
+- **Coordinated legal action works on transparent instruments.** A joint US-EU-Japan WTO case removed China's rare
+  earth quotas and taxes, which were replaced by licensing and consolidation (IOP-017) [mancheri2019effect-f3,
+  mancheri2019effect-f5 (draft)].
+- **Unilateral rules have allied costs.** IRA EV content rules shift profit from allied producers and cut climate
+  benefit (IOP-018) [allcott2024effects-f4, allcott2024effects-f6]; a bloc content rule shifts jobs to the US while
+  partners lose more (IOP-021, abstract-only) [head2024laffer-f4]; a jointly funded allied champion transferred rents
+  from US producers (IOP-024, modelled) [neven1995european-f2].
+- **Subsidy races without allocation.** Allies raised chip subsidies at once, with cross-capture by foreign-headquartered
+  firms and risk of duplicated capacity; informal channels limited disputes (IOP-019, descriptive and qualitative,
+  draft) [oecd2025recent-f1, bown2024semiconductors-f4, bown2024semiconductors-f5].
+- **Joint arrangements fail without revision and gain-sharing rules.** Commodity agreements (IOP-020)
+  [gilbert1996international-f1, gilbert1996international-f4 (draft)]; a 1986 market-share target with an ally held only
+  briefly and restraint channelled rents to the restrained exporters (IOP-023, draft) [irwin1996trade-f1,
+  irwin1996trade-f4].
+- **Legal trusted-partner eligibility is little used.** Only 5 of at least 182 DPA Title III recipients were foreign
+  (IOP-022, draft) [gao2025defense-f5].
+- **Bearing on C14.** Confidence raised from very low to low on the export-control evidence; broader strategic outcomes
+  (resilience, reduced coercion) remain unmeasured.
+
 ## Study key
 
 | study_id | Author-year | Primary design | Full text |

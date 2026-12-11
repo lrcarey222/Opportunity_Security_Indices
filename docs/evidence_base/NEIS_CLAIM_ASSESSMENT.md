@@ -1,6 +1,7 @@
 # NEIS claim assessment (brief section 24)
 
-**Status: AI-provisional; not researcher-verified.** Review date 2026-12-09. Evidence Base v0.1.0.
+**Status: AI-provisional; not researcher-verified.** Review date 2026-12-09; re-assessed 2026-12-10 after extraction
+waves 2-3 (177 studies, 735 findings; see 'Changes after waves 2-3' below). Evidence Base v0.1.0.
 
 This document tests the 14 NEIS propositions (C01-C14) against the Evidence Base corpus. It is meant to be able to
 say that a claim is unsupported or wrong, and it does so for several claims. The registry record for each claim is in
@@ -45,23 +46,27 @@ contexts relevant to NEIS use. No claim reaches high.
 
 | Claim | Statement (abridged) | Confidence | Supports (causal or structural) | Contradicts (causal or structural) | Qualifies | Verdict |
 |---|---|---|---|---|---|---|
-| C01 | Strategic importance establishes a rationale for assessing intervention | low | 5 (3) | 0 (0) | 11 | supported with qualifications: specific failures, not "importance", give the rationale |
-| C02 | Domestic manufacturing can generate innovation and learning spillovers | low | 11 (7) | 4 (2) | 14 | mixed |
-| C03 | Industrial policy can create new comparative advantages | low | 8 (6) | 4 (1) | 13 | supported with qualifications, for follower economies only |
-| C04 | Narrowly targeted security interventions outperform broad self-sufficiency | very_low | 9 (3) | 0 (0) | 8 | weak: the comparison is untested |
-| C05 | Instruments should match underlying investment barriers | moderate | 12 (8) | 0 (0) | 7 | supported with qualifications |
-| C06 | Effectiveness varies with technological and commercial maturity | low | 7 (5) | 0 (0) | 4 | supported with qualifications |
-| C07 | Complementary packages can outperform isolated interventions | very_low | 1 (0) | 1 (1) | 9 | unsupported empirically; contradicted for stacked subsidies |
-| C08 | Trade restrictions should be coordinated with capacity development | low | 7 (5) | 0 (0) | 9 | weak |
-| C09 | Deployment support can create industrial capabilities | low | 4 (2) | 1 (0) | 9 | mixed: capability is created, mostly abroad |
-| C10 | Place-based coordination can address investment barriers | low | 11 (9) | 3 (2) | 7 | mixed |
-| C11 | Conditional support can improve effectiveness | low | 8 (4) | 2 (2) | 6 | mixed: depends on what the condition targets |
-| C12 | Institutional capacity constrains feasible policy design | low | 15 (2) | 0 (0) | 10 | supported with qualifications; designs are weak |
-| C13 | Allied specialization can reduce economic and fiscal costs | low | 5 (2) | 3 (0) | 5 | weak: evidence is against autarky, not for allied-only |
-| C14 | International interoperability can improve collective strategic outcomes | very_low | 9 (3) | 0 (0) | 7 | weak: no strategic outcome is measured |
+| C01 | Strategic importance establishes a rationale for assessing intervention | low | 9 (5) | 0 (0) | 22 | supported with qualifications: specific failures, not "importance", give the rationale |
+| C02 | Domestic manufacturing can generate innovation and learning spillovers | low | 12 (8) | 8 (3) | 26 | mixed; firm-level learning small and often cross-border |
+| C03 | Industrial policy can create new comparative advantages | low | 9 (6) | 8 (2) | 28 | supported with qualifications, for follower economies only; no average effect across countries |
+| C04 | Narrowly targeted security interventions outperform broad self-sufficiency | very_low | 13 (4) | 0 (0) | 17 | weak: the comparison is untested; narrow measures spill beyond targets |
+| C05 | Instruments should match underlying investment barriers | moderate | 35 (12) | 0 (0) | 20 | supported with qualifications |
+| C06 | Effectiveness varies with technological and commercial maturity | low | 20 (5) | 0 (0) | 13 | supported with qualifications (mostly descriptive and modelled) |
+| C07 | Complementary packages can outperform isolated interventions | low (was very_low) | 11 (0) | 3 (2) | 22 | unsupported as a comparison; interactions real, often negative; isolated instruments fail without complements |
+| C08 | Trade restrictions should be coordinated with capacity development | low | 15 (8) | 0 (0) | 18 | weak: restriction without capacity is costly; coordination untested |
+| C09 | Deployment support can create industrial capabilities | low | 8 (2) | 6 (1) | 28 | mixed: capability is created, mostly abroad; German PV a counter-case |
+| C10 | Place-based coordination can address investment barriers | low | 18 (16) | 5 (3) | 25 | mixed: activity redirected; coordination programmes raise inputs more than outputs |
+| C11 | Conditional support can improve effectiveness | low | 12 (6) | 6 (4) | 26 | mixed: depends on what the condition targets and whether it is enforced |
+| C12 | Institutional capacity constrains feasible policy design | low | 57 (2) | 0 (0) | 23 | supported with qualifications; consistent audits, designs weak |
+| C13 | Allied specialization can reduce economic and fiscal costs | low | 9 (4) | 3 (0) | 15 | weak: evidence is against autarky, not for allied-only |
+| C14 | International interoperability can improve collective strategic outcomes | low (was very_low) | 14 (5) | 1 (0) | 16 | weak: one causal strategic outcome (control leakage without allies) |
 
 Totals: 252 links (of the original 220: 164 kept unchanged, 16 restanced, 25 re-noted with stance kept, 15 removed as
 off-topic; 47 added, mostly contradicting and qualifying links). Context links (C03: 2, C04: 1) are not counted above.
+
+Counts updated 2026-12-10: 585 links after waves 2-3 (339 extraction links audited: 309 kept, 24 restanced or
+re-noted, 6 removed). Context links: C03 2, C04 1, C09 1. The causal-or-structural share fell for most claims because
+the new studies are weighted toward audits and descriptive cases (implementation evidence, not effectiveness).
 
 ## Contradictions to NEIS hypotheses
 
@@ -80,6 +85,11 @@ corpus disagree with each other. They should not be smoothed over in NEIS produc
 | 7 | C13: allied specialization reduces costs | Chen and Mattoo 2008: club harmonisation and restrictive recognition divert trade from outsiders [chen2008regionalism-f2, chen2008regionalism-f3] (A); Bagwell and Staiger 1999: FTAs conflict with efficient multilateral cooperation [bagwell1999economic-f4] (T*) | Associational; theory (draft) | Closed club arrangements are associated with trade diversion from outsiders and conflict with efficient multilateral rules in theory. Whether allied-only sourcing costs more than open sourcing in NEIS sectors is not measured in the corpus. |
 | 8 | C04: narrow beats broad | Bonadio et al. 2021: single-sector renationalisation is also ineffective [bonadio2021global-f3] (M); Wang and Houde 2026: narrow solar duties gave negligible producer gains [wang2026incidence-f2] (S) | Modelled; structural | Narrow measures are not shown to work; only broad measures are shown to be costly. |
 | 9 | C08 / IPS sequencing | Juhász 2018: protection alone, with no capacity programme, built persistent capacity where prerequisites existed [juhasz2018temporary-f1] (C) | Causal, historical | Capacity grew without a coordinated capacity programme where prerequisites already existed. The corpus does not test prerequisites against coordination, so the IPS rule is unconfirmed rather than refuted. |
+| 10 | C09: domestic deployment support builds domestic capability | Ergen 2026: the German EEG, the largest PV market, did not keep domestic manufacturing alive once Chinese overcapacity arrived [ergen2026industrial-f2] (D); Frondel et al. 2010: German PV demand leaked heavily to imports [frondel2010economic-f4] (R*) | Descriptive history; synthesis | Domestic factories drawn in by demand alone did not survive import competition. Contrast with wind, where makers came from large stable home markets [lewis2007fostering-f1] (D). |
+| 11 | C02: manufacturing generates learning spillovers | Goldberg et al. 2024: chip-fab learning about 3.4 percent per doubling, about 8 percent with cross-border spillovers [goldberg2024industrial-f1, goldberg2024industrial-f2] (S); Kim-Lee-Shin 2021: no industry-region TFP gain from Korean HCI [kim2021plantlevel-f3] (C); nuclear experience went with higher costs [escobarrangel2015revisiting-f2, berthelemy2015nuclear-f3] (A) | Structural; causal; associational | Learning is small, often accrues abroad, and plant gains need not raise industry productivity. |
+| 12 | C03: industrial policy creates comparative advantage | Rotunno and Ruta 2024: across countries, subsidies do not shift comparative advantage on average [rotunno2024trade-f4] (A*); EU chips capacity up 63 percent while global share fell [eca2025eu-f2] (D); tinplate protection failed a cost-benefit test [irwin2000did-f2] (C^) | Associational (draft); audit; abstract-only | The follower-economy successes are not the average outcome. |
+| 13 | C11: conditional support improves effectiveness | Allcott et al. 2024: an unconditioned lease channel undid EV content conditions (MVPF 0.45) [allcott2024effects-f1, allcott2024effects-f5] (C/S); CHIPS milestones renegotiated away for the largest awardee [gao2026semiconductors-f2] (D*); IPCEI conditions caused multi-year delays [schmitz2025costs-f1] (Q*) | Causal and structural; audit; qualitative | Conditions written into law or contracts do not bind without coverage of parallel channels, enforcement capacity and political durability. |
+| 14 | C10: place-based coordination | IRA Energy Community adder redirected solar investment with no detectable employment effect [keuzenkamp2026effectiveness-f1, keuzenkamp2026effectiveness-f3] (C); French LPS cluster grants did not raise TFP [martin2011public-f2] (C); about two-thirds of the designated-county response came from pre-planned projects [balkir2026green-f3] (C*) | Causal | Redirection of activity, not creation of jobs or productivity, in the evidence so far. |
 
 **Conflicts between studies in the corpus (unresolved)**
 
@@ -98,6 +108,17 @@ corpus disagree with each other. They should not be smoothed over in NEIS produc
   (C), while Barwick et al. 2025 (shipbuilding) find production and investment subsidies each raise revenue above cost
   but entry subsidies do not [barwick2025industrial-f4] (S). These are compatible but warn against ranking instruments
   in general.
+- Added 2026-12-10. IRA place-based politics: the Energy Community bonus did not shift votes or climate attitudes
+  [keuzenkamp2026effectiveness-f4] (C*), while support for renewable standards rose about 5 points in designated
+  counties [balkir2026green-f5] (C*). Different outcomes, both draft.
+- Added 2026-12-10. Nuclear cost data: Koomey et al. argue the Cour des Comptes figures behind Escobar Rangel and
+  Leveque understate French costs by more than 30 percent [koomey2017reply-f2]; scale effects differ between the
+  French-only and France-plus-US models [berthelemy2015nuclear-f4]. Treat nuclear learning as unresolved.
+- Added 2026-12-10. Bavarian cluster programme: positive innovation effect in triple differences
+  [falck2010industrial-f1] (C*) but null against the same industries elsewhere [falck2010industrial-f2] (C*).
+- Added 2026-12-10. Deployment-to-industry link: wind makers emerged from large stable home markets
+  [lewis2007fostering-f1] (D) but the largest PV market lost its makers [ergen2026industrial-f2] (D). Possible
+  moderators (commoditisation, foreign supply-side subsidies, no content link in the EEG) are untested.
 
 ---
 
@@ -666,6 +687,69 @@ collective strategic outcomes have not been measured."
 
 **Research requirements.** Extract Bagwell and Staiger 2011 and Head, Mayer and Melitz 2024 (outside corpus, not
 extracted). Evaluations of joint stockpiling, the Minerals Security Partnership and EU joint procurement beyond vaccines.
+
+## Changes after waves 2-3 (2026-12-10)
+
+The corpus grew from 57 to 177 studies and from 242 to 735 findings (285 source-checked, 399 draft, 51 abstract-only;
+nothing researcher-verified). Many new studies are US audits (GAO, DOE and Commerce inspectors general, CRS) and
+European audits: these are implementation and fiscal evidence, not effectiveness evidence. Two confidence levels rose
+(C07, C14); none fell. The registry history line for each claim records the change.
+
+- **C01** (low, unchanged). Disruption rationale strengthened by causal network evidence: links more than doubled the
+  GDP cost of the Tohoku shock [carvalho2021supply-f4] (M from a causal model), and propagation runs through specific,
+  hard-to-switch inputs [barrot2016input-f2] (C). New audits show strategic labels used without analysis (EU hydrogen
+  targets from a lobby paper [eca2024eu-f1] (D*); Hinkley's unquantified strategic benefits [nao2017hinkley-f5] (D*)).
+  Security measures carry measured domestic costs: about $130bn in US supplier market value from entity listings
+  [crosignani2026securing-f3] (C).
+- **C02** (low, unchanged). Chip learning is small and cross-border [goldberg2024industrial-f1,
+  goldberg2024industrial-f2] (S); Korean HCI plant gains without industry TFP gains [kim2021plantlevel-f3] (C); nuclear
+  shows negative learning (A). About 40 percent of PV and wind LCOE decline came from finance [egli2018dynamic-f3] (D*).
+- **C03** (low, unchanged). Airbus is the first advanced-economy entrant case (modelled viability)
+  [neven1995european-f2] (M*); no average cross-country effect [rotunno2024trade-f4] (A*); early CHIPS/IRA capacity data
+  are descriptive and track pre-existing trends [brandsaas2025plans-f1] (D*). Seven extraction "contradicts" links
+  downgraded to "qualifies" because they bear on targeting or net benefit, not on whether advantage can be created.
+- **C04** (very_low, unchanged). Narrow measures spread beyond their targets [crosignani2026securing-f1,
+  eichenauer2024mild-f3] (C) and bind only with allied reach [bown2024semiconductors-f3] (Q*). Still no comparison of
+  narrow and broad.
+- **C05** (moderate, unchanged). Causal heterogeneity now covers loan guarantees (more jobs where credit is scarce
+  [brown2017finance-f2] (C)) and spatial tax adders (worked for ITC solar, not PTC wind
+  [keuzenkamp2026effectiveness-f2] (C)). Non-financial barriers (grid connection, skills, demand) appear in associational
+  and audit evidence [johnston2026grid-f2, crs2026semiconductor-f2, crs2026semiconductor-f3] (A*, Q*).
+- **C06** (low, unchanged). Demonstration base rate of about one third cancelled [nemet2018valley-f1] (D); FOAK
+  overruns (D*); offshore wind CfD subsidy falling towards zero [jansen2020offshore-f2] (M*); solar more inframarginal
+  than wind [bistline2025inframarginal-f2] (A, fragile).
+- **C07** (raised to low). Causal negative interaction: the 45W lease credit undid 30D content rules
+  [allcott2024effects-f1] (C). Several independent qualitative and associational sources show isolated instruments
+  failing without a complement (carbon price for CCS [gao2021carbon-f5] (Q); transmission for generation
+  [johnston2026grid-f4] (A*); workforce for fabs [crs2026semiconductor-f2] (Q*); stable market for localisation
+  [lewis2007fostering-f4] (Q)). Still no package-versus-component evaluation; the comparative claim is unsupported.
+- **C08** (low, unchanged). Export controls leaked to Chinese and allied suppliers with no domestic replacement
+  [crosignani2026securing-f2, crosignani2026securing-f5] (C); historical cases of restriction without capacity
+  (semiconductors 1986, GOES, rare earths, German PV trade defence) all point the same way (D, Q). Coordination remains
+  untested.
+- **C09** (low, unchanged). German PV collapse [ergen2026industrial-f2] (D) and nuclear deployment-learning limits
+  against; content-tied EV credits raised domestic assembly modestly (12-15k auto jobs) [allcott2024effects-f3] (C) for.
+  IRA deployment evidence measures construction activity, not capability [shimberg2026employment-f1] (C^).
+- **C10** (low, unchanged). First tests of coordination programmes: R&D inputs rise, outputs and productivity mostly
+  do not [bellego2014impact-f1, bellego2014impact-f3, martin2011public-f2] (C, C*). Spatial adders redirect investment
+  [balkir2026green-f1] (C) without detectable jobs [keuzenkamp2026effectiveness-f3] (C).
+- **C11** (low, unchanged). Content conditions raise domestic benefit per dollar [allcott2024effects-f4] (S) but leak
+  and cut climate benefit [allcott2024effects-f6] (S); rules of origin work only up to an opt-out threshold
+  [head2024laffer-f1] (T*); milestone conditions renegotiated or unenforced in audits.
+- **C12** (low, unchanged). A large, consistent body of audits (OCED, GDO, LPO, IRS, NEVI, CHIPS, DPA, EU Chips Act)
+  shows capacity limiting delivery (all D or Q). Confidence held at low because none is causal and administrative
+  capacity is confounded with the 2025 political reversals [gao2026department-f2, jct2025estimated-f1].
+- **C13** (low, unchanged). Cross-border learning spillovers [goldberg2024industrial-f2] (S) and sourcing-restriction
+  costs [allcott2024effects-f6] (S) for; specialisation raising volatility in two thirds of countries
+  [caselli2020diversification-f3] (M*) and allied subsidy duplication [bown2024semiconductors-f4] (R*) against.
+- **C14** (raised to low). First causal evidence on a strategic outcome: unilateral entity listings were offset by
+  allied suppliers until allies aligned [crosignani2026securing-f5] (C); a joint WTO case removed China's formal rare
+  earth quotas [mancheri2019effect-f3] (Q). Commodity agreements collapsed over price defence and gain-sharing
+  [gilbert1996international-f1, gilbert1996international-f4] (Q*).
+
+**Audit of the 339 new links.** 309 kept; 6 removed as off-topic (C02 Frondel f5; C04 Allcott f2 and Gilbert f3; C09
+Xing f2 and f4; C14 GAO 2025 electric f4); 24 restanced or re-noted (mostly C03 and C10 "contradicts" to "qualifies",
+Airbus to "supports" for C03, C09 Hitaj f1 to "context"). Changed links carry `linked_by: ai_synthesis`.
 
 ---
 

@@ -23,6 +23,7 @@ categories, quality ratings and claim confidences as provisional.
 | [POLICY_SEQUENCING_REVIEW.md](POLICY_SEQUENCING_REVIEW.md) | Sequencing module and gateway conditions |
 | [INSTITUTIONAL_EVIDENCE_REVIEW.md](INSTITUTIONAL_EVIDENCE_REVIEW.md) | State capacity and political economy |
 | [INTEROPERABILITY_EVIDENCE_REVIEW.md](INTEROPERABILITY_EVIDENCE_REVIEW.md) | International consequences and coordination |
+| [US_POLICY_EVIDENCE_REVIEW.md](US_POLICY_EVIDENCE_REVIEW.md) | What the corpus shows on the 2021-26 US programmes (IRA, IIJA, CHIPS, ARP) and the 2025 OBBBA reversal, by law and evidence tier |
 | [NEIS_CLAIM_ASSESSMENT.md](NEIS_CLAIM_ASSESSMENT.md) | The 14 NEIS propositions against the evidence |
 | [sectors/](sectors/) | Sector evidence reviews |
 | [RESEARCH_GAPS_AND_PRIORITIES.md](RESEARCH_GAPS_AND_PRIORITIES.md) | What is missing and what to do next |

@@ -102,3 +102,52 @@ Credible causal evidence shows that investment incentives, capital grants, zones
 tariffs cost more manufacturing employment downstream than they protected (relative, short-run effects); and that modelled gains from optimal industrial policy are modest and
 fragile to capture. The corpus is purposive and leans favourable on the most-cited success cases; the extraction of
 null leads is needed before any horizontal conclusion is used to rank instruments, which this review does not do.
+
+## 8. Additions after waves 2-3 (2026-12-10)
+
+Waves 2-3 extracted most of the null and contradicting leads this review asked for, plus first evidence on public
+finance, screening and export controls. Same marking conventions as above.
+
+**Success cases, now with their nulls.** Korean HCI targeting raised output, employment and capital in targeted cells,
+but value-added-weighted TFP did not rise and misallocation increased [kim2021plantlevel-f1, f3, f4] (QE/MOD).
+Japanese targeting went disproportionately to low-growth sectors, with no productivity gain
+[beason1996growth-f1, f2, abstract-only]. The McKinley tinplate duty accelerated the industry by about a decade but
+failed a cost-benefit test [irwin2000did-f1, f2, abstract-only] (STR). SEMATECH members cut R&D intensity relative to
+non-members [irwin1996high-f1, draft] (QE).
+
+**Clusters and consortia: mixed.** French local productive systems did not reverse firms' TFP decline
+[martin2011public-f2] (QE); French competitiveness poles raised R&D by about the amount of support, with no patent or
+turnover effect by 2009 [bellego2014impact-f1 to f3, draft]; the Bavarian cluster effect on innovation disappears with a
+different control group [falck2010industrial-f1, f2, draft]. Japanese consortia worked better with technological
+proximity and a basic-research orientation [branstetter2002research-f3, f4] (ASSOC).
+
+**Public finance.** SBA loans added about 3-4 jobs per $1 million [brown2017finance-f1] at a net government cost of
+about $17.6 billion [brown2017finance-f4] (IV). An Italian guarantee raised credit but not investment and raised bad
+debt [deblasio2018public-f1, f3, f4, draft] (RDD). The 2015 ExIm lapse cut exports of the most dependent industries by
+about 2-3 percent [kurban2022does-f1], but supported industries were not more financially constrained
+[kurban2022does-f3] (synthetic control). Government VC is associated with better exits only as a minority investor
+[brander2015effects-f1, f2] (ASSOC). Fair-value accounting raises credit subsidy estimates well above FCRA figures
+[lucas2016credit-f1, draft] (MOD).
+
+**Ecosystem and workforce (first evidence).** Chile's supplier development programme raised supplier sales and
+employment but not exporting [arraiz2013supplier-f1, f2, f4, draft] (QE). Sectoral training RCTs show 12-34 percent
+earnings gains [katz2022why-f1, abstract-only].
+
+**Security instruments.** Investment screening cut inbound M&A by 12-16 percent, only temporarily
+[eichenauer2024mild-f1; eichenauer2024mild-f2, draft] (QE). Entity List additions cost US suppliers customers with no
+replacement [crosignani2026securing-f2, f3] (QE). Section 301 tariffs cut imports from China but shifted supply to
+China-linked countries [freund2024us-f1, f3, draft].
+
+**Capture and allocation.** Politically connected banks were more likely to receive TARP funds
+[duchin2012politics-f1, draft] (ASSOC); China's 2009 stimulus credit went disproportionately to SOEs and
+low-productivity firms [cong2019credit-f2, f3, draft] (QE).
+
+**Contradictions.** SBA (US) versus the Italian guarantee on whether credit support raises real activity;
+Bavarian cluster results by control group; Erten et al. versus Wu on CHIPS employment (see the US review).
+
+**Transferability.** The success-case nulls are historical (1890-1990). The public-finance results are mainly US and
+European SME credit, not large-project finance.
+
+**Revised bottom line.** The favourable lean noted above is now partly corrected: output gains without productivity
+gains (Korea), targeting of low-growth sectors (Japan) and R&D crowding out (SEMATECH) sit beside the success
+readings. Credit support raises activity in some settings but not others. Still no instrument ranking.

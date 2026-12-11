@@ -205,3 +205,40 @@ Records of type necessary_prerequisite and positive_complementarity feed `comple
 `complements_missing`; negative_interaction records feed `documented_conflicts`
 (`EVIDENCE_BASE_ARCHITECTURE.md` section 8). Records with basis theoretical_hypothesis or unverified_assumption
 should be shown as hypotheses, never as evidence that a combination works. Nothing here changes an IPS score.
+
+## 10. Update after waves 2-3 (2026-12-10)
+
+Fifteen interactions added (INT-026 to INT-040) and INT-001 extended with two new findings; AI-provisional, from the
+wave 2-3 curation notes. What changed:
+
+- **First causal evidence of a negative interaction inside a real package.** The IRA 45W lease credit undid the 30D
+  content rules: lease shares of ineligible EVs jumped about 40-45 points and the loophole returned well under a dollar
+  per public dollar (INT-026) [allcott2024effects-f1, allcott2024effects-f5]. Administrative guidance, not the
+  statute, created the parallel channel.
+- **Overlapping support.** Federal credits on top of a binding RPS show no added deployment (INT-027, associational)
+  [bistline2025inframarginal-f3]; a FiT under a binding ETS cap adds no EU-wide abatement (INT-028, theory, draft)
+  [frondel2010economic-f3]; French cluster grants stacked with the R&D tax credit could not be separated and added no
+  private leverage (INT-039, draft) [bellego2014impact-f6, bellego2014impact-f2].
+- **Necessary prerequisites, documented qualitatively or associationally.** Carbon price for CCS and synfuel
+  demonstrations (INT-030) [gao2021carbon-f5, nemet2018valley-f2]; 45V for hydrogen hubs, later terminated (INT-031)
+  [doeoig2025regional-f4, jct2025estimated-f3]; a large, stable market for localisation rules (INT-032)
+  [lewis2007fostering-f4]; skilled labour for CHIPS fabs (INT-035) [crs2026semiconductor-f2]; transmission headroom
+  and grid equipment for generation credits (INT-036) [johnston2026grid-f2, johnston2026grid-f4, rand2026queued-f2].
+  These show isolated instruments failing without a complement; none measures a package gain.
+- **Cross-jurisdiction and cross-instrument conflicts.** Local tax-break competition is a transfer (INT-038,
+  abstract-only) [mast2020race-f1, mast2020race-f2]; export controls may undercut subsidised suppliers' demand
+  (INT-034, untested hypothesis built on causal components) [crosignani2026securing-f2]; socialised grid costs under a
+  uniform FiT removed locational signals (INT-029, draft) [hitaj2019impact-f3]; an export ban needs downstream
+  competition (INT-037, authors' proposal) [kee2025nickel-f2].
+- **Positive complementarities remain weak.** Public VC as a minority co-investor (INT-033, associational, sign flips
+  with the public share) [brander2015effects-f1, brander2015effects-f2]; AMC plus purchase co-financing (INT-040,
+  evaluator judgement) [bcg2015advance-f4].
+- **Not recorded (too weak or not an interaction):** entrant versus incumbent subsidy substitution at Arizona fabs
+  [wu2026where-f1]; consumer-credit expiry and battery capex (descriptive, confounded) [tavarez2026clean-f2,
+  tavarez2026clean-f3]; capital-goods supply absorbing incentives [cakirmelek2026investment-f4]; supplier development
+  and trade agreements [arraiz2013supplier-f1].
+- **Contradiction added.** Wind makers emerged from large, stable home markets [lewis2007fostering-f1] while the
+  largest PV market lost its makers [ergen2026industrial-f2]; moderators untested.
+
+The P-interaction_effects parameter stays a data gap: negative interactions are better evidenced than positive ones,
+and none is a transferable coefficient.

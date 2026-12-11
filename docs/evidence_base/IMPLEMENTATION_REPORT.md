@@ -130,3 +130,27 @@ holes are production support (price floors, CfDs, revenue guarantees), construct
 * Cluster archetypes are not crosswalked; no cluster module exists in the repository yet.
 * The interface is a standalone HTML demonstrator. It is not integrated into the dashboard, and the AIB policy-strength
   layer in architecture section 8 is a proposal only. No production scoring was changed.
+
+## 9. Update 2026-12-10: extraction waves 2-3
+
+* **Corpus:** 177 studies (from 57), 207 policy cases, 735 findings, 384 effect estimates. The new records come from the
+  free priority-1 and priority-2 items on the request list, 12 licensed full texts from RMI Newsroom (kept in the
+  git-ignored `data/evidence_base/fulltext/`), and the upgrade of Lovering et al. and Rotunno and Ruta to full text.
+  `data/evidence_base/discovery/newsroom_request_status.csv` shows which request-list items are now in the corpus.
+* **US policy 2021-2026:** 88 policy cases carry the new `legislation` field (IRA, IIJA, CHIPS, ARP), and
+  `US_POLICY_EVIDENCE_REVIEW.md` summarises them. Most of this evidence is audits, scoring and trackers; the ex-post
+  causal studies are 2025-26 working papers.
+* **Direction:** 171 favourable, 258 adverse, 87 null, 164 mixed, 55 mechanism-only. The adverse share rose with the
+  audits.
+* **Verification:** 342 of 384 estimates and 285 of 735 findings are source-checked by an AI pass. To save usage, the
+  wave-3 checks covered **effect estimates only**; that is the source of the 155 `verification_order` warnings. 399
+  findings are draft and 51 are abstract-only. Nothing is researcher-verified.
+* **Gaps:** IPS-rated instrument x barrier pairs with no evidence fell from 228 to 141.
+* **Claims:** C07 and C14 moved from very_low to low, after causal evidence that the 45W lease credit undid the 30D
+  content rules and that unilateral entity listings leaked until allies aligned. C05 remains the only moderate claim.
+  Germany's PV collapse and the modest assembly response to content-tied EV credits weaken C09.
+* **Parameters:** 31 in the registry; 26 are blocked pending review and 5 are data gaps. Investment additionality
+  (51% of solar additions inframarginal), disruption effects and project completion now cite estimates. None is
+  model-ready.
+* **Pending:** the instrument review's new section 9 is in `INSTRUMENT_EFFECTIVENESS_REVIEW_section9_pending.md`,
+  because the main file was open in Word. Append it once the file is closed.

@@ -276,3 +276,166 @@ interoperability_cases:
     evidence_quality: "Amiti and Konings causal (IV), source_checked; Javorcik associational, mixed checked/draft. Mirror of the input-tariff cost in IOP-007."
     source_study_ids: [amiti2007trade, javorcik2004does]
     source_finding_ids: [amiti2007trade-f1, amiti2007trade-f2, amiti2007trade-f3, javorcik2004does-f1, javorcik2004does-f2, javorcik2004does-f3, javorcik2004does-f4]
+
+  # ---------------------------------------------------------------- appended 2026-12-10 from waves 2-3 curation notes
+  - case_id: IOP-016
+    countries: [USA, NLD, JPN, CHN]
+    sector: "Semiconductors and equipment (export controls)"
+    instruments: [export_control, coordinated_trade_restrictions]
+    mechanism: "negative (unilateral) and positive (aligned): unilateral controls leak to allied suppliers; controls bind once allies align or extraterritorial rules reach third-country production."
+    evidence_kind: active_coordination
+    reciprocal_commitments: "Netherlands and Japan aligned equipment controls with the US (described in sources; not a formal treaty)."
+    rationale: "Deny targets access to chokepoint technologies."
+    benefits: "Controls on Huawei chips bit only through the foreign direct product rule and allied alignment [bown2024semiconductors-f3, draft, qualitative]."
+    distribution: "Under unilateral listings, non-US suppliers to targeted firms, especially in allied countries, gained revenue [crosignani2026securing-f5]; US suppliers lost customers with no replacement [crosignani2026securing-f2]."
+    burden_sharing: "Costs fell on US suppliers until allies aligned."
+    trade_investment_effects: "Targets kept supplier counts steady by adding Chinese and allied suppliers [crosignani2026securing-f5]."
+    resilience_effects: "Not measured; controls also induced Chinese substitution [bown2024semiconductors-f3, draft]."
+    costs_barriers: "Informal allied coordination; the ASML timing is anecdotal."
+    evidence_quality: "Causal for substitution to allied suppliers (crosignani2026securing-f5 source_checked); qualitative for alignment effects (bown2024semiconductors, draft). First corpus evidence on a strategic outcome of coordination."
+    source_study_ids: [crosignani2026securing, bown2024semiconductors]
+    source_finding_ids: [crosignani2026securing-f2, crosignani2026securing-f5, bown2024semiconductors-f3]
+
+  - case_id: IOP-017
+    countries: [USA, EUU, JPN, CHN]
+    sector: "Rare earths"
+    instruments: [export_control, trade_liberalization]
+    mechanism: "positive with a limit: coordinated legal action removes transparent restrictions; less transparent instruments replace them."
+    evidence_kind: active_coordination
+    reciprocal_commitments: "Joint WTO complaint by the US, EU and Japan."
+    rationale: "Restore access to Chinese rare earth supply on non-discriminatory terms."
+    benefits: "After the 2014 ruling China abolished export quotas (January 2015) and taxes (May 2015); prices fell and export volumes rose [mancheri2019effect-f3]."
+    distribution: "Not assessed."
+    burden_sharing: "Shared litigation."
+    trade_investment_effects: "Chinese exports rose after the ruling [mancheri2019effect-f3]."
+    resilience_effects: "China replaced quotas with stricter licensing, consolidation and stockpiling, which WTO action does not reach [mancheri2019effect-f5, draft]; non-Chinese entrants were stranded when prices fell [mancheri2019effect-f1]."
+    costs_barriers: "Legal action works on formal, transparent instruments only."
+    evidence_quality: "Qualitative case analysis (mancheri2019effect-f3, -f1 source_checked; -f5 draft)."
+    source_study_ids: [mancheri2019effect]
+    source_finding_ids: [mancheri2019effect-f1, mancheri2019effect-f3, mancheri2019effect-f5]
+
+  - case_id: IOP-018
+    countries: [USA, JPN, KOR, CAN, EUU]
+    sector: "Electric vehicles, batteries and clean manufacturing investment"
+    instruments: [consumer_subsidy, local_content_requirement, trusted_supplier_requirement]
+    mechanism: "negative and compatibility: domestic sourcing conditions shift profit from allied producers and cut climate benefit; open investment eligibility draws allied firms."
+    evidence_kind: trade_integration
+    reciprocal_commitments: "None; unilateral US rules, with FTA-partner provisions for minerals."
+    rationale: "Domestic manufacturing and supply-chain security."
+    benefits: "IRA credits return about 1.96 dollars of US benefit per public dollar relative to the pre-IRA credit, much of it profit shifted from foreign producers [allcott2024effects-f4]."
+    distribution: "Foreign-headquartered firms made over 45 percent of 2022-23 clean manufacturing announcements, mainly Japanese, Korean, European and Canadian; China-headquartered about 3 percent [cea2024investing-f1, cea2024investing-f2, draft]."
+    burden_sharing: "Not addressed."
+    trade_investment_effects: "Buy American provisions reduce the credits' environmental benefits; removing them would raise EV sales and cut CO2 [allcott2024effects-f6]."
+    resilience_effects: "Not measured."
+    costs_barriers: "Unilateral content rules may push partners with carbon prices to retreat (theory) [bistline2023economic-f5, draft]. Joint ventures and licensing are excluded from the CEA counts, so the allied share is overstated."
+    evidence_quality: "Causal and structural (allcott2024effects source_checked); descriptive (cea2024investing, draft); theory (bistline2023economic-f5, draft)."
+    source_study_ids: [allcott2024effects, cea2024investing, bistline2023economic]
+    source_finding_ids: [allcott2024effects-f4, allcott2024effects-f6, cea2024investing-f1, cea2024investing-f2, bistline2023economic-f5]
+
+  - case_id: IOP-019
+    countries: [USA, EUU, JPN, KOR, TWN]
+    sector: "Semiconductor manufacturing subsidies"
+    instruments: [capital_grant, complementary_production_incentives]
+    mechanism: "negative and compatibility: simultaneous allied subsidies risk a subsidy race, cross-capture and duplicated capacity; informal channels limited disputes."
+    evidence_kind: trade_integration
+    reciprocal_commitments: "Informal: US-EU Trade and Technology Council and bilateral initiatives [bown2024semiconductors-f5, draft]."
+    rationale: "Diversify fabrication away from concentrated locations."
+    benefits: "Allies largely did not challenge each other's chip subsidies [bown2024semiconductors-f5, draft]."
+    distribution: "US and EU schemes benefited foreign-headquartered firms and concentrated on a few large IDMs and foundries [oecd2025recent-f4, draft]."
+    burden_sharing: "None agreed."
+    trade_investment_effects: "Subsidy intensity rose across nearly all regions at once, with a 2023 jump [oecd2025recent-f1, draft]; domestic subsidies shift sales abroad [rotunno2024trade-f3, draft]; firms arbitrage toward simpler foreign subsidies such as the IRA [schmitz2025costs-f5, draft]."
+    resilience_effects: "Authors warn of possible excess capacity and later trade-remedy fights [bown2024semiconductors-f4, draft]."
+    costs_barriers: "No mechanism to allocate stages or cap subsidies among allies."
+    evidence_quality: "Descriptive, qualitative and synthesis, all draft. No study measures the cost of the race."
+    source_study_ids: [oecd2025recent, bown2024semiconductors, rotunno2024trade, schmitz2025costs]
+    source_finding_ids: [oecd2025recent-f1, oecd2025recent-f4, bown2024semiconductors-f4, bown2024semiconductors-f5, rotunno2024trade-f3, schmitz2025costs-f5]
+
+  - case_id: IOP-020
+    countries: [WLD]
+    sector: "Commodities (tin, coffee, cocoa, sugar)"
+    instruments: [price_floor, joint_stockpile, import_quota]
+    mechanism: "negative (design failure): rigid price targets and gain-sharing disputes broke producer-consumer commodity agreements."
+    evidence_kind: active_coordination
+    reciprocal_commitments: "International commodity agreements with buffer stocks or export quotas."
+    rationale: "Stabilise and support commodity prices."
+    benefits: "Coffee quotas raised prices and contained variability [gilbert1996international-f4, draft]; tin controlled prices for about 25 years [gilbert1996international-f1, draft]."
+    distribution: "Coffee lapsed in 1989 over quota shares among and within producers [gilbert1996international-f4, draft]."
+    burden_sharing: "Buffer-stock financing was insufficient for tin [gilbert1996international-f1, draft]."
+    trade_investment_effects: "Real prices fell about 40 percent after economic clauses ended in each of four commodities [gilbert1996international-f2, draft]."
+    resilience_effects: "Little evidence that agreements reduced price variability for cocoa or tin [gilbert1996international-f3, draft]."
+    costs_barriers: "No rule for revising the support range downward; defending an unrealistic price [gilbert1996international-f1, draft]."
+    evidence_quality: "Qualitative and descriptive history, draft. Design lessons for allied critical-mineral price floors and joint stockpiles, not a test of them."
+    source_study_ids: [gilbert1996international]
+    source_finding_ids: [gilbert1996international-f1, gilbert1996international-f2, gilbert1996international-f3, gilbert1996international-f4]
+
+  - case_id: IOP-021
+    countries: [USA, CAN, MEX]
+    sector: "Automobiles and parts"
+    instruments: [rules_of_origin]
+    mechanism: "compatibility and negative: stricter shared content rules raise regional sourcing only up to a threshold, then firms opt out; with relocation, gains to one partner come at others' expense."
+    evidence_kind: active_coordination
+    reciprocal_commitments: "USMCA regional value content rising from 62.5 to 75 percent."
+    rationale: "Raise regional (and US) production."
+    benefits: "Raising a content requirement first increases regional parts sourcing by constrained compliers (theory) [head2024laffer-f1, draft]."
+    distribution: "With relocation allowed, the 75 percent rule shifts employment toward the US but Canada and Mexico lose more, about a half percent decline in total (abstract-only) [head2024laffer-f4]."
+    burden_sharing: "Not addressed."
+    trade_investment_effects: "Preference use for cars fell as the requirement phased up, most sharply for Mexican cars [head2024laffer-f2, draft]; the 75 percent rule raises parts employment only slightly in the fixed-location model [head2024laffer-f3, draft]."
+    resilience_effects: "Not assessed."
+    costs_barriers: "Rules beyond the opt-out threshold shrink the bloc's production base."
+    evidence_quality: "Theory, calibrated model and descriptive (draft); published-abstract result (abstract-only)."
+    source_study_ids: [head2024laffer]
+    source_finding_ids: [head2024laffer-f1, head2024laffer-f2, head2024laffer-f3, head2024laffer-f4]
+
+  - case_id: IOP-022
+    countries: [USA, CAN, AUS, GBR]
+    sector: "Defence industrial base (DPA Title III)"
+    instruments: [trusted_supplier_requirement]
+    mechanism: "compatibility: legal trusted-partner eligibility exists but is little used."
+    evidence_kind: active_coordination
+    reciprocal_commitments: "DPA domestic-source definition includes Canada, Australia and the UK."
+    rationale: "Treat close allies' industrial bases as domestic for capacity awards."
+    benefits: "Not measured."
+    distribution: "Only 5 of at least 182 recipients were foreign, all Canadian [gao2025defense-f5, draft]."
+    burden_sharing: "Recipients contributed about 28 percent of costs [gao2025defense-f5, draft]."
+    trade_investment_effects: "Not assessed."
+    resilience_effects: "Not assessed."
+    costs_barriers: "Not analysed in the audit."
+    evidence_quality: "Descriptive audit, draft."
+    source_study_ids: [gao2025defense]
+    source_finding_ids: [gao2025defense-f5]
+
+  - case_id: IOP-023
+    countries: [USA, JPN, EUU, KOR, TWN]
+    sector: "Semiconductors (1986 and 1991 US-Japan agreements)"
+    instruments: [reciprocal_market_access, antidumping_cvd]
+    mechanism: "negative: a coordinated restraint among importing allies channelled rents to the restrained exporters and opened entry to third countries; a market-share target worked briefly."
+    evidence_kind: active_coordination
+    reciprocal_commitments: "Japanese price monitoring including third markets; a 20 percent foreign market-share target; the EC adopted its own restraint [irwin1996trade-f4, draft]."
+    rationale: "Stop dumping and open the Japanese market."
+    benefits: "Foreign share of the Japanese market reached 20.2 percent in Q4 1992, about a year late, then fell back [irwin1996trade-f1, draft]."
+    distribution: "Restraint generated large profits for Japanese producers [irwin1996trade-f4, draft]; managed prices opened profitable entry for Taiwanese and Korean producers such as TSMC [bown2024semiconductors-f2, draft]."
+    burden_sharing: "Not addressed."
+    trade_investment_effects: "See distribution."
+    resilience_effects: "Not assessed."
+    costs_barriers: "Needed threats of retaliation to reach the share target."
+    evidence_quality: "Descriptive and qualitative, draft."
+    source_study_ids: [irwin1996trade, bown2024semiconductors]
+    source_finding_ids: [irwin1996trade-f1, irwin1996trade-f4, bown2024semiconductors-f2]
+
+  - case_id: IOP-024
+    countries: [FRA, DEU, GBR, ESP, USA]
+    sector: "Large commercial aircraft (Airbus)"
+    instruments: [sectoral_policy_package, complementary_production_incentives]
+    mechanism: "positive for members, negative for outsiders: a jointly funded allied champion transferred rents from a partner's producers."
+    evidence_kind: active_coordination
+    reciprocal_commitments: "Joint European funding of Airbus."
+    rationale: "Create a European competitor in a scale-intensive industry."
+    benefits: "Airbus became viable, earning perhaps 6-11 percent, and raised European welfare in the model [neven1995european-f2, draft]."
+    distribution: "Boeing's profits fell by at least $100bn and MDD's by about two-thirds; world welfare fell in the model [neven1995european-f2, draft]."
+    burden_sharing: "Shared among European governments."
+    trade_investment_effects: "Subsidised entry cut rivals' efficiency R&D and raised duplicated R&D (modelled) [neven1995european-f3, draft]."
+    resilience_effects: "Not assessed."
+    costs_barriers: "Costs fall on another ally (the US)."
+    evidence_quality: "Modelled, draft."
+    source_study_ids: [neven1995european]
+    source_finding_ids: [neven1995european-f2, neven1995european-f3]

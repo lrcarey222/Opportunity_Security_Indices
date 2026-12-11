@@ -104,3 +104,42 @@ substitution of specialised inputs is very low (QE/STR, other sectors), so short
 market metrics suggest; and (3) one abstract-only case suggests a dominant supplier's restriction was blunted over
 time. NEIS statements that price floors, offtakes, stockpiles or minerals agreements are effective are, on this
 corpus, unsupported, not contradicted.
+
+## 8. Additions after waves 2-3 (2026-12-10)
+
+Waves 2-3 add the first causal instrument evaluation for the sector and full-text evidence on China's export
+restrictions (13 minerals-tagged studies, 47 findings, 3 causal; disruption studies from other sectors are counted
+in the horizontal review). Same marking conventions as above.
+
+**Export ban for downstream processing (QE).** Indonesia's nickel ore ban raised the domestic value-added ratio of
+steel-intensive exports by about 5.6 percent, but firm size in those industries fell [kee2025nickel-f1, f2]; a decade
+later downstream firms still import high-quality steel [kee2025nickel-f4] and no domestic battery demand appeared
+[kee2025nickel-f5, draft].
+
+**Dominant-supplier restrictions.** China's 2010-11 export curbs spurred mine restarts in the US, Australia and Canada,
+none of which became an alternative supply, and coincided with smuggling [mancheri2019effect-f1, f2] (QUAL/DESC). After
+the WTO ruling quotas were replaced by licensing, so control persisted [mancheri2019effect-f3; mancheri2019effect-f5, draft]. Export
+prices sat far above Chinese domestic prices during the quotas [seiler2021china-f1, draft]. This full-text evidence
+qualifies the abstract-only Gholz and Hughes case: restrictions were blunted on price but not on control.
+
+**Price stabilisation (first evidence).** Historical commodity agreements did not reliably reduce price variability,
+and the tin buffer stock collapsed in 1985 because its support range could not be revised down
+[gilbert1996international-f1, f3, draft] (QUAL/DESC). This is the only corpus evidence bearing on price floors.
+
+**Disruption propagation (other sectors, QE).** Supplier shocks propagate mainly through specific, hard-to-substitute
+inputs [barrot2016input-f2] and travel several links upstream [carvalho2021supply-f1; carvalho2021supply-f2, draft].
+This supports weighting exposure by input specificity rather than concentration alone.
+
+**US instruments (audit, descriptive).** 48C Round 1 certifications include rare-earth projects
+[irs2025certifications-f1, draft]; CHIPS took equity in USA Rare Earth [gao2026semiconductors-f3, draft]; DPA Title III
+went mostly to pandemic support, and its allied domestic-source definition was rarely used [gao2025defense-f1, f5,
+draft].
+
+**Transferability.** Indonesia's ban needed a dominant ore share; China's restrictions needed dominant refining. Neither
+transfers to a US or allied position without that dominance. Commodity agreements are producer cartels, not consumer
+price floors.
+
+**Revised bottom line.** Added: one causal case where an export ban raised domestic value added but not scale or
+downstream demand; full-text evidence that a dominant supplier's restriction kept control after formal quotas ended;
+and adverse historical evidence on price stabilisation. Stockpiles, offtakes, price floors and minerals agreements
+remain without effectiveness evidence.

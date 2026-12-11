@@ -123,3 +123,53 @@ grants in US wind; local content in a mature PV market raised costs without clos
 cut deployment with negligible gains to US manufacturers in a static model. It does not contain evidence that any
 policy built competitive solar or wind manufacturing anywhere; China's own manufacturing policies are not evaluated in
 the corpus.
+
+## 8. Additions after waves 2-3 (2026-12-10)
+
+After waves 2-3 the solar/wind-tagged corpus is 43 studies (181 findings, 29 causal). Same marking conventions as
+above. See also `../US_POLICY_EVIDENCE_REVIEW.md`.
+
+**IRA deployment credits.** In non-RPS states roughly a third of PTC wind and about half of solar additions look
+inframarginal, and in binding-RPS states the credits show no added deployment [bistline2025inframarginal-f1 to f3]
+(ASSOC). The Energy Community bonus raised capacity and generation in designated counties [balkir2026green-f1, f2]
+and solar (not wind) investment in tracts [keuzenkamp2026effectiveness-f1, f2] (QE); about two-thirds of the county
+response was already planned [balkir2026green-f3, draft]. Descriptive baselines find no faster growth in eligible areas
+[seel2024clean-f1, f2, draft]. Local labour effects run through construction wages, not employment
+[balkir2026green-f4, draft; keuzenkamp2026effectiveness-f3].
+
+**Grid access binds.** Queue time predicts lower solar additions [bistline2025inframarginal-f6, draft]; median
+request-to-operation was 61 months in 2025 [rand2026queued-f2, draft]; network-upgrade cost assignments predict
+withdrawal [johnston2026grid-f2, draft] (ASSOC).
+
+**Policy uncertainty.** PTC lapses coincided with sharp falls in wind additions [barradale2010impact-f1, draft] and
+held back turbine manufacturing plans [lewis2007fostering-f2]. After OBBBA, utility solar and storage investment held up
+while wind fell 40 percent year on year [tavarez2026clean-f4, draft] (DESC).
+
+**Germany's solar manufacturing rise and collapse.** EEG demand and grants built eastern German PV clusters, which
+failed in waves from 2010; the support coalition split and Germany offered no supply-side response during the price war
+[ergen2026industrial-f1 to f5] (DESC/QUAL). Feed-in costs reached about EUR 716 per tonne for 2008 PV
+[frondel2010economic-f2, draft] (MOD).
+
+**Localisation and learning.** A large home market was a prerequisite for successful wind localisation incentives
+[lewis2007fostering-f4] (QUAL). Chinese wind bid prices fell about 4 percent per capacity doubling and tracked other
+developers' experience [qiu2012price-f1, f3, draft] (ASSOC). Financing costs explain about 40 percent of German PV and
+wind LCOE declines [egli2018dynamic-f3, draft] (MOD).
+
+**Market design.** Paying wind fixed prices lowered dominant firms' markups in Spain [fabra2023market-f1] (STR).
+Offshore wind revenue requirements fell about 12 percent a year in auctions from 2015 [jansen2020offshore-f1, draft]
+(DESC).
+
+**Upstream supply.** Even if all announced projects are built, US wafer and ingot output would meet about a fifth of
+module needs [allan2026us-f2, draft]; cost-weighted domestic-content rules favour modules over inverters
+[barlow2024analysis-f2, draft]. The 2018 tariffs were passed through almost fully to US importers
+[amiti2019impact-f1, draft] (QE).
+
+**Contradictions.** Energy Community QE (positive) versus descriptive baselines (null); wind response positive at
+county level [balkir2026green-f1] but absent at tract level [keuzenkamp2026effectiveness-f2].
+
+**Transferability.** The German collapse and the Chinese learning associations are the only manufacturing cases. Both
+are pre-2015 and in a different trade setting. US Energy Community results are first-years-only.
+
+**Revised bottom line.** Added: deployment credits raise output but pay many inframarginal projects; grid access,
+not revenue, often binds; one demand-led manufacturing build-up (Germany) collapsed under import competition. Still no
+evidence that any policy built durably competitive solar or wind manufacturing.

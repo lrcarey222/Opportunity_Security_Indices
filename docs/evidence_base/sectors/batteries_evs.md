@@ -122,3 +122,45 @@ The corpus supports three provisional, conditional statements: EV demand respond
 subsidies in the short run (QE, one US state); supplier learning in batteries exists but is smaller at the firm level
 than aggregate curves imply (STR, unchecked); and both subsidy benefits and local-content costs cross borders (STR).
 It contains no evidence on whether US battery manufacturing support is effective, additional or net-beneficial.
+
+## 8. Additions after waves 2-3 (2026-12-10)
+
+After waves 2-3 the battery/EV-tagged corpus is 35 studies (143 findings, 33 causal; counts include multi-sector
+studies). Same marking conventions as above. See also `../US_POLICY_EVIDENCE_REVIEW.md`.
+
+**US EV demand credits now have national structural evidence.** The IRA credits returned about one dollar of US benefit
+per public dollar relative to no credits [allcott2024effects-f4] (STR), below one at a 1.4 marginal cost of funds
+[allcott2024effects-f7, draft]; roughly three-quarters of recipients were inframarginal [allcott2024effects-f2,
+draft]. The unconditioned commercial-lease credit (45W) let the subsidy reach vehicles that had failed the content
+rules [allcott2024effects-f1] (QE), and Buy American conditions reduced environmental benefits
+[allcott2024effects-f6] (STR). For the pre-IRA credit, about 70 percent of buyers were inframarginal and the benefit was
+regressive, while income-targeted designs kept sales roughly unchanged at lower cost [xing2021what-f2, f5, draft] (STR).
+Credits scaled to battery capacity performed best among attribute designs, and China's range notch led firms to
+downsize vehicles [barwick2024attributebased-f2, f3, abstract-only] (STR). Modelled EV-credit abatement costs exceed
+mean social-cost-of-carbon values [bistline2025inframarginal-f5, draft] (MOD).
+
+**Manufacturing support: activity only.** Announced cell capacity for 2025 was several times projected demand
+[allan2026us-f3, draft] (DESC); by Q3 2026 battery manufacturing capex was down 43 percent year on year
+[tavarez2026clean-f2, draft] (DESC). 45X and 48C still have no effectiveness evaluation; audits cover
+administration only [tigta2024review-f1, draft; irs2025certifications-f1, draft].
+
+**Rules of origin.** Raising USMCA auto content requirements reduced preference use and, in the authors' model, does
+little for regional parts employment (a Laffer curve for content rules) [head2024laffer-f1 to f3, draft;
+head2024laffer-f4, abstract-only] (STR/DESC).
+
+**Charging.** NEVI produced 384 open ports in 3.5 years; grid connections and transformers were binding
+[gao2025electric-f1, f3] (audit; implementation evidence, not effectiveness).
+
+**Upstream.** Indonesia's nickel ore ban raised domestic value added in steel-intensive exports but shrank firms, and
+generated no domestic battery demand [kee2025nickel-f1, f2; kee2025nickel-f5, draft] (QE; see the minerals review).
+
+**Contradictions.** Domestic-content conditions raise US producer surplus but cut climate benefits
+[allcott2024effects-f4, f6]; the side door through 45W shows conditions bind only if every channel carries them.
+
+**Transferability.** Allcott et al. and Xing et al. are US-specific but transfer as design lessons to any
+content-conditioned demand subsidy. Inframarginal shares should rise as EV market share rises. The Indonesian case
+depends on a dominant ore position.
+
+**Revised bottom line.** The corpus now supports, provisionally: US EV purchase credits raised adoption but mostly paid
+inframarginal buyers, and their content conditions traded climate benefit for producer surplus and were partly undone
+by an exempt channel. It still contains no evidence that US battery manufacturing support is effective or additional.

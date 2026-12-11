@@ -196,6 +196,35 @@ it has no design that isolates capacity as the cause. A defensible formulation w
 case-by-case judgement show wider variation in cost and return, and documented failures coincide with missing
 administrative prerequisites; whether capacity causes these outcomes is untested." Confidence: low.
 
+## 11. Update after waves 2-3 (2026-12-10)
+
+Twelve institutional cases added (INST-016 to INST-027); AI-provisional. Almost all new evidence is audit-based
+(descriptive): it shows how delivery went, not whether a different arrangement would have done better.
+
+- **New US offices outran their capacity.** OCED grew from 12 staff without a workforce plan or programme risk
+  assessment, then lost 85 percent of staff including all independent assessors (INST-016) [doeoig2025regional-f3,
+  gao2026department-f2]; GDO delegated GRIP award management with no programme-level oversight or measurable
+  objectives (INST-017) [doeoig2025grid-f1, doeoig2025grid-f2]; LPO cannot use most of its authority before it expires
+  (INST-018) [gao2025doe-f1]; the CHIPS office made no awards under its smaller-supplier NOFO for over a year (INST-019)
+  [docoig2025commerce-f2]; DPA Title III was limited by one contracting agent and budget rules (INST-023)
+  [gao2025defense-f3]; IRS had data for 6 of 21 IRA credits after 2.5 years (INST-025) [gao2025energyrelated-f1].
+- **Durability is a separate constraint.** CHIPS milestones renegotiated and R&D bodies cancelled after a change of
+  administration (INST-019) [gao2026semiconductors-f2, gao2026semiconductors-f4]. Capacity and political reversal are
+  confounded in the 2025 cases.
+- **Interpretation is a design choice.** IRS guidance on leases decided whether EV content rules bound (INST-025,
+  causal) [allcott2024effects-f1].
+- **Fiscal reporting.** FCRA scoring makes credit look cheaper than grants; fair-value cost is much higher (INST-018,
+  modelled) [lucas2016credit-f1, lucas2016credit-f2].
+- **Mandate and capture.** An equity-mandated agency steered an efficiency-framed cluster scheme to declining firms
+  (INST-026) [martin2011public-f1]; Korean HCI allocation raised misallocation and Japanese support went to low-growth
+  sectors (INST-027) [kim2021plantlevel-f4, beason1996growth-f1 (abstract)].
+- **European cases.** The EU Chips Act lacked ex-ante evaluation and a mandate over national aid (INST-020)
+  [eca2025eu-f3, eca2025eu-f4]; IPCEI conditions favoured high-capacity states and large firms (INST-024, qualitative)
+  [schmitz2025costs-f2]; unarbitrated rivalry between two state nuclear firms (INST-021) [ccomptes2020filiere-f3];
+  bilateral FOAK negotiation with one developer weakened UK bargaining power (INST-022) [nao2017hinkley-f3], while owner
+  architect-engineer capability went with lower nuclear costs (associational) [berthelemy2015nuclear-f5].
+- **Bearing on C12.** Consistency is much greater; confidence stays low because no study varies capacity causally.
+
 ## Study key (author-year for the finding ids cited)
 
 Finding ids take the form `<study_id>-f<n>`. Studies cited in this review:

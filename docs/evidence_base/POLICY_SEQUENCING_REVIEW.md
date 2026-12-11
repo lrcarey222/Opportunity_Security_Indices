@@ -127,3 +127,33 @@ These are proposals for researchers to review. `sequencing_rules.csv` is not edi
 - Consider adding conditional rules with some backing: small-then-large R&D staging (SEQ-006), counter-cyclical
   timing (SEQ-010), and time-limited support with exit mechanisms (SEQ-009). The last two rest on a single
   structural study and on historical cases respectively.
+
+## 6. Update after waves 2-3 (2026-12-10)
+
+Seventeen sequencing cases added (SEQ-015 to SEQ-031); AI-provisional, from the wave 2-3 curation notes. None is a
+direct empirical comparison of orderings; most are historical observation or project implementation experience.
+
+- **Grid before end assets.** NEVI chargers waited on power, utility upgrades and transformers (SEQ-017)
+  [gao2025electric-f3]; time-limited generation credits can expire before projects clear 61-month interconnection
+  queues (SEQ-022) [rand2026queued-f2]. Consistent with treating grid access as a gateway for deployment support.
+- **Capacity before restriction or preference.** Late German trade defence after producers had failed (SEQ-021)
+  [ergen2026industrial-f5]; BABA preferences before domestic inverter capacity (SEQ-023) [barlow2024analysis-f3];
+  input-cost convergence, not protection, timed tinplate entry (SEQ-030, abstract-only) [irwin2000did-f1]. Bears on
+  the IPS rules `demand_before_protection` and `learning_before_protection`: consistent, still untested directly.
+- **Rules and offices before announcements.** EU hydrogen eligibility rules came after targets and funding, and FIDs
+  waited (SEQ-024) [eca2024eu-f3]; CHIPS recipients built in anticipation and then delayed awaiting awards (SEQ-025)
+  [crs2026semiconductor-f1, bown2024semiconductors-f1].
+- **Announcement before disbursement.** Semiconductor employment rose from USICA passage in 2021, three years before
+  grants were paid (SEQ-015) [erten2025employment-f1]; but planning surged before the laws [brandsaas2025plans-f1], so
+  anticipation and pre-existing trends are hard to separate. Evaluations timed to disbursement will misattribute.
+- **Technical order.** Standardise, then replicate (SEQ-018) [berthelemy2015nuclear-f1]; complete design before FOAK
+  construction (SEQ-019) [ccomptes2020filiere-f1]; push for early stages and pull for late ones with a hand-off (SEQ-028)
+  [bcg2015advance-f1, goldstein2020patenting-f3]. Nuclear cost data are contested [koomey2017reply-f2].
+- **Commercial order.** Scheduled phase-down as support becomes inframarginal (SEQ-020)
+  [bistline2025inframarginal-f2], qualified by rising-rate risk [egli2018dynamic-f4].
+- **Supply chain.** Mega-site phases run construction, then services, then supplier manufacturing past a scale
+  threshold (SEQ-016) [wu2026where-f3]; importer diversification must anticipate a producer's reversal (SEQ-027)
+  [mancheri2019effect-f1]; buffers and diversification address different horizons (SEQ-029)
+  [carvalho2021supply-f3, barrot2016input-f1]; technology access preceded every successful follower semiconductor
+  industry (SEQ-026) [goldberg2024industrial-f3]; a targeted cluster programme built on an earlier broad one (SEQ-031)
+  [falck2010industrial-f4].

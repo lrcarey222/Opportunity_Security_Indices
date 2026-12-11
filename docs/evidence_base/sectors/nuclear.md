@@ -95,3 +95,34 @@ The corpus supports only descriptive statements: a centralised, standardised pro
 nuclear costs fall with experience is contested within the corpus and untested causally. No instrument for advanced
 nuclear or advanced thermal technologies has any evidence here; NEIS statements about which instruments fit nuclear
 rest on IPS expert priors.
+
+## 8. Additions after waves 2-3 (2026-12-10)
+
+Waves 2-3 add the cost-learning leads and several audits (14 nuclear-tagged studies, 62 findings, none causal). Same
+marking conventions as above.
+
+**Cost learning: still contested, but narrower.** On audited French costs, real cost per kW still rose, at 3.76
+percent a year rather than 8.97 [escobarrangel2015revisiting-f1] (DESC); cost fell only with experience in the same
+reactor type and palier [escobarrangel2015revisiting-f3] and in repeat units of one model by one architect-engineer
+[berthelemy2015nuclear-f1] (ASSOC). Koomey et al. argue the French data understate costs by more than 30 percent and
+that only South Korea shows modern declines, on unverifiable data [koomey2017reply-f2; koomey2017reply-f3, draft].
+US plants show negative learning, with indirect costs dominant [eashgates2020sources-f1, f2, draft]. Agreed across
+sources: standardisation is associated with shorter lead times and lead time drives cost
+[berthelemy2015nuclear-f2]. **Contradiction on scale:** larger reactors cost less per MW in one study
+[berthelemy2015nuclear-f4] and more in another [escobarrangel2015revisiting-f2].
+
+**Construction risk now has descriptive evidence.** More than 97 percent of 180 reactors overran budget, by a mean 117
+percent [sovacool2014international-f1, draft]; every EPR overran, and Flamanville 3 cost 3.3 times its forecast
+[ccomptes2020filiere-f2, f4, draft]; nuclear demonstrations were the most often cancelled [nemet2018valley-f1].
+
+**Instruments (audit evidence).** Hinkley Point C's expected CfD top-ups rose as wholesale prices fell, the deal was
+negotiated bilaterally, and the strike price is very sensitive to the cost of capital [nao2017hinkley-f1 to f3,
+draft]. LPO was not on track to use its authority and applied its innovation test only at intake [gao2025doe-f1, f4].
+OBBBA kept the existing-nuclear production credit [buffie2025iraa-f4, draft].
+
+**Transferability.** All learning data are pre-2010 fleets (France, US) or one-off EPRs. Nothing covers SMRs or advanced
+reactors. Design-stability and repeat-builder conditions are the only transferable regularity, and it is associational.
+
+**Revised bottom line.** Learning appears only within standardised series built by the same organisation (ASSOC);
+overruns are near-universal (DESC); CfD and loan instruments carry large fiscal exposure to price and financing
+assumptions (audit). No causal evidence for any nuclear instrument.

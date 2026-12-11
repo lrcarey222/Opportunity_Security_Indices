@@ -80,3 +80,31 @@ The corpus has no sector evidence. The one strong, transferable causal result is
 aluminium raises downstream producer prices and costs downstream jobs [flaaen2026disentangling-f2,
 flaaen2026disentangling-f5]. Any NEIS claim about what works for grid equipment manufacturing currently rests on
 expert priors (IPS fit ratings), not evidence.
+
+## 7. Additions after waves 2-3 (2026-12-10)
+
+The sector now has first equipment-level evidence, all descriptive, qualitative or associational (14 grid-tagged
+studies, 58 findings, 7 causal, none on equipment). Same marking conventions as above.
+
+**Equipment supply.** About 82 percent of large power transformers used in the US in 2019 were imported while
+domestic capacity was about 40 percent utilised, with a single domestic GOES producer [nguyen2022electric-f1, draft]
+(DESC). Domestic transformer makers blamed tariffs on imported GOES for lost foreign sales [nguyen2022electric-f2,
+draft] (QUAL), consistent with the corpus's causal input-tariff result. HVDC has no domestic manufacturing because
+multi-RTO projects rarely happen [nguyen2022electric-f3, draft]. Since 2019, transformer and switchgear prices have
+nearly doubled while domestic output fell [cakirmelek2026investment-f4, draft] (DESC). Transformer lead times of up
+to two years delayed NEVI sites [gao2025electric-f3] (audit).
+
+**Interconnection.** Only 13 percent of 2000-2020 queued capacity was operating by end-2025 [rand2026queued-f1,
+draft]; network-upgrade cost assignments raise withdrawal by 26 points, and areas with recent shared transmission
+spending see fewer high costs [johnston2026grid-f2, f4, draft] (ASSOC). It is too early to assess FERC Order 2023
+[rand2026queued-f4, draft]. German grid-cost socialisation removed grid density as a predictor of wind siting
+[hitaj2019impact-f3, draft] (ASSOC).
+
+**Programme delivery.** GRIP lacked programme-level controls and measurable objectives [doeoig2025grid-f1, f2, draft];
+the Grid Deployment Office had disbursed about 4 percent of obligations by September 2025 [gao2026funding-f2, draft].
+
+**Transferability.** Findings are US-specific and describe constraints, not instrument effects. The GOES tariff
+account is consistent with the transferable downstream-cost result [flaaen2026disentangling-f2] but is interview-based.
+
+**Revised bottom line.** The corpus can now describe the binding constraints (import dependence, price spikes, lead
+times, interconnection costs), but it still has no evaluation of any instrument for grid equipment manufacturing.

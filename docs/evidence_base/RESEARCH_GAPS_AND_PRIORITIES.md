@@ -1,49 +1,61 @@
 # Research gaps and priorities
 
-**Status: AI-provisional; not researcher-verified.** Evidence Base v0.1.0 (2026-12-09). Counts are from the compiled
-tables in `outputs/evidence_base/` on 2026-12-10. The corpus is a purposive seed corpus, not a systematic review, so
-"no evidence" below means "none in this corpus", not "none exists".
+**Status: AI-provisional; not researcher-verified.** Evidence Base after extraction waves 2-3. Counts are from the
+compiled tables in `outputs/evidence_base/` rebuilt on 2026-12-10 (sections 1, 2, 4, 8 and 9 recounted; other
+sections keep their v0.1.0 text with short dated notes). The corpus is a purposive seed corpus, not a systematic
+review, so "no evidence" below means "none in this corpus", not "none exists".
 
 ## 1. Where the evidence base stands
 
-| Item | Count | Note |
-|---|---|---|
-| Studies | 57 | 12 have findings read only from an abstract (10 with no full text read; 2 whose published versions were read at abstract level) |
-| Findings | 242 | 74 favourable, 58 adverse, 35 null, 43 mixed, 32 mechanism only |
-| Finding verification | 152 source_checked, 64 draft_extraction, 26 abstract_reviewed | **0 researcher-verified** |
-| Effect estimates | 116 | 100 source_checked, 16 draft_extraction; **0 researcher-verified, 0 approved for model calibration** |
-| NEIS claims (C01-C14) | 14 | Curated confidences in `curated/claims.yml` (2026-12-10): 1 moderate (C05), 10 low, 3 very_low, none high. The compiled `claim_summary.csv` (built 2026-12-09) predates the curation and still shows `insufficient_evidence` until the build is rerun |
-| PAM parameters model-ready | 0 | No mechanism has three or more comparable estimates, so nothing can be pooled |
+| Item | v0.1.0 (2026-12-09) | After waves 2-3 (2026-12-10) | Note |
+|---|---|---|---|
+| Studies | 57 | 177 | 22 studies now have at least one finding read only from an abstract |
+| Findings | 242 | 735 | 171 favourable, 258 adverse, 87 null, 164 mixed, 55 mechanism only |
+| Finding verification | 152 / 64 / 26 | 285 source_checked, 399 draft_extraction, 51 abstract_reviewed | **0 researcher-verified** |
+| Effect estimates | 116 | 384 | 342 source_checked, 42 draft_extraction; **0 researcher-verified, 0 approved for model calibration** |
+| Causal findings (QE, structural, experimental) | n/a | 237 | 164 QE, 71 structural, 2 experimental; 198 findings are descriptive |
+| NEIS claims (C01-C14) | 14 | 14 | 339 new claim links (`linked_by: ai_extraction_wave2_3`); claim confidences are not re-curated in this document |
+| PAM parameters model-ready | 0 | 0 | Nothing is researcher-verified, so nothing can be exported |
 
-The task brief cites 13 abstract-only studies; the compiled records show 12 studies with `abstract_reviewed` content.
-The difference should be reconciled when the verification backlog is worked.
+The adverse share rose from 24 to 35 percent of findings, mainly because waves 2-3 added audits of US programmes and
+the null or contradicting leads requested in section 6.
 
 ## 2. Instrument x barrier gaps (from `gap_map.csv`)
 
-The IPS ontology rates 295 Evidence Base instrument x barrier pairs as a fit. Of these, **228 have no evidence at all**,
-23 have only non-causal evidence, 28 rest on a single study and 16 are "covered" (two or more studies with causal
-evidence).
+The IPS ontology rates 295 Evidence Base instrument x barrier pairs as a fit. After waves 2-3, **141 have no evidence
+at all** (was 228), 75 have only non-causal evidence (was 23), 26 rest on a single study (was 28) and 53 are "covered"
+(two or more studies with causal evidence; was 16). Across all 607 pairs in `gap_map.csv` (rated or not): 141 no
+evidence, 290 no causal evidence, 71 single study, 105 covered.
 
 | Family | IPS-rated pairs | No evidence | No causal evidence | Single study | Covered |
 |---|---|---|---|---|---|
-| capital_finance | 90 | 60 | 9 | 11 | 10 |
-| production_support | 52 | 47 | 2 | 3 | 0 |
-| infrastructure_ecosystems | 46 | 40 | 0 | 5 | 1 |
-| innovation | 38 | 33 | 2 | 1 | 2 |
-| demand_creation | 41 | 29 | 5 | 7 | 0 |
-| trade_security | 28 | 19 | 5 | 1 | 3 |
-| **Total** | **295** | **228** | **23** | **28** | **16** |
+| capital_finance | 90 | 45 | 8 | 9 | 28 |
+| production_support | 52 | 26 | 20 | 4 | 2 |
+| infrastructure_ecosystems | 46 | 26 | 8 | 5 | 7 |
+| innovation | 38 | 20 | 14 | 1 | 3 |
+| demand_creation | 41 | 14 | 20 | 2 | 5 |
+| trade_security | 28 | 10 | 5 | 5 | 8 |
+| **Total** | **295** | **141** | **75** | **26** | **53** |
 
-The 16 covered pairs are all variants of capital grants, concessional loans, investment tax credits, place-based
-incentives, public equity, regional programmes, applied R&D grants, R&D tax incentives, and tariffs, quotas and
-safeguards against `foreign_trade_distortion`. **No production-support or demand-creation pair is covered.**
+Covered now includes, for the first time, production-support pairs (`production_tax_credit` and `feed_in_tariff`
+against `operating_cost_disadvantage`) and demand-creation pairs (consumer subsidies, competitive auctions), plus
+loan guarantees, export credit, development finance, public VC, cluster coordination, electricity infrastructure,
+local content requirements and antidumping/CVD. "Covered" means at least two studies and some causal evidence; every
+covered cell's synthesis category is still `mixed` or `conditional`, and most of the gain is audits and
+descriptive studies, which move cells from "no evidence" to "no causal evidence" rather than to "covered".
 
-Barriers with the most rated-but-unevidenced pairs: `construction_risk` (21), `limited_production_experience` (18),
-`operating_cost_disadvantage` (18), `high_upfront_capital` (15), `high_cost_of_capital` (15), `performance_risk` (15),
-`limited_access_to_finance` (14), `concentrated_upstream_supply` (14), `commercial_uncertainty` (13),
-`weak_supplier_ecosystem` (13).
+Barriers with the most rated-but-unevidenced pairs now: `construction_risk` (16), `performance_risk` (15),
+`limited_production_experience` (14), `limited_access_to_finance` (11), `operating_cost_disadvantage` (10),
+`commercial_uncertainty` (9), then `high_upfront_capital`, `concentrated_upstream_supply`, `insufficient_scale` and
+`weak_supplier_ecosystem` (8 each).
 
-Instruments with **zero synthesis-grade studies** (27): blended finance, export credit, first-loss capital, political
+**Update 2026-12-10:** instruments with zero studies in any pair are now six: blended finance, first-loss capital,
+political risk insurance, capacity reservation, manufacturing extension and conditional operating support. Price
+floors, CfDs, revenue guarantees, investment screening, tariff-rate quotas, trusted-supplier requirements, supplier
+development, workforce, FOAK support and demonstration grants now have at least one study, but most have no causal
+evidence. The v0.1.0 list follows for reference.
+
+v0.1.0 instruments with **zero synthesis-grade studies** (27): blended finance, export credit, first-loss capital, political
 risk insurance, public venture capital; capacity reservation, long-term offtake, market design reform, performance standards;
 charging infrastructure, cluster coordination, manufacturing
 extension, permitting reform, shared industrial infrastructure, supplier development, workforce development; FOAK
@@ -70,6 +82,18 @@ are not counted: the abstract-only Kremer, Levin and Snyder (2020) AMC study tou
 5. **Ecosystem instruments (supplier development, cluster coordination, workforce, manufacturing extension: zero
    studies).** Central to place-based and corridor proposals.
 
+**Status of these five after waves 2-3 (2026-12-10):** (1) production support is still the weakest family with
+causal evidence (2 of 52 pairs covered; no evaluation of 45X, CfDs or price floors, only audits and one historical
+commodity-agreement review [gilbert1996international-f1, f3, draft]). (2) `construction_risk` remains the most
+uncovered barrier, though overrun evidence is now extensive (DESC) [sovacool2014international-f1, draft;
+nemet2018valley-f1]. (3) Concentrated upstream supply gained QE evidence on disruption propagation [barrot2016input-f2;
+carvalho2021supply-f1] and on an export ban [kee2025nickel-f1], but none on stockpiles, screening for minerals or
+diversification support. (4) De-risking finance gained loan-guarantee, export-credit and public-VC studies
+[brown2017finance-f1; deblasio2018public-f4, draft; kurban2022does-f1; brander2015effects-f1]; first-loss, blended
+finance and political risk insurance still have none. (5) Ecosystem instruments gained one supplier-development QE
+study [arraiz2013supplier-f1, draft], cluster nulls [martin2011public-f2] and an abstract-only workforce review
+[katz2022why-f1, abstract-only]; manufacturing extension still has none.
+
 ## 3. Missing instrument families
 
 **International coordination.** The proposed `international_coordination` family (11 subtypes in
@@ -87,16 +111,28 @@ gerarden2023demanding-f3, draft; helveston2022quantifying-f1] and theory.
 offtake-backed finance, joint stockpiles, processing subsidies, recycling: nothing. See
 `sectors/critical_minerals_rare_earths.md`.
 
+**Update 2026-12-10.** International coordination gained a little: binding tariff elimination under the ITA (QE)
+[gnutzmannmkrtchyan2018peeling-f1, draft], the 1992 Airbus-Boeing subsidy agreement [irwin2004airbus-f2, draft],
+informal allied chip-subsidy coordination [bown2024semiconductors-f5, draft] and foreign-investment screening
+[eichenauer2024mild-f1]. Joint stockpiles, coordinated public finance and plurilateral industrial agreements still
+have nothing. Critical minerals gained an export-ban QE study [kee2025nickel-f1, f2], full-text evidence on China's
+restrictions [mancheri2019effect-f1 to f3] and a historical review of commodity agreements
+[gilbert1996international-f1 to f4, draft]; price floors (consumer side), offtakes, stockpile releases and recycling
+are still empty.
+
 ## 4. Missing sector evidence
 
-| Sector | Sector-specific findings | QE or STR findings | Largest gap |
+Recounted 2026-12-10 by study technology tags (multi-sector studies count in each sector; not comparable with the
+v0.1.0 "sector-specific" counts).
+
+| Sector | Studies / findings | Causal findings (QE, STR, RCT) | Largest gap |
 |---|---|---|---|
-| Batteries and EVs | 19 | 12 (QE on demand in one US state; STR) | Any evaluation of manufacturing support (45X, 48C, megadeals, DOE grants) |
-| Critical minerals | 6 | 0 | Any evaluation of any instrument; price floors; stockpile releases |
-| Grid equipment | 0 (infrastructure only: 6) | 0 for equipment | Everything: procurement, standardisation, capacity, domestic content |
-| Nuclear and advanced thermal | 6 | 0 | Causal cost-learning evidence; FOAK and advanced-reactor support; fuel cycle; any advanced thermal technology |
-| Solar and wind | 30 | 14 | Manufacturing credits; wind beyond one study; offshore wind |
-| Horizontal | about 170 | most | Null replications of the main success cases; workforce; de-risking finance |
+| Batteries and EVs | 35 / 143 | 33 (now including national US EV-credit structural evidence) | Any evaluation of manufacturing support (45X, 48C, megadeals, DOE grants) |
+| Critical minerals | 13 / 47 | 3 (Indonesia nickel ban) | Stockpile releases, consumer price floors, offtake-backed finance, recycling |
+| Grid equipment | 14 / 58 | 7 (none on equipment) | Any instrument evaluation for equipment: procurement, standardisation, GOES tariffs, domestic content |
+| Nuclear and advanced thermal | 14 / 62 | 0 | Causal cost-learning evidence; FOAK and advanced-reactor support; fuel cycle; advanced thermal |
+| Solar and wind | 43 / 181 | 29 | Manufacturing credits; offshore wind instruments; any durable manufacturing success case |
+| Horizontal | most of the rest | most causal findings | Manufacturing extension; workforce (abstract-only); first-loss and blended finance |
 
 ## 5. Abstract-only studies needing full-text extraction
 
@@ -120,6 +156,15 @@ coe1995international-f1 to f3; gholz2021market-f1, f2; juhasz2024political-f1, f
 lerner1999government-f1 to f3; li2017market-f1 to f3; lovering2016historical-f1, f2; rotunno2024trade-f1 to f3;
 wallsten2000effects-f1 to f3; wang2013economic-f4, f5). Choi and Levchenko's three findings are recorded as
 `source_checked`, but only against abstracts; they should be treated as abstract-level.
+
+**Update 2026-12-10.** 22 studies now carry `abstract_reviewed` findings (51 findings). Added in waves 2-3 and worth
+full text first: Fisher and Loucks (2025), the only bounding re-estimate of IRA credit cost and the source of the
+abatement-cost contradiction [fisher2025budgetary-f1 to f3]; Shimberg (2026), IRA employment [shimberg2026employment-f1,
+f2]; Barwick et al. (2024), EV attribute subsidies [barwick2024attributebased-f1 to f3]; Beason and Weinstein (1996)
+and Irwin (2000), success-case nulls [beason1996growth-f1, f2; irwin2000did-f1, f2]; Katz et al. (2022), the only
+workforce evidence [katz2022why-f1 to f3]. Also abstract-only: CBO (2022) CHIPS score, Goldstein et al. (2020),
+Felbermayr and Yalcin (2013), Mast (2020), Shi and Xiong (2026), Probst et al. (2021) and one Head, Mayer and Melitz finding. Gholz and
+Hughes is now partly offset by the full-text Mancheri et al. case.
 
 ## 6. Citation leads (`citation_leads.csv`, 44 leads, all `discovered`)
 
@@ -147,6 +192,13 @@ written "as I recall it" by the extracting agent and must be confirmed before sc
 
 One lead (Gerarden 2023) is already in the corpus as `gerarden2023demanding` and should be marked as such.
 
+**Update 2026-12-10: leads extracted in waves 2-3** (mark them in `citation_leads.csv`): rank 1 (Kim, Lee and Shin:
+`kim2021plantlevel`), rank 2 in part (Beason and Weinstein; Lee 1996 still outstanding), rank 3 (all three nuclear
+studies), rank 4 (Barrot and Sauvagnat; Carvalho et al.; Caselli et al.), rank 5 (Mancheri et al.), rank 6 in part
+(Irwin 2000; Hanlon outstanding), rank 9 in part (Xing et al., published 2021 version), rank 11 (Flaaen et al.; Amiti
+et al.; Head, Mayer and Melitz; Handley et al. outstanding), rank 13 in part (Goldstein et al. 2020, abstract-only) and rank 15
+in part (the 2015 independent AMC evaluation as `bcg2015advance`). Still outstanding: ranks 7, 8, 10, 12, 14 and 16.
+
 ## 7. Parameters lacking estimates (PAM)
 
 No parameter is model-ready. Beyond the blanket verification block, these mechanisms named in
@@ -172,45 +224,65 @@ cross-border spillovers (Barwick et al.).
 
 ## 8. Verification backlog
 
-1. **116 effect estimates** need researcher verification before any can reach `approved_for_model_calibration`. Start
-   with the 16 still at `draft_extraction`: barwick2025drive-e1, bloom2013identifying-e3, boehm2019input-e1, e2,
-   conconi2018final-e2, e3, gao2024national-e2, javorcik2004does-e2, kavlak2018evaluating-e2, wang2013economic-e1 to
-   e3, wang2026incidence-e1 to e3, zwick2017tax-e3. Several of these sit under sector conclusions (battery learning,
-   input substitution, solar tariff incidence).
-2. Two estimates are verified further than their findings (validation warnings): barwick2025industrial-e4 and
-   criscuolo2019causal-e2. Bring the findings to `source_checked` or explain.
-3. **64 draft findings** need the independent second-pass check; **26 abstract findings** need full text (section 5).
+Recounted 2026-12-10.
+
+1. **384 effect estimates** need researcher verification before any can reach `approved_for_model_calibration`: 342
+   are `source_checked` by the AI pass and await a researcher; 42 are still `draft_extraction` (the 16 v0.1.0 drafts
+   listed in the previous version, plus new ones). Start with estimates under US causal conclusions (Energy Community,
+   CHIPS labour markets, Allcott et al.) and sector bottom lines.
+2. **399 draft findings** need the independent second pass. Many sit under the US review's activity and reversal
+   statements (Clean Investment Monitor, CRS, OBBBA scoring, OIG and GAO reports) and under the CHIPS employment
+   contradiction [erten2025employment-f1, draft].
+3. **51 abstract-only findings** (22 studies) need full text (section 5).
 4. Quality ratings are all `ai_provisional`; a researcher should re-rate at least internal validity and US
-   applicability for the studies cited in the sector reviews.
+   applicability for studies cited in the sector reviews and the US review.
+5. `scripts/50 --check` now reports 155 "estimate verified further than its finding" warnings (2 in v0.1.0): the AI
+   pass checked estimates whose findings are still draft. Check those findings first; it is the cheapest backlog item.
+6. The 339 claim links and 116 curation notes from waves 2-3 are AI-made and need researcher review before claim
+   confidences change.
+
+**Remaining Newsroom requests** (`discovery/newsroom_request_list.csv`, matched to the corpus by study id or DOI on
+2026-12-10): of 190 listed studies, 88 are now in the corpus. Of 56 rows needing a Newsroom request, 22 are in the
+corpus and **34 remain** (8 priority 1, 20 priority 2, 6 priority 3). Priority-1 requests still outstanding include
+Lee (1996) (NR-001), Strategic Petroleum Reserve drawdowns (NR-006), commodity agreements (NR-009), manufacturing
+extension evaluation (NR-014), subsidy competition for firms (NR-015), MDB mobilisation (NR-020), regional investment
+grants (NR-021) and an interconnection study (NR-022). About 66 free-copy studies are also not yet extracted. The
+match may miss records whose ids or DOIs differ; reconcile before reissuing the list.
 
 ## 9. The 15 most important research requirements
 
-Ranked by (a) how much a NEIS product depends on the claim, (b) whether current evidence could reverse it, and (c) cost
-of the next step. No ranking of instruments is implied.
+Revised 2026-12-10. Ranked by (a) how much a NEIS product depends on the claim, (b) whether current evidence could
+reverse it, and (c) cost of the next step. No ranking of instruments is implied.
+
+**Filled or largely filled by waves 2-3** (removed from the list): null leads on the main success cases (old #5:
+Kim, Lee and Shin; Beason and Weinstein; Irwin 2000 extracted, Lee 1996 and Hanlon outstanding); trade measures with
+and without capacity (old #12: Flaaen et al., Amiti et al., Head, Mayer and Melitz, Freund et al. extracted).
+**Partly filled:** concentration versus realised disruption (old #3), critical-minerals instruments (old #4),
+de-risking finance (old #11), ecosystem instruments (old #15), deployment-to-capability (old #8).
 
 | # | Requirement | Why it matters | NEIS product |
 |---|---|---|---|
-| 1 | Researcher-verify the 116 effect estimates, draft ones first | Nothing can be exported as a parameter until this happens; all PAM inputs are blocked | Portfolio Allocation Model; claim registry |
-| 2 | Full-text extraction of the four priority-1 abstract-only studies (Gholz and Hughes; Li et al.; Lovering et al.; Wallsten) | Each is the only evidence on a sector question or half of a live contradiction | Sector reviews; C09, C11; IPS innovation and Secure cells |
-| 3 | Test whether supply concentration predicts realised disruption damage (Barrot and Sauvagnat; Carvalho et al.; Caselli et al.; Mancheri et al.) | Concentration underpins exposure and need scores; the only corpus evidence (abstract-only) suggests it can overstate exposure, while Boehm shows short-run fragility | Opportunity and Security Indices; AIB supply depth; Yards & Fences Secure posture |
-| 4 | Build evidence on critical-minerals instruments: stockpile releases, price floors, offtake-backed finance, buffer-stock history, joint stockpiles | Zero effectiveness evidence for instruments NEIS recommends in minerals memos and compacts | AIB Explorer (Critical Minerals compact); partnership and compact memos; PAM |
-| 5 | Extract null and adverse leads on the main success cases (Kim, Lee and Shin; Lee; Beason and Weinstein; Irwin; Hanlon) | The corpus over-represents favourable HCI and infant-industry readings; C02 and C03 cannot be assessed fairly | Claim registry (C02, C03, C08); country briefs |
-| 6 | Production-support evidence: price floors, CfDs, revenue guarantees, production tax credits beyond US wind, 45X | 47 of 52 rated pairs empty; the largest US outlays and the instruments most often proposed for scale-up | IPS; policy module; federal spending tracker context; PAM production subsidy response |
-| 7 | International-coordination evidence (joint stockpiles, coordinated finance, sectoral and plurilateral agreements; Lashkaripour and Lugovskyy) | C13 and C14 rest on modelled leakage and theory; 8 of 11 subtypes have nothing | AIB Explorer; partnership memos; Strategic Compacts |
-| 8 | Deployment-to-domestic-capability evidence (Nemet; Hoppmann et al.; Peters et al.; Johnson; 45X study) | C09 and the Accelerate posture assume deployment builds capability; corpus shows benefits leak abroad and an LCR that did not close the gap | Yards & Fences (Accelerate, deployment case tag); C09 |
-| 9 | Grid-equipment sector search and extraction (transformer capacity, utility procurement, standardisation, domestic content, electrical-steel tariffs) | No sector evidence; the only transferable causal result (input tariffs) is adverse | AIB six-stage grid cells; IPS grid fit; Y&F fences on grid inputs |
-| 10 | Resolve the nuclear cost-learning contradiction and add FOAK/advanced-reactor evidence | Determines whether any learning-based rationale applies to nuclear; `construction_risk` is the most uncovered barrier | Y&F nuclear cells; IPS nuclear fit; PAM learning rates and completion probability |
-| 11 | De-risking finance: loan guarantees, first-loss, blended finance, export credit, political risk insurance (Allison 2012; LPO later cohorts) | Zero studies for five instruments; LPO evidence is a 2014 descriptive snapshot | AIB development partnerships; PAM public-finance additionality |
-| 12 | Trade measures with and without capacity (washers, solar Section 201, input-tariff exporters, origin-rule Laffer curve) | C08 and fence recommendations depend on sequencing evidence that is static or single-episode | TRI module; fence tools; Y&F fences |
-| 13 | Second-pass check of the 64 draft findings, prioritising those cited in sector conclusions | Several sector conclusions rest on draft findings (battery learning, Indian LCR share, solar welfare) | All products citing the Evidence Base |
-| 14 | Resolve R&D-grant additionality (Wallsten vs Howell; Lach; Howell et al. 2021; Goldstein et al. 2020) | Innovation-family fit ratings assume additionality the corpus contests | IPS innovation instruments; PAM |
-| 15 | Ecosystem instruments: supplier development, cluster coordination, workforce, manufacturing extension; and place-based nulls (Patrick; Neumark and Kolko; Lu, Wang and Zhu) | 40 of 46 infrastructure-ecosystem pairs empty; workforce has no evidence at all | Cluster and corridor work; IPS; country briefs |
+| 1 | Researcher-verify the 384 effect estimates, starting with those under US causal and sector conclusions | Nothing can be exported as a parameter until this happens | Portfolio Allocation Model; claim registry |
+| 2 | Second-pass check of the 399 draft findings, prioritising those cited in the US review and sector bottom lines | Most US activity, reversal and audit statements rest on draft findings | US brief; policy module; all products citing the Evidence Base |
+| 3 | Ex-post evaluation of IRA manufacturing credits (45X, 48C), DOE manufacturing grants and LPO lending, with plant operation data | The largest US industrial outlays still have audits and trackers only; inframarginality is unknown | IPS US cells; policy module; federal spending tracker; PAM |
+| 4 | Resolve the US contradictions: Energy Community QE versus descriptive baselines; Erten et al. versus Wu on CHIPS jobs; model abatement costs versus Fisher and Loucks (full text needed) | These decide whether place-based bonuses and fab grants raised local outcomes and whether IRA power credits passed a cost test | US brief; policy module; IPS US cells |
+| 5 | Critical-minerals instruments: stockpile releases (NR-006), consumer price floors, offtake-backed finance, joint stockpiles | Still no effectiveness evidence; the only price-stabilisation evidence is adverse and historical | AIB Explorer (Critical Minerals compact); partnership and compact memos; PAM |
+| 6 | Production support beyond the US PTC: CfDs, revenue guarantees, conditional operating support, price floors | 2 of 52 rated pairs covered; these are the instruments proposed for scale-up | IPS; policy module; PAM production subsidy response |
+| 7 | Outcome tracking for IIJA and CHIPS awards (NEVI, GRIP, H2Hubs, fabs): operation, cancellation, reinstatement | Audits show delivery gaps and reversal; nothing yet measures operating assets | Federal spending tracker; US brief; change layer |
+| 8 | Apply disruption-propagation evidence to exposure scoring (input specificity, upstream links) and find mineral-specific disruption cases | QE evidence now shows specific inputs propagate; the indices weight concentration | Opportunity and Security Indices; AIB supply depth; Y&F Secure posture |
+| 9 | International-coordination evidence: joint stockpiles, coordinated finance, plurilateral agreements; Lashkaripour and Lugovskyy | C13 and C14 still rest on modelled leakage, theory and a few trade-agreement cases | AIB Explorer; partnership memos; Strategic Compacts |
+| 10 | Deployment-to-domestic-capability (NR-075 to NR-079; Johnson) | Germany's demand-led solar build-up collapsed; C09 and the Accelerate posture need more than one case | Yards & Fences (Accelerate, deployment case tag); C09 |
+| 11 | Grid-equipment instrument evaluation (procurement, standardisation, GOES tariffs, DPA transformer use) | Constraints are now described; no instrument is evaluated | AIB six-stage grid cells; IPS grid fit; Y&F fences |
+| 12 | Full text for priority abstract-only studies (Li et al.; Lovering et al.; Wallsten; Fisher and Loucks; Shimberg; Katz et al.) | Each is the only or contested evidence on a live question | Sector reviews; US review; C09, C11 |
+| 13 | Nuclear: causal cost-learning evidence and FOAK or advanced-reactor support | The contradiction narrowed to "learning only in standardised series" (ASSOC); `construction_risk` is the most uncovered barrier | Y&F nuclear cells; IPS nuclear fit; PAM learning rates and completion probability |
+| 14 | Resolve R&D-grant and consortium additionality (Wallsten vs Howell; SEMATECH crowding out; Goldstein et al. full text; Lach) | Innovation-family fit ratings assume additionality the corpus contests | IPS innovation instruments; PAM |
+| 15 | Ecosystem instruments: manufacturing extension (NR-014), workforce (full text), place-based nulls (Patrick; Neumark and Kolko) | Supplier development rests on one study; manufacturing extension has none | Cluster and corridor work; IPS; country briefs |
 
 ## 10. What should not be done while these gaps stand
 
-* Do not translate an IPS fit rating into an effectiveness statement; for 228 rated pairs there is no evidence either
+* Do not translate an IPS fit rating into an effectiveness statement; for 141 rated pairs there is no evidence either
   way.
 * Do not transfer learning rates from solar modules or batteries to nuclear or grid equipment (see the sector reviews).
 * Do not treat "no evidence" as "ineffective", or a favourable activity finding as evidence of productivity,
   additionality or net benefit.
-* Do not pool estimates or calibrate PAM parameters from v0.1.0.
+* Do not pool estimates or calibrate PAM parameters until estimates are researcher-verified.

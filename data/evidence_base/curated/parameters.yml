@@ -52,21 +52,21 @@ parameter_registry:
 
   - parameter_id: P-investment_additionality
     mechanism: Share of subsidised investment that would not have occurred without the subsidy
-    central_estimate: null
-    lower_bound: null
-    upper_bound: null
-    original_units: null
-    model_units: share of supported investment that is additional (0-1)
-    conversion: null
-    source_estimate_ids: []
-    estimation_methodology: null
-    context: null
-    transferability_limitations: "Data gap. No corpus estimate measures the additional share directly. Related evidence is behavioural or qualitative: investment responses differ sharply by firm type (zwick2017tax-e1/e2/e3; criscuolo2019causal-e2 large firms 0.07, not significant); only 4 of 199 grant-claiming wind farms look marginal (aldy2023investment-f4, draft, no estimate record); BNDES loans show no consistent capex effect (lazzarini2015state-f2). None converts to an additional share without assumptions."
-    applicable_technologies: []
-    applicable_geographies: []
-    permitted_applications: "None until an estimate exists; the PAM must set its own labelled assumption."
-    usage_restrictions: "Do not infer additionality from investment elasticities."
-    calibration_status: data_gap
+    central_estimate: 51
+    lower_bound: 38
+    upper_bound: 79
+    original_units: "percent of solar capacity additions that are inframarginal (would have occurred without the subsidy)"
+    model_units: "percent of solar capacity additions that are inframarginal (would have occurred without the subsidy)"
+    conversion: "None. Bounds are the reported 95% CI. The additional share is the complement (100 minus the estimate) but is not converted here."
+    source_estimate_ids: [bistline2025inframarginal-e2]
+    estimation_methodology: "Single associational estimate (Bistline et al. 2025): inframarginal share implied by the wholesale-price elasticity of county solar additions, Poisson QMLE with county FE, state trends, control function and queue controls. Source-checked by an AI pass."
+    context: "US solar capacity additions in non-RPS states, 2010-2019, pre-IRA price levels; subsidy equivalent to a $27.5/MWh PTC."
+    transferability_limitations: "Fragile: the price response is significant only once interconnection-queue controls are added (bistline2025inframarginal-f2). Wind is lower at 31 percent (22-45; bistline2025inframarginal-e1); a multi-model IRA projection gives 49 percent of power-sector investment through 2035 (cross-model 28-72; bistline2025inframarginal-e3, calibrated simulation, not observed). Other technologies differ: about 70 percent of 2014 EV credit buyers (xing2021what-f2, draft, no estimate record) and three-quarters or more of IRA EV credit recipients (allcott2024effects-f2, draft) would have bought anyway; about two-thirds of the IRA Energy Community capacity response came from pre-planned projects (balkir2026green-f3, draft). Earlier firm-type heterogeneity (zwick2017tax-e1/e2/e3; criscuolo2019causal-e2) still applies to capital subsidies. Deployment of a mature technology only; not manufacturing investment."
+    applicable_technologies: [solar]
+    applicable_geographies: [USA]
+    permitted_applications: "Sensitivity analysis of inframarginality for mature-technology deployment subsidies, flagged as unapproved and associational."
+    usage_restrictions: "Do not apply to manufacturing investment or early-stage technologies; do not treat as causal; not model-ready until approved."
+    calibration_status: observed_estimate
     human_approval_status: not_reviewed
     approved_by: null
 
@@ -101,7 +101,7 @@ parameter_registry:
     source_estimate_ids: [barwick2025drive-e1]
     estimation_methodology: "Single structural estimate (Barwick et al. 2025, batteries). The source estimate is draft_extraction, not source-checked."
     context: "Global EV battery suppliers, 2013-2020, steep-learning phase of lithium-ion."
-    transferability_limitations: "Draft estimate. Firm-level own learning, far below aggregate industry curves of 20-28 percent; aggregate PV learning rates of 20-33 percent (helveston2022quantifying-f4, draft) bundle scale, R&D and policy; learning-by-doing explains only about 7 percent of PV cost decline (kavlak2018evaluating-e3); no learning in Chinese shipbuilding (barwick2025industrial-f6). Later phases likely lower."
+    transferability_limitations: "Draft estimate. Firm-level own learning, far below aggregate industry curves of 20-28 percent; aggregate PV learning rates of 20-33 percent (helveston2022quantifying-f4, draft) bundle scale, R&D and policy; learning-by-doing explains only about 7 percent of PV cost decline (kavlak2018evaluating-e3); no learning in Chinese shipbuilding (barwick2025industrial-f6). Later phases likely lower. Comparators added 2026-12-10, not substitutes: chip-fab learning about 3.4 percent per doubling (goldberg2024industrial-e1, see P-learning_rate_semiconductor); Chinese wind bid prices fell about 4.3 percent per doubling of installed capacity (qiu2012price-e1, associational, draft)."
     applicable_technologies: [batteries]
     applicable_geographies: [WLD]
     permitted_applications: "Sensitivity analysis of firm-level learning in battery manufacturing, flagged as unapproved and draft."
@@ -121,7 +121,7 @@ parameter_registry:
     source_estimate_ids: []
     estimation_methodology: null
     context: null
-    transferability_limitations: "Data gap. The corpus holds only historical decompositions and one-country histories: PV module cost decline by driver 1980-2012 (kavlak2018evaluating-e1/e2/e3, descriptive), French PWR construction cost escalation of about 5 percent a year 1974-1984 (grubler2010costs-e2, descriptive, contested by lovering2016historical-f1, abstract only). None is a forward trajectory, and they disagree on direction for nuclear. A technology-specific engineering or market source is needed."
+    transferability_limitations: "Data gap. The corpus holds only historical decompositions and one-country histories: PV module cost decline by driver 1980-2012 (kavlak2018evaluating-e1/e2/e3, descriptive), French PWR construction cost escalation of about 5 percent a year 1974-1984 (grubler2010costs-e2, descriptive, contested by lovering2016historical-f1, abstract only). None is a forward trajectory, and they disagree on direction for nuclear. A technology-specific engineering or market source is needed. Waves 2-3 (2026-12-10) add more historical series, not forward trajectories: US nuclear overnight cost rose with cumulative capacity (eashgates2020sources-e1, descriptive); French fleet experience went with higher cost per MW, same-type experience with small declines (escobarrangel2015revisiting-e3, e4, associational); chip-fab and Chinese wind learning rates of about 3-4 percent per doubling (goldberg2024industrial-e1; qiu2012price-e1, draft). Still a data gap."
     applicable_technologies: []
     applicable_geographies: []
     permitted_applications: "None from this corpus."
@@ -192,21 +192,21 @@ parameter_registry:
 
   - parameter_id: P-disruption_effects
     mechanism: Downstream output or welfare loss per unit of supply disruption
-    central_estimate: null
-    lower_bound: null
-    upper_bound: null
-    original_units: null
-    model_units: percent of downstream output lost per percent of input supply lost
-    conversion: null
-    source_estimate_ids: []
-    estimation_methodology: null
-    context: null
-    transferability_limitations: "Data gap. Boehm et al. 2019 find output fell roughly one-for-one with Japanese inputs for affected affiliates (boehm2019input-f1) but have no estimate record for that ratio; the aggregate US manufacturing dip was about 1 point (boehm2019input-f3, draft). Bonadio et al. 2021 estimates (bonadio2021global-e1, e2) are pandemic-lockdown model outputs, not disruption elasticities. No estimate exists for coercive cut-offs of critical minerals or components."
-    applicable_technologies: []
-    applicable_geographies: []
-    permitted_applications: "None from this corpus."
-    usage_restrictions: "Do not use lockdown-model GDP changes as disruption elasticities."
-    calibration_status: data_gap
+    central_estimate: -0.036
+    lower_bound: -0.0497
+    upper_bound: -0.0223
+    original_units: "log points of annual firm sales (about -3.6 percentage points of sales growth) for firms with a direct supplier in the disaster area"
+    model_units: "log points of annual firm sales (about -3.6 percentage points of sales growth) for firms with a direct supplier in the disaster area"
+    conversion: "None to the point estimate. Bounds = -0.036 +/- 1.96 x 0.007 (reported SE), normal approximation."
+    source_estimate_ids: [carvalho2021supply-e1]
+    estimation_methodology: "Single causal estimate (Carvalho et al. 2021, working-paper version): panel regression with firm and prefecture-industry-year FE, comparing firms one network step downstream of disaster-area firms with distant firms. Source-checked by an AI pass."
+    context: "Japanese domestic supply network, one year after the March 2011 Tohoku earthquake; firms outside the disaster area."
+    transferability_limitations: "Measures loss per exposed firm, not per percent of input supply lost. A natural-disaster shock, not a coercive cut-off. Comparable US estimate: firms with a disaster-hit supplier saw sales growth fall 2.3 points over four quarters (barrot2016input-e1, causal, source-checked), concentrated in specific, hard-to-switch inputs (barrot2016input-f2). Network propagation more than doubled the macro cost (0.47 vs 0.21 points of GDP growth; carvalho2021supply-f4, modelled). Boehm et al. (boehm2019input-f1) find roughly one-for-one output loss for affiliates but have no ratio estimate. No estimate for critical minerals or components cut off by coercion."
+    applicable_technologies: [economy_wide]
+    applicable_geographies: [JPN]
+    permitted_applications: "Sensitivity analysis of first-round downstream losses from a sudden supplier disruption, flagged as unapproved."
+    usage_restrictions: "Do not use as an elasticity per percent of input lost or for sustained or coercive cut-offs; not model-ready until approved."
+    calibration_status: observed_estimate
     human_approval_status: not_reviewed
     approved_by: null
 
@@ -281,7 +281,7 @@ parameter_registry:
     source_estimate_ids: []
     estimation_methodology: null
     context: null
-    transferability_limitations: "Data gap. DOE LPO evidence is descriptive with no counterfactual (gao2015doe-e1, e2; gao2015doe-f1); BNDES loans show no consistent capex effect (lazzarini2015state-f2, associational, no estimate record). The only causal crowding-in estimate is for small R&D grants and VC (see P-early_stage_grant_vc_crowd_in), not loans or guarantees."
+    transferability_limitations: "Data gap. DOE LPO evidence is descriptive with no counterfactual (gao2015doe-e1, e2; gao2015doe-f1); BNDES loans show no consistent capex effect (lazzarini2015state-f2, associational, no estimate record). The only causal crowding-in estimate is for small R&D grants and VC (see P-early_stage_grant_vc_crowd_in), not loans or guarantees. Waves 2-3 (2026-12-10) add related evidence that still does not measure private investment per public dollar: SBA loan guarantees raised employment about 3-4 jobs per USD 1m of loans (brown2017finance-e1, e2, causal; jobs, not investment); an Italian public guarantee raised two-year credit growth by about 0.56 at the eligibility margin (deblasio2018public-e1, causal) but had no detectable effect on investment or sales (deblasio2018public-f4, draft); ExIm support raised exports about 0.55 USD per USD (kurban2022does-f1, causal; exports, not investment); fair-value accounting roughly doubles the subsidy cost of federal credit relative to FCRA scoring (lucas2016credit-f1, f2, modelled). Still a data gap."
     applicable_technologies: []
     applicable_geographies: []
     permitted_applications: "None from this corpus."
@@ -292,21 +292,21 @@ parameter_registry:
 
   - parameter_id: P-project_completion_probability
     mechanism: Probability that a supported project reaches construction or operation
-    central_estimate: null
+    central_estimate: 36
     lower_bound: null
     upper_bound: null
-    original_units: null
-    model_units: probability (0-1)
-    conversion: null
-    source_estimate_ids: []
-    estimation_methodology: null
-    context: null
-    transferability_limitations: "Data gap: no effect estimate records it. Findings give descriptive counts only: 19 of 30 DOE LPO projects completed construction and 21 operating by 2014, 5 of 34 loans defaulted (gao2015doe-f1, gao2015doe-f2); about 97 percent of awarded Indian solar auction projects built (probst2020shortterm-f3, draft). Small samples, generation-heavy, no counterfactual; manufacturing defaults clustered where there was no offtake (gao2015doe-f3, draft)."
-    applicable_technologies: []
-    applicable_geographies: []
-    permitted_applications: "None until an estimate record exists and is reviewed."
-    usage_restrictions: "Do not convert LPO counts into a probability for manufacturing projects."
-    calibration_status: data_gap
+    original_units: "percent of energy demonstration projects cancelled (complement of completion)"
+    model_units: "percent of energy demonstration projects cancelled (complement of completion)"
+    conversion: "None. No interval reported. Completion share is the complement (100 minus the estimate) but is not converted here."
+    source_estimate_ids: [nemet2018valley-e1]
+    estimation_methodology: "Descriptive statistic (Nemet et al. 2018): coded start, completion and cancellation dates for 511 demonstration projects in nine technology areas. Source-checked by an AI pass."
+    context: "Energy demonstration projects worldwide, 1940-2015; nuclear lifetimes under 30 years coded as cancellations."
+    transferability_limitations: "Descriptive base rate with no counterfactual; demonstration stage only, not commercial manufacturing; public-support status varies across projects. Nuclear cancelled most often (nemet2018valley-f1). Other base rates: 13 percent of US interconnection-queue capacity requested 2000-2020 was operating by end-2025 (rand2026queued-e1, descriptive; queue projects, not supported projects); DOE named 35 OCED projects, about 35 percent of committed funding, for termination in 2025 (gao2026department-f1, policy reversal, not project failure); earlier LPO counts (gao2015doe-f1, gao2015doe-f2) and Indian auction build rates (probst2020shortterm-f3, draft) remain small-sample."
+    applicable_technologies: [clean_energy_general]
+    applicable_geographies: [WLD]
+    permitted_applications: "Base-rate sensitivity for demonstration-stage projects, flagged as unapproved and descriptive."
+    usage_restrictions: "Do not apply to commercial-scale manufacturing or treat as a causal effect of support; not model-ready until approved."
+    calibration_status: observed_estimate
     human_approval_status: not_reviewed
     approved_by: null
 
@@ -321,7 +321,7 @@ parameter_registry:
     source_estimate_ids: []
     estimation_methodology: null
     context: null
-    transferability_limitations: "Data gap, and the corpus disagrees on sign. Consumer subsidies plus battery learning: joint effect about 60 percent larger than the sum (barwick2025drive-f3, structural, no estimate record). Entry, production and investment subsidies combined: lower return than any alone (barwick2025industrial-f4). Carbon tax plus research subsidy complementarity is theory only (acemoglu2012environment-e1). No transferable interaction coefficient exists."
+    transferability_limitations: "Data gap, and the corpus disagrees on sign. Consumer subsidies plus battery learning: joint effect about 60 percent larger than the sum (barwick2025drive-f3, structural, no estimate record). Entry, production and investment subsidies combined: lower return than any alone (barwick2025industrial-f4). Carbon tax plus research subsidy complementarity is theory only (acemoglu2012environment-e1). No transferable interaction coefficient exists. Waves 2-3 (2026-12-10) add sign evidence but no coefficient: the 45W lease credit undid the 30D content rules (allcott2024effects-f1, causal); federal credits show no deployment response where a binding RPS applies (bistline2025inframarginal-f3, associational); a FiT under a binding ETS cap adds no EU-wide abatement (frondel2010economic-f3, theory, draft). Still a data gap; negative interactions are better evidenced than positive ones."
     applicable_technologies: []
     applicable_geographies: []
     permitted_applications: "None; the PAM should treat instrument effects as additive only as an explicit, labelled assumption."
@@ -341,7 +341,7 @@ parameter_registry:
     source_estimate_ids: []
     estimation_methodology: null
     context: null
-    transferability_limitations: "Data gap. DOE LPO administrative costs of about $312m since 2008, over 70 percent for contractors, fees covering about 78 percent of LGP costs (gao2015doe-f5, draft, no estimate record); RSA cost per job includes administrative costs but does not separate them (criscuolo2019causal-f5, draft). No per-dollar ratio by instrument."
+    transferability_limitations: "Data gap. DOE LPO administrative costs of about $312m since 2008, over 70 percent for contractors, fees covering about 78 percent of LGP costs (gao2015doe-f5, draft, no estimate record); RSA cost per job includes administrative costs but does not separate them (criscuolo2019causal-f5, draft). No per-dollar ratio by instrument. Waves 2-3 (2026-12-10) add audit evidence on capacity, not cost ratios: OCED staff fell from 285 to 42 (gao2026department-e2); one IPCEI participant put its participation cost at 700,000-800,000 euros (schmitz2025costs-f3, qualitative, draft). Still no per-dollar ratio."
     applicable_technologies: []
     applicable_geographies: []
     permitted_applications: "None from this corpus."
@@ -361,7 +361,7 @@ parameter_registry:
     source_estimate_ids: []
     estimation_methodology: null
     context: null
-    transferability_limitations: "Data gap: shares are reported in findings but not as estimate records. US EV subsidies: 49 percent of gains to US and Canada, 28 percent to Japanese and Korean battery suppliers (barwick2025drive-f4); about 70 percent of China's subsidised ship output taken from Japan and Korea (barwick2025industrial-f2); most induced solar adoption outside Germany (gerarden2023demanding-f3, draft); a quarter of G7 R&D benefits to partners (coe1995international-f3, abstract only). Each is model- and sector-specific; an estimate record should be extracted before use."
+    transferability_limitations: "Data gap: shares are reported in findings but not as estimate records. US EV subsidies: 49 percent of gains to US and Canada, 28 percent to Japanese and Korean battery suppliers (barwick2025drive-f4); about 70 percent of China's subsidised ship output taken from Japan and Korea (barwick2025industrial-f2); most induced solar adoption outside Germany (gerarden2023demanding-f3, draft); a quarter of G7 R&D benefits to partners (coe1995international-f3, abstract only). Each is model- and sector-specific; an estimate record should be extracted before use. Waves 2-3 (2026-12-10): allowing cross-border spillovers nearly doubles chip-fab learning rates from about 3.4 to about 8 percent (goldberg2024industrial-e1, e2), and foreign-headquartered firms made over 45 percent of 2022-23 US clean manufacturing announcements (cea2024investing-e1, descriptive, draft). Neither is a benefit share. Still a data gap."
     applicable_technologies: []
     applicable_geographies: []
     permitted_applications: "None until estimate records exist and are reviewed."
@@ -607,6 +607,27 @@ parameter_registry:
     applicable_geographies: [CHN]
     permitted_applications: "Illustrating that capacity-building packages can return far less than they cost, flagged as unapproved."
     usage_restrictions: "Do not transfer to learning-intensive technologies or to the US; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  # ---------------------------------------------------------------- added 2026-12-10 (waves 2-3)
+  - parameter_id: P-learning_rate_semiconductor
+    mechanism: Unit-cost decline with cumulative production experience (semiconductor foundry, technology-specific)
+    central_estimate: 3.37
+    lower_bound: null
+    upper_bound: null
+    original_units: "percent learning rate (cost reduction per doubling of technology-specific experience)"
+    model_units: "percent learning rate (cost reduction per doubling of technology-specific experience)"
+    conversion: "None. The source reports 'ca. 3.37%'; its uncertainty table was not read, so no bounds."
+    source_estimate_ids: [goldberg2024industrial-e1]
+    estimation_methodology: "Single structural estimate (Goldberg et al. 2024): dynamic model of foundry pricing with learning-by-doing, experience internal to a process technology. Source-checked by an AI pass."
+    context: "Global foundry integrated circuits, 2004-2014."
+    transferability_limitations: "Foundry chips only. About 4.7 percent once learning across technologies is allowed and about 8 percent with cross-border spillovers (goldberg2024industrial-e2, goldberg2024industrial-f2), so much of the learning accrues to other countries' producers. Far below the 20-30 percent often assumed for semiconductors. Not a cleantech estimate."
+    applicable_technologies: [semiconductors]
+    applicable_geographies: [WLD]
+    permitted_applications: "Sensitivity analysis of firm-level learning in semiconductor manufacturing, flagged as unapproved."
+    usage_restrictions: "Do not apply to other technologies or substitute for aggregate industry curves; not model-ready until approved."
     calibration_status: observed_estimate
     human_approval_status: not_reviewed
     approved_by: null
