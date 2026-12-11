@@ -548,6 +548,18 @@ decision_framework:
   # The bar is strict: a position exactly on cp_preserve_pct is not in the top quarter (NEIS 2026-12-10, GC_027: India
   # solar refining was Preserve only on a percentile of exactly 0.750).
   cp_preserve_strict: true
+  # Downstream-linkage leeway on the prize bar (NEIS 2026-12-10, GC_027): a prize within `band` below prize_threshold
+  # counts as high where the same economy is Preserve or Catch Up at a later stage of the same technology among
+  # downstream_stages (its choice before any leeway, so the leeway never cascades). A market-only capped prize never
+  # qualifies. lifts_large_yard: the leeway also sets aside a large-yard Watch. Off (NEIS 2026-12-11, GC_027: Watch is
+  # acceptable for India solar refining; turning it on would move 58 cells): the large-yard case is decided before the
+  # prize is read, so a large-yard Watch stays Watch.
+  prize_leeway:
+    enabled: true
+    band: 0.05
+    downstream_stages: [Components, Assembly]
+    downstream_choices: [preserve, catch_up]
+    lifts_large_yard: false
   # deployment_need (0-1), Deployment & Use only. It is the mean of up to three family percentiles, so it is
   # narrower than a percentile: 0.6 takes about the top 30% of assessed Deployment cells, the selectivity
   # of supply_chain_need >= 0.67 (a within-cell percentile: the top third). 0.67 took 22% (see

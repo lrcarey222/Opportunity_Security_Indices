@@ -25,7 +25,7 @@
 "Nuclear","Components","nuc-fuel-fab","fuel",214,9,5,18,53,0,120,9,9,76,120,9,0
 "Nuclear","Assembly","nuc-reactor-controls","control",214,16,2,1,55,0,131,9,16,58,131,9,0
 "Oil","Assembly","oil-ot-control","control",214,83,0,0,29,0,93,9,83,29,93,9,0
-"Solar","Refining","polysilicon","material",214,0,1,20,59,0,123,11,0,80,123,11,0
+"Solar","Refining","polysilicon","material",214,0,1,22,57,0,123,11,0,80,123,11,0
 "Solar","Components","pv-cells-wafers","hardware",214,0,7,21,61,0,116,9,0,89,116,9,0
 "Solar","Components","pv-nextgen","hardware",214,0,7,21,61,0,116,9,0,89,116,9,0
 "Solar","Assembly","pv-inverter-firmware-dist","control",214,107,1,0,31,0,66,9,107,32,66,9,0

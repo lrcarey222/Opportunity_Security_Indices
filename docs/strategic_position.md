@@ -401,6 +401,12 @@ their lower bound, but an unanswered learning question (a node attribute recorde
 top-quarter position (India, Thailand and Vietnam solar cells: Partner -> Preserve). `lower` restores the strict
 reading. The Secure engine's own Compete test still reads the lower bound.
 
+**Downstream-linkage leeway on the prize bar** (NEIS 2026-12-11; `prize_leeway`). A prize within 0.05 below the bar
+counts as high where the same economy is Preserve or Catch Up at a later stage of the same technology (Components or
+Assembly; read before any leeway, so it never cascades). A market-only capped prize never qualifies. A large-yard Watch
+is decided before the prize is read and stays Watch unless `lifts_large_yard` is set. The trace's prize step, the
+`prize_leeway` column and the reason record it.
+
 **Unmeasured position.** Competitive Position is not measured for every economy at Recovery & Recycling
 (no supply share and no Competitive Position family exists for recycling) and for a few cells elsewhere
 (`cp_contender_pct` NA). The choice rule treats an unmeasured position as **not strong**: such a node can be
