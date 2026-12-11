@@ -1,0 +1,49 @@
+"hs6","product","year","rank","iso3","country","group","usd","share","world_usd"
+"854140","Solar cells & modules",1995,1,"JPN","Japan","trusted",1040519589,0.334208296880155,3113386468
+"854140","Solar cells & modules",1995,2,"USA","US","USA",393418680,0.126363586417438,3113386468
+"854140","Solar cells & modules",1995,3,"MYS","Malaysia","trusted",281542854,0.090429780206779,3113386468
+"854140","Solar cells & modules",2005,1,"JPN","Japan","trusted",4921951707,0.333677560163103,14750622441
+"854140","Solar cells & modules",2005,2,"USA","US","USA",1572899034,0.106632722808229,14750622441
+"854140","Solar cells & modules",2005,3,"TWN","Taiwan","nonaligned",1396281172,0.0946591357473143,14750622441
+"854140","Solar cells & modules",2015,1,"CHN","China","CHN",20253570002,0.392203159606075,51640506982
+"854140","Solar cells & modules",2015,2,"TWN","Taiwan","nonaligned",5875230738,0.113771747826719,51640506982
+"854140","Solar cells & modules",2015,3,"JPN","Japan","trusted",3934014121,0.0761807803779164,51640506982
+"854140","Solar cells & modules",2024,1,"CHN","China","CHN",31052899408,0.469702899846553,66111789853
+"854140","Solar cells & modules",2024,2,"VNM","Vietnam","trusted",5994155997,0.0906669749877903,66111789853
+"854140","Solar cells & modules",2024,3,"MYS","Malaysia","trusted",4374880373,0.0661739817168401,66111789853
+"850780","Li-ion & other rechargeable batteries",1995,1,"JPN","Japan","trusted",942901781,0.555185138034347,1698355587
+"850780","Li-ion & other rechargeable batteries",1995,2,"TWN","Taiwan","nonaligned",164288244,0.0967337142218851,1698355587
+"850780","Li-ion & other rechargeable batteries",1995,3,"FIN","Finland","trusted",129308588,0.0761375232547223,1698355587
+"850780","Li-ion & other rechargeable batteries",2005,1,"CHN","China","CHN",2959243221,0.384290451853226,7700537983
+"850780","Li-ion & other rechargeable batteries",2005,2,"JPN","Japan","trusted",2347718576,0.30487721522612,7700537983
+"850780","Li-ion & other rechargeable batteries",2005,3,"KOR","Korea","trusted",601846955,0.0781564815768275,7700537983
+"850780","Li-ion & other rechargeable batteries",2015,1,"CHN","China","CHN",6765209119,0.405652876442507,16677335505
+"850780","Li-ion & other rechargeable batteries",2015,2,"JPN","Japan","trusted",2482815300,0.148873619485297,16677335505
+"850780","Li-ion & other rechargeable batteries",2015,3,"KOR","Korea","trusted",2447503096,0.14675624264237,16677335505
+"850780","Li-ion & other rechargeable batteries",2024,1,"CHN","China","CHN",57412372068,0.552214088816548,103967597406
+"850780","Li-ion & other rechargeable batteries",2024,2,"HUN","Hungary","trusted",6312236507,0.0607134979021427,103967597406
+"850780","Li-ion & other rechargeable batteries",2024,3,"DEU","Germany","trusted",5425917936,0.0521885478877755,103967597406
+"850423","Large power transformers",1995,1,"JPN","Japan","trusted",137473478,0.135946513438303,1011232098
+"850423","Large power transformers",1995,2,"DEU","Germany","trusted",132990232,0.131513064372686,1011232098
+"850423","Large power transformers",1995,3,"FRA","France","trusted",64233516,0.0635200525448511,1011232098
+"850423","Large power transformers",2005,1,"DEU","Germany","trusted",230725436,0.115711737288227,1993967435
+"850423","Large power transformers",2005,2,"JPN","Japan","trusted",207519627,0.104073729268302,1993967435
+"850423","Large power transformers",2005,3,"ITA","Italy","trusted",153157382,0.0768103727832446,1993967435
+"850423","Large power transformers",2015,1,"CHN","China","CHN",835413050,0.161395398770509,5176188766
+"850423","Large power transformers",2015,2,"KOR","Korea","trusted",752441734,0.145365976399942,5176188766
+"850423","Large power transformers",2015,3,"TUR","Türkiye","trusted",409777194,0.0791658134053452,5176188766
+"850423","Large power transformers",2024,1,"CHN","China","CHN",2401490238,0.272627024741923,8808702073
+"850423","Large power transformers",2024,2,"KOR","Korea","trusted",868806684,0.0986304993403084,8808702073
+"850423","Large power transformers",2024,3,"TUR","Türkiye","trusted",846463696,0.0960940316728998,8808702073
+"850440","Static converters",1995,1,"JPN","Japan","trusted",927291677,0.12183821923065,7610843977
+"850440","Static converters",1995,2,"DEU","Germany","trusted",919922971,0.120870034096089,7610843977
+"850440","Static converters",1995,3,"USA","US","USA",767143424,0.100796104389777,7610843977
+"850440","Static converters",2005,1,"CHN","China","CHN",5302804194,0.274662364118079,19306628380
+"850440","Static converters",2005,2,"DEU","Germany","trusted",1946423489,0.100816333680319,19306628380
+"850440","Static converters",2005,3,"USA","US","USA",1700115038,0.0880586192750865,19306628380
+"850440","Static converters",2015,1,"CHN","China","CHN",17113157544,0.381223895927499,44890044215
+"850440","Static converters",2015,2,"DEU","Germany","trusted",4220315961,0.0940145200300289,44890044215
+"850440","Static converters",2015,3,"USA","US","USA",4046148194,0.0901346448807458,44890044215
+"850440","Static converters",2024,1,"CHN","China","CHN",29863606016,0.328818896131769,90820832888
+"850440","Static converters",2024,2,"DEU","Germany","trusted",8113512296,0.089335365444243,90820832888
+"850440","Static converters",2024,3,"USA","US","USA",5598440409,0.0616426895787664,90820832888

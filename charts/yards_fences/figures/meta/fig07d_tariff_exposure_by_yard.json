@@ -1,0 +1,43 @@
+{
+  "id": "fig07d_tariff_exposure_by_yard",
+  "figure": "fig07",
+  "title": "Without a verdict: trusted partners pay a median TRI of 12% in the medium yard and 1% in the large yard, but large-yard components and assembly pay 11%",
+  "subtitle": "Tariff restrictiveness on each US technology x stage step, grouped by the step's yard; one dot per step. Descriptive: no recommended fence is assumed. TRI = Trade Restrictiveness Index, %, August 2026 observed duties + AD/CVD, 2024 import weights.",
+  "notes": [
+    "Note: shapes mark the yard (triangle small, circle medium, square large); hollow = Deployment step (same goods as Assembly, left out of the medians). Shaded band: under 5%. Medium yard includes Accelerate at Deployment (OSI mapping); the small yard has two steps, labelled. Large-yard steps at 0-1% are mostly fossil and mineral extraction and refining. Tariffs are one fence type among several.",
+    "Steps: every technology x stage with a traded-goods basket and an assessed yard (geothermal and green hydrogen have no basket)."
+  ],
+  "source": "Source: NEIS Center analysis of US Census imports and calculated duties (via Trade War Tracker, M. Waugh), Federal Register AD/CVD orders, and the OSI strategic position table (USA, 2026-12-05).",
+  "files": {
+    "white": {
+      "png": "figures/png/fig07d_tariff_exposure_by_yard.png",
+      "svg": "figures/svg/fig07d_tariff_exposure_by_yard.svg",
+      "pdf": "figures/pdf/fig07d_tariff_exposure_by_yard.pdf"
+    },
+    "blue": {
+      "png": "figures/png/fig07d_tariff_exposure_by_yard_blue.png",
+      "svg": "figures/svg/fig07d_tariff_exposure_by_yard_blue.svg",
+      "pdf": "figures/pdf/fig07d_tariff_exposure_by_yard_blue.pdf"
+    },
+    "data": "figures/data/fig07d_tariff_exposure_by_yard.csv"
+  },
+  "width_in": 6.5,
+  "height_in": {
+    "white": 6.8449,
+    "blue": 6.8449
+  },
+  "rendered": "2026-12-09 15:10",
+  "vintage": "TRI: Census calculated duty, August 2026 (latest monthly Census in the tracker) + AD/CVD deposits in force 3 Nov 2026, 2024 import weights (Trade War Tracker method; scripts/28). US posture: canonical strategic_position_tbl.rds (2026-12-05 rebuild, main c1bbb369). Audit file: trade-fence explainer build (snapshot 2026-12-04; tri commit a9063f35).",
+  "placement": "Section 4: How far is this from what the United States already does? (7a/7c main text; 7b appendix; 7d alternative)",
+  "headline": "Without a verdict: trusted partners pay a median TRI of 12% in the medium yard and 1% in the large yard, but large-yard components and assembly pay 11%",
+  "version": "D (descriptive alternative, no verdict)",
+  "caption": "Tariff restrictiveness on trusted partners and potentially coercive suppliers by the step's yard (descriptive; no verdict).",
+  "finding": "Median TRI by yard (producing steps, unweighted): medium 12% trusted / 35% coercive (n = 20); large 1% / 27% (n = 15). Small yard: Batteries refining trusted 21% / coercive 43%; Electric Vehicles refining trusted 4% / coercive 3%. Large-yard trusted TRI is low on average because 11 of 15 large-yard steps are extraction/refining, the large-yard component and assembly steps carry a median 11% on trusted partners (n = 4), close to the medium yard.",
+  "caveats": [
+    "Medians over unweighted steps (each step one observation, not trade-weighted).",
+    "Small yard has only two steps; no median shown.",
+    "Yard mixes stages: large-yard extraction (raw commodities, near-zero MFN) pulls the large-yard median down.",
+    "Same TRI definition and vintage as 7a-7c."
+  ],
+  "status": "Requires targeted validation"
+}

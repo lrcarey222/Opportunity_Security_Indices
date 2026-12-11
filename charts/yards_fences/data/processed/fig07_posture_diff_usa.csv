@@ -1,0 +1,54 @@
+"tech","stage","field","audit","current","in_audit"
+"Batteries","Refining","fence_level","moderate","high",TRUE
+"Batteries","Refining","strategic_choice","catch_up","secure",TRUE
+"Batteries","Refining","strategic_posture","compete","secure",TRUE
+"Batteries","Refining","yard","medium","small",TRUE
+"Electric Vehicles","Recovery","strategic_choice",NA,"not_assessed",TRUE
+"Electric Vehicles","Recovery","strategic_posture",NA,"not_assessed",TRUE
+"Solar","Recovery","strategic_choice",NA,"not_assessed",TRUE
+"Solar","Recovery","strategic_posture",NA,"not_assessed",TRUE
+"Wind","Recovery","strategic_choice",NA,"not_assessed",TRUE
+"Wind","Recovery","strategic_posture",NA,"not_assessed",TRUE
+"Electric Grid","Components","fence_level","low","moderate",TRUE
+"Electric Grid","Components","strategic_choice","watch","preserve",TRUE
+"Electric Grid","Components","strategic_posture","deploy","compete",TRUE
+"Electric Grid","Components","yard","large","medium",TRUE
+"Electric Grid","Assembly","strategic_choice","catch_up","preserve",TRUE
+"Electric Grid","Recovery","strategic_choice",NA,"not_assessed",TRUE
+"Electric Grid","Recovery","strategic_posture",NA,"not_assessed",TRUE
+"Nuclear","Components","strategic_choice","catch_up","preserve",TRUE
+"Nuclear","Assembly","strategic_choice","catch_up","preserve",TRUE
+"Gas","Assembly","strategic_choice","catch_up","preserve",TRUE
+"Gas","Recovery","strategic_choice",NA,"not_assessed",TRUE
+"Gas","Recovery","strategic_posture",NA,"not_assessed",TRUE
+"Oil","Assembly","strategic_choice","catch_up","preserve",TRUE
+"Coal","Recovery","strategic_choice",NA,"not_assessed",TRUE
+"Coal","Recovery","strategic_posture",NA,"not_assessed",TRUE
+"Geothermal","Extraction","strategic_choice",NA,"not_assessed",FALSE
+"Geothermal","Extraction","strategic_posture",NA,"not_assessed",FALSE
+"Geothermal","Refining","strategic_choice",NA,"not_assessed",FALSE
+"Geothermal","Refining","strategic_posture",NA,"not_assessed",FALSE
+"Geothermal","Components","strategic_choice",NA,"not_assessed",FALSE
+"Geothermal","Components","strategic_posture",NA,"not_assessed",FALSE
+"Geothermal","Assembly","strategic_choice",NA,"not_assessed",FALSE
+"Geothermal","Assembly","strategic_posture",NA,"not_assessed",FALSE
+"Geothermal","Deployment","fence_level",NA,"low",FALSE
+"Geothermal","Deployment","strategic_choice",NA,"watch",FALSE
+"Geothermal","Deployment","strategic_posture",NA,"deploy",FALSE
+"Geothermal","Deployment","yard",NA,"large",FALSE
+"Geothermal","Recovery","strategic_choice",NA,"not_assessed",FALSE
+"Geothermal","Recovery","strategic_posture",NA,"not_assessed",FALSE
+"Green Hydrogen","Extraction","strategic_choice",NA,"not_assessed",FALSE
+"Green Hydrogen","Extraction","strategic_posture",NA,"not_assessed",FALSE
+"Green Hydrogen","Refining","strategic_choice",NA,"not_assessed",FALSE
+"Green Hydrogen","Refining","strategic_posture",NA,"not_assessed",FALSE
+"Green Hydrogen","Components","strategic_choice",NA,"not_assessed",FALSE
+"Green Hydrogen","Components","strategic_posture",NA,"not_assessed",FALSE
+"Green Hydrogen","Assembly","strategic_choice",NA,"not_assessed",FALSE
+"Green Hydrogen","Assembly","strategic_posture",NA,"not_assessed",FALSE
+"Green Hydrogen","Deployment","fence_level",NA,"low",FALSE
+"Green Hydrogen","Deployment","strategic_choice",NA,"watch",FALSE
+"Green Hydrogen","Deployment","strategic_posture",NA,"deploy",FALSE
+"Green Hydrogen","Deployment","yard",NA,"large",FALSE
+"Green Hydrogen","Recovery","strategic_choice",NA,"not_assessed",FALSE
+"Green Hydrogen","Recovery","strategic_posture",NA,"not_assessed",FALSE
