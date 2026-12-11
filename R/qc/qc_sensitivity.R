@@ -64,7 +64,8 @@ qc_sens_specs <- function(cfg = list()) {
     row("prize_plus", "local", "prize", "prize_threshold", r(th$prize + b), paste0("Prize threshold ", r(th$prize + b))),
     row("cp_minus", "local", "cp", "cp_preserve_pct", r(th$cp - b), paste0("Position threshold ", r(th$cp - b))),
     row("cp_plus", "local", "cp", "cp_preserve_pct", r(th$cp + b), paste0("Position threshold ", r(th$cp + b))),
-    row("cp_strict", "local", "cp", "cp_rule", "strict", paste0("Position strictly above ", r(th$cp), " (configured: at or above)")),
+    if (isTRUE(th$cp_strict)) row("cp_strict", "local", "cp", "cp_rule", "inclusive", paste0("Position at or above ", r(th$cp), " (configured: strictly above)"))
+    else row("cp_strict", "local", "cp", "cp_rule", "strict", paste0("Position strictly above ", r(th$cp), " (configured: at or above)")),
     row("deployment_minus", "local", "deployment", "deployment_threshold", r(th$deployment - b),
         paste0("Deployment-need threshold ", r(th$deployment - b))),
     row("deployment_plus", "local", "deployment", "deployment_threshold", r(th$deployment + b),
@@ -109,7 +110,7 @@ qc_sens_need <- function(tbl, need_threshold = 0.67, band = 0.05, floor = 0.10) 
 # (the market-only cap) at the producing stages, large (the large-yard case), cp_strict (cp > threshold
 # instead of >=), dn_min_families (Accelerate needs at least this many deployment-need families, else Watch).
 # NA where the stored choice is NA (excluded rows).
-qc_sens_choice <- function(tbl, cfg = list(), need = NULL, prize = NULL, capped = NULL, large = NULL, cp_strict = FALSE,
+qc_sens_choice <- function(tbl, cfg = list(), need = NULL, prize = NULL, capped = NULL, large = NULL, cp_strict = NULL,
                            dn_min_families = NULL) {
   th <- sp_choice_thresholds(cfg)
   inp <- sp_choice_inputs(tbl, cfg)
@@ -118,8 +119,8 @@ qc_sens_choice <- function(tbl, cfg = list(), need = NULL, prize = NULL, capped 
   prize_v <- if (is.null(prize)) inp$prize else ifelse(dep, NA_real_, prize)
   capped_v <- if (is.null(capped)) inp$capped else (!dep & capped %in% TRUE)
   large_v <- if (is.null(large)) inp$large else ifelse(dep, NA, as.logical(large))
-  cp_t <- if (isTRUE(cp_strict)) th$cp + 1e-9 else th$cp
-  ch <- sp_choice_high_cp(tbl$cp_contender_pct, tbl$cp_contender_basis, tbl$cp_is_contender, tbl$t3_capability_lo, cp_t, th$floor)
+  if (!is.null(cp_strict)) th$cp_strict <- isTRUE(cp_strict)
+  ch <- sp_choice_high_cp_tbl(tbl, th)
   v <- sp_choice_rule(tbl$supply_chain, tbl$engine_posture %in% "secure", need_v, prize_v, ch, tbl$pathway_credible, inp$dn, th,
                       large_v, capped_v)
   if (!is.null(dn_min_families)) {
@@ -244,7 +245,7 @@ qc_sens_run <- function(tbl, cfg = list(), nodes = NULL) {
       need_060_naive = qc_sens_choice(tbl, qc_sens_set(cfg, "need_threshold", v)),
       prize_minus = , prize_plus = , prize_065 = qc_sens_choice(tbl, qc_sens_set(cfg, "prize_threshold", v), need = need0),
       cp_minus = , cp_plus = qc_sens_choice(tbl, qc_sens_set(cfg, "cp_preserve_pct", v), need = need0),
-      cp_strict = qc_sens_choice(tbl, cfg, need = need0, cp_strict = TRUE),
+      cp_strict = qc_sens_choice(tbl, cfg, need = need0, cp_strict = !isTRUE(sp_choice_thresholds(cfg)$cp_strict)),
       deployment_minus = , deployment_plus = qc_sens_choice(tbl, qc_sens_set(cfg, "deployment_threshold", v), need = need0),
       position_first_off = qc_sens_choice(tbl, qc_sens_set(cfg, c("large_yard", "position_first"), FALSE), need = need0),
       need_floor_005 = qc_sens_choice(tbl, cfg, need = need_at(th$need, v)),

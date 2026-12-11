@@ -747,7 +747,7 @@ qc_audit_s9_classification <- function(ctx) {
   df <- ctx$cfg$decision_framework %||% list()
   th <- sp_choice_thresholds(df)
   inp <- sp_choice_inputs(r, df)
-  ch <- sp_choice_high_cp(r$cp_contender_pct, r$cp_contender_basis, r$cp_is_contender, r$t3_capability_lo, th$cp, th$floor)
+  ch <- sp_choice_high_cp_tbl(r, th)
   rerun <- sp_choice_rule(r$supply_chain, r$engine_posture %in% "secure", inp$need, inp$prize, ch, r$pathway_credible, inp$dn, th,
                           inp$large, inp$capped)
   stored <- qc_audit_get(r, "strategic_choice")

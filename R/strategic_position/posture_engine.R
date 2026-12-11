@@ -457,11 +457,13 @@ sp_self_supplied <- function(x, cfg) {
 }
 
 # ---- Tests 3-5: capability case, strategy, proportionality ------------------------------------------
+# bound: "low" scores an unanswered question 0, "high" 1, "central" 0.5 (its midpoint).
 sp_learning_score <- function(x, bound) {
+  na_score <- switch(bound, high = 1, central = 0.5, 0)
   s <- 0
   for (id in c("process_knowledge", "workforce_suppliers", "adjacent_innovation")) {
     v <- x[[id]]
-    s <- s + ifelse(v %in% "yes", 1, ifelse(v %in% "partly", 0.5, ifelse(is.na(v) & bound == "high", 1, 0)))
+    s <- s + ifelse(v %in% "yes", 1, ifelse(v %in% "partly", 0.5, ifelse(is.na(v), na_score, 0)))
   }
   s
 }
@@ -498,6 +500,8 @@ sp_test_capability <- function(x, cfg) {
   base_hi <- base_lo | position == "unknown" | is.na(comp)
   lv_lo <- ifelse(base_lo, sp_learning_level(sp_learning_score(x, "low")), "weak")
   lv_hi <- ifelse(base_hi, sp_learning_level(sp_learning_score(x, "high")), "weak")
+  # central: on the base the evidence establishes (base_lo), an unanswered learning question scores its midpoint
+  lv_mid <- ifelse(base_lo, sp_learning_level(sp_learning_score(x, "central")), "weak")
   learning_level <- ifelse(lv_lo == lv_hi, lv_lo, "unknown")
 
   # Leap ahead (gates.ts leapCredible), only for curated leap candidates.
@@ -520,6 +524,11 @@ sp_test_capability <- function(x, cfg) {
   }
   st_lo <- strength_of(position == "yes", lv_lo, leap_lo)
   st_hi <- strength_of(position != "no", lv_hi, leap_hi)
+  # The central estimate: position and leap at their lower bound (measured or curated facts), learning at its
+  # midpoint; it moves off the lower bound only where node attributes are unanswered. Never above st_hi.
+  st_mid <- strength_of(position == "yes", lv_mid, leap_lo)
+  rank_of <- function(v) match(v, c("none", "moderate", "strong"))
+  st_mid <- ifelse(rank_of(st_mid) > rank_of(st_hi), st_hi, st_mid)
   strength <- ifelse(!applies, "none", ifelse(st_lo == st_hi, st_lo, "unknown"))
 
   detail <- dplyr::case_when(
@@ -533,7 +542,8 @@ sp_test_capability <- function(x, cfg) {
   list(
     state = strength, applies = applies, position = position, position_marginal = position_marginal,
     learning = learning_level, learning_lo = lv_lo, learning_hi = lv_hi, leap = leap,
-    strength_lo = ifelse(applies, st_lo, "none"), strength_hi = ifelse(applies, st_hi, "none"), detail = detail
+    strength_lo = ifelse(applies, st_lo, "none"), strength_hi = ifelse(applies, st_hi, "none"),
+    strength_mid = ifelse(applies, st_mid, "none"), detail = detail
   )
 }
 
@@ -868,6 +878,7 @@ sp_strategic_posture <- function(x, cfg = list()) {
     # the strict (lower-bound) reading of the capability case and of learning: the canonical choice's
     # capability floor for Preserve and the learning leg of the Catch Up pathway (decision_engine.R)
     t3_capability_lo = ifelse(g$cap$applies, g$cap$strength_lo, "n_a"),
+    t3_capability_mid = ifelse(g$cap$applies, g$cap$strength_mid, "n_a"),
     t3_learning_lo = ifelse(g$cap$applies, g$cap$learning_lo, "n_a"),
     t3_position = ifelse(g$cap$applies, g$cap$position, "n_a"),
     t3_learning = ifelse(g$cap$applies, g$cap$learning, "n_a"),

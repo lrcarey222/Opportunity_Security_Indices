@@ -31,7 +31,7 @@
 "Australia","Solar","Assembly","pv-inverter-firmware-dist","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.290393268778684,0.639841643689181,"allied","secure",
 "Australia","Solar","Assembly","pv-modules","hardware","deploy","deploy_floor","moderate","no","no","none","CHN",0.797979797979798,0.639841643689181,"diversified_global","compete|deploy","large_yard_case"
 "Australia","Solar","Assembly","pv-racking","structure","deploy","deploy_diversify","high","no","no","none","CHN",0.290393268778684,0.639841643689181,"allied","deploy",
-"Australia","Wind","Refining","ree-separation","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.839394380876601,0.372989800573594,"mixed","secure",
+"Australia","Wind","Refining","ree-separation","material","secure","secure_input","high","yes","yes","physical","CHN",0.839394380876601,0.372989800573594,"mixed","secure",
 "Australia","Wind","Components","ree-magnets","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.839394380876601,0.536405962332646,"mixed","secure",
 "Australia","Wind","Assembly","wind-turbine-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.224797562901174,0.629514554190748,"allied","secure",
 "China","Batteries","Refining","bess-anode","material","compete","compete_preserve","moderate","yes","no","none","JPN",0.0302322810145689,0.269276626225461,"domestic","compete|deploy","strategic_industrial_value"
@@ -55,8 +55,8 @@
 "China","Electric Vehicles","Deployment","ev-charging-mgmt","control","deploy","deploy_accelerate","moderate","no","no","none",,,0.796295552136126,"diversified_global","deploy","deployment_need"
 "China","Gas","Assembly","gas-ot-control","control","deploy","deploy_floor","high","yes","no","none","KOR",0.0884021771241362,0.921328811516666,"diversified_global","deploy",
 "China","Green Hydrogen","Extraction","h2-pgm","material","not_assessed",,"low","no","no","none","CAN",0.0578831312017641,,,"not_assessed",
-"China","Nuclear","Refining","nuc-haleu","fuel","compete","compete_preserve","moderate","yes","no","none","FRA",0.247989127724229,0.0322684988340863,"domestic","compete","cp_contender_pct"
-"China","Nuclear","Refining","nuc-leu","fuel","compete","compete_preserve","moderate","yes","no","none","FRA",0.247989127724229,0.0322684988340863,"domestic","compete","cp_contender_pct"
+"China","Nuclear","Refining","nuc-haleu","fuel","compete","compete_catch_up","moderate","yes","no","none","FRA",0.247989127724229,0.0322684988340863,"domestic","compete","cp_contender_pct"
+"China","Nuclear","Refining","nuc-leu","fuel","compete","compete_catch_up","moderate","yes","no","none","FRA",0.247989127724229,0.0322684988340863,"domestic","compete","cp_contender_pct"
 "China","Nuclear","Components","nuc-fuel-fab","fuel","compete","compete_preserve","high","yes","no","none","DEU",0.0961370268468077,0.500930088620097,"domestic","compete",
 "China","Nuclear","Assembly","nuc-reactor-controls","control","compete","compete_preserve","moderate","yes","no","none","DEU",0.11198982435199,0.946310247732532,"domestic","compete|deploy","strategic_industrial_value"
 "China","Oil","Assembly","oil-ot-control","control","deploy","deploy_floor","high","yes","no","none","KOR",0.0848727435093386,0.91513516461746,"diversified_global","deploy",
@@ -130,9 +130,9 @@
 "India","Nuclear","Components","nuc-fuel-fab","fuel","compete","compete_catch_up","high","yes","no","none","CHN",0.156625689175016,0.625439280022478,"mixed","compete",
 "India","Nuclear","Assembly","nuc-reactor-controls","control","secure","secure_control","moderate","yes","yes","digital","CHN",0.191044147859473,0.606864037463815,"mixed","secure",
 "India","Oil","Assembly","oil-ot-control","control","secure","secure_control","moderate","yes","yes","digital","CHN",0.261834675626312,0.26468821948664,"mixed","secure",
-"India","Solar","Refining","polysilicon","material","compete","compete_preserve","low","no","no","none","CHN",0.0934902379386587,0.183219640441405,"domestic","compete","cp_contender_pct"
-"India","Solar","Components","pv-cells-wafers","hardware","compete","compete_catch_up","moderate","no","no","none","CHN",0.259461652156663,0.587414820115489,"mixed","compete",
-"India","Solar","Components","pv-nextgen","hardware","compete","compete_catch_up","moderate","no","no","none","CHN",0.259461652156663,0.587414820115489,"mixed","compete",
+"India","Solar","Refining","polysilicon","material","compete","compete_catch_up","low","no","no","none","CHN",0.0934902379386587,0.183219640441405,"mixed","compete","strategic_industrial_value;cp_contender_pct"
+"India","Solar","Components","pv-cells-wafers","hardware","compete","compete_preserve","high","no","no","none","CHN",0.259461652156663,0.587414820115489,"domestic","compete",
+"India","Solar","Components","pv-nextgen","hardware","compete","compete_preserve","high","no","no","none","CHN",0.259461652156663,0.587414820115489,"domestic","compete",
 "India","Solar","Assembly","pv-inverter-firmware-dist","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.290393268778684,0.586194235278231,"allied","secure",
 "India","Solar","Assembly","pv-modules","hardware","compete","compete_preserve","high","no","no","none","CHN",0.797979797979798,0.586194235278231,"domestic","compete",
 "India","Solar","Assembly","pv-racking","structure","deploy","deploy_diversify","high","no","no","none","CHN",0.290393268778684,0.586194235278231,"allied","deploy",
@@ -162,7 +162,7 @@
 "Japan","Green Hydrogen","Extraction","h2-pgm","material","not_assessed",,"low","no","no","none","RUS",0.286659316427784,,,"not_assessed",
 "Japan","Nuclear","Refining","nuc-haleu","fuel","compete","compete_catch_up","high","yes","no","none","RUS",0.9,0,"mixed","compete",
 "Japan","Nuclear","Refining","nuc-leu","fuel","compete","compete_catch_up","high","yes","no","none","RUS",0.218337818716403,0,"mixed","compete",
-"Japan","Nuclear","Components","nuc-fuel-fab","fuel","compete","compete_preserve","low","yes","no","none","CHN",0.156625689175016,0.281270216499194,"domestic","compete|deploy","strategic_industrial_value;cp_contender_pct"
+"Japan","Nuclear","Components","nuc-fuel-fab","fuel","compete","compete_catch_up","low","yes","no","none","CHN",0.156625689175016,0.281270216499194,"mixed","compete|deploy","strategic_industrial_value;cp_contender_pct"
 "Japan","Nuclear","Assembly","nuc-reactor-controls","control","secure","secure_control","moderate","yes","yes","digital","CHN",0.191044147859473,0.559999124996242,"mixed","secure",
 "Japan","Oil","Assembly","oil-ot-control","control","secure","secure_control","moderate","yes","yes","digital","CHN",0.261834675626312,0.296990777070586,"mixed","secure",
 "Japan","Solar","Refining","polysilicon","material","compete","compete_catch_up","moderate","no","no","none","CHN",0.0934902379386587,0.270370620308532,"mixed","compete","strategic_industrial_value"
@@ -171,7 +171,7 @@
 "Japan","Solar","Assembly","pv-inverter-firmware-dist","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.290393268778684,0.520993785990278,"allied","secure",
 "Japan","Solar","Assembly","pv-modules","hardware","deploy","deploy_floor","moderate","no","no","none","CHN",0.797979797979798,0.520993785990278,"diversified_global","compete|deploy","large_yard_case"
 "Japan","Solar","Assembly","pv-racking","structure","deploy","deploy_diversify","high","no","no","none","CHN",0.290393268778684,0.520993785990278,"allied","deploy",
-"Japan","Wind","Refining","ree-separation","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.839394380876601,0.759269445726047,"mixed","secure",
+"Japan","Wind","Refining","ree-separation","material","secure","secure_input","high","yes","yes","physical","CHN",0.839394380876601,0.759269445726047,"mixed","secure",
 "Japan","Wind","Components","ree-magnets","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.839394380876601,0.582865354167824,"mixed","secure",
 "Japan","Wind","Assembly","wind-turbine-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.224797562901174,0.666491978673049,"allied","secure",
 "South Korea","Batteries","Refining","bess-anode","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.944041592557121,0.436666785893472,"mixed","secure",
@@ -206,7 +206,7 @@
 "South Korea","Solar","Assembly","pv-inverter-firmware-dist","control","deploy","deploy","high","yes","no","none","CHN",0.290393268778684,0.247583132595395,"diversified_global","deploy",
 "South Korea","Solar","Assembly","pv-modules","hardware","compete","compete_preserve","high","no","no","none","CHN",0.797979797979798,0.247583132595395,"domestic","compete",
 "South Korea","Solar","Assembly","pv-racking","structure","deploy","deploy","high","no","no","none","CHN",0.290393268778684,0.247583132595395,"diversified_global","deploy",
-"South Korea","Wind","Refining","ree-separation","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.839394380876601,0.679842339605922,"mixed","secure",
+"South Korea","Wind","Refining","ree-separation","material","secure","secure_input","high","yes","yes","physical","CHN",0.839394380876601,0.679842339605922,"mixed","secure",
 "South Korea","Wind","Components","ree-magnets","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.839394380876601,0.583601073895939,"mixed","secure",
 "South Korea","Wind","Assembly","wind-turbine-control","control","secure","secure_integrated","high","yes","yes","digital","CHN",0.224797562901174,0.618264157418709,"mixed","secure",
 "United Kingdom","Batteries","Refining","bess-anode","material","secure","secure_input","moderate","yes","yes","physical","CHN",0.944041592557121,0.401093073503515,"mixed","secure",

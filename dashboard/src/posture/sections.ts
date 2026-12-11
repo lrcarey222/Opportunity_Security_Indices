@@ -7,6 +7,7 @@
 
 import { isProducingStage, stageDisplay, stageRank } from '../lib/stages.ts';
 import type { AibGap, Alignment, DivisionNode, PostureCell, PostureDetail, PostureThresholds, SecurityRationale, Verb } from './contract.ts';
+import { cpClearsBar } from './contract.ts';
 import type { DeploymentNeed, DetailPartner, NodeDetail } from './detail.ts';
 import { splitPartners, type Membership } from './partnerEligibility.ts';
 import {
@@ -103,9 +104,9 @@ export function prizePositionPoints(cells: readonly PostureCell[], stage: string
 
 /** The light interpretive quadrant of a point (spec XIII.1): tendencies, not rules. */
 export type PrizeQuadrant = 'strong_strong' | 'weak_strong_prize' | 'weak_weak' | 'strong_weak_prize';
-export function prizeQuadrant(p: { prize: number; cp: number }, t: Pick<PostureThresholds, 'prize' | 'cp'>): PrizeQuadrant {
+export function prizeQuadrant(p: { prize: number; cp: number }, t: Pick<PostureThresholds, 'prize' | 'cp' | 'cp_strict'>): PrizeQuadrant {
   const hp = p.prize >= t.prize;
-  const hc = p.cp >= t.cp;
+  const hc = cpClearsBar(p.cp, t);
   return hp ? (hc ? 'strong_strong' : 'weak_strong_prize') : hc ? 'strong_weak_prize' : 'weak_weak';
 }
 export const PRIZE_QUADRANT_WORDS: Record<PrizeQuadrant, [string, string]> = {
@@ -238,8 +239,8 @@ export function secureTreatment(d: NodeDetail | null, design: Record<string, { f
 }
 
 /** How far a node's position is below the Preserve bar (percentile points, rounded), or null when it is at or above it or not measured. */
-export function positionGap(c: Pick<PostureCell, 'cp'>, t: Pick<PostureThresholds, 'cp'>): number | null {
-  return c.cp === null || c.cp >= t.cp ? null : Math.round((t.cp - c.cp) * 100);
+export function positionGap(c: Pick<PostureCell, 'cp'>, t: Pick<PostureThresholds, 'cp' | 'cp_strict'>): number | null {
+  return c.cp === null || cpClearsBar(c.cp, t) ? null : Math.round((t.cp - c.cp) * 100);
 }
 
 /**
@@ -248,17 +249,17 @@ export function positionGap(c: Pick<PostureCell, 'cp'>, t: Pick<PostureThreshold
  * capability floor); else below the bar: "a position below the top quarter" in a sentence (`sentence`), or the
  * gap in points with the position (`gap`, the Strategic Choices field).
  */
-export function catchUpPositionWords(c: Pick<PostureCell, 'cp'>, t: Pick<PostureThresholds, 'cp'>, style: 'sentence' | 'gap'): string {
+export function catchUpPositionWords(c: Pick<PostureCell, 'cp'>, t: Pick<PostureThresholds, 'cp' | 'cp_strict'>, style: 'sentence' | 'gap'): string {
   if (c.cp === null) return 'position not measured';
-  if (c.cp >= t.cp) return TOP_QUARTER_NOT_PRESERVE;
+  if (cpClearsBar(c.cp, t)) return TOP_QUARTER_NOT_PRESERVE;
   return style === 'sentence' ? 'a position below the top quarter' : `${positionGap(c, t)} points below the Preserve bar (position ${Math.round(c.cp * 100)})`;
 }
 
 /** The weak or moderate domestic case of a Partner node (spec XIV), in words. */
-export function domesticCase(c: Pick<PostureCell, 'cp' | 'prize' | 'pathway'>, t: Pick<PostureThresholds, 'cp' | 'prize'>): string {
+export function domesticCase(c: Pick<PostureCell, 'cp' | 'prize' | 'pathway'>, t: Pick<PostureThresholds, 'cp' | 'cp_strict' | 'prize'>): string {
   const bits: string[] = [];
   // a Partner node at or above the bar failed the Preserve test (not a contender, or below the capability floor)
-  if (c.cp !== null) bits.push(c.cp >= t.cp ? `position ${Math.round(c.cp * 100)} (top-quarter score, but not a main producer or below the capability floor)` : `position ${Math.round(c.cp * 100)} (below the Preserve bar of ${Math.round(t.cp * 100)})`);
+  if (c.cp !== null) bits.push(cpClearsBar(c.cp, t) ? `position ${Math.round(c.cp * 100)} (top-quarter score, but not a main producer or below the capability floor)` : `position ${Math.round(c.cp * 100)} (below the Preserve bar of ${Math.round(t.cp * 100)})`);
   else bits.push('position not measured');
   if (c.prize !== null) bits.push(c.prize >= t.prize ? `prize ${Math.round(c.prize * 100)} (high)` : `prize ${Math.round(c.prize * 100)} (below ${Math.round(t.prize * 100)})`);
   if (c.pathway === 'no' || c.pathway === 'unknown') bits.push('no credible pathway');

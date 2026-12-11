@@ -128,7 +128,7 @@ SP_LAYER_PARENT_COLS <- c(
   "need_type", "supply_chain_need", "supply_chain_need_n_families", "deployment_need", "dn_families_observed",
   "industrial_opportunity", "io_node_prize", "io_home_market", "io_home_market_basis", "io_basis", "io_outlook", "io_growth",
   "io_growth_basis", "io_investment_momentum", "io_investment_momentum_pct", "io_node_prize_capped",
-  "cp_contender_pct", "cp_contender_basis", "cp_n_contenders", "cp_is_contender", "t3_capability_lo",
+  "cp_contender_pct", "cp_contender_basis", "cp_n_contenders", "cp_is_contender", "t3_capability_lo", "t3_capability_mid",
   "pathway_credible", "pathway_basis", "pathway_rule", "pathway_support", "catch_up_anchor", "catch_up_anchor_type",
   "competitive_position_percentile", "strategic_need_percentile", "stage_evidence_quality_cp"
 )

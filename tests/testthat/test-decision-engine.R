@@ -203,7 +203,13 @@ test_that("high Competitive Position needs the top quarter of contenders and the
                "preserve")
   th <- sp_choice_thresholds(de_cfg())
   expect_equal(th$cp, 0.75)
-  expect_equal(de(industrial_opportunity = 0.9, cp_contender_pct = th$cp)$compete_mode, "preserve")   # inclusive
+  # the bar is strict (decision_framework.cp_preserve_strict, NEIS 2026-12-10): exactly on it is not high
+  expect_true(th$cp_strict)
+  expect_equal(de(industrial_opportunity = 0.9, cp_contender_pct = th$cp)$compete_mode, "partner")
+  expect_equal(de(industrial_opportunity = 0.9, cp_contender_pct = th$cp + 0.001)$compete_mode, "preserve")
+  incl <- de_cfg()
+  incl$cp_preserve_strict <- FALSE
+  expect_equal(sp_choice_high_cp_tbl(de(industrial_opportunity = 0.9, cp_contender_pct = th$cp), sp_choice_thresholds(incl)), TRUE)
 })
 
 test_that("an unmeasured Competitive Position is not strong, lowers confidence and is named in the reason", {
@@ -271,10 +277,12 @@ test_that("a top-quarter score that fails the Preserve test says why: not a cont
   expect_equal(pos_of(both)$result, "not_a_contender")
   expect_match(sp_choice_reason(both, de_cfg()), "but a top-quarter score (0.90) without a contender share and no credible pathway",
                fixed = TRUE)
-  # the threshold is inclusive: exactly 0.75 is a top-quarter score
+  # the threshold is strict: exactly 0.75 is not a top-quarter score, just above it is
   ex <- de(industrial_opportunity = 0.9, cp_contender_pct = 0.75, cp_is_contender = FALSE, pathway_credible = "yes")
+  expect_equal(pos_of(ex)$result, "not_top_quarter")
+  ex <- de(industrial_opportunity = 0.9, cp_contender_pct = 0.76, cp_is_contender = FALSE, pathway_credible = "yes")
   expect_equal(pos_of(ex)$result, "not_a_contender")
-  expect_match(sp_choice_reason(ex, de_cfg()), "a top-quarter score (0.75) without a contender share", fixed = TRUE)
+  expect_match(sp_choice_reason(ex, de_cfg()), "a top-quarter score (0.76) without a contender share", fixed = TRUE)
   # below the top quarter
   lo <- de(industrial_opportunity = 0.9, cp_contender_pct = 0.5, cp_is_contender = FALSE, pathway_credible = "no")
   expect_equal(pos_of(lo)$result, "not_top_quarter")
