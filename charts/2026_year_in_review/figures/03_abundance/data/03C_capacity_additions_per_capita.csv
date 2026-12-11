@@ -1,0 +1,119 @@
+"panel","iso","tech","value"
+"A_w_per_person","AUS","Bioenergy, geothermal & other",0
+"A_w_per_person","AUS","Fossil (unabated)",-68.0803946895699
+"A_w_per_person","AUS","Hydro",0
+"A_w_per_person","AUS","Solar",603.670308231452
+"A_w_per_person","AUS","Wind",209.673130453516
+"A_w_per_person","BRA","Bioenergy, geothermal & other",9.3509586529977
+"A_w_per_person","BRA","Fossil (unabated)",2.81938451849176
+"A_w_per_person","BRA","Hydro",4.0411178098382
+"A_w_per_person","BRA","Nuclear",0
+"A_w_per_person","BRA","Solar",236.734320069359
+"A_w_per_person","BRA","Wind",65.1747721191347
+"A_w_per_person","CAN","Bioenergy, geothermal & other",0
+"A_w_per_person","CAN","Fossil (unabated)",53.2992051960099
+"A_w_per_person","CAN","Hydro",29.7707272265999
+"A_w_per_person","CAN","Nuclear",-10.0836334154613
+"A_w_per_person","CAN","Solar",49.9379940575228
+"A_w_per_person","CAN","Wind",92.6733928182874
+"A_w_per_person","CHN","Bioenergy, geothermal & other",1.47164942040474
+"A_w_per_person","CHN","Fossil (unabated)",162.642143915938
+"A_w_per_person","CHN","Hydro",19.5864451846138
+"A_w_per_person","CHN","Nuclear",6.55488292566749
+"A_w_per_person","CHN","Solar",636.442163111366
+"A_w_per_person","CHN","Wind",221.572105489537
+"A_w_per_person","EU","Bioenergy, geothermal & other",6.2731723477561
+"A_w_per_person","EU","Fossil (unabated)",-20.8366855367164
+"A_w_per_person","EU","Hydro",6.71650608257985
+"A_w_per_person","EU","Nuclear",-21.6568529461403
+"A_w_per_person","EU","Solar",449.407406990838
+"A_w_per_person","EU","Wind",123.246778281003
+"A_w_per_person","IND","Bioenergy, geothermal & other",0.403042485750187
+"A_w_per_person","IND","Fossil (unabated)",10.5747418295133
+"A_w_per_person","IND","Hydro",1.59850748585667
+"A_w_per_person","IND","Nuclear",1.36624571440741
+"A_w_per_person","IND","Solar",58.4206667480608
+"A_w_per_person","IND","Wind",9.86429405802148
+"A_w_per_person","JPN","Bioenergy, geothermal & other",25.3715073627547
+"A_w_per_person","JPN","Fossil (unabated)",-46.0415852461492
+"A_w_per_person","JPN","Hydro",2.18859648177117
+"A_w_per_person","JPN","Nuclear",0
+"A_w_per_person","JPN","Solar",111.861597957193
+"A_w_per_person","JPN","Wind",16.0497075329886
+"A_w_per_person","KOR","Bioenergy, geothermal & other",1.35436955606319
+"A_w_per_person","KOR","Fossil (unabated)",177.422411844279
+"A_w_per_person","KOR","Hydro",0.193481365151886
+"A_w_per_person","KOR","Nuclear",54.174782242528
+"A_w_per_person","KOR","Solar",240.690818248946
+"A_w_per_person","KOR","Wind",14.3176210212395
+"A_w_per_person","USA","Bioenergy, geothermal & other",-2.13584652757158
+"A_w_per_person","USA","Fossil (unabated)",-44.121322788739
+"A_w_per_person","USA","Hydro",-0.29258171610568
+"A_w_per_person","USA","Nuclear",3.92059499581633
+"A_w_per_person","USA","Solar",341.793960754674
+"A_w_per_person","USA","Wind",76.0127298442599
+"A_w_per_person","VNM","Bioenergy, geothermal & other",0.495109869137907
+"A_w_per_person","VNM","Fossil (unabated)",45.0549980915495
+"A_w_per_person","VNM","Hydro",18.4180871319301
+"A_w_per_person","VNM","Nuclear",0
+"A_w_per_person","VNM","Solar",19.9034167393438
+"A_w_per_person","VNM","Wind",20.3985266084818
+"B_kwh_per_person","AUS","Bioenergy, geothermal & other",-8.65490123979106
+"B_kwh_per_person","AUS","Fossil (unabated)",-649.769426550507
+"B_kwh_per_person","AUS","Hydro",-120.661635694493
+"B_kwh_per_person","AUS","Solar",984.522175758158
+"B_kwh_per_person","AUS","Wind",463.453665551657
+"B_kwh_per_person","BRA","Bioenergy, geothermal & other",26.2437708929608
+"B_kwh_per_person","BRA","Fossil (unabated)",-231.626535116691
+"B_kwh_per_person","BRA","Hydro",164.830616899424
+"B_kwh_per_person","BRA","Nuclear",5.13127982365502
+"B_kwh_per_person","BRA","Solar",334.867697209662
+"B_kwh_per_person","BRA","Wind",204.645025274725
+"B_kwh_per_person","CAN","Bioenergy, geothermal & other",-14.2131213856026
+"B_kwh_per_person","CAN","Fossil (unabated)",726.837900046848
+"B_kwh_per_person","CAN","Hydro",-815.21374433807
+"B_kwh_per_person","CAN","Nuclear",-171.877932431637
+"B_kwh_per_person","CAN","Solar",94.1619291796174
+"B_kwh_per_person","CAN","Wind",367.044256322792
+"B_kwh_per_person","CHN","Bioenergy, geothermal & other",23.8570722707835
+"B_kwh_per_person","CHN","Fossil (unabated)",347.4279904876
+"B_kwh_per_person","CHN","Hydro",65.0916937120757
+"B_kwh_per_person","CHN","Nuclear",55.2615021488214
+"B_kwh_per_person","CHN","Solar",601.627345663433
+"B_kwh_per_person","CHN","Wind",335.649818532119
+"B_kwh_per_person","EU","Bioenergy, geothermal & other",-36.340066243503
+"B_kwh_per_person","EU","Fossil (unabated)",-561.477741816934
+"B_kwh_per_person","EU","Hydro",-50.9656461553386
+"B_kwh_per_person","EU","Nuclear",-176.670709995939
+"B_kwh_per_person","EU","Solar",450.509091321875
+"B_kwh_per_person","EU","Wind",202.922717103528
+"B_kwh_per_person","IND","Bioenergy, geothermal & other",3.10274401741922
+"B_kwh_per_person","IND","Fossil (unabated)",140.503343023943
+"B_kwh_per_person","IND","Hydro",12.0482378325017
+"B_kwh_per_person","IND","Nuclear",6.76086691774506
+"B_kwh_per_person","IND","Solar",89.2055983079457
+"B_kwh_per_person","IND","Wind",24.5329911707566
+"B_kwh_per_person","JPN","Bioenergy, geothermal & other",103.67462593279
+"B_kwh_per_person","JPN","Fossil (unabated)",-628.01370748779
+"B_kwh_per_person","JPN","Hydro",-43.5530699872463
+"B_kwh_per_person","JPN","Nuclear",266.214391312329
+"B_kwh_per_person","JPN","Solar",215.674024409206
+"B_kwh_per_person","JPN","Wind",26.7576184678764
+"B_kwh_per_person","KOR","Bioenergy, geothermal & other",60.9272818863288
+"B_kwh_per_person","KOR","Fossil (unabated)",-467.064015476652
+"B_kwh_per_person","KOR","Hydro",14.5111023863914
+"B_kwh_per_person","KOR","Nuclear",516.1695859522
+"B_kwh_per_person","KOR","Solar",254.292558219123
+"B_kwh_per_person","KOR","Wind",9.40319434638164
+"B_kwh_per_person","USA","Bioenergy, geothermal & other",-25.1620275850899
+"B_kwh_per_person","USA","Fossil (unabated)",186.725651218656
+"B_kwh_per_person","USA","Hydro",-13.9561478582417
+"B_kwh_per_person","USA","Nuclear",15.0094420362222
+"B_kwh_per_person","USA","Solar",656.553370941182
+"B_kwh_per_person","USA","Wind",252.1761811115
+"B_kwh_per_person","VNM","Bioenergy, geothermal & other",8.50406030000809
+"B_kwh_per_person","VNM","Fossil (unabated)",318.912103912688
+"B_kwh_per_person","VNM","Hydro",227.887162182971
+"B_kwh_per_person","VNM","Nuclear",0
+"B_kwh_per_person","VNM","Solar",62.3237382171889
+"B_kwh_per_person","VNM","Wind",111.350039553231

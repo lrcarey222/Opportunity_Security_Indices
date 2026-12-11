@@ -1,0 +1,47 @@
+{
+  "id": "03A_electricity_divergence",
+  "family": "03_abundance",
+  "title": "China built an electricity economy while most rich economies plateaued",
+  "subtitle": "Generation per person, electricity's share of final energy and real industrial power prices, 2000-latest",
+  "notes": [
+    "Note: Panel B uses total final consumption incl. non-energy use (latest 2024). Panel C: China, India, Australia and Canada have no comparable official industrial price series (not shown, not zero). Japan is fiscal-year METI data incl. renewable surcharge; EU is Eurostat band ID excl. VAT; US and Korea are average revenue per kWh."
+  ],
+  "source": "Sources: Ember Yearly Electricity Data (Dec 2026 release, CC BY 4.0) and World Bank WDI population; IEA World Energy Balances Highlights 2026 (free data, via IEA data browser); EIA (Electric Power Annual table 2.4; avgprice_annual); Eurostat nrg_pc_205 band ID excl. VAT; METI/ANRE 'Japan's Energy 2025' fig. 3-1 (fiscal years); KEPCO via KPX EPSIS; EU deflator = Eurostat (EU-27 GDP price index).",
+  "files": {
+    "white": {
+      "png": "figures/03_abundance/white/03A_electricity_divergence.png",
+      "svg": "figures/03_abundance/white/03A_electricity_divergence.svg",
+      "pdf": "figures/03_abundance/white/03A_electricity_divergence.pdf"
+    },
+    "blue": {
+      "png": "figures/03_abundance/blue/03A_electricity_divergence.png",
+      "svg": "figures/03_abundance/blue/03A_electricity_divergence.svg"
+    },
+    "data": "figures/03_abundance/data/03A_electricity_divergence.csv"
+  },
+  "height_in": {
+    "white": 10.2966,
+    "blue": 10.2966
+  },
+  "rendered": "2026-12-02 19:13",
+  "measures": "Three time series: electricity generation per person, electricity's share of total final consumption, and the real industrial electricity price index.",
+  "finding": "Generation per person rose 7.0x in China (1.1 to 7.5 MWh, 2000-2025); China overtook the EU (6.2 MWh in the latest year) in 2022. India rose 2.6x. It fell in the US (13.5 to 13.2), the EU and Japan. Real industrial electricity prices (2017-19 = 100) stood at EU 130 (2025), Japan (FY) 125 (2024), Korea 146 (2025), US 98 (2025) in the latest year.",
+  "coverage": "US, China, EU-27, Japan, Korea, India, Australia, Canada; 2000-2025 (A), 2000-2024/25 (B), 2008-2025 (C)",
+  "vintage": "Ember release of 1 Dec 2026; IEA highlights Oct 2026 edition; WDI API Nov 2026; Eurostat Oct 2026; EIA EPA Oct 2026; METI Apr 2026; EPSIS retrieved 2 Dec 2026",
+  "publication": true,
+  "recommended": false,
+  "variant_of": null,
+  "caveats": [
+    "Low per-capita generation is not scarcity: income, climate, industrial mix and efficiency differ.",
+    "Price series differ in definition (average revenue vs. a consumption band) - compare trends, not levels.",
+    "Electricity share uses TFC including non-energy use (IEA convention); excluding it raises China's share most."
+  ],
+  "why_it_matters": "Electricity abundance and affordability underpin electrification of industry, transport and data centres.",
+  "event_link": "BAAJA (Senate-passed 19 Nov 2026) is premised on US electricity supply having stalled; panel A shows the stall.",
+  "question_2027": "Does US generation per person break out of its 25-year plateau as data-centre and industrial load arrive?",
+  "data_quality": "high for A/B (Ember, IEA); medium for C (national price definitions differ)",
+  "originality": "medium: combines availability, electrification and affordability in one view",
+  "suitability": "high: three clear panels, direct labels",
+  "headline": "China built an electricity economy while most rich economies plateaued",
+  "subhead": "Generation per person, electrification and real industrial power prices, 2000-latest"
+}

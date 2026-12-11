@@ -1,0 +1,40 @@
+{
+  "id": "04B_industrial_partnership_network_geo",
+  "family": "04_trade",
+  "title": "Geography of 2026's industrial agreements: an Atlantic-Pacific US web and a China-South axis",
+  "subtitle": "Same agreements as Chart 4B on a map (capital-city positions; the EU at Brussels); straight lines, not routes",
+  "notes": [
+    "Note: Plurilateral agreement squares sit at the centroid of their members and are unlabelled. Lines crossing the map edge are not wrapped."
+  ],
+  "source": "Sources: NEIS 2026 agreements database (77 records verified against government, institution or company sources, Nov-Dec 2026), built on the NEIS partnership-agreements layer; World Bank WDI (manufacturing value added).",
+  "files": {
+    "white": {
+      "png": "figures/04_trade/white/04B_industrial_partnership_network_geo.png",
+      "svg": "figures/04_trade/white/04B_industrial_partnership_network_geo.svg",
+      "pdf": "figures/04_trade/white/04B_industrial_partnership_network_geo.pdf"
+    },
+    "blue": {
+      "png": "figures/04_trade/blue/04B_industrial_partnership_network_geo.png",
+      "svg": "figures/04_trade/blue/04B_industrial_partnership_network_geo.svg"
+    },
+    "data": "figures/04_trade/data/04B_industrial_partnership_network_geo.csv"
+  },
+  "height_in": {
+    "white": 6.6131,
+    "blue": 6.6131
+  },
+  "rendered": "2026-12-02 18:55",
+  "event_link": "The 2026 trade war (IEEPA tariffs struck down in Feb, Section 122/301 replacements) and China's rare-earth export controls pushed governments toward minerals frameworks, investment packages and managed-trade deals rather than conventional FTAs.",
+  "data_quality": "Medium: every 2026 record cites a primary or authoritative source, but the database is a curated census, not a complete enumeration; China-led and South-South agreements are under-captured.",
+  "vintage": "Agreements verified 2026-11-06 (NEIS layer) and 2026-12-02 (web checks); WDI MVA latest year per country (mostly 2023-2024).",
+  "measures": "Geographic layout of the comprehensive network.",
+  "finding": "Allied minerals frameworks reach Latin America, Central Asia and Africa from Washington; China's 2026 links run to ASEAN, Africa and Egypt.",
+  "coverage": "All international records",
+  "caveats": [
+    "Straight lines overlap over Europe and the Atlantic"
+  ],
+  "publication": false,
+  "variant_of": "04B_industrial_partnership_network",
+  "originality": "Medium",
+  "suitability": "Medium"
+}

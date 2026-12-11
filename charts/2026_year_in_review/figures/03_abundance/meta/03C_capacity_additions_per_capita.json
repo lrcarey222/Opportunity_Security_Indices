@@ -1,0 +1,40 @@
+{
+  "id": "03C_capacity_additions_per_capita",
+  "family": "03_abundance",
+  "title": "Per person, China and Australia built fastest",
+  "subtitle": "Net generating capacity added and change in annual generation per person, 2021 to 2025 (or latest year)",
+  "notes": [
+    "Note: Population in the end year (World Bank WDI). Capacity is nameplate."
+  ],
+  "source": "Sources: Ember Yearly Electricity Data (Dec 2026 release, CC BY 4.0); World Bank WDI.",
+  "files": {
+    "white": {
+      "png": "figures/03_abundance/white/03C_capacity_additions_per_capita.png",
+      "svg": "figures/03_abundance/white/03C_capacity_additions_per_capita.svg",
+      "pdf": "figures/03_abundance/white/03C_capacity_additions_per_capita.pdf"
+    },
+    "blue": {
+      "png": "figures/03_abundance/blue/03C_capacity_additions_per_capita.png",
+      "svg": "figures/03_abundance/blue/03C_capacity_additions_per_capita.svg"
+    },
+    "data": "figures/03_abundance/data/03C_capacity_additions_per_capita.csv"
+  },
+  "height_in": {
+    "white": 8.5752,
+    "blue": 8.5752
+  },
+  "rendered": "2026-12-02 19:10",
+  "measures": "Capacity and generation additions normalised by population.",
+  "finding": "Net capacity added per person 2021-latest: China +1,048 W, Australia +745 W, EU +543 W, Korea +488 W, US +375 W, Brazil +318 W, Canada +216 W, Japan +109 W, Vietnam (to 2024) +104 W, India +82 W.",
+  "coverage": "As 03C_capacity_additions",
+  "vintage": "Ember release of 1 Dec 2026; IEA highlights Oct 2026 edition; WDI API Nov 2026; Eurostat Oct 2026; EIA EPA Oct 2026; METI Apr 2026; EPSIS retrieved 2 Dec 2026",
+  "publication": false,
+  "recommended": false,
+  "variant_of": "03C_capacity_additions",
+  "caveats": [
+    "Per-capita normalisation favours small, rich, sunny systems."
+  ],
+  "data_quality": "high",
+  "originality": "medium",
+  "suitability": "medium"
+}

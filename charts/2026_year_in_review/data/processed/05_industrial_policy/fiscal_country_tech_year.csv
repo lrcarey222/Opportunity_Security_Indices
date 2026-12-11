@@ -1,0 +1,2457 @@
+"country","year","tech","usd2024"
+"JPN",2021,"(none)",626822437.784238
+"JPN",2022,"(none)",1237187412.7948
+"AUS",2023,"(none)",4928408.72120576
+"JPN",2023,"(none)",2951416267.46094
+"AUS",2024,"(none)",219416220
+"JPN",2024,"(none)",3450188714.91947
+"KOR",2024,"(none)",54787965.8049749
+"AUS",2025,"(none)",105024323.454871
+"JPN",2025,"(none)",3208241068.25067
+"KOR",2025,"(none)",23703483.1558161
+"USA",2018,"Basic science",2321230310.65057
+"USA",2019,"Basic science",2410523544.72394
+"USA",2020,"Basic science",2450630522.60343
+"USA",2021,"Basic science",2469948544.03006
+"USA",2022,"Basic science",2656331480.50087
+"USA",2023,"Basic science",2503802417.12293
+"USA",2024,"Basic science",2595180422.13
+"USA",2025,"Basic science",2511604580.70905
+"AUS",2015,"Batteries",9841882.12889962
+"BRA",2015,"Batteries",0
+"CAN",2015,"Batteries",24475742.7535615
+"DEU",2015,"Batteries",0
+"FRA",2015,"Batteries",40835085.9132575
+"GBR",2015,"Batteries",20508300.4464103
+"ITA",2015,"Batteries",0
+"JPN",2015,"Batteries",61385851.6709162
+"KOR",2015,"Batteries",0
+"MEX",2015,"Batteries",1945.18772921876
+"TUR",2015,"Batteries",0
+"AUS",2016,"Batteries",5108262.98412241
+"BRA",2016,"Batteries",0
+"CAN",2016,"Batteries",20162527.6562891
+"DEU",2016,"Batteries",0
+"FRA",2016,"Batteries",34458277.2146929
+"GBR",2016,"Batteries",33960245.0112129
+"ITA",2016,"Batteries",0
+"JPN",2016,"Batteries",45998975.9348972
+"KOR",2016,"Batteries",0
+"MEX",2016,"Batteries",0
+"TUR",2016,"Batteries",1604741.25132168
+"AUS",2017,"Batteries",4869876.57712151
+"BRA",2017,"Batteries",0
+"CAN",2017,"Batteries",21635278.0313093
+"DEU",2017,"Batteries",0
+"FRA",2017,"Batteries",37592275.8942175
+"GBR",2017,"Batteries",23232800.8836185
+"ITA",2017,"Batteries",0
+"JPN",2017,"Batteries",29677209.1926755
+"KOR",2017,"Batteries",0
+"MEX",2017,"Batteries",122333.993081486
+"TUR",2017,"Batteries",2403112.85630777
+"ARG",2018,"Batteries",25117662.4442024
+"AUS",2018,"Batteries",9928198.8005304
+"BRA",2018,"Batteries",0
+"CAN",2018,"Batteries",58137674.8295835
+"DEU",2018,"Batteries",0
+"EU",2018,"Batteries",17716503.8129945
+"FRA",2018,"Batteries",40678434.152182
+"GBR",2018,"Batteries",0
+"IDN",2018,"Batteries",31585688.144395
+"ITA",2018,"Batteries",22644116.165643
+"JPN",2018,"Batteries",33537631.9428393
+"KOR",2018,"Batteries",0
+"MEX",2018,"Batteries",121853.08873769
+"TUR",2018,"Batteries",3233932.74037704
+"USA",2018,"Batteries",437310024.453686
+"ARG",2019,"Batteries",18463860.6743877
+"AUS",2019,"Batteries",28535488.0465814
+"BRA",2019,"Batteries",688390.274381357
+"CAN",2019,"Batteries",65434500.3035268
+"DEU",2019,"Batteries",22374715.4963822
+"FRA",2019,"Batteries",913104275.108141
+"GBR",2019,"Batteries",11273243.218588
+"IDN",2019,"Batteries",48228911.7295215
+"ITA",2019,"Batteries",0
+"JPN",2019,"Batteries",4740102.94023626
+"KOR",2019,"Batteries",0
+"MEX",2019,"Batteries",5044680.353359
+"TUR",2019,"Batteries",4007641.15331528
+"USA",2019,"Batteries",643476683.282234
+"ARG",2020,"Batteries",12708617.8516513
+"AUS",2020,"Batteries",10954188.7572804
+"BRA",2020,"Batteries",3277991.25659604
+"CAN",2020,"Batteries",53015102.0877093
+"DEU",2020,"Batteries",358764277.424892
+"EU",2020,"Batteries",102363600.285492
+"FRA",2020,"Batteries",53854470.6023569
+"GBR",2020,"Batteries",24451091.6756873
+"IDN",2020,"Batteries",18596304.8833703
+"ITA",2020,"Batteries",0
+"JPN",2020,"Batteries",3895969.25138221
+"KOR",2020,"Batteries",0
+"MEX",2020,"Batteries",3024611.19058468
+"TUR",2020,"Batteries",855448.694063514
+"USA",2020,"Batteries",518632661.563244
+"ARG",2021,"Batteries",20479090.7006061
+"AUS",2021,"Batteries",75537520.0806226
+"BRA",2021,"Batteries",114194.670000126
+"CAN",2021,"Batteries",76312277.112325
+"DEU",2021,"Batteries",660233580.442629
+"FRA",2021,"Batteries",170500488.097219
+"GBR",2021,"Batteries",39386547.9161007
+"IDN",2021,"Batteries",200832984.005993
+"ITA",2021,"Batteries",89870824.4986036
+"JPN",2021,"Batteries",111069838.422553
+"KOR",2021,"Batteries",73255398.6079586
+"MEX",2021,"Batteries",0
+"TUR",2021,"Batteries",0
+"USA",2021,"Batteries",2944574128.3718
+"ARG",2022,"Batteries",21108697.9414843
+"AUS",2022,"Batteries",188779748.279548
+"BRA",2022,"Batteries",2757.48785979043
+"CAN",2022,"Batteries",569828880.566253
+"DEU",2022,"Batteries",389612332.62427
+"EU",2022,"Batteries",38103590.8326533
+"FRA",2022,"Batteries",171288051.465206
+"GBR",2022,"Batteries",250680019.470895
+"IDN",2022,"Batteries",200021450.887784
+"IND",2022,"Batteries",0
+"ITA",2022,"Batteries",1127086522.95654
+"JPN",2022,"Batteries",1005697316.35017
+"KOR",2022,"Batteries",57136822.3653078
+"MEX",2022,"Batteries",0
+"TUR",2022,"Batteries",0
+"USA",2022,"Batteries",3106202592.53685
+"ARG",2023,"Batteries",88477073.3340203
+"AUS",2023,"Batteries",58792851.1349314
+"BRA",2023,"Batteries",3041497.40904881
+"CAN",2023,"Batteries",766692276.364495
+"DEU",2023,"Batteries",341496110.951153
+"EU",2023,"Batteries",14998168.6091539
+"FRA",2023,"Batteries",866794307.467601
+"GBR",2023,"Batteries",373464.447165949
+"IDN",2023,"Batteries",174344803.415121
+"ITA",2023,"Batteries",133875781.459026
+"JPN",2023,"Batteries",2582656442.62968
+"KOR",2023,"Batteries",60115994.5070101
+"MEX",2023,"Batteries",694472.683990357
+"TUR",2023,"Batteries",0
+"USA",2023,"Batteries",10932364644.9422
+"ARG",2024,"Batteries",72270038.3123823
+"AUS",2024,"Batteries",99334332.05193
+"BRA",2024,"Batteries",28500139.2188892
+"CAN",2024,"Batteries",347333744.515194
+"CHN",2024,"Batteries",17074224.8843059
+"DEU",2024,"Batteries",1087799331.20682
+"EU",2024,"Batteries",623143416.9846
+"FRA",2024,"Batteries",264927126.795518
+"GBR",2024,"Batteries",211706572.192038
+"IDN",2024,"Batteries",139822772.546134
+"IND",2024,"Batteries",4781451.79220767
+"ITA",2024,"Batteries",115660440.854
+"JPN",2024,"Batteries",2613609350.21142
+"KOR",2024,"Batteries",46146392.7111909
+"MEX",2024,"Batteries",882788.071800811
+"SAU",2024,"Batteries",0
+"TUR",2024,"Batteries",0
+"USA",2024,"Batteries",17178967201.6374
+"ARG",2025,"Batteries",72946490.0822066
+"AUS",2025,"Batteries",2236379732.63228
+"BRA",2025,"Batteries",11012626.981026
+"CAN",2025,"Batteries",164150574.586624
+"DEU",2025,"Batteries",439794514.346759
+"EU",2025,"Batteries",1177050278.87814
+"FRA",2025,"Batteries",2578694501.9459
+"GBR",2025,"Batteries",195712460.056228
+"IDN",2025,"Batteries",142833724.121692
+"JPN",2025,"Batteries",560769382.091181
+"KOR",2025,"Batteries",70265013.6496108
+"MEX",2025,"Batteries",4776856.48131693
+"TUR",2025,"Batteries",0
+"USA",2025,"Batteries",15449690888.3406
+"ARG",2026,"Batteries",71375245.0657997
+"AUS",2026,"Batteries",91459740.6802597
+"BRA",2026,"Batteries",13404899.9174163
+"CAN",2026,"Batteries",204460186.049836
+"DEU",2026,"Batteries",55068429.8283057
+"EU",2026,"Batteries",566262711.495606
+"GBR",2026,"Batteries",511692770.514876
+"IDN",2026,"Batteries",152224929.757435
+"ITA",2026,"Batteries",313634967.533183
+"JPN",2026,"Batteries",587478407.548553
+"KOR",2026,"Batteries",7382214.67529538
+"MEX",2026,"Batteries",698342.625554529
+"TUR",2026,"Batteries",0
+"JPN",2027,"Batteries",106427228.764205
+"JPN",2028,"Batteries",106427228.764205
+"JPN",2029,"Batteries",106427228.764205
+"JPN",2030,"Batteries",106427228.764205
+"ARG",2018,"Bioenergy and fuels",603655231.563017
+"AUS",2018,"Bioenergy and fuels",717020.631131286
+"BRA",2018,"Bioenergy and fuels",661002362.01785
+"EU",2018,"Bioenergy and fuels",91059229.6052167
+"FRA",2018,"Bioenergy and fuels",1076083568.74051
+"IDN",2018,"Bioenergy and fuels",442211755.920553
+"USA",2018,"Bioenergy and fuels",2407000972.11944
+"ARG",2019,"Bioenergy and fuels",434612253.989233
+"BRA",2019,"Bioenergy and fuels",618316498.517821
+"EU",2019,"Bioenergy and fuels",102344493.27757
+"FRA",2019,"Bioenergy and fuels",863508035.938671
+"IDN",2019,"Bioenergy and fuels",257425216.60766
+"IND",2019,"Bioenergy and fuels",8503172.56687061
+"USA",2019,"Bioenergy and fuels",1186581939.36623
+"ARG",2020,"Bioenergy and fuels",276039040.235981
+"AUS",2020,"Bioenergy and fuels",418020.281011322
+"BRA",2020,"Bioenergy and fuels",32300520.4165141
+"EU",2020,"Bioenergy and fuels",194788340.611988
+"FRA",2020,"Bioenergy and fuels",1080625894.42452
+"IDN",2020,"Bioenergy and fuels",2159210857.91328
+"IND",2020,"Bioenergy and fuels",6281451.17486543
+"USA",2020,"Bioenergy and fuels",2064749943.72797
+"ARG",2021,"Bioenergy and fuels",329860375.69642
+"AUS",2021,"Bioenergy and fuels",9945.17303142455
+"BRA",2021,"Bioenergy and fuels",21528986.6792916
+"EU",2021,"Bioenergy and fuels",225700430.847641
+"FRA",2021,"Bioenergy and fuels",954479426.709383
+"IDN",2021,"Bioenergy and fuels",4032025725.49482
+"IND",2021,"Bioenergy and fuels",8348879.82808443
+"USA",2021,"Bioenergy and fuels",641889050.358315
+"ARG",2022,"Bioenergy and fuels",297305510.510137
+"AUS",2022,"Bioenergy and fuels",42712201.0674744
+"BRA",2022,"Bioenergy and fuels",22000754.6598046
+"CAN",2022,"Bioenergy and fuels",28226273.833459
+"EU",2022,"Bioenergy and fuels",343020787.827969
+"FRA",2022,"Bioenergy and fuels",-44333701.7369668
+"IDN",2022,"Bioenergy and fuels",2439014513.51662
+"IND",2022,"Bioenergy and fuels",12978392.6199159
+"USA",2022,"Bioenergy and fuels",223833770.17723
+"ARG",2023,"Bioenergy and fuels",145853475.50758
+"AUS",2023,"Bioenergy and fuels",3787448.34602251
+"BRA",2023,"Bioenergy and fuels",24705006.3488919
+"CAN",2023,"Bioenergy and fuels",18825804.1535572
+"EU",2023,"Bioenergy and fuels",380822708.308342
+"FRA",2023,"Bioenergy and fuels",866578038.956431
+"IDN",2023,"Bioenergy and fuels",1221744845.62585
+"IND",2023,"Bioenergy and fuels",8956530.15489097
+"USA",2023,"Bioenergy and fuels",362214685.420612
+"ARG",2024,"Bioenergy and fuels",256125335.040958
+"AUS",2024,"Bioenergy and fuels",158328
+"BRA",2024,"Bioenergy and fuels",163049454.261954
+"FRA",2024,"Bioenergy and fuels",1537846600
+"IDN",2024,"Bioenergy and fuels",1853386292.90092
+"IND",2024,"Bioenergy and fuels",8428504.14671407
+"ITA",2024,"Bioenergy and fuels",2419352000
+"USA",2024,"Bioenergy and fuels",482662642.15
+"ARG",2025,"Bioenergy and fuels",363900583.312239
+"BRA",2025,"Bioenergy and fuels",99828842.7739336
+"CAN",2025,"Bioenergy and fuels",73479893.8685804
+"EU",2025,"Bioenergy and fuels",165330404.579473
+"FRA",2025,"Bioenergy and fuels",2659082998.73431
+"IDN",2025,"Bioenergy and fuels",2829019399.39666
+"IND",2025,"Bioenergy and fuels",18153781.6452982
+"USA",2025,"Bioenergy and fuels",638239388.484345
+"ARG",2026,"Bioenergy and fuels",433562332.785566
+"BRA",2026,"Bioenergy and fuels",152057273.958146
+"CAN",2026,"Bioenergy and fuels",31073876.837163
+"EU",2026,"Bioenergy and fuels",257193865.063226
+"IND",2026,"Bioenergy and fuels",19375779.7654822
+"ITA",2026,"Bioenergy and fuels",88958780.3743659
+"AUS",2018,"Buildings efficiency",605138.513543171
+"CAN",2018,"Buildings efficiency",206929976.56699
+"CHN",2018,"Buildings efficiency",1037019619.51262
+"DEU",2018,"Buildings efficiency",2541727747.03761
+"EU",2018,"Buildings efficiency",2820782610.96558
+"FRA",2018,"Buildings efficiency",2294709065.30214
+"TUR",2018,"Buildings efficiency",4112197.59921534
+"USA",2018,"Buildings efficiency",576158488.944782
+"ZAF",2018,"Buildings efficiency",52771639.2390242
+"ARG",2019,"Buildings efficiency",9050037.47386691
+"AUS",2019,"Buildings efficiency",3933.81417890813
+"CAN",2019,"Buildings efficiency",249253487.139885
+"CHN",2019,"Buildings efficiency",1228182876.87645
+"DEU",2019,"Buildings efficiency",2732732573.03952
+"EU",2019,"Buildings efficiency",3341508310.2854
+"FRA",2019,"Buildings efficiency",1392959142.88391
+"TUR",2019,"Buildings efficiency",171724461.066625
+"USA",2019,"Buildings efficiency",624267212.602735
+"ZAF",2019,"Buildings efficiency",151434266.088065
+"AUS",2020,"Buildings efficiency",14798528.300621
+"CAN",2020,"Buildings efficiency",243916462.346529
+"CHN",2020,"Buildings efficiency",1222016629.85052
+"DEU",2020,"Buildings efficiency",182906746.591631
+"EU",2020,"Buildings efficiency",3481146010.44735
+"FRA",2020,"Buildings efficiency",449244640.751373
+"GBR",2020,"Buildings efficiency",557248384.151868
+"ITA",2020,"Buildings efficiency",641778058.216248
+"USA",2020,"Buildings efficiency",741268711.013138
+"ZAF",2020,"Buildings efficiency",12345334.6111313
+"AUS",2021,"Buildings efficiency",3299527.35713217
+"CAN",2021,"Buildings efficiency",345595317.501263
+"CHN",2021,"Buildings efficiency",1422671138.14542
+"DEU",2021,"Buildings efficiency",5305500147.14126
+"EU",2021,"Buildings efficiency",4776897186.23497
+"FRA",2021,"Buildings efficiency",2168733069.37414
+"GBR",2021,"Buildings efficiency",2111436191.21609
+"ITA",2021,"Buildings efficiency",21582052389.4028
+"TUR",2021,"Buildings efficiency",73697037.8532224
+"USA",2021,"Buildings efficiency",781750424.188075
+"ZAF",2021,"Buildings efficiency",9787619.40089047
+"AUS",2022,"Buildings efficiency",13257668.5601233
+"CAN",2022,"Buildings efficiency",1029642554.87529
+"CHN",2022,"Buildings efficiency",1544119739.26056
+"DEU",2022,"Buildings efficiency",7556076920.7306
+"EU",2022,"Buildings efficiency",6081119237.63721
+"FRA",2022,"Buildings efficiency",2732990291.61549
+"GBR",2022,"Buildings efficiency",501275792.946369
+"ITA",2022,"Buildings efficiency",61801843568.4894
+"TUR",2022,"Buildings efficiency",1889160.31372441
+"USA",2022,"Buildings efficiency",1323315707.81146
+"ZAF",2022,"Buildings efficiency",17577976.5699557
+"AUS",2023,"Buildings efficiency",10464782.0940499
+"CAN",2023,"Buildings efficiency",810421200.096324
+"CHN",2023,"Buildings efficiency",1420695376.21274
+"DEU",2023,"Buildings efficiency",12734322514.3706
+"EU",2023,"Buildings efficiency",9947322146.21803
+"FRA",2023,"Buildings efficiency",2309335946.02672
+"GBR",2023,"Buildings efficiency",3495601307.64017
+"ITA",2023,"Buildings efficiency",89031990303.743
+"TUR",2023,"Buildings efficiency",2338050.59333602
+"USA",2023,"Buildings efficiency",3180635117.58144
+"ZAF",2023,"Buildings efficiency",15252999.4083993
+"AUS",2024,"Buildings efficiency",29697830.28153
+"CAN",2024,"Buildings efficiency",1208901103.7302
+"CHN",2024,"Buildings efficiency",1417513237.07214
+"DEU",2024,"Buildings efficiency",15874887600
+"EU",2024,"Buildings efficiency",6521923228.278
+"FRA",2024,"Buildings efficiency",2077440000
+"GBR",2024,"Buildings efficiency",250176572.1
+"ITA",2024,"Buildings efficiency",7377076000
+"TUR",2024,"Buildings efficiency",416700000
+"USA",2024,"Buildings efficiency",11944386685.1912
+"ZAF",2024,"Buildings efficiency",981750.351793876
+"AUS",2025,"Buildings efficiency",39169500.1394387
+"CAN",2025,"Buildings efficiency",461711219.232448
+"CHN",2025,"Buildings efficiency",1402152609.76199
+"DEU",2025,"Buildings efficiency",15323016048.5374
+"EU",2025,"Buildings efficiency",9913706202.22575
+"FRA",2025,"Buildings efficiency",1531508482.29909
+"GBR",2025,"Buildings efficiency",341982914.786652
+"ITA",2025,"Buildings efficiency",7814805209.19531
+"TUR",2025,"Buildings efficiency",3556931.25270504
+"USA",2025,"Buildings efficiency",10313652866.7297
+"CAN",2026,"Buildings efficiency",28136858.2432471
+"EU",2026,"Buildings efficiency",787670512.798533
+"GBR",2026,"Buildings efficiency",1236781792.21587
+"USA",2018,"CCUS and carbon removal",327055025.961673
+"USA",2019,"CCUS and carbon removal",281145177.782316
+"USA",2020,"CCUS and carbon removal",369804552.207326
+"USA",2021,"CCUS and carbon removal",279194176.492033
+"USA",2022,"CCUS and carbon removal",254746747.27068
+"USA",2023,"CCUS and carbon removal",565901098.402426
+"USA",2024,"CCUS and carbon removal",1051053618.104
+"USA",2025,"CCUS and carbon removal",384950880.507469
+"AUS",2015,"Coal",16268952.387017
+"BRA",2015,"Coal",0
+"CAN",2015,"Coal",7378731.96560171
+"DEU",2015,"Coal",0
+"FRA",2015,"Coal",782441.015253182
+"GBR",2015,"Coal",0
+"ITA",2015,"Coal",0
+"JPN",2015,"Coal",119041426.795449
+"KOR",2015,"Coal",55461737.1795685
+"MEX",2015,"Coal",0
+"TUR",2015,"Coal",4977958.03524694
+"AUS",2016,"Coal",4037661.64052479
+"BRA",2016,"Coal",0
+"CAN",2016,"Coal",6461864.18596889
+"DEU",2016,"Coal",0
+"FRA",2016,"Coal",1110747.82807075
+"GBR",2016,"Coal",0
+"ITA",2016,"Coal",0
+"JPN",2016,"Coal",26345833.7918118
+"KOR",2016,"Coal",11922480.1038871
+"MEX",2016,"Coal",0
+"TUR",2016,"Coal",2342992.08081899
+"AUS",2017,"Coal",16022443.0403216
+"BRA",2017,"Coal",0
+"CAN",2017,"Coal",4877141.61150511
+"DEU",2017,"Coal",0
+"FRA",2017,"Coal",1194330.2894169
+"GBR",2017,"Coal",0
+"ITA",2017,"Coal",0
+"JPN",2017,"Coal",0
+"KOR",2017,"Coal",11093286.7852964
+"MEX",2017,"Coal",0
+"TUR",2017,"Coal",3363207.72870135
+"ARG",2018,"Coal",105241694.862681
+"AUS",2018,"Coal",16126904.8342874
+"BRA",2018,"Coal",7129027.73028827
+"CAN",2018,"Coal",4178195.21726597
+"CHN",2018,"Coal",1983223006.32747
+"DEU",2018,"Coal",121484597.574819
+"FRA",2018,"Coal",1245602.29481716
+"GBR",2018,"Coal",0
+"ITA",2018,"Coal",0
+"JPN",2018,"Coal",0
+"KOR",2018,"Coal",9185417.88545147
+"MEX",2018,"Coal",0
+"TUR",2018,"Coal",215157109.889206
+"USA",2018,"Coal",524822135.828245
+"ARG",2019,"Coal",55684132.966703
+"AUS",2019,"Coal",15332770.4734903
+"BRA",2019,"Coal",7013903.73345559
+"CAN",2019,"Coal",2648773.07423359
+"CHN",2019,"Coal",1711615046.12871
+"DEU",2019,"Coal",103838772.469528
+"FRA",2019,"Coal",1902107.30833198
+"GBR",2019,"Coal",0
+"IND",2019,"Coal",75856657.8026007
+"ITA",2019,"Coal",0
+"JPN",2019,"Coal",0
+"KOR",2019,"Coal",10029959.1593539
+"MEX",2019,"Coal",0
+"TUR",2019,"Coal",256830170.060407
+"USA",2019,"Coal",518366361.916392
+"ARG",2020,"Coal",112431500.932557
+"AUS",2020,"Coal",13227951.71556
+"BRA",2020,"Coal",1855529.72869034
+"CAN",2020,"Coal",2798410.17542432
+"CHN",2020,"Coal",1734479307.82115
+"DEU",2020,"Coal",94983152.6160047
+"FRA",2020,"Coal",1513859.01860045
+"GBR",2020,"Coal",0
+"IND",2020,"Coal",102906556.638665
+"ITA",2020,"Coal",0
+"JPN",2020,"Coal",0
+"KOR",2020,"Coal",62734725.8156469
+"MEX",2020,"Coal",0
+"TUR",2020,"Coal",271671635.745549
+"USA",2020,"Coal",468326961.448284
+"ZAF",2020,"Coal",2506580369.93963
+"ARG",2021,"Coal",166443365.351442
+"AUS",2021,"Coal",38294276.1991879
+"BRA",2021,"Coal",1557145.67973479
+"CAN",2021,"Coal",3661066.94092608
+"CHN",2021,"Coal",1120892411.87215
+"DEU",2021,"Coal",602191900.816509
+"FRA",2021,"Coal",1555945.71013669
+"GBR",2021,"Coal",1020328.03447757
+"IDN",2021,"Coal",7541583.01914766
+"IND",2021,"Coal",68211356.2598731
+"ITA",2021,"Coal",0
+"JPN",2021,"Coal",0
+"KOR",2021,"Coal",9530697.9281707
+"MEX",2021,"Coal",0
+"TUR",2021,"Coal",248843563.971545
+"USA",2021,"Coal",613964508.566418
+"ZAF",2021,"Coal",3162153960.28769
+"ARG",2022,"Coal",160656310.026928
+"AUS",2022,"Coal",10121358.0805944
+"BRA",2022,"Coal",1284952.74081951
+"CAN",2022,"Coal",2433222.41367
+"CHN",2022,"Coal",0
+"DEU",2022,"Coal",346267216.55905
+"FRA",2022,"Coal",1936699.83433292
+"GBR",2022,"Coal",176763.377368768
+"IDN",2022,"Coal",424176.437133325
+"IND",2022,"Coal",57886542.7752553
+"ITA",2022,"Coal",0
+"JPN",2022,"Coal",1007552.16731969
+"KOR",2022,"Coal",6743509.58420833
+"MEX",2022,"Coal",0
+"TUR",2022,"Coal",189425144.192884
+"USA",2022,"Coal",511513649.683588
+"ZAF",2022,"Coal",1525242310.03904
+"ARG",2023,"Coal",162749739.671673
+"AUS",2023,"Coal",4330091.70451124
+"BRA",2023,"Coal",776770.262482382
+"CAN",2023,"Coal",1182480.44421776
+"CHN",2023,"Coal",10202061.7141237
+"DEU",2023,"Coal",2979823774.24009
+"FRA",2023,"Coal",1927281.30574625
+"GBR",2023,"Coal",0
+"IND",2023,"Coal",49291681.6191266
+"ITA",2023,"Coal",0
+"JPN",2023,"Coal",0
+"KOR",2023,"Coal",2202167.86350776
+"MEX",2023,"Coal",0
+"TUR",2023,"Coal",309872249.559453
+"USA",2023,"Coal",1175473554.02357
+"ZAF",2023,"Coal",904442293.440282
+"ARG",2024,"Coal",92126547.9182648
+"AUS",2024,"Coal",27331837.7998519
+"BRA",2024,"Coal",579376.058610883
+"CAN",2024,"Coal",1040478.48009207
+"DEU",2024,"Coal",143906000
+"FRA",2024,"Coal",1600064.55153103
+"GBR",2024,"Coal",0
+"IND",2024,"Coal",53164962.477557
+"JPN",2024,"Coal",0
+"KOR",2024,"Coal",110749.435562935
+"MEX",2024,"Coal",0
+"TUR",2024,"Coal",390893475.176092
+"USA",2024,"Coal",1416035023.221
+"ZAF",2024,"Coal",3108876114.01394
+"ARG",2025,"Coal",94943165.9710134
+"AUS",2025,"Coal",8047636.16878293
+"CAN",2025,"Coal",1095766.8455331
+"DEU",2025,"Coal",2120206491.177
+"FRA",2025,"Coal",1651643.06880036
+"GBR",2025,"Coal",0
+"IND",2025,"Coal",83351843.5547736
+"JPN",2025,"Coal",50186406.5562504
+"KOR",2025,"Coal",0
+"MEX",2025,"Coal",0
+"TUR",2025,"Coal",29874920.4099614
+"USA",2025,"Coal",1204164724.89541
+"ZAF",2025,"Coal",2652713921.76323
+"ARG",2026,"Coal",72482663.73263
+"AUS",2026,"Coal",927892.427887903
+"CAN",2026,"Coal",989097.309305302
+"IND",2026,"Coal",116808272.300479
+"TUR",2026,"Coal",34570331.3032885
+"ZAF",2026,"Coal",3238172978.2318
+"CAN",2018,"Critical minerals (other)",238029497.523462
+"MEX",2018,"Critical minerals (other)",9034604.24165797
+"USA",2018,"Critical minerals (other)",16507554.5709693
+"CAN",2019,"Critical minerals (other)",173921136.169723
+"MEX",2019,"Critical minerals (other)",7934752.21316181
+"TUR",2019,"Critical minerals (other)",19252048.1296256
+"USA",2019,"Critical minerals (other)",23125070.5435923
+"ARG",2020,"Critical minerals (other)",15482.5353262914
+"AUS",2020,"Critical minerals (other)",20954587.9470842
+"CAN",2020,"Critical minerals (other)",289155246.555984
+"MEX",2020,"Critical minerals (other)",5952006.2786186
+"TUR",2020,"Critical minerals (other)",36745960.0462246
+"USA",2020,"Critical minerals (other)",28018746.3396117
+"ARG",2021,"Critical minerals (other)",135515.40553646
+"AUS",2021,"Critical minerals (other)",1400572.00931854
+"CAN",2021,"Critical minerals (other)",515685882.766519
+"KOR",2021,"Critical minerals (other)",4559849.66631717
+"MEX",2021,"Critical minerals (other)",5593738.443878
+"TUR",2021,"Critical minerals (other)",55642741.5473192
+"USA",2021,"Critical minerals (other)",25109134.4665864
+"ARG",2022,"Critical minerals (other)",326076.303828962
+"AUS",2022,"Critical minerals (other)",34843682.0930422
+"CAN",2022,"Critical minerals (other)",342747610.83486
+"MEX",2022,"Critical minerals (other)",7093980.21137111
+"SAU",2022,"Critical minerals (other)",4617947.43354857
+"TUR",2022,"Critical minerals (other)",39298962.5259973
+"USA",2022,"Critical minerals (other)",54349293.9406696
+"ARG",2023,"Critical minerals (other)",680882.211834938
+"AUS",2023,"Critical minerals (other)",43372967.294333
+"CAN",2023,"Critical minerals (other)",410948478.868
+"JPN",2023,"Critical minerals (other)",25450.5321203919
+"MEX",2023,"Critical minerals (other)",8365946.42476293
+"TUR",2023,"Critical minerals (other)",38735673.9220762
+"USA",2023,"Critical minerals (other)",63231326.0212456
+"AUS",2024,"Critical minerals (other)",17793447.92712
+"CAN",2024,"Critical minerals (other)",380145470.472297
+"EU",2024,"Critical minerals (other)",14813562.7806
+"MEX",2024,"Critical minerals (other)",14851197.3812151
+"SAU",2024,"Critical minerals (other)",25120000
+"TUR",2024,"Critical minerals (other)",26112303.2202164
+"USA",2024,"Critical minerals (other)",66664974.028
+"AUS",2025,"Critical minerals (other)",1663374.97996484
+"CAN",2025,"Critical minerals (other)",514105699.474883
+"DEU",2025,"Critical minerals (other)",40101281.7299881
+"EU",2025,"Critical minerals (other)",102060258.104719
+"FRA",2025,"Critical minerals (other)",926948022.328067
+"GBR",2025,"Critical minerals (other)",0
+"ITA",2025,"Critical minerals (other)",68525618.9269626
+"JPN",2025,"Critical minerals (other)",49544312.3966895
+"KOR",2025,"Critical minerals (other)",4454656.06463483
+"MEX",2025,"Critical minerals (other)",9260333.79684939
+"TUR",2025,"Critical minerals (other)",29851730.8928546
+"USA",2025,"Critical minerals (other)",45196211.0682781
+"AUS",2026,"Critical minerals (other)",0
+"CAN",2026,"Critical minerals (other)",59117046.6512154
+"EU",2026,"Critical minerals (other)",65315979.0783579
+"GBR",2026,"Critical minerals (other)",0
+"IND",2026,"Critical minerals (other)",9964686.73653372
+"JPN",2026,"Critical minerals (other)",32255379.8833355
+"KOR",2026,"Critical minerals (other)",1731002.0617934
+"MEX",2026,"Critical minerals (other)",9143766.75186506
+"TUR",2026,"Critical minerals (other)",34540542.3058242
+"AUS",2027,"Critical minerals (other)",0
+"ARG",2018,"Cross-cutting energy",8921640.21531696
+"BRA",2018,"Cross-cutting energy",19996222.2538418
+"CHN",2018,"Cross-cutting energy",7196345798.62684
+"EU",2018,"Cross-cutting energy",2000041424.74011
+"IDN",2018,"Cross-cutting energy",26906326.937818
+"USA",2018,"Cross-cutting energy",390354852.731273
+"ARG",2019,"Cross-cutting energy",8346043.57841583
+"BRA",2019,"Cross-cutting energy",11893281.4826802
+"EU",2019,"Cross-cutting energy",2172319783.32745
+"IDN",2019,"Cross-cutting energy",68081053.1198908
+"IND",2019,"Cross-cutting energy",4087630.97118184
+"TUR",2019,"Cross-cutting energy",240134469.314714
+"USA",2019,"Cross-cutting energy",659990795.726425
+"ARG",2020,"Cross-cutting energy",6448303.80764822
+"BRA",2020,"Cross-cutting energy",499966.601150879
+"EU",2020,"Cross-cutting energy",2345746230.17889
+"IDN",2020,"Cross-cutting energy",54692845.426918
+"IND",2020,"Cross-cutting energy",2275888.1068353
+"TUR",2020,"Cross-cutting energy",271278156.255717
+"USA",2020,"Cross-cutting energy",714626681.943104
+"ARG",2021,"Cross-cutting energy",15661174.0497603
+"BRA",2021,"Cross-cutting energy",4083604.32183737
+"EU",2021,"Cross-cutting energy",1105923545.31581
+"GBR",2021,"Cross-cutting energy",0
+"IDN",2021,"Cross-cutting energy",171079949.338438
+"IND",2021,"Cross-cutting energy",5487180.52496376
+"TUR",2021,"Cross-cutting energy",293076943.409002
+"USA",2021,"Cross-cutting energy",563260359.365473
+"ARG",2022,"Cross-cutting energy",8797042.63869446
+"BRA",2022,"Cross-cutting energy",5429272.62544853
+"EU",2022,"Cross-cutting energy",3806616082.80186
+"IDN",2022,"Cross-cutting energy",170388643.348853
+"IND",2022,"Cross-cutting energy",3595536.99010123
+"SAU",2022,"Cross-cutting energy",18891603.1372441
+"TUR",2022,"Cross-cutting energy",333852439.475975
+"USA",2022,"Cross-cutting energy",723263275.469659
+"ARG",2023,"Cross-cutting energy",15484979.5279674
+"BRA",2023,"Cross-cutting energy",5455866.21973357
+"EU",2023,"Cross-cutting energy",2948619087.15526
+"IDN",2023,"Cross-cutting energy",148515943.649918
+"IND",2023,"Cross-cutting energy",4969286.72237562
+"TUR",2023,"Cross-cutting energy",578195042.850941
+"USA",2023,"Cross-cutting energy",1389136339.91778
+"ARG",2024,"Cross-cutting energy",9931212.87275158
+"BRA",2024,"Cross-cutting energy",3288493.67018117
+"EU",2024,"Cross-cutting energy",1952331200.808
+"IDN",2024,"Cross-cutting energy",119108287.724484
+"IND",2024,"Cross-cutting energy",234291.137818176
+"TUR",2024,"Cross-cutting energy",433502721.382794
+"USA",2024,"Cross-cutting energy",1456566152.21242
+"ARG",2025,"Cross-cutting energy",9192790.00692688
+"BRA",2025,"Cross-cutting energy",25446037.4464885
+"CAN",2025,"Cross-cutting energy",0
+"EU",2025,"Cross-cutting energy",1914116821.4596
+"IDN",2025,"Cross-cutting energy",121673172.39996
+"IND",2025,"Cross-cutting energy",3352531.37179283
+"ITA",2025,"Cross-cutting energy",111707402.06412
+"TUR",2025,"Cross-cutting energy",495582734.638192
+"USA",2025,"Cross-cutting energy",5802313490.11577
+"ARG",2026,"Cross-cutting energy",5257448.9357796
+"BRA",2026,"Cross-cutting energy",30228018.8325604
+"EU",2026,"Cross-cutting energy",1781725088.60873
+"IDN",2026,"Cross-cutting energy",129673088.311889
+"IND",2026,"Cross-cutting energy",3875155.95309645
+"TUR",2026,"Cross-cutting energy",573423913.85999
+"SAU",2014,"Electric Grid",0
+"AUS",2015,"Electric Grid",3644206.90152378
+"BRA",2015,"Electric Grid",0
+"CAN",2015,"Electric Grid",57163654.7959681
+"DEU",2015,"Electric Grid",80764431.2329563
+"FRA",2015,"Electric Grid",34543888.6001007
+"GBR",2015,"Electric Grid",41354273.495222
+"ITA",2015,"Electric Grid",50213970.3965738
+"JPN",2015,"Electric Grid",22835536.8215808
+"KOR",2015,"Electric Grid",43455473.2144786
+"MEX",2015,"Electric Grid",0
+"TUR",2015,"Electric Grid",8514579.62236737
+"AUS",2016,"Electric Grid",9681120.56036028
+"BRA",2016,"Electric Grid",0
+"CAN",2016,"Electric Grid",48141037.8477297
+"DEU",2016,"Electric Grid",109482995.432308
+"FRA",2016,"Electric Grid",27303838.4642117
+"GBR",2016,"Electric Grid",50369679.2154582
+"ITA",2016,"Electric Grid",0
+"JPN",2016,"Electric Grid",40894863.7005766
+"KOR",2016,"Electric Grid",38090638.1447171
+"MEX",2016,"Electric Grid",785068.978134585
+"TUR",2016,"Electric Grid",5889018.31110026
+"AUS",2017,"Electric Grid",9295644.91293322
+"BRA",2017,"Electric Grid",0
+"CAN",2017,"Electric Grid",51458996.931738
+"DEU",2017,"Electric Grid",158021009.447451
+"FRA",2017,"Electric Grid",31522077.9380493
+"GBR",2017,"Electric Grid",76545847.3610937
+"ITA",2017,"Electric Grid",0
+"JPN",2017,"Electric Grid",45538500.6513133
+"KOR",2017,"Electric Grid",46292200.0971809
+"MEX",2017,"Electric Grid",683689.171011853
+"TUR",2017,"Electric Grid",6420984.22048527
+"ARG",2018,"Electric Grid",168195566.894491
+"AUS",2018,"Electric Grid",13349503.9751592
+"BRA",2018,"Electric Grid",806069700.900315
+"CAN",2018,"Electric Grid",148572879.212635
+"CHN",2018,"Electric Grid",253128607.773922
+"DEU",2018,"Electric Grid",143453429.268048
+"EU",2018,"Electric Grid",1335865524.88418
+"FRA",2018,"Electric Grid",43703077.8834986
+"GBR",2018,"Electric Grid",27269012.6655275
+"ITA",2018,"Electric Grid",0
+"JPN",2018,"Electric Grid",48023371.2378808
+"KOR",2018,"Electric Grid",57192537.0567131
+"MEX",2018,"Electric Grid",132662.636932163
+"TUR",2018,"Electric Grid",6066486.66359407
+"USA",2018,"Electric Grid",699692872.248495
+"ARG",2019,"Electric Grid",37521389.9742139
+"AUS",2019,"Electric Grid",15605196.5022905
+"BRA",2019,"Electric Grid",656781566.000398
+"CAN",2019,"Electric Grid",98230583.8067074
+"CHN",2019,"Electric Grid",72400299.7909353
+"DEU",2019,"Electric Grid",113778243.310469
+"EU",2019,"Electric Grid",1701261688.27436
+"FRA",2019,"Electric Grid",36684997.9533295
+"GBR",2019,"Electric Grid",33521813.0031255
+"IDN",2019,"Electric Grid",631265173.431189
+"IND",2019,"Electric Grid",80370251.1046371
+"ITA",2019,"Electric Grid",0
+"JPN",2019,"Electric Grid",35777822.6166274
+"KOR",2019,"Electric Grid",52797635.0085103
+"MEX",2019,"Electric Grid",327910.982201702
+"TUR",2019,"Electric Grid",3111900.95352326
+"USA",2019,"Electric Grid",2579031230.43185
+"ARG",2020,"Electric Grid",51461726.9767655
+"AUS",2020,"Electric Grid",7075055.91526647
+"BRA",2020,"Electric Grid",479262958.460226
+"CAN",2020,"Electric Grid",61207976.618316
+"CHN",2020,"Electric Grid",103494445.847318
+"DEU",2020,"Electric Grid",115048783.325211
+"EU",2020,"Electric Grid",1636114803.08423
+"FRA",2020,"Electric Grid",36088205.7016597
+"GBR",2020,"Electric Grid",40687760.792547
+"IDN",2020,"Electric Grid",289076783.904848
+"IND",2020,"Electric Grid",140970026.596116
+"ITA",2020,"Electric Grid",42655667.7567657
+"JPN",2020,"Electric Grid",59097959.1756233
+"KOR",2020,"Electric Grid",50203018.2929332
+"MEX",2020,"Electric Grid",10669232.3073308
+"SAU",2020,"Electric Grid",1309710104.24759
+"TUR",2020,"Electric Grid",12081553.0150357
+"USA",2020,"Electric Grid",1215928400.41703
+"ZAF",2020,"Electric Grid",668421431.983902
+"ARG",2021,"Electric Grid",32015503.559533
+"AUS",2021,"Electric Grid",102115170.783054
+"BRA",2021,"Electric Grid",293400577.675069
+"CAN",2021,"Electric Grid",63307029.272691
+"CHN",2021,"Electric Grid",29488092.6815595
+"DEU",2021,"Electric Grid",130673502.103467
+"EU",2021,"Electric Grid",1404533688.08964
+"FRA",2021,"Electric Grid",40372141.8892665
+"GBR",2021,"Electric Grid",41267456.7526923
+"IDN",2021,"Electric Grid",291556044.554677
+"IND",2021,"Electric Grid",102040192.816847
+"ITA",2021,"Electric Grid",40774790.6339192
+"JPN",2021,"Electric Grid",60100692.3044334
+"KOR",2021,"Electric Grid",51410288.8598638
+"MEX",2021,"Electric Grid",53634.0803736538
+"TUR",2021,"Electric Grid",3045766.74772935
+"USA",2021,"Electric Grid",1393392987.1657
+"ZAF",2021,"Electric Grid",843241056.076717
+"ARG",2022,"Electric Grid",28470062.110272
+"AUS",2022,"Electric Grid",10260537.4418758
+"BRA",2022,"Electric Grid",290276355.372032
+"CAN",2022,"Electric Grid",301992133.65588
+"CHN",2022,"Electric Grid",96608865.3028271
+"DEU",2022,"Electric Grid",114798341.972275
+"EU",2022,"Electric Grid",4257703219.40296
+"FRA",2022,"Electric Grid",41887910.3919938
+"GBR",2022,"Electric Grid",39698681.6664395
+"IDN",2022,"Electric Grid",265110273.208328
+"IND",2022,"Electric Grid",367678383.820964
+"ITA",2022,"Electric Grid",4672834075.47769
+"JPN",2022,"Electric Grid",46810188.6792649
+"KOR",2022,"Electric Grid",62884445.579294
+"MEX",2022,"Electric Grid",2892309.62309056
+"TUR",2022,"Electric Grid",1136603.63631044
+"USA",2022,"Electric Grid",826949007.454246
+"ZAF",2022,"Electric Grid",406731282.677076
+"ARG",2023,"Electric Grid",73507464.4302941
+"AUS",2023,"Electric Grid",11862338.5655289
+"BRA",2023,"Electric Grid",248459879.045652
+"CAN",2023,"Electric Grid",221247616.386091
+"CHN",2023,"Electric Grid",165474021.013335
+"DEU",2023,"Electric Grid",107928989.391581
+"EU",2023,"Electric Grid",4119241224.61232
+"FRA",2023,"Electric Grid",38146233.0310769
+"GBR",2023,"Electric Grid",28071783.6699276
+"IDN",2023,"Electric Grid",500168468.460364
+"IND",2023,"Electric Grid",239568106.867653
+"ITA",2023,"Electric Grid",34439366.0114473
+"JPN",2023,"Electric Grid",39532320.8720762
+"KOR",2023,"Electric Grid",73472857.9926997
+"MEX",2023,"Electric Grid",0
+"TUR",2023,"Electric Grid",4126342.79713502
+"USA",2023,"Electric Grid",4158129069.69764
+"ZAF",2023,"Electric Grid",241184611.584075
+"ARG",2024,"Electric Grid",48331322.6599187
+"AUS",2024,"Electric Grid",406765984.821179
+"BRA",2024,"Electric Grid",281611117.194143
+"CAN",2024,"Electric Grid",301402106.160577
+"CHN",2024,"Electric Grid",165801937.268091
+"DEU",2024,"Electric Grid",155886117.321481
+"EU",2024,"Electric Grid",4455951787.734
+"FRA",2024,"Electric Grid",50280579.4166247
+"GBR",2024,"Electric Grid",59649818.8465797
+"IND",2024,"Electric Grid",236386609.06611
+"ITA",2024,"Electric Grid",1801530000
+"JPN",2024,"Electric Grid",1429611.81234571
+"KOR",2024,"Electric Grid",57829541.3631172
+"MEX",2024,"Electric Grid",0
+"TUR",2024,"Electric Grid",8594316.93852049
+"USA",2024,"Electric Grid",8402528078.31739
+"ZAF",2024,"Electric Grid",829033630.403718
+"ARG",2025,"Electric Grid",48630993.3881377
+"AUS",2025,"Electric Grid",1854186495.74118
+"BRA",2025,"Electric Grid",229318324.322434
+"CAN",2025,"Electric Grid",866273103.596645
+"DEU",2025,"Electric Grid",134187355.504064
+"EU",2025,"Electric Grid",5051159712.13541
+"FRA",2025,"Electric Grid",58833489.1430725
+"GBR",2025,"Electric Grid",33037480.9283575
+"IDN",2025,"Electric Grid",134943685.576478
+"IND",2025,"Electric Grid",158660786.348134
+"JPN",2025,"Electric Grid",252444762.264633
+"KOR",2025,"Electric Grid",61946724.5864184
+"MEX",2025,"Electric Grid",0
+"SAU",2025,"Electric Grid",38958145.8435165
+"TUR",2025,"Electric Grid",5261145.72472008
+"USA",2025,"Electric Grid",8322232041.38363
+"ZAF",2025,"Electric Grid",707390379.136858
+"ARG",2026,"Electric Grid",57852340.4749124
+"AUS",2026,"Electric Grid",49450501.6117067
+"BRA",2026,"Electric Grid",173326539.738174
+"CAN",2026,"Electric Grid",363511963.75007
+"DEU",2026,"Electric Grid",0
+"IND",2026,"Electric Grid",199217338.799028
+"ITA",2026,"Electric Grid",37854414.7032302
+"KOR",2026,"Electric Grid",0
+"TUR",2026,"Electric Grid",4748218.4977262
+"ZAF",2026,"Electric Grid",863512794.195147
+"AUS",2015,"Electric Vehicles",2261794.67559528
+"BRA",2015,"Electric Vehicles",0
+"CAN",2015,"Electric Vehicles",21835973.4766134
+"DEU",2015,"Electric Vehicles",0
+"FRA",2015,"Electric Vehicles",95893251.9098534
+"GBR",2015,"Electric Vehicles",39146179.2738093
+"ITA",2015,"Electric Vehicles",0
+"JPN",2015,"Electric Vehicles",0
+"KOR",2015,"Electric Vehicles",0
+"MEX",2015,"Electric Vehicles",0
+"TUR",2015,"Electric Vehicles",0
+"AUS",2016,"Electric Vehicles",945539.860772872
+"BRA",2016,"Electric Vehicles",0
+"CAN",2016,"Electric Vehicles",15926249.2231736
+"DEU",2016,"Electric Vehicles",0
+"FRA",2016,"Electric Vehicles",81366101.4416675
+"GBR",2016,"Electric Vehicles",68988613.0564004
+"ITA",2016,"Electric Vehicles",0
+"JPN",2016,"Electric Vehicles",0
+"KOR",2016,"Electric Vehicles",0
+"MEX",2016,"Electric Vehicles",1026410.19253927
+"TUR",2016,"Electric Vehicles",18479206.3490366
+"AUS",2017,"Electric Vehicles",0
+"BRA",2017,"Electric Vehicles",0
+"CAN",2017,"Electric Vehicles",32701437.1052761
+"DEU",2017,"Electric Vehicles",0
+"FRA",2017,"Electric Vehicles",85326588.858535
+"GBR",2017,"Electric Vehicles",155765883.180198
+"ITA",2017,"Electric Vehicles",0
+"JPN",2017,"Electric Vehicles",36818540.1170495
+"KOR",2017,"Electric Vehicles",0
+"MEX",2017,"Electric Vehicles",53457.8674034538
+"TUR",2017,"Electric Vehicles",22511039.6041961
+"AUS",2018,"Electric Vehicles",45652.8117557592
+"BRA",2018,"Electric Vehicles",0
+"CAN",2018,"Electric Vehicles",51371336.837885
+"CHN",2018,"Electric Vehicles",11908614800.6732
+"DEU",2018,"Electric Vehicles",83689389.440431
+"FRA",2018,"Electric Vehicles",592837195.694044
+"GBR",2018,"Electric Vehicles",401302031.563969
+"ITA",2018,"Electric Vehicles",0
+"JPN",2018,"Electric Vehicles",88860109.9174089
+"KOR",2018,"Electric Vehicles",0
+"MEX",2018,"Electric Vehicles",60337663.8660986
+"SAU",2018,"Electric Vehicles",0
+"TUR",2018,"Electric Vehicles",14938341.0880206
+"USA",2018,"Electric Vehicles",401049239.291443
+"AUS",2019,"Electric Vehicles",10141227.2412992
+"BRA",2019,"Electric Vehicles",0
+"CAN",2019,"Electric Vehicles",218864117.475152
+"CHN",2019,"Electric Vehicles",11689025833.5255
+"DEU",2019,"Electric Vehicles",198684819.719021
+"FRA",2019,"Electric Vehicles",1534513593.31337
+"GBR",2019,"Electric Vehicles",336018389.907804
+"IND",2019,"Electric Vehicles",23307372.8203448
+"ITA",2019,"Electric Vehicles",88642854.5471579
+"JPN",2019,"Electric Vehicles",158768972.780782
+"KOR",2019,"Electric Vehicles",0
+"MEX",2019,"Electric Vehicles",82321467.2611111
+"TUR",2019,"Electric Vehicles",23588939.2956676
+"USA",2019,"Electric Vehicles",324612959.227933
+"AUS",2020,"Electric Vehicles",2388429.73570393
+"BRA",2020,"Electric Vehicles",0
+"CAN",2020,"Electric Vehicles",450697093.950546
+"CHN",2020,"Electric Vehicles",10301274318.5386
+"DEU",2020,"Electric Vehicles",948385954.656949
+"FRA",2020,"Electric Vehicles",1826901499.74137
+"GBR",2020,"Electric Vehicles",502216006.134391
+"IND",2020,"Electric Vehicles",75862936.89451
+"ITA",2020,"Electric Vehicles",218204539.793524
+"JPN",2020,"Electric Vehicles",186204350.740073
+"KOR",2020,"Electric Vehicles",0
+"MEX",2020,"Electric Vehicles",121644716.538699
+"TUR",2020,"Electric Vehicles",1382197.8589145
+"USA",2020,"Electric Vehicles",376668018.133468
+"AUS",2021,"Electric Vehicles",44211234.6540697
+"BRA",2021,"Electric Vehicles",0
+"CAN",2021,"Electric Vehicles",392247364.636106
+"CHN",2021,"Electric Vehicles",19854453513.9845
+"DEU",2021,"Electric Vehicles",4610365956.99852
+"FRA",2021,"Electric Vehicles",1763101882.43031
+"GBR",2021,"Electric Vehicles",783452057.22283
+"IND",2021,"Electric Vehicles",47899610.417534
+"ITA",2021,"Electric Vehicles",1500215836.82434
+"JPN",2021,"Electric Vehicles",525063767.86993
+"KOR",2021,"Electric Vehicles",1106223609.88566
+"MEX",2021,"Electric Vehicles",96639509.2982096
+"TUR",2021,"Electric Vehicles",1752746.30582403
+"USA",2021,"Electric Vehicles",782244146.717906
+"AUS",2022,"Electric Vehicles",272837686.728836
+"BRA",2022,"Electric Vehicles",0
+"CAN",2022,"Electric Vehicles",1218108747.8086
+"CHN",2022,"Electric Vehicles",24452149887.1813
+"DEU",2022,"Electric Vehicles",4859238566.94611
+"FRA",2022,"Electric Vehicles",1717705563.18891
+"GBR",2022,"Electric Vehicles",290475430.681164
+"IDN",2022,"Electric Vehicles",32237409.2221327
+"IND",2022,"Electric Vehicles",106851024.965861
+"ITA",2022,"Electric Vehicles",718626088.005691
+"JPN",2022,"Electric Vehicles",751010555.676479
+"KOR",2022,"Electric Vehicles",1591683566.69724
+"MEX",2022,"Electric Vehicles",96551157.1415288
+"SAU",2022,"Electric Vehicles",102434470.344168
+"TUR",2022,"Electric Vehicles",19658358.255508
+"USA",2022,"Electric Vehicles",1762334008.05001
+"AUS",2023,"Electric Vehicles",532440828.653532
+"BRA",2023,"Electric Vehicles",0
+"CAN",2023,"Electric Vehicles",1716305009.93488
+"CHN",2023,"Electric Vehicles",22950688032.0913
+"DEU",2023,"Electric Vehicles",3992347791.22652
+"FRA",2023,"Electric Vehicles",2006257062.29361
+"GBR",2023,"Electric Vehicles",48122197.5149995
+"IDN",2023,"Electric Vehicles",220513000.479061
+"IND",2023,"Electric Vehicles",296360482.536527
+"ITA",2023,"Electric Vehicles",736437450.66059
+"JPN",2023,"Electric Vehicles",1152360969.74847
+"KOR",2023,"Electric Vehicles",1759133990.89958
+"MEX",2023,"Electric Vehicles",114260434.540328
+"SAU",2023,"Electric Vehicles",99175420.6472586
+"TUR",2023,"Electric Vehicles",8579448.57715075
+"USA",2023,"Electric Vehicles",12898312945.2697
+"AUS",2024,"Electric Vehicles",751210912.8747
+"BRA",2024,"Electric Vehicles",198321948.321948
+"CAN",2024,"Electric Vehicles",2047719505.56586
+"CHN",2024,"Electric Vehicles",34082021207.1098
+"DEU",2024,"Electric Vehicles",1490735684.23565
+"EU",2024,"Electric Vehicles",9875708.5204
+"FRA",2024,"Electric Vehicles",2300672692.80256
+"GBR",2024,"Electric Vehicles",144269372.610093
+"IDN",2024,"Electric Vehicles",673073192.332731
+"IND",2024,"Electric Vehicles",469028146.015975
+"ITA",2024,"Electric Vehicles",1174511000
+"JPN",2024,"Electric Vehicles",957999769.176578
+"KOR",2024,"Electric Vehicles",1348810774.76125
+"MEX",2024,"Electric Vehicles",208235461.209864
+"SAU",2024,"Electric Vehicles",1.5e+08
+"TUR",2024,"Electric Vehicles",2000240.51507349
+"USA",2024,"Electric Vehicles",23056402904.8485
+"AUS",2025,"Electric Vehicles",907159242.746837
+"BRA",2025,"Electric Vehicles",212307425.152601
+"CAN",2025,"Electric Vehicles",1154577419.07143
+"CHN",2025,"Electric Vehicles",41123074055.1871
+"DEU",2025,"Electric Vehicles",1269242408.86016
+"EU",2025,"Electric Vehicles",135064613.308285
+"FRA",2025,"Electric Vehicles",1530846790.59783
+"GBR",2025,"Electric Vehicles",79596005.2378077
+"IDN",2025,"Electric Vehicles",777815403.662821
+"IND",2025,"Electric Vehicles",317354451.766198
+"ITA",2025,"Electric Vehicles",666893190.322796
+"JPN",2025,"Electric Vehicles",957440571.720035
+"KOR",2025,"Electric Vehicles",1554837971.44905
+"MEX",2025,"Electric Vehicles",386824721.213948
+"SAU",2025,"Electric Vehicles",243056968.934844
+"TUR",2025,"Electric Vehicles",8499883.99806214
+"USA",2025,"Electric Vehicles",17902041619.4757
+"ZAF",2025,"Electric Vehicles",0
+"AUS",2026,"Electric Vehicles",11169586.8382097
+"BRA",2026,"Electric Vehicles",201983813.264884
+"CAN",2026,"Electric Vehicles",119064323.542125
+"DEU",2026,"Electric Vehicles",0
+"EU",2026,"Electric Vehicles",43543986.0522386
+"GBR",2026,"Electric Vehicles",351973345.529287
+"IDN",2026,"Electric Vehicles",185430246.048153
+"IND",2026,"Electric Vehicles",455543404.472545
+"JPN",2026,"Electric Vehicles",176602693.113179
+"MEX",2026,"Electric Vehicles",497079276.060181
+"SAU",2026,"Electric Vehicles",434195281.045678
+"TUR",2026,"Electric Vehicles",1480041.35644479
+"JPN",2027,"Electric Vehicles",106427228.764205
+"JPN",2028,"Electric Vehicles",106427228.764205
+"JPN",2029,"Electric Vehicles",106427228.764205
+"JPN",2030,"Electric Vehicles",106427228.764205
+"USA",2018,"Fusion",595860740.651995
+"USA",2019,"Fusion",619528627.42754
+"USA",2020,"Fusion",723651153.216606
+"USA",2021,"Fusion",722231120.925318
+"USA",2022,"Fusion",964611977.001446
+"USA",2023,"Fusion",738050914.76852
+"USA",2024,"Fusion",733790227.84
+"USA",2025,"Fusion",808935739.128311
+"SAU",2014,"Gas",0
+"AUS",2015,"Gas",24415741.3776595
+"BRA",2015,"Gas",0
+"CAN",2015,"Gas",100365398.301685
+"DEU",2015,"Gas",0
+"FRA",2015,"Gas",111816546.25784
+"GBR",2015,"Gas",12056683.2830216
+"ITA",2015,"Gas",106564837.392416
+"JPN",2015,"Gas",175314885.303644
+"KOR",2015,"Gas",24441709.6257855
+"MEX",2015,"Gas",97974553.7168142
+"TUR",2015,"Gas",2781007.24171288
+"AUS",2016,"Gas",10203794.3747643
+"BRA",2016,"Gas",0
+"CAN",2016,"Gas",97381286.8695762
+"DEU",2016,"Gas",0
+"FRA",2016,"Gas",73861497.8896735
+"GBR",2016,"Gas",17813535.9296348
+"ITA",2016,"Gas",0
+"JPN",2016,"Gas",168804556.028988
+"KOR",2016,"Gas",32771173.9863408
+"MEX",2016,"Gas",106738739.514408
+"TUR",2016,"Gas",1406753.30976933
+"AUS",2017,"Gas",26503603.1390222
+"BRA",2017,"Gas",0
+"CAN",2017,"Gas",129108776.549011
+"DEU",2017,"Gas",0
+"FRA",2017,"Gas",52290330.0569109
+"GBR",2017,"Gas",19914159.0985192
+"ITA",2017,"Gas",0
+"JPN",2017,"Gas",27323632.5338493
+"KOR",2017,"Gas",28555986.1541099
+"MEX",2017,"Gas",130091664.248756
+"TUR",2017,"Gas",700260.516418906
+"ARG",2018,"Gas",487152827.202388
+"AUS",2018,"Gas",51694848.5794312
+"BRA",2018,"Gas",843540485.099783
+"CAN",2018,"Gas",144673110.263665
+"CHN",2018,"Gas",1848708218.69091
+"DEU",2018,"Gas",0
+"EU",2018,"Gas",594396035.196342
+"FRA",2018,"Gas",36757479.4843102
+"GBR",2018,"Gas",0
+"ITA",2018,"Gas",0
+"JPN",2018,"Gas",18891473.4320619
+"KOR",2018,"Gas",25931033.3329357
+"MEX",2018,"Gas",76707653.4937532
+"TUR",2018,"Gas",29250664.2850212
+"USA",2018,"Gas",306975642.876946
+"ARG",2019,"Gas",2520692571.54409
+"AUS",2019,"Gas",33068264.6100959
+"BRA",2019,"Gas",739462891.036695
+"CAN",2019,"Gas",313285791.214782
+"CHN",2019,"Gas",1793647967.84721
+"DEU",2019,"Gas",0
+"EU",2019,"Gas",634421687.843869
+"FRA",2019,"Gas",16425436.0325397
+"GBR",2019,"Gas",9618901.83061251
+"ITA",2019,"Gas",0
+"JPN",2019,"Gas",638839626.483168
+"KOR",2019,"Gas",23718413.3449832
+"MEX",2019,"Gas",35209845.7985112
+"TUR",2019,"Gas",4731147.47906195
+"USA",2019,"Gas",558359368.813195
+"ARG",2020,"Gas",782630351.449499
+"AUS",2020,"Gas",23244781.3698878
+"BRA",2020,"Gas",556955237.90274
+"CAN",2020,"Gas",134694490.496371
+"CHN",2020,"Gas",1597027985.2573
+"DEU",2020,"Gas",0
+"EU",2020,"Gas",198506067.203638
+"FRA",2020,"Gas",22898094.7598292
+"GBR",2020,"Gas",14066268.8049801
+"IDN",2020,"Gas",129506399.189372
+"ITA",2020,"Gas",0
+"JPN",2020,"Gas",24100807.6472038
+"KOR",2020,"Gas",97469933.0151283
+"MEX",2020,"Gas",13040428.0718022
+"SAU",2020,"Gas",785826062.548556
+"TUR",2020,"Gas",552297.031761017
+"USA",2020,"Gas",310476184.435921
+"ARG",2021,"Gas",2905273921.01371
+"AUS",2021,"Gas",37320005.5161009
+"BRA",2021,"Gas",893866654.922943
+"CAN",2021,"Gas",160585330.511848
+"CHN",2021,"Gas",1339725099.66688
+"DEU",2021,"Gas",0
+"EU",2021,"Gas",399984420.964446
+"FRA",2021,"Gas",20006355.2970331
+"GBR",2021,"Gas",8267115.7010381
+"IDN",2021,"Gas",886330.375446219
+"IND",2021,"Gas",255777540.236863
+"ITA",2021,"Gas",0
+"JPN",2021,"Gas",7595448.48965572
+"KOR",2021,"Gas",8003298.89227669
+"MEX",2021,"Gas",14590553.803407
+"TUR",2021,"Gas",1040351.07266763
+"USA",2021,"Gas",1254676609.63859
+"ARG",2022,"Gas",1142224953.95039
+"AUS",2022,"Gas",24995012.7155767
+"BRA",2022,"Gas",724523447.647542
+"CAN",2022,"Gas",72776944.5613481
+"CHN",2022,"Gas",2634829773.26551
+"DEU",2022,"Gas",2708876.7868232
+"EU",2022,"Gas",818110920.231336
+"FRA",2022,"Gas",16072078.4945384
+"GBR",2022,"Gas",9748131.85070044
+"IDN",2022,"Gas",12067819.6364431
+"IND",2022,"Gas",139296338.696745
+"ITA",2022,"Gas",0
+"JPN",2022,"Gas",5987804.00676704
+"KOR",2022,"Gas",2762401.51642269
+"MEX",2022,"Gas",0
+"TUR",2022,"Gas",450794.867790544
+"USA",2022,"Gas",931060466.588253
+"ARG",2023,"Gas",1664877339.50317
+"AUS",2023,"Gas",2064179.56373819
+"BRA",2023,"Gas",632241445.553
+"CAN",2023,"Gas",53206049.7048356
+"CHN",2023,"Gas",1733470233.99911
+"DEU",2023,"Gas",1124182455.5233
+"EU",2023,"Gas",1086643026.96292
+"FRA",2023,"Gas",15564742.1366681
+"GBR",2023,"Gas",1844294.36390989
+"IDN",2023,"Gas",194761322.097023
+"IND",2023,"Gas",16121262.0265281
+"ITA",2023,"Gas",0
+"JPN",2023,"Gas",494546401.299137
+"KOR",2023,"Gas",2168730.99269884
+"MEX",2023,"Gas",0
+"TUR",2023,"Gas",384482.219508038
+"USA",2023,"Gas",550040416.155156
+"ARG",2024,"Gas",1213123571.16972
+"AUS",2024,"Gas",25179948.4197969
+"BRA",2024,"Gas",1006081598.10236
+"CAN",2024,"Gas",63207986.5366653
+"CHN",2024,"Gas",1577469877.84371
+"DEU",2024,"Gas",2304479.46152507
+"EU",2024,"Gas",701257739.066
+"FRA",2024,"Gas",10831033.448469
+"GBR",2024,"Gas",1271710.24578713
+"IDN",2024,"Gas",2043897.74982947
+"IND",2024,"Gas",67298933.9753229
+"ITA",2024,"Gas",48690000
+"JPN",2024,"Gas",272159867.842021
+"KOR",2024,"Gas",321246.707129572
+"MEX",2024,"Gas",274742436.988562
+"TUR",2024,"Gas",307152.134689221
+"USA",2024,"Gas",1059948183.96505
+"ARG",2025,"Gas",408135360.001288
+"AUS",2025,"Gas",18023119.1601221
+"BRA",2025,"Gas",81567676.8328151
+"CAN",2025,"Gas",100070644.491371
+"CHN",2025,"Gas",1529171140.29337
+"DEU",2025,"Gas",1173002.19147726
+"EU",2025,"Gas",749578583.725456
+"FRA",2025,"Gas",11272898.5874753
+"GBR",2025,"Gas",349316.159316308
+"IDN",2025,"Gas",1943189.07230129
+"IND",2025,"Gas",34012830.9617129
+"JPN",2025,"Gas",0
+"KOR",2025,"Gas",0
+"MEX",2025,"Gas",35431066.0327232
+"SAU",2025,"Gas",23374887.5061099
+"TUR",2025,"Gas",341793.317356036
+"USA",2025,"Gas",1498374633.51487
+"ARG",2026,"Gas",20105659.0984311
+"AUS",2026,"Gas",1266864.20043735
+"BRA",2026,"Gas",84541447.1743132
+"CAN",2026,"Gas",87311779.6770342
+"IND",2026,"Gas",31167325.7370471
+"JPN",2026,"Gas",0
+"TUR",2026,"Gas",276604.75673137
+"AUS",2015,"Geothermal",549947.161472807
+"BRA",2015,"Geothermal",0
+"CAN",2015,"Geothermal",1726153.44484244
+"DEU",2015,"Geothermal",21439431.0608278
+"FRA",2015,"Geothermal",10699048.6626374
+"GBR",2015,"Geothermal",205537.388888116
+"ITA",2015,"Geothermal",8294577.68966797
+"JPN",2015,"Geothermal",29433674.8912068
+"KOR",2015,"Geothermal",7371755.10888977
+"MEX",2015,"Geothermal",9764478.1213494
+"TUR",2015,"Geothermal",11128.5108304509
+"AUS",2016,"Geothermal",530070.885578289
+"BRA",2016,"Geothermal",0
+"CAN",2016,"Geothermal",858919.500094543
+"DEU",2016,"Geothermal",20454220.6214562
+"FRA",2016,"Geothermal",7916142.8476103
+"GBR",2016,"Geothermal",8106991.46390064
+"ITA",2016,"Geothermal",10275410.4166235
+"JPN",2016,"Geothermal",20693648.5853625
+"KOR",2016,"Geothermal",5476065.35000232
+"MEX",2016,"Geothermal",12795831.3872797
+"TUR",2016,"Geothermal",166844.852957313
+"AUS",2017,"Geothermal",701128.538441854
+"BRA",2017,"Geothermal",0
+"CAN",2017,"Geothermal",2965139.57039231
+"DEU",2017,"Geothermal",26842454.4529745
+"FRA",2017,"Geothermal",7390603.79020309
+"GBR",2017,"Geothermal",1172057.90483703
+"ITA",2017,"Geothermal",10612623.6152856
+"JPN",2017,"Geothermal",23025144.8855893
+"KOR",2017,"Geothermal",3287933.96796553
+"MEX",2017,"Geothermal",9543062.20020739
+"TUR",2017,"Geothermal",137055.486790867
+"AUS",2018,"Geothermal",569319.863367319
+"BRA",2018,"Geothermal",0
+"CAN",2018,"Geothermal",4522991.41956532
+"DEU",2018,"Geothermal",27281806.4261441
+"EU",2018,"Geothermal",164991398.664872
+"FRA",2018,"Geothermal",13293239.6585068
+"GBR",2018,"Geothermal",1669208.17700474
+"IDN",2018,"Geothermal",73835719.6818347
+"ITA",2018,"Geothermal",11564558.8996697
+"JPN",2018,"Geothermal",31793646.9142274
+"KOR",2018,"Geothermal",5369960.43001997
+"MEX",2018,"Geothermal",44603900.5792512
+"TUR",2018,"Geothermal",118549.73637592
+"USA",2018,"Geothermal",107835582.254541
+"AUS",2019,"Geothermal",269740.80084421
+"BRA",2019,"Geothermal",0
+"CAN",2019,"Geothermal",15030638.1197104
+"DEU",2019,"Geothermal",21963244.3997991
+"EU",2019,"Geothermal",125707821.989348
+"FRA",2019,"Geothermal",333349832.534428
+"GBR",2019,"Geothermal",1437295.07662732
+"IDN",2019,"Geothermal",89579178.6362991
+"ITA",2019,"Geothermal",14102215.677004
+"JPN",2019,"Geothermal",20317467.8128508
+"KOR",2019,"Geothermal",2120415.18890372
+"MEX",2019,"Geothermal",47881817.0685807
+"TUR",2019,"Geothermal",16414.8177966137
+"USA",2019,"Geothermal",292750940.783792
+"AUS",2020,"Geothermal",160419.73534545
+"BRA",2020,"Geothermal",0
+"CAN",2020,"Geothermal",7589146.46661507
+"DEU",2020,"Geothermal",26510517.589756
+"EU",2020,"Geothermal",236996629.231791
+"FRA",2020,"Geothermal",417903769.523268
+"GBR",2020,"Geothermal",2491274.58616592
+"IDN",2020,"Geothermal",130624162.753804
+"ITA",2020,"Geothermal",11459884.8267427
+"JPN",2020,"Geothermal",25913803.5138237
+"KOR",2020,"Geothermal",2079944.77122898
+"MEX",2020,"Geothermal",63057173.0437085
+"TUR",2020,"Geothermal",0
+"USA",2020,"Geothermal",219694389.170483
+"AUS",2021,"Geothermal",108455.640082812
+"BRA",2021,"Geothermal",0
+"CAN",2021,"Geothermal",5905768.59174392
+"DEU",2021,"Geothermal",55732827.7349109
+"EU",2021,"Geothermal",199978081.475792
+"FRA",2021,"Geothermal",-17447139.7018356
+"GBR",2021,"Geothermal",1628441.76615118
+"IDN",2021,"Geothermal",95863627.449578
+"ITA",2021,"Geothermal",0
+"JPN",2021,"Geothermal",97689823.2606467
+"KOR",2021,"Geothermal",0
+"MEX",2021,"Geothermal",65044429.3499973
+"TUR",2021,"Geothermal",13489376.8025987
+"USA",2021,"Geothermal",909370029.06701
+"AUS",2022,"Geothermal",1651258.63068148
+"BRA",2022,"Geothermal",181539.892068237
+"CAN",2022,"Geothermal",6321587.88831061
+"DEU",2022,"Geothermal",53754011.1499548
+"EU",2022,"Geothermal",312246810.789381
+"FRA",2022,"Geothermal",-548174229.981905
+"GBR",2022,"Geothermal",1888347.91986634
+"IDN",2022,"Geothermal",115269946.790981
+"ITA",2022,"Geothermal",0
+"JPN",2022,"Geothermal",96629041.7643952
+"KOR",2022,"Geothermal",0
+"MEX",2022,"Geothermal",67267624.1219425
+"TUR",2022,"Geothermal",41104.7776870685
+"USA",2022,"Geothermal",856590398.682506
+"AUS",2023,"Geothermal",158558.818012436
+"BRA",2023,"Geothermal",213404.384734448
+"CAN",2023,"Geothermal",5080856.27343338
+"DEU",2023,"Geothermal",39087088.848687
+"EU",2023,"Geothermal",190867834.907963
+"FRA",2023,"Geothermal",-404021996.327122
+"GBR",2023,"Geothermal",3019906.7320113
+"IDN",2023,"Geothermal",117139455.313417
+"ITA",2023,"Geothermal",0
+"JPN",2023,"Geothermal",88655943.5093982
+"KOR",2023,"Geothermal",0
+"MEX",2023,"Geothermal",79487951.2358297
+"TUR",2023,"Geothermal",62089.5114791164
+"USA",2023,"Geothermal",2185984272.14514
+"AUS",2024,"Geothermal",153085.843227621
+"BRA",2024,"Geothermal",45470.7050330185
+"CAN",2024,"Geothermal",4970384.3437074
+"DEU",2024,"Geothermal",92550686.5040002
+"FRA",2024,"Geothermal",-50858649.1313701
+"GBR",2024,"Geothermal",3186305.16859026
+"IDN",2024,"Geothermal",102384137.283124
+"JPN",2024,"Geothermal",82671996.8688134
+"KOR",2024,"Geothermal",0
+"MEX",2024,"Geothermal",104532890.496116
+"TUR",2024,"Geothermal",56789.1554869712
+"USA",2024,"Geothermal",2246857394.6625
+"AUS",2025,"Geothermal",337165.764184994
+"CAN",2025,"Geothermal",5858621.47376046
+"DEU",2025,"Geothermal",96700704.2661096
+"FRA",2025,"Geothermal",155370129.197522
+"GBR",2025,"Geothermal",4382078.13278021
+"IDN",2025,"Geothermal",124508040.558564
+"JPN",2025,"Geothermal",83762918.0309315
+"KOR",2025,"Geothermal",0
+"MEX",2025,"Geothermal",169099433.236433
+"TUR",2025,"Geothermal",179936.862052588
+"USA",2025,"Geothermal",2103949599.3645
+"AUS",2026,"Geothermal",1292027.21665518
+"CAN",2026,"Geothermal",4718641.32394701
+"EU",2026,"Geothermal",33872290.836919
+"IDN",2026,"Geothermal",122468302.112031
+"JPN",2026,"Geothermal",72797109.6815358
+"MEX",2026,"Geothermal",195395261.820624
+"TUR",2026,"Geothermal",130460.360448444
+"JPN",2027,"Geothermal",72797109.6815358
+"JPN",2028,"Geothermal",72797109.6815358
+"JPN",2029,"Geothermal",72797109.6815358
+"JPN",2030,"Geothermal",72797109.6815358
+"AUS",2015,"Green Hydrogen",0
+"BRA",2015,"Green Hydrogen",0
+"CAN",2015,"Green Hydrogen",0
+"DEU",2015,"Green Hydrogen",0
+"FRA",2015,"Green Hydrogen",0
+"GBR",2015,"Green Hydrogen",0
+"ITA",2015,"Green Hydrogen",0
+"JPN",2015,"Green Hydrogen",0
+"KOR",2015,"Green Hydrogen",0
+"MEX",2015,"Green Hydrogen",0
+"TUR",2015,"Green Hydrogen",0
+"AUS",2016,"Green Hydrogen",0
+"BRA",2016,"Green Hydrogen",0
+"CAN",2016,"Green Hydrogen",0
+"DEU",2016,"Green Hydrogen",0
+"FRA",2016,"Green Hydrogen",0
+"GBR",2016,"Green Hydrogen",0
+"ITA",2016,"Green Hydrogen",0
+"JPN",2016,"Green Hydrogen",0
+"KOR",2016,"Green Hydrogen",0
+"MEX",2016,"Green Hydrogen",0
+"TUR",2016,"Green Hydrogen",0
+"AUS",2017,"Green Hydrogen",0
+"BRA",2017,"Green Hydrogen",0
+"CAN",2017,"Green Hydrogen",0
+"DEU",2017,"Green Hydrogen",0
+"FRA",2017,"Green Hydrogen",0
+"GBR",2017,"Green Hydrogen",0
+"ITA",2017,"Green Hydrogen",0
+"JPN",2017,"Green Hydrogen",0
+"KOR",2017,"Green Hydrogen",0
+"MEX",2017,"Green Hydrogen",0
+"TUR",2017,"Green Hydrogen",0
+"AUS",2018,"Green Hydrogen",0
+"BRA",2018,"Green Hydrogen",0
+"CAN",2018,"Green Hydrogen",0
+"DEU",2018,"Green Hydrogen",0
+"FRA",2018,"Green Hydrogen",0
+"GBR",2018,"Green Hydrogen",0
+"ITA",2018,"Green Hydrogen",0
+"JPN",2018,"Green Hydrogen",0
+"KOR",2018,"Green Hydrogen",0
+"MEX",2018,"Green Hydrogen",0
+"TUR",2018,"Green Hydrogen",0
+"USA",2018,"Green Hydrogen",181365266.145146
+"AUS",2019,"Green Hydrogen",314579.302591614
+"BRA",2019,"Green Hydrogen",0
+"CAN",2019,"Green Hydrogen",0
+"DEU",2019,"Green Hydrogen",0
+"FRA",2019,"Green Hydrogen",0
+"GBR",2019,"Green Hydrogen",0
+"ITA",2019,"Green Hydrogen",0
+"JPN",2019,"Green Hydrogen",0
+"KOR",2019,"Green Hydrogen",0
+"MEX",2019,"Green Hydrogen",0
+"TUR",2019,"Green Hydrogen",0
+"USA",2019,"Green Hydrogen",190320407.345277
+"AUS",2020,"Green Hydrogen",0
+"BRA",2020,"Green Hydrogen",0
+"CAN",2020,"Green Hydrogen",0
+"DEU",2020,"Green Hydrogen",0
+"EU",2020,"Green Hydrogen",10535392.6641067
+"FRA",2020,"Green Hydrogen",0
+"GBR",2020,"Green Hydrogen",0
+"ITA",2020,"Green Hydrogen",0
+"JPN",2020,"Green Hydrogen",0
+"KOR",2020,"Green Hydrogen",0
+"MEX",2020,"Green Hydrogen",0
+"TUR",2020,"Green Hydrogen",0
+"USA",2020,"Green Hydrogen",219669470.802632
+"AUS",2021,"Green Hydrogen",12549225.6147562
+"BRA",2021,"Green Hydrogen",0
+"CAN",2021,"Green Hydrogen",133137491.247811
+"DEU",2021,"Green Hydrogen",55271109.777739
+"EU",2021,"Green Hydrogen",289265266.742761
+"FRA",2021,"Green Hydrogen",0
+"GBR",2021,"Green Hydrogen",0
+"ITA",2021,"Green Hydrogen",0
+"JPN",2021,"Green Hydrogen",600745497.962226
+"KOR",2021,"Green Hydrogen",449373038.871374
+"MEX",2021,"Green Hydrogen",0
+"TUR",2021,"Green Hydrogen",0
+"USA",2021,"Green Hydrogen",296789629.673355
+"AUS",2022,"Green Hydrogen",237857054.790517
+"BRA",2022,"Green Hydrogen",0
+"CAN",2022,"Green Hydrogen",0
+"DEU",2022,"Green Hydrogen",197037261.373647
+"EU",2022,"Green Hydrogen",361620005.110026
+"FRA",2022,"Green Hydrogen",2321715053.55685
+"GBR",2022,"Green Hydrogen",15693493.7048884
+"ITA",2022,"Green Hydrogen",0
+"JPN",2022,"Green Hydrogen",493778424.62182
+"KOR",2022,"Green Hydrogen",746589383.017354
+"MEX",2022,"Green Hydrogen",0
+"TUR",2022,"Green Hydrogen",0
+"USA",2022,"Green Hydrogen",282419540.436747
+"AUS",2023,"Green Hydrogen",145920865.517046
+"BRA",2023,"Green Hydrogen",0
+"CAN",2023,"Green Hydrogen",234835302.456363
+"DEU",2023,"Green Hydrogen",1232683339.16341
+"EU",2023,"Green Hydrogen",1169824737.27457
+"FRA",2023,"Green Hydrogen",138494207.139156
+"GBR",2023,"Green Hydrogen",15329959.5974159
+"IND",2023,"Green Hydrogen",2461.2613780959
+"ITA",2023,"Green Hydrogen",629865115.163815
+"JPN",2023,"Green Hydrogen",489345586.780609
+"KOR",2023,"Green Hydrogen",172296307.27008
+"MEX",2023,"Green Hydrogen",0
+"SAU",2023,"Green Hydrogen",533474342.621013
+"TUR",2023,"Green Hydrogen",0
+"USA",2023,"Green Hydrogen",857403432.13894
+"AUS",2024,"Green Hydrogen",35059451.38875
+"BRA",2024,"Green Hydrogen",0
+"CAN",2024,"Green Hydrogen",284207258.244177
+"DEU",2024,"Green Hydrogen",3930450116.34804
+"EU",2024,"Green Hydrogen",1577071780.114
+"FRA",2024,"Green Hydrogen",95693885.0946789
+"GBR",2024,"Green Hydrogen",64279873.5125116
+"IND",2024,"Green Hydrogen",13148.9924285711
+"JPN",2024,"Green Hydrogen",910992652.23433
+"KOR",2024,"Green Hydrogen",159297294.097913
+"MEX",2024,"Green Hydrogen",0
+"TUR",2024,"Green Hydrogen",0
+"USA",2024,"Green Hydrogen",2075700576.0123
+"AUS",2025,"Green Hydrogen",10736955.6304575
+"CAN",2025,"Green Hydrogen",58295615.5340175
+"DEU",2025,"Green Hydrogen",536836492.578099
+"EU",2025,"Green Hydrogen",2323712501.61646
+"FRA",2025,"Green Hydrogen",99308720.1297396
+"GBR",2025,"Green Hydrogen",79030749.9565455
+"IND",2025,"Green Hydrogen",5244778.53429612
+"ITA",2025,"Green Hydrogen",1110805388.86205
+"JPN",2025,"Green Hydrogen",490211314.184339
+"KOR",2025,"Green Hydrogen",28921029.9173281
+"MEX",2025,"Green Hydrogen",0
+"TUR",2025,"Green Hydrogen",0
+"USA",2025,"Green Hydrogen",1907169094.57552
+"AUS",2026,"Green Hydrogen",30495197.8597011
+"CAN",2026,"Green Hydrogen",19075539.4674396
+"DEU",2026,"Green Hydrogen",137959544.325208
+"EU",2026,"Green Hydrogen",737647756.253107
+"GBR",2026,"Green Hydrogen",59188342.8580641
+"IND",2026,"Green Hydrogen",33215622.4551124
+"JPN",2026,"Green Hydrogen",489345586.780609
+"TUR",2026,"Green Hydrogen",0
+"AUS",2027,"Green Hydrogen",0
+"JPN",2027,"Green Hydrogen",489345586.780609
+"JPN",2028,"Green Hydrogen",489345586.780609
+"JPN",2029,"Green Hydrogen",489345586.780609
+"JPN",2030,"Green Hydrogen",489345586.780609
+"ARG",2018,"Hydropower",116873583.992501
+"BRA",2018,"Hydropower",422623495.856647
+"CHN",2018,"Hydropower",379692911.660883
+"EU",2018,"Hydropower",45286758.3181687
+"MEX",2018,"Hydropower",0
+"USA",2018,"Hydropower",74999873.1324125
+"ARG",2019,"Hydropower",220366716.198033
+"AUS",2019,"Hydropower",86352018.561398
+"BRA",2019,"Hydropower",342803728.348586
+"CHN",2019,"Hydropower",108600449.686403
+"EU",2019,"Hydropower",30759070.5278638
+"IND",2019,"Hydropower",22129144.9391508
+"KOR",2019,"Hydropower",36291702.7994539
+"MEX",2019,"Hydropower",211593.392350982
+"USA",2019,"Hydropower",123517657.86952
+"ARG",2020,"Hydropower",310407400.827792
+"BRA",2020,"Hydropower",288268799.004269
+"CHN",2020,"Hydropower",204122333.964998
+"EU",2020,"Hydropower",43170881.7742947
+"GBR",2020,"Hydropower",0
+"IND",2020,"Hydropower",11723858.2676776
+"KOR",2020,"Hydropower",34685201.9713916
+"MEX",2020,"Hydropower",187958.093009008
+"USA",2020,"Hydropower",159770423.954937
+"ARG",2021,"Hydropower",373679820.856684
+"BRA",2021,"Hydropower",777495716.770356
+"CAN",2021,"Hydropower",21301998.5996497
+"CHN",2021,"Hydropower",0
+"DEU",2021,"Hydropower",2842461577.98869
+"EU",2021,"Hydropower",124266642.253128
+"IND",2021,"Hydropower",6135651.81815252
+"ITA",2021,"Hydropower",0
+"KOR",2021,"Hydropower",35367255.0296068
+"MEX",2021,"Hydropower",142585.48974591
+"USA",2021,"Hydropower",446986083.643933
+"ARG",2022,"Hydropower",237683803.087056
+"BRA",2022,"Hydropower",651788679.502109
+"CAN",2022,"Hydropower",22903605.0534353
+"CHN",2022,"Hydropower",0
+"DEU",2022,"Hydropower",0
+"EU",2022,"Hydropower",184764022.925797
+"IND",2022,"Hydropower",3741121.51161721
+"ITA",2022,"Hydropower",0
+"KOR",2022,"Hydropower",21042999.7868669
+"MEX",2022,"Hydropower",146052.533763523
+"USA",2022,"Hydropower",352406584.977601
+"ARG",2023,"Hydropower",225556094.866537
+"BRA",2023,"Hydropower",554847704.13164
+"CHN",2023,"Hydropower",15303092.5711856
+"DEU",2023,"Hydropower",0
+"EU",2023,"Hydropower",295606434.557631
+"IND",2023,"Hydropower",3440843.40657807
+"ITA",2023,"Hydropower",0
+"KOR",2023,"Hydropower",14929951.6170017
+"MEX",2023,"Hydropower",183363.209309873
+"TUR",2023,"Hydropower",1890023.38528587
+"USA",2023,"Hydropower",551704232.378888
+"ARG",2024,"Hydropower",107421161.734206
+"BRA",2024,"Hydropower",566084422.334422
+"DEU",2024,"Hydropower",4001019600
+"EU",2024,"Hydropower",378111273.8456
+"IND",2024,"Hydropower",15832582.2469476
+"ITA",2024,"Hydropower",0
+"MEX",2024,"Hydropower",0
+"USA",2024,"Hydropower",567621864.85
+"ARG",2025,"Hydropower",216750616.082628
+"BRA",2025,"Hydropower",557340174.680445
+"CAN",2025,"Hydropower",36345147.067169
+"DEU",2025,"Hydropower",3683663290.46642
+"EU",2025,"Hydropower",650255692.943423
+"GBR",2025,"Hydropower",6908113.79317027
+"IND",2025,"Hydropower",64559754.4484272
+"MEX",2025,"Hydropower",2273926.41011524
+"TUR",2025,"Hydropower",1185643.75090168
+"USA",2025,"Hydropower",626143238.124473
+"ARG",2026,"Hydropower",74827739.9354101
+"BRA",2026,"Hydropower",577660240.350018
+"CAN",2026,"Hydropower",64633663.821299
+"IND",2026,"Hydropower",35540716.0269703
+"MEX",2026,"Hydropower",2311061.92629556
+"AUS",2018,"Industrial decarbonisation",10282154.8695059
+"CAN",2018,"Industrial decarbonisation",604996.047492458
+"USA",2018,"Industrial decarbonisation",302640608.91713
+"AUS",2019,"Industrial decarbonisation",4027524.28600197
+"CAN",2019,"Industrial decarbonisation",83669883.8498621
+"EU",2019,"Industrial decarbonisation",11776836.3898367
+"USA",2019,"Industrial decarbonisation",272810923.265922
+"AUS",2020,"Industrial decarbonisation",1981283.84179948
+"CAN",2020,"Industrial decarbonisation",28286437.6630601
+"DEU",2020,"Industrial decarbonisation",1283556.1164325
+"EU",2020,"Industrial decarbonisation",130922723.876115
+"USA",2020,"Industrial decarbonisation",470435089.784442
+"AUS",2021,"Industrial decarbonisation",5663741.37352543
+"CAN",2021,"Industrial decarbonisation",65616255.1591867
+"DEU",2021,"Industrial decarbonisation",5658708.85819709
+"EU",2021,"Industrial decarbonisation",246135395.836569
+"ITA",2021,"Industrial decarbonisation",0
+"JPN",2021,"Industrial decarbonisation",374126139.337419
+"USA",2021,"Industrial decarbonisation",460203805.611839
+"AUS",2022,"Industrial decarbonisation",33137226.1582227
+"CAN",2022,"Industrial decarbonisation",106898451.518605
+"DEU",2022,"Industrial decarbonisation",9950207.37238649
+"EU",2022,"Industrial decarbonisation",614432869.613626
+"GBR",2022,"Industrial decarbonisation",155805348.273898
+"JPN",2022,"Industrial decarbonisation",374126139.337419
+"USA",2022,"Industrial decarbonisation",256487704.58457
+"AUS",2023,"Industrial decarbonisation",4633274.34055876
+"CAN",2023,"Industrial decarbonisation",41504532.7776932
+"DEU",2023,"Industrial decarbonisation",4238263067.08816
+"EU",2023,"Industrial decarbonisation",465050412.606815
+"ITA",2023,"Industrial decarbonisation",444756473.926903
+"JPN",2023,"Industrial decarbonisation",374126139.337419
+"USA",2023,"Industrial decarbonisation",751991735.05626
+"AUS",2024,"Industrial decarbonisation",266441376.88233
+"BRA",2024,"Industrial decarbonisation",17077517.0775171
+"CAN",2024,"Industrial decarbonisation",100078089.64158
+"DEU",2024,"Industrial decarbonisation",43929200
+"EU",2024,"Industrial decarbonisation",1557144704.052
+"GBR",2024,"Industrial decarbonisation",639050000
+"ITA",2024,"Industrial decarbonisation",0
+"JPN",2024,"Industrial decarbonisation",1064099603.42017
+"TUR",2024,"Industrial decarbonisation",19647000
+"USA",2024,"Industrial decarbonisation",1135133195.5832
+"AUS",2025,"Industrial decarbonisation",61248865.5609905
+"BRA",2025,"Industrial decarbonisation",12263955.9228832
+"CAN",2025,"Industrial decarbonisation",128955732.649867
+"DEU",2025,"Industrial decarbonisation",44347838.6194556
+"EU",2025,"Industrial decarbonisation",2371226752.45479
+"FRA",2025,"Industrial decarbonisation",24575628.4541064
+"GBR",2025,"Industrial decarbonisation",491388471.702867
+"ITA",2025,"Industrial decarbonisation",0
+"JPN",2025,"Industrial decarbonisation",2034851490.87445
+"USA",2025,"Industrial decarbonisation",6619721967.7877
+"AUS",2026,"Industrial decarbonisation",48128255.2356932
+"CAN",2026,"Industrial decarbonisation",95572388.6290771
+"EU",2026,"Industrial decarbonisation",1164101042.23512
+"GBR",2026,"Industrial decarbonisation",302942486.02622
+"ITA",2026,"Industrial decarbonisation",0
+"JPN",2026,"Industrial decarbonisation",374126139.337419
+"JPN",2027,"Industrial decarbonisation",374126139.337419
+"JPN",2028,"Industrial decarbonisation",374126139.337419
+"JPN",2029,"Industrial decarbonisation",374126139.337419
+"JPN",2030,"Industrial decarbonisation",374126139.337419
+"TUR",2010,"Nuclear",0
+"AUS",2015,"Nuclear",6423031.0383079
+"BRA",2015,"Nuclear",0
+"CAN",2015,"Nuclear",143336104.297014
+"DEU",2015,"Nuclear",132883128.880192
+"FRA",2015,"Nuclear",655452132.881974
+"GBR",2015,"Nuclear",173161194.227876
+"ITA",2015,"Nuclear",0
+"JPN",2015,"Nuclear",801900096.216787
+"KOR",2015,"Nuclear",97610800.2334327
+"MEX",2015,"Nuclear",2067865.88509109
+"TUR",2015,"Nuclear",0
+"AUS",2016,"Nuclear",13803651.0895456
+"BRA",2016,"Nuclear",0
+"CAN",2016,"Nuclear",116493483.728476
+"DEU",2016,"Nuclear",137698667.725086
+"FRA",2016,"Nuclear",611099698.943121
+"GBR",2016,"Nuclear",154528928.077958
+"ITA",2016,"Nuclear",0
+"JPN",2016,"Nuclear",878228096.699532
+"KOR",2016,"Nuclear",82147949.787753
+"MEX",2016,"Nuclear",633693.368492104
+"TUR",2016,"Nuclear",158563.718880595
+"AUS",2017,"Nuclear",7823528.45358575
+"BRA",2017,"Nuclear",0
+"CAN",2017,"Nuclear",115654630.128901
+"DEU",2017,"Nuclear",142401743.966081
+"FRA",2017,"Nuclear",654259880.921652
+"GBR",2017,"Nuclear",174861796.965725
+"ITA",2017,"Nuclear",0
+"JPN",2017,"Nuclear",882291885.887219
+"KOR",2017,"Nuclear",77872013.3414135
+"MEX",2017,"Nuclear",81583.9953668618
+"TUR",2017,"Nuclear",150312.476487191
+"ARG",2018,"Nuclear",404767744.2879
+"AUS",2018,"Nuclear",7151710.95897765
+"BRA",2018,"Nuclear",11336430.4836956
+"CAN",2018,"Nuclear",114520399.212196
+"CHN",2018,"Nuclear",382400984.695278
+"DEU",2018,"Nuclear",158670376.128861
+"FRA",2018,"Nuclear",674431393.269949
+"GBR",2018,"Nuclear",208557526.079586
+"ITA",2018,"Nuclear",0
+"JPN",2018,"Nuclear",892198401.443589
+"KOR",2018,"Nuclear",71492294.0295154
+"MEX",2018,"Nuclear",287740.257459646
+"TUR",2018,"Nuclear",123955.222946481
+"USA",2018,"Nuclear",1257372985.9064
+"ARG",2019,"Nuclear",134437257.705838
+"AUS",2019,"Nuclear",7297552.5698229
+"BRA",2019,"Nuclear",10855340.968432
+"CAN",2019,"Nuclear",100550288.234594
+"CHN",2019,"Nuclear",427407641.153006
+"DEU",2019,"Nuclear",146774656.287865
+"FRA",2019,"Nuclear",720602451.699751
+"GBR",2019,"Nuclear",225921806.494502
+"IND",2019,"Nuclear",423758578.569287
+"ITA",2019,"Nuclear",0
+"JPN",2019,"Nuclear",889265312.436723
+"KOR",2019,"Nuclear",70153608.1708374
+"MEX",2019,"Nuclear",55602.0414344524
+"TUR",2019,"Nuclear",517122.6107092
+"USA",2019,"Nuclear",1395077885.6999
+"ARG",2020,"Nuclear",162465681.359818
+"AUS",2020,"Nuclear",7560224.46466781
+"BRA",2020,"Nuclear",135529853.230695
+"CAN",2020,"Nuclear",113288511.207186
+"CHN",2020,"Nuclear",447258086.52529
+"DEU",2020,"Nuclear",175234572.989399
+"FRA",2020,"Nuclear",736147858.223615
+"GBR",2020,"Nuclear",288633270.56971
+"IND",2020,"Nuclear",370422031.009776
+"ITA",2020,"Nuclear",0
+"JPN",2020,"Nuclear",824944307.211328
+"KOR",2020,"Nuclear",157233547.29927
+"MEX",2020,"Nuclear",170885.232894023
+"TUR",2020,"Nuclear",512908.900954783
+"USA",2020,"Nuclear",1440400813.43524
+"ZAF",2020,"Nuclear",167105357.995976
+"ARG",2021,"Nuclear",175793786.985304
+"AUS",2021,"Nuclear",12451843.1726196
+"BRA",2021,"Nuclear",13479068.0155328
+"CAN",2021,"Nuclear",174589567.05516
+"CHN",2021,"Nuclear",527681658.512118
+"DEU",2021,"Nuclear",170623510.708128
+"FRA",2021,"Nuclear",922611083.490555
+"GBR",2021,"Nuclear",385640762.530806
+"IND",2021,"Nuclear",276828031.798357
+"ITA",2021,"Nuclear",0
+"JPN",2021,"Nuclear",800912122.365548
+"KOR",2021,"Nuclear",94609350.4599691
+"MEX",2021,"Nuclear",0
+"TUR",2021,"Nuclear",18056.5102809262
+"USA",2021,"Nuclear",1976948983.13605
+"ZAF",2021,"Nuclear",210810264.019179
+"ARG",2022,"Nuclear",218441466.349506
+"AUS",2022,"Nuclear",12785777.455015
+"BRA",2022,"Nuclear",376062671.888118
+"CAN",2022,"Nuclear",351436105.710672
+"CHN",2022,"Nuclear",488971250.765842
+"DEU",2022,"Nuclear",68793692.6601492
+"FRA",2022,"Nuclear",795257890.066461
+"GBR",2022,"Nuclear",304613213.524634
+"IND",2022,"Nuclear",478249160.093449
+"ITA",2022,"Nuclear",0
+"JPN",2022,"Nuclear",621438594.339074
+"KOR",2022,"Nuclear",84182561.2709129
+"MEX",2022,"Nuclear",0
+"TUR",2022,"Nuclear",69613.1408095343
+"USA",2022,"Nuclear",1759472244.28938
+"ZAF",2022,"Nuclear",101682820.669269
+"ARG",2023,"Nuclear",188951064.471773
+"AUS",2023,"Nuclear",12422290.4753679
+"BRA",2023,"Nuclear",48509134.582622
+"CAN",2023,"Nuclear",184704276.947912
+"CHN",2023,"Nuclear",468183703.524653
+"DEU",2023,"Nuclear",115191382.908927
+"FRA",2023,"Nuclear",984968355.8515
+"GBR",2023,"Nuclear",264278878.720455
+"IND",2023,"Nuclear",551253633.374894
+"ITA",2023,"Nuclear",0
+"JPN",2023,"Nuclear",692318320.590703
+"KOR",2023,"Nuclear",90059489.9180359
+"MEX",2023,"Nuclear",0
+"TUR",2023,"Nuclear",148719.797461204
+"USA",2023,"Nuclear",2545628663.04961
+"ZAF",2023,"Nuclear",60296152.8960188
+"ARG",2024,"Nuclear",119628632.228966
+"AUS",2024,"Nuclear",0
+"BRA",2024,"Nuclear",25374591.6245916
+"CAN",2024,"Nuclear",304610358.396081
+"CHN",2024,"Nuclear",470072404.3526
+"DEU",2024,"Nuclear",65884334.7602629
+"FRA",2024,"Nuclear",1095638802.51946
+"GBR",2024,"Nuclear",477168103.650509
+"IND",2024,"Nuclear",578185582.48841
+"JPN",2024,"Nuclear",1021521223.12157
+"KOR",2024,"Nuclear",120869440.277487
+"MEX",2024,"Nuclear",0
+"TUR",2024,"Nuclear",345119.977672155
+"USA",2024,"Nuclear",5893945350.136
+"ZAF",2024,"Nuclear",207258407.600929
+"ARG",2025,"Nuclear",143407592.379132
+"AUS",2025,"Nuclear",0
+"CAN",2025,"Nuclear",262019179.57749
+"CHN",2025,"Nuclear",484567446.020687
+"DEU",2025,"Nuclear",64411127.5269638
+"FRA",2025,"Nuclear",1208377104.59486
+"GBR",2025,"Nuclear",178633180.144807
+"IND",2025,"Nuclear",635739492.310536
+"JPN",2025,"Nuclear",1094239109.24487
+"KOR",2025,"Nuclear",129420322.913948
+"MEX",2025,"Nuclear",0
+"TUR",2025,"Nuclear",123810.741185619
+"USA",2025,"Nuclear",5576084871.54345
+"ZAF",2025,"Nuclear",176847594.784214
+"ARG",2026,"Nuclear",203229927.615198
+"AUS",2026,"Nuclear",0
+"CAN",2026,"Nuclear",311201981.458125
+"GBR",2026,"Nuclear",0
+"IND",2026,"Nuclear",485612400.293743
+"TUR",2026,"Nuclear",577559.286174737
+"ZAF",2026,"Nuclear",215878198.548787
+"SAU",2014,"Oil",0
+"AUS",2015,"Oil",24415741.3776595
+"BRA",2015,"Oil",0
+"CAN",2015,"Oil",100365398.301685
+"DEU",2015,"Oil",0
+"FRA",2015,"Oil",111816546.25784
+"GBR",2015,"Oil",12056683.2830216
+"ITA",2015,"Oil",106564837.392416
+"JPN",2015,"Oil",175314885.303644
+"KOR",2015,"Oil",24441709.6257855
+"MEX",2015,"Oil",97974553.7168142
+"TUR",2015,"Oil",2781007.24171288
+"AUS",2016,"Oil",10203794.3747643
+"BRA",2016,"Oil",0
+"CAN",2016,"Oil",97381286.8695762
+"DEU",2016,"Oil",0
+"FRA",2016,"Oil",73861497.8896735
+"GBR",2016,"Oil",17813535.9296348
+"ITA",2016,"Oil",0
+"JPN",2016,"Oil",168804556.028988
+"KOR",2016,"Oil",32771173.9863408
+"MEX",2016,"Oil",106738739.514408
+"TUR",2016,"Oil",1406753.30976933
+"AUS",2017,"Oil",26503603.1390222
+"BRA",2017,"Oil",0
+"CAN",2017,"Oil",129108776.549011
+"DEU",2017,"Oil",0
+"FRA",2017,"Oil",52290330.0569109
+"GBR",2017,"Oil",19914159.0985192
+"ITA",2017,"Oil",0
+"JPN",2017,"Oil",27323632.5338493
+"KOR",2017,"Oil",28555986.1541099
+"MEX",2017,"Oil",130091664.248756
+"TUR",2017,"Oil",700260.516418906
+"AUS",2018,"Oil",25688802.2965835
+"BRA",2018,"Oil",8683282068.64569
+"CAN",2018,"Oil",1912262527.05826
+"DEU",2018,"Oil",0
+"FRA",2018,"Oil",36757479.4843102
+"GBR",2018,"Oil",0
+"IDN",2018,"Oil",18298417.4863677
+"ITA",2018,"Oil",0
+"JPN",2018,"Oil",18891473.4320619
+"KOR",2018,"Oil",25931033.3329357
+"MEX",2018,"Oil",76707653.4937532
+"TUR",2018,"Oil",31433425.2167755
+"USA",2018,"Oil",846887170.502343
+"ZAF",2018,"Oil",261267117.345414
+"AUS",2019,"Oil",26698033.7326157
+"BRA",2019,"Oil",7898201574.07987
+"CAN",2019,"Oil",142303703.139797
+"DEU",2019,"Oil",0
+"FRA",2019,"Oil",16425436.0325397
+"GBR",2019,"Oil",9618901.83061251
+"IDN",2019,"Oil",35336007.9939707
+"IND",2019,"Oil",109861311.044973
+"ITA",2019,"Oil",0
+"JPN",2019,"Oil",27310980.2271419
+"KOR",2019,"Oil",23718413.3449832
+"MEX",2019,"Oil",8446105967.69235
+"TUR",2019,"Oil",175313508.465119
+"USA",2019,"Oil",687840880.604621
+"ZAF",2019,"Oil",457748045.269302
+"AUS",2020,"Oil",19558496.8239877
+"BRA",2020,"Oil",11482903197.2873
+"CAN",2020,"Oil",1763387299.05097
+"DEU",2020,"Oil",0
+"EU",2020,"Oil",9626670.87324372
+"FRA",2020,"Oil",22898094.7598292
+"GBR",2020,"Oil",14066268.8049801
+"IDN",2020,"Oil",61746801.0420756
+"IND",2020,"Oil",18207104.8546824
+"ITA",2020,"Oil",0
+"JPN",2020,"Oil",7901676.992841
+"KOR",2020,"Oil",46013864.1564704
+"MEX",2020,"Oil",6513571074.78835
+"SAU",2020,"Oil",523884041.699038
+"TUR",2020,"Oil",119311975.549924
+"USA",2020,"Oil",315998814.444567
+"ZAF",2020,"Oil",597964356.551313
+"AUS",2021,"Oil",265897793.68377
+"BRA",2021,"Oil",5817970322.30636
+"CAN",2021,"Oil",313350141.549814
+"DEU",2021,"Oil",0
+"FRA",2021,"Oil",20006355.2970331
+"GBR",2021,"Oil",8267115.7010381
+"IDN",2021,"Oil",30757218.9935548
+"IND",2021,"Oil",365346620.179271
+"ITA",2021,"Oil",0
+"JPN",2021,"Oil",7595448.48965572
+"KOR",2021,"Oil",8003298.89227669
+"MEX",2021,"Oil",23519486568.0965
+"TUR",2021,"Oil",165946843.954643
+"USA",2021,"Oil",1433428376.0131
+"ZAF",2021,"Oil",533801704.248565
+"AUS",2022,"Oil",242809182.273853
+"BRA",2022,"Oil",488350443.921323
+"CAN",2022,"Oil",1635358299.04882
+"CHN",2022,"Oil",0
+"DEU",2022,"Oil",2708876.7868232
+"FRA",2022,"Oil",16072078.4945384
+"GBR",2022,"Oil",6420669.73677732
+"IDN",2022,"Oil",40105882.130956
+"IND",2022,"Oil",45343568.0820752
+"ITA",2022,"Oil",0
+"JPN",2022,"Oil",5987804.00676704
+"KOR",2022,"Oil",2762401.51642269
+"MEX",2022,"Oil",16433868498.9525
+"TUR",2022,"Oil",154665618.099072
+"USA",2022,"Oil",1089289551.07299
+"ZAF",2022,"Oil",471333554.231622
+"AUS",2023,"Oil",1962068.47105557
+"BRA",2023,"Oil",6658630914.12172
+"CAN",2023,"Oil",94136720.7657412
+"DEU",2023,"Oil",3038873.92060848
+"FRA",2023,"Oil",15564742.1366681
+"GBR",2023,"Oil",1844294.36390989
+"IDN",2023,"Oil",44161541.3085937
+"IND",2023,"Oil",15169984.5038941
+"ITA",2023,"Oil",0
+"JPN",2023,"Oil",302166704.111747
+"KOR",2023,"Oil",2168730.99269884
+"MEX",2023,"Oil",20167954535.2885
+"TUR",2023,"Oil",600741379.772248
+"USA",2023,"Oil",829722514.716053
+"ZAF",2023,"Oil",358362888.627662
+"AUS",2024,"Oil",46220364.0133569
+"BRA",2024,"Oil",1114867238.138
+"CAN",2024,"Oil",3196502387.58784
+"DEU",2024,"Oil",2304479.46152507
+"FRA",2024,"Oil",10831033.448469
+"GBR",2024,"Oil",1271710.24578713
+"IDN",2024,"Oil",19719828.2900214
+"IND",2024,"Oil",23063332.7197137
+"JPN",2024,"Oil",272159867.842021
+"KOR",2024,"Oil",321246.707129572
+"MEX",2024,"Oil",18652617146.1035
+"TUR",2024,"Oil",566452972.907349
+"USA",2024,"Oil",4342675642.7505
+"ZAF",2024,"Oil",406417374.799559
+"AUS",2025,"Oil",1198834.33482734
+"BRA",2025,"Oil",202057707.421867
+"CAN",2025,"Oil",81685939.7492235
+"DEU",2025,"Oil",1173002.19147726
+"FRA",2025,"Oil",11272898.5874753
+"GBR",2025,"Oil",349316.159316308
+"IDN",2025,"Oil",20007650.4481392
+"IND",2025,"Oil",18962153.261155
+"JPN",2025,"Oil",0
+"KOR",2025,"Oil",0
+"MEX",2025,"Oil",23218798551.2809
+"SAU",2025,"Oil",15583258.3374066
+"TUR",2025,"Oil",647562829.196352
+"USA",2025,"Oil",1402119643.07917
+"AUS",2026,"Oil",21181954.4243992
+"BRA",2026,"Oil",207508156.875548
+"CAN",2026,"Oil",87311779.6770342
+"IND",2026,"Oil",129983802.541007
+"MEX",2026,"Oil",13238365599.5409
+"TUR",2026,"Oil",749156640.387156
+"AUS",2015,"RD&D (other / unallocated)",76069212.7666259
+"BRA",2015,"RD&D (other / unallocated)",886576929.06273
+"CAN",2015,"RD&D (other / unallocated)",326381368.059994
+"DEU",2015,"RD&D (other / unallocated)",727193964.995845
+"FRA",2015,"RD&D (other / unallocated)",644707959.513736
+"GBR",2015,"RD&D (other / unallocated)",335520406.919311
+"ITA",2015,"RD&D (other / unallocated)",342599419.554879
+"JPN",2015,"RD&D (other / unallocated)",1093849183.93909
+"KOR",2015,"RD&D (other / unallocated)",382321365.283873
+"MEX",2015,"RD&D (other / unallocated)",-94391204.1823796
+"TUR",2015,"RD&D (other / unallocated)",42532399.9591573
+"AUS",2016,"RD&D (other / unallocated)",64341288.0647047
+"BRA",2016,"RD&D (other / unallocated)",837816739.477763
+"CAN",2016,"RD&D (other / unallocated)",155141566.946533
+"DEU",2016,"RD&D (other / unallocated)",741677086.493042
+"FRA",2016,"RD&D (other / unallocated)",723787679.001677
+"GBR",2016,"RD&D (other / unallocated)",313627383.583574
+"ITA",2016,"RD&D (other / unallocated)",530305535.182822
+"JPN",2016,"RD&D (other / unallocated)",1269330500.45778
+"KOR",2016,"RD&D (other / unallocated)",404252569.765844
+"MEX",2016,"RD&D (other / unallocated)",-69654913.6395861
+"TUR",2016,"RD&D (other / unallocated)",50116603.9264356
+"AUS",2017,"RD&D (other / unallocated)",48373480.046128
+"BRA",2017,"RD&D (other / unallocated)",1078151965.19217
+"CAN",2017,"RD&D (other / unallocated)",179549092.316492
+"DEU",2017,"RD&D (other / unallocated)",797515023.811528
+"FRA",2017,"RD&D (other / unallocated)",702399460.81921
+"GBR",2017,"RD&D (other / unallocated)",421444312.562247
+"ITA",2017,"RD&D (other / unallocated)",547734190.878776
+"JPN",2017,"RD&D (other / unallocated)",1383914850.51056
+"KOR",2017,"RD&D (other / unallocated)",431957979.124226
+"MEX",2017,"RD&D (other / unallocated)",-90180063.6931415
+"TUR",2017,"RD&D (other / unallocated)",46678800.1735694
+"AUS",2018,"RD&D (other / unallocated)",79625211.6760553
+"BRA",2018,"RD&D (other / unallocated)",-48142517.5396904
+"CAN",2018,"RD&D (other / unallocated)",417979762.630092
+"DEU",2018,"RD&D (other / unallocated)",849154593.357217
+"FRA",2018,"RD&D (other / unallocated)",824159154.322597
+"GBR",2018,"RD&D (other / unallocated)",571637419.197373
+"ITA",2018,"RD&D (other / unallocated)",595888873.751269
+"JPN",2018,"RD&D (other / unallocated)",1822234763.98634
+"KOR",2018,"RD&D (other / unallocated)",438660226.335509
+"MEX",2018,"RD&D (other / unallocated)",4527871.94466627
+"TUR",2018,"RD&D (other / unallocated)",34429482.5871401
+"AUS",2019,"RD&D (other / unallocated)",119921944.410989
+"BRA",2019,"RD&D (other / unallocated)",-24076001.6936222
+"CAN",2019,"RD&D (other / unallocated)",347602144.114105
+"DEU",2019,"RD&D (other / unallocated)",813932659.322936
+"FRA",2019,"RD&D (other / unallocated)",766364113.42365
+"GBR",2019,"RD&D (other / unallocated)",692072746.11364
+"ITA",2019,"RD&D (other / unallocated)",629226941.84571
+"JPN",2019,"RD&D (other / unallocated)",1881886435.7415
+"KOR",2019,"RD&D (other / unallocated)",388042806.187098
+"MEX",2019,"RD&D (other / unallocated)",-23671149.7846196
+"TUR",2019,"RD&D (other / unallocated)",21504135.1904382
+"AUS",2020,"RD&D (other / unallocated)",106810145.231711
+"BRA",2020,"RD&D (other / unallocated)",-116620777.178879
+"CAN",2020,"RD&D (other / unallocated)",396753663.598877
+"DEU",2020,"RD&D (other / unallocated)",892303785.128007
+"FRA",2020,"RD&D (other / unallocated)",847372105.934598
+"GBR",2020,"RD&D (other / unallocated)",687928849.781582
+"ITA",2020,"RD&D (other / unallocated)",607369538.038257
+"JPN",2020,"RD&D (other / unallocated)",1928289169.82991
+"KOR",2020,"RD&D (other / unallocated)",378008188.150093
+"MEX",2020,"RD&D (other / unallocated)",-2179074.72798742
+"TUR",2020,"RD&D (other / unallocated)",21826607.9191519
+"AUS",2021,"RD&D (other / unallocated)",165675759.133326
+"BRA",2021,"RD&D (other / unallocated)",-197198550.421031
+"CAN",2021,"RD&D (other / unallocated)",528816358.860832
+"DEU",2021,"RD&D (other / unallocated)",1553599176.95564
+"FRA",2021,"RD&D (other / unallocated)",910861073.033109
+"GBR",2021,"RD&D (other / unallocated)",742053693.527235
+"ITA",2021,"RD&D (other / unallocated)",707906606.754465
+"JPN",2021,"RD&D (other / unallocated)",1739917837.8078
+"KOR",2021,"RD&D (other / unallocated)",391735586.893797
+"MEX",2021,"RD&D (other / unallocated)",-10852348.9206767
+"TUR",2021,"RD&D (other / unallocated)",17789206.0616472
+"AUS",2022,"RD&D (other / unallocated)",295542147.327799
+"BRA",2022,"RD&D (other / unallocated)",-176820356.581927
+"CAN",2022,"RD&D (other / unallocated)",631969226.346481
+"DEU",2022,"RD&D (other / unallocated)",1582936500.9676
+"FRA",2022,"RD&D (other / unallocated)",902305476.195545
+"GBR",2022,"RD&D (other / unallocated)",777864623.562283
+"ITA",2022,"RD&D (other / unallocated)",537486985.105783
+"JPN",2022,"RD&D (other / unallocated)",1403699492.49033
+"KOR",2022,"RD&D (other / unallocated)",382972033.997533
+"MEX",2022,"RD&D (other / unallocated)",2618565.44552236
+"TUR",2022,"RD&D (other / unallocated)",12189301.5126526
+"AUS",2023,"RD&D (other / unallocated)",196972765.842042
+"BRA",2023,"RD&D (other / unallocated)",-275125886.296296
+"CAN",2023,"RD&D (other / unallocated)",676362555.803981
+"DEU",2023,"RD&D (other / unallocated)",1949692781.55965
+"FRA",2023,"RD&D (other / unallocated)",922911584.568468
+"GBR",2023,"RD&D (other / unallocated)",1254225427.44426
+"ITA",2023,"RD&D (other / unallocated)",595680698.301984
+"JPN",2023,"RD&D (other / unallocated)",821214854.302982
+"KOR",2023,"RD&D (other / unallocated)",370276408.130461
+"MEX",2023,"RD&D (other / unallocated)",1107914.891252
+"TUR",2023,"RD&D (other / unallocated)",18380088.2774352
+"AUS",2024,"RD&D (other / unallocated)",82538325.1265919
+"BRA",2024,"RD&D (other / unallocated)",-553593244.815892
+"CAN",2024,"RD&D (other / unallocated)",436029885.897336
+"DEU",2024,"RD&D (other / unallocated)",1624325460.69566
+"FRA",2024,"RD&D (other / unallocated)",851352433.463414
+"GBR",2024,"RD&D (other / unallocated)",1691333738.33047
+"JPN",2024,"RD&D (other / unallocated)",1004837318.1803
+"KOR",2024,"RD&D (other / unallocated)",297305026.168771
+"MEX",2024,"RD&D (other / unallocated)",-28213392.1840688
+"TUR",2024,"RD&D (other / unallocated)",17603957.4804882
+"AUS",2025,"RD&D (other / unallocated)",87837010.5545651
+"CAN",2025,"RD&D (other / unallocated)",644642971.033646
+"DEU",2025,"RD&D (other / unallocated)",1681364393.42501
+"FRA",2025,"RD&D (other / unallocated)",1011528822.39025
+"GBR",2025,"RD&D (other / unallocated)",1692084732.76618
+"JPN",2025,"RD&D (other / unallocated)",1238563501.97523
+"KOR",2025,"RD&D (other / unallocated)",245524293.135346
+"MEX",2025,"RD&D (other / unallocated)",26457088.8010003
+"TUR",2025,"RD&D (other / unallocated)",29102224.440514
+"AUS",2026,"RD&D (other / unallocated)",48761142.820683
+"CAN",2026,"RD&D (other / unallocated)",650072370.950804
+"TUR",2026,"RD&D (other / unallocated)",29800842.255472
+"USA",2022,"Semiconductors",43549.3853467185
+"USA",2023,"Semiconductors",185527410.569061
+"USA",2024,"Semiconductors",1209716381.47
+"USA",2025,"Semiconductors",30186801129.8662
+"AUS",2015,"Solar",76634882.6680336
+"BRA",2015,"Solar",0
+"CAN",2015,"Solar",10492730.3078745
+"DEU",2015,"Solar",105588276.554975
+"FRA",2015,"Solar",108892161.544081
+"GBR",2015,"Solar",9591901.07793104
+"ITA",2015,"Solar",0
+"JPN",2015,"Solar",70383482.5021127
+"KOR",2015,"Solar",0
+"MEX",2015,"Solar",5692338.64652247
+"TUR",2015,"Solar",0
+"AUS",2016,"Solar",26547023.0426531
+"BRA",2016,"Solar",0
+"CAN",2016,"Solar",12935965.3202015
+"DEU",2016,"Solar",103497410.52236
+"FRA",2016,"Solar",102946543.01954
+"GBR",2016,"Solar",30426721.6783299
+"ITA",2016,"Solar",0
+"JPN",2016,"Solar",77226459.3693745
+"KOR",2016,"Solar",0
+"MEX",2016,"Solar",9301757.51277167
+"TUR",2016,"Solar",1988853.04024974
+"AUS",2017,"Solar",38263245.5892715
+"BRA",2017,"Solar",0
+"CAN",2017,"Solar",33638579.7348985
+"DEU",2017,"Solar",136587235.336243
+"FRA",2017,"Solar",88336598.1881927
+"GBR",2017,"Solar",24397783.6962322
+"ITA",2017,"Solar",0
+"JPN",2017,"Solar",63727321.4583424
+"KOR",2017,"Solar",0
+"MEX",2017,"Solar",4639831.50748685
+"TUR",2017,"Solar",3185588.29367384
+"ARG",2018,"Solar",42411413.9056162
+"AUS",2018,"Solar",33015411.8477799
+"BRA",2018,"Solar",45796327.3472577
+"CAN",2018,"Solar",24742320.8651305
+"CHN",2018,"Solar",357301169.228519
+"DEU",2018,"Solar",139296108.369784
+"EU",2018,"Solar",402589137.484622
+"FRA",2018,"Solar",3399969921.82828
+"GBR",2018,"Solar",1271978044.73524
+"ITA",2018,"Solar",0
+"JPN",2018,"Solar",66122796.6223342
+"KOR",2018,"Solar",0
+"MEX",2018,"Solar",90679023.892596
+"TUR",2018,"Solar",7412771.05020403
+"USA",2018,"Solar",810293018.878368
+"ARG",2019,"Solar",122438908.292926
+"AUS",2019,"Solar",16199232.8474809
+"BRA",2019,"Solar",0
+"CAN",2019,"Solar",15367666.8933295
+"CHN",2019,"Solar",36200149.8954676
+"DEU",2019,"Solar",156461758.235658
+"EU",2019,"Solar",485840017.920247
+"FRA",2019,"Solar",3551058115.50862
+"GBR",2019,"Solar",1269804352.58467
+"IDN",2019,"Solar",83157138.993413
+"IND",2019,"Solar",405810294.0926
+"ITA",2019,"Solar",0
+"JPN",2019,"Solar",45181262.629733
+"KOR",2019,"Solar",254041919.596177
+"MEX",2019,"Solar",121997729.862224
+"TUR",2019,"Solar",13976373.0350917
+"USA",2019,"Solar",1082909276.50473
+"ARG",2020,"Solar",78910595.9366756
+"AUS",2020,"Solar",13610777.8270185
+"BRA",2020,"Solar",6206093.94938175
+"CAN",2020,"Solar",17654578.1079977
+"CHN",2020,"Solar",149508553.3117
+"DEU",2020,"Solar",148594752.621517
+"EU",2020,"Solar",422037310.71429
+"FRA",2020,"Solar",3800805098.20123
+"GBR",2020,"Solar",1380288017.36056
+"IDN",2020,"Solar",56625902.1741292
+"IND",2020,"Solar",302794774.544534
+"ITA",2020,"Solar",0
+"JPN",2020,"Solar",43892570.7219305
+"KOR",2020,"Solar",242796413.799741
+"MEX",2020,"Solar",145704069.488955
+"TUR",2020,"Solar",1857611.72660064
+"USA",2020,"Solar",1359947854.14357
+"ARG",2021,"Solar",76206047.9775008
+"AUS",2021,"Solar",36619644.4965738
+"BRA",2021,"Solar",8643954.11136659
+"CAN",2021,"Solar",84548999.3905793
+"CHN",2021,"Solar",58976185.3631191
+"DEU",2021,"Solar",5863682837.89437
+"EU",2021,"Solar",949449499.366938
+"FRA",2021,"Solar",3089384040.5116
+"GBR",2021,"Solar",1518391351.73905
+"IND",2021,"Solar",180440522.620744
+"ITA",2021,"Solar",0
+"JPN",2021,"Solar",226559684.505026
+"KOR",2021,"Solar",617080870.035805
+"MEX",2021,"Solar",127604473.837287
+"TUR",2021,"Solar",9169394.43484128
+"USA",2021,"Solar",9124459074.97478
+"ARG",2022,"Solar",44593228.382274
+"AUS",2022,"Solar",37494958.6953128
+"BRA",2022,"Solar",50120538.246105
+"CAN",2022,"Solar",104850094.329982
+"CHN",2022,"Solar",16726216959.052
+"DEU",2022,"Solar",117892600.046494
+"EU",2022,"Solar",1749487005.20328
+"FRA",2022,"Solar",1308662036.21333
+"GBR",2022,"Solar",1342071662.13523
+"IND",2022,"Solar",348401123.279311
+"ITA",2022,"Solar",53341039.6201102
+"JPN",2022,"Solar",339092787.252749
+"KOR",2022,"Solar",467287840.518062
+"MEX",2022,"Solar",134827353.311412
+"TUR",2022,"Solar",4471119.04075306
+"USA",2022,"Solar",8662045816.92323
+"ARG",2023,"Solar",41518628.9893047
+"AUS",2023,"Solar",59508723.8906578
+"BRA",2023,"Solar",18075321.2031773
+"CAN",2023,"Solar",96644652.1156003
+"CHN",2023,"Solar",315644949.455484
+"DEU",2023,"Solar",128533490.502922
+"EU",2023,"Solar",2582361265.03155
+"FRA",2023,"Solar",-79919089.3736662
+"GBR",2023,"Solar",1480371161.16189
+"IDN",2023,"Solar",68850395.7787003
+"IND",2023,"Solar",442348970.547596
+"ITA",2023,"Solar",0
+"JPN",2023,"Solar",331187716.299238
+"KOR",2023,"Solar",340702273.501626
+"MEX",2023,"Solar",159464393.521461
+"TUR",2023,"Solar",21587512.7382591
+"USA",2023,"Solar",25158005057.1211
+"ARG",2024,"Solar",29734965.8488123
+"AUS",2024,"Solar",88747569.0119838
+"BRA",2024,"Solar",163808333.471934
+"CAN",2024,"Solar",42960082.6560085
+"CHN",2024,"Solar",323066762.094029
+"DEU",2024,"Solar",8197555874.14506
+"EU",2024,"Solar",1823300471.5634
+"FRA",2024,"Solar",2755405210.50513
+"GBR",2024,"Solar",35932065.7536371
+"IND",2024,"Solar",562495965.650051
+"ITA",2024,"Solar",0
+"JPN",2024,"Solar",1383969398.62027
+"KOR",2024,"Solar",157019962.989152
+"MEX",2024,"Solar",210475139.5702
+"TUR",2024,"Solar",33039465.0312303
+"USA",2024,"Solar",38872464807.7005
+"ZAF",2024,"Solar",381791803.475397
+"ARG",2025,"Solar",37676876.3345848
+"AUS",2025,"Solar",181245927.440195
+"BRA",2025,"Solar",101811134.652487
+"CAN",2025,"Solar",108308147.467963
+"DEU",2025,"Solar",7537155789.87249
+"EU",2025,"Solar",2598899373.13179
+"FRA",2025,"Solar",4606545683.60905
+"GBR",2025,"Solar",507789442.073382
+"IDN",2025,"Solar",22331080.8389093
+"IND",2025,"Solar",1359008737.57897
+"ITA",2025,"Solar",5068397100.8176
+"JPN",2025,"Solar",207167770.554023
+"KOR",2025,"Solar",150157742.649651
+"MEX",2025,"Solar",349917146.403616
+"TUR",2025,"Solar",7776935.89747483
+"USA",2025,"Solar",26528896425.8742
+"ARG",2026,"Solar",12700070.2998193
+"AUS",2026,"Solar",32010036.8139904
+"BRA",2026,"Solar",0
+"CAN",2026,"Solar",13585250.6130602
+"EU",2026,"Solar",42880743.9703798
+"GBR",2026,"Solar",0
+"IDN",2026,"Solar",1669223.62993442
+"IND",2026,"Solar",2546532162.07936
+"ITA",2026,"Solar",11985162.6105524
+"JPN",2026,"Solar",196709715.519804
+"MEX",2026,"Solar",395412647.493839
+"TUR",2026,"Solar",896112.339524398
+"JPN",2027,"Solar",106437551.501709
+"JPN",2028,"Solar",106437551.501709
+"JPN",2029,"Solar",106437551.501709
+"JPN",2030,"Solar",106437551.501709
+"BRA",2018,"Transport (non-EV)",1701932197.2411
+"USA",2018,"Transport (non-EV)",34762834.5356276
+"ZAF",2018,"Transport (non-EV)",2483462708.14878
+"BRA",2019,"Transport (non-EV)",2241324186.45557
+"USA",2019,"Transport (non-EV)",34389101.4329497
+"ZAF",2019,"Transport (non-EV)",2446908384.30819
+"BRA",2020,"Transport (non-EV)",1219283917.25743
+"USA",2020,"Transport (non-EV)",37366860.0344949
+"ZAF",2020,"Transport (non-EV)",2326311202.10969
+"BRA",2021,"Transport (non-EV)",1281401049.86501
+"USA",2021,"Transport (non-EV)",37878741.1946261
+"ZAF",2021,"Transport (non-EV)",1971753572.99939
+"BRA",2022,"Transport (non-EV)",1208095333.78193
+"USA",2022,"Transport (non-EV)",57688474.7986343
+"ZAF",2022,"Transport (non-EV)",2191794049.31582
+"BRA",2023,"Transport (non-EV)",1235438252.57606
+"SAU",2023,"Transport (non-EV)",0
+"USA",2023,"Transport (non-EV)",147515831.167721
+"ZAF",2023,"Transport (non-EV)",2353367107.27859
+"BRA",2024,"Transport (non-EV)",961806347.202629
+"CHN",2024,"Transport (non-EV)",3515988715.48286
+"USA",2024,"Transport (non-EV)",180369406.111182
+"ZAF",2024,"Transport (non-EV)",2247008388.51134
+"BRA",2025,"Transport (non-EV)",920389029.241854
+"CHN",2025,"Transport (non-EV)",7478147252.06393
+"EU",2025,"Transport (non-EV)",106122031.960914
+"USA",2025,"Transport (non-EV)",2165362214.22283
+"BRA",2026,"Transport (non-EV)",516296358.431209
+"AUS",2015,"Wind",394689.969628444
+"BRA",2015,"Wind",0
+"CAN",2015,"Wind",5945839.32562334
+"DEU",2015,"Wind",84993346.5905707
+"FRA",2015,"Wind",18560689.2892095
+"GBR",2015,"Wind",17903618.5129351
+"ITA",2015,"Wind",3006292.87727682
+"JPN",2015,"Wind",256458177.365834
+"KOR",2015,"Wind",40597058.9409001
+"MEX",2015,"Wind",4653328.40293214
+"TUR",2015,"Wind",1246393.2130105
+"AUS",2016,"Wind",466240.360089805
+"BRA",2016,"Wind",0
+"CAN",2016,"Wind",5207912.31109419
+"DEU",2016,"Wind",81027610.1601622
+"FRA",2016,"Wind",19185909.9364106
+"GBR",2016,"Wind",62545068.0202743
+"ITA",2016,"Wind",3272647.83817119
+"JPN",2016,"Wind",269017431.609712
+"KOR",2016,"Wind",34174630.3769963
+"MEX",2016,"Wind",2982366.57447373
+"TUR",2016,"Wind",119284.481079826
+"AUS",2017,"Wind",567205.109750713
+"BRA",2017,"Wind",0
+"CAN",2017,"Wind",4796102.07434195
+"DEU",2017,"Wind",122264205.819461
+"FRA",2017,"Wind",13945001.6615076
+"GBR",2017,"Wind",50171639.9909271
+"ITA",2017,"Wind",3379538.5237239
+"JPN",2017,"Wind",204243501.110125
+"KOR",2017,"Wind",29725524.1553768
+"MEX",2017,"Wind",2459531.3061977
+"TUR",2017,"Wind",406407.589303472
+"ARG",2018,"Wind",34670834.4985854
+"AUS",2018,"Wind",4360823.79459077
+"BRA",2018,"Wind",773684565.52799
+"CAN",2018,"Wind",6352476.04648373
+"CHN",2018,"Wind",601000779.813984
+"DEU",2018,"Wind",1411162887.73978
+"EU",2018,"Wind",92319463.5764477
+"FRA",2018,"Wind",1622532420.06188
+"GBR",2018,"Wind",20603049.741499
+"ITA",2018,"Wind",2453623668.67674
+"JPN",2018,"Wind",281456686.719278
+"KOR",2018,"Wind",37225128.2185769
+"MEX",2018,"Wind",73434214.2871688
+"TUR",2018,"Wind",5399559.42706815
+"USA",2018,"Wind",183134514.423913
+"ZAF",2018,"Wind",0
+"ARG",2019,"Wind",9582634.91884767
+"AUS",2019,"Wind",7076927.88098582
+"BRA",2019,"Wind",617580265.493706
+"CAN",2019,"Wind",6899737.20922161
+"CHN",2019,"Wind",534842397.907308
+"DEU",2019,"Wind",1238525312.57428
+"EU",2019,"Wind",70968386.170836
+"FRA",2019,"Wind",2042309210.43228
+"GBR",2019,"Wind",33236080.1669285
+"IND",2019,"Wind",152703477.09881
+"ITA",2019,"Wind",2439437585.87912
+"JPN",2019,"Wind",187594473.118361
+"KOR",2019,"Wind",133081874.419651
+"MEX",2019,"Wind",94369410.7446883
+"TUR",2019,"Wind",3016213.09236767
+"USA",2019,"Wind",164390050.318609
+"ARG",2020,"Wind",133960937.281344
+"AUS",2020,"Wind",523723.253627795
+"BRA",2020,"Wind",519062582.047683
+"CAN",2020,"Wind",5703507.44053122
+"CHN",2020,"Wind",720190319.451892
+"DEU",2020,"Wind",2600687053.2944
+"EU",2020,"Wind",113027679.462008
+"FRA",2020,"Wind",2523831136.05995
+"GBR",2020,"Wind",42753790.4705322
+"IND",2020,"Wind",155670746.507535
+"ITA",2020,"Wind",2330797404.47479
+"JPN",2020,"Wind",234451664.539259
+"KOR",2020,"Wind",154748401.551198
+"MEX",2020,"Wind",120633957.990507
+"TUR",2020,"Wind",607029.17004364
+"USA",2020,"Wind",256129646.569381
+"ARG",2021,"Wind",129988774.686219
+"AUS",2021,"Wind",11065315.2926828
+"BRA",2021,"Wind",1421740563.91236
+"CAN",2021,"Wind",106986588.521192
+"CHN",2021,"Wind",907405518.657113
+"DEU",2021,"Wind",6194790708.00291
+"EU",2021,"Wind",370743237.967771
+"FRA",2021,"Wind",324702052.059898
+"GBR",2021,"Wind",68121620.7439779
+"IND",2021,"Wind",159585625.648843
+"ITA",2021,"Wind",5428412567.45651
+"JPN",2021,"Wind",428744463.149043
+"KOR",2021,"Wind",144471350.284402
+"MEX",2021,"Wind",126828531.795808
+"TUR",2021,"Wind",762436.494036754
+"USA",2021,"Wind",4106254991.458
+"ARG",2022,"Wind",49908693.4272135
+"AUS",2022,"Wind",26868597.6223036
+"BRA",2022,"Wind",991071234.602413
+"CAN",2022,"Wind",68105695.6351756
+"CHN",2022,"Wind",17617595172.1705
+"DEU",2022,"Wind",444020907.901753
+"EU",2022,"Wind",952099281.258756
+"FRA",2022,"Wind",-2440399356.89984
+"GBR",2022,"Wind",87444441.9919442
+"IND",2022,"Wind",146920159.328059
+"ITA",2022,"Wind",0
+"JPN",2022,"Wind",295847221.386097
+"KOR",2022,"Wind",101019398.513509
+"MEX",2022,"Wind",134827353.311412
+"TUR",2022,"Wind",2742972.85720826
+"USA",2022,"Wind",3190684956.28306
+"ARG",2023,"Wind",48326922.9207809
+"AUS",2023,"Wind",19965729.4987297
+"BRA",2023,"Wind",875387792.970488
+"CAN",2023,"Wind",165692080.499684
+"CHN",2023,"Wind",1269232906.51949
+"DEU",2023,"Wind",115683004.608536
+"EU",2023,"Wind",1151971251.1834
+"FRA",2023,"Wind",-3709318024.22976
+"GBR",2023,"Wind",107206116.274317
+"IND",2023,"Wind",155915985.779619
+"ITA",2023,"Wind",0
+"JPN",2023,"Wind",231204677.610908
+"KOR",2023,"Wind",91235223.6078748
+"MEX",2023,"Wind",159342628.890279
+"TUR",2023,"Wind",4363547.06594934
+"USA",2023,"Wind",6235632894.6495
+"ARG",2024,"Wind",47306219.401067
+"AUS",2024,"Wind",4367204.5310216
+"BRA",2024,"Wind",872934846.477704
+"CAN",2024,"Wind",150383186.387615
+"CHN",2024,"Wind",1362229039.5653
+"DEU",2024,"Wind",8134300038.18544
+"EU",2024,"Wind",2013500014.6834
+"FRA",2024,"Wind",269529941.085514
+"GBR",2024,"Wind",79963095.2938954
+"IND",2024,"Wind",109531106.929997
+"ITA",2024,"Wind",3901832660
+"JPN",2024,"Wind",256650903.831782
+"KOR",2024,"Wind",49800574.0047898
+"MEX",2024,"Wind",209065780.992232
+"TUR",2024,"Wind",628956.525186994
+"USA",2024,"Wind",7538339107.1925
+"ZAF",2024,"Wind",109083372.421542
+"ARG",2025,"Wind",59640035.8572176
+"AUS",2025,"Wind",11195611.5431778
+"BRA",2025,"Wind",923325206.449572
+"CAN",2025,"Wind",138743734.581141
+"CHN",2025,"Wind",1185643750.90168
+"DEU",2025,"Wind",7475195546.52392
+"EU",2025,"Wind",3105311290.06695
+"FRA",2025,"Wind",2258185711.24912
+"GBR",2025,"Wind",232260352.125753
+"IND",2025,"Wind",79375743.6153493
+"ITA",2025,"Wind",2224094375.09663
+"JPN",2025,"Wind",304536723.724443
+"KOR",2025,"Wind",35743601.3887162
+"MEX",2025,"Wind",342729122.200697
+"SAU",2025,"Wind",0
+"TUR",2025,"Wind",7479228.86134137
+"USA",2025,"Wind",9476377603.13968
+"AUS",2026,"Wind",2604163.80633222
+"BRA",2026,"Wind",935770204.249799
+"CAN",2026,"Wind",39081828.7178898
+"DEU",2026,"Wind",0
+"EU",2026,"Wind",21771993.0261193
+"GBR",2026,"Wind",107172654.448597
+"IND",2026,"Wind",55359370.7585207
+"JPN",2026,"Wind",275164588.755605
+"KOR",2026,"Wind",7636773.80202971
+"MEX",2026,"Wind",395412647.493839
+"TUR",2026,"Wind",1743595.94088377
+"JPN",2027,"Wind",168432935.391653
+"JPN",2028,"Wind",168432935.391653
+"JPN",2029,"Wind",168432935.391653
+"JPN",2030,"Wind",168432935.391653

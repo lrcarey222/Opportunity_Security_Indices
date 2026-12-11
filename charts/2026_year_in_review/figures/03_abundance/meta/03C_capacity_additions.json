@@ -1,0 +1,47 @@
+{
+  "id": "03C_capacity_additions",
+  "family": "03_abundance",
+  "title": "China is building the electricity economy at a scale no one else approaches",
+  "subtitle": "Net change in installed generating capacity by technology, end-2021 to end-2025 (or latest year), and storage",
+  "notes": [
+    "Note: Nameplate capacity. A GW of solar (capacity factor ~10-25%) yields far less energy than a GW of nuclear (~90%): see the generation version of this chart. Storage is not generation and is excluded from A-B. Tick and label = net total. China 2021 storage is a lower bound. US storage = utility-scale only. Missing data are not zero."
+  ],
+  "source": "Sources: Ember Yearly Electricity Data (Dec 2026 release, CC BY 4.0) (capacity); storage: EIA-860M Dec 2021 and Dec 2025 (US), China NEA (2021 via NEA interpretation article; 2025 NEA New-Type Storage Development Report 2026).",
+  "files": {
+    "white": {
+      "png": "figures/03_abundance/white/03C_capacity_additions.png",
+      "svg": "figures/03_abundance/white/03C_capacity_additions.svg",
+      "pdf": "figures/03_abundance/white/03C_capacity_additions.pdf"
+    },
+    "blue": {
+      "png": "figures/03_abundance/blue/03C_capacity_additions.png",
+      "svg": "figures/03_abundance/blue/03C_capacity_additions.svg"
+    },
+    "data": "figures/03_abundance/data/03C_capacity_additions.csv"
+  },
+  "height_in": {
+    "white": 11.3004,
+    "blue": 11.3004
+  },
+  "rendered": "2026-12-02 19:10",
+  "measures": "Net change in installed generating capacity by technology between end-2021 and the latest year, absolute and relative to 2021 system size; storage separately.",
+  "finding": "China added a net 1,474 GW of generating capacity 2021-2025, 11.5x the US (128 GW) and 2.3x the other nine economies shown combined (640 GW). Relative to 2021 system size the fastest builders were China (+65%), Brazil (+35%), India (+28%).",
+  "coverage": "China, US, EU, India, Brazil, Japan, Australia, Korea, Canada, Vietnam; end-2021 to end-2025 (Ember capacity)",
+  "vintage": "Ember release of 1 Dec 2026; IEA highlights Oct 2026 edition; WDI API Nov 2026; Eurostat Oct 2026; EIA EPA Oct 2026; METI Apr 2026; EPSIS retrieved 2 Dec 2026",
+  "publication": true,
+  "recommended": true,
+  "variant_of": null,
+  "caveats": [
+    "Ember capacity excludes batteries and (mostly) pumped hydro.",
+    "Net change nets retirements; gross additions are larger.",
+    "Bioenergy is grouped with geothermal and other renewables: firm but not necessarily low-carbon."
+  ],
+  "why_it_matters": "Capacity build-out is the leading indicator of electricity abundance.",
+  "event_link": "BAAJA targets permitting, transmission and interconnection constraints on US build-out.",
+  "question_2027": "Can the US lift net additions with interconnection and transmission reform, or does the queue bind?",
+  "data_quality": "high (Ember); storage medium",
+  "originality": "medium",
+  "suitability": "high",
+  "headline": "China is building the electricity economy at a scale no one else approaches",
+  "subhead": "Net capacity added by technology, 2021-2025, absolute and relative to system size"
+}

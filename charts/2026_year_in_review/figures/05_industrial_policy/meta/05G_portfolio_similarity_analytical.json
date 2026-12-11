@@ -1,0 +1,31 @@
+{
+  "id": "05G_portfolio_similarity_analytical",
+  "family": "05_industrial_policy",
+  "title": "Portfolio similarity, all 19 countries",
+  "subtitle": "Centred cosine similarity of technology strength profiles, clustered",
+  "notes": [
+    "Note: as 05G_portfolio_similarity, all IPS country sets."
+  ],
+  "source": "Source: NEIS Industrial Policy Strength module (0.9.0).",
+  "files": {
+    "white": {
+      "png": "figures/05_industrial_policy/white/05G_portfolio_similarity_analytical.png",
+      "svg": "figures/05_industrial_policy/white/05G_portfolio_similarity_analytical.svg",
+      "pdf": "figures/05_industrial_policy/white/05G_portfolio_similarity_analytical.pdf"
+    },
+    "blue": {
+      "png": "figures/05_industrial_policy/blue/05G_portfolio_similarity_analytical.png",
+      "svg": "figures/05_industrial_policy/blue/05G_portfolio_similarity_analytical.svg"
+    },
+    "data": "figures/05_industrial_policy/data/05G_portfolio_similarity_analytical.csv"
+  },
+  "height_in": {
+    "white": 8.3279,
+    "blue": 8.3279
+  },
+  "rendered": "2026-12-02 18:51",
+  "measures": "As 05G for all 19 sets.",
+  "finding": "Mean similarity 0.47.",
+  "publication": false,
+  "variant_of": "05G_portfolio_similarity"
+}

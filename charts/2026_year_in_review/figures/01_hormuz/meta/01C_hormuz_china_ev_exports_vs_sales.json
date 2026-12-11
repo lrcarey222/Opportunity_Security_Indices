@@ -1,0 +1,41 @@
+{
+  "id": "01C_hormuz_china_ev_exports_vs_sales",
+  "family": "01_hormuz",
+  "title": "Where EV sales grew fastest after Hormuz, Chinese EV exports grew fastest too",
+  "subtitle": "Mar-Oct 2026 vs the same months of 2025: growth in EV sales (units) vs growth in China's electric-car exports to that market (USD). Rank correlation 0.63 (n = 24)",
+  "notes": [
+    "Note: exports are Chinese customs values (BEV and PHEV cars), not units; growth capped at 400% for display. Markets with tiny 2025 bases (< $50m exports or < 2,000 EV sales) dropped. Dotted line: equal growth. EU members summed to the EU. Exports include vehicles shipped to dealer stocks, so they lead sales."
+  ],
+  "source": "Sources: NEIS analysis of Ember China Cleantech Exports (Chinese customs) and Ember Monthly EV Sales.",
+  "files": {
+    "white": {
+      "png": "figures/01_hormuz/white/01C_hormuz_china_ev_exports_vs_sales.png",
+      "svg": "figures/01_hormuz/white/01C_hormuz_china_ev_exports_vs_sales.svg",
+      "pdf": "figures/01_hormuz/white/01C_hormuz_china_ev_exports_vs_sales.pdf"
+    },
+    "blue": {
+      "png": "figures/01_hormuz/blue/01C_hormuz_china_ev_exports_vs_sales.png",
+      "svg": "figures/01_hormuz/blue/01C_hormuz_china_ev_exports_vs_sales.svg"
+    },
+    "data": "figures/01_hormuz/data/01C_hormuz_china_ev_exports_vs_sales.csv"
+  },
+  "height_in": {
+    "white": 7.3514,
+    "blue": 7.3514
+  },
+  "rendered": "2026-12-02 18:51",
+  "measures": "Whether markets whose EV demand grew fastest after the shock were supplied from China.",
+  "finding": "Spearman correlation 0.63 across 24 markets between EV-sales growth and growth in Chinese EV-car exports. China's EV car exports to all destinations rose +81% in Mar-Oct 2026 YoY.",
+  "coverage": "Markets in both Ember datasets",
+  "vintage": "Retrieved 2026-12-02",
+  "caveats": [
+    "Value vs units; export timing leads registrations; no brand-level data, so Chinese-brand share of sales is not observed directly."
+  ],
+  "publication": true,
+  "recommended": false,
+  "variant_of": "01C_hormuz_exposure_response",
+  "why_it_matters": "Addresses whether new EV demand disproportionately benefited Chinese manufacturers.",
+  "data_quality": "Medium (value proxy)",
+  "originality": "High",
+  "suitability": "Medium"
+}
