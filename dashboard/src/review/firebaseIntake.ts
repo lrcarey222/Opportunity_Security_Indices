@@ -17,8 +17,14 @@
 // - Reading it back (recordsFromExport): the console's "Export JSON" (or a REST read with an admin token) into
 //   submissions plus any filing problems, for scripts/review/fetch-firebase-submissions.mjs.
 
-import { SUBMISSION_KINDS } from './manifest.ts';
 import { SUBMISSION_SCHEMA, type Submission, type SubmissionKind } from './model.ts';
+
+/**
+ * The submission kinds the rules accept. A copy of manifest.ts SUBMISSION_KINDS, kept here so the sink (and the review
+ * case view that loads it) does not pull the whole validator module into the browser bundle; firebaseIntake.test.ts
+ * checks the two lists are equal.
+ */
+export const SUBMISSION_KINDS: readonly SubmissionKind[] = ['case_review', 'method_feedback', 'framework_answer', 'decision_use', 'threat_review', 'data_issue', 'break_model', 'rapid_fire'];
 
 /** The database node real submissions are written under. */
 export const FIREBASE_ROOT = 'review';
