@@ -5,7 +5,7 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 ## Japan
 
-5 Secure . 5 Preserve . 8 Catch Up . 4 Partner . 5 Accelerate . 21 Watch (18 not assessed)
+5 Secure . 4 Preserve . 9 Catch Up . 4 Partner . 5 Accelerate . 21 Watch (18 not assessed)
 
 **Secure**
 
@@ -27,8 +27,8 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 **Compete . Partner**
 
-- battery mineral mining (Batteries, Extraction): High supply-chain need (0.99) and a strategic industrial value held below the threshold (0.58: the market prize alone; market 0.73, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
 - EV mineral mining (Electric Vehicles, Extraction): High supply-chain need (0.99) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.76, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
+- battery mineral mining (Batteries, Extraction): High supply-chain need (0.99) and a strategic industrial value held below the threshold (0.58: the market prize alone; market 0.73, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
 - coal-plant components (Coal, Components): High supply-chain need (0.71) and a low strategic industrial value (0.60; market 0.43, commons 0.67, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery allied; partner USA; AIB covered; policy aligned; confidence low]
 
 **Deploy . Accelerate**
@@ -49,8 +49,8 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 **Secure**
 
-- battery materials refining (Batteries, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner KOR; AIB covered; policy mixed; confidence moderate]
-- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner JPN; AIB covered; policy mixed; confidence moderate]
+- battery materials refining (Batteries, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner KOR; AIB gap; policy mixed; confidence moderate]
+- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner JPN; AIB gap; policy mixed; confidence moderate]
 
 **Compete . Preserve**
 
@@ -65,8 +65,8 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 **Compete . Partner**
 
-- battery mineral mining (Batteries, Extraction): High supply-chain need (0.81) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.83, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
 - rare-earth and wind materials refining (Wind, Refining): High supply-chain need (0.94) and a low strategic industrial value (0.59; market 0.58, commons 0.50, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner DEU; AIB gap; policy misaligned; confidence moderate]
+- battery mineral mining (Batteries, Extraction): High supply-chain need (0.81) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.83, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
 - waste-oil recovery (Oil, Recovery): High supply-chain need (0.89) and a strategic industrial value held below the threshold (0.31: the market prize alone; market 0.56, commons 0.00, option 0.00), with Competitive Position not measured: a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; AIB gap; policy aligned; confidence low]
 
 **Deploy . Accelerate**
@@ -87,7 +87,7 @@ the six choices with counts, and up to three clear examples of each with the rea
 **Secure**
 
 - oil production (Oil, Extraction): An acute vulnerability (systemic resilience): Secure, whatever the prize. [rationale systemic resilience; delivery diversified global; partner CAN; AIB gap; policy under prioritized; confidence high]
-- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner JPN; AIB covered; policy under prioritized; confidence moderate]
+- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner JPN; AIB gap; policy under prioritized; confidence moderate]
 - gas production (Gas, Extraction): An acute vulnerability (systemic resilience): Secure, whatever the prize. [rationale systemic resilience; delivery allied; partner USA; AIB covered; policy under prioritized; confidence moderate]
 
 **Compete . Preserve**
@@ -104,8 +104,8 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 **Compete . Partner**
 
-- battery mineral mining (Batteries, Extraction): High supply-chain need (0.87) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.80, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner CAN; AIB covered; policy aligned; confidence moderate]
-- EV mineral mining (Electric Vehicles, Extraction): High supply-chain need (0.87) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.86, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner CAN; AIB covered; policy aligned; confidence moderate]
+- EV mineral mining (Electric Vehicles, Extraction): High supply-chain need (0.85) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.86, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner CAN; AIB covered; policy aligned; confidence moderate]
+- battery mineral mining (Batteries, Extraction): High supply-chain need (0.85) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.80, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner CAN; AIB covered; policy aligned; confidence moderate]
 - waste-oil recovery (Oil, Recovery): High supply-chain need (0.85) and a strategic industrial value held below the threshold (0.07: the market prize alone; market 0.14, commons 0.00, option 0.00), with Competitive Position not measured: a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; AIB gap; policy aligned; confidence low]
 
 **Deploy . Accelerate**
@@ -122,13 +122,13 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 ## South Korea
 
-6 Secure . 9 Preserve . 8 Catch Up . 4 Partner . 6 Accelerate . 15 Watch (18 not assessed)
+6 Secure . 8 Preserve . 9 Catch Up . 4 Partner . 6 Accelerate . 15 Watch (18 not assessed)
 
 **Secure**
 
 - coal mining (Coal, Extraction): An acute vulnerability (systemic resilience): Secure, whatever the prize. [rationale systemic resilience; delivery allied; partner USA; AIB covered; policy mixed; confidence moderate]
 - oil production (Oil, Extraction): An acute vulnerability (systemic resilience): Secure, whatever the prize. [rationale systemic resilience; delivery diversified global; partner CAN; AIB gap; policy mixed; confidence high]
-- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner USA; AIB covered; policy under prioritized; confidence moderate]
+- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner USA; AIB gap; policy under prioritized; confidence moderate]
 
 **Compete . Preserve**
 
@@ -144,8 +144,8 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 **Compete . Partner**
 
-- battery mineral mining (Batteries, Extraction): High supply-chain need (1.00) and a strategic industrial value held below the threshold (0.58: the market prize alone; market 0.73, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner USA; AIB covered; policy aligned; confidence moderate]
 - EV mineral mining (Electric Vehicles, Extraction): High supply-chain need (1.00) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.76, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner USA; AIB covered; policy aligned; confidence moderate]
+- battery mineral mining (Batteries, Extraction): High supply-chain need (1.00) and a strategic industrial value held below the threshold (0.58: the market prize alone; market 0.73, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner USA; AIB covered; policy aligned; confidence moderate]
 - drilling and pump components (Oil, Components): High supply-chain need (0.72) and a strategic industrial value held below the threshold (0.42: the market prize alone; market 0.43, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery allied; partner USA; AIB covered; policy aligned; confidence moderate]
 
 **Deploy . Accelerate**
@@ -162,17 +162,17 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 ## India
 
-1 Secure . 11 Preserve . 6 Catch Up . 5 Partner . 9 Accelerate . 16 Watch (18 not assessed)
+1 Secure . 9 Preserve . 8 Catch Up . 4 Partner . 9 Accelerate . 17 Watch (18 not assessed)
 
 **Secure**
 
-- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner MMR; AIB covered; policy under prioritized; confidence moderate]
+- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner MMR; AIB gap; policy under prioritized; confidence moderate]
 
 **Compete . Preserve**
 
 - wind turbines (Wind, Assembly): a high strategic industrial value (0.71; market 0.77, commons 0.83, option 0.00) and a top-quarter position among contenders (0.96): Preserve and extend it. [delivery domestic; policy aligned; confidence high]
-- drilling rigs, tankers and oil equipment (Oil, Assembly): a high strategic industrial value (0.62; market 0.53, commons 0.67, option 0.00) and a top-quarter position among contenders (0.75): Preserve and extend it. [delivery domestic; policy aligned; confidence low]
 - PV modules and inverters (Solar, Assembly): a high strategic industrial value (0.66; market 0.88, commons 0.50, option 0.00) and a top-quarter position among contenders (0.93): Preserve and extend it. [delivery domestic; policy aligned; confidence moderate]
+- wafers and PV cells (Solar, Components): High supply-chain need (0.85), a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.88, commons 0.00, option 0.38), but a top-quarter position (0.95 among contenders): Preserve, flagged for review rather than handed to partners. [delivery domestic; policy mixed; confidence moderate]
 
 **Compete . Catch Up**
 
@@ -182,8 +182,8 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 **Compete . Partner**
 
-- battery mineral mining (Batteries, Extraction): High supply-chain need (0.92) and a strategic industrial value held below the threshold (0.58: the market prize alone; market 0.73, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
-- EV mineral mining (Electric Vehicles, Extraction): High supply-chain need (0.92) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.76, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
+- battery mineral mining (Batteries, Extraction): High supply-chain need (0.91) and a strategic industrial value held below the threshold (0.58: the market prize alone; market 0.73, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
+- EV mineral mining (Electric Vehicles, Extraction): High supply-chain need (0.91) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.76, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
 - waste-oil recovery (Oil, Recovery): High supply-chain need (0.96) and a strategic industrial value held below the threshold (0.30: the market prize alone; market 0.55, commons 0.00, option 0.00), with Competitive Position not measured: a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; AIB gap; policy misaligned; confidence low]
 
 **Deploy . Accelerate**
@@ -204,7 +204,7 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 **Secure**
 
-- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner MMR; AIB covered; policy aligned; confidence moderate]
+- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner MMR; AIB gap; policy aligned; confidence moderate]
 - uranium conversion and enrichment (Nuclear, Refining): An acute vulnerability (operational control): Secure, whatever the prize. [rationale operational control; delivery allied; partner KAZ; AIB covered; policy under prioritized; confidence high]
 
 **Compete . Catch Up**

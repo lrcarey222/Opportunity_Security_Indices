@@ -51,7 +51,7 @@ export function thresholdsFromCore(core: Pick<PostureCore, 'meta'>, over: Partia
     deployment: t.deployment,
     largeMin: CONFIG_ONLY_DEFAULTS.largeMin,
     positionFirst: CONFIG_ONLY_DEFAULTS.positionFirst,
-    cpStrict: CONFIG_ONLY_DEFAULTS.cpStrict,
+    cpStrict: t.cp_strict ?? CONFIG_ONLY_DEFAULTS.cpStrict,
     ...over,
   };
 }
@@ -446,7 +446,7 @@ function roundingNotes(i: ChoiceInputs, th: ChoiceThresholds): string[] {
   chk('strategic_industrial_value', i.prize, th.prize, i.traced.prize);
   chk('deployment_need', i.dn, th.deployment, i.traced.deployment);
   if (i.cp !== null && i.traced.position !== null) {
-    const above = i.cp >= th.cp;
+    const above = th.cpStrict ? i.cp > th.cp : i.cp >= th.cp;
     const tracedAbove = i.traced.position === 'high' || i.traced.position === 'capability_floor_not_met' || i.traced.position === 'not_a_contender';
     if (above !== tracedAbove && i.traced.position !== 'unknown') {
       out.push(`cp_contender_pct ${r3(i.cp)} (3 dp) is ${above ? 'at or above' : 'below'} ${th.cp} but the trace says ${i.traced.position}: the unrounded value sits on the other side of the bar`);

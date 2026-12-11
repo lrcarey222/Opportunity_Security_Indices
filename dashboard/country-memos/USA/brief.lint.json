@@ -1,24 +1,24 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "USA",
-  "src_sha256": "8894abff123a4879b880280387726f92e2e9b24a586d41abccb2ec4d5fad2baf",
-  "facts_sha256": "06244734e1d9d24f117746c65dd6a5ed5604b06315392674e36cb96b8e9834f2",
-  "claims_sha256": "fc1324d09a55220457de8da070d1071c684689de6e851be9b7f1f713347aab6b",
-  "words": 3038,
-  "words_tables": 2034,
+  "src_sha256": "e0520735ec7ad831dea617cc9adf17056f0b842a0da91d0c43b9153432261660",
+  "facts_sha256": "67fc4ec6315f773e16d74ad8f55afa68d5e532c1d7475278072d1a1ec94e4e19",
+  "claims_sha256": "4bc19164e4d94eeff1ed7d14d2dbef666631a21b97c8192fdbe7207c74655030",
+  "words": 3067,
+  "words_tables": 2032,
   "words_sections": {
     "1": 449,
     "2": 610,
     "3": 346,
-    "4": 403,
+    "4": 427,
     "5": 232,
     "6": 548,
-    "7": 450
+    "7": 455
   },
-  "n_claims": 1227,
-  "n_sentences": 1306,
+  "n_claims": 1235,
+  "n_sentences": 1308,
   "n_errors": 0,
-  "n_warnings": 3,
+  "n_warnings": 4,
   "items": [
     {
       "id": "l1",
@@ -43,6 +43,14 @@
       "detail": "'six' outside a token: \"Each technology is split into six supply-chain stages, and each step gets a strategic choi\"",
       "section": 0,
       "sentence_id": "a.4"
+    },
+    {
+      "id": "l4",
+      "severity": "warning",
+      "check": "words",
+      "detail": "main text 3067 words (aim 1800-3050)",
+      "section": null,
+      "sentence_id": null
     }
   ]
 }

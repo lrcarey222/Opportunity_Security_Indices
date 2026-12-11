@@ -167,6 +167,12 @@ SP_SUPPLY_RESIDUAL_LABEL <- "^\\s*(rest of|other\\b|others\\b|total|world)"
 # major_supplier_shares: iso3, tech, supply_chain, measure, mineral, world_share, is_aggregate, year,
 #   mineral_demand_share (country optional). coercive_pairs: sp_coercive_pairs(). countries: the
 #   assessed economies (default: every reporter of coercive_pairs). techs: default the table's.
+#
+# complete_share_min (optional, e.g. 0.9): a listing of any measure whose listed shares add up to at least
+#   this share of the world also counts as complete, so an economy it does not list holds 0, not an unknown
+#   share (NEIS 2026-12-10, GC_010: Indonesia's battery-mineral home share was missing because it is not on
+#   the graphite and lithium top-producer lists, which cover nearly all world output). NULL: only
+#   complete_listing measures are complete.
 sp_supply_structure <- function(major_supplier_shares,
                                 coercive_pairs,
                                 mineral_min_demand_share = 0.1,
@@ -174,7 +180,13 @@ sp_supply_structure <- function(major_supplier_shares,
                                 complete_listing = SP_SUPPLY_COMPLETE_LISTINGS,
                                 countries = NULL,
                                 techs = NULL,
-                                complete_tol = 0.01) {
+                                complete_tol = 0.01,
+                                complete_share_min = NULL) {
+  if (!is.null(complete_share_min) && (!is.numeric(complete_share_min) || length(complete_share_min) != 1 ||
+                                       is.na(complete_share_min) || complete_share_min <= 0 || complete_share_min > 1)) {
+    stop("sp_supply_structure(): complete_share_min must be one number in (0, 1] or NULL.")
+  }
+  complete_min <- if (is.null(complete_share_min)) Inf else complete_share_min
   need <- c("iso3", "tech", "supply_chain", "measure", "mineral", "world_share", "is_aggregate", "year", "mineral_demand_share")
   missing <- setdiff(need, names(major_supplier_shares))
   if (length(missing) > 0) {
@@ -244,7 +256,8 @@ sp_supply_structure <- function(major_supplier_shares,
     ) %>%
     dplyr::mutate(
       world_unlisted_share = pmax(0, 1 - listed_share),
-      complete = measure %in% complete_listing & listed_share >= 1 - complete_tol
+      complete = (measure %in% complete_listing & listed_share >= 1 - complete_tol) |
+        listed_share >= complete_min - 1e-9
     )
 
   # Per assessed country x scope: its own share and its coercive and trusted suppliers'.
@@ -340,6 +353,51 @@ sp_supply_structure <- function(major_supplier_shares,
 
   cells <- dplyr::select(cells, -driving_measure)
   list(cells = cells, measures = measures, minerals = minerals)
+}
+
+# Shared mineral baskets (NEIS 2026-12-10, GC_010/GC_024/GC_025; QC finding 6). The IEA demand sheet splits each
+# mineral's clean-energy demand between technologies, so two technologies that draw on the same minerals (battery
+# cells and electric vehicles) each keep only the minerals of which they take at least mineral_min_demand_share,
+# and their Extraction cells end up on different baskets for the same physical inputs (Batteries: graphite and
+# lithium; EVs: nickel, cobalt, manganese too). A basket groups such technologies at the named stages: every
+# technology of the group carries the union of the group's minerals, each weighted by the group's combined
+# demand share (the sum of its members' shares, at most 1), so the group's cells read identical supply inputs.
+#
+# mss: major_supplier_shares (tech, supply_chain, measure, mineral, iso3, mineral_demand_share, ...). baskets: a
+# list of list(techs = <character>, stages = <character>). Non-mineral rows and other cells pass through unchanged.
+# Adds shared_basket (the group's techs joined by "+", NA elsewhere).
+sp_shared_mineral_baskets <- function(mss, baskets) {
+  mss$shared_basket <- NA_character_
+  if (length(baskets) == 0) return(mss)
+  need <- c("tech", "supply_chain", "measure", "mineral", "iso3", "mineral_demand_share")
+  miss <- setdiff(need, names(mss))
+  if (length(miss)) stop("sp_shared_mineral_baskets(): mss lacks column(s) ", paste(miss, collapse = ", "), ".")
+  for (b in baskets) {
+    techs <- as.character(unlist(b$techs))
+    stages <- as.character(unlist(b$stages))
+    if (length(techs) < 2 || length(stages) == 0) stop("sp_shared_mineral_baskets(): a basket needs two or more techs and one or more stages.")
+    assert_supply_chain_stages(stages, label = "shared basket stages")
+    hit <- mss$tech %in% techs & mss$supply_chain %in% stages & !is.na(mss$mineral)
+    if (!any(hit)) next
+    grp <- mss[hit, , drop = FALSE]
+    # each member's share of each mineral, once per (stage, measure, mineral, tech)
+    comb <- grp %>%
+      dplyr::distinct(supply_chain, measure, mineral, tech, mineral_demand_share) %>%
+      dplyr::group_by(supply_chain, measure, mineral, tech) %>%
+      dplyr::summarise(s = max(mineral_demand_share), .groups = "drop") %>%
+      dplyr::group_by(supply_chain, measure, mineral) %>%
+      dplyr::summarise(combined = min(1, sum(s, na.rm = TRUE)), .groups = "drop")
+    # one supplier listing per (stage, measure, mineral): the members read the same world production
+    rows <- grp[order(match(grp$tech, techs)), , drop = FALSE]
+    rows <- rows[!duplicated(rows[c("supply_chain", "measure", "mineral", "iso3")]), , drop = FALSE]
+    rows <- dplyr::left_join(rows, comb, by = c("supply_chain", "measure", "mineral"))
+    rows$mineral_demand_share <- rows$combined
+    rows$combined <- NULL
+    rows$shared_basket <- paste(techs, collapse = "+")
+    out <- lapply(techs, function(t) { r <- rows; r$tech <- t; r })
+    mss <- dplyr::bind_rows(mss[!hit, , drop = FALSE], out)
+  }
+  mss
 }
 
 # The scopes each (tech, stage) cell uses by default: the first measure of the stage's priority list

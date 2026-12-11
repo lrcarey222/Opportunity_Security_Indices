@@ -179,7 +179,11 @@ describe.skipIf(!HAVE_REAL)('briefs of the shipped campaign', () => {
     expect(b.evidence.find((f) => f.id === 'climate_context')!.interpretation).toMatch(/never used/);
   });
   it('the entrepot and the zero same-group share are flagged', () => {
-    expect(brief('posture_cell', { iso3: 'BEL', tech: 'Oil', stage: 'Extraction' }).warnings.map((w) => w.id)).toContain('transit_hub');
+    // 2026-12-11: Belgium's Rotterdam crude is re-attributed to the Netherlands' own origins (transit hubs at Extraction),
+    // so its largest supplier is no longer the hub and the brief no longer warns of transit trade
+    const bel = brief('posture_cell', { iso3: 'BEL', tech: 'Oil', stage: 'Extraction' });
+    expect(bel.warnings.map((w) => w.id)).not.toContain('transit_hub');
+    expect(bel.evidence.find((f) => f.id === 'largest_supplier')!.display).not.toMatch(/Netherlands/);
     const aus = brief('posture_cell', { iso3: 'AUS', tech: 'Batteries', stage: 'Extraction' });
     expect(aus.evidence.find((f) => f.id === 'same_group_world_share')!.warnings!.map((w) => w.id)).toContain('zero_same_group');
     expect(aus.warnings.map((w) => w.id)).toContain('trade_production_divergence');
@@ -225,7 +229,14 @@ describe.skipIf(!HAVE_REAL)('briefs of the shipped campaign', () => {
     // walkthrough 2026-11-21: Japan's rare-earth refining qualifies on the rival-group share, not on China's 42.6%
     const ree = b.partnership!.shared_problem.find((x) => x.startsWith('rare-earth and wind materials refining'))!;
     expect(ree).toMatch(/Japan: China 42\.6%, China, Russia and the other UN-voting group \d+\.\d%\)$/);
-    expect(b.warnings.map((w) => w.id)).toEqual(expect.arrayContaining(['memo_unverified', 'memo_older']));
+    expect(b.warnings.map((w) => w.id)).toEqual(expect.arrayContaining(['memo_unverified']));
+    // memo_older follows the shipped data: it fires exactly when the memo's as-of date is earlier than the date the
+    // posture data were built. The memos (rebuilt on the 2 Dec run) and the posture bundle (rebuilt 11 Dec) are each
+    // regenerated on their own schedule, so the test checks the rule, not one pairing of dates.
+    const pairs = JSON.parse(readFileSync(`${REAL_DATA_DIR}partnerships/manifest.json`, 'utf8')).pairs as Record<string, { as_of?: string }>;
+    const asOf = pairs.USA_JPN?.as_of ?? null;
+    const built = String(decoded.posture?.manifest?.created ?? '').slice(0, 10);
+    expect(b.warnings.map((w) => w.id).includes('memo_older')).toBe(Boolean(asOf && built && asOf < built));
   });
 });
 

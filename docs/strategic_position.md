@@ -393,6 +393,14 @@ contender line has "a top-quarter score without a contender share" (trace result
 checked first), a contender below the floor "a top-quarter score below the capability floor"
 (`capability_floor_not_met`, flagged for review).
 
+**NEIS decisions of 2026-12-10.** The bar is strict (`cp_preserve_strict: true`): a percentile exactly on 0.75 is
+not in the top quarter (India solar refining sat on exactly 0.750). The capability floor reads a
+**central** estimate (`capability_floor_basis: central`, column `t3_capability_mid`): position and leap stay at
+their lower bound, but an unanswered learning question (a node attribute recorded `Unknown`) scores its midpoint,
+0.5, instead of 0. So a lower bound of "none" that rests only on unanswered node attributes no longer blocks a
+top-quarter position (India, Thailand and Vietnam solar cells: Partner -> Preserve). `lower` restores the strict
+reading. The Secure engine's own Compete test still reads the lower bound.
+
 **Unmeasured position.** Competitive Position is not measured for every economy at Recovery & Recycling
 (no supply share and no Competitive Position family exists for recycling) and for a few cells elsewhere
 (`cp_contender_pct` NA). The choice rule treats an unmeasured position as **not strong**: such a node can be
@@ -763,6 +771,27 @@ supply (the country's own plus same-bloc partners'). Coercive suppliers of count
 partners, plus China (with Hong Kong and Macao) and Russia unless i shares their bloc. A nonaligned
 country trusts every partner that is not coercive to it. On the import side: the share of the
 country's own imports from coercive suppliers.
+
+NEIS decisions of 2026-12-10 (`strategic_posture`):
+
+- **Shared mineral baskets** (`mineral_shared_baskets`, `sp_shared_mineral_baskets()`). IEA splits each
+  mineral's clean-energy demand between technologies, so Batteries Extraction kept only graphite and lithium
+  (nickel, cobalt and manganese fell under the 10% demand floor) while EV Extraction kept them all: two baskets for
+  the same ores. Batteries and Electric Vehicles Extraction now read one basket, the union of their minerals, each
+  weighted by the combined demand share (rare earths enter through EV motors).
+- **Near-complete listings** (`supply_listing_complete_share: 0.9`). A top-producer listing whose listed shares
+  cover 90% or more of the world counts an economy it does not list as 0, not unknown. A cell whose minerals are all
+  on such listings has a home share; one with a shorter listing stays partial (bracketed).
+- **Transit hubs** (`entrepot`, `R/strategic_position/entrepot.R`). In an Extraction cell whose production listing
+  covers 90% of the world, a country's largest supplier, holding 25% or more of its imports, that is on none of the
+  cell's production listings is a hub (Rotterdam crude to Belgium; ore re-exports from Spain or Germany; South
+  African fuel to its neighbours). Its share is re-attributed to the hub's own import origins (one step, 2024
+  mirror data) before need and the posture read the import mix; the supplier shares of those cells are then
+  base-year, not blended with current trade. `entrepot_hubs`, `entrepot_share` and `entrepot_status`
+  (`reattributed`, or `unresolved` where the hub records no imports of the cell) are on the cell;
+  `diagnostics/strategic_position/entrepot_reattribution.csv` lists every hub. The systemic-resilience route
+  does not read the import mix (it reads essentiality, import dependence, rebuild time and trusted world supply),
+  so a re-attributed crude importer stays Secure where every other non-producing crude importer is.
 
 #### Ownership, embedded exposure and export controls in use (2026-12-01)
 

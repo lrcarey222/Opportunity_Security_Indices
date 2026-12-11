@@ -104,6 +104,19 @@
       },
       "n_pairs": 1150,
       "n_roles": 235
+    },
+    {
+      "vintage_id": "2026-12-11-c6f7b059",
+      "created": "2026-12-11T15:10:53Z",
+      "git_commit": "c0b44e28",
+      "doc_file": "compacts.c6f7b059.json",
+      "bundle_commit": null,
+      "provisional": true,
+      "method": {
+        "id": "m-5dadfa91"
+      },
+      "n_pairs": 1150,
+      "n_roles": 235
     }
   ]
 }

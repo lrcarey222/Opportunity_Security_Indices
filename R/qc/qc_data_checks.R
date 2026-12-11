@@ -559,7 +559,8 @@ qc_choice_recompute <- function(tbl, cfg = list()) {
   excluded <- !is.na(qc_col(tbl, "posture_exclusion", NA_character_)) | is.na(eng)
   inp <- sp_choice_inputs(tbl, cfg)
   cp_high <- sp_choice_high_cp(qc_col(tbl, "cp_contender_pct", NA_real_), qc_col(tbl, "cp_contender_basis", NA_character_),
-                               qc_col(tbl, "cp_is_contender", NA), qc_col(tbl, "t3_capability_lo", NA_character_), th$cp, th$floor)
+                               qc_col(tbl, "cp_is_contender", NA), sp_choice_floor_capability(tbl, th), th$cp, th$floor,
+                               strict = isTRUE(th$cp_strict))
   verb <- sp_choice_rule(tbl$supply_chain, eng %in% "secure", inp$need, inp$prize, cp_high, qc_col(tbl, "pathway_credible", NA_character_),
                          inp$dn, th, inp$large, inp$capped)
   verb[excluded] <- NA_character_
@@ -612,8 +613,10 @@ qc_cp_contender_reproduction <- function(tbl, cfg = list(), table = "strategic_p
   diff <- (is.na(r$cp_contender_pct) != is.na(old)) | (!is.na(d) & d > tol) |
     (dplyr::coalesce(r$cp_contender_basis, "") != dplyr::coalesce(as.character(qc_col(tbl, "cp_contender_basis", NA_character_)), ""))
   th <- if (exists("sp_choice_thresholds", mode = "function")) sp_choice_thresholds(cfg) else list(cp = 0.75, floor = c("moderate", "strong"))
-  hi_old <- sp_choice_high_cp(old, qc_col(tbl, "cp_contender_basis", NA_character_), qc_col(tbl, "cp_is_contender", NA), qc_col(tbl, "t3_capability_lo", NA_character_), th$cp, th$floor)
-  hi_new <- sp_choice_high_cp(r$cp_contender_pct, r$cp_contender_basis, r$cp_is_contender, qc_col(tbl, "t3_capability_lo", NA_character_), th$cp, th$floor)
+  cap_floor <- if (exists("sp_choice_floor_capability", mode = "function")) sp_choice_floor_capability(tbl, th) else qc_col(tbl, "t3_capability_lo", NA_character_)
+  hi_old <- sp_choice_high_cp(old, qc_col(tbl, "cp_contender_basis", NA_character_), qc_col(tbl, "cp_is_contender", NA), cap_floor, th$cp, th$floor,
+                              strict = isTRUE(th$cp_strict))
+  hi_new <- sp_choice_high_cp(r$cp_contender_pct, r$cp_contender_basis, r$cp_is_contender, cap_floor, th$cp, th$floor, strict = isTRUE(th$cp_strict))
   decided <- !is.na(qc_col(tbl, "strategic_choice", NA_character_)) & tbl$supply_chain != "Deployment"
   material <- which(diff & decided & hi_old != hi_new)
   x <- tbl[which(diff), c("iso3", "tech", "supply_chain"), drop = FALSE]

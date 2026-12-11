@@ -242,7 +242,7 @@ test_that("knife-edges: values exactly on a threshold, a node-constant prize and
                       supply_chain_need_cap = "score_below_floor", strategic_industrial_value = 0.62),
               qd_cell("CCC", strategic_industrial_value = 0.62), qd_cell("DDD", strategic_industrial_value = 0.62),
               qd_cell("EEE", strategic_industrial_value = 0.62))
-  expect_equal(x$strategic_choice[1], "preserve")
+  expect_equal(x$strategic_choice[1], "partner")   # the bar is strict: exactly 0.75 is not a strong position
   b <- qc_threshold_boundaries(x, qd_cfg())
   expect_equal(qd_row(b, "class_exactly_on_threshold_cp")$n, 1L)
   expect_true(qd_row(b, "class_exactly_on_threshold_cp")$needs_human_explanation)
