@@ -228,3 +228,24 @@ aib_physical_validation <- function(nodes, constrained, low_exposure) {
   nodes$classification_warning <- ifelse(flag, "PHYSICAL CAPABILITY NOT VALIDATED", NA_character_)
   nodes
 }
+
+# Production exposure of each (node, shock): the shocked economies' share of world production on the node's
+# production proxy, each at its shock fraction (shock_key "CHN:1,HKG:1"; aib_shock_key()). keys: node_id,
+# shock_key. production: node_id, exporter_iso (or iso3), production_share. NA where the node has no proxy.
+aib_production_exposure <- function(keys, production) {
+  if (is.null(production) || !nrow(production) || !nrow(keys)) return(dplyr::mutate(keys, production_exposure = NA_real_))
+  iso_col <- if ("exporter_iso" %in% names(production)) "exporter_iso" else "iso3"
+  pr <- tibble::tibble(node_id = production$node_id, iso = production[[iso_col]], ps = as.numeric(production$production_share)) %>%
+    dplyr::filter(!is.na(ps)) %>% dplyr::distinct(node_id, iso, .keep_all = TRUE)
+  has <- unique(pr$node_id)
+  ks <- dplyr::distinct(keys, node_id, shock_key)
+  v <- vapply(seq_len(nrow(ks)), function(i) {
+    if (!ks$node_id[i] %in% has || is.na(ks$shock_key[i])) return(NA_real_)
+    parts <- strsplit(strsplit(ks$shock_key[i], ",", fixed = TRUE)[[1]], ":", fixed = TRUE)
+    iso <- vapply(parts, `[`, character(1), 1)
+    frac <- suppressWarnings(as.numeric(vapply(parts, `[`, character(1), 2)))
+    p <- pr[pr$node_id == ks$node_id[i], , drop = FALSE]
+    min(1, sum(p$ps[match(iso, p$iso)] * frac, na.rm = TRUE))
+  }, numeric(1))
+  dplyr::left_join(keys, dplyr::mutate(ks, production_exposure = v), by = c("node_id", "shock_key"))
+}

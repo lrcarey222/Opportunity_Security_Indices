@@ -339,6 +339,25 @@ strategic_posture:
   # Minerals: a mineral counts toward a stage's chokepoint when the technology takes at least this
   # share of the mineral's clean-energy demand (IEA Critical Minerals sheet 3.1).
   mineral_min_demand_share: 0.1
+  # Shared mineral baskets (NEIS 2026-12-10, GC_010/GC_024/GC_025): technologies that draw on the same minerals read
+  # one basket at these stages, the union of their minerals weighted by their combined demand share
+  # (sp_shared_mineral_baskets()), so Batteries and Electric Vehicles Extraction no longer split nickel, cobalt and
+  # manganese away from battery cells. Rare earths enter the shared basket through EV motors.
+  mineral_shared_baskets:
+    - {techs: [Batteries, Electric Vehicles], stages: [Extraction]}
+  # A top-producer listing whose listed shares cover at least this share of the world counts as complete: an
+  # economy it does not list holds 0, not an unknown share (NEIS 2026-12-10, GC_010).
+  supply_listing_complete_share: 0.9
+  # Transit hubs (NEIS 2026-12-10, GC_011; R/strategic_position/entrepot.R): in an Extraction cell whose production
+  # listing covers at least min_coverage of the world, a country's largest supplier, holding at least min_share of its
+  # imports, that has no measured production is re-attributed to its own import origins (one step, mirror data) before
+  # need and the posture read the import mix. Belgium's crude from the Netherlands is Rotterdam transit.
+  entrepot:
+    enabled: true
+    min_share: 0.25
+    min_coverage: 0.9
+    stages: [Extraction]
+    production_measures: [ei_production, iea_mineral_mining, ei_mineral_mining, uranium_mine_production]
   # Timing leg (months per answer band, as rules.ts): leverage exists when restore time exceeds the
   # time to intolerable harm plus stockpile cover.
   months:
@@ -526,6 +545,9 @@ decision_framework:
   need_threshold: 0.67          # supply_chain_need (within-cell percentile across countries)
   prize_threshold: 0.6          # the prize (strategic_industrial_value, 0-1; strategic_value.prize_measure below); choice_threshold_sensitivity.csv
   cp_preserve_pct: 0.75         # Competitive Position among the node contenders: the top quarter preserves (user decision 2026-10-29)
+  # The bar is strict: a position exactly on cp_preserve_pct is not in the top quarter (NEIS 2026-12-10, GC_027: India
+  # solar refining was Preserve only on a percentile of exactly 0.750).
+  cp_preserve_strict: true
   # deployment_need (0-1), Deployment & Use only. It is the mean of up to three family percentiles, so it is
   # narrower than a percentile: 0.6 takes about the top 30% of assessed Deployment cells, the selectivity
   # of supply_chain_need >= 0.67 (a within-cell percentile: the top third). 0.67 took 22% (see
@@ -546,6 +568,11 @@ decision_framework:
   # The capability lower bound kept for Preserve: the posture engine Test 3 capability case on its
   # strict (lower-bound) reading must be at least moderate.
   capability_floor: [moderate, strong]
+  # Which capability reading the floor tests: lower (the strict lower bound, every unanswered node attribute scored
+  # as absent) or central (unanswered learning questions scored at their midpoint; position and leap stay at their
+  # lower bound). NEIS 2026-12-10, GC_026: India solar cells, top-quarter position 0.948, was held to Partner by a
+  # lower bound of "none" that rests only on the unanswered learning attributes of the solar cells node.
+  capability_floor_basis: central
   self_supply_share: 0.10
   supply_chain_need:
     # embedded exposure (strategic_posture$embedded_need) is a need family in the cells that have a consumer

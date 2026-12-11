@@ -39,7 +39,7 @@ import { isProducingStage, stageDisplay } from '../lib/stages.ts';
 import { Term } from '../components/Term.tsx';
 import { CHOICE_DEFINITION, CONTROL_LAYER_NOTE, STRATEGY_STEP, WATCH_DEPLOYMENT_DEFINITION, WATCH_PROSE_LABEL } from '../content/vocabulary.ts';
 import { POSTURE_TERMS } from './basis.tsx';
-import { DEPLOY_CASE_IDS, type DeployCaseId, type PostureCell, type PostureCore, type Verb } from './contract.ts';
+import { cpClearsBar, DEPLOY_CASE_IDS, type DeployCaseId, type PostureCell, type PostureCore, type Verb } from './contract.ts';
 import { cellKey, cellKeyParts, countryCells, countryNames, pct } from './derive.ts';
 import { plainReason, ratioVsCurrentWords, type DeploymentCases, type Family, type NodeDetail } from './detail.ts';
 import {
@@ -287,9 +287,9 @@ function PositionAnswer({ cell, d, core, status }: { cell: PostureCell; d: NodeD
         <Row
           k={<Term id={POSTURE_TERMS.competitivePosition}>Competitive Position</Term>}
           v={
-            cell.cp !== null && cell.cp >= meta.thresholds.cp && isProducingStage(cell.stage) && verbOf(cell) !== 'preserve' && verbOf(cell) !== 'secure'
+            cell.cp !== null && cpClearsBar(cell.cp, meta.thresholds) && isProducingStage(cell.stage) && verbOf(cell) !== 'preserve' && verbOf(cell) !== 'secure'
               ? `${pctOr(cell.cp)}: a top-quarter score, but not a main producer or below the capability floor, so not a strong position`
-              : `${pctOr(cell.cp)} (strong at ${pct(meta.thresholds.cp)} or more among the step's main producers)`
+              : `${pctOr(cell.cp)} (strong ${meta.thresholds.cp_strict ? `above ${pct(meta.thresholds.cp)}` : `at ${pct(meta.thresholds.cp)} or more`} among the step's main producers)`
           }
           metric={metricOf(cell, 'cp', 'Competitive Position', cell.cp, pctOr(cell.cp))}
         />

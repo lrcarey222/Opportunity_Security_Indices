@@ -13,8 +13,22 @@ aib_node_classes <- function() c("COORDINATE", "BUILD", "MANAGE SPECIALIZATION",
 
 # Policy interpretation of each node's continuous results (thresholds in config/aib.yml
 # classification). The label is not a score; the columns it reads stay in the output.
+#
+# Exposure basis (NEIS 2026-12-10, GC_031): where node_res carries production_exposure (the shocked economies'
+# share of world production, aib_production_exposure()) and exposure_on_production is TRUE (the physical data are
+# complete and diverge from trade by at least supply_constraint.exposure_on_production_divergence), the rule reads
+# the larger of trade and production exposure: trade exposure understates a dependence where the dominant producer
+# uses most of its own output (polysilicon). classification_exposure and exposure_basis record what it read;
+# shock_exposure stays the trade measure.
 aib_classify_nodes <- function(node_res, cls) {
   nr <- node_res
+  pe <- if ("production_exposure" %in% names(nr)) as.numeric(nr$production_exposure) else rep(NA_real_, nrow(nr))
+  on_prod <- if ("exposure_on_production" %in% names(nr)) nr$exposure_on_production %in% TRUE else rep(FALSE, nrow(nr))
+  use_prod <- on_prod & !is.na(pe) & !is.na(nr$shock_exposure) & pe > nr$shock_exposure
+  nr$exposure_basis <- ifelse(is.na(nr$shock_exposure), NA_character_, ifelse(use_prod, "production", "trade"))
+  nr$classification_exposure <- ifelse(use_prod, pe, nr$shock_exposure)
+  trade_exposure <- nr$shock_exposure
+  nr$shock_exposure <- nr$classification_exposure
   loss <- dplyr::coalesce(nr$coverage_loss_at_manage_cap, 0)
   ls <- dplyr::coalesce(nr$optimized_largest_share, 0)
   t3 <- if ("optimized_top3_share" %in% names(nr)) dplyr::coalesce(nr$optimized_top3_share, 0) else rep(0, nrow(nr))
@@ -42,6 +56,9 @@ aib_classify_nodes <- function(node_res, cls) {
     nr$coordination_dividend >= cls$coordinate_dividend ~ paste0("new or expanded relationships add ", pct(nr$coordination_dividend), " of coverage over existing ones"),
     TRUE ~ paste0("existing trade restores ", pct(nr$existing_coverage), " and optimization adds little")
   )
+  nr$classification_reason <- ifelse(use_prod & !is.na(nr$classification_reason),
+    paste0(nr$classification_reason, "; exposure measured on production (the shock removes ", pct(pe), " of world production, ",
+           pct(trade_exposure), " of allied traded demand)"), nr$classification_reason)
   # Continuous policy-need profile (trade coordination, capacity, specialization management), the
   # basis of the policy-coherence test.
   nr$need_coordinate <- pmax(dplyr::coalesce(nr$coordination_dividend, 0), 0)
@@ -58,6 +75,7 @@ aib_classify_nodes <- function(node_res, cls) {
     k <- c("COORDINATE", "BUILD", "MANAGE SPECIALIZATION")[c(nr$needs_coordinate[i], nr$needs_build[i], nr$needs_manage_specialization[i])]
     if (length(k)) paste(k, collapse = " + ") else "none"
   }, character(1))
+  nr$shock_exposure <- trade_exposure
   nr
 }
 

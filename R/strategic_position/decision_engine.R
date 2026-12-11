@@ -61,9 +61,31 @@ SP_DEPLOY_CASE_LABEL <- c(security = "energy security", climate = "climate", dem
 sp_choice_thresholds <- function(cfg = list()) {
   list(need = cfg$need_threshold %||% 0.67, prize = cfg$prize_threshold %||% 0.6, cp = cfg$cp_preserve_pct %||% 0.75,
        deployment = cfg$deployment_threshold %||% 0.6, band = cfg$borderline_band %||% 0.05,
-       floor = unlist(cfg$capability_floor %||% c("moderate", "strong")),
+       floor = unlist(cfg[["capability_floor"]] %||% c("moderate", "strong")),
        large_min = as.integer(cfg$large_yard$min_signals %||% 5L), large_position_first = !isFALSE(cfg$large_yard$position_first),
-       case_watch = cfg$deployment_case$watch_min %||% 0.75)
+       case_watch = cfg$deployment_case$watch_min %||% 0.75,
+       cp_strict = isTRUE(cfg[["cp_preserve_strict"]]), floor_basis = cfg[["capability_floor_basis"]] %||% "lower")
+}
+
+# The capability reading the floor tests (decision_framework.capability_floor_basis): "lower" (default) the
+# engine's strict lower bound t3_capability_lo; "central" the central estimate t3_capability_mid, which scores
+# an unanswered learning question at its midpoint instead of 0 (NEIS 2026-12-10, GC_026: a lower bound of "none"
+# that rests only on unanswered node attributes no longer blocks a top-quarter position). Falls back to the lower
+# bound where the table has no central estimate.
+sp_choice_floor_capability <- function(tbl, th) {
+  n <- nrow(tbl)
+  lo <- if ("t3_capability_lo" %in% names(tbl)) as.character(tbl$t3_capability_lo) else rep(NA_character_, n)
+  if (identical(th$floor_basis, "central") && "t3_capability_mid" %in% names(tbl)) {
+    return(dplyr::coalesce(as.character(tbl$t3_capability_mid), lo))
+  }
+  if (!th$floor_basis %in% c("lower", "central")) stop("decision_framework.capability_floor_basis must be lower or central.")
+  lo
+}
+
+# sp_choice_high_cp() on a cell table with the thresholds' floor basis and bar.
+sp_choice_high_cp_tbl <- function(tbl, th, cp_t = th$cp) {
+  sp_choice_high_cp(tbl$cp_contender_pct, tbl$cp_contender_basis, tbl$cp_is_contender, sp_choice_floor_capability(tbl, th),
+                    cp_t, th$floor, strict = isTRUE(th$cp_strict))
 }
 
 # The strongest material deployment case per cell (its percentile within the technology), NA where none is
@@ -196,9 +218,12 @@ sp_cp_contender_pct <- function(tbl, cfg = list()) {
 }
 
 # High Competitive Position: in the top quarter of contenders, a contender itself (wherever the node
-# measures supply shares), and the engine's capability lower bound at least moderate.
-sp_choice_high_cp <- function(cp_pct, basis, is_contender, cap_lo, cp_t, floor) {
-  !is.na(cp_pct) & cp_pct >= cp_t & (basis %in% "all_countries" | is_contender %in% TRUE) & cap_lo %in% floor
+# measures supply shares), and the engine's capability (the floor basis's reading, sp_choice_floor_capability())
+# at least moderate. strict: the position must be above the bar, not at it (decision_framework.cp_preserve_strict;
+# NEIS 2026-12-10, GC_027: a percentile of exactly 0.750 is not in the top quarter).
+sp_choice_high_cp <- function(cp_pct, basis, is_contender, cap_lo, cp_t, floor, strict = FALSE) {
+  above <- if (isTRUE(strict)) cp_pct > cp_t else cp_pct >= cp_t
+  !is.na(cp_pct) & above & (basis %in% "all_countries" | is_contender %in% TRUE) & cap_lo %in% floor
 }
 
 # The choice rule itself, vectorised (also used by the threshold sensitivity). stage: supply_chain;
@@ -259,9 +284,9 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
   cp_pct <- col("cp_contender_pct", NA_real_)
   cp_basis <- col("cp_contender_basis", NA_character_)
   is_c <- col("cp_is_contender", NA)
-  cap_lo <- col("t3_capability_lo", NA_character_)
+  cap_lo <- sp_choice_floor_capability(tbl, th)
   pathway <- col("pathway_credible", NA_character_)
-  cp_high <- sp_choice_high_cp(cp_pct, cp_basis, is_c, cap_lo, th$cp, th$floor)
+  cp_high <- sp_choice_high_cp(cp_pct, cp_basis, is_c, cap_lo, th$cp, th$floor, strict = th$cp_strict)
   verb <- sp_choice_rule(stage, secure, need, prize, cp_high, pathway, dn, th, large, capped)
   verb[excluded] <- NA_character_
   assessed <- !is.na(need) & !is.na(prize)
@@ -323,7 +348,8 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
   # Consistency: strong position, high need, low prize -> preserve, flagged for review (D2).
   hn <- !is.na(need) & need >= th$need
   hp <- sp_choice_prize_high(prize, th, capped)
-  top_q <- !dep & !is.na(cp_pct) & cp_pct >= th$cp & (cp_basis %in% "all_countries" | is_c %in% TRUE)
+  top_q <- !dep & !is.na(cp_pct) & (if (isTRUE(th$cp_strict)) cp_pct > th$cp else cp_pct >= th$cp) &
+    (cp_basis %in% "all_countries" | is_c %in% TRUE)
   flag <- dplyr::case_when(
     verb %in% "preserve" & !hp & hn & cp_high ~ "review_strong_position_low_prize",
     verb %in% c("catch_up", "partner") & top_q & !cp_high ~ "review_top_quarter_below_floor",
@@ -478,7 +504,7 @@ sp_choice_trace <- function(tbl, verb, secure, sec_possible, need, prize, cp_pct
                ifelse(is.na(large), "unknown", ifelse(large, "yes", "no")))
   s_ly <- if (isTRUE(ly_enabled)) paste0(s_ly, ",") else rep("", length(verb))
   pos_res <- ifelse(is.na(cp_pct), "unknown", ifelse(cp_high %in% TRUE, "high",
-                    ifelse(cp_pct < th$cp, "not_top_quarter",
+                    ifelse(if (isTRUE(th$cp_strict)) cp_pct <= th$cp else cp_pct < th$cp, "not_top_quarter",
                            ifelse(contender %in% TRUE, "capability_floor_not_met", "not_a_contender"))))
   s_cp <- step("position", "cp_contender_pct", num(cp_pct), num(th$cp), pos_res)
   s_pw <- step("pathway", "pathway_credible",
@@ -535,8 +561,8 @@ sp_choice_reason <- function(tbl, cfg = list()) {
   ly_w <- sub("[.]$", "", dplyr::coalesce(col("large_yard_reason", NA_character_), "Large yard"))
   # why the position is not high (the checks of sp_choice_high_cp(), in the trace's order)
   contender <- col("cp_contender_basis", NA_character_) %in% "all_countries" | col("cp_is_contender", NA) %in% TRUE
-  floor_met <- col("t3_capability_lo", NA_character_) %in% th$floor
-  top_q <- !is.na(cp) & cp >= th$cp
+  floor_met <- sp_choice_floor_capability(tbl, th) %in% th$floor
+  top_q <- !is.na(cp) & (if (isTRUE(th$cp_strict)) cp > th$cp else cp >= th$cp)
   why_not <- dplyr::case_when(
     is.na(cp) ~ "Competitive Position not measured",
     top_q & !contender ~ paste0("a top-quarter score (", p2(cp), ") without a contender share"),
@@ -628,7 +654,7 @@ sp_choice_threshold_sensitivity <- function(tbl, cfg = list(), grid = list()) {
   secure <- x$engine_posture %in% "secure"
   inp <- sp_choice_inputs(x, cfg)
   run <- function(th) {
-    ch <- sp_choice_high_cp(x$cp_contender_pct, x$cp_contender_basis, x$cp_is_contender, x$t3_capability_lo, th$cp, th$floor)
+    ch <- sp_choice_high_cp_tbl(x, th)
     sp_choice_rule(x$supply_chain, secure, inp$need, inp$prize, ch, x$pathway_credible, inp$dn, th, inp$large, inp$capped)
   }
   base <- run(th0)
@@ -650,7 +676,7 @@ sp_choice_threshold_sensitivity <- function(tbl, cfg = list(), grid = list()) {
 sp_choice_rerun <- function(tbl, cfg = list()) {
   th <- sp_choice_thresholds(cfg)
   inp <- sp_choice_inputs(tbl, cfg)
-  ch <- sp_choice_high_cp(tbl$cp_contender_pct, tbl$cp_contender_basis, tbl$cp_is_contender, tbl$t3_capability_lo, th$cp, th$floor)
+  ch <- sp_choice_high_cp_tbl(tbl, th)
   v <- sp_choice_rule(tbl$supply_chain, tbl$engine_posture %in% "secure", inp$need, inp$prize, ch, tbl$pathway_credible, inp$dn, th,
                       inp$large, inp$capped)
   v[is.na(tbl$strategic_choice)] <- NA_character_
