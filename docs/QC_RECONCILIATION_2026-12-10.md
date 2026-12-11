@@ -78,6 +78,28 @@ memos), *Explorer engineering* (dashboard, review tool, Pages), *AIB modelling*,
 | 18 | P3 | **Reserves Inf/NaN and FDI stage vocabulary** | 1,714 Inf/NaN in reserves_tbl; 1,042 cm_fdi rows outside the stage vocabulary | Data | Guard the division; map FDI stages to the six-stage taxonomy |
 | 19 | P3 | **Test-suite load timeouts** | 9 UI tests time out in the full run, pass alone | Explorer engineering | Raise those tests' timeouts or run the UI project with fewer workers |
 
+## 5. NEIS golden-case decisions (2026-12-10): diagnoses and fix plan
+
+All 20 draft golden cases are approved on rel-966a771163d2 (branch `feat/golden-approvals-2026-12-10`). Where NEIS
+disagreed with the pinned result, `neis_target` in `config/qc/golden_cases.yml` records its answer. Diagnoses, from
+the 2 Dec posture run (`osi-worktrees/rebuild/data/rb/processed`):
+
+| Case | NEIS | Today | Cause | Proposed fix |
+|---|---|---|---|---|
+| GC_008 JPN battery minerals | Partner | Partner | none | Pinned to Partner (was Partner or Watch) |
+| GC_010 IDN battery mining | investigate | Watch, world share 0 | Each mineral's demand is split between Batteries and EVs (`mineral_demand_share`) and minerals under 10% of a tech's demand drop out (`mineral_min_demand_share: 0.1`). Batteries/Extraction therefore keeps only graphite (18%) and lithium (16%): nickel (5%), cobalt (7%) and manganese (4%) fall out. Indonesia is not on the IEA top-producer lists for graphite or lithium, and one unlisted mineral makes the whole cell's home share missing (`anyNA` in `sp_supply_aggregate`). Under EVs, the same minerals keep nickel (Indonesia 62.7% of mining): home share 15.6%, self-supplied, need 0.60 | One mineral basket for battery minerals: weight minerals by their combined Batteries + EV demand, so both cells share inputs (November finding 6); treat a country absent from a top-producer list that covers 90% or more of the world as 0, not unknown (`home_share_lo`) |
+| GC_024 / GC_025 AUS battery vs EV minerals | Preserve (both) | Watch / Preserve | The same basket split: Batteries/Extraction is lithium-heavy (Australia 34% of lithium mining), so its home share is 16%, the self-supply guard fires, need falls to 0.115 and the cell is Watch. The EV basket gives 8.3% (missing on one mineral), no guard, need 0.738, Preserve | The shared basket above; then confirm both reach Preserve |
+| GC_011 BEL crude oil | fix | Secure (systemic resilience) | Zero production (home share 0.00005); the Netherlands is 98.4% of imports, which is Rotterdam transit. The systemic-resilience route counts a hub as a supplier | Count a route only on a measured producer: a top supplier with no measured production of that product (an entrepot signature, 57 cells flagged) is skipped, or re-attributed to the origin where mirror data allow |
+| GC_026 IND solar cells | Catch Up or Preserve | Partner | Need 0.851, position 0.720 (under the 0.75 top-quarter bar), capability central estimate unknown and lower bound none, so the capability floor blocks Catch Up | Use the central capability estimate when the lower bound is "none" only for lack of data; or count manufacturing capacity (GCIM cells) in capability |
+| GC_027 IND solar refining | Catch Up | Preserve | Position exactly 0.750 passes the inclusive top-quarter test before the large yard (6 signals). Note: prize 0.576 is under the 0.6 bar, so Catch Up needs the prize to change too: a strict bar alone gives Watch | Make the bar strict (or add a borderline band) and review the home-market prize; NEIS to confirm Catch Up given the prize |
+| GC_031 polysilicon (AIB) | do we have production data? | LOW INTERVENTION | Yes: GCIM Solar / Polysilicon is a production proxy (`config/aib_taxonomy_dictionary.yml`). It only limits who can supply (physical divergence 0.87, "trade exposure understates physical concentration"); exposure is still measured on trade, where China is 11.7% of allied demand | Measure exposure on production where the physical data are complete and diverge from trade by more than a set amount (polysilicon would very likely become BUILD) |
+
+Each fix changes the posture or AIB run, so it needs the canonical rerun (scripts 26, 91, 84), golden re-approval,
+and a review-data rebuild; the review campaign's cases and rapid-fire statements on those subjects must be re-checked.
+
+Review case decisions: CASE_012 keeps all six options; CASE_021 is re-posed as a sorting task under CASE_024
+(QC_UX_REVIEW.md, "UX choices that need NEIS judgment", items 2 and 6).
+
 ## 4. Not covered in this pass
 
 Batteries Recovery "Catch Up" on scrap exports, the US$113bn self-trade, method-card example leaks, the
