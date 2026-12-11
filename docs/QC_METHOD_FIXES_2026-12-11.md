@@ -4,7 +4,8 @@ On 2026-12-10 NEIS approved the 20 draft golden cases and gave its own answer, o
 (`neis_target` in `config/qc/golden_cases.yml`; diagnoses in `docs/QC_RECONCILIATION_2026-12-10.md` section 5).
 This report covers the five method fixes, what each changes, and what NEIS still has to decide.
 
-**Release.** Data release `rel-52b840f35853` (was `rel-966a771163d2`). The posture bundle was rebuilt with scripts 26,
+**Release.** Data release `rel-1e35982a6636` after the NEIS answers of section 8 (`rel-52b840f35853` before them; the
+shipped release is `rel-966a771163d2`). The posture bundle was rebuilt with scripts 26,
 27 and 91 on the processed outputs of the 2 Dec run (`osi-worktrees/rebuild/data/rb/processed`, `config_rb.yml`).
 The AIB bundle was rebuilt from the run behind the shipped 26 Nov bundle (`xreview/.../aib_current64`). Script 32 ran
 `--from-checkpoint`, so the trade and investment models were reused (0 numeric differences from the shipped run), then
@@ -162,3 +163,69 @@ and next-generation layers of FRA, IND, THA and VNM (Catch Up → Preserve); and
 - The pipeline-layer QC (`scripts/qc/run_data_qc.R`, `run_sensitivity.R`) was not rerun. The briefs and memos rebuilt
   by PR #411 predate these changes.
 - The 2 Dec AIB pipeline drift (11 node classes; reconciliation issue 5) is not included here.
+
+## 8. NEIS answers of 2026-12-11 (applied on the same branch)
+
+**GC_011, Belgium crude.** NEIS: Secure is right for an importer without local production: it needs to secure
+diversified imports, not local production. The systemic-resilience route and the transit re-attribution stay as they
+are. GC_011 is re-approved as Secure (release `rel-1e35982a6636`), and its `neis_target` is replaced by `neis_decision`.
+The method card on the three Secure routes now says this. The Explorer's definition of Secure already reads "not
+necessarily self-sufficiency".
+
+**GC_027, India solar refining: downstream-linkage leeway on the prize bar** (`decision_framework.prize_leeway`;
+`sp_choice_downstream_leeway()`, `sp_choice_leeway_inputs()`). The rule:
+
+- **When it applies.** A prize within 0.05 below the 0.6 bar counts as high where the same economy is Preserve or Catch
+  Up at a later stage of the same technology, Components or Assembly (Deployment is not counted).
+- **No cascade.** The downstream choice is read before any leeway, so one cell's leeway never feeds another's.
+- **Capped prizes.** A market-only capped prize never qualifies, because the cap is a rule, not a measurement near
+  the bar.
+- **Where it is recorded.** The prize step of `decision_trace` carries `leeway`, `downstream_stage` and
+  `downstream_choice`. The column `prize_leeway` names the downstream stage and choice, and `choice_base` holds the
+  choice without the leeway. The reason reads, for example: "a strategic industrial value (0.59; ...) that counts as
+  high: it is within 0.05 of the bar and the economy is Preserve downstream, in Component Manufacturing". The Explorer
+  cell drawer shows the same on the prize row.
+- **Reruns and checks.** Reruns, the threshold sensitivity, the R reproduction checks and the review QC rule port all
+  read the stored leeway.
+
+**Order of the rules.** The strict position bar and the central capability floor decide whether the position is high.
+The leeway decides whether the prize is high. Both are inputs to one pass of the rule, so neither overrides the
+other. The leeway reads the downstream choices of that pass, made with the strict bar and the floor already applied.
+India solar Components qualifies through the central floor: Partner → Preserve. Within the rule, Secure comes first,
+then the large-yard case: a large-yard Watch is decided before the prize is read, unless a high position comes first
+(`position_first`).
+
+**Result.** 67 cells take the leeway. 51 of them are large-yard Watch cells, which the leeway does not change by
+default. **10 cells change** (`posture_cell_changes_leeway.csv`), all at Refining:
+
+| Cell | Before → after | Downstream |
+|---|---|---|
+| BEL, SWE Wind/Refining | Watch → Catch Up | Components Catch Up |
+| CAN, KOR, TUR Wind/Refining | Partner → Catch Up | Components Catch Up |
+| USA Wind/Refining | Partner → Catch Up | Components Preserve |
+| CHN Solar/Refining | Watch → Preserve | Assembly Preserve (a high position comes before the large yard) |
+| SAU, USA Oil/Refining | Watch → Preserve | Assembly Preserve (same) |
+| COD Electric Grid/Refining | Watch → Preserve | Components Catch Up (same) |
+
+- **By choice:** Partner → Catch Up 4, Watch → Preserve 4, Watch → Catch Up 2.
+- **By technology:** Wind 6, Oil 2, Solar 1, Electric Grid 1.
+- **Layers:** CAN and SGP polysilicon layers, Partner → Catch Up.
+- **Against the shipped release:** 27 cells and 18 layers differ in all.
+
+**GC_027 stays Watch.** India's prize, 0.576, is within the leeway, and India is Preserve in solar Components, so the
+prize now counts as high. But the cell's large-yard case (6 commodity signals) is decided before the prize is read.
+Catch Up needs the leeway to set aside the large-yard Watch too (`lifts_large_yard: true`). A dry run of that setting
+moves 58 cells, among them Electric Grid Refining in about 30 economies, whose prize is 0.552 everywhere. It is left
+off, and GC_027 stays a draft, pending NEIS.
+
+**Golden, review and rapid fire.**
+
+- **Golden:** 35 of 35 pass. GC_011 is re-approved.
+- **Review cases:** no case answer changes.
+- **Rapid fire:** RF_003 ("the United States should rely on trusted partners for refined wind-turbine materials") is
+  now false. The cell is Catch Up through the leeway, which its own note had flagged as a knife-edge. RF_003 is retired,
+  so 28 statements remain, 12 of them calling for restraint. Adding a replacement statement is left to the review
+  owner. RF_026's basis moves (0.7122 → 0.7114).
+
+**Briefs and memos.** PR #411 rebuilt them on posture 0c79f765. Its `check:memos` guard will flag them once this lands,
+so #411 must be re-run on the new posture after #415 merges.

@@ -278,9 +278,9 @@ describe.skipIf(!HAVE_REAL || !existsSync(YML))('config/review/rapid_fire.yml on
     expect(caseOverlaps({ kind: 'posture_cell', key: { iso3: 'DEU', tech: 'Nuclear', stage: 'Deployment' } }, cases, decoded.aib?.doc ?? null)).toEqual([]);
   });
 
-  it('keeps the designed mix: 29 statements (RF_008 retired), every product, at least 10 calling for restraint', () => {
+  it('keeps the designed mix: 28 statements (RF_008 and RF_003 retired), every product, at least 10 calling for restraint', () => {
     const s = built.file!.statements;
-    expect(s).toHaveLength(29);
+    expect(s).toHaveLength(28);
     const by = (p: string) => s.filter((x) => x.product === p).length;
     expect(by('country')).toBeGreaterThanOrEqual(8);
     expect(by('sector')).toBeGreaterThanOrEqual(5);
@@ -332,7 +332,9 @@ describe.skipIf(!HAVE_REAL || !existsSync(YML))('config/review/rapid_fire.yml on
     expect(sys.basis).toMatch(/holds [\d.]+% of world supply/);
     expect(sys.basis).not.toMatch(/largest supplier|first partner/);
     // other calls keep their supply context
-    expect(s.find((x) => x.id === 'RF_003')!.basis).toContain('largest supplier');
+    // (RF_003, the example here until it was retired on 2026-12-11)
+    const supplyCalls = s.filter((x) => x.assertion.kind === 'posture_cell' && (x.assertion.key as { stage?: string } | null)?.stage !== 'Deployment' && x.observed !== 'secure');
+    expect(supplyCalls.some((x) => x.basis.includes('largest supplier'))).toBe(true);
     for (const x of s.filter((y) => y.assertion.kind === 'sector_chain' && y.assertion.field !== 'lead_stage')) expect(x.basis, x.id).not.toMatch(/lead mission/);
     expect(s.find((x) => x.id === 'RF_016')!.basis).toMatch(/Explorer call: allied action at component manufacturing and final assembly & equipment\.$/);
   });

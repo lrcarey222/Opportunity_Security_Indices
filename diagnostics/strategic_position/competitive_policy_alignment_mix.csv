@@ -177,8 +177,8 @@
 "Belgium","insufficient_data","compete",1
 "Belgium","insufficient_data","deploy",3
 "Belgium","insufficient_data","not_assessed",11
-"Belgium","latent_advantage","compete",6
-"Belgium","latent_advantage","deploy",10
+"Belgium","latent_advantage","compete",7
+"Belgium","latent_advantage","deploy",9
 "Belgium","latent_advantage","secure",2
 "Belgium","low_priority","compete",2
 "Belgium","low_priority","deploy",8
@@ -375,8 +375,8 @@
 "Chile","policy_led_bet","compete",1
 "Chile","policy_led_bet","deploy",11
 "Chile","policy_led_bet","not_assessed",2
-"China","aligned_strength","compete",6
-"China","aligned_strength","deploy",10
+"China","aligned_strength","compete",7
+"China","aligned_strength","deploy",9
 "China","aligned_strength","not_assessed",1
 "China","insufficient_data","compete",1
 "China","insufficient_data","deploy",3
@@ -506,8 +506,8 @@
 "Democratic Republic of Congo","aligned_strength","not_assessed",1
 "Democratic Republic of Congo","insufficient_data","deploy",5
 "Democratic Republic of Congo","insufficient_data","not_assessed",17
-"Democratic Republic of Congo","latent_advantage","compete",5
-"Democratic Republic of Congo","latent_advantage","deploy",10
+"Democratic Republic of Congo","latent_advantage","compete",6
+"Democratic Republic of Congo","latent_advantage","deploy",9
 "Democratic Republic of Congo","latent_advantage","not_assessed",2
 "Democratic Republic of Congo","low_priority","compete",10
 "Democratic Republic of Congo","low_priority","deploy",9
@@ -1630,8 +1630,8 @@
 "Sao Tome and Principe","low_priority","deploy",13
 "Sao Tome and Principe","low_priority","not_assessed",3
 "Sao Tome and Principe","policy_led_bet","deploy",4
-"Saudi Arabia","aligned_strength","compete",6
-"Saudi Arabia","aligned_strength","deploy",13
+"Saudi Arabia","aligned_strength","compete",7
+"Saudi Arabia","aligned_strength","deploy",12
 "Saudi Arabia","insufficient_data","compete",1
 "Saudi Arabia","insufficient_data","deploy",3
 "Saudi Arabia","insufficient_data","not_assessed",11
@@ -1837,8 +1837,8 @@
 "Sweden","insufficient_data","compete",2
 "Sweden","insufficient_data","deploy",2
 "Sweden","insufficient_data","not_assessed",11
-"Sweden","latent_advantage","compete",5
-"Sweden","latent_advantage","deploy",7
+"Sweden","latent_advantage","compete",6
+"Sweden","latent_advantage","deploy",6
 "Sweden","latent_advantage","not_assessed",1
 "Sweden","low_priority","compete",1
 "Sweden","low_priority","deploy",2
@@ -2045,8 +2045,8 @@
 "United States","insufficient_data","compete",2
 "United States","insufficient_data","deploy",2
 "United States","insufficient_data","not_assessed",11
-"United States","latent_advantage","compete",4
-"United States","latent_advantage","deploy",7
+"United States","latent_advantage","compete",5
+"United States","latent_advantage","deploy",6
 "United States","latent_advantage","not_assessed",1
 "United States","low_priority","compete",2
 "United States","low_priority","deploy",8
