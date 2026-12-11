@@ -138,6 +138,14 @@ const stored = (s: Submission, at = IN_WINDOW - DAY) => ({ body: JSON.stringify(
 
 // ---- tests ---------------------------------------------------------------------------------------------------------
 
+describe('the kinds list', () => {
+  it('is the validator\'s list (kept as a copy so the sink stays small)', async () => {
+    const { SUBMISSION_KINDS: fromManifest } = await import('./manifest.ts');
+    const { SUBMISSION_KINDS: local } = await import('./firebaseIntake.ts');
+    expect([...local]).toEqual([...fromManifest]);
+  });
+});
+
 describe('where a submission goes', () => {
   it('is filed by campaign, kind and id; no campaign goes under _none', () => {
     const s = realSub();
