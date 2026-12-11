@@ -1,0 +1,17 @@
+"plant_id","var_cost","package","breakeven_price"
+"synthetic_us",3500,"counterfactual",9589.39436196402
+"synthetic_us",3500,"US_GRA_LPO",8115.07221489288
+"synthetic_us",3500,"US_GRA_PF",13177.1385774187
+"synthetic_us",3500,"US_GRA_GRANT",7989.97849617483
+"synthetic_us",4500,"counterfactual",10522.5214049935
+"synthetic_us",4500,"US_GRA_LPO",9068.09628382732
+"synthetic_us",4500,"US_GRA_PF",15045.042809987
+"synthetic_us",4500,"US_GRA_GRANT",8923.10553920433
+"synthetic_us",5500,"counterfactual",11455.648448023
+"synthetic_us",5500,"US_GRA_LPO",10021.1203527618
+"synthetic_us",5500,"US_GRA_PF",16911.2968960459
+"synthetic_us",5500,"US_GRA_GRANT",9856.23258223382
+"synthetic_us",6500,"counterfactual",12388.7754910525
+"synthetic_us",6500,"US_GRA_LPO",10974.1444216962
+"synthetic_us",6500,"US_GRA_PF",18777.5509821049
+"synthetic_us",6500,"US_GRA_GRANT",10789.3596252633

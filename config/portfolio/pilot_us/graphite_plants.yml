@@ -1,0 +1,92 @@
+# Representative US graphite anode plants and candidate policy packages for US_GRAPHITE
+# (scripts/58_build_portfolio_graphite_economics.R; method R/portfolio/pm_econ.R).
+#
+# Each field is tagged: [S] sourced (see `sources`), [D] derived from sourced figures, [J] judgement (illustrative until
+# reviewed). Money in US$ (2024-26 nominal); capacity in tonnes of anode active material (AAM) per year.
+
+sources:
+  NVX_PR_2024: "NOVONIX 6-K Ex.99.1, Dec 2024, DOE conditional commitment (sec.gov/Archives/edgar/data/1859795/000095017024136923/nvx-ex99_1.htm)"
+  SYR_SENATE: "US Senate project sheet, Syrah Vidalia Phase 3 DOE cost share (cassidy.senate.gov/download/syrah)"
+  SYR_SITE: "Syrah Resources spherical graphite project page (syrahresources.com.au/spherical-graphite-project); opex basis/date not stated"
+  BMI_2025: "Benchmark Mineral Intelligence anode price assessment, 15 May 2025 (DDP China)"
+  BMI_Q2_2026: "Benchmark Anode and Graphite Q2 2026 price review"
+  FS_AWARDS: "Federal spending tracker awards: Novonix ATVM loan, subsidy cost / face = 0.078"
+
+plants:
+  synthetic_us:
+    label: "US synthetic graphite anode plant (Novonix Enterprise South scale)"
+    capacity: 31500                # [S] NVX_PR_2024: "approximately 31,500 tonnes per annum" at full capacity
+    capex: 943600000                 # [S] NVX_PR_2024: "total eligible investment of US$943.6 million" (includes site infrastructure sized for later expansion: overstates per-tonne capex of the first 31.5 kt)
+    build_years: 3                 # [D] conditional commitment Dec 2024 -> "full production capacity by the end of 2028"
+    life: 20                       # [J]
+    utilization: 0.8               # [J] steady state; ramp-up ignored
+    var_cost: 4500                 # [J] per t; no public synthetic opex. Anchored on Syrah natural AAM opex (4,310/t, SYR_SITE); synthetic graphitisation is more energy-intensive -> range 3,500-6,500 tested
+    fixed_opex: 25000000               # [J] per year
+    price: 4000                    # [D] import-parity proxy: China medium-energy synthetic ~4,031/t DDP China (BMI_2025); US delivered price with tariffs/FEOC premium unknown -> scenarios below
+    price_cv: 0.3                  # [J] annual price coefficient of variation; China anode prices fell >50% 2022-24
+    tax_rate: 0.25                 # [J] federal 21% + state
+    dep_years: 10                  # [J]
+    debt_share: 0.5                # [J] private financing without DOE
+    cost_of_debt: 0.08             # [J]
+    cost_of_equity: 0.13           # [J] first-of-kind US plant
+    loan_tenor: 15                 # [S] NVX_PR_2024: tranche tenors 15 and 10 years
+    external_benefit_per_unit: 0   # [J] security/learning value not monetised here (the MILP handles security as a floor)
+  natural_us:
+    label: "US natural-graphite AAM expansion (Syrah Vidalia Phase 3 scale)"
+    capacity: 33750                # [D] SYR_SENATE: expansion from 11.25 ktpa to 45 ktpa
+    capex: 444800000                 # [D] SYR_SENATE: federal 219.8m + recipient 225.0m cost share
+    build_years: 3                 # [J]
+    life: 20
+    utilization: 0.8
+    var_cost: 4310                 # [S] SYR_SITE "Operating costs: $4,310 per tonne AAM" (period/basis not stated; includes imported Mozambique feedstock)
+    fixed_opex: 15000000               # [J]
+    price: 4000                    # [D] as above
+    price_cv: 0.3
+    tax_rate: 0.25
+    dep_years: 10
+    debt_share: 0.5
+    cost_of_debt: 0.08
+    cost_of_equity: 0.13
+    loan_tenor: 15
+    external_benefit_per_unit: 0
+
+# Policy packages (pm_project_cashflows arguments). counterfactual = existing policy for every package comparison.
+packages:
+  counterfactual:
+    label: "Existing policy only: 45X electrode active materials credit (10% of production costs)"
+    production_incentive_share_of_var_cost: 0.10   # [S] IRC 45X(b)(1)(K) 10% of costs for electrode active materials - verify post-P.L. 119-21 phase-out/FEOC terms
+    incentive_years: 6                             # [J] remaining eligibility window
+  US_GRA_LPO:
+    label: "DOE loan (73% of investment, Treasury-based rate) + 45X"
+    production_incentive_share_of_var_cost: 0.10
+    incentive_years: 6
+    public_loan_rate: 0.045        # [J] FFB rate ~ Treasury + small spread
+    debt_share: 0.733              # [D] 692 / 943.6 for Novonix (principal / eligible investment)
+    loan_tenor: 15
+    credit_subsidy_rate_observed: 0.078   # [S] FS_AWARDS
+  US_GRA_PF:
+    label: "Price floor (6,000/t on merchant output, 10 years) + 50% offtake at 6,000/t + 45X"
+    production_incentive_share_of_var_cost: 0.10
+    incentive_years: 6
+    price_floor: 6000              # [J] floor design choice
+    floor_years: 10
+    offtake_share: 0.5             # [J]
+    offtake_price: 6000            # [J]
+  US_GRA_GRANT:
+    label: "Capital grant 30% + 45X (MESC-style)"
+    production_incentive_share_of_var_cost: 0.10
+    incentive_years: 6
+    grant_share: 0.30              # [J]
+
+# National value is computed at this price: a protected US premium is a transfer from domestic buyers, not a gain.
+social_price_scenario: china_parity
+
+price_scenarios:                   # [J] US delivered price for domestic AAM; no public US price exists
+  china_parity: 4000
+  protected_premium: 6000          # with AD/CVD + FEOC rules shifting buyers
+  high_premium: 8000
+
+response:                          # [J] illustrative behavioural parameters (evidence register EV-RESP-LOGIT)
+  theta: 0.05
+  sigma: 0.1
+  risk_premium: 0.5

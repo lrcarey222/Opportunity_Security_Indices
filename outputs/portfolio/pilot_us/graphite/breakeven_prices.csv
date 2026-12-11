@@ -1,0 +1,9 @@
+"plant_id","package","package_label","breakeven_price"
+"synthetic_us","counterfactual","Existing policy only: 45X electrode active materials credit (10% of production costs)",10522.5214049935
+"synthetic_us","US_GRA_LPO","DOE loan (73% of investment, Treasury-based rate) + 45X",9068.09628382732
+"synthetic_us","US_GRA_PF","Price floor (6,000/t on merchant output, 10 years) + 50% offtake at 6,000/t + 45X",15045.042809987
+"synthetic_us","US_GRA_GRANT","Capital grant 30% + 45X (MESC-style)",8923.10553920433
+"natural_us","counterfactual","Existing policy only: 45X electrode active materials credit (10% of production costs)",6922.93211234153
+"natural_us","US_GRA_LPO","DOE loan (73% of investment, Treasury-based rate) + 45X",6329.40621590471
+"natural_us","US_GRA_PF","Price floor (6,000/t on merchant output, 10 years) + 50% offtake at 6,000/t + 45X",7689.57257958284
+"natural_us","US_GRA_GRANT","Capital grant 30% + 45X (MESC-style)",6219.25241194295

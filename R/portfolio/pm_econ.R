@@ -76,12 +76,14 @@ pm_project_cashflows <- function(p, pol = list()) {
   fcf <- c(0, capex_flow + ebitda - tax + incentive)              # year 0 = decision year
   # financing: debt sized on net capex; public loan or guarantee lowers the debt rate
   rd <- if (!is.na(g(pol$public_loan_rate, NA))) pol$public_loan_rate else if (!is.na(g(pol$guarantee_rate, NA))) pol$guarantee_rate else p$cost_of_debt
-  D <- (capex - grant) * p$debt_share
-  pmt <- if (D > 0) D * rd / (1 - (1 + rd)^-p$loan_tenor) else 0
+  ds <- if (!is.null(pol$debt_share)) pol$debt_share else p$debt_share     # public loans can carry a higher debt share
+  tenor <- if (!is.null(pol$loan_tenor)) pol$loan_tenor else p$loan_tenor
+  D <- (capex - grant) * ds
+  pmt <- if (D > 0) D * rd / (1 - (1 + rd)^-tenor) else 0
   debt_in <- c(0, ifelse(yrs <= B, D / B, 0))
-  debt_service <- c(0, ifelse(op & (yrs - B) <= p$loan_tenor, pmt, 0))
+  debt_service <- c(0, ifelse(op & (yrs - B) <= tenor, pmt, 0))
   fcfe <- fcf + debt_in - debt_service
-  wacc <- p$debt_share * rd * (1 - p$tax_rate) + (1 - p$debt_share) * p$cost_of_equity
+  wacc <- ds * rd * (1 - p$tax_rate) + (1 - ds) * p$cost_of_equity
   cfads <- c(0, ifelse(op, ebitda - tax + incentive, 0))
   dscr <- ifelse(debt_service > 0, cfads / debt_service, NA)
   list(
@@ -97,7 +99,7 @@ pm_project_cashflows <- function(p, pol = list()) {
 }
 
 # Investment response: probability a private sponsor commits, as a logistic function of the risk-adjusted
-# profitability index (NPV / capex minus a hurdle that rises with revenue uncertainty). theta, sigma and
+# profitability index (equity NPV / capex minus a hurdle that rises with revenue uncertainty). theta, sigma and
 # risk_premium are behavioural parameters to be estimated (evidence register EV-RESP-*); defaults are illustrative.
 pm_invest_prob <- function(npv, capex, revenue_cv, theta = 0.05, sigma = 0.1, risk_premium = 0.5) {
   stats::plogis((npv / capex - theta - risk_premium * revenue_cv) / sigma)
@@ -106,17 +108,21 @@ pm_invest_prob <- function(npv, capex, revenue_cv, theta = 0.05, sigma = 0.1, ri
 # Translate a representative facility + policy package (against a counterfactual package, normally existing policy)
 # into the intervention fields the optimiser uses. Expected values: fiscal cost is paid whenever the supported
 # project proceeds (P_policy), capacity is additional only for (P_policy - P_counterfactual).
-pm_derive_intervention <- function(p, pol, cf_pol = list(), social_rate = 0.03, resp = list(), credit = list()) {
+# social_price: price used to value output for the nation. When a domestic price premium comes from tariffs or sourcing
+# rules it is a transfer from domestic buyers, so national value uses the import-parity price (default: p$price).
+pm_derive_intervention <- function(p, pol, cf_pol = list(), social_rate = 0.03, resp = list(), credit = list(), social_price = NULL) {
   w <- pm_project_cashflows(p, pol); c0 <- pm_project_cashflows(p, cf_pol)
-  rp <- function(x) pm_invest_prob(x$npv_project, p$capex, x$revenue_cv, resp$theta %||% 0.05, resp$sigma %||% 0.1, resp$risk_premium %||% 0.5)
+  # The sponsor's decision is taken on equity returns (cash flows after debt service at the cost of equity), so cheaper
+  # public debt raises the probability of investment; project-level NPV at the WACC is reported but not used here.
+  rp <- function(x) pm_invest_prob(x$npv_equity, p$capex, x$revenue_cv, resp$theta %||% 0.05, resp$sigma %||% 0.1, resp$risk_premium %||% 0.5)
   P1 <- rp(w); P0 <- rp(c0)
   addl <- if (P1 > 0) max(0, (P1 - P0) / P1) else 0
   # social value of the additional plant: unsubsidised, untaxed (taxes are transfers) resource flows at the social rate
-  base <- pm_project_cashflows(utils::modifyList(p, list(tax_rate = 0)), list())
+  base <- pm_project_cashflows(utils::modifyList(p, list(tax_rate = 0, price = social_price %||% p$price)), list())
   ext <- c(0, ifelse(seq_len(p$build_years + p$life) > p$build_years, base$output * (p$external_benefit_per_unit %||% 0), 0))
   social_npv <- pm_npv(base$fcf + ext, social_rate)
   loan_rate <- pol$public_loan_rate %||% NA
-  sub <- if (!is.na(loan_rate)) pm_credit_subsidy_rate(loan_rate, p$loan_tenor, credit$pd %||% 0.03, credit$lgd %||% 0.5, credit$treasury %||% 0.04) else 0
+  sub <- if (!is.na(loan_rate) && !is.null(credit$observed_rate)) credit$observed_rate else if (!is.na(loan_rate)) pm_credit_subsidy_rate(loan_rate, p$loan_tenor, credit$pd %||% 0.03, credit$lgd %||% 0.5, credit$treasury %||% 0.04) else 0
   list(
     p_invest_policy = P1, p_invest_counterfactual = P0, additionality = addl,
     gross_capacity = p$capacity * P1, additional_capacity = p$capacity * (P1 - P0),
@@ -129,4 +135,61 @@ pm_derive_intervention <- function(p, pol, cf_pol = list(), social_rate = 0.03, 
     net_national_value_pv = (P1 - P0) * social_npv,
     social_npv_per_plant = social_npv
   )
+}
+
+# Break-even (levelised) product price: the merchant price at which project-level NPV is zero under a package.
+pm_breakeven_price <- function(p, pol = list(), lower = 0, upper = NULL) {
+  upper <- upper %||% (20 * p$price)
+  f <- function(x) pm_project_cashflows(utils::modifyList(p, list(price = x)), pol)$npv_project
+  if (f(lower) * f(upper) > 0) return(NA_real_)
+  stats::uniroot(f, c(lower, upper), tol = 1e-6)$root
+}
+
+# Translate a config package into pm_project_cashflows() policy arguments for a plant.
+pm_package_policy <- function(pkg, plant) {
+  pol <- pkg[setdiff(names(pkg), c("label", "production_incentive_share_of_var_cost", "credit_subsidy_rate_observed"))]
+  if (!is.null(pkg$production_incentive_share_of_var_cost)) pol$production_incentive <- pkg$production_incentive_share_of_var_cost * plant$var_cost
+  pol
+}
+
+# Every package x price scenario for one plant: private returns, break-even price, investment probability,
+# additionality against the counterfactual package, expected fiscal cost and exposure, and net national value.
+# Fiscal PV uses the social discount rate; values are per representative plant, US$.
+pm_package_economics <- function(plant, packages, prices, cf = "counterfactual", resp = list(), social_rate = 0.03, social_price = NULL) {
+  cf_pol <- pm_package_policy(packages[[cf]], plant)
+  rows <- list()
+  for (pr_name in names(prices)) {
+    p <- utils::modifyList(plant, list(price = prices[[pr_name]]))
+    for (pk in names(packages)) {
+      pol <- pm_package_policy(packages[[pk]], plant)
+      d <- pm_derive_intervention(p, pol, if (pk == cf) list(production_incentive = 0) else cf_pol, social_rate = social_rate, resp = resp,
+                                  credit = list(observed_rate = packages[[pk]]$credit_subsidy_rate_observed), social_price = social_price)
+      cf_ <- pm_project_cashflows(p, pol)
+      B <- max(1, p$build_years); yrs <- seq_len(B + p$life); disc <- (1 + social_rate)^-yrs
+      op <- yrs > B
+      inc <- ifelse(op & (yrs - B) <= cf_$fiscal$incentive_years, cf_$fiscal$incentive_annual, 0)
+      flo <- ifelse(op & (yrs - B) <= cf_$fiscal$floor_years, cf_$fiscal$floor_expected_annual, 0)
+      off_premium <- if (!is.null(pol$offtake_share) && !is.null(pol$offtake_price)) max(0, pol$offtake_price - p$price) * cf_$output * pol$offtake_share else 0
+      offt <- ifelse(op & (yrs - B) <= (pol$floor_years %||% 10), off_premium, 0)
+      grant_pv <- cf_$fiscal$grant * sum(disc[yrs <= B]) / B
+      fiscal_if_built <- grant_pv + sum((inc + flo + offt) * disc) + d$loan_face / max(d$p_invest_policy, 1e-9) * d$credit_subsidy_rate
+      rows[[length(rows) + 1]] <- data.frame(
+        plant = plant$label, package = pk, package_label = packages[[pk]]$label, price_scenario = pr_name, price = p$price,
+        npv_project_musd = cf_$npv_project / 1e6, irr_project = cf_$irr_project, npv_equity_musd = cf_$npv_equity / 1e6,
+        min_dscr = cf_$min_dscr, breakeven_price = pm_breakeven_price(plant, pol), revenue_cv = cf_$revenue_cv,
+        p_invest = d$p_invest_policy, p_invest_counterfactual = d$p_invest_counterfactual,
+        additionality = if (pk == cf) NA else d$additionality,
+        additional_capacity_t = if (pk == cf) NA else d$additional_capacity,
+        expected_fiscal_pv_musd = fiscal_if_built * d$p_invest_policy / 1e6,
+        fiscal_per_additional_t_usd = if (pk == cf || d$additional_capacity <= 0) NA else fiscal_if_built * d$p_invest_policy / d$additional_capacity,
+        loan_face_musd = d$loan_face / max(d$p_invest_policy, 1e-9) / 1e6, credit_subsidy_rate = d$credit_subsidy_rate,
+        price_floor_tail_annual_musd = cf_$fiscal$floor_tail_annual / 1e6, floor_prob_pay = cf_$fiscal$floor_prob_pay,
+        net_national_value_pv_musd = if (pk == cf) NA else d$net_national_value_pv / 1e6,
+        social_npv_per_plant_musd = d$social_npv_per_plant / 1e6,
+        # security value per tonne of plant output (PV, social rate) at which the plant breaks even for the nation
+        security_value_needed_per_t = max(0, -d$social_npv_per_plant) / sum(ifelse(op, cf_$output, 0) * disc),
+        deters_investment = pk != cf && d$p_invest_policy < d$p_invest_counterfactual)
+    }
+  }
+  do.call(rbind, rows)
 }
