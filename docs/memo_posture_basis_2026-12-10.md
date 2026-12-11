@@ -58,15 +58,17 @@ reported for all nine briefs, USA included.
   members hold an AIB role and that the rest join on presence or demand ("-" in the role column). The manifest entry
   lists them in `members_with_aib_role`.
 
-## The October legacy briefs
+## The October legacy briefs: withdrawn
 
-23 country memos in `dashboard/public/data/country` (AUT BEL BGR HRV CZE DNK FIN GRC HUN IRL ISR ITA LUX NLD NZL NOR
-POL PRT ROU SVK ESP SWE UKR) are schema-1 memos of 14 October on the three-stage sheets, flagged `stale: true`. The
-Explorer hides them, but their files (about 3.9 MB) ship in the public data, where a reviewer can reach them by URL.
-None reads the current method: no six stages, posture, AIB network or score-scale prize.
+23 country memos (AUT BEL BGR HRV CZE DNK FIN GRC HUN IRL ISR ITA LUX NLD NZL NOR POL PRT ROU SVK ESP SWE UKR) were
+schema-1 memos of 14 October on the three-stage sheets, flagged `stale: true`. The Explorer hid them, but their files
+(about 3.9 MB) shipped in the public data, where a reviewer could reach them by URL. None read the current method.
 
-**Recommendation: withdraw them before round 1, and rebuild only on demand.** Remove their memo files and manifest
-`memo` entries, keeping `dashboard/country-memos/<ISO>/memo.src.md` in git history. Rebuild a brief with `scripts/92`
-only for an economy NEIS puts in a reviewer's scope. Each needs a writer and verifier pass, and adds about 1.05 MB,
-so the Country-data budget (28 MB) must rise for more than a few. A rebuild of all 23 is about 24 MB and a week of
-writer and verifier passes, with no reviewer asking for them yet.
+They are **withdrawn** (2026-12-11, the user's decision): their 92 files are removed from
+`dashboard/public/data/country`, their manifest `memo` entries are null, and `counts.memos` is 9. scripts/88 carries
+a legacy memo forward only while its JSON file exists, so they stay out on later runs. Their sources stay in
+`dashboard/country-memos/<ISO>/` and in git history.
+
+To bring one back, write a brief with `scripts/92` (the writer, lint, verifier and publish loop), only for economies
+NEIS puts in a reviewer's scope. Each brief adds about 1.05 MB, so more than a few need a higher Country-data budget
+(28 MB).

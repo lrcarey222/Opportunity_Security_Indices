@@ -47,5 +47,5 @@ QUAD FAMILY COUNTS
   AUS Compete memo 4 bundle 4
   AUS Partner memo 13 bundle 13
 stated decisions checked 321; pair need codes checked 912
-stale legacy briefs not checked (hidden in the Explorer): 23 (AUT BEL BGR HRV CZE DNK FIN GRC HUN IRL ISR ITA LUX NLD NZL NOR POL PRT ROU SVK ESP SWE UKR)
+stale legacy briefs not checked (hidden in the Explorer): 0 ()
 problems 0
