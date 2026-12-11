@@ -1,0 +1,145 @@
+"year","tech","n"
+2010,"Batteries",42
+2011,"Batteries",46
+2012,"Batteries",35
+2013,"Batteries",49
+2014,"Batteries",35
+2015,"Batteries",24
+2016,"Batteries",30
+2017,"Batteries",48
+2018,"Batteries",42
+2019,"Batteries",29
+2020,"Batteries",65
+2021,"Batteries",65
+2022,"Batteries",150
+2023,"Batteries",231
+2024,"Batteries",186
+2025,"Batteries",249
+2010,"Electric Vehicles",75
+2011,"Electric Vehicles",68
+2012,"Electric Vehicles",64
+2013,"Electric Vehicles",59
+2014,"Electric Vehicles",52
+2015,"Electric Vehicles",62
+2016,"Electric Vehicles",68
+2017,"Electric Vehicles",55
+2018,"Electric Vehicles",72
+2019,"Electric Vehicles",78
+2020,"Electric Vehicles",111
+2021,"Electric Vehicles",147
+2022,"Electric Vehicles",270
+2023,"Electric Vehicles",345
+2024,"Electric Vehicles",293
+2025,"Electric Vehicles",385
+2010,"Solar",72
+2011,"Solar",73
+2012,"Solar",66
+2013,"Solar",81
+2014,"Solar",67
+2015,"Solar",71
+2016,"Solar",68
+2017,"Solar",69
+2018,"Solar",76
+2019,"Solar",72
+2020,"Solar",109
+2021,"Solar",105
+2022,"Solar",188
+2023,"Solar",251
+2024,"Solar",271
+2025,"Solar",342
+2010,"Wind",78
+2011,"Wind",68
+2012,"Wind",67
+2013,"Wind",66
+2014,"Wind",66
+2015,"Wind",71
+2016,"Wind",75
+2017,"Wind",44
+2018,"Wind",67
+2019,"Wind",74
+2020,"Wind",123
+2021,"Wind",102
+2022,"Wind",159
+2023,"Wind",212
+2024,"Wind",220
+2025,"Wind",324
+2010,"Electric Grid",82
+2011,"Electric Grid",73
+2012,"Electric Grid",66
+2013,"Electric Grid",77
+2014,"Electric Grid",64
+2015,"Electric Grid",99
+2016,"Electric Grid",95
+2017,"Electric Grid",58
+2018,"Electric Grid",85
+2019,"Electric Grid",65
+2020,"Electric Grid",120
+2021,"Electric Grid",121
+2022,"Electric Grid",237
+2023,"Electric Grid",252
+2024,"Electric Grid",256
+2025,"Electric Grid",388
+2010,"Nuclear",31
+2011,"Nuclear",23
+2012,"Nuclear",30
+2013,"Nuclear",32
+2014,"Nuclear",28
+2015,"Nuclear",16
+2016,"Nuclear",16
+2017,"Nuclear",15
+2018,"Nuclear",12
+2019,"Nuclear",6
+2020,"Nuclear",25
+2021,"Nuclear",9
+2022,"Nuclear",55
+2023,"Nuclear",56
+2024,"Nuclear",74
+2025,"Nuclear",106
+2010,"Gas",103
+2011,"Gas",85
+2012,"Gas",95
+2013,"Gas",115
+2014,"Gas",94
+2015,"Gas",100
+2016,"Gas",100
+2017,"Gas",60
+2018,"Gas",92
+2019,"Gas",81
+2020,"Gas",116
+2021,"Gas",87
+2022,"Gas",193
+2023,"Gas",130
+2024,"Gas",150
+2025,"Gas",248
+2010,"Oil",111
+2011,"Oil",93
+2012,"Oil",96
+2013,"Oil",118
+2014,"Oil",95
+2015,"Oil",100
+2016,"Oil",84
+2017,"Oil",55
+2018,"Oil",84
+2019,"Oil",85
+2020,"Oil",127
+2021,"Oil",98
+2022,"Oil",226
+2023,"Oil",154
+2024,"Oil",163
+2025,"Oil",272
+2010,"Coal",40
+2011,"Coal",25
+2012,"Coal",33
+2013,"Coal",41
+2014,"Coal",36
+2015,"Coal",25
+2016,"Coal",23
+2017,"Coal",20
+2018,"Coal",19
+2019,"Coal",17
+2020,"Coal",31
+2021,"Coal",23
+2022,"Coal",64
+2023,"Coal",74
+2024,"Coal",66
+2025,"Coal",87

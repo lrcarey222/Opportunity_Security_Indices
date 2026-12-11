@@ -1,0 +1,8 @@
+"step","outcome","variable","n","units","estimate","se_cv3","p_boot"
+"0 First-run design: collected level, WDI own tariff, unweighted, deficit share, asinh FDI, log imports control","tri","mkt_tariff",531,21,1.87467645366467,1.96154153524387,0.2685
+"1 + statutory level, 4 December 2026 (corrected rates)","tri_stat","mkt_tariff",622,21,1.8027388882151,0.987401139864618,0.1059
+"2 + WITS tariff on US goods (China without retaliation)","tri_stat","mkt_access_wits",622,21,3.07515789759229,1.21638489284741,0.0212
+"3 + the 2025-26 change instead of the level","d_tri_stat","mkt_access_wits",622,21,3.08307790813207,0.958040813304302,0.0019
+"4 + R1 measures and weights (rule rate, FDI, unit distance, no imports control, shared lines once)","d_tri_stat","mkt_access_wits",622,21,2.77286761097769,0.761836356326948,0.0046
+"5 + China's retaliatory tariffs, FDI rank (R2 measures)","d_tri_stat","mkt_access",622,21,1.09145256488444,4.54446514704845,0.2781
+"6 + partner-specific part of the change (R2 primary)","d_spec","mkt_access",622,21,1.33477081054018,1.09262669636168,0.0407

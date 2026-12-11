@@ -1,0 +1,38 @@
+"spec","label","kind","post_hoc"
+"main","Main specification","main",FALSE
+"collected","Collected duty, August 2026 (the pre-registered outcome)","outcome",FALSE
+"stat_aug","Statutory rates on 15 August 2026","outcome",FALSE
+"adcvd","Statutory rates plus AD/CVD cash deposits","outcome",FALSE
+"no232","Without the 2025-26 Section 232 actions","instrument",FALSE
+"no301","Without the 2025-26 Section 301 actions","instrument",FALSE
+"excl232_lines","Section 232 lines left out (total change and level)","instrument",FALSE
+"added_tri","TRI of the added duty alone (total change)","outcome-form",FALSE
+"sq_change","Change in the mean squared rate (total change)","outcome-form",FALSE
+"pre_2024","Pre-period: the 2024 index (an explanation of 2025-26 should not explain it)","pre-period",FALSE
+"no_china","Without China","sample",FALSE
+"no_usmca","Without Canada and Mexico","sample",FALSE
+"no_russia","Without Russia","sample",FALSE
+"unweighted","Shared lines not down-weighted","sample",FALSE
+"geo_fp2024","UN-vote distance, 2024","measure",FALSE
+"geo_fp2025","UN-vote distance, 2025","measure",FALSE
+"geo_country","UN-vote distance by country, not policy unit","measure",FALSE
+"access_china_mfn","China's tariff on US goods without retaliation (WITS)","measure",FALSE
+"access_manuf","Tariff on US manufactures (weighted)","measure",FALSE
+"access_simple","Tariff on US manufactures (simple average)","measure",FALSE
+"access_wdi","Partner's own trade-weighted applied tariff (WDI; first run)","measure",FALSE
+"access_mfn","Partner's MFN simple average (WTO)","measure",FALSE
+"balance_share","Deficit share (M - X) / (M + X), not the April 2025 rule","measure",FALSE
+"balance_country","Deficit share by country for EU members","measure",FALSE
+"deal","Deal indicator instead of pledge size","measure",FALSE
+"pledge_linked","Only pledges tied to tariff deals","measure",FALSE
+"fdi_log","FDI as log position (negative at zero)","measure",FALSE
+"fdi_immediate","FDI by immediate investor (log)","measure",FALSE
+"fdi_asinh","FDI as asinh (first run)","measure",FALSE
+"cmfdi_all","Clean-tech projects of all years","measure",FALSE
+"cp_engine","Competitive position with 2025 momentum (engine score)","measure",FALSE
+"need_2026","US supply-chain need on Jan-Aug 2026 trade","measure",FALSE
+"vuln_china_share","Vulnerability as the coercive share of US imports","measure",FALSE
+"deploy_demand","Deployment as demand adequacy alone","measure",FALSE
+"dyad_imports","With log dyad imports (pre-registered control, post-treatment)","post-treatment",FALSE
+"tier_controls","With the 2026 Section 301 tier and cap dummies (post hoc)","control",TRUE
+"gdp_control","With log GDP per capita (post hoc)","control",TRUE
