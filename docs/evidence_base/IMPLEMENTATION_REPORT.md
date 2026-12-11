@@ -152,5 +152,4 @@ holes are production support (price floors, CfDs, revenue guarantees), construct
 * **Parameters:** 31 in the registry; 26 are blocked pending review and 5 are data gaps. Investment additionality
   (51% of solar additions inframarginal), disruption effects and project completion now cite estimates. None is
   model-ready.
-* **Pending:** the instrument review's new section 9 is in `INSTRUMENT_EFFECTIVENESS_REVIEW_section9_pending.md`,
-  because the main file was open in Word. Append it once the file is closed.
+* **Instrument review:** section 9 (waves 2-3 updates) was appended to `INSTRUMENT_EFFECTIVENESS_REVIEW.md` on 2026-12-11.
