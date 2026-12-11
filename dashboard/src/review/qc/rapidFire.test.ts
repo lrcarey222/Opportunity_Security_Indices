@@ -278,9 +278,9 @@ describe.skipIf(!HAVE_REAL || !existsSync(YML))('config/review/rapid_fire.yml on
     expect(caseOverlaps({ kind: 'posture_cell', key: { iso3: 'DEU', tech: 'Nuclear', stage: 'Deployment' } }, cases, decoded.aib?.doc ?? null)).toEqual([]);
   });
 
-  it('keeps the designed mix: 28 statements (RF_008 and RF_003 retired), every product, at least 10 calling for restraint', () => {
+  it('keeps the designed mix: 29 statements (RF_008 and RF_003 retired, RF_034 added), every product, at least 10 calling for restraint', () => {
     const s = built.file!.statements;
-    expect(s).toHaveLength(28);
+    expect(s).toHaveLength(29);
     const by = (p: string) => s.filter((x) => x.product === p).length;
     expect(by('country')).toBeGreaterThanOrEqual(8);
     expect(by('sector')).toBeGreaterThanOrEqual(5);

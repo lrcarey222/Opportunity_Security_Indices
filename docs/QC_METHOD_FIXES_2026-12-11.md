@@ -20,8 +20,8 @@ Bundle QC: 0 failures, golden 35 of 35. Review data rebuilt: 23 cases, 29 rapid-
 | GC_025 AUS EV/Extraction | Preserve | Preserve | Preserve | Unchanged; passes |
 | GC_010 IDN Batteries/Extraction | investigate | Watch, home share missing | Watch, home share **0.145** (nickel), need 0.596 | Question answered; draft, pending NEIS |
 | GC_026 IND Solar/Components | Catch Up or Preserve | Partner | **Preserve** | Target reached; re-approved |
-| GC_027 IND Solar/Refining | Catch Up | Preserve | **Watch** | Not reached; see question 2 |
-| GC_011 BEL Oil/Extraction | not Secure | Secure | **Secure** (need 0.929) | Not reached; see question 1 |
+| GC_027 IND Solar/Refining | Catch Up | Preserve | **Watch** | Not reached; NEIS accepted Watch on 2026-12-11 and it is re-approved (section 8) |
+| GC_011 BEL Oil/Extraction | not Secure | Secure | **Secure** (need 0.929) | NEIS accepted Secure on 2026-12-11 and it is re-approved (section 8) |
 | GC_031 polysilicon (AIB) | investigate | LOW INTERVENTION | **BUILD** | Question answered; draft, pending NEIS |
 
 ## 2. The five fixes
@@ -149,7 +149,7 @@ and next-generation layers of FRA, IND, THA and VNM (Catch Up → Preserve); and
 2. **India solar refining (GC_027).** The strict bar removes Preserve, and the large yard then gives Watch. Catch Up
    needs a high prize, and the prize is 0.576, under 0.6 (a home-market lift of a world node prize of 0.20). Should
    the home-market prize for this node change, or is Watch acceptable?
-3. **Draft re-approvals:** GC_008, GC_010, GC_011, GC_015, GC_019, GC_027 and GC_031.
+3. **Draft re-approvals:** GC_008, GC_010, GC_015, GC_019 and GC_031. (GC_011 and GC_027 were settled on 2026-12-11; section 8.)
 4. **Review campaign:** three case answers change (CASE_003, CASE_005, CASE_016). The campaign is still a draft, so the
    rebuild is allowed. If reviewers have already been briefed on these cases, they need the new snapshots.
 
@@ -215,17 +215,19 @@ default. **10 cells change** (`posture_cell_changes_leeway.csv`), all at Refinin
 **GC_027 stays Watch.** India's prize, 0.576, is within the leeway, and India is Preserve in solar Components, so the
 prize now counts as high. But the cell's large-yard case (6 commodity signals) is decided before the prize is read.
 Catch Up needs the leeway to set aside the large-yard Watch too (`lifts_large_yard: true`). A dry run of that setting
-moves 58 cells, among them Electric Grid Refining in about 30 economies, whose prize is 0.552 everywhere. It is left
-off, and GC_027 stays a draft, pending NEIS.
+moves 58 cells, among them Electric Grid Refining in about 30 economies, whose prize is 0.552 everywhere. NEIS accepted
+Watch ("Acceptable"): the setting stays off, and GC_027 is re-approved as Watch on `rel-1e35982a6636`, with a
+`neis_decision` note in place of its `neis_target`.
 
 **Golden, review and rapid fire.**
 
-- **Golden:** 35 of 35 pass. GC_011 is re-approved.
+- **Golden:** 35 of 35 pass. GC_011 (Secure) and GC_027 (Watch) are re-approved on the NEIS decisions.
 - **Review cases:** no case answer changes.
 - **Rapid fire:** RF_003 ("the United States should rely on trusted partners for refined wind-turbine materials") is
   now false. The cell is Catch Up through the leeway, which its own note had flagged as a knife-edge. RF_003 is retired,
-  so 28 statements remain, 12 of them calling for restraint. Adding a replacement statement is left to the review
-  owner. RF_026's basis moves (0.7122 → 0.7114).
+  and NEIS asked for a replacement: RF_034 ("The United Kingdom should rely on trusted partners for coal-power
+  equipment rather than build it at home"; GBR Coal Assembly, Partner, high confidence, stable on every sensitivity
+  spec). 29 statements, 13 calling for restraint. RF_026's basis moves (0.7122 → 0.7114).
 
 **Briefs and memos.** PR #411 rebuilt them on posture 0c79f765. Its `check:memos` guard will flag them once this lands,
 so #411 must be re-run on the new posture after #415 merges.

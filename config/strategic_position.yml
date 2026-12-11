@@ -551,8 +551,9 @@ decision_framework:
   # Downstream-linkage leeway on the prize bar (NEIS 2026-12-10, GC_027): a prize within `band` below prize_threshold
   # counts as high where the same economy is Preserve or Catch Up at a later stage of the same technology among
   # downstream_stages (its choice before any leeway, so the leeway never cascades). A market-only capped prize never
-  # qualifies. lifts_large_yard: the leeway also sets aside a large-yard Watch (off: the large-yard case is decided
-  # before the prize is read, so a large-yard Watch stays Watch).
+  # qualifies. lifts_large_yard: the leeway also sets aside a large-yard Watch. Off (NEIS 2026-12-11, GC_027: Watch is
+  # acceptable for India solar refining; turning it on would move 58 cells): the large-yard case is decided before the
+  # prize is read, so a large-yard Watch stays Watch.
   prize_leeway:
     enabled: true
     band: 0.05

@@ -43,7 +43,7 @@
       },
       "created_at": "2027-01-20T09:21:00.000Z",
       "submitted_at": "2027-01-20T09:21:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -104,7 +104,7 @@
       },
       "created_at": "2027-01-20T09:42:00.000Z",
       "submitted_at": "2027-01-20T09:42:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -167,7 +167,7 @@
       },
       "created_at": "2027-01-20T10:03:00.000Z",
       "submitted_at": "2027-01-20T10:03:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -229,7 +229,7 @@
       },
       "created_at": "2027-01-20T10:24:00.000Z",
       "submitted_at": "2027-01-20T10:24:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -293,7 +293,7 @@
       },
       "created_at": "2027-01-20T10:45:00.000Z",
       "submitted_at": "2027-01-20T10:45:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -354,7 +354,7 @@
       },
       "created_at": "2027-01-20T11:06:00.000Z",
       "submitted_at": "2027-01-20T11:06:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -413,7 +413,7 @@
       },
       "created_at": "2027-01-20T11:27:00.000Z",
       "submitted_at": "2027-01-20T11:27:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -477,7 +477,7 @@
       },
       "created_at": "2027-01-20T11:48:00.000Z",
       "submitted_at": "2027-01-20T11:48:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -543,7 +543,7 @@
       },
       "created_at": "2027-01-20T12:02:00.000Z",
       "submitted_at": "2027-01-20T12:02:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": {
         "url": "/countries/KOR?node=Batteries|Components",
@@ -570,7 +570,7 @@
           "strategic": null,
           "memos": null
         },
-        "app_commit": "5ea6f5b1",
+        "app_commit": "4edc9111",
         "captured_at": "2027-01-20T11:55:00.000Z"
       },
       "payload": {
@@ -625,7 +625,7 @@
       },
       "created_at": "2027-01-20T12:09:00.000Z",
       "submitted_at": "2027-01-20T12:09:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": {
         "url": "/countries/KOR?node=Batteries|Components",
@@ -652,7 +652,7 @@
           "strategic": null,
           "memos": null
         },
-        "app_commit": "5ea6f5b1",
+        "app_commit": "4edc9111",
         "captured_at": "2027-01-20T11:55:00.000Z"
       },
       "payload": {
@@ -708,7 +708,7 @@
       },
       "created_at": "2027-01-20T12:23:00.000Z",
       "submitted_at": "2027-01-20T12:23:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": {
         "url": "/countries/KOR?node=Batteries|Components",
@@ -735,7 +735,7 @@
           "strategic": null,
           "memos": null
         },
-        "app_commit": "5ea6f5b1",
+        "app_commit": "4edc9111",
         "captured_at": "2027-01-20T12:16:00.000Z"
       },
       "payload": {
@@ -788,7 +788,7 @@
       },
       "created_at": "2027-01-20T12:37:00.000Z",
       "submitted_at": "2027-01-20T12:37:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": {
         "url": "/countries/KOR?node=Batteries|Components",
@@ -815,7 +815,7 @@
           "strategic": null,
           "memos": null
         },
-        "app_commit": "5ea6f5b1",
+        "app_commit": "4edc9111",
         "captured_at": "2027-01-20T12:30:00.000Z"
       },
       "payload": {
@@ -868,7 +868,7 @@
       },
       "created_at": "2027-01-20T12:51:00.000Z",
       "submitted_at": "2027-01-20T12:51:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": {
         "url": "/countries/KOR?node=Batteries|Components",
@@ -895,7 +895,7 @@
           "strategic": null,
           "memos": null
         },
-        "app_commit": "5ea6f5b1",
+        "app_commit": "4edc9111",
         "captured_at": "2027-01-20T12:44:00.000Z"
       },
       "payload": {
@@ -946,7 +946,7 @@
       },
       "created_at": "2027-01-20T13:05:00.000Z",
       "submitted_at": "2027-01-20T13:05:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": {
         "url": "/countries/KOR?node=Batteries|Components",
@@ -973,7 +973,7 @@
           "strategic": null,
           "memos": null
         },
-        "app_commit": "5ea6f5b1",
+        "app_commit": "4edc9111",
         "captured_at": "2027-01-20T12:58:00.000Z"
       },
       "payload": {
@@ -1028,7 +1028,7 @@
       },
       "created_at": "2027-01-20T13:12:00.000Z",
       "submitted_at": "2027-01-20T13:12:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1075,7 +1075,7 @@
       },
       "created_at": "2027-01-20T13:19:00.000Z",
       "submitted_at": "2027-01-20T13:19:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1122,7 +1122,7 @@
       },
       "created_at": "2027-01-20T13:26:00.000Z",
       "submitted_at": "2027-01-20T13:26:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1171,7 +1171,7 @@
       },
       "created_at": "2027-01-20T13:33:00.000Z",
       "submitted_at": "2027-01-20T13:33:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1220,7 +1220,7 @@
       },
       "created_at": "2027-01-20T13:40:00.000Z",
       "submitted_at": "2027-01-20T13:40:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1267,7 +1267,7 @@
       },
       "created_at": "2027-01-20T13:47:00.000Z",
       "submitted_at": "2027-01-20T13:47:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1316,7 +1316,7 @@
       },
       "created_at": "2027-01-20T13:54:00.000Z",
       "submitted_at": "2027-01-20T13:54:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1362,7 +1362,7 @@
       },
       "created_at": "2027-01-20T14:01:00.000Z",
       "submitted_at": "2027-01-20T14:01:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1410,7 +1410,7 @@
       },
       "created_at": "2027-01-20T14:08:00.000Z",
       "submitted_at": "2027-01-20T14:08:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1458,7 +1458,7 @@
       },
       "created_at": "2027-01-20T14:15:00.000Z",
       "submitted_at": "2027-01-20T14:15:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1504,7 +1504,7 @@
       },
       "created_at": "2027-01-20T14:22:00.000Z",
       "submitted_at": "2027-01-20T14:22:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1552,7 +1552,7 @@
       },
       "created_at": "2027-01-20T14:29:00.000Z",
       "submitted_at": "2027-01-20T14:29:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1598,7 +1598,7 @@
       },
       "created_at": "2027-01-20T14:36:00.000Z",
       "submitted_at": "2027-01-20T14:36:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1646,7 +1646,7 @@
       },
       "created_at": "2027-01-20T14:43:00.000Z",
       "submitted_at": "2027-01-20T14:43:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1694,7 +1694,7 @@
       },
       "created_at": "2027-01-20T14:50:00.000Z",
       "submitted_at": "2027-01-20T14:50:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1740,7 +1740,7 @@
       },
       "created_at": "2027-01-20T14:57:00.000Z",
       "submitted_at": "2027-01-20T14:57:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1786,7 +1786,7 @@
       },
       "created_at": "2027-01-20T15:04:00.000Z",
       "submitted_at": "2027-01-20T15:04:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1832,7 +1832,7 @@
       },
       "created_at": "2027-01-20T15:11:00.000Z",
       "submitted_at": "2027-01-20T15:11:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1880,7 +1880,7 @@
       },
       "created_at": "2027-01-20T15:18:00.000Z",
       "submitted_at": "2027-01-20T15:18:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1928,7 +1928,7 @@
       },
       "created_at": "2027-01-20T15:25:00.000Z",
       "submitted_at": "2027-01-20T15:25:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -1976,7 +1976,7 @@
       },
       "created_at": "2027-01-20T15:32:00.000Z",
       "submitted_at": "2027-01-20T15:32:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -2029,7 +2029,7 @@
       },
       "created_at": "2027-01-20T15:39:00.000Z",
       "submitted_at": "2027-01-20T15:39:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -2080,7 +2080,7 @@
       },
       "created_at": "2027-01-20T16:00:00.000Z",
       "submitted_at": "2027-01-20T16:00:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -2152,7 +2152,7 @@
       },
       "created_at": "2027-01-20T16:21:00.000Z",
       "submitted_at": "2027-01-20T16:21:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -2245,7 +2245,7 @@
       },
       "created_at": "2027-01-20T16:42:00.000Z",
       "submitted_at": "2027-01-20T16:42:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -2339,7 +2339,7 @@
       },
       "created_at": "2027-01-20T17:03:00.000Z",
       "submitted_at": "2027-01-20T17:03:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -2421,7 +2421,7 @@
       },
       "created_at": "2027-01-20T17:24:00.000Z",
       "submitted_at": "2027-01-20T17:24:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -2515,7 +2515,7 @@
       },
       "created_at": "2027-01-20T17:45:00.000Z",
       "submitted_at": "2027-01-20T17:45:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -2612,7 +2612,7 @@
       },
       "created_at": "2027-01-20T18:06:00.000Z",
       "submitted_at": "2027-01-20T18:06:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -2698,7 +2698,7 @@
       },
       "created_at": "2027-01-20T18:27:00.000Z",
       "submitted_at": "2027-01-20T18:27:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -2795,7 +2795,7 @@
       },
       "created_at": "2027-01-20T18:48:00.000Z",
       "submitted_at": "2027-01-20T18:48:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -2889,7 +2889,7 @@
       },
       "created_at": "2027-01-20T19:09:00.000Z",
       "submitted_at": "2027-01-20T19:09:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -2962,7 +2962,7 @@
       },
       "created_at": "2027-01-20T19:30:00.000Z",
       "submitted_at": "2027-01-20T19:30:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -3059,7 +3059,7 @@
       },
       "created_at": "2027-01-20T19:51:00.000Z",
       "submitted_at": "2027-01-20T19:51:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -3155,7 +3155,7 @@
       },
       "created_at": "2027-01-20T20:12:00.000Z",
       "submitted_at": "2027-01-20T20:12:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -3238,7 +3238,7 @@
       },
       "created_at": "2027-01-20T20:33:00.000Z",
       "submitted_at": "2027-01-20T20:33:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
@@ -3296,7 +3296,7 @@
       }
     },
     {
-      "submission_id": "SUB-DEMO-6fb1623a-5b06-4d52-a0d8-5c41989dc24c",
+      "submission_id": "SUB-DEMO-94a9b814-23c1-4193-a997-68cea2455c56",
       "schema": "aib-review-submission",
       "schema_version": 1,
       "campaign_id": "aib_qc_2027_round1",
@@ -3323,264 +3323,273 @@
       },
       "created_at": "2027-02-03T09:11:00.000Z",
       "submitted_at": "2027-02-03T09:11:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
-        "set_sha256": "fc4d33e921ef66119c8f638877dcb0929bb4ac7c91d7e5f0c7fccfa91be5c9f2",
+        "set_sha256": "986505e8c948e819a28bf741bc752b5d7cb2a03246ad13de1647ec301f833e72",
         "order": [
-          "RF_013",
+          "RF_007",
+          "RF_024",
+          "RF_030",
+          "RF_033",
+          "RF_028",
+          "RF_002",
           "RF_004",
-          "RF_032",
-          "RF_009",
-          "RF_001",
-          "RF_026",
+          "RF_013",
+          "RF_023",
           "RF_022",
+          "RF_015",
+          "RF_026",
+          "RF_019",
+          "RF_016",
+          "RF_009",
+          "RF_017",
+          "RF_005",
+          "RF_014",
+          "RF_001",
+          "RF_034",
+          "RF_031",
           "RF_012",
           "RF_021",
-          "RF_005",
-          "RF_007",
-          "RF_028",
-          "RF_016",
-          "RF_014",
-          "RF_027",
-          "RF_006",
-          "RF_023",
-          "RF_010",
-          "RF_030",
-          "RF_002",
-          "RF_019",
-          "RF_024",
-          "RF_031",
-          "RF_029",
-          "RF_017",
           "RF_011",
-          "RF_015",
-          "RF_033"
+          "RF_010",
+          "RF_032",
+          "RF_027",
+          "RF_029",
+          "RF_006"
         ],
         "entries": [
           {
-            "statement_id": "RF_013",
-            "statement_sha256": "e89719f86f7ca1da66bc9ea361f7eb4db4c1edfce215555195291671503dee7f",
+            "statement_id": "RF_007",
+            "statement_sha256": "72e5ed10f3457b63e0c1444c79d1706b930289a5eacd7f4ecf638885e5450bd5",
             "answer": "neutral",
             "position": 1,
             "response_ms": 6908,
             "comment": null
           },
           {
-            "statement_id": "RF_004",
-            "statement_sha256": "12d137367d06d468be3762d14c6d448a44be9a9f454285fe963b46d1d2604bbf",
+            "statement_id": "RF_024",
+            "statement_sha256": "e550d38d9653d94e330d370a67ba645ee0a2d511995af1cf823ba333e0d13153",
             "answer": "neutral",
             "position": 2,
             "response_ms": 7431,
             "comment": null
           },
           {
-            "statement_id": "RF_032",
-            "statement_sha256": "66978083d6b8fdf424658b89764f318e0ff2a9b09f9edc9ec51318dea79a3bbf",
+            "statement_id": "RF_030",
+            "statement_sha256": "3e01af961c7326dbe40cebd4f8b707194f695da5f1b1ac5fd5147472a0f50cf9",
             "answer": "neutral",
             "position": 3,
             "response_ms": 3628,
             "comment": null
           },
           {
-            "statement_id": "RF_009",
-            "statement_sha256": "2debfed7a9a7268be7166f5db0a5fc2c8e0f1c1f0f8588b10d4eaab71c1fb506",
+            "statement_id": "RF_033",
+            "statement_sha256": "10fbd39fcd8e817b68ce8ecb09431b1098328edc8c4b47d8bab42b2c7af10b25",
             "answer": "neutral",
             "position": 4,
             "response_ms": 5982,
             "comment": null
           },
           {
-            "statement_id": "RF_001",
-            "statement_sha256": "9216325bcc319045e8c799f56ae7c96cf07f549d309025352b58c50a6927bd93",
-            "answer": "neutral",
-            "position": 5,
-            "response_ms": 2708,
-            "comment": "[synthetic] the share counts re-exports as supply"
-          },
-          {
-            "statement_id": "RF_026",
-            "statement_sha256": "f5456df9858adc0a7a0b99bdf336de0e9c1b05b8fa45a0649c04b3bb70d7623a",
-            "answer": "neutral",
-            "position": 6,
-            "response_ms": 3775,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_022",
-            "statement_sha256": "6054ac71fd4ff0bd6a7dcc1eee05376b60047f1952f1dc7ba8df399fc1d557d4",
-            "answer": "neutral",
-            "position": 7,
-            "response_ms": 4706,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_012",
-            "statement_sha256": "ecbecce8192f23c34334e4e49e27e0137896a7b61e6edc5d77a23540b0222003",
-            "answer": "neutral",
-            "position": 8,
-            "response_ms": 2601,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_021",
-            "statement_sha256": "0745d09c20b9891813594d1958a5fee3ddb1a2cbd95220035a387e32dab25a28",
-            "answer": "neutral",
-            "position": 9,
-            "response_ms": 5981,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_005",
-            "statement_sha256": "d07032ff4e1edb8eaecc90c67e49e23038cdd5b5061a67df0ac52d1a800756ab",
-            "answer": "neutral",
-            "position": 10,
-            "response_ms": 2975,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_007",
-            "statement_sha256": "72e5ed10f3457b63e0c1444c79d1706b930289a5eacd7f4ecf638885e5450bd5",
-            "answer": "neutral",
-            "position": 11,
-            "response_ms": 6654,
-            "comment": null
-          },
-          {
             "statement_id": "RF_028",
             "statement_sha256": "8ce522bd36268c9b815bd3cdf66c91aeaed8c210e9e5e668b1edf8bcceef376e",
             "answer": "neutral",
-            "position": 12,
-            "response_ms": 2262,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_016",
-            "statement_sha256": "235a0b8a5723d998f2a96c1052502f3ad761f17c3206d5eba6543d301fd4c0ad",
-            "answer": "neutral",
-            "position": 13,
-            "response_ms": 6288,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_014",
-            "statement_sha256": "f0756aef213e81e94a0db63ee5835a7186ffcb424577b26d16f3235da41d1963",
-            "answer": "neutral",
-            "position": 14,
-            "response_ms": 1535,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_027",
-            "statement_sha256": "eb5888a3d48659144ca36d8c55572b1143f3a0aad735a1a73527f043f5c5c3e5",
-            "answer": "neutral",
-            "position": 15,
-            "response_ms": 6420,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_006",
-            "statement_sha256": "febfeb17b9186fc88fe8e9a2079a870fac100a759e6a6b561653b11f5aa10fcc",
-            "answer": "neutral",
-            "position": 16,
-            "response_ms": 5705,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_023",
-            "statement_sha256": "e3ec14dda6bbdbc927106b35965ad9d27d3d511b6a3be50833daa6e437f69b9b",
-            "answer": "neutral",
-            "position": 17,
-            "response_ms": 2383,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_010",
-            "statement_sha256": "5c269f1c39746caec29ca336ab4350bb4633516ad6d82af33aa7d0fdca3b3249",
-            "answer": "neutral",
-            "position": 18,
-            "response_ms": 3177,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_030",
-            "statement_sha256": "3e01af961c7326dbe40cebd4f8b707194f695da5f1b1ac5fd5147472a0f50cf9",
-            "answer": "neutral",
-            "position": 19,
-            "response_ms": 5706,
+            "position": 5,
+            "response_ms": 2708,
             "comment": null
           },
           {
             "statement_id": "RF_002",
             "statement_sha256": "37b19c6a08609f2ad6c0645ab0131f1d45b7c3b2713c23404cb485ded9813027",
             "answer": "neutral",
-            "position": 20,
-            "response_ms": 2681,
+            "position": 6,
+            "response_ms": 3775,
             "comment": null
           },
           {
-            "statement_id": "RF_019",
-            "statement_sha256": "6f972e354f36bb57028b77d3a7a50f105eb12af5566a36cfaee3c0266619dff7",
+            "statement_id": "RF_004",
+            "statement_sha256": "12d137367d06d468be3762d14c6d448a44be9a9f454285fe963b46d1d2604bbf",
             "answer": "neutral",
-            "position": 21,
-            "response_ms": 6073,
+            "position": 7,
+            "response_ms": 4706,
             "comment": null
           },
           {
-            "statement_id": "RF_024",
-            "statement_sha256": "e550d38d9653d94e330d370a67ba645ee0a2d511995af1cf823ba333e0d13153",
+            "statement_id": "RF_013",
+            "statement_sha256": "e89719f86f7ca1da66bc9ea361f7eb4db4c1edfce215555195291671503dee7f",
             "answer": "neutral",
-            "position": 22,
-            "response_ms": 4419,
+            "position": 8,
+            "response_ms": 2601,
             "comment": null
           },
           {
-            "statement_id": "RF_031",
-            "statement_sha256": "40744820df748f412ce8a1231feca0a1ce1645d1a39f17c2e2be8bc10d5a7bd8",
+            "statement_id": "RF_023",
+            "statement_sha256": "e3ec14dda6bbdbc927106b35965ad9d27d3d511b6a3be50833daa6e437f69b9b",
             "answer": "neutral",
-            "position": 23,
-            "response_ms": 5582,
+            "position": 9,
+            "response_ms": 5981,
             "comment": null
           },
           {
-            "statement_id": "RF_029",
-            "statement_sha256": "88c05ad50ce0f7b4b5e6a7c44fc1716018fb6185c80bd2bbfc986ea1c2f1d911",
+            "statement_id": "RF_022",
+            "statement_sha256": "6054ac71fd4ff0bd6a7dcc1eee05376b60047f1952f1dc7ba8df399fc1d557d4",
             "answer": "neutral",
-            "position": 24,
-            "response_ms": 6926,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_017",
-            "statement_sha256": "b173bb55d4f2d587329b3f7a54a84d286ecc5c196f98987d88a3fa6b637cfadf",
-            "answer": "neutral",
-            "position": 25,
-            "response_ms": 4095,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_011",
-            "statement_sha256": "5fb9ed29684dfe290faf658b1c4437a43735c52e3cbb59f9eaf174ed9b4ccc65",
-            "answer": "neutral",
-            "position": 26,
-            "response_ms": 5344,
+            "position": 10,
+            "response_ms": 2975,
             "comment": null
           },
           {
             "statement_id": "RF_015",
             "statement_sha256": "d5e2a6875ed1b58480e7dd3cd1e984da10ba7f8360ab419a971a7bdd155c6904",
             "answer": "neutral",
+            "position": 11,
+            "response_ms": 6654,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_026",
+            "statement_sha256": "f5456df9858adc0a7a0b99bdf336de0e9c1b05b8fa45a0649c04b3bb70d7623a",
+            "answer": "neutral",
+            "position": 12,
+            "response_ms": 2262,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_019",
+            "statement_sha256": "6f972e354f36bb57028b77d3a7a50f105eb12af5566a36cfaee3c0266619dff7",
+            "answer": "neutral",
+            "position": 13,
+            "response_ms": 6288,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_016",
+            "statement_sha256": "235a0b8a5723d998f2a96c1052502f3ad761f17c3206d5eba6543d301fd4c0ad",
+            "answer": "neutral",
+            "position": 14,
+            "response_ms": 1535,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_009",
+            "statement_sha256": "2debfed7a9a7268be7166f5db0a5fc2c8e0f1c1f0f8588b10d4eaab71c1fb506",
+            "answer": "neutral",
+            "position": 15,
+            "response_ms": 6420,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_017",
+            "statement_sha256": "b173bb55d4f2d587329b3f7a54a84d286ecc5c196f98987d88a3fa6b637cfadf",
+            "answer": "neutral",
+            "position": 16,
+            "response_ms": 5705,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_005",
+            "statement_sha256": "d07032ff4e1edb8eaecc90c67e49e23038cdd5b5061a67df0ac52d1a800756ab",
+            "answer": "neutral",
+            "position": 17,
+            "response_ms": 2383,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_014",
+            "statement_sha256": "f0756aef213e81e94a0db63ee5835a7186ffcb424577b26d16f3235da41d1963",
+            "answer": "neutral",
+            "position": 18,
+            "response_ms": 3177,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_001",
+            "statement_sha256": "9216325bcc319045e8c799f56ae7c96cf07f549d309025352b58c50a6927bd93",
+            "answer": "neutral",
+            "position": 19,
+            "response_ms": 5706,
+            "comment": "[synthetic] the share counts re-exports as supply"
+          },
+          {
+            "statement_id": "RF_034",
+            "statement_sha256": "63696939c62503d91fe9763168f3967606c5870492f3bd5f8c95ce7ecb71b3c1",
+            "answer": "neutral",
+            "position": 20,
+            "response_ms": 2681,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_031",
+            "statement_sha256": "40744820df748f412ce8a1231feca0a1ce1645d1a39f17c2e2be8bc10d5a7bd8",
+            "answer": "neutral",
+            "position": 21,
+            "response_ms": 6073,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_012",
+            "statement_sha256": "ecbecce8192f23c34334e4e49e27e0137896a7b61e6edc5d77a23540b0222003",
+            "answer": "neutral",
+            "position": 22,
+            "response_ms": 4419,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_021",
+            "statement_sha256": "0745d09c20b9891813594d1958a5fee3ddb1a2cbd95220035a387e32dab25a28",
+            "answer": "neutral",
+            "position": 23,
+            "response_ms": 5582,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_011",
+            "statement_sha256": "5fb9ed29684dfe290faf658b1c4437a43735c52e3cbb59f9eaf174ed9b4ccc65",
+            "answer": "neutral",
+            "position": 24,
+            "response_ms": 6926,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_010",
+            "statement_sha256": "5c269f1c39746caec29ca336ab4350bb4633516ad6d82af33aa7d0fdca3b3249",
+            "answer": "neutral",
+            "position": 25,
+            "response_ms": 4095,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_032",
+            "statement_sha256": "66978083d6b8fdf424658b89764f318e0ff2a9b09f9edc9ec51318dea79a3bbf",
+            "answer": "neutral",
+            "position": 26,
+            "response_ms": 5344,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_027",
+            "statement_sha256": "eb5888a3d48659144ca36d8c55572b1143f3a0aad735a1a73527f043f5c5c3e5",
+            "answer": "neutral",
             "position": 27,
             "response_ms": 2918,
             "comment": null
           },
           {
-            "statement_id": "RF_033",
-            "statement_sha256": "10fbd39fcd8e817b68ce8ecb09431b1098328edc8c4b47d8bab42b2c7af10b25",
+            "statement_id": "RF_029",
+            "statement_sha256": "88c05ad50ce0f7b4b5e6a7c44fc1716018fb6185c80bd2bbfc986ea1c2f1d911",
             "answer": "neutral",
             "position": 28,
             "response_ms": 7486,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_006",
+            "statement_sha256": "febfeb17b9186fc88fe8e9a2079a870fac100a759e6a6b561653b11f5aa10fcc",
+            "answer": "neutral",
+            "position": 29,
+            "response_ms": 6324,
             "comment": null
           }
         ],
@@ -3589,7 +3598,7 @@
       }
     },
     {
-      "submission_id": "SUB-DEMO-faa9e722-7441-4ed2-a58d-b5c34b14d704",
+      "submission_id": "SUB-DEMO-be4c006d-a15a-462a-ae73-19b8c921b6b4",
       "schema": "aib-review-submission",
       "schema_version": 1,
       "campaign_id": "aib_qc_2027_round1",
@@ -3616,264 +3625,273 @@
       },
       "created_at": "2027-02-03T09:22:00.000Z",
       "submitted_at": "2027-02-03T09:22:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
-        "set_sha256": "fc4d33e921ef66119c8f638877dcb0929bb4ac7c91d7e5f0c7fccfa91be5c9f2",
+        "set_sha256": "986505e8c948e819a28bf741bc752b5d7cb2a03246ad13de1647ec301f833e72",
         "order": [
-          "RF_013",
+          "RF_007",
+          "RF_024",
+          "RF_030",
+          "RF_033",
+          "RF_028",
+          "RF_002",
           "RF_004",
-          "RF_032",
-          "RF_009",
-          "RF_001",
-          "RF_026",
+          "RF_013",
+          "RF_023",
           "RF_022",
+          "RF_015",
+          "RF_026",
+          "RF_019",
+          "RF_016",
+          "RF_009",
+          "RF_017",
+          "RF_005",
+          "RF_014",
+          "RF_001",
+          "RF_034",
+          "RF_031",
           "RF_012",
           "RF_021",
-          "RF_005",
-          "RF_007",
-          "RF_028",
-          "RF_016",
-          "RF_014",
-          "RF_027",
-          "RF_006",
-          "RF_023",
-          "RF_010",
-          "RF_030",
-          "RF_002",
-          "RF_019",
-          "RF_024",
-          "RF_031",
-          "RF_029",
-          "RF_017",
           "RF_011",
-          "RF_015",
-          "RF_033"
+          "RF_010",
+          "RF_032",
+          "RF_027",
+          "RF_029",
+          "RF_006"
         ],
         "entries": [
           {
-            "statement_id": "RF_013",
-            "statement_sha256": "e89719f86f7ca1da66bc9ea361f7eb4db4c1edfce215555195291671503dee7f",
-            "answer": "agree",
-            "position": 1,
-            "response_ms": 4231,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_004",
-            "statement_sha256": "12d137367d06d468be3762d14c6d448a44be9a9f454285fe963b46d1d2604bbf",
-            "answer": "strongly_agree",
-            "position": 2,
-            "response_ms": 3171,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_032",
-            "statement_sha256": "66978083d6b8fdf424658b89764f318e0ff2a9b09f9edc9ec51318dea79a3bbf",
-            "answer": "agree",
-            "position": 3,
-            "response_ms": 5459,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_009",
-            "statement_sha256": "2debfed7a9a7268be7166f5db0a5fc2c8e0f1c1f0f8588b10d4eaab71c1fb506",
-            "answer": "skip",
-            "position": 4,
-            "response_ms": 5492,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_001",
-            "statement_sha256": "9216325bcc319045e8c799f56ae7c96cf07f549d309025352b58c50a6927bd93",
-            "answer": "disagree",
-            "position": 5,
-            "response_ms": 2433,
-            "comment": "[synthetic] the share counts re-exports as supply"
-          },
-          {
-            "statement_id": "RF_026",
-            "statement_sha256": "f5456df9858adc0a7a0b99bdf336de0e9c1b05b8fa45a0649c04b3bb70d7623a",
-            "answer": "strongly_disagree",
-            "position": 6,
-            "response_ms": 4013,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_022",
-            "statement_sha256": "6054ac71fd4ff0bd6a7dcc1eee05376b60047f1952f1dc7ba8df399fc1d557d4",
-            "answer": "strongly_agree",
-            "position": 7,
-            "response_ms": 6537,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_012",
-            "statement_sha256": "ecbecce8192f23c34334e4e49e27e0137896a7b61e6edc5d77a23540b0222003",
-            "answer": "agree",
-            "position": 8,
-            "response_ms": 4967,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_021",
-            "statement_sha256": "0745d09c20b9891813594d1958a5fee3ddb1a2cbd95220035a387e32dab25a28",
-            "answer": "strongly_agree",
-            "position": 9,
-            "response_ms": 6792,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_005",
-            "statement_sha256": "d07032ff4e1edb8eaecc90c67e49e23038cdd5b5061a67df0ac52d1a800756ab",
-            "answer": "skip",
-            "position": 10,
-            "response_ms": 3510,
-            "comment": null
-          },
-          {
             "statement_id": "RF_007",
             "statement_sha256": "72e5ed10f3457b63e0c1444c79d1706b930289a5eacd7f4ecf638885e5450bd5",
-            "answer": "neutral",
-            "position": 11,
-            "response_ms": 5544,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_028",
-            "statement_sha256": "8ce522bd36268c9b815bd3cdf66c91aeaed8c210e9e5e668b1edf8bcceef376e",
-            "answer": "disagree",
-            "position": 12,
-            "response_ms": 1914,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_016",
-            "statement_sha256": "235a0b8a5723d998f2a96c1052502f3ad761f17c3206d5eba6543d301fd4c0ad",
             "answer": "agree",
-            "position": 13,
-            "response_ms": 6340,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_014",
-            "statement_sha256": "f0756aef213e81e94a0db63ee5835a7186ffcb424577b26d16f3235da41d1963",
-            "answer": "agree",
-            "position": 14,
-            "response_ms": 2762,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_027",
-            "statement_sha256": "eb5888a3d48659144ca36d8c55572b1143f3a0aad735a1a73527f043f5c5c3e5",
-            "answer": "agree",
-            "position": 15,
-            "response_ms": 4774,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_006",
-            "statement_sha256": "febfeb17b9186fc88fe8e9a2079a870fac100a759e6a6b561653b11f5aa10fcc",
-            "answer": "agree",
-            "position": 16,
-            "response_ms": 3523,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_023",
-            "statement_sha256": "e3ec14dda6bbdbc927106b35965ad9d27d3d511b6a3be50833daa6e437f69b9b",
-            "answer": "strongly_agree",
-            "position": 17,
-            "response_ms": 1507,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_010",
-            "statement_sha256": "5c269f1c39746caec29ca336ab4350bb4633516ad6d82af33aa7d0fdca3b3249",
-            "answer": "agree",
-            "position": 18,
-            "response_ms": 2109,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_030",
-            "statement_sha256": "3e01af961c7326dbe40cebd4f8b707194f695da5f1b1ac5fd5147472a0f50cf9",
-            "answer": "agree",
-            "position": 19,
-            "response_ms": 5545,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_002",
-            "statement_sha256": "37b19c6a08609f2ad6c0645ab0131f1d45b7c3b2713c23404cb485ded9813027",
-            "answer": "strongly_agree",
-            "position": 20,
-            "response_ms": 7270,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_019",
-            "statement_sha256": "6f972e354f36bb57028b77d3a7a50f105eb12af5566a36cfaee3c0266619dff7",
-            "answer": "agree",
-            "position": 21,
-            "response_ms": 2511,
+            "position": 1,
+            "response_ms": 5615,
             "comment": null
           },
           {
             "statement_id": "RF_024",
             "statement_sha256": "e550d38d9653d94e330d370a67ba645ee0a2d511995af1cf823ba333e0d13153",
             "answer": "agree",
-            "position": 22,
-            "response_ms": 4208,
+            "position": 2,
+            "response_ms": 3432,
             "comment": null
           },
           {
-            "statement_id": "RF_031",
-            "statement_sha256": "40744820df748f412ce8a1231feca0a1ce1645d1a39f17c2e2be8bc10d5a7bd8",
-            "answer": "neutral",
-            "position": 23,
-            "response_ms": 4690,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_029",
-            "statement_sha256": "88c05ad50ce0f7b4b5e6a7c44fc1716018fb6185c80bd2bbfc986ea1c2f1d911",
+            "statement_id": "RF_030",
+            "statement_sha256": "3e01af961c7326dbe40cebd4f8b707194f695da5f1b1ac5fd5147472a0f50cf9",
             "answer": "strongly_agree",
-            "position": 24,
-            "response_ms": 6507,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_017",
-            "statement_sha256": "b173bb55d4f2d587329b3f7a54a84d286ecc5c196f98987d88a3fa6b637cfadf",
-            "answer": "agree",
-            "position": 25,
-            "response_ms": 6869,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_011",
-            "statement_sha256": "5fb9ed29684dfe290faf658b1c4437a43735c52e3cbb59f9eaf174ed9b4ccc65",
-            "answer": "agree",
-            "position": 26,
-            "response_ms": 7466,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_015",
-            "statement_sha256": "d5e2a6875ed1b58480e7dd3cd1e984da10ba7f8360ab419a971a7bdd155c6904",
-            "answer": "agree",
-            "position": 27,
-            "response_ms": 4314,
+            "position": 3,
+            "response_ms": 1606,
             "comment": null
           },
           {
             "statement_id": "RF_033",
             "statement_sha256": "10fbd39fcd8e817b68ce8ecb09431b1098328edc8c4b47d8bab42b2c7af10b25",
             "answer": "strongly_agree",
+            "position": 4,
+            "response_ms": 2433,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_028",
+            "statement_sha256": "8ce522bd36268c9b815bd3cdf66c91aeaed8c210e9e5e668b1edf8bcceef376e",
+            "answer": "strongly_disagree",
+            "position": 5,
+            "response_ms": 4013,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_002",
+            "statement_sha256": "37b19c6a08609f2ad6c0645ab0131f1d45b7c3b2713c23404cb485ded9813027",
+            "answer": "strongly_agree",
+            "position": 6,
+            "response_ms": 4650,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_004",
+            "statement_sha256": "12d137367d06d468be3762d14c6d448a44be9a9f454285fe963b46d1d2604bbf",
+            "answer": "neutral",
+            "position": 7,
+            "response_ms": 3981,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_013",
+            "statement_sha256": "e89719f86f7ca1da66bc9ea361f7eb4db4c1edfce215555195291671503dee7f",
+            "answer": "strongly_agree",
+            "position": 8,
+            "response_ms": 5480,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_023",
+            "statement_sha256": "e3ec14dda6bbdbc927106b35965ad9d27d3d511b6a3be50833daa6e437f69b9b",
+            "answer": "disagree",
+            "position": 9,
+            "response_ms": 1575,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_022",
+            "statement_sha256": "6054ac71fd4ff0bd6a7dcc1eee05376b60047f1952f1dc7ba8df399fc1d557d4",
+            "answer": "agree",
+            "position": 10,
+            "response_ms": 6141,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_015",
+            "statement_sha256": "d5e2a6875ed1b58480e7dd3cd1e984da10ba7f8360ab419a971a7bdd155c6904",
+            "answer": "strongly_agree",
+            "position": 11,
+            "response_ms": 7230,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_026",
+            "statement_sha256": "f5456df9858adc0a7a0b99bdf336de0e9c1b05b8fa45a0649c04b3bb70d7623a",
+            "answer": "agree",
+            "position": 12,
+            "response_ms": 2964,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_019",
+            "statement_sha256": "6f972e354f36bb57028b77d3a7a50f105eb12af5566a36cfaee3c0266619dff7",
+            "answer": "neutral",
+            "position": 13,
+            "response_ms": 4001,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_016",
+            "statement_sha256": "235a0b8a5723d998f2a96c1052502f3ad761f17c3206d5eba6543d301fd4c0ad",
+            "answer": "agree",
+            "position": 14,
+            "response_ms": 2493,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_009",
+            "statement_sha256": "2debfed7a9a7268be7166f5db0a5fc2c8e0f1c1f0f8588b10d4eaab71c1fb506",
+            "answer": "strongly_agree",
+            "position": 15,
+            "response_ms": 3114,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_017",
+            "statement_sha256": "b173bb55d4f2d587329b3f7a54a84d286ecc5c196f98987d88a3fa6b637cfadf",
+            "answer": "agree",
+            "position": 16,
+            "response_ms": 4818,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_005",
+            "statement_sha256": "d07032ff4e1edb8eaecc90c67e49e23038cdd5b5061a67df0ac52d1a800756ab",
+            "answer": "skip",
+            "position": 17,
+            "response_ms": 3004,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_014",
+            "statement_sha256": "f0756aef213e81e94a0db63ee5835a7186ffcb424577b26d16f3235da41d1963",
+            "answer": "agree",
+            "position": 18,
+            "response_ms": 3760,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_001",
+            "statement_sha256": "9216325bcc319045e8c799f56ae7c96cf07f549d309025352b58c50a6927bd93",
+            "answer": "disagree",
+            "position": 19,
+            "response_ms": 5545,
+            "comment": "[synthetic] the share counts re-exports as supply"
+          },
+          {
+            "statement_id": "RF_034",
+            "statement_sha256": "63696939c62503d91fe9763168f3967606c5870492f3bd5f8c95ce7ecb71b3c1",
+            "answer": "strongly_disagree",
+            "position": 20,
+            "response_ms": 4045,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_031",
+            "statement_sha256": "40744820df748f412ce8a1231feca0a1ce1645d1a39f17c2e2be8bc10d5a7bd8",
+            "answer": "agree",
+            "position": 21,
+            "response_ms": 3277,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_012",
+            "statement_sha256": "ecbecce8192f23c34334e4e49e27e0137896a7b61e6edc5d77a23540b0222003",
+            "answer": "agree",
+            "position": 22,
+            "response_ms": 6322,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_021",
+            "statement_sha256": "0745d09c20b9891813594d1958a5fee3ddb1a2cbd95220035a387e32dab25a28",
+            "answer": "strongly_agree",
+            "position": 23,
+            "response_ms": 4767,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_011",
+            "statement_sha256": "5fb9ed29684dfe290faf658b1c4437a43735c52e3cbb59f9eaf174ed9b4ccc65",
+            "answer": "neutral",
+            "position": 24,
+            "response_ms": 2097,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_010",
+            "statement_sha256": "5c269f1c39746caec29ca336ab4350bb4633516ad6d82af33aa7d0fdca3b3249",
+            "answer": "disagree",
+            "position": 25,
+            "response_ms": 3532,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_032",
+            "statement_sha256": "66978083d6b8fdf424658b89764f318e0ff2a9b09f9edc9ec51318dea79a3bbf",
+            "answer": "strongly_disagree",
+            "position": 26,
+            "response_ms": 2657,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_027",
+            "statement_sha256": "eb5888a3d48659144ca36d8c55572b1143f3a0aad735a1a73527f043f5c5c3e5",
+            "answer": "agree",
+            "position": 27,
+            "response_ms": 4802,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_029",
+            "statement_sha256": "88c05ad50ce0f7b4b5e6a7c44fc1716018fb6185c80bd2bbfc986ea1c2f1d911",
+            "answer": "agree",
             "position": 28,
-            "response_ms": 4496,
+            "response_ms": 5494,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_006",
+            "statement_sha256": "febfeb17b9186fc88fe8e9a2079a870fac100a759e6a6b561653b11f5aa10fcc",
+            "answer": "agree",
+            "position": 29,
+            "response_ms": 4177,
             "comment": null
           }
         ],
@@ -3882,7 +3900,7 @@
       }
     },
     {
-      "submission_id": "SUB-DEMO-11a31f9b-9b7a-40a6-adf9-de4c6d59911a",
+      "submission_id": "SUB-DEMO-b687b836-9123-4bcb-a7e1-dbec785a1dd2",
       "schema": "aib-review-submission",
       "schema_version": 1,
       "campaign_id": "aib_qc_2027_round1",
@@ -3909,264 +3927,273 @@
       },
       "created_at": "2027-02-03T09:33:00.000Z",
       "submitted_at": "2027-02-03T09:33:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
-        "set_sha256": "fc4d33e921ef66119c8f638877dcb0929bb4ac7c91d7e5f0c7fccfa91be5c9f2",
+        "set_sha256": "986505e8c948e819a28bf741bc752b5d7cb2a03246ad13de1647ec301f833e72",
         "order": [
-          "RF_012",
-          "RF_011",
-          "RF_024",
-          "RF_001",
-          "RF_005",
-          "RF_027",
-          "RF_023",
-          "RF_015",
-          "RF_002",
-          "RF_022",
-          "RF_014",
-          "RF_028",
-          "RF_029",
-          "RF_019",
-          "RF_016",
-          "RF_032",
-          "RF_026",
-          "RF_031",
-          "RF_007",
-          "RF_004",
           "RF_009",
-          "RF_021",
-          "RF_010",
-          "RF_006",
-          "RF_033",
+          "RF_024",
+          "RF_026",
+          "RF_012",
           "RF_013",
+          "RF_001",
+          "RF_019",
+          "RF_002",
+          "RF_027",
+          "RF_011",
+          "RF_017",
+          "RF_022",
+          "RF_028",
+          "RF_033",
+          "RF_034",
+          "RF_010",
+          "RF_015",
+          "RF_029",
           "RF_030",
-          "RF_017"
+          "RF_006",
+          "RF_014",
+          "RF_007",
+          "RF_023",
+          "RF_031",
+          "RF_005",
+          "RF_016",
+          "RF_004",
+          "RF_032",
+          "RF_021"
         ],
         "entries": [
           {
-            "statement_id": "RF_012",
-            "statement_sha256": "ecbecce8192f23c34334e4e49e27e0137896a7b61e6edc5d77a23540b0222003",
+            "statement_id": "RF_009",
+            "statement_sha256": "2debfed7a9a7268be7166f5db0a5fc2c8e0f1c1f0f8588b10d4eaab71c1fb506",
             "answer": "agree",
             "position": 1,
-            "response_ms": 4177,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_011",
-            "statement_sha256": "5fb9ed29684dfe290faf658b1c4437a43735c52e3cbb59f9eaf174ed9b4ccc65",
-            "answer": "agree",
-            "position": 2,
-            "response_ms": 4194,
+            "response_ms": 7445,
             "comment": null
           },
           {
             "statement_id": "RF_024",
             "statement_sha256": "e550d38d9653d94e330d370a67ba645ee0a2d511995af1cf823ba333e0d13153",
-            "answer": "strongly_disagree",
+            "answer": "strongly_agree",
+            "position": 2,
+            "response_ms": 5285,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_026",
+            "statement_sha256": "f5456df9858adc0a7a0b99bdf336de0e9c1b05b8fa45a0649c04b3bb70d7623a",
+            "answer": "disagree",
             "position": 3,
-            "response_ms": 4541,
+            "response_ms": 5042,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_012",
+            "statement_sha256": "ecbecce8192f23c34334e4e49e27e0137896a7b61e6edc5d77a23540b0222003",
+            "answer": "strongly_agree",
+            "position": 4,
+            "response_ms": 3728,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_013",
+            "statement_sha256": "e89719f86f7ca1da66bc9ea361f7eb4db4c1edfce215555195291671503dee7f",
+            "answer": "neutral",
+            "position": 5,
+            "response_ms": 4902,
             "comment": null
           },
           {
             "statement_id": "RF_001",
             "statement_sha256": "9216325bcc319045e8c799f56ae7c96cf07f549d309025352b58c50a6927bd93",
             "answer": "strongly_disagree",
-            "position": 4,
-            "response_ms": 5285,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_005",
-            "statement_sha256": "d07032ff4e1edb8eaecc90c67e49e23038cdd5b5061a67df0ac52d1a800756ab",
-            "answer": "disagree",
-            "position": 5,
-            "response_ms": 5042,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_027",
-            "statement_sha256": "eb5888a3d48659144ca36d8c55572b1143f3a0aad735a1a73527f043f5c5c3e5",
-            "answer": "strongly_agree",
             "position": 6,
-            "response_ms": 3728,
+            "response_ms": 6389,
             "comment": null
           },
           {
-            "statement_id": "RF_023",
-            "statement_sha256": "e3ec14dda6bbdbc927106b35965ad9d27d3d511b6a3be50833daa6e437f69b9b",
+            "statement_id": "RF_019",
+            "statement_sha256": "6f972e354f36bb57028b77d3a7a50f105eb12af5566a36cfaee3c0266619dff7",
             "answer": "neutral",
             "position": 7,
-            "response_ms": 4902,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_015",
-            "statement_sha256": "d5e2a6875ed1b58480e7dd3cd1e984da10ba7f8360ab419a971a7bdd155c6904",
-            "answer": "neutral",
-            "position": 8,
-            "response_ms": 6747,
+            "response_ms": 6473,
             "comment": null
           },
           {
             "statement_id": "RF_002",
             "statement_sha256": "37b19c6a08609f2ad6c0645ab0131f1d45b7c3b2713c23404cb485ded9813027",
             "answer": "strongly_disagree",
+            "position": 8,
+            "response_ms": 2724,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_027",
+            "statement_sha256": "eb5888a3d48659144ca36d8c55572b1143f3a0aad735a1a73527f043f5c5c3e5",
+            "answer": "agree",
             "position": 9,
-            "response_ms": 6473,
+            "response_ms": 6365,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_011",
+            "statement_sha256": "5fb9ed29684dfe290faf658b1c4437a43735c52e3cbb59f9eaf174ed9b4ccc65",
+            "answer": "strongly_agree",
+            "position": 10,
+            "response_ms": 4418,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_017",
+            "statement_sha256": "b173bb55d4f2d587329b3f7a54a84d286ecc5c196f98987d88a3fa6b637cfadf",
+            "answer": "agree",
+            "position": 11,
+            "response_ms": 6386,
             "comment": null
           },
           {
             "statement_id": "RF_022",
             "statement_sha256": "6054ac71fd4ff0bd6a7dcc1eee05376b60047f1952f1dc7ba8df399fc1d557d4",
             "answer": "agree",
-            "position": 10,
-            "response_ms": 3403,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_014",
-            "statement_sha256": "f0756aef213e81e94a0db63ee5835a7186ffcb424577b26d16f3235da41d1963",
-            "answer": "neutral",
-            "position": 11,
-            "response_ms": 4504,
+            "position": 12,
+            "response_ms": 5049,
             "comment": null
           },
           {
             "statement_id": "RF_028",
             "statement_sha256": "8ce522bd36268c9b815bd3cdf66c91aeaed8c210e9e5e668b1edf8bcceef376e",
-            "answer": "agree",
-            "position": 12,
-            "response_ms": 3748,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_029",
-            "statement_sha256": "88c05ad50ce0f7b4b5e6a7c44fc1716018fb6185c80bd2bbfc986ea1c2f1d911",
-            "answer": "neutral",
+            "answer": "disagree",
             "position": 13,
-            "response_ms": 2526,
+            "response_ms": 1988,
             "comment": null
           },
           {
-            "statement_id": "RF_019",
-            "statement_sha256": "6f972e354f36bb57028b77d3a7a50f105eb12af5566a36cfaee3c0266619dff7",
-            "answer": "strongly_agree",
+            "statement_id": "RF_033",
+            "statement_sha256": "10fbd39fcd8e817b68ce8ecb09431b1098328edc8c4b47d8bab42b2c7af10b25",
+            "answer": "agree",
             "position": 14,
-            "response_ms": 7070,
+            "response_ms": 4981,
             "comment": null
           },
           {
-            "statement_id": "RF_016",
-            "statement_sha256": "235a0b8a5723d998f2a96c1052502f3ad761f17c3206d5eba6543d301fd4c0ad",
+            "statement_id": "RF_034",
+            "statement_sha256": "63696939c62503d91fe9763168f3967606c5870492f3bd5f8c95ce7ecb71b3c1",
             "answer": "agree",
             "position": 15,
-            "response_ms": 4321,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_032",
-            "statement_sha256": "66978083d6b8fdf424658b89764f318e0ff2a9b09f9edc9ec51318dea79a3bbf",
-            "answer": "strongly_agree",
-            "position": 16,
-            "response_ms": 2331,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_026",
-            "statement_sha256": "f5456df9858adc0a7a0b99bdf336de0e9c1b05b8fa45a0649c04b3bb70d7623a",
-            "answer": "neutral",
-            "position": 17,
-            "response_ms": 7069,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_031",
-            "statement_sha256": "40744820df748f412ce8a1231feca0a1ce1645d1a39f17c2e2be8bc10d5a7bd8",
-            "answer": "agree",
-            "position": 18,
-            "response_ms": 2599,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_007",
-            "statement_sha256": "72e5ed10f3457b63e0c1444c79d1706b930289a5eacd7f4ecf638885e5450bd5",
-            "answer": "agree",
-            "position": 19,
-            "response_ms": 1765,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_004",
-            "statement_sha256": "12d137367d06d468be3762d14c6d448a44be9a9f454285fe963b46d1d2604bbf",
-            "answer": "agree",
-            "position": 20,
-            "response_ms": 5963,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_009",
-            "statement_sha256": "2debfed7a9a7268be7166f5db0a5fc2c8e0f1c1f0f8588b10d4eaab71c1fb506",
-            "answer": "agree",
-            "position": 21,
-            "response_ms": 3895,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_021",
-            "statement_sha256": "0745d09c20b9891813594d1958a5fee3ddb1a2cbd95220035a387e32dab25a28",
-            "answer": "agree",
-            "position": 22,
-            "response_ms": 7201,
+            "response_ms": 6579,
             "comment": null
           },
           {
             "statement_id": "RF_010",
             "statement_sha256": "5c269f1c39746caec29ca336ab4350bb4633516ad6d82af33aa7d0fdca3b3249",
+            "answer": "disagree",
+            "position": 16,
+            "response_ms": 4474,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_015",
+            "statement_sha256": "d5e2a6875ed1b58480e7dd3cd1e984da10ba7f8360ab419a971a7bdd155c6904",
             "answer": "agree",
-            "position": 23,
-            "response_ms": 1848,
+            "position": 17,
+            "response_ms": 3892,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_029",
+            "statement_sha256": "88c05ad50ce0f7b4b5e6a7c44fc1716018fb6185c80bd2bbfc986ea1c2f1d911",
+            "answer": "skip",
+            "position": 18,
+            "response_ms": 2769,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_030",
+            "statement_sha256": "3e01af961c7326dbe40cebd4f8b707194f695da5f1b1ac5fd5147472a0f50cf9",
+            "answer": "neutral",
+            "position": 19,
+            "response_ms": 4176,
             "comment": null
           },
           {
             "statement_id": "RF_006",
             "statement_sha256": "febfeb17b9186fc88fe8e9a2079a870fac100a759e6a6b561653b11f5aa10fcc",
             "answer": "agree",
-            "position": 24,
-            "response_ms": 2006,
+            "position": 20,
+            "response_ms": 3229,
             "comment": null
           },
           {
-            "statement_id": "RF_033",
-            "statement_sha256": "10fbd39fcd8e817b68ce8ecb09431b1098328edc8c4b47d8bab42b2c7af10b25",
+            "statement_id": "RF_014",
+            "statement_sha256": "f0756aef213e81e94a0db63ee5835a7186ffcb424577b26d16f3235da41d1963",
+            "answer": "disagree",
+            "position": 21,
+            "response_ms": 2253,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_007",
+            "statement_sha256": "72e5ed10f3457b63e0c1444c79d1706b930289a5eacd7f4ecf638885e5450bd5",
             "answer": "skip",
-            "position": 25,
-            "response_ms": 1534,
+            "position": 22,
+            "response_ms": 3599,
             "comment": null
           },
           {
-            "statement_id": "RF_013",
-            "statement_sha256": "e89719f86f7ca1da66bc9ea361f7eb4db4c1edfce215555195291671503dee7f",
+            "statement_id": "RF_023",
+            "statement_sha256": "e3ec14dda6bbdbc927106b35965ad9d27d3d511b6a3be50833daa6e437f69b9b",
+            "answer": "agree",
+            "position": 23,
+            "response_ms": 1717,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_031",
+            "statement_sha256": "40744820df748f412ce8a1231feca0a1ce1645d1a39f17c2e2be8bc10d5a7bd8",
+            "answer": "skip",
+            "position": 24,
+            "response_ms": 1877,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_005",
+            "statement_sha256": "d07032ff4e1edb8eaecc90c67e49e23038cdd5b5061a67df0ac52d1a800756ab",
+            "answer": "agree",
+            "position": 25,
+            "response_ms": 1554,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_016",
+            "statement_sha256": "235a0b8a5723d998f2a96c1052502f3ad761f17c3206d5eba6543d301fd4c0ad",
             "answer": "agree",
             "position": 26,
-            "response_ms": 4258,
+            "response_ms": 4802,
             "comment": null
           },
           {
-            "statement_id": "RF_030",
-            "statement_sha256": "3e01af961c7326dbe40cebd4f8b707194f695da5f1b1ac5fd5147472a0f50cf9",
-            "answer": "skip",
+            "statement_id": "RF_004",
+            "statement_sha256": "12d137367d06d468be3762d14c6d448a44be9a9f454285fe963b46d1d2604bbf",
+            "answer": "neutral",
             "position": 27,
-            "response_ms": 4176,
+            "response_ms": 1857,
             "comment": null
           },
           {
-            "statement_id": "RF_017",
-            "statement_sha256": "b173bb55d4f2d587329b3f7a54a84d286ecc5c196f98987d88a3fa6b637cfadf",
-            "answer": "strongly_agree",
+            "statement_id": "RF_032",
+            "statement_sha256": "66978083d6b8fdf424658b89764f318e0ff2a9b09f9edc9ec51318dea79a3bbf",
+            "answer": "neutral",
             "position": 28,
-            "response_ms": 5939,
+            "response_ms": 2700,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_021",
+            "statement_sha256": "0745d09c20b9891813594d1958a5fee3ddb1a2cbd95220035a387e32dab25a28",
+            "answer": "agree",
+            "position": 29,
+            "response_ms": 5757,
             "comment": null
           }
         ],
@@ -4175,7 +4202,7 @@
       }
     },
     {
-      "submission_id": "SUB-DEMO-88577b3e-e503-4392-a873-1abf266fef38",
+      "submission_id": "SUB-DEMO-e3ffd8ce-d066-4233-a968-79c654c4c635",
       "schema": "aib-review-submission",
       "schema_version": 1,
       "campaign_id": "aib_qc_2027_round1",
@@ -4202,87 +4229,64 @@
       },
       "created_at": "2027-02-03T09:44:00.000Z",
       "submitted_at": "2027-02-03T09:44:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
-        "set_sha256": "fc4d33e921ef66119c8f638877dcb0929bb4ac7c91d7e5f0c7fccfa91be5c9f2",
+        "set_sha256": "986505e8c948e819a28bf741bc752b5d7cb2a03246ad13de1647ec301f833e72",
         "order": [
-          "RF_021",
-          "RF_006",
-          "RF_009",
-          "RF_013",
-          "RF_016",
-          "RF_001",
+          "RF_014",
+          "RF_034",
+          "RF_004",
           "RF_007",
-          "RF_030",
-          "RF_027",
-          "RF_017",
+          "RF_001",
+          "RF_026",
           "RF_012",
+          "RF_010",
           "RF_033",
+          "RF_016",
+          "RF_002",
+          "RF_022",
+          "RF_027",
+          "RF_009",
+          "RF_032",
+          "RF_015",
+          "RF_028",
+          "RF_011",
+          "RF_017",
           "RF_005",
           "RF_029",
-          "RF_028",
-          "RF_023",
-          "RF_015",
-          "RF_019",
-          "RF_004",
           "RF_024",
-          "RF_026",
-          "RF_022",
-          "RF_031",
-          "RF_032",
-          "RF_010",
-          "RF_014",
-          "RF_002",
-          "RF_011"
+          "RF_013",
+          "RF_023",
+          "RF_019",
+          "RF_021",
+          "RF_030",
+          "RF_006",
+          "RF_031"
         ],
         "entries": [
           {
-            "statement_id": "RF_021",
-            "statement_sha256": "0745d09c20b9891813594d1958a5fee3ddb1a2cbd95220035a387e32dab25a28",
-            "answer": "neutral",
+            "statement_id": "RF_014",
+            "statement_sha256": "f0756aef213e81e94a0db63ee5835a7186ffcb424577b26d16f3235da41d1963",
+            "answer": "strongly_agree",
             "position": 1,
-            "response_ms": 2700,
+            "response_ms": 4146,
             "comment": null
           },
           {
-            "statement_id": "RF_006",
-            "statement_sha256": "febfeb17b9186fc88fe8e9a2079a870fac100a759e6a6b561653b11f5aa10fcc",
+            "statement_id": "RF_034",
+            "statement_sha256": "63696939c62503d91fe9763168f3967606c5870492f3bd5f8c95ce7ecb71b3c1",
             "answer": "agree",
             "position": 2,
-            "response_ms": 5757,
+            "response_ms": 4740,
             "comment": null
           },
           {
-            "statement_id": "RF_009",
-            "statement_sha256": "2debfed7a9a7268be7166f5db0a5fc2c8e0f1c1f0f8588b10d4eaab71c1fb506",
-            "answer": "disagree",
-            "position": 3,
-            "response_ms": 4626,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_013",
-            "statement_sha256": "e89719f86f7ca1da66bc9ea361f7eb4db4c1edfce215555195291671503dee7f",
-            "answer": "agree",
-            "position": 4,
-            "response_ms": 2743,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_016",
-            "statement_sha256": "235a0b8a5723d998f2a96c1052502f3ad761f17c3206d5eba6543d301fd4c0ad",
+            "statement_id": "RF_004",
+            "statement_sha256": "12d137367d06d468be3762d14c6d448a44be9a9f454285fe963b46d1d2604bbf",
             "answer": "strongly_agree",
-            "position": 5,
-            "response_ms": 4532,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_001",
-            "statement_sha256": "9216325bcc319045e8c799f56ae7c96cf07f549d309025352b58c50a6927bd93",
-            "answer": "agree",
-            "position": 6,
+            "position": 3,
             "response_ms": 2806,
             "comment": null
           },
@@ -4290,176 +4294,208 @@
             "statement_id": "RF_007",
             "statement_sha256": "72e5ed10f3457b63e0c1444c79d1706b930289a5eacd7f4ecf638885e5450bd5",
             "answer": "agree",
-            "position": 7,
+            "position": 4,
             "response_ms": 4797,
             "comment": null
           },
           {
-            "statement_id": "RF_030",
-            "statement_sha256": "3e01af961c7326dbe40cebd4f8b707194f695da5f1b1ac5fd5147472a0f50cf9",
+            "statement_id": "RF_001",
+            "statement_sha256": "9216325bcc319045e8c799f56ae7c96cf07f549d309025352b58c50a6927bd93",
             "answer": "agree",
-            "position": 8,
-            "response_ms": 3991,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_027",
-            "statement_sha256": "eb5888a3d48659144ca36d8c55572b1143f3a0aad735a1a73527f043f5c5c3e5",
-            "answer": "agree",
-            "position": 9,
-            "response_ms": 5156,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_017",
-            "statement_sha256": "b173bb55d4f2d587329b3f7a54a84d286ecc5c196f98987d88a3fa6b637cfadf",
-            "answer": "agree",
-            "position": 10,
-            "response_ms": 2669,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_012",
-            "statement_sha256": "ecbecce8192f23c34334e4e49e27e0137896a7b61e6edc5d77a23540b0222003",
-            "answer": "skip",
-            "position": 11,
-            "response_ms": 3621,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_033",
-            "statement_sha256": "10fbd39fcd8e817b68ce8ecb09431b1098328edc8c4b47d8bab42b2c7af10b25",
-            "answer": "strongly_agree",
-            "position": 12,
-            "response_ms": 4863,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_005",
-            "statement_sha256": "d07032ff4e1edb8eaecc90c67e49e23038cdd5b5061a67df0ac52d1a800756ab",
-            "answer": "strongly_agree",
-            "position": 13,
-            "response_ms": 2436,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_029",
-            "statement_sha256": "88c05ad50ce0f7b4b5e6a7c44fc1716018fb6185c80bd2bbfc986ea1c2f1d911",
-            "answer": "neutral",
-            "position": 14,
-            "response_ms": 6802,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_028",
-            "statement_sha256": "8ce522bd36268c9b815bd3cdf66c91aeaed8c210e9e5e668b1edf8bcceef376e",
-            "answer": "disagree",
-            "position": 15,
-            "response_ms": 3016,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_023",
-            "statement_sha256": "e3ec14dda6bbdbc927106b35965ad9d27d3d511b6a3be50833daa6e437f69b9b",
-            "answer": "agree",
-            "position": 16,
-            "response_ms": 4586,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_015",
-            "statement_sha256": "d5e2a6875ed1b58480e7dd3cd1e984da10ba7f8360ab419a971a7bdd155c6904",
-            "answer": "agree",
-            "position": 17,
-            "response_ms": 4612,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_019",
-            "statement_sha256": "6f972e354f36bb57028b77d3a7a50f105eb12af5566a36cfaee3c0266619dff7",
-            "answer": "neutral",
-            "position": 18,
-            "response_ms": 2940,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_004",
-            "statement_sha256": "12d137367d06d468be3762d14c6d448a44be9a9f454285fe963b46d1d2604bbf",
-            "answer": "strongly_agree",
-            "position": 19,
-            "response_ms": 2101,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_024",
-            "statement_sha256": "e550d38d9653d94e330d370a67ba645ee0a2d511995af1cf823ba333e0d13153",
-            "answer": "neutral",
-            "position": 20,
-            "response_ms": 2302,
+            "position": 5,
+            "response_ms": 2200,
             "comment": null
           },
           {
             "statement_id": "RF_026",
             "statement_sha256": "f5456df9858adc0a7a0b99bdf336de0e9c1b05b8fa45a0649c04b3bb70d7623a",
-            "answer": "skip",
-            "position": 21,
-            "response_ms": 7275,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_022",
-            "statement_sha256": "6054ac71fd4ff0bd6a7dcc1eee05376b60047f1952f1dc7ba8df399fc1d557d4",
             "answer": "agree",
-            "position": 22,
-            "response_ms": 5261,
+            "position": 6,
+            "response_ms": 2845,
             "comment": null
           },
           {
-            "statement_id": "RF_031",
-            "statement_sha256": "40744820df748f412ce8a1231feca0a1ce1645d1a39f17c2e2be8bc10d5a7bd8",
-            "answer": "neutral",
-            "position": 23,
-            "response_ms": 5942,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_032",
-            "statement_sha256": "66978083d6b8fdf424658b89764f318e0ff2a9b09f9edc9ec51318dea79a3bbf",
-            "answer": "strongly_disagree",
-            "position": 24,
-            "response_ms": 2794,
+            "statement_id": "RF_012",
+            "statement_sha256": "ecbecce8192f23c34334e4e49e27e0137896a7b61e6edc5d77a23540b0222003",
+            "answer": "strongly_agree",
+            "position": 7,
+            "response_ms": 3113,
             "comment": null
           },
           {
             "statement_id": "RF_010",
             "statement_sha256": "5c269f1c39746caec29ca336ab4350bb4633516ad6d82af33aa7d0fdca3b3249",
-            "answer": "disagree",
-            "position": 25,
-            "response_ms": 6836,
+            "answer": "agree",
+            "position": 8,
+            "response_ms": 1521,
             "comment": null
           },
           {
-            "statement_id": "RF_014",
-            "statement_sha256": "f0756aef213e81e94a0db63ee5835a7186ffcb424577b26d16f3235da41d1963",
-            "answer": "neutral",
-            "position": 26,
-            "response_ms": 2877,
+            "statement_id": "RF_033",
+            "statement_sha256": "10fbd39fcd8e817b68ce8ecb09431b1098328edc8c4b47d8bab42b2c7af10b25",
+            "answer": "agree",
+            "position": 9,
+            "response_ms": 5703,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_016",
+            "statement_sha256": "235a0b8a5723d998f2a96c1052502f3ad761f17c3206d5eba6543d301fd4c0ad",
+            "answer": "strongly_agree",
+            "position": 10,
+            "response_ms": 4676,
             "comment": null
           },
           {
             "statement_id": "RF_002",
             "statement_sha256": "37b19c6a08609f2ad6c0645ab0131f1d45b7c3b2713c23404cb485ded9813027",
             "answer": "agree",
-            "position": 27,
-            "response_ms": 5312,
+            "position": 11,
+            "response_ms": 2436,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_022",
+            "statement_sha256": "6054ac71fd4ff0bd6a7dcc1eee05376b60047f1952f1dc7ba8df399fc1d557d4",
+            "answer": "neutral",
+            "position": 12,
+            "response_ms": 6802,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_027",
+            "statement_sha256": "eb5888a3d48659144ca36d8c55572b1143f3a0aad735a1a73527f043f5c5c3e5",
+            "answer": "disagree",
+            "position": 13,
+            "response_ms": 3016,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_009",
+            "statement_sha256": "2debfed7a9a7268be7166f5db0a5fc2c8e0f1c1f0f8588b10d4eaab71c1fb506",
+            "answer": "agree",
+            "position": 14,
+            "response_ms": 4586,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_032",
+            "statement_sha256": "66978083d6b8fdf424658b89764f318e0ff2a9b09f9edc9ec51318dea79a3bbf",
+            "answer": "agree",
+            "position": 15,
+            "response_ms": 4612,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_015",
+            "statement_sha256": "d5e2a6875ed1b58480e7dd3cd1e984da10ba7f8360ab419a971a7bdd155c6904",
+            "answer": "neutral",
+            "position": 16,
+            "response_ms": 2940,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_028",
+            "statement_sha256": "8ce522bd36268c9b815bd3cdf66c91aeaed8c210e9e5e668b1edf8bcceef376e",
+            "answer": "strongly_agree",
+            "position": 17,
+            "response_ms": 2101,
             "comment": null
           },
           {
             "statement_id": "RF_011",
             "statement_sha256": "5fb9ed29684dfe290faf658b1c4437a43735c52e3cbb59f9eaf174ed9b4ccc65",
             "answer": "neutral",
+            "position": 18,
+            "response_ms": 2302,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_017",
+            "statement_sha256": "b173bb55d4f2d587329b3f7a54a84d286ecc5c196f98987d88a3fa6b637cfadf",
+            "answer": "skip",
+            "position": 19,
+            "response_ms": 7275,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_005",
+            "statement_sha256": "d07032ff4e1edb8eaecc90c67e49e23038cdd5b5061a67df0ac52d1a800756ab",
+            "answer": "agree",
+            "position": 20,
+            "response_ms": 5261,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_029",
+            "statement_sha256": "88c05ad50ce0f7b4b5e6a7c44fc1716018fb6185c80bd2bbfc986ea1c2f1d911",
+            "answer": "neutral",
+            "position": 21,
+            "response_ms": 5942,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_024",
+            "statement_sha256": "e550d38d9653d94e330d370a67ba645ee0a2d511995af1cf823ba333e0d13153",
+            "answer": "strongly_disagree",
+            "position": 22,
+            "response_ms": 2794,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_013",
+            "statement_sha256": "e89719f86f7ca1da66bc9ea361f7eb4db4c1edfce215555195291671503dee7f",
+            "answer": "disagree",
+            "position": 23,
+            "response_ms": 6836,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_023",
+            "statement_sha256": "e3ec14dda6bbdbc927106b35965ad9d27d3d511b6a3be50833daa6e437f69b9b",
+            "answer": "neutral",
+            "position": 24,
+            "response_ms": 2877,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_019",
+            "statement_sha256": "6f972e354f36bb57028b77d3a7a50f105eb12af5566a36cfaee3c0266619dff7",
+            "answer": "strongly_agree",
+            "position": 25,
+            "response_ms": 6643,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_021",
+            "statement_sha256": "0745d09c20b9891813594d1958a5fee3ddb1a2cbd95220035a387e32dab25a28",
+            "answer": "neutral",
+            "position": 26,
+            "response_ms": 7277,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_030",
+            "statement_sha256": "3e01af961c7326dbe40cebd4f8b707194f695da5f1b1ac5fd5147472a0f50cf9",
+            "answer": "strongly_agree",
+            "position": 27,
+            "response_ms": 1995,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_006",
+            "statement_sha256": "febfeb17b9186fc88fe8e9a2079a870fac100a759e6a6b561653b11f5aa10fcc",
+            "answer": "agree",
             "position": 28,
-            "response_ms": 6554,
+            "response_ms": 6295,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_031",
+            "statement_sha256": "40744820df748f412ce8a1231feca0a1ce1645d1a39f17c2e2be8bc10d5a7bd8",
+            "answer": "strongly_agree",
+            "position": 29,
+            "response_ms": 6583,
             "comment": null
           }
         ],
@@ -4468,7 +4504,7 @@
       }
     },
     {
-      "submission_id": "SUB-DEMO-69017558-7c4e-4996-a470-f46a5e37501c",
+      "submission_id": "SUB-DEMO-881f328c-a451-4d43-a926-cbdd68745301",
       "schema": "aib-review-submission",
       "schema_version": 1,
       "campaign_id": "aib_qc_2027_round1",
@@ -4495,264 +4531,273 @@
       },
       "created_at": "2027-02-03T09:55:00.000Z",
       "submitted_at": "2027-02-03T09:55:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
-        "set_sha256": "fc4d33e921ef66119c8f638877dcb0929bb4ac7c91d7e5f0c7fccfa91be5c9f2",
+        "set_sha256": "986505e8c948e819a28bf741bc752b5d7cb2a03246ad13de1647ec301f833e72",
         "order": [
-          "RF_013",
-          "RF_012",
-          "RF_032",
-          "RF_007",
-          "RF_033",
-          "RF_024",
-          "RF_019",
-          "RF_015",
-          "RF_028",
-          "RF_014",
-          "RF_030",
-          "RF_031",
-          "RF_001",
           "RF_016",
-          "RF_005",
-          "RF_010",
-          "RF_017",
-          "RF_023",
-          "RF_004",
           "RF_021",
-          "RF_011",
-          "RF_027",
-          "RF_006",
-          "RF_002",
+          "RF_017",
+          "RF_031",
           "RF_029",
-          "RF_026",
+          "RF_032",
           "RF_009",
-          "RF_022"
+          "RF_001",
+          "RF_033",
+          "RF_015",
+          "RF_012",
+          "RF_006",
+          "RF_005",
+          "RF_014",
+          "RF_027",
+          "RF_026",
+          "RF_028",
+          "RF_024",
+          "RF_011",
+          "RF_022",
+          "RF_019",
+          "RF_034",
+          "RF_004",
+          "RF_010",
+          "RF_013",
+          "RF_023",
+          "RF_030",
+          "RF_007",
+          "RF_002"
         ],
         "entries": [
-          {
-            "statement_id": "RF_013",
-            "statement_sha256": "e89719f86f7ca1da66bc9ea361f7eb4db4c1edfce215555195291671503dee7f",
-            "answer": "strongly_agree",
-            "position": 1,
-            "response_ms": 1995,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_012",
-            "statement_sha256": "ecbecce8192f23c34334e4e49e27e0137896a7b61e6edc5d77a23540b0222003",
-            "answer": "agree",
-            "position": 2,
-            "response_ms": 6295,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_032",
-            "statement_sha256": "66978083d6b8fdf424658b89764f318e0ff2a9b09f9edc9ec51318dea79a3bbf",
-            "answer": "strongly_agree",
-            "position": 3,
-            "response_ms": 6583,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_007",
-            "statement_sha256": "72e5ed10f3457b63e0c1444c79d1706b930289a5eacd7f4ecf638885e5450bd5",
-            "answer": "agree",
-            "position": 4,
-            "response_ms": 5132,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_033",
-            "statement_sha256": "10fbd39fcd8e817b68ce8ecb09431b1098328edc8c4b47d8bab42b2c7af10b25",
-            "answer": "neutral",
-            "position": 5,
-            "response_ms": 3549,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_024",
-            "statement_sha256": "e550d38d9653d94e330d370a67ba645ee0a2d511995af1cf823ba333e0d13153",
-            "answer": "agree",
-            "position": 6,
-            "response_ms": 7441,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_019",
-            "statement_sha256": "6f972e354f36bb57028b77d3a7a50f105eb12af5566a36cfaee3c0266619dff7",
-            "answer": "strongly_agree",
-            "position": 7,
-            "response_ms": 3912,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_015",
-            "statement_sha256": "d5e2a6875ed1b58480e7dd3cd1e984da10ba7f8360ab419a971a7bdd155c6904",
-            "answer": "strongly_agree",
-            "position": 8,
-            "response_ms": 5793,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_028",
-            "statement_sha256": "8ce522bd36268c9b815bd3cdf66c91aeaed8c210e9e5e668b1edf8bcceef376e",
-            "answer": "neutral",
-            "position": 9,
-            "response_ms": 4317,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_014",
-            "statement_sha256": "f0756aef213e81e94a0db63ee5835a7186ffcb424577b26d16f3235da41d1963",
-            "answer": "agree",
-            "position": 10,
-            "response_ms": 6380,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_030",
-            "statement_sha256": "3e01af961c7326dbe40cebd4f8b707194f695da5f1b1ac5fd5147472a0f50cf9",
-            "answer": "strongly_agree",
-            "position": 11,
-            "response_ms": 5386,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_031",
-            "statement_sha256": "40744820df748f412ce8a1231feca0a1ce1645d1a39f17c2e2be8bc10d5a7bd8",
-            "answer": "strongly_agree",
-            "position": 12,
-            "response_ms": 2459,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_001",
-            "statement_sha256": "9216325bcc319045e8c799f56ae7c96cf07f549d309025352b58c50a6927bd93",
-            "answer": "neutral",
-            "position": 13,
-            "response_ms": 5254,
-            "comment": null
-          },
           {
             "statement_id": "RF_016",
             "statement_sha256": "235a0b8a5723d998f2a96c1052502f3ad761f17c3206d5eba6543d301fd4c0ad",
             "answer": "strongly_agree",
-            "position": 14,
-            "response_ms": 1885,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_005",
-            "statement_sha256": "d07032ff4e1edb8eaecc90c67e49e23038cdd5b5061a67df0ac52d1a800756ab",
-            "answer": "agree",
-            "position": 15,
-            "response_ms": 2569,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_010",
-            "statement_sha256": "5c269f1c39746caec29ca336ab4350bb4633516ad6d82af33aa7d0fdca3b3249",
-            "answer": "disagree",
-            "position": 16,
-            "response_ms": 4876,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_017",
-            "statement_sha256": "b173bb55d4f2d587329b3f7a54a84d286ecc5c196f98987d88a3fa6b637cfadf",
-            "answer": "agree",
-            "position": 17,
-            "response_ms": 1527,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_023",
-            "statement_sha256": "e3ec14dda6bbdbc927106b35965ad9d27d3d511b6a3be50833daa6e437f69b9b",
-            "answer": "neutral",
-            "position": 18,
-            "response_ms": 2648,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_004",
-            "statement_sha256": "12d137367d06d468be3762d14c6d448a44be9a9f454285fe963b46d1d2604bbf",
-            "answer": "neutral",
-            "position": 19,
-            "response_ms": 6821,
+            "position": 1,
+            "response_ms": 6110,
             "comment": null
           },
           {
             "statement_id": "RF_021",
             "statement_sha256": "0745d09c20b9891813594d1958a5fee3ddb1a2cbd95220035a387e32dab25a28",
             "answer": "agree",
-            "position": 20,
-            "response_ms": 5703,
+            "position": 2,
+            "response_ms": 2393,
             "comment": null
           },
           {
-            "statement_id": "RF_011",
-            "statement_sha256": "5fb9ed29684dfe290faf658b1c4437a43735c52e3cbb59f9eaf174ed9b4ccc65",
+            "statement_id": "RF_017",
+            "statement_sha256": "b173bb55d4f2d587329b3f7a54a84d286ecc5c196f98987d88a3fa6b637cfadf",
+            "answer": "strongly_disagree",
+            "position": 3,
+            "response_ms": 4572,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_031",
+            "statement_sha256": "40744820df748f412ce8a1231feca0a1ce1645d1a39f17c2e2be8bc10d5a7bd8",
+            "answer": "agree",
+            "position": 4,
+            "response_ms": 5030,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_029",
+            "statement_sha256": "88c05ad50ce0f7b4b5e6a7c44fc1716018fb6185c80bd2bbfc986ea1c2f1d911",
+            "answer": "strongly_agree",
+            "position": 5,
+            "response_ms": 6517,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_032",
+            "statement_sha256": "66978083d6b8fdf424658b89764f318e0ff2a9b09f9edc9ec51318dea79a3bbf",
+            "answer": "agree",
+            "position": 6,
+            "response_ms": 2802,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_009",
+            "statement_sha256": "2debfed7a9a7268be7166f5db0a5fc2c8e0f1c1f0f8588b10d4eaab71c1fb506",
             "answer": "neutral",
-            "position": 21,
-            "response_ms": 3368,
+            "position": 7,
+            "response_ms": 5495,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_001",
+            "statement_sha256": "9216325bcc319045e8c799f56ae7c96cf07f549d309025352b58c50a6927bd93",
+            "answer": "neutral",
+            "position": 8,
+            "response_ms": 5386,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_033",
+            "statement_sha256": "10fbd39fcd8e817b68ce8ecb09431b1098328edc8c4b47d8bab42b2c7af10b25",
+            "answer": "strongly_agree",
+            "position": 9,
+            "response_ms": 2459,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_015",
+            "statement_sha256": "d5e2a6875ed1b58480e7dd3cd1e984da10ba7f8360ab419a971a7bdd155c6904",
+            "answer": "strongly_agree",
+            "position": 10,
+            "response_ms": 5643,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_012",
+            "statement_sha256": "ecbecce8192f23c34334e4e49e27e0137896a7b61e6edc5d77a23540b0222003",
+            "answer": "agree",
+            "position": 11,
+            "response_ms": 2814,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_006",
+            "statement_sha256": "febfeb17b9186fc88fe8e9a2079a870fac100a759e6a6b561653b11f5aa10fcc",
+            "answer": "agree",
+            "position": 12,
+            "response_ms": 6813,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_005",
+            "statement_sha256": "d07032ff4e1edb8eaecc90c67e49e23038cdd5b5061a67df0ac52d1a800756ab",
+            "answer": "strongly_agree",
+            "position": 13,
+            "response_ms": 2580,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_014",
+            "statement_sha256": "f0756aef213e81e94a0db63ee5835a7186ffcb424577b26d16f3235da41d1963",
+            "answer": "skip",
+            "position": 14,
+            "response_ms": 6382,
             "comment": null
           },
           {
             "statement_id": "RF_027",
             "statement_sha256": "eb5888a3d48659144ca36d8c55572b1143f3a0aad735a1a73527f043f5c5c3e5",
             "answer": "agree",
-            "position": 22,
-            "response_ms": 4725,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_006",
-            "statement_sha256": "febfeb17b9186fc88fe8e9a2079a870fac100a759e6a6b561653b11f5aa10fcc",
-            "answer": "strongly_agree",
-            "position": 23,
-            "response_ms": 6650,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_002",
-            "statement_sha256": "37b19c6a08609f2ad6c0645ab0131f1d45b7c3b2713c23404cb485ded9813027",
-            "answer": "neutral",
-            "position": 24,
-            "response_ms": 4200,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_029",
-            "statement_sha256": "88c05ad50ce0f7b4b5e6a7c44fc1716018fb6185c80bd2bbfc986ea1c2f1d911",
-            "answer": "agree",
-            "position": 25,
-            "response_ms": 7388,
+            "position": 15,
+            "response_ms": 6180,
             "comment": null
           },
           {
             "statement_id": "RF_026",
             "statement_sha256": "f5456df9858adc0a7a0b99bdf336de0e9c1b05b8fa45a0649c04b3bb70d7623a",
-            "answer": "strongly_agree",
-            "position": 26,
-            "response_ms": 2604,
+            "answer": "disagree",
+            "position": 16,
+            "response_ms": 2466,
             "comment": null
           },
           {
-            "statement_id": "RF_009",
-            "statement_sha256": "2debfed7a9a7268be7166f5db0a5fc2c8e0f1c1f0f8588b10d4eaab71c1fb506",
+            "statement_id": "RF_028",
+            "statement_sha256": "8ce522bd36268c9b815bd3cdf66c91aeaed8c210e9e5e668b1edf8bcceef376e",
+            "answer": "strongly_agree",
+            "position": 17,
+            "response_ms": 6586,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_024",
+            "statement_sha256": "e550d38d9653d94e330d370a67ba645ee0a2d511995af1cf823ba333e0d13153",
             "answer": "agree",
-            "position": 27,
-            "response_ms": 5937,
+            "position": 18,
+            "response_ms": 3765,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_011",
+            "statement_sha256": "5fb9ed29684dfe290faf658b1c4437a43735c52e3cbb59f9eaf174ed9b4ccc65",
+            "answer": "strongly_agree",
+            "position": 19,
+            "response_ms": 5527,
             "comment": null
           },
           {
             "statement_id": "RF_022",
             "statement_sha256": "6054ac71fd4ff0bd6a7dcc1eee05376b60047f1952f1dc7ba8df399fc1d557d4",
             "answer": "neutral",
-            "position": 28,
+            "position": 20,
+            "response_ms": 4200,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_019",
+            "statement_sha256": "6f972e354f36bb57028b77d3a7a50f105eb12af5566a36cfaee3c0266619dff7",
+            "answer": "agree",
+            "position": 21,
+            "response_ms": 7388,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_034",
+            "statement_sha256": "63696939c62503d91fe9763168f3967606c5870492f3bd5f8c95ce7ecb71b3c1",
+            "answer": "strongly_agree",
+            "position": 22,
+            "response_ms": 2604,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_004",
+            "statement_sha256": "12d137367d06d468be3762d14c6d448a44be9a9f454285fe963b46d1d2604bbf",
+            "answer": "agree",
+            "position": 23,
+            "response_ms": 5937,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_010",
+            "statement_sha256": "5c269f1c39746caec29ca336ab4350bb4633516ad6d82af33aa7d0fdca3b3249",
+            "answer": "neutral",
+            "position": 24,
             "response_ms": 5719,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_013",
+            "statement_sha256": "e89719f86f7ca1da66bc9ea361f7eb4db4c1edfce215555195291671503dee7f",
+            "answer": "neutral",
+            "position": 25,
+            "response_ms": 5229,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_023",
+            "statement_sha256": "e3ec14dda6bbdbc927106b35965ad9d27d3d511b6a3be50833daa6e437f69b9b",
+            "answer": "neutral",
+            "position": 26,
+            "response_ms": 6706,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_030",
+            "statement_sha256": "3e01af961c7326dbe40cebd4f8b707194f695da5f1b1ac5fd5147472a0f50cf9",
+            "answer": "neutral",
+            "position": 27,
+            "response_ms": 4229,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_007",
+            "statement_sha256": "72e5ed10f3457b63e0c1444c79d1706b930289a5eacd7f4ecf638885e5450bd5",
+            "answer": "agree",
+            "position": 28,
+            "response_ms": 7243,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_002",
+            "statement_sha256": "37b19c6a08609f2ad6c0645ab0131f1d45b7c3b2713c23404cb485ded9813027",
+            "answer": "neutral",
+            "position": 29,
+            "response_ms": 6335,
             "comment": null
           }
         ],
@@ -4761,7 +4806,7 @@
       }
     },
     {
-      "submission_id": "SUB-DEMO-27714031-f555-469a-aca8-438849562a12",
+      "submission_id": "SUB-DEMO-582a25ec-81f2-4ddd-a691-c735c7507818",
       "schema": "aib-review-submission",
       "schema_version": 1,
       "campaign_id": "aib_qc_2027_round1",
@@ -4788,176 +4833,185 @@
       },
       "created_at": "2027-02-03T10:06:00.000Z",
       "submitted_at": "2027-02-03T10:06:00.000Z",
-      "app_commit": "5ea6f5b1",
+      "app_commit": "4edc9111",
       "data_release": "rel-1e35982a6636",
       "page_context": null,
       "payload": {
-        "set_sha256": "fc4d33e921ef66119c8f638877dcb0929bb4ac7c91d7e5f0c7fccfa91be5c9f2",
+        "set_sha256": "986505e8c948e819a28bf741bc752b5d7cb2a03246ad13de1647ec301f833e72",
         "order": [
           "RF_033",
-          "RF_015",
-          "RF_004",
-          "RF_031",
-          "RF_007",
-          "RF_024",
-          "RF_012",
-          "RF_002",
-          "RF_011",
-          "RF_021",
-          "RF_010",
-          "RF_001",
-          "RF_022",
-          "RF_032",
-          "RF_027",
-          "RF_009",
-          "RF_028",
-          "RF_023",
-          "RF_026",
-          "RF_014",
-          "RF_016",
-          "RF_006",
           "RF_017",
           "RF_029",
+          "RF_019",
+          "RF_011",
+          "RF_001",
+          "RF_007",
+          "RF_006",
+          "RF_004",
+          "RF_021",
+          "RF_022",
+          "RF_009",
+          "RF_034",
+          "RF_013",
+          "RF_014",
+          "RF_012",
+          "RF_010",
           "RF_005",
           "RF_030",
-          "RF_019",
-          "RF_013"
+          "RF_023",
+          "RF_015",
+          "RF_031",
+          "RF_002",
+          "RF_032",
+          "RF_016",
+          "RF_027",
+          "RF_026",
+          "RF_024",
+          "RF_028"
         ],
         "entries": [
           {
-            "statement_id": "RF_015",
-            "statement_sha256": "d5e2a6875ed1b58480e7dd3cd1e984da10ba7f8360ab419a971a7bdd155c6904",
-            "answer": "strongly_agree",
-            "position": 2,
-            "response_ms": 6149,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_004",
-            "statement_sha256": "12d137367d06d468be3762d14c6d448a44be9a9f454285fe963b46d1d2604bbf",
-            "answer": "neutral",
-            "position": 3,
-            "response_ms": 5981,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_007",
-            "statement_sha256": "72e5ed10f3457b63e0c1444c79d1706b930289a5eacd7f4ecf638885e5450bd5",
-            "answer": "agree",
-            "position": 5,
-            "response_ms": 2413,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_012",
-            "statement_sha256": "ecbecce8192f23c34334e4e49e27e0137896a7b61e6edc5d77a23540b0222003",
-            "answer": "disagree",
-            "position": 7,
-            "response_ms": 6335,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_011",
-            "statement_sha256": "5fb9ed29684dfe290faf658b1c4437a43735c52e3cbb59f9eaf174ed9b4ccc65",
-            "answer": "skip",
-            "position": 9,
-            "response_ms": 2482,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_021",
-            "statement_sha256": "0745d09c20b9891813594d1958a5fee3ddb1a2cbd95220035a387e32dab25a28",
-            "answer": "agree",
-            "position": 10,
-            "response_ms": 2653,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_010",
-            "statement_sha256": "5c269f1c39746caec29ca336ab4350bb4633516ad6d82af33aa7d0fdca3b3249",
-            "answer": "skip",
-            "position": 11,
-            "response_ms": 4478,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_022",
-            "statement_sha256": "6054ac71fd4ff0bd6a7dcc1eee05376b60047f1952f1dc7ba8df399fc1d557d4",
-            "answer": "agree",
-            "position": 13,
-            "response_ms": 6279,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_009",
-            "statement_sha256": "2debfed7a9a7268be7166f5db0a5fc2c8e0f1c1f0f8588b10d4eaab71c1fb506",
-            "answer": "disagree",
-            "position": 16,
-            "response_ms": 7072,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_023",
-            "statement_sha256": "e3ec14dda6bbdbc927106b35965ad9d27d3d511b6a3be50833daa6e437f69b9b",
-            "answer": "agree",
-            "position": 18,
-            "response_ms": 5758,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_014",
-            "statement_sha256": "f0756aef213e81e94a0db63ee5835a7186ffcb424577b26d16f3235da41d1963",
-            "answer": "strongly_disagree",
-            "position": 20,
-            "response_ms": 7399,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_016",
-            "statement_sha256": "235a0b8a5723d998f2a96c1052502f3ad761f17c3206d5eba6543d301fd4c0ad",
-            "answer": "agree",
-            "position": 21,
-            "response_ms": 4334,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_006",
-            "statement_sha256": "febfeb17b9186fc88fe8e9a2079a870fac100a759e6a6b561653b11f5aa10fcc",
-            "answer": "strongly_agree",
-            "position": 22,
-            "response_ms": 3365,
-            "comment": null
-          },
-          {
             "statement_id": "RF_017",
             "statement_sha256": "b173bb55d4f2d587329b3f7a54a84d286ecc5c196f98987d88a3fa6b637cfadf",
-            "answer": "neutral",
-            "position": 23,
-            "response_ms": 4816,
-            "comment": null
-          },
-          {
-            "statement_id": "RF_005",
-            "statement_sha256": "d07032ff4e1edb8eaecc90c67e49e23038cdd5b5061a67df0ac52d1a800756ab",
             "answer": "agree",
-            "position": 25,
-            "response_ms": 5700,
+            "position": 2,
+            "response_ms": 2177,
             "comment": null
           },
           {
             "statement_id": "RF_019",
             "statement_sha256": "6f972e354f36bb57028b77d3a7a50f105eb12af5566a36cfaee3c0266619dff7",
             "answer": "agree",
-            "position": 27,
-            "response_ms": 2704,
+            "position": 4,
+            "response_ms": 1835,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_011",
+            "statement_sha256": "5fb9ed29684dfe290faf658b1c4437a43735c52e3cbb59f9eaf174ed9b4ccc65",
+            "answer": "agree",
+            "position": 5,
+            "response_ms": 4053,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_007",
+            "statement_sha256": "72e5ed10f3457b63e0c1444c79d1706b930289a5eacd7f4ecf638885e5450bd5",
+            "answer": "neutral",
+            "position": 7,
+            "response_ms": 6872,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_006",
+            "statement_sha256": "febfeb17b9186fc88fe8e9a2079a870fac100a759e6a6b561653b11f5aa10fcc",
+            "answer": "disagree",
+            "position": 8,
+            "response_ms": 2052,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_004",
+            "statement_sha256": "12d137367d06d468be3762d14c6d448a44be9a9f454285fe963b46d1d2604bbf",
+            "answer": "strongly_agree",
+            "position": 9,
+            "response_ms": 7491,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_021",
+            "statement_sha256": "0745d09c20b9891813594d1958a5fee3ddb1a2cbd95220035a387e32dab25a28",
+            "answer": "strongly_disagree",
+            "position": 10,
+            "response_ms": 3338,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_022",
+            "statement_sha256": "6054ac71fd4ff0bd6a7dcc1eee05376b60047f1952f1dc7ba8df399fc1d557d4",
+            "answer": "agree",
+            "position": 11,
+            "response_ms": 5103,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_009",
+            "statement_sha256": "2debfed7a9a7268be7166f5db0a5fc2c8e0f1c1f0f8588b10d4eaab71c1fb506",
+            "answer": "agree",
+            "position": 12,
+            "response_ms": 5891,
             "comment": null
           },
           {
             "statement_id": "RF_013",
             "statement_sha256": "e89719f86f7ca1da66bc9ea361f7eb4db4c1edfce215555195291671503dee7f",
+            "answer": "strongly_agree",
+            "position": 14,
+            "response_ms": 3727,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_014",
+            "statement_sha256": "f0756aef213e81e94a0db63ee5835a7186ffcb424577b26d16f3235da41d1963",
+            "answer": "strongly_agree",
+            "position": 15,
+            "response_ms": 3216,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_012",
+            "statement_sha256": "ecbecce8192f23c34334e4e49e27e0137896a7b61e6edc5d77a23540b0222003",
             "answer": "agree",
+            "position": 16,
+            "response_ms": 4344,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_010",
+            "statement_sha256": "5c269f1c39746caec29ca336ab4350bb4633516ad6d82af33aa7d0fdca3b3249",
+            "answer": "strongly_agree",
+            "position": 17,
+            "response_ms": 4073,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_005",
+            "statement_sha256": "d07032ff4e1edb8eaecc90c67e49e23038cdd5b5061a67df0ac52d1a800756ab",
+            "answer": "strongly_agree",
+            "position": 18,
+            "response_ms": 5401,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_023",
+            "statement_sha256": "e3ec14dda6bbdbc927106b35965ad9d27d3d511b6a3be50833daa6e437f69b9b",
+            "answer": "agree",
+            "position": 20,
+            "response_ms": 4805,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_015",
+            "statement_sha256": "d5e2a6875ed1b58480e7dd3cd1e984da10ba7f8360ab419a971a7bdd155c6904",
+            "answer": "agree",
+            "position": 21,
+            "response_ms": 3066,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_016",
+            "statement_sha256": "235a0b8a5723d998f2a96c1052502f3ad761f17c3206d5eba6543d301fd4c0ad",
+            "answer": "strongly_disagree",
+            "position": 25,
+            "response_ms": 3938,
+            "comment": null
+          },
+          {
+            "statement_id": "RF_024",
+            "statement_sha256": "e550d38d9653d94e330d370a67ba645ee0a2d511995af1cf823ba333e0d13153",
+            "answer": "neutral",
             "position": 28,
-            "response_ms": 5778,
+            "response_ms": 6673,
             "comment": null
           }
         ],

@@ -2,7 +2,7 @@
   "schema": "aib-review-manifest",
   "schema_version": 1,
   "built_at": "2026-12-11T00:00:00Z",
-  "app_commit": "5ea6f5b1",
+  "app_commit": "4edc9111",
   "data_release": {
     "id": "rel-1e35982a6636",
     "stamps": {
@@ -135,13 +135,13 @@
   "files": [
     {
       "file": "cases.aib_qc_2027_round1.json",
-      "sha256": "745fb1ab529476a43ca2bc5d836fe1a3a4c972de21e8982e8507cb1f02780aab",
+      "sha256": "4d881faace70c293efea6ad8d42b2f1dd95262c45581939f292523ec8e21a24e",
       "bytes": 604767
     },
     {
       "file": "fixtures/demo_submissions.json",
-      "sha256": "fe2d3e576851b66356db33727427df3f3e8b4508f9220cba095e8621359fe660",
-      "bytes": 157105
+      "sha256": "b68c5dced89143059088e07cefe43ac4c1ac1e290595139d23602c5a377b269f",
+      "bytes": 159013
     },
     {
       "file": "framework_scenarios.json",
@@ -155,13 +155,13 @@
     },
     {
       "file": "qc_summary.json",
-      "sha256": "ac480221c5a96576d96fa79b2ec0538192fdac9a67563e4a782ef795a59bf5a5",
+      "sha256": "e570263556f1d0f8a799f6a0bd2f610101716bd376f450b629290e618a022a8c",
       "bytes": 34553
     },
     {
       "file": "rapid_fire.json",
-      "sha256": "c23aef0c03a37e71bdf215cd226192de8cfcbe925e36c3ba72f3afff46e1a53f",
-      "bytes": 31866
+      "sha256": "12d9a6a51327abec9166928b2d707b6632739502ecc6a85a363ef5cb5b9b054e",
+      "bytes": 33093
     },
     {
       "file": "robustness.json",
