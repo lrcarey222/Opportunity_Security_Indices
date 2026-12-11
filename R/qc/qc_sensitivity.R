@@ -114,6 +114,8 @@ qc_sens_choice <- function(tbl, cfg = list(), need = NULL, prize = NULL, capped 
                            dn_min_families = NULL) {
   th <- sp_choice_thresholds(cfg)
   inp <- sp_choice_inputs(tbl, cfg)
+  # the stored downstream leeway (prize_leeway) lifts the stored prize, as in the run
+  if (is.null(prize) && exists("sp_choice_apply_stored_leeway", mode = "function")) inp <- sp_choice_apply_stored_leeway(tbl, inp, th)
   dep <- tbl$supply_chain == "Deployment"
   need_v <- if (is.null(need)) inp$need else ifelse(dep, NA_real_, need)
   prize_v <- if (is.null(prize)) inp$prize else ifelse(dep, NA_real_, prize)

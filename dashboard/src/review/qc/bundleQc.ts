@@ -158,7 +158,8 @@ export function traceWordIssues(
       const lv = (v: number | null, bar: number) => (v === null ? 'not_assessed' : v >= bar - ROUND_TOL && v < bar + ROUND_TOL ? null : v >= bar ? 'high' : 'low');
       if (t.test === 'supply_chain_need' || t.test === 'strategic_industrial_value' || t.test === 'industrial_opportunity' || t.test === 'deployment_need') {
         const v = t.test === 'supply_chain_need' || t.test === 'deployment_need' ? d.need : d.prize.value;
-        const bar = t.test === 'supply_chain_need' ? th.need : t.test === 'deployment_need' ? th.deployment : th.prize;
+        // a prize step with the downstream leeway reads high from the bar less the band
+        const bar = t.test === 'supply_chain_need' ? th.need : t.test === 'deployment_need' ? th.deployment : th.prize - (t.leeway ?? 0);
         const want = lv(v, bar);
         // a value within rounding of the bar can read either way (the trace word, computed unrounded, decides)
         if (want !== null && t.result !== want) out.push(`${k} ${t.test}: value ${v} against ${bar} reads ${want}, trace says ${t.result}`);
