@@ -23,6 +23,13 @@ eb_openalex_abstract <- function(inv) {
   paste(pos[order(as.integer(names(pos)))], collapse = " ")
 }
 
+# Drop the query string of pre-signed download links (AWS X-Amz-*, Google signatures): they embed credential ids,
+# expire quickly and trip the repository secret scan. Other URLs are returned unchanged.
+eb_strip_signed_url <- function(u) {
+  if (is.na(u)) return(u)
+  if (grepl("[?&](X-Amz-|X-Goog-|Signature=|AWSAccessKeyId=)", u)) sub("[?].*$", "", u) else u
+}
+
 eb_parse_openalex <- function(res, query_id) {
   items <- res$results %||% list()
   if (!length(items)) return(data.frame())
@@ -34,7 +41,7 @@ eb_parse_openalex <- function(res, query_id) {
       authors = paste(utils::head(auth, 6), collapse = "; "), year = eb_scalar(w$publication_year),
       venue = eb_scalar(w$primary_location$source$display_name), type = eb_scalar(w$type),
       cited_by_count = eb_scalar(w$cited_by_count), is_oa = eb_scalar(w$open_access$is_oa),
-      oa_url = eb_scalar(w$open_access$oa_url),
+      oa_url = eb_strip_signed_url(eb_scalar(w$open_access$oa_url)),
       abstract = substr(eb_openalex_abstract(w$abstract_inverted_index), 1, 1500),
       stringsAsFactors = FALSE)
   })

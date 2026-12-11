@@ -254,3 +254,10 @@ test_that("discovery helpers deduplicate and detect versions", {
   s <- eb_screen_candidates(d, list(screening = list(include_any = c("subsid"), exclude_any = c("patients"), min_year = 1990)))
   expect_equal(s$screen_decision, c("already_in_corpus", "screened_in", "screened_out"))
 })
+
+test_that("pre-signed download URLs are stripped of their credentials", {
+  u <- "https://bucket.s3.amazonaws.com/a.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAEXAMPLE"
+  expect_equal(eb_strip_signed_url(u), "https://bucket.s3.amazonaws.com/a.pdf")
+  expect_equal(eb_strip_signed_url("https://example.org/p.pdf?id=3"), "https://example.org/p.pdf?id=3")
+  expect_true(is.na(eb_strip_signed_url(NA_character_)))
+})
