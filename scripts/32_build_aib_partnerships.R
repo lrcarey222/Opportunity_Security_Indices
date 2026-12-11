@@ -802,7 +802,9 @@ classify_variant <- function(con, sc = headline_scenario, shk = headline_shock, 
   # Exposure on production (supply_constraint.exposure_on_production_divergence; NEIS 2026-12-10, GC_031): under the
   # production-constrained mode, a node with complete physical data that diverge from trade by at least the line is
   # classified on the larger of trade and production exposure (aib_classify_nodes()).
-  if (identical(con, "production_constrained") && !is.null(exp_prod_div)) {
+  # a supply removal only: a diversification cap (shock type diversify) removes no production
+  shk_type <- unique(targets$shock_type[targets$shock_id == shk])
+  if (identical(con, "production_constrained") && !is.null(exp_prod_div) && !any(shk_type %in% "diversify")) {
     pe <- aib_production_exposure(dplyr::filter(nr, !is.na(shock_key)) %>% dplyr::select(node_id, shock_key), prod)
     nr <- nr %>% dplyr::left_join(pe, by = c("node_id", "shock_key")) %>%
       dplyr::left_join(phys_status %>% dplyr::select(node_id, .pd = physical_data, .pv = physical_divergence), by = "node_id") %>%
