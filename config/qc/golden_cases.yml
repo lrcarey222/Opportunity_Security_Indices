@@ -26,6 +26,10 @@
 #   learning evidence (release rel-5a2cff95eea6): GC_003, GC_004, GC_005, GC_006, GC_007, GC_009, GC_012, GC_014,
 #   GC_015, GC_019, GC_020, GC_021, GC_022, GC_028. Only GC_005 changes choice (Watch -> Preserve); the others
 #   keep their choice and fence and move only their prize value, now on the fixed score scale.
+# 2026-12-10: the 20 draft cases approved by NEIS on release rel-966a771163d2 (all pass). GC_008 is now pinned to
+#   Partner (NEIS: Partner, not Watch). Where NEIS disagrees with the pinned result, `neis_target` records its answer
+#   (GC_011, GC_024, GC_026, GC_027) or the open question (GC_010, GC_031); it is not evaluated: the pin keeps
+#   detecting change, and a method fix that reaches the target is re-approved against it.
 # 2026-12-04: GC_009, GC_014 and GC_019 re-approved on value at risk, embedded need and ownership (PR #382) and
 #   the GCIM battery stages (PR #383), release rel-966a771163d2. GC_009 and GC_019 change choice (Catch Up -> Secure);
 #   GC_014 keeps Preserve and moves off the position bar (0.816, was 0.763).
@@ -49,7 +53,7 @@ cases:
       Catch Up (need 0.939) on a different import mix (China 22.4% of imports), and the opposite-bloc share of
       imports (0.885) is far above the China share (0.472), which should be explained before the cell is used as
       an anchor.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
 
   - id: GC_002
     category: obvious_secure
@@ -64,7 +68,7 @@ cases:
     rationale: >-
       Korea's nuclear fuel conversion and enrichment: Secure through operational control (need 0.973; Russia 44.2%
       of imports, no measured domestic supply). One of only four operational-control Secure cells in the bundle.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
 
   # ---------------------------------------------------------------------------------------------- keep_open
   - id: GC_003
@@ -164,16 +168,16 @@ cases:
     kind: posture_cell
     key: {iso3: JPN, tech: Batteries, stage: Extraction}
     expect:
-      choice_in: [partner, watch]
+      choice: partner
       numeric: {need: [0.96, 1.0], cp: [0.0, 0.03]}
-    exact: false
-    change_requires_review: false
+    exact: true
+    change_requires_review: true
     rationale: >-
       Japan's battery minerals: need 0.993, no domestic supply, South Africa 35.2% of imports; Partner (with
       Australia) today, one large-yard signal short of Watch (4 of 5). Either is a defensible framework result for an
       import-dependent non-producer, so the set is pinned rather than the single choice; Secure or a build choice
       would be a regression.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
 
   - id: GC_009
     category: import_dependent
@@ -214,7 +218,8 @@ cases:
       is the world's largest nickel miner (and its imports, led by the Philippines, look like nickel ore), yet a
       world share of 0 makes it a non-contender and keeps the self-supply guard off. Pinned (share included) so
       that a fix to the production basis shows up as a deliberate change.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
+    neis_target: {answer: "to investigate", note: "NEIS 2026-12-10: investigate the zero world share for Indonesia battery mining."}
 
   # ---------------------------------------------------------------------------------------------- entrepot
   - id: GC_011
@@ -232,7 +237,8 @@ cases:
       supplier of 98.4% of imports. This looks wrong: it reads Rotterdam transit as Dutch supply and makes a hub
       relationship the basis of a high fence. Pinned so that an entrepot fix shows up as a deliberate change, not
       to endorse it. Also review case CASE_010.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
+    neis_target: {answer: "not secure", note: "NEIS 2026-12-10: fix. Rotterdam transit read as Dutch supply must not make zero-production Belgium Secure."}
 
   - id: GC_012
     category: entrepot
@@ -264,7 +270,7 @@ cases:
     rationale: >-
       US solar recovery: not assessed because supply-chain need is not measured (too few comparable importers or no
       trade data), with prize 0.435. Pins the rule that missing need gives Not assessed, never Watch.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
 
   # ---------------------------------------------------------------------------------------------- near_threshold
   - id: GC_014
@@ -319,7 +325,7 @@ cases:
       US nuclear deployment: Watch at deployment need 0.597, 0.003 under the 0.6 bar, on two of three families (the
       policy-gap family is not assessed for the US). The reason text rounds it to "Deployment need 0.60 is below
       0.60", which reads as a contradiction. Review case CASE_012.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
 
   - id: GC_017
     category: near_threshold
@@ -333,7 +339,7 @@ cases:
     change_requires_review: true
     rationale: >-
       China EV deployment: Accelerate at deployment need 0.604, 0.004 over the bar. The mirror image of GC_016.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
 
   - id: GC_018
     category: near_threshold
@@ -348,7 +354,7 @@ cases:
     rationale: >-
       India wind materials refining: Catch Up on a prize of 0.603, 0.003 over the bar (Partner possible), with
       position 0 and a pathway anchored on export share. The US cell in the same node is Partner at prize 0.583.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
 
   # ---------------------------------------------------------------------------------------------- neis_central
   - id: GC_019
@@ -440,7 +446,7 @@ cases:
       because need is 0.012 and the market-only cap holds the prize at 0.59 in every economy. Most readers will find
       "Watch" for the world's dominant producer surprising; the result follows from the cap, not from evidence
       about China. Anchor case CASE_006.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
 
   - id: GC_024
     category: surprising
@@ -457,7 +463,8 @@ cases:
       Doubtful: the same minerals under Electric Vehicles/Extraction are Preserve (GC_025) because the self-supply
       guard fires here (world share 0.16) and not there (0.083, with the pipeline's home_share missing), which takes
       need from 0.738 to 0.115 on an identical import mix. Anchor case CASE_003.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
+    neis_target: {answer: "preserve", note: "NEIS 2026-12-10: should be Preserve, as GC_025 (same minerals, same evidence)."}
 
   - id: GC_025
     category: method_sensitive
@@ -473,7 +480,7 @@ cases:
       Australia's EV minerals: Preserve, flagged review_strong_position_low_prize, on need 0.738. Method-sensitive
       against GC_024: the import mix, exports and RCA are identical, but the world share used by the self-supply
       guard differs (0.083 here, 0.160 for Batteries), so the composition families count here and not there.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
 
   - id: GC_026
     category: surprising
@@ -490,7 +497,8 @@ cases:
       misses the floor (flag review_top_quarter_below_floor) and the prize is capped. Doubtful on its face for an
       economy with a large cell-manufacturing build-out; pinned so a change in the capability floor is reviewed.
       Review case CASE_005.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
+    neis_target: {answer: "catch_up | preserve", note: "NEIS 2026-12-10: Catch Up or Preserve, not Partner, for India solar cells."}
 
   # ---------------------------------------------------------------------------------------------- method_sensitive
   - id: GC_027
@@ -508,7 +516,8 @@ cases:
       0.750: the top-quarter test runs before the large yard (position_first), so 6 of 5 large-yard signals are
       bypassed. A strict bar, or position_first off, makes it Watch. The prize (0.562) comes from a home-market
       lift of a world node prize of 0.20.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
+    neis_target: {answer: "catch_up", note: "NEIS 2026-12-10: should be Catch Up, not Preserve on a position of exactly 0.750."}
 
   - id: GC_028
     category: method_sensitive
@@ -542,7 +551,7 @@ cases:
       Rare-earth permanent magnets under Decoupling: China supplies 61.7% of allied traded demand, the residual gap
       after redistributed trade is 60.7%, and every variant gives BUILD. The clearest BUILD in the AIB. Review case
       CASE_014.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
 
   - id: GC_030
     category: method_sensitive
@@ -576,7 +585,8 @@ cases:
       US is the largest supplier at 41.6%). Doubtful: the node carries PHYSICAL CAPABILITY NOT VALIDATED and says
       trade exposure understates physical concentration; a production-based measure would very likely give BUILD.
       Review case CASE_016.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
+    neis_target: {answer: "to investigate", note: "NEIS 2026-12-10: check whether production data exist for polysilicon."}
 
   - id: GC_032
     category: neis_central
@@ -592,7 +602,7 @@ cases:
       (0.488) falls to the HHI of the other lines of heading 8507 (0.103); a 45.6% gap (US$60.6bn) remains, BUILD.
       Note that the benchmark is lead-acid and other accumulators, not a comparable battery market. Review case
       CASE_017.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
 
   # ---------------------------------------------------------------------------------------------- compacts
   - id: GC_034
@@ -609,7 +619,7 @@ cases:
       (US$108.3bn), coordinated trade restores 42.0%, 10 of 14 steps are BUILD and the lead BUILD mission carries
       100% of lost supply: a Sectoral Compact. Doubtful detail: the proposed core lists the United States as a
       "Resource supplier" (minerals and recycled feed). Review case CASE_018.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
 
   - id: GC_035
     category: near_threshold
@@ -625,7 +635,7 @@ cases:
       materiality rule. Its one BUILD step (grain-oriented electrical steel) is 12.5% of US$8.21bn to shift,
       US$1.026bn against the US$1bn floor; a shift 2.6% smaller would make it a targeted action (narrower). Review case
       CASE_020.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
 
   - id: GC_036
     category: method_sensitive
@@ -641,4 +651,4 @@ cases:
       shift in the whole chain, because the lead BUILD mission holds 52% of it (share arm of the rule). Under
       Decoupling the same chain needs no compact. Doubtful as a policy signal: a standing compact for a US$0.1bn
       mission. Review case CASE_019.
-    approved: {by: "draft - pending NEIS approval", on: "2026-11-20", release: null}
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-10", release: "rel-966a771163d2"}
