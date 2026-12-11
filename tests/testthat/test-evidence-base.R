@@ -261,3 +261,34 @@ test_that("pre-signed download URLs are stripped of their credentials", {
   expect_equal(eb_strip_signed_url("https://example.org/p.pdf?id=3"), "https://example.org/p.pdf?id=3")
   expect_true(is.na(eb_strip_signed_url(NA_character_)))
 })
+
+test_that("review ledgers are built, validated and applied without touching the source records", {
+  t <- eb_compile(list(eb_fixture()))
+  cur <- list(claim_registry = eb_flatten_records(list(list(claim_id = "C01", statement = "s", confidence = "low",
+                                                            review_status = "ai_provisional", history = "h"))),
+              parameter_registry = param(human_approval_status = "not_reviewed", approved_by = NA))
+  sh <- eb_review_sheets(t, cur, eb_v)
+  expect_setequal(names(sh), c("Estimates", "Findings", "Claims", "Parameters", "Lists"))
+  expect_equal(sh$Estimates$priority, 1L)
+  sh$Estimates$decision <- "corrected"; sh$Estimates$corrected_estimate <- "0.12"
+  sh$Estimates$approve_for_model <- "yes"; sh$Estimates$reviewer <- "A. Researcher"
+  sh$Estimates$review_date <- "2026-12-11"
+  sh$Findings$decision <- "rejected"; sh$Findings$reviewer <- "A. Researcher"; sh$Findings$review_date <- "2026-12-11"
+  sh$Claims$decision <- "disagree"; sh$Claims$proposed_confidence <- "very_low"
+  sh$Claims$reviewer <- "A. Researcher"; sh$Claims$review_date <- "2026-12-11"
+  led <- eb_review_ledger(sh)
+  expect_equal(nrow(eb_validate_ledger(led, t, cur, eb_v)), 0)
+  a <- eb_apply_reviews(t, cur, led)
+  expect_equal(a$tables$effect_estimates$estimate, 0.12)
+  expect_equal(a$tables$effect_estimates$verification_status, "approved_for_model_calibration")
+  expect_equal(a$tables$findings$verification_status, "screened")
+  expect_equal(nrow(eb_eligible_findings(a$tables, eb_v)), 0)
+  expect_equal(a$curated$claim_registry$confidence, "very_low")
+  expect_equal(a$curated$claim_registry$review_status, "researcher_reviewed")
+  expect_equal(t$effect_estimates$estimate, 0.1)  # the compiled AI record is unchanged
+  expect_true(all(c("estimate", "verification_status") %in% a$log$field))
+  bad <- led; bad$reviewer <- "ai_second_pass"
+  expect_true(any(eb_validate_ledger(bad, t, cur, eb_v)$severity == "error"))
+  bad <- led; bad$record_id[1] <- "nope2020x-e9"
+  expect_true(any(eb_validate_ledger(bad, t, cur, eb_v)$severity == "error"))
+})

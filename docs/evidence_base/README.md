@@ -17,6 +17,7 @@ categories, quality ratings and claim confidences as provisional.
 | [EVIDENCE_QUALITY_FRAMEWORK.md](EVIDENCE_QUALITY_FRAMEWORK.md) | Designs, credibility dimensions, bias risks, applicability, synthesis categories |
 | [POLICY_TAXONOMY_CROSSWALKS.md](POLICY_TAXONOMY_CROSSWALKS.md) | Instruments, barriers, rationales, maturity, outcomes mapped to the IPS ontology; proposed extensions |
 | [DATA_DICTIONARY.md](DATA_DICTIONARY.md) | Every table and column |
+| [REVIEW_GUIDE.md](REVIEW_GUIDE.md) | Researcher review workbook: build, review, import, apply |
 | [PAM_EXPORT_SPECIFICATION.md](PAM_EXPORT_SPECIFICATION.md) | Portfolio Allocation Model contract and the verification gate |
 | [INSTRUMENT_EFFECTIVENESS_REVIEW.md](INSTRUMENT_EFFECTIVENESS_REVIEW.md) | Instrument-by-barrier synthesis, additionality, design features |
 | [POLICY_COMPLEMENTARITIES_AND_CONFLICTS.md](POLICY_COMPLEMENTARITIES_AND_CONFLICTS.md) | Interaction module |
@@ -43,6 +44,7 @@ Rscript scripts/52_build_evidence_explorer.R                     # outputs/evide
 Rscript scripts/53_query_evidence.R --preset all                 # the nine example policy questions
 Rscript scripts/53_query_evidence.R --barrier demand_uncertainty --maturity first_commercial
 Rscript scripts/51_discover_literature.R                         # run the search protocol (appends the log)
+Rscript scripts/60_evidence_review_pack.R                       # researcher review workbook (--import to read one back)
 ```
 
 Tests: `testthat::test_file("tests/testthat/test-evidence-base.R")`.
@@ -56,8 +58,8 @@ Tests: `testthat::test_file("tests/testthat/test-evidence-base.R")`.
 3. **Validate**: `scripts/50 --files <file>` until there are no errors.
 4. **Second-pass check**: someone other than the extractor checks every estimate (sign, magnitude, units, population,
    treatment, horizon, uncertainty, design, the authors' own interpretation) and sets `source_checked`.
-5. **Researcher verification**: a named researcher sets `researcher_verified` with `verified_by: <name>`; quality
-   ratings change `assessed_by` from `ai_provisional` to their name.
+5. **Researcher verification**: through the review workbook (`REVIEW_GUIDE.md`); decisions are stored as ledgers in
+   `data/evidence_base/reviews/` and applied by `scripts/50`.
 6. **Curate**: add or update interactions, sequencing, institutional, interoperability cases and claim links in
    `data/evidence_base/curated/`; update the claim's `last_review_date` and add a `history` line.
 7. **Parameters**: a researcher may approve a parameter only after its source estimates reach

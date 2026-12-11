@@ -48,7 +48,17 @@ tables <- eb_compile(st$records, st$files)
 curated_raw <- if (is.na(files_arg)) eb_read_curated(repo_root) else list()
 curated <- lapply(curated_raw, eb_flatten_records)
 
-issues <- eb_validate_all(tables, vocab, curated, ips$instruments, ips$constraints)
+# Researcher reviews (scripts/60 --import) are applied on top of the AI records; the YAML is never rewritten.
+ledger <- if (is.na(files_arg)) eb_read_ledgers(repo_root) else data.frame()
+ledger_issues <- if (nrow(ledger)) eb_validate_ledger(ledger, tables, curated, vocab) else NULL
+review_log <- data.frame()
+if (nrow(ledger) && (is.null(ledger_issues) || !any(ledger_issues$severity == "error"))) {
+  applied <- eb_apply_reviews(tables, curated, ledger)
+  tables <- applied$tables; curated <- applied$curated; review_log <- applied$log
+  cat(sprintf("Applied %d review ledger rows (%d record changes)\n", nrow(ledger), nrow(review_log)))
+}
+
+issues <- eb_bind_issues(list(eb_validate_all(tables, vocab, curated, ips$instruments, ips$constraints), ledger_issues))
 n_err <- sum(issues$severity == "error"); n_warn <- sum(issues$severity == "warning")
 cat(sprintf("Evidence base: %d studies, %d policy cases, %d findings, %d effect estimates\n",
             nrow(tables$studies), nrow(tables$policy_cases), nrow(tables$findings), nrow(tables$effect_estimates)))
@@ -65,6 +75,7 @@ out <- paths$out
 for (nm in names(tables)) eb_write_csv(tables[[nm]], file.path(out, "tables", paste0(nm, ".csv")))
 for (nm in names(curated)) eb_write_csv(curated[[nm]], file.path(out, "tables", paste0(nm, ".csv")))
 eb_write_csv(issues, file.path(out, "validation_report.csv"))
+eb_write_csv(review_log, file.path(out, "review_log.csv"))
 
 ips_fit <- eb_read_csv(file.path(paths$ips_config, "fit_instrument_constraint.csv"))
 syn <- eb_synthesize(tables, vocab, curated, ips_fit)

@@ -2,7 +2,7 @@
 # Used by scripts/50-53 and tests/testthat/test-evidence-base.R.
 
 eb_source_engine <- function(repo_root) {
-  for (f in c("eb_compile.R", "eb_validate.R", "eb_synthesis.R", "eb_discovery.R", "eb_export.R")) {
+  for (f in c("eb_compile.R", "eb_validate.R", "eb_synthesis.R", "eb_discovery.R", "eb_export.R", "eb_review.R")) {
     p <- file.path(repo_root, "R", "evidence_base", f)
     if (file.exists(p)) source(p, local = FALSE)
   }
@@ -64,6 +64,20 @@ eb_read_curated <- function(repo_root) {
     y <- yaml::read_yaml(f)
     for (nm in names(y)) out[[nm]] <- y[[nm]]
   }
+  out
+}
+
+# Review ledgers written by scripts/60 --import (data/evidence_base/reviews/*.csv), stacked.
+eb_read_ledgers <- function(repo_root) {
+  d <- file.path(repo_root, "data", "evidence_base", "reviews")
+  fs <- sort(list.files(d, pattern = "\\.csv$", full.names = TRUE))
+  if (!length(fs)) return(data.frame())
+  out <- do.call(rbind, lapply(fs, function(f) {
+    x <- utils::read.csv(f, stringsAsFactors = FALSE, colClasses = "character", na.strings = c("", "NA"),
+                         encoding = "UTF-8")
+    x$ledger_file <- basename(f)
+    x
+  }))
   out
 }
 

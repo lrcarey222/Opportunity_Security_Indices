@@ -146,7 +146,8 @@ eb_claim_summary <- function(cur, t, v) {
     cls <- if (nrow(e)) f$evidence_class[match(e$finding_id, f$finding_id)] else character(0)
     cnt <- function(st) if (nrow(e)) sum(e$stance == st) else 0L
     cntc <- function(st) if (nrow(e)) sum(e$stance == st & cls %in% c("causal", "structural"), na.rm = TRUE) else 0L
-    data.frame(claim_id = id, statement = cr$statement[i], pillar = cr$pillar[i], confidence = cr$confidence[i],
+    col <- function(k) if (k %in% names(cr)) cr[[k]][i] else NA_character_
+    data.frame(claim_id = id, statement = col("statement"), pillar = col("pillar"), confidence = col("confidence"),
                n_supports = cnt("supports"), n_contradicts = cnt("contradicts"), n_qualifies = cnt("qualifies"),
                n_supports_causal = cntc("supports"), n_contradicts_causal = cntc("contradicts"),
                n_studies = if (nrow(e)) length(unique(sub("-f[0-9]+$", "", e$finding_id))) else 0L,
