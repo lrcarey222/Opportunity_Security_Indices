@@ -8,7 +8,7 @@
 #   config/portfolio/pilot_us/interventions_curated.csv  curated candidate packages (qualitative fields only)
 # Writes outputs/portfolio/pilot_us/: capabilities_derived.csv, policy_baseline.csv, interventions_skeleton.csv,
 #   data_gaps.csv, gap_catalogue.csv, institutional_feasibility.csv, validation_report.csv, pilot_manifest.json, charts/
-# Usage: Rscript scripts/51_build_portfolio_pilot_us.R
+# Usage: Rscript scripts/56_build_portfolio_pilot_us.R
 # Environment: OPSI_PM_OUT_DIR (default outputs/portfolio)
 
 repo_root <- local({
