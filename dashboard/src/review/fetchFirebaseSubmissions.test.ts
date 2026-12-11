@@ -59,12 +59,15 @@ describe('run', () => {
   it('writes one file per consistent submission and a received.csv; holds back misfiled records (exit 1)', async () => {
     const a = sub();
     const b = sub();
+    // b filed under a key that is not its id: change the id's last character to one it does not already have (the id
+    // is random, so a fixed replacement character matches it about one run in sixteen and nothing is misfiled)
+    const misfiled = `${b.submission_id.slice(0, -1)}${b.submission_id.endsWith('0') ? '1' : '0'}`;
     const dir = tmp();
     const from = join(dir, 'export.json');
     writeFileSync(
       from,
       JSON.stringify({
-        review: { round1: { data_issue: { [a.submission_id]: { body: JSON.stringify(a), received_at: 1798000000000 }, [`${b.submission_id.slice(0, -1)}0`]: { body: JSON.stringify(b), received_at: 1 } } } },
+        review: { round1: { data_issue: { [a.submission_id]: { body: JSON.stringify(a), received_at: 1798000000000 }, [misfiled]: { body: JSON.stringify(b), received_at: 1 } } } },
         review_test: { round1: { data_issue: { 'SUB-TEST-x': { body: '{}', received_at: 1 } } } },
       }),
     );

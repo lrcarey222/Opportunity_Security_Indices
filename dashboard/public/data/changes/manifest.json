@@ -1,0 +1,12 @@
+{
+  "schema": "osi-changes",
+  "schema_version": 2,
+  "created": "2026-12-11T20:23:13Z",
+  "git_commit": "bd0f9732",
+  "changes": "changes.94695935.json",
+  "assessments": "assessments.0e6f7cc7.json",
+  "context": "cell-context.ab53120f.json",
+  "latest": "2026-12-11-9155d7ca",
+  "n_vintages": 17,
+  "n_changes": 39087
+}
