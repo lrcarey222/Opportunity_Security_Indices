@@ -227,6 +227,6 @@ if (!tables_only && !("--no-pdf" %in% args)) {
   dcfg <- utils::modifyList(cfg$document, cfg$group_document)
   pm_print_publish(memo$markdown, memo$boxes, ev, list(title = gcfg$title), dcfg, id, "groups",
                    list(group = id, members = I(mem)),
-                   list(args = args, processed_dir = processed_dir, out_dir = out_dir, repo_root = repo_root, step = step, stem = "group_memo"))
+                   list(args = args, processed_dir = processed_dir, aib_dir = aib_dir, out_dir = out_dir, repo_root = repo_root, step = step, stem = "group_memo"))
 }
 step("done: ", nrow(na), " nodes; ", length(mem), " members; ", sum(na$priority_tier == 1), " group bets; governance ", gov$option)

@@ -229,7 +229,9 @@ describe.skipIf(!HAVE_REAL)('briefs of the shipped campaign', () => {
     // walkthrough 2026-11-21: Japan's rare-earth refining qualifies on the rival-group share, not on China's 42.6%
     const ree = b.partnership!.shared_problem.find((x) => x.startsWith('rare-earth and wind materials refining'))!;
     expect(ree).toMatch(/Japan: China 42\.6%, China, Russia and the other UN-voting group \d+\.\d%\)$/);
-    expect(b.warnings.map((w) => w.id)).toEqual(expect.arrayContaining(['memo_unverified', 'memo_older']));
+    // the shipped memo is rebuilt on the shipped posture run (QC 2026-12-10, issue 1), so it is not older than the data
+    expect(b.warnings.map((w) => w.id)).toEqual(expect.arrayContaining(['memo_unverified']));
+    expect(b.warnings.map((w) => w.id)).not.toContain('memo_older');
   });
 });
 

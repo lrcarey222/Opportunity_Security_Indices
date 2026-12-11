@@ -1,24 +1,24 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "KOR",
-  "src_sha256": "83ab3811f5e4c0f488882c323f16d745b247bd6fb242de52a3ee3441dabc0cfb",
-  "facts_sha256": "4ab7d4ed2022163eca045547433d421a42c9031121399a9799545e211df0e43e",
-  "claims_sha256": "ffa2f4a207be722e422aece24110add2855df205b97f19e7ad4df26937a02841",
-  "words": 2529,
-  "words_tables": 1872,
+  "src_sha256": "17c012efe6f16c8411cbe09369ff05eda54060b7363f8756b6b91f2726f20af1",
+  "facts_sha256": "bb6f9bdca4a1c487eafe2f420004761ca6cea5847d5cc2fd10a53ea78e21dd5b",
+  "claims_sha256": "b986fe9e61b8a8230c91ebadf45391a72208cdff76031d704a0be3932a3d9a96",
+  "words": 2570,
+  "words_tables": 1896,
   "words_sections": {
-    "1": 456,
-    "2": 690,
+    "1": 472,
+    "2": 712,
     "3": 283,
-    "4": 486,
+    "4": 471,
     "5": 145,
-    "6": 126,
-    "7": 343
+    "6": 127,
+    "7": 360
   },
-  "n_claims": 1166,
-  "n_sentences": 1269,
+  "n_claims": 1182,
+  "n_sentences": 1283,
   "n_errors": 0,
-  "n_warnings": 2,
+  "n_warnings": 3,
   "items": [
     {
       "id": "l1",
@@ -31,10 +31,18 @@
     {
       "id": "l2",
       "severity": "warning",
+      "check": "long_sentence",
+      "detail": "47 words: \"Imported oil, gas and coal; the rare-earth chain from separation to magnets, where China h\"",
+      "section": 1,
+      "sentence_id": "s1.12"
+    },
+    {
+      "id": "l3",
+      "severity": "warning",
       "check": "number_word",
       "detail": "'one' outside a token: \"Of the partners, 6 receive it at other steps and 3 at no supply-chain step; a partner with\"",
       "section": 4,
-      "sentence_id": "s4.83"
+      "sentence_id": "s4.84"
     }
   ]
 }
