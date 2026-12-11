@@ -218,13 +218,15 @@ effect_estimates:
     technology: solar
     transferability: "Announced capacity."
     source_location: "Table 3, p. 4"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 3, p. 4 (2030 modules: 19 GW pre-IRA, 87 GW post-IRA; text p. 3 gives 4.5 times the pre-IRA level)"
   - estimate_id: allan2026us-e2
     finding_id: allan2026us-f2
     outcome_measure: "US supply share of 2030 solar cell needs"
     treatment_measure: "Optimistic post-IRA pipeline"
     estimate: 44
-    unit: "per cent of demand from US module plants"
+    unit: "per cent of projected 2030 US cell demand met by US cell supply"
     estimate_type: descriptive_statistic
     normalized_estimate: null
     normalized_unit: ""
@@ -243,12 +245,13 @@ effect_estimates:
     transferability: "Upper bound on realised share."
     source_location: "Table 5, p. 4"
     verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: value confirmed at Table 5, p. 4 (cells: demand 72 GW, supply 31 GW, US supply 44%; checked with pdftotext -raw because the layout extraction shifts row labels); corrected unit, which wrongly said 'of demand from US module plants' (the row is cells, supply from US cell plants)."
   - estimate_id: allan2026us-e3
     finding_id: allan2026us-f2
     outcome_measure: "US supply share of 2030 cathode active material needs"
     treatment_measure: "Optimistic post-IRA pipeline"
     estimate: 48
-    unit: "per cent of demand from US cell plants"
+    unit: "per cent of projected 2030 US CAM demand met by US CAM supply"
     estimate_type: descriptive_statistic
     normalized_estimate: null
     normalized_unit: ""
@@ -267,6 +270,7 @@ effect_estimates:
     transferability: "Upper bound on realised share."
     source_location: "Table 8, p. 5"
     verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: value confirmed at Table 8, p. 5 (CAM: demand 1,788,163 t, supply 860,579 t, US supply 48%); corrected unit, which wrongly said 'of demand from US cell plants' (the row is cathode active material supply against CAM demand)."
   - estimate_id: allan2026us-e4
     finding_id: allan2026us-f3
     outcome_measure: "Announced US battery cell capacity available in 2025"
@@ -290,4 +294,6 @@ effect_estimates:
     technology: batteries
     transferability: "Nameplate; far above demand."
     source_location: "Table 7, p. 5"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 7, p. 5 (2025 cells: demand 193 GWh, supply 848 GWh, US supply 100%)"

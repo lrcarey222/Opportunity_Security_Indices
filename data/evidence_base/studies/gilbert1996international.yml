@@ -1,0 +1,239 @@
+study:
+  study_id: gilbert1996international
+  title: "International Commodity Agreements: An obituary notice"
+  authors: ["Gilbert, Christopher L."]
+  year: 1996
+  journal_or_publisher: "World Development 24(1), 1-19"
+  doi: "10.1016/0305-750X(95)00121-R"
+  working_paper_id: ""
+  url: "https://doi.org/10.1016/0305-750X(95)00121-R"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Gilbert (1994) background paper for World Bank Global Economic Prospects 1994", url: "", relation: earlier_working_paper}
+  summary: >-
+    A historical review of the UN-era international commodity agreements (sugar, tin, cocoa, coffee, natural rubber) that tried to
+    stabilise or raise prices through international buffer stocks or export quotas. Gilbert argues that only tin truly collapsed (1985),
+    after its buffer stock defended an unrealistically high price with no downward revision; sugar and cocoa lapsed because chronic
+    oversupply made defence of historic prices impossible; coffee quotas did raise prices and reduce volatility but broke down over
+    disputes about how the gains were split among and within producing countries; rubber survived only by intervening so little it
+    hardly mattered. Simple before-after price comparisons show prices about 40% lower after each agreement ended, but much of that
+    reflects oversupply or stock release rather than lost stabilisation. Evidence that buffer stocks reduced volatility is weak.
+  research_designs: [historical_comparative, descriptive_statistics, qualitative]
+  primary_design: historical_comparative
+  pillars: [institutions, tools]
+  themes: [interoperability, political_economy, resilience]
+  countries: [WLD]
+  technologies: [critical_minerals, agriculture]
+  study_period: "1954-1995"
+  funding_conflicts: "Supported by the ESRC Global Economic Institutions programme; shortened version of a background paper for the World Bank. Views are the author's."
+  full_text_availability: licensed_copy_read
+  sources_consulted:
+    - "https://api.crossref.org/works?query.bibliographic=International+commodity+agreements+an+obituary+notice+Gilbert"
+    - "https://doi.org/10.1016/0305-750X(95)00121-R"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Metadata verified via Crossref. Published version read from a licensed copy via RMI Newsroom (local PDF, pdftotext): summary, introduction, Section 5 (ICA performance, Table 2), conclusions; Section 4 breakdown narratives skimmed by heading only."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Before-after comparisons of price levels; author himself warns they do not identify the effect of the agreements."}
+    identification_strategy: {rating: very_low, note: "No counterfactual beyond simple post-lapse comparisons."}
+    measurement_quality: {rating: moderate, note: "World Bank price series relative to a 33-commodity index; volatility measured by coefficient of variation."}
+    counterfactual_credibility: {rating: low, note: "Post-agreement prices are affected by stock release and oversupply."}
+    sample_coverage: {rating: high, note: "Covers all five UN agreements with economic clauses."}
+    statistical_uncertainty: {rating: not_applicable, note: "Descriptive; no inference."}
+    robustness: {rating: low, note: "Single informal comparison."}
+    external_validity: {rating: moderate, note: "Mechanisms (price-level disputes, gain-sharing, stock overhang) plausibly transfer to modern mineral price-floor or stockpile clubs."}
+    transparency_reproducibility: {rating: moderate, note: "Public price data and documented agreement histories."}
+    conflicts_of_interest: {rating: high, note: "No concern identified; academic author, World Bank background work."}
+    neis_relevance: {rating: high, note: "Direct historical evidence on multilateral price-stabilisation and stockpile arrangements relevant to critical-mineral clubs."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Covers the full population of agreements."}
+    policy_endogeneity: {level: high, note: "Agreements were renegotiated or abandoned in response to market conditions."}
+    reverse_causality: {level: high, note: "Low prices caused lapse as much as lapse caused low prices."}
+    omitted_variables: {level: high, note: "Supply booms, demand shifts and macro conditions not controlled."}
+    pre_trend_violation: {level: not_applicable, note: "No trend-based design."}
+    anticipation_effects: {level: some_concerns, note: "Markets anticipated collapse (e.g., tin buffer stock running out of funds)."}
+    treatment_heterogeneity: {level: high, note: "Agreements differed in instrument (buffer stock vs export quota) and outcome."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "Failed and surviving agreements both covered."}
+    publication_bias: {level: low, note: "Review of all cases."}
+    model_dependence: {level: low, note: "No model."}
+  us_applicability: {rating: moderate, note: "The US joined only the rubber agreement among those active in 1995; lessons bear on proposed allied critical-mineral price floors, buffer stocks and buyers' clubs."}
+
+policy_cases:
+  - policy_case_id: gilbert1996international-pc1
+    program: "International Tin Agreements and buffer stock (1956-1985) and International Natural Rubber Agreement (1980-)"
+    legislation: []
+    instrument_ids: [joint_stockpile, price_floor, sectoral_agreement]
+    objective: "Stabilise world prices within a negotiated range through an international buffer stock."
+    rationales: [none_identified]
+    rationale_evidence: "Author argues there is no reason to suppose private storage is inadequate, so public buffer stocks either displace private stocks or distort prices."
+    barriers: [commodity_price_volatility]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [critical_minerals]
+    supply_chain_nodes: [Extraction, Refining]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1956-1985 (tin); 1980-1995+ (rubber)"
+    policy_intensity: ""
+    eligibility: "Producer and consumer member governments"
+    conditionality: ""
+    design_features: [review_mechanism, risk_sharing]
+    complementary_policies: "Tin agreements also used export controls"
+    institutional_arrangements: "International Tin Council and International Natural Rubber Organization manage buffer stocks; producer and consumer votes"
+  - policy_case_id: gilbert1996international-pc2
+    program: "International Coffee Agreements export quotas (1962-1989); sugar and cocoa agreements"
+    legislation: []
+    instrument_ids: [sectoral_agreement, price_floor, coordinated_trade_restrictions]
+    objective: "Raise and stabilise producer prices through export quotas (coffee) or buffer stocks and quotas (cocoa, sugar)."
+    rationales: [distributional_regional]
+    rationale_evidence: "Distributional North-South motive; author notes producers cared more about the price level than its variability."
+    barriers: [commodity_price_volatility, coordination_failure]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [agriculture]
+    supply_chain_nodes: [Extraction]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1954-1992"
+    policy_intensity: ""
+    eligibility: "Producer and consumer member governments"
+    conditionality: "Quota allocations among producers"
+    design_features: [eligibility, review_mechanism]
+    complementary_policies: ""
+    institutional_arrangements: "International Coffee Organization quota system; Brazil central"
+
+findings:
+  - finding_id: gilbert1996international-f1
+    policy_case_id: gilbert1996international-pc1
+    research_question: "Can multilateral buffer stocks durably stabilise a mineral price?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "The tin agreement controlled prices for about 25 years but collapsed in 1985 because it lacked a way to revise the support range downward and tried to defend an unrealistically high price; the rubber agreement survived only by letting its range follow prices down so far that it had little stabilising effect."
+    mechanism: "Buffer stocks that defend a price above the long-run level accumulate stocks until funds run out; ones that track the market do little. Public stocks mostly displace private stocks."
+    conditions: "Buffer-stock agreements with fixed or slowly revised price ranges."
+    limitations: "Narrative and theoretical reasoning; no counterfactual."
+    design_features_tested: [{feature: review_mechanism, result: "Without downward revision (tin) the scheme collapsed; with automatic downward revision (rubber) it survived but was nearly inert."}]
+    source_location: "Section 4(b); Section 5, p. 16; Section 6, p. 16"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gilbert1996international-f2
+    policy_case_id: gilbert1996international-pc2
+    research_question: "Did commodity agreements raise prices?"
+    pillar: tools
+    outcome_id: input_prices
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "In each of cocoa, coffee, sugar and tin, the end of the economic clauses was followed by real prices roughly 40% below the final agreement year, persisting four or more years. For cocoa and sugar the author attributes this to oversupply rather than the lapse; for coffee and tin, to the release of accumulated stocks after stabilisation ended."
+    mechanism: "Agreements held prices above long-run cost (coffee, tin); stock overhangs depress prices after collapse."
+    conditions: "Prices relative to the World Bank 33-commodity index."
+    limitations: "Simple before-after comparison; author warns it should not be read as the price premium the agreements created."
+    design_features_tested: []
+    source_location: "Table 2, p. 15; Section 5, pp. 15-16"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gilbert1996international-f3
+    policy_case_id: gilbert1996international-pc1
+    research_question: "Did commodity agreements reduce price volatility?"
+    pillar: tools
+    outcome_id: input_prices
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: descriptive
+    principal_result: "There is little prima facie evidence that the agreements reduced price variability: cocoa and tin standard deviations were almost the same before and after stabilisation ended, sugar stayed highly volatile, and only coffee became less variable after its quotas ended, at a lower price level."
+    mechanism: "Low prices with large stock overhangs are less volatile anyway, masking any stabilising effect."
+    conditions: "Three-year windows before and after lapse."
+    limitations: "Very short windows; descriptive."
+    design_features_tested: []
+    source_location: "Section 5, pp. 15-16"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gilbert1996international-f4
+    policy_case_id: gilbert1996international-pc2
+    research_question: "Why do producer-consumer commodity clubs break down even when they work?"
+    pillar: institutions
+    outcome_id: gains_distribution_countries
+    effect_sign: mixed
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Coffee export quotas did raise prices and contain variability, yet the agreement lapsed in 1989 because of disputes over quota shares among and within producing countries, consumer objections to quota distortions, gains that often did not reach farmers, and Brazil's growing ambivalence."
+    mechanism: "Gains from controlled prices create continual bargaining over shares; domestic constituencies resent the controls and taxes that deliver them."
+    conditions: "Export-quota agreements among many heterogeneous producers."
+    limitations: "Qualitative narrative."
+    design_features_tested: []
+    source_location: "Section 5, p. 16; Section 6, p. 16"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: gilbert1996international-e1
+    finding_id: gilbert1996international-f2
+    outcome_measure: "Tin price relative to World Bank 33-commodity index, year of collapse"
+    treatment_measure: "End of International Tin Agreement economic clauses (1985)"
+    estimate: 61.2
+    unit: "index, year before collapse = 100"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Annual price average relative to commodity index"
+    specification: "Table 2, tin column, year 0"
+    time_horizon: "Year of collapse"
+    baseline: "Year -1 = 100"
+    geography: WLD
+    technology: critical_minerals
+    transferability: "Descriptive; not an effect of the agreement."
+    source_location: "Table 2, p. 15"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2 (tin, year 0), p. 15."
+  - estimate_id: gilbert1996international-e2
+    finding_id: gilbert1996international-f3
+    outcome_measure: "Coefficient of variation of tin prices"
+    treatment_measure: "Three years after vs three years before end of stabilisation"
+    estimate: 14.3
+    unit: "percent (coefficient of variation), after; 8.3 before"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Coefficient of variation over three-year windows"
+    specification: "Text, Section 5"
+    time_horizon: "Three years after collapse"
+    baseline: "8.3% in the three years ending one year before collapse"
+    geography: WLD
+    technology: critical_minerals
+    transferability: "Author notes the rise is entirely due to the lower price level; standard deviations almost unchanged."
+    source_location: "Section 5, p. 15"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 5 text, p. 15."

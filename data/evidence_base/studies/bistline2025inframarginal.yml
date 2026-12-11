@@ -305,8 +305,9 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "Pre-2025 policy design."
     source_location: "Table 4, row 'Inframarginal Share (%), Power Sector Capacity', p. 30; Section 4.2 text, p. 25"
-    verification_status: draft_extraction
-    check_note: "AI second-pass check 2026-12-10: corrected source_location: the 28-72% cross-model text is on p. 25, not p. 27. Values confirmed at Table 4, p. 30 (min 28, avg 49, max 72); the Table 4 note defines the share as investment without IRA over investment with IRA (cumulative dollars through 2035)."
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, p. 30 (inframarginal share, power sector capacity: min 28%, average 49%, max 72%)"
   - estimate_id: bistline2025inframarginal-e4
     finding_id: bistline2025inframarginal-f4
     outcome_measure: "Payment per induced MWh of clean electricity after counting non-additional output"

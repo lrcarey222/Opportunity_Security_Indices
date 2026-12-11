@@ -184,7 +184,9 @@ effect_estimates:
     technology: manufacturing_general
     transferability: "US tariffs on a single rival; direct bilateral flows only."
     source_location: "Table 1, col. 4, p. 6"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, col. 4, p. 6 (-0.530***, s.e. 0.023, N = 203,335)"
   - estimate_id: freund2024us-e2
     finding_id: freund2024us-f2
     outcome_measure: "Growth (log change) of total US imports by HTS10 product, 2017-2022"
@@ -208,7 +210,9 @@ effect_estimates:
     technology: manufacturing_general
     transferability: "Small aggregate import effect; reshoring not evident."
     source_location: "Table 1, col. 7, p. 6"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, col. 7, p. 6 (-0.055*, s.e. 0.031, N = 16,357)"
   - estimate_id: freund2024us-e3
     finding_id: freund2024us-f3
     outcome_measure: "Growth (log change) of US imports by country and HTS10 product (China excluded), 2017-2022"
@@ -232,7 +236,9 @@ effect_estimates:
     technology: manufacturing_general
     transferability: "Strategic sectors with deep Chinese supply-chain linkages."
     source_location: "Table 2, col. 5, p. 7"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, col. 5 (strategic products), p. 7 (intra-industry trade interaction 0.135*, s.e. 0.076, N = 46,208)"
   - estimate_id: freund2024us-e4
     finding_id: freund2024us-f4
     outcome_measure: "Growth (log change) of US imports by country and HTS10 product (China excluded), 2017-2022"
@@ -256,4 +262,6 @@ effect_estimates:
     technology: manufacturing_general
     transferability: "Proxy for political alignment; coarse."
     source_location: "Table 2, col. 4, p. 7"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, col. 4, p. 7 (UN voting interaction 0.023, s.e. 0.028, N = 134,797)"

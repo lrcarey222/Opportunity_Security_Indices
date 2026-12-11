@@ -212,8 +212,9 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "Pre-2025 credit design."
     source_location: "Table 2, row 'Total Tax Credit Expenditures to 2031', p. 25; text p. 25"
-    verification_status: draft_extraction
-    check_note: "AI second-pass check 2026-12-10: corrected time_horizon from '2023-2031' to the paper's framing (cumulative through 2031, 10-year budget window, p. 2); 781 central, 244 lower, 1,070 higher and 2.9x CBO/JCT confirmed at Table 2, p. 25."
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, p. 25 (total tax credit expenditures to 2031: 244 lower, 781 central, 1,070 higher, USD bn) and text p. 25"
   - estimate_id: bistline2023economic-e2
     finding_id: bistline2023economic-f2
     outcome_measure: "Average annual low-emitting capacity additions"

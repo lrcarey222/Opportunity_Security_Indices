@@ -1,0 +1,265 @@
+study:
+  study_id: neven1995european
+  title: "European Industrial Policy: The Airbus Case"
+  authors: ["Neven, Damien", "Seabright, Paul"]
+  year: 1995
+  journal_or_publisher: "Economic Policy 10(21), 313-358"
+  doi: "10.2307/1344592"
+  working_paper_id: "Cahiers de Recherches Economiques du DEEP 9509 (University of Lausanne)"
+  url: "http://www.hec.unil.ch/deep/textes/9509.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "DEEP Cahier 9509, University of Lausanne (1995), the version read", url: "http://web.archive.org/web/20170808191633/http://www.hec.unil.ch/deep/textes/9509.pdf", relation: earlier_working_paper}
+  summary: >-
+    A calibrated multi-stage simulation of the large commercial aircraft market (Boeing, McDonnell Douglas, Airbus; four segments;
+    six development stages from the 1960s to the late 1990s), commissioned by the UK Department of Trade and Industry, used to ask what
+    would have happened without government-backed Airbus entry. With McDonnell Douglas already present, Airbus lowered aircraft prices
+    only modestly, because it weakened MDD's incentive to compete and cut Boeing's scale and learning economies; the consumer-surplus
+    case for subsidy is therefore weak. Airbus entry sharply reduced Boeing's profits and lowered rivals' investment in efficiency while
+    raising duplicated R&D. Giving profits and consumer surplus equal weight, Airbus lowered world welfare but raised European welfare.
+    A wrongly timed entry would have cost Europe relatively little. Results depend on calibrated parameters, especially profits.
+  research_designs: [calibrated_model]
+  primary_design: calibrated_model
+  pillars: [sectors, institutions]
+  themes: [interoperability, political_economy]
+  countries: [EUU, USA, WLD]
+  technologies: [aerospace_defence]
+  study_period: "1960s-late 1990s (simulated), calibrated to deliveries 1952-1993"
+  funding_conflicts: "Results of a simulation study commissioned by the UK Department of Trade and Industry (EC/4878), a government that funded Airbus; authors state the views are their own."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://api.openalex.org/works/doi:10.2307/1344592"
+    - "http://web.archive.org/web/20170808191633/http://www.hec.unil.ch/deep/textes/9509.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex (green OA link). The hec.unil.ch link no longer resolves, so the DEEP 9509 working-paper version was read from the Internet Archive copy (pdftotext): abstract, introduction summary (pp. 10-11), Tables 6-7, Sections 5, 6 and 8. Page numbers are those of the working paper, not the Economic Policy article; the published version may differ in numbers."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Counterfactuals are entirely model-generated; authors say profit estimates are the least robust."}
+    identification_strategy: {rating: not_applicable, note: "Calibrated simulation, no statistical identification."}
+    measurement_quality: {rating: moderate, note: "Calibrated to delivery history and industry-consensus cost parameters (learning, scale, scope)."}
+    counterfactual_credibility: {rating: low, note: "No-Airbus world requires strong assumptions about MDD and Boeing entry; MDD's reaction is sensitive to parameters."}
+    sample_coverage: {rating: high, note: "Whole world market for large jets."}
+    statistical_uncertainty: {rating: low, note: "Sensitivity runs only; profit range wide."}
+    robustness: {rating: moderate, note: "Authors report two robust qualitative results (modest consumer gain, large Boeing loss) across recalibrations; others fragile."}
+    external_validity: {rating: low, note: "Three-firm aircraft duopoly-triopoly with extreme scale and learning economies."}
+    transparency_reproducibility: {rating: moderate, note: "Model and calibration described in appendices."}
+    conflicts_of_interest: {rating: moderate, note: "Commissioned by the UK government, a backer of Airbus; findings are nonetheless not favourable to the consumer-surplus case."}
+    neis_relevance: {rating: high, note: "Welfare accounting of the main jointly funded allied champion; tests consumer and world-welfare arguments for strategic subsidy."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Simulation."}
+    policy_endogeneity: {level: not_applicable, note: "Simulation."}
+    reverse_causality: {level: not_applicable, note: "Simulation."}
+    omitted_variables: {level: some_concerns, note: "Competition spurring efficiency and non-profit-maximising R&D omitted; authors say this may understate Airbus's benefits."}
+    pre_trend_violation: {level: not_applicable, note: "Simulation."}
+    anticipation_effects: {level: some_concerns, note: "Assumes incumbents foresaw Airbus entry from the 1960s."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects vary across segments and elasticity assumptions."}
+    spillovers_to_controls: {level: not_applicable, note: "Simulation."}
+    survivorship_bias: {level: some_concerns, note: "Airbus is studied because it survived; Concorde-type failures not modelled."}
+    publication_bias: {level: unclear, note: "Single commissioned study."}
+    model_dependence: {level: high, note: "Calibrated demand elasticities, scale and scope parameters and future demand projections drive results."}
+  us_applicability: {rating: moderate, note: "Speaks to the welfare cost to the US of allied champions and to allied coordination; the aircraft market structure is unusual."}
+
+policy_cases:
+  - policy_case_id: neven1995european-pc1
+    program: "European government support (launch aid) for Airbus entry into large commercial aircraft"
+    legislation: []
+    instrument_ids: [coordinated_public_finance, firm_specific_incentive_deal, concessional_loan]
+    objective: "Establish a European competitor to US aircraft makers; capture rents and technology in a scale-intensive industry."
+    rationales: [learning_externalities, knowledge_spillovers]
+    rationale_evidence: "Strategic-trade and consumer-surplus rationales tested in the model; consumer-surplus case found weak."
+    barriers: [high_upfront_capital, insufficient_scale, limited_production_experience]
+    country: EUU
+    geographic_scale: regional_bloc
+    technologies: [aerospace_defence]
+    supply_chain_nodes: [Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Europe entered from behind the US incumbents Boeing and McDonnell Douglas."
+    implementation_period: "1970s-1990s"
+    policy_intensity: "Not quantified in the material read"
+    eligibility: "Airbus consortium (France, Germany, UK, Spain)"
+    conditionality: "Repayable launch aid (not modelled in detail)"
+    design_features: [risk_sharing, targeting_precision]
+    complementary_policies: ""
+    institutional_arrangements: "Multinational consortium jointly backed by several European governments"
+
+findings:
+  - finding_id: neven1995european-f1
+    policy_case_id: neven1995european-pc1
+    research_question: "Did subsidised entry of a jointly funded champion deliver consumer gains?"
+    pillar: sectors
+    outcome_id: consumer_prices
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Given McDonnell Douglas's prior presence, Airbus lowered aircraft prices by only about 3.5% on average; most consumer gains from challenging Boeing could have come from MDD alone, so the consumer-surplus argument for subsidy is weakly supported."
+    mechanism: "Airbus entry weakened MDD's incentive to compete and denied Boeing scale and learning economies, offsetting the pro-competitive effect."
+    conditions: "Three-firm market with large scale, scope and learning economies."
+    limitations: "Calibrated simulation; under high elasticities the price effect is even weaker and slightly negative in two segments."
+    design_features_tested: []
+    source_location: "Introduction summary, WP p. 10; Tables 6-7, WP pp. 43-44"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: neven1995european-f2
+    policy_case_id: neven1995european-pc1
+    research_question: "What is the welfare split between the subsidising bloc and the world?"
+    pillar: institutions
+    outcome_id: social_return
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Airbus cut Boeing's profits by at least $100 bn and MDD's by about two-thirds, while earning perhaps $40-52 bn itself (a 6-11% return); with equal weights on profits and consumer surplus, world welfare falls substantially while European welfare rises."
+    mechanism: "Subsidised entry redistributes rents across the Atlantic and duplicates fixed costs."
+    conditions: "Equal welfare weights on profits and consumer surplus."
+    limitations: "Authors flag profit estimates as least robust; abstract and introduction give different lower bounds for Airbus profits ($49 bn vs $40 bn)."
+    design_features_tested: []
+    source_location: "Introduction summary, WP p. 11; Section 5, WP p. 46"
+    strategic_choices: [partner, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: neven1995european-f3
+    policy_case_id: neven1995european-pc1
+    research_question: "Does a subsidised entrant raise innovation in the industry?"
+    pillar: sectors
+    outcome_id: innovation
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "In the model, Airbus entry reduced other producers' investment in fuel and maintenance efficiency by shortening their production runs; total industry R&D rose but with more duplication."
+    mechanism: "Lower expected output reduces returns to cost-reducing R&D."
+    conditions: "Model treats aircraft within a segment as identical except operating costs."
+    limitations: "Authors note omitted competition-spurs-efficiency effects and product differentiation may make this too negative."
+    design_features_tested: []
+    source_location: "Introduction summary, WP p. 11; Section 6, WP p. 52"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: neven1995european-f4
+    policy_case_id: neven1995european-pc1
+    research_question: "How costly is a failed strategic subsidy for its backers?"
+    pillar: institutions
+    outcome_id: net_fiscal_cost
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "A wrongly timed entry (an early 747 rival) would have lost about $3.5 bn, cutting Airbus's lifetime return from about 8% to 6%; the authors conclude strategic trade policy may be both less effective than supporters hope and less dangerous to its backers than critics fear."
+    mechanism: "Rival entry decisions adjust and partly offset the error."
+    conditions: "Single simulated mis-step within an otherwise profitable programme."
+    limitations: "One counterfactual; Concorde-type failures outside the model."
+    design_features_tested: []
+    source_location: "Section 5, WP p. 47"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: neven1995european-e1
+    finding_id: neven1995european-f1
+    outcome_measure: "Aircraft prices"
+    treatment_measure: "Airbus presence vs no-Airbus counterfactual"
+    estimate: -3.5
+    unit: "percent, average across segments"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Calibrated multi-stage oligopoly simulation"
+    specification: "Base run vs No Airbus; quality-adjusted, last four stages, low-elasticity base run (Table 3, p. 38)"
+    time_horizon: "Whole modelled period (about 60 years, six model stages)"
+    baseline: "No-Airbus world with Boeing and MDD"
+    geography: WLD
+    technology: aerospace_defence
+    transferability: "Specific to large jets."
+    source_location: "Introduction summary, WP p. 10"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: corrected time_horizon (the model covers a ~60-year period, not 1960s-late 1990s) and noted the 3.5% is the quality-adjusted last-four-stages figure in Table 3, p. 38; value and sign confirmed at Introduction, WP p. 10."
+  - estimate_id: neven1995european-e2
+    finding_id: neven1995european-f2
+    outcome_measure: "Aggregate consumer (airline) surplus, quality-adjusted"
+    treatment_measure: "Airbus presence vs no-Airbus counterfactual"
+    estimate: 20
+    unit: "US$ billion over the modelled period (gain from Airbus; $36 bn unadjusted for quality)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Calibrated multi-stage oligopoly simulation"
+    specification: "Base run vs No Airbus, quality-adjusted"
+    time_horizon: "Whole modelled period"
+    baseline: "No-Airbus world"
+    geography: WLD
+    technology: aerospace_defence
+    transferability: "Authors note it could be $26 bn on narrower scope or as low as $5 bn under high elasticities."
+    source_location: "Section 5, WP p. 46 and footnote 18"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 5, WP p. 46 and footnote 18 (also Table 3, p. 38)."
+  - estimate_id: neven1995european-e3
+    finding_id: neven1995european-f2
+    outcome_measure: "Boeing profits"
+    treatment_measure: "Airbus presence vs no-Airbus counterfactual"
+    estimate: -100
+    unit: "US$ billion (at least)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Calibrated multi-stage oligopoly simulation"
+    specification: "Base run vs No Airbus"
+    time_horizon: "Whole modelled period"
+    baseline: "No-Airbus world"
+    geography: USA
+    technology: aerospace_defence
+    transferability: "Profit estimates flagged as least robust."
+    source_location: "Introduction summary, WP p. 11"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Introduction, WP p. 11."
+  - estimate_id: neven1995european-e4
+    finding_id: neven1995european-f4
+    outcome_measure: "Airbus losses from a wrongly timed 747-rival entry"
+    treatment_measure: "Simulated 'wrong' entry decision"
+    estimate: 3.5
+    unit: "US$ billion loss (lifetime return falls from 8% to 6%)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Calibrated multi-stage oligopoly simulation"
+    specification: "Base run with early LRWB entry by Airbus"
+    time_horizon: "Whole modelled period"
+    baseline: "Base run"
+    geography: EUU
+    technology: aerospace_defence
+    transferability: "One mis-step scenario."
+    source_location: "Section 5, WP p. 47"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 5, WP p. 47."

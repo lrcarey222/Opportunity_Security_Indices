@@ -1,0 +1,235 @@
+study:
+  study_id: xing2021what
+  title: "What does an electric vehicle replace?"
+  authors: ["Xing, Jianwei", "Leard, Benjamin", "Li, Shanjun"]
+  year: 2021
+  journal_or_publisher: "Journal of Environmental Economics and Management 107: 102432"
+  doi: "10.1016/j.jeem.2021.102432"
+  working_paper_id: "NBER w25771; RFF WP 19-05"
+  url: "https://www.rff.org/documents/2003/WP_19-05_Leard.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "RFF Working Paper 19-05 (February 2019) - the version read", url: "https://www.rff.org/documents/2003/WP_19-05_Leard.pdf", relation: earlier_working_paper}
+    - {label: "NBER Working Paper 25771 (2019)", url: "https://doi.org/10.3386/w25771", relation: same_working_paper_other_series}
+  summary: >-
+    Estimates a random-coefficients discrete-choice model of US new-vehicle demand (2010-2014 sales plus survey
+    data on buyers' second choices) and simulates what EV buyers would have bought had EVs been unsubsidised or
+    unavailable. EV buyers' alternatives are much more fuel-efficient than the average new vehicle, often hybrids,
+    so emission savings computed against an average car overstate the benefit. Removing the 2014 federal EV tax
+    credit would have cut EV sales by under a third, meaning most credit dollars went to buyers who would have
+    bought an EV anyway; the credit was also regressive. Measured environmental benefits and consumer-surplus gains
+    fall well short of fiscal cost. Income-targeted alternatives modelled on California's rebate reform deliver
+    about the same EV sales at lower cost. Numbers here come from the 2019 working paper; the published JEEM
+    abstract reports some different magnitudes (e.g. a 39 percent rather than 27 percent overstatement).
+  research_designs: [structural_model, instrumental_variables]
+  primary_design: structural_model
+  pillars: [tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [electric_vehicles, automotive]
+  study_period: "2010-2014"
+  funding_conflicts: "Not read in the sections consulted; authors are at Peking University, Resources for the Future and Cornell."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://www.rff.org/documents/2003/WP_19-05_Leard.pdf"
+    - "https://api.openalex.org/works/doi:10.1016/j.jeem.2021.102432"
+    - "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jeem.2021.102432"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Bibliographic details from OpenAlex (JEEM 107:102432, 2021). The NBER PDF returned a bot/outage page, so the RFF WP 19-05 (Feb 2019) PDF was read: abstract, sections 6.2-6.4 (pp. 22-27) and Tables 8-10 (pp. 37-39). Published-version numbers were not checked against the full text; the published abstract (via Semantic Scholar) reports a 39 percent overstatement of emission benefits versus 27 percent in the WP. Treat WP magnitudes as provisional."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Counterfactuals come from an estimated demand model; credible within the model, disciplined by observed second-choice data."}
+    identification_strategy: {rating: moderate, note: "Price endogeneity handled with instruments; substitution patterns identified from second-choice survey data and choice-set variation over time."}
+    measurement_quality: {rating: moderate, note: "National sales plus a household survey whose respondents are richer than average; emissions use EPA MPGe without spatial grid detail."}
+    counterfactual_credibility: {rating: moderate, note: "No-credit counterfactual depends on estimated price sensitivity of EV buyers."}
+    sample_coverage: {rating: moderate, note: "US new-vehicle market 2010-2014, an early market with few EV models and high-income adopters."}
+    statistical_uncertainty: {rating: low, note: "Simulation tables in the WP report point values without confidence intervals."}
+    robustness: {rating: moderate, note: "Compares specifications with and without second-choice moments; magnitudes changed between WP and published version."}
+    external_validity: {rating: low, note: "Early EV market with a uniform $2,500-$7,500 credit; post-2022 IRA credits have income caps, price caps and sourcing rules."}
+    transparency_reproducibility: {rating: moderate, note: "Uses proprietary survey data; method well documented."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: high, note: "Additionality and design of consumer deployment subsidies."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Survey respondents differ from the population; weighting not verified."}
+    policy_endogeneity: {level: not_applicable, note: "Counterfactual simulated in a structural model, not estimated from policy variation."}
+    reverse_causality: {level: low, note: "Prices instrumented."}
+    omitted_variables: {level: some_concerns, note: "Unobserved EV attributes (charging access, state incentives) could load on estimated preferences."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: not_applicable, note: "Not relevant to the design."}
+    treatment_heterogeneity: {level: low, note: "Heterogeneity by income is modelled explicitly."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "Full new-vehicle market."}
+    publication_bias: {level: low, note: "Finding cuts against the policy's headline benefits."}
+    model_dependence: {level: high, note: "All headline numbers are model simulations; WP and published magnitudes differ."}
+  us_applicability: {rating: moderate, note: "US federal credit studied directly, but for 2014; the IRA 30D credit's income and price caps already move toward the targeted design the paper favours."}
+
+policy_cases:
+  - policy_case_id: xing2021what-pc1
+    program: "US federal income tax credit for plug-in electric vehicles ($2,500-$7,500 by battery capacity), evaluated for 2014"
+    legislation: ["IRC 30D plug-in electric drive motor vehicle credit (EIEA 2008 / ARRA 2009)"]
+    instrument_ids: [consumer_subsidy]
+    objective: "Increase EV adoption to cut gasoline use, emissions and oil dependence."
+    rationales: [environmental_externalities, learning_externalities]
+    rationale_evidence: "The environmental rationale is assumed and partly quantified; the paper does not test learning or industrial-capability rationales."
+    barriers: [demand_uncertainty, operating_cost_disadvantage]
+    country: USA
+    geographic_scale: national
+    technologies: [electric_vehicles]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: first_commercial
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2010-2014 (credit from 2010 vehicles onward)"
+    policy_intensity: "Federal spending of $725.7 million on EV credits in 2014 (RFF WP p. 22)."
+    eligibility: "Any buyer of a qualifying plug-in vehicle with tax liability; phased out per manufacturer after 200,000 sales."
+    conditionality: "None by income in 2014."
+    design_features: [eligibility, targeting_precision, generosity]
+    complementary_policies: "State incentives such as California's CVRP rebate; not modelled jointly."
+    institutional_arrangements: "Delivered through the income tax system."
+
+findings:
+  - finding_id: xing2021what-f1
+    policy_case_id: xing2021what-pc1
+    research_question: "How much did the federal EV credit raise EV sales?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "Simulated removal of the 2014 federal credit cuts EV sales by a little under 30 percent (more for battery EVs than plug-in hybrids), so the credit did raise adoption."
+    mechanism: "Lower effective purchase price for a price-insensitive, high-income buyer pool."
+    conditions: "2014 US market, uniform credit, early EV model range."
+    limitations: "Model-based; WP magnitudes. Sales increase is an activity measure, not evidence of industrial capability."
+    design_features_tested: []
+    source_location: "RFF WP 19-05, Table 8 panel (a), p. 37; text p. 22"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: xing2021what-f2
+    policy_case_id: xing2021what-pc1
+    research_question: "Were credit payments additional?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "About 70 percent of EV buyers would have bought an EV without the credit, so most credit spending was inframarginal; gains accrued mostly to higher-income households, making the credit regressive."
+    mechanism: "Early EV buyers are rich and price-insensitive, so a uniform credit mostly transfers to them."
+    conditions: "Uniform credit with no income cap, 2014."
+    limitations: "Depends on estimated price elasticities for a small early-adopter segment."
+    design_features_tested: [{feature: eligibility, result: "Uniform eligibility leaves most spending non-additional."}]
+    source_location: "RFF WP 19-05, Section 6.3, p. 22; Table 8 panel (b), p. 37"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: xing2021what-f3
+    policy_case_id: xing2021what-pc1
+    research_question: "How large are the emissions gains from subsidised EV adoption once substitution is accounted for?"
+    pillar: sectors
+    outcome_id: emissions
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "Induced EV buyers would otherwise have bought relatively fuel-efficient gasoline cars or hybrids, so assuming an average replaced car overstates the credit's emission benefits (by 27 percent in the WP; the published abstract reports 39 percent for the broader EV-replacement calculation)."
+    mechanism: "Non-random substitution: EV buyers have strong preferences for fuel economy."
+    conditions: "2014 fleet; national average grid emissions."
+    limitations: "No spatial variation in upstream electricity emissions; WP and published magnitudes differ."
+    design_features_tested: []
+    source_location: "RFF WP 19-05, Table 9, p. 38; text pp. 22-23"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: xing2021what-f4
+    policy_case_id: xing2021what-pc1
+    research_question: "Did the credit's benefits cover its fiscal cost?"
+    pillar: tools
+    outcome_id: net_fiscal_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "In 2014 the credit cost $725.7 million while measured environmental benefits were about $73.8 million and the consumer-surplus gain about $165.2 million, so measured static benefits fell well short of spending."
+    mechanism: "Mostly inframarginal spending plus substitution away from already-efficient vehicles."
+    conditions: "Static 2014 accounting."
+    limitations: "Omits learning-by-doing, network (charging) and industrial benefits that the credit might generate dynamically; these are not tested."
+    design_features_tested: []
+    source_location: "RFF WP 19-05, Section 6.3, pp. 22-23; Appendix Table D.3 referenced, not read"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: xing2021what-f5
+    policy_case_id: xing2021what-pc1
+    research_question: "Would income-targeted credits be more cost-effective?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "Simulated CVRP-style designs that drop high-income buyers and add $2,000 or $4,000 for low-income buyers keep EV sales roughly unchanged (about -0.6 or +1.1 percent) while cutting total spending by about 10-12 percent and spending per EV from $6,630 to about $5,870-$5,970."
+    mechanism: "Removes inframarginal spending on price-insensitive rich buyers and shifts support to price-sensitive households."
+    conditions: "2014 market; income thresholds from CVRP."
+    limitations: "Model-based; ignores administrative cost of means testing and any effect of income caps on early-market learning."
+    design_features_tested: [{feature: eligibility, result: "Income caps plus low-income top-ups lowered cost per EV by about 11 percent at nearly unchanged sales."}, {feature: targeting_precision, result: "Better targeting raised additionality per dollar."}]
+    source_location: "RFF WP 19-05, Section 6.4 and Table 10, pp. 26-27 and 39"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: xing2021what-e1
+    finding_id: xing2021what-f1
+    outcome_measure: "Change in total EV sales from removing the federal income tax credit, 2014"
+    treatment_measure: "Removal of the $2,500-$7,500 federal EV credit"
+    estimate: -28.8
+    unit: "percent of 2014 EV sales"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Random-coefficients discrete-choice demand model with second-choice moments; counterfactual simulation"
+    specification: "Table 8 panel (a), EV row (BEV -32.6, PHEV -24.5)"
+    time_horizon: "2014 model year"
+    baseline: "Observed 2014 sales with credit"
+    geography: USA
+    technology: electric_vehicles
+    transferability: "Working-paper magnitude; published JEEM version may differ. Early-market buyers."
+    source_location: "RFF WP 19-05, Table 8 panel (a), p. 37"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at RFF WP 19-05, Table 8 panel (a), p. 37"
+  - estimate_id: xing2021what-e2
+    finding_id: xing2021what-f5
+    outcome_measure: "Average federal spending per EV sold, current uniform credit"
+    treatment_measure: "Current uniform credit (comparison: income-targeted alternative 1 at $5,870)"
+    estimate: 6630
+    unit: "US dollars per EV (2014)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Structural demand model simulation"
+    specification: "Table 10 panel (a), current subsidy column; text p. 26-27"
+    time_horizon: "2014"
+    baseline: "Total spending $0.73 billion over about 109,850 EVs"
+    geography: USA
+    technology: electric_vehicles
+    transferability: "Spending per EV sold, not per additional EV; WP magnitude."
+    source_location: "RFF WP 19-05, Table 10 panel (a), p. 39; text pp. 26-27"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at RFF WP 19-05, Table 10 panel (a), p. 39; text pp. 26-27"

@@ -187,7 +187,9 @@ effect_estimates:
     technology: economy_wide
     transferability: "Applies to discretionary federal capital allocation with regulator involvement."
     source_location: "Section 4.1, p. 18 (WP); Table 3 Panel B"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, p. 18 of the WP (9.1 percentage points more likely to be approved)"
   - estimate_id: duchin2012politics-e2
     finding_id: duchin2012politics-f1
     outcome_measure: "Probability that a CPP application is approved"
@@ -211,7 +213,9 @@ effect_estimates:
     technology: economy_wide
     transferability: ""
     source_location: "Section 4.1, p. 18 (WP)"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, p. 18 of the WP (one SD of the connections index: 7.1 percentage point increase)"
   - estimate_id: duchin2012politics-e3
     finding_id: duchin2012politics-f3
     outcome_measure: "Quarterly return on assets (percent)"
@@ -235,7 +239,9 @@ effect_estimates:
     technology: economy_wide
     transferability: ""
     source_location: "Table 6 Panel C, col. 1; text p. 27 (WP)"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 6 Panel C, col. 1 (After CPP x connections index -1.604**, s.e. 0.688, N = 5,906); note footnote 12, p. 27 uses the Panel B coefficient -1.439 for its 0.16 pp figure"
   - estimate_id: duchin2012politics-e4
     finding_id: duchin2012politics-f3
     outcome_measure: "Quarterly market-adjusted stock return"
@@ -259,4 +265,6 @@ effect_estimates:
     technology: economy_wide
     transferability: ""
     source_location: "Table 6 Panel C, col. 5; text p. 27 (WP)"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 6 Panel C, col. 5 (-0.111**, s.e. 0.053, N = 5,254) and text p. 27 (1.20 pp per index SD)"

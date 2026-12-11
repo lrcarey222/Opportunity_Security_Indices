@@ -181,7 +181,9 @@ effect_estimates:
     technology: wind
     transferability: "PPA-financed markets only."
     source_location: "Text, p. 7706 (with Figs. 1-2)"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at text pp. 7705-7706 (PPA share 90%, 97%, 98% in on-years 1999, 2001, 2003 vs 77%, 85%, 51% in off-years 2000, 2002, 2004)"
   - estimate_id: barradale2010impact-e2
     finding_id: barradale2010impact-f3
     outcome_measure: "Respondents' estimated share of US PTC-supported projects (capacity basis) that would proceed without the PTC"
@@ -205,7 +207,9 @@ effect_estimates:
     technology: wind
     transferability: "Perception data; low."
     source_location: "Text, p. 7701; Table 2"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at text p. 7701 ('a third (33.3%) of potential PTC supported projects would go forward without the PTC', Table 2; 274 respondents answered 'Yes, at least some', 91.3%)"
   - estimate_id: barradale2010impact-e3
     finding_id: barradale2010impact-f4
     outcome_measure: "Share of respondents expecting the PTC to end within five years"
@@ -229,4 +233,6 @@ effect_estimates:
     technology: wind
     transferability: "Perception data."
     source_location: "Section 5, Fig. 3, p. 7706"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at text p. 7706 (58% of 2006 survey respondents expected the PTC to end within five years) and Fig. 3 (292 respondents)"

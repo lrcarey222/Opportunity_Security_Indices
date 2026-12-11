@@ -165,7 +165,9 @@ effect_estimates:
     technology: rare_earths
     transferability: "Element-specific; neodymium is the main magnet REE."
     source_location: "Section 4, p. 8 (Table 1 descriptive statistics)"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4, p. 8 (difference of mean prices during the EQS period CNY/t 215,031 for neodymium)"
   - estimate_id: seiler2021china-e2
     finding_id: seiler2021china-f1
     outcome_measure: "Difference between mean FOB export price and mean Chinese domestic price, neodymium"
@@ -189,7 +191,9 @@ effect_estimates:
     technology: rare_earths
     transferability: ""
     source_location: "Section 4, p. 8 (Table 1 descriptive statistics)"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4, p. 8 (Post-EQS difference CNY/t 6,806 for neodymium)"
   - estimate_id: seiler2021china-e3
     finding_id: seiler2021china-f2
     outcome_measure: "Adjustment coefficient on positive deviations from the long-run FOB-domestic equilibrium, lanthanum (log prices)"
@@ -213,7 +217,9 @@ effect_estimates:
     technology: rare_earths
     transferability: ""
     source_location: "Table 3, Panel B (consistent TAR, EQS); Section 5.1, p. 10"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 3, Panel B, consistent TAR, EQS (-0.098**) and Section 5.1, p. 10"
   - estimate_id: seiler2021china-e4
     finding_id: seiler2021china-f2
     outcome_measure: "Adjustment coefficient on positive deviations from the long-run FOB-domestic equilibrium, lanthanum (log prices)"
@@ -237,4 +243,6 @@ effect_estimates:
     technology: rare_earths
     transferability: ""
     source_location: "Table 3, Panel B (consistent TAR, Post-EQS); Section 5.1, p. 10"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 3, Panel B, consistent TAR, Post-EQS (-0.377***) and Section 5.1, p. 10"

@@ -176,7 +176,9 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "Text reports the effect as an increase; 95% CI shown only graphically and not transcribed."
     source_location: "Results, 'Proximity and visibility', first paragraph; Fig. 2A"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Results, 'Proximity and visibility' (nearest quintile 6.3 pp more likely to see a project, manufacturing) and Fig. 2A; N = 5,026"
   - estimate_id: gazmararian2026why-e2
     finding_id: gazmararian2026why-f1
     outcome_measure: "Probability of reporting a new clean-energy project in the community (renewable projects)"
@@ -200,7 +202,9 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "As e1."
     source_location: "Results, 'Proximity and visibility', first paragraph; Fig. 2A"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Results, 'Proximity and visibility' (6.6 pp for renewables) and Fig. 2A"
   - estimate_id: gazmararian2026why-e3
     finding_id: gazmararian2026why-f3
     outcome_measure: "Share of adults viewing President Biden as responsible for new clean-energy investment in their state"
@@ -224,4 +228,6 @@ effect_estimates:
     technology: clean_energy_general
     transferability: ""
     source_location: "Discussion, first paragraph; Fig. 3A"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Discussion, first paragraph (41% view President Biden as responsible) and Fig. 3A caption (two national samples, pooled N = 3,034)"

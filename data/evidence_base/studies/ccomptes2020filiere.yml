@@ -1,0 +1,249 @@
+study:
+  study_id: ccomptes2020filiere
+  title: "La filière EPR"
+  authors: ["Cour des comptes"]
+  year: 2020
+  journal_or_publisher: "Cour des comptes (France), Rapport public thématique, July 2020"
+  doi: ""
+  working_paper_id: ""
+  url: "https://www.vie-publique.fr/rapport/275117-la-filiere-epr-cour-des-comptes"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "Synthèse du rapport public thématique (July 2020), version read", url: "https://www.connaissancedesenergies.org/sites/default/files/pdf-actualites/Rapport%20fili%C3%A8re%20EPR%20cour%20des%20comptes%202020.pdf", relation: summary}
+    - {label: "Follow-up report: La filière EPR, une dynamique nouvelle, des risques persistants (January 2025)", url: "https://www.vie-publique.fr/files/rapport/pdf/296839.pdf", relation: related_report}
+  summary: "The French public audit court's review of the EPR reactor programme: Flamanville 3, Olkiluoto 3 (Finland), Taishan 1-2 (China), Hinkley Point C (UK) and the proposed EPR2 series. It finds Flamanville an operational failure: construction cost multiplied by 3.3 and schedule by at least 3.5 against initial forecasts, with the cost at completion put at 12.4 billion euros (2015) plus up to 6.7 billion of further costs including financing. It traces causes to unrealistic initial estimates, a launch on incomplete design driven by an unarbitrated rivalry between two state-owned firms (Areva and EDF), weak project governance and contracts, lost nuclear construction skills, and supervising ministries that never assessed the project's socio-economic return. The failures forced a costly, state-funded restructuring of the industry. Taishan worked but was five years late and 60 percent over budget. The court doubts EPR2 savings and says no new reactor could proceed without a public guarantee. Only the official synthesis was read."
+  research_designs: [government_audit_evaluation, institutional_case_study, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [tools, institutions, sectors]
+  themes: [political_economy, sequencing]
+  countries: [FRA, FIN, CHN, GBR]
+  technologies: [nuclear]
+  study_period: "1992-2020"
+  funding_conflicts: "Statutory audit by an independent court; no external funding. The audited firms (EDF, Areva) are majority state-owned."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.connaissancedesenergies.org/sites/default/files/pdf-actualites/Rapport%20fili%C3%A8re%20EPR%20cour%20des%20comptes%202020.pdf", "https://www.vie-publique.fr/rapport/275117-la-filiere-epr-cour-des-comptes"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Not in Crossref (no DOI); located by web search. The full report PDF on vie-publique.fr sits behind a JavaScript bot check (not bypassed) and ccomptes.fr did not respond, so the 17-page official Synthèse (July 2020) was read in full; page numbers refer to the Synthèse. Detailed annexes, methods and the administrations' responses in the full report were not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Ex post audit; no causal estimate."}
+    identification_strategy: {rating: not_applicable, note: "No causal design."}
+    measurement_quality: {rating: moderate, note: "Cost figures from EDF and Areva data checked by the court; LCOE of 110-120 euros/MWh is the court's own estimate on stated assumptions."}
+    counterfactual_credibility: {rating: low, note: "Benchmarks are initial forecasts and world average build times, not a modelled counterfactual."}
+    sample_coverage: {rating: high, note: "All EPR projects built or under construction at the time."}
+    statistical_uncertainty: {rating: not_applicable, note: "No estimation."}
+    robustness: {rating: moderate, note: "Cost growth shown in constant 2015 euros; causes triangulated across projects."}
+    external_validity: {rating: moderate, note: "One reactor design and one state-led industrial model, but FOAK cost-growth lessons generalise."}
+    transparency_reproducibility: {rating: moderate, note: "Data sources stated; underlying EDF data not public."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent auditor."}
+    neis_relevance: {rating: high, note: "Audited evidence on FOAK nuclear construction risk, state-owned industrial champions and institutional capacity."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Covers all EPR projects."}
+    policy_endogeneity: {level: not_applicable, note: "No estimation."}
+    reverse_causality: {level: not_applicable, note: "No estimation."}
+    omitted_variables: {level: not_applicable, note: "No estimation."}
+    pre_trend_violation: {level: not_applicable, note: "No estimation."}
+    anticipation_effects: {level: not_applicable, note: "No estimation."}
+    treatment_heterogeneity: {level: some_concerns, note: "Taishan's better outcome versus Flamanville and Olkiluoto is noted but not explained in the synthesis."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "All projects covered."}
+    publication_bias: {level: low, note: "Mandated audit."}
+    model_dependence: {level: some_concerns, note: "The electricity cost estimate depends on the court's discount-rate and load assumptions, not read in detail."}
+  us_applicability: {rating: moderate, note: "Parallels Vogtle 3-4 and bears on US FOAK nuclear support (DOE loans, tax credits), though France's state-owned vertically integrated model differs from US utility and vendor structures."}
+
+policy_cases:
+  - policy_case_id: ccomptes2020filiere-pc1
+    program: "EPR reactor programme led by state-owned EDF and Areva: Flamanville 3 first-of-a-kind build, export projects, and state recapitalisation of the industry"
+    legislation: []
+    instrument_ids: [foak_project_support, public_equity]
+    objective: "Renew French nuclear construction capability with a new-generation reactor for domestic deployment and export."
+    rationales: [learning_externalities, supply_chain_resilience, environmental_externalities]
+    rationale_evidence: "Assumed by the state and EDF; the court finds no socio-economic return assessment was made by the supervising administrations."
+    barriers: [construction_risk, limited_production_experience, workforce_capability_gap, high_upfront_capital, high_cost_of_capital]
+    country: FRA
+    geographic_scale: national
+    technologies: [nuclear]
+    supply_chain_nodes: [Deployment, Components]
+    technical_maturity: first_commercial
+    commercial_maturity: first_commercial
+    industrial_maturity: first_commercial
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "France had built 58 reactors, but about 15 years separated the last French start (Civaux 2) from Flamanville 3 and skills had eroded."
+    implementation_period: "Design from 1992; Flamanville 3 launched by EDF from 2004; Olkiluoto 3 launched 2005"
+    policy_intensity: "State capital injections of 4.5 billion euros into Areva SA and Orano and 3 billion euros into EDF during restructuring"
+    eligibility: ""
+    conditionality: "Contracts did not include risk-sharing or schedule incentives."
+    design_features: [risk_sharing, review_mechanism]
+    complementary_policies: "Export financing offers to India; Hinkley Point C contract for difference in the UK."
+    institutional_arrangements: "State shareholder (APE) and ministries supervise EDF and Areva; EDF acts as both owner and architect-engineer; nuclear safety authority (ASN)."
+
+findings:
+  - finding_id: ccomptes2020filiere-f1
+    policy_case_id: ccomptes2020filiere-pc1
+    research_question: "Can a state-backed first-of-a-kind reactor be delivered on time?"
+    pillar: sectors
+    outcome_id: construction
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Flamanville 3's schedule stretched at least 3.5-fold: planned at 54 months (against a 1996-2000 world average of 121 months), it was estimated at 187 months in 2020 before any Covid-19 delay."
+    mechanism: "A flagrantly underestimated construction time created pressure to hold impossible deadlines; design was incomplete at launch."
+    conditions: "First reactor of a new design after a 15-year national build gap."
+    limitations: "Synthesis only; no comparison with a counterfactual project design."
+    design_features_tested: []
+    source_location: "Synthèse, section 2, p. 7"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ccomptes2020filiere-f2
+    policy_case_id: ccomptes2020filiere-pc1
+    research_question: "How large are FOAK nuclear cost overruns under state-led delivery?"
+    pillar: sectors
+    outcome_id: cost_per_unit_capacity
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Construction cost rose 3.3-fold against initial forecasts, to 12.4 billion euros (2015) at completion, with up to about 6.7 billion euros (2015) more expected by start-up (about 4.2 billion of it financing costs); the court estimates Flamanville's power at 110-120 euros/MWh. Engineering needs grew from 5 to 22 million hours, about 4,500 design changes were made, and 11 of 12 main contracts rose 100-700 percent; weld repairs alone added about 1.5 billion euros."
+    mechanism: "Incomplete design, contracts without risk-sharing or incentives, and quality failures on break-exclusion components."
+    conditions: "FOAK build with incomplete detailed design."
+    limitations: "Cost figures from EDF; the electricity cost estimate rests on court assumptions in the full report, not read."
+    design_features_tested: [{feature: risk_sharing, result: "Contracts made no provision for foreseeable FOAK hazards nor incentives; the court recommends risk-sharing and schedule incentives."}]
+    source_location: "Synthèse, section 2, pp. 7-9; section 3, p. 12"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ccomptes2020filiere-f3
+    policy_case_id: ccomptes2020filiere-pc1
+    research_question: "What institutional failures drive FOAK industrial-policy overruns?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "The court attributes the failure to an unarbitrated rivalry between two state-owned firms that rushed both first EPRs into construction on erroneous technical references; EDF's board did not deliberate regularly or act on audit-committee warnings, no true project team existed until 2015, and the supervising administrations made no socio-economic assessment and did not alert ministers."
+    mechanism: "Overconfidence from a past build programme, blurred owner and engineer roles, and weak state shareholder oversight."
+    conditions: "State-owned champions with political backing and no independent appraisal."
+    limitations: "Audit judgement; process tracing rather than measurement."
+    design_features_tested: [{feature: review_mechanism, result: "Absent; the court recommends semi-annual board reviews of strategic projects and a full lessons-learned exercise before any new build."}]
+    source_location: "Synthèse, section 1, p. 6; section 2, p. 8"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ccomptes2020filiere-f4
+    policy_case_id: ccomptes2020filiere-pc1
+    research_question: "Do serial EPR builds show learning-driven cost reduction?"
+    pillar: sectors
+    outcome_id: learning
+    effect_sign: mixed
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Every EPR overran. Olkiluoto 3's cost reached 8.2 billion euros for Areva's share, nearly four times the 2.28 billion contract price. Taishan 1-2 entered service in 2018-19, five years late and 60 percent over budget. EDF's EPR2 redesign departs from optimising the existing design through experience, and the court says savings of 46 billion euros (2018) for three EPR2 pairs over Flamanville-type costs cannot be established with reasonable certainty."
+    mechanism: "Redesign resets learning; innovation was favoured over accumulated experience."
+    conditions: "Small number of units spread across countries and vendors."
+    limitations: "No unit-by-unit cost series in the synthesis."
+    design_features_tested: []
+    source_location: "Synthèse, section 4, p. 13; section 5, p. 16"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ccomptes2020filiere-f5
+    policy_case_id: ccomptes2020filiere-pc1
+    research_question: "What fiscal exposure follows a failed national champion strategy?"
+    pillar: tools
+    outcome_id: public_financial_exposure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The state put 4.5 billion euros into Areva SA (2 billion) and Orano (2.5 billion) and 3 billion euros into EDF in the Areva restructuring; EDF claims against the fully state-owned Areva SA leave a default risk; Hinkley Point C (16-17 billion euros for EDF) weighs on EDF's finances. The court concludes no new reactor can be launched without some form of public guarantee."
+    mechanism: "Construction losses migrate from state-owned firms to the state shareholder and then to taxpayers or consumers."
+    conditions: "Majority state ownership of both vendor and utility."
+    limitations: "Exposure described, not quantified as expected loss."
+    design_features_tested: [{feature: risk_sharing, result: "Risk ultimately sat with the state regardless of contract allocation."}]
+    source_location: "Synthèse, section 3, p. 11; section 4, p. 13; section 5, p. 16"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: ccomptes2020filiere-e1
+    finding_id: ccomptes2020filiere-f1
+    outcome_measure: "Construction duration of Flamanville 3"
+    treatment_measure: "None (estimate in 2020)"
+    estimate: 187
+    unit: "months"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "One reactor"
+    estimation_method: "Audit of EDF data"
+    specification: "Before any Covid-19 impact"
+    time_horizon: "From project launch to the 2020 estimate"
+    baseline: "Initial plan 54 months"
+    geography: FRA
+    technology: nuclear
+    transferability: "FOAK case."
+    source_location: "Synthèse, section 2, p. 7"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Synthèse, section 2, p. 7"
+  - estimate_id: ccomptes2020filiere-e2
+    finding_id: ccomptes2020filiere-f2
+    outcome_measure: "Flamanville 3 construction cost at completion"
+    treatment_measure: "None"
+    estimate: 12.4
+    unit: "billion euros (2015 euros)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "One reactor"
+    estimation_method: "EDF estimate reviewed by the court"
+    specification: "Excludes up to 6.7 billion euros (2015) of further costs, of which about 4.2 billion financing"
+    time_horizon: "To start-up, then planned mid-2023"
+    baseline: "Initial forecast about 3.3 times lower"
+    geography: FRA
+    technology: nuclear
+    transferability: "FOAK case."
+    source_location: "Synthèse, section 2, pp. 7-8; section 3, p. 12"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Synthèse, section 2, pp. 7-8; section 3, p. 12"
+  - estimate_id: ccomptes2020filiere-e3
+    finding_id: ccomptes2020filiere-f4
+    outcome_measure: "Olkiluoto 3 construction cost for the Areva share"
+    treatment_measure: "None"
+    estimate: 8.2
+    unit: "billion euros (current euros), excluding the turbine (684 million euros)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "One reactor"
+    estimation_method: "Areva SA information reported by the court"
+    specification: ""
+    time_horizon: "Construction from 2005; acceptance then expected 2021"
+    baseline: "Initial contract 2.28 billion euros (Areva-Siemens consortium)"
+    geography: FIN
+    technology: nuclear
+    transferability: "FOAK export case."
+    source_location: "Synthèse, section 4, p. 13"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Synthèse, section 4, p. 13"

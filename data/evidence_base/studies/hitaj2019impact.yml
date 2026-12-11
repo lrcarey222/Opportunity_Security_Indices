@@ -1,0 +1,257 @@
+study:
+  study_id: hitaj2019impact
+  title: "The impact of a feed-in tariff on wind power development in Germany"
+  authors: ["Hitaj, Claudia", "Löschel, Andreas"]
+  year: 2019
+  journal_or_publisher: "Resource and Energy Economics 57, 18-35"
+  doi: "10.1016/j.reseneeco.2018.12.001"
+  working_paper_id: ""
+  url: "https://doi.org/10.1016/j.reseneeco.2018.12.001"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "SSRN working paper (2014)", url: "https://doi.org/10.2139/ssrn.2457779", relation: earlier_working_paper}
+  summary: >-
+    County-level panel study (396 German counties, 1996-2010) of how the level and design of Germany's wind feed-in tariff affected
+    where and how much wind capacity was added. Random-effects panel Tobit models relate annual capacity additions to the tariff rate
+    or discounted tariff revenue, wind resource, grid density and socioeconomic controls. A higher tariff is associated with more
+    additions, but only in the 2000-2010 Renewable Energy Law (EEG) period; under the earlier uniform tariff (1996-1999) the tariff
+    coefficient is imprecise. After the EEG shifted grid-upgrade costs to grid operators, proximity to transmission stopped predicting
+    siting. A simulation comparing the EEG's wind-dependent tariff with a uniform tariff finds the EEG slightly cheaper per tonne of
+    emissions avoided. The paper does not study turbine manufacturing or industrial capabilities.
+  research_designs: [observational_regression, calibrated_model]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [place_based]
+  countries: [DEU]
+  technologies: [wind]
+  study_period: "1996-2010"
+  funding_conflicts: "Not reported in the material read. First author at USDA Economic Research Service; views are the authors'."
+  full_text_availability: licensed_copy_read
+  sources_consulted:
+    - "https://api.crossref.org/works?query.bibliographic=impact+feed-in+tariff+wind+power+Germany+Hitaj+Loschel+Resource+and+Energy+Economics"
+    - "https://doi.org/10.1016/j.reseneeco.2018.12.001"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Metadata verified via Crossref (journal version; SSRN 2014 WP listed as related). Published version read from a licensed copy via RMI Newsroom (local PDF, pdftotext): abstract, Sections 3 and 4.4-4.5, Table 4, Section 6 and Table 5. Appendix Tables 7-8 known only from the text."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Tariff variation after 2000 is a function of windiness, which also drives siting; identification relies on functional form and controls."}
+    identification_strategy: {rating: low, note: "No quasi-experiment; time variation in the national rate is collinear with technology trends (controlled by a time index)."}
+    measurement_quality: {rating: moderate, note: "County-level capacity and wind data; ineligibility rule mismeasured at county level (authors acknowledge)."}
+    counterfactual_credibility: {rating: low, note: "Uniform-tariff counterfactual is an in-sample prediction from the reduced-form model."}
+    sample_coverage: {rating: high, note: "Nearly all German counties over 15 years."}
+    statistical_uncertainty: {rating: moderate, note: "Standard errors reported; random-effects Tobit."}
+    robustness: {rating: moderate, note: "OLS with fixed effects and region-year trends, Arellano-Bond and alternative cutoffs said to give similar results (appendix not read)."}
+    external_validity: {rating: moderate, note: "Mature onshore wind deployment under a long-term fixed-price contract; transferable to deployment, not to manufacturing."}
+    transparency_reproducibility: {rating: moderate, note: "Public statistical office and wind data; code not reported."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: moderate, note: "Deployment-side evidence on feed-in tariff design and grid-cost allocation; silent on industrial capabilities."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Best sites developed first; remaining sites differ over time."}
+    policy_endogeneity: {level: some_concerns, note: "Tariff levels were revised in response to deployment and costs."}
+    reverse_causality: {level: low, note: "County additions unlikely to set national rates."}
+    omitted_variables: {level: high, note: "Turbine cost declines, local permitting and planning rules vary over time and space."}
+    pre_trend_violation: {level: not_applicable, note: "No DiD design."}
+    anticipation_effects: {level: some_concerns, note: "Announced tariff changes could shift timing of additions."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effect differs sharply between the uniform and wind-dependent periods."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "Additions measured directly."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: high, note: "Tobit functional form; incentive revenue is a non-linear function of windiness; counterfactual depends on it."}
+  us_applicability: {rating: moderate, note: "Relevant to US production-credit and interconnection-cost debates (who pays for network upgrades); US uses tax credits not feed-in tariffs."}
+
+policy_cases:
+  - policy_case_id: hitaj2019impact-pc1
+    program: "German wind feed-in tariff: StrEG uniform tariff (1991-1999) and EEG wind-dependent tariff (2000-2010)"
+    legislation: []
+    instrument_ids: [feed_in_tariff, electricity_infrastructure]
+    objective: "Expand wind power and reduce power-sector emissions at reasonable cost, spreading investment across the country."
+    rationales: [environmental_externalities]
+    rationale_evidence: "Assumed; the paper measures deployment and abatement per euro."
+    barriers: [operating_cost_disadvantage, infrastructure_constraint, commercial_uncertainty]
+    country: DEU
+    geographic_scale: national
+    technologies: [wind]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: industrial_scaling
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1996-2010 studied"
+    policy_intensity: "Initial EEG incentive around 8-9 euro-cents/kWh (Table 1); hypothetical uniform tariff about 1.34 times the lowest EEG incentive"
+    eligibility: "From 2004, sites below 60% of reference yield ineligible"
+    conditionality: "Tariff duration of initial rate depends on site yield"
+    design_features: [generosity, duration, predictability, targeting_precision, eligibility]
+    complementary_policies: "EEG guaranteed grid access with grid operators paying upgrade costs"
+    institutional_arrangements: "Statutory tariff paid by grid operators and passed through to consumers"
+
+findings:
+  - finding_id: hitaj2019impact-f1
+    policy_case_id: hitaj2019impact-pc1
+    research_question: "Does a higher feed-in tariff raise deployment?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "A one euro-cent/kWh higher initial tariff is associated with about 1.98 MW more wind capacity added per county per year over 1996-2010 (2.25 MW in 2000-2010), which the authors scale to about 796 MW per year nationally."
+    mechanism: "Higher guaranteed revenue makes more sites profitable."
+    conditions: "Germany 1996-2010; mature onshore turbines; long-term fixed tariffs."
+    limitations: "Reduced-form Tobit without a quasi-experiment; tariff variation correlated with wind resource and technology trends."
+    design_features_tested: [{feature: generosity, result: "Positive association of tariff level with additions."}]
+    source_location: "Table 4, col. 1 and col. 3, p. 28; text p. 29"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: hitaj2019impact-f2
+    policy_case_id: hitaj2019impact-pc1
+    research_question: "Did the uniform tariff level drive deployment in the early period?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Under the uniform StrEG tariff (1996-1999) the coefficient on the tariff level is positive but imprecise and not significant; wind resource and grid density were the significant drivers then."
+    mechanism: "Little tariff variation in the short early window; best sites were profitable anyway."
+    conditions: "1996-1999 only."
+    limitations: "Short period with only time-series variation in the tariff."
+    design_features_tested: []
+    source_location: "Table 4, col. 2, p. 28"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: hitaj2019impact-f3
+    policy_case_id: hitaj2019impact-pc1
+    research_question: "How does allocating grid-upgrade costs affect where subsidised capacity locates?"
+    pillar: tools
+    outcome_id: system_costs
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Grid density predicts wind additions only before 2000; after the EEG moved upgrade costs to grid operators it no longer does. The authors suggest the missing location signal may have led to siting that uses existing transmission poorly and required new transmission corridors."
+    mechanism: "Socialising interconnection costs removes developers' incentive to locate near spare grid capacity."
+    conditions: "Germany after 2000; no congestion management in the study period."
+    limitations: "Inference from a change in a coefficient; authors note technological change in transmission as an alternative explanation; grid costs not measured."
+    design_features_tested: []
+    source_location: "Table 4, cols. 1-3, p. 28; text p. 29"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: hitaj2019impact-f4
+    policy_case_id: hitaj2019impact-pc1
+    research_question: "Is a resource-differentiated tariff more cost-effective than a uniform one?"
+    pillar: tools
+    outcome_id: cost_per_emissions
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "In a model-based comparison, the EEG wind-dependent tariff produces similar output per euro and about 4% more avoided CO2, SOx, NOx and PM10 per euro than a uniform tariff, at lower total cost for the same capacity."
+    mechanism: "Paying less at very windy sites avoids overpaying inframarginal projects and spreads capacity across the grid."
+    conditions: "Assumes wind displaces average regional generation and no congestion management."
+    limitations: "Relative measures only; undiscounted and with a zero electricity price; based on the reduced-form model predictions."
+    design_features_tested: [{feature: targeting_precision, result: "Differentiating support by resource quality modestly improves abatement per euro."}]
+    source_location: "Table 5, p. 30; Section 6.1, pp. 30-31"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: hitaj2019impact-f5
+    policy_case_id: hitaj2019impact-pc1
+    research_question: "How do sharp eligibility cutoffs shape subsidised investment?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "After 2004, counties just above the 60% yield eligibility threshold saw more additions while a 50% measure shows no effect; developers built right up to the cutoff. The authors argue a sharp cutoff is inefficient because net benefits decline smoothly with wind quality."
+    mechanism: "Bunching at an eligibility threshold."
+    conditions: "EEG 2004 reform."
+    limitations: "County-average wind mismeasures site eligibility; supporting table (Table 8) in appendix not read."
+    design_features_tested: [{feature: eligibility, result: "Sharp eligibility threshold induced investment up to the cutoff."}]
+    source_location: "Section 6, p. 29 (refers to Table 8, col. 5)"
+    strategic_choices: [accelerate]
+    relevance: low
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: hitaj2019impact-e1
+    finding_id: hitaj2019impact-f1
+    outcome_measure: "Annual wind capacity additions per county"
+    treatment_measure: "Initial feed-in tariff, euro-cents/kWh"
+    estimate: 1979.1
+    unit: "kW per county-year per 1 euro-cent/kWh (Tobit marginal effect)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 207.58
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "5,938 obs; 396 counties"
+    estimation_method: "Random-effects panel Tobit"
+    specification: "Table 4 col. 1, 1996-2010"
+    time_horizon: "Annual"
+    baseline: ""
+    geography: DEU
+    technology: wind
+    transferability: "Deployment response to tariff level for mature onshore wind."
+    source_location: "Table 4, col. 1, p. 28"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, col. 1, p. 28."
+  - estimate_id: hitaj2019impact-e2
+    finding_id: hitaj2019impact-f2
+    outcome_measure: "Annual wind capacity additions per county"
+    treatment_measure: "Initial feed-in tariff, euro-cents/kWh (uniform StrEG period)"
+    estimate: 1552.0
+    unit: "kW per county-year per 1 euro-cent/kWh (Tobit marginal effect)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 2134.36
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "1,584 obs; 396 counties"
+    estimation_method: "Random-effects panel Tobit"
+    specification: "Table 4 col. 2, 1996-1999"
+    time_horizon: "Annual"
+    baseline: ""
+    geography: DEU
+    technology: wind
+    transferability: ""
+    source_location: "Table 4, col. 2, p. 28"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, col. 2, p. 28."
+  - estimate_id: hitaj2019impact-e3
+    finding_id: hitaj2019impact-f4
+    outcome_measure: "CO2 abatement per euro of incentive"
+    treatment_measure: "EEG wind-dependent tariff (vs uniform tariff counterfactual 3,708 g/euro)"
+    estimate: 3861
+    unit: "g CO2 per euro (relative measure, undiscounted)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Predictions from estimated Tobit model under two tariff designs"
+    specification: "Table 5, predicted EEG vs hypothetical uniform incentive"
+    time_horizon: "Cumulative to 2010"
+    baseline: "Uniform tariff: 3,708 g CO2 per euro"
+    geography: DEU
+    technology: wind
+    transferability: "Authors say values are only meaningful relative to each other."
+    source_location: "Table 5, p. 30"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5 and Section 6.1, p. 30."

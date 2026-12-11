@@ -193,7 +193,9 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "Announcement-based treatment; early window."
     source_location: "Table 5, Panel A, col. 1, PDF p. 49"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, Panel A, col. 1, PDF p. 49 (0.004**, t = 2.340, N = 33,638)"
   - estimate_id: osswald2025initial-e2
     finding_id: osswald2025initial-f1
     outcome_measure: "ln(county business establishments)"
@@ -217,7 +219,9 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "Announcement-based treatment; early window."
     source_location: "Table 5, Panel A, col. 2, PDF p. 49"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, Panel A, col. 2, PDF p. 49 (0.006***, t = 2.903, N = 33,638)"
   - estimate_id: osswald2025initial-e3
     finding_id: osswald2025initial-f5
     outcome_measure: "ln(county business establishments)"
@@ -241,7 +245,9 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "Distressed-county subsample."
     source_location: "Table 10, Panel B, col. 4, PDF p. 58"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 10, Panel B, col. 4 (unemployment above median = 1), PDF p. 58 (0.001, t = 0.272, N = 16,376)"
   - estimate_id: osswald2025initial-e4
     finding_id: osswald2025initial-f5
     outcome_measure: "ln(county business establishments)"
@@ -265,4 +271,6 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "Non-distressed subsample; difference with col. 4 has p = 0.060."
     source_location: "Table 10, Panel B, col. 3, PDF p. 58"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 10, Panel B, col. 3 (unemployment above median = 0), PDF p. 58 (0.007***, t = 2.944, N = 17,231); this is the comparison arm for the null finding f5"

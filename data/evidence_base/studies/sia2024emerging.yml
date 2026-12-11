@@ -1,0 +1,196 @@
+study:
+  study_id: sia2024emerging
+  title: "Emerging Resilience in the Semiconductor Supply Chain"
+  authors: ["Semiconductor Industry Association", "Boston Consulting Group"]
+  year: 2024
+  journal_or_publisher: "Semiconductor Industry Association and Boston Consulting Group"
+  doi: ""
+  working_paper_id: ""
+  url: "https://www.semiconductors.org/wp-content/uploads/2024/05/Report_Emerging-Resilience-in-the-Semiconductor-Supply-Chain.pdf"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    An industry-commissioned forecast of where semiconductor capacity will be built to 2032. BCG allocates projected global
+    capital spending to regions using announced fab projects (over 100 fabs, 2024-2032) and adds it to the existing base. It
+    projects US fab capacity rising 203 percent from 2022 to 2032 and the US share of global capacity rising from 10 to 14
+    percent, against 8 percent "in the absence of action", a counterfactual defined as the pre-CHIPS pace of investment; the US
+    would capture 28 percent of 2024-32 fab capex against 9 percent at that pace, and nearly 30 percent of sub-10nm logic. The
+    report is an ex-ante projection built on announcements, attributes the whole difference to the policy, and is funded by the
+    association that lobbied for CHIPS and asks policymakers to extend support. It also warns that subsidies can cause
+    oversupply and overconcentration.
+  research_designs: [calibrated_model, descriptive_statistics]
+  primary_design: calibrated_model
+  pillars: [sectors, tools]
+  themes: [resilience, additionality]
+  countries: [USA, WLD]
+  technologies: [semiconductors]
+  study_period: "2022 base; forecast 2024-2032"
+  funding_conflicts: "Published by the Semiconductor Industry Association (representing 99 percent of the US semiconductor industry by revenue) with BCG; SIA advocated for the CHIPS Act and the report urges policymakers to extend support. Strong interest in favourable findings."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.semiconductors.org/wp-content/uploads/2024/05/Report_Emerging-Resilience-in-the-Semiconductor-Supply-Chain.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via the batch link (no DOI). Read pp. 2, 4-5, 13-15 and the methodology on p. 33 via pdftotext. Page numbers are the report's printed numbers (equal to PDF page numbers). The investment tax credit is reported at 25 percent, its rate in May 2024."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Counterfactual is a pre-policy investment pace; all deviation is attributed to CHIPS."}
+    identification_strategy: {rating: very_low, note: "No identification; projection from announcements."}
+    measurement_quality: {rating: moderate, note: "SEMI capacity data; announcements treated as likely capacity."}
+    counterfactual_credibility: {rating: very_low, note: "Ignores demand shocks (AI, pandemic) and other countries' subsidies when assigning the gap to CHIPS."}
+    sample_coverage: {rating: moderate, note: "Fabs over 5k wafer starts/month and 8-inch+; R&D fabs excluded."}
+    statistical_uncertainty: {rating: very_low, note: "No ranges or scenarios reported."}
+    robustness: {rating: low, note: "Single projection; no sensitivity to project delays or cancellations."}
+    external_validity: {rating: low, note: "Projection, not an outcome."}
+    transparency_reproducibility: {rating: low, note: "One-page methodology; BCG model not published."}
+    conflicts_of_interest: {rating: low, note: "Industry association funded; advocates continued subsidies."}
+    neis_relevance: {rating: high, note: "The ex-ante benchmark most CHIPS success claims rest on; a target to test against realised capacity."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Announced projects selected into the forecast."}
+    policy_endogeneity: {level: high, note: "Investment pace changed with demand at the same time as the policy."}
+    reverse_causality: {level: not_applicable, note: "No estimate of association."}
+    omitted_variables: {level: high, note: "AI demand boom, foreign subsidies and export controls not separated from CHIPS."}
+    pre_trend_violation: {level: some_concerns, note: "Pre-CHIPS pace may not be a valid baseline given the 2021 shortage."}
+    anticipation_effects: {level: some_concerns, note: "Announcements made in anticipation of subsidy are counted as policy-induced."}
+    treatment_heterogeneity: {level: some_concerns, note: "Gains concentrated in leading-edge logic and memory."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: high, note: "Delayed or cancelled projects (e.g. Intel Ohio) not reflected."}
+    publication_bias: {level: some_concerns, note: "Advocacy publication."}
+    model_dependence: {level: high, note: "Results driven by BCG capex allocation assumptions."}
+  us_applicability: {rating: high, note: "Projection for US capacity under CHIPS."}
+
+policy_cases:
+  - policy_case_id: sia2024emerging-pc1
+    program: "US CHIPS Act manufacturing incentives and investment tax credit (ex-ante projection)"
+    legislation: ["CHIPS Act", "CHIPS Act 48D investment tax credit"]
+    instrument_ids: [capital_grant, investment_tax_credit]
+    objective: "Raise US share of global semiconductor fabrication capacity and diversify leading-edge production"
+    rationales: [supply_chain_resilience]
+    rationale_evidence: "Asserted via concentration statistics (50 points where one region holds over 65 percent share); not tested."
+    barriers: [high_upfront_capital, operating_cost_disadvantage]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US produced no advanced logic (sub-10nm) in 2022."
+    implementation_period: "2022-2032 (projection)"
+    policy_intensity: "$39 billion in grant incentives and 25 percent investment tax credit"
+    eligibility: ""
+    conditionality: ""
+    design_features: [generosity]
+    complementary_policies: "ITSI fund for overseas ATP; workforce and immigration policy recommended"
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: sia2024emerging-f1
+    policy_case_id: sia2024emerging-pc1
+    research_question: "How much will CHIPS raise the US share of global fab capacity?"
+    pillar: sectors
+    outcome_id: production_capacity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "BCG projects US fab capacity to rise 203 percent between 2022 and 2032 (1,121 to 3,393 thousand wafer starts per month), lifting its global share from 10 to 14 percent, versus 8 percent if investment had continued at the pre-CHIPS pace; the US would take 28 percent of 2024-32 global fab capex versus 9 percent."
+    mechanism: "Announced projects allocated to destination regions under assumed capex flows."
+    conditions: "Assumes announced projects proceed; no allowance for cancellations or delays."
+    limitations: "Projection from announcements with an extrapolated counterfactual; industry-funded; not an observed outcome."
+    design_features_tested: []
+    source_location: "p. 4; p. 14 and Exhibits 7-8, pp. 14-15; methodology p. 33"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: sia2024emerging-f2
+    policy_case_id: sia2024emerging-pc1
+    research_question: "Will CHIPS bring leading-edge logic production to the US?"
+    pillar: sectors
+    outcome_id: production_capacity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "Advanced logic (below 10nm) is projected to shift from almost entirely Taiwan and Korea in 2022 to more than 40 percent elsewhere by 2032, with the US producing nearly 30 percent, from zero in 2022."
+    mechanism: "Taiwanese and Korean firms investing in US, European and Japanese fabs."
+    conditions: "Same projection assumptions as f1."
+    limitations: "Leading-edge investment yields fewer wafer starts per dollar; the report notes legacy investment yields more near-term jobs."
+    design_features_tested: []
+    source_location: "p. 13 and Exhibit 6"
+    strategic_choices: [catch_up, secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: sia2024emerging-f3
+    policy_case_id: sia2024emerging-pc1
+    research_question: "Can subsidies create new concentration or oversupply risks?"
+    pillar: tools
+    outcome_id: capacity_utilization
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Even this industry report warns that large incentive programmes leading to non-market-based investment can cause overconcentration or oversupply in some segments, flags possible mature-node supply-demand imbalances, and says new fabs need access to global customers and suppliers to reach utilisation that earns a return."
+    mechanism: "Subsidy-driven capacity in segments with flat demand lowers utilisation."
+    conditions: "Mature-node segments; China's expansion."
+    limitations: "Assertion without quantification."
+    design_features_tested:
+      - {feature: targeting_precision, result: "Report recommends targeted, distributed, market-based incentives."}
+    source_location: "p. 5; p. 13"
+    strategic_choices: [secure, partner]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: sia2024emerging-e1
+    finding_id: sia2024emerging-f1
+    outcome_measure: "US share of global 200mm+ commercial fab capacity in 2032"
+    treatment_measure: "CHIPS Act incentives and announced investments versus pre-CHIPS investment pace"
+    estimate: 14
+    unit: "percent of global capacity (2032 projection); counterfactual 8 percent; 2022 actual 10 percent"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Over 100 announced fabs, 2024-2032"
+    estimation_method: "BCG capex allocation from HQ region to destination region, added to SEMI capacity base"
+    specification: "Fabs over 5k wafer starts/month, 8-inch+, excluding R&D fabs"
+    time_horizon: "2032"
+    baseline: "10 percent in 2022; 8 percent in 2032 without CHIPS (pre-CHIPS investment pace)"
+    geography: USA
+    technology: semiconductors
+    transferability: "Ex-ante industry projection; compare with realised capacity before use."
+    source_location: "p. 4; p. 14; Exhibit 7, p. 15"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: corrected source_location: the 10 to 14 percent share chart is Exhibit 7 (p. 15), not Exhibit 8 (Exhibit 8 shows capacity growth); 14 percent 2032, 8 percent without CHIPS, 10 percent 2022 confirmed at p. 4 and p. 14 text"
+  - estimate_id: sia2024emerging-e2
+    finding_id: sia2024emerging-f1
+    outcome_measure: "US share of global wafer fabrication capital expenditure, 2024-2032"
+    treatment_measure: "CHIPS Act incentives versus pre-CHIPS investment pace"
+    estimate: 28
+    unit: "percent of global fab capex 2024-2032 (projection); 9 percent at pre-CHIPS pace"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Projected $2.3 trillion global private fab investment 2024-2032"
+    estimation_method: "BCG capex allocation model"
+    specification: ""
+    time_horizon: "2024-2032"
+    baseline: "9 percent at pre-CHIPS pace"
+    geography: USA
+    technology: semiconductors
+    transferability: "Ex-ante industry projection."
+    source_location: "p. 4; p. 14"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 4 and p. 14 text (28 percent of $2.3 trillion 2024-2032 capex vs 9 percent at pre-CHIPS pace)"

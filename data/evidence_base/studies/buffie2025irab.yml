@@ -206,7 +206,9 @@ effect_estimates:
     technology: electric_vehicles
     transferability: "Matches the jct2025estimated-e4 figure (FY2025-2034)."
     source_location: "p. 1, Table 1, Clean Vehicle Credit row, Fiscal Savings column; note b p. 2"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, p. 1 (Clean Vehicle Credit fiscal savings from repeal USD 77.8 bn) and note b, p. 2 (FY2026-FY2034)"
   - estimate_id: buffie2025irab-e2
     finding_id: buffie2025irab-f1
     outcome_measure: "Fiscal savings from repeal of the Credit for Qualified Commercial Clean Vehicles (45W)"
@@ -230,7 +232,9 @@ effect_estimates:
     technology: electric_vehicles
     transferability: "CBO's August 2022 estimate for all three vehicle credits was about $12.5 billion over ten years (tigta2025inflation); windows and baselines differ."
     source_location: "p. 1, Table 1, Credit for Qualified Commercial Clean Vehicles row, Fiscal Savings column"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, p. 1 (Credit for Qualified Commercial Clean Vehicles fiscal savings USD 104.5 bn; Used Clean Vehicle Credit row is USD 7.4 bn)"
   - estimate_id: buffie2025irab-e3
     finding_id: buffie2025irab-f1
     outcome_measure: "Recipients of the Clean Vehicle Credit"
@@ -254,4 +258,6 @@ effect_estimates:
     technology: electric_vehicles
     transferability: "Uptake count; not additional purchases."
     source_location: "p. 1, Table 1, Clean Vehicle Credit row, Number of Recipients and Credit Value columns"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, p. 1 (Clean Vehicle Credit: 487,990 recipients in 2023, average value USD 6,709)"

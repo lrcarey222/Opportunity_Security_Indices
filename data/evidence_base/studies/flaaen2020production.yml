@@ -216,7 +216,9 @@ effect_estimates:
     technology: machinery
     transferability: "Consumer durables with concentrated suppliers and global tariff coverage."
     source_location: "Table 1, Safeguard tariffs 2018 panel, washers, col. 4 (8 month, model fixed effects), p. 18"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, safeguard tariffs 2018, washers, col. 4, p. 18 of NBER w25767 (0.1185, s.e. 0.0118, N = 1,637,298; *** is p < 0.001 in this table)"
   - estimate_id: flaaen2020production-e2
     finding_id: flaaen2020production-f5
     outcome_measure: "Annual consumer cost per domestic job created, net of tariff revenue"
@@ -240,4 +242,6 @@ effect_estimates:
     technology: machinery
     transferability: "Indicative only; depends on announced job counts."
     source_location: "Section 4.6, pp. 26-27"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at pp. 26-27 of NBER w25767 (consumer cost increase USD 1.54 bn per year less USD 82.2 m tariff revenue; consumer cost per job roughly USD 817,000)"

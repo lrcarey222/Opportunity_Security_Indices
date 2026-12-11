@@ -1,0 +1,264 @@
+study:
+  study_id: eca2024eu
+  title: "The EU's industrial policy on renewable hydrogen: Legal framework has been mostly adopted - time for a reality check"
+  authors: ["European Court of Auditors"]
+  year: 2024
+  journal_or_publisher: "European Court of Auditors, Special Report 11/2024"
+  doi: ""
+  working_paper_id: "ECA Special Report 11/2024"
+  url: "https://eca.europa.eu/ECAPublications/SR-2024-11/SR-2024-11_EN.pdf"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: "A performance audit of the European Commission's efforts to create a renewable and low-carbon hydrogen market after the 2020 Hydrogen Strategy and the 2022 REPowerEU plan. The Court finds the Commission only partially successful. Production and import targets (10 Mt domestic plus 10 Mt imported renewable hydrogen by 2030) were set without robust analysis, the initial 40 GW electrolyser target came from an industry lobby paper, and member states' targets are neither binding nor aligned. Demand created by the 2023 RFNBO mandates falls short of the targets, and projects at an advanced stage point to far lower output. Slow adoption of the delegated act defining renewable hydrogen deferred investment decisions. Funding is fragmented across programmes, the Commission lacks an overview of needs and national funding, and strategic dependencies in electrolyser supply chains have not been addressed. The evidence is documentary and interview-based, not causal."
+  research_designs: [government_audit_evaluation, descriptive_statistics, institutional_case_study]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools, sectors]
+  themes: [sequencing, complementarity, resilience]
+  countries: [EUU]
+  technologies: [green_hydrogen]
+  study_period: "2020-2023 (audit fieldwork to early 2024)"
+  funding_conflicts: "Statutory EU audit body; no external funding."
+  full_text_availability: open_access
+  sources_consulted: ["https://eca.europa.eu/ECAPublications/SR-2024-11/SR-2024-11_EN.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via the ECA publications URL given in the batch; no DOI. Read the official English PDF (47 pp.): executive summary (paras I-X), paras 27-28, 39-45, 96-97, 109 and 125. Page numbers are the report's printed page numbers. Annexes not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Audit judgements from documents and interviews; no counterfactual for what alternative policy would have achieved."}
+    identification_strategy: {rating: not_applicable, note: "Performance audit, not a causal study."}
+    measurement_quality: {rating: moderate, note: "Targets and legal acts are measured precisely; project pipeline data rely on IEA and Hydrogen Europe databases of announced projects."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual; claim that rules delayed FIDs rests on stakeholder statements."}
+    sample_coverage: {rating: moderate, note: "EU-level documents plus four member-state visits; not representative of all member states."}
+    statistical_uncertainty: {rating: not_applicable, note: "Descriptive figures only."}
+    robustness: {rating: moderate, note: "Several independent demand and capacity estimates are compared (Tables 2-3)."}
+    external_validity: {rating: moderate, note: "EU institutional setting with split competences; lessons on target-setting and sequencing transfer more than the specifics."}
+    transparency_reproducibility: {rating: moderate, note: "Sources cited; interview content not public."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent statutory auditor."}
+    neis_relevance: {rating: high, note: "Failure-side evidence on demand creation, target-setting and sequencing for an immature technology."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Four member states visited were selected by the auditors."}
+    policy_endogeneity: {level: not_applicable, note: "No causal estimate."}
+    reverse_causality: {level: not_applicable, note: "No causal estimate."}
+    omitted_variables: {level: some_concerns, note: "Interest rates, electricity prices and electrolyser costs also slowed FIDs; the audit does not separate these from regulatory delay."}
+    pre_trend_violation: {level: not_applicable, note: "No panel design."}
+    anticipation_effects: {level: some_concerns, note: "Developers deferred FIDs awaiting the delegated act, which the audit itself reports."}
+    treatment_heterogeneity: {level: some_concerns, note: "Member states with high hard-to-abate industry shares are further ahead."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Announced-project databases overstate likely capacity."}
+    publication_bias: {level: low, note: "Audit published regardless of result."}
+    model_dependence: {level: some_concerns, note: "Demand estimates depend on the modelling source compared."}
+  us_applicability: {rating: moderate, note: "Directly relevant to the US 45V hydrogen credit and hydrogen hubs, which faced similar delays over the three-pillar rules; EU multi-level funding fragmentation is less applicable to US federal programmes."}
+
+policy_cases:
+  - policy_case_id: eca2024eu-pc1
+    program: "EU Hydrogen Strategy (2020) and REPowerEU hydrogen targets, RFNBO rules and demand mandates, Innovation Fund, European Hydrogen Bank and hydrogen IPCEIs"
+    legislation: []
+    instrument_ids: [sectoral_policy_package, mandate, competitive_auction, capital_grant, performance_standard]
+    objective: "Create an EU renewable hydrogen market: 10 Mt domestic production and 10 Mt imports by 2030 to decarbonise hard-to-electrify industry."
+    rationales: [environmental_externalities, coordination_failure, supply_chain_resilience]
+    rationale_evidence: "The audit finds the targets were driven by political ambition and an industry lobby paper rather than robust analysis; the rationale for the scale chosen was not established."
+    barriers: [operating_cost_disadvantage, demand_uncertainty, regulatory_uncertainty, permitting_delay, infrastructure_constraint, coordination_failure, concentrated_upstream_supply]
+    country: EUU
+    geographic_scale: regional_bloc
+    technologies: [green_hydrogen]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: demonstration
+    commercial_maturity: first_commercial
+    industrial_maturity: demonstration
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "No electrolysers above 20 MW operating in Europe at audit time; component and raw material supply partly dependent on non-EU countries."
+    implementation_period: "2020-2024"
+    policy_intensity: "About EUR 18.8 bn of EU funding for hydrogen-related projects in 2021-2027"
+    eligibility: "Producers meeting the RFNBO delegated act rules; auction bidders for the Hydrogen Bank fixed premium"
+    conditionality: "Additionality, temporal and geographic correlation rules for renewable hydrogen"
+    design_features: [competitive_allocation, predictability, eligibility, review_mechanism, administrative_burden]
+    complementary_policies: "RFNBO consumption mandates in industry and transport (RED III, ReFuelEU Aviation, FuelEU Maritime); state aid frameworks (IPCEI, CEEAG, TCTF, GBER)."
+    institutional_arrangements: "Shared EU-member state competence; several Commission DGs with differing priorities; non-binding national targets."
+
+findings:
+  - finding_id: eca2024eu-f1
+    policy_case_id: eca2024eu-pc1
+    research_question: "Were strategic production targets grounded in analysis of feasibility and demand?"
+    pillar: institutions
+    outcome_id: production_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The 10 Mt production target was based mainly on existing fossil hydrogen use and the 40 GW electrolyser target was taken from an industry lobby paper; national targets were not binding or aligned, and the Court judges the targets overly ambitious and unlikely to be met by 2030."
+    mechanism: "Political target-setting without bottom-up analysis or binding member-state allocation."
+    conditions: "Immature technology with no large-scale European production at the time targets were set."
+    limitations: "Audit judgement; no counterfactual for what better-calibrated targets would have achieved."
+    design_features_tested: [{feature: review_mechanism, result: "The Court recommends a reality check and roadmap because progress was not monitored against a plan."}]
+    source_location: "Executive summary para V, p. 5; paras 27-28, pp. 23-24; para 39, p. 28"
+    strategic_choices: [watch, accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: eca2024eu-f2
+    policy_case_id: eca2024eu-pc1
+    research_question: "Do demand mandates and support create enough demand and investment for an immature technology?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Demand expected from the 2023 RFNBO mandates will not reach even 10 Mt by 2030, and renewable hydrogen projects in Europe at an advanced stage were projected to produce only around 2.7 Mt by 2030; few final investment decisions had been taken by end-2023."
+    mechanism: "Large cost gap with fossil hydrogen and limited firm demand leave most announced projects at concept or feasibility stage."
+    conditions: "As of October 2023 project pipeline data."
+    limitations: "Announced-project databases are snapshots; the Hydrogen Bank and mandates had barely begun to operate."
+    design_features_tested: []
+    source_location: "Para 28, p. 24 (Table 3); paras 39-41, pp. 28-29 (Figure 7)"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: eca2024eu-f3
+    policy_case_id: eca2024eu-pc1
+    research_question: "How does regulatory uncertainty in eligibility rules affect investment timing?"
+    pillar: institutions
+    outcome_id: final_investment_decision
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Stakeholders told the Court they deferred investment decisions until the delegated act defining renewable hydrogen was published in June 2023; the rules were adopted without prior impact assessment, and studies cited indicate the hourly-correlation rule raises production costs."
+    mechanism: "Eligibility rules that are key to revenue were settled late, freezing FIDs; strict correlation rules raise costs."
+    conditions: "Support conditional on not-yet-defined eligibility criteria."
+    limitations: "Based on stakeholder statements; the IEA notes announced projects grew after the act, but no counterfactual timing is estimated."
+    design_features_tested: [{feature: predictability, result: "Late definition of eligibility rules delayed investment decisions."}, {feature: eligibility, result: "Strict temporal correlation raises cost; impact not assessed before adoption."}]
+    source_location: "Executive summary para VI, p. 6; paras 42-43, p. 29; para 125, p. 64"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: eca2024eu-f4
+    policy_case_id: eca2024eu-pc1
+    research_question: "Does institutional capacity and coordination limit funding effectiveness?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The Commission lacks a complete overview of investment needs and public funding; industry faces many EU programmes with different rules; Innovation Fund calls took about 13-14 months from launch to grant decision; and the Hydrogen Bank had no committed budget beyond its first auction and no allocation for its international pillar."
+    mechanism: "Fragmented multi-level funding and slow grant processes raise costs in an inflationary period and reduce certainty."
+    conditions: "EU multi-level governance with shared competences."
+    limitations: "Descriptive audit evidence; the Innovation Fund was nonetheless viewed positively by stakeholders."
+    design_features_tested: [{feature: administrative_burden, result: "Multiple programmes with different rules make it hard to pick the right instrument."}, {feature: predictability, result: "Unclear Hydrogen Bank budget beyond 2024."}]
+    source_location: "Executive summary para VIII, p. 6; paras 96-97, pp. 52-53"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: eca2024eu-f5
+    policy_case_id: eca2024eu-pc1
+    research_question: "Does demand-led market creation address supply-chain dependency?"
+    pillar: sectors
+    outcome_id: dependency_reduction
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "European electrolyser manufacturing faced scale-up, component and raw-material delivery risks with dependence on non-EU countries, and the Commission had not used existing fora to discuss how to ramp up without creating new strategic dependencies."
+    mechanism: "Targets and subsidies stimulate demand that may be met by foreign equipment if supply-side and security dimensions are not coordinated."
+    conditions: "Early-stage electrolyser industry."
+    limitations: "No quantification of import shares; qualitative assessment."
+    design_features_tested: []
+    source_location: "Executive summary para IX, p. 6; para 44, p. 30; para 109, pp. 58-59"
+    strategic_choices: [secure, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: eca2024eu-f6
+    policy_case_id: eca2024eu-pc1
+    research_question: "Did the EU complete the enabling legal framework?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "The renewable hydrogen legal framework was mostly complete by 2024 and the 2023 measures aim to improve cost competitiveness, but their effects will not be immediate and the low-carbon hydrogen acts were still pending."
+    mechanism: "Legal certainty is a precondition for investment but not sufficient while the cost gap remains."
+    conditions: "As of early 2024."
+    limitations: "An activity output (rules adopted), not an outcome; market effects not yet observable."
+    design_features_tested: []
+    source_location: "Executive summary paras IV and VI, pp. 5-6"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: eca2024eu-e1
+    finding_id: eca2024eu-f2
+    outcome_measure: "Projected 2030 output of renewable hydrogen projects at advanced stage in Europe (incl. non-EU)"
+    treatment_measure: "EU hydrogen policy package"
+    estimate: 2.7
+    unit: "million tonnes of hydrogen by 2030"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "ECA analysis of Hydrogen Europe Clean Hydrogen Monitor 2023"
+    specification: "Advanced stage = operational, under construction or FID taken"
+    time_horizon: "2030"
+    baseline: "10 Mt domestic production target"
+    geography: EUU
+    technology: green_hydrogen
+    transferability: "Gap between targets and committed projects is a general pattern for immature technologies."
+    source_location: "Para 40, p. 29"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at para 40, p. 29."
+  - estimate_id: eca2024eu-e2
+    finding_id: eca2024eu-f4
+    outcome_measure: "Total EU funding for hydrogen-related projects 2021-2027"
+    treatment_measure: "Multiple EU programmes (RRF, Innovation Fund, others)"
+    estimate: 18.8
+    unit: "EUR billion"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "ECA estimate"
+    specification: ""
+    time_horizon: "2021-2027"
+    baseline: ""
+    geography: EUU
+    technology: green_hydrogen
+    transferability: "Scale benchmark for public support."
+    source_location: "Executive summary para II, p. 5"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at executive summary para II, p. 5."
+  - estimate_id: eca2024eu-e3
+    finding_id: eca2024eu-f4
+    outcome_measure: "Budget of the first European Hydrogen Bank domestic auction"
+    treatment_measure: "Hydrogen Bank fixed-premium auction"
+    estimate: 800
+    unit: "EUR million"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Reported programme budget"
+    specification: "2023 pilot auction; additional EUR 2.2 bn announced without financing decision"
+    time_horizon: "2023"
+    baseline: ""
+    geography: EUU
+    technology: green_hydrogen
+    transferability: "Pilot auction scale for a premium-per-kg design."
+    source_location: "Para 97, p. 52"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at para 97, p. 52."

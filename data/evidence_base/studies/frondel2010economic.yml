@@ -1,0 +1,274 @@
+study:
+  study_id: frondel2010economic
+  title: "Economic impacts from the promotion of renewable energy technologies: The German experience"
+  authors: ["Frondel, Manuel", "Ritter, Nolan", "Schmidt, Christoph M.", "Vance, Colin"]
+  year: 2010
+  journal_or_publisher: "Energy Policy 38(8): 4048-4056"
+  doi: "10.1016/j.enpol.2010.03.029"
+  working_paper_id: "Ruhr Economic Papers No. 156"
+  url: "https://hdl.handle.net/10419/29912"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Ruhr Economic Papers No. 156 (November 2009), RWI Essen", url: "https://hdl.handle.net/10419/29912", relation: earlier_working_paper}
+    - {label: "SSRN 1532167", url: "https://doi.org/10.2139/ssrn.1532167", relation: earlier_working_paper}
+  summary: "A critical cost accounting of Germany's Renewable Energy Sources Act (EEG) feed-in tariffs. Using the legislated technology-specific tariffs, installed capacity and assumed wholesale prices, the authors compute the real net cost committed for solar PV and wind installed 2000-2010 and divide it by displaced CO2 to obtain implied abatement costs, which they compare with EU ETS permit prices. They argue that, under the binding ETS cap, the EEG yields no additional EU-wide emission cuts; that gross renewable jobs overstate net employment because of crowding out, income effects and a large PV import share; and that technology-differentiated, repeatedly amended tariffs weakened innovation incentives. The cost figures are calculations under stated assumptions, and the employment and innovation sections are argument and literature review rather than estimation. The paper was written before PV module costs collapsed, so it says nothing on later learning benefits."
+  research_designs: [calibrated_model, descriptive_statistics, literature_review, theoretical]
+  primary_design: calibrated_model
+  pillars: [tools, sectors]
+  themes: [additionality, complementarity, political_economy]
+  countries: [DEU]
+  technologies: [solar, wind]
+  study_period: "2000-2010 (installation cohorts; costs projected over 20-year tariff terms)"
+  funding_conflicts: "Not reported in the working paper version read. Authors are at RWI Essen; RWI produced a related 2009 report on the same topic (RWI Projektberichte), funder not stated in the version read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1016/j.enpol.2010.03.029", "https://www.econstor.eu/bitstream/10419/29912/1/614062047.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex. The SSRN link was not retrievable by script; read the open Ruhr Economic Papers No. 156 (Nov 2009) version from EconStor. Page numbers refer to the printed page numbers of that working paper, not the Energy Policy version, whose figures may differ slightly. Read abstract, sections 3.1-3.3, 4.3-4.5 and 5 only."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Costs are accounting projections and the climate, jobs and innovation conclusions are argued rather than estimated; no counterfactual is estimated."}
+    identification_strategy: {rating: not_applicable, note: "No causal identification; cost accounting plus reasoning and literature review."}
+    measurement_quality: {rating: moderate, note: "Tariff commitments are legislated and measurable; net cost depends on assumed wholesale prices, inflation and output."}
+    counterfactual_credibility: {rating: low, note: "Displaced-generation emission factor and wholesale price path are assumptions; no learning or spillover benefits counted."}
+    sample_coverage: {rating: moderate, note: "Covers German PV and wind cohorts 2000-2010; other EEG technologies only briefly."}
+    statistical_uncertainty: {rating: not_applicable, note: "Point calculations, no uncertainty ranges beyond alternative tariff-duration scenarios for wind."}
+    robustness: {rating: low, note: "Only one alternative scenario (wind tariff duration); abatement cost sensitive to emission-factor assumption, which the authors acknowledge."}
+    external_validity: {rating: low, note: "Pre-2010 PV costs and the ETS cap interaction are specific to that period and to the EU."}
+    transparency_reproducibility: {rating: moderate, note: "Inputs and formulas are stated in tables; reproducible with public tariff data."}
+    conflicts_of_interest: {rating: unclear, note: "Funding not stated in the version read; authors are known critics of the EEG, which does not by itself indicate a conflict."}
+    neis_relevance: {rating: high, note: "Direct evidence on the fiscal and consumer cost of demand-led support and its weak domestic manufacturing capture."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No treated/control comparison."}
+    policy_endogeneity: {level: not_applicable, note: "No causal estimate."}
+    reverse_causality: {level: not_applicable, note: "No causal estimate."}
+    omitted_variables: {level: high, note: "Learning-by-doing, global cost declines and industrial benefits are excluded from the net cost calculation."}
+    pre_trend_violation: {level: not_applicable, note: "No panel design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: some_concerns, note: "Cost per tonne differs by an order of magnitude between PV and wind; a pooled EEG verdict hides this."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "Not a firm-level study."}
+    publication_bias: {level: unclear, note: "Advocacy-style critique; selection of literature on employment may be one-sided."}
+    model_dependence: {level: high, note: "Net cost and abatement cost hinge on wholesale price, inflation and displaced-fuel assumptions."}
+  us_applicability: {rating: moderate, note: "Relevant to cost-per-tonne and job-claim scrutiny of US production and deployment credits; the ETS-cap waterbed argument does not apply to the US, which has no economy-wide cap."}
+
+policy_cases:
+  - policy_case_id: frondel2010economic-pc1
+    program: "German Renewable Energy Sources Act (EEG) technology-specific feed-in tariffs for solar PV and wind"
+    legislation: []
+    instrument_ids: [feed_in_tariff, carbon_pricing]
+    objective: "Expand renewable electricity to protect the climate, reduce import dependency and create jobs and industrial leadership."
+    rationales: [environmental_externalities, learning_externalities]
+    rationale_evidence: "Assumed by the policy; the authors dispute that the climate rationale holds for the EEG once the EU ETS cap binds, and do not quantify learning externalities."
+    barriers: [operating_cost_disadvantage, high_cost_of_capital]
+    country: DEU
+    geographic_scale: national
+    technologies: [solar, wind]
+    supply_chain_nodes: [Deployment, Assembly]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "German PV demand was met to a large extent by imports (Japan, China) while German module output covered a minority of new capacity."
+    implementation_period: "2000-2010 (EEG 2000, amended 2004 and 2008)"
+    policy_intensity: "20-year guaranteed tariffs; PV tariff more than eight times the onshore wind tariff (Table 1)"
+    eligibility: "All grid-connected renewable generators, tariffs by technology and size"
+    conditionality: "None beyond generation; annual degression of new-installation tariffs"
+    design_features: [generosity, duration, predictability, technology_neutrality]
+    complementary_policies: "Coexists with the EU Emissions Trading System from 2005, without coordination of the cap."
+    institutional_arrangements: "Costs passed through to electricity consumers via a surcharge, not the federal budget."
+
+findings:
+  - finding_id: frondel2010economic-f1
+    policy_case_id: frondel2010economic-pc1
+    research_question: "What are the fiscal and consumer costs of demand-led feed-in tariff support?"
+    pillar: tools
+    outcome_id: net_fiscal_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Real net cost committed for PV modules installed 2000-2008 is about EUR 35 bn (2007 prices), with a further EUR 18.3 bn for 2009-2010 installations; wind commitments are far smaller (about EUR 11-20 bn) despite wind producing nearly nine times the electricity."
+    mechanism: "Twenty-year fixed tariffs well above wholesale prices lock in consumer-funded payments for each installation cohort."
+    conditions: "Assumes 2% inflation and a wholesale price path; consumer surcharge rather than budget outlay."
+    limitations: "Projection made before the 2009-2012 PV price collapse; excludes any learning, industrial or global cost-reduction benefits."
+    design_features_tested: [{feature: generosity, result: "Technology-differentiated tariffs channelled most net cost to the most expensive technology (PV)."}]
+    source_location: "Section 3.1-3.2, Tables 4-6, pp. 10-12 (Ruhr Economic Papers 156)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: frondel2010economic-f2
+    policy_case_id: frondel2010economic-pc1
+    research_question: "Is demand-side renewable support a cost-effective way to reduce emissions?"
+    pillar: tools
+    outcome_id: cost_per_emissions
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Implied abatement cost is about EUR 716 per tonne CO2 for 2008 PV and about EUR 54 per tonne for wind, both well above ETS permit prices, which had not exceeded EUR 30 per tonne."
+    mechanism: "Net cost per kWh divided by an assumed displaced emission factor of 0.584 kg CO2/kWh."
+    conditions: "2008 installation cohort, gas/hard-coal displacement mix."
+    limitations: "Static cost per tonne; ignores dynamic learning value that could justify early deployment; emission factor is assumed."
+    design_features_tested: []
+    source_location: "Section 3.3, p. 13 (Ruhr Economic Papers 156)"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: frondel2010economic-f3
+    policy_case_id: frondel2010economic-pc1
+    research_question: "Do overlapping instruments (feed-in tariff plus cap-and-trade) add emission reductions?"
+    pillar: tools
+    outcome_id: emissions
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: theoretical_mechanism
+    principal_result: "Under a binding ETS cap, EEG-induced renewable generation does not reduce EU-wide emissions beyond the cap; it lowers permit prices and shifts emissions to other ETS sectors and countries unless the two instruments are coordinated."
+    mechanism: "Waterbed effect of a fixed cap: abatement in German power frees permits used elsewhere."
+    conditions: "Holds only while the cap is fixed and not adjusted for overlapping policies (pre-Market Stability Reserve)."
+    limitations: "Argued from the cap mechanism, not measured; later ETS reforms (cancellation via the Market Stability Reserve) weaken the argument."
+    design_features_tested: []
+    source_location: "Section 3.3, pp. 13-14, and Section 5, p. 19 (Ruhr Economic Papers 156)"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: frondel2010economic-f4
+    policy_case_id: frondel2010economic-pc1
+    research_question: "Does deployment support create domestic manufacturing and net jobs?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: mixed
+    assessment: adverse
+    causal_designation: synthesis
+    principal_result: "Gross renewable-sector jobs rose, but the authors' review concludes net employment effects are likely zero or negative in the long run; German PV demand leaked heavily to imports, with domestic module output covering about a third of 2005 installations and imports about half of demand in 2006-2007."
+    mechanism: "Crowding out of cheaper generation, higher electricity prices reducing other spending, and demand satisfied by foreign (Asian) manufacturers."
+    conditions: "Open market for modules with no local-content link to the tariff."
+    limitations: "Net-employment conclusion rests on cited studies of mixed quality and a BMU-commissioned study reaching the opposite conclusion; no new estimation."
+    design_features_tested: [{feature: domestic_content, result: "No domestic content link; demand support did not secure domestic manufacturing share."}]
+    source_location: "Section 4.3, pp. 15-17 (Ruhr Economic Papers 156)"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: frondel2010economic-f5
+    policy_case_id: frondel2010economic-pc1
+    research_question: "Does feed-in tariff design encourage innovation?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: theoretical_mechanism
+    principal_result: "The authors argue that technology-differentiated tariffs and an annual degression that locks in a 20-year rate reward immediate deployment of existing technology over innovation, and that the 2004 and 2008 amendments raising tariffs undid the degression's cost discipline."
+    mechanism: "Compensation by lack of competitiveness and lobby-driven tariff increases weaken cost-reduction incentives."
+    conditions: "Tariff design of EEG 2000-2009."
+    limitations: "No innovation outcomes are measured; later global PV learning is not considered."
+    design_features_tested: [{feature: technology_neutrality, result: "Authors favour a uniform per-kWh subsidy over technology-specific tariffs."}, {feature: predictability, result: "Repeated amendments raised tariffs, eroding the intended degression."}]
+    source_location: "Section 4.5, pp. 18-19 (Ruhr Economic Papers 156)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: frondel2010economic-e1
+    finding_id: frondel2010economic-f1
+    outcome_measure: "Real net cost of PV feed-in tariffs for modules installed 2000-2008"
+    treatment_measure: "EEG PV tariffs over 20 years"
+    estimate: 35
+    unit: "EUR billion (2007 prices)"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "PV cohorts 2000-2008"
+    estimation_method: "Tariff payments minus assumed market value of electricity, discounted to 2007 prices"
+    specification: "2% inflation assumption"
+    time_horizon: "20-year tariff term per cohort"
+    baseline: "Wholesale electricity value"
+    geography: DEU
+    technology: solar
+    transferability: "Period-specific PV costs; illustrates long-tail commitment of fixed tariffs."
+    source_location: "Section 3.1 and Table 4, p. 10 (Ruhr Economic Papers 156)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.1 and Table 4, p. 10."
+  - estimate_id: frondel2010economic-e2
+    finding_id: frondel2010economic-f2
+    outcome_measure: "CO2 abatement cost of PV (2008 modules)"
+    treatment_measure: "Net PV tariff cost of 41.82 cents/kWh"
+    estimate: 716
+    unit: "EUR per tonne CO2"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Net cost per kWh divided by 0.584 kg CO2/kWh displaced"
+    specification: "Gas and hard coal displacement mix"
+    time_horizon: "2008 cohort"
+    baseline: "ETS permit price below EUR 30 per tonne"
+    geography: DEU
+    technology: solar
+    transferability: "PV costs have since fallen by an order of magnitude."
+    source_location: "Section 3.3, p. 13 (Ruhr Economic Papers 156)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.3, p. 13."
+  - estimate_id: frondel2010economic-e3
+    finding_id: frondel2010economic-f2
+    outcome_measure: "CO2 abatement cost of onshore wind (2008)"
+    treatment_measure: "Net wind tariff cost of 3.10 cents/kWh"
+    estimate: 54
+    unit: "EUR per tonne CO2"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Net cost per kWh divided by 0.584 kg CO2/kWh displaced"
+    specification: "Table 6 scenario (elevated tariff for 5 years)"
+    time_horizon: "2008"
+    baseline: "ETS permit price below EUR 30 per tonne"
+    geography: DEU
+    technology: wind
+    transferability: "Wind costs since fallen; still a useful benchmark of mature-technology support cost."
+    source_location: "Section 3.3, p. 13 (Ruhr Economic Papers 156)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.3, p. 13."
+  - estimate_id: frondel2010economic-e4
+    finding_id: frondel2010economic-f4
+    outcome_measure: "Domestic module production as share of new PV capacity installed in Germany, 2005"
+    treatment_measure: "EEG-driven PV demand"
+    estimate: 32
+    unit: "percent of new capacity"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "319 MW domestic production"
+    estimation_method: "Descriptive ratio from Table 3"
+    specification: ""
+    time_horizon: "2005"
+    baseline: ""
+    geography: DEU
+    technology: solar
+    transferability: "Illustrates demand leakage when deployment support has no manufacturing link."
+    source_location: "Section 4.3, p. 17, citing Table 3 (Ruhr Economic Papers 156)"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: corrected source_location page from p. 16 to p. 17 (the 319 MW / 32% passage is on printed p. 17); value confirmed."

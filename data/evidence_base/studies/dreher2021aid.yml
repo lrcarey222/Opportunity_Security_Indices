@@ -1,0 +1,256 @@
+study:
+  study_id: dreher2021aid
+  title: "Aid, China, and Growth: Evidence from a New Global Development Finance Dataset"
+  authors: ["Dreher, Axel", "Fuchs, Andreas", "Parks, Bradley", "Strange, Austin", "Tierney, Michael J."]
+  year: 2021
+  journal_or_publisher: "American Economic Journal: Economic Policy 13(2): 135-174"
+  doi: "10.1257/pol.20180631"
+  working_paper_id: "AidData Working Paper 46"
+  url: "https://docs.aiddata.org/ad4/pdfs/WPS46_Aid_China_and_Growth.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "AidData Working Paper 46 (October 2017; version read)", url: "https://docs.aiddata.org/ad4/pdfs/WPS46_Aid_China_and_Growth.pdf", relation: earlier_working_paper}
+    - {label: "SSRN 3051044", url: "https://doi.org/10.2139/ssrn.3051044", relation: earlier_working_paper}
+  summary: "Builds a project-level dataset of Chinese official finance to 138 countries (2000-2014), split into concessional aid (ODA-like, mostly MOFCOM) and less concessional, commercially oriented flows (OOF-like, largely China Exim Bank and China Development Bank, with vague flows grouped with OOF). Growth effects two years after commitment are identified with an instrument interacting year-to-year Chinese supply shocks (steel production, or donor budgets) with each recipient's probability of receiving Chinese finance. Chinese ODA raises short-run growth by an amount comparable to US and DAC ODA, but Chinese OOF, like DAC and US OOF and World Bank IBRD/IDA flows, shows no significant short-run growth effect, and DAC OOF and IBRD flows turn negative after four years. The version read is the 2017 working paper; the published estimates differ in magnitude."
+  research_designs: [instrumental_variables, observational_regression]
+  primary_design: instrumental_variables
+  pillars: [tools]
+  themes: [interoperability]
+  countries: [CHN, USA, WLD]
+  technologies: [economy_wide]
+  study_period: "2000-2014 commitments; growth 2002-2016"
+  funding_conflicts: "Acknowledges support from the John D. and Catherine T. MacArthur Foundation and other funders of AidData (WP p. ii). No commercial conflict identified."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://docs.aiddata.org/ad4/pdfs/WPS46_Aid_China_and_Growth.pdf", "https://api.openalex.org/works/https://doi.org/10.1257/pol.20180631"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex (published AEJ:Policy 2021 version is not open). Read AidData WP 46 (Oct 2017): abstract, data section, results text pp. 18-22. Table 1 text layer is garbled in pdftotext, so estimates are taken from the results text, which cites table columns. Published abstract reports 0.41-1.49 pp per project; WP numbers below are from the WP and may differ from the journal version."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Shift-share style IV with recipient and year fixed effects; exclusion rests on supply shocks interacting only through aid probability."}
+    identification_strategy: {rating: moderate, note: "Steel-production and budget instruments are strong (Kleibergen-Paap reported) but the interaction design has known critiques."}
+    measurement_quality: {rating: moderate, note: "Tracking Underreported Financial Flows data from media and official sources; ODA/OOF split uncertain for vague flows, which are grouped with OOF."}
+    counterfactual_credibility: {rating: moderate, note: "Comparison across recipients with differing probability of receiving Chinese finance."}
+    sample_coverage: {rating: high, note: "138 recipient countries over 15 years."}
+    statistical_uncertainty: {rating: moderate, note: "Main ODA effect significant at 10% level in steel-instrument baseline."}
+    robustness: {rating: moderate, note: "Controls, alternative instruments, FDI/export controls (Appendix C2) and lag structures reported."}
+    external_validity: {rating: moderate, note: "Recipient-country growth from development finance; not a measure of donor industrial or strategic returns."}
+    transparency_reproducibility: {rating: high, note: "AidData dataset publicly released."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: moderate, note: "Benchmarks concessional versus commercially oriented state finance used in partnership and compact offers."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Allocation targets poorer countries; addressed by IV."}
+    policy_endogeneity: {level: some_concerns, note: "Finance responds to recipient conditions; IV intended to break this."}
+    reverse_causality: {level: some_concerns, note: "OLS biased downward per authors; IV addresses."}
+    omitted_variables: {level: some_concerns, note: "Shift-share exclusion could fail if probability of aid proxies for exposure to Chinese demand; FDI/export controls added."}
+    pre_trend_violation: {level: unclear, note: "Not a DiD design."}
+    anticipation_effects: {level: not_applicable, note: "Not applicable."}
+    treatment_heterogeneity: {level: high, note: "Project counts pool very different projects; ODA and OOF effects diverge."}
+    spillovers_to_controls: {level: some_concerns, note: "Regional growth spillovers across recipients."}
+    survivorship_bias: {level: low, note: "Commitments recorded regardless of completion."}
+    publication_bias: {level: unclear, note: "Single study; WP and journal estimates differ."}
+    model_dependence: {level: some_concerns, note: "Magnitude roughly doubles between steel and budget instruments."}
+  us_applicability: {rating: moderate, note: "Directly relevant to how US development and export finance (DFC, EXIM) compares with Chinese policy-bank finance, though recipient growth is not the US objective."}
+
+policy_cases:
+  - policy_case_id: dreher2021aid-pc1
+    program: "Chinese official development assistance (ODA-like grants and concessional loans, mostly MOFCOM)"
+    legislation: []
+    instrument_ids: [development_finance]
+    objective: "Recipient development and Chinese diplomatic influence"
+    rationales: [none_identified]
+    rationale_evidence: "No market-failure rationale is tested; the study measures recipient growth outcomes."
+    barriers: [limited_access_to_finance]
+    country: CHN
+    geographic_scale: global
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2000-2014"
+    policy_intensity: "Average Chinese ODA project about USD 43 million (WP fn. 41)"
+    eligibility: "Developing-country governments"
+    conditionality: "Little policy conditionality"
+    design_features: [generosity]
+    complementary_policies: ""
+    institutional_arrangements: "MOFCOM-led aid"
+  - policy_case_id: dreher2021aid-pc2
+    program: "Chinese other official flows (OOF-like and vague official finance, largely China Exim Bank and China Development Bank)"
+    legislation: []
+    instrument_ids: [development_finance, export_credit, concessional_loan]
+    objective: "Commercially oriented state lending, infrastructure and export promotion"
+    rationales: [none_identified]
+    rationale_evidence: "Not tested."
+    barriers: [limited_access_to_finance, high_cost_of_capital]
+    country: CHN
+    geographic_scale: global
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2000-2014"
+    policy_intensity: ""
+    eligibility: "Developing-country governments and state-owned enterprises"
+    conditionality: ""
+    design_features: [generosity]
+    complementary_policies: ""
+    institutional_arrangements: "Policy banks"
+  - policy_case_id: dreher2021aid-pc3
+    program: "Western comparators: US and OECD-DAC ODA and OOF; World Bank IDA and IBRD"
+    legislation: []
+    instrument_ids: [development_finance]
+    objective: "Recipient development"
+    rationales: [none_identified]
+    rationale_evidence: "Not tested."
+    barriers: [limited_access_to_finance]
+    country: USA
+    geographic_scale: multilateral
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2000-2014"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: "Western aid typically carries policy conditionality"
+    design_features: [generosity]
+    complementary_policies: ""
+    institutional_arrangements: "Bilateral donors and World Bank"
+
+findings:
+  - finding_id: dreher2021aid-f1
+    policy_case_id: dreher2021aid-pc1
+    research_question: "Does concessional state development finance raise recipient growth?"
+    pillar: tools
+    outcome_id: cross_border_spillovers
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Instrumented Chinese ODA raised recipient growth two years after commitment, with effects larger than OLS and not statistically different from US or DAC ODA."
+    mechanism: "Concessional finance adds resources for projects that complement domestic investment in the short run."
+    conditions: "Short-run (two-year lag) growth; average recipient."
+    limitations: "Significant only at the 10% level in the steel-instrument baseline; WP magnitudes differ from the published version."
+    design_features_tested: []
+    source_location: "WP pp. 18-20, Table 1 cols 6 and 8; Table 2 col 2"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: dreher2021aid-f2
+    policy_case_id: dreher2021aid-pc2
+    research_question: "Does commercially oriented state lending (policy-bank/export-credit-like finance) raise recipient growth?"
+    pillar: tools
+    outcome_id: cross_border_spillovers
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Once instrumented, Chinese OOF-like finance had no significant growth effect, in baseline, with controls, and with FDI and export controls; the positive OLS correlation does not survive."
+    mechanism: "Authors suggest OOF may substitute for domestic funds in the first years rather than adding resources."
+    conditions: "Two-year horizon; vague flows grouped with OOF."
+    limitations: "Does not rule out longer-run effects; mismeasurement of OOF/ODA split could attenuate."
+    design_features_tested: [{feature: generosity, result: "Less concessional finance shows no short-run growth effect while concessional ODA does."}]
+    source_location: "WP pp. 18-20, Table 1 cols 5, 7, 9-12; Appendix C2"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: dreher2021aid-f3
+    policy_case_id: dreher2021aid-pc3
+    research_question: "Do Western commercially oriented official flows perform better than Chinese ones?"
+    pillar: tools
+    outcome_id: cross_border_spillovers
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "US and DAC ODA raised growth with effects accruing over longer horizons, but DAC and US OOF and World Bank IBRD and IDA flows showed no short-run growth effect, and DAC OOF and IBRD flows were negatively associated with growth four years after commitment."
+    mechanism: "Non-concessional official lending is not matched by additional domestic resources in the short run."
+    conditions: "Budget-instrument specifications."
+    limitations: "Recipient growth is a coarse outcome for export-credit or commercial finance whose aims are donor exports or project returns."
+    design_features_tested: []
+    source_location: "WP pp. 20-21, Tables 2 and 3"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: dreher2021aid-f4
+    policy_case_id: dreher2021aid-pc3
+    research_question: "Does large Chinese finance undermine the effectiveness of Western aid?"
+    pillar: tools
+    outcome_id: cross_border_spillovers
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "The WP finds no support for the claim that heavy Chinese support impairs Western aid; the published abstract adds that US aid tends to be more effective in countries without substantial Chinese support."
+    mechanism: "Competing lenders may weaken leverage or crowd projects, though overall effectiveness is not impaired."
+    conditions: "Countries classified by actual or predicted Chinese project counts."
+    limitations: "WP and published conclusions differ in nuance; the US-specific result was read only in the published abstract."
+    design_features_tested: []
+    source_location: "WP abstract and Tables 5-6; published abstract (AEJ: Policy 13(2))"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: dreher2021aid-e1
+    finding_id: dreher2021aid-f1
+    outcome_measure: "Recipient GDP per capita growth, two years after commitment"
+    treatment_measure: "One additional Chinese ODA project"
+    estimate: 0.7
+    unit: "percentage points of annual growth (sample mean growth 2.8 pp)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "Recipient-year panel, 2002-2016"
+    estimation_method: "2SLS, steel-production x aid-probability instrument"
+    specification: "Table 1 col 6, recipient and year fixed effects, no controls"
+    time_horizon: "t+2"
+    baseline: "Average recipient growth 2.8 pp"
+    geography: WLD
+    technology: economy_wide
+    transferability: "WP estimate; published version reports a 0.41-1.49 pp range."
+    source_location: "WP p. 19 text, referencing Table 1 col 6"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at WP p. 19 text citing Table 1 col 6 (0.7 pp, 10 percent level, two-year lag; outcome is real GDP per capita growth per the estimating equation)"
+  - estimate_id: dreher2021aid-e2
+    finding_id: dreher2021aid-f1
+    outcome_measure: "Recipient growth two years after commitment"
+    treatment_measure: "Doubling of Chinese ODA amounts"
+    estimate: 0.4
+    unit: "percentage points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: ""
+    estimation_method: "2SLS, steel instrument"
+    specification: "Table 1 col 8 (log amounts)"
+    time_horizon: "t+2"
+    baseline: ""
+    geography: WLD
+    technology: economy_wide
+    transferability: "WP estimate; budget-instrument analogue is 0.94 pp (Table 2 col 4)."
+    source_location: "WP p. 20 text, referencing Table 1 col 8"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at WP p. 20 text citing Table 1 col 8 (doubling of ODA amounts, 0.4 pp, 10 percent level)"

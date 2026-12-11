@@ -1,0 +1,231 @@
+study:
+  study_id: jansen2020offshore
+  title: "Offshore wind competitiveness in mature markets without subsidy"
+  authors: ["Jansen, Malte", "Staffell, Iain", "Kitzing, Lena", "Quoilin, Sylvain", "Wiggelinkhuizen, Edwin", "Bulder, Bernard", "Riepin, Iegor", "Müsgens, Felix"]
+  year: 2020
+  journal_or_publisher: "Nature Energy 5(8): 614-622"
+  doi: "10.1038/s41560-020-0661-2"
+  working_paper_id: ""
+  url: "https://lirias.kuleuven.be/retrieve/a1f69894-6468-48bc-a42a-ee15c5d7b082"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Author accepted manuscript (DTU Orbit)", url: "https://orbit.dtu.dk/files/242009698/Jansen_et_al_2020_competitiveness_offshore_AAM_with_Graphs.pdf", relation: accepted_manuscript}
+  summary: "The paper harmonises winning bids from 41 auctioned offshore wind farms in five northern European countries (UK, Germany, Netherlands, Denmark, Belgium; 2005-2019) into expected lifetime revenue per MWh, adjusting for one- versus two-sided contracts for difference, support duration, indexation, grid-connection and development-cost allocation. Harmonised revenue requirements fell steeply, especially after 2015, and once harmonised they look similar across very different auction designs. Comparing revenues with wholesale price scenarios gives an implied effective subsidy that is near zero or negative for the newest projects, so the cheapest German and Dutch zero bids and the 2019 UK round could be subsidy-free. The authors credit revenue stabilisation through CfDs for lowering financing costs, but acknowledge that bids can be options to build and that market power could distort bids; they do not test realisation outcomes."
+  research_designs: [project_finance_model, descriptive_statistics, observational_regression]
+  primary_design: project_finance_model
+  pillars: [tools, sectors]
+  themes: [additionality]
+  countries: [GBR, DEU, NLD, DNK, BEL]
+  technologies: [wind]
+  study_period: "2005-2019 (auction dates)"
+  funding_conflicts: "Not checked in the sections read (funding acknowledgements not extracted)."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1038/s41560-020-0661-2", "https://lirias.kuleuven.be/retrieve/a1f69894-6468-48bc-a42a-ee15c5d7b082"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex; read the open accepted manuscript from KU Leuven Lirias (25 pp.). Page numbers refer to the manuscript PDF pages. Read abstract, introduction, results on harmonised revenues and effective subsidy, and Discussion & Conclusions only; supplementary tables not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Harmonisation is transparent but bids are taken as cost proxies; no causal design for auction effects."}
+    identification_strategy: {rating: not_applicable, note: "Descriptive harmonisation and trend fitting, not causal identification."}
+    measurement_quality: {rating: moderate, note: "Bids are public and precise; conversion to expected revenue depends on assumed price paths, capture rates and grid-cost treatment."}
+    counterfactual_credibility: {rating: low, note: "Effective subsidy depends on future wholesale price scenarios; no counterfactual for cost declines without auctions."}
+    sample_coverage: {rating: high, note: "All auctioned offshore wind farms in countries with at least two rounds (77% of global capacity at the time)."}
+    statistical_uncertainty: {rating: moderate, note: "Trend regressions report standard errors; harmonised values themselves carry scenario uncertainty."}
+    robustness: {rating: moderate, note: "Price-growth scenarios and grid-cost variants shown in supplementary material (not read)."}
+    external_validity: {rating: moderate, note: "Mature northern-European seabed markets at good sites; authors caution about less mature technologies and worse sites."}
+    transparency_reproducibility: {rating: high, note: "Method and data are published with supplementary data."}
+    conflicts_of_interest: {rating: unclear, note: "Funding acknowledgement not read; authors include TNO researchers; no evident industry sponsor in the sections read."}
+    neis_relevance: {rating: high, note: "Tests whether competitive revenue guarantees lower support costs and when support can be withdrawn."}
+  bias_risks:
+    selection_bias: {level: low, note: "Sample is all auctioned farms in qualifying countries."}
+    policy_endogeneity: {level: some_concerns, note: "Auction design choices responded to cost expectations, confounding any design comparison."}
+    reverse_causality: {level: not_applicable, note: "No causal estimate."}
+    omitted_variables: {level: some_concerns, note: "Turbine scale, interest rates and site quality drive the price decline alongside auctions."}
+    pre_trend_violation: {level: not_applicable, note: "No panel causal design."}
+    anticipation_effects: {level: some_concerns, note: "Long lags between auction and operation let bidders price in expected future turbine cost declines."}
+    treatment_heterogeneity: {level: some_concerns, note: "Country rules differ on grid costs and penalties."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Winning bids observed, but whether projects are built at those prices is not tracked."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: high, note: "Effective subsidy and subsidy-free conclusions depend on assumed future power prices."}
+  us_applicability: {rating: moderate, note: "Relevant to US offshore wind offtake procurements (state ORECs) and to CfD-style proposals; US projects face a less mature supply chain and higher costs, so northern European mature-market prices should not be assumed."}
+
+policy_cases:
+  - policy_case_id: jansen2020offshore-pc1
+    program: "Competitive auctions for offshore wind revenue support (contracts for difference and premiums) in the UK, Germany, Netherlands, Denmark and Belgium"
+    legislation: []
+    instrument_ids: [competitive_auction, contract_for_difference]
+    objective: "Deploy offshore wind at lowest support cost."
+    rationales: [environmental_externalities, learning_externalities, financial_market_failure]
+    rationale_evidence: "Assumed; the paper argues revenue stabilisation lowered financing costs but does not test the rationale."
+    barriers: [high_cost_of_capital, commodity_price_volatility, high_upfront_capital]
+    country: GBR
+    geographic_scale: regional_bloc
+    technologies: [wind]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: industrial_scaling
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Northern Europe was the global frontier market for offshore wind over the period."
+    implementation_period: "2005-2019"
+    policy_intensity: "41 wind farms, 17 auctions, over 20 GW auctioned"
+    eligibility: "Developers bidding for pre-designated or open sites"
+    conditionality: "Penalties for non-delivery vary by country; some schemes bundle site, consents and grid connection."
+    design_features: [competitive_allocation, risk_sharing, duration, predictability]
+    complementary_policies: "State-led site development, consenting and (in some countries) socialised grid connection."
+    institutional_arrangements: "National auction schemes with differing one- or two-sided CfD designs."
+
+findings:
+  - finding_id: jansen2020offshore-f1
+    policy_case_id: jansen2020offshore-pc1
+    research_question: "Do competitive revenue-support auctions coincide with falling technology costs?"
+    pillar: tools
+    outcome_id: unit_cost
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "Harmonised revenue requirements fell about 5.8% a year across all auctions and about 11.9% a year for auctions from 2015, converging towards 50-70 EUR/MWh for farms due after 2020."
+    mechanism: "Larger turbines, competition and lower financing costs under revenue stabilisation; the authors suggest auctions may have improved efficiency but do not isolate this."
+    conditions: "Mature northern-European markets, good sites, falling interest rates."
+    limitations: "Trend is descriptive; attribution to auctions is speculative; bids are proxies for cost."
+    design_features_tested: [{feature: competitive_allocation, result: "Coincides with rapid price decline; not causally isolated."}]
+    source_location: "Results, Figure 2, pp. 6-7 (author manuscript)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: jansen2020offshore-f2
+    policy_case_id: jansen2020offshore-pc1
+    research_question: "Can revenue guarantees taper to zero subsidy as a technology matures?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "Implied effective subsidy per MWh has been falling about 10 EUR/MWh per year over the last five years of auctions; the cheapest projects are subsidy-free if real wholesale prices grow above about 0.28% a year, and the 2019 UK round may be negative-subsidy."
+    mechanism: "Developers accept lower expected revenue in exchange for price certainty and non-monetary privileges such as site allocation and consents."
+    conditions: "Depends on future wholesale price scenarios and on whether grid costs are borne by the developer."
+    limitations: "Effective subsidy is a scenario result; the value of the revenue floor itself is a real transfer of risk to consumers not priced here."
+    design_features_tested: [{feature: risk_sharing, result: "Two-sided CfDs return money when prices exceed the strike; zero bids in one-sided schemes track wholesale prices."}]
+    source_location: "Results, Figures 3-4, pp. 8-10 (author manuscript)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: jansen2020offshore-f3
+    policy_case_id: jansen2020offshore-pc1
+    research_question: "Does auction design affect support cost outcomes?"
+    pillar: tools
+    outcome_id: unit_cost
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: descriptive
+    principal_result: "After harmonisation, expected lifetime revenues are similar across countries with very different auction designs, with no outliers attributable to design; the authors infer design is not particularly influential on the outcome."
+    mechanism: "Competitive bidding drives revenues to cost regardless of the specific contract form once differences are netted out."
+    conditions: "Mature technology with deep developer competition."
+    limitations: "Small number of countries; design is confounded with site, timing and grid-cost allocation; no formal test."
+    design_features_tested: [{feature: risk_sharing, result: "One- vs two-sided CfDs give different raw bids but similar harmonised revenues."}]
+    source_location: "Discussion & Conclusions, p. 11 (author manuscript)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: jansen2020offshore-f4
+    policy_case_id: jansen2020offshore-pc1
+    research_question: "Do low auction bids translate into built projects?"
+    pillar: tools
+    outcome_id: final_investment_decision
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Some German zero bids leave more than five years between award and operation, giving developers time for costs to fall, and bids can act as options to build; the authors judge option bidding unlikely because some of the cheapest projects took FID quickly, but realisation is not measured."
+    mechanism: "Weak non-delivery penalties and long delivery windows let bidders speculate on future cost declines."
+    conditions: "Schemes with long realisation deadlines and low penalties."
+    limitations: "Pre-2021 evidence; the study does not track subsequent cancellations or renegotiations when costs rose."
+    design_features_tested: [{feature: clawbacks, result: "Penalties for non-fulfilment are flagged as a determinant of whether bids reflect realistic costs."}]
+    source_location: "Results p. 7 (lines 139-144) and Discussion p. 12 (lines 289-296) (author manuscript)"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: jansen2020offshore-e1
+    finding_id: jansen2020offshore-f1
+    outcome_measure: "Annual change in harmonised expected revenue requirement"
+    treatment_measure: "Auction year, all auctions 2005-2019"
+    estimate: -5.8
+    unit: "percent per year"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 1.1
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "41 wind farms"
+    estimation_method: "Capacity-weighted logarithmic regression"
+    specification: "Reported as standard error of the regression"
+    time_horizon: "2005-2019"
+    baseline: ""
+    geography: "GBR, DEU, NLD, DNK, BEL"
+    technology: wind
+    transferability: "Mature seabed-fixed offshore wind only."
+    source_location: "Results, p. 6 (lines 131-133), author manuscript"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at manuscript p. 6, lines 131-135."
+  - estimate_id: jansen2020offshore-e2
+    finding_id: jansen2020offshore-f1
+    outcome_measure: "Annual change in harmonised expected revenue requirement, auctions from 2015"
+    treatment_measure: "Auction year, 2015-2019"
+    estimate: -11.9
+    unit: "percent per year"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 1.6
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Auctions with start date 2015 onwards"
+    estimation_method: "Capacity-weighted logarithmic regression"
+    specification: "Reported as plus/minus 1.6%"
+    time_horizon: "2015-2019"
+    baseline: ""
+    geography: "GBR, DEU, NLD, DNK, BEL"
+    technology: wind
+    transferability: "Mature seabed-fixed offshore wind only."
+    source_location: "Results, p. 6 (lines 133-135), author manuscript"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at manuscript p. 6, lines 133-135."
+  - estimate_id: jansen2020offshore-e3
+    finding_id: jansen2020offshore-f2
+    outcome_measure: "Annual change in expected effective support per MWh, last five years of auctions"
+    treatment_measure: "Auction year"
+    estimate: -10.2
+    unit: "EUR/MWh per year"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 1.6
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Auctions 2015-2019"
+    estimation_method: "Trend in modelled effective subsidy"
+    specification: "Grid connection paid by developer; reported as plus/minus 1.60"
+    time_horizon: "2015-2019"
+    baseline: "Wholesale price scenario"
+    geography: "GBR, DEU, NLD, DNK, BEL"
+    technology: wind
+    transferability: "Depends on future power price assumptions."
+    source_location: "Results, p. 9 (lines 224-226), author manuscript"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at manuscript p. 9, lines 224-226."

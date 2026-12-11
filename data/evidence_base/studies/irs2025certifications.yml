@@ -142,7 +142,9 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "Window-dependent snapshot."
     source_location: "Section 2 certification table, p. 3"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 2 table, p. 3 (13 Round 1 applicants listed with certified amounts)"
   - estimate_id: irs2025certifications-e2
     finding_id: irs2025certifications-f1
     outcome_measure: "Round 1 s48C credits allocated"
@@ -166,4 +168,6 @@ effect_estimates:
     technology: clean_energy_general
     transferability: ""
     source_location: "Section 1, p. 2"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 1, p. 2 (IRS allocated USD 4 billion in Round 1, approximately USD 1.6 billion to energy-community projects)"

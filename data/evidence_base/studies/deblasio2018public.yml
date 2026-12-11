@@ -185,7 +185,9 @@ effect_estimates:
     technology: economy_wide
     transferability: "Local to the eligibility margin; crisis-era SME credit."
     source_location: "Table 4, panel A, col. 2, p. 39 (working paper)"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, panel A, col. 2, p. 39 (LATE 0.563*, s.e. 0.300, N = 57,632)"
   - estimate_id: deblasio2018public-e2
     finding_id: deblasio2018public-f3
     outcome_measure: "Probability that the firm enters bad loans within two years"
@@ -209,7 +211,9 @@ effect_estimates:
     technology: economy_wide
     transferability: "Local to the eligibility margin."
     source_location: "Table 4, panel D, col. 2, p. 39 (working paper)"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, panel D, col. 2, p. 39 (LATE 0.503**, s.e. 0.254, N = 57,502)"
   - estimate_id: deblasio2018public-e3
     finding_id: deblasio2018public-f4
     outcome_measure: "Investment (two-year, as defined by authors)"
@@ -233,4 +237,6 @@ effect_estimates:
     technology: economy_wide
     transferability: "Local to the eligibility margin; crisis period."
     source_location: "Table 5, panel A, col. 2, p. 40 (working paper)"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, panel A, col. 2, p. 40 (LATE 0.002, s.e. 0.389, N = 59,930)"

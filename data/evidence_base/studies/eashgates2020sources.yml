@@ -191,7 +191,9 @@ effect_estimates:
     technology: nuclear
     transferability: "US institutional context."
     source_location: "Section 2.1, p. 3 (author manuscript)"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 2.1, p. 3 of the author manuscript (learning rate of -115%; plant costs more than doubled with each doubling of cumulative US capacity)"
   - estimate_id: eashgates2020sources-e2
     finding_id: eashgates2020sources-f2
     outcome_measure: "Share of the 1976-1987 overnight cost increase attributable to indirect cost accounts"
@@ -215,7 +217,9 @@ effect_estimates:
     technology: nuclear
     transferability: "Reference-plant model, not audited project costs."
     source_location: "Section 2.2, p. 4 (author manuscript)"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 4 of the author manuscript (indirect costs caused 72% of the cost increase during 1976-1987)"
   - estimate_id: eashgates2020sources-e3
     finding_id: eashgates2020sources-f4
     outcome_measure: "Share of containment building cost increase attributed to safety-related process interference"
@@ -239,4 +243,6 @@ effect_estimates:
     technology: nuclear
     transferability: "One component; judgement-based attribution."
     source_location: "Section 2.5, p. 8 (author manuscript)"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 8 of the author manuscript (process interference for safety contributed approximately 30% of the observed cost increase 1976-2017, containment building model)"

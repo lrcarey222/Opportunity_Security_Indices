@@ -1,0 +1,163 @@
+study:
+  study_id: byrne2026measuring
+  title: "Measuring and Projecting U.S. Investment in Semiconductor Manufacturing Capacity"
+  authors: ["Byrne, David M.", "Kurtzman, Robert J.", "Williams, Heidi L."]
+  year: 2026
+  journal_or_publisher: "Board of Governors of the Federal Reserve System, Finance and Economics Discussion Series"
+  doi: "10.17016/FEDS.2026.067"
+  working_paper_id: "FEDS 2026-067"
+  url: "https://www.federalreserve.gov/econres/feds/measuring-and-projecting-us-investment-in-semiconductor-manufacturing-capacity.htm"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A measurement note, not a policy evaluation. The authors ask which data can track whether US semiconductor fab investment
+    is actually happening, as opposed to being announced. BEA national and fixed-asset accounts, Census surveys and monthly
+    construction and shipments data all use industry or asset categories too broad (fabs mixed with computers, cigarettes
+    machinery and other plants) or arrive too late to track fabs in real time. Project-level SEMI World Fab Forecast data match
+    the Census AIES series for semiconductor manufacturing closely through 2020, run above it in 2021-22, and agree on the 2023
+    total but split it very differently between construction and equipment. SEMI forecasts cover only announced projects judged
+    at least 50 percent likely, and timing slippage is the main risk. The paper is the measurement basis for distinguishing
+    activity from capacity when CHIPS outcomes are judged.
+  research_designs: [descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [institutions]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [semiconductors]
+  study_period: "2008-2027 (forecast); data comparison through 2023"
+  funding_conflicts: "Federal Reserve Board and CBO staff; views not those of the institutions. SEMI is a commercial data provider; no conflict disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://www.federalreserve.gov/econres/feds/files/2026067pap.pdf"
+    - "https://api.crossref.org/works/10.17016/FEDS.2026.067"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "DOI verified via Crossref. Read the FEDS PDF (dated September 10, 2026): abstract, Sections 1-5 and Figures 1, 6 and 7. Page numbers are the paper's printed numbers (PDF page minus 1). No numerical estimates recorded because the paper's results are presented in charts without tabulated values."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Measurement comparison, no effect claimed."}
+    identification_strategy: {rating: not_applicable, note: "No causal design."}
+    measurement_quality: {rating: high, note: "Careful reconciliation of definitions across BEA, Census and SEMI (Appendix Tables A.1-A.2)."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: high, note: "All US front-end commercial fabs in SEMI; back-end and R&D facilities excluded."}
+    statistical_uncertainty: {rating: not_applicable, note: "No inferential statistics."}
+    robustness: {rating: moderate, note: "Validation window ends in 2023, before most CHIPS-funded spending."}
+    external_validity: {rating: moderate, note: "Approach transfers to other capital-intensive targeted industries."}
+    transparency_reproducibility: {rating: moderate, note: "Official data public; SEMI data proprietary."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: moderate, note: "Defines how to observe capacity rather than announcements for the flagship US programme."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No estimate."}
+    policy_endogeneity: {level: not_applicable, note: "No estimate."}
+    reverse_causality: {level: not_applicable, note: "No estimate."}
+    omitted_variables: {level: not_applicable, note: "No estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No estimate."}
+    anticipation_effects: {level: not_applicable, note: "No estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "No estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "SEMI forecasts drop projects judged under 50% likely; abandoned announcements leave the pipeline."}
+    publication_bias: {level: low, note: "Staff working paper series."}
+    model_dependence: {level: some_concerns, note: "SEMI's construction/equipment split relies on its own modelling."}
+  us_applicability: {rating: high, note: "US data sources and US fabs."}
+
+policy_cases:
+  - policy_case_id: byrne2026measuring-pc1
+    program: "Monitoring of US semiconductor fab investment under the CHIPS Act grants and 48D investment tax credit"
+    legislation: ["CHIPS Act", "CHIPS Act 48D investment tax credit"]
+    instrument_ids: [capital_grant, investment_tax_credit]
+    objective: "Increase US share of global semiconductor fabrication"
+    rationales: [supply_chain_resilience]
+    rationale_evidence: "Motivated by declining US fab share and rising import share of US chip absorption (Figure 1); not tested."
+    barriers: [high_upfront_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2022-"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [review_mechanism]
+    complementary_policies: "Export controls on semiconductor manufacturing equipment (p. 2)"
+    institutional_arrangements: "BEA, Census, Federal Reserve industrial production estimates"
+
+findings:
+  - finding_id: byrne2026measuring-f1
+    policy_case_id: byrne2026measuring-pc1
+    research_question: "Can official statistics track whether CHIPS-era fab investment is happening?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "None of the government sources considered (NIPAs, Fixed Asset Accounts, Census AIES, M3, construction put in place) isolates fab investment in real time: categories mix fabs with unrelated plants or equipment, and the granular series arrive with long lags."
+    mechanism: "Classification breadth (e.g. NAICS 334, 'special industry machinery') and publication lags."
+    conditions: "US official statistics as of 2026."
+    limitations: "Measurement finding; says nothing about policy effectiveness."
+    design_features_tested:
+      - {feature: review_mechanism, result: "Programme evaluation cannot rely on official data alone for timely tracking."}
+    source_location: "Abstract; Section 2, pp. 3-5; Figures 2-5"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: byrne2026measuring-f2
+    policy_case_id: byrne2026measuring-pc1
+    research_question: "Are industry project-level data credible for tracking fab investment?"
+    pillar: institutions
+    outcome_id: capital_expenditure
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "SEMI totals track the Census AIES figures for semiconductor manufacturing (NAICS 334413) closely through 2020, run well above them in 2021-22, and agree on the 2023 total while putting far more into construction and less into equipment than AIES."
+    mechanism: "SEMI may capture early construction faster; the structures/equipment split differs by definition, modelling and timing."
+    conditions: "US front-end fabs, through 2023."
+    limitations: "Validation ends before most CHIPS-funded spending; the composition split remains uncertain."
+    design_features_tested: []
+    source_location: "Section 3, pp. 6-7; Figure 6, p. 15"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: byrne2026measuring-f3
+    policy_case_id: byrne2026measuring-pc1
+    research_question: "Do announced fab plans translate into investment on schedule?"
+    pillar: tools
+    outcome_id: announced_investment
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "SEMI's six-to-eight-quarter forecast includes only already-announced projects judged at least 50 percent likely, with no allowance for new announcements; the authors identify timing slippage as the main near-term risk, and note that not all announced US fabs have moved forward."
+    mechanism: "Long and variable lags between planning and completion in commercial construction."
+    conditions: "Forecast published 2026:Q1 through 2027:Q4."
+    limitations: "No quantified conversion rate of announcements to completed capacity."
+    design_features_tested: []
+    source_location: "Section 1, p. 2; Section 4, p. 7; Figure 7, p. 16"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: byrne2026measuring-f4
+    policy_case_id: byrne2026measuring-pc1
+    research_question: "What is the baseline trend the CHIPS Act responds to?"
+    pillar: sectors
+    outcome_id: production_capacity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The US share of global wafer-processing capacity has declined since the late 1990s and the import share of US chip absorption has risen, so most chip demand from US data centres is met by imports."
+    mechanism: "Capacity build-out concentrated in East Asia."
+    conditions: "Capacity share 1996:Q1-2025:Q4; import share 1979-2025."
+    limitations: "Chart only; values not tabulated; capacity adjusted for wafer size but not product type."
+    design_features_tested: []
+    source_location: "Section 1, p. 2; Figure 1, p. 11"
+    strategic_choices: [catch_up, secure]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates: []

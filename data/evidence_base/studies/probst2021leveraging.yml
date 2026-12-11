@@ -1,0 +1,136 @@
+study:
+  study_id: probst2021leveraging
+  title: "Leveraging private investment to expand renewable power generation: Evidence on financial additionality and productivity gains from Uganda"
+  authors: ["Probst, Benedict", "Westermann, Lotte", "Díaz Anadón, Laura", "Kontoleon, Andreas"]
+  year: 2021
+  journal_or_publisher: "World Development 140: 105347"
+  doi: "10.1016/j.worlddev.2020.105347"
+  working_paper_id: ""
+  url: "https://doi.org/10.1016/j.worlddev.2020.105347"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Apollo, University of Cambridge repository copy", url: "https://doi.org/10.17863/CAM.63631", relation: accepted_manuscript}
+  summary: "The study evaluates GET FiT, a donor-funded per-kWh top-up to Uganda's regulated feed-in tariff that the abstract says attracted about USD 453 million of private investment in 17 small solar, hydro and bagasse projects within three years. Using project-level financial models, the authors test whether each project would have been viable without the top-up and conclude most were financially additional. Separately, firm-level panel data link power outages to weaker manufacturing performance, and night-light variation is used to proxy outages, which declined after GET FiT began. The abstract also warns that internationally funded generation support must be coordinated with grid authorities so supply does not outstrip demand. Only the abstract was read; the strength of the additionality test and of the link from GET FiT to outages cannot be judged from it."
+  research_designs: [project_finance_model, observational_regression, descriptive_statistics]
+  primary_design: project_finance_model
+  pillars: [tools]
+  themes: [additionality, complementarity]
+  countries: [UGA]
+  technologies: [solar, clean_energy_general]
+  study_period: "Not determined from abstract"
+  funding_conflicts: "Not checked (abstract only)."
+  full_text_availability: abstract_only
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1016/j.worlddev.2020.105347", "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.worlddev.2020.105347"]
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex and Semantic Scholar (CC BY hybrid OA). The ScienceDirect PDF returned a bot page/403, the Cambridge Apollo repository returned 503, and the CORE copy returned 403, so only the abstract (OpenAlex) was read. No effect estimates recorded; re-extract from the full text when available."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Abstract only; the additionality test is a project-finance counterfactual whose assumptions were not seen."}
+    identification_strategy: {rating: low, note: "Additionality via modelled viability; outage decline via night-light trends without an evident causal design for GET FiT."}
+    measurement_quality: {rating: unclear, note: "Night lights are a noisy proxy for outages; project data quality not seen."}
+    counterfactual_credibility: {rating: unclear, note: "Depends on assumed hurdle rates without the top-up; not seen."}
+    sample_coverage: {rating: moderate, note: "All 17 GET FiT projects per the abstract."}
+    statistical_uncertainty: {rating: unclear, note: "Not seen."}
+    robustness: {rating: unclear, note: "Not seen."}
+    external_validity: {rating: low, note: "Small, donor-funded programme in a low-income grid-constrained country."}
+    transparency_reproducibility: {rating: unclear, note: "Not seen."}
+    conflicts_of_interest: {rating: unclear, note: "Funding statement not read."}
+    neis_relevance: {rating: moderate, note: "Direct test of financial additionality of a revenue top-up; developing-country setting."}
+  bias_risks:
+    selection_bias: {level: unclear, note: "Projects were competitively selected; additionality modelling may favour programme."}
+    policy_endogeneity: {level: unclear, note: "Not assessable from abstract."}
+    reverse_causality: {level: unclear, note: "Outage-performance link may run both ways."}
+    omitted_variables: {level: some_concerns, note: "Outage declines after GET FiT could reflect other generation (e.g. large hydro) or grid investments."}
+    pre_trend_violation: {level: unclear, note: "Not assessable."}
+    anticipation_effects: {level: unclear, note: "Not assessable."}
+    treatment_heterogeneity: {level: unclear, note: "Additionality said to hold for most, not all, projects."}
+    spillovers_to_controls: {level: unclear, note: "Not assessable."}
+    survivorship_bias: {level: unclear, note: "Not assessable."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: some_concerns, note: "Financial additionality rests on modelled project returns."}
+  us_applicability: {rating: low, note: "Relevant mainly to US development finance (DFC, MCC) design of results-based top-ups, not to domestic industrial policy."}
+
+policy_cases:
+  - policy_case_id: probst2021leveraging-pc1
+    program: "GET FiT Uganda (Global Energy Transfer Feed-in Tariff) donor-funded top-up to the regulated feed-in tariff"
+    legislation: []
+    instrument_ids: [feed_in_tariff, development_finance]
+    objective: "Leverage private investment in small-scale renewable generation and improve electricity supply."
+    rationales: [financial_market_failure, environmental_externalities]
+    rationale_evidence: "The abstract reports a modelled additionality test, which partially establishes a financing gap for most projects."
+    barriers: [high_cost_of_capital, limited_access_to_finance, infrastructure_constraint]
+    country: UGA
+    geographic_scale: national
+    technologies: [solar, clean_energy_general]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Mature technologies globally (small hydro, solar, bagasse) but nascent private power market in Uganda."
+    implementation_period: "Not determined from abstract"
+    policy_intensity: "Not determined from abstract"
+    eligibility: "Competitively selected small-scale renewable projects"
+    conditionality: "Top-up to the regulated feed-in tariff; payment conditions not read"
+    design_features: [competitive_allocation, performance_conditionality]
+    complementary_policies: "The abstract stresses coordination with grid authorities."
+    institutional_arrangements: "Donor funding with Ugandan regulator; details not read."
+
+findings:
+  - finding_id: probst2021leveraging-f1
+    policy_case_id: probst2021leveraging-pc1
+    research_question: "Is revenue top-up support financially additional?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "Project-level financial modelling indicates that most GET FiT projects would not have been built without the top-up."
+    mechanism: "Top-up closes the gap between regulated tariff returns and investors' required returns."
+    conditions: "Small-scale renewable projects in a high-risk, low-income market."
+    limitations: "Abstract only; modelled counterfactual assumptions and the share of non-additional projects not seen."
+    design_features_tested: []
+    source_location: "Abstract (journal version, via OpenAlex)"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: probst2021leveraging-f2
+    policy_case_id: probst2021leveraging-pc1
+    research_question: "Does better electricity supply raise manufacturing performance?"
+    pillar: sectors
+    outcome_id: reliability
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Firm-level panel data show power outages hamper Ugandan manufacturing performance, and night-light proxies suggest outages declined substantially after GET FiT started."
+    mechanism: "More generation reduces outages, which raises manufacturing productivity."
+    conditions: "Grid-constrained economy."
+    limitations: "Abstract only; the decline in outages is not shown to be caused by GET FiT."
+    design_features_tested: []
+    source_location: "Abstract (journal version, via OpenAlex)"
+    strategic_choices: [partner]
+    relevance: low
+    verification_status: abstract_reviewed
+  - finding_id: probst2021leveraging-f3
+    policy_case_id: probst2021leveraging-pc1
+    research_question: "What complementary conditions does generation support need?"
+    pillar: tools
+    outcome_id: system_costs
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: qualitative_mechanism
+    principal_result: "The authors caution that internationally or domestically funded generation incentives must be coordinated with grid authorities so that new supply does not outstrip demand."
+    mechanism: "Generation added faster than demand or grid capacity creates surplus capacity costs for the utility and consumers."
+    conditions: "Small grids with limited demand growth."
+    limitations: "Abstract only; magnitude of any oversupply not seen."
+    design_features_tested: []
+    source_location: "Abstract (journal version, via OpenAlex)"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: abstract_reviewed
+
+effect_estimates: []

@@ -164,7 +164,9 @@ effect_estimates:
     technology: electric_vehicles
     transferability: "Uptake of the transfer channel, not of EV purchases caused by the credit."
     source_location: "p. 6, first paragraph and footnote 10"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 6 (7,233 sellers reported 241,812 sales Jan-Jul 2024; approximately USD 1.4 billion transferred for almost 209,000 vehicles)"
   - estimate_id: tigta2025inflation-e2
     finding_id: tigta2025inflation-f3
     outcome_measure: "Potentially erroneous clean vehicle credits on tax-year-2023 individual returns"
@@ -188,7 +190,9 @@ effect_estimates:
     technology: electric_vehicles
     transferability: ""
     source_location: "p. 9, first paragraph"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 9 (1,130 TY2023 returns claiming USD 3.2 million in potentially erroneous credits; returns bypassed the VIN business rule)"
   - estimate_id: tigta2025inflation-e3
     finding_id: tigta2025inflation-f1
     outcome_measure: "Vehicles reported by qualified manufacturers as qualifying for clean vehicle credits"
@@ -212,4 +216,6 @@ effect_estimates:
     technology: electric_vehicles
     transferability: "Eligible stock, not sales."
     source_location: "p. 5, paragraph under 'Procedures were developed for qualified manufacturers'"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 5 (54 qualified manufacturers; information for more than 5.9 million vehicles, as of July 2024)"

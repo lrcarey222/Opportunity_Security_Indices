@@ -184,7 +184,9 @@ effect_estimates:
     technology: manufacturing_general
     transferability: "Bank-lending channel in a state-bank system."
     source_location: "Table 4, col. 6, p. 3434"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, col. 6, p. 3434 (0.297, s.e. 0.100, N = 11,068; s.e. clustered by city)"
   - estimate_id: cong2019credit-e2
     finding_id: cong2019credit-f2
     outcome_measure: "Yearly change in log bank loans"
@@ -208,4 +210,6 @@ effect_estimates:
     technology: manufacturing_general
     transferability: "State-bank-dominated credit system."
     source_location: "Table 5, col. 5, p. 3436; text p. 3437"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, col. 5, p. 3436 (L x StateShare 0.376, s.e. 0.119, N = 11,068)"

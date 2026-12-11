@@ -181,7 +181,9 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "Window differs from JCX-35-25's FY2025-2034 total (about $50.0 billion)."
     source_location: "p. 3, last paragraph of 'Clean Energy Parts Manufacturing and Industrial Processes'"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 3, Advanced Manufacturing Production Credit paragraph (JCT: OBBBA reduces 45X expenditures by USD 48.8 bn, FY2026-FY2033)"
   - estimate_id: buffie2025iraa-e2
     finding_id: buffie2025iraa-f1
     outcome_measure: "Reduction in federal expenditure from outright repeal of 45X"
@@ -205,7 +207,9 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "Compare with the $31 billion FY2022-2031 enactment score (tigta2024review-e1) only with the different windows in view."
     source_location: "p. 3, last paragraph of 'Clean Energy Parts Manufacturing and Industrial Processes'"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 3, same paragraph (JCT May 2023: outright repeal would reduce expenditures by USD 100.8 bn; costs fall by about half)"
   - estimate_id: buffie2025iraa-e3
     finding_id: buffie2025iraa-f3
     outcome_measure: "Projected fiscal savings from OBBBA restrictions on the Clean Electricity Investment Tax Credit (48E)"
@@ -229,4 +233,6 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "Vintages not strictly comparable (CRS caveat)."
     source_location: "p. 2, Table 1, Clean Electricity Investment Tax Credit row"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, p. 2 (Clean Electricity Investment Tax Credit: IRA repeal USD 90.5 bn, OBBBA modifications USD 136.7 bn, FY2026-FY2033; CRS flags the comparison as imperfect)"

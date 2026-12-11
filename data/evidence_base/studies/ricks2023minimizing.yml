@@ -210,7 +210,9 @@ effect_estimates:
     technology: green_hydrogen
     transferability: "Western Interconnection; grids with more coal margin likely similar or worse."
     source_location: "Section 3.1, p. 5"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.1, p. 5 (consequential emissions intensities greater than 10 kgCO2e/kgH2 in all zones, nearly 40 in Wyoming and Colorado)"
   - estimate_id: ricks2023minimizing-e2
     finding_id: ricks2023minimizing-f6
     outcome_measure: "Added levelised cost of hydrogen from 100% hourly matching vs no requirements (upper end of range)"
@@ -234,4 +236,6 @@ effect_estimates:
     technology: green_hydrogen
     transferability: "Depends on regional clean firm resources."
     source_location: "Section 3.6, p. 10"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.6, p. 10 (100% hourly matching generally adds USD 0-1/kgH2 to the LCOH)"

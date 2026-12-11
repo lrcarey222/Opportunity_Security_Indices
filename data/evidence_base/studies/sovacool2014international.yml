@@ -174,7 +174,9 @@ effect_estimates:
     technology: nuclear
     transferability: "Dominated by 1980s US reactors."
     source_location: "Section 3.2, p. 155"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.2, p. 155 (180 reactors, mean cost escalation of 117 percent per project)"
   - estimate_id: sovacool2014international-e2
     finding_id: sovacool2014international-f3
     outcome_measure: "Mean cost escalation per project"
@@ -198,7 +200,9 @@ effect_estimates:
     technology: wind
     transferability: "Onshore and offshore pooled."
     source_location: "Section 3.3, p. 156"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.3, p. 156 (35 wind farms, mean cost escalation of 7.7 percent per project)"
   - estimate_id: sovacool2014international-e3
     finding_id: sovacool2014international-f3
     outcome_measure: "Mean cost overrun per installed MW"
@@ -222,4 +226,6 @@ effect_estimates:
     technology: nuclear
     transferability: ""
     source_location: "Section 3.7 and Fig. 5, p. 158"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.7, p. 158 and Fig. 5 (nuclear USD 1.2 million in overruns per installed MW; n = 351, transmission excluded)"

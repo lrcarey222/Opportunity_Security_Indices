@@ -184,7 +184,9 @@ effect_estimates:
     technology: electronics
     transferability: "Plurilateral sectoral tariff commitments among trading partners."
     source_location: "Table 2, Stage 2 for importers, col. 1"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, p. 269, stage 2 for importers, col. 1 ICT (0.131***, t = 3.38, N = 367,521)"
   - estimate_id: gnutzmannmkrtchyan2018peeling-e2
     finding_id: gnutzmannmkrtchyan2018peeling-f2
     outcome_measure: "Exporter-product-time fixed effects from stage-1 PPML gravity (all goods)"
@@ -208,7 +210,9 @@ effect_estimates:
     technology: electronics
     transferability: "Late joiners with small initial sectors."
     source_location: "Table 2, Stage 2 for exporters, col. 2"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, p. 269, stage 2 for exporters, col. 2 machinery (0.210***, t = 4.95, N = 1,389,361)"
   - estimate_id: gnutzmannmkrtchyan2018peeling-e3
     finding_id: gnutzmannmkrtchyan2018peeling-f3
     outcome_measure: "Exporter-product-time fixed effects from stage-1 PPML gravity (all goods)"
@@ -232,7 +236,9 @@ effect_estimates:
     technology: electronics
     transferability: "Advanced initiating members, including the US."
     source_location: "Table 2, Stage 2 for exporters, col. 2"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, p. 269, stage 2 for exporters, col. 2 (-0.049, t = -0.98, N = 1,389,361)"
   - estimate_id: gnutzmannmkrtchyan2018peeling-e4
     finding_id: gnutzmannmkrtchyan2018peeling-f4
     outcome_measure: "Importer-product-time fixed effects from stage-1 PPML gravity (all goods)"
@@ -256,4 +262,6 @@ effect_estimates:
     technology: electronics
     transferability: "Zero-tariff thresholds in any sector with risk-based customs."
     source_location: "Table 2, Stage 2 for importers, col. 2"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, p. 269, stage 2 for importers, col. 2 (0.121***, t = 14.75, N = 1,729,821)"

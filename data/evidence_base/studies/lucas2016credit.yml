@@ -171,8 +171,9 @@ effect_estimates:
     technology: economy_wide
     transferability: "The direction of the FCRA understatement applies to LPO and Ex-Im scoring; magnitudes are programme-specific."
     source_location: "Table 2, p. 31; footnote 27, p. 30"
-    verification_status: draft_extraction
-    check_note: "AI second-pass check 2026-12-10: 70.6bn total confirmed at Table 2, p. 31 and text p. 30; corrected the specification, which compared it with the -11.7bn budget figure 'for the same programmes' although footnote 27 ties that figure to the 29.7bn traditional-programme subtotal."
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, p. 31 (total loan volume USD 1,596 bn, fair-value subsidy USD 70.6 bn) and text and footnote 27, p. 30"
   - estimate_id: lucas2016credit-e2
     finding_id: lucas2016credit-f3
     outcome_measure: "Incremental output (fiscal stimulus) in 2010"

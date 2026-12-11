@@ -1,0 +1,165 @@
+study:
+  study_id: crs2026semiconductor
+  title: "Semiconductor Fabrication Facilities Funded by the CHIPS Act: Project Status and Considerations for Congress"
+  authors: ["Kwon, Yong W."]
+  year: 2026
+  journal_or_publisher: "Congressional Research Service, Report R49031"
+  doi: ""
+  working_paper_id: "CRS R49031"
+  url: "https://www.everycrsreport.com/files/2026-07-14_R49031_675b3cd8ca28d6335629bb2c9388706d5b2cdffc.pdf"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    CRS review of the CHIPS Act commercial-fab incentives programme to mid-2026. By January 2025 Commerce had made final awards
+    to 19 companies for 40 projects ($30.7 billion direct funding plus $5.5 billion loans); 12 further companies held preliminary
+    terms more than a year old with no public final award. The report does not count fabs operating or under construction;
+    instead it documents why announced timelines slipped. Firms attributed postponements to waiting for federal awards, to
+    shortages of skilled construction and fit-out workers, to weak customer demand (Intel's Ohio fab moved from 2026 to 2030)
+    and to environmental review. After 2025 the administration sought to renegotiate awards: TSMC and Micron raised committed
+    capital so the award share fell, and Intel's grant was converted into a 9.9 percent government equity stake with milestones
+    released. The evidence is press- and filing-based and cannot separate the policy's effect from market conditions.
+  research_designs: [descriptive_statistics, institutional_case_study]
+  primary_design: descriptive_statistics
+  pillars: [tools, institutions]
+  themes: [additionality, political_economy, sequencing]
+  countries: [USA]
+  technologies: [semiconductors]
+  study_period: "2021 - June 2026"
+  funding_conflicts: "Congressional Research Service, nonpartisan legislative branch agency; no external funding."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.everycrsreport.com/files/2026-07-14_R49031_675b3cd8ca28d6335629bb2c9388706d5b2cdffc.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via the batch link (everycrsreport mirror of the CRS PDF); no DOI. Read the Summary, pp. 1-10, 12-15 and Appendix Tables A-1/A-2 (pp. 16-17) via pdftotext. Page numbers are CRS printed page numbers (PDF page minus 3). Not to be confused with gao2025semiconductors / gao2026semiconductors, which CRS cites."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Descriptive policy review; no effect claimed."}
+    identification_strategy: {rating: not_applicable, note: "No causal design; reasons for delays are firms' own statements reported in the press."}
+    measurement_quality: {rating: moderate, note: "Award data from NIST; project schedules and stated reasons from company releases and trade press."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: moderate, note: "All commercial-fab awardees listed, but delay narratives cover a handful of large projects."}
+    statistical_uncertainty: {rating: not_applicable, note: "Descriptive."}
+    robustness: {rating: low, note: "Attributions of delay are self-reported and may be strategic (e.g. lobbying for faster disbursement)."}
+    external_validity: {rating: moderate, note: "Specific to US leading-edge fab megaprojects."}
+    transparency_reproducibility: {rating: high, note: "Every claim footnoted to public sources."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: high, note: "Separates announcements from construction and names binding constraints other than capital cost."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Delay examples are the publicised large projects."}
+    policy_endogeneity: {level: not_applicable, note: "No estimate."}
+    reverse_causality: {level: not_applicable, note: "No estimate."}
+    omitted_variables: {level: high, note: "Demand cycle, AI boom and firm strategy confound any reading of funding delays as causal."}
+    pre_trend_violation: {level: not_applicable, note: "No estimate."}
+    anticipation_effects: {level: some_concerns, note: "Firms built expectations of subsidy into plans before the law passed (p. 8)."}
+    treatment_heterogeneity: {level: some_concerns, note: "Experiences differ sharply between TSMC, Intel, Samsung and Micron."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Only funded or preliminarily funded projects covered; abandoned pre-application plans not tracked."}
+    publication_bias: {level: low, note: "Congressional request series."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "Directly documents US CHIPS implementation."}
+
+policy_cases:
+  - policy_case_id: crs2026semiconductor-pc1
+    program: "CHIPS Act incentives programme for commercial semiconductor fabrication facilities (Commercial Fabs NOFO)"
+    legislation: ["CHIPS Act", "FY21 NDAA Section 9902", "CHIPS Act 48D investment tax credit"]
+    instrument_ids: [capital_grant, concessional_loan, loan_guarantee, investment_tax_credit, firm_specific_incentive_deal, public_equity]
+    objective: "Increase US chip manufacturing capacity, reduce supply-chain vulnerability and secure chips for defence"
+    rationales: [supply_chain_resilience, coercion_exposure]
+    rationale_evidence: "Asserted (US share of global fab capacity fell from about 37% in 1990 to about 10% in 2022, p. 1); not tested."
+    barriers: [high_upfront_capital, operating_cost_disadvantage, workforce_capability_gap, demand_uncertainty, permitting_delay]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Leading-edge logic is globally mature but the US produced little of it before the programme; leading-edge fabs in the US are first-of-a-kind domestically."
+    implementation_period: "NOFO Feb 2023; first PMT Dec 2023; first final award Sep 2024; last milestone expected 2033"
+    policy_intensity: "$39 billion appropriated for incentives; $30.7 billion direct funding and $5.5 billion loans awarded to 19 companies for 40 projects by Jan 2025"
+    eligibility: "Commercial fabs, wafer, materials and equipment facilities"
+    conditionality: "Milestone-based disbursement; upside sharing; after 2025 renegotiation and, for Intel, conversion to equity with milestones released"
+    design_features: [milestone_disbursement, predictability, risk_sharing, administrative_burden]
+    complementary_policies: "35% investment tax credit (fab construction must begin before 31 Dec 2026); workforce funding inside awards; state workforce programmes (e.g. New York $200 million)"
+    institutional_arrangements: "CHIPS Program Office in NIST; from March 2025 overseen by the US Investment Accelerator"
+
+findings:
+  - finding_id: crs2026semiconductor-f1
+    policy_case_id: crs2026semiconductor-pc1
+    research_question: "Did award-making speed affect the start of CHIPS-funded fab projects?"
+    pillar: institutions
+    outcome_id: construction
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Several firms (Samsung Taylor, TSMC's second Arizona fab, GlobalFoundries Malta) postponed production or construction plans while waiting for awards, citing funding uncertainty. Commerce announced its first preliminary terms in December 2023 and first final award in September 2024; 12 companies with preliminary terms over a year old had no public final award by mid-2026."
+    mechanism: "Firms had already planned around expected subsidies; slow due diligence and negotiation turned the subsidy into a reason to wait."
+    conditions: "Large projects announced before or during the NOFO process, 2022-2024."
+    limitations: "Firms' stated reasons may be strategic; other factors (demand, labour) were present at the same time."
+    design_features_tested:
+      - {feature: administrative_burden, result: "Lengthy due diligence and negotiation are reported to have delayed project schedules."}
+      - {feature: predictability, result: "Uncertainty about award timing was cited as a reason for postponement."}
+    source_location: "Summary; pp. 7-8 and footnote on p. 8; p. 12"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: crs2026semiconductor-f2
+    policy_case_id: crs2026semiconductor-pc1
+    research_question: "Is capital subsidy sufficient when skilled labour is scarce?"
+    pillar: tools
+    outcome_id: construction
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "TSMC delayed mass production at its first Phoenix fab from 2024 to 2025 citing a shortage of specialised workers, and Micron's New York megafab was delayed with 'labor and supply chain shortages' cited. Only 13 of 19 awardees received dedicated workforce funding ($293 million in total, per GAO), and CRS notes no assessment yet of whether workforce commitments work."
+    mechanism: "Fab construction and tool installation need specialised trades; capital grants do not create them, and importing workers met union pushback."
+    conditions: "Concurrent megaprojects competing for the same construction labour."
+    limitations: "Anecdotal company cases; no measure of labour shortage effect size."
+    design_features_tested: []
+    source_location: "pp. 8-9; p. 13"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: crs2026semiconductor-f3
+    policy_case_id: crs2026semiconductor-pc1
+    research_question: "Do capital subsidies overcome demand uncertainty for new fabs?"
+    pillar: tools
+    outcome_id: operating_facilities
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Intel pushed its Ohio fab opening from 2026 to 2030, citing business needs and market demand, and said the project could be cancelled without new foundry customers; in contrast TSMC pulled its second Phoenix fab forward to 2027 citing AI customer demand. Customer demand, not the award, appears to set the pace."
+    mechanism: "A capital subsidy lowers cost but does not supply customers; demand uncertainty is a separate barrier."
+    conditions: "Foundry entrant without an established external customer base versus incumbent with strong demand."
+    limitations: "Two contrasting cases; no systematic measure."
+    design_features_tested: []
+    source_location: "pp. 9-10"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: crs2026semiconductor-f4
+    policy_case_id: crs2026semiconductor-pc1
+    research_question: "How durable were CHIPS award terms after a change of administration?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "From 2025 the administration sought to renegotiate awards toward a federal share of about 4 percent of project value. No award had been publicly rescinded or reduced by July 2026; TSMC and Micron instead raised committed capital (Micron also gained $275 million), while Intel's award was converted into a 9.9 percent equity stake with project milestones released and $5.7 billion to be disbursed promptly."
+    mechanism: "Renegotiation used the leverage of undisbursed funds; equity replaced milestone conditionality for Intel."
+    conditions: "Change of administration in 2025; Intel's SEC filing notes the arrangement could be voided by courts, Congress or the Administration."
+    limitations: "Additional capital commitments are announcements, not observed spending."
+    design_features_tested:
+      - {feature: milestone_disbursement, result: "Milestone obligations were released for Intel in exchange for equity."}
+      - {feature: risk_sharing, result: "Government equity stake replaces upside sharing for Intel."}
+    source_location: "Summary; pp. 5-7 (text box 'Public Equity in CHIPS Act Awardee')"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates: []

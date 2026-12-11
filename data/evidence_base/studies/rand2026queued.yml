@@ -1,0 +1,255 @@
+study:
+  study_id: rand2026queued
+  title: "Queued Up: 2026 Edition, Characteristics of Power Plants Seeking Transmission Interconnection As of the End of 2025"
+  authors: ["Rand, Joseph", "Cheyette, Anna", "Talley, Chris", "Zhang, Steven", "Gorman, Will", "Wiser, Ryan", "Seel, Joachim", "Jeong, Seongeun", "Kahrl, Fritz"]
+  year: 2026
+  journal_or_publisher: "Lawrence Berkeley National Laboratory (slide deck); OSTI"
+  doi: "10.2172/3376147"
+  working_paper_id: ""
+  url: "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: "Annual census of generator and storage interconnection requests in US transmission queues, compiled from ISO/RTO and utility queue data (with Interconnection.fyi). It tracks active queue volume, withdrawals, completion rates and time from request to commercial operation. At end-2025 about 2,061 GW was queued, but most requested capacity is never built: only 13 percent of capacity requested in 2000-2020 had reached operation, 75 percent had withdrawn, and 41 percent of capacity with signed interconnection agreements had also withdrawn. Median time from request to operation reached 61 months for projects built in 2025. In 2025 withdrawals exceeded new requests for a second year while gas requests rose sharply and solar, wind and storage fell. The deck attributes this tentatively to queue reforms, upgrade costs and expiring federal tax credits, and says it is too early to judge FERC Order 2023. Descriptive only; it explicitly makes no policy recommendations."
+  research_designs: [descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [institutions, tools]
+  themes: [sequencing]
+  countries: [USA]
+  technologies: [electric_grid, solar, wind, batteries, gas]
+  study_period: "2000-2025"
+  funding_conflicts: "Funded by the U.S. Department of Energy under contract DE-AC02-05CH11231; co-authors from Interconnection.fyi, a commercial queue-data provider."
+  full_text_availability: open_access
+  sources_consulted: ["https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf", "https://api.crossref.org/works/10.2172/3376147"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via batch list; DOI and authors verified on Crossref (Crossref lists Kahrl as ninth author, omitted in the batch hint). Read LBNL PDF via pdftotext: high-level findings (slide 4), drivers of 2025 decline (slide 15), completion (slides 35, 38), conclusions (slide 55)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "No causal claim."}
+    identification_strategy: {rating: not_applicable, note: "Drivers of withdrawals listed as possible, not identified."}
+    measurement_quality: {rating: moderate, note: "Public queue data with gaps: in-service date available for 73 percent of operational projects, withdrawal year for 63 percent of withdrawals."}
+    counterfactual_credibility: {rating: not_applicable, note: "None."}
+    sample_coverage: {rating: high, note: "All seven ISOs plus many non-ISO balancing areas."}
+    statistical_uncertainty: {rating: not_applicable, note: "Census counts."}
+    robustness: {rating: moderate, note: "Consistent methods across annual editions."}
+    external_validity: {rating: moderate, note: "US transmission planning only."}
+    transparency_reproducibility: {rating: high, note: "Full project-level dataset published."}
+    conflicts_of_interest: {rating: high, note: "No material concern; DOE-funded lab with a data-vendor partner."}
+    neis_relevance: {rating: high, note: "Distinguishes announced or queued activity from built capacity, and documents grid-connection as a binding constraint on deployment."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Census."}
+    policy_endogeneity: {level: not_applicable, note: "No estimate."}
+    reverse_causality: {level: not_applicable, note: "No estimate."}
+    omitted_variables: {level: high, note: "Withdrawal drivers (reforms, costs, tax-credit expiry, market) are not separated."}
+    pre_trend_violation: {level: not_applicable, note: "No estimate."}
+    anticipation_effects: {level: some_concerns, note: "Withdrawals may anticipate credit expiry and reform rules."}
+    treatment_heterogeneity: {level: not_applicable, note: "No estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No controls."}
+    survivorship_bias: {level: some_concerns, note: "Recent cohorts not yet resolved; some take five or more years."}
+    publication_bias: {level: low, note: "Recurring annual census."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "US interconnection queues."}
+
+policy_cases:
+  - policy_case_id: rand2026queued-pc1
+    program: "FERC Order 2023 and regional interconnection queue reforms (cluster studies, higher deposits, readiness criteria, queue caps and pauses, resource-adequacy fast tracks)"
+    legislation: ["FERC Order 2023"]
+    instrument_ids: [market_design_reform, permitting_reform]
+    objective: "Reduce interconnection backlogs and speed connection of new generation"
+    rationales: [coordination_failure, public_goods_infrastructure]
+    rationale_evidence: "Backlog and delay documented; effect of reforms not yet measurable per the authors."
+    barriers: [infrastructure_constraint, permitting_delay, regulatory_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [electric_grid, solar, wind, batteries, gas]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2023-2026 (implementation ongoing)"
+    policy_intensity: ""
+    eligibility: "Generator and storage interconnection requests"
+    conditionality: "Higher at-risk deposits and withdrawal penalties"
+    design_features: [administrative_burden, eligibility]
+    complementary_policies: "Federal clean-electricity tax credits (scheduled to expire for certain resources)"
+    institutional_arrangements: "FERC-jurisdictional ISO/RTOs; ERCOT outside FERC jurisdiction"
+  - policy_case_id: rand2026queued-pc2
+    program: "Federal tax credits for certain generation resources, with looming expiration (not named in the deck)"
+    legislation: []
+    instrument_ids: [production_tax_credit, investment_tax_credit]
+    objective: "Accelerate clean generation deployment"
+    rationales: [environmental_externalities]
+    rationale_evidence: "Not discussed."
+    barriers: [operating_cost_disadvantage]
+    country: USA
+    geographic_scale: national
+    technologies: [solar, wind, batteries]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Through 2025 and expiry thereafter"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [predictability, duration]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: rand2026queued-f1
+    policy_case_id: rand2026queued-pc1
+    research_question: "How much queued generation capacity is actually built?"
+    pillar: institutions
+    outcome_id: deployment
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Of requests submitted in 2000-2020, 19 percent of projects and 13 percent of capacity were operating by end-2025 and 75 percent of capacity had withdrawn; even after signing interconnection agreements, 41 percent of capacity from 2000-2022 had withdrawn."
+    mechanism: "Speculative and multiple requests, high upgrade costs and slow studies mean queue volume overstates buildable pipeline."
+    conditions: "US transmission queues, all regions in the sample."
+    limitations: "Recent cohorts unresolved; data gaps on dates."
+    design_features_tested: []
+    source_location: "Slides 4, 35 and 38 (pp. 4, 35, 38)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: rand2026queued-f2
+    policy_case_id: rand2026queued-pc1
+    research_question: "Is grid interconnection a lengthening constraint on deployment?"
+    pillar: institutions
+    outcome_id: construction
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Median time from interconnection request to commercial operation reached 61 months for projects built in 2025, against 36 months in 2015 and 22 months in 2008; the request-to-agreement phase alone reached a median of 45 months, with ERCOT and non-ISO regions faster."
+    mechanism: "Study backlogs and network upgrade needs lengthen the path to operation."
+    conditions: "Regions with available dates (about three-quarters of operating projects)."
+    limitations: "Duration data incomplete."
+    design_features_tested: []
+    source_location: "Slide 4 (p. 4); conclusions slide 55 (p. 55)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: rand2026queued-f3
+    policy_case_id: rand2026queued-pc2
+    research_question: "What happened to the clean-generation pipeline in 2025?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "More than 750 GW withdrew in 2025 against about 600 GW of new requests; active solar, wind and storage capacity fell 16-19 percent while gas rose 86 percent. The authors list queue reforms, upgrade costs and the looming expiry of federal tax credits as possible contributors without apportioning them."
+    mechanism: "Possible combination of reform-driven clean-out, high upgrade costs and loss of expected tax-credit value."
+    conditions: "2025 only."
+    limitations: "No attribution to tax-credit changes is estimated; withdrawal year missing for 37 percent of withdrawals."
+    design_features_tested: [{feature: predictability, result: "Expiring credits are cited as a possible driver of cancellations; not quantified."}]
+    source_location: "Slides 4 and 15 (pp. 4, 15)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: rand2026queued-f4
+    policy_case_id: rand2026queued-pc1
+    research_question: "Have interconnection reforms improved throughput?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "CAISO, ERCOT, SPP and MISO executed more interconnection agreements in 2025 than in any prior year, but the authors state it is too early to measure the full impact of Order 2023 and regional reforms, and agreements do not guarantee construction."
+    mechanism: "Cluster studies and readiness requirements may clear backlogs while also forcing withdrawals."
+    conditions: "Early implementation; ERCOT is outside FERC jurisdiction."
+    limitations: "Activity (agreements processed) is not an outcome; no before-after comparison."
+    design_features_tested: []
+    source_location: "Slides 4, 15 and 55 (pp. 4, 15, 55)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: rand2026queued-e1
+    finding_id: rand2026queued-f1
+    outcome_measure: "Share of requested capacity reaching commercial operation"
+    treatment_measure: "None (descriptive)"
+    estimate: 13
+    unit: "percent of capacity requested 2000-2020 operating by end-2025 (19 percent by project count)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "21,927 requests, 3,501 GW"
+    estimation_method: "Queue census"
+    specification: ""
+    time_horizon: "Requests 2000-2020, status end-2025"
+    baseline: ""
+    geography: USA
+    technology: electric_grid
+    transferability: ""
+    source_location: "Slide 35 (p. 35), figure on status of requests 2000-2020"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at slide 35 chart (13 percent of capacity, 19 percent of requests, 21,927 requests, 3,501 GW) and slide 4"
+  - estimate_id: rand2026queued-e2
+    finding_id: rand2026queued-f2
+    outcome_measure: "Median months from interconnection request to commercial operation"
+    treatment_measure: "None (descriptive)"
+    estimate: 61
+    unit: "months, projects built in 2025 (36 in 2015; 22 in 2008)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Queue census"
+    specification: ""
+    time_horizon: "2025 completions"
+    baseline: ""
+    geography: USA
+    technology: electric_grid
+    transferability: ""
+    source_location: "Slide 4 (p. 4), High-Level Findings figure"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at slide 4 High-Level Findings (61 months in 2025; 36 in 2015; 22 in 2008)"
+  - estimate_id: rand2026queued-e3
+    finding_id: rand2026queued-f1
+    outcome_measure: "Share of capacity with executed interconnection agreements later withdrawn"
+    treatment_measure: "None (descriptive)"
+    estimate: 41
+    unit: "percent of capacity (296 GW) with IAs signed 2000-2022, status end-2025"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "IAs from 7 ISOs and 7 non-ISO balancing areas"
+    estimation_method: "Queue census"
+    specification: ""
+    time_horizon: "IAs 2000-2022"
+    baseline: ""
+    geography: USA
+    technology: electric_grid
+    transferability: ""
+    source_location: "Slide 38 (p. 38), table of IA status by capacity"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at slide 38 table (296 GW withdrawn, 41 percent of capacity with IAs signed 2000-2022; 7 ISOs and 7 non-ISO BAs)"

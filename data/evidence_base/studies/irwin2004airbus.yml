@@ -226,7 +226,9 @@ effect_estimates:
     technology: aerospace_defence
     transferability: "Global aircraft duopoly; low transferability."
     source_location: "Table 5a, col. 4, p. 237"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5a, col. 4, p. 237 (Treaty 0.037*, s.e. 0.021, N = 160)"
   - estimate_id: irwin2004airbus-e2
     finding_id: irwin2004airbus-f1
     outcome_measure: "ln aircraft price (narrow- and wide-body pooled)"
@@ -250,4 +252,6 @@ effect_estimates:
     technology: aerospace_defence
     transferability: "Shows sensitivity of the estimate to controls; compare with e1."
     source_location: "Table 5a, col. 1, p. 237"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5a, col. 1, p. 237 (Treaty 0.094***, s.e. 0.015, N = 160)"

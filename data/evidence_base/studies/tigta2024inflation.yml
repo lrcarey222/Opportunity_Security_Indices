@@ -165,7 +165,9 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "Partial first-season count; not an annual figure."
     source_location: "p. 9, paragraph beginning 'As of May 21, 2024'"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 9 (as of May 21, 2024, 130 returns reported elective payments and/or transfers totaling almost USD 381 million)"
   - estimate_id: tigta2024inflation-e2
     finding_id: tigta2024inflation-f1
     outcome_measure: "Properties or facilities entered in the pre-filing registration tool"
@@ -189,4 +191,6 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "Activity measure; one entity can register hundreds of facilities."
     source_location: "p. 6, first paragraph and footnote 9"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 6 (more than 1,700 entities, about 62,500 properties or facilities, as of May 21, 2024)"

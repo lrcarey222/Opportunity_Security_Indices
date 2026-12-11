@@ -1,0 +1,245 @@
+study:
+  study_id: head2024laffer
+  title: "The Laffer curve for rules of origin"
+  authors: ["Head, Keith", "Mayer, Thierry", "Melitz, Marc J."]
+  year: 2024
+  journal_or_publisher: "Journal of International Economics 150: 103911"
+  doi: "10.1016/j.jinteco.2024.103911"
+  working_paper_id: "CEPII WP 2023-06"
+  url: "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-06.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CEPII Working Paper 2023-06 (March 2023), 'The Unintended Consequences of High Regional Content Requirements' - the version read", url: "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-06.pdf", relation: earlier_working_paper}
+    - {label: "HAL submitted version hal-04606111 (not retrievable, HTTP 504)", url: "https://sciencespo.hal.science/hal-04606111", relation: accepted_manuscript}
+  summary: >-
+    Models car makers in a regional trade area choosing, line by line, whether to meet a regional content
+    requirement (RCR) or pay the external tariff. Raising the requirement first pushes constrained firms to source
+    more regional parts, but beyond a threshold compliance costs exceed the tariff penalty and firms opt out,
+    sourcing fewer regional parts than before: an inverted-U ('Laffer') curve. The model is calibrated to
+    carline-level North American parts shares from US content labels and applied to NAFTA's 62.5 percent rule,
+    USMCA's 75 percent, the 85 percent US ask, a 100 percent rule and the EU-UK TCA. Stricter rules always raise
+    car prices; parts-employment gains are small and turn negative at high requirements. The published version adds
+    assembly relocation and, per its abstract, finds the USMCA rule lowers car-sector employment in all three
+    countries with fixed locations and North American employment overall once relocation is allowed. This record
+    uses the 2023 working paper's tables, so its magnitudes predate those revisions.
+  research_designs: [structural_model, theoretical, descriptive_statistics]
+  primary_design: structural_model
+  pillars: [tools]
+  themes: [interoperability]
+  countries: [USA, CAN, MEX, GBR, EUU]
+  technologies: [automotive, electric_vehicles, batteries]
+  study_period: "2018-2021 (calibration data); counterfactual rule changes 1994-2020"
+  funding_conflicts: "Not read in the pages consulted; academic authors (UBC, Sciences Po, Harvard)."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://www.cepii.fr/PDF_PUB/wp/2023/wp2023-06.pdf"
+    - "https://api.openalex.org/works/doi:10.1016/j.jinteco.2024.103911"
+    - "https://api.crossref.org/works/10.1016/j.jinteco.2024.103911"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Bibliographic details via Crossref/OpenAlex (JIE vol. 150, 103911). The published OA version and the HAL copy (504) and Melitz-hosted copy could not be downloaded; read the earlier CEPII WP 2023-06 (sections 4.2-4.3, 6.1, Tables 1, 3-5, IRA discussion pp. 25-26). The published abstract (OpenAlex) was read and reports revised results (relocation, country-level employment); findings citing it are abstract-level. Estimates are WP numbers only."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Counterfactuals are internally consistent within a calibrated sourcing-and-demand model; the Laffer shape is a theoretical result."}
+    identification_strategy: {rating: moderate, note: "Key cost-advantage distribution calibrated to fit carline regional-parts shares and observed preference utilisation."}
+    measurement_quality: {rating: moderate, note: "AALA content labels are rounded to 5 percent and cover US/Canada content only; authors flag measurement error."}
+    counterfactual_credibility: {rating: moderate, note: "Model reproduces 92 percent preference utilisation versus 97 percent observed for US cars into Canada (p. 22)."}
+    sample_coverage: {rating: high, note: "All North American-assembled carlines with content labels."}
+    statistical_uncertainty: {rating: low, note: "Simulation tables report point values without uncertainty."}
+    robustness: {rating: moderate, note: "Published version adds relocation and changes the sign of the USMCA employment effect for cars, showing sensitivity to model scope."}
+    external_validity: {rating: moderate, note: "Autos with low car tariffs; the mechanism generalises to any content rule where opting out is an option."}
+    transparency_reproducibility: {rating: moderate, note: "Public label data; companion paper documents the model."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: high, note: "Directly relevant to USMCA, IRA 30D critical-mineral/battery content and trusted-partner content rules."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Calibrated model, no treatment assignment."}
+    policy_endogeneity: {level: not_applicable, note: "Rule levels are scenario inputs."}
+    reverse_causality: {level: not_applicable, note: "Not an estimated treatment effect."}
+    omitted_variables: {level: some_concerns, note: "WP fixes plant locations and ignores supplier entry, which the authors say could cut either way."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: low, note: "Results reported by compliance-status group; heterogeneity is the core of the analysis."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "All carlines included."}
+    publication_bias: {level: low, note: "Main result is against the policy's intent."}
+    model_dependence: {level: high, note: "Magnitudes depend on calibrated cost distribution and on whether relocation is allowed; WP and published numbers differ."}
+  us_applicability: {rating: high, note: "Evaluates the US-negotiated USMCA rule and discusses the IRA EV battery-content rule directly."}
+
+policy_cases:
+  - policy_case_id: head2024laffer-pc1
+    program: "USMCA automotive rules of origin: regional value content raised from NAFTA's 62.5 percent to 75 percent (phased 2020-2023), with counterfactual 85 and 100 percent rules"
+    legislation: ["USMCA Implementation Act (2020)"]
+    instrument_ids: [rules_of_origin, local_content_requirement]
+    objective: "Raise North American (especially US) parts production and employment in autos."
+    rationales: [none_identified]
+    rationale_evidence: "The paper evaluates the employment objective; it does not establish a market-failure or security rationale for higher content."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: regional_bloc
+    technologies: [automotive]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1994-2020 (NAFTA 62.5 percent); 2020-2023 phase-in of 75 percent"
+    policy_intensity: "Non-compliance penalty equals the MFN tariff: 25 percent for light trucks entering the US (p. 7), much lower for cars."
+    eligibility: "All vehicles traded within North America claiming preferential treatment."
+    conditionality: "Tariff preference conditional on meeting the regional content threshold."
+    design_features: [domestic_content, trusted_partner_eligibility, performance_conditionality]
+    complementary_policies: "USMCA labour-value-content and steel/aluminium rules (not modelled)."
+    institutional_arrangements: "Trilateral trade agreement; compliance self-certified."
+
+findings:
+  - finding_id: head2024laffer-f1
+    policy_case_id: head2024laffer-pc1
+    research_question: "Can stricter content requirements reduce the regional sourcing they aim to raise?"
+    pillar: tools
+    outcome_id: domestic_value_added
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: theoretical_mechanism
+    principal_result: "When firms can opt out by paying the tariff, raising a content requirement first increases regional parts sourcing by constrained compliers but, above a threshold where compliance costs exceed the tariff penalty, firms stop complying and cut regional sourcing to unconstrained levels, giving an inverted-U relationship."
+    mechanism: "Compliance cost rises convexly in the requirement while the non-compliance penalty is fixed at the tariff; multi-part sourcing makes the firm response non-monotonic."
+    conditions: "Applies where the outside tariff is low relative to compliance costs (as for cars), not where it is high (25 percent on US truck imports)."
+    limitations: "Theoretical result; magnitude depends on calibration."
+    design_features_tested: [{feature: domestic_content, result: "Higher content thresholds become counterproductive above a threshold set by the size of the tariff penalty."}]
+    source_location: "CEPII WP 2023-06, sections 4.2-4.3 and Figure 4, pp. 16-18"
+    strategic_choices: [partner, secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: head2024laffer-f2
+    policy_case_id: head2024laffer-pc1
+    research_question: "Did compliance with North American auto rules of origin fall as the requirement rose?"
+    pillar: tools
+    outcome_id: trade_diversion
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Use of USMCA preferences for cars fell as the requirement phased up from 62.5 to 69 percent between 2019 and 2021, most sharply for Mexican cars into the US and Canada, while truck preference use (25 percent US penalty) stayed near 99 percent."
+    mechanism: "Consistent with firms choosing to pay low car tariffs rather than meet stricter rules."
+    conditions: "Early USMCA phase-in, overlapping the COVID period."
+    limitations: "Descriptive; other 2020-2021 disruptions could also affect preference use."
+    design_features_tested: [{feature: domestic_content, result: "Preference utilisation fell where the tariff penalty was small."}]
+    source_location: "CEPII WP 2023-06, Table 1, p. 7"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: head2024laffer-f3
+    policy_case_id: head2024laffer-pc1
+    research_question: "What do stricter auto content rules do to parts employment and prices?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: mixed
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "In the WP's fixed-location model the move to 75 percent raises parts employment only slightly and far less than mechanical compliance would imply, while the 85 percent US ask and a 100 percent rule lower parts employment; consumer prices rise in every case."
+    mechanism: "Gains among constrained compliers are offset by carlines that drop out of compliance and by demand shifting away from costlier compliant cars."
+    conditions: "Assembly locations fixed; North American autos."
+    limitations: "WP magnitudes; the published version (abstract) adds relocation and reports that the 75 percent rule lowers car-sector employment in all three countries with fixed locations, so the small positive WP number for 75 percent should not be relied on."
+    design_features_tested: [{feature: domestic_content, result: "Employment-maximising requirement lies below the 85 percent US negotiating position."}]
+    source_location: "CEPII WP 2023-06, Tables 3-5, pp. 23-25"
+    strategic_choices: [partner, preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: head2024laffer-f4
+    policy_case_id: head2024laffer-pc1
+    research_question: "What happens when firms can relocate assembly in response to stricter rules of origin?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "Per the published abstract, with relocation allowed the 75 percent rule shifts employment toward the US but Canada and Mexico lose more, giving about a half percent decline in North American employment for both cars and trucks; for trucks with fixed locations the 25 percent US tariff induces compliance and raises Canadian and Mexican employment."
+    mechanism: "Firms that will not comply lose the reason to assemble in the region and also cut regional input purchases."
+    conditions: "North American autos; depends on the outside tariff."
+    limitations: "Abstract-level for the published model; tables of the published version not read."
+    design_features_tested: [{feature: trusted_partner_eligibility, result: "Bloc-wide content rule redistributes jobs among partners and lowers the bloc total."}]
+    source_location: "Published JIE abstract (vol. 150, 103911); WP discussion of relocation, pp. 25-26"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: abstract_reviewed
+
+effect_estimates:
+  - estimate_id: head2024laffer-e1
+    finding_id: head2024laffer-f2
+    outcome_measure: "Share of US car imports (HS 8703) from Mexico entering under USMCA/NAFTA preference, 2021"
+    treatment_measure: "Regional content requirement at 69 percent in 2021 (62.5 percent in 2019, when share was 99.4)"
+    estimate: 86.8
+    unit: "percent of import value claiming preference"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Customs preference-utilisation data"
+    specification: "Table 1, importer USA, origin Mexico, cars, 2021"
+    time_horizon: "2019-2021"
+    baseline: "99.4 percent in 2019"
+    geography: MEX
+    technology: automotive
+    transferability: "Descriptive; overlaps COVID-era disruptions."
+    source_location: "CEPII WP 2023-06, Table 1, p. 7"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at CEPII WP 2023-06, Table 1, p. 7"
+  - estimate_id: head2024laffer-e2
+    finding_id: head2024laffer-f3
+    outcome_measure: "Change in North American auto-parts employment for regionally assembled vehicles"
+    treatment_measure: "Counterfactual raise of the RCR from 75 percent (USMCA) to 85 percent (US ask)"
+    estimate: -0.60
+    unit: "percent"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Calibrated sourcing-compliance model with fixed assembly locations"
+    specification: "Table 4, 'All' row, parts employment column (price index +0.39 percent)"
+    time_horizon: "Long-run equilibrium"
+    baseline: "USMCA 75 percent RCR"
+    geography: USA
+    technology: automotive
+    transferability: "WP magnitude, superseded by the published model with relocation."
+    source_location: "CEPII WP 2023-06, Table 4, p. 24"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at CEPII WP 2023-06, Table 4, p. 24"
+  - estimate_id: head2024laffer-e3
+    finding_id: head2024laffer-f3
+    outcome_measure: "Change in North American auto-parts employment for regionally assembled vehicles"
+    treatment_measure: "Counterfactual raise of the RCR from 75 percent to 100 percent"
+    estimate: -4.67
+    unit: "percent"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Calibrated sourcing-compliance model with fixed assembly locations"
+    specification: "Table 5, 'All' row, parts employment column (price index +0.98 percent)"
+    time_horizon: "Long-run equilibrium"
+    baseline: "USMCA 75 percent RCR"
+    geography: USA
+    technology: automotive
+    transferability: "Authors relate it to the IRA's 100 percent battery-component rule but say supplier relocation is not modelled; WP magnitude."
+    source_location: "CEPII WP 2023-06, Table 5, p. 25"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at CEPII WP 2023-06, Table 5, p. 25"

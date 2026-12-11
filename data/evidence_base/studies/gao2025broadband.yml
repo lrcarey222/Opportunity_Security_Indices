@@ -1,0 +1,170 @@
+study:
+  study_id: gao2025broadband
+  title: "Broadband Programs: Agencies Need to Further Improve Their Data Quality and Coordination Efforts"
+  authors: ["U.S. Government Accountability Office"]
+  year: 2025
+  journal_or_publisher: "U.S. Government Accountability Office, GAO-25-107207"
+  doi: ""
+  working_paper_id: "GAO-25-107207"
+  url: "https://files.gao.gov/reports/GAO-25-107207/index.html"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A GAO performance audit (published 17 April 2025) of how the FCC, NTIA, USDA and Treasury target and coordinate
+    federal broadband deployment funding, including IIJA BEAD and ARP Capital Projects Fund money. GAO compared FCC's
+    quality controls for the National Broadband Map with federal internal-control standards and compared interagency
+    coordination with its eight leading collaboration practices, using documents and interviews. The map is the main
+    targeting tool for tens of billions of dollars, yet FCC has neither documented nor evaluated its validation,
+    verification, audit and referral processes. Coordination fully met two leading practices and partially met six; key
+    terms in the data-sharing memorandum are undefined, there are no timelines for reporting funded projects to the
+    federal funding map, and no documented process to prevent duplicate awards. GAO made 14 recommendations. It is a
+    process audit of implementation capacity, not an evaluation of connectivity outcomes.
+  research_designs: [government_audit_evaluation, qualitative]
+  primary_design: government_audit_evaluation
+  pillars: [institutions]
+  themes: [place_based]
+  countries: [USA]
+  technologies: [economy_wide]
+  study_period: "2022-2025"
+  funding_conflicts: "Congressional audit agency; no conflicts. Requested by members of Congress."
+  full_text_availability: open_access
+  sources_consulted: ["https://files.gao.gov/reports/GAO-25-107207/index.html"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Batch B7 (wave 3b). URL from the batch list; fetched the GAO HTML report via curl and read the Highlights, the coordination and de-duplication sections and the Conclusions. The HTML has no page numbers, so locations cite section headings. No DOI."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Compliance audit against standards; no causal claim."}
+    identification_strategy: {rating: not_applicable, note: "No identification strategy."}
+    measurement_quality: {rating: moderate, note: "Documentary review and interviews against defined internal-control and collaboration criteria; map accuracy itself was not tested."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: high, note: "The four agencies administering the bulk of federal broadband deployment funding."}
+    statistical_uncertainty: {rating: not_applicable, note: "No statistics."}
+    robustness: {rating: not_applicable, note: "Not applicable to an audit."}
+    external_validity: {rating: moderate, note: "Lessons on data-driven targeting and multi-agency coordination transfer to other IIJA/IRA infrastructure programmes."}
+    transparency_reproducibility: {rating: high, note: "Criteria, scope and methodology published; agency comments included."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: moderate, note: "Evidence on state capacity to target place-based infrastructure money; not on industrial outcomes."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No treatment comparison."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimated."}
+    reverse_causality: {level: not_applicable, note: "No effect estimated."}
+    omitted_variables: {level: not_applicable, note: "No effect estimated."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: not_applicable, note: "No effect estimated."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No sample of units over time."}
+    publication_bias: {level: low, note: "GAO publishes requested audits regardless of findings."}
+    model_dependence: {level: some_concerns, note: "Ratings depend on GAO's own leading-practice framework."}
+  us_applicability: {rating: high, note: "US federal programmes, including IIJA BEAD, directly."}
+
+policy_cases:
+  - policy_case_id: gao2025broadband-pc1
+    program: "Federal broadband deployment funding administered by FCC, NTIA (incl. BEAD), USDA (ReConnect, Community Connect) and Treasury (Capital Projects Fund), targeted with FCC's National Broadband Map"
+    legislation: ["IIJA BEAD", "ARP Capital Projects Fund"]
+    instrument_ids: [capital_grant, regional_development_program]
+    objective: "Extend high-speed internet to unserved and underserved locations without duplicate federal funding"
+    rationales: [distributional_regional, network_externalities]
+    rationale_evidence: "Asserted (access critical for employment, education, health); not tested by GAO."
+    barriers: [infrastructure_constraint, coordination_failure]
+    country: USA
+    geographic_scale: national
+    technologies: [economy_wide]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2020-2025"
+    policy_intensity: "At least $44 billion of federal broadband investment over the past decade, plus tens of billions appropriated since 2020 (Highlights; Conclusions)"
+    eligibility: "Locations shown as lacking service on the National Broadband Map"
+    conditionality: ""
+    design_features: [targeting_precision, geographic_restriction, administrative_burden, review_mechanism]
+    complementary_policies: ""
+    institutional_arrangements: "Four agencies coordinating via meetings, an information-sharing MOU and shared maps; states administer BEAD subgrants"
+
+findings:
+  - finding_id: gao2025broadband-f1
+    policy_case_id: gao2025broadband-pc1
+    research_question: "Do agencies have reliable data to target place-based infrastructure funding?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Agencies rely on FCC's National Broadband Map to target tens of billions of dollars, but FCC has not documented or assessed the sufficiency of the validation, verification, audit and referral processes behind it, so the map's accuracy is uncertain."
+    mechanism: "Undocumented quality controls raise the risk of inaccurate availability data and mistargeted awards."
+    conditions: "As of the audit (2024-25)."
+    limitations: "GAO did not measure map error rates or funding mistargeting; the finding is about control processes."
+    design_features_tested: [{feature: targeting_precision, result: "Targeting rests on a data source whose quality controls are undocumented and unevaluated."}]
+    source_location: "Highlights, 'What GAO Found'; section 'FCC Has Tools to Ensure the Quality of the Map'; Conclusions"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gao2025broadband-f2
+    policy_case_id: gao2025broadband-pc1
+    research_question: "How well do multiple agencies coordinate overlapping infrastructure funding programmes?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Coordination among FCC, NTIA, USDA and Treasury generally followed two and partially followed six of GAO's eight leading collaboration practices; agencies meet regularly and share maps, but have not defined key terms such as 'covered data' in their information-sharing memorandum."
+    mechanism: "Informal, undocumented coordination is vulnerable to leadership and staff turnover."
+    conditions: "Federal broadband programmes, 2022-25."
+    limitations: "Assessment against GAO's own framework; no measured consequence for outcomes."
+    design_features_tested: []
+    source_location: "Highlights, 'What GAO Found' and figure; section 'Agencies Continue to Use Varied Coordination'"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gao2025broadband-f3
+    policy_case_id: gao2025broadband-pc1
+    research_question: "Are safeguards in place against duplicate federal funding of the same places?"
+    pillar: institutions
+    outcome_id: procurement_efficiency
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The agencies have no documented formal process for avoiding duplicate funding and have not set timelines for reporting funded projects to the federal funding map; GAO observed only an informal de-duplication practice and recommended formalising it."
+    mechanism: "Without timely shared award data and a written de-duplication procedure, overlapping programmes can fund the same locations or raise awarded-project costs."
+    conditions: "Federal broadband programmes incl. BEAD."
+    limitations: "GAO does not quantify actual duplicate awards."
+    design_features_tested: [{feature: review_mechanism, result: "Absent formal de-duplication review across programmes."}]
+    source_location: "Highlights; section on establishing a de-duplication process (coordination section); Conclusions"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: gao2025broadband-e1
+    finding_id: gao2025broadband-f2
+    outcome_measure: "Number of GAO leading practices for interagency collaboration generally followed"
+    treatment_measure: "Not applicable"
+    estimate: 2
+    unit: "practices generally followed, of 8 (6 partially followed)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "FCC, NTIA, USDA and Treasury coordination efforts"
+    estimation_method: "GAO audit assessment against leading practices"
+    specification: ""
+    time_horizon: "2024-2025"
+    baseline: ""
+    geography: USA
+    technology: economy_wide
+    transferability: ""
+    source_location: "Highlights, 'What GAO Found', second paragraph and figure"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Highlights, What GAO Found, second paragraph (generally followed two and partially followed six of eight leading practices)"

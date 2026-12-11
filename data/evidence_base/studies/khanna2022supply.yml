@@ -1,0 +1,205 @@
+study:
+  study_id: khanna2022supply
+  title: "Supply Chain Resilience: Evidence from Indian Firms"
+  authors: ["Khanna, Gaurav", "Morales, Nicolas", "Pandalai-Nayar, Nitya"]
+  year: 2022
+  journal_or_publisher: "National Bureau of Economic Research Working Paper Series"
+  doi: "10.3386/w30689"
+  working_paper_id: "NBER w30689"
+  url: "https://www.richmondfed.org/-/media/RichmondFedOrg/publications/research/working_papers/2022/wp22-11.pdf"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "Federal Reserve Bank of Richmond Working Paper 22-11R (revised October 2026; version read)", url: "https://www.richmondfed.org/-/media/RichmondFedOrg/publications/research/working_papers/2022/wp22-11.pdf", relation: revised_working_paper}
+  summary: "Uses daily firm-to-firm transaction records from a large Indian state and the district-level red/orange/green Covid-19 lockdown zoning of spring 2020 to ask which supply-chain structures withstood a large exogenous upstream shock. A firm's exposure is the pre-shock share of its purchases from suppliers in strict-lockdown districts, and an event-study difference-in-differences compares firms within industry-district cells. Exposed firms lost supplier links, cut real input purchases and output, mostly on the extensive margin. Links were more durable when firms bought complex or differentiated inputs, inputs with few available suppliers, or from large well-connected suppliers; firms with many alternative or multiple suppliers per product shed links more readily. Afterwards exposed firms consolidated toward larger, better-connected suppliers. No industrial policy is evaluated; the paper tests the premise that resilience features can be read from network structure and that firms adjust privately."
+  research_designs: [event_study, difference_in_differences, natural_experiment, observational_regression]
+  primary_design: event_study
+  pillars: [sectors]
+  themes: [resilience]
+  countries: [IND]
+  technologies: [manufacturing_general]
+  study_period: "2018-2020"
+  funding_conflicts: "Not reported; one author is employed by the Federal Reserve Bank of Richmond (views disclaimed). No industry funding identified."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://www.richmondfed.org/-/media/RichmondFedOrg/publications/research/working_papers/2022/wp22-11.pdf", "https://api.crossref.org/works?query.bibliographic=Supply+Chain+Resilience+Evidence+from+Indian+Firms+Khanna", "https://www.nber.org/papers/w30689"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex/Crossref (no journal version found on Crossref as of 2026-12-10; acknowledgements thank an editor, so a journal version may be forthcoming). NBER PDF returned a bot page; read the Richmond Fed WP 22-11R revision dated October 2026 (abstract, introduction, sections 3-6, Table 3, conclusion). Main event-study results are shown in figures; point estimates taken from text."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Event-study DiD with firm and industry-own-district-time fixed effects and downstream-exposure controls; pre-period coefficients insignificant per p. 11."}
+    identification_strategy: {rating: moderate, note: "Lockdown zoning plausibly exogenous to supply-chain structure (balancing tests reported); resilience characteristics themselves are not randomly assigned."}
+    measurement_quality: {rating: high, note: "Near-universe daily firm-to-firm transactions; separations and input purchases observed directly, output only for regular sellers."}
+    counterfactual_credibility: {rating: moderate, note: "Compares firms with strict- versus mild-lockdown suppliers within industry-district cells."}
+    sample_coverage: {rating: moderate, note: "One large Indian state; transactions with at least one node in the state; B2B sales only."}
+    statistical_uncertainty: {rating: moderate, note: "Confidence intervals shown in figures; headline magnitudes reported in text without SEs."}
+    robustness: {rating: moderate, note: "Extensions and robustness section 3.3 and appendix; not all reviewed."}
+    external_validity: {rating: low, note: "Temporary domestic lockdown shock in an emerging economy; differs from geopolitical cut-offs of concentrated foreign inputs."}
+    transparency_reproducibility: {rating: low, note: "Confidential tax-administration transaction data; not publicly replicable."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: moderate, note: "Tests the resilience premise behind diversification policy; evaluates no policy instrument."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Firms choose supplier networks; exposure is pre-determined but correlated with firm type."}
+    policy_endogeneity: {level: low, note: "Lockdown zones set on Covid case counts, balancing tests reported."}
+    reverse_causality: {level: low, note: "Exposure measured pre-shock."}
+    omitted_variables: {level: some_concerns, note: "Resilience characteristics may proxy for unobserved firm quality in the heterogeneity analysis."}
+    pre_trend_violation: {level: low, note: "Pre-period event-study coefficients not significant (p. 11)."}
+    anticipation_effects: {level: low, note: "Lockdowns announced abruptly in March 2020."}
+    treatment_heterogeneity: {level: some_concerns, note: "Heterogeneity is the object of section 4; averages mask it."}
+    spillovers_to_controls: {level: some_concerns, note: "Mildly exposed firms share suppliers and markets with exposed firms."}
+    survivorship_bias: {level: some_concerns, note: "Input drop falls from 34% to 20% excluding exiting firms; output sample restricted to regular sellers."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: low, note: "Reduced-form estimates."}
+  us_applicability: {rating: low, note: "Indian domestic B2B network under a temporary lockdown; mechanisms (relationship-specific inputs) transfer, magnitudes do not."}
+
+policy_cases: []
+
+findings:
+  - finding_id: khanna2022supply-f1
+    policy_case_id: ""
+    research_question: "How strongly does an upstream supplier shock propagate to downstream firms' supplier links, inputs and output?"
+    pillar: sectors
+    outcome_id: shock_propagation
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Firms whose pre-shock suppliers sat in strict-lockdown districts had persistently higher supplier separation rates and sharply lower real input purchases and output through 2020, with most of the input decline on the extensive margin (broken links not replaced)."
+    mechanism: "Lost supplier links are hard to replace quickly, so upstream disruptions pass through to downstream production."
+    conditions: "Large, temporary, spatially varying domestic shock; firms within the same industry-district cell."
+    limitations: "No policy evaluated; partial-equilibrium link-level effects, not the aggregate network response (p. 4)."
+    design_features_tested: []
+    source_location: "Section 3.1, pp. 11-13 and Figure 2; extensive margin Section 3.2"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: khanna2022supply-f2
+    policy_case_id: ""
+    research_question: "Which supply-chain characteristics make firms resilient to supplier shocks?"
+    pillar: sectors
+    outcome_id: disruption_exposure
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Among similarly exposed firms, those buying complex or differentiated inputs, inputs with long buyer-supplier relationships, or from large and well-connected suppliers broke fewer links and suffered smaller input disruptions."
+    mechanism: "Firms that value supplier-specific relationships invest more in maintaining them before a shock."
+    conditions: "Interaction of exogenous exposure with non-random firm characteristics."
+    limitations: "Characteristics are not randomly assigned, so the heterogeneity is descriptive of who was resilient, not of what a policy could induce."
+    design_features_tested: []
+    source_location: "Section 4.3, pp. 20-23, Figure 3; Section 6, p. 25"
+    strategic_choices: [secure, partner]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: khanna2022supply-f3
+    policy_case_id: ""
+    research_question: "Does having more or multiple suppliers per input make firm supply chains more resilient?"
+    pillar: sectors
+    outcome_id: supplier_diversification
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Firms sourcing products with many available suppliers, and firms with multiple suppliers for a given product, were more likely to break links after the shock: redundancy made links less sticky rather than protecting input flows at the link level."
+    mechanism: "Where substitutes are plentiful, firms invest less in any single relationship and drop suppliers readily; this is consistent with Elliott et al. (2022) rather than a simple more-suppliers-is-safer view."
+    conditions: "Domestic, differentiated-goods B2B network; link-level outcome."
+    limitations: "Link separation is not the same as production loss; diversification may still cushion output even if links churn."
+    design_features_tested: []
+    source_location: "Introduction p. 3; Section 4.2 p. 20; Section 4.3"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: khanna2022supply-f4
+    policy_case_id: ""
+    research_question: "How do firms reorganise supplier networks after a shock without policy intervention?"
+    pillar: sectors
+    outcome_id: supplier_diversification
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Six months after the shock, more exposed firms formed new links with larger and better-connected suppliers and spread suppliers across locations, while sourcing slightly less complex products; among firms in the top quartile of supplier size (already buying from very large suppliers) the supplier-size effect reverses sign."
+    mechanism: "Private re-optimisation toward hub suppliers after a disruption, i.e. some endogenous resilience investment without public support."
+    conditions: "Medium-run (2020) response to a temporary shock."
+    limitations: "Short horizon; concentration on hub suppliers may raise exposure to those hubs."
+    design_features_tested: []
+    source_location: "Section 5 and Table 3, pp. 23-26"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: khanna2022supply-e1
+    finding_id: khanna2022supply-f1
+    outcome_measure: "Supplier separation rate"
+    treatment_measure: "One standard deviation higher upstream (supplier) lockdown exposure"
+    estimate: 5
+    unit: "percentage points (about 16% of baseline separation rate), March-May 2020"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Event-study difference-in-differences"
+    specification: "Firm and industry-own-district-time fixed effects; downstream exposure controls"
+    time_horizon: "Three months after lockdown start"
+    baseline: "Pre-period separation rate"
+    geography: IND
+    technology: manufacturing_general
+    transferability: "Domestic temporary shock; not a foreign-supply cut-off."
+    source_location: "Section 3.1, pp. 11-12, Figure 2a"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.1 p. 12 text and Figure 2a (5 pp, 16 percent of baseline, March-May 2020)"
+  - estimate_id: khanna2022supply-e2
+    finding_id: khanna2022supply-f1
+    outcome_measure: "Real input purchases"
+    treatment_measure: "One standard deviation higher upstream lockdown exposure"
+    estimate: -34
+    unit: "percent change after the shock (20% when exiting firms are excluded)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Event-study difference-in-differences"
+    specification: "Baseline specification"
+    time_horizon: "Post-March 2020 through 2020"
+    baseline: "Pre-period input purchases"
+    geography: IND
+    technology: manufacturing_general
+    transferability: "Magnitude specific to the lockdown shock."
+    source_location: "Section 3.1, p. 13, Figure 2b; Section 3.2 for the 20% figure"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.1 p. 13 text and Figure 2b (-34 percent); 20 percent excluding exiting firms is Section 3.2 p. 14, Figure 2d"
+  - estimate_id: khanna2022supply-e3
+    finding_id: khanna2022supply-f4
+    outcome_measure: "Average supplier size (millions of rupees)"
+    treatment_measure: "Post-February 2020 x supplier exposure"
+    estimate: 8.175
+    unit: "difference-in-differences coefficient on average supplier size (pre-period mean 112.38)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.514
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "215,363 observations"
+    estimation_method: "Difference-in-differences"
+    specification: "Baseline column (Quartile 4 column, top quartile of the outcome, is -5.154, SE 2.287)"
+    time_horizon: "2020"
+    baseline: "Pre-period mean 112.38"
+    geography: IND
+    technology: manufacturing_general
+    transferability: "Indicative of direction only."
+    source_location: "Table 3, Avg Supplier Size baseline column, p. 26"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: corrected: Table 3 (p. 26) outcome is the average size of all suppliers (millions of rupees), not of new suppliers; the Quartile 4 column is the top quartile of the outcome (firms already buying from very large suppliers), not of exposure. Coefficient 8.175 (SE 0.514), mean 112.38, N 215,363 confirmed. Parent finding f4 wording on the quartile fixed to match"

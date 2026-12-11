@@ -166,7 +166,9 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "A modelled score reported second-hand; compare with JCT's May 2023 repeal estimate ($100.8 billion over FY2026-2033) only with the window difference in view."
     source_location: "p. 6, Background, last paragraph"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 6 (JCT: USD 31 billion estimated for the AMPC, FY2022-2031)"
   - estimate_id: tigta2024review-e2
     finding_id: tigta2024review-f2
     outcome_measure: "Share of 45X public comments not transcribed into Chief Counsel's comment summary"
@@ -190,4 +192,6 @@ effect_estimates:
     technology: clean_energy_general
     transferability: "Process metric for one agency and one guidance project."
     source_location: "p. 8, Figure 5"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 8, Figure 5 and text (81 of 924 comments, 8.8 percent, not transcribed; 280 comment letters)"

@@ -176,7 +176,9 @@ effect_estimates:
     technology: solar
     transferability: "Preliminary 2023 data."
     source_location: "Slide p. 34"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at slide p. 34 (solar, 74 projects >5 MWac: gen-weighted LCOE after tax credits USD 26/MWh in ECs vs USD 34/MWh outside)"
   - estimate_id: seel2024clean-e2
     finding_id: seel2024clean-f3
     outcome_measure: "Solar project capex difference, energy community vs elsewhere"
@@ -200,4 +202,6 @@ effect_estimates:
     technology: solar
     transferability: "Preliminary data."
     source_location: "Slide p. 34"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at slide p. 34 (solar capex lower in ECs by USD 0.22/Wac***, simple multivariate regression)"

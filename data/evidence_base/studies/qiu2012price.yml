@@ -181,7 +181,9 @@ effect_estimates:
     technology: wind
     transferability: "Late-adopter, concession context."
     source_location: "Table 5, Model 2, p. 782; Section 7.1, p. 781"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, Model 2, p. 782 (joint learning rate 4.32%; coefficient -0.0637, s.e. 0.0308) and Section 7.1, p. 781 (4.1-4.3% in Models 2-4)"
   - estimate_id: qiu2012price-e2
     finding_id: qiu2012price-f2
     outcome_measure: "Bid price of wind electricity"
@@ -205,7 +207,9 @@ effect_estimates:
     technology: wind
     transferability: "Low; reflects China's manufacturing cost base."
     source_location: "Section 7.3, p. 782; Table 5 effect-of-localization row, p. 782"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, Model 3 effect of localization rate, p. 782 and Section 7.3, p. 782 (10.9-11.4% with year dummies; 19.7-20.6% without)"
   - estimate_id: qiu2012price-e3
     finding_id: qiu2012price-f3
     outcome_measure: "Bid price of wind electricity"
@@ -229,4 +233,6 @@ effect_estimates:
     technology: wind
     transferability: ""
     source_location: "Section 7.2, p. 781; Table 5, Model 6, p. 782"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 7.2, p. 781 (inter-firm learning rate 5.06% for smaller-share developers, significant; 1.1% for large-share, not significant) and Table 5, Model 6"

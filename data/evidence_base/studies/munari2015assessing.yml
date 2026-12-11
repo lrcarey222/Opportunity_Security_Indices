@@ -167,4 +167,6 @@ effect_estimates:
     technology: economy_wide
     transferability: "Associational; working-paper sample."
     source_location: "Table 7, panel A, col. 1, p. 33 (working paper)"
-    verification_status: draft_extraction
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 7, panel A, col. 1, p. 33 of the WP (hybrid VC fund marginal effect -0.0384, s.e. 0.0327, N = 650)"
