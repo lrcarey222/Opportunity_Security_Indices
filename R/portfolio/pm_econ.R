@@ -63,8 +63,10 @@ pm_project_cashflows <- function(p, pol = list()) {
   merchant_rev <- q * (1 - off) * price
   off_rev <- q * off * g(pol$offtake_price, price)
   rev_cv <- if (q > 0) cv * (1 - off) * (if (g(pol$price_floor) > 0) 0.5 else 1) else 0   # floor truncates the downside
-  opex <- q * p$var_cost * (1 + g(pol$input_cost_change)) + p$fixed_opex * (1 - g(pol$opex_reduction))
   yrs <- seq_len(n); op <- yrs > B
+  # within-plant learning: unit variable cost falls by opex_learning_annual per operating year for opex_learning_years
+  lf <- (1 - g(p$opex_learning_annual))^pmin(pmax(yrs - B - 1, 0), g(p$opex_learning_years))
+  opex <- q * p$var_cost * lf * (1 + g(pol$input_cost_change)) + p$fixed_opex * (1 - g(pol$opex_reduction))
   inc_yrs <- op & (yrs - B) <= g(pol$incentive_years, p$life)
   floor_yrs <- op & (yrs - B) <= g(pol$floor_years, 0)
   rev <- ifelse(op, merchant_rev + off_rev, 0) + ifelse(floor_yrs, q * (1 - off) * floor_pay$expected, 0)

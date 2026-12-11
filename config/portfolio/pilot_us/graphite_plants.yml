@@ -90,3 +90,42 @@ response:                          # [J] illustrative behavioural parameters (ev
   theta: 0.05
   sigma: 0.1
   risk_premium: 0.5
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Learning-by-doing (scripts/59 learning case). Two channels:
+#  * across plants of one programme: unit costs (capex and variable opex) of the k-th plant = first plant x k^b
+#    (b = learning elasticity w.r.t. cumulative plants built). Central b from the Evidence Base parameter
+#    P-learning_rate: battery-cell learning elasticity -0.113 (Barwick et al. 2025, firm-level). Transferring a CELL
+#    estimate to ANODE material is a judgement [J]; no anode-specific estimate exists in the corpus.
+#  * within a plant: variable opex falls by opex_learning_annual per operating year for opex_learning_years [J].
+learning_cases:
+  none:    {b: 0,      opex_learning_annual: 0,    opex_learning_years: 0}
+  central: {b: -0.113, opex_learning_annual: 0.03, opex_learning_years: 5}
+  high:    {b: -0.2,   opex_learning_annual: 0.05, opex_learning_years: 5}
+
+# Allied co-investment (new partner plants the US co-funds). [J] throughout: no partner cost data in the repo.
+allied_jv:
+  plants:
+    synthetic_jv:
+      base: synthetic_us
+      partner: KOR                    # Korea/Japan producers with operating synthetic anode lines
+      label: "Allied synthetic anode plant (Korea/Japan producer), US co-funded"
+      capex_mult: 0.7                 # [J] brownfield, established supply chain; IEA GEVO 2026: US/EU costs up to 50% above China
+      var_cost_mult: 0.85             # [J]
+      build_years: 2                  # [J] experienced builder
+      max_plants: 6                   # [J] partner willingness / sites
+    natural_jv:
+      base: natural_us
+      partner: CAN                    # processing of trusted flake (Canada/Mozambique feedstock)
+      label: "Allied natural-graphite AAM plant (Canada), US co-funded"
+      capex_mult: 0.9
+      var_cost_mult: 0.95
+      build_years: 2
+      max_plants: 3
+  us_funding_share: 0.5               # [J] US pays this share of the plant's federal-type support (loan subsidy, CfD gap, grant)
+  crisis_survival: 0.9                # [J] share of US-contracted output still delivered when China supply is cut off
+  # Allied demand growth sets how much partner output the US can claim: higher allied demand -> partners keep more.
+  demand_scenarios:
+    low:     {us_offtake_share: 0.7, offtake_cap_kt: 160}
+    central: {us_offtake_share: 0.5, offtake_cap_kt: 80}
+    high:    {us_offtake_share: 0.3, offtake_cap_kt: 40}

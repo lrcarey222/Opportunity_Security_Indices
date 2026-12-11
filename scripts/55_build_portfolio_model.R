@@ -4,7 +4,8 @@
 # Usage:
 #   Rscript scripts/55_build_portfolio_model.R                 # synthetic demonstration dataset (default)
 #   Rscript scripts/55_build_portfolio_model.R synthetic --quick   # scenarios only, skip frontiers/robustness
-# Environment: OPSI_PM_OUT_DIR (default outputs/portfolio)
+# Environment: OPSI_PM_OUT_DIR (default outputs/portfolio); OPSI_PM_SCENARIOS (scenario file; default
+#   config/portfolio/scenarios_<dataset>.yml)
 #
 # Writes outputs/portfolio/<dataset>/:
 #   scenario_summary.csv       one row per combined scenario: status, totals, selected interventions
@@ -34,7 +35,7 @@ for (f in sort(list.files(file.path(repo_root, "R", "portfolio"), "\\.R$", full.
 args <- commandArgs(trailingOnly = TRUE)
 dataset <- if (length(args) && !startsWith(args[1], "--")) args[1] else "synthetic"
 quick <- "--quick" %in% args
-cfg_path <- file.path(repo_root, "config", "portfolio", paste0("scenarios_", dataset, ".yml"))
+cfg_path <- Sys.getenv("OPSI_PM_SCENARIOS", file.path(repo_root, "config", "portfolio", paste0("scenarios_", dataset, ".yml")))
 in_dir <- file.path(repo_root, "config", "portfolio", dataset)
 out_dir <- file.path(Sys.getenv("OPSI_PM_OUT_DIR", file.path(repo_root, "outputs", "portfolio")), dataset)
 dir.create(file.path(out_dir, "charts"), recursive = TRUE, showWarnings = FALSE)

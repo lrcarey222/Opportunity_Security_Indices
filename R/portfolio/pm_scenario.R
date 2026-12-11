@@ -117,6 +117,20 @@ pm_institutional_table <- function(data) {
     env = env, feasible = match(iv$authority_status, pm_env_levels) <= match(env, pm_env_levels))))
 }
 
+# Optional per-tranche cost multipliers ("1;0.93;0.89;..."): with learning-by-doing the k-th plant of a programme costs
+# less than the first. Missing or blank -> 1. Values past the end of the list repeat the last one.
+pm_tranche_cost_mult <- function(r, k) {
+  v <- if ("tranche_cost_mult" %in% names(r)) r$tranche_cost_mult else ""
+  if (is.null(v) || is.na(v) || !nzchar(v)) return(1)
+  m <- as.numeric(strsplit(v, ";", fixed = TRUE)[[1]])
+  m[min(k, length(m))]
+}
+
+pm_has_learning <- function(r) {
+  v <- if ("tranche_cost_mult" %in% names(r)) r$tranche_cost_mult else ""
+  !is.null(v) && !is.na(v) && nzchar(v)
+}
+
 # Commissioning/qualification delay for new capacity: economic (cost-side) plus security (delayed qualification).
 pm_delay <- function(sc) pm_num0(sc$economic$delay_years %||% 0) + pm_num0(sc$security$delay_years %||% 0)
 
@@ -131,6 +145,7 @@ pm_profile <- function(r, t, sc, k = 1) {
   R <- max(1, pm_num0(r$ramp_years)); life <- max(1, pm_num0(r$life_years))
   sup <- pm_num0(r$support_years)
   decay <- if (k > 1) (ifelse(is.na(r$tranche_decay), 1, r$tranche_decay))^(k - 1) else 1
+  cm <- pm_tranche_cost_mult(r, k)                # learning: cost of the k-th plant relative to the first
   op_age <- years - t - L                       # years since operation start
   ramp <- ifelse(op_age < 0, 0, pmin(1, (op_age + 1) / R))
   ramp[op_age >= life] <- 0
@@ -157,6 +172,7 @@ pm_profile <- function(r, t, sc, k = 1) {
   by_cat <- matrix(0, n, 0)
   for (nm in names(up)) by_cat <- cbind(by_cat, stats::setNames(data.frame(ifelse(build, up[[nm]] / nb_full, 0)), nm))
   for (nm in names(ann)) by_cat <- cbind(by_cat, stats::setNames(data.frame(ann[[nm]] * pr), nm))
+  by_cat <- by_cat * cm
   by_cat <- cbind(by_cat, admin = adm)
   by_cat <- as.matrix(by_cat)
   sgn <- if (r$action == "discontinue") -1 else 1
@@ -173,9 +189,9 @@ pm_profile <- function(r, t, sc, k = 1) {
   list(
     capacity = cap, fiscal = fiscal, fiscal_by_cat = by_cat, tariff = tariff * sgn,
     fiscal_pv = sum(fiscal * disc),
-    exposure = exposure * (if (k == 1) 1 else 0) * sgn,
+    exposure = exposure * decay * cm * sgn,            # each tranche is a further plant/programme step with its own financing
     econ_pv = pm_num0(r$econ_benefit_pv) * lm * mult,
-    resource_pv = pm_num0(r$resource_cost_pv) * pm_num0(ec$capex_mult %||% 1) * mult,
+    resource_pv = pm_num0(r$resource_cost_pv) * pm_num0(ec$capex_mult %||% 1) * mult * cm,
     emissions = pm_num0(r$emissions_mt) * decay * sgn,
     jobs = pm_num0(r$jobs) * decay * sgn,
     afford_pv = pm_num0(r$afford_pv) * mult,

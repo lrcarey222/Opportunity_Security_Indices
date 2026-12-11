@@ -1,0 +1,4 @@
+"scenario","constraint","group","required","shortfall","share_unmet","note"
+"G80_2030","resilience[US_GRAPHITE,ADV_CUTOFF,2030]","resilience",348.06,122.266240451049,0.224053949882809,""
+"G80_2035_domestic_only","resilience[US_GRAPHITE,ADV_CUTOFF,2035]","resilience",458.378712,20.9974333531464,0.03071603687239,""
+"G80_2035_existing_authority","resilience[US_GRAPHITE,ADV_CUTOFF,2035]","resilience",458.378712,378.21203797601,0.553266425884956,""

@@ -217,3 +217,22 @@ test_that("identical scenarios give identical outputs", {
   a <- pm_run(d, pm_compose_scenario(cfg, "S08_reallocation"), duals = FALSE); b <- pm_run(d, pm_compose_scenario(cfg, "S08_reallocation"), duals = FALSE)
   expect_identical(a$results$portfolio, b$results$portfolio); expect_identical(a$results$fiscal_by_year, b$results$fiscal_by_year)
 })
+
+test_that("learning: per-plant cost multipliers apply in order and plants are whole", {
+  skip_if_not_installed("Rglpk")
+  # 3-plant programme; each plant gives 10 units for a grant of 100, but with learning plants 2 and 3 cost 60 and 40.
+  iv <- pm_tiny_iv("P", grant = 100, gross_capacity = 10, n_tranches = 3, tranche_decay = 1, lead_time_years = 0)
+  d <- pm_tiny(list(iv), disruptions = data.frame(disruption_id = "CUT", capability_id = "*", source_class = "adversary", note = "", survival = 0))
+  d$interventions$tranche_cost_mult <- "1;0.6;0.4"
+  sc <- pm_sc(budget = 1000, security = list(disruptions = "CUT", resilience_years = 2027, floors = list(default = 0, C1 = 0.25)),
+              objective = list(type = "min_fiscal"))
+  r <- pm_run(d, sc, duals = FALSE)                                # need 25 - 10 = 15 units -> 2 whole plants
+  expect_equal(r$status, "optimal")
+  expect_equal(r$results$totals$fiscal_pv, 100 + 60, tolerance = 1e-6)
+  m <- pm_build_model(d, sc)
+  zt <- m$Z[m$Z$k > 1, "var"]; expect_true(all(m$var$type[zt] == "I"))
+  # without learning the extra plants stay continuous
+  d$interventions$tranche_cost_mult <- ""
+  m2 <- pm_build_model(d, sc); expect_true(all(m2$var$type[m2$Z$var[m2$Z$k > 1]] == "C"))
+  expect_equal(pm_run(d, sc, duals = FALSE)$results$totals$fiscal_pv, 150, tolerance = 1e-6)   # 1.5 plants x 100
+})

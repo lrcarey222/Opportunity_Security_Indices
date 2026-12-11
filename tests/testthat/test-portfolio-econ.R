@@ -42,3 +42,8 @@ test_that("package translation and deterrence flag", {
   expect_false(e$deters_investment[e$package == "counterfactual"])
   expect_gt(e$security_value_needed_per_t[1], 0)
 })
+
+test_that("within-plant opex learning lowers the break-even price", {
+  p <- pme_plant()
+  expect_lt(pm_breakeven_price(utils::modifyList(p, list(opex_learning_annual = 0.03, opex_learning_years = 5))), pm_breakeven_price(p))
+})

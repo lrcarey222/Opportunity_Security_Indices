@@ -8,6 +8,7 @@ A constrained resource-allocation model. It chooses which policy interventions t
 | [DATA_READINESS.md](DATA_READINESS.md) | Repository audit and data readiness for the US pilot |
 | [RESEARCH_BACKLOG.md](RESEARCH_BACKLOG.md) | Prioritised research and data needs |
 | [GRAPHITE_NEIS_DECISIONS.md](GRAPHITE_NEIS_DECISIONS.md) | Judgement calls NEIS must make before graphite can be calibrated |
+| [GRAPHITE_FRONTIER.md](GRAPHITE_FRONTIER.md) | First optimiser run on graphite: minimum federal cost of 25/50/80% trusted-supply floors (provisional) |
 | [GRAPHITE_ECONOMICS.md](GRAPHITE_ECONOMICS.md) | Graphite plant economics under candidate packages: break-even prices, additionality, national value |
 | [GRAPHITE_INPUTS.md](GRAPHITE_INPUTS.md) | Graphite pilot: candidate inputs extracted from repo data, caveats, what is still missing |
 | [`config/portfolio/evidence_register.csv`](../../config/portfolio/evidence_register.csv) | Provenance, quality and status of every material parameter |
@@ -30,6 +31,8 @@ Rscript scripts/55_build_portfolio_model.R synthetic --quick   # scenarios only 
 Rscript scripts/56_build_portfolio_pilot_us.R              # US pilot assembly + gap report
 Rscript scripts/57_build_portfolio_graphite_inputs.R       # graphite candidate inputs (env vars: docs/portfolio/GRAPHITE_INPUTS.md)
 Rscript scripts/58_build_portfolio_graphite_economics.R    # graphite plant economics under candidate packages
+Rscript scripts/59_build_portfolio_graphite_dataset.R [china_parity|protected_premium] [nat_max_plants]  # graphite model dataset
+Rscript scripts/55_build_portfolio_model.R pilot_graphite_china_parity                  # graphite floor scenarios
 Rscript -e "testthat::test_file('tests/testthat/test-portfolio-model.R')"
 ```
 
