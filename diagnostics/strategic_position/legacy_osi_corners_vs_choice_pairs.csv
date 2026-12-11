@@ -1,5 +1,5 @@
 "legacy_corner","maps_to","n_cells","n_agree","agreement","to_secure","to_preserve","to_catch_up","to_partner","to_accelerate","to_watch","to_not_assessed"
-"legacy_grow","preserve",2149,74,0.034,35,74,162,163,155,1201,359
-"legacy_upgrade","catch_up",1082,40,0.037,42,13,40,215,38,440,294
-"legacy_exposed","partner",2035,388,0.191,94,15,82,388,81,1093,282
-"legacy_stable","watch",1065,582,0.546,12,13,23,76,35,582,324
+"legacy_grow","preserve",2149,71,0.033,34,71,165,162,155,1203,359
+"legacy_upgrade","catch_up",1082,40,0.037,43,14,40,214,38,439,294
+"legacy_exposed","partner",2035,386,0.19,94,14,85,386,81,1093,282
+"legacy_stable","watch",1065,582,0.546,12,12,24,76,35,582,324

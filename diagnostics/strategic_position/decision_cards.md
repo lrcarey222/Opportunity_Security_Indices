@@ -11,7 +11,7 @@ The posture is categorical: no score or index is computed for it. Observed polic
 
 **Caveat on observed policy.** Revealed Policy Priority rests on GTA NIPO and IEA PAMS records. A low observed policy priority is low observed NIPO/PAMS intervention, not proof that the government gives the node no priority: GTA does not record standards, technical regulation, most domestic regulation or agreed international measures, and NIPO has no Deployment evidence.
 
-The table holds 14454 nodes: 228 Secure, 1947 Compete, 7062 Deploy, 330 not classified.
+The table holds 14454 nodes: 228 Secure, 1946 Compete, 7063 Deploy, 330 not classified.
 
 ## Secure
 
@@ -62,7 +62,7 @@ _A producing node with a capability case, a credible strategy and a proportionat
 **Recommended posture: COMPETE** (compete_catch_up) | Confidence: High (91% of relevant inputs known) | Primary rationale: Capability | Compete strategy: Catch up | Delivery: Domestic
 
 - **Evidence:** Competitive Position 98th percentile (across countries) | Strategic Need 52nd percentile (across countries) | Observed Policy Priority 89th percentile (within the country) | Evidence specificity: High
-- **Supply:** world share 1.0% | largest potentially coercive supplier China (CHN) with 94% of world supply | trusted supply (home and same-bloc partners) 4.0% of world supply
+- **Supply:** world share 0.9% | largest potentially coercive supplier China (CHN) with 94% of world supply | trusted supply (home and same-bloc partners) 4.0% of world supply
 
 **Decision tests**
 
@@ -70,7 +70,7 @@ _A producing node with a capability case, a credible strategy and a proportionat
 - Exploitable vulnerability (physical path): **Yes** (marginal). CHN holds 94% of world supply and already controls exports of it (2.5 of 3 layers), the country takes 54% of its imports from coercive suppliers, substitution is hard, and trusted supply could not be restored before harm becomes intolerable.
 - Competitive capability: **None**. Little present position (1% of world supply) and no base for a learning or leap case.
 - Credible strategy: **No**. No credible path: no present position, no established adjacent stage, and no catch-up or leap case.
-- Proportionality: **Pass**. Premium not measured; trusted partners hold only 3% of world supply.
+- Proportionality: **Pass**. Premium not measured; trusted partners hold only 4% of world supply.
 
 **Alignment**
 
@@ -245,7 +245,7 @@ _A Deploy node where observed intervention sits among the country's most targete
 
 **Recommended posture: DEPLOY** (deploy_diversify) | Confidence: High (91% of relevant inputs known) | Primary rationale: Openness | Delivery: Allied
 
-- **Evidence:** Competitive Position 97th percentile (across countries) | Strategic Need 73rd percentile (across countries) | Observed Policy Priority 92nd percentile (within the country) | Evidence specificity: High
+- **Evidence:** Competitive Position 97th percentile (across countries) | Strategic Need 71st percentile (across countries) | Observed Policy Priority 92nd percentile (within the country) | Evidence specificity: High
 - **Supply:** world share 0.1% | largest potentially coercive supplier Russia (RUS) with 12% of world supply | trusted supply (home and same-bloc partners) 87% of world supply
 
 **Decision tests**

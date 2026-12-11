@@ -451,7 +451,7 @@ function postureChecks(input: BundleQcInput, R: Rows): void {
       on.push(`${k} ${t.test} = ${t.threshold} -> ${t.result} (choice ${shippedChoice(c)})`);
     }
   }
-  R.add('BQ-POST-EDGE-01', 'posture.knife_edge', on.length ? 'warn' : 'pass', on.length, `${on.length} trace steps sit exactly on their threshold at the shipped 3-decimal precision (the inclusive >= rule decides them): ${Object.entries(onCount).map(([k, v]) => `${k} ${v}`).join(', ')}`, [...on.filter((x) => !x.includes('large_yard_case')), ...on.filter((x) => x.includes('large_yard_case'))]);
+  R.add('BQ-POST-EDGE-01', 'posture.knife_edge', on.length ? 'warn' : 'pass', on.length, `${on.length} trace steps sit exactly on their threshold at the shipped 3-decimal precision (the rule's side of the bar decides them: >= for need, prize and deployment; the position bar is strict where meta.thresholds.cp_strict): ${Object.entries(onCount).map(([k, v]) => `${k} ${v}`).join(', ')}`, [...on.filter((x) => !x.includes('large_yard_case')), ...on.filter((x) => x.includes('large_yard_case'))]);
   // whole nodes sharing one prize within the band of the bar
   const byNode = new Map<string, number[]>();
   for (const c of cells) if (c.stage !== DEPLOYMENT_STAGE && c.prize !== null && c.posture !== 'N') (byNode.get(`${c.tech}|${c.stage}`) ?? byNode.set(`${c.tech}|${c.stage}`, []).get(`${c.tech}|${c.stage}`)!).push(c.prize);

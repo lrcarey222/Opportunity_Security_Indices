@@ -1,9 +1,9 @@
 {
   "schema": "aib-review-qc-summary",
   "schema_version": 1,
-  "data_release": "rel-966a771163d2",
-  "built_at": "2026-12-10T00:00:00Z",
-  "app_commit": "e57d75fb",
+  "data_release": "rel-52b840f35853",
+  "built_at": "2026-12-11T00:00:00Z",
+  "app_commit": "c0b44e28",
   "layer": "bundle",
   "status": {
     "pass": 31,
@@ -18,7 +18,7 @@
       "area": "provenance",
       "status": "pass",
       "n": 0,
-      "detail": "posture manifest and core stamped 2026-12-02T22:26:53Z @ 0c79f765",
+      "detail": "posture manifest and core stamped 2026-12-11T06:23:28Z @ c0b44e28",
       "examples": []
     },
     {
@@ -36,11 +36,11 @@
       "area": "provenance",
       "status": "warn",
       "n": 3,
-      "detail": "AIB bundle created 2026-11-26T00:36:29Z; 3 of 4 AIB files carry no git commit (manifest, compacts and scenario documents)",
+      "detail": "AIB bundle created 2026-12-11T15:10:53Z; 3 of 4 AIB files carry no git commit (manifest, compacts and scenario documents)",
       "examples": [
-        "aib/compacts.5f89d49d.json",
-        "aib/scenario-managed.b4fd312e.json",
-        "aib/scenario-baseline.c47c8bcc.json"
+        "aib/compacts.c6f7b059.json",
+        "aib/scenario-managed.a4aadaf3.json",
+        "aib/scenario-baseline.26100974.json"
       ]
     },
     {
@@ -75,8 +75,8 @@
       "layer": "bundle",
       "area": "provenance",
       "status": "info",
-      "n": 3,
-      "detail": "the bundles come from 3 commits (0c79f765, 4bb2adc, a54a9d3) and 4 export dates (2026-10-30, 2026-10-31, 2026-11-26, 2026-12-02); only the data release ID ties them together",
+      "n": 4,
+      "detail": "the bundles come from 4 commits (c0b44e28, 4bb2adc, 0c79f765, a54a9d3) and 4 export dates (2026-10-30, 2026-10-31, 2026-12-02, 2026-12-11); only the data release ID ties them together",
       "examples": []
     },
     {
@@ -85,7 +85,7 @@
       "area": "provenance",
       "status": "pass",
       "n": 0,
-      "detail": "data release rel-966a771163d2: every bundle stamp present",
+      "detail": "data release rel-52b840f35853: every bundle stamp present",
       "examples": []
     },
     {
@@ -166,7 +166,7 @@
       "area": "posture.completeness",
       "status": "pass",
       "n": 14124,
-      "detail": "manifest counts.choices equal the core: watch 6548, accelerate 514, not_assessed 4887, partner 1467, secure 228, preserve 116, catch_up 364",
+      "detail": "manifest counts.choices equal the core: watch 6549, accelerate 514, not_assessed 4887, partner 1462, secure 228, preserve 112, catch_up 372",
       "examples": []
     },
     {
@@ -229,7 +229,7 @@
       "area": "posture.reproduction",
       "status": "warn",
       "n": 2,
-      "detail": "2 of 14124 shipped choices are not reproduced by the rule port (rate 99.99%); categories ok 14122, rounding_on_threshold 2; by path triage 5194/5196, deployment 1683/1683, large_yard 2130/2130, not_assessed 4887/4887, secure_override 228/228. Secure (the engine override, 6 tests not shipped) and the large-yard case itself (its signals) are read from the trace, not recomputed; cp_high reads the trace's position word because the capability lower bound (t3_capability_lo) is not shipped. The test therefore verifies the rule's logic and the need / prize / deployment-need comparisons, not those three inputs.",
+      "detail": "2 of 14124 shipped choices are not reproduced by the rule port (rate 99.99%); categories ok 14122, rounding_on_threshold 2; by path triage 5188/5190, deployment 1683/1683, large_yard 2136/2136, not_assessed 4887/4887, secure_override 228/228. Secure (the engine override, 6 tests not shipped) and the large-yard case itself (its signals) are read from the trace, not recomputed; cp_high reads the trace's position word because the capability lower bound (t3_capability_lo) is not shipped. The test therefore verifies the rule's logic and the need / prize / deployment-need comparisons, not those three inputs.",
       "examples": [
         "JPN|Coal|Components: recomputed catch_up from the shipped values; strategic_industrial_value 0.6 (3 dp) reads high against 0.6 but the trace says low: the unrounded value sits on the other side of the threshold",
         "JPN|Coal|Assembly: recomputed catch_up from the shipped values; strategic_industrial_value 0.6 (3 dp) reads high against 0.6 but the trace says low: the unrounded value sits on the other side of the threshold"
@@ -240,8 +240,8 @@
       "layer": "bundle",
       "area": "posture.trace",
       "status": "pass",
-      "n": 12717,
-      "detail": "the borderline tags of need, prize and deployment need (which lower the published confidence) reproduce from the shipped values on all 12717 checkable tags (values within rounding of the band edge skipped)",
+      "n": 12705,
+      "detail": "the borderline tags of need, prize and deployment need (which lower the published confidence) reproduce from the shipped values on all 12705 checkable tags (values within rounding of the band edge skipped)",
       "examples": []
     },
     {
@@ -276,17 +276,17 @@
       "layer": "bundle",
       "area": "posture.knife_edge",
       "status": "warn",
-      "n": 715,
-      "detail": "715 trace steps sit exactly on their threshold at the shipped 3-decimal precision (the inclusive >= rule decides them): need 0, prize 2, cp 15, deployment 0, large_yard 698",
+      "n": 708,
+      "detail": "708 trace steps sit exactly on their threshold at the shipped 3-decimal precision (the rule's side of the bar decides them: >= for need, prize and deployment; the position bar is strict where meta.thresholds.cp_strict): need 0, prize 2, cp 8, deployment 0, large_yard 698",
       "examples": [
-        "ARE|Oil|Extraction cp_contender_pct = 0.75 -> high (choice preserve)",
-        "BHR|Gas|Components cp_contender_pct = 0.75 -> not_a_contender (choice watch)",
-        "CHN|Electric Grid|Refining cp_contender_pct = 0.75 -> high (choice watch)",
-        "CHN|Nuclear|Refining cp_contender_pct = 0.75 -> high (choice preserve)",
-        "FRA|Solar|Assembly cp_contender_pct = 0.75 -> high (choice preserve)",
-        "IDN|Coal|Refining cp_contender_pct = 0.75 -> high (choice watch)",
-        "IND|Electric Vehicles|Assembly cp_contender_pct = 0.75 -> high (choice preserve)",
-        "IND|Oil|Assembly cp_contender_pct = 0.75 -> high (choice preserve)"
+        "BHR|Gas|Components cp_contender_pct = 0.75 -> not_top_quarter (choice watch)",
+        "CHN|Nuclear|Refining cp_contender_pct = 0.75 -> not_top_quarter (choice catch_up)",
+        "FRA|Solar|Assembly cp_contender_pct = 0.75 -> not_top_quarter (choice catch_up)",
+        "IND|Electric Vehicles|Assembly cp_contender_pct = 0.75 -> not_top_quarter (choice catch_up)",
+        "IND|Oil|Assembly cp_contender_pct = 0.75 -> not_top_quarter (choice catch_up)",
+        "JPN|Coal|Components strategic_industrial_value = 0.6 -> low (choice partner)",
+        "JPN|Coal|Assembly strategic_industrial_value = 0.6 -> low (choice watch)",
+        "JPN|Nuclear|Components cp_contender_pct = 0.75 -> not_top_quarter (choice catch_up)"
       ]
     },
     {
@@ -328,7 +328,7 @@
       "area": "aib.codes",
       "status": "pass",
       "n": 77,
-      "detail": "node classes, variants and growth classes are AIB classes: BUILD 50, LOW INTERVENTION 22, INSUFFICIENT DATA 3, MANAGE SPECIALIZATION 1, COORDINATE 1",
+      "detail": "node classes, variants and growth classes are AIB classes: BUILD 51, LOW INTERVENTION 21, INSUFFICIENT DATA 3, MANAGE SPECIALIZATION 1, COORDINATE 1",
       "examples": []
     },
     {
@@ -402,7 +402,7 @@
         "AIB-C05: anchorCompact 0.9974 vs trade 0.6879",
         "AIB-C06: anchorCompact 0.9887 vs trade 0.3303",
         "AIB-C07: anchorCompact 1 vs trade 0.7494",
-        "AIB-C08: anchorCompact 1 vs trade 0.6941"
+        "AIB-C08: anchorCompact 1 vs trade 0.7104"
       ]
     },
     {
@@ -437,21 +437,21 @@
       "area": "robustness",
       "status": "info",
       "n": 14124,
-      "detail": "posture cells under the bundle-layer specs: stable 7626, sensitive 434, fragile 949, not testable 5115; fence change 1236. Not runnable on the bundle (pipeline layer): market-only gate 0.33 / Unknown counted 0.5 (needs node attributes); need floor 0.05 (needs supply_chain_need_score and the uncapped percentile); deployment needing >= 2 families (the rule for a one-family cell is not defined in the bundle); need-floor-cap-aware need 0.60 (the bundle does not mark capped need); prize family weights (needs the family scores of every cell).",
+      "detail": "posture cells under the bundle-layer specs: stable 7628, sensitive 437, fragile 944, not testable 5115; fence change 1234. Not runnable on the bundle (pipeline layer): market-only gate 0.33 / Unknown counted 0.5 (needs node attributes); need floor 0.05 (needs supply_chain_need_score and the uncapped percentile); deployment needing >= 2 families (the rule for a one-family cell is not defined in the bundle); need-floor-cap-aware need 0.60 (the bundle does not mark capped need); prize family weights (needs the family scores of every cell).",
       "examples": [
-        "need_plus: 216 cells flip (+14 possible)",
-        "need_minus: 204 cells flip (+3 possible)",
-        "large_min4: 204 cells flip (+66 possible)",
+        "need_plus: 211 cells flip (+14 possible)",
+        "need_minus: 206 cells flip (+4 possible)",
+        "large_min4: 205 cells flip (+66 possible)",
         "prize_plus: 174 cells flip",
-        "large_min6: 160 cells flip",
+        "large_min6: 159 cells flip",
         "deployment_minus: 153 cells flip (+4 possible)",
         "deployment_fallback: 140 cells flip (+2 possible)",
         "deployment_plus: 102 cells flip (+2 possible)",
-        "prize_minus: 46 cells flip (+1 possible)",
-        "cp_plus: 27 cells flip",
-        "cp_minus: 18 cells flip (+3 possible)",
-        "cp_strict: 8 cells flip",
-        "position_first_off: 5 cells flip"
+        "prize_minus: 45 cells flip (+1 possible)",
+        "cp_minus: 24 cells flip (+2 possible)",
+        "cp_plus: 19 cells flip",
+        "cp_strict: 6 cells flip",
+        "position_first_off: 3 cells flip"
       ],
       "layer": "bundle"
     },
@@ -460,16 +460,17 @@
       "area": "robustness",
       "status": "info",
       "n": 77,
-      "detail": "AIB nodes (Decoupling) under the shipped class variants and growth bounds: stable 34, sensitive 14, fragile 26, not testable 3; fence change 39",
+      "detail": "AIB nodes (Decoupling) under the shipped class variants and growth bounds: stable 37, sensitive 15, fragile 22, not testable 3; fence change 36",
       "examples": [
-        "china_50: 25 nodes change class",
+        "china_50: 21 nodes change class",
         "largest_subsector: 18 nodes change class",
         "largest_stage: 16 nodes change class",
         "largest_technology: 12 nodes change class",
-        "release: 9 nodes change class",
+        "release: 10 nodes change class",
         "conservative: 3 nodes change class",
         "growth_1.25x: 1 nodes change class",
-        "growth_unlimited: 1 nodes change class"
+        "growth_unlimited: 1 nodes change class",
+        "trade_only: 1 nodes change class"
       ],
       "layer": "bundle"
     },
@@ -504,16 +505,16 @@
     },
     "by_path": {
       "triage": {
-        "cells": 5196,
-        "reproduced": 5194
+        "cells": 5190,
+        "reproduced": 5188
       },
       "deployment": {
         "cells": 1683,
         "reproduced": 1683
       },
       "large_yard": {
-        "cells": 2130,
-        "reproduced": 2130
+        "cells": 2136,
+        "reproduced": 2136
       },
       "not_assessed": {
         "cells": 4887,
@@ -556,43 +557,43 @@
     "posture": {
       "records": 14124,
       "by_class": {
-        "stable": 7626,
-        "sensitive": 434,
-        "fragile": 949,
+        "stable": 7628,
+        "sensitive": 437,
+        "fragile": 944,
         "not_testable": 5115
       },
-      "fence_change": 1236,
+      "fence_change": 1234,
       "by_driver": {
-        "supply_chain_need": 437,
+        "supply_chain_need": 435,
         "large_yard_min_signals": 430,
         "deployment_need": 261,
-        "strategic_industrial_value": 221,
-        "cp_contender_pct": 48,
-        "cp_inclusive_rule": 8,
-        "position_first": 5,
-        "deployment_threshold_fallback": 142
+        "strategic_industrial_value": 220,
+        "deployment_threshold_fallback": 142,
+        "cp_contender_pct": 45,
+        "position_first": 3,
+        "cp_inclusive_rule": 6
       },
       "by_spec": {
-        "need_minus": 204,
-        "need_plus": 216,
-        "large_min4": 204,
-        "large_min6": 160,
+        "need_minus": 206,
+        "need_plus": 211,
+        "large_min4": 205,
+        "large_min6": 159,
         "deployment_minus": 153,
         "prize_plus": 174,
-        "cp_plus": 27,
-        "cp_strict": 8,
-        "position_first_off": 5,
         "deployment_plus": 102,
         "deployment_fallback": 140,
-        "prize_minus": 46,
-        "cp_minus": 18
+        "prize_minus": 45,
+        "cp_plus": 19,
+        "position_first_off": 3,
+        "cp_minus": 24,
+        "cp_strict": 6
       },
       "indeterminate_by_spec": {
         "need_plus": 14,
         "large_min4": 66,
         "deployment_minus": 4,
-        "cp_minus": 3,
-        "need_minus": 3,
+        "cp_minus": 2,
+        "need_minus": 4,
         "deployment_fallback": 2,
         "prize_minus": 1,
         "deployment_plus": 2
@@ -605,30 +606,32 @@
     "aib": {
       "records": 77,
       "by_class": {
-        "stable": 34,
-        "sensitive": 14,
-        "fragile": 26,
+        "stable": 37,
+        "sensitive": 15,
+        "fragile": 22,
         "not_testable": 3
       },
-      "fence_change": 39,
+      "fence_change": 36,
       "by_driver": {
-        "china_50": 25,
-        "release": 9,
+        "china_50": 21,
+        "release": 10,
         "largest_subsector": 18,
         "largest_stage": 16,
         "largest_technology": 12,
         "conservative": 3,
-        "existing_relationship_growth": 2
+        "existing_relationship_growth": 2,
+        "trade_only": 1
       },
       "by_spec": {
-        "china_50": 25,
-        "release": 9,
+        "china_50": 21,
+        "release": 10,
         "largest_subsector": 18,
         "largest_stage": 16,
         "largest_technology": 12,
         "conservative": 3,
         "growth_1.25x": 1,
-        "growth_unlimited": 1
+        "growth_unlimited": 1,
+        "trade_only": 1
       },
       "indeterminate_by_spec": {},
       "not_testable_by_reason": {
@@ -675,7 +678,7 @@
       {
         "spec_id": "cp_strict",
         "kind": "local",
-        "label": "Competitive Position strictly above 0.75 (not at or above)",
+        "label": "Competitive Position at or above 0.75 (not strictly above)",
         "driver": "cp_inclusive_rule"
       },
       {
@@ -816,8 +819,8 @@
         "status": "pass",
         "observed": {
           "choice": "partner",
-          "need": 0.993,
-          "cp": 0
+          "need": 0.988,
+          "cp": 0.05
         },
         "failures": []
       },
@@ -839,8 +842,8 @@
         "observed": {
           "choice": "watch",
           "fence": "low",
-          "need": 0.85,
-          "home_share": 0
+          "need": 0.596,
+          "home_share": 0.145
         },
         "failures": []
       },
@@ -850,7 +853,7 @@
         "observed": {
           "choice": "secure",
           "fence": "high",
-          "need": 0.963,
+          "need": 0.929,
           "cp": 0
         },
         "failures": []
@@ -891,7 +894,7 @@
         "id": "GC_015",
         "status": "pass",
         "observed": {
-          "choice": "preserve",
+          "choice": "catch_up",
           "fence": "medium",
           "cp": 0.75,
           "need": 0.622,
@@ -936,7 +939,7 @@
         "observed": {
           "choice": "secure",
           "fence": "high",
-          "need": 0.434,
+          "need": 0.498,
           "prize": 0.674,
           "cp": 0.312
         },
@@ -994,12 +997,12 @@
         "id": "GC_024",
         "status": "pass",
         "observed": {
-          "choice": "watch",
-          "fence": "low",
-          "need": 0.115,
+          "choice": "preserve",
+          "fence": "medium",
+          "need": 0.738,
           "prize": 0.59,
-          "cp": 0.864,
-          "home_share": 0.16
+          "cp": 0.925,
+          "home_share": 0.0842
         },
         "failures": []
       },
@@ -1009,9 +1012,9 @@
         "observed": {
           "choice": "preserve",
           "fence": "medium",
-          "need": 0.738,
+          "need": 0.743,
           "prize": 0.59,
-          "cp": 0.929
+          "cp": 0.925
         },
         "failures": []
       },
@@ -1019,7 +1022,7 @@
         "id": "GC_026",
         "status": "pass",
         "observed": {
-          "choice": "partner",
+          "choice": "preserve",
           "fence": "medium",
           "cp": 0.948,
           "need": 0.851,
@@ -1031,8 +1034,8 @@
         "id": "GC_027",
         "status": "pass",
         "observed": {
-          "choice": "preserve",
-          "fence": "medium",
+          "choice": "watch",
+          "fence": "low",
           "cp": 0.75,
           "prize": 0.576,
           "need": 0.894
@@ -1075,7 +1078,7 @@
         "id": "GC_031",
         "status": "pass",
         "observed": {
-          "choice": "LOW INTERVENTION",
+          "choice": "BUILD",
           "exposure": 0.1118
         },
         "failures": []

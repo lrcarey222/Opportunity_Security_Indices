@@ -396,7 +396,8 @@ cards:
       text: >-
         212 cells are Secure: systemic resilience 179, coercive chokepoint 29, operational control 4 (the methods
         document still says 206: 175, 27, 4). 69 of the 101 Secure Extraction cells have no measured world share.
-        Belgium crude oil is Secure (systemic resilience) with the Netherlands as supplier of 98.4% of imports.
+        Belgium crude oil is Secure (systemic resilience) on its import dependence, although its crude arrives through
+        Rotterdam: the route does not read who ships it.
         Japan EV refining (chokepoint) and Korea nuclear fuel (operational control) show the other two routes.
       explorer_path: "/countries/BEL?node=Oil|Extraction"
     alternatives:
@@ -414,25 +415,28 @@ cards:
     method_tags: [supply_chain_security, geopolitics_alliances]
 
   - card_id: MC_014
-    title: Trade hubs are handled only for Hong Kong and Macao (and four excluded economies)
+    title: Trade hubs are re-attributed only for raw materials (and Hong Kong, Macao and four excluded economies)
     area: data
     current_choice: >-
       The posture layer leaves out Hong Kong, Macao, the Marshall Islands, Liberia and Panama (entrepots and ship
-      registries). The AIB stress test attributes only Hong Kong and Macao re-exports to China. Every other hub
-      (Singapore, the Netherlands, Belgium, the UAE) is scored as an ordinary producer and importer.
+      registries). Since 2026-12-11, at the mining and extraction step, a country's largest supplier (25% or more of
+      its imports) that produces none of the material is treated as a transit hub, and its share is re-attributed to
+      the hub's own import origins. The AIB stress test attributes only Hong Kong and Macao re-exports to China. At
+      the later steps every other hub (Singapore, the Netherlands, Belgium, the UAE) is still scored as an ordinary
+      producer and importer.
     why: >-
       Re-exports through Hong Kong and Macao are the dominant distortion in China's trade (config/aib.yml
-      reexport_hubs); ship registries "trade" vessels through their flags. No origin-adjusted trade is used.
+      reexport_hubs); ship registries "trade" vessels through their flags. For raw materials, world production lists
+      show who actually produces; for manufactured goods there is no such list, so no origin-adjusted trade is used.
     example:
       text: >-
-        Belgium crude oil lists the Netherlands as supplier of 98.4% of imports (Rotterdam routing). Singapore grid
-        components show an export RCA of 4.18 and a position of 0.741, 0.009 under the bar; Singapore battery
-        refining is Catch Up on its export share alone. In the AIB, Singapore is a core "Specialized technology
-        supplier" of the semiconductors compact and one of its build hosts under Decoupling.
+        Singapore grid components show an export RCA of 4.18 and a position of 0.741, 0.009 under the bar; Singapore
+        battery refining is Catch Up on its export share alone. In the AIB, Singapore is a core "Specialized
+        technology supplier" of the semiconductors compact and one of its build hosts under Decoupling.
       explorer_path: "/countries/SGP?node=Batteries|Refining"
     alternatives:
-      - "Add Singapore, the Netherlands, Belgium and the UAE as hubs."
-      - "Use origin-adjusted (re-export corrected) trade."
+      - "Add Singapore, the Netherlands, Belgium and the UAE as hubs at every step."
+      - "Use origin-adjusted (re-export corrected) trade at every step."
       - "Show excluded economies as 'not assessed (entrepot)' instead of dropping them."
     affected_outputs: ["Need, position and pathway of hub economies", "AIB roles, core countries and hosts"]
     code_refs:

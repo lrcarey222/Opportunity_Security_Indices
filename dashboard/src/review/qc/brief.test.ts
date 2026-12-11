@@ -179,7 +179,11 @@ describe.skipIf(!HAVE_REAL)('briefs of the shipped campaign', () => {
     expect(b.evidence.find((f) => f.id === 'climate_context')!.interpretation).toMatch(/never used/);
   });
   it('the entrepot and the zero same-group share are flagged', () => {
-    expect(brief('posture_cell', { iso3: 'BEL', tech: 'Oil', stage: 'Extraction' }).warnings.map((w) => w.id)).toContain('transit_hub');
+    // 2026-12-11: Belgium's Rotterdam crude is re-attributed to the Netherlands' own origins (transit hubs at Extraction),
+    // so its largest supplier is no longer the hub and the brief no longer warns of transit trade
+    const bel = brief('posture_cell', { iso3: 'BEL', tech: 'Oil', stage: 'Extraction' });
+    expect(bel.warnings.map((w) => w.id)).not.toContain('transit_hub');
+    expect(bel.evidence.find((f) => f.id === 'largest_supplier')!.display).not.toMatch(/Netherlands/);
     const aus = brief('posture_cell', { iso3: 'AUS', tech: 'Batteries', stage: 'Extraction' });
     expect(aus.evidence.find((f) => f.id === 'same_group_world_share')!.warnings!.map((w) => w.id)).toContain('zero_same_group');
     expect(aus.warnings.map((w) => w.id)).toContain('trade_production_divergence');

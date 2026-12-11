@@ -35,7 +35,7 @@
 "United Kingdom","Solar","Deployment",0.610084182794202,"deploy","deploy","over_prioritized","low_priority"
 "United Kingdom","Electric Grid","Extraction",0.599361567468433,"deploy","deploy_floor","aligned","low_priority"
 "Australia","Batteries","Deployment",0.60015716759991,"deploy","deploy_accelerate","aligned","aligned_strength"
-"Australia","Batteries","Extraction",0.573179998930655,"deploy","deploy_diversify","mixed","aligned_strength"
+"Australia","Batteries","Extraction",0.573179998930655,"compete","compete_preserve","mixed","aligned_strength"
 "Australia","Solar","Deployment",0.572531014500695,"deploy","deploy_accelerate","deployment_gap","latent_advantage"
 "Australia","Batteries","Assembly",0.572321996210293,"compete","compete_partner","misaligned","aligned_strength"
 "Australia","Batteries","Refining",0.571362010321068,"compete","compete_catch_up","aligned","aligned_strength"

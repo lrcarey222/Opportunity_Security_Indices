@@ -1,10 +1,10 @@
 "Country","n_cells","secure","catch_up","preserve","partner","deploy_watch","deploy_other","borderline","consistency_flags","partner_gaps"
-"Australia",66,1,0,3,19,18,25,10,14,0
+"Australia",66,1,0,2,19,19,25,10,14,0
 "Canada",66,2,5,4,6,26,23,10,9,0
 "China",66,3,9,21,1,5,27,4,9,0
 "France",66,4,4,12,6,16,24,6,7,0
-"Germany",66,4,2,12,9,16,23,11,9,0
-"India",66,1,8,10,12,6,29,7,18,0
+"Germany",66,4,2,11,9,17,23,11,9,0
+"India",66,1,8,10,12,6,29,8,18,0
 "Japan",66,5,0,1,11,26,23,5,9,0
 "South Korea",66,6,1,2,11,23,23,5,10,0
 "United Kingdom",66,4,0,1,11,19,31,10,6,0
