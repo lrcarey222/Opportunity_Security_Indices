@@ -18,7 +18,7 @@ brief:
   # the verbatim provenance line under the title (screen, PDF, Word). 2026-11-03 (17D): a quiet provenance line
   # replaces the AI disclosure in the title area; the dashboard checks it against BRIEF_LABEL_PREFIX
   # (dashboard/src/country/contract.ts). The disclosure is kept, at the end of the brief.
-  label: "Generated from Allied Industrial Base Explorer data; evidence, sources and caveats in the appendix. Data as of {as_of_label}."
+  label: "Generated from Allied Industrial Base Explorer data; evidence, sources and caveats in the appendix. Data as of {as_of_label}; posture run {posture_commit}."
   disclosure: "AI-generated from the data and checked against it by an independent verifier."
   footer: "Allied Industrial Base Explorer, Country strategy brief: {country}"
   eyebrow: "Country strategy brief"

@@ -1,0 +1,51 @@
+posture bundle 0c79f765 (2026-12-02T22:26:53Z), dashboard/public/data
+BASIS
+  brief AUS: entry 0c79f765, document 0c79f765
+  brief CAN: entry 0c79f765, document 0c79f765
+  brief FRA: entry 0c79f765, document 0c79f765
+  brief DEU: entry 0c79f765, document 0c79f765
+  brief IND: entry 0c79f765, document 0c79f765
+  brief JPN: entry 0c79f765, document 0c79f765
+  brief KOR: entry 0c79f765, document 0c79f765
+  brief GBR: entry 0c79f765, document 0c79f765
+  brief USA: entry 0c79f765, document 0c79f765
+  pair USA_JPN: entry 0c79f765, document 0c79f765
+  pair JPN_KOR: entry 0c79f765, document 0c79f765
+  pair USA_DEU: entry 0c79f765, document 0c79f765
+  pair USA_KOR: entry 0c79f765, document 0c79f765
+  pair USA_AUS: entry 0c79f765, document 0c79f765
+  pair KOR_CAN: entry 0c79f765, document 0c79f765
+  pair KOR_AUS: entry 0c79f765, document 0c79f765
+  pair USA_IND: entry 0c79f765, document 0c79f765
+  pair USA_CAN: entry 0c79f765, document 0c79f765
+  pair USA_EUU: entry 0c79f765, document 0c79f765
+  compact SC-SOLAR: entry 0c79f765, document 0c79f765
+  compact SC-BATTERIES: entry 0c79f765, document 0c79f765
+  compact SC-CRITMIN: entry 0c79f765, document 0c79f765
+  group QUAD: entry 0c79f765, document 0c79f765
+FIGURE 1 COUNTS (Secure/Preserve/Catch Up/Partner/Accelerate/Watch/n.a.)
+  AUS memo-AUS.f8692413.md memo 1/1/3/13/5/25/18 bundle 1/1/3/13/5/25/18
+  CAN memo-CAN.53ce1d07.md memo 2/5/12/5/1/23/18 bundle 2/5/12/5/1/23/18
+  FRA memo-FRA.c6c6d9a5.md memo 4/7/7/3/2/25/18 bundle 4/7/7/3/2/25/18
+  DEU memo-DEU.f36b1bc6.md memo 4/7/10/3/4/20/18 bundle 4/7/10/3/4/20/18
+  IND memo-IND.f90c536e.md memo 1/11/6/5/9/16/18 bundle 1/11/6/5/9/16/18
+  JPN memo-JPN.75727397.md memo 5/5/8/4/5/21/18 bundle 5/5/8/4/5/21/18
+  KOR memo-KOR.092f7e36.md memo 6/9/8/4/6/15/18 bundle 6/9/8/4/6/15/18
+  GBR memo-GBR.be0c799c.md memo 4/0/13/5/3/23/18 bundle 4/0/13/5/3/23/18
+  USA memo-USA.79326d3f.md memo 2/14/2/4/2/24/18 bundle 2/14/2/4/2/24/18
+QUAD FAMILY COUNTS
+  USA Secure memo 2 bundle 2
+  USA Compete memo 16 bundle 16
+  USA Partner memo 4 bundle 4
+  JPN Secure memo 5 bundle 5
+  JPN Compete memo 13 bundle 13
+  JPN Partner memo 4 bundle 4
+  IND Secure memo 1 bundle 1
+  IND Compete memo 17 bundle 17
+  IND Partner memo 5 bundle 5
+  AUS Secure memo 1 bundle 1
+  AUS Compete memo 4 bundle 4
+  AUS Partner memo 13 bundle 13
+stated decisions checked 321; pair need codes checked 912
+stale legacy briefs not checked (hidden in the Explorer): 23 (AUT BEL BGR HRV CZE DNK FIN GRC HUN IRL ISR ITA LUX NLD NZL NOR POL PRT ROU SVK ESP SWE UKR)
+problems 0
