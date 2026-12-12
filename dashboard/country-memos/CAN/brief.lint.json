@@ -1,22 +1,22 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "CAN",
-  "src_sha256": "02593b2a9448a9e09fc5ffdfa549466f93d06362e22da8d7e66f6a791eb2e472",
-  "facts_sha256": "66c79f81357a53675528dd14f99ce61bcbfb2a3107768934453ec1f848255c8e",
-  "claims_sha256": "332843fe782e8d40af0e85ca5f88ddeb816b18bfc540eb02d0e1220892d62b89",
-  "words": 2661,
-  "words_tables": 1605,
+  "src_sha256": "1304b3b903a76f58af4e6a7e456f750c451021fc2a86a671acf549c9d2938c19",
+  "facts_sha256": "dbf2df8ff8b9bbeaaeb50119aa1342167c39e0963c354382a4628cc2009eb680",
+  "claims_sha256": "168028785510848f918b8ce3c9dec18d22fa697ec737f9d820dfaaff8a726dfd",
+  "words": 2739,
+  "words_tables": 1682,
   "words_sections": {
-    "1": 430,
-    "2": 804,
-    "3": 297,
-    "4": 459,
+    "1": 453,
+    "2": 816,
+    "3": 301,
+    "4": 477,
     "5": 134,
     "6": 144,
-    "7": 393
+    "7": 414
   },
-  "n_claims": 1120,
-  "n_sentences": 1198,
+  "n_claims": 1139,
+  "n_sentences": 1218,
   "n_errors": 0,
   "n_warnings": 1,
   "items": [
@@ -24,7 +24,7 @@
       "id": "l1",
       "severity": "warning",
       "check": "words",
-      "detail": "main text 2661 words (aim 1800-2600)",
+      "detail": "main text 2739 words (aim 1800-2600)",
       "section": null,
       "sentence_id": null
     }

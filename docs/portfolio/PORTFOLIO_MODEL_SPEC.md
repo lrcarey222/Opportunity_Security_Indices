@@ -1,7 +1,7 @@
 # US industrial strategy portfolio allocation model: technical specification
 
 Status: prototype v0.1 (2026-12-09). The engine is working and validated on synthetic data. The US pilot is assembled from repo outputs, but no calibrated optimisation has been run, because its core parameters are data gaps.
-Code: `R/portfolio/` (pure functions), `scripts/50_build_portfolio_model.R`, `scripts/51_build_portfolio_pilot_us.R`.
+Code: `R/portfolio/` (pure functions), `scripts/55_build_portfolio_model.R`, `scripts/56_build_portfolio_pilot_us.R`.
 Tests: `tests/testthat/test-portfolio-model.R`.
 
 ## 1. Purpose and scope

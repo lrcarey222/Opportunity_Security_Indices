@@ -1,0 +1,55 @@
+# US anode graphite demand paths for the US_GRAPHITE pilot (scripts/57_build_portfolio_graphite_inputs.R).
+#
+# Definition: graphite needed as FEEDSTOCK by US cell plants = US cell output (GWh) x graphite intensity (t/GWh).
+# This is the demand a domestic resilience floor protects. Graphite embedded in imported cells is a different
+# (consumption) measure, reported alongside for context only.
+#
+# Cell capacity by status is read from GCIM (mfg_ind_capacity, Batteries / Cells, GWh/yr). Everything below that is not
+# a GCIM or IEA number is a JUDGEMENT input and is labelled as such in the outputs.
+
+intensity_t_per_gwh:
+  # Central value from IEA sources: IEA Critical Minerals Dataset 2026 (CC BY 4.0) EV battery-grade graphite demand
+  # 2025 = 1,199 kt, divided by IEA Global EV Outlook 2026 EV battery deployment 2025 = 1.2 TWh -> ~1,000 t/GWh.
+  # The range is a judgement allowing for chemistry mix (LFP vs NMC) and silicon blending; refine with a chemistry split.
+  low: 800
+  central: 1000
+  high: 1100
+  basis: "IEA CM Dataset 2026 (EV graphite 2025, 1,199 kt) / IEA GEVO 2026 (EV battery deployment 2025, 1.2 TWh)"
+
+utilization:
+  # Share of nameplate cell capacity producing. No observed US cell output is available yet (IEA's regional output figures
+  # come from licensed Benchmark data). Anchors from IEA Global EV Outlook 2026 (CC BY 4.0):
+  #   * p.144: "it can take more than 5 years from the start of operations to reach levels close to nominal output"
+  #   * p.96-97: US EV batteries ~10% of 1.2 TWh (~120 GWh); storage one-third of US deployment -> US deployment ~180 GWh.
+  #     US output cannot exceed US deployment plus exports, and the US imports many cells, so 2025 output < ~180 GWh,
+  #     i.e. utilisation of the 228 GWh operating < ~0.79. 2025 cases sit below that bound.
+  # Later years: judgement ramp as plants mature.
+  "2025": {low: 0.4, central: 0.5, high: 0.65}
+  "2030": {low: 0.5, central: 0.65, high: 0.8}
+  "2035": {low: 0.6, central: 0.75, high: 0.85}
+
+chemistry:
+  # The intensity range above comes from the GLOBAL mix (China-heavy, LFP-rich). US cells are mostly nickel-based:
+  # IEA GEVO 2026 p.149 - outside China, "almost 80% of batteries used nickel-containing chemistries, such as NMC";
+  # p.96 - the US LFP share of EV batteries "almost halved in 2025", while >50 GWh of US capacity moved to LFP for storage.
+  # Per-chemistry graphite intensity (t/GWh) is a GAP: Argonne BatPaC/GREET composition tables could not be read
+  # automatically. Fill nmc_t_per_gwh / lfp_t_per_gwh from a sourced table to switch the model to the chemistry mix.
+  us_nickel_share_2025: 0.8
+  nmc_t_per_gwh: null
+  lfp_t_per_gwh: null
+
+pipeline_completion:    # judgement: share of each GCIM status online by the given year
+  "2030":
+    low:     {existing: 1.0, committed_under_construction: 0.5, announced: 0.0}
+    central: {existing: 1.0, committed_under_construction: 0.75, announced: 0.1}
+    high:    {existing: 1.0, committed_under_construction: 1.0, announced: 0.5}
+  "2035":
+    low:     {existing: 1.0, committed_under_construction: 0.6, announced: 0.1}
+    central: {existing: 1.0, committed_under_construction: 0.85, announced: 0.3}
+    high:    {existing: 1.0, committed_under_construction: 1.0, announced: 0.8}
+
+# Context only: consumption-side demand (graphite embedded in batteries deployed in the US).
+consumption_context:
+  us_share_of_global_ev_battery_deployment_2025: 0.10   # IEA GEVO 2026 p.96: US ~10% of EV battery deployment
+  global_ev_battery_deployment_2025_gwh: 1200           # IEA GEVO 2026 p.92: "EV battery deployment reached 1.2 TWh"
+  us_storage_share_of_deployment_2025: 0.333           # IEA GEVO 2026 p.97: "one-third of battery deployment"

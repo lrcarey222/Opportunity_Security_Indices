@@ -505,8 +505,9 @@ country_brief_document <- function(parsed, res, claims, facts, cfg, fill, meta, 
   list(
     schema = COUNTRY_MEMO_SCHEMA, schema_version = COUNTRY_SCHEMA_VERSION, format = COUNTRY_BRIEF_FORMAT, format_version = COUNTRY_BRIEF_FORMAT_VERSION,
     iso3 = facts$iso3, title = country_brief_cap1(country_fill(cfg$brief$title, fill)), subtitle = cfg$brief$subtitle, eyebrow = cfg$brief$eyebrow,
-    label = country_fill(cfg$brief$label, list(as_of_label = fill$as_of_label)), disclosure = cfg$brief$disclosure %||% NULL, as_of = meta$as_of, as_of_label = fill$as_of_label,
+    label = country_fill(cfg$brief$label, list(as_of_label = fill$as_of_label, posture_commit = meta$posture_commit %||% "unknown")), disclosure = cfg$brief$disclosure %||% NULL, as_of = meta$as_of, as_of_label = fill$as_of_label,
     generated_at = meta$generated_at, verified_at = meta$verified_at, writer = meta$writer, verifier = meta$verifier,
+    posture_commit = meta$posture_commit, posture_created = meta$posture_created,
     words = as.integer(wc$main), words_tables = as.integer(wc$tables), facts_sha256 = meta$facts_sha256, src_sha256 = meta$src_sha256,
     claims_sha256 = meta$claims_sha256, summary = list(), sections = sections, appendix = appendix, sources = srcs,
     footer = country_fill(cfg$brief$footer, fill)

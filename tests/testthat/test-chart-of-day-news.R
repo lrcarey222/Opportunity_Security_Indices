@@ -126,3 +126,42 @@ test_that("the story is drawn first, so a low-ranked story matching many charts 
   pooled <- cod_news_weights(rep(1, nrow(cand)), cod_news_scores(cand, cod_news_items(b, nc), nc), nc)
   expect_lt(pooled[1] / sum(pooled), sw[1] / sum(sw) - 0.3)
 })
+
+test_that("countries named in a headline beat a broad tag; names are matched whole and case-sensitively", {
+  nc <- cod_cfg()$news
+  nm <- cod_news_country_names(nc$country_aliases)
+  expect_setequal(cod_news_countries("RENEWFM: 8 solar projects selected for EUR 38.2 million in Finland and Bulgaria", nm), c("FIN", "BGR"))
+  expect_equal(cod_news_countries("Nigeria approves a lithium refinery", nm), "NGA")
+  expect_equal(cod_news_countries("Papua New Guinea signs a nickel deal", nm), "PNG")
+  expect_setequal(cod_news_countries("Talks with the UK and South Korea", nm), c("GBR", "KOR"))
+  expect_length(cod_news_countries("Wild turkey and chad populations", nm), 0)
+  b <- list(edition_date = "2026-12-11", items = list(
+    brief_item(1, "RENEWFM: 8 solar projects selected for EUR 38.2 million in Finland and Bulgaria", "european-union", "solar", "deployment", "funding"),
+    brief_item(2, "China curbs graphite exports", "global", "graphite", "refining", "export_control"),
+    brief_item(3, "Georgia Power adds 2 GW of batteries", "united-states", "batteries", "deployment", "investment")))
+  it <- cod_news_items(b, nc)
+  expect_setequal(it[[1]]$countries, c("FIN", "BGR"))
+  expect_false(it[[1]]$global)
+  expect_true(it[[2]]$china)
+  expect_length(it[[2]]$countries, 0)
+  expect_equal(it[[3]]$states, "GA")
+  expect_equal(it[[3]]$countries, "USA")                    # Georgia the state, not the country
+  cand <- data.frame(template = "gcim_mix", variable = "v", measure = "m", tech = "Solar", stage = "Deployment",
+                     iso3 = c("FIN", "BGR", "IRL"), stringsAsFactors = FALSE)
+  m <- cod_news_match(cand, it[[1]], nc)
+  expect_true(m[1] > 0 && m[2] > 0)
+  expect_equal(m[3], 0)                                     # Ireland is not in a story about Finland and Bulgaria
+})
+
+test_that("an economy-wide series (CO2) never stands in for a story's technology", {
+  nc <- cod_cfg()$news
+  b <- list(edition_date = "2026-12-11", items = list(
+    brief_item(4, "Canada invests in Ontario's electricity grid to enhance reliability and efficiency", "canada", c("grid", "electricity"),
+               character(), "market_signal", "grant")))
+  it <- cod_news_items(b, nc)[[1]]
+  cand <- data.frame(template = c("ei_trend", "ei_power_mix"), variable = c("co2_mtco2", "mix"), measure = "m", tech = "All",
+                     stage = "All", iso3 = "CAN", stringsAsFactors = FALSE)
+  m <- cod_news_match(cand, it, nc)
+  expect_equal(m[1], 0)
+  expect_gt(m[2], 0)
+})

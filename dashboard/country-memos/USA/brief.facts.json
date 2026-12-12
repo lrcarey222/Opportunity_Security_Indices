@@ -16655,8 +16655,8 @@
       "m": "the development perspective of the economy (donor: high income in the AIB demand scope; recipient: not high income)"
     },
     "n_pairs": {
-      "v": 47,
-      "d": "47",
+      "v": 46,
+      "d": "46",
       "src": ["neis_strategy", "neis_aib", "oecd_crs"],
       "m": "development partnerships: donor steps with a strategic reason matched with a developing partner's credible Catch Up in the same step"
     },
@@ -16667,8 +16667,8 @@
       "m": "developing partners in the development partnerships"
     },
     "n_steps": {
-      "v": 11,
-      "d": "11",
+      "v": 12,
+      "d": "12",
       "src": ["neis_strategy", "neis_aib", "oecd_crs"],
       "m": "supply-chain steps with a development partnership"
     },
@@ -16679,46 +16679,46 @@
       "m": "pairs on the commercial route (the partner already hosts the step's new capacity in the AIB, or Preserves it)"
     },
     "n_review": {
-      "v": 24,
-      "d": "24",
+      "v": 27,
+      "d": "27",
       "src": ["neis_strategy", "neis_aib", "oecd_crs"],
       "m": "pairs that are review cases (insufficient evidence)"
     },
     "n_own_pairs": {
-      "v": 7,
-      "d": "7",
+      "v": 12,
+      "d": "12",
       "src": ["neis_strategy", "neis_aib", "oecd_crs"],
       "m": "development partnerships where the donor's own supply chain needs more trusted capacity (tiers 1-4)"
     },
     "n_own_partners": {
-      "v": 6,
-      "d": "6",
+      "v": 10,
+      "d": "10",
       "src": ["neis_strategy", "neis_aib", "oecd_crs"],
       "m": "developing partners in the donor's own-need partnerships"
     },
     "n_own_steps": {
-      "v": 2,
-      "d": "2",
+      "v": 3,
+      "d": "3",
       "src": ["neis_strategy", "neis_aib", "oecd_crs"],
       "m": "supply-chain steps with an own-need partnership"
     },
     "own_steps": {
-      "v": ["rare-earth and wind materials refining", "battery cells and packs"],
-      "d": "rare-earth and wind materials refining and battery cells and packs",
-      "n": 2,
+      "v": ["rare-earth and wind materials refining", "battery materials refining", "battery cells and packs"],
+      "d": "rare-earth and wind materials refining; battery materials refining; and battery cells and packs",
+      "n": 3,
       "src": ["neis_strategy", "neis_aib", "oecd_crs"],
       "m": "the steps of the donor's own-need partnerships, in rank order",
-      "k": ["wind-refining", "batteries-assembly"]
+      "k": ["wind-refining", "batteries-refining", "batteries-assembly"]
     },
     "n_allied_pairs": {
-      "v": 40,
-      "d": "40",
+      "v": 34,
+      "d": "34",
       "src": ["neis_strategy", "neis_aib", "oecd_crs"],
       "m": "development partnerships that rest on the allied gap alone (tier 5: allies need new capacity, the same for every donor in scope)"
     },
     "commercial": {
-      "v": ["Malaysia", "Thailand", "Viet Nam", "Indonesia", "Argentina", "the Democratic Republic of Congo", "India", "Mexico"],
-      "d": "Malaysia, Thailand, Viet Nam, Indonesia, Argentina, the Democratic Republic of Congo, India and Mexico",
+      "v": ["Malaysia", "Thailand", "Indonesia", "Argentina", "the Democratic Republic of Congo", "Viet Nam", "India", "Mexico"],
+      "d": "Malaysia, Thailand, Indonesia, Argentina, the Democratic Republic of Congo, Viet Nam, India and Mexico",
       "n": 8,
       "src": ["neis_strategy", "neis_aib", "oecd_crs"],
       "m": "developing partners already at commercial scale in a step the economy needs (trade, offtake and investment rather than aid)"
@@ -16843,123 +16843,6 @@
       },
       "r2": {
         "key": {
-          "v": "batteries-assembly",
-          "d": "batteries-assembly",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the step"
-        },
-        "capability": {
-          "v": "batteries-assembly",
-          "d": "battery cells and packs",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the supply-chain step of the partnership (battery cells and packs)"
-        },
-        "problem": {
-          "v": ["high need", "new allied capacity needed"],
-          "d": "high need and new allied capacity needed",
-          "n": 2,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the donor's reasons for more allied capacity in battery cells and packs"
-        },
-        "donor_choice": {
-          "v": "preserve",
-          "d": "Preserve",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the donor's choice in battery cells and packs"
-        },
-        "partner": {
-          "v": "MEX",
-          "d": "Mexico",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the developing partner in battery cells and packs"
-        },
-        "income": {
-          "v": "Upper middle income",
-          "d": "upper middle income",
-          "src": ["neis_strategy"],
-          "m": "the income group of Mexico"
-        },
-        "anchors": {
-          "v": ["a share of world supply", "a share of world exports"],
-          "d": "a share of world supply and a share of world exports",
-          "n": 2,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs", "comtrade_matrix", "cim"],
-          "m": "the capability anchors of Mexico's Catch Up in battery cells and packs"
-        },
-        "supports": {
-          "v": ["feasibility", "specialization in the adjacent step", "industrial learning"],
-          "d": "feasibility, specialization in the adjacent step and industrial learning",
-          "n": 3,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the corroborating evidence of Mexico's pathway in battery cells and packs"
-        },
-        "cp": {
-          "v": 0.447,
-          "d": "45",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs", "comtrade_matrix"],
-          "m": "Mexico's Competitive Position in battery cells and packs (0-100)"
-        },
-        "constraints": {
-          "v": ["operating or committed plant below the capacity bar", "input costs outside the cheapest quarter", "a position that rests on trade or output shares, not on plant capacity"],
-          "d": "operating or committed plant below the capacity bar; input costs outside the cheapest quarter; and a position that rests on trade or output shares, not on plant capacity",
-          "n": 3,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "what the data say constrains Mexico's scale in battery cells and packs (pathway inputs the engine observed below its bars)"
-        },
-        "tools": {
-          "v": "lead with development finance, guarantees, offtake, equity and joint ventures; public support for project preparation and investment promotion",
-          "d": "lead with development finance, guarantees, offtake, equity and joint ventures; public support for project preparation and investment promotion",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs", "dev_tools"],
-          "m": "the development tools for Mexico in battery cells and packs (by stage and constraint; income-aware)"
-        },
-        "donor_gain": {
-          "v": ["diversified supply for a high-need step", "new allied capacity where the AIB finds a gap"],
-          "d": "diversified supply for a high-need step and new allied capacity where the AIB finds a gap",
-          "n": 2,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "what the donor gains from the partnership in battery cells and packs"
-        },
-        "n_build": {
-          "v": 2,
-          "d": "2",
-          "src": ["neis_aib"],
-          "m": "product groups (AIB nodes) of battery cells and packs where allies need new capacity (BUILD)"
-        },
-        "partner_gain": {
-          "v": "Assembly",
-          "d": "factory capacity, skills and export sales of finished equipment",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "what Mexico builds in battery cells and packs"
-        },
-        "aid": {
-          "v": "other_stage",
-          "d": "$11 million of energy, industry and mining aid, none at this step",
-          "src": ["oecd_crs"],
-          "m": "the donor's current aid to Mexico for battery cells and packs (OECD CRS, 2020-2024)"
-        },
-        "compact_role": {
-          "v": "SC-BATTERIES: Capacity-building host",
-          "d": "Capacity-building host in the Battery Materials & Cells compact",
-          "src": ["neis_aib"],
-          "m": "Mexico's role in the compact of battery cells and packs"
-        },
-        "ties": {
-          "v": ["$11 million of energy, industry and mining aid, none at this step", "a direct investment position of $126,500 million (economy-wide)", "1 factory project by firms from the United States in the technology", "no export-credit or lender finance recorded at the step"],
-          "d": "$11 million of energy, industry and mining aid, none at this step; a direct investment position of $126,500 million (economy-wide); 1 factory project by firms from the United States in the technology; and no export-credit or lender finance recorded at the step",
-          "n": 4,
-          "src": ["oecd_crs", "imf_dip", "cm_fdi", "oci_finance", "neis_aib"],
-          "m": "the relationship today between the donor and Mexico (aid at the step; economy-wide direct investment; factory projects; public energy finance; AIB roles)"
-        },
-        "durable": {
-          "v": ["long-term offtake, joint ventures and investment guarantees as the capability scales", "the partner's role as Capacity-building host in the Battery Materials & Cells compact", "the United States' own deployment demand for the technology (Accelerate)"],
-          "d": "long-term offtake, joint ventures and investment guarantees as the capability scales; the partner's role as Capacity-building host in the Battery Materials & Cells compact; the United States' own deployment demand for the technology (Accelerate)",
-          "n": 3,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs", "dev_tools"],
-          "m": "what makes the supply relationship with Mexico in battery cells and packs durable"
-        }
-      },
-      "r3": {
-        "key": {
           "v": "batteries-refining",
           "d": "batteries-refining",
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
@@ -16972,15 +16855,15 @@
           "m": "the supply-chain step of the partnership (battery materials refining)"
         },
         "problem": {
-          "v": ["new allied capacity needed"],
-          "d": "new allied capacity needed",
-          "n": 1,
+          "v": ["Secure with allied delivery", "few trusted alternatives", "new allied capacity needed"],
+          "d": "Secure with allied delivery, few trusted alternatives and new allied capacity needed",
+          "n": 3,
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "the donor's reasons for more allied capacity in battery materials refining"
         },
         "donor_choice": {
-          "v": "catch_up",
-          "d": "Catch Up",
+          "v": "secure",
+          "d": "Secure",
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "the donor's choice in battery materials refining"
         },
@@ -17011,8 +16894,8 @@
           "m": "the corroborating evidence of Madagascar's pathway in battery materials refining"
         },
         "cp": {
-          "v": 0,
-          "d": "0",
+          "v": 0.125,
+          "d": "13",
           "src": ["neis_strategy", "neis_aib", "oecd_crs", "comtrade_matrix"],
           "m": "Madagascar's Competitive Position in battery materials refining (0-100)"
         },
@@ -17030,9 +16913,9 @@
           "m": "the development tools for Madagascar in battery materials refining (by stage and constraint; income-aware)"
         },
         "donor_gain": {
-          "v": ["new allied capacity where the AIB finds a gap"],
-          "d": "new allied capacity where the AIB finds a gap",
-          "n": 1,
+          "v": ["trusted supply of a High-fence input", "new allied capacity where the AIB finds a gap"],
+          "d": "trusted supply of a High-fence input and new allied capacity where the AIB finds a gap",
+          "n": 2,
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "what the donor gains from the partnership in battery materials refining"
         },
@@ -17073,6 +16956,123 @@
           "n": 3,
           "src": ["neis_strategy", "neis_aib", "oecd_crs", "dev_tools"],
           "m": "what makes the supply relationship with Madagascar in battery materials refining durable"
+        }
+      },
+      "r3": {
+        "key": {
+          "v": "batteries-assembly",
+          "d": "batteries-assembly",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the step"
+        },
+        "capability": {
+          "v": "batteries-assembly",
+          "d": "battery cells and packs",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the supply-chain step of the partnership (battery cells and packs)"
+        },
+        "problem": {
+          "v": ["high need", "new allied capacity needed"],
+          "d": "high need and new allied capacity needed",
+          "n": 2,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the donor's reasons for more allied capacity in battery cells and packs"
+        },
+        "donor_choice": {
+          "v": "preserve",
+          "d": "Preserve",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the donor's choice in battery cells and packs"
+        },
+        "partner": {
+          "v": "MYS",
+          "d": "Malaysia",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the developing partner in battery cells and packs"
+        },
+        "income": {
+          "v": "Upper middle income",
+          "d": "upper middle income",
+          "src": ["neis_strategy"],
+          "m": "the income group of Malaysia"
+        },
+        "anchors": {
+          "v": ["a share of world supply", "a share of world exports", "committed investment"],
+          "d": "a share of world supply, a share of world exports and committed investment",
+          "n": 3,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs", "comtrade_matrix", "cim"],
+          "m": "the capability anchors of Malaysia's Catch Up in battery cells and packs"
+        },
+        "supports": {
+          "v": ["feasibility", "input costs", "specialization in the adjacent step", "industrial learning"],
+          "d": "feasibility, input costs, specialization in the adjacent step and industrial learning",
+          "n": 4,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the corroborating evidence of Malaysia's pathway in battery cells and packs"
+        },
+        "cp": {
+          "v": 0.605,
+          "d": "61",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs", "comtrade_matrix"],
+          "m": "Malaysia's Competitive Position in battery cells and packs (0-100)"
+        },
+        "constraints": {
+          "v": ["committed projects not yet operating"],
+          "d": "committed projects not yet operating",
+          "n": 1,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "what the data say constrains Malaysia's scale in battery cells and packs (pathway inputs the engine observed below its bars)"
+        },
+        "tools": {
+          "v": "lead with development finance, guarantees, offtake, equity and joint ventures; public support for project preparation and supplier development",
+          "d": "lead with development finance, guarantees, offtake, equity and joint ventures; public support for project preparation and supplier development",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs", "dev_tools"],
+          "m": "the development tools for Malaysia in battery cells and packs (by stage and constraint; income-aware)"
+        },
+        "donor_gain": {
+          "v": ["diversified supply for a high-need step", "new allied capacity where the AIB finds a gap"],
+          "d": "diversified supply for a high-need step and new allied capacity where the AIB finds a gap",
+          "n": 2,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "what the donor gains from the partnership in battery cells and packs"
+        },
+        "n_build": {
+          "v": 2,
+          "d": "2",
+          "src": ["neis_aib"],
+          "m": "product groups (AIB nodes) of battery cells and packs where allies need new capacity (BUILD)"
+        },
+        "partner_gain": {
+          "v": "Assembly",
+          "d": "factory capacity, skills and export sales of finished equipment",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "what Malaysia builds in battery cells and packs"
+        },
+        "aid": {
+          "v": "other_stage",
+          "d": "$0.2 million of energy, industry and mining aid, none at this step",
+          "src": ["oecd_crs"],
+          "m": "the donor's current aid to Malaysia for battery cells and packs (OECD CRS, 2020-2024)"
+        },
+        "compact_role": {
+          "v": "SC-BATTERIES: Specialized technology supplier",
+          "d": "Specialized technology supplier in the Battery Materials & Cells compact",
+          "src": ["neis_aib"],
+          "m": "Malaysia's role in the compact of battery cells and packs"
+        },
+        "ties": {
+          "v": ["$0.2 million of energy, industry and mining aid, none at this step", "a direct investment position of $12,143 million (economy-wide)", "no factory projects by firms from the United States recorded in the technology", "no export-credit or lender finance recorded at the step"],
+          "d": "$0.2 million of energy, industry and mining aid, none at this step; a direct investment position of $12,143 million (economy-wide); no factory projects by firms from the United States recorded in the technology; and no export-credit or lender finance recorded at the step",
+          "n": 4,
+          "src": ["oecd_crs", "imf_dip", "cm_fdi", "oci_finance", "neis_aib"],
+          "m": "the relationship today between the donor and Malaysia (aid at the step; economy-wide direct investment; factory projects; public energy finance; AIB roles)"
+        },
+        "durable": {
+          "v": ["long-term offtake, joint ventures and investment guarantees as the capability scales", "the partner's role as Specialized technology supplier in the Battery Materials & Cells compact", "the United States' own deployment demand for the technology (Accelerate)"],
+          "d": "long-term offtake, joint ventures and investment guarantees as the capability scales; the partner's role as Specialized technology supplier in the Battery Materials & Cells compact; the United States' own deployment demand for the technology (Accelerate)",
+          "n": 3,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs", "dev_tools"],
+          "m": "what makes the supply relationship with Malaysia in battery cells and packs durable"
         }
       },
       "r4": {
@@ -17356,6 +17356,76 @@
           "m": "partners with the donor's aid recorded at rare-earth and wind materials refining"
         }
       },
+      "batteries-refining": {
+        "name": {
+          "v": "batteries-refining",
+          "d": "battery materials refining",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the supply-chain step"
+        },
+        "reason": {
+          "v": ["Secure with allied delivery", "few trusted alternatives", "new allied capacity needed"],
+          "d": "Secure with allied delivery, few trusted alternatives and new allied capacity needed",
+          "n": 3,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the donor's reasons in battery materials refining"
+        },
+        "development": {
+          "v": ["Madagascar", "the Philippines", "India", "South Africa", "Papua New Guinea"],
+          "d": "Madagascar, the Philippines, India, South Africa and Papua New Guinea",
+          "n": 5,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "development pairs in battery materials refining"
+        },
+        "commercial": {
+          "v": ["Indonesia", "Argentina", "the Democratic Republic of Congo"],
+          "d": "Indonesia, Argentina and the Democratic Republic of Congo",
+          "n": 3,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "commercial pairs in battery materials refining"
+        },
+        "review": {
+          "v": ["Mozambique", "Colombia", "Tanzania"],
+          "d": "Mozambique, Colombia and Tanzania",
+          "n": 3,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "review pairs in battery materials refining"
+        },
+        "review_capability": {
+          "v": ["Mozambique", "Colombia", "Tanzania"],
+          "d": "Mozambique, Colombia and Tanzania",
+          "n": 3,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "review cases in battery materials refining whose position measures another product than the need"
+        },
+        "hosts": {
+          "v": ["Indonesia", "Argentina", "the Democratic Republic of Congo"],
+          "d": "Indonesia, Argentina and the Democratic Republic of Congo",
+          "n": 3,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "developing partners that already host new capacity in battery materials refining in the AIB (the commercial route)"
+        },
+        "n_development": {
+          "v": 5,
+          "d": "5",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "developing partners with a credible Catch Up in battery materials refining"
+        },
+        "development_top": {
+          "v": ["Madagascar", "the Philippines"],
+          "d": "Madagascar and the Philippines",
+          "n": 2,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the first-ranked developing partners in battery materials refining"
+        },
+        "aid": {
+          "v": ["India"],
+          "d": "India",
+          "n": 1,
+          "src": ["oecd_crs"],
+          "m": "partners with the donor's aid recorded at battery materials refining"
+        }
+      },
       "batteries-assembly": {
         "name": {
           "v": "batteries-assembly",
@@ -17371,8 +17441,8 @@
           "m": "the donor's reasons in battery cells and packs"
         },
         "development": {
-          "v": ["Mexico", "Malaysia", "Indonesia", "India", "Turkiye"],
-          "d": "Mexico, Malaysia, Indonesia, India and Turkiye",
+          "v": ["Malaysia", "Mexico", "Indonesia", "India", "Turkiye"],
+          "d": "Malaysia, Mexico, Indonesia, India and Turkiye",
           "n": 5,
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "development pairs in battery cells and packs"
@@ -17398,8 +17468,8 @@
           "m": "developing partners with a credible Catch Up in battery cells and packs"
         },
         "development_top": {
-          "v": ["Mexico", "Malaysia"],
-          "d": "Mexico and Malaysia",
+          "v": ["Malaysia", "Mexico"],
+          "d": "Malaysia and Mexico",
           "n": 2,
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "the first-ranked developing partners in battery cells and packs"
@@ -17410,76 +17480,6 @@
           "n": 1,
           "src": ["oecd_crs"],
           "m": "partners with the donor's aid recorded at battery cells and packs"
-        }
-      },
-      "batteries-refining": {
-        "name": {
-          "v": "batteries-refining",
-          "d": "battery materials refining",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the supply-chain step"
-        },
-        "reason": {
-          "v": ["new allied capacity needed"],
-          "d": "new allied capacity needed",
-          "n": 1,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the donor's reasons in battery materials refining"
-        },
-        "development": {
-          "v": ["Madagascar", "the Philippines", "India", "Thailand", "South Africa", "Turkiye", "Papua New Guinea"],
-          "d": "Madagascar, the Philippines, India, Thailand, South Africa, Turkiye and Papua New Guinea",
-          "n": 7,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "development pairs in battery materials refining"
-        },
-        "commercial": {
-          "v": ["Indonesia", "Argentina", "the Democratic Republic of Congo", "Malaysia"],
-          "d": "Indonesia, Argentina, the Democratic Republic of Congo and Malaysia",
-          "n": 4,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "commercial pairs in battery materials refining"
-        },
-        "review": {
-          "v": ["Mozambique", "Colombia", "Tanzania"],
-          "d": "Mozambique, Colombia and Tanzania",
-          "n": 3,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "review pairs in battery materials refining"
-        },
-        "review_capability": {
-          "v": ["Mozambique", "Colombia", "Tanzania"],
-          "d": "Mozambique, Colombia and Tanzania",
-          "n": 3,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "review cases in battery materials refining whose position measures another product than the need"
-        },
-        "hosts": {
-          "v": ["Indonesia", "Argentina", "the Democratic Republic of Congo", "Malaysia"],
-          "d": "Indonesia, Argentina, the Democratic Republic of Congo and Malaysia",
-          "n": 4,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "developing partners that already host new capacity in battery materials refining in the AIB (the commercial route)"
-        },
-        "n_development": {
-          "v": 7,
-          "d": "7",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "developing partners with a credible Catch Up in battery materials refining"
-        },
-        "development_top": {
-          "v": ["Madagascar", "the Philippines"],
-          "d": "Madagascar and the Philippines",
-          "n": 2,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the first-ranked developing partners in battery materials refining"
-        },
-        "aid": {
-          "v": ["India"],
-          "d": "India",
-          "n": 1,
-          "src": ["oecd_crs"],
-          "m": "partners with the donor's aid recorded at battery materials refining"
         }
       },
       "electric-vehicles-assembly": {
@@ -17623,31 +17623,38 @@
           "m": "the donor's reasons in battery components"
         },
         "development": {
-          "v": ["Mexico", "Viet Nam", "Indonesia", "Turkiye", "India", "Morocco", "Malaysia"],
-          "d": "Mexico, Viet Nam, Indonesia, Turkiye, India, Morocco and Malaysia",
-          "n": 7,
+          "v": ["Mexico", "Indonesia", "Turkiye"],
+          "d": "Mexico, Indonesia and Turkiye",
+          "n": 3,
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "development pairs in battery components"
         },
+        "review": {
+          "v": ["Viet Nam"],
+          "d": "Viet Nam",
+          "n": 1,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "review pairs in battery components"
+        },
+        "review_other": {
+          "v": ["Viet Nam"],
+          "d": "Viet Nam",
+          "n": 1,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "review cases in battery components for low confidence, a review flag, evidence or the donor's own call"
+        },
         "n_development": {
-          "v": 7,
-          "d": "7",
+          "v": 3,
+          "d": "3",
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "developing partners with a credible Catch Up in battery components"
         },
         "development_top": {
-          "v": ["Mexico", "Viet Nam"],
-          "d": "Mexico and Viet Nam",
+          "v": ["Mexico", "Indonesia"],
+          "d": "Mexico and Indonesia",
           "n": 2,
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "the first-ranked developing partners in battery components"
-        },
-        "aid": {
-          "v": ["India"],
-          "d": "India",
-          "n": 1,
-          "src": ["oecd_crs"],
-          "m": "partners with the donor's aid recorded at battery components"
         }
       },
       "wind-assembly": {
@@ -17774,6 +17781,83 @@
           "n": 1,
           "src": ["oecd_crs"],
           "m": "partners with the donor's aid recorded at blades, towers and nacelle parts"
+        }
+      },
+      "electric-grid-components": {
+        "name": {
+          "v": "electric-grid-components",
+          "d": "grid components",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the supply-chain step"
+        },
+        "reason": {
+          "v": ["new allied capacity needed"],
+          "d": "new allied capacity needed",
+          "n": 1,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the donor's reasons in grid components"
+        },
+        "development": {
+          "v": ["Mexico", "Malaysia", "Thailand", "Turkiye", "Morocco"],
+          "d": "Mexico, Malaysia, Thailand, Turkiye and Morocco",
+          "n": 5,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "development pairs in grid components"
+        },
+        "commercial": {
+          "v": ["the Philippines"],
+          "d": "the Philippines",
+          "n": 1,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "commercial pairs in grid components"
+        },
+        "review": {
+          "v": ["India", "Viet Nam", "the Democratic Republic of Congo"],
+          "d": "India, Viet Nam and the Democratic Republic of Congo",
+          "n": 3,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "review pairs in grid components"
+        },
+        "review_thin_anchor": {
+          "v": ["the Democratic Republic of Congo"],
+          "d": "the Democratic Republic of Congo",
+          "n": 1,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "review cases in grid components whose pathway is corroborated by context signals only"
+        },
+        "review_other": {
+          "v": ["India", "Viet Nam"],
+          "d": "India and Viet Nam",
+          "n": 2,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "review cases in grid components for low confidence, a review flag, evidence or the donor's own call"
+        },
+        "hosts": {
+          "v": ["the Philippines"],
+          "d": "the Philippines",
+          "n": 1,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "developing partners that already host new capacity in grid components in the AIB (the commercial route)"
+        },
+        "n_development": {
+          "v": 5,
+          "d": "5",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "developing partners with a credible Catch Up in grid components"
+        },
+        "development_top": {
+          "v": ["Mexico", "Malaysia"],
+          "d": "Mexico and Malaysia",
+          "n": 2,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the first-ranked developing partners in grid components"
+        },
+        "aid": {
+          "v": ["India"],
+          "d": "India",
+          "n": 1,
+          "src": ["oecd_crs"],
+          "m": "partners with the donor's aid recorded at grid components"
         }
       },
       "oil-assembly": {
@@ -18146,51 +18230,9 @@
           "src": ["oecd_crs"],
           "m": "partners with the donor's aid recorded at polysilicon refining"
         }
-      },
-      "electric-grid-components": {
-        "name": {
-          "v": "electric-grid-components",
-          "d": "grid components",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the supply-chain step"
-        },
-        "reason": {
-          "v": ["new allied capacity needed"],
-          "d": "new allied capacity needed",
-          "n": 1,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the donor's reasons in grid components"
-        },
-        "review": {
-          "v": ["India"],
-          "d": "India",
-          "n": 1,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "review pairs in grid components"
-        },
-        "review_other": {
-          "v": ["India"],
-          "d": "India",
-          "n": 1,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "review cases in grid components for low confidence, a review flag, evidence or the donor's own call"
-        },
-        "n_development": {
-          "v": 0,
-          "d": "0",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "developing partners with a credible Catch Up in grid components"
-        },
-        "aid": {
-          "v": ["India"],
-          "d": "India",
-          "n": 1,
-          "src": ["oecd_crs"],
-          "m": "partners with the donor's aid recorded at grid components"
-        }
       }
     },
-    "by_step_order": ["wind-refining", "batteries-assembly", "batteries-refining", "electric-vehicles-assembly", "electric-vehicles-components", "batteries-components", "wind-assembly", "wind-components", "oil-assembly", "electric-grid-assembly", "solar-assembly", "electric-vehicles-refining", "nuclear-refining", "batteries-recovery", "solar-refining", "electric-grid-components"],
+    "by_step_order": ["wind-refining", "batteries-refining", "batteries-assembly", "electric-vehicles-assembly", "electric-vehicles-components", "batteries-components", "wind-assembly", "wind-components", "electric-grid-components", "oil-assembly", "electric-grid-assembly", "solar-assembly", "electric-vehicles-refining", "nuclear-refining", "batteries-recovery", "solar-refining"],
     "none_steps": {
       "v": ["battery mineral mining", "EV mineral mining", "rare-earth and battery-metal refining"],
       "d": "battery mineral mining; EV mineral mining; and rare-earth and battery-metal refining",
@@ -18212,8 +18254,8 @@
       "m": "development partners whose aid from the donor at the step is under stage-wide codes only (the technology is not identified)"
     },
     "aid_wrong_stage": {
-      "v": ["Viet Nam", "Mexico", "Malaysia", "Indonesia", "Turkiye", "Madagascar", "the Philippines", "Thailand", "South Africa", "Papua New Guinea", "Honduras", "Morocco", "Serbia", "Ukraine", "Brazil"],
-      "d": "Viet Nam, Mexico, Malaysia, Indonesia, Turkiye, Madagascar, the Philippines, Thailand, South Africa, Papua New Guinea, Honduras, Morocco, Serbia, Ukraine and Brazil",
+      "v": ["Viet Nam", "Madagascar", "the Philippines", "South Africa", "Papua New Guinea", "Malaysia", "Mexico", "Indonesia", "Turkiye", "Thailand", "Honduras", "Morocco", "Serbia", "Ukraine", "Brazil"],
+      "d": "Viet Nam, Madagascar, the Philippines, South Africa, Papua New Guinea, Malaysia, Mexico, Indonesia, Turkiye, Thailand, Honduras, Morocco, Serbia, Ukraine and Brazil",
       "n": 15,
       "src": ["oecd_crs"],
       "m": "development partners whose aid from the donor sits at other steps only"
@@ -18253,13 +18295,13 @@
   },
   "pol": {
     "n_records": {
-      "v": 123,
-      "d": "123",
+      "v": 127,
+      "d": "127",
       "src": ["neis_ips", "gta_nipo", "iea_pams"],
       "m": "policy records of the economy's set (one per programme or instrument)"
     },
     "mean": {
-      "v": 30.5,
+      "v": 30.8,
       "d": "31",
       "src": ["neis_ips", "gta_nipo", "iea_pams"],
       "m": "mean policy strength over the economy's technology x stage steps (0-100)"
@@ -18277,7 +18319,7 @@
       "m": "economies with a policy-strength set (the G20 members)"
     },
     "median": {
-      "v": 10.8,
+      "v": 11,
       "d": "11",
       "src": ["neis_ips", "gta_nipo", "iea_pams"],
       "m": "the median of the covered economies' mean policy strength (0-100)"
@@ -18296,14 +18338,14 @@
         "m": "mean policy strength over the extraction steps"
       },
       "refining": {
-        "v": 36.52727272727273,
+        "v": 36.581818181818186,
         "d": "37",
         "src": ["neis_ips", "gta_nipo", "iea_pams"],
         "m": "mean policy strength over the refining steps"
       },
       "components": {
-        "v": 34.28181818181818,
-        "d": "34",
+        "v": 36.00909090909091,
+        "d": "36",
         "src": ["neis_ips", "gta_nipo", "iea_pams"],
         "m": "mean policy strength over the components steps"
       },
@@ -18410,8 +18452,8 @@
           "m": "points of policy strength short of the level the choice asks for, battery materials refining"
         },
         "n_records": {
-          "v": 13,
-          "d": "13",
+          "v": 14,
+          "d": "14",
           "src": ["neis_ips", "gta_nipo", "iea_pams"],
           "m": "policy records mapped to battery materials refining"
         },
@@ -18425,8 +18467,8 @@
       },
       "batteries-components": {
         "strength": {
-          "v": 50,
-          "d": "50",
+          "v": 69,
+          "d": "69",
           "src": ["neis_ips", "gta_nipo", "iea_pams"],
           "m": "policy strength in battery components (0-100: need-weighted coverage of the step's constraints by instruments that fit them)"
         },
@@ -18443,8 +18485,8 @@
           "m": "the policy strength the brief's choice for battery components asks for (policy module, country-choice lens)"
         },
         "reading": {
-          "v": "on_track",
-          "d": "roughly meets the goal",
+          "v": "beyond_goal",
+          "d": "beyond the goal",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "measured policy against the level the choice asks for, battery components"
         },
@@ -18455,8 +18497,8 @@
           "m": "points of policy strength short of the level the choice asks for, battery components"
         },
         "excess": {
-          "v": 5,
-          "d": "5",
+          "v": 24,
+          "d": "24",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "points of policy strength above the level the choice asks for, battery components"
         },
@@ -18467,20 +18509,20 @@
           "m": "the policy strength global competitiveness asks for in battery components, by competitive position"
         },
         "comp_reading": {
-          "v": "partial_gap",
-          "d": "partial gap",
+          "v": "on_track",
+          "d": "roughly meets the goal",
           "src": ["neis_ips", "gta_nipo", "iea_pams"],
           "m": "measured policy against the competitiveness level, battery components"
         },
         "n_records": {
-          "v": 9,
-          "d": "9",
+          "v": 10,
+          "d": "10",
           "src": ["neis_ips", "gta_nipo", "iea_pams"],
           "m": "policy records mapped to battery components"
         },
         "programmes": {
-          "v": ["the foreign-entity rules for battery credits", "the advanced manufacturing production credit (45X)"],
-          "d": "the foreign-entity rules for battery credits and the advanced manufacturing production credit (45X)",
+          "v": ["FY2026 NDAA sec. 842 (10 USC 4865)", "the foreign-entity rules for battery credits"],
+          "d": "FY2026 NDAA sec. 842 (10 USC 4865) and the foreign-entity rules for battery credits",
           "n": 2,
           "src": ["neis_ips", "gta_nipo", "iea_pams"],
           "m": "the programmes that contribute most to policy strength in battery components"
@@ -18536,8 +18578,8 @@
           "m": "measured policy against the competitiveness level, battery cells and packs"
         },
         "n_records": {
-          "v": 10,
-          "d": "10",
+          "v": 11,
+          "d": "11",
           "src": ["neis_ips", "gta_nipo", "iea_pams"],
           "m": "policy records mapped to battery cells and packs"
         },
@@ -18979,8 +19021,8 @@
       },
       "electric-grid-refining": {
         "strength": {
-          "v": 64.9,
-          "d": "65",
+          "v": 65.5,
+          "d": "66",
           "src": ["neis_ips", "gta_nipo", "iea_pams"],
           "m": "policy strength in grid metals refining (0-100: need-weighted coverage of the step's constraints by instruments that fit them)"
         },
@@ -19009,14 +19051,14 @@
           "m": "points of policy strength short of the level the choice asks for, grid metals refining"
         },
         "excess": {
-          "v": 49.900000000000006,
-          "d": "50",
+          "v": 50.5,
+          "d": "51",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "points of policy strength above the level the choice asks for, grid metals refining"
         },
         "n_records": {
-          "v": 8,
-          "d": "8",
+          "v": 9,
+          "d": "9",
           "src": ["neis_ips", "gta_nipo", "iea_pams"],
           "m": "policy records mapped to grid metals refining"
         },
@@ -19072,8 +19114,8 @@
           "m": "measured policy against the competitiveness level, grid components"
         },
         "n_records": {
-          "v": 5,
-          "d": "5",
+          "v": 6,
+          "d": "6",
           "src": ["neis_ips", "gta_nipo", "iea_pams"],
           "m": "policy records mapped to grid components"
         },
@@ -19129,8 +19171,8 @@
           "m": "measured policy against the competitiveness level, transformers, switchgear and cables"
         },
         "n_records": {
-          "v": 6,
-          "d": "6",
+          "v": 7,
+          "d": "7",
           "src": ["neis_ips", "gta_nipo", "iea_pams"],
           "m": "policy records mapped to transformers, switchgear and cables"
         },
@@ -19309,8 +19351,8 @@
           "m": "points of policy strength short of the level the choice asks for, rare-earth and battery-metal refining"
         },
         "n_records": {
-          "v": 14,
-          "d": "14",
+          "v": 15,
+          "d": "15",
           "src": ["neis_ips", "gta_nipo", "iea_pams"],
           "m": "policy records mapped to rare-earth and battery-metal refining"
         },
@@ -21669,10 +21711,36 @@
           "m": "the year of the latest dated action of the Section 301 tariffs on Chinese batteries and graphite (announcement or entry into force)"
         },
         "n_steps": {
-          "v": 3,
-          "d": "3",
+          "v": 2,
+          "d": "2",
           "src": ["neis_ips", "gta_nipo", "iea_pams"],
           "m": "steps where the Section 301 tariffs on Chinese batteries and graphite is among the three programmes that contribute most"
+        }
+      },
+      "us-ndaa-fy26-battery-feoc": {
+        "name": {
+          "v": "US-NDAA-FY26-BATTERY-FEOC",
+          "d": "FY2026 NDAA sec. 842 (10 USC 4865)",
+          "src": ["neis_ips", "gta_nipo", "iea_pams"],
+          "m": "a policy programme (one record of the policy-strength module)"
+        },
+        "strength": {
+          "v": 22.6,
+          "d": "23",
+          "src": ["neis_ips", "gta_nipo", "iea_pams"],
+          "m": "the largest contribution of FY2026 NDAA sec. 842 (10 USC 4865) to a step's policy strength (0-100)"
+        },
+        "year": {
+          "v": 2025,
+          "d": "2025",
+          "src": ["neis_ips", "gta_nipo", "iea_pams"],
+          "m": "the year of the latest dated action of FY2026 NDAA sec. 842 (10 USC 4865) (announcement or entry into force)"
+        },
+        "n_steps": {
+          "v": 1,
+          "d": "1",
+          "src": ["neis_ips", "gta_nipo", "iea_pams"],
+          "m": "steps where FY2026 NDAA sec. 842 (10 USC 4865) is among the three programmes that contribute most"
         }
       },
       "us-minerals-permitting": {
@@ -22541,6 +22609,32 @@
           "m": "steps where POWER Initiative is among the three programmes that contribute most"
         }
       },
+      "us-bps-equipment-eo": {
+        "name": {
+          "v": "US-BPS-EQUIPMENT-EO",
+          "d": "Executive order declaring a national emergency to secure the bulk-power system (26 August 2026)",
+          "src": ["neis_ips", "gta_nipo", "iea_pams"],
+          "m": "a policy programme (one record of the policy-strength module)"
+        },
+        "strength": {
+          "v": 10.6,
+          "d": "11",
+          "src": ["neis_ips", "gta_nipo", "iea_pams"],
+          "m": "the largest contribution of Executive order declaring a national emergency to secure the bulk-power system (26 August 2026) to a step's policy strength (0-100)"
+        },
+        "year": {
+          "v": 2026,
+          "d": "2026",
+          "src": ["neis_ips", "gta_nipo", "iea_pams"],
+          "m": "the year of the latest dated action of Executive order declaring a national emergency to secure the bulk-power system (26 August 2026) (announcement or entry into force)"
+        },
+        "n_steps": {
+          "v": 1,
+          "d": "1",
+          "src": ["neis_ips", "gta_nipo", "iea_pams"],
+          "m": "steps where Executive order declaring a national emergency to secure the bulk-power system (26 August 2026) is among the three programmes that contribute most"
+        }
+      },
       "us-state-rps": {
         "name": {
           "v": "US-STATE-RPS",
@@ -23039,26 +23133,6 @@
           "m": "steps where Abandoned Mine Land reclamation funding (IIJA USD 11.3bn over 15 years) is among the three programmes that contribute most"
         }
       },
-      "us-adcvd-lpt-korea": {
-        "name": {
-          "v": "US-ADCVD-LPT-KOREA",
-          "d": "Anti-dumping order on large power transformers from Korea",
-          "src": ["neis_ips", "gta_nipo", "iea_pams"],
-          "m": "a policy programme (one record of the policy-strength module)"
-        },
-        "strength": {
-          "v": 0,
-          "d": "0",
-          "src": ["neis_ips", "gta_nipo", "iea_pams"],
-          "m": "the largest contribution of Anti-dumping order on large power transformers from Korea to a step's policy strength (0-100)"
-        },
-        "n_steps": {
-          "v": 1,
-          "d": "1",
-          "src": ["neis_ips", "gta_nipo", "iea_pams"],
-          "m": "steps where Anti-dumping order on large power transformers from Korea is among the three programmes that contribute most"
-        }
-      },
       "us-dpa-fossil-2026": {
         "name": {
           "v": "US-DPA-FOSSIL-2026",
@@ -23186,11 +23260,11 @@
     },
     "counts": {
       "strong": {
-        "v": 8,
-        "d": "8",
+        "v": 9,
+        "d": "9",
         "src": ["neis_ips", "gta_nipo", "iea_pams"],
         "m": "steps whose policy strength reaches the strong bar",
-        "k": ["batteries-assembly", "electric-vehicles-components", "solar-components", "solar-assembly", "electric-vehicles-extraction", "electric-vehicles-refining", "wind-components", "electric-grid-refining"]
+        "k": ["batteries-assembly", "electric-vehicles-components", "solar-components", "solar-assembly", "electric-vehicles-extraction", "batteries-components", "electric-vehicles-refining", "wind-components", "electric-grid-refining"]
       },
       "beyond": {
         "v": 10,
@@ -23247,12 +23321,12 @@
     },
     "lists": {
       "strong": {
-        "v": ["battery cells and packs", "EV drivetrain components", "wafers and PV cells", "PV modules and inverters", "EV mineral mining", "rare-earth and battery-metal refining", "blades, towers and nacelle parts", "grid metals refining"],
-        "d": "battery cells and packs; EV drivetrain components; wafers and PV cells; PV modules and inverters; EV mineral mining; rare-earth and battery-metal refining; blades, towers and nacelle parts; and grid metals refining",
-        "n": 8,
+        "v": ["battery cells and packs", "EV drivetrain components", "wafers and PV cells", "PV modules and inverters", "EV mineral mining", "battery components", "rare-earth and battery-metal refining", "blades, towers and nacelle parts", "grid metals refining"],
+        "d": "battery cells and packs; EV drivetrain components; wafers and PV cells; PV modules and inverters; EV mineral mining; battery components; rare-earth and battery-metal refining; blades, towers and nacelle parts; and grid metals refining",
+        "n": 9,
         "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
         "m": "steps whose policy strength reaches the strong bar, strongest first",
-        "k": ["batteries-assembly", "electric-vehicles-components", "solar-components", "solar-assembly", "electric-vehicles-extraction", "electric-vehicles-refining", "wind-components", "electric-grid-refining"]
+        "k": ["batteries-assembly", "electric-vehicles-components", "solar-components", "solar-assembly", "electric-vehicles-extraction", "batteries-components", "electric-vehicles-refining", "wind-components", "electric-grid-refining"]
       },
       "beyond": {
         "v": ["wafers and PV cells", "grid metals refining", "EV mineral mining", "copper and bauxite mining", "polysilicon refining", "battery mineral mining", "gas production", "rare-earth and wind materials refining", "gas liquids processing", "oil production"],

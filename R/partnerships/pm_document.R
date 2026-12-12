@@ -152,7 +152,8 @@ pm_document <- function(markdown, ev, boxes, pair_cfg, cfg_doc, meta, osi_source
     list(n = k + 1L, id = e$evidence_id, text = text)
   })
   srcs <- c(list(list(n = 1L, id = "osi", text = osi_source)), ev_src)
-  fill <- list(pair = pair_cfg$title, as_of_label = meta$as_of_label, evidence_access = meta$evidence_access)
+  fill <- list(pair = pair_cfg$title, as_of_label = meta$as_of_label, evidence_access = meta$evidence_access,
+               posture_commit = if (is.null(meta$posture_commit) || is.na(meta$posture_commit)) "not matched (draft)" else meta$posture_commit)
   sub_fill <- function(s) { for (k in names(fill)) s <- gsub(paste0("{", k, "}"), fill[[k]], s, fixed = TRUE); s }
   app_blocks <- c(list(list(type = "p", inlines = list(list(t = "text", v = cfg_doc$appendix_intro)), refs = I(integer()))), parsed$appendix)
   n_tab <- 0L
@@ -167,7 +168,7 @@ pm_document <- function(markdown, ev, boxes, pair_cfg, cfg_doc, meta, osi_source
     schema = "osi-partnership-memo", schema_version = 1L, format = "brief", format_version = 1L,
     iso3 = meta$pair_id, pair = meta$pair_id, title = pair_cfg$title, subtitle = sub_fill(cfg_doc$subtitle), eyebrow = sub_fill(cfg_doc$eyebrow),
     label = sub_fill(cfg_doc$label), disclosure = sub_fill(cfg_doc$disclosure), as_of = meta$as_of, as_of_label = meta$as_of_label,
-    generated_at = meta$generated_at, verified_at = NULL, writer = "rules (R/partnerships)", verifier = "not independently verified",
+    generated_at = meta$generated_at, posture_commit = meta$posture_commit, posture_created = meta$posture_created, verified_at = NULL, writer = "rules (R/partnerships)", verifier = "not independently verified",
     words = as.integer(words), words_tables = 0L, evidence_access = meta$evidence_access,
     summary = list(), sections = secs, appendix = list(title = sub_fill(cfg_doc$appendix_title), blocks = app_blocks), sources = srcs,
     footer = sub_fill(cfg_doc$footer), doc_kind = cfg_doc$doc_kind, keywords = cfg_doc$keywords

@@ -1,24 +1,24 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "FRA",
-  "src_sha256": "9d3af5788602ca6ad2cf02709d51f476734e54dd7843a766b2266ac81823d126",
-  "facts_sha256": "7b82c34cfc611f3a21844c2176c34f4ae78a018491095f82910cb349af065d28",
-  "claims_sha256": "949aee56a5a628736686ace07dcec5d1b809e2df7212bca240210426b21cdb46",
-  "words": 2447,
-  "words_tables": 1669,
+  "src_sha256": "f498278ebfdc41ea5b8b484734631e2bcdce58975914b47f64c76aa9c1ed17ec",
+  "facts_sha256": "f2c3a79c1b8a8cb081f95a4b69023492939e86a3d17708c2814d7add35d23946",
+  "claims_sha256": "ec5f7177deb919c6a7461110251f26edbb84c719b346d97e060ee25fde052474",
+  "words": 2536,
+  "words_tables": 1750,
   "words_sections": {
-    "1": 505,
-    "2": 700,
+    "1": 525,
+    "2": 729,
     "3": 302,
-    "4": 447,
+    "4": 465,
     "5": 139,
     "6": 107,
-    "7": 247
+    "7": 269
   },
-  "n_claims": 1136,
-  "n_sentences": 1218,
+  "n_claims": 1168,
+  "n_sentences": 1237,
   "n_errors": 0,
-  "n_warnings": 2,
+  "n_warnings": 3,
   "items": [
     {
       "id": "l1",
@@ -31,10 +31,18 @@
     {
       "id": "l2",
       "severity": "warning",
+      "check": "long_sentence",
+      "detail": "41 words: \"Qualify rare-earth metal and magnet supply from allies such as Australia, the United State\"",
+      "section": 7,
+      "sentence_id": "s7.5"
+    },
+    {
+      "id": "l3",
+      "severity": "warning",
       "check": "number_word",
       "detail": "'half' outside a token: \"Aid is called technology-coded only where codes naming the technology hold at least half o\"",
       "section": 0,
-      "sentence_id": "a.63"
+      "sentence_id": "a.69"
     }
   ]
 }

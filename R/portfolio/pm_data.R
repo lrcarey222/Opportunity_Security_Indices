@@ -1,7 +1,7 @@
 # Portfolio allocation model: data schema and validation (pure; no IO).
 #
 # A dataset is a named list of data frames, one per table in pm_schema(). Scripts read CSVs into that list
-# (scripts/50_build_portfolio_model.R); everything in R/portfolio/ works on the list in memory.
+# (scripts/55_build_portfolio_model.R); everything in R/portfolio/ works on the list in memory.
 # See docs/portfolio/PORTFOLIO_MODEL_SPEC.md section 7 for the meaning of every column.
 
 pm_status_levels <- c("observed", "estimated", "expert-assessed", "illustrative", "synthetic", "gap")

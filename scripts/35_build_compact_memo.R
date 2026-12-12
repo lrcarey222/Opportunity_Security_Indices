@@ -155,7 +155,11 @@ if (!tables_only) {
 if (!tables_only && !("--no-pdf" %in% args)) {
   dcfg <- utils::modifyList(cfg$document, cfg$compact_document)
   pm_print_publish(memo$markdown, memo$boxes, ev, list(title = ccfg$title), dcfg, id, "compacts",
-                   list(compact = id, members = I(members$iso3)),
-                   list(args = args, processed_dir = processed_dir, out_dir = out_dir, repo_root = repo_root, step = step, stem = "compact_memo"))
+                   # membership basis (QC 2026-12-10): an AIB strategic compact or a cross-cutting memo compact, and the
+                   # members that hold an AIB compact role (the rest join on presence or demand at a node)
+                   list(compact = id, members = I(members$iso3), aib_compact = !cross_cutting,
+                        source_compacts = I(if (cross_cutting) sort(unique(stats::na.omit(frame_c$source_compact))) else unlist(ccfg$source_compacts)),
+                        members_with_aib_role = I(members$iso3[!is.na(members$compact_role)])),
+                   list(args = args, processed_dir = processed_dir, aib_dir = aib_dir, out_dir = out_dir, repo_root = repo_root, step = step, stem = "compact_memo"))
 }
 step("done: ", nrow(na), " nodes; ", nrow(members), " members; ", sum(na$priority_tier == 1), " compact bets; governance ", gov$option)

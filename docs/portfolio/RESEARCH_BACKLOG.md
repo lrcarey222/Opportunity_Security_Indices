@@ -1,5 +1,7 @@
 # Portfolio allocation model: prioritised research and data-acquisition backlog
 
+Status 2026-12-10: P4 (observed credit subsidy rates) is done, and P1 (US graphite baseline) and P6 (graphite disruption coverage) are partly done. See [GRAPHITE_INPUTS.md](GRAPHITE_INPUTS.md).
+
 The backlog is ordered by expected effect on what the model selects, divided by effort. Items P1–P3 are what would let the first calibrated US runs happen, covering graphite, REE separation and magnets, and GOES.
 
 | # | Item | Why it matters | Source / method | Effort | Unblocks |

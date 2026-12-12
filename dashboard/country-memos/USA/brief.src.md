@@ -80,7 +80,7 @@ Development cooperation can be the development arm of that bargain. A partnershi
 
 The pairs that serve the US supply chain itself come first. {{dev.n_own_pairs}} pairs, with {{dev.n_own_partners}} partners, sit in {{dev.n_own_steps|nw}} steps where US need is high or allied supply falls short: {{dev.own_steps}}. Another {{dev.n_allied_pairs}} rest on the allied gap alone, a reason shared by every donor in scope.
 
-The table takes the leading partner of the highest-ranked steps, each partner once. {{dev.rows.r2.partner}}, an upper-middle-income economy with a Catch Up anchor in an own-need step, suits finance, guarantees and offtake. {{dev.rows.r1.partner}} ({{dev.rows.r1.income}}) needs groundwork first: project preparation, infrastructure, permitting and skills. Its anchor is an export share without a measurable position. {{dev.rows.r3.partner}}, {{dev.rows.r4.partner}} and {{dev.rows.r5.partner}} rest on the allied gap alone.
+The table takes the leading partner of the highest-ranked steps, each partner once. {{dev.rows.r3.partner}}, an upper-middle-income economy with a Catch Up anchor in an own-need step and committed plants not yet operating, suits finance, guarantees and offtake. {{dev.rows.r2.partner}} ({{dev.rows.r2.income}}) in {{dev.rows.r2.capability}} and {{dev.rows.r1.partner}} ({{dev.rows.r1.income}}) in {{dev.rows.r1.capability}} need groundwork first: project preparation, infrastructure, permitting and skills. The anchor of {{dev.rows.r1.partner}} is an export share without a measurable position. {{dev.rows.r4.partner}} and {{dev.rows.r5.partner}} rest on the allied gap alone.
 
 @table development
 
@@ -157,7 +157,7 @@ Keep the reactor, fuel and reactor-parts base at the frontier through process an
 
 ### 5. Build trusted cell and rare-earth capacity with developing partners
 
-Start with {{dev.rows.r2.partner}} in {{dev.rows.r2.capability}}, an own-need step of the partnership data where a US factory project already sits. Lead with development finance, guarantees and offtake, and use project preparation and skills where the constraint is a public good. Prepare {{dev.rows.r1.partner}} in {{dev.rows.r1.capability}} over a longer horizon. The objective is both an additional trusted supplier and a durable manufacturing capability in the partner economy. This supplements the home build rather than replacing it. For cells and packs, the case rests on the own-need reasons the partnership data record, not on the Preserve design, which sets no partner-country finance.
+Start with {{dev.rows.r3.partner}} in {{dev.rows.r3.capability}}, an own-need step of the partnership data where committed investment is under way. Lead with development finance, guarantees and offtake, and use project preparation and skills where the constraint is a public good. Prepare {{dev.rows.r2.partner}} in {{dev.rows.r2.capability}} and {{dev.rows.r1.partner}} in {{dev.rows.r1.capability}} over a longer horizon. The objective is both an additional trusted supplier and a durable manufacturing capability in the partner economy. This supplements the home build rather than replacing it. For cells and packs, the case rests on the own-need reasons the partnership data record, not on the Preserve design, which sets no partner-country finance.
 
 ### 6. Accelerate storage and gas networks, back wind turbines, and keep commodity yards open
 
