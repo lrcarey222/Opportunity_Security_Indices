@@ -37,6 +37,8 @@
 #   target and are re-approved. GC_010 and GC_031 answer the NEIS questions and GC_008, GC_011, GC_015, GC_019 and
 #   GC_027 move as side effects or miss their target: re-pinned as drafts pending NEIS re-approval (each rationale
 #   says why). Change report: docs/QC_METHOD_FIXES_2026-12-11.md.
+# 2026-12-11 (later): NEIS answers on GC_011 (Secure is right for a non-producing importer: re-approved, release
+#   rel-1e35982a6636) and GC_027 (downstream leeway on the prize bar added; Watch accepted by NEIS and re-approved).
 
 cases:
   # ---------------------------------------------------------------------------------------------- obvious_secure
@@ -252,10 +254,11 @@ cases:
       its own import origins; need 0.929 (was 0.963). Still Secure: the systemic-resilience route reads essentiality,
       import dependence (0.90), rebuild time and trusted world supply (29%), not who ships the crude, and it makes 33
       other non-producing crude importers Secure too (DEU, FRA, JPN, KOR among them). NEIS target "not secure" not
-      reached: it needs a decision on the resilience route for crude, not an entrepot rule. Previously approved
-      2026-12-10 on rel-966a771163d2; pending NEIS re-approval.
-    approved: {by: "draft - pending NEIS re-approval", on: "2026-12-11", release: null}
-    neis_target: {answer: "not secure", note: "NEIS 2026-12-10: fix. Rotterdam transit read as Dutch supply must not make zero-production Belgium Secure."}
+      reached: it needs a decision on the resilience route for crude, not an entrepot rule.
+      Re-approved 2026-12-11 on the NEIS decision: Secure is right for an importer without local production; it means
+      securing diversified imports, not local production. The resilience route and the transit re-attribution stay.
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-11", release: "rel-1e35982a6636"}
+    neis_decision: {on: "2026-12-11", note: "NEIS: Secure is right for importers without local production; they need to secure diversified imports, not local production. Keep the resilience route and the transit re-attribution (replaces the 2026-12-10 target not secure)."}
 
   - id: GC_012
     category: entrepot
@@ -547,10 +550,15 @@ cases:
       lift of a world node prize of 0.20.
       2026-12-11 (strict position bar): exactly 0.750 is not top quarter, so the large yard (6 signals) decides:
       Watch. NEIS target Catch Up not reached: Catch Up needs a high prize, and the prize is 0.576, under the 0.6 bar.
-      Question back to NEIS: should the home-market prize change, or is Watch acceptable? Previously approved
-      2026-12-10 on rel-966a771163d2; pending NEIS re-approval.
-    approved: {by: "draft - pending NEIS re-approval", on: "2026-12-11", release: null}
-    neis_target: {answer: "catch_up", note: "NEIS 2026-12-10: should be Catch Up, not Preserve on a position of exactly 0.750."}
+      Question back to NEIS: should the home-market prize change, or is Watch acceptable?
+      2026-12-11 (NEIS answer: leeway on the prize bar for downstream links; release rel-1e35982a6636): the prize 0.576
+      is within the 0.05 leeway and India is Preserve in solar Components, so the prize now counts as high. The cell
+      stays Watch because its large-yard case (6 commodity signals) is decided before the prize is read. Catch Up needs
+      the leeway to set aside the large-yard Watch too (prize_leeway.lifts_large_yard): that moves 58 cells, among
+      them Electric Grid Refining in about 30 economies. Re-approved 2026-12-11 on the NEIS decision
+      ("Acceptable"): Watch stands; the leeway does not set aside the large-yard step (lifts_large_yard stays off).
+    approved: {by: "L. Carey (lrcarey222)", on: "2026-12-11", release: "rel-1e35982a6636"}
+    neis_decision: {on: "2026-12-11", note: "NEIS: \"Acceptable\". Keep Watch rather than let the prize leeway override the large-yard step, which would move 58 cells (replaces the 2026-12-10 target Catch Up)."}
 
   - id: GC_028
     category: method_sensitive

@@ -217,6 +217,10 @@ export interface TraceStep {
   value: string | number | null;
   threshold: string | number | null;
   result: string;
+  /** prize step only: the downstream-linkage leeway (band below the bar) and the downstream stage and choice it rests on */
+  leeway?: number;
+  downstreamStage?: string;
+  downstreamChoice?: string;
 }
 
 export interface PolicyEvidence {
@@ -431,6 +435,7 @@ function trace(v: unknown): TraceStep[] {
     value: typeof t.value === 'number' || typeof t.value === 'string' ? t.value : null,
     threshold: typeof t.threshold === 'number' || typeof t.threshold === 'string' ? t.threshold : null,
     result: strOf(t, 'result', 'state') ?? '',
+    ...(typeof t.leeway === 'number' ? { leeway: t.leeway, downstreamStage: str(t.downstream_stage) ?? undefined, downstreamChoice: str(t.downstream_choice) ?? undefined } : {}),
   }));
 }
 
