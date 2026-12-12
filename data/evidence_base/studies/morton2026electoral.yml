@@ -1,0 +1,216 @@
+study:
+  study_id: morton2026electoral
+  title: "Electoral rewards for credit claims: the Inflation Reduction Act and the 2024 U.S. Congressional election"
+  authors: ["Morton, Kayla", "Dolsak, Nives", "Ko, Inhwan", "Prakash, Aseem"]
+  year: 2026
+  journal_or_publisher: "npj Climate Action 5:99"
+  doi: "10.1038/s44168-026-00402-1"
+  working_paper_id: ""
+  url: "https://doi.org/10.1038/s44168-026-00402-1"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Earlier version presented at the 2025 APSA annual meeting", url: "", relation: earlier_version}
+  summary: >-
+    Asks whether House incumbents gained votes in 2024 from IRA investment in their districts, whatever their vote on
+    the bill. The outcome is the change in incumbent vote share between 2022 and 2024 in 349 districts with an
+    opposite-party challenger; the treatment is logged actual 2023-24 IRA investment from the Clean Investment Monitor,
+    instrumented by the district's rural population share. The 2SLS coefficient is positive and significant for both
+    parties, and district income growth and employment do not account for it, which the authors read as credit
+    claiming rather than economic voting. Turnout does not respond. The identification rests on rurality affecting the
+    vote swing only through IRA money, which is a strong assumption in an election with large rural-urban swings, and
+    the paper's own interpretation of the coefficient's scale is unclear. The discussion notes that the electoral
+    reward did not translate into Republican votes against the 2025 repeal.
+  research_designs: [instrumental_variables, descriptive_statistics]
+  primary_design: instrumental_variables
+  pillars: [institutions]
+  themes: [political_economy]
+  countries: [USA]
+  technologies: [clean_energy_general, batteries, electric_vehicles]
+  study_period: "2022 and 2024 House elections; IRA investment 2023-2024"
+  funding_conflicts: "No funding statement read. Competing interests: A. Prakash is an Editorial Board Member of npj Climate Action and was not involved in review; other authors declare none."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.nature.com/articles/s44168-026-00402-1.pdf"
+    - "https://api.openalex.org/works/doi:10.1038/s44168-026-00402-1"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located via OpenAlex; open-access publisher PDF (CC BY-NC-ND) read via pdftotext: abstract, Results, Tables 1-3, robustness, Discussion, limitations and Methods. Supplementary information (SI-2 tables) not read; findings citing SI rely on main-text descriptions. Table layout was garbled in extraction; coefficients taken where text and table agree."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Single cross-sectional IV; exclusion restriction (rurality affects vote swing only via IRA money) is doubtful in the 2024 election."}
+    identification_strategy: {rating: low, note: "Rural share is strongly relevant (KP F about 29) but plausibly correlated with partisan realignment and other federal spending."}
+    measurement_quality: {rating: moderate, note: "Clean Investment Monitor actual investment is a reasonable treatment; much of it is private investment rather than federal outlays."}
+    counterfactual_credibility: {rating: low, note: "No pre-period or placebo election; redistricting prevents a panel design."}
+    sample_coverage: {rating: moderate, note: "349 of 435 districts; uncontested and open seats dropped."}
+    statistical_uncertainty: {rating: moderate, note: "SE and weak-instrument-robust intervals reported; interval is wide."}
+    robustness: {rating: moderate, note: "Survives dropping top recipients, announced-investment measure, same-party races, and a Cinelli-Hazlett sensitivity check (RV 8.8 percent)."}
+    external_validity: {rating: low, note: "One election cycle with heavy credit-claiming; durability not tested."}
+    transparency_reproducibility: {rating: high, note: "Data and code on Harvard Dataverse (doi:10.7910/DVN/99QB8Q)."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; editorial-board link disclosed and recused."}
+    neis_relevance: {rating: moderate, note: "Bears on political durability of place-concentrated industrial policy spending."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Sample excludes uncontested and open seats."}
+    policy_endogeneity: {level: some_concerns, note: "Investment location could follow political targeting; first stage finds electoral variables insignificant."}
+    reverse_causality: {level: low, note: "2024 vote swing cannot cause 2023-24 investment siting, though anticipated political support could."}
+    omitted_variables: {level: high, note: "Rural districts swung differently in 2024 for many reasons; controls include 2024 Trump share but the instrument may still pick up realignment."}
+    pre_trend_violation: {level: unclear, note: "No pre-period test possible after 2022 redistricting."}
+    anticipation_effects: {level: not_applicable, note: "Outcome is a post-enactment election."}
+    treatment_heterogeneity: {level: some_concerns, note: "Very large single-project districts (EV and battery plants); dropping them does not change results."}
+    spillovers_to_controls: {level: some_concerns, note: "Investment benefits and campaign messaging may cross district lines."}
+    survivorship_bias: {level: low, note: "Incumbents who retired are excluded rather than lost."}
+    publication_bias: {level: unclear, note: "Positive result in a political-economy literature with mixed findings."}
+    model_dependence: {level: some_concerns, note: "Log transformation and the authors' description of the coefficient's scale are inconsistent."}
+  us_applicability: {rating: moderate, note: "US setting, but tells little about whether electoral rewards protect programmes from repeal."}
+
+policy_cases:
+  - policy_case_id: morton2026electoral-pc1
+    program: "Inflation Reduction Act clean-energy investment by congressional district"
+    legislation: ["IRA"]
+    instrument_ids: [investment_tax_credit, production_tax_credit, sectoral_policy_package]
+    objective: "Political objective examined: whether district-level investment builds electoral support for incumbents and the policy."
+    rationales: [none_identified]
+    rationale_evidence: "The study does not assess an economic rationale; it studies political returns."
+    barriers: [commercial_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general, batteries, electric_vehicles]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2022-2024 (partly repealed July 2025)"
+    policy_intensity: "District actual IRA investment 2023-24 from $0 to $7,956 million, median $74 million (Methods, p. 6)"
+    eligibility: "Uncapped tax credits and grants under the IRA."
+    conditionality: ""
+    design_features: [geographic_restriction]
+    complementary_policies: "IIJA and CHIPS spending began earlier and are not modelled."
+    institutional_arrangements: "Investment largely private, induced by federal tax credits."
+
+findings:
+  - finding_id: morton2026electoral-f1
+    policy_case_id: morton2026electoral-pc1
+    research_question: "Does district-level industrial policy investment generate electoral rewards for incumbents?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Instrumented IRA investment raised incumbents' 2022-24 vote share swing for both Democrats and Republicans, although no Republican voted for the bill."
+    mechanism: "Credit claiming for visible local investment announcements."
+    conditions: "2024 House election; contested districts with opposite-party challengers."
+    limitations: "Exclusion restriction of rural share is questionable; one cross-section; the coefficient's scale is described inconsistently (a log-unit change is called a 1 percent change)."
+    design_features_tested: []
+    source_location: "Table 1, second stage, p. 4; Results text, p. 3"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: morton2026electoral-f2
+    policy_case_id: morton2026electoral-pc1
+    research_question: "Do electoral rewards operate through realised local economic gains?"
+    pillar: institutions
+    outcome_id: regional_impact
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Adding district employment and income change to the second stage leaves the IRA coefficient unchanged, and income change is not significant, consistent with voters responding to announcements rather than realised growth."
+    mechanism: "Only about 15 percent of appropriated money had become on-the-ground projects by election day."
+    conditions: "Short window after enactment."
+    limitations: "Controls are themselves outcomes of investment; this is not a test of local economic effects of the IRA."
+    design_features_tested: []
+    source_location: "Table 2, p. 4; 'District economy vs. credit claiming', p. 4"
+    strategic_choices: [accelerate]
+    relevance: low
+    verification_status: draft_extraction
+  - finding_id: morton2026electoral-f3
+    policy_case_id: morton2026electoral-pc1
+    research_question: "Does IRA investment change turnout?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "IRA investment had no significant effect on turnout, so the vote-share gain is not explained by mobilisation."
+    mechanism: ""
+    conditions: "Same IV specification."
+    limitations: "Reported in SI-2 Table S6, which was not read; based on main-text description."
+    design_features_tested: []
+    source_location: "Results text, p. 4 (citing SI-2 Table S6)"
+    strategic_choices: [accelerate]
+    relevance: low
+    verification_status: draft_extraction
+  - finding_id: morton2026electoral-f4
+    policy_case_id: morton2026electoral-pc1
+    research_question: "Did electoral rewards from local investment protect the programme from repeal?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Although Republican incumbents claimed credit for IRA investment and some lobbied to protect the credits, the authors note that only two Republican House members opposed the 2025 repeal of many IRA provisions."
+    mechanism: "Party leadership and presidential priorities override district-level electoral incentives on polarised issues."
+    conditions: "2025 One Big Beautiful Bill Act vote."
+    limitations: "Descriptive observation in the Discussion, not analysed."
+    design_features_tested: []
+    source_location: "Discussion, p. 6"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: morton2026electoral-e1
+    finding_id: morton2026electoral-f1
+    outcome_measure: "Change in incumbent vote share, 2022 to 2024"
+    treatment_measure: "Log IRA actual investment 2023-2024, instrumented by percent rural population"
+    estimate: 1.29
+    unit: "change in incumbent vote share per unit of log IRA investment (authors state percentage points per 1 percent increase; scale ambiguous)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.46
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "349 districts"
+    estimation_method: "2SLS"
+    specification: "Controls for party, 2024 Trump share, 2022 vote share, incumbent and challenger spending, percent white, percent foreign-born, percent employed; KP F = 29.26"
+    time_horizon: "One election cycle"
+    baseline: "Districts with less instrumented IRA investment"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Exclusion restriction doubtful; do not use as a structural parameter."
+    source_location: "Table 1, second stage, p. 4"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 1, second stage, p. 4 (1.29**, SE 0.46, N 349); KP F 29.26 in text p. 4"
+  - estimate_id: morton2026electoral-e2
+    finding_id: morton2026electoral-f1
+    outcome_measure: "Change in incumbent vote share, 2022 to 2024"
+    treatment_measure: "Log IRA actual investment 2023-2024, instrumented by percent rural population"
+    estimate: 1.295
+    unit: "change in incumbent vote share per unit of log IRA investment (authors state percentage points per 1 percent increase; scale ambiguous)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: 0.543
+    ci_upper: 2.610
+    ci_level: 0.95
+    significance: p_lt_0.05
+    sample_size: "349 districts"
+    estimation_method: "2SLS with Anderson-Rubin-inverted confidence interval (Cinelli-Hazlett sensitivity)"
+    specification: "t = 3.660; XRV 2.7 percent, RV 8.8 percent"
+    time_horizon: "One election cycle"
+    baseline: "As e1"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Sensitivity analysis addresses omitted-variable strength, not the substantive plausibility of the exclusion restriction."
+    source_location: "Table 3, p. 5"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 3, p. 5 (1.295; 95% CI 0.543-2.610; t 3.660; XRV 2.7%, RV 8.8%)"

@@ -1,0 +1,205 @@
+study:
+  study_id: dalberg2021gavi
+  title: "Gavi PCV AMC pilot: 2nd Outcomes and Impact Evaluation, Final Evaluation Report"
+  authors: ["Dalberg"]
+  year: 2021
+  journal_or_publisher: "Gavi, the Vaccine Alliance (independent evaluation conducted by Dalberg)"
+  doi: ""
+  working_paper_id: ""
+  url: "https://www.gavi.org/news/document-library/gavi-pcv-amc-pilot-2nd-outcomes-and-impact-evaluation-final-report"
+  publication_status: government_evaluation
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    Final independent evaluation, commissioned by Gavi and carried out by Dalberg (named as evaluator in the
+    methodology section), of the 2009-2020 pilot Advance Market Commitment for pneumococcal conjugate vaccine (PCV) in
+    73 Gavi-eligible countries. It is the third evaluation of the pilot, after the 2012 process review and the 2015
+    BCG evaluation. Using 71 expert interviews, document review, programme data and comparisons with the introduction
+    of Hib/pentavalent, rotavirus and HPV vaccines, it concludes that the AMC scaled up supply sharply and that uptake
+    was fast, but it found no evidence that the pilot accelerated vaccine R&D, price competition was weak, and uptake
+    probably owed much to disease burden, Gavi advocacy and parallel co-financing rather than to the AMC's predictable
+    long-term prices. It flags persistently optimistic Gavi/UNICEF demand forecasts as damaging manufacturer
+    confidence, the very lever an AMC relies on.
+  research_designs: [government_audit_evaluation, qualitative, historical_comparative, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [tools, institutions]
+  themes: [additionality, complementarity]
+  countries: [WLD]
+  technologies: [pharmaceuticals_vaccines]
+  study_period: "2009-2020"
+  funding_conflicts: "Commissioned and paid for by Gavi, which administers the AMC; the Gavi Secretariat engaged in extensive discussion with the evaluators on the theory of change (fn. 4, p. 7) and co-created the recommendations. Evaluator independence is asserted, not verified."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.gavi.org/news/document-library/gavi-pcv-amc-pilot-2nd-outcomes-and-impact-evaluation-final-report"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located from the batch's free link; the Gavi document-library URL served the 113-page final report dated 15 October 2021. Dalberg authorship confirmed in the text (Summary of methodology, p. 20; Annex 4). Read the Executive Summary (printed pp. 5-8) and located the methodology statement; detailed chapters IV-VII and annexes not read. Page numbers are printed pagination (PDF page = printed + 1). No DOI. Distinct from corpus record bcg2015advance (the 2015 midterm evaluation)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Theory-based contribution analysis without a credible counterfactual for the AMC itself; the report says key counterfactual questions are very hard to answer (p. 8)."}
+    identification_strategy: {rating: very_low, note: "Comparison with other vaccines' introductions is acknowledged as imperfect."}
+    measurement_quality: {rating: moderate, note: "Programme supply, price and uptake data from Gavi and UNICEF SD, plus 71 interviews."}
+    counterfactual_credibility: {rating: low, note: "Hib/Penta, rotavirus and HPV differ in disease burden, timing and supply structure."}
+    sample_coverage: {rating: high, note: "Covers the whole pilot, all manufacturers and the Gavi-73 cohort with country case studies."}
+    statistical_uncertainty: {rating: not_applicable, note: "No statistical inference."}
+    robustness: {rating: low, note: "Conclusions rest on triangulated qualitative judgement with a strength-of-conclusions annex."}
+    external_validity: {rating: low, note: "One vaccine market with a donor-funded single buyer; an AMC for industrial goods faces different demand risks."}
+    transparency_reproducibility: {rating: moderate, note: "Methods, theory of change, interview list and evaluation framework published in annexes."}
+    conflicts_of_interest: {rating: moderate, note: "Commissioned by the programme administrator, but the report states several unfavourable conclusions."}
+    neis_relevance: {rating: high, note: "Tests demand-pull additionality and the supply-versus-R&D trade-off in an advance market commitment."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Whole-programme evaluation."}
+    policy_endogeneity: {level: high, note: "PCV was chosen because burden and late-stage products made success likely."}
+    reverse_causality: {level: some_concerns, note: "Expected demand drove both AMC design and manufacturer investment already partly planned."}
+    omitted_variables: {level: high, note: "Gavi co-financing, advocacy and disease burden drive uptake alongside the AMC."}
+    pre_trend_violation: {level: not_applicable, note: "No before-after statistical design."}
+    anticipation_effects: {level: some_concerns, note: "Capacity investments were at least partly planned before launch (p. 6)."}
+    treatment_heterogeneity: {level: some_concerns, note: "Country decisions highly country-specific (India, Indonesia)."}
+    spillovers_to_controls: {level: some_concerns, note: "Comparator vaccines share Gavi's systems and advocacy."}
+    survivorship_bias: {level: not_applicable, note: "Not applicable."}
+    publication_bias: {level: low, note: "Commissioned evaluation published with unfavourable findings."}
+    model_dependence: {level: some_concerns, note: "Impact relies on VIMC/IHME modelled deaths averted."}
+  us_applicability: {rating: low, note: "Global-health procurement with a donor-backed single buyer; lessons on demand-pull design transfer only loosely to US offtake or advance purchase schemes for industrial goods."}
+
+policy_cases:
+  - policy_case_id: dalberg2021gavi-pc1
+    program: "Pneumococcal conjugate vaccine Advance Market Commitment pilot (PCV AMC)"
+    legislation: []
+    instrument_ids: [advance_market_commitment, demand_aggregation]
+    objective: "Accelerate development, supply scale-up and uptake of PCV in developing countries via a donor top-up on a guaranteed price in exchange for long-term low-price supply commitments."
+    rationales: [coordination_failure, public_goods_infrastructure]
+    rationale_evidence: "Assumed in programme design; the evaluation notes demand might have been high without the AMC (p. 7)."
+    barriers: [demand_uncertainty, insufficient_scale, high_upfront_capital]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [pharmaceuticals_vaccines]
+    supply_chain_nodes: [Assembly, Deployment]
+    technical_maturity: first_commercial
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Vaccines already licensed in high-income markets; LMIC-tailored products in pipeline."
+    implementation_period: "2009-2020 (contracts to 2029)"
+    policy_intensity: "USD 1.5 billion donor subsidy"
+    eligibility: "Manufacturers of WHO-prequalified PCV meeting the target product profile, committing to supply at a capped tail price."
+    conditionality: "Subsidy paid per dose on a share of volumes under supply agreements; long-term tail-price commitment."
+    design_features: [risk_sharing, competitive_allocation, duration, performance_conditionality]
+    complementary_policies: "Gavi co-financing of country vaccine purchases and advocacy; UNICEF procurement."
+    institutional_arrangements: "Gavi Secretariat, UNICEF Supply Division as procurer, World Bank treasury and guarantee."
+
+findings:
+  - finding_id: dalberg2021gavi-f1
+    policy_case_id: dalberg2021gavi-pc1
+    research_question: "Did the advance market commitment accelerate new product R&D?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: qualitative_mechanism
+    principal_result: "The evaluation found no evidence that the AMC accelerated new-product R&D: the one new compliant product reached market about five years later than expected, pipeline progress did not speed up after 2010 and manufacturers did not describe a catalytic effect."
+    mechanism: "The design prioritised scaling incumbent supply over attracting earlier-stage entrants, and the Gavi market is only about a tenth of global PCV value."
+    conditions: "Late-stage incumbent products at launch; AMC objective did not specify whether acceleration meant faster pipeline or new entrants."
+    limitations: "Interview- and document-based; signalling effects on firms entering the pipeline cannot be quantified."
+    design_features_tested: []
+    source_location: "Executive Summary, Conclusions on Objective 1, p. 6"
+    strategic_choices: [catch_up, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: dalberg2021gavi-f2
+    policy_case_id: dalberg2021gavi-pc1
+    research_question: "Did the advance market commitment scale up manufacturing capacity, and was that additional?"
+    pillar: tools
+    outcome_id: production_capacity
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Supply to Gavi markets rose from about 3 million to about 150 million doses a year between 2010 and 2017, with incumbents investing around USD 500 million in capacity, but these investments were at least partly planned before the pilot and full ramp-up took until 2015-16, with early supply delays."
+    mechanism: "Guaranteed prices and volumes increased manufacturer confidence in demand."
+    conditions: "Two incumbent suppliers with licensed products; donor-backed single buyer."
+    limitations: "Additionality of the capacity investment is not established; no counterfactual."
+    design_features_tested: []
+    source_location: "Executive Summary, Conclusions on Objective 2, p. 6"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: dalberg2021gavi-f3
+    policy_case_id: dalberg2021gavi-pc1
+    research_question: "Did the advance market commitment create price competition?"
+    pillar: tools
+    outcome_id: procurement_efficiency
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: qualitative_mechanism
+    principal_result: "The pilot was relatively ineffective at driving price competition, attributed to the late entry of the third supplier and a subsidy tied to dose volumes rather than price per dose."
+    mechanism: "Volume-linked subsidies reward incumbents for supplying, not for cutting prices; without an entrant, competitive pressure was weak."
+    conditions: "Stakeholders disagreed on whether low stable prices or falling prices were the goal."
+    limitations: "No counterfactual price path; the report notes the efficiency against a normal programme cannot be analysed (p. 8)."
+    design_features_tested: [{feature: competition_discipline, result: "Subsidy linked to volume not price, plus delayed entry, produced little downward price pressure (pp. 7-8)."}]
+    source_location: "Executive Summary, Conclusions on Objective 2 and tactical lessons, pp. 7-8"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: dalberg2021gavi-f4
+    policy_case_id: dalberg2021gavi-pc1
+    research_question: "Did the advance market commitment accelerate uptake through its intended mechanism?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Uptake across Gavi countries was faster than for comparator vaccines, but demand might plausibly have been high without an AMC, country decision-makers were largely unaware of it, and uptake did not respond to its predictable long-term prices as the theory of change assumed."
+    mechanism: "Disease burden, Gavi advocacy, co-financing and short-term supply availability drove introductions; the AMC contributed through supply and lower prices to Gavi."
+    conditions: "Gavi had committed to offering PCV in 2006, before the pilot."
+    limitations: "Comparator vaccines are imperfect counterfactuals; attribution to the AMC versus co-financing not separable."
+    design_features_tested: []
+    source_location: "Executive Summary, Conclusions on Objectives 3 and 4, pp. 7-8; fn. 4, p. 7"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: dalberg2021gavi-f5
+    policy_case_id: dalberg2021gavi-pc1
+    research_question: "How does administrator capacity, such as demand forecasting, affect a demand-pull instrument?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Structurally optimistic Gavi/UNICEF demand forecasts imposed inventory costs on manufacturers and eroded their confidence, undermining the lever an AMC depends on; cumbersome legal structures and a costly treasury arrangement added transaction costs."
+    mechanism: "A demand-pull instrument works only if suppliers believe the buyer's volume signals."
+    conditions: "Applies to any offtake or AMC where the public buyer forecasts demand."
+    limitations: "Based on stakeholder interviews; magnitude of efficiency loss not quantified."
+    design_features_tested: [{feature: administrative_burden, result: "Legal structures perceived as very cumbersome, raising transaction costs and reducing flexibility (p. 8)."}]
+    source_location: "Executive Summary, Conclusions on Objective 2 and tactical lessons, pp. 6-8"
+    strategic_choices: [accelerate, partner]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: dalberg2021gavi-e1
+    finding_id: dalberg2021gavi-f2
+    outcome_measure: "Annual PCV supply to Gavi-73 markets"
+    treatment_measure: "PCV AMC pilot period (no counterfactual)"
+    estimate: 150
+    unit: "million doses per year (2017), up from 3 million in 2010"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Gavi-73 cohort"
+    estimation_method: "Programme supply data"
+    specification: ""
+    time_horizon: "2010-2017"
+    baseline: "3 million doses per year in 2010"
+    geography: WLD
+    technology: pharmaceuticals_vaccines
+    transferability: "Descriptive; not attributable to the AMC alone."
+    source_location: "Executive Summary, Conclusions on Objective 2, p. 6"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Executive Summary, Conclusions on Objective 2, printed p. 6 (3 million doses 2010 to 150 million 2017; printed page equals PDF page in the copy checked)"

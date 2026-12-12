@@ -1,0 +1,281 @@
+study:
+  study_id: gao2015electricity
+  title: "Electricity Generation Projects: Additional Data Could Improve Understanding of the Effectiveness of Tax Expenditures"
+  authors: ["U.S. Government Accountability Office"]
+  year: 2015
+  journal_or_publisher: "U.S. Government Accountability Office, GAO-15-302"
+  doi: ""
+  working_paper_id: "GAO-15-302"
+  url: "https://www.gao.gov/products/gao-15-302"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A GAO review, requested by Congress, of state and federal support for utility-scale (at least 1 MW) power plants
+    over fiscal years 2004-2013. It tallies federal outlays, loan programs and tax expenditures, surveys state
+    regulators about renewable portfolio standards and cost-recovery rules, interviews developers and financiers, and
+    uses NREL's System Advisor Model to simulate how a hypothetical solar and a hypothetical wind project respond to a
+    smaller investment tax credit or no production tax credit. Its central evaluative point is negative: the two
+    largest credits (ITC and PTC) cost an estimated $11.5 billion over the decade, yet IRS collects no project-level
+    data that would show how much capacity they supported, so their effectiveness cannot be judged. The modelling
+    indicates the credits are large relative to developer returns and that their value flows partly into lower
+    power purchase prices, but it is a calculation for stylised projects, not an observed effect.
+  research_designs: [government_audit_evaluation, descriptive_statistics, project_finance_model, qualitative]
+  primary_design: government_audit_evaluation
+  pillars: [tools, institutions]
+  themes: [additionality, complementarity]
+  countries: [USA]
+  technologies: [solar, wind, clean_energy_general]
+  study_period: "FY2004-FY2013"
+  funding_conflicts: "Congressional audit agency; report requested by members of Congress. DOE, Treasury and USDA did not provide formal comments."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.gao.gov/products/gao-15-302", "https://www.gao.gov/assets/d15302.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Request NR2-058. curl got HTTP 403 from gao.gov; the full PDF was retrieved with WebFetch (saved binary) and converted with pdftotext. Read Highlights, pp. 16-18 (Section 1603 outlays), pp. 26-28 (ITC/PTC data gaps, prior GAO recommendations), pp. 33-36 (Tables 2 and 3 modelling, state RPS constraints). Printed page = PDF page minus 6. Appendix VIII modelling details not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "The data-gap finding is a documented fact; the effect of reducing credits rests on a stylised project-finance simulation, not observed behaviour."}
+    identification_strategy: {rating: not_applicable, note: "No identification strategy; audit plus engineering-finance modelling."}
+    measurement_quality: {rating: moderate, note: "Outlay data are programme records; forgone revenue figures are Treasury/JCT estimates; capacity supported by credits is unmeasured by construction."}
+    counterfactual_credibility: {rating: low, note: "Modelled counterfactual holds investor returns or PPA prices fixed and ignores equipment-cost and finance-structure responses."}
+    sample_coverage: {rating: high, note: "All federal programmes and tax expenditures supporting utility-scale generation in FY2004-2013; state survey of regulatory commissions."}
+    statistical_uncertainty: {rating: not_applicable, note: "No statistical estimation; modelling results reported as ranges across finance structures."}
+    robustness: {rating: low, note: "Two hypothetical projects and three finance structures; GAO states results are not predictions."}
+    external_validity: {rating: moderate, note: "Pre-IRA credit design (ITC 30 vs 10 percent, PTC 2.3 c/kWh); the data-collection gap persisted into the IRA era per later GAO work."}
+    transparency_reproducibility: {rating: moderate, note: "Model (SAM) and assumptions described in an appendix; stakeholder-derived parameters."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent legislative audit."}
+    neis_relevance: {rating: high, note: "Directly on whether US production and investment credits can be shown to be additional."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Interviewed stakeholders (developers, financiers) have an interest in continued credits."}
+    policy_endogeneity: {level: not_applicable, note: "No observed effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No observed effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No regression."}
+    pre_trend_violation: {level: not_applicable, note: "No panel comparison."}
+    anticipation_effects: {level: not_applicable, note: "No event analysis."}
+    treatment_heterogeneity: {level: some_concerns, note: "Two representative projects cannot capture heterogeneity in costs, resources and state policies."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit-level sample of projects for the credits."}
+    publication_bias: {level: low, note: "Requested audit published regardless of findings."}
+    model_dependence: {level: high, note: "Return and PPA-price effects depend entirely on assumed costs, target returns and finance structures."}
+  us_applicability: {rating: high, note: "About the US ITC/PTC themselves; the project-level data gap remained unaddressed under the IRA (see gao2025energyrelated)."}
+
+policy_cases:
+  - policy_case_id: gao2015electricity-pc1
+    program: "Federal energy investment tax credit (ITC, IRC section 48) and renewable electricity production tax credit (PTC, IRC section 45) for utility-scale generation"
+    legislation: ["IRC 45 PTC", "IRC 48 ITC"]
+    instrument_ids: [investment_tax_credit, production_tax_credit]
+    objective: "Encourage development of new renewable utility-scale electricity generation."
+    rationales: [environmental_externalities]
+    rationale_evidence: "Assumed; GAO does not assess the rationale and notes that without project-level data the effectiveness of the credits cannot be evaluated."
+    barriers: [operating_cost_disadvantage, high_upfront_capital, high_cost_of_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [solar, wind]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2004-2013 (review period)"
+    policy_intensity: "Estimated $11.5 billion forgone revenue for ITC and PTC, 2004-2013; annual forgone revenue rose from $870 million to $2.8 billion over the last five years"
+    eligibility: "Taxpaying owners of qualifying renewable facilities; PTC per kWh for 10 years, ITC as a share of investment cost"
+    conditionality: "None beyond eligibility; credits claimed as aggregate line items on Forms 3468 and 8835"
+    design_features: [review_mechanism, technology_neutrality, duration]
+    complementary_policies: "State renewable portfolio standards creating demand; state cost-recovery regulation; accelerated depreciation; Section 1603 cash grants 2009-2012"
+    institutional_arrangements: "IRS administers through ordinary tax filing; no agency charged with evaluating outcomes; taxpayer confidentiality (IRC 6103) limits data sharing"
+  - policy_case_id: gao2015electricity-pc2
+    program: "Treasury Section 1603 payments in lieu of tax credits (Recovery Act) and other federal outlay programmes for utility-scale generation"
+    legislation: ["ARRA Section 1603"]
+    instrument_ids: [capital_grant]
+    objective: "Provide cash in lieu of ITC/PTC when tax equity was scarce during the recession."
+    rationales: [financial_market_failure, environmental_externalities]
+    rationale_evidence: "Stakeholders told GAO private capital was scarce after 2008; GAO does not test this."
+    barriers: [limited_access_to_finance]
+    country: USA
+    geographic_scale: national
+    technologies: [solar, wind, clean_energy_general]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2009-2012 (placed in service by 2011, applications by October 2012)"
+    policy_intensity: "$16.8 billion total federal outlays FY2004-2013, 99 percent from Section 1603; cash up to 30 percent of eligible cost"
+    eligibility: "For-profit taxpaying entities; public power and cooperatives excluded"
+    conditionality: ""
+    design_features: [eligibility, sunset_clause]
+    complementary_policies: "State RPSs"
+    institutional_arrangements: "Treasury programme with project-level application data"
+
+findings:
+  - finding_id: gao2015electricity-f1
+    policy_case_id: gao2015electricity-pc1
+    research_question: "Can the additionality and cost-effectiveness of US production and investment tax credits be evaluated?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The ITC and PTC, the two largest tax expenditures for utility-scale generation, cost an estimated $11.5 billion over 2004-2013, but the generating capacity they supported is unknown because IRS collects credit claims as aggregate line items and has no project-level data for the PTC; GAO concludes Congress cannot evaluate their effectiveness."
+    mechanism: "IRS collects only what tax administration requires, confidentiality rules limit release, and IRS said it would not collect more unless directed by Congress."
+    conditions: "Applies to uncapped tax credits administered through ordinary returns; outlay and loan programmes did collect project data."
+    limitations: "Process finding; says nothing directly about whether the credits worked."
+    design_features_tested: [{feature: review_mechanism, result: "No project-level reporting; GAO's matter for Congress (direct IRS to collect and report ITC and PTC project data) went unadopted."}]
+    source_location: "Highlights; pp. 26-27"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gao2015electricity-f2
+    policy_case_id: gao2015electricity-pc2
+    research_question: "How much capacity did federal cash support for renewables reach?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Federal outlays of $16.8 billion, almost all through Section 1603, went to projects totalling over 29,000 MW of new renewable capacity; in its first five years the programme reached 1,073 utility-scale projects with 28,309 MW."
+    mechanism: "Cash in lieu of credits substituted for scarce tax equity after the financial crisis."
+    conditions: "Recession-era tax-equity shortage; 2009-2012 window."
+    limitations: "Capacity supported is an activity measure, not additional capacity; projects may have been built with the credits anyway."
+    design_features_tested: []
+    source_location: "p. 16; p. 18 and footnote 34"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gao2015electricity-f3
+    policy_case_id: gao2015electricity-pc1
+    research_question: "How pivotal are the credits for the viability of renewable projects?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "In GAO's SAM simulations, with PPA prices held fixed, cutting the solar ITC from 30 to 10 percent lowered developer returns by 39-76 percent, and removing the PTC lowered wind developer returns by 68-109 percent, implying the credits are large relative to project margins."
+    mechanism: "Credits raise after-tax returns; tax equity partnership flips monetise them."
+    conditions: "Two hypothetical projects (100 MW solar PV, 150 MW wind), three finance structures, 10 percent developer target return, accelerated depreciation retained."
+    limitations: "Not an observed effect; no equipment-cost or finance-structure response; pivotality for a stylised project does not show that actual credited projects were marginal."
+    design_features_tested: [{feature: generosity, result: "A lower ITC rate (10 vs 30 percent) cuts modelled solar returns sharply."}]
+    source_location: "pp. 33-34, Table 2, p. 34"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gao2015electricity-f4
+    policy_case_id: gao2015electricity-pc1
+    research_question: "Who captures the value of production and investment credits?"
+    pillar: tools
+    outcome_id: consumer_prices
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "Holding developer returns fixed, PPA prices would have to rise 20-27 percent for the solar project with the lower ITC and 32-62 percent for the wind project without the PTC; most stakeholders said lower PPA prices enabled by federal support were passed to retail customers."
+    mechanism: "Credits lower developers' required PPA prices; regulated retail rates pass PPA costs through."
+    conditions: "States with binding RPS targets and cost recovery; same model assumptions as Table 2."
+    limitations: "Pass-through rests on stakeholder statements and model assumptions, not price data."
+    design_features_tested: []
+    source_location: "Highlights; p. 35, Table 3"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gao2015electricity-f5
+    policy_case_id: gao2015electricity-pc1
+    research_question: "Do federal credits depend on state demand policies to drive deployment?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "Developers combined state RPS demand, which secured long-term PPAs, with federal cost support; GAO judges that the effect of reducing federal support would depend on state responses, because states that had met their RPS or capped retail price increases would not absorb higher PPA prices."
+    mechanism: "RPS creates the buyer; federal credits lower the price; retail price caps limit pass-through of reduced support."
+    conditions: "Four of 24 responding commissions reported their investor-owned utilities had met or exceeded RPS targets."
+    limitations: "Survey and interview evidence; no estimate of the interaction."
+    design_features_tested: []
+    source_location: "Highlights; p. 36 and Figure 4"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: gao2015electricity-e1
+    finding_id: gao2015electricity-f1
+    outcome_measure: "Estimated forgone federal revenue from the ITC and PTC for utility-scale generation"
+    treatment_measure: "ITC and PTC"
+    estimate: 11.5
+    unit: "billion US dollars, FY2004-2013 cumulative"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "GAO compilation of Treasury/JCT tax expenditure estimates"
+    specification: ""
+    time_horizon: "FY2004-2013"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Pre-IRA credit levels."
+    source_location: "p. 26"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at GAO-15-302 p. 26 ($11.5 billion forgone revenue, ITC and PTC, 2004-2013)"
+  - estimate_id: gao2015electricity-e2
+    finding_id: gao2015electricity-f2
+    outcome_measure: "New renewable generating capacity of projects receiving federal outlays"
+    treatment_measure: "Federal outlays, 99 percent Section 1603"
+    estimate: 29000
+    unit: "MW (reported as 'over 29,000 MW'); supported, not additional"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Programme records"
+    specification: ""
+    time_horizon: "FY2004-2013"
+    baseline: "$16.8 billion in outlays"
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "p. 18"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at GAO-15-302 p. 18 ($16.8 billion outlays supported over 29,000 MW; Treasury 1603 program 99 percent)"
+  - estimate_id: gao2015electricity-e3
+    finding_id: gao2015electricity-f3
+    outcome_measure: "Decrease in developer returns for a 150 MW wind project without the PTC"
+    treatment_measure: "Elimination of the 2.3 c/kWh PTC, PPA price held constant"
+    estimate: 109
+    unit: "percent decrease in developer returns (upper end of the reported 68-109 percent range)"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "One hypothetical project, three finance structures"
+    estimation_method: "NREL System Advisor Model"
+    specification: "Range 68-109 percent across single-owner, all-equity flip and leveraged flip structures; not a confidence interval"
+    time_horizon: "Project life"
+    baseline: "PTC at 2.3 c/kWh, 10 percent developer target return"
+    geography: USA
+    technology: wind
+    transferability: "Stylised project; GAO says results are not predictions."
+    source_location: "p. 34, Table 2"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at GAO-15-302 p. 34, Table 2 (wind 150 MW, 68-109%) and p. 33-34 text with notes 79-80 (2.3 c/kWh PTC, constant PPA prices, 10 percent target return)"

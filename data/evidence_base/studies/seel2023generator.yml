@@ -1,0 +1,258 @@
+study:
+  study_id: seel2023generator
+  title: "Generator Interconnection Costs to the Transmission System - Summary Briefing"
+  authors: ["Seel, Joachim", "Mulvaney Kemp, Julie", "Rand, Joseph", "Gorman, Will", "Millstein, Dev", "Kahrl, Fritz", "Wiser, Ryan H."]
+  year: 2023
+  journal_or_publisher: "Lawrence Berkeley National Laboratory"
+  doi: ""
+  working_paper_id: ""
+  url: "https://eta-publications.lbl.gov/publications/generator-interconnection-costs"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "Interconnection Cost Analysis in the PJM Territory (LBNL, 2023)", url: "https://emp.lbl.gov/publications/interconnection-cost-analysis-pjm", relation: companion_report}
+    - {label: "Gorman et al., Grid connection barriers to renewable energy deployment in the United States, Joule (2025; online 2024)", url: "https://emp.lbl.gov/interconnection_costs", relation: later_peer_reviewed_synthesis}
+  summary: >-
+    A June 2023 Berkeley Lab briefing that pulls together its region-by-region analyses of generator interconnection
+    cost estimates for MISO, PJM, SPP, NYISO and ISO-NE, built by hand-scraping more than 2,500 project-level
+    interconnection studies. It is descriptive. Average estimated costs per kW rose in every region, often doubling
+    for projects that completed all studies and rising more for projects still in the queue. Broader network upgrades
+    triggered by new requests, not local connection works, drive the increase, and projects that withdrew faced the
+    highest costs. Solar, wind and storage face higher costs than gas plants, which the authors attribute
+    (as a hypothesis) to weaker rural transmission. Developers can learn costs only by entering the queue. The
+    briefing documents an infrastructure barrier that participant-funding rules place on individual generators; it
+    does not estimate how many projects the costs caused to fail.
+  research_designs: [descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [institutions, tools]
+  themes: [sequencing, complementarity]
+  countries: [USA]
+  technologies: [electric_grid, solar, wind, batteries, gas]
+  study_period: "2000-2023"
+  funding_conflicts: "Funded by the U.S. Department of Energy (Interconnection Innovation e-Xchange, i2X) under contract DE-AC02-05CH11231. No industry funding stated."
+  full_text_availability: open_access
+  sources_consulted: ["https://emp.lbl.gov/interconnection_costs", "https://eta-publications.lbl.gov/publications/generator-interconnection-costs", "https://eta-publications.lbl.gov/sites/default/files/berkeley_lab_interconnection_cost_webinar.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Request NR2-062. The request pointed to the LBNL landing page for several regional briefs; this record covers the cross-region Summary Briefing (June 2023), located via web search and the eta-publications page, PDF downloaded with curl. Read slides 3, 7, 9, 12-14, 26 (summary), 50 (NYISO withdrawals), 56-58 (PJM) and 67 (MISO). Regional cost figures in slides 12-14 are charts not readable as text, so estimates are taken only from slide text. Overlaps corpus johnston2026grid and rand2026queued."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Descriptive; no causal claim about the effect of costs on withdrawal."}
+    identification_strategy: {rating: not_applicable, note: "No identification."}
+    measurement_quality: {rating: moderate, note: "Most recent study estimates, not realised costs; definitions of network versus POI costs differ across ISOs; real 2022 dollars per kW-AC."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: moderate, note: "2,500+ projects in five ISOs (86 percent of PJM requests, about half in MISO, 44 percent NYISO, at least 47 percent ISO-NE); CAISO, ERCOT and most non-ISO regions excluded."}
+    statistical_uncertainty: {rating: low, note: "Averages of skewed distributions; few dispersion measures in summary slides."}
+    robustness: {rating: moderate, note: "Pattern of rising costs consistent across five regions and request statuses."}
+    external_validity: {rating: moderate, note: "Pre-FERC Order 2023 queue rules; ERCOT's connect-and-manage approach differs."}
+    transparency_reproducibility: {rating: high, note: "Cleaned project-level data published under CC BY 4.0."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; DOE-funded national lab analysis."}
+    neis_relevance: {rating: high, note: "Documents a binding infrastructure barrier to deployment that credits do not address."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Cost estimates exist only for projects that reached studies; recent entrants and some early withdrawals are missing."}
+    policy_endogeneity: {level: not_applicable, note: "No policy effect estimated."}
+    reverse_causality: {level: some_concerns, note: "High costs and withdrawal are associated, but withdrawals also raise costs for remaining projects via restudies."}
+    omitted_variables: {level: some_concerns, note: "Technology cost differences may reflect location rather than technology."}
+    pre_trend_violation: {level: not_applicable, note: "No before-after design."}
+    anticipation_effects: {level: not_applicable, note: "No policy event."}
+    treatment_heterogeneity: {level: some_concerns, note: "Means are driven by a long right tail of very costly projects."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Complete projects are survivors with lower costs."}
+    publication_bias: {level: low, note: "Lab series publishing all studied regions."}
+    model_dependence: {level: low, note: "Simple averages."}
+  us_applicability: {rating: high, note: "US transmission interconnection directly."}
+
+policy_cases:
+  - policy_case_id: seel2023generator-pc1
+    program: "ISO/RTO generator interconnection procedures with participant funding of network upgrades (MISO, PJM, SPP, NYISO, ISO-NE)"
+    legislation: ["FERC Order 2003", "FERC Order 2023"]
+    instrument_ids: [market_design_reform, electricity_infrastructure]
+    objective: "Connect new generation reliably while assigning the cost of required transmission upgrades."
+    rationales: [public_goods_infrastructure, coordination_failure]
+    rationale_evidence: "The briefing documents the barrier (rising, opaque network upgrade costs assigned to individual generators) but does not test remedies."
+    barriers: [infrastructure_constraint, regulatory_uncertainty, permitting_delay]
+    country: USA
+    geographic_scale: subnational
+    technologies: [electric_grid, solar, wind, batteries, gas]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2000-2023"
+    policy_intensity: ""
+    eligibility: "New generators and storage of all technologies requesting transmission interconnection"
+    conditionality: "Developers usually pay assigned network upgrades in the ISOs studied"
+    design_features: [administrative_burden, predictability]
+    complementary_policies: "Federal tax credits and state RPSs drive the queue; FERC interconnection rulemaking (2021 ANOPR, 2022 NOPR); DOE i2X"
+    institutional_arrangements: "ISOs/RTOs run serial or cluster impact studies; cost estimates published only in study documents"
+
+findings:
+  - finding_id: seel2023generator-f1
+    policy_case_id: seel2023generator-pc1
+    research_question: "Is grid interconnection becoming a cost barrier to deploying new generation?"
+    pillar: tools
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Average estimated interconnection costs rose in all five regions studied; in PJM they nearly quadrupled from $72/kW (2000-2019) to $275/kW (2020-2022), and in MISO more than doubled from $104/kW to $273/kW (2019-2021)."
+    mechanism: "Queue growth means each new request triggers more transmission violations requiring upgrades."
+    conditions: "Study estimates in real 2022 dollars, all request statuses pooled."
+    limitations: "Estimates rather than realised costs; pooled averages skewed by withdrawn projects."
+    design_features_tested: []
+    source_location: "slide 12 (PDF p. 12); slide 56 (PDF p. 56) (PJM); slide 67 (PDF p. 67) (MISO)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: seel2023generator-f2
+    policy_case_id: seel2023generator-pc1
+    research_question: "What drives rising interconnection costs: local connection works or the shared network?"
+    pillar: tools
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Broader network upgrades, not point-of-interconnection works, account for most of the recent increase; in PJM local costs stayed around $12-13/kW for complete and active projects while network costs for active projects rose from $15 to $227/kW."
+    mechanism: "Shared transmission deficits are charged to whichever generator triggers the violation, so a public-good investment is financed project by project."
+    conditions: "ISOs where developers pay network upgrades; ERCOT's connect-and-manage regime has lower costs."
+    limitations: "Cost-component definitions vary by ISO; ISO-NE components available for only about half of projects."
+    design_features_tested: []
+    source_location: "slide 13 (PDF p. 13); slide 57 (PDF p. 57) (PJM)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: seel2023generator-f3
+    policy_case_id: seel2023generator-pc1
+    research_question: "Do high interconnection costs coincide with projects failing to reach construction?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Withdrawn projects carry the highest estimated costs (in PJM $531/kW versus $73/kW for complete projects over the past five years), only 21 percent of requested projects (14 percent of capacity) are ultimately built, and many high-cost projects withdraw; but in NYISO onshore wind withdrawals do not appear cost-driven."
+    mechanism: "Costs revealed only after lengthy studies lead developers to exit; exits trigger restudies."
+    conditions: "Varies by region and technology."
+    limitations: "Association only; withdrawal has many causes (speculative requests, permitting, offtake)."
+    design_features_tested: [{feature: predictability, result: "Costs not known before entering the queue."}]
+    source_location: "slide 3 (PDF p. 3); slide 50 (PDF p. 50) (NYISO); slide 56 (PDF p. 56) (PJM)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: seel2023generator-f4
+    policy_case_id: seel2023generator-pc1
+    research_question: "Does the interconnection barrier fall harder on clean technologies?"
+    pillar: tools
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Renewables and storage face higher interconnection costs than gas; in PJM recent applicants' averages were $385/kW offshore wind, $335/kW storage, $253/kW solar and $136/kW onshore wind versus $129/kW gas, and across regions completed solar projects' costs equal 5-10 percent of capex (20-40 percent for withdrawn)."
+    mechanism: "Authors hypothesise renewables sit in rural areas with weaker transmission."
+    conditions: "Offshore wind figures exclude offshore transmission."
+    limitations: "Location and technology confounded; hypothesis untested."
+    design_features_tested: []
+    source_location: "slide 14 (PDF p. 14); slide 58 (PDF p. 58) (PJM)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: seel2023generator-f5
+    policy_case_id: seel2023generator-pc1
+    research_question: "Do regulators and developers have the information needed to manage interconnection costs?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Reliable cost estimates are available only after entering the queue, are rarely in usable formats, CAISO does not disclose project-level costs, and assembling the data took 400-500 person-hours of manual scraping per region; the authors say FERC and legislators lack a clear understanding of cost dynamics."
+    mechanism: "No standard public reporting; ISOs remove older study documents."
+    conditions: "As of 2023; i2X asked EIA to collect data regularly."
+    limitations: "Process observation."
+    design_features_tested: [{feature: review_mechanism, result: "No systematic cost reporting for interconnection."}]
+    source_location: "slide 7 (PDF p. 7); slide 9 (PDF p. 9)"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: seel2023generator-e1
+    finding_id: seel2023generator-f1
+    outcome_measure: "Average estimated interconnection cost, PJM, all request statuses"
+    treatment_measure: "Recent period (2020-2022) versus 2000-2019"
+    estimate: 275
+    unit: "US dollars (2022) per kW-AC"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "1,127 PJM projects (full sample)"
+    estimation_method: "Mean of most recent study cost estimates"
+    specification: ""
+    time_horizon: "Study years 2020-2022"
+    baseline: "$72/kW in 2000-2019"
+    geography: USA
+    technology: electric_grid
+    transferability: "PJM-specific."
+    source_location: "slide 56 (PDF p. 56)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at slide 56 ($72/kW 2000-2019 to $275/kW 2020-2022); sample 1127 projects and real 2022$/kW-AC on methods slides"
+  - estimate_id: seel2023generator-e2
+    finding_id: seel2023generator-f1
+    outcome_measure: "Average estimated interconnection cost, MISO, all request statuses"
+    treatment_measure: "Recent period (2019-2021) versus 2000-2018"
+    estimate: 273
+    unit: "US dollars (2022) per kW-AC"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Nearly 50 percent of MISO requests over the past decade"
+    estimation_method: "Mean of most recent study cost estimates"
+    specification: ""
+    time_horizon: "Study years 2019-2021"
+    baseline: "$104/kW in 2000-2018"
+    geography: USA
+    technology: electric_grid
+    transferability: "MISO-specific."
+    source_location: "slide 67 (PDF p. 67)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at slide 67 ($104/kW 2000-2018 to $273/kW 2019-2021)"
+  - estimate_id: seel2023generator-e3
+    finding_id: seel2023generator-f3
+    outcome_measure: "Average estimated interconnection cost of withdrawn PJM projects"
+    treatment_measure: "Withdrawn versus complete projects, past five years"
+    estimate: 531
+    unit: "US dollars (2022) per kW-AC"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Mean of most recent study cost estimates"
+    specification: ""
+    time_horizon: "Past five years (to 2022)"
+    baseline: "$73/kW for complete projects"
+    geography: USA
+    technology: electric_grid
+    transferability: ""
+    source_location: "slide 56 (PDF p. 56)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at slide 56 (withdrawn $531/kW vs complete $73/kW, past five years)"

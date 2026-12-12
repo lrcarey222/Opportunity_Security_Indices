@@ -1,0 +1,180 @@
+study:
+  study_id: heiland2021export
+  title: "Export market risk and the role of state credit guarantees"
+  authors: ["Heiland, Inga", "Yalcin, Erdal"]
+  year: 2021
+  journal_or_publisher: "International Economics and Economic Policy 18(1): 25-72"
+  doi: "10.1007/s10368-020-00466-2"
+  working_paper_id: "CESifo Working Paper 5176"
+  url: "https://link.springer.com/content/pdf/10.1007/s10368-020-00466-2.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CESifo Working Paper No. 5176 (2015)", url: "https://www.cesifo.org/DocDL/cesifo1_wp5176.pdf", relation: earlier_working_paper}
+    - {label: "Published online 2 June 2020 (issue dated 2021)", url: "https://doi.org/10.1007/s10368-020-00466-2", relation: published_version}
+  summary: "The paper asks why Germany's Hermes export credit guarantees affect exports, not just whether they do. A model links the state's advantage to costly risk diversification and liquidity management by private lenders, and to better recovery of foreign claims. The data join all single-transaction Hermes covers for 2000-2010 to the monthly Ifo Business Survey for about 4,000 firms. With firm averages (Mundlak-Chamberlain probit) and lagged demand controls, a guarantee raises the chance a firm reports an above-normal stock of foreign orders by about 1.2 percentage points. That is far smaller than the pooled estimate, and the linear fixed-effects version is marginally insignificant. The effect is larger for small, cash-poor firms, when interbank rates are high, and for large contracts. Some of these interactions weaken in the linear model. The authors do not claim causality, since rejected applicants are unobserved. The scheme has run an accumulated surplus over 60 years."
+  research_designs: [observational_regression, theoretical, descriptive_statistics]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [additionality]
+  countries: [DEU]
+  technologies: [manufacturing_general, machinery]
+  study_period: "2000-2010"
+  funding_conflicts: "Not reported. Euler Hermes, the scheme administrator, supplied the transaction data."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1007/s10368-020-00466-2", "https://link.springer.com/content/pdf/10.1007/s10368-020-00466-2.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located via OpenAlex; read the open-access published Springer PDF (2021, 18:25-72): abstract, introduction, Sections 4.1-4.5 (data, identification, Tables 3-6 text) and conclusion. Table 3 columns were misaligned in text extraction; estimates use values stated in the Section 4.5.1 text."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Authors decline to interpret the average effect causally; guarantee take-up and export orders are jointly driven by projects."}
+    identification_strategy: {rating: low, note: "Within-firm variation with survey demand controls; no rejected-applicant counterfactual."}
+    measurement_quality: {rating: moderate, note: "Outcome is a qualitative survey answer (foreign order stock above normal), not export values."}
+    counterfactual_credibility: {rating: low, note: "Comparison is the same firm in months without cover."}
+    sample_coverage: {rating: moderate, note: "684 Hermes users matched (13 percent of single-transaction users); survey skews to manufacturing."}
+    statistical_uncertainty: {rating: moderate, note: "Robust SEs; interaction effects assessed graphically with 90 percent bands."}
+    robustness: {rating: moderate, note: "Conditional logit and LPM checks; several interactions lose significance in LPM."}
+    external_validity: {rating: moderate, note: "One OECD export credit agency; mechanism plausibly general."}
+    transparency_reproducibility: {rating: low, note: "Confidential Euler Hermes and Ifo microdata."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Additionality and targeting of export credit."}
+  bias_risks:
+    selection_bias: {level: high, note: "Firms apply when they have a large foreign project in hand."}
+    policy_endogeneity: {level: some_concerns, note: "Cover granted on project assessment that the econometrician does not observe."}
+    reverse_causality: {level: high, note: "Foreign orders prompt guarantee applications; authors acknowledge simultaneity."}
+    omitted_variables: {level: some_concerns, note: "Survey demand indicators may not capture project-specific shocks."}
+    pre_trend_violation: {level: unclear, note: "No event-time analysis."}
+    anticipation_effects: {level: some_concerns, note: "Orders may be recorded before shipment-defined treatment window."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effect varies by firm finance, contract size and interbank rates; this heterogeneity is the paper's focus."}
+    spillovers_to_controls: {level: not_applicable, note: "Within-firm comparison."}
+    survivorship_bias: {level: some_concerns, note: "Only firms continuously in the survey 2000-2010."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: some_concerns, note: "Interaction effects in nonlinear models are sensitive; LPM weakens them."}
+  us_applicability: {rating: moderate, note: "Relevant to EXIM guarantee targeting (e.g. small exporters, large risky projects), though German Hermes cover and the survey outcome differ from US practice."}
+
+policy_cases:
+  - policy_case_id: heiland2021export-pc1
+    program: "German federal export credit guarantees (Hermes cover), single-transaction policies administered by Euler Hermes"
+    legislation: []
+    instrument_ids: [export_credit, loan_guarantee]
+    objective: "Ease financial constraints on exporters of large, long-duration, risky export transactions."
+    rationales: [financial_market_failure]
+    rationale_evidence: "Modelled (costs of diversification, liquidity management and creditor coordination) and partly supported by heterogeneity in the data; the scheme's long-run surplus is used to argue private insurers are constrained, not that the state subsidises risk."
+    barriers: [limited_access_to_finance, high_cost_of_capital, commercial_uncertainty]
+    country: DEU
+    geographic_scale: national
+    technologies: [manufacturing_general, machinery]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2000-2010"
+    policy_intensity: "Covers granted for about two thirds of applied value 2000-2010; caps on risk per country and in total."
+    eligibility: "German exporters with defined export transactions; risk-rated by importer guarantor class."
+    conditionality: "Risk-compensating premia."
+    design_features: [risk_sharing, firm_size, targeting_precision]
+    complementary_policies: ""
+    institutional_arrangements: "State guarantee managed by a private mandatary (Euler Hermes) for the federal government."
+
+findings:
+  - finding_id: heiland2021export-f1
+    policy_case_id: heiland2021export-pc1
+    research_question: "Do export credit guarantees increase exports?"
+    pillar: tools
+    outcome_id: exports
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "A Hermes guarantee is associated with a small rise (about 1.2 percentage points) in the probability that a firm reports above-normal foreign orders. That is much smaller once firm heterogeneity is controlled, and marginally insignificant in a linear fixed-effects model."
+    mechanism: "Mitigated financial constraints on large, risky export transactions."
+    conditions: "German manufacturers using single-transaction cover, 2000-2010."
+    limitations: "Authors explicitly do not interpret estimates causally; qualitative survey outcome; no rejected-applicant control."
+    design_features_tested: []
+    source_location: "Section 4.5.1 and Table 3 cols 4, 8, 9, pp. 48-51"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: heiland2021export-f2
+    policy_case_id: heiland2021export-pc1
+    research_question: "Is the export effect of guarantees larger where credit constraints bind?"
+    pillar: tools
+    outcome_id: exports
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "The guarantee effect is larger for smaller firms and firms with low cash flow, working capital or tangible assets, and when interbank refinancing rates are high. This is consistent with a financing-constraint channel."
+    mechanism: "Guarantees lower the cost of external finance where private lenders face liquidity costs."
+    conditions: "Interbank-rate variation is concentrated around the 2008-09 crisis; a separate crisis dummy adds nothing."
+    limitations: "Interactions in nonlinear models; working-capital and tangibles interactions lose significance in the linear model."
+    design_features_tested: [{feature: firm_size, result: "Larger effect for small and financially dependent firms."}, {feature: targeting_precision, result: "Effect concentrated where private financing is tight, implying additionality is conditional."}]
+    source_location: "Section 4.5.2, Figs 4-5, pp. 51-54; robustness Section 4.5.3 and Table 6, pp. 56-57"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: heiland2021export-f3
+    policy_case_id: heiland2021export-pc1
+    research_question: "Does the state have a cost advantage for large values at risk and sovereign counterparties?"
+    pillar: tools
+    outcome_id: exports
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Larger covered contracts show a disproportionately stronger effect in the probit, but this non-linearity is insignificant in the LPM and conditional logit. The predicted state bargaining advantage is not supported: the effect is not larger, and is insignificantly smaller, when the importer's guarantor is a foreign state."
+    mechanism: "Hypothesised diversification and claim-recovery advantages of the state."
+    conditions: "Guarantor types pooled within firm-month, hampering estimation."
+    limitations: "Weak and model-dependent; authors flag pooling problem."
+    design_features_tested: []
+    source_location: "Section 4.5.2, Fig. 6 and Table 5, pp. 54-56; Section 4.5.3, pp. 56-57"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: heiland2021export-f4
+    policy_case_id: heiland2021export-pc1
+    research_question: "What is the fiscal cost of export credit guarantees?"
+    pillar: tools
+    outcome_id: net_fiscal_cost
+    effect_sign: not_applicable
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "Over about 60 years the German scheme's premia and recoveries have exceeded its claims, so it has not been a net fiscal cost on the authors' account."
+    mechanism: "Risk-compensating premia priced above expected losses."
+    conditions: "Long-run accounting balance; excludes the opportunity cost of state risk-bearing."
+    limitations: "Descriptive aggregate; does not value contingent liabilities or show additionality."
+    design_features_tested: []
+    source_location: "Abstract; Section 3, p. 42; Section 5, p. 58"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: heiland2021export-e1
+    finding_id: heiland2021export-f1
+    outcome_measure: "Probability of reporting a larger-than-usual stock of foreign orders (Ifo survey)"
+    treatment_measure: "Hermes guarantee in force (indicator)"
+    estimate: 0.012
+    unit: "average partial effect on probability (1.2 percentage points)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.006
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "210,258 firm-months"
+    estimation_method: "Mundlak-Chamberlain probit; average partial effects"
+    specification: "Table 3 col. 9 (APE of col. 4); 6 lags of demand and export expectations; year-month and sector dummies"
+    time_horizon: "Monthly, during cover period"
+    baseline: ""
+    geography: DEU
+    technology: manufacturing_general
+    transferability: "Survey-based outcome; not convertible to export values."
+    source_location: "Table 3, col. 9, p. 49; text p. 51"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 3, col. 9 (APE of col. 4), p. 49 (0.012**, SE 0.006, N 210,258); text p. 51 (1.2 percentage points)"

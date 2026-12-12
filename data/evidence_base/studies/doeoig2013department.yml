@@ -1,0 +1,159 @@
+study:
+  study_id: doeoig2013department
+  title: "The Department of Energy's $700 Million Smart Grid Demonstration Program Funded through the American Recovery and Reinvestment Act of 2009"
+  authors: ["U.S. Department of Energy Office of Inspector General"]
+  year: 2013
+  journal_or_publisher: "U.S. Department of Energy Office of Inspector General, Audit Report OAS-RA-13-08"
+  doi: ""
+  working_paper_id: "OAS-RA-13-08"
+  url: "https://www.energy.gov/sites/default/files/OAS-RA-13-08.pdf"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    The second OIG audit of DOE's Recovery Act smart grid spending (April 2011 to January 2013), covering the roughly
+    $700 million Smart Grid Demonstration Program of 42 cooperative agreements for regional grid demonstrations and
+    energy storage. Reviewing 11 projects with 9 recipients ($279 million, about 40 percent of programme Recovery Act
+    funds), it found reimbursements based on estimates rather than incurred costs, payments of about $2.4 million for
+    storage units a recipient never manufactured after hitting technology problems, a cost-share plan that counted
+    proceeds from a federally funded unit, recipients falling behind on required cost share without award
+    modification, and a $14 million award overlapping with ARPA-E funding for the same reported accomplishments.
+    Questioned costs totalled about $12.3 million; DOE had recovered about $6.6 million by issue. The causes were
+    weak financial review and cost-share monitoring. No technical or grid outcomes are assessed.
+  research_designs: [government_audit_evaluation]
+  primary_design: government_audit_evaluation
+  pillars: [institutions]
+  themes: [resilience]
+  countries: [USA]
+  technologies: [electric_grid, batteries]
+  study_period: "2009-2012"
+  funding_conflicts: "Statutory Inspector General audit under generally accepted government auditing standards; management concurred with the recommendations but disputed statements about the energy storage unit payments."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.energy.gov/sites/default/files/OAS-RA-13-08.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Request NR2-056. Free PDF from energy.gov via curl, converted with pdftotext; read the memorandum (pp. 1-3), Details of Finding (report pp. 1-6), Recommendations and Management Reaction (pp. 6-7) and Appendix 1 scope (p. 8). Appendix 3 management comments not read beyond the OIG summary. Page numbers are the report's own."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Financial compliance audit; no outcome effect claimed."}
+    identification_strategy: {rating: not_applicable, note: "Site visits, invoice testing, award-file review and interviews."}
+    measurement_quality: {rating: moderate, note: "Questioned costs documented by transaction testing; some amounts later revised after DOE review."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: moderate, note: "11 of 42 projects but about 40 percent of programme Recovery Act funds."}
+    statistical_uncertainty: {rating: not_applicable, note: "No estimation."}
+    robustness: {rating: not_applicable, note: "No estimation."}
+    external_validity: {rating: moderate, note: "Demonstration cooperative agreements administered through NETL; similar structures used by later DOE demonstration offices."}
+    transparency_reproducibility: {rating: moderate, note: "Scope and method stated; records not public."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent IG with management disagreement disclosed."}
+    neis_relevance: {rating: high, note: "Precedent for financial oversight risk in demonstration and grid grant programmes (OCED, GRIP)."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Projects selected for review were not a random sample."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No effect estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No effect estimate."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "No effect estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit-level outcome sample."}
+    publication_bias: {level: low, note: "IG reports are published regardless of findings."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "US federal demonstration programme; informs oversight design for current DOE demonstration and grid grants."}
+
+policy_cases:
+  - policy_case_id: doeoig2013department-pc1
+    program: "Smart Grid Demonstration Program (regional demonstrations and energy storage), DOE Office of Electricity Delivery and Energy Reliability"
+    legislation: ["ARRA", "EISA 2007", "EPAct 2005 Sec. 988"]
+    instrument_ids: [technology_demonstration_grant, electricity_infrastructure]
+    objective: "Demonstrate and advance smart grid technologies, including energy storage and advanced metering, through cost-shared cooperative agreements"
+    rationales: [knowledge_spillovers, public_goods_infrastructure]
+    rationale_evidence: "Assumed in statute; not examined by the audit."
+    barriers: [technical_uncertainty, performance_risk, high_upfront_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [electric_grid, batteries]
+    supply_chain_nodes: [Deployment, Components]
+    technical_maturity: demonstration
+    commercial_maturity: demonstration
+    industrial_maturity: first_commercial
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Awards from 2009-2010; audit April 2011-January 2013"
+    policy_intensity: "About $700 million Recovery Act funding for 42 cooperative agreements"
+    eligibility: "For-profit and non-profit entities; competitive funding opportunity and merit review"
+    conditionality: "At least 50 percent non-federal cost share required for demonstrations (EPAct 2005 Sec. 988); reimbursement of incurred costs only"
+    design_features: [competitive_allocation, risk_sharing, milestone_disbursement, review_mechanism]
+    complementary_policies: "Separate ARPA-E awards for related storage technology"
+    institutional_arrangements: "OE programme with award administration at NETL; no coordination with ARPA-E oversight"
+
+findings:
+  - finding_id: doeoig2013department-f1
+    policy_case_id: doeoig2013department-pc1
+    research_question: "Were demonstration funds paid only for incurred, supported costs?"
+    pillar: institutions
+    outcome_id: public_financial_exposure
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Three of nine reviewed recipients received reimbursements lacking support: two billed estimates rather than actual costs (overpayments of about $9.9 million) and one was paid about $2.4 million for storage units it never manufactured after finding reliability problems; total questioned costs were about $12.3 million."
+    mechanism: "Officials did not always obtain and review invoices and paid on commercial prices rather than tracked costs."
+    conditions: "Recovery Act surge in OE funding to about 33 times its FY2009 appropriation."
+    limitations: "DOE recovered about $6.6 million and planned to recover $5 million more; it judged $0.7 million allowable and disputed parts of the storage finding."
+    design_features_tested: [{feature: milestone_disbursement, result: "Payments were not tied to verified production; a recipient was paid for undelivered units for almost two years."}]
+    source_location: "Memorandum pp. 2-3; Details of Finding pp. 1-3, Reimbursements; Management Reaction p. 7"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: doeoig2013department-f2
+    policy_case_id: doeoig2013department-pc1
+    research_question: "Did recipients provide the private cost share that the risk-sharing design required?"
+    pillar: institutions
+    outcome_id: private_finance_mobilized
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "DOE approved a plan counting about $28 million of expected proceeds from a federally co-funded storage unit toward a $32.7 million cost share, and did not modify or restrict an award when another recipient fell behind its required contribution."
+    mechanism: "Cost-share provisions were not planned for, monitored or enforced, weakening the leverage and skin-in-the-game rationale for cost sharing."
+    conditions: "Applies to reviewed projects; one recipient reportedly caught up later (not verified by OIG)."
+    limitations: "Sales contract for the unit not yet signed; outcome of cost-share shortfalls not known at issue."
+    design_features_tested: [{feature: risk_sharing, result: "Cost-share rules were weakened in practice by counting federally funded proceeds and by non-enforcement."}]
+    source_location: "Details of Finding pp. 3-5, Cost-Share Contributions"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: doeoig2013department-f3
+    policy_case_id: doeoig2013department-pc1
+    research_question: "Did DOE coordinate across programmes funding the same firms and technologies?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "A recipient held a $14 million smart grid award and a $2 million ARPA-E award for similar storage work, reported the same accomplishments under both, and the two programmes had not coordinated oversight; no double charging was found in limited testing."
+    mechanism: "Separate programme silos funding one firm without shared monitoring."
+    conditions: "Recipient changed technical approach toward the ARPA-E-funded technology after award."
+    limitations: "Single case; overlap risk rather than demonstrated duplicate payment."
+    design_features_tested: [{feature: review_mechanism, result: "No cross-programme review when a project's technical scope shifted."}]
+    source_location: "Details of Finding pp. 5-6, Potential Overlapping Efforts"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: doeoig2013department-f4
+    policy_case_id: doeoig2013department-pc1
+    research_question: "Can demonstration projects deliver the hardware they were funded to test?"
+    pillar: tools
+    outcome_id: commercialization
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "In one reviewed energy storage project the recipient found reliability and performance problems with its technology and stopped production before manufacturing the units the award was built around, while continuing to charge other project costs."
+    mechanism: "Technical risk materialised in a demonstration, and payment terms did not limit federal exposure when it did."
+    conditions: "Single project in an 11-project review."
+    limitations: "Anecdotal; no programme-wide assessment of demonstration outcomes."
+    design_features_tested: []
+    source_location: "Details of Finding pp. 2-3, third reimbursement example"
+    strategic_choices: [watch]
+    relevance: low
+    verification_status: draft_extraction

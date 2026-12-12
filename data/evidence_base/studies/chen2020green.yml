@@ -1,0 +1,197 @@
+study:
+  study_id: chen2020green
+  title: "Green Stimulus in a Post-pandemic Recovery: the Role of Skills for a Resilient Recovery"
+  authors: ["Chen, Ziqiao", "Marin, Giovanni", "Popp, David", "Vona, Francesco"]
+  year: 2020
+  journal_or_publisher: "Environmental and Resource Economics 76(4): 901-911"
+  doi: "10.1007/s10640-020-00464-7"
+  working_paper_id: "CESifo Working Paper 8419"
+  url: "https://link.springer.com/content/pdf/10.1007/s10640-020-00464-7.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CESifo Working Paper No. 8419 (2020)", url: "https://www.ifo.de/DocDL/cesifo1_wp8419.pdf", relation: earlier_working_paper}
+    - {label: "Popp, Vona, Marin and Chen (2020), The employment impact of green fiscal push: evidence from the American Recovery Act, NBER Working Paper 27321 (the underlying estimates summarised here; published version is corpus record popp2021employment)", url: "https://www.nber.org/papers/w27321", relation: companion_document}
+  summary: "A short policy note, not an original causal study. It restates the authors' companion estimates of the employment effect of the green part of the 2009 US Recovery Act (ARRA), then adds two descriptive exercises. In the companion work, green DOE and EPA spending across commuting zones created jobs slowly. About 15 jobs per million dollars appear only in 2013-2017, with little short-run gain. Most new jobs were in lower-paid manual occupations, and the effect was confined to places with above-median pre-existing green skills. The note then uses O*NET to show that displaced fossil-energy workers have skills close to green jobs, but workers hit by COVID-19 do not. Finally, unconditional correlations suggest green ARRA spending tracked employment growth only in commuting zones that also received ARRA green job-training funds. The authors call this suggestive."
+  research_designs: [literature_review, descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [tools, institutions]
+  themes: [place_based, complementarity, sequencing]
+  countries: [USA]
+  technologies: [clean_energy_general]
+  study_period: "2009-2017"
+  funding_conflicts: "Not reported in the note read."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1007/s10640-020-00464-7", "https://link.springer.com/content/pdf/10.1007/s10640-020-00464-7.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located via OpenAlex; read the open-access published version (11 pp.) in full except reference list. The job-creation and skill-threshold results are restated from Popp et al. (2020, NBER w27321), which was not read; they are coded as synthesis, and no effect estimates are recorded from them. Original contributions here are descriptive (Table 1, Fig. 1)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "New evidence is unconditional correlations; causal claims rest on a companion paper not reproduced here."}
+    identification_strategy: {rating: very_low, note: "No identification in the note's own analysis."}
+    measurement_quality: {rating: moderate, note: "ARRA awards from FedSpending, QCEW employment, O*NET skill measures."}
+    counterfactual_credibility: {rating: very_low, note: "Training and no-training commuting zones differ in many ways."}
+    sample_coverage: {rating: high, note: "All commuting zones over 25,000 population."}
+    statistical_uncertainty: {rating: low, note: "Correlation coefficients only, no inference reported."}
+    robustness: {rating: low, note: "No robustness for the training correlation."}
+    external_validity: {rating: moderate, note: "One US stimulus in a recession; authors note European training institutions differ."}
+    transparency_reproducibility: {rating: moderate, note: "Public data sources."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: moderate, note: "Speaks to place-based conditions for deployment spending and to workforce complementarity."}
+  bias_risks:
+    selection_bias: {level: high, note: "Training funds went to areas with stronger institutions or green sectors."}
+    policy_endogeneity: {level: high, note: "Training and investment allocations both responded to local capacity."}
+    reverse_causality: {level: some_concerns, note: "Growing areas may attract more funding."}
+    omitted_variables: {level: high, note: "No controls in Fig. 1."}
+    pre_trend_violation: {level: unclear, note: "Not examined in the note."}
+    anticipation_effects: {level: not_applicable, note: "Not relevant to correlations."}
+    treatment_heterogeneity: {level: some_concerns, note: "The point of the note; heterogeneity is not modelled."}
+    spillovers_to_controls: {level: unclear, note: "Commuting-zone spillovers not addressed."}
+    survivorship_bias: {level: low, note: "Full set of commuting zones."}
+    publication_bias: {level: unclear, note: "Policy note advocating training component."}
+    model_dependence: {level: low, note: "Simple correlations."}
+  us_applicability: {rating: high, note: "Directly about US federal clean-energy stimulus and workforce funding, analogous to IRA/IIJA place-based and training provisions."}
+
+policy_cases:
+  - policy_case_id: chen2020green-pc1
+    program: "Green portion of the American Recovery and Reinvestment Act 2009 (DOE and EPA direct spending) and ARRA green job-training programmes (DOE and DOL)"
+    legislation: ["ARRA 2009"]
+    instrument_ids: [capital_grant, workforce_development]
+    objective: "Short-run job creation and transition to a cleaner economy."
+    rationales: [environmental_externalities, distributional_regional]
+    rationale_evidence: "Assumed (macroeconomic stimulus plus climate goals)."
+    barriers: [workforce_capability_gap, insufficient_scale]
+    country: USA
+    geographic_scale: local
+    technologies: [clean_energy_general]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2009-2012 (awards)"
+    policy_intensity: "About USD 61 bn green direct spending (vs USD 265.5 bn non-green); training USD 228 m (DOE) plus USD 496 m (DOL)."
+    eligibility: ""
+    conditionality: ""
+    design_features: [geographic_restriction]
+    complementary_policies: "Green job-training grants alongside investment spending."
+    institutional_arrangements: "Federal awards through DOE, EPA and DOL."
+
+findings:
+  - finding_id: chen2020green-f1
+    policy_case_id: chen2020green-pc1
+    research_question: "Does green deployment spending create jobs, and how fast?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: synthesis
+    principal_result: "Restating their companion paper, the authors report that green ARRA spending raised employment only with a long lag (2013-2017), with little short-run job creation. Conventional infrastructure stimulus usually shows faster effects."
+    mechanism: "Green projects take longer to plan and staff."
+    conditions: "US commuting zones after the 2009 recession."
+    limitations: "Not estimated in this note; companion paper not read."
+    design_features_tested: []
+    source_location: "Section 3, p. 903"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: chen2020green-f2
+    policy_case_id: chen2020green-pc1
+    research_question: "Do place-based skill endowments condition the effect of green investment?"
+    pillar: institutions
+    outcome_id: regional_impact
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: synthesis
+    principal_result: "Per the companion estimates, green stimulus had no detectable employment effect in places below roughly the 46th percentile of green-skill penetration. Long-run gains concentrated in places with more pre-existing green skills."
+    mechanism: "Skill-matching lowers reallocation costs."
+    conditions: "Pre-2008 local occupational mix."
+    limitations: "Restated, not estimated here; implies benefits flow to already-advantaged places."
+    design_features_tested: [{feature: geographic_restriction, result: "Spending in low-skill places showed no job gains, so targeting without capability is ineffective."}]
+    source_location: "Section 3, pp. 903-904"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: chen2020green-f3
+    policy_case_id: chen2020green-pc1
+    research_question: "Who gets the jobs from green deployment spending?"
+    pillar: tools
+    outcome_id: job_quality
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: synthesis
+    principal_result: "Nearly half the jobs from green ARRA were in construction and waste management. Gains were mostly in manual occupations paying below the manual-worker median wage."
+    mechanism: "Deployment work is construction-intensive."
+    conditions: "Companion paper results."
+    limitations: "Restated, not estimated here."
+    design_features_tested: []
+    source_location: "Section 3, p. 903"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: chen2020green-f4
+    policy_case_id: chen2020green-pc1
+    research_question: "Does workforce training complement deployment spending?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Green ARRA spending correlates positively with employment growth only in commuting zones that also received ARRA green-training funds. The correlation is strongest where training funding was above median and negative where there was none."
+    mechanism: "Training supplies the skills green projects need."
+    conditions: "559-579 commuting zones; long-run (to 2017) correlations stronger than short-run."
+    limitations: "Unconditional, population-weighted correlations; training allocation is not random; authors call it suggestive."
+    design_features_tested: []
+    source_location: "Section 4, Fig. 1, pp. 908-909"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: chen2020green-f5
+    policy_case_id: chen2020green-pc1
+    research_question: "Can displaced workers move into green jobs?"
+    pillar: institutions
+    outcome_id: employment
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "High-demand green jobs have green-skill profiles similar to high-demand fossil-energy jobs. They match poorly with occupations most exposed to COVID-19 job losses and need over a year of on-the-job training."
+    mechanism: "Skill distance governs reallocation."
+    conditions: "O*NET occupational skill measures, BLS projections."
+    limitations: "Occupation-level descriptive comparison."
+    design_features_tested: []
+    source_location: "Section 4, Table 1, pp. 905-906"
+    strategic_choices: [accelerate]
+    relevance: low
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: chen2020green-e1
+    finding_id: chen2020green-f4
+    outcome_measure: "Long-run employment growth (log difference 2008-2017), commuting zone"
+    treatment_measure: "Log green ARRA (DOE+EPA) spending per capita, in zones with above-median green-training funding"
+    estimate: 0.261
+    unit: "population-weighted correlation coefficient"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "112 commuting zones"
+    estimation_method: "Unconditional correlation"
+    specification: "Compared with 0.086 for below-median training zones and a negative value for zones with no training funding"
+    time_horizon: "2008-2017"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Descriptive only."
+    source_location: "Section 4, p. 909 (text discussing Fig. 1)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Section 4 text, p. 909 (0.261 above-median training, 0.086 some training, negative none; 112 CZs per group); Fig. 1 caption, p. 908, gives population weighting and 2017-2008 long run (text p. 908 says 2008-2018)"

@@ -1,0 +1,164 @@
+study:
+  study_id: brown2018simulating
+  title: "Simulating producer responses to selected Chinese rare earth policies"
+  authors: ["Brown, Maxwell", "Eggert, Roderick"]
+  year: 2018
+  journal_or_publisher: "Resources Policy 55: 31-48"
+  doi: "10.1016/j.resourpol.2017.10.013"
+  working_paper_id: ""
+  url: "https://ideas.repec.org/a/eee/jrpoli/v55y2018icp31-48.html"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Accepted manuscript on ScienceDirect (online 2017)", url: "https://www.sciencedirect.com/science/article/am/pii/S0301420717301289", relation: accepted_manuscript}
+  summary: >-
+    Abstract-level record. The authors build a Stackelberg model of rare earth oxide supply in which legal Chinese
+    producers lead and two followers (illegal Chinese mining and Australia's Mount Weld mine) respond, each producing
+    a joint bundle of elements. Against a no-policy baseline they simulate state stockpiling of neodymium or
+    dysprosium, an environmental tax on legal Chinese output, and higher recovery rates at legal Chinese plants,
+    under four levels of illegal output and with or without the production quota. Co-production drives the results:
+    stockpiling one element lifts its price and legal ore output but depresses prices of the others. Taxing legal
+    production shifts output to illegal producers and Mount Weld and raises all prices, while better recovery rates
+    do the reverse. More illegal supply blunts China's control. The full text could not be read, so magnitudes,
+    calibration and sensitivity were not checked.
+  research_designs: [calibrated_model]
+  primary_design: calibrated_model
+  pillars: [sectors, tools]
+  themes: [resilience]
+  countries: [CHN, AUS]
+  technologies: [rare_earths, critical_minerals]
+  study_period: "Not verified (abstract only)"
+  funding_conflicts: "Not reported in the abstract."
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://ideas.repec.org/a/eee/jrpoli/v55y2018icp31-48.html"
+    - "https://www.sciencedirect.com/science/article/am/pii/S0301420717301289"
+    - "https://api.crossref.org/works/10.1016/j.resourpol.2017.10.013"
+    - "https://api.openalex.org/works/doi:10.1016/j.resourpol.2017.10.013"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Request NR2-054. Bibliographic details via Crossref and OpenAlex (issued March 2018, vol. 55, so the id uses 2018, not the 2017 online date in the hint). The free accepted-manuscript link on ScienceDirect returned a captcha/403 to curl and web fetch; no other legal free copy found (an OSTI hit was a different paper). Read the full abstract on RePEc IDEAS only. No effect estimates recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Full text not read; results are model outputs."}
+    identification_strategy: {rating: not_applicable, note: "Calibrated simulation; no observed variation identifies effects."}
+    measurement_quality: {rating: unclear, note: "Parameterisation of production and prices not checked."}
+    counterfactual_credibility: {rating: unclear, note: "Business-as-usual baseline depends on calibrated cost and demand assumptions not checked."}
+    sample_coverage: {rating: moderate, note: "Covers legal and illegal Chinese supply and one non-Chinese mine; other producers (e.g., Mountain Pass, Myanmar) apparently omitted per abstract."}
+    statistical_uncertainty: {rating: not_applicable, note: "Deterministic scenarios; sensitivity across four illegal-production levels and quota on/off."}
+    robustness: {rating: unclear, note: "Scenario grid of 48 outcomes reported in abstract; other sensitivity not checked."}
+    external_validity: {rating: low, note: "Market structure of the mid-2010s; Chinese consolidation and non-Chinese capacity have since changed."}
+    transparency_reproducibility: {rating: unclear, note: "Not checked."}
+    conflicts_of_interest: {rating: unclear, note: "Funding not reported in the abstract."}
+    neis_relevance: {rating: moderate, note: "Mechanism evidence on how co-production and fringe supply shape the effects of Chinese supply-side measures."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Simulation."}
+    policy_endogeneity: {level: not_applicable, note: "Simulation."}
+    reverse_causality: {level: not_applicable, note: "Simulation."}
+    omitted_variables: {level: unclear, note: "Omitted producers and demand responses could change results; not checked."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: not_applicable, note: "Static game."}
+    treatment_heterogeneity: {level: some_concerns, note: "Results switch sign with the stockpiled element's revenue share and illegal output level."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "Simulation."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: high, note: "Stackelberg leader-follower structure and calibration drive all results."}
+  us_applicability: {rating: low, note: "About Chinese domestic measures; relevant to US strategy only as evidence on how fringe and non-Chinese supply respond to Chinese restraint."}
+
+policy_cases:
+  - policy_case_id: brown2018simulating-pc1
+    program: "Chinese rare earth supply-side policies (simulated): State Reserve Bureau stockpiling of Nd or Dy, environmental tax on legal production, higher recovery rates, with and without the production quota"
+    legislation: []
+    instrument_ids: [strategic_stockpile, sectoral_policy_package]
+    objective: "Support prices of strategic elements, curb environmental damage and consolidate legal Chinese rare earth production"
+    rationales: [environmental_externalities, supply_chain_resilience]
+    rationale_evidence: "Policies taken as given; the study models effects, not rationale."
+    barriers: [concentrated_upstream_supply, commodity_price_volatility]
+    country: CHN
+    geographic_scale: national
+    technologies: [rare_earths]
+    supply_chain_nodes: [Extraction, Refining]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "China is the dominant producer; Mount Weld is the modelled non-Chinese follower"
+    implementation_period: "Counterfactual scenarios; period not verified"
+    policy_intensity: "Not verified (abstract only)"
+    eligibility: ""
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: "Chinese production quota modelled on and off"
+    institutional_arrangements: "State Reserve Bureau stockpiling; illegal mining outside state control"
+
+findings:
+  - finding_id: brown2018simulating-f1
+    policy_case_id: brown2018simulating-pc1
+    research_question: "Can stockpiling one rare earth support its price without side effects on co-produced elements?"
+    pillar: sectors
+    outcome_id: input_prices
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "In the model, any State Reserve Bureau purchase raises the stockpiled oxide's price and legal Chinese ore output, but because elements are co-produced the extra ore lowers prices of the non-stockpiled oxides; followers expand or contract depending on how much of their revenue the stockpiled element provides."
+    mechanism: "Joint production: mining more ore to supply one element floods the market with the others."
+    conditions: "Holds across illegal-production levels and quota settings per the abstract."
+    limitations: "Abstract only; magnitudes not read; calibrated simulation."
+    design_features_tested: [{feature: targeting_precision, result: "Element-specific stockpiling has cross-element price effects through co-production."}]
+    source_location: "Abstract (RePEc IDEAS), first finding"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: brown2018simulating-f2
+    policy_case_id: brown2018simulating-pc1
+    research_question: "Does restraining legal Chinese production shift supply to other producers?"
+    pillar: sectors
+    outcome_id: production
+    effect_sign: mixed
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "An environmental tax on legal Chinese production lowers legal output, raises output by illegal Chinese producers and Mount Weld, and raises prices of all oxides, so part of the restraint leaks to unregulated mining."
+    mechanism: "Followers respond to higher prices left by the leader's cost increase."
+    conditions: "Leakage is larger when reference illegal production is higher."
+    limitations: "Abstract only; emissions are not modelled, so the environmental cost of leakage is inferred, not measured."
+    design_features_tested: []
+    source_location: "Abstract (RePEc IDEAS), environmental tax result"
+    strategic_choices: [secure, partner]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: brown2018simulating-f3
+    policy_case_id: brown2018simulating-pc1
+    research_question: "Do efficiency gains at legal Chinese producers squeeze out non-Chinese supply?"
+    pillar: sectors
+    outcome_id: supplier_diversification
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "Higher recovery rates at legal Chinese operations raise legal Chinese output, cut production by illegal producers and Mount Weld, and lower oxide prices, consolidating the leader's position."
+    mechanism: "Lower effective costs for the leader reduce prices below what followers need."
+    conditions: "Assessment is relative to China's consolidation objective; for importers seeking diversification the effect is adverse."
+    limitations: "Abstract only; calibrated simulation."
+    design_features_tested: []
+    source_location: "Abstract (RePEc IDEAS), recovery-rate result"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: brown2018simulating-f4
+    policy_case_id: brown2018simulating-pc1
+    research_question: "Does illegal supply limit the dominant producer's control over the market?"
+    pillar: sectors
+    outcome_id: production
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: modelled
+    principal_result: "Higher reference illegal Chinese production amplifies policy-driven increases (and dampens reductions) for illegal producers while shrinking policy-driven gains and deepening reductions for legal Chinese producers."
+    mechanism: "A large unregulated fringe absorbs part of any supply management by the state-backed leader."
+    conditions: "Across the four illegal-production levels modelled."
+    limitations: "Abstract only."
+    design_features_tested: []
+    source_location: "Abstract (RePEc IDEAS), final sentences"
+    strategic_choices: [secure]
+    relevance: low
+    verification_status: abstract_reviewed

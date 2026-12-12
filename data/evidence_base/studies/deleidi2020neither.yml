@@ -1,0 +1,206 @@
+study:
+  study_id: deleidi2020neither
+  title: "Neither crowding in nor out: Public direct investment mobilising private investment into renewable electricity projects"
+  authors: ["Deleidi, Matteo", "Mazzucato, Mariana", "Semieniuk, Gregor"]
+  year: 2020
+  journal_or_publisher: "Energy Policy 140, 111195"
+  doi: "10.1016/j.enpol.2019.111195"
+  working_paper_id: "SOAS Department of Economics Working Paper 226"
+  url: "https://www.soas.ac.uk/sites/default/files/2022-10/economics-wp226.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "SOAS Department of Economics Working Paper No. 226 (September 2019), version read", url: "https://www.soas.ac.uk/sites/default/files/2022-10/economics-wp226.pdf", relation: earlier_working_paper}
+    - {label: "Accepted manuscript, SOAS repository", url: "https://soas-repository.worktribe.com/output/347992", relation: accepted_manuscript}
+  summary: "Despite its title, this is not a null result. The paper argues that the macroeconomic notion of crowding out does not fit sector-level clean-energy investment. It then regresses national private investment in renewable electricity on public direct investment, feed-in tariffs, a diesel-tax proxy for carbon pricing and an emissions-standard index. The panel covers 17 countries from 2004 to 2014, built from BNEF deal data split by investor ownership. Across FGLS and four GMM variants, a one standard deviation rise in public direct investment goes with about 19-28 percent more private investment. That is the largest standardised coefficient in every model, and it holds for solar and for wind. Feed-in tariffs are positive but smaller and drop out in one model. The tax proxy is fragile, and standards and interest rates show no effect. Identification is weak. Public and private amounts come from the same co-financed deals and rest on internal GMM instruments, so the paper shows co-movement, not proven mobilisation."
+  research_designs: [observational_regression, theoretical]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [additionality]
+  countries: [AUS, BRA, CAN, CHN, DNK, FRA, DEU, IND, ITA, JPN, KOR, NOR, PRT, ESP, SWE, GBR, USA]
+  technologies: [solar, wind, clean_energy_general]
+  study_period: "2004-2014"
+  funding_conflicts: "Not reported in the working paper read. Mazzucato is a prominent advocate of the entrepreneurial-state view that the paper tests."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1016/j.enpol.2019.111195", "https://www.soas.ac.uk/sites/default/files/2022-10/economics-wp226.pdf", "https://soas-repository.worktribe.com/output/347992"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Bibliographic details checked via OpenAlex. The SOAS repository accepted manuscript sits behind a Cloudflare bot check (not bypassed), so the SOAS Working Paper 226 (Sept 2019) was read: abstract, introduction, data, Section 4 findings, Table 4 and conclusions. Table and page numbers refer to the working paper and may differ in the published Energy Policy version. Table 4 text extraction was misaligned, so estimates use values confirmed in the Section 4 text."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Public and private investment come from the same co-financed BNEF deals, and public money may go where private deals already flow. Lagged GMM instruments do not resolve this."}
+    identification_strategy: {rating: low, note: "Internal (lagged) instruments in dynamic panel GMM; no external source of variation in public investment."}
+    measurement_quality: {rating: moderate, note: "Investor ownership coded from BNEF microdata, which under-reports state bank lending; policy variables are crude (diesel tax rate, 1-6 standard index)."}
+    counterfactual_credibility: {rating: low, note: "No comparison of what private investors would have done without public co-investment."}
+    sample_coverage: {rating: moderate, note: "17 large markets, 11 years, about 150-190 country-year observations."}
+    statistical_uncertainty: {rating: moderate, note: "Standard errors reported; small panel."}
+    robustness: {rating: moderate, note: "Sign and rank stable across six estimators and technology subsets, but all share the same identification weakness."}
+    external_validity: {rating: moderate, note: "Renewables in 2004-2014, when they were maturing; the authors extend it to less mature technologies by argument only."}
+    transparency_reproducibility: {rating: low, note: "Relies on proprietary BNEF microdata reprocessed by the authors."}
+    conflicts_of_interest: {rating: moderate, note: "No funding conflict stated, but authors are proponents of the hypothesis tested."}
+    neis_relevance: {rating: high, note: "Directly on whether public co-investment mobilises private clean-energy finance."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Countries were chosen for data availability and large renewable markets."}
+    policy_endogeneity: {level: high, note: "Public investors may scale up where private markets are already growing."}
+    reverse_causality: {level: high, note: "Private deal flow can draw in public co-investment; co-financed deals tie the two series together mechanically."}
+    omitted_variables: {level: high, note: "Few controls; national renewable targets, auctions and grid policy are omitted."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: unclear, note: "Not addressed."}
+    treatment_heterogeneity: {level: some_concerns, note: "Pools state banks, utilities and agencies; the paper cannot split loans from equity."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "All countries invest in every year."}
+    publication_bias: {level: some_concerns, note: "Advocacy-aligned hypothesis; robustness results 'available upon request'."}
+    model_dependence: {level: some_concerns, note: "Standardised coefficients and GMM instrument choice."}
+  us_applicability: {rating: moderate, note: "Bears on DOE LPO, the Greenhouse Gas Reduction Fund and green banks, but US public direct investment in generation was small in the sample, and the result is associational."}
+
+policy_cases:
+  - policy_case_id: deleidi2020neither-pc1
+    program: "Public direct investment (state banks, public utilities and agencies co-investing in projects) in renewable electricity, compared with feed-in tariffs, fuel taxes and emissions standards, 17 countries"
+    legislation: []
+    instrument_ids: [public_equity, development_finance, feed_in_tariff, carbon_pricing]
+    objective: "Mobilise private investment into renewable electricity."
+    rationales: [financial_market_failure, environmental_externalities, technological_option_value]
+    rationale_evidence: "Argued theoretically (market failure and market creation); not tested separately in the data."
+    barriers: [high_cost_of_capital, commercial_uncertainty, high_upfront_capital]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [solar, wind, clean_energy_general]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: industrial_scaling
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Solar starts the sample near zero investment and ends as the largest segment; wind more mature."
+    implementation_period: "2004-2014"
+    policy_intensity: "Country-year public direct investment, standardised; amounts in Table 2 (2011 USD)."
+    eligibility: ""
+    conditionality: ""
+    design_features: [risk_sharing]
+    complementary_policies: "Feed-in tariffs and fuel taxes estimated jointly; the paper notes capacity to deploy discretionary finance is a precondition."
+    institutional_arrangements: "Public direct investment by state-owned banks, utilities and agencies."
+
+findings:
+  - finding_id: deleidi2020neither-f1
+    policy_case_id: deleidi2020neither-pc1
+    research_question: "Does public direct investment crowd private clean-energy investment in or out?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Higher public direct investment is associated with higher private renewable investment in every model, about 19-28 percent per standard deviation. No sign of crowding out."
+    mechanism: "Authors argue for de-risking and market creation. Co-financing of the same deals is an alternative mechanical explanation."
+    conditions: "17 large renewable markets, 2004-2014, when renewables were not yet cost-competitive."
+    limitations: "Public and private series built from the same co-financed BNEF deals; internal GMM instruments only; reverse causality not ruled out; cannot distinguish loans from equity."
+    design_features_tested: []
+    source_location: "Section 4, pp. 17-18 and Table 4, p. 20 (SOAS WP 226)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: deleidi2020neither-f2
+    policy_case_id: deleidi2020neither-pc1
+    research_question: "Which deployment instruments are most associated with private renewable investment?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Feed-in tariffs are positively associated with private investment but less so than public investment, and turn insignificant in the first-differenced GMM model. The diesel-tax carbon proxy is positive in three models and insignificant in three."
+    mechanism: "Price support raises returns; the fuel-tax proxy shifts relative profitability."
+    conditions: "Same panel; standardised coefficients compared across instruments."
+    limitations: "Instrument comparison depends on standardisation and crude policy measures; ranking is not causal."
+    design_features_tested: []
+    source_location: "Section 4, p. 18 and Table 4, p. 20 (SOAS WP 226)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: deleidi2020neither-f3
+    policy_case_id: deleidi2020neither-pc1
+    research_question: "Do regulatory standards and the cost of capital move private renewable investment?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "The emissions-standard index shows no positive association with private renewable investment. Real lending rates are insignificant in all models."
+    mechanism: "Authors suggest measurement problems for the ordinal standard; interest rates were low and varied little in the sample."
+    conditions: "Low and stable interest rates for most of 2004-2014."
+    limitations: "Ordinal 1-6 standard index; little interest-rate variation; associational."
+    design_features_tested: []
+    source_location: "Section 4, pp. 18-19 (SOAS WP 226)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: deleidi2020neither-f4
+    policy_case_id: deleidi2020neither-pc1
+    research_question: "Does discretionary public finance require institutional capacity?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "The authors caution that project-level public investment needs more market knowledge and administrative capacity than across-the-board subsidies or standards. Its effectiveness therefore depends on the capacity to deploy it."
+    mechanism: "Discretionary, project-level co-investment requires skilled public investors."
+    conditions: "Stated as a caveat in the conclusions; not tested."
+    limitations: "Argument only; capacity is not measured in the regressions."
+    design_features_tested: []
+    source_location: "Section 5 Conclusions, pp. 24-25 (SOAS WP 226)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: deleidi2020neither-e1
+    finding_id: deleidi2020neither-f1
+    outcome_measure: "Log private investment in renewable electricity technologies"
+    treatment_measure: "Public direct investment in RET, standardised (1 s.d.)"
+    estimate: 0.21
+    unit: "log points of private investment per 1 s.d. of public direct investment"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.04
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "187 country-years"
+    estimation_method: "FGLS, static panel"
+    specification: "Model 1; controls feed-in tariff, diesel tax, emissions standard, GDP, energy use per capita, real lending rate"
+    time_horizon: "Contemporaneous annual"
+    baseline: ""
+    geography: WLD
+    technology: clean_energy_general
+    transferability: "Association across 17 large markets; not a mobilisation ratio."
+    source_location: "Table 4, Model 1, p. 20; Section 4 text p. 18 (SOAS WP 226)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 4, Model 1, p. 20 (0.21***, SE 0.04, n 187) and Section 4 text p. 18 (about 20%)"
+  - estimate_id: deleidi2020neither-e2
+    finding_id: deleidi2020neither-f1
+    outcome_measure: "Log private investment in renewable electricity technologies"
+    treatment_measure: "Public direct investment in RET, standardised (1 s.d.)"
+    estimate: 0.24
+    unit: "log points of private investment per 1 s.d. of public direct investment"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.05
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "153 country-years"
+    estimation_method: "First-differenced (Arellano-Bond) GMM with lagged instruments"
+    specification: "Model 6; dynamic panel"
+    time_horizon: "Annual, dynamic"
+    baseline: ""
+    geography: WLD
+    technology: clean_energy_general
+    transferability: "Same caveats as e1."
+    source_location: "Table 4, Model 6, p. 20; Section 4 text p. 18 (SOAS WP 226)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 4, Model 6, p. 20 (0.24***, n 153) and Section 4 text p. 18 (24% in Model 6); SE 0.05 read from the Models 5-6 column pair, which extracts cleanly, and filled in"

@@ -165,3 +165,17 @@ holes are production support (price floors, CfDs, revenue guarantees), construct
   (Aitken and Harrison), C10 (Neumark and Kolko, twice) and C05 (Lach). Confidence levels were not re-assessed.
 * Everything on the request list with a free copy is now extracted. What remains is the 33 Newsroom requests, 2 items
   marked "Check", the leads, and the OpenAlex backlog.
+
+## 11. Update 2026-12-12: wave 5 (request list 2, free items)
+
+* 41 studies from request list 2. The corpus now has **235 studies**, 280 policy cases, 965 findings and 496 estimates.
+  Direction: 209 favourable, 340 adverse, 125 null, 232 mixed, 59 mechanism-only. 34 of the 41 were read in full; 7
+  were recorded from abstracts because every free copy was bot-blocked. The checkers confirmed 62 estimates, corrected
+  5 and could not check 2.
+* 133 new claim links (19 contradicting) are listed in `NEIS_CLAIM_ASSESSMENT.md` ("Changes after wave 5"). Most bear
+  on C10 and C09. Confidence levels were not re-assessed.
+* IPS-rated instrument x barrier pairs with no evidence: 134.
+* The duplicate check now flags only links that claim to be versions (working paper, preprint, published, earlier or
+  later version). Follow-up reports and companion works are separate studies.
+* What remains: 22 Newsroom requests from list 2 and 33 from list 1, 27 new citation leads from this wave, and the
+  OpenAlex backlog.

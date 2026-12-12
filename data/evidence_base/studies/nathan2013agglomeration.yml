@@ -1,0 +1,189 @@
+study:
+  study_id: nathan2013agglomeration
+  title: "Agglomeration, clusters, and industrial policy"
+  authors: ["Nathan, Max", "Overman, Henry G."]
+  year: 2013
+  journal_or_publisher: "Oxford Review of Economic Policy 29(2), 383-404"
+  doi: "10.1093/oxrep/grt019"
+  working_paper_id: ""
+  url: "https://eprints.lse.ac.uk/54893/1/AGGLOMERATION_CLUSTERS_AND_INDUSTRIAL_POLICY.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "LSE Research Online author accepted manuscript (version read)", url: "https://eprints.lse.ac.uk/54893/1/AGGLOMERATION_CLUSTERS_AND_INDUSTRIAL_POLICY.pdf", relation: accepted_manuscript}
+  summary: >-
+    A critical review of the case for cluster-based industrial policy. The authors separate agglomeration economies,
+    which are well documented, from the cluster concept, which they find too vague to measure or target. Reviewing
+    a survey of more than 750 clusters and several econometric evaluations, they conclude that Porter-style cluster
+    policies typically show no beneficial effect; where benefits appear, as in Bavaria, they may be small relative to
+    cost and partly offset by lower private R&D. They use the UK Tech City initiative to show elastic cluster
+    boundaries, fragmented governance, an inward-investment focus that may displace local firms, and rising rents. The
+    EU's smart specialisation approach is better grounded but hard to operationalise. They propose instead fixing
+    specific market failures and an agglomeration policy of skills, transport, housing and devolved powers for cities.
+  research_designs: [literature_review, institutional_case_study, theoretical]
+  primary_design: literature_review
+  pillars: [tools, institutions]
+  themes: [place_based]
+  countries: [GBR, EUU, USA, DEU, FRA]
+  technologies: [economy_wide]
+  study_period: "Literature to 2012; Tech City 2010-2012"
+  funding_conflicts: "Draws on NIESR research funded by LLAKES and SERC projects funded by ESRC, BIS, DCLG and the Welsh Assembly Government; authors state opinions are their own."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://eprints.lse.ac.uk/54893/1/AGGLOMERATION_CLUSTERS_AND_INDUSTRIAL_POLICY.pdf"
+    - "https://api.crossref.org/works/10.1093/oxrep/grt019"
+    - "https://api.openalex.org/works/doi:10.1093/oxrep/grt019"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Wave 5 batch D5 (NR2-051). Verified via Crossref and OpenAlex. Read the LSE Research Online author manuscript via pdftotext: abstract, Sections III-IV (cluster evidence, Tech City), VI (smart specialisation) and VII (conclusions). Page numbers refer to the manuscript pagination, not the journal pages 383-404. A review: no effect estimates recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Narrative review; no original estimation."}
+    identification_strategy: {rating: not_applicable, note: "Relies on the cited evaluations."}
+    measurement_quality: {rating: moderate, note: "Draws on a mix of econometric evaluations and case-study evidence."}
+    counterfactual_credibility: {rating: not_applicable, note: "No original counterfactual."}
+    sample_coverage: {rating: moderate, note: "Selective narrative review, not systematic."}
+    statistical_uncertainty: {rating: not_applicable, note: "No estimates."}
+    robustness: {rating: moderate, note: "Conclusion consistent across several independent evaluations cited."}
+    external_validity: {rating: moderate, note: "Mostly European and US cluster programmes of the 1990s-2000s."}
+    transparency_reproducibility: {rating: moderate, note: "Sources cited; review method not systematic."}
+    conflicts_of_interest: {rating: high, note: "No concern identified; government research funding disclosed."}
+    neis_relevance: {rating: high, note: "Directly challenges place-based cluster coordination as an industrial-policy tool."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Narrative selection of studies by sceptical authors."}
+    policy_endogeneity: {level: not_applicable, note: "Review."}
+    reverse_causality: {level: not_applicable, note: "Review."}
+    omitted_variables: {level: not_applicable, note: "Review."}
+    pre_trend_violation: {level: not_applicable, note: "Review."}
+    anticipation_effects: {level: not_applicable, note: "Review."}
+    treatment_heterogeneity: {level: some_concerns, note: "Cluster programmes are heterogeneous; pooling them under one verdict may hide successes."}
+    spillovers_to_controls: {level: not_applicable, note: "Review."}
+    survivorship_bias: {level: some_concerns, note: "Case evidence (e.g. one successful created cluster) depends on which clusters are visible."}
+    publication_bias: {level: unclear, note: "Not addressed."}
+    model_dependence: {level: not_applicable, note: "Review."}
+  us_applicability: {rating: moderate, note: "Relevant to US Tech Hubs, Build Back Better Regional Challenge and hydrogen hubs, though those bundle infrastructure and finance beyond Porter-style coordination."}
+
+policy_cases:
+  - policy_case_id: nathan2013agglomeration-pc1
+    program: "Porter-style cluster policies (cluster upgrading and cluster creation) in Europe and the US, as reviewed"
+    legislation: []
+    instrument_ids: [cluster_coordination, regional_development_program]
+    objective: "Raise cluster size and competitiveness"
+    rationales: [coordination_failure, knowledge_spillovers]
+    rationale_evidence: "The authors argue the rationale is weakly established: cluster mechanisms are vague and rarely modelled empirically."
+    barriers: [coordination_failure, weak_supplier_ecosystem]
+    country: WLD
+    geographic_scale: subnational
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1990s-2012"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [geographic_restriction, targeting_precision]
+    complementary_policies: ""
+    institutional_arrangements: "Varied regional and national agencies"
+  - policy_case_id: nathan2013agglomeration-pc2
+    program: "UK Tech City initiative (Shoreditch to Olympic Park, East London)"
+    legislation: []
+    instrument_ids: [cluster_coordination, place_based_incentive]
+    objective: "Accelerate growth of the East London digital cluster and make the UK a European technology centre"
+    rationales: [knowledge_spillovers]
+    rationale_evidence: "Agglomeration economies in Shoreditch are documented qualitatively; the case for the Olympic Park extension is not."
+    barriers: [limited_access_to_finance, workforce_capability_gap]
+    country: GBR
+    geographic_scale: local
+    technologies: [electronics]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2010-2012 (as reviewed)"
+    policy_intensity: ""
+    eligibility: "Mix of SME and entrepreneur measures, multinational inward investment and area-based site promotion"
+    conditionality: ""
+    design_features: [geographic_restriction, foreign_investment_treatment]
+    complementary_policies: "Entrepreneur visa, seed and venture tax incentives, Olympic Park remediation"
+    institutional_arrangements: "Responsibilities scattered across central government, local government and agencies"
+
+findings:
+  - finding_id: nathan2013agglomeration-f1
+    policy_case_id: nathan2013agglomeration-pc1
+    research_question: "Do place-based cluster policies create or strengthen competitive clusters?"
+    pillar: tools
+    outcome_id: competitiveness
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: synthesis
+    principal_result: "A survey of over 750 clusters found little evidence of positive cluster-policy effects, and later econometric evaluations typically find no beneficial impact of Porter-type cluster policies; cluster creation policies perform worse still."
+    mechanism: "Clusters are emergent outcomes of firm and worker choices, so policy struggles to manipulate them directly."
+    conditions: "Porter-style cluster upgrading and creation programmes in Europe and the US."
+    limitations: "Narrative review; studies cited vary in rigour."
+    design_features_tested: []
+    source_location: "Section III, pp. 9-10 (manuscript)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: nathan2013agglomeration-f2
+    policy_case_id: nathan2013agglomeration-pc1
+    research_question: "Where cluster policies show gains, are they additional and worth the cost?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: synthesis
+    principal_result: "In the few positive cases benefits may be small relative to costs: the Bavarian cluster programme raised innovation, but private R&D fell, suggesting limited additionality, within a very expensive state programme."
+    mechanism: "Public support partly substitutes for private R&D."
+    conditions: "Bavarian High Tech Offensive as reported by Falck et al. (2010)."
+    limitations: "Second-hand characterisation of one study."
+    design_features_tested: []
+    source_location: "Section III, p. 10 (manuscript)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: nathan2013agglomeration-f3
+    policy_case_id: nathan2013agglomeration-pc2
+    research_question: "What design and governance failures undermine place-based cluster initiatives?"
+    pillar: institutions
+    outcome_id: land_housing_costs
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Tech City stretched the cluster to a site with almost no digital firms, mixed SME, multinational and site-promotion goals under scattered governance, risked displacing local firms through its inward-investment focus, and coincided with rising property costs that may push out small young firms."
+    mechanism: "Raising an area's profile capitalises into rents; inward investment can displace incumbents."
+    conditions: "Early phase of Tech City, 2010-2012."
+    limitations: "Qualitative case study drawing partly on the authors' own interviews; no outcome evaluation."
+    design_features_tested: [{feature: geographic_restriction, result: "Elastic boundary linking an existing cluster to an unconnected site lacked economic logic."}]
+    source_location: "Section IV, pp. 10-12 (manuscript)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: nathan2013agglomeration-f4
+    policy_case_id: nathan2013agglomeration-pc1
+    research_question: "What place-sensitive approach is better supported than cluster policy?"
+    pillar: institutions
+    outcome_id: productivity
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "The authors argue for targeting specific firm-level market failures (finance, skills, management, international links) and for agglomeration policy that raises urban productivity (skills, transport) and lowers costs (housing supply), with devolved powers where sensible, rather than trying to engineer clusters."
+    mechanism: "Fixing one of several interacting failures need not raise cluster output; horizontal measures spill over across sectors and places."
+    conditions: "Argument, illustrated by the Manchester Independent Economic Review."
+    limitations: "Recommendation; the authors note robust evidence on specific interventions is thin."
+    design_features_tested: []
+    source_location: "Section VII, pp. 16-18 (manuscript)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates: []

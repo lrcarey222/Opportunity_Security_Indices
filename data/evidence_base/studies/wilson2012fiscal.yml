@@ -1,0 +1,244 @@
+study:
+  study_id: wilson2012fiscal
+  title: "Fiscal Spending Jobs Multipliers: Evidence from the 2009 American Recovery and Reinvestment Act"
+  authors: ["Wilson, Daniel J."]
+  year: 2012
+  journal_or_publisher: "American Economic Journal: Economic Policy 4(3): 251-282"
+  doi: "10.1257/pol.4.3.251"
+  working_paper_id: ""
+  url: "https://www.frbsf.org/economic-research/files/wp10-17bk.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "FRBSF Working Paper 2010-17", url: "https://doi.org/10.24148/wp2010-17", relation: earlier_working_paper}
+  summary: >-
+    Uses cross-state variation in ARRA spending to estimate a local jobs multiplier. Because the level and timing of
+    funds were potentially endogenous, ARRA announcements, obligations and payments are instrumented with the
+    pre-ARRA formula factors used to allocate them (highway lane-miles, youth population share, pre-recession Medicaid
+    spending and others), controlling for pre-ARRA employment trends and levels and the housing boom. At the one-year
+    mark the IV estimate on announced funds is about eight jobs per million dollars (roughly $125,000 per job), with
+    larger multipliers per dollar paid out. Effects on private nonfarm employment are not significant when measured by
+    announcements, and the announcement estimate loses significance if the HHS or DOT instrument is dropped. Effects
+    are positive in state and local government, construction and manufacturing. In the revised data the estimated
+    effect grows through March 2011; a drop-off seen in earlier drafts was traced to real-time data errors. Local,
+    windfall-financed multipliers in a deep recession may not transfer to other settings.
+  research_designs: [instrumental_variables, observational_regression]
+  primary_design: instrumental_variables
+  pillars: [tools]
+  themes: [place_based]
+  countries: [USA]
+  technologies: [economy_wide]
+  study_period: "February 2009 - March 2011"
+  funding_conflicts: "Author employed by the Federal Reserve Bank of San Francisco; views are the author's own. No conflicts stated."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.frbsf.org/economic-research/files/wp10-17bk.pdf"
+    - "https://api.openalex.org/works/doi:10.1257/pol.4.3.251"
+    - "https://api.crossref.org/works/10.1257/pol.4.3.251"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located via OpenAlex/Crossref. The free FRBSF URL serves the published AEJ:Policy article (2012, 4(3): 251-282), which was read via pdftotext: abstract, introduction, Table 5, Table 6 robustness text, Table 7, time-path section (Figure 5) and conclusion. Note: the published version does NOT show fade-out of the employment effect; footnote 24 attributes an earlier-draft drop-off to real-time data errors."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Formula-factor IVs with pre-trend controls and a falsification test; some first-stage F statistics are near weak-instrument thresholds."}
+    identification_strategy: {rating: moderate, note: "Formula factors are pre-determined but may correlate with state structure; overidentification tests pass."}
+    measurement_quality: {rating: high, note: "Recovery.gov announcements/obligations/payments and revised BLS CES employment."}
+    counterfactual_credibility: {rating: moderate, note: "Relative cross-state effect; national effect requires extrapolation."}
+    sample_coverage: {rating: high, note: "50 states."}
+    statistical_uncertainty: {rating: moderate, note: "50 observations; announcement IV estimate 8.1 with SE 3.5."}
+    robustness: {rating: moderate, note: "Robust to dropping outlier states; announcements estimate insignificant when the HHS or DOT instrument is dropped."}
+    external_validity: {rating: low, note: "Deep recession and zero lower bound; windfall financing; author warns against generalising."}
+    transparency_reproducibility: {rating: high, note: "Results independently replicated by a third party (acknowledged)."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: moderate, note: "Cost-per-job benchmark for federal spending routed through places; construction and manufacturing subsector effects."}
+  bias_risks:
+    selection_bias: {level: low, note: "Formula allocation instrumented."}
+    policy_endogeneity: {level: some_concerns, note: "OLS below IV suggests funds went to weaker states; IV addresses this if formula factors are excludable."}
+    reverse_causality: {level: low, note: "Addressed by instruments."}
+    omitted_variables: {level: some_concerns, note: "Highway lane-miles and youth share may proxy for state economic structure."}
+    pre_trend_violation: {level: low, note: "Falsification test (Figure 6) finds no correlation before January 2009."}
+    anticipation_effects: {level: some_concerns, note: "Significant negative correlation in January 2009 may reflect anticipation."}
+    treatment_heterogeneity: {level: some_concerns, note: "Pools many ARRA programmes with different multipliers."}
+    spillovers_to_controls: {level: some_concerns, note: "Cross-state demand spillovers."}
+    survivorship_bias: {level: not_applicable, note: "State aggregates."}
+    publication_bias: {level: low, note: "Prominent paper with replication."}
+    model_dependence: {level: some_concerns, note: "Multiplier varies by spending measure (announcements vs payments) by a factor of nearly three."}
+  us_applicability: {rating: moderate, note: "US federal spending through states; benchmark rather than a model for industrial subsidies."}
+
+policy_cases:
+  - policy_case_id: wilson2012fiscal-pc1
+    program: "ARRA federal spending allocated to states (announcements, obligations and payments)"
+    legislation: ["ARRA"]
+    instrument_ids: [horizontal_policy_reference, logistics_transport_infrastructure]
+    objective: "Create or save jobs during the Great Recession."
+    rationales: [none_identified]
+    rationale_evidence: "Countercyclical stabilisation rationale; not an industrial-policy market failure."
+    barriers: [demand_uncertainty]
+    country: USA
+    geographic_scale: subnational
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2009-2011"
+    policy_intensity: "About $800 billion total ARRA cost (p. 252); state-allocated spending analysed"
+    eligibility: "Formula and competitive allocations to states and localities."
+    conditionality: ""
+    design_features: [eligibility, duration]
+    complementary_policies: "ARRA tax cuts and transfers to individuals."
+    institutional_arrangements: "Many funds routed through state and local governments; formula-based allocations."
+
+findings:
+  - finding_id: wilson2012fiscal-f1
+    policy_case_id: wilson2012fiscal-pc1
+    research_question: "What employment gain per dollar did broad federal stimulus spending deliver, as a benchmark for targeted programmes?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "ARRA spending raised total nonfarm employment at the one-year mark; the preferred IV estimate on announced funds implies about $123,000-$125,000 per job, with lower cost per job when measured by obligations or payments."
+    mechanism: "Demand stimulus and avoided state-local layoffs."
+    conditions: "Severe recession and zero lower bound."
+    limitations: "Local windfall multiplier; first-stage F for announcements about 9.4."
+    design_features_tested: []
+    source_location: "Table 5, p. 266; text p. 267"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: wilson2012fiscal-f2
+    policy_case_id: wilson2012fiscal-pc1
+    research_question: "Did stimulus spending raise private-sector employment?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "The private nonfarm multiplier was not significant using announcements but was significant using obligations and payments; the announcements result also loses significance when the HHS or DOT instrument is dropped."
+    mechanism: ""
+    conditions: "As f1."
+    limitations: "Sensitivity to spending measure and instrument set."
+    design_features_tested: []
+    source_location: "Table 7, p. 272; Table 6 rows 8-10 discussion, p. 270"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: wilson2012fiscal-f3
+    policy_case_id: wilson2012fiscal-pc1
+    research_question: "Which sectors gained jobs from place-routed federal spending?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Multipliers were positive and significant for state and local government, construction and manufacturing under all three spending measures; construction showed the largest relative gain."
+    mechanism: "Infrastructure spending and state fiscal aid."
+    conditions: "As f1."
+    limitations: "Subsector multipliers not directly comparable in magnitude."
+    design_features_tested: []
+    source_location: "Table 7, p. 272; Section IV.A and Table 8, p. 277"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: wilson2012fiscal-f4
+    policy_case_id: wilson2012fiscal-pc1
+    research_question: "Do job effects of stimulus spending fade after spending ends?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Using revised employment data, the estimated effect of announced funds grew from about 5 to about 12 jobs per million dollars through March 2011 rather than fading; a drop-off in earlier drafts was attributed to real-time data errors. Payment-based estimates showed no upward trend."
+    mechanism: ""
+    conditions: "Sample ends March 2011, while ARRA spending was still flowing; does not observe post-programme persistence."
+    limitations: "Timing variation is endogenous and cannot be separated from the impulse response."
+    design_features_tested: []
+    source_location: "Section III.B, Figure 5 and footnote 24, p. 272-275"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: wilson2012fiscal-e1
+    finding_id: wilson2012fiscal-f1
+    outcome_measure: "Change in employment-population ratio, Feb 2009 - Feb 2010"
+    treatment_measure: "Cumulative ARRA announcements, millions of dollars per capita, instrumented"
+    estimate: 8.075
+    unit: "jobs per $1 million announced"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 3.540
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "50 states"
+    estimation_method: "IV (2SLS) with formula-factor instruments"
+    specification: "Controls: change in personal income moving average, tax benefits, pre-ARRA employment trend and level, 2003-07 house price growth; robust first-stage F 9.448"
+    time_horizon: "One year after enactment"
+    baseline: "States with lower instrumented spending"
+    geography: USA
+    technology: economy_wide
+    transferability: "About $125,000 per job (text); local windfall multiplier in a deep recession."
+    source_location: "Table 5, col. 2, p. 266"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 5, IV col. 2, p. 266 (8.075, SE 3.540, F 9.448, N 50); text p. 267 gives $123,000 per job, abstract $125,000"
+  - estimate_id: wilson2012fiscal-e2
+    finding_id: wilson2012fiscal-f2
+    outcome_measure: "Change in private nonfarm employment-population ratio, Feb 2009 - Feb 2010"
+    treatment_measure: "Cumulative ARRA announcements, millions per capita, instrumented"
+    estimate: 3.965
+    unit: "jobs per $1 million announced"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 3.097
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "50 states"
+    estimation_method: "IV (2SLS)"
+    specification: "As Table 5 with sector-specific employment level and trend; first-stage F 10.253"
+    time_horizon: "One year after enactment"
+    baseline: "As e1"
+    geography: USA
+    technology: economy_wide
+    transferability: "Obligations-based estimate 8.188 (3.288) is significant."
+    source_location: "Table 7, row Announcements, col. Private nonfarm, p. 272"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 7, Announcements row, Private nonfarm col., p. 272 (3.965, SE 3.097, F 10.253; obligations 8.188, SE 3.288)"
+  - estimate_id: wilson2012fiscal-e3
+    finding_id: wilson2012fiscal-f1
+    outcome_measure: "Change in employment-population ratio, Feb 2009 - Feb 2010 (payments-based specification)"
+    treatment_measure: "Cumulative ARRA payments (outlays), millions per capita, instrumented"
+    estimate: 22.163
+    unit: "jobs per $1 million paid"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 8.622
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "50 states"
+    estimation_method: "IV (2SLS)"
+    specification: "As e1; robust first-stage F 11.651; about $45,000 per job (text)"
+    time_horizon: "One year after enactment"
+    baseline: "As e1"
+    geography: USA
+    technology: economy_wide
+    transferability: "Payments lag announcements, so per-dollar multipliers are larger; not comparable to announcement-based estimates."
+    source_location: "Table 5, col. 6, p. 266"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 5, IV col. 6, p. 266 (22.163, SE 8.622, F 11.651); $45,000 per job in text p. 267"

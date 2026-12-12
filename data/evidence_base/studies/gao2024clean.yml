@@ -1,0 +1,144 @@
+study:
+  study_id: gao2024clean
+  title: "Clean Energy: New DOE Office Should Take Steps to Improve Performance Management and Workforce Planning"
+  authors: ["U.S. Government Accountability Office"]
+  year: 2024
+  journal_or_publisher: "U.S. Government Accountability Office, GAO-25-106748"
+  doi: ""
+  working_paper_id: "GAO-25-106748"
+  url: "https://www.gao.gov/products/gao-25-106748"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    Abstract-level record from the GAO product page (Highlights and recommendations); the full report PDF refused
+    automated access. GAO reviewed, under an IIJA mandate, how DOE's Office of Clean Energy Demonstrations (created
+    December 2021 to manage about $27 billion from the IIJA and IRA) was set up and running its programmes as of
+    autumn 2024. OCED had issued funding announcements in every portfolio and finalised some awards, and had sped up
+    selection-to-award times relative to an earlier GAO critique. Its coordination met most leading practices, but its
+    performance management did not: goals and performance information did not cover all activities and there was no
+    process for using performance information in decisions. Workforce planning lacked a strategic plan and progress
+    monitoring, with the office well short of its target staffing. GAO recommended fixes on both; DOE concurred, and
+    both were still open in April 2025. No project outcomes are assessed.
+  research_designs: [government_audit_evaluation, qualitative]
+  primary_design: government_audit_evaluation
+  pillars: [institutions]
+  themes: []
+  countries: [USA]
+  technologies: [clean_energy_general, green_hydrogen]
+  study_period: "2021-2024"
+  funding_conflicts: "Statutory GAO review mandated by the IIJA; DOE concurred with both recommendations."
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://www.gao.gov/products/gao-25-106748"
+    - "https://www.gao.gov/assets/gao-25-106748.pdf"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Request NR2-057. The free report PDF on gao.gov returned Access Denied to automated download; no other copy found. Read only the GAO product page (Highlights: What GAO Found, Why GAO Did This Study, Recommendations and their April 2025 status) via a web-fetch tool that summarised the page. Recorded at abstract level with no effect estimates; the counts quoted come from the Highlights and must be checked against the full report."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Performance audit against leading practices; no outcome effect claimed."}
+    identification_strategy: {rating: not_applicable, note: "Document review, comparison with GAO leading practices, interviews and a nongeneralizable sample of seven applicants."}
+    measurement_quality: {rating: unclear, note: "Full report not read; criteria-based assessment."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: moderate, note: "Office-wide review, but applicant views from seven nongeneralizable interviews."}
+    statistical_uncertainty: {rating: not_applicable, note: "No estimation."}
+    robustness: {rating: not_applicable, note: "No estimation."}
+    external_validity: {rating: moderate, note: "One new DOE office in its start-up phase, before 2025 staff cuts and terminations."}
+    transparency_reproducibility: {rating: moderate, note: "GAO methods are documented in the report (not read here)."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent legislative-branch auditor."}
+    neis_relevance: {rating: high, note: "Pre-2025 baseline on the delivery capacity of the main US demonstration office."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Applicant interviews were a small nongeneralizable sample."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No effect estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No effect estimate."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "No effect estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit-level outcome sample."}
+    publication_bias: {level: low, note: "GAO reports are published regardless of findings."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "Directly about a current US industrial-policy delivery office; speaks to capacity, not demonstration outcomes."}
+
+policy_cases:
+  - policy_case_id: gao2024clean-pc1
+    program: "DOE Office of Clean Energy Demonstrations (OCED) demonstration portfolios (including Regional Clean Hydrogen Hubs and carbon capture)"
+    legislation: ["IIJA OCED demonstrations", "IRA Industrial Demonstrations Program"]
+    instrument_ids: [technology_demonstration_grant, foak_project_support]
+    objective: "Demonstrate clean energy technologies at commercial scale to reduce technology and commercial risk ahead of private deployment"
+    rationales: [knowledge_spillovers, learning_externalities, financial_market_failure]
+    rationale_evidence: "Assumed in statute; not examined."
+    barriers: [technical_uncertainty, commercial_uncertainty, high_upfront_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general, green_hydrogen]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: demonstration
+    commercial_maturity: demonstration
+    industrial_maturity: demonstration
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "OCED created December 2021; review status as of October 2024"
+    policy_intensity: "About $27 billion appropriated (IIJA and IRA)"
+    eligibility: "Competitive funding opportunity announcements by portfolio"
+    conditionality: "Not checked (full report not read)"
+    design_features: [competitive_allocation, review_mechanism]
+    complementary_policies: "Not assessed"
+    institutional_arrangements: "New DOE office coordinating with other DOE offices; staffing build-up toward a target headcount"
+
+findings:
+  - finding_id: gao2024clean-f1
+    policy_case_id: gao2024clean-pc1
+    research_question: "Did the new demonstration office build performance management to judge whether programmes meet their goals?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "According to the Highlights, OCED partially met two performance-management leading practices and did not meet a third: it had defined goals and collected performance information for some but not all activities and had no process for using performance information in decisions."
+    mechanism: "A start-up office prioritising award-making over results measurement and accountability."
+    conditions: "As of autumn 2024, before 2025 project terminations."
+    limitations: "Abstract-level reading; criteria and details in the full report not checked."
+    design_features_tested: [{feature: review_mechanism, result: "Performance information not linked to decisions."}]
+    source_location: "GAO product page, Highlights: What GAO Found (performance management paragraph)"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: abstract_reviewed
+  - finding_id: gao2024clean-f2
+    policy_case_id: gao2024clean-pc1
+    research_question: "Did the office have the workforce and workforce planning to manage a $27 billion portfolio?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The Highlights report that OCED was well short of its target staffing in August 2024 (250 of 351 positions) and, though it had defined workforce needs, had no strategic workforce plan or process to monitor progress toward human-capital goals."
+    mechanism: "Rapid creation of a large programme office outpaced hiring and planning."
+    conditions: "August 2024 staffing snapshot."
+    limitations: "Abstract-level reading; counts must be checked against the full report."
+    design_features_tested: []
+    source_location: "GAO product page, Highlights: What GAO Found (workforce planning paragraph)"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: abstract_reviewed
+  - finding_id: gao2024clean-f3
+    policy_case_id: gao2024clean-pc1
+    research_question: "Did the office respond to earlier oversight and coordinate with the rest of DOE?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "OCED had acted on some earlier GAO recommendations, taking about 7-13 months from selection to award for hydrogen hub and carbon capture awards rather than the rushed timelines GAO previously criticised, and its coordination met six of eight leading practices, falling short on defining common outcomes and ensuring accountability."
+    mechanism: "Earlier oversight prompted more deliberate negotiation before award."
+    conditions: "As of October 2024."
+    limitations: "Abstract-level reading; slower award times are a process improvement, not evidence of better projects."
+    design_features_tested: []
+    source_location: "GAO product page, Highlights: What GAO Found (programme status and coordination paragraphs)"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: abstract_reviewed

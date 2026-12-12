@@ -1,0 +1,131 @@
+study:
+  study_id: doblinger2019governments
+  title: "Governments as partners: The role of alliances in U.S. cleantech startup innovation"
+  authors: ["Doblinger, Claudia", "Surana, Kavita", "Anadon, Laura Diaz"]
+  year: 2019
+  journal_or_publisher: "Research Policy 48(6): 1458-1475"
+  doi: "10.1016/j.respol.2019.02.006"
+  working_paper_id: ""
+  url: "https://ideas.repec.org/a/eee/respol/v48y2019i6p1458-1475.html"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Accepted manuscript, University of Cambridge Apollo repository (handle 1810/289814)", url: "https://www.repository.cam.ac.uk/handle/1810/289814", relation: accepted_manuscript}
+  summary: >-
+    Abstract-level record. The paper asks what U.S. cleantech start-ups gain from alliances with different partners
+    (government bodies, firms, research organisations, non-profits), arguing that government partners such as
+    agencies and national laboratories offer distinctive technical and signalling resources. Using an original panel
+    of 657 start-ups and 2,015 alliances in 2008-2012, it relates alliance counts to short-term outcomes. According to
+    the abstract, each additional government technology-development alliance is associated with substantially more
+    patenting, and each additional licence from a government organisation with more private financing deals,
+    consistent with government partners acting as quality signals to investors. The design is observational, so
+    selection of stronger start-ups into government partnerships is a live concern. The full text could not be
+    retrieved (repository outage), so specifications, controls and any null results were not checked.
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [complementarity]
+  countries: [USA]
+  technologies: [clean_energy_general]
+  study_period: "2008-2012"
+  funding_conflicts: "Not reported in the abstract."
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://ideas.repec.org/a/eee/respol/v48y2019i6p1458-1475.html"
+    - "https://econpapers.repec.org/RePEc:eee:respol:v:48:y:2019:i:6:p:1458-1475"
+    - "https://www.repository.cam.ac.uk/bitstreams/a7479671-aa62-42c2-8961-7a20276f2fe1/download"
+    - "https://api.openalex.org/works/doi:10.1016/j.respol.2019.02.006"
+    - "https://api.crossref.org/works/10.1016/j.respol.2019.02.006"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Request NR2-053. Bibliographic details via Crossref and OpenAlex. The free accepted manuscript in the Cambridge Apollo repository returned HTTP 503 on four attempts during the session; the TUM mediaTUM record had no file and ScienceDirect is paywalled. Read the full abstract on RePEc IDEAS only. No effect estimates recorded; the abstract's percentage figures were deliberately not entered as estimates."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Observational alliance counts; start-ups choose and are chosen by government partners."}
+    identification_strategy: {rating: low, note: "No quasi-experimental source of variation evident from the abstract."}
+    measurement_quality: {rating: unclear, note: "Novel hand-built alliance dataset; coding not checked."}
+    counterfactual_credibility: {rating: low, note: "Comparison is start-ups without such alliances, likely different in quality."}
+    sample_coverage: {rating: moderate, note: "657 U.S. cleantech start-ups, 2008-2012 (a period of Recovery Act and early ARPA-E activity)."}
+    statistical_uncertainty: {rating: unclear, note: "Not checked."}
+    robustness: {rating: unclear, note: "Not checked."}
+    external_validity: {rating: moderate, note: "US cleantech start-ups in one five-year window; short-term outcomes only."}
+    transparency_reproducibility: {rating: unclear, note: "Not checked."}
+    conflicts_of_interest: {rating: unclear, note: "Funding not reported in the abstract."}
+    neis_relevance: {rating: moderate, note: "Bears on public-private technology partnerships as an innovation instrument; complements goldstein2020patenting on ARPA-E."}
+  bias_risks:
+    selection_bias: {level: high, note: "Government partners likely select promising start-ups; abstract gives no design to separate selection from effect."}
+    policy_endogeneity: {level: some_concerns, note: "Partnerships form where technical promise is already visible."}
+    reverse_causality: {level: some_concerns, note: "Patenting firms may attract alliances rather than the reverse."}
+    omitted_variables: {level: high, note: "Founder quality and prior funding could drive both."}
+    pre_trend_violation: {level: unclear, note: "Not assessable from abstract."}
+    anticipation_effects: {level: unclear, note: "Not assessable from abstract."}
+    treatment_heterogeneity: {level: unclear, note: "Not assessable from abstract."}
+    spillovers_to_controls: {level: unclear, note: "Not assessable from abstract."}
+    survivorship_bias: {level: some_concerns, note: "Start-up datasets often over-represent survivors; not checked."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: unclear, note: "Count-model specification not checked."}
+  us_applicability: {rating: high, note: "US federal partnerships (agencies, national labs) with start-ups; credibility, not applicability, is the constraint."}
+
+policy_cases:
+  - policy_case_id: doblinger2019governments-pc1
+    program: "Technology-development alliances and licensing agreements between U.S. government organisations (agencies, national laboratories) and cleantech start-ups"
+    legislation: []
+    instrument_ids: [collaborative_research_program, technology_transfer, public_research_lab]
+    objective: "Accelerate cleantech innovation and commercialisation by start-ups"
+    rationales: [knowledge_spillovers, information_asymmetry]
+    rationale_evidence: "The abstract frames government partners as providing unique technical resources and quality signals to investors; full argument not read."
+    barriers: [technical_uncertainty, limited_access_to_finance]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: prototype
+    commercial_maturity: discovery
+    industrial_maturity: discovery
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2008-2012"
+    policy_intensity: "Not verified (abstract only)"
+    eligibility: "Start-ups entering alliances with government partners"
+    conditionality: ""
+    design_features: [firm_size]
+    complementary_policies: "Not checked; period overlaps Recovery Act and ARPA-E funding"
+    institutional_arrangements: "Alliances with federal agencies and national laboratories (e.g., cooperative R&D and licensing)"
+
+findings:
+  - finding_id: doblinger2019governments-f1
+    policy_case_id: doblinger2019governments-pc1
+    research_question: "Are government technology partnerships associated with more start-up innovation?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "According to the abstract, each additional technology-development alliance with a government partner is associated with markedly higher start-up patenting relative to start-ups without such alliances."
+    mechanism: "Access to government laboratories' technical resources and know-how."
+    conditions: "U.S. cleantech start-ups, 2008-2012; short-term outcomes."
+    limitations: "Abstract only; observational design with strong selection concerns; patent counts measure output, not commercial success."
+    design_features_tested: []
+    source_location: "Abstract (RePEc IDEAS)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: doblinger2019governments-f2
+    policy_case_id: doblinger2019governments-pc1
+    research_question: "Do government partnerships help start-ups attract private finance?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "The abstract reports that each additional licence from a government organisation is associated with more private financing deals, interpreted as a quality signal to investors; the abstract attributes the finance link to licensing alliances, not to technology-development alliances."
+    mechanism: "Government licensing certifies technology quality, easing information asymmetry with investors."
+    conditions: "Licensing alliances specifically."
+    limitations: "Abstract only; whether technology alliances also raised finance (or showed null effects) was not checked; selection concerns."
+    design_features_tested: []
+    source_location: "Abstract (RePEc IDEAS)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: abstract_reviewed

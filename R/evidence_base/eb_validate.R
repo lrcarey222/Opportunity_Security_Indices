@@ -359,9 +359,15 @@ eb_validate_duplicates <- function(t) {
   if (length(d)) out$title <- eb_issue("error", "publication_version_duplication", "studies",
                                        s$study_id[nt %in% d], "same title recorded as separate studies")
   # A related version pointing at another study's DOI or URL.
+  # Only entries that claim to be another version of the same work (working paper, preprint, published, earlier or later
+  # version) count; follow-up reports and companion works (relation related_report / related_work) are separate studies.
   for (i in seq_len(nrow(s))) {
     rv <- tolower(s$related_versions[i])
     if (is.na(rv)) next
+    ents <- strsplit(rv, "|", fixed = TRUE)[[1]]
+    ents <- ents[grepl("^\\s*[^:]*(version|working_paper|preprint|published|discussion_paper|wp)", ents)]
+    if (!length(ents)) next
+    rv <- paste(ents, collapse = "|")
     others <- setdiff(seq_len(nrow(s)), i)
     hit <- others[vapply(others, function(j) {
       any(vapply(c(tolower(s$doi[j]), tolower(s$url[j])), function(k) !is.na(k) && nchar(k) > 8 &&
