@@ -1,35 +1,51 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "IND",
-  "src_sha256": "82e10c3fa79eb7deb007578830c35ba47900810b02cd9111e2ff2dc0d3874fc4",
-  "facts_sha256": "ed8955590894b7920be79849110d14da4c5c0159ef20ee8474351f00b7fafc1a",
-  "claims_sha256": "34c7f8c6c098af3dabbad9dc4ded731e9f104196864828a0b231c8d75798afec",
-  "words": 2589,
-  "words_tables": 1331,
+  "src_sha256": "4c72e5ca206dd23c105e31685fd316bdb780fbd319e91c1065ce0a54fbc5a118",
+  "facts_sha256": "9dfd1369fa71058be9efaa51960b7f7a5fb451504f4040746363a8613d161ac4",
+  "claims_sha256": "124f77a9417d7dd43c5a8f11f0362f91bcf07d690c6cad43bce6d02f9587ee84",
+  "words": 2666,
+  "words_tables": 1437,
   "words_sections": {
-    "1": 529,
-    "2": 662,
+    "1": 536,
+    "2": 705,
     "3": 340,
-    "4": 257,
+    "4": 290,
     "5": 277,
     "6": 172,
-    "7": 352
+    "7": 346
   },
-  "n_claims": 968,
-  "n_sentences": 1140,
+  "n_claims": 973,
+  "n_sentences": 1138,
   "n_errors": 0,
-  "n_warnings": 4,
+  "n_warnings": 7,
   "items": [
     {
       "id": "l1",
       "severity": "warning",
-      "check": "number_word",
-      "detail": "'one' outside a token: \"It holds no measurable position in battery mineral mining and only a weak one in EV minera\"",
+      "check": "long_sentence",
+      "detail": "43 words: \"EV and charger manufacturing sits exactly on the top-quarter line (75), which a step must \"",
       "section": 2,
-      "sentence_id": "s2.59"
+      "sentence_id": "s2.45"
     },
     {
       "id": "l2",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "55 words: \"The other Preserve calls are review cases listed in the appendix: grid components; transfo\"",
+      "section": 2,
+      "sentence_id": "s2.47"
+    },
+    {
+      "id": "l3",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "44 words: \"Drilling rigs, tankers and oil equipment and polysilicon refining sit exactly on the top-q\"",
+      "section": 2,
+      "sentence_id": "s2.48"
+    },
+    {
+      "id": "l4",
       "severity": "warning",
       "check": "economy_name",
       "detail": "'Myanmar' not from a token: \"Refining where capacity sits, such as Myanmar, Malaysia and Viet Nam (from India's own tru\"",
@@ -37,20 +53,28 @@
       "sentence_id": "s3.36"
     },
     {
-      "id": "l3",
+      "id": "l5",
       "severity": "warning",
       "check": "number_word",
       "detail": "'two' outside a token: \"The two nuclear steps (nuclear fuel and reactor parts; reactors and steam generators) do n\"",
       "section": 4,
-      "sentence_id": "s4.12"
+      "sentence_id": "s4.13"
     },
     {
-      "id": "l4",
+      "id": "l6",
       "severity": "warning",
       "check": "economy_name",
       "detail": "'Myanmar', 'Zimbabwe' not from a token: \"India's partner lists come from its own trust screen, which admits some economies outside \"",
       "section": 0,
-      "sentence_id": "a.50"
+      "sentence_id": "a.47"
+    },
+    {
+      "id": "l7",
+      "severity": "warning",
+      "check": "words",
+      "detail": "main text 2666 words (aim 1800-2600)",
+      "section": null,
+      "sentence_id": null
     }
   ]
 }
