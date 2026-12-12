@@ -106,12 +106,12 @@ describe('the Sector home: a "What each country should do" section (design L3)',
     const section = document.getElementById('posture') as HTMLElement;
     const card = await within(section).findByTestId('sector-posture-hero', {}, { timeout: 10_000 });
     expect(within(card).getByRole('heading', { level: 3, name: "Every economy's choice at one supply-chain step" })).toBeTruthy();
-    expect(section.textContent).toMatch(/recommends one choice: Secure, Preserve, Catch Up, Partner, Accelerate or Watch/);
+    expect(section.textContent).toMatch(/recommends one choice: Secure, Preserve, Catch Up, Partner or Watch, and at Deployment & Use a\s+deployment priority \(High, Medium or Low\)/);
     // the takeaway names the groups ("led by" past three), the counts line gives the six verbs first
     expect(within(card).getByTestId('posture-takeaway').textContent).toBe(
       'In battery cell manufacturing, 2 economies should catch up from a credible base (Bland and Aland); and 1 economy should rely on trusted partners for it (Cland).',
     );
-    expect(within(card).getByTestId('sector-strategy-counts').textContent).toMatch(/^0 Secure · 0 Preserve · 2 Catch Up · 1 Partner · 0 Accelerate · 0 Watch \(0 High fence · 3 Medium fence · 0 Low fence\)$/);
+    expect(within(card).getByTestId('sector-strategy-counts').textContent).toMatch(/^0 Secure · 0 Preserve · 2 Catch Up · 1 Partner · 0 High deployment priority · 0 Medium deployment priority · 0 Low deployment priority · 0 Watch \(0 High fence · 3 Medium fence · 0 Low fence\)$/);
     expect(within(card).getByTestId('posture-reading').textContent).toMatch(
       /Across: how strong it is today \(Competitive Position\s*, ranked among the main producers of this step\); up: its supply-chain vulnerability\s*\. The colour is the choice, grouped by fence\./,
     );
@@ -132,7 +132,7 @@ describe('the Sector home: a "What each country should do" section (design L3)',
     fireEvent.change(stage, { target: { value: 'Deployment' } });
     await waitFor(() => expect(new URLSearchParams(router.state.location.search).get('pnode')).toBe('Batteries|Deployment'));
     await waitFor(() => expect(within(card).getByTestId('sector-strategy-scatter').getAttribute('data-stage')).toBe('Deployment'));
-    expect(within(card).getByTestId('posture-takeaway').textContent).toBe('In battery storage, 2 economies should deploy faster (Bland and Aland); and 1 economy should watch rather than accelerate deployment (need below the bar for acceleration).');
+    expect(within(card).getByTestId('posture-takeaway').textContent).toBe('In battery storage, 2 economies should push deployment (high deployment priority) (Bland and Aland); and 1 economy should not push deployment (low deployment priority: no strong case) (Cland).');
     // Deployment & Use has no Partner: no supply and demand sides
     expect(within(card).queryByTestId('sector-strategy-sides')).toBeNull();
     expect(within(card).getByTestId('sector-strategy-scatter').querySelector('[data-testid="line-cp"]')).toBeNull();
@@ -187,8 +187,8 @@ describe('a sector profile: the "What each country should do" section fixed to i
     const chart = await within(section).findByTestId('sector-strategy-scatter', {}, { timeout: 10_000 });
     expect(chart.getAttribute('data-stage')).toBe('Deployment');
     expect(within(section).getByTestId('posture-reading').textContent).toContain('deployment need');
-    expect([...chart.querySelectorAll('[data-verb]')].every((g) => ['accelerate', 'watch', 'secure'].includes(g.getAttribute('data-verb') ?? ''))).toBe(true);
-    expect(within(section).getByTestId('sector-strategy-rule').textContent).toMatch(/^At Deployment & Use the choice reads deployment need only/);
+    expect([...chart.querySelectorAll('[data-verb]')].every((g) => ['deploy_high', 'deploy_medium', 'deploy_low', 'secure'].includes(g.getAttribute('data-verb') ?? ''))).toBe(true);
+    expect(within(section).getByTestId('sector-strategy-rule').textContent).toMatch(/^At Deployment & Use the choice is the Deploy priority/);
     cleanup();
     renderAt('/sector/semiconductors/components');
     expect(await h1('Semiconductors — Components')).toBeTruthy();

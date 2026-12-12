@@ -1,10 +1,11 @@
-// The six-stage posture bundle, schema 2 (data/posture, written by scripts/91_export_posture_data.R from the
+// The six-stage posture bundle, schema 3 (data/posture, written by scripts/91_export_posture_data.R from the
 // strategic position framework, docs/strategic_position.md; design section 3, 2026-10-29). Canonical logic:
 // Need -> Prize -> Position -> Choice -> Policy alignment. Every country x technology x six-stage node has a
-// choice: Secure (with its rationale), Compete (Preserve, Catch Up or Partner), Deploy (Accelerate or Watch),
-// or Not assessed (need or prize missing; never Watch). The core document is columnar; decodeCore() turns it
-// into rows and checks it. A v1 core (schema_version 1: Need x Opportunity quadrants, no Deploy mode) is
-// refused, as is a newer one. Checks throw PostureContractError with every problem found. The stages are
+// choice: Secure (with its rationale), Compete (Preserve, Catch Up or Partner), Deploy (Watch at the producing
+// stages; at Deployment & Use the Deploy priority, High / Medium / Low, from the security, demand and climate
+// cases: schema 3, user decision 2026-12-11, replacing Accelerate / Watch there), or Not assessed (need or prize
+// missing; never Watch). The core document is columnar; decodeCore() turns it into rows and checks it. Any
+// other schema version is refused (2 had Accelerate / Watch at Deployment). Checks throw PostureContractError with every problem found. The stages are
 // the six of src/lib/stages.ts (SUPPLY_STAGES, in chain order).
 //
 // Values are normalised here, once: evidence high / medium / low / none (as R writes it) becomes the
@@ -25,7 +26,7 @@ import { DEPLOYMENT_STAGE, STAGE_DISPLAY, SUPPLY_STAGES, type SupplyStage } from
 import { nodeDetail, type NodeDetail } from './detail.ts';
 
 export const POSTURE_SCHEMA = 'osi-posture';
-export const POSTURE_SCHEMA_VERSION = 2;
+export const POSTURE_SCHEMA_VERSION = 3;
 export const POSTURE_DATA_DIR = 'data/posture/';
 /** The six stages, in chain order (the shared SUPPLY_STAGES). */
 export const POSTURE_STAGES = SUPPLY_STAGES;
@@ -38,7 +39,12 @@ export type AssessedPosture = Exclude<PostureCode, 'N'>;
 /** The detail document's posture words. */
 export type PostureWord = 'secure' | 'compete' | 'deploy' | 'not_assessed';
 export type CompeteMode = 'preserve' | 'catch_up' | 'partner';
-export type DeployMode = 'accelerate' | 'watch';
+/** Deploy modes: the Deploy priority at Deployment & Use, and Watch at the producing stages. */
+export type DeployMode = 'deploy_high' | 'deploy_medium' | 'deploy_low' | 'watch';
+/** The Deploy priority modes (Deployment & Use only). */
+export const DEPLOY_PRIORITY_MODES: readonly DeployMode[] = ['deploy_high', 'deploy_medium', 'deploy_low'];
+export const isDeployPriority = (v: string | null | undefined): v is 'deploy_high' | 'deploy_medium' | 'deploy_low' =>
+  v === 'deploy_high' || v === 'deploy_medium' || v === 'deploy_low';
 /** Why more deployment is needed (R deployment_need.R dn_cases): a descriptive tag, never the choice. */
 export type DeployCaseId = 'security' | 'climate' | 'demand' | 'integration';
 /** The core's deployment case: one case, two joined by "+" (stronger first), or none. */
@@ -67,7 +73,7 @@ export type Momentum = 'up' | 'flat' | 'down';
 /** The allied division's gap per node (the last two only where the division data support them, design 5b). */
 export type AibGap =
   | 'none' | 'no_trusted_supplier' | 'single_point_of_failure' | 'insufficient_redundancy' | 'insufficient_allied_capacity' | 'excessive_concentration' | 'weak_evidence';
-/** The three yards of the Yards & Fences framing (R yard_rollup.R SP_YARDS): small (high fence: Secure), medium (Preserve, Catch Up, Partner; Accelerate at Deployment & Use), large (low fence: Watch). */
+/** The three yards of the Yards & Fences framing (R yard_rollup.R SP_YARDS): small (high fence: Secure), medium (Preserve, Catch Up, Partner; a High or Medium Deploy priority at Deployment & Use), large (low fence: Watch; a Low Deploy priority). */
 export type Yard = 'small' | 'medium' | 'large';
 /** A node's yard roll-up (R SP_YARD_ROLLUPS): its own yard where its layers agree, else the yards it spans. */
 export type YardRollup = Yard | 'mixed_high_medium' | 'mixed_medium_low' | 'mixed_high_low' | 'mixed_high_medium_low';
@@ -102,7 +108,7 @@ export interface PostureThresholds {
   prize: number;
   /** Competitive Position percentile among contenders at or above: strong position (Preserve bar, top quarter) */
   cp: number;
-  /** deployment_need at or above: Deploy · Accelerate */
+  /** the former deployment-need bar (schema 2); the Deploy priority has no single threshold, kept for older metas */
   deployment: number;
   /** a value within this of its threshold is borderline */
   borderline_band: number;
@@ -192,7 +198,7 @@ export interface PostureCell {
   variant: string | null;
   /** Compete only */
   mode: CompeteMode | null;
-  /** Deploy only: Accelerate (Deployment & Use, high deployment need) or Watch */
+  /** Deploy only: the Deploy priority (Deployment & Use: High / Medium / Low) or Watch (the producing stages) */
   deployMode: DeployMode | null;
   /** Deploy at Deployment & Use only: the deployment case (cells.dc); absent from older cores */
   deployCase?: DeployCase | null;
@@ -326,7 +332,7 @@ export const AIB_GAPS: readonly AibGap[] = [
 ];
 const POSTURE_CODES = new Set<string>(['S', 'C', 'D', 'N']);
 const MODES = new Set<string>(['catch_up', 'preserve', 'partner']);
-const DEPLOY_MODES = new Set<string>(['accelerate', 'watch']);
+const DEPLOY_MODES = new Set<string>(['deploy_high', 'deploy_medium', 'deploy_low', 'watch']);
 const RATIONALES = new Set<string>(['operational_control', 'coercive_chokepoint', 'systemic_resilience']);
 const NEED_TYPES = new Set<string>(['supply_chain', 'deployment']);
 const PATHWAYS = new Set<string>(['yes', 'no', 'unknown']);
@@ -347,7 +353,7 @@ function checkHeader(doc: unknown, what: string, problems: string[]): doc is Rec
   if (typeof doc.schema_version !== 'number') problems.push(`${what}: no schema_version`);
   else if (doc.schema_version > POSTURE_SCHEMA_VERSION) problems.push(`${what}: schema_version ${doc.schema_version} needs a newer app`);
   else if (doc.schema_version < POSTURE_SCHEMA_VERSION) {
-    problems.push(`${what}: schema_version ${doc.schema_version} is the retired Need x Opportunity posture; this app reads schema ${POSTURE_SCHEMA_VERSION} (Secure, Preserve, Catch Up, Partner, Accelerate, Watch)`);
+    problems.push(`${what}: schema_version ${doc.schema_version} is the retired Need x Opportunity posture; this app reads schema ${POSTURE_SCHEMA_VERSION} (Secure, Preserve, Catch Up, Partner, Watch, and the Deploy priority (High, Medium, Low))`);
   }
   return true;
 }
@@ -376,8 +382,10 @@ export const ROLLUP_YARDS: Readonly<Record<YardRollup, readonly Yard[]>> = {
   small: ['small'], medium: ['medium'], large: ['large'],
   mixed_high_medium: ['small', 'medium'], mixed_medium_low: ['medium', 'large'], mixed_high_low: ['small', 'large'], mixed_high_medium_low: ['small', 'medium', 'large'],
 };
-/** The yard of a choice (R sp_yard_of_choice): Secure small; Preserve, Catch Up, Partner and Accelerate medium; Watch large. */
-export const yardOfVerb = (v: Verb | null): Yard | null => (v === null ? null : v === 'secure' ? 'small' : v === 'watch' ? 'large' : 'medium');
+/** The yard of a choice (R sp_yard_of_choice): Secure small; Preserve, Catch Up, Partner and a High or Medium Deploy priority
+ * medium; Watch and a Low Deploy priority large. */
+export const yardOfVerb = (v: Verb | null): Yard | null =>
+  v === null ? null : v === 'secure' ? 'small' : v === 'watch' || v === 'deploy_low' ? 'large' : 'medium';
 
 /** cp clears the Preserve bar: above it when the bar is strict (meta.thresholds.cp_strict), else at or above it. */
 export const cpClearsBar = (cp: number, t: Pick<PostureThresholds, 'cp' | 'cp_strict'>): boolean => (t.cp_strict ? cp > t.cp : cp >= t.cp);
@@ -559,18 +567,20 @@ export function decodeCore(doc: unknown): PostureCore {
       if (alv !== null && !ALIGNMENT_SET.has(alv)) count('an unknown policy alignment');
       if (momv !== null && !MOMENTA.has(momv)) count('an unknown momentum');
       // the framework's invariants (spec VIII): a Compete node has a mode and a Deploy node a deploy mode, and
-      // only those; Deployment & Use never becomes Compete (no Partner there), and Accelerate is a Deployment choice
+      // only those; Deployment & Use never becomes Compete (no Partner there) nor Watch, and the Deploy priority is a
+      // Deployment choice
       if (code === 'C' && (m === null || dm !== null)) count('a Compete node without its mode alone');
       if (code === 'D' && (dm === null || m !== null)) count('a Deploy node without its deploy mode alone');
       if ((code === 'S' || code === 'N') && (m !== null || dm !== null)) count('a Secure or not-assessed node with a mode');
       if (code === 'C' && stage === DEPLOYMENT_STAGE) count('a Compete node at Deployment');
-      if (dm === 'accelerate' && stage !== DEPLOYMENT_STAGE) count('Accelerate outside Deployment');
+      if (isDeployPriority(dm) && stage !== DEPLOYMENT_STAGE) count('a Deploy priority outside Deployment');
+      if (dm === 'watch' && stage === DEPLOYMENT_STAGE) count('Watch at Deployment (schema 3 uses the Deploy priority)');
       const dcv = str(dcc[i]);
       if (dcv !== null && parseDeployCase(dcv) === null) count('an unknown deployment case');
       if (dcv !== null && (code !== 'D' || stage !== DEPLOYMENT_STAGE)) count('a deployment case outside Deploy at Deployment');
       const wkv = str(wkk[i]);
       if (wkv !== null && !WATCH_KINDS.has(wkv)) count('an unknown watch kind');
-      if (wkv !== null && (dm !== 'watch' || stage !== DEPLOYMENT_STAGE)) count('a watch kind outside Watch at Deployment');
+      if (wkv !== null && (dm !== 'deploy_low' || stage !== DEPLOYMENT_STAGE)) count('a watch kind outside a Low Deploy priority');
       const evidence = normalizeEvidence(ev[i]);
       if (evidence === undefined) count('an unknown evidence word');
       const confidence = normalizeConfidence(conf[i]);

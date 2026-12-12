@@ -12,12 +12,12 @@ import { reproduceShippedChoices } from './choiceRule.ts';
 import { parseDefaultThresholds, qcSummary, runBundleQc, type QcRow } from './bundleQc.ts';
 import { HAVE_REAL, loadReal, mkAibDoc, mkDecoded, mkNode, mkPosture, triageTrace, type CellSpec } from './__tests__/fixtures.ts';
 
-/** One economy x one technology x six stages, every cell a consistent low-need low-prize Watch (Deployment: low deployment need). */
+/** One economy x one technology x six stages, every cell a consistent low-need low-prize Watch (Deployment: a Low deployment priority). */
 function sixCells(over: Partial<Record<string, Partial<CellSpec>>> = {}): CellSpec[] {
   return SUPPLY_STAGES.map((stage) => {
     const base: CellSpec =
       stage === 'Deployment'
-        ? { tech: 'Batteries', stage, choice: 'watch', need: 0.3, trace: [{ step: 'secure', test: 'secure_override', result: 'no' }, { step: 'need', test: 'deployment_need', value: 0.3, threshold: 0.6, result: 'low' }, { step: 'choice', test: 'choice', result: 'watch' }] }
+        ? { tech: 'Batteries', stage, choice: 'deploy_low', need: 0.3, trace: [{ step: 'secure', test: 'secure_override', result: 'no' }, { step: 'need', test: 'deploy_priority', value: 'security weak; demand weak; climate weak', result: 'low' }, { step: 'choice', test: 'choice', result: 'deploy_low' }] }
         : { tech: 'Batteries', stage, choice: 'watch', need: 0.2, prize: 0.3, cp: 0.1, share: 0, pathway: 'no', trace: triageTrace({ need: 0.2, prize: 0.3, cp: 0.1, pos: 'not_top_quarter', choice: 'watch' }) };
     return { ...base, ...(over[stage] ?? {}) };
   });
@@ -79,13 +79,13 @@ describe('runBundleQc catches broken bundles', () => {
     expect(r.status).toBe('fail');
     expect(r.examples[0]).toMatch(/p="X"/);
   });
-  it('posture invariant violations (Accelerate outside Deployment, Compete at Deployment)', () => {
+  it('posture invariant violations (a Deploy priority outside Deployment, Compete at Deployment)', () => {
     const p = mkPosture(sixCells());
-    p.core.cells[0] = { ...p.core.cells[0], posture: 'D', deployMode: 'accelerate', mode: null };
+    p.core.cells[0] = { ...p.core.cells[0], posture: 'D', deployMode: 'deploy_high', mode: null };
     p.core.cells[4] = { ...p.core.cells[4], posture: 'C', mode: 'partner', deployMode: null, yards: 'medium' };
     const r = row(runBundleQc({ decoded: mkDecoded({ posture: p }) }), 'BQ-POST-INV-01');
     expect(r.status).toBe('fail');
-    expect(r.examples.join(' ')).toMatch(/Accelerate outside Deployment/);
+    expect(r.examples.join(' ')).toMatch(/Deploy priority outside Deployment/);
     expect(r.examples.join(' ')).toMatch(/Compete at Deployment/);
   });
   it('a trace word that contradicts the shipped value, and a trace that does not end in the shipped choice', () => {
@@ -109,7 +109,7 @@ describe('runBundleQc catches broken bundles', () => {
     const p = mkPosture(sixCells());
     const d = mkDecoded({ posture: p });
     d.stamps = { ...d.stamps, posture: { created: '2026-01-01T00:00:00Z', git_commit: null }, aib: null };
-    d.posture!.manifest = { schema: 'osi-posture', schema_version: 2, created: '2026-01-01T00:00:00Z' };
+    d.posture!.manifest = { schema: 'osi-posture', schema_version: 3, created: '2026-01-01T00:00:00Z' };
     const rows = runBundleQc({ decoded: d });
     expect(row(rows, 'BQ-PROV-POSTURE-01').status).toBe('warn');
     expect(row(rows, 'BQ-REL-01')).toMatchObject({ status: 'warn' });

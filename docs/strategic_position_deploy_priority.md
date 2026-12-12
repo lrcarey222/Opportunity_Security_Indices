@@ -70,6 +70,24 @@ Totals: 429 High, 847 Medium, 465 Low, 668 Not assessed (climate share read cumu
 - **Engine tests:** 12 test files pass.
 - **Real-data check:** re-running the choice step on the 2026-12-11 engine table gives 417 High, 827 Medium, 462 Low and 648 Not assessed at Deployment (55 excluded). No supply-chain choice changes.
 
+**Done (2026-12-12): posture export and Explorer (schema 3).**
+- **Names.** The Explorer convention keeps the family word "Deploy" out of choice labels, so the three levels are **High / Medium / Low deployment priority**. The long form is "High deployment priority · Medium fence". The engine's reasons use the same names.
+- **Export:**
+  - `posture_export.R` writes schema 3, with invariants: no Watch at Deployment, and the priority only at Deployment.
+  - Each Deployment detail carries `deploy_lenses`, a categorical string such as "s;w;na:bnef_national" (no BNEF values).
+  - `scripts/91` lists the new choices in the manifest.
+- **Dashboard:**
+  - The contract reads schema 3 only. Any other version is refused, so the shipped bundle must be re-exported.
+  - The vocabulary rule was updated to record the user decision.
+  - Grammar colours: High is brand green `#a3b63b`; Medium is olive `#8b9d17`, a stylesheet token, not yet run through the colour-blindness validator; Low shares Watch's grey and its hairline outline.
+  - Fences: High and Medium sit in the medium fence, Low in the low fence ("Keep open").
+  - The reasons show the lenses; the drawer, fence sections, sector card and takeaways, glossary, methods page and QC rule port are all updated.
+  - Sector scatter: no region labels at Deployment, since no need threshold decides.
+- **Tests:**
+  - Dashboard typecheck is clean.
+  - The dashboard suite passes apart from the tests that read the shipped schema 2 bundle in `public/data/posture`: rapid fire, the QC brief, snapshot, golden cases, reasoning on the shipped campaign, sensitivity, review data, provenance, the shipped-bundle QC and rule reproduction, and the three `real.*` tests.
+  - R posture export tests pass.
+
 **Left:**
 
 Start from current main. PR #415 changed `decision_engine.R` after this branch was cut.

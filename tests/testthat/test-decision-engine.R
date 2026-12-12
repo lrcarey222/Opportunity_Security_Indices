@@ -86,7 +86,7 @@ test_that("the Deploy priority carries its reason, the deployment case tag and t
                     lens_climate = "weak")
   h <- do.call(de, c(list(supply_chain = "Deployment", deploy_priority = "high"), case_cols))
   expect_equal(h$deploy_case, "security+demand")
-  expect_match(sp_choice_reason(h, de_cfg()), "Deploy: High priority. Strong on security and demand.")
+  expect_match(sp_choice_reason(h, de_cfg()), "High deployment priority. Strong on security and demand.")
   tr <- jsonlite::fromJSON(h$decision_trace, simplifyVector = FALSE)
   expect_equal(tr[[2]]$test, "deploy_priority")
   expect_equal(tr[[2]]$result, "high")

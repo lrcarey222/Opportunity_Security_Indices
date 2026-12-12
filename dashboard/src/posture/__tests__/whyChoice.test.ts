@@ -57,8 +57,8 @@ describe('whyChoice', () => {
   it('Secure and Accelerate read their own steps; Deployment uses the deployment bar', () => {
     const sec = whyChoice(cell('Extraction', [s('secure_override', 'yes', 'systemic_resilience'), s('choice', 'secure')], { posture: 'secure' }), META);
     expect(sec).toEqual({ choice: 'secure', because: 'An acute vulnerability was found (system resilience), so Secure applies whatever the economic prize.' });
-    const acc = whyChoice(cell('Deployment', [s('secure_override', 'no'), s('deployment_need', 'high', 0.627, 0.6), s('choice', 'accelerate')], { posture: 'deploy', deployMode: 'accelerate' }), META);
-    expect(acc.because).toBe('Deployment need is at or above the bar (need 0.63, bar 0.60): the energy system needs more of it. This says nothing about where the equipment is made.');
+    const acc = whyChoice(cell('Deployment', [s('secure_override', 'no'), s('deploy_priority', 'high'), s('choice', 'deploy_high')], { posture: 'deploy', deployMode: 'deploy_high' }), META);
+    expect(acc.because).toBe('At least two of the security, demand and climate cases for deploying more is strong. This says nothing about where the equipment is made.');
     expect(acc.whyNot).toBeUndefined();
   });
 

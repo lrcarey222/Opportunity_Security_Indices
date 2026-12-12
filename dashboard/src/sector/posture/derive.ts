@@ -16,11 +16,11 @@ import { AIB_SIDES } from '../../content/vocabulary.ts';
 import { CONTROL_LAYER_ECONOMY_NOTE } from '../copy.ts';
 
 /** The verbs in the order of the counts line, the legend and the takeaway. */
-export const SECTOR_VERB_ORDER: readonly Verb[] = ['secure', 'preserve', 'catch_up', 'partner', 'accelerate', 'watch'];
+export const SECTOR_VERB_ORDER: readonly Verb[] = ['secure', 'preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium', 'deploy_low', 'watch'];
 
-/** The verbs a node's stage can take: Deployment & Use reads deployment need (Accelerate or Watch); Secure can override anywhere. */
+/** The verbs a node's stage can take: Deployment & Use takes the Deploy priority (High, Medium or Low); Secure can override anywhere. */
 export function verbsOfStage(stage: string): Verb[] {
-  return stage === DEPLOYMENT_STAGE ? ['secure', 'accelerate', 'watch'] : ['secure', 'preserve', 'catch_up', 'partner', 'watch'];
+  return stage === DEPLOYMENT_STAGE ? ['secure', 'deploy_high', 'deploy_medium', 'deploy_low'] : ['secure', 'preserve', 'catch_up', 'partner', 'watch'];
 }
 
 /** One economy on the card's scatter. */
@@ -101,7 +101,7 @@ export function prizeWords(stage: string, p: NodePrize | null, threshold: number
 /** How the framework decides this node, in words (spec VIII), at the core's thresholds. */
 export function decisionWords(stage: string, p: NodePrize | null, t: PostureMeta['thresholds']): string {
   if (stage === DEPLOYMENT_STAGE) {
-    return `At Deployment & Use the choice reads deployment need only: at or above ${score100(t.deployment)}, Accelerate; below it, Watch. Accelerate is a deployment priority, not a call to manufacture the equipment at home; Competitive Position is context here.`;
+    return `At Deployment & Use the choice is the Deploy priority: High where at least two of the security, demand and climate cases for deploying more are strong, Medium where one is, Low where none is. It is a deployment priority, not a call to manufacture the equipment at home; deployment need and Competitive Position are context here.`;
   }
   const high = `where the prize is high, Competitive Position decides: the top quarter of this step's main producers (at or above ${score100(t.cp)}) Preserve; below it, a credible pathway (a capability anchor and a corroborating signal) means Catch Up, otherwise high need (at or above ${score100(t.need)}) means Partner and low need Watch`;
   const low = `where the prize is low, need decides: high need means Partner (a strong position is kept as Preserve and flagged for review), low need Watch`;
@@ -119,19 +119,15 @@ export interface RegionLabel {
 }
 
 /**
- * Where the choices tend to fall on the Competitive Position x need plane of one node. Deployment & Use:
- * Accelerate above the deployment threshold, Watch below. A producing node with a high prize: Preserve right
+ * Where the choices tend to fall on the Competitive Position x need plane of one node. Deployment & Use: none
+ * (the deployment priority reads the security, demand and climate cases, not a need threshold; the marks tell).
+ * A producing node with a high prize: Preserve right
  * of the Preserve bar; left of it Catch Up where a pathway is credible, else Partner (high need) or Watch.
  * A low prize: Partner above the need line (a strong position: Preserve, for review), Watch below. A node
  * whose prize crosses the bar for some economies gets no region labels (the marks tell).
  */
 export function regionLabels(stage: string, kind: NodePrize['kind'] | null, t: PostureMeta['thresholds']): RegionLabel[] {
-  if (stage === DEPLOYMENT_STAGE) {
-    return [
-      { label: 'ACCELERATE', x: 0.5, y: (t.deployment + 1) / 2 },
-      { label: 'WATCH', x: 0.5, y: t.deployment / 2 },
-    ];
-  }
+  if (stage === DEPLOYMENT_STAGE) return [];
   if (kind === 'high') {
     return [
       { label: 'PRESERVE', x: (t.cp + 1) / 2, y: 0.5 },
@@ -158,7 +154,9 @@ const RANK: Record<Verb, (a: PostureCell, b: PostureCell) => number> = {
   preserve: (a, b) => desc(b.cp) - desc(a.cp) || desc(b.share) - desc(a.share),
   catch_up: (a, b) => desc(b.prize) - desc(a.prize) || desc(b.cp) - desc(a.cp),
   partner: (a, b) => desc(b.need) - desc(a.need),
-  accelerate: (a, b) => desc(b.need) - desc(a.need),
+  deploy_high: (a, b) => desc(b.need) - desc(a.need),
+  deploy_medium: (a, b) => desc(b.need) - desc(a.need),
+  deploy_low: (a, b) => desc(b.need) - desc(a.need),
   watch: (a, b) => desc(b.need) - desc(a.need),
 };
 
@@ -169,9 +167,11 @@ const CLAUSE: Record<Verb, (stage: string) => string> = {
   preserve: () => 'should preserve a strong position',
   catch_up: () => 'should catch up from a credible base',
   partner: () => 'should rely on trusted partners for it',
-  accelerate: () => 'should deploy faster',
-  // Watch at Deployment & Use: the need is below the bar for acceleration (vocabulary WATCH_DEPLOYMENT_DEFINITION), never "on track"
-  watch: (stage) => (stage === DEPLOYMENT_STAGE ? 'should watch rather than accelerate deployment (need below the bar for acceleration)' : 'should leave it open (low domestic priority)'),
+  deploy_high: () => 'should push deployment (high deployment priority)',
+  deploy_medium: () => 'should deploy more (medium deployment priority)',
+  // a Low Deploy priority: no strong case for a push (vocabulary WATCH_DEPLOYMENT_DEFINITION), never "on track"
+  deploy_low: () => 'should not push deployment (low deployment priority: no strong case)',
+  watch: () => 'should leave it open (low domestic priority)',
 };
 
 const MAX_NAMED = 3;

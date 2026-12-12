@@ -643,7 +643,7 @@ sp_choice_reason <- function(tbl, cfg = list()) {
     v == "not_assessed" ~ paste0("The market prize behind ", prize_na_w, " is not measured for this node: not assessed."),
     ly_dec ~ paste0(ly_w, ". Watch: keep it open."),
     v %in% c("deploy_high", "deploy_medium", "deploy_low") ~ paste0(
-      c(deploy_high = "Deploy: High priority. ", deploy_medium = "Deploy: Medium priority. ", deploy_low = "Deploy: Low priority. ")[v],
+      c(deploy_high = "High deployment priority. ", deploy_medium = "Medium deployment priority. ", deploy_low = "Low deployment priority. ")[v],
       dplyr::coalesce(dp_reason, "Security, demand and climate lenses"), ".",
       ifelse(v == "deploy_low", kind_w, ""), ifelse(v == "deploy_low" & kind_w != "", ".", ""),
       " This says nothing about where the equipment is made."),

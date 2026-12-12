@@ -20,7 +20,7 @@ import { cellKey } from './bundles.ts';
 
 export type Choice = Verb | 'not_assessed';
 /** R SP_CHOICES, in order. */
-export const CHOICES: readonly Choice[] = ['secure', 'preserve', 'catch_up', 'partner', 'accelerate', 'watch', 'not_assessed'];
+export const CHOICES: readonly Choice[] = ['secure', 'preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium', 'deploy_low', 'watch', 'not_assessed'];
 
 /**
  * The rule's settings. need / prize / cp / deployment come from the core's meta.thresholds; largeMin is the
@@ -70,6 +70,8 @@ export interface RuleArgs {
   cpHigh: boolean;
   pathway: string | null;
   dn: number | null;
+  /** the Deploy priority the trace states (Deployment only, schema 3): the rule reads it, not dn */
+  dp?: Choice | null;
   large: boolean;
   capped: boolean;
 }
@@ -79,7 +81,7 @@ export const prizeHigh = (prize: number | null, th: Pick<ChoiceThresholds, 'priz
 
 /**
  * R sp_choice_rule, line for line (dplyr::case_when, first match wins):
- * secure -> secure; Deployment: dn NA -> not_assessed, dn >= deployment -> accelerate, else watch; producing:
+ * secure -> secure; Deployment: the Deploy priority (deploy_high / deploy_medium / deploy_low), else not_assessed; producing:
  * need or prize NA -> not_assessed; large-yard case (unless position_first and a high position) -> watch;
  * hp & ch -> preserve; hp & pathway yes -> catch_up; hp & hn -> partner; hp -> watch; hn & ch -> preserve;
  * hn -> partner; else watch.
@@ -92,9 +94,7 @@ export function spChoiceRule(a: RuleArgs, th: Pick<ChoiceThresholds, 'need' | 'p
   const pw = a.pathway === 'yes';
   const ly = !dep && a.large === true && !(th.positionFirst && ch);
   if (a.secure) return 'secure';
-  if (dep && a.dn === null) return 'not_assessed';
-  if (dep && a.dn !== null && a.dn >= th.deployment) return 'accelerate';
-  if (dep) return 'watch';
+  if (dep) return a.dp ?? 'not_assessed';
   if (a.need === null || a.prize === null) return 'not_assessed';
   if (ly) return 'watch';
   if (hp && ch) return 'preserve';
@@ -130,8 +130,10 @@ export interface ChoiceInputs {
   prize: number | null;
   /** the node's prize is capped as market-only (core meta.yf_nodes cap, else the reason's wording); null: unknown */
   capped: boolean | null;
-  /** deployment_need (Deployment only) */
+  /** deployment_need (Deployment only; context since schema 3) */
   dn: number | null;
+  /** the Deploy priority (Deployment only): from the trace's deploy_priority step, else the cell's deploy mode */
+  dp: Choice | null;
   /** Competitive Position among contenders */
   cp: number | null;
   /** a contender (measured world share >= contenders.min_share, or a node measuring no share); null: unknown */
@@ -175,7 +177,7 @@ export function extractChoiceInputs(cell: NodeDetail, stage: string = cell.stage
   const sPrize = stepOf(cell, 'strategic_industrial_value') ?? stepOf(cell, 'industrial_opportunity');
   const sCp = stepOf(cell, 'cp_contender_pct');
   const sPw = stepOf(cell, 'pathway_credible');
-  const sDn = stepOf(cell, 'deployment_need');
+  const sDn = stepOf(cell, 'deploy_priority') ?? stepOf(cell, 'deployment_need');
   const sCh = stepOf(cell, 'choice');
   const traced: TracedLevels = {
     secure: sSec?.result ?? null,
@@ -237,6 +239,10 @@ export function extractChoiceInputs(cell: NodeDetail, stage: string = cell.stage
     prize,
     capped,
     dn,
+    dp: dep
+      ? sDn?.result === 'high' ? 'deploy_high' : sDn?.result === 'medium' ? 'deploy_medium' : sDn?.result === 'low' ? 'deploy_low'
+        : cell.deployMode === 'deploy_high' || cell.deployMode === 'deploy_medium' || cell.deployMode === 'deploy_low' ? cell.deployMode : null
+      : null,
     cp,
     contender,
     floorMet,
@@ -364,6 +370,7 @@ export function choiceRule(i: ChoiceInputs, th: ChoiceThresholds, opt: RuleOptio
             cpHigh: ch,
             pathway: i.pathway,
             dn: dep ? (i.dn === null ? null : dnHigh ? 1 : 0) : null,
+            dp: i.dp,
             large: ly,
             capped: cap,
           },

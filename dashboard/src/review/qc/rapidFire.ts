@@ -696,10 +696,10 @@ export const AGGREGATE_METRICS: Readonly<Record<string, AggregateMetric>> = {
     label: 'Every country and technology, deployment',
     compute(b) {
       const { counts, total, assessed } = choiceCounts(b, DEPLOYMENT_STAGE);
-      const acc = counts.accelerate ?? 0;
+      const acc = (counts.deploy_high ?? 0) + (counts.deploy_medium ?? 0);
       return {
         value: assessed ? acc / assessed : null,
-        basis: `At deployment, ${fmtInt(acc)} of ${fmtInt(assessed)} assessed country and technology calls (${pct(acc, assessed)}) are Accelerate: the domestic energy system needs faster deployment. The other ${fmtInt(counts.watch ?? 0)} are Watch (the demand, target and system evidence do not call for a major push), and ${fmtInt(total - assessed)} are not assessed.`,
+        basis: `At deployment, ${fmtInt(acc)} of ${fmtInt(assessed)} assessed country and technology calls (${pct(acc, assessed)}) have a High or Medium Deploy priority: at least one strong security, demand or climate case for more deployment. The other ${fmtInt(counts.deploy_low ?? 0)} are Low (no strong case), and ${fmtInt(total - assessed)} are not assessed.`,
       };
     },
   },

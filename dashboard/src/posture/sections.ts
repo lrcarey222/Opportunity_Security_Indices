@@ -11,7 +11,7 @@ import { cpClearsBar } from './contract.ts';
 import type { DeploymentNeed, DetailPartner, NodeDetail } from './detail.ts';
 import { splitPartners, type Membership } from './partnerEligibility.ts';
 import {
-  ALIGNMENT_ATTENTION, ALLIED_GAP_WORDS, DEPLOY_MODE_LABEL, GAP_ORDER, MODE_LABEL, PARTNER_GAP_REASON_ORDER, partnerGapReasonWords, RATIONALE_TAG, RATIONALE_WORDS, type NeedTag, VERB_LABEL,
+  ALIGNMENT_ATTENTION, ALLIED_GAP_WORDS, GAP_ORDER, PARTNER_GAP_REASON_ORDER, partnerGapReasonWords, RATIONALE_TAG, RATIONALE_WORDS, type NeedTag, VERB_LABEL,
   verbOf, watchReasonWords,
 } from './grammar.ts';
 
@@ -143,7 +143,9 @@ export interface ChoiceGroups {
   preserve: PostureCell[];
   catch_up: PostureCell[];
   partner: PostureCell[];
-  accelerate: PostureCell[];
+  deploy_high: PostureCell[];
+  deploy_medium: PostureCell[];
+  deploy_low: PostureCell[];
   watch: PostureCell[];
   /** nodes with a consistency flag (design D2), whatever their choice */
   review: PostureCell[];
@@ -152,7 +154,7 @@ export interface ChoiceGroups {
 
 const d1 = (v: number | null) => (v === null ? -Infinity : v);
 
-/** The six groups, each in its reading order: Secure by need, Preserve by position, Catch Up by prize, Partner by need, Accelerate by deployment need, Watch in chain order. */
+/** The groups, each in its reading order: Secure by need, Preserve by position, Catch Up by prize, Partner by need, the Deploy priority by deployment need, Watch in chain order. */
 export function choiceGroups(cells: readonly PostureCell[]): ChoiceGroups {
   const of = (v: Verb) => cells.filter((c) => verbOf(c) === v);
   const chain = (a: PostureCell, b: PostureCell) => stageRank(a.stage) - stageRank(b.stage) || a.tech.localeCompare(b.tech);
@@ -161,7 +163,9 @@ export function choiceGroups(cells: readonly PostureCell[]): ChoiceGroups {
     preserve: of('preserve').sort((a, b) => d1(b.cp) - d1(a.cp) || chain(a, b)),
     catch_up: of('catch_up').sort((a, b) => d1(b.prize) - d1(a.prize) || chain(a, b)),
     partner: of('partner').sort((a, b) => d1(b.need) - d1(a.need) || chain(a, b)),
-    accelerate: of('accelerate').sort((a, b) => d1(b.need) - d1(a.need) || chain(a, b)),
+    deploy_high: of('deploy_high').sort((a, b) => d1(b.need) - d1(a.need) || chain(a, b)),
+    deploy_medium: of('deploy_medium').sort((a, b) => d1(b.need) - d1(a.need) || chain(a, b)),
+    deploy_low: of('deploy_low').sort(chain),
     watch: of('watch').sort(chain),
     review: cells.filter((c) => c.flag !== null).slice().sort(chain),
     notAssessed: cells.filter((c) => c.posture === 'N').slice().sort(chain),
@@ -273,7 +277,7 @@ export interface PolicyRow {
   tech: string;
   stage: string;
   verb: Verb;
-  /** the recommendation in words ("Partner", "Accelerate") */
+  /** the recommendation in words ("Partner", "High deployment priority") */
   recommendation: string;
   alignment: Alignment | null;
   alignmentConfidence: PostureCell['alignmentConfidence'];
@@ -301,7 +305,7 @@ export function policyRows(cells: readonly PostureCell[], detail: PostureDetail 
       const p = d.get(cellKeyOf(c))?.policy;
       return {
         key: cellKeyOf(c), tech: c.tech, stage: c.stage, verb: v,
-        recommendation: v === 'secure' ? 'Secure' : v in MODE_LABEL ? MODE_LABEL[v as keyof typeof MODE_LABEL] : DEPLOY_MODE_LABEL[v as keyof typeof DEPLOY_MODE_LABEL],
+        recommendation: VERB_LABEL[v],
         alignment: c.alignment, alignmentConfidence: c.alignmentConfidence,
         intensity: p?.priority ?? null, support: p?.support ?? null, protection: p?.protection ?? null, protectionRecorded: p?.protectionRecorded ?? null,
         momentum: p?.momentum ?? null, sources: p?.sources ?? [],

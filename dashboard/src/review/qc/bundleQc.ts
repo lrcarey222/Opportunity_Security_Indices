@@ -79,7 +79,7 @@ class Rows {
 }
 
 const COMPETE = new Set(['preserve', 'catch_up', 'partner']);
-const DEPLOY = new Set(['accelerate', 'watch']);
+const DEPLOY = new Set(['deploy_high', 'deploy_medium', 'deploy_low', 'watch']);
 const RATIONALES = new Set(['operational_control', 'coercive_chokepoint', 'systemic_resilience']);
 const PATHWAYS = new Set(['yes', 'no', 'unknown']);
 const CONF = new Set(['high', 'moderate', 'low']);
@@ -242,7 +242,7 @@ function postureChecks(input: BundleQcInput, R: Rows): void {
   const cells = p.core.cells;
   R.check('BQ-POST-SCHEMA-01', 'posture.schema', [
     ...(man.schema !== 'osi-posture' ? [`manifest schema ${String(man.schema)}`] : []),
-    ...(man.schema_version !== 2 ? [`manifest schema_version ${String(man.schema_version)}`] : []),
+    ...(man.schema_version !== 3 ? [`manifest schema_version ${String(man.schema_version)}`] : []),
   ], 'posture manifest osi-posture v2; core and details decode with the app\'s own decoders (decodeCore, checkPostureDetail)', (k) => `${k} posture schema problems`);
   postureRawChecks(input.raw, R);
 
@@ -312,7 +312,8 @@ function postureChecks(input: BundleQcInput, R: Rows): void {
     if (c.posture === 'S' && !c.rationale) inv.push(`${k}: Secure without a rationale`);
     if (c.posture !== 'S' && c.rationale) inv.push(`${k}: rationale outside Secure`);
     if (dep && c.posture === 'C') inv.push(`${k}: Compete at Deployment & Use`);
-    if (!dep && c.deployMode === 'accelerate') inv.push(`${k}: Accelerate outside Deployment & Use`);
+    if (!dep && (c.deployMode === 'deploy_high' || c.deployMode === 'deploy_medium' || c.deployMode === 'deploy_low')) inv.push(`${k}: Deploy priority outside Deployment & Use`);
+    if (dep && c.deployMode === 'watch') inv.push(`${k}: Watch at Deployment & Use (schema 3 uses the Deploy priority)`);
     if (c.posture === 'N' && c.need !== null) inv.push(`${k}: not assessed with a need value`);
     if (c.posture !== 'N' && c.posture !== 'S' && c.need === null) inv.push(`${k}: assessed without a need value`);
     if (c.posture !== 'N' && c.posture !== 'S' && !dep && c.prize === null) inv.push(`${k}: assessed producing cell without a prize`);
@@ -324,7 +325,7 @@ function postureChecks(input: BundleQcInput, R: Rows): void {
     const d = index.get(k);
     if (d && detailChoice(d) !== v) inv.push(`${k}: detail choice ${detailChoice(d)} vs core ${v}`);
   }
-  R.check('BQ-POST-INV-01', 'posture.invariants', inv, 'Compete has a mode, Deploy a deploy mode, Secure a rationale; no Compete at Deployment, Accelerate only there; not assessed has no need; yards match the choice; core and detail choices agree', (k) => `${k} posture invariant violations`, 'fail', cells.length);
+  R.check('BQ-POST-INV-01', 'posture.invariants', inv, 'Compete has a mode, Deploy a deploy mode, Secure a rationale; no Compete at Deployment, the Deploy priority only there and no Watch there; not assessed has no need; yards match the choice; core and detail choices agree', (k) => `${k} posture invariant violations`, 'fail', cells.length);
 
   // core vs detail values
   const agree: string[] = [];
