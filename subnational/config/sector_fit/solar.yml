@@ -1,0 +1,74 @@
+# Solar PV: technology x supply-chain stage -> local evidence for every US candidate geography
+# (scripts/sector_fit.py --tech solar; method in docs/sector_fit.md). Same rules as batteries.yml.
+#
+# OSI nodes (data/reference/posture_node_attributes.csv): solar:refining:polysilicon,
+# solar:components:pv-cells-wafers, solar:assembly:pv-modules / pv-racking / pv-inverter-firmware-dist.
+# CIM tracks the whole US PV chain from polysilicon to modules, trackers and inverters.
+
+technology: Solar
+osi_tech: Solar
+file_stem: solar
+adjacency_miles: 150
+naics_min_emp: 500
+naics_lq_min: 1.25
+site_percentile: 0.5
+site_max_miles_hv: 3
+plant_match_miles: 1.0
+statuses:
+  operating: [Operating]
+  pipeline: [Under Construction, Announced]
+
+layers:
+  - {id: quartz-silicon-mines, stage: extraction, source: usgs, commodity: "(?i)silica|quartz|silicon"}
+  - {id: polysilicon,  stage: refining,   technology: Solar, subcategory: "(?i)polysilicon"}
+  - {id: ingots-wafers, stage: components, technology: Solar, subcategory: "(?i)ingot|wafer"}
+  - {id: cells,        stage: components, technology: Solar, subcategory: "(?i)\\bcells?\\b"}
+  - {id: backsheets,   stage: components, technology: Solar, subcategory: "(?i)backsheet"}
+  - {id: modules,      stage: assembly,   technology: Solar, subcategory: "(?i)modules|CdTE"}
+  - {id: racking-trackers, stage: assembly, technology: Solar, subcategory: "(?i)tracker|torque|mounting|racking"}
+  - {id: inverters,    stage: assembly,   technology: Solar, subcategory: "(?i)inverter|optimizer"}
+  - {id: solar-farms,  stage: deployment, technology: Solar, subcategory: "(?i)photovoltaic", segment: Energy and Industry}
+
+stages:
+  - id: extraction
+    osi_stage: Extraction
+    name: Extraction (high-purity quartz, silica)
+    osi_node: solar:extraction:stage
+    adjacent: [refining]
+    site: false
+  - id: refining
+    osi_stage: Refining
+    name: Refining (polysilicon)
+    osi_node: solar:refining:polysilicon
+    naics: ["325", "331"]
+    signals: [{metric: decarb_ghgrp_ind_chemicals_tco2e, min: 100000, label: "chemical complex, tCO2e"}]
+    adjacent: [extraction, components]
+    site_bar_acres: 200          # four US polysilicon plants are too few for an empirical bar
+    note: "Four CIM polysilicon plants; the site bar is set in config, not measured."
+  - id: components
+    osi_stage: Components
+    name: Components (ingots, wafers, cells, backsheets)
+    osi_node: solar:components:pv-cells-wafers
+    naics: ["3344", "325"]
+    adjacent: [{stage: assembly, miles: 50}, refining]
+    note: "A plant listed as 'Cells, Modules' counts here and in Assembly."
+  - id: assembly
+    osi_stage: Assembly
+    name: Assembly (modules, trackers and racking, inverters)
+    osi_node: solar:assembly:stage
+    naics: ["3344", "335"]
+    adjacent: [components]          # solar farms are everywhere, so they do not count as pull
+    site_layer: modules
+  - id: deployment
+    osi_stage: Deployment
+    name: Deployment (utility and distributed PV)
+    osi_node: solar:deployment:stage
+    signals: [{metric: power_queue_active_solar_wind_mw, min: 1, label: "solar and wind in queue, MW"}]
+    extra_metrics: [power_gen_wind_solar_mw]
+    site: false
+  - id: recovery
+    osi_stage: Recovery
+    name: Recovery (module recycling)
+    osi_node: solar:recovery:stage
+    covered: false
+    note: "No plant source for PV recycling yet; the OSI posture does not assess this node for the US."

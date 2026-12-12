@@ -1,6 +1,6 @@
 # Technology x stage fit (sector_fit)
 
-`scripts/sector_fit.py --tech batteries` connects the Opportunity Security Indices nodes (technology x six
+`scripts/sector_fit.py --tech batteries|solar|electric_grid` connects the Opportunity Security Indices nodes (technology x six
 supply-chain stages, `data/reference/posture_node_attributes.csv` in the main repo) to the AIZ candidate
 geographies. For every candidate and stage it answers: is this stage already here, is it coming, and could the
 place host it? The national choices in OSI (which nodes the US should secure, compete in or deploy) can then be
@@ -12,7 +12,7 @@ joined to the places best placed to host each node.
 |---|---|---|
 | Plants | Clean Investment Monitor facilities | operating vs pipeline (under construction + announced); cancelled and retired dropped; sized by capex (2024 USD) |
 | Specialisation | QCEW location quotients | LQ >= 1.25 with >= 500 jobs in the stage's industries |
-| Adjacency | CIM plants of neighbouring stages | within 150 miles of the candidate's centroid |
+| Adjacency | plants of neighbouring stages | stage-specific distance: 10 mi for supplier-park stages (battery components to cells), 50 mi for customer pull (cells to EV plants, solar cells to modules), 150 mi otherwise |
 | Site | OSM industrial clusters (industrial_zone) | a cluster at least as large as the median cluster that the stage's existing plants sit in |
 
 The plant rules follow Bruegel's European Clean Tech Tracker and its Transatlantic Clean Investment Monitor
@@ -23,6 +23,46 @@ series:
 
 The tracker publishes country-level figures only, with no regional analysis and no stated data licence.
 It is used here as method guidance, not as data.
+
+## US choice per node (posture join)
+
+Each stage carries the US choice for its OSI node, read from the posture bundle in this repository
+(`dashboard/public/data/posture/posture-detail-USA.*.json`; set `OSI_ROOT` to read another checkout). The
+choices use the AIB Explorer's terms: Secure, Preserve, Catch Up, Partner, Accelerate, Watch.
+
+`<tech>_node_homes.csv` puts the two together. For each stage it gives:
+- the choice;
+- how many candidates are Established, Emerging and Ready;
+- the top names in each group;
+- a `home_gap` flag, for example "domestic choice, no hosts found" or "Partner choice, but a sizeable
+  domestic base exists".
+
+Secure, Preserve and Catch Up need domestic hosts. Partner relies on trusted partners. Watch is a low
+domestic priority.
+
+| technology | Extraction | Refining | Components | Assembly | Deployment | Recovery |
+|---|---|---|---|---|---|---|
+| Batteries | Partner | Secure | Preserve | Preserve | Accelerate | Catch Up |
+| Solar | Watch | Watch | Watch | Preserve | Watch | Not assessed |
+| Electric Grid | Watch | Watch | Preserve | Preserve | Watch | Not assessed |
+
+(US posture bundle of 2026-12-11, commit c0b44e28.)
+
+## Plant sources
+
+| source | stages | status |
+|---|---|---|
+| Clean Investment Monitor | battery and solar stages | operating / under construction / announced; capex |
+| EPA GHGRP reporters (by NAICS) | grid refining (copper and non-ferrous smelting 331410, primary aluminium 331313) and components (rolling and drawing) | operating only |
+| USGS mines, mineral plants and deposits | extraction for all three technologies | `data/interim/usgs_minerals.csv` (pending download) |
+| plant capacity (GWh, GW, t) | any stage | `data/interim/plant_capacity.csv`, keyed by point_id and layer (pending download) |
+
+`plant_source: none` marks a stage judged without plant data: workforce, signals and site only. Its labels
+never reach Established or Emerging. Grid assembly (transformers, switchgear, cables) and grid deployment work
+this way.
+
+Stages with neither plants nor `plant_source: none` are "Not covered": extraction until the USGS file
+exists, and solar and grid recovery.
 
 ## Stage map (batteries)
 
@@ -45,8 +85,8 @@ low-confidence rows before quoting a layer.
 |---|---|
 | Established | an operating plant in the stage |
 | Emerging | under-construction or announced plants only |
-| Ready | no plant, but a fitting site + a local signal (specialised industry; for storage, queued projects) + neighbouring-stage plants |
-| Partial | fitting site + one of the two |
+| Ready | no plant, but a fitting site + a local signal (specialised industry, chemical complex, queued projects, high-voltage network) + neighbouring-stage plants (stages without an adjacency rule: site + signal) |
+| Partial | fitting site + one of the two (stages with an adjacency rule only) |
 | Site only | fitting site only |
 | Weak | none of these |
 | Not covered | no plant data for the stage (batteries: extraction) |
@@ -81,11 +121,26 @@ Assembly:
 - **Ready** (no plant yet): Southern and Midwest auto-parts regions near existing plants, such as San
   Antonio, Huntsville, Knoxville, Fort Wayne and Elkhart.
 
+## Adjacency rules from the co-location check (December 2026)
+
+US battery plants (CIM) were compared with a random baseline weighted by manufacturing employment:
+- **Components sit next to cell plants.** Electrolyte, separator and foil plants sit within 10 mi of a cell
+  plant 12-13 times as often as random, but they show little pull at 50-150 mi.
+- **Cells and packs share campuses.** 46 of the 90 multi-layer campuses are cell + module/pack. Cells follow
+  vehicle assembly and auto specialisation (NAICS 3361 at 2.6x the baseline).
+- **Lithium chemicals sit away from cells:** 0.3x at 50 mi. They follow resources and chemical complexes.
+
+The stage configs encode these patterns:
+- a 10 mi radius between components and assembly;
+- EV plants within 50 mi as customers of assembly;
+- a chemical-complex signal for refining and components.
+
 ## Gaps
 
-- **Extraction:** no mine data; USGS MRDS/USMIN would fill it.
+- **Extraction:** the USGS layer is wired in (`source: usgs`), but `data/interim/usgs_minerals.csv` still has to be downloaded and built.
 - **Recovery:** relies on the company list; EPA's lithium-ion recycler list would add plants.
-- **No capacity (GWh) data:** a GWh figure per plant, from company filings or a commercial tracker, would
-  allow capacity-vs-demand views like Bruegel's.
+- **Capacity (GWh, GW):** the hook is wired in (`data/interim/plant_capacity.csv`), but no capacity source has
+  been matched yet. Candidate source: the NLR (formerly NREL) / NAATBatt Li-ion supply-chain database for
+  batteries.
 - **Europe:** the EU prototype has no plant-level clean-tech layer yet; Bruegel's plant data is not openly
   licensed.
