@@ -1,0 +1,633 @@
+# NEIS Industrial Policy Evidence Base v0.1.0: parameter registry for the Portfolio Allocation Model (PAM).
+# AI-provisional; not researcher-verified. See docs/evidence_base/PAM_EXPORT_SPECIFICATION.md.
+# Rules applied:
+# - observed_estimate only where a corpus effect estimate measures the mechanism directly; the original estimate and
+#   units are preserved (model_units = original units; no unit conversion).
+# - Where a standard error is reported, lower/upper are a normal-approximation 95% interval (estimate +/- 1.96 x SE);
+#   other ranges are labelled in `conversion` (reported CI, cross-model range, cross-sector range, distribution percentiles).
+# - data_gap parameters carry no value; transferability_limitations says what evidence is missing.
+# - Every parameter is human_approval_status not_reviewed, so none exports as model_ready.
+parameter_registry:
+
+  # ---------------------------------------------------------------- mechanisms named in PAM spec section 4
+  - parameter_id: P-capital_investment_elasticity
+    mechanism: Investment response to the tax price of capital (bonus depreciation)
+    central_estimate: 3.69
+    lower_bound: 2.65
+    upper_bound: 4.73
+    original_units: semi-elasticity of log eligible investment with respect to z (present value of a dollar of depreciation deductions)
+    model_units: semi-elasticity of log eligible investment with respect to z (present value of a dollar of depreciation deductions)
+    conversion: "None to the point estimate. Bounds = 3.69 +/- 1.96 x 0.53 (reported SE), normal approximation."
+    source_estimate_ids: [zwick2017tax-e1]
+    estimation_methodology: "Single estimate (Zwick & Mahon 2017, baseline DiD across industries with different exposure to bonus depreciation, 2001-2004 and 2008-2010). Heterogeneity in zwick2017tax-e2 (small firms 6.29) and zwick2017tax-e3 (non-taxable firms -0.15, draft, not significant) is not pooled."
+    context: "US firms, all industries, 1993-2010 tax returns; broad equipment incentive, not sector-targeted."
+    transferability_limitations: "Average over taxable firms; responses are about twice as large for small firms and indistinguishable from zero for firms without taxable income (zwick2017tax-e3 is draft). Temporary incentive, so responses include retiming. Not estimated for capital-intensive clean-tech manufacturing or for refundable/transferable credits."
+    applicable_technologies: [economy_wide, manufacturing_general]
+    applicable_geographies: [USA]
+    permitted_applications: "Scenario ranges for investment response to depreciation or ITC-type changes in the tax price of capital, flagged as unapproved."
+    usage_restrictions: "Do not apply to non-taxable firms or to grants or loans; do not treat as additional investment net of retiming; do not use as model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-production_subsidy_response
+    mechanism: Output response to output-conditional support relative to upfront capital support (wind)
+    central_estimate: -2.958
+    lower_bound: -5.18
+    upper_bound: -0.74
+    original_units: percentage points of monthly capacity factor (upfront 1603 grant recipients minus PTC claimants)
+    model_units: percentage points of monthly capacity factor (upfront 1603 grant recipients minus PTC claimants)
+    conversion: "None to the point estimate. Bounds = -2.958 +/- 1.96 x 1.132 (reported SE), normal approximation."
+    source_estimate_ids: [aldy2023investment-e1, aldy2023investment-e2]
+    estimation_methodology: "Central = preferred fuzzy regression-discontinuity estimate (aldy2023investment-e1). The matched pre/post estimate (aldy2023investment-e2, -3.488, SE 1.178) agrees and is not pooled."
+    context: "US onshore wind farms entering 2005-2012; Section 1603 cash grant versus per-MWh production tax credit; monthly generation 2010-2014."
+    transferability_limitations: "Measures the intensive-margin output difference for capital-intensive generators with discretionary operating effort. The study suggests a smaller effect for manufacturing plants. Not a supply elasticity of output to a per-unit subsidy, and says nothing about the entry margin."
+    applicable_technologies: [wind]
+    applicable_geographies: [USA]
+    permitted_applications: "Sensitivity analysis on the output penalty of upfront versus output-based support for generation assets, flagged as unapproved."
+    usage_restrictions: "Do not apply to manufacturing production credits (45X type) or to non-generation assets; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-investment_additionality
+    mechanism: Share of subsidised investment that would not have occurred without the subsidy
+    central_estimate: 51
+    lower_bound: 38
+    upper_bound: 79
+    original_units: "percent of solar capacity additions that are inframarginal (would have occurred without the subsidy)"
+    model_units: "percent of solar capacity additions that are inframarginal (would have occurred without the subsidy)"
+    conversion: "None. Bounds are the reported 95% CI. The additional share is the complement (100 minus the estimate) but is not converted here."
+    source_estimate_ids: [bistline2025inframarginal-e2]
+    estimation_methodology: "Single associational estimate (Bistline et al. 2025): inframarginal share implied by the wholesale-price elasticity of county solar additions, Poisson QMLE with county FE, state trends, control function and queue controls. Source-checked by an AI pass."
+    context: "US solar capacity additions in non-RPS states, 2010-2019, pre-IRA price levels; subsidy equivalent to a $27.5/MWh PTC."
+    transferability_limitations: "Fragile: the price response is significant only once interconnection-queue controls are added (bistline2025inframarginal-f2). Wind is lower at 31 percent (22-45; bistline2025inframarginal-e1); a multi-model IRA projection gives 49 percent of power-sector investment through 2035 (cross-model 28-72; bistline2025inframarginal-e3, calibrated simulation, not observed). Other technologies differ: about 70 percent of 2014 EV credit buyers (xing2021what-f2, draft, no estimate record) and three-quarters or more of IRA EV credit recipients (allcott2024effects-f2, draft) would have bought anyway; about two-thirds of the IRA Energy Community capacity response came from pre-planned projects (balkir2026green-f3, draft). Earlier firm-type heterogeneity (zwick2017tax-e1/e2/e3; criscuolo2019causal-e2) still applies to capital subsidies. Deployment of a mature technology only; not manufacturing investment."
+    applicable_technologies: [solar]
+    applicable_geographies: [USA]
+    permitted_applications: "Sensitivity analysis of inframarginality for mature-technology deployment subsidies, flagged as unapproved and associational."
+    usage_restrictions: "Do not apply to manufacturing investment or early-stage technologies; do not treat as causal; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-demand_elasticity
+    mechanism: EV sales response to point-of-sale purchase subsidies
+    central_estimate: 0.15
+    lower_bound: 0.103
+    upper_bound: 0.197
+    original_units: log points of zip-quarter EV sales per $1,000 of average per-unit subsidy
+    model_units: log points of zip-quarter EV sales per $1,000 of average per-unit subsidy
+    conversion: "None to the point estimate. Bounds = 0.15 +/- 1.96 x 0.024 (reported SE), normal approximation. The authors' implied price elasticity (about -3.9 IV) is in muehlegger2022subsidizing-f2 but has no estimate record and is not used."
+    source_estimate_ids: [muehlegger2022subsidizing-e2]
+    estimation_methodology: "Single estimate (Muehlegger & Rapson 2022, matched DiD/IV, California EFMP programme)."
+    context: "Lower- and middle-income buyers in two California air districts from 2015, with stacked federal and state subsidies."
+    transferability_limitations: "Means-tested buyers in a small early market; the authors note few extra EVs per programme in absolute terms and a $9-14bn cost to reach state targets (muehlegger2022subsidizing-f3, draft). Not an elasticity for all buyers or for later, larger markets."
+    applicable_technologies: [electric_vehicles]
+    applicable_geographies: [USA]
+    permitted_applications: "Scenario ranges for demand response to purchase subsidies for income-targeted buyers, flagged as unapproved."
+    usage_restrictions: "Do not apply to the whole vehicle market or to manufacturing incentives; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-learning_rate
+    mechanism: Unit-cost decline with cumulative production experience (battery supplier level)
+    central_estimate: -0.113
+    lower_bound: -0.215
+    upper_bound: -0.011
+    original_units: learning elasticity of battery cost with respect to log cumulative supplier production (author-implied learning rate 1-2^-0.113 = 7.5 percent per doubling)
+    model_units: learning elasticity of battery cost with respect to log cumulative supplier production
+    conversion: "None to the point estimate. Bounds = -0.113 +/- 1.96 x 0.052 (reported SE), normal approximation. The 7.5 percent per-doubling rate is the authors' transformation and is reported for information only."
+    source_estimate_ids: [barwick2025drive-e1]
+    estimation_methodology: "Single structural estimate (Barwick et al. 2025, batteries). The source estimate is draft_extraction, not source-checked."
+    context: "Global EV battery suppliers, 2013-2020, steep-learning phase of lithium-ion."
+    transferability_limitations: "Draft estimate. Firm-level own learning, far below aggregate industry curves of 20-28 percent; aggregate PV learning rates of 20-33 percent (helveston2022quantifying-f4, draft) bundle scale, R&D and policy; learning-by-doing explains only about 7 percent of PV cost decline (kavlak2018evaluating-e3); no learning in Chinese shipbuilding (barwick2025industrial-f6). Later phases likely lower. Comparators added 2026-12-10, not substitutes: chip-fab learning about 3.4 percent per doubling (goldberg2024industrial-e1, see P-learning_rate_semiconductor); Chinese wind bid prices fell about 4.3 percent per doubling of installed capacity (qiu2012price-e1, associational, draft)."
+    applicable_technologies: [batteries]
+    applicable_geographies: [WLD]
+    permitted_applications: "Sensitivity analysis of firm-level learning in battery manufacturing, flagged as unapproved and draft."
+    usage_restrictions: "Do not substitute for aggregate industry learning curves or apply to other technologies; not model-ready until source-checked and approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-cost_trajectory
+    mechanism: Forward unit-cost trajectory of a clean-technology product or plant type
+    central_estimate: null
+    lower_bound: null
+    upper_bound: null
+    original_units: null
+    model_units: percent change in real unit cost per year (technology-specific)
+    conversion: null
+    source_estimate_ids: []
+    estimation_methodology: null
+    context: null
+    transferability_limitations: "Data gap. The corpus holds only historical decompositions and one-country histories: PV module cost decline by driver 1980-2012 (kavlak2018evaluating-e1/e2/e3, descriptive), French PWR construction cost escalation of about 5 percent a year 1974-1984 (grubler2010costs-e2, descriptive, contested by lovering2016historical-f1, abstract only). None is a forward trajectory, and they disagree on direction for nuclear. A technology-specific engineering or market source is needed. Waves 2-3 (2026-12-10) add more historical series, not forward trajectories: US nuclear overnight cost rose with cumulative capacity (eashgates2020sources-e1, descriptive); French fleet experience went with higher cost per MW, same-type experience with small declines (escobarrangel2015revisiting-e3, e4, associational); chip-fab and Chinese wind learning rates of about 3-4 percent per doubling (goldberg2024industrial-e1; qiu2012price-e1, draft). Still a data gap."
+    applicable_technologies: []
+    applicable_geographies: []
+    permitted_applications: "None from this corpus."
+    usage_restrictions: "Do not extrapolate historical PV or French nuclear costs as a trajectory."
+    calibration_status: data_gap
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-tariff_pass_through_import_price
+    mechanism: Response of before-duty import prices to tariffs (border incidence)
+    central_estimate: 0
+    lower_bound: -0.157
+    upper_bound: 0.157
+    original_units: elasticity of log before-duty import unit value with respect to log(1 + tariff)
+    model_units: elasticity of log before-duty import unit value with respect to log(1 + tariff)
+    conversion: "None to the point estimate (0 = complete pass-through to duty-inclusive prices). Bounds = 0 +/- 1.96 x 0.08 (reported SE), normal approximation."
+    source_estimate_ids: [fajgelbaum2020return-e1]
+    estimation_methodology: "Single estimate (Fajgelbaum et al. 2020, variety-level IV, 2018 US tariffs)."
+    context: "US imports across many products and origins, 2017-2019, broad tariffs with retaliation."
+    transferability_limitations: "Short run, broad tariffs; pass-through could differ for narrow tariffs on concentrated suppliers or with longer horizons. Says nothing about pass-through from importers to final buyers (see P-tariff_pass_through_final_price)."
+    applicable_technologies: [economy_wide]
+    applicable_geographies: [USA]
+    permitted_applications: "Default assumption range for border incidence of US tariffs in scenarios, flagged as unapproved."
+    usage_restrictions: "Not model-ready until approved; do not apply to non-US importers."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-tariff_pass_through_final_price
+    mechanism: Pass-through of tariffs to final installed-system prices (downstream incidence, solar)
+    central_estimate: 1.35
+    lower_bound: 1.16
+    upper_bound: 1.35
+    original_units: dollars of final PV system price per dollar of tariff on Chinese manufacturers
+    model_units: dollars of final PV system price per dollar of tariff on Chinese manufacturers
+    conversion: "None. Bounds are the range across the study's three supply models (Model 1 with inertia 1.35; Model 2 1.17; Model 3 1.16), not a confidence interval; central = Model 1 as recorded in the estimate."
+    source_estimate_ids: [wang2026incidence-e4]
+    estimation_methodology: "Single structural model with three supply specifications (Wang & Houde 2026)."
+    context: "US residential solar, 2012-2018, AD/CVD duties on Chinese panels."
+    transferability_limitations: "Structural counterfactual, not a reduced-form estimate; residential segment only; no sampling uncertainty reported. Utility-scale or manufacturing-input pass-through may differ."
+    applicable_technologies: [solar]
+    applicable_geographies: [USA]
+    permitted_applications: "Scenario range for downstream price incidence of solar trade remedies, flagged as unapproved."
+    usage_restrictions: "Do not apply outside residential solar; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-input_substitution
+    mechanism: Short-run substitutability of disrupted imported inputs
+    central_estimate: 0.201
+    lower_bound: 0.02
+    upper_bound: 0.43
+    original_units: elasticity of substitution between Japanese imported materials and other materials
+    model_units: elasticity of substitution between Japanese imported materials and other materials
+    conversion: "None. Bounds are the reported 95% confidence interval."
+    source_estimate_ids: [boehm2019input-e1]
+    estimation_methodology: "Single structural estimate (Boehm et al. 2019, Tohoku earthquake natural experiment). Source estimate is draft_extraction; the record notes journal numbers may differ from the working paper used. boehm2019input-e2 (materials vs capital/labour, 0.032, draft) is not pooled."
+    context: "105 US affiliates of Japanese multinationals, months after March 2011; intra-firm source-country inputs."
+    transferability_limitations: "Draft estimate. Very short run (months) and intra-firm sourcing; other importers show about 0.4-0.6 (boehm2019input-f2, draft). Longer-run adjustment can be much larger (gholz2021market-f1, abstract only)."
+    applicable_technologies: [manufacturing_general, automotive, electronics]
+    applicable_geographies: [USA]
+    permitted_applications: "Short-run disruption scenarios (under one year), flagged as unapproved and draft."
+    usage_restrictions: "Do not use for multi-year adjustment; not model-ready until source-checked and approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-disruption_effects
+    mechanism: Downstream output or welfare loss per unit of supply disruption
+    central_estimate: -0.036
+    lower_bound: -0.0497
+    upper_bound: -0.0223
+    original_units: "log points of annual firm sales (about -3.6 percentage points of sales growth) for firms with a direct supplier in the disaster area"
+    model_units: "log points of annual firm sales (about -3.6 percentage points of sales growth) for firms with a direct supplier in the disaster area"
+    conversion: "None to the point estimate. Bounds = -0.036 +/- 1.96 x 0.007 (reported SE), normal approximation."
+    source_estimate_ids: [carvalho2021supply-e1]
+    estimation_methodology: "Single causal estimate (Carvalho et al. 2021, working-paper version): panel regression with firm and prefecture-industry-year FE, comparing firms one network step downstream of disaster-area firms with distant firms. Source-checked by an AI pass."
+    context: "Japanese domestic supply network, one year after the March 2011 Tohoku earthquake; firms outside the disaster area."
+    transferability_limitations: "Measures loss per exposed firm, not per percent of input supply lost. A natural-disaster shock, not a coercive cut-off. Comparable US estimate: firms with a disaster-hit supplier saw sales growth fall 2.3 points over four quarters (barrot2016input-e1, causal, source-checked), concentrated in specific, hard-to-switch inputs (barrot2016input-f2). Network propagation more than doubled the macro cost (0.47 vs 0.21 points of GDP growth; carvalho2021supply-f4, modelled). Boehm et al. (boehm2019input-f1) find roughly one-for-one output loss for affiliates but have no ratio estimate. No estimate for critical minerals or components cut off by coercion."
+    applicable_technologies: [economy_wide]
+    applicable_geographies: [JPN]
+    permitted_applications: "Sensitivity analysis of first-round downstream losses from a sudden supplier disruption, flagged as unapproved."
+    usage_restrictions: "Do not use as an elasticity per percent of input lost or for sustained or coercive cut-offs; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-knowledge_spillovers
+    mechanism: Social return to R&D relative to private return (technology spillovers)
+    central_estimate: 55
+    lower_bound: null
+    upper_bound: null
+    original_units: percent gross marginal social return per dollar of R&D
+    model_units: percent gross marginal social return per dollar of R&D
+    conversion: "None. No interval reported in the estimate record. Private-return comparator: 20.7 percent (bloom2013identifying-e2)."
+    source_estimate_ids: [bloom2013identifying-e1, bloom2013identifying-e2]
+    estimation_methodology: "Single structural calculation from estimated spillover equations (Bloom et al. 2013), baseline specification. The authors report the wedge is smallest in the instrumented version (bloom2013identifying-f2)."
+    context: "Large US listed firms with R&D, 1981-2001."
+    transferability_limitations: "Estimates the public rationale for R&D support, not the effectiveness of any instrument. Lower returns for small firms (bloom2013identifying-e3, 47.3 percent, draft). Large incumbents in 1980s-1990s technology fields; may not hold for clean-tech manufacturing."
+    applicable_technologies: [manufacturing_general, electronics]
+    applicable_geographies: [USA]
+    permitted_applications: "Bounding the social value of R&D-type spending in scenarios, flagged as unapproved."
+    usage_restrictions: "Do not apply to production or deployment subsidies; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-agglomeration
+    mechanism: Productivity spillover to incumbent plants from a large new plant in the county
+    central_estimate: 0.1203
+    lower_bound: 0.019
+    upper_bound: 0.222
+    original_units: log points of incumbent plant TFP, 5 years after opening (trend-break model)
+    model_units: log points of incumbent plant TFP, 5 years after opening (trend-break model)
+    conversion: "None to the point estimate. Bounds = 0.1203 +/- 1.96 x 0.0517 (reported SE), normal approximation."
+    source_estimate_ids: [greenstone2010identifying-e1]
+    estimation_methodology: "Single estimate (Greenstone et al. 2010, winner vs runner-up counties for Million Dollar Plants)."
+    context: "US manufacturing, large plant openings 1982-1993."
+    transferability_limitations: "The authors call it an upper bound for typical openings; the mean-shift model gives about 5 percent; case-specific effects are negative in about 40 percent of openings (greenstone2010identifying-f4). Measures the benefit of a plant, not the effectiveness of the incentive; subsidy-selected samples show no spillovers (slattery2020evaluating-f2). Kline & Moretti find no national agglomeration gain (kline2014local-f4)."
+    applicable_technologies: [manufacturing_general]
+    applicable_geographies: [USA]
+    permitted_applications: "Upper-end sensitivity case for local spillovers from large plants, flagged as unapproved."
+    usage_restrictions: "Do not treat as a national gain or as a return to incentive spending; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-infrastructure_effects
+    mechanism: Regional manufacturing employment growth from an integrated public infrastructure programme
+    central_estimate: 0.059
+    lower_bound: null
+    upper_bound: null
+    original_units: log change in manufacturing employment per decade, TVA counties relative to comparison counties
+    model_units: log change in manufacturing employment per decade, TVA counties relative to comparison counties
+    conversion: "None. Standard error not recorded (table misalignment noted in the estimate record), so no interval."
+    source_estimate_ids: [kline2014local-e1]
+    estimation_methodology: "Single estimate (Kline & Moretti 2014), 1940-2000, with controls."
+    context: "Tennessee Valley Authority counties; electricity, transport and other infrastructure bundled with federal transfers."
+    transferability_limitations: "Local effect of a bundle; national productivity gain was about 0.3 percent and came from direct infrastructure effects, with agglomeration netting to zero nationally (kline2014local-f4, kline2014local-f5). Agricultural gains reversed after transfers ended. 1930s-1950s infrastructure gap far larger than today's."
+    applicable_technologies: [manufacturing_general]
+    applicable_geographies: [USA]
+    permitted_applications: "Illustrating local activity effects of large regional infrastructure in scenarios, flagged as unapproved."
+    usage_restrictions: "Do not apply as a national effect or to single shared-infrastructure hubs; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-public_finance_additionality
+    mechanism: Private investment enabled per dollar of public loan, guarantee or equity (public-finance additionality)
+    central_estimate: null
+    lower_bound: null
+    upper_bound: null
+    original_units: null
+    model_units: additional private investment per dollar of public finance
+    conversion: null
+    source_estimate_ids: []
+    estimation_methodology: null
+    context: null
+    transferability_limitations: "Data gap. DOE LPO evidence is descriptive with no counterfactual (gao2015doe-e1, e2; gao2015doe-f1); BNDES loans show no consistent capex effect (lazzarini2015state-f2, associational, no estimate record). The only causal crowding-in estimate is for small R&D grants and VC (see P-early_stage_grant_vc_crowd_in), not loans or guarantees. Waves 2-3 (2026-12-10) add related evidence that still does not measure private investment per public dollar: SBA loan guarantees raised employment about 3-4 jobs per USD 1m of loans (brown2017finance-e1, e2, causal; jobs, not investment); an Italian public guarantee raised two-year credit growth by about 0.56 at the eligibility margin (deblasio2018public-e1, causal) but had no detectable effect on investment or sales (deblasio2018public-f4, draft); ExIm support raised exports about 0.55 USD per USD (kurban2022does-f1, causal; exports, not investment); fair-value accounting roughly doubles the subsidy cost of federal credit relative to FCRA scoring (lucas2016credit-f1, f2, modelled). Still a data gap."
+    applicable_technologies: []
+    applicable_geographies: []
+    permitted_applications: "None from this corpus."
+    usage_restrictions: "Do not proxy with grant crowding-in or with loan portfolio completion rates."
+    calibration_status: data_gap
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-project_completion_probability
+    mechanism: Probability that a supported project reaches construction or operation
+    central_estimate: 36
+    lower_bound: null
+    upper_bound: null
+    original_units: "percent of energy demonstration projects cancelled (complement of completion)"
+    model_units: "percent of energy demonstration projects cancelled (complement of completion)"
+    conversion: "None. No interval reported. Completion share is the complement (100 minus the estimate) but is not converted here."
+    source_estimate_ids: [nemet2018valley-e1]
+    estimation_methodology: "Descriptive statistic (Nemet et al. 2018): coded start, completion and cancellation dates for 511 demonstration projects in nine technology areas. Source-checked by an AI pass."
+    context: "Energy demonstration projects worldwide, 1940-2015; nuclear lifetimes under 30 years coded as cancellations."
+    transferability_limitations: "Descriptive base rate with no counterfactual; demonstration stage only, not commercial manufacturing; public-support status varies across projects. Nuclear cancelled most often (nemet2018valley-f1). Other base rates: 13 percent of US interconnection-queue capacity requested 2000-2020 was operating by end-2025 (rand2026queued-e1, descriptive; queue projects, not supported projects); DOE named 35 OCED projects, about 35 percent of committed funding, for termination in 2025 (gao2026department-f1, policy reversal, not project failure); earlier LPO counts (gao2015doe-f1, gao2015doe-f2) and Indian auction build rates (probst2020shortterm-f3, draft) remain small-sample."
+    applicable_technologies: [clean_energy_general]
+    applicable_geographies: [WLD]
+    permitted_applications: "Base-rate sensitivity for demonstration-stage projects, flagged as unapproved and descriptive."
+    usage_restrictions: "Do not apply to commercial-scale manufacturing or treat as a causal effect of support; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-interaction_effects
+    mechanism: Super- or sub-additivity of combined instruments
+    central_estimate: null
+    lower_bound: null
+    upper_bound: null
+    original_units: null
+    model_units: ratio of combined effect to sum of separate effects
+    conversion: null
+    source_estimate_ids: []
+    estimation_methodology: null
+    context: null
+    transferability_limitations: "Data gap, and the corpus disagrees on sign. Consumer subsidies plus battery learning: joint effect about 60 percent larger than the sum (barwick2025drive-f3, structural, no estimate record). Entry, production and investment subsidies combined: lower return than any alone (barwick2025industrial-f4). Carbon tax plus research subsidy complementarity is theory only (acemoglu2012environment-e1). No transferable interaction coefficient exists. Waves 2-3 (2026-12-10) add sign evidence but no coefficient: the 45W lease credit undid the 30D content rules (allcott2024effects-f1, causal); federal credits show no deployment response where a binding RPS applies (bistline2025inframarginal-f3, associational); a FiT under a binding ETS cap adds no EU-wide abatement (frondel2010economic-f3, theory, draft). Still a data gap; negative interactions are better evidenced than positive ones."
+    applicable_technologies: []
+    applicable_geographies: []
+    permitted_applications: "None; the PAM should treat instrument effects as additive only as an explicit, labelled assumption."
+    usage_restrictions: "Do not assume positive complementarity by default."
+    calibration_status: data_gap
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-administrative_costs
+    mechanism: Administrative cost of delivering an instrument per dollar of support
+    central_estimate: null
+    lower_bound: null
+    upper_bound: null
+    original_units: null
+    model_units: administrative cost per dollar of support
+    conversion: null
+    source_estimate_ids: []
+    estimation_methodology: null
+    context: null
+    transferability_limitations: "Data gap. DOE LPO administrative costs of about $312m since 2008, over 70 percent for contractors, fees covering about 78 percent of LGP costs (gao2015doe-f5, draft, no estimate record); RSA cost per job includes administrative costs but does not separate them (criscuolo2019causal-f5, draft). No per-dollar ratio by instrument. Waves 2-3 (2026-12-10) add audit evidence on capacity, not cost ratios: OCED staff fell from 285 to 42 (gao2026department-e2); one IPCEI participant put its participation cost at 700,000-800,000 euros (schmitz2025costs-f3, qualitative, draft). Still no per-dollar ratio."
+    applicable_technologies: []
+    applicable_geographies: []
+    permitted_applications: "None from this corpus."
+    usage_restrictions: "Do not derive a ratio from the LPO total without a matching denominator."
+    calibration_status: data_gap
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-cross_border_spillovers
+    mechanism: Share of the benefits of a national subsidy captured by foreign producers or consumers
+    central_estimate: null
+    lower_bound: null
+    upper_bound: null
+    original_units: null
+    model_units: share of global net gains accruing outside the subsidising country (0-1)
+    conversion: null
+    source_estimate_ids: []
+    estimation_methodology: null
+    context: null
+    transferability_limitations: "Data gap: shares are reported in findings but not as estimate records. US EV subsidies: 49 percent of gains to US and Canada, 28 percent to Japanese and Korean battery suppliers (barwick2025drive-f4); about 70 percent of China's subsidised ship output taken from Japan and Korea (barwick2025industrial-f2); most induced solar adoption outside Germany (gerarden2023demanding-f3, draft); a quarter of G7 R&D benefits to partners (coe1995international-f3, abstract only). Each is model- and sector-specific; an estimate record should be extracted before use. Waves 2-3 (2026-12-10): allowing cross-border spillovers nearly doubles chip-fab learning rates from about 3.4 to about 8 percent (goldberg2024industrial-e1, e2), and foreign-headquartered firms made over 45 percent of 2022-23 US clean manufacturing announcements (cea2024investing-e1, descriptive, draft). Neither is a benefit share. Still a data gap."
+    applicable_technologies: []
+    applicable_geographies: []
+    permitted_applications: "None until estimate records exist and are reviewed."
+    usage_restrictions: "Do not generalise one sector's leakage share to others."
+    calibration_status: data_gap
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  # ---------------------------------------------------------------- further mechanisms the corpus supports
+  - parameter_id: P-consumer_subsidy_pass_through
+    mechanism: Pass-through of point-of-sale purchase subsidies to buyers' transaction prices
+    central_estimate: -0.99
+    lower_bound: -1.48
+    upper_bound: -0.50
+    original_units: change in residual EV transaction price per dollar of subsidy (-1 = full pass-through to buyers)
+    model_units: change in residual EV transaction price per dollar of subsidy (-1 = full pass-through to buyers)
+    conversion: "None to the point estimate. Bounds = -0.99 +/- 1.96 x 0.25 (reported SE), normal approximation."
+    source_estimate_ids: [muehlegger2022subsidizing-e1]
+    estimation_methodology: "Single estimate (Muehlegger & Rapson 2022, matched DiD with make-model-year fixed effects)."
+    context: "California EFMP point-of-sale EV incentives for eligible lower-income buyers, from 2015."
+    transferability_limitations: "Point-of-sale, means-tested incentives in competitive retail; tax-credit delivery or supply-constrained markets may differ."
+    applicable_technologies: [electric_vehicles]
+    applicable_geographies: [USA]
+    permitted_applications: "Incidence assumption for point-of-sale purchase incentives, flagged as unapproved."
+    usage_restrictions: "Not model-ready until approved; do not apply to producer-side credits."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-input_tariff_downstream_employment
+    mechanism: Downstream manufacturing employment response to tariffs on imported inputs
+    central_estimate: -0.463
+    lower_bound: -0.702
+    upper_bound: -0.224
+    original_units: coefficient of cumulative log manufacturing employment on the share of industry costs subject to new tariffs
+    model_units: coefficient of cumulative log manufacturing employment on the share of industry costs subject to new tariffs
+    conversion: "None to the point estimate. Bounds = -0.463 +/- 1.96 x 0.122 (reported SE), normal approximation."
+    source_estimate_ids: [flaaen2026disentangling-e2]
+    estimation_methodology: "Single estimate (Flaaen & Pierce 2026, DiD with three channels jointly). Companion channels flaaen2026disentangling-e1 (protection, +0.08) and e3 (retaliation, -0.506) are separate mechanisms, not pooled."
+    context: "US manufacturing industries, 2018-2019 tariffs (steel, aluminium, Section 301), through August 2019."
+    transferability_limitations: "Short run; broad tariffs with retaliation; industry-level exposure shares. Narrow or input-exempt tariffs may differ."
+    applicable_technologies: [manufacturing_general, steel, aluminium]
+    applicable_geographies: [USA]
+    permitted_applications: "Scenario ranges for downstream employment costs of input tariffs, flagged as unapproved."
+    usage_restrictions: "Not model-ready until approved; not a long-run effect."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-input_tariff_productivity
+    mechanism: Plant productivity response to input tariffs
+    central_estimate: -0.441
+    lower_bound: -0.563
+    upper_bound: -0.319
+    original_units: change in log plant TFP per unit change in industry input tariff (fraction)
+    model_units: change in log plant TFP per unit change in industry input tariff (fraction)
+    conversion: "None to the point estimate. Bounds = -0.441 +/- 1.96 x 0.062 (reported SE), normal approximation."
+    source_estimate_ids: [amiti2007trade-e1, amiti2007trade-e2]
+    estimation_methodology: "Central = industry input-tariff coefficient (amiti2007trade-e1, OLS with output tariffs). Importer interaction (amiti2007trade-e2, -0.914) shows effects concentrated in importing plants; not pooled."
+    context: "Indonesian manufacturing plants, 1991-2001 tariff liberalisation."
+    transferability_limitations: "Developing economy cutting high tariffs; the US case is raising low tariffs. Direction is consistent with flaaen2026disentangling-e2, but magnitudes should not be transferred."
+    applicable_technologies: [manufacturing_general]
+    applicable_geographies: [IDN]
+    permitted_applications: "Qualitative sign check on input-tariff scenarios only."
+    usage_restrictions: "Do not apply the magnitude to US tariff increases without a recorded extrapolation assumption; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-local_content_cost_premium
+    mechanism: Procurement cost premium from a local-content requirement in deployment auctions
+    central_estimate: 0.059
+    lower_bound: 0.030
+    upper_bound: 0.088
+    original_units: log points of real bid price per kWh, LCR auctions relative to open auctions (all bids)
+    model_units: log points of real bid price per kWh, LCR auctions relative to open auctions (all bids)
+    conversion: "None to the point estimate. Bounds = 0.059 +/- 1.96 x 0.015 (reported SE), normal approximation."
+    source_estimate_ids: [probst2020shortterm-e1, probst2020shortterm-e2]
+    estimation_methodology: "Central = all-bids estimate with full controls (probst2020shortterm-e1); awarded-bids estimate 0.061 (probst2020shortterm-e2) agrees; not pooled."
+    context: "Indian national solar auctions 2014-2017; late-entrant module manufacturing facing low-cost imports."
+    transferability_limitations: "One country, three years, partial LCR on cells and modules; the premium reflects a 14 percent module cost gap. A large market with steep learning (China batteries) showed domestic gains (barwick2025drive-f5), so the premium is context-specific."
+    applicable_technologies: [solar]
+    applicable_geographies: [IND]
+    permitted_applications: "Sensitivity case for cost of domestic-content conditions in deployment procurement, flagged as unapproved."
+    usage_restrictions: "Do not apply to US domestic-content bonuses without a recorded extrapolation; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-rules_of_origin_sourcing_response
+    mechanism: Shift of input sourcing away from non-members in response to strict rules of origin
+    central_estimate: -0.17
+    lower_bound: -0.258
+    upper_bound: -0.082
+    original_units: log points change 1991-2003 in imports of input j from non-NAFTA origins per log count of relevant strict rules
+    model_units: log points change 1991-2003 in imports of input j from non-NAFTA origins per log count of relevant strict rules
+    conversion: "None to the point estimate. Bounds = -0.17 +/- 1.96 x 0.045 (reported SE), normal approximation."
+    source_estimate_ids: [conconi2018final-e1]
+    estimation_methodology: "Single estimate (Conconi et al. 2018, DiD on Mexican input imports). Flexible rules show no effect (conconi2018final-e2, draft)."
+    context: "Mexico under NAFTA, vertically linked inputs, 1991-2003."
+    transferability_limitations: "Effect requires strict rules and a positive preference margin (conconi2018final-f2, f3, both draft). Measures trade diversion, not efficiency or resilience."
+    applicable_technologies: [manufacturing_general]
+    applicable_geographies: [MEX, USA, CAN]
+    permitted_applications: "Scenario ranges for sourcing responses to partner origin rules, flagged as unapproved."
+    usage_restrictions: "Not a welfare parameter; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-capital_grant_employment_response
+    mechanism: Area manufacturing employment response to place-based capital grant generosity
+    central_estimate: 0.953
+    lower_bound: 0.443
+    upper_bound: 1.463
+    original_units: change in ln(area manufacturing employment) per unit change in maximum Net Grant Equivalent rate (0-1)
+    model_units: change in ln(area manufacturing employment) per unit change in maximum Net Grant Equivalent rate (0-1)
+    conversion: "None to the point estimate. Bounds = 0.953 +/- 1.96 x 0.26 (reported SE), normal approximation."
+    source_estimate_ids: [criscuolo2019causal-e1, criscuolo2019causal-e2, criscuolo2019causal-e3]
+    estimation_methodology: "Central = ward-level IV estimate (criscuolo2019causal-e1). Large-firm plants 0.07, not significant (criscuolo2019causal-e2); firm investment 1.668 (criscuolo2019causal-e3); not pooled."
+    context: "UK Regional Selective Assistance, eligibility changes from EU state-aid map revisions, 1997-2004."
+    transferability_limitations: "Activity outcome only: no TFP effect (criscuolo2019causal-f4). Driven by small firms; large firms show no response. Lagging UK regions."
+    applicable_technologies: [manufacturing_general]
+    applicable_geographies: [GBR]
+    permitted_applications: "Scenario ranges for local employment effects of discretionary capital grants, flagged as unapproved."
+    usage_restrictions: "Do not apply to large incumbents or treat as a productivity effect; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-place_based_zone_employment
+    mechanism: Employment response to zone designation with wage credits and block grants
+    central_estimate: 0.179
+    lower_bound: 0.079
+    upper_bound: 0.279
+    original_units: log points of jobs in zone tracts (Empowerment Zone vs rejected and future applicants)
+    model_units: log points of jobs in zone tracts (Empowerment Zone vs rejected and future applicants)
+    conversion: "None to the point estimate. Bounds = 0.179 +/- 1.96 x 0.051 (reported SE), normal approximation."
+    source_estimate_ids: [busso2013assessing-e1]
+    estimation_methodology: "Single estimate (Busso et al. 2013, OLS column 2, all firms)."
+    context: "US federal Empowerment Zones, 1992-2000."
+    transferability_limitations: "Bundle of wage credits and block grants, not separately identified; no gains at the smallest establishments (busso2013assessing-e3)."
+    applicable_technologies: [economy_wide]
+    applicable_geographies: [USA]
+    permitted_applications: "Scenario ranges for local employment effects of zone programmes, flagged as unapproved."
+    usage_restrictions: "Local, not national; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-employment_credit_deadweight_loss
+    mechanism: Efficiency cost (deadweight loss) of a place-based employment tax credit
+    central_estimate: 13
+    lower_bound: null
+    upper_bound: 48
+    original_units: percent of the flow cost of the subsidy
+    model_units: percent of the flow cost of the subsidy
+    conversion: "None. Upper bound = authors' pessimistic case with a high marginal cost of public funds (busso2013assessing-f4); no lower bound reported."
+    source_estimate_ids: [busso2013assessing-e4]
+    estimation_methodology: "Calibrated simulation reported by Busso et al. 2013 (baseline 13 percent; pessimistic 18 percent; upper bound about 48 percent)."
+    context: "US Empowerment Zone wage credit, 2000."
+    transferability_limitations: "Calibrated, not observed; efficiency cost, not inframarginal deadweight (payments for jobs that would have existed anyway)."
+    applicable_technologies: [economy_wide]
+    applicable_geographies: [USA]
+    permitted_applications: "Sensitivity range for excess burden of employment credits, flagged as unapproved."
+    usage_restrictions: "Do not use as an additionality share; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-cost_per_promised_job_incentive_deals
+    mechanism: Public cost per promised job in discretionary firm-specific incentive deals
+    central_estimate: 108000
+    lower_bound: 11500
+    upper_bound: 858000
+    original_units: US dollars per promised job (mean, multi-year subsidy face value)
+    model_units: US dollars per promised job (mean, multi-year subsidy face value)
+    conversion: "None. Bounds are the 10th and 90th percentiles of the deal distribution, not a confidence interval."
+    source_estimate_ids: [slattery2020evaluating-e3]
+    estimation_methodology: "Descriptive statistic across deals (Slattery & Zidar 2020)."
+    context: "US state and local megadeals; subsidies typically spread over about ten years."
+    transferability_limitations: "Promised, not realised, jobs; face values, not present values; cost per job has risen over time and is higher in poorer places (slattery2020evaluating-f4)."
+    applicable_technologies: [economy_wide, manufacturing_general]
+    applicable_geographies: [USA]
+    permitted_applications: "Benchmarking of incentive packages in scenarios, flagged as unapproved."
+    usage_restrictions: "Not a causal cost per additional job; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-sector_scale_elasticity
+    mechanism: External economies of scale (elasticity of sector productivity to sector size)
+    central_estimate: 0.21
+    lower_bound: 0.11
+    upper_bound: 0.31
+    original_units: elasticity
+    model_units: elasticity
+    conversion: "None. Bounds are the range of point estimates across two-digit manufacturing sectors reported in the finding (bartelme2025textbook-f1), not a confidence interval."
+    source_estimate_ids: [bartelme2025textbook-e1]
+    estimation_methodology: "Structural estimate averaged across sectors (Bartelme et al. 2025), baseline trade elasticities."
+    context: "61 countries, 2010 cross-section, two-digit manufacturing."
+    transferability_limitations: "Model-dependent; optimal targeting built on these is sensitive to trade elasticities (bartelme2025textbook-f4, draft). Even optimal policy yields about 0.59 percent of US GDP (bartelme2025textbook-e3)."
+    applicable_technologies: [manufacturing_general]
+    applicable_geographies: [WLD, USA]
+    permitted_applications: "Sensitivity analysis of scale-economy rationales, flagged as unapproved."
+    usage_restrictions: "Do not use sector rankings derived from it; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-early_stage_grant_vc_crowd_in
+    mechanism: Follow-on private venture finance induced by a small early-stage R&D grant
+    central_estimate: 0.09
+    lower_bound: 0.041
+    upper_bound: 0.139
+    original_units: change in probability of later VC investment (0-1) from a Phase 1 award at the rank cutoff
+    model_units: change in probability of later VC investment (0-1) from a Phase 1 award at the rank cutoff
+    conversion: "None to the point estimate. Bounds = 0.09 +/- 1.96 x 0.025 (reported SE), normal approximation."
+    source_estimate_ids: [howell2017financing-e1]
+    estimation_methodology: "Single regression-discontinuity estimate (Howell 2017, 2014 working-paper table)."
+    context: "DOE SBIR Phase 1 applicants (about $150k awards), energy technologies, to 2013-2014."
+    transferability_limitations: "Marginal applicants near the cutoff; effect concentrated in young firms and immature technologies; the larger Phase 2 award shows no effect (howell2017financing-f5). Contradicted on a different outcome by wallsten2000effects-f1 (abstract only)."
+    applicable_technologies: [clean_energy_general]
+    applicable_geographies: [USA]
+    permitted_applications: "Scenario ranges for crowding-in from small early-stage grants, flagged as unapproved."
+    usage_restrictions: "Do not apply to large grants, loans or later-stage support; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  - parameter_id: P-sector_subsidy_profit_return
+    mechanism: Domestic producer profit gain per dollar of a sector subsidy package (net return)
+    central_estimate: 18
+    lower_bound: null
+    upper_bound: null
+    original_units: percent (discounted lifetime net profit gain of domestic producers divided by discounted subsidy outlays)
+    model_units: percent (discounted lifetime net profit gain of domestic producers divided by discounted subsidy outlays)
+    conversion: "None. No interval reported."
+    source_estimate_ids: [barwick2025industrial-e1]
+    estimation_methodology: "Structural counterfactual (Barwick et al. 2025, shipbuilding), adopted policy mix vs no subsidies. Instrument-specific revenue returns (entry 66, production 153 percent; barwick2025industrial-e2, e3) and temporary-support profit return (75 percent; e4) use different metrics and are not pooled."
+    context: "Chinese shipbuilding, 2006-2050 horizon, policies of 2006-2013."
+    transferability_limitations: "Model-specific return for a mature, cyclical industry with no learning-by-doing; producer profit only, excluding consumer, foreign and fiscal-externality effects."
+    applicable_technologies: [shipbuilding]
+    applicable_geographies: [CHN]
+    permitted_applications: "Illustrating that capacity-building packages can return far less than they cost, flagged as unapproved."
+    usage_restrictions: "Do not transfer to learning-intensive technologies or to the US; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null
+
+  # ---------------------------------------------------------------- added 2026-12-10 (waves 2-3)
+  - parameter_id: P-learning_rate_semiconductor
+    mechanism: Unit-cost decline with cumulative production experience (semiconductor foundry, technology-specific)
+    central_estimate: 3.37
+    lower_bound: null
+    upper_bound: null
+    original_units: "percent learning rate (cost reduction per doubling of technology-specific experience)"
+    model_units: "percent learning rate (cost reduction per doubling of technology-specific experience)"
+    conversion: "None. The source reports 'ca. 3.37%'; its uncertainty table was not read, so no bounds."
+    source_estimate_ids: [goldberg2024industrial-e1]
+    estimation_methodology: "Single structural estimate (Goldberg et al. 2024): dynamic model of foundry pricing with learning-by-doing, experience internal to a process technology. Source-checked by an AI pass."
+    context: "Global foundry integrated circuits, 2004-2014."
+    transferability_limitations: "Foundry chips only. About 4.7 percent once learning across technologies is allowed and about 8 percent with cross-border spillovers (goldberg2024industrial-e2, goldberg2024industrial-f2), so much of the learning accrues to other countries' producers. Far below the 20-30 percent often assumed for semiconductors. Not a cleantech estimate."
+    applicable_technologies: [semiconductors]
+    applicable_geographies: [WLD]
+    permitted_applications: "Sensitivity analysis of firm-level learning in semiconductor manufacturing, flagged as unapproved."
+    usage_restrictions: "Do not apply to other technologies or substitute for aggregate industry curves; not model-ready until approved."
+    calibration_status: observed_estimate
+    human_approval_status: not_reviewed
+    approved_by: null

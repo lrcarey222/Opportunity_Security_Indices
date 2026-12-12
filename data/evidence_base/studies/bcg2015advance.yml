@@ -1,0 +1,192 @@
+study:
+  study_id: bcg2015advance
+  title: "The Advance Market Commitment Pilot for Pneumococcal Vaccines: Outcomes and Impact Evaluation"
+  authors: ["The Boston Consulting Group"]
+  year: 2015
+  journal_or_publisher: "Gavi, the Vaccine Alliance (independent evaluation by The Boston Consulting Group)"
+  doi: ""
+  working_paper_id: ""
+  url: "https://www.gavi.org/news/document-library/pneumococcal-amc-outcomes-and-impact-evaluation"
+  publication_status: government_evaluation
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "Gavi summary of the outcomes and impact evaluation (2016)", url: "https://gavi.org/news/document-library/pneumococcal-amc-outcomes-and-impact-evaluation-summary", relation: summary}
+    - {label: "Gavi management response", url: "https://gavi.org/news/document-library/pneumococcal-amc-impact-evaluation-gavi-management-response", relation: companion_document}
+  summary: >-
+    Independent outcomes and impact evaluation, commissioned by Gavi and carried out by BCG, of the 2009 pilot
+    Advance Market Commitment for pneumococcal conjugate vaccines (PCV): USD 1.5 billion of donor money topping up
+    a guaranteed price for a fixed volume, in return for supplier commitments to a low long-term 'tail' price. Based
+    on document review, 57 stakeholder interviews and comparisons with earlier vaccine introductions (counterfactual
+    scenarios), it concludes the AMC did very little to accelerate vaccine R&D: the two qualifying vaccines were
+    already late-stage and arrived on the companies' own timelines, and no third, earlier-stage supplier had
+    qualified by 2015. It credits the AMC with incumbent capacity expansion and unusually fast low-income-country
+    uptake, but notes persistent shortages, partly because volumes were held back for a hoped-for third entrant,
+    and stresses that uptake also depended on large parallel Gavi co-financing and prior advocacy, so results
+    cannot be attributed to the AMC alone.
+  research_designs: [government_audit_evaluation, historical_comparative, qualitative, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [tools, institutions]
+  themes: [additionality, complementarity, sequencing]
+  countries: [WLD]
+  technologies: [pharmaceuticals_vaccines]
+  study_period: "2007-2015"
+  funding_conflicts: "Commissioned and paid for by Gavi, which administers the AMC (evaluation-office commissioning; BCG is a consultancy). Evaluator independence from the programme is asserted, not verified."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.gavi.org/news/document-library/pneumococcal-amc-outcomes-and-impact-evaluation"
+    - "https://www.gavi.org/our-impact/evaluation-studies/pneumococcal-amc-outcomes-and-impact-evaluation"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via web search of Gavi's evaluation library; the document-library URL served the 93-page BCG report (dated 10 December 2015). Read the Executive Summary (report pp. 3-7) only; methodology (section 4) and detailed findings (section 5) not read. Page numbers are the report's printed pagination (PDF page = printed + 1). No DOI."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Attribution relies on interviews, timelines and scenario counterfactuals; the evaluators themselves say outcomes cannot be attributed to the AMC alone."}
+    identification_strategy: {rating: low, note: "No quasi-experimental variation; comparisons with Hib and rotavirus introductions differ in context."}
+    measurement_quality: {rating: moderate, note: "Programme data on supply agreements, introductions and coverage are good; mortality impacts are model-based."}
+    counterfactual_credibility: {rating: low, note: "Counterfactual scenarios built from earlier assessments and expert judgement."}
+    sample_coverage: {rating: high, note: "Whole pilot, all Gavi countries and suppliers."}
+    statistical_uncertainty: {rating: low, note: "Ranges given for health impact only; no uncertainty for attribution."}
+    robustness: {rating: low, note: "Single evaluation; a later second evaluation exists but was not read."}
+    external_validity: {rating: low, note: "One vaccine with late-stage candidates and a donor-pooled buyer; the authors note it was not a true test for early-stage R&D."}
+    transparency_reproducibility: {rating: moderate, note: "Methods and sources documented in the report; interview data not public."}
+    conflicts_of_interest: {rating: moderate, note: "Commissioned by the programme administrator; some reputational interest in a positive finding, though R&D null is reported."}
+    neis_relevance: {rating: high, note: "Main real-world test of an advance market commitment, relevant to US offtake and demand-pull tools."}
+  bias_risks:
+    selection_bias: {level: high, note: "PCV was chosen for the pilot partly because candidates were already late-stage, which biases toward visible supply success and against R&D additionality."}
+    policy_endogeneity: {level: some_concerns, note: "AMC launched where demand and WHO recommendation were already building."}
+    reverse_causality: {level: low, note: "Not a central concern for timeline evidence."}
+    omitted_variables: {level: high, note: "Gavi co-financing (over $1.18 billion), PneumoADIP advocacy and the WHO recommendation all coincide with the AMC."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: some_concerns, note: "Firms' capacity plans predated the AMC in part."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects differ between late-stage incumbents and early-stage entrants."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "Whole programme evaluated."}
+    publication_bias: {level: some_concerns, note: "Commissioned evaluation; publication by the programme owner."}
+    model_dependence: {level: some_concerns, note: "Health-impact numbers come from epidemiological models."}
+  us_applicability: {rating: low, note: "Donor-funded vaccine purchase for low-income countries; transferable lessons are about design (late- versus early-stage targets, conflicting objectives) rather than magnitudes."}
+
+policy_cases:
+  - policy_case_id: bcg2015advance-pc1
+    program: "Gavi pilot Advance Market Commitment for pneumococcal conjugate vaccines (launched 2009)"
+    legislation: []
+    instrument_ids: [advance_market_commitment, long_term_offtake]
+    objective: "Accelerate development of PCVs for developing-country needs, bring forward manufacturing capacity, and accelerate uptake at a low sustainable price."
+    rationales: [coordination_failure, knowledge_spillovers]
+    rationale_evidence: "The demand-pull rationale is assumed by design; the evaluation finds the R&D rationale did not apply to the late-stage products chosen."
+    barriers: [demand_uncertainty, insufficient_scale, technical_uncertainty]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [pharmaceuticals_vaccines]
+    supply_chain_nodes: [Assembly, Deployment]
+    technical_maturity: first_commercial
+    commercial_maturity: first_commercial
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Vaccines already licensed or near-licensed in high-income markets; AMC targeted low-income-country supply."
+    implementation_period: "2009-2015 (evaluation window)"
+    policy_intensity: "USD 1.5 billion donor AMC; $851 million disbursed by March 2015 plus over $1.18 billion separate Gavi PCV funding (report p. 6)."
+    eligibility: "Vaccines meeting the AMC Target Product Profile, WHO-prequalified."
+    conditionality: "Top-up price paid only on delivered doses; suppliers bound to a long-term tail price."
+    design_features: [performance_conditionality, competitive_allocation, duration, predictability]
+    complementary_policies: "Gavi co-financing of vaccine purchase, PneumoADIP and Accelerated Vaccine Introduction advocacy, WHO recommendation."
+    institutional_arrangements: "World Bank manages funds; UNICEF runs procurement calls; Gavi secretariat."
+
+findings:
+  - finding_id: bcg2015advance-f1
+    policy_case_id: bcg2015advance-pc1
+    research_question: "Did the advance market commitment accelerate vaccine R&D?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: descriptive
+    principal_result: "The evaluators conclude the AMC had very little influence on R&D: the two qualifying vaccines were late-stage when PCV was chosen and arrived on the firms' pre-AMC timelines, and earlier-stage candidates had not been accelerated or qualified by 2015 despite some push funding."
+    mechanism: "A pull reward cannot overcome technical and regulatory hurdles for complex early-stage products on its own; late-stage products need no inducement."
+    conditions: "Technically complex vaccine; candidates at very different stages."
+    limitations: "Timeline comparison and interviews; no formal counterfactual for R&D."
+    design_features_tested: [{feature: targeting_precision, result: "Choosing a target with late-stage candidates made R&D additionality unlikely by construction."}]
+    source_location: "Executive Summary, 'Objective 1', report pp. 4-5"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bcg2015advance-f2
+    policy_case_id: bcg2015advance-pc1
+    research_question: "Did the AMC bring forward manufacturing capacity?"
+    pillar: tools
+    outcome_id: production_capacity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: qualitative_mechanism
+    principal_result: "Both qualified suppliers (GSK and Pfizer) made capacity-expansion decisions for Gavi markets in response to the AMC supply agreements, though some scale-up was planned before it for other markets."
+    mechanism: "Guaranteed near-term revenue and long-term volume confidence improved supplier economics and scale."
+    conditions: "Incumbent suppliers with licensed products and existing high-income markets."
+    limitations: "Based on company interviews and documents; capacity is an activity measure, and part of the scale-up was not additional."
+    design_features_tested: [{feature: duration, result: "Long-term volume commitments were cited as driving investment decisions."}]
+    source_location: "Executive Summary, 'Objective 2', report p. 5"
+    strategic_choices: [secure, accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bcg2015advance-f3
+    policy_case_id: bcg2015advance-pc1
+    research_question: "Did reserving demand for new entrants diversify supply?"
+    pillar: tools
+    outcome_id: supplier_diversification
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: qualitative_mechanism
+    principal_result: "UNICEF deliberately did not award full forecast volumes in the first three supply agreements so as to keep room for a third manufacturer; no third supplier had qualified by 2015, and incumbents scaled up less aggressively, contributing to shortages in 2012-2013 that delayed country introductions."
+    mechanism: "Conflicting objectives (rapid scale-up versus entry and lower tail prices) pulled design choices in opposite directions."
+    conditions: "Two incumbents, technically hard entry."
+    limitations: "Attribution of shortages to the reservation decision is the evaluators' judgement."
+    design_features_tested: [{feature: competitive_allocation, result: "Holding back volumes for future entrants did not produce entry within six years and constrained incumbent supply."}]
+    source_location: "Executive Summary, 'Objective 2', report p. 5; Lessons learned 1, p. 6"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bcg2015advance-f4
+    policy_case_id: bcg2015advance-pc1
+    research_question: "Did the AMC accelerate uptake, and how much of it is attributable to the AMC?"
+    pillar: institutions
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "PCVs reached Gavi countries about a year after high-income markets and were introduced in far more countries in six years than Hib or rotavirus vaccines, but the evaluators say this cannot be attributed to the AMC alone given large parallel Gavi co-financing, prior advocacy and a strong WHO recommendation."
+    mechanism: "Demand commitment plus complementary financing and advocacy."
+    conditions: "Donor-financed procurement for low-income countries."
+    limitations: "Comparisons with other vaccines differ in context; no separation of AMC from co-financing."
+    design_features_tested: []
+    source_location: "Executive Summary, 'Objective 3' and 'Other considerations', report p. 6"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: bcg2015advance-e1
+    finding_id: bcg2015advance-f4
+    outcome_measure: "Number of Gavi countries introducing the vaccine in its first six years"
+    treatment_measure: "PCV under the AMC (comparison: Hib and rotavirus, 19 countries each)"
+    estimate: 53
+    unit: "countries"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Programme records"
+    specification: "Executive summary comparison with Hib and rotavirus introductions"
+    time_horizon: "First six years after availability"
+    baseline: "19 introductions each for Hib and rotavirus over the analogous period"
+    geography: WLD
+    technology: pharmaceuticals_vaccines
+    transferability: "Descriptive, not attributable to the AMC alone per the evaluators."
+    source_location: "Executive Summary, 'Objective 3', report p. 6"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Executive Summary, 'Objective 3', report p. 6"

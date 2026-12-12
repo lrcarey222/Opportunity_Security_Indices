@@ -1,0 +1,221 @@
+study:
+  study_id: gao2025defense
+  title: "Defense Production Act: Information Sharing Needed to Improve Use of Authorities"
+  authors: ["U.S. Government Accountability Office"]
+  year: 2025
+  journal_or_publisher: "U.S. Government Accountability Office, GAO-25-107688"
+  doi: ""
+  working_paper_id: "GAO-25-107688"
+  url: "https://www.gao.gov/products/gao-25-107688"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: "GAO reviewed how seven agencies used Defense Production Act authorities between fiscal years 2018 and 2024, after the 2018 reauthorisation. For Title III financial incentives it tallies awards, their purposes and completion status, describes how agencies monitor recipients, and records administrative challenges. Most Title III money went from DOD, with the largest block supporting firms hit by COVID-19; strategic and critical materials were the second-largest category, and DOE used Title III only for heat pumps. Outcome evidence is thin: DOD supplied outcomes for 74 of 85 completed awards as examples of needs met at award, does not track capacity consistently beyond five years, and GAO notes capacity can lapse when demand falls. The single recommendation is that FEMA collect and share lessons learned. This is an audit of activity and process, not an impact evaluation."
+  research_designs: [government_audit_evaluation, descriptive_statistics, qualitative]
+  primary_design: government_audit_evaluation
+  pillars: [tools, institutions]
+  themes: [resilience]
+  countries: [USA]
+  technologies: [aerospace_defence, pharmaceuticals_vaccines, critical_minerals, manufacturing_general]
+  study_period: "FY2018-FY2024"
+  funding_conflicts: "Congressional audit agency; no external funding."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.gao.gov/products/gao-25-107688", "https://www.gao.gov/assets/880/879069.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located from the batch list and GAO product page (web). Direct curl of the report PDF was refused by the server; the accessible PDF (gao.gov/assets/880/879069.pdf) was retrieved via WebFetch and read with pdftotext: highlights, Title III sections pp. 7-13 and recommendation."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "No causal claim; descriptive audit."}
+    identification_strategy: {rating: not_applicable, note: "No counterfactual."}
+    measurement_quality: {rating: moderate, note: "Agency award data; outcomes are DOD-provided examples measured against needs at award."}
+    counterfactual_credibility: {rating: not_applicable, note: "None."}
+    sample_coverage: {rating: high, note: "All Title III awards by DOD, HHS and DOE FY2018-2024."}
+    statistical_uncertainty: {rating: not_applicable, note: "Counts and dollars."}
+    robustness: {rating: not_applicable, note: "Not applicable."}
+    external_validity: {rating: moderate, note: "US-specific authority; findings on monitoring gaps generalise to other capacity grants."}
+    transparency_reproducibility: {rating: moderate, note: "Methods appendix; award-level data not published in the report."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: high, note: "Core US capacity-expansion authority for minerals, munitions and medical supply chains."}
+  bias_risks:
+    selection_bias: {level: high, note: "Outcome examples supplied by DOD for completed awards only."}
+    policy_endogeneity: {level: not_applicable, note: "No estimate."}
+    reverse_causality: {level: not_applicable, note: "No estimate."}
+    omitted_variables: {level: not_applicable, note: "No estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No estimate."}
+    anticipation_effects: {level: not_applicable, note: "No estimate."}
+    treatment_heterogeneity: {level: some_concerns, note: "Pandemic financial-hardship awards pooled with strategic capacity awards."}
+    spillovers_to_controls: {level: not_applicable, note: "No controls."}
+    survivorship_bias: {level: high, note: "Post-performance capacity monitored for only some awards, up to 5 years."}
+    publication_bias: {level: low, note: "Mandated audit."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "Directly about US DPA Title III."}
+
+policy_cases:
+  - policy_case_id: gao2025defense-pc1
+    program: "Defense Production Act Title III financial incentives (DOD, HHS, DOE), FY2018-2024"
+    legislation: ["Defense Production Act Title III", "CARES Act DPA supplemental", "IRA DPA appropriation"]
+    instrument_ids: [capital_grant, firm_specific_incentive_deal, concessional_loan, public_procurement]
+    objective: "Create, maintain or expand domestic industrial capacity for national defense and emergency preparedness"
+    rationales: [supply_chain_resilience]
+    rationale_evidence: "Asserted through presidential determinations; the audit does not test whether awards addressed a market failure."
+    barriers: [insufficient_scale, high_upfront_capital, demand_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [aerospace_defence, pharmaceuticals_vaccines, critical_minerals, manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "FY2018-FY2024"
+    policy_intensity: "222 investments, about USD 3.2 billion, to at least 182 companies"
+    eligibility: "Domestic sources, including firms in Canada, and under conditions Australia and the United Kingdom"
+    conditionality: "DOD quarterly metrics on production targets; recipient cost share where practical"
+    design_features: [risk_sharing, trusted_partner_eligibility, review_mechanism]
+    complementary_policies: "Office of Strategic Capital loans outside the DPA from January 2025"
+    institutional_arrangements: "Air Force as DOD executive agent; FEMA government-wide DPA coordinator"
+
+findings:
+  - finding_id: gao2025defense-f1
+    policy_case_id: gao2025defense-pc1
+    research_question: "What has DPA Title III funded and with what recorded outcomes?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "DOD made 208 of 222 Title III awards; the largest category was pandemic support to financially distressed firms rather than new strategic capacity. Of the awards, 85 were completed, 130 ongoing and 7 cancelled or undisclosed, and outcome information covered 74 completed awards as examples relative to needs at award."
+    mechanism: ""
+    conditions: "FY2018-2024; heavily shaped by CARES Act supplemental funds."
+    limitations: "Activity and award counts are not evidence of durable capacity; no comparison to what firms would have done without awards."
+    design_features_tested: []
+    source_location: "pp. 7-9, Figure 4 and accessible data (p. 9); Figure 5 note (p. 10)"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gao2025defense-f2
+    policy_case_id: gao2025defense-pc1
+    research_question: "Does capacity funded by capacity-expansion grants persist after the award period?"
+    pillar: tools
+    outcome_id: policy_durability
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "DOD monitors only selected awards for up to five years after performance ends and lacks consistent insight beyond that; GAO cites a COVID swab maker that closed a site in 2023 when demand fell, against a military-aircraft part supplier whose demand rose over 40 percent."
+    mechanism: "Capacity funded without durable demand lapses once the emergency demand disappears."
+    conditions: "Emergency-driven awards are most exposed to demand collapse."
+    limitations: "Two anecdotes; no systematic survival data."
+    design_features_tested: [{feature: review_mechanism, result: "Post-award monitoring is partial (at least 18 awards) and capped at about five years."}]
+    source_location: "pp. 9-10; p. 12 on extended monitoring of at least 18 awards"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gao2025defense-f3
+    policy_case_id: gao2025defense-pc1
+    research_question: "Does administrative capacity limit the use of capacity-expansion authorities?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "DOD struggled to obligate funds on time because a single executive agent limited contracting staff, mid-year supplementals counted against a USD 750 million balance cap, and continuing resolutions delayed awards; DOD lacks in-house expertise for DPA loans, and HHS found its first civilian presidential determination slow and difficult."
+    mechanism: "Thin contracting and credit capacity and budget-process frictions slow and narrow the instrument."
+    conditions: "Surges of supplemental appropriations."
+    limitations: "Based on agency officials' accounts."
+    design_features_tested: []
+    source_location: "pp. 10-11"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gao2025defense-f4
+    policy_case_id: gao2025defense-pc1
+    research_question: "Are lessons from capacity investments captured and shared across agencies?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "FEMA, the government-wide DPA coordinator, had not collected or shared Title III lessons learned, including from DOD's 30-plus years of experience; GAO recommended it do so and FEMA concurred."
+    mechanism: "Without cross-agency learning, newer users such as HHS and DOE repeat avoidable process problems."
+    conditions: ""
+    limitations: "Process finding; the effect of sharing on outcomes is untested."
+    design_features_tested: []
+    source_location: "pp. 11-14; recommendation and agency comments p. 15"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gao2025defense-f5
+    policy_case_id: gao2025defense-pc1
+    research_question: "How are recipient cost-sharing and allied eligibility built into capacity grants?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Recipients contributed about 28 percent of total spending on DOD Title III awards, which DOD officials believe improves outcomes; the domestic-source definition was broadened to firms in Canada, Australia and the United Kingdom, and five recipients were Canadian."
+    mechanism: "Cost share screens for recipient commitment; allied eligibility widens the eligible supply base."
+    conditions: ""
+    limitations: "The outcome benefit of cost sharing is an officials' belief, not tested."
+    design_features_tested: [{feature: risk_sharing, result: "About 28 percent recipient cost share; effect on outcomes asserted, not measured."}, {feature: trusted_partner_eligibility, result: "Canada, Australia and UK firms eligible; 5 of at least 182 recipients in Canada."}]
+    source_location: "p. 2 (domestic source definition); p. 8 (Canadian recipients); p. 11 (cost share)"
+    strategic_choices: [secure, partner]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: gao2025defense-e1
+    finding_id: gao2025defense-f1
+    outcome_measure: "Value of Title III investments"
+    treatment_measure: "DPA Title III awards by DOD, HHS and DOE"
+    estimate: 3.2
+    unit: "USD billion across 222 investments, FY2018-2024"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "222 investments, at least 182 companies"
+    estimation_method: "Administrative tally"
+    specification: ""
+    time_horizon: "FY2018-FY2024"
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "pp. 7-8 and Figure 4 (p. 9)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at pp. 7-8 text (222 investments, about $3.2 billion, at least 182 companies) and Figure 4, p. 9"
+  - estimate_id: gao2025defense-e2
+    finding_id: gao2025defense-f5
+    outcome_measure: "Recipient share of total spending on DOD Title III investments"
+    treatment_measure: "DOD cost-share requirement where practical"
+    estimate: 28
+    unit: "percent (about USD 1.1 billion of USD 4 billion total)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Administrative tally"
+    specification: ""
+    time_horizon: "FY2018-FY2024"
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "p. 11"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 11 (companies contributed about $1.1 billion of $4 billion, about 28 percent, FY2018-2024)"

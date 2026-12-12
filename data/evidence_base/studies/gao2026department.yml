@@ -1,0 +1,247 @@
+study:
+  study_id: gao2026department
+  title: "Department of Energy: DOE Needs a Plan to Meet Statutory Requirements for Clean Energy Demonstration Projects"
+  authors: ["U.S. Government Accountability Office"]
+  year: 2026
+  journal_or_publisher: "U.S. Government Accountability Office, GAO-26-107997"
+  doi: ""
+  working_paper_id: "GAO-26-107997"
+  url: "https://files.gao.gov/reports/GAO-26-107997/index.html"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A GAO review (published February 11, 2026) mandated by the IIJA of DOE's capacity to oversee the roughly $27
+    billion appropriated for large clean-energy demonstration projects through the Office of Clean Energy
+    Demonstrations. As of November 2025 OCED had committed over $18 billion to about 100 projects, but 35 projects
+    worth up to $6.4 billion had been named for termination after a portfolio review whose analysis DOE did not share
+    with GAO, the 2025 reconciliation act rescinded unobligated Industrial Demonstrations funds, and DOE proposed zero
+    FY2026 funding for the office. OCED lost 85 percent of its staff and nearly all contract support in early 2025;
+    invoices and go/no-go reviews slowed. GAO surveyed 45 awardees. The report concerns commitments, staffing and
+    process, not demonstration outcomes; it shows a phase-gated oversight design that could not be operated once
+    capacity was removed.
+  research_designs: [government_audit_evaluation, qualitative, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools]
+  themes: [political_economy]
+  countries: [USA]
+  technologies: [clean_energy_general, green_hydrogen, nuclear, heavy_industry]
+  study_period: "December 2021 - November 2025"
+  funding_conflicts: "Congressional audit agency; review mandated by the IIJA. DOE agreed with the recommendation."
+  full_text_availability: open_access
+  sources_consulted: ["https://files.gao.gov/reports/GAO-26-107997/index.html"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-067. Read the free HTML report on files.gao.gov (curl, stripped to text): Highlights, scope paragraph, the section on 2025 staff and contract losses and terminations, invoice processing and go/no-go reviews, and the survey methodology. HTML has no page numbers; locations cite section headings. Highlights say staff fell to about 40; the body says 42."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Capacity review; no causal claim about demonstration outcomes."}
+    identification_strategy: {rating: not_applicable, note: "Documents, interviews and an awardee survey."}
+    measurement_quality: {rating: moderate, note: "Staff, commitment and termination figures from OCED data; invoice timeliness from GAO's own review of 36 invoices."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: moderate, note: "45 of 56 contacted awardees with ongoing awards responded (footnote 7); the 24 awardees terminated in May 2025 were not surveyed."}
+    statistical_uncertainty: {rating: not_applicable, note: "Counts and shares, small samples."}
+    robustness: {rating: low, note: "Survey responses not weighted; terminated awardees excluded."}
+    external_validity: {rating: moderate, note: "Specific to a 2025 policy reversal; relevant to any large demonstration programme."}
+    transparency_reproducibility: {rating: moderate, note: "Methods described; DOE review criteria not provided to GAO."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent legislative audit."}
+    neis_relevance: {rating: high, note: "Execution and reversal of the main US first-of-a-kind demonstration programme."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Survey excludes terminated awardees and non-respondents."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No effect estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No effect estimate."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "No effect estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Survey reflects awardees still active; terminated projects under-represented."}
+    publication_bias: {level: low, note: "Mandated review."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "Directly about the US demonstration programme; evidence on delivery and durability, not technology outcomes."}
+
+policy_cases:
+  - policy_case_id: gao2026department-pc1
+    program: "DOE Office of Clean Energy Demonstrations portfolio (hydrogen hubs, carbon management, industrial demonstrations, long-duration storage, advanced nuclear, mine land, rural/remote energy)"
+    legislation: ["IIJA OCED demonstrations", "IRA Industrial Demonstrations Program", "OBBBA (P.L. 119-21) rescission"]
+    instrument_ids: [technology_demonstration_grant, foak_project_support]
+    objective: "Demonstrate clean energy technologies at commercial scale to reduce technology and commercial risk ahead of private deployment"
+    rationales: [knowledge_spillovers, learning_externalities, financial_market_failure, environmental_externalities]
+    rationale_evidence: "Assumed in statute; not examined."
+    barriers: [technical_uncertainty, commercial_uncertainty, high_upfront_capital, construction_risk]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general, green_hydrogen, nuclear, heavy_industry]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: demonstration
+    commercial_maturity: demonstration
+    industrial_maturity: demonstration
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "OCED established December 2021; awards 2023-2025; terminations May and October 2025"
+    policy_intensity: "About $27 billion appropriated; over $18 billion committed to about 100 projects as of November 2025"
+    eligibility: "Competitive awards"
+    conditionality: "Phased projects with go/no-go decisions and independent assessments; generally at least 50 percent awardee cost share"
+    design_features: [milestone_disbursement, competitive_allocation, risk_sharing, review_mechanism]
+    complementary_policies: "IRA tax credits (e.g., 45V) relevant to project economics; not assessed"
+    institutional_arrangements: "New DOE office; independent assessment staff internal to OCED; Office of Project Management to take over some assessments in 2025"
+
+findings:
+  - finding_id: gao2026department-f1
+    policy_case_id: gao2026department-pc1
+    research_question: "How much of the demonstration commitment survived the 2025 policy change?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "DOE named 35 OCED projects, worth up to $6.4 billion or about 35 percent of committed funding, for termination across six of eight portfolios, including hydrogen hubs and industrial demonstrations; DOE gave GAO no documentation of how the projects failed its review standards."
+    mechanism: "Portfolio review against new administration priorities applied to signed awards."
+    conditions: "As of November 2025; no funds yet decommitted and appeals pending; most other awards still under review."
+    limitations: "Terminations announced, not final; GAO could not assess DOE's criteria."
+    design_features_tested: [{feature: predictability, result: "Signed multi-year cost-shared awards were open to termination on priority grounds."}]
+    source_location: "Highlights; section 'OCED Lost Most of its Staff and Contract Support in 2025, and the Office's Future is Uncertain', paragraphs on the Portfolio Review Process"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Highlights and Portfolio Review Process paragraphs (35 projects, up to $6.4 billion, about 35 percent, six of eight portfolios; DOE gave no documentation of how awards failed the Standards; no funds decommitted as of November 2025)"
+  - finding_id: gao2026department-f2
+    policy_case_id: gao2026department-pc1
+    research_question: "Did the implementing agency retain the capacity to oversee demonstration projects?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "OCED lost 85 percent of its staff (285 to 42) between January and June 2025, including all independent assessment staff, against an earlier estimate that 351 staff were needed, and in February 2025 stopped work on almost all support contracts."
+    mechanism: "Deferred resignations and contract stop-work orders removed the people who ran phase-gate reviews."
+    conditions: "2025 workforce reductions across DOE; the office taking over independent assessments also lost about 60 percent of staff."
+    limitations: "Describes capacity, not project outcomes."
+    design_features_tested: [{feature: review_mechanism, result: "Independent assessments designed to counter organisational bias lost all dedicated staff."}]
+    source_location: "Highlights; subsection 'OCED's Loss of Staff and Contract Support in 2025 Has Diminished the Office's Capacity' (Workforce reductions; Contract Pauses and Cancellations)"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Highlights and Workforce reductions subsection with Table 1 (285 to 42, 85 percent; 351 needed; all independent assessment staff lost) and Contract Pauses (February 2025 stop work order)"
+  - finding_id: gao2026department-f3
+    policy_case_id: gao2026department-pc1
+    research_question: "Could the phase-gated, milestone-based oversight design be operated?"
+    pillar: tools
+    outcome_id: state_capacity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Most surveyed awardees were still being paid, but 15 of 36 reported payment delays, only 6 of 36 invoices GAO reviewed were approved within the 30-day target, and go/no-go reviews stalled, with awardees unable to access next-phase funds."
+    mechanism: "Milestone-gated funding concentrates dependence on agency review capacity; when capacity falls, the gates become bottlenecks that threaten project finance."
+    conditions: "Invoices January-September 2025; survey July-August 2025. GAO calls invoice processing diminished but generally functional, and OCED officials said all outstanding invoices were paid by November 2025."
+    limitations: "Small samples; survey excludes terminated awardees."
+    design_features_tested: [{feature: milestone_disbursement, result: "Phase gates delayed projects once review staff were cut (division with go/no-go role had 90 percent fewer staff)."}]
+    source_location: "Section 'DOE Has No Plan to Ensure It Meets Statutory Requirements for Project Management and Oversight with OCED's Limited Capacity': Processing Invoices and go/no-go paragraphs, Figure 1"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Processing Invoices (34 of 36 still paid; 15 of 36 delayed; 6 of 36 invoices within 30 days, footnote 21) and Go/No-Go paragraphs (division with 90 percent less staff); GAO also reports OCED had paid all outstanding invoices by November 2025, added to conditions"
+  - finding_id: gao2026department-f4
+    policy_case_id: gao2026department-pc1
+    research_question: "Was appropriated demonstration funding withdrawn by later legislation or budgets?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The 2025 reconciliation act rescinded unobligated Industrial Demonstrations balances (OCED had committed about $5.1 billion and obligated about $4.5 billion), DOE proposed cutting OCED's annual appropriation from $50 million to zero, and a November 2025 realignment eliminated OCED's parent office."
+    mechanism: "Unobligated balances are the most exposed part of a multi-year programme to reversal."
+    conditions: "About $21.5 billion of IIJA no-year funds still require DOE oversight whatever happens to OCED."
+    limitations: "Describes legislative and budget actions, not effects on projects."
+    design_features_tested: [{feature: sunset_clause, result: "No-year appropriations did not protect unobligated balances from rescission."}]
+    source_location: "Section 'OCED Lost Most of its Staff and Contract Support in 2025, and the Office's Future is Uncertain', paragraphs on organisational realignment and OBBBA rescission"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at paragraphs on realignment and OBBBA rescission ($50 million to $0; Industrial Demonstrations committed about $5.1 billion, obligated about $4.5 billion; about $21.5 billion IIJA no-year funds)"
+
+effect_estimates:
+  - estimate_id: gao2026department-e1
+    finding_id: gao2026department-f1
+    outcome_measure: "Committed OCED funding in projects announced for termination"
+    treatment_measure: "DOE Portfolio Review Process, May and October 2025"
+    estimate: 6.4
+    unit: "billion USD (up to), about 35 percent of committed funding; 35 projects"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "About 100 committed projects"
+    estimation_method: "OCED data reported by GAO"
+    specification: ""
+    time_horizon: "As of November 2025"
+    baseline: "Over $18 billion committed"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Announced terminations; appeals possible."
+    source_location: "Highlights, What GAO Found section; section 'OCED Lost Most of its Staff and Contract Support in 2025, and the Office's Future is Uncertain', Portfolio Review Process paragraph"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Highlights and Portfolio Review Process paragraph (up to $6.4 billion, about 35 percent, 35 projects)"
+  - estimate_id: gao2026department-e2
+    finding_id: gao2026department-f2
+    outcome_measure: "OCED staff"
+    treatment_measure: "2025 workforce reductions"
+    estimate: 42
+    unit: "staff in June 2025"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "OCED documents reported by GAO"
+    specification: ""
+    time_horizon: "January-June 2025"
+    baseline: "285 staff in January 2025 (85 percent reduction); 351 estimated need"
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Subsection 'OCED's Loss of Staff and Contract Support in 2025 Has Diminished the Office's Capacity', Workforce reductions"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Workforce reductions subsection and Table 1 (285 in January 2025 to 42 in June 2025, -85 percent; 351 estimated need)"
+  - estimate_id: gao2026department-e3
+    finding_id: gao2026department-f3
+    outcome_measure: "Share of reviewed invoices approved within OCED's 30-day processing period"
+    treatment_measure: "OCED invoice processing after staff reductions"
+    estimate: 17
+    unit: "percent (6 of 36 invoices)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "36 invoices"
+    estimation_method: "GAO review of invoices submitted January 1 - September 12, 2025"
+    specification: ""
+    time_horizon: "Invoices submitted January 1 - September 12, 2025"
+    baseline: "30-day processing target"
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Section 'DOE Has No Plan to Ensure It Meets Statutory Requirements...': Processing Invoices paragraph (footnote 21)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Processing Invoices paragraph, footnote 21 (about 17 percent, 6 of 36 invoices submitted January 1 - September 12, 2025)"

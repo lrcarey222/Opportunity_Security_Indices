@@ -1,0 +1,232 @@
+study:
+  study_id: geddes2018multiple
+  title: "The multiple roles of state investment banks in low-carbon energy finance: An analysis of Australia, the UK and Germany"
+  authors: ["Geddes, Anna", "Schmidt, Tobias S.", "Steffen, Bjarne"]
+  year: 2018
+  journal_or_publisher: "Energy Policy 115: 158-170"
+  doi: "10.1016/j.enpol.2018.01.009"
+  working_paper_id: ""
+  url: "https://doi.org/10.3929/ethz-b-000256154"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: >-
+    A qualitative comparison of three state investment banks (Australia's CEFC, the UK Green Investment Bank and Germany's
+    KfW) based on 52 semi-structured interviews with developers, bankers and experts in 2015-16. The authors match the
+    financing barriers developers report by technology to the instruments each bank offers. Beyond lending and de-risking,
+    the banks are described as training the financial sector, signalling project quality so that private lenders follow,
+    and financing first projects to create a track record. The evidence also shows mismatches and costs: the CEFC did not
+    address technology risk for waste-to-energy and biomass, the GIB offered equity where developers wanted debt, and
+    developers concede KfW's concessional rates are no longer needed for mature solar and wind and may crowd out private
+    lenders. No counterfactual or quantitative estimate of mobilisation.
+  research_designs: [institutional_case_study, qualitative]
+  primary_design: institutional_case_study
+  pillars: [tools, institutions]
+  themes: [additionality, complementarity, sequencing]
+  countries: [AUS, GBR, DEU]
+  technologies: [solar, wind, clean_energy_general]
+  study_period: "Interviews late 2015 to mid 2016; programmes from the 2000s to 2016"
+  funding_conflicts: "European Research Council grant 313553, Swiss SERI contract 16.0222 and EU Horizon 2020 INNOPATHS; no conflicts stated."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://doi.org/10.3929/ethz-b-000256154"
+    - "https://api.openalex.org/works/doi:10.1016/j.enpol.2018.01.009"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Located via OpenAlex; the publisher PDF link returned HTML, so read the open-access published version (CC BY-NC-ND) from the ETH Zurich Research Collection via pdftotext: abstract, methods (Section 2.5), Section 3.1 cases, Section 3.3 synthesis and Section 4 conclusions. Page numbers are journal pages."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Roles inferred from interviewee accounts; no test of whether finance would have flowed without the banks."}
+    identification_strategy: {rating: very_low, note: "Comparative case study; no identification."}
+    measurement_quality: {rating: moderate, note: "Thematic coding to saturation; developers and financiers both interviewed to limit bias."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual."}
+    sample_coverage: {rating: moderate, note: "52 interviews (56 people) across selected technologies in three countries."}
+    statistical_uncertainty: {rating: not_applicable, note: "Qualitative."}
+    robustness: {rating: low, note: "No triangulation with deal-level data."}
+    external_validity: {rating: moderate, note: "Mechanisms plausible for other green banks; country financial systems differ."}
+    transparency_reproducibility: {rating: moderate, note: "Interview list and method described; transcripts not available."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Maps public-finance instruments to specific financing barriers by maturity."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Snowball sampling; interviewees include bank staff and clients."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: high, note: "Feed-in tariffs, cost declines and bank regulation co-occur with SIB activity."}
+    pre_trend_violation: {level: not_applicable, note: "No panel."}
+    anticipation_effects: {level: not_applicable, note: "No panel."}
+    treatment_heterogeneity: {level: some_concerns, note: "Roles differ by technology and maturity, which the paper documents."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Developers that failed to raise finance may be under-represented."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: moderate, note: "Relevant to the DOE Loan Programs Office and the Greenhouse Gas Reduction Fund; US capital markets are deeper than Australia's, so the capital-gap role is weaker."}
+
+policy_cases:
+  - policy_case_id: geddes2018multiple-pc1
+    program: "Clean Energy Finance Corporation (Australia)"
+    legislation: []
+    instrument_ids: [concessional_loan, blended_finance]
+    objective: "Mobilise private finance into renewable energy and energy efficiency"
+    rationales: [financial_market_failure, information_asymmetry]
+    rationale_evidence: "Developers describe bank reluctance on long tenors and offtake risk; established qualitatively."
+    barriers: [limited_access_to_finance, demand_uncertainty, technical_uncertainty]
+    country: AUS
+    geographic_scale: national
+    technologies: [solar, clean_energy_general]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Large-scale solar mature globally but in its infancy in Australia at the time."
+    implementation_period: "2012-2016"
+    policy_intensity: "AUD 10 billion mandate on commercial terms; AUD 3 billion committed by end 2016"
+    eligibility: "Clean energy projects; commercial return mandate"
+    conditionality: ""
+    design_features: [risk_sharing]
+    complementary_policies: "Renewable Energy Target"
+    institutional_arrangements: "Statutory corporation"
+  - policy_case_id: geddes2018multiple-pc2
+    program: "UK Green Investment Bank"
+    legislation: []
+    instrument_ids: [public_equity, concessional_loan]
+    objective: "Mobilise private finance into green infrastructure (offshore wind, waste and bioenergy, efficiency)"
+    rationales: [financial_market_failure, information_asymmetry]
+    rationale_evidence: "Asserted and supported by interview accounts."
+    barriers: [construction_risk, technical_uncertainty, high_upfront_capital]
+    country: GBR
+    geographic_scale: national
+    technologies: [wind, clean_energy_general]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2012-2016"
+    policy_intensity: "GBP 3 billion government capitalisation; GBP 2.1 billion committed 2012-2016"
+    eligibility: "Green projects with commercial returns"
+    conditionality: ""
+    design_features: [risk_sharing]
+    complementary_policies: "Contracts for difference and Renewables Obligation"
+    institutional_arrangements: "Government-owned bank; sale to a Macquarie-led consortium approved April 2017"
+  - policy_case_id: geddes2018multiple-pc3
+    program: "KfW renewable energy and efficiency on-lending programmes (Germany)"
+    legislation: []
+    instrument_ids: [concessional_loan]
+    objective: "Provide low-cost long-term debt for renewables and efficiency via local banks"
+    rationales: [financial_market_failure, learning_externalities]
+    rationale_evidence: "Interviewees describe early bank unfamiliarity with solar risk; established qualitatively."
+    barriers: [high_cost_of_capital, limited_access_to_finance]
+    country: DEU
+    geographic_scale: national
+    technologies: [solar, wind]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Pre-2005 to 2016"
+    policy_intensity: "EUR 103 billion launched 2012-2016 under the Energy Turnaround Action Plan"
+    eligibility: "Developers via local banks"
+    conditionality: ""
+    design_features: [risk_sharing, sunset_clause]
+    complementary_policies: "EEG feed-in tariffs"
+    institutional_arrangements: "Local banks originate and may take part of each loan; KfW supplies standardised due diligence"
+
+findings:
+  - finding_id: geddes2018multiple-f1
+    policy_case_id: geddes2018multiple-pc2
+    research_question: "How do state investment banks mobilise private finance?"
+    pillar: institutions
+    outcome_id: private_finance_mobilized
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: qualitative_mechanism
+    principal_result: "Across the three banks, interviewees describe roles beyond capital and de-risking: training their own staff and the financial sector, signalling project quality so private lenders join, and funding first-of-a-kind projects to give later projects a track record."
+    mechanism: "Information production and reputation reduce perceived risk for later private lenders."
+    conditions: "Early deployment phases where lenders are unfamiliar with the technology."
+    limitations: "Interview evidence; no measure of how much finance was additional."
+    design_features_tested: []
+    source_location: "Section 3.3, pp. 167-168; Section 4, p. 168"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: geddes2018multiple-f2
+    policy_case_id: geddes2018multiple-pc3
+    research_question: "Can public lending build private-sector financing capability?"
+    pillar: tools
+    outcome_id: learning
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: qualitative_mechanism
+    principal_result: "KfW's concessional fixed-rate debt via local banks, with standard risk profiles and due diligence, is credited by developers with familiarising German banks with solar risk; by 2013-16 debt and equity were plentiful and the market competitive."
+    mechanism: "On-lending with partial risk retention by local banks diffuses appraisal know-how."
+    conditions: "Combined with feed-in tariff revenue certainty."
+    limitations: "Market maturation also reflects cost declines and the EEG; no counterfactual."
+    design_features_tested:
+      - {feature: risk_sharing, result: "Local banks could hold part of each loan, building experience."}
+    source_location: "Section 3.1.5, p. 166"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: geddes2018multiple-f3
+    policy_case_id: geddes2018multiple-pc3
+    research_question: "Does public finance crowd out private finance as technologies mature?"
+    pillar: tools
+    outcome_id: investment_displacement
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "German solar developers concede KfW's concessional rates are no longer essential and may crowd out private lenders; GIB offering equity to biomass sponsors who wanted debt is a further form of crowding out. The authors find no major crowding out in early phases and call for phase-out triggers."
+    mechanism: "Below-market lending persists after private lenders have learned the risk."
+    conditions: "Mature domestic markets with competitive private lending."
+    limitations: "Interview statements; crowding out not quantified."
+    design_features_tested:
+      - {feature: sunset_clause, result: "Authors argue successful interventions need designed phase-out."}
+    source_location: "Section 3.1.5, p. 166; Section 3.1.3, p. 165; Section 4 and footnote 37, p. 168"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: geddes2018multiple-f4
+    policy_case_id: geddes2018multiple-pc1
+    research_question: "Do public finance instruments match the barriers developers face?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "The CEFC's long-term debt eased counterparty and fuel-supply risk but did not address technology risk or revenue uncertainty; waste-to-energy and biomass developers needed equity or subordinated debt the bank did not offer, and some saw it as less able than the GIB to assess these risks."
+    mechanism: "Instrument menu and mandate limit which barriers a bank can address."
+    conditions: "Mandate restricting risk appetite; thin PPA market in Australia."
+    limitations: "Interview evidence; CEFC later introduced equity."
+    design_features_tested:
+      - {feature: targeting_precision, result: "Debt-only offer did not fit projects whose binding barrier was technology or revenue risk."}
+    source_location: "Section 3.1.1 p. 163; Section 3.2, p. 166"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: geddes2018multiple-f5
+    policy_case_id: geddes2018multiple-pc3
+    research_question: "Do revenue support and public finance complement each other?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: qualitative_mechanism
+    principal_result: "The authors argue that feed-in tariffs give revenue certainty but do not resolve novelty risk or the lack of a track record, which a first-mover public lender can supply; they see KfW financing plus policy support as influential in Germany's advanced deployment."
+    mechanism: "Revenue support and risk-bearing finance address different barriers."
+    conditions: "Early deployment phases and transitions between support schemes."
+    limitations: "Authors' synthesis of interviews; not tested."
+    design_features_tested: []
+    source_location: "Section 4, p. 168"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates: []

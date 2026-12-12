@@ -1,0 +1,173 @@
+study:
+  study_id: boehm2019input
+  title: "Input Linkages and the Transmission of Shocks: Firm-Level Evidence from the 2011 Tohoku Earthquake"
+  authors: ["Boehm, Christoph E.", "Flaaen, Aaron", "Pandalai-Nayar, Nitya"]
+  year: 2019
+  journal_or_publisher: "Review of Economics and Statistics 101(1): 60-75"
+  doi: "10.1162/rest_a_00750"
+  working_paper_id: "US Census Bureau CES WP 15-28; FEDS 2015-094"
+  url: "https://www2.census.gov/ces/wp/2015/CES-WP-15-28.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Census Bureau Center for Economic Studies Working Paper 15-28 (September 2015), the version read", url: "https://www2.census.gov/ces/wp/2015/CES-WP-15-28.pdf", relation: earlier_working_paper}
+    - {label: "Federal Reserve FEDS 2015-094", url: "https://doi.org/10.17016/feds.2015.094", relation: earlier_working_paper}
+  summary: >-
+    Uses the March 2011 Tohoku earthquake and tsunami as an unanticipated shock to Japanese input supply and
+    confidential Census trade and production microdata linked to firm ownership to trace how the shock reached US
+    manufacturing. US affiliates of Japanese multinationals, the firms most reliant on imported Japanese
+    intermediates, saw output proxies fall roughly in proportion to their drop in Japanese imports within months,
+    implying near-Leontief production in the short run. A structural production-function estimation gives very low
+    elasticities of substitution, lowest for Japanese affiliates (heavy intra-firm trade) but also well below one for
+    other importers. The paper is not a policy evaluation; it documents why concentrated, relationship-specific input
+    sourcing transmits foreign shocks and how little short-run substitution firms can achieve.
+  research_designs: [natural_experiment, event_study, structural_model]
+  primary_design: natural_experiment
+  pillars: [sectors]
+  themes: [resilience]
+  countries: [USA, JPN]
+  technologies: [automotive, electronics, manufacturing_general]
+  study_period: "2009-2011 (monthly, shock in March 2011)"
+  funding_conflicts: "Research grants from MITRE (Michigan) and NSF support for the Michigan RDC; two authors were at the Federal Reserve Board; no conflicts disclosed (CES WP title page footnote)."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://www2.census.gov/ces/wp/2015/CES-WP-15-28.pdf", "https://api.openalex.org/works?search=input%20linkages%20transmission%20of%20shocks"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex (published REStat version DOI verified). Read the open CES WP 15-28 (Sept 2015) text: abstract, introduction, Sections 2.1, 3.2, 4.4, 5.1, 5.4 and Table 3. Published version not read; numbers may differ from the journal version."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Large, unanticipated, geographically confined shock; treated (Japanese affiliates) vs matched control firms with monthly data."}
+    identification_strategy: {rating: high, note: "Natural experiment; exposure to Japanese inputs is pre-determined, though ownership and input exposure overlap so channels are hard to separate (Section 3.2)."}
+    measurement_quality: {rating: moderate, note: "Output is proxied by North American exports and intermediate status of imports is imputed by a classification procedure."}
+    counterfactual_credibility: {rating: moderate, note: "Control firms differ in size and sector; authors show matched comparisons but Japanese affiliates are concentrated in autos."}
+    sample_coverage: {rating: moderate, note: "550 firms in the structural sample, but they account for most Japanese intermediate imports (Table 3)."}
+    statistical_uncertainty: {rating: moderate, note: "Bootstrap 95% intervals are wide and asymmetric for the materials/capital-labour elasticity (Table 3)."}
+    robustness: {rating: moderate, note: "Size-weighted estimates and alternative output proxies broadly agree (Sections 5.1, 5.3)."}
+    external_validity: {rating: moderate, note: "One event, short horizon; authors argue parent-country input reliance is common to foreign affiliates (Section 5.4)."}
+    transparency_reproducibility: {rating: moderate, note: "Restricted Census microdata; replication package on Harvard Dataverse but data access requires an RDC."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; academic and Fed funding only."}
+    neis_relevance: {rating: high, note: "Directly quantifies short-run substitutability of imported inputs, the parameter behind disruption-exposure claims."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Japanese affiliates differ systematically from controls (sector, intra-firm trade)."}
+    policy_endogeneity: {level: not_applicable, note: "No policy evaluated; shock is a natural disaster."}
+    reverse_causality: {level: low, note: "Earthquake is exogenous to US firm outcomes."}
+    omitted_variables: {level: some_concerns, note: "A direct ownership or parent-firm productivity channel cannot be fully separated from the input channel (Section 3.2, Appendix C.2)."}
+    pre_trend_violation: {level: low, note: "Event-study coefficients before March 2011 are close to zero (Figure 6)."}
+    anticipation_effects: {level: low, note: "Unanticipated disaster."}
+    treatment_heterogeneity: {level: some_concerns, note: "Standard errors widen sharply after the shock, reflecting heterogeneous timing and incidence."}
+    spillovers_to_controls: {level: some_concerns, note: "Competitors of Japanese firms may have gained sales (strategic behaviour noted in Section 5.3)."}
+    survivorship_bias: {level: low, note: "Firms with long runs of zero values dropped from structural sample, but short horizon limits exit."}
+    publication_bias: {level: unclear, note: "Single influential study; no replication on other shocks assessed here."}
+    model_dependence: {level: some_concerns, note: "Elasticities depend on nested CES form and calibrated capital share and rental rate (Table 3 Panel A)."}
+  us_applicability: {rating: high, note: "US plants and US data; directly informs how foreign-input disruptions reach US manufacturing, though the event is short-run and auto-heavy."}
+
+policy_cases: []
+
+findings:
+  - finding_id: boehm2019input-f1
+    policy_case_id: ""
+    research_question: "How strongly do disruptions to foreign input supply propagate to downstream domestic production?"
+    pillar: sectors
+    outcome_id: downstream_output_in_disruption
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "After the Tohoku shock, US affiliates of Japanese multinationals cut intermediate imports from Japan and their output proxy fell by a similar proportion within one to two months, recovering only after several months."
+    mechanism: "Relationship-specific, largely intra-firm imported inputs could not be replaced in the short run, so input loss translated almost one-for-one into lost output."
+    conditions: "Short-run (months) disruption of a single source country; firms with high cost shares of source-country inputs and intra-firm sourcing."
+    limitations: "Output proxied by North American exports; ownership and input-exposure channels hard to separate; automotive-heavy treated group; read the 2015 WP version."
+    design_features_tested: []
+    source_location: "Section 3.2, Figures 6-7, pp. 13-14 (CES WP 15-28)"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at CES WP 15-28 Section 3.2 and Figures 6-7, pp. 13-14 (input imports trough June 2011, N.A. exports trough May 2011, roughly one-for-one drop, back to trend by October 2011)"
+  - finding_id: boehm2019input-f2
+    policy_case_id: ""
+    research_question: "How substitutable are imported intermediate inputs in the short run?"
+    pillar: sectors
+    outcome_id: shock_propagation
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "Structural estimates put the short-run elasticity of substitution between Japanese and other materials at about 0.2 for Japanese affiliates and about 0.4-0.6 for other importers, and near zero between materials and capital/labour, far below the unit elasticity commonly assumed."
+    mechanism: "Low substitutability implies foreign shocks transmit through input-output links rather than being absorbed by switching suppliers."
+    conditions: "Within months of a shock; estimated on 550 firms accounting for most Japanese intermediate imports."
+    limitations: "Wide asymmetric bootstrap intervals for the materials vs capital/labour elasticity; depends on nested CES specification and calibrated parameters."
+    design_features_tested: []
+    source_location: "Section 4.4, p. 22, and Table 3 Panel B, p. 41 (CES WP 15-28)"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: content confirmed (0.2 for Japanese affiliates, 0.6 and 0.4 for others, 0.03 materials vs capital/labour, 550 firms, below commonly assumed unity); corrected source_location: Section 4.4 is on p. 22 and Table 3 on p. 41."
+  - finding_id: boehm2019input-f3
+    policy_case_id: ""
+    research_question: "Is the aggregate cross-border impact of a large single-country supply shock large?"
+    pillar: sectors
+    outcome_id: downstream_output_in_disruption
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "The aggregate dip in US manufacturing production after the shock was measurable but small, around one percentage point for total manufacturing and nearly two for durables, and Japanese imports recovered by July 2011."
+    mechanism: "Strong firm-level transmission concentrated in a small set of highly exposed firms translates into a modest, short-lived aggregate effect."
+    conditions: "A temporary natural-disaster shock with rapid recovery, unlike a sustained embargo."
+    limitations: "Aggregate series are descriptive with no counterfactual; the paper's aggregation argument is model-based."
+    design_features_tested: []
+    source_location: "Section 2.1, Figures 2-3, p. 6"
+    strategic_choices: [secure, watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: boehm2019input-e1
+    finding_id: boehm2019input-f2
+    outcome_measure: "Elasticity of substitution between Japanese imported materials and other materials"
+    treatment_measure: "Input disruption from the 2011 Tohoku earthquake"
+    estimate: 0.201
+    unit: "elasticity of substitution"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: 0.02
+    ci_upper: 0.43
+    ci_level: 0.95
+    significance: not_reported
+    sample_size: "105 Japanese multinational affiliates"
+    estimation_method: "Structural estimation of a nested CES production function using pre- and post-shock monthly data; bootstrap intervals"
+    specification: "Japanese multinationals column, Table 3 Panel B"
+    time_horizon: "Months following March 2011"
+    baseline: "Unit elasticity commonly assumed in the literature"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Short-run elasticity for firms with intra-firm source-country inputs; CES WP version, journal numbers may differ."
+    source_location: "Table 3, Panel B, row 1, col. 1, p. 41 (CES WP 15-28)"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: 0.201 [0.02, 0.43] 95 percent bootstrap CI, 105 firms confirmed at Table 3 Panel B; corrected page from p. 40 to p. 41."
+  - estimate_id: boehm2019input-e2
+    finding_id: boehm2019input-f2
+    outcome_measure: "Elasticity of substitution between materials aggregate and capital/labour aggregate"
+    treatment_measure: "Input disruption from the 2011 Tohoku earthquake"
+    estimate: 0.032
+    unit: "elasticity of substitution"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: 0.030
+    ci_upper: 0.673
+    ci_level: 0.95
+    significance: not_reported
+    sample_size: "105 Japanese multinational affiliates"
+    estimation_method: "Structural estimation of a nested CES production function; bootstrap intervals"
+    specification: "Japanese multinationals column, Table 3 Panel B"
+    time_horizon: "Months following March 2011"
+    baseline: "Unit elasticity commonly assumed"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Interval is very wide and asymmetric; treat the point estimate with caution."
+    source_location: "Table 3, Panel B, row 2, col. 1, p. 41 (CES WP 15-28)"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: 0.032 [0.030, 0.673] 95 percent bootstrap CI confirmed at Table 3 Panel B; corrected page from p. 40 to p. 41."

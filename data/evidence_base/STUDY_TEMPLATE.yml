@@ -1,0 +1,144 @@
+# NEIS Industrial Policy Evidence Base: one file per study, data/evidence_base/studies/<study_id>.yml
+# Controlled values come from config/evidence_base/ (vocab.yml and the CSVs). scripts/50 compiles these files into
+# the relational tables (studies, policy_cases, findings, effect_estimates, quality_assessments) and validates them.
+#
+# ID RULES
+#   study_id        first-author surname + year + first content word of title, lower case ascii: zwick2017tax
+#                   (the same convention as paper/references.bib; reuse a bib key when the study is already there)
+#   policy_case_id  <study_id>-pc<n>        finding_id  <study_id>-f<n>        estimate_id  <study_id>-e<n>
+#
+# HONESTY RULES (non-negotiable)
+#   * Never invent numbers. An effect estimate needs a source_location (page, table, figure, equation) you actually read.
+#     If you only saw the abstract, record the finding without an effect estimate.
+#   * Preserve the authors' units and estimand. Fill normalized_* only when the conversion is defensible.
+#   * AI extraction stops at verification_status: draft_extraction (or lower). source_checked is set only by a
+#     second, independent check against the source. researcher_verified and above are for named humans.
+#   * Record null, adverse and failed outcomes as their own findings. Do not let a positive headline hide them.
+#   * Write summaries in your own words. Short quotations (< 30 words) only, with location.
+
+study:
+  study_id: surname2020word
+  title: ""
+  authors: ["Surname, Given", "Surname, Given"]
+  year: 2020
+  journal_or_publisher: ""           # journal, WP series, publisher or agency
+  doi: ""                            # bare DOI, 10.xxxx/...; blank if none
+  working_paper_id: ""               # e.g. "NBER w12345"
+  url: ""                            # landing page of the version actually read
+  publication_status: journal_article   # vocab.publication_status
+  peer_review_status: peer_reviewed     # vocab.peer_review_status
+  related_versions:                  # other versions (WP vs published). Never a separate study record.
+    - {label: "NBER Working Paper 12345 (2018)", url: "", relation: earlier_working_paper}
+  summary: ""                        # 80-150 words, original analytical summary (not the abstract)
+  research_designs: [difference_in_differences]   # research_designs.csv ids; list every design used
+  primary_design: difference_in_differences
+  pillars: [tools]                   # vocab.pillars
+  themes: [additionality]            # vocab.cross_cutting_themes (optional)
+  countries: [USA]                   # ISO3; "WLD" for global, "EUU" for the EU
+  technologies: [manufacturing_general]   # technologies.csv ids
+  study_period: "1993-2010"
+  funding_conflicts: "Not reported"  # funding and disclosed conflicts, as stated in the paper
+  full_text_availability: open_working_paper_version   # vocab.full_text_availability
+  sources_consulted: ["https://..."] # every URL you read for this record
+  review_status: draft_extraction    # vocab.verification_statuses
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: ""}
+
+quality:                             # PROVISIONAL until reviewed by a researcher
+  assessed_by: ai_provisional
+  dimensions:                        # rating from vocab.quality_ratings + a one-line reason. Never a total score.
+    internal_validity: {rating: high, note: ""}
+    identification_strategy: {rating: high, note: ""}
+    measurement_quality: {rating: moderate, note: ""}
+    counterfactual_credibility: {rating: high, note: ""}
+    sample_coverage: {rating: high, note: ""}
+    statistical_uncertainty: {rating: high, note: ""}
+    robustness: {rating: high, note: ""}
+    external_validity: {rating: moderate, note: ""}
+    transparency_reproducibility: {rating: moderate, note: ""}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: ""}
+  bias_risks:                        # level from vocab.bias_levels; include every key, not_applicable where irrelevant
+    selection_bias: {level: some_concerns, note: ""}
+    policy_endogeneity: {level: low, note: ""}
+    reverse_causality: {level: low, note: ""}
+    omitted_variables: {level: some_concerns, note: ""}
+    pre_trend_violation: {level: low, note: ""}
+    anticipation_effects: {level: low, note: ""}
+    treatment_heterogeneity: {level: some_concerns, note: ""}
+    spillovers_to_controls: {level: unclear, note: ""}
+    survivorship_bias: {level: low, note: ""}
+    publication_bias: {level: unclear, note: ""}
+    model_dependence: {level: low, note: ""}
+  us_applicability: {rating: moderate, note: "Transferability to contemporary US industrial policy, kept separate from credibility."}
+
+policy_cases:
+  - policy_case_id: surname2020word-pc1
+    program: ""                      # the programme or intervention evaluated
+    legislation: []                  # optional: enabling laws/provisions, e.g. ["IRA 45X"], ["IIJA NEVI"], ["CHIPS Act"], ["ARP SLFRF"]
+    instrument_ids: [accelerated_depreciation]   # instrument_crosswalk.csv eb_instrument_id
+    objective: ""
+    rationales: [financial_market_failure]        # rationales.csv; use none_identified if the study shows none
+    rationale_evidence: ""           # does the study establish the rationale or merely assume it?
+    barriers: [high_cost_of_capital] # barrier_crosswalk.csv
+    country: USA
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition       # maturity_phases.csv
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""                          # only if reported
+    mrl: ""
+    global_vs_domestic_maturity: ""  # note where the country lags the global frontier
+    implementation_period: "2001-2004; 2008-2010"
+    policy_intensity: ""             # value, rate or budget, with units
+    eligibility: ""
+    conditionality: ""
+    design_features: [generosity, duration]      # vocab.design_features
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: surname2020word-f1
+    policy_case_id: surname2020word-pc1   # blank for purely theoretical findings with no policy case
+    research_question: ""            # the NEIS research question it answers
+    pillar: tools
+    outcome_id: capital_expenditure  # outcomes.csv
+    effect_sign: increase            # vocab.effect_sign
+    assessment: favourable           # vocab.assessment, relative to the stated objective. Write "null" WITH quotes (unquoted null = missing)
+    causal_designation: causal_quasi_experimental   # vocab.causal_designation; must match the study's designs
+    principal_result: ""             # one or two sentences, no numbers you did not read
+    mechanism: ""
+    conditions: ""                   # when the result applies
+    limitations: ""
+    design_features_tested: []       # [{feature: performance_conditionality, result: "..."}]
+    source_location: "Table 3, p. 230"
+    strategic_choices: [catch_up]    # vocab.strategic_choices the finding informs
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:                    # optional; only with a source location you read
+  - estimate_id: surname2020word-e1
+    finding_id: surname2020word-f1
+    outcome_measure: ""
+    treatment_measure: ""
+    estimate: 0.0
+    unit: ""                         # original unit as reported
+    estimate_type: observed_causal   # vocab.estimate_type
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null                   # e.g. 0.95
+    significance: p_lt_0.01          # vocab.significance
+    sample_size: ""
+    estimation_method: ""
+    specification: ""
+    time_horizon: ""
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 3, col. 2, p. 230"
+    verification_status: draft_extraction

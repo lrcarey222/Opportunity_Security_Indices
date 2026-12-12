@@ -1,0 +1,270 @@
+study:
+  study_id: amiti2019impact
+  title: "The Impact of the 2018 Tariffs on Prices and Welfare"
+  authors: ["Amiti, Mary", "Redding, Stephen J.", "Weinstein, David E."]
+  year: 2019
+  journal_or_publisher: "Journal of Economic Perspectives 33(4): 187-210"
+  doi: "10.1257/jep.33.4.187"
+  working_paper_id: ""
+  url: "https://pubs.aeaweb.org/doi/pdf/10.1257/jep.33.4.187"
+  publication_status: journal_article
+  peer_review_status: editor_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 25672 (2019), The Impact of the 2018 Trade War on U.S. Prices and Welfare", url: "https://www.nber.org/papers/w25672", relation: earlier_working_paper}
+  summary: >-
+    Uses monthly HTS10-by-country US import data for 2017-2018 to measure how the six waves of 2018 US tariffs
+    (washing machines, solar panels, Section 232 steel and aluminium, Section 301 China lists) moved prices,
+    quantities and welfare. Regressions of twelve-month changes on tariff changes, with product and country-year
+    fixed effects, find essentially no change in the pre-duty prices charged by foreign exporters, so the tariffs
+    were passed through fully to US importers and consumers. Import quantities in affected lines fell sharply. A
+    partial-equilibrium triangle calculation built on the estimated import-demand elasticity puts the 2018
+    deadweight loss at several billion dollars, on top of tariff revenue paid by US buyers. A Producer Price Index
+    regression shows US producers raised prices both because imported inputs cost more and because protection
+    let them follow foreign competitors' price rises. The paper treats the tariffs as exogenous and ignores
+    general-equilibrium, terms-of-trade, variety and uncertainty effects, which the authors say make the losses
+    conservative.
+  research_designs: [event_study, difference_in_differences, calibrated_model, descriptive_statistics]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [political_economy]
+  countries: [USA, CHN]
+  technologies: [steel, aluminium, solar, manufacturing_general]
+  study_period: "2017-2018"
+  funding_conflicts: "Not stated in the pages read. Amiti is at the Federal Reserve Bank of New York (views are the authors' own); no industry funding identified."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://pubs.aeaweb.org/doi/pdf/10.1257/jep.33.4.187"
+    - "https://api.openalex.org/works/doi:10.1257/jep.33.4.187"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via the batch link and confirmed via OpenAlex (JEP 33(4):187-210). Read the published open-access JEP PDF: introduction, Table 1 (p. 197), Table 2 (p. 200), Table 4 (p. 204) and the Conclusion (pp. 207-208). The variety-loss section and online appendix were not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Compares affected with unaffected HTS10 lines over twelve-month changes; credible for short-run pass-through, but rests on tariffs being uncorrelated with product-level shocks."}
+    identification_strategy: {rating: moderate, note: "Variation in tariff changes across products and countries with HTS10 and country-year fixed effects; authors state exogeneity as an assumption rather than testing it formally in the pages read."}
+    measurement_quality: {rating: moderate, note: "Unit values are a noisy proxy for prices; outliers trimmed; quantities missing where tariffs are prohibitive."}
+    counterfactual_credibility: {rating: moderate, note: "Unaffected products serve as the counterfactual; general-equilibrium spillovers to them are not captured."}
+    sample_coverage: {rating: high, note: "Universe of US imports by HTS10 and country, Jan 2017-Dec 2018 (petroleum excluded)."}
+    statistical_uncertainty: {rating: high, note: "Large samples, clustered standard errors reported; exporter-price coefficient precisely estimated near zero."}
+    robustness: {rating: moderate, note: "Footnote reports similar results with HS2-sector-year fixed effects; few other checks in the JEP version."}
+    external_validity: {rating: moderate, note: "Short-run (2018) effects of a large, uncertain, broad tariff episode; longer-run pass-through could differ."}
+    transparency_reproducibility: {rating: moderate, note: "Public Census/USITC data; online appendix referenced; code availability not checked."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: high, note: "Direct evidence on the domestic cost of broad tariffs used as an industrial and security tool."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Tariffed products were chosen by the administration, possibly where domestic competitors were weak or politically salient."}
+    policy_endogeneity: {level: some_concerns, note: "Exogeneity of tariff choice is assumed; product selection could correlate with import trends."}
+    reverse_causality: {level: low, note: "Tariff schedules set before the outcome window."}
+    omitted_variables: {level: some_concerns, note: "Product-specific demand or supply shocks coinciding with tariff waves would bias estimates."}
+    pre_trend_violation: {level: low, note: "Figure 4/5 event plots of affected versus unaffected lines are used to show the timing of the breaks."}
+    anticipation_effects: {level: some_concerns, note: "Authors note a surge of imports before wave 1 products were tariffed."}
+    treatment_heterogeneity: {level: some_concerns, note: "Average pass-through pools steel, appliances and China consumer goods; washing machines and solar panels are a small number of codes."}
+    spillovers_to_controls: {level: some_concerns, note: "Trade diversion to non-tariffed origins and products affects the control lines."}
+    survivorship_bias: {level: some_concerns, note: "Prohibitive tariffs drive quantities to zero, which drop out of log specifications (handled partly with inverse hyperbolic sine)."}
+    publication_bias: {level: low, note: "Consistent with independent estimates by Fajgelbaum et al. and Cavallo et al."}
+    model_dependence: {level: some_concerns, note: "Welfare numbers rely on linear-demand, perfect-competition, partial-equilibrium triangle formulae."}
+  us_applicability: {rating: high, note: "Directly measures US tariffs of the kind still in use (Sections 201, 232, 301); short-run horizon limits inference about long-run capacity effects."}
+
+policy_cases:
+  - policy_case_id: amiti2019impact-pc1
+    program: "2018 US import tariffs: Section 201 safeguards (washing machines, solar panels), Section 232 steel and aluminium, Section 301 tariffs on Chinese imports"
+    legislation: ["Trade Act of 1974 Section 201", "Trade Expansion Act of 1962 Section 232", "Trade Act of 1974 Section 301"]
+    instrument_ids: [tariff, safeguard]
+    objective: "Protect domestic producers from import competition, pressure China on trade practices and raise revenue."
+    rationales: [none_identified]
+    rationale_evidence: "The paper does not assess a market-failure or security rationale; it evaluates incidence and efficiency costs only."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [steel, aluminium, solar, manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2018 (six waves, Feb-Sep 2018)"
+    policy_intensity: "Tariffs of 10-50 percent on roughly $283 billion of US imports (p. 188)."
+    eligibility: "Product and origin lists set by USTR/Commerce."
+    conditionality: "None."
+    design_features: [targeting_precision, predictability]
+    complementary_policies: "None examined; retaliatory tariffs by China, EU, Mexico, Russia and Turkey on about $121 billion of US exports are described."
+    institutional_arrangements: "Executive action under trade statutes."
+
+findings:
+  - finding_id: amiti2019impact-f1
+    policy_case_id: amiti2019impact-pc1
+    research_question: "Who bears the cost of broad import tariffs: foreign exporters or domestic buyers?"
+    pillar: tools
+    outcome_id: consumer_prices
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Pre-duty prices charged by foreign exporters did not respond to the 2018 tariffs, so the duties were passed through essentially in full to US importers and consumers; no terms-of-trade gain was found."
+    mechanism: "Export supply appears close to perfectly elastic in the short run; the authors suggest uncertainty about whether tariffs would persist may have deterred exporters from cutting prices."
+    conditions: "Short run (twelve-month changes through December 2018), broad tariffs under high policy uncertainty."
+    limitations: "Unit values proxy prices; exogeneity of tariff choice assumed; longer-run pass-through not observed."
+    design_features_tested: []
+    source_location: "Table 1, col. 1, p. 197; text pp. 197-198"
+    strategic_choices: [secure, preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: amiti2019impact-f2
+    policy_case_id: amiti2019impact-pc1
+    research_question: "What was the efficiency cost of the 2018 tariffs?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Combining the estimated import-demand elasticity with observed tariff changes, the authors compute a cumulative 2018 deadweight loss of about $8.2 billion, rising to $1.4 billion a month by December, plus $15.6 billion of tariff revenue paid by US buyers. As a benchmark, if the tariffs saved 35,400 steel and aluminium jobs the deadweight loss per job would be about $232,000."
+    mechanism: "Lost consumer and importer surplus on reduced imports (Harberger triangles) with no offsetting terms-of-trade gain."
+    conditions: "Partial equilibrium, perfect competition; revenue treated as a transfer."
+    limitations: "Omits variety losses, supply-chain reorganisation costs, uncertainty costs and retaliation, which the authors say make it conservative; the per-job figure is an illustrative benchmark, not an estimate of jobs actually saved."
+    design_features_tested: []
+    source_location: "Table 2, p. 200; text pp. 200-201"
+    strategic_choices: [secure, preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: amiti2019impact-f3
+    policy_case_id: amiti2019impact-pc1
+    research_question: "How much trade did the tariffs redirect?"
+    pillar: tools
+    outcome_id: trade_diversion
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Imports in tariffed HTS10 lines fell sharply relative to untariffed lines; the authors' calculation implies a relative decline of about $132 billion a year, a large reorganisation of supply chains rather than evidence of reshoring."
+    mechanism: "Import demand elasticity of roughly -1.3 in quantities; some affected imports shifted to non-tariffed origins."
+    conditions: "2018 tariff waves; relative (not aggregate) import changes."
+    limitations: "Relative decline is consistent with any aggregate movement; whether domestic production replaced imports is not measured."
+    design_features_tested: []
+    source_location: "Table 1, cols. 2-5, p. 197; text pp. 198-199"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: amiti2019impact-f4
+    policy_case_id: amiti2019impact-pc1
+    research_question: "Do tariffs raise costs for downstream domestic manufacturers?"
+    pillar: tools
+    outcome_id: input_prices
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Producer prices rose faster in US industries more exposed to tariffed inputs (a cost-push channel) and in industries whose foreign competitors were tariffed (protected producers raised their own prices); the back-of-envelope total is about a 1 percent rise in manufacturing producer prices in 2018."
+    mechanism: "Higher imported-input costs partly passed on; reduced competitive pressure let protected firms raise markups."
+    conditions: "NAICS6 PPI industries, Jan 2017-Dec 2018."
+    limitations: "Partial equilibrium aggregation; input weights from the 2007 input-output table; wage effects ignored."
+    design_features_tested: []
+    source_location: "Table 4, panels A-B, p. 204; text pp. 203-205"
+    strategic_choices: [secure, preserve]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: amiti2019impact-e1
+    finding_id: amiti2019impact-f1
+    outcome_measure: "Twelve-month log change in foreign exporter (pre-duty) unit value"
+    treatment_measure: "Twelve-month log change in (1 + tariff)"
+    estimate: -0.012
+    unit: "elasticity (log points per log point)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.023
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "1,647,617 HTS10-country-month observations"
+    estimation_method: "OLS with HTS10 and country-year fixed effects, SEs clustered at HTS8"
+    specification: "Table 1, column 1"
+    time_horizon: "Twelve months, Jan 2017-Dec 2018"
+    baseline: "Untariffed HTS10-country lines"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Short-run incidence of broad US tariffs; long-run pass-through may differ."
+    source_location: "Table 1, col. 1, p. 197"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, col. 1, p. 197"
+  - estimate_id: amiti2019impact-e2
+    finding_id: amiti2019impact-f2
+    outcome_measure: "Cumulative deadweight welfare loss from US import tariffs, 2018"
+    treatment_measure: "2018 US tariff waves 1-6"
+    estimate: 8.2
+    unit: "billion current US dollars (calendar 2018)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Partial-equilibrium triangle using the Table 1 inverse-hyperbolic-sine quantity elasticity"
+    specification: "Table 2, column 1, Total row"
+    time_horizon: "2018"
+    baseline: "No 2018 tariff increases"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Conservative by the authors' account; excludes variety, uncertainty and retaliation costs."
+    source_location: "Table 2, col. 1, Total, p. 200"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, col. 1, Total, p. 200"
+  - estimate_id: amiti2019impact-e3
+    finding_id: amiti2019impact-f3
+    outcome_measure: "Twelve-month log change in US import quantity"
+    treatment_measure: "Twelve-month log change in (1 + tariff)"
+    estimate: -1.310
+    unit: "elasticity (log points per log point)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.090
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "1,647,617 HTS10-country-month observations"
+    estimation_method: "OLS with HTS10 and country-year fixed effects, SEs clustered at HTS8"
+    specification: "Table 1, column 2"
+    time_horizon: "Twelve months, Jan 2017-Dec 2018"
+    baseline: "Untariffed HTS10-country lines"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Excludes lines where imports went to zero; the inverse-hyperbolic-sine version (col. 3) is much larger."
+    source_location: "Table 1, col. 2, p. 197"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, col. 2, p. 197"
+  - estimate_id: amiti2019impact-e4
+    finding_id: amiti2019impact-f4
+    outcome_measure: "Twelve-month change in log industry Producer Price Index"
+    treatment_measure: "Import share x twelve-month change in log(1 + output tariff)"
+    estimate: 0.402
+    unit: "coefficient (log PPI change per unit of share-weighted log tariff change)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.198
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "8,088 observations, 337 NAICS6 industries"
+    estimation_method: "OLS with industry and time fixed effects, SEs clustered at BEA input-output level"
+    specification: "Table 4, panel A, output-tariff row (input-tariff coefficient 1.867, SE 0.697, in the same regression)"
+    time_horizon: "Twelve months, Jan 2017-Dec 2018"
+    baseline: "Industries with no tariff change on competing imports"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Markup response of protected US producers; sector mix of 2018 tariffs."
+    source_location: "Table 4, panel A, p. 204"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, panel A, p. 204"

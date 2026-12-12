@@ -1,0 +1,119 @@
+study:
+  study_id: felbermayr2013export
+  title: "Export Credit Guarantees and Export Performance: An Empirical Analysis for Germany"
+  authors: ["Felbermayr, Gabriel J.", "Yalcin, Erdal"]
+  year: 2013
+  journal_or_publisher: "The World Economy 36(8): 967-999"
+  doi: "10.1111/twec.12031"
+  working_paper_id: "ifo Working Paper 116"
+  url: "https://doi.org/10.1111/twec.12031"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "ifo Working Paper 116 (2011)", url: "https://www.econstor.eu/bitstream/10419/73818/1/IfoWorkingPaper-116.pdf", relation: earlier_working_paper}
+  summary: "Studies the German federal export credit guarantee scheme (Hermes cover) using a three-way panel of German exports by sector, destination country and year, with fixed effects for country-year, sector-year and country-sector pairs so that identification comes from within-pair changes in guarantee cover. The motivation is that financial frictions keep exports below efficient levels. According to the abstract, guarantees are robustly associated with higher exports, with some evidence of larger effects for destinations with weak financial institutions and for sectors more dependent on external finance. Only the abstract could be read, so magnitudes, fiscal cost, additionality and welfare are not recorded here."
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [additionality]
+  countries: [DEU]
+  technologies: [manufacturing_general]
+  study_period: "Not confirmed (abstract only)"
+  funding_conflicts: "Not reported in the abstract."
+  full_text_availability: abstract_only
+  sources_consulted: ["https://api.openalex.org/works/https://doi.org/10.1111/twec.12031", "https://ideas.repec.org/p/lmu/muenar/20348.html"]
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex/Crossref. Free WP copies (econstor, ifo.de) returned bot-challenge pages to automated download and were not bypassed; published version is paywalled. Recorded from the published abstract only; no effect estimates."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Abstract only; three-way fixed effects absorb much confounding but guarantee take-up is demand-driven."}
+    identification_strategy: {rating: low, note: "No exogenous source of variation described in the abstract; fixed-effects panel."}
+    measurement_quality: {rating: unclear, note: "Sectoral guarantee data; details not read."}
+    counterfactual_credibility: {rating: low, note: "Within-pair variation in guarantees, which exporters request when they expect to export."}
+    sample_coverage: {rating: unclear, note: "German exports by sector and destination; years not read."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Abstract claims robustness; not verified."}
+    external_validity: {rating: moderate, note: "One G7 export credit agency with a large manufacturing export base."}
+    transparency_reproducibility: {rating: unclear, note: "Not assessed."}
+    conflicts_of_interest: {rating: unclear, note: "Not assessed from abstract."}
+    neis_relevance: {rating: high, note: "Core evidence on export credit as a tool for allied market access."}
+  bias_risks:
+    selection_bias: {level: high, note: "Guarantees are applied for on specific deals, so cover and exports move together mechanically."}
+    policy_endogeneity: {level: some_concerns, note: "Cover policy by country risk responds to market conditions."}
+    reverse_causality: {level: high, note: "Export contracts generate guarantee applications."}
+    omitted_variables: {level: some_concerns, note: "Fixed effects absorb level differences, not deal-specific shocks."}
+    pre_trend_violation: {level: unclear, note: "Not a DiD design."}
+    anticipation_effects: {level: unclear, note: "Not assessed."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects reportedly larger where finance is weak."}
+    spillovers_to_controls: {level: unclear, note: "Not assessed."}
+    survivorship_bias: {level: unclear, note: "Not assessed."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: unclear, note: "Not assessed."}
+  us_applicability: {rating: moderate, note: "EXIM plays a smaller role in US exports than Hermes in German exports, but the instrument is comparable."}
+
+policy_cases:
+  - policy_case_id: felbermayr2013export-pc1
+    program: "German federal export credit guarantees (Hermes cover)"
+    legislation: []
+    instrument_ids: [export_credit]
+    objective: "Raise exports by offsetting credit-market imperfections"
+    rationales: [financial_market_failure]
+    rationale_evidence: "Assumed from prior literature on exporter financial frictions; the abstract tests heterogeneity by financial development consistent with it."
+    barriers: [limited_access_to_finance]
+    country: DEU
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Not confirmed"
+    policy_intensity: ""
+    eligibility: "German exporters"
+    conditionality: ""
+    design_features: [risk_sharing]
+    complementary_policies: ""
+    institutional_arrangements: "Federal government cover administered by Euler Hermes"
+
+findings:
+  - finding_id: felbermayr2013export-f1
+    policy_case_id: felbermayr2013export-pc1
+    research_question: "Do export credit guarantees increase exports?"
+    pillar: tools
+    outcome_id: exports
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "The abstract reports a robust positive association between guarantee cover and German sectoral exports after country-year, sector-year and country-sector fixed effects."
+    mechanism: "Guarantees relax exporters' and buyers' financing constraints."
+    conditions: "German exports, sector-destination panel."
+    limitations: "Abstract only; guarantees are deal-linked so the association cannot be read as additionality; no fiscal cost or welfare analysis recorded."
+    design_features_tested: []
+    source_location: "Published abstract, The World Economy 36(8), p. 967"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: abstract_reviewed
+  - finding_id: felbermayr2013export-f2
+    policy_case_id: felbermayr2013export-pc1
+    research_question: "Is the export effect of guarantees larger where credit constraints bind?"
+    pillar: tools
+    outcome_id: exports
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "The abstract reports only some evidence that the association is larger for destinations with weak financial institutions and for sectors relying more on external finance."
+    mechanism: "Consistent with guarantees mattering most where financial frictions are greatest."
+    conditions: "Heterogeneity by destination financial development and sectoral external-finance dependence."
+    limitations: "Described as some evidence, so the heterogeneity is weaker than the headline; magnitudes not read."
+    design_features_tested: [{feature: targeting_precision, result: "Suggestive larger effect where the financing barrier is larger."}]
+    source_location: "Published abstract, The World Economy 36(8), p. 967"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: abstract_reviewed
+
+effect_estimates: []

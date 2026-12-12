@@ -1,0 +1,180 @@
+study:
+  study_id: schmitz2025costs
+  title: "The costs of conditionality. IPCEIs and the constrained politics of EU industrial policy"
+  authors: ["Schmitz, Luuk", "Seidl, Timo", "Wuttke, Tobias"]
+  year: 2025
+  journal_or_publisher: "Competition & Change 30(2), 333-357 (online 2025, issue 2026)"
+  doi: "10.1177/10245294251320675"
+  working_paper_id: ""
+  url: "https://hdl.handle.net/21.11116/0000-0012-C032-A"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "OSF preprint", url: "https://osf.io/f63gd", relation: preprint}
+  summary: >-
+    A qualitative case study of the EU's Important Projects of Common European Interest (IPCEIs), multi-country state-aid packages for
+    microelectronics, batteries, hydrogen and cloud. Drawing on 18 interviews with Commission and member-state officials, consultants and
+    firms, plus documents and descriptive data on participants, the authors argue that the strict eligibility and compatibility
+    conditions attached to IPCEI aid carry real costs: multi-year approvals out of step with technology cycles, rules that exclude
+    mass production and deter frontier firms, participation skewed toward Germany and large firms, and workarounds such as early-start
+    letters and a shift to simpler subsidy routes (GBER, EU Chips Act, the US IRA). They trace these conditions to treaty, institutional
+    and ideational constraints on EU state aid rather than design principles. No outcome evaluation of the funded projects is made.
+  research_designs: [institutional_case_study, qualitative, descriptive_statistics]
+  primary_design: institutional_case_study
+  pillars: [institutions, tools]
+  themes: [interoperability, political_economy, additionality]
+  countries: [EUU, DEU, FRA]
+  technologies: [semiconductors, batteries, green_hydrogen]
+  study_period: "2018-2024"
+  funding_conflicts: "One author funded by the German Research Foundation (DFG no. 495011805) for some interview data; authors declare no conflicts of interest."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://api.openalex.org/works/doi:10.1177/10245294251320675"
+    - "https://api.crossref.org/works/10.1177/10245294251320675"
+    - "https://hdl.handle.net/21.11116/0000-0012-C032-A"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex/Crossref. Publisher PDF blocked automated download, so the published version (CC BY, MPIfG Journal Article repository copy) was read: abstract, introduction, cost-conditionality section (perverse outcomes, adverse selection, workarounds), conclusion, funding statement and interview appendix."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Interview-based process tracing; no comparison with outcomes under looser rules."}
+    identification_strategy: {rating: not_applicable, note: "Qualitative case study."}
+    measurement_quality: {rating: moderate, note: "18 interviews with a range of actors; descriptive participant data on SMEs and country shares."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual for what IPCEI projects would have achieved without the conditions."}
+    sample_coverage: {rating: moderate, note: "All ten approved IPCEIs covered descriptively; interviews weighted toward semiconductors and Germany."}
+    statistical_uncertainty: {rating: not_applicable, note: "No inference."}
+    robustness: {rating: low, note: "Single-case argument; interviewee selection not random."}
+    external_validity: {rating: low, note: "EU state-aid law context is specific; mechanisms (approval delay, admin burden, adverse selection) are general."}
+    transparency_reproducibility: {rating: moderate, note: "Interview list in appendix; transcripts not public."}
+    conflicts_of_interest: {rating: high, note: "No concern identified; academic authors with DFG funding."}
+    neis_relevance: {rating: high, note: "Direct evidence on costs of conditionality and on the EU's main joint industrial-policy instrument."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Interviewees selected for involvement; firms that dropped out may be more vocal."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimation."}
+    reverse_causality: {level: not_applicable, note: "No effect estimation."}
+    omitted_variables: {level: some_concerns, note: "German overrepresentation may reflect industrial structure as well as administrative capacity."}
+    pre_trend_violation: {level: not_applicable, note: "No trend design."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimation."}
+    treatment_heterogeneity: {level: some_concerns, note: "Costs likely differ across IPCEI waves and sectors."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Approved IPCEIs studied; abandoned proposals known only anecdotally (e.g., photovoltaics)."}
+    publication_bias: {level: unclear, note: "Argument-driven article."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: moderate, note: "Bears on CHIPS Act award conditions and DOE grant milestone processes; contrasts IPCEI burden with IRA tax credits. EU treaty constraints have no US analogue."}
+
+policy_cases:
+  - policy_case_id: schmitz2025costs-pc1
+    program: "Important Projects of Common European Interest (microelectronics, batteries, hydrogen, cloud), 2018-2024"
+    legislation: []
+    instrument_ids: [coordinated_public_finance, foak_project_support, applied_rd_grant]
+    objective: "Fund breakthrough innovation and first industrial deployment in strategic value chains across several member states while limiting competition distortions."
+    rationales: [coordination_failure, knowledge_spillovers, technological_option_value]
+    rationale_evidence: "Asserted in the IPCEI framework; aid requires a funding-gap analysis and positive spillovers, which the paper treats as conditions, not evidence."
+    barriers: [high_upfront_capital, technical_uncertainty, coordination_failure]
+    country: EUU
+    geographic_scale: regional_bloc
+    technologies: [semiconductors, batteries, green_hydrogen]
+    supply_chain_nodes: [Components, cross_stage]
+    technical_maturity: demonstration
+    commercial_maturity: first_commercial
+    industrial_maturity: first_commercial
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Projects must go beyond the global state of the art, which the EU often lags in semiconductors and batteries."
+    implementation_period: "2018-2024"
+    policy_intensity: ""
+    eligibility: "Multi-member-state projects; innovation beyond the global state of the art; aid only up to first industrial deployment, not mass production"
+    conditionality: "Funding-gap analysis, positive spillover commitments paid by the firm, multi-year progress reporting"
+    design_features: [eligibility, administrative_burden, firm_size, review_mechanism, competition_discipline]
+    complementary_policies: "GBER, Temporary Crisis and Transition Framework, EU Chips Act state aid as alternatives"
+    institutional_arrangements: "Member states fund and notify; European Commission DG COMP approves under Article 107(3)(b) TFEU; coordinator states (mainly Germany and France)"
+
+findings:
+  - finding_id: schmitz2025costs-f1
+    policy_case_id: schmitz2025costs-pc1
+    research_question: "Do strict ex-ante conditions undermine the objectives of joint industrial-policy projects?"
+    pillar: institutions
+    outcome_id: commercialization
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Approval took several years, out of step with fast technology cycles; the requirement to exceed the global state of the art repelled frontier firms (interviewees report Tesla left a battery IPCEI); and the cut-off at mass production led one semiconductor firm to discard a saleable test batch to protect eligibility."
+    mechanism: "Ex-ante conditions designed to limit distortion delay support and penalise commercial ramp-up."
+    conditions: "EU state-aid compatibility assessment under DG COMP."
+    limitations: "Interview evidence; no measure of how many projects were delayed or abandoned."
+    design_features_tested: [{feature: eligibility, result: "Exclusion of mass production and frontier-innovation threshold produced perverse outcomes."}]
+    source_location: "Section 'Perverse outcomes', pp. 344-345"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: schmitz2025costs-f2
+    policy_case_id: schmitz2025costs-pc1
+    research_question: "Do conditional joint instruments distribute support evenly across partner countries?"
+    pillar: institutions
+    outcome_id: gains_distribution_countries
+    effect_sign: mixed
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Administrative demands favour member states with capacity to coordinate: only Germany, France and once the Netherlands have coordinated; German firms take part in nine of ten IPCEIs and are overrepresented even relative to Germany's high state-aid spending; Spain's attempted photovoltaics IPCEI never materialised."
+    mechanism: "Adverse selection on administrative and fiscal capacity rather than on project merit."
+    conditions: "Member-state-funded aid under EU approval."
+    limitations: "Descriptive shares (Figure 3) plus interviews; industrial structure also explains German participation."
+    design_features_tested: [{feature: administrative_burden, result: "Burden concentrates participation in high-capacity states."}]
+    source_location: "Section 'Adverse selection', pp. 345-346; Figure 3, p. 346"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: schmitz2025costs-f3
+    policy_case_id: schmitz2025costs-pc1
+    research_question: "Do conditions screen out smaller firms?"
+    pillar: institutions
+    outcome_id: firm_entry_exit
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "SMEs make up a small share of direct participants and several firms dropped out over reporting and spillover obligations; one firm put its participation cost at 700,000-800,000 euro, and officials concede the instrument does not suit SMEs."
+    mechanism: "Fixed compliance costs exceed the value of aid for small projects."
+    conditions: "IPCEI notification and request-for-information process."
+    limitations: "Interviews and descriptive participant counts (Figure 4); aid amounts by firm not analysed."
+    design_features_tested: [{feature: firm_size, result: "Large firms dominate participation despite SME goals."}]
+    source_location: "Section 'Adverse selection', pp. 346-348; Figure 4, p. 347"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: schmitz2025costs-f4
+    policy_case_id: schmitz2025costs-pc1
+    research_question: "How do firms work around demanding conditions, and what does that imply for additionality?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "The early start mechanism lets firms invest at their own risk before approval; an executive said IPCEI projects would be dead without it. The authors note that investing before aid technically signals the aid was not needed, undermining the funding-gap test."
+    mechanism: "Speed needs force a workaround that contradicts the additionality condition."
+    conditions: "Introduced by the German Economy Ministry in the first IPCEI; later common."
+    limitations: "No data on how many projects used early start or would have proceeded anyway."
+    design_features_tested: []
+    source_location: "Section 'Workarounds', p. 348"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: schmitz2025costs-f5
+    policy_case_id: schmitz2025costs-pc1
+    research_question: "Do burdensome conditional instruments lose out to simpler subsidies at home and abroad?"
+    pillar: institutions
+    outcome_id: investment_displacement
+    effect_sign: mixed
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Firms and officials report shifting to simpler routes (US IRA tax credits, EU Chips Act aid, higher GBER thresholds); a Commission official acknowledged a subsidy race, and the authors warn IPCEIs risk becoming irrelevant when other instruments carry lower conditionality costs."
+    mechanism: "Firms arbitrage across jurisdictions and instruments toward the lowest compliance cost."
+    conditions: "Post-IRA period (2022-2024)."
+    limitations: "Interview statements; no investment-location data."
+    design_features_tested: [{feature: administrative_burden, result: "High burden pushes firms to alternative, less coordinated instruments."}]
+    source_location: "Section 'Workarounds', pp. 348-349"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates: []

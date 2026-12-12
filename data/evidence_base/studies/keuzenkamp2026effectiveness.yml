@@ -1,0 +1,272 @@
+study:
+  study_id: keuzenkamp2026effectiveness
+  title: "The effectiveness of green place-based industrial policy: Evidence from the Inflation Reduction Act"
+  authors: ["Keuzenkamp, Joep", "Mazza, Jacopo", "Rijkers, Bob", "Stapleton, Katherine"]
+  year: 2026
+  journal_or_publisher: "Proceedings of the National Academy of Sciences 123(33): e2600276123"
+  doi: "10.1073/pnas.2600276123"
+  working_paper_id: "World Bank Policy Research Working Paper 11337"
+  url: "https://documents.worldbank.org/curated/en/099833003192616654/pdf/IDU-268c63ca-77f6-4bc6-a37f-fd3ef19849e2.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "World Bank Policy Research Working Paper 11337 (March 2026), 'Is Place-Based Green Industrial Policy Effective? Evidence from the Inflation Reduction Act'", url: "https://ideas.repec.org/p/wbk/wbrwps/11337.html", relation: earlier_working_paper}
+  summary: "Evaluates the IRA Energy Community bonus, a 10-point ITC adder (or 10 percent PTC adder) for clean-power projects in fossil-dependent, high-unemployment areas or near closed coal assets. Using tract-level Clean Investment Monitor data, Lightcast vacancy text and county election returns in a non-absorbing difference-in-differences (de Chaisemartin-d'Haultfoeuille) design through 2024, it finds a large relative rise in the probability of solar investment but no wind response, consistent with the bonus being worth much more to ITC-claiming solar than PTC-claiming wind. Labour effects are small: no detectable change in QCEW employment and a marginally significant rise in the solar share of vacancies. No change in Republican vote share. Back-of-envelope fiscal cost per vacancy is high relative to manufacturing place-based schemes, while fiscal cost per tonne of CO2 is low. The bonus steered investment location; it did not visibly create jobs or political constituencies in the short run."
+  research_designs: [difference_in_differences, event_study, calibrated_model]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [place_based, additionality, political_economy]
+  countries: [USA]
+  technologies: [solar, wind, clean_energy_general]
+  study_period: "2018-2024 (investment and vacancies); presidential elections 2000-2024"
+  funding_conflicts: "World Bank research support budget and the Umbrella Facility for Trade trust fund (Netherlands, Norway, Sweden, Switzerland, UK); no conflicts disclosed in the WP version."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://ideas.repec.org/p/wbk/wbrwps/11337.html", "https://documents.worldbank.org/curated/en/099833003192616654/pdf/IDU-268c63ca-77f6-4bc6-a37f-fd3ef19849e2.pdf", "https://api.crossref.org/works/10.1073/pnas.2600276123"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via the RePEc link in the batch list and Crossref (PNAS metadata and abstract, CC BY-NC-ND). PNAS full text was behind a bot check, so the World Bank PRWP 11337 (March 2026) PDF was read: abstract, introduction, Sections 2, 5-7, Online Appendix A.1 (Table A.1) and C.1 (Table A3). All page and table locations refer to the WP; the PNAS version may renumber or revise them."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Credible DiD for solar; Table A3 shows some significant solar placebo leads (t-6, t-1) and wind placebos are significant throughout, so parallel trends are not clean."}
+    identification_strategy: {rating: moderate, note: "EC status depends on fossil employment and unemployment thresholds, not random; estimator handles switching treatment."}
+    measurement_quality: {rating: moderate, note: "Investment is a tract-quarter extensive-margin dummy; labour demand is a keyword vacancy share, not jobs; county-level labour treatment coded if any tract qualifies."}
+    counterfactual_credibility: {rating: moderate, note: "Non-EC tracts as controls; matching and level specifications give similar solar results."}
+    sample_coverage: {rating: high, note: "National tract-level coverage of utility-scale clean investment 2018-2024."}
+    statistical_uncertainty: {rating: moderate, note: "Clustered SEs; labour estimate only p<0.10; appendix table rounds coefficients to 3 decimals."}
+    robustness: {rating: moderate, note: "Matching, levels, spillover rings; political null robust across samples per authors."}
+    external_validity: {rating: moderate, note: "Two years of a specific US bonus during a period of credible commitment; mature utility-scale solar."}
+    transparency_reproducibility: {rating: high, note: "World Bank verified reproducibility package."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Direct ex-post test of IRA place-based targeting on investment, jobs, fiscal cost and politics."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Designation follows local fossil employment and unemployment, which may correlate with siting trends."}
+    policy_endogeneity: {level: some_concerns, note: "Annual re-designation depends on unemployment, which investment could itself affect."}
+    reverse_causality: {level: low, note: "Investment unlikely to drive designation within the short window except via unemployment."}
+    omitted_variables: {level: some_concerns, note: "Grid interconnection and resource quality not explicitly controlled beyond unit FE."}
+    pre_trend_violation: {level: some_concerns, note: "Some significant solar placebo leads and pervasive wind placebo significance in Table A3; national voting sample shows pre-trends."}
+    anticipation_effects: {level: some_concerns, note: "Projects already in the pipeline could have been relocated or relabelled."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effect differs sharply by technology (solar vs wind)."}
+    spillovers_to_controls: {level: low, note: "Neighbour-ring tests find no investment displacement."}
+    survivorship_bias: {level: not_applicable, note: "Area-level panel."}
+    publication_bias: {level: unclear, note: "Reports nulls prominently."}
+    model_dependence: {level: some_concerns, note: "Cost per vacancy and per tonne rest on assumed CAPEX, capacity factors, lifetime and an inframarginality share."}
+  us_applicability: {rating: high, note: "US policy evaluated directly; relevant to IRA bonus design and any successor place-based adders."}
+
+policy_cases:
+  - policy_case_id: keuzenkamp2026effectiveness-pc1
+    program: "IRA Energy Community bonus credit for clean electricity projects"
+    legislation: ["IRA 45 energy community bonus", "IRA 48 energy community bonus"]
+    instrument_ids: [place_based_incentive, investment_tax_credit, production_tax_credit]
+    objective: "Redirect renewable investment and job creation to fossil-dependent, economically distressed areas."
+    rationales: [distributional_regional, environmental_externalities]
+    rationale_evidence: "Assumed from the legislation; the study tests outcomes, not the existence of the regional market failure."
+    barriers: [operating_cost_disadvantage, high_upfront_capital]
+    country: USA
+    geographic_scale: subnational
+    technologies: [solar, wind]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Utility-scale solar and onshore wind are mature in the US; module manufacturing lags but is outside this policy."
+    implementation_period: "2022-2024 (analysis window)"
+    policy_intensity: "+10 percentage points ITC (30 to 40 percent) or +$2.75/MWh PTC; a 33 percent increase in ITC value vs 10 percent for PTC (WP p. 5)"
+    eligibility: "Brownfield sites; MSAs/non-MSAs with fossil employment >=0.17 percent or fossil tax revenue >=25 percent and above-average unemployment; tracts with coal mine or coal-unit closures."
+    conditionality: "Full rates require prevailing wage and apprenticeship compliance for projects above 1 MW."
+    design_features: [geographic_restriction, generosity, technology_neutrality, eligibility]
+    complementary_policies: "Base IRA ITC/PTC, domestic content bonus (not spatially varying)."
+    institutional_arrangements: "Tax credits administered by Treasury/IRS; transferable or direct pay; annual designation updates."
+
+findings:
+  - finding_id: keuzenkamp2026effectiveness-f1
+    policy_case_id: keuzenkamp2026effectiveness-pc1
+    research_question: "Did place-based clean energy bonuses shift where renewable investment happens?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Energy Community status raised the probability of a tract receiving solar investment by 0.14 percentage points, about 144 percent of the counterfactual level, with effects growing over time; neighbour-ring tests show no displacement from adjacent tracts."
+    mechanism: "The 10-point ITC adder lowers capital cost for solar, which mostly claims the ITC."
+    conditions: "Utility-scale solar, 2022-2024, during credible policy commitment."
+    limitations: "Extensive-margin dummy; some significant placebo leads in Table A3; large relative effect on a small base."
+    design_features_tested: [{feature: geographic_restriction, result: "Spatial adder steered solar investment into designated areas."}]
+    source_location: "Section 6, p. 15; Figure 2a, p. 16; Online Appendix Table A3 col. 1"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 6, p. 15 (0.14 pp, 144 percent, growing effect, no displacement per Appendix C.5), Figure 2a p. 16 and Online Appendix Table A3 col. 1 (pooled AVSQ 0.001***; placebo leads 6pl and 1pl significant)"
+  - finding_id: keuzenkamp2026effectiveness-f2
+    policy_case_id: keuzenkamp2026effectiveness-pc1
+    research_question: "Does instrument design determine which technologies respond to place-based adders?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Wind investment showed no systematic response to the bonus; post-treatment estimates resemble pre-treatment ones. The authors attribute this to wind choosing the PTC, where the adder is worth proportionally less."
+    mechanism: "Credit choice: the adder raises the ITC by a third but the PTC by only a tenth."
+    conditions: "Onshore wind 2022-2024."
+    limitations: "Wind placebos are significant across many leads, so the design is weak for wind in either direction; mechanism is the authors' interpretation, not tested."
+    design_features_tested: [{feature: generosity, result: "Proportionally smaller adder on the PTC coincides with no wind response."}]
+    source_location: "Section 6, p. 15; Figure 2b, p. 16; Section 2.2, p. 5"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 6, p. 15 (authors interpret wind as no effect because similar values appear pre-treatment; credit-choice explanation) and Figure 2b p. 16; note Table A3 col. 2 pooled wind AVSQ is 0.000*** with significant leads, as the limitations say"
+  - finding_id: keuzenkamp2026effectiveness-f3
+    policy_case_id: keuzenkamp2026effectiveness-pc1
+    research_question: "Do place-based deployment subsidies create local jobs?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "No detectable effect on QCEW total, renewable or construction employment; the solar share of job vacancies rose by 0.033 percentage points (about 29 percent of the counterfactual mean), significant only at 10 percent; wind vacancies unaffected."
+    mechanism: "Low labour intensity and temporary construction work in utility-scale renewables."
+    conditions: "Short run (to end-2024), county-level labour data."
+    limitations: "Vacancies are postings, not hires; county coding attenuates; possible longer-run effects not observed."
+    design_features_tested: []
+    source_location: "Section 6, pp. 16-17; Figure 2c-e, p. 16; Online Appendix C.8"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 6, pp. 16-17 (QCEW total, Y02E10 and construction nulls; solar vacancies +0.033 pp, p < 0.10, 29 percent; wind null) and Figure 2c-e p. 16"
+  - finding_id: keuzenkamp2026effectiveness-f4
+    policy_case_id: keuzenkamp2026effectiveness-pc1
+    research_question: "Does place-based green industrial policy build political support?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "No significant change in Republican presidential vote share in designated Rust Belt counties through 2024, and no change in county climate-policy attitudes."
+    mechanism: "Local economic gains too small to move voting within the horizon."
+    conditions: "Rust Belt sample (national sample shows pre-trends); single post-period election."
+    limitations: "Single post period; coarse county outcome; voting is a distant proxy for policy durability."
+    design_features_tested: []
+    source_location: "Section 6, p. 17; Figure 2f, p. 16; Online Appendix C.9-C.10"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: keuzenkamp2026effectiveness-f5
+    policy_case_id: keuzenkamp2026effectiveness-pc1
+    research_question: "What is the fiscal cost per job of place-based clean energy support?"
+    pillar: tools
+    outcome_id: cost_per_job
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Back-of-envelope fiscal cost is about $275,669 per additional solar vacancy for the bonus alone and about $1.1 million counting ITC plus bonus, which the authors judge high relative to manufacturing place-based programmes."
+    mechanism: "Capital-intensive, labour-light projects generate few jobs per subsidy dollar."
+    conditions: "2023-2024 EC solar projects; vacancy count from a marginally significant DiD estimate."
+    limitations: "Divides full fiscal outlay (including inframarginal projects) by vacancies, not jobs; ignores longer-run or dynamic benefits."
+    design_features_tested: []
+    source_location: "Online Appendix A.1.2 and Table A.1 Panel B"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Online Appendix A.1.2 and Table A.1 Panel B ($275,669 EC only; $1,102,676 ITC+EC; full outlay not inframarginality-adjusted) and Section 6 p. 17 (cost per vacancy high)"
+  - finding_id: keuzenkamp2026effectiveness-f6
+    policy_case_id: keuzenkamp2026effectiveness-pc1
+    research_question: "Is place-based deployment support cost-effective for its environmental objective?"
+    pillar: tools
+    outcome_id: cost_per_emissions
+    effect_sign: not_applicable
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "Inframarginality-adjusted government cost of the bonus is roughly $5-11 per tCO2 (bonus alone) and $21-42 per tCO2 (ITC plus bonus), well below the EPA social cost of carbon and below reported EV and rooftop-solar subsidy costs."
+    mechanism: "Mature utility-scale solar displaces fossil generation at low incremental subsidy."
+    conditions: "Assumed 127 MW plant, 20-year life, 15-30 percent capacity factor, fixed grid carbon intensity."
+    limitations: "Strong assumptions; fiscal not social cost; ignores innovation rationale that may justify higher costs for less mature technologies."
+    design_features_tested: []
+    source_location: "Online Appendix A.1.1 and Table A.1 Panel A"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: keuzenkamp2026effectiveness-e1
+    finding_id: keuzenkamp2026effectiveness-f1
+    outcome_measure: "Probability a census tract receives solar investment in a quarter"
+    treatment_measure: "Energy Community designation (AVSQ effect)"
+    estimate: 0.14
+    unit: "percentage points (144 percent of counterfactual mean)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "US census tracts, quarterly 2018-2024"
+    estimation_method: "de Chaisemartin-d'Haultfoeuille DiD for non-absorbing treatment"
+    specification: "Tract-level, SEs clustered by tract; WP version"
+    time_horizon: "Up to 10 quarters post designation"
+    baseline: "Counterfactual mean as defined in footnote 9"
+    geography: USA
+    technology: solar
+    transferability: "Mature utility-scale solar under a 30 percent base ITC."
+    source_location: "Section 6, p. 15 (point estimate); Online Appendix Table A3 col. 1 (significance of pooled AVSQ)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 6, p. 15 (0.14 pp, 144 percent) and Online Appendix Table A3 col. 1 (pooled AVSQ 0.001***, SE clustered by tract, effects 1-10 quarters)"
+  - estimate_id: keuzenkamp2026effectiveness-e2
+    finding_id: keuzenkamp2026effectiveness-f3
+    outcome_measure: "Solar share of county job vacancies"
+    treatment_measure: "Energy Community designation"
+    estimate: 0.033
+    unit: "percentage points (about 29 percent of counterfactual mean)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "US counties, quarterly"
+    estimation_method: "de Chaisemartin-d'Haultfoeuille DiD"
+    specification: "County-level, SEs clustered by county; Lightcast vacancy text"
+    time_horizon: "2022-2024"
+    baseline: "Counterfactual mean"
+    geography: USA
+    technology: solar
+    transferability: "Vacancy postings, not employment."
+    source_location: "Section 6, p. 17; Figure 2d, p. 16"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: value, significance (p < 0.10) and 29 percent confirmed, but the text is on p. 17, not p. 16 (p. 16 is the Figure 2 page); source_location corrected"
+  - estimate_id: keuzenkamp2026effectiveness-e3
+    finding_id: keuzenkamp2026effectiveness-f5
+    outcome_measure: "Fiscal cost per additional solar vacancy, EC bonus only"
+    treatment_measure: "EC bonus outlay ($2.872bn) over 10,418 implied vacancies"
+    estimate: 275669
+    unit: "US dollars per vacancy"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "504 EC solar projects, 2023-2024"
+    estimation_method: "Back-of-envelope from DiD estimate and project CAPEX"
+    specification: "EC bonus = 10 percent of $28.72bn CAPEX; ITC+EC alternative gives about $1.1m per vacancy"
+    time_horizon: "2023-2024"
+    baseline: ""
+    geography: USA
+    technology: solar
+    transferability: "Short-run, vacancies not jobs."
+    source_location: "Online Appendix Table A.1 Panel B and Section A.1.2"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Online Appendix A.1.2 and Table A.1 Panel B ($2.872bn / 10,418 vacancies = $275,669; 504 projects, $28.72bn CAPEX)"

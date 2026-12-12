@@ -1,0 +1,139 @@
+study:
+  study_id: lerner1999government
+  title: "The Government as Venture Capitalist: The Long-Run Impact of the SBIR Program"
+  authors: ["Lerner, Josh"]
+  year: 1999
+  journal_or_publisher: "Journal of Business"
+  doi: "10.1086/209616"
+  working_paper_id: ""
+  url: "https://doi.org/10.1086/209616"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 5753 (1996), 'The Government as Venture Capitalist: The Long-Run Effects of the SBIR Program'", url: "https://doi.org/10.3386/w5753", relation: earlier_working_paper}
+  summary: "Lerner compares firms that won Small Business Innovation Research awards, drawn from a General Accounting Office database, with a matched set of non-awardee firms and tracks growth over roughly a decade. Awardees grew faster on average, but the advantage appears only for firms located in zip codes with substantial venture capital activity and is more pronounced in high-technology industries. Firms with multiple awards did not perform better. The author reads the pattern as consistent with awards certifying firm quality to outside investors, and also with distortions in how awards are allocated. Only the abstracts of the journal and working-paper versions were read for this record, so design details and magnitudes are not recorded."
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [additionality, place_based, political_economy]
+  countries: [USA]
+  technologies: [manufacturing_general]
+  study_period: "SBIR awards from 1983; growth tracked over about ten years"
+  funding_conflicts: "Not reported (full text not read)"
+  full_text_availability: paywalled_not_read
+  sources_consulted:
+    - "https://api.openalex.org/works/doi:10.1086/209616"
+    - "https://api.openalex.org/works/doi:10.3386/w5753"
+    - "https://econpapers.repec.org/RePEc:ucp:jnlbus:v:72:y:1999:i:3:p:285-318"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex, Crossref and web search. Journal version paywalled (JSTOR). The open NBER WP 5753 PDF could not be retrieved on 2026-12-09 (NBER site down / bot check), so only the journal and WP abstracts were read. No effect estimates recorded. Re-extract from the NBER WP when reachable."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Matched comparison without a design that addresses selection of awardees on unobservables (from abstract)."}
+    identification_strategy: {rating: low, note: "Matching on observables; award selection likely related to firm quality."}
+    measurement_quality: {rating: unclear, note: "Growth measures not read."}
+    counterfactual_credibility: {rating: low, note: "Matched non-awardees may differ in quality the agencies observe."}
+    sample_coverage: {rating: unclear, note: "GAO database of awardees; coverage not read."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: moderate, note: "Multi-agency US program in the 1980s-90s."}
+    transparency_reproducibility: {rating: unclear, note: "Not read."}
+    conflicts_of_interest: {rating: unclear, note: "Not read."}
+    neis_relevance: {rating: high, note: "Classic evaluation of the largest US public early-stage financing program, with place-based heterogeneity and award-allocation distortions."}
+  bias_risks:
+    selection_bias: {level: high, note: "Agencies select stronger firms; matching cannot fully address this."}
+    policy_endogeneity: {level: some_concerns, note: "Firms apply when they have promising projects."}
+    reverse_causality: {level: some_concerns, note: "Growth prospects may drive award receipt."}
+    omitted_variables: {level: high, note: "Firm quality and local ecosystem unobserved."}
+    pre_trend_violation: {level: unclear, note: "Not read."}
+    anticipation_effects: {level: unclear, note: "Not read."}
+    treatment_heterogeneity: {level: high, note: "Effect confined to VC-active areas per abstract."}
+    spillovers_to_controls: {level: unclear, note: "Not read."}
+    survivorship_bias: {level: unclear, note: "Long-run growth of firms; handling of exits not read."}
+    publication_bias: {level: unclear, note: "No assessment possible."}
+    model_dependence: {level: unclear, note: "Not read."}
+  us_applicability: {rating: moderate, note: "US program still operating, but 1980s-90s cohort and pre-reform award rules; credibility is the main limit, not transferability."}
+
+policy_cases:
+  - policy_case_id: lerner1999government-pc1
+    program: "Small Business Innovation Research (SBIR) program, multi-agency"
+    instrument_ids: [applied_rd_grant]
+    objective: "Finance early-stage R&D at small high-technology firms and spur commercialisation."
+    rationales: [financial_market_failure, information_asymmetry]
+    rationale_evidence: "Assumed; the abstract interprets results as consistent with certification of firm quality, which presupposes information asymmetry."
+    barriers: [limited_access_to_finance, technical_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: prototype
+    commercial_maturity: prototype
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1983-1997"
+    policy_intensity: "Over USD 7 billion to small high-technology firms 1983-1997 (journal abstract)"
+    eligibility: "US small businesses"
+    conditionality: ""
+    design_features: [competitive_allocation, firm_size]
+    complementary_policies: "Local private venture capital markets"
+    institutional_arrangements: "Set-aside of federal agency extramural R&D budgets"
+
+findings:
+  - finding_id: lerner1999government-f1
+    policy_case_id: lerner1999government-pc1
+    research_question: "Do SBIR awards accelerate small-firm growth?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "SBIR awardees grew significantly faster than matched non-awardee firms over about ten years, with stronger effects in high-technology industries."
+    mechanism: "Author suggests awards certify firm quality to outside investors."
+    conditions: "Only in zip codes with substantial venture capital activity (see f2)."
+    limitations: "Abstract-only reading; the abstract says 'grew' without naming the growth measure; matched comparison does not rule out selection of better firms."
+    design_features_tested: []
+    source_location: "Journal abstract, p. 285"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: abstract_reviewed
+    check_note: "could not check: journal full text paywalled and NBER WP 5753 not retrievable; AI second-pass 2026-12-09 found the wording consistent with the journal and WP abstracts (OpenAlex)"
+  - finding_id: lerner1999government-f2
+    policy_case_id: lerner1999government-pc1
+    research_question: "Do R&D grants work without a local private finance ecosystem?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "The growth advantage of awardees was confined to firms in zip codes with substantial venture capital activity; elsewhere awardees did not outperform."
+    mechanism: "Grants appear to complement, not substitute for, local venture finance."
+    conditions: "Firms outside VC-active areas."
+    limitations: "Abstract-only reading; associational."
+    design_features_tested: []
+    source_location: "Journal abstract, p. 285; NBER WP 5753 abstract"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "could not check: journal full text paywalled and NBER WP 5753 not retrievable; AI second-pass 2026-12-09 found the wording consistent with the journal and WP abstracts (OpenAlex)"
+  - finding_id: lerner1999government-f3
+    policy_case_id: lerner1999government-pc1
+    research_question: "Does repeated R&D grant support raise firm performance?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Receiving multiple awards was not associated with any further increase in performance; the author notes the pattern is consistent with distortions in the award process."
+    mechanism: "Possible capture by repeat award winners rather than growth-oriented firms."
+    conditions: ""
+    limitations: "Abstract-only reading; the distortion interpretation is the author's, not tested here."
+    design_features_tested: [{feature: competitive_allocation, result: "Repeat awards bring no additional performance gain; possible allocation distortion."}]
+    source_location: "Journal abstract, p. 285"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "could not check: journal full text paywalled and NBER WP 5753 not retrievable; AI second-pass 2026-12-09 found the wording consistent with the journal and WP abstracts (OpenAlex)"

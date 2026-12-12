@@ -1,0 +1,207 @@
+# NEIS Industrial Policy Evidence Base record (wave 3, batch AE). AI draft extraction; not source-checked.
+study:
+  study_id: seel2024clean
+  title: "A Clean Energy Deployment Baseline for the Energy Community and Low-Income Tax Credit Bonuses"
+  authors: ["Seel, Joachim", "Moyce, Mel", "Forrester, Sydney"]
+  year: 2024
+  journal_or_publisher: "Lawrence Berkeley National Laboratory, Energy Markets and Policy Department"
+  doi: ""
+  working_paper_id: ""
+  url: "https://eta-publications.lbl.gov/publications/clean-energy-deployment-baseline"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: "Slide-deck baseline of where US wind, solar and storage capacity was built and proposed relative to the IRA's energy-community (EC) bonus areas, before and after the bonus existed. Using EIA and LBNL project data and interconnection-queue records, the authors find that about half of utility-scale solar built since 2021, and 45-50 per cent of queued clean capacity, was already in what are now ECs, and that the EC share of new building and of 2023 queue entries was stable (solar, storage) or slightly lower (wind) after the IRA. EC solar projects were already cheaper to build, so the bonus widened an existing cost advantage. Withdrawal rates fell after the IRA everywhere, with no significant EC-specific change. The authors stress that development lead times of 4-6 years make it too early to detect siting responses."
+  research_designs: [descriptive_statistics, observational_regression]
+  primary_design: descriptive_statistics
+  pillars: [tools]
+  themes: [place_based, additionality]
+  countries: [USA]
+  technologies: [solar, wind, batteries]
+  study_period: "2010-2024 H1 (built capacity); interconnection queues to end-2023"
+  funding_conflicts: "Funded by the US Department of Energy Solar Energy Technologies Office and Wind Energy Technologies Office (contract DE-AC02-05CH11231). DOE administered IRA programmes; no specific conflict identified."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://eta-publications.lbl.gov/publications/clean-energy-deployment-baseline"
+    - "https://eta-publications.lbl.gov/sites/default/files/2024-12/berkeley_lab_2024.12_clean_energy_deployment_basline_for_ec_and_lic_bonuses_final.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located from the wave-3 request list (NR-142); read the December 2024 LBNL slide deck (51 pp.), slides 4, 10-11, 14, 26, 28, 32, 34, 42-43. Page numbers are PDF slide numbers."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Before/after shares with no comparison design; the authors themselves say it is too early to test siting effects."}
+    identification_strategy: {rating: very_low, note: "Descriptive baseline; simple regressions on capex and withdrawal rates only."}
+    measurement_quality: {rating: moderate, note: "Good project and queue data; EC definitions applied retroactively and change annually; 2023 capex data preliminary."}
+    counterfactual_credibility: {rating: low, note: "Pre-IRA siting shares as the implicit counterfactual."}
+    sample_coverage: {rating: high, note: "National utility-scale, distributed and queued capacity."}
+    statistical_uncertainty: {rating: low, note: "Few significance tests; LCOE samples small (74 solar, 19 wind projects)."}
+    robustness: {rating: low, note: "No alternative specifications reported."}
+    external_validity: {rating: moderate, note: "National, but only the first 1.5 years after guidance."}
+    transparency_reproducibility: {rating: moderate, note: "Data sources and methods described; no code."}
+    conflicts_of_interest: {rating: high, note: "No concern identified; DOE-funded national lab."}
+    neis_relevance: {rating: high, note: "Baseline for inframarginality of a place-based bonus credit."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "EC areas differ systematically (resources, land, grid access)."}
+    policy_endogeneity: {level: some_concerns, note: "EC definitions tied to fossil employment and unemployment, which correlate with siting factors."}
+    reverse_causality: {level: not_applicable, note: "Descriptive."}
+    omitted_variables: {level: high, note: "Interconnection, resource quality and offtake drive siting; not controlled in share comparisons."}
+    pre_trend_violation: {level: unclear, note: "EC share of solar was rising from about 40 per cent before 2021."}
+    anticipation_effects: {level: some_concerns, note: "Guidance published April 2023; developers may respond with lags."}
+    treatment_heterogeneity: {level: some_concerns, note: "Differs by technology and region."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Only about 60 per cent of withdrawn projects report withdrawal dates."}
+    publication_bias: {level: low, note: "Baseline report, not results-driven."}
+    model_dependence: {level: some_concerns, note: "LCOE depends on assumed capacity factors and financing."}
+  us_applicability: {rating: high, note: "US IRA bonus credits themselves."}
+
+policy_cases:
+  - policy_case_id: seel2024clean-pc1
+    program: "IRA energy-community bonus credits for clean electricity and storage, and low-income community bonus for small systems"
+    legislation: ["IRA energy community bonus (45, 45Y, 48, 48E)", "IRA 48(e)/48E(h) low-income communities bonus"]
+    instrument_ids: [place_based_incentive, investment_tax_credit, production_tax_credit]
+    objective: "Steer clean-energy investment to communities hit by fossil-fuel decline (brownfields, coal closures, fossil-employment areas) and to low-income communities."
+    rationales: [distributional_regional]
+    rationale_evidence: "Distributional objective assumed; no market failure in siting is established."
+    barriers: [coordination_failure]
+    country: USA
+    geographic_scale: national
+    technologies: [solar, wind, batteries]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Projects placed in service from 2023; IRS EC guidance April 2023"
+    policy_intensity: "EC bonus: +10 percentage points ITC or +10% PTC; LIC bonus: +10 or +20 points, capped by category at 700, 200, 200 and 700 MWac (2023)."
+    eligibility: "Sites in brownfields, census tracts near coal closures, or statistical areas with fossil employment and above-average unemployment; definitions updated annually."
+    conditionality: "Location-based; LIC bonus capped by MW allocation."
+    design_features: [geographic_restriction, targeting_precision, eligibility]
+    complementary_policies: "Base ITC/PTC; state siting and interconnection rules."
+    institutional_arrangements: "Treasury/IRS definitions with DOE mapping tools; annual eligibility updates."
+
+findings:
+  - finding_id: seel2024clean-f1
+    policy_case_id: seel2024clean-pc1
+    research_question: "Did the energy-community bonus shift where clean capacity is built?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: descriptive
+    principal_result: "About half of utility-scale solar capacity built since 2021 was already in areas now defined as energy communities, and since the IRA solar capacity grew at nearly the same rate in eligible and non-eligible areas, leaving the EC share largely unchanged."
+    mechanism: "Large projects coming online in 2023-24 were sited years before the bonus guidance existed."
+    conditions: "Built capacity to mid-2024; 4-6 year development timelines."
+    limitations: "Too early to detect a response; no causal design."
+    design_features_tested: [{feature: geographic_restriction, result: "No visible shift in built capacity toward eligible areas yet."}]
+    source_location: "Slide p. 14; slide p. 11; Summary of Findings, p. 4"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: seel2024clean-f2
+    policy_case_id: seel2024clean-pc1
+    research_question: "Are developers proposing more projects in energy communities after the bonus?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: descriptive
+    principal_result: "About 45-50 per cent of queued clean capacity is in energy communities; the EC share among 2023 queue entrants was unchanged for solar and storage and slightly lower for wind, even as total queued capacity surged after the IRA."
+    mechanism: "Siting is driven by interconnection, resources and offtake; a large share of projects already qualifies."
+    conditions: "Queue entries through 2023."
+    limitations: "Queued projects mostly withdraw; regional queue reforms (MISO, PJM) paused entries in 2023."
+    design_features_tested: [{feature: targeting_precision, result: "With half of baseline capacity already eligible, much of the bonus likely goes to projects that would have located there anyway (extractor's inference; not estimated)."}]
+    source_location: "Slides pp. 26 and 28; Summary of Findings, p. 4"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: seel2024clean-f3
+    policy_case_id: seel2024clean-pc1
+    research_question: "Were energy-community sites economically disadvantaged before the bonus?"
+    pillar: tools
+    outcome_id: unit_cost
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "2023 solar projects in energy communities had lower capital costs than elsewhere before incentives and a generation-weighted LCOE after credits of $26/MWh versus $34/MWh outside; for wind, capex and capacity factors did not differ and the after-credit LCOE gap was small ($30 vs $32/MWh)."
+    mechanism: "The bonus adds to sites that were already competitive for solar, raising the subsidy without needing to overcome a cost disadvantage."
+    conditions: "Small samples of 2023 projects (74 solar, 19 wind); preliminary capex data."
+    limitations: "Simple regression for capex; capacity factors approximated by regional averages; wholesale value lower for EC solar in some regions."
+    design_features_tested: [{feature: generosity, result: "Bonus enlarges an existing solar cost advantage in eligible areas."}]
+    source_location: "Slide p. 34; slide p. 35"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: seel2024clean-f4
+    policy_case_id: seel2024clean-pc1
+    research_question: "Did the bonus help projects in energy communities reach completion?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Queue withdrawal rates for solar and storage fell significantly in 2023 relative to 2020-2022 overall; the decline in energy communities relative to other areas was not statistically significant."
+    mechanism: "General IRA credit improvements reduced withdrawals everywhere."
+    conditions: "2023 only; incomplete withdrawal-date reporting."
+    limitations: "Only about 60 per cent of withdrawals report dates; small wind sample; 2024 data unavailable."
+    design_features_tested: []
+    source_location: "Slide p. 32"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: seel2024clean-e1
+    finding_id: seel2024clean-f3
+    outcome_measure: "Generation-weighted LCOE after tax credits, 2023 utility-scale solar in energy communities"
+    treatment_measure: "Located in energy community (eligible for bonus)"
+    estimate: 26
+    unit: "USD per MWh"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "74 solar projects >5 MWac"
+    estimation_method: "Levelised cost from project capex and regional capacity factors"
+    specification: "After ITC or PTC including bonus"
+    time_horizon: "Projects built 2023"
+    baseline: "$34/MWh outside energy communities"
+    geography: USA
+    technology: solar
+    transferability: "Preliminary 2023 data."
+    source_location: "Slide p. 34"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at slide p. 34 (solar, 74 projects >5 MWac: gen-weighted LCOE after tax credits USD 26/MWh in ECs vs USD 34/MWh outside)"
+  - estimate_id: seel2024clean-e2
+    finding_id: seel2024clean-f3
+    outcome_measure: "Solar project capex difference, energy community vs elsewhere"
+    treatment_measure: "Located in energy community"
+    estimate: -0.22
+    unit: "USD per Wac"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "74 solar projects"
+    estimation_method: "Simple multivariate regression (marked *** on slide)"
+    specification: "Covariates not listed on slide"
+    time_horizon: "Projects built 2023"
+    baseline: "Non-EC projects"
+    geography: USA
+    technology: solar
+    transferability: "Preliminary data."
+    source_location: "Slide p. 34"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at slide p. 34 (solar capex lower in ECs by USD 0.22/Wac***, simple multivariate regression)"

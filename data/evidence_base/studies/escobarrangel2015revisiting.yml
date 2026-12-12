@@ -1,0 +1,275 @@
+study:
+  study_id: escobarrangel2015revisiting
+  title: "Revisiting the Cost Escalation Curse of Nuclear Power: New Lessons from the French Experience"
+  authors: ["Escobar Rangel, Lina", "Leveque, Francois"]
+  year: 2015
+  journal_or_publisher: "Economics of Energy & Environmental Policy 4(1)"
+  doi: "10.5547/2160-5890.4.1.lran"
+  working_paper_id: "CERNA/i3 Working Paper 12-ME-08"
+  url: "https://minesparis-psl.hal.science/hal-00780566"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CERNA/i3 Working Paper 12-ME-08 (December 2012), HAL hal-00780566 (version read)", url: "https://minesparis-psl.hal.science/hal-00780566", relation: earlier_working_paper}
+  summary: >-
+    Re-examines the French PWR construction programme using the reactor-pair construction costs that the Cour des
+    Comptes released in 2012, rather than the reconstructed estimates behind Grubler's (2010) finding of steep
+    negative learning. With the audited figures, real cost escalation is still present but much milder than
+    previously reported. A principal-component regression on pair-level reactor data (to handle collinearity between
+    size, cumulative experience and lead time) finds that scaling up reactor size and fleet-wide experience are
+    associated with higher cost per MW, while experience within the same reactor type and the same palier
+    (standardised series) is associated with modest cost reductions. Reactors with better safety indicators cost
+    more. The authors read this as support for standardisation and for limiting design diversity. The estimates are
+    conditional correlations from a small sample with a single builder, and the data source itself is contested
+    (see koomey2017reply).
+  research_designs: [observational_regression, descriptive_statistics]
+  primary_design: observational_regression
+  pillars: [sectors, tools]
+  themes: [sequencing]
+  countries: [FRA]
+  technologies: [nuclear]
+  study_period: "1971-2002 (construction starts of the 58 French PWRs)"
+  funding_conflicts: "Not reported in the working paper; authors at CERNA, MINES ParisTech."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://minesparis-psl.hal.science/hal-00780566/file/I3WP_12-ME-08.pdf", "https://api.crossref.org/works/10.5547/2160-5890.4.1.lran", "https://api.archives-ouvertes.fr/search/?q=halId_s:hal-00780566"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Bibliographic details verified via Crossref (EEEP 4(1), 2015; batch hint said 2014). Read the open HAL working paper 12-ME-08 (December 2012), not the published journal version, which may differ in coefficients. Read abstract, introduction, data section (pp. 3-9), Table 1, Table 6 and conclusion (pp. 13-17)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Cost drivers are collinear and not exogenously varied; coefficients are conditional correlations."}
+    identification_strategy: {rating: very_low, note: "No identifying variation; principal-component regression addresses collinearity, not endogeneity."}
+    measurement_quality: {rating: moderate, note: "Audited Cour des Comptes costs, but reported only as pair aggregates and contested for excluding engineering and pre-operating costs."}
+    counterfactual_credibility: {rating: low, note: "No counterfactual programme design; comparison is across reactors within one centralised programme."}
+    sample_coverage: {rating: high, note: "Covers the full French second-generation fleet (58 reactors)."}
+    statistical_uncertainty: {rating: low, note: "Pair-level observations from 58 reactors; standard errors reported but small-sample PCR inference is fragile."}
+    robustness: {rating: moderate, note: "Appendix re-estimates dropping individual variables give the same signs."}
+    external_validity: {rating: low, note: "Single state-owned builder-operator with one vendor; hard to transfer to liberalised markets."}
+    transparency_reproducibility: {rating: moderate, note: "Public data sources (Cour des Comptes, IAEA PRIS); code not provided."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Directly addresses whether standardised programmes produce learning in a FOAK-heavy technology."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Full population of French reactors."}
+    policy_endogeneity: {level: some_concerns, note: "Decisions to scale up and to change designs responded to earlier cost and demand outcomes."}
+    reverse_causality: {level: some_concerns, note: "Lead time and costs are jointly determined; lead time enters as a regressor."}
+    omitted_variables: {level: high, note: "No controls for input prices, regulatory change or time trends beyond experience counts."}
+    pre_trend_violation: {level: not_applicable, note: "No difference-in-differences design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: some_concerns, note: "Pooled across 900 MW, 1300 MW and N4 paliers with very different scale."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "All completed reactors included; no cancelled French units."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: high, note: "Results depend on the number of retained principal components and on pair-level aggregation."}
+  us_applicability: {rating: low, note: "US new build lacks a single state builder-operator; the standardisation lesson transfers only if a US programme commits to one design and A-E."}
+
+policy_cases:
+  - policy_case_id: escobarrangel2015revisiting-pc1
+    program: "French second-generation PWR build programme (Messmer plan), executed by state-owned EDF in standardised paliers"
+    legislation: []
+    instrument_ids: [sectoral_policy_package, public_equity]
+    objective: "Rapid, low-cost build-out of nuclear generation for energy independence after the 1973 oil shock."
+    rationales: [supply_chain_resilience, learning_externalities]
+    rationale_evidence: "Assumed. The paper studies cost drivers, not whether the programme's rationale held."
+    barriers: [construction_risk, high_upfront_capital, limited_production_experience]
+    country: FRA
+    geographic_scale: national
+    technologies: [nuclear]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Licensed Westinghouse PWR technology; France was building its own industrial base when the programme began."
+    implementation_period: "1971-2002"
+    policy_intensity: "58 reactors (about 63 GW) built by one utility"
+    eligibility: "Single state-owned utility acting as owner and architect-engineer."
+    conditionality: ""
+    design_features: [market_concentration, duration, targeting_precision]
+    complementary_policies: "Centralised planning and stable safety regulation over most of the period."
+    institutional_arrangements: "EDF as monopsony buyer, owner and architect-engineer; single reactor vendor (Framatome)."
+
+findings:
+  - finding_id: escobarrangel2015revisiting-f1
+    policy_case_id: escobarrangel2015revisiting-pc1
+    research_question: "How severe was construction cost escalation in the most standardised national nuclear programme?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Using audited Cour des Comptes costs, real cost per kW still rose across the French fleet, but at an average of 3.76 percent a year against 8.97 percent using Grubler's reconstructed estimates; the authors put first-to-last escalation at about a factor of 1.5 rather than 3.5."
+    mechanism: "Earlier estimates overstated costs for the last reactors; the first reactors were estimated accurately."
+    conditions: "Single builder-operator, standardised series, stable regulation."
+    limitations: "Pair-level aggregates; the Cour des Comptes figures exclude some engineering, pre-operating and financing costs (contested in koomey2017reply). Escalation still occurred."
+    design_features_tested: []
+    source_location: "Section 2, p. 4 and Figure 1, p. 5; Conclusion, pp. 15-16"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 2, p. 4 (8.97 vs 3.76 percent a year) and Conclusion pp. 15-16 (factor 3.5 vs about 1.5)"
+  - finding_id: escobarrangel2015revisiting-f2
+    policy_case_id: escobarrangel2015revisiting-pc1
+    research_question: "Did scale-up and cumulative programme experience lower nuclear construction costs?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Larger reactors and greater fleet-wide cumulative experience were associated with higher, not lower, construction cost per MW; there is no sign of economies of scale or programme-wide learning."
+    mechanism: "Larger units were more complex and took longer to build; experience fed into new, more complex designs rather than cheaper repeats."
+    conditions: "Applies to moves between paliers (900 MW to 1300 MW to N4)."
+    limitations: "Capacity, overall experience and lead time are highly collinear, so their separate effects are not identified; small sample."
+    design_features_tested: []
+    source_location: "Table 6, p. 14; text pp. 14-15"
+    strategic_choices: [catch_up, watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 6, p. 14 (Ln Cap 1.050, EXPI 0.012, both p<0.01) and text pp. 14-15 (scale-up and overall experience did not reduce cost)"
+  - finding_id: escobarrangel2015revisiting-f3
+    policy_case_id: escobarrangel2015revisiting-pc1
+    research_question: "Does learning occur within standardised reactor series?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Experience within the same reactor type and the same palier was associated with small cost reductions per additional similar reactor, significant at the 5 percent level, which the authors read as learning from standardisation."
+    mechanism: "Repeating a design with the same suppliers, workers and engineers reduces technological uncertainty during construction."
+    conditions: "Only within a design series; gains did not carry over when EDF moved to a new palier."
+    limitations: "Effect sizes are small and less significant than the scale variables; conditional correlation only."
+    design_features_tested: [{feature: targeting_precision, result: "Concentrating on one design series is associated with within-series cost declines."}]
+    source_location: "Table 6, p. 14; text p. 15"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 6, p. 14 (EXPP -0.005, p=0.040; EXPT -0.006, p=0.013) and text p. 15 (learning from standardisation)"
+  - finding_id: escobarrangel2015revisiting-f4
+    policy_case_id: escobarrangel2015revisiting-pc1
+    research_question: "Do safety improvements contribute to nuclear construction cost escalation?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Reactors with better lifetime safety performance indicators (fewer unplanned capability losses and automatic scrams) had higher construction costs."
+    mechanism: "Safety features were added progressively to new reactors, raising cost while improving operational safety."
+    conditions: "French fleet; safety measured by WANO/IAEA operating indicators."
+    limitations: "Operating safety indicators are a proxy for embodied safety design; later units also differ in size and era."
+    design_features_tested: []
+    source_location: "Table 6, p. 14; text p. 15; Conclusion p. 16"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 6, p. 14 (UCL -0.036, US7 -0.257) and text p. 15"
+
+effect_estimates:
+  - estimate_id: escobarrangel2015revisiting-e1
+    finding_id: escobarrangel2015revisiting-f1
+    outcome_measure: "Average annual growth rate of real construction cost per kW across the French fleet, Cour des Comptes data"
+    treatment_measure: "None (descriptive)"
+    estimate: 3.76
+    unit: "percent per year (EUR2010/kW)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "58 reactors (reported as pairs of units)"
+    estimation_method: "Average annual growth rate"
+    specification: "Compared with 8.97 percent per year using Grubler (2010) reconstructed costs"
+    time_horizon: "1970s-2002 construction"
+    baseline: "8.97 percent per year in Grubler-based estimates"
+    geography: FRA
+    technology: nuclear
+    transferability: "Single centralised programme."
+    source_location: "Section 2, p. 4"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 2, p. 4 (3.76 percent a year, Cour des Comptes; 8.97 percent, Grubler)"
+  - estimate_id: escobarrangel2015revisiting-e2
+    finding_id: escobarrangel2015revisiting-f2
+    outcome_measure: "Elasticity of construction cost per MW (EUR2010) with respect to reactor capacity"
+    treatment_measure: "ln installed capacity (MW)"
+    estimate: 1.050
+    unit: "coefficient on ln(MW), original-data scale (elasticity)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.280
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "Pairs of French reactors (Cour des Comptes pair aggregates)"
+    estimation_method: "Principal component regression, two components retained by leave-one-out RMSEP"
+    specification: "Regressors: ln capacity, overall/palier/type experience, ln lead time, UCL, US7"
+    time_horizon: "Lifetime construction cost"
+    baseline: ""
+    geography: FRA
+    technology: nuclear
+    transferability: "Working-paper estimate; published version may differ."
+    source_location: "Table 6, row Ln Cap, p. 14"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 6, row Ln Cap, p. 14 (original-data coefficient 1.050, s.e. 0.280, p=0.0011)"
+  - estimate_id: escobarrangel2015revisiting-e3
+    finding_id: escobarrangel2015revisiting-f2
+    outcome_measure: "Semi-elasticity of construction cost per MW (EUR2010) with respect to overall EDF experience"
+    treatment_measure: "Number of reactors previously built by EDF (overall experience, EXP I)"
+    estimate: 0.012
+    unit: "change in ln cost per additional prior reactor"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.002
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "Pairs of French reactors"
+    estimation_method: "Principal component regression"
+    specification: "As Table 6"
+    time_horizon: ""
+    baseline: ""
+    geography: FRA
+    technology: nuclear
+    transferability: "Working-paper estimate."
+    source_location: "Table 6, row EXPI, p. 14"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 6, row EXPI, p. 14 (0.012, s.e. 0.002, p=0.0005)"
+  - estimate_id: escobarrangel2015revisiting-e4
+    finding_id: escobarrangel2015revisiting-f3
+    outcome_measure: "Semi-elasticity of construction cost per MW (EUR2010) with respect to same-type experience"
+    treatment_measure: "Number of prior reactors of the same type (EXP T)"
+    estimate: -0.006
+    unit: "change in ln cost per additional prior reactor of the same type"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.002
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "Pairs of French reactors"
+    estimation_method: "Principal component regression"
+    specification: "As Table 6; palier experience (EXP P) coefficient -0.005, SE 0.002"
+    time_horizon: ""
+    baseline: ""
+    geography: FRA
+    technology: nuclear
+    transferability: "Working-paper estimate."
+    source_location: "Table 6, row EXPT, p. 14"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 6, row EXPT, p. 14 (-0.006, s.e. 0.002, p=0.013; EXPP -0.005, s.e. 0.002)"

@@ -1,0 +1,238 @@
+study:
+  study_id: qiu2012price
+  title: "The price of wind power in China during its expansion: Technology adoption, learning-by-doing, economies of scale, and manufacturing localization"
+  authors: ["Qiu, Yueming", "Anadon, Laura Diaz"]
+  year: 2012
+  journal_or_publisher: "Energy Economics 34(3), 772-785"
+  doi: "10.1016/j.eneco.2011.06.008"
+  working_paper_id: ""
+  url: "https://doi.org/10.1016/j.eneco.2011.06.008"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: >-
+    Uses 108 bids by 33 developers in China's national wind concession auctions (2003-2007) to estimate a
+    multi-factor learning curve for the bid price of wind electricity. Controlling for wind resource, steel prices,
+    wind-farm size and the turbine localization rate, a doubling of cumulative installed capacity (jointly with a
+    technology-adoption knowledge stock) is associated with only about a 4% fall in bid prices, at the low end of
+    international estimates; a simple one-factor curve overstates learning. Higher turbine localization rates and
+    larger wind farms are associated with sizeable price reductions, and learning appears to be industry-wide rather
+    than within firms. The design is a random-effects panel of bids, so estimates are associations; bids proxy costs
+    imperfectly and the 2007 change in award rules means the authors treat learning rates as lower bounds.
+  research_designs: [observational_regression, descriptive_statistics, qualitative]
+  primary_design: observational_regression
+  pillars: [sectors, tools]
+  themes: [sequencing]
+  countries: [CHN]
+  technologies: [wind]
+  study_period: "2003-2007"
+  funding_conflicts: "Funded by grants from the Doris Duke Charitable Foundation. No conflicts reported."
+  full_text_availability: licensed_copy_read
+  sources_consulted: ["https://doi.org/10.1016/j.eneco.2011.06.008", "https://api.crossref.org/works/10.1016/j.eneco.2011.06.008"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Bibliographic details verified via Crossref. Full text read from the licensed copy via RMI Newsroom (request NR-017; published Energy Economics version). Read abstract, introduction, Sections 3-4.2, 7 (Tables 4-5) and 8-9. Table 5 text extraction is column-scrambled; estimates taken from the Section 7 text where possible, mapping of Table 5 effect rows to models noted in each estimate."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Cumulative capacity, knowledge stock, localization and time all trend together; attribution among them rests on functional form and controls."}
+    identification_strategy: {rating: low, note: "No exogenous variation; random-effects panel regression of bid prices."}
+    measurement_quality: {rating: moderate, note: "Bid prices proxy cost but may reflect strategic underbidding (especially by SOEs) and award-rule changes; localization rate measured at project level."}
+    counterfactual_credibility: {rating: low, note: "No counterfactual for the absence of the concession or localization policies."}
+    sample_coverage: {rating: moderate, note: "All public concession bids 2003-2007, but concession projects were a subset of Chinese wind build-out."}
+    statistical_uncertainty: {rating: moderate, note: "Standard errors reported; 108 observations; several key coefficients only marginally significant."}
+    robustness: {rating: moderate, note: "Learning rate stable with and without year dummies; localization effect roughly halves with year dummies."}
+    external_validity: {rating: low, note: "Late-adopter context with imported technology and state-owned developers; short window."}
+    transparency_reproducibility: {rating: moderate, note: "Bid data are public; model specifications listed in Table 4."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: high, note: "Directly on deployment-driven learning and local-content effects in wind."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Concession sites and bidders selected by government."}
+    policy_endogeneity: {level: high, note: "Localization rules and bid-evaluation criteria favoured high-localization bids from 2005, so localization and price are jointly shaped by policy."}
+    reverse_causality: {level: some_concerns, note: "Cheaper domestic supply could raise localization rather than localization lowering prices."}
+    omitted_variables: {level: high, note: "Time-varying factors (financing costs, grid access, SOE strategies) correlated with localization and experience."}
+    pre_trend_violation: {level: not_applicable, note: "Not a comparison-group design."}
+    anticipation_effects: {level: some_concerns, note: "Bidders may have priced expected future cost declines (underbidding)."}
+    treatment_heterogeneity: {level: some_concerns, note: "Learning differs by developer market share."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "All bids, not only winners, used."}
+    publication_bias: {level: unclear, note: ""}
+    model_dependence: {level: high, note: "Simple versus multi-factor models give learning rates of roughly 8% versus 4%; results depend on log-linear specification."}
+  us_applicability: {rating: low, note: "Chinese state-led concessions with SOE developers and a 70% local-content rule; little transfers directly to US tax-credit-based deployment, though the separation of localization from learning is relevant to domestic-content bonuses."}
+
+policy_cases:
+  - policy_case_id: qiu2012price-pc1
+    program: "China national wind concession programme (competitive bidding for guaranteed-demand, fixed-tariff wind farms) with turbine localization requirements from 2005"
+    legislation: []
+    instrument_ids: [competitive_auction, revenue_guarantee, local_content_requirement]
+    objective: "Scale up wind power and lower its price; build a domestic turbine industry."
+    rationales: [learning_externalities, environmental_externalities]
+    rationale_evidence: "Learning is estimated, not the externality; inter-firm learning is consistent with spillovers but not proven to be external to firms' returns."
+    barriers: [operating_cost_disadvantage, limited_production_experience, demand_uncertainty]
+    country: CHN
+    geographic_scale: national
+    technologies: [wind]
+    supply_chain_nodes: [Deployment, Assembly, Components]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Technology mature abroad; China adopted it through licensing, joint ventures and foreign subsidiaries."
+    implementation_period: "2003-2007 (concessions); 70% localization requirement from July 2005"
+    policy_intensity: ""
+    eligibility: "Developers bidding for designated concession sites"
+    conditionality: "From 2005 bid evaluation favoured high turbine localization; turbines installed in China required at least 70% component localization."
+    design_features: [competitive_allocation, domestic_content]
+    complementary_policies: "Renewable Energy Law 2005; later fixed feed-in tariffs (2009)"
+    institutional_arrangements: "NDRC-run national bidding; mostly state-owned developers"
+
+findings:
+  - finding_id: qiu2012price-f1
+    policy_case_id: qiu2012price-pc1
+    research_question: "How fast did deployment-driven learning lower wind power prices in China?"
+    pillar: sectors
+    outcome_id: learning
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Joint learning-by-doing and technology adoption is associated with roughly a 4% fall in bid price per doubling of cumulative installed capacity, at the low end of international estimates; a one-factor model omitting scale, localization and input prices roughly doubles the apparent rate."
+    mechanism: "Late adopter starting from mature imported technology has less to learn; part of cost decline is scale and localization rather than learning."
+    conditions: "Rapid early build-out of an already mature technology; concession bids 2003-2007."
+    limitations: "Authors cannot separate technology adoption from learning-by-doing (both driven by the same concession volume); bids may not equal costs; 2007 award-rule change means rates are lower bounds."
+    design_features_tested: []
+    source_location: "Section 7.1, p. 781; Table 5, p. 782; Section 8.1, p. 783"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: qiu2012price-f2
+    policy_case_id: qiu2012price-pc1
+    research_question: "Was turbine manufacturing localization associated with lower wind power prices?"
+    pillar: tools
+    outcome_id: unit_cost
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Higher turbine localization rates are associated with lower bid prices in all models; the association roughly halves once year dummies absorb the common upward trend in localization."
+    mechanism: "Lower labour, material and transport costs of domestically made components."
+    conditions: "China's low-cost manufacturing base; localization capped at 100%, limiting further gains."
+    limitations: "Localization was itself policy-driven and favoured in bid scoring, so prices and localization are jointly determined; the result concerns electricity bid prices, not turbine quality, reliability or the competitiveness of domestic manufacturers."
+    design_features_tested: [{feature: domestic_content, result: "Higher localization associated with lower bid prices; not a test of the 70% mandate versus no mandate."}]
+    source_location: "Section 7.3, p. 782; Table 5, p. 782"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: qiu2012price-f3
+    policy_case_id: qiu2012price-pc1
+    research_question: "Is learning in wind deployment internal to firms or shared across the industry?"
+    pillar: sectors
+    outcome_id: learning
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Bid prices track the cumulative experience of other developers, not developers' own experience; inter-firm learning is significant for smaller-share developers and insignificant for large-share developers, and intra-firm learning is trivial."
+    mechanism: "Turbine cost declines and public disclosure of all concession bids spread learning across developers."
+    conditions: "Concession programme that published every bid each year."
+    limitations: "Associational; cumulative capacity of others is collinear with time."
+    design_features_tested: []
+    source_location: "Section 7.2, p. 781; Table 5, Model 6, p. 782"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: qiu2012price-f4
+    policy_case_id: qiu2012price-pc1
+    research_question: "Did the concession and localization policies coincide with domestic technology adoption?"
+    pillar: sectors
+    outcome_id: supplier_capability
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: qualitative_mechanism
+    principal_result: "The authors argue that the concession programme drove the knowledge stock (nearly perfectly correlated with installed capacity) and that technology adoption through joint ventures and foreign subsidiaries appeared only after the 2005 localization rules."
+    mechanism: "Guaranteed demand plus localization pressure induced foreign firms to license, form JVs or set up subsidiaries in China."
+    conditions: "Large protected domestic market."
+    limitations: "Timing evidence from a technology-adoption table; no counterfactual and no measure of domestic firms' innovation quality."
+    design_features_tested: [{feature: domestic_content, result: "Localization rule coincides with onset of JV and subsidiary technology adoption."}]
+    source_location: "Section 8.2, p. 783; Table 3, p. 780"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: qiu2012price-e1
+    finding_id: qiu2012price-f1
+    outcome_measure: "Bid price of wind electricity (inflation- and tax-adjusted)"
+    treatment_measure: "Doubling of China's cumulative installed wind capacity (joint LBD and technology adoption)"
+    estimate: 4.32
+    unit: "percent price reduction per doubling (learning rate)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "108 bids, 33 developers"
+    estimation_method: "Random-effects panel regression, log-log learning curve"
+    specification: "Model 2 (improved model, no year dummies); ln cumulative capacity coefficient -0.0637 (SE 0.0308); text reports 4.1-4.3% across Models 2-4. Significance band from text ('significant') and coefficient/SE."
+    time_horizon: "2003-2007"
+    baseline: "One-factor Model 1 gives a larger rate (coefficient -0.1171)"
+    geography: CHN
+    technology: wind
+    transferability: "Late-adopter, concession context."
+    source_location: "Table 5, Model 2, p. 782; Section 7.1, p. 781"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, Model 2, p. 782 (joint learning rate 4.32%; coefficient -0.0637, s.e. 0.0308) and Section 7.1, p. 781 (4.1-4.3% in Models 2-4)"
+  - estimate_id: qiu2012price-e2
+    finding_id: qiu2012price-f2
+    outcome_measure: "Bid price of wind electricity"
+    treatment_measure: "Doubling of turbine localization rate"
+    estimate: 11.42
+    unit: "percent price reduction per doubling of localization rate"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "108 bids"
+    estimation_method: "Random-effects panel regression"
+    specification: "Model with year dummies; text reports 10.9-11.4% with year dummies (Models 3, 5) and 19.7-20.6% without (Models 2, 4, 6). Model assignment of 11.42 read from scrambled Table 5 layout; range confirmed in text."
+    time_horizon: "2003-2007"
+    baseline: ""
+    geography: CHN
+    technology: wind
+    transferability: "Low; reflects China's manufacturing cost base."
+    source_location: "Section 7.3, p. 782; Table 5 effect-of-localization row, p. 782"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, Model 3 effect of localization rate, p. 782 and Section 7.3, p. 782 (10.9-11.4% with year dummies; 19.7-20.6% without)"
+  - estimate_id: qiu2012price-e3
+    finding_id: qiu2012price-f3
+    outcome_measure: "Bid price of wind electricity"
+    treatment_measure: "Doubling of other developers' cumulative capacity (smaller-share developers)"
+    estimate: 5.06
+    unit: "percent price reduction per doubling (inter-firm learning rate)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "108 bids"
+    estimation_method: "Random-effects panel regression"
+    specification: "Model 6; large-share developers 1.1% (not significant) per text"
+    time_horizon: "2003-2007"
+    baseline: ""
+    geography: CHN
+    technology: wind
+    transferability: ""
+    source_location: "Section 7.2, p. 781; Table 5, Model 6, p. 782"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 7.2, p. 781 (inter-firm learning rate 5.06% for smaller-share developers, significant; 1.1% for large-share, not significant) and Table 5, Model 6"

@@ -1,0 +1,257 @@
+study:
+  study_id: irwin1996high
+  title: "High-tech R&D subsidies: Estimating the effects of Sematech"
+  authors: ["Irwin, Douglas A.", "Klenow, Peter J."]
+  year: 1996
+  journal_or_publisher: "Journal of International Economics 40(3-4): 323-344"
+  doi: "10.1016/0022-1996(95)01408-x"
+  working_paper_id: "NBER w4974"
+  url: "https://doi.org/10.1016/0022-1996(95)01408-x"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 4974 (1994)", url: "https://doi.org/10.3386/w4974", relation: earlier_working_paper}
+  summary: "Evaluates SEMATECH, the 1987 US semiconductor manufacturing-technology consortium of 14 US-owned chipmakers that received roughly $100 million a year in ARPA matching funds. Using a Compustat panel of US semiconductor firms (1970-1993), it compares members with non-members before and after 1988, with firm, year and age effects. The test is framed as two hypotheses: a 'commitment' story in which the consortium makes members spend more on high-spillover R&D (the case for subsidy) and a 'sharing' story in which it cuts duplicated R&D (no case for subsidy). Members cut their R&D intensity by roughly 1-2 percentage points relative to non-members, which the authors scale to about $300 million a year, favouring the sharing story. Return on sales rose relative to non-members, but effects on investment and labour productivity are imprecise and uninformative. The design identifies only relative effects; diffusion of SEMATECH results to non-members and self-selection of large firms into membership are unaddressed."
+  research_designs: [difference_in_differences, observational_regression, descriptive_statistics]
+  primary_design: difference_in_differences
+  pillars: [tools, sectors]
+  themes: [additionality, political_economy]
+  countries: [USA]
+  technologies: [semiconductors]
+  study_period: "1970-1993"
+  funding_conflicts: "Acknowledges financial support from the University of Chicago GSB Center for International Business Education and Research, the Center for the Study of the Economy and the State (Irwin) and the National Science Foundation (Klenow). No industry funding or conflicts disclosed."
+  full_text_availability: licensed_copy_read
+  sources_consulted: ["https://doi.org/10.1016/0022-1996(95)01408-x", "https://api.crossref.org/works?query.bibliographic=High-tech+R%26D+subsidies+Sematech+Irwin+Klenow"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Licensed copy via RMI Newsroom (request NR-007), read from the local PDF only; published JIE version. Bibliographic details checked on Crossref. Read abstract, sections 1-2 and 3 results, Tables 3, 5, 6, 8, 9 and the conclusions. Some table cells in the text conversion are garbled; only cleanly legible first-column coefficients were recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Two-way fixed-effects member vs non-member comparison; membership was voluntary and concentrated in large incumbents, and post-1988 shocks may differ by firm type."}
+    identification_strategy: {rating: moderate, note: "Variation comes only from membership timing (1988 onward) with firm, year and age effects; no instrument or event-study pre-trend check."}
+    measurement_quality: {rating: moderate, note: "Total R&D, profits, investment and sales from Compustat; cannot separate SEMATECH dues from in-house R&D or measure the R&D's spillover content."}
+    counterfactual_credibility: {rating: moderate, note: "Non-member US semiconductor firms are smaller and younger; they also gained from SEMATECH results with a lag, so they are not an untreated control."}
+    sample_coverage: {rating: moderate, note: "About 80 publicly listed US semiconductor firms; private firms and foreign producers excluded."}
+    statistical_uncertainty: {rating: moderate, note: "R&D effects precisely estimated; profitability moderately precise; investment and productivity estimates very imprecise."}
+    robustness: {rating: moderate, note: "Authors report (unshown) robustness to shifting the start year to 1987 or 1989, alternative age controls, dropping Intel and an earlier Compustat edition."}
+    external_validity: {rating: moderate, note: "One consortium in a 1980s industry facing Japanese competition; design (US-owned only, process technology focus) is specific."}
+    transparency_reproducibility: {rating: moderate, note: "Public Compustat data and simple specifications; fixed-effect coefficients available only on request."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; academic funding only."}
+    neis_relevance: {rating: high, note: "Direct test of the subsidised R&D consortium model behind CHIPS-era manufacturing-technology programmes."}
+  bias_risks:
+    selection_bias: {level: high, note: "Large incumbents chose to join; membership correlated with size and strategy."}
+    policy_endogeneity: {level: some_concerns, note: "SEMATECH was created in response to members' loss of market share to Japan."}
+    reverse_causality: {level: low, note: "R&D cuts follow formation; membership fixed at founding."}
+    omitted_variables: {level: some_concerns, note: "Exchange-rate swings and the 1986 trade arrangement may have affected large memory-producing members differently."}
+    pre_trend_violation: {level: unclear, note: "No pre-trend test reported; lagged dependent variable included."}
+    anticipation_effects: {level: some_concerns, note: "Formation announced in 1987; results said robust to dating the treatment 1987 or 1989."}
+    treatment_heterogeneity: {level: some_concerns, note: "Members differ widely (Intel, IBM, AT&T); results robust to dropping Intel but heterogeneity not explored."}
+    spillovers_to_controls: {level: high, note: "SEMATECH equipment and process results reached non-members after a delay, biasing member vs non-member productivity contrasts toward zero."}
+    survivorship_bias: {level: some_concerns, note: "Unbalanced Compustat panel; exits not analysed."}
+    publication_bias: {level: unclear, note: "Single high-profile evaluation; no pre-registration."}
+    model_dependence: {level: low, note: "Linear OLS/WLS with fixed effects; similar results across weighting and period."}
+  us_applicability: {rating: moderate, note: "US programme in the same sector as CHIPS R&D programmes, but 1980s market structure, membership rules and the scale of today's subsidies differ."}
+
+policy_cases:
+  - policy_case_id: irwin1996high-pc1
+    program: "SEMATECH (SEmiconductor MAnufacturing TECHnology) consortium with ARPA/DARPA matching funds"
+    legislation: ["National Defense Authorization Act FY1988-1989"]
+    instrument_ids: [collaborative_research_program, applied_rd_grant]
+    objective: "Improve US semiconductor manufacturing (process and equipment) technology and restore US producers' competitiveness against Japanese rivals."
+    rationales: [knowledge_spillovers, supply_chain_resilience]
+    rationale_evidence: "Assumed. The paper notes DoD concern about dependence on foreign chips; its own test favours the 'sharing' hypothesis, which by the authors' framing does not justify a subsidy."
+    barriers: [coordination_failure, weak_supplier_ecosystem]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US producers were losing world merchant market share to Japanese producers in the early-to-mid 1980s."
+    implementation_period: "1987-1996 (ARPA funding; consortium continued without federal funds from FY1997)"
+    policy_intensity: "ARPA up to $100 million a year in matching funds, just under half of a roughly $200 million annual budget (p. 324-325)."
+    eligibility: "US-owned semiconductor firms only; a bid by the US subsidiary of Hitachi was refused in 1988 (p. 326-327)."
+    conditionality: "Members contributed 1% of semiconductor sales (minimum $1 million, maximum $15 million) and assigned staff to the Austin facility (p. 326)."
+    design_features: [eligibility, foreign_investment_treatment, risk_sharing, sunset_clause]
+    complementary_policies: "Semiconductor Chip Protection Act 1984 and National Cooperative Research Act 1984 (antitrust relief for joint R&D), per footnote 1."
+    institutional_arrangements: "Non-profit consortium barred from selling chips; about 220 of 400 technical staff seconded from members; shifted in the early 1990s toward grants to US equipment makers."
+
+findings:
+  - finding_id: irwin1996high-f1
+    policy_case_id: irwin1996high-pc1
+    research_question: "Does a subsidised R&D consortium raise members' own R&D effort (additionality)?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "SEMATECH members cut their R&D intensity relative to non-members after 1988, by roughly 1.0-1.8 percentage points of sales depending on period and weighting; the authors scale this to about $300 million a year (about 9% of industry R&D in 1991)."
+    mechanism: "Consistent with members sharing research and cutting duplicated in-house R&D ('sharing'), not with the consortium committing them to extra high-spillover R&D ('commitment'), which was the stated case for subsidy."
+    conditions: "Applies to a consortium of large incumbents focused on generic process and equipment technology, open only to US-owned firms."
+    limitations: "Selection into membership; non-members benefited from SEMATECH results with a lag; the $300 million figure assumes no effect on sales or non-members. The authors note the cut could be efficient under sharing."
+    design_features_tested: []
+    source_location: "Table 3, p. 334; scaling text p. 335; Section 7, p. 342"
+    strategic_choices: [catch_up, secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: irwin1996high-f2
+    policy_case_id: irwin1996high-pc1
+    research_question: "Did consortium membership improve member firms' financial performance?"
+    pillar: tools
+    outcome_id: competitiveness
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Members' return on sales rose about 5-7 percentage points relative to non-members after 1988, but only 2-5 points on a return-on-assets basis, with some return-on-assets estimates less precise."
+    mechanism: "Authors read this as consistent with R&D savings from sharing rather than productivity gains; an industry-wide profit recovery began in 1988."
+    conditions: "Relative to non-member US firms, during the late-1980s industry recovery."
+    limitations: "Timing coincides with the 1986 US-Japan trade arrangement and an industry upturn that may have favoured large memory and logic producers; profitability is not welfare."
+    design_features_tested: []
+    source_location: "Section 4 and Table 5, pp. 337-339"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: irwin1996high-f3
+    policy_case_id: irwin1996high-pc1
+    research_question: "Did SEMATECH change member firms' capital investment?"
+    pillar: tools
+    outcome_id: capital_expenditure
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Investment-to-sales and investment-to-assets ratios fell after 1988 for members and non-members alike; the regression effect of membership is positive but statistically insignificant."
+    mechanism: "Hypothesised shift toward capital as SEMATECH improved equipment was not detected."
+    conditions: "822 firm-years, 81 firms."
+    limitations: "Low power; equipment improvements diffused to non-members after a delay."
+    design_features_tested: []
+    source_location: "Section 5, Table 6, Table 7, pp. 339-340"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: irwin1996high-f4
+    policy_case_id: irwin1996high-pc1
+    research_question: "Did the consortium raise member productivity (the outcome that would justify subsidy under the spillover rationale)?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Raw labour-productivity growth held up for members after 1988 while it slipped for non-members, but in regressions with firm, year and age effects the membership coefficients are dwarfed by their standard errors; the authors call the results uninformative."
+    mechanism: "Firm-level labour productivity growth is too volatile to attribute changes to SEMATECH."
+    conditions: "75 firms, 712 observations; labour productivity measured as real sales per employee."
+    limitations: "Absence of evidence, not evidence of absence; crude productivity measure; spillovers to non-members."
+    design_features_tested: []
+    source_location: "Section 6, Table 8 (p. 341) and Table 9 (p. 342)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: irwin1996high-e1
+    finding_id: irwin1996high-f1
+    outcome_measure: "R&D expenditure / net sales"
+    treatment_measure: "SEMATECH member dummy (1988-1993 for members)"
+    estimate: -1.30
+    unit: "percentage points of sales"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.49
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "689 firm-years"
+    estimation_method: "OLS with firm, year and age dummies and lagged R&D/sales"
+    specification: "Table 3, OLS, 1970-1993"
+    time_horizon: "1988-1993"
+    baseline: "Mean R&D/sales 9.8%"
+    geography: USA
+    technology: semiconductors
+    transferability: "US publicly listed semiconductor firms; relative to non-members."
+    source_location: "Table 3, col. 1, p. 334"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 3, col. 1 (OLS 1970-1993), p. 334 (-1.30, s.e. 0.49, N = 689)"
+  - estimate_id: irwin1996high-e2
+    finding_id: irwin1996high-f1
+    outcome_measure: "R&D expenditure / net sales"
+    treatment_measure: "SEMATECH member dummy"
+    estimate: -1.84
+    unit: "percentage points of sales"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.49
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "487 firm-years"
+    estimation_method: "WLS (asset weights) with firm, year and age dummies and lagged R&D/sales"
+    specification: "Table 3, WLS, 1980-1993"
+    time_horizon: "1988-1993"
+    baseline: "Mean R&D/sales 10.4%"
+    geography: USA
+    technology: semiconductors
+    transferability: "As e1."
+    source_location: "Table 3, col. 4, p. 334"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 3, col. 4 (WLS 1980-1993), p. 334 (-1.84, s.e. 0.49, N = 487)"
+  - estimate_id: irwin1996high-e3
+    finding_id: irwin1996high-f2
+    outcome_measure: "Return on sales"
+    treatment_measure: "SEMATECH member dummy"
+    estimate: 6.28
+    unit: "percentage points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 1.56
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "824 firm-years"
+    estimation_method: "OLS with firm, year and age dummies and lagged return"
+    specification: "Table 5, OLS, 1970-1993"
+    time_horizon: "1988-1993"
+    baseline: ""
+    geography: USA
+    technology: semiconductors
+    transferability: "Return-on-assets estimates are smaller (2-5 points)."
+    source_location: "Table 5, col. 1, p. 338"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, col. 1 (OLS 1970-1993), p. 338 (6.28, s.e. 1.56, N = 824)"
+  - estimate_id: irwin1996high-e4
+    finding_id: irwin1996high-f4
+    outcome_measure: "Labour productivity growth (log change in real sales minus log change in employees)"
+    treatment_measure: "SEMATECH member dummy"
+    estimate: 5.8
+    unit: "percentage points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 4.4
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "712 firm-years"
+    estimation_method: "OLS with firm, year and age effects and lagged productivity growth"
+    specification: "Table 9, OLS, 1970-1993"
+    time_horizon: "1988-1993"
+    baseline: "Mean productivity growth 9.3%"
+    geography: USA
+    technology: semiconductors
+    transferability: "Imprecise; the WLS estimate in the same table is 1.0 (3.6)."
+    source_location: "Table 9, col. 1, p. 342"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 9, col. 1 (OLS 1970-1993), p. 342 (5.8, s.e. 4.4, N = 712)"

@@ -1,0 +1,169 @@
+study:
+  study_id: brandsaas2025plans
+  title: "From Plans to Starts: Examining Recent Trends in Manufacturing Plant Construction"
+  authors: ["Brandsaas, Eirik Eylands", "Kurtzman, Robert", "Nichols, Joseph"]
+  year: 2025
+  journal_or_publisher: "FEDS Notes, Board of Governors of the Federal Reserve System"
+  doi: "10.17016/2380-7172.3667"
+  working_paper_id: ""
+  url: "https://www.federalreserve.gov/econres/notes/feds-notes/from-plans-to-starts-examining-recent-trends-in-manufacturing-plant-construction-20250114.html"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A Federal Reserve Board note (14 January 2025) using Dodge Data & Analytics microdata on more than 20,000
+    manufacturing projects since 2019 to trace planning starts, construction starts, abandonments and the stock of plans.
+    Its main contribution for policy evaluation is timing: planning starts for new plants surged in 2021, well before the
+    CHIPS and Science Act and the IRA, and peaked around their enactment; the 2022 peak in construction starts came from
+    projects already in planning before the laws passed. A further rise in planning followed passage in late 2022 and
+    early 2023, and the stock of plans kept growing, but the share of young plans has fallen since mid-2023, leaving an
+    ageing pipeline that may be abandoned. Most starts follow less than a year of planning. The note is descriptive,
+    attributes the boom jointly to incentives and market forces, and measures activity rather than completed capacity.
+  research_designs: [descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [tools]
+  themes: [additionality, sequencing]
+  countries: [USA]
+  technologies: [manufacturing_general, semiconductors, batteries]
+  study_period: "2019-2024"
+  funding_conflicts: "Federal Reserve Board staff; no external funding or conflicts stated."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.federalreserve.gov/econres/notes/feds-notes/from-plans-to-starts-examining-recent-trends-in-manufacturing-plant-construction-20250114.html"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Batch B7 (wave 3b). DOI from the batch list; fetched the Federal Reserve HTML page via curl and read the full text, figure notes and footnotes (charts are images, so only values stated in text are used). The note's suggested citation says 2024 but it was published 14 January 2025; year set to 2025."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Descriptive timing analysis; no causal estimate."}
+    identification_strategy: {rating: not_applicable, note: "No identification; timing relative to enactment is shown graphically."}
+    measurement_quality: {rating: moderate, note: "Dodge project microdata validated against Dodge aggregates; planning starts before 2019 mislabelled; LNG terminals included as manufacturing."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual path absent the laws."}
+    sample_coverage: {rating: high, note: "Over 20,000 projects covering the Dodge manufacturing universe since 2019."}
+    statistical_uncertainty: {rating: not_applicable, note: "Time series without uncertainty."}
+    robustness: {rating: low, note: "Series volatile and dominated by a few very large projects; no sensitivity analysis."}
+    external_validity: {rating: moderate, note: "US-wide manufacturing; short window."}
+    transparency_reproducibility: {rating: low, note: "Proprietary Dodge microdata."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Timing evidence directly qualifies attribution of the 2021-24 factory boom to CHIPS and the IRA."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No treatment comparison."}
+    policy_endogeneity: {level: some_concerns, note: "Legislation was debated through 2021-22 while plans surged; the pre-enactment surge may partly reflect expected incentives."}
+    reverse_causality: {level: not_applicable, note: "No effect estimated."}
+    omitted_variables: {level: high, note: "Post-pandemic demand, reshoring and chip shortages coincide with the laws."}
+    pre_trend_violation: {level: high, note: "Planning starts were already surging in 2021, before enactment."}
+    anticipation_effects: {level: high, note: "Bills (e.g. CHIPS funding debates) were public in 2021, so pre-enactment plans may be anticipatory."}
+    treatment_heterogeneity: {level: some_concerns, note: "Sectors not separated in the note."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Planning data start in 2019; older plans unobserved."}
+    publication_bias: {level: low, note: "Staff monitoring note."}
+    model_dependence: {level: low, note: "Simple aggregation."}
+  us_applicability: {rating: high, note: "US manufacturing construction in the CHIPS/IRA period."}
+
+policy_cases:
+  - policy_case_id: brandsaas2025plans-pc1
+    program: "CHIPS and Science Act and Inflation Reduction Act manufacturing incentives (as the policy backdrop to the manufacturing construction boom)"
+    legislation: ["CHIPS Act", "IRA 48C", "IRA 45X"]
+    instrument_ids: [sectoral_policy_package]
+    objective: "Expand domestic manufacturing investment in semiconductors, batteries and clean-energy goods"
+    rationales: [supply_chain_resilience, environmental_externalities]
+    rationale_evidence: "Not examined; the note treats incentives and market forces jointly as drivers."
+    barriers: [high_upfront_capital, operating_cost_disadvantage]
+    country: USA
+    geographic_scale: national
+    technologies: [manufacturing_general, semiconductors, batteries]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US lagged Asia in battery and leading-edge chip manufacturing scale."
+    implementation_period: "Enacted August 2022; data 2019-2024"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [generosity]
+    complementary_policies: "Market forces named by the authors: semiconductor and battery demand, supply-chain reshoring"
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: brandsaas2025plans-f1
+    policy_case_id: brandsaas2025plans-pc1
+    research_question: "How much of the manufacturing construction boom began before the CHIPS Act and IRA?"
+    pillar: tools
+    outcome_id: construction
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Planning starts for new manufacturing plants surged in 2021, well before the laws, and peaked around enactment; the 2022 peak in construction starts was driven by projects that entered planning before the IRA or CHIPS passed."
+    mechanism: "Post-pandemic demand and reshoring pressures, possibly plus anticipation of legislation, launched projects before the incentives existed."
+    conditions: "Dodge manufacturing projects, 2019-2024; three-month moving averages in nominal terms."
+    limitations: "Timing alone cannot separate anticipation of the laws from market drivers; series dominated by a few large projects."
+    design_features_tested: []
+    source_location: "Section 2, text on Figure 2"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: brandsaas2025plans-f2
+    policy_case_id: brandsaas2025plans-pc1
+    research_question: "Did manufacturing project planning rise after the laws were enacted?"
+    pillar: tools
+    outcome_id: announced_investment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "A further jump in planning starts occurred in late 2022 and the first half of 2023, after passage, and the stock of projects in planning grew throughout, accelerating after enactment."
+    mechanism: "Consistent with incentives adding new projects to the pipeline, but not tested."
+    conditions: "Planning activity, not construction completed."
+    limitations: "Activity measure with no counterfactual; plans are frequently abandoned before construction."
+    design_features_tested: []
+    source_location: "Section 2, text on Figure 2 and Figure 4 (left panel)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: brandsaas2025plans-f3
+    policy_case_id: brandsaas2025plans-pc1
+    research_question: "Is the post-enactment manufacturing pipeline converting into construction?"
+    pillar: tools
+    outcome_id: final_investment_decision
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "About three quarters of construction starts (value-weighted) followed less than a year of planning, yet since mid-2023 the share of plans under a year old has declined and abandonments have been volatile, leaving a large and ageing stock of plans whose conversion is uncertain."
+    mechanism: "Older plans may reflect uncertainty, shifting outlooks or mothballing rather than imminent starts."
+    conditions: "Through late 2024."
+    limitations: "The authors cannot say whether ageing plans signal future starts or future abandonments."
+    design_features_tested: []
+    source_location: "Section 2, text on Figure 3 (both panels) and Figure 4"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: brandsaas2025plans-e1
+    finding_id: brandsaas2025plans-f3
+    outcome_measure: "Share of manufacturing construction starts with planning length under one year (weighted by value at construction)"
+    treatment_measure: "Not applicable"
+    estimate: 75
+    unit: "percent of value-weighted construction starts (approximate, 'about 75%')"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Dodge manufacturing projects since 2019 (over 20,000 projects in the full sample)"
+    estimation_method: "Distribution of time from planning start to construction start"
+    specification: ""
+    time_horizon: "2019-2024"
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Section 2, text on Figure 3 (left panel)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 2, paragraph on Figure 3 left panel (about 75% of value-weighted starts had planning lengths under a year)"

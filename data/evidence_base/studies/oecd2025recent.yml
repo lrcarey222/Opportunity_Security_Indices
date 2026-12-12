@@ -1,0 +1,188 @@
+study:
+  study_id: oecd2025recent
+  title: "Recent trends in semiconductor subsidies"
+  authors: ["OECD"]
+  year: 2025
+  journal_or_publisher: "OECD Policy Briefs, OECD Publishing, Paris"
+  doi: "10.1787/5e91af33-en"
+  working_paper_id: ""
+  url: "https://www.oecd.org/en/publications/recent-trends-in-semiconductor-subsidies_5e91af33-en.html"
+  publication_status: report
+  peer_review_status: unclear
+  related_versions:
+    - {label: "OECD Trade Policy Papers No. 289 (2025), How Governments Back the Largest Manufacturing Firms: Insights from the OECD MAGIC Database (underlying database and method)", url: "https://doi.org/10.1787/d93ed7db-en", relation: related_report}
+  summary: >-
+    A four-page OECD brief (4 April 2025) drawing on the MAGIC firm-level database of government support to large
+    manufacturers. It reports semiconductor subsidies as a share of firm revenue by instrument, value-chain segment and
+    home region for 2006-2023. Support rose markedly from 2020, with a 2023 jump in grants as fab-construction schemes
+    began; contract foundries receive the most relative to revenue. China-based firms remain the most heavily supported,
+    roughly doubling to about a tenth of revenue by 2023 even before counting below-market government equity. Firm-level
+    trajectories diverge sharply from the aggregates, and EU and US programmes also benefited firms headquartered
+    elsewhere. Using the geographic split of firms' long-lived assets, the brief finds no sign of reshoring through 2023.
+    It is descriptive: no counterfactual, the 2023 cut-off precedes most CHIPS-funded capacity, and the method is
+    documented only in the companion paper.
+  research_designs: [descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [tools]
+  themes: [additionality, interoperability]
+  countries: [WLD, USA, CHN, JPN, KOR, TWN, EUU]
+  technologies: [semiconductors]
+  study_period: "2006-2023"
+  funding_conflicts: "OECD Secretariat (Trade and Agriculture Directorate) publication; no external funding stated. OECD members include the major subsidising economies except China."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.oecd.org/en/publications/recent-trends-in-semiconductor-subsidies_5e91af33-en.html", "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/04/recent-trends-in-semiconductor-subsidies_dcbb85af/5e91af33-en.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Batch B7 (wave 3b). DOI from the batch list, confirmed on the OECD landing page; read the full 4-page open-access PDF (CC BY 4.0) via pdftotext. Chart values are images; only numbers stated in the text are recorded. Companion Trade Policy Paper 289 not read. Country list reflects regions named in the brief; the exact firm sample by country is in the MAGIC documentation."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Descriptive measurement; no causal claim about subsidy effects."}
+    identification_strategy: {rating: not_applicable, note: "No identification strategy."}
+    measurement_quality: {rating: moderate, note: "Firm-level grants, tax concessions and below-market borrowing from annual reports; below-market equity (large for China) excluded; domestic-asset share is a coarse proxy for production location."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual for reshoring or investment absent subsidies."}
+    sample_coverage: {rating: moderate, note: "Large firms in the MAGIC database only; smaller firms and unlisted projects omitted."}
+    statistical_uncertainty: {rating: not_applicable, note: "Aggregates without uncertainty."}
+    robustness: {rating: low, note: "No sensitivity analysis in the brief."}
+    external_validity: {rating: moderate, note: "Global sample, but the 2023 cut-off predates most CHIPS and EU Chips Act disbursements."}
+    transparency_reproducibility: {rating: moderate, note: "Database documented in a companion paper; firm-level data not in the brief."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; intergovernmental secretariat, though members are subsidisers."}
+    neis_relevance: {rating: high, note: "Cross-country subsidy intensity and the absence of reshoring bear on subsidy-race and allied-specialisation claims."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Database covers large firms; inclusion criteria shape aggregates."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimated."}
+    reverse_causality: {level: not_applicable, note: "No effect estimated."}
+    omitted_variables: {level: high, note: "The no-reshoring observation does not control for demand, construction lags or geopolitics."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: some_concerns, note: "Assets under construction may not yet appear as long-lived domestic assets by 2023."}
+    treatment_heterogeneity: {level: high, note: "The brief itself notes firm trajectories diverge sharply from aggregates."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Firms that exit or are acquired drop from the panel."}
+    publication_bias: {level: low, note: "Institutional monitoring brief; reports unfavourable patterns."}
+    model_dependence: {level: some_concerns, note: "Subsidy-equivalent of below-market borrowing depends on benchmark rate assumptions."}
+  us_applicability: {rating: moderate, note: "Covers US-based firms and notes US programmes benefit foreign firms; timing too early to judge CHIPS Act outcomes."}
+
+policy_cases:
+  - policy_case_id: oecd2025recent-pc1
+    program: "Government support to semiconductor firms (grants, income-tax concessions, below-market borrowing) across China, OECD Asia-Pacific, Europe and North America, incl. fab-construction schemes from 2023"
+    legislation: ["CHIPS Act", "EU Chips Act"]
+    instrument_ids: [capital_grant, investment_tax_credit, concessional_loan, public_equity]
+    objective: "Encourage construction of new semiconductor fabs and domestic production capacity"
+    rationales: [supply_chain_resilience]
+    rationale_evidence: "The brief notes semiconductors are 'often deemed' strategic; it does not test the rationale and stresses additionality and subsidy-race risks."
+    barriers: [high_upfront_capital, foreign_trade_distortion]
+    country: WLD
+    geographic_scale: global
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Leading-edge foundry capacity is concentrated in East Asia; US and EU schemes aim to relocate part of it."
+    implementation_period: "2006-2023 (surge from 2020; grants jump in 2023)"
+    policy_intensity: "China-based firms about 10 percent of revenue in 2023 (p. 3); other regions lower (Figure 2)"
+    eligibility: "Firm-level support to semiconductor producers across value-chain segments"
+    conditionality: ""
+    design_features: [generosity, foreign_investment_treatment, market_concentration]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: oecd2025recent-f1
+    policy_case_id: oecd2025recent-pc1
+    research_question: "How fast has semiconductor subsidy intensity risen, and through which instruments and segments?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Subsidies relative to semiconductor firms' revenue have risen considerably since at least 2020, with a notable 2023 jump in grants linked to new fab-construction schemes; contract foundries receive the most relative to revenue, followed by IDMs and fabless firms."
+    mechanism: "Governments competing to attract fab construction channel grants to the capital-intensive manufacturing segment."
+    conditions: "Large firms in the MAGIC database; through 2023."
+    limitations: "Input measure only; rising support is not evidence of effectiveness or of distortion by itself."
+    design_features_tested: []
+    source_location: "Page 2, text and Figure 1"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: oecd2025recent-f2
+    policy_case_id: oecd2025recent-pc1
+    research_question: "Do China-based semiconductor firms receive more support than firms elsewhere?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "China-based firms remain the most heavily subsidised relative to revenue, rising from an average of about 5 percent to about 10 percent of revenue by 2023, and this excludes below-market equity from government guidance funds such as the national IC fund."
+    mechanism: "State investment funds and grants sustain capacity growth irrespective of private returns."
+    conditions: "Revenue-weighted regional averages."
+    limitations: "Excluding below-market equity understates Chinese support; the comparison says nothing about effects on capacity or prices."
+    design_features_tested: []
+    source_location: "Page 3, text and Figure 2"
+    strategic_choices: [secure, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: oecd2025recent-f3
+    policy_case_id: oecd2025recent-pc1
+    research_question: "Have subsidised semiconductor firms reshored production to their home jurisdictions?"
+    pillar: tools
+    outcome_id: dependency_reduction
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: descriptive
+    principal_result: "Through 2023 there is no sign that semiconductor firms moved productive assets home: the share of long-lived physical assets held domestically was flat or slightly falling for OECD-based firms, although the domestic share of revenue rose, especially for China-based firms."
+    mechanism: "Fab projects take years; subsidies may also fund expansion abroad (including in other subsidising jurisdictions)."
+    conditions: "2017-2023; asset-location data from annual reports."
+    limitations: "Too early for CHIPS-era fabs to show up as completed assets; no counterfactual, so subsidies may have prevented further offshoring."
+    design_features_tested: []
+    source_location: "Pages 3-4, text and Figure 3"
+    strategic_choices: [secure, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: oecd2025recent-f4
+    policy_case_id: oecd2025recent-pc1
+    research_question: "Who captures semiconductor support, and does it cross borders?"
+    pillar: tools
+    outcome_id: domestic_foreign_distribution
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Firm-level support diverges sharply from regional aggregates: certain large IDMs and contract foundries saw subsidies grow by several percentage points of revenue between 2021 and 2023, and large EU and US programmes also benefited firms based in other regions."
+    mechanism: "Fab-attraction schemes concentrate awards on the few firms able to build leading-edge capacity, wherever they are headquartered."
+    conditions: "2021-2023."
+    limitations: "Firms are not named in the brief; concentration is described qualitatively."
+    design_features_tested: [{feature: foreign_investment_treatment, result: "US and EU schemes open to foreign-headquartered firms channelled support to them."}, {feature: market_concentration, result: "Support increases concentrated on a few large IDMs and foundries."}]
+    source_location: "Page 3, 'Why is this important?' section"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: oecd2025recent-e1
+    finding_id: oecd2025recent-f2
+    outcome_measure: "Semiconductor subsidies as a share of firm revenue, China-based firms (revenue-weighted average)"
+    treatment_measure: "Not applicable (level in 2023)"
+    estimate: 10
+    unit: "percent of firm revenue, 2023 (up from an average of about 5 percent)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "China-based semiconductor firms in the OECD MAGIC database"
+    estimation_method: "Revenue-weighted aggregation of firm-level grants, tax concessions and below-market borrowing"
+    specification: "Excludes below-market government equity"
+    time_horizon: "2023"
+    baseline: "About 5 percent of revenue around 2018-19"
+    geography: CHN
+    technology: semiconductors
+    transferability: "Understates total Chinese support"
+    source_location: "Page 3, first paragraph; Figure 2"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at page 3, first paragraph (China-based firms from an average of 5% of revenue to 10% by 2023; below-market equity excluded)"

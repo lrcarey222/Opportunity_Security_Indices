@@ -1,0 +1,293 @@
+study:
+  study_id: brander2015effects
+  title: "The Effects of Government-Sponsored Venture Capital: International Evidence"
+  authors: ["Brander, James A.", "Du, Qianqian", "Hellmann, Thomas"]
+  year: 2015
+  journal_or_publisher: "Review of Finance 19(2): 571-618"
+  doi: "10.1093/rof/rfu009"
+  working_paper_id: "NBER w16521"
+  url: "https://www.nber.org/papers/w16521"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 16521 (November 2010), the version read", url: "https://www.nber.org/papers/w16521", relation: earlier_working_paper}
+  summary: >-
+    Uses VentureXpert and AVCJ data on 21,852 venture-backed enterprises in 25 countries first financed in 2000-2008
+    to compare exit outcomes (IPO or acquisition) for firms backed only by private VCs with those receiving some
+    funding from government-sponsored VCs (GVCs). The relationship is non-monotonic. Firms with a minority GVC share
+    exit more often than pure-private firms, firms with a majority GVC share exit less often, and pure-GVC firms are
+    no different. IV estimates using country-year GVC availability keep the pattern, but the authors flag their
+    limits. The majority-GVC underperformance appears only when private VC is abundant ('hot' markets). The
+    minority-GVC advantage comes from government-supported private funds, not government-owned funds. The paper
+    reads this as GVC money working best when disciplined by private co-investors. It measures exits only, not
+    returns, fiscal cost or innovation.
+  research_designs: [observational_regression, instrumental_variables]
+  primary_design: observational_regression
+  pillars: [tools, institutions]
+  themes: [additionality, complementarity]
+  countries: [WLD, USA, CAN, AUS, BRA, IND, ISR]
+  technologies: [manufacturing_general, economy_wide]
+  study_period: "2000-2008 (first VC rounds); exits observed to data cut-off"
+  funding_conflicts: "Financial support from the World Economic Forum and SSHRC; builds on a WEF working paper. No conflicts disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://web.archive.org/web/2020/https://www.nber.org/system/files/working_papers/w16521/w16521.pdf", "https://api.crossref.org/works/10.1093/rof/rfu009"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Journal details verified via Crossref (RoF 19(2):571-618, online 2014, print 2015). NBER site was down, so read the November 2010 NBER WP via a Wayback Machine copy of the NBER PDF. Read abstract, introduction (pp. 1-3), sections 4-6 (pp. 6-13), Tables 5, 7, 8 and 9. Published version (paywalled, not read) may differ in coefficients and adds results on investment amounts."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Treatment (GVC share) is chosen by investors; IV is country-year GVC availability, which the authors admit cannot address governments choosing where to be active."}
+    identification_strategy: {rating: low, note: "Instruments are aggregates of the endogenous variable; exactly identified so no over-ID test; first stages not reported in tables."}
+    measurement_quality: {rating: moderate, note: "Exit is a coarse success measure; GVC classification from commercial databases."}
+    counterfactual_credibility: {rating: low, note: "Pure-private VC firms are a selected comparison group."}
+    sample_coverage: {rating: high, note: "Large international sample, about half US."}
+    statistical_uncertainty: {rating: moderate, note: "Country-clustered SEs reported; some key coefficients only significant at 10 percent."}
+    robustness: {rating: moderate, note: "Pattern holds across polynomial and categorical specs, first-round measures and IV; GVC-Major loses significance in first-round spec."}
+    external_validity: {rating: moderate, note: "Mixes many national GVC schemes of differing design."}
+    transparency_reproducibility: {rating: low, note: "Proprietary databases; first-stage and several robustness results unreported."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Main cross-country test of public VC co-investment versus government-led funding."}
+  bias_risks:
+    selection_bias: {level: high, note: "GVCs may select firms on unobservables; IV only partly addresses this."}
+    policy_endogeneity: {level: some_concerns, note: "Governments are more active in cold markets, which the authors document."}
+    reverse_causality: {level: some_concerns, note: "Dynamic selection (successful firms attract GVC later) tested and largely rejected: 81 percent of GVC firms had GVC in the first round."}
+    omitted_variables: {level: some_concerns, note: "Country, industry and year fixed effects only; no firm quality measures."}
+    pre_trend_violation: {level: not_applicable, note: "Cross-sectional design."}
+    anticipation_effects: {level: not_applicable, note: "Not relevant."}
+    treatment_heterogeneity: {level: some_concerns, note: "The average GVC effect is close to zero and hides opposing minority and majority effects, which is the main finding."}
+    spillovers_to_controls: {level: unclear, note: "GVC activity could crowd private VC in or out of the same markets."}
+    survivorship_bias: {level: some_concerns, note: "Only VC-funded firms observed; database coverage of failures uncertain."}
+    publication_bias: {level: unclear, note: "Non-monotonic pattern found by specification search over polynomial orders."}
+    model_dependence: {level: some_concerns, note: "Cubic and tercile cut-offs chosen by fit."}
+  us_applicability: {rating: moderate, note: "Relevant to SSBCI-style co-investment, SBIC matching and fund-of-funds designs; the US half of the sample shows weaker effects."}
+
+policy_cases:
+  - policy_case_id: brander2015effects-pc1
+    program: "Government-sponsored venture capital (government-owned funds and government-supported private funds via matching, tax credits, fund-of-funds), 25 countries"
+    legislation: []
+    instrument_ids: [public_venture_capital, public_equity]
+    objective: "Increase financing and success of high-potential entrepreneurial ventures."
+    rationales: [financial_market_failure, knowledge_spillovers]
+    rationale_evidence: "Assumed; the paper does not test for a financing gap but documents that GVCs invest more counter-cyclically (higher share in cold markets)."
+    barriers: [limited_access_to_finance, commercial_uncertainty]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [manufacturing_general, economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: prototype
+    commercial_maturity: first_commercial
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2000-2008 investment rounds"
+    policy_intensity: "About 9 percent of enterprises received some GVC funding (1,918 of 21,852)"
+    eligibility: "Varies by national scheme."
+    conditionality: ""
+    design_features: [risk_sharing, competition_discipline]
+    complementary_policies: "Private VC co-investment."
+    institutional_arrangements: "Government-owned VC firms (e.g. BDC, EDBI, In-Q-Tel) vs government-supported private VC (e.g. SBICs, Canadian labour-sponsored funds, UK fund of funds)."
+
+findings:
+  - finding_id: brander2015effects-f1
+    policy_case_id: brander2015effects-pc1
+    research_question: "Does public co-investment alongside private VC improve venture outcomes?"
+    pillar: tools
+    outcome_id: commercialization
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Enterprises where government-sponsored VCs supplied a minority (under 50 percent) of funding were significantly more likely to exit via IPO or acquisition than enterprises funded only by private VCs, conditional on country, industry and year effects."
+    mechanism: "Authors suggest GVC money adds value when private co-investors retain control and discipline."
+    conditions: "Mixed public-private syndicates; holds in both hot and cold markets, stronger in hot."
+    limitations: "Selection on unobservables only partly addressed by a country-year availability instrument; exit is a coarse outcome."
+    design_features_tested: [{feature: risk_sharing, result: "Minority public share alongside private VC associated with higher exit rates."}]
+    source_location: "Table 5 Panel B col. 2, p. 22; Section 4.1, pp. 7-8"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5 Panel B col. 2, p. 22 (GVC-Minor 0.245***, s.e. 0.0710; country, industry, year FE) and Section 5.2, p. 11 (minority positive in hot and cold, stronger in hot)"
+  - finding_id: brander2015effects-f2
+    policy_case_id: brander2015effects-pc1
+    research_question: "Does heavy reliance on government VC improve venture outcomes?"
+    pillar: tools
+    outcome_id: commercialization
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Enterprises with a majority (50-99 percent) GVC share exited significantly less often than pure-private benchmarks, and enterprises funded entirely by GVCs were statistically indistinguishable from them; on average, any GVC funding had only a small positive association with exit."
+    mechanism: "Weaker governance and non-profit objectives when government investors dominate."
+    conditions: "Strongest where private VC is abundant (see f3)."
+    limitations: "Majority-GVC coefficient loses significance in first-round-only specification; associational."
+    design_features_tested: []
+    source_location: "Table 5 Panel B cols. 1-3, p. 22; Table 6 Panel B discussion, pp. 8-9"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5 Panel B cols. 1-2, p. 22 (GVC-Major -0.162**, GVC-Pure 0.0733 n.s., GVC-Indicator 0.127**) and p. 9 (GVC-Major no longer significant in first-round Table 6 Panel B)"
+  - finding_id: brander2015effects-f3
+    policy_case_id: brander2015effects-pc1
+    research_question: "Does the effect of public VC depend on private-capital market conditions?"
+    pillar: tools
+    outcome_id: commercialization
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "GVCs hold a larger market share in cold markets. The majority-GVC exit penalty is large and significant only for firms first financed in hot markets (when private VC is abundant) and insignificant in cold markets."
+    mechanism: "Public capital is least additional, and possibly displaces better-governed private capital, when private finance is plentiful."
+    conditions: "Hot market defined as country-year VC funding above the country average."
+    limitations: "Subsample split; hot/cold definition is coarse."
+    design_features_tested: [{feature: targeting_precision, result: "Counter-cyclical deployment avoids the majority-GVC penalty seen in hot markets."}]
+    source_location: "Table 8 and Table 9 cols. 3-4, pp. 27-28; Section 5.2, p. 11"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 8 cols. 3-4, p. 27 (GVC share 11.24 percent cold vs 7.35 percent hot), Table 9 cols. 3-4, p. 28 and Section 5.2, p. 11"
+  - finding_id: brander2015effects-f4
+    policy_case_id: brander2015effects-pc1
+    research_question: "Does government ownership of VC funds perform differently from government support of private funds?"
+    pillar: institutions
+    outcome_id: commercialization
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "The minority-GVC exit advantage is concentrated in government-supported (privately managed) funds; minority investments by government-owned VC funds show no significant association with exits, and government-owned funds more often take majority or sole positions."
+    mechanism: "Government ownership impedes cooperation with private VCs; multiple public objectives dilute profit discipline."
+    conditions: "Enterprise counted as government-owned-backed if any investor is a government-owned VC."
+    limitations: "Classification coarse; small cell sizes for government-owned funds (565 enterprises)."
+    design_features_tested: [{feature: competition_discipline, result: "Public money channelled through private managers associated with better exits than government-run funds."}]
+    source_location: "Table 9 cols. 5-6, p. 28; Section 5.3, pp. 11-12"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 9 cols. 5-6, p. 28 (minority GOVC 0.0294 n.s.; minority GSVC 0.207***) and Section 5.3, pp. 11-12"
+
+  - finding_id: brander2015effects-f5
+    policy_case_id: brander2015effects-pc1
+    research_question: "Does public co-investment alongside private VC improve venture outcomes in the United States specifically?"
+    pillar: tools
+    outcome_id: commercialization
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "In the US subsample neither minority nor majority GVC funding is significantly associated with exit: the signs match the pooled pattern but the coefficients are smaller and insignificant. The pooled non-monotonic pattern is driven by non-US enterprises, and GVCs play a minor role in the US market (majority and pure GVC under 1 percent of US enterprises)."
+    mechanism: "The authors attribute this to the US private VC market being large enough to swamp the government-supported segment."
+    conditions: "US enterprises, all-rounds categorical model; few majority or pure GVC cases in the US."
+    limitations: "Small US GVC cell sizes limit power, so a null here is not evidence of no effect; associational."
+    design_features_tested: []
+    source_location: "Table 9 cols. 1-2, p. 28; Section 5.1, p. 10; Table 8 cols. 1-2, p. 27"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "Added by AI second-pass check 2026-12-10: the pooled minority-GVC result (f1) hides an insignificant US-subsample result (GVC-Minor 0.119, s.e. 0.0760; GVC-Major -0.0054, s.e. 0.167) that NEIS should see separately."
+
+effect_estimates:
+  - estimate_id: brander2015effects-e1
+    finding_id: brander2015effects-f1
+    outcome_measure: "Probability of exit (IPO or acquisition)"
+    treatment_measure: "GVC-Minor indicator (0 < GVC share < 50 percent) vs pure private VC"
+    estimate: 0.245
+    unit: "probit coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0710
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "21,852 enterprises"
+    estimation_method: "Probit with country, industry and year FE; SEs clustered by country"
+    specification: "Categorical GVC specification (NBER WP version)"
+    time_horizon: "Exit by data cut-off"
+    baseline: "Enterprises funded only by private VCs"
+    geography: WLD
+    technology: economy_wide
+    transferability: "Coefficient not a marginal effect; published RoF version may differ."
+    source_location: "Table 5 Panel B, col. 2, p. 22 (NBER w16521)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5 Panel B col. 2, p. 22 (0.245***, s.e. 0.0710, N 21,852)"
+  - estimate_id: brander2015effects-e2
+    finding_id: brander2015effects-f2
+    outcome_measure: "Probability of exit (IPO or acquisition)"
+    treatment_measure: "GVC-Major indicator (50 percent <= GVC share < 100 percent) vs pure private VC"
+    estimate: -0.162
+    unit: "probit coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0720
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "21,852 enterprises"
+    estimation_method: "Probit with country, industry and year FE; SEs clustered by country"
+    specification: "Categorical GVC specification (NBER WP version)"
+    time_horizon: "Exit by data cut-off"
+    baseline: "Enterprises funded only by private VCs"
+    geography: WLD
+    technology: economy_wide
+    transferability: "Coefficient not a marginal effect."
+    source_location: "Table 5 Panel B, col. 2, p. 22 (NBER w16521)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5 Panel B col. 2, p. 22 (-0.162**, s.e. 0.0720, N 21,852)"
+  - estimate_id: brander2015effects-e3
+    finding_id: brander2015effects-f3
+    outcome_measure: "Probability of exit (IPO or acquisition)"
+    treatment_measure: "GVC-Major indicator, firms first financed in hot markets"
+    estimate: -0.260
+    unit: "probit coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0890
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "13,855 enterprises (hot-market subsample)"
+    estimation_method: "Probit with full controls; SEs clustered by country"
+    specification: "Cold-market subsample coefficient -0.0867 (SE 0.0989), not significant"
+    time_horizon: "Exit by data cut-off"
+    baseline: "Pure private VC firms in hot markets"
+    geography: WLD
+    technology: economy_wide
+    transferability: ""
+    source_location: "Table 9, col. 3, p. 28 (NBER w16521)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 9 col. 3 (hot market), p. 28 (-0.260***, s.e. 0.0890, N 13,855)"
+  - estimate_id: brander2015effects-e4
+    finding_id: brander2015effects-f4
+    outcome_measure: "Probability of exit (IPO or acquisition)"
+    treatment_measure: "Minority GVC investment by government-supported (privately managed) VC"
+    estimate: 0.207
+    unit: "probit coefficient"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0659
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "21,852 enterprises"
+    estimation_method: "Probit with GVC variables interacted with government-ownership indicator"
+    specification: "Government-owned minority coefficient 0.0294 (SE 0.189), not significant"
+    time_horizon: "Exit by data cut-off"
+    baseline: "Pure private VC firms"
+    geography: WLD
+    technology: economy_wide
+    transferability: ""
+    source_location: "Table 9, cols. 5-6, p. 28 (NBER w16521)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 9 col. 6 (government-supported), p. 28 (0.207***, s.e. 0.0659, N 21,852)"

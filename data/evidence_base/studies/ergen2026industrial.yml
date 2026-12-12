@@ -1,0 +1,244 @@
+study:
+  study_id: ergen2026industrial
+  title: "Industrial Policy and Sectoral Coordination: The Collapse of Germany's Solar Industry"
+  authors: ["Ergen, Timur"]
+  year: 2026
+  journal_or_publisher: "Politics and Governance"
+  doi: "10.17645/pag.11335"
+  working_paper_id: ""
+  url: "https://www.cogitatiopress.com/politicsandgovernance/article/view/11335"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: >-
+    A historical case study of German solar industrial policy from the 1990s to the mid-2010s, built from
+    parliamentary records, company reports, association papers, press coverage and background interviews. The
+    Renewable Energy Sources Act feed-in tariff, KfW rooftop grants and East German regional aid drew billions into
+    domestic cell and module plants and tens of thousands of jobs. When Chinese capacity expansion caused a price
+    collapse from 2010, German producers failed in a wave of insolvencies and exits, and by 2012 domestic cell
+    capacity was about the size of one large Chinese producer. The author argues the deeper failure was
+    coordinative: the coalition that demand support created (manufacturers, installers, tool makers, utilities,
+    consumers) split along supply-chain lines, blocking any coordinated adjustment, trade response or
+    consolidation, while ballooning surcharges eroded legitimacy. The author stresses this is a plausible
+    interpretation, not systematic process tracing.
+  research_designs: [institutional_case_study, qualitative, descriptive_statistics]
+  primary_design: institutional_case_study
+  pillars: [institutions, sectors, tools]
+  themes: [political_economy, sequencing, place_based]
+  countries: [DEU, EUU, CHN]
+  technologies: [solar]
+  study_period: "1990s-2014"
+  funding_conflicts: "Author declares no conflict of interests (p. 14); no funding statement found in the sections read."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://doi.org/10.17645/pag.11335"
+    - "https://www.cogitatiopress.com/politicsandgovernance/article/download/11335/5050"
+    - "https://api.crossref.org/works/10.17645/pag.11335"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via the DOI landing page (Cogitatio, CC BY 4.0) and Crossref (vol. 14, article 11335, published 15 April 2026). Read the open-access PDF: abstract, Section 3 (data and approach) pp. 5-6, Section 4.1 pp. 6-8, Section 4.2 and Table 1 pp. 8-10, parts of Section 4.3 pp. 10-13, and the conclusion pp. 13-14."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Single-case historical narrative; the author explicitly says it is not systematic process tracing and offers one plausible interpretation."}
+    identification_strategy: {rating: not_applicable, note: "No causal identification; qualitative reconstruction."}
+    measurement_quality: {rating: moderate, note: "Rich documentary sources; capacity, investment and jobs figures taken from industry associations and press estimates."}
+    counterfactual_credibility: {rating: very_low, note: "No systematic comparison with countries whose industries survived or with alternative German policies."}
+    sample_coverage: {rating: moderate, note: "German federal level and main firms; internal firm and association deliberations largely opaque (p. 6)."}
+    statistical_uncertainty: {rating: not_applicable, note: "No statistical estimation."}
+    robustness: {rating: not_applicable, note: "No alternative specifications."}
+    external_validity: {rating: low, note: "Author flags the solar sector as an outlier: parliament-set tariffs, young sector, severe external shock (p. 14)."}
+    transparency_reproducibility: {rating: moderate, note: "Sources cited and drawn from a larger documented project (Ergen 2015)."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Canonical failure case for the claim that deployment demand anchors domestic manufacturing."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Case chosen as a failure; mechanism inferred from one outcome."}
+    policy_endogeneity: {level: not_applicable, note: "No estimation of policy effects."}
+    reverse_causality: {level: some_concerns, note: "Coalition fragmentation may be a consequence rather than a cause of the industry's cost disadvantage."}
+    omitted_variables: {level: high, note: "Chinese state-backed capacity expansion, input costs, scale and technology choice could explain collapse irrespective of coordination."}
+    pre_trend_violation: {level: not_applicable, note: "No before-after comparison."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: some_concerns, note: "Thin-film, crystalline, equipment and installer segments fared differently."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "Focuses on exits and failures."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: moderate, note: "Direct cautionary analogue for IRA-era demand support plus 45X manufacturing credits facing Chinese overcapacity, though US policy pairs demand support with tariffs and production credits that Germany lacked."}
+
+policy_cases:
+  - policy_case_id: ergen2026industrial-pc1
+    program: "German solar deployment support: Renewable Energy Sources Act (EEG) feed-in tariffs from 2000, KfW 100,000 Rooftops investment grant programme (1999-2003), and East German regional structural aid"
+    legislation: ["Erneuerbare-Energien-Gesetz (EEG) 2000"]
+    instrument_ids: [feed_in_tariff, consumer_subsidy, regional_development_program]
+    objective: "Expand solar deployment and, explicitly, nurture a domestic photovoltaics manufacturing industry and regional restructuring."
+    rationales: [environmental_externalities, learning_externalities, distributional_regional]
+    rationale_evidence: "Learning-curve beliefs and regional development aims are described as motivations; the study does not test them."
+    barriers: [demand_uncertainty, insufficient_scale, foreign_trade_distortion, coordination_failure]
+    country: DEU
+    geographic_scale: national
+    technologies: [solar]
+    supply_chain_nodes: [Deployment, Components, Assembly]
+    technical_maturity: industrial_scaling
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Germany was the global deployment centre and Q-Cells the 2008 production volume leader, then was overtaken by Chinese producers."
+    implementation_period: "1999-2013"
+    policy_intensity: "Installations 2008-2012 exceeded plans two- to threefold annually; an estimated EUR 100 billion of payment obligations for non-privileged consumers by 2012 (citing Frondel et al. 2012), p. 10."
+    eligibility: "Solar generators (feed-in tariff); households and firms (KfW grants); regional aid in eastern Germany."
+    conditionality: "None tied to domestic manufacturing; no local content conditions."
+    design_features: [generosity, predictability]
+    complementary_policies: "Earlier R&D support; EU provisional antidumping duties and minimum-price undertaking on Chinese modules came only in 2013, reportedly against the German government's position (pp. 10, 13)."
+    institutional_arrangements: "Feed-in rates set by parliament rather than an agency; sector carried by policy networks distinct from the Economics Ministry (p. 14)."
+
+findings:
+  - finding_id: ergen2026industrial-f1
+    policy_case_id: ergen2026industrial-pc1
+    research_question: "Can deployment support create a domestic manufacturing industry?"
+    pillar: sectors
+    outcome_id: capital_expenditure
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "After the EEG and KfW grants, solar manufacturing clusters emerged in eastern Germany, with an estimated EUR 6.7 billion invested in production sites in 2000-2006 and about 46,600 photovoltaics jobs by 2009; legacy equipment and materials suppliers reoriented toward solar."
+    mechanism: "Guaranteed tariffs created a large home market; regional aid, idle industrial sites and skilled labour drew plants east."
+    conditions: "Rapidly growing market with limited Asian competition before 2008."
+    limitations: "Figures from industry association and commissioned studies; no counterfactual for what would have located in Germany anyway."
+    design_features_tested: []
+    source_location: "Section 4.1, pp. 6-8"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, p. 7 (EUR 6.7bn 2000-2006; 46,600 PV jobs in 2009, 35 percent in eastern Germany)"
+  - finding_id: ergen2026industrial-f2
+    policy_case_id: ergen2026industrial-pc1
+    research_question: "Did demand-led industrial capacity survive international competition?"
+    pillar: sectors
+    outcome_id: production_capacity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "From 2010 German PV makers failed in successive waves (thin-film first, then major crystalline firms such as Q-Cells and Conergy); by 2012 running cell capacity was an estimated 1.5 GWp, roughly one significant Chinese producer."
+    mechanism: "Global overcapacity centred in China drove module prices down faster than German producers could cut costs; deployment demand was met increasingly by imports."
+    conditions: "Severe external price shock; German market still the largest in the world in 2010."
+    limitations: "Capacity estimate from press; does not separate cost disadvantage from strategic or financing failures at firm level."
+    design_features_tested: [{feature: domestic_content, result: "Demand support had no domestic-content link, so subsidised demand flowed to cheaper imports."}]
+    source_location: "Section 4.2, pp. 8-10; Table 1, p. 9; Figures 2-3, pp. 8-9"
+    strategic_choices: [catch_up, preserve]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, p. 9 and Section 4.2, p. 10 (insolvency waves 2010-2013; 1.5 GWp running cell capacity by 2012)"
+  - finding_id: ergen2026industrial-f3
+    policy_case_id: ergen2026industrial-pc1
+    research_question: "Does demand-side industrial policy sustain the coalition and governance needed to adjust under competition?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "The coalition created by solar support split between manufacturers, installers, project developers, equipment makers and green advocates; installers and tool makers opposed trade defence, a proposed 'European champion' was rejected by remaining manufacturers, and no coordinated adjustment occurred."
+    mechanism: "Support built a broad but heterogeneous constituency whose supply-chain segments had opposing interests once margins collapsed; weak sectoral associations could not broker a common response."
+    conditions: "Young, 'unsettled' sector; parliament-set rates with many veto points."
+    limitations: "Interpretive single-case mechanism; author cautions it is one plausible reading."
+    design_features_tested: []
+    source_location: "Section 4.3, pp. 10-13; Conclusion, pp. 13-14"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.3, pp. 10-13 (installer-manufacturer rifts; 'European champion' criticised by remaining manufacturers, p. 13)"
+  - finding_id: ergen2026industrial-f4
+    policy_case_id: ergen2026industrial-pc1
+    research_question: "What were the fiscal and political costs of uncapped deployment support?"
+    pillar: tools
+    outcome_id: consumer_prices
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Installations ran two to three times above plan in 2008-2012, building an estimated EUR 100 billion in surcharge obligations; the resulting rate cuts added price pressure and import penetration while eroding the sector's legitimacy."
+    mechanism: "Fixed tariffs did not adjust quickly to falling module prices, inflating deployment and costs; corrective cuts then hit domestic producers."
+    conditions: "Rapid module price decline after 2009."
+    limitations: "Cost figure cited from secondary source; welfare and climate benefits not weighed."
+    design_features_tested: [{feature: generosity, result: "Tariffs above falling costs produced overshooting and a political backlash."}]
+    source_location: "Section 4.2, p. 10"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.2, p. 10 (installations two- to threefold above plan 2008-2012; about 100bn payment obligations; rate cuts added price pressure and imports)"
+  - finding_id: ergen2026industrial-f5
+    policy_case_id: ergen2026industrial-pc1
+    research_question: "Were trade defence and capacity support coordinated?"
+    pillar: tools
+    outcome_id: competitiveness
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Unlike the US, China, Korea and others, Germany offered almost no protective, restructuring or supply-side measures during the price war; EU provisional duties and minimum-price agreements arrived in 2013, after most of the industry had failed and amid opposition from the German government and other sectors."
+    mechanism: "Absent coordinated sectoral demands and with installers and exporters opposed, trade defence came late and detached from any plan to rebuild capacity."
+    conditions: "EU competence over trade policy; threat of Chinese retaliation."
+    limitations: "Does not show that earlier or coordinated protection would have saved the industry."
+    design_features_tested: []
+    source_location: "Section 4.2, p. 10; Section 4.3, pp. 12-13"
+    strategic_choices: [preserve, secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.2, p. 10 (protective and restructuring measures largely absent in Germany) and Section 4.3, p. 13 (preliminary duties and minimum prices against opposition incl. the German chancellery)"
+
+effect_estimates:
+  - estimate_id: ergen2026industrial-e1
+    finding_id: ergen2026industrial-f2
+    outcome_measure: "German running annual solar cell production capacity"
+    treatment_measure: ""
+    estimate: 1.5
+    unit: "GWp (estimate, 2012)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Press estimate cited by author ('Aus der Traum', 2013)"
+    specification: ""
+    time_horizon: "2012"
+    baseline: "Roughly the capacity of a single significant Chinese producer at the time"
+    geography: DEU
+    technology: solar
+    transferability: ""
+    source_location: "Section 4.2, p. 10"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.2, p. 10 (estimated 1.5 GWp, about one significant Chinese producer)"
+  - estimate_id: ergen2026industrial-e2
+    finding_id: ergen2026industrial-f1
+    outcome_measure: "Cumulative industry investment in German solar production sites"
+    treatment_measure: ""
+    estimate: 6.7
+    unit: "EUR billion, 2000-2006 (industry association estimate)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Bundesverband Solarwirtschaft (2010) estimate cited by author"
+    specification: ""
+    time_horizon: "2000-2006"
+    baseline: ""
+    geography: DEU
+    technology: solar
+    transferability: ""
+    source_location: "Section 4.1, p. 7"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, p. 7 (estimated 6.7 billion, 2000-2006, Bundesverband Solarwirtschaft 2010)"

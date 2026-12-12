@@ -1,0 +1,266 @@
+study:
+  study_id: falck2010industrial
+  title: "Industrial innovation: Direct evidence from a cluster-oriented policy"
+  authors: ["Falck, Oliver", "Heblich, Stephan", "Kipar, Stefan"]
+  year: 2010
+  journal_or_publisher: "Regional Science and Urban Economics 40(6), 574-582"
+  doi: "10.1016/j.regsciurbeco.2010.03.007"
+  working_paper_id: ""
+  url: "https://doi.org/10.1016/j.regsciurbeco.2010.03.007"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: >-
+    Evaluates Bavaria's High-Tech Offensive (1999-2004, about 1.35 billion euro), a state cluster programme for five technology
+    fields that mainly funded shared public research infrastructure, cluster coordination, networks, science parks and state
+    venture capital. Using the Ifo Innovation Survey (1991-2001), the authors compare target-industry firms in Bavaria with the same
+    industries in other German states and with non-target Bavarian firms (triple differences). The simple state comparison finds no
+    significant effect on innovation; the triple-difference estimates find a higher probability of reporting an innovation and a
+    patent-protected innovation, but lower R&D spending. Self-reported obstacles to cooperation, external know-how and R&D staffing
+    fall, while finance obstacles do not. A second dataset (IAB panel) gives similar signs. The binary outcome cannot show whether more
+    innovations were produced, and no cost-benefit test is attempted.
+  research_designs: [difference_in_differences]
+  primary_design: difference_in_differences
+  pillars: [tools, institutions]
+  themes: [place_based, complementarity]
+  countries: [DEU]
+  technologies: [manufacturing_general, electronics, chemicals, machinery]
+  study_period: "1991-2001 (Ifo Innovation Survey); IAB Establishment Panel waves around 1998 and later"
+  funding_conflicts: "Not reported in the material read; authors at Ifo Institute and Max Planck Institute of Economics."
+  full_text_availability: licensed_copy_read
+  sources_consulted:
+    - "https://api.crossref.org/works?query.bibliographic=Industrial+innovation+direct+evidence+from+a+cluster-oriented+policy+Falck"
+    - "https://doi.org/10.1016/j.regsciurbeco.2010.03.007"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Metadata verified via Crossref. Published journal version read from a licensed copy via RMI Newsroom (local PDF, pdftotext): abstract, Sections 1-2, Tables 1-3, conclusions."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Triple differences net out Bavaria-wide and industry-wide shocks, but the simple DD is null and the result depends on the third difference."}
+    identification_strategy: {rating: moderate, note: "Policy timing and targeting are plausibly exogenous to firms, but only one treated state and the target fields were chosen as existing strengths."}
+    measurement_quality: {rating: low, note: "Binary self-reported innovation indicator; cannot measure number or value of innovations; authors concede more firms may report jointly developed innovations."}
+    counterfactual_credibility: {rating: moderate, note: "Non-target Bavarian firms and target industries in other states; authors find little differential trend except for patent outcomes."}
+    sample_coverage: {rating: moderate, note: "About 1,000 Ifo survey firms (804 with R&D data); manufacturing-heavy, short post period (1999-2001)."}
+    statistical_uncertainty: {rating: low, note: "State-clustered t-statistics with few clusters; the innovation and R&D effects are significant only at 10%."}
+    robustness: {rating: moderate, note: "Second dataset (IAB panel) gives positive DD and DDD effects; no placebo timing tests reported in what was read."}
+    external_validity: {rating: low, note: "One wealthy German state with privatisation proceeds and strong existing clusters."}
+    transparency_reproducibility: {rating: low, note: "Confidential survey and IAB remote-access data."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: high, note: "One of few causal evaluations of a cluster or place-based coordination programme."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Target fields were selected as existing Bavarian strengths."}
+    policy_endogeneity: {level: some_concerns, note: "State programme may respond to expected growth in these fields."}
+    reverse_causality: {level: low, note: "Programme timing set by state funding cycle after privatisations."}
+    omitted_variables: {level: some_concerns, note: "Any shock specific to Bavarian target industries after 1999 is not separated (authors acknowledge)."}
+    pre_trend_violation: {level: some_concerns, note: "Patent outcome shows differential trend, which the DDD is said to remove."}
+    anticipation_effects: {level: low, note: "Earlier 1994 programme modelled separately."}
+    treatment_heterogeneity: {level: unclear, note: "No breakdown by technology field or firm size in what was read."}
+    spillovers_to_controls: {level: some_concerns, note: "Non-target Bavarian firms could benefit from shared infrastructure, biasing the DDD."}
+    survivorship_bias: {level: some_concerns, note: "Firms need at least three observations in the survey panel."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: some_concerns, note: "Result changes between DD and DDD specifications."}
+  us_applicability: {rating: moderate, note: "Relevant to US regional innovation hubs (Tech Hubs, Regional Innovation Engines) as a coordination-and-shared-infrastructure model; Bavarian institutions and budget scale differ."}
+
+policy_cases:
+  - policy_case_id: falck2010industrial-pc1
+    program: "Bavarian High-Tech Offensive (cluster-oriented policy, 1999-2004)"
+    legislation: []
+    instrument_ids: [cluster_coordination, shared_industrial_infrastructure, public_research_lab, public_venture_capital, collaborative_research_program]
+    objective: "Raise innovation and regional competitiveness in five technology fields by fostering cooperation among science, business and finance."
+    rationales: [coordination_failure, knowledge_spillovers]
+    rationale_evidence: "Assumed from agglomeration theory; the study tests outcomes, not the market failure itself."
+    barriers: [coordination_failure, workforce_capability_gap, limited_access_to_finance]
+    country: DEU
+    geographic_scale: subnational
+    technologies: [manufacturing_general, electronics, chemicals, machinery]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Bavaria was already a strong location in the target fields."
+    implementation_period: "1999-2004"
+    policy_intensity: "About 1.35 billion euro over 1999-2004 (663.6m for high-tech centres, 179m regional technology concepts, 267.4m qualification/start-ups/R&D environment, 65.5m international links), p. 576"
+    eligibility: "Firms in life science, ICT, new materials, environmental technology and mechatronics"
+    conditionality: "None reported"
+    design_features: [targeting_precision, geographic_restriction]
+    complementary_policies: "Followed the broad 1994-1999 Offensive Zukunft Bayern (about 2.9 billion euro in education, infrastructure and SME support)"
+    institutional_arrangements: "State government programme funded by privatisation proceeds; about half the budget to public research infrastructure"
+
+findings:
+  - finding_id: falck2010industrial-f1
+    policy_case_id: falck2010industrial-pc1
+    research_question: "Can place-based cluster coordination raise innovation in targeted industries?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "In triple-difference estimates the programme raised the probability that a target-industry firm reported an innovation by about 4.6 percentage points and a patent-protected innovation by about 5.7 points."
+    mechanism: "Shared research infrastructure and networks lower the cost of cooperation and access to external know-how."
+    conditions: "Bavarian target industries, short post-period 1999-2001, effect on top of the earlier 1994 programme."
+    limitations: "Binary self-reported outcome; the general innovation effect is significant only at 10% with state-clustered errors; one treated state."
+    design_features_tested: []
+    source_location: "Table 1, cols. 4-5, p. 578"
+    strategic_choices: [catch_up, preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: falck2010industrial-f2
+    policy_case_id: falck2010industrial-pc1
+    research_question: "Is the cluster effect visible in a simple comparison with the same industries in other states?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Comparing Bavarian target-industry firms only with the same industries elsewhere, neither the 1994 nor the 1999 programme has a significant effect on innovation, patented innovation or R&D spending in the Ifo data; the positive result appears only once non-target Bavarian firms are added as a further control."
+    mechanism: "Authors attribute the difference to a negative Bavaria-wide trend after 1999 that the triple difference removes."
+    conditions: "Ifo Innovation Survey sample."
+    limitations: "The headline result is specification-dependent; the IAB panel DD (Table 3) is positive, so the evidence is mixed across data sources."
+    design_features_tested: []
+    source_location: "Table 1, cols. 1-3, p. 578; text p. 578"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: falck2010industrial-f3
+    policy_case_id: falck2010industrial-pc1
+    research_question: "Did cluster support raise firms' own R&D investment?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "R&D expenditures of target-industry firms fell by about 19.4% relative to controls. The authors read this as cheaper innovation through cooperation; it is also consistent with public infrastructure substituting for private R&D."
+    mechanism: "Access to shared public research facilities substitutes for in-house R&D inputs."
+    conditions: "Firms reporting R&D spending (804 firms)."
+    limitations: "Significant only at 10%; the efficiency interpretation is not tested directly; no cost-benefit analysis of the 1.35 billion euro programme."
+    design_features_tested: []
+    source_location: "Table 1, col. 6, p. 578; text pp. 578-579"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: falck2010industrial-f4
+    policy_case_id: falck2010industrial-pc1
+    research_question: "Which barriers did the cluster programme relax?"
+    pillar: tools
+    outcome_id: supplier_capability
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "The 1999 programme reduced reported obstacles on cooperation with public scientific institutes, access to external know-how and finding R&D and production staff, but had no effect on reported lack of equity or external capital; the broader 1994 programme did reduce finance obstacles."
+    mechanism: "Coordination and infrastructure instruments act on coordination and skills barriers, not on finance barriers."
+    conditions: "Self-reported obstacles in the Ifo survey."
+    limitations: "Self-reported obstacles; many outcomes tested, so some significance may be chance."
+    design_features_tested: [{feature: targeting_precision, result: "Instrument effects line up with the barrier each instrument addresses (coordination yes, finance no)."}]
+    source_location: "Table 2, p. 579"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: falck2010industrial-e1
+    finding_id: falck2010industrial-f1
+    outcome_measure: "Probability firm introduced an innovation (binary)"
+    treatment_measure: "Target-industry firm in Bavaria from 1999 (cp99), DDD"
+    estimate: 0.0461
+    unit: "change in probability (linear probability model)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "7,802 obs; 1,039 firms"
+    estimation_method: "Linear DDD with firm and year fixed effects; t = 1.859, state-clustered"
+    specification: "Table 1 col. 4"
+    time_horizon: "1999-2001"
+    baseline: ""
+    geography: DEU
+    technology: manufacturing_general
+    transferability: "Short-run, one state."
+    source_location: "Table 1, col. 4, p. 578"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, col. 4, p. 578."
+  - estimate_id: falck2010industrial-e2
+    finding_id: falck2010industrial-f1
+    outcome_measure: "Probability firm introduced a patent-protected innovation (binary)"
+    treatment_measure: "Target-industry firm in Bavaria from 1999 (cp99), DDD"
+    estimate: 0.0574
+    unit: "change in probability (linear probability model)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "7,719 obs; 1,039 firms"
+    estimation_method: "Linear DDD with firm and year fixed effects; t = 5.208, state-clustered"
+    specification: "Table 1 col. 5"
+    time_horizon: "1999-2001"
+    baseline: ""
+    geography: DEU
+    technology: manufacturing_general
+    transferability: "Short-run, one state."
+    source_location: "Table 1, col. 5, p. 578"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, col. 5, p. 578."
+  - estimate_id: falck2010industrial-e3
+    finding_id: falck2010industrial-f3
+    outcome_measure: "Log R&D expenditures"
+    treatment_measure: "Target-industry firm in Bavaria from 1999 (cp99), DDD"
+    estimate: -0.216
+    unit: "log points (authors convert to -19.4%)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "3,235 obs; 804 firms"
+    estimation_method: "Linear DDD with firm and year fixed effects; t = -1.940, state-clustered"
+    specification: "Table 1 col. 6"
+    time_horizon: "1999-2001"
+    baseline: ""
+    geography: DEU
+    technology: manufacturing_general
+    transferability: "Short-run, one state."
+    source_location: "Table 1, col. 6, p. 578"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, col. 6, p. 578."
+  - estimate_id: falck2010industrial-e4
+    finding_id: falck2010industrial-f2
+    outcome_measure: "Probability firm introduced an innovation (binary)"
+    treatment_measure: "Target-industry firm in Bavaria from 1999 (cp99), simple DD vs other states"
+    estimate: 0.0407
+    unit: "change in probability (linear probability model)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "Target-industry firms only (Ifo survey)"
+    estimation_method: "Linear DD with firm and year fixed effects; t = 1.665, state-clustered"
+    specification: "Table 1 col. 1"
+    time_horizon: "1999-2001"
+    baseline: ""
+    geography: DEU
+    technology: manufacturing_general
+    transferability: "Short-run, one state."
+    source_location: "Table 1, col. 1, p. 578"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, col. 1, p. 578."

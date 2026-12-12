@@ -1,0 +1,221 @@
+study:
+  study_id: tigta2025inflation
+  title: "Inflation Reduction Act: Implementation of the Clean Vehicle Tax Credits"
+  authors: ["Treasury Inspector General for Tax Administration"]
+  year: 2025
+  journal_or_publisher: "Treasury Inspector General for Tax Administration, Final Audit Report 2025-408-014"
+  doi: ""
+  working_paper_id: "TIGTA 2025-408-014"
+  url: "https://www.tigta.gov/sites/default/files/reports/2025-03/2025408014fr.pdf"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A March 2025 inspector-general audit of how the IRS implemented the IRA's three clean vehicle credits (new 30D,
+    previously owned 25E and commercial 45W), including the novel arrangement under which buyers transfer the credit to
+    a registered dealer at the point of sale. The IRS built a portal in which qualified manufacturers report eligible
+    vehicles by VIN and sellers file time-of-sale reports within three days; a sample check found manufacturer data
+    accurate. The audit reports substantial early use of point-of-sale transfers in 2024, but also processing-control
+    failures: a business-rule bypass let through potentially erroneous credits on over a thousand 2023 returns and
+    another rule wrongly rejected returns. It quotes CBO's enactment-time cost of the three credits. It documents that
+    conditional, verified consumer credits were administrable, not that they raised EV sales or domestic production.
+  research_designs: [government_audit_evaluation, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [electric_vehicles]
+  study_period: "December 2022 - October 2024"
+  funding_conflicts: "Statutory inspector general for the IRS; no funding conflicts. IRS agreed with all three recommendations; response appended."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.tigta.gov/sites/default/files/reports/2025-03/2025408014fr.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-148, wave 3 batch AD. Official PDF downloaded directly from tigta.gov (free government publication), converted with pdftotext -layout; read Highlights (p. i), Background (p. 1), Results pp. 5-6 and 9, Appendix II outcome measures (p. 13) by grep. Page numbers are the report's printed page numbers."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Implementation audit; no causal claims."}
+    identification_strategy: {rating: not_applicable, note: "Analysis of portal and return data, a statistical sample of 96 vehicles, and review of 58 business rules."}
+    measurement_quality: {rating: moderate, note: "Administrative data are close to the concept (reported sales, transfers, erroneous claims) but cover only part of 2024."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual for EV sales."}
+    sample_coverage: {rating: moderate, note: "All portal data to July 2024 and all TY2023 returns to April-May 2024; 96-vehicle sample for data accuracy."}
+    statistical_uncertainty: {rating: moderate, note: "Sample design stated (95 percent confidence, 10 percent precision); other figures are counts."}
+    robustness: {rating: low, note: "Single snapshot early in the transfer regime."}
+    external_validity: {rating: low, note: "Specific to US credits since terminated for vehicles acquired after September 30, 2025."}
+    transparency_reproducibility: {rating: moderate, note: "Method in Appendix I; IRS data not public."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent inspector general."}
+    neis_relevance: {rating: moderate, note: "Shows that conditional demand-side credits with sourcing rules could be administered; says nothing about industrial effects."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No inferential comparison."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No regression."}
+    pre_trend_violation: {level: not_applicable, note: "No panel comparison."}
+    anticipation_effects: {level: not_applicable, note: "No behavioural outcome."}
+    treatment_heterogeneity: {level: not_applicable, note: "No treatment effect."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit sample."}
+    publication_bias: {level: low, note: "Published in full without redaction."}
+    model_dependence: {level: low, note: "Counts only; the CBO $12.5 billion figure is quoted, not modelled by TIGTA."}
+  us_applicability: {rating: high, note: "Directly about US credits; descriptive and early."}
+
+policy_cases:
+  - policy_case_id: tigta2025inflation-pc1
+    program: "IRA clean vehicle credits (30D new, 25E previously owned, 45W commercial) with manufacturer reporting, seller time-of-sale reports and point-of-sale transfer to registered dealers"
+    legislation: ["IRA 30D", "IRA 25E", "IRA 45W"]
+    instrument_ids: [consumer_subsidy]
+    objective: "Increase purchases of clean vehicles; for 30D, tie the full credit to North American assembly and to critical-mineral and battery-component sourcing requirements."
+    rationales: [environmental_externalities, supply_chain_resilience]
+    rationale_evidence: "Assumed from the statute; not assessed."
+    barriers: [demand_uncertainty, operating_cost_disadvantage]
+    country: USA
+    geographic_scale: national
+    technologies: [electric_vehicles]
+    supply_chain_nodes: [Assembly, Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: industrial_scaling
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "EVs are mature globally; US battery supply chain was scaling under the credit's sourcing rules."
+    implementation_period: "Vehicles placed in service from January 1, 2023 (25E, 45W) and August 2022 rules for 30D; point-of-sale transfer from January 1, 2024; credits scheduled to 2032 (later terminated for vehicles acquired after September 30, 2025)"
+    policy_intensity: "Up to $7,500 (30D), $4,000 (25E), $40,000 (45W) per vehicle; CBO estimated about $12.5 billion over the 10 years to September 2031 for the three credits (p. 1)"
+    eligibility: "Income and price caps for individual buyers; qualified manufacturer agreements; North American final assembly for 30D"
+    conditionality: "30D critical-mineral and battery-component requirements; VIN must be reported by a qualified manufacturer"
+    design_features: [domestic_content, eligibility, administrative_burden]
+    complementary_policies: "45X battery component credit; 48C; DOE loan programmes (not examined)"
+    institutional_arrangements: "IRS Energy Credits Online portal; dealers registered for advance payments subject to tax-compliance checks"
+
+findings:
+  - finding_id: tigta2025inflation-f1
+    policy_case_id: tigta2025inflation-pc1
+    research_question: "Could the IRS verify eligibility for a consumer credit with sourcing conditions?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "The IRS stood up a VIN-level verification chain: 54 qualified manufacturers had agreements by July 2024 and had reported more than 5.9 million qualifying vehicles, and a statistically valid sample of 96 vehicles showed no discrepancies with manufacturer and federal VIN data."
+    mechanism: "Manufacturers certify sourcing compliance per vehicle; IRS matches VINs on returns and sale reports."
+    conditions: "Relies on manufacturers' self-reported compliance with sourcing rules; TIGTA checked battery capacity and price fields, not mineral sourcing."
+    limitations: "Activity and data-accuracy measure; not evidence that sourcing rules changed supply chains."
+    design_features_tested: [{feature: domestic_content, result: "Sourcing condition administered through manufacturer certification; underlying compliance not audited."}]
+    source_location: "Highlights p. i; p. 5 (qualified manufacturers, sample and footnote 9)"
+    strategic_choices: [catch_up, accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: tigta2025inflation-f2
+    policy_case_id: tigta2025inflation-pc1
+    research_question: "Was the point-of-sale transfer of the consumer credit used?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: descriptive
+    principal_result: "Between January and July 2024, 7,233 sellers reported 241,812 clean-vehicle sales, and about $1.4 billion in credits was transferred to dealers for almost 209,000 vehicles, nearly all for new vehicles. The transfer channel was widely used once available."
+    mechanism: "Transfer turns a year-end tax credit into an upfront price reduction or cash at sale."
+    conditions: "First seven months of point-of-sale transfers."
+    limitations: "Counts of credited sales are not additional sales; no counterfactual and no evidence on pass-through to buyers."
+    design_features_tested: []
+    source_location: "p. 6, first paragraph and footnote 10"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: tigta2025inflation-f3
+    policy_case_id: tigta2025inflation-pc1
+    research_question: "Did processing controls prevent erroneous consumer credit claims?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Controls partly failed: a business-rule bypass let 1,130 tax-year-2023 returns claim about $3.2 million of potentially erroneous credits (the IRS later found 1,098 noncompliant but had not reversed them by October 2024), and one of 8 problematic business rules (of 58 reviewed) wrongly rejected 225 returns."
+    mechanism: "VIN matching was bypassed when other return conditions were present; documentation of business rules did not match programming."
+    conditions: "First filing season with the new rules; the bypass was fixed from March 17, 2024."
+    limitations: "Small dollar amounts relative to programme size; the audit does not estimate total improper payments."
+    design_features_tested: [{feature: administrative_burden, result: "New eligibility tests required 58 new or revised business rules."}]
+    source_location: "Highlights p. i; p. 9 (Recommendation 1 and response); p. 13 (Appendix II)"
+    strategic_choices: [accelerate]
+    relevance: low
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: tigta2025inflation-e1
+    finding_id: tigta2025inflation-f2
+    outcome_measure: "Clean vehicle credits transferred from buyers to registered dealers"
+    treatment_measure: "Point-of-sale transfer election"
+    estimate: 1.4
+    unit: "billion USD (approximately), January-July 2024, for almost 209,000 vehicles"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "241,812 reported sales by 7,233 sellers"
+    estimation_method: "TIGTA analysis of time-of-sale reports in the ECO portal"
+    specification: "New vehicles $1.3 billion; previously owned $140 million (footnote 10)"
+    time_horizon: "January-July 2024"
+    baseline: ""
+    geography: USA
+    technology: electric_vehicles
+    transferability: "Uptake of the transfer channel, not of EV purchases caused by the credit."
+    source_location: "p. 6, first paragraph and footnote 10"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 6 (7,233 sellers reported 241,812 sales Jan-Jul 2024; approximately USD 1.4 billion transferred for almost 209,000 vehicles)"
+  - estimate_id: tigta2025inflation-e2
+    finding_id: tigta2025inflation-f3
+    outcome_measure: "Potentially erroneous clean vehicle credits on tax-year-2023 individual returns"
+    treatment_measure: "Business-rule bypass in return processing"
+    estimate: 3.2
+    unit: "million USD on 1,130 returns"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "1,130 returns"
+    estimation_method: "TIGTA match of Form 8936 Schedule A VINs against ECO portal data"
+    specification: ""
+    time_horizon: "Returns processed to April 2024"
+    baseline: ""
+    geography: USA
+    technology: electric_vehicles
+    transferability: ""
+    source_location: "p. 9, first paragraph"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 9 (1,130 TY2023 returns claiming USD 3.2 million in potentially erroneous credits; returns bypassed the VIN business rule)"
+  - estimate_id: tigta2025inflation-e3
+    finding_id: tigta2025inflation-f1
+    outcome_measure: "Vehicles reported by qualified manufacturers as qualifying for clean vehicle credits"
+    treatment_measure: "Qualified manufacturer reporting requirement"
+    estimate: 5.9
+    unit: "million vehicles (more than), manufactured in calendar 2024 and earlier, reported as of July 2024"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "54 qualified manufacturers"
+    estimation_method: "TIGTA review of ECO portal data"
+    specification: "Includes earlier model years eligible for the previously owned credit (footnote 8)"
+    time_horizon: "As of July 2024"
+    baseline: ""
+    geography: USA
+    technology: electric_vehicles
+    transferability: "Eligible stock, not sales."
+    source_location: "p. 5, paragraph under 'Procedures were developed for qualified manufacturers'"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 5 (54 qualified manufacturers; information for more than 5.9 million vehicles, as of July 2024)"

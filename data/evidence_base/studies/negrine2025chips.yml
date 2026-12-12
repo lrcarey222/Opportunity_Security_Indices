@@ -1,0 +1,298 @@
+study:
+  study_id: negrine2025chips
+  title: "Chips in Japan: Industrial policy, decline and renewal"
+  authors: ["Negrine, Joseph", "Findlay, Christopher", "Armstrong, Shiro"]
+  year: 2025
+  journal_or_publisher: "Research Institute of Economy, Trade and Industry (RIETI) Discussion Paper Series"
+  doi: ""
+  working_paper_id: "RIETI DP 25-E-116"
+  url: "https://www.rieti.go.jp/jp/publications/dp/25e116.pdf"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    Narrative policy history and early-stage assessment of Japan's semiconductor revival, built from secondary sources,
+    METI documents and press reports rather than new data. It attributes Japan's loss of chip leadership to trade
+    pressure, currency appreciation and especially domestic structural problems: over-coordinated government-industry
+    consortia, keiretsu-based diversified electronics firms, and failure to adopt the fabless-foundry model. It then
+    contrasts two current subsidy models: JASM, a TSMC-led joint venture in Kumamoto attracted with subsidies covering up
+    to a third of capital cost, which met construction milestones quickly and drew suppliers but faces weak demand and
+    utilisation; and Rapidus, a government-financed domestic champion attempting an unprecedented jump to 2nm with modest
+    private capital and no anchor customer. The authors stress that all impact estimates are commissioned by stakeholders
+    and call for independent cost-benefit analysis and results-linked funding.
+  research_designs: [historical_comparative, institutional_case_study, literature_review]
+  primary_design: institutional_case_study
+  pillars: [sectors, tools, institutions]
+  themes: [interoperability, place_based]
+  countries: [JPN]
+  technologies: [semiconductors]
+  study_period: "1970s-2025"
+  funding_conflicts: "Published by RIETI, a research institute affiliated with Japan's METI, which designed the policies assessed; views stated as the authors' own. Third author listed with RIETI affiliation. No other funding reported."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://www.rieti.go.jp/jp/publications/dp/25e116.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Located via the batch link (RIETI DP 25-E-116, December 2025); no DOI or journal version found. Read the RIETI PDF via pdftotext: abstract, introduction, decline section (p. 9), intervention, JASM, Rapidus and progress sections (pp. 13-19), risks (pp. 20-22), cost-benefit and conclusion (pp. 23-25). Most factual claims are cited to METI, consultancies and press reports, not verified by the authors."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Narrative attribution of outcomes to policy without a counterfactual."}
+    identification_strategy: {rating: not_applicable, note: "No causal design."}
+    measurement_quality: {rating: low, note: "Subsidy and progress figures drawn from METI, press and consultancy reports; some inconsistencies (e.g. JASM fab-1 subsidy given in US dollars at different rates)."}
+    counterfactual_credibility: {rating: very_low, note: "No comparison beyond an informal contrast with TSMC Arizona."}
+    sample_coverage: {rating: moderate, note: "Covers the main Japanese projects (JASM, Rapidus, Kioxia, Micron) but only early outcomes."}
+    statistical_uncertainty: {rating: not_applicable, note: "No estimates."}
+    robustness: {rating: not_applicable, note: "No estimates."}
+    external_validity: {rating: moderate, note: "Contrast between attracting a foreign incumbent and building a national frontier champion is general; Japanese labour and keiretsu specifics are not."}
+    transparency_reproducibility: {rating: moderate, note: "Sources cited throughout; no data analysis to reproduce."}
+    conflicts_of_interest: {rating: moderate, note: "METI-affiliated publisher assessing METI policy, though the paper is openly critical of Rapidus funding and of stakeholder-commissioned impact studies."}
+    neis_relevance: {rating: high, note: "Allied comparator for CHIPS Act design: foreign-incumbent attraction versus a domestic frontier champion, conditionality and evaluation."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Focus on headline projects; smaller or failed recipients not covered."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimated."}
+    reverse_causality: {level: not_applicable, note: "No effect estimated."}
+    omitted_variables: {level: high, note: "JASM's speed and supplier pull may reflect TSMC's capabilities and Sony's demand rather than subsidy design."}
+    pre_trend_violation: {level: not_applicable, note: "No effect estimated."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimated."}
+    treatment_heterogeneity: {level: not_applicable, note: "No effect estimated."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Outcomes assessed only two to three years in, before market tests."}
+    publication_bias: {level: unclear, note: "Discussion paper; selection of secondary sources not systematic."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: moderate, note: "Close analogue to CHIPS Act choices (TSMC Arizona, Intel); Japanese labour practices and permitting differ."}
+
+policy_cases:
+  - policy_case_id: negrine2025chips-pc1
+    program: "Subsidies for the TSMC/Sony/Denso (later Toyota) JASM fabs in Kumamoto"
+    legislation: []
+    instrument_ids: [capital_grant, firm_specific_incentive_deal]
+    objective: "Secure domestic supply of mature and mid-node logic chips for automotive and industrial users and rebuild a regional chip ecosystem"
+    rationales: [supply_chain_resilience, coercion_exposure]
+    rationale_evidence: "Asserted with reference to pandemic shortages and geopolitical tension; not tested."
+    barriers: [high_upfront_capital, operating_cost_disadvantage, weak_supplier_ecosystem]
+    country: JPN
+    geographic_scale: project
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Process technology is mature globally (TSMC); Japan lacked domestic logic foundry capacity at these nodes."
+    implementation_period: "2021-2027"
+    policy_intensity: "Up to JPY476 billion for fab 1 and up to JPY732 billion for fab 2"
+    eligibility: "Firm-specific award"
+    conditionality: "Subsidy up to one-third of capital cost, conditional on long-term domestic production and prioritising domestic shipments during shortages"
+    design_features: [generosity, foreign_investment_treatment, performance_conditionality, geographic_restriction]
+    complementary_policies: "Regional workforce consortia with universities; later 10-year corporate tax reduction tied to production and sales."
+    institutional_arrangements: "METI subsidy to a foreign-majority joint venture with Japanese anchor customers as equity partners."
+  - policy_case_id: negrine2025chips-pc2
+    program: "Government funding of Rapidus 2nm logic foundry in Hokkaido"
+    legislation: []
+    instrument_ids: [foak_project_support, capital_grant, public_equity, international_rd_collaboration]
+    objective: "Leapfrog from about 40nm to 2nm logic manufacturing by 2027 for technological sovereignty and supply resilience"
+    rationales: [technological_option_value, supply_chain_resilience, knowledge_spillovers]
+    rationale_evidence: "Asserted in METI documents; the authors note no independent cost-benefit analysis exists."
+    barriers: [technical_uncertainty, commercial_uncertainty, demand_uncertainty, high_upfront_capital, workforce_capability_gap, limited_production_experience]
+    country: JPN
+    geographic_scale: project
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components]
+    technical_maturity: demonstration
+    commercial_maturity: first_commercial
+    industrial_maturity: demonstration
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "2nm is at the global frontier (IBM process licensed); Japan's domestic logic capability was at about 40nm."
+    implementation_period: "2022-2027"
+    policy_intensity: "At least JPY1.72 trillion in subsidies allocated by July 2025 against an estimated JPY5 trillion needed for mass production"
+    eligibility: "Single consortium of eight Japanese firms"
+    conditionality: "Technology and production targets; further funding conditioned on government voting rights rather than private co-investment"
+    design_features: [generosity, milestone_disbursement, risk_sharing]
+    complementary_policies: "IBM and imec partnerships; LSTC R&D centre; regional workforce consortia."
+    institutional_arrangements: "METI-funded domestic consortium; government seeking veto power over management."
+  - policy_case_id: negrine2025chips-pc3
+    program: "Historical Japanese semiconductor coordination: VLSI project, all-Japan consortia, joint foundries and government-encouraged mergers"
+    legislation: []
+    instrument_ids: [collaborative_research_program, sectoral_policy_package]
+    objective: "Build and later defend Japanese competitiveness in memory and logic chips"
+    rationales: [knowledge_spillovers, coordination_failure]
+    rationale_evidence: "Not evaluated directly; narrative drawn from secondary literature."
+    barriers: [coordination_failure, insufficient_scale]
+    country: JPN
+    geographic_scale: national
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components]
+    technical_maturity: industrial_scaling
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Japan led DRAM in the 1980s, then lost share as the industry moved to fabless-foundry specialisation."
+    implementation_period: "1976-2010s"
+    policy_intensity: ""
+    eligibility: "Large Japanese electronics firms"
+    conditionality: ""
+    design_features: [competition_discipline, market_concentration]
+    complementary_policies: "External pressures: 1986 US-Japan Semiconductor Trade Agreement and yen appreciation."
+    institutional_arrangements: "Government-industry consortia among keiretsu-based diversified electronics groups."
+
+findings:
+  - finding_id: negrine2025chips-f1
+    policy_case_id: negrine2025chips-pc1
+    research_question: "Can subsidies attract a foreign incumbent to build capacity quickly and seed a regional supplier cluster?"
+    pillar: tools
+    outcome_id: construction
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "JASM's first fab began construction in April 2022 and opened in February 2024, faster than TSMC's Arizona fabs; a second fab with Toyota followed, and suppliers such as Sumco and Tokyo Electron expanded in Kyushu, with over a hundred chip-related investments in the region since 2021."
+    mechanism: "Partnering a proven foreign process leader with domestic anchor customers (Sony image sensors, Denso, Toyota), streamlined approvals, flexible labour practices and local partnerships."
+    conditions: "Mature and mid nodes (40 down to 6/7nm, 6nm for fab 2); generous capital subsidy; strong domestic downstream demand."
+    limitations: "Attribution to policy design is narrative; speed comparison with Arizona drawn from secondary sources; no counterfactual on whether TSMC would have come anyway."
+    design_features_tested: [{feature: foreign_investment_treatment, result: "Openness to a foreign-led joint venture was associated with fast execution, in contrast with earlier all-Japan approaches."}]
+    source_location: "TSMC/Sony/Denso's JASM Fabs in Kumamoto, pp. 15-16; Assessments of Progress, p. 18; regional clusters, pp. 17-18"
+    strategic_choices: [partner, secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: negrine2025chips-f2
+    policy_case_id: negrine2025chips-pc1
+    research_question: "Does subsidised mature-node capacity find a market?"
+    pillar: sectors
+    outcome_id: capacity_utilization
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Expansions of the Kumamoto fabs have lagged because of weak investment and consumer demand and competition in legacy chips, dampening utilisation, whereas TSMC Arizona, producing more advanced chips for anchor clients, reportedly reached profitability quickly."
+    mechanism: "Security-motivated capacity in commoditised legacy nodes is exposed to global oversupply and weak end demand."
+    conditions: "Legacy and mid-node logic, 2024-2025 demand cycle."
+    limitations: "Brief statement based on press reports; no utilisation data given."
+    design_features_tested: []
+    source_location: "JASM section, p. 16 (final paragraph)"
+    strategic_choices: [secure, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: negrine2025chips-f3
+    policy_case_id: negrine2025chips-pc2
+    research_question: "Can a state-funded domestic champion leapfrog to the frontier node and mobilise private capital?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "By mid-2025 most of Rapidus's funding came from government, with consortium and other private contributions modest relative to an estimated JPY5 trillion need; the project lacks an anchor volume customer and faces an unprecedented 40nm-to-2nm leap and acute engineering shortages, so outcomes remain untested."
+    mechanism: "Frontier technical and commercial risk plus no installed customer base deter private co-investment, shifting risk to the state."
+    conditions: "Pilot line stage (construction from late 2023, test runs 2025); target of mass production in 2027."
+    limitations: "Early assessment; relies on press and METI documents."
+    design_features_tested: [{feature: risk_sharing, result: "Government bears most downside risk; further funding was tied to voting rights rather than to matched private investment."}]
+    source_location: "Rapidus in Hokkaido, pp. 16-17; Assessments of Progress, pp. 18-19; Prospects and Key Risks, p. 22; Conclusion, p. 25"
+    strategic_choices: [catch_up, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: negrine2025chips-f4
+    policy_case_id: negrine2025chips-pc3
+    research_question: "Why did Japan's earlier coordinated chip policy fail to sustain competitiveness?"
+    pillar: institutions
+    outcome_id: competitiveness
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "The authors attribute Japan's decline mainly to over-coordination and over-standardisation in government-led consortia, failed joint foundries and mergers whose units kept acting separately, keiretsu firms that held broad chip portfolios, and slowness to adopt the fabless-foundry model."
+    mechanism: "Coordinated programmes homogenised technology choices and suppressed internal competition; firms withheld key staff and know-how from joint efforts."
+    conditions: "1980s-2000s, with external pressure from the 1986 trade agreement and yen appreciation."
+    limitations: "Synthesis of secondary literature; relative weights of trade pressure versus domestic structure are not quantified."
+    design_features_tested: [{feature: competition_discipline, result: "Consortia that reduced competition among participants were associated with reduced innovation and slow adaptation."}]
+    source_location: "The Global Industry Shift and Japan's Decline, p. 9; Prospects and Key Risks, p. 20"
+    strategic_choices: [preserve, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: negrine2025chips-f5
+    policy_case_id: negrine2025chips-pc1
+    research_question: "Is there independent evidence on the net benefits of Japan's chip subsidies?"
+    pillar: institutions
+    outcome_id: social_return
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Published impact figures, such as a Kyushu Financial Group estimate of a US$51 billion ten-year ripple effect and about 10,700 jobs for JASM and a JPY1.04 trillion figure for Rapidus, are commissioned by or coordinated with project stakeholders; no arms-length cost-benefit analysis exists for either project."
+    mechanism: "Stakeholder-supplied input-output and CGE modelling overstate certainty and omit the joint effects of export controls, tariffs and screening."
+    conditions: "As of late 2025."
+    limitations: "The paper itself does not attempt a cost-benefit analysis."
+    design_features_tested: [{feature: review_mechanism, result: "Authors recommend independent evaluation and transparent public progress reporting, absent at the time."}]
+    source_location: "Analysis of Costs and Benefits, pp. 23-24; Conclusion, p. 24"
+    strategic_choices: [secure, catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: negrine2025chips-f6
+    policy_case_id: negrine2025chips-pc1
+    research_question: "Do domestic-supply conditions on subsidies help or hinder competitiveness?"
+    pillar: tools
+    outcome_id: competitiveness
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "Subsidies for JASM and Rapidus carry conditions on long-term domestic production, priority domestic supply in shortages and technology targets; the authors judge such local-supply restrictions likely to inhibit competitiveness and argue for matched private funding, staged milestone disbursement and KPI review instead."
+    mechanism: "Restrictions tied to domestic demand can impede the projects from passing the international market test."
+    conditions: "Applies to both foreign-led and domestic-led projects."
+    limitations: "Authors' judgement drawing on general literature; no evidence on how the conditions have actually bound."
+    design_features_tested: [{feature: performance_conditionality, result: "Results-linked funding recommended; current conditions focus on domestic supply rather than performance."}, {feature: domestic_content, result: "Domestic-supply restrictions judged likely to inhibit competitiveness."}]
+    source_location: "Conclusion - Lessons for Industry Policy, pp. 24-25"
+    strategic_choices: [secure, partner]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: negrine2025chips-e1
+    finding_id: negrine2025chips-f1
+    outcome_measure: "Maximum government subsidy committed to JASM fab 1"
+    treatment_measure: "METI subsidy to the TSMC/Sony/Denso joint venture"
+    estimate: 476
+    unit: "JPY billion"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "One project"
+    estimation_method: "Reported commitment (from METI and press sources)"
+    specification: ""
+    time_horizon: "Commitment 2022"
+    baseline: "TSMC total investment of US$8.6 billion in fab 1"
+    geography: JPN
+    technology: semiconductors
+    transferability: ""
+    source_location: "Table 1, p. 14; JASM section, p. 15"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 1, p. 14 and JASM text p. 15 (up to JPY476 billion; TSMC USD 8.6 billion fab 1)"
+  - estimate_id: negrine2025chips-e2
+    finding_id: negrine2025chips-f3
+    outcome_measure: "Government subsidies allocated to Rapidus"
+    treatment_measure: "METI funding to Rapidus"
+    estimate: 1.72
+    unit: "JPY trillion (at least, as of July 2025)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "One project"
+    estimation_method: "Reported allocation (METI and TrendForce)"
+    specification: ""
+    time_horizon: "2022 - July 2025"
+    baseline: "Estimated JPY5 trillion total required for mass production"
+    geography: JPN
+    technology: semiconductors
+    transferability: ""
+    source_location: "Rapidus in Hokkaido, p. 16"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at p. 16 (at least JPY1.72 trillion as of July 2025; JPY5 trillion total)"

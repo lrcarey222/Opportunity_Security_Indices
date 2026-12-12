@@ -1,0 +1,264 @@
+study:
+  study_id: wu2026where
+  title: "Where the CHIPS Fall: Local Labor Market Impacts of Semiconductor Mega-Investments in Maricopa County, Arizona"
+  authors: ["Wu, Pinghui", "Liu, Annie"]
+  year: 2026
+  journal_or_publisher: "Federal Reserve Bank of Boston Research Department Working Paper"
+  doi: "10.29412/res.wp.2026.12"
+  working_paper_id: "FRB Boston RDWP 26-12"
+  url: "https://www.bostonfed.org/-/media/Documents/Workingpapers/PDF/2026/WP2612.pdf"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A single-county case study of the TSMC and Intel fab investments in Maricopa County, Arizona, backed by about $10.5
+    billion of CHIPS grants. Synthetic difference-in-differences on QCEW data for 11 sectors (2015-2025) with
+    placebo-based inference. Net semiconductor manufacturing employment shows no measurable gain: hiring at the new
+    entrant is offset by contraction at the incumbent. Gains sit in construction, equipment wholesale and technical
+    services rather than local supplier manufacturing, which the authors attribute to capital intensity and a scale
+    threshold for supplier relocation. Even counting every sector regardless of significance, grants cost about $136,000
+    per job-year ($280,000 with the tax credit), far above investment-subsidy and fiscal-stimulus benchmarks. Local
+    consumer and house prices rose relative to the synthetic control and tradable non-semiconductor sectors were flat to
+    negative. Results cover the construction phase and early production only.
+  research_designs: [synthetic_control, difference_in_differences, institutional_case_study]
+  primary_design: synthetic_control
+  pillars: [tools, sectors]
+  themes: [place_based, additionality]
+  countries: [USA]
+  technologies: [semiconductors]
+  study_period: "2015Q1-2025Q4 (treatment from 2021Q2)"
+  funding_conflicts: "Federal Reserve Bank of Boston staff research; no external funding or conflicts reported."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.bostonfed.org/-/media/Documents/Workingpapers/PDF/2026/WP2612.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located from the wave-2 batch list; read the October 2026 version of the Boston Fed WP via pdftotext: abstract, introduction pp. 1-4, Sections 3.1 (pp. 11-14), 3.3-3.4 (pp. 19-21), conclusion (p. 24). The abstract quotes $136k-$190k per job-year; the body reports $136k (grants, all sectors) and $280k (with ITC); estimates recorded from the body."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "SDID with full placebo-distribution inference; a single treated unit limits power, and the construction estimate is sensitive to the pre-period window."}
+    identification_strategy: {rating: moderate, note: "Synthetic counterfactual from 40 donor counties; credible for timing but Maricopa was already a fast-growing metro."}
+    measurement_quality: {rating: moderate, note: "QCEW administrative counts; cost-per-job numerator is committed grants and an imputed ITC, not disbursed amounts."}
+    counterfactual_credibility: {rating: moderate, note: "Several donor counties had their own post-pandemic construction booms, raising p-values (pp. 13-14)."}
+    sample_coverage: {rating: low, note: "One county, two firms; a case study of mega-sites, not the programme."}
+    statistical_uncertainty: {rating: moderate, note: "Only 4 of 11 sector estimates pass both one-sided tests at 5 percent."}
+    robustness: {rating: moderate, note: "Pre-period window check halves the construction ATT; neighbouring-county check finds little spillover."}
+    external_validity: {rating: low, note: "Mega-investments in one Sun Belt metro; early phase with under a quarter of investment realised."}
+    transparency_reproducibility: {rating: moderate, note: "Public data and clear method; code not checked."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; central-bank staff research."}
+    neis_relevance: {rating: high, note: "Direct evidence on cost per job and local composition of CHIPS mega-grants."}
+  bias_risks:
+    selection_bias: {level: high, note: "Maricopa was chosen by firms for its pre-existing semiconductor base and growth."}
+    policy_endogeneity: {level: some_concerns, note: "TSMC announced Arizona in 2020 partly in response to federal negotiation before CHIPS passed."}
+    reverse_causality: {level: low, note: "Investment decision predates the outcome window."}
+    omitted_variables: {level: some_concerns, note: "Post-pandemic Sun Belt migration and construction booms coincide with treatment."}
+    pre_trend_violation: {level: some_concerns, note: "Nonresidential construction gap widened in 2017 before any investment (p. 14)."}
+    anticipation_effects: {level: some_concerns, note: "Announcements from 2020Q2 precede the 2021Q1 last pre-period."}
+    treatment_heterogeneity: {level: high, note: "Entrant hiring and incumbent (Intel) contraction net to zero in semiconductor employment."}
+    spillovers_to_controls: {level: low, note: "Donor counties are distant; bordering counties checked separately (footnote 9)."}
+    survivorship_bias: {level: low, note: "County-level outcomes."}
+    publication_bias: {level: low, note: "Headline is unfavourable to the policy."}
+    model_dependence: {level: some_concerns, note: "Cost per job depends on including insignificant sectors and on the imputed ITC."}
+  us_applicability: {rating: high, note: "Evaluates US CHIPS awards directly, though for one county and the build phase only."}
+
+policy_cases:
+  - policy_case_id: wu2026where-pc1
+    program: "CHIPS for America direct grants and 48D investment tax credit for TSMC (Fab 21) and Intel (Fabs 52/62) in Maricopa County, Arizona"
+    legislation: ["CHIPS Act", "IRC 48D"]
+    instrument_ids: [firm_specific_incentive_deal, capital_grant, investment_tax_credit]
+    objective: "National security and supply-chain resilience in leading-edge chips, with job creation as a co-benefit."
+    rationales: [supply_chain_resilience, coercion_exposure]
+    rationale_evidence: "Stated from the Act; the paper does not test it and frames high cost per job as reflecting security priorities."
+    barriers: [high_upfront_capital, operating_cost_disadvantage, weak_supplier_ecosystem]
+    country: USA
+    geographic_scale: local
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: transition_retooling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Leading-edge logic production transferred from Taiwan; the US lagged the frontier."
+    implementation_period: "Announcements 2020-2021; grants awarded 2024; first new-fab production 2024Q4"
+    policy_intensity: "$10.5 billion committed grants ($6.6bn TSMC, $3.94bn Intel Arizona share) plus about $11.2 billion imputed ITC (p. 20)"
+    eligibility: "Negotiated awards to individual firms."
+    conditionality: "Milestone-based award agreements; not analysed."
+    design_features: [generosity, targeting_precision, milestone_disbursement]
+    complementary_policies: "Arizona state and local incentives; Arizona Commerce Authority supplier attraction."
+    institutional_arrangements: "Commerce CHIPS Program Office negotiates awards with individual firms."
+
+findings:
+  - finding_id: wu2026where-f1
+    policy_case_id: wu2026where-pc1
+    research_question: "Did mega-fab investment raise net semiconductor manufacturing employment locally?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Semiconductor manufacturing employment showed no significant divergence from its synthetic control over the post-period and was about 7 percent below it in 2025; Arizona entrants added roughly 3,900 jobs while long-established firms shed about 6,500."
+    mechanism: "Capital intensity (about $100k capex per worker vs $16k in manufacturing) and entrant hiring netted against incumbent contraction, possibly partly competition-induced."
+    conditions: "Construction and early-production phase; incumbent in financial difficulty."
+    limitations: "Cannot attribute incumbent decline to CHIPS-funded entry; firm-age split measured at state level."
+    design_features_tested: []
+    source_location: "Section 3.1.1 and Figure 1, pp. 11-13"
+    strategic_choices: [catch_up, secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.1.1, pp. 11-13 (no significant divergence, -0.018 average; 0.069 below in 2025; entrants about 3,900, long-established firms shed about 6,500) and Figure 1"
+  - finding_id: wu2026where-f2
+    policy_case_id: wu2026where-pc1
+    research_question: "Where did the local employment gains from CHIPS mega-investments occur?"
+    pillar: tools
+    outcome_id: construction
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Nonresidential building construction and building equipment contractor employment rose well above the synthetic control, together about 9,600 jobs on average, though the building-construction effect shrinks and loses significance with a later pre-period start."
+    mechanism: "Multi-year fab construction."
+    conditions: "Construction phase; likely persistent while further fabs are built through the 2030s."
+    limitations: "Pre-trend in 2017; donor-county construction booms raise p-value from 0.024 to 0.122 in the robustness check."
+    design_features_tested: []
+    source_location: "Section 3.1.2 and Figure 2, pp. 13-14"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.1.2, pp. 13-14 (0.283 and 0.123 log points; about 9,600 construction jobs on average; 2017 pre-period gap; ATT 0.164 and p 0.122 with pre-period from 2018:Q1; four donor counties with booms)"
+  - finding_id: wu2026where-f3
+    policy_case_id: wu2026where-pc1
+    research_question: "Did the fabs pull specialised suppliers into local manufacturing?"
+    pillar: sectors
+    outcome_id: supplier_capability
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Supply-chain gains accrued mostly to equipment wholesale and technical services; supplier manufacturing gains were modest in absolute terms, which the authors link to a scale threshold before suppliers relocate production."
+    mechanism: "Inputs imported until local scale justifies supplier fixed costs."
+    conditions: "Before announced supplier plants reached production."
+    limitations: "Early period; announced supplier facilities too small to register by 2025Q4."
+    design_features_tested: []
+    source_location: "Section 3.2, pp. 15-17; Conclusion, p. 24"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Introduction pp. 2-4 and Section 3.2 (gains mostly equipment wholesale and technical services; modest local supplier manufacturing; scale threshold for supplier relocation)"
+  - finding_id: wu2026where-f4
+    policy_case_id: wu2026where-pc1
+    research_question: "What is the fiscal cost per job of CHIPS mega-grants?"
+    pillar: tools
+    outcome_id: cost_per_job
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Using the least conservative job count, grants cost about $136,000 per job-year and $280,000 including the tax credit ($417,000 and $861,000 per job created), far above investment-subsidy and stimulus benchmarks."
+    mechanism: "Capital-intensive production creates few jobs per dollar; the security objective, not jobs, drives the spending."
+    conditions: "Early phase; cost per job should fall as fabs ramp up but likely stay above benchmarks."
+    limitations: "Numerator is committed rather than disbursed grants; ITC imputed for the first fabs only."
+    design_features_tested: [{feature: targeting_precision, result: "Firm-specific mega-grants in a capital-intensive sector yield high cost per job relative to broad investment subsidies."}]
+    source_location: "Section 3.4, pp. 20-21; Table 2, p. 21"
+    strategic_choices: [catch_up, secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.4, pp. 20-21 and Table 2, p. 21 ($136,000 and $280,000 per job-year; $417,000 and $861,000 per job created; least conservative count). The abstract gives $136,000-$190,000 per job-year for grants, the upper end using the smaller significant-sector count."
+  - finding_id: wu2026where-f5
+    policy_case_id: wu2026where-pc1
+    research_question: "Did the investments raise local costs or crowd out other tradable sectors?"
+    pillar: tools
+    outcome_id: land_housing_costs
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Local CPI rose about 5 points and the FHFA house price index about 6 points above the synthetic control; tradable non-semiconductor sectors grew comparably or slower while local services grew faster."
+    mechanism: "Labour-demand shock raises local prices and erodes cost advantages for other tradables."
+    conditions: "Fast-growing metro with concurrent in-migration."
+    limitations: "Authors treat these as suggestive; price rises cannot be attributed solely to the fabs."
+    design_features_tested: []
+    source_location: "Section 3.3, pp. 18-20; Table 1, p. 19; Appendix E"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: wu2026where-e1
+    finding_id: wu2026where-f1
+    outcome_measure: "Log employment, semiconductor and related device manufacturing (NAICS 334413), Maricopa County"
+    treatment_measure: "Post-2021Q1 vs synthetic control"
+    estimate: -0.018
+    unit: "log points (average post-treatment ATT)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "1 treated county, 40 donor counties, 2015Q1-2025Q4"
+    estimation_method: "Synthetic difference-in-differences, placebo inference"
+    specification: "Baseline"
+    time_horizon: "2021Q2-2025Q4"
+    baseline: ""
+    geography: USA
+    technology: semiconductors
+    transferability: "Mega-site in a county with a large incumbent producer."
+    source_location: "Section 3.1.1, p. 11 (Figure 1)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.1.1, p. 11 (-0.018 log points, no significant divergence; 40 donors; final pre-period 2021:Q1, data to 2025:Q4)"
+  - estimate_id: wu2026where-e2
+    finding_id: wu2026where-f4
+    outcome_measure: "Committed CHIPS grants per additional job-year (all 11 sectors, regardless of significance)"
+    treatment_measure: "$10.5 billion grants / about 77,700 job-years"
+    estimate: 136000
+    unit: "US dollars per job-year"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Ratio of committed grants to SDID-estimated job-years"
+    specification: "Grants only; $280,000 including the ITC"
+    time_horizon: "4.75-year post-treatment period"
+    baseline: "Literature benchmarks $3,500-$4,900 (investment subsidies) and $22,000-$50,000 (fiscal stimulus) per job-year"
+    geography: USA
+    technology: semiconductors
+    transferability: "Upper-bound job count, so a lower bound on cost per job for this phase."
+    source_location: "Section 3.4, pp. 20-21"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.4, pp. 20-21 ($10.5bn / about 77,700 job-years; 4.75-year post period) and Introduction p. 3 (benchmarks $3,500-$4,900 and $22,000-$50,000 per job-year)"
+  - estimate_id: wu2026where-e3
+    finding_id: wu2026where-f2
+    outcome_measure: "Log employment, nonresidential building construction (NAICS 2362), Maricopa County"
+    treatment_measure: "Post-2021Q1 vs synthetic control"
+    estimate: 0.283
+    unit: "log points (average post-treatment ATT)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "1 treated county, 40 donor counties"
+    estimation_method: "Synthetic difference-in-differences, one-sided rank p = 0.024"
+    specification: "Baseline pre-period from 2015Q1; falls to 0.164 (p = 0.122) with pre-period from 2018Q1"
+    time_horizon: "2021Q2-2025Q4"
+    baseline: ""
+    geography: USA
+    technology: semiconductors
+    transferability: "Construction phase only."
+    source_location: "Section 3.1.2, pp. 13-14"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.1.2, pp. 13-14 (0.283 log points; rank p 0.024 with 40 donors; 0.164 and p 0.122 with pre-period from 2018:Q1)"

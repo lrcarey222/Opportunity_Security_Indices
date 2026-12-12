@@ -1,0 +1,255 @@
+study:
+  study_id: kline2014local
+  title: "Local Economic Development, Agglomeration Economies, and the Big Push: 100 Years of Evidence from the Tennessee Valley Authority"
+  authors: ["Kline, Patrick", "Moretti, Enrico"]
+  year: 2014
+  journal_or_publisher: "Quarterly Journal of Economics 129(1): 275-331"
+  doi: "10.1093/qje/qjt034"
+  working_paper_id: "NBER w19293"
+  url: "https://eml.berkeley.edu/~moretti/tva.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 19293 (2013)", url: "https://www.nber.org/papers/w19293", relation: earlier_working_paper}
+  summary: "Evaluates the Tennessee Valley Authority over 1940-2000 against the rest of the US, the South, and regions where similar authorities were proposed but never approved. The TVA shifted local employment from agriculture to manufacturing: agricultural gains from the subsidy era reversed once federal transfers lapsed, while manufacturing kept growing faster after the subsidies ended, consistent with local agglomeration. Long-run effects on population and manufacturing wages are small. A spatial-equilibrium model finds the agglomeration elasticity is constant across density, so local agglomeration gains are offset by losses elsewhere; the national net benefit comes from the direct productivity effect of infrastructure (mainly electrification), with present-value benefits exceeding costs. The paper therefore supports large public infrastructure but undercuts the big-push case for spatially redistributing activity."
+  research_designs: [difference_in_differences, structural_model]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [place_based, sequencing]
+  countries: [USA]
+  technologies: [manufacturing_general, agriculture, electric_grid]
+  study_period: "1900-2000 (program 1933 onwards; federal transfers fell sharply after 1958)"
+  funding_conflicts: "Not reported in the sections read."
+  full_text_availability: open_access
+  sources_consulted: ["https://eml.berkeley.edu/~moretti/tva.pdf", "https://api.openalex.org/works/doi:10.1093/qje/qjt034"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref/OpenAlex and web search; read the published QJE version hosted on Moretti's Berkeley site (abstract, intro, Tables III-IV text, Section V.E)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Reduced form relies on covariate-adjusted long differences; large gap between unadjusted and adjusted estimates."}
+    identification_strategy: {rating: moderate, note: "Proposed-but-not-approved authorities are a plausible control; selection on observables otherwise."}
+    measurement_quality: {rating: moderate, note: "County Census aggregates over a century; consistent definitions constrained."}
+    counterfactual_credibility: {rating: moderate, note: "Three control groups give similar answers but none is randomised."}
+    sample_coverage: {rating: high, note: "All US counties over 1900-2000."}
+    statistical_uncertainty: {rating: moderate, note: "Clustered and spatial HAC errors reported; aggregate welfare numbers rest on model."}
+    robustness: {rating: moderate, note: "Consistent across control groups; aggregate result hinges on agglomeration functional form."}
+    external_validity: {rating: low, note: "Authors caution that net benefits depend on conditions specific to the 1930s South."}
+    transparency_reproducibility: {rating: moderate, note: "Public county data; replication material referenced."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Largest US regional industrial programme; directly tests big-push rationale."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "TVA region chosen for its rivers and poverty; adjusted for observables."}
+    policy_endogeneity: {level: some_concerns, note: "TVA placed in a region poised for growth on some dimensions (p. 297)."}
+    reverse_causality: {level: low, note: "Programme predates outcomes."}
+    omitted_variables: {level: some_concerns, note: "Other New Deal and wartime spending may differ across regions."}
+    pre_trend_violation: {level: some_concerns, note: "Pre-1940 trends differ in unadjusted comparisons; balanced after controls (Table II)."}
+    anticipation_effects: {level: low, note: "Not a concern for a 1933 surprise programme."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects differ sharply by sector and period."}
+    spillovers_to_controls: {level: some_concerns, note: "Model implies reallocation from the rest of the country, which contaminates national controls."}
+    survivorship_bias: {level: not_applicable, note: "County panel."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: high, note: "Aggregate offset and cost-benefit results depend on the spatial model and agglomeration specification."}
+  us_applicability: {rating: moderate, note: "US case, but a 1930s underdeveloped region with large returns to electrification is unlike most current US targets."}
+
+policy_cases:
+  - policy_case_id: kline2014local-pc1
+    program: "Tennessee Valley Authority (dams, electrification, navigation, flood control, regional planning)"
+    instrument_ids: [regional_development_program, electricity_infrastructure, logistics_transport_infrastructure]
+    objective: "Modernise and industrialise a lagging region."
+    rationales: [public_goods_infrastructure, coordination_failure, distributional_regional]
+    rationale_evidence: "Finds strong local agglomeration but a constant elasticity, which undermines the big-push coordination rationale for reallocation; supports an infrastructure public-good rationale."
+    barriers: [infrastructure_constraint, coordination_failure]
+    country: USA
+    geographic_scale: subnational
+    technologies: [manufacturing_general, agriculture, electric_grid]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Region lagged the national frontier in electrification and manufacturing."
+    implementation_period: "1933-present; large federal transfers until about 1958"
+    policy_intensity: "Present value of federal transfers about $17.3 billion (p. 327)."
+    eligibility: "Counties in the Tennessee Valley region."
+    conditionality: "None."
+    design_features: [geographic_restriction, duration]
+    complementary_policies: "Bundled infrastructure, cheap power, navigation and planning."
+    institutional_arrangements: "Federally owned regional corporation."
+
+findings:
+  - finding_id: kline2014local-f1
+    policy_case_id: kline2014local-pc1
+    research_question: "Did a large regional programme create durable manufacturing activity?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Manufacturing employment grew about 5.9 percent per decade faster in TVA counties than comparable US counties over 1940-2000, and kept growing faster after federal transfers ended."
+    mechanism: "Local agglomeration economies sustaining manufacturing after the infrastructure push."
+    conditions: "Regions with cheap power and new transport infrastructure; after-subsidy growth slower than during the subsidy era."
+    limitations: "Selection on observables; control groups not randomised."
+    design_features_tested: []
+    source_location: "Section III.C.1, p. 297; Table III panel A col. 3, p. 298; Table IV discussion, p. 303"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section III.C.1 text, p. 297 (5.9 percent a decade); Table III panel A col. 3, p. 298; Section IV 1940-1960 vs 1960-2000 discussion, p. 304"
+  - finding_id: kline2014local-f2
+    policy_case_id: kline2014local-pc1
+    research_question: "Do place-based gains persist when subsidies stop?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Large agricultural employment gains during the subsidy era reversed after federal transfers lapsed, leaving long-run agricultural employment growth below controls."
+    mechanism: "No agglomeration economies in agriculture to sustain the subsidy-driven expansion."
+    conditions: "Sector without strong agglomeration."
+    limitations: "Agricultural decline is partly a reallocation toward manufacturing."
+    design_features_tested: [{feature: duration, result: "Gains in the non-agglomerating sector lasted only as long as the transfers."}]
+    source_location: "Table IV discussion, p. 303; Table III panel A col. 3, p. 298"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at abstract and Section IV text, p. 304 (agricultural gains reversed after 1960 when subsidies lapsed); Table III panel A col. 3, p. 298 (-0.056 per decade)"
+  - finding_id: kline2014local-f3
+    policy_case_id: kline2014local-pc1
+    research_question: "Did the programme raise local wages and population?"
+    pillar: tools
+    outcome_id: earnings
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Long-run effects on manufacturing wages and population were small and not statistically significant once pre-programme characteristics are controlled for."
+    mechanism: "Mobile workers across sectors and space arbitrage away local wage gains."
+    conditions: "Long run, 1940-2000."
+    limitations: "Median family income effect sizable but imprecise."
+    design_features_tested: []
+    source_location: "Section III.C.1, p. 297-300; Table III, p. 298"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: kline2014local-f4
+    policy_case_id: kline2014local-pc1
+    research_question: "Do local agglomeration gains from place-based policy add up nationally?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_structural
+    principal_result: "The estimated agglomeration elasticity is constant across densities, so agglomeration gains in the TVA region are offset by losses elsewhere; the indirect big-push effect on national output is essentially zero."
+    mechanism: "With constant elasticity, reallocating activity across space does not raise aggregate productivity."
+    conditions: "Manufacturing; spatial equilibrium model with dynamic panel identification."
+    limitations: "Depends on model and functional form; confidence intervals on elasticities by density segment."
+    design_features_tested: [{feature: geographic_restriction, result: "Reallocating activity to a target region yields no aggregate agglomeration dividend."}]
+    source_location: "Section I, p. 279; Section V, Tables V-VII, p. 321-325"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section I, p. 279 (constant agglomeration elasticity; TVA-region spillovers fully offset by losses elsewhere)"
+  - finding_id: kline2014local-f5
+    policy_case_id: kline2014local-pc1
+    research_question: "Did the programme pass a national cost-benefit test, and through which channel?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "Direct infrastructure effects raised national manufacturing productivity by about 0.3 percent; present-value benefits of $23.8-36.5 billion exceed $17.3 billion in federal transfers, entirely through the direct channel."
+    mechanism: "Productive infrastructure (electricity, transport) raising productivity of the manufacturing workforce in the region."
+    conditions: "Depends on conditions specific to the programme's 1930s inception (authors' caveat)."
+    limitations: "Model-based; discount rate and labour supply elasticity assumptions."
+    design_features_tested: []
+    source_location: "Section I, p. 279-280; Section V.E, p. 327"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section I, pp. 279-280 (0.3 percent national manufacturing productivity; $23.8bn benefits vs $17.3bn costs, all via direct effects); Section V.E, p. 327 ($23.8-36.5bn at 3 percent real)"
+
+effect_estimates:
+  - estimate_id: kline2014local-e1
+    finding_id: kline2014local-f1
+    outcome_measure: "Decadalised growth rate of log manufacturing employment, 1940-2000"
+    treatment_measure: "TVA county versus rest of US"
+    estimate: 0.059
+    unit: "log change per decade"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "1,907 counties"
+    estimation_method: "Oaxaca-Blinder adjusted long difference"
+    specification: "Panel A, with controls"
+    time_horizon: "1940-2000"
+    baseline: "Non-TVA US counties"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Standard error not recorded because the extracted table layout misaligns rows."
+    source_location: "Table III panel A col. 3, p. 298; text p. 297"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at text p. 297 (5.9 percent a decade) and Table III panel A col. 3, p. 298 (0.059***, N 1,907); extracted table rows are shifted by one, so the SE was not recorded"
+  - estimate_id: kline2014local-e2
+    finding_id: kline2014local-f2
+    outcome_measure: "Decadalised growth rate of log agricultural employment, 1940-2000"
+    treatment_measure: "TVA county versus rest of US"
+    estimate: -0.056
+    unit: "log change per decade"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "1,907 counties"
+    estimation_method: "Oaxaca-Blinder adjusted long difference"
+    specification: "Panel A, with controls"
+    time_horizon: "1940-2000"
+    baseline: "Non-TVA US counties"
+    geography: USA
+    technology: agriculture
+    transferability: ""
+    source_location: "Table III panel A col. 3, p. 298; text p. 297"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at text p. 297 (-5.6 percent a decade) and Table III panel A col. 3, p. 298 (-0.056**, N 1,907)"
+  - estimate_id: kline2014local-e3
+    finding_id: kline2014local-f5
+    outcome_measure: "Net present value of programme benefits"
+    treatment_measure: "TVA programme versus no programme (model counterfactual)"
+    estimate: 23.8
+    unit: "billion US dollars, present value at 3% real discount rate (lower end of reported 23.8-36.5 range; costs 17.3)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Spatial equilibrium model cost-benefit"
+    specification: "Range reflects labour supply elasticity assumptions"
+    time_horizon: "Long run"
+    baseline: "Federal transfers present value $17.3 billion"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Authors caution conditions were specific to the programme's inception."
+    source_location: "Section V.E, p. 327"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section V.E, p. 327 (PV of benefits $23.8-36.5bn at 3 percent real discount rate vs $17.3bn PV of federal transfers)"

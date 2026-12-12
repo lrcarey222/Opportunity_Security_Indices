@@ -1,0 +1,172 @@
+study:
+  study_id: munari2015assessing
+  title: "Assessing the impact of public venture capital programmes in the United Kingdom: Do regional characteristics matter?"
+  authors: ["Munari, Federico", "Toschi, Laura"]
+  year: 2015
+  journal_or_publisher: "Journal of Business Venturing 30(2): 205-226"
+  doi: "10.1016/j.jbusvent.2014.07.009"
+  working_paper_id: "SSRN 1539384"
+  url: "https://amsacta.unibo.it/id/eprint/2703/1/Munari_Toschi_regional_VC.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Undated working paper (c. 2010) in the University of Bologna AMS Acta repository (eprint 2703), 898-company sample, the version read", url: "https://amsacta.unibo.it/id/eprint/2703/1/Munari_Toschi_regional_VC.pdf", relation: earlier_working_paper}
+    - {label: "SSRN 1539384", url: "https://doi.org/10.2139/ssrn.1539384", relation: earlier_working_paper}
+  summary: >-
+    Compares UK companies backed by government-supported ('hybrid') venture funds with companies backed only by
+    private VC funds, using Venture Economics data on 898 seed and early-stage investees from 1998-2007 and splitting
+    regions by high-tech employment share. Hybrid funds (for example Regional Venture Capital Funds, University
+    Challenge and Early Growth Funds) invested more in seed-stage and technology companies, especially in low-tech
+    regions, and syndicated with more partners in high-tech regions. Their investees reached IPO or trade-sale exits
+    far less often in raw comparisons; once company, fund and market controls are added the exit gap is negative but
+    not statistically significant. In low-tech regions hybrid-backed firms were less likely to be written off, which
+    the authors read as hybrid funds keeping weak investments alive. There is no counterfactual for what investees
+    would have done without public VC, and no returns or employment outcomes.
+  research_designs: [observational_regression, descriptive_statistics]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [place_based, additionality]
+  countries: [GBR]
+  technologies: [economy_wide]
+  study_period: "Investments 1998-2007; status as of December 2007"
+  funding_conflicts: "Not reported in the version read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://amsacta.unibo.it/id/eprint/2703/", "https://amsacta.unibo.it/id/eprint/2703/1/Munari_Toschi_regional_VC.pdf", "https://api.openalex.org/works/doi:10.1016/j.jbusvent.2014.07.009", "https://econpapers.repec.org/RePEc:eee:jbvent:v:30:y:2015:i:2:p:205-226"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex and web search; SSRN delivery returned a bot page. Read the undated working-paper version in the Bologna AMS Acta repository: abstract, Sections 3.1-3.2 pp. 9-11, results Section 4 pp. 15-20, conclusions pp. 20-21, Table 4 p. 29 and Table 7 p. 33. The published JBV 2015 version (not read) may use a different sample and specifications; numbers here are from the working paper."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Cross-sectional comparison of hybrid- and private-backed firms with a few controls; fund selection of investees is not addressed."}
+    identification_strategy: {rating: very_low, note: "No source of exogenous variation; differences reflect both selection and fund effects."}
+    measurement_quality: {rating: moderate, note: "Venture Economics coverage of UK early-stage deals is incomplete; hybrid status hand-coded; exits measured only to end-2007."}
+    counterfactual_credibility: {rating: low, note: "Private-backed firms are not a counterfactual for what public VC investees would have achieved."}
+    sample_coverage: {rating: moderate, note: "898 firms, but regressions use about 650 with age data; only 161 in low-tech regions."}
+    statistical_uncertainty: {rating: moderate, note: "SEs reported; low-tech subsample small."}
+    robustness: {rating: low, note: "Few robustness checks; raw and conditional exit results diverge."}
+    external_validity: {rating: low, note: "Small UK regional funds in the 1998-2007 cycle including the dot-com bust."}
+    transparency_reproducibility: {rating: moderate, note: "Commercial database; variables defined."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: moderate, note: "Bears on public VC and place-based finance claims, but outcomes are investment behaviour and exits, not industrial capability."}
+  bias_risks:
+    selection_bias: {level: high, note: "Hybrid funds target riskier, earlier, lagging-region firms by mandate."}
+    policy_endogeneity: {level: some_concerns, note: "Public funds were placed in regions with weak private VC supply."}
+    reverse_causality: {level: low, note: "Exits follow investment."}
+    omitted_variables: {level: high, note: "Firm quality and founder characteristics unobserved."}
+    pre_trend_violation: {level: not_applicable, note: "No panel design."}
+    anticipation_effects: {level: not_applicable, note: "No panel design."}
+    treatment_heterogeneity: {level: some_concerns, note: "Different hybrid schemes pooled; regional split shows heterogeneity."}
+    spillovers_to_controls: {level: some_concerns, note: "Hybrid funds syndicate with private funds, so groups overlap."}
+    survivorship_bias: {level: some_concerns, note: "Many investments still active at end-2007; censoring favours older private deals."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: some_concerns, note: "Exit gap significant in raw comparison but not in logit with controls."}
+  us_applicability: {rating: low, note: "Small regional UK public VC; limited transfer to US programmes such as SSBCI venture or In-Q-Tel style funds, though the place-based lesson is relevant."}
+
+policy_cases:
+  - policy_case_id: munari2015assessing-pc1
+    program: "UK hybrid (public-private) venture capital funds, including Regional Venture Capital Funds, University Challenge Funds and Early Growth Funds"
+    legislation: []
+    instrument_ids: [public_venture_capital, regional_development_program]
+    objective: "Close regional equity gaps and leverage private finance for young, innovative firms."
+    rationales: [financial_market_failure, distributional_regional]
+    rationale_evidence: "Assumed from regional concentration of private VC; the study documents where public funds invest but does not test that a gap existed."
+    barriers: [limited_access_to_finance, commercial_uncertainty]
+    country: GBR
+    geographic_scale: subnational
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: first_commercial
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1998-2007"
+    policy_intensity: "RVCF investments capped below 500,000 pounds per firm; Early Growth Funds up to 100,000 pounds per firm (p. 10)."
+    eligibility: "Young, small, high-potential companies; regional mandates."
+    conditionality: ""
+    design_features: [geographic_restriction, firm_size, risk_sharing]
+    complementary_policies: "Investment readiness demonstration projects with Regional Development Agencies (from 2002)."
+    institutional_arrangements: "Public money co-invested in privately managed hybrid funds."
+
+findings:
+  - finding_id: munari2015assessing-f1
+    policy_case_id: munari2015assessing-pc1
+    research_question: "Does public VC target the early-stage, technology-based segment where equity gaps are thought largest?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: increase
+    assessment: mechanism_only
+    causal_designation: associational
+    principal_result: "Hybrid funds were more likely than private funds to back seed or start-up and high-tech companies, especially in low-tech regions (in the full-sample logit, about 21 percentage points more likely to invest at seed stage)."
+    mechanism: "Public mandates push funds into earlier, riskier, technology deals and lagging regions."
+    conditions: "UK seed and early-stage rounds 1998-2007."
+    limitations: "Shows targeting, not additionality: does not show these firms lacked private finance."
+    design_features_tested: [{feature: geographic_restriction, result: "Seed and technology tilt strongest in low-tech regions."}]
+    source_location: "Table 4, p. 29; Section 4.3 text, p. 18 (Table 5)"
+    strategic_choices: [catch_up, watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: munari2015assessing-f2
+    policy_case_id: munari2015assessing-pc1
+    research_question: "Do firms backed by public VC achieve successful exits as often as privately backed firms?"
+    pillar: tools
+    outcome_id: commercialization
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "About 8 percent of hybrid-backed companies reached IPO or acquisition by end-2007 versus about 20 percent of private-backed companies (significant at 1 percent in raw comparison). With company, fund and market controls the hybrid coefficient is negative but not statistically significant, in both high- and low-tech regions."
+    mechanism: "Earlier-stage, riskier portfolios and weaker networks of publicly sponsored funds; possibly selection of weaker firms."
+    conditions: "Exit status censored at December 2007."
+    limitations: "Selection not addressed; the unconditional gap mixes portfolio composition with fund performance."
+    design_features_tested: []
+    source_location: "Table 4, panel A, p. 29; Table 7, panel A, p. 33; Section 4.3, p. 19"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: munari2015assessing-f3
+    policy_case_id: munari2015assessing-pc1
+    research_question: "Does public VC perform better in lagging regions where it is meant to close equity gaps?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Hybrid funds attracted more syndication partners and staged more only in high-tech regions; in low-tech regions they drew few foreign co-investors and had the lowest successful-exit share, while their investees were less often written off. The authors read this as public funds keeping weak investments alive and conclude hybrid funds work better in high-tech regions."
+    mechanism: "Public VC depends on a local pool of investors and deal flow; in thin regions it cannot crowd in private co-investment."
+    conditions: "Low-tech subsample is small (161 firms in regressions)."
+    limitations: "Associational; lower write-off rate could reflect slower resolution rather than survival."
+    design_features_tested: [{feature: geographic_restriction, result: "Regional targeting coincides with weaker crowding-in and exits in lagging regions."}]
+    source_location: "Table 4, panels B-C, p. 29; Table 7, panel B, col. 6, p. 33; Section 4.3, pp. 18-19; Conclusions, pp. 20-21"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: munari2015assessing-e1
+    finding_id: munari2015assessing-f2
+    outcome_measure: "Probability of IPO or acquisition exit by end-2007"
+    treatment_measure: "Company backed by a hybrid (publicly supported) VC fund vs private-only"
+    estimate: -0.0384
+    unit: "marginal effect on probability"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0327
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "About 650 companies"
+    estimation_method: "Logit, marginal effects"
+    specification: "Table 7 panel A, column 1 (full sample) with market, investee and fund controls"
+    time_horizon: "Investments 1998-2007, status at December 2007"
+    baseline: "Raw exit share 19.5 percent for private-backed firms (Table 4)"
+    geography: GBR
+    technology: economy_wide
+    transferability: "Associational; working-paper sample."
+    source_location: "Table 7, panel A, col. 1, p. 33 (working paper)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 7, panel A, col. 1, p. 33 of the WP (hybrid VC fund marginal effect -0.0384, s.e. 0.0327, N = 650)"

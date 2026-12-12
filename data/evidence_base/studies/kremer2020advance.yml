@@ -1,0 +1,126 @@
+study:
+  study_id: kremer2020advance
+  title: "Advance Market Commitments: Insights from Theory and Experience"
+  authors: ["Kremer, Michael", "Levin, Jonathan", "Snyder, Christopher M."]
+  year: 2020
+  journal_or_publisher: "AEA Papers and Proceedings"
+  doi: "10.1257/pandp.20201017"
+  working_paper_id: "NBER w26775"
+  url: "https://www.aeaweb.org/doi/10.1257/pandp.20201017"
+  publication_status: journal_article
+  peer_review_status: editor_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 26775 (2020)", url: "https://doi.org/10.3386/w26775", relation: earlier_working_paper}
+  summary: >-
+    A short review of the economics of advance market commitments (AMCs), in which sponsors commit in advance to
+    fund purchases of a product meeting set specifications, and of the 2009 pilot AMC for pneumococcal vaccines
+    for low-income countries, backed by a USD 1.5 billion donor commitment. The pilot aimed to accelerate vaccine
+    development and supply, secure distribution to children in poor countries, and test the mechanism. The authors
+    report that three vaccines were developed and that over 150 million children were immunised. This record is
+    based on the abstract only: the open full text could not be retrieved (NBER site unavailable, author copy
+    moved), so the paper's discussion of design choices and pilot shortcomings, including how much of the
+    development was additional given that candidate vaccines were already in late-stage trials, was not read.
+  research_designs: [theoretical, descriptive_statistics]
+  primary_design: theoretical
+  pillars: [tools]
+  themes: [additionality]
+  countries: [WLD]
+  technologies: [pharmaceuticals_vaccines]
+  study_period: "2009-2019"
+  funding_conflicts: "Not read (abstract only). Kremer was involved in designing the AMC concept."
+  full_text_availability: abstract_only
+  sources_consulted: ["https://api.crossref.org/works?query.bibliographic=Advance+Market+Commitments+Insights+Theory+Experience", "https://api.openalex.org/works/doi:10.1257/pandp.20201017", "https://www.hks.harvard.edu/centers/mrcbg/programs/growthpolicy/advance-market-commitments-insights-theory-and-experience"]
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref, OpenAlex and web search. Open versions tried: NBER w26775 (site returned an outage page), Dartmouth author copy (link redirects, file moved), Wayback (no snapshot). AEA P&P paywalled. Abstract read via OpenAlex; no effect estimates recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: very_low, note: "Descriptive pilot outcomes with no counterfactual for vaccine development or uptake."}
+    identification_strategy: {rating: not_applicable, note: "Theory and programme review, no identification strategy."}
+    measurement_quality: {rating: unclear, note: "Abstract only; lives-saved figure is a modelled estimate."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual for whether vaccines would have been developed and supplied without the AMC."}
+    sample_coverage: {rating: low, note: "A single pilot programme."}
+    statistical_uncertainty: {rating: not_applicable, note: "No statistical estimates."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: low, note: "Global health procurement with donor funding and a single buyer platform (Gavi); transfer to industrial goods uncertain."}
+    transparency_reproducibility: {rating: unclear, note: "Not read."}
+    conflicts_of_interest: {rating: moderate, note: "Lead author is a principal designer and advocate of AMCs."}
+    neis_relevance: {rating: moderate, note: "Pull-finance and demand-commitment design relevant to offtake and procurement tools."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No treated/control comparison."}
+    policy_endogeneity: {level: not_applicable, note: "No estimation."}
+    reverse_causality: {level: not_applicable, note: "No estimation."}
+    omitted_variables: {level: high, note: "Vaccine development and coverage gains may reflect prior R&D and Gavi financing independent of the AMC."}
+    pre_trend_violation: {level: not_applicable, note: "No estimation."}
+    anticipation_effects: {level: not_applicable, note: "No estimation."}
+    treatment_heterogeneity: {level: unclear, note: "Not read."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: unclear, note: "Not read."}
+    publication_bias: {level: some_concerns, note: "Authored by AMC designers; favourable framing likely."}
+    model_dependence: {level: unclear, note: "Lives-saved estimate is modelled; assumptions not read."}
+  us_applicability: {rating: low, note: "Relevant to US offtake, AMC and pull mechanisms for clean tech (e.g. carbon-removal purchase commitments), but evidence is from donor-funded vaccines for low-income markets."}
+
+policy_cases:
+  - policy_case_id: kremer2020advance-pc1
+    program: "Pilot Advance Market Commitment for pneumococcal vaccines (Gavi / donor-funded)"
+    instrument_ids: [advance_market_commitment, long_term_offtake]
+    objective: "Accelerate development and production of pneumococcal vaccines suitable for low-income countries and ensure their supply to children there."
+    rationales: [public_goods_infrastructure, coordination_failure]
+    rationale_evidence: "Rationale (commitment problem and weak market demand) is set out theoretically; not empirically established in the abstract."
+    barriers: [demand_uncertainty, commercial_uncertainty]
+    country: WLD
+    geographic_scale: global
+    technologies: [pharmaceuticals_vaccines]
+    supply_chain_nodes: [Assembly, Deployment]
+    technical_maturity: first_commercial
+    commercial_maturity: first_commercial
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Vaccines existed for high-income markets; the gap was formulations, capacity and pricing for low-income countries."
+    implementation_period: "2009-2020"
+    policy_intensity: "USD 1.5 billion donor commitment"
+    eligibility: "Vaccines meeting target product specifications."
+    conditionality: "Payments conditional on supplying qualifying vaccine."
+    design_features: [performance_conditionality, competitive_allocation, predictability]
+    complementary_policies: "Gavi co-financing of vaccine purchases."
+    institutional_arrangements: "Donor commitment administered with Gavi and UNICEF procurement."
+
+findings:
+  - finding_id: kremer2020advance-f1
+    policy_case_id: kremer2020advance-pc1
+    research_question: "Did the pilot AMC achieve vaccine development and deployment objectives?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "The authors report that three pneumococcal vaccines were developed under the pilot and more than 150 million children were immunised, with a modelled estimate of lives saved."
+    mechanism: "A credible advance purchase commitment creates a market that rewards suppliers who meet specifications."
+    conditions: "Donor-funded procurement with Gavi as buyer platform; candidate vaccines already near market."
+    limitations: "Abstract only. No counterfactual: the abstract does not separate development and supply that the AMC caused from what would have happened through Gavi purchases alone."
+    design_features_tested: []
+    source_location: "Abstract, p. 269"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: kremer2020advance-f2
+    policy_case_id: kremer2020advance-pc1
+    research_question: "Does an advance market commitment address commitment and demand-uncertainty barriers to investment?"
+    pillar: tools
+    outcome_id: commercialization
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "The paper reviews the economic logic behind AMCs, the pilot experience and issues for future AMCs; the abstract does not detail the conditions under which it is superior to push funding."
+    mechanism: "Committing in advance to buy qualifying products addresses buyers' inability to commit to pay above marginal cost once firms have sunk investment."
+    conditions: "Applies where the product can be specified in advance and the sponsor's commitment is credible."
+    limitations: "Abstract only; design arguments not read."
+    design_features_tested: []
+    source_location: "Abstract, p. 269"
+    strategic_choices: [accelerate, watch]
+    relevance: medium
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: trimmed to what the AEA P&P abstract (OpenAlex) says; pull-mechanism framing was not in the abstract. Status left at abstract_reviewed."
+effect_estimates: []

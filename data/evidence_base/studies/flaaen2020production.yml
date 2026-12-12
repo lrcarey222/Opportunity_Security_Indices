@@ -1,0 +1,247 @@
+study:
+  study_id: flaaen2020production
+  title: "The Production Relocation and Price Effects of US Trade Policy: The Case of Washing Machines"
+  authors: ["Flaaen, Aaron", "Hortaçsu, Ali", "Tintelnot, Felix"]
+  year: 2020
+  journal_or_publisher: "American Economic Review, 110(7), 2103-2127"
+  doi: "10.1257/aer.20190611"
+  working_paper_id: "NBER w25767"
+  url: "https://www.nber.org/papers/w25767"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 25767 (April 2019), version read via Internet Archive copy of the NBER PDF", url: "https://web.archive.org/web/2023id_/https://www.nber.org/system/files/working_papers/w25767/w25767.pdf", relation: earlier_working_paper}
+  summary: "The study follows three rounds of US import restrictions on large residential washing machines. Country-specific antidumping duties on Korea and Mexico (2012) and then China (2016) were each followed by foreign brands moving assembly to the next export platform (China, then Thailand and Vietnam), so imports were re-sourced rather than replaced by US output, and retail prices barely moved or even fell. The near-global Section 201 safeguard of 2018 left no easy third country: it coincided with new Samsung and LG plants in the US, but a difference-in-differences comparison with other appliances shows washer prices rose about 11-12 percent and untariffed dryers rose by the same amount. Combining price effects with shipments, tariff revenue and announced jobs gives a partial-equilibrium consumer cost of roughly 817,000 USD per job per year."
+  research_designs: [difference_in_differences, event_study, descriptive_statistics, theoretical]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [additionality, political_economy]
+  countries: [USA, KOR, CHN, MEX, THA, VNM]
+  technologies: [machinery, manufacturing_general]
+  study_period: "2012-2019 (weekly retail prices 2014-2019)"
+  funding_conflicts: "Hortaçsu and Tintelnot acknowledge Becker Friedman Institute (University of Chicago) support; Flaaen is a Federal Reserve Board economist (views stated as the authors' own). No industry funding reported."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://api.crossref.org/works/10.1257/aer.20190611", "https://web.archive.org/web/2023id_/https://www.nber.org/system/files/working_papers/w25767/w25767.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Bibliographic details verified via Crossref (AER 110(7) July 2020). NBER site was down and AEA PDF not open; read the April 2019 NBER WP 25767 from the Internet Archive copy of the NBER PDF (abstract, introduction, Sections 3.1 and 3.3, Table 1, Section 4.6, conclusion). Page and table numbers refer to that WP; the published AER version may report slightly different magnitudes."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Within-retailer DiD against other appliances with model fixed effects; the dryer response shows control products can be affected through complementarity, and other appliances later received Section 301 tariffs."}
+    identification_strategy: {rating: moderate, note: "Timing of trade actions provides variation; pre-trends handled by differencing against pre-period windows rather than a clean parallel-trends test."}
+    measurement_quality: {rating: high, note: "Weekly model-level retail prices for major brands and retailers; trade data for relocation."}
+    counterfactual_credibility: {rating: moderate, note: "Other appliances are a plausible but imperfect control; relocation evidence is descriptive."}
+    sample_coverage: {rating: moderate, note: "Major retailers and brands covering most observations; one product market."}
+    statistical_uncertainty: {rating: high, note: "Standard errors clustered by model reported for all DiD estimates."}
+    robustness: {rating: moderate, note: "Alternative controls, all-store samples and brand-specific estimates in text and appendix."}
+    external_validity: {rating: low, note: "Single consumer durable with a few multinational producers able to relocate quickly."}
+    transparency_reproducibility: {rating: moderate, note: "Proprietary retail price data; method clearly described."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Direct test of whether trade remedies create domestic capacity and at what cost."}
+  bias_risks:
+    selection_bias: {level: low, note: "Treatment is product-level trade action, not firm self-selection."}
+    policy_endogeneity: {level: some_concerns, note: "Petitions were filed by Whirlpool in response to import surges and price pressure."}
+    reverse_causality: {level: low, note: "Price changes follow dated trade actions."}
+    omitted_variables: {level: some_concerns, note: "Steel and aluminium tariffs in 2018 raised input costs for all appliances; differencing against appliances partly absorbs this."}
+    pre_trend_violation: {level: some_concerns, note: "Authors difference against pre-period windows because of life-cycle price trends; China AD estimates sensitive to controls."}
+    anticipation_effects: {level: some_concerns, note: "Imports were front-run before the safeguard; plant announcements came during the investigation."}
+    treatment_heterogeneity: {level: some_concerns, note: "Brand-specific price responses range widely (Table 2)."}
+    spillovers_to_controls: {level: high, note: "Dryers, a complement, moved with washers; refrigerators and ranges later hit by Section 301 tariffs."}
+    survivorship_bias: {level: low, note: "Model-level price panel; not survivor-based."}
+    publication_bias: {level: low, note: "Reports small and null effects for the China duties."}
+    model_dependence: {level: some_concerns, note: "Cost-per-job figure relies on announced jobs and partial-equilibrium assumptions."}
+  us_applicability: {rating: high, note: "US trade remedy and safeguard instruments still in active use; relocation lesson transfers to country-specific duties on other goods (e.g. solar)."}
+
+policy_cases:
+  - policy_case_id: flaaen2020production-pc1
+    program: "US antidumping duties on large residential washers from Korea and Mexico (2012-2013) and from China (2016-2017)"
+    legislation: ["Tariff Act of 1930 Title VII (antidumping)"]
+    instrument_ids: [antidumping_cvd]
+    objective: "Remedy dumping and protect US washer producers from injurious imports."
+    rationales: [none_identified]
+    rationale_evidence: "Statutory unfair-trade rationale; the study does not establish a market failure or security rationale."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [machinery]
+    supply_chain_nodes: [Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Mature product; US producer (Whirlpool) competing with Korean multinationals assembling abroad."
+    implementation_period: "2012-2013 (Korea, Mexico); 2016-2017 (China)"
+    policy_intensity: "Duties of 9.2 to 82.4 percent (2012) and 38.4 to 57.4 percent (2016) by firm (Section 3.1, p. 8)."
+    eligibility: "Imports from named countries and firms only."
+    conditionality: "None."
+    design_features: [targeting_precision]
+    complementary_policies: "None."
+    institutional_arrangements: "USITC injury determination and Commerce Department dumping margins on petition by a domestic firm."
+  - policy_case_id: flaaen2020production-pc2
+    program: "Section 201 global safeguard on large residential washers and parts (2018)"
+    legislation: ["Trade Act of 1974 Section 201"]
+    instrument_ids: [safeguard, tariff_rate_quota]
+    objective: "Relieve serious injury to the US washer industry and encourage domestic production."
+    rationales: [none_identified]
+    rationale_evidence: "Safeguard rationale is import-surge injury; no market failure or security rationale is examined."
+    barriers: [foreign_trade_distortion, operating_cost_disadvantage]
+    country: USA
+    geographic_scale: national
+    technologies: [machinery]
+    supply_chain_nodes: [Assembly, Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "February 2018 onward (data to early 2019)"
+    policy_intensity: "20 percent on the first 1.2 million imported units per year, 50 percent above the quota; parts above 50,000 units also tariffed (Section 3, p. 10)."
+    eligibility: "Imports from nearly all source countries."
+    conditionality: "None on investment; the safeguard had scheduled step-downs."
+    design_features: [targeting_precision, duration, sunset_clause]
+    complementary_policies: "Contemporaneous Section 232 steel and aluminium tariffs raised input costs."
+    institutional_arrangements: "USITC safeguard investigation and presidential proclamation."
+
+findings:
+  - finding_id: flaaen2020production-f1
+    policy_case_id: flaaen2020production-pc1
+    research_question: "Do country-specific trade remedies bring production home or shift it to third countries?"
+    pillar: tools
+    outcome_id: trade_diversion
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "After each country-specific antidumping action, imports from the targeted country collapsed and imports from new export platforms rose almost one-for-one: Korea and Mexico to China after 2012, China to Thailand and Vietnam after 2016. No US production response is documented for these rounds."
+    mechanism: "Multinational producers relocate final assembly to untargeted countries, supported by parts exports from Korea."
+    conditions: "Footloose assembly, firms already operating plants in several countries, duties limited to named origins."
+    limitations: "Descriptive trade-flow evidence; no formal counterfactual for imports."
+    design_features_tested: [{feature: targeting_precision, result: "Origin-specific duties were circumvented by relocation to third countries."}]
+    source_location: "Section 3.1, Figure 2a and text, p. 8; introduction, p. 3"
+    strategic_choices: [preserve, secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: flaaen2020production-f2
+    policy_case_id: flaaen2020production-pc1
+    research_question: "How much did country-specific antidumping duties raise prices facing US buyers?"
+    pillar: tools
+    outcome_id: consumer_prices
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "The 2016 China duties raised washer prices only modestly relative to other appliances (a few percent, not significant at 5 percent in the characteristics-controlled specification), and the CPI for laundry equipment fell in the year after both antidumping rounds. Little price relief reached the domestic producer."
+    mechanism: "Relocation to lower-cost third countries offset the duty; the authors show pass-through to consumer prices can even be negative."
+    conditions: "Country-specific duties with easy relocation."
+    limitations: "Price data do not cover the 2012 round; China estimates vary with control specification."
+    design_features_tested: []
+    source_location: "Table 1, top panel, p. 18; introduction, p. 3"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: flaaen2020production-f3
+    policy_case_id: flaaen2020production-pc2
+    research_question: "What did the 2018 global safeguard cost US consumers?"
+    pillar: tools
+    outcome_id: consumer_prices
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Washer prices rose about 11-12 percent relative to other appliances within four to eight months of the safeguard, and dryers, which were not tariffed, rose by about the same amount; including dryers and domestic brands implies a tariff elasticity of consumer prices above 100 percent."
+    mechanism: "No untargeted platform to relocate to; domestic and foreign brands all raised prices, and complementary goods were repriced jointly."
+    conditions: "Near-global coverage; concentrated market."
+    limitations: "Short horizon; steel tariffs in the same year; control appliances partly affected."
+    design_features_tested: [{feature: targeting_precision, result: "Global coverage closed the relocation route but passed the cost to consumers."}]
+    source_location: "Table 1, bottom panel, p. 18; Section 4.2 text, p. 18; abstract"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: flaaen2020production-f4
+    policy_case_id: flaaen2020production-pc2
+    research_question: "Did the safeguard bring production to the United States?"
+    pillar: tools
+    outcome_id: operating_facilities
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "The safeguard coincided with Samsung opening a South Carolina plant and LG a Tennessee plant, and Whirlpool reported adding 200 workers because of the tariffs; announced new jobs total roughly 1,800."
+    mechanism: "Global tariffs remove third-country assembly options, making US assembly the remaining way to avoid duties."
+    conditions: "Plants were announced during the safeguard investigation, so anticipation of protection rather than the tariff itself may have triggered them."
+    limitations: "Job counts are company announcements, not measured employment; no counterfactual; Whirlpool assembles in a foreign trade zone with imported components."
+    design_features_tested: []
+    source_location: "Section 3.3, p. 11; Section 4.6, p. 26"
+    strategic_choices: [preserve, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: flaaen2020production-f5
+    policy_case_id: flaaen2020production-pc2
+    research_question: "What was the consumer cost per domestic job created by the safeguard?"
+    pillar: tools
+    outcome_id: cost_per_job
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Applying the estimated price increases to annual washer and dryer shipments gives about 1.5 billion USD a year in added consumer costs against about 82 million USD of tariff revenue, or roughly 817,000 USD per announced job per year."
+    mechanism: "Price increases apply to all units sold, including domestic and untariffed complementary goods, while job gains are small."
+    conditions: "Partial equilibrium; announced jobs; one year of tariff revenue."
+    limitations: "Excludes upstream supplier multipliers and downstream job losses from reduced spending; relies on announced jobs."
+    design_features_tested: []
+    source_location: "Section 4.6, pp. 26-27; introduction, p. 4"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: flaaen2020production-e1
+    finding_id: flaaen2020production-f3
+    outcome_measure: "Log retail price of washers relative to control appliances, 8 months after the 2018 safeguard"
+    treatment_measure: "Section 201 safeguard tariffs (event window contrast)"
+    estimate: 0.1185
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0118
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "1,637,298 weekly price observations"
+    estimation_method: "Difference-in-differences with event-window contrasts"
+    specification: "Model fixed effects as controls, 8-month horizon"
+    time_horizon: "8 months"
+    baseline: "Price change of untreated appliances"
+    geography: USA
+    technology: machinery
+    transferability: "Consumer durables with concentrated suppliers and global tariff coverage."
+    source_location: "Table 1, Safeguard tariffs 2018 panel, washers, col. 4 (8 month, model fixed effects), p. 18"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, safeguard tariffs 2018, washers, col. 4, p. 18 of NBER w25767 (0.1185, s.e. 0.0118, N = 1,637,298; *** is p < 0.001 in this table)"
+  - estimate_id: flaaen2020production-e2
+    finding_id: flaaen2020production-f5
+    outcome_measure: "Annual consumer cost per domestic job created, net of tariff revenue"
+    treatment_measure: "Section 201 safeguard on washers"
+    estimate: 817000
+    unit: "USD per job per year"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Partial-equilibrium calculation from estimated price effects, shipments, USITC duties and announced jobs"
+    specification: "About 1,800 announced jobs; 1.542 billion USD consumer cost; 82.2 million USD tariff revenue"
+    time_horizon: "First year of safeguard"
+    baseline: "No safeguard"
+    geography: USA
+    technology: machinery
+    transferability: "Indicative only; depends on announced job counts."
+    source_location: "Section 4.6, pp. 26-27"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at pp. 26-27 of NBER w25767 (consumer cost increase USD 1.54 bn per year less USD 82.2 m tariff revenue; consumer cost per job roughly USD 817,000)"

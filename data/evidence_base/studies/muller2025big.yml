@@ -1,0 +1,225 @@
+study:
+  study_id: muller2025big
+  title: "Big Investments, No Electoral Reward: The Inflation Reduction Act, Low-Carbon Investments, and the 2024 US Presidential Election"
+  authors: ["Müller, Karl Magnus"]
+  year: 2025
+  journal_or_publisher: "OSF Preprints"
+  doi: "10.31219/osf.io/7qhns"
+  working_paper_id: ""
+  url: "https://doi.org/10.31219/osf.io/7qhns"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    Tests the political-feedback rationale behind the Inflation Reduction Act: that concentrated, visible local investment
+    would raise support for the incumbent pro-climate party. Treatment is a county hosting at least one IRA-linked
+    low-carbon investment announced between August 2022 and November 2024, taken from an advocacy-group tracker (601
+    projects in 353 counties); most projects were still at the announcement stage. Using nearest-neighbour propensity-score
+    matching on 2020 county characteristics and a two-period difference-in-differences on the Democratic two-party vote
+    share, the author finds a small, statistically insignificant positive effect that is precise enough to rule out effects
+    above roughly 0.4 percentage points. Event-study, unmatched-sample and commuting-zone checks give the same null. The
+    paper is a single-election, short-run test of announcements, not of operating plants, and says nothing about economic
+    outcomes of the investments themselves.
+  research_designs: [difference_in_differences, event_study, observational_regression]
+  primary_design: difference_in_differences
+  pillars: [institutions, tools]
+  themes: [political_economy, place_based]
+  countries: [USA]
+  technologies: [clean_energy_general, batteries, solar, electric_vehicles]
+  study_period: "2008-2024 elections; treatment Aug 2022 - Nov 2024"
+  funding_conflicts: "Not reported. Single-author PhD candidate paper (Aarhus University); treatment data from Climate Power, a pro-IRA advocacy organisation."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://doi.org/10.31219/osf.io/7qhns"
+    - "https://osf.io/7qhns/download"
+    - "https://api.crossref.org/works/10.31219/osf.io/7qhns"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Located via Crossref (DOI 10.31219/osf.io/7qhns) and OpenAlex; no published journal version found as of extraction. Read the OSF preprint PDF (manuscript dated December 2024, posted 16 Jan 2025): abstract, data and design section (pp. 5-9), Table 1 (p. 11), robustness (p. 12) and conclusion (pp. 12-13). Appendix tables not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Matched DiD with parallel pre-trends shown, but announced-investment location is chosen by firms on unobservables."}
+    identification_strategy: {rating: moderate, note: "Propensity-score matching plus county and year (or state-year) fixed effects; selection on observables for site choice."}
+    measurement_quality: {rating: moderate, note: "Binary treatment from an advocacy tracker; ignores investment size and status; mostly announcements, not operating plants."}
+    counterfactual_credibility: {rating: moderate, note: "Matched controls on 14 pre-treatment covariates with good balance; event-study pre-trends reported as parallel."}
+    sample_coverage: {rating: high, note: "All mainland counties except Connecticut; 702 matched counties in the main sample."}
+    statistical_uncertainty: {rating: high, note: "County-clustered SEs and 95% CIs reported; null is precisely estimated."}
+    robustness: {rating: high, note: "Event study, unmatched sample, state-year fixed effects, vote-change outcome and commuting-zone aggregation all give the same null."}
+    external_validity: {rating: low, note: "One presidential election, low climate salience, short lag after announcements; congressional and later elections may differ."}
+    transparency_reproducibility: {rating: moderate, note: "Public data sources documented in an appendix data dictionary; code availability not stated."}
+    conflicts_of_interest: {rating: high, note: "No funding conflicts identified; treatment data from an advocacy group would, if anything, favour finding an effect."}
+    neis_relevance: {rating: moderate, note: "Speaks to the political-durability channel of place-based industrial policy, not to industrial outcomes."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Firms choose sites; matching only on observables."}
+    policy_endogeneity: {level: some_concerns, note: "Investment may have been steered to swing areas, which the matching partly addresses."}
+    reverse_causality: {level: low, note: "Vote share in 2024 cannot cause 2022-2024 announcements, though expected politics could influence siting."}
+    omitted_variables: {level: some_concerns, note: "County-specific shocks between 2020 and 2024 correlated with siting are not controlled."}
+    pre_trend_violation: {level: low, note: "Event-study pre-trends reported as highly parallel in the matched sample; commuting-zone trends less so (footnote 11)."}
+    anticipation_effects: {level: not_applicable, note: "Outcome measured only at elections."}
+    treatment_heterogeneity: {level: some_concerns, note: "Binary treatment pools a single small project with multi-billion-dollar plants; heterogeneity by size not reported in the main text."}
+    spillovers_to_controls: {level: some_concerns, note: "Nearby control counties may share labour markets; the commuting-zone check addresses this partly."}
+    survivorship_bias: {level: low, note: "Announcements, including cancelled ones, are treated as of the tracker date."}
+    publication_bias: {level: low, note: "A null result reported as the headline."}
+    model_dependence: {level: low, note: "Estimate is stable across six specifications."}
+  us_applicability: {rating: high, note: "Directly about the IRA and US elections; bears on whether place-based subsidies build durable political coalitions."}
+
+policy_cases:
+  - policy_case_id: muller2025big-pc1
+    program: "IRA-linked private low-carbon manufacturing and energy investments announced Aug 2022 - Nov 2024"
+    legislation: ["IRA 45X", "IRA 48C", "IRA 30D"]
+    instrument_ids: [production_tax_credit, investment_tax_credit, consumer_subsidy]
+    objective: "Decarbonisation and domestic clean-energy manufacturing, with an explicit political aim of building local support for climate policy and the incumbent party"
+    rationales: [environmental_externalities, distributional_regional]
+    rationale_evidence: "Assumed; the study tests only the political-feedback expectation, not the economic rationale."
+    barriers: [high_upfront_capital, operating_cost_disadvantage]
+    country: USA
+    geographic_scale: local
+    technologies: [clean_energy_general, batteries, solar, electric_vehicles]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Most projects were announcements not yet operating at the time of the election."
+    implementation_period: "2022-2024"
+    policy_intensity: "601 tracked projects in 353 counties (Climate Power, October 2024)"
+    eligibility: "Firms qualifying for IRA tax credits"
+    conditionality: ""
+    design_features: [geographic_restriction, predictability]
+    complementary_policies: "Energy-community and other IRA bonus credits; IIJA and CHIPS spending in the same period are not separated."
+    institutional_arrangements: "Uncapped tax credits administered by Treasury/IRS; siting decided by private firms."
+
+findings:
+  - finding_id: muller2025big-f1
+    policy_case_id: muller2025big-pc1
+    research_question: "Did hosting IRA-linked low-carbon investment raise local support for the incumbent pro-climate party?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Counties with announced IRA-linked investments saw no statistically detectable change in the 2024 Democratic two-party vote share relative to matched counties; the point estimate is about 0.15 percentage points, equivalent to a few hundred votes per county."
+    mechanism: "Proposed explanations: benefits still prospective at election time, low climate salience, and voters not linking local projects to federal policy."
+    conditions: "Short run (2020 vs 2024 presidential election); binary treatment of announced projects; mainland US counties excluding Connecticut."
+    limitations: "Firm site choice may track unobserved county trends; treatment ignores project size and status; one election only."
+    design_features_tested: [{feature: geographic_restriction, result: "Spatially concentrated benefits did not translate into a local electoral reward for the incumbent party in 2024."}]
+    source_location: "Table 1, cols. 1-4, p. 11; text pp. 10-11"
+    strategic_choices: [accelerate, catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: muller2025big-f2
+    policy_case_id: muller2025big-pc1
+    research_question: "Is the null electoral effect robust to design and geographic scale?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Event-study models, the full unmatched county sample and an aggregation to commuting zones all reproduce a small, statistically insignificant effect; the author argues the unmatched and commuting-zone pre-trends would bias toward a false positive, strengthening the null."
+    mechanism: ""
+    conditions: "Same 2024 election and treatment definition."
+    limitations: "Commuting-zone balance and pre-trends are weaker (footnote 11); appendix tables were not read for this extraction."
+    design_features_tested: []
+    source_location: "Robustness Checks section, p. 12; footnote 11, p. 12"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: muller2025big-f3
+    policy_case_id: muller2025big-pc1
+    research_question: "How does any electoral gain from new green investment compare with the electoral cost of local industrial losses?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: synthesis
+    principal_result: "Comparing with prior county-level studies, the author notes that electoral shifts from coal job losses, the shale shock and combustion-engine exposure, and from corporate HQ inflows, were five to 33 times larger than the IRA estimate, suggesting gains from new green investment buy far less political support than losses cost."
+    mechanism: "Asymmetry between salient local losses and prospective, announced gains; without electoral reward the policy is exposed to repeal."
+    conditions: "Cross-study comparison of point estimates from different elections and designs."
+    limitations: "Comparison across studies, outcomes and election types; not a formal test."
+    design_features_tested: [{feature: predictability, result: "The author argues that absent electoral feedback, design features that protect against retrenchment matter more for durability."}]
+    source_location: "Text p. 11 (comparison paragraph) and Discussion and Conclusion, p. 13"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: muller2025big-e1
+    finding_id: muller2025big-f1
+    outcome_measure: "Democratic two-party presidential vote share (percentage points)"
+    treatment_measure: "County hosts one or more IRA-linked low-carbon investment announced Aug 2022 - Nov 2024 (binary) x 2024"
+    estimate: 0.153
+    unit: "percentage points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.129
+    ci_lower: -0.100
+    ci_upper: 0.405
+    ci_level: 0.95
+    significance: not_significant
+    sample_size: "1,404 county-elections (702 matched counties x 2)"
+    estimation_method: "Propensity-score matched two-period DiD, OLS with county and year FE, county-clustered SE"
+    specification: "Table 1 model 2 (with controls)"
+    time_horizon: "2020 vs 2024 election"
+    baseline: "Matched untreated counties"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Short-run announcement effects on a presidential election; congressional or later elections may differ."
+    source_location: "Table 1, col. 2, p. 11; CI in text p. 11"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 1 col. 2, p. 11 (0.153, s.e. 0.129); CI [-0.100; 0.405] in text p. 11"
+  - estimate_id: muller2025big-e2
+    finding_id: muller2025big-f1
+    outcome_measure: "Democratic two-party presidential vote share (percentage points)"
+    treatment_measure: "County hosts one or more IRA-linked low-carbon investment (binary) x 2024"
+    estimate: 0.150
+    unit: "percentage points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.145
+    ci_lower: -0.134
+    ci_upper: 0.435
+    ci_level: 0.95
+    significance: not_significant
+    sample_size: "1,404 county-elections"
+    estimation_method: "Propensity-score matched two-period DiD, county and year FE, county-clustered SE"
+    specification: "Table 1 model 1 (no controls)"
+    time_horizon: "2020 vs 2024 election"
+    baseline: "Matched untreated counties"
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Table 1, col. 1, p. 11; CI in text pp. 10-11"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 1 col. 1, p. 11 (0.150, s.e. 0.145); CI [-0.134; 0.435] in text p. 11"
+  - estimate_id: muller2025big-e3
+    finding_id: muller2025big-f1
+    outcome_measure: "Democratic two-party presidential vote share (percentage points)"
+    treatment_measure: "County hosts one or more IRA-linked low-carbon investment (binary) x 2024"
+    estimate: 0.131
+    unit: "percentage points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.106
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "1,404 county-elections"
+    estimation_method: "Propensity-score matched two-period DiD, county and state-year FE, county-clustered SE"
+    specification: "Table 1 model 4 (state-year FE with controls)"
+    time_horizon: "2020 vs 2024 election"
+    baseline: "Matched untreated counties"
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Table 1, col. 4, p. 11"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 1 col. 4, p. 11 (0.131, s.e. 0.106)"

@@ -1,0 +1,258 @@
+study:
+  study_id: gao2015doe
+  title: "DOE Loan Programs: Current Estimated Net Costs Include $2.2 Billion in Credit Subsidy, Plus Administrative Expenses"
+  authors: ["U.S. Government Accountability Office"]
+  year: 2015
+  journal_or_publisher: "U.S. Government Accountability Office (GAO-15-438)"
+  doi: ""
+  working_paper_id: "GAO-15-438"
+  url: "https://www.gao.gov/products/gao-15-438"
+  publication_status: government_evaluation
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "GAO-16-150T testimony (2016) summarising the same cost findings", url: "https://www.gao.gov/products/gao-16-150t", relation: related_report}
+  summary: >-
+    GAO's portfolio-wide review of the DOE Loan Programs Office as of November 2014, covering the Title XVII loan
+    guarantee program (sections 1703 and 1705) and the ATVM direct-loan program: 34 loans and guarantees totalling
+    about USD 28 billion for 30 projects. Most projects had completed construction and were operating. Five had
+    defaulted (two solar manufacturers, two vehicle makers, one storage project), and the expected lifetime cost to
+    taxpayers in credit subsidy was about USD 2.2 billion, of which roughly USD 0.8 billion came from the defaults,
+    with LGP costs rising and ATVM costs falling from issuance estimates. Every default was in a project without a
+    long-term offtake or power purchase agreement. Fees covered only part of LGP administrative costs. GAO took
+    DOE's re-estimates as given and did not assess additionality or whether projects met programme goals.
+  research_designs: [government_audit_evaluation, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [tools, institutions]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [solar, wind, nuclear, electric_vehicles, automotive, geothermal, batteries, clean_energy_general]
+  study_period: "2009-2014"
+  funding_conflicts: "Statutory GAO review; no external funding. DOE reviewed a draft and generally agreed."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.gao.gov/assets/gao-15-438.pdf", "https://www.gao.gov/products/gao-15-438"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via web search (GAO site), chosen as GAO's most comprehensive portfolio-outcome review of LPO. Read Highlights, scope (p. 3), project status and default discussion (pp. 14-17), Tables 2-5 (pp. 16-21). GAO-25-106631 (2025) covers application review and loan authority, not portfolio outcomes."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Descriptive audit; no causal claim."}
+    identification_strategy: {rating: not_applicable, note: "No causal design."}
+    measurement_quality: {rating: moderate, note: "Uses DOE/OMB credit subsidy re-estimates, which GAO did not evaluate for reasonableness."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual for private financing absent DOE support."}
+    sample_coverage: {rating: high, note: "Entire LPO portfolio as of November 2014."}
+    statistical_uncertainty: {rating: not_applicable, note: "Point estimates of expected costs; uncertainty from defaults not quantified."}
+    robustness: {rating: low, note: "Cost estimates are a snapshot and moved sharply over time (e.g. ATVM)."}
+    external_validity: {rating: moderate, note: "Specific to 2009-2011 ARRA-era portfolio; post-2022 LPO scale and mix differ."}
+    transparency_reproducibility: {rating: high, note: "Methods and data sources documented; tables by programme and technology."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent auditor."}
+    neis_relevance: {rating: high, note: "Core US evidence on fiscal exposure and default patterns of public energy finance."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No treatment comparison."}
+    policy_endogeneity: {level: not_applicable, note: "No estimation."}
+    reverse_causality: {level: not_applicable, note: "No estimation."}
+    omitted_variables: {level: not_applicable, note: "No estimation."}
+    pre_trend_violation: {level: not_applicable, note: "No estimation."}
+    anticipation_effects: {level: not_applicable, note: "No estimation."}
+    treatment_heterogeneity: {level: some_concerns, note: "Portfolio totals mask that one large ATVM loan rating change drove cost declines."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "Includes defaulted loans."}
+    publication_bias: {level: low, note: "Mandated review."}
+    model_dependence: {level: some_concerns, note: "Credit subsidy costs depend on OMB calculator assumptions and DOE credit ratings."}
+  us_applicability: {rating: high, note: "Directly the US federal loan instrument now scaled up under the IRA."}
+
+policy_cases:
+  - policy_case_id: gao2015doe-pc1
+    program: "DOE Loan Guarantee Program (Title XVII, sections 1703 and 1705)"
+    instrument_ids: [loan_guarantee]
+    objective: "Support commercial deployment of innovative and renewable energy technologies that lack access to private financing."
+    rationales: [financial_market_failure, technological_option_value]
+    rationale_evidence: "Statutory rationale described by GAO (gap between innovation and commercial financing) but not tested."
+    barriers: [limited_access_to_finance, technical_uncertainty, high_upfront_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [solar, wind, nuclear, geothermal, batteries, electric_grid]
+    supply_chain_nodes: [Components, Deployment]
+    technical_maturity: first_commercial
+    commercial_maturity: first_commercial
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2009-2014 (as of November 2014)"
+    policy_intensity: "27 section 1705 guarantees (USD 13.6bn obligated) and 2 section 1703 nuclear guarantees (USD 6.2bn obligated)"
+    eligibility: "Innovative (1703) or renewable/ARRA-eligible (1705) energy projects."
+    conditionality: "Disbursement contingent on project conditions; borrower fees for administration; credit subsidy paid by appropriations (1705) or borrowers (1703)."
+    design_features: [risk_sharing, eligibility, milestone_disbursement]
+    complementary_policies: "Power purchase or offtake agreements for most generation projects; ARRA appropriations for 1705 credit subsidy."
+    institutional_arrangements: "DOE Loan Programs Office; OMB approves credit subsidy estimates under FCRA."
+  - policy_case_id: gao2015doe-pc2
+    program: "Advanced Technology Vehicles Manufacturing (ATVM) loan program"
+    instrument_ids: [concessional_loan]
+    objective: "Finance manufacturing facilities producing more fuel-efficient vehicles and components."
+    rationales: [financial_market_failure]
+    rationale_evidence: "Statutory; not tested."
+    barriers: [limited_access_to_finance, high_upfront_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [electric_vehicles, automotive]
+    supply_chain_nodes: [Assembly]
+    technical_maturity: early_replication
+    commercial_maturity: first_commercial
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2009-2014 (as of November 2014)"
+    policy_intensity: "5 direct loans, USD 8.1bn obligated"
+    eligibility: "Automakers and component suppliers for advanced technology vehicles."
+    conditionality: ""
+    design_features: [risk_sharing, eligibility]
+    complementary_policies: ""
+    institutional_arrangements: "DOE Loan Programs Office."
+
+findings:
+  - finding_id: gao2015doe-f1
+    policy_case_id: gao2015doe-pc1
+    research_question: "Did federally backed projects reach construction and operation?"
+    pillar: tools
+    outcome_id: operating_facilities
+    effect_sign: not_applicable
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "By November 2014, 19 of 30 portfolio projects had completed construction and 21 were producing power or otherwise meeting project objectives; 4 more were over 95 percent constructed."
+    mechanism: ""
+    conditions: "ARRA-era portfolio dominated by utility-scale solar generation with offtake contracts."
+    limitations: "Operating status is not evidence of additionality; GAO did not assess whether projects would have been financed privately."
+    design_features_tested: []
+    source_location: "Table 2, p. 16; text p. 16"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 2 and text p. 16 (19 of 30 complete, 4 more over 95 percent, 21 of 30 operating)."
+  - finding_id: gao2015doe-f2
+    policy_case_id: gao2015doe-pc1
+    research_question: "What fiscal losses has federal energy loan support generated?"
+    pillar: tools
+    outcome_id: public_financial_exposure
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Five of 34 loans and guarantees defaulted; estimated lifetime credit subsidy cost of the portfolio was about USD 2.2 billion, of which about USD 0.8 billion was attributable to defaults, equal to about 3 to 4 percent of obligated or disbursed amounts; LGP estimated costs rose from issuance mainly because of defaults."
+    mechanism: "Defaults concentrated in manufacturing and storage projects exposed to market and price risk."
+    conditions: "Snapshot of re-estimates as of November 2014."
+    limitations: "Relies on DOE/OMB re-estimates not evaluated by GAO; final recoveries unknown."
+    design_features_tested: []
+    source_location: "Tables 3-5, pp. 19-21; Highlights"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Highlights and Tables 3-5 (pp. 19-21): $2.21bn, $807m from 5 defaults, 2.9 and 3.7 percent; LGP rise $1.33bn to $1.81bn mainly from defaults."
+  - finding_id: gao2015doe-f3
+    policy_case_id: gao2015doe-pc1
+    research_question: "Which project characteristics predicted default in public energy finance?"
+    pillar: tools
+    outcome_id: public_financial_exposure
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "None of the defaulted projects had long-term power purchase or offtake agreements, while none of the 21 generation, transmission or other projects with such agreements had defaulted; defaulted projects mostly carried low initial credit ratings (CCC+ to B+)."
+    mechanism: "Contracted revenue removes demand and price risk; manufacturing projects carried merchant market risk during construction and ramp-up."
+    conditions: "Defaults clustered in the construction and early-operation phase."
+    limitations: "Descriptive association across a small number of defaults; offtake presence correlates with technology type (generation vs manufacturing)."
+    design_features_tested: [{feature: risk_sharing, result: "Loan support paired with contracted demand saw no defaults; all five defaults (four manufacturing, one energy storage) lacked long-term offtake."}]
+    source_location: "Text p. 17"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: offtake and rating facts confirmed at p. 17. Corrected the design note: the five defaults were 2 solar manufacturing, 2 ATVM manufacturing and 1 energy storage project (Highlights), so manufacturing did not account for all defaults."
+  - finding_id: gao2015doe-f4
+    policy_case_id: gao2015doe-pc2
+    research_question: "How did fiscal cost estimates for the manufacturing loan program evolve?"
+    pillar: tools
+    outcome_id: net_fiscal_cost
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "Despite two ATVM defaults, the program's estimated credit subsidy cost fell from about USD 3.2 billion at issuance to about USD 0.4 billion, mostly because one borrower's credit rating improved substantially."
+    mechanism: "Portfolio cost dominated by a few large borrowers; one success offset defaults."
+    conditions: "Concentrated portfolio of five loans."
+    limitations: "Driven by a single borrower; illustrates high variance rather than systematic performance."
+    design_features_tested: []
+    source_location: "Highlights; Table 4, p. 20"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gao2015doe-f5
+    policy_case_id: gao2015doe-pc1
+    research_question: "Do administrative arrangements and fees cover the cost of running public loan programs?"
+    pillar: institutions
+    outcome_id: government_expenditure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Administrative costs since 2008 totalled about USD 312 million, over 70 percent for contractors and support services; LGP borrower fees covered about 78 percent of LGP administrative costs despite the statutory requirement to cover them."
+    mechanism: "Reliance on contracted expertise for underwriting and monitoring."
+    conditions: "FY2008-2014."
+    limitations: "GAO judged it too early to tell whether revised fee structures would close the gap."
+    design_features_tested: []
+    source_location: "Highlights; pp. 26-29"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: gao2015doe-e1
+    finding_id: gao2015doe-f2
+    outcome_measure: "Total estimated credit subsidy cost of DOE loan portfolio"
+    treatment_measure: "34 loans and loan guarantees (LGP and ATVM)"
+    estimate: 2211
+    unit: "USD million, estimated lifetime credit subsidy cost based on disbursements, as of November 2014"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "34 loans/guarantees; USD 27,854m obligated; USD 21,706m disbursed"
+    estimation_method: "DOE/OMB FCRA credit subsidy re-estimates"
+    specification: "LGP 1705 USD 1,875m; LGP 1703 USD -68m; ATVM USD 404m"
+    time_horizon: "Lifetime of loans"
+    baseline: "Zero cost"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "ARRA-era portfolio; current LPO mix differs."
+    source_location: "Table 3, p. 19"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 3 (p. 19): total $2,211m; 1705 $1,875m, 1703 $(68)m, ATVM $404m; $27,854m obligated, $21,706m disbursed."
+  - estimate_id: gao2015doe-e2
+    finding_id: gao2015doe-f2
+    outcome_measure: "Estimated credit subsidy cost of defaults as share of total disbursed amount"
+    treatment_measure: "5 defaulted loans/guarantees across all programs"
+    estimate: 3.7
+    unit: "percent of total disbursed loan/guarantee amount (USD 807m of USD 21,706m)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "34 loans/guarantees"
+    estimation_method: "GAO analysis of DOE data"
+    specification: "All programs; 2.9 percent of obligations; 17.7 percent of initial credit subsidy set-asides"
+    time_horizon: "As of November 2014"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Table 5, p. 21"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 5 (p. 21) and text p. 20: $807m = 3.7 percent of disbursed, 2.9 percent of obligated, 17.7 percent of initial set-asides."

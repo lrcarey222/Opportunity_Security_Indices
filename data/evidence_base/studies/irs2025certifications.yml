@@ -1,0 +1,173 @@
+# NEIS Industrial Policy Evidence Base record (wave 3, batch AE). AI draft extraction; not source-checked.
+study:
+  study_id: irs2025certifications
+  title: "Certifications Issued for Round 1 of the Qualifying Advanced Energy Project Credit Allocation Program Under Section 48C(e)"
+  authors: ["Internal Revenue Service"]
+  year: 2025
+  journal_or_publisher: "Internal Revenue Service, Announcement 2025-22 (Internal Revenue Bulletin)"
+  doi: ""
+  working_paper_id: "Announcement 2025-22"
+  url: "https://www.irs.gov/pub/irs-drop/a-25-22.pdf"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "IRS Announcement 2025-23 (Round 2 certifications, I.R.B. 2025-50)", url: "", relation: companion_document}
+  summary: "Statutory disclosure of the projects that had reached certification under Round 1 of the IRA's Section 48C(e) advanced energy project credit. Round 1 allocated $4bn of credits in March 2024, about $1.6bn of it to projects in energy communities. Between 29 March 2024 and 30 September 2025, certifications were issued to 13 applicants, including Hemlock Semiconductor (polysilicon), MP Magnetics (rare-earth magnets), JSW Steel, two transformer makers, an electrolyser maker and a battery recycler, plus a distillery. Certification means the applicant has shown it met the requirements, such as permits, within two years of allocation; the project then has two years to be placed in service, so certification is not completion. The notice also records that OBBBA stopped revoked Round 1 allocations from being reallocated. It is an administrative milestone list, not an evaluation."
+  research_designs: [descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [tools, institutions]
+  themes: [political_economy]
+  countries: [USA]
+  technologies: [clean_energy_general, semiconductors, rare_earths, steel, electric_grid, green_hydrogen, batteries]
+  study_period: "29 March 2024 - 30 September 2025"
+  funding_conflicts: "Government agency disclosure; no conflicts relevant."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.irs.gov/pub/irs-drop/a-25-22.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located from the wave-3 request list (NR-141); read the full IRS PDF (3 pp.). The request note called certification 'completion'; under s48C(e) certification precedes placing in service, so this record treats it as an intermediate milestone. Sum of the 13 listed amounts (about $266.5m) computed by the extractor, not stated in the source. The two-year certification window for Round 1 had not closed at the cutoff."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Administrative list, no causal claim."}
+    identification_strategy: {rating: not_applicable, note: "No identification."}
+    measurement_quality: {rating: high, note: "Official statutory disclosure of certified amounts."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: moderate, note: "Complete for certifications to 30 September 2025, but window still open; does not list uncertified or withdrawn allocations."}
+    statistical_uncertainty: {rating: not_applicable, note: "Counts and amounts."}
+    robustness: {rating: not_applicable, note: "Single administrative release."}
+    external_validity: {rating: low, note: "Round 1 of one programme; timing artefact of the window."}
+    transparency_reproducibility: {rating: high, note: "Public, named applicants and amounts."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: moderate, note: "Shows the gap between headline allocations and verified progress for a competitively allocated credit."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Census of certifications."}
+    policy_endogeneity: {level: not_applicable, note: "Descriptive."}
+    reverse_causality: {level: not_applicable, note: "Descriptive."}
+    omitted_variables: {level: not_applicable, note: "Descriptive."}
+    pre_trend_violation: {level: not_applicable, note: "Descriptive."}
+    anticipation_effects: {level: not_applicable, note: "Descriptive."}
+    treatment_heterogeneity: {level: not_applicable, note: "Descriptive."}
+    spillovers_to_controls: {level: not_applicable, note: "Descriptive."}
+    survivorship_bias: {level: some_concerns, note: "Only certified projects listed; failed or withdrawn allocations are invisible."}
+    publication_bias: {level: low, note: "Statutorily required disclosure."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "US programme itself."}
+
+policy_cases:
+  - policy_case_id: irs2025certifications-pc1
+    program: "Section 48C(e) Qualifying Advanced Energy Project Credit allocation programme, Round 1"
+    legislation: ["IRA 48C"]
+    instrument_ids: [investment_tax_credit, place_based_incentive]
+    objective: "Support investment in clean-energy manufacturing, recycling, industrial decarbonisation and critical-material projects, with $4bn of the $10bn reserved for energy communities."
+    rationales: [environmental_externalities, supply_chain_resilience, distributional_regional]
+    rationale_evidence: "Not addressed; administrative notice."
+    barriers: [high_upfront_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general, semiconductors, rare_earths, steel, electric_grid, green_hydrogen, batteries]
+    supply_chain_nodes: [Refining, Components, Assembly, Recovery]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Round 1 opened 31 May 2023; allocations notified 29 March 2024"
+    policy_intensity: "Round 1: $4bn of credits (about $1.6bn in energy communities); Round 2 about $6bn. Credit 6% of qualified investment, 30% with prevailing wage and apprenticeship."
+    eligibility: "Competitive DOE/Treasury application review of qualifying advanced energy projects."
+    conditionality: "Two years from acceptance to prove certification requirements; two years from certification to place in service; revoked credits not reallocable after OBBBA."
+    design_features: [competitive_allocation, milestone_disbursement, geographic_restriction, clawbacks]
+    complementary_policies: "Other IRA credits (45X cannot be combined for the same property)."
+    institutional_arrangements: "Treasury/IRS with DOE technical review; annual public disclosure of certifications."
+
+findings:
+  - finding_id: irs2025certifications-f1
+    policy_case_id: irs2025certifications-pc1
+    research_question: "How fast do competitively allocated investment credits convert into verified projects?"
+    pillar: tools
+    outcome_id: tax_expenditure
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "About 18 months after Round 1 allocations, only 13 of the allocated projects had been certified, together worth a small fraction (roughly $0.27bn, extractor's sum) of the $4bn allocated; certified projects include polysilicon, rare-earth magnet, steel, transformer, electrolyser and battery-recycling plants."
+    mechanism: "Certification requires evidence (e.g. permits, site control) that many projects had not yet assembled; the statutory window ran to about March 2026."
+    conditions: "Window still open at cutoff; certification precedes placing in service."
+    limitations: "Not a completion count; does not reveal how many allocations will lapse; no comparison with other programmes."
+    design_features_tested: [{feature: milestone_disbursement, result: "Milestone-gated certification separates headline allocations from verified progress; conversion was slow in the first 18 months."}]
+    source_location: "Section 1, pp. 1-2; Section 2 certification table, p. 3"
+    strategic_choices: [secure, catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: irs2025certifications-f2
+    policy_case_id: irs2025certifications-pc1
+    research_question: "Did later legislation change the durability of allocated credits?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "OBBBA (July 2025) amended s48C(e)(3)(C) so that previously allocated Round 1 credits that are later revoked are no longer available for future allocation rounds."
+    mechanism: "Credits forfeited by slow or failed projects leave the programme instead of being recycled to other applicants."
+    conditions: "Applies to revoked allocations."
+    limitations: "Legal description only; amounts at stake not reported."
+    design_features_tested: [{feature: clawbacks, result: "Revocation now shrinks the programme rather than reallocating support."}]
+    source_location: "Section 1, p. 2"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: irs2025certifications-e1
+    finding_id: irs2025certifications-f1
+    outcome_measure: "Number of Round 1 applicants with s48C certification issued"
+    treatment_measure: "Round 1 allocation (notified 29 March 2024)"
+    estimate: 13
+    unit: "applicants certified by 30 September 2025"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Round 1 allocations"
+    estimation_method: "Administrative count"
+    specification: "Certification table"
+    time_horizon: "About 18 months after allocation"
+    baseline: "$4bn allocated in Round 1"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Window-dependent snapshot."
+    source_location: "Section 2 certification table, p. 3"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 2 table, p. 3 (13 Round 1 applicants listed with certified amounts)"
+  - estimate_id: irs2025certifications-e2
+    finding_id: irs2025certifications-f1
+    outcome_measure: "Round 1 s48C credits allocated"
+    treatment_measure: "Round 1 allocation"
+    estimate: 4
+    unit: "USD billion of credits (about 1.6 in energy communities)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Administrative total"
+    specification: ""
+    time_horizon: "Round 1"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Section 1, p. 2"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 1, p. 2 (IRS allocated USD 4 billion in Round 1, approximately USD 1.6 billion to energy-community projects)"

@@ -1,0 +1,223 @@
+study:
+  study_id: lewis2007fostering
+  title: "Fostering a renewable energy technology industry: An international comparison of wind industry policy support mechanisms"
+  authors: ["Lewis, Joanna I.", "Wiser, Ryan H."]
+  year: 2007
+  journal_or_publisher: "Energy Policy"
+  doi: "10.1016/j.enpol.2006.06.005"
+  working_paper_id: "LBNL-59116"
+  url: "https://www.osti.gov/servlets/purl/900781"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "LBNL-59116 report (November 2005), version submitted to Energy Policy; read for this record", url: "https://www.osti.gov/servlets/purl/900781", relation: earlier_working_paper}
+  summary: >-
+    A twelve-country comparative review (Denmark, Germany, Spain, US, Netherlands, UK, Australia, Canada, Japan,
+    India, Brazil, China) of how deployment policies and direct localisation measures relate to the emergence of
+    domestic wind turbine manufacturers, written as practical guidance for countries seeking a local industry. It
+    shows that the leading manufacturers of 2004 came from countries with large, steady home markets, and argues that
+    stable feed-in tariffs were the most effective way to create such markets. It documents direct measures (local
+    content rules, tax and customs preferences, export credit, certification, RD&D) and warns that local content
+    rules raise turbine costs and fail in small or unstable markets (Brazil: one supplier able to comply). The
+    evidence is descriptive and drawn from successful cases; there is no counterfactual, no cost accounting and no
+    systematic treatment of countries where localisation failed.
+  research_designs: [historical_comparative, descriptive_statistics]
+  primary_design: historical_comparative
+  pillars: [tools, sectors]
+  themes: [sequencing, complementarity]
+  countries: [DNK, DEU, ESP, USA, NLD, GBR, AUS, CAN, JPN, IND, BRA, CHN]
+  technologies: [wind]
+  study_period: "1995-2005"
+  funding_conflicts: "Initial versions funded by the Energy Foundation's China Sustainable Energy Program via the Center for Resource Solutions; revisions funded by US DOE EERE Wind & Hydropower Technologies Program (pp. ii-iii). Sponsors promote wind deployment, a potential orientation toward favourable conclusions."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://www.osti.gov/servlets/purl/900781"
+    - "https://api.crossref.org/works/10.1016/j.enpol.2006.06.005"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Bibliographic details from Crossref (Energy Policy 35(3):1844-1857, March 2007). Read the open LBNL-59116 report (November 2005, 'Submitted to Energy Policy') on OSTI, not the published version: abstract, Sections 3.1-3.3 pp. 7-11, Section 4.1 and Table 4 pp. 12-14, feed-in tariff and RPS text p. 17, conclusions pp. 19-20. Page numbers refer to the LBNL report; text may differ slightly from the journal version."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: very_low, note: "Descriptive cross-country association between home-market size/stability and manufacturer success; no attempt to separate policy from resource endowment, industrial base or timing."}
+    identification_strategy: {rating: not_applicable, note: "No identification strategy; comparative narrative."}
+    measurement_quality: {rating: moderate, note: "Installation and manufacturer sales data from BTM and industry sources; policy classification qualitative."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual; success cases dominate."}
+    sample_coverage: {rating: moderate, note: "Twelve major and emerging wind markets; failure cases (e.g. firms that exited) not systematically covered."}
+    statistical_uncertainty: {rating: not_applicable, note: "No statistical estimation."}
+    robustness: {rating: not_applicable, note: "No alternative specifications."}
+    external_validity: {rating: moderate, note: "Wind industry of the 1990s-2000s before Chinese scale-up; mechanisms plausibly relevant to other deployment-led industries."}
+    transparency_reproducibility: {rating: moderate, note: "Sources cited; detailed country cases in a companion report."}
+    conflicts_of_interest: {rating: moderate, note: "Funded by wind-promotion programmes (DOE EERE wind; Energy Foundation China programme)."}
+    neis_relevance: {rating: high, note: "Canonical reference on whether deployment support creates domestic manufacturing."}
+  bias_risks:
+    selection_bias: {level: high, note: "Countries and firms observed largely because they succeeded."}
+    policy_endogeneity: {level: high, note: "Large stable markets and supportive policies both follow from wind resources and political commitment."}
+    reverse_causality: {level: some_concerns, note: "Domestic manufacturers lobby for stable support, so industry can cause policy."}
+    omitted_variables: {level: high, note: "Prior R&D, engineering base, wind resource and first-mover timing are not controlled."}
+    pre_trend_violation: {level: not_applicable, note: "No before-after comparison."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: some_concerns, note: "Policy packages differ across countries and over time."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: high, note: "Focus on manufacturers leading in 2004; failed entrants are absent."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: moderate, note: "Directly discusses US PTC stop-start effects on localisation; but evidence is descriptive and predates China's dominance of wind supply chains."}
+
+policy_cases:
+  - policy_case_id: lewis2007fostering-pc1
+    program: "Deployment support for wind power (feed-in tariffs, renewable portfolio standards, tenders, production tax credits) across twelve countries"
+    legislation: []
+    instrument_ids: [feed_in_tariff, mandate, competitive_auction, production_tax_credit]
+    objective: "Create sizeable, stable domestic wind markets that indirectly attract or grow local turbine manufacturing."
+    rationales: [environmental_externalities, learning_externalities]
+    rationale_evidence: "Benefits of localisation (jobs, cost reduction, exports) are asserted from secondary sources (Section 2.2); the study does not establish a market failure."
+    barriers: [demand_uncertainty, regulatory_uncertainty, insufficient_scale]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [wind]
+    supply_chain_nodes: [Deployment, Assembly, Components]
+    technical_maturity: industrial_scaling
+    commercial_maturity: early_replication
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Danish, German and Spanish firms at the frontier; China, India, Brazil, Canada, Australia catching up."
+    implementation_period: "1990s-2005"
+    policy_intensity: ""
+    eligibility: "Wind projects in each jurisdiction."
+    conditionality: ""
+    design_features: [predictability, duration, generosity]
+    complementary_policies: "Direct localisation measures (pc2)."
+    institutional_arrangements: "National and sub-national (US states, Canadian provinces, Indian and Chinese provinces) schemes."
+  - policy_case_id: lewis2007fostering-pc2
+    program: "Direct localisation measures for wind manufacturing: local content requirements (Spain, Quebec, Brazil PROINFA, China concessions), tax and customs preferences, export credit, certification, RD&D"
+    legislation: []
+    instrument_ids: [local_content_requirement, investment_tax_credit, tariff, export_credit, shared_testing_certification, technology_demonstration_grant]
+    objective: "Attract foreign turbine makers to manufacture locally or build domestically owned manufacturers."
+    rationales: [learning_externalities, distributional_regional]
+    rationale_evidence: "Asserted; no test of externalities or cost-effectiveness."
+    barriers: [limited_production_experience, weak_supplier_ecosystem, insufficient_scale]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [wind]
+    supply_chain_nodes: [Assembly, Components]
+    technical_maturity: industrial_scaling
+    commercial_maturity: early_replication
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Applied mostly by countries behind the Danish and German leaders."
+    implementation_period: "1990s-2005"
+    policy_intensity: "Examples: Hydro-Quebec 1,000 MW tender (2003) with regional spending shares rising from 40 to 60 percent; Brazil PROINFA 60 percent local goods and services from 2005, rising to 90 percent; China concessions 50 rising to 70 percent (pp. 13-14)."
+    eligibility: "Turbine suppliers and wind projects in the jurisdictions concerned."
+    conditionality: "Local content shares as a condition of tender eligibility or approval."
+    design_features: [domestic_content, foreign_investment_treatment, eligibility]
+    complementary_policies: "Deployment support (pc1)."
+    institutional_arrangements: "Mix of national governments, provincial utilities (Hydro-Quebec) and state tender authorities."
+
+findings:
+  - finding_id: lewis2007fostering-f1
+    policy_case_id: lewis2007fostering-pc1
+    research_question: "Does deployment support create domestic manufacturing capability?"
+    pillar: sectors
+    outcome_id: competitiveness
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "The leading turbine manufacturers in 2004 were based in the five largest wind markets, which together supplied 94 percent of turbines installed worldwide; Germany, Spain and Denmark combined large markets with stable feed-in tariffs."
+    mechanism: "A sizeable, stable home market provides a testing ground for designs and a planning horizon for factory investment before firms export."
+    conditions: "Countries with strong wind resources and existing engineering bases; period before Chinese scale-up."
+    limitations: "Pure co-occurrence among successful cases; Danish first-mover R&D and industrial legacies not separated from deployment policy."
+    design_features_tested: [{feature: predictability, result: "Stable markets coincide with manufacturer success (descriptive)."}]
+    source_location: "Sections 3.1-3.3, pp. 7-11; Tables 2-3, pp. 7-8; Figure 2, p. 10"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.2, pp. 9-10 (top five markets; manufacturers from them sold 94 percent of 2004 installations; Germany, Spain, Denmark stable) and Table 3, p. 8"
+  - finding_id: lewis2007fostering-f2
+    policy_case_id: lewis2007fostering-pc1
+    research_question: "Does unstable deployment support deter manufacturing investment?"
+    pillar: tools
+    outcome_id: announced_investment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "US and Indian markets were volatile; the on-off federal production tax credit created uncertainty, and Vestas put US manufacturing plans on hold partly because of market instability."
+    mechanism: "Short, lapsing support windows shorten firms' planning horizon for local factories."
+    conditions: "US PTC expiries around 1999-2004."
+    limitations: "Single firm anecdote from trade press; local investment continued in both markets despite instability."
+    design_features_tested: [{feature: predictability, result: "Stop-start support associated with deferred localisation (anecdotal)."}, {feature: duration, result: "Short PTC extensions cited as a source of uncertainty."}]
+    source_location: "Section 3.2, p. 10"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.2, p. 10 (on-again off-again PTC; Vestas put US plans on hold partly due to instability; instability has not stopped local investment)"
+  - finding_id: lewis2007fostering-f3
+    policy_case_id: lewis2007fostering-pc2
+    research_question: "Do local content requirements build domestic manufacturing without excessive cost?"
+    pillar: tools
+    outcome_id: input_prices
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "Local content rules helped attract factories in Spain and Quebec where markets were large, but raised concerns about higher turbine costs in Canada and China, and in Brazil only one manufacturer appeared able to comply."
+    mechanism: "Local content shifts equipment sourcing to higher-cost local suppliers; firms invest only if the protected market is large and stable enough."
+    conditions: "Works, per the authors, only when applied gradually and in markets with sufficient potential."
+    limitations: "No cost measurement; based on trade-press reports and early implementation."
+    design_features_tested: [{feature: domestic_content, result: "Effective only with large markets; stringent rules in small markets limited supply and raised costs."}]
+    source_location: "Section 4.1, 'Local Content Requirements', pp. 13-14; Table 4, p. 13"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, pp. 13-14 (only one manufacturer able to comply in Brazil; cost concerns in Canada and China; gradual, staged LCRs in large markets)"
+  - finding_id: lewis2007fostering-f4
+    policy_case_id: lewis2007fostering-pc2
+    research_question: "Are direct localisation measures sufficient without a large domestic market?"
+    pillar: tools
+    outcome_id: production_capacity
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "The authors conclude that a sizeable local market is a pre-requisite for any direct localisation incentive to succeed; Spanish and Quebec localisation is attributed jointly to content rules and to a stable tariff or a very large tender."
+    mechanism: "Direct incentives and demand support are complements: content rules or tax breaks only pay off for investors when sustained demand exists."
+    conditions: "Recommends a staged approach that matches content requirements to local capabilities."
+    limitations: "Normative conclusion from case comparison, not a tested interaction."
+    design_features_tested: [{feature: domestic_content, result: "Paired with stable demand in successful cases."}]
+    source_location: "Section 5, pp. 19-20"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 5, p. 19 (sizable local market a pre-requisite; Spain and Quebec attributed to LCRs plus feed-in stability or a very large tender)"
+
+effect_estimates:
+  - estimate_id: lewis2007fostering-e1
+    finding_id: lewis2007fostering-f1
+    outcome_measure: "Share of turbines installed globally in 2004 sold by manufacturers from the top five markets (Germany, Spain, USA, Denmark, India)"
+    treatment_measure: "Country among top five installed-capacity markets"
+    estimate: 94
+    unit: "percent of 2004 global installations"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Industry sales data (BTM Consult)"
+    specification: ""
+    time_horizon: "2004"
+    baseline: ""
+    geography: WLD
+    technology: wind
+    transferability: "Descriptive concentration statistic."
+    source_location: "Section 3.2, pp. 9-10"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.2, pp. 9-10 (94 percent of all wind turbines installed globally in 2004)"

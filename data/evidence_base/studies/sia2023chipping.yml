@@ -1,0 +1,196 @@
+study:
+  study_id: sia2023chipping
+  title: "Chipping Away: Assessing and Addressing the Labor Market Gap Facing the U.S. Semiconductor Industry"
+  authors: ["Semiconductor Industry Association", "Oxford Economics"]
+  year: 2023
+  journal_or_publisher: "Semiconductor Industry Association and Oxford Economics"
+  doi: ""
+  working_paper_id: ""
+  url: "https://www.semiconductors.org/wp-content/uploads/2023/07/SIA_July2023_ChippingAway_website.pdf"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    An industry-commissioned projection of the US semiconductor workforce to 2030. Oxford Economics assumes mid-scenario
+    industry employment growth of 4.2 percent a year (345,000 to about 460,000 jobs), splits demand into technicians,
+    engineers and computer scientists using fixed occupational shares, and applies economy-wide supply gap rates (20
+    percent for technicians, 39 percent for engineers and computer scientists, from BLS projections and IPEDS graduates) to
+    semiconductor demand. The headline is about 67,000 technical jobs at risk of going unfilled by 2030. The gap is not
+    modelled for the industry itself; it scales with the chosen growth scenario (new jobs range from about 54,000 to 165,000
+    across scenarios); wages and employer adjustment are ignored; and SIA, which lobbies for CHIPS and immigration reform,
+    commissioned the work. It is a planning estimate of a constraint, not an observed shortage.
+  research_designs: [calibrated_model, descriptive_statistics]
+  primary_design: calibrated_model
+  pillars: [sectors, tools]
+  themes: [complementarity]
+  countries: [USA]
+  technologies: [semiconductors]
+  study_period: "2023-2030 projection; graduates 2019-2021 average; BLS 2021-2031 projections"
+  funding_conflicts: "Commissioned by the Semiconductor Industry Association, which advocated for the CHIPS Act and recommends workforce funding and high-skilled immigration reform in this report; prepared by Oxford Economics. Strong interest in a large gap estimate."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.semiconductors.org/wp-content/uploads/2023/07/SIA_July2023_ChippingAway_website.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Located via the batch link (no DOI). Read the executive summary (pp. 4-5), introduction (p. 9), Sections 2-3 (pp. 10-15) and the methodology appendix (pp. 28-29) via pdftotext. Printed page numbers equal PDF page numbers."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Gap is an accounting difference between projected demand and graduate supply; no wage or labour-market adjustment."}
+    identification_strategy: {rating: not_applicable, note: "Projection, not an effect estimate."}
+    measurement_quality: {rating: low, note: "Occupational shares set partly by expert opinion; economy-wide gap rates applied to one industry."}
+    counterfactual_credibility: {rating: low, note: "Growth scenario anchored on announcements; low-growth case dismissed as unlikely."}
+    sample_coverage: {rating: moderate, note: "Fabrication, equipment and design; excludes materials and much of back-end ATP."}
+    statistical_uncertainty: {rating: low, note: "Single headline number; scenario range reported only for job growth."}
+    robustness: {rating: low, note: "No sensitivity of the gap to gap-rate or occupational assumptions."}
+    external_validity: {rating: moderate, note: "US-specific; method transferable to other CHIPS-type sectors."}
+    transparency_reproducibility: {rating: moderate, note: "Appendix explains data sources and steps; model files not published."}
+    conflicts_of_interest: {rating: low, note: "Industry association commissioned the analysis and uses it for advocacy."}
+    neis_relevance: {rating: high, note: "Most-cited workforce-constraint figure for CHIPS fabs."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No sample-based effect estimate."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: some_concerns, note: "Ignores wage responses, automation and competition with other sectors for the same graduates."}
+    pre_trend_violation: {level: not_applicable, note: "No panel."}
+    anticipation_effects: {level: not_applicable, note: "No panel."}
+    treatment_heterogeneity: {level: some_concerns, note: "Gaps differ sharply by occupation and degree level."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Announced projects later delayed or cancelled still drive growth assumption."}
+    publication_bias: {level: high, note: "Advocacy publication with interest in a large gap."}
+    model_dependence: {level: high, note: "Gap is proportional to assumed growth and to economy-wide gap rates."}
+  us_applicability: {rating: high, note: "US projection under CHIPS; use as an upper-leaning planning figure, not an observed shortage."}
+
+policy_cases:
+  - policy_case_id: sia2023chipping-pc1
+    program: "CHIPS Act manufacturing build-out and its workforce requirements (ex-ante projection)"
+    legislation: ["CHIPS Act"]
+    instrument_ids: [workforce_development, capital_grant]
+    objective: "Staff the semiconductor manufacturing and design capacity expected from CHIPS incentives"
+    rationales: [supply_chain_resilience]
+    rationale_evidence: "Asserted; the report argues semiconductors are foundational to critical technologies."
+    barriers: [workforce_capability_gap]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2023-2030 (projection)"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: "Report recommends technician programmes, STEM retention and high-skilled immigration reform"
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: sia2023chipping-f1
+    policy_case_id: sia2023chipping-pc1
+    research_question: "Does workforce supply constrain capacity expansion under CHIPS?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Oxford Economics projects about 67,000 of the industry's projected technical job openings to 2030 at risk of going unfilled at current degree completion rates: about 26,400 technicians, 27,300 engineers and 13,400 computer scientists."
+    mechanism: "Graduate supply grows more slowly than projected demand from new fabs and design centres."
+    conditions: "Mid-growth scenario of 4.2 percent annual employment growth; current completion rates and foreign-student departures."
+    limitations: "Economy-wide gap rates applied to total new and replacement semiconductor demand, then reported as a share of new jobs; no wage adjustment; industry-commissioned."
+    design_features_tested: []
+    source_location: "Executive summary p. 4; Section 3.3, p. 15, Fig. 11 and footnote 9"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: sia2023chipping-f2
+    policy_case_id: sia2023chipping-pc1
+    research_question: "Is the semiconductor workforce gap sector-specific or economy-wide?"
+    pillar: sectors
+    outcome_id: employment
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "The constraint is mainly economy-wide: the report projects about 1.4 million of 3.85 million new US technical jobs at risk of going unfilled by 2030, with supply gaps of about 20 percent for technicians and 39 percent for engineers and computer scientists; the chip industry's gap is a small fraction."
+    mechanism: "Fabs compete with other technical sectors for the same graduates."
+    conditions: "BLS 2021-31 projections plus added semiconductor growth."
+    limitations: "Accounting gap; ignores wage-induced supply responses and cross-field mobility beyond the crosswalk."
+    design_features_tested: []
+    source_location: "Executive summary p. 5, Fig. 2; Section 2, p. 10; Appendix pp. 28-29"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: sia2023chipping-f3
+    policy_case_id: sia2023chipping-pc1
+    research_question: "How sensitive are workforce-gap claims to growth assumptions?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Projected new semiconductor jobs to 2030 range from about 53,900 (low, 2.1 percent a year) to 165,000 (high, 5.7 percent); the report uses the mid case of 114,800 and dismisses the low case as unlikely given announcements."
+    mechanism: "Gap scales with assumed capacity build-out, itself based on CHIPS-era announcements."
+    conditions: "Announcement-based growth path."
+    limitations: "Gap estimates not reported for the low and high cases."
+    design_features_tested: []
+    source_location: "Section 3.2, p. 13, Fig. 9; Appendix p. 29"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: sia2023chipping-e1
+    finding_id: sia2023chipping-f1
+    outcome_measure: "US semiconductor technical jobs at risk of going unfilled by 2030"
+    treatment_measure: "Mid-growth CHIPS-era industry expansion versus graduate supply at current completion rates"
+    estimate: 67000
+    unit: "jobs (approximately; components 26,400 technicians, 27,300 engineers, 13,400 computer scientists)"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Economy-wide gap rates (20 percent technicians, 39 percent engineers and CS) applied to 2023-2030 new and replacement semiconductor demand"
+    specification: "Mid-growth scenario, 4.2 percent CAGR"
+    time_horizon: "2023-2030"
+    baseline: "345,000 industry jobs in 2023"
+    geography: USA
+    technology: semiconductors
+    transferability: "Industry-commissioned planning estimate; not an observed vacancy count."
+    source_location: "p. 15, Fig. 11 and footnote 9"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at p. 15 text, gap figure and footnote 9 (67,000; 26,400/27,300/13,400; 20 and 39 percent gap rates)"
+  - estimate_id: sia2023chipping-e2
+    finding_id: sia2023chipping-f3
+    outcome_measure: "New US semiconductor industry jobs, 2023-2030"
+    treatment_measure: "Mid-growth scenario"
+    estimate: 114800
+    unit: "jobs (mid case; low 53,900, high about 165,000)"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Compound annual growth scenario applied to 2023 employment"
+    specification: "4.2 percent CAGR"
+    time_horizon: "2023-2030"
+    baseline: "345,000 jobs in 2023"
+    geography: USA
+    technology: semiconductors
+    transferability: "Scenario assumption, not an outcome."
+    source_location: "p. 13, Fig. 9; Appendix p. 29"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at p. 13 text and Fig. 9; Appendix p. 29 (114,800 mid, 53,900 low, 165,000 high)"

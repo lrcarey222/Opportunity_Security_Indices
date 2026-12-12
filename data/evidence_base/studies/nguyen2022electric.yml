@@ -1,0 +1,203 @@
+study:
+  study_id: nguyen2022electric
+  title: "Electric Grid Supply Chain Review: Large Power Transformers and High Voltage Direct Current Systems"
+  authors: ["Nguyen, Ruby", "Severson, Mike", "Zhang, Bo", "Vaagensmith, Bjorn", "Rahman, Md Mamunur", "Toba, Ange-Lionel", "Price, Paige", "Davis, Ryan", "Williams, Sophie"]
+  year: 2022
+  journal_or_publisher: "U.S. Department of Energy (Idaho National Laboratory), Supply Chain Deep Dive Assessment under Executive Order 14017; OSTI"
+  doi: "10.2172/1871501"
+  working_paper_id: ""
+  url: "https://www.osti.gov/servlets/purl/1871501"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: "One of DOE's eleven technology deep dives under Executive Order 14017, written by Idaho National Laboratory staff with contributors from the major transformer and HVDC vendors. It maps the large power transformer (LPT) and HVDC supply chains and scores segment risk from literature, trade data and stakeholder interviews. Grain-oriented electrical steel (GOES) and LPT manufacturing are the weakest links: one domestic GOES producer, roughly 82 percent of LPTs imported in 2019 with domestic capacity about 40 percent utilised, shared test beds as a bottleneck, and long component lead times. Interviewees blamed 2018 steel tariffs on imported GOES for raising domestic transformer makers' costs and eroding their export sales. HVDC has essentially no domestic manufacturing because US demand is thin, owing to multi-RTO planning and cost-recovery problems. The analysis is descriptive and qualitative; recommended options are not evaluated."
+  research_designs: [descriptive_statistics, qualitative]
+  primary_design: descriptive_statistics
+  pillars: [sectors, tools]
+  themes: [resilience, complementarity]
+  countries: [USA]
+  technologies: [electric_grid, steel]
+  study_period: "c. 2014-2021"
+  funding_conflicts: "DOE-funded national laboratory report. Listed contributors include senior staff of Hitachi Energy, Siemens Energy and GE Renewable Energy, which supply LPTs and HVDC systems and could benefit from demand-side and domestic-production policies (pp. iv-v)."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.osti.gov/servlets/purl/1871501", "https://api.crossref.org/works/10.2172/1871501"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via batch list; DOI and authors verified on Crossref. Read the OSTI PDF via pdftotext: executive summary (pp. viii-ix), LPT risk discussion (p. 53) and policy context on steel tariffs (p. 58)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "No causal claim."}
+    identification_strategy: {rating: not_applicable, note: "No counterfactual."}
+    measurement_quality: {rating: moderate, note: "Import share and utilisation drawn from Commerce Section 232 investigation; lead times from stakeholder reports."}
+    counterfactual_credibility: {rating: not_applicable, note: "None."}
+    sample_coverage: {rating: moderate, note: "Small number of stakeholder interviews (e.g. three HVDC companies)."}
+    statistical_uncertainty: {rating: not_applicable, note: "Descriptive."}
+    robustness: {rating: low, note: "Risk scores rest on counts of stakeholder concerns."}
+    external_validity: {rating: moderate, note: "Pre-IRA snapshot; transformer shortages worsened after 2022."}
+    transparency_reproducibility: {rating: moderate, note: "Sources cited; interview data not released."}
+    conflicts_of_interest: {rating: moderate, note: "Industry vendors contributed; findings favour demand stimulation and domestic production support."}
+    neis_relevance: {rating: high, note: "Baseline evidence on grid equipment dependence and on tariff-capacity sequencing."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Stakeholders self-selected via RFI and interviews."}
+    policy_endogeneity: {level: not_applicable, note: "No estimate."}
+    reverse_causality: {level: not_applicable, note: "No estimate."}
+    omitted_variables: {level: some_concerns, note: "Tariff effect on LPT competitiveness attributed by interviewees, alongside exchange rates and skills."}
+    pre_trend_violation: {level: not_applicable, note: "No estimate."}
+    anticipation_effects: {level: not_applicable, note: "No estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "No estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No controls."}
+    survivorship_bias: {level: not_applicable, note: "Not applicable."}
+    publication_bias: {level: low, note: "Mandated review."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "US grid equipment supply chain."}
+
+policy_cases:
+  - policy_case_id: nguyen2022electric-pc1
+    program: "Section 232 steel tariffs (25 percent from March 2018) as applied to imported grain-oriented electrical steel"
+    legislation: ["Trade Expansion Act Section 232"]
+    instrument_ids: [tariff]
+    objective: "Protect domestic steel production, including the sole domestic GOES producer"
+    rationales: [supply_chain_resilience]
+    rationale_evidence: "National-security rationale asserted; the report notes the tariff helps the GOES producer but hurts transformer makers downstream."
+    barriers: [foreign_trade_distortion, concentrated_upstream_supply]
+    country: USA
+    geographic_scale: national
+    technologies: [steel, electric_grid]
+    supply_chain_nodes: [Refining, Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Domestic GOES producer cannot match imported quality and price; LPT makers rely on imported GOES, some up to 100 percent."
+    implementation_period: "2018-"
+    policy_intensity: "25 percent ad valorem on steel"
+    eligibility: "Most countries; several later exempted"
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: "No coordinated support for downstream transformer capacity at the time"
+    institutional_arrangements: "Commerce Department Section 232"
+  - policy_case_id: nguyen2022electric-pc2
+    program: "EO 14017 supply chain review options for transformers and HVDC (GOES upgrade, test-bed capacity, workforce, RTO coordination and demand stimulation)"
+    legislation: []
+    instrument_ids: [shared_testing_certification, workforce_development, market_design_reform, electricity_infrastructure]
+    objective: "Reduce LPT import reliance and create domestic HVDC manufacturing"
+    rationales: [supply_chain_resilience, coordination_failure]
+    rationale_evidence: "Dependence documented descriptively; HVDC coordination failure argued from interviews."
+    barriers: [demand_uncertainty, coordination_failure, concentrated_upstream_supply, workforce_capability_gap, infrastructure_constraint]
+    country: USA
+    geographic_scale: national
+    technologies: [electric_grid]
+    supply_chain_nodes: [Refining, Components, Assembly, Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: transition_retooling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "HVDC mature globally (Europe, Asia) but with negligible US manufacturing."
+    implementation_period: "Proposed 2022"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: ""
+    institutional_arrangements: "Multiple RTOs must cooperate for interregional HVDC"
+
+findings:
+  - finding_id: nguyen2022electric-f1
+    policy_case_id: nguyen2022electric-pc2
+    research_question: "How dependent is the US on imports for large power transformers and their inputs?"
+    pillar: sectors
+    outcome_id: disruption_exposure
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "About 82 percent of LPTs used in the US in 2019 were imported while domestic capacity was about 40 percent utilised; there is a single domestic GOES producer unable to meet demand at import quality and price, and test-bed space limits LPT output."
+    mechanism: "Low utilisation alongside high imports points to cost competitiveness and input constraints rather than missing plant."
+    conditions: "Pre-2022 baseline."
+    limitations: "Figures taken from Commerce Section 232 report; descriptive."
+    design_features_tested: []
+    source_location: "Executive summary p. viii; p. 53"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: nguyen2022electric-f2
+    policy_case_id: nguyen2022electric-pc1
+    research_question: "Do upstream tariffs without downstream capacity support help or hurt domestic industry?"
+    pillar: tools
+    outcome_id: competitiveness
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Interviewed domestic transformer makers attributed a significant fall in foreign sales mainly to tariffs on imported GOES and exchange rates; the report judges the steel tariffs an opportunity for the one GOES producer but a cost penalty for the LPT supply chain as a whole."
+    mechanism: "Protecting an upstream input whose domestic supply is inadequate raises downstream costs relative to foreign rivals who buy GOES tariff-free."
+    conditions: "Single dominant domestic upstream supplier and import-reliant downstream makers."
+    limitations: "Interview-based attribution; no quantification of sales or cost effects."
+    design_features_tested: []
+    source_location: "p. 53 (LPT risk discussion); p. 58 (steel and aluminum tariffs)"
+    strategic_choices: [secure, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: nguyen2022electric-f3
+    policy_case_id: nguyen2022electric-pc2
+    research_question: "Why is there no domestic HVDC manufacturing?"
+    pillar: sectors
+    outcome_id: production_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "The main HVDC bottleneck is the absence of domestic manufacturing due to low US demand, which the report traces to the difficulty of multi-RTO collaboration on large lines and an uncertain toll-like cost-recovery model."
+    mechanism: "Manufacturers locate where stable project demand exists; planning and cost-allocation failures suppress demand and so domestic supply."
+    conditions: "Interregional and offshore transmission."
+    limitations: "Based on a few vendor interviews, which share an interest in demand stimulation."
+    design_features_tested: []
+    source_location: "Executive summary p. ix"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: nguyen2022electric-f4
+    policy_case_id: nguyen2022electric-pc2
+    research_question: "How long are lead times for grid equipment?"
+    pillar: sectors
+    outcome_id: recovery_time
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Stakeholders reported 12 to 16 weeks to build an LPT when materials are available, plus testing and shipping of up to six months internationally during COVID-19; an earlier DOE source gives 5 to 12 months for domestic and 6 to 20 months for foreign delivery, with bushings up to five months."
+    mechanism: "Long lead times and lack of substitutes make LPT failures slow to remedy."
+    conditions: "Pre-2022; later lead times reported elsewhere are longer."
+    limitations: "Stakeholder-reported and secondary figures."
+    design_features_tested: []
+    source_location: "p. 21 (LPT and bushing lead times); p. 53 (delivery times)"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: nguyen2022electric-e1
+    finding_id: nguyen2022electric-f1
+    outcome_measure: "Import share of LPTs consumed in the US"
+    treatment_measure: "None (descriptive)"
+    estimate: 82
+    unit: "percent of LPTs used in the US, 2019"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Secondary statistic from Commerce (2020)"
+    specification: ""
+    time_horizon: "2019"
+    baseline: "Domestic capacity utilisation about 40 percent"
+    geography: USA
+    technology: electric_grid
+    transferability: ""
+    source_location: "Executive summary p. viii; p. 53"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at executive summary p. viii and p. 53 (82 percent of LPTs consumed in 2019 imported; domestic utilisation about 40 percent; cited to Commerce 2020)"

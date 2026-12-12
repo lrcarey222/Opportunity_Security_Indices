@@ -1,0 +1,254 @@
+study:
+  study_id: slattery2020evaluating
+  title: "Evaluating State and Local Business Incentives"
+  authors: ["Slattery, Cailin", "Zidar, Owen"]
+  year: 2020
+  journal_or_publisher: "Journal of Economic Perspectives 34(2): 90-118"
+  doi: "10.1257/jep.34.2.90"
+  working_paper_id: ""
+  url: "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.34.2.90"
+  publication_status: journal_article
+  peer_review_status: editor_reviewed
+  related_versions: []
+  summary: "Survey of US state and local business incentives, combining descriptive data on incentive spending and firm-specific deals with a new winner-versus-runner-up difference-in-differences analysis of discretionary subsidy deals from 2002-2012. Incentive spending is large relative to state corporate tax revenue, deals go mostly to large firms, cost per promised job is high and highly dispersed, and poorer places pay more per job. Winning a deal raises employment in the targeted three-digit industry, but the authors find no strong evidence of employment spillovers beyond that industry, no clear effect on countywide outcomes, and weakly suggestive house-price declines. They argue the spillover evidence is mixed: samples selected on large investments (million-dollar plants) show spillovers, samples selected on large subsidies may not. Useful as a corrective to reading agglomeration evidence as evidence that incentives work."
+  research_designs: [literature_review, difference_in_differences, event_study, descriptive_statistics]
+  primary_design: literature_review
+  pillars: [tools]
+  themes: [place_based, additionality, political_economy]
+  countries: [USA]
+  technologies: [manufacturing_general, economy_wide]
+  study_period: "Deals 2002-2017; DiD sample deals 2002-2012"
+  funding_conflicts: "Not reported in the sections read; JEP articles disclose under AEA policy on the article page."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.34.2.90", "https://api.crossref.org/works/10.1257/jep.34.2.90"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref; read the open JEP PDF from aeaweb.org (intro, cost-per-job section, Effects section incl. Table 4 and Figure 4, conclusion)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Runner-up DiD is credible for direct effects; house-price result may reflect pre-trend (authors' caveat)."}
+    identification_strategy: {rating: moderate, note: "Runner-up locations; firms may name implausible runners-up to game bidding (footnote 13)."}
+    measurement_quality: {rating: moderate, note: "Promised jobs and subsidy face values from deal records; cost per job is a crude ratio."}
+    counterfactual_credibility: {rating: moderate, note: "Runner-up comparison; reported pre-period differences small."}
+    sample_coverage: {rating: moderate, note: "Large discretionary deals; misses small and nondiscretionary incentives."}
+    statistical_uncertainty: {rating: moderate, note: "State-clustered SEs; spillover estimates imprecise."}
+    robustness: {rating: moderate, note: "Replicates million-dollar-plant results on that sample (online appendix); limited alternative specifications in the article."}
+    external_validity: {rating: moderate, note: "Covers modern US incentive practice across many states and industries."}
+    transparency_reproducibility: {rating: moderate, note: "Public QCEW/FHFA data plus compiled deal data."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Directly on effectiveness and cost of firm-specific incentives."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Deals not random; poorer places pay more."}
+    policy_endogeneity: {level: some_concerns, note: "Incentives given when conditions deteriorate (p. 108)."}
+    reverse_causality: {level: low, note: "Event-study timing."}
+    omitted_variables: {level: some_concerns, note: "Runner-up quality varies."}
+    pre_trend_violation: {level: some_concerns, note: "Authors flag a possible negative house-price pre-trend."}
+    anticipation_effects: {level: unclear, note: "Not discussed in the sections read."}
+    treatment_heterogeneity: {level: high, note: "Cost per job ranges from about $11,500 to $858,000 across deals."}
+    spillovers_to_controls: {level: unclear, note: "Runner-ups may be nearby counties."}
+    survivorship_bias: {level: some_concerns, note: "Balanced panel requirement drops some deals."}
+    publication_bias: {level: low, note: "Reports null spillover results."}
+    model_dependence: {level: low, note: "Reduced-form DiD and descriptive ratios."}
+  us_applicability: {rating: high, note: "Directly describes current US state and local incentive practice."}
+
+policy_cases:
+  - policy_case_id: slattery2020evaluating-pc1
+    program: "US state and local discretionary firm-specific incentive deals (e.g. Volkswagen Chattanooga)"
+    instrument_ids: [firm_specific_incentive_deal, place_based_incentive]
+    objective: "Attract and retain firms to create local jobs and spillovers."
+    rationales: [knowledge_spillovers, distributional_regional]
+    rationale_evidence: "Questions the spillover rationale: finds limited spillovers in subsidy-selected deals, so the case rests on equity gains that are also unclear."
+    barriers: [coordination_failure]
+    country: USA
+    geographic_scale: subnational
+    technologies: [manufacturing_general, economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2002-2017"
+    policy_intensity: "Average discretionary subsidy about $160 million for about 1,500 promised jobs (p. 91, p. 104)."
+    eligibility: "Negotiated, mostly large establishments in manufacturing, technology and high-skill services."
+    conditionality: "Job and investment promises; enforcement not evaluated."
+    design_features: [targeting_precision, firm_size, generosity, competitive_allocation]
+    complementary_policies: ""
+    institutional_arrangements: "State and local economic development agencies competing across jurisdictions."
+
+findings:
+  - finding_id: slattery2020evaluating-f1
+    policy_case_id: slattery2020evaluating-pc1
+    research_question: "Do firm-specific incentive deals raise local employment in the targeted industry?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Winning counties gained roughly 1,500 jobs in the deal's three-digit industry relative to runner-up counties after the deal."
+    mechanism: "Direct hiring by the subsidised establishment."
+    conditions: "Large discretionary deals 2002-2012."
+    limitations: "Direct effect only; says nothing about additionality of the subsidy versus the location decision."
+    design_features_tested: []
+    source_location: "Figure 4 panel A and Table 4 col. 1, p. 109-110"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at text p. 109 (about 1,500 jobs, Figure 4 panel A); Table 4 col. 1, p. 110"
+  - finding_id: slattery2020evaluating-f2
+    policy_case_id: slattery2020evaluating-pc1
+    research_question: "Do incentive deals generate employment spillovers beyond the targeted industry?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "No strong evidence of employment effects outside the targeted three-digit industry, on countywide employment, or on the employment-to-population ratio."
+    mechanism: "Subsidy-selected deals may not involve high-spillover investments."
+    conditions: "Deals selected on subsidy size rather than investment size."
+    limitations: "Imprecise; publicly available county data."
+    design_features_tested: []
+    source_location: "Table 4 cols. 2-7, p. 110; text p. 109"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at text p. 109 and Table 4 cols. 2-7, p. 110 (no strong evidence outside the 3-digit industry; little impact on employment-to-population)"
+  - finding_id: slattery2020evaluating-f3
+    policy_case_id: slattery2020evaluating-pc1
+    research_question: "What happens to local house prices after winning an incentive deal?"
+    pillar: tools
+    outcome_id: land_housing_costs
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "House prices in winning counties fell to about 4 percent below runner-ups after the deal, marginally significant; the authors read this as weakly suggestive that average welfare effects may be negative."
+    mechanism: "Capitalisation of net local benefits (or costs) into land values."
+    conditions: "County house price index."
+    limitations: "Authors note it may reflect a negative pre-trend; treat as suggestive only."
+    design_features_tested: []
+    source_location: "Figure 4 panel B, p. 110; text p. 109"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: slattery2020evaluating-f4
+    policy_case_id: slattery2020evaluating-pc1
+    research_question: "How costly are firm-specific incentives per job and who pays most?"
+    pillar: tools
+    outcome_id: cost_per_job
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Mean cost per promised job is about $108,000 but ranges from about $11,500 to $858,000 across deals; cost per job has risen over time and poorer places pay more per job."
+    mechanism: "Interjurisdictional bidding; distressed places compensate for weaker fundamentals."
+    conditions: "Large discretionary deals 2002-2017."
+    limitations: "Promised, not realised, jobs; face value over roughly ten years."
+    design_features_tested: [{feature: generosity, result: "Generosity is highest where fiscal capacity is lowest."}]
+    source_location: "Introduction, p. 91; text p. 104; Figure 3"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Introduction, p. 91 (poor places give larger incentives and spend more per job); text p. 104 (mean $108,000, p10 $11,500, p90 $858,000; average cost per job increased); Figure 3 discussion p. 109"
+  - finding_id: slattery2020evaluating-f5
+    policy_case_id: slattery2020evaluating-pc1
+    research_question: "Is there evidence that subsidised firms generate productivity spillovers?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: synthesis
+    principal_result: "Reviewing the literature, the authors judge spillover evidence mixed: samples of large investments show spillovers, while subsidy-selected samples and UK discretionary grants show employment but little or no productivity gain."
+    mechanism: "Large investments may cause spillovers; large subsidies need not coincide with large investments."
+    conditions: "Distinguishes the benefits of agglomeration from the effectiveness of subsidies."
+    limitations: "Narrative synthesis, not meta-analysis."
+    design_features_tested: []
+    source_location: "Section 'Evidence on Discretionary Subsidies', p. 110-111; conclusion p. 113"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at pp. 110-111 (spillover evidence mixed; investment-selected vs subsidy-selected samples; Criscuolo et al. find employment but no TFP effects)"
+
+effect_estimates:
+  - estimate_id: slattery2020evaluating-e1
+    finding_id: slattery2020evaluating-f1
+    outcome_measure: "Log county employment in deal's NAICS 3-digit industry"
+    treatment_measure: "Winner x post, versus runner-up county"
+    estimate: 0.149
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.068
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: ""
+    estimation_method: "Difference-in-differences, state-clustered SEs"
+    specification: "Panel B (logs), col. 1"
+    time_horizon: "Up to 5 years after deal"
+    baseline: "Runner-up counties"
+    geography: USA
+    technology: economy_wide
+    transferability: ""
+    source_location: "Table 4, panel B, col. 1, p. 110"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4, panel B, col. 1, p. 110 (0.149, SE 0.068, **, state-clustered)"
+  - estimate_id: slattery2020evaluating-e2
+    finding_id: slattery2020evaluating-f2
+    outcome_measure: "Log county employment in the 2-digit industry excluding the deal's 3-digit industry"
+    treatment_measure: "Winner x post, versus runner-up county"
+    estimate: 0.026
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.027
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: ""
+    estimation_method: "Difference-in-differences, state-clustered SEs"
+    specification: "Panel B (logs), col. 2"
+    time_horizon: "Up to 5 years after deal"
+    baseline: "Runner-up counties"
+    geography: USA
+    technology: economy_wide
+    transferability: ""
+    source_location: "Table 4, panel B, col. 2, p. 110"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4, panel B, col. 2, p. 110 (0.026, SE 0.027, not significant)"
+  - estimate_id: slattery2020evaluating-e3
+    finding_id: slattery2020evaluating-f4
+    outcome_measure: "Subsidy value per promised job"
+    treatment_measure: "Discretionary incentive deals, full sample"
+    estimate: 108000
+    unit: "US dollars per promised job (mean, multi-year subsidy face value)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Descriptive"
+    specification: "10th percentile $11,500; 90th percentile $858,000"
+    time_horizon: "Subsidy typically spread over about ten years"
+    baseline: ""
+    geography: USA
+    technology: economy_wide
+    transferability: ""
+    source_location: "Text p. 104"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at text p. 104 ($108,000 mean; $11,500 p10; $858,000 p90; subsidy is a flow over about ten years)"

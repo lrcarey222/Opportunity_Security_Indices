@@ -1,0 +1,234 @@
+study:
+  study_id: barlow2024analysis
+  title: "Analysis of Supply Chain Challenges in the U.S. Solar Industry: Focus on Build America, Buy America Act and Inverter Supply Issues"
+  authors: ["Barlow, Isaiah", "Stewart, Emma Mary", "Culler, Megan Jordan"]
+  year: 2024
+  journal_or_publisher: "Idaho National Laboratory, report INL/RPT-24-82448 (Securing Solar for the Grid), for DOE EERE Solar Energy Technologies Office"
+  doi: "10.2172/2524567"
+  working_paper_id: "INL/RPT-24-82448"
+  url: "https://www.osti.gov/biblio/2524567"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A short national-laboratory white paper (December 2024) on solar inverter supply under the IIJA Build America,
+    Buy America (BABA) domestic-procurement preference and the IRA domestic-content bonus. It compiles secondary
+    figures: most inverters are made in China or elsewhere in Asia, around 80 percent of inverters used in US
+    installations are imported, and US inverter capacity fell in 2020-21 before recovering modestly to about 7 GW,
+    while module capacity grew far faster. Its main analytical point is that domestic-content rules score components
+    by cost, not by criticality, so they reward domestic modules while leaving remotely connected inverters, the
+    cyber-security concern, largely imported. It asserts, without quantification, that BABA raised costs, created
+    bottlenecks and compliance delays. There is no causal or cost estimate; the evidence is descriptive and
+    qualitative, and several key numbers are cited from trade sources.
+  research_designs: [qualitative, descriptive_statistics]
+  primary_design: qualitative
+  pillars: [tools, sectors]
+  themes: [resilience]
+  countries: [USA]
+  technologies: [solar, electric_grid]
+  study_period: "2020-2024"
+  funding_conflicts: "Funded by DOE EERE Solar Energy Technologies Office (Award 38452) under the Securing Solar for the Grid project; no industry funding reported. DOE administers BABA for its own awards."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.osti.gov/biblio/2524567", "https://www.osti.gov/servlets/purl/2524567"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-151. Metadata from the OSTI landing page (citation meta tags; DOI 10.2172/2524567); free full-text PDF from OSTI purl via curl, converted with pdftotext; read the whole 13-page report body (sections 1-9). Page references are PDF page numbers."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Claims about BABA cost and delay effects are asserted with one citation and no data."}
+    identification_strategy: {rating: not_applicable, note: "No identification; desk review."}
+    measurement_quality: {rating: low, note: "Import share and capacity figures are secondary (trade press, industry trackers); inverter capacity in GW mixes product types."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual for cost, delay or capacity claims."}
+    sample_coverage: {rating: moderate, note: "Covers inverter types and the main suppliers, not other BABA-affected components in detail."}
+    statistical_uncertainty: {rating: not_applicable, note: "No estimation."}
+    robustness: {rating: not_applicable, note: "No estimation."}
+    external_validity: {rating: moderate, note: "The cost-weighting critique applies to any value-share domestic-content rule; facts are 2024-specific."}
+    transparency_reproducibility: {rating: moderate, note: "Referenced; arguments traceable but underlying data not analysed."}
+    conflicts_of_interest: {rating: moderate, note: "No commercial funding; written for the DOE office that funds solar programmes and administers BABA on its awards."}
+    neis_relevance: {rating: high, note: "Rare non-advocacy source on how a domestic-content rule interacts with a security-critical component."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No sample."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: high, note: "Capacity trends attributed to IRA/BABA with no control for prices, tariffs or other policies (the report itself says only highly correlated)."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: unclear, note: "Effects likely differ by inverter class (micro, string, central) but are not separated."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit sample."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "About US rules (BABA, IRA domestic content bonus); credibility of the empirical claims is low, which is kept separate."}
+
+policy_cases:
+  - policy_case_id: barlow2024analysis-pc1
+    program: "Build America, Buy America domestic-procurement preference applied to federally funded solar infrastructure"
+    legislation: ["IIJA BABA (Division G, Title IX)"]
+    instrument_ids: [local_content_requirement, public_procurement]
+    objective: "Use federal infrastructure funding to build domestic manufacturing and reduce reliance on foreign-made components"
+    rationales: [supply_chain_resilience, coercion_exposure]
+    rationale_evidence: "The report argues a cyber-security rationale for inverters (remote connectivity, PRC vulnerability-disclosure law) but does not test it."
+    barriers: [concentrated_upstream_supply, operating_cost_disadvantage, insufficient_scale]
+    country: USA
+    geographic_scale: national
+    technologies: [solar, electric_grid]
+    supply_chain_nodes: [Components, Assembly, Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Mature global industry; US inverter production small and dependent on imported sub-components, notably passive components and semiconductors."
+    implementation_period: "BABA from 2022 for federal financial assistance for infrastructure"
+    policy_intensity: ""
+    eligibility: "All federal financial assistance obligated for infrastructure projects"
+    conditionality: "100 percent US iron and steel; manufactured products domestic unless waived; waivers if not reasonably available or if US sources raise overall project cost by more than 25 percent; waiver process up to 90 days with public comment"
+    design_features: [domestic_content, administrative_burden, eligibility]
+    complementary_policies: "IRA domestic content bonus; IRA manufacturing incentives; CHIPS Act for upstream semiconductors"
+    institutional_arrangements: "DOE contracting and grants officers grant waivers; certifications flow from suppliers to prime recipients"
+  - policy_case_id: barlow2024analysis-pc2
+    program: "IRA domestic content bonus credit for solar projects"
+    legislation: ["IRA domestic content bonus (48/48E)"]
+    instrument_ids: [investment_tax_credit, local_content_requirement]
+    objective: "Raise domestic content of clean energy projects through a bonus tax credit"
+    rationales: [supply_chain_resilience]
+    rationale_evidence: "Assumed."
+    barriers: [operating_cost_disadvantage, concentrated_upstream_supply]
+    country: USA
+    geographic_scale: national
+    technologies: [solar]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "From 2023; manufactured-product threshold 40 percent before 2025 rising to 55 percent after 2026"
+    policy_intensity: "Up to 10 percentage-point bonus on the investment tax credit"
+    eligibility: "Projects meeting steel/iron and manufactured-product thresholds"
+    conditionality: "Domestic share computed by cost (Treasury Notice 2024-41 safe harbour assigns cost shares to components)"
+    design_features: [domestic_content, generosity, targeting_precision]
+    complementary_policies: "BABA for federally funded projects"
+    institutional_arrangements: "Treasury/IRS guidance"
+
+findings:
+  - finding_id: barlow2024analysis-f1
+    policy_case_id: barlow2024analysis-pc1
+    research_question: "Has domestic inverter capacity grown enough to reduce import dependence under BABA and the IRA?"
+    pillar: sectors
+    outcome_id: dependency_reduction
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Around 80 percent of inverters used in US installations were still imported and US-made inverters rely on imported sub-components; US inverter capacity fell in 2020-21 and has since grown only modestly to about 7 GW, far less than module capacity."
+    mechanism: "Established foreign production, lower costs abroad and missing domestic component supply limit domestic assembly."
+    conditions: "As of late 2024."
+    limitations: "Secondary figures from trade sources; growth is described as correlated with, not caused by, federal incentives."
+    design_features_tested: []
+    source_location: "Section 4, PDF pp. 6-7"
+    strategic_choices: [secure, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: barlow2024analysis-f2
+    policy_case_id: barlow2024analysis-pc2
+    research_question: "Do cost-based domestic-content rules target the security-critical components?"
+    pillar: tools
+    outcome_id: qualified_alternative_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Because domestic content is scored by component cost rather than criticality, modules (a large cost share) are rewarded far more than inverters and other connected digital components; the authors link this to rapid module capacity growth alongside modest inverter growth."
+    mechanism: "A value-share threshold can be met with cheap-to-localise, high-cost components while the security-relevant component stays imported."
+    conditions: "Applies to cost-share domestic-content tests such as the IRA bonus and its Treasury safe harbour."
+    limitations: "Argument, not a test; module growth also reflects 45X and tariffs, which the report does not separate."
+    design_features_tested: [{feature: domestic_content, result: "Cost-weighted thresholds misaligned with security criticality of inverters."}, {feature: targeting_precision, result: "Rule targets value, not the binding security risk."}]
+    source_location: "Section 6, PDF p. 8 (footnote 2); Section 7, PDF pp. 10-11"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: barlow2024analysis-f3
+    policy_case_id: barlow2024analysis-pc1
+    research_question: "What costs has BABA imposed on federally funded solar projects?"
+    pillar: tools
+    outcome_id: system_costs
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "The report states that BABA has raised labour and operating costs passed on to project buyers, caused short-term bottlenecks in materials and skilled labour, and added compliance work and possible project delays; waivers exist but take up to 90 days."
+    mechanism: "A domestic-procurement preference applied before domestic capacity exists raises prices and adds certification and waiver steps."
+    conditions: "Federally funded infrastructure projects subject to BABA."
+    limitations: "No cost or delay is quantified; the cost claim rests on a single citation and is not separated from the IRA."
+    design_features_tested: [{feature: administrative_burden, result: "Certification flow-down and waiver process add compliance time."}]
+    source_location: "Section 6, PDF p. 10 (waivers); Section 7, PDF p. 10"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: barlow2024analysis-f4
+    policy_case_id: barlow2024analysis-pc1
+    research_question: "How are firms scaling domestic inverter output, and will public hubs ease the shortage?"
+    pillar: sectors
+    outcome_id: production_capacity
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "Firms have used contract manufacturing (e.g. a US microinverter maker with third-party plants in South Carolina and Texas) to add US lines quickly, but capacity remains limited, and regional innovation hubs are judged unlikely to ease the near-term inverter shortage."
+    mechanism: "Contract manufacturing avoids building greenfield plants but still assembles imported components."
+    conditions: "2024 industry response."
+    limitations: "Anecdotal examples; no capacity figures for the arrangements."
+    design_features_tested: []
+    source_location: "Section 8, PDF p. 11"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: barlow2024analysis-e1
+    finding_id: barlow2024analysis-f1
+    outcome_measure: "Share of solar inverters used in US installations that are imported"
+    treatment_measure: "None (descriptive)"
+    estimate: 80
+    unit: "percent (approximate, cited estimate)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Secondary figure cited from reference [8]"
+    specification: ""
+    time_horizon: "circa 2024"
+    baseline: ""
+    geography: USA
+    technology: solar
+    transferability: "Snapshot of import dependence for one component."
+    source_location: "Section 4, PDF p. 6"
+    verification_status: draft_extraction
+  - estimate_id: barlow2024analysis-e2
+    finding_id: barlow2024analysis-f1
+    outcome_measure: "US inverter manufacturing capacity"
+    treatment_measure: "None (descriptive)"
+    estimate: 7
+    unit: "GW of inverter manufacturing capacity"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Secondary figure cited from references [11,12]"
+    specification: ""
+    time_horizon: "2024"
+    baseline: "Capacity fell between H2 2020 and 2021 (no figure given)"
+    geography: USA
+    technology: solar
+    transferability: ""
+    source_location: "Section 4, PDF p. 7"
+    verification_status: draft_extraction

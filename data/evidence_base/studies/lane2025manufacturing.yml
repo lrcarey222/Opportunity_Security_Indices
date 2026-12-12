@@ -1,0 +1,315 @@
+study:
+  study_id: lane2025manufacturing
+  title: "Manufacturing Revolutions: Industrial Policy and Industrialization in South Korea"
+  authors: ["Lane, Nathan"]
+  year: 2025
+  journal_or_publisher: "Quarterly Journal of Economics"
+  doi: "10.1093/qje/qjaf025"
+  working_paper_id: "arXiv:2505.20566"
+  url: "https://arxiv.org/abs/2505.20566"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "SocArXiv preprint (2021, revised)", url: "https://doi.org/10.31235/osf.io/6tqax", relation: earlier_working_paper}
+    - {label: "arXiv 2505.20566 v1 (May 2025), post-acceptance manuscript read for this record", url: "https://arxiv.org/abs/2505.20566", relation: preprint_of_published_version}
+  summary: >-
+    Evaluates South Korea's Heavy and Chemical Industry (HCI) drive of 1973-1979, a temporary package of directed
+    credit, tax incentives and input-tariff relief aimed at steel, non-ferrous metals, shipbuilding, machinery,
+    electronics and petrochemicals. Using newly digitised industry and plant data, it compares targeted with
+    non-targeted manufacturing before and after the policy's introduction and retrenchment (doubly robust and TWFE
+    difference-in-differences, event studies, a cross-country triple difference and input-output exposure).
+    Targeted industries grew much faster in output, employment and labour productivity, with lower relative prices,
+    and gained revealed comparative advantage, with export effects that fully appeared only after the drive ended.
+    Downstream users of targeted inputs benefited; upstream suppliers did not. The paper does not measure the
+    policy's fiscal cost, aggregate allocative effects or welfare, and its learning evidence is correlational.
+  research_designs: [difference_in_differences, event_study, observational_regression]
+  primary_design: difference_in_differences
+  pillars: [sectors, tools]
+  themes: [sequencing, complementarity]
+  countries: [KOR]
+  technologies: [steel, chemicals, machinery, shipbuilding, electronics, heavy_industry]
+  study_period: "1967-1986 (industry panels); plant data from 1979"
+  funding_conflicts: "Not reported in the sections read; no conflicts disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://arxiv.org/pdf/2505.20566"
+    - "https://api.openalex.org/works?search=Manufacturing%20Revolutions%20Industrial%20Policy%20South%20Korea"
+    - "https://api.crossref.org/works/10.1093/qje/qjaf025"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and OpenAlex (QJE 140(3):1683-1741). Read the arXiv v1 manuscript (May 2025, acknowledges the QJE editor): abstract, Sections V.E-VII text pp. 15-27, Tables II-IV pp. 47-49 and the conclusion pp. 27-28. Page numbers refer to the arXiv manuscript, not the QJE pagination."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "DD with pre-trend tests and doubly robust estimator, but targeted sectors were chosen by planners, so selection on prospects is possible."}
+    identification_strategy: {rating: moderate, note: "Policy timing (introduction and end) plus non-targeted controls; cross-country DDD adds a second comparison."}
+    measurement_quality: {rating: moderate, note: "Newly digitised historical industry statistics; treatment is a sector indicator, not subsidy intensity."}
+    counterfactual_credibility: {rating: moderate, note: "Non-targeted Korean manufacturing may itself be affected by reallocation away from it (SUTVA concerns discussed in Section VII.B)."}
+    sample_coverage: {rating: high, note: "Covers Korean manufacturing at four- and five-digit level."}
+    statistical_uncertainty: {rating: moderate, note: "Clustered and bootstrapped SEs; four-digit estimates often imprecise."}
+    robustness: {rating: moderate, note: "Similar across DR and TWFE estimators and panels; some four-digit outcomes lose significance."}
+    external_validity: {rating: low, note: "Authoritarian developmental state, 1970s, catch-up far from frontier."}
+    transparency_reproducibility: {rating: high, note: "QJE replication requirements; data sources documented in appendices."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Directly tests whether temporary sector targeting builds lasting comparative advantage."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Planners selected sectors, possibly those with latent advantage."}
+    policy_endogeneity: {level: some_concerns, note: "Targeting responded to security and development goals that may correlate with sector prospects."}
+    reverse_causality: {level: low, note: "Targeting decided in 1973 before outcomes."}
+    omitted_variables: {level: some_concerns, note: "Concurrent global shocks to heavy industry partly addressed by the cross-country DDD."}
+    pre_trend_violation: {level: low, note: "Online appendix tests jointly reject pre-trends for main outcomes; one four-digit linkage spec fails."}
+    anticipation_effects: {level: low, note: "Policy announced and implemented in 1973."}
+    treatment_heterogeneity: {level: some_concerns, note: "Averages across very different heavy industries."}
+    spillovers_to_controls: {level: some_concerns, note: "Linkage spillovers to non-targeted industries are themselves documented, which can bias DD comparisons."}
+    survivorship_bias: {level: low, note: "Industry-level aggregates."}
+    publication_bias: {level: unclear, note: "Not assessable for a single study."}
+    model_dependence: {level: low, note: "Reduced-form estimates."}
+  us_applicability: {rating: low, note: "Shows temporary targeting of heavy industry can shift comparative advantage, but relies on directed credit and state capacity of a 1970s developmental state; costs and welfare are not measured."}
+
+policy_cases:
+  - policy_case_id: lane2025manufacturing-pc1
+    program: "Heavy and Chemical Industry (HCI) drive, South Korea"
+    instrument_ids: [sectoral_policy_package, concessional_loan, investment_tax_credit, trade_liberalization]
+    objective: "Shift Korean manufacturing into heavy and chemical industries and raise their export share."
+    rationales: [learning_externalities, coordination_failure]
+    rationale_evidence: "The study provides correlational evidence of learning in targeted sectors and causal-design evidence of forward-linkage benefits, but does not show the externalities justified the policy's cost."
+    barriers: [limited_access_to_finance, high_cost_of_capital, limited_production_experience, insufficient_scale]
+    country: KOR
+    geographic_scale: national
+    technologies: [steel, chemicals, machinery, shipbuilding, electronics]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: first_commercial
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Technologies mature globally; Korea had small, low-RCA heavy industries before 1973 (mean RCA 0.4 for targeted vs 1.27 for others, p. 17)."
+    implementation_period: "1973-1979"
+    policy_intensity: ""
+    eligibility: "Firms in targeted heavy and chemical industries."
+    conditionality: "Export targets set at plan level; firm-level conditionality not analysed in sections read."
+    design_features: [duration, targeting_precision, sunset_clause]
+    complementary_policies: "Directed credit, tax incentives and lower duties on imported inputs; overt output protection did not rise (p. 21)."
+    institutional_arrangements: "Centralised planning under a developmental state; author notes success likely hinged on bureaucratic capacity (p. 28)."
+
+findings:
+  - finding_id: lane2025manufacturing-f1
+    policy_case_id: lane2025manufacturing-pc1
+    research_question: "Did temporary sector targeting expand the targeted industries?"
+    pillar: sectors
+    outcome_id: production
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Targeted industries' real output and employment grew substantially relative to non-targeted manufacturing after 1973 (about 128% output and 64% employment in the preferred five-digit doubly robust estimates)."
+    mechanism: "Directed credit lowered input and investment wedges; intermediate outlays and investment rose (Table IV)."
+    conditions: "Five-digit panel; four-digit estimates smaller and less precise."
+    limitations: "Selection of sectors by planners; investment per worker effects imprecise or negative; costs not measured."
+    design_features_tested: []
+    source_location: "Section V.E, p. 17; Table II, Panel A, col. 1, p. 47"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table II Panel A col. 1 p. 47 and text p. 17 (128% output, 63.7% employment; arXiv v1 pagination)"
+  - finding_id: lane2025manufacturing-f2
+    policy_case_id: lane2025manufacturing-pc1
+    research_question: "Can industrial policy create new comparative advantage?"
+    pillar: sectors
+    outcome_id: competitiveness
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Targeted industries' revealed comparative advantage and export share rose, including a higher probability of reaching RCA above one, with export effects fully materialising after the drive ended."
+    mechanism: "Dynamic scale economies or learning in targeted sectors (suggestive)."
+    conditions: "Korea starting from low RCA in heavy industry; global demand growth for these goods."
+    limitations: "RCA gains could partly reflect latent advantage that planners anticipated; no welfare test."
+    design_features_tested: [{feature: duration, result: "Temporary drive; export gains persisted and grew after retrenchment."}]
+    source_location: "Section V.E, pp. 17-18; Table III, col. 1, p. 48"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table III col. 1 p. 48 and text pp. 17-18 (13.2% RCA, 10.6 pp probability of RCA>1); post-policy materialisation stated in the introduction and concluding section"
+  - finding_id: lane2025manufacturing-f3
+    policy_case_id: lane2025manufacturing-pc1
+    research_question: "Did targeting raise productivity and lower prices in targeted industries?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Labour productivity rose about 14-17% and relative output prices fell about 10% in targeted industries."
+    mechanism: "Scale expansion and learning; lower prices consistent with productivity gains rather than protection rents."
+    conditions: "Industry-level averages over the post-1973 period."
+    limitations: "Labour productivity, not TFP, at industry level; plant TFP results only from 1979 onward."
+    design_features_tested: []
+    source_location: "Section V.E, p. 17; Table II, col. 1, p. 47"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table II Panel A col. 1 p. 47 (labour productivity 0.1608, prices -0.1002) and text p. 17 (14.3-17.2%, prices -9.55%)"
+  - finding_id: lane2025manufacturing-f4
+    policy_case_id: lane2025manufacturing-pc1
+    research_question: "Is there evidence of learning-by-doing in targeted industries?"
+    pillar: sectors
+    outcome_id: learning
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Cumulative experience is more strongly associated with falling prices and unit costs and rising TFP in targeted industries, at industry and plant level, including after the policy ended."
+    mechanism: "Learning-by-doing, potentially including cross-plant spillovers."
+    conditions: "Plant data only from 1979."
+    limitations: "Author describes this as correlational and cursory evidence."
+    design_features_tested: []
+    source_location: "Section VI, pp. 22-23; Tables V-VI"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section VI text: author calls the learning results correlational and 'cursory evidence'"
+  - finding_id: lane2025manufacturing-f5
+    policy_case_id: lane2025manufacturing-pc1
+    research_question: "Did benefits spill over to downstream users of targeted inputs?"
+    pillar: sectors
+    outcome_id: production
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Non-targeted industries more reliant on targeted inputs (forward linkages) saw higher output and lower output prices during and after the drive."
+    mechanism: "Cheaper and more available domestic intermediates."
+    conditions: "Depends on input-output exposure measured pre-policy."
+    limitations: "Continuous-treatment DD; one four-digit non-HCI specification fails pre-trend tests (footnote 13)."
+    design_features_tested: []
+    source_location: "Section VII.A, pp. 25-26; Tables VII-VIII"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Tables VII-VIII pp. 52-53 (forward linkage +2.832 value added, -0.359 prices, col. 1) and text pp. 25-26; footnote 13 pre-trend caveat"
+  - finding_id: lane2025manufacturing-f6
+    policy_case_id: lane2025manufacturing-pc1
+    research_question: "Did benefits spill over to upstream suppliers of targeted industries?"
+    pillar: sectors
+    outcome_id: supplier_capability
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Upstream industries with high backward-linkage exposure to targeted sectors show no differential increase in output, employment or plant entry."
+    mechanism: "Planners chose relatively upstream industries, limiting demand-side spillovers to suppliers."
+    conditions: "Korean HCI targeted upstream intermediates."
+    limitations: "Null may reflect the upstream position of targeted sectors rather than a general absence of supplier spillovers."
+    design_features_tested: []
+    source_location: "Section VII.A, p. 26; Table VII; Appendix Table E.3"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at text p. 26 and Table VII p. 52 (backward linkage insignificant in cols. 1-3; col. 4 -2.163 at 10%)"
+
+effect_estimates:
+  - estimate_id: lane2025manufacturing-e1
+    finding_id: lane2025manufacturing-f1
+    outcome_measure: "Log real output (shipments)"
+    treatment_measure: "Targeted (HCI) industry x post-1972"
+    estimate: 0.8378
+    unit: "log points (ATT)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.1734
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: ""
+    estimation_method: "Doubly robust difference-in-differences (Sant'Anna and Zhao), bootstrapped SE clustered by industry"
+    specification: "Five-digit panel, pre-1973 industry controls"
+    time_horizon: "Post-1972 average"
+    baseline: "Non-targeted manufacturing industries"
+    geography: KOR
+    technology: heavy_industry
+    transferability: "Historical developmental-state episode."
+    source_location: "Table II, Panel A, col. 1, p. 47"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table II Panel A col. 1 p. 47: 0.8378 (0.1734), significant at 1%"
+  - estimate_id: lane2025manufacturing-e2
+    finding_id: lane2025manufacturing-f2
+    outcome_measure: "Log revealed comparative advantage (Balassa)"
+    treatment_measure: "Targeted (HCI) industry x post-1972"
+    estimate: 0.1251
+    unit: "log points (ATT)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0416
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: ""
+    estimation_method: "Doubly robust difference-in-differences"
+    specification: "Pre-1973 industry controls; SE clustered by industry"
+    time_horizon: "Post-1972 average"
+    baseline: "Non-targeted manufacturing industries"
+    geography: KOR
+    technology: heavy_industry
+    transferability: "Historical developmental-state episode."
+    source_location: "Table III, col. 1, p. 48"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table III col. 1 p. 48: RCA (log) 0.1251 (0.0416), significant at 1%"
+  - estimate_id: lane2025manufacturing-e3
+    finding_id: lane2025manufacturing-f2
+    outcome_measure: "Indicator that industry RCA exceeds 1"
+    treatment_measure: "Targeted (HCI) industry x post-1972"
+    estimate: 0.1057
+    unit: "change in probability (linear probability, ATT)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0311
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: ""
+    estimation_method: "Doubly robust difference-in-differences"
+    specification: "Pre-1973 industry controls; SE clustered by industry"
+    time_horizon: "Post-1972 average"
+    baseline: "Non-targeted manufacturing industries"
+    geography: KOR
+    technology: heavy_industry
+    transferability: "Historical developmental-state episode."
+    source_location: "Table III, col. 1, p. 48; text p. 18"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table III col. 1 p. 48: Prob. comparative advantage 0.1057 (0.0311), significant at 1%"
+  - estimate_id: lane2025manufacturing-e4
+    finding_id: lane2025manufacturing-f3
+    outcome_measure: "Log real value added per employee"
+    treatment_measure: "Targeted (HCI) industry x post-1972"
+    estimate: 0.1608
+    unit: "log points (ATT)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.067
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: ""
+    estimation_method: "Doubly robust difference-in-differences"
+    specification: "Five-digit panel, pre-1973 industry controls"
+    time_horizon: "Post-1972 average"
+    baseline: "Non-targeted manufacturing industries"
+    geography: KOR
+    technology: heavy_industry
+    transferability: "Historical developmental-state episode."
+    source_location: "Table II, Panel A, col. 1, p. 47"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table II Panel A col. 1 p. 47: labour productivity 0.1608 (0.067), significant at 5%"

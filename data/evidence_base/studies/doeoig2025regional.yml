@@ -1,0 +1,220 @@
+study:
+  study_id: doeoig2025regional
+  title: "Regional Clean Hydrogen Hubs Program"
+  authors: ["U.S. Department of Energy Office of Inspector General"]
+  year: 2025
+  journal_or_publisher: "U.S. Department of Energy Office of Inspector General, Audit Report DOE-OIG-25-23"
+  doi: ""
+  working_paper_id: "DOE-OIG-25-23"
+  url: "https://www.energy.gov/sites/default/files/2025-06/DOE-OIG-25-23.pdf"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    An Inspector General performance audit (May 2024 to May 2025, issued June 23, 2025) of how DOE's new Office of
+    Clean Energy Demonstrations planned, staffed and controlled the $8 billion IIJA Regional Clean Hydrogen Hubs
+    programme, which selected seven hubs in October 2023 and had awarded all seven by January 2025. The OIG finds that
+    OCED never carried out a programme-level risk assessment or any reassessment, only selectee-level reviews, even
+    though the expected hub portfolio grew from about $14 billion to about $50 billion and the federal share fell from
+    half to 14 percent during negotiations, and even though officials saw the pending 45V hydrogen credit rules as a
+    risk to the hubs' success. It also finds no workforce plan; the office prioritised getting awards out over
+    controls. The audit measures no hydrogen outcomes; it documents implementation-capacity weaknesses that predate the
+    2025 terminations.
+  research_designs: [government_audit_evaluation, qualitative]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools]
+  themes: [place_based, complementarity]
+  countries: [USA]
+  technologies: [green_hydrogen]
+  study_period: "2021-2025"
+  funding_conflicts: "Statutory Inspector General audit; OCED management concurred with both recommendations."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.energy.gov/sites/default/files/2025-06/DOE-OIG-25-23.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-065. Downloaded the free PDF from energy.gov with curl, converted with pdftotext; read the Highlights, Background (pp. 1-2) and Results (pp. 3-6). Appendices not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Compliance and controls audit; no outcome effect claimed."}
+    identification_strategy: {rating: not_applicable, note: "Document review and interviews against OMB A-123 and DOE requirements."}
+    measurement_quality: {rating: moderate, note: "Clear criteria (required risk assessments, workforce planning); portfolio cost figures are reported by OCED officials, not audited."}
+    counterfactual_credibility: {rating: not_applicable, note: "OIG states it could not measure the impact of the missing risk assessment."}
+    sample_coverage: {rating: high, note: "Whole H2Hubs programme."}
+    statistical_uncertainty: {rating: not_applicable, note: "No estimation."}
+    robustness: {rating: not_applicable, note: "No estimation."}
+    external_validity: {rating: moderate, note: "Specific to a new DOE office scaling quickly; lessons plausible for other large demonstration programmes."}
+    transparency_reproducibility: {rating: moderate, note: "Methodology appendix; underlying documents not public."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent IG."}
+    neis_relevance: {rating: high, note: "Implementation capacity of the flagship US place-based hydrogen programme."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Programme-wide audit."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No effect estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No effect estimate."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "No effect estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit-level sample."}
+    publication_bias: {level: low, note: "IG audits are published regardless of findings."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "Directly about a US industrial programme; tells us about delivery capacity, not hydrogen market outcomes."}
+
+policy_cases:
+  - policy_case_id: doeoig2025regional-pc1
+    program: "Regional Clean Hydrogen Hubs (H2Hubs) programme, DOE Office of Clean Energy Demonstrations"
+    legislation: ["IIJA H2Hubs"]
+    instrument_ids: [foak_project_support, technology_demonstration_grant, cluster_coordination]
+    objective: "Develop regional networks of clean hydrogen producers, consumers and connecting infrastructure to accelerate large-scale clean hydrogen production and use"
+    rationales: [coordination_failure, network_externalities, environmental_externalities]
+    rationale_evidence: "Assumed in statute; the audit does not examine the rationale."
+    barriers: [coordination_failure, demand_uncertainty, high_upfront_capital, infrastructure_constraint]
+    country: USA
+    geographic_scale: subnational
+    technologies: [green_hydrogen]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: first_commercial
+    commercial_maturity: demonstration
+    industrial_maturity: demonstration
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "FOA September 2022; selections October 2023; all seven awarded by January 2025; awards run 7-12 years"
+    policy_intensity: "$8 billion authorised ($7 billion for hubs, up to $1 billion demand-side initiative)"
+    eligibility: "Competitive selection of 6-10 regional hubs"
+    conditionality: "Four-phase project management with go/no-go decisions before each phase; minimum 50/50 cost share in the FOA"
+    design_features: [competitive_allocation, milestone_disbursement, risk_sharing, geographic_restriction]
+    complementary_policies: "Clean hydrogen production tax credit (45V), whose rules were in draft from December 2023 to January 2025"
+    institutional_arrangements: "New DOE office (OCED) created under IIJA; 12 FTE in June 2022, later over 250 federal staff and 165 support contractors"
+
+findings:
+  - finding_id: doeoig2025regional-f1
+    policy_case_id: doeoig2025regional-pc1
+    research_question: "Did the implementing agency assess programme risk before committing billions to hubs?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "OCED made no programme-level risk assessment before awarding the hub funds and no later reassessment, as federal internal-control rules require; risk was only reviewed hub by hub during merit review and negotiation."
+    mechanism: "A new office under pressure to obligate funds prioritised selection and award over internal controls."
+    conditions: "As of the audit (May 2025), early phases of the hub awards."
+    limitations: "The OIG says it could not measure the effect of the missing assessment on outcomes."
+    design_features_tested: [{feature: review_mechanism, result: "Required programme risk assessment and reassessments not performed."}]
+    source_location: "Highlights; pp. 3-4"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Highlights and pp. 3-4 (no initial programmatic risk assessment or reassessment; selectee-level only; OIG unable to measure impact, p. 3)"
+  - finding_id: doeoig2025regional-f2
+    policy_case_id: doeoig2025regional-pc1
+    research_question: "How did hub scope and public-private cost sharing change between solicitation and award?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "During negotiations the expected hub portfolio cost rose from around $14 billion to about $50 billion and the government-to-recipient cost share moved from 50/50 to 14/86, a large rise in planned private contribution but also a major scope change that did not trigger a risk reassessment."
+    mechanism: "Fixed federal funding spread over much larger projects raises planned leverage and execution risk at the same time."
+    conditions: "Planned project costs at award; not realised private investment."
+    limitations: "Figures are reported by OCED officials; planned costs are not mobilised finance, and many hub projects were later terminated."
+    design_features_tested: [{feature: risk_sharing, result: "Federal share fell to 14 percent of planned costs, shifting risk to recipients."}]
+    source_location: "p. 4, Reassessments of Risk"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 4, Reassessments of Risk (about $14 billion to about $50 billion; 50/50 to 14/86); the OIG frames this as a scope change that should have triggered reassessment, not as leverage, which the finding states"
+  - finding_id: doeoig2025regional-f3
+    policy_case_id: doeoig2025regional-pc1
+    research_question: "Did the agency have the workforce to manage large, multi-phase demonstration awards?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "OCED started with 12 staff in mid-2022 and still had no programme risk assessment after growing to over 250 federal staff and 165 contractors, and it had no formal workforce plan for the construction-heavy later phases, relying on matrixed staff and contracting."
+    mechanism: "Start-up office built to disburse quickly rather than to oversee multi-year construction."
+    conditions: "Before the 2025 staff reductions documented by GAO-26-107997."
+    limitations: "Process audit; the OIG does not link staffing to specific project failures."
+    design_features_tested: [{feature: milestone_disbursement, result: "Phase-gated design needs phase-specific expertise that was not planned for."}]
+    source_location: "pp. 4-5, Lack of Staff; Workforce Planning Needed"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 4, Lack of Staff (12 FTE June 2022; over 250 federal staff and 165 contractors) and pp. 4-5, Workforce Planning (no formal plan; matrixing and contracting)"
+  - finding_id: doeoig2025regional-f4
+    policy_case_id: doeoig2025regional-pc1
+    research_question: "Does hub success depend on complementary production support?"
+    pillar: tools
+    outcome_id: policy_durability
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: qualitative_mechanism
+    principal_result: "OCED officials told the OIG that the final 45V hydrogen production credit rules could shape whether the hubs succeed, yet this cross-programme risk was never analysed or mitigated at programme level."
+    mechanism: "NEIS reading: hub economics depend partly on the 45V credit, so uncertainty in one instrument transmits to the other. The OIG reports only that officials said the final 45V rules could influence hub success."
+    conditions: "45V proposed rules December 2023, final January 2025; 45V later curtailed by the 2025 reconciliation act."
+    limitations: "Officials' view reported by the IG; no quantification."
+    design_features_tested: [{feature: predictability, result: "Unsettled complementary tax-credit rules were a recognised but unmanaged risk."}]
+    source_location: "p. 3, Initial Assessment of Risk"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: officials' 45V concern confirmed at p. 3, Initial Assessment of Risk, but the OIG reports only that the final 45V rules could influence hub success; mechanism reworded so it is not attributed to the OIG"
+
+effect_estimates:
+  - estimate_id: doeoig2025regional-e1
+    finding_id: doeoig2025regional-f2
+    outcome_measure: "Estimated total H2Hubs portfolio project costs"
+    treatment_measure: "Award negotiations, FY2024"
+    estimate: 50
+    unit: "billion USD (approximate), planned total project costs"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "7 hubs"
+    estimation_method: "OCED figures reported by the OIG"
+    specification: ""
+    time_horizon: "At award, 2024"
+    baseline: "About $14 billion anticipated at the 2022 funding announcement"
+    geography: USA
+    technology: green_hydrogen
+    transferability: "Planned costs, not realised investment."
+    source_location: "p. 4, Reassessments of Risk"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 4, Reassessments of Risk (approximately $50 billion; around $14 billion anticipated)"
+  - estimate_id: doeoig2025regional-e2
+    finding_id: doeoig2025regional-f2
+    outcome_measure: "Government share of planned H2Hubs portfolio costs"
+    treatment_measure: "Award negotiations, FY2024"
+    estimate: 14
+    unit: "percent government share (government-to-recipient 14/86)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "7 hubs"
+    estimation_method: "OCED figures reported by the OIG"
+    specification: ""
+    time_horizon: "At award, 2024"
+    baseline: "Minimum 50/50 cost share in the 2022 funding announcement"
+    geography: USA
+    technology: green_hydrogen
+    transferability: ""
+    source_location: "p. 4, Reassessments of Risk"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 4, Reassessments of Risk (Government-to-recipient cost share changed to 14/86)"

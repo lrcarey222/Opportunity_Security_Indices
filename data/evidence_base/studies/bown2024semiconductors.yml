@@ -1,0 +1,208 @@
+study:
+  study_id: bown2024semiconductors
+  title: "Semiconductors and Modern Industrial Policy"
+  authors: ["Bown, Chad P.", "Wang, Dan"]
+  year: 2024
+  journal_or_publisher: "Journal of Economic Perspectives 38(4): 81-110"
+  doi: "10.1257/jep.38.4.81"
+  working_paper_id: ""
+  url: "https://chadpbown.com/wp-content/uploads/2025/01/Bown-Wang-JEP-2024.pdf"
+  publication_status: journal_article
+  peer_review_status: editor_reviewed
+  related_versions:
+    - {label: "PIIE Working Paper 24-3 (2024)", url: "https://www.piie.com/publications/working-papers/2024/semiconductors-and-modern-industrial-policy", relation: earlier_working_paper}
+  summary: >-
+    A narrative synthesis of semiconductor industrial policy from the 1980s to 2023. The authors argue that the classic efficiency
+    rationales (learning-by-doing, agglomeration) still apply but that current policy is driven by non-efficiency motives:
+    geographic diversification, slowing China and limiting the spread of advanced chips. History offers cautions: the 1986
+    US-Japan agreement stabilised prices but opened room for Taiwanese and Korean entrants; 2018 tariffs halved US chip imports
+    from China and added to shortages; early US export controls failed until the foreign direct product rule and Dutch and
+    Japanese alignment. On CHIPS, they note that funding required building new administrative capacity, that grants cover only
+    part of a fab's cost, and that many recipients started building before any award. They flag uncoordinated global subsidies,
+    possible overcapacity and the cost of smaller-scale diversified production. No new causal estimates.
+  research_designs: [literature_review, historical_comparative, descriptive_statistics]
+  primary_design: literature_review
+  pillars: [sectors, tools, institutions]
+  themes: [interoperability, additionality, political_economy, resilience]
+  countries: [USA, CHN, JPN, TWN, KOR, EUU, NLD]
+  technologies: [semiconductors]
+  study_period: "1950s-2023"
+  funding_conflicts: "JEP author disclosure statements on the article page; acknowledgements thank SIA and BCG for sharing data. Bown is at PIIE; no funding conflict stated in the pages read."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://chadpbown.com/wp-content/uploads/2025/01/Bown-Wang-JEP-2024.pdf"
+    - "https://api.crossref.org/works/10.1257/jep.38.4.81"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "DOI verified via Crossref; OpenAlex lists the article as open access. The AEA PDF was behind a bot check, so the published JEP version was read from the author's website copy (journal pagination). Read pp. 81-86 and 96-103."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Synthesis; no new estimates."}
+    identification_strategy: {rating: not_applicable, note: "No causal design."}
+    measurement_quality: {rating: moderate, note: "Draws on industry data (SIA/BCG), press and prior studies."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: high, note: "Covers all major producer economies."}
+    statistical_uncertainty: {rating: not_applicable, note: "Descriptive."}
+    robustness: {rating: moderate, note: "Historical lessons are interpretive."}
+    external_validity: {rating: moderate, note: "Semiconductor-specific but design lessons generalise to other strategic sectors."}
+    transparency_reproducibility: {rating: moderate, note: "Sources cited; some data proprietary."}
+    conflicts_of_interest: {rating: moderate, note: "Industry data from SIA/BCG acknowledged; no financial conflict identified."}
+    neis_relevance: {rating: high, note: "Framing source on subsidy-export-control interaction and allied coordination."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No estimate."}
+    policy_endogeneity: {level: not_applicable, note: "No estimate."}
+    reverse_causality: {level: not_applicable, note: "No estimate."}
+    omitted_variables: {level: not_applicable, note: "No estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No estimate."}
+    anticipation_effects: {level: not_applicable, note: "No estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "No estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Historical narrative emphasises firms that survived (TSMC, Samsung)."}
+    publication_bias: {level: unclear, note: "Narrative review; selection of examples not systematic."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "Centres on US CHIPS and export-control policy."}
+
+policy_cases:
+  - policy_case_id: bown2024semiconductors-pc1
+    program: "US CHIPS Act manufacturing incentives (2022) and their implementation"
+    legislation: ["CHIPS Act", "CHIPS Act 48D investment tax credit"]
+    instrument_ids: [capital_grant, investment_tax_credit, firm_specific_incentive_deal]
+    objective: "Expand US semiconductor fabrication capacity and diversify geographic concentration"
+    rationales: [supply_chain_resilience, coercion_exposure, learning_externalities, knowledge_spillovers]
+    rationale_evidence: "Efficiency rationales discussed in principle; security and diversification motives are asserted by policymakers, not tested."
+    barriers: [high_upfront_capital, operating_cost_disadvantage, concentrated_upstream_supply]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US leads design and equipment but lost fabrication share; no advanced-node logic fabrication pre-CHIPS."
+    implementation_period: "2022-2023 (as reviewed)"
+    policy_intensity: "$52 billion subsidies and tax incentives, $39 billion for manufacturing over five years; $3 billion per-project cap without presidential certification"
+    eligibility: "Fabrication facilities; $2 billion set aside for legacy chips; $500 million for overseas ATP partnerships"
+    conditionality: "Childcare and upside-sharing requirements; bar on expanding in countries of concern"
+    design_features: [performance_conditionality, foreign_investment_treatment, trusted_partner_eligibility, administrative_burden]
+    complementary_policies: "Export controls (Oct 2022, Oct 2023), CFIUS, outbound investment notification, 2018 Section 301 tariffs"
+    institutional_arrangements: "New CHIPS office in Commerce; five-step application process"
+  - policy_case_id: bown2024semiconductors-pc2
+    program: "US semiconductor trade and export-control measures: 1986 US-Japan Semiconductor Trade Agreement, 2018 tariffs on Chinese chips, 2019-2023 export controls with Dutch and Japanese alignment"
+    legislation: ["Section 301 (1986, 2018)", "Export Control Reform Act"]
+    instrument_ids: [import_quota, tariff, export_control, coordinated_trade_restrictions]
+    objective: "Protect US producers (1980s); deny China access to advanced chips and tools (2019-)"
+    rationales: [coercion_exposure, supply_chain_resilience]
+    rationale_evidence: "Security rationale asserted; effects described qualitatively."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: multilateral
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components, cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1986-1990s; 2018-2023"
+    policy_intensity: "25 percent tariffs (2018); export controls on advanced chips and equipment"
+    eligibility: ""
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: "Netherlands and Japan equipment export controls (2023)"
+    institutional_arrangements: "USTR; Commerce BIS; foreign direct product rule"
+
+findings:
+  - finding_id: bown2024semiconductors-f1
+    policy_case_id: bown2024semiconductors-pc1
+    research_question: "Did CHIPS grants induce investment that would not otherwise have occurred?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "Long before any grant was announced, many expected recipients (TSMC, Samsung, Intel, Micron) had begun building, publicly anticipating federal funding, which raises the question of how much construction the grants caused rather than rewarded. The first award came only in December 2023 after Commerce built a new office."
+    mechanism: "Firms anticipated subsidies during the legislative process; implementation required new administrative capacity."
+    conditions: "Large incumbent firms with projects under way in 2020-2022."
+    limitations: "Qualitative; the authors do not estimate additionality."
+    design_features_tested:
+      - {feature: administrative_burden, result: "Building an application and review system took over a year before the first award."}
+    source_location: "pp. 97-98"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bown2024semiconductors-f2
+    policy_case_id: bown2024semiconductors-pc2
+    research_question: "What happens when trade restrictions are used without domestic capacity?"
+    pillar: tools
+    outcome_id: trade_diversion
+    effect_sign: mixed
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "The 1986 US-Japan agreement stabilised chip prices, but higher managed prices opened profitable entry for Taiwanese and Korean producers such as TSMC. After the 2018 tariffs, US chip imports from China fell by roughly half over three years; because buyers could not fully switch suppliers, this added to US chip shortages."
+    mechanism: "Trade restrictions raise prices and divert trade to third-country entrants rather than building domestic production."
+    conditions: "Bilateral trade measures in a globally integrated industry."
+    limitations: "Historical narrative; magnitudes drawn from earlier work (Bown 2022b)."
+    design_features_tested: []
+    source_location: "pp. 85-86; p. 98"
+    strategic_choices: [secure, preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bown2024semiconductors-f3
+    policy_case_id: bown2024semiconductors-pc2
+    research_question: "Do unilateral export controls work?"
+    pillar: institutions
+    outcome_id: collective_resilience
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "Early US controls on chips for Huawei failed because the chips were made in Taiwan or Korea, outside US jurisdiction; controls became binding only through the foreign direct product rule and, for equipment, Dutch and Japanese alignment in 2023. Controls also gave Chinese buyers an incentive to switch to domestic chips and pushed Chinese firms toward legacy nodes."
+    mechanism: "Effectiveness depends on control of chokepoints and allied coordination; denial creates domestic demand for the target's substitutes."
+    conditions: "Concentrated equipment chokepoints held by the US and allies."
+    limitations: "Long-run effect on China's capability unresolved at time of writing."
+    design_features_tested:
+      - {feature: targeting_precision, result: "Controls were tightened after firms designed around the first rules."}
+    source_location: "pp. 99-101; p. 103"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bown2024semiconductors-f4
+    policy_case_id: bown2024semiconductors-pc1
+    research_question: "What are the costs and risks of subsidised diversification across allied economies?"
+    pillar: sectors
+    outcome_id: system_costs
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: synthesis
+    principal_result: "With the US, Japan, EU, Taiwan and Korea all subsidising fabs and no coordination with China, the authors warn of possible excess capacity and later trade-remedy fights, as in the 1980s-90s, and argue that diversification for insurance is likely costly because smaller, dispersed plants lose agglomeration benefits."
+    mechanism: "Competing subsidies and dispersed production trade scale economies for resilience."
+    conditions: "Highly uncertain future chip demand by segment."
+    limitations: "Prospective argument; no quantification."
+    design_features_tested: []
+    source_location: "p. 96; p. 100; p. 103"
+    strategic_choices: [partner, secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bown2024semiconductors-f5
+    policy_case_id: bown2024semiconductors-pc1
+    research_question: "How do allies coordinate semiconductor subsidies?"
+    pillar: institutions
+    outcome_id: retaliation
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: qualitative_mechanism
+    principal_result: "The US, Japan and EU have largely not challenged each other's chip subsidies, using informal channels such as the US-EU Trade and Technology Council and bilateral initiatives extended to Korea; CHIPS also funds overseas assembly, test and packaging partnerships (Panama, Costa Rica, Vietnam), recognising that some stages will not relocate to the US."
+    mechanism: "Shared concerns about China and Taiwan concentration reduce subsidy disputes among allies."
+    conditions: "2021-2023."
+    limitations: "Absence of disputes is not evidence of efficient allocation."
+    design_features_tested:
+      - {feature: trusted_partner_eligibility, result: "ITSI funds support allied ATP capacity abroad."}
+    source_location: "pp. 96-98"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates: []

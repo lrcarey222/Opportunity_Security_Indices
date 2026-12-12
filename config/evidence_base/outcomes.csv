@@ -1,0 +1,66 @@
+outcome_id,category,label,activity_measure
+announced_investment,investment,Announced investment,TRUE
+final_investment_decision,investment,Final investment decisions,TRUE
+construction,investment,Construction,TRUE
+operating_facilities,investment,Operating facilities,TRUE
+capital_expenditure,investment,Capital expenditure,TRUE
+private_finance_mobilized,investment,Private finance mobilised,TRUE
+investment_additionality,investment,Investment additionality,FALSE
+production_capacity,industrial,Production capacity,TRUE
+production,industrial,Actual production,TRUE
+capacity_utilization,industrial,Capacity utilisation,TRUE
+productivity,industrial,Productivity (TFP or labour productivity),FALSE
+unit_cost,industrial,Unit production costs,FALSE
+learning,industrial,Learning (cost or productivity gains from experience),FALSE
+innovation,industrial,Innovation,FALSE
+patenting,industrial,Patenting,FALSE
+commercialization,industrial,Technology commercialisation,FALSE
+exports,industrial,Exports,TRUE
+domestic_value_added,industrial,Domestic value added,TRUE
+supplier_capability,industrial,Supplier capability development,FALSE
+competitiveness,industrial,Commercial competitiveness (market share or survival without support),FALSE
+firm_entry_exit,industrial,Firm entry and exit / market structure,TRUE
+supplier_diversification,security,Supplier diversification,FALSE
+qualified_alternative_capacity,security,Qualified alternative capacity,FALSE
+disruption_exposure,security,Disruption exposure,FALSE
+recovery_time,security,Recovery time after disruption,FALSE
+inventory_coverage,security,Inventory coverage,FALSE
+dependency_reduction,security,Strategic dependency reduction,FALSE
+downstream_output_in_disruption,security,Downstream output protected during disruptions,FALSE
+shock_propagation,security,Propagation of shocks through production networks,FALSE
+deployment,energy_environment,Deployment / adoption,TRUE
+system_costs,energy_environment,System costs,FALSE
+consumer_prices,energy_environment,Consumer prices,FALSE
+input_prices,energy_environment,Industrial input prices,FALSE
+reliability,energy_environment,Electricity reliability,FALSE
+emissions,energy_environment,Emissions,FALSE
+emissions_leakage,energy_environment,Emissions leakage,FALSE
+government_expenditure,fiscal,Government expenditure,FALSE
+public_financial_exposure,fiscal,Public financial exposure,FALSE
+tax_expenditure,fiscal,Tax expenditure,FALSE
+cost_per_unit_capacity,fiscal,Cost per additional unit of capacity,FALSE
+cost_per_job,fiscal,Cost per additional job,FALSE
+cost_per_emissions,fiscal,Cost per tonne of emissions reduced,FALSE
+net_fiscal_cost,fiscal,Net fiscal cost,FALSE
+social_return,fiscal,Social return / welfare effect,FALSE
+employment,distributional,Employment,TRUE
+earnings,distributional,Earnings / wages,FALSE
+job_quality,distributional,Job quality,FALSE
+regional_impact,distributional,Regional economic impact,FALSE
+consumer_welfare,distributional,Consumer benefits / incidence on buyers,FALSE
+producer_rents,distributional,Producer rents / incidence on firms,FALSE
+domestic_foreign_distribution,distributional,Distribution between domestic and foreign actors,FALSE
+land_housing_costs,distributional,Land and housing costs,FALSE
+trade_creation,international,Trade creation,FALSE
+trade_diversion,international,Trade diversion,FALSE
+investment_creation,international,Investment creation,FALSE
+investment_displacement,international,Investment displacement,FALSE
+cross_border_spillovers,international,Cross-border learning or knowledge spillovers,FALSE
+market_expansion,international,International market expansion,FALSE
+retaliation,international,Retaliation,FALSE
+collective_resilience,international,Collective resilience,FALSE
+gains_distribution_countries,international,Distribution of gains across countries,FALSE
+state_capacity,institutional,Implementation capacity / administrative performance,FALSE
+policy_durability,institutional,Policy persistence and political durability,FALSE
+capture_rent_seeking,institutional,Capture and rent-seeking,FALSE
+procurement_efficiency,institutional,Procurement prices and administrative waste,FALSE

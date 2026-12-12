@@ -1,0 +1,292 @@
+study:
+  study_id: bellego2014impact
+  title: "L'impact de la participation aux pôles de compétitivité sur les PME et les ETI"
+  authors: ["Bellégo, Christophe", "Dortet-Bernadet, Vincent"]
+  year: 2014
+  journal_or_publisher: "Economie et Statistique 471: 65-83"
+  doi: "10.3406/estat.2014.10482"
+  working_paper_id: ""
+  url: "https://insee.fr/fr/statistiques/fichier/1377928/ES471C.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Insee Document de travail G2013/06 (2013)", url: "https://ideas.repec.org/p/nse/doctra/g2013-06.html", relation: earlier_working_paper}
+    - {label: "Insee Analyses no. 14 (Dortet-Bernadet), summary", url: "https://www.insee.fr/fr/statistiques/1521330", relation: summary}
+  summary: "Evaluates France's competitiveness-cluster policy (pôles de compétitivité, launched 2004-05) for independent SMEs and mid-sized firms that joined clusters from 2006. The authors link cluster membership lists to R&D surveys, tax and payroll data, and the R&D tax credit (CIR) administrative file, and compare members with propensity-score-matched non-members in differences-in-differences. Members raised total R&D spending relative to matches, by 116 thousand euros a year by 2009, and added R&D staff, but the extra spending roughly equalled the extra public money they received in direct grants and tax credit: no crowding out, but no leverage of private R&D either. No effect on turnover or patent filings was detectable by 2009. Membership mixes cluster participation with collaborative-project subsidies, and the effect cannot be separated from the 2008 expansion of the CIR, which members used much more."
+  research_designs: [difference_in_differences, observational_regression, descriptive_statistics]
+  primary_design: difference_in_differences
+  pillars: [tools, institutions]
+  themes: [place_based, complementarity, additionality]
+  countries: [FRA]
+  technologies: [manufacturing_general]
+  study_period: "2005-2009"
+  funding_conflicts: "Authors were officials at the French industry ministry's evaluation unit (DGCIS) and INSEE, writing in a personal capacity. No external funding reported."
+  full_text_availability: open_access
+  sources_consulted: ["https://insee.fr/fr/statistiques/fichier/1377928/ES471C.pdf", "https://www.persee.fr/doc/estat_0336-1454_2014_num_471_1_10482", "https://api.openalex.org/works/doi:10.3406/estat.2014.10482"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via the Persee landing page (PDF behind a bot challenge, not bypassed) and web search; read the published article from INSEE's open PDF (ES471C). Bibliographic details checked on OpenAlex. Read the abstract, Encadré 2 (method), Tables 3-7, the Graphique and the concluding section (pp. 65, 73-81)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Matching plus DiD removes fixed differences, but members were selected on prior aid use and R&D orientation."}
+    identification_strategy: {rating: moderate, note: "Conditional parallel trends after matching on 2005 characteristics; no instrument or policy-rule discontinuity."}
+    measurement_quality: {rating: moderate, note: "Administrative and survey R&D data; treatment is membership, mixing cluster participation with project subsidies."}
+    counterfactual_credibility: {rating: moderate, note: "Matched non-members, but those in the densest R&D regions were less likely to join and differ in unobserved networks."}
+    sample_coverage: {rating: moderate, note: "Independent SMEs and mid-sized firms only; large firms and group subsidiaries excluded."}
+    statistical_uncertainty: {rating: moderate, note: "Significance stars reported; standard errors for Table 7 not shown in the article."}
+    robustness: {rating: low, note: "Few alternative specifications reported in the article; earlier WP gives entry-cohort variants."}
+    external_validity: {rating: moderate, note: "One national cluster scheme with a large concurrent tax-credit expansion."}
+    transparency_reproducibility: {rating: moderate, note: "Confidential administrative data; method set out in Encadré 2."}
+    conflicts_of_interest: {rating: moderate, note: "Authors worked for the ministry and statistical office that run or monitor the policy; results are not flattering, which limits concern."}
+    neis_relevance: {rating: high, note: "Direct evaluation of a flagship cluster-coordination instrument and its interaction with tax credits."}
+  bias_risks:
+    selection_bias: {level: high, note: "Probit shows participation driven by prior JEI status, CIR use, size, skills and local R&D density."}
+    policy_endogeneity: {level: some_concerns, note: "Clusters were labelled where R&D activity already existed."}
+    reverse_causality: {level: low, note: "Outcomes measured after entry with 2005 baselines."}
+    omitted_variables: {level: some_concerns, note: "Unobserved innovation projects could drive both joining and R&D growth."}
+    pre_trend_violation: {level: unclear, note: "Pre-trend tests not reported in the pages read."}
+    anticipation_effects: {level: some_concerns, note: "Firms may have planned R&D projects in order to apply for cluster project funding."}
+    treatment_heterogeneity: {level: some_concerns, note: "Only some members received project subsidies; averages mix the two."}
+    spillovers_to_controls: {level: some_concerns, note: "Cluster networking could benefit nearby non-members, biasing effects toward zero."}
+    survivorship_bias: {level: some_concerns, note: "Panel requires survey presence across years."}
+    publication_bias: {level: low, note: "Official statistics publication reporting nulls."}
+    model_dependence: {level: some_concerns, note: "Results depend on the propensity-score specification and common support."}
+  us_applicability: {rating: moderate, note: "Relevant to US regional innovation engines and tech hubs; France's centralised labelling and generous R&D tax credit differ from US conditions."}
+
+policy_cases:
+  - policy_case_id: bellego2014impact-pc1
+    program: "Pôles de compétitivité (French competitiveness clusters): membership and collaborative R&D project funding"
+    legislation: []
+    instrument_ids: [cluster_coordination, collaborative_research_program, applied_rd_grant]
+    objective: "Build local innovation ecosystems and networks around selected themes and territories, raising firms' R&D and competitiveness."
+    rationales: [knowledge_spillovers, coordination_failure]
+    rationale_evidence: "Assumed from the cluster literature (Porter); the study does not test for spillovers."
+    barriers: [coordination_failure, limited_access_to_finance]
+    country: FRA
+    geographic_scale: subnational
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Clusters labelled from 2005; firm entry evaluated 2006-2009"
+    policy_intensity: "Members received on average 44 thousand euros more direct R&D aid in 2009 than matched firms; FUI project grants cover about 30 percent of planned costs"
+    eligibility: "Firms joining a labelled cluster; project grants by competitive calls (FUI, ANR, Oseo)."
+    conditionality: "Project funding requires collaborative R&D projects labelled by a cluster."
+    design_features: [geographic_restriction, competitive_allocation, firm_size]
+    complementary_policies: "Research tax credit (CIR) expanded from about 1 to 5 billion euros 2005-2009; Young Innovative Company (JEI) exemptions."
+    institutional_arrangements: "Cluster governance bodies label projects; state agencies fund them."
+
+findings:
+  - finding_id: bellego2014impact-f1
+    policy_case_id: bellego2014impact-pc1
+    research_question: "Does cluster membership raise firms' R&D effort?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Member SMEs and mid-sized firms raised total R&D spending progressively relative to matched non-members, by 116 thousand euros in 2009 (about 7.3 percent of 2005 mean spending), concentrated in in-house experimental development; the authors put the total at about 400 million euros over 2006-2009."
+    mechanism: "Membership gave access to collaborative project funding and familiarity with aid systems, lowering the cost of R&D."
+    conditions: "Independent SMEs and mid-sized firms; period of rapid CIR expansion."
+    limitations: "Membership effect cannot be separated from the 2008 CIR reform; selection on prior aid use."
+    design_features_tested: []
+    source_location: "Table 7, p. 80; Graphique and text, p. 79; total effect, p. 81"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bellego2014impact-f2
+    policy_case_id: bellego2014impact-pc1
+    research_question: "Does cluster support leverage private R&D or only substitute public money?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: no_detectable_effect
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "The extra R&D roughly equalled the extra public support members received in 2009 (44 thousand euros direct aid and 53 thousand euros CIR); privately financed R&D did not change significantly. Public money was additional (no crowding out) but did not crowd in private spending."
+    mechanism: "Grants and tax credits covered the added projects; firms did not commit more own funds."
+    conditions: "Stacked direct grants and tax credit."
+    limitations: "Short horizon to 2009; private-spending effect imprecise."
+    design_features_tested: [{feature: generosity, result: "Stacking of grants and CIR meant public funds financed nearly all the extra R&D."}]
+    source_location: "Table 7 (financing rows), p. 80; text, pp. 79-80"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bellego2014impact-f3
+    policy_case_id: bellego2014impact-pc1
+    research_question: "Did cluster membership raise innovation outputs or sales?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "No effect on patent filings or on turnover was detectable by 2009; the effect of membership over 2006-2009 appears limited to extra R&D spending without commercial results yet."
+    mechanism: "R&D concentrated in experimental development may take longer to yield sales; SMEs patent rarely."
+    conditions: "Up to four years after entry."
+    limitations: "Short window; patents are a weak output measure for SMEs."
+    design_features_tested: []
+    source_location: "Table 7 (Autres indicateurs d'activité), p. 80; text, p. 81"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bellego2014impact-f4
+    policy_case_id: bellego2014impact-pc1
+    research_question: "Does cluster support create skilled jobs or just raise researchers' pay?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Extra R&D went into more R&D staff rather than higher pay: about 0.9 full-time R&D jobs per firm in 2009 (5.6 percent of their R&D employment), about 980 FTE across all members, with no significant effect on researcher pay."
+    mechanism: "Subsidy financed hiring, not wage bidding for scarce researchers."
+    conditions: "As above."
+    limitations: "Small absolute effects; gross jobs within members, not net of displacement."
+    design_features_tested: []
+    source_location: "Table 7 (Emploi et salaire), p. 80; text, p. 81"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: bellego2014impact-f5
+    policy_case_id: bellego2014impact-pc1
+    research_question: "Which firms and places does a cluster policy reach?"
+    pillar: institutions
+    outcome_id: regional_impact
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Joining was predicted by prior use of aid (JEI status, CIR amounts), size, investment, skilled staff and French group headship, and by R&D density near the firm; but participation was lowest where R&D was dense and diversified (Paris, Lyon), places already organised before the policy."
+    mechanism: "Firms already familiar with support systems self-select into new schemes; clusters add least where networks already exist."
+    conditions: "Voluntary membership schemes layered on existing aid."
+    limitations: "Probit on observables; descriptive of take-up, not of impact by place."
+    design_features_tested: [{feature: geographic_restriction, result: "Take-up rose with local R&D density but fell in the densest diversified metros."}]
+    source_location: "Tables 5 and 6, pp. 77-78; text, pp. 77-78"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: bellego2014impact-f6
+    policy_case_id: bellego2014impact-pc1
+    research_question: "Can a cluster instrument be evaluated separately from concurrent R&D tax incentives?"
+    pillar: institutions
+    outcome_id: tax_expenditure
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Nearly half of the 2009 increase in members' R&D seems to have been financed by extra indirect aid (CIR and JEI); members' CIR take-up rose faster than matched firms'. The authors could not separate the cluster effect from the 2008 CIR reform and conclude that controlling for interactions between aid schemes is a precondition for evaluating cluster policy."
+    mechanism: "Direct project grants cover only part of project costs, and the subsidised projects then qualify for the tax credit, so instruments stack."
+    conditions: "Concurrent large expansion of an R&D tax credit."
+    limitations: "Interaction is documented, not separately identified."
+    design_features_tested: [{feature: generosity, result: "Grant plus tax-credit stacking drove much of the measured effect."}]
+    source_location: "Table 7 (CIR rows), p. 80; concluding section, p. 81"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: bellego2014impact-e1
+    finding_id: bellego2014impact-f1
+    outcome_measure: "Total R&D expenditure per firm"
+    treatment_measure: "Cluster membership (firms already in a cluster by that year)"
+    estimate: 116
+    unit: "thousand euros per firm, 2009"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "2,847 observations, of which 824 cluster firms (2009)"
+    estimation_method: "Propensity-score matching with differences-in-differences"
+    specification: "Average effect on treated, 2009 column"
+    time_horizon: "Up to four years after entry"
+    baseline: "About 7.3 percent of 2005 mean R&D spending (p. 79)"
+    geography: FRA
+    technology: manufacturing_general
+    transferability: "Independent SMEs and mid-sized firms."
+    source_location: "Table 7, row dépense totale en R&D, 2009 column, p. 80"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 7, row dépense totale en R&D, 2009 column, p. 80"
+  - estimate_id: bellego2014impact-e2
+    finding_id: bellego2014impact-f2
+    outcome_measure: "R&D expenditure excluding subsidies, CIR and JEI (privately financed)"
+    treatment_measure: "Cluster membership"
+    estimate: 15
+    unit: "thousand euros per firm, 2009"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "2,847 observations, of which 824 cluster firms (2009)"
+    estimation_method: "Propensity-score matching with differences-in-differences"
+    specification: "2009 column"
+    time_horizon: "Up to four years after entry"
+    baseline: ""
+    geography: FRA
+    technology: manufacturing_general
+    transferability: "As above."
+    source_location: "Table 7, row dépense en R&D hors subventions, CIR et JEI, 2009 column, p. 80"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 7, row dépense en R&D hors subventions, CIR et JEI, 2009 column, p. 80"
+  - estimate_id: bellego2014impact-e3
+    finding_id: bellego2014impact-f3
+    outcome_measure: "Turnover (chiffre d'affaires) per firm"
+    treatment_measure: "Cluster membership"
+    estimate: 138
+    unit: "thousand euros per firm, 2009"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "2,847 observations, of which 824 cluster firms (2009)"
+    estimation_method: "Propensity-score matching with differences-in-differences"
+    specification: "2009 column"
+    time_horizon: "Up to four years after entry"
+    baseline: ""
+    geography: FRA
+    technology: manufacturing_general
+    transferability: "As above."
+    source_location: "Table 7, row chiffre d'affaires, 2009 column, p. 80"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 7, row chiffre d'affaires, 2009 column, p. 80"
+  - estimate_id: bellego2014impact-e4
+    finding_id: bellego2014impact-f4
+    outcome_measure: "R&D employment per firm"
+    treatment_measure: "Cluster membership"
+    estimate: 0.9
+    unit: "full-time-equivalent R&D jobs per firm, 2009"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "2,847 observations, of which 824 cluster firms (2009)"
+    estimation_method: "Propensity-score matching with differences-in-differences"
+    specification: "2009 column"
+    time_horizon: "Up to four years after entry"
+    baseline: "5.6 percent of members' R&D employment (p. 81)"
+    geography: FRA
+    technology: manufacturing_general
+    transferability: "As above."
+    source_location: "Table 7, row emploi consacré à la R&D, 2009 column, p. 80"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 7, row emploi consacré à la R&D, 2009 column, p. 80"

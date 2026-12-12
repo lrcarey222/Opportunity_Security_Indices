@@ -1,0 +1,257 @@
+study:
+  study_id: probst2020shortterm
+  title: "The short-term costs of local content requirements in the Indian solar auctions"
+  authors: ["Probst, Benedict", "Anatolitis, Vasilios", "Kontoleon, Andreas", "Diaz Anadon, Laura"]
+  year: 2020
+  journal_or_publisher: "Nature Energy 5(11): 842-850"
+  doi: "10.1038/s41560-020-0677-7"
+  working_paper_id: ""
+  url: "https://www.repository.cam.ac.uk/handle/1810/308231"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Author accepted manuscript and Supplementary Information, Apollo (Cambridge) repository, the version read", url: "https://doi.org/10.17863/cam.55321", relation: accepted_manuscript}
+  summary: >-
+    Exploits the fact that India ran solar PV auctions with and without local content requirements in parallel in
+    2014-2017, open to the same firms, to estimate what the requirement cost. Correcting for firms' self-selection
+    into LCR auctions with a Heckman model, LCR bids were about 6 percent higher per kWh, implying modules roughly 14
+    percent dearer than imports and a public cost of tens of millions of dollars per GW. LCR projects were built at
+    the same rate as others. Indicator trends show domestic module output and Indian solar patenting rose, but the
+    authors cannot attribute these to the policy, and Indian exports did not grow while the cost gap with imports
+    persisted. The policy ended in 2017 after a WTO ruling, so only short-run effects are observable.
+  research_designs: [natural_experiment, observational_regression, descriptive_statistics, calibrated_model]
+  primary_design: natural_experiment
+  pillars: [tools]
+  themes: [additionality]
+  countries: [IND]
+  technologies: [solar]
+  study_period: "2014-2017 (auctions); indicators 2010-2019"
+  funding_conflicts: "Not reported in the sections of the accepted manuscript read."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.repository.cam.ac.uk/handle/1810/308231"
+    - "https://www.repository.cam.ac.uk/bitstreams/c1eb3646-13f4-45ea-a108-4cdde955b0aa/download"
+    - "https://www.repository.cam.ac.uk/bitstreams/26c0bb81-05f2-4359-80a5-de405c24514c/download"
+    - "https://api.openalex.org/works/doi:10.1038/s41560-020-0677-7"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex (green OA). Read the author accepted manuscript (Word file) from the Cambridge Apollo repository: abstract, results sections, Tables 1-2, Figures 3-4 captions, discussion. The AAM has no page numbers, so locations cite tables, figures and section headings of the published article structure."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Parallel auctions give a credible comparison, but firms choose which auction to enter."}
+    identification_strategy: {rating: moderate, note: "Heckman two-step selection correction; exclusion restriction relies on firm characteristics."}
+    measurement_quality: {rating: high, note: "Bid prices from official auction results; module cost premium is derived, not observed."}
+    counterfactual_credibility: {rating: moderate, note: "Non-LCR auctions differ in size and location in some rounds (notably 2017)."}
+    sample_coverage: {rating: moderate, note: "About 60 percent of central-government auctions; those without a parallel counterfactual dropped."}
+    statistical_uncertainty: {rating: high, note: "LCR coefficient precise and stable across specifications."}
+    robustness: {rating: moderate, note: "All bids versus awarded bids and supplementary checks; few firms bid only in LCR auctions."}
+    external_validity: {rating: low, note: "Emerging-economy late entrant facing Chinese module competition; short window."}
+    transparency_reproducibility: {rating: high, note: "Dataset available from the journal; methods described."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: high, note: "Direct evidence on the cost and limited short-run capability gains of local content rules."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Indian manufacturers self-selected into LCR auctions (Table 1); Heckman correction depends on model."}
+    policy_endogeneity: {level: low, note: "LCR share set by programme design rather than bid prices."}
+    reverse_causality: {level: low, note: "Bids cannot cause auction type."}
+    omitted_variables: {level: some_concerns, note: "Financing costs and project risk may differ by auction type; assumed away for the module calculation."}
+    pre_trend_violation: {level: not_applicable, note: "Cross-sectional comparison within auction rounds."}
+    anticipation_effects: {level: low, note: "Auction rules known to all bidders."}
+    treatment_heterogeneity: {level: some_concerns, note: "2017 round shows convergence under different auction conditions."}
+    spillovers_to_controls: {level: some_concerns, note: "Same firms bid in both auction types."}
+    survivorship_bias: {level: low, note: "Realisation tracked for all awarded bids."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: some_concerns, note: "Fiscal cost relies on NPV assumptions (10 percent discount rate, 25-year life)."}
+  us_applicability: {rating: moderate, note: "Relevant to IRA domestic content bonuses and procurement preferences, but India's position as a late entrant against Chinese suppliers differs from US conditions."}
+
+policy_cases:
+  - policy_case_id: probst2020shortterm-pc1
+    program: "Domestic content requirement category in JNNSM Phase II solar auctions"
+    instrument_ids: [local_content_requirement, competitive_auction]
+    objective: "Develop domestic solar cell and module manufacturing while procuring solar power."
+    rationales: [learning_externalities, supply_chain_resilience]
+    rationale_evidence: "Assumed by the policy; the study measures costs and only tracks indicators of benefits."
+    barriers: [limited_production_experience, insufficient_scale, foreign_trade_distortion]
+    country: IND
+    geographic_scale: national
+    technologies: [solar]
+    supply_chain_nodes: [Components, Assembly, Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "PV mature globally; Indian cell and module manufacturing lagged international (mostly Chinese) suppliers on scale and cost."
+    implementation_period: "2014-2017 (abolished 2017 after WTO ruling)"
+    policy_intensity: "All cells and modules for LCR-category projects had to be made in India."
+    eligibility: "Any developer could bid in LCR and open auctions."
+    conditionality: "Domestic sourcing of cells and modules."
+    design_features: [domestic_content, competitive_allocation, duration]
+    complementary_policies: "Viability gap funding for auction winners; later safeguard duties on imported cells and modules."
+    institutional_arrangements: "Auctions run by SECI and NTPC under the National Solar Mission."
+
+findings:
+  - finding_id: probst2020shortterm-f1
+    policy_case_id: probst2020shortterm-pc1
+    research_question: "How much did local content requirements raise the cost of solar power?"
+    pillar: tools
+    outcome_id: system_costs
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "After correcting for self-selection, LCR bids were about 5-6 percent higher per kWh than comparable open-auction bids (about 6 percent among awarded bids)."
+    mechanism: "Domestic modules were more expensive than imported ones."
+    conditions: "Parallel LCR and open auctions 2014-2017, same bidders eligible for both."
+    limitations: "Heckman correction relies on firm characteristics as selection variables; pooled OLS gives larger estimates."
+    design_features_tested: [{feature: domestic_content, result: "Domestic content condition raised procurement cost by about 6 percent per kWh."}]
+    source_location: "Table 2, cols. 2-5 and 7-10; Results section 'Increases in the cost of solar power in India due to LCRs'"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 2 (LCR 0.053-0.059 all bids with time effects; 0.060-0.061 awarded bids) and abstract (about 6 percent)."
+  - finding_id: probst2020shortterm-f2
+    policy_case_id: probst2020shortterm-pc1
+    research_question: "What was the fiscal cost and implied module price premium of the requirement?"
+    pillar: tools
+    outcome_id: net_fiscal_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "The bid premium implies domestic modules about 14 percent dearer than imports and a public cost of about $69-88 million per GW of LCR capacity ($55-70 million for the 0.8 GW studied)."
+    mechanism: "Government covers the gap between awarded bids and retail power prices."
+    conditions: "Assumes price gap is entirely module cost (module = 42 percent of project cost) and a 10 percent discount rate."
+    limitations: "Derived calculation, not an observed module price."
+    design_features_tested: []
+    source_location: "Figure 3 and caption; Results section on government cost; Methods (NPV model)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed in Results (14 percent = 6 percent / 42 percent module share; 69-88 million USD per GW; 55-70 million for 0.8 GW) and Methods NPV."
+  - finding_id: probst2020shortterm-f3
+    policy_case_id: probst2020shortterm-pc1
+    research_question: "Did local content rules delay or derail deployment?"
+    pillar: tools
+    outcome_id: construction
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: descriptive
+    principal_result: "About 97 percent of awarded projects were built in both LCR and open auctions, so no difference in realisation rates was found, unlike evidence from Brazilian wind auctions."
+    mechanism: ""
+    conditions: "114 awarded bids."
+    limitations: "Completion time, quality and capacity factors not examined."
+    design_features_tested: []
+    source_location: "Results section on realisation rates (paragraph after Figure 3)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: probst2020shortterm-f4
+    policy_case_id: probst2020shortterm-pc1
+    research_question: "Did domestic manufacturing and innovation increase under the requirement?"
+    pillar: tools
+    outcome_id: production_capacity
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Output of the five largest Indian module makers rose about six-fold (0.2 to 1.2 GW) in 2014-2018 and Indian solar patenting grew, while imports grew seven-fold. The authors say the manufacturing rise is hard to attribute solely to the LCR but difficult to explain without it; patenting growth continues a trend that began before the policy."
+    mechanism: "Protected demand for domestic modules."
+    conditions: "Short window; LCR projects were a small share of the market."
+    limitations: "Indicator trends without counterfactual."
+    design_features_tested: []
+    source_location: "Figure 4a-c; Results section on short-term benefits"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: corrected: the authors do not say they cannot attribute manufacturing growth to the LCR; they say it is hard to attribute solely to the LCR but difficult to explain without it. Only the patenting trend is described as pre-dating the policy. Domestic market share null split out as f6."
+  - finding_id: probst2020shortterm-f5
+    policy_case_id: probst2020shortterm-pc1
+    research_question: "Did the requirement make Indian manufacturers internationally viable?"
+    pillar: tools
+    outcome_id: exports
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: descriptive
+    principal_result: "Indian solar exports did not rise over the study period and the roughly 14 percent cost gap with imported modules did not narrow, although Indian module costs fell at the same rate as international ones."
+    mechanism: "Protected output served the domestic market only."
+    conditions: "2014-2018; requirement ended 2017."
+    limitations: "Exports may be a long-run outcome; descriptive only."
+    design_features_tested: [{feature: duration, result: "Three years of protection did not close the cost gap or create exports."}]
+    source_location: "Figure 4d; Discussion section"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed in Results (Figure 4d, exports did not increase) and Discussion (14 percent gap unchanged; same 60 percent relative cost decline)."
+  - finding_id: probst2020shortterm-f6
+    policy_case_id: probst2020shortterm-pc1
+    research_question: "Did the requirement reduce India's dependence on imported modules?"
+    pillar: tools
+    outcome_id: dependency_reduction
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: descriptive
+    principal_result: "Imports grew about seven-fold (1.3 to 9.3 GW) in 2014-2018 against a six-fold rise in output of the five largest domestic makers, and the authors state that Indian firms did not increase their domestic market share over the period."
+    mechanism: "LCR auctions were a small share of a fast-growing market supplied mainly by cheaper imports."
+    conditions: "Three-year window; LCR applied only to a subset of central auctions."
+    limitations: "Indicator trends without counterfactual; split out by the second-pass check from f4, whose positive manufacturing headline hid this null."
+    design_features_tested: [{feature: domestic_content, result: "A partial domestic content requirement did not raise domestic market share in the short run."}]
+    source_location: "Abstract; Results section on market share (Figure 4c)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "Added by AI second-pass check 2026-12-09 from abstract and Figure 4c text; needs independent check."
+
+effect_estimates:
+  - estimate_id: probst2020shortterm-e1
+    finding_id: probst2020shortterm-f1
+    outcome_measure: "Log bid price (real 2014 INR/kWh), all bids"
+    treatment_measure: "Auction subject to local content requirement (0/1)"
+    estimate: 0.059
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.015
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "277 bids"
+    estimation_method: "Heckman two-step selection model"
+    specification: "Full specification (col. 5): time effects, cumulative experience, offtaker, solar park, competition, irradiation"
+    time_horizon: "Auctions 2014-2017"
+    baseline: "Open (non-LCR) auctions"
+    geography: IND
+    technology: solar
+    transferability: "Late-entrant module manufacturing facing low-cost imports."
+    source_location: "Table 2, col. 5 (accepted manuscript)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 2 col. 5: 0.059 (0.015), N 277, Heckman with time effects; time effects added to specification."
+  - estimate_id: probst2020shortterm-e2
+    finding_id: probst2020shortterm-f1
+    outcome_measure: "Log bid price (real 2014 INR/kWh), awarded bids"
+    treatment_measure: "Auction subject to local content requirement (0/1)"
+    estimate: 0.061
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.010
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "114 awarded bids"
+    estimation_method: "Heckman two-step selection model"
+    specification: "Full specification (col. 10)"
+    time_horizon: "Auctions 2014-2017"
+    baseline: "Open (non-LCR) auctions"
+    geography: IND
+    technology: solar
+    transferability: ""
+    source_location: "Table 2, col. 10 (accepted manuscript)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 2 col. 10: 0.061 (0.010), N 114."

@@ -1,0 +1,238 @@
+study:
+  study_id: buffie2025iraa
+  title: "IRA Tax Credit Repeal in the FY2025 Reconciliation Law: Part 1"
+  authors: ["Buffie, Nicholas E."]
+  year: 2025
+  journal_or_publisher: "Congressional Research Service, Insight IN12624"
+  doi: ""
+  working_paper_id: "CRS IN12624 (version 2)"
+  url: "https://www.congress.gov/crs_external_products/IN/PDF/IN12624/IN12624.2.pdf"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A short December 2025 CRS explainer on what the FY2025 reconciliation law (the One Big Beautiful Bill Act, P.L.
+    119-21) did to the IRA's clean-electricity and clean-manufacturing tax credits. Its distinctive contribution is a
+    side-by-side of JCT's May 2023 estimates of full IRA repeal with JCT's July 2025 scores of the enacted changes,
+    credit by credit, over a common FY2026-2033 window. It shows that the technology-neutral clean electricity credits
+    were cut hard, legacy wind and solar credits and the existing-nuclear credit were left alone, carbon capture was made
+    more generous, and the advanced manufacturing production credit (45X) was roughly halved rather than repealed. CRS
+    warns that the two sets of JCT estimates are not strictly comparable; the fact that the 2025 savings on one credit
+    exceed the 2023 full-repeal estimate is itself evidence of how unstable scores of uncapped credits are.
+  research_designs: [descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [institutions, tools]
+  themes: [political_economy]
+  countries: [USA]
+  technologies: [clean_energy_general, solar, wind, nuclear, batteries, critical_minerals]
+  study_period: "FY2026-FY2033 (scoring window); IRA 2022 to OBBBA July 2025"
+  funding_conflicts: "Nonpartisan congressional research staff; no funding conflicts. Figures are compiled from JCT (JCX-7-23, JCX-35-25) and Tax Notes."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.congress.gov/crs_external_products/IN/PDF/IN12624/IN12624.2.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-137, wave 3 batch AD. Official PDF (version 2, dated December 12, 2025) downloaded from congress.gov, converted with pdftotext -layout and read in full (3 pages of text). Author identified from the Author Information box. Batch hint said 2025, confirmed. study_id carries suffix 'a' because Part 2 (IN12625) has the same author, year and first title word; Part 2 is buffie2025irab."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Compilation of official scores; no causal claims."}
+    identification_strategy: {rating: not_applicable, note: "No identification; secondary reporting of JCT estimates."}
+    measurement_quality: {rating: moderate, note: "Faithful transcription of JCT numbers, but the two vintages use different methods, data and baselines, as CRS itself warns."}
+    counterfactual_credibility: {rating: low, note: "2023 full-repeal and 2025 partial-repeal scores rest on different baselines; the comparison is indicative only."}
+    sample_coverage: {rating: moderate, note: "Covers the electricity and manufacturing credits; vehicles, buildings and fuels are in Part 2."}
+    statistical_uncertainty: {rating: low, note: "Point estimates without ranges."}
+    robustness: {rating: low, note: "CRS shows one comparison is internally inconsistent (2025 savings exceed 2023 full-repeal cost for the clean electricity investment credit)."}
+    external_validity: {rating: low, note: "Specific to US 2025 legislation."}
+    transparency_reproducibility: {rating: high, note: "Sources cited line by line; JCT documents are public, though JCT models are not."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; nonpartisan CRS."}
+    neis_relevance: {rating: high, note: "Direct evidence on how much of the US clean-manufacturing credit survived the 2025 reversal."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No sample."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No regression."}
+    pre_trend_violation: {level: not_applicable, note: "No panel comparison."}
+    anticipation_effects: {level: some_concerns, note: "Construction-start deadlines invite pull-forward that the scores treat through unpublished assumptions."}
+    treatment_heterogeneity: {level: not_applicable, note: "Line-item aggregates."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit sample."}
+    publication_bias: {level: low, note: "Covers all credits in scope, including those not cut."}
+    model_dependence: {level: high, note: "All figures are JCT model outputs with unpublished take-up assumptions."}
+  us_applicability: {rating: high, note: "Directly about US credits; evidence on durability and fiscal scoring, not on outcomes."}
+
+policy_cases:
+  - policy_case_id: buffie2025iraa-pc1
+    program: "IRA clean electricity (45, 48, 45Y, 48E, 45U, 45Q) and clean manufacturing (45X, 48C) tax credits as modified by the FY2025 reconciliation law"
+    legislation: ["IRA 45X", "IRA 48C", "IRA 45Y", "IRA 48E", "IRA 45U", "IRA 45Q", "OBBBA (P.L. 119-21)"]
+    instrument_ids: [production_tax_credit, investment_tax_credit]
+    objective: "IRA: clean electricity deployment and a domestic clean-energy component manufacturing base; OBBBA: reduce cost and impose foreign-entity restrictions."
+    rationales: [environmental_externalities, supply_chain_resilience]
+    rationale_evidence: "Not assessed; CRS reports legislative changes and scores only."
+    barriers: [operating_cost_disadvantage, regulatory_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [solar, wind, nuclear, batteries, critical_minerals, clean_energy_general]
+    supply_chain_nodes: [Refining, Components, Deployment]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Mixes mature deployment technologies with earlier-stage US component manufacturing; CRS does not distinguish."
+    implementation_period: "IRA from 2023; OBBBA enacted July 2025: wind and solar must begin construction before July 5, 2026 or be in service before 2028; faster 45X phase-out for wind components and critical minerals"
+    policy_intensity: "JCT July 2025: OBBBA cuts 45X cost by $48.8 billion over FY2026-2033 against a May 2023 full-repeal estimate of $100.8 billion (p. 3)"
+    eligibility: ""
+    conditionality: "Foreign-entity restrictions added to 45X, 45Y, 48E, 45U and 45Q; limits on double-counting integrated components under 45X"
+    design_features: [sunset_clause, predictability, foreign_investment_treatment]
+    complementary_policies: "48C ($10 billion, fully allocated by January 2025, unaffected by OBBBA); 45X extended to metallurgical coal at 2.5 percent of production costs"
+    institutional_arrangements: "Budget reconciliation; JCT scores; CRS compares vintages"
+
+findings:
+  - finding_id: buffie2025iraa-f1
+    policy_case_id: buffie2025iraa-pc1
+    research_question: "How much of the US clean-manufacturing production credit survived the 2025 reversal?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "The 2025 law kept 45X but accelerated its phase-out for wind components and critical minerals, barred double-counting of integrated components, added foreign-entity restrictions and extended it to metallurgical coal. JCT scores this as cutting 45X cost by $48.8 billion over FY2026-2033, against $100.8 billion for outright repeal in 2023, so roughly half the projected support remains."
+    mechanism: "Partial retrenchment: the supply-side manufacturing credit fared better than demand-side and electricity credits."
+    conditions: "Comparison across JCT vintages with different methods and baselines; CRS calls it approximate."
+    limitations: "Revenue scores only; no evidence on how much manufacturing capacity is affected."
+    design_features_tested: [{feature: foreign_investment_treatment, result: "Foreign-entity restrictions bundled into the cut."}, {feature: sunset_clause, result: "Earlier phase-out for wind components and critical minerals."}]
+    source_location: "p. 3, section 'Clean Energy Parts Manufacturing and Industrial Processes', last paragraph"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: buffie2025iraa-f2
+    policy_case_id: buffie2025iraa-pc1
+    research_question: "How durable were the IRA's technology-neutral clean electricity credits?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The new technology-neutral clean electricity credits were the main target: wind and solar must start construction by July 5, 2026 or be in service before 2028, and JCT scores the clean electricity investment credit restrictions alone at $136.7 billion of savings over FY2026-2033. Legacy wind and solar credits for projects begun before 2025 were left untouched."
+    mechanism: "Construction-start and placed-in-service deadlines for wind and solar under the successor credits, plus foreign-entity restrictions for all recipients."
+    conditions: "Other zero-emission technologies (e.g., nuclear, geothermal) keep full credits if construction starts before 2033."
+    limitations: "Score magnitudes depend on JCT take-up assumptions."
+    design_features_tested: [{feature: technology_neutrality, result: "Technology-neutral credit was cut for wind and solar but not for other zero-emission sources."}, {feature: predictability, result: "Open-ended credit window replaced by near-term deadlines within three years."}]
+    source_location: "p. 2, paragraphs 1-3 and Table 1"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: buffie2025iraa-f3
+    policy_case_id: buffie2025iraa-pc1
+    research_question: "How reliable are official fiscal-cost estimates of uncapped industrial tax credits?"
+    pillar: institutions
+    outcome_id: tax_expenditure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "JCT's 2025 estimate of savings from merely restricting the clean electricity investment credit ($136.7 billion) exceeds its 2023 estimate of the saving from repealing that credit outright ($90.5 billion). CRS notes this is impossible on a fixed method, so it reflects upward revisions in JCT's expected cost of the credit between 2023 and 2025."
+    mechanism: "Uncapped credits are re-scored as take-up, prices and methods change; the scored cost is not a budget."
+    conditions: "Same JCT scorekeeper, two vintages, same FY2026-2033 window."
+    limitations: "CRS attributes the gap to methods, data and/or assumptions without decomposing it."
+    design_features_tested: []
+    source_location: "p. 2, paragraph before Table 1, and Table 1"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: buffie2025iraa-f4
+    policy_case_id: buffie2025iraa-pc1
+    research_question: "Was the reversal uniform across technologies?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "The reversal was selective: the existing-nuclear production credit was not cut (against a $24.9 billion repeal estimate in 2023), carbon-oxide sequestration was made more generous at a cost of $10.9 billion, and the fully allocated $10 billion 48C manufacturing investment credit was left in place apart from a bar on re-allocating revoked credits."
+    mechanism: "Political coalitions shielded nuclear and carbon capture while cutting wind and solar."
+    conditions: "FY2026-2033 window."
+    limitations: "Scores only; no outcome evidence."
+    design_features_tested: [{feature: technology_neutrality, result: "Support became less technology-neutral after the reversal."}]
+    source_location: "p. 2, Table 1 rows for Zero-Emission Nuclear Power Production Credit and Carbon Oxide Sequestration; p. 3, QAEPC paragraph"
+    strategic_choices: [preserve, watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: buffie2025iraa-e1
+    finding_id: buffie2025iraa-f1
+    outcome_measure: "Reduction in federal expenditure on the Advanced Manufacturing Production Credit (45X) from OBBBA changes"
+    treatment_measure: "OBBBA modifications to 45X (as enacted)"
+    estimate: 48.8
+    unit: "billion USD, FY2026-2033 total; positive = lower expenditure"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "JCT conventional estimate (JCX-35-25) as reported by CRS; a modelled score, recorded as a descriptive figure from a compilation"
+    specification: "Present-law baseline of July 2025"
+    time_horizon: "FY2026-2033"
+    baseline: "Present law before OBBBA"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Window differs from JCX-35-25's FY2025-2034 total (about $50.0 billion)."
+    source_location: "p. 3, last paragraph of 'Clean Energy Parts Manufacturing and Industrial Processes'"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 3, Advanced Manufacturing Production Credit paragraph (JCT: OBBBA reduces 45X expenditures by USD 48.8 bn, FY2026-FY2033)"
+  - estimate_id: buffie2025iraa-e2
+    finding_id: buffie2025iraa-f1
+    outcome_measure: "Reduction in federal expenditure from outright repeal of 45X"
+    treatment_measure: "Full repeal of 45X (JCT estimate, May 2023)"
+    estimate: 100.8
+    unit: "billion USD, FY2026-2033 total; positive = lower expenditure"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "JCT conventional estimate (JCX-7-23) as reported by CRS"
+    specification: "May 2023 baseline"
+    time_horizon: "FY2026-2033"
+    baseline: "Present law in May 2023"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Compare with the $31 billion FY2022-2031 enactment score (tigta2024review-e1) only with the different windows in view."
+    source_location: "p. 3, last paragraph of 'Clean Energy Parts Manufacturing and Industrial Processes'"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 3, same paragraph (JCT May 2023: outright repeal would reduce expenditures by USD 100.8 bn; costs fall by about half)"
+  - estimate_id: buffie2025iraa-e3
+    finding_id: buffie2025iraa-f3
+    outcome_measure: "Projected fiscal savings from OBBBA restrictions on the Clean Electricity Investment Tax Credit (48E)"
+    treatment_measure: "OBBBA modifications (July 2025, as enacted)"
+    estimate: 136.7
+    unit: "billion USD, FY2026-2033 total"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "JCT conventional estimate (JCX-35-25) as tabulated by CRS"
+    specification: "Compare with $90.5 billion for full repeal in JCX-7-23 (same row)"
+    time_horizon: "FY2026-2033"
+    baseline: "Present law in July 2025"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Vintages not strictly comparable (CRS caveat)."
+    source_location: "p. 2, Table 1, Clean Electricity Investment Tax Credit row"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, p. 2 (Clean Electricity Investment Tax Credit: IRA repeal USD 90.5 bn, OBBBA modifications USD 136.7 bn, FY2026-FY2033; CRS flags the comparison as imperfect)"

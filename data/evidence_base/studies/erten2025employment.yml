@@ -1,0 +1,288 @@
+study:
+  study_id: erten2025employment
+  title: "Employment Impacts of the CHIPS Act"
+  authors: ["Erten, Bilge", "Stiglitz, Joseph E.", "Verhoogen, Eric"]
+  year: 2025
+  journal_or_publisher: "Brookings Papers on Economic Activity, Fall 2025"
+  doi: ""
+  working_paper_id: "NBER w34625"
+  url: "https://www.brookings.edu/articles/employment-impacts-of-the-chips-act"
+  publication_status: journal_article
+  peer_review_status: editor_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 34625 (January 2026)", url: "https://doi.org/10.3386/w34625", relation: earlier_working_paper}
+    - {label: "IZA Discussion Paper 18334", url: "", relation: earlier_working_paper}
+  summary: >-
+    The first county-level ex-post evaluation of the CHIPS and Science Act's labour-market effects. Using quarterly QCEW
+    county-by-industry employment, the authors run two difference-in-differences comparisons (counties with existing
+    semiconductor facilities versus other high-tech counties; fab counties versus non-fab semiconductor counties), with
+    simple DiD and synthetic DiD estimators. Semiconductor employment in treated counties rose by roughly 12 percent relative
+    to controls, starting when the precursor USICA bill passed the Senate in 2021, before any CHIPS money flowed (grants
+    began disbursing in late 2024). Nonresidential construction also rose. Effects on upstream supplier employment are not
+    robust across designs, wage effects are imprecise in the preferred design, and total county employment and county GDP
+    show no clear effect. National scaling is back-of-the-envelope. The study measures announcement and anticipation effects,
+    not the effect of disbursed subsidies, and it does not estimate cost per job, output, productivity or welfare.
+  research_designs: [difference_in_differences, synthetic_control, event_study]
+  primary_design: difference_in_differences
+  pillars: [tools, sectors]
+  themes: [place_based, additionality]
+  countries: [USA]
+  technologies: [semiconductors]
+  study_period: "2015Q1-2024 (QCEW quarterly; treatment from 2021Q3)"
+  funding_conflicts: "Alfred P. Sloan Foundation grant G-2023-21088 and Columbia's Center for Political Economy Firms and Industrial Policy Idea Lab funded the paper (p. 1 disclosure). Stiglitz is a prominent public advocate of industrial policy."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.brookings.edu/articles/employment-impacts-of-the-chips-act", "https://www.brookings.edu/wp-content/uploads/2025/09/1_Erten_Stiglitz_Verhoogen_17465-JHUP_BPEA-Fall-2025-WEB-1.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located from the wave-2 batch list; Brookings landing page linked the BPEA conference-draft PDF (Fall 2025), which was read via pdftotext: abstract, Tables 2-5 (pp. 26-31), Section V (pp. 34-37). Published version takes precedence over NBER w34625 and IZA DP 18334. BPEA papers are editor- and discussant-reviewed rather than conventionally refereed."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Two comparison designs and two estimators agree on semiconductor employment; treated counties are not randomly selected and the shock is announcement-driven."}
+    identification_strategy: {rating: moderate, note: "County DiD/SDID with event-study pre-trends; identification rests on high-tech or fabless counties being a valid counterfactual during a post-pandemic chip boom."}
+    measurement_quality: {rating: moderate, note: "QCEW is administrative and near-complete, but county-industry cells are suppressed in places and treatment is exposure, not dollars received."}
+    counterfactual_credibility: {rating: moderate, note: "Control counties differ in industry mix; the 2021-22 global chip shortage could raise semiconductor employment in treated counties independent of the Act."}
+    sample_coverage: {rating: high, note: "All US counties with semiconductor or comparable high-tech employment."}
+    statistical_uncertainty: {rating: moderate, note: "Core employment estimates significant at 1 percent; wage, input-supplier, total employment and GDP estimates imprecise."}
+    robustness: {rating: moderate, note: "Semiconductor and construction results robust across both designs; upstream supplier effect flips sign between designs (Table 5)."}
+    external_validity: {rating: moderate, note: "Short-run anticipation effects of one capital-intensive sector programme; steady-state effects unknown."}
+    transparency_reproducibility: {rating: moderate, note: "Public QCEW data and documented specifications; replication package not checked."}
+    conflicts_of_interest: {rating: moderate, note: "Foundation and industrial-policy lab funding; one author a public advocate. No firm funding."}
+    neis_relevance: {rating: high, note: "Direct ex-post evidence on the flagship US semiconductor programme."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Treatment defined by pre-existing semiconductor presence, which correlates with exposure to the 2021-22 chip cycle."}
+    policy_endogeneity: {level: some_concerns, note: "Firms lobbied for CHIPS and announced projects where they planned to expand."}
+    reverse_causality: {level: low, note: "Treatment fixed by pre-period facility locations."}
+    omitted_variables: {level: some_concerns, note: "Global semiconductor demand shock coincides with treatment timing."}
+    pre_trend_violation: {level: low, note: "Event-study pre-period coefficients flat in the SDID figures (Figs. 6-7)."}
+    anticipation_effects: {level: high, note: "Effects start at USICA Senate passage, before enactment and well before disbursement; the estimate is an announcement effect by construction."}
+    treatment_heterogeneity: {level: some_concerns, note: "Average per-county effects pool very different projects; mega-site counties may differ (see Wu and Liu 2026)."}
+    spillovers_to_controls: {level: some_concerns, note: "Authors argue spillovers are small but cannot observe migration (Section V)."}
+    survivorship_bias: {level: low, note: "County panel, not firm survivors."}
+    publication_bias: {level: unclear, note: "High-profile early evaluation; null outcomes are reported alongside positives."}
+    model_dependence: {level: some_concerns, note: "National totals depend on multiplying per-county effects by county counts and ignore the missing-intercept problem beyond argument."}
+  us_applicability: {rating: high, note: "Evaluates the US programme itself, but only its short-run, pre-disbursement phase."}
+
+policy_cases:
+  - policy_case_id: erten2025employment-pc1
+    program: "CHIPS and Science Act semiconductor incentives (CHIPS for America Fund grants and the 48D advanced manufacturing investment credit), plus the USICA precursor bill"
+    legislation: ["CHIPS Act", "IRC 48D"]
+    instrument_ids: [capital_grant, investment_tax_credit]
+    objective: "Rebuild domestic semiconductor manufacturing for supply-chain security and create jobs."
+    rationales: [supply_chain_resilience, coercion_exposure]
+    rationale_evidence: "Assumed from the legislation; the paper evaluates employment and does not test the security rationale."
+    barriers: [high_upfront_capital, operating_cost_disadvantage]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: transition_retooling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "The US lags Taiwan and Korea at the leading-edge logic node; the policy aims to re-establish domestic leading-edge fabrication."
+    implementation_period: "Announcement from 2021Q3 (USICA Senate passage); enacted August 2022; grant disbursement from late 2024"
+    policy_intensity: "$52.7 billion appropriated (p. 36), plus the 25 percent investment tax credit"
+    eligibility: "Semiconductor fabrication, equipment and materials facilities in the US; grants by application to the CHIPS Program Office."
+    conditionality: "Not analysed in this paper."
+    design_features: [competitive_allocation, generosity]
+    complementary_policies: "Research and workforce provisions of the CHIPS and Science Act; state incentive packages."
+    institutional_arrangements: "Commerce Department CHIPS Program Office awards grants; Treasury administers the credit."
+
+findings:
+  - finding_id: erten2025employment-f1
+    policy_case_id: erten2025employment-pc1
+    research_question: "Did CHIPS raise semiconductor employment in affected places?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Semiconductor production employment rose by about 110 jobs per county (semiconductor vs other high-tech counties) and 180 per fab county (fab vs fabless) relative to controls, around 12 percent of the pre-period mean, in preferred SDID estimates."
+    mechanism: "Firms expanded hiring in anticipation of subsidies once the precursor bill passed the Senate."
+    conditions: "Short run (2021:Q3 to 2025:Q1), counties with pre-existing semiconductor facilities; effect begins before funds are disbursed."
+    limitations: "Announcement effect, not an effect of disbursed dollars; coincides with a global chip-shortage boom; no cost per job computed."
+    design_features_tested: []
+    source_location: "Table 3, cols. 1 and 3, panels A and B, p. 27; text p. 26"
+    strategic_choices: [catch_up, secure]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: estimates confirmed at Table 3 cols. 1, panels A and B, p. 27 and text pp. 26-27 (12.7 and 11.8 percent), but the QCEW sample runs to 2025:Q1 (Section III, p. 13), not 2024; conditions corrected"
+  - finding_id: erten2025employment-f2
+    policy_case_id: erten2025employment-pc1
+    research_question: "Did CHIPS generate local construction employment?"
+    pillar: tools
+    outcome_id: construction
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Nonresidential construction employment rose by roughly 136 jobs per county in the first design and 203 in the second, both significant at 5 percent, consistent with fab construction."
+    mechanism: "Fab and facility construction demand."
+    conditions: "Construction phase of projects; jobs likely temporary."
+    limitations: "Authors note these jobs may last only as long as the construction projects."
+    design_features_tested: []
+    source_location: "Table 5, col. 2, p. 31; Figure 8"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5 col. 2, p. 31 (135.78** and 202.61**) and text p. 31 (Figure 8; construction jobs may be temporary)"
+  - finding_id: erten2025employment-f3
+    policy_case_id: erten2025employment-pc1
+    research_question: "Did CHIPS create upstream supplier and equipment-materials employment locally?"
+    pillar: sectors
+    outcome_id: supplier_capability
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Employment in semiconductor input-supplier sectors rose in the first design but was negative and insignificant in the fab-versus-fabless design; SDID effects on equipment and materials manufacturing were small and insignificant in both designs. The authors draw no strong conclusion."
+    mechanism: "Specialised suppliers may not co-locate in the short run."
+    conditions: "Short run, county-level supplier sectors defined from BEA input-output tables."
+    limitations: "Suppliers may locate outside the treated county; imprecise estimates."
+    design_features_tested: []
+    source_location: "Table 5, col. 1, p. 31; Table 3, col. 2, p. 27; text pp. 30-31"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at text pp. 30-31 (about 54 jobs, significant, in design A; negative and insignificant in fab vs fabless; authors do not draw strong conclusions), Table 5 col. 1, p. 31, and Table 3 col. 2, p. 27 (15.75 and 27.27, insignificant)"
+  - finding_id: erten2025employment-f4
+    policy_case_id: erten2025employment-pc1
+    research_question: "Did CHIPS raise total local employment, output or wages?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Effects on total county employment and county GDP are mixed in sign and statistically insignificant (only a 10 percent-level positive for total employment in the fab design); the preferred-design wage effect is positive but insignificant."
+    mechanism: "The programme is small relative to county economies."
+    conditions: "County aggregates, to 2023 for GDP."
+    limitations: "Low power to detect aggregate effects in large counties."
+    design_features_tested: []
+    source_location: "Table 5, cols. 3-4, p. 31; Table 4 and text p. 28; Section V, p. 36"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: erten2025employment-f5
+    policy_case_id: erten2025employment-pc1
+    research_question: "How large are the national employment gains from CHIPS?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "Scaling per-county effects by the number of treated counties gives about 15,000-16,000 direct semiconductor jobs and 15,000-31,000 indirect jobs; the indirect total sums insignificant coefficients including a negative one."
+    mechanism: "Assumes small spillovers between counties and no macro offset."
+    conditions: "Back-of-the-envelope; the authors stress caveats."
+    limitations: "Missing-intercept problem; aggregate figures are not independently identified; small relative to the funding committed."
+    design_features_tested: []
+    source_location: "Section V, pp. 36-37"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: erten2025employment-e1
+    finding_id: erten2025employment-f1
+    outcome_measure: "Employment in semiconductor production (NAICS 334413), workers per county"
+    treatment_measure: "Semiconductor county x post-USICA (2021Q3+), vs high-tech non-semiconductor counties"
+    estimate: 110.41
+    unit: "jobs per treated county"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 35.19
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "36,941 county-quarters; pre-period treated mean 868.7"
+    estimation_method: "Synthetic difference-in-differences"
+    specification: "Panel A, column 1"
+    time_horizon: "2021Q3-2025Q1"
+    baseline: "Pre-USICA treated mean 868.7 workers"
+    geography: USA
+    technology: semiconductors
+    transferability: "Announcement-phase effect in existing semiconductor counties."
+    source_location: "Table 3, panel A, col. 1, p. 27"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: 110.41 (35.19)***, N 36,941 and mean 868.7 confirmed at Table 3 panel A col. 1, p. 27; time_horizon corrected because the sample ends 2025:Q1 (about 3.75 years post), not about 3 years"
+  - estimate_id: erten2025employment-e2
+    finding_id: erten2025employment-f1
+    outcome_measure: "Employment in semiconductor production (NAICS 334413), workers per county"
+    treatment_measure: "Fab county x post-USICA, vs fabless semiconductor counties"
+    estimate: 180.13
+    unit: "jobs per treated county"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 52.48
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "6,109 county-quarters; pre-period treated mean 1,523.6"
+    estimation_method: "Synthetic difference-in-differences"
+    specification: "Panel B, column 1"
+    time_horizon: "2021Q3-2025Q1"
+    baseline: "Pre-USICA treated mean 1,523.6 workers"
+    geography: USA
+    technology: semiconductors
+    transferability: "Fab counties, which received the bulk of CHIPS funding."
+    source_location: "Table 3, panel B, col. 1, p. 27"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 3 panel B col. 1, p. 27: 180.13 (52.48)***, N 6,109, mean 1,523.6; post period ends 2025:Q1"
+  - estimate_id: erten2025employment-e3
+    finding_id: erten2025employment-f3
+    outcome_measure: "Employment in semiconductor input-supplier sectors (11 NAICS codes), workers per county"
+    treatment_measure: "Fab county x post-USICA, vs fabless semiconductor counties"
+    estimate: -48.10
+    unit: "jobs per treated county"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 55.70
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "6,109 county-quarters"
+    estimation_method: "Synthetic difference-in-differences"
+    specification: "Panel B, column 1"
+    time_horizon: "2021Q3-2025Q1"
+    baseline: "Pre-USICA treated mean 1,516.4 workers"
+    geography: USA
+    technology: semiconductors
+    transferability: "Contrasts with +53.81 (SE 25.69) in the panel A design."
+    source_location: "Table 5, panel B, col. 1, p. 31"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5 panel B col. 1, p. 31: -48.10 (55.70), N 6,109, mean 1,516.4; post period ends 2025:Q1"
+  - estimate_id: erten2025employment-e4
+    finding_id: erten2025employment-f2
+    outcome_measure: "Nonresidential building construction employment (NAICS 236210, 236220), workers per county"
+    treatment_measure: "Fab county x post-USICA, vs fabless semiconductor counties"
+    estimate: 202.61
+    unit: "jobs per treated county"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 101.87
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "6,109 county-quarters"
+    estimation_method: "Synthetic difference-in-differences"
+    specification: "Panel B, column 2"
+    time_horizon: "2021Q3-2025Q1"
+    baseline: "Pre-USICA treated mean 2,058.4 workers"
+    geography: USA
+    technology: semiconductors
+    transferability: "Construction-phase effect; likely temporary."
+    source_location: "Table 5, panel B, col. 2, p. 31"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5 panel B col. 2, p. 31: 202.61 (101.87)**, N 6,109, mean 2,058.4; post period ends 2025:Q1"

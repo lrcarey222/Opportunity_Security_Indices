@@ -1,0 +1,241 @@
+study:
+  study_id: juhasz2018temporary
+  title: "Temporary Protection and Technology Adoption: Evidence from the Napoleonic Blockade"
+  authors: ["Juhász, Réka"]
+  year: 2018
+  journal_or_publisher: "American Economic Review"
+  doi: "10.1257/aer.20151730"
+  working_paper_id: "CEP Discussion Paper 1322"
+  url: "https://www.aeaweb.org/articles?id=10.1257/aer.20151730"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CEP Discussion Paper No 1322 (December 2014)", url: "https://cep.lse.ac.uk/pubs/download/dp1322.pdf", relation: earlier_working_paper}
+  summary: >-
+    Uses the Napoleonic blockade (1803-1815) as a natural experiment: the war raised the cost of British imports
+    unevenly across French departments, depending on the effective trade route to London. Departments that became
+    better shielded from British competition built more mechanised cotton-spinning capacity during the blockade.
+    Instrumenting post-blockade capacity with the trade-cost shock, the paper finds the industry stayed in those
+    places through the nineteenth century, and industrial value added per capita was higher in 1860, but the
+    aggregate effect is statistically indistinguishable from zero from 1896 onward. The author stresses that the
+    long-run results are more suggestive than the short-run ones, that no welfare evaluation is attempted (consumers
+    paid higher yarn prices and the blockade had large other costs), and that protection worked here because the
+    prerequisites for mechanisation were already widespread.
+  research_designs: [natural_experiment, instrumental_variables, difference_in_differences]
+  primary_design: natural_experiment
+  pillars: [sectors, tools]
+  themes: [sequencing, place_based]
+  countries: [FRA]
+  technologies: [textiles]
+  study_period: "1803-1815 (short run); 1840-2000 (long run)"
+  funding_conflicts: "Not reported in the sections read; no conflicts disclosed."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.aeaweb.org/articles/pdf/doi/10.1257/aer.20151730"
+    - "https://api.crossref.org/works?query.bibliographic=Temporary+Protection+and+Technology+Adoption"
+    - "https://cep.lse.ac.uk/pubs/download/dp1322.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and web search. Read the published AER version (complimentary PDF on aeaweb.org): abstract, introduction pp. 3339-3343, Table 1 p. 3358, Table 6 p. 3372 and the conclusion p. 3373. The CEP 2014 working paper was downloaded but not used (it predates the long-run results)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Short-run effect rests on a geography-driven trade-cost shock with placebo and falsification tests (Tables 2-3)."}
+    identification_strategy: {rating: high, note: "Exogenous variation in effective distance to London created by the blockade; author treats long-run IV results as more suggestive."}
+    measurement_quality: {rating: moderate, note: "Spindle counts and value added reconstructed from historical surveys; population held at 1811 levels."}
+    counterfactual_credibility: {rating: moderate, note: "Comparison is less-protected French departments, not free trade; all of France was partly protected."}
+    sample_coverage: {rating: moderate, note: "88 departments in the short run; 66-68 in the long run because of territorial losses to Germany."}
+    statistical_uncertainty: {rating: moderate, note: "Clustered SEs reported at department and generalite level; small number of clusters (30-40 generalites)."}
+    robustness: {rating: high, note: "Robust to market access controls and falsification tests in other industries."}
+    external_validity: {rating: low, note: "Single historical episode, war-induced protection, one technology, follower close to the frontier."}
+    transparency_reproducibility: {rating: high, note: "AER data and code policy; data sources documented in online appendix."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Canonical well-identified evidence on infant-industry protection and lasting location of comparative advantage."}
+  bias_risks:
+    selection_bias: {level: low, note: "Treatment intensity set by geography and war, not by firm choice."}
+    policy_endogeneity: {level: low, note: "The blockade was not designed to promote cotton in particular departments."}
+    reverse_causality: {level: low, note: "Spinning capacity cannot have shaped Napoleonic trade routes."}
+    omitted_variables: {level: some_concerns, note: "Northern departments may differ in other ways that matter over decades; author flags this for the long run."}
+    pre_trend_violation: {level: low, note: "Pre-blockade capacity used as placebo for persistence (Table 5)."}
+    anticipation_effects: {level: not_applicable, note: "Unanticipated wartime shock."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effect concentrated in regions with other prerequisites (power, skills)."}
+    spillovers_to_controls: {level: some_concerns, note: "Industry relocation within France could have drawn capacity from less-protected departments."}
+    survivorship_bias: {level: low, note: "Department-level data, not firm survivors."}
+    publication_bias: {level: unclear, note: "Single study; not assessable."}
+    model_dependence: {level: low, note: "Reduced-form estimates."}
+  us_applicability: {rating: low, note: "Shows temporary protection can relocate an industry when capabilities exist, but involves a war blockade, a pre-modern technology and no welfare accounting; little direct guidance for contemporary US tariff design."}
+
+policy_cases:
+  - policy_case_id: juhasz2018temporary-pc1
+    program: "Napoleonic blockade and Continental System (1803-1815): war-induced, regionally uneven exclusion of British cotton goods"
+    instrument_ids: [import_quota]
+    objective: "Not a designed industrial policy; the study treats the blockade as a natural experiment for temporary infant-industry protection."
+    rationales: [learning_externalities]
+    rationale_evidence: "The paper tests an infant-industry mechanism but cannot separate external learning from agglomeration or pecuniary externalities, and offers no welfare evaluation (footnote 4, p. 3342-3343)."
+    barriers: [foreign_trade_distortion, limited_production_experience]
+    country: FRA
+    geographic_scale: subnational
+    technologies: [textiles]
+    supply_chain_nodes: [Components]
+    technical_maturity: industrial_scaling
+    commercial_maturity: early_replication
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Mechanised spinning was established in Britain; France lagged the frontier and British machinery exports were restricted."
+    implementation_period: "1803-1815"
+    policy_intensity: "Variation in trade cost measured by log shortest route to London (effective distance)."
+    eligibility: "Whole French Empire; intensity varied by department."
+    conditionality: "None."
+    design_features: [duration]
+    complementary_policies: "Tariffs or prohibitions on cotton manufactures remained between Britain and France after 1815 (p. 3342)."
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: juhasz2018temporary-f1
+    policy_case_id: juhasz2018temporary-pc1
+    research_question: "Does temporary trade protection from an industrial leader raise adoption of a new technology in a follower economy?"
+    pillar: tools
+    outcome_id: production_capacity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Departments more shielded from British trade during the blockade installed substantially more mechanised spinning capacity; moving from the 25th to the 75th percentile of the shock raised capacity by roughly the mean capacity at the blockade's end."
+    mechanism: "Protection from frontier competition made adoption of the new technology profitable in follower regions."
+    conditions: "Prerequisites for mechanisation (water power, skills, market access) were widespread across the French Empire."
+    limitations: "Wartime shock bundled with other disruptions; capacity is not efficiency; no welfare accounting."
+    design_features_tested: []
+    source_location: "Introduction p. 3341; Table 1 p. 3358"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 1 col. 1 and text p. 3358 (33.47, dept-clustered SE 9.80; 25th-75th percentile move ~ mean 1812 capacity) and intro p. 3341"
+  - finding_id: juhasz2018temporary-f2
+    policy_case_id: juhasz2018temporary-pc1
+    research_question: "Does temporary protection create a lasting location of comparative advantage after protection ends?"
+    pillar: sectors
+    outcome_id: production_capacity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "One extra spindle in 1812 induced by protection is associated with about two to three more spindles in 1840 and about five in 1887 (2SLS), indicating persistent first-mover advantage within France."
+    mechanism: "First-mover advantage in an expanding industry; pattern inconsistent with slow diffusion from Britain."
+    conditions: "Bilateral tariffs on cotton manufactures persisted after 1815, so persistence is within a still-protected national market."
+    limitations: "Author describes long-run results as more suggestive than short-run ones; other long-horizon mechanisms cannot be ruled out."
+    design_features_tested: [{feature: duration, result: "Temporary (12-year) shock had persistent location effects."}]
+    source_location: "Introduction p. 3342; Table 4 p. 3369"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at intro p. 3342 (two to three spindles in 1840, about five in 1887; long-run results 'more suggestive') and Table 4 p. 3369"
+  - finding_id: juhasz2018temporary-f3
+    policy_case_id: juhasz2018temporary-pc1
+    research_question: "Did temporary protection raise broader industrial development in protected regions?"
+    pillar: sectors
+    outcome_id: regional_impact
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Through its effect on spinning capacity, protection raised departmental industrial value added per capita in 1860."
+    mechanism: "Cotton spinning was a highly innovative, high value-added industry in the mid-nineteenth century."
+    conditions: "Mid-nineteenth century, while cotton was a leading sector."
+    limitations: "Value added observed at only four dates; small samples (66-68 departments)."
+    design_features_tested: []
+    source_location: "Table 6, col. 5, p. 3372"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 6 col. 5 p. 3372 (2SLS 0.0075, robust SE 0.0026, N 68)"
+  - finding_id: juhasz2018temporary-f4
+    policy_case_id: juhasz2018temporary-pc1
+    research_question: "Do aggregate gains from temporary protection persist into the long run?"
+    pillar: sectors
+    outcome_id: regional_impact
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "The 2SLS effect on industrial value added per capita shrinks over time and is statistically indistinguishable from zero in 1896, 1930 and 2000; no significant effect on agricultural or services value added in any year."
+    mechanism: "Aggregate advantage from the protected industry faded as cotton's role in the economy declined."
+    conditions: "Long horizon (40-190 years after protection)."
+    limitations: "Weak precision at long horizons; null does not rule out moderate effects."
+    design_features_tested: []
+    source_location: "Table 6, cols. 6-8, p. 3372; text p. 3372"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 6 cols. 6-8 p. 3372 (2SLS 0.0010, 0.0016, 0.0031, none significant) and text p. 3372 (no significant effect on agriculture or services value added)"
+  - finding_id: juhasz2018temporary-f5
+    policy_case_id: juhasz2018temporary-pc1
+    research_question: "Did protected French cotton become competitive at world prices?"
+    pillar: sectors
+    outcome_id: exports
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "French exports of cotton manufactures rose substantially after the wars, in levels and relative to British exports, which the author reads as consistent with evolving comparative advantage."
+    mechanism: "Firms in the protected industry reached competitiveness in third markets."
+    conditions: "Post-1815; continental rivals had much smaller spinning industries as late as 1850."
+    limitations: "Descriptive national time series; no counterfactual for exports."
+    design_features_tested: []
+    source_location: "Introduction p. 3342"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: juhasz2018temporary-e1
+    finding_id: juhasz2018temporary-f1
+    outcome_measure: "Spindles per thousand inhabitants (1811 population) in department, 1812 relative to 1803"
+    treatment_measure: "Effective distance: log shortest trade route to London (higher = more protected)"
+    estimate: 33.47
+    unit: "spindles per thousand inhabitants per unit of log effective distance"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 9.80
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "176 department-years (88 departments)"
+    estimation_method: "Panel regression with department and time fixed effects (equation 1)"
+    specification: "Baseline, no additional controls; SE clustered by department"
+    time_horizon: "1803-1812"
+    baseline: ""
+    geography: FRA
+    technology: textiles
+    transferability: "Historical natural experiment; magnitude not transferable."
+    source_location: "Table 1, col. 1, p. 3358"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 1 col. 1 p. 3358: 33.47, SE 9.80 clustered by department, 176 obs, 88 department clusters"
+  - estimate_id: juhasz2018temporary-e2
+    finding_id: juhasz2018temporary-f3
+    outcome_measure: "Log industrial value added per capita, 1860"
+    treatment_measure: "Spindles per thousand inhabitants in 1812, instrumented by the trade-cost shock"
+    estimate: 0.0075
+    unit: "log points per spindle per thousand inhabitants"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0026
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "68 departments"
+    estimation_method: "2SLS"
+    specification: "Controls for 1803 spinning capacity; robust SE"
+    time_horizon: "1860"
+    baseline: ""
+    geography: FRA
+    technology: textiles
+    transferability: "Historical; magnitude not transferable."
+    source_location: "Table 6, col. 5, p. 3372"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 6 col. 5 p. 3372: 0.0075, robust SE 0.0026, 68 departments, 2SLS with 1803 spindles control"

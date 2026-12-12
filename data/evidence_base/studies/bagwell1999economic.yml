@@ -1,0 +1,171 @@
+study:
+  study_id: bagwell1999economic
+  title: "An Economic Theory of GATT"
+  authors: ["Bagwell, Kyle", "Staiger, Robert W."]
+  year: 1999
+  journal_or_publisher: "American Economic Review"
+  doi: "10.1257/aer.89.1.215"
+  working_paper_id: "NBER w6049; Columbia University Discussion Paper 9697-17"
+  url: "https://academiccommons.columbia.edu/doi/10.7916/D85430SD"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 6049 (1997)", url: "https://doi.org/10.3386/w6049", relation: earlier_working_paper}
+    - {label: "Columbia University Discussion Paper 9697-17 (April 1997; version read, pagination used for locations)", url: "https://academiccommons.columbia.edu/doi/10.7916/D85430SD", relation: earlier_working_paper}
+  summary: >-
+    A general-equilibrium theory of why governments sign reciprocal trade agreements. Allowing government objectives to include any
+    of the standard political-economy motives, the authors show that unilateral tariffs are inefficiently high only because each
+    government can shift part of the cost of its intervention onto foreign exporters through the terms of trade. An agreement that
+    removes this world-price externality, while leaving governments free to pursue domestic distributional goals, is efficient.
+    GATT's reciprocity principle neutralises the terms-of-trade motive, but delivers efficiency only together with non-discrimination
+    (MFN). Free trade areas undermine the multilateral system; customs unions are compatible only among similar partners with MFN
+    external tariffs. For NEIS the paper is the canonical statement that trade agreements exist to internalise cross-border policy
+    externalities, and a theoretical warning that discriminatory, club-based arrangements can reintroduce the externalities that
+    cooperation is meant to remove.
+  research_designs: [theoretical]
+  primary_design: theoretical
+  pillars: [institutions]
+  themes: [interoperability, political_economy]
+  countries: [WLD]
+  technologies: [economy_wide]
+  study_period: "not applicable (theory)"
+  funding_conflicts: "Staiger acknowledges National Science Foundation grant SBR-9022192 and a CASBS fellowship; no conflicts disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://api.crossref.org/works?query.bibliographic=An+Economic+Theory+of+GATT+Bagwell+Staiger"
+    - "https://api.openalex.org/works/doi:10.3386/w6049"
+    - "https://academiccommons.columbia.edu/doi/10.7916/D85430SD"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref, OpenAlex and Semantic Scholar. NBER PDF unavailable (site down); read the Columbia Discussion Paper 9697-17 (April 1997) from Columbia Academic Commons: abstract, introduction, proposition statements in Sections II-V and the conclusion. Page numbers refer to that discussion paper, not AER 89(1): 215-248."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Theoretical paper; results are proofs under stated assumptions."}
+    identification_strategy: {rating: not_applicable, note: "No empirical identification."}
+    measurement_quality: {rating: not_applicable, note: "No data."}
+    counterfactual_credibility: {rating: moderate, note: "Counterfactual is the non-cooperative Nash tariff equilibrium, which is a modelling construct."}
+    sample_coverage: {rating: not_applicable, note: "No sample."}
+    statistical_uncertainty: {rating: not_applicable, note: "No estimation."}
+    robustness: {rating: high, note: "Results hold for a very general government objective nesting the main political-economy models."}
+    external_validity: {rating: moderate, note: "Assumes tariffs are the only instruments and perfectly competitive markets; does not address subsidies, standards or security motives."}
+    transparency_reproducibility: {rating: high, note: "Proofs are given in the text."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: moderate, note: "Foundational for why cross-border policy externalities justify coordination; not about industrial policy instruments directly."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Theory."}
+    policy_endogeneity: {level: not_applicable, note: "Theory."}
+    reverse_causality: {level: not_applicable, note: "Theory."}
+    omitted_variables: {level: not_applicable, note: "Theory."}
+    pre_trend_violation: {level: not_applicable, note: "Theory."}
+    anticipation_effects: {level: not_applicable, note: "Theory."}
+    treatment_heterogeneity: {level: not_applicable, note: "Theory."}
+    spillovers_to_controls: {level: not_applicable, note: "Theory."}
+    survivorship_bias: {level: not_applicable, note: "Theory."}
+    publication_bias: {level: not_applicable, note: "Theory."}
+    model_dependence: {level: some_concerns, note: "Conclusions rest on the terms-of-trade externality being the sole international inefficiency; profit-shifting or security externalities are outside the model."}
+  us_applicability: {rating: moderate, note: "Relevant to US allied trade deals and subsidy coordination as a framework, but the model omits subsidies, imperfect competition and national-security motives that dominate current US policy."}
+
+policy_cases:
+  - policy_case_id: bagwell1999economic-pc1
+    program: "GATT/WTO principles of reciprocity and non-discrimination (MFN), and preferential agreements under GATT Article XXIV"
+    instrument_ids: [reciprocal_market_access, trade_liberalization]
+    objective: "Escape inefficient unilateral tariff setting through negotiated agreements"
+    rationales: [coordination_failure]
+    rationale_evidence: "Established theoretically: the inefficiency is the terms-of-trade externality of unilateral tariffs."
+    barriers: [foreign_trade_distortion]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1947 onward (GATT)"
+    policy_intensity: ""
+    eligibility: "MFN: concessions extended to all members; Article XXIV exceptions for customs unions and free trade areas"
+    conditionality: "Reciprocity: concessions exchanged so that each country's terms of trade are unchanged"
+    design_features: [trusted_partner_eligibility, eligibility]
+    complementary_policies: ""
+    institutional_arrangements: "GATT/WTO negotiating rounds"
+
+findings:
+  - finding_id: bagwell1999economic-f1
+    policy_case_id: bagwell1999economic-pc1
+    research_question: "Why does unilateral trade policy need international coordination?"
+    pillar: institutions
+    outcome_id: retaliation
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "Non-cooperative (Nash) tariffs are inefficient because each government shifts part of the cost of its intervention onto foreign exporters via the world price; any mutually beneficial agreement must involve reciprocal liberalisation."
+    mechanism: "Terms-of-trade (world-price) externality of unilateral trade policy."
+    conditions: "Holds for a general government objective covering the main political-economy models; requires that countries can move world prices."
+    limitations: "Tariffs only; no subsidies, standards, imperfect competition or security externalities."
+    design_features_tested: []
+    source_location: "Section II, Propositions 1-2, pp. 10-11 (Columbia DP)"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: could not check: Columbia Academic Commons blocks automated access (Anubis bot check) and the NBER w6049 PDF is unavailable (site down); proposition page numbers unverified."
+  - finding_id: bagwell1999economic-f2
+    policy_case_id: bagwell1999economic-pc1
+    research_question: "What should a cooperative agreement remove, and what may it leave to national discretion?"
+    pillar: institutions
+    outcome_id: trade_creation
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "Politically optimal tariffs, which remove only the terms-of-trade motive and keep governments' domestic distributional goals, are efficient; efficient agreements therefore need not mean free trade, and reciprocity can implement them."
+    mechanism: "Reciprocity keeps world prices fixed during negotiations, neutralising cost shifting while permitting domestic objectives."
+    conditions: "Two-country and MFN multi-country settings."
+    limitations: "Theoretical; depends on balanced trade and tariff-only policy space."
+    design_features_tested: []
+    source_location: "Section II, Proposition 3, p. 12; Section III, Propositions 4-5, pp. 18 and 25 (Columbia DP)"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: could not check: Columbia Academic Commons blocks automated access (Anubis bot check) and the NBER w6049 PDF is unavailable (site down); proposition page numbers unverified."
+  - finding_id: bagwell1999economic-f3
+    policy_case_id: bagwell1999economic-pc1
+    research_question: "Does non-discrimination matter for cooperation among many countries?"
+    pillar: institutions
+    outcome_id: gains_distribution_countries
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "With many countries, reciprocity delivers efficient multilateral agreements if and only if tariffs also follow non-discrimination (MFN); discriminatory tariffs let externalities travel through foreign local prices."
+    mechanism: "Non-MFN tariffs create local-price externalities that reciprocity cannot neutralise."
+    conditions: "Multi-country model with MFN versus discriminatory tariffs."
+    limitations: "Theoretical."
+    design_features_tested:
+      - {feature: trusted_partner_eligibility, result: "Discriminatory treatment of partners breaks the efficiency of reciprocity-based cooperation in the model."}
+    source_location: "Section IV, Propositions 6-7, pp. 33-34 and 41-42 (Columbia DP)"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: could not check: Columbia Academic Commons blocks automated access (Anubis bot check) and the NBER w6049 PDF is unavailable (site down); proposition page numbers unverified."
+  - finding_id: bagwell1999economic-f4
+    policy_case_id: bagwell1999economic-pc1
+    research_question: "Are preferential (club) agreements compatible with efficient multilateral cooperation?"
+    pillar: institutions
+    outcome_id: trade_diversion
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "Free trade areas are incompatible with an efficient reciprocity-based multilateral system; customs unions are compatible only among similar 'natural integration partners' that set MFN, politically optimal external tariffs."
+    mechanism: "Preferential exceptions to MFN revive the local-price externality."
+    conditions: "Narrow conditions in Propositions 9-10."
+    limitations: "Theoretical; no welfare quantification; ignores non-tariff and security motives for clubs."
+    design_features_tested:
+      - {feature: trusted_partner_eligibility, result: "Preferential treatment of a subset of partners undermines multilateral efficiency except in narrow customs-union cases."}
+    source_location: "Section V, Propositions 8-10, pp. 43-45; Section VI conclusion, p. 45 (Columbia DP)"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: could not check: Columbia Academic Commons blocks automated access (Anubis bot check) and the NBER w6049 PDF is unavailable (site down); proposition page numbers unverified."
+
+effect_estimates: []

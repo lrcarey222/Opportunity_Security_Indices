@@ -1,0 +1,156 @@
+study:
+  study_id: fuchs2010rethinking
+  title: "Rethinking the role of the state in technology development: DARPA and the case for embedded network governance"
+  authors: ["Fuchs, Erica R. H."]
+  year: 2010
+  journal_or_publisher: "Research Policy"
+  doi: "10.1016/j.respol.2010.07.003"
+  working_paper_id: ""
+  url: "https://doi.org/10.1184/r1/6073355.v1"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Author manuscript (revise-and-resubmit draft), Carnegie Mellon KiltHub repository", url: "https://doi.org/10.1184/r1/6073355.v1", relation: earlier_working_paper}
+  summary: "A qualitative case study of DARPA's Microsystems Technology Office from 1992 to 2008, built on about 50 interviews with programme managers, office directors, firms and academics plus archival records. The puzzle is why DARPA kept functioning after Director Tony Tether's reforms (milestone go/no-go funding, a shift from universities to established vendors as prime contractors, more classification), which critics said had killed it. Fuchs argues the formal changes altered who received attention but not the informal practices of programme managers, who act as embedded network agents: they canvass researchers for ideas, seed several competing approaches, convene disconnected communities, and lend third-party validation, without picking a single winner. The study documents mechanisms, not effects, and it records industry scepticism about the commercial value of DARPA-directed work and an open risk of dependence on state funding."
+  research_designs: [institutional_case_study, qualitative]
+  primary_design: institutional_case_study
+  pillars: [institutions]
+  themes: [political_economy]
+  countries: [USA]
+  technologies: [semiconductors, electronics]
+  study_period: "1992-2008"
+  funding_conflicts: "Not reported in the manuscript read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://api.crossref.org/works?query.bibliographic=Rethinking+the+role+of+the+state+DARPA+embedded+network+governance", "https://api.openalex.org/works/doi:10.1016/j.respol.2010.07.003", "https://api.figshare.com/v2/articles/6073355", "https://ndownloader.figshare.com/files/10942808"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and OpenAlex; read the author's revise-and-resubmit manuscript from the CMU KiltHub repository (48-page PDF), not the typeset Research Policy version. Page numbers below are pages of that manuscript PDF. Read abstract, Section 3 (changes under Tether), Section 4 (methods), Section 5.2 and Sections 6-7."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Interview-based process tracing; no comparison of outcomes with and without the governance model."}
+    identification_strategy: {rating: not_applicable, note: "No causal identification attempted."}
+    measurement_quality: {rating: moderate, note: "Triangulated interviews, archival records and bibliometric checks; programme-manager behaviour is self-reported."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual; the before/after-Tether contrast is descriptive."}
+    sample_coverage: {rating: low, note: "One DARPA office (microsystems/photonics) over 16 years; about 50 interviewees selected through an elite network."}
+    statistical_uncertainty: {rating: not_applicable, note: "Qualitative study."}
+    robustness: {rating: low, note: "Interpretation not tested against rival explanations beyond the culture/structure account."}
+    external_validity: {rating: low, note: "DARPA's mission-agency setting, defence customer and small autonomous staff are unusual."}
+    transparency_reproducibility: {rating: moderate, note: "Methods described; interview data confidential."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Direct evidence on the institutional design of mission agencies (ARPA-E, ARPA-H, CHIPS R&D) that NEIS treats as a capacity constraint."}
+  bias_risks:
+    selection_bias: {level: high, note: "Interviewees and the office studied were chosen around a successful programme network."}
+    policy_endogeneity: {level: not_applicable, note: "No treatment effect estimated."}
+    reverse_causality: {level: not_applicable, note: "No treatment effect estimated."}
+    omitted_variables: {level: high, note: "Technology trends and defence budgets could explain programme outcomes independent of managers' practices."}
+    pre_trend_violation: {level: not_applicable, note: "Not a panel design."}
+    anticipation_effects: {level: not_applicable, note: "Not applicable."}
+    treatment_heterogeneity: {level: unclear, note: "Programme managers differ; the study generalises from those interviewed."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Firms that left DARPA funding are under-represented, though one sceptical vendor is quoted."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: moderate, note: "US-specific and directly relevant to ARPA-style agencies, but the evidence is about how the agency works, not whether it raises innovation or industrial capability."}
+
+policy_cases:
+  - policy_case_id: fuchs2010rethinking-pc1
+    program: "DARPA Microsystems Technology Office programmes (e.g. photonics and interconnect programmes such as UNIC), before and during the Tether directorship"
+    instrument_ids: [applied_rd_grant, collaborative_research_program]
+    objective: "Seed and steer new technology directions of military interest and transition them to the military or industry."
+    rationales: [coordination_failure, knowledge_spillovers]
+    rationale_evidence: "Interviewees describe coordination problems in a vertically fragmented computing industry with short corporate horizons; the rationale is documented qualitatively, not measured."
+    barriers: [technical_uncertainty, coordination_failure]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors, electronics]
+    supply_chain_nodes: [Components]
+    technical_maturity: discovery
+    commercial_maturity: discovery
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US at or near the global frontier."
+    implementation_period: "1992-2008"
+    policy_intensity: "DARPA overall: about 100 staff and about 3 billion US dollars a year (manuscript p. 2)."
+    eligibility: "1990s: open solicitations, largely university researchers. 2001-2008: many solicitations excluded universities and start-ups as prime contractors and required teams led by established vendors."
+    conditionality: "Under Tether, funding tied to go/no-go reviews against pre-defined deliverables every 6-9 months."
+    design_features: [milestone_disbursement, eligibility, competitive_allocation]
+    complementary_policies: ""
+    institutional_arrangements: "Small, flat agency; programme managers recruited from the research community on fixed terms with wide discretion; mandatory workshops among funded teams."
+
+findings:
+  - finding_id: fuchs2010rethinking-f1
+    policy_case_id: fuchs2010rethinking-pc1
+    research_question: "What institutional practices let a small mission agency steer technology development without picking a single winner?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: qualitative_mechanism
+    principal_result: "DARPA programme managers act as embedded network agents: they canvass researchers for ideas, fund several competing approaches against each other, convene communities that do not otherwise talk, require funded teams to share work in workshops, and lend third-party validation, while maintaining a system-level view."
+    mechanism: "Programme managers draw on prior standing in the research network and the promise of funding to reshape who talks to whom, which shifts technology directions."
+    conditions: "Small autonomous agency staffed by technically expert, well-networked programme managers with discretion over budgets and a defined mission customer."
+    limitations: "Practices are documented from interviews; whether they raise innovation outcomes is not tested."
+    design_features_tested: []
+    source_location: "Section 6, manuscript pp. 41-43"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 6, manuscript pp. 40-43 (idea-seeking, seeding three or four competing ideas without choosing winners, convening communities, workshops, third-party validation, system-level view; Section 6 begins at the foot of p. 40)"
+  - finding_id: fuchs2010rethinking-f2
+    policy_case_id: fuchs2010rethinking-pc1
+    research_question: "Do formal reforms to an innovation agency's rules destroy its capability?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: qualitative_mechanism
+    principal_result: "The same informal programme-manager practices were in place before and during the Tether directorship; what changed was the recipients (established vendors rather than academic star scientists) and the problems addressed, not the processes. The author reads the claimed death of DARPA as a misreading that focused on formal culture and structure."
+    mechanism: "Capability resides in informal, durable routines of programme managers that survive changes in director-level rules."
+    conditions: "One office (microsystems) over 1992-2008."
+    limitations: "Continuity of practice is not the same as continuity of results; the study does not compare research output across periods."
+    design_features_tested: []
+    source_location: "Section 7, manuscript p. 43; Section 3, p. 18"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: fuchs2010rethinking-f3
+    policy_case_id: fuchs2010rethinking-pc1
+    research_question: "How do eligibility and milestone rules change what an R&D agency coordinates?"
+    pillar: institutions
+    outcome_id: innovation
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: qualitative_mechanism
+    principal_result: "After the reforms made established vendors prime contractors with go/no-go milestones, programme managers used teams and invite-only workshops to coordinate long-term technology platforms across a vertically fragmented industry, including knowledge-sharing among competitors, rather than seeding early academic research. Academic critics saw the workshops as vendors repeating the same plans."
+    mechanism: "Eligibility rules determine which nodes the agency can connect; mandatory workshops align competitors on technology directions."
+    conditions: "Industries with fragmented supply chains and short corporate R&D horizons."
+    limitations: "Evidence is interview testimony; whether coordination produced better technology is not shown."
+    design_features_tested: [{feature: milestone_disbursement, result: "Associated with a shift toward vendor-led teams and nearer-term deliverables; no outcome comparison."}, {feature: eligibility, result: "Excluding universities and start-ups as primes shifted funding to vendors; university share reportedly fell by nearly half (cited from press sources, p. 18)."}]
+    source_location: "Section 5.2, manuscript pp. 30-39; Section 3, p. 18"
+    strategic_choices: [accelerate, partner]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: fuchs2010rethinking-f4
+    policy_case_id: fuchs2010rethinking-pc1
+    research_question: "Does mission-agency R&D translate into commercial capability?"
+    pillar: institutions
+    outcome_id: commercialization
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "Industry participants valued DARPA for long-horizon coordination but were wary of it for commercial products: one established vendor said its DARPA-funded work had produced little of commercial value, and a start-up founder feared losing revenue focus. The author leaves open whether firms came to depend on state funding."
+    mechanism: "Long-horizon mission priorities can diverge from near-term market needs, and defence funding can pull firms away from products."
+    conditions: "Firms whose revenue depends on current-generation products."
+    limitations: "Two quoted sceptics; no data on commercialisation rates of DARPA-funded firms (the author points to SBIR evidence of weak commercialisation)."
+    design_features_tested: []
+    source_location: "Section 5.2 point (5), manuscript pp. 39-40"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 5.2 point (5), manuscript pp. 39-40 (vendor and start-up quotes; SBIR commercialisation caveat; reliance on the state 'will remain to be seen'); page range tightened from 39-41"
+
+effect_estimates: []

@@ -1,0 +1,249 @@
+study:
+  study_id: irwin1996trade
+  title: "Trade Policies and the Semiconductor Industry"
+  authors: ["Irwin, Douglas A."]
+  year: 1996
+  journal_or_publisher: "In Anne O. Krueger (ed.), The Political Economy of American Trade Policy, University of Chicago Press for NBER, pp. 11-72"
+  doi: ""
+  working_paper_id: "NBER w4745"
+  url: "https://hdl.handle.net/10419/262494"
+  publication_status: book_chapter
+  peer_review_status: editor_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 4745, Trade Politics and the Semiconductor Industry (1994)", url: "https://doi.org/10.3386/w4745", relation: earlier_working_paper}
+    - {label: "Center for the Study of the Economy and the State, University of Chicago, Working Paper 92 (January 1994), version read", url: "https://hdl.handle.net/10419/262494", relation: earlier_working_paper}
+    - {label: "Published chapter, NBER book chapter c8703", url: "https://www.nber.org/books-and-chapters/political-economy-american-trade-policy/trade-policies-and-semiconductor-industry", relation: published_version}
+  summary: "A political-economy history of US semiconductor trade policy from the early 1980s to 1993, centred on the 1986 US-Japan Semiconductor Trade Arrangement. The accord combined anti-dumping price monitoring of Japanese chip exports (in the US and third markets) with a side-letter expectation that foreign firms would reach a 20 percent share of the Japanese market within five years, and it was enforced in 1987 by 100 percent retaliatory tariffs on USD 300 million of Japanese goods. Irwin traces how a few organised chip producers, backed by USTR and Commerce, shaped policy, and how computer makers hurt by higher chip prices organised against the price provisions, which were dropped in the 1991 renewal. He judges that the market-share target was met only briefly, that the accord did not revitalise US merchant producers or bring them back into DRAMs, and that restraint created rents for Japanese producers. The evidence is narrative and descriptive; there is no counterfactual."
+  research_designs: [institutional_case_study, historical_comparative, descriptive_statistics]
+  primary_design: institutional_case_study
+  pillars: [tools, institutions, sectors]
+  themes: [political_economy, interoperability]
+  countries: [USA, JPN]
+  technologies: [semiconductors]
+  study_period: "1978-1993"
+  funding_conflicts: "Prepared for the NBER conference on the political economy of US protection (February 1994); acknowledges financial support from the Center for the Study of the Economy and the State, University of Chicago GSB. No industry funding disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://hdl.handle.net/10419/262494", "https://www.econstor.eu/bitstream/10419/262494/1/wp092.pdf", "https://ideas.repec.org/h/nbr/nberch/8703.html", "https://api.openalex.org/works/doi:10.3386/w4745", "https://api.crossref.org/works?query.bibliographic=Irwin+Trade+Policies+and+the+Semiconductor+Industry"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex (open copy on EconStor) and checked on Crossref (only the NBER WP has a DOI) and IDEAS (published chapter pp. 11-72). NBER site was down. Read the January 1994 Stigler Center WP 92 version (scanned, no text layer; pages rendered as images): introduction pp. 1-3, conclusions pp. 68-70, Tables 1-2 and Figure 1 (pp. 74-76). Middle sections on the negotiation history were not read. Page numbers refer to the WP; the published chapter may differ in wording and pagination."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Narrative attribution of outcomes to the accord with no counterfactual; many other forces (Korean entry, demand cycles) moved the industry."}
+    identification_strategy: {rating: not_applicable, note: "No causal identification attempted."}
+    measurement_quality: {rating: moderate, note: "Market-share and price data come from SIA, Census and Flamm's price indexes; foreign-share measure was itself negotiated and contested."}
+    counterfactual_credibility: {rating: very_low, note: "No explicit counterfactual for prices, market share or US re-entry."}
+    sample_coverage: {rating: high, note: "Covers the whole policy episode, 1985 petitions through the 1991 renewal and 1993 Micron case."}
+    statistical_uncertainty: {rating: not_applicable, note: "No estimates."}
+    robustness: {rating: low, note: "Single-author narrative; no alternative interpretations tested formally."}
+    external_validity: {rating: moderate, note: "One sector and one bilateral relationship, but the pattern (VER rents, downstream harm, capture) recurs across US-Japan trade disputes the author cites."}
+    transparency_reproducibility: {rating: moderate, note: "Sources (Inside U.S. Trade, USITC, SIA, Flamm) are cited and public; interview evidence is not."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; academic author, university funding."}
+    neis_relevance: {rating: high, note: "Leading precedent for managed-trade price floors and market-share targets in a strategic semiconductor segment."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Single case history."}
+    policy_endogeneity: {level: high, note: "The accord was a response to collapsing DRAM prices and US exit; outcomes after 1986 partly reflect the same forces."}
+    reverse_causality: {level: some_concerns, note: "US firms had largely abandoned DRAMs before the accord, so non-re-entry cannot be cleanly attributed to it."}
+    omitted_variables: {level: high, note: "Korean and Taiwanese entry, the 1989-91 downturn and the shift to microprocessors are not separated from policy effects."}
+    pre_trend_violation: {level: not_applicable, note: "No estimation."}
+    anticipation_effects: {level: unclear, note: "Japanese firms anticipated restraint (VER logic) but this is described, not measured."}
+    treatment_heterogeneity: {level: some_concerns, note: "Price provisions helped remaining US chip producers but harmed computer makers; averages are not given."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Industry statistics describe surviving merchant firms."}
+    publication_bias: {level: low, note: "Conference volume, not results-driven."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "Directly about US semiconductor trade policy; relevant to current proposals for price undertakings, purchase commitments and allied market-share arrangements, though today's chip market structure differs."}
+
+policy_cases:
+  - policy_case_id: irwin1996trade-pc1
+    program: "1986 US-Japan Semiconductor Trade Arrangement: market-access side-letter (20 percent foreign share expectation)"
+    legislation: ["Trade Act of 1974 Section 301"]
+    instrument_ids: [sectoral_agreement, reciprocal_market_access]
+    objective: "Raise sales of foreign (mainly US) semiconductor firms in Japan to at least slightly above 20 percent of the Japanese market within five years."
+    rationales: [none_identified]
+    rationale_evidence: "Assumed. The author notes the industry identified no governmental import barrier and blamed the structure of the Japanese market; the closure claim rested on circumstantial evidence."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US firms were the technological originators but had lost the commodity DRAM segment to Japanese producers by the mid-1980s."
+    implementation_period: "1986-1991; renewed 1991-1996"
+    policy_intensity: "20 percent foreign-share expectation; enforced by 100 percent tariffs on USD 300 million of Japanese imports announced March 1987"
+    eligibility: "Foreign capital-affiliated semiconductor companies selling in Japan."
+    conditionality: "Bilateral monitoring with the threat of Section 301 retaliation."
+    design_features: [targeting_precision, review_mechanism, competition_discipline]
+    complementary_policies: "Anti-dumping price monitoring in the same accord (pc2); SEMATECH R&D consortium from 1987."
+    institutional_arrangements: "Negotiated by USTR and Commerce with the Japanese government; the SIA closely involved in setting the US position."
+  - policy_case_id: irwin1996trade-pc2
+    program: "1986 US-Japan Semiconductor Trade Arrangement: anti-dumping provisions and foreign market value price monitoring of Japanese DRAM and EPROM exports"
+    legislation: ["Tariff Act of 1930 Title VII (anti-dumping)", "Trade Act of 1974 Section 301"]
+    instrument_ids: [antidumping_cvd, price_floor, sectoral_agreement]
+    objective: "End below-cost ('dumped') sales of Japanese memory chips in the US and third markets and protect remaining US producers."
+    rationales: [none_identified]
+    rationale_evidence: "The author notes dumping in third markets was never proven and the US had no authority to enforce anti-dumping abroad; the price fall partly reflected a demand shock hitting all producers."
+    barriers: [foreign_trade_distortion, operating_cost_disadvantage]
+    country: USA
+    geographic_scale: regional_bloc
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Most US merchant firms had exited DRAM production before the accord."
+    implementation_period: "1986-1991 (price provisions dropped in the 1991 renegotiation)"
+    policy_intensity: "Price monitoring against company-specific foreign market values, including third-country markets"
+    eligibility: "Japanese producers of DRAMs and EPROMs."
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: "Market-access side-letter (pc1)."
+    institutional_arrangements: "Commerce self-initiated an anti-dumping action; MITI administered export monitoring in Japan."
+
+findings:
+  - finding_id: irwin1996trade-f1
+    policy_case_id: irwin1996trade-pc1
+    research_question: "Can a negotiated market-share target open a foreign market for a strategic sector?"
+    pillar: tools
+    outcome_id: market_expansion
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Foreign producers reached a 20.2 percent share of the Japanese chip market in the fourth quarter of 1992, meeting the target about a year late, but the share fell back afterwards. The target was criticised as cartelised managed trade and export protectionism."
+    mechanism: "A quantitative outcome target, backed by retaliation threats, pressed Japanese users to buy foreign chips rather than removing an identified barrier."
+    conditions: "Strong US leverage over an ally, credible retaliation, and a buyer market concentrated in large Japanese electronics groups."
+    limitations: "Descriptive; no counterfactual for what the foreign share would have been without the target. Sustained effect not shown."
+    design_features_tested: [{feature: targeting_precision, result: "An outcome target rather than a barrier-specific rule; met briefly, not sustained."}]
+    source_location: "Section 1 (Introduction), p. 2 of WP 92"
+    strategic_choices: [partner, secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: irwin1996trade-f2
+    policy_case_id: irwin1996trade-pc2
+    research_question: "Did managed trade revitalise the protected domestic industry?"
+    pillar: sectors
+    outcome_id: competitiveness
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Despite receiving almost everything it asked for, the industry was not revitalised: the provisions bit mainly on DRAMs, a segment most US firms had left and did not re-enter; sales were weak in 1989-91; and US merchant firms' share of the US market slid from about 83 percent in 1986 to 70 percent in 1992. US firms instead prospered in differentiated products such as microprocessors."
+    mechanism: "Protection covered a commodity segment where the US had lost comparative advantage; Korean and Taiwanese entrants captured DRAM growth while US firms moved into higher-margin IP-intensive chips."
+    conditions: "Mature commodity product with rapid foreign entry."
+    limitations: "Before-after description; the decline may reflect forces the accord could not offset, so it does not show the accord made things worse."
+    design_features_tested: []
+    source_location: "Section 8 (Conclusions), pp. 69-70 of WP 92"
+    strategic_choices: [catch_up, preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: irwin1996trade-f3
+    policy_case_id: irwin1996trade-pc2
+    research_question: "Who bears the cost of price floors on a strategic intermediate input?"
+    pillar: tools
+    outcome_id: input_prices
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The anti-dumping price provisions angered semiconductor-using industries, especially computer makers, who organised as a countervailing interest group and forced the price provisions out of the 1991 renegotiation; parts of the provisions were later found GATT-illegal. A cited price index for DRAMs swung from steep annual declines to a rise around 1987-88."
+    mechanism: "Floor prices on an input raise costs for downstream users, who then lobby for relief or offsetting protection."
+    conditions: "Concentrated upstream suppliers and a large downstream user industry."
+    limitations: "Price increases are shown with a reproduced index (Flamm), not decomposed into policy and market effects; magnitudes of downstream harm are not estimated here."
+    design_features_tested: []
+    source_location: "Section 1, p. 2; Section 8, p. 69; Figure 1 (Fisher-ideal price indexes, from Flamm 1993b), p. 76 of WP 92"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: irwin1996trade-f4
+    policy_case_id: irwin1996trade-pc2
+    research_question: "Where do the rents from export restraint go?"
+    pillar: tools
+    outcome_id: producer_rents
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "The author's synthesis is that the semiconductor dispute followed the usual US-Japan pattern: a voluntary restraint generated large profits for Japanese producers that were now acting collusively, gave them funds to upgrade, and gave modest support to the remaining US firms."
+    mechanism: "Restraint lets foreign exporters coordinate prices and capture scarcity rents; third-country producers gain an opening."
+    conditions: "Quantity or price restraint administered by the exporting country."
+    limitations: "Stated as a conclusion drawn from the history and the wider literature; no rent estimate is given in the pages read."
+    design_features_tested: []
+    source_location: "Section 8 (Conclusions), p. 68 of WP 92"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: irwin1996trade-f5
+    policy_case_id: irwin1996trade-pc2
+    research_question: "Can trade agencies set sector policy independently of the protected industry?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Policy was driven by a coalition of a few vocal firms, or a single firm (Micron in the 1992-93 Korean DRAM anti-dumping case). In the 1986 and 1991 negotiations USTR adopted the positions of the SIA (later SIA and the computer makers' group), which held an effective veto; Commerce and USTR showed no independent view of the wider economic interest."
+    mechanism: "A sectoral agreement institutionalises close industry-government ties and needs monitoring and renewal, giving the industry continuing access."
+    conditions: "Sector-specific agreements administered by trade agencies with thin independent analytic capacity."
+    limitations: "Author judgement from documentary sources; no systematic comparison with other sectors."
+    design_features_tested: [{feature: review_mechanism, result: "Monitoring and renewal created ongoing channels for industry influence rather than independent evaluation."}]
+    source_location: "Section 1, pp. 1-2; Section 7, p. 68; Section 8, p. 70 of WP 92"
+    strategic_choices: [secure, preserve]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: irwin1996trade-e1
+    finding_id: irwin1996trade-f1
+    outcome_measure: "Foreign producers' share of the Japanese semiconductor market"
+    treatment_measure: "None (level after the 1986 accord)"
+    estimate: 20.2
+    unit: "percent of Japanese market, 1992 Q4"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Japanese market, one quarter"
+    estimation_method: "Bilateral monitoring statistic as reported by the author"
+    specification: ""
+    time_horizon: "About six years after the accord"
+    baseline: "Target: at least slightly above 20 percent within five years (Table 2 side-letter)"
+    geography: JPN
+    technology: semiconductors
+    transferability: "Specific to the negotiated share definition."
+    source_location: "Section 1, p. 2 of WP 92"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 1, p. 2 of WP 92"
+  - estimate_id: irwin1996trade-e2
+    finding_id: irwin1996trade-f2
+    outcome_measure: "US merchant semiconductor firms' share of the US market"
+    treatment_measure: "None (before-after the 1986 accord)"
+    estimate: 70
+    unit: "percent of US market, 1992"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "US market"
+    estimation_method: "SIA statistics as cited by the author"
+    specification: ""
+    time_horizon: "1986-1992"
+    baseline: "About 83 percent in 1986"
+    geography: USA
+    technology: semiconductors
+    transferability: "Descriptive; not attributable to the accord."
+    source_location: "Section 8, p. 69 and footnote 70 of WP 92"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 8, p. 69 and footnote 70 of WP 92"

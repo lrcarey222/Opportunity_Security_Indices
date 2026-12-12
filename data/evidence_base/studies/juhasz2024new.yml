@@ -1,0 +1,219 @@
+study:
+  study_id: juhasz2024new
+  title: "The New Economics of Industrial Policy"
+  authors: ["Juhász, Réka", "Lane, Nathan", "Rodrik, Dani"]
+  year: 2024
+  journal_or_publisher: "Annual Review of Economics, 16, 213-242"
+  doi: "10.1146/annurev-economics-081023-024638"
+  working_paper_id: ""
+  url: "https://www.annualreviews.org/content/journals/10.1146/annurev-economics-081023-024638"
+  publication_status: journal_article
+  peer_review_status: editor_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 31538 (2023)", url: "https://www.nber.org/papers/w31538", relation: earlier_working_paper}
+  summary: "A review arguing that a new generation of industrial-policy research, built on better measurement (text-based classification of Global Trade Alert interventions) and quasi-experimental designs, gives a more positive but highly qualified picture than the older correlational literature. The authors accept that the theoretical case is broad and locate the dispute in two practical objections, information and political capture. They show that cross-country correlations between intervention and performance cannot distinguish developmental from rent-seeking states, review natural-experiment evidence on infant industries, public R&D and place-based policy, and reinterpret East Asia. Several reviewed results are mixed (protected shipbuilding adopted new technology but never became globally competitive; R&D effects concentrated in already-strong clusters), and most designs cannot speak to aggregate or general-equilibrium welfare. It closes with a governance agenda: embedded autonomy, iterative public-private collaboration and customised public inputs rather than subsidies."
+  research_designs: [literature_review, descriptive_statistics]
+  primary_design: literature_review
+  pillars: [tools, institutions]
+  themes: [political_economy, place_based]
+  countries: [WLD]
+  technologies: [manufacturing_general, economy_wide]
+  study_period: "Review of literature; GTA intervention data 2010-2022"
+  funding_conflicts: "Disclosure statement in article; no conflicts noted in sections read. Rodrik is a long-standing advocate of a pragmatic case for industrial policy (author positioning, not a financial conflict)."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.crossref.org/works/10.1146/annurev-economics-081023-024638", "https://api.openalex.org/works/doi:10.1146/annurev-economics-081023-024638", "https://www.annualreviews.org/content/journals/10.1146/annurev-economics-081023-024638"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref/OpenAlex; read the open-access (CC BY) published PDF from annualreviews.org. Read abstract, sections 2.3-2.4, 3.3, 4.2-4.6, 5 and 6 selectively. Reused bib key juhasz2024new."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Narrative review; no own causal estimate."}
+    identification_strategy: {rating: not_applicable, note: "Reviews identification of others; emphasises natural experiments."}
+    measurement_quality: {rating: moderate, note: "Text-classified GTA counts measure the number of interventions, not their fiscal size or intensity."}
+    counterfactual_credibility: {rating: not_applicable, note: "No own counterfactual."}
+    sample_coverage: {rating: moderate, note: "Selective, not systematic, review; GTA coverage strongest for G20."}
+    statistical_uncertainty: {rating: not_applicable, note: "No pooled estimates."}
+    robustness: {rating: unclear, note: "No formal search protocol or risk-of-bias assessment of reviewed papers."}
+    external_validity: {rating: moderate, note: "Many reviewed natural experiments are historical (Napoleonic blockade, WWII, 1970s Korea); authors themselves say they are too abstract to guide policy directly."}
+    transparency_reproducibility: {rating: moderate, note: "Open access; GTA classification data public (OSF); review not systematic."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; authors are contributors to several reviewed papers (Juhász 2018, Lane 2022), a mild self-citation risk."}
+    neis_relevance: {rating: high, note: "Directly on rationales, critiques, governance and evidence quality for industrial policy."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Non-systematic selection of studies; risk of favouring the new positive literature."}
+    policy_endogeneity: {level: not_applicable, note: "Review; the paper itself stresses policy endogeneity in older evidence."}
+    reverse_causality: {level: not_applicable, note: "Review."}
+    omitted_variables: {level: not_applicable, note: "Review."}
+    pre_trend_violation: {level: not_applicable, note: "Review."}
+    anticipation_effects: {level: not_applicable, note: "Review."}
+    treatment_heterogeneity: {level: some_concerns, note: "Reviewed effects are concentrated in subsets (e.g. top 5% of clusters in Gross and Sampat)."}
+    spillovers_to_controls: {level: some_concerns, note: "Place-based studies may miss displacement via multiplant firms (LaPoint and Sakabe)."}
+    survivorship_bias: {level: some_concerns, note: "Celebrated episodes (Korea HCI, Apollo) are more likely to be studied than failures."}
+    publication_bias: {level: some_concerns, note: "Review of a young literature where positive natural-experiment results may be more publishable."}
+    model_dependence: {level: unclear, note: "Aggregate efficiency claims depend on models the review only sketches."}
+  us_applicability: {rating: moderate, note: "Discusses CHIPS/IRA context, ARPA model and US place-based evidence, but much of the causal evidence is historical or non-US."}
+
+policy_cases:
+  - policy_case_id: juhasz2024new-pc1
+    program: "Sectoral infant-industry episodes reviewed: French cotton spinning under the Napoleonic blockade, North American shipbuilding protection, South Korea's Heavy and Chemical Industry drive"
+    instrument_ids: [sectoral_policy_package, tariff]
+    objective: "Build domestic capability and comparative advantage in follower-country industries"
+    rationales: [learning_externalities, coordination_failure]
+    rationale_evidence: "Reviewed studies find behaviour consistent with learning externalities; rationale assumed rather than directly measured."
+    barriers: [limited_production_experience, foreign_trade_distortion]
+    country: WLD
+    geographic_scale: national
+    technologies: [textiles, shipbuilding, heavy_industry]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: industrial_scaling
+    commercial_maturity: early_replication
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Follower countries catching up to a frontier producer (Britain, Japan)."
+    implementation_period: "1806-1813; late 19th century; 1973-1979"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: ""
+    institutional_arrangements: ""
+  - policy_case_id: juhasz2024new-pc2
+    program: "Place-based industrial investment and public R&D windfalls reviewed (WWII plant construction, Apollo/NASA, Italian Mezzogiorno subsidies, Japan Technopolis)"
+    instrument_ids: [place_based_incentive, basic_research_funding, public_procurement]
+    objective: "Raise local manufacturing activity, innovation and opportunity in lagging places"
+    rationales: [distributional_regional, knowledge_spillovers]
+    rationale_evidence: "Assumed by programmes; reviewed studies measure local outcomes, not the market failure."
+    barriers: [coordination_failure, high_upfront_capital]
+    country: WLD
+    geographic_scale: subnational
+    technologies: [manufacturing_general, aerospace_defence]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1940s-1980s (various)"
+    policy_intensity: "NASA about 0.7% of GDP in mid-1960s (as reported in review)"
+    eligibility: ""
+    conditionality: ""
+    design_features: [geographic_restriction]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: juhasz2024new-f1
+    policy_case_id: juhasz2024new-pc1
+    research_question: "Do sectoral infant-industry policies build lasting competitive capability?"
+    pillar: sectors
+    outcome_id: competitiveness
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: synthesis
+    principal_result: "Natural-experiment studies of infant-industry episodes find behaviour consistent with the infant-industry hypothesis, but with qualifications: French protected regions built persistent mechanised spinning capacity and Korea's HCI drive raised targeted-sector output and comparative advantage, while protected North American shipbuilders adopted metal ships but never became globally competitive."
+    mechanism: "Temporary protection shifts the location and profitability of learning; costly experimentation with complementary organisational practices (Juhász et al. 2023)."
+    conditions: "Episodes in follower countries where the industry needed a new technology; Korea HCI is the only episode with a modern policy toolkit."
+    limitations: "Authors state that the historical natural experiments are too abstract to inform policymaking directly and that reduced-form designs cannot evaluate efficiency or aggregate welfare."
+    design_features_tested: []
+    source_location: "Section 4.4, pp. 228-229"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.4 pp. 228-229 (Juhasz 2018, Hanlon 2020 not competitive, Lane HCI; natural experiments 'too abstract', HCI the exception)"
+  - finding_id: juhasz2024new-f2
+    policy_case_id: ""
+    research_question: "What practical constraints determine whether industrial policy can work?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: synthesis
+    principal_result: "The dispute is not over rationales, which the authors judge broad and strong, but over information and political capture; the decisive capability is not picking winners but letting losers go, which needs clear benchmarks, close monitoring and explicit mechanisms for reversing course (Solyndra was supported long after it was evidently unviable)."
+    mechanism: "Portfolio logic: some failures are expected; welfare losses come from failing to withdraw support."
+    conditions: "Applies wherever support is discretionary and politically salient."
+    limitations: "Argument and anecdote (Solyndra, Tesla, Fundación Chile), not systematic evidence on exit mechanisms."
+    design_features_tested: [{feature: review_mechanism, result: "Argued necessary to stop backing losers; not tested."}, {feature: sunset_clause, result: "Reversal mechanisms argued necessary; not tested."}]
+    source_location: "Section 2.3, p. 218"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 2.3 p. 218 (letting losers go; Solyndra backed long after evident; benchmarks, monitoring, reversal mechanisms)"
+  - finding_id: juhasz2024new-f3
+    policy_case_id: ""
+    research_question: "Can correlations between intervention and performance tell us whether industrial policy works?"
+    pillar: institutions
+    outcome_id: productivity
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: synthesis
+    principal_result: "Rent-seeking and developmental governments are observationally equivalent in the correlation between policy intensity and economic performance, so the older correlational literature (including negative findings) cannot settle whether industrial policy works; explicit models of government behaviour or exogenous variation are needed."
+    mechanism: "Policy endogeneity: subsidies respond to unobserved economic and political determinants of growth."
+    conditions: "Applies to cross-sector or cross-country regressions of outcomes on policy intensity."
+    limitations: "Equally undermines early positive correlational evidence; does not itself show that policy works."
+    design_features_tested: []
+    source_location: "Section 4.2, pp. 226-227"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.2 p. 226 (rent-seeking and developmental governments observationally equivalent)"
+  - finding_id: juhasz2024new-f4
+    policy_case_id: juhasz2024new-pc2
+    research_question: "Do place-based industrial investments create lasting local industrial capability?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: synthesis
+    principal_result: "Historical natural experiments (WWII plant construction in the US, Finnish war reparations industry) and quasi-random investment subsidies in lagging regions find large and persistent local manufacturing gains and upward mobility for children in treated areas; Italian southern subsidies show agglomeration that grew after the policy ended."
+    mechanism: "Agglomeration and demand for local knowledge-intensive services; access to well-paid manufacturing jobs."
+    conditions: "Local outcomes; most studies test and find small displacement to neighbouring areas."
+    limitations: "Japan's Technopolis bonus depreciation leaked through multiplant firms shifting activity (LaPoint and Sakabe); the UK distressed-area subsidy raised jobs but had no effect on TFP (Criscuolo et al. 2019); a full general-equilibrium evaluation is lacking."
+    design_features_tested: [{feature: geographic_restriction, result: "Local gains; leakage through multiplant firms in one case."}]
+    source_location: "Section 4.6, pp. 231-232"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.6 pp. 231-232; added to limitations the Criscuolo et al. (2019) UK null on TFP reported in the same passage"
+  - finding_id: juhasz2024new-f5
+    policy_case_id: juhasz2024new-pc2
+    research_question: "Do large mission-oriented public R&D pushes generate durable innovation?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: synthesis
+    principal_result: "WWII R&D and the Apollo programme shaped the location of US innovation for decades, but places were chosen for prior capability: the long-run effect in Gross and Sampat is driven entirely by the 5% of clusters most innovative in 1930, and NASA spent where pre-Sputnik space specialisation already existed."
+    mechanism: "Technology spillovers to private sector; agglomeration in already-capable clusters."
+    conditions: "Very large, wartime or space-race spending; already-capable locations."
+    limitations: "Possible displacement rather than growth; limited ability to speak to economy-wide counterfactuals; unclear transfer to normal times."
+    design_features_tested: [{feature: targeting_precision, result: "Effects concentrated where pre-existing capability was strongest."}]
+    source_location: "Section 4.5, pp. 230-231"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: juhasz2024new-f6
+    policy_case_id: juhasz2024new-pc1
+    research_question: "Do sectoral industrial policies help downstream user industries?"
+    pillar: sectors
+    outcome_id: exports
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: synthesis
+    principal_result: "The review cites cross-country evidence (Blonigen 2016) that steel industrial policies worsen downstream sectors' export performance in developing countries, the opposite of Lane's Korean result, and calls for more work on what makes sectoral policies effective."
+    mechanism: "Promotion of an upstream input can raise costs or lower quality for downstream users."
+    conditions: "Developing countries; steel sector."
+    limitations: "Reported second hand in the review; the review does not discuss the study's design."
+    design_features_tested: []
+    source_location: "Section 4.4, p. 229"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: added; adverse result in the review's Section 4.4 not recorded by the first extraction"
+
+effect_estimates: []

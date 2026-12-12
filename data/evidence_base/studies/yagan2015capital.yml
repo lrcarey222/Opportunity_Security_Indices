@@ -1,0 +1,241 @@
+study:
+  study_id: yagan2015capital
+  title: "Capital Tax Reform and the Real Economy: The Effects of the 2003 Dividend Tax Cut"
+  authors: ["Yagan, Danny"]
+  year: 2015
+  journal_or_publisher: "American Economic Review"
+  doi: "10.1257/aer.20130098"
+  working_paper_id: ""
+  url: "https://eml.berkeley.edu/~yagan/DividendTax.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Online appendix (AEA)", url: "https://www.aeaweb.org/aer/app/10512/20130098_app.pdf", relation: companion_document}
+  summary: >-
+    Tests whether the 2003 US dividend tax cut, one of the largest cuts ever to a US capital income tax rate,
+    raised corporate investment and worker pay. The design uses confidential corporate tax returns for 1996-2008
+    and compares C-corporations, which pay dividend tax, with S-corporations, which do not, within the same
+    industry and size bins, in a difference-in-differences on a sample of about 73,000 private firms that employ
+    over half of US private-sector workers. Investment and employee compensation of C-corporations tracked
+    S-corporations before and after 2003; the estimates are precise zeros that rule out the elasticities implied
+    by standard cost-of-capital models. Shareholder payouts, in contrast, jumped immediately, showing the tax cut
+    was salient. The study is a strong null for a broad, untargeted capital-tax incentive and a contrast with
+    temporary, cash-flow-front-loaded incentives such as bonus depreciation. It identifies relative, not aggregate,
+    effects and covers only near-term outcomes.
+  research_designs: [difference_in_differences, event_study, observational_regression]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [economy_wide]
+  study_period: "1996-2008"
+  funding_conflicts: "Tax data accessed under contract with the IRS Statistics of Income Division; author declares no relevant or material financial interests (p. 3531 footnote)."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1257/aer.20130098", "https://eml.berkeley.edu/~yagan/DividendTax.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Located via OpenAlex (AER DOI). Read the published AER typeset PDF hosted on the author's Berkeley site: abstract, introduction (pp. 3531-3534), Table 2 (p. 3547) and text p. 3548, Table 3 and Section IV.F (pp. 3550-3551), Table 4 and payouts text (p. 3555), footnote 38, conclusion (p. 3561). Wave 4 batch C1; the other batch items (Gavi AMC evaluation = bcg2015advance, Irwin semiconductor = irwin1996trade, Cour des comptes EPR = ccomptes2020filiere, Commerce OIG CHIPS = docoig2025commerce) were already in the corpus and were not duplicated."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "C- vs S-corporations in the same narrow industry-size bins, reweighted; parallel pre-2003 trends; contemporaneous tax changes discussed (Section IV.E)."}
+    identification_strategy: {rating: high, note: "Statutory exposure to dividend tax determined by legal form, which rarely switches (under 4 percent in sample)."}
+    measurement_quality: {rating: high, note: "Administrative tax-return measures of investment, net investment, compensation and payouts."}
+    counterfactual_credibility: {rating: moderate, note: "S-corporations are a credible control but legal form is not random; a positive payout response validates salience."}
+    sample_coverage: {rating: moderate, note: "Private firms with USD 1m-1bn assets; public firms only in robustness checks; smallest firms excluded."}
+    statistical_uncertainty: {rating: high, note: "Firm-clustered SEs; tight 95 percent CIs reported in elasticity terms."}
+    robustness: {rating: high, note: "Balanced panel, alternative winsorizing, scalings, pre-trend controls, 14 appendix variations, all null."}
+    external_validity: {rating: moderate, note: "One permanent-intent cut to a shareholder-level tax in 2003; says little about targeted or front-loaded credits."}
+    transparency_reproducibility: {rating: low, note: "Confidential IRS microdata; not publicly replicable."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: moderate, note: "Counter-evidence on broad capital-tax incentives as an investment tool; not about sector targeting."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Legal form chosen at incorporation; mitigated by fine bin reweighting and pre-trend checks."}
+    policy_endogeneity: {level: low, note: "National tax change not driven by relative C- vs S-corporation outcomes."}
+    reverse_causality: {level: low, note: "Firm outcomes do not set federal dividend tax rates."}
+    omitted_variables: {level: some_concerns, note: "Concurrent ordinary-income rate cut favoured S-corporations; author argues it is too small to mask a large effect."}
+    pre_trend_violation: {level: low, note: "Investment and compensation trended similarly before 2003 (Figure 2)."}
+    anticipation_effects: {level: low, note: "Cut was enacted quickly in 2003; payout spike timed with enactment."}
+    treatment_heterogeneity: {level: low, note: "Null within every size decile and across six firm traits (Figure 3, Table 3)."}
+    spillovers_to_controls: {level: some_concerns, note: "If C-corp investment displaced S-corp investment the design overstates aggregate effects (footnote 3); bias runs against finding a null."}
+    survivorship_bias: {level: low, note: "Unbalanced and balanced panels give similar results."}
+    publication_bias: {level: low, note: "A prominent null result; selective reporting toward significance is not a concern here."}
+    model_dependence: {level: low, note: "Reduced-form DiD; elasticity interpretation needs only the statutory rate change."}
+  us_applicability: {rating: high, note: "US federal tax policy; directly relevant when broad capital-tax cuts are offered as a substitute for targeted investment incentives."}
+
+policy_cases:
+  - policy_case_id: yagan2015capital-pc1
+    program: "Jobs and Growth Tax Relief Reconciliation Act of 2003 dividend tax cut"
+    legislation: ["JGTRRA 2003"]
+    instrument_ids: [horizontal_policy_reference]
+    objective: "Stimulate near-term corporate investment and hiring by lowering the tax on dividend income."
+    rationales: [none_identified]
+    rationale_evidence: "Justified by a cost-of-capital argument from traditional dividend-tax models; the study finds no real response, consistent with the new view in which marginal investment is financed from retained earnings."
+    barriers: [high_cost_of_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2003-2008 (study window)"
+    policy_intensity: "Top statutory dividend tax rate cut from 44.7 to 20.8 percent (Table 2 notes); top federal individual dividend rate from 38.6 to 15 percent."
+    eligibility: "All dividends paid by C-corporations to individual shareholders."
+    conditionality: "None; benefit not tied to investment."
+    design_features: [targeting_precision, eligibility, generosity]
+    complementary_policies: "Expanded bonus depreciation and accelerated ordinary-income rate cuts in the same 2003 act, applying to both C- and S-corporations."
+    institutional_arrangements: "Individual income tax administered by IRS."
+
+findings:
+  - finding_id: yagan2015capital-f1
+    policy_case_id: yagan2015capital-pc1
+    research_question: "Do broad cuts to capital income taxes raise corporate investment?"
+    pillar: tools
+    outcome_id: capital_expenditure
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "C-corporation investment did not change relative to S-corporations after the 2003 cut; the estimated elasticity is zero with a tight confidence interval that excludes the range predicted by traditional models and consensus cost-of-capital elasticities."
+    mechanism: "Consistent with the new view: if marginal investment is funded from retained earnings, a dividend tax cut raises after-tax returns and the opportunity cost of retention equally, leaving investment unchanged."
+    conditions: "Private firms with USD 1m-1bn assets, five years after the cut; null within every size decile and when public firms in range are added."
+    limitations: "Relative effect only; near-term horizon; a single reform whose features (temporary-seeming, shareholder-level) may weaken the cost-of-capital channel."
+    design_features_tested: [{feature: targeting_precision, result: "An untargeted shareholder-level tax cut not conditioned on investment produced no investment response."}]
+    source_location: "Table 2, cols. 1-2, p. 3547; text p. 3548; introduction p. 3533"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: yagan2015capital-f2
+    policy_case_id: yagan2015capital-pc1
+    research_question: "Do capital tax cuts raise worker earnings?"
+    pillar: tools
+    outcome_id: earnings
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Total employee compensation of C-corporations did not rise relative to S-corporations; the point estimate is slightly negative and the upper bound of the confidence interval is small."
+    mechanism: "No investment response, so no derived labour-demand response."
+    conditions: "Same sample and horizon as the investment result."
+    limitations: "Compensation measured as wage bill, not employment or wages per worker separately."
+    design_features_tested: []
+    source_location: "Table 2, cols. 10-12, p. 3547; introduction p. 3533"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: yagan2015capital-f3
+    policy_case_id: yagan2015capital-pc1
+    research_question: "Did firms respond to the tax cut at all, and through which margin?"
+    pillar: tools
+    outcome_id: producer_rents
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Payouts to shareholders (dividends plus buybacks) of C-corporations jumped immediately in 2003 relative to S-corporations and stayed higher, showing the cut was salient while real outcomes did not move; the support flowed to shareholders rather than new capacity."
+    mechanism: "Lower dividend tax raises the after-tax value of distributing cash; payouts respond, investment does not."
+    conditions: "Large in percentage terms but small in dollars relative to investment (footnote 38)."
+    limitations: "Assessment as adverse is relative to the stated investment objective; payouts could be a neutral reshuffling of claims. No test of whether payouts funded investment elsewhere in the economy."
+    design_features_tested: [{feature: performance_conditionality, result: "Not tested directly; the unconditional benefit was taken as payouts rather than investment."}]
+    source_location: "Table 4, col. 2, p. 3555; text p. 3555; footnote 38, p. 3556"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: yagan2015capital-f4
+    policy_case_id: yagan2015capital-pc1
+    research_question: "Does a broad capital tax cut reallocate investment toward better firms even if the level does not change?"
+    pillar: tools
+    outcome_id: capital_expenditure
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Triple-difference estimates by size, age, growth, profitability, cash and leverage show no subgroup with a significant investment or compensation response, and no pattern consistent with an efficiency-enhancing reallocation channel."
+    mechanism: "Tests the Chetty-Saez prediction that poorly governed firms cut wasteful investment while others raise equity-financed investment."
+    conditions: "Top-quintile versus bottom-quintile splits on six lagged traits."
+    limitations: "Wider standard errors than the main estimate; productivity of investment not measured directly."
+    design_features_tested: [{feature: firm_size, result: "No difference in response across size deciles or size quintiles."}]
+    source_location: "Table 3, p. 3550; Figure 3 and Section IV.F, p. 3551"
+    strategic_choices: [catch_up]
+    relevance: low
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: yagan2015capital-e1
+    finding_id: yagan2015capital-f1
+    outcome_measure: "Investment (dollars per dollar of lagged tangible capital), winsorized at 95th percentile"
+    treatment_measure: "C-corporation x post-2003"
+    estimate: -0.0002
+    unit: "USD of investment per USD of lagged tangible capital per year"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0042
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "333,029 firm-years; 73,188 firms"
+    estimation_method: "Difference-in-differences, dollar-weighted, S-corporations reweighted to C-corporation industry-size bins, firm-clustered SEs"
+    specification: "Unbalanced panel with lagged controls (Table 2 col. 2); pre-2003 C-corp mean 0.2428"
+    time_horizon: "2003-2008"
+    baseline: "S-corporations"
+    geography: USA
+    technology: economy_wide
+    transferability: "Implied elasticity w.r.t. one minus the top dividend tax rate 0.00, 95 percent CI -0.08 to 0.08 (same column); broad tax rate cut, not a targeted credit."
+    source_location: "Table 2, col. 2, p. 3547; text p. 3548"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 2, col. 2, p. 3547 (-0.0002, SE 0.0042; elasticity 0.00 [-0.08, 0.08]) and text p. 3548"
+  - estimate_id: yagan2015capital-e2
+    finding_id: yagan2015capital-f2
+    outcome_measure: "Employee compensation (dollars per dollar of lagged revenue), winsorized at 95th percentile"
+    treatment_measure: "C-corporation x post-2003"
+    estimate: -0.0013
+    unit: "USD of compensation per USD of lagged revenue per year"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0020
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "333,029 firm-years; 73,188 firms"
+    estimation_method: "Difference-in-differences as in e1"
+    specification: "Unbalanced panel with lagged controls (Table 2 col. 11); implied elasticity -0.02, 95 percent CI -0.07 to 0.04"
+    time_horizon: "2003-2008"
+    baseline: "S-corporations"
+    geography: USA
+    technology: economy_wide
+    transferability: "Broad capital tax cut."
+    source_location: "Table 2, col. 11, p. 3547"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 2, col. 11, p. 3547 (-0.0013, SE 0.0020; elasticity -0.02 [-0.07, 0.04]); text p. 3548 rounds the point estimate to -0.0014"
+  - estimate_id: yagan2015capital-e3
+    finding_id: yagan2015capital-f3
+    outcome_measure: "Total payouts to shareholders in 2003, relative to pre-2003 type mean"
+    treatment_measure: "C-corporation x year 2003"
+    estimate: 21.5
+    unit: "percent"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 4.1
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "333,029 firm-years; 73,188 firms"
+    estimation_method: "Difference-in-differences with year-specific interactions, lagged controls"
+    specification: "Unbalanced panel, Table 4 col. 2; text reports t-statistic over 5 and implied payout elasticity 0.50"
+    time_horizon: "2003 (immediate)"
+    baseline: "S-corporations"
+    geography: USA
+    technology: economy_wide
+    transferability: "Value from the text on p. 3555; Table 4 col. 2 prints 21.4 (SE 4.1) for the 2003 interaction."
+    source_location: "Text p. 3555 referring to Table 4, col. 2"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at text p. 3555 (21.5 percent, t over 5); Table 4 col. 2 row C-Corp x Year-2003 prints 21.4 (SE 4.1), SE added from the table"

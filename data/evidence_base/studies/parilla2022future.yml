@@ -1,0 +1,215 @@
+study:
+  study_id: parilla2022future
+  title: "The future of place-based economic policy: Early insights from the Build Back Better Regional Challenge"
+  authors: ["Parilla, Joseph", "Haskins, Glencora", "Muro, Mark"]
+  year: 2022
+  journal_or_publisher: "Brookings Metro, Brookings Institution"
+  doi: ""
+  working_paper_id: ""
+  url: "https://www.brookings.edu/wp-content/uploads/2022/11/EDA-BBBRC_final.pdf"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    The first report of an applied research partnership between Brookings Metro and the Economic Development
+    Administration, reviewing the design and selection phase of the $1 billion Build Back Better Regional Challenge. The
+    authors code all 60 Phase 2 finalist applications by cluster maturity, governance model, intervention type, matching
+    funds and planned metrics. The competition drew 529 concept proposals and $4.3 billion of requests from finalists, but
+    the planning sprint strained regional capacity. Federal money made up about 71 percent of requested funding; equity
+    plans were strong in only a third of finalists. The report contains no outcome data: it describes proposals and
+    planned metrics, not results, and it was produced with EDA funding by researchers advising the agency.
+  research_designs: [descriptive_statistics, qualitative]
+  primary_design: descriptive_statistics
+  pillars: [tools, institutions]
+  themes: [place_based, complementarity]
+  countries: [USA]
+  technologies: [manufacturing_general, clean_energy_general]
+  study_period: "July 2021 - September 2022 (competition phases)"
+  funding_conflicts: "Prepared using federal funds under EDA award ED22HDQ3070081 as part of a Brookings-EDA research partnership; EDA staff guided the report's development. The evaluator is funded by the programme administrator."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.brookings.edu/wp-content/uploads/2022/11/EDA-BBBRC_final.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Located via the batch link (no DOI). Read the executive summary (pp. 3-5), Finding 1 (pp. 13-15), the matching-funds finding (Finding 4, p. 22), Finding 6 on metrics (pp. 26-28), Finding 7 on equity (pp. 29-30), the methodological appendix (pp. 35-36) and acknowledgements (p. 37) via pdftotext. Page numbers are the report's printed numbers."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "No causal claim; describes applications."}
+    identification_strategy: {rating: not_applicable, note: "Descriptive review."}
+    measurement_quality: {rating: moderate, note: "Systematic coding of all 60 applications; cluster maturity coded qualitatively."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: high, note: "All 60 Phase 2 finalists."}
+    statistical_uncertainty: {rating: not_applicable, note: "Shares of a census."}
+    robustness: {rating: low, note: "Single coding team; no inter-coder reliability reported."}
+    external_validity: {rating: moderate, note: "Relevant to Tech Hubs and other competitive place-based grants."}
+    transparency_reproducibility: {rating: moderate, note: "Coding rules described; coded data not published."}
+    conflicts_of_interest: {rating: moderate, note: "Funded by and written in partnership with the administering agency."}
+    neis_relevance: {rating: moderate, note: "Design and capacity evidence for place-based coordination; no outcomes."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Finalists selected by EDA from 529 proposals; unfunded applicants not followed."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No effect estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No panel."}
+    anticipation_effects: {level: not_applicable, note: "No panel."}
+    treatment_heterogeneity: {level: some_concerns, note: "Large variation in cluster maturity and governance."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "Census of finalists at application stage."}
+    publication_bias: {level: some_concerns, note: "Programme-funded report likely to emphasise promise."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "US federal programme; directly informs EDA Tech Hubs and similar competitions."}
+
+policy_cases:
+  - policy_case_id: parilla2022future-pc1
+    program: "Build Back Better Regional Challenge (EDA)"
+    legislation: ["ARP EDA Economic Adjustment Assistance"]
+    instrument_ids: [regional_development_program, cluster_coordination]
+    objective: "Build or revive nationally important regional industry clusters while benefiting historically excluded communities"
+    rationales: [coordination_failure, distributional_regional]
+    rationale_evidence: "Assumed by programme design; coalitions asked to state 'but for' constraints, not tested."
+    barriers: [coordination_failure, workforce_capability_gap, infrastructure_constraint]
+    country: USA
+    geographic_scale: subnational
+    technologies: [manufacturing_general, clean_energy_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Awards September 2022; five-year grants"
+    policy_intensity: "$1 billion; 21 awards of $25-65 million; $500,000 Phase 2 planning grants to 60 finalists"
+    eligibility: "Regional coalitions of governments, universities, industry and community organisations"
+    conditionality: "Matching resources encouraged; coalitions must track metrics"
+    design_features: [competitive_allocation, geographic_restriction, administrative_burden]
+    complementary_policies: "Technical assistance through EDA regional offices, NLC, RTI and SSTI"
+    institutional_arrangements: "Coalition governance ranging from centralised to facilitative; Investment Review Committee of non-political federal staff"
+
+findings:
+  - finding_id: parilla2022future-f1
+    policy_case_id: parilla2022future-pc1
+    research_question: "Can competitive place-based grants mobilise regional coalitions?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "The competition drew 529 concept proposals; 60 finalists with $500,000 planning grants built full strategies in weeks and requested $4.3 billion against a $1 billion budget, but the sprint significantly strained regional capacity and required heavy technical assistance."
+    mechanism: "Large flexible prizes align local actors, but complex applications favour well-resourced regions."
+    conditions: "Short deadlines; many forms; lower-capacity rural and tribal applicants."
+    limitations: "Activity outcomes; says nothing about whether clusters grow."
+    design_features_tested:
+      - {feature: competitive_allocation, result: "Generated broad interest and plans; high application burden."}
+      - {feature: administrative_burden, result: "Strained applicant capacity."}
+    source_location: "Executive Summary p. 3; Finding 1, pp. 13-15"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: parilla2022future-f2
+    policy_case_id: parilla2022future-pc1
+    research_question: "How much non-federal finance do place-based grants mobilise?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Federal funds made up about 71 percent of requested budgets; applicants added 13 percent, states 6 percent, other sources including industry and philanthropy 6 percent and local governments 4 percent."
+    mechanism: "Matching was encouraged rather than required at a fixed rate."
+    conditions: "Requested, not realised, funding at application stage."
+    limitations: "Pledges only; private industry share is small and not separated from philanthropy."
+    design_features_tested: []
+    source_location: "Executive Summary p. 4; Finding 4, p. 22 and Figure 7"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: parilla2022future-f3
+    policy_case_id: parilla2022future-pc1
+    research_question: "Can place-based industrial programmes embed distributional goals?"
+    pillar: institutions
+    outcome_id: regional_impact
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Equity was the programme's top priority, yet only about a third of finalists set out strong equity strategies; just over half had mixed success and about 13 percent had no comprehensive plan, often relying on boilerplate."
+    mechanism: "Short planning period and gaps between community organisations and industry-university leads."
+    conditions: "Application stage."
+    limitations: "Authors' qualitative rating; no outcome data."
+    design_features_tested: []
+    source_location: "Finding 7, pp. 29-30, Figure 14"
+    strategic_choices: [catch_up]
+    relevance: low
+    verification_status: draft_extraction
+  - finding_id: parilla2022future-f4
+    policy_case_id: parilla2022future-pc1
+    research_question: "Are place-based programmes set up to measure their outcomes?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Coalitions chose their own metrics: over 90 percent tracked markets, workforce, activity and governance measures, but only 82 percent production capacity, 67 percent financing and 53 percent innovation and commercialisation measures, leaving no common outcome framework."
+    mechanism: "Flexible design delegates measurement to grantees."
+    conditions: "Application stage; awardees face stricter tracking later."
+    limitations: "Report itself contains no outcome evidence."
+    design_features_tested:
+      - {feature: review_mechanism, result: "No standard outcome metrics across coalitions at award."}
+    source_location: "Executive Summary p. 5; Finding 6, pp. 26-28"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: parilla2022future-e1
+    finding_id: parilla2022future-f2
+    outcome_measure: "Federal share of total requested funding across 60 Phase 2 applications"
+    treatment_measure: ""
+    estimate: 71
+    unit: "percent of requested funding"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "60 finalist applications"
+    estimation_method: "Coding of application budgets"
+    specification: ""
+    time_horizon: "Application stage, 2022"
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Requested, not realised, funds."
+    source_location: "Executive Summary p. 4; Finding 4, p. 22"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Executive Summary p. 4 and Finding 4, p. 22 (approximately 71 percent)"
+  - estimate_id: parilla2022future-e2
+    finding_id: parilla2022future-f3
+    outcome_measure: "Share of finalists with strong, clear equity strategies"
+    treatment_measure: ""
+    estimate: 33.33
+    unit: "percent of 60 finalists"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "60 finalist applications"
+    estimation_method: "Authors' qualitative rating"
+    specification: ""
+    time_horizon: "Application stage, 2022"
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Descriptive."
+    source_location: "Figure 14, p. 29"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Figure 14, p. 29 (33.33 percent strong, clear equity arguments)"

@@ -1,0 +1,283 @@
+study:
+  study_id: aldy2023investment
+  title: "Investment versus Output Subsidies: Implications of Alternative Incentives for Wind Energy"
+  authors: ["Aldy, Joseph E.", "Gerarden, Todd D.", "Sweeney, Richard L."]
+  year: 2023
+  journal_or_publisher: "Journal of the Association of Environmental and Resource Economists 10(4): 981-1018"
+  doi: "10.1086/723142"
+  working_paper_id: "NBER w24378"
+  url: "https://www.albany.edu/sites/default/files/2019-08/INVESTMENT%20VERSUS%20OUTPUT%20SUBSIDIES.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 24378 (March 2018), the version read", url: "https://www.nber.org/papers/w24378", relation: earlier_working_paper}
+    - {label: "SSRN 3134792 (2018)", url: "https://doi.org/10.2139/ssrn.3134792", relation: earlier_working_paper}
+  summary: >-
+    Uses the 2009 introduction of the Section 1603 Treasury cash grant, which let US wind developers swap the
+    per-MWh Production Tax Credit for an upfront grant worth 30 percent of investment cost, as a natural experiment.
+    A fuzzy regression discontinuity around the January 2009 eligibility date and a matched pre/post comparison both
+    find that plants taking the investment subsidy generate roughly a tenth less electricity per unit of capacity than
+    they would have under the output subsidy, so the government paid more per MWh delivered. A back-of-envelope entry
+    calculation suggests the grant brought in few plants that would not otherwise have been built. Negative wholesale
+    prices explain only part of the output gap. The published version extends the extensive-margin analysis and
+    concludes output subsidies are more cost-effective over a large range of output targets; that extension was read
+    only in the abstract.
+  research_designs: [regression_discontinuity, instrumental_variables, difference_in_differences, observational_regression, calibrated_model]
+  primary_design: regression_discontinuity
+  pillars: [tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [wind]
+  study_period: "2005-2014 (plants entering 2005-2012; monthly generation 2010-2014 in the RD sample)"
+  funding_conflicts: "Alfred P. Sloan Foundation and Harvard University Center for the Environment; Aldy acknowledges support from BP, the Taubman Center and the Belfer Center; Gerarden held an EPA STAR fellowship (NBER WP acknowledgements, title page)."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://www.albany.edu/sites/default/files/2019-08/INVESTMENT%20VERSUS%20OUTPUT%20SUBSIDIES.pdf"
+    - "https://api.openalex.org/works/doi:10.1086/723142"
+    - "https://api.crossref.org/works?query.bibliographic=Investment+versus+Output+Subsidies+Wind+Energy+Aldy"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref/OpenAlex and web search. Read NBER WP 24378 (March 2018) via the albany.edu copy because nber.org was in maintenance; the JAERE 2023 version is paywalled and only its abstract was read. Published abstract reports 10-12 percent output loss; WP numbers used for estimates. Replication code: github.com/rlsweeney/public_ags_output_subsidies."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Two designs with different identifying assumptions give similar 10-11 percent output losses."}
+    identification_strategy: {rating: high, note: "Unexpected 2009 grant creation; long development lead times fix siting and capital before the policy (RD on time)."}
+    measurement_quality: {rating: high, note: "EIA monthly plant generation and wind-quality controls; capacity factor is the right outcome for an output objective."}
+    counterfactual_credibility: {rating: moderate, note: "RD uses time as running variable; matched comparison relies on observables for post-2009 selection into the grant."}
+    sample_coverage: {rating: high, note: "Full population of US wind farms entering 2005-2012."}
+    statistical_uncertainty: {rating: moderate, note: "Clustered SEs reported; preferred RD estimate is about 2.6 SEs from zero with wide intervals."}
+    robustness: {rating: high, note: "Bandwidths, matching variants, geographic and negative-price subsamples (Tables 6-9, Figure 3)."}
+    external_validity: {rating: moderate, note: "Specific to wind with high marginal-effort returns and negative-price exposure; transfer to manufacturing subsidies uncertain."}
+    transparency_reproducibility: {rating: high, note: "Public GitHub code and data repository and Harvard Dataverse replication data."}
+    conflicts_of_interest: {rating: moderate, note: "One author acknowledges BP support; no direct stake in the wind subsidy result identified."}
+    neis_relevance: {rating: high, note: "Directly tests investment versus output subsidy design, the ITC/PTC choice that recurs in the IRA."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Post-2009 developers chose the grant; the RD instruments choice with eligibility to address this."}
+    policy_endogeneity: {level: low, note: "Grant created as a financial-crisis response, not in reaction to plant productivity."}
+    reverse_causality: {level: low, note: "Plant output cannot cause the national subsidy regime."}
+    omitted_variables: {level: some_concerns, note: "Turbine vintage and technology improve over time; controlled with matching and time effects."}
+    pre_trend_violation: {level: some_concerns, note: "Time-based RD cannot test pre-trends directly; matching result offers a check."}
+    anticipation_effects: {level: low, note: "Grant was unexpected; plants near cutoff had capital decisions fixed."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effect partly driven by negative-price regions; varies by ISO (Table 9)."}
+    spillovers_to_controls: {level: low, note: "Grant and PTC plants sell into shared markets but spillovers on own output are unlikely."}
+    survivorship_bias: {level: low, note: "Plants rarely exit within the window."}
+    publication_bias: {level: unclear, note: "Single high-profile study; no replication beyond the authors' own versions."}
+    model_dependence: {level: some_concerns, note: "Cost-effectiveness and entry results depend on assumed discount rates and profit model."}
+  us_applicability: {rating: high, note: "US federal tax credit design; the IRA again lets projects choose between ITC and PTC, so the trade-off transfers directly, though wind is now more mature."}
+
+policy_cases:
+  - policy_case_id: aldy2023investment-pc1
+    program: "Section 1603 Treasury cash grant in lieu of the Production Tax Credit (ARRA 2009)"
+    instrument_ids: [capital_grant, production_tax_credit]
+    objective: "Sustain wind investment during the 2008-09 tax-equity collapse and reduce power-sector emissions."
+    rationales: [environmental_externalities, financial_market_failure]
+    rationale_evidence: "Environmental rationale assumed; the financing-market rationale (tax equity collapse) is described institutionally but not tested."
+    barriers: [limited_access_to_finance, high_upfront_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [wind]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: industrial_scaling
+    commercial_maturity: industrial_scaling
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US onshore wind broadly at the global frontier in 2009."
+    implementation_period: "2009-2012 (projects placed in service)"
+    policy_intensity: "Grant of 30 percent of eligible investment cost versus PTC of roughly $23/MWh for ten years (NBER WP, p. 3)."
+    eligibility: "Wind projects placed in service (or starting construction) in the eligibility window could choose grant or PTC."
+    conditionality: "PTC paid only per MWh produced; the grant was paid upfront with no output condition."
+    design_features: [performance_conditionality, generosity, eligibility, duration]
+    complementary_policies: "State renewable portfolio standards and power purchase agreements; controlled with state fixed effects."
+    institutional_arrangements: "Administered by the US Treasury as a cash payment in lieu of a tax credit."
+
+findings:
+  - finding_id: aldy2023investment-f1
+    policy_case_id: aldy2023investment-pc1
+    research_question: "Do investment subsidies deliver less output than output subsidies for the same projects?"
+    pillar: tools
+    outcome_id: production
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Wind farms that took the upfront grant generated about 3 capacity-factor points (about 10 percent) less electricity than comparable plants claiming the per-MWh credit, in the preferred fuzzy RD."
+    mechanism: "Removing the per-unit reward lowers the return to costly effort on maintenance, curtailment and operation."
+    conditions: "Plants entering within 12 months of January 2009; capital and siting already fixed."
+    limitations: "Local effect near the cutoff; time is the running variable; mechanism only partly identified."
+    design_features_tested: [{feature: performance_conditionality, result: "Output-conditional support yields more output per unit of capacity than unconditional upfront support."}]
+    source_location: "Table 4, col. 6 and text, NBER WP pp. 17-18"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 col. 6 (printed p. 17, PDF p. 18) and text printed p. 18 (roughly 10 percent)."
+  - finding_id: aldy2023investment-f2
+    policy_case_id: aldy2023investment-pc1
+    research_question: "Is the investment-subsidy productivity penalty robust to a different identification strategy and sample?"
+    pillar: tools
+    outcome_id: production
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "A matched pre/post comparison on all 2005-2012 entrants finds grant recipients produce roughly 11 percent less than matched output-subsidy plants, close to the RD result."
+    mechanism: "As f1; some evidence that grant recipients also shifted their capital mix (Table 10)."
+    conditions: "Coarsened exact matching on state, regulation, ownership, size and wind quality."
+    limitations: "Relies on matching on observables for post-2009 grant choice; within-group differences cannot be fully ruled out."
+    design_features_tested: []
+    source_location: "Table 6, col. 5, NBER WP printed p. 21 (PDF p. 22); text printed p. 20"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 6 col. 5 (printed p. 21, PDF p. 22) and text printed p. 20 (3.5 points, 11 percent); location clarified as printed/PDF pages."
+  - finding_id: aldy2023investment-f3
+    policy_case_id: aldy2023investment-pc1
+    research_question: "What did the investment subsidy cost the government per unit of clean output?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Combining the output loss with a profitability model, the grant raised the average public cost per lifetime MWh by about 12 percent relative to the credit."
+    mechanism: "Same or larger subsidy outlay spread over less output."
+    conditions: "Assumes never-profitable plants would not have entered without the grant; alternative assumption changes the entry effect."
+    limitations: "Back-of-envelope entry model with assumed discount rates; not a structural estimate of entry."
+    design_features_tested: [{feature: generosity, result: "More than one-third of grant claimants would have received a larger total subsidy under the PTC."}]
+    source_location: "Table 11 and Section 6.3, NBER WP pp. 29-30"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 11 (printed p. 29) and Section 6.3 text printed p. 30 ($10.38 to $11.64, 12 percent; over one-third would get more under PTC)."
+  - finding_id: aldy2023investment-f4
+    policy_case_id: aldy2023investment-pc1
+    research_question: "Did the investment subsidy bring in additional projects?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Few grant-claiming plants appear profitable only under the grant: 4 of 199 classed as marginal, with 44 never profitable under either regime, so the additional output depends heavily on what is assumed about the latter group."
+    mechanism: "Extensive-margin entry induced by front-loaded cash when tax equity was scarce."
+    conditions: "2009-2012 entrants; profitability computed from predicted output and assumed financing terms."
+    limitations: "No direct estimate of entry; never-profitable group signals unobserved factors."
+    design_features_tested: []
+    source_location: "Table 11 and Section 6.3, NBER WP pp. 29-30"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: aldy2023investment-f5
+    policy_case_id: aldy2023investment-pc1
+    research_question: "Is the output gap a costly-effort response or an artefact of negative power prices, and does it matter for emissions?"
+    pillar: tools
+    outcome_id: emissions
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Excluding negative-price regions and seasons shrinks but does not remove the gap; output subsidies induce production when prices are negative, which reduces emissions in four large markets but not in California and Texas, where marginal emissions are lower in those hours."
+    mechanism: "Output subsidies reward generation even when its market value is negative."
+    conditions: "ISO-specific negative-price frequency 2011-2014 and marginal emission rates from external estimates."
+    limitations: "Negative-price subsamples are small and several estimates are imprecise (Table 9)."
+    design_features_tested: [{feature: targeting_precision, result: "Output subsidies target output rather than the emissions externality; mis-targeted where negative-price hours are low-emission."}]
+    source_location: "Table 9 and Section 6.1, NBER WP pp. 25-27"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: aldy2023investment-f6
+    policy_case_id: aldy2023investment-pc1
+    research_question: "Accounting for entry, which subsidy is more cost-effective?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "The published version's abstract states that, once extensive-margin effects are included, output subsidies are more cost-effective than investment subsidies over a large range of output targets."
+    mechanism: "Intensive-margin output loss outweighs entry gains except at some targets."
+    conditions: "Published JAERE extension; ranges of output targets not read."
+    limitations: "Only the abstract of the published version was read; the target range where the ranking reverses is unknown to this extraction."
+    design_features_tested: []
+    source_location: "Abstract, JAERE 10(4), p. 981"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: confirmed against the published JAERE abstract (OpenAlex); full published text not accessible, so status left at abstract_reviewed."
+effect_estimates:
+  - estimate_id: aldy2023investment-e1
+    finding_id: aldy2023investment-f1
+    outcome_measure: "Monthly capacity factor (percentage points)"
+    treatment_measure: "Receipt of Section 1603 grant, instrumented by grant eligibility"
+    estimate: -2.958
+    unit: "percentage points of capacity factor"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 1.132
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "9,292 plant-months"
+    estimation_method: "2SLS fuzzy regression discontinuity"
+    specification: "Controls, state FE and year-month dummies; SEs clustered by wind farm"
+    time_horizon: "Monthly generation 2010-2014"
+    baseline: "PTC-claiming plants entering within 12 months before 2009; authors interpret as roughly 10 percent of output"
+    geography: USA
+    technology: wind
+    transferability: "Capital-intensive generators with discretionary operating effort; less for manufacturing plants."
+    source_location: "Table 4, col. 6, NBER WP printed p. 17 (PDF p. 18)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 col. 6: -2.958 (1.132), N 9292, 2SLS with controls and state FE; location clarified to printed p. 17 (PDF p. 18)."
+  - estimate_id: aldy2023investment-e2
+    finding_id: aldy2023investment-f2
+    outcome_measure: "Monthly capacity factor (percentage points)"
+    treatment_measure: "1603 grant receipt among post-2009 entrants, matched pre/post comparison"
+    estimate: -3.488
+    unit: "percentage points of capacity factor"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 1.178
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "10,538 plant-months (matched)"
+    estimation_method: "Coarsened exact matching with group-year-month fixed effects"
+    specification: "Matched group x year x month FE, controls; SEs clustered by plant"
+    time_horizon: "Plants entering 2005-2012"
+    baseline: "Matched PTC plants"
+    geography: USA
+    technology: wind
+    transferability: "As e1."
+    source_location: "Table 6, col. 5, NBER WP printed p. 21 (PDF p. 22)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 6 col. 5: -3.488 (1.178), N 10538, group x year x month FE; location clarified to printed p. 21 (PDF p. 22)."
+  - estimate_id: aldy2023investment-e3
+    finding_id: aldy2023investment-f3
+    outcome_measure: "Average public cost per lifetime MWh of wind output"
+    treatment_measure: "1603 grant program versus PTC counterfactual"
+    estimate: 12
+    unit: "percent increase in public cost per MWh ($10.38 to $11.64 per MWh)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "199 grant-claiming plants"
+    estimation_method: "Discounted profit model combined with RD output estimate"
+    specification: "Case 1: never-profitable plants assumed not to enter without the grant"
+    time_horizon: "Plant lifetime"
+    baseline: "PTC cost per MWh for always-profitable plants"
+    geography: USA
+    technology: wind
+    transferability: "Depends on assumptions about entry; illustrative."
+    source_location: "Table 11 and text, Section 6.3, NBER WP p. 30"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 6.3 text, NBER WP printed p. 30 (Case 1, $10.38 to $11.64 per MWh, 12 percent)."

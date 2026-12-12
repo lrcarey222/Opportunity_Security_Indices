@@ -1,0 +1,216 @@
+study:
+  study_id: cea2024investing
+  title: "Investing in Places Historically Left Behind: Foreign Direct Investment in U.S. Clean Energy Manufacturing"
+  authors: ["Council of Economic Advisers"]
+  year: 2024
+  journal_or_publisher: "White House Council of Economic Advisers, written materials (blog), archived at bidenwhitehouse.archives.gov"
+  doi: ""
+  working_paper_id: ""
+  url: "https://bidenwhitehouse.archives.gov/cea/written-materials/2024/06/06/investing-in-places-historically-left-behind-foreign-direct-investment-in-u-s-clean-energy-manufacturing/"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A short CEA blog post (June 6, 2024) analysing Clean Investment Monitor manufacturing announcements by investor
+    headquarters country and location. Foreign-headquartered firms account for over 45 percent of the value of new clean
+    manufacturing announcements in 2022-23, led by Japanese and Korean battery and EV makers, European firms and
+    Canadian critical-mineral investors; China-headquartered firms are about 3 percent of foreign manufacturing
+    announcements and none of the top 20. Mapping 220 located projects onto commuting zones, CEA shows average
+    clean-manufacturing FDI rising steeply with 1990-2007 manufacturing job loss (the China-shock areas) and reports an
+    unshown regression confirming the correlation. Evidence is descriptive and associational, measured in announced
+    dollars rather than jobs, and comes from the administration promoting the policy. It also notes 2023 manufacturing
+    announcements were below 2022.
+  research_designs: [descriptive_statistics, observational_regression]
+  primary_design: descriptive_statistics
+  pillars: [tools, institutions]
+  themes: [place_based, interoperability]
+  countries: [USA, JPN, KOR, CAN, DEU, NLD, CHN]
+  technologies: [batteries, electric_vehicles, solar, critical_minerals, clean_energy_general]
+  study_period: "2021-2023"
+  funding_conflicts: "Written by the Council of Economic Advisers of the administration that enacted the IRA, IIJA and CHIPS Act and attributes investment to its industrial strategy."
+  full_text_availability: open_access
+  sources_consulted: ["https://bidenwhitehouse.archives.gov/cea/written-materials/2024/06/06/investing-in-places-historically-left-behind-foreign-direct-investment-in-u-s-clean-energy-manufacturing/"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-150. Fetched the archived White House page via curl and read the full text and Table 1 (Figures 1-3 are images and were not read). No DOI."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: very_low, note: "No attribution of investment to policy; the place correlation has no controls shown."}
+    identification_strategy: {rating: very_low, note: "Cross-sectional correlation of announced FDI with historical job loss."}
+    measurement_quality: {rating: low, note: "Announced values, headquarters attribution, joint ventures excluded; announcements are not built capacity."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: moderate, note: "CIM manufacturing announcements; 220 located projects of which 82 foreign."}
+    statistical_uncertainty: {rating: very_low, note: "Regression said to be robust but not reported."}
+    robustness: {rating: unclear, note: "Not shown."}
+    external_validity: {rating: low, note: "2021-23 announcement wave, before later cancellations and 2025 credit changes."}
+    transparency_reproducibility: {rating: low, note: "Data source named; specification and code not given."}
+    conflicts_of_interest: {rating: low, note: "Administration analysis promoting its own strategy."}
+    neis_relevance: {rating: high, note: "Bears on allied FDI in US clean manufacturing and on place-based claims."}
+  bias_risks:
+    selection_bias: {level: high, note: "Foreign firms choose locations on incentives, labour costs and land; China-shock areas overlap the Southeast auto-battery belt."}
+    policy_endogeneity: {level: some_concerns, note: "State incentive deals concentrated in the same regions."}
+    reverse_causality: {level: low, note: "Historical job loss precedes investment."}
+    omitted_variables: {level: high, note: "Right-to-work status, state subsidies, existing auto clusters and land costs not controlled in what is shown."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: some_concerns, note: "A few very large battery plants dominate quartile averages."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Announcements later cancelled or paused are not tracked."}
+    publication_bias: {level: some_concerns, note: "Agency publication promoting its own policy."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "About US inward clean-manufacturing FDI; credibility for causal or place claims is low."}
+
+policy_cases:
+  - policy_case_id: cea2024investing-pc1
+    program: "US clean energy industrial strategy (IRA manufacturing and demand credits, IIJA, CHIPS) as attractor of inward FDI"
+    legislation: ["IRA 45X", "IRA 30D", "IRA 48C", "IIJA", "CHIPS Act"]
+    instrument_ids: [sectoral_policy_package, production_tax_credit, consumer_subsidy]
+    objective: "Rebuild US clean manufacturing, including via investment from allied firms, in places hurt by import competition"
+    rationales: [distributional_regional, supply_chain_resilience]
+    rationale_evidence: "Asserted; the post does not test a market failure."
+    barriers: [operating_cost_disadvantage, insufficient_scale]
+    country: USA
+    geographic_scale: national
+    technologies: [batteries, electric_vehicles, solar, critical_minerals]
+    supply_chain_nodes: [Refining, Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US lags Asian producers in batteries; allied firms bring the know-how."
+    implementation_period: "2021-2023 announcements"
+    policy_intensity: ""
+    eligibility: "Foreign-owned plants eligible for most credits; FEOC restrictions on 30D components"
+    conditionality: ""
+    design_features: [foreign_investment_treatment, trusted_partner_eligibility]
+    complementary_policies: "State incentive packages (not discussed)"
+    institutional_arrangements: "Regional economic development organisations and SelectUSA mentioned as facilitators"
+
+findings:
+  - finding_id: cea2024investing-f1
+    policy_case_id: cea2024investing-pc1
+    research_question: "How much of the post-2021 clean manufacturing investment wave comes from foreign firms?"
+    pillar: tools
+    outcome_id: investment_creation
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "Foreign-headquartered firms made over 45 percent (about $58 billion) of the value of new clean manufacturing announcements in 2022-23, excluding domestic-foreign joint ventures; total announcements were about $68 billion in 2023, below $87 billion in 2022."
+    mechanism: "Allied firms with existing battery and EV capabilities locate production in the US to serve its market and qualify for incentives."
+    conditions: "Announcements, 2022-2023."
+    limitations: "No attribution to policy; announcements are not completed plants; JV exclusion understates foreign involvement."
+    design_features_tested: [{feature: foreign_investment_treatment, result: "Open eligibility coincides with a large foreign share of announcements; not tested."}]
+    source_location: "Section on investors headquartered in foreign countries (Figure 1 text)"
+    strategic_choices: [partner, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: cea2024investing-f2
+    policy_case_id: cea2024investing-pc1
+    research_question: "Is foreign clean manufacturing investment coming from allies or from China?"
+    pillar: institutions
+    outcome_id: domestic_foreign_distribution
+    effect_sign: not_applicable
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "The largest foreign investments came from Japanese and Korean (batteries, EVs), European and Canadian (critical minerals) firms; China-headquartered firms were none of the top 20, about 3 percent of foreign manufacturing announcements and 1.5 percent of all clean announcements in 2021-23."
+    mechanism: "Allied-firm investment builds capacity without deepening dependence on Chinese firms."
+    conditions: "Headquarters attribution; 2021-23."
+    limitations: "Licensing and supply arrangements with Chinese firms, and JVs, are not captured."
+    design_features_tested: [{feature: trusted_partner_eligibility, result: "Allied-headquartered firms dominate foreign announcements; not tested against a counterfactual."}]
+    source_location: "Figure 2 discussion"
+    strategic_choices: [partner, secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: cea2024investing-f3
+    policy_case_id: cea2024investing-pc1
+    research_question: "Is clean manufacturing FDI reaching places hurt by the China shock?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Average clean-manufacturing FDI per commuting zone rises across quartiles of 1990-2007 manufacturing job loss, from about $0.5 million in the least-affected quartile to about $158 million in the most-affected; CEA reports a positive correlation in unshown regressions."
+    mechanism: "Plants locate in former manufacturing regions with available labour, sites and state incentives."
+    conditions: "220 located projects (82 foreign), 2021-2023."
+    limitations: "Correlation without controls; the claim that this will raise manufacturing employment is a projection; few large projects drive the means."
+    design_features_tested: []
+    source_location: "Table 1; Figure 3 discussion"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: cea2024investing-e1
+    finding_id: cea2024investing-f1
+    outcome_measure: "Foreign-headquartered share of new clean energy manufacturing investment announcements (value)"
+    treatment_measure: "None (descriptive)"
+    estimate: 45
+    unit: "percent (over), about $58 billion"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Share of CIM announcement value, excluding domestic-foreign joint ventures"
+    specification: ""
+    time_horizon: "2022-2023"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Figure 1 discussion"
+    verification_status: draft_extraction
+  - estimate_id: cea2024investing-e2
+    finding_id: cea2024investing-f2
+    outcome_measure: "China-headquartered share of foreign clean manufacturing investment announcements"
+    treatment_measure: "None (descriptive)"
+    estimate: 3
+    unit: "percent (around)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Share of CIM announcement value"
+    specification: "1.5 percent of all clean announcements including Energy and Industry"
+    time_horizon: "2021-2023"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Figure 2 discussion"
+    verification_status: draft_extraction
+  - estimate_id: cea2024investing-e3
+    finding_id: cea2024investing-f3
+    outcome_measure: "Average value of clean energy manufacturing FDI per commuting zone, top quartile of 1990-2007 manufacturing job loss"
+    treatment_measure: "Quartile of historical manufacturing job loss"
+    estimate: 158.19
+    unit: "million USD per commuting zone, 2021-2023"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Commuting zones; 220 located projects"
+    estimation_method: "Quartile means"
+    specification: ""
+    time_horizon: "2021-2023"
+    baseline: "0.54 million USD in the first (least job loss) quartile; 35.56 and 81.89 in quartiles 2 and 3"
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Table 1"
+    verification_status: draft_extraction

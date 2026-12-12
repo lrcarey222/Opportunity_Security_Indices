@@ -1,0 +1,271 @@
+study:
+  study_id: jct2025estimated
+  title: "Estimated Revenue Effects Relative to the Present Law Baseline of the Tax Provisions in \"Title VII - Finance\" of the Substitute Legislation as Passed by the Senate to Provide for Reconciliation of the Fiscal Year 2025 Budget"
+  authors: ["Joint Committee on Taxation"]
+  year: 2025
+  journal_or_publisher: "Joint Committee on Taxation, U.S. Congress, JCX-35-25"
+  doi: ""
+  working_paper_id: "JCX-35-25"
+  url: "https://www.jct.gov/publications/2025/jcx-35-25/"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    The official congressional revenue score, dated July 1, 2025, of the tax title of the Senate-passed reconciliation
+    bill that became Public Law 119-21 (the One Big Beautiful Bill Act). Chapter 5 of the bill terminates, phases out
+    or restricts most Inflation Reduction Act clean-energy credits less than three years after enactment, and JCT
+    scores that chapter as raising about $499 billion over FY2025-2034 against a present-law baseline. The largest
+    energy lines are the clean electricity investment and production credits, the commercial and new clean vehicle
+    credits, the residential clean energy credit and the advanced manufacturing production credit (45X). At the same
+    time the bill extends the clean fuel production credit and modifies the carbon oxide sequestration credit at a
+    revenue cost. The document is a model-based forecast of foregone tax expenditure, not an observed outcome, and it
+    is the main official evidence on the scale of the policy reversal.
+  research_designs: [government_audit_evaluation, calibrated_model]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools]
+  themes: [political_economy]
+  countries: [USA]
+  technologies: [clean_energy_general, electric_vehicles, solar, wind, batteries, green_hydrogen]
+  study_period: "FY2025-FY2034 (forecast window)"
+  funding_conflicts: "Nonpartisan congressional staff estimate prepared for the Congress; no funding conflicts. Estimates are relative to the CBO January 2025 present-law baseline and assume enactment on July 1, 2025."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.jct.gov/publications/2025/jcx-35-25/", "https://americansfortaxfairness.org/wp-content/uploads/x-35-25.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-060. jct.gov returned HTTP 403 to curl and WebFetch; located a byte copy of the official JCX-35-25 PDF (JCT letterhead, dated July 1, 2025) via web search on americansfortaxfairness.org and read pp. 5-6 (Chapter 5 energy lines) and p. 9 (outlay footnote) with pdftotext. Page placement verified page by page. Recorded as modelled (not descriptive) because a revenue score is a forecast against a baseline; it is not a causal or observed effect. Should be re-checked against the jct.gov original by a reviewer."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Revenue forecast; no causal claim about policy outcomes."}
+    identification_strategy: {rating: not_applicable, note: "No identification; JCT microsimulation and behavioural assumptions against a baseline."}
+    measurement_quality: {rating: moderate, note: "Official conventional score; captures revenue, not deployment, manufacturing or emissions effects."}
+    counterfactual_credibility: {rating: moderate, note: "Present-law baseline from CBO's 2025 forecast; credit take-up under present law is itself uncertain and has been revised upward before."}
+    sample_coverage: {rating: high, note: "Covers every tax provision in the reconciliation title."}
+    statistical_uncertainty: {rating: low, note: "Point estimates only; no ranges or uncertainty reported."}
+    robustness: {rating: unclear, note: "No sensitivity analysis published; earlier JCT estimates of the same credits differed."}
+    external_validity: {rating: low, note: "Specific to the 2025 US legislation and baseline."}
+    transparency_reproducibility: {rating: low, note: "JCT models and take-up assumptions are not public."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; nonpartisan official scorekeeper."}
+    neis_relevance: {rating: high, note: "Official magnitude of the rollback of IRA industrial and deployment credits; directly relevant to policy durability."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No sample selection; full bill scored."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate of the original policy."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No regression."}
+    pre_trend_violation: {level: not_applicable, note: "No panel comparison."}
+    anticipation_effects: {level: some_concerns, note: "Effective dates (e.g., construction-start rules) let firms accelerate projects; JCT behavioural assumptions on this are not visible."}
+    treatment_heterogeneity: {level: not_applicable, note: "Aggregate line items."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit-level sample."}
+    publication_bias: {level: low, note: "Scores are published for all reported legislation."}
+    model_dependence: {level: high, note: "All figures depend on JCT's unpublished take-up and behavioural models and the CBO baseline."}
+  us_applicability: {rating: high, note: "Directly about US credits; low credibility as an outcome measure, high relevance for policy durability."}
+
+policy_cases:
+  - policy_case_id: jct2025estimated-pc1
+    program: "Inflation Reduction Act clean-energy tax credits as terminated, phased out or restricted by Title VII, Chapter 5 of the 2025 reconciliation act (P.L. 119-21)"
+    legislation: ["IRA 30D", "IRA 45X", "IRA 45V", "IRA 45Y", "IRA 48E", "IRA 45Z", "IRA 45Q", "OBBBA (P.L. 119-21) Title VII Chapter 5"]
+    instrument_ids: [production_tax_credit, investment_tax_credit, consumer_subsidy]
+    objective: "IRA credits aimed at emissions reduction, clean-energy deployment and domestic manufacturing; the 2025 act aimed to cut their revenue cost and add prohibited-foreign-entity restrictions."
+    rationales: [environmental_externalities, supply_chain_resilience]
+    rationale_evidence: "Not addressed; the score assumes rather than evaluates any rationale."
+    barriers: [regulatory_uncertainty, operating_cost_disadvantage]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general, electric_vehicles, solar, wind, batteries, green_hydrogen]
+    supply_chain_nodes: [Components, Assembly, Deployment]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Covers mature deployment technologies (solar, wind, EVs) and early-stage ones (clean hydrogen); the score does not distinguish maturity."
+    implementation_period: "IRA credits from 2023; terminations effective from September 30, 2025 (vehicles), December 31, 2025 onward (other credits) and construction after December 31, 2027 (45V)"
+    policy_intensity: "Chapter 5 scored at +$499.1 billion revenue FY2025-2034 relative to present law"
+    eligibility: ""
+    conditionality: "Adds prohibited-foreign-entity restrictions to clean electricity, 45X and other credits"
+    design_features: [sunset_clause, predictability, foreign_investment_treatment]
+    complementary_policies: "Extension of the clean fuel production credit and changes to the carbon oxide sequestration credit in the same chapter (revenue costs)"
+    institutional_arrangements: "Budget reconciliation; JCT scores tax provisions, CBO scores outlays and other titles"
+
+findings:
+  - finding_id: jct2025estimated-f1
+    policy_case_id: jct2025estimated-pc1
+    research_question: "How durable was the IRA's tax-credit-based industrial and deployment support?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Less than three years after enactment, Congress terminated, phased out or restricted most IRA clean-energy credits; JCT scores the chapter that does so as a revenue gain of about $499 billion over ten years, a measure of how much expected support was withdrawn."
+    mechanism: "Uncapped tax expenditures enacted on a party-line vote were reopened in the next reconciliation bill."
+    conditions: "Relative to the present-law baseline; the size reflects JCT's forecast of take-up had the credits continued."
+    limitations: "A forecast of foregone revenue, not an observed change in investment, deployment or emissions."
+    design_features_tested: [{feature: predictability, result: "Ten-year credit windows were cut short by later legislation."}]
+    source_location: "p. 6, Total of Chapter 5 row"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 6, Total of Chapter 5 row, 2025-34 column (499,080 million)"
+  - finding_id: jct2025estimated-f2
+    policy_case_id: jct2025estimated-pc1
+    research_question: "How much expected manufacturing support was removed by the 45X changes?"
+    pillar: tools
+    outcome_id: tax_expenditure
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "The phase-out and new restrictions on the advanced manufacturing production credit (45X) are scored at roughly $50 billion of reduced tax expenditure over FY2025-2034, including small reductions in direct-pay outlays."
+    mechanism: "Earlier phase-out for some components and prohibited-foreign-entity restrictions reduce eligible production."
+    conditions: "Relative to present law, under which 45X already phased down from 2030 for most components."
+    limitations: "Revenue effect only; the score says nothing about how much domestic manufacturing capacity is lost."
+    design_features_tested: [{feature: foreign_investment_treatment, result: "New prohibited-foreign-entity restrictions are bundled with the phase-out in one scored line."}]
+    source_location: "p. 6, Chapter 5 Subchapter A item 14; p. 9, footnote [1] outlay effects"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 6, Subchapter A item 14 (49,966 million) and p. 9 footnote [1] (outlays -749 million)"
+  - finding_id: jct2025estimated-f3
+    policy_case_id: jct2025estimated-pc1
+    research_question: "Was demand-side and production support for clean hydrogen kept in place alongside the hydrogen hubs?"
+    pillar: tools
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "The clean hydrogen production credit (45V) is terminated for facilities starting construction after 2027, scored at about $5.9 billion over the window; JCT's annual figures start in FY2029 and are still rising in FY2034 ($2.35 billion that year), so the ten-year total understates the longer-run effect."
+    mechanism: "NEIS reading, not stated by JCT: removing the production credit weakens the operating economics the IIJA hydrogen hubs were designed around."
+    conditions: "Facilities beginning construction before 2028 keep eligibility; effects concentrated late in the window."
+    limitations: "Score does not model the effect on hub projects."
+    design_features_tested: [{feature: sunset_clause, result: "Construction-start deadline replaces the original 2033 window."}]
+    source_location: "p. 5, Chapter 5 Subchapter A item 11; p. 9, footnote [1]"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: number confirmed at p. 5 item 11 (5,878 million; fcba 12/31/27) and p. 9 footnote [1] (-3,164 million), but JCT does not say most of the effect falls after 2034; principal_result reworded to the annual pattern JCT reports, and the hub-economics mechanism marked as an NEIS reading, not JCT's"
+  - finding_id: jct2025estimated-f4
+    policy_case_id: jct2025estimated-pc1
+    research_question: "Was the rollback uniform across technologies?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "The reversal was selective: terminating the clean vehicle credit (about $77.8 billion) and restricting the clean electricity investment credit (about $165.7 billion) raise revenue, while extending the clean fuel production credit and modifying the carbon oxide sequestration credit cost about $25.7 billion and $14.2 billion."
+    mechanism: "Political coalitions protected fuels and carbon-capture credits while cutting electricity and vehicle credits."
+    conditions: "Senate-passed text, enacted unchanged by the House in July 2025."
+    limitations: "Revenue scoring only; signs reflect revenue, not support levels per unit."
+    design_features_tested: [{feature: technology_neutrality, result: "Tech-neutral clean electricity credits were cut more than technology-specific fuel and CCS credits."}]
+    source_location: "p. 5, Subchapter A items 2 and 13; p. 6, Subchapter B items 1 and 2"
+    strategic_choices: [accelerate, watch]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 5 items 2 (77,829) and 13 (165,669) and p. 6 Subchapter B items 1 (-25,683) and 2 (-14,228), million USD 2025-34"
+
+effect_estimates:
+  - estimate_id: jct2025estimated-e1
+    finding_id: jct2025estimated-f1
+    outcome_measure: "Revenue effect of Title VII Chapter 5 (termination of IRA clean-energy credits and related energy provisions)"
+    treatment_measure: "Enactment of Chapter 5 relative to present law"
+    estimate: 499080
+    unit: "million USD, FY2025-2034 total; positive = revenue increase"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "JCT conventional revenue estimate"
+    specification: "Present-law baseline, CBO 2025 macroeconomic forecast, enactment assumed July 1, 2025"
+    time_horizon: "FY2025-2034"
+    baseline: "Present law (IRA credits continuing)"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Net of Subchapter B revenue costs (clean fuel credit extension, 45Q changes); excludes Subchapter C (estimated by CBO)."
+    source_location: "p. 6, Total of Chapter 5 row, column 2025-34"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 6, Total of Chapter 5 row, 2025-34 column (499,080 million); total is net of Subchapter B revenue costs, noted in transferability"
+  - estimate_id: jct2025estimated-e2
+    finding_id: jct2025estimated-f2
+    outcome_measure: "Revenue effect of phase-out and restrictions on the advanced manufacturing production credit (45X)"
+    treatment_measure: "Chapter 5 Subchapter A item 14"
+    estimate: 49966
+    unit: "million USD, FY2025-2034 total; positive = revenue increase"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "JCT conventional revenue estimate"
+    specification: "Includes outlay effects of -$749 million (footnote [1])"
+    time_horizon: "FY2025-2034"
+    baseline: "Present law"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Covers all 45X components (solar, wind, battery, critical minerals and others), not batteries only."
+    source_location: "p. 6, item 14, column 2025-34; p. 9 footnote [1]"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: number confirmed at p. 6 item 14 (49,966 million) and p. 9 footnote [1] (-749 million outlays), but technology was batteries while 45X covers solar, wind, battery and critical-mineral components; corrected to clean_energy_general"
+  - estimate_id: jct2025estimated-e3
+    finding_id: jct2025estimated-f3
+    outcome_measure: "Revenue effect of terminating the clean hydrogen production credit (45V)"
+    treatment_measure: "Chapter 5 Subchapter A item 11 (facilities construction beginning after 12/31/27)"
+    estimate: 5878
+    unit: "million USD, FY2025-2034 total; positive = revenue increase"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "JCT conventional revenue estimate"
+    specification: "Includes outlay effects of -$3,164 million (footnote [1])"
+    time_horizon: "FY2025-2034"
+    baseline: "Present law"
+    geography: USA
+    technology: green_hydrogen
+    transferability: "Annual effect still rising in FY2034; JCT reports no figures beyond the window, so much of the effect likely lies after 2034."
+    source_location: "p. 5, item 11, column 2025-34; p. 9 footnote [1]"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 5 item 11 (5,878 million) and p. 9 footnote [1] (-3,164 million); transferability softened because JCT reports no post-2034 figures"
+  - estimate_id: jct2025estimated-e4
+    finding_id: jct2025estimated-f4
+    outcome_measure: "Revenue effect of terminating the new clean vehicle credit (30D)"
+    treatment_measure: "Chapter 5 Subchapter A item 2 (vehicles acquired after 9/30/25)"
+    estimate: 77829
+    unit: "million USD, FY2025-2034 total; positive = revenue increase"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "JCT conventional revenue estimate"
+    specification: "Includes outlay effects of -$70,046 million (footnote [1]), reflecting point-of-sale transfers"
+    time_horizon: "FY2025-2034"
+    baseline: "Present law"
+    geography: USA
+    technology: electric_vehicles
+    transferability: ""
+    source_location: "p. 5, item 2, column 2025-34; p. 8 footnote [1] outlay row"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 5 item 2 (77,829 million) and p. 8 footnote [1] clean vehicle outlay row (annual values sum to -70,046 million)"

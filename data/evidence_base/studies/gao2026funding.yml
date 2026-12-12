@@ -1,0 +1,295 @@
+study:
+  study_id: gao2026funding
+  title: "Funding Status: Infrastructure Investment and Inflation Reduction Acts at the Departments of Agriculture and Energy"
+  authors: ["U.S. Government Accountability Office"]
+  year: 2026
+  journal_or_publisher: "U.S. Government Accountability Office, GAO-26-109087"
+  doi: ""
+  working_paper_id: "GAO-26-109087"
+  url: "https://files.gao.gov/reports/GAO-26-109087/index.html"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A GAO funding-status review (published September 2026) of IIJA and IRA budget authority, rescissions,
+    obligations and disbursements at USDA and DOE through September 30, 2025, and of the 2025 executive-order reviews
+    of those awards. DOE received $91.5 billion for FY2022-2025, obligated $51 billion and disbursed only $6.6 billion;
+    the Office of Clean Energy Demonstrations had obligated 38 percent of its IIJA authority and disbursed 13 percent
+    of that, and the Grid Deployment Office 4 percent of its obligations. The 2025 reconciliation act rescinded about
+    $13.5 billion of unobligated DOE IRA authority, most of it loan-programme credit subsidy. DOE's portfolio review
+    cancelled 155 awards worth $9.1 billion and continued 381 worth $19.6 billion; USDA's review records were not
+    reliable enough to say which awards survived. It is a spending-activity record and says nothing about outcomes.
+  research_designs: [government_audit_evaluation, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools]
+  themes: [political_economy]
+  countries: [USA]
+  technologies: [clean_energy_general, electric_grid, agriculture]
+  study_period: "FY2022-FY2025 (review status to April 2026)"
+  funding_conflicts: "Congressional audit agency, requested by Congress. USDA gave technical comments; DOE had no comments."
+  full_text_availability: open_access
+  sources_consulted: ["https://files.gao.gov/reports/GAO-26-109087/index.html"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-071. Read the free HTML report on files.gao.gov (curl, stripped to text): Highlights, USDA and DOE funding-status sections, DOE Table 2 and the DOE review-status subsection. No page numbers in HTML; locations cite section headings and tables."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Financial status report; no causal claims."}
+    identification_strategy: {rating: not_applicable, note: "Analysis of agency accounting data and review records."}
+    measurement_quality: {rating: high, note: "Budget authority, obligations and disbursements from agency accounting systems, judged sufficiently reliable; review outcome data only partly reliable (USDA not)."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual pace of disbursement is offered."}
+    sample_coverage: {rating: moderate, note: "All USDA and DOE IIJA/IRA funds, but only two agencies and excludes budget authority available only after September 2025."}
+    statistical_uncertainty: {rating: not_applicable, note: "Accounting totals."}
+    robustness: {rating: moderate, note: "Totals are stable accounting figures; interpretation of slow disbursement depends on normal multi-year construction lags."}
+    external_validity: {rating: moderate, note: "US agencies only; pattern of slow outlays for construction-heavy grants is likely general."}
+    transparency_reproducibility: {rating: moderate, note: "Tables and figures by programme office are published."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent legislative audit."}
+    neis_relevance: {rating: high, note: "Authoritative source on how much appropriated industrial and energy money had actually been spent."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Census of agency accounts."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No effect estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No effect estimate."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimate."}
+    treatment_heterogeneity: {level: some_concerns, note: "Aggregates hide large differences across programme offices (e.g., Forest Service vs Grid Deployment Office)."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit-level sample."}
+    publication_bias: {level: low, note: "Requested review."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "Directly about US appropriations; measures spending activity only."}
+
+policy_cases:
+  - policy_case_id: gao2026funding-pc1
+    program: "DOE IIJA and IRA programmes (clean energy demonstrations, grid deployment, state and community energy programmes, loan programme credit subsidy, other offices)"
+    legislation: ["IIJA DOE programmes", "IRA DOE programmes", "OBBBA (P.L. 119-21) rescission"]
+    instrument_ids: [capital_grant, technology_demonstration_grant, loan_guarantee, electricity_infrastructure]
+    objective: "Deploy clean energy, grid, efficiency and demonstration investments funded by the IIJA and IRA"
+    rationales: [environmental_externalities, public_goods_infrastructure]
+    rationale_evidence: "Not examined."
+    barriers: [high_upfront_capital, infrastructure_constraint, technical_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general, electric_grid]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "FY2022-FY2025; disbursement pause from January 2025; review completed April 2026"
+    policy_intensity: "$91.5 billion budget authority to DOE FY2022-2025 ($56 billion IIJA, $35.5 billion IRA)"
+    eligibility: ""
+    conditionality: ""
+    design_features: [milestone_disbursement, review_mechanism]
+    complementary_policies: ""
+    institutional_arrangements: "Program offices made final review decisions with an advisory Portfolio Review Process committee"
+  - policy_case_id: gao2026funding-pc2
+    program: "USDA IIJA and IRA programmes (Forest Service wildfire risk, Rural Utilities Service rural energy, conservation)"
+    legislation: ["IIJA USDA programmes", "IRA USDA programmes"]
+    instrument_ids: [capital_grant, concessional_loan]
+    objective: "Reduce wildfire risk, support rural energy and conservation"
+    rationales: [environmental_externalities, distributional_regional]
+    rationale_evidence: "Not examined."
+    barriers: [high_upfront_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [agriculture, clean_energy_general]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "FY2022-FY2025; review completed June 2025"
+    policy_intensity: "$42.8 billion budget authority FY2022-2025"
+    eligibility: ""
+    conditionality: ""
+    design_features: [review_mechanism]
+    complementary_policies: ""
+    institutional_arrangements: "Senior leadership made final continue/modify/cancel decisions"
+
+findings:
+  - finding_id: gao2026funding-f1
+    policy_case_id: gao2026funding-pc1
+    research_question: "How much appropriated DOE industrial and energy funding had actually been spent?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "By September 30, 2025, DOE had obligated $51 billion of $91.5 billion in IIJA and IRA budget authority ($78 billion after the 2025 rescission) but disbursed only $6.6 billion; for the IIJA it had disbursed about 8 percent of budget authority and for the IRA about 7 percent."
+    mechanism: "Multi-year construction awards pay out on milestones; the 2025 pause and review added delay."
+    conditions: "Four fiscal years after the IIJA; low disbursement is partly expected for construction-heavy projects, and GAO offers no benchmark pace."
+    limitations: "Spending activity, not outcomes; disbursement lags do not by themselves show failure."
+    design_features_tested: [{feature: milestone_disbursement, result: "Obligations ran far ahead of outlays."}]
+    source_location: "Highlights; section 'DOE IIJA and IRA Funding Status', IIJA and IRA subsections"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: figures confirmed at Highlights and 'DOE IIJA and IRA Funding Status' ($91.5 billion provided, $78 billion not rescinded, $51 billion obligated, $6.6 billion disbursed; about 8 and 7 percent), but GAO makes no judgement that disbursement is too slow and the record itself says lags do not show failure; assessment changed from adverse to mixed"
+  - finding_id: gao2026funding-f2
+    policy_case_id: gao2026funding-pc1
+    research_question: "Which DOE programmes converted appropriations into spending most slowly?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "OCED, holding $21.8 billion of DOE's IIJA authority, had obligated 38 percent and disbursed $1 billion; the Grid Deployment Office had obligated 79 percent of $11.1 billion but disbursed only about 4 percent of obligations."
+    mechanism: "Demonstration and grid projects have long pre-construction phases; obligation is not delivery."
+    conditions: "As of September 30, 2025."
+    limitations: "Office-level aggregates; no project-level progress data."
+    design_features_tested: []
+    source_location: "Section 'DOE IIJA and IRA Funding Status', IIJA subsection and Figure 2"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: figures confirmed at IIJA subsection and Figure 2 (OCED $21.8 billion, 38 percent obligated, 13 percent or $1 billion disbursed; GDO $11.1 billion, 79 percent obligated, about 4 percent disbursed), but GAO offers no benchmark pace; assessment changed from adverse to mixed"
+  - finding_id: gao2026funding-f3
+    policy_case_id: gao2026funding-pc1
+    research_question: "How much appropriated support was withdrawn by rescission or cancellation?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The 2025 reconciliation act rescinded about $13.5 billion of unobligated DOE IRA authority ($9.7 billion of it at the loan-financing office), and DOE's review cancelled 155 awards worth $9.1 billion while continuing 381 worth $19.6 billion; recipients were appealing 93 cancellations and 12 had been reinstated."
+    mechanism: "Unobligated balances and signed but undisbursed awards were exposed to reversal; in some cases leadership cancelled awards over program-office disagreement."
+    conditions: "Review completed April 2026."
+    limitations: "DOE-reported review data; GAO did not assess the merits of cancellations."
+    design_features_tested: [{feature: predictability, result: "Obligated awards could still be cancelled on priority grounds."}]
+    source_location: "Highlights; section 'DOE IIJA and IRA Funding Status', Table 2 and subsection 'DOE Reported That It Approved Most Awards and Canceled 155 Awards Totaling $9.1 Billion', Figure 3"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at IRA subsection and Table 2 ($13.5 billion rescinded, $9.71 billion at Energy Dominance Financing) and subsection 'DOE Reported That It Approved Most Awards...' with Figure 3 (155 cancelled $9.1 billion; 381 continued $19.6 billion; 93 appealing; 12 reinstated; leadership cancelled some awards over program-office disagreement)"
+  - finding_id: gao2026funding-f4
+    policy_case_id: gao2026funding-pc2
+    research_question: "Could the agencies account for what their 2025 reviews kept and cancelled?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "USDA reported terminating 34 contracts worth $67 million after reviewing more than 42,000 awards, but GAO found its data not reliable enough to say which awards continued, were modified or were cancelled."
+    mechanism: "Reviews run by senior leadership without consistent records of decisions."
+    conditions: "USDA obligated $32.2 billion and disbursed $10 billion of $42.8 billion by September 2025."
+    limitations: "Data-reliability finding; outcome of reviewed awards unknown."
+    design_features_tested: [{feature: review_mechanism, result: "Executive review left no reliable record of outcomes."}]
+    source_location: "Highlights; section 'USDA IIJA and IRA Funding Status'"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Highlights and 'USDA IIJA and IRA Funding Status' (34 contracts, $67 million; more than 42,000 awards reviewed; data not sufficiently reliable to determine status of awards)"
+
+effect_estimates:
+  - estimate_id: gao2026funding-e1
+    finding_id: gao2026funding-f1
+    outcome_measure: "DOE disbursements of IIJA and IRA funds"
+    treatment_measure: "$91.5 billion IIJA and IRA budget authority FY2022-2025"
+    estimate: 6.6
+    unit: "billion USD disbursed as of September 30, 2025"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "GAO analysis of DOE accounting data"
+    specification: "Excludes budget authority available only after September 30, 2025"
+    time_horizon: "FY2022-FY2025"
+    baseline: "$51 billion obligated; $91.5 billion provided, $78 billion not rescinded"
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Section 'DOE IIJA and IRA Funding Status', opening paragraph"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at 'DOE IIJA and IRA Funding Status' opening paragraph ($6.6 billion disbursed, $51 billion obligated of $91.5 billion; Highlights: $78 billion not rescinded)"
+  - estimate_id: gao2026funding-e2
+    finding_id: gao2026funding-f2
+    outcome_measure: "OCED IIJA obligated funding disbursed"
+    treatment_measure: "$21.8 billion OCED IIJA budget authority"
+    estimate: 1
+    unit: "billion USD disbursed (about 13 percent of $8.3 billion obligated)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "GAO analysis of DOE accounting data"
+    specification: ""
+    time_horizon: "FY2022-FY2025"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Section 'DOE IIJA and IRA Funding Status', IIJA subsection, Figure 2"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at IIJA subsection and Figure 2 (about 13 percent, $1 billion, of $8.3 billion obligated)"
+  - estimate_id: gao2026funding-e3
+    finding_id: gao2026funding-f3
+    outcome_measure: "DOE IIJA and IRA awards cancelled through the portfolio review"
+    treatment_measure: "DOE Portfolio Review Process, May 2025 - April 2026"
+    estimate: 9.1
+    unit: "billion USD (155 awards: 137 IIJA $6.3 billion, 18 IRA $2.8 billion)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "536 reviewed awards (381 continued, 155 cancelled)"
+    estimation_method: "DOE data reported by GAO"
+    specification: ""
+    time_horizon: "As of April 2026"
+    baseline: "$19.6 billion (68 percent of reviewed funding) continued"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "93 cancellations ($6.9 billion) under appeal; 12 reinstated awards ($0.86 billion) counted as continued; cancellations include 11 awards ($2.78 billion) discontinued after their current phase."
+    source_location: "Subsection 'DOE Reported That It Approved Most Awards and Canceled 155 Awards Totaling $9.1 Billion', Figure 3"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at subsection 'DOE Reported That It Approved Most Awards and Canceled 155 Awards Totaling $9.1 Billion' and Figure 3 notes (137 IIJA $6.3 billion, 18 IRA $2.8 billion; 93 appealing $6.9 billion; cancellations include 11 awards, $2.78 billion, discontinued after the current phase)"
+  - estimate_id: gao2026funding-e4
+    finding_id: gao2026funding-f3
+    outcome_measure: "Unobligated DOE IRA budget authority rescinded by P.L. 119-21"
+    treatment_measure: "2025 reconciliation act rescission"
+    estimate: 13.5
+    unit: "billion USD (about)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "GAO analysis of DOE accounting data"
+    specification: ""
+    time_horizon: "As of September 30, 2025"
+    baseline: "$35.5 billion IRA budget authority to DOE"
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Section 'DOE IIJA and IRA Funding Status', IRA subsection and Table 2"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at IRA subsection and Table 2 (about $13.5 billion of unobligated IRA balances rescinded by P.L. 119-21)"

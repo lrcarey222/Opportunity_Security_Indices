@@ -1,0 +1,290 @@
+study:
+  study_id: criscuolo2019causal
+  title: "Some Causal Effects of an Industrial Policy"
+  authors: ["Criscuolo, Chiara", "Martin, Ralf", "Overman, Henry G.", "Van Reenen, John"]
+  year: 2019
+  journal_or_publisher: "American Economic Review"
+  doi: "10.1257/aer.20160034"
+  working_paper_id: ""
+  url: "https://eprints.lse.ac.uk/88837/"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 17842 (2012), 'The Causal Effects of an Industrial Policy'", url: "https://doi.org/10.3386/w17842", relation: earlier_working_paper}
+    - {label: "CEP Discussion Paper 1113 (2012)", url: "https://cep.lse.ac.uk/pubs/download/dp1113.pdf", relation: earlier_working_paper}
+    - {label: "LSE Research Online author accepted manuscript (2018)", url: "https://eprints.lse.ac.uk/88837/1/Overman__some-causal-effects.pdf", relation: accepted_manuscript}
+  summary: >-
+    Evaluates the UK Regional Selective Assistance programme, a discretionary capital-grant scheme for
+    manufacturing investment in disadvantaged areas, using changes in EU state-aid rules (the weights on area
+    characteristics that set eligibility and maximum subsidy rates in 2000) as an instrument for area subsidy
+    generosity. Higher maximum subsidy rates raised area manufacturing employment and cut unemployment, with no
+    evidence that jobs were simply drawn from nearby ineligible areas, and at a low estimated cost per job. The
+    gains come entirely from small firms: plants of large firms took subsidies without measurable changes in
+    activity. Among incumbent firms, investment, employment and output rose but total factor productivity did
+    not. OLS understates effects because the programme targets declining places.
+  research_designs: [instrumental_variables, observational_regression]
+  primary_design: instrumental_variables
+  pillars: [tools]
+  themes: [place_based, additionality]
+  countries: [GBR]
+  technologies: [manufacturing_general]
+  study_period: "1997-2004 (main estimates)"
+  funding_conflicts: "British Academy and ESRC (via CEP and SERC). Criscuolo is an OECD economist; views stated as authors' own. No conflicts reported."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.crossref.org/works?query.bibliographic=Some+Causal+Effects+of+an+Industrial+Policy", "https://api.openalex.org/works/doi:10.1257/aer.20160034", "https://eprints.lse.ac.uk/88837/1/Overman__some-causal-effects.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and OpenAlex. Read the LSE author accepted manuscript (2018), which may differ slightly from the AER typeset version: abstract, introduction, Section VI.D, Tables 4, 10, 11. Page numbers are the manuscript's printed page numbers, not AER pages."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Rule-based IV removes the targeting of declining areas that biases OLS downward."}
+    identification_strategy: {rating: high, note: "Exogenous changes in EU formula weights holding area characteristics at pre-period values; strong first stage."}
+    measurement_quality: {rating: high, note: "Administrative business register linked to full RSA participant records."}
+    counterfactual_credibility: {rating: high, note: "Areas with similar characteristics but different rule-driven eligibility; controls for other place-based policies including Structural Funds."}
+    sample_coverage: {rating: high, note: "Population of UK manufacturing establishments; firm-level TFP only on the ARD survey subsample."}
+    statistical_uncertainty: {rating: moderate, note: "Area-clustered SEs; IV estimates for investment and TFP imprecise."}
+    robustness: {rating: high, note: "Robust to TTWA aggregation, other policies, spillover tests."}
+    external_validity: {rating: moderate, note: "Discretionary grants in lagging UK regions under EU state-aid caps; mature manufacturing, not frontier technologies."}
+    transparency_reproducibility: {rating: low, note: "Confidential ONS microdata via secure lab."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Capital-grant additionality, firm-size targeting and productivity null are central to NEIS tools questions."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Area-level IV is clean but firm take-up within eligible areas is selected; firm-level results are intention-to-treat style."}
+    policy_endogeneity: {level: low, note: "Addressed by instrumenting with EU rule parameters."}
+    reverse_causality: {level: low, note: "Pre-period characteristics held fixed."}
+    omitted_variables: {level: low, note: "Controls for lagged eligibility characteristics and other policies."}
+    pre_trend_violation: {level: some_concerns, note: "Not fully assessed in the parts read."}
+    anticipation_effects: {level: unclear, note: "Rule changes negotiated in advance; not assessed in parts read."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects concentrated in small firms; average hides zero effect for large firms."}
+    spillovers_to_controls: {level: low, note: "Authors test and find no large substitution from neighbouring ineligible areas."}
+    survivorship_bias: {level: some_concerns, note: "Firm-level TFP and investment results on incumbent survey firms."}
+    publication_bias: {level: unclear, note: "Not assessable from a single study."}
+    model_dependence: {level: some_concerns, note: "TFP computed by factor-share method; cost-per-job depends on assumed administrative and tax-distortion costs."}
+  us_applicability: {rating: moderate, note: "Analogous to US state and federal place-based capital grants and site-specific deals, but EU state-aid caps that constrain bidding have no US federal equivalent."}
+
+policy_cases:
+  - policy_case_id: criscuolo2019causal-pc1
+    program: "Regional Selective Assistance (UK)"
+    instrument_ids: [capital_grant, place_based_incentive, regional_development_program]
+    objective: "Create and safeguard manufacturing jobs in economically disadvantaged areas through investment subsidies."
+    rationales: [distributional_regional]
+    rationale_evidence: "Assumes a regional distributional rationale; the study does not establish a market failure but shows the programme targets areas that would otherwise decline."
+    barriers: [high_upfront_capital, limited_access_to_finance]
+    country: GBR
+    geographic_scale: subnational
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Long-running UK programme; evaluated around the 2000 EU rule change, 1997-2004"
+    policy_intensity: "Maximum Net Grant Equivalent subsidy rates set by area under EU state-aid rules; average annual programme cost about GBP 164m (manuscript p. 29)"
+    eligibility: "Manufacturing investment projects in EU-designated assisted areas, discretionary approval."
+    conditionality: "Discretionary; projects had to show job creation or safeguarding and need for support."
+    design_features: [geographic_restriction, eligibility, firm_size, generosity]
+    complementary_policies: "EU Structural Funds and other UK area policies (controlled for)."
+    institutional_arrangements: "UK government administered; area eligibility and caps set by European Commission state-aid rules."
+
+findings:
+  - finding_id: criscuolo2019causal-f1
+    policy_case_id: criscuolo2019causal-pc1
+    research_question: "Do place-based capital grants raise manufacturing employment in eligible areas?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "A 10 percentage point higher maximum investment subsidy raised area manufacturing employment by roughly 10 percent and lowered unemployment, with no measurable effect on non-manufacturing employment and no large displacement from neighbouring areas."
+    mechanism: "Grants lower the capital cost of expansion for firms in assisted areas."
+    conditions: "Lagging UK regions under EU state-aid caps; manufacturing."
+    limitations: "Local employment effects; national net job creation and welfare not identified."
+    design_features_tested: [{feature: geographic_restriction, result: "Area eligibility rules generated employment gains without detectable substitution from nearby ineligible areas."}]
+    source_location: "Table 4, panels A-C, manuscript p. 42; introduction p. 2"
+    strategic_choices: [preserve, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 panels A-C (p. 42), text p. 19 and introduction (10 percent, unemployment down, non-manufacturing 0.177 (0.161), no large neighbour displacement)."
+  - finding_id: criscuolo2019causal-f2
+    policy_case_id: criscuolo2019causal-pc1
+    research_question: "Does subsidy additionality differ by firm size?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "The employment effect is confined to plants in small firms; plants in firms with over 50 employees show no significant response, consistent with large firms taking subsidies for activity they would have undertaken anyway."
+    mechanism: "Authors suggest large firms are better able to game the discretionary process; small firms are more financially constrained."
+    conditions: "Discretionary grants where applicants assert need."
+    limitations: "Mechanism for the size gap is conjectured rather than tested."
+    design_features_tested: [{feature: firm_size, result: "Large-firm IV coefficient 0.07 (SE 0.20) vs small-firm 0.44 (SE 0.10): authors suggest large firms can take the subsidy without changing activity (not tested)."}]
+    source_location: "Table 10, panels B-C, manuscript p. 48"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: estimates confirmed at Table 10 (p. 48). Corrected the design note: the authors suggest, without testing, that large firms game the system; deadweight is not established."
+  - finding_id: criscuolo2019causal-f3
+    policy_case_id: criscuolo2019causal-pc1
+    research_question: "Do capital subsidies raise firm investment and output?"
+    pillar: tools
+    outcome_id: capital_expenditure
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Among incumbent firms, higher subsidy eligibility raised capital investment, employment and output."
+    mechanism: "Lower capital cost induces expansion."
+    conditions: "ARD survey subsample of incumbent firms."
+    limitations: "Investment IV estimate imprecise; subsample of larger surveyed firms."
+    design_features_tested: []
+    source_location: "Table 11, panels B-D, manuscript p. 49"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 11 panels B-D col. 4 (p. 49): employment 0.564, investment 1.668, output 0.399."
+  - finding_id: criscuolo2019causal-f4
+    policy_case_id: criscuolo2019causal-pc1
+    research_question: "Do capital subsidies raise firm productivity?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "There is no detectable effect on total factor productivity: the programme expanded inputs and output without making firms more productive."
+    mechanism: "Subsidy scaled up existing activity rather than inducing technological upgrading."
+    conditions: "Mature manufacturing in lagging regions; incumbent firms."
+    limitations: "TFP measured by factor shares on survey subsample; point estimate imprecise so modest effects cannot be ruled out."
+    design_features_tested: []
+    source_location: "Table 11, panel E, manuscript p. 49; abstract"
+    strategic_choices: [catch_up, preserve]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 11 panel E (p. 49) and introduction (no additional productivity effects)."
+  - finding_id: criscuolo2019causal-f5
+    policy_case_id: criscuolo2019causal-pc1
+    research_question: "What is the fiscal cost per job of place-based capital grants?"
+    pillar: tools
+    outcome_id: cost_per_job
+    effect_sign: not_applicable
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Simulating abolition of the programme, the IV estimates imply a low cost per job (a few thousand pounds per job per year, including administrative and tax-distortion costs); using the OLS estimate the cost per job is several times higher."
+    mechanism: ""
+    conditions: "Assumes 17 percent administrative cost and 50 percent deadweight cost of taxation."
+    limitations: "Not a welfare calculation; sensitive to the chosen coefficient; ignores whether jobs would have arisen elsewhere nationally."
+    design_features_tested: []
+    source_location: "Section VI.D, manuscript p. 29; Appendix G"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: criscuolo2019causal-e1
+    finding_id: criscuolo2019causal-f1
+    outcome_measure: "ln(manufacturing employment), area (ward) level"
+    treatment_measure: "Maximum investment subsidy rate (Net Grant Equivalent), instrumented by policy-rule change"
+    estimate: 0.953
+    unit: "change in ln(employment) per unit change in NGE rate (0-1 scale)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.260
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "10,737 wards; 85,896 observations"
+    estimation_method: "IV (2SLS), differences relative to 1997"
+    specification: "Column 4, controls for 1993 eligibility characteristics; OLS 0.124 (0.070)"
+    time_horizon: "1997-2004"
+    baseline: "1997"
+    geography: GBR
+    technology: manufacturing_general
+    transferability: "Place-based capital grants in lagging regions."
+    source_location: "Table 4, panel A, col. 4, manuscript p. 42"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 panel A col. 4 (p. 42): 0.953 (0.260), 10,737 wards, 85,896 obs; OLS 0.124 (0.070)."
+  - estimate_id: criscuolo2019causal-e2
+    finding_id: criscuolo2019causal-f2
+    outcome_measure: "ln(manufacturing employment), plants in firms with over 50 employees"
+    treatment_measure: "NGE, instrumented"
+    estimate: 0.070
+    unit: "change in ln(employment) per unit change in NGE rate"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.203
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "59,025 observations; 9,036 plants"
+    estimation_method: "IV, plant level"
+    specification: "Large-firm split; small-firm estimate 0.441 (0.095)"
+    time_horizon: "1997-2004"
+    baseline: "1997"
+    geography: GBR
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 10, panel C, col. 4, manuscript p. 48"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 10 panel C col. 4 (p. 48): 0.070 (0.203), 59,025 obs, 9,036 plants; small 0.441 (0.095)."
+  - estimate_id: criscuolo2019causal-e3
+    finding_id: criscuolo2019causal-f3
+    outcome_measure: "ln(capital investment), firm level, ARD subsample"
+    treatment_measure: "NGE, instrumented"
+    estimate: 1.668
+    unit: "change in ln(investment) per unit change in NGE rate"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.750
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "45,511 observations; 21,389 firms"
+    estimation_method: "IV, firm level"
+    specification: "Panel C, col. 4"
+    time_horizon: "1997-2004"
+    baseline: "1997"
+    geography: GBR
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 11, panel C, col. 4, manuscript p. 49"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 11 panel C col. 4 (p. 49): 1.668 (0.750), 45,511 obs, 21,389 firms."
+  - estimate_id: criscuolo2019causal-e4
+    finding_id: criscuolo2019causal-f4
+    outcome_measure: "ln(TFP), factor-share method, relative to industry-year mean"
+    treatment_measure: "NGE, instrumented"
+    estimate: -0.071
+    unit: "change in ln(TFP) per unit change in NGE rate"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.099
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "45,511 observations; 21,389 firms"
+    estimation_method: "IV, firm level"
+    specification: "Panel E, col. 4"
+    time_horizon: "1997-2004"
+    baseline: "1997"
+    geography: GBR
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 11, panel E, col. 4, manuscript p. 49"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 11 panel E col. 4 (p. 49): -0.071 (0.099)."

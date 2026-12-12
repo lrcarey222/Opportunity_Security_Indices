@@ -1,0 +1,152 @@
+study:
+  study_id: crs2026tech
+  title: "Tech Hubs and Build to Scale (B2S) Program Updates and Considerations"
+  authors: ["Congressional Research Service"]
+  year: 2026
+  journal_or_publisher: "Congressional Research Service, In Focus IF13310"
+  doi: ""
+  working_paper_id: "CRS IF13310"
+  url: "https://www.everycrsreport.com/reports/IF13310.html"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    Short CRS brief on two EDA regional innovation programmes. The CHIPS and Science Act authorised $10 billion for Regional
+    Technology and Innovation Hubs over FY2023-27, but Congress appropriated $623 million over FY2023-26 (about 11 percent of
+    the authorisation), plus up to $500 million from a spectrum auction. EDA designated 31 hubs in 2023 and gave implementation
+    grants of $504 million to 12 in 2024; six further grants announced in January 2025 were withdrawn in May 2025 and the
+    competition re-run, ending in $169 million of awards in July 2026. Build to Scale made over 60 awards of about $54 million.
+    CRS reports funding and award activity only; there are no outcome data, and CRS lists evaluation of outcomes as a question
+    for Congress. The brief is evidence on funding durability and institutional follow-through, not on whether hubs work.
+  research_designs: [descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [institutions, tools]
+  themes: [place_based, political_economy]
+  countries: [USA]
+  technologies: [semiconductors, critical_minerals, manufacturing_general]
+  study_period: "FY2023-FY2026"
+  funding_conflicts: "Congressional Research Service, nonpartisan legislative branch agency; no external funding."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.everycrsreport.com/reports/IF13310.html"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via the batch link; read the full HTML text of the In Focus (two pages, no printed page numbers, so locations are section headings and Table 1). No DOI. The batch hint said no GAO evaluation exists; the brief does not say this, so it is not recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Descriptive brief."}
+    identification_strategy: {rating: not_applicable, note: "No causal design."}
+    measurement_quality: {rating: high, note: "Appropriations laws and EDA announcements."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: high, note: "All Tech Hubs rounds and B2S appropriations FY2023-26."}
+    statistical_uncertainty: {rating: not_applicable, note: "Descriptive."}
+    robustness: {rating: moderate, note: "Spectrum-auction money remains contingent."}
+    external_validity: {rating: low, note: "Programme-specific funding history."}
+    transparency_reproducibility: {rating: high, note: "Sourced to public laws and announcements."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: moderate, note: "Documents funding shortfall and reversal in the main US place-based innovation programme; no outcomes."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No estimate."}
+    policy_endogeneity: {level: not_applicable, note: "No estimate."}
+    reverse_causality: {level: not_applicable, note: "No estimate."}
+    omitted_variables: {level: not_applicable, note: "No estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No estimate."}
+    anticipation_effects: {level: not_applicable, note: "No estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "No estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "All rounds covered."}
+    publication_bias: {level: low, note: "Routine CRS update."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "US programme."}
+
+policy_cases:
+  - policy_case_id: crs2026tech-pc1
+    program: "EDA Regional Technology and Innovation Hubs (Tech Hubs)"
+    legislation: ["CHIPS and Science Act (P.L. 117-167) Tech Hubs", "FY2025 NDAA (P.L. 118-159) spectrum auction"]
+    instrument_ids: [regional_development_program, cluster_coordination, workforce_development, shared_industrial_infrastructure]
+    objective: "Build regional innovation ecosystems in key technologies with economic and national security goals"
+    rationales: [coordination_failure, distributional_regional]
+    rationale_evidence: "Statutory; not tested."
+    barriers: [coordination_failure, workforce_capability_gap, weak_supplier_ecosystem]
+    country: USA
+    geographic_scale: subnational
+    technologies: [semiconductors, critical_minerals, manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "FY2023-FY2026"
+    policy_intensity: "$10 billion authorised FY2023-27; $623 million appropriated FY2023-26 plus up to $500 million from spectrum auction"
+    eligibility: "Consortia of industry, education, government and other stakeholders in designated regions"
+    conditionality: "Two-phase competition: strategy development grants then strategy implementation grants"
+    design_features: [competitive_allocation, geographic_restriction, predictability, generosity]
+    complementary_policies: "Technical assistance from other agencies; B2S and Good Jobs Challenge applicants scored higher if aligned with a Tech Hub"
+    institutional_arrangements: "Economic Development Administration, Department of Commerce"
+  - policy_case_id: crs2026tech-pc2
+    program: "EDA Build to Scale (B2S)"
+    legislation: ["Stevenson-Wydler Act (as amended by P.L. 111-358, P.L. 116-92)"]
+    instrument_ids: [regional_development_program, public_venture_capital]
+    objective: "Support organisations that help technology entrepreneurs access capital and commercialise"
+    rationales: [financial_market_failure, distributional_regional]
+    rationale_evidence: "Statutory; not tested."
+    barriers: [limited_access_to_finance]
+    country: USA
+    geographic_scale: subnational
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "FY2023-FY2026"
+    policy_intensity: "$200 million appropriated FY2023-26; over 60 awards totalling about $54 million"
+    eligibility: "Entrepreneurial support organisations; FY2024 award ceiling $5 million"
+    conditionality: ""
+    design_features: [competitive_allocation]
+    complementary_policies: "Prioritised applications aligned with designated Tech Hubs"
+    institutional_arrangements: "Economic Development Administration"
+
+findings:
+  - finding_id: crs2026tech-f1
+    policy_case_id: crs2026tech-pc1
+    research_question: "Was place-based coordination funded at the scale authorised?"
+    pillar: institutions
+    outcome_id: government_expenditure
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Against a $10 billion five-year authorisation, Congress appropriated $623 million for Tech Hubs over FY2023-26, about 11 percent, with up to $500 million more contingent on spectrum-auction proceeds. Only 12 of 31 designated hubs received implementation grants in the first round."
+    mechanism: "Authorisation without matching appropriations leaves most designated hubs without implementation funding."
+    conditions: "FY2023-FY2026 appropriations."
+    limitations: "Funding inputs only; no outcome data for funded or unfunded hubs."
+    design_features_tested:
+      - {feature: generosity, result: "Appropriated funding far below the authorised level."}
+    source_location: "Section 'Program Funding Authorized and Appropriations Approved', Table 1; section 'Policy Considerations'"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: crs2026tech-f2
+    policy_case_id: crs2026tech-pc1
+    research_question: "Were announced place-based awards durable across administrations?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Six implementation grants (about $210 million) announced in January 2025 were not carried forward in May 2025; the 19 unfunded hubs were made to re-apply under a revised NOFO, and $169 million in grants was announced in July 2026, including two of the hubs dropped earlier."
+    mechanism: "Award announcements were reversed and re-competed after a change of administration."
+    conditions: "2025-2026."
+    limitations: "CRS does not report the rationale for the reversal or its effect on the consortia."
+    design_features_tested:
+      - {feature: predictability, result: "Announced grants were withdrawn and re-competed, lowering predictability for consortia."}
+    source_location: "Section 'FY2023-FY2026 Award Activity: Tech Hubs'"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+effect_estimates: []

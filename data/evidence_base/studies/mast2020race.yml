@@ -1,0 +1,119 @@
+study:
+  study_id: mast2020race
+  title: "Race to the Bottom? Local Tax Break Competition and Business Location"
+  authors: ["Mast, Evan"]
+  year: 2020
+  journal_or_publisher: "American Economic Journal: Applied Economics 12(1): 288-317"
+  doi: "10.1257/app.20170511"
+  working_paper_id: ""
+  url: "https://www.aeaweb.org/articles?id=10.1257/app.20170511"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER conference paper, State Business Taxation meeting (April 2017)", url: "https://conference.nber.org/conf_papers/f90503.pdf", relation: earlier_working_paper}
+  summary: "Studies firm-specific property tax exemptions granted by New York State's local industrial development agencies (IDAs). A geographic instrument shows that having more nearby competing jurisdictions substantially raises the tax breaks offered to firms. The author then estimates a model of localities competing for mobile firms with exemptions. Counterfactuals that restrict which levels of government may offer breaks barely change where firms locate but cut total exemptions sharply. The reading is that inter-local tax-break competition mainly transfers revenue to mobile firms rather than improving or changing location outcomes, so coordination that limits bidding would save fiscal resources at little cost to local development. Only the abstract and the open online appendix (institutional and data details) were read; the main text is paywalled and the NBER draft host was unreachable."
+  research_designs: [instrumental_variables, structural_model]
+  primary_design: structural_model
+  pillars: [tools]
+  themes: [place_based, political_economy, additionality]
+  countries: [USA]
+  technologies: [economy_wide]
+  study_period: "Not confirmed (main text not read)"
+  funding_conflicts: "Not reported in the material read."
+  full_text_availability: paywalled_not_read
+  sources_consulted: ["https://api.crossref.org/works/10.1257/app.20170511", "https://www.aeaweb.org/content/file?id=10011"]
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via web search and Crossref (abstract). The AEJ article is paywalled; the open NBER 2017 conference draft (conference.nber.org) refused connections and the Upjohn Employment Research summary returned 403, so only the Crossref abstract and the open AEA online appendix (June 2019, IDA institutional and data details) were read. No effect estimates recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Main text not read; abstract describes an IV design for the competition effect."}
+    identification_strategy: {rating: unclear, note: "Geographic instrument for competition; validity not assessed from main text."}
+    measurement_quality: {rating: moderate, note: "Appendix indicates administrative IDA project-level exemption data."}
+    counterfactual_credibility: {rating: unclear, note: "Location counterfactuals come from an estimated model; assumptions not reviewed."}
+    sample_coverage: {rating: moderate, note: "New York State IDAs only."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: moderate, note: "One state's local property-tax abatements; broadly typical of US local incentive practice."}
+    transparency_reproducibility: {rating: moderate, note: "AEJ data and code policy; appendix documents data construction."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Directly on fiscal waste from uncoordinated place-based bidding."}
+  bias_risks:
+    selection_bias: {level: unclear, note: "Not assessed from main text."}
+    policy_endogeneity: {level: unclear, note: "Tax breaks respond to firm mobility by construction; handled in the model."}
+    reverse_causality: {level: unclear, note: "Not assessed."}
+    omitted_variables: {level: unclear, note: "Instrument validity not reviewed."}
+    pre_trend_violation: {level: not_applicable, note: "Not a DiD design."}
+    anticipation_effects: {level: not_applicable, note: "Not relevant to the design described."}
+    treatment_heterogeneity: {level: unclear, note: "Not read."}
+    spillovers_to_controls: {level: unclear, note: "Competition across neighbouring jurisdictions is the object of study."}
+    survivorship_bias: {level: unclear, note: "Not read."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: high, note: "Location counterfactuals rely on the structural model."}
+  us_applicability: {rating: high, note: "US local incentive competition; relevant to state bidding for IRA/CHIPS facilities."}
+
+policy_cases:
+  - policy_case_id: mast2020race-pc1
+    program: "New York local industrial development agency (IDA) firm-specific property tax exemptions"
+    legislation: []
+    instrument_ids: [firm_specific_incentive_deal, place_based_incentive]
+    objective: "Attract and retain businesses in the locality."
+    rationales: [distributional_regional]
+    rationale_evidence: "No market-failure rationale established; the study shows breaks mainly transfer revenue to mobile firms."
+    barriers: [operating_cost_disadvantage]
+    country: USA
+    geographic_scale: local
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Not confirmed (main text not read)"
+    policy_intensity: ""
+    eligibility: "Firms negotiating with town, city or county IDAs."
+    conditionality: "Payments in lieu of taxes schedules negotiated per project (appendix)."
+    design_features: [geographic_restriction, eligibility]
+    complementary_policies: "Brownfield Cleanup Program, Empire Zones, film credits (appendix)."
+    institutional_arrangements: "Overlapping local IDAs appointed by local governments can each offer exemptions."
+
+findings:
+  - finding_id: mast2020race-f1
+    policy_case_id: mast2020race-pc1
+    research_question: "Does competition among places raise the cost of attracting firms?"
+    pillar: tools
+    outcome_id: tax_expenditure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Using a geographic instrument, more spatial competition among localities substantially increases firm-specific property tax breaks."
+    mechanism: "Bidding for mobile firms among neighbouring jurisdictions."
+    conditions: "New York State local IDAs."
+    limitations: "Abstract only; magnitude and instrument validity not reviewed."
+    design_features_tested: []
+    source_location: "Abstract (Crossref record)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-10: confirmed against the Crossref abstract (geographic instrument; spatial competition substantially increases firm-specific property tax breaks); full text not accessible, so status left at abstract_reviewed"
+  - finding_id: mast2020race-f2
+    policy_case_id: mast2020race-pc1
+    research_question: "Do place-based tax breaks change where firms locate?"
+    pillar: tools
+    outcome_id: investment_creation
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_structural
+    principal_result: "In model counterfactuals, restricting which levels of government can offer breaks has little effect on equilibrium business locations but lowers total exemptions (the abstract reports by 30 percent): competition mainly lowers taxes for mobile firms."
+    mechanism: "Breaks are largely inframarginal transfers to firms that would locate similarly anyway."
+    conditions: "Within-region competition among nearby localities."
+    limitations: "Abstract only; structural counterfactual; does not address interstate megadeals."
+    design_features_tested: [{feature: competitive_allocation, result: "Uncoordinated competition raises fiscal cost without changing locations."}]
+    source_location: "Abstract (Crossref record)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-10: confirmed against the Crossref abstract (little effect on equilibrium locations; total exemptions 30 percent lower); full text not accessible, so status left at abstract_reviewed"

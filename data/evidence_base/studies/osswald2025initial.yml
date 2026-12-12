@@ -1,0 +1,276 @@
+# NEIS Industrial Policy Evidence Base record (wave 3, batch AE). AI draft extraction; not source-checked.
+study:
+  study_id: osswald2025initial
+  title: "The Initial Effect of the Inflation Reduction Act on Local Business Activities"
+  authors: ["Osswald, Benjamin", "Richter, Stefan"]
+  year: 2025
+  journal_or_publisher: "Working paper presented at the American Taxation Association 2025 Midyear Meeting (University of Illinois Urbana-Champaign, Gies College of Business)"
+  doi: ""
+  working_paper_id: ""
+  url: "https://aaahq.org/portals/0/documents/meetings/2025/ATA/Papers/6.01%20Osswald%20Richter.pdf"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: "County-quarter study of the first five quarters after the Inflation Reduction Act. The authors link Rhodium/MIT Clean Investment Monitor announcements of IRA-eligible manufacturing and deployment projects to BLS establishment counts for about 3,000 counties (2021Q1-2023Q4). A determinants model shows that announcements go to counties that are already large, already hosted clean investment and receive more state and local subsidies; post-IRA they also go to higher-unemployment counties, but not disproportionately to designated energy communities. A staggered two-way fixed-effects difference-in-differences finds a small rise in establishments (about 0.4-0.6 per cent) after a county's first announcement, concentrated in counties with large investments and in low-unemployment counties, with no detectable response in high-unemployment counties. Treatment is an announcement, not a completed plant, and the window is very short."
+  research_designs: [difference_in_differences, event_study, observational_regression]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [place_based, additionality]
+  countries: [USA]
+  technologies: [clean_energy_general]
+  study_period: "2021Q1-2023Q4 (post-IRA window 2022Q4-2023Q4; 2022Q3 dropped)"
+  funding_conflicts: "Authors acknowledge financial support from the Gies College of Business (their employer). No conflicts disclosed. Title page asks readers not to cite or share without permission; it is posted publicly on the AAA meeting site."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://aaahq.org/portals/0/documents/meetings/2025/ATA/Papers/6.01%20Osswald%20Richter.pdf"
+    - "https://api.crossref.org/works?query.bibliographic=Osswald+Richter+Inflation+Reduction+Act+local+business"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located from the wave-3 request list (NR-135); Crossref search found no published version or DOI (OpenAlex rate-limited). Read the February 2025 conference PDF: abstract, introduction, sections 3-6 and Tables 4, 5, 8 and 10 (PDF pp. 48-58). Not peer reviewed; the draft says not to cite without permission, so treat numbers as preliminary."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Treatment (hosting an announced IRA-eligible project) is chosen by firms on county traits; the design compares hosts with non-hosts, not IRA with no IRA, and uses staggered TWFE with a lagged dependent variable plus county fixed effects."}
+    identification_strategy: {rating: low, note: "Selection on observables (controls, entropy balancing) with no exogenous source of variation in where announcements land."}
+    measurement_quality: {rating: moderate, note: "BLS QCEW establishment counts are good; treatment is announcements from a tracker, not completed plants or IRA credit receipt."}
+    counterfactual_credibility: {rating: low, note: "Non-host counties differ greatly from host counties (size, prior clean investment, subsidies); pre-trends look flat over few quarters only."}
+    sample_coverage: {rating: high, note: "About 3,000 US counties, 33,638 county-quarters."}
+    statistical_uncertainty: {rating: moderate, note: "t-statistics reported, county-clustered; several subgroup coefficients only significant at 10 per cent."}
+    robustness: {rating: moderate, note: "Continuous treatment, entropy balancing and an event study broadly agree; no heterogeneity-robust staggered DiD estimator; industry results flip sign across fixed-effect specifications."}
+    external_validity: {rating: moderate, note: "US-wide but only the first five quarters after enactment."}
+    transparency_reproducibility: {rating: moderate, note: "Public data sources named; no code posted; Clean Investment Monitor data are third-party."}
+    conflicts_of_interest: {rating: high, note: "No concern identified; university funding."}
+    neis_relevance: {rating: high, note: "Directly tests local economic and distributional effects of IRA clean-energy credits, including the energy-community bonus."}
+  bias_risks:
+    selection_bias: {level: high, note: "Firms choose counties; hosts are larger, richer in prior clean investment and more subsidised."}
+    policy_endogeneity: {level: some_concerns, note: "State and local subsidies co-move with announcements and are themselves a determinant."}
+    reverse_causality: {level: some_concerns, note: "Growing counties may attract announcements; lagged establishments control only partly addresses this."}
+    omitted_variables: {level: high, note: "Local economic momentum and other state incentives could drive both."}
+    pre_trend_violation: {level: some_concerns, note: "Event-study pre-coefficients mostly flat, but one significant for utilities and the pre-window is short."}
+    anticipation_effects: {level: some_concerns, note: "Announcements can follow earlier site preparation; 2022Q3 dropped."}
+    treatment_heterogeneity: {level: high, note: "Staggered adoption with TWFE; effects differ by investment size and unemployment."}
+    spillovers_to_controls: {level: some_concerns, note: "Neighbouring non-host counties may gain or lose establishments."}
+    survivorship_bias: {level: low, note: "County panel; cancelled announcements handled via status but not central."}
+    publication_bias: {level: unclear, note: "Single early working paper."}
+    model_dependence: {level: some_concerns, note: "Lagged dependent variable with county fixed effects (adjusted R2 near 1) makes estimates sensitive to specification."}
+  us_applicability: {rating: high, note: "US IRA itself; applicability limited by the short window and announcement-based treatment rather than by context."}
+
+policy_cases:
+  - policy_case_id: osswald2025initial-pc1
+    program: "Inflation Reduction Act clean-energy tax credits for manufacturing and deployment, including energy-community bonus credits"
+    legislation: ["IRA 45X", "IRA 45Y", "IRA 48E", "IRA energy community bonus"]
+    instrument_ids: [investment_tax_credit, production_tax_credit, place_based_incentive]
+    objective: "Spur clean-energy investment and local economic growth, with bonus credits to steer projects to disadvantaged and energy communities."
+    rationales: [environmental_externalities, distributional_regional]
+    rationale_evidence: "Assumed from Treasury and White House statements; the study does not establish a market failure."
+    barriers: [high_upfront_capital, operating_cost_disadvantage]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general]
+    supply_chain_nodes: [Components, Assembly, Deployment]
+    technical_maturity: industrial_scaling
+    commercial_maturity: industrial_scaling
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Mix of mature deployment (solar, wind, storage) and early US manufacturing; not separated by maturity in the paper."
+    implementation_period: "2022Q4-2023Q4 studied"
+    policy_intensity: "ITC base 6 per cent (30 per cent with prevailing wage/apprenticeship) plus 10-point bonuses; Clean Investment Monitor tracks about $241bn of post-IRA announcements."
+    eligibility: "IRA-eligible clean-energy manufacturing and deployment projects as classified by the Clean Investment Monitor."
+    conditionality: "Prevailing wage and apprenticeship multiply base credits by five; bonus for energy communities."
+    design_features: [geographic_restriction, generosity, eligibility]
+    complementary_policies: "State and local subsidies (positively associated with being selected); IIJA grants not separated."
+    institutional_arrangements: "Tax credits claimed on federal returns; Treasury energy-community definitions."
+
+findings:
+  - finding_id: osswald2025initial-f1
+    policy_case_id: osswald2025initial-pc1
+    research_question: "Do IRA-eligible clean-energy investments raise local business activity?"
+    pillar: tools
+    outcome_id: firm_entry_exit
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Counties hosting a post-IRA clean-energy investment announcement saw business establishment counts rise by about 0.4 per cent (state-by-quarter fixed effects) to 0.6 per cent (adding county fixed effects) relative to non-host counties, roughly 11-16 establishments for an average county."
+    mechanism: "Construction and supplier demand around new projects raise local business formation."
+    conditions: "First five post-IRA quarters; effect concentrated in counties with above-median announced dollars (Table 8); both manufacturing and deployment investments show positive coefficients."
+    limitations: "Treatment is an announcement, not a completed plant or a credit claim; hosts are selected on size and prior investment; staggered TWFE without heterogeneity-robust estimator; does not separate the IRA's contribution from investment that would have occurred anyway."
+    design_features_tested: []
+    source_location: "Table 5, Panel A, cols. 1-2, PDF p. 49; section 4.3, pp. 25-26"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: osswald2025initial-f2
+    policy_case_id: osswald2025initial-pc1
+    research_question: "Are local effects larger in industries linked to clean energy?"
+    pillar: tools
+    outcome_id: firm_entry_exit
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Utilities and transport/warehousing establishments rise after an announcement, but the manufacturing coefficient is negative and insignificant with state-by-quarter fixed effects and only marginally significant (p<0.10) once county fixed effects are added, so no robust manufacturing establishment response is shown."
+    mechanism: "Deployment projects add utility-sector entities; manufacturing plants may not draw new local manufacturers within a year."
+    conditions: "Counties reporting the industry series; short window."
+    limitations: "Sign and significance depend on fixed-effect structure; small industry cells; the paper summarises these as positive."
+    design_features_tested: []
+    source_location: "Table 5, Panel B, cols. 1-6, PDF p. 50; section 4.3, p. 26"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: osswald2025initial-f3
+    policy_case_id: osswald2025initial-pc1
+    research_question: "Did the energy-community bonus steer investment to targeted places?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Designated energy communities were not more likely to be selected for post-IRA clean-energy investment despite the bonus credits, and were significantly less likely to receive manufacturing investments."
+    mechanism: "Firms locate on existing economic activity, prior clean investment and resources; the bonus does not outweigh these."
+    conditions: "Cross-county determinants model measured at 2022Q2; early post-IRA announcements only."
+    limitations: "Associational; energy-community status correlates with other county traits; early guidance timing (April 2023) may delay any response."
+    design_features_tested: [{feature: geographic_restriction, result: "No detectable increase in selection of energy communities; negative for manufacturing projects."}]
+    source_location: "Table 4, col. 1, PDF p. 48; Table 9, Panel A, col. 1, PDF p. 55; sections 4.2 and 5.2, pp. 23-29"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: osswald2025initial-f4
+    policy_case_id: osswald2025initial-pc1
+    research_question: "Do IRA investments reach high-unemployment counties?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "After the IRA (but not before it), higher county unemployment is positively associated with being selected for clean-energy investment and with the dollar size of announcements, driven by deployment rather than manufacturing projects."
+    mechanism: "Possibly bonus credits or lower land and labour costs; not identified."
+    conditions: "Comparison of post- and pre-IRA determinants models."
+    limitations: "Associational; the pre/post contrast is not a test of the IRA's causal effect on siting."
+    design_features_tested: []
+    source_location: "Table 4, cols. 1-4, PDF p. 48; Table 9, Panel A, col. 2, PDF p. 55; section 4.2, pp. 23-25"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: osswald2025initial-f5
+    policy_case_id: osswald2025initial-pc1
+    research_question: "Do disadvantaged counties gain local business activity from IRA investments?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "The establishment response is confined to below-median-unemployment counties; in above-median-unemployment counties the coefficient is near zero and insignificant. Energy communities show positive but mostly insignificant coefficients not different from other host counties."
+    mechanism: "Weaker local supplier and business base may limit spillovers in distressed counties."
+    conditions: "Split samples by median unemployment and energy-community status; short window."
+    limitations: "Reduced power in split samples; same selection concerns as the main DiD."
+    design_features_tested: [{feature: geographic_restriction, result: "No larger local business response in targeted energy communities; none in high-unemployment counties."}]
+    source_location: "Table 10, Panels A-B, PDF pp. 57-58; section 5.3, pp. 30-31"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: osswald2025initial-e1
+    finding_id: osswald2025initial-f1
+    outcome_measure: "ln(county business establishments)"
+    treatment_measure: "IRA Invest x Post-Invest (county hosts a post-IRA clean-energy announcement, quarters from first announcement)"
+    estimate: 0.004
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "33,638 county-quarters"
+    estimation_method: "OLS DiD, state-by-quarter fixed effects, controls incl. lagged establishments; SE clustered by county (t = 2.340)"
+    specification: "Table 5 Panel A col. 1"
+    time_horizon: "Up to five post-IRA quarters"
+    baseline: "Non-host counties; mean county about 2,714 establishments"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Announcement-based treatment; early window."
+    source_location: "Table 5, Panel A, col. 1, PDF p. 49"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, Panel A, col. 1, PDF p. 49 (0.004**, t = 2.340, N = 33,638)"
+  - estimate_id: osswald2025initial-e2
+    finding_id: osswald2025initial-f1
+    outcome_measure: "ln(county business establishments)"
+    treatment_measure: "IRA Invest x Post-Invest"
+    estimate: 0.006
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "33,638 county-quarters"
+    estimation_method: "OLS DiD with county and state-by-quarter fixed effects; SE clustered by county (t = 2.903)"
+    specification: "Table 5 Panel A col. 2"
+    time_horizon: "Up to five post-IRA quarters"
+    baseline: "Non-host counties"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Announcement-based treatment; early window."
+    source_location: "Table 5, Panel A, col. 2, PDF p. 49"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, Panel A, col. 2, PDF p. 49 (0.006***, t = 2.903, N = 33,638)"
+  - estimate_id: osswald2025initial-e3
+    finding_id: osswald2025initial-f5
+    outcome_measure: "ln(county business establishments)"
+    treatment_measure: "IRA Invest x Post-Invest, counties with above-median unemployment"
+    estimate: 0.001
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "16,376 county-quarters"
+    estimation_method: "OLS DiD with county and state-by-quarter fixed effects (t = 0.272)"
+    specification: "Table 10 Panel B col. 4"
+    time_horizon: "Up to five post-IRA quarters"
+    baseline: "Non-host counties in the same unemployment group"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Distressed-county subsample."
+    source_location: "Table 10, Panel B, col. 4, PDF p. 58"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 10, Panel B, col. 4 (unemployment above median = 1), PDF p. 58 (0.001, t = 0.272, N = 16,376)"
+  - estimate_id: osswald2025initial-e4
+    finding_id: osswald2025initial-f5
+    outcome_measure: "ln(county business establishments)"
+    treatment_measure: "IRA Invest x Post-Invest, counties with below-median unemployment"
+    estimate: 0.007
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "17,231 county-quarters"
+    estimation_method: "OLS DiD with county and state-by-quarter fixed effects (t = 2.944)"
+    specification: "Table 10 Panel B col. 3"
+    time_horizon: "Up to five post-IRA quarters"
+    baseline: "Non-host counties in the same unemployment group"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Non-distressed subsample; difference with col. 4 has p = 0.060."
+    source_location: "Table 10, Panel B, col. 3, PDF p. 58"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 10, Panel B, col. 3 (unemployment above median = 0), PDF p. 58 (0.007***, t = 2.944, N = 17,231); this is the comparison arm for the null finding f5"

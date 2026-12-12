@@ -1,0 +1,254 @@
+study:
+  study_id: martin2011public
+  title: "Public support to clusters: A firm level study of French 'Local Productive Systems'"
+  authors: ["Martin, Philippe", "Mayer, Thierry", "Mayneris, Florian"]
+  year: 2011
+  journal_or_publisher: "Regional Science and Urban Economics 41(2): 108-123"
+  doi: "10.1016/j.regsciurbeco.2010.09.001"
+  working_paper_id: "CEPR Discussion Paper 7102"
+  url: "https://sciencespo.hal.science/hal-01066195v1/document"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CEPR Discussion Paper 7102 (December 2008), HAL hal-01066195", url: "https://sciencespo.hal.science/hal-01066195v1", relation: earlier_working_paper}
+  summary: "Evaluates France's first cluster policy, the 'Local Productive Systems' (LPS) tenders run by the regional-planning agency DATAR/DIACT from 1999, which gave small grants (about 37,500 euros on average) for collaborative projects among co-located firms in one industry. Using firm-level panel data for 1996-2004 with difference-in-differences, fixed effects and propensity-score matching, the authors show the scheme selected firms in lagging departments and declining industries, contrary to its stated efficiency aim. Participation did not reverse the relative decline in firm TFP; a small transitory gain appears only for single-plant firms. A modest employment gain with firm fixed effects disappears under matching, and the scheme did not attract other firms to the targeted clusters. Associational evidence points to higher survival in targeted industry-departments. The authors read the scheme as defensive job preservation shaped by bureaucratic continuity or capture."
+  research_designs: [difference_in_differences, observational_regression]
+  primary_design: difference_in_differences
+  pillars: [tools, institutions]
+  themes: [place_based, political_economy]
+  countries: [FRA]
+  technologies: [manufacturing_general]
+  study_period: "1996-2004"
+  funding_conflicts: "Martin and Mayer thank the Institut Universitaire de France for financial support; no conflicts disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://sciencespo.hal.science/hal-01066195v1/document", "https://api.crossref.org/works/10.1016/j.regsciurbeco.2010.09.001"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Metadata via Crossref. The published RSUE article is paywalled; read the open HAL copy, which is CEPR DP 7102 (Dec 2008): abstract, introduction, Sections 2.1, 2.5, 3, 4.2, 5 and Tables 4, 12, 14. Page and table numbers refer to the DP; the published version may differ in tables and magnitudes. Table 4 column alignment in the text extraction is ambiguous for standard errors, so no SE is recorded for e1."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Authors acknowledge entry coincides with decline (simultaneity); firm FE, region/industry-time FE and matching mitigate but do not resolve it."}
+    identification_strategy: {rating: low, note: "No instrument; selection on unobservable shocks remains (authors' own caveat)."}
+    measurement_quality: {rating: moderate, note: "OLS and GMM TFP from firm accounts; participation list compiled from LPS managers in 2006, missing exited firms."}
+    counterfactual_credibility: {rating: moderate, note: "Matched non-LPS firms in same industries and departments."}
+    sample_coverage: {rating: moderate, note: "Firms with 20+ employees in manufacturing; exited LPS firms not identified."}
+    statistical_uncertainty: {rating: moderate, note: "SEs corrected for autocorrelation; effects small and often marginal."}
+    robustness: {rating: moderate, note: "GMM and LP TFP, single-plant subsample, matching, industry-department aggregation."}
+    external_validity: {rating: low, note: "A small-grant cooperation scheme in 1999-2004 France; authors warn against generalising."}
+    transparency_reproducibility: {rating: low, note: "Confidential French firm data."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Rare firm-level evaluation of a cluster policy and of targeting capacity."}
+  bias_risks:
+    selection_bias: {level: high, note: "Policy selected declining firms in lagging regions."}
+    policy_endogeneity: {level: high, note: "Entry into LPS correlated with firms' difficulties."}
+    reverse_causality: {level: some_concerns, note: "Falling performance may trigger participation."}
+    omitted_variables: {level: some_concerns, note: "Firm-specific shocks not captured by FE."}
+    pre_trend_violation: {level: high, note: "Graphical analysis shows LPS firms diverging before entry even with firm FE."}
+    anticipation_effects: {level: unclear, note: "Not assessed."}
+    treatment_heterogeneity: {level: low, note: "No heterogeneity by firm size, LPS size or governance detected."}
+    spillovers_to_controls: {level: some_concerns, note: "Same-industry firms in the same department may benefit."}
+    survivorship_bias: {level: high, note: "LPS membership lists cover firms still active in 2006."}
+    publication_bias: {level: low, note: "Reports a predominantly null/negative result."}
+    model_dependence: {level: some_concerns, note: "TFP depends on production-function estimation; results similar across methods."}
+  us_applicability: {rating: moderate, note: "Relevant to US cluster grants (e.g. EDA hubs) and agency targeting, but small grants and French institutions limit transfer."}
+
+policy_cases:
+  - policy_case_id: martin2011public-pc1
+    program: "Local Productive Systems (Systemes productifs locaux) cluster tenders, DATAR/DIACT"
+    legislation: []
+    instrument_ids: [cluster_coordination, regional_development_program]
+    objective: "Encourage cooperation among co-located same-industry firms to raise competitiveness through agglomeration externalities."
+    rationales: [coordination_failure, knowledge_spillovers]
+    rationale_evidence: "Agglomeration gains are taken from the literature and the authors' companion paper; those gains are judged real but modest and largely internalised."
+    barriers: [coordination_failure]
+    country: FRA
+    geographic_scale: local
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: transition_retooling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1999-2004 (tenders 1999, 2000, then rolling)"
+    policy_intensity: "Average subsidy about 37,500 euros per project (DP p. 4)"
+    eligibility: "Collaborative projects of firms in one industry and area; initial conditions not very restrictive."
+    conditionality: "Project-based funding; later tenders required established collaborations."
+    design_features: [competitive_allocation, geographic_restriction, generosity]
+    complementary_policies: "LPS firms also received more general public subsidies."
+    institutional_arrangements: "National regional-planning agency with an ad hoc commission; local public authorities often led bids."
+
+findings:
+  - finding_id: martin2011public-f1
+    policy_case_id: martin2011public-pc1
+    research_question: "Can agencies target support to high-potential places and firms?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "The scheme selected firms in lagging departments and declining industries, and LPS firms already received more public subsidies, contrary to the stated efficiency objective."
+    mechanism: "Bureaucratic continuity of an equity-oriented agency, or capture by declining firms with stronger lobbying incentives."
+    conditions: "French regional-planning agency, first cluster policy."
+    limitations: "Determinants regression; interpretation of motives is the authors'."
+    design_features_tested: [{feature: targeting_precision, result: "Stated targeting of dynamic clusters was not achieved in practice."}]
+    source_location: "Section 2.4 and Table 3, pp. 6-7; Section 5, p. 22"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Introduction pp. 2-3 (firms in backward regions and declining industries; LPS firms receive more subsidies; equity objective still at play), Section 2.4 and Table 3, pp. 6-7, and Conclusion p. 22"
+  - finding_id: martin2011public-f2
+    policy_case_id: martin2011public-pc1
+    research_question: "Does cluster support raise firm productivity?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Joining an LPS did not reverse targeted firms' relative TFP decline; the post-entry coefficient stays negative with firm fixed effects and shrinks or vanishes under matching. Only single-plant firms show a small, short-lived gain that GMM TFP does not detect."
+    mechanism: "Small grants and selection of declining firms; firms may forgo labour-saving improvements under employment pressure."
+    conditions: "Small-subsidy cooperation scheme, 1999-2004."
+    limitations: "Simultaneity of entry and decline; pre-trends visible."
+    design_features_tested: [{feature: generosity, result: "Larger subsidies went to weaker firms; no effect of subsidy size with firm FE (Table 10)."}]
+    source_location: "Section 3.1, pp. 9-14; Table 4, p. 11; Tables 6-10"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.1, pp. 10-14 (negative post-entry coefficient persists with firm FE; matching reduces or cancels the drop; policy does not reverse the negative trend; single-plant gain very short and not detected with GMM TFP) and Table 4, p. 11"
+  - finding_id: martin2011public-f3
+    policy_case_id: martin2011public-pc1
+    research_question: "Does cluster support raise employment in targeted firms?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "With firm fixed effects LPS firms show a small positive employment change after entry, but it is not specific to the post-subsidy period and disappears under matching."
+    mechanism: "Revealed objective of protecting jobs in large firms in declining regions."
+    conditions: "Same sample."
+    limitations: "Fragile to specification; does not establish net job creation."
+    design_features_tested: []
+    source_location: "Section 3.2; Table 12 col. 5, p. 16; Table 14 col. 5, p. 18"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.2, p. 17 (employment effect with firm FE quite modest, not specific to the post-subsidy period, disappears with matching), Table 12 col. 5, p. 16 and Table 14 col. 5, p. 18"
+  - finding_id: martin2011public-f4
+    policy_case_id: martin2011public-pc1
+    research_question: "Does cluster policy grow clusters by attracting firms?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "LPS firms sat in pre-existing clusters, but there is no sign the policy attracted other same-sector firms; if anything cluster size fell in implementation years."
+    mechanism: "Cooperation grants do not change location incentives."
+    conditions: "Department-level same-industry employment."
+    limitations: "Regression with fixed effects, no clean counterfactual for cluster size."
+    design_features_tested: []
+    source_location: "Table 11 and text, pp. 14-15"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: martin2011public-f5
+    policy_case_id: martin2011public-pc1
+    research_question: "Does place-based support delay exit of declining firms?"
+    pillar: tools
+    outcome_id: firm_entry_exit
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Targeted industry-departments show higher firm survival 1996-2004, significant for single-plant firms even with sector and geography fixed effects; the authors note this may slow reallocation and lower aggregate productivity."
+    mechanism: "Support sustains declining firms and their employment."
+    conditions: "Industry-department aggregates."
+    limitations: "Authors state these regressions are not causal."
+    design_features_tested: []
+    source_location: "Section 4.2, p. 21; Tables 18-19"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: martin2011public-e1
+    finding_id: martin2011public-f2
+    outcome_measure: "Firm log OLS TFP"
+    treatment_measure: "Being in a LPS (post-entry dummy)"
+    estimate: -0.021
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.012
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "149,300 firm-years"
+    estimation_method: "DiD with firm and year fixed effects"
+    specification: "Col. 5 (individual FE); CEPR DP 7102 version"
+    time_horizon: "1996-2004"
+    baseline: ""
+    geography: FRA
+    technology: manufacturing_general
+    transferability: "Small cooperation grants."
+    source_location: "Table 4 col. 5, p. 11 (CEPR DP 7102); text p. 10"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4 col. 5, p. 11: Being in a LPS -0.021c, N 149,300, individual and year FE; SE 0.012 read from the same column and added"
+  - estimate_id: martin2011public-e2
+    finding_id: martin2011public-f3
+    outcome_measure: "ln employees"
+    treatment_measure: "Being in a LPS"
+    estimate: 0.031
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.015
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "149,300 firm-years"
+    estimation_method: "DiD with firm and year fixed effects"
+    specification: "Col. 5 (individual FE); CEPR DP 7102 version"
+    time_horizon: "1996-2004"
+    baseline: ""
+    geography: FRA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 12 col. 5, p. 16 (CEPR DP 7102)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 12 col. 5, p. 16: 0.031b (0.015), N 149,300"
+  - estimate_id: martin2011public-e3
+    finding_id: martin2011public-f3
+    outcome_measure: "ln employees"
+    treatment_measure: "Being in a LPS, matched sample"
+    estimate: 0.005
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.017
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "57,337 firm-years"
+    estimation_method: "Propensity-score matched DiD with firm and year fixed effects"
+    specification: "Col. 5 (individual FE); CEPR DP 7102 version"
+    time_horizon: "1996-2004"
+    baseline: ""
+    geography: FRA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 14 col. 5, p. 18 (CEPR DP 7102)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 14 col. 5, p. 18: 0.005 (0.017), N 57,337"

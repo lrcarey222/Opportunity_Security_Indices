@@ -1,0 +1,220 @@
+study:
+  study_id: gao2025energyrelated
+  title: "Energy-Related Tax Expenditures: Information and Questions for Policymakers' Oversight of the Inflation Reduction Act"
+  authors: ["U.S. Government Accountability Office"]
+  year: 2025
+  journal_or_publisher: "U.S. Government Accountability Office, GAO-25-107704"
+  doi: ""
+  working_paper_id: "GAO-25-107704"
+  url: "https://www.gao.gov/products/gao-25-107704"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A GAO review, released May 2025 under the IRA's own oversight mandate, of the 21 energy tax expenditures the IRA
+    created (20 credits and one deduction). It catalogues their features, Treasury and IRS rulemaking progress and
+    data availability as of January 2025, and poses oversight questions. Its main contribution for an evidence base
+    is negative: the credits have no explicitly stated goals, IRS had internal claims data for only six of them, data
+    for most arrive about two years after the tax year, and GAO recommendations from 2005 (a framework for reviewing
+    tax expenditure performance) and 2015 (project-level data for the production and investment credits) remained
+    unimplemented. GAO also flags fraud risk from transferability, citing a 2024 preparer scheme. The report measures
+    no outcomes; it documents that the largest US industrial-policy instrument was launched without the data needed
+    to evaluate it.
+  research_designs: [government_audit_evaluation, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [clean_energy_general, electric_vehicles, solar, wind, green_hydrogen]
+  study_period: "August 2022 - February 2025"
+  funding_conflicts: "Congressional audit agency; review mandated by the IRA. Treasury and IRS provided technical comments."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.gao.gov/products/gao-25-107704", "https://www.gao.gov/assets/gao-25-107704.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Request NR-063. curl got HTTP 403 from gao.gov; product page and full PDF retrieved with WebFetch, PDF converted with pdftotext. Read pp. 1-2 (scope, 2005 recommendation), pp. 11-14 (rulemaking, data availability), p. 19 (evidence questions, 2015 recommendation) and pp. 23-24 (fraud). The $200 billion revenue figure in the report is a JCT estimate of a 2023 repeal bill (footnote 3), not a GAO estimate."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Descriptive oversight review; no causal claims."}
+    identification_strategy: {rating: not_applicable, note: "Document review and interviews with Treasury and IRS."}
+    measurement_quality: {rating: moderate, note: "Counts of rules and data availability come from IRS internal planning documents, validated against the Federal Register for rules."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: high, note: "All 21 IRA energy tax expenditures."}
+    statistical_uncertainty: {rating: not_applicable, note: "Counts."}
+    robustness: {rating: not_applicable, note: "No estimation."}
+    external_validity: {rating: moderate, note: "Status as of January 2025; data availability was expected to improve during 2025."}
+    transparency_reproducibility: {rating: moderate, note: "Scope and method appendix public; IRS planning documents internal."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent legislative audit."}
+    neis_relevance: {rating: high, note: "Directly on whether the IRA credits can be evaluated at all."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Census of the 21 provisions."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No effect estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No effect estimate."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "No effect estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit-level sample."}
+    publication_bias: {level: low, note: "Mandated review published regardless of findings."}
+    model_dependence: {level: not_applicable, note: "No model; the cited revenue figure is JCT's."}
+  us_applicability: {rating: high, note: "About the US IRA credits themselves; it is a capability-gap finding rather than an effect estimate."}
+
+policy_cases:
+  - policy_case_id: gao2025energyrelated-pc1
+    program: "Inflation Reduction Act energy tax expenditures (20 credits and one deduction), including elective pay and transferability"
+    legislation: ["IRA 45X", "IRA 45Y", "IRA 48E", "IRA 30D", "IRA 45V", "IRA 48C", "IRA 25C", "IRA 25D"]
+    instrument_ids: [production_tax_credit, investment_tax_credit, consumer_subsidy]
+    objective: "No explicit statutory goals; CRS characterises them as reducing greenhouse gas emissions, increasing domestic manufacturing and investing in energy-transition communities."
+    rationales: [environmental_externalities, distributional_regional]
+    rationale_evidence: "Assumed; GAO notes the credits do not explicitly identify goals, which itself limits evaluation."
+    barriers: [operating_cost_disadvantage, high_upfront_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general, electric_vehicles, solar, wind, green_hydrogen]
+    supply_chain_nodes: [Components, Assembly, Deployment]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2022-2025 (status as of January-February 2025)"
+    policy_intensity: "JCT estimate cited by GAO: at least $200 billion less revenue 2022-2031 (based on a 2023 repeal bill); later JCT estimates higher for some credits"
+    eligibility: "Varies by credit; bonus amounts for domestic content, energy communities, prevailing wage and apprenticeship"
+    conditionality: "Bonus credit rates conditional on domestic content, prevailing wage and apprenticeship requirements"
+    design_features: [review_mechanism, domestic_content, administrative_burden]
+    complementary_policies: ""
+    institutional_arrangements: "Treasury and IRS implement; DOE runs allocation portals for 48C and 48(e); no agency assigned to evaluate performance"
+
+findings:
+  - finding_id: gao2025energyrelated-f1
+    policy_case_id: gao2025energyrelated-pc1
+    research_question: "Can the IRA credits be evaluated with administrative data in a policy-relevant time frame?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "As of January 2025, IRS had internal data for only six of the 21 IRA energy tax expenditures, expected data for 11 more during 2025 and for the last four in 2026 or 2027, with data generally arriving about two years after the tax year."
+    mechanism: "Credit claims are processed through ordinary return filing with extensions; no separate reporting channel."
+    conditions: "Status as of January 2025; by February 2025 IRS had published 2023 data for only a few credits (25C, 25D, 30D, 25E, 48 low-income bonus)."
+    limitations: "Describes data availability, not whether the credits worked."
+    design_features_tested: [{feature: review_mechanism, result: "No built-in reporting; evaluation depends on lagged tax data."}]
+    source_location: "pp. 13-14 and Table 2, p. 14"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at pp. 13-14 and Table 2, p. 14 (six available, 11 more by mid 2025, four in 2026 or 2027, about 2 years after the tax year)"
+  - finding_id: gao2025energyrelated-f2
+    policy_case_id: gao2025energyrelated-pc1
+    research_question: "Is there an institutional framework for reviewing the performance of tax-based industrial policy?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "GAO's 2005 recommendation that OMB build a framework for reviewing tax expenditure performance and its 2015 recommendation that Congress require project-level data for the production and investment tax credits were both still unimplemented in early 2025; GAO says project-level information would be needed to judge, for example, whether the credits encouraged new renewable energy projects."
+    mechanism: "IRS collects only what is needed to administer the tax code, taxpayer data are confidential, and no agency has a clear evaluation role."
+    conditions: "Applies to uncapped tax credits generally, not only the IRA."
+    limitations: "Process finding."
+    design_features_tested: [{feature: review_mechanism, result: "Recommended review framework and project-level data never adopted."}]
+    source_location: "pp. 1-2; p. 19 and footnote 32, p. 20"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: recommendations confirmed at pp. 1-2 (2005, not implemented as of January 2025) and p. 19 with footnote 32, p. 20 (2015, no congressional action as of February 2025); location corrected and the claim that effectiveness cannot be assessed softened to GAO's wording that project-level data would be needed"
+  - finding_id: gao2025energyrelated-f3
+    policy_case_id: gao2025energyrelated-pc1
+    research_question: "Do new credit-monetisation features create integrity risks?"
+    pillar: tools
+    outcome_id: capture_rent_seeking
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "GAO judges that the scale and complexity of the credits raise fraud risk and cites an IRS-identified 2024 scheme in which preparers led clients to claim transferable clean energy credits they could not use."
+    mechanism: "Transferability and complex eligibility rules create room for improper claims; prevention is cheaper than pay-and-chase."
+    conditions: "A single documented scheme; no estimate of its size."
+    limitations: "No magnitude of improper claims reported; qualitative risk judgement."
+    design_features_tested: [{feature: administrative_burden, result: "Complexity cited as a fraud-risk factor."}]
+    source_location: "pp. 23-24"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at pp. 23-24 (large amounts and complexity increase fraud risk; July 2024 preparer scam involving transferable credits)"
+  - finding_id: gao2025energyrelated-f4
+    policy_case_id: gao2025energyrelated-pc1
+    research_question: "How quickly were the rules needed to claim the credits put in place?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "About two and a half years after enactment, Treasury and IRS had published 18 of 23 planned proposed rules and 11 of 19 planned final rules, so many credits were being claimed under proposed or subregulatory guidance."
+    mechanism: "Novel features (elective pay, transferability, bonus provisions, DOE allocation portals) required extensive rulemaking."
+    conditions: "As of January 2025, before the 2025 changes in administration priorities."
+    limitations: "Counts of rules, not their quality or effect on investment."
+    design_features_tested: [{feature: predictability, result: "Final rules for several credits were still pending years into the credit window."}]
+    source_location: "Highlights; pp. 11-12, Figure 3"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 11 (18 of 23 proposed rules, 11 of 19 final rules as of January 2025) and Figure 3, p. 12"
+
+effect_estimates:
+  - estimate_id: gao2025energyrelated-e1
+    finding_id: gao2025energyrelated-f1
+    outcome_measure: "Number of IRA energy tax expenditures with IRS internal claims data available"
+    treatment_measure: "IRA energy tax expenditures (21)"
+    estimate: 6
+    unit: "tax expenditures (of 21), as of January 2025"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "21 tax expenditures"
+    estimation_method: "GAO review of IRS internal planning documents and interviews"
+    specification: ""
+    time_horizon: "January 2025"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: "IRS expected 11 more by mid-2025."
+    source_location: "p. 14, paragraph before Table 2"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at p. 14, paragraph before Table 2 (data available internally for six tax expenditures as of January 2025)"
+  - estimate_id: gao2025energyrelated-e2
+    finding_id: gao2025energyrelated-f4
+    outcome_measure: "Planned final rules published for IRA energy tax expenditures"
+    treatment_measure: "Treasury/IRS rulemaking"
+    estimate: 11
+    unit: "final rules published (of 19 planned), as of January 2025"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "19 planned final rules"
+    estimation_method: "GAO review of IRS documents validated against the Federal Register"
+    specification: ""
+    time_horizon: "January 2025"
+    baseline: "18 of 23 planned proposed rules published"
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Highlights; pp. 11-12, Figure 3"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Highlights and p. 11 (11 of 19 planned final rules, 58 percent; 18 of 23 proposed rules)"

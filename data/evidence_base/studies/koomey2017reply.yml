@@ -1,0 +1,176 @@
+study:
+  study_id: koomey2017reply
+  title: "A reply to \"Historical construction costs of global nuclear power reactors\""
+  authors: ["Koomey, Jonathan", "Hultman, Nathan E.", "Grubler, Arnulf"]
+  year: 2017
+  journal_or_publisher: "Energy Policy 102, 640-643"
+  doi: "10.1016/j.enpol.2016.03.052"
+  working_paper_id: ""
+  url: "https://pure.iiasa.ac.at/id/eprint/12747/"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Accepted manuscript, version 12 (25 March 2016), IIASA PURE repository (version read)", url: "https://pure.iiasa.ac.at/id/eprint/12747/", relation: accepted_manuscript}
+  summary: >-
+    A short rejoinder to Lovering et al. (2016), which argued from a multi-country overnight-cost dataset that nuclear
+    power has no inherent cost-escalation trend. The authors make four points. Overnight costs leave out interest
+    during construction, so they hide the effect of the long and lengthening build times that make nuclear a risky
+    investment. The French figures Lovering et al. use (Cour des Comptes 2012) are pair aggregates that, by the
+    authors' account, leave out engineering and pre-operating costs and cut interest during construction,
+    understating total construction cost by about a third. Early US demonstration and turnkey reactors are too small
+    and different to say much about modern plants. And outside South Korea, whose utility-supplied data are unaudited,
+    Lovering et al.'s own series show escalation in the modern era. This is a critique, not new estimation, and one
+    author (Grubler) is party to the disputed French estimates.
+  research_designs: [literature_review, descriptive_statistics]
+  primary_design: literature_review
+  pillars: [sectors]
+  themes: []
+  countries: [USA, FRA, KOR, DEU, CAN, IND, JPN]
+  technologies: [nuclear]
+  study_period: "1950s-2010s (historical reactor fleet)"
+  funding_conflicts: "Written on the authors' personal time with no funding (Acknowledgments). Co-author Grubler authored the French cost estimates that Lovering et al. and Escobar Rangel and Leveque dispute."
+  full_text_availability: open_access
+  sources_consulted: ["https://pure.iiasa.ac.at/id/eprint/12747/1/A%20reply%20to%20historical%20construction%20costs%20of%20global%20nuclear%20power%20reactors.pdf", "https://api.crossref.org/works/10.1016/j.enpol.2016.03.052"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Crossref gives Energy Policy 102 (2017), pp. 640-643 (batch hint said 2016, the online year). Read the full accepted manuscript (v12, 25 March 2016) from IIASA PURE; page numbers below are manuscript pages."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Critique; no estimation."}
+    identification_strategy: {rating: not_applicable, note: "No causal design."}
+    measurement_quality: {rating: moderate, note: "The argument that overnight costs omit financing is sound; the French cost adjustments rely on Grubler (2014) and are themselves disputed."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: moderate, note: "Discusses the seven countries in Lovering et al. but does not re-analyse the data."}
+    statistical_uncertainty: {rating: not_applicable, note: "No statistical analysis."}
+    robustness: {rating: low, note: "No re-estimation showing how conclusions change once interest during construction is added."}
+    external_validity: {rating: moderate, note: "Point about financing costs and long build times applies to any large site-built FOAK project."}
+    transparency_reproducibility: {rating: moderate, note: "Sources cited; argues for data release by the other side."}
+    conflicts_of_interest: {rating: moderate, note: "No funding, but an author has an intellectual stake in the disputed French estimates."}
+    neis_relevance: {rating: high, note: "Bears directly on whether nuclear can be expected to show learning under public support."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No sample."}
+    policy_endogeneity: {level: not_applicable, note: "No estimation."}
+    reverse_causality: {level: not_applicable, note: "No estimation."}
+    omitted_variables: {level: not_applicable, note: "No estimation."}
+    pre_trend_violation: {level: not_applicable, note: "No estimation."}
+    anticipation_effects: {level: not_applicable, note: "No estimation."}
+    treatment_heterogeneity: {level: some_concerns, note: "Argues that cross-country aggregation hides divergent national trends."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Neither side's cost series includes cancelled reactors, which the authors note were numerous in the US."}
+    publication_bias: {level: unclear, note: "Adversarial exchange; selective emphasis possible on both sides."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "The financing-cost point applies directly to US FOAK reactors whose cost is driven by long build times and interest during construction."}
+
+policy_cases:
+  - policy_case_id: koomey2017reply-pc1
+    program: "National nuclear new-build programmes (US, France, Canada, West Germany, Japan, India, South Korea) as assessed by Lovering et al. (2016)"
+    legislation: []
+    instrument_ids: [sectoral_policy_package]
+    objective: "Build out nuclear generation at falling cost."
+    rationales: [learning_externalities]
+    rationale_evidence: "The learning rationale is what is in dispute; the reply argues the data do not show it outside South Korea."
+    barriers: [construction_risk, high_cost_of_capital, high_upfront_capital]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [nuclear]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1950s-2010s"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: ""
+    institutional_arrangements: "Varied: regulated US utilities, state-owned EDF, KEPCO in Korea."
+
+findings:
+  - finding_id: koomey2017reply-f1
+    policy_case_id: koomey2017reply-pc1
+    research_question: "Do overnight costs give an accurate picture of nuclear construction cost trends?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: synthesis
+    principal_result: "Because overnight costs exclude interest during construction, and build times lengthened in almost all modern programmes, overnight-cost series understate both real cost escalation and the investment risk of nuclear plants."
+    mechanism: "Large, complex, site-built plants take years or more than a decade to build; financing cost compounds with delay."
+    conditions: "Capital-intensive projects with long and uncertain construction periods."
+    limitations: "Argued, not quantified: the reply does not re-estimate trends with financing costs included."
+    design_features_tested: []
+    source_location: "Section 'Overnight costs are incomplete and misleading', pp. 2-3 (manuscript); Conclusions p. 9"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at section 'Overnight costs are incomplete and misleading', manuscript pp. 2-3, and Conclusions manuscript pp. 9-10"
+  - finding_id: koomey2017reply-f2
+    policy_case_id: koomey2017reply-pc1
+    research_question: "Are the audited French nuclear construction costs complete?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The authors argue that the Cour des Comptes data reported only reactor-pair aggregates, dropped about EUR 10 billion of construction-related engineering, labour and pre-operating costs, and cut EDF's reported interest during construction, so total French construction cost is understated by more than 30 percent."
+    mechanism: "Accounting conventions in the audit lower both overnight and total costs relative to EDF's own figures."
+    conditions: "Applies to any analysis using the 2012 Cour des Comptes figures, including Lovering et al. and Escobar Rangel and Leveque."
+    limitations: "The adjustments come from a critique by one of the authors (Grubler 2014) rather than an independent audit."
+    design_features_tested: []
+    source_location: "Section 'The data presented remain undisclosed, are cherry picked...', pp. 3-4 (manuscript)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at manuscript pp. 3-4 (EUR 10bn excluded costs; IDC cut from 23bn to 13bn; total understated by more than 30 percent, 73bn vs 106bn)"
+  - finding_id: koomey2017reply-f3
+    policy_case_id: koomey2017reply-pc1
+    research_question: "Does international evidence show learning or escalation in modern nuclear construction?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: synthesis
+    principal_result: "Reading Lovering et al.'s own country series, the authors find cost declines in the modern era only in South Korea, whose utility-supplied data are unaudited; other countries show escalation from the 1970s. Cost declines among 1950s-60s demonstration and turnkey reactors say little about large modern plants."
+    mechanism: "Early demonstration reactors were tens to a few hundred MW and turnkey plants were priced under special contracts, so they are not comparable with later 1000 MW units."
+    conditions: "Post-1970 large light-water reactors."
+    limitations: "Interpretation of graphs, not a statistical test; Lovering et al. dispute it."
+    design_features_tested: []
+    source_location: "pp. 4-6 (manuscript); Conclusions pp. 9-10"
+    strategic_choices: [watch, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: corrected outcome_id learning -> unit_cost, effect_sign no_detectable_effect -> increase, assessment null -> adverse. The authors read the modern-era series as escalation, not merely absence of learning: 'costs almost always increased over time in the modern era' (Conclusions, manuscript p. 10; South Korea exception manuscript p. 5). Rest of the finding confirmed."
+
+effect_estimates:
+  - estimate_id: koomey2017reply-e1
+    finding_id: koomey2017reply-f2
+    outcome_measure: "Understatement of total French nuclear construction cost in Cour des Comptes-based figures"
+    treatment_measure: "None (accounting comparison)"
+    estimate: 33
+    unit: "billion EUR (73 billion used vs 106 billion including excluded costs and full interest during construction)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "French PWR fleet"
+    estimation_method: "Accounting reconciliation (citing Grubler 2014)"
+    specification: ""
+    time_horizon: "Full programme"
+    baseline: "73 billion EUR total construction cost in the Cour des Comptes-based figures"
+    geography: FRA
+    technology: nuclear
+    transferability: "Specific to the French audit data."
+    source_location: "p. 4 (manuscript), first paragraph"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at manuscript p. 4, first paragraph (33 billion euro; 73 billion vs 106 billion)"

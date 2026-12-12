@@ -1,0 +1,301 @@
+study:
+  study_id: fajgelbaum2020return
+  title: "The Return to Protectionism"
+  authors: ["Fajgelbaum, Pablo D.", "Goldberg, Pinelopi K.", "Kennedy, Patrick J.", "Khandelwal, Amit K."]
+  year: 2020
+  journal_or_publisher: "Quarterly Journal of Economics, 135(1), 1-55"
+  doi: "10.1093/qje/qjz036"
+  working_paper_id: "NBER w25638"
+  url: "http://www.econ.ucla.edu/pfajgelbaum/RTP.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 25638 (2019)", url: "https://www.nber.org/papers/w25638", relation: earlier_working_paper}
+    - {label: "Author-hosted accepted draft, 12 October 2019 (version read)", url: "http://www.econ.ucla.edu/pfajgelbaum/RTP.pdf", relation: accepted_manuscript}
+  summary: "The study estimates the short-run incidence of the 2018 US tariff increases and partner retaliation. Using monthly variety-level (country by HS10) trade data, it uses tariff changes to identify both US import demand and foreign export supply elasticities, backed by event-study checks for pre-trends and anticipation. Before-duty import prices did not fall, so tariffs passed fully to US buyers, and targeted imports and retaliated exports fell sharply. Feeding the elasticities into a general-equilibrium model of US sectors and counties, it finds large losses to buyers of imports, partly offset by tariff revenue and modest gains to domestic producers, leaving a small net aggregate loss that is not statistically distinguishable from zero. US tariffs favoured sectors in politically competitive counties, while retaliation hit agricultural, Republican-leaning areas hardest."
+  research_designs: [instrumental_variables, event_study, structural_model, general_equilibrium_model]
+  primary_design: instrumental_variables
+  pillars: [tools, institutions]
+  themes: [political_economy]
+  countries: [USA, CHN]
+  technologies: [economy_wide, agriculture, steel, aluminium]
+  study_period: "2017-01 to 2019-04 (monthly trade data)"
+  funding_conflicts: "NSF Grant 1529095; Kennedy NSF GRFP; Khandelwal CFR fellowship; Goldberg was World Bank Chief Economist at the time (views stated as authors' own)."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["http://www.econ.ucla.edu/pfajgelbaum/RTP.pdf", "https://api.crossref.org/works/10.1093/qje/qjz036"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Verified via Crossref (QJE 135(1), online Nov 2019, print Feb 2020). NBER PDF blocked; read the author-hosted post-referee draft dated 12 Oct 2019 (abstract, introduction, Sections IV-V text excerpts, Tables IV and VIII). Table numbers follow that draft; page numbers for tables are not printed in it."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Variety-level variation with product-time and country-time fixed effects isolates within-product, cross-origin tariff changes."}
+    identification_strategy: {rating: high, note: "Tariff as a joint instrument for supply and demand; event studies show no pre-trends or anticipation."}
+    measurement_quality: {rating: high, note: "Customs data on values, quantities and duties collected."}
+    counterfactual_credibility: {rating: moderate, note: "Elasticities credible; aggregate welfare relies on a perfectly competitive GE model with immobile labour."}
+    sample_coverage: {rating: high, note: "Universe of US imports and exports at HS10/HS6 level."}
+    statistical_uncertainty: {rating: high, note: "Clustered SEs and bootstrapped 90 percent intervals for welfare terms."}
+    robustness: {rating: high, note: "Many alternative fixed effects and samples in appendices."}
+    external_validity: {rating: moderate, note: "Short-run incidence only; long-run reallocation and wage-driven terms-of-trade effects partly outside identification."}
+    transparency_reproducibility: {rating: high, note: "Public trade data; QJE replication package expected."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Core evidence on who bears US tariff costs and on political targeting of protection."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Targeted products and origins were chosen by policy; fixed effects absorb much of this."}
+    policy_endogeneity: {level: some_concerns, note: "Tariffs were set partly on political criteria; authors show no pre-trends in targeted varieties."}
+    reverse_causality: {level: low, note: "Tariffs pre-date measured trade responses."}
+    omitted_variables: {level: low, note: "Product-time and country-time fixed effects."}
+    pre_trend_violation: {level: low, note: "Event-study tests show no differential pre-trends."}
+    anticipation_effects: {level: low, note: "Tested explicitly; no anticipation detected."}
+    treatment_heterogeneity: {level: some_concerns, note: "Average pass-through may mask product heterogeneity, though authors report it is systematic across characteristics."}
+    spillovers_to_controls: {level: some_concerns, note: "Trade diversion to untargeted origins affects comparison varieties."}
+    survivorship_bias: {level: low, note: "Varieties with zero trade handled in robustness; not firm-based."}
+    publication_bias: {level: low, note: "Reports a statistically insignificant aggregate effect."}
+    model_dependence: {level: some_concerns, note: "Welfare totals depend on GE structure, supply elasticity calibration and input-output assumptions."}
+  us_applicability: {rating: high, note: "Directly about US tariffs and retaliation; incidence results transfer to current broad US tariff programmes."}
+
+policy_cases:
+  - policy_case_id: fajgelbaum2020return-pc1
+    program: "2018 US tariff waves (Sections 201, 232, 301) and retaliatory tariffs by China, EU, Canada, Mexico, Turkey and Russia"
+    instrument_ids: [tariff, safeguard]
+    objective: "Protect US producers and reduce imports deemed unfairly traded."
+    rationales: [none_identified]
+    rationale_evidence: "The paper does not establish a market-failure or security rationale; it documents an electoral pattern in which products were protected."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [economy_wide, steel, aluminium, agriculture]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2018-02 to 2018-09 (tariff waves); data to 2019-04"
+    policy_intensity: "Tariff increases on about 13 percent of US imports; average increase on targeted varieties about 14 percent (introduction text)."
+    eligibility: "Product and origin lists."
+    conditionality: "None."
+    design_features: [targeting_precision]
+    complementary_policies: "None studied."
+    institutional_arrangements: "Executive trade authorities; partner retaliation."
+
+findings:
+  - finding_id: fajgelbaum2020return-f1
+    policy_case_id: fajgelbaum2020return-pc1
+    research_question: "Who bears the cost of US import tariffs?"
+    pillar: tools
+    outcome_id: consumer_prices
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Before-duty import prices of targeted varieties did not fall relative to untargeted origins, implying complete pass-through of tariffs to duty-inclusive prices paid by US buyers."
+    mechanism: "Foreign export supply is effectively horizontal at the variety level, so foreign exporters do not absorb the tariff."
+    conditions: "Short run; within-product comparison across origins."
+    limitations: "Cannot capture terms-of-trade effects that operate through country- or sector-wide wage adjustments."
+    design_features_tested: []
+    source_location: "Table IV col. 3 and col. 5; Section IV text; Figure II"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at RTP.pdf Table IV col. 3 (0.00, SE 0.08) and Section IV.B text (complete pass-through to duty-inclusive prices)"
+  - finding_id: fajgelbaum2020return-f2
+    policy_case_id: fajgelbaum2020return-pc1
+    research_question: "How large were retaliation effects on US exports?"
+    pillar: tools
+    outcome_id: retaliation
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Retaliatory tariffs reduced US exports of targeted products substantially (authors report about a 9.9 percent within-product decline), with full pass-through to foreign buyers."
+    mechanism: "Foreign demand for US varieties is roughly unit elastic."
+    conditions: "Retaliation concentrated on agriculture."
+    limitations: "Partial-equilibrium within-product estimate; the 9.9 percent figure combines the estimated foreign import demand elasticity (1.04) with the average 9.5 percent retaliatory tariff change."
+    design_features_tested: []
+    source_location: "Introduction, p. 1; Section IV.E and Table VII cols. 1-4 and 6, pp. 16-17"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed 9.9 percent export decline at Introduction p. 1 and Section IV.E p. 17 (Table VII col. 3 shows no before-duty price cut; col. 6 elasticity 1.04). Corrected source_location to the exact section/pages and replaced the limitation that said Table VII was not read."
+  - finding_id: fajgelbaum2020return-f3
+    policy_case_id: fajgelbaum2020return-pc1
+    research_question: "Did protection raise returns to domestic producers?"
+    pillar: tools
+    outcome_id: producer_rents
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "The model implies statistically significant gains to US producers from higher domestic prices, but these are small (about 0.05 percent of GDP) relative to losses borne by buyers of imports."
+    mechanism: "Tariffs reallocate demand to domestic goods, raising domestic producer prices along upward-sloping supply curves."
+    conditions: "Perfect competition, flexible prices, immobile labour across counties."
+    limitations: "Model-dependent; excludes uncertainty effects and dynamic investment responses."
+    design_features_tested: []
+    source_location: "Table VIII col. 2; Section V.D, p. 24"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at RTP.pdf Table VIII col. 2 top panel (EV X 9.4bn, 0.05 percent GDP, 90 percent CI [4.1, 15.6]), Section V.D pp. 24-25"
+  - finding_id: fajgelbaum2020return-f4
+    policy_case_id: fajgelbaum2020return-pc1
+    research_question: "What was the cost of tariffs to US buyers of imports?"
+    pillar: tools
+    outcome_id: consumer_welfare
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "US consumers and firms buying imports lost about 0.27 percent of GDP, with a tight bootstrapped interval; the loss is almost unchanged without retaliation."
+    mechanism: "Complete pass-through raises duty-inclusive import prices."
+    conditions: "Short-run, 2018 tariff waves."
+    limitations: "Elasticity-based welfare approximations."
+    design_features_tested: []
+    source_location: "Table VIII col. 1; Section V.D, p. 24"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at RTP.pdf Table VIII col. 1 (-51.0bn, -0.27 percent GDP; -50.9bn without retaliation), Section V.D p. 24"
+  - finding_id: fajgelbaum2020return-f5
+    policy_case_id: fajgelbaum2020return-pc1
+    research_question: "Did the 2018 tariff war raise or lower aggregate US real income?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_structural
+    principal_result: "After adding tariff revenue and producer gains to buyer losses, the aggregate real income change is a small loss (point estimate about 0.04 percent of GDP) whose 90 percent interval includes zero; without retaliation the point estimate is a small, insignificant gain."
+    mechanism: "Large redistribution from import buyers to government and producers, with small net effect."
+    conditions: "Model assumptions as above; short run."
+    limitations: "Net figure is the difference of large offsetting terms and depends on model structure."
+    design_features_tested: []
+    source_location: "Table VIII col. 4, top and bottom panels; Section V.D, pp. 24-25"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at RTP.pdf Table VIII col. 4 (-7.2bn [-14.4, 0.8]; no-retaliation 0.5bn [-4.0, 5.7]), Section V.D pp. 24-25"
+  - finding_id: fajgelbaum2020return-f6
+    policy_case_id: fajgelbaum2020return-pc1
+    research_question: "Is the pattern of protection shaped by political incentives rather than economic or security criteria?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "US tariff protection followed an inverted-U in county Republican vote share, favouring sectors concentrated in electorally competitive counties; retaliation targeted agriculture in Republican-leaning counties, whose tradeable-sector workers bore the largest modelled losses."
+    mechanism: "Electoral incentives shape product selection for protection."
+    conditions: "2018 US tariff lists and partner retaliation."
+    limitations: "Non-parametric correlation with vote share; does not establish intent."
+    design_features_tested: []
+    source_location: "Section V.F, Figures VII and VIII, pp. 26-27"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: fajgelbaum2020return-e1
+    finding_id: fajgelbaum2020return-f1
+    outcome_measure: "Log before-duty import unit value (first difference)"
+    treatment_measure: "Log (1 + statutory tariff), variety level"
+    estimate: 0.00
+    unit: "elasticity"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.08
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "2,454,023 variety-month observations"
+    estimation_method: "OLS reduced form with product-time, country-time and country-sector fixed effects; SEs clustered by country and HS8"
+    specification: "Table IV column 3"
+    time_horizon: "2017:1-2019:4"
+    baseline: "Untargeted origins of the same product"
+    geography: USA
+    technology: economy_wide
+    transferability: "Broad US tariffs on many origins and products."
+    source_location: "Table IV, col. 3"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at RTP.pdf Table IV col. 3, 0.00 (0.08), N 2,454,023, sample 2017:1-2019:4"
+  - estimate_id: fajgelbaum2020return-e2
+    finding_id: fajgelbaum2020return-f4
+    outcome_measure: "Equivalent variation from higher import costs (EV M)"
+    treatment_measure: "2018 trade war (US tariffs and retaliation)"
+    estimate: -51.0
+    unit: "billion USD"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: -54.8
+    ci_upper: -47.2
+    ci_level: 0.90
+    significance: p_lt_0.10
+    sample_size: ""
+    estimation_method: "GE model with estimated elasticities; bootstrapped from 1000 parameter draws"
+    specification: "Table VIII top panel"
+    time_horizon: "Short run, 2018"
+    baseline: "No 2018 tariff changes"
+    geography: USA
+    technology: economy_wide
+    transferability: "US economy."
+    source_location: "Table VIII, col. 1, top panel"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed -51.0bn [-54.8, -47.2] at RTP.pdf Table VIII col. 1 top panel; corrected significance from not_reported to p_lt_0.10 because the reported 90 percent bootstrap CI excludes zero (authors reject EV M = 0, p. 24)."
+  - estimate_id: fajgelbaum2020return-e3
+    finding_id: fajgelbaum2020return-f3
+    outcome_measure: "Equivalent variation from producer price changes (EV X)"
+    treatment_measure: "2018 trade war (US tariffs and retaliation)"
+    estimate: 9.4
+    unit: "billion USD"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: 4.1
+    ci_upper: 15.6
+    ci_level: 0.90
+    significance: p_lt_0.10
+    sample_size: ""
+    estimation_method: "GE model with estimated elasticities; bootstrapped from 1000 parameter draws"
+    specification: "Table VIII top panel"
+    time_horizon: "Short run, 2018"
+    baseline: "No 2018 tariff changes"
+    geography: USA
+    technology: economy_wide
+    transferability: "US economy."
+    source_location: "Table VIII, col. 2, top panel"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed 9.4bn [4.1, 15.6] at RTP.pdf Table VIII col. 2 top panel; corrected significance from not_reported to p_lt_0.10 because the reported 90 percent bootstrap CI excludes zero."
+  - estimate_id: fajgelbaum2020return-e4
+    finding_id: fajgelbaum2020return-f5
+    outcome_measure: "Aggregate equivalent variation (EV)"
+    treatment_measure: "2018 trade war (US tariffs and retaliation)"
+    estimate: -7.2
+    unit: "billion USD"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: -14.4
+    ci_upper: 0.8
+    ci_level: 0.90
+    significance: not_significant
+    sample_size: ""
+    estimation_method: "GE model with estimated elasticities; bootstrapped from 1000 parameter draws"
+    specification: "Table VIII top panel"
+    time_horizon: "Short run, 2018"
+    baseline: "No 2018 tariff changes"
+    geography: USA
+    technology: economy_wide
+    transferability: "US economy."
+    source_location: "Table VIII, col. 4, top panel"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at RTP.pdf Table VIII col. 4 top panel, -7.2bn, 90 percent CI [-14.4, 0.8]"

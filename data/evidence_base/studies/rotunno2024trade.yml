@@ -1,0 +1,284 @@
+study:
+  study_id: rotunno2024trade
+  title: "Trade Spillovers of Domestic Subsidies"
+  authors: ["Rotunno, Lorenzo", "Ruta, Michele"]
+  year: 2024
+  journal_or_publisher: "IMF Working Papers"
+  doi: "10.5089/9798400269486.001"
+  working_paper_id: "IMF WP/24/41"
+  url: "https://www.imf.org/en/Publications/WP/Issues/2024/03/01/Trade-Spillovers-of-Domestic-Subsidies-545453"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    Uses Global Trade Alert records of subsidies announced 2009-2021 (coded as incidence dummies, not values) with product-level trade
+    data (BACI) and industry-level international and domestic trade (ITPD-E) to ask whether domestic subsidies spill over into trade.
+    Across all countries, exports and imports of subsidised products are slightly higher after a subsidy, but event studies show both
+    were already rising beforehand, so governments appear to select products that are booming or facing import surges, and subsidies do
+    not change the direction of trade. For G20 emerging markets there is no pre-trend and exports of subsidised products rise by about
+    7.6%, mostly to non-G20 markets. Gravity estimates show subsidies narrow the gap between international and domestic sales, an effect
+    that halves once other trade measures are controlled, is concentrated in electrical machinery and textiles, and is strongest for
+    tax breaks.
+  research_designs: [difference_in_differences, event_study, observational_regression]
+  primary_design: difference_in_differences
+  pillars: [tools, institutions]
+  themes: [interoperability, political_economy]
+  countries: [WLD]
+  technologies: [manufacturing_general, electronics, textiles]
+  study_period: "2009-2021 (product-level trade); 2009-2019 (gravity)"
+  funding_conflicts: "IMF staff working paper; views of the authors, not the IMF. No conflicts noted."
+  full_text_availability: licensed_copy_read
+  sources_consulted:
+    - "https://api.crossref.org/works?query.bibliographic=Trade+Spillovers+of+Domestic+Subsidies+Rotunno+Ruta"
+    - "https://api.openalex.org/works/doi:10.5089/9798400269486.001"
+    - "Local licensed copy: data/evidence_base/fulltext/Trade Spillovers of Domestic Subsidies.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Originally abstract-only (2026-12-09, IMF site returned 403). Re-extracted 2026-12-10 from a licensed copy of IMF WP/24/41 via RMI Newsroom (local PDF, pdftotext): introduction, data section, Table 1, event-study and country-group text (Section IV.A), Table 2 and gravity text (Section IV.B), concluding remarks. Page numbers are the printed page numbers of the WP. Finding ids f1-f3 kept; f3 outcome corrected from trade_diversion to cross_border_spillovers; f4-f5 added."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Authors show strong pre-trends in the pooled sample, so pooled DiD estimates are not causal; G20 EM result is more credible."}
+    identification_strategy: {rating: moderate, note: "Product-level DiD with country-product, product-year and country-sector-year fixed effects and country-product trends; event study checks pre-trends."}
+    measurement_quality: {rating: low, note: "GTA subsidy dummies record incidence, not size; tax breaks and grants not comparable in scale (authors acknowledge)."}
+    counterfactual_credibility: {rating: moderate, note: "Unsubsidised products in the same country-sector-year; undermined by selection outside G20 EMs."}
+    sample_coverage: {rating: high, note: "All countries over 1 million population; 6-9 million product-year observations."}
+    statistical_uncertainty: {rating: high, note: "Standard errors clustered by country and product; large samples."}
+    robustness: {rating: moderate, note: "Results vary with controls for other GTA policies (gravity effect halves) and by country group."}
+    external_validity: {rating: moderate, note: "Recent multi-country period; strong heterogeneity by country group and industry."}
+    transparency_reproducibility: {rating: moderate, note: "Public data sources (GTA, BACI, ITPD-E); code not reported."}
+    conflicts_of_interest: {rating: high, note: "No concern identified; IMF institutional view favours multilateral subsidy disciplines."}
+    neis_relevance: {rating: high, note: "Directly measures cross-border trade spillovers and selection in subsidy allocation."}
+  bias_risks:
+    selection_bias: {level: high, note: "Authors document selection of products with rising exports and imports into subsidies."}
+    policy_endogeneity: {level: high, note: "Subsidies follow trade surges (winners and losers picking policy)."}
+    reverse_causality: {level: high, note: "Rising trade precedes subsidies in the pooled sample."}
+    omitted_variables: {level: some_concerns, note: "Other GTA measures controlled, but legacy subsidies from before 2009 are not recorded."}
+    pre_trend_violation: {level: high, note: "Significant pre-trends for the full sample and G20 AEs; not for G20 EM exports."}
+    anticipation_effects: {level: some_concerns, note: "Announcement dates used; firms may respond earlier."}
+    treatment_heterogeneity: {level: high, note: "Effects differ by country group, industry and instrument."}
+    spillovers_to_controls: {level: some_concerns, note: "Subsidies to one product may affect related products within the sector."}
+    survivorship_bias: {level: low, note: "Trade flows observed for all products."}
+    publication_bias: {level: unclear, note: "Single working paper."}
+    model_dependence: {level: some_concerns, note: "Gravity results sensitive to policy controls; count-based measures lose significance (footnote 43)."}
+  us_applicability: {rating: moderate, note: "Speaks to how subsidies by the US and partners (IRA, CHIPS, EU, China and other emerging markets) spill into trade; G20 AE results (which include the US) show selection rather than shifts in comparative advantage."}
+
+policy_cases:
+  - policy_case_id: rotunno2024trade-pc1
+    program: "Domestic subsidies recorded in Global Trade Alert (state aid, grants, loans, tax breaks), all countries, announced 2009-2021"
+    legislation: []
+    instrument_ids: [output_subsidy, capital_grant, investment_tax_credit, concessional_loan]
+    objective: "National economic and non-economic objectives of industrial policy"
+    rationales: [none_identified]
+    rationale_evidence: "The paper studies trade effects, not rationales; it finds subsidies are allocated to products already expanding or facing import surges."
+    barriers: [foreign_trade_distortion]
+    country: WLD
+    geographic_scale: global
+    technologies: [manufacturing_general, electronics, textiles]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2009-2021"
+    policy_intensity: "Incidence only (dummy for at least one active distortive subsidy); values not available"
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: "Other GTA measures (import restrictions, export restrictions, local content, procurement) controlled"
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: rotunno2024trade-f1
+    policy_case_id: rotunno2024trade-pc1
+    research_question: "Do domestic subsidies spill over into international trade?"
+    pillar: tools
+    outcome_id: cross_border_spillovers
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "In the pooled sample, exports of subsidised products are about 2% and imports about 4% higher after a subsidy relative to other products, but both were already rising before the subsidy, so the estimates mainly reflect selection of booming or import-competing products."
+    mechanism: "Political-economy selection plus some supply effect; after the subsidy both flows stop growing relative to other products."
+    conditions: "All countries pooled, 2009-2021."
+    limitations: "Strong pre-trends; subsidy incidence not size."
+    design_features_tested: []
+    source_location: "Table 1, cols. 3 and 7, p. 23; event-study text pp. 23-24; Introduction p. 7"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: rotunno2024trade-f2
+    policy_case_id: rotunno2024trade-pc1
+    research_question: "Do subsidies raise exports of targeted products in emerging markets?"
+    pillar: tools
+    outcome_id: exports
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "For G20 emerging markets, exports of subsidised products are on average about 7.6% higher than other products after the subsidy, with little sign of pre-trends, and the probability of exporting rises by about 2.2 points; the gain goes mainly to non-G20 markets. Imports respond weakly and show pre-trends."
+    mechanism: "Subsidies lower costs of targeted exporters; the spillover lands mostly on third-country competitors outside the G20."
+    conditions: "G20 emerging markets only; G20 advanced economies show selection, not this pattern."
+    limitations: "Favourable for the subsidising country's export objective, adverse for foreign competitors; event-study coefficients shown only in Figure 6 (no table read)."
+    design_features_tested: []
+    source_location: "Section IV.A text and Figure 6, p. 25; Introduction p. 8; Figure A.3 discussed p. 26"
+    strategic_choices: [partner, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: rotunno2024trade-f3
+    policy_case_id: rotunno2024trade-pc1
+    research_question: "Which subsidies generate the largest trade spillovers?"
+    pillar: tools
+    outcome_id: cross_border_spillovers
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Gravity estimates show that when an exporter's industry is subsidised, the gap between international and domestic sales narrows (from about 51% to 38%), driven by domestic subsidies rather than export promotion; the effect halves when other trade measures are controlled, is largest for trade between country groups, is concentrated in electrical machinery and textiles, and is strongest for tax breaks."
+    mechanism: "Subsidised output is reallocated toward foreign markets rather than domestic sales."
+    conditions: "Industry-level (ISIC 2-digit) gravity, 2009-2019."
+    limitations: "Count-based subsidy measures lose significance with policy controls (footnote 43); instrument comparison confounded by unobserved subsidy size."
+    design_features_tested: []
+    source_location: "Table 2, cols. 1-5, p. 35; text pp. 34-35; Introduction p. 9"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: rotunno2024trade-f4
+    policy_case_id: rotunno2024trade-pc1
+    research_question: "Do subsidies create new comparative advantage or substitute for imports?"
+    pillar: tools
+    outcome_id: dependency_reduction
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "On average subsidies do not shift comparative advantage: they target products whose exports and imports are both rising without changing the direction of trade, and there is no import-substitution effect; imports of subsidised products are, if anything, higher afterwards. Only G20 emerging markets show possible comparative-advantage effects."
+    mechanism: "Selection of already-expanding products; subsidy does not sustain further export growth."
+    conditions: "Full sample and G20 advanced economies."
+    limitations: "Incidence data; selection makes the null hard to read as a causal zero."
+    design_features_tested: []
+    source_location: "Introduction pp. 7-8; Section V (Concluding remarks), p. 39"
+    strategic_choices: [secure, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: rotunno2024trade-f5
+    policy_case_id: rotunno2024trade-pc1
+    research_question: "How do governments choose which products to subsidise?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Exports and imports of products later subsidised rise for years before the announcement, which the authors interpret as both expanding exporters and import-competing firms influencing subsidy allocation (winners and losers picking policy)."
+    mechanism: "Political-economy capture of subsidy allocation within sectors."
+    conditions: "Pooled sample and G20 advanced economies; not detected for G20 EM exports."
+    limitations: "Interpretation of pre-trends; no direct lobbying data."
+    design_features_tested: []
+    source_location: "Section IV.A, event-study discussion and Figure 5, pp. 23-24"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: rotunno2024trade-e1
+    finding_id: rotunno2024trade-f1
+    outcome_measure: "ln(exports) of product"
+    treatment_measure: "Dummy: at least one active subsidy targeting the product (all subsidies)"
+    estimate: 0.018
+    unit: "log points"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.006
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "6,255,687 country-product-years"
+    estimation_method: "OLS DiD with country-product, product-year, country-sector-year FE and country-product trends; SE clustered by country and product"
+    specification: "Table 1 col. 3"
+    time_horizon: "2009-2021"
+    baseline: ""
+    geography: WLD
+    technology: manufacturing_general
+    transferability: "Pre-trends present; not causal."
+    source_location: "Table 1, col. 3, p. 23"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, col. 3, p. 23."
+  - estimate_id: rotunno2024trade-e2
+    finding_id: rotunno2024trade-f1
+    outcome_measure: "ln(imports) of product"
+    treatment_measure: "Dummy: at least one active subsidy targeting the product (all subsidies)"
+    estimate: 0.038
+    unit: "log points"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.007
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "8,681,638 country-product-years"
+    estimation_method: "OLS DiD with country-product, product-year, country-sector-year FE and country-product trends; SE clustered by country and product"
+    specification: "Table 1 col. 7"
+    time_horizon: "2009-2021"
+    baseline: ""
+    geography: WLD
+    technology: manufacturing_general
+    transferability: "Pre-trends present; not causal."
+    source_location: "Table 1, col. 7, p. 23"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, col. 7, p. 23."
+  - estimate_id: rotunno2024trade-e3
+    finding_id: rotunno2024trade-f3
+    outcome_measure: "Bilateral exports (international vs domestic), industry level"
+    treatment_measure: "International-trade dummy x industry targeted by at least one subsidy"
+    estimate: 0.244
+    unit: "coefficient on interaction (gravity, log scale)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.028
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "5,020,067"
+    estimation_method: "Gravity with exporter-industry-year, importer-industry-year and asymmetric pair-industry FE"
+    specification: "Table 2 col. 2"
+    time_horizon: "2009-2019"
+    baseline: "International trade 51% below domestic trade (col. 1)"
+    geography: WLD
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 2, col. 2, p. 35"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, col. 2, p. 35."
+  - estimate_id: rotunno2024trade-e4
+    finding_id: rotunno2024trade-f3
+    outcome_measure: "Bilateral exports (international vs domestic), industry level"
+    treatment_measure: "International-trade dummy x domestic subsidies, with other GTA policy and country controls"
+    estimate: 0.093
+    unit: "coefficient on interaction (gravity, log scale)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.035
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "4,873,429"
+    estimation_method: "Gravity with exporter-industry-year, importer-industry-year and asymmetric pair-industry FE"
+    specification: "Table 2 col. 5"
+    time_horizon: "2009-2019"
+    baseline: ""
+    geography: WLD
+    technology: manufacturing_general
+    transferability: "Effect roughly halves once other trade measures are controlled."
+    source_location: "Table 2, col. 5, p. 35"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, col. 5, p. 35."

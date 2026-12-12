@@ -1,0 +1,161 @@
+study:
+  study_id: fleck2023achieving
+  title: "Achieving the objectives of renewable energy policy - Insights from renewable energy auction design in Europe"
+  authors: ["Fleck, Ann-Katrin", "Anatolitis, Vasilios"]
+  year: 2023
+  journal_or_publisher: "Energy Policy 173: 113357"
+  doi: "10.1016/j.enpol.2022.113357"
+  working_paper_id: ""
+  url: "https://publica.fraunhofer.de/handle/publica/434024"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions: []
+  summary: "The paper asks whether European countries' renewable energy auction designs match the objectives stated in their legislation. Using auction theory and prior literature, the authors score how eight design elements (auction type, financial and material prequalification, ceiling and floor prices, multi-criteria award, bidder-group control, penalties) affect five objectives (effectiveness, support cost efficiency, green growth, security of supply, actor diversity). They find most countries state objective sets that conflict, then run a crisp-set qualitative comparative analysis over 269 solar PV and onshore wind auction rounds in 20 countries (2011-2020). Necessary conditions largely fit theory, but sufficiency results are mostly incongruent. A country-level review finds most designs are congruent or prioritise an objective, flagging Germany, Lithuania and the Netherlands for change. The study does not measure realisation rates, prices or other auction outcomes, so it is evidence about design logic rather than about performance."
+  research_designs: [qualitative, theoretical, descriptive_statistics]
+  primary_design: qualitative
+  pillars: [tools, institutions]
+  themes: [political_economy]
+  countries: [EUU, GBR]
+  technologies: [solar, wind]
+  study_period: "2011-2020"
+  funding_conflicts: "Not checked in the sections read. One author lists an affiliation with a game-theory consultancy (Takon GmbH) as well as KIT; the other is at Fraunhofer ISI."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1016/j.enpol.2022.113357", "https://publica.fraunhofer.de/bitstreams/c56f9aaa-c134-481b-aac6-92152c8ccd5f/download"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex (CC BY hybrid OA; ScienceDirect blocked scripted access). Read the published version from the Fraunhofer Publica repository via its REST endpoint. Online 2022, issue volume 173 (2023); id uses 2023. Read abstract, introduction, Sections 3 (design elements, Tables 1-2), 5.1, 5.2.2, 5.3 and 6. NOTE: the batch rationale expected realisation-rate evidence; the paper does not measure realisation."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Coherence and congruence scores are researcher judgements from auction theory, not observed effects."}
+    identification_strategy: {rating: not_applicable, note: "Qualitative comparative analysis; no causal identification."}
+    measurement_quality: {rating: moderate, note: "Design elements and stated objectives are coded from legislation and the AURES II database; objective coding is interpretive."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual outcomes."}
+    sample_coverage: {rating: high, note: "269 PV and onshore wind auction rounds across 20 European countries."}
+    statistical_uncertainty: {rating: not_applicable, note: "QCA consistency and coverage metrics only; sufficiency solutions have low coverage."}
+    robustness: {rating: low, note: "Sufficiency solutions sometimes contradict necessity results; driven by a few incongruent countries, as the authors note."}
+    external_validity: {rating: moderate, note: "European PV and onshore wind auctions; offshore and other technologies excluded."}
+    transparency_reproducibility: {rating: moderate, note: "Coding rules and tables published; underlying database is public (AURES II)."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified in the sections read."}
+    neis_relevance: {rating: moderate, note: "Bears on matching instrument design to objectives and on objective trade-offs, not on outcomes."}
+  bias_risks:
+    selection_bias: {level: low, note: "Covers all auction schemes with stated objectives in the period."}
+    policy_endogeneity: {level: not_applicable, note: "No causal estimate."}
+    reverse_causality: {level: some_concerns, note: "Stated objectives may be written to justify designs already chosen."}
+    omitted_variables: {level: not_applicable, note: "No causal estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No panel design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: some_concerns, note: "Design effects depend on market conditions that the theoretical coding holds fixed."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "Not a firm-level study."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: high, note: "Results rest on the authors' auction-theoretic coherence/impact matrix (Tables 1-2)."}
+  us_applicability: {rating: low, note: "The US uses tax credits rather than national renewable auctions; relevant mainly to state procurements and to design of competitive allocation of credits (e.g. 48C, 48E low-income bonus)."}
+
+policy_cases:
+  - policy_case_id: fleck2023achieving-pc1
+    program: "Renewable energy support auctions (solar PV and onshore wind) in 19 EU member states and the UK"
+    legislation: []
+    instrument_ids: [competitive_auction, output_subsidy]
+    objective: "Meet renewable expansion targets with stated secondary objectives: support cost efficiency, green growth, security of supply, actor diversity."
+    rationales: [environmental_externalities]
+    rationale_evidence: "Assumed; the paper studies the coherence of stated objectives, not the rationale for support."
+    barriers: [operating_cost_disadvantage, construction_risk, permitting_delay]
+    country: EUU
+    geographic_scale: regional_bloc
+    technologies: [solar, wind]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: industrial_scaling
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2011-2020"
+    policy_intensity: "269 auction rounds"
+    eligibility: "Varies; bidder-group controls for small or community projects in some countries"
+    conditionality: "Financial and material prequalification; penalties for non-realisation or delay in all studied countries except the UK"
+    design_features: [competitive_allocation, eligibility, clawbacks, technology_neutrality, firm_size]
+    complementary_policies: ""
+    institutional_arrangements: "National legislation sets objectives and auction rules under EU state aid guidelines requiring competitive allocation."
+
+findings:
+  - finding_id: fleck2023achieving-f1
+    policy_case_id: fleck2023achieving-pc1
+    research_question: "Are the objectives governments set for renewable support mutually consistent?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Only six of the countries studied stated coherent objective sets; the rest combine at least one conflicting pair, such as support cost efficiency with actor diversity or security of supply, which cannot all be maximised by one auction design."
+    mechanism: "Design elements that raise realisation (prequalification, penalties) raise bid prices, while bidder-group preferences reduce competition, so objectives trade off."
+    conditions: "Coherence judged against an auction-theoretic matrix."
+    limitations: "Objective conflicts are inferred from theory, not observed outcomes; coding is interpretive."
+    design_features_tested: [{feature: competitive_allocation, result: "Cost efficiency conflicts with actor diversity and with security of supply."}]
+    source_location: "Section 5.1 and Table 5, p. 8; Section 6, p. 11"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: fleck2023achieving-f2
+    policy_case_id: fleck2023achieving-pc1
+    research_question: "Do governments choose instrument design elements that match their stated objectives?"
+    pillar: tools
+    outcome_id: state_capacity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Across auctions, necessary conditions mostly fit theory, but sufficiency results show design choices are mostly not congruent with stated objective combinations; at country level most designs are congruent or prioritise an objective, with three of 23 schemes (Germany, Lithuania, Netherlands) judged in need of change."
+    mechanism: "Objectives are listed in legislation without explicit prioritisation, so designs drift from stated goals."
+    conditions: "European PV and onshore wind auctions, 2011-2020."
+    limitations: "QCA sufficiency solutions have low coverage and are driven by a few cases; the authors stress incongruent design need not mean poor outcomes."
+    design_features_tested: [{feature: clawbacks, result: "Penalties were chosen where cost efficiency was an objective, contrary to the theory that penalties raise support cost."}]
+    source_location: "Sections 5.2.1-5.3, pp. 8-11; Tables 8-9"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: fleck2023achieving-f3
+    policy_case_id: fleck2023achieving-pc1
+    research_question: "Which auction design features raise project realisation?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "From auction theory and prior literature, financial and material prequalification, penalties and floor prices are expected to raise realisation (effectiveness), at the cost of higher support prices; the paper does not test this against observed realisation rates."
+    mechanism: "Screening out bidders with low realisation probability and deterring speculative underbidding."
+    conditions: "Theoretical expectation; strength depends on market conditions."
+    limitations: "No outcome data on realisation, prices or delays; cites literature that auctions can have lower realisation than feed-in tariffs."
+    design_features_tested: [{feature: clawbacks, result: "Expected to raise realisation and support cost (theory, Table 2)."}, {feature: eligibility, result: "Prequalification expected to raise realisation (theory, Table 2)."}]
+    source_location: "Section 3 (design elements list and Table 2), pp. 4-5"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: fleck2023achieving-e1
+    finding_id: fleck2023achieving-f2
+    outcome_measure: "Auction schemes judged to have room for design improvement relative to stated objectives"
+    treatment_measure: "Country auction design vs stated objectives"
+    estimate: 3
+    unit: "schemes out of 23"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "23 auction schemes, 20 countries"
+    estimation_method: "Qualitative country-level congruence assessment"
+    specification: ""
+    time_horizon: "2011-2020"
+    baseline: ""
+    geography: EUU
+    technology: solar
+    transferability: "Judgement-based count."
+    source_location: "Section 6, p. 11"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 6, p. 11."

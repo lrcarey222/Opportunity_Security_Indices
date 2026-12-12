@@ -1,0 +1,149 @@
+study:
+  study_id: grossman2023supply
+  title: "Supply Chain Resilience: Should Policy Promote International Diversification or Reshoring?"
+  authors: ["Grossman, Gene M.", "Helpman, Elhanan", "Lhuillier, Hugo"]
+  year: 2023
+  journal_or_publisher: "Journal of Political Economy 131(12): 3462-3496"
+  doi: "10.1086/725173"
+  working_paper_id: "NBER w29330"
+  url: "https://www.princeton.edu/~grossman/Resilient_Supply_Chains_092721.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Author working paper, 27 September 2021 (Princeton), the version read", url: "https://www.princeton.edu/~grossman/Resilient_Supply_Chains_092721.pdf", relation: earlier_working_paper}
+    - {label: "NBER Working Paper 29330 (2021)", url: "https://doi.org/10.3386/w29330", relation: earlier_working_paper}
+  summary: >-
+    A theoretical welfare analysis of resilience policy. Firms making differentiated goods need one critical input and
+    choose to source from a cheap but riskier foreign supplier, a costlier but safer home supplier, or both, facing
+    relationship-specific and country-wide disruption risk. Markets may under-invest in resilience (firms do not
+    capture consumer surplus) or over-invest (firms want to be ready to steal business when rivals are disrupted).
+    With CES demand a single subsidy to diversification reaches the constrained optimum and beats reshoring or
+    offshoring subsidies; with more general demand two instruments are needed, a tax on diversification can be optimal
+    and reshoring policy can sometimes dominate. The paper is a caution against presuming that reshoring is the right
+    resilience tool and against presuming any resilience subsidy is warranted.
+  research_designs: [theoretical]
+  primary_design: theoretical
+  pillars: [tools]
+  themes: [resilience]
+  countries: [WLD]
+  technologies: [manufacturing_general]
+  study_period: "Not applicable (theory)"
+  funding_conflicts: "Not reported in the working paper version read; acknowledgement thanks research assistants only."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://www.princeton.edu/~grossman/Resilient_Supply_Chains_092721.pdf", "https://api.crossref.org/works?query.bibliographic=Supply+Chain+Resilience+Grossman+Helpman+Lhuillier"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Bib key grossman2023supply reused; JPE details verified via Crossref. Read the September 2021 author working paper (abstract, introduction, Sections 3-4 headings, Section 5 conclusions). Published JPE version not read; title and some results may have changed."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Theory; results follow from stated assumptions."}
+    identification_strategy: {rating: not_applicable, note: "No empirical identification."}
+    measurement_quality: {rating: not_applicable, note: "No data."}
+    counterfactual_credibility: {rating: moderate, note: "Welfare comparisons are internally consistent but rest on a single-input, two-country, one-period model."}
+    sample_coverage: {rating: not_applicable, note: "No sample."}
+    statistical_uncertainty: {rating: not_applicable, note: "No estimation."}
+    robustness: {rating: moderate, note: "Results shown to depend on the demand system (CES vs HSA); numerical results for general case."}
+    external_validity: {rating: low, note: "Abstracts from stockpiling, multi-stage chains, input-factor substitution and strategic (coercive) disruption risk."}
+    transparency_reproducibility: {rating: high, note: "Fully specified model and propositions."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Directly compares diversification and reshoring subsidies as resilience instruments."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Theory."}
+    policy_endogeneity: {level: not_applicable, note: "Theory."}
+    reverse_causality: {level: not_applicable, note: "Theory."}
+    omitted_variables: {level: not_applicable, note: "Theory."}
+    pre_trend_violation: {level: not_applicable, note: "Theory."}
+    anticipation_effects: {level: not_applicable, note: "Theory."}
+    treatment_heterogeneity: {level: not_applicable, note: "Theory."}
+    spillovers_to_controls: {level: not_applicable, note: "Theory."}
+    survivorship_bias: {level: not_applicable, note: "Theory."}
+    publication_bias: {level: not_applicable, note: "Theory."}
+    model_dependence: {level: high, note: "Policy rankings flip with the demand elasticity and the form of preferences."}
+  us_applicability: {rating: moderate, note: "Framed around the 2021 US supply-chain executive order; transfer requires knowing demand elasticities and disruption probabilities for specific inputs."}
+
+policy_cases:
+  - policy_case_id: grossman2023supply-pc1
+    program: "Stylised resilience policies: subsidy or tax on diversification (second supplier), on onshoring, or on offshoring"
+    instrument_ids: [supplier_diversification_support, capital_grant]
+    objective: "Raise expected welfare given random supply-chain disruptions"
+    rationales: [supply_chain_resilience]
+    rationale_evidence: "Derived, not assumed: the model shows resilience can be under- or over-provided depending on demand elasticity, so the rationale is conditional."
+    barriers: [concentrated_upstream_supply, high_upfront_capital]
+    country: WLD
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Home supplier assumed costlier but safer than foreign."
+    implementation_period: "Not applicable (theory)"
+    policy_intensity: "Optimal subsidy or tax rates derived in the model"
+    eligibility: "All final-good producers forming supplier relationships"
+    conditionality: "Subsidy conditional on forming a second (diversifying) or a home relationship"
+    design_features: [targeting_precision, generosity]
+    complementary_policies: "Optimal consumption subsidy considered alongside sourcing policies"
+    institutional_arrangements: "Not modelled"
+
+findings:
+  - finding_id: grossman2023supply-f1
+    policy_case_id: grossman2023supply-pc1
+    research_question: "Should resilience policy subsidise diversification or reshoring?"
+    pillar: tools
+    outcome_id: supplier_diversification
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: theoretical_mechanism
+    principal_result: "With CES demand, a subsidy to diversifying across a home and a foreign supplier alone achieves the constrained optimum and dominates subsidies to reshoring or offshoring, even when home suppliers are safer."
+    mechanism: "Markup pricing leaves products under-supplied in disruption states; once diversification incentives are corrected, private and social incentives over location coincide."
+    conditions: "CES preferences (analytical result); under general HSA preferences the dominance of diversification policies is numerical and holds when the demand elasticity is sufficiently above one (p. 4); single critical input, one home and one foreign source."
+    limitations: "Stylised one-period model; no stockpiling, coercion, learning or national-security valuation of domestic capacity."
+    design_features_tested: [{feature: targeting_precision, result: "Instrument targeted at the diversification margin dominates location-based (reshoring) instruments under CES."}]
+    source_location: "Section 4 and Section 5 Conclusions, pp. 24-25 (Sept 2021 WP)"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: result confirmed at Sept 2021 WP abstract, Introduction p. 4 and Section 5 p. 24 (CES: diversification subsidy achieves the constrained optimum and dominates reshoring/offshoring, even with different home/foreign costs and risks). Corrected conditions: the 'elasticity sufficiently above one' qualifier applies to the numerical HSA robustness result, not to the CES case."
+  - finding_id: grossman2023supply-f2
+    policy_case_id: grossman2023supply-pc1
+    research_question: "Is private investment in supply-chain resilience always too low?"
+    pillar: tools
+    outcome_id: consumer_welfare
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: theoretical_mechanism
+    principal_result: "When demand becomes more elastic as prices rise, firms may over-invest in resilience to capture rivals' business during disruptions, so the optimal policy can be a tax on diversification rather than a subsidy."
+    mechanism: "Business-stealing motive: part of the private return to resilience is a transfer from disrupted rivals, not a social gain."
+    conditions: "Non-CES (HSA) preferences obeying Marshall's second law of demand, with low demand elasticity."
+    limitations: "Numerical results for general case; magnitudes not calibrated to any industry."
+    design_features_tested: []
+    source_location: "Abstract and Section 5 Conclusions, pp. 23-25 (Sept 2021 WP)"
+    strategic_choices: [secure, watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Sept 2021 WP abstract and Section 5 Conclusions pp. 23-25 (business stealing can cause excess resilience; low demand elasticity opens the possibility that a tax is optimal)"
+  - finding_id: grossman2023supply-f3
+    policy_case_id: grossman2023supply-pc1
+    research_question: "Can a single resilience instrument achieve efficient sourcing?"
+    pillar: tools
+    outcome_id: consumer_welfare
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: theoretical_mechanism
+    principal_result: "In general two instruments are needed, one on the diversify-or-not margin and one on the home-or-abroad margin; when restricted to one, either a diversification or a location policy can be second best and reshoring can sometimes win."
+    mechanism: "Two distinct distortions (variety under-supply and location choice) require two instruments outside the CES case."
+    conditions: "General HSA preferences; home and foreign differ in cost and risk."
+    limitations: "Ranking of second-best policies is parameter-dependent and not empirically calibrated."
+    design_features_tested: [{feature: targeting_precision, result: "No single instrument is generally optimal; ranking depends on demand elasticity."}]
+    source_location: "Section 5 Conclusions, p. 24 (Sept 2021 WP)"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Sept 2021 WP Section 5 Conclusions p. 24 (two instruments generally needed; with one, either a diversification or a location policy may be superior)"
+
+effect_estimates: []

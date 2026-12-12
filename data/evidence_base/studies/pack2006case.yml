@@ -1,0 +1,158 @@
+study:
+  study_id: pack2006case
+  title: "Is There a Case for Industrial Policy? A Critical Survey"
+  authors: ["Pack, Howard", "Saggi, Kamal"]
+  year: 2006
+  journal_or_publisher: "The World Bank Research Observer, 21(2), 267-297"
+  doi: "10.1093/wbro/lkl001"
+  working_paper_id: ""
+  url: "https://documents1.worldbank.org/curated/en/288741468326136798/pdf/767620JRN0WBRO00Box374387B00PUBLIC0.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "World Bank Policy Research Working Paper 3839, 'The case for industrial policy: a critical survey' (2006)", url: "https://openknowledge.worldbank.org/server/api/core/bitstreams/6a1c2b32-92de-55a0-9f0f-95e306a47123/content", relation: earlier_working_paper}
+  summary: "A sceptical survey that accepts market failures (learning externalities, knowledge spillovers, coordination failures, capital-market imperfections) can in principle justify intervention but argues the empirical case is thin. It lists roughly fifteen kinds of knowledge a government would need to target well and doubts any agency has it. Reviewing sectoral TFP studies of Japan and Korea, it reports that promoted sectors did not grow faster in productivity or capital accumulation, that protection was negatively associated with TFP growth in Japan, and that favoured sectors had weak input-output and labour links to the rest of the economy. It credits recent export successes (Indian software, Bangladeshi garments, Chinese SEZs) mainly to private and foreign actors, and argues that global production networks further narrow the scope for traditional industrial policy. The authors themselves stress that missing counterfactuals prevent robust conclusions."
+  research_designs: [literature_review, theoretical]
+  primary_design: literature_review
+  pillars: [tools, institutions]
+  themes: [political_economy]
+  countries: [WLD, JPN, KOR, IND, BGD, CHN]
+  technologies: [manufacturing_general]
+  study_period: "Review of evidence on 1955-2005"
+  funding_conflicts: "Acknowledges support from the UK Department for International Development project 'Global Trade Architecture and Development'; no conflicts stated."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.crossref.org/works/10.1093/wbro/lkl001", "https://api.openalex.org/works/doi:10.1093/wbro/lkl001", "https://documents1.worldbank.org/curated/en/288741468326136798/pdf/767620JRN0WBRO00Box374387B00PUBLIC0.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Crossref metadata lists only Pack as author; the published PDF title page lists Howard Pack and Kamal Saggi. Read the World Bank-hosted published version (abstract, information-requirements list, 'Does Industrial Policy Work?', production networks, concluding remarks)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Narrative survey; no own estimates."}
+    identification_strategy: {rating: low, note: "Relies on cross-sector TFP regressions (Beason-Weinstein, Lee) that do not address policy endogeneity."}
+    measurement_quality: {rating: low, note: "Reviewed studies proxy industrial policy with protection rates, subsidies and loans at coarse sector level."}
+    counterfactual_credibility: {rating: low, note: "Authors acknowledge no agreed counterfactual exists."}
+    sample_coverage: {rating: moderate, note: "Japan and Korea emphasised; selective review."}
+    statistical_uncertainty: {rating: not_applicable, note: "No pooled estimates."}
+    robustness: {rating: unclear, note: "No systematic search; later causal work (Lane, Liu) disputes some conclusions."}
+    external_validity: {rating: low, note: "Developing-country focus, pre-2006 trade regime."}
+    transparency_reproducibility: {rating: moderate, note: "Open access; arguments traceable to cited studies."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Canonical sceptical statement of the information and capture critiques."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Selection of reviewed studies not systematic."}
+    policy_endogeneity: {level: high, note: "Reviewed evidence correlates sector policy with sector outcomes; sunset industries were also supported (as later noted by Juhász, Lane and Rodrik)."}
+    reverse_causality: {level: some_concerns, note: "Support may flow to declining sectors, biasing toward null or negative."}
+    omitted_variables: {level: high, note: "Sector-level regressions without credible controls."}
+    pre_trend_violation: {level: not_applicable, note: "Review."}
+    anticipation_effects: {level: not_applicable, note: "Review."}
+    treatment_heterogeneity: {level: some_concerns, note: "Averaging across instruments and sectors may hide effective programmes."}
+    spillovers_to_controls: {level: some_concerns, note: "Network spillovers to non-targeted sectors would bias sector comparisons."}
+    survivorship_bias: {level: unclear, note: "Not assessed."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: some_concerns, note: "TFP growth estimates depend on production-function assumptions."}
+  us_applicability: {rating: low, note: "Addressed to developing countries; the information and capture critiques transfer, the evidence base does not."}
+
+policy_cases:
+  - policy_case_id: pack2006case-pc1
+    program: "Sectoral industrial targeting in Japan (1955-1990) and the Republic of Korea (1973-1985) as evaluated in the reviewed studies"
+    instrument_ids: [sectoral_policy_package, tariff, concessional_loan, output_subsidy, rd_tax_incentive]
+    objective: "Accelerate growth and productivity by shifting production toward favoured sectors"
+    rationales: [learning_externalities, knowledge_spillovers, coordination_failure]
+    rationale_evidence: "The survey argues the rationales exist in principle but that no study shows governments identified where they bind."
+    barriers: [limited_production_experience, coordination_failure, limited_access_to_finance]
+    country: WLD
+    geographic_scale: national
+    technologies: [manufacturing_general, heavy_industry]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Follower economies behind US and European frontier."
+    implementation_period: "1955-1990"
+    policy_intensity: "Over 80% of Japanese on-line budget subsidies went to agriculture, forestry and fisheries in 1955-80 (as reported)."
+    eligibility: ""
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: ""
+    institutional_arrangements: "MITI (Japan); Economic Planning Board and state banks (Korea)"
+
+findings:
+  - finding_id: pack2006case-f1
+    policy_case_id: pack2006case-pc1
+    research_question: "Did sectoral targeting raise productivity in the promoted sectors?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: synthesis
+    principal_result: "The studies reviewed find that Japanese and Korean promoted sectors did not experience faster TFP growth or capital accumulation; in Japan, direct subsidies and subsidised loans had no detectable TFP effect, effective protection was negatively associated with TFP growth, and imports rather than exports were positively associated with it."
+    mechanism: "Support went largely to agriculture and declining or politically favoured sectors; import competition rather than protection spurs cost reduction."
+    conditions: "Contemporaneous sector-level effects in Japan 1955-90 and Korea 1973-85."
+    limitations: "The authors concede missing counterfactuals preclude a robust conclusion and that effects may appear with long lags; later causal and network studies (Lane 2022, Liu 2019) reach more positive conclusions on Korea's HCI drive."
+    design_features_tested: []
+    source_location: "'Does Industrial Policy Work?' section, pp. 282-283"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at pp. 282-283 (Beason-Weinstein, Lawrence-Weinstein, Lee 1996). Note: Lawrence-Weinstein also find differential corporate tax rates did affect sectoral TFP"
+  - finding_id: pack2006case-f2
+    policy_case_id: pack2006case-pc1
+    research_question: "Did promoted sectors generate spillovers to the rest of the economy?"
+    pillar: sectors
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: synthesis
+    principal_result: "Citing Pack (2000), the survey reports that favoured sectors in Japan and Korea had few input-output linkages with non-favoured sectors and little labour flow to them, and that even an assumed success would have added only about half a percentage point to GDP growth."
+    mechanism: "Weak backward and forward linkages and limited worker mobility limit knowledge transmission."
+    conditions: "Japan and Korea, sector-level input-output data."
+    limitations: "Linkage test uses simple criteria; Liu (2019) argues optimal targets in a network are upstream sectors that supply many distorted users, which simple link counts may misjudge."
+    design_features_tested: []
+    source_location: "pp. 283 ('Does Industrial Policy Work?' section)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at p. 283 (Pack 2000: ~0.5 pp GDP growth even if successful; few IO linkages; little labour flow)"
+  - finding_id: pack2006case-f3
+    policy_case_id: ""
+    research_question: "Do governments have the information needed to target market failures?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: synthesis
+    principal_result: "Successful targeting would require knowing which sectors generate spillovers, the path and size of learning, long-run comparative advantage, scale economies, capital-market failures and inter-industry spillovers; the authors judge this exceeds the capacity of almost any institution, quite apart from capture."
+    mechanism: "Information requirements and rent-seeking risk."
+    conditions: "Most binding for selective, sector- or firm-specific support in low-capacity states."
+    limitations: "No study assessed whether governments actually mastered these areas; the argument is a priori."
+    design_features_tested: [{feature: targeting_precision, result: "Argued infeasible with available information; not tested."}]
+    source_location: "pp. 280-282 (list of knowledge requirements)"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at pp. 280-281 (list of knowledge requirements; 'would exceed that possessed by almost any institution')"
+  - finding_id: pack2006case-f4
+    policy_case_id: ""
+    research_question: "Were recent developing-country export successes driven by industrial policy?"
+    pillar: sectors
+    outcome_id: exports
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: synthesis
+    principal_result: "Indian software, Bangladeshi clothing and Chinese special economic zones are presented as driven mainly by private and often foreign agents, with no policy singling out firms or industries; the authors argue that global production networks make negotiating with multinationals more promising than picking sectors."
+    mechanism: "Foreign firms supplied standard technology and marketing networks; comparative advantage explains sector choice."
+    conditions: "Labour-intensive and network-integrated sectors in developing countries."
+    limitations: "Qualitative case narratives; China's SEZs were themselves a deliberate place-based infrastructure policy, so the cases do not show policy was irrelevant."
+    design_features_tested: []
+    source_location: "Production networks section and Concluding Remarks, pp. 290-292"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates: []

@@ -1,0 +1,358 @@
+study:
+  study_id: allcott2024effects
+  title: 'The Effects of "Buy American": Electric Vehicles and the Inflation Reduction Act'
+  authors: ["Allcott, Hunt", "Kane, Reigner", "Maydanchik, Maximilian S.", "Shapiro, Joseph S.", "Tintelnot, Felix"]
+  year: 2024
+  journal_or_publisher: "NBER Working Paper 33032; Energy Institute at Haas Working Paper 350R (revised March 2026)"
+  doi: "10.3386/w33032"
+  working_paper_id: "NBER w33032"
+  url: "https://escholarship.org/content/qt2j6423ws/qt2j6423ws.pdf"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "Energy Institute WP 350R, revised 4 March 2026 (eScholarship copy), the version read", url: "https://escholarship.org/content/qt2j6423ws/qt2j6423ws.pdf", relation: later_working_paper}
+    - {label: "NBER Working Paper 33032 (October 2024)", url: "https://www.nber.org/papers/w33032", relation: earlier_working_paper}
+    - {label: "Energy Institute WP 350 (October 2024 draft)", url: "https://haas.berkeley.edu/wp-content/uploads/WP350.pdf", relation: earlier_working_paper}
+  summary: >-
+    The first ex-post welfare evaluation of the IRA electric-vehicle credits, whose purchase credit required North
+    American assembly and non-Chinese battery inputs while a parallel commercial credit let leased vehicles bypass
+    those rules. Event studies around eligibility changes show EV buyers shifted massively to leasing when purchase
+    eligibility was lost, blunting the trade restrictions. An equilibrium model of the US car market then compares
+    the IRA with no credits, the pre-IRA credit and alternative trade rules. Most credit recipients would have bought
+    an EV anyway, so cost per extra EV is high; as a jobs programme the credits are expensive. Benefits per dollar are
+    above one domestically, largely because the credits shift profits from foreign to US firms, while the Buy American
+    rules reduce the environmental benefit. The leasing loophole delivers well under a dollar of benefit per dollar.
+    Long-run supply-chain investment, entry and retaliation are outside the model.
+  research_designs: [event_study, structural_model, calibrated_model, descriptive_statistics]
+  primary_design: structural_model
+  pillars: [tools]
+  themes: [additionality, interoperability, political_economy]
+  countries: [USA]
+  technologies: [electric_vehicles, automotive, batteries]
+  study_period: "2022-2023 (eligibility changes August 2022, January 2023, April 2023; model calibrated to mid-2023)"
+  funding_conflicts: "Becker Friedman Institute (University of Chicago) and NSF grants SES-2117158 and SES-2214949; no conflicts disclosed in the version read."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://escholarship.org/content/qt2j6423ws/qt2j6423ws.pdf"
+    - "https://api.crossref.org/works?query.bibliographic=Effects+of+Buy+American+Electric+Vehicles+Inflation+Reduction+Act+Allcott"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via web search and Crossref (NBER DOI). nber.org was in an outage; the March 2026 revision (Energy Institute WP 350R, eScholarship) was read: abstract, introduction pp. 1-5, Sections 5.2-5.3 (pp. 17-19), Table 7 (pp. 49-50). Estimates come from the 2026 revision and differ from the 2024 NBER version. Rows 7-10 of Table 7 were garbled by pdftotext and are not used."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Event studies are credible for leasing shifts; purchase-price incidence confounded by 2022 supply shocks (authors' caveat); welfare results are model-based."}
+    identification_strategy: {rating: moderate, note: "Staggered eligibility changes identify lease-share responses; demand parameters calibrated to those moments, second-choice surveys and external price elasticities."}
+    measurement_quality: {rating: high, note: "Transaction microdata, registrations by trim and lease status, Treasury eligibility records, detailed externality accounting."}
+    counterfactual_credibility: {rating: moderate, note: "Counterfactuals hold the choice set and marginal costs fixed; short- to medium-run only."}
+    sample_coverage: {rating: high, note: "National new-vehicle market for individual buyers."}
+    statistical_uncertainty: {rating: low, note: "Counterfactual welfare numbers are reported as ranges across SCC assumptions, without sampling uncertainty."}
+    robustness: {rating: moderate, note: "Domestic versus global SCC, alternative grid emission rates; results shift notably across paper versions."}
+    external_validity: {rating: moderate, note: "Specific to US EV market in 2023; credits repealed in September 2025."}
+    transparency_reproducibility: {rating: low, note: "Relies on proprietary Cox, Experian and Strategic Vision data."}
+    conflicts_of_interest: {rating: high, note: "Academic and NSF funding; no concern identified."}
+    neis_relevance: {rating: high, note: "Only rigorous evidence on what domestic-content rules on a demand subsidy cost and buy in jobs and production."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Eligibility groups differ by manufacturer and vehicle type."}
+    policy_endogeneity: {level: some_concerns, note: "Eligibility rules were shaped by firms' sourcing, which may relate to their sales trends."}
+    reverse_causality: {level: low, note: "Lease shares did not set eligibility dates."}
+    omitted_variables: {level: some_concerns, note: "Chip shortages and Tesla price cuts coincide with eligibility changes."}
+    pre_trend_violation: {level: some_concerns, note: "Lease shares fell moderately in 2022 for some groups before the January 2023 change."}
+    anticipation_effects: {level: some_concerns, note: "Guidance on battery rules was announced before April 2023 implementation."}
+    treatment_heterogeneity: {level: some_concerns, note: "Responses differ sharply across eligibility groups and income."}
+    spillovers_to_controls: {level: some_concerns, note: "Gasoline vehicles used as comparison are substitutes for EVs."}
+    survivorship_bias: {level: low, note: "Full set of submodels on sale."}
+    publication_bias: {level: unclear, note: "Unpublished working paper; headline numbers changed between versions."}
+    model_dependence: {level: high, note: "Additionality, jobs and MVPF rest on nested-logit substitution, Bertrand pricing and externality assumptions."}
+  us_applicability: {rating: high, note: "Directly evaluates the US 30D domestic-content design; short-run horizon excludes the long-run supply-chain relocation the rules aimed at."}
+
+policy_cases:
+  - policy_case_id: allcott2024effects-pc1
+    program: "IRA Section 30D clean vehicle purchase credit with North American final assembly, battery component and critical-mineral sourcing rules, and buyer income and price caps"
+    legislation: ["IRA 30D"]
+    instrument_ids: [consumer_subsidy, local_content_requirement, trusted_supplier_requirement, rules_of_origin]
+    objective: "Accelerate EV adoption while moving EV and battery production to the US and allies and away from China."
+    rationales: [environmental_externalities, supply_chain_resilience]
+    rationale_evidence: "Environmental externalities measured in detail (and found to overlap heavily between EVs and gasoline cars); supply-chain rationale assumed, not tested."
+    barriers: [demand_uncertainty, concentrated_upstream_supply]
+    country: USA
+    geographic_scale: national
+    technologies: [electric_vehicles, batteries]
+    supply_chain_nodes: [Components, Assembly, Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US EV and battery production lagged China; many foreign-assembled EVs lost eligibility."
+    implementation_period: "August 2022 - September 2025 (ended by the One Big Beautiful Bill Act)"
+    policy_intensity: "Up to $7,500 per eligible vehicle (split into $3,750 assembly/components and $3,750 minerals parts from April 2023)."
+    eligibility: "Purchases of North American-assembled EVs meeting sourcing rules, by buyers under income thresholds, below MSRP caps."
+    conditionality: "Domestic or allied content thresholds rising over time; foreign entity of concern exclusions."
+    design_features: [domestic_content, trusted_partner_eligibility, eligibility, generosity]
+    complementary_policies: "45X manufacturing credits and 45W commercial credit (see pc2)."
+    institutional_arrangements: "Treasury/IRS eligibility lists; point-of-sale transfer from 2024."
+  - policy_case_id: allcott2024effects-pc2
+    program: "IRA Section 45W commercial clean vehicle credit used for leased EVs (the leasing loophole), without assembly, sourcing or income rules"
+    legislation: ["IRA 45W"]
+    instrument_ids: [consumer_subsidy]
+    objective: "Subsidise commercial clean vehicles; in practice used by lessors to pass credits to consumers."
+    rationales: [environmental_externalities]
+    rationale_evidence: "Assumed."
+    barriers: [demand_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [electric_vehicles]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "January 2023 - September 2025"
+    policy_intensity: "Up to $7,500 per leased vehicle."
+    eligibility: "Any qualifying EV leased, regardless of assembly location or lessee income."
+    conditionality: "None on content."
+    design_features: [eligibility, domestic_content]
+    complementary_policies: "Interacts with the 30D purchase credit's content rules."
+    institutional_arrangements: "Treasury guidance treating leases as commercial use."
+
+findings:
+  - finding_id: allcott2024effects-f1
+    policy_case_id: allcott2024effects-pc2
+    research_question: "Did the leasing route undercut the domestic-content rules on the purchase credit?"
+    pillar: tools
+    outcome_id: domestic_foreign_distribution
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "After January 2023, EVs that had lost purchase eligibility saw their lease share jump by roughly 40-45 percentage points relative to gasoline-car trends, and relative lease prices fell by $5,000 or more, so much of the subsidy kept flowing to foreign-assembled vehicles."
+    mechanism: "Lessors claim the unrestricted commercial credit and pass it through in lease prices."
+    conditions: "Applies while a parallel credit without content rules exists."
+    limitations: "Price event studies confounded by supply constraints; lease-share result stronger."
+    design_features_tested: [{feature: domestic_content, result: "Content rules on one channel were largely bypassed through an unrestricted parallel channel."}]
+    source_location: "Section 5.2, p. 18; Section 5.3 and Figure 5, pp. 18-19"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 5.2, p. 18 (relative lease prices fell by USD 5,000 or more; price event studies read cautiously because of supply constraints) and Section 5.3 with Figure 5, pp. 18-19 (40-45 percentage point lease-share rise for the Excluded August 2022 group vs the GV trend)"
+  - finding_id: allcott2024effects-f2
+    policy_case_id: allcott2024effects-pc1
+    research_question: "How additional were IRA EV credits?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "Roughly three-quarters or more of credit recipients would have bought an EV anyway, so taxpayers spent on the order of tens of thousands of dollars per additional EV."
+    mechanism: "Uniform credits paid to inframarginal buyers."
+    conditions: "Short- to medium-run equilibrium with fixed choice set."
+    limitations: "Depends on calibrated substitution patterns."
+    design_features_tested: [{feature: targeting_precision, result: "Uniform, broadly available credit paid mostly to buyers who would have chosen an EV regardless."}]
+    source_location: "Introduction p. 3; Section 7.1 and Table 7 row 10, p. 32"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: corrected source_location from 'Section 6.3' (which defines the welfare measures) to Section 7.1, p. 32, where the additionality (28 percent vs no credits, 16 percent vs pre-IRA) and the USD 26,500-36,500 per additional EV are reported; content confirmed at Introduction p. 3 (72-84 percent of recipients inframarginal)."
+  - finding_id: allcott2024effects-f3
+    policy_case_id: allcott2024effects-pc1
+    research_question: "How many US manufacturing jobs and how much domestic production did the domestic-content EV credits buy, and at what cost?"
+    pillar: tools
+    outcome_id: cost_per_job
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "Repealing the credits would cut US auto manufacturing employment by about 12,000-15,000 jobs out of roughly 850,000 and domestic EV battery assembly by about a quarter million a year; cost per job created is $169,000 or more, so the credits are not cost-effective as an employment policy."
+    mechanism: "Credits raise demand for US-assembled EVs, shifting some assembly and parts work to the US."
+    conditions: "Short-run, no new plants or entry modelled; the authors equate the output gain to about one or two large plants."
+    limitations: "Excludes long-run supply-chain relocation, learning and retaliation."
+    design_features_tested: [{feature: domestic_content, result: "Domestic-content rules bought modest US production and employment at high cost per job."}]
+    source_location: "Introduction p. 3; Table 7 Panel (b), rows 11-15, p. 49"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Introduction p. 3 and Table 7 Panel (b), p. 49 (row 11: -12.3k and -14.5k jobs; row 14: -258k and -289k batteries; row 15: USD 563k and 169k per job; baseline about 850,000) and text pp. 32-33 (one or possibly two large plants)"
+  - finding_id: allcott2024effects-f4
+    policy_case_id: allcott2024effects-pc1
+    research_question: "Do domestic-content EV credits deliver net domestic benefits per dollar?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "Relative to no credits the IRA credits return only slightly more than a dollar of US benefit per public dollar; relative to the pre-IRA credit the return is near two dollars, much of it from shifting producer surplus from foreign to US firms rather than from climate gains."
+    mechanism: "Profit shifting in a concentrated, traded market plus CO2 reductions."
+    conditions: "Domestic social cost of carbon; non-distortionary taxation assumed."
+    limitations: "Welfare numbers changed between paper versions; no retaliation."
+    design_features_tested: [{feature: domestic_content, result: "Raises domestic MVPF through profit shifting at the expense of foreign producers."}]
+    source_location: "Abstract; Introduction p. 3; Table 7 Panel (e), rows 31-33, p. 50"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Introduction p. 3 and Table 7 Panel (e), p. 50 (US MVPF 1.11-1.28 vs no credits, 1.96-2.22 vs pre-IRA; higher partly because pre-IRA credits mostly went to foreign vehicles; profit shifting). The MCPF 1.4 sensitivity reversal is recorded separately as f7."
+  - finding_id: allcott2024effects-f5
+    policy_case_id: allcott2024effects-pc2
+    research_question: "Was the leasing loophole a cost-effective way to relax trade restrictions?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "The leasing loophole returns well under a dollar of benefit per public dollar from both US and global perspectives, because many lessees of foreign EVs would otherwise have bought a domestic EV or an unsubsidised foreign one."
+    mechanism: "Transfers surplus to foreign firms while adding few EVs."
+    conditions: "Compared with applying the 30D trade rules to leases."
+    limitations: "Model-based."
+    design_features_tested: [{feature: eligibility, result: "An unconditioned parallel channel had low value per dollar."}]
+    source_location: "Introduction p. 3; Table 7 col. 4, rows 31-33, p. 50"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Introduction p. 3 (leasing loophole MVPF 0.45-0.68 from US or global perspective; lessees would otherwise have bought a domestic EV or an unsubsidised foreign EV) and Table 7 col. 4, rows 31-33, p. 50"
+  - finding_id: allcott2024effects-f6
+    policy_case_id: allcott2024effects-pc1
+    research_question: "Do Buy American conditions trade off against the climate objective?"
+    pillar: tools
+    outcome_id: emissions
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "Buy American provisions generally reduce the credits' environmental benefits; removing trade restrictions on purchases would raise EV sales and cut CO2, lowering US welfare under a domestic carbon value but raising it under the global value."
+    mechanism: "Trade restrictions shrink the subsidised EV set, so fewer gasoline cars are displaced."
+    conditions: "Ranking depends on whether a domestic or global social cost of carbon is used."
+    limitations: "Excludes long-run supply-chain gains the rules targeted."
+    design_features_tested: [{feature: domestic_content, result: "Content rules lowered emission reductions per dollar; trusted-partner sourcing does not offset this in the short run."}]
+    source_location: "Introduction pp. 3-4; Table 7 col. 5, p. 49-50"
+    strategic_choices: [partner, accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Introduction pp. 3-4 (removing purchase trade restrictions lowers US welfare under the domestic SCC, raises it under the global SCC; Buy American provisions generally decrease environmental benefits) and Section 7.1 text, p. 35 (rows 20 and 25)"
+  - finding_id: allcott2024effects-f7
+    policy_case_id: allcott2024effects-pc1
+    research_question: "Do domestic-content EV credits still raise welfare once the deadweight cost of raising public funds is counted?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "The modest positive return of the IRA credits relative to no credits does not survive a marginal cost of public funds of 1.4: on that benchmark the credits reduce both US and global welfare. In an extreme scenario that assumes away non-Tesla EV markups (limiting profit shifting), the US MVPF relative to no credits also falls below one."
+    mechanism: "The headline MVPF of about 1.1-1.3 is close to one, so counting the deadweight loss of taxation, or removing the profit-shifting gain, tips it below break-even."
+    conditions: "Comparison with eliminating all EV credits; sensitivity analyses in Appendix Tables A5 and A6."
+    limitations: "Sensitivity cases, not the authors' headline specification; magnitudes read from the text, not from the appendix tables."
+    design_features_tested: []
+    source_location: "Section 7.1 text, pp. 34-35 (Appendix Table A5 MCPF 1.4 result; Appendix Table A6 zero-markup scenario)"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "Added by AI second-pass check 2026-12-10: the mixed/positive MVPF headline in f4 hides the authors' own sensitivity result that with an MCPF of 1.4 the credits lower US and global welfare relative to no credits (p. 34)."
+
+effect_estimates:
+  - estimate_id: allcott2024effects-e1
+    finding_id: allcott2024effects-f4
+    outcome_measure: "US marginal value of public funds (domestic SCC) of IRA EV credits"
+    treatment_measure: "IRA credits versus eliminating all EV credits"
+    estimate: 1.11
+    unit: "dollars of US benefit per dollar of government spending (MVPF)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Nested-logit equilibrium model with Bertrand pricing"
+    specification: "Table 7 col. 2, row 33 (US MVPF, domestic SCC); 1.28 with global SCC"
+    time_horizon: "Annual flows, short to medium run"
+    baseline: "No EV credits"
+    geography: USA
+    technology: electric_vehicles
+    transferability: "US 2023 EV market."
+    source_location: "Table 7, Panel (e), row 33, col. 2, p. 50 (WP 350R, March 2026)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 7, Panel (e), row 33, col. 2, p. 50 (1.11; row 32 global SCC 1.28)"
+  - estimate_id: allcott2024effects-e2
+    finding_id: allcott2024effects-f4
+    outcome_measure: "US marginal value of public funds (domestic SCC) of IRA EV credits"
+    treatment_measure: "IRA credits versus returning to pre-IRA 30D with manufacturer phase-out"
+    estimate: 1.96
+    unit: "dollars of US benefit per dollar of government spending (MVPF)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Nested-logit equilibrium model with Bertrand pricing"
+    specification: "Table 7 col. 3, row 33; 2.22 with global SCC"
+    time_horizon: "Annual flows, short to medium run"
+    baseline: "Pre-IRA credit"
+    geography: USA
+    technology: electric_vehicles
+    transferability: "US 2023 EV market."
+    source_location: "Table 7, Panel (e), row 33, col. 3, p. 50 (WP 350R, March 2026)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 7, Panel (e), row 33, col. 3, p. 50 (1.96; row 32 global SCC 2.22)"
+  - estimate_id: allcott2024effects-e3
+    finding_id: allcott2024effects-f3
+    outcome_measure: "US auto manufacturing jobs"
+    treatment_measure: "Eliminating all EV credits relative to IRA baseline"
+    estimate: -12.3
+    unit: "thousand jobs per year"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: -12.9
+    ci_upper: -11.7
+    ci_level: 0.95
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Equilibrium model output mapped to employment"
+    specification: "Table 7 col. 2, row 11; -14.5 thousand for return to pre-IRA (col. 3); cost per job $563k (col. 2) and $169k (col. 3)"
+    time_horizon: "Annual, short to medium run"
+    baseline: "About 850,000 US auto assembly and parts workers"
+    geography: USA
+    technology: automotive
+    transferability: "Short-run, excludes new plant entry."
+    source_location: "Table 7, Panel (b), rows 11 and 15, cols. 2-3, p. 49 (WP 350R, March 2026)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 7, Panel (b), rows 11 and 15, cols. 2-3, p. 49 (-12.3 and -14.5 thousand jobs; USD 563k and 169k per job); bootstrap 95 percent CI for col. 2 is 11,700-12,900 jobs (p. 34, Appendix Table A4), now entered in ci_lower/ci_upper"
+  - estimate_id: allcott2024effects-e4
+    finding_id: allcott2024effects-f5
+    outcome_measure: "US marginal value of public funds (domestic SCC) of the leasing loophole"
+    treatment_measure: "IRA as enacted versus IRA with 30D trade restrictions applied to leases"
+    estimate: 0.45
+    unit: "dollars of US benefit per dollar of government spending (MVPF)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: ""
+    estimation_method: "Nested-logit equilibrium model with Bertrand pricing"
+    specification: "Table 7 col. 4, row 33; 0.52 (US, global SCC) and 0.68 (global MVPF)"
+    time_horizon: "Annual flows"
+    baseline: "Leases subject to the same trade restrictions as purchases"
+    geography: USA
+    technology: electric_vehicles
+    transferability: "US 2023 EV market."
+    source_location: "Table 7, Panel (e), rows 31-33, col. 4, p. 50 (WP 350R, March 2026)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 7, Panel (e), col. 4, p. 50 (row 33 0.45, row 32 0.52, row 31 0.68)"

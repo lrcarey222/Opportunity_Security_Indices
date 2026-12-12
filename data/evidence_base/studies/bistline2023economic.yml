@@ -1,0 +1,243 @@
+study:
+  study_id: bistline2023economic
+  title: "Economic Implications of the Climate Provisions of the Inflation Reduction Act"
+  authors: ["Bistline, John E. T.", "Mehrotra, Neil R.", "Wolfram, Catherine"]
+  year: 2023
+  journal_or_publisher: "Brookings Papers on Economic Activity 2023(1): 77-182"
+  doi: "10.1353/eca.2023.a919359"
+  working_paper_id: "NBER w31267"
+  url: "https://ceepr.mit.edu/wp-content/uploads/2023/08/MIT-CEEPR-WP-2023-14.pdf"
+  publication_status: journal_article
+  peer_review_status: editor_reviewed
+  related_versions:
+    - {label: "MIT CEEPR Working Paper 2023-14 (paper dated May 2023, posted August 2023), the version read", url: "https://ceepr.mit.edu/wp-content/uploads/2023/08/MIT-CEEPR-WP-2023-14.pdf", relation: earlier_working_paper}
+    - {label: "NBER Working Paper 31267 (May 2023)", url: "https://www.nber.org/papers/w31267", relation: earlier_working_paper}
+    - {label: "BPEA conference draft (March 2023), cover page consulted for conflict disclosure", url: "https://www.brookings.edu/wp-content/uploads/2023/03/BPEA_Spring2023_Bistline-et-al_unembargoedUpdated.pdf", relation: earlier_working_paper}
+    - {label: "SSRN 4454887", url: "https://doi.org/10.2139/ssrn.4454887", relation: earlier_working_paper}
+  summary: >-
+    An ex-ante assessment of the IRA's climate provisions combining an energy-system model (EPRI US-REGEN), a stylised
+    representative-agent macro model and the Federal Reserve's FRB/US. Because most credits are uncapped, the model
+    projects tax-credit spending well above the official CBO/JCT score in the central case, with a very wide range
+    that depends on interest rates and technology costs. Much modelled clean capacity would have been built without
+    the credits, so a large part of spending is an inframarginal transfer, yet average abatement costs stay below
+    social-cost-of-carbon estimates. In the macro model, subsidies are expansionary relative to a carbon tax, but the
+    welfare-optimal policy is a carbon tax with no clean-energy subsidy unless learning-by-doing externalities are
+    strong. Domestic-content and labour bonuses are discussed qualitatively: they help only if they change behaviour
+    and correct a real market failure, otherwise they raise costs. Aggregate macro effects are small.
+  research_designs: [engineering_economic_model, general_equilibrium_model, calibrated_model, theoretical, descriptive_statistics]
+  primary_design: engineering_economic_model
+  pillars: [tools]
+  themes: [additionality, political_economy]
+  countries: [USA]
+  technologies: [clean_energy_general, solar, wind, electric_vehicles]
+  study_period: "Projections 2023-2035 (budget window through 2031)"
+  funding_conflicts: "Authors state no financial support from interested parties. Wolfram and Mehrotra had served as Deputy Assistant Secretaries at the US Treasury (which implements the IRA credits); Wolfram sits on the board of Resources for the Future; Bistline is at EPRI, a utility-funded research institute."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://ceepr.mit.edu/wp-content/uploads/2023/08/MIT-CEEPR-WP-2023-14.pdf"
+    - "https://www.brookings.edu/wp-content/uploads/2023/03/BPEA_Spring2023_Bistline-et-al_unembargoedUpdated.pdf"
+    - "https://api.crossref.org/works?query.bibliographic=Economic+Implications+Climate+Provisions+Inflation+Reduction+Act+Bistline"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via web search; DOI and pages confirmed on Crossref (BPEA 2023(1) 77-182). nber.org was in an outage, so the CEEPR WP 2023-14 copy (May 2023 text) was read: abstract and introduction pp. 2-4, Sections 3.3 (pp. 18-19) and 3.5 Table 2 (p. 25), Section 5.1 welfare passage (p. 37), Section 6.7 (p. 51), conclusion p. 60. Table 2 columns were partly misaligned by pdftotext; only rows cross-checked against the surrounding text are used. The published BPEA version may differ."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Ex-ante modelling; no observed policy effect is estimated."}
+    identification_strategy: {rating: not_applicable, note: "Counterfactual is a model run without IRA, not an identified comparison."}
+    measurement_quality: {rating: moderate, note: "Credit values and eligibility are represented in detail, but bonus take-up and EV credit averages are assumptions."}
+    counterfactual_credibility: {rating: moderate, note: "No-IRA reference run is transparent but depends on cost, rate and policy assumptions; the authors show wide sensitivity ranges."}
+    sample_coverage: {rating: high, note: "Economy-wide coverage of the climate provisions."}
+    statistical_uncertainty: {rating: low, note: "Uncertainty shown through scenarios, not statistical intervals."}
+    robustness: {rating: moderate, note: "Lower, central and higher fiscal-cost sensitivities; results vary by a factor of four."}
+    external_validity: {rating: moderate, note: "US-specific; projections already overtaken by the 2025 OBBBA changes to the credits."}
+    transparency_reproducibility: {rating: moderate, note: "US-REGEN is documented but proprietary; macro model derivations given in the paper."}
+    conflicts_of_interest: {rating: moderate, note: "Two authors were Treasury officials during IRA implementation; disclosed. Findings include unfavourable points (fiscal overrun, inframarginality, carbon tax preferred)."}
+    neis_relevance: {rating: high, note: "Reference for IRA fiscal exposure from uncapped credits, inframarginal transfers and the learning-externality condition for subsidies."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No sample selection; modelling study."}
+    policy_endogeneity: {level: not_applicable, note: "Policy imposed in the model."}
+    reverse_causality: {level: not_applicable, note: "Modelling study."}
+    omitted_variables: {level: some_concerns, note: "Supply-chain bottlenecks, permitting and interconnection represented only partly."}
+    pre_trend_violation: {level: not_applicable, note: "No pre/post comparison."}
+    anticipation_effects: {level: not_applicable, note: "Modelling study."}
+    treatment_heterogeneity: {level: some_concerns, note: "National averages hide regional and technology differences in additionality."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "Modelling study."}
+    publication_bias: {level: unclear, note: "Not assessable for a single modelling exercise."}
+    model_dependence: {level: high, note: "Fiscal cost, additionality and welfare conclusions hinge on US-REGEN inputs and on the stylised macro model."}
+  us_applicability: {rating: high, note: "Directly about the US IRA credits; methodological credibility is limited by being ex-ante modelling."}
+
+policy_cases:
+  - policy_case_id: bistline2023economic-pc1
+    program: "Inflation Reduction Act climate tax credits: clean electricity production and investment credits, advanced manufacturing production credit, clean vehicle credits and related bonuses"
+    legislation: ["IRA 45", "IRA 48", "IRA 45Y", "IRA 48E", "IRA 45X", "IRA 30D"]
+    instrument_ids: [production_tax_credit, investment_tax_credit, consumer_subsidy, local_content_requirement]
+    objective: "Cut greenhouse gas emissions and build domestic clean energy supply chains."
+    rationales: [environmental_externalities, learning_externalities, supply_chain_resilience]
+    rationale_evidence: "Environmental externality assumed; the learning externality is shown to be the condition under which subsidies beat carbon pricing but is not estimated; supply-chain externalities are named as a possible justification for domestic-content bonuses without evidence."
+    barriers: [operating_cost_disadvantage, high_upfront_capital, high_cost_of_capital]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general, solar, wind, electric_vehicles]
+    supply_chain_nodes: [Components, Assembly, Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Solar, wind and batteries were commercially mature globally while US component manufacturing lagged."
+    implementation_period: "2023-2032 (power credits phase down only when power-sector emissions fall to 25% of 2022 levels)"
+    policy_intensity: "CBO/JCT score about $271bn of tax credits and $392bn total for the climate provisions; paper's central projection is far higher (see estimates)."
+    eligibility: "Uncapped: any qualifying project, producer or buyer."
+    conditionality: "Bonus credits for prevailing wages and apprenticeships, domestic content and energy communities; EV purchase credit tied to North American assembly and battery sourcing."
+    design_features: [generosity, duration, domestic_content, technology_neutrality, sunset_clause]
+    complementary_policies: "State renewable portfolio standards and other state policies in the reference case."
+    institutional_arrangements: "Delivered through the tax code (Treasury/IRS); no budget cap."
+
+findings:
+  - finding_id: bistline2023economic-f1
+    policy_case_id: bistline2023economic-pc1
+    research_question: "How large is the fiscal exposure of uncapped IRA credits relative to the official score?"
+    pillar: tools
+    outcome_id: tax_expenditure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "In the central case modelled tax-credit spending through 2031 is roughly three times the CBO/JCT score for comparable credits, and the range across sensitivities runs from about the official score to four times it."
+    mechanism: "Uncapped credits pay for all qualifying deployment, so higher take-up raises cost one for one."
+    conditions: "Spending is lower when interest rates and technology costs are high, but then emissions fall less."
+    limitations: "Ex-ante projection; post-2025 legislative changes not covered."
+    design_features_tested: [{feature: generosity, result: "Uncapped, entitlement-style credits make fiscal cost a function of take-up and highly uncertain."}]
+    source_location: "Introduction pp. 2-3; Section 3.5, Table 2, p. 25"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, p. 25 (tax credits to 2031: 244 / 781 / 1,070 USD bn = 0.9 / 2.9 / 4.0 times CBO/JCT) and text pp. 2 and 25 (similar to CBO/JCT at the low end, four times at the high end; lower-cost case has smaller emission cuts)"
+  - finding_id: bistline2023economic-f2
+    policy_case_id: bistline2023economic-pc1
+    research_question: "How much IRA-supported clean investment would have happened anyway?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Modelled low-emitting capacity additions roughly double with the IRA, but more than half of the with-IRA additions also occur in the no-IRA reference, so a large share of power credits are inframarginal transfers; a cited study puts 40-57% of EV credit spending as inframarginal."
+    mechanism: "Falling solar, wind and storage costs drive deployment regardless of credits."
+    conditions: "US-REGEN reference assumptions on costs and state policies."
+    limitations: "Model counterfactual only; the EV share is relayed from Cole et al., not estimated here."
+    design_features_tested: [{feature: targeting_precision, result: "Uniform credits cannot exclude projects that would proceed without support."}]
+    source_location: "Section 3.3, pp. 18-19"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.3, p. 19 (51 GW/yr with IRA vs 27 GW/yr reference, 'over half of these additions would have occurred without IRA tax credits'; Cole et al. 40-57 percent of EV credit spending inframarginal, relayed not estimated)"
+  - finding_id: bistline2023economic-f3
+    policy_case_id: bistline2023economic-pc1
+    research_question: "Are IRA credits cost-effective per tonne despite higher fiscal costs?"
+    pillar: tools
+    outcome_id: cost_per_emissions
+    effect_sign: not_applicable
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "Even at the high end of fiscal cost, power-sector credits abate CO2 at an average cost the authors put well below central social-cost-of-carbon estimates."
+    mechanism: "Low resource cost of displacing fossil generation with subsidised renewables."
+    conditions: "Abatement cost measured as resource cost per tonne, not fiscal cost per tonne."
+    limitations: "Excludes some co-benefits and dynamic effects; inframarginal transfers raise fiscal but not resource cost."
+    design_features_tested: []
+    source_location: "Introduction p. 3; Section 3.5 and Table 2, p. 25"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: bistline2023economic-f4
+    policy_case_id: bistline2023economic-pc1
+    research_question: "When are clean-energy subsidies preferable to carbon pricing?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "Subsidies raise output, investment and wages relative to a carbon tax, yet without a learning-by-doing externality the welfare-optimal policy sets clean-energy subsidies to zero and uses a carbon tax; the subsidy-led approach is justified only if learning externalities are strong."
+    mechanism: "Subsidies distort the capital allocation that a planner would choose; learning spillovers restore a case for an investment credit."
+    conditions: "Representative-agent dynamic model."
+    limitations: "Stylised model; learning externality not quantified empirically."
+    design_features_tested: []
+    source_location: "Section 5.1, p. 37; Introduction p. 4; Section 6"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 5.1, p. 37 (positive subsidy not welfare-improving; optimum sets ITC and PTC to zero), Introduction p. 4 (optimal policy is a carbon tax and zero clean-energy subsidy; subsidy case relies on strong learning-by-doing) and Section 6, pp. 44-45"
+  - finding_id: bistline2023economic-f5
+    policy_case_id: bistline2023economic-pc1
+    research_question: "Do IRA domestic-content and labour bonuses address a market failure or only raise costs?"
+    pillar: tools
+    outcome_id: system_costs
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "The bonuses matter only if they change behaviour; if they do and supply-chain or scale externalities exist they may correct a failure, otherwise they raise costs and erode the climate benefit, and they may push trade partners with carbon prices to retreat."
+    mechanism: "Bonuses either reward existing practice (pure transfer) or induce costlier sourcing."
+    conditions: "Depends on unquantified supply-chain externalities."
+    limitations: "Qualitative discussion with no estimate."
+    design_features_tested: [{feature: domestic_content, result: "No quantitative test; benefit conditional on behavioural response and on a real externality."}]
+    source_location: "Section 6.7, p. 51"
+    strategic_choices: [catch_up, partner]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: bistline2023economic-e1
+    finding_id: bistline2023economic-f1
+    outcome_measure: "Cumulative IRA climate tax-credit expenditures through 2031"
+    treatment_measure: "IRA credits, central US-REGEN scenario"
+    estimate: 781
+    unit: "billion US dollars, cumulative through 2031 (lower 244, higher 1,070)"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "US-REGEN energy-system model"
+    specification: "Central fiscal cost sensitivity; 2.9 times CBO/JCT for comparable credits"
+    time_horizon: "Cumulative through 2031 (10-year budget window)"
+    baseline: "CBO/JCT score of comparable credits"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Pre-2025 credit design."
+    source_location: "Table 2, row 'Total Tax Credit Expenditures to 2031', p. 25; text p. 25"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, p. 25 (total tax credit expenditures to 2031: 244 lower, 781 central, 1,070 higher, USD bn) and text p. 25"
+  - estimate_id: bistline2023economic-e2
+    finding_id: bistline2023economic-f2
+    outcome_measure: "Average annual low-emitting capacity additions"
+    treatment_measure: "IRA versus no-IRA reference"
+    estimate: 51
+    unit: "GW per year with IRA (27 GW per year in the reference)"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "US-REGEN energy-system model"
+    specification: "Central IRA scenario versus reference"
+    time_horizon: "Through 2035"
+    baseline: "27 GW per year without IRA"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Depends on cost and policy assumptions."
+    source_location: "Section 3.3 text, p. 19"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.3, p. 19 (51 GW/yr with IRA, 27 GW/yr reference) and Table 2, p. 25 (central clean capacity additions to 2035, 51.3 GW/yr)"

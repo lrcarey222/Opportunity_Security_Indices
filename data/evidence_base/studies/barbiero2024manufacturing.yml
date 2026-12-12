@@ -1,0 +1,195 @@
+study:
+  study_id: barbiero2024manufacturing
+  title: "Manufacturing Gains from Green Energy and Semiconductor Spending since the CHIPS and Inflation Reduction Acts"
+  authors: ["Barbiero, Omar"]
+  year: 2024
+  journal_or_publisher: "Federal Reserve Bank of Boston, Current Policy Perspectives 24-7"
+  doi: "10.2139/ssrn.5050512"
+  working_paper_id: "Boston Fed Current Policy Perspectives 24-7"
+  url: "https://www.bostonfed.org/-/media/Documents/Workingpapers/PDF/2024/cpp20241119.pdf"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A Boston Fed policy note (19 November 2024) that tracks semiconductor fab announcements (jackconness.com, checked by
+    the author) and green-energy manufacturing announcements (Big Green Machine database) made between August 2022 and
+    July 2024, imputes their spending over time into structures and equipment, and computes their contribution to US
+    real investment, employment and GDP growth. Announced projects account for about a third of 2023 nonresidential
+    structures growth but only a tenth of aggregate real investment growth and about 0.1 point of GDP growth. Green
+    projects are far more job-intensive per dollar than fabs. The author states plainly that the exercise does not
+    identify causal effects of the laws, that investment was already growing before 2022, and that announcements may not
+    be built; the numbers are an accounting allocation of announced plans, with projections for 2024-25.
+  research_designs: [descriptive_statistics, calibrated_model]
+  primary_design: descriptive_statistics
+  pillars: [tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [semiconductors, batteries, electric_vehicles, solar, clean_energy_general]
+  study_period: "2022-2028 (announcements Aug 2022-Jul 2024; projections to 2028)"
+  funding_conflicts: "Federal Reserve Bank of Boston staff; no external funding or conflicts stated."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.bostonfed.org/-/media/Documents/Workingpapers/PDF/2024/cpp20241119.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Batch B7 (wave 3b). DOI (SSRN) from the batch list; read the full 7-page open PDF from bostonfed.org via pdftotext, including endnotes. Chart values are images; only numbers stated in the text are recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Accounting allocation of announced spending; explicitly not causal."}
+    identification_strategy: {rating: not_applicable, note: "No identification strategy."}
+    measurement_quality: {rating: low, note: "Announcements, not realised spending; completion dates imputed; spending phased with assumed distributions and a 4:1 structures-to-equipment ratio."}
+    counterfactual_credibility: {rating: very_low, note: "All post-enactment announcements attributed to the sectors with no baseline of what would have happened anyway."}
+    sample_coverage: {rating: moderate, note: "Major projects only; smaller and defence projects omitted (author says this understates)."}
+    statistical_uncertainty: {rating: not_applicable, note: "No uncertainty reported."}
+    robustness: {rating: low, note: "No sensitivity analysis on imputation assumptions."}
+    external_validity: {rating: moderate, note: "US 2023-24 only."}
+    transparency_reproducibility: {rating: moderate, note: "Public data sources and method described in endnotes."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: moderate, note: "Sizes the activity footprint of the boom and the investment-per-job contrast; does not evaluate policy."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Announcement databases capture large, publicised projects."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimated."}
+    reverse_causality: {level: not_applicable, note: "No effect estimated."}
+    omitted_variables: {level: high, note: "AI and other demand drivers coincide; the author notes residual electronics investment kept rising."}
+    pre_trend_violation: {level: high, note: "Author notes investment in these sectors was already growing before 2022."}
+    anticipation_effects: {level: some_concerns, note: "Not addressed."}
+    treatment_heterogeneity: {level: some_concerns, note: "Semiconductors and green energy differ sharply in timing and job intensity."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: high, note: "Cancelled or delayed announcements may still be counted; the note cites reports that 40 percent of major IRA projects were delayed."}
+    publication_bias: {level: low, note: "Staff policy note."}
+    model_dependence: {level: high, note: "Phasing, completion-date imputation and import-share assumptions drive the projected contributions."}
+  us_applicability: {rating: high, note: "US CHIPS/IRA period."}
+
+policy_cases:
+  - policy_case_id: barbiero2024manufacturing-pc1
+    program: "CHIPS and Science Act and Inflation Reduction Act manufacturing incentives (semiconductor and green-energy manufacturing announcements after August 2022)"
+    legislation: ["CHIPS Act", "IRA 45X", "IRA 48C"]
+    instrument_ids: [sectoral_policy_package, investment_tax_credit, capital_grant, production_tax_credit]
+    objective: "Expand domestic semiconductor and green-energy manufacturing investment and employment"
+    rationales: [supply_chain_resilience, environmental_externalities]
+    rationale_evidence: "Not examined."
+    barriers: [high_upfront_capital, operating_cost_disadvantage]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors, batteries, electric_vehicles, solar]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US manufacturing scale in these sectors lagged Asia."
+    implementation_period: "August 2022 onward"
+    policy_intensity: "CHIPS $52.7 billion incl. 25 percent investment tax credit; IRA $369 billion over a decade (as cited, p. 3)"
+    eligibility: ""
+    conditionality: ""
+    design_features: [generosity]
+    complementary_policies: "Tariffs, export controls and loans mentioned as concurrent measures"
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: barbiero2024manufacturing-f1
+    policy_case_id: barbiero2024manufacturing-pc1
+    research_question: "How large a share of the post-2022 investment surge do announced semiconductor and green manufacturing projects represent?"
+    pillar: tools
+    outcome_id: capital_expenditure
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Imputed spending on announced semiconductor and green-energy plants made up about one third (3.3 of 10 percentage points) of 2023 nonresidential structures growth, but only about a tenth (0.6 of 6 points) of aggregate real investment growth and about 0.1 point of GDP growth in 2023 and 2024."
+    mechanism: "Large, lumpy structures spending in small sectors; much equipment is imported, so domestic GDP effects are muted."
+    conditions: "Announcements Aug 2022-Jul 2024; spending phased by imputation."
+    limitations: "Activity allocation, not a policy effect; the author states it does not show projects would not have happened without support."
+    design_features_tested: []
+    source_location: "Pages 3 and 5-6, text on Figures 2-3"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: barbiero2024manufacturing-f2
+    policy_case_id: barbiero2024manufacturing-pc1
+    research_question: "How job-intensive is incentivised semiconductor versus green manufacturing investment?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Announced plans imply about 6,000 additional jobs a month in 2024 and 4,000 in 2025; green-energy plants need about $1 million of investment per employee against about $3 million for semiconductor fabs, and come online sooner."
+    mechanism: "Fabs are far more capital-intensive per worker."
+    conditions: "Based on announced employment and investment figures."
+    limitations: "Investment per job is private capital per announced job, not fiscal cost per job; announced jobs often slip or fail to materialise."
+    design_features_tested: []
+    source_location: "Pages 4-5, text on Figure 4"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: barbiero2024manufacturing-f3
+    policy_case_id: barbiero2024manufacturing-pc1
+    research_question: "Can the investment surge be attributed to CHIPS and the IRA?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "The author cautions that the analysis does not identify causal effects of the laws and that investment in computer manufacturing facilities and green energy was already growing before 2022, while arguing that the speed of expansion likely reflects targeted policy."
+    mechanism: ""
+    conditions: ""
+    limitations: "The attribution claim is the author's judgement, not tested."
+    design_features_tested: []
+    source_location: "Page 6, final paragraph of main text"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: barbiero2024manufacturing-e1
+    finding_id: barbiero2024manufacturing-f1
+    outcome_measure: "Contribution of announced semiconductor and green-energy plant construction to 2023 growth in real nonresidential structures investment"
+    treatment_measure: "Not applicable (accounting contribution)"
+    estimate: 3.3
+    unit: "percentage points of 10 percent annual growth"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Fab announcements (jackconness.com) and green manufacturing announcements (Big Green Machine), Aug 2022-Jul 2024"
+    estimation_method: "Imputed phasing of announced spending into quarterly structures and equipment investment"
+    specification: ""
+    time_horizon: "2023"
+    baseline: ""
+    geography: USA
+    technology: semiconductors
+    transferability: ""
+    source_location: "Page 3, paragraph on Figure 2"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at page 3, paragraph on Figure 2 (structures grew 10 percent in 2023; semiconductor and green energy contributed 3.3 percentage points)"
+  - estimate_id: barbiero2024manufacturing-e2
+    finding_id: barbiero2024manufacturing-f2
+    outcome_measure: "Announced investment per announced employee, semiconductor plants"
+    treatment_measure: "Not applicable"
+    estimate: 3
+    unit: "million US dollars per employee (about; green energy about 1 million)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Announced projects Aug 2022-Jul 2024"
+    estimation_method: "Ratio of announced investment to announced employment"
+    specification: ""
+    time_horizon: ""
+    baseline: "Green energy manufacturing, about $1 million per employee"
+    geography: USA
+    technology: semiconductors
+    transferability: "Private capital per job, not public cost per job"
+    source_location: "Pages 4-5, paragraph after Figure 4"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at pages 4-5, paragraph after the Figure 4 paragraph (about $1 million vs about $3 million per employee)"

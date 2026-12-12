@@ -1,0 +1,267 @@
+study:
+  study_id: wang2013economic
+  title: "The economic impact of Special Economic Zones: Evidence from Chinese municipalities"
+  authors: ["Wang, Jin"]
+  year: 2013
+  journal_or_publisher: "Journal of Development Economics 101: 133-147"
+  doi: "10.1016/j.jdeveco.2012.10.009"
+  working_paper_id: ""
+  url: "https://researchonline.lse.ac.uk/id/eprint/133779/"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Chapter 1 of Wang, J. (2010) Essays on incentives and Chinese economic reform, PhD thesis, LSE", url: "https://researchonline.lse.ac.uk/id/eprint/133779/1/U615745.pdf", relation: earlier_working_paper}
+  summary: "Uses a constructed panel of 326 Chinese municipalities (1978-2007) and the staggered roll-out of Special Economic Zones to compare municipalities that created zones earlier with those that did so later, with municipality trends, a matched sample and a post-1990 subsample to address non-random timing. The earlier thesis version (read in full) finds zones raised per-capita FDI, exports and foreign-enterprise output, did not reduce domestic capital, and raised municipal TFP growth. The published abstract adds that wages rose more than local living costs, that multiple zones had larger effects, and that later-wave zones delivered smaller benefits with larger distortions in firm location. The published article itself was not accessible; numbers here come from the thesis chapter and may differ from the journal version. TFP is measured via growth accounting with provincial capital shares, so productivity effects are weaker evidence than investment effects."
+  research_designs: [difference_in_differences, event_study]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [place_based, sequencing]
+  countries: [CHN]
+  technologies: [manufacturing_general, economy_wide]
+  study_period: "1978-2007"
+  funding_conflicts: "Not reported in the sections read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://researchonline.lse.ac.uk/id/eprint/133779/1/U615745.pdf", "https://econpapers.repec.org/RePEc:eee:deveco:v:101:y:2013:i:c:p:133-147", "https://api.crossref.org/works?query.bibliographic=economic+impact+of+Special+Economic+Zones+Chinese+municipalities"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and web search. JDE article is paywalled and not read; read Chapter 1 of the author's 2010 LSE PhD thesis (open, earlier version) and the published abstract on EconPapers. Thesis numbers may differ from the published version; abstract-only findings marked abstract_reviewed."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Staggered adoption DiD with municipality trends and placebo leads; zone timing chosen by the state on observable criteria."}
+    identification_strategy: {rating: moderate, note: "Timing variation plus matching on the criteria used to grant zones."}
+    measurement_quality: {rating: low, note: "Municipal statistics compiled retrospectively; TFP from growth accounting with provincial capital shares."}
+    counterfactual_credibility: {rating: moderate, note: "Later adopters as controls; nearly all municipalities eventually treated."}
+    sample_coverage: {rating: high, note: "326 of 333 municipalities."}
+    statistical_uncertainty: {rating: unclear, note: "Tables not fully read; text reports significance only qualitatively."}
+    robustness: {rating: moderate, note: "Matched and post-1990 subsamples give smaller but similar FDI effects."}
+    external_validity: {rating: low, note: "China's reform-era zones combined property-rights protection unavailable elsewhere in the economy."}
+    transparency_reproducibility: {rating: moderate, note: "Built from public Chinese statistics; data appendix in thesis."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Largest SEZ programme; evidence on zone-based industrial development and its diminishing returns."}
+  bias_risks:
+    selection_bias: {level: high, note: "Early zones placed in coastal, better-endowed cities."}
+    policy_endogeneity: {level: some_concerns, note: "Zone timing may follow expected growth."}
+    reverse_causality: {level: some_concerns, note: "FDI-attractive cities may have lobbied for zones."}
+    omitted_variables: {level: some_concerns, note: "Concurrent reforms; addressed with year FE and trends."}
+    pre_trend_violation: {level: low, note: "Placebo leads insignificant in thesis version."}
+    anticipation_effects: {level: low, note: "Thesis reports no pre-zone dip or hike in FDI."}
+    treatment_heterogeneity: {level: high, note: "Later zones show smaller benefits (published abstract)."}
+    spillovers_to_controls: {level: some_concerns, note: "Partial diversion of FDI from other municipalities."}
+    survivorship_bias: {level: not_applicable, note: "Municipality panel."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: some_concerns, note: "TFP depends on assumed capital shares."}
+  us_applicability: {rating: low, note: "Zones substituted for missing economy-wide property rights and openness; US gains from zones would be far smaller."}
+
+policy_cases:
+  - policy_case_id: wang2013economic-pc1
+    program: "China's Special Economic Zone programme (SEZs, ETDZs and related zones), 1979-2007"
+    instrument_ids: [industrial_park_sez, place_based_incentive]
+    objective: "Attract FDI, expand exports and bring in technology."
+    rationales: [knowledge_spillovers, coordination_failure]
+    rationale_evidence: "Assumes FDI brings technology; finds TFP growth effects consistent with this, using a coarse TFP measure."
+    barriers: [regulatory_uncertainty, infrastructure_constraint, limited_access_to_finance]
+    country: CHN
+    geographic_scale: local
+    technologies: [manufacturing_general, economy_wide]
+    supply_chain_nodes: [Assembly, cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "China far from the global technology frontier at the time."
+    implementation_period: "1979-2007 in four waves"
+    policy_intensity: "Package of property-rights protection, tax breaks and preferential long-term land-use fees."
+    eligibility: "Designated municipalities; zone-located (largely foreign) firms."
+    conditionality: "Export orientation encouraged."
+    design_features: [geographic_restriction, foreign_investment_treatment, duration]
+    complementary_policies: "Concurrent national reforms and opening."
+    institutional_arrangements: "State Council grants zone status; local governments administer."
+
+findings:
+  - finding_id: wang2013economic-f1
+    policy_case_id: wang2013economic-pc1
+    research_question: "Do special economic zones attract new foreign investment rather than relocating it?"
+    pillar: tools
+    outcome_id: investment_creation
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Zone status raised per-capita FDI substantially, also in matched and post-1990 subsamples, alongside higher exports and foreign-enterprise output; robustness checks indicate creation effects with only partial diversion."
+    mechanism: "Bundle of property-rights protection, tax breaks and cheap long-term land."
+    conditions: "China's reform era; zones offered rights unavailable elsewhere."
+    limitations: "Thesis version; magnitudes may differ in the published article."
+    design_features_tested: []
+    source_location: "Thesis ch. 1, Table 1.4 discussion, p. 27; published abstract"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at thesis ch. 1, text p. 27 and Table 1.4 panel A, p. 40 (FDI per capita up 58/54/43 percent in full, matched and post-1990 samples; exports and foreign-enterprise output also up); creation larger than diversion, Table 1.6, p. 42 and text p. 29; published abstract (EconPapers) says FDI rose 'not merely through firm relocation'"
+  - finding_id: wang2013economic-f2
+    policy_case_id: wang2013economic-pc1
+    research_question: "Did zone-induced FDI crowd out domestic investment?"
+    pillar: tools
+    outcome_id: investment_displacement
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "No reduction in domestically owned capital or investment was detected, so foreign capital added to rather than replaced domestic capital formation."
+    mechanism: "Crowding-in and crowding-out roughly offset."
+    conditions: "Municipal aggregates."
+    limitations: "Null on a noisy aggregate measure; absence of evidence of crowding out."
+    design_features_tested: []
+    source_location: "Thesis ch. 1, Table 1.7 discussion, p. 29; published abstract"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: location corrected (the domestic-investment null is discussed with Table 1.7 on thesis p. 29; the author notes crowding-out or crowding-in cannot be ruled out). Matches the published abstract."
+  - finding_id: wang2013economic-f3
+    policy_case_id: wang2013economic-pc1
+    research_question: "Did zones raise local productivity growth?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "In the thesis version, zone status raised municipal TFP growth by about 0.6 percentage points against average growth of 2.6 percent."
+    mechanism: "More advanced technology embodied in FDI."
+    conditions: "Growth-accounting TFP with provincial capital shares; similar with national and international shares."
+    limitations: "Coarse TFP measure; inputs endogenous (author's caveat); thesis version."
+    design_features_tested: []
+    source_location: "Thesis ch. 1, Table 1.8 col. 2 discussion, p. 31"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: wang2013economic-f4
+    policy_case_id: wang2013economic-pc1
+    research_question: "Do returns to zone designation diminish as programmes expand?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Per the published abstract, zones created in later waves produced smaller benefits and larger distortions in firm location than early zones; municipalities with several zones saw larger effects."
+    mechanism: "Early zones captured scarce advantages; later zones partly relocated activity."
+    conditions: "Later waves after the initial coastal zones."
+    limitations: "Abstract only; magnitudes and tests not read."
+    design_features_tested: [{feature: geographic_restriction, result: "Diminishing returns as zones proliferate."}]
+    source_location: "Abstract (published JDE version), p. 133"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: wording matches the published abstract (EconPapers); the JDE full text is paywalled, so magnitudes could not be checked. Status left at abstract_reviewed."
+  - finding_id: wang2013economic-f5
+    policy_case_id: wang2013economic-pc1
+    research_question: "Did zone benefits reach workers net of local living costs?"
+    pillar: tools
+    outcome_id: earnings
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Per the published abstract, wages in zone municipalities rose by more than local living costs, which the author attributes to agglomeration from dense investment."
+    mechanism: "Agglomeration economies from concentrated investment."
+    conditions: "Published version only; not in the thesis chapter read."
+    limitations: "Abstract only."
+    design_features_tested: []
+    source_location: "Abstract (published JDE version), p. 133"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: abstract_reviewed
+    check_note: "AI second-pass check 2026-12-09: wording matches the published abstract (EconPapers); full text not accessible. Status left at abstract_reviewed."
+  - finding_id: wang2013economic-f6
+    policy_case_id: wang2013economic-pc1
+    research_question: "Do new zones divert foreign investment from nearby places?"
+    pillar: tools
+    outcome_id: investment_displacement
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Municipalities with another zone in the same or a nearby province received significantly less FDI per capita, which the author reads as a sizable diversion effect from nearby zones, smaller than the own-zone creation effect."
+    mechanism: "Zones compete for a partly fixed pool of foreign investment."
+    conditions: "Thesis version; nearby zone defined as any other SEZ in the same or neighbouring provinces."
+    limitations: "Thesis version, magnitudes may differ in the published article; coarse proximity measure."
+    design_features_tested: []
+    source_location: "Thesis ch. 1, Table 1.6, p. 42; text p. 29"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+    check_note: "Added by AI second-pass check 2026-12-09: the significant diversion result was reduced to 'only partial diversion' inside f1."
+
+effect_estimates:
+  - estimate_id: wang2013economic-e1
+    finding_id: wang2013economic-f1
+    outcome_measure: "Per-capita foreign direct investment"
+    treatment_measure: "Municipality has SEZ status"
+    estimate: 0.46
+    unit: "log points (coefficient on SEZ dummy; the author reports it as a 58 percent increase)"
+    estimate_type: observed_causal
+    normalized_estimate: 58
+    normalized_unit: "percent increase (author's conversion of the log coefficient)"
+    standard_error: 0.053
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: "p_lt_0.01"
+    sample_size: "9,772 municipality-years (326 municipalities)"
+    estimation_method: "Panel DiD with municipality and year FE and municipality trends"
+    specification: "Thesis Table 1.4 panel A col. 3 (municipality and year FE, municipality trends); matched sample 0.434 (54 percent), post-1990 adopters 0.355 (43 percent)"
+    time_horizon: "1978-2007"
+    baseline: "Municipalities without zone status yet"
+    geography: CHN
+    technology: economy_wide
+    transferability: "From the 2010 thesis version, not the published article; may differ."
+    source_location: "Thesis ch. 1, Table 1.4 panel A col. 3, p. 40; text p. 27"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: corrected. Table 1.4 (p. 40) reports the log coefficient 0.460 (SE 0.053, ***), which the text converts to 58 percent; recorded the coefficient, SE and significance (previously 58 with significance not_reported) and the table location."
+  - estimate_id: wang2013economic-e2
+    finding_id: wang2013economic-f3
+    outcome_measure: "Municipal TFP growth rate"
+    treatment_measure: "Municipality has SEZ status"
+    estimate: 0.6
+    unit: "percentage points of annual TFP growth"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.3
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: "p_lt_0.05"
+    sample_size: "9,440 municipality-years (326 municipalities)"
+    estimation_method: "TFP growth regression with municipality and year FE"
+    specification: "Thesis Table 1.8 col. 2, provincial capital share"
+    time_horizon: "1978-2007"
+    baseline: "Average municipal TFP growth 2.6 percent"
+    geography: CHN
+    technology: economy_wide
+    transferability: "From the 2010 thesis version, not the published article; may differ."
+    source_location: "Thesis ch. 1, Table 1.8 col. 2, p. 44; text p. 31"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: corrected. Table 1.8 col. 2 (p. 44) reports 0.006** (SE 0.003) on TFP growth, i.e. 0.6 pp (SE 0.3 pp); significance was recorded as not_reported."
+  - estimate_id: wang2013economic-e3
+    finding_id: wang2013economic-f6
+    outcome_measure: "Log FDI per capita"
+    treatment_measure: "Another SEZ in the same or a nearby province (OtherSEZ dummy)"
+    estimate: -0.271
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.043
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "9,772 municipality-years"
+    estimation_method: "Panel regression with municipality and year FE and municipality trends"
+    specification: "Thesis Table 1.6 panel A, full sample (own SEZ dummy 0.452); matched sample -0.319, later-SEZ sample -0.141"
+    time_horizon: "1978-2007"
+    baseline: "Municipalities with no other SEZ nearby"
+    geography: CHN
+    technology: economy_wide
+    transferability: ""
+    source_location: "Thesis ch. 1, Table 1.6 panel A col. 1, p. 42"
+    verification_status: draft_extraction
+    check_note: "Added by AI second-pass check 2026-12-09 from the thesis table."

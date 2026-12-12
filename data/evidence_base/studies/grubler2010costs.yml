@@ -1,0 +1,209 @@
+study:
+  study_id: grubler2010costs
+  title: "The costs of the French nuclear scale-up: A case of negative learning by doing"
+  authors: ["Grubler, Arnulf"]
+  year: 2010
+  journal_or_publisher: "Energy Policy"
+  doi: "10.1016/j.enpol.2010.05.003"
+  working_paper_id: "IIASA Interim Report IR-09-036"
+  url: "https://pure.iiasa.ac.at/9116"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "IIASA Interim Report IR-09-036 (2009), An Assessment of the Costs of the French Nuclear PWR Program 1970-2000", url: "https://pure.iiasa.ac.at/9116", relation: earlier_working_paper}
+  summary: "Reconstructs total and specific construction costs of France's pressurised water reactor programme (1970-2000) from aggregate public expenditure records, since reactor-level costs were not disclosed, by spreading annual spending over reactors under construction across 24 scenarios. France scaled up nuclear power faster and more completely than any other industrialised country, which the author credits to centralised decisions, standardised designs under a Westinghouse licence, regulatory stability and an integrated state utility. Yet real construction cost per kW rose by a factor of about 3.5 from the first to the last reactor series, while operating costs stayed flat. The author attributes much of the escalation to design changes driven by institutional interests (bigger units, more French content, a fully national N4 design) and documents official cost projections that later concealed overruns. It is a key case against assuming learning-by-doing in large, complex technologies."
+  research_designs: [historical_comparative, descriptive_statistics, institutional_case_study]
+  primary_design: historical_comparative
+  pillars: [institutions, sectors]
+  themes: [political_economy, sequencing]
+  countries: [FRA]
+  technologies: [nuclear]
+  study_period: "1970-2000"
+  funding_conflicts: "Not reported in the version read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://api.crossref.org/works?query.bibliographic=costs+of+the+French+nuclear+scale-up+negative+learning+by+doing", "https://api.openalex.org/works/doi:10.1016/j.enpol.2010.05.003", "https://pure.iiasa.ac.at/9116", "https://pure.iiasa.ac.at/id/file/200084"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref/OpenAlex (published version closed access) and web search. Read the open IIASA Interim Report IR-09-036 (Oct 2009), the precursor to the Energy Policy article: abstract, Section 4.3.2, Section 5 and Section 6. Page numbers are printed pages of the interim report; figures and pages may differ in the journal version."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Cost reconstruction is careful but inferred from aggregate spending, not reactor-level accounts; the causal account of escalation is interpretive."}
+    identification_strategy: {rating: not_applicable, note: "Descriptive history; no causal identification."}
+    measurement_quality: {rating: moderate, note: "Specific costs are model-allocated from programme totals under 24 scenarios; the choice of cost metric (overnight vs including interest) was later contested in an exchange with Lovering et al."}
+    counterfactual_credibility: {rating: low, note: "No counterfactual for what costs would have been with a frozen design or slower build-out."}
+    sample_coverage: {rating: high, note: "Entire French PWR programme 1970-2000."}
+    statistical_uncertainty: {rating: moderate, note: "Scenario ranges reported (escalation factor 3 to 4.2), no sampling uncertainty."}
+    robustness: {rating: moderate, note: "Escalation holds across all 24 allocation scenarios; magnitude disputed by later reactor-level data (Lovering et al. 2016)."}
+    external_validity: {rating: moderate, note: "One country and one reactor type; relevant to any large, complex, lumpy technology scale-up."}
+    transparency_reproducibility: {rating: moderate, note: "Data sources and method documented; public records cited."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Directly tests whether state-led deployment scale-up yields cost learning in a strategic technology."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Whole programme covered."}
+    policy_endogeneity: {level: not_applicable, note: "No treatment effect estimated."}
+    reverse_causality: {level: not_applicable, note: "No treatment effect estimated."}
+    omitted_variables: {level: some_concerns, note: "Safety regulation, labour costs and deliberate schedule stretching could explain part of escalation; author discusses but cannot separate them."}
+    pre_trend_violation: {level: not_applicable, note: "Not a panel design."}
+    anticipation_effects: {level: not_applicable, note: "Not applicable."}
+    treatment_heterogeneity: {level: some_concerns, note: "Programme averages by period hide reactor-level variation that was not observable."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "All built reactors included."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: some_concerns, note: "Specific costs depend on the assumed expenditure profiles and construction-time definitions."}
+  us_applicability: {rating: moderate, note: "US nuclear revival plans assume fleet learning; this case warns learning can be negative even under far more centralised institutions than the US has."}
+
+policy_cases:
+  - policy_case_id: grubler2010costs-pc1
+    program: "French PWR nuclear programme (Messmer plan and successors), CP0/CP1/CP2, P4/P'4 and N4 reactor series"
+    instrument_ids: [sectoral_policy_package, public_equity, technology_transfer]
+    objective: "Rapid build-out of nuclear power for energy security after the oil shocks, with a domestic reactor and fuel-cycle industry and export potential."
+    rationales: [supply_chain_resilience, learning_externalities]
+    rationale_evidence: "Energy-security and learning rationales are assumed by the programme; the study tests the learning premise and finds it reversed."
+    barriers: [high_upfront_capital, construction_risk, coordination_failure]
+    country: FRA
+    geographic_scale: national
+    technologies: [nuclear]
+    supply_chain_nodes: [Deployment, Components]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "France started from a licensed US (Westinghouse) design and later moved to a fully French design (N4)."
+    implementation_period: "1970-2000"
+    policy_intensity: "About 50 GW installed within roughly 10 years (Section 6, p. 31)."
+    eligibility: ""
+    conditionality: ""
+    design_features: [targeting_precision, predictability]
+    complementary_policies: "State utility monopoly (EDF), nationalised equipment supplier, state research body (CEA), regulatory stability."
+    institutional_arrangements: "Centralised technocratic decisions; EDF acted as both principal and agent of reactor construction with in-house engineering."
+
+findings:
+  - finding_id: grubler2010costs-f1
+    policy_case_id: grubler2010costs-pc1
+    research_question: "Can centralised state institutions deliver rapid deployment of a complex strategic technology?"
+    pillar: institutions
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: descriptive
+    principal_result: "France built about 50 GW of PWR capacity in roughly a decade, reaching about three-quarters of electricity supply, with construction times generally shorter than in the US or Germany and a complete domestic equipment and fuel-cycle industry; the author attributes this to centralised decisions, standardisation and a powerful integrated utility."
+    mechanism: "Single decision-maker, standardised licensed design and regulatory stability shorten build times."
+    conditions: "Highly centralised state with a monopoly utility and strong technocratic consensus."
+    limitations: "No counterfactual; institutional attribution is interpretive."
+    design_features_tested: []
+    source_location: "Section 6, IR-09-036 pp. 30-31; Section 3"
+    strategic_choices: [accelerate, secure]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 6, IR-09-036 pp. 30-31 (76 percent of electricity, 50 GW within 10 years, construction times faster than US or Germany, complete national equipment industry and fuel cycle; centralised decisions, standardisation and EDF)"
+  - finding_id: grubler2010costs-f2
+    policy_case_id: grubler2010costs-pc1
+    research_question: "Does deployment scale-up produce learning-by-doing cost declines in large, complex technologies?"
+    pillar: sectors
+    outcome_id: cost_per_unit_capacity
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Real construction cost per kW rose rather than fell as the programme scaled: from roughly 4,200 FF98/kW in 1974 to about 7,000 by 1984 and 10,000 by 1990, with the last N4 reactors about 3.4-3.5 times as costly as the first 900 MW units; the escalation appears in all 24 cost-allocation scenarios (factor 3 to 4.2)."
+    mechanism: "Negative learning: upscaling and design changes destroyed the benefits of standardisation."
+    conditions: "Lumpy, complex technology with frequent design changes and a stretched construction schedule."
+    limitations: "Costs are inferred from aggregate spending; a later reactor-level dataset for seven countries reports much milder escalation outside the US (Lovering et al. 2016), and the cost metric was contested."
+    design_features_tested: []
+    source_location: "Section 4.3.2, Figure 8 and Figure 9, IR-09-036 pp. 25-27"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.3.2, IR-09-036 pp. 25-26 (4,200 to 7,000 FF98/kW 1974-1984, 10,000 by 1990, 14,500 for N4; factor 3.4-3.5; all scenarios factor 3 to 4.2)"
+  - finding_id: grubler2010costs-f3
+    policy_case_id: grubler2010costs-pc1
+    research_question: "How do institutional interests within a state-led programme shape cost outcomes?"
+    pillar: institutions
+    outcome_id: learning
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "The author argues that design changes driven by actors' own interests, rather than safety, should be analysed as the primary causes of the escalation: the utility's push for larger units, the equipment industry's push for more French content, and the research agency's push for technological leadership, culminating in the all-French N4 design that allowed no learning spillovers. He notes the precise reasons still await detailed research."
+    mechanism: "Domestic-content and national-champion goals inside a captive programme displaced cost discipline and reset learning."
+    conditions: "Closed, centralised governance in which the same institutions design, build and evaluate."
+    limitations: "Author's interpretation from secondary and institutional sources; not quantified."
+    design_features_tested: [{feature: domestic_content, result: "Push for higher domestic value added and an entirely French design is identified as a driver of cost escalation (interpretive)."}]
+    source_location: "Section 4.3.2, IR-09-036 pp. 27-28"
+    strategic_choices: [catch_up, preserve]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: softened. At IR-09-036 pp. 27-28 the author says these drivers 'need to be analyzed as primary causes' and that the reasons 'await further detailed research'; the earlier wording ('attributes the escalation mainly to') was stronger than the text."
+  - finding_id: grubler2010costs-f4
+    policy_case_id: grubler2010costs-pc1
+    research_question: "Do state institutions provide accurate cost feedback on strategic programmes?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Official cost projections tracked actual escalation with a lag in the 1970s and 1980s, but in the 1990s they stopped reflecting the known N4 overruns, which the author reads as projections being used to tell a success story; they lost credibility thereafter."
+    mechanism: "Without independent cost disclosure, programme sponsors controlled the evidence used to judge the programme."
+    conditions: "Costs kept secret until 1998."
+    limitations: "Based on projections leaked to the author and published series; motives inferred."
+    design_features_tested: [{feature: review_mechanism, result: "Absence of transparent cost review allowed overruns to be hidden in official projections (interpretive)."}]
+    source_location: "Section 5, IR-09-036 pp. 29-30"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: grubler2010costs-e1
+    finding_id: grubler2010costs-f2
+    outcome_measure: "Specific real construction cost (FF98 per kW gross) of last N4 reactors relative to first CP0/CP1 reactors"
+    treatment_measure: "Programme scale-up 1974 to mid-1990s"
+    estimate: 3.4
+    unit: "ratio (N4 cost / CP0-CP1 cost, constant 1998 francs per kW)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "French PWR programme (all reactors, period averages)"
+    estimation_method: "Allocation of aggregate expenditure to reactors under construction; best-guess scenario"
+    specification: "Best-guess model 4,200-4,400 to 14,500 FF98/kW; full scenario range gives a factor of 3 to 4.2"
+    time_horizon: "1974-1977 starts vs mid-1990s N4"
+    baseline: "4,200-4,400 FF98/kW (CP0/CP1)"
+    geography: FRA
+    technology: nuclear
+    transferability: "Interim-report figure; journal version not read."
+    source_location: "Section 4.3.2, Figure 8, IR-09-036 pp. 25-26"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.3.2, IR-09-036 pp. 25-26 (best guess 4,200-4,400 to 14,500 FF98/kW, factor 3.4; uncertainty-1 factor 3.5; all scenarios 3 to 4.2)"
+  - estimate_id: grubler2010costs-e2
+    finding_id: grubler2010costs-f2
+    outcome_measure: "Annual real escalation of specific construction cost"
+    treatment_measure: "Programme period 1974-1984"
+    estimate: 5
+    unit: "percent per year"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Best-guess cost reconstruction"
+    specification: "About 6 percent per year for 1984-1990"
+    time_horizon: "1974-1984"
+    baseline: "About 4,200 FF98/kW in 1974"
+    geography: FRA
+    technology: nuclear
+    transferability: "Interim-report figure."
+    source_location: "Section 4.3.2, IR-09-036 p. 25"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.3.2, IR-09-036 p. 25 (4,200 to 7,000 FF98/kW 1974-1984, about 5 percent a year; about 6 percent a year 1984-1990)"

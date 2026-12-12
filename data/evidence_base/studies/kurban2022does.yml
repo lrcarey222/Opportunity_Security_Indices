@@ -1,0 +1,220 @@
+study:
+  study_id: kurban2022does
+  title: "Does Public Financing Support Increase Exports? Evidence from a Quasi-Experiment at the US Export-Import Bank"
+  authors: ["Kurban, Danny"]
+  year: 2022
+  journal_or_publisher: "SSRN working paper (University of Colorado Boulder Department of Economics Discussion Paper 21-04)"
+  doi: "10.2139/ssrn.4158297"
+  working_paper_id: "CU Boulder Economics DP 21-04"
+  url: "https://www.colorado.edu/economics/sites/default/files/attached-files/kurban_jmp_1104_0.pdf"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "University of Colorado Boulder Discussion Paper 21-04 (revised 4 Nov 2021), job market paper, the version read", url: "https://www.colorado.edu/economics/sites/default/files/attached-files/kurban_jmp_1104_0.pdf", relation: same_working_paper_other_series}
+  summary: >-
+    Uses the 2015 lapse in the US Export-Import Bank's charter and the loss of a board quorum (which blocked large
+    long-term deals until 2019) as a supply shock to export finance. The ten NAICS-4 manufacturing industries with
+    the highest pre-2015 ExIm coverage (above 1 percent of exports) are compared with synthetic controls built from
+    industries that never used ExIm. On average treated industries' exports fell about 2.2 percent after the lapse.
+    The author converts this to about 55-56 cents of exports per dollar of lost support, smaller than earlier
+    correlational multipliers. Effects vary widely: only two industries (rail rolling stock, ships) are
+    individually significant at 5 percent, and aerospace, a top beneficiary, shows essentially no effect. ExIm
+    support was not concentrated in more financially constrained industries, so its allocation is questioned.
+  research_designs: [synthetic_control, natural_experiment]
+  primary_design: synthetic_control
+  pillars: [tools, institutions]
+  themes: [additionality, political_economy]
+  countries: [USA]
+  technologies: [aerospace_defence, machinery, shipbuilding, manufacturing_general]
+  study_period: "2007-2020 (quarterly exports; treatment from 2015Q3)"
+  funding_conflicts: "Not reported; doctoral job-market paper."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://www.colorado.edu/economics/sites/default/files/attached-files/kurban_jmp_1104_0.pdf", "https://api.crossref.org/works?query.bibliographic=Kurban+public+financing+support+exports+Export-Import+Bank"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Crossref lists only the 2022 SSRN posting (10.2139/ssrn.4158297); web search found no journal publication as of 2026-12. Read the free CU Boulder DP 21-04 (Nov 2021): abstract, introduction pp. 2-4, section 2.2 pp. 7-8, section 3.4 and Table 3 pp. 19-20, Tables 4-5 and section 4.1-4.2 pp. 22-30, conclusion pp. 34-36. SSRN text may differ slightly."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Shutdown driven by congressional gridlock is plausibly exogenous to industry demand; anticipation and private substitution could bias toward zero."}
+    identification_strategy: {rating: moderate, note: "Synthetic control on 10 treated industries with placebo-based inference; treatment cut-off (1 percent coverage) arbitrary but tested."}
+    measurement_quality: {rating: moderate, note: "Industry-level exports and ExIm authorisations mapped to NAICS-4; firm-level use unobserved."}
+    counterfactual_credibility: {rating: moderate, note: "Good pre-treatment fit (low RMSPE); donors never used ExIm and may differ in unobserved ways."}
+    sample_coverage: {rating: moderate, note: "Only the 10 most exposed industries; small-business insurance users largely outside treatment."}
+    statistical_uncertainty: {rating: moderate, note: "Pooled effect significant at 5 percent in 4 of 6 specs; individual industry effects mostly insignificant."}
+    robustness: {rating: moderate, note: "Donor-dropping and covariate-combination tests; regression-based weights."}
+    external_validity: {rating: moderate, note: "Effect of withdrawal in a low-rate, high-liquidity period may differ from effect of expansion."}
+    transparency_reproducibility: {rating: moderate, note: "Public ExIm and trade data; code not stated."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Only causal estimate found for US export-credit additionality."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Treated industries are those that chose to use ExIm heavily."}
+    policy_endogeneity: {level: low, note: "Lapse caused by political gridlock, not industry conditions."}
+    reverse_causality: {level: low, note: "Supply shock design."}
+    omitted_variables: {level: some_concerns, note: "Concurrent industry shocks (e.g. 2015-16 commodity and dollar moves) could differ between treated and donors."}
+    pre_trend_violation: {level: low, note: "Pre-period fit reported as good."}
+    anticipation_effects: {level: some_concerns, note: "Firms may have secured long-term financing before the lapse; author notes downward bias."}
+    treatment_heterogeneity: {level: high, note: "Industry effects range from -6 percent to +1.8 percent; aerospace near zero."}
+    spillovers_to_controls: {level: low, note: "Donors never received ExIm support."}
+    survivorship_bias: {level: not_applicable, note: "Industry aggregates."}
+    publication_bias: {level: unclear, note: "Unpublished job-market paper."}
+    model_dependence: {level: some_concerns, note: "Synthetic control weights and the multiplier conversion depend on the coverage-rate denominator."}
+  us_applicability: {rating: high, note: "Directly the US export credit agency now cited for allied and supply-chain finance."}
+
+policy_cases:
+  - policy_case_id: kurban2022does-pc1
+    program: "US Export-Import Bank loans, loan guarantees and export credit insurance; 2015 charter lapse and 2015-2019 board quorum loss"
+    legislation: ["Export-Import Bank Act of 1945 (charter reauthorization)"]
+    instrument_ids: [export_credit, loan_guarantee]
+    objective: "Increase US exports and export-related jobs where private lenders will not finance, and counter foreign ECA competition."
+    rationales: [financial_market_failure, information_asymmetry]
+    rationale_evidence: "Tested indirectly: industries receiving most ExIm support were not significantly more financially constrained on most indicators (only lower asset tangibility predicted support)."
+    barriers: [limited_access_to_finance, foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [aerospace_defence, machinery, shipbuilding, manufacturing_general]
+    supply_chain_nodes: [Assembly, Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Pre-2015 support; lapse July-December 2015; quorum loss blocked deals over USD 10m to 2019"
+    policy_intensity: "ExIm coverage of 1.1-14.1 percent of industry exports in treated industries (mean about 3.9 percent)"
+    eligibility: "US exporters and foreign buyers of US goods; long-term deals over USD 10m require board approval."
+    conditionality: "Economic impact and environmental policies for board-approved deals."
+    design_features: [risk_sharing, eligibility, predictability]
+    complementary_policies: ""
+    institutional_arrangements: "Independent self-funding government corporation needing periodic congressional reauthorization and a board quorum."
+
+findings:
+  - finding_id: kurban2022does-f1
+    policy_case_id: kurban2022does-pc1
+    research_question: "Does public export credit increase exports?"
+    pillar: tools
+    outcome_id: exports
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "After the 2015 lapse, exports of the ten most ExIm-dependent industries fell on average about 2.2-2.6 percent relative to synthetic controls, which the author translates into roughly 55-56 cents of exports per dollar of lost ExIm support."
+    mechanism: "Loss of buyer financing and guarantees, mainly for large long-term deals."
+    conditions: "Low-interest, high-liquidity period; withdrawal rather than expansion of support."
+    limitations: "Industry-level; anticipation and private substitution may bias toward zero; multiplier conversion relies on coverage-rate assumptions."
+    design_features_tested: []
+    source_location: "Table 4, p. 22; Section 4.1, pp. 22-27 (multiplier p. 27, n. 30)"
+    strategic_choices: [preserve, partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, p. 22 (six baseline ATTs -0.022 to -0.026, placebo p 0.008-0.028), text p. 22 (2.2-2.6 percent) and p. 27 with n. 30 (multiplier 0.55 from Table 5 mean, 0.56 from Table 4 col. 1)"
+  - finding_id: kurban2022does-f2
+    policy_case_id: kurban2022does-pc1
+    research_question: "Is export-credit additionality uniform across supported industries?"
+    pillar: tools
+    outcome_id: exports
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Industry effects are highly heterogeneous: only railroad rolling stock and ships and boats show significant (about 6 percent) export declines at the 5 percent level, while aerospace, one of the largest ExIm beneficiaries, shows no meaningful effect, and two industries show small insignificant increases."
+    mechanism: "Large incumbents (aerospace) likely had alternative financing."
+    conditions: "Industry-specific synthetic controls."
+    limitations: "Individual estimates imprecise; 10 placebo-based tests."
+    design_features_tested: [{feature: targeting_precision, result: "Support concentrated on industries where it made little difference to exports."}]
+    source_location: "Table 5, p. 28; Section 4.1, pp. 26-27"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, p. 28 (Railroad 3365 -0.060 p 0.043; Ships 3366 -0.060 p 0.021; Aerospace -0.002 p 0.745; Industrial Machinery +0.018 and Comm. Equipment +0.001 insignificant) and text p. 27"
+  - finding_id: kurban2022does-f3
+    policy_case_id: kurban2022does-pc1
+    research_question: "Is export credit allocated to financially constrained industries?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Industries receiving the bulk of ExIm support were not significantly more financially constrained on five of six indicators (external finance dependence, Tobin's Q, leverage, ROA, interest burden); only lower asset tangibility predicted support. The author suggests market power, industrial policy or political capture may drive allocation."
+    mechanism: "Allocation driven by demand from large exporters rather than credit constraints."
+    conditions: "Industry-level financial-constraint proxies."
+    limitations: "Industry medians may not reflect firm-level constraints; capture is conjectured, not tested."
+    design_features_tested: [{feature: eligibility, result: "No effective targeting on financial constraints."}]
+    source_location: "Section 3.4 and Table 3, pp. 19-20"
+    strategic_choices: [preserve, partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 3, p. 20 (probit; only asset tangibility significant, -1.902, s.e. 0.702), text p. 20 and Introduction p. 3 (market power, industrial policy or political capture suggested, not tested)"
+  - finding_id: kurban2022does-f4
+    policy_case_id: kurban2022does-pc1
+    research_question: "How large were the employment costs of the export-credit lapse?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Back-of-envelope conversions imply annual losses of 68,200-88,000 export-related jobs if the pooled 0.55 multiplier is applied to all lost support, but only about 13,800 a year once industry-specific treatment effects and BLS jobs ratios are used (treated industries have low jobs ratios); reallocating support to the three industries with significant effects would have supported about 66,000 more jobs a year."
+    mechanism: "Applies estimated multipliers and BLS employment requirement ratios to lost support."
+    conditions: "Homogeneous or industry-specific multipliers."
+    limitations: "Author warns that industry-specific effects are imprecise; job figures are calculations, not estimates."
+    design_features_tested: []
+    source_location: "Introduction p. 2; Section 4.2, pp. 28-30"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: corrected: the 13,800 figure (p. 29) uses industry-specific treatment effects from Table 5, not the pooled multiplier, which gives 68,200-88,000 (p. 29); added the 66,000 reallocation figure (p. 30). Not set to source_checked (medium relevance, not fully re-read)."
+
+effect_estimates:
+  - estimate_id: kurban2022does-e1
+    finding_id: kurban2022does-f1
+    outcome_measure: "Quarterly exports, normalised to 1 in 2015Q2"
+    treatment_measure: "Industry among the 10 with highest ExIm coverage, after 2015 lapse"
+    estimate: -0.022
+    unit: "average treatment effect on normalised exports (proportion)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "10 treated NAICS-4 industries; donor pool of never-supported industries"
+    estimation_method: "Synthetic control with placebo-based p-value (0.028)"
+    specification: "Baseline, all 9 covariates (Table 4 col. 1); no-covariate baseline -0.024"
+    time_horizon: "Post-2015Q2 quarterly average"
+    baseline: "Synthetic control industries"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Withdrawal effect in a liquid credit market."
+    source_location: "Table 4, col. 1, p. 22"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, col. 1, p. 22 (ATT -0.022, placebo p 0.028; all 9 covariates; exports scaled to 1 in 2015Q2; col. 4 no-covariate -0.024)"
+  - estimate_id: kurban2022does-e2
+    finding_id: kurban2022does-f2
+    outcome_measure: "Quarterly exports, normalised to 1 in 2015Q2"
+    treatment_measure: "Aerospace products and parts (NAICS 3364), ExIm coverage 7.8 percent"
+    estimate: -0.002
+    unit: "average treatment effect on normalised exports (proportion)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "1 treated industry"
+    estimation_method: "Synthetic control; placebo p-value 0.745"
+    specification: "Single-industry synthetic control"
+    time_horizon: "Post-2015Q3"
+    baseline: "Synthetic aerospace"
+    geography: USA
+    technology: aerospace_defence
+    transferability: ""
+    source_location: "Table 5, p. 28"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, p. 28 (NAICS 3364 ATT -0.002, p 0.745, coverage 0.078; ATT after 2015Q3)"

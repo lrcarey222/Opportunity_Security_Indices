@@ -1,0 +1,195 @@
+study:
+  study_id: gao2026semiconductors
+  title: "Semiconductors: Commerce Needs Plan to Meet CHIPS for America R&D Requirements"
+  authors: ["U.S. Government Accountability Office"]
+  year: 2026
+  journal_or_publisher: "U.S. Government Accountability Office, GAO-26-109121"
+  doi: ""
+  working_paper_id: "GAO-26-109121"
+  url: "https://www.gao.gov/products/gao-26-109121"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    Second NDAA-mandated GAO report on CHIPS for America, covering incentives to mid-2026 and the advanced microelectronics
+    R&D programmes. Incentive awards rose to 49 projects across 24 companies. Commerce amended awards for 14 companies,
+    including converting Intel's grants into a 9.9 percent equity stake and removing its remaining milestones, and began
+    taking equity in new awards. Commerce had disbursed $13.1 billion, about 42 percent of direct funding; milestones were
+    met by contractual due dates, but nine were past anticipated dates. On R&D, Commerce cancelled awards worth about $7.8
+    billion of the $11 billion appropriated, including the National Semiconductor Technology Center operator Natcast, and
+    paused or terminated packaging awards. GAO finds no plan to meet statutory R&D requirements and makes three
+    recommendations, which Commerce accepted.
+  research_designs: [government_audit_evaluation, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools]
+  themes: [political_economy]
+  countries: [USA]
+  technologies: [semiconductors]
+  study_period: "August 2025 - July 2026"
+  funding_conflicts: "Congressional audit agency mandated by the FY21 NDAA; Commerce agreed with the recommendations."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.gao.gov/assets/gao-26-109121.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via the batch link; direct curl was refused by the GAO server, so the PDF was retrieved with the WebFetch tool and converted locally. Updates GAO-26-107882 (study gao2025semiconductors). Read Highlights, pp. 8, 11-14, 17 and 21-24. Page numbers are GAO printed page numbers. The Highlights page gives $31.5 billion total direct funding while p. 12 gives $31.2 billion as of April 2026; the record uses the body text."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Descriptive audit; no effect claimed."}
+    identification_strategy: {rating: not_applicable, note: "No causal design."}
+    measurement_quality: {rating: high, note: "Milestone and disbursement documents; equity and warrant terms partly withheld as proprietary."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: high, note: "All incentive awards and R&D programmes; seven newest projects excluded from milestone analysis."}
+    statistical_uncertainty: {rating: not_applicable, note: "Descriptive."}
+    robustness: {rating: moderate, note: "Moving policy target; programme terms changed during the audit."}
+    external_validity: {rating: moderate, note: "Specific to the US programme under a change of administration."}
+    transparency_reproducibility: {rating: moderate, note: "Methods described; some award terms confidential."}
+    conflicts_of_interest: {rating: high, note: "Independent auditor."}
+    neis_relevance: {rating: high, note: "Documents policy durability, conditionality changes and R&D rollbacks in the flagship US programme."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No estimate."}
+    policy_endogeneity: {level: not_applicable, note: "No estimate."}
+    reverse_causality: {level: not_applicable, note: "No estimate."}
+    omitted_variables: {level: not_applicable, note: "No estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No estimate."}
+    anticipation_effects: {level: not_applicable, note: "No estimate."}
+    treatment_heterogeneity: {level: some_concerns, note: "Intel excluded from milestone analysis because its award terms changed."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "Covers all awards."}
+    publication_bias: {level: low, note: "Mandated report series."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "Directly documents the US CHIPS programmes."}
+
+policy_cases:
+  - policy_case_id: gao2026semiconductors-pc1
+    program: "CHIPS for America semiconductor incentives programme, incl. award amendments and equity-for-funding terms (2025-2026)"
+    legislation: ["CHIPS Act", "FY21 NDAA Section 9902"]
+    instrument_ids: [capital_grant, concessional_loan, public_equity, firm_specific_incentive_deal]
+    objective: "Build secure domestic semiconductor manufacturing capacity"
+    rationales: [supply_chain_resilience, coercion_exposure]
+    rationale_evidence: "Asserted in statute; not tested."
+    barriers: [high_upfront_capital, operating_cost_disadvantage]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors, critical_minerals, rare_earths]
+    supply_chain_nodes: [Components, Assembly, Refining]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Awards 2024-2026"
+    policy_intensity: "49 projects across 24 companies; $13.1 billion disbursed as of April 2026"
+    eligibility: "Facility and equipment projects"
+    conditionality: "Milestone disbursement and clawbacks; for Intel, milestones replaced by an eligible-cost test in exchange for a 9.9 percent equity stake; equity considered for new awards"
+    design_features: [milestone_disbursement, clawbacks, risk_sharing, predictability]
+    complementary_policies: "Commerce drew on programmes from at least 18 department-level agencies to design and complement awards"
+    institutional_arrangements: "CHIPS Program Office, NIST"
+  - policy_case_id: gao2026semiconductors-pc2
+    program: "CHIPS for America advanced microelectronics R&D programmes: National Semiconductor Technology Center (Natcast), National Advanced Packaging Manufacturing Program, Industrial Advisory Committee"
+    legislation: ["CHIPS Act", "FY21 NDAA Section 9906"]
+    instrument_ids: [collaborative_research_program, applied_rd_grant, shared_testing_certification]
+    objective: "Advance US semiconductor technology leadership through shared R&D, prototyping and packaging programmes"
+    rationales: [knowledge_spillovers, coordination_failure, public_goods_infrastructure]
+    rationale_evidence: "Statutory; not tested."
+    barriers: [technical_uncertainty, coordination_failure]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: prototype
+    commercial_maturity: demonstration
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2023-2026"
+    policy_intensity: "$11 billion appropriated; about $7.8 billion in awards cancelled; $506.8 million expended"
+    eligibility: ""
+    conditionality: ""
+    design_features: [predictability]
+    complementary_policies: ""
+    institutional_arrangements: "Nonprofit operator Natcast (award cancelled August 2025); NIST"
+
+findings:
+  - finding_id: gao2026semiconductors-f1
+    policy_case_id: gao2026semiconductors-pc1
+    research_question: "Are CHIPS incentive projects on schedule?"
+    pillar: tools
+    outcome_id: construction
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "As of April 2026, 24 milestones had been completed, all by their contractual due dates and about half by their anticipated dates; 125 were in progress and nine were past their anticipated completion dates. Commerce had disbursed $13.1 billion, about 42 percent of the $31.2 billion in direct funding awarded, of which $7.865 billion went to Intel."
+    mechanism: "Milestone-based reimbursement; two awardees renegotiated milestone schedules."
+    conditions: "Excludes Intel milestones and the seven newest projects."
+    limitations: "Descriptive; anticipated dates are softer than contractual due dates."
+    design_features_tested:
+      - {feature: milestone_disbursement, result: "Disbursements generally matched agreed amounts; some adjusted for cost differences."}
+    source_location: "pp. 12-14; Figure 3, p. 13"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at pp. 12-13 (24 milestones by 11 awardees, about half by anticipated date, all by due date; 125 in progress; nine past anticipated date; $13.1bn of $31.2bn, about 42%; Intel and seven newest projects excluded), Figure 3, p. 13, and p. 14 (Intel $7.865bn); two renegotiated schedules at pp. 9-10"
+  - finding_id: gao2026semiconductors-f2
+    policy_case_id: gao2026semiconductors-pc1
+    research_question: "How durable are the conditions attached to CHIPS awards?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Commerce amended awards for 14 companies. Intel's remaining milestones were removed and its projects deemed complete once it had incurred eligible costs equal to its $7.865 billion award, in exchange for a 9.9 percent equity stake; upside-sharing terms were removed for two projects and revised for a third."
+    mechanism: "Renegotiated award terms replaced milestone-based conditionality for Intel with a government equity stake; GAO does not state the rationale for the Intel amendment in the pages read."
+    conditions: "August 2025 to mid-2026."
+    limitations: "Effects on project completion not yet observable; equity terms for some firms withheld."
+    design_features_tested:
+      - {feature: milestone_disbursement, result: "Milestone conditionality was removed for the largest awardee after renegotiation."}
+      - {feature: clawbacks, result: "Removing milestones also removes the related clawback leverage for Intel's projects."}
+    source_location: "pp. 9-11"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: corrected. Facts confirmed at p. 9 (amendments with 14 awardees, Jan 2025-Apr 2026) and pp. 10-11 (Intel milestones removed, projects complete once $7.865bn eligible costs incurred, 9.9% equity valued at $8.9bn; upside sharing removed for two projects, revised for a third). Mechanism attributed the Intel change to a change of administration, which GAO does not say for the incentives awards (it does for the R&D programmes); reworded. Location widened from pp. 11-12 to pp. 9-11. The clawback design-feature result is an extractor inference, not a GAO statement."
+  - finding_id: gao2026semiconductors-f3
+    policy_case_id: gao2026semiconductors-pc1
+    research_question: "Does the government take an equity position in exchange for subsidies?"
+    pillar: tools
+    outcome_id: public_financial_exposure
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "New awards considered equity, e.g. USA Rare Earth gave equity equal to its $277 million direct funding plus warrants. Commerce's 9.9 percent Intel stake, valued at $8.9 billion when agreed, was worth about $44.6 billion on 15 July 2026."
+    mechanism: "Equity converts subsidy into a public financial claim with market upside and downside."
+    conditions: "Market valuation at a single date."
+    limitations: "Valuation gains are not evidence of programme effectiveness; downside exposure also rises."
+    design_features_tested:
+      - {feature: risk_sharing, result: "Equity gives taxpayers upside participation in place of profit-sharing thresholds."}
+    source_location: "p. 8; p. 11 and footnote 20"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gao2026semiconductors-f4
+    policy_case_id: gao2026semiconductors-pc2
+    research_question: "Were the CHIPS R&D institutions sustained?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Commerce cancelled awards worth about $7.8 billion of the $11 billion R&D appropriation, including Natcast's award to run the NSTC (Natcast laid off all employees and ceased operations in September 2025, with $64.1 million in closeout costs already paid). It also withheld or terminated advanced-packaging award disbursements and has spent about 5 percent of the appropriation. GAO finds Commerce has not shown how its revised approach will meet the statutory requirements and realigned the NSTC without a detailed plan, losing at least 2 years of planning time."
+    mechanism: "Policy reversal after a change of administration, justified by a legal finding that Natcast's creation violated federal law."
+    conditions: "As of July 2026."
+    limitations: "Descriptive; long-run effects on US technology leadership not measured."
+    design_features_tested:
+      - {feature: predictability, result: "Award cancellations and paused disbursements to awardees who had completed milestones show low predictability of R&D support."}
+    source_location: "Highlights; p. 17; pp. 22-24"
+    strategic_choices: [preserve, accelerate]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: corrected. Numbers confirmed at p. 17 ($7.8bn of $11bn cancelled; $506.8m, about 5% spent), p. 22 (Natcast cancellation on a legal finding, layoffs, $64.1m), p. 23 (realignment 'without a detailed plan'; at least 2 years of planning lost) and p. 24 (NAPMP disbursements withheld, one award terminated). 'GAO finds no plan' overstated GAO's wording ('has not demonstrated how current efforts will fully align'; 'without a detailed plan'); reworded. Location p. 21-22 corrected to pp. 22-24."
+
+effect_estimates: []

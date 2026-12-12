@@ -1,0 +1,216 @@
+study:
+  study_id: gao2024national
+  title: "National Defense Stockpile: Actions Needed to Improve DOD's Efforts to Prepare for Emergencies"
+  authors: ["U.S. Government Accountability Office"]
+  year: 2024
+  journal_or_publisher: "U.S. Government Accountability Office, GAO-24-106959"
+  doi: ""
+  working_paper_id: "GAO-24-106959"
+  url: "https://www.gao.gov/products/gao-24-106959"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A GAO performance audit of the US National Defense Stockpile, run by the Defense Logistics Agency, covering the
+    FY2019-FY2023 biennial requirements reports. It is the most informative public evaluation of a Western critical
+    materials stockpile found, but it audits processes and gaps rather than measuring whether the stockpile reduced
+    disruption costs. GAO finds requirements could not be modelled for over 40 percent of materials, materials in
+    shortfall rose from 37 to 99, over 90 percent of shortfall materials had zero or one domestic supplier, release
+    criteria under the 2021 authority were never finalised and no material had been released under it, and the
+    estimated $18.5 billion needed dwarfs the roughly $218.5 million appropriated over five years. It records a
+    capability gap, not an outcome effect.
+  research_designs: [government_audit_evaluation, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools]
+  themes: [resilience]
+  countries: [USA]
+  technologies: [critical_minerals, rare_earths, aerospace_defence]
+  study_period: "FY2019-FY2023"
+  funding_conflicts: "Congressional audit agency mandated by a House report; DOD reviewed the draft and concurred with all six recommendations."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.gao.gov/products/gao-24-106959", "https://www.gao.gov/assets/gao-24-106959.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via web search for empirical stockpile/price-floor/offtake evaluations; no credible causal evaluation of a critical-minerals stockpile, price floor or offtake found (China SRB 2021 metal releases covered only by press). Read the full GAO PDF (fetched via WebFetch, converted with pdftotext): Highlights, pp. 6-7, 10, 16-19, 24-25."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Audit of processes; no causal claim about stockpile effects."}
+    identification_strategy: {rating: not_applicable, note: "No identification; document review and interviews."}
+    measurement_quality: {rating: moderate, note: "Relies on DOD biennial reports whose material coverage changed (about 100 to 148 modelled materials), inflating the shortfall count."}
+    counterfactual_credibility: {rating: very_low, note: "No counterfactual for disruption outcomes with or without the stockpile."}
+    sample_coverage: {rating: high, note: "Covers the whole National Defense Stockpile and three reporting cycles."}
+    statistical_uncertainty: {rating: not_applicable, note: "Descriptive counts."}
+    robustness: {rating: low, note: "Shortfall trend partly reflects more materials modelled and revised assumptions, as DOD notes (p. 19)."}
+    external_validity: {rating: moderate, note: "US defence stockpile; limited direct transfer to civilian clean-energy mineral stockpiles."}
+    transparency_reproducibility: {rating: moderate, note: "Methods appendix public; underlying requirement models classified or internal."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent legislative audit."}
+    neis_relevance: {rating: high, note: "Only substantive public evaluation of a US strategic materials stockpile found for this batch."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Census of programme activity."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No effect estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No effect estimate."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "No effect estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No effect estimate."}
+    publication_bias: {level: low, note: "Mandated audit published regardless of findings."}
+    model_dependence: {level: some_concerns, note: "Shortfall and $18.5 billion figures come from DOD requirement models and planning scenarios."}
+  us_applicability: {rating: high, note: "Directly about the US stockpile; credibility as an effect evaluation is low, applicability is high."}
+
+policy_cases:
+  - policy_case_id: gao2024national-pc1
+    program: "US National Defense Stockpile (Strategic and Critical Materials Stock Piling Act), managed by DLA Strategic Materials"
+    instrument_ids: [strategic_stockpile, supplier_diversification_support]
+    objective: "Hold strategic and critical materials to meet defence, industrial and essential civilian needs in a national emergency"
+    rationales: [supply_chain_resilience, coercion_exposure]
+    rationale_evidence: "Assumed by statute; GAO documents dependence (over 90 percent of shortfall materials with zero or one domestic supplier) but does not quantify disruption costs."
+    barriers: [concentrated_upstream_supply, supplier_qualification_cost, insufficient_scale]
+    country: USA
+    geographic_scale: national
+    technologies: [critical_minerals, rare_earths, aerospace_defence]
+    supply_chain_nodes: [Refining, Components, Recovery]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Many shortfall materials have no domestic producer."
+    implementation_period: "FY2019-FY2023 (stockpile since 1939; release authority delegated October 2021)"
+    policy_intensity: "$218.5 million appropriated FY2019-2023 ($0 in FY2019-2021, $125m FY2022, $93.5m FY2023); Transaction Fund sales cover only admin costs"
+    eligibility: ""
+    conditionality: ""
+    design_features: [review_mechanism, generosity]
+    complementary_policies: "DLA recycling from retired equipment, supplier qualification funding (10 companies qualified FY2019-2023), $3.7m R&D projects"
+    institutional_arrangements: "DOD (USD A&S) stockpile manager; DLA Strategic Materials operates; biennial requirements reports to Congress; release under EO 14051 by USD A&S"
+
+findings:
+  - finding_id: gao2024national-f1
+    policy_case_id: gao2024national-pc1
+    research_question: "Is the stockpile resourced and stocked to meet identified requirements?"
+    pillar: tools
+    outcome_id: inventory_coverage
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The number of materials DOD identified in shortfall rose from 37 to 99 between the FY2019 and FY2023 reports, while the stockpile mainly held the same roughly 50 materials."
+    mechanism: "Low and intermittent appropriations and an unchanged holdings mix while requirements broadened."
+    conditions: "Part of the increase reflects modelling more materials (about 100 to 148) and revised assumptions."
+    limitations: "Descriptive; shortfall counts depend on DOD planning scenarios."
+    design_features_tested: []
+    source_location: "Highlights; pp. 19-20, Figure 7"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at GAO-24-106959 Highlights (37 to 99, 167 percent) and pp. 19-20, Figure 7 (148 modelled vs about 100; holdings stable at about 50 types)"
+  - finding_id: gao2024national-f2
+    policy_case_id: gao2024national-pc1
+    research_question: "Is the stockpile funded at a scale commensurate with its mission?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "DOD estimated it needs $18.5 billion to close FY2023 shortfalls, more than 80 times the roughly $218.5 million appropriated over the previous five fiscal years."
+    mechanism: "Stockpile financed by a revolving fund whose sales now cover only administration, plus sporadic appropriations."
+    conditions: "FY2023 requirement estimate."
+    limitations: "Need estimate is DOD's own and scenario-dependent."
+    design_features_tested: [{feature: generosity, result: "Funding far below DOD-estimated requirement."}]
+    source_location: "p. 7 (footnote 16), p. 26"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: content confirmed ($18.5 billion, more than 80 times; $218.5 million FY2019-2023). Corrected source_location: the $18.5 billion / 80 times passage is on report p. 26 (not p. 25) and the $218.5 million with footnote 16 is on p. 7."
+  - finding_id: gao2024national-f3
+    policy_case_id: gao2024national-pc1
+    research_question: "Can the stockpile actually be used in a disruption?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "More than two years after release authority was delegated in October 2021, DOD had not finalised release criteria and no materials had been released under it, even when an agency sought stockpiled carbon fibre after trouble with its single Japanese source."
+    mechanism: "Unclear authority and missing criteria prevent use of held inventory."
+    conditions: "As of the 2024 audit; GAO's product page later marks the recommendation implemented (memo August 2025)."
+    limitations: "Based on interviews and documents; does not assess whether a release would have mitigated the disruption."
+    design_features_tested: [{feature: review_mechanism, result: "Biennial reporting existed but omitted shortfall lists and unmodelled-material risks."}]
+    source_location: "pp. 16-18"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: core result confirmed at GAO-24-106959 pp. 16-17 (release guidance not finalised since the October 2021 delegation; NRO carbon fibre inquiry; no materials released; report dated September 2024). Could not check the conditions note about the recommendation later being marked implemented (August 2025): the GAO product page could not be retrieved."
+  - finding_id: gao2024national-f4
+    policy_case_id: gao2024national-pc1
+    research_question: "Does the US have the information needed to size a critical-materials stockpile?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "DOD lacked the data to model requirements for 115 materials, over 40 percent of those it intended to model in FY2023, because program offices were not required to supply demand data."
+    mechanism: "Weak data-sharing obligations across DOD limit requirement setting."
+    conditions: "FY2023 requirements cycle."
+    limitations: "Process finding; no link to outcomes."
+    design_features_tested: []
+    source_location: "p. 10"
+    strategic_choices: [secure, watch]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at GAO-24-106959 p. 10 (115 of 263 materials, about 44 percent, lacked data; entities not required to provide supply and demand data, p. 14)"
+
+effect_estimates:
+  - estimate_id: gao2024national-e1
+    finding_id: gao2024national-f1
+    outcome_measure: "Number of strategic and critical materials identified in shortfall"
+    treatment_measure: "Stockpile management FY2019-FY2023"
+    estimate: 99
+    unit: "materials in shortfall (FY2023 biennial report)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "148 materials modelled in FY2023"
+    estimation_method: "GAO analysis of DOD biennial reports"
+    specification: ""
+    time_horizon: "FY2023"
+    baseline: "37 materials in shortfall in the FY2019 report"
+    geography: USA
+    technology: critical_minerals
+    transferability: "Count partly driven by broader modelling coverage."
+    source_location: "p. 19, Figure 7; Highlights page"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at GAO-24-106959 Highlights and p. 19 Figure 7 (99 shortfalls FY2023 vs 37 FY2019; 148 modelled, p. 20-21)"
+  - estimate_id: gao2024national-e2
+    finding_id: gao2024national-f2
+    outcome_measure: "DOD-estimated funding needed to eliminate all FY2023 shortfalls"
+    treatment_measure: "Stockpile funding"
+    estimate: 18.5
+    unit: "billion USD (then-year)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "DOD estimate reported by GAO"
+    specification: ""
+    time_horizon: "FY2023"
+    baseline: "$218.5 million appropriated FY2019-FY2023"
+    geography: USA
+    technology: critical_minerals
+    transferability: ""
+    source_location: "p. 26; p. 7 footnote 16"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: $18.5 billion and $218.5 million baseline confirmed; corrected source_location from p. 25 to p. 26 and footnote 16 to p. 7."

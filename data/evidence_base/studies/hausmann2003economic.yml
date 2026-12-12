@@ -1,0 +1,142 @@
+study:
+  study_id: hausmann2003economic
+  title: "Economic Development as Self-Discovery"
+  authors: ["Hausmann, Ricardo", "Rodrik, Dani"]
+  year: 2003
+  journal_or_publisher: "Journal of Development Economics, 72(2), 603-633"
+  doi: "10.1016/S0304-3878(03)00124-X"
+  working_paper_id: ""
+  url: "https://growthlab.hks.harvard.edu/sites/projects.iq.harvard.edu/files/growthlab/files/2002_econ_development_self_discovery_hausmann_rodrik.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 8952 (2002)", url: "https://www.nber.org/papers/w8952", relation: earlier_working_paper}
+    - {label: "Harvard Growth Lab Working Paper No. 1, revised March 2002 (version read)", url: "https://growthlab.hks.harvard.edu/sites/projects.iq.harvard.edu/files/growthlab/files/2002_econ_development_self_discovery_hausmann_rodrik.pdf", relation: earlier_working_paper}
+  summary: "Models development as a process of discovering which goods a country can produce cheaply. Because a successful pioneer's cost discovery is quickly copied, laissez-faire yields too little entrepreneurial investment in new activities ex ante and too much diversification into high-cost activities ex post. The normative implication is a dual role: promote new activities, then prune those that prove high-cost. The authors compare instruments: trade protection is a poor tool (no distinction between pioneers and copycats, anti-export bias); export subsidies are better at sorting productive firms; public credit can favour first entrants but creates moral hazard. Historically, East Asia is characterised as combining promotion with discipline, Latin American import substitution as promotion without discipline, and 1990s Latin American reform as discipline without promotion. Evidence is informal: anecdotes and product-level export comparisons between similar countries."
+  research_designs: [theoretical, historical_comparative, descriptive_statistics]
+  primary_design: theoretical
+  pillars: [tools, institutions]
+  themes: [sequencing, political_economy]
+  countries: [WLD, KOR, TWN, BGD, PAK, IND, CHL]
+  technologies: [manufacturing_general]
+  study_period: "Illustrative evidence, mainly 1950s-2000"
+  funding_conflicts: "Ford and Rockefeller Foundations financial support acknowledged (2002 WP version)."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://api.crossref.org/works/10.1016/S0304-3878(03)00124-X", "https://api.openalex.org/works/doi:10.1016/S0304-3878(03)00124-X", "https://growthlab.hks.harvard.edu/sites/projects.iq.harvard.edu/files/growthlab/files/2002_econ_development_self_discovery_hausmann_rodrik.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Verified via Crossref/OpenAlex. Published JDE version is paywalled; read the Harvard Growth Lab WP (revised March 2002). Page numbers below refer to that WP, not the JDE pagination. Read abstract, Policy issues, Empirical evidence (selected) and Concluding remarks; the formal model section was not read in detail."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Theory with informal evidence; no causal estimate."}
+    identification_strategy: {rating: not_applicable, note: "No identification strategy; authors note the key outcome (missing discovery) is unobservable."}
+    measurement_quality: {rating: low, note: "Illustrative export comparisons and case anecdotes."}
+    counterfactual_credibility: {rating: very_low, note: "East Asia vs Latin America comparison has no counterfactual."}
+    sample_coverage: {rating: low, note: "Selected country pairs and anecdotes."}
+    statistical_uncertainty: {rating: not_applicable, note: "No statistical inference."}
+    robustness: {rating: unclear, note: "Not assessed."}
+    external_validity: {rating: moderate, note: "General mechanism; examples from developing economies."}
+    transparency_reproducibility: {rating: moderate, note: "Model fully specified; trade data public."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Foundational rationale (information externality of cost discovery) and carrot-and-stick design principle."}
+  bias_risks:
+    selection_bias: {level: high, note: "Illustrative cases chosen to fit the framework."}
+    policy_endogeneity: {level: not_applicable, note: "No policy estimates."}
+    reverse_causality: {level: not_applicable, note: "No estimates."}
+    omitted_variables: {level: high, note: "Regional comparison ignores many differences between East Asia and Latin America."}
+    pre_trend_violation: {level: not_applicable, note: "No DiD."}
+    anticipation_effects: {level: not_applicable, note: "No estimates."}
+    treatment_heterogeneity: {level: not_applicable, note: "No estimates."}
+    spillovers_to_controls: {level: not_applicable, note: "No estimates."}
+    survivorship_bias: {level: high, note: "Discipline narrative relies on successful East Asian cases."}
+    publication_bias: {level: unclear, note: "Not assessed."}
+    model_dependence: {level: some_concerns, note: "Policy prescriptions follow from model assumptions about free imitation."}
+  us_applicability: {rating: low, note: "Developing-country cost-discovery problem; the promote-then-prune principle transfers to frontier technologies only loosely."}
+
+policy_cases:
+  - policy_case_id: hausmann2003economic-pc1
+    program: "Promotion and discipline of new activities: trade protection, export subsidies and public credit (stylised; East Asian and Latin American examples)"
+    instrument_ids: [tariff, output_subsidy, concessional_loan, loan_guarantee]
+    objective: "Encourage investment in discovering new low-cost activities and remove high-cost ones"
+    rationales: [information_asymmetry, learning_externalities]
+    rationale_evidence: "Rationale derived theoretically (non-appropriable value of cost discovery); supported only by anecdote and indirect evidence."
+    barriers: [commercial_uncertainty, limited_production_experience]
+    country: WLD
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: first_commercial
+    industrial_maturity: first_commercial
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Technologies mature globally; domestic production unproven."
+    implementation_period: "1950s-1990s (illustrative)"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: "Export subsidies contingent on exporting; credit withdrawn from poor performers (Korea)."
+    design_features: [performance_conditionality, sunset_clause, competition_discipline]
+    complementary_policies: ""
+    institutional_arrangements: "State control of commercial banks (Korea)"
+
+findings:
+  - finding_id: hausmann2003economic-f1
+    policy_case_id: ""
+    research_question: "Why might markets under-provide investment in new activities in follower economies?"
+    pillar: sectors
+    outcome_id: firm_entry_exit
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "When pioneers' discoveries of what can be produced cheaply are freely imitated, laissez-faire gives too little investment in new activities ex ante and too much diversification into high-cost activities ex post; optimal policy encourages entry ex ante and rationalises production ex post."
+    mechanism: "Information externality: social returns to cost discovery exceed private returns because copycats bid away rents."
+    conditions: "Uncertainty about product-level comparative advantage; easy imitation; imported technology needing local adaptation. Informal support: similar countries have very different product-level export baskets (e.g. only six shared top-25 US export items for Bangladesh and Pakistan, Table 1, p. 26)."
+    limitations: "Authors acknowledge direct empirical evidence is hard to obtain because the failure is unobserved."
+    design_features_tested: []
+    source_location: "Abstract; Policy issues section p. 18; Empirical evidence pp. 22-26 (2002 WP)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at abstract and policy section pp. 17-18 of the 2002 WP (printed pagination)"
+  - finding_id: hausmann2003economic-f2
+    policy_case_id: hausmann2003economic-pc1
+    research_question: "Which instruments best promote self-discovery while allowing discipline?"
+    pillar: tools
+    outcome_id: firm_entry_exit
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "Temporary trade protection is judged a poor tool: it rewards copycats as much as pioneers and biases effort toward small domestic markets. Export subsidies help sort high-productivity firms ex post, and public credit can be steered to first entrants but invites political influence and moral hazard."
+    mechanism: "Instruments differ in whether they discriminate innovators from copycats, their distortions, and the action needed to withdraw them."
+    conditions: "Small open developing economy."
+    limitations: "Qualitative comparison derived from the model; not empirically tested."
+    design_features_tested: [{feature: performance_conditionality, result: "Export-contingent support argued to sort productive firms; untested."}, {feature: sunset_clause, result: "Protection argued harder to withdraw politically than export subsidies; untested."}]
+    source_location: "Policy issues section and summary table, pp. 18-20 (2002 WP)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at policy section and summary table pp. 18-19 of the 2002 WP (protection rewards copycats, domestic-market bias; export subsidies sort performers; credit invites moral hazard)"
+  - finding_id: hausmann2003economic-f3
+    policy_case_id: hausmann2003economic-pc1
+    research_question: "Does promotion without discipline, or discipline without promotion, produce industrial upgrading?"
+    pillar: institutions
+    outcome_id: productivity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "The authors characterise East Asian governments as pairing promotion with discipline (Korea froze credit to poor performers; Taiwan subsidised textile entry then restricted entry and pruned weak firms), Latin American import substitution as promotion with too little discipline, leaving many low-productivity firms, and 1990s openness as discipline without enough promotion to spark new activities."
+    mechanism: "Discipline prunes high-cost entrants; promotion funds discovery; both are needed."
+    conditions: "State capacity to withdraw support from favoured firms."
+    limitations: "Stylised historical comparison drawn from secondary sources; no counterfactual; the authors call it crude."
+    design_features_tested: [{feature: performance_conditionality, result: "Asserted to distinguish East Asian from Latin American outcomes; anecdotal."}]
+    source_location: "Policy issues section, pp. 20-22 (2002 WP)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at pp. 20-21 of the 2002 WP (Korea froze bank credit; Taiwan textiles entry subsidy then restriction and pruning; Latin America promotion without discipline, then discipline without promotion)"
+
+effect_estimates: []

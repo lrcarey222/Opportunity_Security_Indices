@@ -1,0 +1,202 @@
+study:
+  study_id: caselli2020diversification
+  title: "Diversification Through Trade"
+  authors: ["Caselli, Francesco", "Koren, Miklos", "Lisicky, Milan", "Tenreyro, Silvana"]
+  year: 2020
+  journal_or_publisher: "Quarterly Journal of Economics 135(1): 449-502"
+  doi: "10.1093/qje/qjz028"
+  working_paper_id: "NBER w21498; CEP Discussion Paper 1388"
+  url: "https://researchonline.lse.ac.uk/id/eprint/65009/1/dp1388.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CEP Discussion Paper 1388 (August 2015), the version read", url: "https://researchonline.lse.ac.uk/id/eprint/65009/1/dp1388.pdf", relation: earlier_working_paper}
+    - {label: "NBER Working Paper 21498 (2015)", url: "https://doi.org/10.3386/w21498", relation: earlier_working_paper}
+    - {label: "CFM Discussion Paper 2015-18", url: "https://researchonline.lse.ac.uk/id/eprint/86293/1/CFMDP2015-18-Paper.pdf", relation: earlier_working_paper}
+  summary: >-
+    Challenges the view that trade openness raises macroeconomic volatility by increasing specialization. A multi-sector
+    Eaton-Kortum style model with country-wide and sector-specific productivity shocks, with shocks and trade costs
+    backed out from 1972-2007 production and bilateral trade data for 24 countries plus a rest of world, separates two
+    channels. Diversifying sources of supply and demand across countries lowers exposure to domestic shocks; specializing
+    in fewer sectors raises exposure to sector shocks. Lower trade costs since 1972 reduced GDP volatility in about two
+    thirds of countries and modestly raised it in the rest; diversification lowered volatility almost everywhere and
+    usually outweighed the specialization effect. Results are model-based and sensitive to the trade elasticity. For
+    reshoring arguments, the paper implies that autarky-leaning policies can raise rather than lower exposure to shocks
+    when domestic shocks are important.
+  research_designs: [general_equilibrium_model, calibrated_model]
+  primary_design: general_equilibrium_model
+  pillars: [sectors, tools]
+  themes: [resilience]
+  countries: [WLD, USA, GBR, DEU, JPN, KOR, CHN, IND]
+  technologies: [economy_wide, manufacturing_general, agriculture]
+  study_period: "1972-2007"
+  funding_conflicts: "Leverhulme Fellowship (Caselli), ERC starting grants (Koren, Tenreyro); CEP funded by ESRC. Lisicky at the European Commission. No conflicts disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://researchonline.lse.ac.uk/id/eprint/65009/1/dp1388.pdf", "https://api.crossref.org/works/10.1093/qje/qjz028", "https://api.openalex.org/works/doi:10.1093/qje/qjz028"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex/Crossref (QJE 135(1), issue 2020, online Sept 2019; published abstract checked). NBER PDF blocked; read CEP DP 1388 (Aug 2015): abstract, introduction, Section V quantitative results, Tables 1-2, conclusions. Country rows of Table 1 are column-misaligned in text extraction, so only the Average row and text statements were used. Published QJE numbers may differ from the 2015 WP."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Counterfactual is internally consistent within the model; no reduced-form identification."}
+    identification_strategy: {rating: low, note: "Shocks and trade costs are backed out from the model; channels separated by construction."}
+    measurement_quality: {rating: moderate, note: "24-sector production and bilateral trade data; volatility measured as variance of annual growth."}
+    counterfactual_credibility: {rating: moderate, note: "Counterfactual holds trade costs at 1972 levels with the same shock processes; plausible but untestable."}
+    sample_coverage: {rating: moderate, note: "24 countries plus rest of world; agriculture and manufacturing tradables only."}
+    statistical_uncertainty: {rating: low, note: "No standard errors on counterfactual volatility changes."}
+    robustness: {rating: moderate, note: "Qualitative message survives trade elasticity of 2 and 8 (Table 2), but magnitudes move a lot."}
+    external_validity: {rating: moderate, note: "Pre-2008 period; normal-times productivity shocks, not geopolitical cut-offs."}
+    transparency_reproducibility: {rating: moderate, note: "Public data sources; model replicable in principle."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Directly tests whether openness or self-sufficiency lowers exposure to shocks."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Model-based counterfactual, no treated units."}
+    policy_endogeneity: {level: some_concerns, note: "Trade-cost declines are inferred from data and may reflect factors correlated with shock processes."}
+    reverse_causality: {level: not_applicable, note: "Structural counterfactual."}
+    omitted_variables: {level: some_concerns, note: "Financial shocks and services trade excluded; analysis stops in 2007."}
+    pre_trend_violation: {level: not_applicable, note: "No difference-in-differences."}
+    anticipation_effects: {level: not_applicable, note: "Not relevant to the design."}
+    treatment_heterogeneity: {level: high, note: "Effects range from large declines (Ireland, Netherlands) to increases (Greece, Italy); the average hides opposing signs."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "Country-level model."}
+    publication_bias: {level: unclear, note: "Empirical literature on openness and volatility is mixed, as the authors note."}
+    model_dependence: {level: high, note: "Magnitudes hinge on the trade elasticity theta and labour pre-allocation friction."}
+  us_applicability: {rating: moderate, note: "US is in the sample and its net effect is small at the baseline elasticity; the argument applies to reshoring-for-resilience debates but not to coercive cut-offs."}
+
+policy_cases:
+  - policy_case_id: caselli2020diversification-pc1
+    program: "Decline in international trade costs in agriculture and manufacturing since 1972 (counterfactual: 1972 trade costs)"
+    legislation: []
+    instrument_ids: [trade_liberalization]
+    objective: "Not a single programme: the study assesses how the observed fall in trade costs changed GDP volatility."
+    rationales: [supply_chain_resilience]
+    rationale_evidence: "Tests rather than assumes the resilience rationale: finds openness usually lowers volatility, which cuts against using resilience to justify self-sufficiency."
+    barriers: [concentrated_upstream_supply]
+    country: WLD
+    geographic_scale: global
+    technologies: [economy_wide, manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1972-2007"
+    policy_intensity: "Country- and sector-specific trade costs backed out from bilateral trade data"
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: caselli2020diversification-f1
+    policy_case_id: caselli2020diversification-pc1
+    research_question: "Does openness to trade raise or lower countries' exposure to economic shocks?"
+    pillar: sectors
+    outcome_id: disruption_exposure
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "In the model, the fall in trade costs since 1972 lowered GDP volatility in about two thirds of the 25 economies and raised it modestly in the other third, with the largest increases in Greece and Italy."
+    mechanism: "Net of two channels: cross-country diversification lowers volatility, sectoral specialization raises it."
+    conditions: "Country-wide shocks important relative to sector shocks; partners' shocks not too volatile or correlated with domestic shocks."
+    limitations: "Model-based; no standard errors; sensitive to trade elasticity; pre-2008 data; working-paper numbers."
+    design_features_tested: []
+    source_location: "Section V, pp. 35-36; Table 1, p. 38 (CEP DP 1388)"
+    strategic_choices: [partner, secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section V, pp. 35-36 (two thirds decline, one third increase; Greece 14% and Italy 12% largest increases) and Table 1, p. 38"
+  - finding_id: caselli2020diversification-f2
+    policy_case_id: caselli2020diversification-pc1
+    research_question: "Does diversifying sources of supply and demand across countries reduce exposure to shocks?"
+    pillar: sectors
+    outcome_id: disruption_exposure
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "The cross-country diversification channel lowered volatility in nearly 90 percent of countries and was on average larger than the specialization channel."
+    mechanism: "Producers redirect input purchases toward countries with favourable shocks, insuring against domestic shocks."
+    conditions: "Inputs sourced from the lowest-cost supplier after shocks are realized; holds for elasticities of 2, 4 and 8."
+    limitations: "Assumes flexible ex-post sourcing, which conflicts with short-run near-Leontief evidence from disaster studies; no geopolitical correlation of shocks modelled."
+    design_features_tested: []
+    source_location: "Section V, pp. 35-37; Tables 1-2, pp. 38-39 (CEP DP 1388)"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: corrected outcome_id supplier_diversification/effect_sign increase to disruption_exposure/decrease; the paper measures the diversification channel's effect on GDP volatility (lower in nearly 90 percent of countries, Section V, pp. 35-36; Table 1 col. 7), not a change in diversification itself. Text otherwise confirmed."
+  - finding_id: caselli2020diversification-f3
+    policy_case_id: caselli2020diversification-pc1
+    research_question: "Does trade-induced specialization raise volatility?"
+    pillar: sectors
+    outcome_id: disruption_exposure
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Specialization raised volatility in about two thirds of countries (largest in Italy, Spain, the Netherlands and Greece) but lowered it in others such as Austria, India, Norway, South Korea and Sweden; in the UK large diversification and specialization effects roughly cancelled."
+    mechanism: "Specialization raises volatility only when the favoured sectors are volatile or co-move with aggregate shocks."
+    conditions: "Depends on sectoral variances and covariances specific to each country."
+    limitations: "Channels separated by construction inside the model."
+    design_features_tested: []
+    source_location: "Section V, p. 36 (CEP DP 1388)"
+    strategic_choices: [secure, partner]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: caselli2020diversification-e1
+    finding_id: caselli2020diversification-f1
+    outcome_measure: "Variance of annual GDP growth"
+    treatment_measure: "Observed trade costs vs trade costs held at 1972 levels"
+    estimate: -26.8
+    unit: "percent change in volatility (variance), average across countries"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "24 countries plus rest of world"
+    estimation_method: "Calibrated multi-sector stochastic Eaton-Kortum model"
+    specification: "Baseline trade elasticity theta = 4; Table 1 col. 5, Average row"
+    time_horizon: "1972-2007"
+    baseline: "Volatility under 1972 trade costs"
+    geography: WLD
+    technology: economy_wide
+    transferability: "Average masks opposing country signs; WP version, published numbers may differ."
+    source_location: "Table 1, col. 5, Average row, p. 38 (CEP DP 1388)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, col. 5, Average row, p. 38 (-26.8%, theta = 4, 24 countries plus ROW)"
+  - estimate_id: caselli2020diversification-e2
+    finding_id: caselli2020diversification-f2
+    outcome_measure: "Variance of annual GDP growth, diversification channel contribution"
+    treatment_measure: "Observed trade costs vs 1972 trade costs, sectoral shocks muted"
+    estimate: -31.0
+    unit: "percent change in volatility (variance), average across countries"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "24 countries plus rest of world"
+    estimation_method: "Calibrated multi-sector stochastic Eaton-Kortum model"
+    specification: "theta = 4; Table 1 col. 7, Average row; specialization contribution in col. 6 is +4.1%"
+    time_horizon: "1972-2007"
+    baseline: "Volatility under 1972 trade costs"
+    geography: WLD
+    technology: economy_wide
+    transferability: "Model decomposition; WP version."
+    source_location: "Table 1, cols. 6-7, Average row, p. 38 (CEP DP 1388)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, cols. 6-7, Average row, p. 38 (specialization +4.1%, diversification -31.0%)"
