@@ -86,6 +86,11 @@ international coordination and ecosystem instruments), plus 65 items of 2021-202
 IIJA and CHIPS from a second search by law (mostly audits, scoring and early working papers). Paywalled items (58) are requested through RMI Newsroom. Licensed
 full texts obtained this way are read for extraction and are not committed to the repository.
 
+Round 2 (2026-12-11): the 65 citation leads from extraction waves 1-4 that were neither in the corpus nor on list 1 were
+resolved through OpenAlex and Crossref and screened by one AI pass (relevance, duplication, existence). 63 are listed in
+`data/evidence_base/discovery/newsroom_request_list_2.csv` (ids NR2-nnn; summary in `NEWSROOM_REQUEST_LIST_2.md`); 22
+need a Newsroom request.
+
 ## 6. Updating (Phase 6 workflow)
 
 1. Re-run `scripts/51` (the log is appended, so earlier runs stay reproducible); set `OPSI_EB_SEARCH_DATE`.

@@ -29,6 +29,7 @@ categories, quality ratings and claim confidences as provisional.
 | [sectors/](sectors/) | Sector evidence reviews |
 | [RESEARCH_GAPS_AND_PRIORITIES.md](RESEARCH_GAPS_AND_PRIORITIES.md) | What is missing and what to do next |
 | [NEWSROOM_REQUEST_LIST.md](NEWSROOM_REQUEST_LIST.md) | 190 studies to add next (incl. 65 on ARP, IRA, IIJA and CHIPS), with full-text request status (CSV in `data/evidence_base/discovery/`) |
+| [NEWSROOM_REQUEST_LIST_2.md](NEWSROOM_REQUEST_LIST_2.md) | Round-2 request list: 63 screened citation leads (NR2 ids), 22 to request |
 | [IMPLEMENTATION_REPORT.md](IMPLEMENTATION_REPORT.md) | What was built in v0.1.0 |
 
 ## Running it
