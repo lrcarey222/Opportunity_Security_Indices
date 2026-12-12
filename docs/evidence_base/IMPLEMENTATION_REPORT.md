@@ -153,3 +153,15 @@ holes are production support (price floors, CfDs, revenue guarantees), construct
   (51% of solar additions inframarginal), disruption effects and project completion now cite estimates. None is
   model-ready.
 * **Instrument review:** section 9 (waves 2-3 updates) was appended to `INSTRUMENT_EFFECTIVENESS_REVIEW.md` on 2026-12-11.
+
+## 10. Update 2026-12-11: wave 4 (remaining free items)
+
+* 17 more studies, all read in full text. The corpus now has **194 studies**, 229 policy cases, 805 findings and 429
+  estimates. Most of the new studies are null or contradictory citation leads, plus a few US policy items (GAO on Buy
+  America waivers, CRS on 45X, the BIS Section 232 report on transformers, and a paper on the IRA's electoral
+  returns). The checker confirmed all 45 estimates it reviewed.
+* Four priority-2 items thought to be missing were already in the corpus under different titles.
+* 58 new claim links are listed in `NEIS_CLAIM_ASSESSMENT.md` ("Changes after wave 4"). Four contradict a claim: C02
+  (Aitken and Harrison), C10 (Neumark and Kolko, twice) and C05 (Lach). Confidence levels were not re-assessed.
+* Everything on the request list with a free copy is now extracted. What remains is the 33 Newsroom requests, 2 items
+  marked "Check", the leads, and the OpenAlex backlog.

@@ -1,0 +1,303 @@
+study:
+  study_id: lu2019place
+  title: "Place-Based Policies, Creation, and Agglomeration Economies: Evidence from China's Economic Zone Program"
+  authors: ["Lu, Yi", "Wang, Jin", "Zhu, Lianming"]
+  year: 2019
+  journal_or_publisher: "American Economic Journal: Economic Policy"
+  doi: "10.1257/pol.20160272"
+  working_paper_id: ""
+  url: "https://cep.hkust.edu.hk/sites/default/files/publications_media/full_paper/Place-Based%20Policies%2C%20Creation%2C%20and%20Agglomeration%20Economies%20Evidence%20from%20China%E2%80%99s%20Economic%20Zone%20Program.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "SSRN working paper 2635851 (2015)", url: "https://doi.org/10.2139/ssrn.2635851", relation: earlier_working_paper}
+    - {label: "Online appendix (AEA)", url: "https://www.aeaweb.org/doi/10.1257/pol.20160272.appx", relation: companion_document}
+    - {label: "HKUST IEMS Thought Leadership Brief 34 (2019)", url: "https://iems.ust.hk/assets/publications/thought-leadership-briefs/2019/tlb34/wang-place-based-policies-lessons-china-economic-zone-hkustiems-tlb34.pdf", relation: summary}
+  summary: >-
+    Evaluates the 2005-2008 wave of Chinese provincial and national economic zones, which offered corporate tax
+    reductions, duty exemptions, discounted land and priority bank lending, using geocoded 2004 and 2008 economic
+    censuses of all manufacturing firms merged with zone boundaries at village level. Village- and county-level
+    difference-in-differences, a boundary-discontinuity DiD and ring-based spillover tests find large two-year
+    increases in capital, employment, output and firm counts in zone villages, with small productivity and wage
+    gains. Most of the gain comes from firm entry and exit rather than growth of incumbents, and the authors
+    caution that some new entrants may be relocations from elsewhere, which the local spillover tests cannot
+    rule out. A back-of-the-envelope calculation that counts local profit and wage gains against forgone corporate
+    tax finds positive net benefits. Effects are larger in capital-intensive industries, matching the capital
+    subsidy design; better market access does not raise effects.
+  research_designs: [difference_in_differences, regression_discontinuity, event_study, observational_regression]
+  primary_design: difference_in_differences
+  pillars: [tools, institutions]
+  themes: [place_based, additionality]
+  countries: [CHN]
+  technologies: [manufacturing_general]
+  study_period: "2004-2008"
+  funding_conflicts: "Hong Kong Research Grants Council, HKUST IEMS, JSPS KAKENHI and Osaka University ISER research grants; no conflicts stated in the paper (author disclosure statements on the AEA page not read)."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1257/pol.20160272", "https://cep.hkust.edu.hk/publications-media/place-based-policies-creation-and-agglomeration-economies-evidence-from-chinas", "https://cep.hkust.edu.hk/sites/default/files/publications_media/full_paper/Place-Based%20Policies%2C%20Creation%2C%20and%20Agglomeration%20Economies%20Evidence%20from%20China%E2%80%99s%20Economic%20Zone%20Program.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Located via OpenAlex and web search. Read the published AEJ: Policy typeset PDF hosted by the HKUST Center for Economic Development (the link in the batch list pointed to the online appendix only): abstract and introduction (pp. 325-329), Section I background (pp. 329-330), Table 3 (p. 342), Table 5 (p. 346), spillover discussion (pp. 346-347), Table 7 and decomposition text (pp. 349-350), Tables 8-9 and Section VI (pp. 350-351), conclusions (pp. 354-355). Table 10 heterogeneity not read in detail; the heterogeneity finding relies on the introduction and conclusions text."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Village-level DiD with county-year fixed effects, BD-DD at zone boundaries and pre-trend tests; zone siting is still a government choice."}
+    identification_strategy: {rating: moderate, note: "Comparison of zone villages with non-zone villages in the same county; boundary design strengthens it, but selection of zone locations is not exogenous."}
+    measurement_quality: {rating: high, note: "Full manufacturing census geocoded to villages; productivity and wages from ASIF (above-scale firms only)."}
+    counterfactual_credibility: {rating: moderate, note: "Nearby non-zone villages may lose firms to zones; ring tests address local but not long-distance relocation."}
+    sample_coverage: {rating: high, note: "All manufacturing firms; the 2005-2008 wave covers about 42 percent of Chinese zones."}
+    statistical_uncertainty: {rating: high, note: "County-clustered SEs reported; main coefficients precise."}
+    robustness: {rating: moderate, note: "Village, county and BD-DD estimates agree; cost-benefit numbers rest on a single back-of-the-envelope method."}
+    external_validity: {rating: low, note: "Chinese zones bundled tax, land, credit and administrative reform under local-official promotion incentives; short two-year horizon."}
+    transparency_reproducibility: {rating: moderate, note: "Census and ASIF data are restricted-access in China; methods described in detail."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Direct test of whether zone gains reflect new activity or reallocation, relevant to place-based coordination claims."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Zones placed by governments, likely in villages with growth potential; covariate-by-year controls and pre-trends address observables."}
+    policy_endogeneity: {level: some_concerns, note: "Officials' careers tied to zone performance; siting may anticipate growth."}
+    reverse_causality: {level: low, note: "Zone establishment precedes measured outcomes."}
+    omitted_variables: {level: some_concerns, note: "Concurrent infrastructure and land conversion bundled with zones cannot be separated."}
+    pre_trend_violation: {level: low, note: "Parallel pre-trends shown at county level with ASIF data (Figure 2)."}
+    anticipation_effects: {level: unclear, note: "Not discussed in sections read."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects concentrated in capital-intensive industries; average masks variation."}
+    spillovers_to_controls: {level: high, note: "Net entry drives most gains and the authors concede new entrants may be relocations from other regions; this would inflate local estimates and the cost-benefit."}
+    survivorship_bias: {level: low, note: "Census captures entry and exit explicitly."}
+    publication_bias: {level: unclear, note: "Not assessable from a single study."}
+    model_dependence: {level: some_concerns, note: "Cost-benefit uses estimated profit and wage effects to build counterfactuals and counts only tax forgone as cost (land discounts and infrastructure excluded)."}
+  us_applicability: {rating: low, note: "Developing-economy zones with weak baseline institutions and bundled reforms; lessons for US place-based industrial policy are indirect."}
+
+policy_cases:
+  - policy_case_id: lu2019place-pc1
+    program: "China's 2005-2008 wave of provincial and national special economic zones"
+    legislation: []
+    instrument_ids: [industrial_park_sez, place_based_incentive]
+    objective: "Raise investment, employment and output and attract advanced industry to designated areas."
+    rationales: [coordination_failure, knowledge_spillovers]
+    rationale_evidence: "Agglomeration economies are the stated rationale; the study finds small productivity and wage gains consistent with agglomeration but does not isolate an externality."
+    barriers: [high_cost_of_capital, infrastructure_constraint, regulatory_uncertainty, limited_access_to_finance]
+    country: CHN
+    geographic_scale: local
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Zones aimed to attract technologically advanced facilities into lagging regions."
+    implementation_period: "2005-2008"
+    policy_intensity: "Corporate income tax 15-24 percent vs 33 percent standard for eligible firms; land fees discounted (e.g. 25-35 percent of regular fee for high-tech firms in Guizhou); estimated tax forgone 55.8 billion RMB over 2006-2008 (Table 9)."
+    eligibility: "Firms locating in designated zones; largest benefits for foreign, high-tech and export-oriented firms."
+    conditionality: "Tax rates and land discounts conditional on firm type (export-oriented, technologically advanced)."
+    design_features: [geographic_restriction, eligibility, generosity]
+    complementary_policies: "Customs duty exemptions, bank loan priority, zone infrastructure and administrative reform."
+    institutional_arrangements: "Zone administration committees with delegated powers over approval, land, tax and finance; local officials' promotion tied to zone performance."
+
+findings:
+  - finding_id: lu2019place-f1
+    policy_case_id: lu2019place-pc1
+    research_question: "Do place-based zone programmes raise investment, employment and output in targeted areas?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Two years after designation, zone villages had substantially higher capital, employment, output and firm counts than non-zone villages in the same counties, with similar results in county-level and boundary-discontinuity estimates."
+    mechanism: "Tax, land and credit subsidies lower the cost of locating and investing in the zone."
+    conditions: "Chinese 2005-2008 zone wave; short-run (two-year) local effect."
+    limitations: "Local relative effect; zone siting is not random; does not measure national net creation."
+    design_features_tested: [{feature: geographic_restriction, result: "Large local gains inside zone boundaries relative to adjacent areas."}]
+    source_location: "Table 3, panel B, p. 342; Table 5, p. 346; introduction p. 327"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: lu2019place-f2
+    policy_case_id: lu2019place-pc1
+    research_question: "Do zone gains come from new activity or from incumbent firms growing?"
+    pillar: tools
+    outcome_id: firm_entry_exit
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Most of the zone effect came through net firm entry (around 80 percent of capital and employment gains and 90 percent of output gains); incumbent firms improved little. The authors caution that some newly born firms may be relocations of investment that would have occurred elsewhere."
+    mechanism: "Zones attract new establishments rather than upgrading existing ones."
+    conditions: "Census decomposition of village-level effects, 2004 vs 2008."
+    limitations: "Cannot distinguish genuinely new firms from relocated investment decisions; local spillover tests only cover nearby villages."
+    design_features_tested: []
+    source_location: "Table 7, panel A, p. 350; Section V text p. 349; conclusions p. 354"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: lu2019place-f3
+    policy_case_id: lu2019place-pc1
+    research_question: "Do zones generate agglomeration productivity gains?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Zone villages show small increases in average productivity and wage rates, which the authors read as agglomeration economies; the gains are small relative to the input expansion and in the decomposition arise from net entry, with negligible within-firm improvement."
+    mechanism: "Composition of entering firms and possible agglomeration externalities."
+    conditions: "ASIF data covering above-scale firms; one to two years after designation."
+    limitations: "Productivity measured only for above-scale firms; the total productivity effect in the decomposition sample is imprecise; composition effects are not externalities."
+    design_features_tested: []
+    source_location: "Table 3, cols. 5-6, p. 342; Table 7, panel B, p. 350"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: lu2019place-f4
+    policy_case_id: lu2019place-pc1
+    research_question: "Do zones simply displace activity from neighbouring areas?"
+    pillar: tools
+    outcome_id: investment_displacement
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Ring and spillover analyses find negligible effects on capital, employment, output and firm counts in non-zone villages near zones, so the local estimates are not driven by nearby displacement; small spillovers appear only for productivity and wages."
+    mechanism: "If zones drew firms from adjacent villages, neighbours would decline; a null here (no local displacement) is favourable to the zone objective."
+    conditions: "Spillovers tested within counties and concentric rings around zones."
+    limitations: "Says nothing about relocation from distant regions or about national net creation."
+    design_features_tested: []
+    source_location: "Table 6, p. 346; text pp. 346-347"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: lu2019place-f5
+    policy_case_id: lu2019place-pc1
+    research_question: "Do the benefits of zone programmes exceed their fiscal cost?"
+    pillar: tools
+    outcome_id: net_fiscal_cost
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: modelled
+    principal_result: "A back-of-the-envelope calculation that treats estimated local gains in corporate profits and wage bills as benefits and forgone corporate tax as the cost finds discounted net benefits over 2006-2008."
+    mechanism: "Local profit and wage gains exceed tax expenditure."
+    conditions: "Three-year window, 3 percent discount rate, Busso-Gregory-Kline style accounting."
+    limitations: "Counts local gains that may be relocated from elsewhere as benefits; excludes land discounts, infrastructure spending and credit subsidies from costs; no general-equilibrium accounting."
+    design_features_tested: []
+    source_location: "Table 9, p. 351; Section VI pp. 350-351"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: lu2019place-f6
+    policy_case_id: lu2019place-pc1
+    research_question: "Which industries and places benefit most from zone programmes?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Zone benefits are larger for capital-intensive industries, consistent with subsidies aimed at capital investment, while zones with better market potential or access do not show significantly larger effects."
+    mechanism: "Instrument design (capital subsidies) shapes which industries respond."
+    conditions: "Heterogeneity interactions with industry and zone characteristics."
+    limitations: "Heterogeneity splits are not separately identified; Table 10 not read in detail, so this rests on the authors' summary in the introduction and conclusions."
+    design_features_tested: [{feature: targeting_precision, result: "Capital subsidies benefited capital-intensive industries more than labour-intensive ones."}]
+    source_location: "Section VII summary, introduction p. 328; conclusions pp. 354-355; Table 10, p. 352"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: lu2019place-e1
+    finding_id: lu2019place-f1
+    outcome_measure: "log capital at village level"
+    treatment_measure: "SEZ x post 2006"
+    estimate: 0.579
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.034
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "119,898 village-years; 580 county clusters"
+    estimation_method: "Village-level difference-in-differences with village and county-year fixed effects and covariates x year"
+    specification: "Table 3, panel B, col. 1 (census 2004 and 2008)"
+    time_horizon: "Two years after zone establishment"
+    baseline: "Non-zone villages in the same counties"
+    geography: CHN
+    technology: manufacturing_general
+    transferability: "Local relative effect; includes relocated investment."
+    source_location: "Table 3, panel B, col. 1, p. 342"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 3, panel B, col. 1, p. 342 (0.579, SE 0.034; 119,898 obs, 580 clusters)"
+  - estimate_id: lu2019place-e2
+    finding_id: lu2019place-f1
+    outcome_measure: "log employment at village level"
+    treatment_measure: "SEZ x post 2006"
+    estimate: 0.345
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.028
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "119,898 village-years; 580 county clusters"
+    estimation_method: "As e1"
+    specification: "Table 3, panel B, col. 2"
+    time_horizon: "Two years after zone establishment"
+    baseline: "Non-zone villages in the same counties"
+    geography: CHN
+    technology: manufacturing_general
+    transferability: "Local relative effect."
+    source_location: "Table 3, panel B, col. 2, p. 342"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 3, panel B, col. 2, p. 342 (0.345, SE 0.028)"
+  - estimate_id: lu2019place-e3
+    finding_id: lu2019place-f2
+    outcome_measure: "log capital, net-entry component"
+    treatment_measure: "SEZ x post 2006"
+    estimate: 0.485
+    unit: "log points (of a total effect of 0.579)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.038
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "Village-level census 2004 and 2008"
+    estimation_method: "Decomposition of the DiD effect into within-firm and net-entry components"
+    specification: "Table 7, panel A, col. 3; within-firm component 0.129 (0.015)"
+    time_horizon: "Two years after zone establishment"
+    baseline: "Non-zone villages"
+    geography: CHN
+    technology: manufacturing_general
+    transferability: "Net entry may include relocated firms."
+    source_location: "Table 7, panel A, p. 350"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 7, panel A, col. 3, p. 350 (net entry 0.485, SE 0.038; within 0.129, SE 0.015)"
+  - estimate_id: lu2019place-e4
+    finding_id: lu2019place-f3
+    outcome_measure: "log productivity (ACF TFP, employment-weighted village average)"
+    treatment_measure: "SEZ x post 2006"
+    estimate: 0.015
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.007
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "43,830 village-years; 405 county clusters"
+    estimation_method: "As e1, ASIF data 2004-2007"
+    specification: "Table 3, panel B, col. 5"
+    time_horizon: "About one year after zone establishment"
+    baseline: "Non-zone villages in the same counties"
+    geography: CHN
+    technology: manufacturing_general
+    transferability: "Above-scale firms only."
+    source_location: "Table 3, panel B, col. 5, p. 342"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 3, panel B, col. 5, p. 342 (0.015, SE 0.007; 43,830 obs, 405 clusters, ASIF 2004-2007)"

@@ -1,0 +1,241 @@
+study:
+  study_id: gao2023federal
+  title: "Federal Contracting: Opportunities Exist to Improve the Reporting of Waivers to Domestic Preference Laws"
+  authors: ["U.S. Government Accountability Office"]
+  year: 2023
+  journal_or_publisher: "U.S. Government Accountability Office, GAO-24-106166"
+  doi: ""
+  working_paper_id: "GAO-24-106166"
+  url: "https://www.gao.gov/products/gao-24-106166"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    IIJA-mandated performance audit of madeinamerica.gov, the public website on which federal agencies must report waivers
+    of Buy American and other domestic-preference requirements for procurement and federal financial assistance. GAO
+    finds that by June 2023 seventeen agencies had reported about 745 proposed and final waivers, overwhelmingly
+    procurement nonavailability waivers, many for laboratory equipment. The reporting system is incomplete and
+    error-prone: some waivers were never posted, a duplicate could not be removed, agencies cannot correct records, one of
+    seven waiver types (unreasonable-cost procurement waivers) cannot yet be reported, and no post-award audit results are
+    posted. OMB and GSA lack an agreement on further development and any metrics of effectiveness. The report documents
+    administrative capacity, not the economic effects of domestic-content rules; it implies that the cost and frequency of
+    domestic-preference waivers cannot yet be measured reliably from official data.
+  research_designs: [government_audit_evaluation, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools]
+  themes: [political_economy]
+  countries: [USA]
+  technologies: [manufacturing_general]
+  study_period: "November 2021 - June 2023 (audit August 2022 - December 2023)"
+  funding_conflicts: "Congressional audit agency; review mandated by the Infrastructure Investment and Jobs Act. OMB generally disagreed with or did not comment on seven of the nine recommendations."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.gao.gov/products/gao-24-106166"
+    - "https://www.gao.gov/assets/gao-24-106166.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Located via the batch link. Direct curl of the GAO page returned a block page, so the full report PDF was retrieved with the WebFetch tool and converted with pdftotext. Read the Highlights page, Table 3 and pp. 12-17, and the conclusions and recommendations (pp. 25-27). Table 3 column layout was garbled by text extraction, so only the total and the nonavailability row, both confirmed in the text, are recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Descriptive audit; no effect claimed."}
+    identification_strategy: {rating: not_applicable, note: "No causal design."}
+    measurement_quality: {rating: moderate, note: "Counts come from the website itself, which GAO shows is incomplete and may include duplicates."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: moderate, note: "All waivers on the website plus interviews with the five agencies reporting about 85 percent of waivers; unreported waivers outside those agencies unknown."}
+    statistical_uncertainty: {rating: not_applicable, note: "Counts, not estimates."}
+    robustness: {rating: not_applicable, note: "Not applicable to an audit."}
+    external_validity: {rating: moderate, note: "Specific to early madeinamerica.gov implementation; later BABA guidance and system changes may have fixed some gaps."}
+    transparency_reproducibility: {rating: high, note: "Methodology appendix (pp. 32-34) and agency comments published."}
+    conflicts_of_interest: {rating: high, note: "No concern identified; independent legislative-branch auditor."}
+    neis_relevance: {rating: moderate, note: "Bears on monitoring capacity for domestic-content conditions, not on their economic effects."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Agencies selected for interview because they used the most waivers."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimated."}
+    reverse_causality: {level: not_applicable, note: "No effect estimated."}
+    omitted_variables: {level: not_applicable, note: "No effect estimated."}
+    pre_trend_violation: {level: not_applicable, note: "No effect estimated."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimated."}
+    treatment_heterogeneity: {level: not_applicable, note: "No effect estimated."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Only waivers that reached the website are counted; missing waivers were found only at interviewed agencies."}
+    publication_bias: {level: low, note: "Statutorily mandated report."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "Directly about US domestic-preference (Buy American / BABA) waiver administration."}
+
+policy_cases:
+  - policy_case_id: gao2023federal-pc1
+    program: "Made in America Office / GSA madeinamerica.gov public reporting of waivers to Buy American and other domestic-preference laws"
+    legislation: ["IIJA BABA", "Buy American Act", "EO 14005"]
+    instrument_ids: [local_content_requirement, public_procurement]
+    objective: "Make agency use of domestic-preference waivers transparent and send demand signals to domestic producers who might meet agency needs"
+    rationales: [supply_chain_resilience, distributional_regional]
+    rationale_evidence: "Assumed by statute; GAO cites long-run decline in US manufacturing share but does not assess the rationale."
+    barriers: [demand_uncertainty, weak_supplier_ecosystem]
+    country: USA
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Waived items (laboratory equipment, freight containers, circuit-breaker components) are often not available domestically."
+    implementation_period: "2021-2023"
+    policy_intensity: ""
+    eligibility: "All covered executive agencies for procurement and federal financial assistance waivers"
+    conditionality: "Procurement waiver requests must be posted for at least 15 days of public comment before a contract waiver can be granted"
+    design_features: [domestic_content, administrative_burden, review_mechanism]
+    complementary_policies: "BABA domestic-content procurement preference for infrastructure grants (IIJA); OMB waiver review by the Made in America Office."
+    institutional_arrangements: "GSA builds and runs the website; OMB sets guidance and reviews waivers; agencies report and are responsible for post-award audits."
+
+findings:
+  - finding_id: gao2023federal-f1
+    policy_case_id: gao2023federal-pc1
+    research_question: "Can the use of domestic-preference waivers be measured from official reporting?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "The waiver register is incomplete and uncorrectable: 15 Defense Logistics Agency procurement waivers from 2022 were never posted, a duplicated Interior waiver could not be removed by the agency, agencies have no procedure or ability to correct records, and only 17 of 26 agencies had active links for financial-assistance waivers."
+    mechanism: "OMB accepts nonavailability waivers only pre-award, so post-award waivers fall outside the system; agencies feel burdened by double reporting."
+    conditions: "As of June 2023; early implementation of the IIJA website requirement."
+    limitations: "Errors were identified mainly at five high-use agencies; the full extent of missing waivers is unknown."
+    design_features_tested: [{feature: review_mechanism, result: "Required post-award audits for errors and violations were not posted by any agency and OMB had issued no guidance on how to do so."}]
+    source_location: "pp. 12-17; Highlights page"
+    strategic_choices: [secure, catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gao2023federal-f2
+    policy_case_id: gao2023federal-pc1
+    research_question: "What do reported domestic-preference waivers show about domestic supply gaps?"
+    pillar: tools
+    outcome_id: procurement_efficiency
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Most reported waivers were procurement nonavailability waivers, and more than half covered laboratory equipment and supplies; others covered medical equipment, freight containers, weapon components and circuit-breaker parts. Health and Human Services alone reported about 30 percent, and five departments almost 85 percent."
+    mechanism: "Frequent nonavailability waivers indicate items for which domestic sources are absent at acceptable terms, which domestic-content rules alone do not create."
+    conditions: "Waivers reported on madeinamerica.gov through June 2023; counts may include duplicates."
+    limitations: "Counts of waivers, not their dollar value; no measure of price premia or of new domestic supply induced."
+    design_features_tested: []
+    source_location: "Table 3, p. 13; text pp. 13-14"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gao2023federal-f3
+    policy_case_id: gao2023federal-pc1
+    research_question: "Is the cost of domestic-preference requirements visible in official data?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Agencies could not report unreasonable-cost procurement waivers, the waiver type that records when domestic goods are too expensive, because OMB had not approved the reporting form or set a date; the Defense Logistics Agency nonetheless described using waivers for shipping containers on cost grounds."
+    mechanism: "Missing reporting capability means the price premium of domestic-preference rules goes unrecorded in the transparency system."
+    conditions: "As of June 2023."
+    limitations: "Status may have changed after the audit; GAO does not estimate cost premia."
+    design_features_tested: [{feature: domestic_content, result: "The cost side of domestic-content preferences was not observable through the mandated reporting system."}]
+    source_location: "p. 14 (Actions Remaining); p. 13 (shipping-container example); Recommendation 3, p. 26"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gao2023federal-f4
+    policy_case_id: gao2023federal-pc1
+    research_question: "Do implementing agencies have the governance to judge whether the transparency tool works?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "OMB and GSA had not agreed on future website development or resources and had no performance goals or metrics on whether the site reaches domestic suppliers; GAO made nine recommendations, and OMB generally disagreed with or did not comment on its seven."
+    mechanism: "Split responsibility between OMB and GSA without a memorandum of understanding or metrics stalls development."
+    conditions: "December 2023."
+    limitations: "Assessment of process, not of outcomes for domestic producers."
+    design_features_tested: [{feature: review_mechanism, result: "No metrics existed to assess whether waiver transparency sends demand signals to domestic producers."}]
+    source_location: "pp. 22-27; Highlights page"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: gao2023federal-e1
+    finding_id: gao2023federal-f2
+    outcome_measure: "Domestic-preference waivers reported on madeinamerica.gov (proposed and final)"
+    treatment_measure: "Federal agencies reporting waivers since November 2021"
+    estimate: 745
+    unit: "waivers (count; may include duplicates)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "17 reporting agencies"
+    estimation_method: "Count of website records"
+    specification: ""
+    time_horizon: "November 2021 - June 2023"
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 3, p. 13; Highlights page"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 3, p. 13 (total 745) and Highlights page (17 agencies, June 2023)"
+  - estimate_id: gao2023federal-e2
+    finding_id: gao2023federal-f2
+    outcome_measure: "Procurement nonavailability waivers reported"
+    treatment_measure: "Federal agencies reporting waivers since November 2021"
+    estimate: 638
+    unit: "waivers (count); 86 percent of total"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "745 reported waivers"
+    estimation_method: "Count of website records"
+    specification: ""
+    time_horizon: "November 2021 - June 2023"
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 3, p. 13; 86 percent stated in text p. 13"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 3, p. 13 (nonavailability 638, 86 percent) and text p. 13"
+  - estimate_id: gao2023federal-e3
+    finding_id: gao2023federal-f1
+    outcome_measure: "Procurement waivers used in 2022 but missing from the website"
+    treatment_measure: "Defense Logistics Agency post-award nonavailability waivers"
+    estimate: 15
+    unit: "waivers (count)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Five interviewed agencies"
+    estimation_method: "Agency interviews"
+    specification: ""
+    time_horizon: "2022"
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "p. 14, first bullet under Actions Remaining"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at p. 14, first bullet under Actions Remaining (15 DLA waivers used in 2022)"

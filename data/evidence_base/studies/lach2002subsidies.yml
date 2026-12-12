@@ -1,0 +1,289 @@
+study:
+  study_id: lach2002subsidies
+  title: "Do R&D Subsidies Stimulate or Displace Private R&D? Evidence from Israel"
+  authors: ["Lach, Saul"]
+  year: 2002
+  journal_or_publisher: "The Journal of Industrial Economics 50(4): 369-390"
+  doi: "10.1111/1467-6451.00182"
+  working_paper_id: "NBER w7943"
+  url: "https://www.nber.org/papers/w7943"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 7943 (October 2000); also SSRN 240228", url: "https://www.nber.org/papers/w7943", relation: earlier_working_paper}
+  summary: >-
+    Tests whether Israeli Office of the Chief Scientist (OCS) R&D grants, which matched firm spending one-for-one on approved
+    project budgets and were repaid by royalties on commercial success, added to or displaced company-financed R&D in
+    manufacturing firms in 1990-95. Simple and pooled difference-in-differences estimates on the few firms switching into
+    support are negative in the first year and imprecise; adding a lag shows first-year displacement reversing, with a net
+    effect near zero. A dynamic panel GMM model gives a positive long-run response, but well below the dollar-for-dollar
+    matching rule, which the author attributes to support for projects that would have gone ahead anyway and to firms
+    cutting unsupported projects. The working paper finds no significant difference by firm size; the published version, per
+    its abstract, reverses this, reporting large stimulus at small firms, a negative insignificant effect at large firms and an
+    insignificant average because large firms receive most of the money. Conclusions are sensitive to specification and version.
+  research_designs: [difference_in_differences, observational_regression, descriptive_statistics]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [additionality]
+  countries: [ISR]
+  technologies: [manufacturing_general, electronics]
+  study_period: "1990-1995"
+  funding_conflicts: "None stated in the working paper; data compiled with the Israel Central Bureau of Statistics. The author thanks Bank of Israel staff for comments."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://www.nber.org/system/files/working_papers/w7943/w7943.pdf"
+    - "https://api.openalex.org/works/doi:10.1111/1467-6451.00182"
+    - "https://api.crossref.org/works/10.1111/1467-6451.00182"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Located via OpenAlex (DOI and NBER OA copy). Read the NBER WP 7943 (Oct 2000) full text via pdftotext: abstract, introduction, Tables 2, 5, 9, 10, 12 and the conclusions; page numbers are the WP's printed numbers. The published JIE 2002 version is paywalled and was not read; its abstract (Crossref/OpenAlex) reports a firm-size split that differs from the WP. Findings f1-f4 and all estimates come from the WP; f5 is from the published abstract only."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Selection into OCS support is non-random; DID relies on very few switchers and GMM on internal lag instruments."}
+    identification_strategy: {rating: low, note: "No external source of variation; identification from firm fixed effects, timing and lagged levels."}
+    measurement_quality: {rating: moderate, note: "CBS R&D survey data separate subsidised from company-financed R&D; subsidy recorded as received, not approved."}
+    counterfactual_credibility: {rating: low, note: "Non-supported R&D firms differ in size and R&D intensity; author notes DID assumptions are restrictive."}
+    sample_coverage: {rating: moderate, note: "About 165-195 R&D-performing manufacturing firms a year; excludes services and software."}
+    statistical_uncertainty: {rating: low, note: "DID estimates are imprecise; GMM net effects marginally significant (p 0.02-0.06)."}
+    robustness: {rating: low, note: "Sign and significance change across DID, lagged DID, GMM, and between WP and published versions."}
+    external_validity: {rating: low, note: "Israel 1990s, OCS-specific repayable matching grants, skewed to 25-30 large firms."}
+    transparency_reproducibility: {rating: moderate, note: "Specifications and instruments documented; confidential CBS microdata."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Classic additionality test for R&D grants and firm-size targeting."}
+  bias_risks:
+    selection_bias: {level: high, note: "OCS chooses projects; author notes bureaucrats may fund projects with high private returns."}
+    policy_endogeneity: {level: some_concerns, note: "Subsidy levels respond to firm R&D plans."}
+    reverse_causality: {level: some_concerns, note: "Firms planning more R&D apply for more support; GMM attempts to address."}
+    omitted_variables: {level: some_concerns, note: "Firm fixed effects and size controls only."}
+    pre_trend_violation: {level: unclear, note: "No pre-trend tests; few switchers per year."}
+    anticipation_effects: {level: some_concerns, note: "Firms may adjust R&D while applications are pending."}
+    treatment_heterogeneity: {level: high, note: "Firm-size effects differ between WP and published version."}
+    spillovers_to_controls: {level: some_concerns, note: "Subsidised firms compete with others for scarce R&D labour, which the author flags."}
+    survivorship_bias: {level: some_concerns, note: "Firms that stop R&D drop out of log specifications."}
+    publication_bias: {level: some_concerns, note: "Published version reports a different headline than the WP."}
+    model_dependence: {level: high, note: "Results hinge on lag structure, instrument set and log-log form."}
+  us_applicability: {rating: low, note: "Small open economy with repayable grants; useful for SBIR/ATP-style matching-grant design questions but not directly transferable."}
+
+policy_cases:
+  - policy_case_id: lach2002subsidies-pc1
+    program: "Office of the Chief Scientist (Ministry of Industry and Trade) R&D project grants, Israel"
+    legislation: []
+    instrument_ids: [applied_rd_grant]
+    objective: "Raise company-financed and total industrial R&D in Israeli manufacturing"
+    rationales: [knowledge_spillovers, financial_market_failure]
+    rationale_evidence: "Assumed from the standard appropriability and capital-market arguments; not tested."
+    barriers: [technical_uncertainty, limited_access_to_finance]
+    country: ISR
+    geographic_scale: national
+    technologies: [manufacturing_general, electronics]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1990-1995 (sample period)"
+    policy_intensity: "Most grants cover 50 percent of the approved project R&D budget; subsidised R&D was 48-63 percent of company-financed R&D among supported firms (Table 2)"
+    eligibility: "Firms intending to export part of the output of the R&D project; project-by-project applications"
+    conditionality: "Firm matches the grant; repaid through royalties if the project is commercially successful"
+    design_features: [generosity, eligibility, firm_size, risk_sharing]
+    complementary_policies: ""
+    institutional_arrangements: "Office of the Chief Scientist approves projects case by case"
+
+findings:
+  - finding_id: lach2002subsidies-f1
+    policy_case_id: lach2002subsidies-pc1
+    research_question: "Do R&D grants add to company-financed R&D?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "In the working-paper dynamic panel GMM model, OCS subsidies raise long-run company-financed R&D, with a long-run elasticity of about 0.22, about 41 cents of extra private R&D per subsidy dollar at the sample means."
+    mechanism: "Know-how and reputation from subsidised projects raise future own-funded R&D."
+    conditions: "Israeli manufacturing, 1992-95 GMM sample of 143 firms; effect builds over two years."
+    limitations: "Internal-instrument GMM; Sargan test marginal for one instrument set; the published version reports an insignificant average effect."
+    design_features_tested: []
+    source_location: "NBER WP 7943, Table 12 cols. 2-3, p. 30; text pp. 30-31"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: lach2002subsidies-f2
+    policy_case_id: lach2002subsidies-pc1
+    research_question: "Do R&D grants add to company-financed R&D in the short run?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Difference-in-differences estimates for firms entering support are mostly negative (about -19 percent pooled) but insignificant; adding a lag shows first-year displacement of around 30 percent reversed the next year, leaving no significant net change."
+    mechanism: "Firms use grant money in place of own funds while subsidised projects start slowly, then add own funds as they ramp up."
+    conditions: "Very few firms switch into support in any year (2 to 11)."
+    limitations: "Small number of transitions; covariate imbalance; DID cannot model dynamics."
+    design_features_tested: []
+    source_location: "NBER WP 7943, Table 9 p. 23; Table 10 and text pp. 24-25"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: lach2002subsidies-f3
+    policy_case_id: lach2002subsidies-pc1
+    research_question: "Why is additionality below the matching rate?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "The positive effect is well below what one-for-one matching would imply; the author attributes the shortfall to grants for projects firms would have done anyway and to firms closing or slowing unsupported projects once a grant is won."
+    mechanism: "Partial inframarginality plus portfolio reallocation under scarce R&D labour and liquidity limits."
+    conditions: "Applies to project-level matching grants awarded to firms with existing R&D portfolios."
+    limitations: "Channels inferred from model restrictions (footnote 29), not measured directly."
+    design_features_tested:
+      - {feature: generosity, result: "Matching at 50 percent of project budgets did not yield dollar-for-dollar private additions."}
+    source_location: "NBER WP 7943, p. 31 and footnote 29; conclusions p. 32"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: lach2002subsidies-f4
+    policy_case_id: lach2002subsidies-pc1
+    research_question: "Does additionality differ by firm size?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "In the working paper, equal effects for large and small firms cannot be rejected (p = 0.17), and because large firms have lower subsidy ratios their per-dollar response is larger (about 58 cents); the largest 25-30 firms receive about 70-80 percent of all subsidies and firms under 100 workers at most 12 percent."
+    mechanism: "Concentration of grants means programme performance rests on a few large recipients."
+    conditions: "Working-paper specification only; contradicted by the published version (f5)."
+    limitations: "Firm-size interaction imprecise; result not robust across versions."
+    design_features_tested:
+      - {feature: firm_size, result: "No significant size difference in the WP; published version reports the opposite pattern."}
+    source_location: "NBER WP 7943, Table 5 p. 16; p. 31"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: lach2002subsidies-f5
+    policy_case_id: lach2002subsidies-pc1
+    research_question: "Does additionality differ by firm size?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "The published 2002 version, per its abstract, finds subsidies greatly stimulated own R&D at small firms but had a negative, insignificant effect at large firms; because most money goes to large firms the average effect is small and statistically insignificant."
+    mechanism: "Grants to large firms largely inframarginal; small firms more finance-constrained."
+    conditions: "Israeli manufacturing in the 1990s."
+    limitations: "Abstract only; the published tables were not read and no estimates are recorded from that version."
+    design_features_tested:
+      - {feature: firm_size, result: "Additionality concentrated in small firms per the published abstract."}
+    source_location: "Journal of Industrial Economics 50(4), abstract, p. 369"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+
+effect_estimates:
+  - estimate_id: lach2002subsidies-e1
+    finding_id: lach2002subsidies-f1
+    outcome_measure: "Long-run company-financed R&D expenditure (log)"
+    treatment_measure: "R&D subsidy level (log)"
+    estimate: 0.22
+    unit: "long-run elasticity"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "495 observations, 143 firms"
+    estimation_method: "System GMM dynamic panel, net subsidy effect divided by one minus autoregressive coefficients"
+    specification: "Two lags of R&D and subsidy, instrument set D (Table 12 col. 3)"
+    time_horizon: "Long run"
+    baseline: ""
+    geography: ISR
+    technology: manufacturing_general
+    transferability: "Working-paper estimate; the published version reports an insignificant average effect."
+    source_location: "NBER WP 7943, p. 31 text, from Table 12 col. 3, p. 30"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at NBER WP 7943 p. 31 text (0.22), consistent with Table 12 col. 3, p. 30 (net 0.098 over 1-0.454-0.097)"
+  - estimate_id: lach2002subsidies-e2
+    finding_id: lach2002subsidies-f1
+    outcome_measure: "Long-run company-financed R&D per extra subsidy dollar"
+    treatment_measure: "One additional dollar of OCS subsidy"
+    estimate: 0.41
+    unit: "dollars of company-financed R&D per subsidy dollar, at sample means"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "495 observations, 143 firms"
+    estimation_method: "Long-run elasticity divided by mean subsidy-to-private-R&D ratio (about 0.54)"
+    specification: "As e1"
+    time_horizon: "Long run"
+    baseline: "Total R&D rises by 1.41 per subsidy dollar"
+    geography: ISR
+    technology: manufacturing_general
+    transferability: "Author's conversion at sample means; not robust across versions."
+    source_location: "NBER WP 7943, p. 31"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at NBER WP 7943 p. 31 text (0.41 at 54 percent mean ratio; 1.41 total)"
+  - estimate_id: lach2002subsidies-e3
+    finding_id: lach2002subsidies-f1
+    outcome_measure: "Company-financed R&D expenditure (log)"
+    treatment_measure: "Sum of current and lagged log subsidy coefficients (net short-run effect)"
+    estimate: 0.097
+    unit: "elasticity (sum of coefficients)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "495 observations, 143 firms"
+    estimation_method: "System GMM dynamic panel"
+    specification: "Table 12 col. 2, instrument set C; p-value 0.023"
+    time_horizon: "Two years"
+    baseline: ""
+    geography: ISR
+    technology: manufacturing_general
+    transferability: "Working-paper estimate."
+    source_location: "NBER WP 7943, Table 12 col. 2, p. 30"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at NBER WP 7943 Table 12 col. 2, p. 30 (net effect 0.097, p 0.023, N 495/143, instruments C)"
+  - estimate_id: lach2002subsidies-e4
+    finding_id: lach2002subsidies-f2
+    outcome_measure: "Company-financed R&D expenditure (log)"
+    treatment_measure: "Receipt of an R&D subsidy in year t, firms unsubsidised in t-1"
+    estimate: -0.194
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.156
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "326 observations, 136 firms"
+    estimation_method: "Pooled difference-in-differences (firm fixed effects, year dummies), 1990-95"
+    specification: "Table 10 col. 1, no covariates"
+    time_horizon: "Same year"
+    baseline: ""
+    geography: ISR
+    technology: manufacturing_general
+    transferability: "Imprecise; few switchers."
+    source_location: "NBER WP 7943, Table 10 col. 1, p. 24"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at NBER WP 7943 Table 10 col. 1, p. 24 (-0.194, s.e. 0.156, N 326/136)"

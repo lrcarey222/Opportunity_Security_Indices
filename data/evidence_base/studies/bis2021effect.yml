@@ -1,0 +1,242 @@
+study:
+  study_id: bis2021effect
+  title: "The Effect of Imports of Transformers and Transformer Components on the National Security"
+  authors: ["U.S. Department of Commerce, Bureau of Industry and Security"]
+  year: 2021
+  journal_or_publisher: "U.S. Department of Commerce, Bureau of Industry and Security, Office of Technology Evaluation (Section 232 final report; redacted version released with Federal Register document 2021-24958)"
+  doi: ""
+  working_paper_id: ""
+  url: "https://www.bis.gov/media/documents/redacted-goes-report-updated-10-26-21.pdf"
+  publication_status: government_evaluation
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    The Section 232 investigation, finalised in October 2020 and released in redacted form in 2021, of laminations, stacked
+    and wound cores, transformers and regulators, all built around grain-oriented electrical steel (GOES). Using a survey of
+    87 companies, public comments and trade data, Commerce finds that after the 2018 steel tariffs cut direct GOES imports,
+    lamination and core making moved to Canada and Mexico, where foreign GOES could be used without the tariff, and
+    imported cores surged. The sole US GOES producer lost its domestic market and ran at low utilisation. The report
+    concludes that laminations, cores and large power transformers threaten to impair national security, but that
+    distribution and smaller transformers do not. It warns that a tariff on laminations and cores would raise transformer
+    makers' input costs and push assembly offshore, and it favours negotiated purchase agreements with Canada and Mexico and
+    capital loans. Descriptive and administrative; written by the agency that ran the original tariff.
+  research_designs: [government_audit_evaluation, descriptive_statistics]
+  primary_design: government_audit_evaluation
+  pillars: [tools, sectors]
+  themes: [resilience, interoperability]
+  countries: [USA, CAN, MEX]
+  technologies: [electric_grid, steel]
+  study_period: "2015-2019 (trade and survey data); investigation May-October 2020"
+  funding_conflicts: "Prepared by the Commerce Department, which ran the 2018 Section 232 steel action under review; investigation was requested by Members of Congress, the sole domestic GOES producer and transformer makers. Business-confidential figures redacted."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.bis.gov/media/documents/redacted-goes-report-updated-10-26-21.pdf"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Located via the batch link (no DOI); cover reads Final Report, October 15, 2020; redacted version updated 26 October 2021 and published with Federal Register document 2021-24958, so year recorded as 2021. Read the executive summary (pp. 5-17), p. 109-112 on lamination and core migration, and the findings and options (pp. 231-241) via pdftotext. Page numbers are the report's printed numbers. Several figures (e.g. AK Steel utilisation) are redacted."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: very_low, note: "Attribution of offshoring to the tariff rests on survey testimony and timing; no counterfactual."}
+    identification_strategy: {rating: very_low, note: "None; administrative investigation."}
+    measurement_quality: {rating: moderate, note: "Mandatory industry survey of 87 firms plus trade data; key figures redacted."}
+    counterfactual_credibility: {rating: very_low, note: "Report notes the offshoring trend predates the tariff."}
+    sample_coverage: {rating: high, note: "Covers essentially all US GOES, lamination, core and transformer producers."}
+    statistical_uncertainty: {rating: not_applicable, note: "Descriptive counts only."}
+    robustness: {rating: low, note: "No alternative explanations tested (Canadian and Mexican capacity build-out, demand shifts)."}
+    external_validity: {rating: moderate, note: "Mechanism (input tariff without downstream coverage) generalises to other derivative products."}
+    transparency_reproducibility: {rating: low, note: "Survey microdata confidential and partly redacted."}
+    conflicts_of_interest: {rating: low, note: "Agency evaluating the downstream effects of its own tariff; petitioner interests shape scope."}
+    neis_relevance: {rating: high, note: "Direct US case of input tariffs eroding downstream grid-equipment capacity."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Public comments self-selected; survey mandatory."}
+    policy_endogeneity: {level: high, note: "Tariff imposed because GOES producer was already losing market."}
+    reverse_causality: {level: some_concerns, note: "Producer decline both preceded and followed the tariff."}
+    omitted_variables: {level: high, note: "Canadian and Mexican core capacity expanded from the mid-2010s for other reasons."}
+    pre_trend_violation: {level: high, note: "Report states offshoring began before the tariffs."}
+    anticipation_effects: {level: unclear, note: "Not examined."}
+    treatment_heterogeneity: {level: some_concerns, note: "Distribution transformers unaffected; LPTs and cores most affected."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Exited lamination and core firms observed only through others' testimony."}
+    publication_bias: {level: low, note: "Statutory report published regardless of findings."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "US grid supply chain and US trade tool; directly relevant to current transformer shortages and Section 232 derivative coverage."}
+
+policy_cases:
+  - policy_case_id: bis2021effect-pc1
+    program: "2018 Section 232 steel tariffs (Proclamation 9705) as applied to grain-oriented electrical steel, without coverage of downstream laminations and cores"
+    legislation: ["Trade Expansion Act of 1962 Section 232"]
+    instrument_ids: [tariff]
+    objective: "Restore capacity utilisation and viability of domestic steel producers, including the sole US GOES producer, for national security"
+    rationales: [supply_chain_resilience]
+    rationale_evidence: "Report establishes GOES and LPT import dependence descriptively; national-security necessity asserted."
+    barriers: [foreign_trade_distortion, operating_cost_disadvantage]
+    country: USA
+    geographic_scale: national
+    technologies: [steel, electric_grid]
+    supply_chain_nodes: [Refining, Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: transition_retooling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Sole US GOES producer cannot make some higher grades needed for efficiency standards; Japan is the main GOES source for Canadian and Mexican core makers."
+    implementation_period: "2018-"
+    policy_intensity: "25 percent ad valorem tariff on steel imports from most countries; quotas for South Korea and Brazil"
+    eligibility: "Steel mill products; derivative laminations and cores classified as transformer parts not covered"
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: "None for downstream users; exclusion process"
+    institutional_arrangements: "Commerce BIS Section 232 process"
+
+findings:
+  - finding_id: bis2021effect-f1
+    policy_case_id: bis2021effect-pc1
+    research_question: "Do input tariffs build or erode downstream strategic capacity?"
+    pillar: tools
+    outcome_id: production
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "After the steel tariff raised the cost of electrical steel (about 60 percent of lamination and core cost), lamination and core making moved to Canada and Mexico, which use foreign GOES; imported cores rose from $22 million in 2015 to $167 million in 2019, and the report treats the rise as displaced US production."
+    mechanism: "Tariff on the input but not on the derivative product lets processors relocate and import the finished component tariff-free."
+    conditions: "Derivative products classified outside the tariffed steel headings; neighbouring USMCA producers with spare capacity."
+    limitations: "Report says offshoring began before the tariffs and worsened after; no counterfactual separates tariff effect from the mid-2010s expansion abroad."
+    design_features_tested:
+      - {feature: targeting_precision, result: "Coverage of the input but not the downstream component shifted processing abroad."}
+    source_location: "Executive Summary pp. 11-13; Section VII pp. 111-112; Findings p. 231"
+    strategic_choices: [secure, preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bis2021effect-f2
+    policy_case_id: bis2021effect-pc1
+    research_question: "Did the tariff secure the protected upstream producer?"
+    pillar: tools
+    outcome_id: capacity_utilization
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Although direct GOES imports fell 56 percent in 2019, the sole US GOES producer lost its domestic market to imported laminations and cores, operated at a redacted but unprofitable utilisation rate, and faced possible closure of both plants."
+    mechanism: "Protection of the input shrank the domestic customer base that consumed it."
+    conditions: "Single domestic producer; customers able to relocate processing."
+    limitations: "Utilisation figure redacted; producer's own competitiveness problems contested in public comments."
+    design_features_tested: []
+    source_location: "Executive Summary p. 10; Findings pp. 231-232"
+    strategic_choices: [preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bis2021effect-f3
+    policy_case_id: bis2021effect-pc1
+    research_question: "Where is the grid-equipment supply chain dependent on imports?"
+    pillar: sectors
+    outcome_id: disruption_exposure
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Imports supplied over 80 percent of large power transformer consumption while the remaining US producers ran below 40 percent of capacity; laminations and cores were mostly imported (88 percent import penetration for laminations), but domestic production of distribution and smaller transformers was judged adequate."
+    mechanism: "Concentration of risk in the largest, longest-lead transformers and their cores rather than across the sector."
+    conditions: "2019 survey year."
+    limitations: "Descriptive; national-security threat judgement is the Secretary's."
+    design_features_tested: []
+    source_location: "Executive Summary pp. 12-17; Findings pp. 233-235"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bis2021effect-f4
+    policy_case_id: bis2021effect-pc1
+    research_question: "Should trade restrictions be extended downstream, or paired with capacity support and partner agreements?"
+    pillar: tools
+    outcome_id: production
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Commerce's own options analysis says a tariff on laminations and cores would raise transformer makers' input costs and likely push transformer production offshore, cutting demand for domestic GOES, and that quotas could harm national security; it favours purchase agreements with Canada and Mexico and capital loans tied to demand."
+    mechanism: "Stacked tariffs along a chain move each successive stage abroad unless downstream demand for the domestic input is secured."
+    conditions: "Allied neighbours without their own GOES production, integrated North American grid."
+    limitations: "Prospective agency reasoning, not observed outcomes."
+    design_features_tested:
+      - {feature: domestic_content, result: "Domestic content for transformers listed as an option; not evaluated."}
+    source_location: "Section X.B options 1-3, pp. 235-241"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: bis2021effect-e1
+    finding_id: bis2021effect-f1
+    outcome_measure: "Value of US imports of transformer cores (stacked and wound)"
+    treatment_measure: "Period spanning the 2018 Section 232 steel tariff"
+    estimate: 167
+    unit: "USD million, 2019"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "US import statistics"
+    estimation_method: "Trade data tabulation"
+    specification: ""
+    time_horizon: "2015-2019"
+    baseline: "USD 22 million in 2015"
+    geography: USA
+    technology: electric_grid
+    transferability: "Descriptive; not attributable to the tariff alone."
+    source_location: "Executive Summary p. 13; Findings p. 231"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Executive Summary p. 13 and Findings p. 231 (USD 22m 2015 to USD 167m 2019)"
+  - estimate_id: bis2021effect-e2
+    finding_id: bis2021effect-f3
+    outcome_measure: "Import share of laminations sourced by surveyed companies"
+    treatment_measure: ""
+    estimate: 88
+    unit: "percent of 2019 lamination purchases (USD 40.2 million total)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Surveyed transformer companies"
+    estimation_method: "BIS industry survey"
+    specification: ""
+    time_horizon: "2019"
+    baseline: ""
+    geography: USA
+    technology: electric_grid
+    transferability: "Descriptive."
+    source_location: "Executive Summary p. 12"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Executive Summary p. 12 (88 percent foreign of USD 40.2m)"
+  - estimate_id: bis2021effect-e3
+    finding_id: bis2021effect-f2
+    outcome_measure: "Change in US imports of GOES, 2019 versus 2018"
+    treatment_measure: "2018 Section 232 steel tariffs"
+    estimate: -56
+    unit: "percent change"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "US import statistics"
+    estimation_method: "Trade data tabulation"
+    specification: ""
+    time_horizon: "2018-2019"
+    baseline: "2018 import level"
+    geography: USA
+    technology: steel
+    transferability: "Descriptive."
+    source_location: "Executive Summary p. 10"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Executive Summary p. 10 (GOES imports 2019 down 56 percent vs 2018)"

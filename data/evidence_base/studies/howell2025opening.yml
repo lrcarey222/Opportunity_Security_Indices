@@ -1,0 +1,282 @@
+study:
+  study_id: howell2025opening
+  title: "Opening Up Military Innovation: Causal Effects of Reforms to US Defense Research"
+  authors: ["Howell, Sabrina T.", "Rathje, Jason", "Van Reenen, John", "Wong, Jun"]
+  year: 2025
+  journal_or_publisher: "Journal of Political Economy 133(11): 3605-3651"
+  doi: "10.1086/737235"
+  working_paper_id: "NBER w28700"
+  url: "https://researchonline.lse.ac.uk/id/eprint/128343/"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 28700 (2021)", url: "https://www.nber.org/papers/w28700", relation: earlier_working_paper}
+  summary: "Compares two ways the US Air Force runs Phase 1 SBIR competitions: Conventional topics that specify the technology wanted, and Open topics, introduced in 2018, where firms propose their own ideas. Both ran at the same time with the same scoring process, so a sharp regression discontinuity around the award cutoff in each competition identifies the effect of winning. Winning an Open award raises later non-SBIR defence contracts, venture capital investment and patenting, including high-originality patents. Winning a Conventional award has no positive effect on any of these, including in pre-2018 cohorts, but raises the chance of winning further SBIR awards, which the authors call lock-in. Open awards are a third the size of Conventional ones. Further designs suggest openness works beyond attracting younger firms: less-specific Conventional topics also raise patenting. The paper shows that the same instrument can succeed or fail depending on how narrowly government specifies the solution."
+  research_designs: [regression_discontinuity, observational_regression]
+  primary_design: regression_discontinuity
+  pillars: [tools, institutions]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [aerospace_defence]
+  study_period: "2003-2019 applications; outcomes to January 2023"
+  funding_conflicts: "Howell served as an unpaid Special Government Employee of the US Department of Defense to perform the research; Rathje was US Air Force (AFWERX) staff; Kauffman Foundation and ESRC support."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://researchonline.lse.ac.uk/id/eprint/128343/3/AF_SBIR_paper.pdf", "https://api.crossref.org/works/10.1086/737235"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Verified via Crossref (JPE 133(11), Nov 2025). Read the author accepted version (2 Oct 2024, CC BY) from LSE Research Online: abstract, introduction, Section 5, Table 2. Page numbers refer to that manuscript. NBER w28700 (April 2021) confirmed via Crossref."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Sharp RD on forced rank within topic; smooth density and covariate balance reported."}
+    identification_strategy: {rating: high, note: "Award cutoff independent of scoring; Open and Conventional run simultaneously with the same process."}
+    measurement_quality: {rating: high, note: "Administrative DoD contract data, VC (PitchBook-type) and USPTO patents linked to applicants."}
+    counterfactual_credibility: {rating: high, note: "Near-cutoff losers in the same competition."}
+    sample_coverage: {rating: moderate, note: "Air Force SBIR applicants 2017-19 (2,283 in main sample); extends to 2003-19 for all proposals."}
+    statistical_uncertainty: {rating: moderate, note: "Wide confidence intervals; authors caution on magnitudes; SEs clustered by topic."}
+    robustness: {rating: high, note: "Controls, technology FE, all-proposal sample and many alternative specifications keep significance."}
+    external_validity: {rating: moderate, note: "RD effects are local to marginal applicants; Air Force Phase 1 awards of USD 50k-150k."}
+    transparency_reproducibility: {rating: moderate, note: "Internal Air Force data obtained through government employee status."}
+    conflicts_of_interest: {rating: moderate, note: "Co-author from the Air Force office that ran the Open reform; Howell was an unpaid DoD employee."}
+    neis_relevance: {rating: high, note: "Direct test of a design feature (how prescriptive government R&D procurement should be) in a US programme."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Open and Conventional applicant pools differ; addressed with controls, specificity analysis and firms applying to both."}
+    policy_endogeneity: {level: low, note: "Award cutoff not set on outcomes."}
+    reverse_causality: {level: low, note: "Outcomes measured after award decision."}
+    omitted_variables: {level: low, note: "RD design within competition."}
+    pre_trend_violation: {level: not_applicable, note: "RD design."}
+    anticipation_effects: {level: low, note: "Rank cutoff not manipulable by firms."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects differ sharply by programme type; local to the cutoff."}
+    spillovers_to_controls: {level: some_concerns, note: "Losers may win other awards; Conventional winners appear to crowd out other DoD contracts."}
+    survivorship_bias: {level: low, note: "All applicants tracked."}
+    publication_bias: {level: low, note: "Reports null Conventional results."}
+    model_dependence: {level: low, note: "Results similar with narrow bandwidth and whole sample."}
+  us_applicability: {rating: high, note: "US defence R&D procurement; directly relevant to SBIR and DoD innovation reform, less so to large-scale manufacturing support."}
+
+policy_cases:
+  - policy_case_id: howell2025opening-pc1
+    program: "US Air Force SBIR Phase 1 Open topics (AFWERX, from 2018)"
+    legislation: ["SBIR program (Small Business Act)"]
+    instrument_ids: [applied_rd_grant, public_procurement]
+    objective: "Bring new firms and commercially oriented technology into the defence industrial base and transition it to military use."
+    rationales: [knowledge_spillovers, information_asymmetry]
+    rationale_evidence: "Assumes rationale; shows that the government's information about useful technologies is the binding constraint that openness relaxes."
+    barriers: [demand_uncertainty, limited_access_to_finance]
+    country: USA
+    geographic_scale: national
+    technologies: [aerospace_defence]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: prototype
+    commercial_maturity: demonstration
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2018-2019 cohorts; outcomes to January 2023"
+    policy_intensity: "About USD 50,000 per Phase 1 Open award"
+    eligibility: "Small businesses; firms propose any technology with Air Force use"
+    conditionality: ""
+    design_features: [targeting_precision, competitive_allocation, eligibility]
+    complementary_policies: "Air Force encouraged Open Phase 1 winners to raise outside funding and match with Phase 2."
+    institutional_arrangements: "AFWERX innovation office within the Air Force; same evaluator scoring process as Conventional."
+  - policy_case_id: howell2025opening-pc2
+    program: "US Air Force SBIR Phase 1 Conventional (specified) topics"
+    legislation: ["SBIR program (Small Business Act)"]
+    instrument_ids: [applied_rd_grant, public_procurement]
+    objective: "Procure R&D on technologies specified by military requirements."
+    rationales: [knowledge_spillovers]
+    rationale_evidence: "Assumed."
+    barriers: [technical_uncertainty]
+    country: USA
+    geographic_scale: national
+    technologies: [aerospace_defence]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: prototype
+    commercial_maturity: demonstration
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2003-2019"
+    policy_intensity: "About USD 150,000 per Phase 1 Conventional award"
+    eligibility: "Small businesses responding to narrowly specified topics"
+    conditionality: ""
+    design_features: [targeting_precision, competitive_allocation]
+    complementary_policies: ""
+    institutional_arrangements: "Topics written by military requirements offices."
+
+findings:
+  - finding_id: howell2025opening-f1
+    policy_case_id: howell2025opening-pc1
+    research_question: "Does open-topic R&D procurement lead to military adoption of new technology?"
+    pillar: tools
+    outcome_id: commercialization
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Winning an Open Phase 1 award raises the chance of a later non-SBIR DoD contract above USD 50,000 by about 11.4 percentage points (69 percent of the mean), significantly more than a Conventional award."
+    mechanism: "Firms bring technologies the military did not know to ask for; R&D contracts carry the prospect of downstream procurement."
+    conditions: "Small, early-stage awards to marginal applicants near the cutoff."
+    limitations: "Wide confidence intervals; authors caution on magnitudes; local RD effect."
+    design_features_tested: [{feature: targeting_precision, result: "Open (unspecified) topics outperform narrowly specified topics on adoption."}]
+    source_location: "Table 2, Panel A, col. 1, p. 49; text p. 19"
+    strategic_choices: [accelerate, secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: howell2025opening-f2
+    policy_case_id: howell2025opening-pc1
+    research_question: "Does open-topic R&D procurement crowd in private investment and innovation?"
+    pillar: tools
+    outcome_id: private_finance_mobilized
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Winning an Open award raises the probability of subsequent VC investment by about 12 percentage points more than a Conventional award, and raises the chance of a patent by about 8.9 points and of a high-originality patent by about 7 points."
+    mechanism: "Dual-use commercial potential attracts private investors; awards certify firms."
+    conditions: "2017-2019 applicant cohorts."
+    limitations: "Binary extensive-margin outcomes; VC data coverage."
+    design_features_tested: [{feature: targeting_precision, result: "Less specific Conventional topics also raise patenting, suggesting openness itself matters."}]
+    source_location: "Table 2, Panel A, cols 2-4, p. 49; text pp. 19-20"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: howell2025opening-f3
+    policy_case_id: howell2025opening-pc2
+    research_question: "Do conventional, specified-topic SBIR awards improve adoption, investment or innovation?"
+    pillar: tools
+    outcome_id: commercialization
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Winning a Conventional award has no positive effect on later DoD contracts, VC or patents; point estimates on contracts and patenting are negative, and pre-2018 cohorts also show no effect, so the null is not explained by longer horizons or crowding out by Open."
+    mechanism: "Narrow specification limits firms to solutions the military already knows; firms focus on the next SBIR award."
+    conditions: "Air Force Conventional topics 2003-2019, despite awards three times larger than Open."
+    limitations: "Local to cutoff; Conventional outcomes may include classified or non-captured uses."
+    design_features_tested: [{feature: targeting_precision, result: "Highly specified topics show no commercialisation or adoption effect."}]
+    source_location: "Table 2, Panels A and C, row 1(Award), p. 49; introduction p. 4"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: howell2025opening-f4
+    policy_case_id: howell2025opening-pc2
+    research_question: "Do conventional SBIR awards create dependence on further SBIR funding?"
+    pillar: institutions
+    outcome_id: capture_rent_seeking
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Winning a Conventional award raises the chance of winning further SBIR awards (weakly significant, about three times the mean), while Open awards have no such effect; the authors describe this as lock-in and insularity."
+    mechanism: "SBIR 'mills' specialise in winning repeated awards rather than transitioning technology."
+    conditions: "Conventional topics."
+    limitations: "Weak significance; interpretation as undesirable is the policymaker view."
+    design_features_tested: []
+    source_location: "Table 2, Panel A, col. 5, p. 49; text p. 20"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: howell2025opening-e1
+    finding_id: howell2025opening-f1
+    outcome_measure: "Any non-SBIR DoD contract above USD 50,000 after award"
+    treatment_measure: "1(Award) x 1(Open Topic): differential effect of winning Open vs Conventional"
+    estimate: 0.200
+    unit: "change in probability"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.096
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "2,283 applications"
+    estimation_method: "Sharp RD on within-topic rank, SEs clustered by topic"
+    specification: "Table 2 Panel A column 1 (baseline, no controls); outcome mean 0.166"
+    time_horizon: "Award through January 2023"
+    baseline: "0.166"
+    geography: USA
+    technology: aerospace_defence
+    transferability: "US defence SBIR; marginal applicants."
+    source_location: "Table 2, Panel A, col. 1, row 1(Award) x 1(Open Topic), p. 49"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 2, Panel A, col. 1, row 1(Award) x 1(Open Topic), p. 49 (0.200, SE 0.096; N 2,283; mean 0.166)"
+  - estimate_id: howell2025opening-e2
+    finding_id: howell2025opening-f2
+    outcome_measure: "Any VC investment after award"
+    treatment_measure: "1(Award) x 1(Open Topic)"
+    estimate: 0.124
+    unit: "change in probability"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.060
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "2,283 applications"
+    estimation_method: "Sharp RD on within-topic rank"
+    specification: "Table 2 Panel A column 2; outcome mean 0.092"
+    time_horizon: "Award through January 2023"
+    baseline: "0.092"
+    geography: USA
+    technology: aerospace_defence
+    transferability: "US defence SBIR."
+    source_location: "Table 2, Panel A, col. 2, row 1(Award) x 1(Open Topic), p. 49"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 2, Panel A, col. 2, row 1(Award) x 1(Open Topic), p. 49 (0.124, SE 0.060; mean 0.092)"
+  - estimate_id: howell2025opening-e3
+    finding_id: howell2025opening-f3
+    outcome_measure: "Any non-SBIR DoD contract above USD 50,000 after award"
+    treatment_measure: "1(Award) in Conventional topics"
+    estimate: -0.086
+    unit: "change in probability"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.081
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "2,283 applications"
+    estimation_method: "Sharp RD on within-topic rank"
+    specification: "Table 2 Panel A column 1"
+    time_horizon: "Award through January 2023"
+    baseline: "0.166"
+    geography: USA
+    technology: aerospace_defence
+    transferability: "US defence SBIR."
+    source_location: "Table 2, Panel A, col. 1, row 1(Award), p. 49"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 2, Panel A, col. 1, row 1(Award), p. 49 (-0.086, SE 0.081)"
+  - estimate_id: howell2025opening-e4
+    finding_id: howell2025opening-f4
+    outcome_measure: "Has at least two SBIR awards"
+    treatment_measure: "1(Award) in Conventional topics"
+    estimate: 0.093
+    unit: "change in probability"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.050
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "2,283 applications"
+    estimation_method: "Sharp RD on within-topic rank"
+    specification: "Table 2 Panel A column 5; outcome mean 0.031"
+    time_horizon: "Award through January 2023"
+    baseline: "0.031"
+    geography: USA
+    technology: aerospace_defence
+    transferability: "US defence SBIR."
+    source_location: "Table 2, Panel A, col. 5, row 1(Award), p. 49"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 2, Panel A, col. 5, row 1(Award), p. 49 (0.093, SE 0.050; mean 0.031)"

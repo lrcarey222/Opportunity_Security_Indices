@@ -96,16 +96,16 @@ NR-094,2,Yes,not_yet_extracted,,Publius: The Journal of Federalism (2025): Asses
 NR-095,2,Yes,not_yet_extracted,,Journal of World Trade 58(1): 1-34 (2024): How the United States solved South Korea's problems with electric vehicle subsidies under the Inflation Reduction Act
 NR-096,2,Check,not_yet_extracted,,"U.S. Department of Commerce Office of Inspector General, OIG-26-030-A (Sept 24, 2026) (2026): Audit of NIST's Assessment of Applicant Eligibility for CHIPS Incentives Funding"
 NR-097,2,No (free copy at link),in_corpus_full_text,flaaen2020production,American Economic Review (2020): The Production Relocation and Price Effects of US Trade Policy: The Case of Washing Machines
-NR-098,2,No (free copy at link),not_yet_extracted,,"Gavi, the Vaccine Alliance (independent evaluation) (2015): Pneumococcal Advance Market Commitment: Outcomes and Impact Evaluation"
+NR-098,2,No (free copy at link),excluded_or_matched_under_other_title,,"Gavi, the Vaccine Alliance (independent evaluation) (2015): Pneumococcal Advance Market Commitment: Outcomes and Impact Evaluation"
 NR-099,2,No (free copy at link),in_corpus_full_text,xing2021what,Journal of Environmental Economics and Management (2021): What Does an Electric Vehicle Replace?
 NR-100,2,No (free copy at link),in_corpus_full_text,head2024laffer,Journal of International Economics (2024): The Laffer curve for rules of origin
 NR-101,2,No (free copy at link),in_corpus_abstract_only,goldstein2020patenting,Nature Energy (2020): Patenting and business outcomes for cleantech startups funded by the Advanced Research Projects Agency-Energy
 NR-102,2,No (free copy at link),in_corpus_abstract_only,irwin2000did,The Journal of Economic History (2000): Did Late-Nineteenth-Century U.S. Tariffs Promote Infant Industries? Evidence from the Tinplate Industry
 NR-103,2,No (free copy at link),in_corpus_full_text,amiti2019impact,The Journal of Economic Perspectives (2019): The Impact of the 2018 Tariffs on Prices and Welfare
 NR-104,2,No (free copy at link),in_corpus_full_text,seiler2021china,Energy Economics (2021): China-to-FOB price transmission in the rare earth elements market and the end of Chinese export restrictions
-NR-105,2,No (free copy at link),not_yet_extracted,,"Environmental Science & Technology (2017): Novel Indicators for the Quantification of Resilience in Critical Material Supply Chains, with a 2010 Rare Earth Crisis Case Study"
+NR-105,2,No (free copy at link),excluded_or_matched_under_other_title,,"Environmental Science & Technology (2017): Novel Indicators for the Quantification of Resilience in Critical Material Supply Chains, with a 2010 Rare Earth Crisis Case Study"
 NR-106,2,No (free copy at link),in_corpus_full_text,khanna2022supply,National Bureau of Economic Research Working Paper w30689 (2022): Supply Chain Resilience: Evidence from Indian Firms
-NR-107,2,No (free copy at link),not_yet_extracted,,National Bureau of Economic Research Working Paper w4745 (1994): Trade Politics and the Semiconductor Industry
+NR-107,2,No (free copy at link),excluded_or_matched_under_other_title,,National Bureau of Economic Research Working Paper w4745 (1994): Trade Politics and the Semiconductor Industry
 NR-108,2,No (free copy at link),in_corpus_full_text,nguyen2022electric,U.S. Department of Energy / OSTI (2022): Electric Grid Supply Chain Review: Large Power Transformers and High Voltage Direct Current Systems
 NR-109,2,No (free copy at link),in_corpus_full_text,schmitz2025costs,Competition & Change (2025): The costs of conditionality. IPCEIs and the constrained politics of EU industrial policy
 NR-110,2,No (free copy at link),in_corpus_full_text,neven1995european,Economic Policy 10(21) (1995): European Industrial Policy: The Airbus Case
@@ -119,9 +119,9 @@ NR-117,2,No (free copy at link),in_corpus_full_text,eca2024eu,"European Court of
 NR-118,2,No (free copy at link),in_corpus_full_text,egli2018dynamic,Nature Energy (2018): A dynamic analysis of financing conditions for renewable energy technologies
 NR-119,2,No (free copy at link),in_corpus_full_text,jansen2020offshore,Nature Energy (2020): Offshore wind competitiveness in mature markets without subsidy
 NR-120,2,No (free copy at link),in_corpus_abstract_only,probst2021leveraging,World Development (2021): Leveraging private investment to expand renewable power generation: Evidence on financial additionality and productivity gains from Uganda
-NR-121,2,No (free copy at link),not_yet_extracted,,World Trade Review (2015): Canada-Renewable Energy: Implications for WTO Law on Green and Not-So-Green Subsidies
+NR-121,2,No (free copy at link),excluded_or_matched_under_other_title,,World Trade Review (2015): Canada-Renewable Energy: Implications for WTO Law on Green and Not-So-Green Subsidies
 NR-122,2,No (free copy at link),in_corpus_full_text,dreher2021aid,"American Economic Journal: Economic Policy (2021): Aid, China, and Growth: Evidence from a New Global Development Finance Dataset"
-NR-123,2,No (free copy at link),not_yet_extracted,,"Cour des comptes (France), rapport public thematique (2020): La filiere EPR"
+NR-123,2,No (free copy at link),excluded_or_matched_under_other_title,,"Cour des comptes (France), rapport public thematique (2020): La filiere EPR"
 NR-124,2,No (free copy at link),in_corpus_full_text,eashgates2020sources,Joule (2020): Sources of Cost Overrun in Nuclear Power Plant Construction Call for a New Approach to Engineering Design
 NR-125,2,No (free copy at link),in_corpus_full_text,deblasio2018public,Journal of Banking & Finance (2018): Public guarantees to SME borrowing. A RDD evaluation
 NR-126,2,No (free copy at link),in_corpus_full_text,munari2015assessing,Journal of Business Venturing (2015): Assessing the impact of public venture capital programmes in the United Kingdom: Do regional characteristics matter?
@@ -132,7 +132,7 @@ NR-130,2,No (free copy at link),in_corpus_full_text,crs2026semiconductor,"Congre
 NR-131,2,No (free copy at link),in_corpus_full_text,byrne2026measuring,"Federal Reserve Board, Finance and Economics Discussion Series 2026-067 (2026): Measuring and Projecting U.S. Investment in Semiconductor Manufacturing Capacity"
 NR-132,2,No (free copy at link),in_corpus_full_text,bown2024semiconductors,Journal of Economic Perspectives 38(4): 81-110 (2024): Semiconductors and Modern Industrial Policy
 NR-133,2,No (free copy at link),in_corpus_full_text,sia2024emerging,Semiconductor Industry Association and Boston Consulting Group (May 2024) (2024): Emerging Resilience in the Semiconductor Supply Chain
-NR-134,2,No (free copy at link),not_yet_extracted,,"U.S. Department of Commerce Office of Inspector General, OIG-25-021-I (June 2025) (2025): Status Report on the Department of Commerce's CHIPS Act Programs"
+NR-134,2,No (free copy at link),excluded_or_matched_under_other_title,,"U.S. Department of Commerce Office of Inspector General, OIG-25-021-I (June 2025) (2025): Status Report on the Department of Commerce's CHIPS Act Programs"
 NR-135,2,No (free copy at link),in_corpus_full_text,osswald2025initial,"American Taxation Association 2025 meeting paper (University of Illinois, Gies College of Business) (2025): The Initial Effect of the Inflation Reduction Act on Local Business Activities"
 NR-136,2,No (free copy at link),in_corpus_abstract_only,fisher2025budgetary,"Cato Institute, Policy Analysis No. 992 (2025): The Budgetary Cost of the Inflation Reduction Act's Energy Subsidies"
 NR-137,2,No (free copy at link),in_corpus_full_text,buffie2025irab,"Congressional Research Service, Insight IN12624 (2025): IRA Tax Credit Repeal in the FY2025 Reconciliation Law: Part 1"
@@ -153,12 +153,12 @@ NR-151,2,No (free copy at link),in_corpus_full_text,barlow2024analysis,"Idaho Na
 NR-152,2,No (free copy at link),in_corpus_full_text,doeoig2025grid,"U.S. Department of Energy Office of Inspector General, DOE-OIG-25-19 (2025): Grid Deployment Office's Implementation of the Grid Resilience and Innovation Partnerships Program"
 NR-153,2,No (free copy at link),in_corpus_full_text,rand2026queued,"Lawrence Berkeley National Laboratory (OSTI) (2026): Queued Up: 2026 Edition, Characteristics of Power Plants Seeking Transmission Interconnection As of the End of 2025"
 NR-154,2,No (free copy at link),in_corpus_full_text,oecd2025recent,"OECD Policy Briefs (Apr 4, 2025) (2025): Recent trends in semiconductor subsidies"
-NR-155,2,No (free copy at link),not_yet_extracted,,Resources for the Future Working Paper 25-21 (2025): Grid Connection Costs as a Barrier to Building New Generation: Evidence and Implications for Transmission Policy
+NR-155,2,No (free copy at link),excluded_or_matched_under_other_title,,Resources for the Future Working Paper 25-21 (2025): Grid Connection Costs as a Barrier to Building New Generation: Evidence and Implications for Transmission Policy
 NR-156,2,No (free copy at link),in_corpus_full_text,gao2025defense,"U.S. Government Accountability Office, GAO-25-107688 (June 12, 2025) (2025): Defense Production Act: Information Sharing Needed to Improve Use of Authorities"
 NR-157,2,No (free copy at link),in_corpus_full_text,brandsaas2025plans,FEDS Notes (Board of Governors of the Federal Reserve System) (2025): From Plans to Starts: Examining Recent Trends in Manufacturing Plant Construction
 NR-158,2,No (free copy at link),in_corpus_full_text,barbiero2024manufacturing,"Federal Reserve Bank of Boston, Current Policy Perspectives 24-7 (Nov 19, 2024) (2024): Manufacturing Gains from Green Energy and Semiconductor Spending since the CHIPS and Inflation Reduction Acts"
 NR-159,2,No (free copy at link),in_corpus_full_text,cakirmelek2026investment,"Federal Reserve Bank of Kansas City, Economic Bulletin (Oct 13, 2026) (2026): Has the Investment Boom Expanded U.S. Productive Capacity?"
-NR-160,2,No (free copy at link),not_yet_extracted,,"U.S. Census Bureau, Value of Construction Put in Place Survey (C30) (2026): Construction Spending (Value of Construction Put in Place): Private Nonresidential Manufacturing"
+NR-160,2,No (free copy at link),excluded_or_matched_under_other_title,,"U.S. Census Bureau, Value of Construction Put in Place Survey (C30) (2026): Construction Spending (Value of Construction Put in Place): Private Nonresidential Manufacturing"
 NR-161,2,No (free copy at link),in_corpus_full_text,gao2025broadband,"U.S. Government Accountability Office, GAO-25-107207 (2025): Broadband Programs: Agencies Need to Further Improve Their Data Quality and Coordination Efforts"
 NR-162,3,Yes,not_yet_extracted,,American Economic Review (2011): What Do Trade Negotiators Negotiate About? Empirical Evidence from the World Trade Organization
 NR-163,3,Yes,not_yet_extracted,,Economic Inquiry (2016): IDENTIFYING THE LOCAL ECONOMIC DEVELOPMENT EFFECTS OF MILLION DOLLAR FACILITIES
@@ -171,21 +171,21 @@ NR-169,3,Yes,in_corpus_abstract_only,lerner1999government,The Journal of Busines
 NR-170,3,Yes,in_corpus_abstract_only,juhasz2024political,The Journal of Economic Perspectives (2024): The Political Economy of Industrial Policy
 NR-171,3,Yes,not_yet_extracted,,National Tax Journal 78(1) (2025): The Long and Winding Road: The Inflation Reduction Act's Energy and Environmental Tax Credits
 NR-172,3,Check,not_yet_extracted,,US Department of Energy (independent consultant report) (2012): Report of the Independent Consultant's Review with Respect to the Department of Energy Loan and Loan Guarantee Portfolio (Allison review)
-NR-173,3,No (free copy at link),not_yet_extracted,,"American Economic Journal Economic Policy (2019): Place-Based Policies, Creation, and Agglomeration Economies: Evidence from China’s Economic Zone Program"
-NR-174,3,No (free copy at link),not_yet_extracted,,American Economic Review (2015): Capital Tax Reform and the Real Economy: The Effects of the 2003 Dividend Tax Cut
-NR-175,3,No (free copy at link),not_yet_extracted,,American Economic Review (1999): Do Domestic Firms Benefit from Direct Foreign Investment? Evidence from Venezuela
-NR-176,3,No (free copy at link),not_yet_extracted,,American Economic Review (2023): Individuals and Organizations as Sources of State Effectiveness
-NR-177,3,No (free copy at link),not_yet_extracted,,European Economic Review (1998): International R&D spillovers: A comment
-NR-178,3,No (free copy at link),not_yet_extracted,,International Economics (2018): Relaxing Credit Constraints in Emerging Economies: The Impact of Public Loans on the Performance of Brazilian Manufacturers
-NR-179,3,No (free copy at link),not_yet_extracted,,Journal of Political Economy (2025): Opening Up Military Innovation: Causal Effects of Reforms to US Defense Research
-NR-180,3,No (free copy at link),not_yet_extracted,,Journal of Urban Economics (2010): Do enterprise zones create jobs? Evidence from California’s enterprise zone program
-NR-181,3,No (free copy at link),not_yet_extracted,,Research Policy (2000): Is Public R&D a Complement or Substitute for Private R&D? A Review of the Econometric Evidence
-NR-182,3,No (free copy at link),not_yet_extracted,,The Journal of Industrial Economics (2002): Do R&D Subsidies Stimulate or Displace Private R&D? Evidence from Israel
-NR-183,3,No (free copy at link),not_yet_extracted,,"U.S. Department of Commerce, Bureau of Industry and Security (Section 232 report; Federal Register 2021-24958) (2021): The Effect of Imports of Transformers and Transformer Components on the National Security (Section 232 investigation of grain-oriented electrical steel, laminations and cores)"
-NR-184,3,No (free copy at link),not_yet_extracted,,"Energy Policy (2018): The multiple roles of state investment banks in low-carbon energy finance: An analysis of Australia, the UK and Germany"
-NR-185,3,No (free copy at link),not_yet_extracted,,Brookings Metro (2022): The future of place-based economic policy: Early insights from the Build Back Better Regional Challenge
-NR-186,3,No (free copy at link),not_yet_extracted,,Semiconductor Industry Association and Oxford Economics (July 2023) (2023): Chipping Away: Assessing and Addressing the Labor Market Gap Facing the U.S. Semiconductor Industry
-NR-187,3,No (free copy at link),not_yet_extracted,,"Congressional Research Service, In Focus IF12809 (2026): The Section 45X Advanced Manufacturing Production Credit"
-NR-188,3,No (free copy at link),not_yet_extracted,,"OSF Preprints (2025): Big Investments, No Electoral Reward: The Inflation Reduction Act, Low-Carbon Investments, and the 2024 US Presidential Election"
-NR-189,3,No (free copy at link),not_yet_extracted,,"U.S. Government Accountability Office, GAO-24-106166 (2023): Federal Contracting: Opportunities Exist to Improve the Reporting of Waivers to Domestic Preference Laws"
-NR-190,3,No (free copy at link),not_yet_extracted,,"RIETI Discussion Paper 25-E-116 (Dec 2025) (2025): Chips in Japan: Industrial policy, decline and renewal"
+NR-173,3,No (free copy at link),in_corpus_full_text,lu2019place,"American Economic Journal Economic Policy (2019): Place-Based Policies, Creation, and Agglomeration Economies: Evidence from China’s Economic Zone Program"
+NR-174,3,No (free copy at link),in_corpus_full_text,yagan2015capital,American Economic Review (2015): Capital Tax Reform and the Real Economy: The Effects of the 2003 Dividend Tax Cut
+NR-175,3,No (free copy at link),in_corpus_full_text,aitken1999domestic,American Economic Review (1999): Do Domestic Firms Benefit from Direct Foreign Investment? Evidence from Venezuela
+NR-176,3,No (free copy at link),in_corpus_full_text,best2023individuals,American Economic Review (2023): Individuals and Organizations as Sources of State Effectiveness
+NR-177,3,No (free copy at link),excluded_or_matched_under_other_title,,European Economic Review (1998): International R&D spillovers: A comment
+NR-178,3,No (free copy at link),in_corpus_full_text,lagedesousa2018relaxing,International Economics (2018): Relaxing Credit Constraints in Emerging Economies: The Impact of Public Loans on the Performance of Brazilian Manufacturers
+NR-179,3,No (free copy at link),in_corpus_full_text,howell2025opening,Journal of Political Economy (2025): Opening Up Military Innovation: Causal Effects of Reforms to US Defense Research
+NR-180,3,No (free copy at link),in_corpus_full_text,neumark2010enterprise,Journal of Urban Economics (2010): Do enterprise zones create jobs? Evidence from California’s enterprise zone program
+NR-181,3,No (free copy at link),in_corpus_full_text,david2000public,Research Policy (2000): Is Public R&D a Complement or Substitute for Private R&D? A Review of the Econometric Evidence
+NR-182,3,No (free copy at link),in_corpus_full_text,lach2002subsidies,The Journal of Industrial Economics (2002): Do R&D Subsidies Stimulate or Displace Private R&D? Evidence from Israel
+NR-183,3,No (free copy at link),in_corpus_full_text,bis2021effect,"U.S. Department of Commerce, Bureau of Industry and Security (Section 232 report; Federal Register 2021-24958) (2021): The Effect of Imports of Transformers and Transformer Components on the National Security (Section 232 investigation of grain-oriented electrical steel, laminations and cores)"
+NR-184,3,No (free copy at link),in_corpus_full_text,geddes2018multiple,"Energy Policy (2018): The multiple roles of state investment banks in low-carbon energy finance: An analysis of Australia, the UK and Germany"
+NR-185,3,No (free copy at link),in_corpus_full_text,parilla2022future,Brookings Metro (2022): The future of place-based economic policy: Early insights from the Build Back Better Regional Challenge
+NR-186,3,No (free copy at link),in_corpus_full_text,sia2023chipping,Semiconductor Industry Association and Oxford Economics (July 2023) (2023): Chipping Away: Assessing and Addressing the Labor Market Gap Facing the U.S. Semiconductor Industry
+NR-187,3,No (free copy at link),in_corpus_full_text,crs2026section,"Congressional Research Service, In Focus IF12809 (2026): The Section 45X Advanced Manufacturing Production Credit"
+NR-188,3,No (free copy at link),in_corpus_full_text,muller2025big,"OSF Preprints (2025): Big Investments, No Electoral Reward: The Inflation Reduction Act, Low-Carbon Investments, and the 2024 US Presidential Election"
+NR-189,3,No (free copy at link),in_corpus_full_text,gao2023federal,"U.S. Government Accountability Office, GAO-24-106166 (2023): Federal Contracting: Opportunities Exist to Improve the Reporting of Waivers to Domestic Preference Laws"
+NR-190,3,No (free copy at link),in_corpus_full_text,negrine2025chips,"RIETI Discussion Paper 25-E-116 (Dec 2025) (2025): Chips in Japan: Industrial policy, decline and renewal"

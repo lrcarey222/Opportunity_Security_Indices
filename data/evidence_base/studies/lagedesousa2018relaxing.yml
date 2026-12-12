@@ -1,0 +1,232 @@
+study:
+  study_id: lagedesousa2018relaxing
+  title: "Relaxing credit constraints in emerging economies: The impact of public loans on the productivity of Brazilian manufacturers"
+  authors: ["Lage de Sousa, Filipe", "Ottaviano, Gianmarco I.P."]
+  year: 2018
+  journal_or_publisher: "International Economics 154: 23-47"
+  doi: "10.1016/j.inteco.2017.11.002"
+  working_paper_id: "CEP Discussion Paper 1309; BNDES Texto para Discussao 124"
+  url: "https://researchonline.lse.ac.uk/id/eprint/86923/"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CEP Discussion Paper 1309 (2014)", url: "https://cep.lse.ac.uk/pubs/download/dp1309.pdf", relation: earlier_working_paper}
+    - {label: "BNDES Texto para Discussao 124", url: "http://web.bndes.gov.br/bib/jspui/handle/1408/15240", relation: earlier_working_paper}
+  summary: "Evaluates the productivity effects of BNDES long-term subsidised loans (FINEM and Automatic BNDES) to Brazilian manufacturers granted in 1998, following firms to 2006. The authors first test whether recipients were credit constrained, using investment-cash-flow sensitivity: firms that borrowed from BNDES repeatedly were more constrained than non-recipients, but one-time borrowers were not. They then estimate year-by-year difference-in-differences effects on labour productivity and TFP against several control groups, from all non-recipients to propensity-score-matched twins. Against naive controls, repeat borrowers show labour-productivity gains for several years and TFP losses from 2003; against matched controls neither appears for surviving firms. The authors conclude the loans let constrained firms keep pace with similar unconstrained firms but not outperform them, and that one-time loans went to firms that did not need them. The first author was a BNDES employee."
+  research_designs: [difference_in_differences, observational_regression]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [additionality]
+  countries: [BRA]
+  technologies: [manufacturing_general]
+  study_period: "1995-2007"
+  funding_conflicts: "First author affiliated with the Brazilian Development Bank (BNDES), the lender evaluated; BNDES supplied loan data. No funding statement found in the sections read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://researchonline.lse.ac.uk/id/eprint/86923/1/Ottaviano__relaxing-credit-constraints--author.pdf", "https://api.crossref.org/works/10.1016/j.inteco.2017.11.002", "https://api.openalex.org/works?search=Relaxing%20credit%20constraints%20in%20emerging%20economies%20Brazilian%20manufacturers"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Batch hint gave 'performance' in the title; Crossref shows 'productivity' and first author Lage de Sousa (vol. 154, 2018), id adjusted. BNDES link timed out; read the author accepted manuscript (October 2017) from LSE Research Online: abstract, introduction, Sections 4-6, Tables 6-8. Page numbers refer to the manuscript."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "DiD with matched controls removes fixed differences; loan receipt is still selected on time-varying prospects."}
+    identification_strategy: {rating: moderate, note: "Selection-on-observables matching plus DiD; a robustness check uses future (2007) borrowers as controls."}
+    measurement_quality: {rating: moderate, note: "Census-based labour productivity and Levinsohn-Petrin TFP; TFP estimates are very small in magnitude, suggesting scaling issues."}
+    counterfactual_credibility: {rating: moderate, note: "Results flip with control group choice; matched twins are the credible comparison but samples are small."}
+    sample_coverage: {rating: moderate, note: "Broad manufacturing census, not just listed firms, but matched samples shrink to about 1,000-2,700 observations."}
+    statistical_uncertainty: {rating: moderate, note: "Robust SEs reported; matched-sample estimates imprecise."}
+    robustness: {rating: moderate, note: "Null in matched samples consistent across treatment groups and the future-borrower control."}
+    external_validity: {rating: moderate, note: "Large development bank in a high-interest emerging economy; 1998 cohort only."}
+    transparency_reproducibility: {rating: low, note: "Confidential linked administrative data; some results available only on request."}
+    conflicts_of_interest: {rating: moderate, note: "First author employed by the evaluated institution, which provided data; findings are not favourable to it, which limits concern."}
+    neis_relevance: {rating: high, note: "Tests additionality and productivity effects of subsidised development-bank lending to manufacturers."}
+  bias_risks:
+    selection_bias: {level: high, note: "BNDES and retail banks select borrowers; repeat borrowing is itself an outcome of firm prospects."}
+    policy_endogeneity: {level: some_concerns, note: "Loan allocation may respond to firm or sector shocks."}
+    reverse_causality: {level: some_concerns, note: "Firms expecting productivity growth may seek loans."}
+    omitted_variables: {level: some_concerns, note: "Time-varying unobservables addressed only in a robustness check."}
+    pre_trend_violation: {level: unclear, note: "Pre-treatment trends not shown in the sections read."}
+    anticipation_effects: {level: low, note: "Single 1998 grant cohort."}
+    treatment_heterogeneity: {level: high, note: "Repeat versus one-time borrowers differ in constraint and effects."}
+    spillovers_to_controls: {level: some_concerns, note: "BNDES funds also flow through retail banks to non-treated firms."}
+    survivorship_bias: {level: high, note: "Results for TFP differ between surviving-only and all treated groups."}
+    publication_bias: {level: low, note: "Reports null results."}
+    model_dependence: {level: some_concerns, note: "TFP from a production-function estimator; results depend on control group construction."}
+  us_applicability: {rating: moderate, note: "Relevant to DOE LPO and other concessional lending: suggests subsidised loans may restore parity for constrained borrowers without lifting productivity above peers, and that many recipients are not constrained."}
+
+policy_cases:
+  - policy_case_id: lagedesousa2018relaxing-pc1
+    program: "BNDES FINEM and Automatic BNDES subsidised long-term loans to manufacturers (1998 grant cohort)"
+    legislation: []
+    instrument_ids: [development_finance, concessional_loan]
+    objective: "Raise productivity of Brazilian manufacturers by financing new plants, expansions and modernisation."
+    rationales: [financial_market_failure]
+    rationale_evidence: "Tests the rationale: finds credit constraints only among firms that borrowed repeatedly; one-time borrowers were not more constrained than non-recipients."
+    barriers: [limited_access_to_finance, high_cost_of_capital]
+    country: BRA
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Loans granted 1998; outcomes to 2006"
+    policy_intensity: "BNDES disbursed about USD 76 billion in 2012, about 20 percent of aggregate investment (authors' figure)."
+    eligibility: "All firms located in Brazil including foreign-owned; FINEM for projects above USD 5 million, Automatic BNDES via retail banks below"
+    conditionality: ""
+    design_features: [eligibility, foreign_investment_treatment]
+    complementary_policies: ""
+    institutional_arrangements: "State development bank lending directly and through retail banks at subsidised rates."
+
+findings:
+  - finding_id: lagedesousa2018relaxing-f1
+    policy_case_id: lagedesousa2018relaxing-pc1
+    research_question: "Were BNDES borrowers credit constrained before receiving loans?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Investment of firms that borrowed repeatedly was more sensitive to cash flow than that of non-recipients before 1998, indicating credit constraints; firms that borrowed only once showed no such difference, so loans to them were likely not additional."
+    mechanism: "Investment-cash-flow sensitivity as an indicator of financing constraints."
+    conditions: "Pre-1998 behaviour of the 1998 grant cohort."
+    limitations: "Cash-flow sensitivity is a contested proxy for constraints."
+    design_features_tested: []
+    source_location: "Section 4, Table 6, pp. 25-26; Appendix IV for other groups"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: lagedesousa2018relaxing-f2
+    policy_case_id: lagedesousa2018relaxing-pc1
+    research_question: "Did BNDES loans raise borrowers' productivity relative to comparable firms?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Against propensity-score-matched non-recipients, surviving repeat borrowers show no significant difference in labour productivity or TFP in any year 1998-2006; positive labour-productivity effects appear only against unmatched non-recipients and vanish with matching or with future borrowers as controls."
+    mechanism: "Loans let constrained firms match unconstrained peers but do not lead them to choose better projects."
+    conditions: "1998 cohort of FINEM/Automatic BNDES borrowers in manufacturing."
+    limitations: "Matched samples are small; DiD with matching cannot rule out time-varying selection."
+    design_features_tested: []
+    source_location: "Table 7, Group 1 Paired columns, p. 27; text p. 28; Table 9 discussion pp. 30-31"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: lagedesousa2018relaxing-f3
+    policy_case_id: lagedesousa2018relaxing-pc1
+    research_question: "Did BNDES loans lower borrowers' total factor productivity?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "From about 2003, repeat borrowers show significantly lower TFP than unmatched non-recipients, and repeat borrowers including later exits show small negative TFP effects against matched controls; the decline disappears when only surviving borrowers are compared with matched firms."
+    mechanism: "Not identified; could reflect weaker projects or survivorship composition."
+    conditions: "Naive control group, or treated group including non-survivors."
+    limitations: "Sensitive to control-group and survivor definitions; magnitudes of TFP coefficients are very small."
+    design_features_tested: []
+    source_location: "Table 7, TFP columns, p. 27; text p. 28"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: lagedesousa2018relaxing-f4
+    policy_case_id: lagedesousa2018relaxing-pc1
+    research_question: "Did one-time BNDES borrowers gain productivity?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Firms that borrowed only in 1998 show no labour-productivity effect against any control group and a TFP decline only in 2005-2006 against unmatched controls, which disappears with matching."
+    mechanism: "Recipients were not credit constrained, so the loan substituted for other finance."
+    conditions: "One-time borrowers."
+    limitations: "Small matched samples."
+    design_features_tested: []
+    source_location: "Table 8, p. 30; text p. 29"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: lagedesousa2018relaxing-e1
+    finding_id: lagedesousa2018relaxing-f2
+    outcome_measure: "Log labour productivity (value added per employee)"
+    treatment_measure: "BNDES loan recipient (repeat borrowers, survivors) x 2000"
+    estimate: 0.194
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.118
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "2,336 observations"
+    estimation_method: "DiD with propensity-score-matched controls, robust SEs"
+    specification: "Table 7, Group 1 vs Paired, labour productivity, effect in 2000"
+    time_horizon: "2 years after 1998 grant"
+    baseline: ""
+    geography: BRA
+    technology: manufacturing_general
+    transferability: "Development-bank lending to established manufacturers."
+    source_location: "Table 7, Group 1 / Paired / Labor column, row Effect in 2000, p. 27"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 7, Group 1 / Paired / Labor, Effect in 2000, p. 27 (0.194, SE 0.118; N 2,336)"
+  - estimate_id: lagedesousa2018relaxing-e2
+    finding_id: lagedesousa2018relaxing-f2
+    outcome_measure: "Log labour productivity (value added per employee)"
+    treatment_measure: "BNDES loan recipient (repeat borrowers, survivors) x 2000"
+    estimate: 0.181
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0562
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "203,418 observations"
+    estimation_method: "DiD against all non-recipients (naive Group A)"
+    specification: "Table 7, Group 1 vs Group A, labour productivity, effect in 2000; contrasts with matched estimate e1"
+    time_horizon: "2 years after 1998 grant"
+    baseline: ""
+    geography: BRA
+    technology: manufacturing_general
+    transferability: "Shows sensitivity of conclusions to control group."
+    source_location: "Table 7, Group 1 / Group A / Labor column, row Effect in 2000, p. 27"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 7, Group 1 / Group A / Labor, Effect in 2000, p. 27 (0.181***, SE 0.0562; N 203,418)"
+  - estimate_id: lagedesousa2018relaxing-e3
+    finding_id: lagedesousa2018relaxing-f3
+    outcome_measure: "TFP (Levinsohn-Petrin)"
+    treatment_measure: "BNDES loan recipient (repeat borrowers incl. non-survivors) x 2006"
+    estimate: -0.00248
+    unit: "TFP units as reported"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.00125
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "2,689 observations"
+    estimation_method: "DiD with propensity-score-matched controls"
+    specification: "Table 7, Group 2 vs Paired, TFP, effect in 2006"
+    time_horizon: "8 years after grant"
+    baseline: ""
+    geography: BRA
+    technology: manufacturing_general
+    transferability: "Small magnitude; survivorship-sensitive."
+    source_location: "Table 7, Group 2 / Paired / TFP column, row Effect in 2006, p. 27"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 7, Group 2 / Paired / TFP, Effect in 2006, p. 27 (-0.00248**, SE 0.00125; N 2,689)"

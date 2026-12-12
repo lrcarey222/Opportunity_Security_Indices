@@ -1,0 +1,205 @@
+study:
+  study_id: david2000public
+  title: "Is public R&D a complement or substitute for private R&D? A review of the econometric evidence"
+  authors: ["David, Paul A.", "Hall, Bronwyn H.", "Toole, Andrew A."]
+  year: 2000
+  journal_or_publisher: "Research Policy 29(4-5): 497-529"
+  doi: "10.1016/s0048-7333(99)00087-6"
+  working_paper_id: "NBER w7373"
+  url: "https://www.nber.org/papers/w7373"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 7373 (October 1999)", url: "https://www.nber.org/system/files/working_papers/w7373/w7373.pdf", relation: earlier_working_paper}
+  summary: "Surveys about 35 years of econometric studies on whether government R&D funding to firms and industries adds to or displaces private R&D. The authors build a simple framework in which public funding can shift a firm's marginal return to R&D or its marginal cost of capital, and use it to explain why studies at different levels of aggregation should not be expected to agree. They tabulate 33 sets of results: one third report net substitution (crowding out), and substitution is much more common in firm and line-of-business studies (9 of 19) than in industry or national studies (2 of 14), where common shocks to technological opportunity and rising R&D input prices tend to produce apparent complementarity. They stress that most studies do not treat public funding as endogenous and that the policy 'experiment' is rarely specified. They decline to give a single answer and call for structural and better-identified work."
+  research_designs: [literature_review, theoretical]
+  primary_design: literature_review
+  pillars: [tools]
+  themes: [additionality]
+  countries: [WLD, USA]
+  technologies: [economy_wide]
+  study_period: "Studies published c. 1965-1999"
+  funding_conflicts: "Not reported in the sections read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://www.nber.org/system/files/working_papers/w7373/w7373.pdf", "https://api.crossref.org/works/10.1016/s0048-7333(99)00087-6"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-11", notes: "Verified via Crossref. The given DOI link is the paywalled journal page; read the open NBER w7373 version (October 1999), prepared for the same Research Policy issue: abstract, Section 2.7, Section 3.2 extracts, Section 4 and Table 5. Page numbers refer to the working paper."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Narrative review; no own estimation."}
+    identification_strategy: {rating: low, note: "Most reviewed studies lack an exogenous source of variation; the review itself highlights this."}
+    measurement_quality: {rating: moderate, note: "Classification of studies as substitution or complementarity is a judgement on heterogeneous estimands."}
+    counterfactual_credibility: {rating: low, note: "Reviewed studies rarely specify the counterfactual; authors' own criticism."}
+    sample_coverage: {rating: moderate, note: "33 result sets, about two thirds US-based and weighted to the third quarter of the 20th century."}
+    statistical_uncertainty: {rating: not_applicable, note: "Vote count without pooling."}
+    robustness: {rating: low, note: "Vote counting is sensitive to inclusion and classification choices."}
+    external_validity: {rating: moderate, note: "Mostly US and European grants and defence contracts before 2000."}
+    transparency_reproducibility: {rating: high, note: "Study-by-study tables list each source and classification."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Foundational synthesis on additionality versus crowding out of public R&D support."}
+  bias_risks:
+    selection_bias: {level: high, note: "Reviewed studies mostly ignore selection of recipients into funding."}
+    policy_endogeneity: {level: high, note: "Public funding often responds to the same opportunities that drive private R&D."}
+    reverse_causality: {level: some_concerns, note: "Firms with R&D capability win more public funding."}
+    omitted_variables: {level: high, note: "Technological opportunity drives both public and private R&D, especially at industry level."}
+    pre_trend_violation: {level: not_applicable, note: "Review."}
+    anticipation_effects: {level: not_applicable, note: "Review."}
+    treatment_heterogeneity: {level: high, note: "Programmes, instruments and levels of aggregation differ widely."}
+    spillovers_to_controls: {level: some_concerns, note: "Input-price effects of public funding affect all firms."}
+    survivorship_bias: {level: unclear, note: "Not discussed."}
+    publication_bias: {level: some_concerns, note: "No formal assessment of selective publication."}
+    model_dependence: {level: some_concerns, note: "Results depend on whether R&D is measured in nominal or real terms and on aggregation."}
+  us_applicability: {rating: moderate, note: "Two thirds of studies use US data, but dominated by Cold War defence contracts and older programmes."}
+
+policy_cases:
+  - policy_case_id: david2000public-pc1
+    program: "Government R&D grants, contracts and subsidised R&D loans to firms and industries (multiple countries, reviewed collectively)"
+    legislation: []
+    instrument_ids: [applied_rd_grant, public_procurement, concessional_loan]
+    objective: "Raise total R&D by inducing additional private R&D."
+    rationales: [knowledge_spillovers]
+    rationale_evidence: "Rationale assumed; the review examines additionality, not whether spillovers justify support."
+    barriers: [technical_uncertainty, high_cost_of_capital]
+    country: WLD
+    geographic_scale: global
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "c. 1960s-1990s"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [eligibility]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: david2000public-f1
+    policy_case_id: david2000public-pc1
+    research_question: "Does public R&D funding crowd out private R&D?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: synthesis
+    principal_result: "Of 33 sets of econometric results, 11 (one third) report net substitution of public for private R&D; the rest report complementarity. The authors decline to draw a definitive conclusion on sign or size."
+    mechanism: "Public funding can raise the marginal return to private R&D or lower its cost, but can also fund projects firms would have done anyway and bid up R&D input prices."
+    conditions: "Mixed instruments, countries and periods."
+    limitations: "Vote count; studies largely non-causal."
+    design_features_tested: []
+    source_location: "Section 4, pp. 47-48; Table 5, p. 48"
+    strategic_choices: [accelerate, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: david2000public-f2
+    policy_case_id: david2000public-pc1
+    research_question: "Does evidence of additionality depend on the level of aggregation?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: synthesis
+    principal_result: "Substitution is reported in 9 of 19 firm and line-of-business studies but only 2 of 14 industry or national studies; the authors argue aggregate complementarity is partly an artefact of common technological-opportunity shocks and higher R&D input prices."
+    mechanism: "Unobserved industry opportunity drives both public and private R&D; government demand raises R&D input prices, inflating nominal private R&D."
+    conditions: "Applies to interpreting aggregate correlations."
+    limitations: "Small number of studies per cell."
+    design_features_tested: []
+    source_location: "Section 4, pp. 47-49; Table 5, p. 48"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: david2000public-f3
+    policy_case_id: david2000public-pc1
+    research_question: "How reliable is the econometric evidence on R&D additionality?"
+    pillar: institutions
+    outcome_id: investment_additionality
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: synthesis
+    principal_result: "Most studies do not treat public funding as endogenous despite selection of recipients by agencies; only a few (e.g. Wallsten on SBIR, Busom on Spanish loans) address selection, and Wallsten finds near one-for-one displacement among publicly traded SBIR recipients while Busom finds full crowding out for about 30 percent of Spanish firms."
+    mechanism: "Agencies pick winners with high R&D propensity, biasing naive comparisons toward complementarity."
+    conditions: "Firm-level grant and subsidised loan programmes."
+    limitations: "Review of a small set of selection-corrected studies."
+    design_features_tested: []
+    source_location: "Section 2.7, pp. 23-24; Section 3.2, p. 35"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: david2000public-f4
+    policy_case_id: david2000public-pc1
+    research_question: "Do additionality findings differ between US and other countries' programmes?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: synthesis
+    principal_result: "Five-sixths of non-US studies report complementarity versus about four-sevenths of US-only studies; the authors suggest this may reflect differences between US federal (largely defence) contracts and recent European industrial R&D programmes."
+    mechanism: "Programme purpose and terms shape additionality."
+    conditions: "US evidence dominated by defence, aeronautics and space contracts from the mid-century."
+    limitations: "Confounded with period and aggregation level."
+    design_features_tested: []
+    source_location: "Section 4, pp. 47-48; Table 5, p. 48"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: david2000public-e1
+    finding_id: david2000public-f1
+    outcome_measure: "Number of result sets reporting net substitution of public for private R&D"
+    treatment_measure: "Public R&D funding (various)"
+    estimate: 11
+    unit: "studies out of 33"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "33 result sets"
+    estimation_method: "Vote count"
+    specification: "All levels of aggregation"
+    time_horizon: ""
+    baseline: ""
+    geography: WLD
+    technology: economy_wide
+    transferability: ""
+    source_location: "Table 5, row 'All levels of aggregation', p. 48"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 5, row 'All levels of aggregation', p. 48 (11 of 33)"
+  - estimate_id: david2000public-e2
+    finding_id: david2000public-f2
+    outcome_measure: "Number of firm-level and lower studies reporting net substitution"
+    treatment_measure: "Public R&D funding (various)"
+    estimate: 9
+    unit: "studies out of 19"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "19 result sets"
+    estimation_method: "Vote count"
+    specification: "Firm and lower level of aggregation"
+    time_horizon: ""
+    baseline: ""
+    geography: WLD
+    technology: economy_wide
+    transferability: ""
+    source_location: "Table 5, row 'Firm and Lower: Number of studies surveyed', p. 48"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-11: confirmed at Table 5, Firm and Lower, 'Number of studies surveyed', p. 48 (9 of 19)"
