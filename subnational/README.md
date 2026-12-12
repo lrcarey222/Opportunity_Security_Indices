@@ -25,6 +25,18 @@ $env:AIZ_DATA_ROOT = "C:/path/to/AIZ-Landscape-Assessment"; $env:EIG_ROOT = "C:/
 `scripts/assess.py` writes its tables back into the db under `AIZ_DATA_ROOT`, so point it at a copy if you
 want to keep the original untouched.
 
+## Technology x stage fit (batteries first)
+
+`scripts/sector_fit.py --tech batteries` links the OSI technology x stage nodes to US candidates. For each of
+the six battery stages, every candidate is labelled Established, Emerging, Ready, Partial, Site only or Weak.
+The labels rest on four kinds of evidence: plants (Clean Investment Monitor, by status), industry
+specialisation (QCEW), neighbouring-stage plants and site size. The plant rules follow Bruegel's European Clean
+Tech Tracker.
+
+Results are in `outputs/sector_fit/` (`batteries_summary.md` to start). The method, findings and gaps are in
+[docs/sector_fit.md](docs/sector_fit.md). Run it after `assess.py`, because it reads the shortlist and tiers.
+Extraction is not covered yet (no mine data).
+
 ## US national pilot
 
 A reproducible database and pilot candidate comparison for the *AIZ Landscape Assessment Framework*,

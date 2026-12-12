@@ -146,7 +146,9 @@ technology x stage cards from the posture bundle (`scripts/41_export_fantasy_dra
 **Sub-national module** (`subnational/`, Python): the *AIZ Landscape Assessment* ranks places within a country as
 candidate AIZs. It includes the US national pilot (1,366 candidate regions screened, 479 shortlisted, 67 in
 Tier 1, with researched profiles) and a Europe Phase 1 prototype for eight EU countries (1,095 candidates built
-from functional urban areas). Data stays outside git (`AIZ_DATA_ROOT`). It is not yet wired into the Explorer.
+from functional urban areas). A technology x stage layer (`scripts/sector_fit.py`, batteries first) labels each
+US candidate for each supply-chain stage, linking OSI's nodes to local clusters. Data stays outside git
+(`AIZ_DATA_ROOT`). It is not yet wired into the Explorer.
 See [subnational/README.md](subnational/README.md).
 
 ## Data
