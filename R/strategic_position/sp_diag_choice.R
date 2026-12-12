@@ -12,7 +12,7 @@ sp_diag_choice_distribution <- function(tbl, by) {
   for (v in SP_CHOICES) if (!v %in% names(out)) out[[v]] <- 0L
   out$n_cells <- rowSums(out[, SP_CHOICES])
   out$compete <- out$preserve + out$catch_up + out$partner
-  out$deploy <- out$accelerate + out$watch
+  out$deploy <- out$deploy_high + out$deploy_medium + out$deploy_low + out$watch
   out[, c(by, "n_cells", SP_CHOICES, "compete", "deploy")]
 }
 

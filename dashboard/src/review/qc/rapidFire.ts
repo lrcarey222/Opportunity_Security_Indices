@@ -481,6 +481,8 @@ function postureResolve(a: RapidFireAssertion, s: CaseSnapshot, b: DecodedBundle
     else if (t.test === 'large_yard_case' && t.result === 'yes' && typeof t.value === 'number' && typeof t.threshold === 'number')
       parts.push(`the step judged mature and commodity-like (${t.value} of 8 commodity signals hold; ${t.threshold} are enough)`);
   }
+  // the deployment priority (schema 3) reads the security, demand and climate cases; deployment need is shown as context
+  if (stage === 'Deployment' && typeof f.deployment_need?.value === 'number') parts.push(`deployment need ${num2(f.deployment_need.value)} as context (the priority reads the security, demand and climate cases)`);
   const ctx: string[] = [];
   // Blind-first (docs/QC_UX_REVIEW.md "Rapid fire comes first"): a Secure call by the whole-energy-system route rests
   // on the country's dependence on imports, not on who supplies them, so its basis gives the route and the country's
@@ -690,16 +692,16 @@ export const AGGREGATE_METRICS: Readonly<Record<string, AggregateMetric>> = {
       };
     },
   },
-  share_accelerate_of_assessed_deployment_cells: {
+  share_deploy_high_of_assessed_deployment_cells: {
     bundle: 'posture',
     path: '/countries',
     label: 'Every country and technology, deployment',
     compute(b) {
       const { counts, total, assessed } = choiceCounts(b, DEPLOYMENT_STAGE);
-      const acc = (counts.deploy_high ?? 0) + (counts.deploy_medium ?? 0);
+      const acc = counts.deploy_high ?? 0;
       return {
         value: assessed ? acc / assessed : null,
-        basis: `At deployment, ${fmtInt(acc)} of ${fmtInt(assessed)} assessed country and technology calls (${pct(acc, assessed)}) have a High or Medium Deploy priority: at least one strong security, demand or climate case for more deployment. The other ${fmtInt(counts.deploy_low ?? 0)} are Low (no strong case), and ${fmtInt(total - assessed)} are not assessed.`,
+        basis: `At deployment, ${fmtInt(acc)} of ${fmtInt(assessed)} assessed country and technology calls (${pct(acc, assessed)}) are a high deployment priority: at least two strong cases among security, demand and climate. ${fmtInt(counts.deploy_medium ?? 0)} are medium (one strong case), ${fmtInt(counts.deploy_low ?? 0)} low (none), and ${fmtInt(total - assessed)} are not assessed.`,
       };
     },
   },
@@ -783,7 +785,7 @@ export function snapshotContextOf(run: Pick<ShippedQcRun, 'posture' | 'aib'> | n
 // ---- polarity sanity ---------------------------------------------------------------------------------------------
 
 const RESTRAINT_VALUES = new Set(['watch', 'partner', 'LOW INTERVENTION', 'none', 'narrower', NO_STAGE, 'no-relationship', 'outside', 'bilateral arrangement sufficient']);
-const ACTION_VALUES = new Set(['secure', 'preserve', 'catch_up', 'accelerate', 'BUILD', 'COORDINATE', 'MANAGE SPECIALIZATION', 'sectoral', 'candidate compact', 'thesis']);
+const ACTION_VALUES = new Set(['secure', 'preserve', 'catch_up', 'deploy_high', 'BUILD', 'COORDINATE', 'MANAGE SPECIALIZATION', 'sectoral', 'candidate compact', 'thesis']);
 
 // ---- the build ---------------------------------------------------------------------------------------------------
 

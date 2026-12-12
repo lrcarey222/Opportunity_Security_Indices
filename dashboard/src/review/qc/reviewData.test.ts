@@ -93,7 +93,7 @@ describe('buildReviewData', () => {
   });
   it('fills canonical option sets in framework scenarios (valid again after filling)', () => {
     const b = buildOnce();
-    expect(b.frameworkScenarios.scenarios[0].options.map((o) => o.value)).toEqual(['secure', 'preserve', 'catch_up', 'partner', 'accelerate', 'watch', 'not_assessed']);
+    expect(b.frameworkScenarios.scenarios[0].options.map((o) => o.value)).toEqual(['secure', 'preserve', 'catch_up', 'partner', 'deploy_high', 'deploy_medium', 'deploy_low', 'watch', 'not_assessed']);
     expect(validateFrameworkScenarios(b.frameworkScenarios).errors).toEqual([]);
     expect(optionSetOptions('compact_decision')!.map((o) => o.value)).toContain('sectoral');
     expect(optionSetOptions('custom')).toBeNull();

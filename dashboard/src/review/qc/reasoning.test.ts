@@ -129,7 +129,7 @@ describe.skipIf(!HAVE_REAL)('reasoning of the shipped campaign', () => {
     expect(m.alternatives[0]).toMatchObject({ value: 'watch' });
     expect(m.alternatives[0].margin).toMatch(/Commodity signals 4 of 5/);
   });
-  it('triage Watch (NLD oil refining), Preserve (DEU grid components) and Deployment Watch (USA nuclear, 0.597 vs 0.6)', () => {
+  it('triage Watch (NLD oil refining), Preserve (DEU grid components) and a High deployment priority (USA nuclear)', () => {
     // a strong position with low need and a low prize stays open (golden case GC_003)
     const w = post('NLD', 'Oil', 'Refining');
     expect(w.conclusion.value).toBe('watch');
@@ -142,7 +142,8 @@ describe.skipIf(!HAVE_REAL)('reasoning of the shipped campaign', () => {
     expect(g.rule).toMatch(/High value and a top-quarter position/);
     wellFormed({ ...g, technical_path: '/x' });
     const d = post('USA', 'Nuclear', 'Deployment');
-    expect(d.alternatives[0]).toMatchObject({ value: 'accelerate', margin: 'Deployment need 0.597 vs bar 0.6 (−0.003)' });
+    expect(d.conclusion.value).toBe('deploy_high');
+    expect(d.alternatives[0]).toMatchObject({ value: 'deploy_medium', margin: 'One strong case fewer' });
   });
   it('AIB nodes: the class bars and the shipped variants', () => {
     const mag = reason('aib_node', { node: 'rare-earth-permanent-magnets', scenario: 'decoupling' }, decoded);

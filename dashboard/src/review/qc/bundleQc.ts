@@ -314,8 +314,9 @@ function postureChecks(input: BundleQcInput, R: Rows): void {
     if (dep && c.posture === 'C') inv.push(`${k}: Compete at Deployment & Use`);
     if (!dep && (c.deployMode === 'deploy_high' || c.deployMode === 'deploy_medium' || c.deployMode === 'deploy_low')) inv.push(`${k}: Deploy priority outside Deployment & Use`);
     if (dep && c.deployMode === 'watch') inv.push(`${k}: Watch at Deployment & Use (schema 3 uses the Deploy priority)`);
-    if (c.posture === 'N' && c.need !== null) inv.push(`${k}: not assessed with a need value`);
-    if (c.posture !== 'N' && c.posture !== 'S' && c.need === null) inv.push(`${k}: assessed without a need value`);
+    if (c.posture === 'N' && !dep && c.need !== null) inv.push(`${k}: not assessed with a need value`);
+    // at Deployment & Use deployment need is context (schema 3): a security or demand case can rate a cell without it
+    if (c.posture !== 'N' && c.posture !== 'S' && !dep && c.need === null) inv.push(`${k}: assessed without a need value`);
     if (c.posture !== 'N' && c.posture !== 'S' && !dep && c.prize === null) inv.push(`${k}: assessed producing cell without a prize`);
     if (v && v !== 'not_assessed') {
       const y = yardOfVerb(v);
