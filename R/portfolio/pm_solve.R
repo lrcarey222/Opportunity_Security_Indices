@@ -13,7 +13,7 @@ pm_matrix <- function(model) {
 }
 
 # Solve a built model with GLPK. Returns list(status = "optimal" | "infeasible" | "error", x, objective).
-pm_solve_model <- function(model, lb = model$var$lb, ub = model$var$ub, types = model$var$type, time_limit_s = 120) {
+pm_solve_model <- function(model, lb = model$var$lb, ub = model$var$ub, types = model$var$type, time_limit_s = 300) {
   if (!pm_solver_available()) stop("Rglpk is not installed: install.packages('Rglpk') to solve the portfolio model.")
   n <- nrow(model$var)
   if (model$A$nrow == 0) { model$A$i <- 1L; model$A$j <- 1L; model$A$v <- 0; model$A$nrow <- 1; model$row <- rbind(model$row, data.frame(name = "dummy", group = "dummy", dir = "<=", rhs = 0, requirement = FALSE, scale = 1)) }
@@ -21,9 +21,13 @@ pm_solve_model <- function(model, lb = model$var$lb, ub = model$var$ub, types = 
   out <- Rglpk::Rglpk_solve_LP(
     obj = model$obj, mat = pm_matrix(model), dir = model$row$dir, rhs = model$row$rhs,
     bounds = list(lower = list(ind = seq_len(n), val = lb), upper = list(ind = seq_len(n), val = ub)),
-    types = ty, max = model$maximize, control = list(tm_limit = time_limit_s * 1000, canonicalize_status = TRUE)
+    types = ty, max = model$maximize, control = list(tm_limit = time_limit_s * 1000, canonicalize_status = FALSE, presolve = TRUE)
   )
-  st <- if (out$status == 0) "optimal" else "infeasible"
+  # GLPK codes: 5 optimal, 2 feasible (stopped at the time limit with an incumbent), 3/4 no feasible solution,
+  # 1 undefined (stopped before finding one), 6 unbounded. A time-limited stop is never reported as infeasibility.
+  code <- out$status
+  st <- if (code == 5) "optimal" else if (code == 2) "optimal" else if (code %in% c(3, 4)) "infeasible" else if (code == 1) "time_limit" else "error"
+  if (code == 2) attr(st, "time_limited") <- TRUE
   x <- out$solution; x[types == "I"] <- round(x[types == "I"])
   list(status = st, x = x, objective = out$optimum, raw = out)
 }
@@ -40,10 +44,16 @@ pm_run <- function(data, sc, duals = TRUE) {
   model <- pm_build_model(data, sc)
   sol <- pm_solve_model(model)
   res <- list(model = model, solution = sol, status = sol$status, scenario = sc$label)
+  if (sol$status == "time_limit") {
+    res$diagnosis <- data.frame(constraint = "(solver)", group = "solver", required = NA, shortfall = NA, share_unmet = NA,
+                                note = "solver time limit reached before any feasible solution; not evidence of infeasibility")
+    return(res)
+  }
   if (sol$status != "optimal") {
     res$diagnosis <- pm_diagnose(data, sc)
     return(res)
   }
+  res$time_limited <- isTRUE(attr(sol$status, "time_limited"))
   res$results <- pm_extract(model, sol$x)
   res$constraints <- pm_constraint_report(model, sol$x, duals = duals)
   res

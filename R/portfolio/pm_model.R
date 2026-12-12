@@ -134,8 +134,10 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
   }
   base_avail <- function(cid, surv_fun) {
     cr <- capt[capt$capability_id == cid, ]
-    pm_num0(cr$baseline_domestic) * surv_fun("domestic", "") + pm_num0(cr$baseline_partner) * surv_fun("partner", "") +
-      pm_num0(cr$baseline_adversary) * surv_fun("adversary", "")
+    # share-based baselines (supply defined as a share of demand) grow with demand; absolute ones stay fixed
+    bm <- if (isTRUE(cr$baseline_scales_with_demand) && isTRUE(cr$demand_sensitive)) dm else 1
+    bm * (pm_num0(cr$baseline_domestic) * surv_fun("domestic", "") + pm_num0(cr$baseline_partner) * surv_fun("partner", "") +
+      pm_num0(cr$baseline_adversary) * surv_fun("adversary", ""))
   }
   # gateways: trusted capacity of a capability in the start year must reach a share of demand
   gw <- data$gateways
@@ -248,7 +250,7 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
   fscale <- max(1, sum(abs(sc_fiscal_pv)))
   if (obj_type == "max_net_value") { acc(netv, 1); acc(fisv, -1e-6) }
   else if (obj_type == "min_fiscal") { maximize <- FALSE; acc(fisv, 1); acc(netv, -1e-6) }
-  else if (obj_type == "max_resilience") { obj[mvar] <- 1; acc(fisv, -1e-4 / fscale) }
+  else if (obj_type == "max_resilience") { obj[mvar] <- 1; acc(fisv, -1e-8) }   # tie-break: never buy capacity that adds no coverage (1e-8 per $m PV)
   else if (obj_type == "weighted") {
     wt <- sc$objective$weights; scl <- sc$objective$scales %||% list()
     s <- function(n) as.numeric(scl[[n]] %||% 1)

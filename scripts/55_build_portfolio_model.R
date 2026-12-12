@@ -71,7 +71,7 @@ for (s in names(cfg$scenarios)) {
     if (nrow(res$fiscal_by_category)) fc[[s]] <- cbind(scenario = s, res$fiscal_by_category)
     capy[[s]] <- cbind(scenario = s, res$capacity)
     if (nrow(res$interactions)) ixs[[s]] <- cbind(scenario = s, res$interactions)
-  } else inf[[s]] <- cbind(scenario = s, r$diagnosis)
+  } else if (nrow(r$diagnosis)) inf[[s]] <- cbind(scenario = s, r$diagnosis)
   cat(sprintf("%-28s %s\n", s, r$status))
 }
 bind <- function(l) if (length(l)) do.call(rbind, l) else data.frame()

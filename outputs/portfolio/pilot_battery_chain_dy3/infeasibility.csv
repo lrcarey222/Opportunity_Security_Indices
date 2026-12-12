@@ -1,0 +1,3 @@
+"scenario","constraint","group","required","shortfall","share_unmet","note"
+"C80_2035_existing_authority","resilience[US_LI_CHEM,ADV_CUTOFF,2035]","resilience",101.333176,21.333176,0.096512097933478,""
+"C80_2035_existing_authority","resilience[US_GRAPHITE,ADV_CUTOFF,2035]","resilience",216.83388,76.4147624085343,0.200212992828793,""

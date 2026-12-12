@@ -1,0 +1,11 @@
+"intervention_id","capability_id","label","p_invest","strike_usd_t","gross_capacity","loan_face","procurement_incremental_annual","tax_expenditure_annual","equity_gross","resource_cost_pv","n_tranches"
+"LI_DOM_CFD","US_LI_CHEM","US integrated lithium chemicals plant (DLE/brine, South West Arkansas scale) - loan + 15-yr CfD at 19,810 + 45X",0.899929774102314,19813.3651016201,17.2111569297068,913.428720713849,82.843582123958,10.1958893651583,0,0,8
+"CAM_DOM_CFD","US_CATHODE","US cathode active material plant (NMC, Ultium CAM scale) - loan + 15-yr CfD at 26,140 + 45X",0.900505043043119,26144.1813263154,21.6121210330349,453.854541693732,24.7281853080676,50.7884844276319,0,0,12
+"CELL_DOM_CFD","US_CELLS","US LFP storage cell plant (10 GWh) - loan + 15-yr CfD at 62,590,000 + 45X",0.899970622397153,62593822.7955901,7.6497502903758,629.979435678007,96.339599587507,267.741260163153,0,1458.98923496412,8
+"LI_ALLY_OFFTAKE","US_LI_CHEM","Lithium chemicals offtake (Chile/Argentina/Australia) beyond 2024 imports",1,,10,0,10,0,0,80,6
+"CAM_ALLY_OFFTAKE","US_CATHODE","Korean/Japanese CAM offtake beyond baseline",1,,10,0,20,0,0,160,6
+"CELL_ALLY_OFFTAKE","US_CELLS","Korean/Japanese cell offtake beyond baseline ($10/kWh premium)",1,,10,0,100,0,0,800,3
+"CAM_ALLY_JV","US_CATHODE","Korean CAM plant, US co-funded - co-funded CfD at 25,000",0.999933441149272,25000,11.9992012937913,83.1544649659734,0,0,0,0,4
+"LI_STOCKPILE","US_LI_CHEM","NDS stockpile of battery-grade lithium chemicals (5 kt LCE tranches); covers a 1-year disruption",1,,5,0,2.25,0,75,41.25,12
+"GRA_STOCKPILE","US_GRAPHITE","NDS stockpile of anode graphite (10 kt tranches); covers a 1-year disruption",1,,10,0,1.8,0,60,33,15
+"CAM_COMMITTED","US_CATHODE","Committed US CAM capacity raising domestic share 30% -> 50% by 2035 [existing policy, zero additional cost]",1,,127.592,0,0,0,0,0,1

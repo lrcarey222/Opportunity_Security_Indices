@@ -236,3 +236,16 @@ test_that("learning: per-plant cost multipliers apply in order and plants are wh
   m2 <- pm_build_model(d, sc); expect_true(all(m2$var$type[m2$Z$var[m2$Z$k > 1]] == "C"))
   expect_equal(pm_run(d, sc, duals = FALSE)$results$totals$fiscal_pv, 150, tolerance = 1e-6)   # 1.5 plants x 100
 })
+
+test_that("share-based baselines scale with demand; absolute ones do not", {
+  skip_if_not_installed("Rglpk")
+  d <- pm_tiny(list(pm_tiny_iv("A", grant = 10, gross_capacity = 100, econ_benefit_pv = 0)),
+               disruptions = data.frame(disruption_id = "CUT", capability_id = "*", source_class = "adversary", note = "", survival = 0))
+  d$capabilities$demand_sensitive <- TRUE
+  sc <- pm_sc(budget = 1000, economic = list(demand_mult = 2), security = list(disruptions = "CUT", resilience_years = 2027, floors = list(default = 0, C1 = 0.1)),
+              objective = list(type = "min_fiscal"))
+  # demand 100 x 2 = 200, floor 20; domestic baseline 10 -> needs A when fixed, not when it scales to 20
+  expect_equal(nrow(pm_run(d, sc, duals = FALSE)$results$portfolio), 1)
+  d$capabilities$baseline_scales_with_demand <- TRUE
+  expect_equal(nrow(pm_run(d, sc, duals = FALSE)$results$portfolio), 0)
+})

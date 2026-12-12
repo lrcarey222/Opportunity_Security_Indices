@@ -1,0 +1,5 @@
+"capability_id","label","family","tech_id","stage_id","aib_posture","strategic_choice","unit","evidence_quality","param_status","source_ids","demand_target","baseline_domestic","baseline_partner","baseline_adversary","demand_sensitive","baseline_scales_with_demand"
+"US_LI_CHEM","Battery-grade lithium chemicals (kt LCE)","batteries","Batteries","Refining","partner","partner","kt LCE/yr","low","estimated","EV-IEA-CM2026;EV-GCIM-CAP;EV-COMTRADE-BAT",183.3,59.5,16,107.8,TRUE,FALSE
+"US_CATHODE","Cathode active material (kt CAM)","batteries","Batteries","Refining","catch_up","catch_up","kt/yr","low","estimated","EV-IEA-GEVO2026-PDF;EV-BATPAC6",529,158.7,238.1,132.3,TRUE,TRUE
+"US_GRAPHITE","Battery-grade graphite (kt AAM)","batteries","Batteries","Refining","secure","secure","kt/yr","low","estimated","EV-BATPAC6;EV-COMTRADE-GRA",316.5,14.7,73.8,228,TRUE,FALSE
+"US_CELLS","Lithium-ion cells (GWh)","batteries","Batteries","Assembly","preserve","preserve","GWh/yr","low","estimated","EV-IEA-GEVO2026-PDF;EV-COMTRADE-BAT",340,272,17,51,TRUE,TRUE
