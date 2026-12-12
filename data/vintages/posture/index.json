@@ -1211,9 +1211,9 @@
       "git_commit": "f86d6b72-dirty",
       "commit_dirty": true,
       "stamp_source": "bundle",
-      "provisional": true,
+      "provisional": false,
       "core_file": "dashboard/public/data/posture/posture-core.36da874d.json",
-      "core_commit": null,
+      "core_commit": "942f7d8a",
       "method": {
         "id": "m-ce1f97ab",
         "engine": "m-09444ad4",
