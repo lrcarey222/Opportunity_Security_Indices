@@ -656,7 +656,8 @@ qc_posture_invariants_sp <- function(tbl, table = "strategic_position_tbl", verb
   dep <- t$supply_chain == "Deployment"
   secure <- ch == "secure"
   need_na <- is.na(qc_col(t, "supply_chain_need", NA_real_)) | is.na(qc_col(t, "strategic_industrial_value", NA_real_))
-  dn_na <- is.na(qc_col(t, "deployment_need", NA_real_))
+  # Deployment cells are not assessed exactly when the Deploy priority is (deploy_priority.R)
+  dn_na <- !(qc_col(t, "deploy_priority", NA_character_) %in% c("high", "medium", "low"))
   missing_input <- ifelse(dep, dn_na, need_na)
   rules <- list(
     posture_matches_choice = post != unname(verb_posture[ch]) | is.na(post),
@@ -664,7 +665,7 @@ qc_posture_invariants_sp <- function(tbl, table = "strategic_position_tbl", verb
     deploy_mode_alone = post %in% "deploy" & (is.na(dm) | dm != ch | !is.na(m)),
     secure_or_na_without_mode = post %in% c("secure", "not_assessed") & (!is.na(m) | !is.na(dm)),
     no_compete_at_deployment = dep & post %in% "compete",
-    accelerate_only_at_deployment = ch %in% "accelerate" & !dep,
+    deploy_priority_only_at_deployment = ch %in% c("deploy_high", "deploy_medium", "deploy_low") & !dep,
     not_assessed_iff_input_missing = !secure & (ch %in% "not_assessed") != missing_input
   )
   out <- lapply(names(rules), function(nm) {

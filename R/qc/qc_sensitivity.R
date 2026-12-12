@@ -125,7 +125,9 @@ qc_sens_choice <- function(tbl, cfg = list(), need = NULL, prize = NULL, capped 
                       large_v, capped_v)
   if (!is.null(dn_min_families)) {
     fam <- if ("dn_families_observed" %in% names(tbl)) suppressWarnings(as.integer(tbl$dn_families_observed)) else rep(NA_integer_, nrow(tbl))
-    v[dep & v %in% "accelerate" & (is.na(fam) | fam < dn_min_families)] <- "watch"
+    # the Deploy priority no longer reads deployment-need families (deploy_priority.R): a family floor lowers a
+    # High or Medium priority to Low, as it lowered Accelerate to Watch
+    v[dep & v %in% c("deploy_high", "deploy_medium") & (is.na(fam) | fam < dn_min_families)] <- "deploy_low"
   }
   v[is.na(tbl$strategic_choice)] <- NA_character_
   v

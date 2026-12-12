@@ -112,6 +112,28 @@ dp_reason <- function(security, demand, climate, basis, capped) {
   }, character(1))
 }
 
+# The columns the engine carries (scripts/26 -> decision_engine.R). Categorical readings and counts only: the
+# climate share and efficiency can be BNEF-derived values and never enter the engine table or its exports.
+DP_ENGINE_COLS <- c("deploy_priority", "lens_security", "lens_demand", "lens_climate", "climate_basis", "deploy_strong_n",
+                    "deploy_assessed_n", "deploy_fossil_capped", "deploy_priority_reason")
+
+# Join the priority onto a strategic position table (all stages; NA off Deployment). fossil: iso3,
+# dnm_fossil_power_share (the deployment-need table). world / bnef: the lens tables (bnef may be NULL).
+dp_attach <- function(sp, fossil, bnef, world, cfg) {
+  if (!is.null(fossil) && !"dnm_fossil_power_share" %in% names(sp)) {
+    f <- fossil[!is.na(fossil$dnm_fossil_power_share), c("iso3", "dnm_fossil_power_share"), drop = FALSE]
+    f <- f[!duplicated(f$iso3), , drop = FALSE]
+    sp$dnm_fossil_power_share <- f$dnm_fossil_power_share[match(sp$iso3, f$iso3)]
+  }
+  if (is.null(world)) world <- data.frame(aib_tech = character(0), share = numeric(0))
+  b <- dp_build(sp, bnef, world, cfg)
+  key_sp <- paste(sp$iso3, sp$tech, sp$supply_chain)
+  i <- match(key_sp, paste(b$iso3, b$tech, "Deployment"))
+  for (cl in DP_ENGINE_COLS) sp[[cl]] <- b[[cl]][i]
+  sp$dnm_fossil_power_share <- NULL
+  sp
+}
+
 # All Deployment cells of a strategic position table -> one row per cell with the lens readings and priority.
 dp_build <- function(sp, bnef, world, cfg) {
   d <- sp[sp$supply_chain == "Deployment", , drop = FALSE]

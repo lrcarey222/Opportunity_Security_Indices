@@ -73,7 +73,7 @@ SP_POSTURE_VARIANTS <- c(
   "secure_dual_use", "secure_resilience",
   "compete_preserve", "compete_adjacent_capability", "compete_catch_up", "compete_leap_ahead", "compete_costly",
   "compete_partner",
-  "deploy", "deploy_floor", "deploy_diversify", "deploy_accelerate"
+  "deploy", "deploy_floor", "deploy_diversify", "deploy_high", "deploy_medium"
 )
 SP_COMPETE_STRATEGIES <- c("preserve", "adjacent_capability", "catch_up", "leap_ahead")
 
@@ -1006,7 +1006,8 @@ sp_policy_alignment_inputs <- function(tbl, cfg, has_record) {
   disagree <- !is.na(nipo) & !is.na(pams) & abs(nipo - pams) >= gap & ((nipo >= 0.5) != (pams >= 0.5))
   fence_no_build <- posture %in% "compete" & !mode %in% "partner" & !is.na(pro) & !is.na(sup) & pro >= fwb$protection_min & sup <= fwb$support_max
   autarkic <- mode %in% "partner" & !is.na(pro) & pro >= (cfg$partner_autarky$protection_min %||% 0.67)
-  watch <- posture %in% "deploy" & dmode %in% "watch"
+  # Watch, and a Low Deploy priority at Deployment & Use (the old Deployment Watch)
+  watch <- posture %in% "deploy" & dmode %in% c("watch", "deploy_low")
   # protection measure for Watch: the cell's NIPO protection, at Deployment the Assembly equipment's
   protect <- ifelse(dep, loc_dep, pro)
   # Does NIPO observe the cell's protection? Its stock says so (a zero is an observed zero); the
@@ -1041,8 +1042,8 @@ sp_policy_alignment <- function(tbl, cfg = list(), has_record = NULL) {
     a$posture %in% c("secure", "compete") & (a$disagree | a$fence_no_build) ~ "mixed",
     a$posture %in% c("secure", "compete") & support >= matched ~ "aligned",
     a$posture %in% c("secure", "compete") ~ "under_prioritized",
-    a$dmode %in% "accelerate" & a$pp < dep_gap ~ "deployment_gap",
-    a$dmode %in% "accelerate" ~ "aligned",
+    a$dmode %in% c("deploy_high", "deploy_medium") & a$pp < dep_gap ~ "deployment_gap",
+    a$dmode %in% c("deploy_high", "deploy_medium") ~ "aligned",
     (a$over_protect | a$over_attention) & !settled ~ "insufficient_data",
     a$over_protect | a$over_attention ~ "over_prioritized",
     a$disagree ~ "mixed",
@@ -1068,7 +1069,7 @@ sp_policy_alignment_flag <- function(tbl, cfg = list(), has_record = NULL) {
     a$over_protect & a$dep ~ "watch_localisation_deployment",
     a$over_protect ~ "watch_protection",
     a$over_attention ~ "watch_attention",
-    a$dmode %in% "accelerate" & !is.na(a$pp) & a$pp < dep_gap ~ "weak_deployment_policy",
+    a$dmode %in% c("deploy_high", "deploy_medium") & !is.na(a$pp) & a$pp < dep_gap ~ "weak_deployment_policy",
     a$disagree ~ "sources_disagree",
     TRUE ~ NA_character_
   )

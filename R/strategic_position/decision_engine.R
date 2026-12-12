@@ -3,8 +3,10 @@
 # decides the industrial response; Deployment & Use is decided on its own Need.
 #
 #   1. Secure override (posture_engine.R: Test 1 AND one of the three routes) -> secure, whatever else.
-#   2. Deployment & Use: deployment_need NA -> not_assessed; >= deployment_threshold -> deploy /
-#      accelerate; else deploy / watch. Never Partner, Preserve or Catch Up: those are supply-chain answers.
+#   2. Deployment & Use: the Deploy priority (deploy_priority.R; user decision 2026-12-11, replacing Accelerate /
+#      Watch): High / Medium / Low from the security, demand and climate lenses -> deploy_high / deploy_medium /
+#      deploy_low; not assessed when neither security nor demand is assessed. Never Partner, Preserve or Catch Up:
+#      those are supply-chain answers.
 #   3. Producing stages (Extraction, Refining, Components, Assembly, Recovery):
 #      a. supply_chain_need or the prize NA -> not_assessed (never Watch, whatever the large-yard case);
 #      b. the large-yard case (strategic_value.R sp_large_yard_case(), decision_framework.large_yard) TRUE ->
@@ -40,9 +42,11 @@
 # Pure functions: no IO. Needs posture_engine.R (sp_delivery_mode, sp_json_str) and sp_helpers.R; strategic_value.R
 # for sp_choice_inputs() (sp_siv_cfg, sp_ly_cfg).
 
-SP_CHOICES <- c("secure", "preserve", "catch_up", "partner", "accelerate", "watch", "not_assessed")
+SP_CHOICES <- c("secure", "preserve", "catch_up", "partner", "deploy_high", "deploy_medium", "deploy_low", "watch", "not_assessed")
 SP_CHOICE_POSTURES <- c("secure", "compete", "deploy", "not_assessed")
-SP_DEPLOY_MODES <- c("accelerate", "watch")
+# The Deploy priority at Deployment & Use (deploy_priority.R): deploy_mode is the choice itself.
+SP_DEPLOY_MODES <- c("deploy_high", "deploy_medium", "deploy_low", "watch")   # watch: the supply-chain stages
+SP_DEPLOY_PRIORITIES <- c("high", "medium", "low")
 SP_CHOICE_COMPETE_MODES <- c("preserve", "catch_up", "partner")
 # review_strong_position_low_prize (D2): high need, low prize, strong position -> Preserve, for review.
 # review_top_quarter_below_floor: Catch Up or Partner although Competitive Position is in the top quarter
@@ -50,9 +54,10 @@ SP_CHOICE_COMPETE_MODES <- c("preserve", "catch_up", "partner")
 # domestic base) is not met: a leading score in a fragmented node, for review rather than silent override.
 SP_CHOICE_FLAGS <- c("review_strong_position_low_prize", "review_top_quarter_below_floor")
 SP_CHOICE_VERB_POSTURE <- c(secure = "secure", preserve = "compete", catch_up = "compete", partner = "compete",
-                            accelerate = "deploy", watch = "deploy", not_assessed = "not_assessed")
+                            deploy_high = "deploy", deploy_medium = "deploy", deploy_low = "deploy", watch = "deploy",
+                            not_assessed = "not_assessed")
 # The deployment case (deployment_need.R dn_cases()): why a country needs more of a technology. A descriptive
-# tag on Deployment cells decided Accelerate or Watch; it never changes the choice (user decision 2026-11-17).
+# tag on Deployment cells; it never changes the choice (user decision 2026-11-17).
 SP_DEPLOY_CASES <- c("security", "climate", "demand", "integration")
 SP_DEPLOY_CASE_LABEL <- c(security = "energy security", climate = "climate", demand = "demand growth", integration = "grid integration")
 
@@ -152,7 +157,10 @@ sp_choice_inputs <- function(tbl, cfg = list()) {
   near <- if (on) as.logical(col("large_yard_near")) %in% TRUE else rep(FALSE, n)
   capped <- pcol == "strategic_industrial_value" & col("siv_cap") %in% "market_only"
   list(need = ifelse(dep, NA_real_, as.numeric(col("supply_chain_need"))), prize = ifelse(dep, NA_real_, as.numeric(col(pcol))),
-       dn = ifelse(dep, as.numeric(col("deployment_need")), NA_real_), large = ifelse(dep, NA, large), prize_col = pcol,
+       # at Deployment the rule reads the Deploy priority (high / medium / low / not_assessed), not a number
+       dn = ifelse(dep, as.character(col("deploy_priority")), NA_character_),
+       dn_num = ifelse(dep, suppressWarnings(as.numeric(col("deployment_need"))), NA_real_),
+       large = ifelse(dep, NA, large), prize_col = pcol,
        capped = !dep & capped, near = !dep & near)
 }
 
@@ -227,7 +235,8 @@ sp_choice_high_cp <- function(cp_pct, basis, is_contender, cap_lo, cp_t, floor, 
 }
 
 # The choice rule itself, vectorised (also used by the threshold sensitivity). stage: supply_chain;
-# secure: logical (the engine's Secure); need, prize, dn: numerics; cp_high: logical; pathway: yes / no /
+# secure: logical (the engine's Secure); need, prize: numerics; dn: the Deploy priority at Deployment (high /
+# medium / low / not_assessed; deploy_priority.R); cp_high: logical; pathway: yes / no /
 # unknown; large: the large-yard case (logical; FALSE / NA do not decide); capped: the prize is capped as
 # market-only (never high). Returns the choice verb (SP_CHOICES).
 sp_choice_rule <- function(stage, secure, need, prize, cp_high, pathway, dn, th, large = FALSE, capped = FALSE) {
@@ -239,9 +248,8 @@ sp_choice_rule <- function(stage, secure, need, prize, cp_high, pathway, dn, th,
   ly <- !dep & large %in% TRUE & !(isTRUE(th$large_position_first) & ch)
   dplyr::case_when(
     secure %in% TRUE ~ "secure",
-    dep & is.na(dn) ~ "not_assessed",
-    dep & dn >= th$deployment ~ "accelerate",
-    dep ~ "watch",
+    dep & !(dn %in% SP_DEPLOY_PRIORITIES) ~ "not_assessed",
+    dep ~ paste0("deploy_", dn),
     is.na(need) | is.na(prize) ~ "not_assessed",
     ly ~ "watch",
     hp & ch ~ "preserve",
@@ -276,6 +284,7 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
   need <- inp$need
   prize <- inp$prize
   dn <- inp$dn
+  dn_num <- inp$dn_num
   large <- inp$large
   pcol <- inp$prize_col
   # a market-only cap is a rule, not a measurement near the threshold: never high, never borderline
@@ -301,7 +310,8 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
   nb_prize <- tri & near(prize, th$prize) & !is.na(need) & !capped
   nb_cp <- tri & assessed & near(cp_pct, th$cp) &
     (cp_basis %in% "all_countries" | is_c %in% TRUE) & cap_lo %in% th$floor
-  nb_dn <- live & dep & near(dn, th$deployment)
+  # the Deploy priority has no single numeric threshold: no deployment borderline (lens bars: deploy_priority.R)
+  nb_dn <- rep(FALSE, n)
   # a large-yard case that holds on exactly min_signals is narrow: one signal less and it fails; one that fails
   # for want of a single signal (large_yard_near) is narrow the other way
   nb_large <- ly_dec & !is.na(ly_n) & ly_n == th$large_min
@@ -315,7 +325,7 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
   alt_need <- ifelse(nb_need, rule(need. = flip(need, th$need)), NA_character_)
   alt_prize <- ifelse(nb_prize, rule(prize. = flip(prize, th$prize)), NA_character_)
   alt_cp <- ifelse(nb_cp, rule(cp_high. = !cp_high), NA_character_)
-  alt_dn <- ifelse(nb_dn, rule(dn. = flip(dn, th$deployment)), NA_character_)
+  alt_dn <- rep(NA_character_, n)
   pw_unknown <- tri & pathway %in% "unknown"
   alt_pw <- ifelse(pw_unknown, rule(pathway. = "yes"), NA_character_)
   alt_large <- ifelse(nb_large, rule(large. = FALSE), ifelse(ly_unknown | nb_large_near, rule(large. = TRUE), NA_character_))
@@ -370,7 +380,7 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
     (!ly_dec & verb %in% c("catch_up", "partner", "watch") & hp & !cp_high & pathway %in% "unknown") + cp_unmeasured +
     (verb %in% c("preserve", "catch_up", "partner") & ev_low) + !is.na(flag) +
     (!dep & !ly_dec & verb %in% SP_CHOICES[2:6] & dplyr::coalesce(col("supply_chain_need_n_families", NA_integer_), 0L) < 2) +
-    (dep & verb %in% c("accelerate", "watch") & !is.na(dn_fam) & dn_fam < 2)
+    (dep & verb %in% SP_DEPLOY_MODES & suppressWarnings(as.integer(col("deploy_assessed_n", NA_integer_))) %in% 1L)
   conf <- dplyr::case_when(is.na(verb) ~ NA_character_, verb == "not_assessed" ~ "low", secure ~ col("posture_confidence", NA_character_),
                            issues == 0 ~ "high", issues == 1 ~ "moderate", TRUE ~ "low")
 
@@ -389,8 +399,9 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
     is.na(verb) | verb == "not_assessed" ~ NA_character_,
     verb == "secure" ~ eng_var,
     posture %in% "compete" ~ paste0("compete_", verb),
-    # Accelerate is a Medium-yard answer (user fence mapping), so its own design: a medium, permeable fence
-    verb == "accelerate" ~ "deploy_accelerate",
+    # a High or Medium Deploy priority keeps the medium, permeable fence Accelerate had (policy_design.R); Low takes
+    # the plain Deploy design
+    verb %in% c("deploy_high", "deploy_medium") ~ verb,
     ly_floor ~ "deploy_floor",
     TRUE ~ deploy_variant
   )
@@ -402,10 +413,10 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
   tbl$compete_mode <- mode
   tbl$deploy_mode <- dmode
   # the deployment case tag (security / climate / demand / integration, two joined by "+", or none) on Deployment cells
-  # decided Accelerate or Watch; NA elsewhere and where no case is assessed
+  # with a Deploy priority; NA elsewhere and where no case is assessed
   tbl$deploy_case <- ifelse(dep & verb %in% SP_DEPLOY_MODES, col("dn_case", NA_character_), NA_character_)
   # what kind of Watch (deployment_need.R dn_watch_kind): phase_down / momentum / declining / low_need
-  tbl$watch_kind <- ifelse(dep & verb %in% "watch", col("dn_watch_kind", NA_character_), NA_character_)
+  tbl$watch_kind <- ifelse(dep & verb %in% "deploy_low", col("dn_watch_kind", NA_character_), NA_character_)
   tbl$posture_variant <- variant
   tbl$compete_strategy <- mode
   tbl$security_rationale <- ifelse(verb %in% "secure", col("security_rationale", NA_character_), NA_character_)
@@ -415,15 +426,16 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
   tbl$posture_possible <- post_possible
   tbl$pivotal_inputs <- ifelse(is.na(verb), NA_character_, piv)
   tbl$cp_high <- ifelse(dep | is.na(verb), NA, cp_high)
-  tbl$need_high <- ifelse(dep, ifelse(is.na(dn), NA, dn >= th$deployment), ifelse(is.na(need), NA, hn))
+  tbl$need_high <- ifelse(dep, ifelse(!(dn %in% SP_DEPLOY_PRIORITIES), NA, dn %in% c("high", "medium")), ifelse(is.na(need), NA, hn))
   tbl$prize_high <- ifelse(dep | is.na(prize), NA, hp)
   tbl$prize_measure <- ifelse(dep | is.na(verb), NA_character_, if (pcol == "industrial_opportunity") "market" else "strategic_value")
   tbl$choice_prize <- ifelse(dep, NA_real_, prize)
   tbl$decision_step <- dplyr::case_when(
     is.na(verb) ~ NA_character_, secure ~ "secure_override", ly_dec ~ "large_yard", verb == "not_assessed" ~ "not_assessed",
-    dep ~ "deployment_need", TRUE ~ "triage")
+    dep ~ "deploy_priority", TRUE ~ "triage")
   tbl$posture_primary_rationale <- unname(c(secure = "security", preserve = "capability", catch_up = "capability", partner = "need",
-                                            accelerate = "deployment", watch = "openness", not_assessed = NA_character_)[verb])
+                                            deploy_high = "deployment", deploy_medium = "deployment", deploy_low = "openness",
+                                            watch = "openness", not_assessed = NA_character_)[verb])
   if ("posture_secondary_rationale" %in% names(tbl)) {
     tbl$posture_secondary_rationale <- ifelse(verb %in% "secure", tbl$posture_secondary_rationale, NA_character_)
   }
@@ -435,7 +447,7 @@ sp_decision_choice <- function(tbl, cfg = list(), post_cfg = list()) {
   # Watch. A flag for readers, never Catch Up.
   anchor <- col("catch_up_anchor", NA)
   tbl$greenfield_option <- ifelse(is.na(verb) | dep, NA, !ly_dec & verb %in% c("partner", "watch") & hp & !(cp_high %in% TRUE) & !(anchor %in% TRUE))
-  tbl$watch_reasons <- sp_watch_reasons(tbl, verb, need, prize, hp, hn, cp_high, pathway, dn, th, diversify, ly_dec)
+  tbl$watch_reasons <- sp_watch_reasons(tbl, verb, need, prize, hp, hn, cp_high, pathway, dn_num, th, diversify, ly_dec)
   tbl$decision_trace <- sp_choice_trace(tbl, verb, secure, sec_possible, need, prize, cp_pct, cp_high, cap_lo, pathway, dn, th,
                                         contender = cp_basis %in% "all_countries" | is_c %in% TRUE, large = large,
                                         ly_dec = ly_dec, prize_col = pcol, ly_enabled = sp_ly_cfg(cfg)$enabled)
@@ -496,7 +508,11 @@ sp_choice_trace <- function(tbl, verb, secure, sec_possible, need, prize, cp_pct
   routes <- if ("security_routes_met" %in% names(tbl)) tbl$security_routes_met else rep(NA_character_, nrow(tbl))
   s1 <- step("secure", "secure_override", routes, NA, ifelse(secure, "yes", ifelse(sec_possible, "unknown", "no")), value_str = TRUE)
   lvl <- function(v, t) ifelse(is.na(v), "not_assessed", ifelse(v >= t, "high", "low"))
-  s_dn <- step("need", "deployment_need", num(dn), num(th$deployment), lvl(dn, th$deployment))
+  # the Deploy priority: the lens readings as the value, the priority as the result
+  lens <- function(nm) if (nm %in% names(tbl)) tbl[[nm]] else rep(NA_character_, nrow(tbl))
+  lens_v <- paste0("security ", dplyr::coalesce(lens("lens_security"), "not assessed"), "; demand ",
+                   dplyr::coalesce(lens("lens_demand"), "not assessed"), "; climate ", dplyr::coalesce(lens("lens_climate"), "not assessed"))
+  s_dn <- step("need", "deploy_priority", lens_v, NA, ifelse(dn %in% SP_DEPLOY_PRIORITIES, dn, "not_assessed"), value_str = TRUE)
   s_need <- step("need", "supply_chain_need", num(need), num(th$need), lvl(need, th$need))
   s_prize <- step("prize", prize_col, num(prize), num(th$prize), lvl(prize, th$prize))
   ly_n <- if ("large_yard_n" %in% names(tbl)) suppressWarnings(as.integer(tbl$large_yard_n)) else rep(NA_integer_, nrow(tbl))
@@ -616,22 +632,21 @@ sp_choice_reason <- function(tbl, cfg = list()) {
     wk %in% "momentum" ~ ". The national target is met at the recent build rate",
     wk %in% "declining" ~ paste0(". Deployment is falling", tg_w),
     TRUE ~ "")
-  # an Accelerate for a fossil technology that a climate-aligned pathway phases down says so
-  acc_pd <- col("dn_phase_down", NA) %in% TRUE
+  # the Deploy priority reason (deploy_priority.R dp_reason(): which lenses are strong, the fossil cap)
+  dp_reason <- col("deploy_priority_reason", NA_character_)
   dplyr::case_when(
     is.na(v) ~ NA_character_,
     v == "secure" ~ paste0("An acute vulnerability (", gsub("_", " ", dplyr::coalesce(tbl$security_rationale, "security")), "): Secure, whatever the prize."),
-    v == "not_assessed" & tbl$supply_chain == "Deployment" ~ "Deployment need is not measured for this technology here: not assessed.",
+    v == "not_assessed" & tbl$supply_chain == "Deployment" ~ "Neither the security nor the demand case is measured for this technology here: not assessed.",
     v == "not_assessed" & is.na(need) & is.na(prize) ~ paste0("Neither supply-chain need nor ", prize_na_w, " is measured: not assessed."),
     v == "not_assessed" & is.na(need) ~ "Supply-chain need is not measured (too few comparable importers or no trade data): not assessed.",
     v == "not_assessed" ~ paste0("The market prize behind ", prize_na_w, " is not measured for this node: not assessed."),
     ly_dec ~ paste0(ly_w, ". Watch: keep it open."),
-    v == "accelerate" ~ paste0("Deployment need ", p2(dn), " is at or above ", p2(th$deployment), ": the energy system needs more of it",
-                               ifelse(is.na(case_w), "", paste0(", mainly for ", case_w)),
-                               ifelse(acc_pd, ", though a climate-aligned pathway deploys substantially less of it by 2035", ""),
-                               ". This says nothing about where the equipment is made."),
-    v == "watch" & tbl$supply_chain == "Deployment" ~ paste0("Deployment need ", p2(dn), " is below ", p2(th$deployment), ": no major acceleration is required",
-                                                         ifelse(!is.na(strong_w), paste0(", though the case on ", strong_w, " is strong"), ""), kind_w, "."),
+    v %in% c("deploy_high", "deploy_medium", "deploy_low") ~ paste0(
+      c(deploy_high = "Deploy: High priority. ", deploy_medium = "Deploy: Medium priority. ", deploy_low = "Deploy: Low priority. ")[v],
+      dplyr::coalesce(dp_reason, "Security, demand and climate lenses"), ".",
+      ifelse(v == "deploy_low", kind_w, ""), ifelse(v == "deploy_low" & kind_w != "", ".", ""),
+      " This says nothing about where the equipment is made."),
     v == "preserve" & !hp ~ paste0(need_w, ", ", prize_w, ", but a top-quarter position (", p2(cp), " among contenders): Preserve, flagged for review rather than handed to partners."),
     v == "preserve" ~ paste0(prize_w, " and a top-quarter position among contenders (", p2(cp), "): Preserve and extend it."),
     v == "catch_up" ~ paste0(prize_w, ", ", pos_cu, " and ", pw_yes, ": Catch Up."),

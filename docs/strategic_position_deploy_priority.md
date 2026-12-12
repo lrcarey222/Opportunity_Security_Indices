@@ -52,7 +52,25 @@ Totals: 429 High, 847 Medium, 465 Low, 668 Not assessed (climate share read cumu
 - 24 cells that were Accelerate become Low: their need was in the policy-gap or system families, with no strong security, demand or climate case.
 - 59 cells that were Accelerate or Watch become Not assessed: they have deployment need but no security or demand case. **This needs a decision** (see below).
 
-## Phase 2: the engine switch (not started)
+## Phase 2: the engine switch (in progress, branch feat/deploy-priority)
+
+**Done (2026-12-11).**
+- **Engine:**
+  - `scripts/26` attaches the priority (`dp_attach()`) after deployment need. It reads `aib_sectors.csv` and, when present, the private BNEF lens, and carries only categorical readings.
+  - `decision_engine.R`:
+    - Deployment choices are `deploy_high`, `deploy_medium` and `deploy_low`, and `deploy_mode` equals the choice.
+    - Watch stays for the supply-chain stages.
+    - There's no deployment borderline any more.
+    - The trace step is `deploy_priority`, and the reason is "Deploy: High priority. Strong on …".
+- **Consumers updated:**
+  - policy design: High and Medium keep Accelerate's moderate, permeable fence row; Low gets the plain Deploy row;
+  - posture variants, yards (High and Medium medium, Low large) and trade-restrictiveness verdicts;
+  - policy alignment: High and Medium are judged for a deployment gap; Low is judged like Watch;
+  - QC invariants and sensitivity, and the choice diagnostics labels.
+- **Engine tests:** 12 test files pass.
+- **Real-data check:** re-running the choice step on the 2026-12-11 engine table gives 417 High, 827 Medium, 462 Low and 648 Not assessed at Deployment (55 excluded). No supply-chain choice changes.
+
+**Left:**
 
 Start from current main. PR #415 changed `decision_engine.R` after this branch was cut.
 

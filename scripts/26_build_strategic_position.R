@@ -75,6 +75,7 @@ for (f in c(
   "R/strategic_position/partner_recs.R", "R/strategic_position/sp_diag_framework.R",
   "R/strategic_position/industrial_opportunity.R", "R/strategic_position/supply_chain_need.R",
   "R/strategic_position/pathway.R", "R/strategic_position/strategic_value.R", "R/strategic_position/decision_engine.R",
+  "R/strategic_position/deploy_priority.R",
   "R/strategic_position/yard_rollup.R", "R/strategic_position/sp_diag_choice.R",
   "R/strategic_position/ownership.R", "R/strategic_position/embedded_need.R", "R/strategic_position/export_controls.R",
   "R/strategic_position/value_at_risk.R", "R/strategic_position/entrepot.R",
@@ -591,6 +592,24 @@ if (!is.null(deployment_need_tbl)) {
 } else {
   strategic_position_tbl$deployment_need <- NA_real_
 }
+
+# DEPLOY PRIORITY (user decision 2026-12-11): High / Medium / Low at Deployment & Use from the security, demand and
+# climate lenses (config/deploy_priority.yml; R/strategic_position/deploy_priority.R). The climate lens reads the
+# transition additionality lens (scripts/63): aib_sectors.csv (IEA World, public) and, when present, the private
+# BNEF country lens. Only categorical readings enter this table; BNEF-derived values stay in the private folder.
+dp_cfg <- yaml::read_yaml(file.path(repo_root, "config", "deploy_priority.yml"))
+ta_dir <- Sys.getenv("OPSI_TA_OUT_DIR", file.path(processed_dir, "transition_additionality"))
+ta_private <- Sys.getenv("OPSI_TA_PRIVATE_DIR", file.path(ta_dir, "private"))
+read_csv_opt <- function(path, hint) {
+  if (file.exists(path)) return(utils::read.csv(path, stringsAsFactors = FALSE))
+  warning(path, " not found (", hint, ").")
+  NULL
+}
+ta_world <- read_csv_opt(file.path(ta_dir, "aib_sectors.csv"), "scripts/63: the climate lens is not assessed")
+ta_bnef <- if (file.exists(file.path(ta_private, "bnef_countries.csv"))) utils::read.csv(file.path(ta_private, "bnef_countries.csv"), stringsAsFactors = FALSE) else NULL
+if (is.null(ta_bnef)) message("No private BNEF country lens in ", ta_private, ": the climate lens uses the IEA World share only.")
+strategic_position_tbl <- dp_attach(strategic_position_tbl, if (!is.null(deployment_need_tbl)) as.data.frame(deployment_need_tbl) else NULL,
+                                    ta_bnef, ta_world, dp_cfg)
 
 # PRIZE: the node prize (55 producing nodes) and, where national, the home market.
 io_nodes <- sp_io_node_prize(io_growth, io_momentum, io_maturity, io_cfg)
