@@ -179,3 +179,9 @@ holes are production support (price floors, CfDs, revenue guarantees), construct
   later version). Follow-up reports and companion works are separate studies.
 * What remains: 22 Newsroom requests from list 2 and 33 from list 1, 27 new citation leads from this wave, and the
   OpenAlex backlog.
+* **Claims re-assessed after waves 4-5 (2026-12-12).** The 191 new links were audited: 160 kept, 21 changed, 10
+  dropped. C12 (institutional capacity constrains design) rose from low to **moderate**. That rests on one causal
+  procurement study (draft) plus about 25 audits, which are selected for problem programmes. C10 (place-based
+  coordination) stays low but is weakened: four causal studies find no net employment effect or gains offset by losses
+  nearby. C09 now leans against domestic capability. C05 and C12 are the only claims at moderate confidence. See
+  `NEIS_CLAIM_ASSESSMENT.md` ("Re-assessment after waves 4-5").

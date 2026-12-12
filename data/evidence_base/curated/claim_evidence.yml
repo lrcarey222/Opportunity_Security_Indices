@@ -4,6 +4,8 @@
 # (linked_by: ai_synthesis marks new or changed links). AI-provisional; not researcher-verified.
 # Waves 2-3 (2026-12-10): 339 extraction links (linked_by: ai_extraction_wave2_3) audited by an AI synthesis pass;
 # 6 off-topic links dropped and 24 stances or notes corrected (now linked_by: ai_synthesis).
+# Waves 4-5 (2026-12-12): 191 extraction links (ai_extraction_wave4, ai_extraction_wave5) audited by an AI synthesis pass;
+# 10 off-topic links dropped and 21 stances or notes corrected (now linked_by: ai_synthesis).
 claim_evidence:
 - claim_id: C01
   finding_id: acemoglu2012environment-f1
@@ -3002,11 +3004,6 @@ claim_evidence:
   stance: qualifies
   note: Pursuing supplier diversification (reserving volumes for a third entrant) slowed incumbent scale-up and contributed to shortages, without achieving entry by 2015.
   linked_by: ai_extraction_wave2_3
-- claim_id: C10
-  finding_id: muller2025big-f1
-  stance: qualifies
-  note: Place-based IRA investment did not produce the expected local political feedback in 2024. Place-based coordination may attract investment without building a durable coalition.
-  linked_by: ai_extraction_wave4
 - claim_id: C12
   finding_id: muller2025big-f3
   stance: qualifies
@@ -3029,9 +3026,9 @@ claim_evidence:
   linked_by: ai_extraction_wave4
 - claim_id: C13
   finding_id: negrine2025chips-f1
-  stance: supports
-  note: Bringing in an allied foreign incumbent (TSMC) with domestic anchor customers delivered capacity fast and pulled in suppliers. The evidence is descriptive.
-  linked_by: ai_extraction_wave4
+  stance: qualifies
+  note: 'Descriptive: an allied incumbent (TSMC) brought into Japan built capacity fast and pulled in suppliers. This is allied co-location, not specialisation across countries; costs not measured.'
+  linked_by: ai_synthesis
 - claim_id: C04
   finding_id: negrine2025chips-f2
   stance: qualifies
@@ -3060,15 +3057,14 @@ claim_evidence:
   linked_by: ai_extraction_wave4
 - claim_id: C05
   finding_id: yagan2015capital-f1
-  stance: supports
-  note: A broad capital-tax cut aimed at the cost of capital did not move investment, so instruments that do not target the binding barrier (here, marginal investment financed from retained earnings) can
-    fail completely. This supports matching instruments to barriers.
-  linked_by: ai_extraction_wave4
+  stance: qualifies
+  note: 'Causal: a broad dividend-tax cut did not move investment. Consistent with an instrument that missed the binding margin, but the barrier diagnosis is post hoc; the study does not test matching.'
+  linked_by: ai_synthesis
 - claim_id: C11
   finding_id: yagan2015capital-f3
-  stance: supports
-  note: With no link to investment, the benefit went to shareholder payouts rather than capacity. This is indirect support for tying support to the objective (conditionality is not tested directly).
-  linked_by: ai_extraction_wave4
+  stance: context
+  note: An unconditioned tax cut flowed to shareholder payouts rather than investment. Motivates conditionality but does not test it.
+  linked_by: ai_synthesis
 - claim_id: C05
   finding_id: lu2019place-f6
   stance: supports
@@ -3140,12 +3136,6 @@ claim_evidence:
   stance: supports
   note: No productivity effect for unconstrained one-time borrowers.
   linked_by: ai_extraction_wave4
-- claim_id: C04
-  finding_id: howell2025opening-f3
-  stance: qualifies
-  note: Narrowly specified government R&D topics had no adoption, investment or patenting effect, while open topics worked. Narrow specification of the solution can backfire, even if narrow targeting of
-    the objective is right.
-  linked_by: ai_extraction_wave4
 - claim_id: C09
   finding_id: howell2025opening-f1
   stance: qualifies
@@ -3163,9 +3153,9 @@ claim_evidence:
   linked_by: ai_extraction_wave4
 - claim_id: C10
   finding_id: neumark2010enterprise-f2
-  stance: contradicts
-  note: Weak evidence of fewer establishments; administrative burden tilted benefits to large firms.
-  linked_by: ai_extraction_wave4
+  stance: qualifies
+  note: Weak evidence that California zones reduced establishment counts, linked to fixed costs of claiming benefits that favour large firms.
+  linked_by: ai_synthesis
 - claim_id: C05
   finding_id: david2000public-f1
   stance: qualifies
@@ -3244,10 +3234,10 @@ claim_evidence:
   linked_by: ai_extraction_wave4
 - claim_id: C05
   finding_id: lach2002subsidies-f2
-  stance: contradicts
-  note: Short-run DID shows no detectable net addition to private R&D from Israeli R&D grants. A grant instrument assumed to address a finance or spillover barrier showed no measurable additionality in
-    this design.
-  linked_by: ai_extraction_wave4
+  stance: qualifies
+  note: Short-run DID finds no detectable net addition to private R&D from Israeli R&D grants. A null additionality result for a general grant; it does not show an instrument matched to a diagnosed barrier
+    failing.
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: parilla2022future-f1
   stance: qualifies
@@ -3272,11 +3262,6 @@ claim_evidence:
   finding_id: sia2023chipping-f1
   stance: qualifies
   note: A projected technical-workforce gap implies capital subsidies for fabs may need workforce complements. This is an industry-commissioned projection, not an observed shortage.
-  linked_by: ai_extraction_wave4
-- claim_id: C12
-  finding_id: sia2023chipping-f2
-  stance: qualifies
-  note: The workforce constraint is economy-wide, so sector programmes compete for the same graduates. A modelled accounting gap.
   linked_by: ai_extraction_wave4
 - claim_id: C03
   finding_id: crs2026section-f1
@@ -3351,14 +3336,14 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C05
   finding_id: seel2023generator-f2
-  stance: supports
-  note: Rising interconnection costs are driven by shared network upgrades charged project by project. That is an infrastructure and public-good barrier that tax credits do not address.
-  linked_by: ai_extraction_wave5
+  stance: context
+  note: 'Descriptive: rising interconnection costs come from shared network upgrades, a non-financial barrier. Documents the barrier; does not test an instrument against it.'
+  linked_by: ai_synthesis
 - claim_id: C07
   finding_id: seel2023generator-f4
-  stance: supports
-  note: 'Descriptive: clean technologies face higher interconnection costs than gas, so deployment subsidies without transmission investment or cost-allocation reform run into a grid bottleneck.'
-  linked_by: ai_extraction_wave5
+  stance: context
+  note: 'Descriptive: clean technologies face higher interconnection costs than gas, a grid constraint a deployment subsidy does not relax. Does not compare packages with isolated instruments.'
+  linked_by: ai_synthesis
 - claim_id: C09
   finding_id: seel2023generator-f3
   stance: qualifies
@@ -3382,9 +3367,9 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C09
   finding_id: ccomptes2025filiere-f1
-  stance: contradicts
-  note: State-backed FOAK nuclear deployment ran 12 years late at roughly seven times the initial construction cost target, rather than demonstrating capability built.
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  note: 'Flamanville 3: state-backed FOAK nuclear ran 12 years late at several times the initial cost. One first-of-a-kind case; shows deployment of an immature design did not build cost capability.'
+  linked_by: ai_synthesis
 - claim_id: C06
   finding_id: ccomptes2025filiere-f3
   stance: qualifies
@@ -3397,14 +3382,14 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C11
   finding_id: ccomptes2025filiere-f5
-  stance: supports
-  note: The court recommends gating the investment decision on design maturity and secured financing, a form of conditional, milestone-based support.
-  linked_by: ai_extraction_wave5
+  stance: context
+  note: The court recommends gating the EPR2 decision on design maturity and secured financing. A recommendation, not evidence that milestone conditions worked.
+  linked_by: ai_synthesis
 - claim_id: C05
   finding_id: deleidi2020neither-f1
-  stance: supports
-  note: Public co-investment is associated with more private renewable investment, consistent with finance instruments addressing financing barriers. Associational only.
-  linked_by: ai_extraction_wave5
+  stance: context
+  note: 'Associational: public direct investment moves with private renewable investment (no crowding out). Bears on crowding-in, not on matching instruments to barriers.'
+  linked_by: ai_synthesis
 - claim_id: C12
   finding_id: deleidi2020neither-f4
   stance: supports
@@ -3437,10 +3422,9 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C01
   finding_id: glancy2024commercial-f1
-  stance: qualifies
-  note: Over a third of planned commercial projects are abandoned before construction, so announced pipelines overstate realised investment when judging whether intervention worked. The data cover commercial
-    real estate only.
-  linked_by: ai_extraction_wave5
+  stance: context
+  note: Abandonment of a third of planned commercial projects is a measurement caution (announced pipelines overstate realised investment), not evidence on whether strategic importance justifies assessment.
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: givord2013placebased-f4
   stance: contradicts
@@ -3544,9 +3528,9 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C10
   finding_id: nathan2013agglomeration-f3
-  stance: contradicts
-  note: Tech City shows elastic boundaries, fragmented governance, displacement through inward investment, and rising rents.
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  note: 'Qualitative: Tech City stretched cluster boundaries, mixed goals under scattered governance and risked displacement. A design-failure account, not an outcome estimate.'
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: nathan2013agglomeration-f4
   stance: qualifies
@@ -3582,46 +3566,26 @@ claim_evidence:
   stance: qualifies
   note: Public VC aimed at a financing gap shows suggestive crowding out of private VC and weaker treatment (abstract only).
   linked_by: ai_extraction_wave5
-- claim_id: C03
-  finding_id: brander2010government-f1
-  stance: contradicts
-  note: Firms backed by government VC underperform privately backed firms on IPO and acquisition exits (associational, abstract only).
-  linked_by: ai_extraction_wave5
-- claim_id: C02
-  finding_id: brander2010government-f2
-  stance: contradicts
-  note: Firms backed by government VC patent less than privately backed firms (associational, abstract only).
-  linked_by: ai_extraction_wave5
 - claim_id: C06
   finding_id: odenweller2022probabilistic-f1
   stance: supports
   note: For an immature technology, the EU 2024 and 2030 electrolyser targets fall outside plausible growth paths, so maturity limits what policy can deliver.
-  linked_by: ai_extraction_wave5
-- claim_id: C06
-  finding_id: odenweller2022probabilistic-f2
-  stance: supports
-  note: Green hydrogen likely stays under 1% of final energy until 2030 (EU) or 2035 (global) even at wind and solar growth rates.
   linked_by: ai_extraction_wave5
 - claim_id: C09
   finding_id: odenweller2022probabilistic-f3
   stance: qualifies
   note: Emergency-scale deployment could raise the odds of hitting 2030 targets and trigger manufacturing automation, but supply still stays small near term. Modelled, not observed.
   linked_by: ai_extraction_wave5
-- claim_id: C07
-  finding_id: odenweller2022probabilistic-f2
-  stance: supports
-  note: A three-sided chicken-and-egg problem across supply, infrastructure and end-use implies these must be developed together.
-  linked_by: ai_extraction_wave5
 - claim_id: C14
   finding_id: isaksson2018chinese-f1
-  stance: qualifies
-  note: China's lightly conditioned development finance raised local bribery, a governance cost that a coordinated allied offer with safeguards could avoid.
-  linked_by: ai_extraction_wave5
+  stance: context
+  note: 'Causal: Chinese project sites raised local bribery. Bears on rival development finance, not on allied interoperability; any allied-offer inference is speculative.'
+  linked_by: ai_synthesis
 - claim_id: C14
   finding_id: isaksson2018chinese-f2
-  stance: qualifies
-  note: Chinese project sites show no detectable local economic gain, which tempers claims about the effectiveness of rival development finance.
-  linked_by: ai_extraction_wave5
+  stance: context
+  note: Chinese project sites show no detectable night-light gain. Background on rival development finance.
+  linked_by: ai_synthesis
 - claim_id: C11
   finding_id: isaksson2018chinese-f4
   stance: supports
@@ -3629,9 +3593,9 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C13
   finding_id: oecd2025how-f1
-  stance: qualifies
-  note: Support for large manufacturers is widespread but modest at the median, while the extreme tail is concentrated in China-based heavy industry and semiconductors, which shapes subsidy-race costs.
-  linked_by: ai_extraction_wave5
+  stance: context
+  note: 'Descriptive: support to large manufacturers is widespread but modest at the median, with the tail concentrated in China-based firms. Background to subsidy-race costs.'
+  linked_by: ai_synthesis
 - claim_id: C03
   finding_id: oecd2025how-f4
   stance: qualifies
@@ -3641,11 +3605,6 @@ claim_evidence:
   finding_id: oecd2025how-f2
   stance: qualifies
   note: Value-based and count-based subsidy measures rank countries differently, so coordinated subsidy disciplines need a shared measurement basis.
-  linked_by: ai_extraction_wave5
-- claim_id: C10
-  finding_id: miao2026green-f1
-  stance: qualifies
-  note: Place-based IRA investment produced no electoral reward or punishment by 2024, so concentrated local benefits did not quickly build a durable political constituency.
   linked_by: ai_extraction_wave5
 - claim_id: C10
   finding_id: miao2026green-f3
@@ -3683,11 +3642,6 @@ claim_evidence:
   stance: contradicts
   note: The more generous EEG regime and the subsidy top-up itself are not associated with additional patenting beyond market size.
   linked_by: ai_extraction_wave5
-- claim_id: C02
-  finding_id: bohringer2017impact-f2
-  stance: contradicts
-  note: Large deployment subsidies did not show innovation spillovers in domestic patent filings beyond a market-size effect.
-  linked_by: ai_extraction_wave5
 - claim_id: C09
   finding_id: bohringer2017impact-f3
   stance: contradicts
@@ -3723,11 +3677,6 @@ claim_evidence:
   stance: qualifies
   note: Disputes that the Korean programme shows nuclear learning, citing unaudited data. This weakens the main counterexample to cost escalation.
   linked_by: ai_extraction_wave5
-- claim_id: C05
-  finding_id: gilbert2017cost-f4
-  stance: qualifies
-  note: Liability caps shift tail risk to the public. Risk-sharing instruments need to be priced against the construction-risk and cost-of-capital barriers they address.
-  linked_by: ai_extraction_wave5
 - claim_id: C04
   finding_id: bown2020united-f1
   stance: qualifies
@@ -3745,9 +3694,9 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C08
   finding_id: bown2020united-f3
-  stance: supports
-  note: Uncoordinated trade instruments (Phase One purchase commitments versus export controls) worked against each other, illustrating the cost of failing to coordinate trade measures.
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  note: 'Phase One purchase commitments and export controls worked against each other: a coordination failure among trade instruments, not evidence on coordinating restrictions with capacity development.'
+  linked_by: ai_synthesis
 - claim_id: C12
   finding_id: bown2020united-f3
   stance: supports
@@ -3790,9 +3739,10 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C11
   finding_id: gorg2004much-f6
-  stance: contradicts
-  note: Conditional requirements on foreign investors (local content, technology transfer) have not been shown to deliver technology transfer; they are hard to specify and monitor.
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  note: 'Review: no direct link between TRIMs (local-content, technology-transfer conditions) and useful technology transfer has been established; they are hard to specify and monitor. Absence of evidence
+    rather than a tested failure.'
+  linked_by: ai_synthesis
 - claim_id: C12
   finding_id: gorg2004much-f6
   stance: supports
@@ -3825,24 +3775,24 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C10
   finding_id: chodorowreich2012does-f2
-  stance: qualifies
-  note: Untargeted, fungible state aid in a recession cost about $26,000 per temporary job-year, a low benchmark that targeted place-based subsidies should be compared against (after adjusting for job duration).
-  linked_by: ai_extraction_wave5
+  stance: context
+  note: 'Benchmark only: untargeted recession state aid cost about $26,000 per job-year. Not place-based coordination.'
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: wilson2012fiscal-f1
-  stance: qualifies
-  note: Broad ARRA spending routed through states cost about $125,000 per job (announcements basis) under recession conditions; benchmark for place-routed spending claims.
-  linked_by: ai_extraction_wave5
+  stance: context
+  note: 'Benchmark only: ARRA spending routed through states cost about $125,000 per job (announcements). Recession stimulus, not place-based coordination.'
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: wilson2012fiscal-f2
-  stance: qualifies
-  note: 'Private-sector job effects of place-routed spending are fragile: insignificant on announcements and sensitive to the instrument set.'
-  linked_by: ai_extraction_wave5
+  stance: context
+  note: 'Benchmark only: private job effects of ARRA spending are fragile across measures and instruments.'
+  linked_by: ai_synthesis
 - claim_id: C04
   finding_id: liu2026export-f2
-  stance: contradicts
-  note: 'Per the abstract only: even firm-targeted Entity List controls push targets toward alternative technological routes, so narrow targeting does not avoid substitution.'
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  note: 'Per the abstract only: firm-targeted Entity List controls push targets toward alternative technological routes, so narrow measures also induce substitution. No comparison with broad self-sufficiency.'
+  linked_by: ai_synthesis
 - claim_id: C04
   finding_id: liu2026export-f1
   stance: qualifies

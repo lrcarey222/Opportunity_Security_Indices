@@ -1,7 +1,8 @@
 # NEIS claim assessment (brief section 24)
 
 **Status: AI-provisional; not researcher-verified.** Review date 2026-12-09; re-assessed 2026-12-10 after extraction
-waves 2-3 (177 studies, 735 findings; see 'Changes after waves 2-3' below). Evidence Base v0.1.0.
+waves 2-3 (177 studies, 735 findings; see 'Changes after waves 2-3' below) and on 2026-12-12 after waves 4-5
+(235 studies, 965 findings; see 'Re-assessment after waves 4-5' below). Evidence Base v0.1.0.
 
 This document tests the 14 NEIS propositions (C01-C14) against the Evidence Base corpus. It is meant to be able to
 say that a claim is unsupported or wrong, and it does so for several claims. The registry record for each claim is in
@@ -46,20 +47,20 @@ contexts relevant to NEIS use. No claim reaches high.
 
 | Claim | Statement (abridged) | Confidence | Supports (causal or structural) | Contradicts (causal or structural) | Qualifies | Verdict |
 |---|---|---|---|---|---|---|
-| C01 | Strategic importance establishes a rationale for assessing intervention | low | 9 (5) | 0 (0) | 22 | supported with qualifications: specific failures, not "importance", give the rationale |
-| C02 | Domestic manufacturing can generate innovation and learning spillovers | low | 12 (8) | 8 (3) | 26 | mixed; firm-level learning small and often cross-border |
-| C03 | Industrial policy can create new comparative advantages | low | 9 (6) | 8 (2) | 28 | supported with qualifications, for follower economies only; no average effect across countries |
-| C04 | Narrowly targeted security interventions outperform broad self-sufficiency | very_low | 13 (4) | 0 (0) | 17 | weak: the comparison is untested; narrow measures spill beyond targets |
-| C05 | Instruments should match underlying investment barriers | moderate | 35 (12) | 0 (0) | 20 | supported with qualifications |
-| C06 | Effectiveness varies with technological and commercial maturity | low | 20 (5) | 0 (0) | 13 | supported with qualifications (mostly descriptive and modelled) |
-| C07 | Complementary packages can outperform isolated interventions | low (was very_low) | 11 (0) | 3 (2) | 22 | unsupported as a comparison; interactions real, often negative; isolated instruments fail without complements |
-| C08 | Trade restrictions should be coordinated with capacity development | low | 15 (8) | 0 (0) | 18 | weak: restriction without capacity is costly; coordination untested |
-| C09 | Deployment support can create industrial capabilities | low | 8 (2) | 6 (1) | 28 | mixed: capability is created, mostly abroad; German PV a counter-case |
-| C10 | Place-based coordination can address investment barriers | low | 18 (16) | 5 (3) | 25 | mixed: activity redirected; coordination programmes raise inputs more than outputs |
-| C11 | Conditional support can improve effectiveness | low | 12 (6) | 6 (4) | 26 | mixed: depends on what the condition targets and whether it is enforced |
-| C12 | Institutional capacity constrains feasible policy design | low | 57 (2) | 0 (0) | 23 | supported with qualifications; consistent audits, designs weak |
-| C13 | Allied specialization can reduce economic and fiscal costs | low | 9 (4) | 3 (0) | 15 | weak: evidence is against autarky, not for allied-only |
-| C14 | International interoperability can improve collective strategic outcomes | low (was very_low) | 14 (5) | 1 (0) | 16 | weak: one causal strategic outcome (control leakage without allies) |
+| C01 | Strategic importance establishes a rationale for assessing intervention | low | 11 (6) | 0 (0) | 22 | supported with qualifications: specific failures, not "importance", give the rationale |
+| C02 | Domestic manufacturing can generate innovation and learning spillovers | low | 12 (8) | 10 (3) | 31 | mixed; firm-level learning small and often cross-border; within-industry FDI spillovers null or negative |
+| C03 | Industrial policy can create new comparative advantages | low | 9 (6) | 9 (2) | 34 | supported with qualifications, for follower economies only; no average effect across countries; advantage can erode |
+| C04 | Narrowly targeted security interventions outperform broad self-sufficiency | very_low | 15 (5) | 0 (0) | 26 | weak: the comparison is untested; narrow measures spill beyond targets or induce substitution |
+| C05 | Instruments should match underlying investment barriers | moderate | 42 (13) | 0 (0) | 32 | supported with qualifications; ex-ante matching untested; R&D-grant additionality uncertain |
+| C06 | Effectiveness varies with technological and commercial maturity | low | 25 (5) | 0 (0) | 18 | supported with qualifications (descriptive, modelled and qualitative) |
+| C07 | Complementary packages can outperform isolated interventions | low | 16 (1) | 3 (2) | 26 | unsupported as a comparison; interactions real, often negative; complements matter (skills causal, training descriptive) |
+| C08 | Trade restrictions should be coordinated with capacity development | low | 19 (8) | 0 (0) | 23 | weak: restriction without capacity is costly; coordination untested |
+| C09 | Deployment support can create industrial capabilities | low | 9 (2) | 10 (1) | 38 | mixed, leaning against for domestic capability: capability created mostly abroad; subsidy top-ups not tied to innovation |
+| C10 | Place-based coordination can address investment barriers | low | 20 (18) | 11 (7) | 48 | mixed, weakened: local gains not universal and often displaced; cluster policies mostly null |
+| C11 | Conditional support can improve effectiveness | low | 13 (7) | 7 (4) | 34 | mixed: depends on what the condition targets and whether it is enforced |
+| C12 | Institutional capacity constrains feasible policy design | moderate (was low) | 85 (4) | 0 (0) | 27 | supported with qualifications; consistent audits plus one causal capacity-design interaction (outside industrial policy) |
+| C13 | Allied specialization can reduce economic and fiscal costs | low | 9 (4) | 3 (0) | 17 | weak: evidence is against autarky, not for allied-only |
+| C14 | International interoperability can improve collective strategic outcomes | low | 15 (5) | 1 (0) | 20 | weak: one causal strategic outcome (control leakage without allies) |
 
 Totals: 252 links (of the original 220: 164 kept unchanged, 16 restanced, 25 re-noted with stance kept, 15 removed as
 off-topic; 47 added, mostly contradicting and qualifying links). Context links (C03: 2, C04: 1) are not counted above.
@@ -67,6 +68,11 @@ off-topic; 47 added, mostly contradicting and qualifying links). Context links (
 Counts updated 2026-12-10: 585 links after waves 2-3 (339 extraction links audited: 309 kept, 24 restanced or
 re-noted, 6 removed). Context links: C03 2, C04 1, C09 1. The causal-or-structural share fell for most claims because
 the new studies are weighted toward audits and descriptive cases (implementation evidence, not effectiveness).
+
+Counts updated 2026-12-12: 766 links after waves 4-5 (191 extraction links audited: 160 kept, 21 restanced or
+re-noted, 10 removed). Bracketed counts are findings designated causal (quasi-experimental, structural or
+experimental), including draft and abstract-only ones. Context links: C01 1, C03 2, C04 1, C05 2, C07 1, C09 1, C10 3,
+C11 2, C13 1, C14 2.
 
 ## Contradictions to NEIS hypotheses
 
@@ -90,6 +96,9 @@ corpus disagree with each other. They should not be smoothed over in NEIS produc
 | 12 | C03: industrial policy creates comparative advantage | Rotunno and Ruta 2024: across countries, subsidies do not shift comparative advantage on average [rotunno2024trade-f4] (A*); EU chips capacity up 63 percent while global share fell [eca2025eu-f2] (D); tinplate protection failed a cost-benefit test [irwin2000did-f2] (C^) | Associational (draft); audit; abstract-only | The follower-economy successes are not the average outcome. |
 | 13 | C11: conditional support improves effectiveness | Allcott et al. 2024: an unconditioned lease channel undid EV content conditions (MVPF 0.45) [allcott2024effects-f1, allcott2024effects-f5] (C/S); CHIPS milestones renegotiated away for the largest awardee [gao2026semiconductors-f2] (D*); IPCEI conditions caused multi-year delays [schmitz2025costs-f1] (Q*) | Causal and structural; audit; qualitative | Conditions written into law or contracts do not bind without coverage of parallel channels, enforcement capacity and political durability. |
 | 14 | C10: place-based coordination | IRA Energy Community adder redirected solar investment with no detectable employment effect [keuzenkamp2026effectiveness-f1, keuzenkamp2026effectiveness-f3] (C); French LPS cluster grants did not raise TFP [martin2011public-f2] (C); about two-thirds of the designated-county response came from pre-planned projects [balkir2026green-f3] (C*) | Causal | Redirection of activity, not creation of jobs or productivity, in the evidence so far. |
+| 15 | C10: place-based coordination | Neumark and Kolko 2010: California enterprise zones had no detectable employment effect [neumark2010enterprise-f1] (C*); Givord et al. 2013: French ZFU establishment gains roughly matched by losses within 300 m [givord2013placebased-f4] (C*); Energy Community RD shows no queue-entry shift [ashenfarb2024placebased-f1] (C*); green ARRA gross local job gains vanish net of pre-trends [popp2021employment-f1] (C*) | Causal (all draft) | Local activity gains are not universal and are often relocated from next door. The earlier statement that every causal evaluation finds local gains is withdrawn. |
+| 16 | C02: manufacturing generates spillovers | Aitken and Harrison 1999: more foreign ownership in an industry goes with lower domestic-plant productivity [aitken1999domestic-f1] (A*); Görg and Greenaway 2004: within-industry spillovers mostly null or negative in firm-level panels [gorg2004much-f1] (R*) | Associational; review (draft) | Inward manufacturing investment is not a spillover proxy; the positive channel is supplier linkages to firms with absorptive capacity [gorg2004much-f3]. |
+| 17 | C09: deployment support builds capability | Böhringer et al. 2017: German FIT top-ups above market value and technology-specific tariffs show no or negative association with patenting [bohringer2017impact-f2, bohringer2017impact-f3] (A*); the Gavi AMC did not accelerate new-product development [dalberg2021gavi-f1] (Q*) | Associational; qualitative evaluation (draft) | In this evidence market size, not subsidy generosity, goes with innovation. |
 
 **Conflicts between studies in the corpus (unresolved)**
 
@@ -119,6 +128,13 @@ corpus disagree with each other. They should not be smoothed over in NEIS produc
 - Added 2026-12-10. Deployment-to-industry link: wind makers emerged from large stable home markets
   [lewis2007fostering-f1] (D) but the largest PV market lost its makers [ergen2026industrial-f2] (D). Possible
   moderators (commoditisation, foreign supply-side subsidies, no content link in the EEG) are untested.
+- Added 2026-12-12. R&D grant additionality, again: Israeli grants show no net short-run addition
+  [lach2002subsidies-f2] (C*) and about 30 percent of Spanish recipients may be fully crowded out
+  [busom2000empirical-f2] (S*), against Howell 2017 [howell2017financing-f1] (C); a review finds a third of studies
+  report crowding out, more among selection-corrected ones [david2000public-f1, david2000public-f3] (R*).
+- Added 2026-12-12. Place-based effects: Chinese zones raised local capital, jobs and output substantially
+  [lu2019place-f1] (C*) while California zones show no employment effect [neumark2010enterprise-f1] (C*). Scale and
+  bundling (land, finance, delegated powers) may explain the difference; untested.
 
 ---
 
@@ -772,262 +788,76 @@ New or changed links carry `linked_by: ai_synthesis`.
 - The corpus is purposive. Absence of contradicting evidence for C05, C06, C12 and C14 reflects what was extracted.
 - Structural (S) results are causal only within their models; several (Barwick et al. on shipbuilding, Wang and Houde)
   have strong modelling assumptions that decide the answer.
-- 26 findings are abstract-only and 64 unchecked drafts; both are marked and should count for less.
+- Of 965 findings, 72 are abstract-only and 608 unchecked drafts (2026-12-12); both are marked and should count for less.
 - Literature named as "outside corpus, not extracted" is a lead, not evidence.
 
-## Changes after wave 4 (2026-12-11)
+## Re-assessment after waves 4-5 (2026-12-12)
 
-Wave 4 added 17 studies (194 in total), mostly null or contradictory citation leads plus a few US policy items. Examples: Yagan (2015) on the dividend tax cut; Neumark and Kolko (2010) on enterprise zones; Lach (2002) and David, Hall and Toole (2000) on R&D subsidy crowding-out; Aitken and Harrison (1999) on FDI spillovers; Lu, Wang and Zhu (2019) on Chinese zones; Howell et al. (2025) on defence R&D reform; GAO on Buy America waivers; CRS on 45X; and the BIS Section 232 transformer report.
-Extraction proposed 58 new claim links (linked_by `ai_extraction_wave4`). They are listed below with contradicting and qualifying links first. **Confidence levels were not re-assessed in this pass**: no new link changes the direction of a claim, but C05, C10 and C11 gain notable qualifications. All links are AI-provisional and the findings are draft (estimates source-checked).
+Waves 4 and 5 added 58 studies (235 in total, 965 findings): mostly null or contradictory citation leads (enterprise
+zones, R&D-grant crowding out, FDI spillovers, cluster policy), the IRA electoral and green-ARRA employment studies,
+Buy American costs, nuclear cost overruns, the Gavi AMC evaluations, and US audits (DOE inspector general; GAO on Buy
+America, Opportunity Zones, OCED and tax expenditures). Nearly all new findings are draft extractions.
 
-**C01**
-- supports: Over 80 percent import dependence for LPTs, and mostly imported cores, illustrate strategic importance establishing a case for assessment. Not every transformer class met the threat threshold. [bis2021effect-f3] (U.S. Department of Commerce (2021))
+The 191 extraction links (`ai_extraction_wave4`, `ai_extraction_wave5`) were audited: 160 kept, 21 restanced or
+re-noted (now `ai_synthesis`), 10 removed as off-topic. Most corrections move links to `qualifies` or `context`: for
+example, Lach 2002 on C05 moved from contradicts to qualifies, because a null R&D-grant additionality result does not
+show an instrument matched to its barrier failing; recession-stimulus cost-per-job benchmarks on C10 moved to context.
+Removed: government VC patenting and exits (C02, C03), a FIT-patenting finding on C02 (kept on C09), IRA electoral effects (C10), an economy-wide workforce
+projection (C12), a liability-cap subsidy (C05), open-topic defence R&D (C04) and a duplicated hydrogen forecast (C06,
+C07). One confidence level rose (C12); none fell; the C10 verdict weakened. Each claim's registry history records the
+change.
 
-**C02**
-- contradicts: Foreign-owned production in an industry lowers the productivity of domestic plants there (market stealing), not learning spillovers. [aitken1999domestic-f1] (Aitken and Harrison (1999))
-- qualifies: Productivity gains were small and came from the composition of entrants, with negligible within-firm improvement. This is weak evidence for learning spillovers from zone-attracted manufacturing. [lu2019place-f3] (Lu et al. (2019))
-- qualifies: Net economy-wide productivity effect of FDI is close to zero or negative; recipient plants capture the gains. [aitken1999domestic-f3] (Aitken and Harrison (1999))
-
-**C03**
-- qualifies: Earlier coordinated policy coincided with Japanese leadership, but over-coordination then locked firms into a homogenised structure that failed to adapt. Any comparative advantage created was not sustained. [negrine2025chips-f4] (Negrine et al. (2025))
-- qualifies: Clean manufacturing investment rose after the IRA, but CRS cannot attribute it to 45X, and investment was growing fast before the IRA. [crs2026section-f1] (Congressional Research Service and Buffie (2026))
-- qualifies: There is no post hoc evaluation of 45X, only ex-ante cost projections. The claim that it creates comparative advantage is untested. [crs2026section-f2] (Congressional Research Service and Buffie (2026))
-
-**C04**
-- qualifies: Capacity in commoditised legacy nodes, subsidised on security grounds, suffers weak demand and low utilisation, a cost of untargeted resilience capacity. [negrine2025chips-f2] (Negrine et al. (2025))
-- qualifies: Narrowly specified government R&D topics had no adoption, investment or patenting effect, while open topics worked. Narrow specification of the solution can backfire, even if narrow targeting of the objective is right. [howell2025opening-f3] (Howell et al. (2025))
-- supports: A broad steel tariff, untargeted to the binding node (cores and LPTs), had adverse downstream effects. The report itself finds most transformer classes adequately supplied. [bis2021effect-f1] (U.S. Department of Commerce (2021))
-
-**C05**
-- contradicts: Short-run DID shows no detectable net addition to private R&D from Israeli R&D grants. A grant instrument assumed to address a finance or spillover barrier showed no measurable additionality in this design. [lach2002subsidies-f2] (Lach (2002))
-- qualifies: Even where credit constraints were real, loans only brought firms level with unconstrained peers; relieving the finance barrier did not raise productivity above them. [lagedesousa2018relaxing-f2] (Lage de Sousa and Ottaviano (2018))
-- qualifies: A third of public R&D studies find crowding out, so whether support is additional depends on programme and context. [david2000public-f1] (David et al. (2000))
-- qualifies: Selection of recipients biases additionality evidence upward; selection-corrected studies (Wallsten SBIR) find near one-for-one displacement. [david2000public-f3] (David et al. (2000))
-- qualifies: R&D matching grants partly financed projects firms would have done anyway and led firms to cut unsupported projects. Additionality was well below the matching rate. [lach2002subsidies-f3] (Lach (2002))
-- qualifies: The published version finds additionality only at small (likely finance-constrained) firms and none on average, because grants went mainly to large firms. [lach2002subsidies-f5] (Lach (2002))
-- qualifies: CRS flags windfalls for inframarginal producers and inefficiency of intermediate-good subsidies for emissions goals. [crs2026section-f3] (Congressional Research Service and Buffie (2026))
-- supports: A broad capital-tax cut aimed at the cost of capital did not move investment, so instruments that do not target the binding barrier (here, marginal investment financed from retained earnings) can fail completely. This supports matching instruments to barriers. [yagan2015capital-f1] (Yagan (2015))
-- supports: Zone capital subsidies helped capital-intensive industries more than labour-intensive ones. The instrument's design determines who responds. [lu2019place-f6] (Lu et al. (2019))
-- supports: Concessional loans went partly to firms without a credit constraint (one-time borrowers), where they could not be additional, which shows why instruments need to be matched to the barrier. [lagedesousa2018relaxing-f1] (Lage de Sousa and Ottaviano (2018))
-- supports: No productivity effect for unconstrained one-time borrowers. [lagedesousa2018relaxing-f4] (Lage de Sousa and Ottaviano (2018))
-- supports: The CEFC's debt-only offer did not address technology and revenue risk for biomass and waste-to-energy developers. The instrument did not fit the barrier. [geddes2018multiple-f4] (Geddes et al. (2018))
-
-**C06**
-- supports: The frontier leap (Rapidus) mobilises little private capital and carries high risk, while the mature-node foreign-partner model (JASM) moved fast. Effectiveness appears to vary with maturity. [negrine2025chips-f3] (Negrine et al. (2025))
-- supports: Concessional KfW lending is seen as unnecessary and possibly crowding out in mature solar and wind, while early-phase support showed no major crowding out. [geddes2018multiple-f3] (Geddes et al. (2018))
-- supports: Public lending helped banks learn solar risk early, and its value fell as the market matured. [geddes2018multiple-f2] (Geddes et al. (2018))
-
-**C07**
-- qualifies: A projected technical-workforce gap implies capital subsidies for fabs may need workforce complements. This is an industry-commissioned projection, not an observed shortage. [sia2023chipping-f1] (Semiconductor Industry Association and Oxford Economics (2023))
-- supports: Feed-in tariffs address revenue risk and state investment banks address novelty and track-record risk. Qualitative evidence only. [geddes2018multiple-f5] (Geddes et al. (2018))
-
-**C08**
-- qualifies: A domestic procurement preference shifted contracts to domestic producers at no average price cost, but only as an activity outcome; it does not show that domestic capacity was built. [best2023individuals-f2] (Best et al. (2023))
-- supports: A steel tariff on GOES that left downstream laminations and cores uncovered, with no capacity support for processors, coincided with processing moving to Canada and Mexico. Evidence that uncoordinated restrictions can erode domestic capacity. [bis2021effect-f1] (U.S. Department of Commerce (2021))
-- supports: The protected upstream producer lost its domestic customer base despite a 56 percent drop in direct imports. Protection without downstream capacity did not secure the producer. [bis2021effect-f2] (U.S. Department of Commerce (2021))
-- supports: Commerce's own options analysis warns that extending tariffs downstream would push transformer assembly offshore. It favours capital loans tied to demand plus partner purchase agreements. [bis2021effect-f4] (U.S. Department of Commerce (2021))
-
-**C09**
-- qualifies: R&D contracts with prospective government demand led to military adoption of new technology, but only under open topic design. [howell2025opening-f1] (Howell et al. (2025))
-
-**C10**
-- contradicts: California's state enterprise zones (hiring credits and tax benefits) had no detectable employment effect. [neumark2010enterprise-f1] (Neumark and Kolko (2010))
-- contradicts: Weak evidence of fewer establishments; administrative burden tilted benefits to large firms. [neumark2010enterprise-f2] (Neumark and Kolko (2010))
-- qualifies: Place-based IRA investment did not produce the expected local political feedback in 2024. Place-based coordination may attract investment without building a durable coalition. [muller2025big-f1] (Müller (2025))
-- qualifies: 80-90 percent of gains came through net entry, and the authors concede that entrants may be relocations. Local gains may overstate national creation. [lu2019place-f2] (Lu et al. (2019))
-- qualifies: Net benefits are positive only under accounting that counts possibly relocated local gains as benefits and leaves land, infrastructure and credit subsidies out of costs. [lu2019place-f5] (Lu et al. (2019))
-- qualifies: Competitive place-based grants mobilised 529 coalitions but strained applicant capacity. There is no outcome evidence that coordination addressed investment barriers. [parilla2022future-f1] (Parilla et al. (2022))
-- qualifies: Private industry contributes a small share of pledged funding (other sources 6 percent including philanthropy), so leverage is mostly public. [parilla2022future-f2] (Parilla et al. (2022))
-- supports: Large local increases in capital, jobs and output from bundled zone incentives in China. [lu2019place-f1] (Lu et al. (2019))
-
-**C11**
-- qualifies: Domestic-content conditions were applied without any way to record the cost of the unreasonable-cost waivers. Conditionality cannot be assessed or tuned without monitoring capacity. [gao2023federal-f3] (U.S. Government Accountability Office (2023))
-- qualifies: Conditions here are domestic-supply restrictions rather than performance conditions. The authors judge they likely inhibit competitiveness and recommend milestone- and KPI-linked funding instead. [negrine2025chips-f6] (Negrine et al. (2025))
-- qualifies: OBBBA added foreign-entity and 65 percent domestic-content conditions but also cut duration and scope, a trade-off between conditionality and predictability. Effects are not assessed. [crs2026section-f4] (Congressional Research Service and Buffie (2026))
-- supports: With no link to investment, the benefit went to shareholder payouts rather than capacity. This is indirect support for tying support to the objective (conditionality is not tested directly). [yagan2015capital-f3] (Yagan (2015))
-
-**C12**
-- qualifies: Gains from new green investment buy far less electoral support than local losses cost, which limits the political durability of policy designs that rely on feedback. [muller2025big-f3] (Müller (2025))
-- qualifies: Chinese zones delegated approval, land, tax and finance powers to zone committees and tied officials' careers to zone performance. The result may depend on that institutional set-up, which limits transfer to other countries. [lu2019place-f1] (Lu et al. (2019))
-- qualifies: The workforce constraint is economy-wide, so sector programmes compete for the same graduates. A modelled accounting gap. [sia2023chipping-f2] (Semiconductor Industry Association and Oxford Economics (2023))
-- supports: Agencies could not keep a complete, correctable register of domestic-preference waivers, so the capacity to monitor domestic-content conditions was weak. [gao2023federal-f1] (U.S. Government Accountability Office (2023))
-- supports: Split OMB/GSA responsibility with no agreement or metrics stalled the transparency tool. Institutional arrangements constrained implementation. [gao2023federal-f4] (U.S. Government Accountability Office (2023))
-- supports: No independent cost-benefit evaluation exists; impact claims come from stakeholders. Evaluation capacity is a binding gap. [negrine2025chips-f5] (Negrine et al. (2025))
-- supports: Individual procurers and organisations explain 39% of price variation for identical goods, so implementing capacity is a first-order constraint. [best2023individuals-f1] (Best et al. (2023))
-- supports: The same domestic-preference rule lowers costs under weak bureaucrats and is neutral or harmful under effective ones, so the best design depends on capacity. [best2023individuals-f3] (Best et al. (2023))
-- supports: Conventional SBIR topics produced lock-in of repeat award winners, an institutional failure mode. [howell2025opening-f4] (Howell et al. (2025))
-- supports: Application complexity strained regional capacity and needed heavy technical assistance, which favours well-resourced regions. [parilla2022future-f1] (Parilla et al. (2022))
-- supports: There was no common outcome framework at award, which limits later evaluation of the place-based programme. [parilla2022future-f4] (Parilla et al. (2022))
-
-**C13**
-- qualifies: The proposed response is negotiated USMCA purchasing of US GOES rather than unilateral tariffs. It is allied coordination aimed at keeping a domestic node, not specialization. [bis2021effect-f4] (U.S. Department of Commerce (2021))
-- supports: Bringing in an allied foreign incumbent (TSMC) with domestic anchor customers delivered capacity fast and pulled in suppliers. The evidence is descriptive. [negrine2025chips-f1] (Negrine et al. (2025))
-
-**C14**
-- qualifies: Integrated North American grids and partner-country core production make a partner agreement the preferred tool. Prospective reasoning only. [bis2021effect-f4] (U.S. Department of Commerce (2021))
-
-## Changes after wave 5 (2026-12-12)
-
-Wave 5 extracted the 41 free items from request list 2 (235 studies in total). Among them: two new studies of the IRA's electoral effects, the green-ARRA employment study (Popp et al.), the German feed-in tariff and patenting (Böhringer et al.), the cost of Buy American rules, the nuclear cost-overrun rejoinders, foreign-investment spillover reviews, public venture capital in Canada, the second Gavi AMC evaluation, and US Buy America / DOE implementation audits.
-Extraction proposed 133 new claim links (linked_by `ai_extraction_wave5`; 19 contradicting). They are listed below with contradicting and qualifying links first. **Confidence levels were not re-assessed in this pass.** The direction of C09 (deployment builds capability) and C10 (place-based coordination) is further weakened by null net-employment and patenting results. All links are AI-provisional and the findings are draft (estimates source-checked).
-
-**C01**
-- qualifies: Over a third of planned commercial projects are abandoned before construction, so announced pipelines overstate realised investment when judging whether intervention worked. The data cover commercial real estate only. [glancy2024commercial-f1] (Glancy et al. (2024))
-- supports: Harm was concentrated in inputs where China dominates world supply, which supports concentration-based strategic screening; few firms were affected. [lafrognejoussier2022supply-f4] (Lafrogne-Joussier et al. (2022))
-
-**C02**
-- contradicts: Firms backed by government VC patent less than privately backed firms (associational, abstract only). [brander2010government-f2] (Brander et al. (2010))
-- contradicts: Large deployment subsidies did not show innovation spillovers in domestic patent filings beyond a market-size effect. [bohringer2017impact-f2] (Böhringer et al. (2017))
-- contradicts: Within-industry productivity spillovers from foreign manufacturers to domestic firms are mostly null or negative in firm-level panel studies; positive results come mainly from biased cross-sections. [gorg2004much-f1] (Gorg and Greenaway (2004))
-- qualifies: Spillovers appear more often through backward linkages to local suppliers than within industries, but the evidence base was thin and some UK sectors show negative vertical effects. [gorg2004much-f3] (Gorg and Greenaway (2004))
-- qualifies: Gains are concentrated in domestic firms with absorptive capacity and nearby firms; spillovers are not automatic. [gorg2004much-f2] (Gorg and Greenaway (2004))
-- qualifies: Authors argue solar support needs very large learning or other non-carbon benefits to be justified. The spillover claim carries a heavy burden of proof. [abrell2019carbon-f4] (Abrell et al. (2019))
-
-**C03**
-- contradicts: Abstract reports no robust link between Japanese targeting and sector growth in the 1990s, repeating the Beason-Weinstein null. Low weight because only the abstract was read. [pinkovskiy2009growth-f1] (Pinkovskiy (2009))
-- contradicts: Firms backed by government VC underperform privately backed firms on IPO and acquisition exits (associational, abstract only). [brander2010government-f1] (Brander et al. (2010))
-- qualifies: China-based firms gained market share in heavily supported sectors (shipbuilding, solar, aluminium). This is descriptive, with no causal link to the subsidies. [oecd2025how-f4] (OECD (2025))
-- qualifies: Trade restriction created opportunity for third-country entrants (Korea, Taiwan) rather than restoring US comparative advantage in memory. [bown2020united-f4] (Bown (2020))
-- qualifies: At regional scale, subsidies struggle to create new locational advantage against agglomeration pull. [devereux2007firm-f2] (Devereux et al. (2007))
-
-**C04**
-- contradicts: Per the abstract only: even firm-targeted Entity List controls push targets toward alternative technological routes, so narrow targeting does not avoid substitution. [liu2026export-f2] (Liu et al. (2026))
-- qualifies: In the model, stockpiling one rare earth lowers the prices of co-produced elements. Even narrowly targeted security measures have cross-element side effects in joint-product markets. [brown2018simulating-f1] (Brown and Eggert (2018))
-- qualifies: Restraining legal Chinese output raises output from illegal producers and Mount Weld, so a dominant producer's supply leverage leaks to the fringe. [brown2018simulating-f2] (Brown and Eggert (2018))
-- qualifies: Initial controls targeting chips were too broad for US firms and too narrow to deny Huawei. Narrow targeting works only if it hits the true chokepoint (tools, EDA). [bown2020united-f1] (Bown (2020))
-- qualifies: Security controls imposed revenue losses on US firms and risked foreign design-out of US tools (per industry sources). [bown2020united-f2] (Bown (2020))
-- qualifies: Controls on concentrated mature inputs prompt the target to substitute domestically, so security leverage from chokepoints decays. [bown2020united-f5] (Bown (2020))
-- qualifies: Per the abstract only: targeted controls also redirect US suppliers' own R&D away from the incumbent US-led route, a cost to the controlling country. [liu2026export-f1] (Liu et al. (2026))
-- qualifies: Broad ex-ante multi-sourcing did not protect French firms during the 2020 China lockdown, which weakens diversification-as-resilience arguments. [lafrognejoussier2022supply-f2] (Lafrogne-Joussier et al. (2022))
-- supports: A targeted buffer (inventories) absorbed the shock where diversification did not, consistent with narrow, buffer-type security tools. [lafrognejoussier2022supply-f3] (Lafrogne-Joussier et al. (2022))
-
-**C05**
-- qualifies: The average association with exports is small once firm heterogeneity is controlled and marginally insignificant in linear FE. Additionality for the typical user is limited. [heiland2021export-f1] (Heiland and Yalcin (2021))
-- qualifies: Government licensing is associated with more private financing deals, consistent with an instrument that addresses information asymmetry. The evidence is associational and abstract-level. [doblinger2019governments-f2] (Doblinger et al. (2019))
-- qualifies: Public VC aimed at a financing gap shows suggestive crowding out of private VC and weaker treatment (abstract only). [brander2010government-f3] (Brander et al. (2010))
-- qualifies: Support offered to firms already doing R&D and facing no binding finance barrier risks full crowding out. [busom2000empirical-f2] (Busom (2000))
-- qualifies: Liability caps shift tail risk to the public. Risk-sharing instruments need to be priced against the construction-risk and cost-of-capital barriers they address. [gilbert2017cost-f4] (Gilbert et al. (2017))
-- supports: Rising interconnection costs are driven by shared network upgrades charged project by project. That is an infrastructure and public-good barrier that tax credits do not address. [seel2023generator-f2] (Seel et al. (2023))
-- supports: Public co-investment is associated with more private renewable investment, consistent with finance instruments addressing financing barriers. Associational only. [deleidi2020neither-f1] (Deleidi et al. (2020))
-- supports: Export credit guarantees matter most where the financing barrier binds (small, cash-poor firms; tight interbank conditions), which supports matching instrument to barrier. [heiland2021export-f2] (Heiland and Yalcin (2021))
-- supports: Argues that interventions should target the specific market failures facing firms, not a cluster outcome. [nathan2013agglomeration-f4] (Nathan and Overman (2013))
-- supports: BAA protection is not aligned with sectors with scale economies, so it yields scant industrial-policy gains: an instrument mismatched to the underlying barrier delivers little. [bombardini2024increasing-f4] (Bombardini et al. (2024))
-
-**C06**
-- qualifies: EPR2 costs rose 30 percent before FID because design was immature. Support for early-series nuclear faces rising rather than falling cost estimates. [ccomptes2025filiere-f3] (Cour des comptes (2025))
-- qualifies: Technical risk materialised at demonstration stage, and the payment terms did not limit federal exposure. Early-maturity support needs milestone-linked disbursement. [doeoig2013department-f4] (U.S. Department of Energy Office of Inspector General (2013))
-- qualifies: Innovation responses to deployment support differ sharply by technology, with negative associations for biogas and biomass. [bohringer2017impact-f3] (Böhringer et al. (2017))
-- qualifies: For long-lead, site-built technologies, financing and overrun risk dominate. Support suited to mature modular technologies may not transfer. [gilbert2017cost-f1] (Gilbert et al. (2017))
-- qualifies: Less-subsidised, more mature wind abated far more cheaply than solar, and costs depended on market conditions. [abrell2019carbon-f2] (Abrell et al. (2019))
-- supports: For an immature technology, the EU 2024 and 2030 electrolyser targets fall outside plausible growth paths, so maturity limits what policy can deliver. [odenweller2022probabilistic-f1] (Odenweller et al. (2022))
-- supports: Green hydrogen likely stays under 1% of final energy until 2030 (EU) or 2035 (global) even at wind and solar growth rates. [odenweller2022probabilistic-f2] (Odenweller et al. (2022))
-- supports: The AMC worked for scaling late-stage, licensed products but not for accelerating development. [dalberg2021gavi-f1] (Dalberg (2021))
-
-**C07**
-- qualifies: Workforce programmes show near-zero average employment effects within a year, so they cannot quickly supply labour for new plants. [card2018what-f1] (Card et al. (2018))
-- qualifies: Training gains appear only 2-3 years after completion, so a workforce complement has to start well ahead of capacity. [card2018what-f2] (Card et al. (2018))
-- qualifies: Instrument type matters: human-capital training pays off later, while subsidised public-sector jobs fail at every horizon. [card2018what-f3] (Card et al. (2018))
-- supports: Qualitative: developers combined state RPS demand (PPAs) with federal cost support. GAO expects the effect of cutting credits to depend on state RPS status and retail price caps. [gao2015electricity-f5] (U.S. Government Accountability Office (2015))
-- supports: Descriptive: clean technologies face higher interconnection costs than gas, so deployment subsidies without transmission investment or cost-allocation reform run into a grid bottleneck. [seel2023generator-f4] (Seel et al. (2023))
-- supports: Green spending correlates with job growth only where paired with training funds. Suggestive, unconditional correlations. [chen2020green-f4] (Chen et al. (2020))
-- supports: A three-sided chicken-and-egg problem across supply, infrastructure and end-use implies these must be developed together. [odenweller2022probabilistic-f2] (Odenweller et al. (2022))
-- supports: Spending effects depend on a complementary workforce skill base, which is consistent with packaging capital support with workforce development. [popp2021employment-f3] (Popp et al. (2021))
-- supports: Uptake depended on Gavi co-financing, advocacy and disease burden alongside the AMC, not on the AMC's own price signal. [dalberg2021gavi-f4] (Dalberg (2021))
-
-**C08**
-- qualifies: Efficiency gains at the dominant Chinese producer cut non-Chinese (Mount Weld) output and prices in the model. Diversified capacity is exposed to the leader's price moves unless protection or offtake sustains it. [brown2018simulating-f3] (Brown and Eggert (2018))
-- qualifies: Per the abstract only: restrictions shrink markets for incumbent suppliers, which implies they need complementary support for those suppliers' capacity and R&D. [liu2026export-f1] (Liu et al. (2026))
-- qualifies: Procurement trade restrictions without capacity measures raise costs when they become binding in sectors reliant on imported components. [bombardini2024increasing-f3] (Bombardini et al. (2024))
-- supports: Uncoordinated trade instruments (Phase One purchase commitments versus export controls) worked against each other, illustrating the cost of failing to coordinate trade measures. [bown2020united-f3] (Bown (2020))
-- supports: The 1986 STA protected US firms without rebuilding their DRAM capacity. It raised prices for US users and funded Japanese R&D and Korean entry instead. [bown2020united-f4] (Bown (2020))
-
-**C09**
-- contradicts: State-backed FOAK nuclear deployment ran 12 years late at roughly seven times the initial construction cost target, rather than demonstrating capability built. [ccomptes2025filiere-f1] (Cour des comptes (2025))
-- contradicts: The more generous EEG regime and the subsidy top-up itself are not associated with additional patenting beyond market size. [bohringer2017impact-f2] (Böhringer et al. (2017))
-- contradicts: Technology-specific tariffs, including the generous solar PV tariffs, show null or negative associations with patenting. [bohringer2017impact-f3] (Böhringer et al. (2017))
-- contradicts: Nuclear deployment programmes show pervasive and large cost overruns (median 65 percent, over 97 percent of projects) rather than learning-driven cost declines. [gilbert2017cost-f2] (Gilbert et al. (2017))
-- contradicts: A demand-pull AMC did not accelerate R&D or bring in earlier-stage entrants. [dalberg2021gavi-f1] (Dalberg (2021))
-- qualifies: Section 1603 reached over 29,000 MW of projects, but that is an activity count with no additionality test. It does not show that deployment support built capability. [gao2015electricity-f2] (U.S. Government Accountability Office (2015))
-- qualifies: Modelled only: the credits are large relative to developer returns for stylised projects. This is not observed evidence that credited projects were marginal. [gao2015electricity-f3] (U.S. Government Accountability Office (2015))
-- qualifies: Only 21 percent of queued projects are built, and high-cost projects withdraw, so deployment support is constrained by grid access. The association is not causal, and NYISO wind withdrawals do not appear cost-driven. [seel2023generator-f3] (Seel et al. (2023))
-- qualifies: Deployment spending produced employment only with a multi-year lag, and the jobs were mostly lower-paid manual work. [chen2020green-f1] (Chen et al. (2020))
-- qualifies: Emergency-scale deployment could raise the odds of hitting 2030 targets and trigger manufacturing automation, but supply still stays small near term. Modelled, not observed. [odenweller2022probabilistic-f3] (Odenweller et al. (2022))
-- qualifies: Disputes that the Korean programme shows nuclear learning, citing unaudited data. This weakens the main counterexample to cost escalation. [gilbert2017cost-f3] (Gilbert et al. (2017))
-- qualifies: German/Spanish solar deployment support had very high static abatement costs; any capability or learning case has to outweigh this, and the study does not test it. [abrell2019carbon-f1] (Abrell et al. (2019))
-- qualifies: Capacity scaled roughly 50-fold, but incumbent investments were partly pre-planned, so additionality is unproven. [dalberg2021gavi-f2] (Dalberg (2021))
-- supports: Associational: FIT-driven deployment in Germany co-moves with more renewable patenting at the aggregate level, mainly for wind and hydro. [bohringer2017impact-f1] (Böhringer et al. (2017))
-
-**C10**
-- contradicts: Short-run losses in establishments in a 300 m ring around each zone were about as large as the in-zone gains, so the net local gain may be close to zero. [givord2013placebased-f4] (Givord et al. (2013))
-- contradicts: Eligible incumbents received the same tax relief and showed no change in survival, jobs or finances. Support to them was a windfall. [givord2013placebased-f3] (Givord et al. (2013))
-- contradicts: Reviewed evaluations typically find no benefit from Porter-style cluster policies, and cluster creation does worse still. [nathan2013agglomeration-f1] (Nathan and Overman (2013))
-- contradicts: Tech City shows elastic boundaries, fragmented governance, displacement through inward investment, and rising rents. [nathan2013agglomeration-f3] (Nathan and Overman (2013))
-- contradicts: RD at the Energy Community MSA thresholds finds no significant shift in queue entry or completion in the first 14 months. [ashenfarb2024placebased-f1] (Ashenfarb (2024))
-- contradicts: Grants are least effective where there is no existing same-industry base, which is exactly where place-based policy aims to build one (abstract only). [devereux2007firm-f2] (Devereux et al. (2007))
-- qualifies: A place-based tax incentive with no cap, broad asset eligibility and unknown take-up shows that place-based design does not by itself target a binding barrier or control fiscal exposure. [gao2020opportunity-f2] (U.S. Government Accountability Office (2020))
-- qualifies: Interagency place-based coordination (303 grants re-prioritised) rested on an executive-order council set to expire in 2021, while the incentive runs to 2047. Coordination was not institutionalised. [gao2020opportunity-f4] (U.S. Government Accountability Office (2020))
-- qualifies: Place-based green spending created jobs only where green skills already existed, so place targeting without local capability did not work. [chen2020green-f2] (Chen et al. (2020))
-- qualifies: Zone status raised gross business entry, mostly through start-ups and relocations. This is activity drawn across the boundary, not proof the investment barrier was addressed. [givord2013placebased-f1] (Givord et al. (2013))
-- qualifies: Gross employment rose in some years. Net job creation is uncertain given displacement, and other work finds no benefit to local job-seekers. [givord2013placebased-f2] (Givord et al. (2013))
-- qualifies: Where cluster policy raised innovation (Bavaria), private R&D fell and the cost was high, so additionality is doubtful. [nathan2013agglomeration-f2] (Nathan and Overman (2013))
-- qualifies: Place-sensitive policy may still help if it targets specific market failures and urban productivity and costs, rather than trying to build clusters. [nathan2013agglomeration-f4] (Nathan and Overman (2013))
-- qualifies: Place-based IRA investment produced no electoral reward or punishment by 2024, so concentrated local benefits did not quickly build a durable political constituency. [miao2026green-f1] (Miao et al. (2026))
-- qualifies: Descriptively, county employment and wage growth did not accelerate after IRA-linked investment through 2024. Effects on local labour markets are slow or small in the short run. [miao2026green-f3] (Miao et al. (2026))
-- qualifies: Gross local job gains from green ARRA, but recipient places were already growing faster, so the net effect is indistinguishable from zero. Place-based green spending may pick winners rather than create them. [popp2021employment-f1] (Popp et al. (2021))
-- qualifies: Green spending raised local employment mainly where green skills already existed. Place-based support works only with prior capability and may widen regional gaps. [popp2021employment-f3] (Popp et al. (2021))
-- qualifies: New jobs were mostly low-wage manual jobs and manual wages did not rise, a limit on the quality of local gains. [popp2021employment-f4] (Popp et al. (2021))
-- qualifies: Location incentives have small effects, cancel out when jurisdictions compete, and transfer rents to investors. General infrastructure and skills matter more for attracting investment. [gorg2004much-f5] (Gorg and Greenaway (2004))
-- qualifies: Planned (queue) responses had not yet become operating capacity; activity signals should not be read as realised investment. [ashenfarb2024placebased-f4] (Ashenfarb (2024))
-- qualifies: Place targeting lowers near-term abatement per MWh and raises it only after about 2030 (projection), a trade-off between distributional and environmental objectives. [ashenfarb2024placebased-f5] (Ashenfarb (2024))
-- qualifies: Untargeted, fungible state aid in a recession cost about $26,000 per temporary job-year, a low benchmark that targeted place-based subsidies should be compared against (after adjusting for job duration). [chodorowreich2012does-f2] (Chodorow-Reich et al. (2012))
-- qualifies: Broad ARRA spending routed through states cost about $125,000 per job (announcements basis) under recession conditions; benchmark for place-routed spending claims. [wilson2012fiscal-f1] (Wilson (2012))
-- qualifies: Private-sector job effects of place-routed spending are fragile: insignificant on announcements and sensitive to the instrument set. [wilson2012fiscal-f2] (Wilson (2012))
-- qualifies: Cluster members were already larger and more productive; the export premium vanishes with firm controls in two of three tiers, so naive membership comparisons overstate place-based effects. [fontagne2013cluster-f2] (Fontagne et al. (2013))
-- qualifies: Selection targeted places that were already strong, which lowers the scope for additional impact. [fontagne2013cluster-f1] (Fontagne et al. (2013))
-- qualifies: UK regional grants had only a small effect on plant location (abstract only). [devereux2007firm-f1] (Devereux et al. (2007))
-- supports: Permanent coal-closure designations show modestly higher queue entry (project counts, 5 percent level); MW effect only at 10 percent. [ashenfarb2024placebased-f3] (Ashenfarb (2024))
-
-**C11**
-- contradicts: Conditional requirements on foreign investors (local content, technology transfer) have not been shown to deliver technology transfer; they are hard to specify and monitor. [gorg2004much-f6] (Gorg and Greenaway (2004))
-- contradicts: Tightening domestic-content conditions on components adds fewer jobs at much higher cost per job (modelled). [bombardini2024increasing-f3] (Bombardini et al. (2024))
-- qualifies: The 50% cost-share condition was weakened in practice: DOE counted proceeds from a federally funded unit and did not enforce shortfalls. Conditional support depends on the capacity to enforce it. [doeoig2013department-f2] (U.S. Department of Energy Office of Inspector General (2013))
-- qualifies: Competitive R&D support still funded firms that would have done the R&D anyway (about 30 percent of recipients). The selection rule, not support per se, determines additionality. [busom2000empirical-f2] (Busom (2000))
-- qualifies: Buy American end-product conditions sustain about 100k manufacturing jobs, but at roughly USD 130k welfare cost per job (modelled). [bombardini2024increasing-f2] (Bombardini et al. (2024))
-- qualifies: Subsidy tied to volume rather than price, with no competitive discipline, produced little price competition. [dalberg2021gavi-f3] (Dalberg (2021))
-- supports: The court recommends gating the investment decision on design maturity and secured financing, a form of conditional, milestone-based support. [ccomptes2025filiere-f5] (Cour des comptes (2025))
-- supports: World Bank projects with fiduciary safeguards show no bribery effect and do raise night lights. This is a cross-donor comparison, not a within-programme test. [isaksson2018chinese-f4] (Isaksson and Kotsadam (2018))
-
-**C12**
-- qualifies: Capacity can improve after oversight: selection-to-award times lengthened to 7-13 months after earlier GAO criticism, and coordination met 6 of 8 leading practices. [gao2024clean-f3] (U.S. Government Accountability Office (2024))
-- qualifies: District-level electoral rewards from IRA investment did not translate into Republican votes against the 2025 repeal, so local benefits alone did not make the policy politically durable. [morton2026electoral-f4] (Morton et al. (2026))
-- supports: IRS collects no project-level ITC/PTC data, so a $11.5bn programme cannot be evaluated. Administrative design limits what can be known about additionality. [gao2015electricity-f1] (U.S. Government Accountability Office (2015))
-- supports: No agency was given authority to collect data on or evaluate Opportunity Zones, so performance cannot be assessed. [gao2020opportunity-f1] (U.S. Government Accountability Office (2020))
-- supports: Outcome data (jobs, housing) are not collected for Opportunity Zones but are collected for NMTC through CDFI's grant-like administration. The administrative channel determines whether a policy can be evaluated. [gao2020opportunity-f3] (U.S. Government Accountability Office (2020))
-- supports: Tax expenditures were largely outside performance review: PART covered 607 spending programmes but only two tax expenditures. [gao2005government-f2] (U.S. Government Accountability Office (2005))
-- supports: OMB rejected a framework for reviewing tax expenditures. Later GAO reports record it as still unimplemented in 2025. [gao2005government-f3] (U.S. Government Accountability Office (2005))
-- supports: Interconnection costs are opaque: they are known only after queue entry, and the data took 400-500 person-hours per region to assemble. Regulators lack the information needed to design cost allocation. [seel2023generator-f5] (Seel et al. (2023))
-- supports: Support skewed to politically influential sectors suggests capture limits targeting in practice (abstract only). [pinkovskiy2009growth-f2] (Pinkovskiy (2009))
-- supports: Governance reforms were partly made, but the state shareholder could not get EDF to compute returns. Contracting incentives and workforce capacity remain binding constraints. [ccomptes2025filiere-f4] (Cour des comptes (2025))
-- supports: Authors caution that discretionary public investment needs public-investor capacity that many governments lack. [deleidi2020neither-f4] (Deleidi et al. (2020))
-- supports: A new DOE grants office focused on rapid disbursement had only 2 of 10 project officers certified, and some officers oversaw $100-200m grants. [doeoig2012department-f2] (U.S. Department of Energy Office of Inspector General (2012))
-- supports: Weak in-flight cost review led to a breach of the cost-share cap and a duplicate reimbursement. [doeoig2012department-f1] (U.S. Department of Energy Office of Inspector General (2012))
-- supports: Grant conditions requiring cyber plans were not enforced because the federal role was limited and staff capacity was thin. [doeoig2012department-f3] (U.S. Department of Energy Office of Inspector General (2012))
-- supports: Weak financial review produced $12.3m in questioned costs, including payments for storage units that were never built. [doeoig2013department-f1] (U.S. Department of Energy Office of Inspector General (2013))
-- supports: OE and ARPA-E funded overlapping work by one firm without coordinating oversight. [doeoig2013department-f3] (U.S. Department of Energy Office of Inspector General (2013))
-- supports: OCED lacked goals covering all its activities and had no process for using performance information in decisions. [gao2024clean-f1] (U.S. Government Accountability Office (2024))
-- supports: OCED was well below its target headcount and had no strategic workforce plan while managing about $27bn (abstract-level). [gao2024clean-f2] (U.S. Government Accountability Office (2024))
-- supports: Responsibilities scattered across central government, local government and agencies weakened the Tech City design. [nathan2013agglomeration-f3] (Nathan and Overman (2013))
-- supports: Agencies pursuing economic and security goals with conflicting instruments shows how institutional coordination constrains policy coherence. [bown2020united-f3] (Bown (2020))
-- supports: TRIMs failed partly because they are hard to specify and monitor, an administrative-capacity constraint on conditional designs. [gorg2004much-f6] (Gorg and Greenaway (2004))
-- supports: Optimistic public demand forecasts and cumbersome legal structures undermined manufacturer confidence, the lever a demand-pull instrument depends on. [dalberg2021gavi-f5] (Dalberg (2021))
-
-**C13**
-- qualifies: Support for large manufacturers is widespread but modest at the median, while the extreme tail is concentrated in China-based heavy industry and semiconductors, which shapes subsidy-race costs. [oecd2025how-f1] (OECD (2025))
-
-**C14**
-- qualifies: China's lightly conditioned development finance raised local bribery, a governance cost that a coordinated allied offer with safeguards could avoid. [isaksson2018chinese-f1] (Isaksson and Kotsadam (2018))
-- qualifies: Chinese project sites show no detectable local economic gain, which tempers claims about the effectiveness of rival development finance. [isaksson2018chinese-f2] (Isaksson and Kotsadam (2018))
-- qualifies: Value-based and count-based subsidy measures rank countries differently, so coordinated subsidy disciplines need a shared measurement basis. [oecd2025how-f2] (OECD (2025))
-- qualifies: Export controls between partners (Japan to Korea) triggered substitution and eroded the controlling country's leverage. Coercion among allies undermines interoperability. [bown2020united-f5] (Bown (2020))
-- qualifies: Per the abstract only: alternative routes gain value after unilateral controls, implying controls without wider allied alignment may move the frontier away from US-led technology. [liu2026export-f3] (Liu et al. (2026))
-- supports: Unilateral US controls were routed around through Taiwanese and Korean fabs, so effectiveness required reach into allied supply chains. [bown2020united-f1] (Bown (2020))
+- **C01** (low, unchanged). Lockdown harm concentrated in inputs where China supplies over 60 percent of world exports
+  [lafrognejoussier2022supply-f4] (C*), which supports a concentration screen; transformer import dependence is
+  descriptive [bis2021effect-f3] (D*). Nothing tests "strategic importance" as such.
+- **C02** (low, unchanged; mixed). FDI-spillover studies cut against within-industry spillovers
+  [aitken1999domestic-f1] (A*), [gorg2004much-f1] (R*) but find gains through supplier linkages to firms with absorptive
+  capacity [gorg2004much-f3, gorg2004much-f2] (R*). Chinese zones raised productivity only through entry
+  [lu2019place-f3] (C*). The revised formulation now rules out inward investment as a spillover proxy.
+- **C03** (low, unchanged). Limiting evidence only: no robust link between Japanese targeting and 1990s growth
+  [pinkovskiy2009growth-f1] (A^), Japan's chip lead lost under over-coordination [negrine2025chips-f4] (Q*), and the
+  1986 chip agreement opened the US market to Korean entrants [bown2020united-f4] (Q*). 45X has no ex-post evaluation
+  [crs2026section-f2] (R*).
+- **C04** (very low, unchanged). Still no comparison of narrow and broad measures. Inventory buffers protected French
+  firms in the 2020 lockdown while multi-sourcing did not [lafrognejoussier2022supply-f3,
+  lafrognejoussier2022supply-f2] (C*); narrow controls were routed around or induced substitution
+  [bown2020united-f1, bown2020united-f5] (Q*).
+- **C05** (moderate, unchanged). The recipient-constraint pattern repeats: BNDES loans were additional only for
+  credit-constrained repeat borrowers [lagedesousa2018relaxing-f1, lagedesousa2018relaxing-f4] (A*, C*) and Hermes
+  guarantees mattered most for cash-poor firms [heiland2021export-f2] (A*). Relieving the constraint brought firms to
+  par, not above [lagedesousa2018relaxing-f2] (C*). R&D-grant crowding-out results [lach2002subsidies-f2] (C*),
+  [busom2000empirical-f2] (S*) qualify additionality but do not test matching.
+- **C06** (low, unchanged). The first same-instrument comparisons across stages, both qualitative: KfW concessional
+  debt was useful early and unnecessary once solar matured [geddes2018multiple-f2, geddes2018multiple-f3] (Q*); the AMC
+  scaled late-stage products but did not speed development [dalberg2021gavi-f1] (Q*).
+- **C07** (low, unchanged; unsupported as a comparison). Green spending created jobs only where green skills existed
+  [popp2021employment-f3] (C*) and correlated with job growth only where training funds were added
+  [chen2020green-f4] (D*); training pays off after 2-3 years [card2018what-f2] (R*). Suggestive of complementarity; no
+  package is evaluated against its components.
+- **C08** (low, unchanged). Another case of restriction without capacity: the GOES tariff left cores uncovered,
+  processing moved to Canada and Mexico and the protected producer lost its market [bis2021effect-f1,
+  bis2021effect-f2] (D*). Higher Buy American content shares cost about $238,000 per job
+  [bombardini2024increasing-f3] (M*). Coordination is still untested.
+- **C09** (low, unchanged; now "mixed, leaning against" for domestic capability). German deployment co-moves with
+  patenting [bohringer2017impact-f1] (A*) but subsidy top-ups above market value do not [bohringer2017impact-f2] (A*);
+  the AMC scaled capacity without accelerating development [dalberg2021gavi-f1, dalberg2021gavi-f2] (Q*, D*); nuclear
+  overruns are pervasive [gilbert2017cost-f2] (D*).
+- **C10** (low, unchanged; verdict weakened to "mixed, weakened"). Causal nulls: California enterprise zones
+  [neumark2010enterprise-f1], ZFU displacement within 300 m [givord2013placebased-f4], the Energy Community RD
+  [ashenfarb2024placebased-f1] and ARRA net of pre-trends [popp2021employment-f1] (all C*). Chinese zones remain a large
+  positive [lu2019place-f1] (C*); cluster policies mostly show no benefit [nathan2013agglomeration-f1] (R*). The
+  statement that every causal evaluation finds local gains is withdrawn from the revised formulation.
+- **C11** (low, unchanged). Buy American conditions preserve jobs at about $132,000-238,000 per job
+  [bombardini2024increasing-f2, bombardini2024increasing-f3] (M*); DOE did not enforce cost-share conditions
+  [doeoig2013department-f2] (D*); local-content and technology-transfer requirements have no shown transfer effect
+  [gorg2004much-f6] (R*).
+- **C12** (raised from low to moderate). A domestic-preference rule lowered procurement prices mainly under ineffective
+  bureaucrats and not under effective ones [best2023individuals-f3] (C*), and procurers explain 39 percent of price
+  variation [best2023individuals-f1] (A*): the first causal evidence of the capacity-design interaction the claim
+  asserts. About 25 new audits are consistent, e.g. 2 of 10 DOE project officers certified
+  [doeoig2012department-f2] (D*) and no agency charged with evaluating Opportunity Zones [gao2020opportunity-f1] (D*).
+  Caveats: the causal study is outside industrial policy and draft-extracted, and audits select problem programmes.
+- **C13** (low, unchanged). Little new: allied co-location in Japan (TSMC) built capacity fast
+  [negrine2025chips-f1] (D*), which is not specialisation.
+- **C14** (low, unchanged). Qualitative repeats of the leakage mechanism: the Huawei controls were routed around
+  through allied fabs [bown2020united-f1] (Q*) and Japan-Korea controls induced substitution [bown2020united-f5] (Q*).
