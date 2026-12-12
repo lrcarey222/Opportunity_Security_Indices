@@ -1,0 +1,46 @@
+# Deploy priority (High / Medium / Low) for Deployment & Use cells: three lenses, security, demand and climate
+# (user decision 2026-12-11: replaces Accelerate / Watch; phase 1 computes it beside them for review).
+# Pure rule: R/strategic_position/deploy_priority.R. Built by scripts/64_build_deploy_priority.R.
+#
+# A lens is strong, weak or not assessed (NA, never weak):
+#   security  the deployment case "security" (deployment_need.R dn_cases()) is material and its percentile within
+#             the technology is at least min_pct
+#   demand    the same for the deployment case "demand"
+#   climate   transition additionality (R/climate_additionality): most of what a deep-decarbonisation path needs is
+#             beyond the baseline (share >= min_share) AND an extra unit buys real abatement there (value test)
+# Priority: High = at least high_min strong lenses; Medium = at least medium_min; Low = none strong. Not assessed
+# when no lens is assessed.
+
+case_min_pct: 0.5          # the deployment case tag's own bar (config/deployment_need.yml cases.min_pct)
+high_min: 2
+# A cell is rated only when security or demand is assessed for it (country evidence of need); climate alone never
+# rates a cell. Without either it is Not assessed, as it was under Accelerate / Watch.
+require_need_lens: true
+medium_min: 1
+
+climate:
+  min_share: 0.5
+  # Value test where BNEF NEO models the economy (power sectors): efficiency (Mt CO2 per $bn) at or above the
+  # median of the technology across the NEO economies.
+  bnef_efficiency_quantile: 0.5
+  # Elsewhere (IEA World share, the same for every country): extra clean power must displace fossil generation,
+  # so the fossil share of the country's generation (deployment_need measure fossil_power_share, %) must be at least
+  # this much.
+  min_fossil_power_share: 20
+  power_techs: [Solar, Wind, Nuclear, Geothermal]
+  # The IEA World fallback applies only to technologies with a resource almost everywhere. Nuclear and geothermal
+  # depend on siting and resource, so outside BNEF they are context only. In an economy BNEF models, a technology BNEF
+  # does not model there is not backfilled from the World share.
+  fallback_techs: [Solar, Wind]
+  # share-only technologies (no country efficiency): the BNEF national share decides; outside BNEF the IEA World share
+  # is the same for every country, so it is context only and the climate lens is not assessed
+  share_only_techs: [Electric Vehicles, Green Hydrogen]
+  # enabling technologies take the strongest climate reading of the technologies they enable in that country
+  enabling: {Batteries: [Solar, Wind], Electric Grid: [Solar, Wind]}
+  fossil_techs: [Coal, Gas, Oil]
+
+# A fossil technology cannot rise above this priority on security and demand alone (a deep-decarbonisation path
+# phases it down; TAF's rule that a fossil technology cannot earn its way up). null switches the cap off.
+fossil_cap: medium
+
+labels: {high: "High", medium: "Medium", low: "Low", not_assessed: "Not assessed"}
