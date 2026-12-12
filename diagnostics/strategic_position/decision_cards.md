@@ -11,7 +11,7 @@ The posture is categorical: no score or index is computed for it. Observed polic
 
 **Caveat on observed policy.** Revealed Policy Priority rests on GTA NIPO and IEA PAMS records. A low observed policy priority is low observed NIPO/PAMS intervention, not proof that the government gives the node no priority: GTA does not record standards, technical regulation, most domestic regulation or agreed international measures, and NIPO has no Deployment evidence.
 
-The table holds 14454 nodes: 228 Secure, 1946 Compete, 7063 Deploy, 330 not classified.
+The table holds 14454 nodes: 228 Secure, 1952 Compete, 7057 Deploy, 330 not classified.
 
 ## Secure
 

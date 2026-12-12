@@ -1,7 +1,7 @@
 {
   "schema": "aib-review-method-cards",
   "schema_version": 1,
-  "data_release": "rel-52b840f35853",
+  "data_release": "rel-1e35982a6636",
   "built_at": "2026-12-11T00:00:00Z",
   "cards": [
     {
@@ -405,7 +405,7 @@
       "current_choice": "A cell is Secure only when the security engine finds an acute vulnerability through a route the node's rule allows: operational control (control systems or dual-use materials), a coercive chokepoint, or systemic resilience (an essential function, import-dependent and slow to rebuild). Routes are curated per node in a rule table, never inferred from trade.",
       "why": "\"The routes are curated, never inferred from trade; data only decide whether a country meets a route its node allows. There is no quota\" (docs/strategic_position.md, Three Secure routes). \"Secure does not mean reshoring: delivery follows where trusted supply is.\"",
       "example": {
-        "text": "212 cells are Secure: systemic resilience 179, coercive chokepoint 29, operational control 4 (the methods document still says 206: 175, 27, 4). 69 of the 101 Secure Extraction cells have no measured world share. Belgium crude oil is Secure (systemic resilience) on its import dependence, although its crude arrives through Rotterdam: the route does not read who ships it. Japan EV refining (chokepoint) and Korea nuclear fuel (operational control) show the other two routes.",
+        "text": "212 cells are Secure: systemic resilience 179, coercive chokepoint 29, operational control 4 (the methods document still says 206: 175, 27, 4). 69 of the 101 Secure Extraction cells have no measured world share. Belgium crude oil is Secure (systemic resilience) on its import dependence, although its crude arrives through Rotterdam: the route does not read who ships it. For an importer with no production of its own, Secure means securing diversified imports, not building local production (NEIS decision, 2026-12-11). Japan EV refining (chokepoint) and Korea nuclear fuel (operational control) show the other two routes.",
         "explorer_path": "/countries/BEL?node=Oil|Extraction"
       },
       "alternatives": [

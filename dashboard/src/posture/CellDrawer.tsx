@@ -237,10 +237,15 @@ function PrizeAnswer({ cell, d, core, cells, status }: { cell: PostureCell; d: N
   const f = sivFamilies(core.meta, cell, d);
   // the market prize's components: under the market family where the prize is the strategic value
   const sub = siv;
+  // the downstream-linkage leeway (decision_framework.prize_leeway): a prize just under the bar that counts as high
+  const lw = d?.trace.find((s) => s.step === 'prize' && s.leeway !== undefined);
+  const lwWords = lw && lw.downstreamStage
+    ? `; counts as high: within ${pct(lw.leeway as number)} of the bar, because of the downstream ${VERB_LABEL[(lw.downstreamChoice ?? 'preserve') as Verb] ?? lw.downstreamChoice} in ${stageDisplay(lw.downstreamStage)}`
+    : '';
   return (
     <>
       <dl data-testid="drawer-prize">
-        <Row k={<Term id={term}>{label}</Term>} v={`${pctOr(cell.prize)} (high at ${pct(core.meta.thresholds.prize)} or more)${siv && f.cap ? '; capped: market only' : ''}`} metric={metricOf(cell, 'prize', label, cell.prize, pctOr(cell.prize))} />
+        <Row k={<Term id={term}>{label}</Term>} v={`${pctOr(cell.prize)} (high at ${pct(core.meta.thresholds.prize)} or more)${siv && f.cap ? '; capped: market only' : ''}${lwWords}`} metric={metricOf(cell, 'prize', label, cell.prize, pctOr(cell.prize))} />
         {siv && <Row k={<Term id={POSTURE_TERMS.industrialOpportunity}>Market prize ({MARKET_PRIZE_LABEL})</Term>} v={pctOr(f.market)} />}
         {p && (
           <>

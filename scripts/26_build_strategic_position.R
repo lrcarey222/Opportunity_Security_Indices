@@ -1061,7 +1061,7 @@ perturb <- list(
   resilience_alternatives_0.6 = function(cfg) { cfg$security_routes$resilience$trusted_alternative_max <- 0.6; cfg }
 )
 cells_in <- posture_inputs %>% dplyr::filter(.data$layer_id == "stage")
-inp_tbl <- sp_choice_inputs(tbl, dec_cfg)
+inp_tbl <- sp_choice_apply_stored_leeway(tbl, sp_choice_inputs(tbl, dec_cfg), th)
 nonsecure_choice <- sp_choice_rule(
   tbl$supply_chain, FALSE, inp_tbl$need, inp_tbl$prize,
   sp_choice_high_cp_tbl(tbl, th),

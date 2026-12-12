@@ -16,17 +16,17 @@
     },
     "iso3": "CAN",
     "as_of_label": {
-      "v": "2 December 2026",
-      "d": "2 December 2026",
+      "v": "11 December 2026",
+      "d": "11 December 2026",
       "src": ["neis_strategy"],
       "m": "the date of the data release"
     },
-    "posture_created": "2026-12-02T22:26:53Z",
-    "aib_created": "2026-11-26T00:36:29Z",
-    "git_commit": "0c79f765",
+    "posture_created": "2026-12-11T16:32:51Z",
+    "aib_created": "2026-12-11T15:10:53Z",
+    "git_commit": "5ea6f5b1-dirty",
     "editions": {
-      "posture_edition": "dashboard data of 2 December 2026",
-      "aib_edition": "run of 26 November 2026",
+      "posture_edition": "dashboard data of 11 December 2026",
+      "aib_edition": "run of 11 December 2026",
       "ips_edition": "methodology 0.9.0; records screened from the GTA NIPO, December 2026 extract (as of 23 November 2026)"
     },
     "thresholds": {
@@ -34,7 +34,8 @@
       "prize": 0.6,
       "cp": 0.75,
       "deployment": 0.6,
-      "borderline_band": 0.05
+      "borderline_band": 0.05,
+      "cp_strict": true
     },
     "bars": {
       "need": {
@@ -97,18 +98,18 @@
       "k": ["batteries-components", "batteries-assembly", "gas-components", "nuclear-assembly", "oil-extraction"]
     },
     "catch_up": {
-      "v": 12,
-      "d": "12",
+      "v": 13,
+      "d": "13",
       "src": ["neis_strategy"],
       "m": "Catch Up steps",
-      "k": ["batteries-recovery", "electric-grid-components", "electric-grid-assembly", "electric-vehicles-components", "electric-vehicles-assembly", "gas-assembly", "nuclear-refining", "nuclear-components", "oil-assembly", "solar-assembly", "wind-components", "wind-assembly"]
+      "k": ["batteries-recovery", "electric-grid-components", "electric-grid-assembly", "electric-vehicles-components", "electric-vehicles-assembly", "gas-assembly", "nuclear-refining", "nuclear-components", "oil-assembly", "solar-assembly", "wind-refining", "wind-components", "wind-assembly"]
     },
     "partner": {
-      "v": 5,
-      "d": "5",
+      "v": 4,
+      "d": "4",
       "src": ["neis_strategy"],
       "m": "Partner steps",
-      "k": ["batteries-extraction", "coal-components", "electric-vehicles-extraction", "oil-recovery", "wind-refining"]
+      "k": ["batteries-extraction", "coal-components", "electric-vehicles-extraction", "oil-recovery"]
     },
     "accelerate": {
       "v": 1,
@@ -235,7 +236,7 @@
         "m": "the fence of battery mineral mining's own choice"
       },
       "need": {
-        "v": 0.89,
+        "v": 0.885,
         "d": "89",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "supply-chain need of battery mineral mining (0-100; high at 67 or above)"
@@ -253,13 +254,13 @@
         "m": "market prize of battery mineral mining (0-100)"
       },
       "cp": {
-        "v": 0.409,
-        "d": "41",
+        "v": 0.675,
+        "d": "68",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "Competitive Position of battery mineral mining among contenders (0-100; top quarter at 75)"
       },
       "share": {
-        "v": 0.0102,
+        "v": 0.0105,
         "d": "1%",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "the economy's share of world supply of battery mineral mining"
@@ -291,8 +292,8 @@
         "m": "import dependence of battery mineral mining (0-100, percentile among importers of the step: net imports against GDP)"
       },
       "concentration": {
-        "v": 0.786,
-        "d": "79",
+        "v": 0.825,
+        "d": "83",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "supplier concentration of the economy's imports of battery mineral mining (0-100 percentile)"
       },
@@ -500,8 +501,8 @@
         "m": "battery materials refining holds parts behind more than one fence"
       },
       "need": {
-        "v": 0.551,
-        "d": "55",
+        "v": 0.537,
+        "d": "54",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "supply-chain need of battery materials refining (0-100; high at 67 or above)"
       },
@@ -1818,8 +1819,8 @@
         "m": "the fence of coal mining's own choice"
       },
       "need": {
-        "v": 0.48,
-        "d": "48",
+        "v": 0.495,
+        "d": "50",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "supply-chain need of coal mining (0-100; high at 67 or above)"
       },
@@ -1874,8 +1875,8 @@
         "m": "import dependence of coal mining (0-100, percentile among importers of the step: net imports against GDP)"
       },
       "concentration": {
-        "v": 0.756,
-        "d": "76",
+        "v": 0.776,
+        "d": "78",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "supplier concentration of the economy's imports of coal mining (0-100 percentile)"
       },
@@ -4446,7 +4447,7 @@
         "m": "the fence of EV mineral mining's own choice"
       },
       "need": {
-        "v": 0.89,
+        "v": 0.885,
         "d": "89",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "supply-chain need of EV mineral mining (0-100; high at 67 or above)"
@@ -4464,13 +4465,13 @@
         "m": "market prize of EV mineral mining (0-100)"
       },
       "cp": {
-        "v": 0.643,
-        "d": "64",
+        "v": 0.625,
+        "d": "63",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "Competitive Position of EV mineral mining among contenders (0-100; top quarter at 75)"
       },
       "share": {
-        "v": 0.0107,
+        "v": 0.0105,
         "d": "1%",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "the economy's share of world supply of EV mineral mining"
@@ -4502,8 +4503,8 @@
         "m": "import dependence of EV mineral mining (0-100, percentile among importers of the step: net imports against GDP)"
       },
       "concentration": {
-        "v": 0.786,
-        "d": "79",
+        "v": 0.825,
+        "d": "83",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "supplier concentration of the economy's imports of EV mineral mining (0-100 percentile)"
       },
@@ -4699,8 +4700,8 @@
         "m": "the fence of rare-earth and battery-metal refining's own choice"
       },
       "need": {
-        "v": 0.943,
-        "d": "94",
+        "v": 0.948,
+        "d": "95",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "supply-chain need of rare-earth and battery-metal refining (0-100; high at 67 or above)"
       },
@@ -4876,8 +4877,8 @@
         "m": "best-placed trusted partner for rare-earth and battery-metal refining"
       },
       "aib_status": {
-        "v": "covered",
-        "d": "allied supply covers the need",
+        "v": "gap",
+        "d": "allied supply falls short",
         "src": ["neis_strategy", "neis_aib"],
         "m": "whether allied supply covers rare-earth and battery-metal refining"
       },
@@ -5809,8 +5810,8 @@
         "m": "the fence of gas production's own choice"
       },
       "need": {
-        "v": 0.682,
-        "d": "68",
+        "v": 0.697,
+        "d": "70",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "supply-chain need of gas production (0-100; high at 67 or above)"
       },
@@ -5865,8 +5866,8 @@
         "m": "import dependence of gas production (0-100, percentile among importers of the step: net imports against GDP)"
       },
       "concentration": {
-        "v": 0.825,
-        "d": "83",
+        "v": 0.84,
+        "d": "84",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "supplier concentration of the economy's imports of gas production (0-100 percentile)"
       },
@@ -8351,8 +8352,8 @@
         "m": "import dependence of uranium mining (0-100, percentile among importers of the step: net imports against GDP)"
       },
       "concentration": {
-        "v": 0.938,
-        "d": "94",
+        "v": 0.933,
+        "d": "93",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "supplier concentration of the economy's imports of uranium mining (0-100 percentile)"
       },
@@ -9696,7 +9697,7 @@
         "m": "import dependence of oil production (0-100, percentile among importers of the step: net imports against GDP)"
       },
       "concentration": {
-        "v": 0.869,
+        "v": 0.874,
         "d": "87",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "supplier concentration of the economy's imports of oil production (0-100 percentile)"
@@ -11405,8 +11406,8 @@
             "m": "the layer's name"
           },
           "choice": {
-            "v": "partner",
-            "d": "Partner",
+            "v": "catch_up",
+            "d": "Catch Up",
             "src": ["neis_strategy"],
             "m": "the strategic choice for the layer Solar-grade polysilicon of polysilicon refining"
           },
@@ -12578,8 +12579,8 @@
         "m": "supply-chain stage (short name)"
       },
       "choice": {
-        "v": "partner",
-        "d": "Partner",
+        "v": "catch_up",
+        "d": "Catch Up",
         "src": ["neis_strategy"],
         "m": "the strategic choice for rare-earth and wind materials refining"
       },
@@ -12718,8 +12719,8 @@
         "m": "revealed comparative advantage in rare-earth and wind materials refining, 2022-2024"
       },
       "delivery": {
-        "v": "diversified_global",
-        "d": "diversified",
+        "v": "domestic",
+        "d": "domestic",
         "src": ["neis_strategy"],
         "m": "how the choice for rare-earth and wind materials refining is delivered"
       },
@@ -12736,8 +12737,8 @@
         "m": "confidence in the choice for rare-earth and wind materials refining"
       },
       "alignment": {
-        "v": "aligned",
-        "d": "broadly aligned",
+        "v": "mixed",
+        "d": "mixed signals",
         "src": ["neis_strategy", "gta_nipo", "iea_pams"],
         "m": "policy alignment of rare-earth and wind materials refining"
       },
@@ -12746,25 +12747,6 @@
         "d": "34",
         "src": ["neis_strategy", "gta_nipo", "iea_pams"],
         "m": "observed policy priority of rare-earth and wind materials refining (0-100, within the country)"
-      },
-      "partners": {
-        "v": ["Germany", "Belgium", "Spain"],
-        "d": "Germany, Belgium and Spain",
-        "n": 3,
-        "src": ["neis_strategy", "neis_aib", "comtrade_matrix"],
-        "m": "trusted partners recommended for rare-earth and wind materials refining, best placed first"
-      },
-      "partner_1": {
-        "v": "DEU",
-        "d": "Germany",
-        "src": ["neis_strategy", "neis_aib"],
-        "m": "best-placed trusted partner for rare-earth and wind materials refining"
-      },
-      "aib_status": {
-        "v": "gap",
-        "d": "allied supply falls short",
-        "src": ["neis_strategy", "neis_aib"],
-        "m": "whether allied supply covers rare-earth and wind materials refining"
       },
       "layers": {
         "ree-separation": {
@@ -12791,34 +12773,34 @@
       },
       "design": {
         "fence": {
-          "v": "A medium, permeable fence: open to the recommended trusted partners, closed to coercive control (screening of coercive suppliers' investment, trusted-source conditions in critical uses); partnership terms, not tariffs, decide who supplies.",
-          "d": "A medium, permeable fence: open to the recommended trusted partners, closed to coercive control (screening of coercive suppliers' investment, trusted-source conditions in critical uses); partnership terms, not tariffs, decide who supplies.",
+          "v": "Calibrated, temporary protection for the learning base, with the gate left open to the frontier.",
+          "d": "Calibrated, temporary protection for the learning base, with the gate left open to the frontier.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured fence of the policy design for rare-earth and wind materials refining (compete_partner|diversified_global)"
+          "m": "the configured fence of the policy design for rare-earth and wind materials refining (compete_catch_up|domestic)"
         },
         "gate": {
-          "v": "Open to the recommended trusted partners' products, investment and technology; partnership terms, not tariffs, decide who supplies. Delivery (diversified global): The gate stays wide for inputs and equipment from a diversified global base.",
-          "d": "Open to the recommended trusted partners' products, investment and technology; partnership terms, not tariffs, decide who supplies. Delivery (diversified global): The gate stays wide for inputs and equipment from a diversified global base.",
+          "v": "Open: licensing and joint ventures on terms that transfer capability. Learning from the frontier is the point of catching up. Delivery (domestic): The gate stays open to foreign technology, capital and talent on terms that deepen domestic capability.",
+          "d": "Open: licensing and joint ventures on terms that transfer capability. Learning from the frontier is the point of catching up. Delivery (domestic): The gate stays open to foreign technology, capital and talent on terms that deepen domestic capability.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured gate of the policy design for rare-earth and wind materials refining (compete_partner|diversified_global)"
+          "m": "the configured gate of the policy design for rare-earth and wind materials refining (compete_catch_up|domestic)"
         },
         "build": {
-          "v": "Build the partnership, not a domestic replica: offtake and co-investment with the recommended partners, diversified contracts and the infrastructure that brings partner supply in. Delivery (diversified global): Build a specialised niche in global value chains, the segment where the country is strongest, and source the rest competitively.",
-          "d": "Build the partnership, not a domestic replica: offtake and co-investment with the recommended partners, diversified contracts and the infrastructure that brings partner supply in. Delivery (diversified global): Build a specialised niche in global value chains, the segment where the country is strongest, and source the rest competitively.",
+          "v": "Close the gap to the frontier: time-limited production incentives, first-of-a-kind finance, workforce and supplier development and demand creation, all tied to benchmarks. Delivery (domestic): Build at home: production support, finance, workforce and supplier development for the domestic industry, tied to benchmarks.",
+          "d": "Close the gap to the frontier: time-limited production incentives, first-of-a-kind finance, workforce and supplier development and demand creation, all tied to benchmarks. Delivery (domestic): Build at home: production support, finance, workforce and supplier development for the domestic industry, tied to benchmarks.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured build of the policy design for rare-earth and wind materials refining (compete_partner|diversified_global)"
+          "m": "the configured build of the policy design for rare-earth and wind materials refining (compete_catch_up|domestic)"
         },
         "benchmark": {
-          "v": "Trusted partners supply the bulk of the country's need at a delivered cost close to the world price.",
-          "d": "Trusted partners supply the bulk of the country's need at a delivered cost close to the world price.",
+          "v": "The cost and quality gap to the frontier narrows on a stated schedule while support per unit falls.",
+          "d": "The cost and quality gap to the frontier narrows on a stated schedule while support per unit falls.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured benchmark of the policy design for rare-earth and wind materials refining (compete_partner|diversified_global)"
+          "m": "the configured benchmark of the policy design for rare-earth and wind materials refining (compete_catch_up|domestic)"
         },
         "exit": {
-          "v": "Public finance for partner capacity sunsets on the stated schedule unless partner supply is growing. Re-test when the country's opportunity in the node rises (Catch Up or Preserve), its need falls (Watch), or a partner gap opens (no credible trusted supplier).",
-          "d": "Public finance for partner capacity sunsets on the stated schedule unless partner supply is growing. Re-test when the country's opportunity in the node rises (Catch Up or Preserve), its need falls (Watch), or a partner gap opens (no credible trusted supplier).",
+          "v": "Support sunsets on the stated schedule unless the gap is narrowing. Move to Deploy if benchmarks are missed at successive reviews or the capability case fails, and re-test for Secure if a control layer or coercive chokepoint is identified.",
+          "d": "Support sunsets on the stated schedule unless the gap is narrowing. Move to Deploy if benchmarks are missed at successive reviews or the capability case fails, and re-test for Secure if a control layer or coercive chokepoint is identified.",
           "src": ["neis_strategy", "posture_design"],
-          "m": "the configured exit of the policy design for rare-earth and wind materials refining (compete_partner|diversified_global)"
+          "m": "the configured exit of the policy design for rare-earth and wind materials refining (compete_catch_up|domestic)"
         }
       },
       "policy_flag": {
@@ -12826,12 +12808,6 @@
         "d": "the policy sources (industrial-policy measures and IEA records) disagree",
         "src": ["neis_strategy", "gta_nipo", "iea_pams"],
         "m": "the policy-alignment note of rare-earth and wind materials refining"
-      },
-      "partner_evidence": {
-        "v": "high",
-        "d": "strong",
-        "src": ["neis_strategy", "neis_aib"],
-        "m": "evidence behind the partner recommendation for rare-earth and wind materials refining"
       }
     },
     "wind-components": {
@@ -13703,8 +13679,8 @@
         "m": "rank of the capability by its highest supply-chain need"
       },
       "need": {
-        "v": 0.943,
-        "d": "94",
+        "v": 0.948,
+        "d": "95",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "the highest supply-chain need among the parts of The rare-earth chain: separation, metals and magnets (0-100)"
       },
@@ -13839,8 +13815,8 @@
         "m": "rank of the capability by its highest supply-chain need"
       },
       "need": {
-        "v": 0.551,
-        "d": "55",
+        "v": 0.537,
+        "d": "54",
         "src": ["neis_strategy", "comtrade_matrix"],
         "m": "the highest supply-chain need among the parts of battery materials refining (0-100)"
       },
@@ -13905,42 +13881,42 @@
       "k": ["batteries-assembly", "nuclear-assembly", "batteries-components", "gas-components", "oil-extraction"]
     },
     "catch_up": {
-      "v": ["EV drivetrain components", "EV and charger manufacturing", "blades, towers and nacelle parts", "wind turbines", "uranium conversion and enrichment", "nuclear fuel and reactor parts", "battery recycling", "PV modules and inverters", "grid components", "gas turbines and LNG plant", "transformers, switchgear and cables", "drilling rigs, tankers and oil equipment"],
-      "d": "EV drivetrain components; EV and charger manufacturing; blades, towers and nacelle parts; wind turbines; uranium conversion and enrichment; nuclear fuel and reactor parts; battery recycling; PV modules and inverters; grid components; gas turbines and LNG plant; transformers, switchgear and cables; and drilling rigs, tankers and oil equipment",
-      "n": 12,
+      "v": ["EV drivetrain components", "EV and charger manufacturing", "blades, towers and nacelle parts", "wind turbines", "uranium conversion and enrichment", "nuclear fuel and reactor parts", "battery recycling", "PV modules and inverters", "grid components", "gas turbines and LNG plant", "transformers, switchgear and cables", "drilling rigs, tankers and oil equipment", "rare-earth and wind materials refining"],
+      "d": "EV drivetrain components; EV and charger manufacturing; blades, towers and nacelle parts; wind turbines; uranium conversion and enrichment; nuclear fuel and reactor parts; battery recycling; PV modules and inverters; grid components; gas turbines and LNG plant; transformers, switchgear and cables; drilling rigs, tankers and oil equipment; and rare-earth and wind materials refining",
+      "n": 13,
       "src": ["neis_strategy"],
       "m": "Catch Up steps, by Strategic Industrial Value",
-      "k": ["electric-vehicles-components", "electric-vehicles-assembly", "wind-components", "wind-assembly", "nuclear-refining", "nuclear-components", "batteries-recovery", "solar-assembly", "electric-grid-components", "gas-assembly", "electric-grid-assembly", "oil-assembly"]
+      "k": ["electric-vehicles-components", "electric-vehicles-assembly", "wind-components", "wind-assembly", "nuclear-refining", "nuclear-components", "batteries-recovery", "solar-assembly", "electric-grid-components", "gas-assembly", "electric-grid-assembly", "oil-assembly", "wind-refining"]
     },
     "catch_up_layers": {
-      "v": ["cathode active materials and precursors", "grain-oriented electrical steel", "solar cells and wafers", "next-generation PV (perovskite and tandem cells)", "rare-earth separation and metal-making"],
-      "d": "cathode active materials and precursors; grain-oriented electrical steel; solar cells and wafers; next-generation PV (perovskite and tandem cells); and rare-earth separation and metal-making",
+      "v": ["cathode active materials and precursors", "grain-oriented electrical steel", "solar-grade polysilicon", "solar cells and wafers", "next-generation PV (perovskite and tandem cells)"],
+      "d": "cathode active materials and precursors; grain-oriented electrical steel; solar-grade polysilicon; solar cells and wafers; and next-generation PV (perovskite and tandem cells)",
       "n": 5,
       "src": ["neis_strategy"],
       "m": "Catch Up layers inside steps with another choice"
     },
     "partner": {
-      "v": ["rare-earth and wind materials refining", "EV mineral mining", "battery mineral mining", "coal-plant components", "waste-oil recovery"],
-      "d": "rare-earth and wind materials refining; EV mineral mining; battery mineral mining; coal-plant components; and waste-oil recovery",
-      "n": 5,
+      "v": ["EV mineral mining", "battery mineral mining", "coal-plant components", "waste-oil recovery"],
+      "d": "EV mineral mining, battery mineral mining, coal-plant components and waste-oil recovery",
+      "n": 4,
       "src": ["neis_strategy"],
       "m": "Partner steps, by Strategic Industrial Value",
-      "k": ["wind-refining", "electric-vehicles-extraction", "batteries-extraction", "coal-components", "oil-recovery"]
+      "k": ["electric-vehicles-extraction", "batteries-extraction", "coal-components", "oil-recovery"]
     },
     "partner_layers": {
-      "v": ["solar-grade polysilicon"],
-      "d": "solar-grade polysilicon",
-      "n": 1,
+      "v": [],
+      "d": "",
+      "n": 0,
       "src": ["neis_strategy"],
       "m": "Partner layers inside steps with another choice"
     },
     "partner_gap": {
-      "v": ["rare-earth and wind materials refining", "waste-oil recovery"],
-      "d": "rare-earth and wind materials refining and waste-oil recovery",
-      "n": 2,
+      "v": ["waste-oil recovery"],
+      "d": "waste-oil recovery",
+      "n": 1,
       "src": ["neis_strategy", "neis_aib"],
       "m": "Partner steps where allied supply falls short",
-      "k": ["wind-refining", "oil-recovery"]
+      "k": ["oil-recovery"]
     },
     "accelerate": {
       "v": ["gas networks and use"],
@@ -14035,12 +14011,12 @@
       "m": "Accelerate steps where deployment policy lags"
     },
     "aligned": {
-      "v": ["battery cells and packs", "reactors and steam generators", "EV and charger manufacturing", "rare-earth and battery-metal refining", "PV modules and inverters", "battery materials refining", "gas-turbine and drilling components", "gas turbines and LNG plant", "transformers, switchgear and cables", "rare-earth and wind materials refining", "EV mineral mining", "battery mineral mining", "oil refining", "copper and bauxite mining", "coal-plant components", "coal-plant equipment", "drilling and pump components", "gas production", "gas liquids processing", "oil production", "PV mineral mining", "waste-oil recovery", "battery storage", "coal power and use", "gas networks and use", "geothermal power and heat", "clean hydrogen production and use", "nuclear power"],
-      "d": "battery cells and packs; reactors and steam generators; EV and charger manufacturing; rare-earth and battery-metal refining; PV modules and inverters; battery materials refining; gas-turbine and drilling components; gas turbines and LNG plant; transformers, switchgear and cables; rare-earth and wind materials refining; EV mineral mining; battery mineral mining; oil refining; copper and bauxite mining; coal-plant components; coal-plant equipment; drilling and pump components; gas production; gas liquids processing; oil production; PV mineral mining; waste-oil recovery; battery storage; coal power and use; gas networks and use; geothermal power and heat; clean hydrogen production and use; and nuclear power",
-      "n": 28,
+      "v": ["battery cells and packs", "reactors and steam generators", "EV and charger manufacturing", "rare-earth and battery-metal refining", "PV modules and inverters", "battery materials refining", "gas-turbine and drilling components", "gas turbines and LNG plant", "transformers, switchgear and cables", "EV mineral mining", "battery mineral mining", "oil refining", "copper and bauxite mining", "coal-plant components", "coal-plant equipment", "drilling and pump components", "gas production", "gas liquids processing", "oil production", "PV mineral mining", "waste-oil recovery", "battery storage", "coal power and use", "gas networks and use", "geothermal power and heat", "clean hydrogen production and use", "nuclear power"],
+      "d": "battery cells and packs; reactors and steam generators; EV and charger manufacturing; rare-earth and battery-metal refining; PV modules and inverters; battery materials refining; gas-turbine and drilling components; gas turbines and LNG plant; transformers, switchgear and cables; EV mineral mining; battery mineral mining; oil refining; copper and bauxite mining; coal-plant components; coal-plant equipment; drilling and pump components; gas production; gas liquids processing; oil production; PV mineral mining; waste-oil recovery; battery storage; coal power and use; gas networks and use; geothermal power and heat; clean hydrogen production and use; and nuclear power",
+      "n": 27,
       "src": ["neis_strategy", "gta_nipo", "iea_pams"],
       "m": "steps where policy is broadly aligned with the choice",
-      "k": ["batteries-assembly", "nuclear-assembly", "electric-vehicles-assembly", "electric-vehicles-refining", "solar-assembly", "batteries-refining", "gas-components", "gas-assembly", "electric-grid-assembly", "wind-refining", "electric-vehicles-extraction", "batteries-extraction", "oil-refining", "electric-grid-extraction", "coal-components", "coal-assembly", "oil-components", "gas-extraction", "gas-refining", "oil-extraction", "solar-extraction", "oil-recovery", "batteries-deployment", "coal-deployment", "gas-deployment", "geothermal-deployment", "green-hydrogen-deployment", "nuclear-deployment"]
+      "k": ["batteries-assembly", "nuclear-assembly", "electric-vehicles-assembly", "electric-vehicles-refining", "solar-assembly", "batteries-refining", "gas-components", "gas-assembly", "electric-grid-assembly", "electric-vehicles-extraction", "batteries-extraction", "oil-refining", "electric-grid-extraction", "coal-components", "coal-assembly", "oil-components", "gas-extraction", "gas-refining", "oil-extraction", "solar-extraction", "oil-recovery", "batteries-deployment", "coal-deployment", "gas-deployment", "geothermal-deployment", "green-hydrogen-deployment", "nuclear-deployment"]
     },
     "policy_gaps": {
       "v": ["EV drivetrain components", "blades, towers and nacelle parts", "wind turbines", "wafers and PV cells", "grid metals refining", "grid networks"],
@@ -15022,8 +14998,8 @@
         },
         "relies": {
           "level": {
-            "v": "relies",
-            "d": "relies on partners",
+            "v": "gap",
+            "d": "relies on partners; allied supply falls short",
             "src": ["neis_aib"],
             "m": "the economy's standing in the relies column for Permanent Magnets & Drive Systems"
           },
@@ -15155,20 +15131,6 @@
             "src": ["neis_aib", "neis_strategy"],
             "m": "what the bridge column of Wind & Hydropower Equipment shows"
           }
-        },
-        "relies": {
-          "level": {
-            "v": "gap",
-            "d": "relies on partners; allied supply falls short",
-            "src": ["neis_aib"],
-            "m": "the economy's standing in the relies column for Wind & Hydropower Equipment"
-          },
-          "text": {
-            "v": "Germany, Belgium, Spain",
-            "d": "Germany, Belgium, Spain",
-            "src": ["neis_aib", "neis_strategy"],
-            "m": "what the relies column of Wind & Hydropower Equipment shows"
-          }
         }
       },
       "SC-NUCLEAR": {
@@ -15261,8 +15223,8 @@
       "m": "the development perspective of the economy (donor: high income in the AIB demand scope; recipient: not high income)"
     },
     "n_pairs": {
-      "v": 48,
-      "d": "48",
+      "v": 49,
+      "d": "49",
       "src": ["neis_strategy", "neis_aib", "oecd_crs"],
       "m": "development partnerships: donor steps with a strategic reason matched with a developing partner's credible Catch Up in the same step"
     },
@@ -15285,8 +15247,8 @@
       "m": "pairs on the commercial route (the partner already hosts the step's new capacity in the AIB, or Preserves it)"
     },
     "n_review": {
-      "v": 30,
-      "d": "30",
+      "v": 33,
+      "d": "33",
       "src": ["neis_strategy", "neis_aib", "oecd_crs"],
       "m": "pairs that are review cases (insufficient evidence)"
     },
@@ -15309,22 +15271,22 @@
       "m": "supply-chain steps with an own-need partnership"
     },
     "own_steps": {
-      "v": ["battery materials refining", "rare-earth and wind materials refining", "coal-plant components"],
-      "d": "battery materials refining; rare-earth and wind materials refining; and coal-plant components",
+      "v": ["battery materials refining", "coal-plant components", "rare-earth and wind materials refining"],
+      "d": "battery materials refining; coal-plant components; and rare-earth and wind materials refining",
       "n": 3,
       "src": ["neis_strategy", "neis_aib", "oecd_crs"],
       "m": "the steps of the donor's own-need partnerships, in rank order",
-      "k": ["batteries-refining", "wind-refining", "coal-components"]
+      "k": ["batteries-refining", "coal-components", "wind-refining"]
     },
     "n_allied_pairs": {
-      "v": 39,
-      "d": "39",
+      "v": 40,
+      "d": "40",
       "src": ["neis_strategy", "neis_aib", "oecd_crs"],
       "m": "development partnerships that rest on the allied gap alone (tier 5: allies need new capacity, the same for every donor in scope)"
     },
     "commercial": {
-      "v": ["Indonesia", "Argentina", "the Democratic Republic of Congo", "Malaysia", "Thailand", "India", "Mexico", "Turkiye"],
-      "d": "Indonesia, Argentina, the Democratic Republic of Congo, Malaysia, Thailand, India, Mexico and Turkiye",
+      "v": ["Malaysia", "Thailand", "Indonesia", "the Democratic Republic of Congo", "Argentina", "India", "Mexico", "Turkiye"],
+      "d": "Malaysia, Thailand, Indonesia, the Democratic Republic of Congo, Argentina, India, Mexico and Turkiye",
       "n": 8,
       "src": ["neis_strategy", "neis_aib", "oecd_crs"],
       "m": "developing partners already at commercial scale in a step the economy needs (trade, offtake and investment rather than aid)"
@@ -15449,123 +15411,6 @@
       },
       "r2": {
         "key": {
-          "v": "wind-refining",
-          "d": "wind-refining",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the step"
-        },
-        "capability": {
-          "v": "wind-refining",
-          "d": "rare-earth and wind materials refining",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the supply-chain step of the partnership (rare-earth and wind materials refining)"
-        },
-        "problem": {
-          "v": ["high need", "allied supply falls short", "new allied capacity needed"],
-          "d": "high need, allied supply falls short and new allied capacity needed",
-          "n": 3,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the donor's reasons for more allied capacity in rare-earth and wind materials refining"
-        },
-        "donor_choice": {
-          "v": "partner",
-          "d": "Partner",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the donor's choice in rare-earth and wind materials refining"
-        },
-        "partner": {
-          "v": "VNM",
-          "d": "Viet Nam",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the developing partner in rare-earth and wind materials refining"
-        },
-        "income": {
-          "v": "Lower middle income",
-          "d": "lower middle income",
-          "src": ["neis_strategy"],
-          "m": "the income group of Viet Nam"
-        },
-        "anchors": {
-          "v": ["a share of world supply", "a share of world exports"],
-          "d": "a share of world supply and a share of world exports",
-          "n": 2,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs", "comtrade_matrix", "cim"],
-          "m": "the capability anchors of Viet Nam's Catch Up in rare-earth and wind materials refining"
-        },
-        "supports": {
-          "v": ["feasibility", "specialization in the adjacent step", "industrial learning"],
-          "d": "feasibility, specialization in the adjacent step and industrial learning",
-          "n": 3,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the corroborating evidence of Viet Nam's pathway in rare-earth and wind materials refining"
-        },
-        "cp": {
-          "v": 0.1,
-          "d": "10",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs", "comtrade_matrix"],
-          "m": "Viet Nam's Competitive Position in rare-earth and wind materials refining (0-100)"
-        },
-        "unobserved": {
-          "v": ["plant capacity not covered by the data", "input costs not covered by the data"],
-          "d": "plant capacity not covered by the data and input costs not covered by the data",
-          "n": 2,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "pathway inputs of Viet Nam in rare-earth and wind materials refining that the data do not cover (not stated as constraints)"
-        },
-        "tools": {
-          "v": "feasibility studies and project preparation, industrial infrastructure, environmental and permitting capability, workforce development; then, at scale, offtake, market access, investment guarantees",
-          "d": "feasibility studies and project preparation, industrial infrastructure, environmental and permitting capability, workforce development; then, at scale, offtake, market access, investment guarantees",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs", "dev_tools"],
-          "m": "the development tools for Viet Nam in rare-earth and wind materials refining (by stage and constraint; income-aware)"
-        },
-        "donor_gain": {
-          "v": ["a trusted second source", "allied capacity where allied supply falls short"],
-          "d": "a trusted second source and allied capacity where allied supply falls short",
-          "n": 2,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "what the donor gains from the partnership in rare-earth and wind materials refining"
-        },
-        "n_build": {
-          "v": 2,
-          "d": "2",
-          "src": ["neis_aib"],
-          "m": "product groups (AIB nodes) of rare-earth and wind materials refining where allies need new capacity (BUILD)"
-        },
-        "partner_gain": {
-          "v": "Refining",
-          "d": "processing capacity at home, with the skills, standards and value capture of a refinery",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "what Viet Nam builds in rare-earth and wind materials refining"
-        },
-        "aid": {
-          "v": "recorded",
-          "d": "$0.5 million at this step, under stage-wide codes (the technology is not identified)",
-          "src": ["oecd_crs"],
-          "m": "the donor's current aid to Viet Nam for rare-earth and wind materials refining (OECD CRS, 2020-2024)"
-        },
-        "compact_role": {
-          "v": "SC-WIND: Scale manufacturer",
-          "d": "Scale manufacturer in the Wind & Hydropower Equipment compact",
-          "src": ["neis_aib"],
-          "m": "Viet Nam's role in the compact of rare-earth and wind materials refining"
-        },
-        "ties": {
-          "v": ["$0.5 million at this step, under stage-wide codes (the technology is not identified)", "a direct investment position of $3,811 million (economy-wide)"],
-          "d": "$0.5 million at this step, under stage-wide codes (the technology is not identified) and a direct investment position of $3,811 million (economy-wide)",
-          "n": 2,
-          "src": ["oecd_crs", "imf_dip", "cm_fdi", "oci_finance", "neis_aib"],
-          "m": "the relationship today between the donor and Viet Nam (aid at the step; economy-wide direct investment; factory projects; public energy finance; AIB roles)"
-        },
-        "durable": {
-          "v": ["long-term offtake and investment guarantees as the capability scales", "the partner's role as Scale manufacturer in the Wind & Hydropower Equipment compact", "the partner's own deployment demand for the technology (Accelerate)"],
-          "d": "long-term offtake and investment guarantees as the capability scales; the partner's role as Scale manufacturer in the Wind & Hydropower Equipment compact; the partner's own deployment demand for the technology (Accelerate)",
-          "n": 3,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs", "dev_tools"],
-          "m": "what makes the supply relationship with Viet Nam in rare-earth and wind materials refining durable"
-        }
-      },
-      "r3": {
-        "key": {
           "v": "coal-components",
           "d": "coal-components",
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
@@ -15674,6 +15519,123 @@
           "n": 2,
           "src": ["neis_strategy", "neis_aib", "oecd_crs", "dev_tools"],
           "m": "what makes the supply relationship with Turkiye in coal-plant components durable"
+        }
+      },
+      "r3": {
+        "key": {
+          "v": "wind-refining",
+          "d": "wind-refining",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the step"
+        },
+        "capability": {
+          "v": "wind-refining",
+          "d": "rare-earth and wind materials refining",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the supply-chain step of the partnership (rare-earth and wind materials refining)"
+        },
+        "problem": {
+          "v": ["high need", "new allied capacity needed"],
+          "d": "high need and new allied capacity needed",
+          "n": 2,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the donor's reasons for more allied capacity in rare-earth and wind materials refining"
+        },
+        "donor_choice": {
+          "v": "catch_up",
+          "d": "Catch Up",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the donor's choice in rare-earth and wind materials refining"
+        },
+        "partner": {
+          "v": "VNM",
+          "d": "Viet Nam",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the developing partner in rare-earth and wind materials refining"
+        },
+        "income": {
+          "v": "Lower middle income",
+          "d": "lower middle income",
+          "src": ["neis_strategy"],
+          "m": "the income group of Viet Nam"
+        },
+        "anchors": {
+          "v": ["a share of world supply", "a share of world exports"],
+          "d": "a share of world supply and a share of world exports",
+          "n": 2,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs", "comtrade_matrix", "cim"],
+          "m": "the capability anchors of Viet Nam's Catch Up in rare-earth and wind materials refining"
+        },
+        "supports": {
+          "v": ["feasibility", "specialization in the adjacent step", "industrial learning"],
+          "d": "feasibility, specialization in the adjacent step and industrial learning",
+          "n": 3,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the corroborating evidence of Viet Nam's pathway in rare-earth and wind materials refining"
+        },
+        "cp": {
+          "v": 0.1,
+          "d": "10",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs", "comtrade_matrix"],
+          "m": "Viet Nam's Competitive Position in rare-earth and wind materials refining (0-100)"
+        },
+        "unobserved": {
+          "v": ["plant capacity not covered by the data", "input costs not covered by the data"],
+          "d": "plant capacity not covered by the data and input costs not covered by the data",
+          "n": 2,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "pathway inputs of Viet Nam in rare-earth and wind materials refining that the data do not cover (not stated as constraints)"
+        },
+        "tools": {
+          "v": "feasibility studies and project preparation, industrial infrastructure, environmental and permitting capability, workforce development; then, at scale, offtake, market access, investment guarantees",
+          "d": "feasibility studies and project preparation, industrial infrastructure, environmental and permitting capability, workforce development; then, at scale, offtake, market access, investment guarantees",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs", "dev_tools"],
+          "m": "the development tools for Viet Nam in rare-earth and wind materials refining (by stage and constraint; income-aware)"
+        },
+        "donor_gain": {
+          "v": ["diversified supply for a high-need step", "new allied capacity where the AIB finds a gap"],
+          "d": "diversified supply for a high-need step and new allied capacity where the AIB finds a gap",
+          "n": 2,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "what the donor gains from the partnership in rare-earth and wind materials refining"
+        },
+        "n_build": {
+          "v": 2,
+          "d": "2",
+          "src": ["neis_aib"],
+          "m": "product groups (AIB nodes) of rare-earth and wind materials refining where allies need new capacity (BUILD)"
+        },
+        "partner_gain": {
+          "v": "Refining",
+          "d": "processing capacity at home, with the skills, standards and value capture of a refinery",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "what Viet Nam builds in rare-earth and wind materials refining"
+        },
+        "aid": {
+          "v": "recorded",
+          "d": "$0.5 million at this step, under stage-wide codes (the technology is not identified)",
+          "src": ["oecd_crs"],
+          "m": "the donor's current aid to Viet Nam for rare-earth and wind materials refining (OECD CRS, 2020-2024)"
+        },
+        "compact_role": {
+          "v": "SC-WIND: Scale manufacturer",
+          "d": "Scale manufacturer in the Wind & Hydropower Equipment compact",
+          "src": ["neis_aib"],
+          "m": "Viet Nam's role in the compact of rare-earth and wind materials refining"
+        },
+        "ties": {
+          "v": ["$0.5 million at this step, under stage-wide codes (the technology is not identified)", "a direct investment position of $3,811 million (economy-wide)"],
+          "d": "$0.5 million at this step, under stage-wide codes (the technology is not identified) and a direct investment position of $3,811 million (economy-wide)",
+          "n": 2,
+          "src": ["oecd_crs", "imf_dip", "cm_fdi", "oci_finance", "neis_aib"],
+          "m": "the relationship today between the donor and Viet Nam (aid at the step; economy-wide direct investment; factory projects; public energy finance; AIB roles)"
+        },
+        "durable": {
+          "v": ["long-term offtake and investment guarantees as the capability scales", "the partner's role as Scale manufacturer in the Wind & Hydropower Equipment compact", "the partner's own deployment demand for the technology (Accelerate)"],
+          "d": "long-term offtake and investment guarantees as the capability scales; the partner's role as Scale manufacturer in the Wind & Hydropower Equipment compact; the partner's own deployment demand for the technology (Accelerate)",
+          "n": 3,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs", "dev_tools"],
+          "m": "what makes the supply relationship with Viet Nam in rare-earth and wind materials refining durable"
         }
       },
       "r4": {
@@ -15929,8 +15891,8 @@
           "m": "development pairs in battery materials refining"
         },
         "commercial": {
-          "v": ["Indonesia", "Argentina", "the Democratic Republic of Congo"],
-          "d": "Indonesia, Argentina and the Democratic Republic of Congo",
+          "v": ["Indonesia", "the Democratic Republic of Congo", "Argentina"],
+          "d": "Indonesia, the Democratic Republic of Congo and Argentina",
           "n": 3,
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "commercial pairs in battery materials refining"
@@ -15950,8 +15912,8 @@
           "m": "review cases in battery materials refining whose position measures another product than the need"
         },
         "hosts": {
-          "v": ["Indonesia", "Argentina", "the Democratic Republic of Congo"],
-          "d": "Indonesia, Argentina and the Democratic Republic of Congo",
+          "v": ["Indonesia", "the Democratic Republic of Congo", "Argentina"],
+          "d": "Indonesia, the Democratic Republic of Congo and Argentina",
           "n": 3,
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "developing partners that already host new capacity in battery materials refining in the AIB (the commercial route)"
@@ -15968,62 +15930,6 @@
           "n": 2,
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "the first-ranked developing partners in battery materials refining"
-        }
-      },
-      "wind-refining": {
-        "name": {
-          "v": "wind-refining",
-          "d": "rare-earth and wind materials refining",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the supply-chain step"
-        },
-        "reason": {
-          "v": ["Partner", "high need", "allied supply falls short", "new allied capacity needed"],
-          "d": "Partner, high need, allied supply falls short and new allied capacity needed",
-          "n": 4,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the donor's reasons in rare-earth and wind materials refining"
-        },
-        "development": {
-          "v": ["Viet Nam", "India"],
-          "d": "Viet Nam and India",
-          "n": 2,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "development pairs in rare-earth and wind materials refining"
-        },
-        "review": {
-          "v": ["South Africa"],
-          "d": "South Africa",
-          "n": 1,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "review pairs in rare-earth and wind materials refining"
-        },
-        "review_capability": {
-          "v": ["South Africa"],
-          "d": "South Africa",
-          "n": 1,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "review cases in rare-earth and wind materials refining whose position measures another product than the need"
-        },
-        "n_development": {
-          "v": 2,
-          "d": "2",
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "developing partners with a credible Catch Up in rare-earth and wind materials refining"
-        },
-        "development_top": {
-          "v": ["Viet Nam", "India"],
-          "d": "Viet Nam and India",
-          "n": 2,
-          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the first-ranked developing partners in rare-earth and wind materials refining"
-        },
-        "aid": {
-          "v": ["Viet Nam"],
-          "d": "Viet Nam",
-          "n": 1,
-          "src": ["oecd_crs"],
-          "m": "partners with the donor's aid recorded at rare-earth and wind materials refining"
         }
       },
       "coal-components": {
@@ -16089,6 +15995,62 @@
           "m": "partners with the donor's aid recorded at coal-plant components"
         }
       },
+      "wind-refining": {
+        "name": {
+          "v": "wind-refining",
+          "d": "rare-earth and wind materials refining",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the supply-chain step"
+        },
+        "reason": {
+          "v": ["high need", "new allied capacity needed"],
+          "d": "high need and new allied capacity needed",
+          "n": 2,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the donor's reasons in rare-earth and wind materials refining"
+        },
+        "development": {
+          "v": ["Viet Nam", "India"],
+          "d": "Viet Nam and India",
+          "n": 2,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "development pairs in rare-earth and wind materials refining"
+        },
+        "review": {
+          "v": ["Turkiye", "South Africa"],
+          "d": "Turkiye and South Africa",
+          "n": 2,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "review pairs in rare-earth and wind materials refining"
+        },
+        "review_capability": {
+          "v": ["Turkiye", "South Africa"],
+          "d": "Turkiye and South Africa",
+          "n": 2,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "review cases in rare-earth and wind materials refining whose position measures another product than the need"
+        },
+        "n_development": {
+          "v": 2,
+          "d": "2",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "developing partners with a credible Catch Up in rare-earth and wind materials refining"
+        },
+        "development_top": {
+          "v": ["Viet Nam", "India"],
+          "d": "Viet Nam and India",
+          "n": 2,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the first-ranked developing partners in rare-earth and wind materials refining"
+        },
+        "aid": {
+          "v": ["Viet Nam"],
+          "d": "Viet Nam",
+          "n": 1,
+          "src": ["oecd_crs"],
+          "m": "partners with the donor's aid recorded at rare-earth and wind materials refining"
+        }
+      },
       "electric-vehicles-assembly": {
         "name": {
           "v": "electric-vehicles-assembly",
@@ -16104,16 +16066,16 @@
           "m": "the donor's reasons in EV and charger manufacturing"
         },
         "development": {
-          "v": ["Viet Nam", "Morocco", "Malaysia", "Indonesia"],
-          "d": "Viet Nam, Morocco, Malaysia and Indonesia",
-          "n": 4,
+          "v": ["Viet Nam", "Morocco", "India", "Malaysia", "Indonesia"],
+          "d": "Viet Nam, Morocco, India, Malaysia and Indonesia",
+          "n": 5,
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "development pairs in EV and charger manufacturing"
         },
         "commercial": {
-          "v": ["Mexico", "Turkiye", "India", "Thailand"],
-          "d": "Mexico, Turkiye, India and Thailand",
-          "n": 4,
+          "v": ["Mexico", "Turkiye", "Thailand"],
+          "d": "Mexico, Turkiye and Thailand",
+          "n": 3,
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "commercial pairs in EV and charger manufacturing"
         },
@@ -16125,8 +16087,8 @@
           "m": "developing partners that already host new capacity in EV and charger manufacturing in the AIB (the commercial route)"
         },
         "n_development": {
-          "v": 4,
-          "d": "4",
+          "v": 5,
+          "d": "5",
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "developing partners with a credible Catch Up in EV and charger manufacturing"
         },
@@ -16741,9 +16703,9 @@
           "m": "the supply-chain step"
         },
         "reason": {
-          "v": ["Secure with allied delivery", "few trusted alternatives", "high need", "new allied capacity needed"],
-          "d": "Secure with allied delivery, few trusted alternatives, high need and new allied capacity needed",
-          "n": 4,
+          "v": ["Secure with allied delivery", "few trusted alternatives", "high need", "allied supply falls short", "new allied capacity needed"],
+          "d": "Secure with allied delivery, few trusted alternatives, high need, allied supply falls short and new allied capacity needed",
+          "n": 5,
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "the donor's reasons in rare-earth and battery-metal refining"
         },
@@ -16787,6 +16749,34 @@
           "d": "0",
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "developing partners with a credible Catch Up in rare-earth and battery-metal refining"
+        }
+      },
+      "electric-grid-refining": {
+        "name": {
+          "v": "electric-grid-refining",
+          "d": "grid metals refining",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the supply-chain step"
+        },
+        "reason": {
+          "v": ["new allied capacity needed"],
+          "d": "new allied capacity needed",
+          "n": 1,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "the donor's reasons in grid metals refining"
+        },
+        "commercial": {
+          "v": ["the Democratic Republic of Congo"],
+          "d": "the Democratic Republic of Congo",
+          "n": 1,
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "commercial pairs in grid metals refining"
+        },
+        "n_development": {
+          "v": 0,
+          "d": "0",
+          "src": ["neis_strategy", "neis_aib", "oecd_crs"],
+          "m": "developing partners with a credible Catch Up in grid metals refining"
         }
       },
       "nuclear-components": {
@@ -16866,43 +16856,50 @@
           "m": "developing partners with a credible Catch Up in battery recycling"
         }
       },
-      "solar-refining": {
+      "solar-components": {
         "name": {
-          "v": "solar-refining",
-          "d": "polysilicon refining",
+          "v": "solar-components",
+          "d": "wafers and PV cells",
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
           "m": "the supply-chain step"
         },
         "reason": {
-          "v": ["high need"],
-          "d": "high need",
+          "v": ["new allied capacity needed"],
+          "d": "new allied capacity needed",
           "n": 1,
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "the donor's reasons in polysilicon refining"
+          "m": "the donor's reasons in wafers and PV cells"
         },
         "review": {
-          "v": ["India"],
-          "d": "India",
-          "n": 1,
+          "v": ["Viet Nam", "India", "Thailand"],
+          "d": "Viet Nam, India and Thailand",
+          "n": 3,
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "review pairs in polysilicon refining"
+          "m": "review pairs in wafers and PV cells"
         },
         "review_other": {
-          "v": ["India"],
-          "d": "India",
-          "n": 1,
+          "v": ["Viet Nam", "India", "Thailand"],
+          "d": "Viet Nam, India and Thailand",
+          "n": 3,
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "review cases in polysilicon refining for low confidence, a review flag, evidence or the donor's own call"
+          "m": "review cases in wafers and PV cells for low confidence, a review flag, evidence or the donor's own call"
         },
         "n_development": {
           "v": 0,
           "d": "0",
           "src": ["neis_strategy", "neis_aib", "oecd_crs"],
-          "m": "developing partners with a credible Catch Up in polysilicon refining"
+          "m": "developing partners with a credible Catch Up in wafers and PV cells"
+        },
+        "aid": {
+          "v": ["Viet Nam"],
+          "d": "Viet Nam",
+          "n": 1,
+          "src": ["oecd_crs"],
+          "m": "partners with the donor's aid recorded at wafers and PV cells"
         }
       }
     },
-    "by_step_order": ["batteries-refining", "wind-refining", "coal-components", "electric-vehicles-assembly", "batteries-assembly", "electric-vehicles-components", "wind-assembly", "batteries-components", "wind-components", "electric-grid-components", "oil-assembly", "electric-grid-assembly", "solar-assembly", "electric-vehicles-refining", "nuclear-components", "batteries-recovery", "solar-refining"],
+    "by_step_order": ["batteries-refining", "coal-components", "wind-refining", "electric-vehicles-assembly", "batteries-assembly", "electric-vehicles-components", "wind-assembly", "batteries-components", "wind-components", "electric-grid-components", "oil-assembly", "electric-grid-assembly", "solar-assembly", "electric-vehicles-refining", "electric-grid-refining", "nuclear-components", "batteries-recovery", "solar-components"],
     "none_steps": {
       "v": ["battery mineral mining", "EV mineral mining", "rare-earth and battery-metal refining"],
       "d": "battery mineral mining; EV mineral mining; and rare-earth and battery-metal refining",
@@ -18246,22 +18243,34 @@
           "m": "support intensity in rare-earth and wind materials refining (0-100)"
         },
         "required": {
-          "v": 30,
-          "d": "30",
+          "v": 70,
+          "d": "70",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "the policy strength the brief's choice for rare-earth and wind materials refining asks for (policy module, country-choice lens)"
         },
         "reading": {
-          "v": "partial_gap",
-          "d": "partial gap",
+          "v": "large_gap",
+          "d": "large gap",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "measured policy against the level the choice asks for, rare-earth and wind materials refining"
         },
         "gap": {
-          "v": 12.399999999999999,
-          "d": "12",
+          "v": 52.4,
+          "d": "52",
           "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
           "m": "points of policy strength short of the level the choice asks for, rare-earth and wind materials refining"
+        },
+        "comp_required": {
+          "v": 21,
+          "d": "21",
+          "src": ["neis_ips", "gta_nipo", "iea_pams"],
+          "m": "the policy strength global competitiveness asks for in rare-earth and wind materials refining, by competitive position"
+        },
+        "comp_reading": {
+          "v": "little_required",
+          "d": "goal asks little",
+          "src": ["neis_ips", "gta_nipo", "iea_pams"],
+          "m": "measured policy against the competitiveness level, rare-earth and wind materials refining"
         },
         "n_records": {
           "v": 2,
@@ -20805,7 +20814,7 @@
         "d": "17",
         "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
         "m": "steps short of the policy their choice asks for (review cases left out)",
-        "k": ["batteries-recovery", "electric-grid-components", "nuclear-refining", "gas-deployment", "solar-assembly", "electric-vehicles-refining", "electric-grid-assembly", "wind-assembly", "batteries-refining", "wind-components", "electric-vehicles-assembly", "electric-vehicles-components", "gas-assembly", "coal-components", "nuclear-components", "batteries-components", "wind-refining"]
+        "k": ["batteries-recovery", "electric-grid-components", "nuclear-refining", "gas-deployment", "solar-assembly", "electric-vehicles-refining", "wind-refining", "electric-grid-assembly", "wind-assembly", "batteries-refining", "wind-components", "electric-vehicles-assembly", "electric-vehicles-components", "gas-assembly", "coal-components", "nuclear-components", "batteries-components"]
       },
       "comp": {
         "v": 9,
@@ -20864,12 +20873,12 @@
         "k": ["electric-vehicles-deployment", "nuclear-deployment", "wind-deployment"]
       },
       "gaps": {
-        "v": ["battery recycling", "grid components", "uranium conversion and enrichment", "gas networks and use", "PV modules and inverters", "rare-earth and battery-metal refining", "transformers, switchgear and cables", "wind turbines", "battery materials refining", "blades, towers and nacelle parts", "EV and charger manufacturing", "EV drivetrain components", "gas turbines and LNG plant", "coal-plant components", "nuclear fuel and reactor parts", "battery components", "rare-earth and wind materials refining"],
-        "d": "battery recycling; grid components; uranium conversion and enrichment; gas networks and use; PV modules and inverters; rare-earth and battery-metal refining; transformers, switchgear and cables; wind turbines; battery materials refining; blades, towers and nacelle parts; EV and charger manufacturing; EV drivetrain components; gas turbines and LNG plant; coal-plant components; nuclear fuel and reactor parts; battery components; and rare-earth and wind materials refining",
+        "v": ["battery recycling", "grid components", "uranium conversion and enrichment", "gas networks and use", "PV modules and inverters", "rare-earth and battery-metal refining", "rare-earth and wind materials refining", "transformers, switchgear and cables", "wind turbines", "battery materials refining", "blades, towers and nacelle parts", "EV and charger manufacturing", "EV drivetrain components", "gas turbines and LNG plant", "coal-plant components", "nuclear fuel and reactor parts", "battery components"],
+        "d": "battery recycling; grid components; uranium conversion and enrichment; gas networks and use; PV modules and inverters; rare-earth and battery-metal refining; rare-earth and wind materials refining; transformers, switchgear and cables; wind turbines; battery materials refining; blades, towers and nacelle parts; EV and charger manufacturing; EV drivetrain components; gas turbines and LNG plant; coal-plant components; nuclear fuel and reactor parts; and battery components",
         "n": 17,
         "src": ["neis_ips", "gta_nipo", "iea_pams", "neis_strategy"],
         "m": "steps short of the policy their choice asks for, largest gap first (review cases left out)",
-        "k": ["batteries-recovery", "electric-grid-components", "nuclear-refining", "gas-deployment", "solar-assembly", "electric-vehicles-refining", "electric-grid-assembly", "wind-assembly", "batteries-refining", "wind-components", "electric-vehicles-assembly", "electric-vehicles-components", "gas-assembly", "coal-components", "nuclear-components", "batteries-components", "wind-refining"]
+        "k": ["batteries-recovery", "electric-grid-components", "nuclear-refining", "gas-deployment", "solar-assembly", "electric-vehicles-refining", "wind-refining", "electric-grid-assembly", "wind-assembly", "batteries-refining", "wind-components", "electric-vehicles-assembly", "electric-vehicles-components", "gas-assembly", "coal-components", "nuclear-components", "batteries-components"]
       },
       "comp": {
         "v": ["PV modules and inverters", "wind turbines", "blades, towers and nacelle parts", "EV and charger manufacturing", "transformers, switchgear and cables", "EV drivetrain components", "uranium conversion and enrichment", "battery components", "gas turbines and LNG plant"],
