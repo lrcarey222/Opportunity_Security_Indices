@@ -120,10 +120,25 @@ cod_index_title <- function(subject, focus, tr, d) {
           else if (r <= 0.95) sprintf("fell %s%%", round(100 * (1 - r)))
           else "held steady"
   nm <- function(iso) cod_country_name(iso, d$countries)
-  faster <- names(p)[p < f]; slower <- names(p)[p > f]
-  cmp <- if (!length(slower) && length(faster)) sprintf(", faster than %s", cod_and(nm(faster)))
-         else if (!length(faster) && length(slower)) sprintf(", slower than %s", cod_and(nm(slower)))
-         else if (length(faster) && length(slower)) sprintf(", faster than %s but slower than %s", cod_and(nm(faster)), cod_and(nm(slower)))
-         else ""
+  lower <- names(p)[p < f]; higher <- names(p)[p > f]
+  two <- function(w1, a, w2, b) {
+    if (length(a) && length(b)) sprintf(", %s %s but %s %s", w1, cod_and(nm(a)), w2, cod_and(nm(b)))
+    else if (length(a)) sprintf(", %s %s", w1, cod_and(nm(a)))
+    else if (length(b)) sprintf(", %s %s", w2, cod_and(nm(b)))
+    else ""
+  }
+  cmp <- if (r >= 1.05) {
+    two("faster than", lower, "slower than", higher)
+  } else if (r <= 0.95) {
+    # a fall: a peer lower at the end fell further (2026-12-11: "fell ..., faster than" read backwards)
+    two("less than in", lower, "more than in", higher)
+  } else {
+    # held steady: say how the peers moved instead ("held steady ..., faster than the US" made no sense)
+    up <- names(p)[p >= 105]; down <- names(p)[p <= 95]; flat <- setdiff(names(p), c(up, down))
+    parts <- c(if (length(up)) sprintf("rose in %s", cod_and(nm(up))),
+               if (length(down)) sprintf("fell in %s", cod_and(nm(down))),
+               if (length(flat)) sprintf("held steady in %s", cod_and(nm(flat))))
+    if (length(parts)) paste0(", while it ", cod_and(parts)) else ""
+  }
   sprintf("%s %s between %s and %s%s", subject, move, tr$base, last, cmp)
 }

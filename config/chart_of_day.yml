@@ -243,6 +243,9 @@ news:
   # technology factor: the chart's technology is the item's = 1; the chart covers every technology ("All") = all;
   # the item names no technology = untagged; otherwise 0
   tech_all: 0.8
+  # charts whose "All" is a single economy-wide series (CO2 from energy), not a mix across technologies: they never
+  # stand in for a story's technology (2026-12-11: a Canadian grid story drew Canada's CO2 trend)
+  no_tech_all: [ei_trend]
   tech_untagged: 0.3
   # stage factor: same step (or either side has none) = 1; same technology, another step = other_stage
   other_stage: 0.35
@@ -300,6 +303,22 @@ news:
     european-union: [DEU, FRA, ITA, ESP, NLD, POL, SWE, AUT, BEL, CZE, DNK, FIN, IRL, PRT, ROU, HUN, GRC, SVK]
   global_slugs: [global]
   china_slugs: [china]
+  # A headline that names countries beats the tags (an EU story about Finland and Bulgaria is about them, not all 27):
+  # countrycode English names plus these aliases, case-sensitive.
+  country_aliases:
+    UK: GBR
+    Britain: GBR
+    Great Britain: GBR
+    Türkiye: TUR
+    Czech Republic: CZE
+    Korea: KOR
+    Republic of Korea: KOR
+    Viet Nam: VNM
+    UAE: ARE
+    DRC: COD
+    Democratic Republic of the Congo: COD
+    U.S.: USA
+    Hong Kong: HKG
   sector:
     batteries: [Batteries]
     battery-anode: [Batteries, Graphite]
@@ -331,8 +350,8 @@ news:
     copper: [Copper, Electric Grid]
   # sectors that point at a kind of chart rather than a technology (the power mix covers every source)
   sector_kinds:
-    electricity: [ei_power_mix, gcim_power, ei_trend]
-    power: [ei_power_mix, gcim_power, ei_trend]
+    electricity: [ei_power_mix, gcim_power]
+    power: [ei_power_mix, gcim_power]
     electric-vehicles: [ev_trend, ev_leaders, ev_sales_mix]
     auto-evs: [ev_trend, ev_leaders, ev_sales_mix]
     critical-minerals: [mineral_outlook, leaderboard]
@@ -358,7 +377,7 @@ news:
     money: [investment_trend, gcim_mix, subsidy_mix, subsidy_leaders, fdi_projects]
     build: [fdi_projects, investment_trend, gcim_mix, gcim_power, export_share_trend]
     policy: [policy_mix, policy_leaders, subsidy_mix, subsidy_leaders]
-    power: [gcim_power, ei_power_mix, ei_trend]
+    power: [gcim_power, ei_power_mix]
     market: [leaderboard, export_share_trend, customers, ev_trend, ev_leaders, ev_sales_mix, ei_trend]
     partners: [customers, suppliers, trade_map, stage_balance]
   signal_type:

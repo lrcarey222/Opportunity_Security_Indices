@@ -25,6 +25,7 @@ cod_news_map <- function(slugs, table) unique(unlist(lapply(as.character(slugs),
 #' global flags, technologies, stages and the kinds of chart its signals point to.
 cod_news_items <- function(brief, nc) {
   items <- brief$items %||% list()
+  cnames <- cod_news_country_names(nc$country_aliases)
   out <- lapply(items, function(it) {
     tg <- it$tags %||% list()
     geo <- unlist(tg$geography %||% list())
@@ -41,17 +42,51 @@ cod_news_items <- function(brief, nc) {
     publisher <- as.character(it$link$publisher %||% "")
     # the state can be in the publisher ("Governor of California") as well as the headline
     states <- unique(c(cod_news_states(headline), cod_news_states(publisher)))
+    # countries the headline names beat NEIS's broad tags (2026-12-11: "solar projects in Finland and Bulgaria" was tagged
+    # european-union, which spread the story over every EU member and drew an Ireland chart). Headline only: a publisher
+    # (Nikkei Asia) says nothing about which country a story is about.
+    named <- cod_news_countries(headline, cnames)
+    if ("GA" %in% states) named <- setdiff(named, "GEO")
+    china_named <- "CHN" %in% named
+    named <- setdiff(named, c("CHN", "HKG", "MAC"))
+    if (length(named)) countries <- named
     if (length(states)) countries <- unique(c(countries, "USA"))
+    china <- any(geo %in% unlist(nc$china_slugs)) || china_named
     list(event_id = as.character(it$event_id %||% ""), rank = rank, section = as.character(it$section %||% "brief"),
          headline = as.character(it$headline %||% ""), weight = w,
-         countries = countries,
-         china = any(geo %in% unlist(nc$china_slugs)),
-         global = !length(geo) || any(geo %in% unlist(nc$global_slugs)) || (!length(countries) && !any(geo %in% unlist(nc$china_slugs))),
+         countries = countries, named_countries = named,
+         china = china,
+         # a story tagged global stays global even when it names countries (Hormuz, Iran); a regional tag gives way
+         global = any(geo %in% unlist(nc$global_slugs)) ||
+           (!length(named) && !length(states) && (!length(geo) || (!length(countries) && !china))),
          techs = cod_news_map(sec, nc$sector), stages = cod_news_map(vcn, nc$value_chain_node), kinds = kinds,
          link = it$link, occurred_on = it$occurred_on,
          states = states, hooks = cod_news_hooks(headline, pol, nc$hooks, publisher))
   })
   Filter(function(x) nzchar(x$headline) && length(x$link$url %||% NULL), out)
+}
+
+#' Country name -> ISO3 for headline matching: countrycode's English names ("South Korea", "United Kingdom") plus
+#' config news.country_aliases ("UK", "Türkiye").
+cod_news_country_names <- function(aliases = NULL) {
+  cl <- countrycode::codelist
+  ok <- !is.na(cl$iso3c) & !is.na(cl$country.name.en)
+  n <- stats::setNames(as.character(cl$iso3c[ok]), as.character(cl$country.name.en[ok]))
+  a <- unlist(aliases)
+  if (length(a)) n <- c(n, stats::setNames(as.character(a), names(a)))
+  n[order(-nchar(names(n)))]
+}
+
+#' Countries named in a text (ISO3), case-sensitive (so "turkey" and "chad" in lower case do not count), longer names
+#' first so "Papua New Guinea" is not also "Guinea" and "Niger" never matches inside "Nigeria".
+cod_news_countries <- function(text, names) {
+  if (!length(text) || !nzchar(text)) return(character())
+  h <- text; out <- character()
+  for (nm in names(names)) {
+    pat <- paste0("(?<![[:alnum:]])", gsub("[.]", "\\\\.", nm), "(?![[:alnum:]])")
+    if (grepl(pat, h, perl = TRUE)) { out <- c(out, names[[nm]]); h <- gsub(pat, " ", h, perl = TRUE) }
+  }
+  unique(out)
 }
 
 #' US states named in a headline (postal codes), also as "Californians". Longer names first, so "West Virginia" is not
@@ -90,7 +125,8 @@ cod_news_match <- function(cand, it, nc) {
          ifelse(it$global, nc$global, 0)))
   tech <- if (!length(it$techs)) {
     rep(nc$tech_untagged, nrow(cand))
-  } else ifelse(cand$tech %in% it$techs, 1, ifelse(cand$tech == "All" & cand$template %in% it$kinds, nc$tech_all, 0))
+  } else ifelse(cand$tech %in% it$techs, 1,
+                ifelse(cand$tech == "All" & cand$template %in% it$kinds & !cand$template %in% unlist(nc$no_tech_all), nc$tech_all, 0))
   # stage: a chart label spanning steps ("Manufacturing") matches any of them
   cstages <- lapply(cand$stage, function(s) nc$stage_aliases[[s]] %||% s)
   stage <- if (!length(it$stages)) rep(1, nrow(cand)) else

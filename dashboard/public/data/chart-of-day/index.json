@@ -32,17 +32,17 @@
     },
     {
       "date": "2026-12-11",
-      "title": "Canada's share of world exports of processed materials for wind power rose from 4.0% in 2014 to 6.1% in 2024",
-      "template": "export_share_trend",
-      "period": "2005-2024",
-      "chart": "lines",
+      "title": "Wind and solar made 9% of Canada's electricity in 2025, up from 5% in 2015",
+      "template": "ei_power_mix",
+      "period": "2025",
+      "chart": "stacked_bar",
       "iso3": "CAN",
       "country": "Canada",
-      "tech": "Wind",
-      "stage": "Refining",
-      "key": "export_share_trend:world_export_share:share_of_world:Wind:Refining:CAN",
+      "tech": "All",
+      "stage": "Deployment",
+      "key": "ei_power_mix:electricity_by_source:share_of_total:All:Deployment:CAN",
       "file": "2026-12-11.json",
-      "news_event": ""
+      "news_event": "40d76c2a-50d1-466c-adc2-e6245cfcd38f"
     },
     {
       "date": "2026-12-10",
