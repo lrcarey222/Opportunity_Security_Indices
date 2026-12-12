@@ -1,0 +1,22 @@
+"intervention_id","institution","authority","authority_status","env","feasible"
+"MAG_COMMITTED_MP_DOD","DOD_OSC","existing (DoD 2025 agreement / existing awards)","existing","existing",TRUE
+"MAG_COMMITTED_EVAC","DOD_OSC","existing (DoD 2025 agreement / existing awards)","existing","existing",TRUE
+"MAG_DOM_LPO","DOE_LPO","Title 17 / DPA Title III (verify)","existing","existing",TRUE
+"MAG_DOM_CFD","DOE_LPO","Title 17 / DPA Title III (verify)","incremental","existing",FALSE
+"MAG_STOCKPILE","DLA","Strategic and Critical Materials Stock Piling Act (appropriation needed - verify)","existing","existing",TRUE
+"MAG_ALLY_OFFTAKE","DOD_DPA","Title 17 / DPA Title III (verify)","existing","existing",TRUE
+"MAG_ALLY_JV","DOS_DFC","DFC / co-funded CfD (new authority, verify)","incremental","existing",FALSE
+"MAG_COMMITTED_MP_DOD","DOD_OSC","existing (DoD 2025 agreement / existing awards)","existing","incremental",TRUE
+"MAG_COMMITTED_EVAC","DOD_OSC","existing (DoD 2025 agreement / existing awards)","existing","incremental",TRUE
+"MAG_DOM_LPO","DOE_LPO","Title 17 / DPA Title III (verify)","existing","incremental",TRUE
+"MAG_DOM_CFD","DOE_LPO","Title 17 / DPA Title III (verify)","incremental","incremental",TRUE
+"MAG_STOCKPILE","DLA","Strategic and Critical Materials Stock Piling Act (appropriation needed - verify)","existing","incremental",TRUE
+"MAG_ALLY_OFFTAKE","DOD_DPA","Title 17 / DPA Title III (verify)","existing","incremental",TRUE
+"MAG_ALLY_JV","DOS_DFC","DFC / co-funded CfD (new authority, verify)","incremental","incremental",TRUE
+"MAG_COMMITTED_MP_DOD","DOD_OSC","existing (DoD 2025 agreement / existing awards)","existing","comprehensive",TRUE
+"MAG_COMMITTED_EVAC","DOD_OSC","existing (DoD 2025 agreement / existing awards)","existing","comprehensive",TRUE
+"MAG_DOM_LPO","DOE_LPO","Title 17 / DPA Title III (verify)","existing","comprehensive",TRUE
+"MAG_DOM_CFD","DOE_LPO","Title 17 / DPA Title III (verify)","incremental","comprehensive",TRUE
+"MAG_STOCKPILE","DLA","Strategic and Critical Materials Stock Piling Act (appropriation needed - verify)","existing","comprehensive",TRUE
+"MAG_ALLY_OFFTAKE","DOD_DPA","Title 17 / DPA Title III (verify)","existing","comprehensive",TRUE
+"MAG_ALLY_JV","DOS_DFC","DFC / co-funded CfD (new authority, verify)","incremental","comprehensive",TRUE

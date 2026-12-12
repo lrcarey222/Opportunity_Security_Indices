@@ -72,7 +72,7 @@ Two features were added to the graphite model and the floors re-run. Both are **
 | **Across plants** | The k-th plant of a programme has capex and variable opex equal to the first plant's × k^b. Its contract-for-difference (CfD) strike and support cost are recomputed. Later plants are cheaper, so plants are whole and built in order (integer tranches, `tranche_cost_mult`). | b = −0.113: the Evidence Base battery-cell learning elasticity (Barwick et al.), **transferred to anode material as a judgement**. The 15th synthetic plant's strike falls from $11,800 to $9,000/t | b = −0.2: the 15th plant's strike is $7,100/t |
 | **Within a plant** | Variable opex falls each operating year for five years | 3%/yr | 5%/yr |
 
-**Allied co-investment** (`allied_jv`; `scripts/59 --allied=low|central|high`). New partner plants are co-funded by the US:
+**Allied co-investment** (`allied_jv`; `scripts/59 --allied=low|central|high`). *The judgement-based allied numbers in this section are superseded by the data-based update in the next section.* New partner plants are co-funded by the US:
 - **Synthetic, Korea/Japan producer:** capex ×0.7, opex ×0.85, 2-year build, up to 6 plants [J].
 - **Natural AAM, Canada:** capex ×0.9, opex ×0.95, up to 3 plants [J].
 - **Funding and delivery:** the US pays 50% of the support. No US 45X applies abroad. 90% of US-contracted output is assumed delivered in a crisis [J]. Cross-plant learning in these plants accrues to the partner, so it is **not** applied.
@@ -122,3 +122,55 @@ Allied **demand growth** sets how much partner output the US can claim:
 - Allied JV cost advantages and plant caps are illustrative.
 - Crisis survival of allied output (0.9) is a judgement; the "disruption of a trusted supplier" stress case is not yet run for graphite.
 - The 80%-by-2035 domestic-only case stays infeasible under every learning case, because the binding limit is the trusted natural feedstock cap.
+
+## Allied update: replacing the judgements with data (2026-12-12)
+
+**Trusted allies are short of graphite themselves.** Source: `outputs/portfolio/pilot_us/graphite/allied_graphite_balance.csv`, built by `scripts/57` and `pm_partner_balance()`. It compares IEA battery-grade graphite supply by country with each partner's own cell-plant demand. Demand is GCIM cell capacity × completion × utilisation × 931 t/GWh, central case.
+
+| | 2030 | 2035 |
+|---|---|---|
+| Allied supply (Japan, Korea, Germany, "rest of world") | 222 kt | 305 kt |
+| Allied own demand (Japan, Korea, EU, UK, Norway, Canada) | 472 kt | 638 kt |
+| **Allied balance** | **−250 kt** | **−333 kt** |
+| Japan's surplus (the only one) | 129 kt | 139 kt |
+| US pro-rata claim on the pooled trusted supply | 119 kt | 158 kt |
+| US claim beyond 2024 non-China imports (74 kt) | **45 kt** | **84 kt** |
+
+- **Ownership screen** (CM-FDI): anode capacity in Indonesia (BTR, two completed plants), Morocco (BTR, Shinzoom) and Malaysia (Putailai) is Chinese-owned. It stays outside the trusted pool.
+- **"Rest of world" supply is assumed trusted** but is not checked.
+- **Allied plant costs** (public studies):
+  - Canada natural AAM is *dearer* than the US plant. NMG Bécancour's 2025 updated feasibility study gives US$911m for 44,100 tpa, about $20.7k per tonne of annual capacity, against about $13.2k for Syrah Vidalia. Capex multiplier: 1.57.
+  - No allied synthetic AAM cost data was found. Synthetic is assumed to cost the same as in the US, with 10% lower opex [J].
+  - Vianode's Ontario synthetic plant (35 kt initial, 150 kt full) is seeking a new funding partner.
+- **Allied premium:** NMG's study assumes US$9,350–10,400/t for non-China anode material, about **$5,500/t above China parity**. That replaces the $1,500/t judgement.
+
+**Data-based access cases** (`demand_scenarios` in `graphite_plants.yml`):
+
+| Case | Extra allied offtake for the US | Premium | US share of JV output |
+|---|---|---|---|
+| Low allied demand: the US outbids for Japan's surplus | 130 kt | $6,500/t [J] | 70% |
+| Central: pro-rata sharing | 45 kt, plus 39 kt from 2032 | $5,500/t | 50% |
+| High: allies supply themselves first | 0 | n/a | 30% |
+
+**Minimum federal cost, central learning (PV, $bn):**
+
+| Case | 25% by 2035 | 50% by 2030 | 80% by 2030 | 50% by 2035 | 80% by 2035 |
+|---|---|---|---|---|---|
+| Learning, original allied assumption (80 kt at $1,500/t, no JVs) | 1.5 | 20.0 | infeasible | 10.2 | 21.8 |
+| Data: low allied demand | 2.8 | 12.2 | **40.1** | 10.1 | 23.0 |
+| Data: central (pro-rata) | 2.7 | 24.2 | infeasible (62% max) | 11.1 | 23.4 |
+| Data: high (allies first) | 2.9 | infeasible (49% max) | infeasible | 13.6 | 25.7 |
+
+*No-learning, central-access data case: 80% by 2035 costs $29.7bn (vs $28.7bn under the original assumption).*
+
+**What changed:**
+1. **Allies can supply much less, and at a higher price, than assumed.** Correcting the premium from $1,500 to $5,500/t, and the cap to the data-based pro-rata share, makes low floors more expensive: 25% by 2035 rises from about $1.5bn to $2.7–2.9bn. It moves 80% by 2035 only modestly ($21.8bn → $23.0–25.7bn), because high floors are dominated by domestic CfD plants anyway.
+2. **Allied co-investment is no longer clearly cheaper than building at home.** Canadian natural processing costs more than Vidalia, and allied synthetic has no documented cost edge. The optimiser still uses allied plants for **early targets**: they need no US 45X, the partner pays half, and they build faster.
+3. **80% by 2030 is reachable only if the US outbids its allies for Japan's surplus,** at about **$40bn**. Under pro-rata sharing it tops out at about 62%. If allies supply themselves first, even **50% by 2030 is infeasible**.
+4. **The policy conclusion holds and sharpens.** A high trusted-supply floor for US graphite is mainly a *domestic* build-out problem financed by long-term price guarantees. Allied supply is scarce because allies face the same shortage. **Allied cooperation is most valuable as joint demand and supply planning:** pooling and sharing during disruption, and co-investment for early targets. It is less valuable as a cheap source of spare output, because there isn't any.
+
+**Remaining caveats:**
+- "Rest of world" trusted supply is unverified.
+- The partner-demand utilisation and completion assumptions mirror the US ones.
+- The allied synthetic cost is still a judgement.
+- The synthetic programme hits its 15-plant cap in the high-allied-demand 80% case.

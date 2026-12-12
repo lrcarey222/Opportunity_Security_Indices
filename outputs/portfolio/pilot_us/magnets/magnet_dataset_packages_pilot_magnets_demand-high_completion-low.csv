@@ -1,0 +1,8 @@
+"intervention_id","label","p_invest","strike_usd_t","gross_capacity","loan_face","procurement_incremental_annual","tax_expenditure_annual","equity_gross","resource_cost_pv","n_tranches"
+"MAG_COMMITTED_MP_DOD","MP Materials Independence expansion + 10X plant (DoD 2025 agreement; existing policy) [existing policy, zero additional cost]",1,,4.5,0,0,0,0,0,1
+"MAG_COMMITTED_EVAC","e-VAC Sumter (operating from late 2025) [existing policy, zero additional cost]",1,,0.9,0,0,0,0,0,1
+"MAG_DOM_LPO","New US NdFeB sintered magnet plant (10X scale) - loan + 45X",4.1553437791086e-05,,0.000166213751164344,0.0207684082079848,0,0.00041553437791086,0,0.035174090285633,8
+"MAG_DOM_CFD","New US NdFeB sintered magnet plant (10X scale) - loan + 15-yr CfD (conversion margin $56,616/t) + 45X",0.899999590972705,56616.3253175199,3.59999836389082,449.819795568158,140.818707144493,8.99999590972705,0,1037.36133520776,8
+"MAG_STOCKPILE","NDS strategic stockpile of magnets / NdPr alloy (1 kt-per-year tranches)",1,,1,0,1.8,0,60,36,12
+"MAG_ALLY_OFFTAKE","Allied magnet offtake (Japan, Germany/VAC, Estonia/Neo), existing output beyond 2024 imports",1,,1,0,20,0,0,160,2
+"MAG_ALLY_JV","Allied magnet plant (Japan/Korea/EU maker), US co-funded - co-funded CfD (conversion margin $50,299/t)",0.90000159852915,50298.8132234918,1.8000031970583,191.173839551569,59.0379686620033,0,0,388.816321277887,3

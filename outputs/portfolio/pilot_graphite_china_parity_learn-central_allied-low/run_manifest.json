@@ -1,11 +1,11 @@
 {
   "dataset": "pilot_graphite_china_parity_learn-central_allied-low",
   "data_status": "pilot",
-  "inputs_checksum": "008d1a40000acf1c00419d550002a3bf0002a3e7000dcfc87d4014700004f35000017a4d000176401e2dbbc9",
-  "git_commit": "aca15016",
+  "inputs_checksum": "008d1a40000acf1c00419d550002a3bf0002a3e7000dcfc87c6f5b580004f35000017a4d000176401e2dbbc9",
+  "git_commit": "3c649c0c",
   "solver": "GLPK via Rglpk 0.6.5.1",
   "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
   "quick": false,
-  "runtime_seconds": 228.1,
+  "runtime_seconds": 155.9,
   "note": "Pilot: see data_gaps.csv"
 }

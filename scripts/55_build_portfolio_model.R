@@ -39,6 +39,8 @@ cfg_path <- Sys.getenv("OPSI_PM_SCENARIOS", file.path(repo_root, "config", "port
 in_dir <- file.path(repo_root, "config", "portfolio", dataset)
 out_dir <- file.path(Sys.getenv("OPSI_PM_OUT_DIR", file.path(repo_root, "outputs", "portfolio")), dataset)
 dir.create(file.path(out_dir, "charts"), recursive = TRUE, showWarnings = FALSE)
+# clear per-scenario files from earlier runs so a scenario that is now infeasible leaves no stale portfolio behind
+unlink(list.files(out_dir, "^(portfolio|constraints)_.*\\.csv$", full.names = TRUE))
 if (!pm_solver_available()) stop("Rglpk is required: install.packages('Rglpk')")
 
 read_dataset <- function(dir) {

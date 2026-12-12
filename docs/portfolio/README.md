@@ -8,6 +8,7 @@ A constrained resource-allocation model. It chooses which policy interventions t
 | [DATA_READINESS.md](DATA_READINESS.md) | Repository audit and data readiness for the US pilot |
 | [RESEARCH_BACKLOG.md](RESEARCH_BACKLOG.md) | Prioritised research and data needs |
 | [GRAPHITE_NEIS_DECISIONS.md](GRAPHITE_NEIS_DECISIONS.md) | Judgement calls NEIS must make before graphite can be calibrated |
+| [MAGNETS_FRONTIER.md](MAGNETS_FRONTIER.md) | Rare-earth magnets pilot: committed DoD-MP capacity, stockpiles, direct vs consumption demand (provisional) |
 | [GRAPHITE_FRONTIER.md](GRAPHITE_FRONTIER.md) | First optimiser run on graphite: minimum federal cost of 25/50/80% trusted-supply floors (provisional) |
 | [GRAPHITE_ECONOMICS.md](GRAPHITE_ECONOMICS.md) | Graphite plant economics under candidate packages: break-even prices, additionality, national value |
 | [GRAPHITE_INPUTS.md](GRAPHITE_INPUTS.md) | Graphite pilot: candidate inputs extracted from repo data, caveats, what is still missing |
@@ -33,6 +34,8 @@ Rscript scripts/57_build_portfolio_graphite_inputs.R       # graphite candidate 
 Rscript scripts/58_build_portfolio_graphite_economics.R    # graphite plant economics under candidate packages
 Rscript scripts/59_build_portfolio_graphite_dataset.R [china_parity|protected_premium] [nat_max_plants]  # graphite model dataset
 Rscript scripts/55_build_portfolio_model.R pilot_graphite_china_parity                  # graphite floor scenarios
+Rscript scripts/60_build_portfolio_magnets_dataset.R [--basis=direct|consumption] [--demand=] [--completion=]  # magnets dataset
+Rscript scripts/55_build_portfolio_model.R pilot_magnets                                # magnets floor scenarios
 Rscript -e "testthat::test_file('tests/testthat/test-portfolio-model.R')"
 ```
 

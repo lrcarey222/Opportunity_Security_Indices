@@ -1,4 +1,4 @@
 "scenario","constraint","group","required","shortfall","share_unmet","note"
-"G80_2030","resilience[US_GRAPHITE,ADV_CUTOFF,2030]","resilience",348.06,59.5817842149824,0.109184138198612,""
+"G80_2030","resilience[US_GRAPHITE,ADV_CUTOFF,2030]","resilience",348.06,100.515692416136,0.184195881283005,""
 "G80_2035_domestic_only","resilience[US_GRAPHITE,ADV_CUTOFF,2035]","resilience",458.378712,21.0157760815799,0.0307428694815679,""
-"G80_2035_existing_authority","resilience[US_GRAPHITE,ADV_CUTOFF,2035]","resilience",458.378712,377.959594408534,0.552897139515695,""
+"G80_2035_existing_authority","resilience[US_GRAPHITE,ADV_CUTOFF,2035]","resilience",458.378712,367.959594408534,0.538268667380177,""

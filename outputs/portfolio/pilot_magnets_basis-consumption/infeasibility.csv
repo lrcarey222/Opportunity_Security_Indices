@@ -1,0 +1,4 @@
+"scenario","constraint","group","required","shortfall","share_unmet","note"
+"M80_2035_all_stresses_no_stockpile","resilience[US_REE_MAG,ADV_FEED,2035]","resilience",41.188656,3.53903403960727,0.0651056552080209,""
+"M80_2035_all_stresses_no_stockpile","resilience[US_REE_MAG,HREE_CUTOFF,2035]","resilience",41.155656,10.1459688475285,0.186649786960459,""
+"M80_2035_existing_authority","resilience[US_REE_MAG,ADV_CUTOFF,2035]","resilience",40.156656,18.0556794830601,0.332160366307497,""

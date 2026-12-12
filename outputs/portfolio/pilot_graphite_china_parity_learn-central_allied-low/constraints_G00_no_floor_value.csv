@@ -531,9 +531,6 @@
 "tranche[z[GRA_ALLY_OFFTAKE,2027,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2027,12]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2027,13]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2027,14]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2027,15]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2027,16]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2028,2]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2028,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2028,4]]","tranche","<=",0,0,0,TRUE,0
@@ -546,9 +543,6 @@
 "tranche[z[GRA_ALLY_OFFTAKE,2028,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2028,12]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2028,13]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2028,14]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2028,15]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2028,16]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2029,2]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2029,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2029,4]]","tranche","<=",0,0,0,TRUE,0
@@ -561,9 +555,6 @@
 "tranche[z[GRA_ALLY_OFFTAKE,2029,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2029,12]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2029,13]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2029,14]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2029,15]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2029,16]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2030,2]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2030,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2030,4]]","tranche","<=",0,0,0,TRUE,0
@@ -576,9 +567,6 @@
 "tranche[z[GRA_ALLY_OFFTAKE,2030,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2030,12]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2030,13]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2030,14]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2030,15]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2030,16]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2031,2]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2031,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2031,4]]","tranche","<=",0,0,0,TRUE,0
@@ -591,9 +579,6 @@
 "tranche[z[GRA_ALLY_OFFTAKE,2031,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2031,12]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2031,13]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2031,14]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2031,15]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2031,16]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2032,2]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2032,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2032,4]]","tranche","<=",0,0,0,TRUE,0
@@ -606,9 +591,6 @@
 "tranche[z[GRA_ALLY_OFFTAKE,2032,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2032,12]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2032,13]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2032,14]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2032,15]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2032,16]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2033,2]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2033,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2033,4]]","tranche","<=",0,0,0,TRUE,0
@@ -621,9 +603,6 @@
 "tranche[z[GRA_ALLY_OFFTAKE,2033,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2033,12]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_OFFTAKE,2033,13]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2033,14]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2033,15]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[GRA_ALLY_OFFTAKE,2033,16]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_JV_SYN,2027,2]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_JV_SYN,2027,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[GRA_ALLY_JV_SYN,2027,4]]","tranche","<=",0,0,0,TRUE,0

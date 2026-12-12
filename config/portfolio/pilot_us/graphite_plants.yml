@@ -103,29 +103,34 @@ learning_cases:
   central: {b: -0.113, opex_learning_annual: 0.03, opex_learning_years: 5}
   high:    {b: -0.2,   opex_learning_annual: 0.05, opex_learning_years: 5}
 
-# Allied co-investment (new partner plants the US co-funds). [J] throughout: no partner cost data in the repo.
+# Allied co-investment and allied access. Data basis (2026-12-12): outputs/portfolio/pilot_us/graphite/allied_graphite_balance.csv
+# (IEA battery-grade supply vs partners' own cell-plant demand from GCIM): trusted allies are SHORT as a group
+# (2030: 222 kt supply vs ~472 kt own demand; 2035: 305 vs 638); only Japan has a surplus (~129 kt 2030, ~139 kt 2035).
+# Indonesia (BTR), Morocco (BTR, Shinzoom) and Malaysia (Putailai) anode capacity is Chinese-owned (CM-FDI) -> not trusted.
 allied_jv:
   plants:
     synthetic_jv:
       base: synthetic_us
-      partner: KOR                    # Korea/Japan producers with operating synthetic anode lines
+      partner: KOR                    # Korea/Japan producers (POSCO Future M, Japanese producers)
       label: "Allied synthetic anode plant (Korea/Japan producer), US co-funded"
-      capex_mult: 0.7                 # [J] brownfield, established supply chain; IEA GEVO 2026: US/EU costs up to 50% above China
-      var_cost_mult: 0.85             # [J]
+      capex_mult: 1.0                 # [J] no allied synthetic AAM capex data found; no advantage assumed (0.7 tested earlier)
+      var_cost_mult: 0.9              # [J] operating experience
       build_years: 2                  # [J] experienced builder
-      max_plants: 6                   # [J] partner willingness / sites
+      max_plants: 6                   # [J]
     natural_jv:
       base: natural_us
-      partner: CAN                    # processing of trusted flake (Canada/Mozambique feedstock)
+      partner: CAN
       label: "Allied natural-graphite AAM plant (Canada), US co-funded"
-      capex_mult: 0.9
-      var_cost_mult: 0.95
-      build_years: 2
-      max_plants: 3
-  us_funding_share: 0.5               # [J] US pays this share of the plant's federal-type support (loan subsidy, CfD gap, grant)
-  crisis_survival: 0.9                # [J] share of US-contracted output still delivered when China supply is cut off
-  # Allied demand growth sets how much partner output the US can claim: higher allied demand -> partners keep more.
+      capex_mult: 1.57                # [D] NMG Becancour 2025 updated feasibility: US$911m for 44,100 tpa (~$20.7k/t-yr) vs Syrah Vidalia ~$13.2k/t-yr
+      var_cost_mult: 1.0              # [J] plant opex not broken out in the NMG release
+      build_years: 3                  # [J] greenfield
+      max_plants: 3                   # [J]
+  us_funding_share: 0.5               # [J]
+  crisis_survival: 0.9                # [J] share of US-contracted allied output delivered when China supply is cut off
+  # Access cases (named by allied demand pressure). Offtake = extra existing allied output the US can contract beyond its
+  # 2024 non-China imports; premium over China parity. NMG's feasibility study assumes $9,350-10,400/t for non-China AAM,
+  # i.e. ~$5,500/t above China parity (~$4,000) -> central premium [D].
   demand_scenarios:
-    low:     {us_offtake_share: 0.7, offtake_cap_kt: 160}
-    central: {us_offtake_share: 0.5, offtake_cap_kt: 80}
-    high:    {us_offtake_share: 0.3, offtake_cap_kt: 40}
+    low:     {us_offtake_share: 0.7, offtake_cap_kt: 130, offtake_cap_late_kt: 0, offtake_premium: 6500}   # US outbids for Japan's surplus [D cap; J premium]
+    central: {us_offtake_share: 0.5, offtake_cap_kt: 45, offtake_cap_late_kt: 39, offtake_premium: 5500}  # pro-rata sharing of pooled trusted supply: +45 kt by 2030, +84 kt by 2035 [D]
+    high:    {us_offtake_share: 0.3, offtake_cap_kt: 0, offtake_cap_late_kt: 0, offtake_premium: 5500}    # allies secure own supply first (all in deficit) [D]

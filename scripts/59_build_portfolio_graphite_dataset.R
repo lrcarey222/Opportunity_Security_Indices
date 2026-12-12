@@ -129,17 +129,22 @@ for (pl in c("synthetic_us", "natural_us")) {
                                             pc$plants[[pl]], if (pl == "natural_us") nat_max_plants else 15, lpo_fun, cfp_fun,
                                             extra = list(exclusive_group = paste0("graphite_", pl)))
 }
-# Allied offtake reservation of existing partner output: [J] premium $1,500/t; cap from the allied-demand case.
-ad <- if (allied_case != "none") pc$allied_jv$demand_scenarios[[allied_case]] else list(us_offtake_share = NA, offtake_cap_kt = 80)
-rows[[length(rows) + 1]] <- utils::modifyList(rows[[1]], list(
-  intervention_id = "GRA_ALLY_OFFTAKE", label = sprintf("Allied anode offtake reservation (JPN/KOR/EU producers), up to %d kt", ad$offtake_cap_kt),
-  delivery = "sourcing", partner_country = "JPN", institution = "DOD_DPA", authority = "DPA Title III purchase commitments (verify)", authority_status = "existing",
-  instruments = "offtake", exclusive_group = "", lead_time_years = 1, ramp_years = 1, life_years = 10, support_years = 10,
-  gross_capacity = 10, additionality = 1, grant = 0, loan_face = 0, credit_subsidy_rate = 0, tax_expenditure_annual = 0,
-  procurement_incremental_annual = 10 * 1500 / 1000, resource_cost_pv = 10 * 1500 / 1000 * 8, n_tranches = max(1, ad$offtake_cap_kt / 10),
-  tranche_decay = 1, learning = FALSE, tranche_cost_mult = "", source_ids = "EV-IEA-CM2026;EV-JUDG-GRAPLANT", param_status = "illustrative",
-  p_invest = 1, p_invest_counterfactual = 0, strike_usd_t = NA,
-  review_exit = "cap: IEA projects ~222 kt (2030) non-China ex-Indonesia battery-grade supply, mostly committed to partners' own cell plants"))
+# Allied offtake of existing partner output. Base (--allied=none): 80 kt at $1,500/t [J, original assumption]. With an
+# access case: cap and premium from allied_graphite_balance.csv-based config; a late tranche becomes available from 2032.
+ad <- if (allied_case != "none") pc$allied_jv$demand_scenarios[[allied_case]] else list(us_offtake_share = NA, offtake_cap_kt = 80, offtake_cap_late_kt = 0, offtake_premium = 1500)
+offtake_row <- function(id, cap_kt, earliest, label) utils::modifyList(rows[[1]], list(
+  intervention_id = id, label = label, delivery = "sourcing", partner_country = "JPN", institution = "DOD_DPA",
+  authority = "DPA Title III purchase commitments (verify)", authority_status = "existing", instruments = "offtake", exclusive_group = "",
+  earliest_start = earliest, lead_time_years = 1, ramp_years = 1, life_years = 10, support_years = 10,
+  gross_capacity = min(10, cap_kt), additionality = 1, grant = 0, loan_face = 0, credit_subsidy_rate = 0, tax_expenditure_annual = 0,
+  procurement_incremental_annual = min(10, cap_kt) * ad$offtake_premium / 1000, resource_cost_pv = min(10, cap_kt) * ad$offtake_premium / 1000 * 8,
+  n_tranches = max(1, ceiling(cap_kt / 10)), tranche_decay = 1, learning = FALSE, tranche_cost_mult = "", source_ids = "EV-IEA-CM2026;EV-ALLIED-BAL;EV-NMG-2025",
+  param_status = if (allied_case == "none") "illustrative" else "estimated", p_invest = 1, p_invest_counterfactual = 0, strike_usd_t = NA,
+  review_exit = "allied surplus: outputs/portfolio/pilot_us/graphite/allied_graphite_balance.csv"))
+if (ad$offtake_cap_kt > 0) rows[[length(rows) + 1]] <- offtake_row("GRA_ALLY_OFFTAKE", ad$offtake_cap_kt, 2027,
+  sprintf("Allied anode offtake (existing JPN/KOR/EU output), up to %g kt at $%s/t premium", ad$offtake_cap_kt, format(ad$offtake_premium, big.mark = ",")))
+if (ad$offtake_cap_late_kt > 0) rows[[length(rows) + 1]] <- offtake_row("GRA_ALLY_OFFTAKE_LATE", ad$offtake_cap_late_kt, 2031,
+  sprintf("Allied anode offtake, further %g kt available from 2032 as allied supply grows", ad$offtake_cap_late_kt))
 # Allied co-investment: new partner plants, US pays us_funding_share of support, receives us_offtake_share of output.
 disr <- data.frame(disruption_id = "ADV_CUTOFF", capability_id = "*", source_class = "adversary", survival = 0, note = "China supply cut off")
 if (allied_case != "none") {
