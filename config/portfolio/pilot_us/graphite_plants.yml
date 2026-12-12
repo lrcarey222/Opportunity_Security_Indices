@@ -54,28 +54,28 @@ plants:
 packages:
   counterfactual:
     label: "Existing policy only: 45X electrode active materials credit (10% of production costs)"
-    production_incentive_share_of_var_cost: 0.10   # [S] IRC 45X(b)(1)(K) 10% of costs for electrode active materials - verify post-P.L. 119-21 phase-out/FEOC terms
-    incentive_years: 6                             # [J] remaining eligibility window
+    production_incentive_share_of_var_cost: 0.0875 # [S] 45X(b)(1)(J) electrode active materials 10% of costs; P.L. 119-21 phases it to 75/50/25% in 2030-32 and 0 from 2033
+    incentive_years: 4                             # [D] ~3.5 full-year equivalents for first production in 2028-29, modelled as 4 years x 0.875 (research/current_law.md); was 6 years at 10% before 2026-12-12
   US_GRA_LPO:
     label: "DOE loan (73% of investment, Treasury-based rate) + 45X"
-    production_incentive_share_of_var_cost: 0.10
-    incentive_years: 6
+    production_incentive_share_of_var_cost: 0.0875
+    incentive_years: 4
     public_loan_rate: 0.045        # [J] FFB rate ~ Treasury + small spread
     debt_share: 0.733              # [D] 692 / 943.6 for Novonix (principal / eligible investment)
     loan_tenor: 15
     credit_subsidy_rate_observed: 0.078   # [S] FS_AWARDS
   US_GRA_PF:
     label: "Price floor (6,000/t on merchant output, 10 years) + 50% offtake at 6,000/t + 45X"
-    production_incentive_share_of_var_cost: 0.10
-    incentive_years: 6
+    production_incentive_share_of_var_cost: 0.0875
+    incentive_years: 4
     price_floor: 6000              # [J] floor design choice
     floor_years: 10
     offtake_share: 0.5             # [J]
     offtake_price: 6000            # [J]
   US_GRA_GRANT:
     label: "Capital grant 30% + 45X (MESC-style)"
-    production_incentive_share_of_var_cost: 0.10
-    incentive_years: 6
+    production_incentive_share_of_var_cost: 0.0875
+    incentive_years: 4
     grant_share: 0.30              # [J]
 
 # National value is computed at this price: a protected US premium is a transfer from domestic buyers, not a gain.

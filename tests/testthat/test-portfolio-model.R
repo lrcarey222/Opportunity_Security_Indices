@@ -249,3 +249,56 @@ test_that("share-based baselines scale with demand; absolute ones do not", {
   d$capabilities$baseline_scales_with_demand <- TRUE
   expect_equal(nrow(pm_run(d, sc, duals = FALSE)$results$portfolio), 0)
 })
+
+test_that("chain links: domestic output is limited by trusted inputs; partner output loses its China-sourced inputs unless backfilled", {
+  skip_if_not_installed("Rglpk")
+  cap <- function(id, dom, par, adv) data.frame(capability_id = id, label = id, family = "f", tech_id = "", stage_id = "", aib_posture = "", strategic_choice = "",
+                                                 unit = "u", evidence_quality = "none", param_status = "synthetic", source_ids = "", demand_target = 100,
+                                                 baseline_domestic = dom, baseline_partner = par, baseline_adversary = adv, demand_sensitive = FALSE)
+  caps <- rbind(cap("CELL", 80, 20, 0), cap("CAM", 0, 50, 50))
+  cut <- data.frame(disruption_id = "CUT", capability_id = "*", source_class = "adversary", note = "", survival = 0)
+  iv <- pm_tiny_iv("CAMPLANT", cap = "CAM", grant = 10, gross_capacity = 40)
+  sc <- pm_sc(budget = 0, security = list(disruptions = "CUT", resilience_years = 2027, floors = list(default = 0)),
+              objective = list(type = "max_resilience", capabilities = c("CELL")))
+  # without links every surviving cell counts: 80 + 20 = 100%
+  d0 <- pm_tiny(list(iv), caps = caps, disruptions = cut)
+  r0 <- pm_run(d0, sc, duals = FALSE)
+  expect_equal(r0$results$totals$coverage_min, 1, tolerance = 1e-6)
+  # with links (1 CAM per cell; partners take half their CAM from China): domestic cells need trusted CAM (50 in total),
+  # partner cells keep 10 of 20 unless the US ships them CAM. Best: 60 either way (e + y <= 50 + 10).
+  ln <- data.frame(link_id = "L1", downstream = "CELL", input = "CAM", note = "", intensity = 1, partner_china_share = 0.5)
+  d1 <- pm_tiny(list(iv), caps = caps, disruptions = cut, chain_links = ln)
+  expect_equal(nrow(pm_validate(d1)), 0)
+  r1 <- pm_run(d1, sc, duals = FALSE)
+  expect_equal(r1$results$totals$coverage_min, 0.6, tolerance = 1e-6)
+  cv <- r1$results$coverage
+  expect_equal(cv$coverage[cv$capability_id == "CELL"], 0.6, tolerance = 1e-6)
+  # a 40-unit CAM plant lifts cells to 100 (domestic 80 needs 80 CAM: 50 + 40 = 90 >= 80; partner backfill 10)
+  sc$fiscal$budget <- 100
+  r2 <- pm_run(d1, sc, duals = FALSE)
+  expect_equal(r2$results$totals$coverage_min, 1, tolerance = 1e-6)
+  expect_equal(r2$results$portfolio$intervention_id, "CAMPLANT")
+  # a floor on cells alone now requires the input
+  sc3 <- pm_sc(budget = 100, security = list(disruptions = "CUT", resilience_years = 2027, floors = list(default = 0, CELL = 0.9)), objective = list(type = "min_fiscal"))
+  expect_equal(pm_run(d1, sc3, duals = FALSE)$results$portfolio$intervention_id, "CAMPLANT")
+  expect_equal(nrow(pm_run(d0, sc3, duals = FALSE)$results$portfolio), 0)
+  # validation: cycles and bad shares are caught
+  bad <- rbind(ln, data.frame(link_id = "L2", downstream = "CAM", input = "CELL", note = "", intensity = 1, partner_china_share = 1.5))
+  pr <- pm_validate(pm_tiny(list(iv), caps = caps, disruptions = cut, chain_links = bad))
+  expect_true(any(grepl("cycle", pr$problem))); expect_true(any(grepl("partner_china_share", pr$problem)))
+})
+
+test_that("chain links: an 'embedded' disruption row lets partners keep their adversary-sourced inputs", {
+  skip_if_not_installed("Rglpk")
+  cap <- function(id, dom, par, adv) data.frame(capability_id = id, label = id, family = "f", tech_id = "", stage_id = "", aib_posture = "", strategic_choice = "",
+                                                 unit = "u", evidence_quality = "none", param_status = "synthetic", source_ids = "", demand_target = 100,
+                                                 baseline_domestic = dom, baseline_partner = par, baseline_adversary = adv, demand_sensitive = FALSE)
+  cut <- data.frame(disruption_id = "USONLY", capability_id = "*", source_class = c("adversary", "embedded"), note = "", survival = c(0, 1))
+  ln <- data.frame(link_id = "L1", downstream = "CELL", input = "CAM", note = "", intensity = 1, partner_china_share = 0.5)
+  d <- pm_tiny(list(pm_tiny_iv("X", cap = "CAM")), caps = rbind(cap("CELL", 0, 100, 0), cap("CAM", 0, 0, 100)), disruptions = cut, chain_links = ln)
+  sc <- pm_sc(budget = 0, security = list(disruptions = "USONLY", resilience_years = 2027, floors = list(default = 0)),
+              objective = list(type = "max_resilience", capabilities = "CELL"))
+  expect_equal(pm_run(d, sc, duals = FALSE)$results$totals$coverage_min, 1, tolerance = 1e-6)    # partner cells unaffected
+  d$disruptions$survival[2] <- 0
+  expect_equal(pm_run(d, sc, duals = FALSE)$results$totals$coverage_min, 0.5, tolerance = 1e-6)  # partners lose their China half
+})

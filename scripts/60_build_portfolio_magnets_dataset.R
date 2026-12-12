@@ -87,7 +87,7 @@ base_row <- function(id, label, n, extra) utils::modifyList(list(
   production_incentive_annual = 0, price_floor_expected_annual = 0, price_floor_tail_annual = 0, tax_expenditure_annual = n$tax,
   procurement_incremental_annual = n$cfd, admin_annual = 1, tariff_revenue_annual = 0, econ_benefit_pv = 0, resource_cost_pv = n$res, emissions_mt = 0,
   jobs = 0, afford_pv = 0, competitive_share = 0, partner_benefit_pv = NA, partner_fiscal_pv = NA, partner_outside_pv = NA, partner_credibility = NA,
-  n_tranches = 1, tranche_decay = 1, institution_load = 1, learning = TRUE, tranche_cost_mult = "",
+  n_tranches = 1, tranche_decay = 1, institution_load = 1, learning = TRUE, tranche_cost_mult = "", tax_years = 6,   # 45X years, not the CfD's 15
   p_invest = n$d$p_invest_policy, strike_usd_t = n$strike), extra)
 programme <- function(id, label_fmt, plant0, n_max, lpo, us_share = 1, offtake = 1, us_45x = TRUE, cross = TRUE, extra = list()) {
   ns <- lapply(seq_len(n_max), function(k) {

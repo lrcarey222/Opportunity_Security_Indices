@@ -17,6 +17,7 @@
 #   infeasibility.csv          unmet requirements (shortfall) for every infeasible scenario
 #   eligibility.csv            per scenario x intervention: eligible, reason excluded
 #   interactions.csv           complementarities / conflicts active in each scenario's portfolio
+#   stage_coverage.csv         trusted supply and share of demand by stage, disruption and resilience year (after chain links)
 #   frontier_*.csv, interoperability_dividend.csv, robustness.csv, marginal_values.csv, institutional_feasibility.csv
 #   run_manifest.json          inputs hash, git commit, solver, timestamps
 #   charts/*.png
@@ -56,7 +57,7 @@ status <- if (identical(cfg$dataset, "synthetic")) "synthetic" else "pilot"
 wcsv <- function(x, name) utils::write.csv(x, file.path(out_dir, name), row.names = FALSE, na = "")
 
 # ---- combined scenarios ----
-summ <- list(); fy <- list(); fc <- list(); capy <- list(); inf <- list(); elig <- list(); ixs <- list(); runs <- list()
+summ <- list(); fy <- list(); fc <- list(); capy <- list(); inf <- list(); elig <- list(); ixs <- list(); covs <- list(); runs <- list()
 for (s in names(cfg$scenarios)) {
   sc <- pm_compose_scenario(cfg, s)
   r <- pm_run(data, sc, duals = TRUE); runs[[s]] <- r
@@ -71,13 +72,14 @@ for (s in names(cfg$scenarios)) {
     if (nrow(res$fiscal_by_category)) fc[[s]] <- cbind(scenario = s, res$fiscal_by_category)
     capy[[s]] <- cbind(scenario = s, res$capacity)
     if (nrow(res$interactions)) ixs[[s]] <- cbind(scenario = s, res$interactions)
+    if (nrow(res$coverage)) covs[[s]] <- cbind(scenario = s, res$coverage)
   } else if (nrow(r$diagnosis)) inf[[s]] <- cbind(scenario = s, r$diagnosis)
   cat(sprintf("%-28s %s\n", s, r$status))
 }
 bind <- function(l) if (length(l)) do.call(rbind, l) else data.frame()
 wcsv(bind(summ), "scenario_summary.csv"); wcsv(bind(fy), "fiscal_by_year.csv"); wcsv(bind(fc), "fiscal_by_category.csv")
 wcsv(bind(capy), "capacity_by_year.csv"); wcsv(bind(inf), "infeasibility.csv"); wcsv(bind(elig), "eligibility.csv")
-wcsv(bind(ixs), "interactions.csv")
+wcsv(bind(ixs), "interactions.csv"); wcsv(bind(covs), "stage_coverage.csv")
 inst <- pm_institutional_table(data); wcsv(inst, "institutional_feasibility.csv")
 
 save_chart <- function(p, name, w = 9, h = 5.5) ggplot2::ggsave(file.path(out_dir, "charts", name), p, width = w, height = h, dpi = 150, bg = "white")

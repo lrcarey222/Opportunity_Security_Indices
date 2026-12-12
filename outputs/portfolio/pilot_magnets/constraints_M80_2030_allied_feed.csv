@@ -236,5 +236,5 @@
 "inst_starts[DOE_LPO,2031]","institution","<=",3,0,3,FALSE,0
 "inst_starts[DOE_LPO,2032]","institution","<=",3,0,3,FALSE,0
 "inst_starts[DOE_LPO,2033]","institution","<=",3,0,3,FALSE,0
-"resilience[US_REE_MAG,ADV_CUTOFF,2030]","resilience",">=",5.134,7.425,2.291,FALSE,0
-"resilience[US_REE_MAG,ADV_FEED,2030]","resilience",">=",6.166,6.6825,0.5165,FALSE,0
+"resilience[US_REE_MAG,ADV_CUTOFF,2030]","resilience",">=",5.134,8.1,2.966,FALSE,0
+"resilience[US_REE_MAG,ADV_FEED,2030]","resilience",">=",6.166,7.29,1.124,FALSE,0

@@ -53,8 +53,18 @@ pm_run <- function(data, sc, duals = TRUE) {
     res$diagnosis <- pm_diagnose(data, sc)
     return(res)
   }
+  # max_resilience is lexicographic: best coverage first, then the cheapest portfolio that keeps it (a tie-break weight
+  # in one objective falls below GLPK's tolerance and leaves unneeded spending in the reported portfolio)
+  if (!is.na(model$mvar) && sol$status == "optimal") {
+    m2 <- model; m2$obj <- numeric(length(model$obj)); fe <- model$expr$fiscal_pv
+    for (q in seq_along(fe$vars)) m2$obj[fe$vars[q]] <- m2$obj[fe$vars[q]] + fe$coefs[q]
+    m2$maximize <- FALSE
+    lb <- model$var$lb; lb[model$mvar] <- max(0, sol$x[model$mvar] - 1e-9)
+    s2 <- pm_solve_model(m2, lb = lb)
+    if (s2$status == "optimal") { attr(s2$status, "time_limited") <- isTRUE(attr(sol$status, "time_limited")) || isTRUE(attr(s2$status, "time_limited")); sol <- s2; res$solution <- s2 }
+  }
   res$time_limited <- isTRUE(attr(sol$status, "time_limited"))
-  res$results <- pm_extract(model, sol$x)
+  res$results <- pm_extract(model, sol$x, x_cov = pm_flow_max(model, sol$x))
   res$constraints <- pm_constraint_report(model, sol$x, duals = duals)
   res
 }
@@ -94,8 +104,22 @@ pm_constraint_report <- function(model, x, duals = TRUE, tol = 1e-6) {
   rep
 }
 
-# Extract portfolio, fiscal and outcome tables from a solution vector.
-pm_extract <- function(model, x) {
+# Chain flows (e, y) are only as large as the optimum needs. For reporting stage coverage, hold the chosen portfolio
+# (integers, compacts, the coverage level m) fixed and maximise the flows the trusted inputs allow (one LP).
+pm_flow_max <- function(model, x) {
+  fv <- model$flow_vars %||% integer(0)
+  if (!length(fv)) return(x)
+  lb <- model$var$lb; ub <- model$var$ub; int <- model$var$type == "I"
+  lb[int] <- x[int]; ub[int] <- x[int]
+  if (!is.na(model$mvar)) lb[model$mvar] <- x[model$mvar] * (1 - 1e-9)
+  m2 <- model; m2$obj <- numeric(length(model$obj)); m2$obj[fv] <- 1; m2$maximize <- TRUE
+  lp <- try(pm_solve_model(m2, lb = lb, ub = ub, types = rep("C", length(lb))), silent = TRUE)
+  if (inherits(lp, "try-error") || lp$status != "optimal") return(x)
+  lp$x
+}
+
+# Extract portfolio, fiscal and outcome tables from a solution vector (x_cov: solution used for stage coverage).
+pm_extract <- function(model, x, x_cov = x) {
   Z <- model$Z; yrs <- model$years; iv <- model$data$interventions
   zval <- x[Z$var]
   on <- zval > 1e-6
@@ -151,8 +175,15 @@ pm_extract <- function(model, x) {
     data.frame(interaction_id = model$interactions$interaction_id[we$p], type = model$interactions$type[we$p], active = x[we$var] > 0.5)
   } else data.frame(interaction_id = character(0), type = character(0), active = logical(0))
   compacts_on <- if (length(model$Cv)) data.frame(compact_id = model$compacts$compact_id, adopted = x[model$Cv] > 0.5) else data.frame(compact_id = character(0), adopted = logical(0))
+  # trusted supply by stage under each disruption and resilience year (after chain material balance, if any)
+  cov <- if (length(model$stage_cov)) do.call(rbind, lapply(model$stage_cov, function(sc) {
+    v <- sum(sc$expr$coefs * x_cov[sc$expr$vars]) + sc$expr$const
+    data.frame(capability_id = sc$capability_id, disruption = sc$disruption, year = sc$year, trusted_supply = v, demand = sc$demand,
+               coverage = if (sc$demand > 0) v / sc$demand else NA)
+  })) else data.frame(capability_id = character(0), disruption = character(0), year = numeric(0), trusted_supply = numeric(0), demand = numeric(0), coverage = numeric(0))
+  rownames(cov) <- NULL
   list(portfolio = port, fiscal_by_year = fiscal_year, fiscal_by_category = fiscal_cat, capacity = do.call(rbind, capr),
-       totals = totals, interactions = interactions_on, compacts = compacts_on, eligibility = model$eligibility)
+       totals = totals, interactions = interactions_on, compacts = compacts_on, eligibility = model$eligibility, coverage = cov)
 }
 
 # Exhaustive enumeration for tiny instances (validation only): every start-year choice (or none) per eligible

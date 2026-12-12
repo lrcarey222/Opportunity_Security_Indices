@@ -162,6 +162,9 @@ pm_profile <- function(r, t, sc, k = 1) {
   )
   supp_yr <- op_age >= 0 & op_age < sup
   pr <- ifelse(supp_yr, pmin(1, (op_age + 1) / R), 0)
+  # tax expenditure (e.g. 45X) runs for tax_years when set (optional column), not for the whole support period
+  ty <- suppressWarnings(as.numeric(r$tax_years %||% NA)); if (is.na(ty)) ty <- sup
+  pr_tax <- ifelse(op_age >= 0 & op_age < ty, pmin(1, (op_age + 1) / R), 0)
   ann <- c(
     production_incentive = pm_num0(r$production_incentive_annual),
     price_floor = pm_num0(r$price_floor_expected_annual) * pm_num0(ec$price_floor_mult %||% 1),
@@ -171,7 +174,7 @@ pm_profile <- function(r, t, sc, k = 1) {
   adm <- ifelse(years >= t & (years < t + max(1, L) + max(sup, 0) | (sup == 0 & years < t + max(1, L))), pm_num0(r$admin_annual), 0)
   by_cat <- matrix(0, n, 0)
   for (nm in names(up)) by_cat <- cbind(by_cat, stats::setNames(data.frame(ifelse(build, up[[nm]] / nb_full, 0)), nm))
-  for (nm in names(ann)) by_cat <- cbind(by_cat, stats::setNames(data.frame(ann[[nm]] * pr), nm))
+  for (nm in names(ann)) by_cat <- cbind(by_cat, stats::setNames(data.frame(ann[[nm]] * (if (nm == "tax_expenditure") pr_tax else pr)), nm))
   by_cat <- by_cat * cm
   by_cat <- cbind(by_cat, admin = adm)
   by_cat <- as.matrix(by_cat)
@@ -188,6 +191,8 @@ pm_profile <- function(r, t, sc, k = 1) {
   exposure <- pm_num0(r$loan_face) + pm_num0(r$guarantee_exposure) + pm_num0(r$equity_gross) + pm_num0(r$price_floor_tail_annual) * sup
   list(
     capacity = cap, fiscal = fiscal, fiscal_by_cat = by_cat, tariff = tariff * sgn,
+    # budget-scored spending: fiscal minus categories the scenario keeps off the budget (e.g. uncapped 45X entitlement)
+    budget_fiscal = fiscal - rowSums(by_cat[, intersect(colnames(by_cat), unlist(sc$fiscal$budget_excludes)), drop = FALSE]),
     fiscal_pv = sum(fiscal * disc),
     exposure = exposure * decay * cm * sgn,            # each tranche is a further plant/programme step with its own financing
     econ_pv = pm_num0(r$econ_benefit_pv) * lm * mult,

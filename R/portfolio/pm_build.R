@@ -34,10 +34,11 @@ pm_plant_numbers <- function(p, pol, cfp, ctx, us_share = 1, offtake_share = 1, 
   sc <- ctx$scale %||% 1e6
   cfd <- if (off > 0) max(0, s - ctx$market) * out * off * d$p_invest_policy / sc else 0
   tax <- if (us_45x) (pol$production_incentive %||% (x45_share * p$var_cost)) * out * d$p_invest_policy / sc else 0
-  list(d = d, cap = out * d$p_invest_policy * offtake_share / (ctx$unit_div %||% 1), cfd = us_share * cfd, tax = us_share * tax,
+  ty <- if (us_45x) (pol$incentive_years %||% 6) else 0
+  list(d = d, cap = out * d$p_invest_policy * offtake_share / (ctx$unit_div %||% 1), cfd = us_share * cfd, tax = us_share * tax, tax_years = ty,
        loan = us_share * d$loan_face / sc, grant = us_share * d$grant / sc, res = us_share * max(0, -d$net_national_value_pv) / sc,
        strike = if (off > 0) s else NA,
-       pv = us_share * (d$grant / sc + d$loan_face / sc * d$credit_subsidy_rate + cfd * sum(1.03^-(1:15)) + tax * sum(1.03^-(1:6))))
+       pv = us_share * (d$grant / sc + d$loan_face / sc * d$credit_subsidy_rate + cfd * sum(1.03^-(1:15)) + tax * sum(1.03^-seq_len(ty))))
 }
 
 pm_row <- function(id, label, n, ctx, extra = list()) utils::modifyList(list(
@@ -51,12 +52,12 @@ pm_row <- function(id, label, n, ctx, extra = list()) utils::modifyList(list(
   production_incentive_annual = 0, price_floor_expected_annual = 0, price_floor_tail_annual = 0, tax_expenditure_annual = n$tax,
   procurement_incremental_annual = n$cfd, admin_annual = 1, tariff_revenue_annual = 0, econ_benefit_pv = 0, resource_cost_pv = n$res, emissions_mt = 0,
   jobs = 0, afford_pv = 0, competitive_share = 0, partner_benefit_pv = NA, partner_fiscal_pv = NA, partner_outside_pv = NA, partner_credibility = NA,
-  n_tranches = 1, tranche_decay = 1, institution_load = 1, learning = TRUE, tranche_cost_mult = "",
+  n_tranches = 1, tranche_decay = 1, institution_load = 1, learning = TRUE, tranche_cost_mult = "", tax_years = n$tax_years %||% NA,
   p_invest = n$d$p_invest_policy, strike_usd_t = n$strike), extra)
 
 # Fixed-number row (committed pipelines, offtake reservations, stockpiles): n built from plain values.
 pm_fixed_numbers <- function(cap, annual = 0, res = 0, loan = 0, grant = 0, tax = 0) list(d = list(additionality = 1, credit_subsidy_rate = 0, p_invest_policy = 1),
-  cap = cap, cfd = annual, tax = tax, loan = loan, grant = grant, res = res, strike = NA)
+  cap = cap, cfd = annual, tax = tax, tax_years = NA, loan = loan, grant = grant, res = res, strike = NA)
 
 # CfD programme of up to n_max plants: strike and support recomputed per plant with cross-plant learning (when cross = TRUE).
 # lpo_fun/cfp_fun(p) return the policy lists for the plant; us_45x = FALSE for plants abroad.

@@ -76,6 +76,14 @@ The decision unit is a **policy intervention or package applied to one capabilit
 11. Compacts. A member must start if its compact is adopted: Σ_t z_{it1} ≥ c_m. A joint-delivery package needs an adopted compact. Partner participation: Σ (partner benefit − partner fiscal) z ≥ partner outside option × c_m.
 12. Interaction linearisation: w ≤ active_a, w ≤ active_b, w ≥ active_a + active_b − 1. Conflicts are therefore charged whenever both members are chosen.
 13. Epsilon constraints, all optional: net value ≥ ε, fiscal PV ≤ ε, emissions ≥ ε, affordability cost ≤ ε, jobs ≥ ε, competitive capacity ≥ ε.
+14. Supply-chain links (optional table `chain_links`: downstream c, input u, intensity a, partner China share h). For each linked c, disruption d and resilience year, continuous variables replace c's supply in constraint 10:
+    - e_c ≤ surviving domestic supply of c;
+    - y_c ≤ surviving partner and sourcing supply P_c;
+    - for each input u: a·y_c − x_{c,u} ≤ a·(1 − h·(1 − s_d(u, embedded)))·P_c, where x is US backfill of partners;
+    - material balance on each input: Σ_c a·e_c + Σ_c x_{c,u} ≤ trusted supply of u (itself built the same way if u has inputs).
+    - Trusted supply of c is then e_c + y_c + stockpile and other direct supply.
+    Without backfill, partner output is limited by its most China-dependent input (min-over-inputs). The `embedded` source class sets the survival of partners' Chinese inputs separately from the adversary's direct supply; for example, survival 1 when China cuts off the US only. Reported stage coverage (`stage_coverage.csv`) comes from a second LP that holds the chosen portfolio fixed and maximises e and y.
+15. Committed capacity: an intervention with instruments `existing_policy` is not a choice. It gets one start at its earliest year, fixed on.
 
 **Objectives.** These are alternatives, never mixed silently:
 - `max_net_value`: maximise Σ V z + interaction value − compact coordination cost.
@@ -83,7 +91,9 @@ The decision unit is a **policy intervention or package applied to one capabilit
 - `max_resilience`: maximise m, where m × demand_c ≤ available supply for every required c, d and y (a maximin coverage).
 - `weighted`: user weights over normalised metrics. Labelled **normative** in configuration and outputs.
 
-Every objective carries a tie-break of 10⁻⁶ on fiscal cost, so with equal value the cheaper portfolio, or none, wins.
+Every objective carries a tie-break of 10⁻⁶ on fiscal cost, so with equal value the cheaper portfolio, or none, wins. `max_resilience` is solved lexicographically: maximise m, then minimise fiscal PV with m held at its optimum. A tie-break weight alone falls below GLPK's tolerance.
+
+`demand_mult` may be one number or a list by capability (with `default`), for stages growing at different rates.
 
 **Pareto exploration** uses the epsilon-constraint method: `pm_frontier_epsilon()`, the cost-of-resilience curve `pm_frontier_resilience()` and the budget-value curve `pm_frontier_budget()`. No single weight vector is privileged.
 
@@ -95,7 +105,8 @@ Every objective carries a tie-break of 10⁻⁶ on fiscal cost, so with equal va
 
 Budget-scored cost per year (`pm_profile()`):
 - Upfront, spread over build years: grant + gross equity × (1 − expected recovery) + loan face × credit subsidy rate + guarantee exposure × expected loss rate.
-- Annual, during the support period and scaled by ramp-up: production incentive + expected price-floor payments + tax expenditure + incremental procurement cost.
+- Annual, during the support period and scaled by ramp-up: production incentive + expected price-floor payments + incremental procurement cost. Tax expenditure (45X) runs for `tax_years` when that optional column is set, not for the whole support period. The 2026-12-12 fix stopped 45X being counted for the 15 years of a CfD.
+- A scenario can keep categories off the budget rows with `fiscal: {budget_excludes: [tax_expenditure]}`. 45X is an uncapped entitlement, not appropriated money. Excluded categories are still counted in fiscal PV.
 - Administration, from the start year through the support period.
 
 Reported separately and never added to budget cost: loan face value, guarantee exposure, gross equity, price-floor tail liability (p95), and tariff revenue. Tariff revenue nets against cost only if `count_tariff_revenue: true`.

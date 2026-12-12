@@ -2,6 +2,8 @@
 
 **PROVISIONAL.** This is the same pipeline as graphite ([GRAPHITE_FRONTIER.md](GRAPHITE_FRONTIER.md)), applied to NdFeB permanent magnets (`US_REE_MAG`). Inputs and judgements are in `config/portfolio/pilot_us/magnet_plants.yml`, tagged `[S]` sourced, `[D]` derived and `[J]` judgement. The dataset builder is `scripts/60_build_portfolio_magnets_dataset.R`; the scenarios are in `config/portfolio/scenarios_pilot_magnets.yml`. Outputs are in `outputs/portfolio/pilot_magnets*` and `outputs/portfolio/pilot_us/magnets/`.
 
+> **2026-12-12 correction.** The 45X tax cost of CfD plants is now counted for 45X's own years (6), not for the 15-year CfD. All `pilot_magnets*` datasets were rebuilt and rerun. The consumption-basis costs fell by about 3% ($7.2–11.3bn to $7.0–10.9bn); direct-use results are unchanged within $10m. The tables below keep the earlier values. Magnet 45X eligibility under P.L. 119-21 has not been reviewed.
+
 ## Inputs
 
 | Input | Value | Basis |

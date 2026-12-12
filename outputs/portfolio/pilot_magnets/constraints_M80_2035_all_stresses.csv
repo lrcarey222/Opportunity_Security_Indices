@@ -170,8 +170,8 @@
 "tranche[z[MAG_STOCKPILE,2032,10]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[MAG_STOCKPILE,2032,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[MAG_STOCKPILE,2032,12]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[MAG_STOCKPILE,2033,2]]","tranche","<=",0,-0.453608,0.453608,FALSE,0
-"tranche[z[MAG_STOCKPILE,2033,3]]","tranche","<=",0,-0.546392,0.546392,FALSE,0
+"tranche[z[MAG_STOCKPILE,2033,2]]","tranche","<=",0,-0.453607999999999,0.453607999999999,FALSE,0
+"tranche[z[MAG_STOCKPILE,2033,3]]","tranche","<=",0,-0.546392000000001,0.546392000000001,FALSE,0
 "tranche[z[MAG_STOCKPILE,2033,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[MAG_STOCKPILE,2033,5]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[MAG_STOCKPILE,2033,6]]","tranche","<=",0,0,0,TRUE,0
@@ -238,4 +238,4 @@
 "inst_starts[DOE_LPO,2033]","institution","<=",3,0,3,FALSE,0
 "resilience[US_REE_MAG,ADV_CUTOFF,2035]","resilience",">=",6.217392,9.646392,3.429,FALSE,0
 "resilience[US_REE_MAG,ADV_FEED,2035]","resilience",">=",7.249392,8.836392,1.587,FALSE,0
-"resilience[US_REE_MAG,HREE_CUTOFF,2035]","resilience",">=",7.216392,7.216392,-8.88178419700125e-16,TRUE,41.9635586016933
+"resilience[US_REE_MAG,HREE_CUTOFF,2035]","resilience",">=",7.216392,7.216392,0,TRUE,41.9635586016933

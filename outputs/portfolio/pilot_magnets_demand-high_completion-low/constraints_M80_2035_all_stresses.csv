@@ -170,12 +170,12 @@
 "tranche[z[MAG_STOCKPILE,2032,10]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[MAG_STOCKPILE,2032,11]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[MAG_STOCKPILE,2032,12]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[MAG_STOCKPILE,2033,2]]","tranche","<=",0,-0.0976176000000001,0.0976176000000001,FALSE,0
+"tranche[z[MAG_STOCKPILE,2033,2]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[MAG_STOCKPILE,2033,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[MAG_STOCKPILE,2033,4]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[MAG_STOCKPILE,2033,5]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[MAG_STOCKPILE,2033,6]]","tranche","<=",0,0,0,TRUE,0
-"tranche[z[MAG_STOCKPILE,2033,7]]","tranche","<=",0,-0.9023824,0.9023824,FALSE,0
+"tranche[z[MAG_STOCKPILE,2033,6]]","tranche","<=",0,-0.488088,0.488088,FALSE,0
+"tranche[z[MAG_STOCKPILE,2033,7]]","tranche","<=",0,-0.511912,0.511912,FALSE,0
 "tranche[z[MAG_STOCKPILE,2033,8]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[MAG_STOCKPILE,2033,9]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[MAG_STOCKPILE,2033,10]]","tranche","<=",0,0,0,TRUE,0

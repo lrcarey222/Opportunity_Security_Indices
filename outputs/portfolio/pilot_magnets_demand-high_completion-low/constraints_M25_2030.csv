@@ -1,6 +1,6 @@
 "constraint","group","dir","rhs","activity","slack","binding","lp_dual_fixed_integers"
-"one_start[MAG_COMMITTED_MP_DOD]","one_start","<=",1,0,1,FALSE,0
-"one_start[MAG_COMMITTED_EVAC]","one_start","<=",1,0,1,FALSE,0
+"one_start[MAG_COMMITTED_MP_DOD]","one_start","<=",1,1,0,TRUE,0
+"one_start[MAG_COMMITTED_EVAC]","one_start","<=",1,1,0,TRUE,0
 "one_start[MAG_DOM_LPO]","one_start","<=",1,0,1,FALSE,0
 "one_start[MAG_DOM_CFD]","one_start","<=",1,0,1,FALSE,0
 "one_start[MAG_STOCKPILE]","one_start","<=",1,0,1,FALSE,0
@@ -236,4 +236,4 @@
 "inst_starts[DOE_LPO,2031]","institution","<=",3,0,3,FALSE,0
 "inst_starts[DOE_LPO,2032]","institution","<=",3,0,3,FALSE,0
 "inst_starts[DOE_LPO,2033]","institution","<=",3,0,3,FALSE,0
-"resilience[US_REE_MAG,ADV_CUTOFF,2030]","resilience",">=",-0.11,0,0.11,FALSE,0
+"resilience[US_REE_MAG,ADV_CUTOFF,2030]","resilience",">=",-0.11,5.4,5.51,FALSE,0

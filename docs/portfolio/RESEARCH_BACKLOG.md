@@ -23,6 +23,10 @@ The backlog is ordered by expected effect on what the model selects, divided by 
 | P15 | Production-network layer: BEA input-output and import matrices, OECD ICIO | Network effects beyond explicit dependencies | BEA / OECD downloads | L | `network_dependencies` |
 | P16 | Regional geography: clusters, interconnection headroom, workforce | Resource constraints (`resources`) | Electro-Industrial-Geos `cluster_index.csv`, LBNL queue, QCEW | M | `resources` |
 | P17 | Historical backtest: 2022–2025 IRA/IIJA manufacturing support vs CIM outcomes | Validates investment response and additionality | CIM facility metadata + federal spending tracker | L | validation |
+| P18 | US LFP demand: EV LFP share, storage GWh and duration, 2030–35 | LFP is about $14bn of the $16bn cost of 80% trusted cells; the EV share (20%/30%) and the 3.8 h duration are judgements | S&P / Benchmark NA chemistry outlook, EIA-860 storage, LBNL; a `--demand=low` run | S | battery chain demand |
+| P19 | Electrolyte (LiPF6), separators, copper foil, Ni/Co sulphates and FePO4 as chain inputs | Possibly binding untraced Chinese inputs for partner and US cells | Comtrade + company capacity; add as `chain_links` rows | M | chain links |
+| P20 | Partner supply to the US by plant (Korean/Japanese/Canadian pCAM, NMC and LFP cathode to US cell plants) | Partner baselines are judgement (85 / 140 / 65 kt) | Company filings, US 3824.99 imports by partner, supply contracts | M | baselines |
+| P21 | Cost of meeting the 45X material-assistance thresholds (60% → 85%) for US CfD plants | The model assumes compliant inputs at no extra cost | Treasury safe-harbour tables (due end-2026); input price premia | M | CfD strikes |
 
 Engineering backlog:
 - **Solver availability:** add Rglpk, or the `highs` R package, to the CI package list so the solver tests run in CI.

@@ -1,5 +1,8 @@
 "capability_id","label","family","tech_id","stage_id","aib_posture","strategic_choice","unit","evidence_quality","param_status","source_ids","demand_target","baseline_domestic","baseline_partner","baseline_adversary","demand_sensitive","baseline_scales_with_demand"
-"US_LI_CHEM","Battery-grade lithium chemicals (kt LCE)","batteries","Batteries","Refining","partner","partner","kt LCE/yr","low","estimated","EV-IEA-CM2026;EV-GCIM-CAP;EV-COMTRADE-BAT",183.3,59.5,16,107.8,TRUE,FALSE
-"US_CATHODE","Cathode active material (kt CAM)","batteries","Batteries","Refining","catch_up","catch_up","kt/yr","low","estimated","EV-IEA-GEVO2026-PDF;EV-BATPAC6",529,158.7,238.1,132.3,TRUE,TRUE
-"US_GRAPHITE","Battery-grade graphite (kt AAM)","batteries","Batteries","Refining","secure","secure","kt/yr","low","estimated","EV-BATPAC6;EV-COMTRADE-GRA",316.5,14.7,73.8,228,TRUE,FALSE
-"US_CELLS","Lithium-ion cells (GWh)","batteries","Batteries","Assembly","preserve","preserve","GWh/yr","low","estimated","EV-IEA-GEVO2026-PDF;EV-COMTRADE-BAT",340,272,17,51,TRUE,TRUE
+"US_LI_CHEM","Battery-grade lithium chemicals (kt LCE)","batteries","Batteries","Refining","partner","partner","kt LCE/yr","low","estimated","EV-BAT-PIPELINE-2026;EV-COMTRADE-BAT;EV-LI-OWNERSHIP",179.78,76,16,87.78,TRUE,FALSE
+"US_PCAM","NMC precursor (pCAM) for US cathode plants (kt)","batteries","Batteries","Refining","catch_up","catch_up","kt/yr","low","estimated","EV-BAT-PIPELINE-2026;EV-PCAM-LFP;EV-BAT-CHINA-CONTENT",72.29,7.6,85,0,TRUE,FALSE
+"US_CAM_NMC","NMC/NCA cathode active material (kt)","batteries","Batteries","Components","catch_up","catch_up","kt/yr","low","estimated","EV-BAT-PIPELINE-2026;EV-PCAM-LFP;EV-BATPAC6",256.26,74.6,140,41.66,TRUE,FALSE
+"US_CAM_LFP","LFP cathode active material (kt)","batteries","Batteries","Components","catch_up","catch_up","kt/yr","low","estimated","EV-BAT-PIPELINE-2026;EV-PCAM-LFP;EV-BATPAC6",339.38,4.6,65,269.78,TRUE,FALSE
+"US_GRAPHITE","Battery-grade graphite (kt AAM)","batteries","Batteries","Components","secure","secure","kt/yr","low","estimated","EV-BAT-PIPELINE-2026;EV-BATPAC6;EV-COMTRADE-GRA",327.5,28,73.8,225.7,TRUE,FALSE
+"US_CELLS_NMC","NMC/NCA lithium-ion cells (GWh)","batteries","Batteries","Assembly","preserve","preserve","GWh/yr","low","estimated","EV-BAT-PIPELINE-2026;EV-IEA-GEVO-US-OUTLOOK",182,163.8,9.1,9.1,TRUE,TRUE
+"US_CELLS_LFP","LFP lithium-ion cells (GWh)","batteries","Batteries","Assembly","catch_up","catch_up","GWh/yr","low","estimated","EV-BAT-PIPELINE-2026;EV-PCAM-LFP;EV-IEA-GEVO-US-OUTLOOK",158,81.2,5,71.8,TRUE,FALSE

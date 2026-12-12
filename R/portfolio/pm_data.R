@@ -54,6 +54,12 @@ pm_schema <- function() {
     compacts = list(
       chr = c("compact_id", "partner_country", "members", "note"),
       num = c("coordination_cost_pv", "coordination_fiscal_annual", "partner_outside_pv")
+    ),
+    # supply-chain links (optional): one unit of `downstream` needs `intensity` units of `input`; partner makers of
+    # `downstream` take `partner_china_share` of that input from the adversary (embedded content)
+    chain_links = list(
+      chr = c("link_id", "downstream", "input", "note"),
+      num = c("intensity", "partner_china_share")
     )
   )
 }
@@ -71,6 +77,7 @@ pm_coerce <- function(data) {
     d <- data[[tb]]
     if (is.null(d)) { data[[tb]] <- pm_empty_table(tb); next }
     if (tb == "interventions" && !"tranche_cost_mult" %in% names(d)) d$tranche_cost_mult <- ""   # optional column
+    if (tb == "interventions") d$tax_years <- if ("tax_years" %in% names(d)) suppressWarnings(as.numeric(d$tax_years)) else rep(NA_real_, nrow(d))   # optional: years of tax expenditure
     if (tb == "capabilities") d$baseline_scales_with_demand <- if ("baseline_scales_with_demand" %in% names(d))
       toupper(as.character(d$baseline_scales_with_demand)) %in% c("TRUE", "T", "1") else rep(FALSE, nrow(d))   # optional column
     s <- sch[[tb]]
@@ -123,6 +130,14 @@ pm_validate <- function(data, require_complete = TRUE) {
   for (i in which(!data$interactions$type %in% c("complement", "conflict", "shared_infrastructure", "learning", "substitute_partial"))) {
     add("interactions", data$interactions$interaction_id[i], paste("bad type", data$interactions$type[i]))
   }
+  ln <- data$chain_links
+  if (!is.null(ln) && nrow(ln)) {
+    for (i in which(!ln$downstream %in% cap$capability_id | !ln$input %in% cap$capability_id)) add("chain_links", ln$link_id[i], "unknown capability")
+    for (i in which(is.na(ln$intensity) | ln$intensity <= 0)) add("chain_links", ln$link_id[i], "intensity must be > 0")
+    for (i in which(is.na(ln$partner_china_share) | ln$partner_china_share < 0 | ln$partner_china_share > 1)) add("chain_links", ln$link_id[i], "partner_china_share outside [0, 1]")
+    if (anyDuplicated(paste(ln$downstream, ln$input))) add("chain_links", "", "duplicate downstream-input pair")
+    if (length(pm_chain_order(ln)) < length(unique(c(ln$downstream, ln$input)))) add("chain_links", "", "links contain a cycle")
+  }
   if (any(!data$disruptions$survival >= 0 | !data$disruptions$survival <= 1, na.rm = TRUE)) add("disruptions", "", "survival outside [0, 1]")
   rng <- c("additionality", "additionality_low", "additionality_high", "credit_subsidy_rate", "expected_loss_rate",
            "equity_recovery_rate", "competitive_share", "partner_credibility", "tranche_decay")
@@ -142,3 +157,14 @@ pm_validate <- function(data, require_complete = TRUE) {
 
 # Split semicolon lists.
 pm_split <- function(x) { v <- trimws(strsplit(x, ";", fixed = TRUE)[[1]]); v[nzchar(v)] }
+
+# Topological order of capabilities in the chain links (inputs before users); shorter than the node set if there is a cycle.
+pm_chain_order <- function(ln) {
+  nodes <- unique(c(ln$downstream, ln$input)); out <- character(0)
+  repeat {
+    free <- setdiff(nodes[!nodes %in% ln$downstream[!ln$input %in% out]], out)
+    if (!length(free)) break
+    out <- c(out, free)
+  }
+  out
+}

@@ -68,8 +68,8 @@ plant_numbers <- function(p, pol, cf_pol, credit = list(), us_share = 1, offtake
   out_t <- pm_project_cashflows(p, pol)$output
   off <- pol$offtake_share %||% 0; strike <- pol$offtake_price %||% 0
   cfd_m <- if (off > 0) max(0, strike - market) * out_t * off * d$p_invest_policy / 1e6 else 0
-  tax_m <- if (us_45x) 0.10 * p$var_cost * out_t * d$p_invest_policy / 1e6 else 0
-  disc15 <- sum(1.03^-(1:15)); disc6 <- sum(1.03^-(1:6))
+  tax_m <- if (us_45x) (pol$production_incentive %||% 0) * out_t * d$p_invest_policy / 1e6 else 0   # 45X rate from the package (current law)
+  disc15 <- sum(1.03^-(1:15)); disc6 <- sum(1.03^-seq_len(pc$packages$counterfactual$incentive_years))
   list(d = d, out_t = out_t, strike = if (off > 0) strike else NA,
        gross_capacity = out_t * d$p_invest_policy * offtake_share / 1000,
        grant = us_share * d$grant / 1e6, loan_face = us_share * d$loan_face / 1e6, credit_subsidy_rate = d$credit_subsidy_rate,
@@ -93,6 +93,7 @@ row_from <- function(id, label, n, extra = list()) {
     econ_benefit_pv = 0, resource_cost_pv = n$resource, emissions_mt = 0, jobs = 0, afford_pv = 0, competitive_share = 0,
     partner_benefit_pv = NA, partner_fiscal_pv = NA, partner_outside_pv = NA, partner_credibility = NA,
     n_tranches = 15, tranche_decay = 1, institution_load = 1, learning = TRUE, tranche_cost_mult = "",
+    tax_years = pc$packages$counterfactual$incentive_years,   # 45X runs for its own years, not the CfD's 15
     p_invest = n$d$p_invest_policy, p_invest_counterfactual = n$d$p_invest_counterfactual, strike_usd_t = n$strike)
   utils::modifyList(row, extra)
 }

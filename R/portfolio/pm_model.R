@@ -25,13 +25,21 @@ pm_survival <- function(data, d, cap_id, class, partner = "") {
   1
 }
 
+# Survival of the adversary's share of partners' inputs: the "embedded" row if the disruption has one, else the adversary's.
+pm_embedded_survival <- function(data, d, cap_id) {
+  ds <- data$disruptions
+  if (any(ds$disruption_id == d & ds$source_class == "embedded" & ds$capability_id %in% c(cap_id, "*"))) pm_survival(data, d, cap_id, "embedded")
+  else pm_survival(data, d, cap_id, "adversary")
+}
+
 pm_build_model <- function(data, sc, diagnose = FALSE) {
   data <- pm_apply_overrides(data, sc)
   years <- pm_years(sc); ny <- length(years)
   elig <- pm_eligibility(data, sc)
   iv <- data$interventions; capt <- data$capabilities
-  dm <- sc$economic$demand_mult %||% 1
-  demand <- stats::setNames(capt$demand_target * ifelse(capt$demand_sensitive, dm, 1), capt$capability_id)
+  # demand_mult: one number, or a list by capability with an optional default (stages growing at different rates)
+  dmf <- function(cid) { x <- sc$economic$demand_mult %||% 1; if (is.list(x)) as.numeric(x[[cid]] %||% x$default %||% 1) else as.numeric(x) }
+  demand <- stats::setNames(capt$demand_target * ifelse(capt$demand_sensitive, vapply(capt$capability_id, dmf, numeric(1)), 1), capt$capability_id)
 
   # ---- variables ----
   vn <- character(); vt <- character(); vlb <- numeric(); vub <- numeric()
@@ -41,12 +49,15 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
   for (i in which(elig$eligible)) {
     r <- iv[i, ]
     K <- max(1, ifelse(is.na(r$n_tranches), 1, r$n_tranches))
-    for (t in seq(max(years[1], r$earliest_start), last_start)) {
-      if (t > last_start) next
+    # committed existing-policy capacity (instruments "existing_policy") is not a choice: one start at its earliest year, fixed on
+    committed <- identical(r$instruments, "existing_policy")
+    t0 <- max(years[1], r$earliest_start)
+    for (t in if (committed) t0 else seq(t0, last_start)) {
+      if (t > last_start && !committed) next
       base <- NA
       for (k in seq_len(K)) {
         # With learning (falling cost per plant) the programme is non-convex: plants are whole units built in order.
-        v <- addvar(sprintf("z[%s,%d,%d]", r$intervention_id, t, k), if (k == 1 || pm_has_learning(r)) "I" else "C")
+        v <- addvar(sprintf("z[%s,%d,%d]", r$intervention_id, t, k), if (k == 1 || pm_has_learning(r)) "I" else "C", lb = if (committed) 1 else 0)
         if (k == 1) base <- v
         zrows[[length(zrows) + 1]] <- data.frame(var = v, i = i, id = r$intervention_id, t = t, k = k, base = base,
                                                  capability_id = r$capability_id, delivery = r$delivery,
@@ -59,8 +70,9 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
   X <- Z[Z$k == 1, , drop = FALSE]
   getp <- function(field) vapply(Z$var, function(v) prof[[v]][[field]], numeric(1))
   FY <- if (nrow(Z)) t(vapply(Z$var, function(v) prof[[v]]$fiscal, numeric(ny))) else matrix(0, 0, ny)
+  BY <- if (nrow(Z)) t(vapply(Z$var, function(v) prof[[v]]$budget_fiscal, numeric(ny))) else matrix(0, 0, ny)
   CY <- if (nrow(Z)) t(vapply(Z$var, function(v) prof[[v]]$capacity, numeric(ny))) else matrix(0, 0, ny)
-  if (ny == 1 && nrow(Z)) { FY <- matrix(FY, ncol = 1); CY <- matrix(CY, ncol = 1) }
+  if (ny == 1 && nrow(Z)) { FY <- matrix(FY, ncol = 1); CY <- matrix(CY, ncol = 1); BY <- matrix(BY, ncol = 1) }
   sc_fiscal_pv <- getp("fiscal_pv"); sc_exposure <- getp("exposure"); sc_econ <- getp("econ_pv"); sc_res <- getp("resource_pv")
   sc_em <- getp("emissions"); sc_jobs <- getp("jobs"); sc_aff <- getp("afford_pv"); sc_comp <- getp("competitive")
   sc_pben <- getp("partner_benefit"); sc_pfis <- getp("partner_fiscal")
@@ -132,12 +144,13 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
     }
     list(vars = vars, coefs = coefs)
   }
-  base_avail <- function(cid, surv_fun) {
+  base_avail <- function(cid, surv_fun, classes = c("domestic", "partner", "adversary")) {
     cr <- capt[capt$capability_id == cid, ]
     # share-based baselines (supply defined as a share of demand) grow with demand; absolute ones stay fixed
-    bm <- if (isTRUE(cr$baseline_scales_with_demand) && isTRUE(cr$demand_sensitive)) dm else 1
-    bm * (pm_num0(cr$baseline_domestic) * surv_fun("domestic", "") + pm_num0(cr$baseline_partner) * surv_fun("partner", "") +
-      pm_num0(cr$baseline_adversary) * surv_fun("adversary", ""))
+    bm <- if (isTRUE(cr$baseline_scales_with_demand) && isTRUE(cr$demand_sensitive)) dmf(cid) else 1
+    bm * (("domestic" %in% classes) * pm_num0(cr$baseline_domestic) * surv_fun("domestic", "") +
+      ("partner" %in% classes) * pm_num0(cr$baseline_partner) * surv_fun("partner", "") +
+      ("adversary" %in% classes) * pm_num0(cr$baseline_adversary) * surv_fun("adversary", ""))
   }
   # gateways: trusted capacity of a capability in the start year must reach a share of demand
   gw <- data$gateways
@@ -151,7 +164,7 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
   # budget
   bud <- pm_budget(sc)
   for (yy in seq_len(ny)) {
-    vars <- Z$var; coefs <- FY[, yy]
+    vars <- Z$var; coefs <- BY[, yy]
     for (m in seq_len(nrow(comp))) { vars <- c(vars, Cv[m]); coefs <- c(coefs, pm_num0(comp$coordination_fiscal_annual[m])) }
     addrow(sprintf("budget[%d]", years[yy]), "budget", vars, coefs, "<=", bud[yy], scale = max(bud[yy], 1))
   }
@@ -188,17 +201,64 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
     if (length(vars)) addrow(sprintf("resource[%s,%d]", res, years[yy]), "resource", vars, coefs, "<=", av, scale = max(av, 1))
   }
   # resilience requirements under each disruption scenario
+  # Trusted supply of a stage under disruption d. Without chain links it is every surviving source. With chain links
+  # (data$chain_links), domestic output e counts only what the trusted inputs can feed (material balance on each input's
+  # trusted supply), and partner output y only what partners can make without the adversary's share of their inputs,
+  # unless the US ships them trusted input (backfill x, drawn from the same pool). All of e, y, x are continuous.
+  links <- data$chain_links %||% pm_empty_table("chain_links")
   dis <- unlist(sc$security$disruptions); if (!length(dis)) dis <- "normal"
   ryears <- unlist(sc$security$resilience_years); ryears <- ryears[ryears %in% years]
   res_caps <- capt$capability_id[vapply(capt$capability_id, function(c) pm_floor(sc, c) > 0, logical(1))]
   if (obj_type == "max_resilience") res_caps <- unique(c(res_caps, unlist(sc$objective$capabilities) %||% capt$capability_id[capt$demand_target > 0]))
   if (obj_type == "max_resilience" && !length(ryears)) ryears <- years[ny]
-  for (cid in res_caps) for (d in dis) for (yr in ryears) {
+  par_cls <- c("partner", "sourcing", "joint")
+  stage_cov <- list(); pool <- list(); flow_vars <- integer(0)
+  only <- function(sf, keep) function(cls, pc) if (keep(cls)) sf(cls, pc) else 0
+  stage_expr <- function(cid, d, yr) {
+    key <- paste(cid, d, yr, sep = "|")
+    if (!is.null(stage_cov[[key]])) return(stage_cov[[key]]$expr)
     yy <- match(yr, years)
     sf <- function(cls, pc) pm_survival(data, d, cid, cls, pc)
-    ct <- cap_terms(cid, yy, sf); base <- base_avail(cid, sf); D <- demand[[cid]]; f <- pm_floor(sc, cid)
-    if (f > 0) addrow(sprintf("resilience[%s,%s,%d]", cid, d, yr), "resilience", ct$vars, ct$coefs, ">=", f * D - base, req = TRUE, scale = D)
-    if (!is.na(mvar) && cid %in% res_caps && D > 0) addrow(sprintf("coverage[%s,%s,%d]", cid, d, yr), "coverage", c(ct$vars, mvar), c(ct$coefs, -D), ">=", -base)
+    lk <- links[links$downstream == cid, , drop = FALSE]
+    if (!nrow(lk)) {
+      ct <- cap_terms(cid, yy, sf)
+      e <- list(vars = ct$vars, coefs = ct$coefs, const = base_avail(cid, sf))
+    } else {
+      dom <- cap_terms(cid, yy, only(sf, function(cls) cls == "domestic"))
+      par <- cap_terms(cid, yy, only(sf, function(cls) cls %in% par_cls))
+      dirc <- cap_terms(cid, yy, only(sf, function(cls) !cls %in% c("domestic", par_cls)))
+      bdom <- base_avail(cid, sf, "domestic"); bpar <- base_avail(cid, sf, "partner"); bdir <- base_avail(cid, sf, "adversary")
+      ev <- addvar(sprintf("e[%s,%s,%d]", cid, d, yr), "C", 0, Inf); yv <- addvar(sprintf("y[%s,%s,%d]", cid, d, yr), "C", 0, Inf)
+      flow_vars <<- c(flow_vars, ev, yv)
+      addrow(sprintf("chain_dom[%s,%s,%d]", cid, d, yr), "chain", c(ev, dom$vars), c(1, -dom$coefs), "<=", bdom)
+      addrow(sprintf("chain_par[%s,%s,%d]", cid, d, yr), "chain", c(yv, par$vars), c(1, -par$coefs), "<=", bpar)
+      for (q in seq_len(nrow(lk))) {
+        u <- lk$input[q]; a <- lk$intensity[q]
+        stage_expr(u, d, yr)   # make sure the input's pool exists
+        pool[[paste(u, d, yr, sep = "|")]] <<- rbind(pool[[paste(u, d, yr, sep = "|")]], data.frame(var = ev, coef = a))
+        # the adversary's share of partners' input is lost to the extent the adversary is cut off for that input
+        # source_class "embedded" sets this separately (e.g. 1 when China cuts off the US only and partners keep their inputs)
+        sh <- pm_num0(lk$partner_china_share[q]) * (1 - pm_embedded_survival(data, d, u))
+        if (sh > 0) {
+          xv <- addvar(sprintf("x[%s,%s,%s,%d]", cid, u, d, yr), "C", 0, Inf)
+          pool[[paste(u, d, yr, sep = "|")]] <<- rbind(pool[[paste(u, d, yr, sep = "|")]], data.frame(var = xv, coef = 1))
+          addrow(sprintf("chain_embedded[%s,%s,%s,%d]", cid, u, d, yr), "chain", c(yv, xv, par$vars), c(a, -1, -a * (1 - sh) * par$coefs), "<=", a * (1 - sh) * bpar)
+        }
+      }
+      e <- list(vars = c(ev, yv, dirc$vars), coefs = c(1, 1, dirc$coefs), const = bdir)
+    }
+    stage_cov[[key]] <<- list(capability_id = cid, disruption = d, year = yr, expr = e, demand = demand[[cid]])
+    e
+  }
+  for (cid in res_caps) for (d in dis) for (yr in ryears) {
+    e <- stage_expr(cid, d, yr); D <- demand[[cid]]; f <- pm_floor(sc, cid)
+    if (f > 0) addrow(sprintf("resilience[%s,%s,%d]", cid, d, yr), "resilience", e$vars, e$coefs, ">=", f * D - e$const, req = TRUE, scale = D)
+    if (!is.na(mvar) && D > 0) addrow(sprintf("coverage[%s,%s,%d]", cid, d, yr), "coverage", c(e$vars, mvar), c(e$coefs, -D), ">=", -e$const)
+  }
+  # material balance: what domestic makers and backfill draw from an input cannot exceed the input's trusted supply
+  for (key in names(pool)) {
+    pl <- pool[[key]]; e <- stage_cov[[key]]$expr
+    addrow(sprintf("chain_pool[%s]", key), "chain", c(pl$var, e$vars), c(pl$coef, -e$coefs), "<=", e$const)
   }
   # compacts: forced membership, joint-delivery gating, partner participation
   for (m in seq_len(nrow(comp))) {
@@ -285,7 +345,7 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
     expr = list(net_value = netv, fiscal_pv = fisv, emissions = emv, afford_pv = affv, jobs = jobv, competitive = compv),
     var = data.frame(name = vn, type = vt, lb = vlb, ub = vub),
     row = data.frame(name = rn, group = rg, dir = rdir, rhs = rrhs, requirement = rreq, scale = rscale),
-    A = list(i = ri, j = ci, v = vv, nrow = length(rn), ncol = nv), obj = obj, maximize = maximize, mvar = mvar,
+    A = list(i = ri, j = ci, v = vv, nrow = length(rn), ncol = nv), obj = obj, maximize = maximize, mvar = mvar, stage_cov = stage_cov, flow_vars = flow_vars,
     diagnose = diagnose
   )
 }
