@@ -54,8 +54,20 @@ domestic priority.
 |---|---|---|
 | Clean Investment Monitor | battery and solar stages | operating / under construction / announced; capex |
 | EPA GHGRP reporters (by NAICS) | grid refining (copper and non-ferrous smelting 331410, primary aluminium 331313) and components (rolling and drawing) | operating only |
-| USGS mines, mineral plants and deposits | extraction for all three technologies | `data/interim/usgs_minerals.csv` (pending download) |
-| plant capacity (GWh, GW, t) | any stage | `data/interim/plant_capacity.csv`, keyed by point_id and layer (pending download) |
+| USGS active mines and mineral plants (2003) | extraction: Established | `scripts/fetch/usgs_minerals.py`; only mines, not processing plants |
+| USGS MRDS deposits (producers, past producers, prospects; mostly before 2005) | extraction: Ready (a resource signal, not a plant) | same script; occurrences dropped |
+| plant capacity (GWh, GW, t) | any stage | `scripts/fetch/plant_capacity.py --file <downloaded table>` matches capacities to CIM plants (company + state, then location or segment; ambiguous rows go to an unmatched file, never guessed) |
+
+Both USGS sources are old:
+- a mine active in 2003 may have closed;
+- mines opened since 2003 are missing;
+- new lithium, nickel and graphite projects appear only in CIM, under Refining.
+
+The solar "extraction" sites are industrial silica sand, not the high-purity quartz that polysilicon needs.
+
+**Capacity is still pending.** The intended battery source, the NAATBatt Li-ion Battery Supply Chain Database
+(NLR, formerly NREL), sits behind a registration form. Someone has to register and download it before
+`plant_capacity.py` can run.
 
 `plant_source: none` marks a stage judged without plant data: workforce, signals and site only. Its labels
 never reach Established or Emerging. Grid assembly (transformers, switchgear, cables) and grid deployment work
@@ -137,10 +149,10 @@ The stage configs encode these patterns:
 
 ## Gaps
 
-- **Extraction:** the USGS layer is wired in (`source: usgs`), but `data/interim/usgs_minerals.csv` still has to be downloaded and built.
+- **Extraction:** USGS data is from 2003-2005. A current mine list would replace it, for example the USGS
+  Mineral Industry Surveys or state geological surveys.
 - **Recovery:** relies on the company list; EPA's lithium-ion recycler list would add plants.
-- **Capacity (GWh, GW):** the hook is wired in (`data/interim/plant_capacity.csv`), but no capacity source has
-  been matched yet. Candidate source: the NLR (formerly NREL) / NAATBatt Li-ion supply-chain database for
-  batteries.
+- **Capacity (GWh, GW):** the matcher is ready, but it needs the registered NAATBatt download. Solar and grid
+  capacity have no open source yet: SEIA's map refuses automated access.
 - **Europe:** the EU prototype has no plant-level clean-tech layer yet; Bruegel's plant data is not openly
   licensed.

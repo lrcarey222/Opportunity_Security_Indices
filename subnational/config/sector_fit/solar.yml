@@ -19,7 +19,7 @@ statuses:
   pipeline: [Under Construction, Announced]
 
 layers:
-  - {id: quartz-silicon-mines, stage: extraction, source: usgs, commodity: "(?i)silica|quartz|silicon"}
+  - {id: quartz-silicon-mines, stage: extraction, source: usgs, commodity: "(?i)silica|quartz", site_type: "^(?!plant)"}
   - {id: polysilicon,  stage: refining,   technology: Solar, subcategory: "(?i)polysilicon"}
   - {id: ingots-wafers, stage: components, technology: Solar, subcategory: "(?i)ingot|wafer"}
   - {id: cells,        stage: components, technology: Solar, subcategory: "(?i)\\bcells?\\b"}
@@ -34,8 +34,11 @@ stages:
     osi_stage: Extraction
     name: Extraction (high-purity quartz, silica)
     osi_node: solar:extraction:stage
-    adjacent: [refining]
     site: false
+    note: "USGS. Established = a mine active in USGS's 2003 survey (old: it may have closed since).
+      Ready = known deposits (MRDS producers, past producers and prospects; records mostly before 2005).
+      These are industrial silica sand and quartz sites: USGS does not single out the high-purity quartz that
+      polysilicon needs, so treat this stage as weak evidence."
   - id: refining
     osi_stage: Refining
     name: Refining (polysilicon)

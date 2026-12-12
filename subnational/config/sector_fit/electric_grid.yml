@@ -26,8 +26,8 @@ statuses:
   pipeline: [Under Construction, Announced]
 
 layers:
-  - {id: copper-mines,  stage: extraction, source: usgs, commodity: "(?i)copper"}
-  - {id: bauxite-alumina, stage: extraction, source: usgs, commodity: "(?i)bauxite|alumin"}
+  - {id: copper-mines,  stage: extraction, source: usgs, commodity: "(?i)copper", site_type: "^(?!plant)"}
+  - {id: bauxite-alumina, stage: extraction, source: usgs, commodity: "(?i)bauxite|alumin", site_type: "^(?!plant)"}
   - {id: copper-nonferrous-smelting, stage: refining, source: ghgrp, naics: "^331410"}
   - {id: primary-aluminium, stage: refining, source: ghgrp, naics: "^331313"}
   - {id: copper-aluminium-rolling, stage: components, source: ghgrp, naics: "^(331420|331318|331315)"}
@@ -37,8 +37,9 @@ stages:
     osi_stage: Extraction
     name: Extraction (copper, bauxite)
     osi_node: electric-grid:extraction:stage
-    adjacent: [refining]
     site: false
+    note: "USGS. Established = a mine active in USGS's 2003 survey (old: it may have closed since).
+      Ready = known deposits (MRDS producers, past producers and prospects; records mostly before 2005)."
   - id: refining
     osi_stage: Refining
     name: Refining (copper smelting, primary aluminium)

@@ -156,7 +156,7 @@ def load_plants(con, cfg: dict, cfg_dir: Path) -> pd.DataFrame:
         for r in u.itertuples(index=False):
             for L in us_rules:
                 if re.search(L["commodity"], str(r.commodity)) and re.search(L.get("site_type", "."), str(r.site_type)):
-                    st = "operating" if r.status_group == "operating" else ("pipeline" if r.status_group == "pipeline" else None)
+                    st = r.status_group if r.status_group in ("operating", "pipeline", "deposit") else None
                     if st is None:
                         continue
                     add(L, {"point_id": f"usgs:{r.site_id}", "source": r.source, "name": r.name, "company": None,
@@ -245,6 +245,9 @@ def main() -> None:
     cm = pd.read_sql("select candidate_id, metric_id, value from candidate_metric", con)
     cmw = cm.pivot_table(index="candidate_id", columns="metric_id", values="value")
     p = load_plants(con, cfg, cfg_dir)
+    # USGS deposits are a resource signal, not plants
+    dep = p[p.status_group == "deposit"] if len(p) else p
+    p = p[p.status_group != "deposit"] if len(p) else p
     req = site_requirements(p, zones, cfg)
     bar = dict(zip(req.stage, req.site_bar_acres))
     post = us_posture(cfg["osi_tech"])
@@ -261,12 +264,13 @@ def main() -> None:
         sid = st["id"]
         sp = pu[pu.stage == sid] if len(pu) else pu
         no_plants = st.get("plant_source") == "none"   # judged on workforce, signals and site only
-        covered = st.get("covered", True) is not False and (len(sp) > 0 or no_plants)
+        covered = st.get("covered", True) is not False and (len(sp) > 0 or no_plants or (len(dep) > 0 and (dep.stage == sid).any()))
         own = (sp.groupby(["candidate_id", "status_group"])
                .agg(n=("point_id", "count"), capex=("capex_musd", "sum"), cap=("capacity", "sum"))
                .unstack(fill_value=0)) if len(sp) else pd.DataFrame()
         lay = (p[p.stage == sid].groupby("candidate_id").layer.agg(lambda s: ", ".join(sorted(set(s))))
                if len(p) else pd.Series(dtype=str))
+        dep_n = dep[dep.stage == sid].drop_duplicates("point_id").groupby("candidate_id").size() if len(dep) else pd.Series(dtype=int)
         cap_unit = (sp.capacity_unit.dropna().iloc[0] if len(sp) and sp.capacity_unit.notna().any() else None)
         # neighbouring-stage plants within each stage-specific distance of the candidate centroid
         adj_capex = np.zeros(len(cand))
@@ -288,6 +292,9 @@ def main() -> None:
                     if lq >= cfg["naics_lq_min"]:
                         hits.append(f"{code} (LQ {lq:.1f}, {emp:,.0f} jobs)")
             sig_hits, sig_val = [], np.nan
+            if int(dep_n.get(cid, 0)):
+                sig_hits.append(f"USGS deposits ({int(dep_n.get(cid, 0))})")
+                sig_val = float(dep_n.get(cid, 0))
             for s in st.get("signals", []):
                 v = metric(cid, s["metric"])
                 sig_val = v if pd.isna(sig_val) else sig_val
@@ -355,6 +362,9 @@ def main() -> None:
               "us_prize": 3, "us_position": 3}).to_csv(out_dir / f"{t}_candidate_stage.csv", index=False)
     if len(p):
         p.round({"capex_musd": 1, "lat": 5, "lon": 5}).to_csv(out_dir / f"{t}_plants.csv", index=False)
+    if len(dep):
+        (dep.groupby(["candidate_id", "stage", "layer"]).size().rename("usgs_deposits_n").reset_index()
+         .to_csv(out_dir / f"{t}_deposits_by_candidate.csv", index=False))
     req.round(0).to_csv(out_dir / f"{t}_site_requirements.csv", index=False)
     homes = node_homes(df, cfg)
     homes.to_csv(out_dir / f"{t}_node_homes.csv", index=False)

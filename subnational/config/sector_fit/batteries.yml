@@ -28,10 +28,10 @@ materials_companies: cim_battery_materials_companies.csv
 
 layers:
   # Extraction: USGS mines and deposits (data/interim/usgs_minerals.csv; scripts/fetch/usgs_minerals.py)
-  - {id: lithium-mines,  stage: extraction, source: usgs, commodity: "(?i)lithium"}
-  - {id: nickel-cobalt-mines, stage: extraction, source: usgs, commodity: "(?i)nickel|cobalt"}
-  - {id: graphite-mines, stage: extraction, source: usgs, commodity: "(?i)graphite"}
-  - {id: manganese-mines, stage: extraction, source: usgs, commodity: "(?i)manganese"}
+  - {id: lithium-mines,  stage: extraction, source: usgs, commodity: "(?i)lithium", site_type: "^(?!plant)"}
+  - {id: nickel-cobalt-mines, stage: extraction, source: usgs, commodity: "(?i)nickel|cobalt", site_type: "^(?!plant)"}
+  - {id: graphite-mines, stage: extraction, source: usgs, commodity: "(?i)graphite", site_type: "^(?!plant)"}
+  - {id: manganese-mines, stage: extraction, source: usgs, commodity: "(?i)manganese", site_type: "^(?!plant)"}
   # Refining
   - {id: li-chemicals,  stage: refining, technology: Critical Minerals, subcategory: "(?i)lithium|spodumene"}
   - {id: cathode,       stage: refining, technology: Critical Minerals, subcategory: "(?i)nickel|cobalt|mangan"}
@@ -58,10 +58,10 @@ stages:
     osi_stage: Extraction
     name: Extraction (lithium, nickel, cobalt, graphite, manganese)
     osi_node: batteries:extraction:stage
-    adjacent: [refining]
     site: false                 # mines sit on the deposit, not on industrial land
-    note: "USGS mines, mineral plants and deposits. 'Operating' = producing mines and plants; 'pipeline' =
-      developed deposits and advanced projects. Exploration-only occurrences are dropped."
+    note: "USGS. Established = a mine active in USGS's 2003 survey (old: it may have closed since).
+      Ready = known deposits (MRDS producers, past producers and prospects; records mostly before 2005).
+      New lithium and nickel projects are in CIM and appear under Refining."
   - id: refining
     osi_stage: Refining
     name: Refining (battery chemicals and active materials)
