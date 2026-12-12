@@ -1,0 +1,11 @@
+{
+  "dataset": "pilot_magnets_demand-high_completion-low",
+  "data_status": "pilot",
+  "inputs_checksum": "008570f6000acf1c016321990002a3bf0002a3e7000dcfc8379fc6110004f35000017a4d000176403947811a",
+  "git_commit": "3c649c0c",
+  "solver": "GLPK via Rglpk 0.6.5.1",
+  "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
+  "quick": false,
+  "runtime_seconds": 50.6,
+  "note": "Pilot: see data_gaps.csv"
+}

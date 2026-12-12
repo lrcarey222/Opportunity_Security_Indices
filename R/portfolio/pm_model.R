@@ -2,7 +2,8 @@
 #
 # Decision variables
 #   z[i,t,1] in {0,1}   start intervention i in year t (its base tranche)
-#   z[i,t,k] in [0,1]   k >= 2: extra tranches of a scalable intervention, z[i,t,k] <= z[i,t,1], each with benefits
+#   z[i,t,k] in [0,1]   k >= 2: extra tranches of a scalable intervention, z[i,t,k] <= z[i,t,k-1], each with benefits
+#                       (integer when tranche_cost_mult is set: learning makes later plants cheaper, so plants are whole and ordered)
 #                       scaled by decay^(k-1) at the same cost (piecewise-linear diminishing returns)
 #   w[p,y]   in {0,1}   both interventions of interaction p have started by year y (linearised product)
 #   c[m]     in {0,1}   compact m adopted (fixed by the international scenario: forced = 1, off = 0, optional free)
@@ -44,7 +45,8 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
       if (t > last_start) next
       base <- NA
       for (k in seq_len(K)) {
-        v <- addvar(sprintf("z[%s,%d,%d]", r$intervention_id, t, k), if (k == 1) "I" else "C")
+        # With learning (falling cost per plant) the programme is non-convex: plants are whole units built in order.
+        v <- addvar(sprintf("z[%s,%d,%d]", r$intervention_id, t, k), if (k == 1 || pm_has_learning(r)) "I" else "C")
         if (k == 1) base <- v
         zrows[[length(zrows) + 1]] <- data.frame(var = v, i = i, id = r$intervention_id, t = t, k = k, base = base,
                                                  capability_id = r$capability_id, delivery = r$delivery,
@@ -95,7 +97,11 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
   # one start per intervention
   for (id in unique(X$id)) { v <- X$var[X$id == id]; addrow(paste0("one_start[", id, "]"), "one_start", v, rep(1, length(v)), "<=", 1) }
   # tranches
-  for (j in which(Z$k > 1)) addrow(sprintf("tranche[%s]", vn[Z$var[j]]), "tranche", c(Z$var[j], Z$base[j]), c(1, -1), "<=", 0)
+  # tranche k only after tranche k-1 (same intervention and start year): z[k] <= z[k-1]
+  for (j in which(Z$k > 1)) {
+    prev <- Z$var[Z$id == Z$id[j] & Z$t == Z$t[j] & Z$k == Z$k[j] - 1]
+    addrow(sprintf("tranche[%s]", vn[Z$var[j]]), "tranche", c(Z$var[j], prev), c(1, -1), "<=", 0)
+  }
   # exclusive groups and shared projects
   grp <- list()
   for (j in seq_len(nrow(X))) {
@@ -128,8 +134,10 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
   }
   base_avail <- function(cid, surv_fun) {
     cr <- capt[capt$capability_id == cid, ]
-    pm_num0(cr$baseline_domestic) * surv_fun("domestic", "") + pm_num0(cr$baseline_partner) * surv_fun("partner", "") +
-      pm_num0(cr$baseline_adversary) * surv_fun("adversary", "")
+    # share-based baselines (supply defined as a share of demand) grow with demand; absolute ones stay fixed
+    bm <- if (isTRUE(cr$baseline_scales_with_demand) && isTRUE(cr$demand_sensitive)) dm else 1
+    bm * (pm_num0(cr$baseline_domestic) * surv_fun("domestic", "") + pm_num0(cr$baseline_partner) * surv_fun("partner", "") +
+      pm_num0(cr$baseline_adversary) * surv_fun("adversary", ""))
   }
   # gateways: trusted capacity of a capability in the start year must reach a share of demand
   gw <- data$gateways
@@ -242,7 +250,7 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
   fscale <- max(1, sum(abs(sc_fiscal_pv)))
   if (obj_type == "max_net_value") { acc(netv, 1); acc(fisv, -1e-6) }
   else if (obj_type == "min_fiscal") { maximize <- FALSE; acc(fisv, 1); acc(netv, -1e-6) }
-  else if (obj_type == "max_resilience") { obj[mvar] <- 1; acc(fisv, -1e-4 / fscale) }
+  else if (obj_type == "max_resilience") { obj[mvar] <- 1; acc(fisv, -1e-8) }   # tie-break: never buy capacity that adds no coverage (1e-8 per $m PV)
   else if (obj_type == "weighted") {
     wt <- sc$objective$weights; scl <- sc$objective$scales %||% list()
     s <- function(n) as.numeric(scl[[n]] %||% 1)

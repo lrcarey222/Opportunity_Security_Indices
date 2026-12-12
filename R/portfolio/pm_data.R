@@ -70,6 +70,9 @@ pm_coerce <- function(data) {
   for (tb in names(sch)) {
     d <- data[[tb]]
     if (is.null(d)) { data[[tb]] <- pm_empty_table(tb); next }
+    if (tb == "interventions" && !"tranche_cost_mult" %in% names(d)) d$tranche_cost_mult <- ""   # optional column
+    if (tb == "capabilities") d$baseline_scales_with_demand <- if ("baseline_scales_with_demand" %in% names(d))
+      toupper(as.character(d$baseline_scales_with_demand)) %in% c("TRUE", "T", "1") else rep(FALSE, nrow(d))   # optional column
     s <- sch[[tb]]
     for (cc in s$chr) if (cc %in% names(d)) d[[cc]] <- ifelse(is.na(d[[cc]]), "", as.character(d[[cc]]))
     for (cc in s$num) if (cc %in% names(d)) d[[cc]] <- suppressWarnings(as.numeric(d[[cc]]))

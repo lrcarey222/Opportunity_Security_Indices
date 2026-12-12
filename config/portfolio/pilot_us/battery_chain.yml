@@ -1,0 +1,108 @@
+# US battery supply-chain portfolio pilot: lithium chemicals, cathode active material (CAM), anode graphite (AAM) and cells.
+# Read by scripts/61_build_portfolio_battery_chain.R. Tags: [S] sourced, [D] derived, [J] judgement. Model units: kt/yr
+# (materials), GWh/yr (cells), US$m. Plant configs: t/yr or GWh/yr and US$ per t or per GWh.
+
+# ---- one driver: US cell production (IEA GEVO 2026 STEPS, pp.230-231: "less than 350 GWh in 2030 and just over 400 GWh in
+# 2035", ~40% of committed nameplate). Bands are [J] around the IEA path. NOTE: this replaces the GCIM x utilisation path used
+# in the stand-alone graphite run (586 GWh central in 2030), which the IEA text shows was too high.
+driver_gwh:
+  "2030": {low: 280, central: 340, high: 450}
+  "2035": {low: 330, central: 410, high: 550}
+
+# ---- feedstock intensities per GWh of cells (BatPaC 6.0 default designs incl. yields 0.941 x 0.95; mix 80% NMC / 20% LFP)
+intensity_t_per_gwh:
+  lithium_lce: 539        # [D] NMC811 0.092 kg Li/kWh (BatPaC Materials Inventory) ; LFP ~0.085 kg Li/kWh; x 5.323 LCE/Li x 1.119 yield
+  cathode_cam: 1556       # [D] NMC811 CAM 1.258 kg/kWh (BatPaC); LFP ~1.92 kg/kWh scaled by capacity x voltage; x 1.119
+  graphite_aam: 931       # [D] as in docs/portfolio/GRAPHITE_INPUTS.md
+
+# ---- baseline trusted supply, as shares of 2030 central demand unless stated
+baseline:
+  lithium:   {domestic_kt: 59.5, partner_kt: 16.0}   # [D] GCIM US carbonate 13 kt + hydroxide 15 kt (x0.88 LCE) existing + 75% of 45 kt under construction (Thacker Pass etc.); 2024 imports from Chile/Argentina 15.5 kt (Comtrade)
+  cathode:   {domestic_share: 0.30, partner_share: 0.45}   # [D/J] IEA GEVO 2026 p.231: domestic CAM ~half of demand by 2035, shortfall met largely by Korea; 2030 domestic 30% [J]
+  graphite:  {domestic_kt: 14.7, partner_kt: 73.8}   # [D] IEA US battery-grade supply 2030; 2024 non-China imports (Comtrade)
+  cells:     {domestic_share: 0.80, partner_share: 0.05}
+# share-based baselines (cathode, cells) scale with demand in the model (baseline_scales_with_demand)
+committed_cathode: {domestic_share_2035: 0.50, lead_years: 2, ramp_years: 3}   # [D] IEA GEVO 2026 p.231 "about half of CAM demand by 2035"   # [D/J] IEA: US production "expected to satisfy most domestic demand"; China 69% of 2024 cell/pack import value (Comtrade 8507.60)
+
+plants:
+  lithium_us:
+    label: "US integrated lithium chemicals plant (DLE/brine, South West Arkansas scale)"
+    capacity: 22500        # [S] SW Arkansas Phase 1 DFS (2025-09): 22,500 t Li2CO3/yr
+    capex: 1450000000      # [S] $1.45bn incl. contingency (~$64k per t/yr); Thacker Pass Phase 1 ~$96k/t (incl. mine) as upside
+    build_years: 3
+    life: 25
+    utilization: 0.85
+    var_cost: 5924         # [S] all-in opex $/t (DFS); cash cost $4,516
+    fixed_opex: 0
+    price: 15000           # [D] battery-grade carbonate: China spot ~$13k (Nov 2026), CIF Asia ~$19-20k (Sep 2026)
+    price_cv: 0.4          # [J] lithium is highly volatile
+    tax_rate: 0.25
+    dep_years: 10
+    debt_share: 0.5
+    cost_of_debt: 0.08
+    cost_of_equity: 0.14
+    loan_tenor: 15
+    external_benefit_per_unit: 0
+  cathode_us:
+    label: "US cathode active material plant (NMC, Ultium CAM scale)"
+    capacity: 30000        # [S] Ultium CAM Becancour 30 kt/yr official
+    capex: 720000000       # [D] ~$24k per t/yr (announced C$20-27k/t across Ultium CAM, EcoPro, LG Chem TN)
+    build_years: 3
+    life: 20
+    utilization: 0.8
+    var_cost: 23500        # [J] materials pass-through (~$20k/t at NCM622 ~$24.8k/t China DDP, Benchmark Q3 2026) + US conversion ~$3.5k/t
+    fixed_opex: 20000000
+    price: 25000           # [S] NCM622 China DDP ~$24,806/t (Benchmark Q3 2026)
+    price_cv: 0.25
+    tax_rate: 0.25
+    dep_years: 10
+    debt_share: 0.5
+    cost_of_debt: 0.08
+    cost_of_equity: 0.13
+    loan_tenor: 15
+    external_benefit_per_unit: 0
+  cells_lfp_us:
+    label: "US LFP storage cell plant (10 GWh)"
+    capacity: 10           # GWh/yr
+    capex: 1000000000      # [D] ~$100m per GWh/yr (LGES Holland ~$85m, Ford Marshall ~$150m per GWh/yr)
+    build_years: 2
+    life: 15
+    utilization: 0.85
+    var_cost: 62000000     # [J] $62/kWh ex-capex; CEA estimate US LFP cell $123.9 vs China $78.7/kWh all-in
+    fixed_opex: 15000000
+    price: 50000000        # [S/D] China 314Ah LFP storage cell ~0.36-0.38 RMB/Wh (~$50-53/kWh) mid-2026
+    price_cv: 0.25
+    tax_rate: 0.25
+    dep_years: 10
+    debt_share: 0.5
+    cost_of_debt: 0.08
+    cost_of_equity: 0.13
+    loan_tenor: 12
+    external_benefit_per_unit: 0
+
+packages:
+  counterfactual_materials: {label: "45X 10% of production costs (critical minerals / electrode active materials)", production_incentive_share_of_var_cost: 0.10, incentive_years: 6}
+  lpo_materials: {label: "DOE loan + 45X", production_incentive_share_of_var_cost: 0.10, incentive_years: 6, public_loan_rate: 0.045, debt_share: 0.7, loan_tenor: 15}
+  counterfactual_cells: {label: "45X cells $35/kWh, phasing down from 2030 (approximated as 4 full years)", production_incentive: 35000000, incentive_years: 4}
+  lpo_cells: {label: "DOE loan + 45X cells", production_incentive: 35000000, incentive_years: 4, public_loan_rate: 0.045, debt_share: 0.7, loan_tenor: 12}
+
+programmes:   # CfD programmes (strike at 90% investment probability), domestic with cross-plant learning
+  LI_DOM_CFD:   {plant: lithium_us,   capability: US_LI_CHEM, lpo: lpo_materials, cf: counterfactual_materials, max_plants: 8, unit_div: 1000}
+  CAM_DOM_CFD:  {plant: cathode_us,   capability: US_CATHODE, lpo: lpo_materials, cf: counterfactual_materials, max_plants: 12, unit_div: 1000}
+  CELL_DOM_CFD: {plant: cells_lfp_us, capability: US_CELLS,   lpo: lpo_cells,     cf: counterfactual_cells,     max_plants: 8, unit_div: 1}
+
+allied:       # [J] unless stated
+  LI_ALLY_OFFTAKE:   {capability: US_LI_CHEM, cap: 60, tranche: 10, premium_per_unit: 1000, partner: CHL, label: "Lithium chemicals offtake (Chile/Argentina/Australia) beyond 2024 imports"}
+  CAM_ALLY_OFFTAKE:  {capability: US_CATHODE, cap: 60, tranche: 10, premium_per_unit: 2000, partner: KOR, label: "Korean/Japanese CAM offtake beyond baseline"}
+  CELL_ALLY_OFFTAKE: {capability: US_CELLS,   cap: 30, tranche: 10, premium_per_unit: 10000000, partner: KOR, label: "Korean/Japanese cell offtake beyond baseline ($10/kWh premium)"}
+  CAM_ALLY_JV:       {capability: US_CATHODE, plant: cathode_us, capex_mult: 0.33, var_cost_mult: 0.97, build_years: 2, max_plants: 4, us_funding_share: 0.5, us_offtake_share: 0.5, partner: KOR,
+                      label: "Korean CAM plant, US co-funded"}   # capex_mult [D]: C2ES (2026) US cathode plants cost ~3x Korea
+
+stockpiles:   # value per model unit; cover = tranche / disruption_years
+  LI_STOCKPILE:  {capability: US_LI_CHEM, tranche: 5,  value_per_unit: 15000000, net_cost_share: 0.10, carry_rate: 0.03, max_tranches: 12, label: "NDS stockpile of battery-grade lithium chemicals (5 kt LCE tranches)"}
+  GRA_STOCKPILE: {capability: US_GRAPHITE, tranche: 10, value_per_unit: 6000000, net_cost_share: 0.10, carry_rate: 0.03, max_tranches: 15, label: "NDS stockpile of anode graphite (10 kt tranches)"}
+
+crisis_survival_partner: 0.9   # [J] allied JV output delivered in a crisis
+response: {theta: 0.05, sigma: 0.1, risk_premium: 0.5}
+learning: {b: -0.113, opex_learning_annual: 0.03, opex_learning_years: 5}
+credit_rate: 0.078

@@ -196,3 +196,41 @@ pm_import_split <- function(origin) {
   all$cmd_code <- "all"; all$t_all <- sum(all$tonnes); all$usd_all <- sum(all$usd); all$share_t <- all$tonnes / all$t_all; all$share_usd <- all$usd / all$usd_all
   rbind(s, all[, names(s)])
 }
+
+# Parse the IEA Critical Minerals Dataset "2 Total supply" sheet block for one product (e.g. "Graphite - Battery grade")
+# into country x year supply (kt). sheet: the sheet read with col_names = FALSE.
+pm_iea_supply_block <- function(sheet, label) {
+  m <- as.matrix(sheet); m[is.na(m)] <- ""
+  hit <- which(m == label, arr.ind = TRUE)
+  if (!nrow(hit)) stop("label not found: ", label)
+  r0 <- hit[1, "row"]; c0 <- hit[1, "col"]
+  ycols <- (c0 + 1):(c0 + 4)
+  isyear <- function(x) { v <- suppressWarnings(as.numeric(x)); all(!is.na(v) & v >= 2000 & v <= 2100 & v == round(v)) }
+  yr_row <- max(which(vapply(seq_len(r0 - 1), function(i) isyear(m[i, ycols]), logical(1))))
+  years <- as.integer(as.numeric(m[yr_row, ycols]))
+  out <- list(); r <- r0 + 1
+  while (r <= nrow(m) && nzchar(m[r, c0]) && !grepl("^Top", m[r, c0])) {
+    out[[length(out) + 1]] <- data.frame(country = m[r, c0], year = years, supply_kt = as.numeric(m[r, ycols]))
+    r <- r + 1
+  }
+  do.call(rbind, out)
+}
+
+# Trusted-partner graphite balance: partner battery-grade supply (IEA) minus partners' own cell-plant feedstock demand
+# (GCIM cell capacity x completion x utilisation x intensity), and the US pro-rata claim on the pooled trusted supply.
+# groups: named list country -> group label for GCIM countries; supply_groups: IEA country -> group (NA = not trusted).
+pm_partner_balance <- function(cells, iea, groups, supply_groups, util, completion, intensity_t_gwh, us_demand_kt, us_existing_partner_kt, year) {
+  cells$grp <- unname(groups[cells$Country]); cells <- cells[!is.na(cells$grp), ]
+  cap <- stats::aggregate(cbind(existing_total, committed_under_construction, announced) ~ grp, cells, sum)
+  cap$gwh <- cap$existing_total + completion$committed_under_construction * cap$committed_under_construction + completion$announced * cap$announced
+  cap$own_demand_kt <- cap$gwh * util * intensity_t_gwh / 1000
+  s <- iea[iea$year == year, ]; s$grp <- unname(supply_groups[s$country]); s <- s[!is.na(s$grp), ]
+  sup <- stats::aggregate(supply_kt ~ grp, s, sum)
+  bal <- merge(cap[, c("grp", "gwh", "own_demand_kt")], sup, by = "grp", all = TRUE)
+  bal[is.na(bal)] <- 0; bal$surplus_kt <- bal$supply_kt - bal$own_demand_kt
+  tot_sup <- sum(bal$supply_kt); tot_dem <- sum(bal$own_demand_kt)
+  us_share <- us_demand_kt / (us_demand_kt + tot_dem)
+  list(by_group = bal, allied_supply_kt = tot_sup, allied_demand_kt = tot_dem, allied_balance_kt = tot_sup - tot_dem,
+       us_prorata_claim_kt = us_share * tot_sup, us_prorata_increment_kt = max(0, us_share * tot_sup - us_existing_partner_kt),
+       largest_surplus_kt = max(0, max(bal$surplus_kt)), largest_surplus_group = bal$grp[which.max(bal$surplus_kt)])
+}

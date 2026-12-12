@@ -2,8 +2,9 @@
   "capability": "US_GRAPHITE",
   "built_from": {
     "credit_subsidy": "outputs/federal_spending/awards_classified.csv.gz",
-    "gcim": "GCIM_Investment_Capacity_aggregated.xlsx (mfg_ind_capacity; 2026 Global CIM, Q4-2025 data)",
     "imports": "allied_comtrade_energy_data.csv (Comtrade, US imports 2024, all partners; partner sums equal the World totals)",
+    "allied_balance": "IEA Critical Minerals Dataset 2026 (battery-grade supply) + GCIM cell capacity (partners' own demand)",
+    "gcim": "GCIM_Investment_Capacity_aggregated.xlsx (mfg_ind_capacity; 2026 Global CIM, Q4-2025 data)",
     "aib": "allied_trade_stress_test.csv (OPSI_PM_AIB_DIR; AIB run 2026-11-26)",
     "evidence": "parameter_registry.csv (OPSI_PM_EVIDENCE_DIR; Evidence Base v0.1.0, AI-provisional)"
   },

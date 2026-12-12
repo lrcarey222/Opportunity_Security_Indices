@@ -4,7 +4,8 @@
 # Usage:
 #   Rscript scripts/55_build_portfolio_model.R                 # synthetic demonstration dataset (default)
 #   Rscript scripts/55_build_portfolio_model.R synthetic --quick   # scenarios only, skip frontiers/robustness
-# Environment: OPSI_PM_OUT_DIR (default outputs/portfolio)
+# Environment: OPSI_PM_OUT_DIR (default outputs/portfolio); OPSI_PM_SCENARIOS (scenario file; default
+#   config/portfolio/scenarios_<dataset>.yml)
 #
 # Writes outputs/portfolio/<dataset>/:
 #   scenario_summary.csv       one row per combined scenario: status, totals, selected interventions
@@ -34,10 +35,12 @@ for (f in sort(list.files(file.path(repo_root, "R", "portfolio"), "\\.R$", full.
 args <- commandArgs(trailingOnly = TRUE)
 dataset <- if (length(args) && !startsWith(args[1], "--")) args[1] else "synthetic"
 quick <- "--quick" %in% args
-cfg_path <- file.path(repo_root, "config", "portfolio", paste0("scenarios_", dataset, ".yml"))
+cfg_path <- Sys.getenv("OPSI_PM_SCENARIOS", file.path(repo_root, "config", "portfolio", paste0("scenarios_", dataset, ".yml")))
 in_dir <- file.path(repo_root, "config", "portfolio", dataset)
 out_dir <- file.path(Sys.getenv("OPSI_PM_OUT_DIR", file.path(repo_root, "outputs", "portfolio")), dataset)
 dir.create(file.path(out_dir, "charts"), recursive = TRUE, showWarnings = FALSE)
+# clear per-scenario files from earlier runs so a scenario that is now infeasible leaves no stale portfolio behind
+unlink(list.files(out_dir, "^(portfolio|constraints)_.*\\.csv$", full.names = TRUE))
 if (!pm_solver_available()) stop("Rglpk is required: install.packages('Rglpk')")
 
 read_dataset <- function(dir) {
@@ -68,7 +71,7 @@ for (s in names(cfg$scenarios)) {
     if (nrow(res$fiscal_by_category)) fc[[s]] <- cbind(scenario = s, res$fiscal_by_category)
     capy[[s]] <- cbind(scenario = s, res$capacity)
     if (nrow(res$interactions)) ixs[[s]] <- cbind(scenario = s, res$interactions)
-  } else inf[[s]] <- cbind(scenario = s, r$diagnosis)
+  } else if (nrow(r$diagnosis)) inf[[s]] <- cbind(scenario = s, r$diagnosis)
   cat(sprintf("%-28s %s\n", s, r$status))
 }
 bind <- function(l) if (length(l)) do.call(rbind, l) else data.frame()

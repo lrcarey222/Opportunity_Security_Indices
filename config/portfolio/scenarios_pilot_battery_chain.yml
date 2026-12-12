@@ -1,0 +1,60 @@
+# US battery supply-chain portfolio: lithium chemicals, cathode, anode graphite, cells (scripts/61). PROVISIONAL.
+# Floors = share of each stage's US demand still supplied with China cut off. Chain floors apply the same share to all four
+# stages: a cell floor without material floors is hollow. Budget scenarios maximise the lowest stage coverage (maximin)
+# subject to an annual federal budget. Units kt/yr (materials), GWh/yr (cells), US$m. 2035 demand = 2030 x 1.2059.
+
+dataset: pilot_battery_chain
+base:
+  horizon: {start: 2027, end: 2052, last_start: 2033}
+  discount_rate: 0.03
+  mcpf: 0.2
+
+dimensions:
+  fiscal:
+    unconstrained: {budget: 50000}
+    b0: {budget: 0}
+    b250: {budget: 250}
+    b500: {budget: 500}
+    b1000: {budget: 1000}
+    b2000: {budget: 2000}
+    b4000: {budget: 4000}
+  institutional:
+    incremental: {env: incremental}
+    existing: {env: existing}
+  international:
+    with_allies: {allowed_delivery: [domestic, sourcing, partner, stockpile]}
+    no_stockpile: {allowed_delivery: [domestic, sourcing, partner]}
+    domestic_only: {allowed_delivery: [domestic, stockpile]}
+  economic:
+    demand_2030: {demand_mult: 1}
+    demand_2035: {demand_mult: 1.2059}
+  security:
+    chain25_2030: {disruptions: [ADV_CUTOFF], resilience_years: [2030], floors: {default: 0, US_LI_CHEM: 0.25, US_CATHODE: 0.25, US_GRAPHITE: 0.25, US_CELLS: 0.25}}
+    chain50_2030: {disruptions: [ADV_CUTOFF], resilience_years: [2030], floors: {default: 0, US_LI_CHEM: 0.5, US_CATHODE: 0.5, US_GRAPHITE: 0.5, US_CELLS: 0.5}}
+    chain80_2030: {disruptions: [ADV_CUTOFF], resilience_years: [2030], floors: {default: 0, US_LI_CHEM: 0.8, US_CATHODE: 0.8, US_GRAPHITE: 0.8, US_CELLS: 0.8}}
+    chain25_2035: {disruptions: [ADV_CUTOFF], resilience_years: [2035], floors: {default: 0, US_LI_CHEM: 0.25, US_CATHODE: 0.25, US_GRAPHITE: 0.25, US_CELLS: 0.25}}
+    chain50_2035: {disruptions: [ADV_CUTOFF], resilience_years: [2035], floors: {default: 0, US_LI_CHEM: 0.5, US_CATHODE: 0.5, US_GRAPHITE: 0.5, US_CELLS: 0.5}}
+    chain80_2035: {disruptions: [ADV_CUTOFF], resilience_years: [2035], floors: {default: 0, US_LI_CHEM: 0.8, US_CATHODE: 0.8, US_GRAPHITE: 0.8, US_CELLS: 0.8}}
+    graphite80_2035: {disruptions: [ADV_CUTOFF], resilience_years: [2035], floors: {default: 0, US_LI_CHEM: 0, US_CATHODE: 0, US_GRAPHITE: 0.8, US_CELLS: 0}}
+    budget_2035: {disruptions: [ADV_CUTOFF], resilience_years: [2035], floors: {default: 0}}
+
+scenarios:
+  C25_2030: {fiscal: unconstrained, institutional: incremental, international: with_allies, economic: demand_2030, security: chain25_2030, objective: {type: min_fiscal}}
+  C50_2030: {fiscal: unconstrained, institutional: incremental, international: with_allies, economic: demand_2030, security: chain50_2030, objective: {type: min_fiscal}}
+  C80_2030: {fiscal: unconstrained, institutional: incremental, international: with_allies, economic: demand_2030, security: chain80_2030, objective: {type: min_fiscal}}
+  C25_2035: {fiscal: unconstrained, institutional: incremental, international: with_allies, economic: demand_2035, security: chain25_2035, objective: {type: min_fiscal}}
+  C50_2035: {fiscal: unconstrained, institutional: incremental, international: with_allies, economic: demand_2035, security: chain50_2035, objective: {type: min_fiscal}}
+  C80_2035: {fiscal: unconstrained, institutional: incremental, international: with_allies, economic: demand_2035, security: chain80_2035, objective: {type: min_fiscal}}
+  C80_2035_no_stockpile: {fiscal: unconstrained, institutional: incremental, international: no_stockpile, economic: demand_2035, security: chain80_2035, objective: {type: min_fiscal}}
+  C80_2035_existing_authority: {fiscal: unconstrained, institutional: existing, international: with_allies, economic: demand_2035, security: chain80_2035, objective: {type: min_fiscal}}
+  C80_2035_domestic_only: {fiscal: unconstrained, institutional: incremental, international: domestic_only, economic: demand_2035, security: chain80_2035, objective: {type: min_fiscal}}
+  G80_2035_graphite_only: {fiscal: unconstrained, institutional: incremental, international: with_allies, economic: demand_2035, security: graphite80_2035, objective: {type: min_fiscal}}
+  B0_2035: {fiscal: b0, institutional: incremental, international: with_allies, economic: demand_2035, security: budget_2035, objective: {type: max_resilience, capabilities: [US_LI_CHEM, US_CATHODE, US_GRAPHITE, US_CELLS]}}
+  B250_2035: {fiscal: b250, institutional: incremental, international: with_allies, economic: demand_2035, security: budget_2035, objective: {type: max_resilience, capabilities: [US_LI_CHEM, US_CATHODE, US_GRAPHITE, US_CELLS]}}
+  B500_2035: {fiscal: b500, institutional: incremental, international: with_allies, economic: demand_2035, security: budget_2035, objective: {type: max_resilience, capabilities: [US_LI_CHEM, US_CATHODE, US_GRAPHITE, US_CELLS]}}
+  B1000_2035: {fiscal: b1000, institutional: incremental, international: with_allies, economic: demand_2035, security: budget_2035, objective: {type: max_resilience, capabilities: [US_LI_CHEM, US_CATHODE, US_GRAPHITE, US_CELLS]}}
+  B2000_2035: {fiscal: b2000, institutional: incremental, international: with_allies, economic: demand_2035, security: budget_2035, objective: {type: max_resilience, capabilities: [US_LI_CHEM, US_CATHODE, US_GRAPHITE, US_CELLS]}}
+  B4000_2035: {fiscal: b4000, institutional: incremental, international: with_allies, economic: demand_2035, security: budget_2035, objective: {type: max_resilience, capabilities: [US_LI_CHEM, US_CATHODE, US_GRAPHITE, US_CELLS]}}
+
+charts:
+  portfolio_scenario: C80_2035
