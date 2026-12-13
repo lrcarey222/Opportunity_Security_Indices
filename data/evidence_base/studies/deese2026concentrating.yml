@@ -1,0 +1,227 @@
+study:
+  study_id: deese2026concentrating
+  title: "Concentrating Risk Without Promoting Resilience: What the MP Materials Deal Means for U.S. Critical Mineral Strategy"
+  authors: ["Deese, Brian", "Khan, Zehra", "Reese, Robert"]
+  year: 2026
+  journal_or_publisher: "MIT CEEPR Research Commentary RC-2026-02 (April 2026)"
+  doi: ""
+  working_paper_id: "CEEPR RC-2026-02"
+  url: "https://ceepr.mit.edu/wp-content/uploads/2026/04/MIT-CEEPR-RC-2026-02.pdf"
+  publication_status: report
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: "Commentary that values the July 2025 Department of Defense agreement with MP Materials, the only US commercial rare-earth miner and separator, using Clean Investment Monitor subsidy methods. It splits the package into a concessional loan, preferred equity with warrants, an NdPr price floor of $110/kg, and quarterly revenue support for the 10X magnet plant, then simulates NdPr prices with a mean-reverting model under three growth scenarios. The price floor dominates the cost; the equity looks below market alone but the warrants, whose value rests on the share-price rise the subsidy itself caused, offset it. The authors judge that the deal preserves one producer and reduces scarcity risk but not price risk, is very subsidy-intensive relative to output and capex, and discourages entry. They propose a Congressionally authorised, competitively awarded, volume-capped price-insurance programme for oxide production. Costs are modelled, not observed; the policy proposal is untested."
+  research_designs: [project_finance_model, calibrated_model, institutional_case_study]
+  primary_design: project_finance_model
+  pillars: [tools, institutions]
+  themes: [resilience, additionality, political_economy]
+  countries: [USA]
+  technologies: [rare_earths, critical_minerals]
+  study_period: "Agreement July 2025; projections over the agreement term (about 10 years)"
+  funding_conflicts: "Not stated beyond CEEPR's industry-partner model. Lead author is a former Director of the White House National Economic Council (Biden administration) evaluating a deal made by the successor administration; the CIM is a CEEPR-Rhodium Group product the paper promotes."
+  full_text_availability: open_access
+  sources_consulted: ["https://ceepr.mit.edu/wp-content/uploads/2026/04/MIT-CEEPR-RC-2026-02.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Wave 6 targeted discovery (critical-minerals security instruments). Read the full open PDF via pdftotext: abstract, overview, estimated subsidy outcomes (pp. 5-10), subsidy intensity (pp. 10-11), market power and interpretation (pp. 11-12), recommendations (pp. 12-15), conclusion. Page numbers are printed pages. A commentary: weight below peer-reviewed evidence. The paper does not name the statutory authority for the DoD agreement, so legislation is left blank. Note: the abstract states total support of $0.9-2.7 billion while the price floor alone is $1.1-2.1 billion across scenarios (p. 9); the totals net the equity/warrant value, which the authors remove in the weak-market case."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: low, note: "Fiscal-cost model; no observed counterfactual for resilience or entry effects."}
+    identification_strategy: {rating: not_applicable, note: "Valuation and policy analysis, not causal identification."}
+    measurement_quality: {rating: moderate, note: "Contract terms from company filings; preferred-equity and warrant valuation follow CBO-style methods with an assumed 12.5% market rate."}
+    counterfactual_credibility: {rating: low, note: "Stylised price scenarios (0%, 6%/3%, 10% long-run growth) chosen by the authors."}
+    sample_coverage: {rating: low, note: "Single firm, single deal."}
+    statistical_uncertainty: {rating: moderate, note: "1,000 simulations per scenario; scenario bounds reported, distributions not shown in full."}
+    robustness: {rating: low, note: "Results hinge on price paths, Chinese supply behaviour and the discount rate (4.19% risk-free)."}
+    external_validity: {rating: moderate, note: "Bears directly on US critical-mineral deal design, but rare-earth market structure is unusual."}
+    transparency_reproducibility: {rating: moderate, note: "Method described; code and simulation outputs not published in the commentary."}
+    conflicts_of_interest: {rating: moderate, note: "Political affiliation of lead author with the prior administration; promotes the authors' own database. No financial conflict disclosed."}
+    neis_relevance: {rating: high, note: "Firm-specific price floor plus equity versus market-wide price insurance for a Secure-type node."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Single case chosen for salience."}
+    policy_endogeneity: {level: not_applicable, note: "No causal estimate."}
+    reverse_causality: {level: not_applicable, note: "No causal estimate."}
+    omitted_variables: {level: some_concerns, note: "Does not value the security benefit of preserved capacity, so cost is set against output value rather than avoided disruption."}
+    pre_trend_violation: {level: not_applicable, note: "No causal estimate."}
+    anticipation_effects: {level: not_applicable, note: "No causal estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "Single firm."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "Not relevant."}
+    publication_bias: {level: unclear, note: "Advocacy commentary."}
+    model_dependence: {level: high, note: "Cost depends on assumed NdPr price trajectories, ramp schedule and EBITDA threshold assumptions."}
+  us_applicability: {rating: high, note: "Directly about a current US critical-minerals intervention."}
+
+policy_cases:
+  - policy_case_id: deese2026concentrating-pc1
+    program: "Department of Defense - MP Materials strategic agreement (July 2025): loan for heavy rare-earth separation, series-A preferred equity plus 10-year warrants, $110/kg NdPr price floor, and 10X magnet-plant revenue support and offtake"
+    legislation: []
+    instrument_ids: [price_floor, public_equity, concessional_loan, revenue_guarantee, long_term_offtake, firm_specific_incentive_deal]
+    primary_instrument: price_floor
+    objective: "Preserve and expand a domestic mine-to-magnet rare-earth supply chain under Chinese export controls and price pressure."
+    rationales: [supply_chain_resilience, coercion_exposure]
+    rationale_evidence: "Assumes the security rationale (over 90% of processing in China, export controls); argues the binding constraint is price risk during scale-up but does not quantify the security benefit."
+    barriers: [commodity_price_volatility, foreign_trade_distortion, concentrated_upstream_supply, insufficient_scale]
+    country: USA
+    geographic_scale: firm
+    technologies: [rare_earths, critical_minerals]
+    supply_chain_nodes: [Extraction, Refining, Components]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Technology mature globally (China dominant); US has one commercial producer and early-stage entrants (USA Rare Earth, American Rare Earths)."
+    implementation_period: "2025 onward (price floor payments from Q4 2025)"
+    policy_intensity: "$150 million loan; 4,000 preferred shares with 7% benefit-in-kind return; warrants on over 11 million shares at $30.03; NdPr floor $110/kg with 30% upside sharing to DoD; magnet offtake up to 100% at cost plus revenue support (pp. 5-9)."
+    eligibility: "Single negotiated firm."
+    conditionality: "Upside-sharing above the floor and above an EBITDA threshold for the magnet plant."
+    design_features: [risk_sharing, targeting_precision, market_concentration, generosity, duration]
+    complementary_policies: "Separate DoC loan/equity to USA Rare Earth, EXIM-backed strategic mineral reserve and allied preferential trade-zone proposals, described as loosely coordinated (p. 13)."
+    institutional_arrangements: "Bilateral DoD deal negotiated firm by firm; the paper does not state the statutory authority."
+
+findings:
+  - finding_id: deese2026concentrating-f1
+    policy_case_id: deese2026concentrating-pc1
+    instrument_attribution: package
+    research_question: "What is the fiscal cost of the MP Materials package?"
+    pillar: tools
+    outcome_id: public_financial_exposure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Modelled net present value of federal support is about $1.5 billion at the midpoint, bracketed by $0.9-2.7 billion across price scenarios; the price floor accounts for most of it, while equity is estimated as a net government saving because of the warrants."
+    mechanism: "Price floor converts low and volatile NdPr prices into a recurring federal payment."
+    conditions: "Stylised price-growth scenarios, risk-free discounting at 4.19%, assumed production ramps."
+    limitations: "Modelled cost, not observed; commentary not peer reviewed; security benefit not valued."
+    design_features_tested: []
+    source_location: "Abstract p. 1; Estimated Subsidy Outcomes p. 5; price-floor NPVs p. 9; revenue support p. 10"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: deese2026concentrating-f2
+    policy_case_id: deese2026concentrating-pc1
+    instrument_attribution: single
+    research_question: "Does a public equity stake offset the cost of support to a strategic producer?"
+    pillar: tools
+    outcome_id: public_financial_exposure
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "The preferred-stock purchase appears materially below market on its own, but the warrants' estimated value offsets it; that warrant value rests on a share price that roughly doubled after the deal, so the equity upside is built on the subsidy the government itself provides."
+    mechanism: "Market capitalises expected price-floor cash flows into the share price, inflating the value of the government's warrants."
+    conditions: "Valuation at early-2026 share prices; warrants zeroed in the weak-market scenario."
+    limitations: "Single firm; valuation sensitive to share price and an assumed 12.5% market rate."
+    design_features_tested: [{feature: risk_sharing, result: "Equity aligns public finances with one firm's performance rather than spreading risk."}]
+    source_location: "pp. 4-7 (equity section, Figure 1)"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: deese2026concentrating-f3
+    policy_case_id: deese2026concentrating-pc1
+    instrument_attribution: package
+    research_question: "How subsidy-intensive is the MP package relative to output and capital investment?"
+    pillar: tools
+    outcome_id: cost_per_unit_capacity
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Support equals roughly 15-45% of the market value of MP's NdPr and magnet output over the agreement and about 90% of the roughly $1.7-1.8 billion capex (50-160% across scenarios), versus authors' rough benchmarks of 25-33% for Intel under CHIPS and about 17% for the 2010 Tesla ATVM loan."
+    mechanism: "Open-ended price guarantee to a single producer at a floor near double prevailing prices."
+    conditions: "Benchmarks are approximate author calculations."
+    limitations: "Comparisons across very different instruments and projects; does not adjust for strategic value."
+    design_features_tested: [{feature: generosity, result: "Subsidy intensity is far above US benchmarks for repayable or grant-based support."}]
+    source_location: "pp. 10-11; Figure 3, p. 11"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: deese2026concentrating-f4
+    policy_case_id: deese2026concentrating-pc1
+    instrument_attribution: package
+    research_question: "What does a firm-specific price floor achieve for supply security, and what does it not achieve?"
+    pillar: tools
+    outcome_id: dependency_reduction
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "If projected volumes are reached (about 10-15% of global NdPr supply; magnets 2-3% of global output), the deal reduces scarcity risk and blunts export controls upstream but leaves China able to depress prices, shifting that cost to the US budget, and leaves magnet-market dominance intact; the authors argue it discourages entry by privileging one incumbent."
+    mechanism: "Single-firm floor preserves capacity but concentrates fiscal and supply risk and gives entrants no comparable terms."
+    conditions: "Projected, not realised, volumes."
+    limitations: "Argument, not evidence of effects on entry; no comparison with an observed alternative."
+    design_features_tested: [{feature: market_concentration, result: "Support concentrated on one incumbent; entry effects asserted, not measured."}]
+    source_location: "pp. 10-12 (Subsidy Relative to Production Value; Implications for China's Market Power; Net Strategic Effect; Interpretation)"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: deese2026concentrating-f5
+    policy_case_id: deese2026concentrating-pc1
+    instrument_attribution: single
+    research_question: "What instrument design would preserve the insurance function of price support while encouraging competition and limiting fiscal risk?"
+    pillar: institutions
+    outcome_id: public_financial_exposure
+    effect_sign: not_applicable
+    assessment: mechanism_only
+    causal_designation: theoretical_mechanism
+    principal_result: "Recommends a Congressionally authorised, market-wide price-insurance programme for oxide production with competitively set strike prices, volume caps, milestone conditions, tapering, spending caps and termination standards (modelled on CfDs), with stockpiling and allied coordination as complements; the authors concede it would initially still direct most support to MP."
+    mechanism: "Competitive strike prices and volume limits cap exposure and give entrants a known framework instead of one-off deals."
+    conditions: "Processing is the binding chokepoint; low prices during scale-up are the binding constraint."
+    limitations: "Untested proposal; no evidence presented that such a programme would attract entrants in rare earths."
+    design_features_tested: [{feature: competitive_allocation, result: "Proposed, not evaluated."}, {feature: competition_discipline, result: "Proposed, not evaluated."}]
+    source_location: "Recommended Policy Solutions, pp. 12-15; Conclusion p. 15"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: deese2026concentrating-e1
+    finding_id: deese2026concentrating-f1
+    outcome_measure: "Net present value of federal subsidy in the July 2025 DoD-MP agreement"
+    treatment_measure: "Loan, equity and warrants, NdPr price floor and magnet revenue support combined"
+    estimate: 1.5
+    unit: "billion US dollars, net present value (midpoint scenario)"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "1,000 simulations per scenario"
+    estimation_method: "Mean-reverting stochastic NdPr price model; cash flows discounted at the 10-year Treasury rate (4.19%)"
+    specification: "Midpoint (6% then 3% long-run price growth); scenario bounds $0.9 billion (10% growth) to $2.7 billion (no growth); components: loan $7m, equity net saving $360m, price floor over $1.5bn, revenue support $280m"
+    time_horizon: "Life of the agreement"
+    baseline: "No federal support under the agreement"
+    geography: USA
+    technology: rare_earths
+    transferability: "Single-firm, scenario-dependent; not a calibration value until a researcher checks the model inputs."
+    source_location: "p. 5 (Estimated Subsidy Outcomes); scenario bounds p. 5 and abstract p. 1"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed on p. 5 (Estimated Subsidy Outcomes) of MIT CEEPR RC-2026-02: midpoint NPV about $1.5 billion; components loan $7m, equity net saving $360m, price floor over $1.5bn, revenue support $280m; bounds $0.9bn (10% growth) and $2.7bn (no growth) on p. 5 and abstract p. 1; 4.19% discount rate and 1,000 simulations per scenario on pp. 8-9. Note the price-floor-only NPVs on p. 8 ($1.1-2.1bn) differ from the package bounds."
+  - estimate_id: deese2026concentrating-e2
+    finding_id: deese2026concentrating-f3
+    outcome_measure: "Present value of federal support as a share of required capital investment"
+    treatment_measure: "Full DoD-MP package"
+    estimate: 90
+    unit: "percent of approximately $1.7-1.8 billion cumulative capex"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Modelled NPV divided by capex from company disclosures"
+    specification: "Midpoint; scenario range 50-160 percent"
+    time_horizon: "Life of the agreement"
+    baseline: ""
+    geography: USA
+    technology: rare_earths
+    transferability: "Subsidy-intensity benchmark for firm-specific critical-mineral deals; approximate."
+    source_location: "p. 10 (Subsidy Relative to Production Value and the Scale of Capital Expenditure)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed on p. 10 under 'Subsidy Relative to Production Value and the Scale of Capital Expenditure': about 90 percent of approximately $1.7-1.8 billion capex, scenario range 50-160 percent. Approximate by the authors' own description."

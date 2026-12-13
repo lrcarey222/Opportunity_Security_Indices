@@ -1,0 +1,244 @@
+study:
+  study_id: abrell2019carbon
+  title: "Carbon abatement with renewables: Evaluating wind and solar subsidies in Germany and Spain"
+  authors: ["Abrell, Jan", "Kosch, Mirjam", "Rausch, Sebastian"]
+  year: 2019
+  journal_or_publisher: "Journal of Public Economics"
+  doi: "10.1016/j.jpubeco.2018.11.007"
+  working_paper_id: "CER-ETH WP 17/273"
+  url: "https://www.ethz.ch/content/dam/ethz/special-interest/mtec/cer-eth/cer-eth-dam/documents/working-papers/WP-17-273.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CER-ETH Working Paper 17/273, 'The Economic Cost of Carbon Abatement with Renewable Energy Policies' (June 2017) - the version read", url: "https://www.ethz.ch/content/dam/ethz/special-interest/mtec/cer-eth/cer-eth-dam/documents/working-papers/WP-17-273.pdf", relation: earlier_working_paper}
+    - {label: "SSRN 3313637 (2019 posting of the journal version; not accessible)", url: "https://doi.org/10.2139/ssrn.3313637", relation: accepted_manuscript}
+  summary: >-
+    Estimates the short-run carbon abatement and direct programme cost of feed-in support for wind and solar in
+    Germany (2011-2015) and Spain (2014-2015). Hour-to-hour weather-driven variation in wind and solar output is
+    treated as exogenous to identify which conventional generation and net imports renewables displace, and the
+    resulting emission offsets are combined with subsidy payments net of market revenues. Solar support is found to be
+    extremely expensive per tonne of CO2 avoided, several times the cost of wind, and costs depend on market
+    conditions such as the timing of output, the carbon intensity of displaced plants and assumptions about what
+    exports replace abroad. Consumers bear most of the cost of solar support, while wind support lowers wholesale
+    prices enough that consumers gain and conventional producers lose. The estimates are static: learning, innovation
+    and integration costs are explicitly outside scope.
+  research_designs: [natural_experiment, observational_regression, descriptive_statistics]
+  primary_design: natural_experiment
+  pillars: [tools]
+  themes: [additionality]
+  countries: [DEU, ESP]
+  technologies: [solar, wind]
+  study_period: "Germany 2011-2015; Spain 2014-2015"
+  funding_conflicts: "Part of SCCER CREST, financed by the Swiss Commission for Technology and Innovation (CTI) (WP title-page note). No conflicts disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://www.ethz.ch/content/dam/ethz/special-interest/mtec/cer-eth/cer-eth-dam/documents/working-papers/WP-17-273.pdf"
+    - "https://api.openalex.org/works/doi:10.1016/j.jpubeco.2018.11.007"
+    - "https://api.crossref.org/works/10.1016/j.jpubeco.2018.11.007"
+    - "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jpubeco.2018.11.007"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located via OpenAlex/Crossref (JPubE vol. 169, pp. 172-202, January 2019 issue; hint year 2018 was online date). SSRN copy not accessible, so read the June 2017 CER-ETH WP 17/273: abstract, introduction findings (pp. 3-4), Tables 6-7 and Section V (pp. 31-34), conclusions (pp. 35-36). The published abstract reports revised cost ranges, so the WP numbers recorded here are WP-specific and must not be cited as the journal figures."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Weather-driven hourly renewable output is plausibly exogenous for short-run displacement; long-run capacity responses are not captured."}
+    identification_strategy: {rating: high, note: "Exogenous variation in wind and solar in-feed conditional on demand and time controls."}
+    measurement_quality: {rating: moderate, note: "Subsidy payments reconstructed from tariff data and assumptions (Section III); emissions offsets depend on plant-type emission factors and treatment of net exports."}
+    counterfactual_credibility: {rating: moderate, note: "Counterfactual is hours with less renewable output; foreign offset handled by three bounding scenarios."}
+    sample_coverage: {rating: moderate, note: "Two markets and short periods (five years Germany, two Spain); 2015 Spanish prices unusually high owing to low hydro (fn. 33)."}
+    statistical_uncertainty: {rating: moderate, note: "Robust SEs reported for offsets (Table 6), but cost-per-tonne figures are point values across scenarios."}
+    robustness: {rating: moderate, note: "Ranges reported across foreign-offset assumptions; producer-cost bounds given."}
+    external_validity: {rating: low, note: "Static, average cost in two European markets at specific penetration levels and tariff vintages; marginal and dynamic effects differ."}
+    transparency_reproducibility: {rating: moderate, note: "Public market data (ENTSO-E type sources); method fully described."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; public research funding."}
+    neis_relevance: {rating: moderate, note: "Quantifies the static abatement cost of deployment subsidies, the benchmark against which claimed industrial or learning benefits must be weighed."}
+  bias_risks:
+    selection_bias: {level: low, note: "Market-wide hourly data."}
+    policy_endogeneity: {level: low, note: "Weather variation is unrelated to policy."}
+    reverse_causality: {level: low, note: "Renewable output driven by weather, not prices (must-run under feed-in)."}
+    omitted_variables: {level: some_concerns, note: "Hydro conditions, fuel prices and interconnector constraints could correlate with renewable output seasons; controls used."}
+    pre_trend_violation: {level: not_applicable, note: "Not a before-after design."}
+    anticipation_effects: {level: not_applicable, note: "Short-run hourly dispatch."}
+    treatment_heterogeneity: {level: some_concerns, note: "Costs differ widely by technology and market, which the paper reports."}
+    spillovers_to_controls: {level: some_concerns, note: "Cross-border displacement abroad handled only by scenario assumptions."}
+    survivorship_bias: {level: not_applicable, note: "No firm panel."}
+    publication_bias: {level: unclear, note: "Single study; consistent with other high solar-FIT cost estimates."}
+    model_dependence: {level: some_concerns, note: "Cost per tonne depends on foreign-offset assumptions and subsidy reconstruction; published version revised the ranges."}
+  us_applicability: {rating: moderate, note: "US uses tax credits rather than feed-in tariffs, and US module and wind costs are far below 2011-2015 European tariff vintages, so per-tonne magnitudes do not transfer; the method and the wind-solar contrast do."}
+
+policy_cases:
+  - policy_case_id: abrell2019carbon-pc1
+    program: "German Renewable Energy Sources Act (EEG) feed-in tariffs for solar and wind"
+    legislation: []
+    instrument_ids: [feed_in_tariff]
+    objective: "Expand renewable generation to cut power-sector CO2 emissions."
+    rationales: [environmental_externalities]
+    rationale_evidence: "The carbon externality is assumed; the paper measures the cost of addressing it through subsidies and notes learning rationales are untested (fn. 3)."
+    barriers: [operating_cost_disadvantage]
+    country: DEU
+    geographic_scale: national
+    technologies: [solar, wind]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2000 onward; evaluated 2011-2015"
+    policy_intensity: "Average paid support about EUR 75/MWh (wind) and EUR 331/MWh (solar) in the WP Table 7"
+    eligibility: "Grid-connected wind and solar generators, tariff fixed by vintage."
+    conditionality: "Per-MWh payment for output."
+    design_features: [generosity, duration, technology_neutrality]
+    complementary_policies: "EU Emissions Trading System operating in parallel."
+    institutional_arrangements: "Statutory tariffs set by law, costs passed to consumers via a surcharge."
+  - policy_case_id: abrell2019carbon-pc2
+    program: "Spanish feed-in support for solar and wind (special regime, Royal Decrees 661/2007 and 1578/2008 and successors)"
+    legislation: []
+    instrument_ids: [feed_in_tariff]
+    objective: "Expand renewable generation to cut power-sector CO2 emissions."
+    rationales: [environmental_externalities]
+    rationale_evidence: "Assumed, as for pc1."
+    barriers: [operating_cost_disadvantage]
+    country: ESP
+    geographic_scale: national
+    technologies: [solar, wind]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Evaluated 2014-2015"
+    policy_intensity: "Paid support per MWh reported in WP Table 7"
+    eligibility: "Wind and solar installations under the special regime."
+    conditionality: "Per-MWh support."
+    design_features: [generosity, duration]
+    complementary_policies: "EU Emissions Trading System."
+    institutional_arrangements: "Royal decrees set and later retroactively cut support."
+
+findings:
+  - finding_id: abrell2019carbon-f1
+    policy_case_id: abrell2019carbon-pc1
+    research_question: "What does it cost to abate a tonne of CO2 by subsidising solar power?"
+    pillar: tools
+    outcome_id: cost_per_emissions
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Solar feed-in support cost several hundred to over a thousand euros per tonne of CO2 abated in Germany and even more in Spain, many times any conventional social-cost-of-carbon estimate."
+    mechanism: "Very high per-MWh support relative to market revenue and a modest emissions offset per MWh, plus displacement of imports and gas rather than only coal."
+    conditions: "Short-run, average direct programme cost; tariff vintages of the 2000s-early 2010s; range spans assumptions on foreign offsets."
+    limitations: "Excludes learning-by-doing, innovation and integration costs; average not marginal cost; WP numbers differ from the published version."
+    design_features_tested: [{feature: generosity, result: "Solar support per MWh about 4 to 10 times wind support drove the cost gap (WP Table 7 text, p. 32)."}]
+    source_location: "Section V.A, Table 7, pp. 32-33; conclusions p. 35 (CER-ETH WP 17/273)"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: abrell2019carbon-f2
+    policy_case_id: abrell2019carbon-pc2
+    research_question: "Does subsidising wind abate CO2 more cheaply than solar, and how much do market conditions matter?"
+    pillar: tools
+    outcome_id: cost_per_emissions
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Wind support abated CO2 at roughly one-fifth of the solar cost in Germany, still large in absolute terms, and at slightly negative net cost in Spain, where wind's market revenue exceeded its tariff over the period."
+    mechanism: "Wind output timing and market prices determine net support; Spanish evening wind coincided with high prices in a dry, high-price year."
+    conditions: "Spain result depends on unusually high 2015 wholesale prices from low hydro availability (fn. 33)."
+    limitations: "Short sample for Spain; average static cost; WP figures."
+    design_features_tested: []
+    source_location: "Section V.A, Table 7, pp. 32-33 (CER-ETH WP 17/273)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: abrell2019carbon-f3
+    policy_case_id: abrell2019carbon-pc1
+    research_question: "Who bears the cost of renewable deployment subsidies?"
+    pillar: tools
+    outcome_id: consumer_welfare
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Conventional producers lose rents under both wind and solar support, but consumers bear three to five times the producers' cost when solar is supported, while they gain under wind support because lower wholesale prices outweigh the surcharge."
+    mechanism: "Merit-order price effects versus surcharge financing of per-MWh support."
+    conditions: "Short-run, inelastic demand; distribution computed for the domestic-offset-only case."
+    limitations: "Static incidence; WP figures."
+    design_features_tested: []
+    source_location: "Section V.B and Table 7 (producer and consumer cost rows), pp. 33-34; conclusions p. 35 (CER-ETH WP 17/273)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: abrell2019carbon-f4
+    policy_case_id: abrell2019carbon-pc1
+    research_question: "How large would non-carbon benefits of deployment subsidies need to be to justify them?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Comparing their costs to a USD 30-100 social cost of carbon, the authors argue solar support would need very large learning, environmental or network benefits beyond carbon to be justified, whereas wind would need far less."
+    mechanism: "The gap between direct abatement cost and the carbon value sets the burden of proof for industrial or learning rationales."
+    conditions: "Interpretive comparison, not an estimate of learning benefits."
+    limitations: "No estimate of learning spillovers or global cost declines induced by German demand; static framing."
+    design_features_tested: []
+    source_location: "Section VI conclusions, pp. 35-36 (CER-ETH WP 17/273)"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: abrell2019carbon-e1
+    finding_id: abrell2019carbon-f1
+    outcome_measure: "Aggregate cost of CO2 abatement through solar feed-in support, Germany"
+    treatment_measure: "Net financial support to solar (subsidy minus market revenue) per tonne CO2 offset"
+    estimate: 811.9
+    unit: "EUR per tonne CO2"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Hourly German market data 2011-2015"
+    estimation_method: "Regression of hourly generation and net imports on weather-driven renewable in-feed; offsets combined with subsidy data"
+    specification: "Table 7, medium foreign-offset scenario (Exports replace natural gas), Germany solar; Domestic offset only gives 1,297.6 and Exports replace coal 499.8"
+    time_horizon: "Short run (hourly dispatch), 2011-2015 average"
+    baseline: "Hours with lower solar output"
+    geography: DEU
+    technology: solar
+    transferability: "WP 2017 figure; the published version reports revised ranges. Static average cost for 2000s tariff vintages."
+    source_location: "Table 7, aggregate cost rows, Germany solar column, p. 33 (CER-ETH WP 17/273)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 7, Germany solar, p. 33 of CER-ETH WP 17/273 (811.9 gas case; 1,297.6 domestic; 499.8 coal)"
+  - estimate_id: abrell2019carbon-e2
+    finding_id: abrell2019carbon-f2
+    outcome_measure: "Aggregate cost of CO2 abatement through wind feed-in support, Germany"
+    treatment_measure: "Net financial support to wind per tonne CO2 offset"
+    estimate: 174.0
+    unit: "EUR per tonne CO2"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Hourly German market data 2011-2015"
+    estimation_method: "As for e1"
+    specification: "Table 7, medium foreign-offset scenario (Exports replace natural gas), Germany wind; Domestic offset only gives 234.7 and Exports replace coal 107.1"
+    time_horizon: "Short run, 2011-2015 average"
+    baseline: "Hours with lower wind output"
+    geography: DEU
+    technology: wind
+    transferability: "WP 2017 figure; published version revised."
+    source_location: "Table 7, aggregate cost rows, Germany wind column, p. 33 (CER-ETH WP 17/273)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 7, Germany wind, p. 33 of CER-ETH WP 17/273 (174.0 gas case; 234.7 domestic; 107.1 coal)"

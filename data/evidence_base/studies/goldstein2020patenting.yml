@@ -1,0 +1,147 @@
+study:
+  study_id: goldstein2020patenting
+  title: "Patenting and business outcomes for cleantech startups funded by the Advanced Research Projects Agency-Energy"
+  authors: ["Goldstein, Anna", "Doblinger, Claudia", "Baker, Erin", "Diaz Anadon, Laura"]
+  year: 2020
+  journal_or_publisher: "Nature Energy 5(10): 803-810"
+  doi: "10.1038/s41560-020-00683-8"
+  working_paper_id: ""
+  url: "https://doi.org/10.1038/s41560-020-00683-8"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Author submitted version, Apollo (University of Cambridge) repository 1810/309348 (HTTP 503 on 2026-12-10)", url: "https://www.repository.cam.ac.uk/handle/1810/309348", relation: accepted_manuscript}
+  summary: >-
+    Follow-on to goldstein2018simultaneous. Compares 25 start-ups that won ARPA-E awards in 2010 with three
+    comparison groups: rejected ARPA-E applicants, start-ups funded by a related government programme, and other
+    comparable cleantech start-ups. Two outcome families are examined: innovation, measured by patenting, and
+    business success, measured by venture capital raised, survival, and acquisition or IPO. Per the abstract,
+    awardees out-patent every comparison group; they do better than rejected applicants on business outcomes but
+    show no detectable advantage over other cleantech start-ups. The authors read this as ARPA-E not closing the
+    commercial 'valley of death' within 10-15 years of founding. Abstract-only record: the open repository copy was
+    down and the journal version is paywalled, so sample construction, controls and magnitudes were not read.
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [sequencing, additionality]
+  countries: [USA]
+  technologies: [clean_energy_general]
+  study_period: "2010-c.2019 (exact window not verified)"
+  funding_conflicts: "Not assessed (full text not read)."
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://www.belfercenter.org/publication/patenting-and-business-outcomes-cleantech-startups-funded-advanced-research-projects"
+    - "https://api.openalex.org/works/doi:10.1038/s41560-020-00683-8"
+    - "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s41560-020-00683-8"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Bibliographic details via OpenAlex (Nature Energy 5(10):803-810). The batch's free link (Cambridge Apollo) returned HTTP 503 repeatedly, the TUM mediaTUM copy was rate-limited and nature.com is paywalled. Abstract read on the Belfer Center publication page. abstract_reviewed, no effect estimates. Note the batch hint said awardees showed no advantage in follow-on finance; the abstract says no advantage versus other cleantech start-ups but better than rejected applicants."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Full text not read; rejected-applicant comparison helps, but ARPA-E selects on project quality."}
+    identification_strategy: {rating: low, note: "Comparison-group design without random or threshold-based assignment, per abstract."}
+    measurement_quality: {rating: moderate, note: "Patents, VC, survival and exits are standard but partial measures of commercial success."}
+    counterfactual_credibility: {rating: low, note: "Comparison groups differ in selection; how they were matched was not read."}
+    sample_coverage: {rating: low, note: "25 awardees from a single 2010 cohort."}
+    statistical_uncertainty: {rating: low, note: "Small treated sample limits power, especially for business outcomes."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: moderate, note: "US ARPA-E, the model for several current US programmes, but an early cohort in a weak cleantech-VC period."}
+    transparency_reproducibility: {rating: unclear, note: "Not read."}
+    conflicts_of_interest: {rating: unclear, note: "Not assessed."}
+    neis_relevance: {rating: high, note: "Tests whether an R&D-stage instrument carries firms through commercialisation."}
+  bias_risks:
+    selection_bias: {level: high, note: "ARPA-E chooses promising teams; patent gains may reflect selection."}
+    policy_endogeneity: {level: some_concerns, note: "Award decisions respond to firm quality."}
+    reverse_causality: {level: low, note: "Outcomes measured after award."}
+    omitted_variables: {level: some_concerns, note: "Unobserved team quality."}
+    pre_trend_violation: {level: unclear, note: "Not read."}
+    anticipation_effects: {level: not_applicable, note: "Not relevant."}
+    treatment_heterogeneity: {level: unclear, note: "Not read."}
+    spillovers_to_controls: {level: some_concerns, note: "Rejected applicants may obtain other public funding."}
+    survivorship_bias: {level: unclear, note: "Not read."}
+    publication_bias: {level: low, note: "Reports a null business-outcome result."}
+    model_dependence: {level: unclear, note: "Not read."}
+  us_applicability: {rating: high, note: "Evaluates a US federal programme still operating; small cohort limits magnitude inference."}
+
+policy_cases:
+  - policy_case_id: goldstein2020patenting-pc1
+    program: "ARPA-E 2010 awards to cleantech start-ups"
+    legislation: ["America COMPETES Act (ARPA-E authorisation)"]
+    instrument_ids: [applied_rd_grant]
+    objective: "Accelerate high-risk energy technologies toward market."
+    rationales: [knowledge_spillovers, financial_market_failure]
+    rationale_evidence: "Assumed; the study tests outcomes, not the market failure."
+    barriers: [technical_uncertainty, limited_access_to_finance]
+    country: USA
+    geographic_scale: national
+    technologies: [clean_energy_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: prototype
+    commercial_maturity: discovery
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2010 award cohort"
+    policy_intensity: ""
+    eligibility: "Competitive selection of applicants."
+    conditionality: ""
+    design_features: [competitive_allocation, milestone_disbursement]
+    complementary_policies: "A related government programme serves as one comparison group (not identified in the abstract)."
+    institutional_arrangements: "DOE ARPA-E programme directors with active project management."
+
+findings:
+  - finding_id: goldstein2020patenting-f1
+    policy_case_id: goldstein2020patenting-pc1
+    research_question: "Do ARPA-E awards increase start-up innovation?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Per the abstract, ARPA-E awardees show a strong patenting advantage over rejected applicants, start-ups funded by a related programme and other comparable cleantech start-ups."
+    mechanism: "Funding plus programme management for high-risk technical work."
+    conditions: "2010 cohort of 25 start-ups."
+    limitations: "Abstract only; selection of strong teams may explain part of the gap."
+    design_features_tested: []
+    source_location: "Abstract (Belfer Center publication page)"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: abstract_reviewed
+  - finding_id: goldstein2020patenting-f2
+    policy_case_id: goldstein2020patenting-pc1
+    research_question: "Do ARPA-E awards improve business outcomes relative to rejected applicants?"
+    pillar: tools
+    outcome_id: commercialization
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Per the abstract, awardees performed better than rejected ARPA-E applicants on post-award business success (venture capital, survival, acquisition or IPO)."
+    mechanism: "Award may signal quality or fund de-risking work."
+    conditions: "Comparison with rejected applicants only."
+    limitations: "Abstract only; which business outcome drives the difference not read."
+    design_features_tested: []
+    source_location: "Abstract (Belfer Center publication page)"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: abstract_reviewed
+  - finding_id: goldstein2020patenting-f3
+    policy_case_id: goldstein2020patenting-pc1
+    research_question: "Does ARPA-E help start-ups cross the commercial valley of death?"
+    pillar: tools
+    outcome_id: commercialization
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Per the abstract, no significant differences in business success were detected between ARPA-E awardees and other comparable cleantech start-ups; the authors conclude ARPA-E did not fully address the valley of death within 10-15 years of founding."
+    mechanism: "R&D-stage support raises technical output but does not supply the later-stage capital and demand needed for commercialisation."
+    conditions: "Cleantech start-ups founded around the 2008-2012 cleantech-VC boom and bust."
+    limitations: "Abstract only; 25 treated firms limit statistical power, so a null may reflect imprecision."
+    design_features_tested: []
+    source_location: "Abstract (Belfer Center publication page)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: abstract_reviewed
+
+effect_estimates: []

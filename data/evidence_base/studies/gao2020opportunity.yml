@@ -1,0 +1,188 @@
+study:
+  study_id: gao2020opportunity
+  title: "Opportunity Zones: Improved Oversight Needed to Evaluate Tax Expenditure Performance"
+  authors: ["U.S. Government Accountability Office"]
+  year: 2020
+  journal_or_publisher: "U.S. Government Accountability Office, GAO-21-30"
+  doi: ""
+  working_paper_id: "GAO-21-30"
+  url: "https://www.gao.gov/products/gao-21-30"
+  publication_status: audit
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    A GAO review, released October 2020, of how the 2017 Opportunity Zones (OZ) capital-gains deferral was set up and
+    whether the executive branch can evaluate it. GAO compares OZ with three older community-development tax
+    expenditures (NMTC, LIHTC, historic credit), reviews IRS forms and agency documents and interviews officials. The
+    report finds that OZ combines broad eligibility (almost any tangible asset in a designated tract) with no volume
+    cap or allocation process, that IRS did not know how much deferred gain had been invested as of mid-2020, and
+    that Congress assigned no agency to collect data or evaluate performance. Outcome data such as employment at OZ
+    businesses are not collected at all. A White House interagency council coordinated grant priorities toward the
+    zones but was due to expire in 2021 while the incentive runs to 2047. GAO's matters for Congress (give Treasury
+    authority and responsibility, specify evaluation questions) are institutional, and the report measures no
+    outcomes.
+  research_designs: [government_audit_evaluation, descriptive_statistics, institutional_case_study]
+  primary_design: government_audit_evaluation
+  pillars: [institutions, tools]
+  themes: [place_based, additionality]
+  countries: [USA]
+  technologies: [economy_wide]
+  study_period: "December 2017 - September 2020"
+  funding_conflicts: "Congressional audit agency; report requested by members of Congress. Treasury commented and acknowledged the lack of clear authority to collect OZ data."
+  full_text_availability: open_access
+  sources_consulted: ["https://www.gao.gov/products/gao-21-30", "https://www.gao.gov/assets/d2130.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Request NR2-059. curl got HTTP 403 from gao.gov; the full PDF was retrieved with WebFetch (saved binary) and converted with pdftotext. Read Highlights and pp. 8-10 (council, comparison with NMTC/LIHTC/HTC, caps, revenue loss footnote 27), p. 12 (no designated agency), pp. 15-18 (council sunset, IRS forms, data limits, evaluation questions). Printed page = PDF page minus 4."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Oversight review; no causal claims."}
+    identification_strategy: {rating: not_applicable, note: "Document review and interviews."}
+    measurement_quality: {rating: moderate, note: "Programme features from statute, regulations and IRS forms; revenue-loss figure is a Treasury estimate."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: high, note: "Covers the whole OZ incentive and three comparator tax expenditures."}
+    statistical_uncertainty: {rating: not_applicable, note: "No estimation."}
+    robustness: {rating: not_applicable, note: "No estimation."}
+    external_validity: {rating: moderate, note: "Status as of 2020; later legislation and Treasury reporting may have changed data availability."}
+    transparency_reproducibility: {rating: moderate, note: "Sources public; interviews not."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; independent legislative audit."}
+    neis_relevance: {rating: moderate, note: "A place-based tax incentive rather than sectoral industrial policy, but directly on whether place-based tax incentives can be evaluated."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Whole-programme review."}
+    policy_endogeneity: {level: not_applicable, note: "No effect estimate."}
+    reverse_causality: {level: not_applicable, note: "No effect estimate."}
+    omitted_variables: {level: not_applicable, note: "No effect estimate."}
+    pre_trend_violation: {level: not_applicable, note: "No effect estimate."}
+    anticipation_effects: {level: not_applicable, note: "No effect estimate."}
+    treatment_heterogeneity: {level: not_applicable, note: "No effect estimate."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No unit-level sample."}
+    publication_bias: {level: low, note: "Requested audit published regardless of findings."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "A US federal place-based tax expenditure; the oversight gap mirrors that of uncapped IRA credits."}
+
+policy_cases:
+  - policy_case_id: gao2020opportunity-pc1
+    program: "Opportunity Zones capital-gains deferral and exclusion for investments through Qualified Opportunity Funds"
+    legislation: ["TCJA Opportunity Zones (IRC 1400Z-1, 1400Z-2)"]
+    instrument_ids: [place_based_incentive]
+    objective: "Spur private investment in distressed low-income census tracts designated as Qualified Opportunity Zones."
+    rationales: [distributional_regional]
+    rationale_evidence: "Assumed by statute; GAO notes there are no stated performance questions or measures."
+    barriers: [limited_access_to_finance]
+    country: USA
+    geographic_scale: local
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2018-2047 (status as of 2020)"
+    policy_intensity: "Treasury estimated revenue loss of $3.6 billion in FY2020; nearly 9,000 zones, home to about 10 percent of Americans"
+    eligibility: "Taxpayers reinvesting capital gains in self-certified Qualified Opportunity Funds holding 90 percent of assets in zone property; most tangible asset classes except listed 'sin' businesses"
+    conditionality: "Holding-period requirements for deferral and exclusion; 90 percent asset test with penalty"
+    design_features: [geographic_restriction, eligibility, review_mechanism, targeting_precision]
+    complementary_policies: "White House Opportunity and Revitalization Council prioritised zones in 303 federal grants or programmes"
+    institutional_arrangements: "IRS administers for compliance; no agency assigned to collect data or evaluate; funds self-certify on Form 8996"
+
+findings:
+  - finding_id: gao2020opportunity-f1
+    policy_case_id: gao2020opportunity-pc1
+    research_question: "Was a place-based tax incentive launched with the institutional capacity to evaluate it?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Congress designated no agency, programme office or Treasury unit with authority and responsibility to collect data on, evaluate or report OZ performance, and GAO concludes that, as a result, data are insufficient to evaluate OZ outcomes."
+    mechanism: "IRS collects data only for compliance; without a statutory mandate no one owns performance measurement."
+    conditions: "As of 2020; Treasury acknowledged the lack of clear authority."
+    limitations: "Process finding; no outcome measured."
+    design_features_tested: [{feature: review_mechanism, result: "No evaluation mandate or responsible agency in the enabling law."}]
+    source_location: "Highlights; p. 12; p. 15"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gao2020opportunity-f2
+    policy_case_id: gao2020opportunity-pc1
+    research_question: "Does the design of a place-based tax incentive control fiscal exposure and target the binding constraint?"
+    pillar: tools
+    outcome_id: public_financial_exposure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "Unlike NMTC and LIHTC, OZ has no volume cap or allocation process and few limits on project types; as of July 2020 IRS did not know how much deferred capital gain had been invested in Qualified Opportunity Funds."
+    mechanism: "Uncapped, self-certified benefit with broad asset eligibility leaves total revenue cost open-ended and untargeted."
+    conditions: "Comparison with NMTC (capped annual allocation) and LIHTC (state allocations)."
+    limitations: "GAO notes caps add administrative cost; no evidence on whether OZ investment was additional."
+    design_features_tested: [{feature: targeting_precision, result: "Broad asset eligibility and no allocation cap, in contrast to NMTC and LIHTC."}]
+    source_location: "pp. 9-10 and footnote 27, p. 10"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gao2020opportunity-f3
+    policy_case_id: gao2020opportunity-pc1
+    research_question: "Are outcome data available to judge place-based incentives?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "IRS forms capture fund investments by tract, but some fields would not be available for analysis for tax years 2019-2020, complete tax data lag about 18 months, privacy rules may block zone-level reporting, and outcome data such as employees at OZ businesses are not collected by any agency, whereas the CDFI Fund collects jobs and housing data for NMTC projects."
+    mechanism: "Compliance-oriented data capture, non-digitised fields and taxpayer confidentiality."
+    conditions: "As of 2020; bills in the 116th Congress proposed added reporting."
+    limitations: "Describes data gaps; later Treasury data releases not covered."
+    design_features_tested: [{feature: review_mechanism, result: "NMTC's grant-like administration by CDFI yields outcome data that OZ lacks."}]
+    source_location: "pp. 15-17, Table 1, p. 15"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gao2020opportunity-f4
+    policy_case_id: gao2020opportunity-pc1
+    research_question: "Can interagency place-based coordination be sustained over the life of an incentive?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "A 17-agency White House council took actions on 303 grants or programmes to steer federal assistance toward zones, but it was set to terminate in January 2021 unless extended, while OZ runs to 2047, creating risk that oversight and evaluation would not be maintained."
+    mechanism: "Coordination body created by executive order rather than statute, tied to one administration."
+    conditions: "As of 2020."
+    limitations: "Counts coordination actions, not their effect on investment."
+    design_features_tested: [{feature: duration, result: "Coordinating body's term far shorter than the incentive's."}]
+    source_location: "p. 8; p. 15"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: gao2020opportunity-e1
+    finding_id: gao2020opportunity-f2
+    outcome_measure: "Treasury estimate of revenue loss from Opportunity Zones"
+    treatment_measure: "Opportunity Zones tax expenditure"
+    estimate: 3.6
+    unit: "billion US dollars, fiscal year 2020"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: ""
+    estimation_method: "Treasury Office of Tax Analysis tax expenditure estimate cited by GAO"
+    specification: ""
+    time_horizon: "FY2020"
+    baseline: "Treasury FY2020 estimates for NMTC $1.3 billion, LIHTC $9.1 billion, HTC $730 million"
+    geography: USA
+    technology: economy_wide
+    transferability: ""
+    source_location: "footnote 27, p. 10"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at GAO-21-30 footnote 27, p. 10 (OZ $3.6 billion FY2020; NMTC $1.3bn, LIHTC $9.1bn, HTC $730m)"

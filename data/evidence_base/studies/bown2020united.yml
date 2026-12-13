@@ -1,0 +1,256 @@
+study:
+  study_id: bown2020united
+  title: "How the United States Marched the Semiconductor Industry into Its Trade War with China"
+  authors: ["Bown, Chad P."]
+  year: 2020
+  journal_or_publisher: "East Asian Economic Review 24(4), 349-388"
+  doi: "10.11644/kiep.eaer.2020.24.4.384"
+  working_paper_id: ""
+  url: "https://doi.org/10.11644/kiep.eaer.2020.24.4.384"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "PIIE Working Paper (2020), same title (not read)", url: "https://www.piie.com/publications/working-papers/2020/how-united-states-marched-semiconductor-industry-its-trade-war", relation: earlier_working_paper}
+  summary: >-
+    A policy history of the semiconductor industry's trade politics from the 1980s US-Japan conflict to the 2018-2020
+    US-China conflict. In the 1980s the US industry sought protection; the 1986 Semiconductor Trade Agreement raised
+    chip prices for US users, let Japanese firms fund next-generation investment from cartel-like profits and opened
+    the market to Korean and later Taiwanese entrants. By 2018 the fragmented, Asia-centred value chain meant US firms
+    opposed both the Section 301 tariffs and the export controls aimed at Huawei. The first 2019 controls failed because
+    Huawei could buy chips made outside the US; controls were then extended through the foreign direct product rule to
+    foreign fabs using US tools, at the cost of US sales and a feared design-out of US equipment. The paper also flags
+    contradictions between Phase One purchase commitments and export controls, and Korea's substitution response to
+    Japan's 2019 chemical controls. Descriptive and qualitative; the author is explicit that it is too early for firm
+    conclusions.
+  research_designs: [institutional_case_study, historical_comparative, descriptive_statistics]
+  primary_design: institutional_case_study
+  pillars: [tools, sectors]
+  themes: [interoperability, political_economy]
+  countries: [USA, CHN, JPN, KOR, TWN]
+  technologies: [semiconductors]
+  study_period: "1977-2020"
+  funding_conflicts: "No funding statement in the journal HTML read. Author at the Peterson Institute for International Economics and CEPR. Draws on industry-association (SIA, SEMI) statements and reports for some facts."
+  full_text_availability: open_access
+  sources_consulted: ["https://doi.org/10.11644/kiep.eaer.2020.24.4.384", "https://api.crossref.org/works/10.11644/kiep.eaer.2020.24.4.384"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Crossref verified (EAER 24(4), 349-388, 2020). Read the open-access (CC BY 4.0) full-text HTML at the DOI landing page: abstract, sections I, II.3-4, IV and V. The HTML has no page numbers, so locations cite sections. Id uses 'united' as first content word after 'How the'. PIIE WP landing URL confirmed by HTTP redirect only, not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "No causal estimation."}
+    identification_strategy: {rating: not_applicable, note: "Narrative policy history."}
+    measurement_quality: {rating: moderate, note: "Trade data from Census and WITS; key facts on export-control effects come from industry statements and press reports."}
+    counterfactual_credibility: {rating: low, note: "Claims about what controls achieved or cost are not compared with a counterfactual."}
+    sample_coverage: {rating: high, note: "Covers the main policy actions in the US, Japan, Korea, Taiwan and China over four decades."}
+    statistical_uncertainty: {rating: not_applicable, note: "No statistical inference."}
+    robustness: {rating: not_applicable, note: "No estimation."}
+    external_validity: {rating: moderate, note: "Insights on extraterritorial controls and value-chain fragmentation transfer to other chokepoint technologies; events after 2020 not covered."}
+    transparency_reproducibility: {rating: moderate, note: "Sources cited throughout; open access."}
+    conflicts_of_interest: {rating: moderate, note: "No funding conflict identified, but several effectiveness and cost claims rely on SIA and SEMI, which lobbied against the controls."}
+    neis_relevance: {rating: high, note: "Directly on export controls, tariffs, allied coordination and unintended effects in semiconductors."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "No sample."}
+    policy_endogeneity: {level: not_applicable, note: "No estimation."}
+    reverse_causality: {level: not_applicable, note: "No estimation."}
+    omitted_variables: {level: not_applicable, note: "No estimation."}
+    pre_trend_violation: {level: not_applicable, note: "No estimation."}
+    anticipation_effects: {level: some_concerns, note: "China's 2020 stockpiling of chips and tools in anticipation of controls muddies observed trade flows."}
+    treatment_heterogeneity: {level: not_applicable, note: "No estimation."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: not_applicable, note: "No sample."}
+    publication_bias: {level: unclear, note: "Narrative selection of episodes."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "Evaluates US export controls and tariffs directly; precursor to CHIPS Act and 2022-2024 control rounds."}
+
+policy_cases:
+  - policy_case_id: bown2020united-pc1
+    program: "US Entity List and foreign direct product rule export controls on Huawei and SMIC (May/Aug 2019; May/Aug/Dec 2020)"
+    legislation: []
+    instrument_ids: [export_control]
+    objective: "Deny Huawei semiconductor inputs to protect 5G critical infrastructure; later constrain Chinese foundries."
+    rationales: [coercion_exposure]
+    rationale_evidence: "National-security rationale asserted by government; the paper asks whether the controls were the minimum necessary, without resolving it."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: multilateral
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "US leads in design, EDA software and equipment; fabrication concentrated in Taiwan and Korea."
+    implementation_period: "2019-2020"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: "Licence requirement for US items; extended extraterritorially to foreign products made with US tools"
+    design_features: [targeting_precision]
+    complementary_policies: "Section 301 tariffs; Phase One purchase commitments; proposed NDAA 2021 semiconductor subsidies."
+    institutional_arrangements: "Commerce Department (BIS) Entity List; unilateral, without allied agreement."
+  - policy_case_id: bown2020united-pc2
+    program: "Section 301 tariffs on semiconductor imports from China (25 percent, July 2018) and the Phase One agreement (Feb 2020)"
+    legislation: ["Trade Act of 1974 Section 301"]
+    instrument_ids: [tariff]
+    objective: "Pressure China over forced technology transfer, IP theft and subsidies."
+    rationales: [coercion_exposure]
+    rationale_evidence: "Asserted in USTR reports; the paper notes little evidence by end-2020 that the concerns were addressed."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2018-2020"
+    policy_intensity: "25 percent ad valorem tariff on Chinese semiconductors"
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: "Export controls running in the opposite direction to Phase One purchase commitments."
+    institutional_arrangements: "USTR."
+  - policy_case_id: bown2020united-pc3
+    program: "1986 US-Japan Semiconductor Trade Agreement (antidumping suspension agreement with price/export restraints and a 20 percent market-access expectation), enforced with 100 percent tariffs in 1987"
+    legislation: []
+    instrument_ids: [antidumping_cvd, import_quota, reciprocal_market_access]
+    objective: "Protect US chipmakers from Japanese dumping and open the Japanese market."
+    rationales: [none_identified]
+    rationale_evidence: "Industry-driven response to alleged dumping and closed Japanese markets; no market-failure rationale is established. The paper documents knock-on effects rather than testing the rationale."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: regional_bloc
+    technologies: [semiconductors]
+    supply_chain_nodes: [Components]
+    technical_maturity: industrial_scaling
+    commercial_maturity: industrial_scaling
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Japan had overtaken US firms in DRAM."
+    implementation_period: "1986-1991"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: "SEMATECH consortium from 1987."
+    institutional_arrangements: "Bilateral government agreement under US trade-remedy law."
+  - policy_case_id: bown2020united-pc4
+    program: "Japan's 2019 export controls on hydrogen fluoride, fluorinated polyimides and photoresist to South Korea"
+    legislation: []
+    instrument_ids: [export_control]
+    objective: "Leverage in a bilateral foreign-policy dispute."
+    rationales: [none_identified]
+    rationale_evidence: "Political dispute unrelated to market failure."
+    barriers: [concentrated_upstream_supply]
+    country: JPN
+    geographic_scale: national
+    technologies: [semiconductors, chemicals]
+    supply_chain_nodes: [Refining, Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Japan supplied over 90 percent of Korea's imports of two of the three chemicals."
+    implementation_period: "2019-2020"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: []
+    complementary_policies: "Korean subsidies to domestic suppliers."
+    institutional_arrangements: "Korea filed a WTO dispute."
+
+findings:
+  - finding_id: bown2020united-f1
+    policy_case_id: bown2020united-pc1
+    research_question: "Did the initial US export controls deny Huawei the semiconductors it needed?"
+    pillar: tools
+    outcome_id: trade_diversion
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "The 2019 Entity List controls did not stop Huawei buying chips designed by fabless firms and made by TSMC, or chips from Samsung; US suppliers held only about 5 percent of China's chip imports, so the controls were both too broad for US firms and too narrow to meet the security goal, forcing escalation to the foreign direct product rule in 2020."
+    mechanism: "In a fragmented value chain, US-origin content sits in design, software and tools, not in the chips themselves; controls on US-made chips are easily routed around."
+    conditions: "Unilateral controls in a globally dispersed manufacturing industry."
+    limitations: "Effectiveness judged from industry reports and trade shares, not a causal analysis of Huawei's supply."
+    design_features_tested: [{feature: targeting_precision, result: "Controls aimed at chips rather than the chokepoint (tools, EDA) missed the target; tighter targeting of the chokepoint required extraterritorial reach."}]
+    source_location: "Section IV.2(1) 'The 2019 controls targeted semiconductors and software'; Figure 7"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bown2020united-f2
+    policy_case_id: bown2020united-pc1
+    research_question: "What costs did export controls impose on US firms?"
+    pillar: tools
+    outcome_id: producer_rents
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "More than a fifth of US chip-industry revenue came from Huawei and other Chinese firms; equipment makers reported lost sales to firms unrelated to Huawei after the May 2020 rule and warned that the controls would push foreign customers to design out US tools."
+    mechanism: "Weaponising supply lines signals that US supply is unreliable, encouraging substitution away from US inputs."
+    conditions: "2019-2020 controls before allied alignment."
+    limitations: "Cost figures and design-out warnings come from SEMI and SIA statements, which had an interest in opposing the controls."
+    design_features_tested: []
+    source_location: "Section IV.2(1)-(2); Section V"
+    strategic_choices: [secure, preserve]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bown2020united-f3
+    policy_case_id: bown2020united-pc2
+    research_question: "Were US trade measures in semiconductors coherent with each other?"
+    pillar: institutions
+    outcome_id: state_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "The Phase One deal asked China to buy more US chips and equipment while export controls simultaneously barred sales to the Chinese firms most likely to buy them; by end-2020 there was little evidence the tariffs had changed the Chinese practices that motivated them, and the US industry opposed both measures."
+    mechanism: "Different agencies pursuing economic and security objectives with conflicting instruments."
+    conditions: "2018-2020 US trade policy toward China."
+    limitations: "Author's assessment; no measurement of Chinese policy change."
+    design_features_tested: []
+    source_location: "Section IV.1 'US Tariffs and China's Unfair Trade Practices'; Section V, first two paragraphs; Figure 6"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: bown2020united-f4
+    policy_case_id: bown2020united-pc3
+    instrument_attribution: package
+    research_question: "What were the effects of the 1986 US-Japan Semiconductor Trade Agreement?"
+    pillar: tools
+    outcome_id: consumer_prices
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Once binding, the agreement raised chip prices that hurt US computer makers, let Japanese firms use cartel-like profits to fund next-generation R&D and capital spending, and, amid a memory shortage, opened the US market to Korean entrants whose US import share roughly doubled from 1988 to 1989."
+    mechanism: "Export restraints on the leader create quota rents and price rises that finance the restrained firms and invite third-country entry."
+    conditions: "DRAM market after the 1987 US tariff retaliation."
+    limitations: "Historical narrative drawing on Irwin and others; no counterfactual."
+    design_features_tested: []
+    source_location: "Section II.3-II.4 'The Entrance of South Korea and Taiwan and the Emergence of More Tariffs'; Figure 1"
+    strategic_choices: [preserve, catch_up]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: bown2020united-f5
+    policy_case_id: bown2020united-pc4
+    research_question: "How do targets respond to export controls on concentrated inputs?"
+    pillar: tools
+    outcome_id: dependency_reduction
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: qualitative_mechanism
+    principal_result: "Japan's 2019 controls on three chemicals, of which it supplied over 90 percent of Korea's imports of two, were not ultimately enforced to cut supply, but prompted Korean calls for subsidies and a WTO case; by 2020 an SK-group firm was producing etching gas and preparing photoresist output, eroding Japan's leverage."
+    mechanism: "Threatened controls reveal vulnerability and trigger target-country substitution, reducing the controlling country's future leverage."
+    conditions: "Mature chemical inputs that a capable target can learn to produce."
+    limitations: "Based on press reports; extent of Korean substitution not quantified."
+    design_features_tested: []
+    source_location: "Section IV.4 'Japan's Export Controls on Semiconductor Chemicals Destined for South Korea'; Section V"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates: []

@@ -1,0 +1,261 @@
+study:
+  study_id: javorcik2004does
+  title: "Does Foreign Direct Investment Increase the Productivity of Domestic Firms? In Search of Spillovers Through Backward Linkages"
+  authors: ["Javorcik, Beata Smarzynska"]
+  year: 2004
+  journal_or_publisher: "American Economic Review 94(3): 605-627"
+  doi: "10.1257/0002828041464605"
+  working_paper_id: "World Bank Policy Research Working Paper 2923"
+  url: "https://users.ox.ac.uk/~econ0247/JavorcikAER.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "World Bank Policy Research Working Paper 2923 (2002)", url: "https://doi.org/10.1596/1813-9450-2923", relation: earlier_working_paper}
+  summary: "Uses a Lithuanian manufacturing firm panel (1996-2000) to ask whether foreign presence raises domestic firm productivity, distinguishing within-industry (horizontal) effects from effects through supply relationships. Productivity of firms is positively correlated with foreign presence in the downstream industries they supply (backward linkages), but not with foreign presence in their own industry or in upstream supplier industries. The backward-linkage association is driven by partially foreign-owned affiliates; wholly owned affiliates, which source less locally, show no such association. Estimates come from differenced production functions with industry, region and year effects and an Olley-Pakes correction, so they are conditional correlations rather than causal estimates of any FDI policy. The paper supports the idea that supplier linkages are the channel through which FDI benefits local firms, and that ownership structure conditions it."
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [interoperability, additionality]
+  countries: [LTU]
+  technologies: [manufacturing_general]
+  study_period: "1996-2000"
+  funding_conflicts: "Author was World Bank staff; earlier version issued as a World Bank working paper. No other conflicts noted in the sections read."
+  full_text_availability: open_access
+  sources_consulted: ["https://users.ox.ac.uk/~econ0247/JavorcikAER.pdf", "https://api.crossref.org/works/10.1257/0002828041464605"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and web search; read the AER version hosted on the author's Oxford page (intro, Tables 7-8, results text)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Differencing and Olley-Pakes address firm effects and input endogeneity, but FDI may locate in industries with rising supplier productivity."}
+    identification_strategy: {rating: low, note: "No exogenous source of variation in foreign presence."}
+    measurement_quality: {rating: moderate, note: "Linkage measures from national input-output table; firm output deflated by industry prices."}
+    counterfactual_credibility: {rating: low, note: "No explicit counterfactual."}
+    sample_coverage: {rating: moderate, note: "Enterprise survey covering firms with most of sector output in one small transition economy."}
+    statistical_uncertainty: {rating: moderate, note: "Industry-year clustered SEs; backward coefficient significant across differences."}
+    robustness: {rating: moderate, note: "Holds in first, second and fourth differences and with Olley-Pakes."}
+    external_validity: {rating: low, note: "Small open transition economy with skilled labour; FDI largely privatisation-driven."}
+    transparency_reproducibility: {rating: moderate, note: "Survey data from Lithuanian statistics office; method replicable."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: moderate, note: "Evidence on supplier-linkage spillovers from foreign investment, relevant to FDI attraction and allied investment."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Foreign investors choose more promising industries."}
+    policy_endogeneity: {level: not_applicable, note: "No specific policy evaluated."}
+    reverse_causality: {level: some_concerns, note: "Productive supplier sectors may attract downstream FDI."}
+    omitted_variables: {level: some_concerns, note: "Industry-level demand controlled, but other time-varying sector shocks possible."}
+    pre_trend_violation: {level: unclear, note: "Not an event design."}
+    anticipation_effects: {level: not_applicable, note: "Not an event design."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects differ sharply by ownership structure."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Firms must appear in consecutive years for differencing."}
+    publication_bias: {level: some_concerns, note: "FDI spillover literature reports heterogeneous, often null, horizontal effects."}
+    model_dependence: {level: some_concerns, note: "Production function and Olley-Pakes assumptions."}
+  us_applicability: {rating: low, note: "Transition economy at a different stage; relevant mainly as mechanism evidence for supplier linkages with foreign investors in the US."}
+
+policy_cases:
+  - policy_case_id: javorcik2004does-pc1
+    program: "Inward FDI in Lithuanian manufacturing during privatisation and opening (no specific incentive evaluated)"
+    instrument_ids: [horizontal_policy_reference]
+    objective: "Attract FDI to raise productivity of domestic industry."
+    rationales: [knowledge_spillovers]
+    rationale_evidence: "Provides associational evidence consistent with knowledge spillovers to suppliers; does not evaluate a policy instrument."
+    barriers: [weak_supplier_ecosystem, limited_production_experience]
+    country: LTU
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Domestic firms behind foreign affiliates in productivity."
+    implementation_period: "1996-2000"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [foreign_investment_treatment]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: javorcik2004does-f1
+    policy_case_id: javorcik2004does-pc1
+    research_question: "Do foreign affiliates raise productivity of their local suppliers?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Domestic firm productivity is positively associated with foreign presence in the downstream industries they supply; the author reports a one-standard-deviation rise in downstream foreign presence associated with about a 15 percent rise in each supplier's output."
+    mechanism: "Multinationals transfer knowledge to, and raise demands on, local suppliers."
+    conditions: "Small transition economy with skilled labour; manufacturing."
+    limitations: "No exogenous variation in FDI; industry-level linkage measures."
+    design_features_tested: []
+    source_location: "Table 7, panel A, p. 620; text p. 607 and p. 621"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 7, panel A, p. 620 (Backward positive and significant in all four columns); text p. 607 and p. 621 (one-s.d., about 4 pp, rise in Backward associated with a 15 percent rise in output; fn. 26: based on the domestic-firm Olley-Pakes column)"
+  - finding_id: javorcik2004does-f2
+    policy_case_id: javorcik2004does-pc1
+    research_question: "Does foreign presence raise productivity of domestic competitors in the same industry?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "No significant association between foreign presence in the same industry (horizontal) and firm productivity growth in the first-difference regressions; only the long-difference results, based on few observations, hint at intra-industry spillovers."
+    mechanism: "Multinationals guard technology from local competitors."
+    conditions: "Same sample and specifications as the backward-linkage result."
+    limitations: "Industry-level linkage measure; long-difference results rest on a small sample (author's caution)."
+    design_features_tested: []
+    source_location: "Table 7, p. 620; text p. 621; Section I, p. 607"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: corrected. The finding lumped the forward-linkage result into a null, but the author reports a negative Forward coefficient, significant in two Table 7 and three of four Table 8 regressions (pp. 621-623); split out as f4. Horizontal null confirmed (text p. 621)."
+  - finding_id: javorcik2004does-f3
+    policy_case_id: javorcik2004does-pc1
+    research_question: "Does foreign ownership structure condition supplier spillovers?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Backward-linkage associations come from partially foreign-owned affiliates; foreign presence through wholly owned affiliates shows no significant association with supplier productivity."
+    mechanism: "Partially owned affiliates source more inputs locally than wholly owned ones."
+    conditions: "Ownership categories with 10-99 percent versus 99+ percent foreign capital."
+    limitations: "Ownership structure itself is chosen by investors."
+    design_features_tested: [{feature: foreign_investment_treatment, result: "Shared ownership associated with supplier spillovers; full ownership not."}]
+    source_location: "Table 8, p. 622"
+    strategic_choices: [partner, catch_up]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 8, cols. 1-4, p. 622 (Backward-partial positive and significant in the full sample; Backward-full not significantly positive; difference significant in three of four cases, text p. 622)"
+  - finding_id: javorcik2004does-f4
+    policy_case_id: javorcik2004does-pc1
+    research_question: "Does foreign presence in input-supplying industries affect domestic firms that buy those inputs?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "The forward-linkage measure (foreign presence in upstream supplying industries) carries a negative coefficient, significant in two Table 7 regressions and in three of four Table 8 regressions; the author suggests foreign-upgraded inputs may cost more without local buyers being able to use their higher technology content."
+    mechanism: "Foreign owners of suppliers upgrade and reprice inputs; downstream local firms bear the higher cost."
+    conditions: "Lithuanian manufacturing, 1996-2000, first-difference regressions."
+    limitations: "Not significant in every specification; industry-level linkage measure; the mechanism is the author's conjecture."
+    design_features_tested: []
+    source_location: "Table 7, p. 620; Table 8, p. 622; text pp. 621-623"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+    check_note: "Added by AI second-pass check 2026-12-09: adverse forward-linkage result had been folded into the null finding f2."
+
+effect_estimates:
+  - estimate_id: javorcik2004does-e1
+    finding_id: javorcik2004does-f1
+    outcome_measure: "Change in ln TFP (Olley-Pakes)"
+    treatment_measure: "Backward: foreign presence in downstream sourcing industries"
+    estimate: 0.0407
+    unit: "coefficient on Backward (percentage-point share), first differences"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0163
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "3,765 observations"
+    estimation_method: "First-differenced Olley-Pakes TFP regression, industry, region and year FE"
+    specification: "Panel A, Olley-Pakes, all firms"
+    time_horizon: "Annual changes 1996-2000"
+    baseline: ""
+    geography: LTU
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 7, panel A, col. 3, p. 620"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 7, panel A, col. 3 (Olley-Pakes, all firms), p. 620 (0.0407**, SE 0.0163, N 3,765)"
+  - estimate_id: javorcik2004does-e2
+    finding_id: javorcik2004does-f2
+    outcome_measure: "Change in ln TFP (Olley-Pakes)"
+    treatment_measure: "Horizontal: foreign share of own-industry output"
+    estimate: -0.0019
+    unit: "coefficient on Horizontal, first differences"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0025
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "3,765 observations"
+    estimation_method: "First-differenced Olley-Pakes TFP regression"
+    specification: "Panel A, Olley-Pakes, all firms"
+    time_horizon: "Annual changes 1996-2000"
+    baseline: ""
+    geography: LTU
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 7, panel A, col. 3, p. 620"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: corrected sign. Table 7 panel A col. 3, p. 620 reports Horizontal = -0.0019 (SE 0.0025); the minus sign is a special glyph that plain text extraction drops. Still not significant."
+  - estimate_id: javorcik2004does-e3
+    finding_id: javorcik2004does-f3
+    outcome_measure: "Change in ln TFP (Olley-Pakes)"
+    treatment_measure: "Backward linkage via partially foreign-owned affiliates"
+    estimate: 0.0499
+    unit: "coefficient, first differences"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0146
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "3,765 observations"
+    estimation_method: "First-differenced Olley-Pakes TFP regression"
+    specification: "Olley-Pakes, all firms"
+    time_horizon: "Annual changes 1996-2000"
+    baseline: ""
+    geography: LTU
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 8, col. 3, p. 622"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 8, col. 3 (Olley-Pakes, all firms), p. 622 (Backward partial ownership 0.0499***, SE 0.0146, N 3,765)"
+  - estimate_id: javorcik2004does-e4
+    finding_id: javorcik2004does-f3
+    outcome_measure: "Change in ln TFP (Olley-Pakes)"
+    treatment_measure: "Backward linkage via wholly foreign-owned affiliates"
+    estimate: 0.0020
+    unit: "coefficient, first differences"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0171
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "3,765 observations"
+    estimation_method: "First-differenced Olley-Pakes TFP regression"
+    specification: "Olley-Pakes, all firms"
+    time_horizon: "Annual changes 1996-2000"
+    baseline: ""
+    geography: LTU
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 8, col. 3, p. 622"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 8, col. 3 (Olley-Pakes, all firms), p. 622 (Backward full ownership 0.0020, SE 0.0171, not significant)"

@@ -1,0 +1,251 @@
+study:
+  study_id: odenweller2022probabilistic
+  title: "Probabilistic feasibility space of scaling up green hydrogen supply"
+  authors: ["Odenweller, Adrian", "Ueckerdt, Falko", "Nemet, Gregory F.", "Jensterle, Miha", "Luderer, Gunnar"]
+  year: 2022
+  journal_or_publisher: "Nature Energy 7(9), 854-865"
+  doi: "10.1038/s41560-022-01097-4"
+  working_paper_id: ""
+  url: "https://www.researchsquare.com/article/rs-1318076/latest.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Research Square preprint rs-1318076 v1 (24 Feb 2022, CC BY 4.0), version read", url: "https://doi.org/10.21203/rs.3.rs-1318076/v1", relation: preprint}
+  summary: >-
+    Projects electrolyser capacity for green hydrogen in the EU and globally with an S-shaped technology diffusion
+    model, drawing its uncertain parameters (2023 starting capacity from the IEA project database, emergence growth
+    rate, policy-driven demand pull) by Monte Carlo. In the main case electrolysers grow as fast as wind and solar did
+    in their fastest period (1995-2010). Even then green hydrogen very likely stays a marginal energy source through
+    2030 in the EU and 2035 globally, the EU's 2024 and 2030 electrolyser targets are out of reach in all but the
+    most optimistic draws, and capacity after 2040 is highly uncertain. Growth rates seen in wartime mobilisation or
+    centrally coordinated build-outs would make the EU 2030 target likely, but supply would still be small in 2030.
+    The authors argue that scarcity and uncertainty deter investment in end-uses and infrastructure. The results are
+    modelled projections conditional on continued policy support, not observed policy effects.
+  research_designs: [calibrated_model, historical_comparative]
+  primary_design: calibrated_model
+  pillars: [sectors]
+  themes: [sequencing]
+  countries: [EUU, WLD]
+  technologies: [green_hydrogen]
+  study_period: "Projections 2023-2050; growth analogues 1995-2010"
+  funding_conflicts: "Not checked in the preprint pages read; authors at PIK, University of Wisconsin-Madison and adelphi research."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.researchsquare.com/article/rs-1318076/latest.pdf"
+    - "https://api.crossref.org/works/10.1038/s41560-022-01097-4"
+    - "https://api.openalex.org/works/doi:10.1038/s41560-022-01097-4"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Wave 5 batch D5 (NR2-049). Verified via Crossref and OpenAlex. Read the open Research Square preprint (v1, Feb 2022, CC BY 4.0) via pdftotext: abstract, introduction, results (pp. 5-8), discussion (pp. 8-10), methods data section. Numbers and page locations refer to the preprint; the published Nature Energy version may differ. The preprint is internally inconsistent on the EU 2040 interquartile range (abstract vs discussion), so those figures were not recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Modelled projection, not an effect estimate."}
+    identification_strategy: {rating: not_applicable, note: "No causal identification; parameters calibrated to analogues."}
+    measurement_quality: {rating: moderate, note: "Initial capacity from IEA project database plus own review of 49 large projects; announcements are noisy."}
+    counterfactual_credibility: {rating: moderate, note: "Wind and solar analogues are a reasonable but contestable benchmark for electrolysers."}
+    sample_coverage: {rating: high, note: "Global project database (886 electrolysis projects) and EU/global regions."}
+    statistical_uncertainty: {rating: high, note: "Fully probabilistic; uncertainty is the main output."}
+    robustness: {rating: moderate, note: "Sensitivity to demand-pull anticipation and slice length shown in Extended Data."}
+    external_validity: {rating: moderate, note: "Pre-IRA, pre-REPowerEU parameterisation; US 45V credits not modelled."}
+    transparency_reproducibility: {rating: high, note: "Code and project tracking on GitHub per the methods."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: high, note: "Directly on feasibility of scaling an early-stage clean technology to policy targets."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Modelling study."}
+    policy_endogeneity: {level: not_applicable, note: "Modelling study."}
+    reverse_causality: {level: not_applicable, note: "Modelling study."}
+    omitted_variables: {level: not_applicable, note: "Modelling study."}
+    pre_trend_violation: {level: not_applicable, note: "Modelling study."}
+    anticipation_effects: {level: not_applicable, note: "Modelling study."}
+    treatment_heterogeneity: {level: not_applicable, note: "Modelling study."}
+    spillovers_to_controls: {level: not_applicable, note: "Modelling study."}
+    survivorship_bias: {level: some_concerns, note: "Growth analogues are technologies that succeeded (wind, solar, wartime products)."}
+    publication_bias: {level: unclear, note: "Single study."}
+    model_dependence: {level: high, note: "Logistic form, analogue choice and demand-pull magnitudes drive results."}
+  us_applicability: {rating: moderate, note: "Diffusion logic transfers to US hydrogen hubs and 45V; parameters are EU/global and pre-IRA."}
+
+policy_cases:
+  - policy_case_id: odenweller2022probabilistic-pc1
+    program: "EU Hydrogen Strategy electrolyser targets (6 GW by 2024, 40 GW by 2030, 500 GW by 2050) treated as demand pull"
+    legislation: []
+    instrument_ids: [sectoral_policy_package]
+    objective: "Scale renewable hydrogen supply for hard-to-electrify sectors"
+    rationales: [environmental_externalities, learning_externalities]
+    rationale_evidence: "Assumed from climate goals; the study tests feasibility of targets, not the rationale."
+    barriers: [technical_uncertainty, demand_uncertainty, infrastructure_constraint, coordination_failure]
+    country: EUU
+    geographic_scale: regional_bloc
+    technologies: [green_hydrogen]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: demonstration
+    commercial_maturity: first_commercial
+    industrial_maturity: demonstration
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "About 600 MW installed globally in 2021, mostly small plants under 10 MW"
+    implementation_period: "2020-2050"
+    policy_intensity: "Capacity targets: 6 GW (2024), 40 GW (2030), 500 GW (2050)"
+    eligibility: ""
+    conditionality: ""
+    design_features: [predictability]
+    complementary_policies: "Requires simultaneous build-out of renewables, transport infrastructure and end-use demand"
+    institutional_arrangements: "EU-level strategy; member-state implementation"
+  - policy_case_id: odenweller2022probabilistic-pc2
+    program: "Hypothetical emergency-like deployment of electrolysers at growth rates seen in wartime mobilisation or centrally coordinated build-outs"
+    legislation: []
+    instrument_ids: [sectoral_policy_package]
+    objective: "Overcome near-term hydrogen scarcity"
+    rationales: [coordination_failure, learning_externalities]
+    rationale_evidence: "Argued from historical analogues; not tested."
+    barriers: [coordination_failure, demand_uncertainty]
+    country: WLD
+    geographic_scale: global
+    technologies: [green_hydrogen]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: demonstration
+    commercial_maturity: first_commercial
+    industrial_maturity: demonstration
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Projection to 2030-2050"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [generosity]
+    complementary_policies: ""
+    institutional_arrangements: "Analogues include US WWII aircraft and Liberty ships, French nuclear and Chinese high-speed rail"
+
+findings:
+  - finding_id: odenweller2022probabilistic-f1
+    policy_case_id: odenweller2022probabilistic-pc1
+    research_question: "Are announced capacity targets for an early-stage clean technology achievable on plausible growth paths?"
+    pillar: sectors
+    outcome_id: production_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "With electrolysers growing as fast as wind and solar once did, the EU 40 GW 2030 target is reached only at the 95th percentile of outcomes, the 6 GW 2024 target is infeasible, and the global 154 GW of 2030 announcements lies beyond the 95th percentile."
+    mechanism: "Exponential growth from a tiny base takes years to reach material scale; 80 percent of capacity announced for 2023 lacked a final investment decision."
+    conditions: "Conventional (wind/solar) growth rates, 5-year demand-pull anticipation, continued policy support."
+    limitations: "Modelled projection; pre-IRA and pre-REPowerEU; preprint figures."
+    design_features_tested: []
+    source_location: "Preprint, Results, p. 6"
+    strategic_choices: [watch, accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: odenweller2022probabilistic-f2
+    policy_case_id: odenweller2022probabilistic-pc1
+    research_question: "Does policy-driven deployment of immature technologies deliver material supply in the near term?"
+    pillar: sectors
+    outcome_id: deployment
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: modelled
+    principal_result: "Green hydrogen likely (75 percent) supplies under 1 percent of final energy until 2030 in the EU and 2035 globally, and the breakthrough year is unlikely before 2037 in the EU; capacity in 2040 and beyond remains highly uncertain."
+    mechanism: "Scarcity and uncertainty create a three-sided chicken-and-egg problem across supply, infrastructure and end-use, and encourage investors to wait."
+    conditions: "Conventional growth; results conditional on continuous policy-backed demand pull."
+    limitations: "Modelled; investor-deterrence mechanism argued, not estimated."
+    design_features_tested: []
+    source_location: "Preprint, Abstract p. 2; Discussion and Conclusion, pp. 8-9"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: odenweller2022probabilistic-f3
+    policy_case_id: odenweller2022probabilistic-pc2
+    research_question: "Can emergency-scale, coordinated support overcome maturity constraints?"
+    pillar: sectors
+    outcome_id: production_capacity
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Growth rates from wartime or centrally coordinated analogues raise the probability of meeting the EU 2030 target from 7 to 66 percent, but 2030 supply still likely stays under 2 percent of EU final energy, and the IEA net-zero 850 GW global 2030 capacity has only an 8 percent probability."
+    mechanism: "Gigawatt-scale deployment could trigger automation of electrolyser manufacturing and cost declines."
+    conditions: "Unconventional growth parameterised on non-energy analogues; demand pull still limits near-term capacity."
+    limitations: "Analogues are rare, selected successes from very different contexts; no instrument specified."
+    design_features_tested: [{feature: generosity, result: "Emergency-like coordinated effort raises the odds of hitting 2030 capacity targets but does not make near-term hydrogen abundant."}]
+    source_location: "Preprint, Emergency Deployment section, pp. 7-8; Figure 6"
+    strategic_choices: [accelerate, watch]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: odenweller2022probabilistic-e1
+    finding_id: odenweller2022probabilistic-f3
+    outcome_measure: "Probability of reaching the EU 40 GW electrolyser target by 2030"
+    treatment_measure: "Conventional (wind and solar 1995-2010) growth rates"
+    estimate: 7
+    unit: "percent probability"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Monte Carlo draws"
+    estimation_method: "Logistic diffusion model with truncated-normal parameter distributions"
+    specification: "Conventional growth, default 5-year demand-pull anticipation"
+    time_horizon: "2030"
+    baseline: "EU target 40 GW"
+    geography: EUU
+    technology: green_hydrogen
+    transferability: "Preprint value"
+    source_location: "Preprint, p. 8, paragraph on capacity distributions (Figure 6)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at preprint p. 8 (7 % under conventional growth)"
+  - estimate_id: odenweller2022probabilistic-e2
+    finding_id: odenweller2022probabilistic-f3
+    outcome_measure: "Probability of reaching the EU 40 GW electrolyser target by 2030"
+    treatment_measure: "Unconventional (emergency-like) growth rates"
+    estimate: 66
+    unit: "percent probability"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Monte Carlo draws"
+    estimation_method: "Logistic diffusion model with truncated-normal parameter distributions"
+    specification: "Unconventional growth analogues, default demand pull"
+    time_horizon: "2030"
+    baseline: "EU target 40 GW"
+    geography: EUU
+    technology: green_hydrogen
+    transferability: "Preprint value; analogues are exceptional episodes"
+    source_location: "Preprint, p. 8, paragraph on capacity distributions (Figure 6)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at preprint p. 8 (66 % under unconventional growth)"
+  - estimate_id: odenweller2022probabilistic-e3
+    finding_id: odenweller2022probabilistic-f3
+    outcome_measure: "Probability of reaching 850 GW global electrolysis capacity by 2030 (IEA NZE requirement)"
+    treatment_measure: "Unconventional (emergency-like) growth rates"
+    estimate: 8
+    unit: "percent probability"
+    estimate_type: calibrated_simulation
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Monte Carlo draws"
+    estimation_method: "Logistic diffusion model with truncated-normal parameter distributions"
+    specification: "Unconventional growth, global"
+    time_horizon: "2030"
+    baseline: "IEA Net Zero Emissions scenario 850 GW"
+    geography: WLD
+    technology: green_hydrogen
+    transferability: "Preprint value"
+    source_location: "Preprint, p. 8, paragraph on capacity distributions (Figure 6)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at preprint p. 8 (8 % probability for 850 GW global by 2030)"
