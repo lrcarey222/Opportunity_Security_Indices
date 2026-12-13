@@ -397,7 +397,8 @@ cards:
         212 cells are Secure: systemic resilience 179, coercive chokepoint 29, operational control 4 (the methods
         document still says 206: 175, 27, 4). 69 of the 101 Secure Extraction cells have no measured world share.
         Belgium crude oil is Secure (systemic resilience) on its import dependence, although its crude arrives through
-        Rotterdam: the route does not read who ships it.
+        Rotterdam: the route does not read who ships it. For an importer with no production of its own, Secure means
+        securing diversified imports, not building local production (NEIS decision, 2026-12-11).
         Japan EV refining (chokepoint) and Korea nuclear fuel (operational control) show the other two routes.
       explorer_path: "/countries/BEL?node=Oil|Extraction"
     alternatives:
