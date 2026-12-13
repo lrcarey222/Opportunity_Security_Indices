@@ -21,6 +21,7 @@ naics_lq_min: 1.25
 site_percentile: 0.5
 site_max_miles_hv: 3          # reported only (fitting_sites_near_hv_n)
 plant_match_miles: 1.0
+capacity_min_for_label: 1.0   # GWh/yr: NAATBatt capacity counts as plant evidence from 1 GWh/yr (pilot lines do not)
 statuses:
   operating: [Operating]
   pipeline: [Under Construction, Announced]
@@ -85,6 +86,7 @@ stages:
     naics: ["3361", "3363", "3359"]
     adjacent: [{stage: ev_customers, miles: 50}, {stage: components, miles: 10}, refining]
     site_layer: cells
+    capacity_layers: [cells]          # GWh/yr of cells only: packs are built from cells, so summing double-counts
   - id: deployment
     osi_stage: Deployment
     name: Deployment (grid battery storage)

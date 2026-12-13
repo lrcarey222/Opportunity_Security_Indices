@@ -36,8 +36,10 @@ Tech Tracker.
 
 Results are in `outputs/sector_fit/` (`batteries_summary.md` to start). The method, findings and gaps are in
 [docs/sector_fit.md](docs/sector_fit.md). Run it after `assess.py`, because it reads the shortlist and tiers.
-Extraction uses USGS mines and deposits (`scripts/fetch/usgs_minerals.py`, run before `sector_fit.py`). Plant
-capacities need a registered download of the NAATBatt database, matched with `scripts/fetch/plant_capacity.py`.
+Extraction uses USGS mines and deposits (`scripts/fetch/usgs_minerals.py`, run before `sector_fit.py`). Battery
+cell capacity (GWh/yr) comes from the NAATBatt database. Someone has to register to download it; then run
+`scripts/fetch/plant_capacity.py --file <workbook>`. Plant rows stay local; outputs carry candidate totals,
+credited to DOE/NLR/Alliance/NAATBatt.
 
 ## US national pilot
 

@@ -10,7 +10,8 @@ stage it reports four kinds of evidence, set in config/sector_fit/<tech>.yml:
       investment where capacity is missing),
     - EPA GHGRP reporters (operating heavy-industry plants, by NAICS), and
     - USGS mines and mineral plants / deposits (data/interim/usgs_minerals.csv, scripts/fetch/usgs_minerals.py);
-  with a capacity figure (GWh, GW, t) where data/interim/plant_capacity.csv supplies one;
+  plus capacity (GWh/yr) from data/interim/plant_capacity.csv (NAATBatt cell and module/pack plants, placed by
+  their own coordinates; scripts/fetch/plant_capacity.py), summed per candidate and stage;
 * specialisation: QCEW location quotients of the stage's industries above a jobs floor, plus optional metric
   signals (e.g. a chemical complex, queued storage);
 * adjacency: plants of neighbouring stages within a stage-specific distance (10 mi for supplier-park stages,
@@ -167,14 +168,6 @@ def load_plants(con, cfg: dict, cfg_dir: Path) -> pd.DataFrame:
     if p.empty:
         return p
     p = p.drop_duplicates(["point_id", "layer"])
-    # optional plant capacities (GWh, GW, t) matched to point ids by scripts/fetch/plant_capacity.py
-    cap = INTERIM / "plant_capacity.csv"
-    if cap.exists():
-        c = pd.read_csv(cap)
-        p = p.merge(c[["point_id", "layer", "capacity", "capacity_unit", "capacity_source"]],
-                    on=["point_id", "layer"], how="left")
-    else:
-        p["capacity"], p["capacity_unit"], p["capacity_source"] = np.nan, None, None
     unlisted = sorted(set(p.loc[p.layer_basis.str.contains("not listed"), "company"]))
     if unlisted:
         print(f"materials companies missing from {cfg.get('materials_companies')} (filed as unclassified): {unlisted}")
@@ -249,6 +242,13 @@ def main() -> None:
     dep = p[p.status_group == "deposit"] if len(p) else p
     p = p[p.status_group != "deposit"] if len(p) else p
     req = site_requirements(p, zones, cfg)
+    # plant capacities (NAATBatt; plant rows stay in data/interim, only candidate totals are written out)
+    capt = pd.DataFrame()
+    if (INTERIM / "plant_capacity.csv").exists():
+        layer_stage = {L["id"]: L["stage"] for L in cfg["layers"]}
+        capt = pd.read_csv(INTERIM / "plant_capacity.csv")
+        capt = capt[capt.layer.isin(layer_stage)].assign(stage=lambda d: d.layer.map(layer_stage))
+        capt = capt.dropna(subset=["candidate_id"])
     bar = dict(zip(req.stage, req.site_bar_acres))
     post = us_posture(cfg["osi_tech"])
 
@@ -266,12 +266,17 @@ def main() -> None:
         no_plants = st.get("plant_source") == "none"   # judged on workforce, signals and site only
         covered = st.get("covered", True) is not False and (len(sp) > 0 or no_plants or (len(dep) > 0 and (dep.stage == sid).any()))
         own = (sp.groupby(["candidate_id", "status_group"])
-               .agg(n=("point_id", "count"), capex=("capex_musd", "sum"), cap=("capacity", "sum"))
+               .agg(n=("point_id", "count"), capex=("capex_musd", "sum"))
                .unstack(fill_value=0)) if len(sp) else pd.DataFrame()
         lay = (p[p.stage == sid].groupby("candidate_id").layer.agg(lambda s: ", ".join(sorted(set(s))))
                if len(p) else pd.Series(dtype=str))
         dep_n = dep[dep.stage == sid].drop_duplicates("point_id").groupby("candidate_id").size() if len(dep) else pd.Series(dtype=int)
-        cap_unit = (sp.capacity_unit.dropna().iloc[0] if len(sp) and sp.capacity_unit.notna().any() else None)
+        cs = capt[capt.stage == sid] if len(capt) else capt
+        if len(cs) and st.get("capacity_layers"):      # e.g. cells only: packs are built from cells
+            cs = cs[cs.layer.isin(st["capacity_layers"])]
+        cap_by = (cs.groupby(["candidate_id", "status_group"]).capacity.sum().unstack(fill_value=0)
+                  if len(cs) else pd.DataFrame())
+        cap_unit = cs.capacity_unit.iloc[0] if len(cs) else None
         # neighbouring-stage plants within each stage-specific distance of the candidate centroid
         adj_capex = np.zeros(len(cand))
         adj_n = np.zeros(len(cand), dtype=int)
@@ -311,7 +316,8 @@ def main() -> None:
                  "osi_node": st["osi_node"], "covered": covered, "plant_data": not no_plants,
                  "plants_operating_n": int(g("n", "operating")), "capex_operating_musd": g("capex", "operating"),
                  "plants_pipeline_n": int(g("n", "pipeline")), "capex_pipeline_musd": g("capex", "pipeline"),
-                 "capacity_operating": g("cap", "operating") or np.nan, "capacity_pipeline": g("cap", "pipeline") or np.nan,
+                 "capacity_operating": (float(cap_by.at[cid, "operating"]) if cid in cap_by.index and "operating" in cap_by else np.nan),
+                 "capacity_pipeline": (float(cap_by.at[cid, "pipeline"]) if cid in cap_by.index and "pipeline" in cap_by else np.nan),
                  "capacity_unit": cap_unit, "layers_present": lay.get(cid, ""),
                  "specialised_industries": "; ".join(hits), "local_signals": "; ".join(sig_hits),
                  "max_relevant_lq": mx, "signal_value": sig_val,
@@ -333,8 +339,15 @@ def main() -> None:
     # stages without an adjacency rule: Ready on site + signal; no Partial
     ready = site_ok & signal_ok & (adj_ok | ~has_adj)
     partial = site_ok & has_adj & (signal_ok | adj_ok)
+    # NAATBatt capacity counts as plant evidence too: CIM and NAATBatt sometimes place or date a plant differently
+    cmin = cfg.get("capacity_min_for_label", 1.0)   # pilot lines below this do not make a candidate Established
+    cap_op = df.capacity_operating.fillna(0) >= cmin
+    cap_pl = df.capacity_pipeline.fillna(0) >= cmin
+    df["sources_differ"] = np.select(
+        [cap_op & (df.plants_operating_n == 0), (df.plants_operating_n > 0) & df.capacity_unit.notna() & ~cap_op & cap_pl],
+        ["NAATBatt operating capacity, no CIM operating plant", "CIM operating, NAATBatt pipeline only"], "")
     df["label"] = np.select(
-        [~df.covered, df.plants_operating_n > 0, df.plants_pipeline_n > 0,
+        [~df.covered, (df.plants_operating_n > 0) | cap_op, (df.plants_pipeline_n > 0) | cap_pl,
          ready, partial, site_ok & df.fitting_sites_n.notna()],
         ["Not covered", "Established", "Emerging", "Ready", "Partial", "Site only"], "Weak")
     parts = []
@@ -431,10 +444,16 @@ def summary(df, p, req, homes, cfg, path: Path) -> None:
                                                                         capex_bn=("capex_musd", "sum"))
                   .assign(capex_bn=lambda d: (d.capex_bn / 1000).round(1)).reset_index())
         lines += ["## Plants by stage and source", "", plants.to_markdown(index=False), ""]
-        if p.capacity.notna().any():
-            cap = (pu.dropna(subset=["capacity"]).groupby(["stage", "capacity_unit", "status_group"])
-                   .agg(plants=("point_id", "count"), capacity=("capacity", "sum")).round(1).reset_index())
-            lines += ["## Plant capacity matched", "", cap.to_markdown(index=False), ""]
+        if df.capacity_unit.notna().any():
+            cap = (df[df.capacity_unit.notna()].groupby(["stage", "capacity_unit"])
+                   .agg(operating=("capacity_operating", "sum"), pipeline=("capacity_pipeline", "sum"),
+                        candidates_operating=("capacity_operating", lambda x: int((x > 0).sum())))
+                   .round(1).reset_index())
+            lines += ["## Plant capacity (NAATBatt)", "",
+                      "Cell and module/pack nameplate capacity from the NAATBatt Lithium-Ion Battery Supply Chain "
+                      "Database. Credit: DOE / National Laboratory of the Rockies (NLR) / Alliance for Energy "
+                      "Innovation / NAATBatt International. Plant-level rows are not redistributed here.", "",
+                      cap.to_markdown(index=False), ""]
     lines += ["## Site bar by stage", "", req.round(0).to_markdown(index=False), ""]
     for st in cfg["stages"]:
         if st.get("report") is False:

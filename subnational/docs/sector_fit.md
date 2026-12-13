@@ -56,7 +56,7 @@ domestic priority.
 | EPA GHGRP reporters (by NAICS) | grid refining (copper and non-ferrous smelting 331410, primary aluminium 331313) and components (rolling and drawing) | operating only |
 | USGS active mines and mineral plants (2003) | extraction: Established | `scripts/fetch/usgs_minerals.py`; only mines, not processing plants |
 | USGS MRDS deposits (producers, past producers, prospects; mostly before 2005) | extraction: Ready (a resource signal, not a plant) | same script; occurrences dropped |
-| plant capacity (GWh, GW, t) | any stage | `scripts/fetch/plant_capacity.py --file <downloaded table>` matches capacities to CIM plants (company + state, then location or segment; ambiguous rows go to an unmatched file, never guessed) |
+| NAATBatt Li-ion Battery Supply Chain Database (DOE/NLR/NAATBatt, September 2026) | battery assembly: cell capacity, GWh/yr | `scripts/fetch/plant_capacity.py --file <downloaded workbook>` places each cell and module/pack plant by its own coordinates |
 
 Both USGS sources are old:
 - a mine active in 2003 may have closed;
@@ -65,9 +65,27 @@ Both USGS sources are old:
 
 The solar "extraction" sites are industrial silica sand, not the high-purity quartz that polysilicon needs.
 
-**Capacity is still pending.** The intended battery source, the NAATBatt Li-ion Battery Supply Chain Database
-(NLR, formerly NREL), sits behind a registration form. Someone has to register and download it before
-`plant_capacity.py` can run.
+**Battery capacity (NAATBatt).** Cell and module/pack plants with a capacity in GWh or MWh per year are placed
+by their own coordinates:
+- Commercial and Precommercial plants count as operating.
+- Under construction, Planned and Paused plants count as pipeline.
+- Canceled and Bankrupt plants are dropped.
+
+The assembly stage sums **cells only** (`capacity_layers`), because packs are built from cells. US totals:
+299 GWh/yr operating and 469 GWh/yr in the pipeline. Bruegel's Transatlantic Clean Investment Monitor put
+operating US cell capacity at about 200 GWh in March 2025.
+
+NAATBatt capacity of 1 GWh/yr or more counts as plant evidence alongside CIM: pilot lines below that do not.
+`sources_differ` flags the regions where the two sources disagree on a plant's status or location. Examples:
+- **Washington Court House, OH:** NAATBatt places the Honda-LG cell plant here; CIM files it under Columbus.
+- **Kokomo and Kankakee:** CIM lists the plants as operating; NAATBatt lists them as pipeline.
+
+Refining capacities are reported in mixed tonnage units and are not summed.
+
+**Licence.** NAATBatt is free to use and copy provided its full notice travels with every copy of the data, and
+publications must credit DOE / National Laboratory of the Rockies (NLR) / Alliance for Energy Innovation /
+NAATBatt International. Downloading it requires registration. For both reasons, the plant-level rows stay in
+`data/interim` (not tracked); only candidate totals appear in `outputs/`, with the credit.
 
 `plant_source: none` marks a stage judged without plant data: workforce, signals and site only. Its labels
 never reach Established or Emerging. Grid assembly (transformers, switchgear, cables) and grid deployment work
@@ -152,7 +170,8 @@ The stage configs encode these patterns:
 - **Extraction:** USGS data is from 2003-2005. A current mine list would replace it, for example the USGS
   Mineral Industry Surveys or state geological surveys.
 - **Recovery:** relies on the company list; EPA's lithium-ion recycler list would add plants.
-- **Capacity (GWh, GW):** the matcher is ready, but it needs the registered NAATBatt download. Solar and grid
-  capacity have no open source yet: SEIA's map refuses automated access.
+- **Capacity:** only battery cell capacity (GWh) is covered so far. Gaps:
+  - refining tonnages are not summed;
+  - solar (GW) and grid capacity have no open plant-level source (SEIA's map refuses automated access).
 - **Europe:** the EU prototype has no plant-level clean-tech layer yet; Bruegel's plant data is not openly
   licensed.
