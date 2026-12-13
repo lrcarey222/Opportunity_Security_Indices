@@ -117,6 +117,22 @@ The model keeps five categories apart: (1) federal fiscal expenditure (budget-sc
 
 The existing-policy baseline for the pilot is `policy_baseline.csv`, built from the federal spending tracker's five ledgers by tech × stage. The tracker's rule that ledgers are never summed carries over. Tagging lines as legally committed or reformable is still a gap (`legally_committed`, `reformable` columns).
 
+### Outcomes beyond cost and coverage (`pm_outcomes.R`, `outcomes.csv`)
+
+These are reported per feasible scenario and never enter the objective. Method and sources: [OUTCOMES.md](OUTCOMES.md).
+
+- **Investment.** Optional intervention columns: `investment` and `investment_private` (expected $m per tranche) and `investment_mult` (per-tranche multipliers for learning). Public finance = investment − private. Only US plants count as US investment.
+- **Jobs (after Bartik).** `jobs` holds additional direct operating jobs: expected plants × additionality × a realisation factor. The other measures are derived from it and are never summed:
+  - total local jobs, using a commuting-zone multiplier;
+  - a national net-jobs range;
+  - construction job-years, from investment;
+  - earnings gains to original residents for booming, average and distressed sites;
+  - fiscal PV per direct job, as a descriptor only.
+- **Emissions: two channels, never summed.**
+  - *Production location.* `emissions_mt` holds lifetime emissions avoided by producing in the US rather than importing from China.
+  - *Transition potential.* Deployment kept going in a disruption relative to the no-new-policy baseline: signed Δ trusted supply × disruption years × forgone share × avoided Mt per unit. Transition efficiency is that potential per $bn of investment and per $bn of federal cost. This follows the method, not the numbers, of a transition-acceleration framework.
+  - *Baseline and allocation.* The baseline is a reporting LP: every choice off, committed capacity on, floors relaxed. Scenario and baseline allocate shared inputs by the same rule, weighting flows by avoided emissions per unit.
+
 ## 7. Project economics and investment response (`pm_econ.R`)
 
 - **Project-level cash flows** are unlevered, after-tax free cash flows discounted at the after-tax WACC.

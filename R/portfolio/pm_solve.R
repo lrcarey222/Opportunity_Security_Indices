@@ -64,7 +64,9 @@ pm_run <- function(data, sc, duals = TRUE) {
     if (s2$status == "optimal") { attr(s2$status, "time_limited") <- isTRUE(attr(sol$status, "time_limited")) || isTRUE(attr(s2$status, "time_limited")); sol <- s2; res$solution <- s2 }
   }
   res$time_limited <- isTRUE(attr(sol$status, "time_limited"))
-  res$results <- pm_extract(model, sol$x, x_cov = pm_flow_max(model, sol$x))
+  res$results <- pm_extract(model, sol$x, x_cov = pm_flow_max(model, sol$x, "report"), x_clim = pm_flow_max(model, sol$x, "climate"),
+                            x_base = pm_flow_max(model, sol$x, "baseline"))
+  res$results$outcomes <- pm_outcomes(res$results, model$data)
   res$constraints <- pm_constraint_report(model, sol$x, duals = duals)
   res
 }
@@ -104,22 +106,45 @@ pm_constraint_report <- function(model, x, duals = TRUE, tol = 1e-6) {
   rep
 }
 
-# Chain flows (e, y) are only as large as the optimum needs. For reporting stage coverage, hold the chosen portfolio
-# (integers, compacts, the coverage level m) fixed and maximise the flows the trusted inputs allow (one LP).
-pm_flow_max <- function(model, x) {
+# Reporting LPs over the chain flows (e, y, x), with the chosen portfolio held fixed (integers, every tranche, interactions,
+# compacts). Chain flows are otherwise only as large as the optimum needs. Three modes:
+#   "report"   stage coverage as solved: floors and the coverage level m kept; every flow weighted equally.
+#   "climate"  transition potential, scenario side: floors and m relaxed; flows weighted by avoided emissions per unit
+#              (outcome_params deploy_avoided_mt_per_unit), so shared inputs go to the deployment that avoids most.
+#   "baseline" the same rule with no new policy: every choice off, committed (forced) capacity on.
+# Returns the solution vector, or NULL when the LP fails (callers report NA, never a silent zero-flow fallback).
+pm_flow_max <- function(model, x, mode = c("report", "climate", "baseline")) {
+  mode <- match.arg(mode)
   fv <- model$flow_vars %||% integer(0)
+  if (mode == "baseline") {
+    x <- numeric(length(model$obj))
+    x[model$Z$var] <- model$var$lb[model$Z$var]
+    if (length(model$Cv)) x[model$Cv] <- model$var$lb[model$Cv]
+  }
   if (!length(fv)) return(x)
-  lb <- model$var$lb; ub <- model$var$ub; int <- model$var$type == "I"
-  lb[int] <- x[int]; ub[int] <- x[int]
-  if (!is.na(model$mvar)) lb[model$mvar] <- x[model$mvar] * (1 - 1e-9)
-  m2 <- model; m2$obj <- numeric(length(model$obj)); m2$obj[fv] <- 1; m2$maximize <- TRUE
+  lb <- model$var$lb; ub <- model$var$ub
+  pin <- unique(c(which(model$var$type == "I"), model$Z$var, model$W$var, model$Cv))
+  lb[pin] <- x[pin]; ub[pin] <- x[pin]
+  m2 <- model; m2$obj <- numeric(length(model$obj)); m2$maximize <- TRUE
+  if (mode == "report") {
+    m2$obj[fv] <- 1
+    if (!is.na(model$mvar)) lb[model$mvar] <- max(0, x[model$mvar] - 1e-9)
+  } else {
+    m2$obj[fv] <- 1e-3
+    for (scv in model$stage_cov) {
+      a <- pm_outcome_param(model$data, "deploy_avoided_mt_per_unit", scv$capability_id)
+      if (!is.na(a)) { v <- intersect(scv$expr$vars, fv); m2$obj[v] <- 1e-3 + max(a, 0) }
+    }
+    if (!is.na(model$mvar)) lb[model$mvar] <- 0
+    rq <- m2$row$requirement; m2$row$rhs[rq] <- ifelse(m2$row$dir[rq] == ">=", -1e12, 1e12)   # floors do not bind
+  }
   lp <- try(pm_solve_model(m2, lb = lb, ub = ub, types = rep("C", length(lb))), silent = TRUE)
-  if (inherits(lp, "try-error") || lp$status != "optimal") return(x)
+  if (inherits(lp, "try-error") || lp$status != "optimal") return(NULL)
   lp$x
 }
 
 # Extract portfolio, fiscal and outcome tables from a solution vector (x_cov: solution used for stage coverage).
-pm_extract <- function(model, x, x_cov = x) {
+pm_extract <- function(model, x, x_cov = x, x_clim = NULL, x_base = NULL) {
   Z <- model$Z; yrs <- model$years; iv <- model$data$interventions
   zval <- x[Z$var]
   on <- zval > 1e-6
@@ -168,7 +193,8 @@ pm_extract <- function(model, x, x_cov = x) {
     afford_pv = ev(model$expr$afford_pv), jobs = ev(model$expr$jobs), competitive_capacity = ev(model$expr$competitive),
     exposure = sum(model$metrics$exposure * zval), fiscal_total_nominal = sum(fiscal_year$fiscal),
     partner_benefit_pv = sum(model$metrics$partner_benefit * zval), partner_fiscal_pv = sum(model$metrics$partner_fiscal * zval),
-    n_interventions = length(unique(sel$id)), coverage_min = if (!is.na(model$mvar)) x[model$mvar] else NA
+    n_interventions = length(unique(sel$id)), coverage_min = if (!is.na(model$mvar)) x[model$mvar] else NA,
+    investment = sum(model$metrics$investment * zval), investment_private = sum(model$metrics$investment_private * zval)
   )
   interactions_on <- if (nrow(model$W)) {
     we <- model$W[model$W$y == length(yrs), , drop = FALSE]
@@ -177,10 +203,11 @@ pm_extract <- function(model, x, x_cov = x) {
   compacts_on <- if (length(model$Cv)) data.frame(compact_id = model$compacts$compact_id, adopted = x[model$Cv] > 0.5) else data.frame(compact_id = character(0), adopted = logical(0))
   # trusted supply by stage under each disruption and resilience year (after chain material balance, if any)
   cov <- if (length(model$stage_cov)) do.call(rbind, lapply(model$stage_cov, function(sc) {
-    v <- sum(sc$expr$coefs * x_cov[sc$expr$vars]) + sc$expr$const
+    at <- function(xx) if (is.null(xx)) NA_real_ else sum(sc$expr$coefs * xx[sc$expr$vars]) + sc$expr$const
+    v <- at(if (is.null(x_cov)) x else x_cov)
     data.frame(capability_id = sc$capability_id, disruption = sc$disruption, year = sc$year, trusted_supply = v, demand = sc$demand,
-               coverage = if (sc$demand > 0) v / sc$demand else NA)
-  })) else data.frame(capability_id = character(0), disruption = character(0), year = numeric(0), trusted_supply = numeric(0), demand = numeric(0), coverage = numeric(0))
+               coverage = if (sc$demand > 0) v / sc$demand else NA, climate_supply = at(x_clim), baseline_supply = at(x_base))
+  })) else data.frame(capability_id = character(0), disruption = character(0), year = numeric(0), trusted_supply = numeric(0), demand = numeric(0), coverage = numeric(0), climate_supply = numeric(0), baseline_supply = numeric(0))
   rownames(cov) <- NULL
   list(portfolio = port, fiscal_by_year = fiscal_year, fiscal_by_category = fiscal_cat, capacity = do.call(rbind, capr),
        totals = totals, interactions = interactions_on, compacts = compacts_on, eligibility = model$eligibility, coverage = cov)

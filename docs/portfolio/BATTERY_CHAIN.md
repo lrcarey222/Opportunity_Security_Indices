@@ -163,7 +163,7 @@ Without links, the model would count partner cells and cathode as fully trusted,
 
 ### Where coverage stands with no new money (2035, 1-year cutoff)
 
-Source: `stage_coverage.csv`. These are the trusted supply each stage can deliver with the chosen portfolio fixed. Where two stages compete for one input (graphite feeds both chemistries), the split shown is one feasible allocation.
+Source: `stage_coverage.csv`, `trusted_supply`. This is the trusted supply each stage can deliver as solved, with the portfolio fixed. When cell floors are kept equal (maximin), graphite is split so that both cell types reach 23%.
 
 | Stage | Trusted share of demand |
 |---|---|
@@ -174,6 +174,19 @@ Source: `stage_coverage.csv`. These are the trusted supply each stage can delive
 | Graphite | 29% |
 | LFP CAM | 23% |
 | LFP cells | 23% |
+
+### Investment, jobs and emissions
+
+See [OUTCOMES.md](OUTCOMES.md). For 80% cells by 2035 (1-year cutoff):
+
+- **Investment:** $10.8bn of US plants, of which $3.2bn is private.
+- **Jobs:**
+  - about 4,800 additional direct jobs;
+  - about 7,200 total local jobs;
+  - 240–3,400 national net jobs (a judgement range).
+- **Emissions:**
+  - production location: about 4 Mt CO2e avoided over plant lifetimes;
+  - deployment kept going if the cutoff happens: about 23 Mt (128 Mt for a 3-year cutoff).
 
 ## What it says
 

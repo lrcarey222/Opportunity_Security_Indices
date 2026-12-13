@@ -140,6 +140,36 @@ dom_g <- giv$delivery == "domestic" & giv$institution == "DOE_LPO"
 giv$institution[dom_g] <- au$materials$institution; giv$authority[dom_g] <- au$materials$authority; giv$authority_status[dom_g] <- au$materials$status
 iv <- rbind(new$interventions, giv[, names(new$interventions)])
 
+# --- outcomes: US direct jobs and production-location emissions on domestic plant rows; outcome_params for pm_outcomes() ---
+oc <- bc$outcomes
+gp <- yaml::read_yaml(file.path(cfg_dir, "pilot_us", "graphite_plants.yml"))$plants
+util <- c(stats::setNames(vapply(bc$programmes, function(pg) bc$plants[[pg$plant]]$utilization, numeric(1)),
+                          vapply(bc$programmes, function(pg) pg$capability, character(1))),
+          GRA_SYN = gp$synthetic_us$utilization, GRA_NAT = gp$natural_us$utilization)
+okey <- ifelse(grepl("^GRA_SYN_", iv$intervention_id), "GRA_SYN", ifelse(grepl("^GRA_NAT_", iv$intervention_id), "GRA_NAT", iv$capability_id))
+newcap <- iv$delivery == "domestic" & iv$instruments != "existing_policy" & okey %in% names(oc$jobs_per_unit)
+num <- function(x) suppressWarnings(as.numeric(x))
+g <- num(iv$gross_capacity); a <- num(iv$additionality); a[is.na(a)] <- 1; life <- num(iv$life_years)
+iv$jobs <- 0; iv$emissions_mt <- 0
+iv$jobs[newcap] <- round(unlist(oc$jobs_per_unit[okey[newcap]]) * g[newcap] / util[okey[newcap]] * a[newcap] * oc$realisation_factor, 1)
+iv$emissions_mt[newcap] <- signif(unlist(oc$production_delta_kt_per_unit[okey[newcap]]) * g[newcap] * a[newcap] * life[newcap] / 1000, 4)
+fs <- oc$forgone_share[[dy]]
+outcome_params <- rbind(
+  data.frame(key = "deploy_avoided_mt_per_unit", capability_id = names(oc$deploy_avoided_mt_per_gwh), value = unlist(oc$deploy_avoided_mt_per_gwh),
+             note = "lifetime avoided Mt CO2e per GWh of cells deployed (research/deployment_emissions.md) [D/J]"),
+  data.frame(key = "forgone_share", capability_id = names(fs), value = unlist(fs),
+             note = sprintf("lost + deferred x delay / life, %s-year cutoff [J]", dy)),
+  data.frame(key = c("disruption_years", "construction_job_years_per_usd_m"), capability_id = "*",
+             value = c(as.numeric(dy), oc$construction_job_years_per_usd_m), note = c("cutoff length of this dataset", "research/jobs.md [D/J]")))
+ja <- oc$jobs_accounting
+outcome_params <- rbind(outcome_params, data.frame(
+  key = c("local_multiplier", "local_multiplier_low", "local_multiplier_high", "national_net_job_share", "national_net_job_share_low",
+          "national_net_job_share_high", "wage_usd", paste0("earnings_share_", names(ja$earnings_share)), "benefit_years", "benefit_discount"),
+  capability_id = "*",
+  value = c(unlist(ja$local_multiplier), unlist(ja$national_net_job_share)[c(1, 2, 3)], ja$wage_usd, unlist(ja$earnings_share), ja$benefit_years, ja$benefit_discount),
+  note = "Bartik job accounting (research/bartik_jobs.md) [S/J]"))
+rownames(outcome_params) <- NULL
+
 # --- disruptions: ADV_CUTOFF reaches partners' Chinese inputs; ADV_US_ONLY cuts off the US only ---------------------------
 pcs <- bc$pcam_partner_survival[[dy]]
 disr <- rbind(
@@ -152,7 +182,7 @@ disr <- rbind(
              note = c("China cuts off the US only", "partners keep their Chinese inputs (no re-export enforcement)", "allied output delivered [J]", "allied output delivered [J]")))
 disr <- disr[!duplicated(disr[, c("disruption_id", "capability_id", "source_class")]), ]
 inst <- do.call(rbind, lapply(names(bc$institutions), function(n) data.frame(institution_id = n, env = "*", max_new_starts = bc$institutions[[n]]$max_new_starts, max_load = NA)))
-tabs <- list(capabilities = caps, interventions = iv, disruptions = disr, institutions = inst, chain_links = links,
+tabs <- list(capabilities = caps, interventions = iv, disruptions = disr, institutions = inst, chain_links = links, outcome_params = outcome_params,
              interactions = pm_empty_table("interactions"), prerequisites = pm_empty_table("prerequisites"), gateways = pm_empty_table("gateways"),
              resources = pm_empty_table("resources"), resource_use = pm_empty_table("resource_use"), compacts = pm_empty_table("compacts"))
 probs <- pm_validate(pm_coerce(tabs)); if (nrow(probs)) { print(probs); stop("battery chain dataset fails validation") }

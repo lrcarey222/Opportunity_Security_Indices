@@ -302,3 +302,28 @@ test_that("chain links: an 'embedded' disruption row lets partners keep their ad
   d$disruptions$survival[2] <- 0
   expect_equal(pm_run(d, sc, duals = FALSE)$results$totals$coverage_min, 0.5, tolerance = 1e-6)  # partners lose their China half
 })
+
+test_that("outcomes: investment, baseline supply and transition potential against the no-new-policy baseline", {
+  skip_if_not_installed("Rglpk")
+  cap <- function(id, dom, par, adv) data.frame(capability_id = id, label = id, family = "f", tech_id = "", stage_id = "", aib_posture = "", strategic_choice = "",
+                                                 unit = "u", evidence_quality = "none", param_status = "synthetic", source_ids = "", demand_target = 100,
+                                                 baseline_domestic = dom, baseline_partner = par, baseline_adversary = adv, demand_sensitive = FALSE)
+  iv <- pm_tiny_iv("CAMPLANT", cap = "CAM", grant = 10, gross_capacity = 40, jobs = 120, emissions_mt = 0.3)
+  iv$investment <- 200; iv$investment_private <- 50
+  op <- data.frame(key = c("deploy_avoided_mt_per_unit", "forgone_share", "disruption_years", "construction_job_years_per_usd_m"),
+                   capability_id = c("CELL", "*", "*", "*"), value = c(0.01, 0.5, 2, 3), note = "")
+  d <- pm_tiny(list(iv), caps = rbind(cap("CELL", 80, 20, 0), cap("CAM", 0, 50, 50)),
+               disruptions = data.frame(disruption_id = "CUT", capability_id = "*", source_class = "adversary", note = "", survival = 0),
+               chain_links = data.frame(link_id = "L1", downstream = "CELL", input = "CAM", note = "", intensity = 1, partner_china_share = 0.5),
+               outcome_params = op)
+  sc <- pm_sc(budget = 100, security = list(disruptions = "CUT", resilience_years = 2027, floors = list(default = 0, CELL = 0.9)), objective = list(type = "min_fiscal"))
+  r <- pm_run(d, sc, duals = FALSE)
+  o <- r$results$outcomes
+  expect_equal(o$investment_usd_m, 200); expect_equal(o$investment_private_usd_m, 50); expect_equal(o$investment_public_finance_usd_m, 150)
+  expect_equal(o$jobs_operating, 120); expect_equal(o$construction_job_years, 600); expect_equal(o$production_emissions_avoided_mt, 0.3)
+  cv <- r$results$coverage; cl <- cv[cv$capability_id == "CELL", ]
+  expect_equal(cl$baseline_supply, 60, tolerance = 1e-6)      # no new policy: 60 (see the chain-links test)
+  expect_equal(cl$trusted_supply, 100, tolerance = 1e-6)
+  expect_equal(o$transition_potential_mt, 40 * 2 * 0.5 * 0.01, tolerance = 1e-9)
+  expect_equal(o$transition_efficiency_mt_per_bn_investment, 0.4 / 0.2, tolerance = 1e-9)
+})

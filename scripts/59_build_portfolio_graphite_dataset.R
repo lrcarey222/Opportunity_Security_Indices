@@ -75,6 +75,8 @@ plant_numbers <- function(p, pol, cf_pol, credit = list(), us_share = 1, offtake
        grant = us_share * d$grant / 1e6, loan_face = us_share * d$loan_face / 1e6, credit_subsidy_rate = d$credit_subsidy_rate,
        cfd = us_share * cfd_m, tax = us_share * tax_m,
        resource = us_share * max(0, -d$net_national_value_pv) / 1e6,
+       inv = if (us_45x) d$p_invest_policy * p$capex / 1e6 else 0,                                   # expected US plant investment ($m)
+       inv_private = if (us_45x) max(0, d$p_invest_policy * p$capex - d$loan_face - d$grant) / 1e6 else 0,
        fiscal_pv_proxy = us_share * (d$grant / 1e6 + d$loan_face / 1e6 * d$credit_subsidy_rate + cfd_m * disc15 + tax_m * disc6))
 }
 row_from <- function(id, label, n, extra = list()) {
@@ -94,6 +96,7 @@ row_from <- function(id, label, n, extra = list()) {
     partner_benefit_pv = NA, partner_fiscal_pv = NA, partner_outside_pv = NA, partner_credibility = NA,
     n_tranches = 15, tranche_decay = 1, institution_load = 1, learning = TRUE, tranche_cost_mult = "",
     tax_years = pc$packages$counterfactual$incentive_years,   # 45X runs for its own years, not the CfD's 15
+    investment = n$inv %||% 0, investment_private = n$inv_private %||% 0, investment_mult = "",
     p_invest = n$d$p_invest_policy, p_invest_counterfactual = n$d$p_invest_counterfactual, strike_usd_t = n$strike)
   utils::modifyList(row, extra)
 }
@@ -108,10 +111,12 @@ cfd_programme <- function(id, label_fmt, plant0, n_max, lpo_fun, cfp_fun, us_sha
   })
   n1 <- nums[[1]]
   mult <- vapply(nums, function(x) x$fiscal_pv_proxy / n1$fiscal_pv_proxy, numeric(1))
+  imult <- vapply(nums, function(x) if (n1$inv > 0) x$inv / n1$inv else 1, numeric(1))
   row_from(id, sprintf(label_fmt, format(round(n1$strike), big.mark = ","), if (n_max > 1) sprintf("; plant %d strike $%s/t", n_max, format(round(nums[[n_max]]$strike), big.mark = ",")) else ""),
            n1, utils::modifyList(list(instruments = "loan;contract_for_difference;production_incentive", authority_status = "incremental",
                                       lead_time_years = plant0$build_years, life_years = plant0$life, support_years = 15, n_tranches = n_max,
-                                      tranche_cost_mult = if (lc$b != 0 && cross_plant) paste(sprintf("%.4f", mult), collapse = ";") else ""), extra))
+                                      tranche_cost_mult = if (lc$b != 0 && cross_plant) paste(sprintf("%.4f", mult), collapse = ";") else "",
+                                      investment_mult = if (any(abs(imult - 1) > 1e-9)) paste(sprintf("%.4f", imult), collapse = ";") else ""), extra))
 }
 
 rows <- list()
@@ -139,6 +144,7 @@ offtake_row <- function(id, cap_kt, earliest, label) utils::modifyList(rows[[1]]
   earliest_start = earliest, lead_time_years = 1, ramp_years = 1, life_years = 10, support_years = 10,
   gross_capacity = min(10, cap_kt), additionality = 1, grant = 0, loan_face = 0, credit_subsidy_rate = 0, tax_expenditure_annual = 0,
   procurement_incremental_annual = min(10, cap_kt) * ad$offtake_premium / 1000, resource_cost_pv = min(10, cap_kt) * ad$offtake_premium / 1000 * 8,
+  investment = 0, investment_private = 0, investment_mult = "", jobs = 0, emissions_mt = 0,
   n_tranches = max(1, ceiling(cap_kt / 10)), tranche_decay = 1, learning = FALSE, tranche_cost_mult = "", source_ids = "EV-IEA-CM2026;EV-ALLIED-BAL;EV-NMG-2025",
   param_status = if (allied_case == "none") "illustrative" else "estimated", p_invest = 1, p_invest_counterfactual = 0, strike_usd_t = NA,
   review_exit = "allied surplus: outputs/portfolio/pilot_us/graphite/allied_graphite_balance.csv"))

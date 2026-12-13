@@ -76,6 +76,7 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
   sc_fiscal_pv <- getp("fiscal_pv"); sc_exposure <- getp("exposure"); sc_econ <- getp("econ_pv"); sc_res <- getp("resource_pv")
   sc_em <- getp("emissions"); sc_jobs <- getp("jobs"); sc_aff <- getp("afford_pv"); sc_comp <- getp("competitive")
   sc_pben <- getp("partner_benefit"); sc_pfis <- getp("partner_fiscal")
+  sc_inv <- getp("investment"); sc_invp <- getp("investment_private")
 
   # interactions: both ends must have variables
   ia <- data$interactions
@@ -255,6 +256,11 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
     if (f > 0) addrow(sprintf("resilience[%s,%s,%d]", cid, d, yr), "resilience", e$vars, e$coefs, ">=", f * D - e$const, req = TRUE, scale = D)
     if (!is.na(mvar) && D > 0) addrow(sprintf("coverage[%s,%s,%d]", cid, d, yr), "coverage", c(e$vars, mvar), c(e$coefs, -D), ">=", -e$const)
   }
+  # stages with a deployment-emissions value (outcome_params) are always tracked, whatever the scenario floors, so transition
+  # potential is comparable across scenarios; tracking adds chain flows and balances but no requirement
+  op <- data$outcome_params
+  dcaps <- if (!is.null(op) && nrow(op)) intersect(op$capability_id[op$key == "deploy_avoided_mt_per_unit"], capt$capability_id) else character(0)
+  for (cid in dcaps) for (d in dis) for (yr in ryears) stage_expr(cid, d, yr)
   # material balance: what domestic makers and backfill draw from an input cannot exceed the input's trusted supply
   for (key in names(pool)) {
     pl <- pool[[key]]; e <- stage_cov[[key]]$expr
@@ -341,7 +347,8 @@ pm_build_model <- function(data, sc, diagnose = FALSE) {
     scenario = sc, data = data, years = years, eligibility = elig, Z = Z, X = X, W = W, interactions = ia, compacts = comp, Cv = Cv,
     prof = prof, FY = FY, CY = CY,
     metrics = list(fiscal_pv = sc_fiscal_pv, exposure = sc_exposure, econ_pv = sc_econ, resource_pv = sc_res, emissions = sc_em,
-                   jobs = sc_jobs, afford_pv = sc_aff, competitive = sc_comp, partner_benefit = sc_pben, partner_fiscal = sc_pfis),
+                   jobs = sc_jobs, afford_pv = sc_aff, competitive = sc_comp, partner_benefit = sc_pben, partner_fiscal = sc_pfis,
+                   investment = sc_inv, investment_private = sc_invp),
     expr = list(net_value = netv, fiscal_pv = fisv, emissions = emv, afford_pv = affv, jobs = jobv, competitive = compv),
     var = data.frame(name = vn, type = vt, lb = vlb, ub = vub),
     row = data.frame(name = rn, group = rg, dir = rdir, rhs = rrhs, requirement = rreq, scale = rscale),

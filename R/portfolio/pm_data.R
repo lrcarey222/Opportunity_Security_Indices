@@ -60,7 +60,10 @@ pm_schema <- function() {
     chain_links = list(
       chr = c("link_id", "downstream", "input", "note"),
       num = c("intensity", "partner_china_share")
-    )
+    ),
+    # outcome parameters (optional): key x capability ("*" = all). Keys used by pm_outcomes(): deploy_avoided_mt_per_unit,
+    # forgone_share, disruption_years, construction_job_years_per_usd_m
+    outcome_params = list(chr = c("key", "capability_id", "note"), num = c("value"))
   )
 }
 
@@ -78,6 +81,8 @@ pm_coerce <- function(data) {
     if (is.null(d)) { data[[tb]] <- pm_empty_table(tb); next }
     if (tb == "interventions" && !"tranche_cost_mult" %in% names(d)) d$tranche_cost_mult <- ""   # optional column
     if (tb == "interventions") d$tax_years <- if ("tax_years" %in% names(d)) suppressWarnings(as.numeric(d$tax_years)) else rep(NA_real_, nrow(d))   # optional: years of tax expenditure
+    if (tb == "interventions") for (cc in c("investment", "investment_private")) d[[cc]] <- if (cc %in% names(d)) suppressWarnings(as.numeric(d[[cc]])) else rep(NA_real_, nrow(d))   # optional: expected capex ($m) per tranche
+    if (tb == "interventions" && !"investment_mult" %in% names(d)) d$investment_mult <- ""   # optional: per-tranche capex multipliers (learning)
     if (tb == "capabilities") d$baseline_scales_with_demand <- if ("baseline_scales_with_demand" %in% names(d))
       toupper(as.character(d$baseline_scales_with_demand)) %in% c("TRUE", "T", "1") else rep(FALSE, nrow(d))   # optional column
     s <- sch[[tb]]

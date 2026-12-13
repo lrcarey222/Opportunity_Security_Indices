@@ -126,6 +126,13 @@ pm_tranche_cost_mult <- function(r, k) {
   m[min(k, length(m))]
 }
 
+# Generic per-tranche multiplier list ("1;0.92;0.88"); 1 when empty.
+pm_tranche_mult <- function(v, k) {
+  if (is.null(v) || length(v) == 0 || is.na(v) || !nzchar(v)) return(1)
+  m <- as.numeric(strsplit(v, ";", fixed = TRUE)[[1]])
+  m[min(k, length(m))]
+}
+
 pm_has_learning <- function(r) {
   v <- if ("tranche_cost_mult" %in% names(r)) r$tranche_cost_mult else ""
   !is.null(v) && !is.na(v) && nzchar(v)
@@ -199,6 +206,8 @@ pm_profile <- function(r, t, sc, k = 1) {
     resource_pv = pm_num0(r$resource_cost_pv) * pm_num0(ec$capex_mult %||% 1) * mult * cm,
     emissions = pm_num0(r$emissions_mt) * decay * sgn,
     jobs = pm_num0(r$jobs) * decay * sgn,
+    investment = pm_num0(r$investment) * pm_tranche_mult(r$investment_mult, k) * decay * sgn,
+    investment_private = pm_num0(r$investment_private) * pm_tranche_mult(r$investment_mult, k) * decay * sgn,
     afford_pv = pm_num0(r$afford_pv) * mult,
     competitive = r$gross_capacity * addl * pm_num0(r$competitive_share) * lm * decay * sgn,
     partner_benefit = pm_num0(r$partner_benefit_pv) * decay,

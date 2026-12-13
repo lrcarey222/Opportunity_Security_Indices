@@ -9,6 +9,7 @@ A constrained resource-allocation model. It chooses which policy interventions t
 | [RESEARCH_BACKLOG.md](RESEARCH_BACKLOG.md) | Prioritised research and data needs |
 | [GRAPHITE_NEIS_DECISIONS.md](GRAPHITE_NEIS_DECISIONS.md) | Judgement calls NEIS must make before graphite can be calibrated |
 | [BATTERY_CHAIN.md](BATTERY_CHAIN.md) | Linked battery supply chain (lithium, pCAM, NMC/LFP cathode, graphite, NMC/LFP cells): embedded China content, plant-pipeline baselines, current-law options, cell floors and budget curve (provisional) |
+| [OUTCOMES.md](OUTCOMES.md) | Investment, jobs (Bartik job accounting) and emissions (production location; transition potential and efficiency) for every scenario (provisional) |
 | [MAGNETS_FRONTIER.md](MAGNETS_FRONTIER.md) | Rare-earth magnets pilot: committed DoD-MP capacity, stockpiles, direct vs consumption demand (provisional) |
 | [GRAPHITE_FRONTIER.md](GRAPHITE_FRONTIER.md) | First optimiser run on graphite: minimum federal cost of 25/50/80% trusted-supply floors (provisional) |
 | [GRAPHITE_ECONOMICS.md](GRAPHITE_ECONOMICS.md) | Graphite plant economics under candidate packages: break-even prices, additionality, national value |

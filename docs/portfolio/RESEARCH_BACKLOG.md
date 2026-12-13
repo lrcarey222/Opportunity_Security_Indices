@@ -27,6 +27,7 @@ The backlog is ordered by expected effect on what the model selects, divided by 
 | P19 | Electrolyte (LiPF6), separators, copper foil, Ni/Co sulphates and FePO4 as chain inputs | Possibly binding untraced Chinese inputs for partner and US cells | Comtrade + company capacity; add as `chain_links` rows | M | chain links |
 | P20 | Partner supply to the US by plant (Korean/Japanese/Canadian pCAM, NMC and LFP cathode to US cell plants) | Partner baselines are judgement (85 / 140 / 65 kt) | Company filings, US 3824.99 imports by partner, supply contracts | M | baselines |
 | P21 | Cost of meeting the 45X material-assistance thresholds (60% → 85%) for US CfD plants | The model assumes compliant inputs at no extra cost | Treasury safe-harbour tables (due end-2026); input price premia | M | CfD strikes |
+| P22 | Plant locations: county, commuting zone, prime-age employment rate, QCEW industry wage, grid factor | Bartik job benefits differ about 4x between booming and distressed places, and production emissions flip sign on coal-heavy grids | GCIM facility table + ACS + QCEW + eGRID; site list for candidate plants | M | jobs and emissions outcomes |
 
 Engineering backlog:
 - **Solver availability:** add Rglpk, or the `highs` R package, to the CI package list so the solver tests run in CI.

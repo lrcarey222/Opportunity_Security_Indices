@@ -35,7 +35,11 @@ pm_plant_numbers <- function(p, pol, cfp, ctx, us_share = 1, offtake_share = 1, 
   cfd <- if (off > 0) max(0, s - ctx$market) * out * off * d$p_invest_policy / sc else 0
   tax <- if (us_45x) (pol$production_incentive %||% (x45_share * p$var_cost)) * out * d$p_invest_policy / sc else 0
   ty <- if (us_45x) (pol$incentive_years %||% 6) else 0
-  list(d = d, cap = out * d$p_invest_policy * offtake_share / (ctx$unit_div %||% 1), cfd = us_share * cfd, tax = us_share * tax, tax_years = ty,
+  # expected plant investment (US$m): only plants in the US (us_45x) count as US investment; private = net of public loan and grant
+  pinv <- d$p_invest_policy
+  inv <- if (us_45x) pinv * p$capex / sc else 0
+  invp <- if (us_45x) max(0, pinv * p$capex - d$loan_face - d$grant) / sc else 0   # loan_face and grant are already x p_invest
+  list(d = d, cap = out * d$p_invest_policy * offtake_share / (ctx$unit_div %||% 1), cfd = us_share * cfd, tax = us_share * tax, tax_years = ty, inv = inv, inv_private = invp,
        loan = us_share * d$loan_face / sc, grant = us_share * d$grant / sc, res = us_share * max(0, -d$net_national_value_pv) / sc,
        strike = if (off > 0) s else NA,
        pv = us_share * (d$grant / sc + d$loan_face / sc * d$credit_subsidy_rate + cfd * sum(1.03^-(1:15)) + tax * sum(1.03^-seq_len(ty))))
@@ -53,11 +57,12 @@ pm_row <- function(id, label, n, ctx, extra = list()) utils::modifyList(list(
   procurement_incremental_annual = n$cfd, admin_annual = 1, tariff_revenue_annual = 0, econ_benefit_pv = 0, resource_cost_pv = n$res, emissions_mt = 0,
   jobs = 0, afford_pv = 0, competitive_share = 0, partner_benefit_pv = NA, partner_fiscal_pv = NA, partner_outside_pv = NA, partner_credibility = NA,
   n_tranches = 1, tranche_decay = 1, institution_load = 1, learning = TRUE, tranche_cost_mult = "", tax_years = n$tax_years %||% NA,
+  investment = n$inv %||% 0, investment_private = n$inv_private %||% 0, investment_mult = "",
   p_invest = n$d$p_invest_policy, strike_usd_t = n$strike), extra)
 
 # Fixed-number row (committed pipelines, offtake reservations, stockpiles): n built from plain values.
 pm_fixed_numbers <- function(cap, annual = 0, res = 0, loan = 0, grant = 0, tax = 0) list(d = list(additionality = 1, credit_subsidy_rate = 0, p_invest_policy = 1),
-  cap = cap, cfd = annual, tax = tax, tax_years = NA, loan = loan, grant = grant, res = res, strike = NA)
+  cap = cap, cfd = annual, tax = tax, tax_years = NA, inv = 0, inv_private = 0, loan = loan, grant = grant, res = res, strike = NA)
 
 # CfD programme of up to n_max plants: strike and support recomputed per plant with cross-plant learning (when cross = TRUE).
 # lpo_fun/cfp_fun(p) return the policy lists for the plant; us_45x = FALSE for plants abroad.
@@ -70,15 +75,17 @@ pm_cfd_programme <- function(id, label_fmt, plant0, n_max, lpo_fun, cfp_fun, ctx
     pm_plant_numbers(p, utils::modifyList(l, list(offtake_share = 1, offtake_price = s, floor_years = 15)), cfp, ctx, us_share, offtake_share, us_45x)
   })
   mult <- vapply(ns, function(x) if (ns[[1]]$pv > 0) x$pv / ns[[1]]$pv else 1, numeric(1))
+  imult <- vapply(ns, function(x) if (ns[[1]]$inv > 0) x$inv / ns[[1]]$inv else 1, numeric(1))
   lc <- ctx$learning %||% list(b = 0)
   pm_row(id, sprintf(label_fmt, format(signif(ns[[1]]$strike, 4), big.mark = ",")), ns[[1]], ctx, utils::modifyList(list(
     instruments = "loan;contract_for_difference;production_incentive", authority_status = "incremental", lead_time_years = plant0$build_years,
-    n_tranches = n_max, tranche_cost_mult = if (lc$b != 0 && cross && n_max > 1) paste(sprintf("%.4f", mult), collapse = ";") else ""), extra))
+    n_tranches = n_max, tranche_cost_mult = if (lc$b != 0 && cross && n_max > 1) paste(sprintf("%.4f", mult), collapse = ";") else "",
+    investment_mult = if (n_max > 1 && any(abs(imult - 1) > 1e-9)) paste(sprintf("%.4f", imult), collapse = ";") else ""), extra))
 }
 
 pm_rows_to_df <- function(rows) {
   iv <- do.call(rbind, lapply(rows, function(r) as.data.frame(r, stringsAsFactors = FALSE)))
   list(interventions = iv[, setdiff(names(iv), c("p_invest", "strike_usd_t"))],
        detail = iv[, intersect(c("intervention_id", "capability_id", "label", "p_invest", "strike_usd_t", "gross_capacity", "loan_face", "procurement_incremental_annual",
-                                 "tax_expenditure_annual", "equity_gross", "resource_cost_pv", "n_tranches"), names(iv))])
+                                 "tax_expenditure_annual", "equity_gross", "resource_cost_pv", "n_tranches", "investment", "investment_private", "jobs", "emissions_mt"), names(iv))])
 }

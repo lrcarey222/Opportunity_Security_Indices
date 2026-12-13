@@ -1,11 +1,11 @@
 {
   "dataset": "pilot_battery_chain_slip",
   "data_status": "pilot",
-  "inputs_checksum": "071926fb02cc9257000acf1c017aa9970002a3bf0003b767000dcfc863203feb0004f35000017a4d000176401068a786",
-  "git_commit": "f6496ebb",
+  "inputs_checksum": "071926fb02cc9257000acf1c017aa9970002a3bf0003b767000dcfc849524abf073a6f460004f35000017a4d000176401068a786",
+  "git_commit": "2fcdeaf5",
   "solver": "GLPK via Rglpk 0.6.5.1",
   "r_version": "R version 4.4.1 (2024-06-14 ucrt)",
   "quick": false,
-  "runtime_seconds": 321.4,
+  "runtime_seconds": 944.4,
   "note": "Pilot: see data_gaps.csv"
 }

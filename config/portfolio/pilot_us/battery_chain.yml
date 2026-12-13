@@ -210,3 +210,45 @@ stockpiles:   # value per model unit; cover = tranche / disruption_years
 response: {theta: 0.05, sigma: 0.1, risk_premium: 0.5}
 learning: {b: -0.113, opex_learning_annual: 0.03, opex_learning_years: 5}
 credit_rate: 0.078
+
+# ---- outcomes (R/portfolio/pm_outcomes.R). Research notes with checker verification: research/jobs.md,
+# research/production_emissions.md, research/deployment_emissions.md, research/bartik_jobs.md. No Rhodium TAF numbers are used;
+# only its method (transition potential vs a no-new-policy baseline; efficiency per $bn).
+outcomes:
+  # direct operating jobs per unit of nameplate capacity (per GWh/yr or per kt/yr), applied to expected plants (x p_invest x
+  # additionality) and a realisation factor for announced vs actual hiring [J]. US plants only; allied plants, offtake and stockpiles 0.
+  jobs_per_unit:
+    US_CELLS_LFP: 60     # [D/J] Ford Marshall 85, LGES Holland ~60, Gotion ~65, ONE 106 per GWh (announced, mostly cells+packs); ICCT cells-only 50 (range 40-105)
+    US_CAM_LFP: 6        # [S/D] ICL St Louis ~150 FTE / 30 kt (DOE EA-2229) = 5.0; ICCT component average ~7 (range 4.5-12)
+    US_CAM_NMC: 7.2      # [D] Ultium CAM 200/30 kt; LG Chem Clarksville, EcoPro Becancour (snippets) (range 6-14)
+    US_PCAM: 7           # [J] Ascend Apex 1 integrated pCAM+CAM ~15.6/kt (DOE EA-2205) minus CAM (range 5-15.6)
+    US_LI_CHEM: 5        # [S/D] SW Arkansas 100 permanent / 22.5 kt (DOE FONSI EA-2304) = 4.4 (range 4-9)
+    GRA_NAT: 7.5         # [S/D] Syrah Vidalia 98-100 / 11.25 kt (DOE EA-2181), scale economies at 33.75 kt [J] (range 5.5-12)
+    GRA_SYN: 13          # [S/D] NOVONIX Enterprise South 450 / 31.5 kt (SEC 6-K Dec 2024) = 14.3 (range 10-15)
+  realisation_factor: 0.75                # [J] built plants hire ~75% of announced jobs (Georgia, Good Jobs First evidence is general, not battery-specific)
+  construction_job_years_per_usd_m: 2.0   # [D/J] direct construction job-years per $m capex (EPI/BLS ERM; range 0.8-3.5)
+  # production-location emissions: China minus US cradle-to-gate, own step only, average of 2030 and 2035 grids (kt CO2e per unit-year)
+  production_delta_kt_per_unit:
+    US_CELLS_LFP: 1.3    # [D] 1.6 (2030) / 1.0 (2035) kg/kWh = kt/GWh (range 0.2-6.5); CATL green-power claims would make it negative (market basis)
+    US_CAM_LFP: 0.38     # [D] 0.44 / 0.32 t/t on the US-average grid; a plant on the Missouri grid is -0.40 (dirtier than China)
+    US_CAM_NMC: 0.36     # [D] 0.48 / 0.24 t/t (range 0.15-1.0)
+    US_PCAM: 0.9         # [D/J] 0.95 / 0.85 t/t, excludes nickel/cobalt refining (range 0.2-2.0)
+    US_LI_CHEM: 2.5      # [J] 5.1 / 4.3 against China's spodumene route but ~0 or negative against Chile/Argentina brine (gas-fired DLE ~10 t/t); range -7 to 5.1
+    GRA_NAT: 1.4         # [D] 1.6 / 1.2 t/t (range 0.5-3.5)
+    GRA_SYN: 3.4         # [D] average of 3.5 (2030, checker-corrected from 4.4) and 3.3 (2035); graphitisation 13-14 kWh/kg (range 1.5-9)
+  # deployment kept going in a cutoff (transition potential): lifetime avoided Mt CO2e per GWh of cells deployed, and the forgone share
+  # (lost + deferred x delay / 15-yr life) by cutoff length
+  deploy_avoided_mt_per_gwh:
+    US_CELLS_NMC: 0.58   # [D/J] 96.5% EV at 0.60 t/kWh (ICCT 2024 US LDV inputs, net of battery manufacture; range 0.30-0.85) + storage 0.10
+    US_CELLS_LFP: 0.27   # [D/J] 33% EV (LFP packs 0.75 t/kWh) + 67% storage (0.10 t/kWh; range -0.40 to 0.45, sign depends on dispatch); range -0.15 to 0.68
+  forgone_share:
+    "1": {US_CELLS_NMC: 0.39, US_CELLS_LFP: 0.35}   # [J/D] effective shares EV 0.39, storage 0.21 (lost + deferred x delay/life); weighted by avoided emissions: LFP (0.2475 x 0.39 + 0.067 x 0.21) / 0.3145
+    "3": {US_CELLS_NMC: 0.63, US_CELLS_LFP: 0.60}   # [J/D] EV 0.63, storage 0.50 (lost 0.55 / 0.40, mean delay 2.5 yr), same weighting
+  # Bartik (Upjohn) job accounting (research/bartik_jobs.md; main texts read as abstracts + Bartik's own later restatements)
+  jobs_accounting:
+    local_multiplier: [1.5, 1.3, 2.0]          # [S/J] total commuting-zone jobs per direct manufacturing job (Bartik & Sotherland 2019); county ~1.1, state ~1.9
+    national_net_job_share: [0.3, 0.05, 0.7]   # [J] US net jobs per additional direct job; no Bartik estimate, range only
+    wage_usd: 60000                            # [J] Bartik's worked example; replace with QCEW battery-manufacturing wages by site
+    earnings_share: {booming: 0.10, average: 0.20, distressed: 0.36}   # [S/D] annual earnings gain to original residents per total local job / wage; distressed 1.8x, booming 0.5x average
+    benefit_years: 20
+    benefit_discount: 0.03
