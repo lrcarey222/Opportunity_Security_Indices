@@ -93,6 +93,7 @@ policy_cases:
 findings:
   - finding_id: erten2025employment-f1
     policy_case_id: erten2025employment-pc1
+    instrument_attribution: package
     research_question: "Did CHIPS raise semiconductor employment in affected places?"
     pillar: tools
     outcome_id: employment
@@ -111,6 +112,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: estimates confirmed at Table 3 cols. 1, panels A and B, p. 27 and text pp. 26-27 (12.7 and 11.8 percent), but the QCEW sample runs to 2025:Q1 (Section III, p. 13), not 2024; conditions corrected"
   - finding_id: erten2025employment-f2
     policy_case_id: erten2025employment-pc1
+    instrument_attribution: package
     research_question: "Did CHIPS generate local construction employment?"
     pillar: tools
     outcome_id: construction
@@ -130,6 +132,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 5 col. 2, p. 31 (135.78** and 202.61**) and text p. 31 (Figure 8; construction jobs may be temporary)"
   - finding_id: erten2025employment-f3
     policy_case_id: erten2025employment-pc1
+    instrument_attribution: package
     research_question: "Did CHIPS create upstream supplier and equipment-materials employment locally?"
     pillar: sectors
     outcome_id: supplier_capability
@@ -149,6 +152,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at text pp. 30-31 (about 54 jobs, significant, in design A; negative and insignificant in fab vs fabless; authors do not draw strong conclusions), Table 5 col. 1, p. 31, and Table 3 col. 2, p. 27 (15.75 and 27.27, insignificant)"
   - finding_id: erten2025employment-f4
     policy_case_id: erten2025employment-pc1
+    instrument_attribution: package
     research_question: "Did CHIPS raise total local employment, output or wages?"
     pillar: tools
     outcome_id: regional_impact
@@ -166,6 +170,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: erten2025employment-f5
     policy_case_id: erten2025employment-pc1
+    instrument_attribution: package
     research_question: "How large are the national employment gains from CHIPS?"
     pillar: tools
     outcome_id: employment

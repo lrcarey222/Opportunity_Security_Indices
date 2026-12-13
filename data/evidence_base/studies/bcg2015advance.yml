@@ -71,6 +71,7 @@ policy_cases:
     program: "Gavi pilot Advance Market Commitment for pneumococcal conjugate vaccines (launched 2009)"
     legislation: []
     instrument_ids: [advance_market_commitment, long_term_offtake]
+    primary_instrument: advance_market_commitment
     objective: "Accelerate development of PCVs for developing-country needs, bring forward manufacturing capacity, and accelerate uptake at a low sustainable price."
     rationales: [coordination_failure, knowledge_spillovers]
     rationale_evidence: "The demand-pull rationale is assumed by design; the evaluation finds the R&D rationale did not apply to the late-stage products chosen."
@@ -96,6 +97,7 @@ policy_cases:
 findings:
   - finding_id: bcg2015advance-f1
     policy_case_id: bcg2015advance-pc1
+    instrument_attribution: primary
     research_question: "Did the advance market commitment accelerate vaccine R&D?"
     pillar: tools
     outcome_id: innovation
@@ -113,6 +115,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: bcg2015advance-f2
     policy_case_id: bcg2015advance-pc1
+    instrument_attribution: primary
     research_question: "Did the AMC bring forward manufacturing capacity?"
     pillar: tools
     outcome_id: production_capacity
@@ -130,6 +133,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: bcg2015advance-f3
     policy_case_id: bcg2015advance-pc1
+    instrument_attribution: primary
     research_question: "Did reserving demand for new entrants diversify supply?"
     pillar: tools
     outcome_id: supplier_diversification
@@ -147,6 +151,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: bcg2015advance-f4
     policy_case_id: bcg2015advance-pc1
+    instrument_attribution: primary
     research_question: "Did the AMC accelerate uptake, and how much of it is attributable to the AMC?"
     pillar: institutions
     outcome_id: deployment

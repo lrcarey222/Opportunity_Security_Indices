@@ -98,6 +98,7 @@ policy_cases:
 findings:
   - finding_id: bistline2023economic-f1
     policy_case_id: bistline2023economic-pc1
+    instrument_attribution: package
     research_question: "How large is the fiscal exposure of uncapped IRA credits relative to the official score?"
     pillar: tools
     outcome_id: tax_expenditure
@@ -117,6 +118,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, p. 25 (tax credits to 2031: 244 / 781 / 1,070 USD bn = 0.9 / 2.9 / 4.0 times CBO/JCT) and text pp. 2 and 25 (similar to CBO/JCT at the low end, four times at the high end; lower-cost case has smaller emission cuts)"
   - finding_id: bistline2023economic-f2
     policy_case_id: bistline2023economic-pc1
+    instrument_attribution: package
     research_question: "How much IRA-supported clean investment would have happened anyway?"
     pillar: tools
     outcome_id: investment_additionality
@@ -136,6 +138,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.3, p. 19 (51 GW/yr with IRA vs 27 GW/yr reference, 'over half of these additions would have occurred without IRA tax credits'; Cole et al. 40-57 percent of EV credit spending inframarginal, relayed not estimated)"
   - finding_id: bistline2023economic-f3
     policy_case_id: bistline2023economic-pc1
+    instrument_attribution: package
     research_question: "Are IRA credits cost-effective per tonne despite higher fiscal costs?"
     pillar: tools
     outcome_id: cost_per_emissions
@@ -153,6 +156,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: bistline2023economic-f4
     policy_case_id: bistline2023economic-pc1
+    instrument_attribution: package
     research_question: "When are clean-energy subsidies preferable to carbon pricing?"
     pillar: tools
     outcome_id: social_return
@@ -172,6 +176,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 5.1, p. 37 (positive subsidy not welfare-improving; optimum sets ITC and PTC to zero), Introduction p. 4 (optimal policy is a carbon tax and zero clean-energy subsidy; subsidy case relies on strong learning-by-doing) and Section 6, pp. 44-45"
   - finding_id: bistline2023economic-f5
     policy_case_id: bistline2023economic-pc1
+    instrument_attribution: package
     research_question: "Do IRA domestic-content and labour bonuses address a market failure or only raise costs?"
     pillar: tools
     outcome_id: system_costs

@@ -84,6 +84,7 @@ policy_cases:
 
 findings:
   - finding_id: osswald2025initial-f1
+    instrument_attribution: package
     policy_case_id: osswald2025initial-pc1
     research_question: "Do IRA-eligible clean-energy investments raise local business activity?"
     pillar: tools
@@ -101,6 +102,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: osswald2025initial-f2
+    instrument_attribution: package
     policy_case_id: osswald2025initial-pc1
     research_question: "Are local effects larger in industries linked to clean energy?"
     pillar: tools
@@ -118,6 +120,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: osswald2025initial-f3
+    instrument_attribution: package
     policy_case_id: osswald2025initial-pc1
     research_question: "Did the energy-community bonus steer investment to targeted places?"
     pillar: tools
@@ -135,6 +138,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: osswald2025initial-f4
+    instrument_attribution: package
     policy_case_id: osswald2025initial-pc1
     research_question: "Do IRA investments reach high-unemployment counties?"
     pillar: tools
@@ -152,6 +156,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: osswald2025initial-f5
+    instrument_attribution: package
     policy_case_id: osswald2025initial-pc1
     research_question: "Do disadvantaged counties gain local business activity from IRA investments?"
     pillar: tools

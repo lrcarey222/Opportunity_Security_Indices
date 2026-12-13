@@ -1,8 +1,10 @@
 # NEIS Industrial Policy Evidence Base: researcher review workbook (docs/evidence_base/REVIEW_GUIDE.md).
 #
-# Build:   Rscript scripts/60_evidence_review_pack.R [--tag <label>]
+# Build:   Rscript scripts/60_evidence_review_pack.R [--tag <label>] [--queue-estimates 40] [--queue-findings 60]
 #          Writes outputs/evidence_base/review_pack/evidence_review_pack_<tag>.xlsx (sheets Guide, Estimates, Findings,
-#          Claims, Parameters) from the current corpus, with reviewer columns and dropdowns. Records already reviewed in
+#          Claims, Parameters) from the current corpus, with reviewer columns and dropdowns, plus a ranked Queue sheet
+#          (the estimates and findings that matter most to NEIS recommendations and the Portfolio Allocation Model), also
+#          written to docs/evidence_base/REVIEW_QUEUE.md. Records already reviewed in
 #          earlier ledgers show their current (reviewed) state.
 # Import:  Rscript scripts/60_evidence_review_pack.R --import <filled.xlsx> [--label <label>]
 #          Reads the reviewer columns of a filled workbook, validates them, and writes the review ledger
@@ -38,7 +40,7 @@ import_path <- arg("--import")
 if (!is.na(import_path)) {
   if (!requireNamespace("readxl", quietly = TRUE)) stop("Package 'readxl' is required for --import.")
   sheets <- list()
-  for (nm in c("Estimates", "Findings", "Claims", "Parameters")) {
+  for (nm in c("Queue", "Estimates", "Findings", "Claims", "Parameters")) {
     if (nm %in% readxl::excel_sheets(import_path)) {
       sheets[[nm]] <- as.data.frame(readxl::read_excel(import_path, sheet = nm, col_types = "text"))
     }
@@ -64,11 +66,35 @@ if (!is.na(import_path)) {
 
 tag <- arg("--tag", format(Sys.Date()))
 sheets <- eb_review_sheets(tables, curated, vocab)
+# Ids cited in the NEIS-facing synthesis documents raise a record's review priority.
+cite_docs <- file.path(repo_root, "docs", "evidence_base", c("DESIGN_GUIDANCE.md", "POLICY_IMPLICATIONS_REPORT.md",
+                                                             "NEIS_CLAIM_ASSESSMENT.md"))
+cited <- unique(unlist(lapply(cite_docs[file.exists(cite_docs)], function(f) {
+  regmatches(readLines(f, warn = FALSE, encoding = "UTF-8"),
+             gregexpr("[a-z][a-z]+[0-9]{4}[a-z0-9]+-[fe][0-9]+", readLines(f, warn = FALSE, encoding = "UTF-8")))
+}), use.names = FALSE))
+queue <- eb_review_queue(tables, curated, vocab, cited_ids = cited,
+                         n_estimates = as.integer(arg("--queue-estimates", "40")),
+                         n_findings = as.integer(arg("--queue-findings", "60")))
+sheets <- c(list(Queue = queue), sheets)
+qmd <- c("# Researcher review queue", "",
+         paste0("Generated ", format(Sys.Date()), " by `scripts/60_evidence_review_pack.R` (sheet Queue of the review workbook). ",
+                nrow(queue), " records ranked by importance to NEIS recommendations and the Portfolio Allocation Model: ",
+                "parameter use, citation in DESIGN_GUIDANCE / POLICY_IMPLICATIONS_REPORT / NEIS_CLAIM_ASSESSMENT, genuine ",
+                "contradictions of NEIS claims, causal identification and single-instrument attribution. Review top-down; ",
+                "fill the Queue sheet and import it (REVIEW_GUIDE.md). Nothing here is verified until a named researcher signs it off."),
+         "", "| Rank | Type | Record | Study | Source location | Recorded | Why it matters |", "|---|---|---|---|---|---|---|",
+         sprintf("| %d | %s | %s | %s | %s | %s | %s |", queue$rank, queue$record_type, queue$record_id,
+                 gsub("\\|", "/", queue$study), gsub("\\|", "/", queue$source_location),
+                 gsub("\\|", "/", substr(queue$recorded, 1, 90)), gsub("\\|", "/", queue$why_it_matters)))
+writeLines(qmd, file.path(repo_root, "docs", "evidence_base", "REVIEW_QUEUE.md"), useBytes = TRUE)
 guide <- data.frame(Guide = c(
   "NEIS Industrial Policy Evidence Base: researcher review workbook",
   paste0("Built ", format(Sys.Date()), " from ", nrow(tables$studies), " studies, ", nrow(tables$findings),
          " findings and ", nrow(tables$effect_estimates), " effect estimates. Everything here was extracted by AI; ",
          "your review is what makes it citable."),
+  "",
+  "START WITH THE QUEUE SHEET: a ranked list of about 100 estimates and findings that matter most to NEIS recommendations and the Portfolio Allocation Model, each with its source location and what to check. The other sheets hold every record for wider review.",
   "",
   "HOW TO REVIEW",
   "1. Work in priority order (column 'priority'): 1 = used by a Portfolio Allocation Model parameter (estimates) or a causal/structural finding linked to a NEIS claim (findings); 2 = linked to a claim; 3 = the rest. Filter by your sector or study.",
@@ -91,6 +117,7 @@ py <- Sys.getenv("OPSI_PYTHON", "python")
 status <- system2(py, c(shQuote(file.path(repo_root, "scripts", "utils", "eb_write_review_xlsx.py")),
                         shQuote(csv_dir), shQuote(xlsx)))
 if (!identical(status, 0L)) stop("Workbook writer failed (python + openpyxl needed).")
+cat(sprintf("Queue %d; ", nrow(queue)))
 cat(sprintf("Estimates %d (priority 1: %d), findings %d (priority 1: %d), claims %d, parameters %d\n",
             nrow(sheets$Estimates), sum(sheets$Estimates$priority == 1), nrow(sheets$Findings),
             sum(sheets$Findings$priority == 1), nrow(sheets$Claims), nrow(sheets$Parameters)))

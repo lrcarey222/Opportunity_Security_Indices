@@ -109,6 +109,7 @@ policy_cases:
 
 findings:
   - finding_id: allan2026us-f1
+    instrument_attribution: package
     policy_case_id: allan2026us-pc1
     research_question: "How much did the announced US solar and battery manufacturing pipeline grow after the IRA?"
     pillar: sectors
@@ -126,6 +127,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: allan2026us-f2
+    instrument_attribution: package
     policy_case_id: allan2026us-pc1
     research_question: "Would the IRA pipeline have onshored upstream supply-chain stages?"
     pillar: sectors
@@ -143,6 +145,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: allan2026us-f3
+    instrument_attribution: package
     policy_case_id: allan2026us-pc1
     research_question: "Which supply-chain stages onshore first?"
     pillar: sectors
@@ -160,6 +163,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: allan2026us-f4
+    instrument_attribution: package
     policy_case_id: allan2026us-pc1
     research_question: "Did US onshoring crowd out partner production?"
     pillar: sectors
@@ -177,6 +181,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: allan2026us-f5
+    instrument_attribution: package
     policy_case_id: allan2026us-pc2
     research_question: "Were 2024 solar tariffs coordinated with domestic capacity?"
     pillar: tools

@@ -93,6 +93,7 @@ policy_cases:
 findings:
   - finding_id: popp2021employment-f1
     policy_case_id: popp2021employment-pc1
+    instrument_attribution: package
     research_question: "Did green ARRA spending create net new local jobs?"
     pillar: tools
     outcome_id: employment
@@ -110,6 +111,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: popp2021employment-f2
     policy_case_id: popp2021employment-pc1
+    instrument_attribution: package
     research_question: "Did green spending provide short-run stimulus?"
     pillar: tools
     outcome_id: employment
@@ -127,6 +129,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: popp2021employment-f3
     policy_case_id: popp2021employment-pc1
+    instrument_attribution: package
     research_question: "Does the local skill base condition the employment effect of green spending?"
     pillar: tools
     outcome_id: regional_impact
@@ -144,6 +147,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: popp2021employment-f4
     policy_case_id: popp2021employment-pc1
+    instrument_attribution: package
     research_question: "What kinds of jobs were created, and did wages rise?"
     pillar: tools
     outcome_id: earnings

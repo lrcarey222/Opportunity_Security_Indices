@@ -124,6 +124,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at introduction pp. 1884-1885 (sufficient statistic; averages to 1; not necessarily the most distorted or largest sectors)"
   - finding_id: liu2019industrial-f2
+    instrument_attribution: package
     policy_case_id: liu2019industrial-pc1
     research_question: "Did Korea's HCI drive target sectors where subsidies raise aggregate output?"
     pillar: sectors
@@ -143,6 +144,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Table VII p. 1926 and text (100% of HCI vs 45.1-47.8% of non-HCI sectors above 1)"
   - finding_id: liu2019industrial-f3
+    instrument_attribution: package
     policy_case_id: liu2019industrial-pc2
     research_question: "Did Chinese sectoral credit, tax and SOE support raise aggregate output?"
     pillar: tools

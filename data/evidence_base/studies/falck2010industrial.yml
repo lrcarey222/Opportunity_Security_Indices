@@ -92,6 +92,7 @@ policy_cases:
 findings:
   - finding_id: falck2010industrial-f1
     policy_case_id: falck2010industrial-pc1
+    instrument_attribution: package
     research_question: "Can place-based cluster coordination raise innovation in targeted industries?"
     pillar: tools
     outcome_id: innovation
@@ -109,6 +110,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: falck2010industrial-f2
     policy_case_id: falck2010industrial-pc1
+    instrument_attribution: package
     research_question: "Is the cluster effect visible in a simple comparison with the same industries in other states?"
     pillar: tools
     outcome_id: innovation
@@ -126,6 +128,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: falck2010industrial-f3
     policy_case_id: falck2010industrial-pc1
+    instrument_attribution: package
     research_question: "Did cluster support raise firms' own R&D investment?"
     pillar: tools
     outcome_id: investment_additionality
@@ -143,6 +146,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: falck2010industrial-f4
     policy_case_id: falck2010industrial-pc1
+    instrument_attribution: package
     research_question: "Which barriers did the cluster programme relax?"
     pillar: tools
     outcome_id: supplier_capability

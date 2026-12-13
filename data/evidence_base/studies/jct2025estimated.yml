@@ -90,6 +90,7 @@ policy_cases:
 
 findings:
   - finding_id: jct2025estimated-f1
+    instrument_attribution: package
     policy_case_id: jct2025estimated-pc1
     research_question: "How durable was the IRA's tax-credit-based industrial and deployment support?"
     pillar: institutions
@@ -109,6 +110,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-10: confirmed at p. 6, Total of Chapter 5 row, 2025-34 column (499,080 million)"
   - finding_id: jct2025estimated-f2
+    instrument_attribution: package
     policy_case_id: jct2025estimated-pc1
     research_question: "How much expected manufacturing support was removed by the 45X changes?"
     pillar: tools
@@ -128,6 +130,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-10: confirmed at p. 6, Subchapter A item 14 (49,966 million) and p. 9 footnote [1] (outlays -749 million)"
   - finding_id: jct2025estimated-f3
+    instrument_attribution: package
     policy_case_id: jct2025estimated-pc1
     research_question: "Was demand-side and production support for clean hydrogen kept in place alongside the hydrogen hubs?"
     pillar: tools
@@ -146,6 +149,7 @@ findings:
     verification_status: draft_extraction
     check_note: "AI second-pass check 2026-12-10: number confirmed at p. 5 item 11 (5,878 million; fcba 12/31/27) and p. 9 footnote [1] (-3,164 million), but JCT does not say most of the effect falls after 2034; principal_result reworded to the annual pattern JCT reports, and the hub-economics mechanism marked as an NEIS reading, not JCT's"
   - finding_id: jct2025estimated-f4
+    instrument_attribution: package
     policy_case_id: jct2025estimated-pc1
     research_question: "Was the rollback uniform across technologies?"
     pillar: institutions

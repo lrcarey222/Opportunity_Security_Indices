@@ -66,6 +66,7 @@ policy_cases:
     program: "Smart Grid Demonstration Program (regional demonstrations and energy storage), DOE Office of Electricity Delivery and Energy Reliability"
     legislation: ["ARRA", "EISA 2007", "EPAct 2005 Sec. 988"]
     instrument_ids: [technology_demonstration_grant, electricity_infrastructure]
+    primary_instrument: technology_demonstration_grant
     objective: "Demonstrate and advance smart grid technologies, including energy storage and advanced metering, through cost-shared cooperative agreements"
     rationales: [knowledge_spillovers, public_goods_infrastructure]
     rationale_evidence: "Assumed in statute; not examined by the audit."
@@ -90,6 +91,7 @@ policy_cases:
 
 findings:
   - finding_id: doeoig2013department-f1
+    instrument_attribution: primary
     policy_case_id: doeoig2013department-pc1
     research_question: "Were demonstration funds paid only for incurred, supported costs?"
     pillar: institutions
@@ -107,6 +109,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: doeoig2013department-f2
+    instrument_attribution: primary
     policy_case_id: doeoig2013department-pc1
     research_question: "Did recipients provide the private cost share that the risk-sharing design required?"
     pillar: institutions
@@ -124,6 +127,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: doeoig2013department-f3
+    instrument_attribution: primary
     policy_case_id: doeoig2013department-pc1
     research_question: "Did DOE coordinate across programmes funding the same firms and technologies?"
     pillar: institutions
@@ -141,6 +145,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: doeoig2013department-f4
+    instrument_attribution: primary
     policy_case_id: doeoig2013department-pc1
     research_question: "Can demonstration projects deliver the hardware they were funded to test?"
     pillar: tools

@@ -93,6 +93,7 @@ policy_cases:
   - policy_case_id: barwick2025drive-pc2
     program: "China battery whitelist (de facto local content requirement), 2016-2019"
     instrument_ids: [local_content_requirement, consumer_subsidy]
+    primary_instrument: local_content_requirement
     objective: "Build domestic battery suppliers by restricting subsidised EVs to whitelisted (Chinese) battery makers."
     rationales: [learning_externalities]
     rationale_evidence: "Learning externality estimated; whether it justifies favouring domestic suppliers is assessed through welfare counterfactuals."
@@ -191,6 +192,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 5 panels a-c (PDF p. 45) and text: US gov't expenditure 13.10, global welfare 16.47, US share 49 percent, JP/KR battery suppliers 28 percent, EU 26 percent, China 29.89 of 32.27; uniform vs battery-capacity subsidy contrast stated in text."
   - finding_id: barwick2025drive-f5
+    instrument_attribution: primary
     policy_case_id: barwick2025drive-pc2
     research_question: "What did China's battery whitelist (local content requirement) do to domestic and global welfare?"
     pillar: tools
@@ -210,6 +212,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 6 panel a (China 3.65, battery profit 3.17, consumer surplus -0.80, global -2.23) and Table 8 (rest of world -5.88)."
   - finding_id: barwick2025drive-f6
+    instrument_attribution: primary
     policy_case_id: barwick2025drive-pc2
     research_question: "Does the timing of a local content requirement relative to the learning curve matter?"
     pillar: tools

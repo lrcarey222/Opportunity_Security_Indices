@@ -107,6 +107,7 @@ policy_cases:
 findings:
   - finding_id: nguyen2022electric-f1
     policy_case_id: nguyen2022electric-pc2
+    instrument_attribution: package
     research_question: "How dependent is the US on imports for large power transformers and their inputs?"
     pillar: sectors
     outcome_id: disruption_exposure
@@ -141,6 +142,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: nguyen2022electric-f3
     policy_case_id: nguyen2022electric-pc2
+    instrument_attribution: package
     research_question: "Why is there no domestic HVDC manufacturing?"
     pillar: sectors
     outcome_id: production_capacity
@@ -158,6 +160,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: nguyen2022electric-f4
     policy_case_id: nguyen2022electric-pc2
+    instrument_attribution: package
     research_question: "How long are lead times for grid equipment?"
     pillar: sectors
     outcome_id: recovery_time

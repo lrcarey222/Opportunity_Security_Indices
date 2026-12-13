@@ -92,6 +92,7 @@ policy_cases:
 findings:
   - finding_id: cbo2022estimated-f1
     policy_case_id: cbo2022estimated-pc1
+    instrument_attribution: package
     research_question: "What was the expected fiscal cost of CHIPS at enactment?"
     pillar: tools
     outcome_id: net_fiscal_cost
@@ -109,6 +110,7 @@ findings:
     verification_status: abstract_reviewed
   - finding_id: cbo2022estimated-f2
     policy_case_id: cbo2022estimated-pc1
+    instrument_attribution: package
     research_question: "How does uncapped tax-credit support compare with appropriated grants for fiscal predictability?"
     pillar: tools
     outcome_id: tax_expenditure

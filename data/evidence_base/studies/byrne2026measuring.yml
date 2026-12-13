@@ -91,6 +91,7 @@ policy_cases:
 
 findings:
   - finding_id: byrne2026measuring-f1
+    instrument_attribution: package
     policy_case_id: byrne2026measuring-pc1
     research_question: "Can official statistics track whether CHIPS-era fab investment is happening?"
     pillar: institutions
@@ -109,6 +110,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: byrne2026measuring-f2
+    instrument_attribution: package
     policy_case_id: byrne2026measuring-pc1
     research_question: "Are industry project-level data credible for tracking fab investment?"
     pillar: institutions
@@ -126,6 +128,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: byrne2026measuring-f3
+    instrument_attribution: package
     policy_case_id: byrne2026measuring-pc1
     research_question: "Do announced fab plans translate into investment on schedule?"
     pillar: tools
@@ -143,6 +146,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: byrne2026measuring-f4
+    instrument_attribution: package
     policy_case_id: byrne2026measuring-pc1
     research_question: "What is the baseline trend the CHIPS Act responds to?"
     pillar: sectors

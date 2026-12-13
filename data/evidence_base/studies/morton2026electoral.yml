@@ -94,6 +94,7 @@ policy_cases:
 findings:
   - finding_id: morton2026electoral-f1
     policy_case_id: morton2026electoral-pc1
+    instrument_attribution: package
     research_question: "Does district-level industrial policy investment generate electoral rewards for incumbents?"
     pillar: institutions
     outcome_id: policy_durability
@@ -111,6 +112,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: morton2026electoral-f2
     policy_case_id: morton2026electoral-pc1
+    instrument_attribution: package
     research_question: "Do electoral rewards operate through realised local economic gains?"
     pillar: institutions
     outcome_id: regional_impact
@@ -128,6 +130,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: morton2026electoral-f3
     policy_case_id: morton2026electoral-pc1
+    instrument_attribution: package
     research_question: "Does IRA investment change turnout?"
     pillar: institutions
     outcome_id: policy_durability
@@ -145,6 +148,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: morton2026electoral-f4
     policy_case_id: morton2026electoral-pc1
+    instrument_attribution: package
     research_question: "Did electoral rewards from local investment protect the programme from repeal?"
     pillar: institutions
     outcome_id: policy_durability

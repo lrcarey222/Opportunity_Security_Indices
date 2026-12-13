@@ -94,6 +94,7 @@ policy_cases:
 
 findings:
   - finding_id: choi2025longterm-f1
+    instrument_attribution: package
     policy_case_id: choi2025longterm-pc1
     research_question: "Do temporary firm-level industrial subsidies have lasting effects on firm growth?"
     pillar: sectors
@@ -113,6 +114,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at abstract (NBER w29263 via EconPapers): subsidised firms grew faster for 30 years after subsidies ended; abstract-level check only"
   - finding_id: choi2025longterm-f2
+    instrument_attribution: package
     policy_case_id: choi2025longterm-pc1
     research_question: "Do firm subsidies spill over to suppliers?"
     pillar: sectors
@@ -132,6 +134,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at abstract (CEPR DP16534 via IDEAS): firms upstream of subsidised firms also benefited; abstract-level check only"
   - finding_id: choi2025longterm-f3
+    instrument_attribution: package
     policy_case_id: choi2025longterm-pc1
     research_question: "Did the HCI drive raise national welfare net of its costs?"
     pillar: sectors

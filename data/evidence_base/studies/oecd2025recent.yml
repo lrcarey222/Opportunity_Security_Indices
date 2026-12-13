@@ -92,6 +92,7 @@ policy_cases:
 findings:
   - finding_id: oecd2025recent-f1
     policy_case_id: oecd2025recent-pc1
+    instrument_attribution: package
     research_question: "How fast has semiconductor subsidy intensity risen, and through which instruments and segments?"
     pillar: tools
     outcome_id: government_expenditure
@@ -109,6 +110,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: oecd2025recent-f2
     policy_case_id: oecd2025recent-pc1
+    instrument_attribution: package
     research_question: "Do China-based semiconductor firms receive more support than firms elsewhere?"
     pillar: tools
     outcome_id: government_expenditure
@@ -126,6 +128,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: oecd2025recent-f3
     policy_case_id: oecd2025recent-pc1
+    instrument_attribution: package
     research_question: "Have subsidised semiconductor firms reshored production to their home jurisdictions?"
     pillar: tools
     outcome_id: dependency_reduction
@@ -143,6 +146,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: oecd2025recent-f4
     policy_case_id: oecd2025recent-pc1
+    instrument_attribution: package
     research_question: "Who captures semiconductor support, and does it cross borders?"
     pillar: tools
     outcome_id: domestic_foreign_distribution

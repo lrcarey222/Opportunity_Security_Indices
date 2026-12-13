@@ -91,6 +91,7 @@ policy_cases:
 
 findings:
   - finding_id: neven1995european-f1
+    instrument_attribution: package
     policy_case_id: neven1995european-pc1
     research_question: "Did subsidised entry of a jointly funded champion deliver consumer gains?"
     pillar: sectors
@@ -108,6 +109,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: neven1995european-f2
+    instrument_attribution: package
     policy_case_id: neven1995european-pc1
     research_question: "What is the welfare split between the subsidising bloc and the world?"
     pillar: institutions
@@ -125,6 +127,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: neven1995european-f3
+    instrument_attribution: package
     policy_case_id: neven1995european-pc1
     research_question: "Does a subsidised entrant raise innovation in the industry?"
     pillar: sectors
@@ -142,6 +145,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: neven1995european-f4
+    instrument_attribution: package
     policy_case_id: neven1995european-pc1
     research_question: "How costly is a failed strategic subsidy for its backers?"
     pillar: institutions

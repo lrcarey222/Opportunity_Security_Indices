@@ -93,6 +93,7 @@ policy_cases:
 findings:
   - finding_id: rotunno2024trade-f1
     policy_case_id: rotunno2024trade-pc1
+    instrument_attribution: package
     research_question: "Do domestic subsidies spill over into international trade?"
     pillar: tools
     outcome_id: cross_border_spillovers
@@ -110,6 +111,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: rotunno2024trade-f2
     policy_case_id: rotunno2024trade-pc1
+    instrument_attribution: package
     research_question: "Do subsidies raise exports of targeted products in emerging markets?"
     pillar: tools
     outcome_id: exports
@@ -127,6 +129,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: rotunno2024trade-f3
     policy_case_id: rotunno2024trade-pc1
+    instrument_attribution: package
     research_question: "Which subsidies generate the largest trade spillovers?"
     pillar: tools
     outcome_id: cross_border_spillovers
@@ -144,6 +147,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: rotunno2024trade-f4
     policy_case_id: rotunno2024trade-pc1
+    instrument_attribution: package
     research_question: "Do subsidies create new comparative advantage or substitute for imports?"
     pillar: tools
     outcome_id: dependency_reduction
@@ -161,6 +165,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: rotunno2024trade-f5
     policy_case_id: rotunno2024trade-pc1
+    instrument_attribution: package
     research_question: "How do governments choose which products to subsidise?"
     pillar: institutions
     outcome_id: capture_rent_seeking

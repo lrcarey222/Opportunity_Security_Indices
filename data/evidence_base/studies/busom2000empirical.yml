@@ -68,6 +68,7 @@ policy_cases:
     program: "CDTI (Centro para el Desarrollo Tecnologico e Industrial) subsidised loans for firm R&D projects, Spain"
     legislation: []
     instrument_ids: [concessional_loan, applied_rd_grant]
+    primary_instrument: concessional_loan
     objective: "Raise private R&D effort, with an apparent preference for smaller firms."
     rationales: [knowledge_spillovers, financial_market_failure]
     rationale_evidence: "Assumed; the study tests additionality, not the existence of spillovers."
@@ -93,6 +94,7 @@ policy_cases:
 findings:
   - finding_id: busom2000empirical-f1
     policy_case_id: busom2000empirical-pc1
+    instrument_attribution: primary
     research_question: "Did R&D support raise recipients' R&D effort on average?"
     pillar: tools
     outcome_id: investment_additionality
@@ -110,6 +112,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: busom2000empirical-f2
     policy_case_id: busom2000empirical-pc1
+    instrument_attribution: primary
     research_question: "Does R&D support crowd out private R&D for some recipients?"
     pillar: tools
     outcome_id: investment_additionality
@@ -127,6 +130,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: busom2000empirical-f3
     policy_case_id: busom2000empirical-pc1
+    instrument_attribution: primary
     research_question: "Which firms obtain R&D support?"
     pillar: institutions
     outcome_id: state_capacity

@@ -66,6 +66,7 @@ policy_cases:
   - policy_case_id: grossman2023supply-pc1
     program: "Stylised resilience policies: subsidy or tax on diversification (second supplier), on onshoring, or on offshoring"
     instrument_ids: [supplier_diversification_support, capital_grant]
+    primary_instrument: supplier_diversification_support
     objective: "Raise expected welfare given random supply-chain disruptions"
     rationales: [supply_chain_resilience]
     rationale_evidence: "Derived, not assumed: the model shows resilience can be under- or over-provided depending on demand elasticity, so the rationale is conditional."
@@ -91,6 +92,7 @@ policy_cases:
 findings:
   - finding_id: grossman2023supply-f1
     policy_case_id: grossman2023supply-pc1
+    instrument_attribution: primary
     research_question: "Should resilience policy subsidise diversification or reshoring?"
     pillar: tools
     outcome_id: supplier_diversification
@@ -109,6 +111,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: result confirmed at Sept 2021 WP abstract, Introduction p. 4 and Section 5 p. 24 (CES: diversification subsidy achieves the constrained optimum and dominates reshoring/offshoring, even with different home/foreign costs and risks). Corrected conditions: the 'elasticity sufficiently above one' qualifier applies to the numerical HSA robustness result, not to the CES case."
   - finding_id: grossman2023supply-f2
     policy_case_id: grossman2023supply-pc1
+    instrument_attribution: primary
     research_question: "Is private investment in supply-chain resilience always too low?"
     pillar: tools
     outcome_id: consumer_welfare
@@ -128,6 +131,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Sept 2021 WP abstract and Section 5 Conclusions pp. 23-25 (business stealing can cause excess resilience; low demand elasticity opens the possibility that a tax is optimal)"
   - finding_id: grossman2023supply-f3
     policy_case_id: grossman2023supply-pc1
+    instrument_attribution: package
     research_question: "Can a single resilience instrument achieve efficient sourcing?"
     pillar: tools
     outcome_id: consumer_welfare

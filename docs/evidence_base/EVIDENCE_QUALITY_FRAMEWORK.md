@@ -75,6 +75,21 @@ Findings are grouped by instrument x barrier (evidence map) and instrument x out
 The category is a description of the corpus, not a verdict on the instrument. Every row carries its study and finding
 ids, counts by direction, and the number of source-checked findings.
 
+### Instrument attribution (since 2026-12-12)
+
+Most evaluated programmes combine several instruments. A finding is credited to an individual instrument only when its
+`instrument_attribution` is `single` (one instrument, or the study isolates it) or `primary` (credited to the policy
+case's `primary_instrument`; the other instruments are context). `package` findings describe the bundle. They are
+reported in each evidence-map cell (`n_package_findings`, `package_finding_ids`) but never decide an instrument's
+category. Cells with only package evidence are categorised `package_evidence_only`. When the field is missing, a
+finding on a one-instrument case counts as `single`, and one on a multi-instrument case counts as `package`.
+
+### Contradiction versus qualification
+
+A claim link with stance `contradicts` also records `strength`. `genuine_contradiction` means the finding shows the
+tested formulation of the claim to be false in the setting studied. `qualification` means it only narrows the scope.
+Qualifications are better recorded with stance `qualifies`.
+
 ## 6. Policy applicability
 
 `us_applicability` asks: would this result plausibly hold for contemporary US policy at the scale and in the market

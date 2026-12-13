@@ -67,6 +67,7 @@ policy_cases:
     program: "German wind feed-in tariff: StrEG uniform tariff (1991-1999) and EEG wind-dependent tariff (2000-2010)"
     legislation: []
     instrument_ids: [feed_in_tariff, electricity_infrastructure]
+    primary_instrument: feed_in_tariff
     objective: "Expand wind power and reduce power-sector emissions at reasonable cost, spreading investment across the country."
     rationales: [environmental_externalities]
     rationale_evidence: "Assumed; the paper measures deployment and abatement per euro."
@@ -92,6 +93,7 @@ policy_cases:
 findings:
   - finding_id: hitaj2019impact-f1
     policy_case_id: hitaj2019impact-pc1
+    instrument_attribution: primary
     research_question: "Does a higher feed-in tariff raise deployment?"
     pillar: tools
     outcome_id: deployment
@@ -109,6 +111,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: hitaj2019impact-f2
     policy_case_id: hitaj2019impact-pc1
+    instrument_attribution: primary
     research_question: "Did the uniform tariff level drive deployment in the early period?"
     pillar: tools
     outcome_id: deployment
@@ -126,6 +129,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: hitaj2019impact-f3
     policy_case_id: hitaj2019impact-pc1
+    instrument_attribution: package
     research_question: "How does allocating grid-upgrade costs affect where subsidised capacity locates?"
     pillar: tools
     outcome_id: system_costs
@@ -143,6 +147,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: hitaj2019impact-f4
     policy_case_id: hitaj2019impact-pc1
+    instrument_attribution: primary
     research_question: "Is a resource-differentiated tariff more cost-effective than a uniform one?"
     pillar: tools
     outcome_id: cost_per_emissions
@@ -160,6 +165,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: hitaj2019impact-f5
     policy_case_id: hitaj2019impact-pc1
+    instrument_attribution: primary
     research_question: "How do sharp eligibility cutoffs shape subsidised investment?"
     pillar: tools
     outcome_id: deployment

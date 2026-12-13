@@ -82,6 +82,7 @@ policy_cases:
 
 findings:
   - finding_id: wang2026incidence-f1
+    instrument_attribution: package
     policy_case_id: wang2026incidence-pc1
     research_question: "Did solar trade protection slow domestic deployment?"
     pillar: sectors
@@ -101,6 +102,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at ETH WP 22/372 Table 5 Panel A Total (17.2/18.0/18.1 percent), p. 53; Introduction p. 4; Section 7.2.1 pp. 31-32"
   - finding_id: wang2026incidence-f2
+    instrument_attribution: package
     policy_case_id: wang2026incidence-pc1
     research_question: "Did the duties deliver gains to US solar manufacturers?"
     pillar: sectors
@@ -120,6 +122,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at ETH WP 22/372 Table 5 Panel B, U.S. Manufacturers -4.6/0/-3.8 (2015$ million), p. 53; p. 32 says US manufacturers gained little"
   - finding_id: wang2026incidence-f3
+    instrument_attribution: package
     policy_case_id: wang2026incidence-pc1
     research_question: "Who bore the incidence of solar duties domestically?"
     pillar: tools
@@ -138,6 +141,7 @@ findings:
     verification_status: draft_extraction
     check_note: "AI second-pass check 2026-12-09: corrected. Table 5 Panel B (p. 53) gives installer losses of 291.8 (Model 1) and 266.1 (Model 2; the column is misaligned in the PDF text, recovered from the Total row) and 0 only under Model 3, so 'zero under the alternatives' was wrong. Added that the welfare values cover the estimation sample (21.6 percent of US installations, p. 32)."
   - finding_id: wang2026incidence-f4
+    instrument_attribution: package
     policy_case_id: wang2026incidence-pc1
     research_question: "How fully do trade remedies on clean-energy components pass through to deployment prices?"
     pillar: tools
@@ -157,6 +161,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at ETH WP 22/372 Table 8 col. 5 (1.35 Model 1; 1.17 Model 2; 1.16 Model 3, with inertia), p. 56; p. 33 text"
   - finding_id: wang2026incidence-f5
+    instrument_attribution: package
     policy_case_id: wang2026incidence-pc1
     research_question: "Do trade remedies on clean-energy goods carry environmental costs?"
     pillar: sectors

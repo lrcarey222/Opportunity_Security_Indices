@@ -106,6 +106,7 @@ policy_cases:
 findings:
   - finding_id: juhasz2024new-f1
     policy_case_id: juhasz2024new-pc1
+    instrument_attribution: package
     research_question: "Do sectoral infant-industry policies build lasting competitive capability?"
     pillar: sectors
     outcome_id: competitiveness
@@ -163,6 +164,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.2 p. 226 (rent-seeking and developmental governments observationally equivalent)"
   - finding_id: juhasz2024new-f4
     policy_case_id: juhasz2024new-pc2
+    instrument_attribution: package
     research_question: "Do place-based industrial investments create lasting local industrial capability?"
     pillar: tools
     outcome_id: regional_impact
@@ -182,6 +184,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.6 pp. 231-232; added to limitations the Criscuolo et al. (2019) UK null on TFP reported in the same passage"
   - finding_id: juhasz2024new-f5
     policy_case_id: juhasz2024new-pc2
+    instrument_attribution: package
     research_question: "Do large mission-oriented public R&D pushes generate durable innovation?"
     pillar: tools
     outcome_id: innovation
@@ -199,6 +202,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: juhasz2024new-f6
     policy_case_id: juhasz2024new-pc1
+    instrument_attribution: package
     research_question: "Do sectoral industrial policies help downstream user industries?"
     pillar: sectors
     outcome_id: exports

@@ -90,6 +90,7 @@ policy_cases:
 findings:
   - finding_id: barbiero2024manufacturing-f1
     policy_case_id: barbiero2024manufacturing-pc1
+    instrument_attribution: package
     research_question: "How large a share of the post-2022 investment surge do announced semiconductor and green manufacturing projects represent?"
     pillar: tools
     outcome_id: capital_expenditure
@@ -107,6 +108,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: barbiero2024manufacturing-f2
     policy_case_id: barbiero2024manufacturing-pc1
+    instrument_attribution: package
     research_question: "How job-intensive is incentivised semiconductor versus green manufacturing investment?"
     pillar: tools
     outcome_id: employment
@@ -124,6 +126,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: barbiero2024manufacturing-f3
     policy_case_id: barbiero2024manufacturing-pc1
+    instrument_attribution: package
     research_question: "Can the investment surge be attributed to CHIPS and the IRA?"
     pillar: tools
     outcome_id: investment_additionality

@@ -67,6 +67,7 @@ policy_cases:
     program: "Government-sponsored venture capital (government-owned funds and government-supported private funds via matching, tax credits, fund-of-funds), 25 countries"
     legislation: []
     instrument_ids: [public_venture_capital, public_equity]
+    primary_instrument: public_venture_capital
     objective: "Increase financing and success of high-potential entrepreneurial ventures."
     rationales: [financial_market_failure, knowledge_spillovers]
     rationale_evidence: "Assumed; the paper does not test for a financing gap but documents that GVCs invest more counter-cyclically (higher share in cold markets)."
@@ -91,6 +92,7 @@ policy_cases:
 
 findings:
   - finding_id: brander2015effects-f1
+    instrument_attribution: primary
     policy_case_id: brander2015effects-pc1
     research_question: "Does public co-investment alongside private VC improve venture outcomes?"
     pillar: tools
@@ -110,6 +112,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 5 Panel B col. 2, p. 22 (GVC-Minor 0.245***, s.e. 0.0710; country, industry, year FE) and Section 5.2, p. 11 (minority positive in hot and cold, stronger in hot)"
   - finding_id: brander2015effects-f2
+    instrument_attribution: primary
     policy_case_id: brander2015effects-pc1
     research_question: "Does heavy reliance on government VC improve venture outcomes?"
     pillar: tools
@@ -129,6 +132,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 5 Panel B cols. 1-2, p. 22 (GVC-Major -0.162**, GVC-Pure 0.0733 n.s., GVC-Indicator 0.127**) and p. 9 (GVC-Major no longer significant in first-round Table 6 Panel B)"
   - finding_id: brander2015effects-f3
+    instrument_attribution: primary
     policy_case_id: brander2015effects-pc1
     research_question: "Does the effect of public VC depend on private-capital market conditions?"
     pillar: tools
@@ -148,6 +152,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 8 cols. 3-4, p. 27 (GVC share 11.24 percent cold vs 7.35 percent hot), Table 9 cols. 3-4, p. 28 and Section 5.2, p. 11"
   - finding_id: brander2015effects-f4
+    instrument_attribution: primary
     policy_case_id: brander2015effects-pc1
     research_question: "Does government ownership of VC funds perform differently from government support of private funds?"
     pillar: institutions
@@ -168,6 +173,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 9 cols. 5-6, p. 28 (minority GOVC 0.0294 n.s.; minority GSVC 0.207***) and Section 5.3, pp. 11-12"
 
   - finding_id: brander2015effects-f5
+    instrument_attribution: primary
     policy_case_id: brander2015effects-pc1
     research_question: "Does public co-investment alongside private VC improve venture outcomes in the United States specifically?"
     pillar: tools

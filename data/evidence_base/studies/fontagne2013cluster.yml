@@ -96,6 +96,7 @@ policy_cases:
 findings:
   - finding_id: fontagne2013cluster-f1
     policy_case_id: fontagne2013cluster-pc1
+    instrument_attribution: package
     research_question: "Did the state select locations where firms were already stronger within their sector?"
     pillar: tools
     outcome_id: exports
@@ -113,6 +114,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: fontagne2013cluster-f2
     policy_case_id: fontagne2013cluster-pc1
+    instrument_attribution: package
     research_question: "Does cluster membership carry an export premium beyond firm size and productivity?"
     pillar: tools
     outcome_id: exports
@@ -130,6 +132,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: fontagne2013cluster-f3
     policy_case_id: fontagne2013cluster-pc1
+    instrument_attribution: package
     research_question: "Did selection pick winners in any cluster tier?"
     pillar: tools
     outcome_id: productivity

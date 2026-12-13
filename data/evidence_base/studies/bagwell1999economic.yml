@@ -95,6 +95,7 @@ policy_cases:
 findings:
   - finding_id: bagwell1999economic-f1
     policy_case_id: bagwell1999economic-pc1
+    instrument_attribution: package
     research_question: "Why does unilateral trade policy need international coordination?"
     pillar: institutions
     outcome_id: retaliation
@@ -113,6 +114,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: could not check: Columbia Academic Commons blocks automated access (Anubis bot check) and the NBER w6049 PDF is unavailable (site down); proposition page numbers unverified."
   - finding_id: bagwell1999economic-f2
     policy_case_id: bagwell1999economic-pc1
+    instrument_attribution: package
     research_question: "What should a cooperative agreement remove, and what may it leave to national discretion?"
     pillar: institutions
     outcome_id: trade_creation
@@ -131,6 +133,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: could not check: Columbia Academic Commons blocks automated access (Anubis bot check) and the NBER w6049 PDF is unavailable (site down); proposition page numbers unverified."
   - finding_id: bagwell1999economic-f3
     policy_case_id: bagwell1999economic-pc1
+    instrument_attribution: package
     research_question: "Does non-discrimination matter for cooperation among many countries?"
     pillar: institutions
     outcome_id: gains_distribution_countries
@@ -150,6 +153,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: could not check: Columbia Academic Commons blocks automated access (Anubis bot check) and the NBER w6049 PDF is unavailable (site down); proposition page numbers unverified."
   - finding_id: bagwell1999economic-f4
     policy_case_id: bagwell1999economic-pc1
+    instrument_attribution: package
     research_question: "Are preferential (club) agreements compatible with efficient multilateral cooperation?"
     pillar: institutions
     outcome_id: trade_diversion

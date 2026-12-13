@@ -150,6 +150,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: dreher2021aid-f2
+    instrument_attribution: package
     policy_case_id: dreher2021aid-pc2
     research_question: "Does commercially oriented state lending (policy-bank/export-credit-like finance) raise recipient growth?"
     pillar: tools

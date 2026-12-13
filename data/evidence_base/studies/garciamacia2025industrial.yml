@@ -82,6 +82,7 @@ policy_cases:
 findings:
   - finding_id: garciamacia2025industrial-f1
     policy_case_id: garciamacia2025industrial-pc1
+    instrument_attribution: package
     research_question: "Can sector-targeted innovation support beat sector-neutral support when implemented perfectly?"
     pillar: tools
     outcome_id: social_return
@@ -101,6 +102,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section IV.A p. 17 and Figure 5 (just under 3 percent CE vs sector-neutral support)"
   - finding_id: garciamacia2025industrial-f2
     policy_case_id: garciamacia2025industrial-pc1
+    instrument_attribution: package
     research_question: "How do political capture and implementation mistakes change the net benefit of targeting?"
     pillar: institutions
     outcome_id: social_return
@@ -120,6 +122,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at pp. 17-18, Figure 5 and footnote 8 (losses at weight ~0.3; mistakes 'just as harmful' as capture)"
   - finding_id: garciamacia2025industrial-f3
     policy_case_id: garciamacia2025industrial-pc1
+    instrument_attribution: package
     research_question: "Do smaller or more open economies gain as much from innovation targeting?"
     pillar: institutions
     outcome_id: social_return
@@ -139,6 +142,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section IV.B p. 20 (US ~70% domestic citations, then Korea and Japan; Horizon Europe example)"
   - finding_id: garciamacia2025industrial-f4
     policy_case_id: garciamacia2025industrial-pc1
+    instrument_attribution: package
     research_question: "Does adding a green-innovation goal strengthen the case for targeting?"
     pillar: tools
     outcome_id: social_return
@@ -158,6 +162,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section IV.C p. 21 (up to 6 percent; negative correlation could lower welfare)"
   - finding_id: garciamacia2025industrial-f5
     policy_case_id: garciamacia2025industrial-pc1
+    instrument_attribution: package
     research_question: "Are existing industrial policies for innovation well calibrated?"
     pillar: tools
     outcome_id: innovation

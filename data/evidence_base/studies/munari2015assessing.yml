@@ -68,6 +68,7 @@ policy_cases:
     program: "UK hybrid (public-private) venture capital funds, including Regional Venture Capital Funds, University Challenge Funds and Early Growth Funds"
     legislation: []
     instrument_ids: [public_venture_capital, regional_development_program]
+    primary_instrument: public_venture_capital
     objective: "Close regional equity gaps and leverage private finance for young, innovative firms."
     rationales: [financial_market_failure, distributional_regional]
     rationale_evidence: "Assumed from regional concentration of private VC; the study documents where public funds invest but does not test that a gap existed."
@@ -93,6 +94,7 @@ policy_cases:
 findings:
   - finding_id: munari2015assessing-f1
     policy_case_id: munari2015assessing-pc1
+    instrument_attribution: primary
     research_question: "Does public VC target the early-stage, technology-based segment where equity gaps are thought largest?"
     pillar: tools
     outcome_id: investment_additionality
@@ -110,6 +112,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: munari2015assessing-f2
     policy_case_id: munari2015assessing-pc1
+    instrument_attribution: primary
     research_question: "Do firms backed by public VC achieve successful exits as often as privately backed firms?"
     pillar: tools
     outcome_id: commercialization
@@ -127,6 +130,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: munari2015assessing-f3
     policy_case_id: munari2015assessing-pc1
+    instrument_attribution: primary
     research_question: "Does public VC perform better in lagging regions where it is meant to close equity gaps?"
     pillar: tools
     outcome_id: regional_impact

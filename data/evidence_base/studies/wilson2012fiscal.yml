@@ -95,6 +95,7 @@ policy_cases:
 
 findings:
   - finding_id: wilson2012fiscal-f1
+    instrument_attribution: package
     policy_case_id: wilson2012fiscal-pc1
     research_question: "What employment gain per dollar did broad federal stimulus spending deliver, as a benchmark for targeted programmes?"
     pillar: tools
@@ -112,6 +113,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: wilson2012fiscal-f2
+    instrument_attribution: package
     policy_case_id: wilson2012fiscal-pc1
     research_question: "Did stimulus spending raise private-sector employment?"
     pillar: tools
@@ -129,6 +131,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: wilson2012fiscal-f3
+    instrument_attribution: package
     policy_case_id: wilson2012fiscal-pc1
     research_question: "Which sectors gained jobs from place-routed federal spending?"
     pillar: tools
@@ -146,6 +149,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: wilson2012fiscal-f4
+    instrument_attribution: package
     policy_case_id: wilson2012fiscal-pc1
     research_question: "Do job effects of stimulus spending fade after spending ends?"
     pillar: tools

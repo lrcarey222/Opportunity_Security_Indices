@@ -4,7 +4,8 @@
 Nothing here has been checked by a NEIS researcher. The corpus is a purposive seed corpus of 57 studies, not a
 systematic review, so absence of evidence below often means "not yet searched", not "does not exist".
 
-Records: `data/evidence_base/curated/institutional_cases.yml` (INST-001 to INST-015).
+Records: `data/evidence_base/curated/institutional_cases.yml` (INST-001 to INST-015; INST-016 to INST-027 added
+2026-12-10; INST-028 to INST-046 added 2026-12-12). Section 12 (2026-12-12) updates sections 1-11 where they differ.
 Related: interoperability module (`INTEROPERABILITY_EVIDENCE_REVIEW.md`), claim C12 in `curated/claims.yml`.
 
 ## 1. What this module can and cannot conclude
@@ -225,6 +226,226 @@ Twelve institutional cases added (INST-016 to INST-027); AI-provisional. Almost 
   architect-engineer capability went with lower nuclear costs (associational) [berthelemy2015nuclear-f5].
 - **Bearing on C12.** Consistency is much greater; confidence stays low because no study varies capacity causally.
 
+## 12. Institutional design for NEIS (2026-12-12)
+
+**Status: AI-provisional; not researcher-verified.** Written after extraction waves 4-5 (241 studies in the build,
+993 findings). Nineteen records added (INST-028 to INST-046). The module now cites 273 findings from 84 studies:
+107 source_checked, 158 draft, 8 abstract-only; by designation 121 descriptive, 47 qualitative, 43 quasi-experimental,
+27 associational, 11 structural, 11 modelled, 11 synthesis, 2 theory. Of the 127 findings added today, 102 are draft
+and 98 are descriptive or qualitative. The new material is mostly audits and case histories: it shows how delivery
+went wrong, and rarely what would have gone better. Where this section says "inference", no study tests the claim.
+
+### 12.1 What waves 4-5 change in this module
+
+- **Capacity changes which design works (one causal study, outside industrial policy).** In Russian procurement a
+  domestic-preference rule lowered prices and raised participation mainly where individual buyers were ineffective,
+  and did little or harm where they were effective (INST-040) [best2023individuals-f3, causal, draft]. This is the
+  interaction claim C12 asserts. The registry (owned elsewhere) now rates C12 moderate; this review agrees for the
+  tested formulation but notes the interaction is shown in one procurement setting, not in an industrial programme.
+- **The commitment gap in section 5 is partly filled.** Unplanned lapses have measurable costs: exports of the most
+  ExIm-dependent industries fell about 2.2-2.6 percent after the 2015 lapse, about 55 cents per dollar of lost support
+  [kurban2022does-f1, causal]; wind additions fell in PTC lapse years even though lapses were later covered
+  retroactively [barradale2010impact-f1, descriptive, draft] (INST-036). Still missing: any estimate that long-dated
+  commitments raise investment beyond avoiding lapse costs.
+- **Durability is now a documented constraint in its own right** (INST-035, INST-037), separate from capacity and
+  capture, although the 2025 cases confound all three.
+- **Capture shows up at the margin and through information, not wholesale.** TARP approvals favoured connected banks
+  by about 6-9 points while mostly following the mandate [duchin2012politics-f1, duchin2012politics-f4, associational,
+  draft]; US chip-trade positions followed the industry association, which held an effective veto, with no independent
+  government view [irwin1996trade-f5, qualitative, draft]. Section 4's reading stands: do not assume capture is the
+  binding constraint, and do not assume it is absent.
+
+### 12.2 What the corpus shows, by institutional function
+
+| Function | What the corpus shows | Strongest evidence | What it does not show |
+|---|---|---|---|
+| Sector roadmaps and targets | No study evaluates a roadmap as such. Documented failure modes: EU hydrogen targets rested on existing fossil use and an industry lobby paper, with non-binding national targets [eca2024eu-f1, draft]; rules came late and investors waited [eca2024eu-f3, draft]; German deployment ran 2-3 times above plan with no manufacturing plan [ergen2026industrial-f4]; US regional strategies were written in weeks, each with its own metrics [parilla2022future-f1, parilla2022future-f4, draft]; gradual upscaling of demonstrations beat leaps [nemet2018valley-f5] | Descriptive audits; one synthesis | Whether having a roadmap improves outcomes |
+| Interagency coordination | A joint office following leading practices did not deliver when the binding constraints (grid power, transformers, Title 23 rules, matching funds) sat outside its authority [gao2025electric-f3, gao2025electric-f4] (INST-030); documented gaps are mundane: undefined data terms, no de-duplication [gao2025broadband-f2, gao2025broadband-f3, draft], uncoordinated oversight of overlapping awards [doeoig2013department-f3, draft]; a coordinating council expiring decades before the incentive [gao2020opportunity-f4, draft]; unarbitrated rivalry between state firms [ccomptes2020filiere-f3, draft]; an EU centre controlling about 10 percent of funding [eca2025eu-f4] | Descriptive and qualitative audits (Joint Office source_checked) | That a joint office beats separate agencies |
+| Budget alignment | Authorisation far above appropriation (Tech Hubs about 11 percent) [crs2026tech-f1, draft]; obligation far ahead of disbursement (DOE about 7-8 percent of IIJA and IRA authority disbursed by September 2025) [gao2026funding-f1, draft]; tax expenditures outside budget and performance review [gao2005government-f2, draft] (INST-028); post-enactment cost re-estimates of uncapped credits by multiples [tigta2024review-f3, crs2026section-f5, buffie2025iraa-f3, draft]; FCRA scoring understating credit cost [lucas2016credit-f1, modelled, draft]; a spend-quickly deadline that removed stage gates [gao2021carbon-f4] | Descriptive; one model | That aligned budgets improve outcomes. Slow disbursement of cost-reimbursement awards is partly by design and is not itself evidence of failure |
+| Public-private information exchange | Mechanism: programme managers convening competitors around platforms [fuchs2010rethinking-f1, fuchs2010rethinking-f3, draft]; consortium results associated with members' technological proximity and basic orientation, not centralised governance [branstetter2002research-f3, branstetter2002research-f4]. Failure modes: one producer coalition's veto [irwin1996trade-f5, draft]; a target from a lobby paper [eca2024eu-f1, draft]; comments not logged in rule-making [tigta2024review-f2, draft]; optimistic public demand forecasts eroding supplier trust [dalberg2021gavi-f5, draft]; a support coalition splitting with no adjustment [ergen2026industrial-f3]. Corrective: organised downstream users removed the chip price provisions [irwin1996trade-f3, draft] | Qualitative and associational | Any test of a deliberation council or of embedded autonomy; both are untested in the corpus, not shown ineffective |
+| Evaluation and adaptive governance | Evaluability is a design choice: recorded ranks allowed causal evaluation of SBIR [howell2017financing-f1]; OZ, PTC/ITC and 45X were left unevaluable [gao2020opportunity-f1, gao2015electricity-f1, crs2026section-f2, draft]; GAO recommendations sat unimplemented for 20 years [gao2025energyrelated-f2, draft]; commissioned impact figures stood in for appraisal in Japan [negrine2025chips-f5, draft]; independent AMC evaluations identified the failed design element (subsidy tied to volume, not price) [dalberg2021gavi-f3, draft]. Adaptation: stage gates and cost controls waived [gao2021carbon-f3]; go/no-go reviews stalled [gao2026department-f3]; commodity agreements without a rule to revise price ranges collapsed [gilbert1996international-f1, draft]; follow-up audit produced partial learning [ccomptes2025filiere-f4, draft]; OCED improved after GAO review [gao2024clean-f3, abstract-only] | Descriptive and qualitative; one quasi-experiment enabled by design | That built-in review improves outcomes; that sunset reviews discipline programmes (no evidence either way) |
+| Administrative capacity by instrument | See the update to the section 3 table below | Mostly inferred from audits; one causal interaction [best2023individuals-f3] | A measured capacity cost per dollar for any instrument |
+| Capture | Marginal capture in discretionary selection [duchin2012politics-f1]; capture through information dominance [irwin1996trade-f5]; ExIm support not going mainly to financially constrained industries [kurban2022does-f3, associational] | Associational and qualitative | A decomposition of capture versus passive waste in industrial policy; Bandiera et al. remains the only decomposition, in procurement [bandiera2009active-f3] |
+| Political durability | Selective reversal in 2025: open-ended consumer and deployment credits cut, allocated and manufacturing support mostly kept [buffie2025irab-f1, buffie2025iraa-f2, buffie2025iraa-f4, draft]; but allocated grants were also cancelled or paused [crs2026tech-f2, gao2025electric-f5] and CHIPS milestones renegotiated [gao2026semiconductors-f2, draft]; local investment bought little political protection [muller2025big-f1, morton2026electoral-f4, draft] | Descriptive (one episode); two quasi-experiments on votes | Why some support survived; whether allocation or contracting causes durability |
+
+**Update to the section 3 capacity table** (inferred decision load; not measured):
+
+| Arrangement | What officials must decide | Capacity demand | Corpus evidence |
+|---|---|---|---|
+| Simple rule applied by many officials (INST-040) | Apply the rule | Low, but the rule's effect depends on who applies it | Helped weak buyers, not strong ones [best2023individuals-f3, causal, draft] |
+| Uncapped tax credit (INST-028, -029, -044) | Write rules; collect data | Low decision load; high rule-writing and data load | Rules a year late [tigta2024review-f1, draft]; claims not linkable to projects [gao2015electricity-f1, draft]; delivery system for elective pay built in about two years [tigta2024inflation-f1, draft] |
+| Capped, allocated tax credit (48C) | Rank applications; certify | Moderate | 13 allocated projects certified after 18 months [irs2025certifications-f1, draft]; survived 2025 [buffie2025iraa-f4, draft] |
+| Competitive regional strategy grants (INST-038) | Judge strategies | Shifts load to applicants | Sprint strained regional capacity [parilla2022future-f1, draft] |
+| Stage-gated demonstrations (INST-031) | Monitor, down-select, enforce cost shares | High | Gates waived; uncertified officers on $100-200m awards [gao2021carbon-f3, doeoig2012department-f2, draft] |
+| Public investment bank (INST-043) | Underwrite; decide when to exit | High, in-house | Built private lenders' capacity, then risked crowding them out [geddes2018multiple-f2, geddes2018multiple-f3, qualitative, draft] |
+| Bespoke security deal (INST-046) | Negotiate and price commodity risk | Highest, in an agency without a programme | Modelled subsidy about 90 percent of capex, mostly the price floor [deese2026concentrating-f1, deese2026concentrating-f3, modelled, draft] |
+
+### 12.3 Prerequisites versus complementarities
+
+The corpus supports a list of **apparent prerequisites**: elements whose absence coincided with failure in audits. That
+is evidence they may be necessary; nothing shows they are sufficient, and audits are selected toward problem programmes.
+
+- Measurable goals and outcome data [gao2025electric-f2, gao2024national-f4; gao2020opportunity-f1, draft].
+- Trained technical staff in proportion to award size [doeoig2012department-f2, draft; gao2026department-f2].
+- Usable rules before the incentive starts [tigta2024review-f1, eca2024eu-f3, draft].
+- Committed multi-year money [eca2024eu-f4, crs2026tech-f1, draft].
+- Rules for release, revision or exit [gao2024national-f3; gilbert1996international-f1; both draft].
+
+**Demonstrated institutional complementarities: none.** No study shows two institutional features together
+outperforming either alone. The closest is an interaction between official capacity and design choice
+[best2023individuals-f3], which says the best design depends on capacity, not that two features complement each
+other. "A coordinating office works only with authority over the binding constraint" (INST-030) is an inference.
+
+### 12.4 First-best and second-best institutional options for the United States
+
+*First-best* here means what the evidence points to if statutory, budgetary and political constraints could change;
+*second-best* means what is achievable under current authorities. Every option is an inference from mostly
+descriptive evidence; none is a demonstrated best. Options U1-U6 absorb section 7's S1-S9 (S3 into U1; S2, S7 into
+U4; S1, S4, S6, S9 into U5; S5 into U2 and U5; S8 into 12.3).
+
+**U1. One accountable owner per value chain, with authority across its instruments**
+- First-best: a statutory value-chain programme office with a small expert staff, term-hire authority and multi-year
+  funding, holding or co-signing every federal instrument for the chain (grants, credit, credit allocation,
+  procurement, stockpile) and with a formal route to escalate constraints held elsewhere (grid, permitting, trade).
+- Second-best: a designated lead office per chain under an interagency agreement with shared measurable goals cleared
+  by OMB and a named escalation route; a joint office for technical assistance where several agencies hold the money.
+- Evidence: small expert units and individual officials explain large differences in cost [bandiera2009active-f4,
+  best2023individuals-f1, associational]; coordination without authority over the binding constraint did not deliver
+  [gao2025electric-f3, gao2025electric-f4]; fragmented authority and unarbitrated rivalry [eca2025eu-f4,
+  ccomptes2020filiere-f3, draft]; new offices outran their capacity [doeoig2025regional-f3, gao2026department-f2].
+- Preconditions: hiring authority, multi-year money, cross-agency data access, a defined mission customer
+  [fuchs2010rethinking-f1].
+- Risks: capture by the chain's incumbents (INST-034, INST-041); over-coordination of production, an interpretation
+  [negrine2025chips-f4, draft]; a single point of political reversal (OCED lost 85 percent of staff) [gao2026department-f2].
+- What would show it failing: the owner cannot move money between instruments; go/no-go and payments stall
+  [gao2026department-f3]; staff turnover; goals without targets or dates.
+
+**U2. Budget alignment across delivery forms**
+- First-best: a value-chain budget presenting outlays, credit at fair value and tax expenditures together, with volume
+  caps or allocation rounds for new manufacturing credits and multi-year mandatory funding for the core.
+- Second-best: an OMB-Treasury cross-cut per chain; routine comparison of JCT and CBO re-estimates with enactment
+  scores; statutory project-level data for credits; capped allocation (the 48C model) where an agency can run it.
+- Evidence: tax expenditures outside review [gao2005government-f2, gao2005government-f3, gao2025energyrelated-f2,
+  draft]; cost drift of uncapped credits [tigta2024review-f3, crs2026section-f5, buffie2025iraa-f3, draft]; fair-value
+  versus FCRA cost [lucas2016credit-f1, draft; lucas2016credit-f2; both modelled]; authorisation-appropriation gap
+  [crs2026tech-f1, draft]; deadline-driven spending removed stage gates [gao2021carbon-f4].
+- Preconditions: Treasury data; OMB cooperation (OMB disagreed in 2005 [gao2005government-f3, draft]).
+- Risks: caps add discretion and delay [irs2025certifications-f1, draft] and may bind before need is met.
+- What would show it failing: re-estimates that multiply the enactment score with no review trigger; credits whose
+  supported capacity cannot be identified.
+
+**U3. Structured, recorded and plural public-private information exchange**
+- First-best: standing value-chain councils with an independent secretariat and a published record, seats for
+  upstream and downstream firms, users, labour and allied counterparts, confidential data-sharing duties (demand,
+  capacity, costs), and enough government analytic capacity to test industry claims (the "embedded autonomy" idea,
+  untested here).
+- Second-best: logged and answered comments in rule-making; published node-level supply-demand gap analysis; user
+  industries consulted on trade remedies and fences.
+- Evidence: mechanism only (qualitative) [fuchs2010rethinking-f1]; consortium design associations
+  [branstetter2002research-f3, branstetter2002research-f4]; failure cases [irwin1996trade-f5, eca2024eu-f1,
+  tigta2024review-f2, dalberg2021gavi-f5, draft]; users as corrective [irwin1996trade-f3, draft].
+- Preconditions: in-house analysis able to challenge industry estimates; confidentiality rules.
+- Risks: capture through information asymmetry; over-coordination; councils that split when interests diverge
+  [ergen2026industrial-f3].
+- What would show it failing: targets traceable to one interest's paper; no recorded dissent; government unable to
+  produce its own estimates.
+
+**U4. Evaluation and adaptation written into the authorising instrument**
+- First-best: statute names an evaluator and funds independent evaluation, requires project-level data, selects by
+  scored competition with recorded ranks where selection is unavoidable, enforces stage gates with down-selection, sets
+  review points with rules for adjusting parameters, and phases support down on a published schedule rather than
+  ending it at a cliff.
+- Second-best: rely on GAO, IGs and CRS; require administrative data through guidance; evaluate from existing ranked
+  competitions; publish milestone completion, as CHIPS reporting allows [gao2025semiconductors-f1].
+- Evidence: ranks enable causal evaluation [howell2017financing-f1]; designed-out evaluation [gao2020opportunity-f1,
+  gao2015electricity-f1, draft]; independent evaluation finding the failed element [dalberg2021gavi-f3, draft]; waived
+  gates [gao2021carbon-f3]; collapse without revision rules [gilbert1996international-f1, draft]; lapse costs
+  [kurban2022does-f1, barradale2010impact-f1, draft]; buying pulled forward ahead of credit expiry, then fell 42 percent
+  [tavarez2026clean-f3, descriptive, draft].
+- Preconditions: data systems; evaluator independence; willingness to act (recommendations often go unimplemented
+  [gao2025energyrelated-f2, ccomptes2025filiere-f4, draft]).
+- Risks: evaluation drifting to easily measured activity outcomes; reviews used as reversal points (tension with U6).
+- What would show it failing: milestones renegotiated without published reasons [gao2026semiconductors-f2, draft];
+  programmes for which no counterfactual is possible by design.
+
+**U5. Match delivery form to administrative capacity; concentrate discretion**
+- First-best: rule-based delivery where the barrier is broad or administrators are weak; discretion reserved for a few
+  expert units that record decisions; bespoke security deals replaced by authorised, rule-set programmes, for example
+  market-wide price insurance with competitive strike prices, caps and termination standards (a proposal, untested)
+  [deese2026concentrating-f5, theory, draft].
+- Second-best: published caps and terms for negotiated deals; scored competition; elective pay so rule-based credits
+  reach firms without tax liability (IRS built the system in about two years [tigta2024inflation-f1, draft]).
+- Evidence: [best2023individuals-f3]; discretion did not screen additionality [criscuolo2019causal-f2, draft;
+  lazzarini2015state-f2]; deal cost dispersion [slattery2020evaluating-f4]; bespoke deal cost [deese2026concentrating-f3,
+  modelled, draft]; marginal capture [duchin2012politics-f1, draft].
+- Risks: rule-based support becomes windfall where firms would have produced anyway [crs2026section-f3, theory, draft]
+  and uncapped cost (INST-028).
+- What would show it failing: rule-based programmes with no better cost per unit than negotiated ones; expert units
+  overwhelmed by deal volume.
+
+**U6. Durability by design**
+- First-best: bipartisan authorisation with multi-year mandatory funding; support delivered as allocated awards or
+  contracts with a built-in taper; a coalition spanning the value chain, users and regions.
+- Second-best: allocate and contract early; announce phase-downs in advance; favour forms practitioners rate durable
+  (state standards ranked first in one survey [barradale2010impact-f4, draft]); do not count on local investment to
+  buy protection [muller2025big-f1, muller2025big-f3, morton2026electoral-f4, draft].
+- Evidence: INST-037 (descriptive, one episode), INST-035 (qualitative), INST-036.
+- Risks: contracts lock in failing projects (tension with U4); allocated support can also be cancelled
+  [crs2026tech-f2, gao2025electric-f5].
+- What would show it failing: a later reversal that falls on allocated or contracted support as heavily as on
+  open-ended credits.
+
+**Tensions between options (not resolved):** U4 review points versus U6 lock-in; U1 concentration versus capture and
+single-point reversal; U5 rule-based uncapped delivery versus U2 caps.
+
+### 12.5 Where this changes, reinforces or leaves open NEIS methodology
+
+Reinforces (in kind, not a test): the IPS Delivery & discipline sub-scores (owner and capacity, coherence,
+conditionality, monitoring, durability and taper) each match a documented failure mode. AIB's supply-chain-node gap
+analysis supplies the node-level basis whose absence the Court of Auditors criticised in EU hydrogen targets
+[eca2024eu-f1, draft]; node-level gaps of the kind AIB reports appear in the corpus for US solar and batteries
+[allan2026us-f2, draft]. This is consistent with AIB's approach; it does not validate AIB's numbers.
+
+Would change, if a researcher confirms (proposals, not applied to any scoring):
+
+1. **IPS owner half-point.** Require authority across the chain's instruments and measurable goals, not only a named
+   office: NEVI's Joint Office and OCED were named owners and later failed audits on goals and capacity
+   [gao2025electric-f2, gao2026department-f2].
+2. **IPS durability and taper.** Score a scheduled phase-down separately from a cliff sunset; lapses and expiries
+   carry costs [barradale2010impact-f1, kurban2022does-f1, tavarez2026clean-f3], so treating them alike is not supported.
+3. **IPS monitoring.** Score evaluability (named evaluator, project data, recorded selection), not only stated
+   metrics; OZ and the PTC/ITC would score zero on this [gao2020opportunity-f1, gao2015electricity-f1].
+4. **Country memos.** Treat durability as a separate risk from capacity and capture; present the 2025 pattern as one
+   episode, not a rule.
+5. **Strategic Sectoral Compacts.** Corpus evidence on standing joint arrangements says they need adjustment rules
+   [gilbert1996international-f1], committed budgets [eca2024eu-f4], and attention to capacity asymmetry among members
+   [schmitz2025costs-f2, draft]; informal allied channels limited chip-subsidy disputes [bown2024semiconductors-f5]. All
+   qualitative or descriptive, mostly draft.
+
+Portfolio Allocation Model: no institutional parameter is proposed for calibration. Figures a named researcher might
+consider only as stress-test ranges, not parameters: DOE disbursement of about 7-8 percent of IIJA and IRA authority
+by September 2025 [gao2026funding-f1, draft]; 48C certification of 13 projects 18 months after allocation
+[irs2025certifications-f1, draft]. Both are descriptive, period-specific and confounded by the 2025 reversal.
+
+Open: no study varies institutional design inside an industrial-policy programme; capacity, capture and reversal are
+confounded in the 2025 cases; councils, roadmaps and embedded autonomy are untested (not shown ineffective); no
+evidence on whether scheduled sunset reviews discipline programmes.
+
+### 12.6 Researcher verification queue for this module (ranked by weight in 12.4-12.5)
+
+| Rank | Finding | Why it matters | Location | What to check |
+|---|---|---|---|---|
+| 1 | best2023individuals-f3 | Only causal capacity x design evidence; basis for C12 moderate and U5 | Table 6 cols 1, 2, 7, p. 57; Section V.B, pp. 30-31 | Heterogeneity is by individual bureaucrat, not organisation; whether "worse" for effective buyers is significant; estimated-regressor caveat |
+| 2 | buffie2025iraa-f4, irs2025certifications-f2 | Basis for the durability pattern (U6) | Buffie p. 2, Table 1; IRS notice Section 1, p. 2 | 48C left in place apart from the reallocation bar; nuclear and 45Q treatment |
+| 3 | barradale2010impact-f1 | Lapse costs (U4, U6, IPS taper proposal) | Fig. 1 and Section 2, pp. 7699-7700 | Lapse years and the fall in additions; retroactive cover |
+| 4 | kurban2022does-f1 | Causal lapse cost (source_checked) | Table 4, p. 22; Section 4.1 | That the 55-cent figure is a support multiplier, not an uncertainty effect |
+| 5 | irwin1996trade-f5 | Capture through information (U3) | Section 1, pp. 1-2; Section 7, p. 68; Section 8, p. 70 | That "effective veto" and "no independent view" are the author's words |
+| 6 | eca2024eu-f1 | Roadmap failure mode (U3, 12.5) | Executive summary para V, p. 5; paras 27-28, pp. 23-24 | That the 40 GW target is attributed to an industry paper |
+| 7 | gao2026funding-f1 | Budget alignment; stress-test range | Highlights; 'DOE IIJA and IRA Funding Status' | Base of the percentages (authority versus obligations) |
+| 8 | irwin1996high-f1 | Consortium interpretation (U3) | Table 3, p. 334; p. 335 | The 1.0-1.8 point range; the authors' sharing reading |
+| 9 | muller2025big-f1, morton2026electoral-f1 | Electoral durability (U6) | Muller Table 1, p. 11; Morton Table 1, p. 4 | Outcomes differ (Democratic share versus incumbent swing); instrument validity |
+| 10 | gao2005government-f2 | Tax expenditures outside review (U2) | Highlights; pp. 70-71 | PART counts (607 programmes; 2 tax expenditures) |
+
 ## Study key (author-year for the finding ids cited)
 
 Finding ids take the form `<study_id>-f<n>`. Studies cited in this review:
@@ -261,3 +482,61 @@ Finding ids take the form `<study_id>-f<n>`. Studies cited in this review:
 | slattery2020evaluating | Slattery and Zidar (2020) | Literature review with DiD | Open access |
 | wallsten2000effects | Wallsten (2000) | Structural model | Abstract only |
 | zwick2017tax | Zwick and Mahon (2017) | Difference-in-differences | Open access |
+| allan2026us | Allan et al. (2026) | Descriptive statistics | Open access |
+| allcott2024effects | Allcott et al. (2024) | Structural model | Working paper read |
+| barradale2010impact | Barradale (2010) | Qualitative | Licensed copy read |
+| beason1996growth | Beason and Weinstein (1996) | Observational regression | Abstract only |
+| berthelemy2015nuclear | Berthelemy and Escobar Rangel (2015) | Observational regression | Working paper read |
+| best2023individuals | Best et al. (2023) | Difference in differences | Working paper read |
+| bown2024semiconductors | Bown and Wang (2024) | Literature review | Open access |
+| branstetter2002research | Branstetter and Sakakibara (2002) | Observational regression | Open access |
+| buffie2025iraa | Buffie (2025) | Descriptive statistics | Open access |
+| buffie2025irab | Buffie (2025) | Descriptive statistics | Open access |
+| ccomptes2020filiere | Cour des comptes (2020) | Government audit evaluation | Open access |
+| ccomptes2025filiere | Cour des comptes (2025) | Government audit evaluation | Open access |
+| crs2026section | Congressional Research Service (Buffie) (2026) | Descriptive statistics | Open access |
+| crs2026tech | Congressional Research Service (2026) | Descriptive statistics | Open access |
+| dalberg2021gavi | Dalberg (2021) | Government audit evaluation | Open access |
+| deese2026concentrating | Deese et al. (2026) | Project finance model | Open access |
+| docoig2025commerce | U.S. Department of Commerce Office of Inspector General (2025) | Government audit evaluation | Open access |
+| doeoig2012department | U.S. Department of Energy Office of Inspector General (2012) | Government audit evaluation | Open access |
+| doeoig2013department | U.S. Department of Energy Office of Inspector General (2013) | Government audit evaluation | Open access |
+| doeoig2025grid | U.S. Department of Energy Office of Inspector General (2025) | Government audit evaluation | Open access |
+| doeoig2025regional | U.S. Department of Energy Office of Inspector General (2025) | Government audit evaluation | Open access |
+| duchin2012politics | Duchin and Sosyura (2012) | Observational regression | Working paper read |
+| eca2024eu | European Court of Auditors (2024) | Government audit evaluation | Open access |
+| eca2025eu | European Court of Auditors (2025) | Government audit evaluation | Open access |
+| ergen2026industrial | Ergen (2026) | Institutional case study | Open access |
+| gao2005government | U.S. Government Accountability Office (2005) | Government audit evaluation | Open access |
+| gao2015electricity | U.S. Government Accountability Office (2015) | Government audit evaluation | Open access |
+| gao2020opportunity | U.S. Government Accountability Office (2020) | Government audit evaluation | Open access |
+| gao2021carbon | U.S. Government Accountability Office (2021) | Government audit evaluation | Open access |
+| gao2024clean | U.S. Government Accountability Office (2024) | Government audit evaluation | Abstract only |
+| gao2025broadband | U.S. Government Accountability Office (2025) | Government audit evaluation | Open access |
+| gao2025defense | U.S. Government Accountability Office (2025) | Government audit evaluation | Open access |
+| gao2025doe | U.S. Government Accountability Office (2025) | Government audit evaluation | Open access |
+| gao2025electric | U.S. Government Accountability Office (2025) | Government audit evaluation | Open access |
+| gao2025energyrelated | U.S. Government Accountability Office (2025) | Government audit evaluation | Open access |
+| gao2025semiconductors | U.S. Government Accountability Office (2025) | Government audit evaluation | Open access |
+| gao2026department | U.S. Government Accountability Office (2026) | Government audit evaluation | Open access |
+| gao2026funding | U.S. Government Accountability Office (2026) | Government audit evaluation | Open access |
+| gao2026semiconductors | U.S. Government Accountability Office (2026) | Government audit evaluation | Open access |
+| geddes2018multiple | Geddes et al. (2018) | Institutional case study | Open access |
+| gilbert1996international | Gilbert (1996) | Historical comparative | Licensed copy read |
+| irs2025certifications | Internal Revenue Service (2025) | Descriptive statistics | Open access |
+| irwin1996high | Irwin and Klenow (1996) | Difference in differences | Licensed copy read |
+| irwin1996trade | Irwin (1996) | Institutional case study | Working paper read |
+| kim2021plantlevel | Kim et al. (2021) | Difference in differences | Working paper read |
+| kurban2022does | Kurban (2022) | Synthetic control | Working paper read |
+| lucas2016credit | Lucas (2016) | Calibrated model | Open access |
+| martin2011public | Martin et al. (2011) | Difference in differences | Working paper read |
+| morton2026electoral | Morton et al. (2026) | Instrumental variables | Open access |
+| muller2025big | Muller (2025) | Difference in differences | Working paper read |
+| nao2017hinkley | National Audit Office (2017) | Government audit evaluation | Open access |
+| negrine2025chips | Negrine et al. (2025) | Institutional case study | Working paper read |
+| nemet2018valley | Nemet et al. (2018) | Descriptive statistics | Working paper read |
+| parilla2022future | Parilla et al. (2022) | Descriptive statistics | Open access |
+| schmitz2025costs | Schmitz et al. (2025) | Institutional case study | Open access |
+| tavarez2026clean | Tavarez et al. (2026) | Descriptive statistics | Open access |
+| tigta2024inflation | Treasury Inspector General for Tax Administration (2024) | Government audit evaluation | Open access |
+| tigta2024review | Treasury Inspector General for Tax Administration (2024) | Government audit evaluation | Open access |

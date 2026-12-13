@@ -92,6 +92,7 @@ policy_cases:
 findings:
   - finding_id: berthelemy2015nuclear-f1
     policy_case_id: berthelemy2015nuclear-pc1
+    instrument_attribution: package
     research_question: "Under what conditions does construction experience reduce nuclear costs?"
     pillar: sectors
     outcome_id: unit_cost
@@ -111,6 +112,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, Model 1, p. 15 (ExpArqMo -0.142***) and text p. 14 (12.4 percent second-unit reduction; only same-model A-E experience significant)"
   - finding_id: berthelemy2015nuclear-f2
     policy_case_id: berthelemy2015nuclear-pc1
+    instrument_attribution: package
     research_question: "Does diversity of reactor designs under construction raise construction time and cost?"
     pillar: institutions
     outcome_id: construction
@@ -130,6 +132,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, Model 1 lead-time column, p. 15 (HHI -0.566***; other-model experience raises lead time), text pp. 14-17, and Table 5 (286 OECD reactors, HHI -0.291**/-0.472***)"
   - finding_id: berthelemy2015nuclear-f3
     policy_case_id: berthelemy2015nuclear-pc1
+    instrument_attribution: package
     research_question: "Does innovation lower nuclear construction costs, as in other energy technologies?"
     pillar: sectors
     outcome_id: unit_cost
@@ -149,6 +152,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, Model 2 cost column, p. 15 (Know 1.416***) and text p. 17"
   - finding_id: berthelemy2015nuclear-f4
     policy_case_id: berthelemy2015nuclear-pc1
+    instrument_attribution: package
     research_question: "Do economies of scale exist in nuclear construction?"
     pillar: sectors
     outcome_id: unit_cost
@@ -168,6 +172,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, Model 1, p. 15 (ln Cap -0.769*** cost, 0.125** lead time) and text p. 17 (net -0.527)"
   - finding_id: berthelemy2015nuclear-f5
     policy_case_id: berthelemy2015nuclear-pc1
+    instrument_attribution: package
     research_question: "Does vertical integration of utility and architect-engineer reduce construction costs?"
     pillar: institutions
     outcome_id: unit_cost

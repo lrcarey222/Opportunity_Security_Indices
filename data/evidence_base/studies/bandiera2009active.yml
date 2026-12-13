@@ -82,6 +82,7 @@ policy_cases:
 findings:
   - finding_id: bandiera2009active-f1
     policy_case_id: bandiera2009active-pc1
+    instrument_attribution: package
     research_question: "Does the governance and administrative capacity of the purchasing body affect what the state pays?"
     pillar: institutions
     outcome_id: procurement_efficiency
@@ -99,6 +100,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: bandiera2009active-f2
     policy_case_id: bandiera2009active-pc1
+    instrument_attribution: package
     research_question: "Is government overpayment mainly corruption (active waste) or inefficiency (passive waste)?"
     pillar: institutions
     outcome_id: procurement_efficiency
@@ -118,6 +120,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 3, col. 3, p. 1299 and text p. 1298 (10th to 90th percentile of out-of-Consip price raises Consip use by 9.7 pp, 25 percent of the 0.37 mean)"
   - finding_id: bandiera2009active-f3
     policy_case_id: bandiera2009active-pc1
+    instrument_attribution: package
     research_question: "How much of procurement waste is passive inefficiency versus active rent-seeking?"
     pillar: institutions
     outcome_id: capture_rent_seeking
@@ -137,6 +140,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 4, p. 1305 (passive share 0.822-0.833; share of bodies with positive active waste 0.192-0.288; average active waste 0.053-0.113)"
   - finding_id: bandiera2009active-f4
     policy_case_id: bandiera2009active-pc1
+    instrument_attribution: package
     research_question: "Does centralised procurement capacity reduce public cost, and should use be mandatory?"
     pillar: institutions
     outcome_id: government_expenditure

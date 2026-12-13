@@ -120,6 +120,7 @@ policy_cases:
 findings:
   - finding_id: bistline2025inframarginal-f1
     policy_case_id: bistline2025inframarginal-pc1
+    instrument_attribution: package
     research_question: "How much subsidised wind capacity would have been built without federal credits?"
     pillar: tools
     outcome_id: investment_additionality
@@ -139,6 +140,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.3 text, p. 22 (wind elasticity 1.8-2.2 significant in all specs; PTC partial effect 226-273 percent; inframarginal share about one-third, 31 percent, 95 percent CI 22-45) and Table 2, p. 20"
   - finding_id: bistline2025inframarginal-f2
     policy_case_id: bistline2025inframarginal-pc1
+    instrument_attribution: package
     research_question: "How much subsidised solar capacity would have been built without federal credits?"
     pillar: tools
     outcome_id: investment_additionality
@@ -158,6 +160,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.3 text, p. 22 (solar sensitive to specification, significant only in cols. 3-4 with queue controls; preferred share 51 percent, 95 percent CI 38-79) and Table 3, p. 21"
   - finding_id: bistline2025inframarginal-f3
     policy_case_id: bistline2025inframarginal-pc1
+    instrument_attribution: package
     research_question: "Do federal credits add deployment where a binding state mandate already exists?"
     pillar: tools
     outcome_id: investment_additionality
@@ -177,6 +180,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.3 text, p. 22 (binding-RPS states: no significant LMP-capacity relationship for wind or solar in any specification, Tables C.7-C.8) and Introduction p. 4 ('Theory predicts, and our estimates fail to reject' full inframarginality); authors do not claim more than failure to reject"
   - finding_id: bistline2025inframarginal-f4
     policy_case_id: bistline2025inframarginal-pc1
+    instrument_attribution: package
     research_question: "How large are inframarginal shares and fiscal costs of IRA credits across models?"
     pillar: tools
     outcome_id: net_fiscal_cost
@@ -213,6 +217,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: bistline2025inframarginal-f6
     policy_case_id: bistline2025inframarginal-pc1
+    instrument_attribution: package
     research_question: "Do non-price barriers such as interconnection constrain subsidised deployment?"
     pillar: tools
     outcome_id: deployment

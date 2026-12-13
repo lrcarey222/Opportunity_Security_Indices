@@ -117,6 +117,7 @@ policy_cases:
 findings:
   - finding_id: gilbert1996international-f1
     policy_case_id: gilbert1996international-pc1
+    instrument_attribution: package
     research_question: "Can multilateral buffer stocks durably stabilise a mineral price?"
     pillar: institutions
     outcome_id: policy_durability
@@ -134,6 +135,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gilbert1996international-f2
     policy_case_id: gilbert1996international-pc2
+    instrument_attribution: package
     research_question: "Did commodity agreements raise prices?"
     pillar: tools
     outcome_id: input_prices
@@ -151,6 +153,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gilbert1996international-f3
     policy_case_id: gilbert1996international-pc1
+    instrument_attribution: package
     research_question: "Did commodity agreements reduce price volatility?"
     pillar: tools
     outcome_id: input_prices
@@ -168,6 +171,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gilbert1996international-f4
     policy_case_id: gilbert1996international-pc2
+    instrument_attribution: package
     research_question: "Why do producer-consumer commodity clubs break down even when they work?"
     pillar: institutions
     outcome_id: gains_distribution_countries

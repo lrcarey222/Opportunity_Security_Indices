@@ -72,6 +72,7 @@ policy_cases:
     program: "Spanish remuneration of existing wind generation: feed-in premium on top of market price (to Jan 2013), fixed regulated tariff (Feb 2013 - June 2014), market price plus regulated-return payment (from June 2014)"
     legislation: []
     instrument_ids: [feed_in_tariff, output_subsidy, market_design_reform]
+    primary_instrument: feed_in_tariff
     objective: "Remunerate renewable producers while containing the cost of support; the study evaluates wholesale market performance."
     rationales: [environmental_externalities]
     rationale_evidence: "Assumed; the paper studies design of support once plants exist, not whether support is warranted."
@@ -97,6 +98,7 @@ policy_cases:
 findings:
   - finding_id: fabra2023market-f1
     policy_case_id: fabra2023market-pc1
+    instrument_attribution: primary
     research_question: "Does fixed-price revenue support for renewables (CfD/FiT-style) reduce or raise wholesale market power relative to market-exposed premiums?"
     pillar: tools
     outcome_id: producer_rents
@@ -116,6 +118,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Introduction pp. 3-4 (markups significantly lower under fixed prices, 6.3 vs 8.3 and 10.7 percent), Table 5 and text pp. 31-32 (forward-contract effect played a stronger role than the absence of arbitrage) and Table 1 (dominant firms' wind share 0.6-0.7)"
   - finding_id: fabra2023market-f2
     policy_case_id: fabra2023market-pc1
+    instrument_attribution: primary
     research_question: "What market discipline is lost when renewable producers are shielded from prices?"
     pillar: tools
     outcome_id: producer_rents
@@ -135,6 +138,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Introduction p. 3 (wind producers stopped arbitraging after the switch to fixed prices and resumed once re-exposed) and Table 3, p. 29 (-0.071***, -0.069***, +0.059***)"
   - finding_id: fabra2023market-f3
     policy_case_id: fabra2023market-pc1
+    instrument_attribution: primary
     research_question: "Under what market structure does fixed-price support outperform market-exposed support?"
     pillar: tools
     outcome_id: producer_rents

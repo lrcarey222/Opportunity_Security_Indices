@@ -82,6 +82,7 @@ policy_cases:
 findings:
   - finding_id: busso2013assessing-f1
     policy_case_id: busso2013assessing-pc1
+    instrument_attribution: package
     research_question: "Did place-based wage credits and grants raise jobs in the targeted neighbourhoods?"
     pillar: tools
     outcome_id: employment
@@ -101,6 +102,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 4, p. 920 (log jobs 0.122 naive, 0.179 OLS, 0.213 PW; establishments 0.041**)"
   - finding_id: busso2013assessing-f2
     policy_case_id: busso2013assessing-pc1
+    instrument_attribution: package
     research_question: "Who captured the gains from the place-based subsidy?"
     pillar: tools
     outcome_id: earnings
@@ -119,6 +121,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: corrected. The original said residents working outside the zone had no detectable wage gain; Table 6 panel B (p. 922) and text p. 921 report gains for resident commuters in some specifications (PW 0.047*, composition-adjusted PW 0.045*). Resident-in-zone 8-13 percent and nonresident null confirmed."
   - finding_id: busso2013assessing-f3
     policy_case_id: busso2013assessing-pc1
+    instrument_attribution: package
     research_question: "Were subsidies capitalised into rents or offset by in-migration?"
     pillar: tools
     outcome_id: land_housing_costs
@@ -138,6 +141,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 7, p. 923 (log rent 0.006-0.029, none significant; log house value 0.28-0.37, significant in 4 of 6 columns, which the authors suspect partly reflects self-reported values) and Table 8, p. 924 (population and households not significant)"
   - finding_id: busso2013assessing-f4
     policy_case_id: busso2013assessing-pc1
+    instrument_attribution: package
     research_question: "What is the efficiency cost of the place-based wage credit?"
     pillar: tools
     outcome_id: social_return
@@ -157,6 +161,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Introduction p. 899 and Section VII, p. 930 (deadweight loss about 13 percent of flow cost; pessimistic 18 percent; upper bound about 48 percent with marginal cost of funds)"
   - finding_id: busso2013assessing-f5
     policy_case_id: busso2013assessing-pc1
+    instrument_attribution: package
     research_question: "Did small and incumbent establishments benefit?"
     pillar: tools
     outcome_id: employment

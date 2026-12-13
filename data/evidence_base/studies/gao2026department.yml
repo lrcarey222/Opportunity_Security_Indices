@@ -91,6 +91,7 @@ policy_cases:
 findings:
   - finding_id: gao2026department-f1
     policy_case_id: gao2026department-pc1
+    instrument_attribution: package
     research_question: "How much of the demonstration commitment survived the 2025 policy change?"
     pillar: institutions
     outcome_id: policy_durability
@@ -110,6 +111,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Highlights and Portfolio Review Process paragraphs (35 projects, up to $6.4 billion, about 35 percent, six of eight portfolios; DOE gave no documentation of how awards failed the Standards; no funds decommitted as of November 2025)"
   - finding_id: gao2026department-f2
     policy_case_id: gao2026department-pc1
+    instrument_attribution: package
     research_question: "Did the implementing agency retain the capacity to oversee demonstration projects?"
     pillar: institutions
     outcome_id: state_capacity
@@ -129,6 +131,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Highlights and Workforce reductions subsection with Table 1 (285 to 42, 85 percent; 351 needed; all independent assessment staff lost) and Contract Pauses (February 2025 stop work order)"
   - finding_id: gao2026department-f3
     policy_case_id: gao2026department-pc1
+    instrument_attribution: package
     research_question: "Could the phase-gated, milestone-based oversight design be operated?"
     pillar: tools
     outcome_id: state_capacity
@@ -148,6 +151,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Processing Invoices (34 of 36 still paid; 15 of 36 delayed; 6 of 36 invoices within 30 days, footnote 21) and Go/No-Go paragraphs (division with 90 percent less staff); GAO also reports OCED had paid all outstanding invoices by November 2025, added to conditions"
   - finding_id: gao2026department-f4
     policy_case_id: gao2026department-pc1
+    instrument_attribution: package
     research_question: "Was appropriated demonstration funding withdrawn by later legislation or budgets?"
     pillar: institutions
     outcome_id: policy_durability

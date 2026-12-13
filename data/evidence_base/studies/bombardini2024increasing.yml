@@ -70,6 +70,7 @@ policy_cases:
     program: "Buy American Act restrictions on federal procurement of final goods (US end-product requirement)"
     legislation: ["Buy American Act of 1933", "FAR Part 25"]
     instrument_ids: [public_procurement, local_content_requirement]
+    primary_instrument: local_content_requirement
     objective: "Support US manufacturing jobs by directing federal purchases to domestic products."
     rationales: [none_identified]
     rationale_evidence: "The stated aim is job creation; the paper finds the wedges are not aligned with sectors with external economies of scale, so no market-failure rationale is supported (Section 7.4)."
@@ -95,6 +96,7 @@ policy_cases:
     program: "Scheduled tightening of BAA component domestic-content threshold from 50 to 75 percent by 2029"
     legislation: ["Buy American Act of 1933", "Executive Order 14005"]
     instrument_ids: [local_content_requirement, public_procurement]
+    primary_instrument: local_content_requirement
     objective: "Create additional domestic jobs by raising the US share of components in federally purchased goods."
     rationales: [none_identified]
     rationale_evidence: "Job creation stated; no market failure established."
@@ -137,6 +139,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: bombardini2024increasing-f2
     policy_case_id: bombardini2024increasing-pc1
+    instrument_attribution: primary
     research_question: "How many jobs do current Buy American restrictions on final goods sustain, and at what cost?"
     pillar: tools
     outcome_id: cost_per_job
@@ -154,6 +157,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: bombardini2024increasing-f3
     policy_case_id: bombardini2024increasing-pc2
+    instrument_attribution: primary
     research_question: "What does tightening domestic-content requirements on components achieve, and at what cost?"
     pillar: tools
     outcome_id: cost_per_job
@@ -171,6 +175,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: bombardini2024increasing-f4
     policy_case_id: bombardini2024increasing-pc1
+    instrument_attribution: primary
     research_question: "Are Buy American preferences targeted at sectors where industrial policy could raise productivity?"
     pillar: tools
     outcome_id: productivity

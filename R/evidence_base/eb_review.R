@@ -29,7 +29,7 @@ EB_REVIEWER_COLS <- c("decision", "reviewer", "review_date", "reviewer_note")
 
 eb_cite <- function(studies, ids) {
   s <- studies[match(ids, studies$study_id), ]
-  au <- strsplit(ifelse(is.na(s$authors), "", s$authors), "|", fixed = TRUE)
+  au <- strsplit(as.character(ifelse(is.na(s$authors), "", s$authors)), "|", fixed = TRUE)
   sur <- function(x) trimws(sub(",.*$", "", x))
   lab <- vapply(au, function(a) {
     if (!length(a)) return("")
@@ -157,6 +157,27 @@ eb_review_ledger <- function(sheets, source_file = NA_character_) {
       }
     }
   }
+  # The Queue sheet mixes estimates and findings; its record_type column says which.
+  qd <- sheets$Queue
+  if (!is.null(qd) && nrow(qd) && "decision" %in% names(qd)) {
+    qd <- qd[!is.na(qd$decision) & nzchar(trimws(as.character(qd$decision))), , drop = FALSE]
+    qmap <- list(estimate = c(corrected_estimate = "estimate", corrected_source_location = "source_location",
+                              approve_for_model = "approve_for_model"),
+                 finding = c(corrected_assessment = "assessment"))
+    for (i in seq_len(nrow(qd))) {
+      type <- as.character(qd$record_type[i])
+      base <- list(record_type = type, record_id = as.character(qd$record_id[i]),
+                   reviewer = trimws(as.character(qd$reviewer[i])), review_date = as.character(qd$review_date[i]),
+                   note = as.character(qd$reviewer_note[i]), source_file = source_file)
+      rows[[length(rows) + 1]] <- c(base, field = "decision", value = trimws(as.character(qd$decision[i])))
+      for (k in names(qmap[[type]])) {
+        if (!k %in% names(qd)) next
+        val <- qd[[k]][i]
+        if (is.na(val) || !nzchar(trimws(as.character(val)))) next
+        rows[[length(rows) + 1]] <- c(base, field = unname(qmap[[type]][k]), value = trimws(as.character(val)))
+      }
+    }
+  }
   if (!length(rows)) return(data.frame(record_type = character(0), record_id = character(0), reviewer = character(0),
                                        review_date = character(0), note = character(0), source_file = character(0),
                                        field = character(0), value = character(0)))
@@ -268,4 +289,78 @@ eb_apply_reviews <- function(t, cur, ledger) {
     }
   }
   list(tables = t, curated = cur, log = if (length(log)) do.call(rbind, log) else data.frame())
+}
+
+# ---- Researcher-review queue -----------------------------------------------------------------------------------------
+# A short, ranked list of the estimates and findings whose verification matters most for NEIS recommendations and the
+# Portfolio Allocation Model. Score components (documented in REVIEW_GUIDE.md):
+#   estimate used by a model parameter                       +6
+#   finding/estimate cited in DESIGN_GUIDANCE, POLICY_IMPLICATIONS_REPORT or NEIS_CLAIM_ASSESSMENT   +3
+#   linked to a claim as a genuine contradiction              +4 ; any other claim link +1 per claim (max 3)
+#   causal or structural identification                        +2
+#   single or primary instrument attribution                   +1 (package results matter less for instrument advice)
+#   already source-checked by the AI pass (fast to confirm)    +1
+#   abstract-only study                                        -3 (cannot be verified without the full text)
+eb_review_queue <- function(t, cur, v, cited_ids = character(0), n_estimates = 40, n_findings = 60) {
+  f <- t$findings; e <- t$effect_estimates; s <- t$studies
+  pr <- cur$parameter_registry; ce <- cur$claim_evidence
+  param_ids <- if (!is.null(pr) && nrow(pr)) unique(unlist(lapply(pr$source_estimate_ids, eb_split))) else character(0)
+  abstract_only <- s$study_id[s$full_text_availability %in% c("abstract_only", "paywalled_not_read", "book_not_read")]
+  cls <- unname(EB_CLASS[f$causal_designation])
+  attr <- if ("instrument_attribution" %in% names(f)) f$instrument_attribution else rep(NA_character_, nrow(f))
+  claim_n <- function(id) if (is.null(ce) || !nrow(ce)) 0L else length(unique(ce$claim_id[ce$finding_id == id]))
+  genuine <- function(id) {
+    if (is.null(ce) || !nrow(ce)) return(FALSE)
+    x <- ce[ce$finding_id == id & ce$stance == "contradicts", , drop = FALSE]
+    if (!nrow(x)) return(FALSE)
+    if ("strength" %in% names(x)) any(is.na(x$strength) | x$strength == "genuine_contradiction") else TRUE
+  }
+  fscore <- vapply(seq_len(nrow(f)), function(i) {
+    id <- f$finding_id[i]
+    3 * (id %in% cited_ids) + 4 * genuine(id) + min(claim_n(id), 3) + 2 * (cls[i] %in% c("causal", "structural")) +
+      1 * (!is.na(attr[i]) && attr[i] %in% c("single", "primary")) +
+      1 * (f$verification_status[i] == "source_checked") - 3 * (f$study_id[i] %in% abstract_only)
+  }, numeric(1))
+  fi <- match(e$finding_id, f$finding_id)
+  escore <- 6 * (e$estimate_id %in% param_ids) + 3 * (e$estimate_id %in% cited_ids | e$finding_id %in% cited_ids) +
+    fscore[fi] - 3 * (f$finding_id[fi] %in% cited_ids) + 1 * (e$verification_status == "source_checked")
+  why_f <- function(i) {
+    id <- f$finding_id[i]
+    paste(c(if (id %in% cited_ids) "cited in NEIS synthesis", if (genuine(id)) "genuine contradiction of a NEIS claim",
+            if (claim_n(id)) paste0("linked to ", claim_n(id), " claim(s)"),
+            if (cls[i] %in% c("causal", "structural")) cls[i]), collapse = "; ")
+  }
+  rev_e <- order(-escore)[seq_len(min(n_estimates, nrow(e)))]
+  rev_e <- rev_e[escore[rev_e] > 0 & !e$verification_status[rev_e] %in% v$human_only_statuses]
+  rev_f <- order(-fscore)[seq_len(min(n_findings * 2, nrow(f)))]
+  rev_f <- rev_f[fscore[rev_f] > 0 & !f$verification_status[rev_f] %in% v$human_only_statuses &
+                   !f$finding_id[rev_f] %in% e$finding_id[rev_e]][seq_len(min(n_findings, length(rev_f)))]
+  rev_f <- rev_f[!is.na(rev_f)]
+  est_rows <- if (!length(rev_e)) NULL else data.frame(
+    record_type = "estimate", record_id = e$estimate_id[rev_e], score = escore[rev_e],
+    why_it_matters = paste0(ifelse(e$estimate_id[rev_e] %in% param_ids, "feeds a model parameter; ", ""),
+                            vapply(fi[rev_e], why_f, character(1))),
+    study = eb_cite(s, e$study_id[rev_e]), link = eb_link(s, e$study_id[rev_e]),
+    source_location = e$source_location[rev_e],
+    recorded = paste0(e$estimate[rev_e], " ", e$unit[rev_e], " (", e$estimate_type[rev_e],
+                      ifelse(is.na(e$standard_error[rev_e]), "", paste0("; SE ", e$standard_error[rev_e])), ")"),
+    context = paste0(e$outcome_measure[rev_e], " | ", f$principal_result[fi[rev_e]]),
+    what_to_check = "Open the source at the location; confirm value, sign, unit, SE/CI, sample, horizon and that it is the authors' preferred specification.",
+    ai_status = e$verification_status[rev_e], stringsAsFactors = FALSE)
+  fnd_rows <- if (!length(rev_f)) NULL else data.frame(
+    record_type = "finding", record_id = f$finding_id[rev_f], score = fscore[rev_f],
+    why_it_matters = vapply(rev_f, why_f, character(1)),
+    study = eb_cite(s, f$study_id[rev_f]), link = eb_link(s, f$study_id[rev_f]),
+    source_location = f$source_location[rev_f],
+    recorded = paste0(f$assessment[rev_f], " / ", f$effect_sign[rev_f], " / ", f$causal_designation[rev_f],
+                      ifelse(is.na(attr[rev_f]), "", paste0(" / attribution: ", attr[rev_f]))),
+    context = f$principal_result[rev_f],
+    what_to_check = "Confirm the direction, the causal designation and that the authors make this interpretation (not a stronger one); check the instrument attribution.",
+    ai_status = f$verification_status[rev_f], stringsAsFactors = FALSE)
+  q <- rbind(est_rows, fnd_rows)
+  q <- q[order(-q$score), ]
+  q$rank <- seq_len(nrow(q))
+  q <- q[, c("rank", setdiff(names(q), "rank"))]
+  eb_blank_cols(q, c("decision", "corrected_estimate", "corrected_source_location", "corrected_assessment",
+                     "approve_for_model", "reviewer", "review_date", "reviewer_note"))
 }

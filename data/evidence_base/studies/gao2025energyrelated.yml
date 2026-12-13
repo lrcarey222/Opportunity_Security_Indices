@@ -91,6 +91,7 @@ policy_cases:
 findings:
   - finding_id: gao2025energyrelated-f1
     policy_case_id: gao2025energyrelated-pc1
+    instrument_attribution: package
     research_question: "Can the IRA credits be evaluated with administrative data in a policy-relevant time frame?"
     pillar: institutions
     outcome_id: state_capacity
@@ -110,6 +111,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at pp. 13-14 and Table 2, p. 14 (six available, 11 more by mid 2025, four in 2026 or 2027, about 2 years after the tax year)"
   - finding_id: gao2025energyrelated-f2
     policy_case_id: gao2025energyrelated-pc1
+    instrument_attribution: package
     research_question: "Is there an institutional framework for reviewing the performance of tax-based industrial policy?"
     pillar: institutions
     outcome_id: state_capacity
@@ -128,6 +130,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: recommendations confirmed at pp. 1-2 (2005, not implemented as of January 2025) and p. 19 with footnote 32, p. 20 (2015, no congressional action as of February 2025); location corrected and the claim that effectiveness cannot be assessed softened to GAO's wording that project-level data would be needed"
   - finding_id: gao2025energyrelated-f3
     policy_case_id: gao2025energyrelated-pc1
+    instrument_attribution: package
     research_question: "Do new credit-monetisation features create integrity risks?"
     pillar: tools
     outcome_id: capture_rent_seeking
@@ -147,6 +150,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at pp. 23-24 (large amounts and complexity increase fraud risk; July 2024 preparer scam involving transferable credits)"
   - finding_id: gao2025energyrelated-f4
     policy_case_id: gao2025energyrelated-pc1
+    instrument_attribution: package
     research_question: "How quickly were the rules needed to claim the credits put in place?"
     pillar: institutions
     outcome_id: state_capacity

@@ -90,6 +90,7 @@ policy_cases:
 
 findings:
   - finding_id: tigta2024inflation-f1
+    instrument_attribution: package
     policy_case_id: tigta2024inflation-pc1
     research_question: "Could the tax agency build the administrative machinery for credit monetisation quickly?"
     pillar: institutions
@@ -107,6 +108,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: tigta2024inflation-f2
+    instrument_attribution: package
     policy_case_id: tigta2024inflation-pc1
     research_question: "How much was monetisation used in its first filing season?"
     pillar: tools
@@ -124,6 +126,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: tigta2024inflation-f3
+    instrument_attribution: package
     policy_case_id: tigta2024inflation-pc1
     research_question: "Were controls adequate to prevent improper or duplicate monetisation claims?"
     pillar: institutions

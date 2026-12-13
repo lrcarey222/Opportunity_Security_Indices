@@ -65,6 +65,7 @@ policy_cases:
   - policy_case_id: kremer2020advance-pc1
     program: "Pilot Advance Market Commitment for pneumococcal vaccines (Gavi / donor-funded)"
     instrument_ids: [advance_market_commitment, long_term_offtake]
+    primary_instrument: advance_market_commitment
     objective: "Accelerate development and production of pneumococcal vaccines suitable for low-income countries and ensure their supply to children there."
     rationales: [public_goods_infrastructure, coordination_failure]
     rationale_evidence: "Rationale (commitment problem and weak market demand) is set out theoretically; not empirically established in the abstract."
@@ -90,6 +91,7 @@ policy_cases:
 findings:
   - finding_id: kremer2020advance-f1
     policy_case_id: kremer2020advance-pc1
+    instrument_attribution: primary
     research_question: "Did the pilot AMC achieve vaccine development and deployment objectives?"
     pillar: tools
     outcome_id: deployment
@@ -107,6 +109,7 @@ findings:
     verification_status: abstract_reviewed
   - finding_id: kremer2020advance-f2
     policy_case_id: kremer2020advance-pc1
+    instrument_attribution: primary
     research_question: "Does an advance market commitment address commitment and demand-uncertainty barriers to investment?"
     pillar: tools
     outcome_id: commercialization

@@ -15,7 +15,7 @@ from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.datavalidation import DataValidation
 
 src, out = sys.argv[1], sys.argv[2]
-ORDER = ["Guide", "Estimates", "Findings", "Claims", "Parameters", "Lists"]
+ORDER = ["Guide", "Queue", "Estimates", "Findings", "Claims", "Parameters", "Lists"]
 REVIEWER = {"decision", "corrected_estimate", "corrected_unit", "corrected_estimate_type", "corrected_source_location",
             "approve_for_model", "corrected_assessment", "corrected_effect_sign", "corrected_causal_designation",
             "corrected_principal_result", "proposed_confidence", "proposed_formulation", "reviewer", "review_date",
@@ -24,11 +24,12 @@ WIDE = {"title": 40, "finding": 60, "principal_result": 60, "conditions": 40, "l
         "revised_formulation": 60, "qualifications": 60, "evidence_gaps": 45, "ai_check_note": 45, "context": 40,
         "transferability_limitations": 45, "source_estimates": 40, "reviewer_note": 40, "proposed_formulation": 45,
         "corrected_principal_result": 40, "Guide": 120, "outcome_measure": 30, "treatment_measure": 30,
-        "claims_linked": 25, "link": 28, "mechanism": 35}
-NUMERIC = {"priority", "estimate", "standard_error", "ci_lower", "ci_upper", "ci_level", "n_supports", "n_contradicts",
+        "claims_linked": 25, "link": 28, "mechanism": 35, "why_it_matters": 40, "context": 50, "what_to_check": 45, "recorded": 30}
+NUMERIC = {"rank", "score", "priority", "estimate", "standard_error", "ci_lower", "ci_upper", "ci_level", "n_supports", "n_contradicts",
            "n_qualifies"}
 # Dropdown column -> Lists column, per sheet.
 DROPDOWNS = {
+    "Queue": {"decision": "estimate_decision", "corrected_assessment": "assessment", "approve_for_model": "approve_for_model"},
     "Estimates": {"decision": "estimate_decision", "approve_for_model": "approve_for_model",
                   "corrected_estimate_type": "estimate_type"},
     "Findings": {"decision": "finding_decision", "corrected_assessment": "assessment",
@@ -58,7 +59,7 @@ for name in ORDER:
             if r > 1 and col in NUMERIC and v not in ("", "NA"):
                 try:
                     v = float(v)
-                    if v.is_integer() and col in {"priority", "n_supports", "n_contradicts", "n_qualifies"}:
+                    if v.is_integer() and col in {"rank", "score", "priority", "n_supports", "n_contradicts", "n_qualifies"}:
                         v = int(v)
                 except ValueError:
                     pass
@@ -75,7 +76,7 @@ for name in ORDER:
     for c, col in enumerate(header, start=1):
         ws.column_dimensions[get_column_letter(c)].width = WIDE.get(col, 16)
     if name != "Guide":
-        ws.freeze_panes = "C2" if name in ("Estimates", "Findings") else "B2"
+        ws.freeze_panes = "D2" if name == "Queue" else ("C2" if name in ("Estimates", "Findings") else "B2")
         ws.auto_filter.ref = ws.dimensions
     if name == "Lists":
         for c, col in enumerate(header, start=1):

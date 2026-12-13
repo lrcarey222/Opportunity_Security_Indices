@@ -91,6 +91,7 @@ policy_cases:
 findings:
   - finding_id: doeoig2025regional-f1
     policy_case_id: doeoig2025regional-pc1
+    instrument_attribution: package
     research_question: "Did the implementing agency assess programme risk before committing billions to hubs?"
     pillar: institutions
     outcome_id: state_capacity
@@ -110,6 +111,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Highlights and pp. 3-4 (no initial programmatic risk assessment or reassessment; selectee-level only; OIG unable to measure impact, p. 3)"
   - finding_id: doeoig2025regional-f2
     policy_case_id: doeoig2025regional-pc1
+    instrument_attribution: package
     research_question: "How did hub scope and public-private cost sharing change between solicitation and award?"
     pillar: tools
     outcome_id: private_finance_mobilized
@@ -129,6 +131,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at p. 4, Reassessments of Risk (about $14 billion to about $50 billion; 50/50 to 14/86); the OIG frames this as a scope change that should have triggered reassessment, not as leverage, which the finding states"
   - finding_id: doeoig2025regional-f3
     policy_case_id: doeoig2025regional-pc1
+    instrument_attribution: package
     research_question: "Did the agency have the workforce to manage large, multi-phase demonstration awards?"
     pillar: institutions
     outcome_id: state_capacity
@@ -148,6 +151,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at p. 4, Lack of Staff (12 FTE June 2022; over 250 federal staff and 165 contractors) and pp. 4-5, Workforce Planning (no formal plan; matrixing and contracting)"
   - finding_id: doeoig2025regional-f4
     policy_case_id: doeoig2025regional-pc1
+    instrument_attribution: package
     research_question: "Does hub success depend on complementary production support?"
     pillar: tools
     outcome_id: policy_durability

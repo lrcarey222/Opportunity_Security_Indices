@@ -58,6 +58,7 @@ policy_cases:
     program: "SEMATECH (SEmiconductor MAnufacturing TECHnology) consortium with ARPA/DARPA matching funds"
     legislation: ["National Defense Authorization Act FY1988-1989"]
     instrument_ids: [collaborative_research_program, applied_rd_grant]
+    primary_instrument: collaborative_research_program
     objective: "Improve US semiconductor manufacturing (process and equipment) technology and restore US producers' competitiveness against Japanese rivals."
     rationales: [knowledge_spillovers, supply_chain_resilience]
     rationale_evidence: "Assumed. The paper notes DoD concern about dependence on foreign chips; its own test favours the 'sharing' hypothesis, which by the authors' framing does not justify a subsidy."
@@ -83,6 +84,7 @@ policy_cases:
 findings:
   - finding_id: irwin1996high-f1
     policy_case_id: irwin1996high-pc1
+    instrument_attribution: primary
     research_question: "Does a subsidised R&D consortium raise members' own R&D effort (additionality)?"
     pillar: tools
     outcome_id: investment_additionality
@@ -100,6 +102,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: irwin1996high-f2
     policy_case_id: irwin1996high-pc1
+    instrument_attribution: primary
     research_question: "Did consortium membership improve member firms' financial performance?"
     pillar: tools
     outcome_id: competitiveness
@@ -117,6 +120,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: irwin1996high-f3
     policy_case_id: irwin1996high-pc1
+    instrument_attribution: primary
     research_question: "Did SEMATECH change member firms' capital investment?"
     pillar: tools
     outcome_id: capital_expenditure
@@ -134,6 +138,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: irwin1996high-f4
     policy_case_id: irwin1996high-pc1
+    instrument_attribution: primary
     research_question: "Did the consortium raise member productivity (the outcome that would justify subsidy under the spillover rationale)?"
     pillar: tools
     outcome_id: productivity

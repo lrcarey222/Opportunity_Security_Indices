@@ -69,6 +69,7 @@ policy_cases:
     program: "Japanese government-sponsored inter-firm R&D consortia (MITI and other ministries), formed 1980-1992"
     legislation: []
     instrument_ids: [collaborative_research_program, applied_rd_grant]
+    primary_instrument: collaborative_research_program
     objective: "Raise participating firms' research productivity in targeted technologies by internalising R&D spillovers."
     rationales: [knowledge_spillovers, coordination_failure]
     rationale_evidence: "Theory-based rationale (Katz 1986 and successors); the study tests the predicted conditions (spillover potential, product-market rivalry) rather than establishing the market failure itself."
@@ -94,6 +95,7 @@ policy_cases:
 findings:
   - finding_id: branstetter2002research-f1
     policy_case_id: branstetter2002research-pc1
+    instrument_attribution: primary
     research_question: "Do government-sponsored research consortia raise participating firms' innovative output?"
     pillar: tools
     outcome_id: patenting
@@ -113,6 +115,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section III.D, p. 151 (fixed-effects: statistically significant, persistent boost, on the order of 5 percent; Table 2 implies larger effects)"
   - finding_id: branstetter2002research-f2
     policy_case_id: branstetter2002research-pc1
+    instrument_attribution: primary
     research_question: "Do consortium IP rules create perverse incentives?"
     pillar: tools
     outcome_id: patenting
@@ -130,6 +133,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: branstetter2002research-f3
     policy_case_id: branstetter2002research-pc1
+    instrument_attribution: primary
     research_question: "Does spillover potential among members condition consortium success?"
     pillar: tools
     outcome_id: patenting
@@ -149,6 +153,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at text p. 155 (Table 3 col. 4 with firm and consortium fixed effects: technological proximity positive and significant) and Table 4, p. 156 (1.26-1.56 across cols. 1-4)"
   - finding_id: branstetter2002research-f4
     policy_case_id: branstetter2002research-pc1
+    instrument_attribution: primary
     research_question: "Does the type of research targeted (basic vs applied) condition consortium success?"
     pillar: tools
     outcome_id: patenting
@@ -168,6 +173,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, p. 156 (basic orientation 0.604/0.534, s.e. 0.104/0.122) and text p. 156 ('the only organizational attribute with robust effects')"
   - finding_id: branstetter2002research-f5
     policy_case_id: branstetter2002research-pc1
+    instrument_attribution: primary
     research_question: "Does product-market rivalry among members undermine consortia?"
     pillar: tools
     outcome_id: patenting
@@ -187,6 +193,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, p. 156 (product-market proximity 0.190-0.685, s.e. about 0.5) and text pp. 155-156 (switches sign, indistinguishable from zero)"
   - finding_id: branstetter2002research-f6
     policy_case_id: branstetter2002research-pc1
+    instrument_attribution: primary
     research_question: "Does more public money per consortium produce more innovation?"
     pillar: tools
     outcome_id: patenting

@@ -292,3 +292,29 @@ test_that("review ledgers are built, validated and applied without touching the 
   bad <- led; bad$record_id[1] <- "nope2020x-e9"
   expect_true(any(eb_validate_ledger(bad, t, cur, eb_v)$severity == "error"))
 })
+
+test_that("package findings never decide an instrument category, and the review queue ranks and imports", {
+  r <- eb_fixture()
+  r$policy_cases[[1]]$instrument_ids <- list("capital_grant", "workforce_development")
+  t <- eb_compile(list(r))
+  links <- eb_finding_links(t, eb_v)
+  expect_true(all(links$attribution == "package"))
+  m <- eb_evidence_map(links)
+  expect_true(all(m$category == "package_evidence_only"))
+  r$policy_cases[[1]]$primary_instrument <- "capital_grant"
+  r$findings[[1]]$instrument_attribution <- "primary"
+  t2 <- eb_compile(list(r))
+  m2 <- eb_evidence_map(eb_finding_links(t2, eb_v))
+  expect_equal(m2$category[m2$eb_instrument_id == "capital_grant"], "conditional")
+  expect_equal(m2$category[m2$eb_instrument_id == "workforce_development"], "package_evidence_only")
+  r$findings[[1]]$instrument_attribution <- "primary"; r$policy_cases[[1]]$primary_instrument <- NULL
+  expect_true(any(eb_validate_all(eb_compile(list(r)), eb_v)$check == "contradictory_classification"))
+  q <- eb_review_queue(t2, list(parameter_registry = param(human_approval_status = "not_reviewed")), eb_v,
+                       cited_ids = "doe2020test-f1")
+  expect_true(nrow(q) >= 1 && q$record_type[1] == "estimate")
+  q$decision[1] <- "verified"; q$approve_for_model[1] <- "yes"; q$reviewer <- "A. Researcher"; q$review_date <- "2026-12-12"
+  led <- eb_review_ledger(list(Queue = q[1, ]))
+  expect_equal(nrow(eb_validate_ledger(led, t2, list(), eb_v)), 0)
+  expect_equal(eb_apply_reviews(t2, list(), led)$tables$effect_estimates$verification_status,
+               "approved_for_model_calibration")
+})

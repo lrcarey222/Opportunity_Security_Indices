@@ -82,6 +82,7 @@ policy_cases:
 findings:
   - finding_id: gao2025defense-f1
     policy_case_id: gao2025defense-pc1
+    instrument_attribution: package
     research_question: "What has DPA Title III funded and with what recorded outcomes?"
     pillar: tools
     outcome_id: government_expenditure
@@ -99,6 +100,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gao2025defense-f2
     policy_case_id: gao2025defense-pc1
+    instrument_attribution: package
     research_question: "Does capacity funded by capacity-expansion grants persist after the award period?"
     pillar: tools
     outcome_id: policy_durability
@@ -116,6 +118,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gao2025defense-f3
     policy_case_id: gao2025defense-pc1
+    instrument_attribution: package
     research_question: "Does administrative capacity limit the use of capacity-expansion authorities?"
     pillar: institutions
     outcome_id: state_capacity
@@ -133,6 +136,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gao2025defense-f4
     policy_case_id: gao2025defense-pc1
+    instrument_attribution: package
     research_question: "Are lessons from capacity investments captured and shared across agencies?"
     pillar: institutions
     outcome_id: state_capacity
@@ -150,6 +154,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gao2025defense-f5
     policy_case_id: gao2025defense-pc1
+    instrument_attribution: package
     research_question: "How are recipient cost-sharing and allied eligibility built into capacity grants?"
     pillar: tools
     outcome_id: private_finance_mobilized

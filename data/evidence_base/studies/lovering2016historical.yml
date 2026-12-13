@@ -143,6 +143,7 @@ findings:
     verification_status: draft_extraction
     check_note: "AI second-pass check 2026-12-09 on abstract. Re-extracted 2026-12-10 from the full text: added the pre/post-TMI comparison and the earlier US cost declines, which the abstract-only version omitted."
   - finding_id: lovering2016historical-f3
+    instrument_attribution: package
     policy_case_id: lovering2016historical-pc2
     research_question: "Can a later entrant achieve falling nuclear construction costs through a standardized domestic programme?"
     pillar: sectors

@@ -117,6 +117,7 @@ policy_cases:
 findings:
   - finding_id: gao2021carbon-f1
     policy_case_id: gao2021carbon-pc1
+    instrument_attribution: package
     research_question: "Did federally funded FOAK coal CCS demonstrations get built and keep operating?"
     pillar: tools
     outcome_id: operating_facilities
@@ -135,6 +136,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: counts confirmed at Table 1, p. 7 and text pp. 7-8; corrected principal_result: Petra Nova reached commercial operation in late 2016 (demonstration from early 2017) and reportedly halted in May 2020 due to low oil prices (p. 8)."
   - finding_id: gao2021carbon-f2
     policy_case_id: gao2021carbon-pc2
+    instrument_attribution: package
     research_question: "Did federally funded industrial CCS demonstrations get built and keep operating?"
     pillar: tools
     outcome_id: operating_facilities
@@ -154,6 +156,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 2, p. 11 and text pp. 10-11 (two of three industrial projects operational as of October 2021; Leucadia withdrew); smaller self-financed budgets mechanism is on p. 13"
   - finding_id: gao2021carbon-f3
     policy_case_id: gao2021carbon-pc1
+    instrument_attribution: package
     research_question: "Did the agency hold FOAK demonstration projects to scope, schedule and budget?"
     pillar: institutions
     outcome_id: public_financial_exposure
@@ -173,6 +176,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Highlights, text p. 18 and Table 3, p. 19 (USD 471.8m actual vs 175.8m planned) and p. 19 (FutureGen 2.0 pipeline and storage cost share 17 to 1 percent)"
   - finding_id: gao2021carbon-f4
     policy_case_id: gao2021carbon-pc1
+    instrument_attribution: package
     research_question: "How did project selection and negotiation affect demonstration outcomes?"
     pillar: institutions
     outcome_id: procurement_efficiency
@@ -192,6 +196,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Highlights (negotiations under 3 months vs up to a year), pp. 15-17 and Recommendation 1, p. 25"
   - finding_id: gao2021carbon-f5
     policy_case_id: gao2021carbon-pc1
+    instrument_attribution: package
     research_question: "Can demonstration grants succeed without demand-side or carbon-pricing support?"
     pillar: tools
     outcome_id: final_investment_decision

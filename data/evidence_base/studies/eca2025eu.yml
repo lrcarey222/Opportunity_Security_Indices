@@ -90,6 +90,7 @@ policy_cases:
 
 findings:
   - finding_id: eca2025eu-f1
+    instrument_attribution: package
     policy_case_id: eca2025eu-pc1
     research_question: "Will the Chips Act deliver the EU capacity-share target?"
     pillar: sectors
@@ -109,6 +110,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-10: confirmed at para 07, p. 8 (very unlikely to reach 20%, forecast 11.7%, overly ambitious given mandate and resources), para 13, p. 10, and paras 89-91, pp. 36-37 (86 billion euro, $425bn, ASML $264bn); paras 89-91 run to p. 37, location tightened"
   - finding_id: eca2025eu-f2
+    instrument_attribution: package
     policy_case_id: eca2025eu-pc1
     research_question: "Did the earlier EU semiconductor strategy raise the EU's global share?"
     pillar: sectors
@@ -128,6 +130,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-10: confirmed at paras 19-20, p. 14 (capacity +63% 2012-2022 but EU share of global production fell; capex share about 10% in 2000 to 4% in 2010, not improved by end of decade). The report states the 63% for 2012-2022 rather than attributing it to the 2013 Strategy. Page corrected from pp. 13-14."
   - finding_id: eca2025eu-f3
+    instrument_attribution: package
     policy_case_id: eca2025eu-pc1
     research_question: "Was the policy designed with evaluation and monitoring capacity?"
     pillar: institutions
@@ -148,6 +151,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-10: confirmed at main messages paras 09-11, pp. 9-10 (no evaluation of previous strategies or impact analysis; unclear targets and monitoring; partial funding information; incomplete state-aid contribution information) and Recommendation 1, p. 11"
   - finding_id: eca2025eu-f4
+    instrument_attribution: package
     policy_case_id: eca2025eu-pc1
     research_question: "Can a bloc reach a shared industrial target when funding sits with member states?"
     pillar: institutions
@@ -167,6 +171,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-10: confirmed at para 10, p. 9 (majority industry or member-state funds; Commission about 10% of public funding; no mandate to coordinate national investments) and para 07, p. 8 (success largely reliant on member states and private investment)"
   - finding_id: eca2025eu-f5
+    instrument_attribution: package
     policy_case_id: eca2025eu-pc1
     research_question: "What risks of deadweight and concentration arise in semiconductor subsidies?"
     pillar: tools

@@ -81,6 +81,7 @@ policy_cases:
 
 findings:
   - finding_id: pack2006case-f1
+    instrument_attribution: package
     policy_case_id: pack2006case-pc1
     research_question: "Did sectoral targeting raise productivity in the promoted sectors?"
     pillar: sectors
@@ -100,6 +101,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at pp. 282-283 (Beason-Weinstein, Lawrence-Weinstein, Lee 1996). Note: Lawrence-Weinstein also find differential corporate tax rates did affect sectoral TFP"
   - finding_id: pack2006case-f2
+    instrument_attribution: package
     policy_case_id: pack2006case-pc1
     research_question: "Did promoted sectors generate spillovers to the rest of the economy?"
     pillar: sectors

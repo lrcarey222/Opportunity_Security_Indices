@@ -90,6 +90,7 @@ policy_cases:
 
 findings:
   - finding_id: gerarden2023demanding-f1
+    instrument_attribution: package
     policy_case_id: gerarden2023demanding-pc1
     research_question: "How much did consumer subsidies raise solar deployment?"
     pillar: tools
@@ -109,6 +110,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Section 1 p. 3 (subsidies raised adoption 49 percent over 2010-2015 holding costs fixed; German subsidies over one-third)"
   - finding_id: gerarden2023demanding-f2
+    instrument_attribution: package
     policy_case_id: gerarden2023demanding-pc1
     research_question: "Do demand-side subsidies induce cost-reducing innovation by manufacturers?"
     pillar: tools
@@ -128,6 +130,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Section 1 p. 3 (removing German subsidies lowers profits and investment; 32 percent of efficiency-driven adoption would not occur) and p. 4 (one innovation margin, likely understates)"
   - finding_id: gerarden2023demanding-f3
+    instrument_attribution: package
     policy_case_id: gerarden2023demanding-pc1
     research_question: "Does the subsidising country capture the innovation benefits of its demand subsidies?"
     pillar: tools
@@ -146,6 +149,7 @@ findings:
     verification_status: draft_extraction
     check_note: "AI second-pass check 2026-12-09: Section 1 pp. 3-4 confirmed (vast majority of marginal adoption outside Germany), but the author says cross-border spillovers 'may lead governments to underinvest'; principal_result softened from 'cannot appropriate'"
   - finding_id: gerarden2023demanding-f4
+    instrument_attribution: package
     policy_case_id: gerarden2023demanding-pc1
     research_question: "Do static evaluations understate the benefits of deployment subsidies?"
     pillar: tools
@@ -165,6 +169,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 5 p. 44 (22.0 percent; low 14.4, high 23.9; 15.4 to 18.8 billion USD) and Section 7 text"
   - finding_id: gerarden2023demanding-f5
+    instrument_attribution: package
     policy_case_id: gerarden2023demanding-pc1
     research_question: "How much of observed manufacturing cost decline came from firm innovation?"
     pillar: sectors

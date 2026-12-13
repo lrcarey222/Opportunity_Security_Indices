@@ -68,6 +68,7 @@ policy_cases:
     program: "1992 US-EC Agreement on Trade in Large Civil Aircraft (limits on launch aid, ban on production subsidies, reporting and repayment rules)"
     legislation: []
     instrument_ids: [sectoral_agreement, coordinated_public_finance]
+    primary_instrument: sectoral_agreement
     objective: "End a transatlantic subsidy dispute by capping government support to Airbus and Boeing"
     rationales: [none_identified]
     rationale_evidence: "The paper evaluates the effect of the subsidy limits; it does not establish a market-failure case for or against the subsidies."
@@ -117,6 +118,7 @@ policy_cases:
 
 findings:
   - finding_id: irwin2004airbus-f1
+    instrument_attribution: primary
     policy_case_id: irwin2004airbus-pc1
     research_question: "What happens to prices when allies agree to limit subsidies to a strategic industry?"
     pillar: institutions
@@ -134,6 +136,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: irwin2004airbus-f2
+    instrument_attribution: primary
     policy_case_id: irwin2004airbus-pc1
     research_question: "Did the subsidy agreement shift competitive advantage between the allied rivals?"
     pillar: institutions
@@ -151,6 +154,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: irwin2004airbus-f3
+    instrument_attribution: primary
     policy_case_id: irwin2004airbus-pc1
     research_question: "How large an implied subsidy cut is consistent with the post-agreement price rise?"
     pillar: institutions
@@ -168,6 +172,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: irwin2004airbus-f4
+    instrument_attribution: package
     policy_case_id: irwin2004airbus-pc2
     research_question: "Does subsidised entry of a new product mainly take share from the foreign rival?"
     pillar: tools

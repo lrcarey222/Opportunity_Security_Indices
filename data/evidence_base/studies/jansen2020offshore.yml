@@ -83,6 +83,7 @@ policy_cases:
 findings:
   - finding_id: jansen2020offshore-f1
     policy_case_id: jansen2020offshore-pc1
+    instrument_attribution: package
     research_question: "Do competitive revenue-support auctions coincide with falling technology costs?"
     pillar: tools
     outcome_id: unit_cost
@@ -100,6 +101,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: jansen2020offshore-f2
     policy_case_id: jansen2020offshore-pc1
+    instrument_attribution: package
     research_question: "Can revenue guarantees taper to zero subsidy as a technology matures?"
     pillar: tools
     outcome_id: government_expenditure
@@ -117,6 +119,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: jansen2020offshore-f3
     policy_case_id: jansen2020offshore-pc1
+    instrument_attribution: package
     research_question: "Does auction design affect support cost outcomes?"
     pillar: tools
     outcome_id: unit_cost
@@ -134,6 +137,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: jansen2020offshore-f4
     policy_case_id: jansen2020offshore-pc1
+    instrument_attribution: package
     research_question: "Do low auction bids translate into built projects?"
     pillar: tools
     outcome_id: final_investment_decision

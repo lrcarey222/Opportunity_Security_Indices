@@ -91,6 +91,7 @@ policy_cases:
 findings:
   - finding_id: sia2024emerging-f1
     policy_case_id: sia2024emerging-pc1
+    instrument_attribution: package
     research_question: "How much will CHIPS raise the US share of global fab capacity?"
     pillar: sectors
     outcome_id: production_capacity
@@ -108,6 +109,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: sia2024emerging-f2
     policy_case_id: sia2024emerging-pc1
+    instrument_attribution: package
     research_question: "Will CHIPS bring leading-edge logic production to the US?"
     pillar: sectors
     outcome_id: production_capacity
@@ -125,6 +127,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: sia2024emerging-f3
     policy_case_id: sia2024emerging-pc1
+    instrument_attribution: package
     research_question: "Can subsidies create new concentration or oversupply risks?"
     pillar: tools
     outcome_id: capacity_utilization

@@ -83,6 +83,7 @@ policy_cases:
 findings:
   - finding_id: fajgelbaum2020return-f1
     policy_case_id: fajgelbaum2020return-pc1
+    instrument_attribution: package
     research_question: "Who bears the cost of US import tariffs?"
     pillar: tools
     outcome_id: consumer_prices
@@ -102,6 +103,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at RTP.pdf Table IV col. 3 (0.00, SE 0.08) and Section IV.B text (complete pass-through to duty-inclusive prices)"
   - finding_id: fajgelbaum2020return-f2
     policy_case_id: fajgelbaum2020return-pc1
+    instrument_attribution: package
     research_question: "How large were retaliation effects on US exports?"
     pillar: tools
     outcome_id: retaliation
@@ -121,6 +123,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed 9.9 percent export decline at Introduction p. 1 and Section IV.E p. 17 (Table VII col. 3 shows no before-duty price cut; col. 6 elasticity 1.04). Corrected source_location to the exact section/pages and replaced the limitation that said Table VII was not read."
   - finding_id: fajgelbaum2020return-f3
     policy_case_id: fajgelbaum2020return-pc1
+    instrument_attribution: package
     research_question: "Did protection raise returns to domestic producers?"
     pillar: tools
     outcome_id: producer_rents
@@ -140,6 +143,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at RTP.pdf Table VIII col. 2 top panel (EV X 9.4bn, 0.05 percent GDP, 90 percent CI [4.1, 15.6]), Section V.D pp. 24-25"
   - finding_id: fajgelbaum2020return-f4
     policy_case_id: fajgelbaum2020return-pc1
+    instrument_attribution: package
     research_question: "What was the cost of tariffs to US buyers of imports?"
     pillar: tools
     outcome_id: consumer_welfare
@@ -159,6 +163,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at RTP.pdf Table VIII col. 1 (-51.0bn, -0.27 percent GDP; -50.9bn without retaliation), Section V.D p. 24"
   - finding_id: fajgelbaum2020return-f5
     policy_case_id: fajgelbaum2020return-pc1
+    instrument_attribution: package
     research_question: "Did the 2018 tariff war raise or lower aggregate US real income?"
     pillar: tools
     outcome_id: social_return
@@ -178,6 +183,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at RTP.pdf Table VIII col. 4 (-7.2bn [-14.4, 0.8]; no-retaliation 0.5bn [-4.0, 5.7]), Section V.D pp. 24-25"
   - finding_id: fajgelbaum2020return-f6
     policy_case_id: fajgelbaum2020return-pc1
+    instrument_attribution: package
     research_question: "Is the pattern of protection shaped by political incentives rather than economic or security criteria?"
     pillar: institutions
     outcome_id: capture_rent_seeking

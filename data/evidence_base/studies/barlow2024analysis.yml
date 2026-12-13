@@ -66,6 +66,7 @@ policy_cases:
     program: "Build America, Buy America domestic-procurement preference applied to federally funded solar infrastructure"
     legislation: ["IIJA BABA (Division G, Title IX)"]
     instrument_ids: [local_content_requirement, public_procurement]
+    primary_instrument: local_content_requirement
     objective: "Use federal infrastructure funding to build domestic manufacturing and reduce reliance on foreign-made components"
     rationales: [supply_chain_resilience, coercion_exposure]
     rationale_evidence: "The report argues a cyber-security rationale for inverters (remote connectivity, PRC vulnerability-disclosure law) but does not test it."
@@ -91,6 +92,7 @@ policy_cases:
     program: "IRA domestic content bonus credit for solar projects"
     legislation: ["IRA domestic content bonus (48/48E)"]
     instrument_ids: [investment_tax_credit, local_content_requirement]
+    primary_instrument: local_content_requirement
     objective: "Raise domestic content of clean energy projects through a bonus tax credit"
     rationales: [supply_chain_resilience]
     rationale_evidence: "Assumed."
@@ -115,6 +117,7 @@ policy_cases:
 
 findings:
   - finding_id: barlow2024analysis-f1
+    instrument_attribution: package
     policy_case_id: barlow2024analysis-pc1
     research_question: "Has domestic inverter capacity grown enough to reduce import dependence under BABA and the IRA?"
     pillar: sectors
@@ -132,6 +135,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: barlow2024analysis-f2
+    instrument_attribution: primary
     policy_case_id: barlow2024analysis-pc2
     research_question: "Do cost-based domestic-content rules target the security-critical components?"
     pillar: tools
@@ -149,6 +153,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: barlow2024analysis-f3
+    instrument_attribution: primary
     policy_case_id: barlow2024analysis-pc1
     research_question: "What costs has BABA imposed on federally funded solar projects?"
     pillar: tools
@@ -166,6 +171,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: barlow2024analysis-f4
+    instrument_attribution: package
     policy_case_id: barlow2024analysis-pc1
     research_question: "How are firms scaling domestic inverter output, and will public hubs ease the shortage?"
     pillar: sectors

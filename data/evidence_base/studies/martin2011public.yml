@@ -58,6 +58,7 @@ policy_cases:
     program: "Local Productive Systems (Systemes productifs locaux) cluster tenders, DATAR/DIACT"
     legislation: []
     instrument_ids: [cluster_coordination, regional_development_program]
+    primary_instrument: cluster_coordination
     objective: "Encourage cooperation among co-located same-industry firms to raise competitiveness through agglomeration externalities."
     rationales: [coordination_failure, knowledge_spillovers]
     rationale_evidence: "Agglomeration gains are taken from the literature and the authors' companion paper; those gains are judged real but modest and largely internalised."
@@ -83,6 +84,7 @@ policy_cases:
 findings:
   - finding_id: martin2011public-f1
     policy_case_id: martin2011public-pc1
+    instrument_attribution: primary
     research_question: "Can agencies target support to high-potential places and firms?"
     pillar: institutions
     outcome_id: capture_rent_seeking
@@ -102,6 +104,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Introduction pp. 2-3 (firms in backward regions and declining industries; LPS firms receive more subsidies; equity objective still at play), Section 2.4 and Table 3, pp. 6-7, and Conclusion p. 22"
   - finding_id: martin2011public-f2
     policy_case_id: martin2011public-pc1
+    instrument_attribution: primary
     research_question: "Does cluster support raise firm productivity?"
     pillar: tools
     outcome_id: productivity
@@ -121,6 +124,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.1, pp. 10-14 (negative post-entry coefficient persists with firm FE; matching reduces or cancels the drop; policy does not reverse the negative trend; single-plant gain very short and not detected with GMM TFP) and Table 4, p. 11"
   - finding_id: martin2011public-f3
     policy_case_id: martin2011public-pc1
+    instrument_attribution: primary
     research_question: "Does cluster support raise employment in targeted firms?"
     pillar: tools
     outcome_id: employment
@@ -140,6 +144,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.2, p. 17 (employment effect with firm FE quite modest, not specific to the post-subsidy period, disappears with matching), Table 12 col. 5, p. 16 and Table 14 col. 5, p. 18"
   - finding_id: martin2011public-f4
     policy_case_id: martin2011public-pc1
+    instrument_attribution: primary
     research_question: "Does cluster policy grow clusters by attracting firms?"
     pillar: tools
     outcome_id: regional_impact
@@ -157,6 +162,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: martin2011public-f5
     policy_case_id: martin2011public-pc1
+    instrument_attribution: primary
     research_question: "Does place-based support delay exit of declining firms?"
     pillar: tools
     outcome_id: firm_entry_exit

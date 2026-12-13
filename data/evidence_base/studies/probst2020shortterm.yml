@@ -68,6 +68,7 @@ policy_cases:
   - policy_case_id: probst2020shortterm-pc1
     program: "Domestic content requirement category in JNNSM Phase II solar auctions"
     instrument_ids: [local_content_requirement, competitive_auction]
+    primary_instrument: local_content_requirement
     objective: "Develop domestic solar cell and module manufacturing while procuring solar power."
     rationales: [learning_externalities, supply_chain_resilience]
     rationale_evidence: "Assumed by the policy; the study measures costs and only tracks indicators of benefits."
@@ -92,6 +93,7 @@ policy_cases:
 
 findings:
   - finding_id: probst2020shortterm-f1
+    instrument_attribution: primary
     policy_case_id: probst2020shortterm-pc1
     research_question: "How much did local content requirements raise the cost of solar power?"
     pillar: tools
@@ -111,6 +113,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 2 (LCR 0.053-0.059 all bids with time effects; 0.060-0.061 awarded bids) and abstract (about 6 percent)."
   - finding_id: probst2020shortterm-f2
+    instrument_attribution: primary
     policy_case_id: probst2020shortterm-pc1
     research_question: "What was the fiscal cost and implied module price premium of the requirement?"
     pillar: tools
@@ -130,6 +133,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed in Results (14 percent = 6 percent / 42 percent module share; 69-88 million USD per GW; 55-70 million for 0.8 GW) and Methods NPV."
   - finding_id: probst2020shortterm-f3
+    instrument_attribution: primary
     policy_case_id: probst2020shortterm-pc1
     research_question: "Did local content rules delay or derail deployment?"
     pillar: tools
@@ -147,6 +151,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: probst2020shortterm-f4
+    instrument_attribution: package
     policy_case_id: probst2020shortterm-pc1
     research_question: "Did domestic manufacturing and innovation increase under the requirement?"
     pillar: tools
@@ -165,6 +170,7 @@ findings:
     verification_status: draft_extraction
     check_note: "AI second-pass check 2026-12-09: corrected: the authors do not say they cannot attribute manufacturing growth to the LCR; they say it is hard to attribute solely to the LCR but difficult to explain without it. Only the patenting trend is described as pre-dating the policy. Domestic market share null split out as f6."
   - finding_id: probst2020shortterm-f5
+    instrument_attribution: package
     policy_case_id: probst2020shortterm-pc1
     research_question: "Did the requirement make Indian manufacturers internationally viable?"
     pillar: tools
@@ -184,6 +190,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed in Results (Figure 4d, exports did not increase) and Discussion (14 percent gap unchanged; same 60 percent relative cost decline)."
   - finding_id: probst2020shortterm-f6
+    instrument_attribution: package
     policy_case_id: probst2020shortterm-pc1
     research_question: "Did the requirement reduce India's dependence on imported modules?"
     pillar: tools

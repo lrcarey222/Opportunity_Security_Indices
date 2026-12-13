@@ -83,6 +83,7 @@ policy_cases:
     program: "Section 201 global safeguard on large residential washers and parts (2018)"
     legislation: ["Trade Act of 1974 Section 201"]
     instrument_ids: [safeguard, tariff_rate_quota]
+    primary_instrument: safeguard
     objective: "Relieve serious injury to the US washer industry and encourage domestic production."
     rationales: [none_identified]
     rationale_evidence: "Safeguard rationale is import-surge injury; no market failure or security rationale is examined."
@@ -141,6 +142,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: flaaen2020production-f3
+    instrument_attribution: primary
     policy_case_id: flaaen2020production-pc2
     research_question: "What did the 2018 global safeguard cost US consumers?"
     pillar: tools
@@ -158,6 +160,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: flaaen2020production-f4
+    instrument_attribution: primary
     policy_case_id: flaaen2020production-pc2
     research_question: "Did the safeguard bring production to the United States?"
     pillar: tools
@@ -175,6 +178,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: flaaen2020production-f5
+    instrument_attribution: primary
     policy_case_id: flaaen2020production-pc2
     research_question: "What was the consumer cost per domestic job created by the safeguard?"
     pillar: tools

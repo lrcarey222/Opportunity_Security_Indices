@@ -91,6 +91,7 @@ policy_cases:
 findings:
   - finding_id: wu2026where-f1
     policy_case_id: wu2026where-pc1
+    instrument_attribution: package
     research_question: "Did mega-fab investment raise net semiconductor manufacturing employment locally?"
     pillar: sectors
     outcome_id: employment
@@ -110,6 +111,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.1.1, pp. 11-13 (no significant divergence, -0.018 average; 0.069 below in 2025; entrants about 3,900, long-established firms shed about 6,500) and Figure 1"
   - finding_id: wu2026where-f2
     policy_case_id: wu2026where-pc1
+    instrument_attribution: package
     research_question: "Where did the local employment gains from CHIPS mega-investments occur?"
     pillar: tools
     outcome_id: construction
@@ -129,6 +131,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.1.2, pp. 13-14 (0.283 and 0.123 log points; about 9,600 construction jobs on average; 2017 pre-period gap; ATT 0.164 and p 0.122 with pre-period from 2018:Q1; four donor counties with booms)"
   - finding_id: wu2026where-f3
     policy_case_id: wu2026where-pc1
+    instrument_attribution: package
     research_question: "Did the fabs pull specialised suppliers into local manufacturing?"
     pillar: sectors
     outcome_id: supplier_capability
@@ -148,6 +151,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Introduction pp. 2-4 and Section 3.2 (gains mostly equipment wholesale and technical services; modest local supplier manufacturing; scale threshold for supplier relocation)"
   - finding_id: wu2026where-f4
     policy_case_id: wu2026where-pc1
+    instrument_attribution: package
     research_question: "What is the fiscal cost per job of CHIPS mega-grants?"
     pillar: tools
     outcome_id: cost_per_job
@@ -167,6 +171,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.4, pp. 20-21 and Table 2, p. 21 ($136,000 and $280,000 per job-year; $417,000 and $861,000 per job created; least conservative count). The abstract gives $136,000-$190,000 per job-year for grants, the upper end using the smaller significant-sector count."
   - finding_id: wu2026where-f5
     policy_case_id: wu2026where-pc1
+    instrument_attribution: package
     research_question: "Did the investments raise local costs or crowd out other tradable sectors?"
     pillar: tools
     outcome_id: land_housing_costs

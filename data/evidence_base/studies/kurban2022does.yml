@@ -91,6 +91,7 @@ policy_cases:
 findings:
   - finding_id: kurban2022does-f1
     policy_case_id: kurban2022does-pc1
+    instrument_attribution: package
     research_question: "Does public export credit increase exports?"
     pillar: tools
     outcome_id: exports
@@ -110,6 +111,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 4, p. 22 (six baseline ATTs -0.022 to -0.026, placebo p 0.008-0.028), text p. 22 (2.2-2.6 percent) and p. 27 with n. 30 (multiplier 0.55 from Table 5 mean, 0.56 from Table 4 col. 1)"
   - finding_id: kurban2022does-f2
     policy_case_id: kurban2022does-pc1
+    instrument_attribution: package
     research_question: "Is export-credit additionality uniform across supported industries?"
     pillar: tools
     outcome_id: exports
@@ -129,6 +131,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 5, p. 28 (Railroad 3365 -0.060 p 0.043; Ships 3366 -0.060 p 0.021; Aerospace -0.002 p 0.745; Industrial Machinery +0.018 and Comm. Equipment +0.001 insignificant) and text p. 27"
   - finding_id: kurban2022does-f3
     policy_case_id: kurban2022does-pc1
+    instrument_attribution: package
     research_question: "Is export credit allocated to financially constrained industries?"
     pillar: institutions
     outcome_id: capture_rent_seeking
@@ -148,6 +151,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 3, p. 20 (probit; only asset tangibility significant, -1.902, s.e. 0.702), text p. 20 and Introduction p. 3 (market power, industrial policy or political capture suggested, not tested)"
   - finding_id: kurban2022does-f4
     policy_case_id: kurban2022does-pc1
+    instrument_attribution: package
     research_question: "How large were the employment costs of the export-credit lapse?"
     pillar: tools
     outcome_id: employment

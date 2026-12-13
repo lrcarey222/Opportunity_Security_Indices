@@ -82,6 +82,7 @@ policy_cases:
 findings:
   - finding_id: kline2014local-f1
     policy_case_id: kline2014local-pc1
+    instrument_attribution: package
     research_question: "Did a large regional programme create durable manufacturing activity?"
     pillar: tools
     outcome_id: employment
@@ -101,6 +102,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section III.C.1 text, p. 297 (5.9 percent a decade); Table III panel A col. 3, p. 298; Section IV 1940-1960 vs 1960-2000 discussion, p. 304"
   - finding_id: kline2014local-f2
     policy_case_id: kline2014local-pc1
+    instrument_attribution: package
     research_question: "Do place-based gains persist when subsidies stop?"
     pillar: tools
     outcome_id: employment
@@ -120,6 +122,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at abstract and Section IV text, p. 304 (agricultural gains reversed after 1960 when subsidies lapsed); Table III panel A col. 3, p. 298 (-0.056 per decade)"
   - finding_id: kline2014local-f3
     policy_case_id: kline2014local-pc1
+    instrument_attribution: package
     research_question: "Did the programme raise local wages and population?"
     pillar: tools
     outcome_id: earnings
@@ -137,6 +140,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: kline2014local-f4
     policy_case_id: kline2014local-pc1
+    instrument_attribution: package
     research_question: "Do local agglomeration gains from place-based policy add up nationally?"
     pillar: tools
     outcome_id: regional_impact
@@ -156,6 +160,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section I, p. 279 (constant agglomeration elasticity; TVA-region spillovers fully offset by losses elsewhere)"
   - finding_id: kline2014local-f5
     policy_case_id: kline2014local-pc1
+    instrument_attribution: package
     research_question: "Did the programme pass a national cost-benefit test, and through which channel?"
     pillar: tools
     outcome_id: social_return

@@ -438,3 +438,309 @@ institutional_cases:
     evidence_type: [causal_quasi_experimental, modelled, associational]
     source_study_ids: [kim2021plantlevel, lane2025manufacturing, beason1996growth]
     source_finding_ids: [kim2021plantlevel-f1, kim2021plantlevel-f3, kim2021plantlevel-f4, lane2025manufacturing-f1, beason1996growth-f1]
+
+  # ---- Added 2026-12-12 after extraction waves 4-5 (235 studies). AI-provisional; not researcher-verified.
+  # ---- Narrative: section 12 of INSTITUTIONAL_EVIDENCE_REVIEW.md. Most new findings are draft extractions.
+  - case_id: INST-028
+    arrangement: "Tax expenditures outside budget and performance review (US federal energy and manufacturing credits)"
+    country: USA
+    governance_structure: "Credits enacted in the tax code, administered by IRS and Treasury and scored by JCT at enactment; not appropriated annually and outside the performance review applied to outlay programmes."
+    implementing_agencies: [IRS, Treasury, OMB, JCT]
+    decision_authority: "Statutory eligibility. Uncapped credits are claimed by any qualifying taxpayer, so total cost is set by take-up, not by a budget decision."
+    coordination_mechanism: "None with related outlay programmes. GAO's 2005 recommendation to present tax expenditures alongside related outlays and review their performance was not adopted; OMB disagreed [gao2005government-f2, gao2005government-f3, draft]."
+    capacity_requirements: "Low discretion for the state, but evaluation needs project-level data that IRS does not collect for the PTC and ITC [gao2015electricity-f1, draft]."
+    accountability: "Weak. OMB applied PART to 607 spending programmes and to tax expenditures in two cases [gao2005government-f2, draft]; GAO's 2005 and 2015 recommendations were still unimplemented in 2025 [gao2025energyrelated-f2, draft]; CRS found no post hoc analysis of 45X [crs2026section-f2, draft]."
+    outcomes: "Tax expenditures doubled in number and tripled in real revenue loss over 1974-2004 [gao2005government-f1, draft]. About $11.5bn of ITC and PTC over 2004-2013 cannot be linked to the capacity it supported [gao2015electricity-f1, draft]. Cost estimates of uncapped credits moved sharply after enactment: 45X from $31bn for FY2022-31 at enactment [tigta2024review-f3, draft] to $72.7bn for FY2023-27 alone in December 2023 [crs2026section-f5, draft]; JCT's 2025 saving from restricting the clean electricity investment credit exceeded its 2023 saving from repealing it [buffie2025iraa-f3, draft]. All descriptive."
+    successes_failures: "Demonstrated (descriptive): the delivery form the corpus finds least demanding of administrators (INST-004) is also the least integrated into budget decisions and the least evaluable, and its cost is the least predictable. Not demonstrated: that integrating tax expenditures into budget review would change outcomes; GAO's judgement that some tax expenditures are inefficient draws on other studies [gao2005government-f4, synthesis, draft]."
+    us_transferability: "Native US arrangement. Directly relevant to budget alignment for any NEIS value-chain package that mixes credits with grants, loans and procurement."
+    evidence_type: [descriptive, synthesis]
+    source_study_ids: [gao2005government, gao2015electricity, gao2025energyrelated, crs2026section, tigta2024review, buffie2025iraa]
+    source_finding_ids: [gao2005government-f1, gao2005government-f2, gao2005government-f3, gao2005government-f4, gao2015electricity-f1, gao2025energyrelated-f2, crs2026section-f2, crs2026section-f5, tigta2024review-f3, buffie2025iraa-f3]
+
+  - case_id: INST-029
+    arrangement: "Uncapped place-based tax incentive with no designated evaluator (Opportunity Zones)"
+    country: USA
+    governance_structure: "Capital-gains deferral for investment through self-certified Qualified Opportunity Funds in designated tracts; a temporary 17-agency White House council steered related federal assistance."
+    implementing_agencies: [IRS, Treasury, "White House Opportunity and Revitalization Council"]
+    decision_authority: "Investors choose projects; no volume cap and no allocation process, unlike NMTC and LIHTC [gao2020opportunity-f2, draft]."
+    coordination_mechanism: "The council acted on 303 grants or programmes but was set to end in January 2021 while the incentive runs to 2047 [gao2020opportunity-f4, draft]."
+    capacity_requirements: "Low at entry; evaluation would need investment and outcome data no agency collects [gao2020opportunity-f3, draft]."
+    accountability: "Congress designated no agency with authority to collect data on, evaluate or report performance [gao2020opportunity-f1, draft]."
+    outcomes: "IRS did not know how much deferred gain had been invested as of July 2020 [gao2020opportunity-f2, draft]. Outcome data such as employment at zone businesses are not collected by any agency [gao2020opportunity-f3, draft]."
+    successes_failures: "Demonstrated (descriptive audit): an incentive can be designed so that it cannot be evaluated. The coordinating body was shorter-lived than the incentive it coordinated. Not demonstrated: any effect, positive or negative; absence of data is not evidence of ineffectiveness."
+    us_transferability: "Native US. A negative template for evaluation design in any NEIS place-based or tax-delivered instrument."
+    evidence_type: [descriptive]
+    source_study_ids: [gao2020opportunity]
+    source_finding_ids: [gao2020opportunity-f1, gao2020opportunity-f2, gao2020opportunity-f3, gao2020opportunity-f4]
+
+  - case_id: INST-030
+    arrangement: "Interagency joint offices and coordination agreements (Joint Office of Energy and Transportation; federal broadband agencies; overlapping DOE programmes)"
+    country: USA
+    governance_structure: "A joint DOE-DOT office providing technical assistance to state DOTs for NEVI and CFI; FHWA administers the funds under Title 23. Broadband: FCC, NTIA, USDA and Treasury coordinate through an information-sharing memorandum and a shared map."
+    implementing_agencies: ["Joint Office of Energy and Transportation", FHWA, "State DOTs", FCC, NTIA, USDA, Treasury, "DOE Smart Grid programme", ARPA-E]
+    decision_authority: "Funding authority stays with the parent agencies and states; the coordinating bodies advise and share data."
+    coordination_mechanism: "Joint office and technical assistance [gao2025electric-f4]; memorandum, regular meetings and shared maps for broadband [gao2025broadband-f2, draft]."
+    capacity_requirements: "Expertise pooled across energy and transport; state DOTs new to charging projects [gao2025electric-f4]."
+    accountability: "The Joint Office lacked measurable performance goals and FHWA had not fully defined goals for NEVI or any for CFI [gao2025electric-f2]."
+    outcomes: "The Joint Office followed leading collaboration practices and 16 of 23 stakeholders found it helpful (self-reported, not linked to deployment speed) [gao2025electric-f4], yet after three and a half years the $7.5bn programmes had 384 open ports and one state had finished its corridors [gao2025electric-f1]. Stakeholders cited constraints outside the office's control: Title 23 highway rules, transformer lead times up to two years, rural sites without power whose utility costs were ineligible, and the 20 percent match [gao2025electric-f3]. Funds were paused by executive order in January 2025 [gao2025electric-f5]. Broadband agencies followed two of eight leading practices fully and six partially, left key data terms undefined, and had no formal de-duplication process [gao2025broadband-f2, gao2025broadband-f3, draft]; the shared targeting map's accuracy had not been assessed [gao2025broadband-f1, draft]. DOE's Smart Grid and ARPA-E programmes funded similar storage work by one recipient without coordinated oversight [doeoig2013department-f3, draft]."
+    successes_failures: "Demonstrated (descriptive, source_checked for the Joint Office): good coordination process did not deliver where binding constraints (grid connection, equipment, the statutory chassis, matching funds) sat outside the coordinating bodies' authority. Documented coordination failures are mundane: undefined data terms, no de-duplication, no shared outcome goals. Not demonstrated: that a joint office changes outcomes relative to separate agencies; capacity and the 2025 political reversal are confounded."
+    us_transferability: "High (US). Coordination bodies need authority over, or an escalation route for, the binding constraint, and shared measurable goals."
+    evidence_type: [descriptive, qualitative_mechanism]
+    source_study_ids: [gao2025electric, gao2025broadband, doeoig2013department]
+    source_finding_ids: [gao2025electric-f1, gao2025electric-f2, gao2025electric-f3, gao2025electric-f4, gao2025electric-f5, gao2025broadband-f1, gao2025broadband-f2, gao2025broadband-f3, doeoig2013department-f3]
+
+  - case_id: INST-031
+    arrangement: "Stage-gated demonstration and grant management under a spend-quickly mandate (DOE Recovery Act CCS demonstrations and Smart Grid grants), with the historical record of large demonstrations"
+    country: USA
+    governance_structure: "DOE selected and negotiated cost-shared cooperative agreements with milestone phases; Recovery Act funds had to be obligated and spent on a deadline."
+    implementing_agencies: ["DOE Office of Fossil Energy", "DOE Smart Grid programme office", "Technical project officers"]
+    decision_authority: "DOE senior leadership could waive cost controls and down-selection [gao2021carbon-f3]."
+    coordination_mechanism: "Cooperative agreements with recipients; none across programmes (see INST-030)."
+    capacity_requirements: "Technical project officers able to monitor $100-200m awards; only 2 of 10 were trained and certified as DOE policy required [doeoig2012department-f2, draft]."
+    accountability: "Milestones and cost shares written in but relaxed or not enforced: cost controls were not applied to coal projects that missed key milestones and recipients' cost shares were cut, for example from 17 to 1 percent for FutureGen 2.0 [gao2021carbon-f3]; a 50 percent cost-share cap was breached [doeoig2012department-f1, draft]; expected sales proceeds were counted as cost share [doeoig2013department-f2, draft]."
+    outcomes: "Of eight coal CCS projects one was built and it halted in 2020 [gao2021carbon-f1, draft]; two of three industrial CCS projects were built and kept operating [gao2021carbon-f2]. About $472m went on design of four coal plants never built [gao2021carbon-f3]. DOE committed fully at selection with no down-selection and negotiated in under three months to spend funds quickly, which reduced its ability to identify risks [gao2021carbon-f4]. Officials attributed withdrawals mainly to cheap gas, failed carbon-market legislation, high costs and expiring funds [gao2021carbon-f5]. Questioned Smart Grid costs were about $12.3m [doeoig2013department-f1, draft]; one recipient stopped production of the units its award was built around [doeoig2013department-f4, draft]. Historically, 36 percent of 511 large energy demonstrations were cancelled [nemet2018valley-f1]; the public share (median 64 percent) had no identifiable determinants [nemet2018valley-f3]; performance data were unobtainable for a representative sample [nemet2018valley-f4]; no area built at commercial scale first, and gradual Danish wind upscaling beat MW-scale leaps elsewhere [nemet2018valley-f5]."
+    successes_failures: "Demonstrated (descriptive audits, mostly source_checked): a spend-quickly mandate removed the stage gates that limit losses, and milestone and cost-share conditions were only as good as their enforcement. Not demonstrated: that stage gates would have saved the coal projects; market conditions (gas prices, no carbon price) confound any institutional explanation [gao2021carbon-f5]. Industrial CCS fared better, which the record does not attribute to management."
+    us_transferability: "High; directly relevant to OCED (INST-016) and any NEIS demonstration-stage support."
+    evidence_type: [descriptive, qualitative_mechanism, synthesis]
+    source_study_ids: [gao2021carbon, doeoig2012department, doeoig2013department, nemet2018valley]
+    source_finding_ids: [gao2021carbon-f1, gao2021carbon-f2, gao2021carbon-f3, gao2021carbon-f4, gao2021carbon-f5, doeoig2012department-f1, doeoig2012department-f2, doeoig2013department-f1, doeoig2013department-f2, doeoig2013department-f4, nemet2018valley-f1, nemet2018valley-f3, nemet2018valley-f4, nemet2018valley-f5]
+
+  - case_id: INST-032
+    arrangement: "Government-industry research consortia (SEMATECH; Japanese government-sponsored research consortia; Japanese government-led chip consortia)"
+    country: USA
+    governance_structure: "SEMATECH: a government-co-funded consortium of large US-owned chipmakers from 1987, focused on generic process and equipment technology. Japan: ministry-sponsored consortia of competing firms with varying governance."
+    implementing_agencies: [SEMATECH, DARPA, "Japanese ministries (MITI and others)", "Member firms"]
+    decision_authority: "Members set the research agenda within the consortium; government co-funds."
+    coordination_mechanism: "Shared pre-competitive research among competitors."
+    capacity_requirements: "Not assessed; Branstetter and Sakakibara find design matters more than budget [branstetter2002research-f6]."
+    accountability: "Not assessed in the corpus."
+    outcomes: "SEMATECH members cut R&D intensity relative to non-members by about 1.0-1.8 points of sales (about $300m a year), consistent with sharing duplicated research rather than committing to extra high-spillover R&D, the stated case for subsidy [irwin1996high-f1, causal, draft]; members' return on sales rose 5-7 points [irwin1996high-f2, draft]; no detectable effect on investment or productivity [irwin1996high-f3, irwin1996high-f4, draft]. Japanese consortia raised participants' patenting by a small, persistent amount [branstetter2002research-f1, associational]; results rose with members' technological proximity [branstetter2002research-f3] and basic-research orientation, while centralised governance was not robustly related [branstetter2002research-f4]. Authors of a qualitative history attribute Japan's later chip decline mainly to over-coordination and over-standardisation in government-led consortia and joint foundries [negrine2025chips-f4, draft]."
+    successes_failures: "Demonstrated: consortia changed members' R&D and patenting modestly, and design (spillover potential, basic orientation) was associated with results more than money. Not demonstrated: competitiveness gains. The SEMATECH R&D cut can be read as efficient de-duplication or as public money substituting for private research; the study cannot separate them. Over-coordination as a cause of Japan's decline is the authors' interpretation, not a test; it concerns production coordination, not the research consortia Branstetter and Sakakibara study."
+    us_transferability: "High for pre-competitive research coordination (Manufacturing USA, NSTC-type bodies); low as evidence for government-led coordination of production."
+    evidence_type: [causal_quasi_experimental, associational, qualitative_mechanism]
+    source_study_ids: [irwin1996high, branstetter2002research, negrine2025chips]
+    source_finding_ids: [irwin1996high-f1, irwin1996high-f2, irwin1996high-f3, irwin1996high-f4, branstetter2002research-f1, branstetter2002research-f3, branstetter2002research-f4, branstetter2002research-f6, negrine2025chips-f4]
+
+  - case_id: INST-033
+    arrangement: "Conditional fab subsidies without independent appraisal (Japan: JASM in Kumamoto, Rapidus in Hokkaido)"
+    country: JPN
+    governance_structure: "METI subsidies to a TSMC-led joint venture with domestic anchor customers (JASM) and to a new national champion (Rapidus), with conditions on long-term domestic production, priority domestic supply in shortages and technology targets [negrine2025chips-f6, draft]."
+    implementing_agencies: [METI, "TSMC, Sony, Denso, Toyota (JASM)", Rapidus]
+    decision_authority: "Central government, firm by firm."
+    coordination_mechanism: "Anchor customers and supplier co-location for JASM; a government-funded consortium for Rapidus."
+    capacity_requirements: "Not assessed; Rapidus faces acute engineering shortages [negrine2025chips-f3, draft]."
+    accountability: "Published impact figures were commissioned by or coordinated with project stakeholders; no arm's-length cost-benefit analysis exists for either project [negrine2025chips-f5, draft]."
+    outcomes: "JASM built its first fab in under two years and drew suppliers to Kyushu [negrine2025chips-f1, draft], but expansions lagged on weak demand [negrine2025chips-f2, draft]. Rapidus is mostly government funded and has no anchor volume customer [negrine2025chips-f3, draft]."
+    successes_failures: "Descriptive and draft. Speed came with an allied incumbent and anchor customers; outcomes for the national-champion route are untested. The authors recommend matched private funding, staged milestone disbursement and KPI review [negrine2025chips-f6, draft, normative]."
+    us_transferability: "Moderate: comparable to CHIPS awards (INST-019). The transferable point is the absence of independent appraisal, not the subsidy design."
+    evidence_type: [descriptive, qualitative_mechanism]
+    source_study_ids: [negrine2025chips]
+    source_finding_ids: [negrine2025chips-f1, negrine2025chips-f2, negrine2025chips-f3, negrine2025chips-f5, negrine2025chips-f6]
+
+  - case_id: INST-034
+    arrangement: "Producer-led trade policy and the downstream-user counterweight (US-Japan Semiconductor Agreements, 1986-1996)"
+    country: USA
+    governance_structure: "USTR and Commerce negotiated managed-trade agreements (price floors, a foreign market-share target) at the request of the domestic chip industry association."
+    implementing_agencies: [USTR, "Department of Commerce", "Semiconductor Industry Association", "Computer makers' association"]
+    decision_authority: "Executive negotiators; the industry association held an effective veto over US positions [irwin1996trade-f5, draft]."
+    coordination_mechanism: "Direct industry-government consultation with one producer coalition, later joined by users."
+    capacity_requirements: "An independent government view of the wider economy; Commerce and USTR showed none [irwin1996trade-f5, draft]."
+    accountability: "None formal; the correction came from a countervailing interest group of chip users, which forced the price provisions out in 1991 [irwin1996trade-f3, draft]."
+    outcomes: "The 20 percent market-share target was met about a year late and then fell back [irwin1996trade-f1, draft]. The US industry was not revitalised: provisions bit on DRAMs most US firms had left, and US merchant share of the US market fell from about 83 to 70 percent in 1986-92 [irwin1996trade-f2, draft]. Restraint generated profits for Japanese producers acting collusively [irwin1996trade-f4, draft], and managed prices opened profitable entry for Taiwanese and Korean producers such as TSMC [bown2024semiconductors-f2, draft]."
+    successes_failures: "Demonstrated (qualitative history, draft): where the agency had no independent view, policy followed one producer coalition's request and benefited foreign rivals; users were the corrective. Not demonstrated: a counterfactual."
+    us_transferability: "High. A direct warning for producer-designed protection and for consultation that hears only one side of a value chain."
+    evidence_type: [descriptive, qualitative_mechanism]
+    source_study_ids: [irwin1996trade, bown2024semiconductors]
+    source_finding_ids: [irwin1996trade-f1, irwin1996trade-f2, irwin1996trade-f3, irwin1996trade-f4, irwin1996trade-f5, bown2024semiconductors-f2]
+
+  - case_id: INST-035
+    arrangement: "Deployment support without sectoral coordination (German solar: EEG feed-in tariffs, KfW loans, eastern regional grants)"
+    country: DEU
+    governance_structure: "Federal deployment law (EEG) plus KfW lending and regional investment grants; no body responsible for the manufacturing sector's adjustment."
+    implementing_agencies: ["Federal government (EEG)", KfW, "Eastern Lander", "EU (trade defence, 2013)"]
+    decision_authority: "Statutory tariffs for deployment; regional grant decisions for plants."
+    coordination_mechanism: "None for manufacturing; the coalition created by solar support split between manufacturers, installers, developers, equipment makers and green advocates [ergen2026industrial-f3]."
+    capacity_requirements: "Not assessed."
+    accountability: "Deployment ran two to three times above plan in 2008-2012, building about EUR 100bn of surcharge obligations [ergen2026industrial-f4]."
+    outcomes: "Clusters with about EUR 6.7bn of plant investment and 46,600 PV jobs by 2009 [ergen2026industrial-f1]; successive failures from 2010, leaving about 1.5 GWp of running cell capacity by 2012 [ergen2026industrial-f2]. Germany offered almost no protective, restructuring or supply-side measures during the price war; EU duties came in 2013 after most firms had failed [ergen2026industrial-f5]. Rate cuts after the overrun eroded the sector's legitimacy [ergen2026industrial-f4]."
+    successes_failures: "Demonstrated (descriptive and qualitative, source_checked; package-level): demand-side support built a manufacturing cluster it could not hold once foreign costs fell, and the political coalition behind deployment did not support manufacturing. Not demonstrated: that coordination or protection would have saved the industry, or at what cost."
+    us_transferability: "Moderate to high: relevant to the US split between deployment credits and manufacturing credits, and to coalition durability (INST-037)."
+    evidence_type: [descriptive, qualitative_mechanism]
+    source_study_ids: [ergen2026industrial]
+    source_finding_ids: [ergen2026industrial-f1, ergen2026industrial-f2, ergen2026industrial-f3, ergen2026industrial-f4, ergen2026industrial-f5]
+
+  - case_id: INST-036
+    arrangement: "Unplanned lapses of statutory support (US wind production tax credit 1999-2004; Export-Import Bank 2015)"
+    country: USA
+    governance_structure: "Short-dated statutory authority renewed by Congress, often late; ExIm's charter lapsed in 2015 and the later loss of a board quorum blocked large long-term deals until 2019 (study summary)."
+    implementing_agencies: [Congress, IRS, "Export-Import Bank of the United States"]
+    decision_authority: "Congress (renewal); the agencies cannot act during a lapse."
+    coordination_mechanism: "None."
+    capacity_requirements: "Low for the state; the cost falls on contracting parties who must price renewal risk."
+    accountability: "Not applicable."
+    outcomes: "Wind additions fell sharply in 2000, 2002 and 2004 when the PTC had lapsed or was renewed too late for a construction window, even though every lapse was later covered retroactively [barradale2010impact-f1, descriptive, draft]; renewal uncertainty stalled power purchase agreements because developers and utilities priced it differently [barradale2010impact-f2, qualitative, draft]. Surveyed professionals judged about a third of PTC-supported projects would proceed without it [barradale2010impact-f3, draft] and rated state RPS as the most durable policy [barradale2010impact-f4, draft]. After the ExIm lapse, exports of the ten most ExIm-dependent industries fell about 2.2-2.6 percent against synthetic controls, about 55 cents per dollar of lost support [kurban2022does-f1, causal], with large heterogeneity (aerospace showed no effect) [kurban2022does-f2]; support did not go mainly to financially constrained industries [kurban2022does-f3, associational]."
+    successes_failures: "First evidence in this module bearing on commitment: unplanned interruptions have short-run costs, measured causally for ExIm (where it is the effect of losing support, not of uncertainty as such) and descriptively for the PTC (where timing and contracting are the mechanism). Not demonstrated: that long-dated commitments raise investment beyond avoiding lapse costs."
+    us_transferability: "Native US. Supports pre-announced phase-downs over cliff-edge expiries; says nothing about whether sunset reviews discipline programmes."
+    evidence_type: [causal_quasi_experimental, descriptive, qualitative_mechanism, associational]
+    source_study_ids: [barradale2010impact, kurban2022does]
+    source_finding_ids: [barradale2010impact-f1, barradale2010impact-f2, barradale2010impact-f3, barradale2010impact-f4, kurban2022does-f1, kurban2022does-f2, kurban2022does-f3]
+
+  - case_id: INST-037
+    arrangement: "Selective reversal of the IRA in the 2025 reconciliation law, and the electoral return to local investment"
+    country: USA
+    governance_structure: "Statutory credits and grants enacted on a party-line vote, amended by a later party-line reconciliation law; competitive grants administered by Commerce."
+    implementing_agencies: [Congress, JCT, IRS, "Department of Commerce (EDA Tech Hubs)"]
+    decision_authority: "Congress; the executive for grant re-competition."
+    coordination_mechanism: "Not applicable."
+    capacity_requirements: "Not applicable."
+    accountability: "Electoral."
+    outcomes: "Reversal was selective. The clean vehicle credits ended about seven years early [buffie2025irab-f1, draft] and the new clean electricity credits were the main target [buffie2025iraa-f2, draft]; 45X survived with accelerated phase-outs for wind components and critical minerals and new foreign-entity rules [buffie2025iraa-f1, crs2026section-f4, draft]; the fully allocated $10bn 48C credit was left in place except that revoked credits cannot be reallocated [buffie2025iraa-f4, irs2025certifications-f2, draft], although only 13 allocated projects had been certified 18 months after allocation [irs2025certifications-f1, draft]; the nuclear production credit was kept and carbon sequestration made more generous [buffie2025iraa-f4, draft]. Six announced Tech Hubs implementation grants were not carried forward [crs2026tech-f2, draft]. Electoral evidence: instrumented IRA investment raised incumbents' vote swing in both parties, apparently through announcements [morton2026electoral-f1, morton2026electoral-f2, causal and associational, draft]; county-level announced investment had no detectable effect on Democratic two-party vote share [muller2025big-f1, causal, draft]; only two Republican House members opposed the 2025 repeal [morton2026electoral-f4, draft]; local losses moved votes five to 33 times more than the IRA gains [muller2025big-f3, synthesis, draft]."
+    successes_failures: "Descriptive, one episode: reversal fell hardest on open-ended consumer and deployment credits and least on allocated, firm-specific and manufacturing support favoured by the governing coalition. The reasons are not tested; that allocation or contracting causes durability is an inference. The two electoral studies measure different outcomes (incumbent swing in both parties versus Democratic two-party share), so they qualify rather than contradict each other; neither shows local investment protected the policy."
+    us_transferability: "Native US. Central to durability design for NEIS recommendations."
+    evidence_type: [descriptive, causal_quasi_experimental, associational, synthesis]
+    source_study_ids: [buffie2025iraa, buffie2025irab, crs2026section, irs2025certifications, crs2026tech, morton2026electoral, muller2025big]
+    source_finding_ids: [buffie2025iraa-f1, buffie2025iraa-f2, buffie2025iraa-f4, buffie2025irab-f1, crs2026section-f4, irs2025certifications-f1, irs2025certifications-f2, crs2026tech-f2, morton2026electoral-f1, morton2026electoral-f2, morton2026electoral-f4, muller2025big-f1, muller2025big-f3]
+
+  - case_id: INST-038
+    arrangement: "Competitive regional strategy grants (Build Back Better Regional Challenge; Tech Hubs)"
+    country: USA
+    governance_structure: "EDA ran staged competitions; regional coalitions wrote sector strategies (in effect regional roadmaps) and competed for implementation grants."
+    implementing_agencies: ["Economic Development Administration", "Regional coalitions"]
+    decision_authority: "EDA selection on submitted strategies."
+    coordination_mechanism: "Coalitions of local government, firms, universities and others; $500,000 planning grants to finalists."
+    capacity_requirements: "High for applicants: finalists built full strategies in weeks; the sprint significantly strained regional capacity and needed heavy technical assistance [parilla2022future-f1, draft]."
+    accountability: "Coalitions chose their own metrics, leaving no common outcome framework [parilla2022future-f4, draft]."
+    outcomes: "529 concept proposals; 60 finalists requested $4.3bn against a $1bn budget [parilla2022future-f1, draft]; federal funds were about 71 percent of requested budgets [parilla2022future-f2, draft]; only about a third of finalists set out strong equity strategies despite equity being the top priority [parilla2022future-f3, draft]. Tech Hubs received $623m of a $10bn authorisation (about 11 percent) [crs2026tech-f1, draft]."
+    successes_failures: "Descriptive, early. Competitions mobilised many regional strategies quickly, but the gap between authorisation and appropriation and the lack of common metrics limit what can be learned. No outcome evaluation exists in the corpus."
+    us_transferability: "Native US. The nearest corpus evidence on sector roadmaps written by public-private coalitions."
+    evidence_type: [descriptive]
+    source_study_ids: [parilla2022future, crs2026tech]
+    source_finding_ids: [parilla2022future-f1, parilla2022future-f2, parilla2022future-f3, parilla2022future-f4, crs2026tech-f1]
+
+  - case_id: INST-039
+    arrangement: "Advance market commitment with independent evaluation built in (Gavi pneumococcal vaccine AMC pilot)"
+    country: WLD
+    governance_structure: "Donors funded a subsidy for qualifying vaccines; UNICEF ran supply agreements; Gavi forecast demand; independent evaluations were commissioned in 2015 and 2021."
+    implementing_agencies: [Gavi, UNICEF, "Donor governments", GSK, Pfizer]
+    decision_authority: "Rules set ex ante (price and volume terms); UNICEF allocated supply agreements."
+    coordination_mechanism: "Long-term supply agreements with forecast volumes."
+    capacity_requirements: "Accurate demand forecasting; Gavi and UNICEF forecasts were structurally optimistic and imposed inventory costs on suppliers [dalberg2021gavi-f5, draft]."
+    accountability: "Two independent evaluations judged each stated objective [bcg2015advance-f1, dalberg2021gavi-f1, draft]."
+    outcomes: "Little or no acceleration of R&D [bcg2015advance-f1, dalberg2021gavi-f1, draft]; incumbents expanded capacity in response, partly as previously planned [bcg2015advance-f2, dalberg2021gavi-f2, draft]; holding back volume for a third supplier did not attract one and contributed to shortages [bcg2015advance-f3, draft]; price competition was weak because the subsidy was tied to volume, not price [dalberg2021gavi-f3, draft]; uptake was fast but not attributable to the AMC [bcg2015advance-f4, dalberg2021gavi-f4, draft]; legal structures and treasury arrangements added transaction costs [dalberg2021gavi-f5, draft]."
+    successes_failures: "Institutional point: independent evaluation against stated objectives was designed in, and it identified which design elements failed (volume-linked subsidy, forecasting credibility). Not a US or industrial case; the evaluations are descriptive and qualitative."
+    us_transferability: "Moderate: offtake and advance-purchase designs for critical minerals or clean products would face the same forecasting and price-competition issues."
+    evidence_type: [descriptive, qualitative_mechanism]
+    source_study_ids: [bcg2015advance, dalberg2021gavi]
+    source_finding_ids: [bcg2015advance-f1, bcg2015advance-f2, bcg2015advance-f3, bcg2015advance-f4, dalberg2021gavi-f1, dalberg2021gavi-f2, dalberg2021gavi-f3, dalberg2021gavi-f4, dalberg2021gavi-f5]
+
+  - case_id: INST-040
+    arrangement: "Individual bureaucrat capacity and rule-based preferences (Russian public procurement)"
+    country: RUS
+    governance_structure: "Decentralised public procurement by many organisations and individual procurement officers; a domestic-preference rule for pharmaceuticals."
+    implementing_agencies: ["Russian public procurement organisations and officers"]
+    decision_authority: "Individual procurers within organisations."
+    coordination_mechanism: "None."
+    capacity_requirements: "Varies by individual officer: officers and organisations jointly explain 39 percent of price variation for identical items, about half each [best2023individuals-f1, associational, draft]."
+    accountability: "Not assessed."
+    outcomes: "The preference raised the share of locally made winners with no detectable change in average prices [best2023individuals-f2, causal, draft]. Prices fell and participation rose mainly where buyers were ineffective; effective buyers saw little change or worse results, and the heterogeneity runs by individual officer, not by organisation [best2023individuals-f3, causal, draft]."
+    successes_failures: "Demonstrated (causal, draft, outside industrial policy): the effect of a simple rule depends on the capacity of the officials applying it, so the best design depends on capacity. Not demonstrated: the same interaction in industrial-policy programmes."
+    us_transferability: "Moderate: the design principle (rules where administrators are weak, discretion where strong) transfers; the setting does not."
+    evidence_type: [causal_quasi_experimental, associational]
+    source_study_ids: [best2023individuals]
+    source_finding_ids: [best2023individuals-f1, best2023individuals-f2, best2023individuals-f3]
+
+  - case_id: INST-041
+    arrangement: "Political connections in emergency capital allocation (US TARP Capital Purchase Program)"
+    country: USA
+    governance_structure: "Treasury allocated capital injections to applicant banks on regulators' recommendations."
+    implementing_agencies: [Treasury, "Bank regulators"]
+    decision_authority: "Discretionary approval against declared financial criteria."
+    coordination_mechanism: "Regulator recommendation to Treasury."
+    capacity_requirements: "Fast discretionary appraisal under crisis conditions."
+    accountability: "Declared criteria; approval decisions not published in detail."
+    outcomes: "Conditional on applying and on reported criteria, connected banks were more likely to be approved (about 6-9 points by connection type) [duchin2012politics-f1, associational, draft]; connections did not predict applying [duchin2012politics-f2, draft]; connected recipients later had lower returns and valuations [duchin2012politics-f3, draft]; approval also tracked size, age and profitability consistent with the mandate, so capture worked at the margin rather than replacing the criteria [duchin2012politics-f4, draft]."
+    successes_failures: "Associational, draft. Capture at the margin of a discretionary US programme, alongside mostly mandate-consistent selection."
+    us_transferability: "High as a US example of how discretionary selection is bent at the margin."
+    evidence_type: [associational]
+    source_study_ids: [duchin2012politics]
+    source_finding_ids: [duchin2012politics-f1, duchin2012politics-f2, duchin2012politics-f3, duchin2012politics-f4]
+
+  - case_id: INST-042
+    arrangement: "A sector strategy with targets, rules and funding set at EU level (EU renewable hydrogen strategy)"
+    country: EUU
+    governance_structure: "Commission strategy and targets; binding rules through delegated acts; funding through several EU programmes (Innovation Fund, Hydrogen Bank) plus national aid."
+    implementing_agencies: ["European Commission", "Member states", "Innovation Fund", "European Hydrogen Bank"]
+    decision_authority: "Commission for rules and EU funding; member states for national targets and aid."
+    coordination_mechanism: "Non-binding national targets not aligned with the EU target [eca2024eu-f1, draft]."
+    capacity_requirements: "A full overview of investment needs and public funding, which the Commission lacks [eca2024eu-f4, draft]."
+    accountability: "Court of Auditors review; rules adopted without prior impact assessment [eca2024eu-f3, draft]."
+    outcomes: "The 10 Mt target rested mainly on existing fossil hydrogen use and the 40 GW electrolyser target was taken from an industry lobby paper; the Court judges both unlikely to be met [eca2024eu-f1, draft]; mandated demand will not reach 10 Mt and advanced projects totalled about 2.7 Mt [eca2024eu-f2, draft]. Investors deferred decisions until the renewable-hydrogen definition was published [eca2024eu-f3, draft]. Industry faced many programmes with different rules; Innovation Fund calls took 13-14 months to decision, and the Hydrogen Bank had no committed budget beyond its first auction [eca2024eu-f4, draft]. The Commission had not used existing fora to plan electrolyser scale-up without new dependencies [eca2024eu-f5, draft]. The legal framework was mostly complete by 2024 [eca2024eu-f6, draft]."
+    successes_failures: "Descriptive audit. A roadmap whose targets came from industry advocacy, without a demand or cost basis, binding national targets or committed multi-year money; rule uncertainty delayed investment. Not demonstrated: what a better-founded roadmap would have achieved."
+    us_transferability: "High as a design warning for NEIS sector roadmaps and Strategic Sectoral Compacts: targets need an evidential basis, aligned funding and timely rules."
+    evidence_type: [descriptive, qualitative_mechanism]
+    source_study_ids: [eca2024eu]
+    source_finding_ids: [eca2024eu-f1, eca2024eu-f2, eca2024eu-f3, eca2024eu-f4, eca2024eu-f5, eca2024eu-f6]
+
+  - case_id: INST-043
+    arrangement: "Public green investment banks as builders of private-sector capacity (KfW, UK Green Investment Bank, Australia's CEFC)"
+    country: DEU
+    governance_structure: "State-owned lenders and investors; KfW on-lends concessional fixed-rate debt through local banks with standard risk profiles."
+    implementing_agencies: [KfW, "UK Green Investment Bank", "Clean Energy Finance Corporation (Australia)"]
+    decision_authority: "Bank boards under public mandates."
+    coordination_mechanism: "Co-lending with private banks; signalling project quality."
+    capacity_requirements: "In-house technical and credit expertise; the banks trained their own staff and the financial sector [geddes2018multiple-f1, draft]."
+    accountability: "Not assessed."
+    outcomes: "Interviewees describe roles beyond capital: training, signalling quality and creating a track record for first-of-a-kind projects [geddes2018multiple-f1, draft]; KfW lending familiarised German banks with solar risk until debt was plentiful [geddes2018multiple-f2, draft]; concessional rates later risked crowding out private lenders [geddes2018multiple-f3, draft]; CEFC debt did not address technology or revenue risk, and some developers needed equity it did not offer [geddes2018multiple-f4, draft]."
+    successes_failures: "Qualitative, interview-based, draft. A plausible mechanism (public lenders build private capacity, then should exit) with a documented exit problem. No counterfactual."
+    us_transferability: "Moderate: relevant to LPO (INST-008, INST-018) and state green banks; the exit problem is the transferable warning."
+    evidence_type: [qualitative_mechanism]
+    source_study_ids: [geddes2018multiple]
+    source_finding_ids: [geddes2018multiple-f1, geddes2018multiple-f2, geddes2018multiple-f3, geddes2018multiple-f4]
+
+  - case_id: INST-044
+    arrangement: "IRS implementation of new IRA credits: rule-making and the elective pay and transfer system"
+    country: USA
+    governance_structure: "Treasury and IRS Chief Counsel write rules after enactment; IRS built a pre-filing registration system for elective payment and credit transfer."
+    implementing_agencies: [IRS, "IRS Chief Counsel", Treasury]
+    decision_authority: "Treasury and IRS through guidance and regulations."
+    coordination_mechanism: "Public comments before rule-making."
+    capacity_requirements: "Rule-writing and new systems built within statutory start dates."
+    accountability: "TIGTA audits."
+    outcomes: "45X applied to components sold from January 2023, but proposed regulations came in December 2023, so firms claimed the first year without proposed rules [tigta2024review-f1, draft]. Chief Counsel had no written procedure for logging comments; about 9 percent of 924 45X comments were not transcribed and written consideration was documented for 38 percent of those transcribed [tigta2024review-f2, draft]. Within two years IRS revised 30 forms and launched a registration tool; over 1,700 entities had registered 62,500 properties by May 2024 [tigta2024inflation-f1, draft], but volumes on returns were too low to evaluate [tigta2024inflation-f2, draft] and the tool did not record credit amounts [tigta2024inflation-f3, draft]."
+    successes_failures: "Descriptive, draft. New delivery infrastructure was built fast; rules lagged the incentive by a year; public input was not systematically recorded. Not demonstrated: effects of the rule lag on investment."
+    us_transferability: "Native US. Relevant to public-private information exchange and to the time between enactment and usable rules."
+    evidence_type: [descriptive]
+    source_study_ids: [tigta2024review, tigta2024inflation]
+    source_finding_ids: [tigta2024review-f1, tigta2024review-f2, tigta2024inflation-f1, tigta2024inflation-f2, tigta2024inflation-f3]
+
+  - case_id: INST-045
+    arrangement: "Follow-up audit of a state nuclear programme: partial institutional learning (French EPR, Cour des comptes 2025)"
+    country: FRA
+    governance_structure: "State-controlled EDF builds and operates; government decides on new EPR2 build; the Court of Audit reviews and tracks its own 2020 recommendations."
+    implementing_agencies: [EDF, "French government", "Cour des comptes"]
+    decision_authority: "Government and EDF."
+    coordination_mechanism: "Governance reform after 2020 (see INST-021)."
+    capacity_requirements: "Design maturity and contracting capability; EPR2 design maturity was still insufficient [ccomptes2025filiere-f3, draft]."
+    accountability: "Court follow-up of 2020 recommendations: most applied at least in part, but not the key profitability recommendation; EDF contracts still lacked performance incentives [ccomptes2025filiere-f4, draft]."
+    outcomes: "Flamanville 3 came online 12 years late; its estimate rose from about EUR 3.3bn to 13.2bn (2015) and the court puts full cost with financing at EUR 20.4bn (2015) [ccomptes2025filiere-f1, draft]. EPR2 overnight cost rose about 30 percent in real terms during 2023 [ccomptes2025filiere-f3, draft]. The court warns accumulated risks could make EPR2 fail and recommends withholding the investment decision until financing and detailed design are settled [ccomptes2025filiere-f5, draft]."
+    successes_failures: "Descriptive, draft. An external review body with a follow-up mandate produced partial adaptation (governance, experience feedback, cost audits) but not on the binding issue (profitability and contracting). Shows review without enforcement power."
+    us_transferability: "Moderate: GAO and IGs play the same role with the same limits."
+    evidence_type: [descriptive, modelled, qualitative_mechanism]
+    source_study_ids: [ccomptes2025filiere]
+    source_finding_ids: [ccomptes2025filiere-f1, ccomptes2025filiere-f3, ccomptes2025filiere-f4, ccomptes2025filiere-f5]
+
+  - case_id: INST-046
+    arrangement: "A bespoke firm-specific deal versus an authorised market-wide programme (DoD-MP Materials price floor, equity and offtake, 2025)"
+    country: USA
+    governance_structure: "Department of Defense negotiated a package with one firm: a loan, preferred equity with warrants, a $110/kg NdPr price floor, and magnet-plant revenue support and offtake; no dedicated statutory programme."
+    implementing_agencies: ["Department of Defense", "MP Materials"]
+    decision_authority: "Executive, deal by deal."
+    coordination_mechanism: "Bilateral negotiation."
+    capacity_requirements: "Deal-making and price-risk underwriting inside a defence department."
+    accountability: "Not assessed."
+    outcomes: "Modelled NPV of federal support about $1.5bn (range $0.9-2.7bn), mostly the price floor [deese2026concentrating-f1, modelled, draft]; warrant value offsets a below-market equity purchase only because the share price doubled on the deal [deese2026concentrating-f2, modelled, draft]; support equals roughly 90 percent of capex, above the authors' rough benchmarks for CHIPS awards [deese2026concentrating-f3, modelled, draft]; China retains the ability to depress prices, shifting that cost to the US budget [deese2026concentrating-f4, draft]. The authors propose an authorised, market-wide price-insurance programme with competitive strike prices, volume caps, milestones, tapering, spending caps and termination standards [deese2026concentrating-f5, theory, draft]."
+    successes_failures: "Modelled and normative, draft. The deal concentrates price risk on the budget with one firm; the alternative programme design is a proposal with no evaluation."
+    us_transferability: "Native US. The clearest corpus contrast between bespoke executive deals and rule-set programmes for critical-minerals security."
+    evidence_type: [modelled, qualitative_mechanism, theoretical_mechanism]
+    source_study_ids: [deese2026concentrating]
+    source_finding_ids: [deese2026concentrating-f1, deese2026concentrating-f2, deese2026concentrating-f3, deese2026concentrating-f4, deese2026concentrating-f5]

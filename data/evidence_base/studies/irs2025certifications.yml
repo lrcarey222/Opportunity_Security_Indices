@@ -60,6 +60,7 @@ policy_cases:
     program: "Section 48C(e) Qualifying Advanced Energy Project Credit allocation programme, Round 1"
     legislation: ["IRA 48C"]
     instrument_ids: [investment_tax_credit, place_based_incentive]
+    primary_instrument: investment_tax_credit
     objective: "Support investment in clean-energy manufacturing, recycling, industrial decarbonisation and critical-material projects, with $4bn of the $10bn reserved for energy communities."
     rationales: [environmental_externalities, supply_chain_resilience, distributional_regional]
     rationale_evidence: "Not addressed; administrative notice."
@@ -84,6 +85,7 @@ policy_cases:
 
 findings:
   - finding_id: irs2025certifications-f1
+    instrument_attribution: primary
     policy_case_id: irs2025certifications-pc1
     research_question: "How fast do competitively allocated investment credits convert into verified projects?"
     pillar: tools
@@ -101,6 +103,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: irs2025certifications-f2
+    instrument_attribution: primary
     policy_case_id: irs2025certifications-pc1
     research_question: "Did later legislation change the durability of allocated credits?"
     pillar: institutions

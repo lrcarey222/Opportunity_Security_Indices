@@ -94,6 +94,7 @@ policy_cases:
 findings:
   - finding_id: coe1995international-f1
     policy_case_id: coe1995international-pc1
+    instrument_attribution: package
     research_question: "Is domestic R&D associated with national productivity?"
     pillar: institutions
     outcome_id: productivity
@@ -112,6 +113,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: could not check full text (journal paywalled; NBER site down). Claim matches the RePEc abstract; status left at abstract_reviewed."
   - finding_id: coe1995international-f2
     policy_case_id: coe1995international-pc1
+    instrument_attribution: package
     research_question: "Do R&D benefits cross borders through trade?"
     pillar: institutions
     outcome_id: cross_border_spillovers
@@ -130,6 +132,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: could not check full text (journal paywalled; NBER site down). Claim matches the RePEc abstract; status left at abstract_reviewed."
   - finding_id: coe1995international-f3
     policy_case_id: coe1995international-pc1
+    instrument_attribution: package
     research_question: "How are the benefits of large economies' R&D distributed across countries?"
     pillar: institutions
     outcome_id: gains_distribution_countries

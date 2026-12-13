@@ -81,6 +81,7 @@ policy_cases:
 
 findings:
   - finding_id: fuchs2010rethinking-f1
+    instrument_attribution: package
     policy_case_id: fuchs2010rethinking-pc1
     research_question: "What institutional practices let a small mission agency steer technology development without picking a single winner?"
     pillar: institutions
@@ -100,6 +101,7 @@ findings:
     verified_by: "ai_second_pass"
     check_note: "AI second-pass check 2026-12-09: confirmed at Section 6, manuscript pp. 40-43 (idea-seeking, seeding three or four competing ideas without choosing winners, convening communities, workshops, third-party validation, system-level view; Section 6 begins at the foot of p. 40)"
   - finding_id: fuchs2010rethinking-f2
+    instrument_attribution: package
     policy_case_id: fuchs2010rethinking-pc1
     research_question: "Do formal reforms to an innovation agency's rules destroy its capability?"
     pillar: institutions
@@ -117,6 +119,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: fuchs2010rethinking-f3
+    instrument_attribution: package
     policy_case_id: fuchs2010rethinking-pc1
     research_question: "How do eligibility and milestone rules change what an R&D agency coordinates?"
     pillar: institutions
@@ -134,6 +137,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: fuchs2010rethinking-f4
+    instrument_attribution: package
     policy_case_id: fuchs2010rethinking-pc1
     research_question: "Does mission-agency R&D translate into commercial capability?"
     pillar: institutions

@@ -141,6 +141,7 @@ policy_cases:
 findings:
   - finding_id: tavarez2026clean-f1
     policy_case_id: tavarez2026clean-pc1
+    instrument_attribution: package
     research_question: "Has total US clean investment been sustained after the 2025 changes to IRA credits?"
     pillar: tools
     outcome_id: capital_expenditure
@@ -158,6 +159,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: tavarez2026clean-f2
     policy_case_id: tavarez2026clean-pc1
+    instrument_attribution: package
     research_question: "Is clean manufacturing investment continuing, and in which technologies?"
     pillar: sectors
     outcome_id: capital_expenditure
@@ -192,6 +194,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: tavarez2026clean-f4
     policy_case_id: tavarez2026clean-pc3
+    instrument_attribution: package
     research_question: "Has clean electricity deployment held up under the new credit deadlines, and for which technologies?"
     pillar: sectors
     outcome_id: deployment
@@ -209,6 +212,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: tavarez2026clean-f5
     policy_case_id: tavarez2026clean-pc1
+    instrument_attribution: package
     research_question: "Is the pipeline of new projects being replenished or cancelled?"
     pillar: tools
     outcome_id: announced_investment

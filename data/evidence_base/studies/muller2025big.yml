@@ -93,6 +93,7 @@ policy_cases:
 
 findings:
   - finding_id: muller2025big-f1
+    instrument_attribution: package
     policy_case_id: muller2025big-pc1
     research_question: "Did hosting IRA-linked low-carbon investment raise local support for the incumbent pro-climate party?"
     pillar: institutions
@@ -110,6 +111,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: muller2025big-f2
+    instrument_attribution: package
     policy_case_id: muller2025big-pc1
     research_question: "Is the null electoral effect robust to design and geographic scale?"
     pillar: institutions
@@ -127,6 +129,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: muller2025big-f3
+    instrument_attribution: package
     policy_case_id: muller2025big-pc1
     research_question: "How does any electoral gain from new green investment compare with the electoral cost of local industrial losses?"
     pillar: institutions

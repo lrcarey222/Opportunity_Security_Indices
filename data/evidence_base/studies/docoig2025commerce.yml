@@ -115,6 +115,7 @@ policy_cases:
 findings:
   - finding_id: docoig2025commerce-f1
     policy_case_id: docoig2025commerce-pc1
+    instrument_attribution: package
     research_question: "How far had CHIPS incentive award-making progressed by January 2025?"
     pillar: institutions
     outcome_id: state_capacity
@@ -133,6 +134,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: docoig2025commerce-f2
     policy_case_id: docoig2025commerce-pc1
+    instrument_attribution: package
     research_question: "Did support reach smaller supply-chain suppliers?"
     pillar: tools
     outcome_id: supplier_capability
@@ -150,6 +152,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: docoig2025commerce-f3
     policy_case_id: docoig2025commerce-pc2
+    instrument_attribution: package
     research_question: "How was CHIPS R&D funding committed?"
     pillar: institutions
     outcome_id: government_expenditure
@@ -167,6 +170,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: docoig2025commerce-f4
     policy_case_id: docoig2025commerce-pc1
+    instrument_attribution: package
     research_question: "What institutional risks did oversight identify?"
     pillar: institutions
     outcome_id: state_capacity

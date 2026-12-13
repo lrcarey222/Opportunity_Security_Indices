@@ -84,6 +84,7 @@ policy_cases:
 findings:
   - finding_id: deleidi2020neither-f1
     policy_case_id: deleidi2020neither-pc1
+    instrument_attribution: package
     research_question: "Does public direct investment crowd private clean-energy investment in or out?"
     pillar: tools
     outcome_id: private_finance_mobilized
@@ -101,6 +102,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: deleidi2020neither-f2
     policy_case_id: deleidi2020neither-pc1
+    instrument_attribution: package
     research_question: "Which deployment instruments are most associated with private renewable investment?"
     pillar: tools
     outcome_id: private_finance_mobilized
@@ -118,6 +120,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: deleidi2020neither-f3
     policy_case_id: deleidi2020neither-pc1
+    instrument_attribution: package
     research_question: "Do regulatory standards and the cost of capital move private renewable investment?"
     pillar: tools
     outcome_id: private_finance_mobilized
@@ -135,6 +138,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: deleidi2020neither-f4
     policy_case_id: deleidi2020neither-pc1
+    instrument_attribution: package
     research_question: "Does discretionary public finance require institutional capacity?"
     pillar: institutions
     outcome_id: state_capacity

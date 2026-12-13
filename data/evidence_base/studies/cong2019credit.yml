@@ -68,6 +68,7 @@ policy_cases:
     program: "China 2009-2010 credit expansion under the economic stimulus plan (lower reserve requirements and benchmark lending rates; bank lending push)"
     legislation: []
     instrument_ids: [concessional_loan, horizontal_policy_reference]
+    primary_instrument: concessional_loan
     objective: "Sustain growth and employment through the global financial crisis by expanding bank credit to the real economy."
     rationales: [none_identified]
     rationale_evidence: "Macroeconomic stabilisation, not a market-failure rationale; the study evaluates allocation, not the rationale."
@@ -93,6 +94,7 @@ policy_cases:
 findings:
   - finding_id: cong2019credit-f1
     policy_case_id: cong2019credit-pc1
+    instrument_attribution: primary
     research_question: "Did the stimulus credit supply raise firm borrowing, investment and employment?"
     pillar: tools
     outcome_id: capital_expenditure
@@ -110,6 +112,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: cong2019credit-f2
     policy_case_id: cong2019credit-pc1
+    instrument_attribution: primary
     research_question: "Does state-directed credit expansion flow to productive firms or to state-connected firms?"
     pillar: institutions
     outcome_id: capture_rent_seeking
@@ -127,6 +130,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: cong2019credit-f3
     policy_case_id: cong2019credit-pc1
+    instrument_attribution: primary
     research_question: "Did the stimulus reverse China's pre-2008 reallocation of capital toward productive private firms, and persistently?"
     pillar: tools
     outcome_id: productivity
@@ -144,6 +148,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: cong2019credit-f4
     policy_case_id: cong2019credit-pc1
+    instrument_attribution: primary
     research_question: "Is the preference for state-connected borrowers explained by state ownership of banks or by implicit guarantees?"
     pillar: institutions
     outcome_id: public_financial_exposure

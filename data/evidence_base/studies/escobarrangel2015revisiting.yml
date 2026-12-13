@@ -93,6 +93,7 @@ policy_cases:
 findings:
   - finding_id: escobarrangel2015revisiting-f1
     policy_case_id: escobarrangel2015revisiting-pc1
+    instrument_attribution: package
     research_question: "How severe was construction cost escalation in the most standardised national nuclear programme?"
     pillar: sectors
     outcome_id: unit_cost
@@ -112,6 +113,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 2, p. 4 (8.97 vs 3.76 percent a year) and Conclusion pp. 15-16 (factor 3.5 vs about 1.5)"
   - finding_id: escobarrangel2015revisiting-f2
     policy_case_id: escobarrangel2015revisiting-pc1
+    instrument_attribution: package
     research_question: "Did scale-up and cumulative programme experience lower nuclear construction costs?"
     pillar: sectors
     outcome_id: unit_cost
@@ -131,6 +133,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 6, p. 14 (Ln Cap 1.050, EXPI 0.012, both p<0.01) and text pp. 14-15 (scale-up and overall experience did not reduce cost)"
   - finding_id: escobarrangel2015revisiting-f3
     policy_case_id: escobarrangel2015revisiting-pc1
+    instrument_attribution: package
     research_question: "Does learning occur within standardised reactor series?"
     pillar: sectors
     outcome_id: unit_cost
@@ -150,6 +153,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 6, p. 14 (EXPP -0.005, p=0.040; EXPT -0.006, p=0.013) and text p. 15 (learning from standardisation)"
   - finding_id: escobarrangel2015revisiting-f4
     policy_case_id: escobarrangel2015revisiting-pc1
+    instrument_attribution: package
     research_question: "Do safety improvements contribute to nuclear construction cost escalation?"
     pillar: sectors
     outcome_id: unit_cost

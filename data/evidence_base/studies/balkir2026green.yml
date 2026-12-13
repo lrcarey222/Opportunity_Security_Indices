@@ -57,6 +57,7 @@ policy_cases:
     program: "IRA Energy Community bonus (statistical-area category) for ITC/PTC renewable projects"
     legislation: ["IRA 45 energy community bonus", "IRA 48 energy community bonus"]
     instrument_ids: [place_based_incentive, investment_tax_credit, production_tax_credit]
+    primary_instrument: place_based_incentive
     objective: "Encourage renewable investment in fossil-reliant communities."
     rationales: [distributional_regional, environmental_externalities]
     rationale_evidence: "Assumed from the legislation."
@@ -82,6 +83,7 @@ policy_cases:
 findings:
   - finding_id: balkir2026green-f1
     policy_case_id: balkir2026green-pc1
+    instrument_attribution: primary
     research_question: "Did the place-based bonus raise realised renewable investment?"
     pillar: tools
     outcome_id: deployment
@@ -101,6 +103,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.3.2, p. 12 (roughly 33 percent, 82 MW) and Table 3 Panel A col. 2, p. 25 (0.29, SE 0.12; EC mean 248 MW); onset within four months per Introduction p. 3"
   - finding_id: balkir2026green-f2
     policy_case_id: balkir2026green-pc1
+    instrument_attribution: primary
     research_question: "Did the bonus raise renewable generation?"
     pillar: tools
     outcome_id: production
@@ -120,6 +123,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.3.1, p. 11 (31 percent, about 159,300 MWh, no significant pre-2023 differences, responses concentrated in 2023-2024, elasticity 6.11) and Table 3 Panel B col. 2, p. 25; the conclusion p. 17 does transpose the PTC/ITC elasticity labels"
   - finding_id: balkir2026green-f3
     policy_case_id: balkir2026green-pc1
+    instrument_attribution: primary
     research_question: "How much of the subsidised investment was additional?"
     pillar: tools
     outcome_id: investment_additionality
@@ -138,6 +142,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: numbers confirmed at Section 4.3.2, p. 12 and Introduction p. 3, but the direction was overstated. The author reports the unplanned response as a statistically and economically significant 11 percent increase, and does not say the bonus mainly paid for projects coming anyway. effect_sign changed from decrease to increase, assessment from adverse to mixed, principal_result reworded."
   - finding_id: balkir2026green-f4
     policy_case_id: balkir2026green-pc1
+    instrument_attribution: primary
     research_question: "Do place-based deployment subsidies create local labour-market benefits?"
     pillar: tools
     outcome_id: earnings
@@ -155,6 +160,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: balkir2026green-f5
     policy_case_id: balkir2026green-pc1
+    instrument_attribution: primary
     research_question: "Does place-based green industrial policy build political support?"
     pillar: institutions
     outcome_id: policy_durability

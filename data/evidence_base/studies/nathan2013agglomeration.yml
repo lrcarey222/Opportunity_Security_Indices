@@ -69,6 +69,7 @@ policy_cases:
     program: "Porter-style cluster policies (cluster upgrading and cluster creation) in Europe and the US, as reviewed"
     legislation: []
     instrument_ids: [cluster_coordination, regional_development_program]
+    primary_instrument: cluster_coordination
     objective: "Raise cluster size and competitiveness"
     rationales: [coordination_failure, knowledge_spillovers]
     rationale_evidence: "The authors argue the rationale is weakly established: cluster mechanisms are vague and rarely modelled empirically."
@@ -119,6 +120,7 @@ policy_cases:
 findings:
   - finding_id: nathan2013agglomeration-f1
     policy_case_id: nathan2013agglomeration-pc1
+    instrument_attribution: primary
     research_question: "Do place-based cluster policies create or strengthen competitive clusters?"
     pillar: tools
     outcome_id: competitiveness
@@ -136,6 +138,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: nathan2013agglomeration-f2
     policy_case_id: nathan2013agglomeration-pc1
+    instrument_attribution: package
     research_question: "Where cluster policies show gains, are they additional and worth the cost?"
     pillar: tools
     outcome_id: investment_additionality
@@ -153,6 +156,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: nathan2013agglomeration-f3
     policy_case_id: nathan2013agglomeration-pc2
+    instrument_attribution: package
     research_question: "What design and governance failures undermine place-based cluster initiatives?"
     pillar: institutions
     outcome_id: land_housing_costs
@@ -170,6 +174,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: nathan2013agglomeration-f4
     policy_case_id: nathan2013agglomeration-pc1
+    instrument_attribution: package
     research_question: "What place-sensitive approach is better supported than cluster policy?"
     pillar: institutions
     outcome_id: productivity

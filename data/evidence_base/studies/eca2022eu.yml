@@ -33,7 +33,7 @@ study:
     - "https://www.eca.europa.eu/Lists/ECADocuments/SR22_19/SR_EU_COVID_vaccine_procurement_EN.pdf"
     - "https://www.eca.europa.eu/Lists/ECADocuments/INSR22_19/INSR_EU_COVID_vaccine_procurement_EN.pdf"
   review_status: draft_extraction
-  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via web search (ECA site). Read the English special report PDF: executive summary, paragraphs 51-53 and 57-71, Figure 8 and conclusions (paras 72-78). Page numbers are the report's printed page numbers."}
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via web search (ECA site). Read the English special report PDF: executive summary, paragraphs 51-53 and 57-71, Figure 8 and conclusions (paras 72-78). Page numbers are the report's printed page numbers. Attribution audit 2026-12-12: removed export_control from pc1 instrument_ids; the 2021 export authorisation scheme is a complementary policy (listed in complementary_policies), not part of the evaluated procurement, and no finding assesses it."}
 
 quality:
   assessed_by: ai_provisional
@@ -66,7 +66,7 @@ quality:
 policy_cases:
   - policy_case_id: eca2022eu-pc1
     program: "EU Vaccines Strategy: centralised procurement of COVID-19 vaccines by the Commission on behalf of Member States (advance purchase agreements and purchase agreements, 2020-2021)"
-    instrument_ids: [joint_procurement, advance_market_commitment, demand_aggregation, export_control]
+    instrument_ids: [joint_procurement, advance_market_commitment, demand_aggregation]
     objective: "Secure sufficient, timely vaccine supplies for all Member States and support EU production"
     rationales: [coordination_failure, supply_chain_resilience]
     rationale_evidence: "Commission strategy argued pooling hedges bets, shares risk and achieves economies of scale; the audit does not test this against national procurement."
@@ -91,6 +91,7 @@ policy_cases:
 
 findings:
   - finding_id: eca2022eu-f1
+    instrument_attribution: package
     policy_case_id: eca2022eu-pc1
     research_question: "Can joint procurement among partners secure supply of a strategic good in a crisis?"
     pillar: institutions
@@ -111,6 +112,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Executive summary II, p. 4 (nearly 952 million doses, 80% of adults fully vaccinated); para 69, p. 38; para 73, p. 40"
   - finding_id: eca2022eu-f2
+    instrument_attribution: package
     policy_case_id: eca2022eu-pc1
     research_question: "Did joint procurement diversify supply?"
     pillar: tools
@@ -130,6 +132,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at para 51, p. 30 (eight candidates, four technologies); para 53, p. 32; Figure 8, p. 31; para 75, p. 40"
   - finding_id: eca2022eu-f3
+    instrument_attribution: package
     policy_case_id: eca2022eu-pc1
     research_question: "Did joint procurement protect members from supply disruption?"
     pillar: tools
@@ -149,6 +152,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at paras 57-59, pp. 34-35 (AstraZeneca and Janssen each delivered a third by end-June 2021); para 74, p. 40; Figure 4, p. 16"
   - finding_id: eca2022eu-f4
+    instrument_attribution: package
     policy_case_id: eca2022eu-pc1
     research_question: "Does contract design give a joint purchaser leverage over suppliers?"
     pillar: institutions
@@ -169,6 +173,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at para 58, p. 34; para 76, p. 40; para 77, p. 41; JNT excluded from preliminary Pfizer/BioNTech negotiations at para 48, p. 29"
   - finding_id: eca2022eu-f5
+    instrument_attribution: package
     policy_case_id: eca2022eu-pc1
     research_question: "Was joint procurement coordinated with industrial capacity building?"
     pillar: tools
@@ -187,6 +192,7 @@ findings:
     verification_status: draft_extraction
     check_note: "AI second-pass check 2026-12-09: principal_result corrected: para 63 (p. 37) says the detailed TFIS assessments of four manufacturers finished days before signature; the 'not analysed until after most contracts' wording is para 77 (p. 41). Rest confirmed at paras 62-68, pp. 36-38."
   - finding_id: eca2022eu-f6
+    instrument_attribution: package
     policy_case_id: eca2022eu-pc1
     research_question: "Do joint procurement institutions learn from performance?"
     pillar: institutions

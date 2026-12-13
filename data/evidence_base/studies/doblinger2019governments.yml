@@ -97,6 +97,7 @@ policy_cases:
 findings:
   - finding_id: doblinger2019governments-f1
     policy_case_id: doblinger2019governments-pc1
+    instrument_attribution: package
     research_question: "Are government technology partnerships associated with more start-up innovation?"
     pillar: tools
     outcome_id: patenting
@@ -114,6 +115,7 @@ findings:
     verification_status: abstract_reviewed
   - finding_id: doblinger2019governments-f2
     policy_case_id: doblinger2019governments-pc1
+    instrument_attribution: package
     research_question: "Do government partnerships help start-ups attract private finance?"
     pillar: tools
     outcome_id: private_finance_mobilized

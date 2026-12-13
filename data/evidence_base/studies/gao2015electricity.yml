@@ -115,6 +115,7 @@ policy_cases:
 
 findings:
   - finding_id: gao2015electricity-f1
+    instrument_attribution: package
     policy_case_id: gao2015electricity-pc1
     research_question: "Can the additionality and cost-effectiveness of US production and investment tax credits be evaluated?"
     pillar: institutions
@@ -149,6 +150,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: gao2015electricity-f3
+    instrument_attribution: package
     policy_case_id: gao2015electricity-pc1
     research_question: "How pivotal are the credits for the viability of renewable projects?"
     pillar: tools
@@ -166,6 +168,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: gao2015electricity-f4
+    instrument_attribution: package
     policy_case_id: gao2015electricity-pc1
     research_question: "Who captures the value of production and investment credits?"
     pillar: tools
@@ -183,6 +186,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: gao2015electricity-f5
+    instrument_attribution: package
     policy_case_id: gao2015electricity-pc1
     research_question: "Do federal credits depend on state demand policies to drive deployment?"
     pillar: tools

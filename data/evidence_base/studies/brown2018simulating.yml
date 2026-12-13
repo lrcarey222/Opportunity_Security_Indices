@@ -71,6 +71,7 @@ policy_cases:
     program: "Chinese rare earth supply-side policies (simulated): State Reserve Bureau stockpiling of Nd or Dy, environmental tax on legal production, higher recovery rates, with and without the production quota"
     legislation: []
     instrument_ids: [strategic_stockpile, sectoral_policy_package]
+    primary_instrument: strategic_stockpile
     objective: "Support prices of strategic elements, curb environmental damage and consolidate legal Chinese rare earth production"
     rationales: [environmental_externalities, supply_chain_resilience]
     rationale_evidence: "Policies taken as given; the study models effects, not rationale."
@@ -95,6 +96,7 @@ policy_cases:
 
 findings:
   - finding_id: brown2018simulating-f1
+    instrument_attribution: primary
     policy_case_id: brown2018simulating-pc1
     research_question: "Can stockpiling one rare earth support its price without side effects on co-produced elements?"
     pillar: sectors
@@ -112,6 +114,7 @@ findings:
     relevance: medium
     verification_status: abstract_reviewed
   - finding_id: brown2018simulating-f2
+    instrument_attribution: package
     policy_case_id: brown2018simulating-pc1
     research_question: "Does restraining legal Chinese production shift supply to other producers?"
     pillar: sectors
@@ -129,6 +132,7 @@ findings:
     relevance: medium
     verification_status: abstract_reviewed
   - finding_id: brown2018simulating-f3
+    instrument_attribution: package
     policy_case_id: brown2018simulating-pc1
     research_question: "Do efficiency gains at legal Chinese producers squeeze out non-Chinese supply?"
     pillar: sectors
@@ -146,6 +150,7 @@ findings:
     relevance: medium
     verification_status: abstract_reviewed
   - finding_id: brown2018simulating-f4
+    instrument_attribution: package
     policy_case_id: brown2018simulating-pc1
     research_question: "Does illegal supply limit the dominant producer's control over the market?"
     pillar: sectors

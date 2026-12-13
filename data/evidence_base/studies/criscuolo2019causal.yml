@@ -33,7 +33,7 @@ study:
   full_text_availability: open_access
   sources_consulted: ["https://api.crossref.org/works?query.bibliographic=Some+Causal+Effects+of+an+Industrial+Policy", "https://api.openalex.org/works/doi:10.1257/aer.20160034", "https://eprints.lse.ac.uk/88837/1/Overman__some-causal-effects.pdf"]
   review_status: draft_extraction
-  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and OpenAlex. Read the LSE author accepted manuscript (2018), which may differ slightly from the AER typeset version: abstract, introduction, Section VI.D, Tables 4, 10, 11. Page numbers are the manuscript's printed page numbers, not AER pages."}
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref and OpenAlex. Read the LSE author accepted manuscript (2018), which may differ slightly from the AER typeset version: abstract, introduction, Section VI.D, Tables 4, 10, 11. Page numbers are the manuscript's printed page numbers, not AER pages. Attribution audit 2026-12-12: removed regional_development_program from pc1 instrument_ids; RSA is a single discretionary capital-grant scheme in assisted areas (place-based incentive), not a multi-instrument regional programme."}
 
 quality:
   assessed_by: ai_provisional
@@ -66,7 +66,8 @@ quality:
 policy_cases:
   - policy_case_id: criscuolo2019causal-pc1
     program: "Regional Selective Assistance (UK)"
-    instrument_ids: [capital_grant, place_based_incentive, regional_development_program]
+    instrument_ids: [capital_grant, place_based_incentive]
+    primary_instrument: place_based_incentive
     objective: "Create and safeguard manufacturing jobs in economically disadvantaged areas through investment subsidies."
     rationales: [distributional_regional]
     rationale_evidence: "Assumes a regional distributional rationale; the study does not establish a market failure but shows the programme targets areas that would otherwise decline."
@@ -91,6 +92,7 @@ policy_cases:
 
 findings:
   - finding_id: criscuolo2019causal-f1
+    instrument_attribution: primary
     policy_case_id: criscuolo2019causal-pc1
     research_question: "Do place-based capital grants raise manufacturing employment in eligible areas?"
     pillar: tools
@@ -110,6 +112,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 panels A-C (p. 42), text p. 19 and introduction (10 percent, unemployment down, non-manufacturing 0.177 (0.161), no large neighbour displacement)."
   - finding_id: criscuolo2019causal-f2
+    instrument_attribution: primary
     policy_case_id: criscuolo2019causal-pc1
     research_question: "Does subsidy additionality differ by firm size?"
     pillar: tools
@@ -128,6 +131,7 @@ findings:
     verification_status: draft_extraction
     check_note: "AI second-pass check 2026-12-09: estimates confirmed at Table 10 (p. 48). Corrected the design note: the authors suggest, without testing, that large firms game the system; deadweight is not established."
   - finding_id: criscuolo2019causal-f3
+    instrument_attribution: primary
     policy_case_id: criscuolo2019causal-pc1
     research_question: "Do capital subsidies raise firm investment and output?"
     pillar: tools
@@ -147,6 +151,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 11 panels B-D col. 4 (p. 49): employment 0.564, investment 1.668, output 0.399."
   - finding_id: criscuolo2019causal-f4
+    instrument_attribution: primary
     policy_case_id: criscuolo2019causal-pc1
     research_question: "Do capital subsidies raise firm productivity?"
     pillar: tools
@@ -166,6 +171,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 11 panel E (p. 49) and introduction (no additional productivity effects)."
   - finding_id: criscuolo2019causal-f5
+    instrument_attribution: primary
     policy_case_id: criscuolo2019causal-pc1
     research_question: "What is the fiscal cost per job of place-based capital grants?"
     pillar: tools

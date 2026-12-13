@@ -90,6 +90,7 @@ policy_cases:
 
 findings:
   - finding_id: shi2026financing-f1
+    instrument_attribution: package
     policy_case_id: shi2026financing-pc1
     research_question: "Did the IRA expand credit to firms exposed to its incentives?"
     pillar: tools
@@ -107,6 +108,7 @@ findings:
     relevance: medium
     verification_status: abstract_reviewed
   - finding_id: shi2026financing-f2
+    instrument_attribution: package
     policy_case_id: shi2026financing-pc1
     research_question: "Did private credit transmit the IRA through new lending or through cheaper credit to incumbents?"
     pillar: tools

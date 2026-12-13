@@ -91,6 +91,7 @@ policy_cases:
 findings:
   - finding_id: gao2005government-f1
     policy_case_id: gao2005government-pc1
+    instrument_attribution: package
     research_question: "How large is the commitment of federal support delivered through the tax code?"
     pillar: institutions
     outcome_id: tax_expenditure
@@ -108,6 +109,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gao2005government-f2
     policy_case_id: gao2005government-pc1
+    instrument_attribution: package
     research_question: "Are tax-based subsidies reviewed for performance like spending programmes?"
     pillar: institutions
     outcome_id: state_capacity
@@ -125,6 +127,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gao2005government-f3
     policy_case_id: gao2005government-pc1
+    instrument_attribution: package
     research_question: "Was there executive-branch willingness to build a tax expenditure evaluation framework?"
     pillar: institutions
     outcome_id: state_capacity
@@ -142,6 +145,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gao2005government-f4
     policy_case_id: gao2005government-pc1
+    instrument_attribution: package
     research_question: "Is there evidence that tax expenditures are efficient and effective?"
     pillar: tools
     outcome_id: social_return

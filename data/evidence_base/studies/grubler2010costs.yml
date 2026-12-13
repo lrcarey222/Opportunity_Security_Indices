@@ -82,6 +82,7 @@ policy_cases:
 findings:
   - finding_id: grubler2010costs-f1
     policy_case_id: grubler2010costs-pc1
+    instrument_attribution: package
     research_question: "Can centralised state institutions deliver rapid deployment of a complex strategic technology?"
     pillar: institutions
     outcome_id: deployment
@@ -101,6 +102,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section 6, IR-09-036 pp. 30-31 (76 percent of electricity, 50 GW within 10 years, construction times faster than US or Germany, complete national equipment industry and fuel cycle; centralised decisions, standardisation and EDF)"
   - finding_id: grubler2010costs-f2
     policy_case_id: grubler2010costs-pc1
+    instrument_attribution: package
     research_question: "Does deployment scale-up produce learning-by-doing cost declines in large, complex technologies?"
     pillar: sectors
     outcome_id: cost_per_unit_capacity
@@ -120,6 +122,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.3.2, IR-09-036 pp. 25-26 (4,200 to 7,000 FF98/kW 1974-1984, 10,000 by 1990, 14,500 for N4; factor 3.4-3.5; all scenarios factor 3 to 4.2)"
   - finding_id: grubler2010costs-f3
     policy_case_id: grubler2010costs-pc1
+    instrument_attribution: package
     research_question: "How do institutional interests within a state-led programme shape cost outcomes?"
     pillar: institutions
     outcome_id: learning
@@ -138,6 +141,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: softened. At IR-09-036 pp. 27-28 the author says these drivers 'need to be analyzed as primary causes' and that the reasons 'await further detailed research'; the earlier wording ('attributes the escalation mainly to') was stronger than the text."
   - finding_id: grubler2010costs-f4
     policy_case_id: grubler2010costs-pc1
+    instrument_attribution: package
     research_question: "Do state institutions provide accurate cost feedback on strategic programmes?"
     pillar: institutions
     outcome_id: state_capacity

@@ -90,6 +90,7 @@ policy_cases:
 findings:
   - finding_id: helveston2022quantifying-f1
     policy_case_id: helveston2022quantifying-pc1
+    instrument_attribution: package
     research_question: "How much did globalised PV supply chains lower costs relative to national supply?"
     pillar: tools
     outcome_id: consumer_prices
@@ -109,6 +110,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Results pp. 4-5 (54, 83 and 107 percent higher 2020 prices; 67 billion USD, 95% CI 50-84) after a ten-year gradual transition"
   - finding_id: helveston2022quantifying-f2
     policy_case_id: helveston2022quantifying-pc1
+    instrument_attribution: package
     research_question: "What would onshoring cost going forward?"
     pillar: tools
     outcome_id: consumer_prices
@@ -128,6 +130,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Results p. 6 (2030 prices about 20 percent higher under National Trends, 25 percent under Sustainable Development; 15 (13-16) and 36 (33-39) billion USD)"
   - finding_id: helveston2022quantifying-f3
     policy_case_id: helveston2022quantifying-pc1
+    instrument_attribution: package
     research_question: "Are the costs of onshoring overstated if domestic producers could reach scale?"
     pillar: tools
     outcome_id: unit_cost
@@ -145,6 +148,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: helveston2022quantifying-f4
     policy_case_id: helveston2022quantifying-pc1
+    instrument_attribution: package
     research_question: "How fast do module prices fall with cumulative deployment in each country?"
     pillar: sectors
     outcome_id: learning

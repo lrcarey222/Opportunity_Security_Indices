@@ -68,6 +68,7 @@ policy_cases:
     program: "IRA Energy Community bonus on the clean electricity investment and production tax credits"
     legislation: ["IRA Energy Community bonus (45/45Y/48/48E)"]
     instrument_ids: [place_based_incentive, investment_tax_credit, production_tax_credit]
+    primary_instrument: place_based_incentive
     objective: "Shift clean energy investment toward communities historically reliant on fossil fuel employment"
     rationales: [distributional_regional, environmental_externalities]
     rationale_evidence: "Stated distributional objective; no market failure examined."
@@ -118,6 +119,7 @@ policy_cases:
 findings:
   - finding_id: vannostrand2023inflation-f1
     policy_case_id: vannostrand2023inflation-pc1
+    instrument_attribution: primary
     research_question: "Did the Energy Community bonus shift clean electricity investment toward fossil-fuel communities?"
     pillar: tools
     outcome_id: announced_investment

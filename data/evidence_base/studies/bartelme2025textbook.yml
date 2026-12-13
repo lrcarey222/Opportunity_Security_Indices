@@ -94,6 +94,7 @@ policy_cases:
 
 findings:
   - finding_id: bartelme2025textbook-f1
+    instrument_attribution: package
     policy_case_id: bartelme2025textbook-pc1
     research_question: "Are there external economies of scale in manufacturing sectors that justify targeting?"
     pillar: sectors
@@ -113,6 +114,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at introduction p. 1530 (average 0.21, range 0.11-0.31), Table 1 p. 1549 and text p. 1551 (significant in every sector)"
   - finding_id: bartelme2025textbook-f2
+    instrument_attribution: package
     policy_case_id: bartelme2025textbook-pc1
     research_question: "How large are the welfare gains from targeting sectors with stronger scale economies?"
     pillar: sectors
@@ -132,6 +134,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at introduction p. 1531 (0.59%-2.06%, average 1.08%) and Table 2 col. 3 p. 1557 (US .59)"
   - finding_id: bartelme2025textbook-f3
+    instrument_attribution: package
     policy_case_id: bartelme2025textbook-pc1
     research_question: "Do input-output linkages and capital change the gains from industrial policy?"
     pillar: sectors
@@ -151,6 +154,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at introduction p. 1532 (1.08% to 4.06%) and concluding remarks p. 1569 ('nothing to spit at, but a miracle it is not')"
   - finding_id: bartelme2025textbook-f4
+    instrument_attribution: package
     policy_case_id: bartelme2025textbook-pc1
     research_question: "Can governments reliably identify which sectors to target?"
     pillar: sectors
@@ -169,6 +173,7 @@ findings:
     verification_status: draft_extraction
     check_note: "AI second-pass check 2026-12-09: location corrected: the sensitivity statement is in the introduction text, pp. 1530-1531; footnote 3 is a Pigou quotation, not this result; content otherwise matches"
   - finding_id: bartelme2025textbook-f5
+    instrument_attribution: package
     policy_case_id: bartelme2025textbook-pc1
     research_question: "Does industrial policy pursued without regard to trade effects risk losses?"
     pillar: tools

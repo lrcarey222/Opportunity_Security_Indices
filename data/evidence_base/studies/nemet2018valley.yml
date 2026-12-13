@@ -93,6 +93,7 @@ policy_cases:
 findings:
   - finding_id: nemet2018valley-f1
     policy_case_id: nemet2018valley-pc1
+    instrument_attribution: package
     research_question: "How often do publicly supported large demonstrations fail to complete or keep operating?"
     pillar: tools
     outcome_id: operating_facilities
@@ -112,6 +113,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, p. 21 (36 percent cancelled; 27 percent before online; 5.3 years, more than double mean construction time)"
   - finding_id: nemet2018valley-f2
     policy_case_id: nemet2018valley-pc1
+    instrument_attribution: package
     research_question: "Why do technically successful demonstrations fail commercially?"
     pillar: tools
     outcome_id: commercialization
@@ -130,6 +132,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: pattern confirmed at Section 4.6 and Figures 8-10, pp. 28-30; corrected principal_result: the 'not technical, but commercial' attribution is made for synfuels only, not for all demonstration failures."
   - finding_id: nemet2018valley-f3
     policy_case_id: nemet2018valley-pc1
+    instrument_attribution: package
     research_question: "How much do public funds carry in demonstrations, and what explains the share?"
     pillar: tools
     outcome_id: private_finance_mobilized
@@ -149,6 +152,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.3, pp. 23-24 (median 64 percent, 25-75th 29-80 percent; fractional logit no significant results, budget slightly significant at 10 percent in two of seven)"
   - finding_id: nemet2018valley-f4
     policy_case_id: nemet2018valley-pc1
+    instrument_attribution: package
     research_question: "Do public demonstrations generate and disclose learning?"
     pillar: institutions
     outcome_id: learning
@@ -168,6 +172,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.5, p. 25 (no representative performance data) and Section 5.1, p. 31 (only 60 percent named learning)"
   - finding_id: nemet2018valley-f5
     policy_case_id: nemet2018valley-pc1
+    instrument_attribution: package
     research_question: "Does building at commercial scale immediately speed commercialisation?"
     pillar: sectors
     outcome_id: competitiveness

@@ -91,6 +91,7 @@ policy_cases:
 findings:
   - finding_id: sia2023chipping-f1
     policy_case_id: sia2023chipping-pc1
+    instrument_attribution: package
     research_question: "Does workforce supply constrain capacity expansion under CHIPS?"
     pillar: sectors
     outcome_id: employment
@@ -108,6 +109,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: sia2023chipping-f2
     policy_case_id: sia2023chipping-pc1
+    instrument_attribution: package
     research_question: "Is the semiconductor workforce gap sector-specific or economy-wide?"
     pillar: sectors
     outcome_id: employment
@@ -125,6 +127,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: sia2023chipping-f3
     policy_case_id: sia2023chipping-pc1
+    instrument_attribution: package
     research_question: "How sensitive are workforce-gap claims to growth assumptions?"
     pillar: tools
     outcome_id: employment

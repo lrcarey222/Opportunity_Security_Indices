@@ -68,6 +68,7 @@ policy_cases:
     program: "Important Projects of Common European Interest (microelectronics, batteries, hydrogen, cloud), 2018-2024"
     legislation: []
     instrument_ids: [coordinated_public_finance, foak_project_support, applied_rd_grant]
+    primary_instrument: coordinated_public_finance
     objective: "Fund breakthrough innovation and first industrial deployment in strategic value chains across several member states while limiting competition distortions."
     rationales: [coordination_failure, knowledge_spillovers, technological_option_value]
     rationale_evidence: "Asserted in the IPCEI framework; aid requires a funding-gap analysis and positive spillovers, which the paper treats as conditions, not evidence."
@@ -93,6 +94,7 @@ policy_cases:
 findings:
   - finding_id: schmitz2025costs-f1
     policy_case_id: schmitz2025costs-pc1
+    instrument_attribution: primary
     research_question: "Do strict ex-ante conditions undermine the objectives of joint industrial-policy projects?"
     pillar: institutions
     outcome_id: commercialization
@@ -110,6 +112,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: schmitz2025costs-f2
     policy_case_id: schmitz2025costs-pc1
+    instrument_attribution: primary
     research_question: "Do conditional joint instruments distribute support evenly across partner countries?"
     pillar: institutions
     outcome_id: gains_distribution_countries
@@ -127,6 +130,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: schmitz2025costs-f3
     policy_case_id: schmitz2025costs-pc1
+    instrument_attribution: primary
     research_question: "Do conditions screen out smaller firms?"
     pillar: institutions
     outcome_id: firm_entry_exit
@@ -144,6 +148,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: schmitz2025costs-f4
     policy_case_id: schmitz2025costs-pc1
+    instrument_attribution: primary
     research_question: "How do firms work around demanding conditions, and what does that imply for additionality?"
     pillar: tools
     outcome_id: investment_additionality
@@ -161,6 +166,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: schmitz2025costs-f5
     policy_case_id: schmitz2025costs-pc1
+    instrument_attribution: primary
     research_question: "Do burdensome conditional instruments lose out to simpler subsidies at home and abroad?"
     pillar: institutions
     outcome_id: investment_displacement

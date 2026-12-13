@@ -95,6 +95,7 @@ policy_cases:
 findings:
   - finding_id: goldberg2024industrial-f1
     policy_case_id: goldberg2024industrial-pc1
+    instrument_attribution: package
     research_question: "How large are learning-by-doing externalities in semiconductor manufacturing?"
     pillar: sectors
     outcome_id: learning
@@ -114,6 +115,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 6.4, pp. 43-44 (ca. 3.37% technology-specific, about 4.7% firm-specific, vs 20-30% lore and Irwin-Klenow; low estimate driven by slow price declines) and conclusion p. 47 (results preliminary, 'warrant skepticism')"
   - finding_id: goldberg2024industrial-f2
     policy_case_id: goldberg2024industrial-pc1
+    instrument_attribution: package
     research_question: "Are learning benefits of subsidised production captured nationally?"
     pillar: sectors
     outcome_id: cross_border_spillovers
@@ -133,6 +135,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 6.4, p. 44 (learning rate nearly doubles to around 8% with cross-border spillovers, 90nm Chinese entry) and Section 6.4.2, p. 46 (subsidy benefits partly captured abroad; spillovers not automatic, can be cut off). Section 6.4.2 is on p. 46 only; location corrected."
   - finding_id: goldberg2024industrial-f3
     policy_case_id: goldberg2024industrial-pc1
+    instrument_attribution: package
     research_question: "Can subsidies alone build a semiconductor industry without foreign technology?"
     pillar: sectors
     outcome_id: competitiveness
@@ -153,6 +156,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at introduction p. 4 (no case outside the US without substantial foreign technology; explains China's struggle vs US-allied Asian economies) and Section 3, p. 15. Location corrected from p. 14 to p. 15."
   - finding_id: goldberg2024industrial-f4
     policy_case_id: goldberg2024industrial-pc1
+    instrument_attribution: package
     research_question: "Is China an outlier in semiconductor subsidies?"
     pillar: tools
     outcome_id: government_expenditure

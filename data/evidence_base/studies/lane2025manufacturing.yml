@@ -94,6 +94,7 @@ policy_cases:
 
 findings:
   - finding_id: lane2025manufacturing-f1
+    instrument_attribution: package
     policy_case_id: lane2025manufacturing-pc1
     research_question: "Did temporary sector targeting expand the targeted industries?"
     pillar: sectors
@@ -113,6 +114,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Table II Panel A col. 1 p. 47 and text p. 17 (128% output, 63.7% employment; arXiv v1 pagination)"
   - finding_id: lane2025manufacturing-f2
+    instrument_attribution: package
     policy_case_id: lane2025manufacturing-pc1
     research_question: "Can industrial policy create new comparative advantage?"
     pillar: sectors
@@ -132,6 +134,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Table III col. 1 p. 48 and text pp. 17-18 (13.2% RCA, 10.6 pp probability of RCA>1); post-policy materialisation stated in the introduction and concluding section"
   - finding_id: lane2025manufacturing-f3
+    instrument_attribution: package
     policy_case_id: lane2025manufacturing-pc1
     research_question: "Did targeting raise productivity and lower prices in targeted industries?"
     pillar: sectors
@@ -151,6 +154,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Table II Panel A col. 1 p. 47 (labour productivity 0.1608, prices -0.1002) and text p. 17 (14.3-17.2%, prices -9.55%)"
   - finding_id: lane2025manufacturing-f4
+    instrument_attribution: package
     policy_case_id: lane2025manufacturing-pc1
     research_question: "Is there evidence of learning-by-doing in targeted industries?"
     pillar: sectors
@@ -170,6 +174,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Section VI text: author calls the learning results correlational and 'cursory evidence'"
   - finding_id: lane2025manufacturing-f5
+    instrument_attribution: package
     policy_case_id: lane2025manufacturing-pc1
     research_question: "Did benefits spill over to downstream users of targeted inputs?"
     pillar: sectors
@@ -189,6 +194,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Tables VII-VIII pp. 52-53 (forward linkage +2.832 value added, -0.359 prices, col. 1) and text pp. 25-26; footnote 13 pre-trend caveat"
   - finding_id: lane2025manufacturing-f6
+    instrument_attribution: package
     policy_case_id: lane2025manufacturing-pc1
     research_question: "Did benefits spill over to upstream suppliers of targeted industries?"
     pillar: sectors

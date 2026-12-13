@@ -115,6 +115,7 @@ policy_cases:
 findings:
   - finding_id: buffie2025irab-f1
     policy_case_id: buffie2025irab-pc1
+    instrument_attribution: package
     research_question: "How durable was the IRA's demand-side support for electric vehicles?"
     pillar: institutions
     outcome_id: policy_durability
@@ -132,6 +133,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: buffie2025irab-f2
     policy_case_id: buffie2025irab-pc1
+    instrument_attribution: package
     research_question: "Was charging-infrastructure support retained?"
     pillar: tools
     outcome_id: policy_durability
@@ -149,6 +151,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: buffie2025irab-f3
     policy_case_id: buffie2025irab-pc2
+    instrument_attribution: package
     research_question: "Were building-sector and residential solar credits retained?"
     pillar: institutions
     outcome_id: policy_durability
@@ -166,6 +169,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: buffie2025irab-f4
     policy_case_id: buffie2025irab-pc2
+    instrument_attribution: package
     research_question: "Was the reversal uniform across fuels and early-stage technologies?"
     pillar: institutions
     outcome_id: policy_durability

@@ -95,6 +95,7 @@ policy_cases:
 findings:
   - finding_id: ergen2026industrial-f1
     policy_case_id: ergen2026industrial-pc1
+    instrument_attribution: package
     research_question: "Can deployment support create a domestic manufacturing industry?"
     pillar: sectors
     outcome_id: capital_expenditure
@@ -114,6 +115,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, p. 7 (EUR 6.7bn 2000-2006; 46,600 PV jobs in 2009, 35 percent in eastern Germany)"
   - finding_id: ergen2026industrial-f2
     policy_case_id: ergen2026industrial-pc1
+    instrument_attribution: package
     research_question: "Did demand-led industrial capacity survive international competition?"
     pillar: sectors
     outcome_id: production_capacity
@@ -133,6 +135,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 1, p. 9 and Section 4.2, p. 10 (insolvency waves 2010-2013; 1.5 GWp running cell capacity by 2012)"
   - finding_id: ergen2026industrial-f3
     policy_case_id: ergen2026industrial-pc1
+    instrument_attribution: package
     research_question: "Does demand-side industrial policy sustain the coalition and governance needed to adjust under competition?"
     pillar: institutions
     outcome_id: policy_durability
@@ -152,6 +155,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.3, pp. 10-13 (installer-manufacturer rifts; 'European champion' criticised by remaining manufacturers, p. 13)"
   - finding_id: ergen2026industrial-f4
     policy_case_id: ergen2026industrial-pc1
+    instrument_attribution: package
     research_question: "What were the fiscal and political costs of uncapped deployment support?"
     pillar: tools
     outcome_id: consumer_prices
@@ -171,6 +175,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.2, p. 10 (installations two- to threefold above plan 2008-2012; about 100bn payment obligations; rate cuts added price pressure and imports)"
   - finding_id: ergen2026industrial-f5
     policy_case_id: ergen2026industrial-pc1
+    instrument_attribution: package
     research_question: "Were trade defence and capacity support coordinated?"
     pillar: tools
     outcome_id: competitiveness

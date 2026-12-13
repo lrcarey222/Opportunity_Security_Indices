@@ -82,6 +82,7 @@ policy_cases:
 findings:
   - finding_id: shimberg2026employment-f1
     policy_case_id: shimberg2026employment-pc1
+    instrument_attribution: package
     research_question: "Do clean electricity deployment credits create local jobs?"
     pillar: tools
     outcome_id: employment
@@ -100,6 +101,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed against the Crossref abstract (nearly 100 jobs per county, 18 percent, by 2025Q2; spillovers about 90 jobs, 17 percent; 190,000 jobs; 2.2 jobs per MW; synthetic DiD); full text not accessible, so status left at abstract_reviewed"
   - finding_id: shimberg2026employment-f2
     policy_case_id: shimberg2026employment-pc1
+    instrument_attribution: package
     research_question: "Does deployment support build new political constituencies?"
     pillar: institutions
     outcome_id: regional_impact

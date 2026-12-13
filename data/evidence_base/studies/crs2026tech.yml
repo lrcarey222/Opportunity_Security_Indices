@@ -114,6 +114,7 @@ policy_cases:
 
 findings:
   - finding_id: crs2026tech-f1
+    instrument_attribution: package
     policy_case_id: crs2026tech-pc1
     research_question: "Was place-based coordination funded at the scale authorised?"
     pillar: institutions
@@ -132,6 +133,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: crs2026tech-f2
+    instrument_attribution: package
     policy_case_id: crs2026tech-pc1
     research_question: "Were announced place-based awards durable across administrations?"
     pillar: institutions

@@ -89,6 +89,7 @@ policy_cases:
 
 findings:
   - finding_id: bonadio2021global-f1
+    instrument_attribution: package
     policy_case_id: bonadio2021global-pc1
     research_question: "Does reshoring supply chains make economies more resilient to large shocks?"
     pillar: tools
@@ -108,6 +109,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at JIE 2021 (PMC8633421 full text) Section 4.2 and Fig. 2 (mean -30.2 percent renationalised vs -29.6 percent with trade; no average resilience benefit), Table A7"
   - finding_id: bonadio2021global-f2
+    instrument_attribution: package
     policy_case_id: bonadio2021global-pc1
     research_question: "Who would gain from renationalisation?"
     pillar: tools
@@ -127,6 +129,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.2 and Fig. 3 (Japan, Taiwan, Sweden, US more resilient if renationalised; Peru, Argentina, Colombia, Philippines, India less; GE terms vs stringency R2 about 0.9)"
   - finding_id: bonadio2021global-f3
+    instrument_attribution: package
     policy_case_id: bonadio2021global-pc1
     research_question: "Does reshoring specific sectors improve resilience?"
     pillar: tools
@@ -165,6 +168,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.1 and Fig. 2 (foreign shocks 23.3 percent of the GDP contraction on average)"
   - finding_id: bonadio2021global-f5
+    instrument_attribution: package
     policy_case_id: bonadio2021global-pc1
     research_question: "Does renationalising supply chains protect household real consumption in a pandemic-type shock?"
     pillar: tools

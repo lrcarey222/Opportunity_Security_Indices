@@ -89,6 +89,7 @@ policy_cases:
 
 findings:
   - finding_id: qiu2012price-f1
+    instrument_attribution: package
     policy_case_id: qiu2012price-pc1
     research_question: "How fast did deployment-driven learning lower wind power prices in China?"
     pillar: sectors
@@ -106,6 +107,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: qiu2012price-f2
+    instrument_attribution: package
     policy_case_id: qiu2012price-pc1
     research_question: "Was turbine manufacturing localization associated with lower wind power prices?"
     pillar: tools
@@ -123,6 +125,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: qiu2012price-f3
+    instrument_attribution: package
     policy_case_id: qiu2012price-pc1
     research_question: "Is learning in wind deployment internal to firms or shared across the industry?"
     pillar: sectors
@@ -140,6 +143,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: qiu2012price-f4
+    instrument_attribution: package
     policy_case_id: qiu2012price-pc1
     research_question: "Did the concession and localization policies coincide with domestic technology adoption?"
     pillar: sectors

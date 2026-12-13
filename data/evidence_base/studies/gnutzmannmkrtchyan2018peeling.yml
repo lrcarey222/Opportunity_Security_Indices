@@ -68,6 +68,7 @@ policy_cases:
     program: "WTO Information Technology Agreement (1996/97): MFN tariff elimination bound under WTO schedules for covered IT products"
     legislation: []
     instrument_ids: [plurilateral_industrial_agreement, trade_liberalization, sectoral_agreement]
+    primary_instrument: plurilateral_industrial_agreement
     objective: "Eliminate tariffs on IT products on a durable, non-discriminatory basis"
     rationales: [coordination_failure]
     rationale_evidence: "Assumed: a binding multilateral commitment raises trade policy certainty; the paper tests effects rather than establishing a market failure."
@@ -92,6 +93,7 @@ policy_cases:
 
 findings:
   - finding_id: gnutzmannmkrtchyan2018peeling-f1
+    instrument_attribution: primary
     policy_case_id: gnutzmannmkrtchyan2018peeling-pc1
     research_question: "Does a durable plurilateral commitment raise trade beyond the effect of the tariff cut itself?"
     pillar: institutions
@@ -109,6 +111,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: gnutzmannmkrtchyan2018peeling-f2
+    instrument_attribution: primary
     policy_case_id: gnutzmannmkrtchyan2018peeling-pc1
     research_question: "Can a sectoral plurilateral help late joiners build an export industry?"
     pillar: sectors
@@ -126,6 +129,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: gnutzmannmkrtchyan2018peeling-f3
+    instrument_attribution: primary
     policy_case_id: gnutzmannmkrtchyan2018peeling-pc1
     research_question: "Do incumbent advanced signatories gain export capacity from the commitment?"
     pillar: institutions
@@ -143,6 +147,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: gnutzmannmkrtchyan2018peeling-f4
+    instrument_attribution: package
     policy_case_id: gnutzmannmkrtchyan2018peeling-pc1
     research_question: "Is going all the way to a zero tariff different from cutting tariffs?"
     pillar: tools

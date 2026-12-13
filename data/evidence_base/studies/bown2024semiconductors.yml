@@ -118,6 +118,7 @@ policy_cases:
 findings:
   - finding_id: bown2024semiconductors-f1
     policy_case_id: bown2024semiconductors-pc1
+    instrument_attribution: package
     research_question: "Did CHIPS grants induce investment that would not otherwise have occurred?"
     pillar: tools
     outcome_id: investment_additionality
@@ -136,6 +137,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: bown2024semiconductors-f2
     policy_case_id: bown2024semiconductors-pc2
+    instrument_attribution: package
     research_question: "What happens when trade restrictions are used without domestic capacity?"
     pillar: tools
     outcome_id: trade_diversion
@@ -153,6 +155,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: bown2024semiconductors-f3
     policy_case_id: bown2024semiconductors-pc2
+    instrument_attribution: package
     research_question: "Do unilateral export controls work?"
     pillar: institutions
     outcome_id: collective_resilience
@@ -171,6 +174,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: bown2024semiconductors-f4
     policy_case_id: bown2024semiconductors-pc1
+    instrument_attribution: package
     research_question: "What are the costs and risks of subsidised diversification across allied economies?"
     pillar: sectors
     outcome_id: system_costs
@@ -188,6 +192,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: bown2024semiconductors-f5
     policy_case_id: bown2024semiconductors-pc1
+    instrument_attribution: package
     research_question: "How do allies coordinate semiconductor subsidies?"
     pillar: institutions
     outcome_id: retaliation

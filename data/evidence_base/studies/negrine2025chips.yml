@@ -67,6 +67,7 @@ policy_cases:
     program: "Subsidies for the TSMC/Sony/Denso (later Toyota) JASM fabs in Kumamoto"
     legislation: []
     instrument_ids: [capital_grant, firm_specific_incentive_deal]
+    primary_instrument: capital_grant
     objective: "Secure domestic supply of mature and mid-node logic chips for automotive and industrial users and rebuild a regional chip ecosystem"
     rationales: [supply_chain_resilience, coercion_exposure]
     rationale_evidence: "Asserted with reference to pandemic shortages and geopolitical tension; not tested."
@@ -142,6 +143,7 @@ policy_cases:
 findings:
   - finding_id: negrine2025chips-f1
     policy_case_id: negrine2025chips-pc1
+    instrument_attribution: primary
     research_question: "Can subsidies attract a foreign incumbent to build capacity quickly and seed a regional supplier cluster?"
     pillar: tools
     outcome_id: construction
@@ -159,6 +161,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: negrine2025chips-f2
     policy_case_id: negrine2025chips-pc1
+    instrument_attribution: primary
     research_question: "Does subsidised mature-node capacity find a market?"
     pillar: sectors
     outcome_id: capacity_utilization
@@ -176,6 +179,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: negrine2025chips-f3
     policy_case_id: negrine2025chips-pc2
+    instrument_attribution: package
     research_question: "Can a state-funded domestic champion leapfrog to the frontier node and mobilise private capital?"
     pillar: tools
     outcome_id: private_finance_mobilized
@@ -193,6 +197,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: negrine2025chips-f4
     policy_case_id: negrine2025chips-pc3
+    instrument_attribution: package
     research_question: "Why did Japan's earlier coordinated chip policy fail to sustain competitiveness?"
     pillar: institutions
     outcome_id: competitiveness
@@ -210,6 +215,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: negrine2025chips-f5
     policy_case_id: negrine2025chips-pc1
+    instrument_attribution: primary
     research_question: "Is there independent evidence on the net benefits of Japan's chip subsidies?"
     pillar: institutions
     outcome_id: social_return
@@ -227,6 +233,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: negrine2025chips-f6
     policy_case_id: negrine2025chips-pc1
+    instrument_attribution: primary
     research_question: "Do domestic-supply conditions on subsidies help or hinder competitiveness?"
     pillar: tools
     outcome_id: competitiveness

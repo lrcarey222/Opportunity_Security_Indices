@@ -58,6 +58,7 @@ policy_cases:
     program: "New York local industrial development agency (IDA) firm-specific property tax exemptions"
     legislation: []
     instrument_ids: [firm_specific_incentive_deal, place_based_incentive]
+    primary_instrument: firm_specific_incentive_deal
     objective: "Attract and retain businesses in the locality."
     rationales: [distributional_regional]
     rationale_evidence: "No market-failure rationale established; the study shows breaks mainly transfer revenue to mobile firms."
@@ -83,6 +84,7 @@ policy_cases:
 findings:
   - finding_id: mast2020race-f1
     policy_case_id: mast2020race-pc1
+    instrument_attribution: primary
     research_question: "Does competition among places raise the cost of attracting firms?"
     pillar: tools
     outcome_id: tax_expenditure
@@ -101,6 +103,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed against the Crossref abstract (geographic instrument; spatial competition substantially increases firm-specific property tax breaks); full text not accessible, so status left at abstract_reviewed"
   - finding_id: mast2020race-f2
     policy_case_id: mast2020race-pc1
+    instrument_attribution: primary
     research_question: "Do place-based tax breaks change where firms locate?"
     pillar: tools
     outcome_id: investment_creation

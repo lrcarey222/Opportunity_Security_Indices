@@ -10,17 +10,35 @@ Rscript scripts/60_evidence_review_pack.R --tag 2026-12-11
 ```
 
 This writes `outputs/evidence_base/review_pack/evidence_review_pack_<tag>.xlsx`. It needs python with `openpyxl`; set
-`OPSI_PYTHON` to choose the interpreter. The workbook has five sheets:
+`OPSI_PYTHON` to choose the interpreter. The workbook has six sheets:
 
 | Sheet | One row per | Priority 1 |
 |---|---|---|
+| **Queue** (start here) | about 100 ranked estimates and findings | the top of the ranking (see below) |
 | Estimates | effect estimate | used by a Portfolio Allocation Model parameter |
 | Findings | finding | causal or structural finding linked to a NEIS claim |
 | Claims | NEIS claim (C01-C14) | — |
 | Parameters | model parameter | — |
 | Guide | instructions | — |
 
-Priority 2 is linked to a claim; priority 3 is the rest. Records already reviewed in earlier ledgers appear in their
+Priority 2 is linked to a claim; priority 3 is the rest.
+
+**The Queue sheet** ranks records by their importance to NEIS recommendations and the Portfolio Allocation Model. The
+same list is in `docs/evidence_base/REVIEW_QUEUE.md`. The score adds:
+
+| Component | Points |
+|---|---|
+| Estimate feeds a model parameter | 6 |
+| Cited in DESIGN_GUIDANCE, POLICY_IMPLICATIONS_REPORT or NEIS_CLAIM_ASSESSMENT | 3 |
+| Genuine contradiction of a NEIS claim | 4 |
+| Each other claim link (up to 3) | 1 |
+| Causal or structural identification | 2 |
+| Single or primary instrument attribution | 1 |
+| Already AI source-checked (quick to confirm) | 1 |
+| Abstract-only study | -3 |
+
+Each Queue row gives the source location, the recorded value or direction, and what to check. Queue decisions are
+imported like any other sheet. Records already reviewed in earlier ledgers appear in their
 reviewed state.
 
 ## 2. Review

@@ -119,6 +119,7 @@ policy_cases:
 findings:
   - finding_id: lewis2007fostering-f1
     policy_case_id: lewis2007fostering-pc1
+    instrument_attribution: package
     research_question: "Does deployment support create domestic manufacturing capability?"
     pillar: sectors
     outcome_id: competitiveness
@@ -138,6 +139,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.2, pp. 9-10 (top five markets; manufacturers from them sold 94 percent of 2004 installations; Germany, Spain, Denmark stable) and Table 3, p. 8"
   - finding_id: lewis2007fostering-f2
     policy_case_id: lewis2007fostering-pc1
+    instrument_attribution: package
     research_question: "Does unstable deployment support deter manufacturing investment?"
     pillar: tools
     outcome_id: announced_investment
@@ -157,6 +159,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 3.2, p. 10 (on-again off-again PTC; Vestas put US plans on hold partly due to instability; instability has not stopped local investment)"
   - finding_id: lewis2007fostering-f3
     policy_case_id: lewis2007fostering-pc2
+    instrument_attribution: package
     research_question: "Do local content requirements build domestic manufacturing without excessive cost?"
     pillar: tools
     outcome_id: input_prices
@@ -176,6 +179,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, pp. 13-14 (only one manufacturer able to comply in Brazil; cost concerns in Canada and China; gradual, staged LCRs in large markets)"
   - finding_id: lewis2007fostering-f4
     policy_case_id: lewis2007fostering-pc2
+    instrument_attribution: package
     research_question: "Are direct localisation measures sufficient without a large domestic market?"
     pillar: tools
     outcome_id: production_capacity

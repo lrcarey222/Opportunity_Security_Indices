@@ -92,6 +92,7 @@ policy_cases:
 findings:
   - finding_id: miao2026green-f1
     policy_case_id: miao2026green-pc1
+    instrument_attribution: package
     research_question: "Did IRA-linked investment generate electoral reward or punishment for the enacting party in 2024?"
     pillar: institutions
     outcome_id: policy_durability
@@ -109,6 +110,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: miao2026green-f2
     policy_case_id: miao2026green-pc1
+    instrument_attribution: package
     research_question: "Do more advanced or larger projects generate electoral effects?"
     pillar: institutions
     outcome_id: policy_durability
@@ -126,6 +128,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: miao2026green-f3
     policy_case_id: miao2026green-pc1
+    instrument_attribution: package
     research_question: "Did IRA-linked investment raise local employment or wages before the 2024 election?"
     pillar: tools
     outcome_id: employment

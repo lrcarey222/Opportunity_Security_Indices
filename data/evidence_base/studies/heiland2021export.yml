@@ -59,6 +59,7 @@ policy_cases:
     program: "German federal export credit guarantees (Hermes cover), single-transaction policies administered by Euler Hermes"
     legislation: []
     instrument_ids: [export_credit, loan_guarantee]
+    primary_instrument: export_credit
     objective: "Ease financial constraints on exporters of large, long-duration, risky export transactions."
     rationales: [financial_market_failure]
     rationale_evidence: "Modelled (costs of diversification, liquidity management and creditor coordination) and partly supported by heterogeneity in the data; the scheme's long-run surplus is used to argue private insurers are constrained, not that the state subsidises risk."
@@ -84,6 +85,7 @@ policy_cases:
 findings:
   - finding_id: heiland2021export-f1
     policy_case_id: heiland2021export-pc1
+    instrument_attribution: primary
     research_question: "Do export credit guarantees increase exports?"
     pillar: tools
     outcome_id: exports
@@ -101,6 +103,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: heiland2021export-f2
     policy_case_id: heiland2021export-pc1
+    instrument_attribution: primary
     research_question: "Is the export effect of guarantees larger where credit constraints bind?"
     pillar: tools
     outcome_id: exports
@@ -118,6 +121,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: heiland2021export-f3
     policy_case_id: heiland2021export-pc1
+    instrument_attribution: primary
     research_question: "Does the state have a cost advantage for large values at risk and sovereign counterparties?"
     pillar: tools
     outcome_id: exports
@@ -135,6 +139,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: heiland2021export-f4
     policy_case_id: heiland2021export-pc1
+    instrument_attribution: primary
     research_question: "What is the fiscal cost of export credit guarantees?"
     pillar: tools
     outcome_id: net_fiscal_cost

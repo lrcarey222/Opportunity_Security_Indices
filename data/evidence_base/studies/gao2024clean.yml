@@ -93,6 +93,7 @@ policy_cases:
 findings:
   - finding_id: gao2024clean-f1
     policy_case_id: gao2024clean-pc1
+    instrument_attribution: package
     research_question: "Did the new demonstration office build performance management to judge whether programmes meet their goals?"
     pillar: institutions
     outcome_id: state_capacity
@@ -110,6 +111,7 @@ findings:
     verification_status: abstract_reviewed
   - finding_id: gao2024clean-f2
     policy_case_id: gao2024clean-pc1
+    instrument_attribution: package
     research_question: "Did the office have the workforce and workforce planning to manage a $27 billion portfolio?"
     pillar: institutions
     outcome_id: state_capacity
@@ -127,6 +129,7 @@ findings:
     verification_status: abstract_reviewed
   - finding_id: gao2024clean-f3
     policy_case_id: gao2024clean-pc1
+    instrument_attribution: package
     research_question: "Did the office respond to earlier oversight and coordinate with the rest of DOE?"
     pillar: institutions
     outcome_id: state_capacity

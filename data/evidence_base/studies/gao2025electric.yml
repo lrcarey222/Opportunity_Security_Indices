@@ -89,6 +89,7 @@ policy_cases:
 
 findings:
   - finding_id: gao2025electric-f1
+    instrument_attribution: package
     policy_case_id: gao2025electric-pc1
     research_question: "How fast did federal charging appropriations turn into operating infrastructure?"
     pillar: tools
@@ -108,6 +109,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-10: confirmed at Highlights (384 NEVI- and CFI-funded chargers open as of April 2025), Letter introduction (Congress expressed concern over pace) and Background NEVI subsection (300 ports, 68 stations, 16 states, footnote 41; only Rhode Island fully built). Adverse assessment rests on Congress's stated concern as reported by GAO; GAO itself sets no benchmark pace"
   - finding_id: gao2025electric-f2
+    instrument_attribution: package
     policy_case_id: gao2025electric-pc1
     research_question: "Were the programmes set up so that their effectiveness could be judged?"
     pillar: institutions
@@ -127,6 +129,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-10: confirmed at Highlights and Tables 2 and 3 (Joint Office generally lacks measurable goals; FHWA has not fully defined NEVI goals and none for CFI)"
   - finding_id: gao2025electric-f3
+    instrument_attribution: package
     policy_case_id: gao2025electric-pc1
     research_question: "What barriers slowed federally funded charging deployment?"
     pillar: tools
@@ -146,6 +149,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-10: confirmed at section 'Stakeholders Described Planning, Cost, and Other Challenges' (11, 6, 8 and 4 of 23 stakeholders; transformers up to 2 years; utility equipment generally not eligible; 20 percent nonfederal share)"
   - finding_id: gao2025electric-f4
+    instrument_attribution: package
     policy_case_id: gao2025electric-pc1
     research_question: "Did the interagency coordinating body help implementers?"
     pillar: institutions
@@ -165,6 +169,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-10: confirmed at Highlights (16 of 23 found the Joint Office helpful) and Table 1 (collaboration generally aligned with all eight leading practices)"
   - finding_id: gao2025electric-f5
+    instrument_attribution: package
     policy_case_id: gao2025electric-pc1
     research_question: "Was federal charging support stable over its intended window?"
     pillar: institutions

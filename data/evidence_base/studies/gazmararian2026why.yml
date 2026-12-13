@@ -85,6 +85,7 @@ policy_cases:
 findings:
   - finding_id: gazmararian2026why-f1
     policy_case_id: gazmararian2026why-pc1
+    instrument_attribution: package
     research_question: "Are IRA-era clean-energy projects visible to nearby residents?"
     pillar: institutions
     outcome_id: policy_durability
@@ -102,6 +103,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gazmararian2026why-f2
     policy_case_id: gazmararian2026why-pc1
+    instrument_attribution: package
     research_question: "Does proximity to IRA-era projects increase credit to the federal government that enacted them?"
     pillar: institutions
     outcome_id: policy_durability
@@ -119,6 +121,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gazmararian2026why-f3
     policy_case_id: gazmararian2026why-pc1
+    instrument_attribution: package
     research_question: "Whom does the public credit for clean-energy investment?"
     pillar: institutions
     outcome_id: policy_durability
@@ -136,6 +139,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gazmararian2026why-f4
     policy_case_id: gazmararian2026why-pc1
+    instrument_attribution: package
     research_question: "How do companies and politicians allocate credit for clean manufacturing projects?"
     pillar: institutions
     outcome_id: policy_durability

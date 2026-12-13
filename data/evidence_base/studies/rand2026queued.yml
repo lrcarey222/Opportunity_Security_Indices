@@ -107,6 +107,7 @@ policy_cases:
 findings:
   - finding_id: rand2026queued-f1
     policy_case_id: rand2026queued-pc1
+    instrument_attribution: package
     research_question: "How much queued generation capacity is actually built?"
     pillar: institutions
     outcome_id: deployment
@@ -124,6 +125,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: rand2026queued-f2
     policy_case_id: rand2026queued-pc1
+    instrument_attribution: package
     research_question: "Is grid interconnection a lengthening constraint on deployment?"
     pillar: institutions
     outcome_id: construction
@@ -141,6 +143,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: rand2026queued-f3
     policy_case_id: rand2026queued-pc2
+    instrument_attribution: package
     research_question: "What happened to the clean-generation pipeline in 2025?"
     pillar: tools
     outcome_id: deployment
@@ -158,6 +161,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: rand2026queued-f4
     policy_case_id: rand2026queued-pc1
+    instrument_attribution: package
     research_question: "Have interconnection reforms improved throughput?"
     pillar: institutions
     outcome_id: state_capacity

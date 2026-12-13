@@ -84,6 +84,7 @@ policy_cases:
 findings:
   - finding_id: chen2020green-f1
     policy_case_id: chen2020green-pc1
+    instrument_attribution: package
     research_question: "Does green deployment spending create jobs, and how fast?"
     pillar: tools
     outcome_id: employment
@@ -101,6 +102,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: chen2020green-f2
     policy_case_id: chen2020green-pc1
+    instrument_attribution: package
     research_question: "Do place-based skill endowments condition the effect of green investment?"
     pillar: institutions
     outcome_id: regional_impact
@@ -118,6 +120,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: chen2020green-f3
     policy_case_id: chen2020green-pc1
+    instrument_attribution: package
     research_question: "Who gets the jobs from green deployment spending?"
     pillar: tools
     outcome_id: job_quality
@@ -135,6 +138,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: chen2020green-f4
     policy_case_id: chen2020green-pc1
+    instrument_attribution: package
     research_question: "Does workforce training complement deployment spending?"
     pillar: tools
     outcome_id: employment
@@ -152,6 +156,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: chen2020green-f5
     policy_case_id: chen2020green-pc1
+    instrument_attribution: package
     research_question: "Can displaced workers move into green jobs?"
     pillar: institutions
     outcome_id: employment

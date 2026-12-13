@@ -142,6 +142,7 @@ policy_cases:
 findings:
   - finding_id: geddes2018multiple-f1
     policy_case_id: geddes2018multiple-pc2
+    instrument_attribution: package
     research_question: "How do state investment banks mobilise private finance?"
     pillar: institutions
     outcome_id: private_finance_mobilized
@@ -195,6 +196,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: geddes2018multiple-f4
     policy_case_id: geddes2018multiple-pc1
+    instrument_attribution: package
     research_question: "Do public finance instruments match the barriers developers face?"
     pillar: tools
     outcome_id: private_finance_mobilized

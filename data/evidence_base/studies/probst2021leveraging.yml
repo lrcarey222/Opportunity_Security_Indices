@@ -58,6 +58,7 @@ policy_cases:
     program: "GET FiT Uganda (Global Energy Transfer Feed-in Tariff) donor-funded top-up to the regulated feed-in tariff"
     legislation: []
     instrument_ids: [feed_in_tariff, development_finance]
+    primary_instrument: development_finance
     objective: "Leverage private investment in small-scale renewable generation and improve electricity supply."
     rationales: [financial_market_failure, environmental_externalities]
     rationale_evidence: "The abstract reports a modelled additionality test, which partially establishes a financing gap for most projects."
@@ -83,6 +84,7 @@ policy_cases:
 findings:
   - finding_id: probst2021leveraging-f1
     policy_case_id: probst2021leveraging-pc1
+    instrument_attribution: primary
     research_question: "Is revenue top-up support financially additional?"
     pillar: tools
     outcome_id: investment_additionality
@@ -100,6 +102,7 @@ findings:
     verification_status: abstract_reviewed
   - finding_id: probst2021leveraging-f2
     policy_case_id: probst2021leveraging-pc1
+    instrument_attribution: package
     research_question: "Does better electricity supply raise manufacturing performance?"
     pillar: sectors
     outcome_id: reliability
@@ -117,6 +120,7 @@ findings:
     verification_status: abstract_reviewed
   - finding_id: probst2021leveraging-f3
     policy_case_id: probst2021leveraging-pc1
+    instrument_attribution: package
     research_question: "What complementary conditions does generation support need?"
     pillar: tools
     outcome_id: system_costs

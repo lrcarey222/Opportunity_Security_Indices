@@ -145,3 +145,15 @@ claim_confidence: [high, moderate, low, very_low, insufficient_evidence]
 
 parameter_calibration_status: [observed_estimate, calibrated_assumption, illustrative, data_gap]
 parameter_approval_status: [not_reviewed, under_review, approved, rejected]
+
+# Which instrument a finding's effect can be credited to (docs/evidence_base/EVIDENCE_QUALITY_FRAMEWORK.md section 5).
+#   single   the policy case has one instrument, or the study isolates this instrument's effect
+#   primary  the effect is credited to the policy case's primary_instrument; other instruments are context
+#   package  the effect belongs to the bundle and cannot be separated; it never counts toward a single instrument
+# Default when not recorded: single if the policy case lists one instrument, otherwise package.
+instrument_attribution: [single, primary, package]
+
+# NEIS claim types (claim registry). Only empirical claims and the empirical parts of hypotheses can be confirmed or
+# contradicted by evidence; normative principles are assessed for their empirical premises.
+claim_type: [normative_principle, theoretical_mechanism, methodological_hypothesis, empirical_claim]
+claim_stance_strength: [genuine_contradiction, qualification]

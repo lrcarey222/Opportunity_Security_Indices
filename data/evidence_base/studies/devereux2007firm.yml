@@ -70,6 +70,7 @@ policy_cases:
     program: "UK Regional Selective Assistance (RSA) discretionary grants in Assisted Areas"
     legislation: []
     instrument_ids: [place_based_incentive, capital_grant]
+    primary_instrument: place_based_incentive
     objective: "Attract investment and jobs to designated disadvantaged areas."
     rationales: [distributional_regional]
     rationale_evidence: "Not assessed (abstract only)."
@@ -95,6 +96,7 @@ policy_cases:
 findings:
   - finding_id: devereux2007firm-f1
     policy_case_id: devereux2007firm-pc1
+    instrument_attribution: primary
     research_question: "Do place-based investment grants change where firms locate new plants?"
     pillar: tools
     outcome_id: investment_additionality
@@ -112,6 +114,7 @@ findings:
     verification_status: abstract_reviewed
   - finding_id: devereux2007firm-f2
     policy_case_id: devereux2007firm-pc1
+    instrument_attribution: primary
     research_question: "Does an existing industrial base condition the effectiveness of place-based grants?"
     pillar: tools
     outcome_id: regional_impact

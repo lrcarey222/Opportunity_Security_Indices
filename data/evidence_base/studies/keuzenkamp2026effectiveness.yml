@@ -58,6 +58,7 @@ policy_cases:
     program: "IRA Energy Community bonus credit for clean electricity projects"
     legislation: ["IRA 45 energy community bonus", "IRA 48 energy community bonus"]
     instrument_ids: [place_based_incentive, investment_tax_credit, production_tax_credit]
+    primary_instrument: place_based_incentive
     objective: "Redirect renewable investment and job creation to fossil-dependent, economically distressed areas."
     rationales: [distributional_regional, environmental_externalities]
     rationale_evidence: "Assumed from the legislation; the study tests outcomes, not the existence of the regional market failure."
@@ -83,6 +84,7 @@ policy_cases:
 findings:
   - finding_id: keuzenkamp2026effectiveness-f1
     policy_case_id: keuzenkamp2026effectiveness-pc1
+    instrument_attribution: primary
     research_question: "Did place-based clean energy bonuses shift where renewable investment happens?"
     pillar: tools
     outcome_id: deployment
@@ -102,6 +104,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 6, p. 15 (0.14 pp, 144 percent, growing effect, no displacement per Appendix C.5), Figure 2a p. 16 and Online Appendix Table A3 col. 1 (pooled AVSQ 0.001***; placebo leads 6pl and 1pl significant)"
   - finding_id: keuzenkamp2026effectiveness-f2
     policy_case_id: keuzenkamp2026effectiveness-pc1
+    instrument_attribution: primary
     research_question: "Does instrument design determine which technologies respond to place-based adders?"
     pillar: tools
     outcome_id: deployment
@@ -121,6 +124,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 6, p. 15 (authors interpret wind as no effect because similar values appear pre-treatment; credit-choice explanation) and Figure 2b p. 16; note Table A3 col. 2 pooled wind AVSQ is 0.000*** with significant leads, as the limitations say"
   - finding_id: keuzenkamp2026effectiveness-f3
     policy_case_id: keuzenkamp2026effectiveness-pc1
+    instrument_attribution: primary
     research_question: "Do place-based deployment subsidies create local jobs?"
     pillar: tools
     outcome_id: employment
@@ -140,6 +144,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 6, pp. 16-17 (QCEW total, Y02E10 and construction nulls; solar vacancies +0.033 pp, p < 0.10, 29 percent; wind null) and Figure 2c-e p. 16"
   - finding_id: keuzenkamp2026effectiveness-f4
     policy_case_id: keuzenkamp2026effectiveness-pc1
+    instrument_attribution: primary
     research_question: "Does place-based green industrial policy build political support?"
     pillar: institutions
     outcome_id: policy_durability
@@ -157,6 +162,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: keuzenkamp2026effectiveness-f5
     policy_case_id: keuzenkamp2026effectiveness-pc1
+    instrument_attribution: primary
     research_question: "What is the fiscal cost per job of place-based clean energy support?"
     pillar: tools
     outcome_id: cost_per_job
@@ -176,6 +182,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Online Appendix A.1.2 and Table A.1 Panel B ($275,669 EC only; $1,102,676 ITC+EC; full outlay not inframarginality-adjusted) and Section 6 p. 17 (cost per vacancy high)"
   - finding_id: keuzenkamp2026effectiveness-f6
     policy_case_id: keuzenkamp2026effectiveness-pc1
+    instrument_attribution: primary
     research_question: "Is place-based deployment support cost-effective for its environmental objective?"
     pillar: tools
     outcome_id: cost_per_emissions

@@ -94,6 +94,7 @@ policy_cases:
 findings:
   - finding_id: oecd2025how-f1
     policy_case_id: oecd2025how-pc1
+    instrument_attribution: package
     research_question: "How large and how concentrated is government support to the largest manufacturers?"
     pillar: tools
     outcome_id: government_expenditure
@@ -111,6 +112,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: oecd2025how-f2
     policy_case_id: oecd2025how-pc1
+    instrument_attribution: package
     research_question: "Do subsidy-tracking methods agree on who subsidises most?"
     pillar: institutions
     outcome_id: government_expenditure
@@ -128,6 +130,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: oecd2025how-f3
     policy_case_id: oecd2025how-pc1
+    instrument_attribution: package
     research_question: "Who captures industrial subsidies?"
     pillar: institutions
     outcome_id: producer_rents
@@ -145,6 +148,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: oecd2025how-f4
     policy_case_id: oecd2025how-pc1
+    instrument_attribution: package
     research_question: "Is heavy subsidisation associated with market-share gains?"
     pillar: tools
     outcome_id: competitiveness
@@ -162,6 +166,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: oecd2025how-f5
     policy_case_id: oecd2025how-pc1
+    instrument_attribution: package
     research_question: "Do governments use concessional finance to rescue distressed industrial firms?"
     pillar: tools
     outcome_id: public_financial_exposure

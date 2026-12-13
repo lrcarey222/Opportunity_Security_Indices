@@ -44,10 +44,20 @@ eb_finding_links <- function(t, v) {
   rows <- lapply(seq_len(nrow(f)), function(i) {
     pc <- f$policy_case_id[i]
     ins <- if (is.na(pc)) "none" else pci$eb_instrument_id[pci$policy_case_id == pc]
+    attr <- f$instrument_attribution[i]
+    prim <- if (is.na(pc)) NA_character_ else t$policy_cases$primary_instrument[match(pc, t$policy_cases$policy_case_id)]
+    if (is.na(attr) || !nzchar(attr)) attr <- if (length(ins) <= 1) "single" else "package"
+    if (attr == "primary" && !is.na(prim)) {
+      # credited to the primary instrument only; the others are recorded as package context
+      credited <- ifelse(ins == prim, "primary", "package_context")
+    } else {
+      credited <- rep(if (length(ins) <= 1 && attr != "package") "single" else "package", length(ins))
+    }
     bar <- if (is.na(pc)) "none" else pcb$barrier_id[pcb$policy_case_id == pc]
     if (!length(ins)) ins <- "none"
     if (!length(bar)) bar <- "unspecified"
     g <- expand.grid(eb_instrument_id = ins, barrier_id = bar, stringsAsFactors = FALSE)
+    g$attribution <- credited[match(g$eb_instrument_id, ins)]
     cbind(f[rep(i, nrow(g)), c("finding_id", "study_id", "policy_case_id", "outcome_id", "outcome_category",
                                 "effect_sign", "assessment", "causal_designation", "evidence_class",
                                 "verification_status", "relevance", "conditions")], g)
@@ -76,8 +86,20 @@ eb_categorize <- function(df) {
 
 eb_count_by <- function(df, keys) {
   if (nrow(df) == 0) return(data.frame())
+  if (!"attribution" %in% names(df)) df$attribution <- "single"
   grp <- interaction(df[keys], drop = TRUE, sep = "\r")
   out <- lapply(split(df, grp), function(d) {
+    # Package findings are reported but never decide an instrument-level category.
+    pkg <- d[d$attribution %in% c("package", "package_context"), , drop = FALSE]
+    d <- d[!d$attribution %in% c("package", "package_context"), , drop = FALSE]
+    if (!nrow(d)) {
+      return(cbind(pkg[1, keys, drop = FALSE], data.frame(
+        n_studies = 0L, n_findings = 0L, n_causal_findings = 0L, n_favourable = 0L, n_null = 0L, n_adverse = 0L,
+        n_mixed = 0L, n_theory_or_model = 0L, n_source_checked = 0L, category = "package_evidence_only",
+        study_ids = NA_character_, finding_ids = NA_character_,
+        n_package_findings = length(unique(pkg$finding_id)),
+        package_finding_ids = paste(sort(unique(pkg$finding_id)), collapse = "|"), stringsAsFactors = FALSE)))
+    }
     emp <- d[d$evidence_class %in% EB_EMPIRICAL, , drop = FALSE]
     cbind(d[1, keys, drop = FALSE], data.frame(
       n_studies = length(unique(d$study_id)),
@@ -94,6 +116,8 @@ eb_count_by <- function(df, keys) {
       category = eb_categorize(d),
       study_ids = paste(sort(unique(d$study_id)), collapse = "|"),
       finding_ids = paste(sort(unique(d$finding_id)), collapse = "|"),
+      n_package_findings = length(unique(pkg$finding_id)),
+      package_finding_ids = if (nrow(pkg)) paste(sort(unique(pkg$finding_id)), collapse = "|") else NA_character_,
       stringsAsFactors = FALSE))
   })
   out <- do.call(rbind, out)
@@ -208,6 +232,9 @@ eb_query <- function(t, v, filters = list()) {
   if (!is.null(filters$min_status)) keep <- keep & eb_status_rank(links$verification_status, v) >=
     eb_status_rank(filters$min_status, v)
   sel <- links[keep, , drop = FALSE]
+  if (!"attribution" %in% names(sel)) sel$attribution <- "single"
+  pkg_ids <- unique(sel$finding_id[sel$attribution %in% c("package", "package_context")])
+  if (!is.null(filters$instrument) || !is.null(filters$family)) sel <- sel[!sel$attribution %in% c("package", "package_context"), , drop = FALSE]
   if (!is.null(filters$strategic_choice)) {
     sc <- t$findings$strategic_choices[match(sel$finding_id, t$findings$finding_id)]
     sel <- sel[has(sc, filters$strategic_choice), , drop = FALSE]
@@ -218,5 +245,5 @@ eb_query <- function(t, v, filters = list()) {
             ifelse(f$assessment == "favourable" & !is.na(f$conditions) & nzchar(f$conditions), "conditional",
             ifelse(f$assessment == "favourable", "supported", f$assessment)))
   list(category = eb_categorize(sel), n_studies = length(unique(sel$study_id)), findings = f,
-       by_category = split(f$finding_id, bucket))
+       by_category = split(f$finding_id, bucket), package_findings = setdiff(pkg_ids, f$finding_id))
 }

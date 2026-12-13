@@ -91,6 +91,7 @@ policy_cases:
 findings:
   - finding_id: acemoglu2012environment-f1
     policy_case_id: acemoglu2012environment-pc1
+    instrument_attribution: package
     research_question: "Can temporary intervention permanently redirect innovation toward clean technologies?"
     pillar: tools
     outcome_id: innovation
@@ -110,6 +111,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section II.B, Proposition on strong versus weak substitutes (temporary subsidy suffices when epsilon >= 1/(1-alpha) and initial environmental quality is high) and Introduction"
   - finding_id: acemoglu2012environment-f2
     policy_case_id: acemoglu2012environment-pc1
+    instrument_attribution: package
     research_question: "When does temporary support fail?"
     pillar: tools
     outcome_id: emissions
@@ -129,6 +131,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section II.B (weak substitutes: temporary intervention insufficient) and Section II.D / Introduction (complements: only way to avoid disaster is to stop long-run growth)"
   - finding_id: acemoglu2012environment-f3
     policy_case_id: acemoglu2012environment-pc1
+    instrument_attribution: package
     research_question: "Is a carbon tax alone as good as a tax plus a clean research subsidy?"
     pillar: tools
     outcome_id: consumer_welfare
@@ -148,6 +151,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section V text (second-best initial tax 40 times first-best at epsilon 10, rho 0.015) and Table 2 (1.02, 1.66, 1.92, 3.15 percent)"
   - finding_id: acemoglu2012environment-f4
     policy_case_id: acemoglu2012environment-pc1
+    instrument_attribution: package
     research_question: "How costly is delaying intervention?"
     pillar: tools
     outcome_id: consumer_welfare

@@ -219,6 +219,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: bown2020united-f4
     policy_case_id: bown2020united-pc3
+    instrument_attribution: package
     research_question: "What were the effects of the 1986 US-Japan Semiconductor Trade Agreement?"
     pillar: tools
     outcome_id: consumer_prices

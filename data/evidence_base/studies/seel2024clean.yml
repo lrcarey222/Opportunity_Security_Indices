@@ -60,6 +60,7 @@ policy_cases:
     program: "IRA energy-community bonus credits for clean electricity and storage, and low-income community bonus for small systems"
     legislation: ["IRA energy community bonus (45, 45Y, 48, 48E)", "IRA 48(e)/48E(h) low-income communities bonus"]
     instrument_ids: [place_based_incentive, investment_tax_credit, production_tax_credit]
+    primary_instrument: place_based_incentive
     objective: "Steer clean-energy investment to communities hit by fossil-fuel decline (brownfields, coal closures, fossil-employment areas) and to low-income communities."
     rationales: [distributional_regional]
     rationale_evidence: "Distributional objective assumed; no market failure in siting is established."
@@ -85,6 +86,7 @@ policy_cases:
 findings:
   - finding_id: seel2024clean-f1
     policy_case_id: seel2024clean-pc1
+    instrument_attribution: primary
     research_question: "Did the energy-community bonus shift where clean capacity is built?"
     pillar: tools
     outcome_id: deployment
@@ -102,6 +104,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: seel2024clean-f2
     policy_case_id: seel2024clean-pc1
+    instrument_attribution: primary
     research_question: "Are developers proposing more projects in energy communities after the bonus?"
     pillar: tools
     outcome_id: deployment
@@ -119,6 +122,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: seel2024clean-f3
     policy_case_id: seel2024clean-pc1
+    instrument_attribution: package
     research_question: "Were energy-community sites economically disadvantaged before the bonus?"
     pillar: tools
     outcome_id: unit_cost
@@ -136,6 +140,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: seel2024clean-f4
     policy_case_id: seel2024clean-pc1
+    instrument_attribution: primary
     research_question: "Did the bonus help projects in energy communities reach completion?"
     pillar: tools
     outcome_id: deployment

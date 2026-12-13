@@ -66,6 +66,7 @@ policy_cases:
     program: "Hinkley Point C contract for difference with NNB Generation Company (EDF and CGN)"
     legislation: ["Energy Act 2013 (UK) CfD regime"]
     instrument_ids: [contract_for_difference, revenue_guarantee]
+    primary_instrument: contract_for_difference
     objective: "Secure new low-carbon, firm generating capacity to meet decarbonisation and security-of-supply goals at least cost."
     rationales: [environmental_externalities, supply_chain_resilience, financial_market_failure]
     rationale_evidence: "The department's strategic case is described; NAO notes most independent views support some nuclear in a least-cost route but finds the economic case for this deal marginal."
@@ -90,6 +91,7 @@ policy_cases:
 
 findings:
   - finding_id: nao2017hinkley-f1
+    instrument_attribution: primary
     policy_case_id: nao2017hinkley-pc1
     research_question: "How exposed are consumers to a long-term revenue guarantee for a FOAK technology?"
     pillar: tools
@@ -108,6 +110,7 @@ findings:
     verification_status: draft_extraction
     check_note: "AI second-pass check 2026-12-10: content confirmed (GBP 6bn to 30bn; department range 11-21bn at 3.5 percent); corrected source_location: para 2.22 and footnote 26 are on printed p. 37, not pp. 38-39."
   - finding_id: nao2017hinkley-f2
+    instrument_attribution: primary
     policy_case_id: nao2017hinkley-pc1
     research_question: "Does placing all FOAK construction risk on private investors give value for money?"
     pillar: tools
@@ -126,6 +129,7 @@ findings:
     verification_status: draft_extraction
     check_note: "AI second-pass check 2026-12-10: content confirmed at Summary para 9 and paras 1.16-1.19, Figure 4 (pp. 22-23); corrected source_location: para 9 is on printed p. 8 only."
   - finding_id: nao2017hinkley-f3
+    instrument_attribution: primary
     policy_case_id: nao2017hinkley-pc1
     research_question: "What did bilateral, non-competitive price setting cost?"
     pillar: institutions
@@ -144,6 +148,7 @@ findings:
     verification_status: draft_extraction
     check_note: "AI second-pass check 2026-12-10: content confirmed (bilateral negotiation; renewables auctions since 2014; 15-year CfD would need about GBP 113/MWh, 2012 prices); corrected source_location: para 10 is on p. 8, para 15 on p. 10, para 2.8 on p. 29."
   - finding_id: nao2017hinkley-f4
+    instrument_attribution: primary
     policy_case_id: nao2017hinkley-pc1
     research_question: "Does a revenue-only contract really transfer FOAK construction risk?"
     pillar: tools
@@ -162,6 +167,7 @@ findings:
     verification_status: draft_extraction
     check_note: "AI second-pass check 2026-12-10: content confirmed (no operating EPR; EPRs in France, Finland and China delayed; EDF finances; risk of further support); corrected source_location: paras 18-21 and 25 are on printed pp. 11-12."
   - finding_id: nao2017hinkley-f5
+    instrument_attribution: primary
     policy_case_id: nao2017hinkley-pc1
     research_question: "Were claimed industrial and strategic benefits planned for and tracked?"
     pillar: institutions

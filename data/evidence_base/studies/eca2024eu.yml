@@ -82,6 +82,7 @@ policy_cases:
 findings:
   - finding_id: eca2024eu-f1
     policy_case_id: eca2024eu-pc1
+    instrument_attribution: package
     research_question: "Were strategic production targets grounded in analysis of feasibility and demand?"
     pillar: institutions
     outcome_id: production_capacity
@@ -99,6 +100,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: eca2024eu-f2
     policy_case_id: eca2024eu-pc1
+    instrument_attribution: package
     research_question: "Do demand mandates and support create enough demand and investment for an immature technology?"
     pillar: tools
     outcome_id: deployment
@@ -116,6 +118,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: eca2024eu-f3
     policy_case_id: eca2024eu-pc1
+    instrument_attribution: package
     research_question: "How does regulatory uncertainty in eligibility rules affect investment timing?"
     pillar: institutions
     outcome_id: final_investment_decision
@@ -133,6 +136,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: eca2024eu-f4
     policy_case_id: eca2024eu-pc1
+    instrument_attribution: package
     research_question: "Does institutional capacity and coordination limit funding effectiveness?"
     pillar: institutions
     outcome_id: state_capacity
@@ -150,6 +154,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: eca2024eu-f5
     policy_case_id: eca2024eu-pc1
+    instrument_attribution: package
     research_question: "Does demand-led market creation address supply-chain dependency?"
     pillar: sectors
     outcome_id: dependency_reduction
@@ -167,6 +172,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: eca2024eu-f6
     policy_case_id: eca2024eu-pc1
+    instrument_attribution: package
     research_question: "Did the EU complete the enabling legal framework?"
     pillar: institutions
     outcome_id: policy_durability

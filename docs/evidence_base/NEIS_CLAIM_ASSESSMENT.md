@@ -2,7 +2,9 @@
 
 **Status: AI-provisional; not researcher-verified.** Review date 2026-12-09; re-assessed 2026-12-10 after extraction
 waves 2-3 (177 studies, 735 findings; see 'Changes after waves 2-3' below) and on 2026-12-12 after waves 4-5
-(235 studies, 965 findings; see 'Re-assessment after waves 4-5' below). Evidence Base v0.1.0.
+(235 studies, 965 findings; see 'Re-assessment after waves 4-5' below). Claim types, NEIS propositions and tested
+formulations were added on 2026-12-12 (see 'Claim types and tested formulations (2026-12-12)' at the end); that section
+supersedes the confidence and verdict columns of the Summary table. Evidence Base v0.1.0.
 
 This document tests the 14 NEIS propositions (C01-C14) against the Evidence Base corpus. It is meant to be able to
 say that a claim is unsupported or wrong, and it does so for several claims. The registry record for each claim is in
@@ -75,6 +77,9 @@ experimental), including draft and abstract-only ones. Context links: C01 1, C03
 C11 2, C13 1, C14 2.
 
 ## Contradictions to NEIS hypotheses
+
+*2026-12-12: most rows below were re-judged as qualifications of the NEIS propositions as tested; the ten links that remain
+genuine contradictions are listed in 'Claim types and tested formulations (2026-12-12)'. The table is kept as history.*
 
 These are the places where the corpus cuts against a NEIS proposition as currently worded, or where studies in the
 corpus disagree with each other. They should not be smoothed over in NEIS products.
@@ -861,3 +866,131 @@ change.
   [negrine2025chips-f1] (D*), which is not specialisation.
 - **C14** (low, unchanged). Qualitative repeats of the leakage mechanism: the Huawei controls were routed around
   through allied fabs [bown2020united-f1] (Q*) and Japan-Korea controls induced substitution [bown2020united-f5] (Q*).
+
+## Claim types and tested formulations (2026-12-12)
+
+**Why this section.** The earlier sections judged each registry statement, sometimes in a stronger form than NEIS's
+own methodology uses it. This review reads what NEIS actually does (`docs/strategic_position.md`,
+`docs/aib_methodology.md` sections 2, 6, 9 and 16, `docs/industrial-policy-strength-methodology.md` sections 1-3 and 8,
+`docs/yards_fences.md`), records that proposition, and judges the evidence against a precise tested formulation of it.
+Each claim now has `claim_type`, `neis_proposition`, `tested_formulation` and `verdict` in `claims.yml`; the full text is
+there and abridged below. This section supersedes the confidence and verdict columns of the Summary table; the earlier
+sections are kept as history. AI-provisional; not researcher-verified.
+
+**Claim types** (vocab `claim_type`). An *empirical claim* can be supported or contradicted directly. A *theoretical
+mechanism* is assessed by whether the mechanism is observed to operate. A *methodological hypothesis* is a NEIS design
+rule; it is assessed through its testable premises. A *normative principle* (for example "instruments should match
+barriers") is neither confirmed nor contradicted; only its empirical premises are judged.
+
+**Genuine contradiction or qualification** (vocab `claim_stance_strength`, field `strength` in `claim_evidence.yml`).
+A link stays `contradicts` with `strength: genuine_contradiction` only when the finding shows the opposite of the tested
+formulation in a setting that meets the conditions NEIS itself sets, with a design that could show it. Findings about a
+different outcome (welfare instead of activity, national instead of local), a setting NEIS already excludes (mature
+commodity nodes, no capability anchor), an unconditioned average, a short horizon, or overlapping instruments are
+qualifications: restanced to `qualifies` with `strength: qualification`. A qualification is not harmless. Several (cost
+per job, displacement, business stealing) are the main limits on how NEIS should use a claim. Absence of positive
+evidence is recorded as a gap, never as a contradiction.
+
+**Package-level findings.** Barwick et al. (shipbuilding entry, production and investment subsidies)
+[barwick2025industrial-f3, barwick2025industrial-f4] and the IRA EV credits [allcott2024effects-f1,
+allcott2024effects-f4, allcott2024effects-f6] are read as evidence about bundles, not single instruments. Instrument
+attribution in the findings table is being audited separately.
+
+| Claim | Type | NEIS proposition (abridged) | Tested formulation (abridged) | Confidence | Verdict |
+|---|---|---|---|---|---|
+| C01 Strategic importance establishes a rationale for assessing intervention | normative principle | Strategic significance is measured per node: supply-chain need (dependence, concentration, risky suppliers, no trusted alternatives: a security and disruption externality) and Strategic Industrial Value (commons and option value: spillovers; market size alone capped). It triggers assessment; Position decides; policy never enters (strategic_position.md decision chain, Principles, sections 1-2; IPS section 2) | Premises: (P1) concentrated dependence on hard-to-substitute inputs has disruption costs that propagate beyond the firms choosing suppliers; (P2) some nodes generate spillovers (C02); so (P3) such nodes merit assessment, not automatic intervention | **moderate** (was low) | Premises supported for disruption (causal: disasters, lockdowns); spillover premise mixed; Need-indicator validity and coercive cut-offs untested |
+| C02 Domestic manufacturing can generate spillovers | empirical claim | Commons = one third of the prize, from curated node attributes (process knowledge, workforce and suppliers, adjacent innovation); mature commodity nodes go to the large-yard case (section 2) | In some nodes domestic production benefits other domestic firms, with incidence varying by node as the attributes assume | low | Existence supported (causal); magnitudes small, partly cross-border; nuclear contradicts the "yes" process-knowledge attribute; Korean HCI no industry-region gain |
+| C03 Industrial policy can create new comparative advantages | empirical claim | Catch Up only with a high prize and a credible pathway: a capability anchor plus corroboration (section 4) | Where an anchor exists, targeted, time-limited policy can raise position (share or RCA with falling cost or rising productivity) in some settings | low | Supported with qualifications for follower economies; costly; untested for advanced economies and cleantech; consistent with the anchor rule |
+| C04 Narrow security interventions outperform broad self-sufficiency | methodological hypothesis | Secure is scoped to the node or sensitive layer with an acute vulnerability; delivery follows trusted supply, not reshoring; AIB nodes are HS6-level (Principles, section 4 Step 1; AIB sections 2, 9, 16) | Node-scoped measures via trusted supply meet the security goal more cheaply than sector-wide self-sufficiency; premises (a) broad is costly, (b) node measures cut the exposure, (c) their spillovers stay small | **low** (was very low) | Indirectly supported: (a) yes, (b) one causal buffer study plus input-specificity evidence, (c) qualified (spillover and leakage); comparison untested |
+| C05 Instruments should match investment barriers | normative principle | IPS binding-constraint fit, 20 of 100 points; gateway caps; fit matrix is judgement (IPS sections 3, 5, 8) | Premise: effects are larger where the relaxed constraint binds; ex-ante diagnosis and fit values tested separately | moderate | Premise supported (causal, finance and tax); diagnosis and fit values untested |
+| C06 Effectiveness varies with maturity | empirical claim | IPS maturity fit, 15 points; wrong maturity caps at 50 (IPS sections 3-4) | Same instrument differs across stages, in the directions the IPS matrix assumes | low | Variation supported; IPS directions only qualitative |
+| C07 Complementary packages can outperform isolated interventions | theoretical mechanism | IPS: same-mechanism instruments substitute; across mechanisms noisy-OR (diminishing returns); conflicting bundles score 0 (IPS sections 3, 8, tests G and H) | (a) same-margin instruments do not add; (b) distinct-constraint instruments are complements | low | (a) supported, and stronger than IPS assumes (overlap can lower returns); (b) only as necessary prerequisites; no package evaluated against its parts |
+| C08 Trade restrictions should be coordinated with capacity development | normative principle | IPS sequencing rules and bundle coherence; negative spillovers reported (IPS sections 3, 8) | Premises: (a) restriction without capacity is costly and leaks; (b) coordination does better | low | (a) supported (causal, short run); (b) untested; protection alone built capacity where prerequisites existed |
+| C09 Deployment support can create industrial capabilities | empirical claim | Accelerate says nothing about where equipment is made; deployment case tags never change a choice; deployment enters industry only via the home-market lift in the market prize (sections 2, 4) | Deployment support builds capability somewhere; a large stable home market raises the chance some locates domestically | low | Global capability supported (structural); domestic capture mixed (German PV against; wind, French nuclear for, descriptive) |
+| C10 Place-based coordination can address investment barriers | empirical claim | Clusters and corridors and sub-national research; not scored in the posture engine or IPS | Place-based programmes can raise investment and activity in targeted places; national effects separate | low | Mixed: many causal local gains (often displaced) against four genuine nulls; national gains only via infrastructure |
+| C11 Conditional support can improve effectiveness | empirical claim | IPS conditionality, 4 points: performance-linked 1.0, eligibility only 0.5; content rules are instruments (IPS section 3) | Enforced performance-linked conditions improve (cost-)effectiveness; eligibility-only less | low | Supported in narrow form (one causal comparison, simulations); no causal test of clawbacks or milestones; sourcing conditions are a separate instrument with costs |
+| C12 Institutional capacity constrains feasible design | empirical claim | IPS implementation capacity, 4 points; country memos (IPS section 3) | Weaker administrative capacity means worse delivery and conditions design effects; capture and durability separate | moderate | Supported with qualifications (audits plus one causal interaction outside industrial policy) |
+| C13 Allied specialization can reduce costs | empirical claim | Partner where need is high and no pathway; partner cells need 0.3 of catch-up strength; AIB costless-diversification frontier (section 4; IPS section 9; AIB sections 6, 9) | Relying on trusted partners' specialised capacity costs less than national capacity in every node | low | Directionally supported against self-sufficiency (modelled; global not allied data); allied-only likely costlier than open trade; fiscal savings unmeasured |
+| C14 Interoperability can improve collective strategic outcomes | theoretical mechanism | AIB COORDINATE (modelled coordination dividend), Strategic Sectoral Compacts, aligned fences (AIB sections 9, 16) | For some instruments (controls, screening, joint procurement, stockpiles) coordinated allied measures achieve what unilateral ones do not | low | Leakage mechanism supported (one causal study plus cases); resilience and coercion unmeasured |
+
+**Contradicting links re-judged.** All 54 links that were `contradicts` now carry a strength: 10 genuine contradictions
+remain, 43 were restanced to `qualifies` and 1 to `context`. The genuine contradictions:
+
+| Claim | Finding | Why it is genuine | Weight |
+|---|---|---|---|
+| C02 | [grubler2010costs-f2] (D) French reactor costs rose about 3.5-fold as the programme scaled | NEIS scores nuclear Refining, Components and Assembly `process_knowledge: yes` | descriptive, source-checked |
+| C02 | [escobarrangel2015revisiting-f2] (A) fleet-wide experience went with higher cost per MW | same node attribute; industry-level, not firm-level, experience | associational; cost data disputed [koomey2017reply-f2] |
+| C02 | [kim2021plantlevel-f3] (C) no industry-region TFP gain in targeted Korean HCI cells | against within-industry-region spillovers in a promoted setting | causal; Lane finds downstream gains [lane2025manufacturing-f5] |
+| C03 | [pack2006case-f1] (R) promoted Japanese and Korean sectors showed no faster TFP | promoted sectors had existing bases | weak: correlational studies, conceded counterfactual gaps |
+| C09 | [ergen2026industrial-f2] (D) the largest PV home market lost its makers | contradicts the home-market leg as `io_home_market` uses it | descriptive, source-checked |
+| C09 | [frondel2010economic-f4] (R*) German PV demand leaked to imports | same case | draft synthesis |
+| C10 | [neumark2010enterprise-f1] (C*) no employment effect of California zones | a spatial incentive with no local effect | causal, draft |
+| C10 | [martin2011public-f4] (A*) French cluster programme attracted no firms | a coordination programme with no location effect | associational, draft |
+| C10 | [nathan2013agglomeration-f1] (R*) Porter-type cluster policies typically show no benefit | coordination programmes in general | review, draft |
+| C10 | [ashenfarb2024placebased-f1] (C*) no queue-entry shift at Energy Community thresholds | spatial adder, investment outcome | causal, draft, 14 months; conflicts with [keuzenkamp2026effectiveness-f1] |
+
+**Supports audit.** A sample of supports links (C01, C04, C07, C09, C11, C12, C13, C14) was re-read against the tested
+formulations; 17 that supported a stronger or different reading were restanced (14 to `qualifies`, 3 to `context`):
+bundle attribution caveats and a descriptive queue statistic on C07; finance-sector learning on C09; content and
+rules-of-origin findings on C11; capture, political durability and market structure on C12 (8 links); trade-flow
+outcomes on C14. C05, C06, C08 and C10 supports were not re-audited in this pass.
+
+**Counts after this review** (links; causal or structural in brackets): C01 11 (6) supports, 0 contradicts, 22 qualifies;
+C02 12 (8), 3 (1), 38; C03 9 (6), 1 (0), 42; C04 15 (5), 0, 26; C05 42 (13), 0, 32; C06 25 (5), 0, 18; C07 12 (1), 0,
+32; C08 19 (8), 0, 23; C09 8 (2), 2 (0), 46; C10 20 (18), 4 (2), 55; C11 11 (5), 0, 42; C12 77 (3), 0, 35; C13 9 (4), 0,
+20; C14 13 (5), 0, 23. 766 links in all.
+
+### What changed, claim by claim
+
+- **C01** (low to moderate). The earlier verdict ("specific failures, not importance, give the rationale") answered a
+  reading NEIS does not make: its Need and Prize are already built from named rationales (dependence and concentration
+  for a security externality; commons for spillovers) and only trigger assessment. Against that proposition the
+  disruption premise has causal support [boehm2019input-f1, carvalho2021supply-f4, barrot2016input-f2] (C, S, C) and
+  [khanna2022supply-f1, lafrognejoussier2022supply-f4] (C*). Still open: whether the Need indicators (import share,
+  HHI, China share) pick out hard-to-substitute inputs, since generic inputs do not propagate [barrot2016input-f2]; no
+  evidence on coercive cut-offs; no valuation of security benefits.
+- **C02** (low). Read as an existence claim applied node by node. Seven contradictions became qualifications (mature
+  segment, recipients' own TFP, horizontal FDI, an abstract-only policy result). Three stand, two of them against
+  NEIS's own nuclear attributes: the nuclear `process_knowledge: yes` values should be reviewed against the cost
+  evidence, or the attribute's meaning (capability to build at all, not cost learning) stated.
+- **C03** (low). Against the anchor-conditioned Catch Up rule, most nulls are unconditioned averages, short horizons or
+  cost results; the DRAM case [irwin1996trade-f2] failed where US firms had already left, which fits the anchor rule.
+  One weak genuine contradiction [pack2006case-f1]. The cost evidence [barwick2025industrial-f3] (S, package) remains
+  the main limit: Catch Up says a position can be built, not that it is worth the subsidy.
+- **C04** (very low to low). Typed as NEIS's node-scoping hypothesis. Premise (a) is supported
+  [fajgelbaum2020return-f4, flaaen2026disentangling-f2] (S, C) and [helveston2022quantifying-f1, bonadio2021global-f1]
+  (M); premise (b) by [lafrognejoussier2022supply-f3] (C*) and [barrot2016input-f2] (C); premise (c) is qualified by
+  spillovers and leakage [crosignani2026securing-f3, crosignani2026securing-f5] (C). The comparison remains untested.
+- **C05** (moderate). Typed as a normative principle; its empirical premise keeps causal support. Unchanged.
+- **C06** (low). Tested against the IPS maturity matrix's directions, which only qualitative evidence supports
+  [geddes2018multiple-f3, dalberg2021gavi-f1] (Q*). Unchanged.
+- **C07** (low). IPS already treats same-mechanism instruments as substitutes, so overlap findings
+  [barwick2025industrial-f4] (S, package), [bistline2025inframarginal-f3] (A) and [allcott2024effects-f1] (C) qualify
+  rather than contradict. But Barwick shows overlap can *lower* returns, and IPS counts production and investment
+  subsidies as different mechanisms that add: worth testing whether producer subsidies on one capacity margin should
+  share a substitution group. The complement leg rests on necessary-prerequisite evidence
+  [popp2021employment-f3] (C*), [johnston2026grid-f4] (A*), [gao2021carbon-f5] (Q), which is not the same as a
+  demonstrated complementarity.
+- **C08** (low). Typed as a normative principle; premise (a) supported, (b) untested. Unchanged.
+- **C09** (low). NEIS's Accelerate posture makes no domestic-manufacturing claim, so most nuclear cost findings
+  qualify. The German PV case is a genuine contradiction of the home-market lift in the market prize, which assumes
+  domestic demand makes domestic production more valuable; wind [lewis2007fostering-f1] (D) points the other way.
+- **C10** (low). Tested on local investment and activity. National-effect, welfare and productivity findings became
+  qualifications; four nulls on the tested outcome stand, all draft and three causal.
+- **C11** (low). IPS scores performance-linked conditions, not content rules. All seven contradicting links concerned
+  sourcing conditions, self-asserted eligibility or compliance costs, so they qualify. The narrow claim rests on one
+  causal comparison [aldy2023investment-f1] (C) and simulations [xing2021what-f5, barwick2025industrial-f5] (S*). IPS's
+  half credit for eligibility-only conditions has weak support [criscuolo2019causal-f2] (C*).
+- **C12** (moderate). Capture, durability and market-structure findings now qualify rather than support; the claim is
+  about administrative capacity. IPS scores durability separately but has no capture sub-score.
+- **C13** (low). Trade-diversion and FTA-theory findings measure allied clubs against open trade; NEIS's Partner
+  posture compares them with national self-sufficiency. Qualifications, not contradictions; the open-trade
+  comparison is still the main caveat for AIB messaging.
+- **C14** (low). The tin agreement collapse [gilbert1996international-f1] (Q*) is a design lesson for joint
+  arrangements (adjustment rules), not evidence against coordination. Harmonisation trade flows no longer count as
+  strategic outcomes.
+
+**Methodology flags from this review** (for NEIS decision, not applied): review nuclear process-knowledge attributes
+(C02); consider wider IPS substitution groups for producer subsidies on one margin (C07); add an input-specificity test
+to supply-chain need or the Secure engine (C01); state that the home-market lift assumes domestic capture and cite
+the German PV counter-case (C09); revisit the 0.5 credit for eligibility-only conditions (C11).

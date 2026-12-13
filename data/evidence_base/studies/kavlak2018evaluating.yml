@@ -90,6 +90,7 @@ policy_cases:
 findings:
   - finding_id: kavlak2018evaluating-f1
     policy_case_id: kavlak2018evaluating-pc1
+    instrument_attribution: package
     research_question: "Which technical variables drove PV module cost decline?"
     pillar: sectors
     outcome_id: unit_cost
@@ -109,6 +110,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 3 p. 16 (efficiency -6.30 USD/W, 23 percent of 1980-2012 decline) and Conclusions p. 26"
   - finding_id: kavlak2018evaluating-f2
     policy_case_id: kavlak2018evaluating-pc1
+    instrument_attribution: package
     research_question: "Did routine learning-by-doing drive clean-tech cost decline?"
     pillar: tools
     outcome_id: learning
@@ -128,6 +130,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Conclusions p. 26 (R&D 59 percent, scale economies 22 percent, routine learning-by-doing 7 percent) and Section 4.2 p. 22 (LBD could be higher under alternative assignments, Fig. S20)"
   - finding_id: kavlak2018evaluating-f3
     policy_case_id: kavlak2018evaluating-pc1
+    instrument_attribution: package
     research_question: "Does the importance of cost-reduction mechanisms change with industrial maturity?"
     pillar: sectors
     outcome_id: unit_cost
@@ -146,6 +149,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: Table 3 p. 16 (plant size -1.08 USD/W, 36 percent of 2001-2012 decline) and Conclusions p. 26 confirmed; removed 'approaching R&D in importance', which the readable text does not state (Fig. 4 bar values not legible in the text layer)"
   - finding_id: kavlak2018evaluating-f4
     policy_case_id: kavlak2018evaluating-pc1
+    instrument_attribution: package
     research_question: "How much of PV cost decline is attributable to market-stimulating (deployment) policies?"
     pillar: tools
     outcome_id: unit_cost

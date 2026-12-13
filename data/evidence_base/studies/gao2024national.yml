@@ -64,6 +64,7 @@ policy_cases:
   - policy_case_id: gao2024national-pc1
     program: "US National Defense Stockpile (Strategic and Critical Materials Stock Piling Act), managed by DLA Strategic Materials"
     instrument_ids: [strategic_stockpile, supplier_diversification_support]
+    primary_instrument: strategic_stockpile
     objective: "Hold strategic and critical materials to meet defence, industrial and essential civilian needs in a national emergency"
     rationales: [supply_chain_resilience, coercion_exposure]
     rationale_evidence: "Assumed by statute; GAO documents dependence (over 90 percent of shortfall materials with zero or one domestic supplier) but does not quantify disruption costs."
@@ -88,6 +89,7 @@ policy_cases:
 
 findings:
   - finding_id: gao2024national-f1
+    instrument_attribution: primary
     policy_case_id: gao2024national-pc1
     research_question: "Is the stockpile resourced and stocked to meet identified requirements?"
     pillar: tools
@@ -107,6 +109,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at GAO-24-106959 Highlights (37 to 99, 167 percent) and pp. 19-20, Figure 7 (148 modelled vs about 100; holdings stable at about 50 types)"
   - finding_id: gao2024national-f2
+    instrument_attribution: primary
     policy_case_id: gao2024national-pc1
     research_question: "Is the stockpile funded at a scale commensurate with its mission?"
     pillar: tools
@@ -125,6 +128,7 @@ findings:
     verification_status: draft_extraction
     check_note: "AI second-pass check 2026-12-09: content confirmed ($18.5 billion, more than 80 times; $218.5 million FY2019-2023). Corrected source_location: the $18.5 billion / 80 times passage is on report p. 26 (not p. 25) and the $218.5 million with footnote 16 is on p. 7."
   - finding_id: gao2024national-f3
+    instrument_attribution: primary
     policy_case_id: gao2024national-pc1
     research_question: "Can the stockpile actually be used in a disruption?"
     pillar: institutions
@@ -143,6 +147,7 @@ findings:
     verification_status: draft_extraction
     check_note: "AI second-pass check 2026-12-09: core result confirmed at GAO-24-106959 pp. 16-17 (release guidance not finalised since the October 2021 delegation; NRO carbon fibre inquiry; no materials released; report dated September 2024). Could not check the conditions note about the recommendation later being marked implemented (August 2025): the GAO product page could not be retrieved."
   - finding_id: gao2024national-f4
+    instrument_attribution: primary
     policy_case_id: gao2024national-pc1
     research_question: "Does the US have the information needed to size a critical-materials stockpile?"
     pillar: institutions

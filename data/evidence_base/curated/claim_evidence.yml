@@ -6,6 +6,10 @@
 # 6 off-topic links dropped and 24 stances or notes corrected (now linked_by: ai_synthesis).
 # Waves 4-5 (2026-12-12): 191 extraction links (ai_extraction_wave4, ai_extraction_wave5) audited by an AI synthesis pass;
 # 10 off-topic links dropped and 21 stances or notes corrected (now linked_by: ai_synthesis).
+# Claim review (2026-12-12): every link that was 'contradicts' now carries strength (genuine_contradiction or
+# qualification) judged against the claim's tested_formulation in claims.yml; qualifications were restanced to
+# qualifies (one to context). A sample of supports links was audited; 17 that supported a stronger or different
+# reading were restanced. Notes end with '2026-12-12 review:'. AI-provisional; not researcher-verified.
 claim_evidence:
 - claim_id: C01
   finding_id: acemoglu2012environment-f1
@@ -155,25 +159,32 @@ claim_evidence:
   linked_by: ai_synthesis
 - claim_id: C02
   finding_id: barwick2025industrial-f6
-  stance: contradicts
-  note: No within-firm or industry-wide learning-by-doing and limited spillovers in a mature segment.
-  linked_by: ai_extraction
+  stance: qualifies
+  strength: qualification
+  note: 'No within-firm or industry-wide learning-by-doing and limited spillovers in a mature segment. 2026-12-12 review: Restanced from contradicts: a mature segment, where NEIS''s commons attributes and
+    large-yard case already expect little learning; limits scope, does not show spillovers absent where NEIS asserts them.'
+  linked_by: ai_synthesis
 - claim_id: C02
   finding_id: criscuolo2019causal-f4
-  stance: contradicts
+  stance: qualifies
+  strength: qualification
   note: 'Causal (IV): subsidised expansion of mature manufacturing in lagging UK regions raised inputs and output but not TFP. Evidence against learning arising automatically from more domestic production;
-    it does not measure spillovers to non-recipient firms.'
+    it does not measure spillovers to non-recipient firms. 2026-12-12 review: Restanced from contradicts: measures recipients'' TFP, not spillovers to other firms.'
   linked_by: ai_synthesis
 - claim_id: C02
   finding_id: grubler2010costs-f2
   stance: contradicts
-  note: Domestic manufacturing and construction experience produced negative learning in a complex, lumpy technology.
-  linked_by: ai_extraction
+  strength: genuine_contradiction
+  note: 'Domestic manufacturing and construction experience produced negative learning in a complex, lumpy technology. 2026-12-12 review: Genuine at node level: NEIS scores nuclear Refining, Components
+    and Assembly process_knowledge ''yes'' (posture_node_attributes.csv); the most centralised programme showed negative cost learning (descriptive).'
+  linked_by: ai_synthesis
 - claim_id: C02
   finding_id: pack2006case-f2
-  stance: contradicts
-  note: Favoured Japanese and Korean sectors had few input-output and labour links to the rest of the economy. The spillover channel looks weak.
-  linked_by: ai_extraction
+  stance: qualifies
+  strength: qualification
+  note: 'Favoured Japanese and Korean sectors had few input-output and labour links to the rest of the economy. The spillover channel looks weak. 2026-12-12 review: Restanced from contradicts: weak linkages
+    from favoured sectors limit magnitude; synthesis citing Pack (2000).'
+  linked_by: ai_synthesis
 - claim_id: C02
   finding_id: amiti2007trade-f1
   stance: qualifies
@@ -290,25 +301,33 @@ claim_evidence:
   linked_by: ai_extraction
 - claim_id: C03
   finding_id: barwick2025industrial-f3
-  stance: contradicts
-  note: Profit gains were only about 18% of subsidy cost, with excess capacity and inefficient entrants. Share gains did not produce a self-sustaining, cost-competitive industry within the model horizon.
-  linked_by: ai_extraction
+  stance: qualifies
+  strength: qualification
+  note: 'Profit gains were only about 18% of subsidy cost, with excess capacity and inefficient entrants. Share gains did not produce a self-sustaining, cost-competitive industry within the model horizon.
+    2026-12-12 review: Restanced from contradicts: share rose; the finding is about cost-effectiveness and sustainability (a strong cost qualification), which the Catch Up posture does not claim to settle.
+    Package-level result (entry, production and investment subsidies).'
+  linked_by: ai_synthesis
 - claim_id: C03
   finding_id: juhasz2024new-f6
-  stance: contradicts
-  note: 'Draft, review citing Blonigen (2016; outside corpus, not extracted): steel industrial policies worsened downstream export performance in developing countries, the opposite of Lane''s Korean result.'
+  stance: qualifies
+  strength: qualification
+  note: 'Draft, review citing Blonigen (2016; outside corpus, not extracted): steel industrial policies worsened downstream export performance in developing countries, the opposite of Lane''s Korean result.
+    2026-12-12 review: Restanced from contradicts: a downstream cost, from a review citing an unextracted study.'
   linked_by: ai_synthesis
 - claim_id: C03
   finding_id: pack2006case-f1
   stance: contradicts
+  strength: genuine_contradiction
   note: 'Synthesis of older sector-level studies: promoted Japanese and Korean sectors showed no faster TFP growth. Conflicts directly with Lane''s causal result for Korea''s HCI drive [lane2025manufacturing-f3];
-    the authors concede missing counterfactuals.'
+    the authors concede missing counterfactuals. 2026-12-12 review: Genuine but weak: promoted sectors with existing bases showed no faster TFP; synthesis of correlational studies whose authors concede
+    missing counterfactuals; conflicts with Lane [lane2025manufacturing-f3].'
   linked_by: ai_synthesis
 - claim_id: C03
   finding_id: probst2020shortterm-f5
-  stance: contradicts
-  note: Three years of LCR protection did not narrow the roughly 14% module cost gap or generate exports.
-  linked_by: ai_extraction
+  stance: qualifies
+  strength: qualification
+  note: 'Three years of LCR protection did not narrow the roughly 14% module cost gap or generate exports. 2026-12-12 review: Restanced from contradicts: a three-year horizon; NEIS makes no short-run claim.'
+  linked_by: ai_synthesis
 - claim_id: C03
   finding_id: aghion2016carbon-f4
   stance: qualifies
@@ -640,9 +659,12 @@ claim_evidence:
   linked_by: ai_extraction
 - claim_id: C07
   finding_id: barwick2025industrial-f4
-  stance: contradicts
+  stance: qualifies
+  strength: qualification
   note: 'Structural: combining entry, production and investment subsidies lowered the return because distortions are convex; entry subsidies were wasteful on their own. Stacking subsidies on overlapping
-    margins made the package worse than its best component. Does not test packages aimed at different barriers.'
+    margins made the package worse than its best component. Does not test packages aimed at different barriers. 2026-12-12 review: Restanced from contradicts: overlapping producer subsidies on one capacity
+    margin, the case the tested formulation excludes; but IPS treats production and investment subsidies as different mechanisms that add (noisy-OR), and here combining them lowered the return per dollar.
+    Package-level result.'
   linked_by: ai_synthesis
 - claim_id: C07
   finding_id: aghion2016carbon-f3
@@ -797,9 +819,11 @@ claim_evidence:
   linked_by: ai_extraction
 - claim_id: C09
   finding_id: grubler2010costs-f2
-  stance: contradicts
-  note: Deployment at scale did not yield cost learning. Real construction cost per kW rose about 3.5-fold.
-  linked_by: ai_extraction
+  stance: qualifies
+  strength: qualification
+  note: 'Deployment at scale did not yield cost learning. Real construction cost per kW rose about 3.5-fold. 2026-12-12 review: Restanced from contradicts: no cost learning, but the same programme built
+    a complete domestic industry [grubler2010costs-f1].'
+  linked_by: ai_synthesis
 - claim_id: C09
   finding_id: barwick2025drive-f4
   stance: qualifies
@@ -906,19 +930,24 @@ claim_evidence:
   linked_by: ai_synthesis
 - claim_id: C10
   finding_id: kline2014local-f4
-  stance: contradicts
-  note: 'Big-push coordination rationale not supported: agglomeration gains in the TVA region offset losses elsewhere.'
-  linked_by: ai_extraction
+  stance: qualifies
+  strength: qualification
+  note: 'Big-push coordination rationale not supported: agglomeration gains in the TVA region offset losses elsewhere. 2026-12-12 review: Restanced from contradicts: about national net effects; local gains
+    were real and came through infrastructure [kline2014local-f5].'
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: slattery2020evaluating-f2
-  stance: contradicts
-  note: Firm-specific incentive deals show no detectable employment spillovers beyond the targeted industry or countywide.
-  linked_by: ai_extraction
+  stance: qualifies
+  strength: qualification
+  note: 'Firm-specific incentive deals show no detectable employment spillovers beyond the targeted industry or countywide. 2026-12-12 review: Restanced from contradicts: no gains beyond the targeted industry
+    or countywide; the targeted investment itself occurred [slattery2020evaluating-f1]. A strong limit on wider local effects.'
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: slattery2020evaluating-f3
-  stance: contradicts
-  note: Weakly suggestive house-price declines after winning deals hint at negative average welfare effects.
-  linked_by: ai_extraction
+  stance: qualifies
+  strength: qualification
+  note: 'Weakly suggestive house-price declines after winning deals hint at negative average welfare effects. 2026-12-12 review: Restanced from contradicts: a welfare signal, weakly significant (draft).'
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: busso2013assessing-f5
   stance: qualifies
@@ -976,9 +1005,10 @@ claim_evidence:
   linked_by: ai_extraction
 - claim_id: C11
   finding_id: conconi2018final-f3
-  stance: supports
-  note: Compliance with sourcing conditions rose with the value of the preferential access offered.
-  linked_by: ai_extraction
+  stance: context
+  note: 'Compliance with sourcing conditions rose with the value of the preferential access offered. 2026-12-12 review: Restanced from supports to context: compliance with rules of origin, not conditional
+    support.'
+  linked_by: ai_synthesis
 - claim_id: C11
   finding_id: eca2022eu-f4
   stance: supports
@@ -996,14 +1026,18 @@ claim_evidence:
   linked_by: ai_extraction
 - claim_id: C11
   finding_id: criscuolo2019causal-f2
-  stance: contradicts
-  note: 'Draft, causal: grants conditional on applicants asserting need still went to large firms that showed no additional employment. A need condition did not secure additionality.'
+  stance: qualifies
+  strength: qualification
+  note: 'Draft, causal: grants conditional on applicants asserting need still went to large firms that showed no additional employment. A need condition did not secure additionality. 2026-12-12 review:
+    Restanced from contradicts: a self-asserted need (eligibility) condition, not performance-linked; bears on the half credit IPS gives eligibility-only conditions (draft).'
   linked_by: ai_synthesis
 - claim_id: C11
   finding_id: probst2020shortterm-f1
-  stance: contradicts
-  note: Conditioning auction support on domestic content raised solar power costs by about 6% per kWh with no clear short-run capability gain.
-  linked_by: ai_extraction
+  stance: qualifies
+  strength: qualification
+  note: 'Conditioning auction support on domestic content raised solar power costs by about 6% per kWh with no clear short-run capability gain. 2026-12-12 review: Restanced from contradicts: a sourcing
+    (content) condition, which IPS treats as an instrument, not as conditionality.'
+  linked_by: ai_synthesis
 - claim_id: C11
   finding_id: chen2008regionalism-f3
   stance: qualifies
@@ -1051,9 +1085,10 @@ claim_evidence:
   linked_by: ai_extraction
 - claim_id: C12
   finding_id: barwick2025industrial-f5
-  stance: supports
-  note: The actual White List favoured SOEs over the most efficient firms, which the authors attribute to information asymmetry or capture.
-  linked_by: ai_extraction
+  stance: qualifies
+  note: 'The actual White List favoured SOEs over the most efficient firms, which the authors attribute to information asymmetry or capture. 2026-12-12 review: Restanced from supports: information asymmetry
+    or capture, distinct from administrative capacity.'
+  linked_by: ai_synthesis
 - claim_id: C12
   finding_id: eca2022eu-f4
   stance: supports
@@ -1190,20 +1225,25 @@ claim_evidence:
   linked_by: ai_synthesis
 - claim_id: C13
   finding_id: bagwell1999economic-f4
-  stance: contradicts
+  stance: qualifies
+  strength: qualification
   note: 'Theory: preferential clubs (FTAs) undermine efficient multilateral cooperation. Customs unions are compatible only among similar partners with MFN external tariffs. This cautions against allied-club
-    specialisation as a cost reducer.'
-  linked_by: ai_extraction
+    specialisation as a cost reducer. 2026-12-12 review: Restanced from contradicts: relative to open multilateral trade, not to national self-sufficiency (theory, draft).'
+  linked_by: ai_synthesis
 - claim_id: C13
   finding_id: chen2008regionalism-f2
-  stance: contradicts
-  note: 'Associational: EU/EFTA standards harmonisation on average lowered imports from outside the club (trade diversion). Relative to open sourcing, a closed allied arrangement adds costs.'
+  stance: qualifies
+  strength: qualification
+  note: 'Associational: EU/EFTA standards harmonisation on average lowered imports from outside the club (trade diversion). Relative to open sourcing, a closed allied arrangement adds costs. 2026-12-12
+    review: Restanced from contradicts: trade diversion relative to open trade, not to national self-sufficiency.'
   linked_by: ai_synthesis
 - claim_id: C13
   finding_id: chen2008regionalism-f3
-  stance: contradicts
-  note: Recognition restricted to members (restrictive rules of origin) diverts trade from outsiders, so closed allied clubs carry efficiency costs. Associational.
-  linked_by: ai_extraction
+  stance: qualifies
+  strength: qualification
+  note: 'Recognition restricted to members (restrictive rules of origin) diverts trade from outsiders, so closed allied clubs carry efficiency costs. Associational. 2026-12-12 review: Restanced from contradicts:
+    trade diversion relative to open trade, not to national self-sufficiency.'
+  linked_by: ai_synthesis
 - claim_id: C13
   finding_id: barwick2025drive-f4
   stance: qualifies
@@ -1242,14 +1282,14 @@ claim_evidence:
   linked_by: ai_synthesis
 - claim_id: C14
   finding_id: chen2008regionalism-f1
-  stance: supports
-  note: Regional harmonisation of standards raises trade among participants.
-  linked_by: ai_extraction
+  stance: qualifies
+  note: 'Regional harmonisation of standards raises trade among participants. 2026-12-12 review: Restanced from supports: an economic (trade) outcome, not a strategic one.'
+  linked_by: ai_synthesis
 - claim_id: C14
   finding_id: chen2008regionalism-f4
-  stance: supports
-  note: Open mutual recognition (no restrictive origin rules) raises trade for members and non-members alike.
-  linked_by: ai_extraction
+  stance: qualifies
+  note: 'Open mutual recognition (no restrictive origin rules) raises trade for members and non-members alike. 2026-12-12 review: Restanced from supports: an economic (trade) outcome, not a strategic one.'
+  linked_by: ai_synthesis
 - claim_id: C14
   finding_id: coe1995international-f3
   stance: supports
@@ -1324,10 +1364,11 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C09
   finding_id: wu2026where-f1
-  stance: contradicts
-  note: A heavily subsidised entrant did not raise net local semiconductor employment, because incumbent contraction offset its hiring. Subsidised capacity is not the same as net capability gains, at least
-    in the early phase.
-  linked_by: ai_extraction_wave2_3
+  stance: context
+  strength: qualification
+  note: 'A heavily subsidised entrant did not raise net local semiconductor employment, because incumbent contraction offset its hiring. Subsidised capacity is not the same as net capability gains, at least
+    in the early phase. 2026-12-12 review: Restanced from contradicts to context: a production subsidy (CHIPS), not deployment support; bears on C03 and C11.'
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: erten2025employment-f1
   stance: supports
@@ -1499,9 +1540,10 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C07
   finding_id: brander2015effects-f1
-  stance: supports
-  note: Minority public co-investment alongside private VC is associated with higher exit rates. The public-private combination outperforms either alone.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  note: 'Minority public co-investment alongside private VC is associated with higher exit rates. The public-private combination outperforms either alone. 2026-12-12 review: Restanced from supports: a co-investment
+    structure within one instrument, not a policy package.'
+  linked_by: ai_synthesis
 - claim_id: C07
   finding_id: brander2015effects-f2
   stance: qualifies
@@ -1606,19 +1648,23 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C10
   finding_id: martin2011public-f2
-  stance: contradicts
-  note: The French cluster-coordination grants did not raise firm productivity.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'The French cluster-coordination grants did not raise firm productivity. 2026-12-12 review: Restanced from contradicts: a productivity outcome, not investment.'
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: martin2011public-f4
   stance: contradicts
-  note: The cluster policy did not attract other firms to the targeted clusters.
-  linked_by: ai_extraction_wave2_3
+  strength: genuine_contradiction
+  note: 'The cluster policy did not attract other firms to the targeted clusters. 2026-12-12 review: Genuine but weak (associational, draft): a coordination programme did not attract firms to the targeted
+    clusters.'
+  linked_by: ai_synthesis
 - claim_id: C12
   finding_id: martin2011public-f1
-  stance: supports
-  note: An equity-oriented agency kept targeting declining firms and regions despite an efficiency mandate. Institutional continuity or capture limited what the design could achieve.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  note: 'An equity-oriented agency kept targeting declining firms and regions despite an efficiency mandate. Institutional continuity or capture limited what the design could achieve. 2026-12-12 review:
+    Restanced from supports: mandate drift or capture, distinct from administrative capacity.'
+  linked_by: ai_synthesis
 - claim_id: C03
   finding_id: martin2011public-f1
   stance: qualifies
@@ -1653,8 +1699,10 @@ claim_evidence:
 - claim_id: C02
   finding_id: escobarrangel2015revisiting-f2
   stance: contradicts
-  note: Fleet-wide cumulative experience in the most centralised nuclear programme went with higher, not lower, cost per MW.
-  linked_by: ai_extraction_wave2_3
+  strength: genuine_contradiction
+  note: 'Fleet-wide cumulative experience in the most centralised nuclear programme went with higher, not lower, cost per MW. 2026-12-12 review: Genuine at node level: fleet-wide (industry-level) experience
+    raised cost per MW in a node NEIS scores process_knowledge ''yes''; associational, and the cost data are disputed [koomey2017reply-f2].'
+  linked_by: ai_synthesis
 - claim_id: C09
   finding_id: escobarrangel2015revisiting-f3
   stance: qualifies
@@ -1667,9 +1715,11 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C09
   finding_id: koomey2017reply-f3
-  stance: contradicts
-  note: The authors argue that, apart from unaudited Korean data, modern national nuclear build-outs show escalation rather than learning.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'The authors argue that, apart from unaudited Korean data, modern national nuclear build-outs show escalation rather than learning. 2026-12-12 review: Restanced from contradicts: cost escalation,
+    not absence of capability.'
+  linked_by: ai_synthesis
 - claim_id: C05
   finding_id: koomey2017reply-f1
   stance: supports
@@ -1682,9 +1732,11 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C02
   finding_id: berthelemy2015nuclear-f3
-  stance: contradicts
-  note: In nuclear, the innovation stock went with higher construction costs. Innovation did not translate into cost-reducing spillovers.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'In nuclear, the innovation stock went with higher construction costs. Innovation did not translate into cost-reducing spillovers. 2026-12-12 review: Restanced from contradicts: an innovation (patent)
+    stock, not production experience; associational.'
+  linked_by: ai_synthesis
 - claim_id: C12
   finding_id: berthelemy2015nuclear-f2
   stance: qualifies
@@ -1712,9 +1764,10 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C12
   finding_id: nao2017hinkley-f3
-  stance: supports
-  note: With a single ready developer and no competition, the government had little bargaining power and was locked in after 2013.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  note: 'With a single ready developer and no competition, the government had little bargaining power and was locked in after 2013. 2026-12-12 review: Restanced from supports: market structure and bargaining
+    power, not administrative capacity.'
+  linked_by: ai_synthesis
 - claim_id: C06
   finding_id: nao2017hinkley-f4
   stance: supports
@@ -1787,9 +1840,11 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C03
   finding_id: eca2025eu-f2
-  stance: contradicts
-  note: A decade of EU strategy raised capacity 63% but the global share still fell. Industrial policy did not create comparative advantage.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'A decade of EU strategy raised capacity 63% but the global share still fell. Industrial policy did not create comparative advantage. 2026-12-12 review: Restanced from contradicts: descriptive,
+    no counterfactual; capacity rose while world share fell.'
+  linked_by: ai_synthesis
 - claim_id: C03
   finding_id: eca2025eu-f1
   stance: qualifies
@@ -1858,9 +1913,10 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C12
   finding_id: gao2026semiconductors-f4
-  stance: supports
-  note: R&D institutions (NSTC/Natcast) were cancelled on legal grounds with no plan to meet statute. Institutional fragility constrains the programme.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  note: 'R&D institutions (NSTC/Natcast) were cancelled on legal grounds with no plan to meet statute. Institutional fragility constrains the programme. 2026-12-12 review: Restanced from supports: political
+    and legal durability, a separate constraint.'
+  linked_by: ai_synthesis
 - claim_id: C13
   finding_id: goldberg2024industrial-f2
   stance: supports
@@ -1884,8 +1940,11 @@ claim_evidence:
 - claim_id: C02
   finding_id: kim2021plantlevel-f3
   stance: contradicts
-  note: Targeted Korean HCI industry-regions grew in output and plant TFP, but industry-level TFP did not rise relative to controls. Expansion did not turn into aggregate productivity gains.
-  linked_by: ai_extraction_wave2_3
+  strength: genuine_contradiction
+  note: 'Targeted Korean HCI industry-regions grew in output and plant TFP, but industry-level TFP did not rise relative to controls. Expansion did not turn into aggregate productivity gains. 2026-12-12
+    review: Genuine: causal; targeted industry-regions show no aggregate TFP gain despite plant gains, against within-industry-region spillovers in a promoted setting. Lane finds downstream gains for the
+    same drive [lane2025manufacturing-f5].'
+  linked_by: ai_synthesis
 - claim_id: C02
   finding_id: kim2021plantlevel-f2
   stance: qualifies
@@ -1919,9 +1978,11 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C02
   finding_id: beason1996growth-f2
-  stance: contradicts
-  note: 'Abstract only: no evidence that Japanese industrial policy measures raised productivity in 1955-1990.'
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'Abstract only: no evidence that Japanese industrial policy measures raised productivity in 1955-1990. 2026-12-12 review: Restanced from contradicts: abstract only, and about the policy''s effect
+    on productivity (C03), not spillovers from production.'
+  linked_by: ai_synthesis
 - claim_id: C03
   finding_id: beason1996growth-f1
   stance: qualifies
@@ -1929,9 +1990,10 @@ claim_evidence:
   linked_by: ai_synthesis
 - claim_id: C12
   finding_id: beason1996growth-f1
-  stance: supports
-  note: 'Abstract only: actual allocations diverged from the economic rationale, consistent with political-economy limits on targeting.'
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  note: 'Abstract only: actual allocations diverged from the economic rationale, consistent with political-economy limits on targeting. 2026-12-12 review: Restanced from supports: political-economy allocation,
+    distinct from administrative capacity (abstract only).'
+  linked_by: ai_synthesis
 - claim_id: C02
   finding_id: branstetter2002research-f1
   stance: qualifies
@@ -1975,8 +2037,10 @@ claim_evidence:
 - claim_id: C09
   finding_id: ergen2026industrial-f2
   stance: contradicts
-  note: The world's largest deployment market (German EEG) did not keep domestic PV manufacturing alive. Capacity collapsed to about 1.5 GWp by 2012 as subsidised demand went to Chinese imports.
-  linked_by: ai_extraction_wave2_3
+  strength: genuine_contradiction
+  note: 'The world''s largest deployment market (German EEG) did not keep domestic PV manufacturing alive. Capacity collapsed to about 1.5 GWp by 2012 as subsidised demand went to Chinese imports. 2026-12-12
+    review: Genuine: the largest home market, with deployment support, did not retain domestic capability under import competition; contradicts the home-market leg (io_home_market) as NEIS uses it. Descriptive.'
+  linked_by: ai_synthesis
 - claim_id: C09
   finding_id: ergen2026industrial-f1
   stance: supports
@@ -2050,9 +2114,11 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C03
   finding_id: kee2025nickel-f2
-  stance: contradicts
-  note: Average firm size fell and inefficient entrants rose, which the authors read as an allocative productivity loss. The value-added gain is not a comparative advantage.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'Average firm size fell and inefficient entrants rose, which the authors read as an allocative productivity loss. The value-added gain is not a comparative advantage. 2026-12-12 review: Restanced
+    from contradicts: an allocative cost downstream of an export ban; the processing gain is the comparative-advantage leg.'
+  linked_by: ai_synthesis
 - claim_id: C03
   finding_id: kee2025nickel-f5
   stance: qualifies
@@ -2121,14 +2187,18 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C07
   finding_id: bistline2025inframarginal-f3
-  stance: contradicts
-  note: Stacking a federal credit on a binding state RPS is overlapping support with no added deployment, so the package performs worse than either instrument alone on fiscal grounds.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'Stacking a federal credit on a binding state RPS is overlapping support with no added deployment, so the package performs worse than either instrument alone on fiscal grounds. 2026-12-12 review:
+    Restanced from contradicts: overlap with a binding mandate, a same-margin case; supports treating a binding mandate as already covering the constraint.'
+  linked_by: ai_synthesis
 - claim_id: C07
   finding_id: allcott2024effects-f1
-  stance: contradicts
-  note: 'The parallel 45W lease credit undid the 30D content rules: about a 40-45 pp shift to leasing for vehicles that lost eligibility. Poorly coordinated instruments undermined each other.'
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'The parallel 45W lease credit undid the 30D content rules: about a 40-45 pp shift to leasing for vehicles that lost eligibility. Poorly coordinated instruments undermined each other. 2026-12-12
+    review: Restanced from contradicts: an uncoordinated parallel channel undid a condition; evidence about conflicting bundles (IPS scores them 0), not about complementary ones.'
+  linked_by: ai_synthesis
 - claim_id: C08
   finding_id: allcott2024effects-f3
   stance: qualifies
@@ -2147,14 +2217,17 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C11
   finding_id: allcott2024effects-f4
-  stance: supports
-  note: The content condition raises domestic benefit per dollar (MVPF about 1.96 vs pre-IRA). Much of that comes from shifting profits away from foreign firms, not from climate gains.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  note: 'The content condition raises domestic benefit per dollar (MVPF about 1.96 vs pre-IRA). Much of that comes from shifting profits away from foreign firms, not from climate gains. 2026-12-12 review:
+    Restanced from supports: a content condition shifting benefit to domestic producers; IPS conditionality is performance-linked, not sourcing.'
+  linked_by: ai_synthesis
 - claim_id: C11
   finding_id: allcott2024effects-f6
-  stance: contradicts
-  note: Buy American conditions cut the credits' environmental benefit. Removing them raises EV uptake and lowers CO2, and raises US welfare under a global carbon value.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'Buy American conditions cut the credits'' environmental benefit. Removing them raises EV uptake and lowers CO2, and raises US welfare under a global carbon value. 2026-12-12 review: Restanced from
+    contradicts: a sourcing condition trading domestic benefit against climate benefit; objective-dependent.'
+  linked_by: ai_synthesis
 - claim_id: C11
   finding_id: allcott2024effects-f5
   stance: qualifies
@@ -2319,9 +2392,10 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C12
   finding_id: crs2026tech-f2
-  stance: supports
-  note: Announced hub grants were withdrawn and re-competed, showing that durable follow-through constrains place-based designs.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  note: 'Announced hub grants were withdrawn and re-competed, showing that durable follow-through constrains place-based designs. 2026-12-12 review: Restanced from supports: political durability, a separate
+    constraint.'
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: crs2026tech-f2
   stance: qualifies
@@ -2502,9 +2576,11 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C14
   finding_id: gilbert1996international-f1
-  stance: contradicts
-  note: The multilateral tin buffer stock collapsed after defending too high a price. Rubber survived only by being inert, a cautionary case for allied price-floor or stockpile clubs.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'The multilateral tin buffer stock collapsed after defending too high a price. Rubber survived only by being inert, a cautionary case for allied price-floor or stockpile clubs. 2026-12-12 review:
+    Restanced from contradicts: a design failure (price defence without downward adjustment) in a commodity price arrangement; limits how joint arrangements must be built.'
+  linked_by: ai_synthesis
 - claim_id: C14
   finding_id: gilbert1996international-f4
   stance: qualifies
@@ -2532,14 +2608,17 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C03
   finding_id: rotunno2024trade-f4
-  stance: contradicts
-  note: Across countries, subsidies did not shift comparative advantage or substitute for imports. The exception is G20 emerging markets.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'Across countries, subsidies did not shift comparative advantage or substitute for imports. The exception is G20 emerging markets. 2026-12-12 review: Restanced from contradicts: an average effect
+    not conditioned on a capability anchor; positive only for G20 emerging markets. The absence of positive evidence for advanced economies is a gap, not a refutation (draft).'
+  linked_by: ai_synthesis
 - claim_id: C12
   finding_id: rotunno2024trade-f5
-  stance: supports
-  note: Subsidies follow pre-existing trade surges, consistent with capture by winners and losers. Institutional selection limits targeting.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  note: 'Subsidies follow pre-existing trade surges, consistent with capture by winners and losers. Institutional selection limits targeting. 2026-12-12 review: Restanced from supports: capture or political
+    selection, a constraint distinct from administrative capacity.'
+  linked_by: ai_synthesis
 - claim_id: C01
   finding_id: rotunno2024trade-f5
   stance: qualifies
@@ -2547,14 +2626,17 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C11
   finding_id: schmitz2025costs-f1
-  stance: contradicts
-  note: Strict ex-ante IPCEI conditions caused multi-year delays, deterred frontier firms and penalised commercial ramp-up.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'Strict ex-ante IPCEI conditions caused multi-year delays, deterred frontier firms and penalised commercial ramp-up. 2026-12-12 review: Restanced from contradicts: ex-ante eligibility conditions
+    with compliance costs (qualitative, draft); a design qualification.'
+  linked_by: ai_synthesis
 - claim_id: C11
   finding_id: schmitz2025costs-f3
-  stance: contradicts
-  note: Conditionality costs screened out SMEs and concentrated aid in large firms.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'Conditionality costs screened out SMEs and concentrated aid in large firms. 2026-12-12 review: Restanced from contradicts: compliance costs screen out SMEs (qualitative, draft).'
+  linked_by: ai_synthesis
 - claim_id: C14
   finding_id: schmitz2025costs-f2
   stance: qualifies
@@ -2619,9 +2701,10 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C07
   finding_id: rand2026queued-f2
-  stance: supports
-  note: 61-month median request-to-operation times mean generation incentives depend on complementary transmission and interconnection reform.
-  linked_by: ai_extraction_wave2_3
+  stance: context
+  note: '61-month median request-to-operation times mean generation incentives depend on complementary transmission and interconnection reform. 2026-12-12 review: Restanced from supports to context: descriptive
+    queue delays; not evidence about a package.'
+  linked_by: ai_synthesis
 - claim_id: C06
   finding_id: rand2026queued-f3
   stance: qualifies
@@ -2712,9 +2795,11 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C03
   finding_id: irwin1996trade-f2
-  stance: contradicts
-  note: Managed trade did not restore comparative advantage in commodity memory. US strength came instead from moving into microprocessors without that protection.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'Managed trade did not restore comparative advantage in commodity memory. US strength came instead from moving into microprocessors without that protection. 2026-12-12 review: Restanced from contradicts:
+    protection in a segment US firms had already left (no capability anchor), consistent with the NEIS pathway rule; US strength came in differentiated products.'
+  linked_by: ai_synthesis
 - claim_id: C08
   finding_id: irwin1996trade-f3
   stance: qualifies
@@ -2783,9 +2868,11 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C09
   finding_id: ccomptes2020filiere-f4
-  stance: contradicts
-  note: Building the EPR at home and abroad gave no demonstrated learning. Every unit overran, and the EPR2 redesign resets the learning curve.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'Building the EPR at home and abroad gave no demonstrated learning. Every unit overran, and the EPR2 redesign resets the learning curve. 2026-12-12 review: Restanced from contradicts: cost overruns
+    and a design reset, not absence of capability.'
+  linked_by: ai_synthesis
 - claim_id: C06
   finding_id: ccomptes2020filiere-f1
   stance: supports
@@ -2852,8 +2939,10 @@ claim_evidence:
 - claim_id: C09
   finding_id: frondel2010economic-f4
   stance: contradicts
-  note: German PV deployment support largely went to imported modules (domestic output was about a third of 2005 installations). Demand support did not secure domestic manufacturing.
-  linked_by: ai_extraction_wave2_3
+  strength: genuine_contradiction
+  note: 'German PV deployment support largely went to imported modules (domestic output was about a third of 2005 installations). Demand support did not secure domestic manufacturing. 2026-12-12 review:
+    Genuine but weak (draft synthesis): German PV demand leaked to imports; same case as [ergen2026industrial-f2].'
+  linked_by: ai_synthesis
 - claim_id: C09
   finding_id: eca2024eu-f5
   stance: qualifies
@@ -2861,9 +2950,10 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C09
   finding_id: egli2018dynamic-f2
-  stance: supports
-  note: Deployment correlated with finance-industry learning (debt margins down about 11% per doubling), a non-manufacturing capability. The evidence is associational.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  note: 'Deployment correlated with finance-industry learning (debt margins down about 11% per doubling), a non-manufacturing capability. The evidence is associational. 2026-12-12 review: Restanced from
+    supports: finance-sector learning, not industrial capability.'
+  linked_by: ai_synthesis
 - claim_id: C09
   finding_id: jansen2020offshore-f1
   stance: qualifies
@@ -2946,9 +3036,11 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C11
   finding_id: head2024laffer-f3
-  stance: contradicts
-  note: Stricter content conditions (85% or 100%) lower parts employment and raise prices in the calibrated model, and the published version finds losses even at 75%.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  strength: qualification
+  note: 'Stricter content conditions (85% or 100%) lower parts employment and raise prices in the calibrated model, and the published version finds losses even at 75%. 2026-12-12 review: Restanced from
+    contradicts: a content rule, not performance-linked conditionality (structural, draft).'
+  linked_by: ai_synthesis
 - claim_id: C13
   finding_id: head2024laffer-f4
   stance: qualifies
@@ -2996,9 +3088,10 @@ claim_evidence:
   linked_by: ai_extraction_wave2_3
 - claim_id: C07
   finding_id: bcg2015advance-f4
-  stance: supports
-  note: Evaluators say uptake depended on parallel Gavi co-financing, advocacy and the WHO recommendation, so the AMC cannot be credited alone.
-  linked_by: ai_extraction_wave2_3
+  stance: qualifies
+  note: 'Evaluators say uptake depended on parallel Gavi co-financing, advocacy and the WHO recommendation, so the AMC cannot be credited alone. 2026-12-12 review: Restanced from supports: an attribution
+    caveat about a bundle, not evidence that it outperformed its parts.'
+  linked_by: ai_synthesis
 - claim_id: C04
   finding_id: bcg2015advance-f3
   stance: qualifies
@@ -3098,9 +3191,11 @@ claim_evidence:
   linked_by: ai_extraction_wave4
 - claim_id: C02
   finding_id: aitken1999domestic-f1
-  stance: contradicts
-  note: Foreign-owned production in an industry lowers the productivity of domestic plants there (market stealing), not learning spillovers.
-  linked_by: ai_extraction_wave4
+  stance: qualifies
+  strength: qualification
+  note: 'Foreign-owned production in an industry lowers the productivity of domestic plants there (market stealing), not learning spillovers. 2026-12-12 review: Restanced from contradicts: horizontal FDI
+    channel only; NEIS commons attributes describe the node, not inward FDI.'
+  linked_by: ai_synthesis
 - claim_id: C02
   finding_id: aitken1999domestic-f3
   stance: qualifies
@@ -3149,8 +3244,9 @@ claim_evidence:
 - claim_id: C10
   finding_id: neumark2010enterprise-f1
   stance: contradicts
-  note: California's state enterprise zones (hiring credits and tax benefits) had no detectable employment effect.
-  linked_by: ai_extraction_wave4
+  strength: genuine_contradiction
+  note: 'California''s state enterprise zones (hiring credits and tax benefits) had no detectable employment effect. 2026-12-12 review: Genuine (causal, draft): no local employment effect of a spatial incentive.'
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: neumark2010enterprise-f2
   stance: qualifies
@@ -3357,14 +3453,17 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C03
   finding_id: pinkovskiy2009growth-f1
-  stance: contradicts
-  note: Abstract reports no robust link between Japanese targeting and sector growth in the 1990s, repeating the Beason-Weinstein null. Low weight because only the abstract was read.
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  strength: qualification
+  note: 'Abstract reports no robust link between Japanese targeting and sector growth in the 1990s, repeating the Beason-Weinstein null. Low weight because only the abstract was read. 2026-12-12 review:
+    Restanced from contradicts: abstract only; an unconditioned null association.'
+  linked_by: ai_synthesis
 - claim_id: C12
   finding_id: pinkovskiy2009growth-f2
-  stance: supports
-  note: Support skewed to politically influential sectors suggests capture limits targeting in practice (abstract only).
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  note: 'Support skewed to politically influential sectors suggests capture limits targeting in practice (abstract only). 2026-12-12 review: Restanced from supports: capture, distinct from administrative
+    capacity (abstract only).'
+  linked_by: ai_synthesis
 - claim_id: C09
   finding_id: ccomptes2025filiere-f1
   stance: qualifies
@@ -3427,9 +3526,11 @@ claim_evidence:
   linked_by: ai_synthesis
 - claim_id: C10
   finding_id: givord2013placebased-f4
-  stance: contradicts
-  note: Short-run losses in establishments in a 300 m ring around each zone were about as large as the in-zone gains, so the net local gain may be close to zero.
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  strength: qualification
+  note: 'Short-run losses in establishments in a 300 m ring around each zone were about as large as the in-zone gains, so the net local gain may be close to zero. 2026-12-12 review: Restanced from contradicts:
+    in-zone gains occurred but were offset within 300 m; displacement bears on net value.'
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: givord2013placebased-f1
   stance: qualifies
@@ -3437,9 +3538,11 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C10
   finding_id: givord2013placebased-f3
-  stance: contradicts
-  note: Eligible incumbents received the same tax relief and showed no change in survival, jobs or finances. Support to them was a windfall.
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  strength: qualification
+  note: 'Eligible incumbents received the same tax relief and showed no change in survival, jobs or finances. Support to them was a windfall. 2026-12-12 review: Restanced from contradicts: eligibility design
+    (incumbents'' windfall).'
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: givord2013placebased-f2
   stance: qualifies
@@ -3519,8 +3622,10 @@ claim_evidence:
 - claim_id: C10
   finding_id: nathan2013agglomeration-f1
   stance: contradicts
-  note: Reviewed evaluations typically find no benefit from Porter-style cluster policies, and cluster creation does worse still.
-  linked_by: ai_extraction_wave5
+  strength: genuine_contradiction
+  note: 'Reviewed evaluations typically find no benefit from Porter-style cluster policies, and cluster creation does worse still. 2026-12-12 review: Genuine (review, draft): Porter-type cluster coordination
+    typically shows no benefit.'
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: nathan2013agglomeration-f2
   stance: qualifies
@@ -3639,14 +3744,18 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C09
   finding_id: bohringer2017impact-f2
-  stance: contradicts
-  note: The more generous EEG regime and the subsidy top-up itself are not associated with additional patenting beyond market size.
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  strength: qualification
+  note: 'The more generous EEG regime and the subsidy top-up itself are not associated with additional patenting beyond market size. 2026-12-12 review: Restanced from contradicts: market size, not subsidy
+    generosity, goes with patenting; a design qualification (associational, draft).'
+  linked_by: ai_synthesis
 - claim_id: C09
   finding_id: bohringer2017impact-f3
-  stance: contradicts
-  note: Technology-specific tariffs, including the generous solar PV tariffs, show null or negative associations with patenting.
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  strength: qualification
+  note: 'Technology-specific tariffs, including the generous solar PV tariffs, show null or negative associations with patenting. 2026-12-12 review: Restanced from contradicts: technology-specific tariff
+    generosity not associated with patenting; a design qualification (associational, draft).'
+  linked_by: ai_synthesis
 - claim_id: C06
   finding_id: bohringer2017impact-f3
   stance: qualifies
@@ -3664,9 +3773,11 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C09
   finding_id: gilbert2017cost-f2
-  stance: contradicts
-  note: Nuclear deployment programmes show pervasive and large cost overruns (median 65 percent, over 97 percent of projects) rather than learning-driven cost declines.
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  strength: qualification
+  note: 'Nuclear deployment programmes show pervasive and large cost overruns (median 65 percent, over 97 percent of projects) rather than learning-driven cost declines. 2026-12-12 review: Restanced from
+    contradicts: cost overruns, not absence of capability.'
+  linked_by: ai_synthesis
 - claim_id: C06
   finding_id: gilbert2017cost-f1
   stance: qualifies
@@ -3724,9 +3835,11 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C02
   finding_id: gorg2004much-f1
-  stance: contradicts
-  note: Within-industry productivity spillovers from foreign manufacturers to domestic firms are mostly null or negative in firm-level panel studies; positive results come mainly from biased cross-sections.
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  strength: qualification
+  note: 'Within-industry productivity spillovers from foreign manufacturers to domestic firms are mostly null or negative in firm-level panel studies; positive results come mainly from biased cross-sections.
+    2026-12-12 review: Restanced from contradicts: horizontal FDI channel only; the same review finds gains through supplier linkages [gorg2004much-f3].'
+  linked_by: ai_synthesis
 - claim_id: C02
   finding_id: gorg2004much-f3
   stance: qualifies
@@ -3756,8 +3869,10 @@ claim_evidence:
 - claim_id: C10
   finding_id: ashenfarb2024placebased-f1
   stance: contradicts
-  note: RD at the Energy Community MSA thresholds finds no significant shift in queue entry or completion in the first 14 months.
-  linked_by: ai_extraction_wave5
+  strength: genuine_contradiction
+  note: 'RD at the Energy Community MSA thresholds finds no significant shift in queue entry or completion in the first 14 months. 2026-12-12 review: Genuine (causal, draft) but short run (14 months); conflicts
+    with the redirection found by [keuzenkamp2026effectiveness-f1].'
+  linked_by: ai_synthesis
 - claim_id: C10
   finding_id: ashenfarb2024placebased-f3
   stance: supports
@@ -3845,9 +3960,11 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C10
   finding_id: devereux2007firm-f2
-  stance: contradicts
-  note: Grants are least effective where there is no existing same-industry base, which is exactly where place-based policy aims to build one (abstract only).
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  strength: qualification
+  note: 'Grants are least effective where there is no existing same-industry base, which is exactly where place-based policy aims to build one (abstract only). 2026-12-12 review: Restanced from contradicts:
+    a condition (an existing base), abstract only.'
+  linked_by: ai_synthesis
 - claim_id: C03
   finding_id: devereux2007firm-f2
   stance: qualifies
@@ -3875,9 +3992,11 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C11
   finding_id: bombardini2024increasing-f3
-  stance: contradicts
-  note: Tightening domestic-content conditions on components adds fewer jobs at much higher cost per job (modelled).
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  strength: qualification
+  note: 'Tightening domestic-content conditions on components adds fewer jobs at much higher cost per job (modelled). 2026-12-12 review: Restanced from contradicts: a content rule; cost per job rises with
+    stringency (modelled, draft).'
+  linked_by: ai_synthesis
 - claim_id: C05
   finding_id: bombardini2024increasing-f4
   stance: supports
@@ -3890,9 +4009,11 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C09
   finding_id: dalberg2021gavi-f1
-  stance: contradicts
-  note: A demand-pull AMC did not accelerate R&D or bring in earlier-stage entrants.
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  strength: qualification
+  note: 'A demand-pull AMC did not accelerate R&D or bring in earlier-stage entrants. 2026-12-12 review: Restanced from contradicts: capacity scaled [dalberg2021gavi-f2] but development did not speed up;
+    limits the innovation channel.'
+  linked_by: ai_synthesis
 - claim_id: C09
   finding_id: dalberg2021gavi-f2
   stance: qualifies
@@ -3905,9 +4026,10 @@ claim_evidence:
   linked_by: ai_extraction_wave5
 - claim_id: C07
   finding_id: dalberg2021gavi-f4
-  stance: supports
-  note: Uptake depended on Gavi co-financing, advocacy and disease burden alongside the AMC, not on the AMC's own price signal.
-  linked_by: ai_extraction_wave5
+  stance: qualifies
+  note: 'Uptake depended on Gavi co-financing, advocacy and disease burden alongside the AMC, not on the AMC''s own price signal. 2026-12-12 review: Restanced from supports: an attribution caveat about
+    a bundle, not evidence that it outperformed its parts.'
+  linked_by: ai_synthesis
 - claim_id: C12
   finding_id: dalberg2021gavi-f5
   stance: supports

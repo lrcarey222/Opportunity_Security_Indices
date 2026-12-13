@@ -12,6 +12,8 @@ categories, quality ratings and claim confidences as provisional.
 
 | Document | Contents |
 |---|---|
+| [POLICY_IMPLICATIONS_REPORT.md](POLICY_IMPLICATIONS_REPORT.md) | Where the evidence changes NEIS recommendations, reinforces methodology, and remains uncertain (start here) |
+| [REVIEW_QUEUE.md](REVIEW_QUEUE.md) | Ranked researcher-review queue (100 records) with source locations |
 | [EVIDENCE_BASE_ARCHITECTURE.md](EVIDENCE_BASE_ARCHITECTURE.md) | Purpose, repository audit, place among NEIS products, data model, code layout, verification, integration contracts |
 | [LITERATURE_REVIEW_PROTOCOL.md](LITERATURE_REVIEW_PROTOCOL.md) | Sources, search protocol, screening, citation tracing, update workflow |
 | [EVIDENCE_QUALITY_FRAMEWORK.md](EVIDENCE_QUALITY_FRAMEWORK.md) | Designs, credibility dimensions, bias risks, applicability, synthesis categories |
@@ -20,6 +22,7 @@ categories, quality ratings and claim confidences as provisional.
 | [REVIEW_GUIDE.md](REVIEW_GUIDE.md) | Researcher review workbook: build, review, import, apply |
 | [PAM_EXPORT_SPECIFICATION.md](PAM_EXPORT_SPECIFICATION.md) | Portfolio Allocation Model contract and the verification gate |
 | [INSTRUMENT_EFFECTIVENESS_REVIEW.md](INSTRUMENT_EFFECTIVENESS_REVIEW.md) | Instrument-by-barrier synthesis, additionality, design features |
+| [DESIGN_GUIDANCE.md](DESIGN_GUIDANCE.md) | Conditional design guidance: instrument x constraint x condition x complement x cost, prerequisites vs complementarities, design rules (single/primary-attributed evidence only) |
 | [POLICY_COMPLEMENTARITIES_AND_CONFLICTS.md](POLICY_COMPLEMENTARITIES_AND_CONFLICTS.md) | Interaction module |
 | [POLICY_SEQUENCING_REVIEW.md](POLICY_SEQUENCING_REVIEW.md) | Sequencing module and gateway conditions |
 | [INSTITUTIONAL_EVIDENCE_REVIEW.md](INSTITUTIONAL_EVIDENCE_REVIEW.md) | State capacity and political economy |
@@ -28,6 +31,7 @@ categories, quality ratings and claim confidences as provisional.
 | [NEIS_CLAIM_ASSESSMENT.md](NEIS_CLAIM_ASSESSMENT.md) | The 14 NEIS propositions against the evidence |
 | [sectors/](sectors/) | Sector evidence reviews |
 | [RESEARCH_GAPS_AND_PRIORITIES.md](RESEARCH_GAPS_AND_PRIORITIES.md) | What is missing and what to do next |
+| `data/evidence_base/discovery/newsroom_request_list_3.csv` | Round-3 targeted discovery (35 items, NR3 ids; 24 free not yet extracted) |
 | [NEWSROOM_REQUEST_LIST.md](NEWSROOM_REQUEST_LIST.md) | 190 studies to add next (incl. 65 on ARP, IRA, IIJA and CHIPS), with full-text request status (CSV in `data/evidence_base/discovery/`) |
 | [NEWSROOM_REQUEST_LIST_2.md](NEWSROOM_REQUEST_LIST_2.md) | Round-2 request list: 63 screened citation leads (NR2 ids), 22 to request |
 | [IMPLEMENTATION_REPORT.md](IMPLEMENTATION_REPORT.md) | What was built in v0.1.0 |

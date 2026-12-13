@@ -115,6 +115,7 @@ policy_cases:
 
 findings:
   - finding_id: gao2026semiconductors-f1
+    instrument_attribution: package
     policy_case_id: gao2026semiconductors-pc1
     research_question: "Are CHIPS incentive projects on schedule?"
     pillar: tools
@@ -135,6 +136,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-10: confirmed at pp. 12-13 (24 milestones by 11 awardees, about half by anticipated date, all by due date; 125 in progress; nine past anticipated date; $13.1bn of $31.2bn, about 42%; Intel and seven newest projects excluded), Figure 3, p. 13, and p. 14 (Intel $7.865bn); two renegotiated schedules at pp. 9-10"
   - finding_id: gao2026semiconductors-f2
+    instrument_attribution: package
     policy_case_id: gao2026semiconductors-pc1
     research_question: "How durable are the conditions attached to CHIPS awards?"
     pillar: institutions
@@ -155,6 +157,7 @@ findings:
     verification_status: draft_extraction
     check_note: "AI second-pass check 2026-12-10: corrected. Facts confirmed at p. 9 (amendments with 14 awardees, Jan 2025-Apr 2026) and pp. 10-11 (Intel milestones removed, projects complete once $7.865bn eligible costs incurred, 9.9% equity valued at $8.9bn; upside sharing removed for two projects, revised for a third). Mechanism attributed the Intel change to a change of administration, which GAO does not say for the incentives awards (it does for the R&D programmes); reworded. Location widened from pp. 11-12 to pp. 9-11. The clawback design-feature result is an extractor inference, not a GAO statement."
   - finding_id: gao2026semiconductors-f3
+    instrument_attribution: package
     policy_case_id: gao2026semiconductors-pc1
     research_question: "Does the government take an equity position in exchange for subsidies?"
     pillar: tools
@@ -173,6 +176,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: gao2026semiconductors-f4
+    instrument_attribution: package
     policy_case_id: gao2026semiconductors-pc2
     research_question: "Were the CHIPS R&D institutions sustained?"
     pillar: institutions

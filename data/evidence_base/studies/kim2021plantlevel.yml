@@ -96,6 +96,7 @@ policy_cases:
 findings:
   - finding_id: kim2021plantlevel-f1
     policy_case_id: kim2021plantlevel-pc1
+    instrument_attribution: package
     research_question: "Did sector-and-place targeting expand output and investment in targeted industries?"
     pillar: sectors
     outcome_id: production
@@ -115,6 +116,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, pp. 7-9 and Figure 2 panels (a)-(c), p. 8 (parallel pre-trends 1967-1971; gaps persist through 1980s; no differential growth in establishments)"
   - finding_id: kim2021plantlevel-f2
     policy_case_id: kim2021plantlevel-pc1
+    instrument_attribution: package
     research_question: "Did targeting raise productivity of targeted plants?"
     pillar: sectors
     outcome_id: productivity
@@ -134,6 +136,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, p. 9 (labour productivity and unweighted plant TFP rose significantly more; capital growth much larger)"
   - finding_id: kim2021plantlevel-f3
     policy_case_id: kim2021plantlevel-pc1
+    instrument_attribution: package
     research_question: "Did targeting raise aggregate (industry-level) productivity in targeted sectors?"
     pillar: sectors
     outcome_id: productivity
@@ -153,6 +156,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.1, p. 9 (value-added-weighted industry/region TFP does not show differential growth)"
   - finding_id: kim2021plantlevel-f4
     policy_case_id: kim2021plantlevel-pc1
+    instrument_attribution: package
     research_question: "What were the allocative costs of the targeting?"
     pillar: institutions
     outcome_id: productivity
@@ -172,6 +176,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.2, pp. 10-12 (TFPR variance +34 vs -24 percent; counterfactual 0.34 log point, about 40 percent, 2.8 percent a year)"
   - finding_id: kim2021plantlevel-f5
     policy_case_id: kim2021plantlevel-pc1
+    instrument_attribution: package
     research_question: "Did targeting generate economy-wide gains through input-output linkages?"
     pillar: sectors
     outcome_id: productivity

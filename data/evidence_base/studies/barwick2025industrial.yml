@@ -95,6 +95,7 @@ policy_cases:
 findings:
   - finding_id: barwick2025industrial-f1
     policy_case_id: barwick2025industrial-pc1
+    instrument_attribution: package
     research_question: "Did the shipbuilding policy achieve its capacity and market-share objective?"
     pillar: sectors
     outcome_id: capital_expenditure
@@ -114,6 +115,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at introduction p. 3 (investment +140%, entry +120%, world market share +40%)"
   - finding_id: barwick2025industrial-f2
     policy_case_id: barwick2025industrial-pc1
+    instrument_attribution: package
     research_question: "Where did the induced expansion come from?"
     pillar: sectors
     outcome_id: cross_border_spillovers
@@ -133,6 +135,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at introduction pp. 3-4 (70% business stealing from Japan and Korea) and abstract (depressed world ship prices)"
   - finding_id: barwick2025industrial-f3
     policy_case_id: barwick2025industrial-pc1
+    instrument_attribution: package
     research_question: "What return did the subsidies deliver?"
     pillar: tools
     outcome_id: net_fiscal_cost
@@ -152,6 +155,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at introduction p. 4 and Table 5 col. 1 p. 46 (net profit/subsidy 18%, revenue/subsidy 72%)"
   - finding_id: barwick2025industrial-f4
     policy_case_id: barwick2025industrial-pc1
+    instrument_attribution: package
     research_question: "Which industrial policy instruments perform best?"
     pillar: tools
     outcome_id: capacity_utilization
@@ -171,6 +175,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at introduction p. 4 and Table 5 p. 46 (entry revenue/subsidy 66%; production and investment 153% each; convexity text p. 27)"
   - finding_id: barwick2025industrial-f5
     policy_case_id: barwick2025industrial-pc1
+    instrument_attribution: package
     research_question: "Do timing, duration and firm targeting change industrial policy returns?"
     pillar: tools
     outcome_id: social_return
@@ -192,6 +197,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: location corrected: the policy-design discussion is Section 6.3, pp. 28-30 (counter-cyclical p. 28, Table 6 38% vs 70%; temporary/targeted p. 30, Table 7 47/55/75%), not p. 29 alone; content otherwise matches"
   - finding_id: barwick2025industrial-f6
     policy_case_id: barwick2025industrial-pc1
+    instrument_attribution: package
     research_question: "Is there evidence for the learning or spillover rationales for the policy?"
     pillar: sectors
     outcome_id: learning

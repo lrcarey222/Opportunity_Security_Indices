@@ -90,6 +90,7 @@ policy_cases:
 
 findings:
   - finding_id: gao2025broadband-f1
+    instrument_attribution: package
     policy_case_id: gao2025broadband-pc1
     research_question: "Do agencies have reliable data to target place-based infrastructure funding?"
     pillar: institutions
@@ -107,6 +108,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: gao2025broadband-f2
+    instrument_attribution: package
     policy_case_id: gao2025broadband-pc1
     research_question: "How well do multiple agencies coordinate overlapping infrastructure funding programmes?"
     pillar: institutions
@@ -124,6 +126,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: gao2025broadband-f3
+    instrument_attribution: package
     policy_case_id: gao2025broadband-pc1
     research_question: "Are safeguards in place against duplicate federal funding of the same places?"
     pillar: institutions

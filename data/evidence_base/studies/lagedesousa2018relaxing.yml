@@ -59,6 +59,7 @@ policy_cases:
     program: "BNDES FINEM and Automatic BNDES subsidised long-term loans to manufacturers (1998 grant cohort)"
     legislation: []
     instrument_ids: [development_finance, concessional_loan]
+    primary_instrument: concessional_loan
     objective: "Raise productivity of Brazilian manufacturers by financing new plants, expansions and modernisation."
     rationales: [financial_market_failure]
     rationale_evidence: "Tests the rationale: finds credit constraints only among firms that borrowed repeatedly; one-time borrowers were not more constrained than non-recipients."
@@ -83,6 +84,7 @@ policy_cases:
 
 findings:
   - finding_id: lagedesousa2018relaxing-f1
+    instrument_attribution: primary
     policy_case_id: lagedesousa2018relaxing-pc1
     research_question: "Were BNDES borrowers credit constrained before receiving loans?"
     pillar: tools
@@ -100,6 +102,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: lagedesousa2018relaxing-f2
+    instrument_attribution: primary
     policy_case_id: lagedesousa2018relaxing-pc1
     research_question: "Did BNDES loans raise borrowers' productivity relative to comparable firms?"
     pillar: tools
@@ -117,6 +120,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: lagedesousa2018relaxing-f3
+    instrument_attribution: primary
     policy_case_id: lagedesousa2018relaxing-pc1
     research_question: "Did BNDES loans lower borrowers' total factor productivity?"
     pillar: tools
@@ -134,6 +138,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: lagedesousa2018relaxing-f4
+    instrument_attribution: primary
     policy_case_id: lagedesousa2018relaxing-pc1
     research_question: "Did one-time BNDES borrowers gain productivity?"
     pillar: tools

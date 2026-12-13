@@ -52,7 +52,7 @@ STUDY_COLS <- c("study_id", "title", "authors", "year", "journal_or_publisher", 
                 "full_text_availability", "sources_consulted", "review_status", "related_versions",
                 "extracted_by", "extraction_date", "verified_by", "source_file")
 
-POLICY_CASE_COLS <- c("policy_case_id", "study_id", "program", "legislation", "instrument_ids", "objective", "rationales",
+POLICY_CASE_COLS <- c("policy_case_id", "study_id", "program", "legislation", "instrument_ids", "primary_instrument", "objective", "rationales",
                       "rationale_evidence", "barriers", "country", "geographic_scale", "technologies",
                       "supply_chain_nodes", "technical_maturity", "commercial_maturity", "industrial_maturity",
                       "trl", "mrl", "global_vs_domestic_maturity", "implementation_period", "policy_intensity",
@@ -61,7 +61,7 @@ POLICY_CASE_COLS <- c("policy_case_id", "study_id", "program", "legislation", "i
 
 FINDING_COLS <- c("finding_id", "study_id", "policy_case_id", "research_question", "pillar", "outcome_id",
                   "effect_sign", "assessment", "causal_designation", "principal_result", "mechanism", "conditions",
-                  "limitations", "design_features_tested", "source_location", "strategic_choices", "relevance",
+                  "limitations", "design_features_tested", "instrument_attribution", "source_location", "strategic_choices", "relevance",
                   "verification_status", "verified_by", "check_note")
 
 ESTIMATE_COLS <- c("estimate_id", "finding_id", "study_id", "outcome_measure", "treatment_measure", "estimate", "unit",
@@ -93,7 +93,8 @@ eb_compile_study <- function(rec, source_file = NA_character_) {
   pcs <- lapply(rec$policy_cases %||% list(), function(p) {
     list(policy_case_id = eb_scalar(p$policy_case_id), study_id = sid, program = eb_scalar(p$program),
          legislation = eb_pipe(p$legislation),
-         instrument_ids = eb_pipe(p$instrument_ids), objective = eb_scalar(p$objective),
+         instrument_ids = eb_pipe(p$instrument_ids), primary_instrument = eb_scalar(p$primary_instrument),
+         objective = eb_scalar(p$objective),
          rationales = eb_pipe(p$rationales), rationale_evidence = eb_scalar(p$rationale_evidence),
          barriers = eb_pipe(p$barriers), country = eb_scalar(p$country), geographic_scale = eb_scalar(p$geographic_scale),
          technologies = eb_pipe(p$technologies), supply_chain_nodes = eb_pipe(p$supply_chain_nodes),
@@ -115,7 +116,8 @@ eb_compile_study <- function(rec, source_file = NA_character_) {
          assessment = eb_scalar(f$assessment), causal_designation = eb_scalar(f$causal_designation),
          principal_result = eb_scalar(f$principal_result), mechanism = eb_scalar(f$mechanism),
          conditions = eb_scalar(f$conditions), limitations = eb_scalar(f$limitations),
-         design_features_tested = eb_pipe(dft), source_location = eb_scalar(f$source_location),
+         design_features_tested = eb_pipe(dft), instrument_attribution = eb_scalar(f$instrument_attribution),
+         source_location = eb_scalar(f$source_location),
          strategic_choices = eb_pipe(f$strategic_choices), relevance = eb_scalar(f$relevance),
          verification_status = eb_scalar(f$verification_status), verified_by = eb_scalar(f$verified_by),
          check_note = eb_scalar(f$check_note))

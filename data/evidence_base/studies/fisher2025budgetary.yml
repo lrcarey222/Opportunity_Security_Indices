@@ -91,6 +91,7 @@ policy_cases:
 findings:
   - finding_id: fisher2025budgetary-f1
     policy_case_id: fisher2025budgetary-pc1
+    instrument_attribution: package
     research_question: "How large could the fiscal cost of the IRA energy credits become relative to the enactment estimate?"
     pillar: tools
     outcome_id: tax_expenditure
@@ -108,6 +109,7 @@ findings:
     verification_status: abstract_reviewed
   - finding_id: fisher2025budgetary-f2
     policy_case_id: fisher2025budgetary-pc1
+    instrument_attribution: package
     research_question: "Does an emissions-based termination trigger cap fiscal exposure?"
     pillar: institutions
     outcome_id: public_financial_exposure
@@ -125,6 +127,7 @@ findings:
     verification_status: abstract_reviewed
   - finding_id: fisher2025budgetary-f3
     policy_case_id: fisher2025budgetary-pc1
+    instrument_attribution: package
     research_question: "Is the abatement delivered by the IRA credits worth their fiscal cost?"
     pillar: tools
     outcome_id: cost_per_emissions

@@ -90,6 +90,7 @@ policy_cases:
 findings:
   - finding_id: parilla2022future-f1
     policy_case_id: parilla2022future-pc1
+    instrument_attribution: package
     research_question: "Can competitive place-based grants mobilise regional coalitions?"
     pillar: institutions
     outcome_id: state_capacity
@@ -109,6 +110,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: parilla2022future-f2
     policy_case_id: parilla2022future-pc1
+    instrument_attribution: package
     research_question: "How much non-federal finance do place-based grants mobilise?"
     pillar: tools
     outcome_id: private_finance_mobilized
@@ -126,6 +128,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: parilla2022future-f3
     policy_case_id: parilla2022future-pc1
+    instrument_attribution: package
     research_question: "Can place-based industrial programmes embed distributional goals?"
     pillar: institutions
     outcome_id: regional_impact
@@ -143,6 +146,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: parilla2022future-f4
     policy_case_id: parilla2022future-pc1
+    instrument_attribution: package
     research_question: "Are place-based programmes set up to measure their outcomes?"
     pillar: institutions
     outcome_id: state_capacity

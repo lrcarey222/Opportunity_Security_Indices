@@ -69,6 +69,7 @@ policy_cases:
   - policy_case_id: chen2008regionalism-pc1
     program: "EU/EFTA harmonisation directives and mutual recognition agreements on product standards and conformity assessment"
     instrument_ids: [mutual_recognition_standards, rules_of_origin]
+    primary_instrument: mutual_recognition_standards
     objective: "Reduce standards-related trade costs within a region"
     rationales: [coordination_failure, network_externalities]
     rationale_evidence: "Assumed: divergent national standards impose fixed compliance costs; not separately established."
@@ -94,6 +95,7 @@ policy_cases:
 findings:
   - finding_id: chen2008regionalism-f1
     policy_case_id: chen2008regionalism-pc1
+    instrument_attribution: primary
     research_question: "Does regional harmonisation of standards increase trade among participants?"
     pillar: institutions
     outcome_id: trade_creation
@@ -113,6 +115,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section 5, pp. 14-15 and Table 2, p. 32 (IIEP WP); stage 1 +1 pp probability, stage 2 HAR 0.19***. Associational designation kept although Section 6 IV (Table 7) is reported as confirming"
   - finding_id: chen2008regionalism-f2
     policy_case_id: chen2008regionalism-pc1
+    instrument_attribution: primary
     research_question: "Does regional standards harmonisation hurt excluded countries?"
     pillar: institutions
     outcome_id: trade_diversion
@@ -132,6 +135,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section 5, pp. 14-15 and Table 2, p. 32 (IIEP WP); stage 1 HAR_M -0.007 (-0.7 pp), stage 2 -0.44***"
   - finding_id: chen2008regionalism-f3
     policy_case_id: chen2008regionalism-pc1
+    instrument_attribution: primary
     research_question: "Does the openness of a mutual recognition agreement determine whether it creates or diverts trade?"
     pillar: institutions
     outcome_id: trade_diversion
@@ -152,6 +156,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section 5, p. 15 and Table 2, p. 32 (IIEP WP); MRA_RO 0.35***, MRA_RO_M -0.14***, authors' 13% decline"
   - finding_id: chen2008regionalism-f4
     policy_case_id: chen2008regionalism-pc1
+    instrument_attribution: primary
     research_question: "Can recognition agreements be designed to expand trade for members and non-members alike?"
     pillar: institutions
     outcome_id: trade_creation
@@ -172,6 +177,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section 5, p. 15 and p. 18; Table 2, p. 32 and Table 5, p. 35 (IIEP WP)"
   - finding_id: chen2008regionalism-f5
     policy_case_id: chen2008regionalism-pc1
+    instrument_attribution: primary
     research_question: "Who bears the costs of regional standards clubs among excluded countries?"
     pillar: institutions
     outcome_id: gains_distribution_countries

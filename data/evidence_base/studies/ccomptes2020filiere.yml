@@ -84,6 +84,7 @@ policy_cases:
 findings:
   - finding_id: ccomptes2020filiere-f1
     policy_case_id: ccomptes2020filiere-pc1
+    instrument_attribution: package
     research_question: "Can a state-backed first-of-a-kind reactor be delivered on time?"
     pillar: sectors
     outcome_id: construction
@@ -101,6 +102,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: ccomptes2020filiere-f2
     policy_case_id: ccomptes2020filiere-pc1
+    instrument_attribution: package
     research_question: "How large are FOAK nuclear cost overruns under state-led delivery?"
     pillar: sectors
     outcome_id: cost_per_unit_capacity
@@ -118,6 +120,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: ccomptes2020filiere-f3
     policy_case_id: ccomptes2020filiere-pc1
+    instrument_attribution: package
     research_question: "What institutional failures drive FOAK industrial-policy overruns?"
     pillar: institutions
     outcome_id: state_capacity
@@ -135,6 +138,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: ccomptes2020filiere-f4
     policy_case_id: ccomptes2020filiere-pc1
+    instrument_attribution: package
     research_question: "Do serial EPR builds show learning-driven cost reduction?"
     pillar: sectors
     outcome_id: learning
@@ -152,6 +156,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: ccomptes2020filiere-f5
     policy_case_id: ccomptes2020filiere-pc1
+    instrument_attribution: package
     research_question: "What fiscal exposure follows a failed national champion strategy?"
     pillar: tools
     outcome_id: public_financial_exposure

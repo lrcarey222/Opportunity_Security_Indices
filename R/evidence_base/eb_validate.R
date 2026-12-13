@@ -130,6 +130,8 @@ eb_validate_taxonomy <- function(t, v) {
     eb_check_vocab(f, "causal_designation", names(v$causal_designation), "findings", "finding_id", allow_na = FALSE),
     eb_check_vocab(f, "strategic_choices", v$strategic_choices, "findings", "finding_id"),
     eb_check_vocab(f, "relevance", v$relevance, "findings", "finding_id", allow_na = FALSE),
+    eb_check_vocab(f, "instrument_attribution", v$instrument_attribution, "findings", "finding_id"),
+    eb_check_vocab(pc, "primary_instrument", inst, "policy_cases", "policy_case_id"),
     eb_check_vocab(f, "verification_status", v$verification_statuses, "findings", "finding_id", allow_na = FALSE),
     eb_check_vocab(e, "estimate_type", v$estimate_type, "effect_estimates", "estimate_id", allow_na = FALSE),
     eb_check_vocab(e, "significance", v$significance, "effect_estimates", "estimate_id"),
@@ -141,6 +143,18 @@ eb_validate_taxonomy <- function(t, v) {
     eb_check_vocab(b, "risk", names(v$bias_risks), "bias_assessments", "study_id"),
     eb_check_vocab(b, "level", v$bias_levels, "bias_assessments", "study_id", allow_na = FALSE)
   )
+  # A primary instrument must be one of the case's instruments; 'primary' attribution needs one.
+  if (nrow(pc) && "primary_instrument" %in% names(pc)) {
+    bad <- !is.na(pc$primary_instrument) & !mapply(function(p, l) p %in% eb_split(l), pc$primary_instrument, pc$instrument_ids)
+    if (any(bad)) out <- c(out, list(eb_issue("error", "taxonomy", "policy_cases", pc$policy_case_id[bad],
+                                              "primary_instrument is not among instrument_ids")))
+  }
+  if (nrow(f) && "instrument_attribution" %in% names(f)) {
+    pri <- pc$primary_instrument[match(f$policy_case_id, pc$policy_case_id)]
+    bad <- !is.na(f$instrument_attribution) & f$instrument_attribution == "primary" & is.na(pri)
+    if (any(bad)) out <- c(out, list(eb_issue("error", "contradictory_classification", "findings", f$finding_id[bad],
+                                              "attribution 'primary' but the policy case has no primary_instrument")))
+  }
   # Quality block completeness: every dimension and every bias risk present.
   if (nrow(s)) {
     miss <- lapply(s$study_id, function(id) {
@@ -428,7 +442,8 @@ eb_validate_curated <- function(cur, t, v) {
   cr <- cur$claim_registry
   if (!is.null(cr) && nrow(cr)) {
     out <- c(out, list(eb_check_vocab(cr, "confidence", v$claim_confidence, "claim_registry", "claim_id",
-                                      allow_na = FALSE)))
+                                      allow_na = FALSE),
+                       eb_check_vocab(cr, "claim_type", v$claim_type, "claim_registry", "claim_id")))
     if (!is.null(cl) && nrow(cl)) {
       orphan <- setdiff(cl$claim_id, cr$claim_id)
       if (length(orphan)) out$orph <- eb_issue("error", "referential_integrity", "claim_evidence", orphan,

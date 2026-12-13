@@ -91,6 +91,7 @@ policy_cases:
 findings:
   - finding_id: crs2026semiconductor-f1
     policy_case_id: crs2026semiconductor-pc1
+    instrument_attribution: package
     research_question: "Did award-making speed affect the start of CHIPS-funded fab projects?"
     pillar: institutions
     outcome_id: construction
@@ -110,6 +111,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: crs2026semiconductor-f2
     policy_case_id: crs2026semiconductor-pc1
+    instrument_attribution: package
     research_question: "Is capital subsidy sufficient when skilled labour is scarce?"
     pillar: tools
     outcome_id: construction
@@ -127,6 +129,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: crs2026semiconductor-f3
     policy_case_id: crs2026semiconductor-pc1
+    instrument_attribution: package
     research_question: "Do capital subsidies overcome demand uncertainty for new fabs?"
     pillar: tools
     outcome_id: operating_facilities
@@ -144,6 +147,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: crs2026semiconductor-f4
     policy_case_id: crs2026semiconductor-pc1
+    instrument_attribution: package
     research_question: "How durable were CHIPS award terms after a change of administration?"
     pillar: institutions
     outcome_id: policy_durability

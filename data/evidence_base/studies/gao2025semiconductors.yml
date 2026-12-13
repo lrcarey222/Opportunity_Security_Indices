@@ -89,6 +89,7 @@ policy_cases:
 
 findings:
   - finding_id: gao2025semiconductors-f1
+    instrument_attribution: package
     policy_case_id: gao2025semiconductors-pc1
     research_question: "What has the CHIPS incentives programme committed and delivered so far?"
     pillar: tools
@@ -109,6 +110,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-10: confirmed at p. 17 and Figure 6 (milestones November 2024 to October 2033; 24 of 161 milestones reported complete; Phoenix leading-edge fab, $2.9bn award, started construction before enactment per the company website, certified complete June 2025) and p. 18 ($6bn disbursed; reimbursement after proof of milestone completion)"
   - finding_id: gao2025semiconductors-f2
+    instrument_attribution: package
     policy_case_id: gao2025semiconductors-pc1
     research_question: "How generous are CHIPS awards relative to project costs?"
     pillar: tools
@@ -127,6 +129,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: gao2025semiconductors-f3
+    instrument_attribution: package
     policy_case_id: gao2025semiconductors-pc1
     research_question: "Do upside-sharing terms protect the government against over-subsidy?"
     pillar: tools
@@ -145,6 +148,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: gao2025semiconductors-f4
+    instrument_attribution: package
     policy_case_id: gao2025semiconductors-pc1
     research_question: "Where is CHIPS incentive funding located?"
     pillar: tools

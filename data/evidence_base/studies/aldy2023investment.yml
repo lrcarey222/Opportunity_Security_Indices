@@ -70,6 +70,7 @@ policy_cases:
   - policy_case_id: aldy2023investment-pc1
     program: "Section 1603 Treasury cash grant in lieu of the Production Tax Credit (ARRA 2009)"
     instrument_ids: [capital_grant, production_tax_credit]
+    primary_instrument: capital_grant
     objective: "Sustain wind investment during the 2008-09 tax-equity collapse and reduce power-sector emissions."
     rationales: [environmental_externalities, financial_market_failure]
     rationale_evidence: "Environmental rationale assumed; the financing-market rationale (tax equity collapse) is described institutionally but not tested."
@@ -95,6 +96,7 @@ policy_cases:
 findings:
   - finding_id: aldy2023investment-f1
     policy_case_id: aldy2023investment-pc1
+    instrument_attribution: primary
     research_question: "Do investment subsidies deliver less output than output subsidies for the same projects?"
     pillar: tools
     outcome_id: production
@@ -114,6 +116,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 col. 6 (printed p. 17, PDF p. 18) and text printed p. 18 (roughly 10 percent)."
   - finding_id: aldy2023investment-f2
     policy_case_id: aldy2023investment-pc1
+    instrument_attribution: primary
     research_question: "Is the investment-subsidy productivity penalty robust to a different identification strategy and sample?"
     pillar: tools
     outcome_id: production
@@ -133,6 +136,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 6 col. 5 (printed p. 21, PDF p. 22) and text printed p. 20 (3.5 points, 11 percent); location clarified as printed/PDF pages."
   - finding_id: aldy2023investment-f3
     policy_case_id: aldy2023investment-pc1
+    instrument_attribution: primary
     research_question: "What did the investment subsidy cost the government per unit of clean output?"
     pillar: tools
     outcome_id: government_expenditure
@@ -152,6 +156,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 11 (printed p. 29) and Section 6.3 text printed p. 30 ($10.38 to $11.64, 12 percent; over one-third would get more under PTC)."
   - finding_id: aldy2023investment-f4
     policy_case_id: aldy2023investment-pc1
+    instrument_attribution: primary
     research_question: "Did the investment subsidy bring in additional projects?"
     pillar: tools
     outcome_id: investment_additionality
@@ -169,6 +174,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: aldy2023investment-f5
     policy_case_id: aldy2023investment-pc1
+    instrument_attribution: primary
     research_question: "Is the output gap a costly-effort response or an artefact of negative power prices, and does it matter for emissions?"
     pillar: tools
     outcome_id: emissions
@@ -186,6 +192,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: aldy2023investment-f6
     policy_case_id: aldy2023investment-pc1
+    instrument_attribution: primary
     research_question: "Accounting for entry, which subsidy is more cost-effective?"
     pillar: tools
     outcome_id: government_expenditure

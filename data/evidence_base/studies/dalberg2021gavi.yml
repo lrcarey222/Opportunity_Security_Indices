@@ -67,6 +67,7 @@ policy_cases:
     program: "Pneumococcal conjugate vaccine Advance Market Commitment pilot (PCV AMC)"
     legislation: []
     instrument_ids: [advance_market_commitment, demand_aggregation]
+    primary_instrument: advance_market_commitment
     objective: "Accelerate development, supply scale-up and uptake of PCV in developing countries via a donor top-up on a guaranteed price in exchange for long-term low-price supply commitments."
     rationales: [coordination_failure, public_goods_infrastructure]
     rationale_evidence: "Assumed in programme design; the evaluation notes demand might have been high without the AMC (p. 7)."
@@ -92,6 +93,7 @@ policy_cases:
 findings:
   - finding_id: dalberg2021gavi-f1
     policy_case_id: dalberg2021gavi-pc1
+    instrument_attribution: primary
     research_question: "Did the advance market commitment accelerate new product R&D?"
     pillar: tools
     outcome_id: innovation
@@ -109,6 +111,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: dalberg2021gavi-f2
     policy_case_id: dalberg2021gavi-pc1
+    instrument_attribution: primary
     research_question: "Did the advance market commitment scale up manufacturing capacity, and was that additional?"
     pillar: tools
     outcome_id: production_capacity
@@ -126,6 +129,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: dalberg2021gavi-f3
     policy_case_id: dalberg2021gavi-pc1
+    instrument_attribution: primary
     research_question: "Did the advance market commitment create price competition?"
     pillar: tools
     outcome_id: procurement_efficiency
@@ -143,6 +147,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: dalberg2021gavi-f4
     policy_case_id: dalberg2021gavi-pc1
+    instrument_attribution: primary
     research_question: "Did the advance market commitment accelerate uptake through its intended mechanism?"
     pillar: tools
     outcome_id: deployment
@@ -160,6 +165,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: dalberg2021gavi-f5
     policy_case_id: dalberg2021gavi-pc1
+    instrument_attribution: package
     research_question: "How does administrator capacity, such as demand forecasting, affect a demand-pull instrument?"
     pillar: institutions
     outcome_id: state_capacity

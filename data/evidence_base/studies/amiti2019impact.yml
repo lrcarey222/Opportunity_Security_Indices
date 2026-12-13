@@ -95,6 +95,7 @@ policy_cases:
 
 findings:
   - finding_id: amiti2019impact-f1
+    instrument_attribution: package
     policy_case_id: amiti2019impact-pc1
     research_question: "Who bears the cost of broad import tariffs: foreign exporters or domestic buyers?"
     pillar: tools
@@ -112,6 +113,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: amiti2019impact-f2
+    instrument_attribution: package
     policy_case_id: amiti2019impact-pc1
     research_question: "What was the efficiency cost of the 2018 tariffs?"
     pillar: tools
@@ -129,6 +131,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: amiti2019impact-f3
+    instrument_attribution: package
     policy_case_id: amiti2019impact-pc1
     research_question: "How much trade did the tariffs redirect?"
     pillar: tools
@@ -146,6 +149,7 @@ findings:
     relevance: medium
     verification_status: draft_extraction
   - finding_id: amiti2019impact-f4
+    instrument_attribution: package
     policy_case_id: amiti2019impact-pc1
     research_question: "Do tariffs raise costs for downstream domestic manufacturers?"
     pillar: tools

@@ -59,6 +59,7 @@ policy_cases:
     program: "German Renewable Energy Sources Act (EEG) technology-specific feed-in tariffs for solar PV and wind"
     legislation: []
     instrument_ids: [feed_in_tariff, carbon_pricing]
+    primary_instrument: feed_in_tariff
     objective: "Expand renewable electricity to protect the climate, reduce import dependency and create jobs and industrial leadership."
     rationales: [environmental_externalities, learning_externalities]
     rationale_evidence: "Assumed by the policy; the authors dispute that the climate rationale holds for the EEG once the EU ETS cap binds, and do not quantify learning externalities."
@@ -84,6 +85,7 @@ policy_cases:
 findings:
   - finding_id: frondel2010economic-f1
     policy_case_id: frondel2010economic-pc1
+    instrument_attribution: primary
     research_question: "What are the fiscal and consumer costs of demand-led feed-in tariff support?"
     pillar: tools
     outcome_id: net_fiscal_cost
@@ -101,6 +103,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: frondel2010economic-f2
     policy_case_id: frondel2010economic-pc1
+    instrument_attribution: primary
     research_question: "Is demand-side renewable support a cost-effective way to reduce emissions?"
     pillar: tools
     outcome_id: cost_per_emissions
@@ -118,6 +121,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: frondel2010economic-f3
     policy_case_id: frondel2010economic-pc1
+    instrument_attribution: primary
     research_question: "Do overlapping instruments (feed-in tariff plus cap-and-trade) add emission reductions?"
     pillar: tools
     outcome_id: emissions
@@ -135,6 +139,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: frondel2010economic-f4
     policy_case_id: frondel2010economic-pc1
+    instrument_attribution: primary
     research_question: "Does deployment support create domestic manufacturing and net jobs?"
     pillar: sectors
     outcome_id: employment
@@ -152,6 +157,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: frondel2010economic-f5
     policy_case_id: frondel2010economic-pc1
+    instrument_attribution: primary
     research_question: "Does feed-in tariff design encourage innovation?"
     pillar: tools
     outcome_id: innovation

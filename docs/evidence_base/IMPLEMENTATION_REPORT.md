@@ -185,3 +185,31 @@ holes are production support (price floors, CfDs, revenue guarantees), construct
   coordination) stays low but is weakened: four causal studies find no net employment effect or gains offset by losses
   nearby. C09 now leans against domestic capability. C05 and C12 are the only claims at moderate confidence. See
   `NEIS_CLAIM_ASSESSMENT.md` ("Re-assessment after waves 4-5").
+
+## 12. Update 2026-12-12: depth review after wave 5
+
+Emphasis moved from corpus growth to synthesis, verification and relevance to NEIS. Summary in
+`POLICY_IMPLICATIONS_REPORT.md`.
+
+* **Instrument attribution fixed.** Package-level findings were credited to every instrument in their bundle (71% of
+  findings sat on multi-instrument cases). Policy cases now carry `primary_instrument`, and findings carry
+  `instrument_attribution` (single / primary / package). All 199 multi-instrument cases were audited: 57 now have a
+  primary instrument; the rest are packages. Package results no longer decide instrument categories (216 cells are
+  `package_evidence_only`). This makes instrument-level evidence visibly thinner, and more honest.
+* **Claim registry restructured.** Each claim now has a `claim_type`, the `neis_proposition` (what NEIS methodology
+  actually says, with doc citations), a `tested_formulation` and a `verdict`. Contradicts links carry
+  `strength`: 10 genuine contradictions remain; 43 were qualifications and are now recorded as `qualifies`.
+  Confidence changes: C01 low to moderate (strategic Need and Prize already embed public rationales); C04 very_low to
+  low (node-level targeting as AIB practises it). C01, C05 and C12 are moderate; none is high.
+* **Targeted discovery.** 35 items across the seven priority areas
+  (`data/evidence_base/discovery/newsroom_request_list_3.csv`, NR3 ids). The 6 free priority-1 items were extracted,
+  bringing the corpus to 241 studies, 993 findings and 508 estimates; 11 of 12 new estimates were source-checked.
+* **New and updated syntheses:**
+  * `DESIGN_GUIDANCE.md` (new): conditional guidance that separates prerequisites, demonstrated complementarities and
+    untested combinations.
+  * Institutional review §12: first- and second-best US options; 19 new cases.
+  * Interoperability review §10: four-regime comparison; 16 new cases.
+  * Parameters: 42 in the registry, none approved.
+  * Research gaps: revised around the seven priorities.
+* **Verification queue.** `REVIEW_QUEUE.md` and the Queue sheet of the review workbook (`scripts/60`) rank 100
+  records by importance to NEIS recommendations and the Portfolio Allocation Model.

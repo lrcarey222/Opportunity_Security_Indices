@@ -101,6 +101,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at abstract and policy section pp. 17-18 of the 2002 WP (printed pagination)"
   - finding_id: hausmann2003economic-f2
+    instrument_attribution: package
     policy_case_id: hausmann2003economic-pc1
     research_question: "Which instruments best promote self-discovery while allowing discipline?"
     pillar: tools
@@ -120,6 +121,7 @@ findings:
     verified_by: ai_second_pass
     check_note: "AI second-pass check 2026-12-09: confirmed at policy section and summary table pp. 18-19 of the 2002 WP (protection rewards copycats, domestic-market bias; export subsidies sort performers; credit invites moral hazard)"
   - finding_id: hausmann2003economic-f3
+    instrument_attribution: package
     policy_case_id: hausmann2003economic-pc1
     research_question: "Does promotion without discipline, or discipline without promotion, produce industrial upgrading?"
     pillar: institutions

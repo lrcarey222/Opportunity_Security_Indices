@@ -83,6 +83,7 @@ policy_cases:
 findings:
   - finding_id: aghion2015industrial-f1
     policy_case_id: aghion2015industrial-pc1
+    instrument_attribution: package
     research_question: "Does spreading support across firms in a sector (preserving competition) improve outcomes?"
     pillar: tools
     outcome_id: productivity
@@ -102,6 +103,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 col. 1 and text pp. 23-26 (subsidies 3.9 pp; tax holidays 8.6-10.3 pp; interest 5.7-8.5 pp), accepted manuscript"
   - finding_id: aghion2015industrial-f2
     policy_case_id: aghion2015industrial-pc1
+    instrument_attribution: package
     research_question: "Does directing subsidies to initially more competitive sectors raise productivity?"
     pillar: tools
     outcome_id: productivity
@@ -121,6 +123,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 second row and text p. 25 (positive, not significant in all specifications)"
   - finding_id: aghion2015industrial-f3
     policy_case_id: aghion2015industrial-pc1
+    instrument_attribution: package
     research_question: "Does trade protection aimed at competitive sectors support productivity?"
     pillar: tools
     outcome_id: productivity
@@ -140,6 +143,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at footnote 12 (-0.0199 to -0.0411, 2-4 pp) and robustness paragraph p. 26 (insignificant with Olley-Pakes)"
   - finding_id: aghion2015industrial-f4
     policy_case_id: aghion2015industrial-pc1
+    instrument_attribution: package
     research_question: "Do subsidies reallocate market share toward more productive firms?"
     pillar: tools
     outcome_id: productivity

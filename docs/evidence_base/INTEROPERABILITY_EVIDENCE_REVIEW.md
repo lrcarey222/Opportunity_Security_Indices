@@ -4,7 +4,9 @@
 Nothing here has been checked by a NEIS researcher. The corpus is a purposive seed corpus of 57 studies, not a
 systematic review.
 
-Records: `data/evidence_base/curated/interoperability_cases.yml` (IOP-001 to IOP-015).
+Records: `data/evidence_base/curated/interoperability_cases.yml` (IOP-001 to IOP-040; sections 9 and 10 cover the
+later additions). **Section 10 (2026-12-12) compares the four policy regimes and supersedes section 7 where they
+differ.**
 Related: `INSTITUTIONAL_EVIDENCE_REVIEW.md` (INST-014 covers the governance side of EU joint procurement); claims
 C13 and C14 in `curated/claims.yml`.
 
@@ -242,6 +244,149 @@ Nine interoperability cases added (IOP-016 to IOP-024); AI-provisional.
 - **Bearing on C14.** Confidence raised from very low to low on the export-control evidence; broader strategic outcomes
   (resilience, reduced coercion) remain unmeasured.
 
+## 10. Four-regime comparison (2026-12-12)
+
+**Status: AI-provisional; not researcher-verified.** Corpus after extraction wave 5. Sixteen cases added (IOP-025 to
+IOP-040); each case's `mechanism` field names the regime it speaks to. Tags: *draft* = draft_extraction (unchecked);
+*abstract-only* = abstract_reviewed (weaker); untagged = source_checked. Evidence types: causal (quasi-experimental),
+structural, modelled, associational, descriptive, qualitative, theory.
+
+### 10.1 The four regimes and what the corpus actually compares
+
+| Regime | Definition used here |
+|---|---|
+| R1 Coordinated | Allies agree rules, pool instruments, align controls or share costs (agreements, joint procurement, aligned controls, joint funding) |
+| R2 Unilateral | One country intervenes (subsidies, tariffs, content rules, controls) while remaining integrated with others |
+| R3 Self-sufficiency | Policy aims to supply a chain nationally (localisation mandates, export bans, fully national markets in models) |
+| R4 Open market | No targeted policy; integration only |
+
+No study compares all four, and few compare any two on the same objective. The comparison below is assembled across
+studies, so differences between cells partly reflect different sectors, periods and designs.
+
+| Pair | Direct comparisons in the corpus | Coverage |
+|---|---|---|
+| R3 vs R4 | National vs global solar markets [helveston2022quantifying-f1] (modelled); renationalisation [bonadio2021global-f1] (modelled); trade diversification [caselli2020diversification-f1] (modelled); LCR vs open auctions [probst2020shortterm-f1] (causal); export ban [kee2025nickel-f1, kee2025nickel-f2] (causal); historical blockade [juhasz2018temporary-f2] (causal) | Best covered |
+| R2 vs R4 | IRA credits and content rules [allcott2024effects-f4]; EV whitelist [barwick2025drive-f5]; solar duties [wang2026incidence-f2]; 2018 tariffs [fajgelbaum2020return-f5, amiti2019impact-f2 (draft)]; optimal unilateral policy [bartelme2025textbook-f2]; entity listings [crosignani2026securing-f3] | Good for trade measures; structural only for subsidies |
+| R1 vs R2 | Unilateral controls leak until allies align [crosignani2026securing-f5; bown2024semiconductors-f3, draft]; before/after a subsidy-limitation agreement [irwin2004airbus-f1, draft, associational]; binding plurilateral vs unilateral tariff cuts [gnutzmannmkrtchyan2018peeling-f1, draft]; restricting local subsidy competition (domestic analogue) [mast2020race-f2, abstract-only]; EU vs UK/US vaccine procurement [eca2022eu-f3] (descriptive) | Thin; no cost-of-outcome comparison |
+| R1 vs R4 | Open vs restrictive recognition agreements [chen2008regionalism-f3, chen2008regionalism-f4] (associational); origin rules [conconi2018final-f1] (causal); reciprocity theory [bagwell1999economic-f3, draft] | Tariffs and standards only |
+| R1 vs R3 | None. C13's allied-only sourcing is not compared with national supply in any study | **No evidence** |
+
+### 10.2 Comparison table
+
+Cells give what the corpus shows, with evidence type. "No evidence" means nothing in the corpus measures it. It
+does **not** mean the regime fails on that dimension.
+
+| Dimension | R1 Coordinated | R2 Unilateral | R3 Self-sufficiency | R4 Open market |
+|---|---|---|---|---|
+| **Cost (fiscal and economic)** | **No evidence** on the cost of reaching a strategic outcome. Nearest: a US-EC subsidy cap raised aircraft prices about 3.7%, implying treasuries stopped paying 5-10% of marginal cost [irwin2004airbus-f1, irwin2004airbus-f3; draft; associational/structural]; restricting local competition cut incentives about 30% with locations unchanged [mast2020race-f2; abstract-only; structural; domestic]. | Measured, often high per unit of domestic gain. IRA EV credits return about $1 of US benefit per public dollar vs no credits [allcott2024effects-f4] and do not survive an MCPF of 1.4 [allcott2024effects-f7, draft]; solar duties: negligible producer gain against large buyer losses [wang2026incidence-f2]; 2018 tariffs fully passed through [fajgelbaum2020return-f1], DWL about $8.2bn [amiti2019impact-f2, draft]; about $817,000 per washer job [flaaen2020production-f5, draft]. US gain from *optimal* policy about 0.59% of GDP [bartelme2025textbook-f2]. Structural and causal. | Highest cost in every comparison found. National solar markets: 2020 module prices +54% to +107% [helveston2022quantifying-f1] (modelled); India LCR bids +5-6% [probst2020shortterm-f1] (causal), $69-88m per GW [probst2020shortterm-f2]; allocative loss under Indonesia's ore ban [kee2025nickel-f2] (causal); tinplate protection failed cost-benefit [irwin2000did-f2, abstract-only]. | Lowest static cost: the benchmark in every model. Not costless where learning crosses borders: subsidisers bear costs while others gain, so spillover-generating support is under-provided [gerarden2023demanding-f3, draft; barwick2025drive-f4; goldberg2024industrial-f2] (structural). |
+| **Resilience and strategic outcomes** | Only strategic-outcome evidence is for **denial instruments**. Unilateral listings leaked to allied suppliers [crosignani2026securing-f5] (causal), and controls bit through allied alignment [bown2024semiconductors-f3, draft, qualitative]. Joint WTO action removed rare-earth quotas [mancheri2019effect-f3]. A partner carve-out kept screening from deterring trusted investors [eichenauer2024mild-f4] (causal; security benefit unmeasured). Pooled procurement met volume but ended up depending on one supplier [eca2022eu-f1, eca2022eu-f2] (descriptive). **No evidence** on supply-shock resilience. | Tariffs diverted sourcing rather than reshoring it [freund2024us-f2, draft; amiti2019impact-f3, draft]. Political alignment did not predict which countries replaced China [freund2024us-f4, draft, associational]. Controls cost US suppliers about $130bn in market value [crosignani2026securing-f3] and may redirect the technology frontier [liu2026export-f1, liu2026export-f3, abstract-only]. A single-firm price floor blunts export controls but leaves price leverage intact [deese2026concentrating-f4, draft, qualitative]. | No average resilience gain from renationalisation [bonadio2021global-f1] (modelled). Ten years after its ban, Indonesia still imports quality steel [kee2025nickel-f4] (qualitative). Indian imports grew seven-fold under the LCR [probst2020shortterm-f6, draft]. Historical protection built persistent *capacity* [juhasz2018temporary-f2] (causal), but regional value-added gains faded [juhasz2018temporary-f4]. | Trade diversification lowered GDP volatility in about two thirds of 25 economies [caselli2020diversification-f1] and the diversification channel in about 90% [caselli2020diversification-f2, draft] (modelled). At firm level, a second-country source gave no protection in 2020 but inventories did [lafrognejoussier2022supply-f2, lafrognejoussier2022supply-f3, draft] (causal). Harm concentrated in inputs where China supplies over 60% of world exports [lafrognejoussier2022supply-f4, draft]. Shocks propagate several links [carvalho2021supply-f1]. **No evidence** on coercive cut-offs. |
+| **Distribution across countries** | Preferential rules shift costs onto outsiders, especially poorer ones [chen2008regionalism-f5, draft; conconi2018final-f1]. A jointly funded champion took rents from an ally [neven1995european-f2, draft, modelled]. IPCEI participation is concentrated in Germany and France [schmitz2025costs-f2, draft]. Under the ITA, passive signatories gained exports and the initiators did not [gnutzmannmkrtchyan2018peeling-f2, gnutzmannmkrtchyan2018peeling-f3, draft] (causal). | Leakage: subsidisers keep 26% (Europe) to 93% (China) of gains [barwick2025drive-f4]. China's whitelist: +$3.7bn for China, -$5.9bn for others [barwick2025drive-f5]. IRA content rules shift profit from allied producers [allcott2024effects-f4], while the leasing route kept credits flowing to foreign-assembled EVs [allcott2024effects-f1]. Shipbuilding business stealing [barwick2025industrial-f2]. Structural and causal. | Costs fall mainly at home. Partners lose sales, but in the corpus only models measure this [helveston2022quantifying-f1]. | Buyers everywhere gain (modelled) [helveston2022quantifying-f1]. China-based firms more often gained world share [oecd2025how-f4, draft, descriptive]. Specialisation raised volatility in some countries [caselli2020diversification-f3, draft]. |
+| **Distribution within countries** | **No evidence.** | Protection costs fall on buyers, downstream firms and installers. Producer gains are small [wang2026incidence-f3, draft; fajgelbaum2020return-f3, fajgelbaum2020return-f4; amiti2019impact-f4, draft; flaaen2026disentangling-f2] (causal/structural). Protection favoured competitive counties; retaliation hit agricultural ones [fajgelbaum2020return-f6, draft, descriptive]. | Gains localised, with no spillover to unrelated regions [kee2025nickel-f4] (qualitative); regional gains faded [juhasz2018temporary-f4] (causal). | Deployment support split the German coalition: installers and tool makers opposed trade defence [ergen2026industrial-f3] (qualitative). Import-competition incidence (for example the China-shock literature) is outside the corpus, not extracted. |
+| **Burden-sharing** | **No evidence** on any burden-sharing or side-payment rule in industrial-policy coordination. The EU coordinator manages about 10% of Chips Act public funding and has no mandate to coordinate national spending [eca2025eu-f4] (audit). Airbus caps were symmetric, with no side payment [irwin2004airbus-f1, draft]. | Free-riding: the subsidiser pays and partners gain [gerarden2023demanding-f3, draft; barwick2025drive-f4]. The MP price floor puts the whole cost on one budget [deese2026concentrating-f1, draft, modelled]. Unaligned controls put the cost on the controlling country's firms [crosignani2026securing-f3]. | Not applicable. | Nobody pays, and spillover-generating investment is under-provided (inference from the same studies). |
+| **Productive competition vs subsidy race** | A subsidy-limitation agreement ended an allied race with no detectable tilt [irwin2004airbus-f2, draft]. Rivalry from a subsidised entrant cut wide-body margins from about 0.36 to 0.15, which benefited buyers [irwin2004airbus-f5, draft, descriptive]. Restraint cut transfers to mobile firms without moving them [mast2020race-f2, abstract-only]. | A new subsidy by China, the EU or the US was followed by a same-product subsidy from another within 12 months about 74% of the time [evenett2024return-f1, draft, descriptive]; this cannot be told apart from common targeting. Business stealing [barwick2025industrial-f2] (structural). Industry itself warns of overconcentration and oversupply [sia2024emerging-f3, draft]. Firms arbitrage toward simpler foreign subsidies [schmitz2025costs-f5, draft]. A measured welfare cost of a race exists only for shipbuilding. | The Indian cost gap did not narrow and exports did not rise [probst2020shortterm-f5] (descriptive). | Rivalry with a subsidised competitor: the German industry collapsed when Germany offered no supply-side or protective response [ergen2026industrial-f2, ergen2026industrial-f5] (descriptive/qualitative). |
+| **Incentive compatibility** | **Not tested for industrial policy.** Defection pays early in the learning curve [barwick2025drive-f5] and stops paying later [barwick2025drive-f6] (structural). The largest economy gains most from acting alone on innovation [garciamacia2025industrial-f3] (modelled). ITA initiators showed no export gain yet the agreement held [gnutzmannmkrtchyan2018peeling-f3, draft], so participants may join for reasons other than export gains (inference). Commodity agreements and a 1986 market-share target failed without revision rules [gilbert1996international-f1, irwin1996trade-f1, both draft]. | Unilateral protection invites retaliation [fajgelbaum2020return-f2; flaaen2026disentangling-f3] (causal). | Not applicable. | Stable only if no one intervenes. The matching pattern [evenett2024return-f1, draft] suggests governments do intervene. |
+
+### 10.3 What changes in the sub-claim verdicts (section 3)
+
+- **H1 integration gains: reinforced.** Semiconductor learning spills across borders [goldberg2024industrial-f2]
+  (structural). Trade diversification lowers volatility for most countries [caselli2020diversification-f1]
+  (modelled). Firm-level diversification evidence is mixed, though: second sources did not protect French firms
+  [lafrognejoussier2022supply-f2, draft], and redundant suppliers made links less sticky in India
+  [khanna2022supply-f3, draft]. Integration is insurance on average, not for every firm or country.
+- **H2 costs of independence: reinforced and broadened.** Causal or structural evidence now covers unilateral
+  trade protection in solar, washers and the 2018 tariffs (IOP-027, IOP-029) and unilateral controls (IOP-031),
+  in addition to the EV and shipbuilding subsidy cases. Two caveats remain: the subsidy-race *welfare* cost is still
+  estimated only for shipbuilding and EVs, and much of the new causal evidence is about tariffs, not subsidies.
+- **H3 coordination is cheaper: still untested.** New nearest evidence: the aircraft subsidy cap (associational,
+  draft), local subsidy restraint (abstract-only, domestic), binding plurilateral commitment (causal, draft, tariffs)
+  and the trusted-partner carve-out in screening (causal). None measures the cost of reaching a strategic outcome
+  under coordination against an alternative. As before, the untested status is a gap, not a negative result.
+- **H4 incentive compatibility: mixed, unchanged.** New evidence adds asymmetry *within* coordinated schemes (ITA,
+  IPCEI) to the asymmetry of unilateral leakage.
+
+### 10.4 Conclusions for the NEIS interoperability proposition (C14, with C13)
+
+The proposition is that interoperable strategies **can** achieve comparable or superior strategic outcomes at
+lower collective cost. That is an existence claim: it holds if there are nodes and instruments where it is true.
+This section tests that claim and not the stronger claim that coordination is generally cheaper. The AIB analysis
+also works at supply-chain-node level, so the relevant question is *where* coordination dominates, not whether it
+does on average.
+
+1. **Most robust result: self-sufficiency is the dominated regime.** Self-sufficiency is costliest in every
+   comparison, from causal (India, Indonesia) to modelled (solar, renationalisation), and models show it adds no
+   average resilience. This supports NEIS's rejection of broad self-sufficiency (C04, C13). The resilience half of
+   this evidence is modelled, covers accidental rather than coercive shocks, and does not cover allied-only supply.
+2. **Unilateral intervention has measured costs and leaks.** The leaks show up as subsidy benefits reaching
+   partners, sourcing diverted to third countries, and controls routed around through allies. This is the strongest
+   empirical support for the premise behind interoperability (H2). It establishes that independence is costly. It
+   does not establish that coordination is cheaper.
+3. **On the strategic-outcome half, the proposition is partly supported for denial instruments.** For export
+   controls, and plausibly investment screening, coordination looks close to a prerequisite for the strategic
+   outcome. A unilateral version leaks (causal), and the aligned version bites (qualitative, draft). This is
+   "comparable or superior outcome", not "lower cost": no study prices it.
+4. **The cost half is untested everywhere.** No study measures the fiscal or economic cost of a coordinated
+   industrial strategy against unilateral or open-market alternatives. The two pieces of evidence that coordination
+   can cut fiscal transfers (aircraft caps, local subsidy restraint) are draft or abstract-only, and the local one is
+   domestic, where a common sovereign enforces restraint.
+5. **Open markets are the hardest benchmark for NEIS to beat on cost and the easiest to beat on spillover
+   provision.** Learning spillovers mean open markets under-provide support, and the German solar case shows a
+   home industry lost under an open stance in a subsidised price war. No study measures the strategic cost of open
+   markets under coercion. NEIS should state that interoperability is justified *relative to open markets* only at
+   nodes where (a) inputs are hard to diversify (China supplies over 60% of world exports
+   [lafrognejoussier2022supply-f4, draft]), (b) learning spills across borders, or (c) the instrument is a denial
+   instrument. Those are the node attributes the AIB already scores; the evidence supports using them as the
+   conditions for coordination.
+6. **Coordination is not self-enforcing.** Gains are asymmetric under unilateral policy (26% to 93% retention) and
+   within coordinated schemes (ITA, IPCEI). Defection pays early in learning curves. Coordinated schemes without
+   revision rules have failed. Suggested confidence for C14 stays **low**: one causal strategic-outcome mechanism, and
+   no cost evidence. C13 stays **low**: the evidence is against self-sufficiency, not for allied-only specialisation
+   over open trade.
+
+**Suggested formulation for review.** "At nodes where inputs are hard to diversify, learning spills across
+borders, or policy aims to deny access, uncoordinated national policies leak or impose costs on partners, and
+national self-sufficiency is the costliest option studied. Coordinated allied measures can achieve strategic
+outcomes that unilateral ones do not, at least for export controls. Whether they do so at lower collective cost has
+not been measured."
+
+### 10.5 Implications for AIB Sectoral Compacts
+
+These are evidence-conditioned design questions, not validated rules.
+
+| Implication | Evidence | Strength |
+|---|---|---|
+| Specify each compact's counterfactual per node: open market and unilateral action, not only "no compact". The AIB coordination dividend is a model output and should not be presented as evidence. | Section 6 item 11; 10.4 point 5 | Methodological |
+| State who pays and who gains per node. Gains have been asymmetric in every measured case, and no burden-sharing mechanism has been evaluated. | [barwick2025drive-f4]; [gnutzmannmkrtchyan2018peeling-f3, draft]; [schmitz2025costs-f2, draft] | Structural plus draft; the mechanism is a gap |
+| Give the coordinating body resources or binding commitments. A coordinator controlling about 10% of funds could not steer national spending toward a shared target. | [eca2025eu-f1, eca2025eu-f4] | Audit, one case |
+| Do not rely on exclusion alone to route supply to allies. Replacement of China came from cost-competitive, China-integrated countries, not aligned ones. | [freund2024us-f3, freund2024us-f4, draft] | Associational |
+| Trusted-partner carve-outs change who is deterred (screening); open origin and recognition rules avoid diversion. | [eichenauer2024mild-f4]; [chen2008regionalism-f4]; [conconi2018final-f2, draft] | Causal (screening); associational |
+| Consider subsidy notification or restraint clauses in SC-SEMIS and SC-BATTERIES, where matching and duplicated capacity are reported. Evidence that restraint saves money is weak. | [evenett2024return-f1, draft]; [sia2024emerging-f3, draft]; [irwin2004airbus-f1, draft]; [mast2020race-f2, abstract-only] | Weak |
+| SC-MAGNETS and SC-BATTERIES: a unilateral single-firm price floor shifts the dominant supplier's price leverage onto one budget. Pooled price insurance or joint stockpiles are untested proposals and should come with evaluation. | [deese2026concentrating-f4, deese2026concentrating-f5, draft] | Modelled and argument |
+| Expect compacts to be most valuable and least stable early in learning curves, when defection pays. | [barwick2025drive-f5, barwick2025drive-f6] | Structural, one sector |
+| Include adjustment and revision rules. Joint arrangements without them failed. | [gilbert1996international-f1, irwin1996trade-f1, both draft] | Historical cases |
+
+### 10.6 Gaps and verification priorities for this section
+
+Gaps: (1) any cost-of-outcome comparison of coordinated vs unilateral industrial strategy, at any node;
+(2) burden-sharing and side-payment mechanisms; (3) coercion-specific resilience of allied vs open sourcing;
+(4) within-country distribution under coordination; (5) the R1 vs R3 comparison (allied-only vs national supply). Leads
+outside the corpus, not extracted: Lashkaripour and Lugovskyy (2023); Head, Mayer and Melitz (2024); the
+Airbus-Boeing WTO disputes after 1992; the China-shock incidence literature.
+
+Findings that carry a conclusion above and most need a researcher check (source locations from the extraction):
+
+| Finding | Status | Why it matters | Where to check |
+|---|---|---|---|
+| irwin2004airbus-f1, -f3 | draft | Only case of allies capping subsidies to each other | Section 3.1, Table 5a cols 1-4, pp. 236-238 |
+| mast2020race-f2 | abstract-only | Only estimate that subsidy restraint saves money without moving firms | Obtain full text; abstract reports 30% |
+| gnutzmannmkrtchyan2018peeling-f1, -f3 | draft | Binding commitment beyond unilateral cuts; initiators' gains | Section 6.3-6.4, Table 2, p. 270 |
+| eichenauer2024mild-f4 | source_checked | Trusted-partner carve-out in screening | Table 7, p. 37; text p. 36 |
+| freund2024us-f4 | draft | Alignment did not route supply to allies | Section 4, Table 2 cols 4-6, p. 7 |
+| evenett2024return-f1 | draft | Subsidy-matching rate | Table 1, p. 6; footnote 1 |
+| lafrognejoussier2022supply-f2, -f4 | draft | Diversification did not protect; concentrated inputs did harm | Section 4.1, Figs 4-6, pp. 186-190 |
+| caselli2020diversification-f2 | draft | Open-market insurance | Section V, Tables 1-2, pp. 35-39 |
+| deese2026concentrating-f1, -f4 | draft | Critical-minerals unilateral cost | pp. 5, 9-12 |
+| schmitz2025costs-f2 | draft | Distribution within a coordinated scheme | pp. 345-346, Figure 3 |
+
 ## Study key
 
 | study_id | Author-year | Primary design | Full text |
@@ -267,3 +412,34 @@ Nine interoperability cases added (IOP-016 to IOP-024); AI-provisional.
 | rotunno2024trade | Rotunno and Ruta (2024) | Difference-in-differences | Abstract only |
 | slattery2020evaluating | Slattery and Zidar (2020) | Literature review with DiD | Open access (domestic analogue only) |
 | wang2013economic | Wang (2013) | Difference-in-differences | Working paper read (domestic analogue only) |
+| amiti2019impact | Amiti et al. (2019) | Difference-in-differences | Open access |
+| bartelme2025textbook | Bartelme et al. (2025) | Structural model | Open access |
+| bown2020united | Bown (2020) | Institutional case study | Open access |
+| carvalho2021supply | Carvalho et al. (2021) | Natural experiment | Working paper read |
+| caselli2020diversification | Caselli et al. (2020) | General equilibrium model | Working paper read |
+| deese2026concentrating | Deese et al. (2026) | Project finance model | Open access |
+| eca2025eu | European Court of Auditors (2025) | Government audit evaluation | Open access |
+| eichenauer2024mild | Eichenauer and Wang (2024) | Difference-in-differences | Working paper read |
+| ergen2026industrial | Ergen (2026) | Institutional case study | Open access |
+| evenett2024return | Evenett et al. (2024) | Descriptive statistics | Working paper read |
+| flaaen2020production | Flaaen et al. (2020) | Difference-in-differences | Working paper read |
+| freund2024us | Freund et al. (2024) | Difference-in-differences | Licensed copy read |
+| gnutzmannmkrtchyan2018peeling | Gnutzmann-Mkrtchyan and Henn (2018) | Natural experiment | Licensed copy read |
+| goldberg2024industrial | Goldberg et al. (2024) | Structural model | Working paper read |
+| gorg2004much | Gorg and Greenaway (2004) | Literature review | Working paper read |
+| irwin2000did | Irwin (2000) | Structural model | Abstract only |
+| irwin2004airbus | Irwin and Pavcnik (2004) | Structural model | Licensed copy read |
+| juhasz2018temporary | Juhasz (2018) | Natural experiment | Open access |
+| kee2025nickel | Kee and Xie (2025) | Difference-in-differences | Open access |
+| khanna2022supply | Khanna et al. (2022) | Event study | Working paper read |
+| lafrognejoussier2022supply | Lafrogne-Joussier et al. (2022) | Difference-in-differences | Open access |
+| lewis2007fostering | Lewis and Wiser (2007) | Historical comparative | Working paper read |
+| liu2026export | Liu et al. (2026) | Difference-in-differences | Abstract only |
+| mast2020race | Mast (2020) | Structural model | Paywalled; abstract-level findings |
+| negrine2025chips | Negrine et al. (2025) | Institutional case study | Working paper read |
+| oecd2025how | OECD (2025) | Descriptive statistics | Open access |
+| probst2020shortterm | Probst et al. (2020) | Natural experiment | Open access |
+| schmitz2025costs | Schmitz et al. (2025) | Institutional case study | Open access |
+| wang2026incidence | Wang and Houde (2026) | Structural model | Working paper read |
+
+Rows below wang2013economic were added 2026-12-12 for section 10.

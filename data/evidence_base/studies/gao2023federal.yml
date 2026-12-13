@@ -68,6 +68,7 @@ policy_cases:
     program: "Made in America Office / GSA madeinamerica.gov public reporting of waivers to Buy American and other domestic-preference laws"
     legislation: ["IIJA BABA", "Buy American Act", "EO 14005"]
     instrument_ids: [local_content_requirement, public_procurement]
+    primary_instrument: local_content_requirement
     objective: "Make agency use of domestic-preference waivers transparent and send demand signals to domestic producers who might meet agency needs"
     rationales: [supply_chain_resilience, distributional_regional]
     rationale_evidence: "Assumed by statute; GAO cites long-run decline in US manufacturing share but does not assess the rationale."
@@ -93,6 +94,7 @@ policy_cases:
 findings:
   - finding_id: gao2023federal-f1
     policy_case_id: gao2023federal-pc1
+    instrument_attribution: primary
     research_question: "Can the use of domestic-preference waivers be measured from official reporting?"
     pillar: institutions
     outcome_id: state_capacity
@@ -110,6 +112,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gao2023federal-f2
     policy_case_id: gao2023federal-pc1
+    instrument_attribution: primary
     research_question: "What do reported domestic-preference waivers show about domestic supply gaps?"
     pillar: tools
     outcome_id: procurement_efficiency
@@ -127,6 +130,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gao2023federal-f3
     policy_case_id: gao2023federal-pc1
+    instrument_attribution: primary
     research_question: "Is the cost of domestic-preference requirements visible in official data?"
     pillar: institutions
     outcome_id: state_capacity
@@ -144,6 +148,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gao2023federal-f4
     policy_case_id: gao2023federal-pc1
+    instrument_attribution: primary
     research_question: "Do implementing agencies have the governance to judge whether the transparency tool works?"
     pillar: institutions
     outcome_id: state_capacity

@@ -68,6 +68,7 @@ policy_cases:
     program: "Grid Resilience and Innovation Partnerships (GRIP) Program, DOE Grid Deployment Office"
     legislation: ["IIJA GRIP"]
     instrument_ids: [capital_grant, electricity_infrastructure]
+    primary_instrument: capital_grant
     objective: "Grants and cooperative agreements to harden the grid against extreme weather, expand transmission capacity, integrate renewables and grid-edge devices, and improve resilience and reliability"
     rationales: [public_goods_infrastructure, environmental_externalities]
     rationale_evidence: "Assumed in statute; the inspection does not examine the rationale."
@@ -93,6 +94,7 @@ policy_cases:
 findings:
   - finding_id: doeoig2025grid-f1
     policy_case_id: doeoig2025grid-pc1
+    instrument_attribution: primary
     research_question: "Did the implementing office build the oversight needed to manage a $10.5 billion grant programme?"
     pillar: institutions
     outcome_id: state_capacity
@@ -110,6 +112,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: doeoig2025grid-f2
     policy_case_id: doeoig2025grid-pc1
+    instrument_attribution: primary
     research_question: "Did the programme define measurable objectives and assess programme-level and fraud risk?"
     pillar: institutions
     outcome_id: state_capacity
@@ -127,6 +130,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: doeoig2025grid-f3
     policy_case_id: doeoig2025grid-pc1
+    instrument_attribution: primary
     research_question: "Does the office have the staff and organisational clarity to oversee the programme?"
     pillar: institutions
     outcome_id: state_capacity
@@ -144,6 +148,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: doeoig2025grid-f4
     policy_case_id: doeoig2025grid-pc1
+    instrument_attribution: primary
     research_question: "Were lessons from earlier federal grid grant programmes carried forward?"
     pillar: institutions
     outcome_id: state_capacity

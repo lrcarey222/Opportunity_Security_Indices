@@ -59,6 +59,7 @@ policy_cases:
   - policy_case_id: goldstein2018simultaneous-pc1
     program: "ARPA-E extramural R&D awards, compared with EERE and Office of Science awards"
     instrument_ids: [applied_rd_grant, basic_research_funding]
+    primary_instrument: applied_rd_grant
     objective: "Fund high-potential, transformational energy technologies and move them toward use."
     rationales: [knowledge_spillovers, technological_option_value]
     rationale_evidence: "Assumed; the study measures outputs, not market failure."
@@ -84,6 +85,7 @@ policy_cases:
 findings:
   - finding_id: goldstein2018simultaneous-f1
     policy_case_id: goldstein2018simultaneous-pc1
+    instrument_attribution: primary
     research_question: "Can an ARPA-style agency produce both scientific and technological outputs?"
     pillar: institutions
     outcome_id: innovation
@@ -103,6 +105,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.1 WP pp. 16-17 (odds of joint output roughly 5 times higher for ARPA-E; OLS about 10 percent lower for EERE and Office of Science; no differences across awardee types) and Table 3 p. 17"
   - finding_id: goldstein2018simultaneous-f2
     policy_case_id: goldstein2018simultaneous-pc1
+    instrument_attribution: primary
     research_question: "Do ARPA-E awards generate more inventions than other DOE R&D funding?"
     pillar: tools
     outcome_id: patenting
@@ -120,6 +123,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: goldstein2018simultaneous-f3
     policy_case_id: goldstein2018simultaneous-pc1
+    instrument_attribution: primary
     research_question: "Does mission-oriented applied funding sacrifice scientific output?"
     pillar: institutions
     outcome_id: innovation

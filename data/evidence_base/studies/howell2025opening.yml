@@ -58,6 +58,7 @@ policy_cases:
     program: "US Air Force SBIR Phase 1 Open topics (AFWERX, from 2018)"
     legislation: ["SBIR program (Small Business Act)"]
     instrument_ids: [applied_rd_grant, public_procurement]
+    primary_instrument: applied_rd_grant
     objective: "Bring new firms and commercially oriented technology into the defence industrial base and transition it to military use."
     rationales: [knowledge_spillovers, information_asymmetry]
     rationale_evidence: "Assumes rationale; shows that the government's information about useful technologies is the binding constraint that openness relaxes."
@@ -83,6 +84,7 @@ policy_cases:
     program: "US Air Force SBIR Phase 1 Conventional (specified) topics"
     legislation: ["SBIR program (Small Business Act)"]
     instrument_ids: [applied_rd_grant, public_procurement]
+    primary_instrument: applied_rd_grant
     objective: "Procure R&D on technologies specified by military requirements."
     rationales: [knowledge_spillovers]
     rationale_evidence: "Assumed."
@@ -107,6 +109,7 @@ policy_cases:
 
 findings:
   - finding_id: howell2025opening-f1
+    instrument_attribution: primary
     policy_case_id: howell2025opening-pc1
     research_question: "Does open-topic R&D procurement lead to military adoption of new technology?"
     pillar: tools
@@ -124,6 +127,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: howell2025opening-f2
+    instrument_attribution: primary
     policy_case_id: howell2025opening-pc1
     research_question: "Does open-topic R&D procurement crowd in private investment and innovation?"
     pillar: tools
@@ -141,6 +145,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: howell2025opening-f3
+    instrument_attribution: primary
     policy_case_id: howell2025opening-pc2
     research_question: "Do conventional, specified-topic SBIR awards improve adoption, investment or innovation?"
     pillar: tools
@@ -158,6 +163,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: howell2025opening-f4
+    instrument_attribution: primary
     policy_case_id: howell2025opening-pc2
     research_question: "Do conventional SBIR awards create dependence on further SBIR funding?"
     pillar: institutions

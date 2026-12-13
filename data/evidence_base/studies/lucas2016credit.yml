@@ -92,6 +92,7 @@ policy_cases:
 findings:
   - finding_id: lucas2016credit-f1
     policy_case_id: lucas2016credit-pc1
+    instrument_attribution: package
     research_question: "Does federal budget accounting capture the true fiscal cost of loans and loan guarantees?"
     pillar: tools
     outcome_id: net_fiscal_cost
@@ -110,6 +111,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: corrected: footnote 27 (p. 30) attaches the -11.7bn budget figure to the 29.7bn traditional-programme subtotal, not to the 70.6bn total incl. GSEs; principal_result no longer says 'for the same programmes'. 70.6/29.7/40.9 and the omission of most administrative costs (p. 4) confirmed."
   - finding_id: lucas2016credit-f2
     policy_case_id: lucas2016credit-pc1
+    instrument_attribution: package
     research_question: "How large is the gap between budget-scored and fair-value subsidy rates for business and other credit programmes?"
     pillar: tools
     outcome_id: public_financial_exposure
@@ -129,6 +131,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at pp. 23-24 (SBA FCRA 3.53 percent + 3 percent market-risk charge = 6.5 percent; other programmes USD 64bn, weighted FCRA rate close to 0, risk charge 6 percent) and Table 2, p. 31"
   - finding_id: lucas2016credit-f3
     policy_case_id: lucas2016credit-pc1
+    instrument_attribution: package
     research_question: "Can federal credit programmes expand borrowing and activity cheaply when private credit markets are distressed?"
     pillar: tools
     outcome_id: social_return

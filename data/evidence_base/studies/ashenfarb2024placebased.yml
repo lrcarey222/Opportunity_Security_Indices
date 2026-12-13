@@ -71,6 +71,7 @@ policy_cases:
     program: "IRA Energy Community Bonus for clean electricity tax credits"
     legislation: ["IRA Energy Community bonus (sections 45/48, 45Y/48E)"]
     instrument_ids: [investment_tax_credit, production_tax_credit, place_based_incentive]
+    primary_instrument: place_based_incentive
     objective: "Steer clean electricity investment to areas historically reliant on fossil fuel employment or revenues."
     rationales: [distributional_regional, environmental_externalities]
     rationale_evidence: "Distributional rationale assumed from the statute; the paper tests whether the emissions benefit per MWh is higher or lower in Energy Communities rather than establishing a market failure."
@@ -96,6 +97,7 @@ policy_cases:
 findings:
   - finding_id: ashenfarb2024placebased-f1
     policy_case_id: ashenfarb2024placebased-pc1
+    instrument_attribution: primary
     research_question: "Does a place-based tax credit adder shift where clean generators seek to connect?"
     pillar: tools
     outcome_id: announced_investment
@@ -114,6 +116,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: ashenfarb2024placebased-f2
     policy_case_id: ashenfarb2024placebased-pc1
+    instrument_attribution: primary
     research_question: "Does the bonus reduce project attrition in the interconnection queue?"
     pillar: tools
     outcome_id: announced_investment
@@ -131,6 +134,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: ashenfarb2024placebased-f3
     policy_case_id: ashenfarb2024placebased-pc1
+    instrument_attribution: primary
     research_question: "Do permanent coal-closure designations attract more queued projects?"
     pillar: tools
     outcome_id: announced_investment
@@ -149,6 +153,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: ashenfarb2024placebased-f4
     policy_case_id: ashenfarb2024placebased-pc1
+    instrument_attribution: primary
     research_question: "Has the bonus changed realised (operating) capacity?"
     pillar: tools
     outcome_id: deployment
@@ -166,6 +171,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: ashenfarb2024placebased-f5
     policy_case_id: ashenfarb2024placebased-pc1
+    instrument_attribution: primary
     research_question: "Does place-based targeting raise or lower the emissions benefit of clean electricity subsidies?"
     pillar: tools
     outcome_id: emissions

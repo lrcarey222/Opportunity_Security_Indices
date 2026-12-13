@@ -56,6 +56,7 @@ policy_cases:
   - policy_case_id: slattery2020evaluating-pc1
     program: "US state and local discretionary firm-specific incentive deals (e.g. Volkswagen Chattanooga)"
     instrument_ids: [firm_specific_incentive_deal, place_based_incentive]
+    primary_instrument: firm_specific_incentive_deal
     objective: "Attract and retain firms to create local jobs and spillovers."
     rationales: [knowledge_spillovers, distributional_regional]
     rationale_evidence: "Questions the spillover rationale: finds limited spillovers in subsidy-selected deals, so the case rests on equity gains that are also unclear."
@@ -81,6 +82,7 @@ policy_cases:
 findings:
   - finding_id: slattery2020evaluating-f1
     policy_case_id: slattery2020evaluating-pc1
+    instrument_attribution: primary
     research_question: "Do firm-specific incentive deals raise local employment in the targeted industry?"
     pillar: tools
     outcome_id: employment
@@ -100,6 +102,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at text p. 109 (about 1,500 jobs, Figure 4 panel A); Table 4 col. 1, p. 110"
   - finding_id: slattery2020evaluating-f2
     policy_case_id: slattery2020evaluating-pc1
+    instrument_attribution: primary
     research_question: "Do incentive deals generate employment spillovers beyond the targeted industry?"
     pillar: tools
     outcome_id: regional_impact
@@ -119,6 +122,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at text p. 109 and Table 4 cols. 2-7, p. 110 (no strong evidence outside the 3-digit industry; little impact on employment-to-population)"
   - finding_id: slattery2020evaluating-f3
     policy_case_id: slattery2020evaluating-pc1
+    instrument_attribution: primary
     research_question: "What happens to local house prices after winning an incentive deal?"
     pillar: tools
     outcome_id: land_housing_costs
@@ -136,6 +140,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: slattery2020evaluating-f4
     policy_case_id: slattery2020evaluating-pc1
+    instrument_attribution: primary
     research_question: "How costly are firm-specific incentives per job and who pays most?"
     pillar: tools
     outcome_id: cost_per_job
@@ -155,6 +160,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at Introduction, p. 91 (poor places give larger incentives and spend more per job); text p. 104 (mean $108,000, p10 $11,500, p90 $858,000; average cost per job increased); Figure 3 discussion p. 109"
   - finding_id: slattery2020evaluating-f5
     policy_case_id: slattery2020evaluating-pc1
+    instrument_attribution: primary
     research_question: "Is there evidence that subsidised firms generate productivity spillovers?"
     pillar: tools
     outcome_id: productivity

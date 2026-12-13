@@ -72,6 +72,7 @@ policy_cases:
     program: "USMCA automotive rules of origin: regional value content raised from NAFTA's 62.5 percent to 75 percent (phased 2020-2023), with counterfactual 85 and 100 percent rules"
     legislation: ["USMCA Implementation Act (2020)"]
     instrument_ids: [rules_of_origin, local_content_requirement]
+    primary_instrument: rules_of_origin
     objective: "Raise North American (especially US) parts production and employment in autos."
     rationales: [none_identified]
     rationale_evidence: "The paper evaluates the employment objective; it does not establish a market-failure or security rationale for higher content."
@@ -96,6 +97,7 @@ policy_cases:
 
 findings:
   - finding_id: head2024laffer-f1
+    instrument_attribution: primary
     policy_case_id: head2024laffer-pc1
     research_question: "Can stricter content requirements reduce the regional sourcing they aim to raise?"
     pillar: tools
@@ -113,6 +115,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: head2024laffer-f2
+    instrument_attribution: primary
     policy_case_id: head2024laffer-pc1
     research_question: "Did compliance with North American auto rules of origin fall as the requirement rose?"
     pillar: tools
@@ -130,6 +133,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: head2024laffer-f3
+    instrument_attribution: primary
     policy_case_id: head2024laffer-pc1
     research_question: "What do stricter auto content rules do to parts employment and prices?"
     pillar: tools
@@ -147,6 +151,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: head2024laffer-f4
+    instrument_attribution: primary
     policy_case_id: head2024laffer-pc1
     research_question: "What happens when firms can relocate assembly in response to stricter rules of origin?"
     pillar: tools

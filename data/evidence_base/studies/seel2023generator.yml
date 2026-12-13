@@ -92,6 +92,7 @@ policy_cases:
 
 findings:
   - finding_id: seel2023generator-f1
+    instrument_attribution: package
     policy_case_id: seel2023generator-pc1
     research_question: "Is grid interconnection becoming a cost barrier to deploying new generation?"
     pillar: tools
@@ -109,6 +110,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: seel2023generator-f2
+    instrument_attribution: package
     policy_case_id: seel2023generator-pc1
     research_question: "What drives rising interconnection costs: local connection works or the shared network?"
     pillar: tools
@@ -126,6 +128,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: seel2023generator-f3
+    instrument_attribution: package
     policy_case_id: seel2023generator-pc1
     research_question: "Do high interconnection costs coincide with projects failing to reach construction?"
     pillar: tools
@@ -143,6 +146,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: seel2023generator-f4
+    instrument_attribution: package
     policy_case_id: seel2023generator-pc1
     research_question: "Does the interconnection barrier fall harder on clean technologies?"
     pillar: tools
@@ -160,6 +164,7 @@ findings:
     relevance: high
     verification_status: draft_extraction
   - finding_id: seel2023generator-f5
+    instrument_attribution: package
     policy_case_id: seel2023generator-pc1
     research_question: "Do regulators and developers have the information needed to manage interconnection costs?"
     pillar: institutions

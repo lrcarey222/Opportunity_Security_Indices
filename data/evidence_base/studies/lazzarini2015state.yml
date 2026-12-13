@@ -66,6 +66,7 @@ policy_cases:
   - policy_case_id: lazzarini2015state-pc1
     program: "BNDES loans and BNDESPAR equity allocations to listed firms"
     instrument_ids: [development_finance, concessional_loan, public_equity]
+    primary_instrument: development_finance
     objective: "Relieve credit constraints and finance productive investment and national champions."
     rationales: [financial_market_failure]
     rationale_evidence: "Rationale assumed by the industrial-policy view; the study finds little evidence that recipients were credit constrained or that loans changed investment."
@@ -91,6 +92,7 @@ policy_cases:
 findings:
   - finding_id: lazzarini2015state-f1
     policy_case_id: lazzarini2015state-pc1
+    instrument_attribution: package
     research_question: "Do development bank loans lower recipients' cost of capital?"
     pillar: tools
     outcome_id: input_prices
@@ -108,6 +110,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: lazzarini2015state-f2
     policy_case_id: lazzarini2015state-pc1
+    instrument_attribution: package
     research_question: "Does development-bank finance increase investment by recipients (additionality)?"
     pillar: tools
     outcome_id: investment_additionality
@@ -127,6 +130,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at HBS WP text pp. 20-21 on Table 7 (capex positive col. 6, negative col. 7, no effect on investment/assets)."
   - finding_id: lazzarini2015state-f3
     policy_case_id: lazzarini2015state-pc1
+    instrument_attribution: primary
     research_question: "Does development-bank finance improve firm performance?"
     pillar: tools
     outcome_id: productivity
@@ -144,6 +148,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: lazzarini2015state-f4
     policy_case_id: lazzarini2015state-pc1
+    instrument_attribution: primary
     research_question: "Is development-bank allocation shaped by political connections?"
     pillar: institutions
     outcome_id: capture_rent_seeking

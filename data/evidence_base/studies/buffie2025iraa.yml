@@ -90,6 +90,7 @@ policy_cases:
 findings:
   - finding_id: buffie2025iraa-f1
     policy_case_id: buffie2025iraa-pc1
+    instrument_attribution: package
     research_question: "How much of the US clean-manufacturing production credit survived the 2025 reversal?"
     pillar: institutions
     outcome_id: policy_durability
@@ -107,6 +108,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: buffie2025iraa-f2
     policy_case_id: buffie2025iraa-pc1
+    instrument_attribution: package
     research_question: "How durable were the IRA's technology-neutral clean electricity credits?"
     pillar: institutions
     outcome_id: policy_durability
@@ -124,6 +126,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: buffie2025iraa-f3
     policy_case_id: buffie2025iraa-pc1
+    instrument_attribution: package
     research_question: "How reliable are official fiscal-cost estimates of uncapped industrial tax credits?"
     pillar: institutions
     outcome_id: tax_expenditure
@@ -141,6 +144,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: buffie2025iraa-f4
     policy_case_id: buffie2025iraa-pc1
+    instrument_attribution: package
     research_question: "Was the reversal uniform across technologies?"
     pillar: institutions
     outcome_id: policy_durability

@@ -82,6 +82,7 @@ policy_cases:
 findings:
   - finding_id: flaaen2026disentangling-f1
     policy_case_id: flaaen2026disentangling-pc1
+    instrument_attribution: package
     research_question: "Do import tariffs raise employment in protected US manufacturing industries?"
     pillar: tools
     outcome_id: employment
@@ -101,6 +102,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at FEDS 2019-086 Table 4 col. 1 (0.080*, SE 0.049) and pp. 18-19 interquartile effects (+0.3 percent)"
   - finding_id: flaaen2026disentangling-f2
     policy_case_id: flaaen2026disentangling-pc1
+    instrument_attribution: package
     research_question: "Do tariffs on imported inputs harm downstream domestic manufacturers?"
     pillar: tools
     outcome_id: employment
@@ -120,6 +122,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at FEDS 2019-086 Table 4 col. 1 (-0.463***) and p. 19 (-1.1 percent interquartile)"
   - finding_id: flaaen2026disentangling-f3
     policy_case_id: flaaen2026disentangling-pc1
+    instrument_attribution: package
     research_question: "Does foreign retaliation offset the gains from protection?"
     pillar: tools
     outcome_id: retaliation
@@ -139,6 +142,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at FEDS 2019-086 Table 4 col. 1 (-0.506**) and p. 19 (-0.7 percent; net -1.4 percent)"
   - finding_id: flaaen2026disentangling-f4
     policy_case_id: flaaen2026disentangling-pc1
+    instrument_attribution: package
     research_question: "Did the tariffs increase domestic manufacturing output?"
     pillar: tools
     outcome_id: production
@@ -158,6 +162,7 @@ findings:
     check_note: "AI second-pass check 2026-12-09: confirmed at FEDS 2019-086 Table 4 col. 2 (all channels insignificant), Figure 4 panel B, p. 19; conclusion p. 21 says tariffs have not boosted employment or output"
   - finding_id: flaaen2026disentangling-f5
     policy_case_id: flaaen2026disentangling-pc1
+    instrument_attribution: package
     research_question: "Do tariffs raise prices faced by downstream users of manufactured goods?"
     pillar: tools
     outcome_id: input_prices

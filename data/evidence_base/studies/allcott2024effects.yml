@@ -71,6 +71,7 @@ policy_cases:
     program: "IRA Section 30D clean vehicle purchase credit with North American final assembly, battery component and critical-mineral sourcing rules, and buyer income and price caps"
     legislation: ["IRA 30D"]
     instrument_ids: [consumer_subsidy, local_content_requirement, trusted_supplier_requirement, rules_of_origin]
+    primary_instrument: consumer_subsidy
     objective: "Accelerate EV adoption while moving EV and battery production to the US and allies and away from China."
     rationales: [environmental_externalities, supply_chain_resilience]
     rationale_evidence: "Environmental externalities measured in detail (and found to overlap heavily between EVs and gasoline cars); supply-chain rationale assumed, not tested."
@@ -140,6 +141,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Section 5.2, p. 18 (relative lease prices fell by USD 5,000 or more; price event studies read cautiously because of supply constraints) and Section 5.3 with Figure 5, pp. 18-19 (40-45 percentage point lease-share rise for the Excluded August 2022 group vs the GV trend)"
   - finding_id: allcott2024effects-f2
     policy_case_id: allcott2024effects-pc1
+    instrument_attribution: primary
     research_question: "How additional were IRA EV credits?"
     pillar: tools
     outcome_id: investment_additionality
@@ -158,6 +160,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: corrected source_location from 'Section 6.3' (which defines the welfare measures) to Section 7.1, p. 32, where the additionality (28 percent vs no credits, 16 percent vs pre-IRA) and the USD 26,500-36,500 per additional EV are reported; content confirmed at Introduction p. 3 (72-84 percent of recipients inframarginal)."
   - finding_id: allcott2024effects-f3
     policy_case_id: allcott2024effects-pc1
+    instrument_attribution: primary
     research_question: "How many US manufacturing jobs and how much domestic production did the domestic-content EV credits buy, and at what cost?"
     pillar: tools
     outcome_id: cost_per_job
@@ -177,6 +180,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Introduction p. 3 and Table 7 Panel (b), p. 49 (row 11: -12.3k and -14.5k jobs; row 14: -258k and -289k batteries; row 15: USD 563k and 169k per job; baseline about 850,000) and text pp. 32-33 (one or possibly two large plants)"
   - finding_id: allcott2024effects-f4
     policy_case_id: allcott2024effects-pc1
+    instrument_attribution: primary
     research_question: "Do domestic-content EV credits deliver net domestic benefits per dollar?"
     pillar: tools
     outcome_id: social_return
@@ -215,6 +219,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Introduction p. 3 (leasing loophole MVPF 0.45-0.68 from US or global perspective; lessees would otherwise have bought a domestic EV or an unsubsidised foreign EV) and Table 7 col. 4, rows 31-33, p. 50"
   - finding_id: allcott2024effects-f6
     policy_case_id: allcott2024effects-pc1
+    instrument_attribution: package
     research_question: "Do Buy American conditions trade off against the climate objective?"
     pillar: tools
     outcome_id: emissions
@@ -234,6 +239,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Introduction pp. 3-4 (removing purchase trade restrictions lowers US welfare under the domestic SCC, raises it under the global SCC; Buy American provisions generally decrease environmental benefits) and Section 7.1 text, p. 35 (rows 20 and 25)"
   - finding_id: allcott2024effects-f7
     policy_case_id: allcott2024effects-pc1
+    instrument_attribution: primary
     research_question: "Do domestic-content EV credits still raise welfare once the deadweight cost of raising public funds is counted?"
     pillar: tools
     outcome_id: social_return

@@ -93,6 +93,7 @@ policy_cases:
 findings:
   - finding_id: gao2025doe-f1
     policy_case_id: gao2025doe-pc1
+    instrument_attribution: package
     research_question: "Can a rapidly expanded public lender deploy the credit authority it is given?"
     pillar: institutions
     outcome_id: state_capacity
@@ -112,6 +113,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at Table 1 and text (section 'LPO Has Not Met Its Application Review Targets': conditional-commitment targets missed 2022-2024, 12 vs more than 36 in 2024; nearly USD 350bn expiring 2026 and 2028; one Section 1706 loan of about USD 1.4bn against USD 250bn by 30 Sep 2024) and Highlights"
   - finding_id: gao2025doe-f2
     policy_case_id: gao2025doe-pc1
+    instrument_attribution: package
     research_question: "How long do public loan reviews take, and has scale-up slowed them?"
     pillar: institutions
     outcome_id: procurement_efficiency
@@ -129,6 +131,7 @@ findings:
     verification_status: draft_extraction
   - finding_id: gao2025doe-f3
     policy_case_id: gao2025doe-pc1
+    instrument_attribution: package
     research_question: "Do public lenders' underwriting procedures ensure consistent, lawful selection of projects?"
     pillar: institutions
     outcome_id: state_capacity
@@ -147,6 +150,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: corrected: GAO says guidance was outdated, contradictory or unclear, and that 'in one case LPO guidance does not follow the law' (section 'LPO Guidance and Procedures Cannot Ensure Consistent and Accurate Application Reviews'), not 'at times inconsistent with law'. 283 documents from 23 sampled applications, 23 incomplete, overlapping/incomplete ATVM and 1703 rating scales, and no comprehensive review of the process confirmed."
   - finding_id: gao2025doe-f4
     policy_case_id: gao2025doe-pc1
+    instrument_attribution: package
     research_question: "Are innovation-conditioned loan guarantees enforced at the point of commitment?"
     pillar: tools
     outcome_id: state_capacity

@@ -115,6 +115,7 @@ policy_cases:
 findings:
   - finding_id: gao2026funding-f1
     policy_case_id: gao2026funding-pc1
+    instrument_attribution: package
     research_question: "How much appropriated DOE industrial and energy funding had actually been spent?"
     pillar: tools
     outcome_id: government_expenditure
@@ -133,6 +134,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: figures confirmed at Highlights and 'DOE IIJA and IRA Funding Status' ($91.5 billion provided, $78 billion not rescinded, $51 billion obligated, $6.6 billion disbursed; about 8 and 7 percent), but GAO makes no judgement that disbursement is too slow and the record itself says lags do not show failure; assessment changed from adverse to mixed"
   - finding_id: gao2026funding-f2
     policy_case_id: gao2026funding-pc1
+    instrument_attribution: package
     research_question: "Which DOE programmes converted appropriations into spending most slowly?"
     pillar: tools
     outcome_id: government_expenditure
@@ -151,6 +153,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: figures confirmed at IIJA subsection and Figure 2 (OCED $21.8 billion, 38 percent obligated, 13 percent or $1 billion disbursed; GDO $11.1 billion, 79 percent obligated, about 4 percent disbursed), but GAO offers no benchmark pace; assessment changed from adverse to mixed"
   - finding_id: gao2026funding-f3
     policy_case_id: gao2026funding-pc1
+    instrument_attribution: package
     research_question: "How much appropriated support was withdrawn by rescission or cancellation?"
     pillar: institutions
     outcome_id: policy_durability
@@ -170,6 +173,7 @@ findings:
     check_note: "AI second-pass check 2026-12-10: confirmed at IRA subsection and Table 2 ($13.5 billion rescinded, $9.71 billion at Energy Dominance Financing) and subsection 'DOE Reported That It Approved Most Awards...' with Figure 3 (155 cancelled $9.1 billion; 381 continued $19.6 billion; 93 appealing; 12 reinstated; leadership cancelled some awards over program-office disagreement)"
   - finding_id: gao2026funding-f4
     policy_case_id: gao2026funding-pc2
+    instrument_attribution: package
     research_question: "Could the agencies account for what their 2025 reviews kept and cancelled?"
     pillar: institutions
     outcome_id: state_capacity
