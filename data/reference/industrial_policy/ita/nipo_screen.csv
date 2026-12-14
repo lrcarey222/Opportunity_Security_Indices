@@ -1,0 +1,54 @@
+entry_id,decision,record_id,reason
+11208,programme,ITA-GOLDEN-POWER,
+14995,excluded,,Conto Energia bonus for EU-made panels (2011); the scheme closed to new plants in 2013
+100520,programme,ITA-SACE-CDP-FINANCE,
+100892,excluded,,"Not one of the 11 technologies (agricultural machinery, e-bikes, motorcycles, bike brakes, climate control, cruise ships, power-electronics chips, computing fund, semiconductors, biorefineries, biomethane)"
+101540,programme,ITA-SACE-EXPORTS,
+101731,excluded,,"Covid-era SACE / CDP liquidity guarantees to energy suppliers, a gas-carrier ship, a bio venture fund or general exports; not these cells"
+101732,excluded,,"Covid-era SACE / CDP liquidity guarantees to energy suppliers, a gas-carrier ship, a bio venture fund or general exports; not these cells"
+102346,excluded,,"Not one of the 11 technologies (agricultural machinery, e-bikes, motorcycles, bike brakes, climate control, cruise ships, power-electronics chips, computing fund, semiconductors, biorefineries, biomethane)"
+103992,excluded,,"Covid-era SACE / CDP liquidity guarantees to energy suppliers, a gas-carrier ship, a bio venture fund or general exports; not these cells"
+103993,excluded,,"Covid-era SACE / CDP liquidity guarantees to energy suppliers, a gas-carrier ship, a bio venture fund or general exports; not these cells"
+104733,programme,ITA-BATTERY-MFG,
+107065,programme,ITA-SACE-CDP-FINANCE,
+107631,excluded,,"Not one of the 11 technologies (agricultural machinery, e-bikes, motorcycles, bike brakes, climate control, cruise ships, power-electronics chips, computing fund, semiconductors, biorefineries, biomethane)"
+109461,excluded,,"Not one of the 11 technologies (agricultural machinery, e-bikes, motorcycles, bike brakes, climate control, cruise ships, power-electronics chips, computing fund, semiconductors, biorefineries, biomethane)"
+112124,excluded,,"Covid-era SACE / CDP liquidity guarantees to energy suppliers, a gas-carrier ship, a bio venture fund or general exports; not these cells"
+112525,programme,ITA-SACE-CDP-FINANCE,
+112562,excluded,,"Covid-era SACE / CDP liquidity guarantees to energy suppliers, a gas-carrier ship, a bio venture fund or general exports; not these cells"
+113964,excluded,,"Not one of the 11 technologies (agricultural machinery, e-bikes, motorcycles, bike brakes, climate control, cruise ships, power-electronics chips, computing fund, semiconductors, biorefineries, biomethane)"
+116133,programme,EU-EIB-CLEAN-ENERGY,
+116150,programme,EU-EIB-CLEAN-ENERGY,
+116164,excluded,,"Not one of the 11 technologies (agricultural machinery, e-bikes, motorcycles, bike brakes, climate control, cruise ships, power-electronics chips, computing fund, semiconductors, biorefineries, biomethane)"
+116580,programme,ITA-SACE-CDP-FINANCE,
+116725,excluded,,"Not one of the 11 technologies (agricultural machinery, e-bikes, motorcycles, bike brakes, climate control, cruise ships, power-electronics chips, computing fund, semiconductors, biorefineries, biomethane)"
+116734,excluded,,"Not one of the 11 technologies (agricultural machinery, e-bikes, motorcycles, bike brakes, climate control, cruise ships, power-electronics chips, computing fund, semiconductors, biorefineries, biomethane)"
+116737,programme,ITA-SOLAR-MFG,
+120083,programme,ITA-SOLAR-MFG,
+120267,excluded,,"Covid-era SACE / CDP liquidity guarantees to energy suppliers, a gas-carrier ship, a bio venture fund or general exports; not these cells"
+120365,programme,ITA-SACE-CDP-FINANCE,
+121366,programme,ITA-SOLAR-MFG,
+131583,programme,ITA-CAPACITY-MARKET-MACSE,
+132090,programme,EU-EIB-CLEAN-ENERGY,
+132145,programme,EU-EIB-CLEAN-ENERGY,
+132954,programme,ITA-SOLAR-MFG,
+133266,programme,ITA-SACE-CDP-FINANCE,
+138233,excluded,,"Covid-era SACE / CDP liquidity guarantees to energy suppliers, a gas-carrier ship, a bio venture fund or general exports; not these cells"
+142932,programme,EU-EIB-CLEAN-ENERGY,
+142955,programme,EU-EIB-CLEAN-ENERGY,
+145574,programme,ITA-SACE-EXPORTS,
+146278,programme,ITA-SACE-CDP-FINANCE,
+146757,programme,ITA-SACE-EXPORTS,
+147921,excluded,,"Not one of the 11 technologies (agricultural machinery, e-bikes, motorcycles, bike brakes, climate control, cruise ships, power-electronics chips, computing fund, semiconductors, biorefineries, biomethane)"
+149486,excluded,,Development contract for a product line not identified in the entry (verify)
+149491,programme,ITA-BATTERY-MFG,
+149794,programme,EU-EIB-CLEAN-ENERGY,
+149801,programme,EU-EIB-CLEAN-ENERGY,
+151109,programme,ITA-SACE-EXPORTS,
+151110,programme,ITA-SACE-EXPORTS,
+152884,programme,ITA-SOLAR-MFG,
+154213,excluded,,"Not one of the 11 technologies (agricultural machinery, e-bikes, motorcycles, bike brakes, climate control, cruise ships, power-electronics chips, computing fund, semiconductors, biorefineries, biomethane)"
+154745,excluded,,"Not one of the 11 technologies (agricultural machinery, e-bikes, motorcycles, bike brakes, climate control, cruise ships, power-electronics chips, computing fund, semiconductors, biorefineries, biomethane)"
+158408,excluded,,"Not one of the 11 technologies (agricultural machinery, e-bikes, motorcycles, bike brakes, climate control, cruise ships, power-electronics chips, computing fund, semiconductors, biorefineries, biomethane)"
+158751,programme,EU-EIB-CLEAN-ENERGY,
+162663,programme,ITA-BATTERY-MFG,

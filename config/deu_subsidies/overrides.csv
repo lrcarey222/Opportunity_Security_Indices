@@ -1,0 +1,3 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,amount,note
+Wandelanleihe,,,,,,0.375,"KfW convertible bond to Northvolt: realised loss about 75%, of which the Bund bears half (Schleswig-Holstein counter-guaranteed the other half; its share is in the deu_sub ledger)",,Bund half of the loss
+Uniper,,,,,,,,disbursed,"Counted at the EUR 13.5bn injected, not the EUR 34.5bn approval ceiling"

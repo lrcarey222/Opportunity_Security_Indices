@@ -1,0 +1,312 @@
+# Industrial Policy Strength: methodology parameters (docs/industrial-policy-strength-methodology.md).
+#
+# Every number and label the scoring rules use is here or in the CSV tables beside this file. The R code
+# (R/industrial_policy/) implements the rules; it holds no analytical constants of its own.
+#
+# VERSIONING. Any edit to a file in config/industrial_policy/ changes the config fingerprint. The build
+# (scripts/44) and the tests refuse to run until the new fingerprint is recorded in versions.csv under a
+# methodology version: bump `methodology_version` below for an analytical change, then record it.
+# Historical outputs stay reproducible by checking out the commit of their version.
+
+methodology_version: "0.9.0"
+
+# ---- The 100-point policy score: three pillars, thirteen sub-scores --------------------------------------
+# `evidence` names the record fields (or context fields) a sub-score reads. `rule` names the function in
+# R/industrial_policy/ips_score.R that turns the evidence into a fraction of `max`.
+pillars:
+  fit: {label: "Fit", max: 60}
+  force: {label: "Force", max: 20}
+  delivery: {label: "Delivery & discipline", max: 20}
+
+subscores:
+  objective:
+    pillar: fit
+    label: "Intervention rationale / objective fit"
+    max: 10
+    rule: objective
+    question: "Does the intervention correspond to a clearly identifiable public or strategic objective that matters for this cell?"
+  binding_constraint:
+    pillar: fit
+    label: "Binding-constraint fit"
+    max: 20
+    rule: binding_constraint
+    question: "Does the instrument directly address the constraint that is actually preventing investment or capability in this cell?"
+  maturity:
+    pillar: fit
+    label: "Maturity and competitive-position fit"
+    max: 15
+    rule: maturity
+    question: "Is the instrument appropriate to how proven the technology is and to where this country's industry stands against the global frontier?"
+  supply_chain:
+    pillar: fit
+    label: "Supply-chain-stage fit"
+    max: 15
+    rule: supply_chain
+    question: "Is the instrument appropriate to this supply-chain stage, and does the policy actually reach it?"
+  materiality:
+    pillar: force
+    label: "Materiality"
+    max: 8
+    rule: materiality
+    question: "Is the intervention large or stringent enough relative to the economic gap, risk, investment need or market size?"
+  coverage:
+    pillar: force
+    label: "Reach / coverage"
+    max: 4
+    rule: coverage
+    question: "Does the policy reach a meaningful share of the target market, firms, demand or production?"
+  additionality:
+    pillar: force
+    label: "Additionality / risk transfer"
+    max: 4
+    rule: additionality
+    question: "Is it likely to change behaviour or project economics, rather than pay for what would happen anyway?"
+  certainty:
+    pillar: force
+    label: "Certainty / investment horizon"
+    max: 4
+    rule: certainty
+    question: "Is the policy predictable and durable enough for firms to invest against it?"
+  implementation:
+    pillar: delivery
+    label: "Implementation capacity / accountable owner"
+    max: 4
+    rule: implementation
+    question: "Is there a capable institution with authority and responsibility for execution?"
+  bundle:
+    pillar: delivery
+    label: "Policy-bundle coherence / sequencing"
+    max: 4
+    rule: bundle
+    question: "Does the intervention work with adjacent policies and come in the right order?"
+  conditionality:
+    pillar: delivery
+    label: "Conditionality / reciprocal discipline"
+    max: 4
+    rule: conditionality
+    question: "Where appropriate, is support tied to investment, output, cost reduction, resilience or another measurable outcome?"
+  monitoring:
+    pillar: delivery
+    label: "Monitoring / adaptation"
+    max: 4
+    rule: monitoring
+    question: "Are there performance metrics, review points and adjustment mechanisms?"
+  durability_exit:
+    pillar: delivery
+    label: "Durability + taper / exit logic"
+    max: 4
+    rule: durability_exit
+    question: "Can investors rely on it, and is there a credible way to taper, graduate or end it?"
+
+# ---- Evidence scales: categorical evidence -> fraction of the sub-score's max ----------------------------
+# A field that is absent, null or "unknown" is UNKNOWN: the sub-score is not observed (never 0). A value
+# of "none" is an observation that the feature is absent and scores the value listed here.
+scales:
+  objective_statement: {explicit: 1.0, implicit: 0.6, none: 0.0}
+  # Applied when the cell's relevant objectives are known (context `objectives`) and none of the
+  # policy's stated objectives is among them.
+  objective_mismatch_factor: 0.4
+  additionality: {catalytic: 1.0, partial: 0.5, windfall: 0.15}
+  coverage_band: {market_wide: 1.0, majority: 0.75, segment: 0.5, firm_specific: 0.25}
+  stringency_band: {high: 1.0, medium: 0.6, low: 0.3}
+  implementation_capacity: {strong: 1.0, adequate: 0.75, thin: 0.35, none: 0.0}
+  bundle_design: {designed_bundle: 1.0, complementary: 0.75, standalone: 0.5, conflicting: 0.0}
+  conditionality: {performance_linked: 1.0, eligibility_only: 0.5, none: 0.0}
+  monitoring: {metrics_review_adjust: 1.0, metrics_review: 0.75, reporting_only: 0.25, none: 0.0}
+  # durability_exit = half durability + half exit logic
+  durability: {stable: 1.0, cliff_risk: 0.5, fragile: 0.0}
+  exit_logic: {scheduled_taper: 1.0, sunset_or_review: 0.5, none: 0.0}
+  # certainty = legal-form base x duration factor - reversal penalty (floored at 0)
+  legal_form:
+    statute: 1.0
+    binding_contract: 1.0
+    regulation: 0.75
+    administrative_award: 0.6
+    board_approved_financing: 0.5
+    executive_action: 0.5
+    budget_appropriation: 0.5
+    strategy_or_announcement: 0.0
+  duration_years:            # lower bounds, checked in order
+    - {min: 10, factor: 1.0}
+    - {min: 5, factor: 0.85}
+    - {min: 2, factor: 0.6}
+    - {min: 0, factor: 0.35}
+  reversal_risk_penalty: {low: 0.0, medium: 0.15, high: 0.35}
+  # Legal forms that are not an operational instrument (announcement cap below).
+  non_operational_forms: [strategy_or_announcement]
+
+# ---- Materiality: the first basis the record supplies, in this order ------------------------------------
+# Each basis is a ratio; `bands` are lower bounds (checked in order) giving a fraction of max. Materiality
+# is not spending: a price wedge (tariff, price floor, credit per unit) or an analyst stringency band for
+# a mandate or standard counts as much as a grant.
+materiality:
+  order: [gap_coverage, price_wedge, fiscal_intensity, stringency_band]
+  gap_coverage:          # policy value / the economic gap it is meant to close (cost gap, financing gap)
+    label: "Share of the economic gap covered"
+    bands: [{min: 0.75, fraction: 1.0}, {min: 0.40, fraction: 0.75}, {min: 0.15, fraction: 0.5}, {min: 0.0001, fraction: 0.25}, {min: 0, fraction: 0}]
+  price_wedge:           # change in unit price or cost the policy creates, as a share of the unit price
+    label: "Price or cost wedge as a share of the unit price"
+    bands: [{min: 0.25, fraction: 1.0}, {min: 0.10, fraction: 0.75}, {min: 0.03, fraction: 0.5}, {min: 0.0001, fraction: 0.25}, {min: 0, fraction: 0}]
+  fiscal_intensity:      # annual public value / annual market size of the cell in the country
+    label: "Annual public value as a share of the cell's market"
+    bands: [{min: 0.10, fraction: 1.0}, {min: 0.03, fraction: 0.75}, {min: 0.01, fraction: 0.5}, {min: 0.0001, fraction: 0.25}, {min: 0, fraction: 0}]
+  stringency_band:       # analyst judgement where no ratio exists (mandates, standards, controls)
+    label: "Analyst stringency band"
+
+coverage:
+  # market_share_covered (0-1) bands, lower bounds; else coverage_band above
+  bands: [{min: 0.75, fraction: 1.0}, {min: 0.40, fraction: 0.75}, {min: 0.15, fraction: 0.5}, {min: 0.0001, fraction: 0.25}, {min: 0, fraction: 0}]
+
+# ---- Fit matrices -----------------------------------------------------------------------------------------
+fit_scale:
+  max: 3
+  labels: {"0": "poor / inappropriate", "1": "weak", "2": "useful / partial", "3": "strong / directly appropriate"}
+# A record that reaches a stage only indirectly (demand pull from a deployment subsidy upstream, a
+# sourcing condition) gets this share of the stage-fit fraction.
+indirect_reach_factor: 0.5
+# Fit at or below this (on the 0-3 scale) is "clearly wrong" for the caps.
+clearly_wrong_fit: 0
+
+# ---- Competitive position (since 0.6.0) ----------------------------------------------------------------------
+# Maturity has two axes. Technology maturity (context `maturity`, maturity_stages.csv) decides technology-risk
+# instruments. Competitive position (context `competitive_position`, competitive_positions.csv) is where the
+# country's industry stands against the global frontier, and decides cost-gap instruments: an established industry
+# that trails the frontier can need subsidy to catch up, so "mature" alone no longer marks a subsidy as windfall.
+# fit_instrument_position.csv gives each instrument a `maturity_basis`:
+#   technology  the maturity sub-score uses fit_instrument_maturity only (as before 0.6.0)
+#   position    it uses fit_instrument_position
+#   both        the mean of the two
+# When the position is not set (no AIB score for the cell) or not applicable (Deployment cells, where the domestic
+# industry's standing does not bear on deployment instruments), every instrument falls back to technology maturity.
+competitive_position:
+  not_applicable_stages: [Deployment]
+  # Derivation from the AIB strategic position table (scripts/utils/ips_assign_positions.R). ratio = the mean of
+  # (a) the country's competitive_position_score / the highest in the cell and (b) its world export share
+  # (trade_benchmark_share) / the highest in the cell; (a) alone when the share is missing. (a) is compressed (many
+  # countries score 0.8-0.9, so alone it made the US a leader in uranium enrichment); (b) misreads industries that
+  # sell at home or produce abroad (Korean battery makers). momentum = trade_momentum_score. Bands are lower bounds.
+  derivation:
+    bands: [{min: 0.85, position: leader}, {min: 0.60, position: contender}, {min: 0.30, position: lagging}, {min: 0, position: absent}]
+    losing_momentum_below: 0.25     # a contender losing share (momentum below this) is lagging
+    declining_maturity: transition  # cells at this technology maturity are declining whatever the ratio
+  # Additionality default for position- or both-basis instruments when the record gives none (low confidence,
+  # flagged as a default): a leader is likely paid for what it would do anyway; a laggard or entrant is not.
+  additionality_default: {leader: windfall, contender: partial, lagging: catalytic, absent: catalytic, declining: windfall}
+
+# ---- Demand base (since 0.7.0) --------------------------------------------------------------------------------
+# Need profiles are global, and most producing-stage profiles make demand creation the gateway: right where no one
+# yet buys the output, wrong where an established industry already does (Japanese and Korean carmakers, utilities and
+# shipyards buy batteries, transformers and gas equipment). Each producing cell's context carries `demand_base`:
+#   established  domestic or captive global buyers exist; demand is not binding, the cost gap is
+#   partial      some buyers exist but demand is thin or uncertain
+#   none / blank  the global profile applies unchanged
+# The adjustment scales demand creation's weight, gives the freed weight to the cost-gap constraints in the profile
+# (else to all others, pro rata). For `established`, demand creation stops being the gateway; the gateway moves to the
+# first cost-gap constraint present only for an industry that trails (position lagging or absent, or not set).
+demand_base:
+  stages: [Extraction, Refining, Components, Assembly]
+  demand_factor: {established: 0.25, partial: 0.6}
+  cost_gap_constraints: [import_price_competition, learning_curve_cost, high_capital_cost]
+  gateway_to_cost_gap_positions: [lagging, absent]
+
+# ---- Hard caps on the policy score (0-100) ----------------------------------------------------------------
+# A cap limits the final score; it never raises it. When several apply the lowest wins. `both_wrong`
+# replaces the two single caps when maturity and stage are both clearly wrong.
+caps:
+  wrong_maturity: {max_score: 50, label: "Clearly wrong technology maturity"}
+  wrong_stage: {max_score: 50, label: "Clearly wrong supply-chain stage"}
+  both_wrong: {max_score: 30, label: "Wrong maturity and wrong stage"}
+  announcement_only: {max_score: 40, label: "Announcement or strategy without an operational instrument"}
+  no_objective_or_constraint: {max_score: 60, label: "No identifiable objective or binding constraint"}
+
+# ---- Missing data, completeness and confidence -------------------------------------------------------------
+confidence_levels: {high: 3, medium: 2, low: 1, insufficient: 0}
+# Overall confidence = sum(max_i x level_i) / applicable max, unknown sub-scores counting 0; bands:
+confidence_bands: {high: 2.5, medium: 1.75, low: 1.0}
+# A headline score is shown only if these sub-scores are observed and completeness reaches the minimum;
+# otherwise display_status = insufficient_evidence (the score is still computed and shown as provisional).
+# NEIS decision F1 (2026-11-25): a headline may rest on Fit alone, so materiality is not required. A record with
+# no Force evidence still shows its low completeness and its lower/upper range beside the headline.
+required_for_headline: [binding_constraint, maturity, supply_chain]
+completeness_for_headline: 0.5
+completeness_for_complete: 0.8
+
+# ---- Cell aggregation (country x technology x stage) --------------------------------------------------------
+aggregation:
+  # Contribution of policy p to constraint c: e = constraint_fit x context_fit x strength x cap_ratio.
+  # Within one constraint, policies sharing an instrument mechanism are substitutes: only the largest
+  # contribution counts (no stacking of five near-identical tax credits). Across mechanisms coverage
+  # combines as 1 - prod(1 - e) (complements add, with diminishing returns).
+  combine_within_mechanism: max
+  combine_across_mechanisms: noisy_or
+  # A gateway constraint (need profile `gateway = TRUE`) covered below gateway_min caps the cell score.
+  gateway_min_coverage: 0.25
+  gateway_cap: 50
+  # Flags
+  critical_need_weight: 0.15        # a constraint at or above this need weight ...
+  critical_uncovered_below: 0.30    # ... covered below this is a critical uncovered constraint
+  duplication_min_contribution: 0.15
+  over_coverage_min: 0.8            # coverage at or above this ...
+  over_coverage_low_need: 0.05      # ... on a constraint with need weight below this
+  off_need_max_alignment: 0.10      # a policy whose need-weighted constraint fit is below this is off-need
+  sequencing_min_coverage: 0.25     # a sequencing rule's "before" constraint counts as addressed at or above this
+
+# ---- Policy gap -----------------------------------------------------------------------------------------------
+# gap = need_norm x (1 - strength / 100). Strategic need is the AIB need on its own scale (supply_chain_need
+# and deployment_need are 0-1), normalised with need_scale; this module never computes need itself.
+# ---- Competitiveness gap (since 0.8.0) ------------------------------------------------------------------------
+# The policy gap above weighs strength against AIB strategic need (import exposure, supplier risk). The
+# competitiveness gap weighs it against what being globally competitive would take, so a weak cell can be read as
+# "not needed" (already competitive, or not a domestic-production aim) or "needed but missing". For producing cells
+# with a competitive position:
+#   required strength = required_by_position[position] x intent_by_choice[AIB strategic choice]
+#   competitiveness gap = max(0, required - strength); excess = strength - required
+# Security cells (AIB choice secure or partner) aim at supply security, which the AIB policy gap measures, not at
+# domestic competitiveness: their intent is low and support above the requirement is classed security_led.
+# Classes, checked in order: security_led / beyond_need (excess >= beyond_need_excess_min), not_needed (required <
+# not_needed_required_max), needed_missing (gap >= missing_gap_min), partly_met (gap >= partly_gap_min), met.
+# The required levels are normative starting points for NEIS to calibrate (for example against the measured
+# strength of packages that achieved catch-up).
+# ---- Support intensity (since 0.9.0) ------------------------------------------------------------------------
+# How much active support reaches a cell, whatever its fit to the cell's needs (R/industrial_policy/ips_intensity.R).
+# Strength scores a subsidy to a world-leading industry low because it covers little the cell still needs; intensity
+# still counts it. Per record: unit x reach (indirect_reach_factor) x mapping confidence x coverage band (scales) x
+# legal form (scales; an announcement counts 0) x status; within a mechanism only the strongest record counts, and
+# mechanisms combine as a noisy-OR. Unknown factors take `unknown_factor`. Dollar values are reported, not scored.
+support_intensity:
+  unit: 0.6                  # one direct, high-confidence, market-wide statutory instrument in force = 60
+  unknown_factor: 0.5
+  mapping_confidence: {high: 1.0, medium: 0.8, low: 0.5}
+  status: {in_force: 1.0, awarded: 1.0, allocated: 1.0, revised: 1.0, signed: 0.8, authorised: 0.8, announced: 0.25, proposed: 0.1}
+  patterns:
+    thresholds: {heavy_min: 40, matched_strength_min: 25}
+    labels:
+      heavy_matched: "Heavy support that covers the remaining needs"
+      heavy_unmatched: "Heavy support, weak fit to the remaining needs (often a leading industry, or support aimed elsewhere)"
+      light: "Light support"
+      none: "No recorded support"
+
+competitiveness_gap:
+  stages: [Extraction, Refining, Components, Assembly]
+  required_by_position: {leader: 25, contender: 45, lagging: 70, absent: 85, declining: 15}
+  intent_by_choice: {catch_up: 1.0, preserve: 1.0, accelerate: 1.0, secure: 0.3, partner: 0.3, watch: 0.3, not_assessed: 0.3}
+  security_choices: [secure, partner]
+  thresholds: {beyond_need_excess_min: 20, not_needed_required_max: 35, missing_gap_min: 30, partly_gap_min: 10}
+  classes:
+    beyond_need: "Support beyond what competitiveness requires"
+    security_led: "Support beyond the competitiveness need, aimed at supply security (read with the AIB gap)"
+    not_needed: "Little support needed (competitive already, or not a domestic-production aim)"
+    needed_missing: "Needed but missing"
+    partly_met: "Partly met"
+    met: "Roughly met"
+    not_assessed: "Not assessed (no competitive position, or a Deployment / Recovery cell)"
+
+policy_gap:
+  need_scale: {min: 0, max: 1}
+  need_high: 0.67          # the decision framework's need_threshold
+  strength_high: 60
+  quadrants:
+    high_need_low_strength: {id: major_policy_gap, label: "Major policy gap"}
+    high_need_high_strength: {id: supported_priority, label: "Priority relatively well supported"}
+    low_need_low_strength: {id: limited_need, label: "Limited need for intervention"}
+    low_need_high_strength: {id: possible_over_support, label: "Possible over-support / misallocation"}

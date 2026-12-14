@@ -1,0 +1,215 @@
+study:
+  study_id: conconi2018final
+  title: "From Final Goods to Inputs: The Protectionist Effect of Rules of Origin"
+  authors: ["Conconi, Paola", "Garcia-Santana, Manuel", "Puccio, Laura", "Venturini, Roberto"]
+  year: 2018
+  journal_or_publisher: "American Economic Review, 108(8), 2335-2365"
+  doi: "10.1257/aer.20161151"
+  working_paper_id: "CEP Discussion Paper 1525"
+  url: "https://researchonline.lse.ac.uk/id/eprint/88676/1/dp1525.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CEP Discussion Paper 1525 (December 2017), version read", url: "https://researchonline.lse.ac.uk/id/eprint/88676/1/dp1525.pdf", relation: earlier_working_paper}
+    - {label: "Replication data (openICPSR e113151)", url: "https://doi.org/10.3886/e113151v1", relation: replication_package}
+  summary: "The paper measures whether NAFTA rules of origin on final goods diverted Mexican sourcing of intermediate inputs away from non-member suppliers. It codes the input-output links embedded in each NAFTA rule, so that each HS6 intermediate can be traced to the final goods whose origin rules restrict its sourcing. A triple-difference design compares the 1991-2003 change in Mexican imports of each input from third countries with the change from NAFTA partners, across inputs facing more or fewer restrictions. Rules that applied to final goods with a positive preference margin and offered no alternative value-added test sharply reduced third-country input imports relative to NAFTA sources; rules that were irrelevant or flexible had no effect. Effects grow with preference margins and NAFTA export exposure. The paper does not estimate welfare or productivity consequences."
+  research_designs: [difference_in_differences, instrumental_variables]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [interoperability]
+  countries: [MEX, USA, CAN]
+  technologies: [manufacturing_general]
+  study_period: "1991-2003"
+  funding_conflicts: "Produced under the CEP Trade Programme (ESRC funded); Puccio is affiliated with the European Parliament; no conflicts stated."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://researchonline.lse.ac.uk/id/eprint/88676/1/dp1525.pdf", "https://api.crossref.org/works/10.1257/aer.20161151", "https://api.openalex.org/works/doi:10.1257/aer.20161151"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Verified via Crossref; open version located via OpenAlex. Read CEP DP 1525 (Dec 2017, post-referee draft): abstract, introduction summary, Section 5 Tables 4-7 and text, conclusions. AER final not read; coefficients may differ slightly. study_id uses 'final' because 'From' is a function word."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Triple difference across inputs, origins and time with placebo rules that should have no effect."}
+    identification_strategy: {rating: high, note: "Rules largely inherited from CUSFTA (used as instruments); placebo and flexible-rule contrasts support the mechanism."}
+    measurement_quality: {rating: moderate, note: "IO-to-HS6 concordance mapping is many-to-many and introduces measurement error (authors note)."}
+    counterfactual_credibility: {rating: high, note: "NAFTA-origin imports of the same input serve as within-product comparison."}
+    sample_coverage: {rating: high, note: "All HS6 Mexican imports by origin."}
+    statistical_uncertainty: {rating: high, note: "Clustered SEs by HS2 industry; main coefficients significant at 1 percent."}
+    robustness: {rating: high, note: "Alternative samples, dependent variables and IV with CUSFTA rules."}
+    external_validity: {rating: moderate, note: "One large FTA in the 1990s; mechanism plausibly general to RoO in USMCA and other FTAs."}
+    transparency_reproducibility: {rating: high, note: "Replication package on openICPSR."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Direct evidence that origin rules can reshape input sourcing toward partners, relevant to friend-shoring and trusted-partner design."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Rule stringency negotiated by industry; IV with CUSFTA rules addresses this."}
+    policy_endogeneity: {level: some_concerns, note: "Lobbying may have targeted inputs where regional suppliers were already gaining."}
+    reverse_causality: {level: low, note: "Rules fixed in 1994 before outcome changes measured to 2003."}
+    omitted_variables: {level: some_concerns, note: "China's WTO entry and other shocks vary by product, though country-of-origin effects and differencing help."}
+    pre_trend_violation: {level: unclear, note: "Long-difference design; no pre-period trend test in the sections read."}
+    anticipation_effects: {level: low, note: "Measured over 1991-2003 long difference."}
+    treatment_heterogeneity: {level: low, note: "Heterogeneity reported explicitly (relevant vs irrelevant, strict vs flexible)."}
+    spillovers_to_controls: {level: some_concerns, note: "NAFTA-origin imports are the comparison and are directly favoured by the treatment, so estimates combine diversion and creation."}
+    survivorship_bias: {level: low, note: "Product-level, includes goods with positive imports in either year."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: low, note: "Reduced-form log changes; magnitude calculation is simple scaling."}
+  us_applicability: {rating: high, note: "USMCA and IRA-style origin and sourcing rules operate through the same mechanism; magnitudes from 1990s Mexico may not transfer."}
+
+policy_cases:
+  - policy_case_id: conconi2018final-pc1
+    program: "NAFTA product-specific rules of origin (change-of-tariff-classification rules, with or without value-added alternatives)"
+    instrument_ids: [rules_of_origin]
+    objective: "Confine NAFTA tariff preferences to goods originating in the region and prevent trade deflection via non-members."
+    rationales: [none_identified]
+    rationale_evidence: "The paper treats RoO as a protectionist device; it does not assess any security or resilience rationale."
+    barriers: [foreign_trade_distortion]
+    country: MEX
+    geographic_scale: regional_bloc
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1994 onward (outcomes 1991-2003)"
+    policy_intensity: "Number of rules restricting each input (log), conditional on positive NAFTA preference margin on the final good."
+    eligibility: "Final goods seeking NAFTA preferential tariff treatment."
+    conditionality: "Preference conditional on regional sourcing of restricted inputs."
+    design_features: [domestic_content, trusted_partner_eligibility, targeting_precision]
+    complementary_policies: "NAFTA tariff preferences; preference margin determines whether compliance pays."
+    institutional_arrangements: "Trilateral FTA with product-specific rules inherited largely from CUSFTA."
+
+findings:
+  - finding_id: conconi2018final-f1
+    policy_case_id: conconi2018final-pc1
+    research_question: "Can origin rules shift input sourcing toward partner countries?"
+    pillar: tools
+    outcome_id: trade_diversion
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Rules of origin on final goods cut the growth of Mexican imports of restricted intermediates from non-NAFTA countries relative to NAFTA partners by roughly 48 log points on average, about 45 percent of the actual change for treated goods."
+    mechanism: "Producers of final goods source restricted inputs within NAFTA to qualify for preferential tariffs."
+    conditions: "Inputs vertically linked to final goods with positive preference margins."
+    limitations: "Favourable only relative to the regional-sourcing objective; the paper frames this as protection of members against non-members and measures no welfare, cost or productivity effects."
+    design_features_tested: [{feature: domestic_content, result: "Regional content conditions tied to preferential access change sourcing materially."}]
+    source_location: "Tables 4 and 6; Section 5, pp. 23-26; Conclusions p. 32"
+    strategic_choices: [partner, secure]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at LSE DP1525 Table 4 col. 3 (p. 23), Table 6 col. 2 (48.3 log points, 45.3 percent of actual change, p. 26), introduction p. 4; Section 5 text pp. 23-26"
+  - finding_id: conconi2018final-f2
+    policy_case_id: conconi2018final-pc1
+    research_question: "Do origin rules without commercial bite or with flexible alternatives change sourcing?"
+    pillar: tools
+    outcome_id: trade_diversion
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Rules on final goods with zero preference margin (placebo) and rules that offered an alternative value-added test had no detectable effect on input sourcing; the entire effect comes from relevant, strict rules."
+    mechanism: "Firms ignore rules where compliance earns nothing or where a flexible alternative exists."
+    conditions: "NAFTA rule structure."
+    limitations: "Nested treatment definitions; measurement error in IO mapping."
+    design_features_tested: [{feature: targeting_precision, result: "Only strict rules attached to valuable preferences shift sourcing; flexible value-added alternatives neutralise the effect."}]
+    source_location: "Table 5 cols. 1-2, p. 25; text, p. 24"
+    strategic_choices: [partner]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: content confirmed at LSE DP1525 p. 24 text (placebo and flexible rules never significant) and Table 5 cols. 1-2; corrected source_location page: Table 5 is on p. 25."
+  - finding_id: conconi2018final-f3
+    policy_case_id: conconi2018final-pc1
+    research_question: "Does the strength of sourcing incentives scale with the value of market access?"
+    pillar: tools
+    outcome_id: trade_diversion
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Diversion is larger for inputs whose downstream goods face higher NAFTA preference margins or depend more on NAFTA export markets; at the 90th percentile the implied reduction in third-country import growth is well above 100 log points."
+    mechanism: "Larger rewards for origin status raise compliance."
+    conditions: "Intensive margin of preference margins only."
+    limitations: "Interaction coefficients alone are not individually significant in all columns of Table 7; magnitudes rely on combined coefficients."
+    design_features_tested: [{feature: generosity, result: "The size of the preferential reward conditions the sourcing response."}]
+    source_location: "Table 7 and text, pp. 27-28"
+    strategic_choices: [partner]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: conconi2018final-e1
+    finding_id: conconi2018final-f1
+    outcome_measure: "Log change 1991-2003 in Mexican imports of input j from non-NAFTA origin minus log change from NAFTA partners"
+    treatment_measure: "Log number of relevant, strict rules restricting input j (RoO3), vertically linked goods only"
+    estimate: -0.170
+    unit: "log points per log rule count"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.045
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "28,053"
+    estimation_method: "Triple difference, OLS with country-of-origin fixed effects; SEs clustered by HS2"
+    specification: "Table 4 column 3 (excluding rules with zero direct requirement)"
+    time_horizon: "1991-2003"
+    baseline: "NAFTA-origin imports of same input"
+    geography: MEX
+    technology: manufacturing_general
+    transferability: "Mechanism general to FTA origin rules."
+    source_location: "Table 4, col. 3, p. 23"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at LSE DP1525 Table 4 col. 3, RoO3 -0.170*** (0.045), N 28,053, SEs clustered by HS2, p. 23"
+  - estimate_id: conconi2018final-e2
+    finding_id: conconi2018final-f2
+    outcome_measure: "Log change 1991-2003 in Mexican imports of input j from non-NAFTA origin minus log change from NAFTA partners"
+    treatment_measure: "Log number of relevant but flexible rules (RoO Flexible)"
+    estimate: -0.005
+    unit: "log points per log rule count"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.042
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "28,053"
+    estimation_method: "Triple difference, OLS with country-of-origin fixed effects; SEs clustered by HS2"
+    specification: "Table 5 column 2 (vertically linked rules)"
+    time_horizon: "1991-2003"
+    baseline: "NAFTA-origin imports of same input"
+    geography: MEX
+    technology: manufacturing_general
+    transferability: "Mechanism general to FTA origin rules."
+    source_location: "Table 5, col. 2, p. 25"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: value -0.005 (0.042), N 28,053 confirmed at Table 5 col. 2; corrected source_location page from p. 24 to p. 25."
+  - estimate_id: conconi2018final-e3
+    finding_id: conconi2018final-f1
+    outcome_measure: "Log change 1991-2003 in Mexican imports of input j from non-NAFTA origin minus log change from NAFTA partners"
+    treatment_measure: "Log number of relevant, strict rules (RoO Strict), vertically linked goods"
+    estimate: -0.171
+    unit: "log points per log rule count"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.044
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "28,053"
+    estimation_method: "Triple difference, OLS with country-of-origin fixed effects; SEs clustered by HS2"
+    specification: "Table 5 column 2, jointly with placebo and flexible rules"
+    time_horizon: "1991-2003"
+    baseline: "NAFTA-origin imports of same input"
+    geography: MEX
+    technology: manufacturing_general
+    transferability: "Mechanism general to FTA origin rules."
+    source_location: "Table 5, col. 2, p. 25"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: value -0.171*** (0.044) confirmed at Table 5 col. 2; corrected source_location page from p. 24 to p. 25."

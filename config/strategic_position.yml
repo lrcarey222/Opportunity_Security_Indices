@@ -78,6 +78,20 @@ competitive_position:
       stages: [Deployment]
       variables:
         - {pillar: EO, category: Production, variable: size, fill: na}
+    innovation_position:
+      # Next-generation position (2026-11-17 prototype, after CFR's Global Energy Innovation Index):
+      # US patent grants in the technology's CPC Y02/Y04S groups (share of world and revealed
+      # technological advantage, plus five-year growth) and IEA public RD&D (share of reporters and
+      # per-GDP intensity, plus growth). Pillar INN reads <outputs>/innovation/innovation_theme.csv
+      # (scripts/29); both are technology-level and repeated at the manufacturing stages only:
+      # extraction, refining and deployment positions are not patent- or lab-driven.
+      # fill na: patents cover the ~67 countries with 100+ US grants in the window; RD&D has no US
+      # after 2015 and no China or India, so a missing value is not a zero.
+      label: Innovation position (climate-tech patents and public RD&D)
+      stages: [Components, Assembly]
+      variables:
+        - {pillar: INN, category: Innovation, variable: Patent Innovation Index, fill: na}
+        - {pillar: INN, category: Innovation, variable: Public RD&D Index, fill: na}
   # Kept out of Competitive Position and reported as cell context (country-invariant, projected or
   # not a measure of the country's own position).
   context_variables:
@@ -127,6 +141,27 @@ competitive_position:
     min_reporters_per_cell: 5
     share_coverage_min: 0.8
 
+# ---- Current trade --------------------------------------------------------------------------------------
+# The latest 12 months of each importer's own monthly Comtrade reports (scripts/37 -> 38,
+# current_import_exposure_tbl.rds) blended into the base-year import exposure that Strategic Need and the
+# posture read: value = (1 - weight) * base + weight * current (ctm_blend_exposure()). Importers without
+# monthly reports (and China, which publishes none) keep their base values. OPSI_CURRENT_TRADE_WEIGHT
+# overrides the weight (0 = base only).
+current_trade:
+  enabled: true
+  weight: 0.5
+  weight_sensitivity: [0, 0.5, 1]
+  # current_trade_flag on strategic_position_tbl: China's share moved this much on at least this much imports.
+  flag_min_move: 0.10
+  flag_min_imports_usd: 1.0e+8
+  # Partner recommendations: import partners blended at the same weight, and the Atlas export shares that
+  # set partner capability moved by weight x the change in each exporter's share of supply into the
+  # importers reporting both years (current_supplier_panel_tbl.rds). Cells with a thinner panel than this
+  # keep the Atlas shares. Posture and the opportunity axis keep the structural supply.
+  partner_recs: true
+  supplier_min_importers: 10
+  supplier_min_panel_usd: 1.0e+8
+
 # ---- Strategic Need -------------------------------------------------------------------------------------
 # Vulnerability only, oriented so that higher = more need. Each measure is turned into a mid-rank
 # percentile across countries within the cell; a family is the mean of its measures' percentiles; the
@@ -170,6 +205,10 @@ strategic_need:
   # by construction: it is treated as not applicable (NA) and their risky-supplier family rests on
   # the China share.
   nonaligned_opposite_bloc: na
+  # A China or opposite-bloc import share below this counts as 0, so a trivial share does not outrank
+  # the large tie of importers that buy nothing from them (rule 7 in R/strategic_position/strategic_need.R).
+  share_floor: 0.01
+  share_floor_variables: [china_share, opposite_bloc_share]
 
 # ---- Revealed Policy Priority ---------------------------------------------------------------------------
 policy_priority:
@@ -300,6 +339,25 @@ strategic_posture:
   # Minerals: a mineral counts toward a stage's chokepoint when the technology takes at least this
   # share of the mineral's clean-energy demand (IEA Critical Minerals sheet 3.1).
   mineral_min_demand_share: 0.1
+  # Shared mineral baskets (NEIS 2026-12-10, GC_010/GC_024/GC_025): technologies that draw on the same minerals read
+  # one basket at these stages, the union of their minerals weighted by their combined demand share
+  # (sp_shared_mineral_baskets()), so Batteries and Electric Vehicles Extraction no longer split nickel, cobalt and
+  # manganese away from battery cells. Rare earths enter the shared basket through EV motors.
+  mineral_shared_baskets:
+    - {techs: [Batteries, Electric Vehicles], stages: [Extraction]}
+  # A top-producer listing whose listed shares cover at least this share of the world counts as complete: an
+  # economy it does not list holds 0, not an unknown share (NEIS 2026-12-10, GC_010).
+  supply_listing_complete_share: 0.9
+  # Transit hubs (NEIS 2026-12-10, GC_011; R/strategic_position/entrepot.R): in an Extraction cell whose production
+  # listing covers at least min_coverage of the world, a country's largest supplier, holding at least min_share of its
+  # imports, that has no measured production is re-attributed to its own import origins (one step, mirror data) before
+  # need and the posture read the import mix. Belgium's crude from the Netherlands is Rotterdam transit.
+  entrepot:
+    enabled: true
+    min_share: 0.25
+    min_coverage: 0.9
+    stages: [Extraction]
+    production_measures: [ei_production, iea_mineral_mining, ei_mineral_mining, uranium_mine_production]
   # Timing leg (months per answer band, as rules.ts): leverage exists when restore time exceeds the
   # time to intolerable harm plus stockpile cover.
   months:
@@ -353,6 +411,76 @@ strategic_posture:
   # Confidence (rules.ts): high needs a determinate posture, no marginal decisive answer and this
   # share of relevant inputs known; below low_completeness, or with two marginal decisive answers, low.
   confidence: {high_completeness: 0.75, low_completeness: 0.4}
+  # Ownership-adjusted supply (R/strategic_position/ownership.R; adopted 2026-12-01 from the CTPI UK battery
+  # assessment). The coercion and trusted-supply shares read who CONTROLS supply (majority owner's
+  # headquarters), not where it sits; home_share stays located. Rows below min_confidence are not applied.
+  ownership:
+    enabled: true
+    register: data/reference/ownership/capacity_owner_shares.csv
+    min_confidence: moderate
+    discount_partner_capability: true
+    # Rows derived from CM-FDI (raw cm_fdi_projects.csv) for hosts whose battery-cell industry is built almost
+    # wholly by foreign investors: the parent-HQ split of foreign-invested capex stands in for the capacity
+    # split. Battery cells only: CM-FDI's vehicle and solar coverage is too patchy to read as capacity.
+    # Curated register rows win where both cover a host and node.
+    cm_fdi:
+      enabled: true
+      tech_map: {Battery: Batteries}
+      stage: Assembly
+      statuses: [Completed, Operational]
+      hosts: [HUN, POL, SVK, CZE, ESP, PRT, ROU, SRB, MAR, THA, IDN, MYS, VNM, MEX]
+      min_host_capex_usd_m: 500
+      evidence_confidence: moderate
+  # Embedded (consumption-based) exposure (R/strategic_position/embedded_need.R): a country's use of an
+  # upstream node through its own downstream production. "Upstream": "its consumer".
+  embedded_need:
+    enabled: true
+    in_test2: true                # Test 2's own-exposure leg reads max(direct, embedded)
+    min_consumer_share: 0.005     # downstream production share of world below which the use is immaterial
+    # Only links whose consumer measure is the node that uses the input. Left out on 2026-12-01 after the
+    # first run: Extraction <- Refining (mineral cells weight different mineral sets, so the share ratio
+    # compares unlike things; needs a per-mineral version) and EV Refining <- EV Components (the
+    # Components basket is mostly wiring harnesses and chargers, so Honduras read as a rare-earth user;
+    # needs a motor-and-magnet consumer measure).
+    consumers:
+      "Batteries/Refining": "Batteries/Assembly"
+      "Batteries/Components": "Batteries/Assembly"
+    # GCIM's own stage mapping files battery CELLS under Components (only modules reach Assembly), so the
+    # cell-making consumer reads its operating capacity from the GCIM Components rows.
+    capacity_alias:
+      "Batteries/Assembly": "Batteries/Components"
+  # Value at risk (R/strategic_position/value_at_risk.R; CTPI UK battery assessment, adopted 2026-12-01): the
+  # value added of dependent production a coercive cut would stop. Where it passes gdp_share of GDP within six
+  # months, Test 1 reads the consequence as acute for that country.
+  value_at_risk:
+    enabled: true
+    in_test1: true
+    value_added_share: 0.18      # value added / output; UK vehicle manufacturing (ONS GBP 9.16bn over GBP 38.6bn exports / 0.77 export share), CTPI deck
+    gdp_share: 0.0001            # 0.01% of GDP: about GBP 250m for the UK, CTPI's threshold
+    default_cover_months: 1      # where the node's stockpile class is unknown (CTPI: 26 days at Nissan UK)
+    # Re-export hubs: exports of the dependent baskets are goods made elsewhere, so value at risk is not measured
+    # there (Test 1 keeps the curated rating). Hong Kong (index_definition trade.re_export_hubs) plus Singapore
+    # and the Netherlands, which have no battery-cell or EV production in GCIM (checked 2026-12-02; Belgium has
+    # 245,000 ZEVs a year operating and stays).
+    exclude_output_iso3: [HKG, SGP, NLD]
+    # Node -> the nodes its disruption stops in the same economy. Output = 2022-24 mean exports of their baskets.
+    dependents:
+      "Batteries/Extraction": ["Batteries/Refining"]
+      "Batteries/Refining": ["Batteries/Assembly", "Electric Vehicles/Assembly"]
+      "Batteries/Components": ["Batteries/Assembly"]
+      "Batteries/Assembly": ["Electric Vehicles/Assembly"]
+      "Electric Vehicles/Extraction": ["Electric Vehicles/Refining"]
+      "Electric Vehicles/Refining": ["Electric Vehicles/Assembly"]
+  # Export controls in use (R/strategic_position/export_controls.R): a primary-source ledger, one row per
+  # measure x layer (product / technology / equipment) x node. A suspended measure counts 0.5.
+  export_controls:
+    enabled: true
+    ledger: data/reference/export_controls/export_controls_ledger.csv
+    min_confidence: moderate
+    as_of: "2026-12-01"
+    horizon_years: 3
+    min_layers: 1                              # layers the largest coercive supplier controls for leverage to count as demonstrated
+    demonstrated_lowers_world_threshold: true  # Test 2's world leg then passes at coercion$marginal
   # Secure routes (docs/strategic_position.md 7.2). The rule table names the routes each node may take;
   # data decide whether a country meets one. No quota: any number of nodes may be Secure.
   security_routes:
@@ -417,11 +545,29 @@ decision_framework:
   need_threshold: 0.67          # supply_chain_need (within-cell percentile across countries)
   prize_threshold: 0.6          # the prize (strategic_industrial_value, 0-1; strategic_value.prize_measure below); choice_threshold_sensitivity.csv
   cp_preserve_pct: 0.75         # Competitive Position among the node contenders: the top quarter preserves (user decision 2026-10-29)
+  # The bar is strict: a position exactly on cp_preserve_pct is not in the top quarter (NEIS 2026-12-10, GC_027: India
+  # solar refining was Preserve only on a percentile of exactly 0.750).
+  cp_preserve_strict: true
+  # Downstream-linkage leeway on the prize bar (NEIS 2026-12-10, GC_027): a prize within `band` below prize_threshold
+  # counts as high where the same economy is Preserve or Catch Up at a later stage of the same technology among
+  # downstream_stages (its choice before any leeway, so the leeway never cascades). A market-only capped prize never
+  # qualifies. lifts_large_yard: the leeway also sets aside a large-yard Watch. Off (NEIS 2026-12-11, GC_027: Watch is
+  # acceptable for India solar refining; turning it on would move 58 cells): the large-yard case is decided before the
+  # prize is read, so a large-yard Watch stays Watch.
+  prize_leeway:
+    enabled: true
+    band: 0.05
+    downstream_stages: [Components, Assembly]
+    downstream_choices: [preserve, catch_up]
+    lifts_large_yard: false
   # deployment_need (0-1), Deployment & Use only. It is the mean of up to three family percentiles, so it is
   # narrower than a percentile: 0.6 takes about the top 30% of assessed Deployment cells, the selectivity
   # of supply_chain_need >= 0.67 (a within-cell percentile: the top third). 0.67 took 22% (see
   # choice_threshold_sensitivity.csv).
   deployment_threshold: 0.6
+  # The deployment case tag (config/deployment_need.yml cases; descriptive, never a choice): a Watch at
+  # Deployment whose strongest material case is at or above watch_min gets watch reason strong_deployment_case.
+  deployment_case: {watch_min: 0.75}
   borderline_band: 0.05
   thresholds_sensitivity:
     need: [0.60, 0.75]
@@ -434,8 +580,15 @@ decision_framework:
   # The capability lower bound kept for Preserve: the posture engine Test 3 capability case on its
   # strict (lower-bound) reading must be at least moderate.
   capability_floor: [moderate, strong]
+  # Which capability reading the floor tests: lower (the strict lower bound, every unanswered node attribute scored
+  # as absent) or central (unanswered learning questions scored at their midpoint; position and leap stay at their
+  # lower bound). NEIS 2026-12-10, GC_026: India solar cells, top-quarter position 0.948, was held to Partner by a
+  # lower bound of "none" that rests only on the unanswered learning attributes of the solar cells node.
+  capability_floor_basis: central
   self_supply_share: 0.10
   supply_chain_need:
+    # embedded exposure (strategic_posture$embedded_need) is a need family in the cells that have a consumer
+    embedded_in_need: true
     # trusted alternatives (trusted partners' share of world supply, less the country's own) is a fourth
     # need family only if observed for at least this share of the assessed producing cells
     trusted_alternatives_min_coverage: 0.8
@@ -488,12 +641,23 @@ decision_framework:
   # workforce_suppliers, adjacent_innovation: yes 1 / partly 0.5 / no 0 summed over the three and divided by
   # three, Unknown 0, the strict reading of the paper's learning score) and future option (for a leap candidate,
   # the four leap tests beyond_novelty, cost_perf_advantage, incumbent_vulnerable, scale_pathway summed over four,
-  # Unknown 0; any other node 0). Their weighted mean is ranked (mid-rank percentile) across the assessed
-  # producing-stage cells; layers are placed among the cells. No Competitive Position or need variable enters.
+  # Unknown 0; any other node 0). Their weighted mean (siv_score) is put on the 0-1 prize scale (scale below);
+  # layers share the cells' scale. No Competitive Position or need variable enters.
   strategic_value:
     # strategic_value: the rule reads strategic_industrial_value; market: industrial_opportunity (the rule until
     # 2026-10-30, kept for the sensitivity strategic_value_vs_market.csv).
     prize_measure: strategic_value
+    # score (user decision 2026-11-17): a fixed scale, high exactly when siv_score >= score_threshold (mapped
+    # piecewise-linearly so score_threshold sits at prize_threshold; strategic_value.R sp_siv_score_scale()).
+    # percentile: the mid-rank percentile across the assessed producing-stage cells (the rule until 2026-11-17).
+    # The percentile made the prize zero-sum: siv_score ties across countries within a node, so lifting one node's
+    # learning evidence (Electric Grid Components) pushed Electric Grid Assembly (219 cells) from 0.613 to 0.595.
+    scale: score
+    # CALIBRATION CHOICE to report: 0.3658 reproduces the percentile rule's 0.6 cut exactly on the 2026-11-17 run
+    # for every cell and layer (highest cell score below the cut 0.36566, lowest at or above 0.36712; a Mexico
+    # polysilicon layer at 0.36588 was high; 39.9% of assessed cells high). It is a
+    # family sum of about 1.1 at equal weights. A whole node sits just below it (206 cells at 0.36566).
+    score_threshold: 0.3658
     # relative family weights (1:1:1 = a third each, the spec's default; renormalised only where the market prize
     # is missing and require_market is false). CALIBRATION CHOICE to report: equal weights are a neutral prior.
     weights: {market: 1, commons: 1, option: 1}

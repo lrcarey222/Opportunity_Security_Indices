@@ -1,0 +1,20 @@
+"Country","Technology","Product","unit","existing_operational","existing_not_yet_online","existing_total","committed_under_construction","announced"
+"China","Batteries","EAM","kt/yr (cathode + anode active material, not separable)",5077.5469541,1214.47718989,6292.02414399,4988.291098,3333.605831
+"US","Batteries","EAM","kt/yr (cathode + anode active material, not separable)",269.6550681,729.796642,999.4517101,1856.3411724,819.79143956
+"South Korea","Batteries","EAM","kt/yr (cathode + anode active material, not separable)",180,0,180,90,0
+"Australia","Batteries","EAM","kt/yr (cathode + anode active material, not separable)",0,0,0,51.51903809,0
+"Malaysia","Batteries","EAM","kt/yr (cathode + anode active material, not separable)",0,0,0,90,0
+"Morocco","Batteries","EAM","kt/yr (cathode + anode active material, not separable)",0,0,0,110,0
+"China","Critical Minerals","Graphite","t/yr (GCIM does not define natural vs synthetic vs anode-grade)",1774230.00033,251999.99997,2026230.0003,801083.3333,287392.4986
+"Mozambique","Critical Minerals","Graphite","t/yr (GCIM does not define natural vs synthetic vs anode-grade)",474166.6667,83333.33333,557500.00003,0,0
+"Madagascar","Critical Minerals","Graphite","t/yr (GCIM does not define natural vs synthetic vs anode-grade)",164000,0,164000,0,0
+"Tanzania, United Republic of","Critical Minerals","Graphite","t/yr (GCIM does not define natural vs synthetic vs anode-grade)",24444.44444,15555.55556,40000,0,0
+"Germany","Critical Minerals","Graphite","t/yr (GCIM does not define natural vs synthetic vs anode-grade)",25000,0,25000,0,3000
+"Austria","Critical Minerals","Graphite","t/yr (GCIM does not define natural vs synthetic vs anode-grade)",20000,0,20000,0,0
+"US","Critical Minerals","Graphite","t/yr (GCIM does not define natural vs synthetic vs anode-grade)",10433.8317,2666.168303,13100.000003,14500,6899.411986
+"Norway","Critical Minerals","Graphite","t/yr (GCIM does not define natural vs synthetic vs anode-grade)",10500,0,10500,0,0
+"Japan","Critical Minerals","Graphite","t/yr (GCIM does not define natural vs synthetic vs anode-grade)",2000,0,2000,0,0
+"Canada","Critical Minerals","Graphite","t/yr (GCIM does not define natural vs synthetic vs anode-grade)",0,0,0,0,41666.66667
+"Malawi","Critical Minerals","Graphite","t/yr (GCIM does not define natural vs synthetic vs anode-grade)",0,0,0,0,265000
+"Sweden","Critical Minerals","Graphite","t/yr (GCIM does not define natural vs synthetic vs anode-grade)",0,0,0,16250,0
+"Brazil","Critical Minerals","Graphite","t/yr (GCIM does not define natural vs synthetic vs anode-grade)",0,0,0,0,0

@@ -7,7 +7,9 @@
 
 import { isProducingStage, stageDisplay, stageRank } from '../lib/stages.ts';
 import type { AibGap, Alignment, DivisionNode, PostureCell, PostureDetail, PostureThresholds, SecurityRationale, Verb } from './contract.ts';
+import { cpClearsBar } from './contract.ts';
 import type { DeploymentNeed, DetailPartner, NodeDetail } from './detail.ts';
+import { splitPartners, type Membership } from './partnerEligibility.ts';
 import {
   ALIGNMENT_ATTENTION, ALLIED_GAP_WORDS, DEPLOY_MODE_LABEL, GAP_ORDER, MODE_LABEL, PARTNER_GAP_REASON_ORDER, partnerGapReasonWords, RATIONALE_TAG, RATIONALE_WORDS, type NeedTag, VERB_LABEL,
   verbOf, watchReasonWords,
@@ -102,9 +104,9 @@ export function prizePositionPoints(cells: readonly PostureCell[], stage: string
 
 /** The light interpretive quadrant of a point (spec XIII.1): tendencies, not rules. */
 export type PrizeQuadrant = 'strong_strong' | 'weak_strong_prize' | 'weak_weak' | 'strong_weak_prize';
-export function prizeQuadrant(p: { prize: number; cp: number }, t: Pick<PostureThresholds, 'prize' | 'cp'>): PrizeQuadrant {
+export function prizeQuadrant(p: { prize: number; cp: number }, t: Pick<PostureThresholds, 'prize' | 'cp' | 'cp_strict'>): PrizeQuadrant {
   const hp = p.prize >= t.prize;
-  const hc = p.cp >= t.cp;
+  const hc = cpClearsBar(p.cp, t);
   return hp ? (hc ? 'strong_strong' : 'weak_strong_prize') : hc ? 'strong_weak_prize' : 'weak_weak';
 }
 export const PRIZE_QUADRANT_WORDS: Record<PrizeQuadrant, [string, string]> = {
@@ -237,8 +239,8 @@ export function secureTreatment(d: NodeDetail | null, design: Record<string, { f
 }
 
 /** How far a node's position is below the Preserve bar (percentile points, rounded), or null when it is at or above it or not measured. */
-export function positionGap(c: Pick<PostureCell, 'cp'>, t: Pick<PostureThresholds, 'cp'>): number | null {
-  return c.cp === null || c.cp >= t.cp ? null : Math.round((t.cp - c.cp) * 100);
+export function positionGap(c: Pick<PostureCell, 'cp'>, t: Pick<PostureThresholds, 'cp' | 'cp_strict'>): number | null {
+  return c.cp === null || cpClearsBar(c.cp, t) ? null : Math.round((t.cp - c.cp) * 100);
 }
 
 /**
@@ -247,17 +249,17 @@ export function positionGap(c: Pick<PostureCell, 'cp'>, t: Pick<PostureThreshold
  * capability floor); else below the bar: "a position below the top quarter" in a sentence (`sentence`), or the
  * gap in points with the position (`gap`, the Strategic Choices field).
  */
-export function catchUpPositionWords(c: Pick<PostureCell, 'cp'>, t: Pick<PostureThresholds, 'cp'>, style: 'sentence' | 'gap'): string {
+export function catchUpPositionWords(c: Pick<PostureCell, 'cp'>, t: Pick<PostureThresholds, 'cp' | 'cp_strict'>, style: 'sentence' | 'gap'): string {
   if (c.cp === null) return 'position not measured';
-  if (c.cp >= t.cp) return TOP_QUARTER_NOT_PRESERVE;
+  if (cpClearsBar(c.cp, t)) return TOP_QUARTER_NOT_PRESERVE;
   return style === 'sentence' ? 'a position below the top quarter' : `${positionGap(c, t)} points below the Preserve bar (position ${Math.round(c.cp * 100)})`;
 }
 
 /** The weak or moderate domestic case of a Partner node (spec XIV), in words. */
-export function domesticCase(c: Pick<PostureCell, 'cp' | 'prize' | 'pathway'>, t: Pick<PostureThresholds, 'cp' | 'prize'>): string {
+export function domesticCase(c: Pick<PostureCell, 'cp' | 'prize' | 'pathway'>, t: Pick<PostureThresholds, 'cp' | 'cp_strict' | 'prize'>): string {
   const bits: string[] = [];
   // a Partner node at or above the bar failed the Preserve test (not a contender, or below the capability floor)
-  if (c.cp !== null) bits.push(c.cp >= t.cp ? `position ${Math.round(c.cp * 100)} (top-quarter score, but not a main producer or below the capability floor)` : `position ${Math.round(c.cp * 100)} (below the Preserve bar of ${Math.round(t.cp * 100)})`);
+  if (c.cp !== null) bits.push(cpClearsBar(c.cp, t) ? `position ${Math.round(c.cp * 100)} (top-quarter score, but not a main producer or below the capability floor)` : `position ${Math.round(c.cp * 100)} (below the Preserve bar of ${Math.round(t.cp * 100)})`);
   else bits.push('position not measured');
   if (c.prize !== null) bits.push(c.prize >= t.prize ? `prize ${Math.round(c.prize * 100)} (high)` : `prize ${Math.round(c.prize * 100)} (below ${Math.round(t.prize * 100)})`);
   if (c.pathway === 'no' || c.pathway === 'unknown') bits.push('no credible pathway');
@@ -362,7 +364,12 @@ export interface AlliedRow {
   need: number | null;
   rationale: SecurityRationale | null;
   delivery: string | null;
+  /** the eligible trusted partners (trusted-network members, partnerEligibility.ts), in the engine's order */
   partners: AlliedPartner[];
+  /** the engine's other partners: major suppliers outside the trusted network, shown as suppliers, never as partners */
+  outside: AlliedPartner[];
+  /** the engine named partners but none is in the trusted network (known only once the detail is in) */
+  noEligible: boolean;
   /** covered: the allied division has a credible trusted holder and backups; gap: it has a gap; not_mapped: no division node */
   status: AlliedStatus;
   /** the gap logic in words (spec XVI.1), worst first */
@@ -403,9 +410,11 @@ function gapWords(node: DivisionNode | undefined): string[] {
  * The Allied Strategy rows (country need -> recommended partners -> why -> AIB status): every Partner node,
  * and every Secure node whose delivery leans on trusted foreign capacity (allied or mixed, from the detail
  * document). The AIB status is the allied division's: covered when its node has no gap, gap otherwise; a
- * Partner node with the economy's partner gap says "no credible allied solution yet".
+ * Partner node with the economy's partner gap says "no credible allied solution yet". Partners are split by the
+ * trusted network (`net`, partnerEligibility.ts): members are the recommended partners, the others are listed
+ * as suppliers outside the network.
  */
-export function alliedRows(cells: readonly PostureCell[], detail: PostureDetail | null, division: readonly DivisionNode[], names: Record<string, string>): AlliedRow[] {
+export function alliedRows(cells: readonly PostureCell[], detail: PostureDetail | null, division: readonly DivisionNode[], names: Record<string, string>, net: Membership): AlliedRow[] {
   const d = detailByKey(detail);
   const div = new Map(division.map((n) => [`${n.tech}|${n.stage}`, n]));
   const rows: AlliedRow[] = [];
@@ -420,12 +429,17 @@ export function alliedRows(cells: readonly PostureCell[], detail: PostureDetail 
     // the economy's own gap reasons (R partner_gap_reasons) where the detail writes them, else the allied division's
     const own = (det?.partnerGapReasons ?? []).slice().sort((a, b) => reasonRank(a) - reasonRank(b));
     const gaps = own.length ? [...new Set(own.map(partnerGapReasonWords))] : gapWords(node);
-    const partners: AlliedPartner[] = (det?.partners ?? []).map((p) => ({ iso3: p.iso3, name: names[p.iso3] ?? p.iso3, why: partnerWhy(p) }));
-    if (!partners.length && c.partner1 && !noSolution) partners.push({ iso3: c.partner1, name: names[c.partner1] ?? c.partner1, why: [] });
+    const all: AlliedPartner[] = (det?.partners ?? []).map((p) => ({ iso3: p.iso3, name: names[p.iso3] ?? p.iso3, why: partnerWhy(p) }));
+    if (!all.length && c.partner1 && !noSolution) all.push({ iso3: c.partner1, name: names[c.partner1] ?? c.partner1, why: [] });
+    // only trusted-network members are recommended; the rest stay listed as suppliers outside the network
+    const split = splitPartners(all, net);
+    const partners = split.eligible;
+    const outside = split.outside.map((p) => ({ ...p, why: [] }));
+    const noEligible = !noSolution && !!det?.partners.length && !partners.length;
     const status: AlliedStatus = det?.aibStatus
       ? noSolution ? 'gap' : det.aibStatus
       : noSolution || (node && node.gap !== 'none') ? 'gap' : node ? 'covered' : 'not_mapped';
-    rows.push({ key, tech: c.tech, stage: c.stage, verb: v, need: c.need, rationale: c.rationale, delivery, partners, status, gaps, noSolution });
+    rows.push({ key, tech: c.tech, stage: c.stage, verb: v, need: c.need, rationale: c.rationale, delivery, partners, outside, noEligible, status, gaps, noSolution });
   }
   return rows.sort((a, b) => Number(a.verb === 'secure') - Number(b.verb === 'secure') || (b.need ?? -1) - (a.need ?? -1) || stageRank(a.stage) - stageRank(b.stage));
 }
@@ -442,5 +456,7 @@ export function alliedSentence(name: string, cells: readonly PostureCell[], rows
     : `None of ${owner} ${priority} priority ${priority === 1 ? 'node is' : 'nodes are'} a Partner choice`;
   const second = secure ? `${secure} Secure ${secure === 1 ? 'node also depends' : 'nodes also depend'} on trusted foreign capacity` : null;
   const third = gaps ? `${gaps} ${gaps === 1 ? 'has' : 'have'} no credible allied solution yet` : null;
-  return `${[first, second, third].filter(Boolean).join('; ')}.`;
+  const none = rows.filter((r) => r.noEligible).length;
+  const fourth = none ? `${none} ${none === 1 ? 'has' : 'have'} no eligible trusted partner identified` : null;
+  return `${[first, second, third, fourth].filter(Boolean).join('; ')}.`;
 }

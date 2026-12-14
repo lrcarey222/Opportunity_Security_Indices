@@ -377,7 +377,7 @@ describe('coalition curve', () => {
   it('one point per step, members counted, names resolved, step 0 the anchors', () => {
     const pts = coalitionCurve(c01, names);
     expect(pts.map((p) => [p.step, p.n, p.addedName])).toEqual([
-      [0, 2, 'Demand anchors'],
+      [0, 2, 'Major buyers (demand anchors)'],
       [1, 3, 'Carpania'],
       [2, 4, 'Dorvalia'],
       [3, 5, 'Elbonia'],
@@ -413,7 +413,7 @@ describe('coalition: exact, greedy and tiers', () => {
   it('the method: exact when the middle target is reached, the greedy coalition beside it only when it differs', () => {
     expect(coalitionTargets(doc.meta.targets)).toEqual({ mid: 0.95, top: 0.99 });
     const m1 = coalitionMethod(c01, doc.meta.targets);
-    expect(m1).toMatchObject({ exact: true, reached: true, greedyDiffers: false, label: 'Exact minimum coalition' });
+    expect(m1).toMatchObject({ exact: true, reached: true, greedyDiffers: false, label: 'Smallest group that meets the target (exact minimum coalition)' });
     expect(m1.method).toMatch(/^exact \(binary program/);
     const m2 = coalitionMethod(c02, doc.meta.targets);
     expect(m2).toMatchObject({ exact: true, greedyDiffers: true, greedy: ['AAA', 'BBB', 'CCC'] });
@@ -430,7 +430,7 @@ describe('coalition: exact, greedy and tiers', () => {
     const timed = { ...c01, coalition: { ...c01.coalition, method: `${c01.coalition.method}; the solver hit its time limit: best coalition found, minimality not proven` } };
     expect(coalitionMethod(timed, doc.meta.targets)).toMatchObject({ exact: false, proven: false, reached: true, label: 'Best coalition found (minimality not proven)' });
     // an older bundle: no method, no greedy coalition, no tie-break flag
-    expect(coalitionMethod(older.compacts[0], older.meta.targets)).toMatchObject({ method: null, exact: false, reached: true, greedy: null, tieBreakSolved: null, label: 'Minimum coalition' });
+    expect(coalitionMethod(older.compacts[0], older.meta.targets)).toMatchObject({ method: null, exact: false, reached: true, greedy: null, tieBreakSolved: null, label: 'Smallest group that meets the target (minimum coalition)' });
   });
 
   it('an export that left the members of an unreached target empty: the members are the roles with member = true', () => {
@@ -461,7 +461,7 @@ describe('coalition: exact, greedy and tiers', () => {
     // what each tier means
     expect(g[0].meaning).toMatch(/that are not critical supply partners or prospective hosts: the demand anchors, and suppliers one other candidate could replace/);
     expect(g[1].meaning).toMatch(/no single other candidate can replace: without one, only several other economies together restore the target, or none does/);
-    expect(g[2].meaning).toMatch(/only for the new capacity the model simulates at them .* neither core members nor critical\. The capacity is hypothetical\.$/);
+    expect(g[2].meaning).toMatch(/only for the new capacity the analysis simulates at them .* neither core members nor critical\. The capacity is hypothetical\.$/);
     expect(g[3].meaning).toMatch(/^The fewest additions to the core coalition, held in, that reach the 99% target\. The 99% minimum coalition solved on its own need not contain the core\.$/);
     expect(g[4].meaning).toMatch(/each supplies at least 1% of the demand anchors' demand there/);
     expect(g[5].meaning).toMatch(/under 1% of the anchors' demand there: critical only because the coalition sits near the target/);
@@ -656,11 +656,11 @@ describe('class variants and the growth-bound sensitivity', () => {
 
 describe('run settings in words', () => {
   it('demand scope and candidate partners apart, semantics, constraint and strategic scope; nothing for an older bundle', () => {
-    // "coalition" is the allied core and partner tiers, not a compact's coalition
+    // "coalition" is the trusted network (core and partner tiers plus treat_as_allied), not a compact's coalition
     expect(demandScope(doc.meta)).toEqual({
       mode: 'coalition',
-      label: 'Allied core and partner economies',
-      words: "the allied core and partner economies of the coalition table (6 economies), not a compact's coalition: the importers whose lost supply is restored",
+      label: 'The trusted network',
+      words: "the trusted network (the coalition's core members and partners plus the economies treated as allied, the same set that holds the AIB roles) (6 economies), not a compact's coalition: the importers whose lost supply is restored",
     });
     expect(demandScope({ ...doc.meta, demandScope: 'global', nDemandScope: null })!.words).toBe('every economy in the trade data: the importers whose lost supply is restored');
     expect(candidateUniverse(doc.meta)).toMatchObject({ mode: 'global', words: 'any economy in the trade data may add or redirect supply' });
@@ -740,10 +740,11 @@ describe('formats', () => {
 });
 
 describe('nav and the shell', () => {
-  it('the module nav (IA refactor): Overview, Partnerships, Sectoral Compacts (every compact page), Country roles, Diversification', () => {
+  it('the module nav (IA refactor): Overview, Partnerships, Agreements (2026-11-06), Sectoral Compacts (every compact page), Country roles, Diversification', () => {
     expect(aibNavItems('/aib', 'AIB-C01')).toEqual([
       { key: 'overview', label: 'Overview', to: '/aib', active: true },
       { key: 'partnerships', label: 'Partnerships', to: '/aib/partnerships', active: false },
+      { key: 'agreements', label: 'Agreements', to: '/aib/agreements', active: false },
       { key: 'compacts', label: 'Sectoral Compacts', to: '/compacts', active: false },
       { key: 'roles', label: 'Country roles', to: '/aib/roles', active: false },
       { key: 'diversification', label: 'Managed Interdependence', to: '/aib/diversification', active: false },
@@ -760,6 +761,8 @@ describe('nav and the shell', () => {
     expect(compactIdOfPath('/countries/JPN')).toBeNull();
     expect(aibNavKeyOf('/compacts/About')).toBe('about');
     expect(aibNavKeyOf('/aib/roles')).toBe('roles');
+    expect(aibNavKeyOf('/aib/agreements')).toBe('agreements');
+    expect(aibNavItems('/aib/agreements', null, '?country=JPN&scn=decoupling').filter((i) => i.active).map((i) => [i.key, i.to])).toEqual([['agreements', '/aib/agreements?scn=decoupling']]);
     expect(aibNavKeyOf('/overview')).toBeNull();
   });
 
@@ -767,8 +770,10 @@ describe('nav and the shell', () => {
     expect(MODULES.find((m) => m.id === 'aib')).toMatchObject({ id: 'aib', label: 'Allied Industrial Base', home: '/aib' });
     for (const p of ['/compacts', '/compacts/about', '/compacts/AIB-C01', '/aib', '/aib/roles', '/aib/diversification']) expect(placeOf(p)).toBe('aib');
     expect(placeOf('/compact')).toBeNull();
-    expect(AIB_NAV.map((n) => n.label)).toEqual(['Overview', 'Partnerships', 'Sectoral Compacts', 'Country roles', 'Managed Interdependence']);
+    expect(AIB_NAV.map((n) => n.label)).toEqual(['Overview', 'Partnerships', 'Agreements', 'Sectoral Compacts', 'Country roles', 'Managed Interdependence']);
     expect(AIB_NAV.find((n) => n.key === 'diversification')!.to).toBe('/aib/diversification');
+    expect(AIB_NAV.find((n) => n.key === 'agreements')!.to).toBe('/aib/agreements');
+    expect(shellAibNavKeyOf('/aib/agreements')).toBe('agreements');
     expect(shellAibNavKeyOf('/aib/diversification')).toBe('diversification');
     expect(shellAibNavKeyOf('/compacts/AIB-C01')).toBe('compacts');
     expect(shellAibNavKeyOf('/compacts')).toBe('compacts');

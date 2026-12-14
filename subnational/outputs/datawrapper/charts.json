@@ -1,0 +1,205 @@
+[
+ {
+  "n": 1,
+  "slug": "candidate_regions_map",
+  "csv": "01_candidate_regions_map.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-maps-choropleth",
+  "basemap_hint": "counties",
+  "key": "fips",
+  "value": "Region type",
+  "title": "Step 1: Every US county belongs to one of 1,366 candidate regions",
+  "intro": "To find where an Advanced Industrial Zone (AIZ) could work, we start from places people already recognize: metro and micropolitan areas, split at state lines so each has a single state partner. Counties outside them are grouped by economic area within each state. That gives 71 large metros, 387 other metros, 554 micropolitan areas and 354 rural groupings.",
+  "notes": "Metro and micropolitan areas are the federal government's 2023 definitions (metropolitan divisions where they exist). Rural groupings use FCC Partial Economic Areas, regions the FCC defines from commuting and trade ties.",
+  "categories": {
+   "Large metro (1M+ people)": "#8a3510",
+   "Metro": "#c0501f",
+   "Micropolitan": "#eb6834",
+   "Rural grouping (outside metro and micro areas)": "#f29c76"
+  },
+  "tooltip": {
+   "title": "{{ candidate_region }}",
+   "body": "{{ county }} · {{ region_type }}",
+   "fields": {
+    "candidate_region": "Candidate region",
+    "county": "County",
+    "region_type": "Region type"
+   }
+  }
+ },
+ {
+  "n": 2,
+  "slug": "three_screens",
+  "csv": "02_three_screens.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-bars",
+  "title": "Step 2: Three screens narrow 1,366 regions to a shortlist of 479",
+  "intro": "The first screen asks three yes/no questions. Is there enough industrial land? Is some of it within a few miles of high-voltage power lines or substations? And is there a real industrial base to build on? Each bar keeps only the regions that also passed the steps above it.",
+  "notes": "Industrial land is existing industrial and port land use mapped in OpenStreetMap (not zoning, and not necessarily vacant): a cluster of 100+ contiguous acres, or 500+ acres in total. Federal labs, test ranges and military depots are removed. Near power means a 100+ acre cluster within 3 miles of a 230-kilovolt or larger substation or transmission line. A real industrial base means at least one of: 5,000+ manufacturing jobs; manufacturing's share of local jobs at least 1.25 times the national share, with 2,000+ such jobs; $250M+ of clean-tech manufacturing investment; or 1 million+ tons a year of greenhouse-gas emissions from heavy industry.",
+  "bar_color": "#2a78d6"
+ },
+ {
+  "n": 3,
+  "slug": "power_ready_land_map",
+  "csv": "03_power_ready_land_map.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-maps-choropleth",
+  "basemap_hint": "counties",
+  "key": "fips",
+  "value": "Power-ready industrial land",
+  "title": "Big industrial sites near high-voltage power are concentrated, not everywhere",
+  "intro": "Acres of mapped industrial land, in clusters of 100+ acres, within 3 miles of a 230-kilovolt or larger substation or transmission line. 1,032 of 3,144 counties have any.",
+  "notes": "Land use, not zoning or vacancy: the acres include existing plants, rail yards and utilities, and show where industrial land and big power lines coincide, not that grid capacity is available. Clusters are counted in the county of their center. OpenStreetMap is crowd-sourced, so some rural counties show none because nothing has been mapped.",
+  "categories": {
+   "No power-ready land mapped": "#e4e3df",
+   "Under 250 acres": "#86b6ef",
+   "250–1,000 acres": "#3987e5",
+   "1,000–5,000 acres": "#1c5cab",
+   "5,000+ acres": "#0d366b"
+  },
+  "tooltip": {
+   "title": "{{ county }}",
+   "body": "{{ acres }} acres",
+   "fields": {
+    "county": "County",
+    "acres": "Acres"
+   }
+  }
+ },
+ {
+  "n": 4,
+  "slug": "ten_ratings_table",
+  "csv": "04_ten_ratings_table.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "tables",
+  "title": "Step 3: Ten ratings, each Low, Moderate or High",
+  "intro": "Each shortlisted region gets five Fit ratings (would an AIZ matter here?) and five Readiness ratings (could one get built here soon?). Some can be measured well from public data; others need conversations with utilities, agencies and local leaders.",
+  "notes": "Competitiveness, decarbonization, catalytic and demonstration ratings are ranked within the shortlist: roughly the top 30% are High and the bottom 35% Low. A High Power rating rests on nearness to the grid alone, so it is treated as unverified until the utility confirms capacity."
+ },
+ {
+  "n": 5,
+  "slug": "rating_distribution",
+  "csv": "05_rating_distribution.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-bars-stacked",
+  "title": "Shortlisted regions rarely fall short on land or power; a visible state partner is the rarest strength",
+  "intro": "Number of the 479 shortlisted regions at each level. Every one already passed the land and power screens, so almost none rate Low on Property (0) or Power (4). Only 43 rate High on State partner.",
+  "notes": "Competitiveness, decarbonization and catalytic ratings are ranked within the shortlist (bottom 35% Low, top 30% High), so those three bars are identical by design.",
+  "series_colors": {
+   "High": "#184f95",
+   "Moderate": "#3987e5",
+   "Low": "#86b6ef"
+  }
+ },
+ {
+  "n": 6,
+  "slug": "research_checks",
+  "csv": "06_research_checks.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "tables",
+  "title": "Step 4: Checking the ratings – desk research on eight Tier 1 regions mostly found grid limits",
+  "intro": "For eight of the 67 Tier 1 regions, AI research agents gathered cited public evidence and proposed rating changes; a separate adversarial review re-checked the sources against the rubric and accepted 6 of 7. Three lowered Power from High to Moderate (Richmond, Reno, Phoenix). In Kansas City, research reached the Moderate rating that public data now also gives. The common thread: data-center demand is taking grid capacity that nearness to power lines can't reveal.",
+  "notes": "Ratings move at most one step and need specific, cited evidence. Toledo, OH and Beaumont-Port Arthur, TX were also researched; no changes were proposed. No researched region changed tier. Because research only ever lowered Power, every High Power rating based on nearness alone is flagged as unverified."
+ },
+ {
+  "n": 7,
+  "slug": "fit_readiness_bubbles",
+  "csv": "07_fit_readiness_bubbles.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-scatter-plot",
+  "title": "Step 5: Only 67 of 479 shortlisted regions pair High Fit with at least Moderate Readiness",
+  "intro": "Each rating scores 0, 1 or 2, so Fit and Readiness each run from 0 to 10. Tier 1 needs High Fit (8+) and at least Moderate Readiness (4+). Tier 2 is Moderate Fit (4–7) with Moderate or High Readiness. Everything else is Tier 3. Counts: Tier 1 67, Tier 2 270, Tier 3 142.",
+  "notes": "Each circle is one combination of scores, sized by how many regions share it.",
+  "x": "Fit (out of 10)",
+  "y": "Readiness (out of 10)",
+  "color": "Priority tier",
+  "size": "Regions",
+  "categories": {
+   "Tier 1 – priority pilot candidates": "#184f95",
+   "Tier 2 – emerging opportunities": "#3987e5",
+   "Tier 3 – longer term": "#86b6ef"
+  },
+  "tooltip": {
+   "title": "{{ regions }} region(s): Fit {{ fit }}, Readiness {{ readiness }}",
+   "body": "{{ priority_tier }}<br>{{ examples }}",
+   "fields": {
+    "regions": "Regions",
+    "fit": "Fit (out of 10)",
+    "readiness": "Readiness (out of 10)",
+    "priority_tier": "Priority tier",
+    "examples": "Examples"
+   }
+  }
+ },
+ {
+  "n": 8,
+  "slug": "priority_tiers_map",
+  "csv": "08_priority_tiers_map.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-maps-choropleth",
+  "basemap_hint": "counties",
+  "key": "fips",
+  "value": "Priority tier",
+  "title": "The result: 67 Tier 1 regions in 26 states – a list for closer study, not picks",
+  "intro": "On public data, Tier 1 regions combine High Fit with at least Moderate Readiness. They cluster in the industrial Midwest, the Southeast and the Gulf Coast, with 5 in the West.",
+  "notes": "Screening-grade ratings from public data, plus desk research for eight Tier 1 regions. The next step is conversations with states, utilities and local leaders – not site selection.",
+  "categories": {
+   "Tier 1 – priority pilot candidates": "#184f95",
+   "Tier 2 – emerging opportunities": "#3987e5",
+   "Tier 3 – longer term": "#86b6ef",
+   "Not shortlisted": "#e4e3df"
+  },
+  "tooltip": {
+   "title": "{{ region }}",
+   "body": "{{ details }}",
+   "fields": {
+    "region": "Region",
+    "details": "Details"
+   }
+  }
+ },
+ {
+  "n": 9,
+  "slug": "tier1_table",
+  "csv": "09_tier1_table.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "tables",
+  "title": "The 67 Tier 1 regions: High Fit and at least Moderate Readiness",
+  "intro": "Ranked by Fit, then Readiness, then the strength of their competitiveness, decarbonization and catalytic ratings.",
+  "notes": "Fit and Readiness are out of 10. Weakest readiness ratings are those rated Low or, where none is Low, those rated Moderate. * Desk-researched. 35 of the 67 rate High on Power from nearness to the grid alone; capacity is unconfirmed. Many regions share scores, so small rank differences mean little.",
+  "searchable": true,
+  "rows_per_page": 15
+ },
+ {
+  "n": 10,
+  "slug": "tier1_types",
+  "csv": "10_tier1_types.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-bars",
+  "title": "Tier 1 spans diversified industrial regions, ports and coal communities",
+  "intro": "Diversified industrial regions, port and heavy-industry complexes and coal-transition communities make up 52 of the 67 Tier 1 regions. That variety matters for what a pilot could show other places.",
+  "notes": "Each region gets one type, checked in this order: port and heavy industry (a port plus 1 million+ tons a year of heavy-industry greenhouse-gas emissions); large-metro manufacturing core (1M+ people and 50,000+ manufacturing jobs); coal transition (not large metros; 300+ MW of coal power retired since 2015 or due to retire, or two or more census tracts federally designated as hit by coal closures); investment corridor ($1B+ of announced clean investment but Power not rated High); rural or small-metro large-site corridor (a 250+ acre cluster); otherwise diversified.",
+  "bar_color": "#2a78d6"
+ },
+ {
+  "n": 11,
+  "slug": "tier1_weakest",
+  "csv": "11_tier1_weakest.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-bars",
+  "title": "Where Tier 1 ratings are weakest: state partners, permitting and power",
+  "intro": "Number of the 67 Tier 1 regions in which each readiness rating is lowest. These are also the areas public data sees least clearly, so a low rating can mean missing information as much as a real barrier. That is why engagement with states, agencies and utilities should start here.",
+  "notes": "A region counts under more than one rating when they tie. 2 regions rate High on all five. State partner ratings rest largely on statewide data, so regions in one state usually share a rating.",
+  "bar_color": "#2a78d6"
+ },
+ {
+  "n": 12,
+  "slug": "data_gaps",
+  "csv": "12_data_gaps.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "tables",
+  "title": "What public data can't tell us yet – and who can",
+  "intro": "The public-data ratings are a starting point. The questions that matter most for a pilot are ones only conversations, or commercial data, can answer.",
+  "notes": "The full list of data gaps and recommended engagement is in the assessment workbook."
+ }
+]

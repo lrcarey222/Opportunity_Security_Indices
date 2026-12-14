@@ -1,0 +1,38 @@
+{
+  "title": "AIB Explorer review submission (envelope)",
+  "description": "The envelope every reviewer submission shares (dashboard/src/review/model.ts Submission; built by newSubmission in dashboard/src/review/context.ts). The contract for any intake: the Firebase rules (docs/QC_FIREBASE.md) check its key fields, and the fallback Power Automate flow pastes it into its 'Parse JSON' step (docs/QC_POWER_AUTOMATE.md). The payload is kept loosely typed on purpose: export-review.mjs validates it fully on export. dashboard/src/review/intakeSchema.test.ts keeps this file in step with the app.",
+  "type": "object",
+  "required": ["schema", "schema_version", "submission_id", "kind", "campaign_id", "reviewer", "created_at", "payload"],
+  "properties": {
+    "schema": { "type": "string", "enum": ["aib-review-submission"] },
+    "schema_version": { "type": "integer", "enum": [1] },
+    "submission_id": {
+      "type": "string",
+      "maxLength": 45,
+      "pattern": "^SUB-(TEST-)?[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+    },
+    "kind": {
+      "type": "string",
+      "enum": ["case_review", "method_feedback", "framework_answer", "decision_use", "threat_review", "data_issue", "break_model", "rapid_fire"]
+    },
+    "campaign_id": { "type": ["string", "null"], "maxLength": 100 },
+    "reviewer": {
+      "type": "object",
+      "required": ["reviewer_id", "anonymous"],
+      "properties": {
+        "reviewer_id": { "type": "string", "maxLength": 200 },
+        "name": { "type": ["string", "null"] },
+        "anonymous": { "type": "boolean" },
+        "profile_digest": { "type": "string" },
+        "expertise": { "type": "object" }
+      }
+    },
+    "created_at": { "type": "string", "maxLength": 40 },
+    "submitted_at": { "type": ["string", "null"], "maxLength": 40 },
+    "app_commit": { "type": "string" },
+    "data_release": { "type": ["string", "null"] },
+    "page_context": { "type": ["object", "null"] },
+    "payload": { "type": "object" },
+    "synthetic": { "type": "boolean" }
+  }
+}

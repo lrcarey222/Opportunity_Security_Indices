@@ -1,0 +1,8 @@
+Region,Rating,Change,Why
+"Richmond, VA",Power (nearness to the grid),High → Moderate,"The region's prime industrial park, which already hosts a Google data center, depends on new 230 kV lines not finished until late 2028"
+"Reno, NV",Power (nearness to the grid),High → Moderate,NV Energy says it lacks the power to serve a data-center developer's projects at the Tahoe-Reno Industrial Center right away
+"Kansas City, MO-KS (KS portion)",Power (nearness to the grid),Moderate (confirmed; public data now agrees),"A grid-operator study found $574–600M of upgrades, including new 345 kV lines, needed to serve new loads near De Soto"
+"LaGrange, GA-AL (GA portion)",People (workforce),Moderate → High,"Federal college data count a local technical-college campus under its main campus in another county, so the region's training was missed"
+"Birmingham, AL",Permitting,High → Moderate,"EPA warned Jefferson County may not meet the new 2024 fine-particle (PM2.5) air standard, which would make permits for big new sources harder"
+"Phoenix-Mesa-Chandler, AZ",Power (nearness to the grid),High → Moderate,Phoenix's main utilities (APS and SRP) told regulators large-load requests exceed what they can serve
+"Phoenix-Mesa-Chandler, AZ",State partner,Moderate (proposal rejected),"The evidence showed strong deal-making, already counted, rather than zone-style coordination across agencies"

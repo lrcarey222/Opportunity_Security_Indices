@@ -1,8 +1,8 @@
 "driver","n_cells"
-"not_assessed",1119
-"strategic_industrial_value",1072
-"deployment_need",1053
-"large_yard_case",1031
-"supply_chain_need",449
-"competitive_position",374
-"secure_override",165
+"not_assessed",1113
+"deployment_need",1055
+"large_yard_case",1055
+"strategic_industrial_value",973
+"competitive_position",464
+"supply_chain_need",405
+"secure_override",183

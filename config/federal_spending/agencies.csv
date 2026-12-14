@@ -1,0 +1,12 @@
+toptier_code,abbreviation,agency_name,download_agency_id,federal_account_ids,scope_note
+089,DOE,Department of Energy,78,,"All accounts: clean-energy RD&D, demonstration, deployment and credit programmes"
+068,EPA,Environmental Protection Agency,61,,"Greenhouse Gas Reduction Fund, Solar for All, clean school and heavy-duty vehicles"
+013,DOC,Department of Commerce,15,,"CHIPS (semiconductors are outside the 11 technologies), NIST manufacturing, EDA tech hubs"
+069,DOT,Department of Transportation,62,,"NEVI and charging grants, low- and no-emission buses, ferries, ports"
+014,DOI,Department of the Interior,16,,"Offshore wind and minerals (BOEM, USGS Earth MRI), geothermal leasing"
+012,USDA,Department of Agriculture,14,,"REAP, Empowering Rural America (New ERA), PACE, rural electric loans"
+020,TREAS,Department of the Treasury,22,,Section 1603 grants and other outlays; tax credits are not in USAspending
+047,GSA,General Services Administration,40,,Federal building low-carbon materials and clean procurement
+086,HUD,Department of Housing and Urban Development,76,,Green and Resilient Retrofit Program
+083,EXIM,Export-Import Bank of the United States,74,,Make More in America and domestic-export finance
+097,DOD,Department of Defense,126,5985;6348,"Defense Production Act purchases and programme account only (critical minerals, batteries)"

@@ -1,0 +1,21 @@
+archetype,gta_intervention_type,note
+rd_grant_mission,Financial grant,
+demonstration_funding,Financial grant,
+foak_commercial_support,Financial grant,
+capital_grant,Financial grant,
+production_incentive,Production subsidy,
+investment_tax_credit,Tax or social insurance relief,
+concessional_loan,State loan,
+loan_guarantee,Loan guarantee,
+public_equity,Equity stake,
+government_procurement,"Public procurement, nes",
+long_term_offtake,"Public procurement, nes",
+strategic_stockpile,"Public procurement, nes",SPR and HALEU purchases
+export_finance_promotion,Trade finance,
+enabling_infrastructure,"State aid, nes",Federal infrastructure investment (PMA transmission)
+public_data_information,,Not a GTA intervention
+permitting_reform,,Not a GTA intervention
+workforce_skills,Local labour incentive,
+supplier_development_cluster,Local operations incentive,
+standards_certification_testing,,Not a GTA intervention
+program_administration,,"Salaries, travel and other overhead; not support"

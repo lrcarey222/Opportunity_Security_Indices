@@ -1,0 +1,6 @@
+agency_regex,instrument,subsidy_ratio,basis
+DJKN,equity,0.75,PLN capital injections: not market-conform (PLN profit depends on subsidies and compensation; money goes to uneconomic rural grid)
+Sarana Multi Infrastruktur,loan,0.03,PT SMI lending close to market (verify)
+*,loan,0,Market-rate lending unless evidence otherwise
+*,equity,0,State equity at market terms unless evidence otherwise
+*,guarantee,0,Guarantees at 0% unless called

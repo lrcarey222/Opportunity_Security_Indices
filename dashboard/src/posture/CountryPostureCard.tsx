@@ -19,14 +19,16 @@ import { Loading, Notice } from '../components/ui.tsx';
 import { POSTURE_TERMS } from './basis.tsx';
 import { PostureNodeDrawer } from './CellDrawer.tsx';
 import { countPostures, countryCells, countryNames, countryPostureRows, POSTURE_CSV_COLS, postureCsvRows, postureCsvText, postureProvenance, strategyCountsText } from './derive.ts';
-import { prizeLabel } from './grammar.ts';
+import { deployCaseParts, prizeLabel } from './grammar.ts';
 import { StrategyMapLegend, TradeFreshness } from './PostureLegend.tsx';
 import { PostureMatrix } from './PostureMatrix.tsx';
+import { TradeShifts } from './TradeShifts.tsx';
 import { mixedYards } from './yards.ts';
 import { usePostureCore, usePostureDetail } from './store.ts';
-import type { PostureDetail } from './contract.ts';
+import type { DeployCaseId, PostureDetail } from './contract.ts';
 import { strategySentence } from './strategy.ts';
 import { countryPostureCols } from './tables.tsx';
+import { networkOf } from './partnerEligibility.ts';
 
 export const COUNTRY_STRATEGY_MAP_TITLE = 'Country Strategy Map';
 /**
@@ -35,7 +37,7 @@ export const COUNTRY_STRATEGY_MAP_TITLE = 'Country Strategy Map';
  * a split and a hatch mean, and where the evidence is.
  */
 export const COUNTRY_STRATEGY_MAP_INTRO =
-  "One map of the country's strategic choices. Each row is a technology; the six columns are the steps of its supply chain, from Extraction to Recovery & Recycling, with Deployment & Use set apart as the energy-system column. A cell's color is the country's choice for that step, and the legend defines each choice and groups the colors by fence. A cell split on the diagonal has parts behind different fences: hover over it, or tap it, to see which. Hatched cells are not assessed. Select a cell for the evidence behind its choice.";
+  "One map of the country's strategic choices. Each row is a technology; the six columns are the steps of its supply chain, from Extraction to Recovery & Recycling, with Deployment & Use set apart as the energy-system column. A cell's color is the country's choice for that step, and the legend defines each choice and groups the colors by fence. A cell split on the diagonal has parts behind different fences: hover over it, or tap it, to see which. Hatched cells are not assessed (not Watch). Select a cell for the evidence behind its choice.";
 /** The old name of the title constant (the map was "Secure, compete or deploy, by technology and stage" until 2026-10-29). */
 export const COUNTRY_POSTURE_TITLE = COUNTRY_STRATEGY_MAP_TITLE;
 
@@ -107,11 +109,18 @@ export function CountryPostureCard({
   const counts = countPostures(cells);
   // the nodes the map splits on the diagonal (layers in different yards)
   const mixed = cells.filter((x) => mixedYards(x) !== null).length;
+  // the Deployment cells naming each case (a two-case tag counts for both); null where the core carries no case
+  // (computed here, after the early returns, so not a hook)
+  let caseCounts: Partial<Record<DeployCaseId, number>> | null = null;
+  if (cells.some((x) => x.deployCase !== undefined)) {
+    caseCounts = {};
+    for (const x of cells) for (const k of deployCaseParts(x.deployCase)) caseCounts[k] = (caseCounts[k] ?? 0) + 1;
+  }
   const prizeTermId = c.meta.prize_measure === 'market' ? POSTURE_TERMS.industrialOpportunity : POSTURE_TERMS.strategicValue;
   const cw = strategyCountsText(counts);
   const summary = `${sentence} ${cw.verbs}.`;
   const toggle = (k: string) => setSel(sel === k ? null : k);
-  const csv = () => ({ name: `${name} country strategy map`, text: postureCsvText(postureCsvRows(rows), POSTURE_CSV_COLS, postureProvenance(c)) });
+  const csv = () => ({ name: `${name} country strategy map`, text: postureCsvText(postureCsvRows(rows, networkOf(c.countries)), POSTURE_CSV_COLS, postureProvenance(c)) });
   return (
     <div className={className} data-testid="country-posture-hero">
       <ChartCard
@@ -122,7 +131,7 @@ export function CountryPostureCard({
         table={() => (
           <TableView
             rows={rows}
-            cols={countryPostureCols(c.meta)}
+            cols={countryPostureCols(c.meta, networkOf(c.countries))}
             caption={`${name}: choice by technology and stage`}
             rowKey={(r) => r.key}
             onRowClick={(r) => r.classified && toggle(r.key)}
@@ -153,13 +162,19 @@ export function CountryPostureCard({
       >
         {/* the legend leads on wide screens; on a phone it follows the map, so the map stays near the top */}
         <div className="flex flex-col">
-          <StrategyMapLegend counts={showCounts ? counts : null} mixed={mixed > 0 ? (showCounts ? mixed : true) : null} className="order-last mt-4 sm:order-none sm:mt-0 sm:mb-4" />
+          <StrategyMapLegend
+            counts={showCounts ? counts : null}
+            mixed={mixed > 0 ? (showCounts ? mixed : true) : null}
+            cases={caseCounts ? (showCounts ? caseCounts : true) : null}
+            className="order-last mt-4 sm:order-none sm:mt-0 sm:mb-4"
+          />
           <div className="overflow-x-auto">
             <PostureMatrix core={c} cells={cells} selected={sel} onSelect={toggle} names={names} detail={doc} />
           </div>
         </div>
       </ChartCard>
-      {drawer && sel && <PostureNodeDrawer iso3={iso3} name={name} selected={sel} onClose={close} sectorHref={sectorHref} />}
+      <TradeShifts detail={doc ?? null} onSelect={(k) => setSel(k)} />
+      {drawer && sel &&<PostureNodeDrawer iso3={iso3} name={name} selected={sel} onClose={close} sectorHref={sectorHref} />}
     </div>
   );
 }

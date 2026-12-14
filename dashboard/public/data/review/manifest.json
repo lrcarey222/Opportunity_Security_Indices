@@ -1,0 +1,301 @@
+{
+  "schema": "aib-review-manifest",
+  "schema_version": 1,
+  "built_at": "2026-12-11T00:00:00Z",
+  "app_commit": "4edc9111",
+  "data_release": {
+    "id": "rel-1e35982a6636",
+    "stamps": {
+      "posture": {
+        "created": "2026-12-11T16:32:51Z",
+        "git_commit": "5ea6f5b1-dirty"
+      },
+      "country": {
+        "created": "2026-10-31T15:58:15Z",
+        "git_commit": "4bb2adc"
+      },
+      "sector": {
+        "bundle_id": "65a1ab08454d9d82688e97ed7aaee06b"
+      },
+      "aib": {
+        "created": "2026-12-11T15:10:53Z"
+      },
+      "strategic": {
+        "bundle_id": "c1736c4a25c7a33e73d56466eac415e6"
+      },
+      "memos": {
+        "manifest_sha256": "a29c77ea020c3dbbe86807dc6c1357695b518d2a7bcb43f26a4d3f9bcd2511a4"
+      }
+    },
+    "complete": true,
+    "missing": []
+  },
+  "campaigns": [
+    {
+      "campaign_id": "aib_qc_2027_round1",
+      "name": "AIB Explorer Expert Validation - Round 1",
+      "status": "draft",
+      "opens": null,
+      "closes": null,
+      "description": "First structured expert review of the published AIB Explorer. Reviewers judge assigned cases blind (posture cells, AIB stress-test nodes, sector chains, strategic compacts and the US-Japan partnership memo) before they see the Explorer's conclusion, red-team the most consequential method choices, and test whether the framework's terms are read as intended. Results are structured elicitation for NEIS, not a poll: every disagreement is recorded with its cause (data, method, missing context, framework ambiguity or actionability). Nothing is published.",
+      "review_types": [
+        "case",
+        "methodology",
+        "framework",
+        "decision_use",
+        "threat",
+        "break_model"
+      ],
+      "n_cases": 23,
+      "case_ids": [
+        "CASE_001",
+        "CASE_002",
+        "CASE_003",
+        "CASE_004",
+        "CASE_005",
+        "CASE_006",
+        "CASE_007",
+        "CASE_008",
+        "CASE_009",
+        "CASE_010",
+        "CASE_011",
+        "CASE_012",
+        "CASE_013",
+        "CASE_014",
+        "CASE_015",
+        "CASE_016",
+        "CASE_017",
+        "CASE_018",
+        "CASE_019",
+        "CASE_020",
+        "CASE_021",
+        "CASE_022",
+        "CASE_023"
+      ],
+      "anchor_cases": [
+        "CASE_001",
+        "CASE_003",
+        "CASE_006",
+        "CASE_008",
+        "CASE_009"
+      ],
+      "cases_file": "cases.aib_qc_2027_round1.json",
+      "target_reviews_per_anchor": 4,
+      "assignment": {
+        "assigned_per_reviewer": {
+          "min": 2,
+          "max": 4
+        },
+        "anchors_per_reviewer": 1,
+        "out_of_specialty": "optional",
+        "allow_self_selected": true,
+        "min_domain_confidence": 3
+      },
+      "reviewers": [],
+      "method_card_ids": [
+        "MC_001",
+        "MC_002",
+        "MC_003",
+        "MC_004",
+        "MC_005",
+        "MC_006",
+        "MC_007",
+        "MC_008",
+        "MC_009",
+        "MC_010",
+        "MC_011",
+        "MC_012",
+        "MC_013",
+        "MC_014",
+        "MC_015",
+        "MC_016",
+        "MC_017",
+        "MC_018",
+        "MC_019",
+        "MC_020",
+        "MC_021",
+        "MC_022"
+      ],
+      "framework_scenario_ids": [
+        "FS_001",
+        "FS_002",
+        "FS_003",
+        "FS_004",
+        "FS_005",
+        "FS_006",
+        "FS_007",
+        "FS_008",
+        "FS_009",
+        "FS_010",
+        "FS_011",
+        "FS_012"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "file": "cases.aib_qc_2027_round1.json",
+      "sha256": "4d881faace70c293efea6ad8d42b2f1dd95262c45581939f292523ec8e21a24e",
+      "bytes": 604767
+    },
+    {
+      "file": "fixtures/demo_submissions.json",
+      "sha256": "b68c5dced89143059088e07cefe43ac4c1ac1e290595139d23602c5a377b269f",
+      "bytes": 159013
+    },
+    {
+      "file": "framework_scenarios.json",
+      "sha256": "f5a4a0ee5c5926f53fc6c806ca6cd761d9240680ba70be335aba06dc5d7f3476",
+      "bytes": 26315
+    },
+    {
+      "file": "method_cards.json",
+      "sha256": "e5426f7d3349c00918b2370d0ea8f16391a133b6371b20709201115285740f4c",
+      "bytes": 45423
+    },
+    {
+      "file": "qc_summary.json",
+      "sha256": "e570263556f1d0f8a799f6a0bd2f610101716bd376f450b629290e618a022a8c",
+      "bytes": 34553
+    },
+    {
+      "file": "rapid_fire.json",
+      "sha256": "12d9a6a51327abec9166928b2d707b6632739502ecc6a85a363ef5cb5b9b054e",
+      "bytes": 33093
+    },
+    {
+      "file": "robustness.json",
+      "sha256": "37ba83ba811b3f169243390d417ba954babbd04af0ecf7417b26f84acb3822de",
+      "bytes": 50879
+    }
+  ],
+  "bundle_files": [
+    {
+      "file": "aib/compacts.c6f7b059.json",
+      "sha256": "31bf387d51cf2fc7153f3b0054dc624e514e4424b8d9c1f2715e3fc8e5f3d8f4",
+      "created": "2026-12-11T10:08:21",
+      "git_commit": null
+    },
+    {
+      "file": "aib/manifest.json",
+      "sha256": "0651bc344599105eb245dc5b1b57a791cd39cb4cecb7a8204f8d6a2fda14f26d",
+      "created": "2026-12-11T15:10:53Z",
+      "git_commit": "c0b44e28"
+    },
+    {
+      "file": "aib/scenario-managed.a4aadaf3.json",
+      "sha256": "79f4f356cea585085ee59cc551fe6020cbd4724f2b5b513c42fe0be69e7252ff",
+      "created": "2026-12-11T10:08:21",
+      "git_commit": null
+    },
+    {
+      "file": "partnerships/manifest.json",
+      "sha256": "a29c77ea020c3dbbe86807dc6c1357695b518d2a7bcb43f26a4d3f9bcd2511a4",
+      "created": null,
+      "git_commit": null
+    },
+    {
+      "file": "partnerships/memo-USA_JPN.cf985627.json",
+      "sha256": "23ba65601deb676fb1ecba778bdc0fbfc219be522cf3ddad0d3ce519aba09e2e",
+      "created": "2026-11-18T00:54:02Z",
+      "git_commit": null
+    },
+    {
+      "file": "posture/manifest.json",
+      "sha256": "c107a9d9aec7620a5ddea408ec4565f2a2208194630503cf0bfaff61b4f95937",
+      "created": "2026-12-11T16:32:51Z",
+      "git_commit": "5ea6f5b1-dirty"
+    },
+    {
+      "file": "posture/posture-core.dacd33fc.json",
+      "sha256": "1f5908995a2b23d2204606f2ba3c9d2cfd8ca50a1462ff33deee943c5810b8d1",
+      "created": "2026-12-11T16:32:51Z",
+      "git_commit": "5ea6f5b1-dirty"
+    },
+    {
+      "file": "posture/posture-detail-AUS.5b083b9c.json",
+      "sha256": "aa6393f2dcc59c276491b02467801ff734fc354082b7fdb23282b02a10364f26",
+      "created": "2026-12-11T16:32:51Z",
+      "git_commit": "5ea6f5b1-dirty"
+    },
+    {
+      "file": "posture/posture-detail-BEL.9e389c64.json",
+      "sha256": "10a0b7856f16aa117065e1dcb0d71b1447c0e0bcad166090176c9f327c148cab",
+      "created": "2026-12-11T16:32:51Z",
+      "git_commit": "5ea6f5b1-dirty"
+    },
+    {
+      "file": "posture/posture-detail-CAN.8efa8e82.json",
+      "sha256": "bc4e2e8e4c1d7abf36d8585008fb5b6ce473016b3d04dcd60a3e97cd74d1c24b",
+      "created": "2026-12-11T16:32:51Z",
+      "git_commit": "5ea6f5b1-dirty"
+    },
+    {
+      "file": "posture/posture-detail-CHN.f79a5e92.json",
+      "sha256": "c0fd9212d71c194869eb5a89409c67c867fcc8b402c0a5440f288f0c7a8c6a47",
+      "created": "2026-12-11T16:32:51Z",
+      "git_commit": "5ea6f5b1-dirty"
+    },
+    {
+      "file": "posture/posture-detail-DEU.d70c2309.json",
+      "sha256": "d8ddefb7e401f5ec2603cd90439c613da938853f11c7f148427788d3b1f5bbac",
+      "created": "2026-12-11T16:32:51Z",
+      "git_commit": "5ea6f5b1-dirty"
+    },
+    {
+      "file": "posture/posture-detail-DNK.34f4adc1.json",
+      "sha256": "fbb2480b6a3ba1b06b455c5ee5623aaf4f7594556066f4e77db53ce3a547397b",
+      "created": "2026-12-11T16:32:51Z",
+      "git_commit": "5ea6f5b1-dirty"
+    },
+    {
+      "file": "posture/posture-detail-GBR.5e673107.json",
+      "sha256": "285b3877f402cd3bbc9be6f36d3253686485400c142704953d23ac6f74eed44c",
+      "created": "2026-12-11T16:32:51Z",
+      "git_commit": "5ea6f5b1-dirty"
+    },
+    {
+      "file": "posture/posture-detail-IND.66d27a1f.json",
+      "sha256": "f1d3b6d381a4b491e9c5c4d20b641817b99cea44ada980ba9cf9faa18e513b56",
+      "created": "2026-12-11T16:32:51Z",
+      "git_commit": "5ea6f5b1-dirty"
+    },
+    {
+      "file": "posture/posture-detail-JPN.fae7c53f.json",
+      "sha256": "75366dd78ba16fc404c58525c2bb70f573b9cc5f50665c6ed5b91844785d9863",
+      "created": "2026-12-11T16:32:51Z",
+      "git_commit": "5ea6f5b1-dirty"
+    },
+    {
+      "file": "posture/posture-detail-KOR.6d2af48e.json",
+      "sha256": "39b3100d79b0c3a0e53b7f8b342e63e1159f53ff38d074ca55f669bacf31f268",
+      "created": "2026-12-11T16:32:51Z",
+      "git_commit": "5ea6f5b1-dirty"
+    },
+    {
+      "file": "posture/posture-detail-USA.082d348c.json",
+      "sha256": "0cd802997c1fa14c572b5693c810c3349be9be595d33546a26e523a9055d82df",
+      "created": "2026-12-11T16:32:51Z",
+      "git_commit": "5ea6f5b1-dirty"
+    }
+  ],
+  "qc": {
+    "status": {
+      "pass": 31,
+      "warn": 8,
+      "fail": 0,
+      "info": 5
+    },
+    "reproduction": {
+      "cells": 14124,
+      "reproduced": 14122,
+      "rate": 0.9998583970546587
+    },
+    "golden": {
+      "pass": 35,
+      "fail": 0,
+      "missing": 0,
+      "not_applicable": 0
+    }
+  }
+}

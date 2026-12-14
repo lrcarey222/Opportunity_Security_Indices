@@ -51,14 +51,19 @@ sp_supply_chain_need <- function(tbl, cfg = list()) {
   tbl$sn_trusted_alternatives <- pct
   coverage <- if (any(assessed)) mean(!is.na(tbl$sn_trusted_alternatives[assessed])) else 0
   use_trusted <- coverage >= min_cov
-  fams <- c(SP_SCN_FAMILIES, if (use_trusted) "sn_trusted_alternatives")
+  # Embedded exposure (embedded_need.R) is a family where the cell has a downstream consumer: NA elsewhere,
+  # so other cells keep their families. Not zeroed for immaterial direct imports: that is its point.
+  use_embedded <- isTRUE((cfg$supply_chain_need %||% list())$embedded_in_need) && "sn_embedded_exposure" %in% names(tbl)
+  if (use_embedded) tbl$sn_embedded_exposure[!assessed] <- NA_real_
+  fams <- c(SP_SCN_FAMILIES, if (use_trusted) "sn_trusted_alternatives", if (use_embedded) "sn_embedded_exposure")
   fm <- sapply(fams, function(f) col(f, NA_real_))
   if (is.null(dim(fm))) fm <- matrix(fm, nrow = nrow(tbl))
   colnames(fm) <- fams
   # Self-supply guard (the Secure engine's self_supply_share line): a country holding that share of world
   # supply is not dependent on the composition of its imports, so the import-composition families
-  # (concentration, risky suppliers, trusted alternatives) carry no need there; import dependence stays.
-  comp <- intersect(c("sn_supplier_concentration", "sn_risky_supplier_exposure", "sn_trusted_alternatives"), fams)
+  # (concentration, risky suppliers, trusted alternatives, embedded exposure) carry no need there; import
+  # dependence stays.
+  comp <- intersect(c("sn_supplier_concentration", "sn_risky_supplier_exposure", "sn_trusted_alternatives", "sn_embedded_exposure"), fams)
   for (f in comp) fm[self & !is.na(fm[, f]), f] <- 0
   tbl$sn_self_supplied <- ifelse(prod, self, NA)
   score <- sp_row_mean_available(fm)

@@ -1,0 +1,2 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,amount,note
+IEA,,,,,FALSE,,,,"IEA RD&D totals are added by the comparison (scripts/54), not stored as ledger rows"

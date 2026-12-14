@@ -1,0 +1,8 @@
+agency_regex,instrument,subsidy_ratio,basis
+Investissement,loan,0.5,Investissement Quebec FDE loans: interest-free for 10+ years and partly forgivable (about 25-35% interest value plus forgivable tranches; can_sub ratios_evidence.md)
+Investissement,convertible_note,0.5,Investissement Quebec convertible debentures in pre-profit firms (placeholder 50%)
+Investissement,equity,0.1,Investissement Quebec co-investment on equal terms with private partners (10% ex ante)
+Investissement,guarantee,0.5,Investissement Quebec guarantee to a pre-profit firm (placeholder)
+*,loan,0.3,Provincial loans (placeholder)
+*,equity,0,Market terms unless evidence otherwise
+*,guarantee,0,Guarantees at 0% unless called

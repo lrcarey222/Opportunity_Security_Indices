@@ -1,24 +1,24 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "KOR",
-  "src_sha256": "fb44a0835bf65f9ba65d97dc05d06997e9f275403085e86c5d5f07a61e754ab5",
-  "facts_sha256": "00c2538fce8fb8b1fe780e17b4e21db53599dbaefcd6b872d9636d3b9ddd1ab3",
-  "claims_sha256": "b5fa055f789abf723dccc203a1cddc5969533183ff56edc0af1aa1ac45bbac2a",
-  "words": 2465,
-  "words_tables": 1862,
+  "src_sha256": "b8bc24c399da403fc8e409050e2d037ff8a9f0b799c7b4dd10f984cfa4eb959f",
+  "facts_sha256": "33ac99692bc02d0febe755b8f5f93519a2c7065a4385be70df6a13eae164562e",
+  "claims_sha256": "85826c3fabc6f0b96dfb2a51f4c8f686e15a1ec3bf72523c36e8571e0b42fbe4",
+  "words": 2586,
+  "words_tables": 1920,
   "words_sections": {
-    "1": 453,
-    "2": 652,
-    "3": 263,
-    "4": 481,
+    "1": 449,
+    "2": 742,
+    "3": 283,
+    "4": 468,
     "5": 145,
-    "6": 125,
-    "7": 346
+    "6": 127,
+    "7": 372
   },
-  "n_claims": 1135,
-  "n_sentences": 1253,
+  "n_claims": 1188,
+  "n_sentences": 1286,
   "n_errors": 0,
-  "n_warnings": 2,
+  "n_warnings": 4,
   "items": [
     {
       "id": "l1",
@@ -31,10 +31,26 @@
     {
       "id": "l2",
       "severity": "warning",
+      "check": "long_sentence",
+      "detail": "47 words: \"Imported oil, gas and coal; the rare-earth chain from separation to magnets, where China h\"",
+      "section": 1,
+      "sentence_id": "s1.12"
+    },
+    {
+      "id": "l3",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "56 words: \"Rare-earth and wind materials refining read Catch Up on a share of world exports alone and\"",
+      "section": 2,
+      "sentence_id": "s2.50"
+    },
+    {
+      "id": "l4",
+      "severity": "warning",
       "check": "number_word",
       "detail": "'one' outside a token: \"Of the partners, 6 receive it at other steps and 3 at no supply-chain step; a partner with\"",
       "section": 4,
-      "sentence_id": "s4.83"
+      "sentence_id": "s4.84"
     }
   ]
 }

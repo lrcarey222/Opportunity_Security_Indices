@@ -144,19 +144,13 @@ write_out <- function(tbl, name) {
 # ---- Demand scope, candidate-partner universe, strategic scope ------------------------------------
 all_econ <- unique(c(inputs$flows$exporter_iso, inputs$flows$importer_iso))
 registry_exclusions <- toupper(unlist(cfg$trade$exclude_from_universe))
+# R/aib/aib_scope.R. A coalition set with include_treat_as_allied also takes config/aib_strategic_layer.yml
+# allied.treat_as_allied (the one place that list is kept): the demand scope is then the trusted network.
+layer_path <- file.path(repo_root, "config", "aib_strategic_layer.yml")
+treat_as_allied <- if (file.exists(layer_path)) toupper(as.character(unlist(yaml::read_yaml(layer_path)$allied$treat_as_allied))) else character()
 resolve_set <- function(set_cfg, override) {
-  mode <- if (!is.null(override)) override else aib_or(set_cfg$mode, "global")
-  if (grepl(",", mode)) return(list(id = "configured", iso = setdiff(toupper(strsplit(mode, ",", fixed = TRUE)[[1]]), registry_exclusions)))
-  iso <- switch(mode,
-    global = all_econ,
-    coalition = {
-      if (is.null(inputs$coalition)) stop("A coalition set needs data/processed/coalition_tbl.rds.")
-      inputs$coalition$iso3[inputs$coalition$tier %in% unlist(aib_or(set_cfg$tiers, list("core", "partner")))]
-    },
-    configured = toupper(unlist(set_cfg$countries)),
-    stop("Unknown set mode: ", mode)
-  )
-  list(id = mode, iso = setdiff(iso, registry_exclusions))
+  aib_resolve_set(set_cfg, override, all_econ = all_econ, coalition = inputs$coalition, exclusions = registry_exclusions,
+                  treat_as_allied = treat_as_allied)
 }
 demand_set <- resolve_set(cfg$demand_scope, arg_value("--demand-scope"))
 partner_set <- resolve_set(cfg$candidate_partner_universe, arg_value("--partner-universe"))
@@ -277,7 +271,9 @@ use_ckpt <- arg_flag("--from-checkpoint") && file.exists(trade_ckpt)
 # and at the six supply-chain stages (a three-stage checkpoint has other stage shocks and partner scores).
 fingerprint <- list(demand = sort(demand_set$iso), partners = sort(partner_set$iso), semantics = semantics, constraints = constraints,
                     phys_nodes = sort(phys_nodes), nodes = sort(opt_nodes), shocks = cfg$shocks, scenarios = scenarios,
-                    optimization = opt, trade = cfg$trade, production_proxies = cfg$production_proxies, supply_constraint = sc_cfg,
+                    optimization = opt, trade = cfg$trade, production_proxies = cfg$production_proxies,
+                    # the exposure basis is read only by the classification, after the model: not part of the fingerprint
+                    supply_constraint = sc_cfg[setdiff(names(sc_cfg), "exposure_on_production_divergence")],
                     stages = aib_stage_levels())
 check_fingerprint <- function(ck_fp, fp, path) {
   if (is.null(ck_fp)) stop(path, " has no settings fingerprint; rerun without --from-checkpoint.")
@@ -448,6 +444,7 @@ partners_head <- pick_variant(partners_out)
 
 # Physical validation per node: data status and the divergence of physical from trade concentration.
 div_thr <- aib_or(sc_cfg$divergence_threshold, 0.25)
+exp_prod_div <- sc_cfg$exposure_on_production_divergence
 phys_status <- quality %>% dplyr::filter(is.na(aggregated_into)) %>%
   dplyr::select(node_id, dplyr::any_of(c("production_top", "production_top_share", "production_china_share", "production_source")),
                 top_exporter_share, china_export_share) %>%
@@ -802,6 +799,18 @@ classify_variant <- function(con, sc = headline_scenario, shk = headline_shock, 
     dplyr::left_join(quality %>% dplyr::filter(is.na(aggregated_into)) %>% dplyr::select(node_id, data_quality, optimize), by = "node_id") %>%
     dplyr::left_join(sm, by = "node_id") %>% dplyr::left_join(ml, by = "node_id") %>%
     dplyr::mutate(optimize = dplyr::coalesce(optimize, FALSE) & !is.na(shock_exposure))
+  # Exposure on production (supply_constraint.exposure_on_production_divergence; NEIS 2026-12-10, GC_031): under the
+  # production-constrained mode, a node with complete physical data that diverge from trade by at least the line is
+  # classified on the larger of trade and production exposure (aib_classify_nodes()).
+  # a supply removal only: a diversification cap (shock type diversify) removes no production
+  shk_type <- unique(targets$shock_type[targets$shock_id == shk])
+  if (identical(con, "production_constrained") && !is.null(exp_prod_div) && !any(shk_type %in% "diversify")) {
+    pe <- aib_production_exposure(dplyr::filter(nr, !is.na(shock_key)) %>% dplyr::select(node_id, shock_key), prod)
+    nr <- nr %>% dplyr::left_join(pe, by = c("node_id", "shock_key")) %>%
+      dplyr::left_join(phys_status %>% dplyr::select(node_id, .pd = physical_data, .pv = physical_divergence), by = "node_id") %>%
+      dplyr::mutate(exposure_on_production = .pd %in% "complete" & dplyr::coalesce(.pv >= exp_prod_div, FALSE)) %>%
+      dplyr::select(-.pd, -.pv)
+  }
   if (!is.null(only)) nr <- nr[nr$node_id %in% opt_nodes, , drop = FALSE]
   aib_classify_nodes(nr, cls)
 }
@@ -1372,7 +1381,7 @@ write_out(class_out %>% ids_cols() %>%
             dplyr::select(node_id, sub_sector, techs, supply_chain, in_strategic_scope, data_quality, node_classification, policy_needs,
                           classification_reason, classification_warning, physical_validation, physical_data, physical_divergence,
                           trade_share_without_physical_data,
-                          shock_exposure, static_coverage, existing_coverage, optimized_coverage, coordination_dividend, residual_gap,
+                          shock_exposure, dplyr::any_of(c("classification_exposure", "exposure_basis")), static_coverage, existing_coverage, optimized_coverage, coordination_dividend, residual_gap,
                           optimized_largest_supplier, optimized_largest_share, optimized_top3_share, coverage_loss_at_manage_cap,
                           optimized_n1_reoptimized_coverage, optimized_instantaneous_n1_retained_coverage, optimized_diversion,
                           priority_investment_hosts, specialty_hosts, development_hosts, best_marginal_gain,
@@ -1484,7 +1493,8 @@ writeLines(val_md, file.path(out_dir, "aib_validation_cases.md"), useBytes = TRU
 
 saveRDS(list(
   meta = list(built = format(Sys.time(), "%Y-%m-%dT%H:%M:%S"), universe = universe_id, demand_scope = demand_set$id,
-              candidate_universe = partner_set$id, n_demand_scope = length(demand_set$iso), headline_shock = headline_shock,
+              candidate_universe = partner_set$id, n_demand_scope = length(demand_set$iso), demand_iso = sort(demand_set$iso),
+              demand_treat_as_allied = sort(demand_set$added), headline_shock = headline_shock,
               headline_scenario = headline_scenario, headline_semantics = headline_semantics, headline_constraint = headline_constraint,
               strategic_scope = scope_mode, scope_techs = scope_techs, trade_year = inputs$meta$trade_year,
               taxonomy = input_taxonomy, dictionary_scope = aib_or(inputs$meta$dictionary_scope, NA_character_), config = cfg,

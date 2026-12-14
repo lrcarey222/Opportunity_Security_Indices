@@ -28,9 +28,11 @@ import type { PostureCell, PostureCore, PostureDetail } from './contract.ts';
 import { MEASURE_PLAIN, TERMS } from '../content/vocabulary.ts';
 import { cellKey, score100 } from './derive.ts';
 import {
+  DEPLOY_CASE_COLOR, deployCaseParts, deployCaseWords,
   ALIGNMENT_LABEL, borderlineWords, EVIDENCE_LABEL, FENCE_LABEL, fenceChoiceWord, flagWords, nodeFence, nodeFill, NOT_ASSESSED_BORDER, RATIONALE_LABEL, stageDisplay,
   stageShort, VERB_LABEL, VERB_OUTLINE, verbOf,
 } from './grammar.ts';
+import { networkOf, partnerLead, partnerLeadWords } from './partnerEligibility.ts';
 import { Swatch } from './PostureLegend.tsx';
 import { detailByKey } from './sections.ts';
 import { mixedFill, mixedYards, partChoiceWords, partsFenceWords, partsMixed, rollupWords, rollupYards, showsLargeYard, stepParts, type StepPart } from './yards.ts';
@@ -65,6 +67,8 @@ export function cellLabel(c: PostureCell, parts: readonly StepPart[] = []): stri
   if (c.posture === 'S' && c.rationale) bits.push(RATIONALE_LABEL[c.rationale]);
   if (parts.length) bits.push(partsFenceWords(parts, MAX_TIP_PARTS));
   else if (mixedYards(c)) bits.push((rollupWords(c) ?? '').replace(/^Mixed: /, 'mixed yards: '));
+  const caseW = deployCaseWords(c.deployCase);
+  if (caseW) bits.push(`deployment case: ${caseW}`);
   if (c.need !== null) bits.push(`${NEED_WORD[c.needType].toLowerCase()} ${score100(c.need)}`);
   if (c.prize !== null) bits.push(`prize ${score100(c.prize)}`);
   if (c.cp !== null) bits.push(`position ${score100(c.cp)}`);
@@ -135,7 +139,7 @@ function useTipPlace(anchor: HTMLElement | null, tip: React.RefObject<HTMLDivEle
   return pos;
 }
 
-function Tip({ c, partnerName, parts, anchor, id }: { c: PostureCell; partnerName: string | null; parts: readonly StepPart[]; anchor: HTMLElement | null; id: string }) {
+function Tip({ c, partnerWords, parts, anchor, id }: { c: PostureCell; partnerWords: string | null; parts: readonly StepPart[]; anchor: HTMLElement | null; id: string }) {
   const v = verbOf(c);
   const fence = nodeFence(v, c.stage);
   const ref = useRef<HTMLDivElement>(null);
@@ -160,6 +164,14 @@ function Tip({ c, partnerName, parts, anchor, id }: { c: PostureCell; partnerNam
         {fence && <span>· {FENCE_LABEL[fence]}</span>}
       </p>
       {c.posture === 'S' && c.rationale && <p>{RATIONALE_LABEL[c.rationale]}</p>}
+      {deployCaseParts(c.deployCase).length > 0 && (
+        <p className="mt-1 flex items-center gap-1.5" data-testid="strategy-map-tip-case">
+          <CaseStrip parts={deployCaseParts(c.deployCase)} width={16} />
+          <span>
+            Case: <span className="text-paper">{deployCaseWords(c.deployCase)}</span>
+          </span>
+        </p>
+      )}
       {lead && parts.length > 0 && <TipParts parts={parts} lead />}
       {!parts.length && mixedYards(c) && (
         <p className="mt-1 text-paper" data-testid="strategy-map-tip-yards">
@@ -176,11 +188,22 @@ function Tip({ c, partnerName, parts, anchor, id }: { c: PostureCell; partnerNam
       )}
       {c.alignment && <p>Policy: {ALIGNMENT_LABEL[c.alignment]}</p>}
       {c.evidence && <p>Evidence: {EVIDENCE_LABEL[c.evidence]}</p>}
-      {c.mode === 'partner' && <p>{c.partnerGap ? 'No credible allied solution yet' : `${TERMS.bestPlacedPartner}: ${partnerName ?? '—'}`}</p>}
+      {c.mode === 'partner' && <p>{partnerWords ?? `${TERMS.bestPlacedPartner}: —`}</p>}
       {c.borderline && <p className="text-signal">Borderline on {borderlineWords(c.borderline)}</p>}
       {c.flag && <p className="text-signal">{flagWords(c.flag)}</p>}
       {!lead && parts.length > 0 && <TipParts parts={parts} lead={false} />}
     </div>
+  );
+}
+
+/** The deployment case as a strip of one or two colour segments (the map cell's foot, the tooltip, the legend). */
+export function CaseStrip({ parts, width, height = 6 }: { parts: readonly string[]; width?: number; height?: number }) {
+  return (
+    <span aria-hidden="true" className="inline-flex shrink-0 gap-[2px]" style={{ width, height }} data-testid="case-strip">
+      {parts.map((p) => (
+        <span key={p} className="flex-1 rounded-[1px]" style={{ background: DEPLOY_CASE_COLOR[p as keyof typeof DEPLOY_CASE_COLOR] }} data-case-part={p} />
+      ))}
+    </span>
   );
 }
 
@@ -207,10 +230,17 @@ export interface PostureMatrixProps {
 export function PostureMatrix({ core, cells, selected, onSelect, names = {}, detail = null }: PostureMatrixProps) {
   const byKey = useMemo(() => new Map(cells.map((c) => [cellKey(c.tech, c.stage), c])), [cells]);
   // the parts of each step with layers, from the economy's detail (none until it is in)
-  const partsByKey = useMemo(() => {
-    const d = detailByKey(detail);
-    return new Map(cells.map((c) => [cellKey(c.tech, c.stage), stepParts(core.meta, c, d.get(cellKey(c.tech, c.stage)) ?? null)]));
-  }, [cells, detail, core.meta]);
+  const dByKey = useMemo(() => detailByKey(detail), [detail]);
+  const partsByKey = useMemo(
+    () => new Map(cells.map((c) => [cellKey(c.tech, c.stage), stepParts(core.meta, c, dByKey.get(cellKey(c.tech, c.stage)) ?? null)])),
+    [cells, dByKey, core.meta],
+  );
+  // a Partner step's lead: only a trusted-network member is named as a partner (partnerEligibility.ts)
+  const net = networkOf(core.countries);
+  const partnerWordsOf = (c: PostureCell): string | null => {
+    const d = dByKey.get(cellKey(c.tech, c.stage)) ?? null;
+    return partnerLeadWords(partnerLead(d ? d.partners : null, c.partner1, !!(c.partnerGap || d?.partnerGap), net), names);
+  };
   const [hover, setHover] = useState<{ key: string; el: HTMLElement } | null>(null);
   const helperId = useId();
   const tipId = useId();
@@ -318,7 +348,21 @@ export function PostureMatrix({ core, cells, selected, onSelect, names = {}, det
                       data-mixed={split ? 'true' : undefined}
                       data-parts={parts.length || undefined}
                     />
-                    {shown && hover && <Tip c={c} partnerName={c.partner1 ? (names[c.partner1] ?? c.partner1) : null} parts={parts} anchor={hover.el} id={tipId} />}
+                    {isDep && deployCaseParts(c.deployCase).length > 0 && (
+                      // the deployment case: a strip along the cell's foot, ringed in the card colour so it reads on any fill
+                      <span
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-x-[4px] bottom-[4px] flex h-[5px] gap-[2px] rounded-[2px]"
+                        style={{ boxShadow: '0 0 0 2px #1f2937', background: '#1f2937' }}
+                        data-testid="map-case"
+                        data-case={c.deployCase ?? undefined}
+                      >
+                        {deployCaseParts(c.deployCase).map((p) => (
+                          <span key={p} className="flex-1 rounded-[1px]" style={{ background: DEPLOY_CASE_COLOR[p] }} data-case-part={p} />
+                        ))}
+                      </span>
+                    )}
+                    {shown && hover && <Tip c={c} partnerWords={partnerWordsOf(c)} parts={parts} anchor={hover.el} id={tipId} />}
                   </span>
                 );
               }

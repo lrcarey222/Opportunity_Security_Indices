@@ -32,13 +32,14 @@ import { TableView, type Col } from '../../components/TableView.tsx';
 import { EmptyState, FilterRow, PageHead, Select } from '../../components/ui.tsx';
 import { MODULE_QUESTION, ROLES_FRAMING, TERMS } from '../../content/vocabulary.ts';
 import { useTitle } from '../../shell/title.ts';
+import { TrustedNetworkControl } from '../../posture/TrustedNetworkControl.tsx';
 import { PAGE, useAibCtx } from '../AibLayout.tsx';
 import { ScenarioTag } from '../charts/ScenarioCompare.tsx';
-import { scenarioNamesOf } from '../contract.ts';
+import { tradeWhen, scenarioNamesOf } from '../contract.ts';
 import { plural } from '../derive/format.ts';
 import { strategicScopeShort } from '../derive/settings.ts';
 import {
-  countryRoleMatrix, decoupledEconomy, everyShock, everyShockLabel, fmtPts, MATRIX_ROLES, roleChanges, roleHolders, roleNamedWords, ROLE_FLOOR, ROLE_READING,
+  countryRoleMatrix, decoupledEconomy, trustedOf, everyShock, everyShockLabel, fmtPts, MATRIX_ROLES, roleChanges, roleHolders, roleNamedWords, ROLE_FLOOR, ROLE_READING,
   scenarioRoleSource, type CountryRoles, type MatrixRole, type RoleCell,
 } from '../derive/network.ts';
 import { runMetaOf, scenarioCaveat, scenarioCsvFields, scenarioFileTag, scenarioInfo, scenarioShockLabel } from '../derive/scenarios.ts';
@@ -74,7 +75,9 @@ export default function AibRolesView() {
     () => ({ ...(today.doc ? scenarioNamesOf(today.doc) : {}), ...(scenario === 'managed' && mi.doc ? scenarioNamesOf(mi.doc) : {}), ...names }),
     [today.doc, scenario, mi.doc, names],
   );
-  const rows = useMemo(() => (src ? countryRoleMatrix(doc, nm, src) : []), [doc, nm, src]);
+  // only trusted-network economies hold a role (2026-11-23)
+  const trusted = useMemo(() => trustedOf(doc), [doc]);
+  const rows = useMemo(() => (src ? countryRoleMatrix(doc, nm, src, trusted) : []), [doc, nm, src, trusted]);
   const [show, setShow] = useState<MatrixRole | ''>('');
   const shown = useMemo(() => (show ? roleHolders(rows, show) : rows), [rows, show]);
   const target = loc.hash.startsWith('#role-') ? loc.hash.slice(6).toUpperCase() : null;
@@ -95,8 +98,8 @@ export default function AibRolesView() {
   const everyHeader = hasScenarios ? label.header : 'every stress test';
   const removed = useMemo(() => (scenario === 'decoupling' ? decoupledEconomy(meta, names) : null), [scenario, meta, names]);
   const changes = useMemo(
-    () => (src && today.doc?.network ? roleChanges({ scenario, today: today.doc.network, network: src.network, nodes: doc.nodes, names: nm, removed }) : null),
-    [src, today.doc, scenario, doc.nodes, nm, removed],
+    () => (src && today.doc?.network ? roleChanges({ scenario, today: today.doc.network, network: src.network, nodes: doc.nodes, names: nm, removed, trusted }) : null),
+    [src, today.doc, scenario, doc.nodes, nm, removed, trusted],
   );
 
   // follow #role-ISO3 (from a Country profile or a compact page)
@@ -233,6 +236,7 @@ export default function AibRolesView() {
             : `For each country, the roles it plays in the network of trade and investment relationships the analysis selects ${hasScenarios ? under : 'after the disruption'}, and the Sectoral Compacts it joins${hasScenarios ? ', set against trade as it is today' : ''}. `}
           {ROLES_FRAMING.derived} They are not a ranking or a score.
         </p>
+        <TrustedNetworkControl className="mt-3" />
       </PageHead>
       <div className="space-y-10">
         {strategic && (
@@ -334,7 +338,7 @@ export default function AibRolesView() {
                 What changes from today
               </h2>
               <p className="text-[0.9375rem] leading-relaxed text-paper-dim">
-                Today&apos;s network is the trade as it is ({meta.tradeYear}): who supplies whom, before any disruption. {info.label}&apos;s network is the trade and new capacity it adds or
+                Today&apos;s network is the trade as it is ({tradeWhen(meta)}): who supplies whom, before any disruption. {info.label}&apos;s network is the trade and new capacity it adds or
                 redirects to replace the supply {scenario === 'managed' ? 'held above each step’s cap' : 'it removes'}. The two measure different things, so they stand side by side, each on its own
                 scale. {scenarioCaveat(meta)}
               </p>

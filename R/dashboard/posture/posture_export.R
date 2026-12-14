@@ -137,6 +137,24 @@ posture_evidence_word <- function(x) {
            weak = "weak")[as.character(x)])
 }
 
+# The four deployment cases of one cell row as the compact detail string (see the need block): NULL where the
+# row has no case status at all.
+posture_case_string <- function(r) {
+  cs <- c("security", "climate", "demand", "integration")
+  get <- function(n) if (n %in% names(r) && length(r[[n]]) && !is.na(r[[n]])) r[[n]] else NULL
+  parts <- vapply(cs, function(k) {
+    st <- get(paste0("dn_case_", k, "_status"))
+    if (is.null(st)) return("")
+    if (st == "assessed") {
+      v <- get(paste0("dn_case_", k))
+      if (is.null(v)) return("na")
+      return(paste0(round(100 * as.numeric(v)), if (isFALSE(as.logical(get(paste0("dn_case_", k, "_material"))))) "*" else ""))
+    }
+    unname(c(not_assessed = "na", not_measured = "nm", not_applicable = "x")[st] %||% "")
+  }, character(1))
+  if (all(parts == "")) NULL else paste(parts, collapse = ";")
+}
+
 # The relevant Need of a cell: supply_chain_need at the producing stages, deployment_need at Deployment.
 posture_need <- function(x) {
   dn <- if ("deployment_need" %in% names(x)) x$deployment_need else rep(NA_real_, nrow(x))
@@ -157,6 +175,9 @@ posture_check_invariants <- function(x) {
     secure_or_unassessed_with_mode = sum(p %in% c("secure", "not_assessed") & (!is.na(m) | !is.na(dm))),
     compete_at_deployment = sum(p %in% "compete" & dep),
     accelerate_off_deployment = sum(dm %in% "accelerate" & !dep),
+    # the deployment case tag only on Deploy cells at Deployment (decision_engine.R deploy_case)
+    deploy_case_off_deployment = if ("deploy_case" %in% names(x)) sum(!is.na(x$deploy_case) & !(p %in% "deploy" & dep)) else 0L,
+    watch_kind_off_deployment_watch = if ("watch_kind" %in% names(x)) sum(!is.na(x$watch_kind) & !(dm %in% "watch" & dep)) else 0L,
     unknown_posture = sum(!p %in% names(POSTURE_CODE))
   )
   if (any(bad > 0)) stop("posture bundle: cells break the framework invariants: ",
@@ -178,9 +199,12 @@ posture_family_scenarios <- function(x) {
 # The core document. tbl: strategic_position_tbl (scripts/26). division: strategic_aib_division_tbl.
 # countries: iso3, name, tier (coalition tier: core / partner / none). cfg: config/strategic_position.yml
 # (headline_techs, decision_framework thresholds, node_phrases). stage_display: named character, stage id ->
-# display name (config/supply_chain_stages.yml labels).
+# display name (config/supply_chain_stages.yml labels). treat_as_allied: config/aib_strategic_layer.yml
+# allied.treat_as_allied, the economies outside the core / partner tiers that are treated as allied; with it,
+# aib_header.members counts the trusted network (2026-11-25, user decision: "allied" is one set, the 64
+# economies), and aib_header.allied_members the economies it adds. Default none: members are the two tiers.
 posture_core_doc <- function(tbl, division, countries, cfg, created, git_commit = NA_character_, momentum_band = 0.1,
-                             stage_display = NULL, layers = NULL) {
+                             stage_display = NULL, layers = NULL, treat_as_allied = character()) {
   techs <- unlist(cfg$headline_techs %||% sort(unique(tbl$tech)))
   stages <- SUPPLY_CHAIN_STAGES
   x <- tbl[!is.na(tbl$strategic_posture) & tbl$tech %in% techs, , drop = FALSE]
@@ -200,6 +224,10 @@ posture_core_doc <- function(tbl, division, countries, cfg, created, git_commit 
     p = unname(POSTURE_CODE[x$strategic_posture]),
     m = col("compete_mode"),
     dm = col("deploy_mode"),
+    # the deployment case tag (security / climate / demand / integration, two joined by "+", or none); Deployment only
+    dc = col("deploy_case"),
+    # the kind of deployment Watch is on the detail only (watch_kind and its watch reason): the core is at its
+    # 2.4 MiB budget (2026-11-17); cells.wk stays optional in the contract
     need = posture_r3(posture_need(x)),
     prize = posture_r3(col(posture_prize_col(x))),
     cp = posture_r3(col("cp_contender_pct")),
@@ -227,7 +255,9 @@ posture_core_doc <- function(tbl, division, countries, cfg, created, git_commit 
   cells <- lapply(cells, function(v) I(unname(v)))
   div <- division[division$tech %in% techs, , drop = FALSE]
   dcol <- function(n) if (n %in% names(div)) div[[n]] else rep(NA, nrow(div))
-  members <- countries$iso3[countries$tier %in% c("core", "partner")]
+  tier_members <- countries$iso3[countries$tier %in% c("core", "partner")]
+  allied_extra <- setdiff(unique(toupper(as.character(unlist(treat_as_allied)))), c(tier_members, NA_character_, ""))
+  members <- c(tier_members, allied_extra)
   priority <- div$partner_demand + div$secure_demand > 0
   covered <- !div$aib_gap %in% c("no_trusted_supplier", "single_point_of_failure")
   sd <- stage_display %||% stats::setNames(stages, stages)
@@ -246,7 +276,8 @@ posture_core_doc <- function(tbl, division, countries, cfg, created, git_commit 
       momentum_through = posture_through(col("trade_momentum_period")),
       momentum_band = momentum_band,
       thresholds = list(need = df$need_threshold %||% 0.67, prize = df$prize_threshold %||% 0.6, cp = df$cp_preserve_pct %||% 0.75,
-                        deployment = df$deployment_threshold %||% 0.6, borderline_band = df$borderline_band %||% 0.05),
+                        deployment = df$deployment_threshold %||% 0.6, borderline_band = df$borderline_band %||% 0.05,
+                        cp_strict = isTRUE(df$cp_preserve_strict)),
       # what cells.prize holds: strategic_value (strategic_industrial_value) or market (industrial_opportunity)
       prize_measure = posture_prize_measure(x),
       yard_codes = as.list(POSTURE_YARD_CODE),
@@ -276,6 +307,8 @@ posture_core_doc <- function(tbl, division, countries, cfg, created, git_commit 
     ),
     aib_header = list(
       core_members = sum(countries$tier %in% "core"),
+      partner_members = sum(countries$tier %in% "partner"),
+      allied_members = length(allied_extra),
       members = length(members),
       priority_nodes = sum(priority),
       covered_share = if (any(priority)) round(mean(covered[priority]), 3) else NA_real_,
@@ -348,8 +381,9 @@ posture_commit_stamp <- function(sha, porcelain = character()) {
   if (any(nzchar(trimws(porcelain)))) paste0(sha[1], "-dirty") else sha[1]
 }
 
-# One country's drawer document (schema 2): per cell, the five questions' evidence.
-posture_detail_doc <- function(tbl, iso3, cfg, created, yf_nodes = NULL) {
+# One country's drawer document (schema 2): per cell, the five questions' evidence. git_commit: the export's
+# commit stamp (posture_commit_stamp(); the manifest and core carry the same one), null when unknown.
+posture_detail_doc <- function(tbl, iso3, cfg, created, yf_nodes = NULL, git_commit = NA_character_) {
   techs <- unlist(cfg$headline_techs %||% sort(unique(tbl$tech)))
   # the node-level large-yard case the core carries (pass it in when writing many documents)
   if (is.null(yf_nodes) && "large_yard_case" %in% names(tbl)) yf_nodes <- posture_yf_node_rows(tbl[tbl$tech %in% techs, , drop = FALSE])
@@ -364,8 +398,19 @@ posture_detail_doc <- function(tbl, iso3, cfg, created, yf_nodes = NULL) {
                                         note = g(r, paste0(n, "_note")) %||% g(r, paste0(n, "_measures"))))
     if (is.null(v) && is.null(out$basis)) NULL else out
   }
+  # The latest 12 months of trade blended into the cell's import exposure (scripts/26 current_trade): where the
+  # measurement came from, its window end (YYYYMM), the weight, China's and the coercive suppliers' import
+  # shares in the base year and the latest window, and current_trade_flag. NULL for a cell left on the base year.
+  current_trade <- function(r) {
+    if (!identical(g(r, "exposure_basis"), "blend")) return(NULL)
+    Filter(Negate(is.null), list(
+      source = g(r, "exposure_current_source"), window_end = g(r, "exposure_window_end"), weight = num(r, "exposure_weight"),
+      china_share_base = num(r, "china_share_base"), china_share_latest = num(r, "china_share_t12m"),
+      coercive_share_base = num(r, "coercive_import_share_base"), coercive_share_latest = num(r, "coercive_import_share_t12m"),
+      flag = g(r, "current_trade_flag")))
+  }
   cp_fams <- c("export_position", "export_position_structural", "production_position", "manufacturing_capacity", "investment_position",
-               "cost_position", "resource_endowment", "deployment_scale")
+               "innovation_position", "cost_position", "resource_endowment", "deployment_scale")
   cells <- lapply(seq_len(nrow(x)), function(i) {
     r <- x[i, , drop = FALSE]
     dep <- r$supply_chain == "Deployment"
@@ -388,7 +433,16 @@ posture_detail_doc <- function(tbl, iso3, cfg, created, yf_nodes = NULL) {
         value = num(r, "dn_climate_aligned"), scenario = "climate_aligned", basis = g(r, "dn_climate_aligned_basis"),
         note = "World 2035, Net Zero vs Current Policies", unit = "ratio_vs_current_policies")) else NULL,
       dn_families_observed = num(r, "dn_families_observed"), dn_confidence = g(r, "dn_confidence"),
-      deployment_trend = g(r, "deployment_trend")
+      deployment_trend = g(r, "deployment_trend"),
+      # the deployment case tag and its three cases (deployment_need.R dn_cases(); descriptive, never the choice)
+      # the case statuses below carry the basis and the unassessed cases, and the watch reasons the kind of Watch
+      # (detail.ts derives them): the posture bundle is at its 2.4 MiB budget (2026-11-17)
+      deploy_case = g(r, "deploy_case"),
+      # the four cases as one compact string, security;climate;demand;integration (posture_case_string): the
+      # percentile x 100 with "*" where it is not material, "na" not assessed, "nm" not measured for the
+      # technology, "x" not applicable, empty where absent. A list of objects cost 59 KB gzipped over the
+      # 214 drawers; detail.ts reads both forms
+      dn_cases = posture_case_string(r)
     ) else list(
       import_dependence = num(r, "sn_import_dependence"), import_hhi = num(r, "sn_supplier_concentration"),
       china_bloc = num(r, "sn_risky_supplier_exposure"), trusted_alternatives = num(r, "sn_trusted_alternatives"),
@@ -399,7 +453,8 @@ posture_detail_doc <- function(tbl, iso3, cfg, created, yf_nodes = NULL) {
       coercive_top_share = num(r, "coercive_top_share"), coercive_import_share = num(r, "coercive_import_share"),
       substitutability = g(r, "substitutability"), reconstitution_time = g(r, "reconstitution_time"),
       stockpile = if (identical(g(r, "stockpile"), "Unknown")) NULL else g(r, "stockpile"),
-      systemic_essentiality = g(r, "systemic_essentiality"), operational_control = g(r, "digitally_active")
+      systemic_essentiality = g(r, "systemic_essentiality"), operational_control = g(r, "digitally_active"),
+      current_trade = current_trade(r)
     )
     # the strategic-value families that do not depend on the country (commons, option, cap) are in the core's
     # yf_nodes; the detail keeps what does: the value the choice read and the market prize
@@ -480,6 +535,6 @@ posture_detail_doc <- function(tbl, iso3, cfg, created, yf_nodes = NULL) {
     if (!length(out$trade)) out$trade <- NULL
     Filter(Negate(is.null), out)
   })
-  list(schema = POSTURE_SCHEMA, schema_version = POSTURE_SCHEMA_VERSION, created = created, iso3 = iso3,
-       country = x$Country[1], cells = cells)
+  list(schema = POSTURE_SCHEMA, schema_version = POSTURE_SCHEMA_VERSION, created = created, git_commit = git_commit,
+       iso3 = iso3, country = x$Country[1], cells = cells)
 }

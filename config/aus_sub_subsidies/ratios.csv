@@ -1,0 +1,4 @@
+agency_regex,instrument,subsidy_ratio,basis
+*,loan,0.2,State concessional loans (default; aus_sub ratios_evidence.md)
+*,equity,0.2,State equity in state-owned energy companies (default)
+*,guarantee,0,Guarantees at 0% unless called

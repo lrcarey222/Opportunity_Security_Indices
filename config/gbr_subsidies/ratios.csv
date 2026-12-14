@@ -1,0 +1,7 @@
+agency_regex,instrument,subsidy_ratio,basis
+BEIS / DESNZ,loan,0.15,"Heat Networks Investment Project loans: about 15% below market (placeholder, verify)"
+National Wealth Fund|UK Infrastructure Bank|UKIB,loan,0,"NWF / UKIB loans on normal commercial terms (NWF 2025-26 accounts; auditor tested for below-market loans)"
+*,equity,0,"Government, NWF, UKIB and Great British Energy equity alongside private investors on market terms (DESNZ value-for-money: price taker)"
+*,guarantee,0,"UKEF and NWF guarantees priced at market / OECD premiums"
+*,loan,0,"Government-backed loans on commercial terms unless stated (e.g. GBE Pentland at a fixed 8%)"
+*,convertible_note,0,"NWF repayable instrument on commercial terms"

@@ -1,0 +1,30 @@
+tech_id,label,neis_tech
+batteries,Batteries,Batteries
+electric_vehicles,Electric vehicles,Electric Vehicles
+solar,Solar PV,Solar
+wind,Wind,Wind
+electric_grid,Grid equipment and electrical infrastructure,Electric Grid
+nuclear,Nuclear,Nuclear
+geothermal,Geothermal,Geothermal
+green_hydrogen,Hydrogen,Green Hydrogen
+oil,Oil,Oil
+gas,Natural gas,Gas
+coal,Coal,Coal
+critical_minerals,Critical minerals (general),
+rare_earths,Rare earths and permanent magnets,Electric Vehicles
+semiconductors,Semiconductors,
+shipbuilding,Shipbuilding,
+steel,Steel,
+aluminium,Aluminium,
+chemicals,Chemicals,
+automotive,Automotive (conventional),
+heavy_industry,Heavy and chemical industry (bundle),
+pharmaceuticals_vaccines,Pharmaceuticals and vaccines,
+aerospace_defence,Aerospace and defence,
+machinery,Machinery and equipment,
+electronics,Electronics,
+textiles,Textiles and apparel,
+agriculture,Agriculture,
+manufacturing_general,Manufacturing (general / cross-industry),
+economy_wide,Economy-wide,
+clean_energy_general,Clean energy (general),

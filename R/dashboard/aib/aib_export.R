@@ -236,6 +236,9 @@ aib_dash_nodes <- function(res, legacy_cells = NULL) {
       quality = if (nrow(qq)) qq$data_quality[1] else NA_character_,
       flags = if (nrow(qq) && !is.na(qq$flags[1]) && nzchar(qq$flags[1])) aib_dash_split(qq$flags[1], "; ") else aib_dash_arr(character()),
       exposure = aib_dash_round(r$shock_exposure),
+      # the exposure the class rests on where it is not the trade exposure (exposure measured on production, NEIS 2026-12-10)
+      classificationExposure = aib_dash_round(dplyr::coalesce(as.numeric(aib_dash_col(r, "classification_exposure")), r$shock_exposure)),
+      exposureBasis = aib_dash_chr(dplyr::coalesce(as.character(aib_dash_col(r, "exposure_basis")), if (is.na(r$shock_exposure)) NA_character_ else "trade")),
       static = aib_dash_round(r$static_coverage),
       existing = aib_dash_round(r$existing_coverage),
       optimized = aib_dash_round(r$optimized_coverage),
@@ -981,6 +984,11 @@ aib_dash_strategic <- function(st, gate_labels = NULL) {
          active = aib_dash_arr(sids[vapply(sids, function(s) isTRUE(w[[paste0("active_", s)]]), logical(1))]))
   })
   mt <- st$metrics
+  # 2026-11-23 (roles: non_allied_roles false): a non-allied major supplier holds no role, so it is not listed
+  # among the strategic countries (an economy is listed when allied or when it holds role rows; a layer built
+  # with non_allied_roles true keeps its non-allied suppliers). Its supply stays in the division of labour, the
+  # workstreams' external dependencies and the nodes' supplier lists.
+  mt <- mt[mt$allied %in% TRUE | mt$iso3 %in% st$roles$iso3, , drop = FALSE]
   narr <- st$narratives
   slot_names <- c(headline = "slot_headline", secondary = "slot_secondary", firstOn = "slot_first_on", contributes = "slot_contributes",
                   focus = "slot_focus", needs = "slot_needs", dependency = "slot_dependency", compacts = "slot_compacts",
@@ -1068,4 +1076,14 @@ aib_dash_strategic_codes <- function(s) {
                                                                                        unlist(x$buildHostsNonAllied),
                                                                                        unlist(x$coalition), unlist(x$buildHosts),
                                                                                        unlist(lapply(x$nodes, `[[`, 4)))))))))
+}
+
+# The export's provenance (2026-11-21): when scripts/84 wrote the bundle (created, ISO 8601 UTC) and the commit
+# stamp of the code that wrote it (git_commit: scripts/utils/git_stamp.R, "-dirty" when R/, scripts/ or config/
+# had uncommitted changes; NA, written as null, when unknown). scripts/84 adds both to the main document's meta
+# and to the manifest (contract.ts AibMeta / AibManifest, optional fields).
+aib_dash_provenance <- function(x, created, git_commit = NA_character_) {
+  x$created <- created
+  x$git_commit <- if (is.null(git_commit) || !length(git_commit) || is.na(git_commit[1]) || !nzchar(git_commit[1])) NA_character_ else as.character(git_commit[1])
+  x
 }

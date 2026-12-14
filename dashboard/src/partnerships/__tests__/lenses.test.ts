@@ -47,16 +47,40 @@ describe('Today and OSI helpers (synthetic ties chunk)', () => {
     expect(alignmentWords(null)).toBe('UN votes not in the data');
   });
 
-  it('the coalition: core members first, then partners; tiers in words', () => {
+  it('U.S. FTAs: shared between the United States and each partner only; listed as partners of the United States', () => {
+    const fta = { ...ties, agreements: [...ties.agreements, { iso3: 'KOR', agreement: 'U.S. FTA' }, { iso3: 'AUS', agreement: 'U.S. FTA' }] };
+    expect(agreementTies(fta, 'USA').map((r) => [r.iso3, r.agreements])).toEqual([
+      ['JPN', ['IPEF', 'MSP']],
+      ['AUS', ['U.S. FTA']],
+      ['IND', ['IPEF']],
+      ['KOR', ['U.S. FTA']],
+    ]);
+    // Korea's ties: the United States, not Australia
+    expect(agreementTies(fta, 'KOR').map((r) => [r.iso3, r.agreements])).toEqual([['USA', ['U.S. FTA']]]);
+    // the hub counts even without a row of its own
+    const only = { ...ties, agreements: [{ iso3: 'KOR', agreement: 'U.S. FTA' }, { iso3: 'AUS', agreement: 'U.S. FTA' }] };
+    expect(agreementTies(only, 'AUS').map((r) => r.iso3)).toEqual(['USA']);
+    expect(agreementTies(only, 'USA').map((r) => r.iso3)).toEqual(['AUS', 'KOR']);
+    expect(agreementList(fta)).toEqual([
+      { agreement: 'IPEF', members: ['IND', 'JPN', 'USA'] },
+      { agreement: 'MSP', members: ['JPN', 'USA'] },
+      { agreement: 'U.S. FTA', members: ['AUS', 'KOR'], hub: 'USA' },
+    ]);
+  });
+
+  it('the trusted network: core members first, then partners, then the economies treated as allied; tiers in words', () => {
     const c = coalitionOf([
       { iso3: 'ZZZ', name: 'Zembla', tier: 'none' },
+      { iso3: 'TWN', name: 'Taiwan', tier: 'none' },
       { iso3: 'BBB', name: 'Borduria', tier: 'partner' },
       { iso3: 'CCC', name: 'Carpania', tier: 'core' },
       { iso3: 'AAA', name: 'Avalon', tier: 'core' },
     ]);
-    expect(c.map((x) => x.iso3)).toEqual(['AAA', 'CCC', 'BBB']);
-    expect(tierWords('core')).toBe('a core member of the allied coalition');
-    expect(tierWords('none')).toBe('outside the allied coalition');
+    expect(c.map((x) => x.iso3)).toEqual(['AAA', 'CCC', 'BBB', 'TWN']);
+    expect(c.find((x) => x.iso3 === 'TWN')?.tier).toBe('allied');
+    expect(tierWords('core')).toBe('a core member of the trusted network');
+    expect(tierWords('none')).toBe('outside the trusted network');
+    expect(tierWords('none', 'TWN')).toBe('in the trusted network (treated as allied)');
   });
 });
 

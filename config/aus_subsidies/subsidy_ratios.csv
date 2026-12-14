@@ -1,0 +1,13 @@
+agency,instrument,subsidy_ratio,basis,source
+*,grant,1,"Grants count at their full value when awarded (CEEPR RC-2026-10, appendix).",CEEPR RC-2026-10
+*,production_payment_paid,1,"Production- or revenue-contingent contracts count at what had been paid, at full value; ceilings are not counted.",CEEPR RC-2026-10
+*,tax_credit,1,"Tax incentives count at their published or estimated cost.",CEEPR RC-2026-10
+Export Finance Australia,loan,0.011,"Initial valuation adjustment EFA records when it lends below market (EFA Annual Report 2022-23, notes 7-8), as used by CEEPR.",CEEPR RC-2026-10 fn 3; EFA Annual Report 2022-23
+Northern Australia Infrastructure Facility,loan,0.18,"Ratio CEEPR derives from NAIF's reported concessional discounts and contractual commitments.",CEEPR RC-2026-10 appendix
+National Reconstruction Fund Corporation,convertible_note,0.134,"CEEPR's estimate for the Arafura convertible note (below-market valuation method of Deese, Khan and Reese 2026); applied to other NRFC notes until a record-specific estimate exists.",CEEPR RC-2026-10 fn 3
+National Reconstruction Fund Corporation,loan,0.134,"No published NRFC valuation; CEEPR's note ratio used as a placeholder (verify).",assumption
+National Reconstruction Fund Corporation,equity,0.134,"No published NRFC valuation; CEEPR's note ratio used as a placeholder (verify).",assumption
+Clean Energy Finance Corporation,loan,,"Set from CEFC annual-report concessionality once sourced; until then CEFC loans carry no subsidy value and are flagged.",to source
+Clean Energy Finance Corporation,equity,0,"CEFC equity is invested on commercial terms (CEFC Act benchmark return); counted at zero unless priced below market.",CEEPR rule: equity at or above market excluded
+*,guarantee,,"No Australian portfolio ratio; record-specific estimate required.",to source
+*,offtake,,"Strategic-reserve offtake: subsidy is the price paid above market; zero until contracts are paid.",to source

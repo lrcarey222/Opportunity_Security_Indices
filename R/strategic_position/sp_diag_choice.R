@@ -103,7 +103,7 @@ sp_diag_consistency_cells <- function(tbl) {
   )
   x$check <- why
   x[!is.na(why), intersect(c("Country", "tech", "supply_chain", "check", "strategic_choice", "supply_chain_need", "industrial_opportunity",
-                             "competitive_position_percentile", "cp_contender_pct", "cp_contender_basis", "home_share", "t3_capability_lo",
+                             "competitive_position_percentile", "cp_contender_pct", "cp_contender_basis", "home_share", "t3_capability_lo", "t3_capability_mid",
                              "pathway_credible", "pathway_basis", "legacy_quadrant_mode"), names(x)), drop = FALSE]
 }
 
@@ -202,8 +202,8 @@ sp_diag_pathway_summary <- function(tbl) {
 sp_diag_pathway_rules <- function(tbl, pathways, cfg = list()) {
   th <- sp_choice_thresholds(cfg)
   dep <- tbl$supply_chain == "Deployment"
-  hc <- sp_choice_high_cp(tbl$cp_contender_pct, tbl$cp_contender_basis, tbl$cp_is_contender, tbl$t3_capability_lo, th$cp, th$floor)
-  inp <- sp_choice_inputs(tbl, cfg)
+  hc <- sp_choice_high_cp_tbl(tbl, th)
+  inp <- sp_choice_apply_stored_leeway(tbl, sp_choice_inputs(tbl, cfg), th)
   verbs <- lapply(pathways, function(pw) {
     v <- sp_choice_rule(tbl$supply_chain, tbl$engine_posture %in% "secure", inp$need, inp$prize, hc, pw, inp$dn, th, inp$large, inp$capped)
     v[is.na(tbl$strategic_choice)] <- NA_character_
@@ -222,10 +222,10 @@ sp_diag_pathway_rules <- function(tbl, pathways, cfg = list()) {
 sp_diag_catch_up_capability <- function(tbl, pathways, cfg = list()) {
   th <- sp_choice_thresholds(cfg)
   dep <- tbl$supply_chain == "Deployment"
-  hc <- sp_choice_high_cp(tbl$cp_contender_pct, tbl$cp_contender_basis, tbl$cp_is_contender, tbl$t3_capability_lo, th$cp, th$floor)
+  hc <- sp_choice_high_cp_tbl(tbl, th)
   bands <- function(v, cu) c(eq_0 = sum(cu & v %in% 0), lt_0.10 = sum(cu & !is.na(v) & v < 0.10), lt_0.25 = sum(cu & !is.na(v) & v < 0.25),
                              na = sum(cu & is.na(v)))
-  inp <- sp_choice_inputs(tbl, cfg)
+  inp <- sp_choice_apply_stored_leeway(tbl, sp_choice_inputs(tbl, cfg), th)
   dplyr::bind_rows(lapply(names(pathways), function(r) {
     v <- sp_choice_rule(tbl$supply_chain, tbl$engine_posture %in% "secure", inp$need, inp$prize, hc, pathways[[r]], inp$dn, th, inp$large, inp$capped)
     cu <- v %in% "catch_up" & !is.na(tbl$strategic_choice)

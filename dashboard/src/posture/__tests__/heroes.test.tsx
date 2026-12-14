@@ -22,7 +22,7 @@ import { MAP_HELPER, MAX_TIP_PARTS, PostureMatrix } from '../PostureMatrix.tsx';
 import { SECTOR_POSTURE_TITLE, SectorPostureCard } from '../SectorPostureCard.tsx';
 import type { PostureDetail, Verb } from '../contract.ts';
 import { countryCells } from '../derive.ts';
-import { VERB_COLOR, VERB_LABEL, VERB_OUTLINE } from '../grammar.ts';
+import { DEPLOY_CASE_COLOR, VERB_COLOR, VERB_LABEL, VERB_OUTLINE } from '../grammar.ts';
 import { setPostureStore } from '../store.ts';
 import { YARD_AND_FENCE, YARD_DEFINITION } from '../../content/vocabulary.ts';
 import { fixtureCore, fixtureStore, withCell, withoutCell } from './fixture.ts';
@@ -280,7 +280,7 @@ describe('the Country Strategy Map', () => {
       "A cell's color is the country's choice for that step",
       'groups the colors by fence',
       'A cell split on the diagonal has parts behind different fences: hover over it, or tap it, to see which.',
-      'Hatched cells are not assessed.',
+      'Hatched cells are not assessed (not Watch).',
       'Select a cell for the evidence behind its choice.',
     ]) {
       expect(intro.textContent).toContain(bit);
@@ -435,7 +435,7 @@ describe('the Country Strategy Map', () => {
     const table = screen.getByRole('table', { name: 'Aland: choice by technology and stage' });
     expect(within(table).getAllByRole('columnheader').map((h) => h.textContent?.replace(/[▲▼]/g, ''))).toEqual([
       'Technology', 'Stage', 'Choice', 'Secure rationale', 'Yards (with its layers)', 'Need type', 'Need', 'Strategic Industrial Value', 'Market prize', 'Competitive Position', 'World supply share', 'Credible pathway',
-      'Policy alignment', 'Evidence', 'Trade momentum', 'First trusted partner', 'Borderline on', 'Consistency review',
+      'Policy alignment', 'Evidence', 'Trade momentum', 'First-ranked partner', 'Borderline on', 'Consistency review',
     ]);
     const rows = within(table).getAllByRole('row').slice(1) as HTMLTableRowElement[];
     expect(rows).toHaveLength(12);
@@ -460,7 +460,7 @@ describe('the Country Strategy Map', () => {
     expect(lines[0].split(',').slice(0, 8)).toEqual(['country', 'iso3', 'coalition_tier', 'technology', 'stage', 'stage_name', 'classified', 'posture']);
     expect(lines).toHaveLength(14);
     expect(lines[2]).toBe(
-      `Aland,AAA,core,Batteries,Refining,Refining & Processing,TRUE,Secure,,,Secure · High fence,Chokepoint risk,Supply-chain need,0.95,,0.4,0.4,Small yard,0.1,0.002,,Needs more attention,medium,Strong,high,,,,,,,${SOURCE},2026-10-29,abc1234`,
+      `Aland,AAA,core,Batteries,Refining,Refining & Processing,TRUE,Secure,,,,Secure · High fence,Chokepoint risk,Supply-chain need,0.95,,0.4,0.4,Small yard,0.1,0.002,,Needs more attention,medium,Strong,high,,,,,,,,${SOURCE},2026-10-29,abc1234`,
     );
     expect(lines[12].startsWith('Aland,AAA,core,Solar,Recovery,Recovery & Recycling,FALSE,,')).toBe(true);
   });
@@ -657,12 +657,12 @@ describe('the AIB division card (schema 2)', () => {
     expect(within(m).getByRole('button', { name: /^Solar Assembly: no allied holder/ }).getAttribute('data-gap')).toBe('no_trusted_supplier');
     const stats = screen.getByRole('list', { name: 'The allied base at a glance' });
     expect(within(stats).getAllByRole('listitem').map((li) => li.textContent)).toEqual([
-      'Core coalition members23 members in all',
-      'Priority steps with a credible trusted supplier and backup25%of 4 supply-chain steps coalition members rely on partners to supply or secure',
+      'Trusted network32 core members, 1 partner and 0 treated as allied: the economies whose demand the stress tests protect',
+      'Priority steps with a credible trusted supplier and backup25%of 4 supply-chain steps countries rely on partners to supply or secure',
       'Remaining allied gaps3priority steps that still have a gap',
     ]);
     const card = screen.getByTestId('aib-division-hero');
-    expect(card.textContent).not.toContain('Core coalition members');
+    expect(card.textContent).not.toContain('Trusted network3');
     expect(within(card).getByRole('heading', { level: 3 }).textContent).toBe(AIB_DIVISION_TITLE);
     fireEvent.click(node);
     expect(screen.getByTestId('aib-node-detail').textContent).toMatch(/Single point of failure .*also insufficient redundancy/);
@@ -724,7 +724,7 @@ describe('the AIB division card (schema 2)', () => {
     at('/', <AibDivisionCard headingLevel={2} stats />);
     const hero = await screen.findByTestId('aib-division-hero');
     expect(within(hero).getByRole('heading', { level: 2 }).textContent).toBe(AIB_DIVISION_TITLE);
-    expect(hero.textContent).toContain('Core coalition members');
+    expect(hero.textContent).toContain('Trusted network');
     expect(hero.textContent).toContain('25%');
   });
 });
@@ -1066,5 +1066,61 @@ describe('Yards & Fences on the Strategy Map and in the drawer (2026-10-30)', ()
     expect([...p.querySelectorAll('dt')][0].textContent?.trim()).toBe('Industrial Opportunity');
     expect(p.textContent).not.toMatch(/Strategic Industrial Value|Industrial commons|Future option|Market prize/);
     expect(screen.queryByTestId('legend-mixed')).toBeNull();
+  });
+});
+
+describe('the drawer: the deployment case beside Accelerate', () => {
+  beforeEach(() => setPostureStore(fixtureStore()));
+  afterEach(() => {
+    cleanup();
+    setPostureStore(null);
+  });
+  it('names the main case and each of the four cases (no measure for the technology says so)', async () => {
+    at('/', <PostureNodeDrawer iso3="AAA" selected="Batteries|Deployment" onClose={() => undefined} />);
+    const d = await screen.findByTestId('cell-drawer');
+    const row = async (k: string) => (await within(d).findByText(k)).nextElementSibling?.textContent;
+    expect(await row('Main case')).toBe('Climate and demand growth');
+    expect(await row('Case: energy security')).toBe('No measure for this technology yet');
+    expect(await row('Case: climate')).toMatch(/^82/);
+    expect(await row('Case: demand growth')).toMatch(/^78/);
+    expect(await row('Case: grid integration')).toMatch(/not material/);
+  });
+});
+
+describe('the Country Strategy Map: the deployment case strip', () => {
+  // the fixture core with cells.dc: Aland's Batteries Deployment (Accelerate) tagged climate+demand
+  const coreWithCase = () => {
+    const doc = fixtureCore();
+    const k = doc.cells as Record<string, unknown[]>;
+    const ti = ((doc.meta as Record<string, unknown>).techs as string[]).indexOf('Batteries');
+    const i = k.c.findIndex((_, j) => k.c[j] === 0 && k.t[j] === ti && k.s[j] === 4);
+    k.dc = k.p.map((_, j) => (j === i ? 'climate+demand' : null));
+    return doc;
+  };
+  afterEach(() => setPostureStore(fixtureStore()));
+
+  it('draws a strip of the case colours on the Deployment cell, names the case, and adds the legend row with counts', async () => {
+    setPostureStore(fixtureStore({ core: coreWithCase() }));
+    at('/', <CountryPostureCard iso3="AAA" name="Aland" />);
+    const m = await screen.findByTestId('posture-matrix');
+    const strips = within(m).getAllByTestId('map-case');
+    expect(strips).toHaveLength(1);
+    expect(strips[0].getAttribute('data-case')).toBe('climate+demand');
+    const segs = Array.from(strips[0].querySelectorAll('[data-case-part]')) as HTMLElement[];
+    expect(segs.map((x) => x.getAttribute('data-case-part'))).toEqual(['climate', 'demand']);
+    expect(segs.map((x) => cssHex(x.style.background))).toEqual([DEPLOY_CASE_COLOR.climate, DEPLOY_CASE_COLOR.demand]);
+    // identity is never colour alone: the cell's name says the case
+    expect(within(m).getByRole('button', { name: /Batteries Deployment & Use.*deployment case: climate and demand growth/ })).toBeTruthy();
+    const legend = screen.getByTestId('legend-cases');
+    expect(legend.textContent).toContain('Deployment case');
+    const entries = Array.from(legend.querySelectorAll('[data-case]')).map((x) => [x.getAttribute('data-case'), /· (\d+) step/.exec(x.textContent ?? '')?.[1] ?? null]);
+    expect(entries).toEqual([['security', '0'], ['climate', '1'], ['demand', '1'], ['integration', '0']]);
+  });
+
+  it('an older core without cells.dc draws no strip and no case legend', async () => {
+    at('/', <CountryPostureCard iso3="AAA" name="Aland" />);
+    const m = await screen.findByTestId('posture-matrix');
+    expect(within(m).queryAllByTestId('map-case')).toHaveLength(0);
+    expect(screen.queryByTestId('legend-cases')).toBeNull();
   });
 });

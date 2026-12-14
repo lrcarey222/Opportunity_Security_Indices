@@ -1,0 +1,257 @@
+study:
+  study_id: johnston2026grid
+  title: "Grid connection costs as a barrier to new generation: Evidence from PJM and implications for transmission policy"
+  authors: ["Johnston, Sarah", "Liu, Yifei", "Yang, Chenyu"]
+  year: 2026
+  journal_or_publisher: "Energy Economics"
+  doi: "10.1016/j.eneco.2026.109540"
+  working_paper_id: "RFF WP 25-21"
+  url: "https://media.rff.org/documents/WP_25-21.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Resources for the Future Working Paper 25-21 (September 2025), 'Grid Connection Costs as a Barrier to Building New Generation: Evidence and Implications for Transmission Policy' (the version read)", url: "https://media.rff.org/documents/WP_25-21.pdf", relation: earlier_working_paper}
+  summary: >-
+    Using hand-collected cost estimates from every PJM interconnection engineering study for projects that entered the
+    queue in 2008-2020, the authors separate the cost of attaching a generator to the grid from the network-upgrade
+    cost that PJM's generator-pays rule assigns to connecting projects. Network-upgrade costs rose for later cohorts,
+    vary sharply even between neighbouring projects and are poorly explained by project observables; they change
+    unpredictably between studies, especially for projects in cost-sharing groups. In withdrawal regressions, projects
+    first assigned network-upgrade costs in the second study are far more likely to leave the queue, while
+    point-of-interconnection costs at that stage are not predictive. Projects near recent load-funded regional
+    transmission spending are less likely to face high upgrade costs. All results are conditional correlations without
+    exogenous variation; the authors argue the biases run toward zero. The paper evaluates a cost-allocation rule and
+    regional transmission planning, not any federal grant programme.
+  research_designs: [observational_regression, descriptive_statistics]
+  primary_design: observational_regression
+  pillars: [tools, institutions]
+  themes: [sequencing, complementarity]
+  countries: [USA]
+  technologies: [electric_grid, solar, wind, batteries, gas]
+  study_period: "2008-2024"
+  funding_conflicts: "Funded by RFF's Obstacles to Energy Infrastructure project, the National Science Foundation (SES-2215063) and the University of Maryland Grand Challenges Grant Program; no industry funding or conflicts disclosed."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://media.rff.org/documents/WP_25-21.pdf", "https://api.crossref.org/works?query.bibliographic=Grid+Connection+Costs+as+a+Barrier+to+Building+New+Generation+Johnston", "https://api.openalex.org/works/doi:10.1016/j.eneco.2026.109540"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Batch B7 (wave 3b). Located via the batch list; Crossref/OpenAlex show the published Energy Economics vol. 161 article 109540 (Sept 2026, hybrid OA) with a slightly changed title. Read the open RFF WP 25-21 PDF (abstract, main text pp. 1-11, figure captions); supplementary tables S1-S3 not read. Numbers come from the WP text and may differ in the published version. Page numbers are the WP's printed page numbers."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Conditional correlations; the authors argue unobserved project quality and attenuation bias the cost coefficients toward zero, which is plausible but untested."}
+    identification_strategy: {rating: low, note: "No exogenous variation in upgrade costs or transmission spending; identification rests on controls."}
+    measurement_quality: {rating: high, note: "Hand-collected study-level cost data separating POI and network-upgrade costs; transmission spending assignment to projects is spatially and temporally coarse."}
+    counterfactual_credibility: {rating: low, note: "No counterfactual for what completion would be with lower upgrade costs; the authors flag this as open."}
+    sample_coverage: {rating: moderate, note: "All PJM queue entrants 2008-2020, but a single grid operator."}
+    statistical_uncertainty: {rating: moderate, note: "Confidence intervals shown in figures; exact standard errors not in the main text read."}
+    robustness: {rating: moderate, note: "Withdrawal estimates stable across four control sets; transmission result significant only at wider geographic definitions."}
+    external_validity: {rating: moderate, note: "Most US RTOs use multi-study generator-pays processes; CAISO and ERCOT differ."}
+    transparency_reproducibility: {rating: moderate, note: "Data hand-collected from public PJM studies; replication package not checked."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; academic and foundation funding."}
+    neis_relevance: {rating: high, note: "Direct evidence that a grid-connection barrier, not subsidy levels, can bind deployment, and that shared transmission investment relieves it."}
+  bias_risks:
+    selection_bias: {level: high, note: "Projects self-select into the queue and out of it at each study; the authors argue this biases cost effects toward zero."}
+    policy_endogeneity: {level: some_concerns, note: "RTEP spending may be sited where congestion or entry is expected."}
+    reverse_causality: {level: some_concerns, note: "Developers may enter where new transmission is built, competing away its benefits."}
+    omitted_variables: {level: some_concerns, note: "Unobserved site quality correlated with costs; controls stable but not exhaustive."}
+    pre_trend_violation: {level: not_applicable, note: "Not a panel event design."}
+    anticipation_effects: {level: some_concerns, note: "Forward-looking developers may anticipate transmission builds."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects differ by study stage and by extensive vs intensive margin."}
+    spillovers_to_controls: {level: some_concerns, note: "Cost-sharing groups link projects; one withdrawal changes others' costs."}
+    survivorship_bias: {level: high, note: "Later-study samples contain only projects that did not withdraw."}
+    publication_bias: {level: unclear, note: "Single study; no pre-registration."}
+    model_dependence: {level: some_concerns, note: "Transmission result depends on the chosen radius or price-cluster region definition."}
+  us_applicability: {rating: high, note: "US grid operator and FERC-jurisdictional rules; directly relevant to IIJA/IRA-era generation and transmission build-out."}
+
+policy_cases:
+  - policy_case_id: johnston2026grid-pc1
+    program: "PJM generator interconnection process with participant-funded (generator-pays) network upgrades"
+    legislation: []
+    instrument_ids: [market_design_reform]
+    objective: "Connect new generation reliably while assigning grid upgrade costs to the generators that trigger them"
+    rationales: [network_externalities, public_goods_infrastructure]
+    rationale_evidence: "The paper documents that upgrade costs are large, unpredictable and associated with cancellation, and argues load-funded upgrades have system-wide benefits; the shared-benefit rationale is argued, not measured."
+    barriers: [infrastructure_constraint, regulatory_uncertainty, permitting_delay, coordination_failure]
+    country: USA
+    geographic_scale: subnational
+    technologies: [electric_grid, solar, wind, batteries, gas]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2008-2024 (queue entries 2008-2020)"
+    policy_intensity: "Second-study network-upgrade costs assigned to connecting generators; about 28 percent of second-study observations have nonzero network costs (p. 4)"
+    eligibility: "Utility-scale generators and uprates seeking to connect to PJM"
+    conditionality: "Projects must fund assigned upgrades to proceed; cost estimates revealed sequentially across three studies"
+    design_features: [predictability, risk_sharing, administrative_burden]
+    complementary_policies: "FERC Order 2023 (study processing) and Order 1920 (long-term transmission planning) discussed as later reforms"
+    institutional_arrangements: "RTO-run engineering studies performed with transmission owners; cost-sharing groups among queued projects"
+  - policy_case_id: johnston2026grid-pc2
+    program: "PJM Regional Transmission Expansion Plan (RTEP) baseline and supplemental transmission projects, funded by load"
+    legislation: []
+    instrument_ids: [electricity_infrastructure]
+    objective: "Maintain reliability and serve customers through planned transmission investment"
+    rationales: [public_goods_infrastructure, network_externalities]
+    rationale_evidence: "Association with lower upgrade costs for connecting generators is shown; the reliability rationale is the planner's own and is not tested."
+    barriers: [infrastructure_constraint]
+    country: USA
+    geographic_scale: subnational
+    technologies: [electric_grid]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "RTEP projects in service within three years before to one year after each second study"
+    policy_intensity: "PJM RTEP approves about $1-6 billion per year, roughly half baseline and half supplemental (p. 8)"
+    eligibility: "Not applicable"
+    conditionality: ""
+    design_features: [targeting_precision]
+    complementary_policies: ""
+    institutional_arrangements: "Baseline projects planned regionally by PJM; supplemental projects planned by local transmission owners with less oversight"
+
+findings:
+  - finding_id: johnston2026grid-f1
+    policy_case_id: johnston2026grid-pc1
+    research_question: "Are grid-connection costs under a generator-pays rule predictable enough for developers to plan around?"
+    pillar: institutions
+    outcome_id: cost_per_unit_capacity
+    effect_sign: not_applicable
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Second-study network-upgrade costs rose for later queue cohorts, differ widely between nearby projects, and project observables explain no more than 40 percent of their variation; estimates for the same project move unpredictably between studies, most of all for projects in cost-sharing groups."
+    mechanism: "Upgrade needs depend on which other queued projects stay or withdraw, so costs are revealed late and shift as the queue changes."
+    conditions: "PJM, queue entrants 2008-2020; costs in 2023 dollars."
+    limitations: "Predictability measured by R-squared of regressions on available observables; developers may hold private information not in the data."
+    design_features_tested: [{feature: predictability, result: "Generator-pays allocation through sequential studies produces late, volatile cost signals."}]
+    source_location: "Pages 4-6; Figure 1, Figure 3; text on Table S2 (p. 5)"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: johnston2026grid-f2
+    policy_case_id: johnston2026grid-pc1
+    research_question: "Do assigned network-upgrade costs lead planned generators to cancel?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Projects assigned network-upgrade costs in the second study are 26 percentage points (59 percent) more likely to withdraw before the third study than projects without them; among projects with such costs, doubling them raises withdrawal probability by about 0.07."
+    mechanism: "Upgrade costs are learned mainly at the second study and arrive as new adverse information that makes the project uneconomic."
+    conditions: "Second (system impact) study stage; estimates similar across four control sets from none to rich project controls."
+    limitations: "Not quasi-experimental; selection on unobserved project quality is argued to bias toward zero but could go either way. Withdrawal is not net capacity loss, since developers may resubmit elsewhere."
+    design_features_tested: []
+    source_location: "Pages 6-7; Figure 4 panels C and D"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: johnston2026grid-f3
+    policy_case_id: johnston2026grid-pc1
+    research_question: "Do all components of grid-connection cost deter projects equally?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: associational
+    principal_result: "Point-of-interconnection costs reported in the second study do not predict withdrawal, and at the first study having nonzero POI or combined costs is not associated with withdrawal (only their size is, at the intensive margin)."
+    mechanism: "Developers can anticipate attachment costs; unpredictable network-upgrade costs carry the new information."
+    conditions: "PJM, first- and second-study samples."
+    limitations: "Null for a cost component that may already be priced into site selection; not evidence that attachment costs are irrelevant to entry."
+    design_features_tested: []
+    source_location: "Page 7; Figure 4 panels A-D"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: johnston2026grid-f4
+    policy_case_id: johnston2026grid-pc2
+    research_question: "Does prior shared transmission investment lower the connection-cost barrier for new generators?"
+    pillar: tools
+    outcome_id: cost_per_unit_capacity
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: associational
+    principal_result: "Generators in areas whose recent RTEP spending is above the 75th percentile are 8-11 percentage points (50-68 percent of the mean) less likely to face high (over $100/kW) second-study upgrade costs than those in below-median areas, using the 50 km and price-cluster region definitions."
+    mechanism: "Load-funded transmission adds network headroom that connecting generators would otherwise have to pay for."
+    conditions: "Significant only for the widest spatial definitions (50 km, regions) and top spending bins; not driven by baseline (reliability) projects, which are almost never congestion-relief projects."
+    limitations: "Coarse spatial and temporal assignment of spending; developers may crowd into areas with new lines; recent entry itself is associated with higher upgrade costs."
+    design_features_tested: [{feature: targeting_precision, result: "Spending categories planned for reliability did not drive the association; congestion-relief projects are rare in PJM."}]
+    source_location: "Pages 8-9; Figure 5 panels A and B"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: johnston2026grid-f5
+    policy_case_id: johnston2026grid-pc1
+    research_question: "Do regions that do not charge connecting generators for network upgrades add capacity faster?"
+    pillar: institutions
+    outcome_id: deployment
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "CAISO and ERCOT, which do not require connecting generators to pay for network upgrades, added new capacity equal to 6 and 5 percent of existing capacity in 2023, against a US average of 3.5 percent."
+    mechanism: "Removing an unpredictable cost from the developer could raise completion, but other regional factors differ."
+    conditions: "One year, two regions; offered by the authors as suggestive only."
+    limitations: "Raw cross-regional comparison with many confounders (resource quality, Texas market design, state policy)."
+    design_features_tested: [{feature: risk_sharing, result: "Socialised upgrade costs coincide with faster additions, but the comparison is uncontrolled."}]
+    source_location: "Pages 10-11, Discussion"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: johnston2026grid-e1
+    finding_id: johnston2026grid-f2
+    outcome_measure: "Probability of withdrawing from the PJM queue before the third study"
+    treatment_measure: "Indicator for nonzero network-upgrade cost in the second study"
+    estimate: 26
+    unit: "percentage points (59 percent relative to mean)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "PJM projects receiving a second study, queue entrants 2008-2020"
+    estimation_method: "Linear probability regression of withdrawal on cost components"
+    specification: "Four models from no controls to rich project controls; text reports the common magnitude"
+    time_horizon: "Between second and third study"
+    baseline: "Projects with zero second-study network-upgrade cost"
+    geography: USA
+    technology: electric_grid
+    transferability: "Other RTOs with generator-pays, multi-study processes; not CAISO or ERCOT"
+    source_location: "Page 7, text; Figure 4 panel C"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at RFF WP 25-21 p. 7, para 'We estimate large effects of second-study network upgrade costs' (26 percentage points, 59 percent); Figure 4 panel C"
+  - estimate_id: johnston2026grid-e2
+    finding_id: johnston2026grid-f2
+    outcome_measure: "Withdrawal probability response to cost size (intensive margin), PJM queue"
+    treatment_measure: "Doubling of second-study network-upgrade cost, projects with nonzero costs"
+    estimate: 0.07
+    unit: "change in probability per doubling of cost (16 percent of mean)"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "PJM projects with nonzero second-study network-upgrade and POI costs"
+    estimation_method: "Linear probability regression on log costs"
+    specification: "Intensive-margin sample; four control sets"
+    time_horizon: "Between second and third study"
+    baseline: ""
+    geography: USA
+    technology: electric_grid
+    transferability: "Other RTOs with generator-pays, multi-study processes"
+    source_location: "Page 7, text; Figure 4 panel D"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at RFF WP 25-21 p. 7, same paragraph (doubling increases withdrawal probability by 0.07, or 16 percent); Figure 4 panel D"

@@ -1,0 +1,357 @@
+# Illustrative US policy records for the Industrial Policy Strength prototype (v0.1.0).
+#
+# NOT a pilot and NOT authoritative scores. These records test the data model and the rules. Facts come from
+# data/reference/partnership_evidence/policy_evidence.csv (cited by evidence_id) or from well-known statute;
+# anything not in a cited source is left unknown rather than guessed. Every evidence item says how sure it is.
+#
+# Evidence item: {value, confidence (high|medium|low), source, evidence}. A field that is absent or has
+# value `unknown` is UNKNOWN and is never scored as zero. A value of `none` is an observed absence.
+#
+# One record = one instrument. A package (the DoD-MP Materials deal) is several records sharing a package_id.
+# One record maps to several technology x stage cells through `mappings`; it is never duplicated.
+
+records:
+  - policy_id: US-DOD-MP-PRICEFLOOR
+    package_id: US-DOD-MP-2025
+    country: USA
+    policy_name: "DoD NdPr price floor for MP Materials (10 years)"
+    source_database: neis_policy_evidence
+    source_ids: [UJ-001]
+    source_url: https://www.sec.gov/Archives/edgar/data/1801368/000119312525157310/d43796d8k.htm
+    announcement_date: 2025-07-10
+    implementation_date: null
+    status: in_force
+    instrument_type_raw: "Price floor with quarterly shortfall payments (DoD agreement)"
+    instrument_archetype: price_floor_cfd
+    stated_objectives: [security, competitiveness]
+    mappings:
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: high}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: high}
+    financial_value_usd: null
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: UJ-001, evidence: "A defence agreement to secure domestic NdPr supply."}
+      targeted_constraints: {value: [price_volatility_forward_markets, import_price_competition], confidence: high, source: UJ-001, evidence: "A $110/kg NdPr floor paid as quarterly shortfall payments protects revenue against price undercutting."}
+      legal_form: {value: binding_contract, confidence: high, source: UJ-001, evidence: "Definitive agreement disclosed in an SEC 8-K."}
+      duration_years: {value: 10, confidence: high, source: UJ-001, evidence: "10-year price floor."}
+      reversal_risk: {value: low, confidence: medium, source: UJ-001, evidence: "Contractual commitment."}
+      materiality_stringency_band: {value: high, confidence: low, source: analyst, evidence: "The floor is reported to sit well above 2025 spot NdPr prices; the spot price is not in the repo, so the price wedge is not computed. Verify before the pilot."}
+      coverage_band: {value: majority, confidence: low, source: analyst, evidence: "MP Materials is the main US NdPr producer; its share of domestic output is not in the repo."}
+      additionality: {value: catalytic, confidence: medium, source: UJ-001, evidence: "Part of a package that underwrites the 10X magnet plant; without a floor the price risk is the reason separation capacity is unbankable."}
+      owner: {value: "US Department of Defense", confidence: high, source: UJ-001}
+      implementation_capacity: {value: adequate, confidence: low, source: analyst, evidence: "DoD has run DPA Title III awards; administering a 10-year price floor is new."}
+      bundle_design: {value: designed_bundle, confidence: high, source: UJ-001, evidence: "Price floor, offtake, equity and a loan agreed as one package."}
+      conditionality: {value: performance_linked, confidence: medium, source: UJ-001, evidence: "30% upside sharing above the floor once the 10X plant reaches full capacity."}
+      monitoring: {value: unknown}
+      durability: {value: stable, confidence: medium, source: UJ-001, evidence: "Contract term rather than annual appropriation."}
+      exit_logic: {value: sunset_or_review, confidence: high, source: UJ-001, evidence: "Ends after 10 years."}
+    spillovers: []
+    analyst_notes: "Illustrative. The price wedge needs the NdPr spot price."
+    record_status: illustrative_unreviewed
+
+  - policy_id: US-DOD-MP-OFFTAKE
+    package_id: US-DOD-MP-2025
+    country: USA
+    policy_name: "DoD 10-year offtake of 10X magnet output"
+    source_database: neis_policy_evidence
+    source_ids: [UJ-001]
+    source_url: https://www.sec.gov/Archives/edgar/data/1801368/000119312525157310/d43796d8k.htm
+    announcement_date: 2025-07-10
+    implementation_date: null
+    status: in_force
+    instrument_type_raw: "Offtake agreement (DoD)"
+    instrument_archetype: long_term_offtake
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Vehicles, stage: Components, reach: direct, confidence: high}
+      - {tech: Wind, stage: Components, reach: direct, confidence: medium}
+      - {tech: Electric Vehicles, stage: Refining, reach: indirect, confidence: medium, note: "Guaranteed magnet demand pulls on domestic separated oxide."}
+      - {tech: Wind, stage: Refining, reach: indirect, confidence: medium, note: "Same node as Electric Vehicles | Refining."}
+    financial_value_usd: null
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: UJ-001}
+      targeted_constraints: {value: [demand_creation], confidence: high, source: UJ-001, evidence: "10-year offtake of the magnet plant's output."}
+      legal_form: {value: binding_contract, confidence: high, source: UJ-001}
+      duration_years: {value: 10, confidence: high, source: UJ-001}
+      reversal_risk: {value: low, confidence: medium, source: UJ-001}
+      coverage_band: {value: firm_specific, confidence: high, source: UJ-001, evidence: "One plant's output."}
+      additionality: {value: catalytic, confidence: medium, source: UJ-001, evidence: "The offtake is what makes the new magnet plant financeable."}
+      owner: {value: "US Department of Defense", confidence: high, source: UJ-001}
+      bundle_design: {value: designed_bundle, confidence: high, source: UJ-001}
+      conditionality: {value: unknown}
+      monitoring: {value: unknown}
+      durability: {value: stable, confidence: medium, source: UJ-001}
+      exit_logic: {value: sunset_or_review, confidence: high, source: UJ-001}
+    spillovers: []
+    analyst_notes: "Materiality unknown: the payment terms (25% of a $140M EBITDA threshold) do not give a volume or price wedge."
+    record_status: illustrative_unreviewed
+
+  - policy_id: US-DOD-MP-EQUITY
+    package_id: US-DOD-MP-2025
+    country: USA
+    policy_name: "DoD $400M convertible preferred equity in MP Materials and $150M samarium loan"
+    source_database: neis_policy_evidence
+    source_ids: [UJ-002]
+    source_url: https://www.sec.gov/Archives/edgar/data/1801368/000119312525157310/d43796d8k.htm
+    announcement_date: 2025-07-10
+    implementation_date: 2025-07-11
+    status: in_force
+    instrument_type_raw: "Equity stake (Series A convertible preferred) and project loan"
+    instrument_archetype: public_equity
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: high}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: high}
+    financial_value_usd: 550000000
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: UJ-002}
+      targeted_constraints: {value: [high_capital_cost, technology_performance_risk], confidence: medium, source: UJ-002, evidence: "Equity and a 12-year loan for the samarium (heavy rare-earth) project."}
+      legal_form: {value: binding_contract, confidence: high, source: UJ-002}
+      duration_years: {value: 12, confidence: medium, source: UJ-002, evidence: "12-year loan; the equity has no term."}
+      owner: {value: "US Department of Defense", confidence: high, source: UJ-002}
+      bundle_design: {value: designed_bundle, confidence: high, source: UJ-002}
+      additionality: {value: unknown}
+      conditionality: {value: unknown}
+      monitoring: {value: unknown}
+      exit_logic: {value: none, confidence: low, source: analyst, evidence: "No exit plan for the equity stake is stated in the source."}
+    spillovers: []
+    analyst_notes: "Materiality unknown until the cell's capital need or market size is joined."
+    record_status: illustrative_unreviewed
+
+  - policy_id: US-S232-PCM-2026
+    country: USA
+    policy_name: "Section 232 proclamation on processed critical minerals (negotiations and price floors; no tariff)"
+    source_database: neis_policy_evidence
+    source_ids: [CCRM-10]
+    source_url: https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-directs-negotiations-to-adjust-imports-of-processed-critical-minerals-and-their-derivative-products-into-the-united-states
+    announcement_date: 2026-01-14
+    implementation_date: 2026-01-14
+    status: in_force
+    instrument_type_raw: "Section 232 proclamation directing negotiations"
+    instrument_archetype: strategy_or_announcement
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: medium}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: medium}
+    financial_value_usd: null
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: CCRM-10}
+      targeted_constraints: {value: [price_volatility_forward_markets, import_dependence], confidence: medium, source: CCRM-10, evidence: "Directs negotiations and the promotion of price floors; further import measures may follow."}
+      legal_form: {value: executive_action, confidence: high, source: CCRM-10}
+      reversal_risk: {value: medium, confidence: low, source: analyst}
+      owner: {value: "Commerce and USTR", confidence: high, source: CCRM-10}
+      materiality_stringency_band: {value: low, confidence: medium, source: CCRM-10, evidence: "Imposes no tariff."}
+    spillovers: []
+    analyst_notes: "A directive with no operational instrument yet, so the announcement cap applies."
+    record_status: illustrative_unreviewed
+
+  - policy_id: US-EXIM-VAULT-2026
+    country: USA
+    policy_name: "EXIM Project Vault: up to US$10bn loan for a strategic critical-minerals reserve"
+    source_database: neis_policy_evidence
+    source_ids: [CBAT-28, CCRM-08]
+    source_url: https://www.state.gov/releases/office-of-the-spokesperson/2026/02/2026-critical-minerals-ministerial
+    announcement_date: 2026-02-04
+    implementation_date: null
+    status: announced
+    instrument_type_raw: "Direct loan to a strategic reserve"
+    instrument_archetype: strategic_stockpile
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Vehicles, stage: Refining, reach: direct, confidence: low, note: "The reserve's minerals are not stated; mapping to rare earths is an assumption."}
+      - {tech: Wind, stage: Refining, reach: direct, confidence: low}
+    financial_value_usd: 1.0e+10
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: CBAT-28, evidence: "To shield manufacturers from supply shocks."}
+      targeted_constraints: {value: [import_dependence], confidence: medium, source: CBAT-28}
+      legal_form: {value: board_approved_financing, confidence: high, source: CBAT-28}
+      owner: {value: "Export-Import Bank of the United States", confidence: high, source: CBAT-28}
+      implementation_capacity: {value: adequate, confidence: low, source: analyst, evidence: "EXIM runs large loans; it has not run a commodity reserve."}
+      bundle_design: {value: unknown}
+    spillovers: []
+    analyst_notes: "Which minerals the reserve holds is not stated (CBAT-28)."
+    record_status: illustrative_unreviewed
+
+  - policy_id: US-DOE-GOES-GRANT
+    country: USA
+    policy_name: "DOE grant to the Cleveland-Cliffs Butler Works GOES expansion"
+    source_database: neis_policy_evidence
+    source_ids: [UJ-018]
+    source_url: https://www.wpxi.com/news/local/cleveland-cliffs-170m-butler-works-project-survives-federal-review-track-2028/XB6CCAI7ERHLFNBAF23OJJRVAE/
+    announcement_date: null
+    implementation_date: null
+    status: under_construction
+    instrument_type_raw: "Federal grant (DOE)"
+    instrument_archetype: capital_grant
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: high}
+    financial_value_usd: 75000000
+    evidence:
+      objective_statement: {value: implicit, confidence: medium, source: UJ-018, evidence: "Expansion of the only US GOES producer; the grant's stated purpose is not in the source."}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: UJ-018}
+      legal_form: {value: administrative_award, confidence: medium, source: UJ-018}
+      materiality_gap_coverage: {value: 0.44, confidence: low, source: UJ-018, evidence: "$75M of a $170M project: the share of project capex, used as a proxy for the financing gap."}
+      coverage_band: {value: majority, confidence: medium, source: UJ-017, evidence: "Butler Works is the only US producer of regular GOES."}
+      owner: {value: "US Department of Energy", confidence: high, source: UJ-018}
+    spillovers: []
+    analyst_notes: "Award date, conditions and milestones not in the source."
+    record_status: illustrative_unreviewed
+
+  - policy_id: US-DLA-GOES-CONTRACT
+    country: USA
+    policy_name: "DLA five-year GOES supply contract with Cleveland-Cliffs (US$400M)"
+    source_database: neis_policy_evidence
+    source_ids: [UJ-019]
+    source_url: https://www.yieh.com/en/News/us-department-of-war-awards-400-million-electrical-steel-contract-to-cleveland-cliffs/161327
+    announcement_date: null
+    implementation_date: null
+    status: in_force
+    instrument_type_raw: "Government contract award (DLA)"
+    instrument_archetype: government_procurement
+    stated_objectives: [security]
+    mappings:
+      - {tech: Electric Grid, stage: Refining, reach: direct, confidence: high}
+    financial_value_usd: 400000000
+    evidence:
+      objective_statement: {value: implicit, confidence: low, source: UJ-019}
+      targeted_constraints: {value: [demand_creation], confidence: medium, source: UJ-019, evidence: "Up to 53,000 short tons over five years."}
+      legal_form: {value: binding_contract, confidence: medium, source: UJ-019}
+      duration_years: {value: 5, confidence: medium, source: UJ-019}
+      owner: {value: "Defense Logistics Agency", confidence: medium, source: UJ-019}
+      coverage_band: {value: firm_specific, confidence: medium, source: UJ-019}
+    spillovers: []
+    analyst_notes: "Whether this is a stockpile purchase or demand for production is not stated; archetype is a judgement."
+    record_status: illustrative_unreviewed
+
+  - policy_id: US-45X-BATTERY
+    country: USA
+    policy_name: "Advanced manufacturing production credit (IRC 45X) for battery cells and modules"
+    source_database: statute
+    source_ids: [IRC-45X]
+    source_url: https://www.irs.gov/credits-deductions/advanced-manufacturing-production-credit
+    announcement_date: 2022-08-16
+    implementation_date: 2023-01-01
+    status: in_force
+    instrument_type_raw: "Production tax credit per kWh"
+    instrument_archetype: production_incentive
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high, note: "$35/kWh for cells; $10/kWh for modules."}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: medium, note: "Electrode active materials earn 10% of production cost."}
+    financial_value_usd: null
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: IRC-45X}
+      targeted_constraints: {value: [learning_curve_cost, import_price_competition], confidence: high, source: IRC-45X, evidence: "Per-kWh credit for domestically produced cells."}
+      legal_form: {value: statute, confidence: high, source: IRC-45X}
+      duration_years: {value: 10, confidence: medium, source: IRC-45X, evidence: "2023-2032 with phase-down from 2030."}
+      reversal_risk: {value: medium, confidence: low, source: CBAT-03, evidence: "Amended in 2025 to add prohibited-foreign-entity rules."}
+      materiality_stringency_band: {value: high, confidence: low, source: analyst, evidence: "$35/kWh against cell costs reported on the order of $50-100/kWh; cell cost is not in the repo, so the price wedge is not computed."}
+      coverage_band: {value: market_wide, confidence: high, source: IRC-45X, evidence: "Any qualifying domestic producer."}
+      additionality: {value: partial, confidence: low, source: analyst, evidence: "Some plants were planned before the credit."}
+      owner: {value: "Treasury / IRS", confidence: high, source: IRC-45X}
+      implementation_capacity: {value: strong, confidence: medium, source: analyst}
+      bundle_design: {value: complementary, confidence: medium, source: analyst}
+      conditionality: {value: eligibility_only, confidence: high, source: CBAT-03, evidence: "Eligibility depends on domestic production and FEOC material-assistance ratios, not on cost-down or output milestones."}
+      monitoring: {value: reporting_only, confidence: low, source: analyst}
+      durability: {value: cliff_risk, confidence: low, source: analyst}
+      exit_logic: {value: scheduled_taper, confidence: high, source: IRC-45X, evidence: "Credit steps down to 75%, 50% and 25% in 2030-2032."}
+    spillovers: []
+    analyst_notes: "Statutory parameters are well known; verify against the IRS page before the pilot."
+    record_status: illustrative_unreviewed
+
+  - policy_id: US-FEOC-45X-BATTERY
+    country: USA
+    policy_name: "Prohibited-foreign-entity (FEOC) material-assistance rules for 45X battery components"
+    source_database: neis_policy_evidence
+    source_ids: [CBAT-03]
+    source_url: https://www.irs.gov/pub/irs-drop/n-26-15.pdf
+    announcement_date: 2025-07-04
+    implementation_date: 2026-01-01
+    status: in_force
+    instrument_type_raw: "Eligibility restriction on a tax credit (sourcing rule)"
+    instrument_archetype: domestic_content_rule
+    stated_objectives: [security]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Components, reach: direct, confidence: high}
+      - {tech: Batteries, stage: Refining, reach: indirect, confidence: medium, note: "Pushes cell makers towards non-prohibited refined inputs."}
+    financial_value_usd: null
+    evidence:
+      objective_statement: {value: explicit, confidence: high, source: CBAT-03}
+      targeted_constraints: {value: [import_dependence], confidence: high, source: CBAT-03}
+      legal_form: {value: statute, confidence: high, source: CBAT-03, evidence: "P.L. 119-21 with IRS Notice 2026-15 safe harbours."}
+      duration_years: {value: 7, confidence: medium, source: CBAT-03}
+      reversal_risk: {value: low, confidence: low, source: analyst}
+      materiality_stringency_band: {value: high, confidence: medium, source: CBAT-03, evidence: "Material-assistance thresholds rise from 60% in 2026 to 85% from 2030."}
+      coverage_band: {value: market_wide, confidence: high, source: CBAT-03}
+      owner: {value: "Treasury / IRS", confidence: high, source: CBAT-03}
+      implementation_capacity: {value: thin, confidence: low, source: CBAT-03, evidence: "Only interim safe harbours; tracing material assistance is administratively hard."}
+      bundle_design: {value: designed_bundle, confidence: medium, source: CBAT-03, evidence: "A condition on 45X and 48E."}
+      monitoring: {value: unknown}
+      durability: {value: stable, confidence: low, source: analyst}
+      exit_logic: {value: none, confidence: medium, source: CBAT-03, evidence: "Thresholds ratchet up; no end date."}
+    spillovers:
+      - {tech: Batteries, stage: Deployment, direction: negative, mechanism: "Storage built with non-compliant cells loses 48E eligibility, raising deployment cost while compliant supply is scarce.", source: CBAT-03}
+    analyst_notes: "Shows a security rule with a downstream cost."
+    record_status: illustrative_unreviewed
+
+  - policy_id: US-DOE-LOANS-BATTERY
+    country: USA
+    policy_name: "DOE loan programme loans and conditional commitments to battery-cell plants (restructured 2025-26)"
+    source_database: neis_policy_evidence
+    source_ids: [CBAT-16]
+    source_url: https://www.energy.gov/edf/articles/letter-leadership-edf-2025-year-review-and-looking-forward-2026
+    announcement_date: null
+    implementation_date: null
+    status: revised
+    instrument_type_raw: "Federal direct loans (DOE loan office)"
+    instrument_archetype: concessional_loan
+    stated_objectives: [competitiveness]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: medium}
+    financial_value_usd: null
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: CBAT-16}
+      targeted_constraints: {value: [high_capital_cost], confidence: high, source: CBAT-16}
+      legal_form: {value: administrative_award, confidence: high, source: CBAT-16}
+      reversal_risk: {value: high, confidence: high, source: CBAT-16, evidence: "US$83.6bn of US$104bn in loans and conditional commitments restructured, revised or eliminated; which battery loans changed is not listed."}
+      owner: {value: "DOE Office of Energy Dominance Financing", confidence: high, source: CBAT-16}
+      implementation_capacity: {value: adequate, confidence: low, source: analyst}
+      durability: {value: fragile, confidence: medium, source: CBAT-16}
+      exit_logic: {value: unknown}
+    spillovers: []
+    analyst_notes: "Portfolio-level record: the battery loans affected are not named in the source."
+    record_status: illustrative_unreviewed
+
+  - policy_id: US-301-LIION-NONEV
+    country: USA
+    policy_name: "Section 301 tariff on Chinese non-EV lithium-ion batteries (25% from 2026)"
+    source_database: analyst
+    source_ids: [USTR-301-4YR-2024]
+    source_url: null
+    announcement_date: 2024-05-14
+    implementation_date: 2026-01-01
+    status: in_force
+    instrument_type_raw: "Section 301 additional duty"
+    instrument_archetype: import_tariff_or_restriction
+    stated_objectives: [competitiveness, security]
+    mappings:
+      - {tech: Batteries, stage: Assembly, reach: direct, confidence: high}
+    financial_value_usd: null
+    evidence:
+      objective_statement: {value: explicit, confidence: medium, source: USTR-301-4YR-2024}
+      targeted_constraints: {value: [import_price_competition], confidence: high, source: USTR-301-4YR-2024}
+      legal_form: {value: executive_action, confidence: high, source: USTR-301-4YR-2024}
+      reversal_risk: {value: medium, confidence: low, source: analyst}
+      materiality_price_wedge: {value: 0.25, confidence: medium, source: USTR-301-4YR-2024, evidence: "25% ad valorem on the customs value. Other duties on the same goods (IEEPA, AD/CVD) are separate records not in this set."}
+      coverage_band: {value: segment, confidence: medium, source: analyst, evidence: "Chinese-origin non-EV lithium-ion batteries only."}
+      additionality: {value: partial, confidence: low, source: analyst}
+      owner: {value: "USTR / CBP", confidence: high, source: USTR-301-4YR-2024}
+      implementation_capacity: {value: strong, confidence: medium, source: analyst}
+      bundle_design: {value: standalone, confidence: low, source: analyst}
+      durability: {value: cliff_risk, confidence: low, source: analyst}
+      exit_logic: {value: sunset_or_review, confidence: medium, source: analyst, evidence: "Section 301 actions face four-year reviews."}
+    spillovers:
+      - {tech: Batteries, stage: Deployment, direction: negative, mechanism: "Raises the cost of imported storage cells while domestic supply is short.", source: analyst}
+    analyst_notes: "Fact from USTR's May 2024 four-year review; source URL to be added and verified before the pilot."
+    record_status: illustrative_unreviewed

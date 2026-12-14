@@ -1,0 +1,218 @@
+study:
+  study_id: lafrognejoussier2022supply
+  title: "Supply Shocks in Supply Chains: Evidence from the Early Lockdown in China"
+  authors: ["Lafrogne-Joussier, Raphael", "Martin, Julien", "Mejean, Isabelle"]
+  year: 2022
+  journal_or_publisher: "IMF Economic Review"
+  doi: "10.1057/s41308-022-00166-8"
+  working_paper_id: ""
+  url: "https://link.springer.com/content/pdf/10.1057/s41308-022-00166-8.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Published in print as IMF Economic Review 71 (2023), pp. 170-215; online 25 May 2022", url: "https://doi.org/10.1057/s41308-022-00166-8", relation: published_version}
+  summary: >-
+    Uses monthly French customs data merged with balance sheets to compare roughly 12,000 French firms that imported
+    inputs from China just before the January 2020 Chinese lockdown with about 13,500 comparable firms that did not.
+    Exposed firms saw a temporary relative fall in imports that peaked in April 2020, and the input shortage passed
+    downstream: exposed firms' domestic sales and exports fell relative to controls between February and June, with
+    exports adjusting mainly by temporarily dropping occasional destinations. The paper then tests two resilience
+    strategies. Firms whose main Chinese inputs were already sourced from a second country before the shock did not
+    fare better, partly because some undiversified firms diversified after the shock; firms holding high inventories
+    relative to their sector absorbed the shock with no significant export loss. Firms reliant on inputs where China
+    dominates world supply were hit harder. No policy is evaluated; this is evidence on disruption propagation and
+    private buffers.
+  research_designs: [difference_in_differences, event_study, natural_experiment]
+  primary_design: difference_in_differences
+  pillars: [sectors]
+  themes: [resilience]
+  countries: [FRA, CHN]
+  technologies: [manufacturing_general]
+  study_period: "September 2019 - June 2020"
+  funding_conflicts: "European Research Council (Horizon 2020 grant 714597) and the Chaire de recherche UQAM on the local impact of multinationals (acknowledgements, p. 170). No conflicts disclosed."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://link.springer.com/content/pdf/10.1057/s41308-022-00166-8.pdf"
+    - "https://api.crossref.org/works/10.1057/s41308-022-00166-8"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located via the batch's free full-text link and confirmed on Crossref (issued online 2022-05-25; print vol. 71, 2023). Read the open-access published version: abstract, introduction summary, Table 2 (p. 178), Section 4.1 diversification (pp. 186-189, Figs 4-6) and Section 4.2 inventories (pp. 189-191). Appendix tables not read."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Sudden, foreign-origin shock with pre-determined exposure; firm and period fixed effects and monthly event-study profiles."}
+    identification_strategy: {rating: high, note: "Exposure defined by pre-shock Chinese input purchases; air- vs sea-freight timing supports the supply-shock reading (fn. 12, p. 177)."}
+    measurement_quality: {rating: moderate, note: "Diversification measured from customs product codes may not capture true substitutability; inventories are annual 2018 balance-sheet values mixing inputs and outputs (pp. 189-190)."}
+    counterfactual_credibility: {rating: moderate, note: "Non-exposed firms differ in size and trade intensity; the pandemic soon hit control firms too, so estimates are relative effects."}
+    sample_coverage: {rating: high, note: "About 30,000 firms accounting for around 40 percent of French firms' domestic sales and most trade (Table 1)."}
+    statistical_uncertainty: {rating: high, note: "Baseline coefficients precisely estimated with firm-clustered SEs; inventory triple difference significant only at 5 percent."}
+    robustness: {rating: moderate, note: "Several alternative diversification metrics give the same null (fn. 24); inventory result rests on one main specification."}
+    external_validity: {rating: moderate, note: "One short-lived shock at a seasonal low point for Chinese exports; authors caution that inventories help against short disruptions only (pp. 191-192)."}
+    transparency_reproducibility: {rating: moderate, note: "Confidential French customs and FARE data; method clearly described but replication requires secure access."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; public research funding."}
+    neis_relevance: {rating: high, note: "Directly tests whether pre-shock supplier diversification and inventories reduce disruption propagation, core to Secure-route design."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Firms choose diversification and inventory strategies, possibly on expected exposure; ex-post diversification by others blurs the comparison (p. 189)."}
+    policy_endogeneity: {level: not_applicable, note: "No policy evaluated; the shock is a foreign lockdown."}
+    reverse_causality: {level: low, note: "French firm outcomes did not cause the Chinese lockdown."}
+    omitted_variables: {level: some_concerns, note: "Demand-side Covid effects could correlate with China exposure; event-study timing and freight-mode split mitigate."}
+    pre_trend_violation: {level: low, note: "Event-study coefficients flat before February 2020 except a seasonal November dip (p. 177)."}
+    anticipation_effects: {level: low, note: "Lockdown was unanticipated in January 2020."}
+    treatment_heterogeneity: {level: some_concerns, note: "Average hides strong differences by inventory level and input concentration, which the paper exploits."}
+    spillovers_to_controls: {level: some_concerns, note: "Control firms could buy from exposed firms or face the same later pandemic shock, biasing relative effects towards zero."}
+    survivorship_bias: {level: low, note: "Short window; inventory analysis limited to firms active in 2018 (over 90 percent of sample)."}
+    publication_bias: {level: unclear, note: "Null on diversification is reported prominently, which reduces concern."}
+    model_dependence: {level: low, note: "Reduced-form DiD with fixed effects."}
+  us_applicability: {rating: moderate, note: "French manufacturers and a Chinese shock; the mechanism (inventories vs nominal diversification) transfers, but US firms' sourcing structures and shock durations differ."}
+
+policy_cases: []
+
+findings:
+  - finding_id: lafrognejoussier2022supply-f1
+    policy_case_id: ""
+    research_question: "How far do foreign input disruptions propagate to downstream domestic production and exports?"
+    pillar: sectors
+    outcome_id: shock_propagation
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "French firms that sourced inputs from China before the lockdown cut imports and then saw relative falls in both domestic sales and exports between February and June 2020; the effect peaked in April and had largely faded by June."
+    mechanism: "Input shortages constrained production; exporters temporarily withdrew from occasional destinations rather than cutting prices."
+    conditions: "Short, sudden single-country input shock; firms with pre-shock Chinese input purchases."
+    limitations: "Relative effects only; the pandemic later hit control firms too; no policy evaluated."
+    design_features_tested: []
+    source_location: "Table 2, cols 1-6, p. 178; abstract p. 170"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: lafrognejoussier2022supply-f2
+    policy_case_id: ""
+    research_question: "Does ex-ante geographic diversification of input sourcing protect firms against a localized supply shock?"
+    pillar: sectors
+    outcome_id: downstream_output_in_disruption
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Exposed firms that already bought their main Chinese inputs from at least one other country did not perform better on exports or imports than exposed firms that relied on China alone; diversified firms with EU15 partners also showed no advantage."
+    mechanism: "Nominal multi-sourcing within a product code may not mean substitutable suppliers; some undiversified firms added new source countries after the shock, closing the gap."
+    conditions: "Diversification defined over 8-digit products with 1 percent import-share threshold; only homogeneous (Rauch) inputs show the expected sign, with weak significance."
+    limitations: "Authors flag measurement difficulty in diversification from customs data and selection into diversification; a short shock may understate benefits."
+    design_features_tested: []
+    source_location: "Section 4.1, Fig. 5, pp. 186-188; Fig. 6, p. 190; Table A2 discussed p. 187"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: lafrognejoussier2022supply-f3
+    policy_case_id: ""
+    research_question: "Do inventory buffers reduce the transmission of input shortages to downstream sales?"
+    pillar: sectors
+    outcome_id: inventory_coverage
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Among exposed firms, those with high pre-shock inventories relative to their sector showed no significant relative export decline, whereas low-inventory exposed firms' exports fell; the difference is significant at 5 percent in a triple-difference."
+    mechanism: "Stocks let firms keep serving downstream customers while inputs were short."
+    conditions: "Short-lived disruption; high inventory defined as top quintile of the sector-specific inventory-to-sales distribution in 2018."
+    limitations: "Inventories measured at year end in 2018 and mix inputs with outputs; seasonal pre-New-Year stockpiling may have helped by chance; authors limit the claim to short disruptions."
+    design_features_tested: []
+    source_location: "Section 4.2, Fig. 7 and triple-difference text, pp. 189-191"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: lafrognejoussier2022supply-f4
+    policy_case_id: ""
+    research_question: "Is disruption harm larger for inputs where one country dominates world supply?"
+    pillar: sectors
+    outcome_id: disruption_exposure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Exposed firms whose Chinese imports included a substantial share of products where China supplies over 60 percent of world exports suffered larger export drops than firms importing inputs available elsewhere; such hard-to-diversify inputs affect a small minority of exposed firms."
+    mechanism: "Where alternative world supply is thin, firms cannot substitute even if they search for new suppliers."
+    conditions: "Non-diversifiable defined as at least 10 percent of Chinese imports in products with China share above 60 percent of world exports; about 5 percent of treated firms."
+    limitations: "Event-study comparison by subgroup; small treated subgroup; concentration measured from world export shares, not capacity."
+    design_features_tested: []
+    source_location: "Section 4.1, Fig. 4, pp. 186-188"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: lafrognejoussier2022supply-e1
+    finding_id: lafrognejoussier2022supply-f1
+    outcome_measure: "Log firm exports"
+    treatment_measure: "Pre-shock Chinese input sourcing x post (February-June 2020)"
+    estimate: -0.050
+    unit: "log points (DiD coefficient)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.011
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "202,622 firm-month observations; 12,086 treated and 13,563 control firms"
+    estimation_method: "Difference-in-differences with firm and period fixed effects, SEs clustered by firm"
+    specification: "Table 2, col. 3"
+    time_horizon: "February-June 2020"
+    baseline: "Comparable non-exposed French firms"
+    geography: FRA
+    technology: manufacturing_general
+    transferability: "Short single-country shock; relative effect versus firms later hit by the pandemic themselves."
+    source_location: "Table 2, col. 3, p. 178"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 2, col. 3, p. 178 (-0.050, SE 0.011, 1 percent level; 202,622 obs.)"
+  - estimate_id: lafrognejoussier2022supply-e2
+    finding_id: lafrognejoussier2022supply-f1
+    outcome_measure: "Log firm domestic sales"
+    treatment_measure: "Pre-shock Chinese input sourcing x post (February-June 2020)"
+    estimate: -0.055
+    unit: "log points (DiD coefficient)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.007
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "236,121 firm-month observations"
+    estimation_method: "Difference-in-differences with firm and period fixed effects, SEs clustered by firm"
+    specification: "Table 2, col. 5"
+    time_horizon: "February-June 2020"
+    baseline: "Comparable non-exposed French firms"
+    geography: FRA
+    technology: manufacturing_general
+    transferability: "As for e1."
+    source_location: "Table 2, col. 5, p. 178"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 2, col. 5, p. 178 (-0.055, SE 0.007, 1 percent level; 236,121 obs.)"
+  - estimate_id: lafrognejoussier2022supply-e3
+    finding_id: lafrognejoussier2022supply-f3
+    outcome_measure: "Log firm exports: difference in relative drop between low- and high-inventory exposed firms"
+    treatment_measure: "Exposure x post x high pre-shock inventories (top sector quintile)"
+    estimate: 0.0532
+    unit: "log points (triple-difference coefficient)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0268
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "Exposed and control firms active in 2018 (over 90 percent of sample)"
+    estimation_method: "Triple-difference variant of the dynamic DiD"
+    specification: "Reported in text, Section 4.2"
+    time_horizon: "February-June 2020"
+    baseline: "Exposed firms with low inventories"
+    geography: FRA
+    technology: manufacturing_general
+    transferability: "Applies to short-lived disruptions; inventory proxy is annual and mixes inputs and outputs."
+    source_location: "Section 4.2, p. 191 (text accompanying Fig. 7)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Section 4.2 text, p. 191 (.0532, SE .0268, significant at 5 percent)"

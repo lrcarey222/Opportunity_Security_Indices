@@ -1,0 +1,11 @@
+pot,instrument,total_appropriated_usd_m,available_through,battery_share_low,battery_share_central,battery_share_high,annual_cap_low_usd_m,annual_cap_central_usd_m,annual_cap_high_usd_m,cap_years,tag,note
+NDS Transaction Fund (sec 20004(a)(40)),stockpile,2000,FY2029,0.05,0.15,0.30,35,100,200,FY2027-FY2029,[S] total / [J] share,Spread over FY2027-29 after reported FY2026 commitments; DLA lithium tender cancelled Aug 2026
+IBF critical minerals (sec 20004(c)),equity;offtake;contract_for_difference;grant,5000,FY2029,0.10,0.25,0.40,170,400,650,FY2027-FY2029,[S] total / [J] share,Assumes ~1/3 already committed by end-2026 ([J]); remaining ~3.3bn over 3 FYs x share
+DPA Fund (sec 30004),grant;offtake;contract_for_difference;loan,1000,FY2027,0.10,0.20,0.40,100,200,400,FY2027 only,[S] total / [J] share,Single remaining FY; excludes annual base DPA appropriations
+OSC credit subsidy (sec 20004(d)),loan,500,FY2029,0.20,0.35,0.50,30,60,85,FY2027-FY2029,[S] total / [J] share,Subsidy cost; at 5-10% subsidy rate central ~$0.6-1.2bn/yr of loan principal; Sila $1.4bn already conditional
+DOE EDF credit subsidy (sec 50403),loan,1000,FY2028,0.00,0.05,0.15,0,25,75,FY2027-FY2028,[S] total / [J] share,1706 scope is energy infrastructure; administration prioritises power/grid/nuclear
+DOE Title 17 sec 1703 (FY2026 enacted),loan,150,until committed,0.00,0.05,0.20,0,8,30,FY2027,[S] total / [J] share,FY2027 request seeks $200m mostly for SMRs
+DOE ATVM 2009 balance,loan,2324,proposed cancellation,0,0,0.05,0,0,40,n/a,[S] total / [J] share,DOE says no new ATVM originations
+Total budget-scored existing authority (excl. tax credits and DFC/EXIM),all,,,,,,335,793,1480,FY2027,[J],Falls to 235/585/1010 (low/central/high) in FY2028 and 235/560/935 in FY2029 and ~0 from FY2030 absent new appropriations
+45X,production_incentive,uncapped,2032/2033,,,,,,,,[S],Not a budget line in the model: entitlement; model it as counterfactual not as a budget-capped instrument
+DFC and EXIM,loan;equity;offtake,205000 MCL (DFC) / 135000 exposure cap (EXIM),2031 / 31 Dec 2026,,,,,,,,[S] caps / [J] use,Allied-project finance; budget cost is credit subsidy (often fee-covered) so it barely binds the model's federal budget; EXIM availability contingent on reauthorization

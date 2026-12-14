@@ -16,7 +16,8 @@
 //     Compacts), both in src/aib/routes.tsx: Allied Industrial Base;
 //   * About: /about (shell/AboutView.tsx), with Methods (/methods) and Data & sources (/data) in a
 //     pathless lazy AboutEngineLayout (the engine and a one-line perspective, no dial panel), and the
-//     shared glossary page /glossary (shell/GlossaryView.tsx);
+//     shared glossary page /glossary (shell/GlossaryView.tsx) and How to use the Explorer /how-to-use
+//     (shell/HowToUseView.tsx);
 //   * aliases /sectors and /sector-insights (-> /sector), /strategic-insights (-> /countries: the
 //     Strategic module is gone), the Country module's (/country-insights) and the AIB module's
 //     (/sectoral-compacts, /allied-industrial-base);
@@ -36,6 +37,8 @@ import { sectorRoute } from './sector/routes.tsx';
 import { LEGACY_SECTOR_ROUTES } from './shell/legacySector.tsx';
 import { COUNTRY_ALIASES, countryRoute } from './country/routes.tsx';
 import { AIB_ALIASES, aibHubRoute, aibRoute } from './aib/routes.tsx';
+import { reviewRoute } from './review/routes.tsx';
+import { labRoute } from './policyLab/routes.tsx';
 
 const view = (load: () => Promise<{ default: React.ComponentType }>) => async () => ({ Component: (await load()).default });
 
@@ -47,7 +50,7 @@ function Alias({ to }: { to: string }) {
 
 /** The notice of an old link to the retired allied network design page (/network, /network/:stage). */
 export const NETWORK_RETIRED_NOTICE =
-  'This link points to a page the Explorer does not have. The Allied Industrial Base analysis shows how the coalition absorbs a supply shock, where new investment would close the gaps and which country plays which role.';
+  'This link points to a page the Explorer does not have. The Allied Industrial Base analysis shows how trusted partners would replace lost supply in a disruption, where new investment would close the gaps and which country plays which role.';
 
 /** Old Strategic deep links about one economy -> that section of its Country profile, which embeds
  *  the same views (IA refactor, plan 2). The query string (a custom perspective) is kept; the views
@@ -79,6 +82,8 @@ export const ABOUT_ENGINE_ROUTES: RouteObject[] = [
 ];
 
 export const routes: RouteObject[] = [
+  // Chart of the Day PNG export card (no shell): screenshotted by scripts/chart-of-day-png.mjs
+  { path: '/export/chart-of-the-day/:date', lazy: view(() => import('./chartOfDay/ExportCard.tsx')), errorElement: <RootError /> },
   {
     path: '/',
     element: <AppRoot />,
@@ -97,7 +102,11 @@ export const routes: RouteObject[] = [
       { errorElement: <RouteError />, ...aibHubRoute },
       { errorElement: <RouteError />, ...aibRoute },
       { path: 'about', lazy: view(() => import('./shell/AboutView.tsx')), errorElement: <RouteError /> },
+      // Chart of the Day (2026-11-17): one raw-data chart a day, picked by scripts/chart_of_day/01_chart_of_day.R
+      { path: 'chart-of-the-day/:date?', lazy: view(() => import('./chartOfDay/ChartOfDayView.tsx')), errorElement: <RouteError /> },
       { path: 'glossary', lazy: view(() => import('./shell/GlossaryView.tsx')), errorElement: <RouteError /> },
+      // How to use the Explorer (usability pass, 2026-11-25): five workflows, filed under About
+      { path: 'how-to-use', lazy: view(() => import('./shell/HowToUseView.tsx')), errorElement: <RouteError /> },
       { path: 'sectors', element: <Alias to="/sector" /> },
       { path: 'sector-insights', element: <Alias to="/sector" /> },
       { path: 'strategic-insights', element: <Alias to="/countries" /> },
@@ -105,6 +114,10 @@ export const routes: RouteObject[] = [
       ...LEGACY_PROFILE_LINKS.map((l) => ({ path: l.path, element: <ToProfile section={l.section} /> })),
       ...COUNTRY_ALIASES.map((a) => ({ path: a.path, element: <Alias to={a.to} /> })),
       ...AIB_ALIASES.map((a) => ({ path: a.path, element: <Alias to={a.to} /> })),
+      // Expert review (docs/QC_SYSTEM_DESIGN.md 5): a place, no tab; its own layout and lazy chunks
+      { errorElement: <RouteError />, ...reviewRoute },
+      // Internal prototypes (2026-11-25): /lab/policy-strength, the Industrial Policy Strength module; no tab
+      { errorElement: <RouteError />, ...labRoute },
       { path: '*', element: <ToHome notice="That page does not exist; showing the home page." /> },
     ],
   },

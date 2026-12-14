@@ -1,23 +1,32 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "DEU",
-  "src_sha256": "39a108de55b1fe7dcd1ee3dbd0f885c22a916ba8bbf95d518f7cefa591788732",
-  "facts_sha256": "9129d2c0e64842107b930f0f17e01995996ba715c120a3ec36f97b07af5867a8",
-  "claims_sha256": "e94a8cab08a393cbe924e55c5f969aa31f307db8bc0d8d045f887a47c82e16f8",
-  "words": 2408,
-  "words_tables": 1870,
+  "src_sha256": "6705cc9a5e4c64c9018a1e813d156f9ee2527c09871fcaeb72954ceaa56d9de2",
+  "facts_sha256": "8d4a154d9eb16d2550c3fefe6ef10888fcb98b57a5fa0c5d481b5a5f7eaac2ba",
+  "claims_sha256": "7d447f833758efcfdeeab109465a436bb49145a1644a21a10f8fc3e495d6476a",
+  "words": 2532,
+  "words_tables": 1798,
   "words_sections": {
-    "1": 426,
-    "2": 744,
-    "3": 238,
-    "4": 388,
+    "1": 452,
+    "2": 776,
+    "3": 288,
+    "4": 382,
     "5": 150,
-    "6": 143,
-    "7": 319
+    "6": 139,
+    "7": 345
   },
-  "n_claims": 1121,
-  "n_sentences": 1220,
+  "n_claims": 1160,
+  "n_sentences": 1250,
   "n_errors": 0,
-  "n_warnings": 0,
-  "items": []
+  "n_warnings": 1,
+  "items": [
+    {
+      "id": "l1",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one' outside a token: \"Figure 3, which measures the compact's lead product rather than the step, rates the nuclea\"",
+      "section": 3,
+      "sentence_id": "s3.6"
+    }
+  ]
 }

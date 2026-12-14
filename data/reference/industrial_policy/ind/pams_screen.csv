@@ -1,0 +1,103 @@
+policy_id,decision,record_id,reason
+118,excluded,,"Energy-efficiency, labelling or lighting programme"
+126,excluded,,"Energy-efficiency, labelling or lighting programme"
+461,excluded,,"Energy-efficiency, labelling or lighting programme"
+521,excluded,,"Energy-efficiency, labelling or lighting programme"
+790,excluded,,"Strategy, plan, umbrella act or study implemented through instruments recorded elsewhere"
+845,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+991,excluded,,"Energy-efficiency, labelling or lighting programme"
+1062,excluded,,"Energy-efficiency, labelling or lighting programme"
+1143,excluded,,"Energy-efficiency, labelling or lighting programme"
+1254,excluded,,"Strategy, plan, umbrella act or study implemented through instruments recorded elsewhere"
+1606,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+1614,excluded,,"Strategy, plan, umbrella act or study implemented through instruments recorded elsewhere"
+1801,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+1804,programme,IND-EV-CHARGING,
+1918,excluded,,"Strategy, plan, umbrella act or study implemented through instruments recorded elsewhere"
+2494,excluded,,"Strategy, plan, umbrella act or study implemented through instruments recorded elsewhere"
+2533,excluded,,Trade agreement or international partnership
+2546,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+2559,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+2560,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+2638,excluded,,"Strategy, plan, umbrella act or study implemented through instruments recorded elsewhere"
+2655,programme,IND-RPO,
+2717,programme,IND-STATE-RE-POLICIES,
+2783,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+2808,programme,IND-RE-AUCTIONS,
+2923,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+3400,programme,IND-STATE-RE-POLICIES,
+3401,programme,IND-STATE-RE-POLICIES,
+3403,programme,IND-STATE-RE-POLICIES,
+3415,excluded,,"Strategy, plan, umbrella act or study implemented through instruments recorded elsewhere"
+3703,programme,IND-STATE-RE-POLICIES,
+3704,programme,IND-STATE-RE-POLICIES,
+3705,programme,IND-STATE-RE-POLICIES,
+3715,programme,IND-STATE-RE-POLICIES,
+3747,excluded,,"Strategy, plan, umbrella act or study implemented through instruments recorded elsewhere"
+3748,programme,IND-STATE-RE-POLICIES,
+3750,programme,IND-STATE-RE-POLICIES,
+3752,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+3753,programme,IND-STATE-RE-POLICIES,
+3754,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+3755,programme,IND-STATE-RE-POLICIES,
+3756,programme,IND-STATE-RE-POLICIES,
+3757,programme,IND-STATE-RE-POLICIES,
+3760,programme,IND-STATE-RE-POLICIES,
+3762,programme,IND-STATE-RE-POLICIES,
+3766,programme,IND-STATE-RE-POLICIES,
+3767,programme,IND-STATE-RE-POLICIES,
+3904,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+3920,programme,IND-RE-AUCTIONS,
+3968,programme,IND-STATE-RE-POLICIES,
+3988,programme,IND-RE-AUCTIONS,
+4561,excluded,,"Energy-efficiency, labelling or lighting programme"
+4562,programme,IND-PM-EDRIVE,
+4576,excluded,,"Energy-efficiency, labelling or lighting programme"
+4580,excluded,,"Energy-efficiency, labelling or lighting programme"
+4589,excluded,,"Energy-efficiency, labelling or lighting programme"
+4913,excluded,,"Energy-efficiency, labelling or lighting programme"
+5023,programme,IND-EV-CHARGING,
+5371,programme,IND-EV-CHARGING,
+5519,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+5520,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+5522,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+5919,programme,IND-PM-EDRIVE,
+6125,programme,IND-COMMERCIAL-COAL-MINING,
+6128,excluded,,"Strategy, plan, umbrella act or study implemented through instruments recorded elsewhere"
+6129,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+6130,programme,IND-RDSS,
+6131,programme,IND-PLI-ACC,
+6132,programme,IND-PM-EDRIVE,
+6167,programme,IND-BCD-SOLAR-POWER,
+6183,excluded,,"Strategy, plan, umbrella act or study implemented through instruments recorded elsewhere"
+6723,programme,IND-ISTS-WAIVER,
+6724,excluded,,"Strategy, plan, umbrella act or study implemented through instruments recorded elsewhere"
+7749,programme,IND-EV-CHARGING,
+7752,excluded,,"Strategy, plan, umbrella act or study implemented through instruments recorded elsewhere"
+7802,programme,IND-HELP-OALP,
+7877,programme,IND-GREEN-ENERGY-CORRIDOR,
+7894,programme,IND-PM-KUSUM,
+8127,excluded,,"Strategy, plan, umbrella act or study implemented through instruments recorded elsewhere"
+8130,excluded,,"Strategy, plan, umbrella act or study implemented through instruments recorded elsewhere"
+8176,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+8231,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+8243,excluded,,"Strategy, plan, umbrella act or study implemented through instruments recorded elsewhere"
+8277,excluded,,"Energy-efficiency, labelling or lighting programme"
+8563,excluded,,Trade agreement or international partnership
+8830,excluded,,Trade agreement or international partnership
+9341,programme,IND-ISTS-WAIVER,
+9342,programme,IND-BESS-VGF,
+9613,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+10285,excluded,,"Old, small or general measure (discom liquidity and UDAY reforms, mini-grids, solar cities, early incentives, mine safety rules, regulator act, thermal emission norms with extended deadlines, biogas, skills council, gender project, environment rules)"
+10886,programme,IND-PM-EDRIVE,
+11749,programme,IND-SIGHT-H2-PRODUCTION,
+11760,programme,IND-SIGHT-ELECTROLYSER,
+11772,programme,IND-SIGHT-H2-PRODUCTION,
+11792,programme,IND-SIGHT-H2-PRODUCTION,
+11794,programme,IND-SIGHT-ELECTROLYSER,
+11804,programme,IND-ISTS-WAIVER,
+11908,programme,IND-H2-REFINERY-TENDERS,
+12022,programme,IND-SIGHT-H2-PRODUCTION,
+12038,programme,IND-BATTERY-WASTE-RULES,
+12231,excluded,,Trade agreement or international partnership
+12346,programme,IND-SIGHT-H2-PRODUCTION,

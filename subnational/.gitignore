@@ -1,0 +1,14 @@
+# Data is local (set AIZ_DATA_ROOT, see README): raw caches, interim tables, the SQLite db.
+data/
+db/
+eu/data/
+__pycache__/
+~$*
+# Small result files are tracked here, unlike the repo-wide outputs/ rule.
+!outputs/
+!eu/outputs/
+# ...but not the large or binary GIS exports (rebuild with scripts/export_gis.py / make_qgis_project.py).
+outputs/aiz_map.gpkg
+outputs/aiz_map.qgz
+outputs/ratings_long.csv
+eu/outputs/fine/eu_candidates.geojson

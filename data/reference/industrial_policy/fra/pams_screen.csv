@@ -1,0 +1,85 @@
+policy_id,decision,record_id,reason
+94,excluded,,"Old or ended programme (CITE tax credit ended 2020, hydropower plan, biofuel programme, OSEO / Bpifrance generic innovation aid, 2001 loan guarantees)"
+194,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+204,excluded,,"Strategy, plan or umbrella programme implemented through instruments recorded elsewhere (France 2030, resilience plan, hydrogen strategies, automotive contract, Grenelle, energy framework laws)"
+215,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+280,excluded,,"Strategy, plan or umbrella programme implemented through instruments recorded elsewhere (France 2030, resilience plan, hydrogen strategies, automotive contract, Grenelle, energy framework laws)"
+370,excluded,,"Strategy, plan or umbrella programme implemented through instruments recorded elsewhere (France 2030, resilience plan, hydrogen strategies, automotive contract, Grenelle, energy framework laws)"
+429,excluded,,"Horizontal or general measure (critical entities, windfall levy, power purchasing, anti-waste law, emergency gas plan, carbon tax frozen since 2018, transport renewable-energy tax, industrial emissions, electricity law 2000, rural electrification, ADEME)"
+432,excluded,,"Strategy, plan or umbrella programme implemented through instruments recorded elsewhere (France 2030, resilience plan, hydrogen strategies, automotive contract, Grenelle, energy framework laws)"
+566,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+709,programme,FRA-EV-CHARGING,
+727,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+764,excluded,,"Old or ended programme (CITE tax credit ended 2020, hydropower plan, biofuel programme, OSEO / Bpifrance generic innovation aid, 2001 loan guarantees)"
+826,excluded,,"Old or ended programme (CITE tax credit ended 2020, hydropower plan, biofuel programme, OSEO / Bpifrance generic innovation aid, 2001 loan guarantees)"
+881,excluded,,"Strategy, plan or umbrella programme implemented through instruments recorded elsewhere (France 2030, resilience plan, hydrogen strategies, automotive contract, Grenelle, energy framework laws)"
+979,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+1105,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+1161,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+1191,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+1224,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+1421,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+1784,programme,FRA-EV-CHARGING,
+1799,programme,FRA-EV-CHARGING,
+1955,programme,FRA-EV-TAX,
+1956,programme,FRA-EV-CHARGING,
+2248,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+2250,excluded,,"Old or ended programme (CITE tax credit ended 2020, hydropower plan, biofuel programme, OSEO / Bpifrance generic innovation aid, 2001 loan guarantees)"
+2251,excluded,,"Horizontal or general measure (critical entities, windfall levy, power purchasing, anti-waste law, emergency gas plan, carbon tax frozen since 2018, transport renewable-energy tax, industrial emissions, electricity law 2000, rural electrification, ADEME)"
+2254,excluded,,"Horizontal or general measure (critical entities, windfall levy, power purchasing, anti-waste law, emergency gas plan, carbon tax frozen since 2018, transport renewable-energy tax, industrial emissions, electricity law 2000, rural electrification, ADEME)"
+2256,programme,FRA-GEOTHERMAL-GUARANTEE,
+2531,excluded,,"Strategy, plan or umbrella programme implemented through instruments recorded elsewhere (France 2030, resilience plan, hydrogen strategies, automotive contract, Grenelle, energy framework laws)"
+2548,programme,FRA-RENEWABLE-TENDERS,
+2639,excluded,,"Old or ended programme (CITE tax credit ended 2020, hydropower plan, biofuel programme, OSEO / Bpifrance generic innovation aid, 2001 loan guarantees)"
+2641,excluded,,"Old or ended programme (CITE tax credit ended 2020, hydropower plan, biofuel programme, OSEO / Bpifrance generic innovation aid, 2001 loan guarantees)"
+2642,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+2801,programme,FRA-RENEWABLE-TENDERS,
+3698,programme,FRA-RENEWABLE-TENDERS,
+3901,programme,FRA-RENEWABLE-TENDERS,
+4095,programme,FRA-FLEET-MANDATE,
+4647,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+5017,programme,FRA-EV-CHARGING,
+5171,programme,FRA-NUCLEAR-ACCELERATION-LAW,
+5214,programme,FRA-FLEET-MANDATE,
+6264,excluded,,"Strategy, plan or umbrella programme implemented through instruments recorded elsewhere (France 2030, resilience plan, hydrogen strategies, automotive contract, Grenelle, energy framework laws)"
+6391,excluded,,Industrial decarbonisation or chemicals programme; not specific to these cells
+6681,programme,FRA-RENEWABLE-TENDERS,
+6727,programme,FRA-H2-SUPPORT,
+6728,programme,FRA-EV-CHARGING,
+6741,excluded,,"Strategy, plan or umbrella programme implemented through instruments recorded elsewhere (France 2030, resilience plan, hydrogen strategies, automotive contract, Grenelle, energy framework laws)"
+6902,excluded,,"Strategy, plan or umbrella programme implemented through instruments recorded elsewhere (France 2030, resilience plan, hydrogen strategies, automotive contract, Grenelle, energy framework laws)"
+7023,programme,FRA-SOLAR-MFG,
+7025,programme,FRA-BATTERY-GIGAFACTORY-AID,
+7027,excluded,,Industrial decarbonisation or chemicals programme; not specific to these cells
+7077,excluded,,"Strategy, plan or umbrella programme implemented through instruments recorded elsewhere (France 2030, resilience plan, hydrogen strategies, automotive contract, Grenelle, energy framework laws)"
+7133,excluded,,"Horizontal or general measure (critical entities, windfall levy, power purchasing, anti-waste law, emergency gas plan, carbon tax frozen since 2018, transport renewable-energy tax, industrial emissions, electricity law 2000, rural electrification, ADEME)"
+7357,excluded,,"Horizontal or general measure (critical entities, windfall levy, power purchasing, anti-waste law, emergency gas plan, carbon tax frozen since 2018, transport renewable-energy tax, industrial emissions, electricity law 2000, rural electrification, ADEME)"
+7467,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+7787,programme,FRA-MINING-CODE-REFORM,
+7962,excluded,,"Horizontal or general measure (critical entities, windfall levy, power purchasing, anti-waste law, emergency gas plan, carbon tax frozen since 2018, transport renewable-energy tax, industrial emissions, electricity law 2000, rural electrification, ADEME)"
+7967,programme,FRA-EV-BONUS-ECOSCORE,
+8201,excluded,,"Strategy, plan or umbrella programme implemented through instruments recorded elsewhere (France 2030, resilience plan, hydrogen strategies, automotive contract, Grenelle, energy framework laws)"
+8395,programme,FRA-CRITICAL-METALS,
+8414,programme,FRA-MINING-CODE-REFORM,
+8460,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+8461,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+9064,excluded,,"Horizontal or general measure (critical entities, windfall levy, power purchasing, anti-waste law, emergency gas plan, carbon tax frozen since 2018, transport renewable-energy tax, industrial emissions, electricity law 2000, rural electrification, ADEME)"
+9515,programme,FRA-EV-BONUS-ECOSCORE,
+9574,programme,FRA-FDI-SCREENING,
+9602,excluded,,"Horizontal or general measure (critical entities, windfall levy, power purchasing, anti-waste law, emergency gas plan, carbon tax frozen since 2018, transport renewable-energy tax, industrial emissions, electricity law 2000, rural electrification, ADEME)"
+10155,excluded,,"Horizontal or general measure (critical entities, windfall levy, power purchasing, anti-waste law, emergency gas plan, carbon tax frozen since 2018, transport renewable-energy tax, industrial emissions, electricity law 2000, rural electrification, ADEME)"
+10727,excluded,,"Horizontal or general measure (critical entities, windfall levy, power purchasing, anti-waste law, emergency gas plan, carbon tax frozen since 2018, transport renewable-energy tax, industrial emissions, electricity law 2000, rural electrification, ADEME)"
+10849,programme,FRA-EV-CHARGING,
+10851,excluded,,Industrial decarbonisation or chemicals programme; not specific to these cells
+11135,excluded,,"Horizontal or general measure (critical entities, windfall levy, power purchasing, anti-waste law, emergency gas plan, carbon tax frozen since 2018, transport renewable-energy tax, industrial emissions, electricity law 2000, rural electrification, ADEME)"
+11345,programme,FRA-EV-BONUS-ECOSCORE,
+11346,excluded,,"Strategy, plan or umbrella programme implemented through instruments recorded elsewhere (France 2030, resilience plan, hydrogen strategies, automotive contract, Grenelle, energy framework laws)"
+11348,programme,FRA-EV-TAX,
+11351,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+11352,programme,FRA-EV-CHARGING,
+11354,excluded,,"Horizontal or general measure (critical entities, windfall levy, power purchasing, anti-waste law, emergency gas plan, carbon tax frozen since 2018, transport renewable-energy tax, industrial emissions, electricity law 2000, rural electrification, ADEME)"
+11483,programme,FRA-GEOTHERMAL-GUARANTEE,
+11879,excluded,,Industrial decarbonisation or chemicals programme; not specific to these cells
+11948,programme,FRA-H2-SUPPORT,
+12147,excluded,,"Strategy, plan or umbrella programme implemented through instruments recorded elsewhere (France 2030, resilience plan, hydrogen strategies, automotive contract, Grenelle, energy framework laws)"
+12293,programme,FRA-H2-SUPPORT,

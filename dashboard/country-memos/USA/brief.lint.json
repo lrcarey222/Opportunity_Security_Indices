@@ -1,48 +1,48 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "USA",
-  "src_sha256": "40202c4419363a0bcbda6840a03e18f4a71c4008c52feeef5c48622ad43dfe1c",
-  "facts_sha256": "07ff1cdfdc1fab12b5625be65bb9d3f98c5003edccf66f61bf3560b97c0f64fe",
-  "claims_sha256": "d02398ecc1e6b914a9ef3b4b17512bb337c1011007af41b040fd914d8555190a",
-  "words": 2549,
-  "words_tables": 1825,
+  "src_sha256": "0b0f11f41417506ed67721b04d5acff476c40f76f080d2654c8c721f5b54bc3f",
+  "facts_sha256": "7d16d29199f4322aac30713b018b2d182beee3cddc13d13a44fa347f4800d5c4",
+  "claims_sha256": "c224daf220535cc5f6cb3ff66ed9c5a2fa2b53aa7b18db1e41405624e2b212b2",
+  "words": 3100,
+  "words_tables": 2034,
   "words_sections": {
-    "1": 428,
-    "2": 675,
-    "3": 296,
-    "4": 407,
-    "5": 150,
-    "6": 195,
-    "7": 398
+    "1": 430,
+    "2": 654,
+    "3": 353,
+    "4": 427,
+    "5": 232,
+    "6": 548,
+    "7": 456
   },
-  "n_claims": 1082,
-  "n_sentences": 1205,
+  "n_claims": 1238,
+  "n_sentences": 1306,
   "n_errors": 0,
-  "n_warnings": 4,
+  "n_warnings": 5,
   "items": [
     {
       "id": "l1",
       "severity": "warning",
-      "check": "number_word",
-      "detail": "'four' outside a token: \"Four bargains turn the American market and capital into trusted capacity that allies and t\"",
-      "section": 3,
-      "sentence_id": "s3.12"
+      "check": "long_sentence",
+      "detail": "44 words: \"Rare-earth and wind materials refining is also Catch Up, on high need (94) and a value (59\"",
+      "section": 2,
+      "sentence_id": "s2.43"
     },
     {
       "id": "l2",
       "severity": "warning",
       "check": "number_word",
-      "detail": "'three' outside a token: \"Deployment need by technology, with the largest of its three measures: demand adequacy, th\"",
-      "section": 5,
-      "sentence_id": "s5.6"
+      "detail": "'four' outside a token: \"Four bargains turn the American market and capital into trusted capacity that allies and t\"",
+      "section": 3,
+      "sentence_id": "s3.14"
     },
     {
       "id": "l3",
       "severity": "warning",
       "check": "number_word",
-      "detail": "'third' outside a token: \"Second, protection sits in the top third of the country's steps for wafers and PV cells (6\"",
-      "section": 6,
-      "sentence_id": "s6.34"
+      "detail": "'one' outside a token: \"Each deployment step gets a deployment need and, where one applies, a case for why more is\"",
+      "section": 5,
+      "sentence_id": "s5.1"
     },
     {
       "id": "l4",
@@ -50,7 +50,15 @@
       "check": "number_word",
       "detail": "'six' outside a token: \"Each technology is split into six supply-chain stages, and each step gets a strategic choi\"",
       "section": 0,
-      "sentence_id": "a.3"
+      "sentence_id": "a.4"
+    },
+    {
+      "id": "l5",
+      "severity": "warning",
+      "check": "words",
+      "detail": "main text 3100 words (aim 1800-3050)",
+      "section": null,
+      "sentence_id": null
     }
   ]
 }

@@ -1,5 +1,18 @@
 # Allied Industrial Base (AIB): trade partnerships, investment prioritization and Sectoral Compacts
 
+> **Known drift (checked 2026-11-23 against the shipped bundle `dashboard/public/data/aib/`, created
+> 2026-11-21, git `03560172`).** This is the canonical AIB method (index: [README.md](README.md)), but some run
+> figures below predate that bundle. Where they differ, the bundle is current:
+> - **Demand scope:** the text says 57 economies; the bundle protects 59 (`meta.nDemandScope`: the 31 core
+>   members and 28 partners of `config/coalition.yml`).
+> - **Nodes:** section 2 says 78 nodes (74 optimized); sections 2 and 14 and the bundle have 77.
+> - **Schema:** section 13 says `osi-aib` v2; the bundle is version 3.
+> - **Hosts (section 16.3):** the text says ranked hosts almost always tie, so no compact names a host; in the
+>   bundle, `strategic.compacts[].scenarios.*.buildHosts` names a host in 17 of 40 compact scenarios (with
+>   `buildHostTies` beside it), and `investmentFlows.hosts` ranks hosts per node.
+> - **Allied network design:** the "sibling" design (`scripts/30`, section 10 of `docs/methodology.md`) was retired
+>   on 2026-10-17 and is not run.
+
 (`config/aib.yml`; pure functions in `R/aib/`; IO in `scripts/31_build_aib_trade_network.R`,
 `scripts/32_build_aib_partnerships.R`, `scripts/33_build_aib_strategic_layer.R` (the strategic layer,
 section 16) and `scripts/84_export_aib_data.R`; tests `tests/testthat/test-aib-*.R`; dashboard view
@@ -45,7 +58,7 @@ worth preserving, no compact needed, several compacts in one technology.
 | Friendshore, investor/buyer -> host | `partner_friendshore_tbl.rds`, variable `Friendshore Index` |
 | Production / capacity shares | `major_supplier_shares_tbl.rds` (IEA refining and mining), GCIM operational capacity |
 | Policy / climate | IEA PAMS (`policy_outputs.rds$policy_agg`), CAT ratings (`cat_prepare_ratings()`, `partnership_strength_clean_policy()`) |
-| Coalition (the default demand scope: core and partner tiers) | `coalition_tbl.rds` |
+| Coalition (the default demand scope: core and partner tiers, plus `treat_as_allied` since 2026-11-25) | `coalition_tbl.rds`, `config/aib_strategic_layer.yml` |
 | LP solver | GLPK via Rglpk (installed with the allied network's MILP stack) |
 
 The allied network design is normative and closed (index scores, no USD, no shocks, no sub-sector
@@ -241,8 +254,8 @@ benchmark. They have no class under the scenario.
 **Demand scope and candidate-partner universe** are separate (`demand_scope`,
 `candidate_partner_universe`; modes `configured` (a list), `coalition` (tiers of `coalition_tbl.rds`)
 or `global`; `--demand-scope` / `--partner-universe` override them). The **demand scope** is the set of
-importers whose lost supply is restored (default: the allied core and partner tiers, 57 economies,
-less the shocked economy); coverage is the share of their baseline traded demand served after the
+importers whose lost supply is restored (default: the trusted network, less the shocked economy; see the
+note below); coverage is the share of their baseline traded demand served after the
 shock and shock exposure the share lost. The **candidate partners** are the exporters that may open,
 expand or redirect relationships toward the scope (default: every economy) with at least USD 1m
 **and** 0.05% of the node's world exports (the larger bar binds); smaller exporters, and exporters
@@ -253,6 +266,16 @@ economy's other customers, as the AIB's problem. Open ship registries (Liberia, 
 Panama, the Bahamas; `trade.exclude_from_universe`) are in neither set: vessels (HS 89, tankers and
 platforms in the Oil and Gas baskets) trade through the flag they fly, so those economies appear as
 large importers and exporters of ships. Their shipments stay as observed.
+
+**One allied set (2026-11-25, user decision: "allied" is the 64-economy trusted network, always the same
+coalition).** `demand_scope: include_treat_as_allied: true` makes a `coalition` demand scope also take
+`config/aib_strategic_layer.yml` `allied.treat_as_allied` (Taiwan, Switzerland, Slovenia, Iceland, the UAE),
+the one file that keeps that list (`R/aib/aib_scope.R` `aib_resolve_set()`; scripts/32 reads the list and
+records the protected set in `meta$demand_iso` and the economies it added in `meta$demand_treat_as_allied`).
+The demand scope is then the coalition's 31 core and 28 partner economies plus those five: 64, the same set
+that holds the AIB roles (the strategic layer takes its allied set from `meta$demand_iso`, so the two can no
+longer differ). Before, their own demand stayed outside the scope (59 economies; 57 in the October runs) and
+they held no demand role. The candidate-partner universe is unchanged (global).
 
 **Supply scenarios**, kept apart in every output:
 
@@ -559,7 +582,13 @@ roles are read from the pairs kept.
 `aib_classify_nodes()`, headline shock and scenario, thresholds in `classification`, in this order:
 
 1. **INSUFFICIENT DATA**: not optimized;
-2. **LOW INTERVENTION**: shock exposure below 15%;
+2. **LOW INTERVENTION**: shock exposure below 15%. Exposure is trade-based (the shock's lost share of allied traded
+   demand) except where the node's physical data are complete and diverge from trade by
+   `supply_constraint.exposure_on_production_divergence` (0.25) or more: under the production-constrained mode
+   the rule then reads the larger of trade exposure and the shocked economies' share of world production
+   (`classification_exposure`, `exposure_basis = production`; NEIS 2026-12-10, GC_031: polysilicon, China 11% of
+   allied traded demand and 97% of world production). The bundle keeps `exposure` on trade and adds
+   `classificationExposure` and `exposureBasis`;
 3. **BUILD**: residual gap >= 10% after optimized trade;
 4. **MANAGE SPECIALIZATION**: resilient, but the optimized solution's largest supplier holds >= 40%,
    or its three largest suppliers >= 75%, or diversifying to a 40% limit costs >= 5 points;
@@ -1217,7 +1246,8 @@ scenario (`aib_strategic_portfolio()`):
   with a compact role of largest relevance, 16.6). The institutional slots are the scenario's, from the
   coalitions of the compact's workstreams (Managed Interdependence and Decoupling only), restricted to
   the allied set (the demand scope plus `allied.treat_as_allied`, Taiwan and Switzerland; 2026-10-21
-  review): `coalition_members` (allied minimum-coalition members), `critical_supply_partners` (allied
+  review; since 2026-11-25 the demand scope already holds `treat_as_allied`, so the allied set is the demand
+  scope): `coalition_members` (allied minimum-coalition members), `critical_supply_partners` (allied
   critical partners with >= 5% of world supply of a node of the compact), `critical_external_dependencies`
   (non-allied only), `allied_outside_core` (allied economies a workstream lists as a critical external
   dependency that are in no core coalition of the compact and are not among its `core_countries`),
@@ -1266,13 +1296,26 @@ model's rank where it is credited (evidence; inside a tie it is the capability t
 of world supply of one mapped node, or >= 5% of three): 73 in the run. Non-allied economies are
 assessed on the three supply roles only; they appear as suppliers and dependencies, never as members.
 
+**Role eligibility: allied only (2026-11-23, user decision).** `roles: non_allied_roles: false` (the default):
+only allied economies (the demand scope plus `allied.treat_as_allied`) hold Strategic AIB Roles or
+compact-specific roles. Every role, the supply roles included, is assessed among allied economies, so the
+percentiles below rank allied economies against each other only. The non-allied major suppliers keep their
+metrics and `major_supplier` flag (supplier evidence) and stay in the division of labour, the workstreams'
+external dependencies, the stress lens and the nodes' supplier lists, but get no role row, no compact role
+and no place among a compact's lead suppliers (`core_long`); the bundle lists allied economies only in
+`strategic.countries`. `non_allied_roles: true` restores the earlier rule described in this section (non-allied
+major suppliers on the three supply roles, "(non-allied supplier)" compact roles). Effect on the 2026-11-21
+current-trade run: 74 -> 61 assessed economies in the bundle, 29 -> 24 with a role, 253 -> 225 compact roles
+(all 28 non-allied removed, the allied 225 unchanged); ESP and GBR gain a secondary RPA
+(docs/PARTNER_ELIGIBILITY_AND_FRAMING.md section 8).
+
 ### 16.5 The seven roles: two gates each
 
 | code | role | gate 1 (size) | gate 2 (breadth / depth) | assessed among |
 |---|---|---|---|---|
-| RPA | Resource & Processing Anchor | anchor positions in resource and processing nodes | mean position share over those nodes | allied + major suppliers |
-| STM | Specialized Technology & Manufacturing Anchor | exports in specialist positions / world trade of the manufacturing nodes | compacts with a specialist position | allied + major suppliers |
-| SMI | Scale Manufacturing & Integration Platform | manufacturing exports / world trade of the manufacturing nodes | compacts with >= 5% of world exports in >= 2 manufacturing nodes (nodes, not steps, since 2026-10-21: a one-step chain such as EVs could never count) | allied + major suppliers |
+| RPA | Resource & Processing Anchor | anchor positions in resource and processing nodes | mean position share over those nodes | allied (allied + major suppliers before 2026-11-23) |
+| STM | Specialized Technology & Manufacturing Anchor | exports in specialist positions / world trade of the manufacturing nodes | compacts with a specialist position | allied (allied + major suppliers before 2026-11-23) |
+| SMI | Scale Manufacturing & Integration Platform | manufacturing exports / world trade of the manufacturing nodes | compacts with >= 5% of world exports in >= 2 manufacturing nodes (nodes, not steps, since 2026-10-21: a one-step chain such as EVs could never count) | allied (allied + major suppliers before 2026-11-23) |
 | DMA | Demand & Market Anchor | mean share of allied demand | mean net-import share of end-use goods (the nodes of each compact's last step; manufactured goods before 2026-10-21, which counted input buying) | allied |
 | CIA | Capital & Investment Anchor | outward CM-FDI capital | outward IMF DIP position (conduit-free) | allied, not conduits |
 | DSP | Development & Scale-Up Platform | its credited share of new capacity on nodes that need it (US$) | scale-up rate (momentum nodes / presence nodes) | allied |
@@ -1348,8 +1391,8 @@ the division-of-labour matrix are `aib_compact_division_of_labour.csv` and `step
 
 ### 16.7 Narratives and bilateral theses
 
-**Narratives** (`aib_country_role_narratives()`): one per allied economy and per non-allied supplier
-with a role, assembled from slots so the dashboard can show them separately; no text is written for a
+**Narratives** (`aib_country_role_narratives()`): one per allied economy and (with `non_allied_roles: true`
+only) per non-allied supplier with a role, assembled from slots so the dashboard can show them separately; no text is written for a
 particular country. `headline` (no role / no primary role / the one primary role / "{Role 1} with ...
 roles" when it leads the second by >= 3 points / otherwise "Combines ... roles"), `secondary`, `first_on`
 (gate metrics where it ranks first among allied economies), `contributes` (its three anchor or

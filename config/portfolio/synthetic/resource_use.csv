@@ -1,0 +1,14 @@
+"intervention_id","resource_id","use","supply"
+"STOR_DEPLOY","interconnect_gw",4,0
+"GRA_DOM_LG","interconnect_gw",2,0
+"XFMR_GRANT","interconnect_gw",1,0
+"TX_REGION","interconnect_gw",0,6
+"STOR_INTERCONNECT","interconnect_gw",0,2
+"GOES_DOM","skilled_trades",4,0
+"XFMR_GRANT","skilled_trades",4,0
+"NUC_FORGINGS","skilled_trades",3,0
+"GRA_DOM_LG","skilled_trades",3,0
+"XFMR_WORKFORCE","skilled_trades",0,6
+"MAG_DOM_PF","skilled_trades",2,0
+"MAG_DOM_GRANT","skilled_trades",2,0
+"MAG_DOM_NIB","skilled_trades",2,0

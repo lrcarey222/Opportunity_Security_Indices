@@ -1,0 +1,9 @@
+country,tech,stage,maturity,maturity_confidence,maturity_rationale,maturity_sources,objectives,context_note
+USA,Electric Vehicles,Refining,foak,medium,"Light rare-earth separation runs at one domestic site; heavy rare-earth separation and metal making are at first-commercial scale.",policy_evidence UJ-001; UJ-002,security;competitiveness,Illustrative; not reviewed.
+USA,Wind,Refining,foak,medium,Same physical node as Electric Vehicles | Refining.,policy_evidence UJ-001; UJ-002,security;competitiveness,Illustrative; not reviewed.
+USA,Electric Vehicles,Components,foak,low,"NdFeB magnet lines were commissioned in 2026 and are ramping.",policy_evidence CCRM-33,security;competitiveness,Illustrative; not reviewed.
+USA,Batteries,Assembly,scale_up,medium,"Several cell gigafactories operate; costs remain above the global leader.",policy_evidence CBAT-03; CBAT-16,competitiveness;security,Illustrative; not reviewed.
+USA,Electric Grid,Refining,mature,low,"An established but single-producer industry: mature process, thin capacity. Whether expansion support should be judged against mature or scale-up fit is a judgement for review.",policy_evidence UJ-017; UJ-018,security,Illustrative; maturity is a flagged judgement.
+USA,Electric Grid,Assembly,scale_up,low,"Domestic production exists but meets a minority of power-transformer demand.",policy_evidence UJ-016,security;deployment,Illustrative; no policy records in the illustrative set.
+USA,Solar,Components,foak,low,"Crystalline cell output is small and wafering is at first-commercial scale.",policy_evidence CSOL-24,competitiveness;security,Illustrative; not reviewed.
+USA,Nuclear,Deployment,foak,medium,"First SMR units are in licensing and construction.",policy_evidence UJ-007; E30,deployment;security,Illustrative; no policy records in the illustrative set.

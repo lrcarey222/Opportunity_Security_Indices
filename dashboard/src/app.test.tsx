@@ -339,15 +339,25 @@ describe('home and the shell', () => {
       expect(await screen.findByRole('heading', { level: 1, name: 'Where should countries build, partner and rely on allies?' }, { timeout: 20_000 })).toBeTruthy();
       expect(pathOf(router)).toBe('/');
       expect(document.title).toBe('Allied Industrial Base Explorer | NEIS Center');
-      // three entry cards (a Sector, a Country, the Allied Industrial Base) with the brief's CTAs to the
-      // landing pages, the jump pickers, the questions; no tab is current on Home
+      // four entry cards (usability pass 2026-11-25: a Sector, a Country, partnership opportunities, a compact) with their
+      // CTAs to the landing pages, the jump pickers, the questions; no tab is current on Home
       const cards = screen.getByRole('region', { name: 'Start here' });
-      expect(within(cards).getAllByRole('heading', { level: 2 }).map((h) => h.textContent)).toEqual(['Explore a Sector', 'Explore a Country', 'Explore the Allied Industrial Base']);
+      expect(within(cards).getAllByRole('heading', { level: 2 }).map((h) => h.textContent)).toEqual([
+        'Explore a Sector',
+        'Explore a Country',
+        'Explore Partnership Opportunities',
+        'Explore a Compact',
+      ]);
       expect(within(cards).getAllByRole('link', { name: /^Explore / }).map((a) => [a.textContent, a.getAttribute('href')])).toEqual([
         ['Explore sectors', '/sector'],
         ['Explore countries', '/countries'],
-        ['Explore the Allied Industrial Base', '/aib'],
+        ['Explore partnerships', '/aib/partnerships'],
+        ['Explore compacts', '/compacts'],
       ]);
+      // no card needs the term Allied Industrial Base; the line under the cards names it and links its overview
+      expect(within(cards).queryByText(/Allied Industrial Base/)).toBeNull();
+      expect(within(screen.getByTestId('aib-one-line')).getByRole('link', { name: /Allied Industrial Base overview/ }).getAttribute('href')).toBe('/aib');
+      expect(within(screen.getByTestId('how-to-use-line')).getByRole('link').getAttribute('href')).toBe('/how-to-use');
       expect(screen.queryByText(/Strategic Insights/)).toBeNull();
       expect(screen.queryByText(/How the modules fit together/)).toBeNull();
       expect(screen.getAllByRole('heading', { level: 3 }).length).toBe(6);
@@ -364,11 +374,12 @@ describe('home and the shell', () => {
       // the Country card speaks the canonical framework, its glyph a miniature Country Strategy Map (design section 5; colour
       // alone since 2026-10-30): three technology rows x six stages, all six choice colours and a node not assessed, no
       // letters or arrows, Accelerate only in the Deployment column; no legacy corner glyph
-      expect(screen.getByText(/^See what the country needs, where it has a real industrial opportunity, how strong its current position is, and whether policy/)).toBeTruthy();
+      expect(screen.getByText(/^Pick a country to see its recommended choice at each supply-chain step/)).toBeTruthy();
       expect(screen.getByText(/^A six-stage strategy map: what to secure, preserve, catch up in, partner for, accelerate or leave open/)).toBeTruthy();
       // the strategic question leads each card, and the Allied Industrial Base is told in one line (the NEIS copy refresh)
       expect(screen.getByText('Where are the real bottlenecks and opportunities?')).toBeTruthy();
-      expect(screen.getByText('How should allies divide the work?')).toBeTruthy();
+      expect(screen.getByText('Who should work with whom, and for what?')).toBeTruthy();
+      expect(screen.getByText('Which bottlenecks need a few countries to act together?')).toBeTruthy();
       expect(screen.getByTestId('aib-one-line').textContent).toContain('Build what matters. Specialize where allies are strongest.');
       expect(screen.getByText(/No country needs to make everything\./)).toBeTruthy();
       expect(document.body.textContent).not.toMatch(AVOID_RE);
@@ -385,7 +396,7 @@ describe('home and the shell', () => {
       }
       expect(glyphCells.filter((c) => c.getAttribute('data-verb') === 'accelerate').every((c) => [...(c.parentElement?.children ?? [])].indexOf(c) === 4)).toBe(true);
       expect(screen.queryByTestId('quadrant-glyph')).toBeNull();
-      expect(screen.getByRole('link', { name: 'Which bottlenecks justify a Sectoral Compact?' }).getAttribute('href')).toBe('/compacts');
+      expect(screen.getByRole('link', { name: 'Where does coordination change the outcome?' }).getAttribute('href')).toBe('/aib');
       expect(screen.getByRole('link', { name: 'glossary' }).getAttribute('href')).toBe('/glossary');
       expect(bareAcronyms(document.body)).toEqual([]);
       await settle(300);
@@ -393,8 +404,9 @@ describe('home and the shell', () => {
       expect(create).not.toHaveBeenCalled();
       expect(peekEngineClient()).toBeNull();
       expect(screen.queryByTestId('coverage-glyph')).toBeNull();
-      // idle: the Sector manifest (no-cache), then the sector-meta bytes; the country picker's options
-      expect(idle.length).toBe(2);
+      // idle: the Sector manifest (no-cache), then the sector-meta bytes; the country picker's options; and (since
+      // 2026-11-17) the Chart of the Day strip, which loads its index only then
+      expect(idle.length).toBe(3);
       await act(async () => {
         for (const f of idle) f();
         await new Promise((r) => setTimeout(r, 50));
@@ -416,13 +428,19 @@ describe('home and the shell', () => {
       expect(screen.getByRole('link', { name: 'Where are the reserves?' }).getAttribute('aria-describedby')).toBeNull();
       const n = manifest.coverage_glyph.filter((g) => g.country_data).length;
       // 11 headline technologies x 6 stages, one row per technology, the stages across
-      expect(screen.getByText(`Country data for ${n} of 66 technology-stage cells`)).toBeTruthy();
+      expect(screen.getByText(`Country-level data for ${n} of 66 technology-and-stage combinations`)).toBeTruthy();
       const glyph = screen.getByTestId('coverage-glyph');
       expect(glyph.children.length).toBe(66);
       expect(glyph.className).toContain('grid-cols-6');
       expect([...glyph.children].filter((c) => c.className.includes('bg-ink-500')).length).toBe(n);
       expect(create).not.toHaveBeenCalled();
-      expect(screen.getByText(/Sector data: export 2026-10-10 18:00 UTC/)).toBeTruthy();
+      // the footer's version stamp (2026-11-23): the method version and the builds this page knows (the sector
+      // manifest here); no data release until a posture or Allied Industrial Base stamp is known
+      const stamp = screen.getByTestId('version-stamp');
+      expect(stamp.querySelector('summary')?.textContent).toBe('Version');
+      expect(stamp.textContent).toContain('Method version: decision framework (2026-10-30)');
+      expect(stamp.textContent).toContain(`sector ${manifest.bundle_id.slice(0, 8)}`);
+      expect(screen.getByRole('link', { name: /Advanced explorer/ }).getAttribute('href')).toBe('/sector/explore');
     } finally {
       globalThis.fetch = realFetch;
       delete w.requestIdleCallback;
@@ -533,7 +551,7 @@ describe('home and the shell', () => {
     for (const path of ['/network', '/network/batteries-midstream?h=80']) {
       const router = renderAt(path);
       await waitFor(() => expect(router.state.location.pathname).toBe('/aib'), { timeout: 20_000 });
-      expect(await screen.findByText(/This link points to a page the Explorer does not have\. The Allied Industrial Base analysis shows how the coalition absorbs a supply shock/, {}, { timeout: 20_000 })).toBeTruthy();
+      expect(await screen.findByText(/This link points to a page the Explorer does not have\. The Allied Industrial Base analysis shows how trusted partners would replace lost supply in a disruption/, {}, { timeout: 20_000 })).toBeTruthy();
       cleanup();
     }
     await settle(300);
@@ -567,7 +585,8 @@ describe('home and the shell', () => {
       const tabs = screen.getByRole('navigation', { name: 'Modules' });
       expect(within(tabs).getByRole('link', { name: 'About' }).getAttribute('aria-current')).toBe('true');
       const pages = screen.getByRole('navigation', { name: 'About pages' });
-      expect(within(pages).getAllByRole('link').map((a) => a.getAttribute('href'))).toEqual(['/about', '/methods', '/data', '/glossary']);
+      expect(within(pages).getAllByRole('link').map((a) => a.getAttribute('href'))).toEqual(['/about', '/how-to-use', '/methods', '/data', '/glossary']);
+      expect(within(screen.getByTestId('how-to-use-line')).getByRole('link', { name: /How to use the Explorer/ }).getAttribute('href')).toBe('/how-to-use');
       expect(within(screen.getByRole('main')).getByRole('link', { name: 'Methods' }).getAttribute('href')).toBe('/methods');
       expect(bareAcronyms(document.body)).toEqual([]);
       expect(peekEngineClient()).toBeNull();
@@ -702,7 +721,8 @@ describe('home and the shell', () => {
       fireEvent.click(within(footer).getByRole('link', { name: 'Glossary' }));
       await waitFor(() => expect(pathOf(router)).toBe('/glossary'), { timeout: 20_000 });
       expect(await screen.findByRole('heading', { level: 1, name: 'Glossary' }, { timeout: 20_000 })).toBeTruthy();
-      expect(document.title).toBe('Glossary | Allied Industrial Base Explorer | NEIS Center');
+      // the title is set in an effect a tick after the heading renders (the page now also mounts the trusted-network slot)
+      await waitFor(() => expect(document.title).toBe('Glossary | Allied Industrial Base Explorer | NEIS Center'));
       const tabs = screen.getByRole('navigation', { name: 'Modules' });
       expect(within(tabs).getAllByRole('link').filter((a) => a.getAttribute('aria-current')).map((a) => a.textContent)).toEqual(['About']);
       expect(document.getElementById('term-psi')).toBeTruthy();

@@ -26,6 +26,22 @@ raw_input_default_id <- function(x) {
   gsub("^_+|_+$", "", base)
 }
 
+# Same vocabulary as SOURCE_REDISTRIBUTION in R/sources/source_register.R (kept literal here so
+# this helper does not depend on R/ being sourced first).
+OPSI_RAW_REDISTRIBUTION <- c("open", "cite_only", "internal")
+
+raw_input_redistribution <- function(x, id) {
+  if (is.null(x) || length(x) == 0) return(NA_character_)
+  x <- as.character(x)[1]
+  if (!x %in% OPSI_RAW_REDISTRIBUTION) {
+    stop(
+      "Unknown redistribution '", x, "' for raw input '", id, "'. Expected one of: ",
+      paste(OPSI_RAW_REDISTRIBUTION, collapse = ", ")
+    )
+  }
+  x
+}
+
 normalize_raw_input_entry <- function(entry) {
   if (is.character(entry) && length(entry) == 1) {
     entry <- list(path = entry)
@@ -114,6 +130,16 @@ normalize_raw_input_entry <- function(entry) {
     owner = as_chr(entry$owner, "unassigned"),
     vintage = as_chr(entry$vintage),
     licence = as_chr(entry$licence),
+    # Source-register fields (R/sources/source_register.R): optional, human-curated, carried across
+    # regeneration like the rest of the provenance block.
+    publisher = as_chr(entry$publisher),
+    redistribution = raw_input_redistribution(entry$redistribution, id),
+    retrieved = as_chr(entry$retrieved),
+    published = as_chr(entry$published),
+    coverage = as_chr(entry$coverage),
+    units = as_chr(entry$units),
+    limitations = as_chr(entry$limitations),
+    consumers = if (is.null(entry$consumers)) character() else as.character(unlist(entry$consumers)),
     notes = as_chr(entry$notes),
     optional = isTRUE(entry$optional),
     retain = isTRUE(entry$retain),

@@ -8,9 +8,10 @@ import { rowsToCsv } from '../lib/csv.ts';
 import { DEPLOYMENT_STAGE, isLegacyStage, isProducingStage, legacyStageCorresponds, legacyStageTargetName, stageDisplay, stageRank } from '../lib/stages.ts';
 import type { DivisionNode, PostureCell, PostureCore, PostureMeta } from './contract.ts';
 import {
-  ALIGNMENT_LABEL, choiceWord, DEPLOY_MODE_LABEL, deliveryWords, EVIDENCE_LABEL, flagWords, GAP_LABEL, MODE_LABEL, MOMENTUM_LABEL, MOMENTUM_UNAVAILABLE, NEED_TYPE_LABEL,
+  ALIGNMENT_LABEL, choiceWord, deployCaseWords, DEPLOY_MODE_LABEL, deliveryWords, EVIDENCE_LABEL, flagWords, GAP_LABEL, MODE_LABEL, MOMENTUM_LABEL, MOMENTUM_UNAVAILABLE, NEED_TYPE_LABEL,
   PATHWAY_LABEL, POSTURE_LABEL, RATIONALE_LABEL, VERB_LABEL, VERB_ORDER, verbOf,
 } from './grammar.ts';
+import { allianceTier, trustedNetwork } from './trustedNetwork.ts';
 import { rollupWords } from './yards.ts';
 
 /** The counts of one set of nodes: the three families, not assessed, and the six verbs. */
@@ -170,12 +171,21 @@ export interface PostureTile {
   sub: string;
 }
 
-/** The AIB division's three header metrics, as tiles. */
+/**
+ * The AIB division's three header metrics, as tiles. The first counts the trusted network (2026-11-25: the one
+ * allied set, whose demand the stress tests protect) from the posture core's country tiers + treat_as_allied.
+ */
 export function aibHeaderTiles(core: PostureCore): PostureTile[] {
   const h = aibHeader(core);
+  const net = trustedNetwork(core.countries);
   return [
-    { id: 'core', label: 'Core coalition members', value: String(h.coreMembers), sub: `${core.aibHeader.members} members in all` },
-    { id: 'covered', label: 'Priority steps with a credible trusted supplier and backup', value: pct(h.coveredShare), sub: `of ${plural(h.priorityNodes, 'supply-chain step')} coalition members rely on partners to supply or secure` },
+    {
+      id: 'core',
+      label: 'Trusted network',
+      value: String(net.size),
+      sub: `${plural(net.count.core, 'core member')}, ${plural(net.count.partner, 'partner')} and ${net.count.allied} treated as allied: the economies whose demand the stress tests protect`,
+    },
+    { id: 'covered', label: 'Priority steps with a credible trusted supplier and backup', value: pct(h.coveredShare), sub: `of ${plural(h.priorityNodes, 'supply-chain step')} countries rely on partners to supply or secure` },
     { id: 'gaps', label: 'Remaining allied gaps', value: String(h.unresolvedGaps), sub: 'priority steps that still have a gap' },
   ];
 }
@@ -255,7 +265,7 @@ export interface PostureRow {
   key: string;
   iso3: string;
   country: string;
-  /** coalition tier: "core", "partner", or null */
+  /** trusted-network tier (allianceTier): "core", "partner", "allied" (treated as allied), or null outside it */
   tier: string | null;
   tech: string;
   /** the stage id (the data vocabulary) */
@@ -271,6 +281,8 @@ export interface PostureRow {
   choice: string | null;
   mode: string | null;
   deployMode: string | null;
+  /** the deployment case in words ("energy security and demand growth"; Deployment only) */
+  deployCase: string | null;
   rationale: string | null;
   needType: string | null;
   need: number | null;
@@ -336,13 +348,14 @@ function postureRow(
 ): PostureRow {
   const tier = tiers[iso3];
   return {
-    key, iso3, country: names[iso3] ?? iso3, tier: tier === 'core' || tier === 'partner' ? tier : null, tech, stage, stageName: stageDisplay(stage),
+    key, iso3, country: names[iso3] ?? iso3, tier: ((t) => (t === 'none' ? null : t))(allianceTier(iso3, tier)), tech, stage, stageName: stageDisplay(stage),
     classified: c !== null,
     posture: c?.posture ?? null,
     postureWord: c ? POSTURE_LABEL[c.posture] : null,
     choice: c ? choiceWord(c) : null,
     mode: c?.posture === 'C' && c.mode ? MODE_LABEL[c.mode] : null,
     deployMode: c?.posture === 'D' && c.deployMode ? DEPLOY_MODE_LABEL[c.deployMode] : null,
+    deployCase: c?.posture === 'D' && c.deployCase ? (c.deployCase === 'none' ? 'none' : deployCaseWords(c.deployCase)) : null,
     rationale: c?.posture === 'S' && c.rationale ? RATIONALE_LABEL[c.rationale] : null,
     needType: c ? NEED_TYPE_LABEL[c.needType] : null,
     need: c?.need ?? null,
@@ -395,21 +408,22 @@ export function sectorPostureRows(core: PostureCore, tech: string, stage: string
  * the market measure) and industrial_opportunity (the market prize); yards: the node's yards with its layers.
  */
 export const POSTURE_CSV_COLS = [
-  'country', 'iso3', 'coalition_tier', 'technology', 'stage', 'stage_name', 'classified', 'posture', 'compete_mode', 'deploy_mode', 'choice', 'secure_rationale',
+  'country', 'iso3', 'coalition_tier', 'technology', 'stage', 'stage_name', 'classified', 'posture', 'compete_mode', 'deploy_mode', 'deploy_case', 'choice', 'secure_rationale',
   'need_type', 'supply_chain_need', 'deployment_need', 'strategic_industrial_value', 'industrial_opportunity', 'yards', 'competitive_position', 'world_supply_share', 'pathway_credible',
-  'policy_alignment', 'alignment_confidence', 'evidence', 'posture_confidence', 'trade_momentum', 'first_partner', 'first_partner_iso3', 'partner_gap',
+  'policy_alignment', 'alignment_confidence', 'evidence', 'posture_confidence', 'trade_momentum', 'first_partner', 'first_partner_iso3', 'first_partner_in_trusted_network', 'partner_gap',
   'borderline', 'consistency_flag',
 ] as const;
 
 /** The posture rows as CSV records (POSTURE_CSV_COLS; shares and percentiles as fractions, 0 to 1). */
-export function postureCsvRows(rows: PostureRow[]): Record<string, unknown>[] {
+export function postureCsvRows(rows: PostureRow[], net?: { has: (iso3: string | null | undefined) => boolean } | null): Record<string, unknown>[] {
   return rows.map((r) => ({
     country: r.country, iso3: r.iso3, coalition_tier: r.tier, technology: r.tech, stage: r.stage, stage_name: r.stageName, classified: r.classified,
-    posture: r.postureWord, compete_mode: r.mode, deploy_mode: r.deployMode, choice: r.choice, secure_rationale: r.rationale, need_type: r.needType,
+    posture: r.postureWord, compete_mode: r.mode, deploy_mode: r.deployMode, deploy_case: r.deployCase, choice: r.choice, secure_rationale: r.rationale, need_type: r.needType,
     supply_chain_need: r.supplyChainNeed, deployment_need: r.deploymentNeed, strategic_industrial_value: r.strategicValue, industrial_opportunity: r.market,
     yards: r.yards, competitive_position: r.cp,
     world_supply_share: r.share, pathway_credible: r.pathway, policy_alignment: r.alignment, alignment_confidence: r.alignmentConfidence, evidence: r.evidence,
-    posture_confidence: r.confidence, trade_momentum: r.momentum, first_partner: r.partner1Name, first_partner_iso3: r.partner1, partner_gap: r.partnerGap,
+    posture_confidence: r.confidence, trade_momentum: r.momentum, first_partner: r.partner1Name, first_partner_iso3: r.partner1,
+    first_partner_in_trusted_network: r.partner1 && net ? net.has(r.partner1) : null, partner_gap: r.partnerGap,
     borderline: r.borderline, consistency_flag: r.flag,
   }));
 }

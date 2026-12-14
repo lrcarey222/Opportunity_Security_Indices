@@ -50,6 +50,7 @@ import { Legend } from '../../charts/legends.tsx';
 import { SankeyChart, type SankeyFlow } from '../../charts/Sankey.tsx';
 import { TableView, type Col } from '../../components/TableView.tsx';
 import { EmptyState, FilterRow, Loading, Notice, PageHead, Select } from '../../components/ui.tsx';
+import { Term } from '../../components/Term.tsx';
 import { useCountryManifest } from '../../country/data/hooks.ts';
 import { cellLabel } from '../../lib/format.ts';
 import { isSupplyStage } from '../../lib/stages.ts';
@@ -62,10 +63,13 @@ import { AGGREGATE_NAMES, agreementList, agreementNames, agreementTies, alignmen
 import { kindOf, type LensId, type PartnershipKind } from '../../partnerships/lenses.ts';
 import { LensCard, PartnershipLenses, RankedNames, type LensPanelSpec } from '../../partnerships/PartnershipLenses.tsx';
 import { RelationshipThesis } from '../../partnerships/RelationshipThesis.tsx';
+import { StrategicCase } from '../../partnerships/StrategicCase.tsx';
 import { thesisPartners } from '../../partnerships/thesis.ts';
 import { PAGE, useAibCtx } from '../AibLayout.tsx';
 import type { AibBaselineScenarioDoc, AibInvestmentFlows, AibManagedScenarioDoc, AibMeta, AibScenarioId, AibStrategic } from '../contract.ts';
+import { tradeWhen } from '../contract.ts';
 import { ClassChip } from '../charts/ClassChip.tsx';
+import { ReportIssueButton } from '../../review/components/ReportIssueButton.tsx';
 import { useAibScenarioDoc, type ScenarioLoad } from '../data/hooks.ts';
 import { fmtPp, fmtScore, fmtShare, fmtUsd, listWords, plural } from '../derive/format.ts';
 import {
@@ -377,7 +381,7 @@ const csvScenario = (rows: Record<string, unknown>[], meta: AibMeta, id: AibScen
 
 export default function AibPartnershipsView() {
   useTitle('Partnerships', 'aib');
-  const { doc, tx, strategic, name: nameOf, href } = useAibCtx();
+  const { doc, tx, strategic, strategicScenario, name: nameOf, href } = useAibCtx();
   const [params, setParams] = useSearchParams();
   const mode = modeOf(params.get('mode'));
   const raw: PartnershipFilter = { country: params.get('country'), tech: params.get('tech'), stage: params.get('stage'), node: params.get('node') };
@@ -464,9 +468,18 @@ export default function AibPartnershipsView() {
             countryHref={(iso) => href(`/countries/${iso}#aib-role`)}
             headingLevel={2}
             pairHref={pairHref}
+            scenario={strategicScenario}
+            tools={
+              partner ? (
+                <StrategicCase strategic={strategic} a={country} b={partner} name={nameOf} compactHref={(id) => href(strategicCompactHref(id))} dataCreated={doc.meta.created ?? null} />
+              ) : undefined
+            }
           />
+          {/* review only: renders nothing unless the review controls are on (review/appInfo.ts) */}
+          <ReportIssueButton metric={{ id: 'headline', label: `Relationship thesis: ${nameOf(country)}${partner ? ` and ${nameOf(partner)}` : ''}`, value: partner ? `${country}_${partner}` : country, display: 'Relationship thesis' }} />
         </div>
       )}
+      <ReportIssueButton metric={{ id: 'choices_summary', label: `Partnerships, ${mode}: ${[country, tech, stage, node].filter(Boolean).join(', ') || 'all economies'}`, value: null, display: mode }} />
       <div className="mt-6">
         {mode === 'trade' && <TradeTab f={f} onKind={onKind} />}
         {mode === 'investment' && <InvestmentTab f={f} onKind={onKind} />}
@@ -734,7 +747,7 @@ function TodayTrade({
   const scope = useScope(f);
   const toCountry = useCountryHref();
   const filtered = !!(f.tech || f.stage || f.node);
-  const year = doc.meta.tradeYear;
+  const year = tradeWhen(doc.meta);
   const pairCols: Col<TodayPair>[] = [
     { id: 'from', header: 'Supplier', value: (p) => name(p.producer), cell: (p) => <Link className="link" to={toCountry(p.producer)}>{name(p.producer)}</Link> },
     { id: 'to', header: 'Buyer', value: (p) => name(p.consumer), cell: (p) => <Link className="link" to={toCountry(p.consumer)}>{name(p.consumer)}</Link> },
@@ -1171,7 +1184,8 @@ function DevelopmentPartners({ f, scope }: { f: PartnershipFilter; scope: string
 // ---- Geopolitical ----------------------------------------------------------------------------------------
 
 function GeopoliticalTab({ f, onKind }: TabProps) {
-  const { doc, nodeOf } = useAibCtx();
+  const { doc, nodeOf, href } = useAibCtx();
+  const [params] = useSearchParams();
   const sc = useLensScenario();
   const ties = useTies();
   const man = useCountryManifest();
@@ -1184,6 +1198,18 @@ function GeopoliticalTab({ f, onKind }: TabProps) {
   const coalition = useMemo(() => (roster ? coalitionOf(roster) : []), [roster]);
   const tierOf = (x: string) => roster?.find((c) => c.iso3 === x)?.tier ?? null;
   const fsTop = useMemo(() => (ties?.ties && iso ? topPairs(ties.ties.top_all, 'fs', iso, 8) : []), [ties, iso]);
+  // the partnership agreements page (/aib/agreements, 2026-11-06), with the economy and partner chosen here
+  const partnerQ = iso ? params.get('partner') : null;
+  const toAgreements = (
+    <p className="mt-2 text-xs">
+      <Link className="link" to={href(`/aib/agreements${iso ? `?country=${encodeURIComponent(iso)}${partnerQ && partnerQ !== iso ? `&partner=${encodeURIComponent(partnerQ)}` : ''}` : ''}`)}>
+        {iso
+          ? `The agreements of ${name(iso)}${partnerQ && partnerQ !== iso ? ` and ${name(partnerQ)}` : ''}: how deep the partnership goes and what is delivered`
+          : 'Every recorded agreement between economies: how deep each partnership goes and what is delivered'}
+        , on the Agreements page &rarr;
+      </Link>
+    </p>
+  );
 
   // Today: agreements and UN votes
   let today: LensPanelSpec;
@@ -1195,7 +1221,7 @@ function GeopoliticalTab({ f, onKind }: TabProps) {
     const tier = tierOf(iso);
     today = {
       content: (
-        <LensCard id="geo-today" title={`${name(iso)}: agreements and UN votes`} sub={`${name(iso)} is ${roster ? tierWords(tier) : 'in the roster'} today. In the UN General Assembly it votes in the same bloc as ${plural(counts.same, 'economy', 'economies')}, and in the opposite bloc from ${counts.opposite}.`}>
+        <LensCard id="geo-today" title={`${name(iso)}: agreements and UN votes`} sub={`${name(iso)} is ${roster ? tierWords(tier, iso) : 'in the roster'} today. In the UN General Assembly it votes in the same bloc as ${plural(counts.same, 'economy', 'economies')}, and in the opposite bloc from ${counts.opposite}.`}>
           {tiesNow.length ? (
             <RankedNames
               rows={tiesNow}
@@ -1211,6 +1237,7 @@ function GeopoliticalTab({ f, onKind }: TabProps) {
             <p className="text-paper-mute">{name(iso)} shares no economic-security agreement in the data.</p>
           )}
           {tiesNow.length > 12 && <p className="text-xs text-paper-mute">And {tiesNow.length - 12} more.</p>}
+          {toAgreements}
         </LensCard>
       ),
     };
@@ -1225,12 +1252,13 @@ function GeopoliticalTab({ f, onKind }: TabProps) {
               label="Economic-security agreements"
               keyOf={(r) => r.agreement}
               nameOf={(r) => agreementNames([r.agreement])}
-              value={(r) => plural(r.members.length, 'member')}
+              value={(r) => (r.hub ? plural(r.members.length, 'bilateral agreement') : plural(r.members.length, 'member'))}
               note={(r) => `${r.members.slice(0, 8).map(name).join(', ')}${r.members.length > 8 ? ` and ${r.members.length - 8} more` : ''}`}
             />
           ) : (
             <p className="text-paper-mute">No agreement in the data.</p>
           )}
+          {toAgreements}
         </LensCard>
       ),
     };
@@ -1238,24 +1266,31 @@ function GeopoliticalTab({ f, onKind }: TabProps) {
 
   // OSI: the allied coalition and Friendshore's alignment part
   let osi: LensPanelSpec;
-  if (man.status === 'loading') osi = { content: <Loading label="Loading the coalition membership" /> };
-  else if (!roster) osi = { empty: 'The coalition membership could not be loaded (the Countries data is not available).' };
+  if (man.status === 'loading') osi = { content: <Loading label="Loading the trusted network" /> };
+  else if (!roster) osi = { empty: 'The trusted network could not be loaded (the Countries data is not available).' };
   else {
     const core = coalition.filter((c) => c.tier === 'core');
     const partner = coalition.filter((c) => c.tier === 'partner');
+    const allied = coalition.filter((c) => c.tier === 'allied');
     osi = {
       content: (
         <div className="space-y-4">
           <LensCard
             id="geo-osi"
-            title="The allied coalition"
-            sub={`${plural(core.length, 'core member')} and ${plural(partner.length, 'partner')}: the club the indices treat as allies, reached through UN-vote alignment, an economic-security agreement or a supplier route.${iso ? ` ${name(iso)} is ${tierWords(tierOf(iso))}.` : ''}`}
+            title="The trusted network"
+            sub={`${plural(core.length, 'core member')}, ${plural(partner.length, 'partner')} and ${allied.length} treated as allied: the one set the Explorer calls allied, reached through UN-vote alignment, an economic-security agreement, a supplier route or the allied analysis.${iso ? ` ${name(iso)} is ${tierWords(tierOf(iso), iso)}.` : ''}`}
           >
             <p>
               <span className="text-paper">Core members:</span> {core.map((c) => c.name).join(', ') || 'none'}.
             </p>
             <p>
               <span className="text-paper">Partners:</span> {partner.map((c) => c.name).join(', ') || 'none'}.
+            </p>
+            <p>
+              <span className="text-paper">Treated as allied:</span> {allied.map((c) => c.name).join(', ') || 'none'}.
+            </p>
+            <p className="text-xs text-paper-mute">
+              Partner recommendations, roles and the stress tests all use this <Term id="trusted_network">trusted network</Term>: its demand is what the stress tests protect.
             </p>
           </LensCard>
           {iso && (
@@ -1270,7 +1305,7 @@ function GeopoliticalTab({ f, onKind }: TabProps) {
                   nameOf={(r) => name(r.partner_iso)}
                   href={(r) => toCountry(r.partner_iso)}
                   value={(r) => fmtScore(r.value)}
-                  note={(r) => `${tierWords(tierOf(r.partner_iso))}; ${alignmentWords(alignmentOf(ties.ties as Ties, iso, r.partner_iso))}`}
+                  note={(r) => `${tierWords(tierOf(r.partner_iso), r.partner_iso)}; ${alignmentWords(alignmentOf(ties.ties as Ties, iso, r.partner_iso))}`}
                 />
               ) : (
                 <p className="text-paper-mute">No Friendshore ranking for {name(iso)} in this build.</p>

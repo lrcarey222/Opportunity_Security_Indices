@@ -75,6 +75,44 @@ test_that("Deployment & Use is decided on deployment_need: high -> Accelerate, l
                   cp_contender_pct = 0.99, t3_capability_lo = "strong", pathway_credible = "yes")$deploy_mode, "watch")
 })
 
+test_that("the deployment case is a tag on Accelerate and Watch, never the choice", {
+  case_cols <- list(dn_case = "security+demand", dn_case_security = 0.9, dn_case_security_material = TRUE,
+                    dn_case_climate = NA_real_, dn_case_climate_material = NA, dn_case_demand = 0.82, dn_case_demand_material = TRUE)
+  a <- do.call(de, c(list(supply_chain = "Deployment", deployment_need = 0.9), case_cols))
+  expect_equal(a$deploy_case, "security+demand")
+  expect_match(sp_choice_reason(a, de_cfg()), "mainly for energy security and demand growth")
+  # the tag never moves the choice: the same need without it decides the same way
+  expect_equal(a$strategic_choice, de(supply_chain = "Deployment", deployment_need = 0.9)$strategic_choice)
+  # a Watch with a strong material case says so in its reasons; a strong but immaterial case does not count
+  w <- do.call(de, c(list(supply_chain = "Deployment", deployment_need = 0.5), case_cols))
+  expect_equal(w$strategic_choice, "watch")
+  expect_match(w$watch_reasons, "strong_deployment_case")
+  expect_match(sp_choice_reason(w, de_cfg()), "though the case on energy security and demand growth is strong")
+  # a dual tag whose second case is below the bar: only the strong case is called strong
+  half <- utils::modifyList(case_cols, list(dn_case_demand = 0.7))
+  w3 <- do.call(de, c(list(supply_chain = "Deployment", deployment_need = 0.5), half))
+  expect_match(sp_choice_reason(w3, de_cfg()), "though the case on energy security is strong[.]")
+  # the kind of Watch shows as a reason and in the sentence (public trend data only)
+  pd <- do.call(de, c(list(supply_chain = "Deployment", tech = "Coal", deployment_need = 0.3, dn_watch_kind = "phase_down"), case_cols))
+  expect_match(pd$watch_reasons, "phase_down")
+  expect_equal(pd$watch_kind, "phase_down")
+  expect_match(sp_choice_reason(pd, de_cfg()), "plan for its phase-down")
+  mo <- do.call(de, c(list(supply_chain = "Deployment", deployment_need = 0.3, dn_watch_kind = "momentum", deployment_trend_growth = 22.8), case_cols))
+  expect_match(sp_choice_reason(mo, de_cfg()), "already growing fast [(][+]23% a year[)]")
+  expect_true(is.na(do.call(de, c(list(supply_chain = "Deployment", deployment_need = 0.9, dn_watch_kind = "momentum"), case_cols))$watch_kind))
+  # a fossil Accelerate that the pathway phases down says so
+  fa <- do.call(de, c(list(supply_chain = "Deployment", tech = "Gas", deployment_need = 0.9, dn_phase_down = TRUE), case_cols))
+  expect_match(sp_choice_reason(fa, de_cfg()), "pathway deploys substantially less of it")
+  imm <- utils::modifyList(case_cols, list(dn_case = "none", dn_case_security_material = FALSE, dn_case_demand_material = FALSE))
+  w2 <- do.call(de, c(list(supply_chain = "Deployment", deployment_need = 0.5), imm))
+  expect_false(grepl("strong_deployment_case", w2$watch_reasons))
+  expect_equal(w2$deploy_case, "none")
+  # not assessed, Secure and the producing stages carry no tag
+  expect_true(is.na(do.call(de, c(list(supply_chain = "Deployment", deployment_need = NA_real_), case_cols))$deploy_case))
+  expect_true(is.na(do.call(de, c(list(supply_chain = "Deployment", strategic_posture = "secure", deployment_need = 0.9), case_cols))$deploy_case))
+  expect_true(is.na(do.call(de, c(list(supply_chain = "Components"), case_cols))$deploy_case))
+})
+
 test_that("a Deployment cell never becomes Partner, Preserve or Catch Up", {
   grid <- expand.grid(dn = c(NA, 0.1, 0.5, 0.66, 0.67, 0.9), n = c(NA, 0.1, 0.9), o = c(NA, 0.1, 0.9), cp = c(0.1, 0.95),
                       pw = c("yes", "no", "unknown"), stringsAsFactors = FALSE)
@@ -165,7 +203,13 @@ test_that("high Competitive Position needs the top quarter of contenders and the
                "preserve")
   th <- sp_choice_thresholds(de_cfg())
   expect_equal(th$cp, 0.75)
-  expect_equal(de(industrial_opportunity = 0.9, cp_contender_pct = th$cp)$compete_mode, "preserve")   # inclusive
+  # the bar is strict (decision_framework.cp_preserve_strict, NEIS 2026-12-10): exactly on it is not high
+  expect_true(th$cp_strict)
+  expect_equal(de(industrial_opportunity = 0.9, cp_contender_pct = th$cp)$compete_mode, "partner")
+  expect_equal(de(industrial_opportunity = 0.9, cp_contender_pct = th$cp + 0.001)$compete_mode, "preserve")
+  incl <- de_cfg()
+  incl$cp_preserve_strict <- FALSE
+  expect_equal(sp_choice_high_cp_tbl(de(industrial_opportunity = 0.9, cp_contender_pct = th$cp), sp_choice_thresholds(incl)), TRUE)
 })
 
 test_that("an unmeasured Competitive Position is not strong, lowers confidence and is named in the reason", {
@@ -233,10 +277,12 @@ test_that("a top-quarter score that fails the Preserve test says why: not a cont
   expect_equal(pos_of(both)$result, "not_a_contender")
   expect_match(sp_choice_reason(both, de_cfg()), "but a top-quarter score (0.90) without a contender share and no credible pathway",
                fixed = TRUE)
-  # the threshold is inclusive: exactly 0.75 is a top-quarter score
+  # the threshold is strict: exactly 0.75 is not a top-quarter score, just above it is
   ex <- de(industrial_opportunity = 0.9, cp_contender_pct = 0.75, cp_is_contender = FALSE, pathway_credible = "yes")
+  expect_equal(pos_of(ex)$result, "not_top_quarter")
+  ex <- de(industrial_opportunity = 0.9, cp_contender_pct = 0.76, cp_is_contender = FALSE, pathway_credible = "yes")
   expect_equal(pos_of(ex)$result, "not_a_contender")
-  expect_match(sp_choice_reason(ex, de_cfg()), "a top-quarter score (0.75) without a contender share", fixed = TRUE)
+  expect_match(sp_choice_reason(ex, de_cfg()), "a top-quarter score (0.76) without a contender share", fixed = TRUE)
   # below the top quarter
   lo <- de(industrial_opportunity = 0.9, cp_contender_pct = 0.5, cp_is_contender = FALSE, pathway_credible = "no")
   expect_equal(pos_of(lo)$result, "not_top_quarter")

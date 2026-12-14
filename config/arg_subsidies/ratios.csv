@@ -1,0 +1,6 @@
+agency_regex,instrument,subsidy_ratio,basis
+BICE,loan,0.05,BICE renewable lines funded mostly by IDB/GCF/AFD money: only BICE margin give-up is national (sensitivity 0.15)
+^Tesoro$,equity,0,"Comahue dam vehicles (Dec. 718/2024): capital paid to prepare a concession sale, a market transaction"
+*,loan,0,Market terms unless evidence otherwise
+*,equity,0,State equity at market terms unless evidence otherwise
+*,guarantee,0,Guarantees at 0% unless called

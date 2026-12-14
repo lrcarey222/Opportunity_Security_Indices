@@ -23,8 +23,8 @@
 // metrics.investment adds the standard increment at up to two member hosts per BUILD node.
 //
 // Methodology fields (2026-10-16; still v1, all optional so an older bundle validates):
-//   manifest + meta   demandScope (the importers whose lost supply is restored; "coalition" = the allied
-//                     core and partner tiers of the coalition table, NOT a compact's coalition) and
+//   manifest + meta   demandScope (the importers whose lost supply is restored; "coalition" = the trusted
+//                     network: core and partner tiers plus treat_as_allied, NOT a compact's coalition) and
 //                     candidateUniverse (the exporters that may supply; "global" = any economy) as
 //                     separate settings, nDemandScope, the shock semantics (hold: the shocked economy keeps
 //                     buying, so other exporters' sales to it stay with it; release: its purchases fall and
@@ -212,7 +212,8 @@ export type AibPhysicalData = (typeof AIB_PHYSICAL_DATA)[number];
 
 /**
  * The modes of the demand scope and of the candidate-partner universe. "coalition" is the allied core and
- * partner tiers of the coalition table (57 economies in the headline run), not a compact's coalition;
+ * partner tiers of the coalition table, plus (demand scope, since 2026-11-25) the economies treated as allied:
+ * the 64-economy trusted network of the headline run, not a compact's coalition;
  * "global" is any economy in the trade data.
  */
 export const AIB_SCOPE_MODES = ['coalition', 'configured', 'global'] as const;
@@ -314,6 +315,11 @@ export interface AibManifest {
   supplyConstraint?: string | null;
   /** scenarios (additive, 2026-10-19): the lazily loaded scenario files; read them with scenarioFilesOf() */
   files: { compacts: string; scenarios?: Partial<Record<AibScenarioFileId, string | null>> };
+  /**
+   * provenance (additive, 2026-11-21): the commit scripts/84 ran on, "-dirty" when R/, scripts/ or config/ had
+   * uncommitted changes; null when unknown, absent in a bundle written before it
+   */
+  git_commit?: string | null;
 }
 
 // ---- Document ----------------------------------------------------------------------------------------
@@ -440,7 +446,7 @@ export interface AibMeta {
   universe: string;
   headlineShock: string;
   headlineScenario: string;
-  /** the importers whose lost supply is restored ("coalition": the allied core and partner tiers, not a compact's coalition; additive) */
+  /** the importers whose lost supply is restored ("coalition": the trusted network, core and partner tiers plus treat_as_allied, not a compact's coalition; additive) */
   demandScope?: AibScopeMode | null;
   /** the exporters that may add or redirect supply ("global": any economy; additive) */
   candidateUniverse?: AibScopeMode | null;
@@ -467,7 +473,18 @@ export interface AibMeta {
   /** the diversification scenario (additive, 2026-10-19; absent in an older bundle) */
   diversify?: AibDiversifyMeta;
   tradeYear: number;
+  /**
+   * the trade period the views name in place of tradeYear, for a run on current dyads (scripts/39; scripts/84
+   * --trade-period, e.g. "2025–26"); absent: tradeYear. Read through tradeWhen().
+   */
+  tradePeriod?: string;
+  /** what the trade period is (scripts/84 --trade-note), for the About page */
+  tradeNote?: string;
   built: string;
+  /** provenance (additive, 2026-11-21): when scripts/84 wrote the document (the manifest's created) */
+  created?: string | null;
+  /** provenance (additive, 2026-11-21): the manifest's git_commit; null when unknown */
+  git_commit?: string | null;
   shocks: AibShock[];
   /**
    * the supply scenarios (["conservative", "reallocation"]) in an older bundle, or the scenario list
@@ -737,7 +754,12 @@ export interface AibNode {
   baseline?: AibNodeBaseline;
   quality: string | null;
   flags: string[];
+  /** the shock's lost share of allied traded demand */
   exposure: number | null;
+  /** the exposure the class rests on: production where exposureBasis is "production" (complete physical data that
+   * diverge from trade; NEIS 2026-12-10), else equal to exposure (additive 2026-12-11; absent in an older bundle) */
+  classificationExposure?: number | null;
+  exposureBasis?: 'trade' | 'production' | null;
   static: number | null;
   existing: number | null;
   optimized: number | null;
@@ -1336,7 +1358,11 @@ export interface AibStrategicCompact {
   alsoTouching: string[];
   /** the core allied countries (the same in every scenario: structural) */
   core: AibStrategicCoreEntry[];
-  /** the leading non-allied suppliers */
+  /**
+   * the leading non-allied suppliers with a compact role; empty since 2026-11-23 (config roles: non_allied_roles
+   * false: no non-allied economy holds a role), when the leading suppliers outside the alliance are read from
+   * `division` (leadingOutsideSuppliers())
+   */
   nonAllied: AibStrategicCoreEntry[];
   /** every listed scenario (a compact persists in each) */
   scenarios: Partial<Record<AibStrategicScenarioId, AibStrategicCompactScenario>>;
@@ -1389,7 +1415,10 @@ export interface AibStrategicItems {
   capacityUsdBn: number | null;
 }
 
-/** A country's Strategic AIB Roles: allied economies on all seven, major non-allied suppliers on the three supply roles. */
+/**
+ * A country's Strategic AIB Roles: allied economies on all seven. Major non-allied suppliers were listed on the three
+ * supply roles until 2026-11-23; since then (config roles: non_allied_roles false) only allied economies are listed.
+ */
 export interface AibStrategicCountry {
   iso3: string;
   allied: boolean;
@@ -1554,7 +1583,7 @@ export function checkAibManifest(x: unknown): string[] {
   if (!isNum(x.version)) p.add('manifest.version: not a number');
   else if (Math.floor(x.version) > AIB_VERSION) p.add(`manifest: version ${x.version} needs a newer app`);
   for (const k of ['created', 'universe', 'headlineShock', 'headlineScenario']) p.str(x[k], `manifest.${k}`);
-  for (const k of ['demandScope', 'candidateUniverse', 'shockSemantics', 'supplyConstraint']) p.optStr(x[k], `manifest.${k}`);
+  for (const k of ['demandScope', 'candidateUniverse', 'shockSemantics', 'supplyConstraint', 'git_commit']) p.optStr(x[k], `manifest.${k}`);
   if (!isObj(x.files)) p.add('manifest.files: not an object');
   else {
     if (!isStr(x.files.compacts) || !AIB_DOC_FILE_RE.test(x.files.compacts)) p.add('manifest.files.compacts: not a compacts.<8 hex>.json file name');
@@ -1582,10 +1611,16 @@ function checkScenarioFiles(p: Problems, s: unknown): void {
 /** True when a manifest's version is newer than this app reads (the module asks for a reload). */
 export const needsNewerApp = (problems: readonly string[]): boolean => problems.some((q) => /needs a newer app/.test(q));
 
+/** The trade period the views name: meta.tradePeriod for a run on current dyads, else the trade year. */
+export const tradeWhen = (m?: Pick<AibMeta, 'tradeYear' | 'tradePeriod'> | null): string =>
+  m?.tradePeriod ?? String(m?.tradeYear ?? 2024);
+
 function checkMeta(p: Problems, m: unknown): void {
   if (!isObj(m)) return p.add('meta: not an object');
   for (const k of ['universe', 'headlineShock', 'headlineScenario', 'built']) p.str(m[k], `meta.${k}`);
   p.num(m.tradeYear, 'meta.tradeYear', { int: true });
+  for (const k of ['tradePeriod', 'tradeNote']) if (m[k] !== undefined) p.str(m[k], `meta.${k}`);
+  for (const k of ['created', 'git_commit']) p.optStr(m[k], `meta.${k}`);
   if (p.arr(m.shocks, 'meta.shocks')) {
     m.shocks.forEach((s, i) => {
       if (!isObj(s)) return p.add(`meta.shocks[${i}]: not an object`);
@@ -1787,6 +1822,8 @@ function checkNode(p: Problems, n: unknown, at: string, classes: readonly string
   for (const k of ['specialtyHosts', 'developmentHosts']) p.optStrArr(n[k], `${at}.${k}`);
   checkLegacyCells(p, n, at);
   for (const k of ['exposure', 'static', 'existing', 'optimized', 'residual', 'baseLargestShare', 'largestShare', 'hhi']) p.num(n[k], `${at}.${k}`, SHARE);
+  if (n.classificationExposure !== undefined) p.num(n.classificationExposure, `${at}.classificationExposure`, SHARE);
+  if (n.exposureBasis !== undefined && n.exposureBasis !== null && n.exposureBasis !== 'trade' && n.exposureBasis !== 'production') p.add(`${at}.exposureBasis: expected trade or production`);
   // the dividend and the best marginal gain are differences of shares
   for (const k of ['dividend', 'bestGain']) p.num(n[k], `${at}.${k}`, { nullable: true, min: -1, max: 1 });
   for (const k of ['demandUsd', 'lostUsd']) p.num(n[k], `${at}.${k}`, { nullable: true, min: 0 });

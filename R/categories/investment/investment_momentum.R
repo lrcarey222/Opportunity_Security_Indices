@@ -12,10 +12,17 @@
 # materials (EAM) only work inside a finished good (Components); modules (solar modules, battery
 # packs), nacelles and ZEVs are the finished goods (Assembly). Singular and plural forms both
 # match. NA for a product not listed here.
-investment_product_to_stage <- function(product) {
+#
+# Batteries follow the six-stage HS basket instead (fix of 2026-12-01; data/reference/energy_hs6_master.csv):
+# Li-ion cells, HS 8507.60, are Batteries Assembly, and cathode and anode active materials (EAM) sit in the
+# Batteries Refining basket, so with `technology` "Batteries" cells go to Assembly and EAM to Refining.
+# Without `technology` (or for any other technology) the generic rule above applies; Batteries Components
+# (HS 8507.90 parts) then has no monitor product.
+INVESTMENT_HS_STAGED_TECHNOLOGIES <- c("Batteries")
+investment_product_to_stage <- function(product, technology = NULL) {
   product_clean <- stringr::str_squish(stringr::str_to_lower(as.character(product)))
 
-  dplyr::case_when(
+  stage <- dplyr::case_when(
     stringr::str_detect(product_clean, "polysilicon") ~ "Refining",
     stringr::str_detect(product_clean, "\\b(wafers?|cells?|blades?|eam)\\b|electrode active") ~ "Components",
     stringr::str_detect(product_clean, "\\b(modules?|nacelles?|zevs?)\\b|zero emission vehicle") ~ "Assembly",
@@ -23,6 +30,13 @@ investment_product_to_stage <- function(product) {
     stringr::str_detect(product_clean, "^(lithium|nickel|cobalt|graphite)\\b") ~ "Refining",
     TRUE ~ NA_character_
   )
+  if (!is.null(technology)) {
+    if (length(technology) != length(product)) stop("investment_product_to_stage(): `technology` must be as long as `product`.")
+    battery <- !is.na(technology) & stringr::str_trim(as.character(technology)) %in% INVESTMENT_HS_STAGED_TECHNOLOGIES
+    stage[battery & stringr::str_detect(product_clean, "\\bcells?\\b")] <- "Assembly"
+    stage[battery & stringr::str_detect(product_clean, "\\beam\\b|electrode active")] <- "Refining"
+  }
+  stage
 }
 
 # GCIM Sector -> supply-chain stage.
@@ -34,7 +48,7 @@ investment_product_to_stage <- function(product) {
 # replicates onto Components and Assembly with supply_chain_expand_legacy(); a product the map
 # does not know comes back the same way, with a warning. Unexpected Sector values default to
 # Deployment with a warning.
-investment_segment_to_supply_chain <- function(segment, product = NULL) {
+investment_segment_to_supply_chain <- function(segment, product = NULL, technology = NULL) {
   segment_clean <- stringr::str_trim(as.character(segment))
   manufacturing <- !is.na(segment_clean) & segment_clean %in% c("Manufacturing", "Industry")
 
@@ -45,7 +59,7 @@ investment_segment_to_supply_chain <- function(segment, product = NULL) {
     if (length(product) != length(segment_clean)) {
       stop("investment_segment_to_supply_chain(): `product` must be as long as `segment`.")
     }
-    product_stage <- investment_product_to_stage(product)
+    product_stage <- investment_product_to_stage(product, technology)
     staged <- manufacturing & !is.na(product_stage)
     mapped[staged] <- product_stage[staged]
 
@@ -259,7 +273,7 @@ investment_capacity_clean <- function(capacity_tbl, critical_minerals_split = NU
     dplyr::transmute(
       Country,
       tech,
-      supply_chain = investment_segment_to_supply_chain(Segment, Product),
+      supply_chain = investment_segment_to_supply_chain(Segment, Product, Technology),
       Product,
       capacity_stage,
       Value

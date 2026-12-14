@@ -1,0 +1,8 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+Coal gasification financial incentive scheme - Category,,,,,FALSE,,,,,"Selected-bidder ceilings (Rs 7,150 crore); cash paid is the programme line (Rs 285 crore RE FY2025-26)"
+BHAVINI,,,,,,1.0,BHAVINI prototype fast breeder (PFBR): decades of delay and no commercial return in prospect (grant-like),,,
+Equity infusion - IREDA,Solar|Deployment:0.4;Wind|Deployment:0.3;Electric Vehicles|Deployment:0.1;Cross-cutting energy|All:0.2,,,,,,,,,"IREDA lends across RE, e-mobility and manufacturing; split is indicative"
+Equity infusion - SECI,Solar|Deployment:0.6;Wind|Deployment:0.2;Batteries|Deployment:0.2,,,,,,,,,SECI runs RE and storage tenders; split is indicative
+gasification,Coal|Refining,,none,,,,,,,"Coal gasification is fossil producer support (coal conversion), not industrial decarbonisation"
+cracker|feedstock subsidy,Gas|Refining,,,,,,,,,Gas and naphtha feedstock subsidy for the Assam petrochemical complex: fossil producer support
+PM Surya Ghar|PM-KUSUM,,,,,,,,TRUE,,Household rooftop-solar and farmer solar-pump central financial assistance: purchase and deployment incentives

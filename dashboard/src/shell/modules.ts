@@ -11,8 +11,12 @@
 import { isShellReservedSegment, isShellStageSlug, isShellTechSlug } from './sectorSlugs.ts';
 
 export type ModuleId = 'sector' | 'country' | 'aib' | 'about';
-/** Where a path belongs: a module, the legacy Strategic views, Home, or nothing (an unknown path, about to redirect). */
-export type Place = ModuleId | 'strategic' | 'home' | null;
+/** Where a path belongs: a module, the legacy Strategic views, Home, the expert review pages (/review: a place
+ *  with no top-level tab, docs/QC_SYSTEM_DESIGN.md 5), or nothing (an unknown path, about to redirect). */
+export type Place = ModuleId | 'strategic' | 'home' | 'review' | null;
+
+/** The first path segment of the expert review pages. */
+export const REVIEW_SEGMENT = 'review';
 
 export interface ModuleInfo {
   id: ModuleId;
@@ -100,10 +104,11 @@ export const COUNTRY_SEGMENT = 'countries';
 /** Second segments under /countries that are views, not countries. */
 const COUNTRY_RESERVED = new Set(['about']);
 
-export type AibNavKey = 'overview' | 'partnerships' | 'compacts' | 'roles' | 'diversification' | 'about';
+export type AibNavKey = 'overview' | 'partnerships' | 'agreements' | 'compacts' | 'roles' | 'diversification' | 'about';
 
 /**
- * Allied Industrial Base views: the overview, the three questions, then the Managed Interdependence
+ * Allied Industrial Base views: the overview, the three questions (Agreements, the partnership agreements, after
+ * Partnerships since 2026-11-06), then the Managed Interdependence
  * explainer (2026-10-19: the diversification scenario; path kept). Sectoral Compacts: /compacts (the
  * Strategic Sectoral Compacts since 2026-10-20), /compacts/s/:sid, /compacts/workstreams and the workstreams'
  * /compacts/:id, all under the one link; /compacts/about stays (About lists it). The module registers the
@@ -113,20 +118,25 @@ export type AibNavKey = 'overview' | 'partnerships' | 'compacts' | 'roles' | 'di
 export const AIB_NAV: { key: AibNavKey; to: string; label: string }[] = [
   { key: 'overview', to: '/aib', label: 'Overview' },
   { key: 'partnerships', to: '/aib/partnerships', label: 'Partnerships' },
+  { key: 'agreements', to: '/aib/agreements', label: 'Agreements' },
   { key: 'compacts', to: '/compacts', label: 'Sectoral Compacts' },
   { key: 'roles', to: '/aib/roles', label: 'Country roles' },
   { key: 'diversification', to: '/aib/diversification', label: 'Managed Interdependence' },
 ];
 
+/** The first path segment of How to use the Explorer (an About page). */
+export const HOW_TO_SEGMENT = 'how-to-use';
+
 /** The first path segments of the Allied Industrial Base module. */
 export const AIB_SEGMENT = 'aib';
 export const COMPACTS_SEGMENT = 'compacts';
 
-export type AboutNavKey = 'about' | 'methods' | 'data' | 'glossary';
+export type AboutNavKey = 'about' | 'howto' | 'methods' | 'data' | 'glossary';
 
-/** About: Methods and Data are the Strategic pages (paths kept), the Glossary the shell page. */
+/** About: Methods and Data are the Strategic pages (paths kept), the Glossary and How to use (2026-11-25) shell pages. */
 export const ABOUT_NAV: { key: AboutNavKey; to: string; label: string }[] = [
   { key: 'about', to: '/about', label: 'Overview' },
+  { key: 'howto', to: '/how-to-use', label: 'How to use' },
   { key: 'methods', to: '/methods', label: 'Methods' },
   { key: 'data', to: '/data', label: 'Data & sources' },
   { key: 'glossary', to: '/glossary', label: 'Glossary' },
@@ -141,16 +151,17 @@ export function placeOf(pathname: string): Place {
   if (s[0] === 'sector') return 'sector';
   if (s[0] === COUNTRY_SEGMENT) return 'country';
   if (s[0] === AIB_SEGMENT || s[0] === COMPACTS_SEGMENT) return 'aib';
-  if (s[0] === 'about' || s[0] === 'glossary') return 'about';
+  if (s[0] === 'about' || s[0] === 'glossary' || s[0] === HOW_TO_SEGMENT) return 'about';
+  if (s[0] === REVIEW_SEGMENT) return 'review';
   if (STRATEGIC_SEGMENTS.includes(s[0])) return 'strategic';
   return null;
 }
 
-/** The tab a pathname shows as current (null on Home and unknown paths). */
+/** The tab a pathname shows as current (null on Home, the expert review pages and unknown paths). */
 export function tabOf(pathname: string): ModuleId | null {
   const p = placeOf(pathname);
   if (p === 'strategic') return STRATEGIC_TAB[segments(pathname)[0]] ?? null;
-  return p === 'home' ? null : p;
+  return p === 'home' || p === 'review' ? null : p;
 }
 
 /** The ISO3 of a Country profile or memo path (/countries/:iso3[/memo]), upper-cased, or null. */
@@ -177,7 +188,7 @@ export function aibNavKeyOf(pathname: string): AibNavKey | null {
   if (s[0] === AIB_SEGMENT) {
     if (s.length === 1) return 'overview';
     const v = s[1].toLowerCase();
-    return v === 'partnerships' ? 'partnerships' : v === 'roles' ? 'roles' : v === 'diversification' ? 'diversification' : null;
+    return v === 'partnerships' ? 'partnerships' : v === 'agreements' ? 'agreements' : v === 'roles' ? 'roles' : v === 'diversification' ? 'diversification' : null;
   }
   if (s[0] === COMPACTS_SEGMENT) return s.length > 1 && s[1].toLowerCase() === 'about' ? 'about' : 'compacts';
   // the legacy Partners view lives with the partnerships
@@ -197,6 +208,8 @@ export function aboutNavKeyOf(pathname: string): AboutNavKey | null {
       return 'data';
     case 'glossary':
       return 'glossary';
+    case HOW_TO_SEGMENT:
+      return 'howto';
     default:
       return null;
   }

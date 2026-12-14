@@ -30,27 +30,34 @@
 // PostureNodeDrawer is the connected one the pages mount once, for every entry point (spec XIX).
 // The NEIS copy refresh (2026-10-30): the questions are the strategy steps' own (vocabulary STRATEGY_STEP); each
 // choice is explained as an action (CHOICE_DEFINITION; Watch as "Low domestic priority", a deployment Watch
-// below the bar for acceleration); a Partner step lists its best-placed partners; "step", never "node".
+// below the bar for acceleration); a Partner step lists its eligible trusted partners and,
+// apart, the ranked suppliers outside the trusted network (PartnerEligibilityList); "step", never "node".
 
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { isProducingStage, stageDisplay } from '../lib/stages.ts';
 import { Term } from '../components/Term.tsx';
-import { CHOICE_DEFINITION, CONTROL_LAYER_NOTE, STRATEGY_STEP, TERMS, WATCH_DEPLOYMENT_DEFINITION, WATCH_PROSE_LABEL } from '../content/vocabulary.ts';
+import { CHOICE_DEFINITION, CONTROL_LAYER_NOTE, STRATEGY_STEP, WATCH_DEPLOYMENT_DEFINITION, WATCH_PROSE_LABEL } from '../content/vocabulary.ts';
 import { POSTURE_TERMS } from './basis.tsx';
-import type { PostureCell, PostureCore, Verb } from './contract.ts';
+import { cpClearsBar, DEPLOY_CASE_IDS, type DeployCaseId, type PostureCell, type PostureCore, type Verb } from './contract.ts';
 import { cellKey, cellKeyParts, countryCells, countryNames, pct } from './derive.ts';
-import { plainReason, ratioVsCurrentWords, type Family, type NodeDetail } from './detail.ts';
+import { plainReason, ratioVsCurrentWords, type DeploymentCases, type Family, type NodeDetail } from './detail.ts';
 import {
-  ALIGNMENT_CONFIDENCE_LABEL, ALIGNMENT_LABEL, ALIGNMENT_WORDS, alignmentFlagWords, basisWords, borderlineWords, choiceWord, deliveryWords, EVIDENCE_LABEL, flagWords, MOMENTUM_LABEL, MOMENTUM_UNAVAILABLE,
+  ALIGNMENT_CONFIDENCE_LABEL, ALIGNMENT_LABEL, DEPLOY_CASE_LABEL, deployCaseWords, ALIGNMENT_WORDS, alignmentFlagWords, basisWords, borderlineWords, choiceWord, deliveryWords, EVIDENCE_LABEL, flagWords, MOMENTUM_LABEL, MOMENTUM_UNAVAILABLE,
   pathwayEvidenceWords, traceCodeWords, traceNumberWords, traceTestWords, FENCE_LABEL, MARKET_PRIZE_LABEL, nodeFence,
   nodeFill, NOT_ASSESSED_BORDER, PATHWAY_LABEL, POLICY_SOURCE_LABEL, prizeLabel, RATIONALE_LABEL, RATIONALE_WORDS, VERB_LABEL, VERB_OUTLINE, verbOf,
 } from './grammar.ts';
+import { chinaShareWords, currentTradeSourceWords } from './currentTrade.ts';
 import { postureMomentum } from './momentum.ts';
 import { catchUpPositionWords, countryRankWords, manufacturingPriority, manufacturingPriorityWord, policyMomentumWords, protectionWords, remoteCommandWords, watchReasons } from './sections.ts';
 import { Swatch } from './PostureLegend.tsx';
+import { PartnerEligibilityList } from './PartnerEligibilityList.tsx';
 import { LAYER_KEY, NODE_KEY } from './selection.ts';
 import { usePostureCore, usePostureDetail } from './store.ts';
+import type { MetricRef } from '../review/model.ts';
+import { ReportIssueButton } from '../review/components/ReportIssueButton.tsx';
+import { WhyThisResult } from '../review/components/WhyThisResult.tsx';
+import { reviewUiEnabled } from '../review/appInfo.ts';
 import {
   capWords, FENCE_SCOPE_WORDS, largeYardOf, largeYardWords, layerUnits, mixedFill, mixedYards, nodeYard, partChoiceWords, partFences, partsMixed, REQUIRED_LARGE_YARD_SIGNALS, rollupWords, signalWords,
   sivFamilies, splitSignals, stepParts, variantWords, yardWords, type StepPart,
@@ -69,14 +76,23 @@ const NA = 'not assessed';
 const pctOr = (v: number | null | undefined, digits = 0) => (v === null || v === undefined ? NA : pct(v, digits));
 const usd = (v: number | undefined) => (v === undefined ? '—' : v >= 1e9 ? `$${(v / 1e9).toFixed(1)}bn` : v >= 1e6 ? `$${(v / 1e6).toFixed(0)}m` : `$${Math.round(v / 1e3)}k`);
 
-function Row({ k, v, indent = false }: { k: ReactNode; v: ReactNode; indent?: boolean }) {
+function Row({ k, v, indent = false, metric }: { k: ReactNode; v: ReactNode; indent?: boolean; metric?: MetricRef }) {
   return (
     <div className={`flex justify-between gap-3 py-1 text-sm ${indent ? 'pl-3' : ''}`}>
       <dt className="text-paper-mute">{k}</dt>
-      <dd className="text-right tabular text-paper-dim">{v}</dd>
+      <dd className="text-right tabular text-paper-dim">
+        {v}
+        {/* review only: renders nothing unless the review controls are on (review/appInfo.ts) */}
+        {metric && <ReportIssueButton metric={metric} className="ml-2" />}
+      </dd>
     </div>
   );
 }
+
+/** The measure a row shows, for a data-issue report (review/components/ReportIssueButton.tsx). */
+const metricOf = (cell: PostureCell, id: string, label: string, value: number | string | null | undefined, display: string, extra: Partial<MetricRef> = {}): MetricRef => ({
+  id, label, value: value ?? null, display, tech: cell.tech, stage: cell.stage, ...extra,
+});
 
 function Question({ q, children }: { q: (typeof DRAWER_QUESTIONS)[number]; children: ReactNode }) {
   const id = useId();
@@ -108,6 +124,30 @@ function familyText(f: Family | null | undefined, scenarios: Record<string, stri
   return [ratio ?? pct(f.value), ratio ? f.note : null, basisWords(f.basis), f.scenario ? (scenarios[f.scenario] ?? f.scenario) : null].filter(Boolean).join(' · ');
 }
 
+/**
+ * Why more deployment is needed (R deployment_need.R dn_cases): the main case, then each case's percentile within
+ * the technology. A descriptive tag beside Accelerate or Watch, never the choice; a case with no data is "Not
+ * assessed", never weak; fossil technologies have no climate-target case.
+ */
+function DeploymentCaseRows({ cases }: { cases: DeploymentCases }) {
+  const main = deployCaseWords(cases.code);
+  const caseText = (id: DeployCaseId): string => {
+    const c = cases.byCase[id];
+    if (!c || c.status === 'not_assessed') return 'Not assessed';
+    if (c.status === 'not_applicable') return 'Not applicable to this technology';
+    if (c.status === 'not_measured') return 'No measure for this technology yet';
+    return [pct(c.value), c.material === false ? 'relatively high but not material' : null].filter(Boolean).join(' · ');
+  };
+  return (
+    <>
+      <Row k="Main case" v={main ? main.charAt(0).toUpperCase() + main.slice(1) : cases.code === 'none' ? 'No single case stands out' : 'Not assessed'} />
+      {DEPLOY_CASE_IDS.map((id) => (
+        <Row key={id} k={`Case: ${DEPLOY_CASE_LABEL[id]}`} v={caseText(id)} />
+      ))}
+    </>
+  );
+}
+
 function NeedAnswer({ cell, d, core, names, status }: { cell: PostureCell; d: NodeDetail | null; core: PostureCore; names: Record<string, string>; status: DrawerDetailStatus }) {
   const sc = core.meta.scenario_labels;
   if (cell.needType === 'deployment') {
@@ -115,7 +155,7 @@ function NeedAnswer({ cell, d, core, names, status }: { cell: PostureCell; d: No
     return (
       <>
         <dl>
-          <Row k={<Term id={POSTURE_TERMS.deploymentNeed}>Deployment need</Term>} v={pctOr(cell.need)} />
+          <Row k={<Term id={POSTURE_TERMS.deploymentNeed}>Deployment need</Term>} v={pctOr(cell.need)} metric={metricOf(cell, 'deployment_need', 'Deployment need', cell.need, pctOr(cell.need))} />
           {dn && (
             <>
               <Row k="Demand adequacy" v={familyText(dn.demand, sc)} />
@@ -125,6 +165,7 @@ function NeedAnswer({ cell, d, core, names, status }: { cell: PostureCell; d: No
               {dn.trend !== null && <Row k="Current deployment trend" v={typeof dn.trend === 'number' ? `${dn.trend >= 0 ? '+' : ''}${(dn.trend * 100).toFixed(0)}% a year` : dn.trend} />}
             </>
           )}
+          {dn?.cases && <DeploymentCaseRows cases={dn.cases} />}
         </dl>
         <Pending status={status} />
         <p className="mt-1 text-xs text-paper-mute">
@@ -138,7 +179,7 @@ function NeedAnswer({ cell, d, core, names, status }: { cell: PostureCell; d: No
   return (
     <>
       <dl>
-        <Row k={<Term id={POSTURE_TERMS.supplyChainNeed}>Supply-chain vulnerability</Term>} v={pctOr(cell.need)} />
+        <Row k={<Term id={POSTURE_TERMS.supplyChainNeed}>Supply-chain vulnerability</Term>} v={pctOr(cell.need)} metric={metricOf(cell, 'need', 'Supply-chain vulnerability', cell.need, pctOr(cell.need))} />
         {s && (
           <>
             <Row k="Import dependence" v={pctOr(s.importDependence)} />
@@ -150,6 +191,17 @@ function NeedAnswer({ cell, d, core, names, status }: { cell: PostureCell; d: No
               <Row k="Largest potentially coercive supplier" v={`${names[s.coerciveTop] ?? s.coerciveTop}${s.coerciveTopShare !== null ? ` (${pct(s.coerciveTopShare)} of world supply)` : ''}`} />
             )}
             {s.coerciveImportShare !== null && <Row k="Coercive share of own imports" v={pct(s.coerciveImportShare)} />}
+            {chinaShareWords(s.currentTrade) && (
+              <Row
+                k="China's share of imports, latest trade"
+                v={
+                  <span data-testid="current-trade-china">
+                    {chinaShareWords(s.currentTrade)}
+                    <span className="block text-xs text-paper-mute">{currentTradeSourceWords(s.currentTrade)}</span>
+                  </span>
+                }
+              />
+            )}
             {s.substitutability && <Row k="Substitutability" v={s.substitutability} />}
             {s.reconstitution && <Row k="Reconstitution time" v={s.reconstitution.replace(/^y1to3$/, '1 to 3 years').replace(/^gt3y$/, 'more than 3 years')} />}
             {s.inventories && <Row k="Inventories" v={s.inventories} />}
@@ -185,10 +237,15 @@ function PrizeAnswer({ cell, d, core, cells, status }: { cell: PostureCell; d: N
   const f = sivFamilies(core.meta, cell, d);
   // the market prize's components: under the market family where the prize is the strategic value
   const sub = siv;
+  // the downstream-linkage leeway (decision_framework.prize_leeway): a prize just under the bar that counts as high
+  const lw = d?.trace.find((s) => s.step === 'prize' && s.leeway !== undefined);
+  const lwWords = lw && lw.downstreamStage
+    ? `; counts as high: within ${pct(lw.leeway as number)} of the bar, because of the downstream ${VERB_LABEL[(lw.downstreamChoice ?? 'preserve') as Verb] ?? lw.downstreamChoice} in ${stageDisplay(lw.downstreamStage)}`
+    : '';
   return (
     <>
       <dl data-testid="drawer-prize">
-        <Row k={<Term id={term}>{label}</Term>} v={`${pctOr(cell.prize)} (high at ${pct(core.meta.thresholds.prize)} or more)${siv && f.cap ? '; capped: market only' : ''}`} />
+        <Row k={<Term id={term}>{label}</Term>} v={`${pctOr(cell.prize)} (high at ${pct(core.meta.thresholds.prize)} or more)${siv && f.cap ? '; capped: market only' : ''}${lwWords}`} metric={metricOf(cell, 'prize', label, cell.prize, pctOr(cell.prize))} />
         {siv && <Row k={<Term id={POSTURE_TERMS.industrialOpportunity}>Market prize ({MARKET_PRIZE_LABEL})</Term>} v={pctOr(f.market)} />}
         {p && (
           <>
@@ -235,18 +292,23 @@ function PositionAnswer({ cell, d, core, status }: { cell: PostureCell; d: NodeD
         <Row
           k={<Term id={POSTURE_TERMS.competitivePosition}>Competitive Position</Term>}
           v={
-            cell.cp !== null && cell.cp >= meta.thresholds.cp && isProducingStage(cell.stage) && verbOf(cell) !== 'preserve' && verbOf(cell) !== 'secure'
+            cell.cp !== null && cpClearsBar(cell.cp, meta.thresholds) && isProducingStage(cell.stage) && verbOf(cell) !== 'preserve' && verbOf(cell) !== 'secure'
               ? `${pctOr(cell.cp)}: a top-quarter score, but not a main producer or below the capability floor, so not a strong position`
-              : `${pctOr(cell.cp)} (strong at ${pct(meta.thresholds.cp)} or more among the step's main producers)`
+              : `${pctOr(cell.cp)} (strong ${meta.thresholds.cp_strict ? `above ${pct(meta.thresholds.cp)}` : `at ${pct(meta.thresholds.cp)} or more`} among the step's main producers)`
           }
+          metric={metricOf(cell, 'cp', 'Competitive Position', cell.cp, pctOr(cell.cp))}
         />
-        <Row k="World supply share" v={pctOr(cell.share ?? d?.homeShare ?? null, 1)} />
+        <Row k="World supply share" v={pctOr(cell.share ?? d?.homeShare ?? null, 1)} metric={metricOf(cell, 'home_share', 'World supply share', cell.share ?? d?.homeShare ?? null, pctOr(cell.share ?? d?.homeShare ?? null, 1))} />
         {(d?.cpFamilies ?? []).map((f) => (
           <Row key={f.id} k={f.label} v={pct(f.value)} />
         ))}
         {tr && (
           <>
-            <Row k={`Trade position ${meta.benchmark_period ?? ''}`} v={`${pct(tr.benchmark_share, 1)} of world exports · RCA ${tr.benchmark_rca !== undefined ? tr.benchmark_rca.toFixed(2) : '—'}`} />
+            <Row
+              k={`Trade position ${meta.benchmark_period ?? ''}`}
+              v={`${pct(tr.benchmark_share, 1)} of world exports · RCA ${tr.benchmark_rca !== undefined ? tr.benchmark_rca.toFixed(2) : '—'}`}
+              metric={metricOf(cell, 'benchmark_share', 'World export share (trade benchmark)', tr.benchmark_share, pct(tr.benchmark_share, 1), { source: tr.benchmark_source ?? null, source_year: meta.benchmark_period ?? null })}
+            />
             <Row k="Benchmark exports (avg.)" v={usd(tr.benchmark_exports)} />
             {mom ? (
               <Row
@@ -281,6 +343,7 @@ function ChoiceAnswer({
       <p className="text-sm text-paper">
         <strong>{v ? VERB_LABEL[v] : choiceWord(cell)}</strong>
         {cell.posture === 'S' && cell.rationale ? ` · ${RATIONALE_LABEL[cell.rationale]}` : ''}
+        <ReportIssueButton metric={metricOf(cell, 'choice', 'Strategic choice', v ?? 'not_assessed', choiceWord(cell))} displayedResult={choiceWord(cell)} className="ml-2" />
       </p>
       {cell.posture === 'N' && (
         <p className="mt-1 text-sm text-paper-dim">
@@ -307,25 +370,15 @@ function ChoiceAnswer({
       {v === 'partner' && (
         <div className="mt-1 text-sm text-paper-dim">
           <p>{CHOICE_DEFINITION.partner}</p>
-          {cell.partnerGap || d?.partnerGap ? (
-            <p className="mt-1 text-signal">No credible allied solution yet: no trusted supplier can cover it.</p>
-          ) : d?.partners.length ? (
-            <ol className="mt-1 space-y-1" aria-label="Best-placed partners">
-              {d.partners.map((p, i) => (
-                <li key={p.iso3} className="flex justify-between gap-2">
-                  <span className="text-paper">
-                    {i + 1}. {names[p.iso3] ?? p.iso3}
-                  </span>
-                  <span className="tabular text-xs text-paper-mute">
-                    holds {pct(p.capability)} · position {pct(p.cp)} · relationship {p.relationship !== undefined ? p.relationship.toFixed(2) : '—'}
-                  </span>
-                </li>
-              ))}
-            </ol>
-          ) : cell.partner1 ? (
-            <p className="mt-1">{TERMS.bestPlacedPartner}: {names[cell.partner1] ?? cell.partner1}</p>
-          ) : null}
-          {d?.partnerReason && <p className="mt-1 text-xs text-paper-mute">{d.partnerReason}</p>}
+          {/* eligible trusted partners, then suppliers outside the trusted network (partnerEligibility.ts) */}
+          <PartnerEligibilityList
+            core={core}
+            partners={d ? d.partners : null}
+            partner1={cell.partner1}
+            gap={!!(cell.partnerGap || d?.partnerGap)}
+            reason={d?.partnerReason ?? null}
+            names={names}
+          />
         </div>
       )}
       {v === 'accelerate' && (
@@ -392,6 +445,8 @@ function ChoiceAnswer({
         </details>
       )}
       {d?.reason && <p className="mt-1 text-xs text-paper-mute">{d.reason}</p>}
+      {/* review only, like the report buttons: ordinary visitors see the drawer exactly as before (review/appInfo.ts) */}
+      {d && reviewUiEnabled() && <WhyThisResult cell={d} core={core} />}
       <Pending status={status} />
       <YardsPart cell={cell} d={d} core={core} />
     </>

@@ -1,0 +1,4 @@
+agency_regex,instrument,subsidy_ratio,basis
+*,loan,0.3,State loans (placeholder; none counted)
+*,equity,0,Market terms unless evidence otherwise
+*,guarantee,0,Guarantees at 0% unless called

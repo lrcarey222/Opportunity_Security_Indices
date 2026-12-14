@@ -1,0 +1,42 @@
+policy_id,decision,record_id,reason
+30,excluded,,"Public investment budget line, air pollution, stoves or information measure"
+354,excluded,,"Strategy, plan or market law implemented through instruments recorded elsewhere"
+754,excluded,,"Public investment budget line, air pollution, stoves or information measure"
+1938,programme,TUR-EV-TAX,
+2353,excluded,,"Strategy, plan or market law implemented through instruments recorded elsewhere"
+2553,programme,TUR-GEOTHERMAL,
+2914,programme,TUR-YEKDEM,
+3440,excluded,,"Strategy, plan or market law implemented through instruments recorded elsewhere"
+4160,programme,TUR-EV-TAX,
+4711,excluded,,"Strategy, plan or market law implemented through instruments recorded elsewhere"
+5795,excluded,,"Strategy, plan or market law implemented through instruments recorded elsewhere"
+5796,programme,TUR-YEKA,
+5848,programme,TUR-YEKDEM,
+6195,programme,TUR-EV-TAX,
+7908,excluded,,"Strategy, plan or market law implemented through instruments recorded elsewhere"
+8103,excluded,,"Strategy, plan or market law implemented through instruments recorded elsewhere"
+8167,programme,TUR-YEKA,
+8549,excluded,,Trade agreement
+8566,excluded,,Trade agreement
+8931,programme,TUR-GRID-INVESTMENT,
+9483,excluded,,"Public investment budget line, air pollution, stoves or information measure"
+9484,excluded,,"Public investment budget line, air pollution, stoves or information measure"
+9506,excluded,,"Public investment budget line, air pollution, stoves or information measure"
+9511,excluded,,"Public investment budget line, air pollution, stoves or information measure"
+9513,programme,TUR-YEKA,
+9609,excluded,,"Public investment budget line, air pollution, stoves or information measure"
+9876,excluded,,Trade agreement
+9878,excluded,,Trade agreement
+9879,excluded,,Trade agreement
+9881,excluded,,Trade agreement
+9885,excluded,,Trade agreement
+9886,excluded,,Trade agreement
+9898,excluded,,Trade agreement
+9950,excluded,,Trade agreement
+9951,excluded,,Trade agreement
+9952,excluded,,Trade agreement
+9953,excluded,,Trade agreement
+9954,excluded,,Trade agreement
+9955,excluded,,Trade agreement
+9956,excluded,,Trade agreement
+11094,excluded,,"Strategy, plan or market law implemented through instruments recorded elsewhere"

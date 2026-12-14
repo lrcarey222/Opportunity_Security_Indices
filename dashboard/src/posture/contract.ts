@@ -39,6 +39,18 @@ export type AssessedPosture = Exclude<PostureCode, 'N'>;
 export type PostureWord = 'secure' | 'compete' | 'deploy' | 'not_assessed';
 export type CompeteMode = 'preserve' | 'catch_up' | 'partner';
 export type DeployMode = 'accelerate' | 'watch';
+/** Why more deployment is needed (R deployment_need.R dn_cases): a descriptive tag, never the choice. */
+export type DeployCaseId = 'security' | 'climate' | 'demand' | 'integration';
+/** The core's deployment case: one case, two joined by "+" (stronger first), or none. */
+export type DeployCase = DeployCaseId | `${DeployCaseId}+${DeployCaseId}` | 'none';
+export const DEPLOY_CASE_IDS: readonly DeployCaseId[] = ['security', 'climate', 'demand', 'integration'];
+const DEPLOY_CASE_RE = /^(none|(security|climate|demand|integration)(\+(security|climate|demand|integration))?)$/;
+/** What kind of deployment Watch (R deployment_need.R dn_watch_kind): the need is below the bar because the
+ * technology should be phased down, is already growing fast, is falling, or simply is not needed more. */
+export type WatchKind = 'phase_down' | 'momentum' | 'declining' | 'low_need';
+export const WATCH_KINDS: ReadonlySet<string> = new Set(['phase_down', 'momentum', 'declining', 'low_need']);
+/** A known deployment case code, or null. */
+export const parseDeployCase = (v: string | null): DeployCase | null => (v !== null && DEPLOY_CASE_RE.test(v) ? (v as DeployCase) : null);
 /** The six verbs of the counts line, the Choices groups and the markers: Secure and the five modes. */
 export type Verb = 'secure' | CompeteMode | DeployMode;
 export type NeedType = 'supply_chain' | 'deployment';
@@ -94,7 +106,12 @@ export interface PostureThresholds {
   deployment: number;
   /** a value within this of its threshold is borderline */
   borderline_band: number;
+  /** the position bar is strict (cp above, not at, the bar; decision_framework.cp_preserve_strict); absent: inclusive */
+  cp_strict?: boolean;
 }
+
+/** The numeric thresholds of PostureThresholds (every key but the cp_strict flag). */
+export type PostureThresholdKey = Exclude<keyof PostureThresholds, 'cp_strict'>;
 
 /** Which scenario each Deployment Need family reads (design D12; a family without one is null). */
 export interface FamilyScenarios {
@@ -177,6 +194,10 @@ export interface PostureCell {
   mode: CompeteMode | null;
   /** Deploy only: Accelerate (Deployment & Use, high deployment need) or Watch */
   deployMode: DeployMode | null;
+  /** Deploy at Deployment & Use only: the deployment case (cells.dc); absent from older cores */
+  deployCase?: DeployCase | null;
+  /** Watch at Deployment & Use only: what kind of Watch (cells.wk); absent from older cores */
+  watchKind?: WatchKind | null;
   /** Secure only */
   rationale: SecurityRationale | null;
   /** deployment at Deployment & Use, supply_chain elsewhere (the core's column when written, else by stage) */
@@ -241,7 +262,19 @@ export interface PostureCore {
   countries: { iso3: string; name: string; tier: string }[];
   cells: PostureCell[];
   division: DivisionNode[];
-  aibHeader: { core_members: number; members: number; priority_nodes: number; covered_share: number | null; unresolved_gaps: number };
+  /**
+   * members: the trusted network (core + partner tiers + treated as allied) since 2026-11-25; partner_members and
+   * allied_members (the economies treated as allied beyond the tiers) are absent from older bundles.
+   */
+  aibHeader: {
+    core_members: number;
+    partner_members?: number;
+    allied_members?: number;
+    members: number;
+    priority_nodes: number;
+    covered_share: number | null;
+    unresolved_gaps: number;
+  };
   /** policy design text (the mitigation of a Secure node, the fence / gate / build of any node) keyed variant|delivery */
   design: Record<string, { fence?: string; fence_level?: string; gate?: string; build?: string; benchmark?: string; exit?: string }>;
 }
@@ -250,6 +283,9 @@ export interface PostureDetail {
   iso3: string;
   country: string;
   created: string | null;
+  /** the commit scripts/91 ran on (the manifest's and core's stamp, "-dirty" when R/scripts/config had changes);
+   *  null when the document has none (details written before 2026-11-21 carry no git_commit) */
+  gitCommit?: string | null;
   /** the 66 nodes, normalised (detail.ts) */
   cells: NodeDetail[];
 }
@@ -343,6 +379,9 @@ export const ROLLUP_YARDS: Readonly<Record<YardRollup, readonly Yard[]>> = {
 /** The yard of a choice (R sp_yard_of_choice): Secure small; Preserve, Catch Up, Partner and Accelerate medium; Watch large. */
 export const yardOfVerb = (v: Verb | null): Yard | null => (v === null ? null : v === 'secure' ? 'small' : v === 'watch' ? 'large' : 'medium');
 
+/** cp clears the Preserve bar: above it when the bar is strict (meta.thresholds.cp_strict), else at or above it. */
+export const cpClearsBar = (cp: number, t: Pick<PostureThresholds, 'cp' | 'cp_strict'>): boolean => (t.cp_strict ? cp > t.cp : cp >= t.cp);
+
 const DEFAULT_THRESHOLDS: PostureThresholds = { need: 0.67, prize: 0.6, cp: 0.75, deployment: 0.67, borderline_band: 0.05 };
 const DEFAULT_SCENARIO_LABELS: Record<string, string> = {
   current_policy: 'Current policy',
@@ -353,11 +392,11 @@ const DEFAULT_SCENARIO_LABELS: Record<string, string> = {
 /** meta.thresholds {need, prize, cp, deployment, borderline_band}; flat need_threshold ... keys are read too. */
 function decodeThresholds(meta: Record<string, unknown>, p: string[]): PostureThresholds {
   const t = isObj(meta.thresholds) ? meta.thresholds : {};
-  const pick = (k: keyof PostureThresholds, ...flat: string[]): number => {
+  const pick = (k: PostureThresholdKey, ...flat: string[]): number => {
     const v = num(t[k]) ?? flat.map((f) => num(meta[f])).find((x) => x !== null) ?? null;
     if (v === null) {
       p.push(`core: meta.thresholds.${k} is missing`);
-      return DEFAULT_THRESHOLDS[k];
+      return DEFAULT_THRESHOLDS[k] as number;
     }
     return v;
   };
@@ -367,6 +406,7 @@ function decodeThresholds(meta: Record<string, unknown>, p: string[]): PostureTh
     cp: pick('cp', 'cp_threshold'),
     deployment: pick('deployment', 'deployment_threshold'),
     borderline_band: pick('borderline_band', 'borderline_band'),
+    ...(t.cp_strict === true ? { cp_strict: true } : {}),
   };
 }
 
@@ -455,7 +495,7 @@ function decodeYfNodes(raw: unknown, signals: readonly string[], techs: readonly
 
 /** The columns every core must carry (others are optional; a column that is present has one value per cell). */
 const REQUIRED_COLUMNS = ['c', 't', 's', 'p', 'm', 'dm', 'need', 'prize', 'cp'] as const;
-const OPTIONAL_COLUMNS = ['v', 'sec', 'nt', 'share', 'pw', 'bd', 'conf', 'fl', 'ev', 'al', 'alc', 'alf', 'p1', 'gap', 'mom', 'mq', 'io', 'yd'] as const;
+const OPTIONAL_COLUMNS = ['v', 'sec', 'nt', 'share', 'pw', 'bd', 'conf', 'fl', 'ev', 'al', 'alc', 'alf', 'p1', 'gap', 'mom', 'mq', 'io', 'yd', 'dc', 'wk'] as const;
 
 /** Check and decode the columnar core document (schema 2). */
 export function decodeCore(doc: unknown): PostureCore {
@@ -485,11 +525,13 @@ export function decodeCore(doc: unknown): PostureCore {
   const col = (name: string): unknown[] => (has(name) ? asArr(k[name]) : new Array<unknown>(n).fill(null));
   const cells: PostureCell[] = [];
   if (!p.length) {
-    const [cc, tt, ss, pp, vv, mm, dmm, secc, ntt, need, prize, cp, share, pw, bd, conf, fl, ev, al, alc, alf, p1, gap, mom, mq, io, yd] = [
-      'c', 't', 's', 'p', 'v', 'm', 'dm', 'sec', 'nt', 'need', 'prize', 'cp', 'share', 'pw', 'bd', 'conf', 'fl', 'ev', 'al', 'alc', 'alf', 'p1', 'gap', 'mom', 'mq', 'io', 'yd',
+    const [cc, tt, ss, pp, vv, mm, dmm, secc, ntt, need, prize, cp, share, pw, bd, conf, fl, ev, al, alc, alf, p1, gap, mom, mq, io, yd, dcc, wkk] = [
+      'c', 't', 's', 'p', 'v', 'm', 'dm', 'sec', 'nt', 'need', 'prize', 'cp', 'share', 'pw', 'bd', 'conf', 'fl', 'ev', 'al', 'alc', 'alf', 'p1', 'gap', 'mom', 'mq', 'io', 'yd', 'dc', 'wk',
     ].map(col);
     // without a market column, the prize is the market prize only where the core says it is
     const marketIsPrize = !has('io') && meta.prize_measure === 'market';
+    const hasDc = has('dc');
+    const hasWk = has('wk');
     const bad = new Map<string, number>();
     const count = (why: string) => bad.set(why, (bad.get(why) ?? 0) + 1);
     for (let i = 0; i < n; i++) {
@@ -523,6 +565,12 @@ export function decodeCore(doc: unknown): PostureCore {
       if ((code === 'S' || code === 'N') && (m !== null || dm !== null)) count('a Secure or not-assessed node with a mode');
       if (code === 'C' && stage === DEPLOYMENT_STAGE) count('a Compete node at Deployment');
       if (dm === 'accelerate' && stage !== DEPLOYMENT_STAGE) count('Accelerate outside Deployment');
+      const dcv = str(dcc[i]);
+      if (dcv !== null && parseDeployCase(dcv) === null) count('an unknown deployment case');
+      if (dcv !== null && (code !== 'D' || stage !== DEPLOYMENT_STAGE)) count('a deployment case outside Deploy at Deployment');
+      const wkv = str(wkk[i]);
+      if (wkv !== null && !WATCH_KINDS.has(wkv)) count('an unknown watch kind');
+      if (wkv !== null && (dm !== 'watch' || stage !== DEPLOYMENT_STAGE)) count('a watch kind outside Watch at Deployment');
       const evidence = normalizeEvidence(ev[i]);
       if (evidence === undefined) count('an unknown evidence word');
       const confidence = normalizeConfidence(conf[i]);
@@ -539,6 +587,9 @@ export function decodeCore(doc: unknown): PostureCore {
         iso3: iso[ci], tech: techs[ti], stage, posture: code as PostureCode, variant: str(vv[i]),
         mode: m !== null && MODES.has(m) ? (m as CompeteMode) : null,
         deployMode: dm !== null && DEPLOY_MODES.has(dm) ? (dm as DeployMode) : null,
+        // only where the core writes cells.dc: an older core leaves it undefined (the fence reason then falls back)
+        ...(hasDc ? { deployCase: parseDeployCase(dcv) } : {}),
+        ...(hasWk ? { watchKind: wkv !== null && WATCH_KINDS.has(wkv) ? (wkv as WatchKind) : null } : {}),
         rationale: sec !== null && RATIONALES.has(sec) ? (sec as SecurityRationale) : null,
         needType: nt !== null && NEED_TYPES.has(nt) ? (nt as NeedType) : needTypeOfStage(stage),
         need: num(need[i]), prize: num(prize[i]), market: marketIsPrize ? num(prize[i]) : num(io[i]), yards, cp: num(cp[i]), share: num(share[i]),
@@ -598,5 +649,5 @@ export function checkPostureDetail(doc: unknown): PostureDetail {
   }
   if (p.length) throw new PostureContractError(p);
   const d = doc as Record<string, unknown>;
-  return { iso3: d.iso3 as string, country: str(d.country) ?? (d.iso3 as string), created: str(d.created), cells };
+  return { iso3: d.iso3 as string, country: str(d.country) ?? (d.iso3 as string), created: str(d.created), gitCommit: str(d.git_commit), cells };
 }

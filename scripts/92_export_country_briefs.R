@@ -54,6 +54,7 @@ abs_path <- function(p) normalizePath(if (grepl("^([A-Za-z]:)?[/\\]", p)) p else
 for (f in c("R/dashboard/country/country_util.R", "R/dashboard/country/country_check.R", "R/dashboard/country/country_memo.R", "R/dashboard/country/country_memo_lint.R",
             "R/strategic_position/pathway.R", "R/dashboard/country/country_devpart.R",
             "R/dashboard/country/country_brief.R", "R/dashboard/country/country_brief_objects.R", "R/dashboard/country/country_brief_dev.R",
+            "R/dashboard/country/country_brief_policy.R",
             "R/dashboard/country/country_brief_doc.R", "R/dashboard/country/country_brief_charts.R",
             "scripts/utils/country_memos.R")) source(file.path(repo_root, f))
 
@@ -86,15 +87,72 @@ entry_i <- which(vapply(cm$countries, function(c) identical(c$iso3, iso3), TRUE)
 if (!length(entry_i)) stop(iso3, " is not in the Country manifest")
 entry <- cm$countries[[entry_i]]
 if (!identical(entry$tier, "core") && !iso3 %in% unlist(cfg$brief$beyond_core)) {
-  stop("briefs are for core coalition members (and config brief.beyond_core) only; ", iso3, " is '", entry$tier, "'")
+  stop("briefs are for core members of the trusted network (and config brief.beyond_core) only; ", iso3, " is '", entry$tier, "'")
 }
 date_label <- function(ts) { d <- as.Date(substr(ts %||% "", 1, 10)); if (is.na(d)) "" else sub("^0", "", format(d, "%d %B %Y")) }
 editions <- list(posture_edition = sprintf("dashboard data of %s", date_label(pm$created)), aib_edition = sprintf("run of %s", date_label(am$created)))
+# the brief's data date: the newest of the Country data release and the posture and AIB runs it reads, so a
+# brief on a later posture or AIB run does not print the older Country release date (2026-11-26 review)
+brief_as_of <- max(as.Date(c(cm$as_of, substr(pm$created %||% "", 1, 10), substr(am$created %||% "", 1, 10))), na.rm = TRUE)
+brief_as_of_label <- date_label(format(brief_as_of))
 ppd <- utils::read.csv(file.path(repo_root, "config", "posture_policy_design.csv"), stringsAsFactors = FALSE, check.names = FALSE)
 # the development-partnership file (scripts/93), the economy's entry `devpart`: run scripts/93 first
 if (is.null(entry$devpart) || !file.exists(file.path(out_dir, entry$devpart))) stop(iso3, " has no development-partnership file: run scripts/93_export_development_partnerships.R first")
 dev <- read_json(file.path(out_dir, entry$devpart))
-facts <- country_brief_facts(core, detail, aib, managed, iso3, cfg, cm$as_of_label, editions, am$created, ppd, dcfg, dev)
+# the trusted network (the one allied set): the coalition tiers plus the economies treated as allied
+treat_as_allied <- as.character(unlist(yaml::read_yaml(file.path(repo_root, "config", "aib_strategic_layer.yml"))$allied$treat_as_allied))
+# the policy-strength module (2026-12-08): the Explorer's country slice (scripts/46), the set's records and the
+# policy module's goal lenses; and, where given, the federal spending tracker's outputs (scripts/47-49, the US
+# only): --spending-dir or OPSI_FS_OUT_DIR, holding file_b_lines.csv and tax_expenditures.csv (or their .csv.gz);
+# by default the versioned snapshot in outputs/federal_spending (gzipped, see its README)
+pol_in <- NULL
+ps_dir <- abs_path(arg_value("--policy-dir", "dashboard/public/data/policy-strength/explorer"))
+ps_ix_p <- file.path(ps_dir, "index.json")
+if (file.exists(ps_ix_p)) {
+  ps_ix <- read_json(ps_ix_p)
+  if (!is.null(ps_ix$countries[[iso3]])) {
+    slice <- read_json(file.path(ps_dir, ps_ix$countries[[iso3]]))
+    means <- vapply(names(ps_ix$countries), function(k) as.numeric(read_json(file.path(ps_dir, ps_ix$countries[[k]]))$mean_strength %||% NA), 0)
+    rec_p <- file.path(repo_root, "data", "reference", "industrial_policy", slice$set, "records.yml")
+    records <- if (file.exists(rec_p)) yaml::read_yaml(rec_p)$records else list()
+    lenses <- yaml::read_yaml(file.path(repo_root, "config", "policy_module", "goal_lenses.yml"))
+    pol_in <- list(slice = slice, means = means, records = records, lenses = lenses)
+    editions$ips_edition <- sprintf("methodology %s; records screened from the %s", slice$methodology_version, slice$nipo_extract)
+  }
+}
+fs_dir <- arg_value("--spending-dir", Sys.getenv("OPSI_FS_OUT_DIR", file.path(repo_root, "outputs", "federal_spending")))
+# a tracker file as built (.csv) or as versioned (.csv.gz; read.csv reads gzip transparently); "" when absent
+fs_file <- function(name) {
+  p <- file.path(fs_dir, c(name, paste0(name, ".gz")))
+  p <- p[file.exists(p)]
+  if (length(p)) p[1] else ""
+}
+if (!is.null(pol_in) && iso3 == "USA" && nzchar(fs_dir) && nzchar(fs_file("file_b_lines.csv")) && nzchar(fs_file("tax_expenditures.csv"))) {
+  step("reading the federal spending tracker (", fs_dir, ")")
+  hdr <- names(utils::read.csv(fs_file("file_b_lines.csv"), nrows = 1, check.names = FALSE))
+  keep <- c("fiscal_year", "federal_account_symbol", "counts_as_support", "scope", "tech", "stage", "obligations")
+  b <- utils::read.csv(fs_file("file_b_lines.csv"), stringsAsFactors = FALSE, check.names = FALSE,
+                       colClasses = ifelse(hdr %in% keep, "character", "NULL"))
+  # support lines only, Treasury accounts left out (their credits are counted as tax expenditures), as scripts/53
+  b <- b[toupper(b$counts_as_support) == "TRUE" & !startsWith(b$federal_account_symbol, "020-") & b$scope == "in", , drop = FALSE]
+  te <- utils::read.csv(fs_file("tax_expenditures.csv"), stringsAsFactors = FALSE)
+  te <- te[te$scope == "in", , drop = FALSE]
+  te1 <- te[as.character(te$first_year) == "TRUE", , drop = FALSE]
+  spend <- rbind(data.frame(year = as.integer(b$fiscal_year), tech = b$tech, stage = b$stage, kind = "spend", usd = as.numeric(b$obligations)),
+                 data.frame(year = as.integer(te1$fiscal_year), tech = te1$tech, stage = te1$stage, kind = "tax", usd = as.numeric(te1$amount)))
+  spend <- spend[!is.na(spend$usd) & !is.na(spend$year), , drop = FALSE]
+  w <- cfg$policy_module$spend_windows %||% list(early = c(2018L, 2021L), late = c(2022L, 2025L))
+  spend <- spend[spend$year >= w$early[1] & spend$year <= w$late[2], , drop = FALSE]
+  ed <- sort(unique(te$edition))
+  latest <- ed[length(ed)]
+  tl <- te[te$edition == latest, , drop = FALSE]
+  te_proj <- stats::aggregate(usd ~ year, data.frame(year = as.integer(tl$fiscal_year), usd = as.numeric(tl$amount)), sum)
+  pol_in$spend <- spend
+  pol_in$te_proj <- te_proj
+  editions$spend_edition <- sprintf("obligations, fiscal years %d-%d", min(spend$year[spend$kind == "spend"]), max(spend$year[spend$kind == "spend"]))
+  editions$te_edition <- sprintf("%s to %s editions (first-year estimates; projections from the %s edition)", ed[1], latest, latest)
+}
+facts <- country_brief_facts(core, detail, aib, managed, iso3, cfg, brief_as_of_label, editions, am$created, ppd, dcfg, dev, treat_as_allied, pol_in)
 facts_txt <- as.character(country_json(facts))
 facts_sha <- country_sha256(facts_txt)
 country_memo_write_text(as.character(country_json(facts, pretty = TRUE)), file.path(dir_c, "brief.facts.json"))
@@ -108,12 +166,12 @@ if (!file.exists(src_path)) { step("no brief.src.md yet: the facts are written f
 # ---- Lint ------------------------------------------------------------------------------------------------
 
 country <- facts$meta$country$d
-fill <- list(country = country, country_poss = facts$meta$country_poss$d, as_of_label = cm$as_of_label)
+fill <- list(country = country, country_poss = facts$meta$country_poss$d, as_of_label = brief_as_of_label)
 fill$development_title <- country_fill(cfg$brief$development_titles[[dev$perspective]] %||% cfg$brief$development_titles$none, fill)
 src <- country_memo_read_text(src_path)
 src_sha <- country_sha256(src)
 cd <- country_brief_chart_data(core, detail, iso3, aib, managed, cfg, dcfg)
-gen <- c(country_brief_generated_tables(facts, cd, cfg), country_brief_dev_tables(facts, dev, cfg, country_brief_name_fn(core)))
+gen <- c(country_brief_generated_tables(facts, cd, cfg), country_brief_dev_tables(facts, dev, cfg, country_brief_name_fn(core)), country_brief_policy_tables(facts))
 parsed <- country_brief_expand_tables(country_brief_parse(src, cfg, fill), gen)
 res <- country_brief_resolve(parsed, facts)
 sents <- country_brief_sentences(res)
@@ -201,7 +259,9 @@ names(fig_files) <- fig_ids
 utc <- function(t) format(as.POSIXct(t, tz = "UTC"), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC")
 meta <- list(generated_at = utc(file.mtime(src_path)), verified_at = if (!is.null(verify$verified_at)) verify$verified_at else NULL,
              writer = verify$writer %||% "AI writer", verifier = verify$verifier %||% if (is.null(preview_dir)) "independent AI verifier" else "not verified (preview)",
-             src_sha256 = src_sha, claims_sha256 = claims_sha, facts_sha256 = facts_sha, as_of = cm$as_of)
+             src_sha256 = src_sha, claims_sha256 = claims_sha, facts_sha256 = facts_sha, as_of = format(brief_as_of),
+             # the posture bundle the brief reads (QC 2026-12-10, issue 1): its commit is printed in the label
+             posture_commit = pm$git_commit %||% NA_character_, posture_created = pm$created %||% NA_character_)
 doc <- country_brief_document(parsed, res, claims, facts, cfg, fill, meta, fig_files)
 font <- file.path(repo_root, "dashboard", "node_modules", "@fontsource-variable", "roboto", "files", "roboto-latin-wght-normal.woff2")
 font_b64 <- if (file.exists(font)) jsonlite::base64_enc(readBin(font, "raw", file.size(font))) else NULL
@@ -233,6 +293,7 @@ pt <- jsonlite::fromJSON(pt_path)
 norm <- function(x) gsub("[[:space:]]+", " ", gsub("­", "", x))
 text <- norm(pt$text)
 pg <- unlist(cfg$brief$pdf_pages %||% list(4, 14))
+if (!is.null(facts$pol)) pg[2] <- pg[2] + (cfg$brief$policy_module$extra_pages %||% 0)
 chk(sprintf("PDF: %d pages (%d-%d: about 8-9 of main text, then the appendix)", pt$pages, pg[1], pg[2]), pt$pages >= pg[1] && pt$pages <= pg[2], NA)
 chk("PDF: contains the title and the label", grepl(norm(doc$title), text, fixed = TRUE) && grepl(norm(doc$label), text, fixed = TRUE))
 squash <- gsub(" ", "", text, fixed = TRUE)
@@ -274,7 +335,8 @@ write_set <- function(dest) {
   stale <- setdiff(old, c(nm, figs))
   if (length(stale)) unlink(file.path(dest, stale))
   list(json = nm[["json"]], pdf = nm[["pdf"]], docx = nm[["docx"]], md = nm[["md"]], figures = I(figs), words = doc$words,
-       generated_at = doc$generated_at, verified_at = doc$verified_at, facts_sha256 = facts_sha, stale = FALSE, format = COUNTRY_BRIEF_FORMAT)
+       generated_at = doc$generated_at, verified_at = doc$verified_at, facts_sha256 = facts_sha, stale = FALSE, format = COUNTRY_BRIEF_FORMAT,
+       posture_commit = pm$git_commit %||% NULL, posture_created = pm$created %||% NULL)
 }
 if (!is.null(preview_dir)) {
   e <- write_set(preview_dir)

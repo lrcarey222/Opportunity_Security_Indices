@@ -1,0 +1,65 @@
+priority,cfda_filter,field,regex,cells,archetype,scope,confidence,ips_records,note
+1,^81\.126,recipient,GEORGIA POWER COMPANY$|OGLETHORPE POWER|MEAG POWER,Nuclear|Deployment,loan_guarantee,in,high,US-DOE-LPO-NUCLEAR,"Vogtle 3 and 4 (2014, 2019 loans); the 2026 Georgia Power loan is matched first below."
+2,^81\.126,description,EIR0045|EIR0044,Electric Grid|Deployment:0.4;Gas|Deployment:0.3;Nuclear|Deployment:0.3,concessional_loan,in,low,,"Southern Company (Georgia Power, Alabama Power) 2026 Energy Dominance Financing loans; uses to verify."
+3,^81\.126,recipient,HOLTEC PALISADES|SHINE TECHNOLOGIES,Nuclear|Deployment,concessional_loan,in,high,US-DOE-LPO-NUCLEAR,Palisades restart; SHINE (isotopes and recycling) low confidence.
+4,^81\.126,recipient,BLUEOVAL SK|STARPLUS ENERGY|ULTIUM CELLS|KOREPLEX|AMERICAN BATTERY SOLUTIONS|EOS ENERGY|ESM ATLIS,Batteries|Assembly,concessional_loan,in,high,US-DOE-LOANS-BATT,Battery cell and pack plants.
+5,^81\.126,recipient,REDWOOD BATTERY|LI-CYCLE,Batteries|Recovery:0.5;Batteries|Refining:0.5,concessional_loan,in,high,US-DOE-LOANS-BATT,Battery recycling and cathode materials.
+6,^81\.126,recipient,LITHIUM NEVADA|IONEER,Batteries|Extraction:0.5;Batteries|Refining:0.5,concessional_loan,in,high,US-DOE-LOANS-BATT,"Lithium mines with on-site processing (Thacker Pass, Rhyolite Ridge)."
+7,^81\.126,recipient,SYRAH|NOVONIX,Batteries|Refining,concessional_loan,in,high,US-DOE-LOANS-BATT,Graphite anode material.
+8,^81\.126,recipient,ENTEK|ASPEN AEROGELS,Batteries|Components,concessional_loan,in,high,US-DOE-LOANS-BATT,"Separators, thermal barriers."
+9,^81\.126,recipient,RIVIAN|NISSAN|FORD MOTOR|TESLA|FISKER,Electric Vehicles|Assembly,concessional_loan,in,high,US-DOE-LOANS-EV,ATVM vehicle plants (2009-11 loans financed fuel-efficient vehicles generally).
+10,^81\.126,recipient,CELLINK|SK SILTRON|SEVERSTAL|ARCONIC,Electric Vehicles|Components,concessional_loan,in,medium,US-DOE-LOANS-EV,"Wiring, SiC wafers, lightweight metals for vehicles."
+11,^81\.126,recipient,HANWHA Q CELLS|CUBICPV,Solar|Refining:0.5;Solar|Components:0.5,concessional_loan,in,high,US-DOE-LPO-SOLAR,"Ingot, wafer and cell plants."
+12,^81\.126,recipient,ABOUND SOLAR|SOLOPOWER,Solar|Assembly,loan_guarantee,in,high,US-DOE-LPO-SOLAR,Thin-film module plants (2010-11).
+13,^81\.126,recipient,NEWTON SOLAR BESS|AMANECER,Solar|Deployment:0.6;Batteries|Deployment:0.4,concessional_loan,in,medium,,Solar plus storage.
+14,^81\.126,recipient,SOLAR|SUNWEALTH|SUNLIGHT|SUNNOVA|PROSUN|AGUA CALIENTE|GENESIS|MESQUITE|HIGH PLAINS RANCH|KEPCO|FOTOWATIO|YABUCOA|SOLAR PARTNERS|TONOPAH,Solar|Deployment,loan_guarantee,in,high,US-DOE-LPO-SOLAR,"Utility, CSP and distributed solar projects."
+15,^81\.126,recipient,CAITHNESS|RECORD HILL|GRANITE RELIABLE|FIRST WIND,Wind|Deployment,loan_guarantee,in,high,,
+16,^81\.126,recipient,OFC 2|USG OREGON,Geothermal|Deployment,loan_guarantee,in,high,,
+17,^81\.126,recipient,GRAIN BELT|GREAT BASIN TRANSMISSION|AEP TRANSMISSION|JERSEY CENTRAL|PACIFICORP|AEP TEXAS,Electric Grid|Deployment,concessional_loan,in,medium,US-FED-TRANSMISSION-LOANS,Transmission and grid loans (Grain Belt carries Kansas wind).
+18,^81\.126,recipient,PACIFIC GAS AND ELECTRIC,Electric Grid|Deployment:0.6;Batteries|Deployment:0.2;Hydropower|Deployment:0.2,concessional_loan,in,low,,"PG&E 1706 loan: hydropower, grid, virtual power plants (verify)."
+19,^81\.126,recipient,DTE ELECTRIC|CONSUMERS ENERGY,Solar|Deployment:0.4;Wind|Deployment:0.35;Batteries|Deployment:0.25,concessional_loan,in,low,,1706 utility clean-generation loans (verify).
+20,^81\.126,recipient,WISCONSIN ELECTRIC|WISCONSIN POWER,Solar|Deployment:0.5;Batteries|Deployment:0.3;Wind|Deployment:0.2,concessional_loan,in,low,,1706 utility loans (verify).
+21,^81\.126,recipient,ARIZONA PUBLIC SERVICE,Electric Grid|Deployment:0.5;Solar|Deployment:0.3;Batteries|Deployment:0.2,concessional_loan,in,low,,1706 loan (verify).
+22,^81\.126,recipient,DTE GAS,Gas|Deployment,concessional_loan,in,medium,,Gas main replacement (methane reduction).
+23,^81\.126,recipient,CLEAN FLEXIBLE ENERGY|CONVERGENT|GEM A-CAES|AES ES WESTOVER|STEPHENTOWN|ICEBRICK,Batteries|Deployment,concessional_loan,in,medium,US-DOE-STORAGE-RDD,"Storage (battery, compressed air, flywheel, thermal)."
+24,^81\.126,recipient,PLUG POWER|ADVANCED CLEAN ENERGY STORAGE,Green Hydrogen|Deployment,concessional_loan,in,high,US-DOE-LPO-H2,
+25,^81\.126,recipient,EVGO|ZUM ENERGY,Electric Vehicles|Deployment,concessional_loan,in,high,,Chargers; school-bus electrification.
+26,^81\.126,recipient,MONTANA RENEWABLES|GEVO|POET|ABENGOA,Bioenergy and fuels|All,concessional_loan,adjacent,high,,
+27,^81\.126,recipient,BIOFORGE,Industrial decarbonisation|All,concessional_loan,adjacent,high,,Solugen bio-based chemicals.
+28,^81\.126,recipient,LONGPATH,Gas|Extraction,concessional_loan,in,low,,Methane-monitoring network (verify).
+29,^81\.126,recipient,U\.S\. BANK,Solar|Deployment:0.5;Batteries|Deployment:0.5,loan_guarantee,in,low,US-RURAL-TRIBAL-ENERGY-FINANCE,Tribal Energy Loan Guarantee (TE1005).
+30,^81\.126,recipient,MICHIGAN POTASH,Out of scope|All,concessional_loan,out,high,,Fertiliser.
+31,^81\.126,cfda,^81\.126,Unclassified|All,loan_guarantee,in,low,,"LPO / ATVM loan not matched by recipient (ANDP Holdco 2026 commitments, IRG Erie): to classify."
+32,^31\.,recipient,PROJECT VAULT,Batteries|Refining:0.3;Electric Vehicles|Refining:0.3;Wind|Refining:0.1;Batteries|Extraction:0.15;Electric Vehicles|Extraction:0.15,strategic_stockpile,in,medium,US-EXIM-VAULT,Project Vault critical-minerals stockpile facility (2026); mineral mix assumed.
+33,^31\.,recipient,PERPETUA,Critical minerals (other)|Extraction,concessional_loan,adjacent,high,,"Stibnite antimony-gold mine, Idaho (domestic)."
+34,^31\.,recipient,ANADARKO MOZAMBIQUE|REKO DIQ|BAPCO|PETROLEOS MEXICANOS|MINIST|SONANGOL,Out of scope|All,export_finance_promotion,out,high,,"Export credit for projects abroad (finance for assets abroad is excluded, as in the policy-strength records)."
+35,,cfda,^31\.,Out of scope|All,export_finance_promotion,out,medium,,"Ex-Im export credit for aircraft, working capital and other exports; energy exporters to be picked out by recipient if needed."
+36,^(20\.2|23\.|20\.9),cfda,^20\.277|NATIONAL ELECTRIC VEHICLE,Electric Vehicles|Deployment,enabling_infrastructure,in,high,US-NEVI-CFI,NEVI formula programme (IIJA Div. J): its own assistance listing.
+37,^(20\.2|23\.|20\.9),description,ELECTRIC VEHICLE|\bNEVI\b|EV CHARG|CHARGER|CHARGING (STATION|INFRASTRUCTURE)|ALTERNATIVE FUEL CORRIDOR,Electric Vehicles|Deployment,enabling_infrastructure,in,medium,US-NEVI-CFI,NEVI formula projects before FY2026 (booked under 20.205 until FHWA gave NEVI its own listing) and other charging projects.
+38,^(20\.2|23\.|20\.9),cfda,.,Out of scope|All,out_of_scope,out,high,,"Bridge formula and investment programmes, highway formula, freight, tribal, Appalachian and other highway awards."
+39,^20\.526,description,^(?!.*(BATTERY|BATTERY.ELECTRIC|\bBEBS?\b|CHARG)).*(HYDROGEN|FUEL.CELL),Electric Vehicles|Deployment:0.5;Green Hydrogen|Deployment:0.5,capital_grant,in,low,US-FTA-LOW-NO,"Hydrogen fuel-cell buses and fuelling stations (half vehicle, half hydrogen)."
+40,^20\.526,description,ZERO.EMISSION|BATTERY|ELECTRIC|\bBEBS?\b|\bZEBS?\b|CHARG,Electric Vehicles|Deployment,capital_grant,in,medium,US-FTA-LOW-NO,"Battery-electric and other zero-emission buses, chargers and facilities (Low-No and 5339(b) awards that buy them)."
+41,^20\.526,description,\bCNG\b|COMPRESSED NATURAL GAS|NATURAL GAS|PROPANE|HYBRID|DIESEL|\bRNG\b,Transport (non-EV)|All,capital_grant,adjacent,medium,US-FTA-LOW-NO,"Low-emission (not zero-emission) buses: CNG, propane, hybrid, clean diesel."
+42,^20\.526,description,LOW.?NO|LOW OR NO|NO.EMISSION|5339 ?\(C\),Electric Vehicles|Deployment:0.75;Transport (non-EV)|All:0.25,capital_grant,in,low,US-FTA-LOW-NO,Low-No awards whose text names no fleet type; zero-emission share assumed.
+43,^20\.526,cfda,.,Out of scope|All,out_of_scope,out,medium,,Bus and bus-facility awards that buy ordinary buses or facilities (5339(a)/(b)).
+44,^20\.5,cfda,.,Out of scope|All,out_of_scope,out,high,,"State of good repair, formula, rural, seniors and disabilities, capital investment and other transit awards. Formula awards that also mention zero-emission buses stay out: their IIJA money is not separable from the rest."
+45,^81\.(086|010),cfda,.,Electric Vehicles|Deployment,rd_grant_mission,in,high,US-NEVI-CFI,"Joint Office of Energy and Transportation awards made through DOE listings (EV charging testing, reliability and technical assistance), paid from FHWA's highway infrastructure account."
+46,^(20\.|15\.),cfda,.,Out of scope|All,out_of_scope,out,high,,"Rail, university transportation centres, ports, tribal roads and other listings funded from these accounts."
+47,,cfda,SOLAR FOR ALL|134\(A\)\(1\)|ZERO EMISSION TECHNOLOGIES,Solar|Deployment:0.8;Batteries|Deployment:0.2,capital_grant,in,high,,GGRF Solar for All (IRA 60103); terminated in 2025.
+48,,cfda,NATIONAL CLEAN INVESTMENT|CLEAN COMMUNITIES INVESTMENT|GREENHOUSE GAS REDUCTION FUND,Solar|Deployment:0.3;Buildings efficiency|Deployment:0.35;Electric Vehicles|Deployment:0.15;Batteries|Deployment:0.1;Electric Grid|Deployment:0.1,concessional_loan,in,low,,"GGRF National Clean Investment Fund and Clean Communities Investment Accelerator (IRA 60103); grants to green-finance intermediaries, terminated in 2025; mix assumed."
+49,,cfda,CLEAN SCHOOL BUS,Electric Vehicles|Deployment:0.9;Transport (non-EV)|All:0.1,capital_grant,in,high,,IIJA Clean School Bus (mostly electric).
+50,,cfda,HEAVY.DUTY,Electric Vehicles|Deployment,capital_grant,in,high,,IRA 60101 Clean Heavy-Duty Vehicles.
+51,,cfda,CLEAN PORTS|AIR POLLUTION AT PORTS,Electric Vehicles|Deployment:0.5;Transport (non-EV)|All:0.5,capital_grant,in,medium,,IRA 60102 Clean Ports.
+52,,cfda,DIESEL EMISSION|CLEAN DIESEL,Electric Vehicles|Deployment:0.3;Transport (non-EV)|All:0.7,capital_grant,adjacent,medium,,"DERA (diesel replacement, part electric)."
+53,,cfda,CLIMATE POLLUTION REDUCTION,Cross-cutting energy|All,capital_grant,adjacent,medium,,IRA 60114 CPRG; implementation grants span sectors (award text could split).
+54,,cfda,METHANE EMISSIONS REDUCTION,Gas|Extraction:0.6;Oil|Extraction:0.4,capital_grant,in,medium,US-IRA-METHANE,IRA 60113 Methane Emissions Reduction Program grants.
+55,,cfda,ENVIRONMENTAL PRODUCT DECLARATION|LOW EMBODIED CARBON,Industrial decarbonisation|All,public_data_information,adjacent,high,,"IRA 60112, 60116."
+56,,cfda,^66\.,Out of scope|All,capital_grant,out,medium,,"Other EPA assistance (water revolving funds, Superfund, brownfields, air and environmental justice grants)."
+57,,cfda,RURAL ENERGY FOR AMERICA,Solar|Deployment:0.7;Batteries|Deployment:0.1;Wind|Deployment:0.1;Geothermal|Deployment:0.1,capital_grant,in,medium,,REAP grants and loan guarantees (IRA 22002 added funds).
+58,,cfda,EMPOWERING RURAL AMERICA|NEW ERA,Solar|Deployment:0.4;Wind|Deployment:0.3;Batteries|Deployment:0.2;Electric Grid|Deployment:0.1,capital_grant,in,low,,IRA 22004 New ERA.
+59,,cfda,POWERING AFFORDABLE CLEAN ENERGY|\bPACE\b,Solar|Deployment:0.6;Wind|Deployment:0.2;Batteries|Deployment:0.2,concessional_loan,in,low,,IRA 22001 PACE loans.
+60,,cfda,RURAL ENERGY SAVINGS,Buildings efficiency|Deployment,concessional_loan,adjacent,high,,
+61,,cfda,HIGH ENERGY COST,Electric Grid|Deployment:0.5;Solar|Deployment:0.3;Batteries|Deployment:0.2,capital_grant,in,low,,
+62,,cfda,BIOREFINER|ADVANCED BIOFUEL|BIOENERGY,Bioenergy and fuels|All,loan_guarantee,adjacent,high,,9003 biorefinery guarantees; advanced biofuel payments.
+63,,cfda,ELECTRIFICATION|ELECTRIC,Electric Grid|Deployment:0.7;Gas|Deployment:0.1;Solar|Deployment:0.1;Batteries|Deployment:0.1,concessional_loan,in,low,US-RURAL-TRIBAL-ENERGY-FINANCE,RUS electric loans to co-ops (mostly distribution); split assumed.
+64,,cfda,^10\.,Out of scope|All,concessional_loan,out,medium,,"RUS water, telecom and other USDA loans."

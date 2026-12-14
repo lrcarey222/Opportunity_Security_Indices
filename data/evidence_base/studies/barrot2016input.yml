@@ -1,0 +1,219 @@
+study:
+  study_id: barrot2016input
+  title: "Input Specificity and the Propagation of Idiosyncratic Shocks in Production Networks"
+  authors: ["Barrot, Jean-Noel", "Sauvagnat, Julien"]
+  year: 2016
+  journal_or_publisher: "Quarterly Journal of Economics 131(3): 1543-1592"
+  doi: "10.1093/qje/qjw018"
+  working_paper_id: ""
+  url: "https://finance.unibocconi.eu/sites/default/files/files/media/attachments/JMP-JulienSauvagnat20150109105100.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Job market paper version (December 2014), the version read", url: "https://finance.unibocconi.eu/sites/default/files/files/media/attachments/JMP-JulienSauvagnat20150109105100.pdf", relation: earlier_working_paper}
+    - {label: "Author accepted manuscript, MIT DSpace (not retrievable: bot check)", url: "https://dspace.mit.edu/handle/1721.1/111134", relation: accepted_manuscript}
+  summary: >-
+    Treats major US natural disasters (1978-2010) that hit the county of a listed supplier's headquarters as
+    idiosyncratic shocks and follows their customers through Compustat segment-reported supplier links. Customers of
+    a hit supplier lose about two percentage points of year-on-year sales growth in the following quarters, a large
+    effect given that the average supplier is a small share of costs, and they lose roughly one percent of market value.
+    The key result is conditional: propagation appears only when the hit supplier makes specific inputs (differentiated
+    goods, high R&D, many patents); shocks to suppliers of generic inputs have small, insignificant effects. Shocks also
+    spill sideways to the customer's other suppliers. For policy, the paper implies that supplier concentration matters
+    for resilience mainly where inputs are hard to switch, which argues for targeting by input specificity rather than
+    by import share alone. No policy is evaluated.
+  research_designs: [natural_experiment, difference_in_differences, event_study]
+  primary_design: natural_experiment
+  pillars: [sectors]
+  themes: [resilience]
+  countries: [USA]
+  technologies: [manufacturing_general]
+  study_period: "1978-2010 (quarterly)"
+  funding_conflicts: "Sauvagnat acknowledges Agence Nationale de la Recherche (Labex Ecodec) support; no conflicts disclosed (JMP title-page footnote)."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://finance.unibocconi.eu/sites/default/files/files/media/attachments/JMP-JulienSauvagnat20150109105100.pdf", "https://api.crossref.org/works/10.1093/qje/qjw018", "https://api.openalex.org/works/doi:10.1093/qje/qjw018"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex/Crossref (QJE DOI and abstract verified). MIT DSpace and CORE copies blocked by bot checks, so the December 2014 job-market version hosted by Bocconi was read: introduction, Section 4 results text, Tables 5 and 9, Section 4.5 economic significance (pp. 30-31). Published QJE numbers may differ; the JMP itself gives the supplier-to-customer lost-sales multiplier as 3.6 in the introduction and 3.5 in Section 4."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Disasters are plausibly exogenous to customer demand; firm, year-quarter, industry-year and state-year fixed effects; placebo with inactive links finds no effect."}
+    identification_strategy: {rating: high, note: "Staggered natural-disaster shocks across 30 years; treatment defined by pre-existing supplier relationships."}
+    measurement_quality: {rating: moderate, note: "Supplier links only from Compustat segment disclosures (customers above 10% of sales); disaster exposure assigned by headquarters county."}
+    counterfactual_credibility: {rating: high, note: "Comparison with non-treated firm-quarters in the same period; no pre-trend in leads (Table 6)."}
+    sample_coverage: {rating: moderate, note: "Listed US firms only; 60,682 firm-quarters; private suppliers and small firms absent."}
+    statistical_uncertainty: {rating: moderate, note: "Firm-clustered SEs reported; baseline coefficient about 2.5 SEs from zero."}
+    robustness: {rating: high, note: "Survives establishment-location controls, alternative specificity measures and a battery of appendix checks."}
+    external_validity: {rating: moderate, note: "Short-lived physical disruptions to single suppliers; deliberate export bans or prolonged sanctions may behave differently."}
+    transparency_reproducibility: {rating: moderate, note: "Public data (Compustat, SHELDUS) but name-matching of customers is manual; replication requires licensed Compustat."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; academic funding only."}
+    neis_relevance: {rating: high, note: "Directly informs which concentrated inputs warrant security attention: specific, hard-to-switch inputs."}
+  bias_risks:
+    selection_bias: {level: low, note: "Which supplier is hit by a disaster is as good as random conditional on location controls."}
+    policy_endogeneity: {level: not_applicable, note: "No policy evaluated."}
+    reverse_causality: {level: low, note: "Customer sales cannot cause disasters."}
+    omitted_variables: {level: some_concerns, note: "Disasters could also hit customer demand locally; addressed with state-year FE and inactive-link placebo."}
+    pre_trend_violation: {level: low, note: "Lead coefficients insignificant (Table 6)."}
+    anticipation_effects: {level: low, note: "Disasters unanticipated at the quarter level."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effect concentrated in specific-input links; average masks near-zero effects for generic inputs."}
+    spillovers_to_controls: {level: some_concerns, note: "Competitors of affected customers may gain sales; sector-level check suggests losses are not fully offset."}
+    survivorship_bias: {level: some_concerns, note: "Firms must remain listed and report links; failing customers may drop out."}
+    publication_bias: {level: unclear, note: "Influential single study; later work (Carvalho et al. 2021, Boehm et al. 2019) finds similar propagation."}
+    model_dependence: {level: low, note: "Reduced-form panel regressions; the lost-sales multiplier is a back-of-envelope calculation."}
+  us_applicability: {rating: high, note: "US firms and US disasters; directly relevant to targeting US supply-chain security measures by input specificity."}
+
+policy_cases: []
+
+findings:
+  - finding_id: barrot2016input-f1
+    policy_case_id: ""
+    research_question: "Do disruptions to a single supplier propagate to downstream customers' output?"
+    pillar: sectors
+    outcome_id: downstream_output_in_disruption
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "When at least one supplier is hit by a major natural disaster, customers' year-on-year sales growth falls by roughly two to three percentage points, against a sample mean of about nine percent; the authors describe the effect as temporary, with no pre-trends."
+    mechanism: "Short-run switching costs prevent customers from replacing the disrupted input, so the input loss becomes lost output."
+    conditions: "Listed US firms with an active, reported supplier relationship; disruption lasting a few quarters."
+    limitations: "Links observed only for major customers of listed suppliers; disaster exposure assigned by headquarters county; JMP version read."
+    design_features_tested: []
+    source_location: "Section 4.2, pp. 19-20, and Table 5 Panel A, p. 68 (Dec 2014 JMP)"
+    strategic_choices: [secure]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-10: corrected. Principal result claimed lost sales are not recovered later; the JMP does not say this and the conclusion (Section 5, p. 32) calls the effect temporary with no prior trends. Magnitudes (2.0-2.9 pp vs 9% mean) confirmed at Table 5 Panel A and pp. 19-20."
+  - finding_id: barrot2016input-f2
+    policy_case_id: ""
+    research_question: "Does supplier concentration alone predict disruption damage, or only for specific inputs?"
+    pillar: sectors
+    outcome_id: shock_propagation
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Propagation is driven by specific inputs: when the hit supplier produces differentiated goods, is R&D-intensive or patent-intensive, customers' sales growth falls by more than the baseline, while shocks to non-specific suppliers have small, statistically insignificant effects."
+    mechanism: "Relationship-specific inputs are costly to re-source; generic inputs can be bought elsewhere at short notice."
+    conditions: "Holds across all three specificity proxies (Rauch differentiation, R&D intensity, patents)."
+    limitations: "Specificity proxies are supplier-level, not input-level; authors check that shock intensity and supplier size do not vary with specificity."
+    design_features_tested: [{feature: targeting_precision, result: "Concentration matters for propagation only where inputs are specific, supporting targeting security measures to hard-to-substitute inputs."}]
+    source_location: "Section 4.2, p. 22, and Table 9, p. 72 (Dec 2014 JMP)"
+    strategic_choices: [secure, partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 4.2, p. 22 (non-specific effect insignificant, specific larger than baseline) and Table 9, all three specificity proxies"
+  - finding_id: barrot2016input-f3
+    policy_case_id: ""
+    research_question: "Do supplier shocks spread beyond the direct customer, to firm value and other suppliers?"
+    pillar: sectors
+    outcome_id: shock_propagation
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Customers lose about one percent of equity value around a disaster hitting a supplier, roughly twice as much when the supplier is specific, and the shock spills horizontally to the customer's other, unaffected suppliers, again only for specific links."
+    mechanism: "A customer forced to cut output buys less from all its suppliers; those suppliers cannot quickly find other buyers."
+    conditions: "Listed firms; event windows of up to 30 trading days; active supplier-customer links."
+    limitations: "Market-value event study depends on the four-factor benchmark; horizontal-spillover tables not read in detail."
+    design_features_tested: []
+    source_location: "Introduction, pp. 3-4; Sections 4.3-4.4; Table 10, p. 73 (Dec 2014 JMP)"
+    strategic_choices: [secure]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: barrot2016input-f4
+    policy_case_id: ""
+    research_question: "Are firm-level propagation losses offset at sector level, and how large is amplification?"
+    pillar: sectors
+    outcome_id: downstream_output_in_disruption
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "Disruptions to specific upstream sectors are associated with a drop of more than one percentage point in downstream sectors' real output growth, and summed lost sales are about 3.5 dollars at customers for every dollar lost at directly hit suppliers in the sample."
+    mechanism: "Competitors do not fully absorb the lost output, so firm-level propagation shows up in sector output."
+    conditions: "Sector link defined as more than 10% of downstream inputs (2007 BEA table); multiplier computed within the listed-firm sample."
+    limitations: "Multiplier is a back-of-envelope sum of regression residuals, not a causal estimate; JMP reports 3.6 in the introduction and 3.5 in Section 4.5; sector regressions in an appendix table not read."
+    design_features_tested: []
+    source_location: "Section 4.5, pp. 30-31 (Dec 2014 JMP)"
+    strategic_choices: [secure, watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: barrot2016input-e1
+    finding_id: barrot2016input-f1
+    outcome_measure: "Customer sales growth (t, t+4), year-on-year"
+    treatment_measure: "Dummy: at least one supplier hit by a major natural disaster in quarter t"
+    estimate: -0.023
+    unit: "change in sales growth rate (fraction; -0.023 = -2.3 percentage points)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.009
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "60,682 firm-quarters"
+    estimation_method: "OLS panel with firm, fiscal-quarter and year-quarter FE; SEs clustered by firm"
+    specification: "Table 5 Panel A col. 2 (size, age, ROA terciles x year-quarter FE). Stars not legible in text extraction; significance level inferred from coefficient/SE ratio of about 2.6."
+    time_horizon: "Four quarters after the disaster"
+    baseline: "Sample mean sales growth about 9%"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Short-lived physical shocks to listed suppliers; JMP version, published numbers may differ."
+    source_location: "Table 5, Panel A, col. 2, p. 68 (Dec 2014 JMP)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 5 Panel A col. 2, p. 68 (-0.023, SE 0.009, 60,682 obs) and p. 20 text"
+  - estimate_id: barrot2016input-e2
+    finding_id: barrot2016input-f2
+    outcome_measure: "Customer sales growth (t, t+4), year-on-year"
+    treatment_measure: "Dummy: at least one specific supplier (differentiated-goods industry) hit by a major disaster"
+    estimate: -0.029
+    unit: "change in sales growth rate (fraction)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.012
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "60,682 firm-quarters"
+    estimation_method: "OLS panel with firm and year-quarter FE plus controls; SEs clustered by firm"
+    specification: "Table 9 col. 2 (DIFF specificity measure, with controls). Significance inferred from coefficient/SE ratio of about 2.4; stars not legible."
+    time_horizon: "Four quarters after the disaster"
+    baseline: "Non-specific supplier hit: -0.014 (SE 0.010) in the same column"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Specificity proxy is industry-level differentiation of the supplier."
+    source_location: "Table 9, col. 2, row 'Disaster hits one specific supplier', p. 72 (Dec 2014 JMP)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 9 col. 2 (DIFF), p. 72: specific supplier -0.029 (0.012)"
+  - estimate_id: barrot2016input-e3
+    finding_id: barrot2016input-f2
+    outcome_measure: "Customer sales growth (t, t+4), year-on-year"
+    treatment_measure: "Dummy: at least one non-specific supplier hit by a major disaster"
+    estimate: -0.014
+    unit: "change in sales growth rate (fraction)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.010
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "60,682 firm-quarters"
+    estimation_method: "OLS panel with firm and year-quarter FE plus controls; SEs clustered by firm"
+    specification: "Table 9 col. 2 (DIFF specificity measure, with controls); text states the non-specific effect is insignificant (p. 22)."
+    time_horizon: "Four quarters after the disaster"
+    baseline: ""
+    geography: USA
+    technology: manufacturing_general
+    transferability: "The null for generic inputs is the policy-relevant contrast."
+    source_location: "Table 9, col. 2, row 'Disaster hits one non-specific supplier', p. 72 (Dec 2014 JMP)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Table 9 col. 2 (DIFF), p. 72: non-specific supplier -0.014 (0.010), insignificant per p. 22"

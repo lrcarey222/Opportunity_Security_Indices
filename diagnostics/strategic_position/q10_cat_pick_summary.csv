@@ -1,3 +1,3 @@
 "variant","scenario","tech_prior","n_members","n_picked","n_changed","n_stage_only_changes","n_changed_near_baseline","n_near_baseline","margin_median","n_near"
-"with_cat","with_cat",TRUE,59,59,0,0,0,31,0.0088359151148456,31
-"without_cat","without_cat",TRUE,59,59,14,2,11,31,0.0095093184544941,31
+"with_cat","with_cat",TRUE,59,59,0,0,0,30,0.00961897010716517,30
+"without_cat","without_cat",TRUE,59,59,13,2,10,30,0.00992428186843508,30

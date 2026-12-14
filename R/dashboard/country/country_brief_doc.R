@@ -345,7 +345,10 @@ country_brief_lint <- function(parsed, res, sents, cfg, fill, names = character(
   for (tid in names(cfg$brief$tables)) {
     tc <- cfg$brief$tables[[tid]]
     at <- names(gen_at)[gen_at == tid]
-    if (!length(at)) { if (isTRUE(tc$required)) add("error", "structure", sprintf("generated table '%s' is missing", tid)) }
+    # required_unless: another generated table that takes its place (the policy module's table replaces the
+    # alignment table, 2026-12-08)
+    alt <- tc$required_unless
+    if (!length(at)) { if (isTRUE(tc$required) && !(!is.null(alt) && alt %in% gen_at)) add("error", "structure", sprintf("generated table '%s' is missing", tid)) }
     else if (!identical(at[1], tc$section)) add("error", "structure", sprintf("generated table '%s' must sit in section '%s'", tid, tc$section))
   }
   for (s in parsed$sections) for (b in s$blocks) if (identical(b$type, "figure") && !b$id %in% names(cfg$brief$figures)) add("error", "structure", sprintf("unknown figure '%s'", b$id), s$n)
@@ -415,6 +418,8 @@ country_brief_lint <- function(parsed, res, sents, cfg, fill, names = character(
   wc <- country_brief_word_counts(res)
   hard <- unlist(cfg$brief$words_total_hard)
   soft <- unlist(cfg$brief$words_total)
+  # a brief that carries the policy-strength module's section gets its extra words (config brief.policy_module)
+  if ("policy_module" %in% gen_at) { xw <- cfg$brief$policy_module$extra_words %||% 0; hard[2] <- hard[2] + xw; soft[2] <- soft[2] + xw }
   if (wc$main < hard[1] || wc$main > hard[2]) add("error", "words", sprintf("main text %d words (hard bounds %d-%d)", wc$main, hard[1], hard[2]))
   else if (wc$main < soft[1] || wc$main > soft[2]) add("warning", "words", sprintf("main text %d words (aim %d-%d)", wc$main, soft[1], soft[2]))
   sev <- vapply(items, function(x) x$severity, "")
@@ -500,8 +505,9 @@ country_brief_document <- function(parsed, res, claims, facts, cfg, fill, meta, 
   list(
     schema = COUNTRY_MEMO_SCHEMA, schema_version = COUNTRY_SCHEMA_VERSION, format = COUNTRY_BRIEF_FORMAT, format_version = COUNTRY_BRIEF_FORMAT_VERSION,
     iso3 = facts$iso3, title = country_brief_cap1(country_fill(cfg$brief$title, fill)), subtitle = cfg$brief$subtitle, eyebrow = cfg$brief$eyebrow,
-    label = country_fill(cfg$brief$label, list(as_of_label = fill$as_of_label)), disclosure = cfg$brief$disclosure %||% NULL, as_of = meta$as_of, as_of_label = fill$as_of_label,
+    label = country_fill(cfg$brief$label, list(as_of_label = fill$as_of_label, posture_commit = meta$posture_commit %||% "unknown")), disclosure = cfg$brief$disclosure %||% NULL, as_of = meta$as_of, as_of_label = fill$as_of_label,
     generated_at = meta$generated_at, verified_at = meta$verified_at, writer = meta$writer, verifier = meta$verifier,
+    posture_commit = meta$posture_commit, posture_created = meta$posture_created,
     words = as.integer(wc$main), words_tables = as.integer(wc$tables), facts_sha256 = meta$facts_sha256, src_sha256 = meta$src_sha256,
     claims_sha256 = meta$claims_sha256, summary = list(), sections = sections, appendix = appendix, sources = srcs,
     footer = country_fill(cfg$brief$footer, fill)

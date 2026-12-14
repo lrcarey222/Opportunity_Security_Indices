@@ -1,0 +1,383 @@
+profile_id,tech,stage,country,product_scope,constraint_id,weight,gateway,rationale,sources,confidence,review_status
+ree_separation,Electric Vehicles,Refining,,Rare-earth compounds and metals (separation and metal making),price_volatility_forward_markets,0.25,TRUE,A dominant producer sets NdPr prices; new separation capacity is unbankable without protection from price undercutting. The DoD price floor exists because of this.,Workbook risk summary (REE separation: Chinese REE price undercutting CRITICAL); policy_evidence UJ-001; Handbook ch.21,medium,draft
+ree_separation,Electric Vehicles,Refining,,Rare-earth compounds and metals (separation and metal making),import_dependence,0.20,FALSE,Separation and metal making are concentrated in one non-trusted supplier.,AIB supply structure (major_supplier_shares); Handbook ch.8,medium,draft
+ree_separation,Electric Vehicles,Refining,,Rare-earth compounds and metals (separation and metal making),high_capital_cost,0.15,FALSE,Separation plants are capital-intensive with long payback.,Handbook ch.1; policy_evidence UJ-002,low,draft
+ree_separation,Electric Vehicles,Refining,,Rare-earth compounds and metals (separation and metal making),technology_performance_risk,0.10,FALSE,Heavy rare-earth separation and metal making outside China are not yet proven at scale.,policy_evidence UJ-002 (samarium project loan); Workbook,low,draft
+ree_separation,Electric Vehicles,Refining,,Rare-earth compounds and metals (separation and metal making),demand_creation,0.10,FALSE,Separators need committed magnet-maker offtake.,policy_evidence UJ-001 (magnet offtake); UJ-033,low,draft
+ree_separation,Electric Vehicles,Refining,,Rare-earth compounds and metals (separation and metal making),land_permits_consent,0.10,FALSE,Processing produces radioactive and chemical waste streams that slow permits.,Handbook ch.17,low,draft
+ree_separation,Electric Vehicles,Refining,,Rare-earth compounds and metals (separation and metal making),state_capacity_workforce,0.10,FALSE,Process expertise outside China is thin.,Workbook MG risks (qualified supply chain); Handbook ch.16,low,draft
+ree_separation,Wind,Refining,,Rare-earth compounds and metals (the same physical node as Electric Vehicles | Refining),price_volatility_forward_markets,0.25,TRUE,Same node as Electric Vehicles | Refining (shared HS6 codes).,As ree_separation (Electric Vehicles),medium,draft
+ree_separation,Wind,Refining,,Rare-earth compounds and metals (the same physical node as Electric Vehicles | Refining),import_dependence,0.20,FALSE,Same node as Electric Vehicles | Refining.,As ree_separation (Electric Vehicles),medium,draft
+ree_separation,Wind,Refining,,Rare-earth compounds and metals (the same physical node as Electric Vehicles | Refining),high_capital_cost,0.15,FALSE,Same node as Electric Vehicles | Refining.,As ree_separation (Electric Vehicles),low,draft
+ree_separation,Wind,Refining,,Rare-earth compounds and metals (the same physical node as Electric Vehicles | Refining),technology_performance_risk,0.10,FALSE,Same node as Electric Vehicles | Refining.,As ree_separation (Electric Vehicles),low,draft
+ree_separation,Wind,Refining,,Rare-earth compounds and metals (the same physical node as Electric Vehicles | Refining),demand_creation,0.10,FALSE,Same node as Electric Vehicles | Refining.,As ree_separation (Electric Vehicles),low,draft
+ree_separation,Wind,Refining,,Rare-earth compounds and metals (the same physical node as Electric Vehicles | Refining),land_permits_consent,0.10,FALSE,Same node as Electric Vehicles | Refining.,As ree_separation (Electric Vehicles),low,draft
+ree_separation,Wind,Refining,,Rare-earth compounds and metals (the same physical node as Electric Vehicles | Refining),state_capacity_workforce,0.10,FALSE,Same node as Electric Vehicles | Refining.,As ree_separation (Electric Vehicles),low,draft
+batteries_extraction,Batteries,Extraction,,"Lithium, nickel, cobalt, graphite and manganese ores and concentrates",price_volatility_forward_markets,0.25,TRUE,Lithium and nickel price cycles strand new mines; loans have been restructured and plants idled when prices fell.,CCRM-30; USAU-22; Workbook risk summary (Li price cycle volatility HIGH); Handbook ch.21,medium,accepted
+batteries_extraction,Batteries,Extraction,,"Lithium, nickel, cobalt, graphite and manganese ores and concentrates",land_permits_consent,0.20,FALSE,New US mines take years to permit; road and site approvals are part of the federal deals.,CCRM-31; CCRM-30; Handbook ch.17,medium,accepted
+batteries_extraction,Batteries,Extraction,,"Lithium, nickel, cobalt, graphite and manganese ores and concentrates",high_capital_cost,0.20,FALSE,Mines and integrated projects cost billions with long payback (Thacker Pass loan US$2.23bn).,CCRM-30; Handbook ch.1,medium,accepted
+batteries_extraction,Batteries,Extraction,,"Lithium, nickel, cobalt, graphite and manganese ores and concentrates",external_constraints,0.10,FALSE,"Producer-country export bans and quotas (DRC cobalt, Indonesian nickel ore) set access to supply.",CBAT-06; CBAT-10; Handbook ch.15,medium,accepted
+batteries_extraction,Batteries,Extraction,,"Lithium, nickel, cobalt, graphite and manganese ores and concentrates",import_dependence,0.10,FALSE,Ore and concentrate supply is concentrated outside trusted partners.,AIB strategic_position_tbl (USA Batteries Extraction: world top CHN 0.80 of traded supply); Handbook ch.8,low,accepted
+batteries_extraction,Batteries,Extraction,,"Lithium, nickel, cobalt, graphite and manganese ores and concentrates",demand_creation,0.10,FALSE,Projects need bankable offtake; some allied graphite projects have no US offtaker.,USCA-23; USKR-29,medium,accepted
+batteries_extraction,Batteries,Extraction,,"Lithium, nickel, cobalt, graphite and manganese ores and concentrates",public_data_gaps,0.05,FALSE,Resource mapping of new deposits is a public good.,CCRM-37 (USGS critical minerals list); Handbook ch.12,low,accepted
+batteries_refining,Batteries,Refining,,"Lithium chemicals, cathode and anode active materials, nickel and cobalt refining, foils, electrolyte, separators",demand_creation,0.20,TRUE,Cell makers buy only qualified material; qualification samples and anchor offtakes decide whether a plant runs.,CBAT-22 (Tesla and Lucid offtakes); CBAT-23 (qualification sample to Panasonic); Handbook ch.2 and ch.7,medium,accepted
+batteries_refining,Batteries,Refining,,"Lithium chemicals, cathode and anode active materials, nickel and cobalt refining, foils, electrolyte, separators",import_dependence,0.20,FALSE,Refined battery materials are dominated by one non-trusted producer; no confirmed US synthetic anode capacity.,USDE-27; AIB strategic_position_tbl (world top CHN 0.94); Handbook ch.8,high,accepted
+batteries_refining,Batteries,Refining,,"Lithium chemicals, cathode and anode active materials, nickel and cobalt refining, foils, electrolyte, separators",import_price_competition,0.20,FALSE,"Dumped and subsidised active anode material (about 220% combined margins found) undercuts entrants, though the ITC found no material retardation.",CBAT-02; Handbook 8.2,medium,accepted
+batteries_refining,Batteries,Refining,,"Lithium chemicals, cathode and anode active materials, nickel and cobalt refining, foils, electrolyte, separators",high_capital_cost,0.15,FALSE,Refineries and anode plants need public debt to reach commercial scale.,CBAT-22 (DOE loan US$102m); CCRM-30; Handbook ch.1,medium,accepted
+batteries_refining,Batteries,Refining,,"Lithium chemicals, cathode and anode active materials, nickel and cobalt refining, foils, electrolyte, separators",technology_performance_risk,0.10,FALSE,New process routes must prove yield and purity at mass-production scale.,CBAT-23; Handbook ch.3,medium,accepted
+batteries_refining,Batteries,Refining,,"Lithium chemicals, cathode and anode active materials, nickel and cobalt refining, foils, electrolyte, separators",external_constraints,0.10,FALSE,"China's export controls on cathode, anode and battery-making technology can cut off know-how and equipment.",CBAT-04; CBAT-05; CCRM-01; Handbook ch.15,medium,accepted
+batteries_refining,Batteries,Refining,,"Lithium chemicals, cathode and anode active materials, nickel and cobalt refining, foils, electrolyte, separators",learning_curve_cost,0.05,FALSE,Unit costs above the dominant producer while volumes are small.,Handbook ch.3,low,accepted
+batteries_components,Batteries,Components,,"Battery packs, parts and battery management systems",demand_creation,0.293,TRUE,EV programme cancellations and the end of the 30D credit removed committed pack demand.,CBAT-18; E04; CBAT-17,medium,accepted
+batteries_components,Batteries,Components,,"Battery packs, parts and battery management systems",import_dependence,0.235,FALSE,Packs depend on imported cells and parts from one concentrated supplier.,AIB strategic_position_tbl (china_share 0.30 of US imports); Handbook ch.8,low,accepted
+batteries_components,Batteries,Components,,"Battery packs, parts and battery management systems",information_quality,0.118,FALSE,Foreign-entity compliance requires tracing the origin of cells and materials.,CBAT-03; CSOL-12; Handbook 7.7,medium,accepted
+batteries_components,Batteries,Components,,"Battery packs, parts and battery management systems",learning_curve_cost,0.118,FALSE,Pack costs above the leader at low volume.,Handbook ch.3,low,accepted
+batteries_components,Batteries,Components,,"Battery packs, parts and battery management systems",state_capacity_workforce,0.118,FALSE,Pack assembly and BMS engineering skills.,Handbook ch.16,low,accepted
+batteries_components,Batteries,Components,,"Battery packs, parts and battery management systems",high_capital_cost,0.118,FALSE,"Pack lines are cheaper than cell plants, so capital binds less.",USDE-23; Handbook ch.1,low,accepted
+batteries_assembly,Batteries,Assembly,,Lithium-ion cells and packs (cells are filed as Batteries | Assembly in the HS6 master),demand_creation,0.278,TRUE,"EV cell demand collapsed for several US plants (a joint venture dissolved, supply contracts terminated, layoffs); plants are pivoting to storage cells with anchor buyers.",CBAT-17; CBAT-18; CBAT-31; CBAT-19; UJ-035,medium,accepted
+batteries_assembly,Batteries,Assembly,,Lithium-ion cells and packs (cells are filed as Batteries | Assembly in the HS6 master),learning_curve_cost,0.222,FALSE,US-made cells cost more per kWh than imports from the dominant producer.,Handbook ch.3 (no US battery-cell cost-gap source in the repo yet),low,accepted
+batteries_assembly,Batteries,Assembly,,Lithium-ion cells and packs (cells are filed as Batteries | Assembly in the HS6 master),import_price_competition,0.167,FALSE,Overcapacity in the dominant producer pushes cell prices below allied cost.,USAU-25 (structural excess capacity statement); Handbook 8.2,medium,accepted
+batteries_assembly,Batteries,Assembly,,Lithium-ion cells and packs (cells are filed as Batteries | Assembly in the HS6 master),high_capital_cost,0.111,FALSE,Gigafactories cost billions; federal loans financed several and were then restructured.,CBAT-16; CBAT-17,medium,accepted
+batteries_assembly,Batteries,Assembly,,Lithium-ion cells and packs (cells are filed as Batteries | Assembly in the HS6 master),import_dependence,0.111,FALSE,Active materials and graphite still come from one concentrated supplier; foreign-entity thresholds rise to 85%.,CBAT-03; USKR-25,medium,accepted
+batteries_assembly,Batteries,Assembly,,Lithium-ion cells and packs (cells are filed as Batteries | Assembly in the HS6 master),state_capacity_workforce,0.111,FALSE,Plants depend on foreign specialists; an immigration raid halted a plant.,USKR-19; Handbook ch.16,medium,accepted
+batteries_deployment,Batteries,Deployment,,Stationary energy storage deployment,market_design,0.235,TRUE,Storage earns from capacity and ancillary-service markets; without rules that pay for those services projects are unbankable.,Workbook (stationary storage: revenue certainty gap HIGH); Handbook 10.6-10.7,medium,accepted
+batteries_deployment,Batteries,Deployment,,Stationary energy storage deployment,network_coordination,0.235,FALSE,Interconnection queues and grid access delay projects.,Handbook ch.10,low,accepted
+batteries_deployment,Batteries,Deployment,,Stationary energy storage deployment,high_capital_cost,0.176,FALSE,Capital-intensive assets financed on uncertain revenue.,Handbook ch.1,low,accepted
+batteries_deployment,Batteries,Deployment,,Stationary energy storage deployment,demand_creation,0.118,FALSE,Procurement targets and data-centre demand drive orders.,UJ-035; CBAT-19; Handbook 10.17,low,accepted
+batteries_deployment,Batteries,Deployment,,Stationary energy storage deployment,land_permits_consent,0.118,FALSE,Local opposition and fire-safety siting rules.,Handbook ch.17,low,accepted
+batteries_deployment,Batteries,Deployment,,Stationary energy storage deployment,information_quality,0.118,FALSE,Fire codes and safety certification govern siting and insurance.,Handbook 7.5,low,accepted
+batteries_recovery,Batteries,Recovery,,Battery recycling and black mass processing,end_of_life_circularity,0.278,TRUE,Recyclers need collected end-of-life feedstock; volumes are still small relative to capacity plans.,CBAT-24; CCRM-05; Handbook ch.13,medium,accepted
+batteries_recovery,Batteries,Recovery,,Battery recycling and black mass processing,price_volatility_forward_markets,0.222,FALSE,"Recycling margins move with lithium, nickel and cobalt prices.",Handbook ch.21,low,accepted
+batteries_recovery,Batteries,Recovery,,Battery recycling and black mass processing,high_capital_cost,0.167,FALSE,Hydrometallurgical plants are capital-intensive.,Handbook ch.1,low,accepted
+batteries_recovery,Batteries,Recovery,,Battery recycling and black mass processing,import_dependence,0.111,FALSE,Most material-recovery capacity is in one country; black mass exports are now restricted.,CCRM-05; USKR-28,medium,accepted
+batteries_recovery,Batteries,Recovery,,Battery recycling and black mass processing,technology_performance_risk,0.111,FALSE,Recovery yields and battery-grade output must be proven.,Handbook ch.3,low,accepted
+batteries_recovery,Batteries,Recovery,,Battery recycling and black mass processing,demand_creation,0.111,FALSE,Recycled-content demand and offtake by cathode makers.,Handbook 13.6,low,accepted
+solar_extraction,Solar,Extraction,,High-purity quartz (silicon feedstock) and silver ores,price_volatility_forward_markets,0.25,TRUE,Silver and quartz prices swing with PV demand and module overcapacity.,Handbook ch.21,low,accepted
+solar_extraction,Solar,Extraction,,High-purity quartz (silicon feedstock) and silver ores,import_dependence,0.20,FALSE,Silver supply is imported; quartz less so.,AIB strategic_position_tbl (top supplier share 0.51 of US imports),low,accepted
+solar_extraction,Solar,Extraction,,High-purity quartz (silicon feedstock) and silver ores,land_permits_consent,0.20,FALSE,New mines face long permitting.,Handbook ch.17,low,accepted
+solar_extraction,Solar,Extraction,,High-purity quartz (silicon feedstock) and silver ores,high_capital_cost,0.15,FALSE,Mining capex.,Handbook ch.1,low,accepted
+solar_extraction,Solar,Extraction,,High-purity quartz (silicon feedstock) and silver ores,external_constraints,0.10,FALSE,Other states' export controls on PV technologies reach upstream inputs.,CSOL-18,low,accepted
+solar_extraction,Solar,Extraction,,High-purity quartz (silicon feedstock) and silver ores,public_data_gaps,0.10,FALSE,Resource mapping of quartz deposits.,Handbook ch.12,low,accepted
+solar_refining,Solar,Refining,,"Polysilicon, silicon metal, ingots and wafers",import_price_competition,0.25,TRUE,Chinese PV prices fell more than 60% since 2023 with manufacturers at about -10% margins; legacy Western producers have not expanded and the last US solar-grade plant closed.,CSOL-33; CSOL-23; CSOL-21; CSOL-17,high,accepted
+solar_refining,Solar,Refining,,"Polysilicon, silicon metal, ingots and wafers",high_capital_cost,0.20,FALSE,Polysilicon and wafer plants are capital-intensive; projects rely on credits.,CSOL-22; CSOL-28; Handbook ch.1,medium,accepted
+solar_refining,Solar,Refining,,"Polysilicon, silicon metal, ingots and wafers",demand_creation,0.15,FALSE,Domestic offtake from US cell makers is thin and deals have failed.,CSOL-26; CSOL-21,medium,accepted
+solar_refining,Solar,Refining,,"Polysilicon, silicon metal, ingots and wafers",import_dependence,0.10,FALSE,"Concentration above 90% in polysilicon, ingots and wafers.",CSOL-32; CSOL-33,high,accepted
+solar_refining,Solar,Refining,,"Polysilicon, silicon metal, ingots and wafers",technology_performance_risk,0.10,FALSE,Purity failures ended the last US solar-grade supply deal.,CSOL-21,medium,accepted
+solar_refining,Solar,Refining,,"Polysilicon, silicon metal, ingots and wafers",external_constraints,0.10,FALSE,"Proposed Chinese export controls on polysilicon, wafer and cell technologies.",CSOL-18,medium,accepted
+solar_refining,Solar,Refining,,"Polysilicon, silicon metal, ingots and wafers",information_quality,0.05,FALSE,Forced-labour traceability (UFLPA) for silicon inputs.,CSOL-10; Handbook 7.7,medium,accepted
+solar_refining,Solar,Refining,,"Polysilicon, silicon metal, ingots and wafers",state_capacity_workforce,0.05,FALSE,Process know-how is thin outside Asia.,Handbook ch.16,low,accepted
+solar_components,Solar,Components,,"Solar cells, wafers, inverters, module inputs (glass) and cabling",learning_curve_cost,0.25,TRUE,Domestic cells cost well above imports; crystalline cell output is 5.2 GW against 37.5 GW of crystalline modules.,CSOL-24; CSOL-32,medium,accepted
+solar_components,Solar,Components,,"Solar cells, wafers, inverters, module inputs (glass) and cabling",import_price_competition,0.20,FALSE,Dumped and subsidised cells (AD/CVD orders with margins above 100%) and global overcapacity.,CSOL-05; CSOL-06; CSOL-07; CSOL-08; CSOL-33,high,accepted
+solar_components,Solar,Components,,"Solar cells, wafers, inverters, module inputs (glass) and cabling",high_capital_cost,0.15,FALSE,Cell lines are capital-intensive and a US plant collapsed.,CSOL-20; CSOL-27,medium,accepted
+solar_components,Solar,Components,,"Solar cells, wafers, inverters, module inputs (glass) and cabling",import_dependence,0.15,FALSE,Wafers and glass are key gaps in the US chain.,CSOL-24; CSOL-29,medium,accepted
+solar_components,Solar,Components,,"Solar cells, wafers, inverters, module inputs (glass) and cabling",demand_creation,0.10,FALSE,Cell makers need module-maker offtake; deals are announced without volumes.,CSOL-26,low,accepted
+solar_components,Solar,Components,,"Solar cells, wafers, inverters, module inputs (glass) and cabling",state_capacity_workforce,0.10,FALSE,Cell process know-how is thin.,Handbook ch.16,low,accepted
+solar_components,Solar,Components,,"Solar cells, wafers, inverters, module inputs (glass) and cabling",technology_performance_risk,0.05,FALSE,Mainstream cell technologies are proven; risk is in yields and the move to n-type.,CSOL-27,low,accepted
+solar_assembly,Solar,Assembly,,"Solar modules, racking and trackers, inverters, transformers and cabling",import_dependence,0.293,TRUE,Module plants run on imported cells: 61 GW of crystalline module capacity against 10 GW of crystalline cell capacity.,CSOL-24,high,accepted
+solar_assembly,Solar,Assembly,,"Solar modules, racking and trackers, inverters, transformers and cabling",import_price_competition,0.235,FALSE,Imported modules from overcapacity set prices.,CSOL-33; CSOL-05,medium,accepted
+solar_assembly,Solar,Assembly,,"Solar modules, racking and trackers, inverters, transformers and cabling",information_quality,0.118,FALSE,Forced-labour detentions of imported cells and modules.,CSOL-11; CSOL-10,medium,accepted
+solar_assembly,Solar,Assembly,,"Solar modules, racking and trackers, inverters, transformers and cabling",demand_creation,0.118,FALSE,Module demand depends on deployment credits and procurement.,Handbook ch.2,low,accepted
+solar_assembly,Solar,Assembly,,"Solar modules, racking and trackers, inverters, transformers and cabling",learning_curve_cost,0.118,FALSE,Module assembly cost is near the leader; the gap is in upstream inputs.,CSOL-32,low,accepted
+solar_assembly,Solar,Assembly,,"Solar modules, racking and trackers, inverters, transformers and cabling",state_capacity_workforce,0.118,FALSE,Assembly workforce for new plants.,Handbook ch.16,low,accepted
+solar_deployment,Solar,Deployment,,Utility-scale and distributed solar deployment,network_coordination,0.313,TRUE,Interconnection and transmission are the binding deployment constraint at high penetration.,Handbook B.2 rule 3; Handbook ch.10,medium,accepted
+solar_deployment,Solar,Deployment,,Utility-scale and distributed solar deployment,land_permits_consent,0.187,FALSE,Siting and local opposition.,Handbook ch.17,low,accepted
+solar_deployment,Solar,Deployment,,Utility-scale and distributed solar deployment,high_capital_cost,0.125,FALSE,Capital-intensive projects sensitive to the cost of capital.,Handbook ch.1,low,accepted
+solar_deployment,Solar,Deployment,,Utility-scale and distributed solar deployment,market_design,0.125,FALSE,Revenue under falling capture prices depends on market rules.,Handbook ch.10,low,accepted
+solar_deployment,Solar,Deployment,,Utility-scale and distributed solar deployment,demand_creation,0.125,FALSE,Offtake and procurement by utilities and large buyers.,Handbook ch.2,low,accepted
+solar_deployment,Solar,Deployment,,Utility-scale and distributed solar deployment,state_capacity_workforce,0.125,FALSE,Installer and EPC capacity.,Handbook ch.16; CATF delivery system,low,accepted
+solar_recovery,Solar,Recovery,,PV module recycling (no HS6 products in the basket),end_of_life_circularity,0.412,TRUE,Volumes of retired modules are still small and collection is not organised.,Handbook ch.13,low,accepted
+solar_recovery,Solar,Recovery,,PV module recycling (no HS6 products in the basket),price_volatility_forward_markets,0.176,FALSE,"Recovered glass, aluminium and silver are worth little relative to processing cost.",Handbook ch.21,low,accepted
+solar_recovery,Solar,Recovery,,PV module recycling (no HS6 products in the basket),high_capital_cost,0.176,FALSE,Dedicated recycling lines need capital.,Handbook ch.1,low,accepted
+solar_recovery,Solar,Recovery,,PV module recycling (no HS6 products in the basket),technology_performance_risk,0.118,FALSE,High-value recovery of silicon and silver is not yet commercial.,Handbook ch.3,low,accepted
+solar_recovery,Solar,Recovery,,PV module recycling (no HS6 products in the basket),demand_creation,0.118,FALSE,Offtake for recovered materials.,Handbook 13.6,low,accepted
+grid_extraction,Electric Grid,Extraction,,Copper and aluminium ores and concentrates,land_permits_consent,0.332,TRUE,New US copper mines take a decade or more to permit; road approvals came with federal equity.,CCRM-31; Handbook ch.17,medium,accepted
+grid_extraction,Electric Grid,Extraction,,Copper and aluminium ores and concentrates,high_capital_cost,0.222,FALSE,"Large, long-payback mining projects.",Handbook ch.1,low,accepted
+grid_extraction,Electric Grid,Extraction,,Copper and aluminium ores and concentrates,price_volatility_forward_markets,0.167,FALSE,Copper price cycles.,Handbook ch.21,low,accepted
+grid_extraction,Electric Grid,Extraction,,Copper and aluminium ores and concentrates,import_dependence,0.111,FALSE,Concentrate supply from a few producers.,AIB strategic_position_tbl (world top CHL 0.24),low,accepted
+grid_extraction,Electric Grid,Extraction,,Copper and aluminium ores and concentrates,external_constraints,0.056,FALSE,Producer-country resource nationalism.,CBAT-09,low,accepted
+grid_extraction,Electric Grid,Extraction,,Copper and aluminium ores and concentrates,public_data_gaps,0.056,FALSE,Resource mapping.,Handbook ch.12,low,accepted
+grid_extraction,Electric Grid,Extraction,,Copper and aluminium ores and concentrates,state_capacity_workforce,0.056,FALSE,Permitting staff and mining workforce.,Handbook ch.16,low,accepted
+grid_refining,Electric Grid,Refining,,"Copper smelting and refining, primary aluminium, grain-oriented electrical steel, cable materials",high_capital_cost,0.223,TRUE,"New smelter, GOES and aluminium capacity are large, long-payback investments; the only US GOES expansion relies on a federal grant.",UJ-017; UJ-018; UJ-020; Handbook ch.1,medium,accepted
+grid_refining,Electric Grid,Refining,,"Copper smelting and refining, primary aluminium, grain-oriented electrical steel, cable materials",import_dependence,0.222,FALSE,One domestic GOES producer; copper smelting has concentrated abroad.,UJ-017; CCRM-04,high,accepted
+grid_refining,Electric Grid,Refining,,"Copper smelting and refining, primary aluminium, grain-oriented electrical steel, cable materials",import_price_competition,0.222,FALSE,"Copper treatment charges fell to zero as one country's smelting share reached 50%, making new smelters unprofitable.",CCRM-04; Handbook 8.2,high,accepted
+grid_refining,Electric Grid,Refining,,"Copper smelting and refining, primary aluminium, grain-oriented electrical steel, cable materials",price_volatility_forward_markets,0.111,FALSE,Smelter margins depend on volatile treatment charges and metal prices.,CCRM-04,medium,accepted
+grid_refining,Electric Grid,Refining,,"Copper smelting and refining, primary aluminium, grain-oriented electrical steel, cable materials",demand_creation,0.111,FALSE,GOES investors needed a defence supply contract for demand certainty.,UJ-019,low,accepted
+grid_refining,Electric Grid,Refining,,"Copper smelting and refining, primary aluminium, grain-oriented electrical steel, cable materials",state_capacity_workforce,0.111,FALSE,Specialised metallurgical workforce.,Handbook ch.16,low,accepted
+grid_components,Electric Grid,Components,,"Grid cables, meters, power converters and parts",demand_creation,0.221,TRUE,Makers add capacity against multi-year utility order visibility.,UJ-016; Handbook ch.2,low,accepted
+grid_components,Electric Grid,Components,,"Grid cables, meters, power converters and parts",state_capacity_workforce,0.222,FALSE,Skilled workforce for cable and power-electronics plants.,Handbook ch.16,low,accepted
+grid_components,Electric Grid,Components,,"Grid cables, meters, power converters and parts",import_dependence,0.167,FALSE,Part of supply is imported; allied makers are adding US plants.,USKR-30; USKR-31; USKR-32,low,accepted
+grid_components,Electric Grid,Components,,"Grid cables, meters, power converters and parts",high_capital_cost,0.167,FALSE,New cable and converter lines.,Handbook ch.1,low,accepted
+grid_components,Electric Grid,Components,,"Grid cables, meters, power converters and parts",information_quality,0.167,FALSE,Bespoke utility specifications and cyber-security requirements for meters and converters.,Handbook 6.4; 7.1,low,accepted
+grid_components,Electric Grid,Components,,"Grid cables, meters, power converters and parts",learning_curve_cost,0.056,FALSE,Mature products; limited cost gap.,Handbook ch.3,low,accepted
+grid_assembly,Electric Grid,Assembly,,"Power and distribution transformers, switchgear, circuit breakers and other high-voltage apparatus",demand_creation,0.278,TRUE,Makers will not add capacity without multi-year order visibility despite a 30% deficit and 128-week lead times.,UJ-016,medium,accepted
+grid_assembly,Electric Grid,Assembly,,"Power and distribution transformers, switchgear, circuit breakers and other high-voltage apparatus",import_dependence,0.222,FALSE,Imports are about 80% of power-transformer supply.,UJ-016,medium,accepted
+grid_assembly,Electric Grid,Assembly,,"Power and distribution transformers, switchgear, circuit breakers and other high-voltage apparatus",state_capacity_workforce,0.222,FALSE,Winding and assembly skills are scarce; new plants by allied firms must staff up.,UJ-010; UJ-012; USDE-16; Handbook ch.16,medium,accepted
+grid_assembly,Electric Grid,Assembly,,"Power and distribution transformers, switchgear, circuit breakers and other high-voltage apparatus",high_capital_cost,0.167,FALSE,New lines and test bays are costly.,UJ-011; USDE-17,low,accepted
+grid_assembly,Electric Grid,Assembly,,"Power and distribution transformers, switchgear, circuit breakers and other high-voltage apparatus",information_quality,0.111,FALSE,Bespoke utility specifications prevent serial production.,Handbook 6.4; 7.1,low,accepted
+grid_deployment,Electric Grid,Deployment,,Transmission and distribution build-out,land_permits_consent,0.294,TRUE,Siting and right of way for new lines take years.,Handbook 17.9,medium,accepted
+grid_deployment,Electric Grid,Deployment,,Transmission and distribution build-out,network_coordination,0.235,FALSE,Interregional planning is the core coordination problem.,Handbook 10.8; USCA-26,medium,accepted
+grid_deployment,Electric Grid,Deployment,,Transmission and distribution build-out,market_design,0.176,FALSE,Cost allocation across regions and utilities.,Handbook 10.9; 10.11,low,accepted
+grid_deployment,Electric Grid,Deployment,,Transmission and distribution build-out,high_capital_cost,0.118,FALSE,Regulated returns usually finance lines; capital binds less than permits.,Handbook 10.11,low,accepted
+grid_deployment,Electric Grid,Deployment,,Transmission and distribution build-out,state_capacity_workforce,0.118,FALSE,"Utility, EPC and line-worker capacity; equipment lead times.",UJ-016; Handbook ch.16,low,accepted
+grid_deployment,Electric Grid,Deployment,,Transmission and distribution build-out,first_mover_coordination,0.059,FALSE,Lines and the generation they serve wait for each other.,Handbook ch.6,low,accepted
+grid_recovery,Electric Grid,Recovery,,"Copper and aluminium scrap, transformer refurbishment (no HS6 products in the basket)",end_of_life_circularity,0.333,TRUE,Scrap collection and refurbishment of grid assets.,USDE-22; Handbook ch.13,low,accepted
+grid_recovery,Electric Grid,Recovery,,"Copper and aluminium scrap, transformer refurbishment (no HS6 products in the basket)",price_volatility_forward_markets,0.222,FALSE,Scrap margins move with metal prices.,Handbook ch.21,low,accepted
+grid_recovery,Electric Grid,Recovery,,"Copper and aluminium scrap, transformer refurbishment (no HS6 products in the basket)",external_constraints,0.167,FALSE,Scrap is exported for smelting abroad.,CCRM-04,low,accepted
+grid_recovery,Electric Grid,Recovery,,"Copper and aluminium scrap, transformer refurbishment (no HS6 products in the basket)",high_capital_cost,0.167,FALSE,Secondary smelting and refining plants.,USDE-22,low,accepted
+grid_recovery,Electric Grid,Recovery,,"Copper and aluminium scrap, transformer refurbishment (no HS6 products in the basket)",information_quality,0.111,FALSE,Quality of refurbished equipment must be certified.,Handbook 7.5,low,accepted
+ev_extraction,Electric Vehicles,Extraction,,"Lithium, nickel, cobalt, manganese, graphite and rare-earth ores",price_volatility_forward_markets,0.25,TRUE,Mineral price cycles strand new mines.,CCRM-30; USAU-22; Workbook (Li price cycle HIGH),medium,draft
+ev_extraction,Electric Vehicles,Extraction,,"Lithium, nickel, cobalt, manganese, graphite and rare-earth ores",land_permits_consent,0.20,FALSE,Mines take years to permit.,CCRM-31; Handbook ch.17,medium,draft
+ev_extraction,Electric Vehicles,Extraction,,"Lithium, nickel, cobalt, manganese, graphite and rare-earth ores",high_capital_cost,0.20,FALSE,"Large, long-payback mining projects.",CCRM-30,medium,draft
+ev_extraction,Electric Vehicles,Extraction,,"Lithium, nickel, cobalt, manganese, graphite and rare-earth ores",external_constraints,0.10,FALSE,Producer-country export bans and quotas.,CBAT-06; CBAT-10,medium,draft
+ev_extraction,Electric Vehicles,Extraction,,"Lithium, nickel, cobalt, manganese, graphite and rare-earth ores",import_dependence,0.10,FALSE,Ore supply concentrated outside trusted partners.,AIB strategic_position_tbl (world top CHN 0.80),low,draft
+ev_extraction,Electric Vehicles,Extraction,,"Lithium, nickel, cobalt, manganese, graphite and rare-earth ores",demand_creation,0.10,FALSE,Projects need bankable offtake.,USCA-23; USKR-29,low,draft
+ev_extraction,Electric Vehicles,Extraction,,"Lithium, nickel, cobalt, manganese, graphite and rare-earth ores",public_data_gaps,0.05,FALSE,Resource mapping is a public good.,CCRM-37,low,draft
+ev_components,Electric Vehicles,Components,,"Drive units, motors, permanent magnets, battery packs, power electronics, charging hardware",demand_creation,0.25,TRUE,EV demand fell when the 30D credit ended; carmakers ended battery and magnet contracts.,E04; CBAT-18; USDE-19,medium,draft
+ev_components,Electric Vehicles,Components,,"Drive units, motors, permanent magnets, battery packs, power electronics, charging hardware",import_dependence,0.20,FALSE,Magnets and cells come from one concentrated supplier; no confirmed US magnet plants from Japanese makers.,UJ-032; CBAT-03,medium,draft
+ev_components,Electric Vehicles,Components,,"Drive units, motors, permanent magnets, battery packs, power electronics, charging hardware",learning_curve_cost,0.15,FALSE,US-made drivetrain parts cost more at low volume.,Handbook ch.3,low,draft
+ev_components,Electric Vehicles,Components,,"Drive units, motors, permanent magnets, battery packs, power electronics, charging hardware",high_capital_cost,0.10,FALSE,New magnet and pack lines.,USDE-21; CCRM-33,low,draft
+ev_components,Electric Vehicles,Components,,"Drive units, motors, permanent magnets, battery packs, power electronics, charging hardware",import_price_competition,0.10,FALSE,Overcapacity in the dominant producer.,USAU-25,low,draft
+ev_components,Electric Vehicles,Components,,"Drive units, motors, permanent magnets, battery packs, power electronics, charging hardware",state_capacity_workforce,0.10,FALSE,Specialised manufacturing workforce.,Handbook ch.16,low,draft
+ev_components,Electric Vehicles,Components,,"Drive units, motors, permanent magnets, battery packs, power electronics, charging hardware",information_quality,0.10,FALSE,Foreign-entity compliance needs origin tracing.,CBAT-03,medium,draft
+ev_assembly,Electric Vehicles,Assembly,,Electric vehicle assembly and charger manufacturing,demand_creation,0.30,TRUE,Consumer EV demand weakened after the 30D credit ended; programmes were cancelled.,E04; CBAT-18,medium,draft
+ev_assembly,Electric Vehicles,Assembly,,Electric vehicle assembly and charger manufacturing,learning_curve_cost,0.20,FALSE,EVs still carry a cost premium over combustion vehicles.,Handbook ch.3,low,draft
+ev_assembly,Electric Vehicles,Assembly,,Electric vehicle assembly and charger manufacturing,import_price_competition,0.15,FALSE,Low-cost Chinese EVs set the global price floor.,USAU-25,low,draft
+ev_assembly,Electric Vehicles,Assembly,,Electric vehicle assembly and charger manufacturing,high_capital_cost,0.10,FALSE,Retooling assembly plants.,Handbook ch.1,low,draft
+ev_assembly,Electric Vehicles,Assembly,,Electric vehicle assembly and charger manufacturing,network_coordination,0.10,FALSE,Buyers wait for charging networks.,Handbook ch.6,low,draft
+ev_assembly,Electric Vehicles,Assembly,,Electric vehicle assembly and charger manufacturing,state_capacity_workforce,0.10,FALSE,Workforce retraining for EV lines.,Handbook ch.16,low,draft
+ev_assembly,Electric Vehicles,Assembly,,Electric vehicle assembly and charger manufacturing,behavioural_inertia,0.05,FALSE,Buyer habits favour familiar vehicles.,Handbook ch.11,low,draft
+ev_deployment,Electric Vehicles,Deployment,,EV adoption and public charging,network_coordination,0.25,TRUE,Charging networks and buyers wait for each other.,Handbook ch.6 and ch.10,medium,draft
+ev_deployment,Electric Vehicles,Deployment,,EV adoption and public charging,high_capital_cost,0.20,FALSE,Higher upfront vehicle price; the 30D credit ended in 2025.,E04; Handbook ch.1,medium,draft
+ev_deployment,Electric Vehicles,Deployment,,EV adoption and public charging,behavioural_inertia,0.15,FALSE,Range anxiety and habit.,Handbook ch.11,low,draft
+ev_deployment,Electric Vehicles,Deployment,,EV adoption and public charging,pricing_externalities,0.15,FALSE,Fuel emissions are unpriced.,Handbook ch.4,low,draft
+ev_deployment,Electric Vehicles,Deployment,,EV adoption and public charging,split_incentives,0.10,FALSE,Renters and fleets cannot install home or depot charging.,Handbook ch.5,low,draft
+ev_deployment,Electric Vehicles,Deployment,,EV adoption and public charging,market_design,0.10,FALSE,Electricity tariffs and demand charges for charging.,Handbook 10.15,low,draft
+ev_deployment,Electric Vehicles,Deployment,,EV adoption and public charging,information_quality,0.05,FALSE,Charger reliability and interoperability.,Handbook 6.4,low,draft
+ev_recovery,Electric Vehicles,Recovery,,EV battery and magnet recycling (no HS6 products),end_of_life_circularity,0.35,TRUE,Collection of end-of-life EV batteries is still small.,CBAT-24; CCRM-05,low,draft
+ev_recovery,Electric Vehicles,Recovery,,EV battery and magnet recycling (no HS6 products),price_volatility_forward_markets,0.20,FALSE,Recycling margins follow metal prices.,Handbook ch.21,low,draft
+ev_recovery,Electric Vehicles,Recovery,,EV battery and magnet recycling (no HS6 products),high_capital_cost,0.15,FALSE,Hydrometallurgical plants.,Handbook ch.1,low,draft
+ev_recovery,Electric Vehicles,Recovery,,EV battery and magnet recycling (no HS6 products),technology_performance_risk,0.10,FALSE,Battery-grade recovery yields.,Handbook ch.3,low,draft
+ev_recovery,Electric Vehicles,Recovery,,EV battery and magnet recycling (no HS6 products),import_dependence,0.10,FALSE,Recovery capacity is concentrated abroad.,CCRM-05,low,draft
+ev_recovery,Electric Vehicles,Recovery,,EV battery and magnet recycling (no HS6 products),demand_creation,0.10,FALSE,Recycled-content demand.,Handbook 13.6,low,draft
+wind_extraction,Wind,Extraction,,Rare-earth ores for wind magnets,price_volatility_forward_markets,0.30,TRUE,A dominant producer sets rare-earth prices.,UJ-001; Workbook (REE undercutting CRITICAL),medium,draft
+wind_extraction,Wind,Extraction,,Rare-earth ores for wind magnets,import_dependence,0.20,FALSE,Ore and concentrate supply is concentrated.,AIB strategic_position_tbl (world top CHN 0.59),medium,draft
+wind_extraction,Wind,Extraction,,Rare-earth ores for wind magnets,land_permits_consent,0.20,FALSE,Mine permitting.,Handbook ch.17,low,draft
+wind_extraction,Wind,Extraction,,Rare-earth ores for wind magnets,high_capital_cost,0.15,FALSE,Mining capex.,Handbook ch.1,low,draft
+wind_extraction,Wind,Extraction,,Rare-earth ores for wind magnets,external_constraints,0.10,FALSE,Export controls on rare-earth technology.,CCRM-01,low,draft
+wind_extraction,Wind,Extraction,,Rare-earth ores for wind magnets,public_data_gaps,0.05,FALSE,Resource mapping.,Handbook ch.12,low,draft
+wind_components,Wind,Components,,"Blades, towers, nacelle parts, generators, magnets, substations",demand_creation,0.30,TRUE,Makers need multi-year order visibility; the US offshore pipeline has shrunk.,Handbook ch.2 (no repo evidence on the US wind pipeline),low,draft
+wind_components,Wind,Components,,"Blades, towers, nacelle parts, generators, magnets, substations",learning_curve_cost,0.15,FALSE,US-made components cost more at low volume.,Handbook ch.3,low,draft
+wind_components,Wind,Components,,"Blades, towers, nacelle parts, generators, magnets, substations",import_price_competition,0.15,FALSE,Imported nacelles and towers set prices.,adcvd_orders.csv (wind towers),medium,draft
+wind_components,Wind,Components,,"Blades, towers, nacelle parts, generators, magnets, substations",high_capital_cost,0.15,FALSE,Blade and nacelle plants.,Handbook ch.1,low,draft
+wind_components,Wind,Components,,"Blades, towers, nacelle parts, generators, magnets, substations",state_capacity_workforce,0.10,FALSE,Specialised workforce.,Handbook ch.16,low,draft
+wind_components,Wind,Components,,"Blades, towers, nacelle parts, generators, magnets, substations",import_dependence,0.10,FALSE,Magnets and some castings are imported.,UJ-032,low,draft
+wind_components,Wind,Components,,"Blades, towers, nacelle parts, generators, magnets, substations",first_mover_coordination,0.05,FALSE,Suppliers locate near ports only when projects are committed.,Handbook ch.6,low,draft
+wind_assembly,Wind,Assembly,,"Turbines, foundations, substations and array cables",demand_creation,0.30,TRUE,Turbine and foundation lines need committed projects.,Handbook ch.2,low,draft
+wind_assembly,Wind,Assembly,,"Turbines, foundations, substations and array cables",high_capital_cost,0.20,FALSE,Foundation and turbine plants.,Handbook ch.1,low,draft
+wind_assembly,Wind,Assembly,,"Turbines, foundations, substations and array cables",network_coordination,0.15,FALSE,Ports and installation vessels are shared infrastructure.,Handbook ch.10,low,draft
+wind_assembly,Wind,Assembly,,"Turbines, foundations, substations and array cables",state_capacity_workforce,0.15,FALSE,Workforce and vessel crews.,Handbook ch.16,low,draft
+wind_assembly,Wind,Assembly,,"Turbines, foundations, substations and array cables",import_price_competition,0.10,FALSE,Imported turbines set prices.,adcvd_orders.csv (wind towers),low,draft
+wind_assembly,Wind,Assembly,,"Turbines, foundations, substations and array cables",learning_curve_cost,0.10,FALSE,Scale disadvantage.,Handbook ch.3,low,draft
+wind_deployment,Wind,Deployment,,Onshore and offshore wind power,land_permits_consent,0.25,TRUE,"Siting, federal offshore leasing and local consent decide what gets built.",Handbook ch.17,medium,draft
+wind_deployment,Wind,Deployment,,Onshore and offshore wind power,network_coordination,0.20,FALSE,Transmission to wind resources.,Handbook ch.10,medium,draft
+wind_deployment,Wind,Deployment,,Onshore and offshore wind power,demand_creation,0.15,FALSE,Offtake and state procurement.,Handbook ch.2,low,draft
+wind_deployment,Wind,Deployment,,Onshore and offshore wind power,high_capital_cost,0.15,FALSE,Capital-intensive projects.,Handbook ch.1,low,draft
+wind_deployment,Wind,Deployment,,Onshore and offshore wind power,market_design,0.10,FALSE,Revenue under falling capture prices.,Handbook ch.10,low,draft
+wind_deployment,Wind,Deployment,,Onshore and offshore wind power,state_capacity_workforce,0.10,FALSE,Installation vessels and EPC capacity.,Handbook ch.16,low,draft
+wind_deployment,Wind,Deployment,,Onshore and offshore wind power,counterparty_credit_risk,0.05,FALSE,Utility offtaker credit.,Handbook ch.9,low,draft
+wind_recovery,Wind,Recovery,,Blade and turbine recycling (no HS6 products),end_of_life_circularity,0.40,TRUE,Composite blades are hard to recycle and are landfilled.,Handbook ch.13,low,draft
+wind_recovery,Wind,Recovery,,Blade and turbine recycling (no HS6 products),technology_performance_risk,0.20,FALSE,Blade recycling routes are unproven at scale.,Handbook ch.3,low,draft
+wind_recovery,Wind,Recovery,,Blade and turbine recycling (no HS6 products),high_capital_cost,0.15,FALSE,Recycling plants.,Handbook ch.1,low,draft
+wind_recovery,Wind,Recovery,,Blade and turbine recycling (no HS6 products),demand_creation,0.15,FALSE,Markets for recovered fibre.,Handbook 13.6,low,draft
+wind_recovery,Wind,Recovery,,Blade and turbine recycling (no HS6 products),price_volatility_forward_markets,0.10,FALSE,Low value of recovered material.,Handbook ch.21,low,draft
+nuclear_extraction,Nuclear,Extraction,,Uranium mining,import_dependence,0.25,TRUE,US utilities import most uranium; supply is concentrated in Kazakhstan.,AIB strategic_position_tbl (world top KAZ 0.38; need 0.99),medium,draft
+nuclear_extraction,Nuclear,Extraction,,Uranium mining,price_volatility_forward_markets,0.25,FALSE,Uranium price cycles idle mines.,Handbook ch.21,low,draft
+nuclear_extraction,Nuclear,Extraction,,Uranium mining,land_permits_consent,0.20,FALSE,Mine permitting and consent.,Handbook ch.17,low,draft
+nuclear_extraction,Nuclear,Extraction,,Uranium mining,high_capital_cost,0.15,FALSE,Restart and new-mine capex.,Handbook ch.1,low,draft
+nuclear_extraction,Nuclear,Extraction,,Uranium mining,demand_creation,0.15,FALSE,Long-term utility contracts.,Handbook ch.2,low,draft
+nuclear_refining,Nuclear,Refining,,"Uranium conversion, enrichment (incl. HALEU) and fuel-cycle processing",import_dependence,0.25,TRUE,"Enrichment depends on few suppliers, including Russia.",AIB strategic_position_tbl (need 0.99),medium,draft
+nuclear_refining,Nuclear,Refining,,"Uranium conversion, enrichment (incl. HALEU) and fuel-cycle processing",demand_creation,0.20,FALSE,New enrichment needs long-term contracts.,Handbook ch.2,medium,draft
+nuclear_refining,Nuclear,Refining,,"Uranium conversion, enrichment (incl. HALEU) and fuel-cycle processing",high_capital_cost,0.20,FALSE,Enrichment plants cost billions.,Handbook ch.1,low,draft
+nuclear_refining,Nuclear,Refining,,"Uranium conversion, enrichment (incl. HALEU) and fuel-cycle processing",external_constraints,0.15,FALSE,Sanctions and waivers on Russian enriched uranium.,Handbook ch.15,low,draft
+nuclear_refining,Nuclear,Refining,,"Uranium conversion, enrichment (incl. HALEU) and fuel-cycle processing",technology_performance_risk,0.10,FALSE,HALEU production is new.,Handbook ch.3,low,draft
+nuclear_refining,Nuclear,Refining,,"Uranium conversion, enrichment (incl. HALEU) and fuel-cycle processing",state_capacity_workforce,0.10,FALSE,Licensed workforce.,Handbook ch.16,low,draft
+nuclear_components,Nuclear,Components,,"Reactor components, fuel and balance-of-plant parts",demand_creation,0.25,TRUE,Serial component production needs an orderbook.,Workbook MG risks (orderbook depth); E28,medium,draft
+nuclear_components,Nuclear,Components,,"Reactor components, fuel and balance-of-plant parts",state_capacity_workforce,0.25,FALSE,Qualified nuclear-grade suppliers are few.,Workbook MG risks (qualified supply chain),medium,draft
+nuclear_components,Nuclear,Components,,"Reactor components, fuel and balance-of-plant parts",high_capital_cost,0.15,FALSE,Forging and fabrication capacity.,UJ-009,low,draft
+nuclear_components,Nuclear,Components,,"Reactor components, fuel and balance-of-plant parts",import_dependence,0.15,FALSE,Heavy forgings come from abroad.,UJ-009,low,draft
+nuclear_components,Nuclear,Components,,"Reactor components, fuel and balance-of-plant parts",information_quality,0.10,FALSE,Nuclear quality qualification of new suppliers.,Handbook 7.5,low,draft
+nuclear_components,Nuclear,Components,,"Reactor components, fuel and balance-of-plant parts",technology_performance_risk,0.10,FALSE,New designs and fuels.,Handbook ch.3,low,draft
+nuclear_assembly,Nuclear,Assembly,,"Reactors, steam generators and balance-of-plant equipment",demand_creation,0.25,TRUE,Builds depend on committed reactor orders.,E28; E18; UJ-005,medium,draft
+nuclear_assembly,Nuclear,Assembly,,"Reactors, steam generators and balance-of-plant equipment",state_capacity_workforce,0.25,FALSE,Qualified suppliers and workforce.,Workbook MG risks,medium,draft
+nuclear_assembly,Nuclear,Assembly,,"Reactors, steam generators and balance-of-plant equipment",high_capital_cost,0.15,FALSE,Fabrication capacity.,Handbook ch.1,low,draft
+nuclear_assembly,Nuclear,Assembly,,"Reactors, steam generators and balance-of-plant equipment",import_dependence,0.15,FALSE,Large components are imported.,UJ-009,low,draft
+nuclear_assembly,Nuclear,Assembly,,"Reactors, steam generators and balance-of-plant equipment",technology_performance_risk,0.10,FALSE,First units of new designs.,UJ-007,low,draft
+nuclear_assembly,Nuclear,Assembly,,"Reactors, steam generators and balance-of-plant equipment",information_quality,0.10,FALSE,Supplier qualification.,Handbook 7.5,low,draft
+nuclear_deployment,Nuclear,Deployment,,"Nuclear power: new AP1000s and SMRs, and the existing fleet",high_capital_cost,0.25,TRUE,First-of-a-kind cost and schedule risk.,Workbook MG risks; E28; UJ-007,medium,draft
+nuclear_deployment,Nuclear,Deployment,,"Nuclear power: new AP1000s and SMRs, and the existing fleet",technology_performance_risk,0.15,FALSE,First units of new designs.,Workbook MG risks; E30,medium,draft
+nuclear_deployment,Nuclear,Deployment,,"Nuclear power: new AP1000s and SMRs, and the existing fleet",state_capacity_workforce,0.15,FALSE,Qualified supply chain and construction workforce.,Workbook MG risks,medium,draft
+nuclear_deployment,Nuclear,Deployment,,"Nuclear power: new AP1000s and SMRs, and the existing fleet",demand_creation,0.15,FALSE,Orderbook and offtake.,E28; E18,medium,draft
+nuclear_deployment,Nuclear,Deployment,,"Nuclear power: new AP1000s and SMRs, and the existing fleet",counterparty_credit_risk,0.10,FALSE,Cost recovery for the owner.,Workbook MG risks,low,draft
+nuclear_deployment,Nuclear,Deployment,,"Nuclear power: new AP1000s and SMRs, and the existing fleet",land_permits_consent,0.10,FALSE,Licensing and siting.,E30; UJ-007,medium,draft
+nuclear_deployment,Nuclear,Deployment,,"Nuclear power: new AP1000s and SMRs, and the existing fleet",insurance_risk_transfer,0.10,FALSE,Overrun and liability risk no private insurer will take.,Handbook 18.5,low,draft
+nuclear_recovery,Nuclear,Recovery,,Spent-fuel management and reprocessing,end_of_life_circularity,0.30,TRUE,No permanent repository; spent fuel stays at reactor sites.,Handbook ch.13,low,draft
+nuclear_recovery,Nuclear,Recovery,,Spent-fuel management and reprocessing,land_permits_consent,0.25,FALSE,Consent for storage and disposal sites.,Handbook ch.17,low,draft
+nuclear_recovery,Nuclear,Recovery,,Spent-fuel management and reprocessing,fiscal_sustainability,0.15,FALSE,Funding of waste management.,Handbook ch.20,low,draft
+nuclear_recovery,Nuclear,Recovery,,Spent-fuel management and reprocessing,technology_performance_risk,0.15,FALSE,Reprocessing routes for new fuels.,Handbook ch.3,low,draft
+nuclear_recovery,Nuclear,Recovery,,Spent-fuel management and reprocessing,state_capacity_workforce,0.15,FALSE,Regulatory and technical capacity.,Handbook ch.16,low,draft
+gas_extraction,Gas,Extraction,,Natural gas production,price_volatility_forward_markets,0.25,TRUE,Gas price swings drive drilling.,Handbook ch.21,low,draft
+gas_extraction,Gas,Extraction,,Natural gas production,land_permits_consent,0.20,FALSE,Federal leasing and permits.,Handbook ch.17,low,draft
+gas_extraction,Gas,Extraction,,Natural gas production,network_coordination,0.20,FALSE,Pipeline takeaway capacity.,Handbook ch.10,low,draft
+gas_extraction,Gas,Extraction,,Natural gas production,demand_creation,0.15,FALSE,Export contracts for LNG.,E40,low,draft
+gas_extraction,Gas,Extraction,,Natural gas production,high_capital_cost,0.10,FALSE,Drilling capex.,Handbook ch.1,low,draft
+gas_extraction,Gas,Extraction,,Natural gas production,external_constraints,0.05,FALSE,Export market access.,Handbook ch.15,low,draft
+gas_extraction,Gas,Extraction,,Natural gas production,state_capacity_workforce,0.05,FALSE,Field workforce.,Handbook ch.16,low,draft
+gas_refining,Gas,Refining,,"Gas liquids processing (ethane, propane, butane)",demand_creation,0.25,TRUE,Export and petrochemical demand for NGLs.,Handbook ch.2,low,draft
+gas_refining,Gas,Refining,,"Gas liquids processing (ethane, propane, butane)",network_coordination,0.20,FALSE,"Fractionation, pipeline and export terminal capacity.",Handbook ch.10,low,draft
+gas_refining,Gas,Refining,,"Gas liquids processing (ethane, propane, butane)",price_volatility_forward_markets,0.20,FALSE,NGL price swings.,Handbook ch.21,low,draft
+gas_refining,Gas,Refining,,"Gas liquids processing (ethane, propane, butane)",external_constraints,0.15,FALSE,Tariffs in export markets.,Handbook ch.15,low,draft
+gas_refining,Gas,Refining,,"Gas liquids processing (ethane, propane, butane)",high_capital_cost,0.10,FALSE,Processing plants.,Handbook ch.1,low,draft
+gas_refining,Gas,Refining,,"Gas liquids processing (ethane, propane, butane)",land_permits_consent,0.10,FALSE,Plant and pipeline permits.,Handbook ch.17,low,draft
+gas_components,Gas,Components,,"Gas-turbine and drilling components, LNG/LPG equipment parts",demand_creation,0.30,TRUE,LNG and generation project orders.,E40; E17,low,draft
+gas_components,Gas,Components,,"Gas-turbine and drilling components, LNG/LPG equipment parts",state_capacity_workforce,0.20,FALSE,Turbine and fabrication workforce.,Handbook ch.16,low,draft
+gas_components,Gas,Components,,"Gas-turbine and drilling components, LNG/LPG equipment parts",import_price_competition,0.15,FALSE,Imported equipment.,Handbook ch.8,low,draft
+gas_components,Gas,Components,,"Gas-turbine and drilling components, LNG/LPG equipment parts",high_capital_cost,0.15,FALSE,Manufacturing capacity.,Handbook ch.1,low,draft
+gas_components,Gas,Components,,"Gas-turbine and drilling components, LNG/LPG equipment parts",learning_curve_cost,0.10,FALSE,Scale.,Handbook ch.3,low,draft
+gas_components,Gas,Components,,"Gas-turbine and drilling components, LNG/LPG equipment parts",import_dependence,0.10,FALSE,Some components imported.,Handbook ch.8,low,draft
+gas_assembly,Gas,Assembly,,"Gas turbines, LNG plant and pipelines",demand_creation,0.25,TRUE,Turbine and LNG train orders.,E17; E19; E20,low,draft
+gas_assembly,Gas,Assembly,,"Gas turbines, LNG plant and pipelines",land_permits_consent,0.20,FALSE,Pipeline and terminal permitting.,Handbook ch.17,low,draft
+gas_assembly,Gas,Assembly,,"Gas turbines, LNG plant and pipelines",high_capital_cost,0.20,FALSE,Turbine and fabrication capacity.,Handbook ch.1,low,draft
+gas_assembly,Gas,Assembly,,"Gas turbines, LNG plant and pipelines",state_capacity_workforce,0.15,FALSE,Turbine supply and workforce.,Handbook ch.16,low,draft
+gas_assembly,Gas,Assembly,,"Gas turbines, LNG plant and pipelines",import_dependence,0.10,FALSE,Imported large equipment.,Handbook ch.8,low,draft
+gas_assembly,Gas,Assembly,,"Gas turbines, LNG plant and pipelines",import_price_competition,0.10,FALSE,Imported pipe and equipment.,adcvd_orders.csv (line pipe),low,draft
+gas_deployment,Gas,Deployment,,"Gas generation, networks, LNG export and use",land_permits_consent,0.25,TRUE,Pipeline and LNG approvals decide what is built.,Handbook ch.17,low,draft
+gas_deployment,Gas,Deployment,,"Gas generation, networks, LNG export and use",network_coordination,0.15,FALSE,Pipeline capacity.,Handbook ch.10,low,draft
+gas_deployment,Gas,Deployment,,"Gas generation, networks, LNG export and use",high_capital_cost,0.15,FALSE,Capital-intensive plants.,E24; E25,low,draft
+gas_deployment,Gas,Deployment,,"Gas generation, networks, LNG export and use",state_capacity_workforce,0.15,FALSE,Turbine supply and EPC capacity.,Handbook ch.16,low,draft
+gas_deployment,Gas,Deployment,,"Gas generation, networks, LNG export and use",demand_creation,0.10,FALSE,Long-term LNG offtake is often non-binding.,E40,medium,draft
+gas_deployment,Gas,Deployment,,"Gas generation, networks, LNG export and use",market_design,0.10,FALSE,Capacity markets pay for firm generation.,Handbook 10.7,low,draft
+gas_deployment,Gas,Deployment,,"Gas generation, networks, LNG export and use",external_constraints,0.10,FALSE,Buyer-country tariffs and climate rules.,USEU-07,low,draft
+gas_recovery,Gas,Recovery,,Flare-gas recovery and methane capture (no HS6 products),pricing_externalities,0.35,TRUE,Vented and flared methane is unpriced.,Handbook ch.4,low,draft
+gas_recovery,Gas,Recovery,,Flare-gas recovery and methane capture (no HS6 products),information_quality,0.20,FALSE,Methane measurement and reporting.,Handbook ch.7,low,draft
+gas_recovery,Gas,Recovery,,Flare-gas recovery and methane capture (no HS6 products),technology_performance_risk,0.15,FALSE,Capture at small sites.,Handbook ch.3,low,draft
+gas_recovery,Gas,Recovery,,Flare-gas recovery and methane capture (no HS6 products),high_capital_cost,0.15,FALSE,Gathering and capture equipment.,Handbook ch.1,low,draft
+gas_recovery,Gas,Recovery,,Flare-gas recovery and methane capture (no HS6 products),public_data_gaps,0.15,FALSE,Leak detection data.,Handbook ch.12,low,draft
+oil_extraction,Oil,Extraction,,Crude oil production,price_volatility_forward_markets,0.30,TRUE,Crude price swings drive drilling.,Handbook ch.21,low,draft
+oil_extraction,Oil,Extraction,,Crude oil production,land_permits_consent,0.20,FALSE,Federal leasing and permits.,Handbook ch.17,low,draft
+oil_extraction,Oil,Extraction,,Crude oil production,high_capital_cost,0.15,FALSE,Drilling capex.,Handbook ch.1,low,draft
+oil_extraction,Oil,Extraction,,Crude oil production,network_coordination,0.10,FALSE,Pipeline and export capacity.,E16,low,draft
+oil_extraction,Oil,Extraction,,Crude oil production,demand_creation,0.10,FALSE,Export demand.,E16; E27,low,draft
+oil_extraction,Oil,Extraction,,Crude oil production,external_constraints,0.10,FALSE,Sanctions and export-market access.,USIN-01,low,draft
+oil_extraction,Oil,Extraction,,Crude oil production,state_capacity_workforce,0.05,FALSE,Field workforce.,Handbook ch.16,low,draft
+oil_refining,Oil,Refining,,Oil refining,price_volatility_forward_markets,0.25,TRUE,Refining margins swing with crack spreads.,Handbook ch.21,low,draft
+oil_refining,Oil,Refining,,Oil refining,import_price_competition,0.15,FALSE,Imported products.,Handbook ch.8,low,draft
+oil_refining,Oil,Refining,,Oil refining,high_capital_cost,0.15,FALSE,Refinery upgrades.,Handbook ch.1,low,draft
+oil_refining,Oil,Refining,,Oil refining,demand_creation,0.15,FALSE,Long-run domestic fuel demand decline.,Handbook ch.19,low,draft
+oil_refining,Oil,Refining,,Oil refining,land_permits_consent,0.15,FALSE,Air permits and siting.,Handbook ch.17,low,draft
+oil_refining,Oil,Refining,,Oil refining,state_capacity_workforce,0.15,FALSE,Refinery workforce.,Handbook ch.16,low,draft
+oil_components,Oil,Components,,"Drilling and field equipment, pumps and compressors",demand_creation,0.30,TRUE,Orders follow the rig count.,Handbook ch.2,low,draft
+oil_components,Oil,Components,,"Drilling and field equipment, pumps and compressors",import_price_competition,0.20,FALSE,Imported OCTG and equipment; AD/CVD orders exist.,adcvd_orders.csv (OCTG),medium,draft
+oil_components,Oil,Components,,"Drilling and field equipment, pumps and compressors",import_dependence,0.15,FALSE,Imported tubular goods.,adcvd_orders.csv (OCTG),low,draft
+oil_components,Oil,Components,,"Drilling and field equipment, pumps and compressors",state_capacity_workforce,0.15,FALSE,Fabrication workforce.,Handbook ch.16,low,draft
+oil_components,Oil,Components,,"Drilling and field equipment, pumps and compressors",high_capital_cost,0.10,FALSE,Plant capex.,Handbook ch.1,low,draft
+oil_components,Oil,Components,,"Drilling and field equipment, pumps and compressors",learning_curve_cost,0.10,FALSE,Scale.,Handbook ch.3,low,draft
+oil_assembly,Oil,Assembly,,"Drilling rigs, pipelines, tankers and oil equipment",demand_creation,0.25,TRUE,Orders follow upstream investment.,Handbook ch.2,low,draft
+oil_assembly,Oil,Assembly,,"Drilling rigs, pipelines, tankers and oil equipment",import_price_competition,0.20,FALSE,Imported line pipe and equipment; AD/CVD orders exist.,adcvd_orders.csv (line pipe),medium,draft
+oil_assembly,Oil,Assembly,,"Drilling rigs, pipelines, tankers and oil equipment",import_dependence,0.15,FALSE,Imported pipe and equipment.,adcvd_orders.csv,low,draft
+oil_assembly,Oil,Assembly,,"Drilling rigs, pipelines, tankers and oil equipment",land_permits_consent,0.15,FALSE,Pipeline permitting.,Handbook ch.17,low,draft
+oil_assembly,Oil,Assembly,,"Drilling rigs, pipelines, tankers and oil equipment",high_capital_cost,0.15,FALSE,Fabrication capacity.,Handbook ch.1,low,draft
+oil_assembly,Oil,Assembly,,"Drilling rigs, pipelines, tankers and oil equipment",state_capacity_workforce,0.10,FALSE,Workforce.,Handbook ch.16,low,draft
+oil_deployment,Oil,Deployment,,"Oil use, storage and export infrastructure",land_permits_consent,0.20,TRUE,Terminal and pipeline approvals.,Handbook ch.17,low,draft
+oil_deployment,Oil,Deployment,,"Oil use, storage and export infrastructure",network_coordination,0.20,FALSE,Export terminals and pipelines.,E16,low,draft
+oil_deployment,Oil,Deployment,,"Oil use, storage and export infrastructure",price_volatility_forward_markets,0.20,FALSE,Price swings.,Handbook ch.21,low,draft
+oil_deployment,Oil,Deployment,,"Oil use, storage and export infrastructure",high_capital_cost,0.15,FALSE,Terminal capex.,E27,low,draft
+oil_deployment,Oil,Deployment,,"Oil use, storage and export infrastructure",external_constraints,0.15,FALSE,Sanctions and export-market rules.,USIN-01,low,draft
+oil_deployment,Oil,Deployment,,"Oil use, storage and export infrastructure",demand_creation,0.10,FALSE,Export offtake.,E16,low,draft
+oil_recovery,Oil,Recovery,,Waste-oil collection and re-refining,end_of_life_circularity,0.35,TRUE,Used oil must be collected to be re-refined.,Handbook ch.13,low,draft
+oil_recovery,Oil,Recovery,,Waste-oil collection and re-refining,price_volatility_forward_markets,0.20,FALSE,Re-refining margins follow crude prices.,Handbook ch.21,low,draft
+oil_recovery,Oil,Recovery,,Waste-oil collection and re-refining,demand_creation,0.15,FALSE,Demand for re-refined base oil.,Handbook 13.6,low,draft
+oil_recovery,Oil,Recovery,,Waste-oil collection and re-refining,high_capital_cost,0.15,FALSE,Re-refining plants.,Handbook ch.1,low,draft
+oil_recovery,Oil,Recovery,,Waste-oil collection and re-refining,information_quality,0.15,FALSE,Quality certification of re-refined products.,Handbook ch.7,low,draft
+coal_extraction,Coal,Extraction,,Coal mining,demand_creation,0.30,TRUE,Domestic coal demand is falling; exports carry the industry.,USIN-07; Handbook ch.19,low,draft
+coal_extraction,Coal,Extraction,,Coal mining,price_volatility_forward_markets,0.20,FALSE,Export price swings.,Handbook ch.21,low,draft
+coal_extraction,Coal,Extraction,,Coal mining,external_constraints,0.15,FALSE,Tariffs and climate rules in export markets.,Handbook ch.15,low,draft
+coal_extraction,Coal,Extraction,,Coal mining,just_transition,0.15,FALSE,Mining communities depend on the industry.,Handbook ch.14,low,draft
+coal_extraction,Coal,Extraction,,Coal mining,land_permits_consent,0.10,FALSE,Mine permits.,Handbook ch.17,low,draft
+coal_extraction,Coal,Extraction,,Coal mining,high_capital_cost,0.10,FALSE,Mine capex.,Handbook ch.1,low,draft
+coal_refining,Coal,Refining,,Coke and coal processing,demand_creation,0.30,TRUE,Coke demand follows blast-furnace steel.,Handbook ch.2,low,draft
+coal_refining,Coal,Refining,,Coke and coal processing,import_price_competition,0.20,FALSE,Imported coke.,Handbook ch.8,low,draft
+coal_refining,Coal,Refining,,Coke and coal processing,land_permits_consent,0.20,FALSE,Air permits for coke ovens.,Handbook ch.17,low,draft
+coal_refining,Coal,Refining,,Coke and coal processing,high_capital_cost,0.15,FALSE,Coke battery rebuilds.,Handbook ch.1,low,draft
+coal_refining,Coal,Refining,,Coke and coal processing,state_capacity_workforce,0.15,FALSE,Workforce.,Handbook ch.16,low,draft
+coal_components,Coal,Components,,Coal-plant components (ash handling),demand_creation,0.40,TRUE,"Plants are retiring, so orders are maintenance only.",Handbook ch.19,low,draft
+coal_components,Coal,Components,,Coal-plant components (ash handling),state_capacity_workforce,0.20,FALSE,Shrinking supplier base.,Handbook ch.16,low,draft
+coal_components,Coal,Components,,Coal-plant components (ash handling),import_price_competition,0.20,FALSE,Imported parts.,Handbook ch.8,low,draft
+coal_components,Coal,Components,,Coal-plant components (ash handling),high_capital_cost,0.20,FALSE,Little new investment.,Handbook ch.1,low,draft
+coal_assembly,Coal,Assembly,,Coal-plant equipment (boilers and burners),demand_creation,0.40,TRUE,No new coal plants are being ordered.,Handbook ch.19,low,draft
+coal_assembly,Coal,Assembly,,Coal-plant equipment (boilers and burners),state_capacity_workforce,0.20,FALSE,Shrinking supplier base.,Handbook ch.16,low,draft
+coal_assembly,Coal,Assembly,,Coal-plant equipment (boilers and burners),import_price_competition,0.20,FALSE,Imported equipment.,Handbook ch.8,low,draft
+coal_assembly,Coal,Assembly,,Coal-plant equipment (boilers and burners),high_capital_cost,0.20,FALSE,Little new investment.,Handbook ch.1,low,draft
+coal_deployment,Coal,Deployment,,"Coal power and use, judged as a transition (playbook stage 6)",just_transition,0.30,TRUE,Workers and communities losing coal plants need transition support.,Handbook ch.14; GABRIEL stage 6,low,draft
+coal_deployment,Coal,Deployment,,"Coal power and use, judged as a transition (playbook stage 6)",incumbent_resistance,0.25,FALSE,Owners of coal plants face stranded assets.,Handbook ch.19,low,draft
+coal_deployment,Coal,Deployment,,"Coal power and use, judged as a transition (playbook stage 6)",market_design,0.20,FALSE,Retirement and reliability rules decide when plants close.,Handbook 10.6,low,draft
+coal_deployment,Coal,Deployment,,"Coal power and use, judged as a transition (playbook stage 6)",fiscal_sustainability,0.15,FALSE,Host communities lose tax revenue.,Handbook 14.8,low,draft
+coal_deployment,Coal,Deployment,,"Coal power and use, judged as a transition (playbook stage 6)",state_capacity_workforce,0.10,FALSE,Redeployment programmes need administrators.,Handbook ch.16,low,draft
+coal_recovery,Coal,Recovery,,Mine reclamation and coal-ash reuse (no HS6 products),end_of_life_circularity,0.35,TRUE,Coal ash and abandoned mines need reclamation.,Handbook ch.13,low,draft
+coal_recovery,Coal,Recovery,,Mine reclamation and coal-ash reuse (no HS6 products),just_transition,0.20,FALSE,Reclamation work for mining communities.,Handbook ch.14,low,draft
+coal_recovery,Coal,Recovery,,Mine reclamation and coal-ash reuse (no HS6 products),land_permits_consent,0.15,FALSE,Site remediation approvals.,Handbook ch.17,low,draft
+coal_recovery,Coal,Recovery,,Mine reclamation and coal-ash reuse (no HS6 products),fiscal_sustainability,0.15,FALSE,Reclamation bonding and funds.,Handbook 13.5,low,draft
+coal_recovery,Coal,Recovery,,Mine reclamation and coal-ash reuse (no HS6 products),high_capital_cost,0.15,FALSE,Remediation cost.,Handbook ch.1,low,draft
+geo_extraction,Geothermal,Extraction,,Geothermal resource development and exploration,public_data_gaps,0.30,TRUE,Subsurface resource data is missing; exploration risk is high.,Handbook 12.1,low,draft
+geo_extraction,Geothermal,Extraction,,Geothermal resource development and exploration,technology_performance_risk,0.25,FALSE,Enhanced geothermal is unproven at scale.,Handbook ch.3,low,draft
+geo_extraction,Geothermal,Extraction,,Geothermal resource development and exploration,land_permits_consent,0.25,FALSE,Federal leasing and drilling permits.,Handbook ch.17,low,draft
+geo_extraction,Geothermal,Extraction,,Geothermal resource development and exploration,high_capital_cost,0.20,FALSE,Exploration wells.,Handbook ch.1,low,draft
+geo_refining,Geothermal,Refining,,Minerals from geothermal brine (e.g. lithium),technology_performance_risk,0.30,TRUE,Direct lithium extraction from brine is unproven commercially.,Handbook ch.3,low,draft
+geo_refining,Geothermal,Refining,,Minerals from geothermal brine (e.g. lithium),high_capital_cost,0.25,FALSE,First plants.,Handbook ch.1,low,draft
+geo_refining,Geothermal,Refining,,Minerals from geothermal brine (e.g. lithium),price_volatility_forward_markets,0.25,FALSE,Lithium price cycles.,USAU-22,low,draft
+geo_refining,Geothermal,Refining,,Minerals from geothermal brine (e.g. lithium),land_permits_consent,0.20,FALSE,Permits.,Handbook ch.17,low,draft
+geo_components,Geothermal,Components,,Geothermal plant components and drilling tools,demand_creation,0.35,TRUE,"A small, lumpy market.",Handbook ch.2,low,draft
+geo_components,Geothermal,Components,,Geothermal plant components and drilling tools,state_capacity_workforce,0.25,FALSE,Drilling and plant workforce (shared with oil and gas).,Handbook ch.16,low,draft
+geo_components,Geothermal,Components,,Geothermal plant components and drilling tools,learning_curve_cost,0.20,FALSE,Scale.,Handbook ch.3,low,draft
+geo_components,Geothermal,Components,,Geothermal plant components and drilling tools,technology_performance_risk,0.20,FALSE,High-temperature tools.,Handbook ch.3,low,draft
+geo_assembly,Geothermal,Assembly,,"Geothermal power-plant equipment (turbines, ORC units)",demand_creation,0.35,TRUE,Few plant orders.,Handbook ch.2,low,draft
+geo_assembly,Geothermal,Assembly,,"Geothermal power-plant equipment (turbines, ORC units)",learning_curve_cost,0.20,FALSE,Scale.,Handbook ch.3,low,draft
+geo_assembly,Geothermal,Assembly,,"Geothermal power-plant equipment (turbines, ORC units)",high_capital_cost,0.15,FALSE,Manufacturing capacity.,Handbook ch.1,low,draft
+geo_assembly,Geothermal,Assembly,,"Geothermal power-plant equipment (turbines, ORC units)",state_capacity_workforce,0.15,FALSE,Workforce.,Handbook ch.16,low,draft
+geo_assembly,Geothermal,Assembly,,"Geothermal power-plant equipment (turbines, ORC units)",import_dependence,0.15,FALSE,Turbines largely imported.,Handbook ch.8,low,draft
+geo_deployment,Geothermal,Deployment,,"Geothermal power and heat, including drilling",technology_performance_risk,0.25,TRUE,Resource and drilling risk; enhanced geothermal is new.,Handbook ch.3,low,draft
+geo_deployment,Geothermal,Deployment,,"Geothermal power and heat, including drilling",land_permits_consent,0.25,FALSE,Federal leasing and permitting are slow.,Handbook ch.17,low,draft
+geo_deployment,Geothermal,Deployment,,"Geothermal power and heat, including drilling",high_capital_cost,0.20,FALSE,Drilling dominates cost.,Handbook ch.1,low,draft
+geo_deployment,Geothermal,Deployment,,"Geothermal power and heat, including drilling",insurance_risk_transfer,0.10,FALSE,No commercial cover for dry-well risk.,Handbook ch.1 (risk-sharing facilities),low,draft
+geo_deployment,Geothermal,Deployment,,"Geothermal power and heat, including drilling",demand_creation,0.10,FALSE,Offtake for firm clean power.,Handbook ch.2,low,draft
+geo_deployment,Geothermal,Deployment,,"Geothermal power and heat, including drilling",state_capacity_workforce,0.10,FALSE,Rigs and crews.,Handbook ch.16,low,draft
+geo_recovery,Geothermal,Recovery,,"Geothermal recovery (brine reinjection, site restoration)",end_of_life_circularity,0.40,TRUE,Brine and site management.,Handbook ch.13,low,draft
+geo_recovery,Geothermal,Recovery,,"Geothermal recovery (brine reinjection, site restoration)",technology_performance_risk,0.30,FALSE,Mineral recovery from spent brine.,Handbook ch.3,low,draft
+geo_recovery,Geothermal,Recovery,,"Geothermal recovery (brine reinjection, site restoration)",high_capital_cost,0.30,FALSE,Restoration cost.,Handbook ch.1,low,draft
+h2_extraction,Green Hydrogen,Extraction,,"Electrolyser mineral mining (platinum-group metals, nickel)",import_dependence,0.30,TRUE,PGM supply is concentrated in South Africa and Russia.,AIB strategic_position_tbl (world top ZAF 0.52),low,draft
+h2_extraction,Green Hydrogen,Extraction,,"Electrolyser mineral mining (platinum-group metals, nickel)",price_volatility_forward_markets,0.25,FALSE,PGM price swings.,Handbook ch.21,low,draft
+h2_extraction,Green Hydrogen,Extraction,,"Electrolyser mineral mining (platinum-group metals, nickel)",external_constraints,0.15,FALSE,Sanctions on Russian PGMs.,Handbook ch.15,low,draft
+h2_extraction,Green Hydrogen,Extraction,,"Electrolyser mineral mining (platinum-group metals, nickel)",land_permits_consent,0.15,FALSE,Mine permits.,Handbook ch.17,low,draft
+h2_extraction,Green Hydrogen,Extraction,,"Electrolyser mineral mining (platinum-group metals, nickel)",high_capital_cost,0.15,FALSE,Mine capex.,Handbook ch.1,low,draft
+h2_refining,Green Hydrogen,Refining,,PGM and catalyst refining,import_dependence,0.30,TRUE,Catalyst metals refined abroad.,Handbook ch.8,low,draft
+h2_refining,Green Hydrogen,Refining,,PGM and catalyst refining,technology_performance_risk,0.20,FALSE,Thrifting iridium in catalysts.,Handbook ch.3,low,draft
+h2_refining,Green Hydrogen,Refining,,PGM and catalyst refining,high_capital_cost,0.20,FALSE,Refining capacity.,Handbook ch.1,low,draft
+h2_refining,Green Hydrogen,Refining,,PGM and catalyst refining,price_volatility_forward_markets,0.15,FALSE,Metal price swings.,Handbook ch.21,low,draft
+h2_refining,Green Hydrogen,Refining,,PGM and catalyst refining,demand_creation,0.15,FALSE,Electrolyser orders.,Handbook ch.2,low,draft
+h2_components,Green Hydrogen,Components,,Electrolyser stacks,demand_creation,0.30,TRUE,Few firm electrolyser orders.,Handbook ch.2,low,draft
+h2_components,Green Hydrogen,Components,,Electrolyser stacks,learning_curve_cost,0.25,FALSE,Stack costs fall only with volume.,Handbook ch.3,low,draft
+h2_components,Green Hydrogen,Components,,Electrolyser stacks,technology_performance_risk,0.20,FALSE,Durability at scale.,Handbook ch.3,low,draft
+h2_components,Green Hydrogen,Components,,Electrolyser stacks,high_capital_cost,0.15,FALSE,Stack factories.,Handbook ch.1,low,draft
+h2_components,Green Hydrogen,Components,,Electrolyser stacks,import_price_competition,0.10,FALSE,Low-cost Chinese alkaline stacks.,AIB strategic_position_tbl (world top CHN 0.41),low,draft
+h2_assembly,Green Hydrogen,Assembly,,Electrolyser systems,demand_creation,0.30,TRUE,Few firm orders.,Handbook ch.2,low,draft
+h2_assembly,Green Hydrogen,Assembly,,Electrolyser systems,learning_curve_cost,0.25,FALSE,System costs fall only with volume.,Handbook ch.3,low,draft
+h2_assembly,Green Hydrogen,Assembly,,Electrolyser systems,import_price_competition,0.15,FALSE,Chinese systems set the price.,AIB strategic_position_tbl (world top CHN 0.41),low,draft
+h2_assembly,Green Hydrogen,Assembly,,Electrolyser systems,technology_performance_risk,0.15,FALSE,Integration and durability.,Handbook ch.3,low,draft
+h2_assembly,Green Hydrogen,Assembly,,Electrolyser systems,high_capital_cost,0.15,FALSE,Factories.,Handbook ch.1,low,draft
+h2_deployment,Green Hydrogen,Deployment,,Clean hydrogen production and use,demand_creation,0.25,TRUE,Offtakers will not pay the green premium without contracts.,JPAU-19 (Japan CfD as a comparator); Handbook ch.2,low,draft
+h2_deployment,Green Hydrogen,Deployment,,Clean hydrogen production and use,learning_curve_cost,0.20,FALSE,Clean hydrogen costs more than grey.,Handbook ch.3,low,draft
+h2_deployment,Green Hydrogen,Deployment,,Clean hydrogen production and use,pricing_externalities,0.15,FALSE,Grey hydrogen emissions are unpriced.,Handbook ch.4,low,draft
+h2_deployment,Green Hydrogen,Deployment,,Clean hydrogen production and use,network_coordination,0.15,FALSE,Pipelines and storage for hubs.,Handbook ch.10,low,draft
+h2_deployment,Green Hydrogen,Deployment,,Clean hydrogen production and use,high_capital_cost,0.15,FALSE,Capital-intensive projects.,Handbook ch.1,low,draft
+h2_deployment,Green Hydrogen,Deployment,,Clean hydrogen production and use,first_mover_coordination,0.10,FALSE,Producers and users must commit together.,Handbook ch.6,low,draft
+h2_recovery,Green Hydrogen,Recovery,,Stack and catalyst recycling,end_of_life_circularity,0.40,TRUE,Catalyst metals need recovery at end of life.,Handbook ch.13,low,draft
+h2_recovery,Green Hydrogen,Recovery,,Stack and catalyst recycling,technology_performance_risk,0.30,FALSE,Recovery routes.,Handbook ch.3,low,draft
+h2_recovery,Green Hydrogen,Recovery,,Stack and catalyst recycling,price_volatility_forward_markets,0.30,FALSE,Recovered-metal value.,Handbook ch.21,low,draft

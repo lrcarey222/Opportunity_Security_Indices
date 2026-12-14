@@ -1,0 +1,6 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+Scout Motors,,,,,,0.4,"South Carolina $200m loan to Scout, terms unpublished: about 35-45% grant-equivalent if 0% over about 20 years",,,
+Colorado Clean Energy Fund,,,,,,0.1,State capital for the Colorado green bank: counted at the below-market element of its lending (placeholder 10%),,,
+Wind project companies,,,,,,0.5,"Texas Chapter 313 wind agreements: lifetime benefit of all 213 active agreements, many signed before 2018; half assumed in the 2018-2025 window (verify)",,,
+"Solar, storage and other non-wind",Solar|Deployment:0.7;Batteries|Deployment:0.3,,,,,,,,,Texas Chapter 313 solar and storage agreements (not wind)
+ethane|cracker,Gas|Refining,,,,,,,,,Petrochemical (ethane cracker) incentives: fossil

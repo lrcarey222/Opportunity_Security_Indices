@@ -1,0 +1,12 @@
+parameter,original_value,verdict,corrected_value,note
+avoided_t_per_kwh_ev,0.60 (0.30-0.85),confirmed,,"ICCT Jul-2024 inputs re-read from the primary PDF (Tables 1 and 3, 161/116 g/kWh, 195k/209k mi); calc reproduces 0.547/0.665/0.618; rebuild implies a 71-74% SUV cut vs ICCT 77%, so the value is conservative"
+avoided_t_per_kwh_ev_lfp_pack,0.75 (0.45-0.90),confirmed,,"Arithmetic reproduces (0.761/0.893; unchanged at 0.31 kWh/mi). Holds lifetime miles fixed for a shorter-range vehicle; use only if the model maps LFP EV GWh to more, smaller-pack vehicles, never on top of 0.60"
+avoided_t_per_kwh_storage,0.10 (-0.20 to 0.45),corrected,"0.10 (low -0.40, or relabel the low as 2030s price-only dispatch and drop H&A as the tail source)","H&A is cited as setting the negative tail but gives -0.39 to -1.53 t/kWh over 15 yr on the note's own arithmetic; its range is unconfirmed in a primary source. SGIP 9.8 is confirmed by two secondary sources but is behind-the-meter storage; WattTime is solar-paired; central is judgement"
+ev_share_of_lfp_cells,0.33 (0.10-0.58),confirmed,,"Recomputed from battery_chain.yml: 0.278 (2030) and 0.379 (2035). This is the share of US demand, not of US-built cells. Weighted LFP range should be -0.15 to 0.68, not -0.05 to 0.65"
+ev_share_of_nmc_cells,0.965 (0.947-0.980),confirmed,,"Recomputed: 0.967 / 0.964 with a 0.05 non-LFP storage share"
+lost_share_1yr,0.35 EV / 0.15 storage,unverifiable,,"Judgement. Cox Q3-to-Q4 2025 drop includes pull-forward before the 30-Sep-2025 credit expiry, so it overstates loss (snippet only). Solar analogue internally inconsistent: SEIA 22.5 GWdc in 2023 (+77%) implies ~12.7 GWdc in 2022, not 11.8; -31% unconfirmed"
+lost_share_3yr,0.55 EV / 0.40 storage,unverifiable,,"Pure judgement; no empirical analogue; plausible direction (loss rises with cutoff length)"
+effective_forgone_share,EV 0.39/0.63; storage 0.21/0.50,confirmed,,"Arithmetic reproduces 0.393/0.625/0.207/0.500; inherits the judgement in lost shares; undiscounted delay penalty"
+global_diffusion_factor_us_lfp,0 (0-0.1),unverifiable,,"Judgement; reasonable for mature China-scale LFP; keep as a note only"
+stage_attribution (check),,corrected,"Attribute avoided emissions to delivered cell GWh only","Do not credit cathode/pCAM/anode/lithium plants separately; the note implies but does not state this"
+rhodium_taf_numbers (check),none,confirmed,,"Rhodium/TAF appear only in method and licence text; no TAF numbers"

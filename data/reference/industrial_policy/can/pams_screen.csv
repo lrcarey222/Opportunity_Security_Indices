@@ -1,0 +1,132 @@
+policy_id,decision,record_id,reason
+8,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+23,excluded,,"Strategy, plan, roadmap or budget implemented through instruments recorded elsewhere"
+415,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+530,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+535,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+540,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+546,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+622,programme,CAN-CCA-CLEAN-ENERGY,
+680,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+855,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+1133,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+1179,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+1337,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+1409,excluded,,"Strategy, plan, roadmap or budget implemented through instruments recorded elsewhere"
+1456,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+1503,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+1505,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+1786,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+1792,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+1817,programme,CAN-ZEVIP,
+1855,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+1976,programme,CAN-ZEV-MANDATES,
+2045,programme,CAN-CCA-CLEAN-ENERGY,
+2789,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+2903,programme,CAN-PROVINCIAL-RPS,
+2904,programme,CAN-PROVINCIAL-RPS,
+3564,programme,CAN-PROVINCIAL-RPS,
+3565,programme,CAN-PROVINCIAL-RPS,
+3886,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+3891,programme,CAN-IZEV,
+3892,excluded,,"Strategy, plan, roadmap or budget implemented through instruments recorded elsewhere"
+3893,programme,CAN-CARBON-PRICING,
+3896,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+3897,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+4458,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+4459,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+4600,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+4603,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+4823,programme,CAN-ZEVIP,
+4824,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+4825,programme,CAN-ZEVIP,
+4870,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+4871,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+4873,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+5013,programme,CAN-IZEV,
+5030,programme,CAN-ZEVIP,
+5044,excluded,,"Reporting rule or general drilling, safety or mining regulation"
+5046,programme,CAN-METHANE,
+5047,excluded,,"Reporting rule or general drilling, safety or mining regulation"
+5141,excluded,,"Reporting rule or general drilling, safety or mining regulation"
+5154,programme,CAN-METHANE,
+5283,programme,CAN-METHANE,
+5395,programme,CAN-COAL-PHASEOUT,
+5396,excluded,,Carbon capture and storage; not one of the 11 technologies
+5420,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+5487,programme,CAN-METHANE,
+5862,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+5863,programme,CAN-CIB,
+5867,programme,CAN-CIB,
+5870,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+5874,programme,CAN-NRCAN-RDD,
+5917,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+5918,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+5960,programme,CAN-ZEVIP,
+5961,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+5962,programme,CAN-QUEBEC-BATTERY-MINERALS,
+5963,programme,CAN-PIPELINE-SUPPORT,
+5964,programme,CAN-SMR-SUPPORT,
+5977,programme,CAN-CIB,
+5997,excluded,,"Strategy, plan, roadmap or budget implemented through instruments recorded elsewhere"
+6049,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+6187,programme,CAN-ZEVIP,
+6190,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+6287,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+6323,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+6461,programme,CAN-SIF-EV-SUPPLY-CHAIN,
+6463,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+6525,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+6541,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+6543,programme,CAN-ALUMINIUM-SUPPORT,
+6655,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+6666,programme,CAN-NRCAN-RDD,
+6722,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+7096,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+7159,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+7160,programme,CAN-METHANE,
+7165,programme,CAN-ALBERTA-TIER,
+7257,programme,CAN-CRITICAL-MINERALS-PROGRAMS,
+7348,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+7691,excluded,,Carbon capture and storage; not one of the 11 technologies
+7711,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+7767,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+7847,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+7963,programme,CAN-CTM-ITC,
+7965,programme,CAN-CANADA-GROWTH-FUND,
+8200,excluded,,"Strategy, plan, roadmap or budget implemented through instruments recorded elsewhere"
+8268,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+8280,excluded,,Carbon capture and storage; not one of the 11 technologies
+8287,excluded,,"Reporting rule or general drilling, safety or mining regulation"
+8331,excluded,,"Strategy, plan, roadmap or budget implemented through instruments recorded elsewhere"
+8415,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8558,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8568,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8590,programme,CAN-CLEANBC-INDUSTRY-FUND,
+8597,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8917,programme,CAN-METHANE,
+9374,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+9529,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+9637,programme,CAN-CLEAN-TECH-ITC,
+9875,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+10000,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+10176,excluded,,"Strategy, plan, roadmap or budget implemented through instruments recorded elsewhere"
+11076,excluded,,"Energy-efficiency, building, appliance or heating measure; demand-side, not a supply-chain or deployment instrument for these cells"
+11159,programme,CAN-SUSTAINABLE-JOBS,
+11161,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+11164,programme,CAN-SMR-SUPPORT,
+11342,programme,CAN-ONTARIO-BILL5,
+11387,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+11452,programme,CAN-SMR-SUPPORT,
+11550,programme,CAN-ZEVIP,
+11578,programme,CAN-CIB,
+11580,programme,CAN-PROVINCIAL-H2,
+11587,excluded,,"General, small, ended or dissolved programme (Low Carbon Economy Fund streams, Indigenous Leadership Fund, Halifax transit, rural and remote diesel replacement, SDTC (dissolved 2025), women in cleantech, Saskatchewan generation partners, Impact Canada, BC ICE Fund, Green Municipal Fund, Ontario FIT (closed 2017), smart meters, codes and standards, Green Levy, old programmes; verify)"
+11783,programme,CAN-CIB,
+11784,programme,CAN-PROVINCIAL-H2,
+11796,programme,CAN-ZEVIP,
+11799,programme,CAN-ZETF,
+12085,programme,CAN-BC-MAJOR-PROJECTS,
+12164,excluded,,"Strategy, plan, roadmap or budget implemented through instruments recorded elsewhere"
+12165,excluded,,"Strategy, plan, roadmap or budget implemented through instruments recorded elsewhere"
+12370,excluded,,"Strategy, plan, roadmap or budget implemented through instruments recorded elsewhere"

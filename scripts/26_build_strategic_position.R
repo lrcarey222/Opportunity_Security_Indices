@@ -63,7 +63,8 @@ for (f in c(
   "R/utils/variable_stage_evidence.R", "R/indices/build_indices.R", "R/indices/build_policy_index.R",
   "R/categories/policy/cat_policy_index.R",
   "R/strategic_position/sp_helpers.R", "R/strategic_position/competitive_position.R",
-  "R/strategic_position/import_exposure.R", "R/strategic_position/strategic_need.R",
+  "R/strategic_position/innovation_position.R",
+  "R/strategic_position/import_exposure.R", "R/strategic_position/current_trade.R", "R/strategic_position/strategic_need.R",
   "R/strategic_position/policy_priority.R", "R/strategic_position/alignment.R",
   "R/strategic_position/supply_structure.R", "R/strategic_position/posture_nodes.R",
   "R/strategic_position/posture_engine.R", "R/strategic_position/posture_inputs.R",
@@ -75,6 +76,8 @@ for (f in c(
   "R/strategic_position/industrial_opportunity.R", "R/strategic_position/supply_chain_need.R",
   "R/strategic_position/pathway.R", "R/strategic_position/strategic_value.R", "R/strategic_position/decision_engine.R",
   "R/strategic_position/yard_rollup.R", "R/strategic_position/sp_diag_choice.R",
+  "R/strategic_position/ownership.R", "R/strategic_position/embedded_need.R", "R/strategic_position/export_controls.R",
+  "R/strategic_position/value_at_risk.R", "R/strategic_position/entrepot.R",
   "R/categories/investment/investment_momentum.R"
 )) source(file.path(repo_root, f))
 
@@ -107,8 +110,32 @@ policy_outputs <- read_required(file.path(processed_dir, "policy_outputs.rds"), 
 nipo_cells <- read_required(file.path(processed_dir, "nipo_stage_cells_tbl.rds"), "run scripts/11_build_nipo_stage_policy.R.")
 nipo_country <- read_required(file.path(processed_dir, "nipo_stage_country_tbl.rds"), "run scripts/11_build_nipo_stage_policy.R.")
 import_exposure <- read_required(file.path(processed_dir, "import_exposure_tbl.rds"), "run scripts/15_build_partner_themes.R.")
+# Current trade (config current_trade; OPSI_CURRENT_TRADE_WEIGHT overrides the weight): the importer's latest
+# 12 months of its own monthly reports blended into the base-year import exposure (ctm_blend_exposure()).
+ct_cfg <- sp_cfg$current_trade
+ct_weight <- Sys.getenv("OPSI_CURRENT_TRADE_WEIGHT", "")
+ct_weight <- if (nzchar(ct_weight)) as.numeric(ct_weight) else if (isTRUE(ct_cfg$enabled)) as.numeric(ct_cfg$weight %||% 0) else 0
+if (is.na(ct_weight)) stop("OPSI_CURRENT_TRADE_WEIGHT must be a number in [0, 1].")
+ct_files <- file.path(processed_dir, c("current_import_exposure_tbl.rds", "current_supplier_panel_tbl.rds", "current_trade_dyads_tbl.rds"))
+if (ct_weight > 0 && !all(file.exists(ct_files))) {
+  warning("current_trade is on but ", paste(basename(ct_files[!file.exists(ct_files)]), collapse = ", "),
+          " not found (run scripts/37 and scripts/38_build_current_import_exposure.R): using the base-year trade only.",
+          call. = FALSE, immediate. = TRUE)
+  ct_weight <- 0
+}
+if (ct_weight > 0) {
+  current_exposure <- readRDS(ct_files[1])
+  import_exposure <- ctm_blend_exposure(import_exposure, current_exposure, weight = ct_weight)
+  message("Current trade: ", sum(import_exposure$exposure_basis == "blend"), " importer x cells blended at weight ", ct_weight,
+          " (", length(unique(import_exposure$importer_iso[import_exposure$exposure_basis == "blend"])), " importers); ",
+          sum(import_exposure$exposure_basis == "current_only"), " observed only now.")
+  rm(current_exposure)
+}
 geo_alignment <- read_required(file.path(processed_dir, "geo_alignment_tbl.rds"), "run scripts/12_build_geopolitical_alignment.R.")
 major_supplier_shares <- read_required(file.path(processed_dir, "major_supplier_shares_tbl.rds"), "run scripts/10_build_themes.R.")
+# One mineral basket per group of technologies that draw on the same minerals (config
+# strategic_posture$mineral_shared_baskets; NEIS 2026-12-10).
+major_supplier_shares <- sp_shared_mineral_baskets(major_supplier_shares, sp_cfg$strategic_posture$mineral_shared_baskets)
 tech_ghg <- read_required(file.path(processed_dir, "tech_ghg_tbl.rds"), "run scripts/10_build_themes.R.")
 evidence <- vse_read_check(utils::read.csv(
   file.path(repo_root, "data", "reference", "index_variable_stage_evidence.csv"),
@@ -224,11 +251,48 @@ if (file.exists(monthly_path)) {
 }
 
 # ---- Step 1: the three dimensions ------------------------------------------------------------------
-cp <- sp_competitive_position(eo_contrib_cp, es_contrib, sp_cfg$competitive_position, techs = techs)
+# Innovation evidence (pillar INN; scripts/29). Without its file, families that read INN are dropped
+# with a warning, so the run still matches the configuration minus innovation.
+innovation_theme_path <- file.path(outputs_dir, "innovation", "innovation_theme.csv")
+inn_contrib <- NULL
+inn_families <- names(Filter(function(f) any(vapply(f$variables, function(v) identical(v$pillar, "INN"), logical(1))),
+                             sp_cfg$competitive_position$families))
+if (length(inn_families)) {
+  if (file.exists(innovation_theme_path)) {
+    inn_stages <- unique(unlist(lapply(sp_cfg$competitive_position$families[inn_families], `[[`, "stages")))
+    inn_contrib <- sp_innovation_contrib(
+      utils::read.csv(innovation_theme_path, stringsAsFactors = FALSE, na.strings = ""), inn_stages, techs = techs)
+  } else {
+    warning(innovation_theme_path, " not found (run scripts/29_build_innovation_position.R): dropping Competitive ",
+            "Position famil", if (length(inn_families) > 1) "ies " else "y ", paste(inn_families, collapse = ", "), ".")
+    sp_cfg$competitive_position$families[inn_families] <- NULL
+  }
+}
+cp <- sp_competitive_position(eo_contrib_cp, es_contrib, sp_cfg$competitive_position, techs = techs, inn_contrib = inn_contrib)
 cp_families <- names(sp_cfg$competitive_position$families)
 cp_structural <- cp$cells
 if (!is.null(tm)) {
   cp$cells <- sp_cp_blend_momentum(cp$cells, tm$cells, country_name_to_iso3, cp_families, weight = tm_cfg$momentum_weight)
+}
+# Transit hubs (config strategic_posture$entrepot; NEIS 2026-12-10, GC_011): a supplier with no measured production
+# of a raw material it ships is re-attributed to its own import origins (R/strategic_position/entrepot.R), so need
+# and the posture read the producers behind a hub, not the hub.
+ent_cfg <- sp_cfg$strategic_posture$entrepot %||% list()
+entrepot_tbl <- NULL
+if (isTRUE(ent_cfg$enabled)) {
+  ent_pairs <- sp_coercive_pairs(geo_alignment, unlist(sp_cfg$strategic_posture$coercive_powers),
+                                 opposite_bloc = !isFALSE(sp_cfg$strategic_posture$coercive_opposite_bloc)) %>%
+    sp_nonaligned_trust(sp_cfg$strategic_posture$nonaligned_trust %||% "bloc")
+  ent_producers <- sp_entrepot_producers(major_supplier_shares, unlist(ent_cfg$production_measures %||% SP_ENTREPOT_PRODUCTION_MEASURES),
+                                         min_coverage = ent_cfg$min_coverage %||% 0.9, stages = unlist(ent_cfg$stages %||% "Extraction"))
+  ent <- sp_entrepot_reattribute(import_exposure, read_required(file.path(processed_dir, "import_partner_cells_tbl.rds"), "run scripts/15."),
+                                 ent_producers, geo_alignment, coercive_pairs = ent_pairs, min_share = ent_cfg$min_share %||% 0.25)
+  import_exposure <- ent$exposure
+  entrepot_tbl <- ent$hubs
+  utils::write.csv(entrepot_tbl, file.path(diagnostics_dir, "entrepot_reattribution.csv"), row.names = FALSE)
+  message("Entrepots: ", nrow(entrepot_tbl), " hub suppliers in ", nrow(dplyr::distinct(entrepot_tbl, .data$importer_iso, .data$tech, .data$supply_chain)),
+          " importer x cells (", sum(entrepot_tbl$status == "reattributed"), " re-attributed to the hub's origins).")
+  rm(ent, ent_pairs, ent_producers)
 }
 sn <- sp_strategic_need(es_contrib, import_exposure, sp_cfg$strategic_need, techs = techs, geo_alignment = geo_alignment)
 pams_cfg <- sp_cfg$policy_priority$pams
@@ -275,6 +339,12 @@ strategic_position_tbl <- grid %>%
   sp_alignment(sp_cfg$alignment) %>%
   dplyr::left_join(legacy_si, by = c("Country", "tech", "supply_chain")) %>%
   dplyr::left_join(cat_context, by = "Country")
+if ("entrepot_status" %in% names(import_exposure)) {
+  strategic_position_tbl <- strategic_position_tbl %>%
+    dplyr::left_join(import_exposure %>% dplyr::filter(!is.na(.data$entrepot_status)) %>%
+                       dplyr::select(iso3 = "importer_iso", "tech", "supply_chain", "entrepot_hubs", "entrepot_share", "entrepot_status"),
+                     by = c("iso3", "tech", "supply_chain"))
+}
 
 # Trade evidence fields: the benchmark period and values, and the momentum signal with its quality.
 strategic_position_tbl$trade_benchmark_period <- trade_benchmark_period
@@ -308,8 +378,68 @@ coercive_pairs <- sp_coercive_pairs(geo_alignment, unlist(post_cfg$coercive_powe
                                     opposite_bloc = !isFALSE(post_cfg$coercive_opposite_bloc)) %>%
   sp_nonaligned_trust(post_cfg$nonaligned_trust %||% "bloc")
 measure_priority <- lapply(post_cfg$supply_measure_priority, function(v) as.character(unlist(v)))
-supply <- sp_supply_structure(major_supplier_shares, coercive_pairs, post_cfg$mineral_min_demand_share,
+supply <- sp_supply_structure(major_supplier_shares, coercive_pairs, post_cfg$mineral_min_demand_share, complete_share_min = post_cfg$supply_listing_complete_share,
                               measure_priority = measure_priority, techs = techs)
+# Ownership (config strategic_posture$ownership, R/strategic_position/ownership.R): who controls supply
+# decides the coercion and trusted-supply shares; home_share stays where plants sit.
+own_cfg <- post_cfg$ownership %||% list()
+owner_register <- NULL
+if (isTRUE(own_cfg$enabled)) {
+  owner_rows <- read_ref(own_cfg$register)
+  # Rows derived from CM-FDI for foreign-built hosts (ownership$cm_fdi); curated rows win.
+  fdi_cfg <- own_cfg$cm_fdi %||% list()
+  fdi_path <- file.path(raw_data_path, "cm_fdi_projects.csv")
+  if (isTRUE(fdi_cfg$enabled)) {
+    if (file.exists(fdi_path)) {
+      fdi_raw <- utils::read.csv(fdi_path, check.names = FALSE, fileEncoding = "UTF-8-BOM", colClasses = "character")
+      fdi_rows <- sp_owner_from_cm_fdi(
+        data.frame(host_iso3 = country_name_to_iso3(fdi_raw[["Destination Country"]]),
+                   owner_iso3 = country_name_to_iso3(fdi_raw[["Company Country (HQ)"]]),
+                   technology = fdi_raw[["Technology"]], activity = fdi_raw[["Industry activity"]],
+                   status = fdi_raw[["Project Status"]], capex_usd_m = fdi_raw[["Capital Investment (US$m)"]], stringsAsFactors = FALSE),
+        hosts = unlist(fdi_cfg$hosts), tech_map = fdi_cfg$tech_map, stage = fdi_cfg$stage %||% "Assembly",
+        statuses = unlist(fdi_cfg$statuses %||% c("Completed", "Operational")),
+        min_host_capex_usd_m = fdi_cfg$min_host_capex_usd_m %||% 500,
+        evidence_confidence = fdi_cfg$evidence_confidence %||% "moderate"
+      )
+      n_cur <- nrow(owner_rows)
+      owner_rows <- sp_owner_combine(owner_rows, fdi_rows)
+      message("Ownership: ", nrow(fdi_rows), " rows derived from CM-FDI, ", nrow(owner_rows) - n_cur, " kept (curated rows win).")
+      rm(fdi_raw, fdi_rows)
+    } else {
+      warning("cm_fdi_projects.csv not found: ownership uses the curated register only.")
+    }
+  }
+  owner_register <- sp_owner_read_check(owner_rows, own_cfg$min_confidence %||% "moderate")
+  supply_ctrl <- sp_supply_structure(sp_owner_control_shares(major_supplier_shares, owner_register), coercive_pairs,
+                                     post_cfg$mineral_min_demand_share, complete_share_min = post_cfg$supply_listing_complete_share, measure_priority = measure_priority, techs = techs)
+  supply <- sp_supply_merge_control(supply, supply_ctrl)
+  rm(supply_ctrl)
+  message("Ownership: ", nrow(owner_register), " register rows applied; ", sum(supply$cells$owner_adjusted %in% TRUE),
+          " country x cell rows read control, not location.")
+}
+# Embedded exposure (config strategic_posture$embedded_need, R/strategic_position/embedded_need.R).
+emb_cfg <- post_cfg$embedded_need %||% list()
+embedded <- if (isTRUE(emb_cfg$enabled)) {
+  sp_embedded_exposure(supply$cells, capacity_shares, sp_embedded_consumers(emb_cfg$consumers), emb_cfg$min_consumer_share %||% 0.005,
+                       capacity_alias = emb_cfg$capacity_alias)
+} else NULL
+# Export controls in use (config strategic_posture$export_controls, R/strategic_position/export_controls.R).
+ec_cfg <- post_cfg$export_controls %||% list()
+ec_layers <- NULL
+if (isTRUE(ec_cfg$enabled)) {
+  if (file.exists(file.path(repo_root, ec_cfg$ledger))) {
+    ec_ledger <- sp_export_controls_read_check(read_ref(ec_cfg$ledger), ec_cfg$min_confidence %||% "moderate")
+    ec_as_of <- as.Date(ec_cfg$as_of %||% Sys.Date())
+    ec_horizon <- seq(ec_as_of, by = paste(ec_cfg$horizon_years %||% 3, "years"), length.out = 2)[2]
+    ec_layers <- sp_export_control_layers(ec_ledger, ec_as_of, ec_horizon)
+    message("Export controls: ", length(unique(ec_ledger$measure_id)), " measures, ", nrow(ec_layers), " controller x node rows (as of ",
+            ec_as_of, ", horizon ", ec_horizon, ").")
+  } else {
+    warning("Export-control ledger not found (", ec_cfg$ledger, "): export controls are off for this run.")
+    post_cfg$export_controls$enabled <- FALSE
+  }
+}
 premium <- if (file.exists(cost_raw_path)) {
   sp_cost_premium(utils::read.csv(cost_raw_path, check.names = FALSE), sp_cost_region_map(EU27_ISO3))
 } else {
@@ -350,6 +480,31 @@ posture_inputs <- sp_posture_inputs(
 # The Secure routes each node may take (config/security_route_rules.csv), checked against the nodes.
 sr_rules <- sr_read_check(read_ref(post_cfg$security_routes$rules_table), pn_resolve(node_attributes, yf_components, iso3 = countries$iso3[1]))
 posture_inputs <- sp_attach_security_rules(posture_inputs, sr_rules)
+if (!is.null(embedded)) {
+  posture_inputs <- posture_inputs %>%
+    dplyr::select(-dplyr::any_of(SP_EMBEDDED_COLUMNS)) %>%
+    dplyr::left_join(embedded, by = c("iso3", "tech", "supply_chain"))
+}
+if (isTRUE(post_cfg$export_controls$enabled)) posture_inputs <- sp_attach_export_controls(posture_inputs, ec_layers)
+# Value at risk (config strategic_posture$value_at_risk, R/strategic_position/value_at_risk.R): output of the
+# dependent nodes = 2022-24 mean exports of their baskets (the structural trade benchmark).
+var_cfg <- post_cfg$value_at_risk %||% list()
+if (isTRUE(var_cfg$enabled)) {
+  if (is.null(trade_bench)) {
+    warning("Value at risk needs the trade benchmark (comtrade_benchmark_annual.csv): it is off for this run.")
+    post_cfg$value_at_risk$in_test1 <- FALSE
+  } else {
+    var_output <- trade_bench %>%
+      dplyr::transmute(iso3 = .data$reporter_iso, .data$tech, .data$supply_chain, output_usd = .data$bench_exports) %>%
+      dplyr::filter(!is.na(.data$output_usd))
+    var_gdp <- coalition %>% dplyr::filter(!is.na(.data$iso3)) %>% dplyr::distinct(.data$iso3, .keep_all = TRUE) %>%
+      dplyr::select("iso3", "gdp_usd")
+    posture_inputs <- sp_value_at_risk(posture_inputs, var_output, var_gdp, sp_var_dependents(var_cfg$dependents),
+                                       var_cfg, months = post_cfg$months)
+    message("Value at risk: ", sum(posture_inputs$var_strategic %in% TRUE & posture_inputs$layer_id == "stage"),
+            " country x node cells pass the threshold at six months.")
+  }
+}
 posture <- sp_strategic_posture(posture_inputs, post_cfg)
 # imports_usd and import_hhi stay as Strategic Need reports them on the cell table; layers carry the
 # posture's own (which differ at Deployment).
@@ -363,7 +518,10 @@ carry <- c("layer_label", "critical_function", "home_share", "home_share_exposur
            # the pathway test's feasibility leg, the prize's maturity context and the Secure-engine
            # node attributes the drawer shows under NEED
            "feas_pct", "maturity", "leap_candidate", "market_outlook", "substitutability", "reconstitution_time",
-           "qualification_time", "stockpile", "systemic_essentiality", "dual_use", "digitally_active")
+           "qualification_time", "stockpile", "systemic_essentiality", "dual_use", "digitally_active",
+           # embedded exposure and export controls in use (2026-12-01)
+           SP_EMBEDDED_COLUMNS, "ec_layers_now", "ec_layers_horizon", "ec_measures_now", "ec_layers_any_now", "ec_any_controller",
+           SP_VAR_COLUMNS)
 layer_carry <- c(carry, "import_hhi", "imports_usd")
 posture_all <- posture %>%
   dplyr::left_join(posture_inputs %>% dplyr::select("iso3", "tech", "supply_chain", "layer_id", dplyr::any_of(layer_carry)),
@@ -412,6 +570,7 @@ rm(legacy_q)
 
 # NEED: supply_chain_need at the producing stages (four families where trusted alternatives are
 # observed widely enough); deployment_need at Deployment & Use (scripts/95).
+strategic_position_tbl <- sp_embedded_need_family(strategic_position_tbl)
 strategic_position_tbl <- sp_supply_chain_need(strategic_position_tbl, dec_cfg)
 sn_trusted_coverage <- mean(!is.na(strategic_position_tbl$sn_trusted_alternatives[
   strategic_position_tbl$supply_chain != "Deployment" & !is.na(strategic_position_tbl$strategic_need_percentile)]))
@@ -483,19 +642,45 @@ rm(yards)
 aib_dir <- file.path(outputs_dir, "aib")
 aib_files <- file.path(aib_dir, c("aib_inputs.rds", "aib_strategic.rds", "aib_results.rds"))
 aib_cells <- NULL
-allied <- unique(c(coalition_members, unlist(post_cfg$treat_as_allied %||% character())))
+# the one allied set (2026-11-25): the coalition tiers plus config/aib_strategic_layer.yml allied.treat_as_allied,
+# the same list scripts/32, 87 and 91 read, so the division table and the posture header agree
+treat_as_allied <- toupper(unlist(yaml::read_yaml(file.path(repo_root, "config", "aib_strategic_layer.yml"))$allied$treat_as_allied))
+allied <- unique(c(coalition_members, unlist(post_cfg$treat_as_allied %||% character()), treat_as_allied))
 if (all(file.exists(aib_files))) {
   aib_nodes <- readRDS(aib_files[1])$nodes
   aib_st <- readRDS(aib_files[2])
   aib_res <- readRDS(aib_files[3])
   aib_cells <- sp_aib_cell_capability(aib_nodes, aib_st$evidence, aib_res$quality, aib_res$leave_one_out, techs = techs)
+  if (length(setdiff(treat_as_allied, aib_st$allied))) {
+    warning("The AIB run in ", aib_dir, " leaves out ", paste(setdiff(treat_as_allied, aib_st$allied), collapse = ", "),
+            " (treat_as_allied): rerun scripts/32-33 with config/aib.yml demand_scope include_treat_as_allied.")
+  }
   allied <- unique(c(allied, aib_st$allied))
   rm(aib_nodes, aib_res)
 } else {
   warning("AIB outputs not found in ", aib_dir, " (scripts/31-33): partner capability falls back to world supply shares everywhere.")
 }
 capability <- sp_cell_capability(supply$cells, aib_cells)
-compat_path <- file.path(processed_dir, "partner_compat_cells_tbl.rds")
+# Current trade for partner recommendations: the Atlas export shares moved by the change in each exporter's
+# share of supply into the monthly-reporting importers (ctm_update_export_shares()); capability only, the
+# posture and opportunity axis keep the structural supply.
+ct_partners <- ct_weight > 0 && !isFALSE(ct_cfg$partner_recs)
+if (ct_partners) {
+  mss_now <- ctm_update_export_shares(major_supplier_shares, readRDS(ct_files[2]), weight = ct_weight,
+                                      min_importers = ct_cfg$supplier_min_importers %||% 10L,
+                                      min_panel_usd = ct_cfg$supplier_min_panel_usd %||% 1e8)
+  supply_now <- sp_supply_structure(mss_now, coercive_pairs, post_cfg$mineral_min_demand_share, complete_share_min = post_cfg$supply_listing_complete_share,
+                                    measure_priority = measure_priority, techs = techs)
+  capability <- sp_cell_capability(supply_now$cells, aib_cells)
+  message("Current trade: supplier shares moved in ", length(unique(paste(mss_now$tech, mss_now$supply_chain)[mss_now$share_basis %in% "atlas_current"])),
+          " tech x stage cells for partner capability.")
+  rm(mss_now, supply_now)
+}
+# A host's capacity owned by a coercive power is not a trusted alternative (ownership.R).
+if (!is.null(owner_register) && !isFALSE(own_cfg$discount_partner_capability)) {
+  capability <- sp_owner_discount_capability(capability, owner_register, unlist(post_cfg$coercive_powers))
+}
+compat_path <-file.path(processed_dir, "partner_compat_cells_tbl.rds")
 fs_path <- file.path(processed_dir, "partner_friendshore_tbl.rds")
 if (file.exists(fs_path) && (!file.exists(compat_path) || file.mtime(compat_path) < file.mtime(fs_path))) {
   fs <- readRDS(fs_path)
@@ -526,6 +711,20 @@ if (file.exists(dyad_path) && (!file.exists(imp_path) || file.mtime(imp_path) < 
   invisible(gc())
 }
 import_partners <- if (file.exists(imp_path)) readRDS(imp_path) else NULL
+if (ct_partners && !is.null(import_partners)) {
+  t12 <- readRDS(ct_files[3])
+  t12 <- t12[t12$flow_direction == "import", , drop = FALSE]
+  t12$code6 <- stringr::str_pad(t12$cmd_code, 6, side = "left", pad = "0")
+  codes6 <- unique(trade_codes[, c("tech", "supply_chain", "code6")])
+  codes6$tech[codes6$tech == "Natural Gas"] <- "Gas"
+  imp_now <- dplyr::inner_join(t12[c("reporter_iso", "partner_iso", "code6", "primary_value")], codes6, by = "code6",
+                               relationship = "many-to-many") %>%
+    dplyr::group_by(.data$reporter_iso, .data$partner_iso, .data$tech, .data$supply_chain) %>%
+    dplyr::summarise(imports_usd = sum(.data$primary_value, na.rm = TRUE), .groups = "drop")
+  import_partners <- ctm_blend_import_partners(import_partners, imp_now, weight = ct_weight)
+  message("Current trade: import partners blended for ", length(unique(imp_now$reporter_iso)), " reporters.")
+  rm(t12, imp_now)
+}
 # Partner recommendations for Compete . Partner cells and for Secure cells whose mitigation relies on
 # trusted foreign capacity (delivery allied, mixed or diversified_global).
 partner_cells <- strategic_position_tbl %>%
@@ -574,6 +773,15 @@ layers_tbl <- sp_policy_design(layers_tbl, design_tables$design, design_tables$d
 
 stopifnot(!anyDuplicated(strategic_position_tbl[, c("Country", "tech", "supply_chain")]))
 assert_supply_chain_stages(strategic_position_tbl$supply_chain, label = "strategic_position_tbl")
+
+# Current-trade trace: which cells blend the latest 12 months, as of when, and where China's share moved.
+if (ct_weight > 0) {
+  ct_flags <- ctm_trade_flags(import_exposure, min_move = ct_cfg$flag_min_move %||% 0.10,
+                              min_imports_usd = ct_cfg$flag_min_imports_usd %||% 1e8)
+  strategic_position_tbl <- dplyr::left_join(strategic_position_tbl, ct_flags, by = c("iso3", "tech", "supply_chain"))
+  message("Current trade flags: ", sum(strategic_position_tbl$current_trade_flag %in% "china_up"), " china_up, ",
+          sum(strategic_position_tbl$current_trade_flag %in% "china_down"), " china_down.")
+}
 
 # Compatibility view: the three-stage roll-up of the headline columns.
 strategic_position_legacy_tbl <- sp_legacy_rollup(
@@ -853,10 +1061,10 @@ perturb <- list(
   resilience_alternatives_0.6 = function(cfg) { cfg$security_routes$resilience$trusted_alternative_max <- 0.6; cfg }
 )
 cells_in <- posture_inputs %>% dplyr::filter(.data$layer_id == "stage")
-inp_tbl <- sp_choice_inputs(tbl, dec_cfg)
+inp_tbl <- sp_choice_apply_stored_leeway(tbl, sp_choice_inputs(tbl, dec_cfg), th)
 nonsecure_choice <- sp_choice_rule(
   tbl$supply_chain, FALSE, inp_tbl$need, inp_tbl$prize,
-  sp_choice_high_cp(tbl$cp_contender_pct, tbl$cp_contender_basis, tbl$cp_is_contender, tbl$t3_capability_lo, th$cp, th$floor),
+  sp_choice_high_cp_tbl(tbl, th),
   tbl$pathway_credible, inp_tbl$dn, th, inp_tbl$large, inp_tbl$capped)
 nonsecure_posture <- stats::setNames(unname(SP_CHOICE_VERB_POSTURE[nonsecure_choice]), paste(tbl$iso3, tbl$tech, tbl$supply_chain))
 strict <- function(x, cfg) {
@@ -868,7 +1076,7 @@ sens <- sp_diag_threshold_sensitivity(cells_in, post_cfg, perturb, classify = st
 # The bloc rule: only the coercive powers count as coercive.
 pairs_powers <- sp_coercive_pairs(geo_alignment, unlist(post_cfg$coercive_powers), opposite_bloc = FALSE) %>%
   sp_nonaligned_trust(post_cfg$nonaligned_trust %||% "bloc")
-supply_powers <- sp_supply_structure(major_supplier_shares, pairs_powers, post_cfg$mineral_min_demand_share,
+supply_powers <- sp_supply_structure(major_supplier_shares, pairs_powers, post_cfg$mineral_min_demand_share, complete_share_min = post_cfg$supply_listing_complete_share,
                                      measure_priority = measure_priority, techs = techs)
 cells_powers <- sp_posture_inputs(
   nodes %>% dplyr::filter(.data$layer_id == "stage"), supply_powers$cells, import_exposure, cp$cells, countries, post_cfg,
