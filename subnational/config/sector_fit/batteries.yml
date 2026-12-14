@@ -1,0 +1,98 @@
+# Batteries: technology x supply-chain stage -> local evidence for every US candidate geography
+# (scripts/sector_fit.py --tech batteries).
+#
+# Stages follow the Opportunity Security Indices six-stage taxonomy (data/reference/posture_node_attributes.csv,
+# node ids batteries:<stage>[:<layer>]). Guidance taken from Bruegel's European Clean Tech Tracker: count plants
+# by status (operating vs under construction vs announced; cancelled and retired dropped), size them by
+# investment when there is no capacity figure, and keep cells and modules/packs apart.
+#
+# Evidence per stage:
+#   plants     Clean Investment Monitor facilities (Rhodium Group / MIT CEEPR), assigned to layers by the
+#              `layers` rules below. CIM capex is in 2024 USD; CIM carries no GWh.
+#   naics      QCEW industries whose specialisation (LQ, with a jobs floor) signals a workforce and suppliers.
+#   adjacent   stages whose plants pull this one (suppliers and customers), counted within adjacency_miles of
+#              the candidate's centroid.
+#   site       an industrial-land cluster in the candidate at least as big as the stage's plants typically use:
+#              the site_percentile of the OSM clusters that today's operating and under-construction plants of
+#              the stage (or of its site_layer) sit in (written to site_requirements.csv). Distance to >= 230 kV is
+#              reported but not required: only 24-40% of existing battery plants sit within 3 mi of a >= 230 kV
+#              line or substation in OSM, so the Phase 1 grid rule does not describe where these plants locate.
+#
+# Labels: Established (operating plant), Emerging (pipeline only), Ready (fitting site + local signal +
+# neighbouring-stage plants), Partial (fitting site + one of the two), Site only, Weak. The local signal is a
+# specialised industry (naics) or, where set, signal_metric > 0.
+
+technology: Batteries
+adjacency_miles: 150          # about a day's truck round trip; Bruegel and CIM give no distance rule
+naics_min_emp: 500            # an LQ counts only with this many jobs
+naics_lq_min: 1.25            # Phase 1's specialisation bar
+site_percentile: 0.5
+site_max_miles_hv: 3          # reported only (fitting_sites_near_hv_n)
+plant_match_miles: 1.0        # a plant "sits in" a cluster if within this distance of the cluster's edge
+statuses:
+  operating: [Operating]
+  pipeline: [Under Construction, Announced]
+
+# CIM's Batteries 'EAM' (electrode active materials) and 'AAM' subcategories mix cathode, anode, electrolyte,
+# separator and recycling companies: they are split by company (curated list; confidence column).
+materials_companies: cim_battery_materials_companies.csv
+
+layers:   # rule order matters only for documentation; a plant can match several layers
+  - {id: li-chemicals,  stage: refining,   name: "Lithium hydroxide and carbonate",
+     osi_node: "batteries:refining:li-chemicals", technology: Critical Minerals, subcategory: "(?i)lithium|spodumene"}
+  - {id: cathode,       stage: refining,   name: "Cathode active materials and precursors",
+     osi_node: "batteries:refining:bess-cathode", technology: Critical Minerals, subcategory: "(?i)nickel|cobalt|mangan"}
+  - {id: cathode,       stage: refining,   materials_layer: cathode}
+  - {id: anode,         stage: refining,   name: "Anode materials (graphite, silicon, lithium metal)",
+     osi_node: "batteries:refining:bess-anode", technology: Critical Minerals, subcategory: "(?i)graphite"}
+  - {id: anode,         stage: refining,   materials_layer: anode}
+  - {id: materials-unclassified, stage: refining, name: "Battery materials, not yet classified", materials_layer: unclassified}
+  - {id: electrolyte,   stage: components, name: "Electrolyte, salts and solvents", materials_layer: electrolyte}
+  - {id: separator,     stage: components, name: "Separators", materials_layer: separator}
+  - {id: other-components, stage: components, name: "Foils, binders, conductive additives, electrode process",
+     materials_layer: other_component}
+  - {id: cells,         stage: assembly,   name: "Battery cells",
+     osi_node: "batteries:assembly:bess-cells", technology: Batteries, subcategory: "(?i)cells"}
+  - {id: modules-packs, stage: assembly,   name: "Modules and packs",
+     osi_node: "batteries:assembly:stage", technology: Batteries, subcategory: "(?i)modules|packs"}
+  - {id: storage,       stage: deployment, name: "Grid battery storage",
+     osi_node: "batteries:deployment:stage", technology: Storage, subcategory: "(?i)batteries"}
+  - {id: recycling,     stage: recovery,   name: "Battery recycling", materials_layer: recycling}
+
+stages:
+  - id: extraction
+    name: Extraction
+    osi_node: batteries:extraction:stage
+    covered: false
+    adjacent: [refining]
+    note: "Mines are not in CIM's manufacturing segment and no mine layer is in the AIZ database yet (candidate
+      source: USGS MRDS / USMIN). Lithium-from-brine projects CIM files under Critical Minerals count in Refining."
+  - id: refining
+    name: Refining (battery chemicals and active materials)
+    osi_node: batteries:refining:stage
+    naics: ["325", "3359"]      # chemicals; 3359 includes carbon and graphite products (335991)
+    adjacent: [extraction, components, assembly]
+  - id: components
+    name: Components (electrolyte, separators, foils, binders)
+    osi_node: batteries:components:stage
+    naics: ["325", "3359"]
+    adjacent: [refining, assembly]
+  - id: assembly
+    name: Assembly (cells, modules, packs)
+    osi_node: batteries:assembly:stage
+    naics: ["3359", "3361", "3363"]   # batteries; vehicles and parts are the pack customers
+    adjacent: [refining, components, deployment]
+    site_layer: cells                 # gigafactory sites set the bar, not module/pack plants
+  - id: deployment
+    name: Deployment (grid battery storage)
+    osi_node: batteries:deployment:stage
+    naics: []
+    adjacent: [assembly]
+    extra_metrics: [power_gen_storage_mw, power_queue_active_storage_mw]
+    signal_metric: power_queue_active_storage_mw   # storage in the interconnection queue
+    site: false                 # storage projects sit at substations, not on industrial land
+  - id: recovery
+    name: Recovery (recycling)
+    osi_node: batteries:recovery:stage
+    naics: ["325", "331"]
+    adjacent: [assembly, refining]

@@ -1,0 +1,76 @@
+company,layer,confidence,note
+6K Additives,unclassified,low,metal powders; listed under EAM
+6K Energy,cathode,medium,cathode active material (UniMelt process)
+AM Batteries,other_component,low,dry electrode process
+Advano,anode,medium,silicon anode material
+Aleon Renewables Metals,recycling,medium,battery recycling
+Alkegen,separator,low,battery separator and thermal materials
+American Battery Technology Company,recycling,medium,battery recycling (also lithium from claystone)
+American Li-Ion,unclassified,low,
+Amprius Technologies,anode,low,silicon anode cells; listed under EAM
+Anovion Technologies,anode,high,synthetic graphite anode
+Anthro Energy,electrolyte,low,polymer electrolyte
+Aqualith Advanced Materials,anode,low,lithium metal anode
+Ascend Elements,cathode,medium,pCAM/cathode from recycled feed; also recycles (company also in recycling)
+BASF,cathode,high,cathode active material
+Birla Carbon,other_component,medium,conductive carbon additive
+Cabot Corp.,other_component,medium,conductive carbon additive
+Capchem,electrolyte,high,electrolyte
+Cirba Solutions,recycling,high,battery recycling
+Cirba/Heritage Battery Recycling,recycling,high,battery recycling
+Daikin America,other_component,low,fluoropolymer binder / additives
+Dongwha Electrolyte,electrolyte,high,electrolyte
+Dragonfly Energy,unclassified,low,cells / dry electrode
+Duksan Electera America,electrolyte,medium,electrolyte salt
+EGI Battery Inc.,unclassified,low,
+Ecobat,recycling,medium,battery recycling (lead and lithium)
+Elevated Materials,anode,low,lithium metal foil
+"EnPower, Inc.",unclassified,low,
+Enchem America LLC,electrolyte,high,electrolyte
+"EnergyX, Wildcat Discovery Technologies",cathode,low,cathode materials
+Entek,separator,high,separator film
+Enzinc,anode,low,zinc anode (non-lithium)
+Epsilon Advanced Material,anode,medium,graphite anode
+Forge Nano,other_component,low,surface coatings for active materials
+Graphite One,anode,medium,graphite anode material
+Green Li-Ion,recycling,medium,battery recycling
+Green New Energy Materials,unclassified,low,
+Group14 Technologies,anode,high,silicon-carbon anode
+Huntsman Petrochemical LLC,electrolyte,low,carbonate solvents for electrolyte
+Ionic Mineral Technologies,anode,low,silicon anode material
+Koura,electrolyte,medium,electrolyte salt (LiPF6)
+LG Chem,cathode,high,cathode active material
+LI-CAP Technologies,other_component,low,dry electrode process
+Li-Cap,other_component,low,dry electrode process
+Lotte Aluminum,other_component,medium,aluminium foil
+Lyten,unclassified,low,lithium-sulfur materials and cells
+Microporous,separator,high,separator
+Mitra Chem,cathode,high,cathode active material
+Mitsubishi Chemical America,electrolyte,low,electrolyte
+NanoGraf,anode,high,silicon anode
+NanoGraf Corporation,anode,high,silicon anode
+Natrion,electrolyte,low,solid electrolyte separator
+Novonix,anode,high,synthetic graphite anode
+NuEnergy,unclassified,low,
+Orion SA,other_component,medium,conductive carbon additive
+Redwood Materials,recycling,medium,recycling; also cathode and copper foil
+SEMCORP,separator,high,separator film
+Sepion,separator,low,separator membrane
+Sila Nanotechnologies,anode,high,silicon anode
+Sinova Global,unclassified,low,silicon metal
+Sion Power,unclassified,low,lithium metal cells
+Soelect,anode,low,lithium metal anode
+Solid Power Inc.,electrolyte,medium,sulfide solid electrolyte
+Solvay,other_component,medium,PVDF binder
+"Solvay Specialty Polymers USA, LLC",other_component,medium,PVDF binder
+Soulbrain MI,electrolyte,high,electrolyte
+Sparkz,cathode,medium,LFP cathode
+Starz Electronics,unclassified,low,
+Superior Graphite,anode,medium,graphite anode material
+Syrah Technologies,anode,high,natural graphite anode
+Tesla Inc.,cathode,medium,cathode plant
+Tinci Materials,electrolyte,high,electrolyte
+UBE Corporation,electrolyte,medium,electrolyte solvent
+US Vanadium,electrolyte,low,vanadium electrolyte (flow batteries)
+Wanrun New Energy,cathode,medium,LFP cathode
+Xerion Advanced Battery Corp,cathode,low,cathode materials
