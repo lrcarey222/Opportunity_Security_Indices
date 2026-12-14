@@ -1,24 +1,24 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "USA",
-  "src_sha256": "0b0f11f41417506ed67721b04d5acff476c40f76f080d2654c8c721f5b54bc3f",
-  "facts_sha256": "7d16d29199f4322aac30713b018b2d182beee3cddc13d13a44fa347f4800d5c4",
-  "claims_sha256": "c224daf220535cc5f6cb3ff66ed9c5a2fa2b53aa7b18db1e41405624e2b212b2",
-  "words": 3100,
-  "words_tables": 2034,
+  "src_sha256": "1ec72430f1a5ad078ff5dab860e2f670072d09216daa6c4c6b26e70572e6cc5d",
+  "facts_sha256": "4070884910e5548ea5424ee47dc51098cdbfff01154147fe23c4c60a623cc365",
+  "claims_sha256": "ba4a929e99747c25cc1567fb479193b1e94e049eaaf5cb802d01121dba0b4093",
+  "words": 3022,
+  "words_tables": 2179,
   "words_sections": {
-    "1": 430,
-    "2": 654,
+    "1": 449,
+    "2": 645,
     "3": 353,
     "4": 427,
-    "5": 232,
-    "6": 548,
-    "7": 456
+    "5": 147,
+    "6": 551,
+    "7": 450
   },
-  "n_claims": 1238,
-  "n_sentences": 1306,
+  "n_claims": 1221,
+  "n_sentences": 1296,
   "n_errors": 0,
-  "n_warnings": 5,
+  "n_warnings": 6,
   "items": [
     {
       "id": "l1",
@@ -40,12 +40,20 @@
       "id": "l3",
       "severity": "warning",
       "check": "number_word",
-      "detail": "'one' outside a token: \"Each deployment step gets a deployment need and, where one applies, a case for why more is\"",
+      "detail": "'three' outside a token: \"Each deployment step gets a High, Medium or Low priority from three cases for deploying mo\"",
       "section": 5,
       "sentence_id": "s5.1"
     },
     {
       "id": "l4",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "42 words: \"Gas networks and use are Medium on a strong demand case; as a fossil technology gas has no\"",
+      "section": 5,
+      "sentence_id": "s5.4"
+    },
+    {
+      "id": "l5",
       "severity": "warning",
       "check": "number_word",
       "detail": "'six' outside a token: \"Each technology is split into six supply-chain stages, and each step gets a strategic choi\"",
@@ -53,12 +61,12 @@
       "sentence_id": "a.4"
     },
     {
-      "id": "l5",
+      "id": "l6",
       "severity": "warning",
-      "check": "words",
-      "detail": "main text 3100 words (aim 1800-3050)",
-      "section": null,
-      "sentence_id": null
+      "check": "number_word",
+      "detail": "'one', 'two' outside a token: \"at deployment, a High, Medium or Low priority: two or more strong cases (security, demand,\"",
+      "section": 0,
+      "sentence_id": "a.6"
     }
   ]
 }

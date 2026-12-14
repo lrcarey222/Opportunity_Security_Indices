@@ -1,32 +1,96 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "DEU",
-  "src_sha256": "6705cc9a5e4c64c9018a1e813d156f9ee2527c09871fcaeb72954ceaa56d9de2",
-  "facts_sha256": "8d4a154d9eb16d2550c3fefe6ef10888fcb98b57a5fa0c5d481b5a5f7eaac2ba",
-  "claims_sha256": "7d447f833758efcfdeeab109465a436bb49145a1644a21a10f8fc3e495d6476a",
-  "words": 2532,
-  "words_tables": 1798,
+  "src_sha256": "36503b5be025805f356166666623537514f9af0baed64a61b7b92560e16073ad",
+  "facts_sha256": "f158305381207bd11c5f177ae04582da76f2ad1bf1938202df21b44806ca3238",
+  "claims_sha256": "4f6a4a66138df375d342b36dca9ddbbef78ae03235a8c27f8ece6f1c676d5189",
+  "words": 2615,
+  "words_tables": 1866,
   "words_sections": {
-    "1": 452,
+    "1": 467,
     "2": 776,
     "3": 288,
     "4": 382,
-    "5": 150,
+    "5": 218,
     "6": 139,
     "7": 345
   },
-  "n_claims": 1160,
-  "n_sentences": 1250,
+  "n_claims": 1163,
+  "n_sentences": 1251,
   "n_errors": 0,
-  "n_warnings": 1,
+  "n_warnings": 9,
   "items": [
     {
       "id": "l1",
       "severity": "warning",
       "check": "number_word",
+      "detail": "'one' outside a token: \"At home, EV adoption has a High deployment priority, and solar and wind power a Medium one\"",
+      "section": 1,
+      "sentence_id": "s1.7"
+    },
+    {
+      "id": "l2",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one' outside a token: \"Push EV adoption, a High deployment priority, and deploy more solar and wind power, a Medi\"",
+      "section": 1,
+      "sentence_id": "s1.24"
+    },
+    {
+      "id": "l3",
+      "severity": "warning",
+      "check": "number_word",
       "detail": "'one' outside a token: \"Figure 3, which measures the compact's lead product rather than the step, rates the nuclea\"",
       "section": 3,
       "sentence_id": "s3.6"
+    },
+    {
+      "id": "l4",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'three' outside a token: \"Wherever the equipment is made, the deployment priority reads three cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.1"
+    },
+    {
+      "id": "l5",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two' outside a token: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.6"
+    },
+    {
+      "id": "l6",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "41 words: \"Deployment priority by technology: the security, demand and climate cases for deploying mo\"",
+      "section": 5,
+      "sentence_id": "s5.6"
+    },
+    {
+      "id": "l7",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one', 'two', 'three' outside a token: \"at deployment, a High, Medium or Low deployment priority from three cases for deploying mo\"",
+      "section": 0,
+      "sentence_id": "a.6"
+    },
+    {
+      "id": "l8",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "46 words: \"The high fence (Secure) protects what cannot be allowed to fail; the medium fence covers c\"",
+      "section": 0,
+      "sentence_id": "a.15"
+    },
+    {
+      "id": "l9",
+      "severity": "warning",
+      "check": "words",
+      "detail": "main text 2615 words (aim 1800-2600)",
+      "section": null,
+      "sentence_id": null
     }
   ]
 }
