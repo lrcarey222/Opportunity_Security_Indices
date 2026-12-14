@@ -1,0 +1,17 @@
+"estimand","model","group","vars","wald_f","df1","df2","p","p_boot_unit"
+"change","M1 (pre-registered gate, now reported only)","geopolitics","geo_distance",0.0828813749772983,1,20,0.776392107242117,0.8172
+"change","M1 (pre-registered gate, now reported only)","vulnerability","need+cell_hhi+partner_share",19.7270392297636,3,20,3.43252577155732e-06,
+"change","M1 (pre-registered gate, now reported only)","competition","siv+cp_us+cp_partner",18.2088431904724,3,20,6.15041575360284e-06,
+"change","M1 (pre-registered gate, now reported only)","market_access","mkt_access",20.8748736882245,1,20,0.000186346874092456,0.0104
+"change","M1 (pre-registered gate, now reported only)","deployment","deploy_need",0.618902938157578,1,20,0.440678211278353,
+"change","M1 (pre-registered gate, now reported only)","balance","rule_rate+dyad_deficit_share",1.51599836684999,2,20,0.243772130994676,0.4663
+"change","M1 (pre-registered gate, now reported only)","leverage","log_pledge+log_fdi_unit+log_cmfdi_projects",3.46534620349653,3,20,0.0355997295107418,0.3296
+"change","M1 (pre-registered gate, now reported only)","market_access_deployment","mkt_access+deploy_need",10.7320263571026,2,20,0.000681683021125234,
+"level","M1 (pre-registered gate, now reported only)","geopolitics","geo_distance",3.22501029499496,1,20,0.0876459657087521,0.2073
+"level","M1 (pre-registered gate, now reported only)","vulnerability","need+cell_hhi+partner_share",12.8245410265449,3,20,6.72909563061085e-05,
+"level","M1 (pre-registered gate, now reported only)","competition","siv+cp_us+cp_partner",18.7633401081556,3,20,4.95087592768066e-06,
+"level","M1 (pre-registered gate, now reported only)","market_access","mkt_access",13.3819915722932,1,20,0.00156225598069588,0.0354
+"level","M1 (pre-registered gate, now reported only)","deployment","deploy_need",0.16991016189408,1,20,0.684576335943321,
+"level","M1 (pre-registered gate, now reported only)","balance","rule_rate+dyad_deficit_share",11.5979631185484,2,20,0.000452764166487236,0.0064
+"level","M1 (pre-registered gate, now reported only)","leverage","log_pledge+log_fdi_unit+log_cmfdi_projects",0.799188286587496,3,20,0.508828734615561,0.7426
+"level","M1 (pre-registered gate, now reported only)","market_access_deployment","mkt_access+deploy_need",6.69100871417745,2,20,0.00595901064464468,

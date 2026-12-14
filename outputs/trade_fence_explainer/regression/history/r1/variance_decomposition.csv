@@ -1,0 +1,17 @@
+"estimand","component","r2"
+"change","supplier",0.10687082955316
+"change","policy unit",0.0977071750421132
+"change","technology x stage cell",0.59278311483617
+"change","technology",0.206610500300879
+"change","stage",0.139600111576643
+"change","supplier + cell",0.647210910243254
+"change","China (one dummy)",0.00492473497306367
+"change","six explanations (M1 with controls and stage)",0.378870540355637
+"level","supplier",0.136867913918729
+"level","policy unit",0.126522531144141
+"level","technology x stage cell",0.543584705170723
+"level","technology",0.168709464630614
+"level","stage",0.144137211800694
+"level","supplier + cell",0.644572079621255
+"level","China (one dummy)",0.018907307416032
+"level","six explanations (M1 with controls and stage)",0.408919578579061

@@ -1,0 +1,81 @@
+"year","jurisdiction_group","n","provisional"
+2010,"China",11,FALSE
+2011,"China",15,FALSE
+2012,"China",13,FALSE
+2013,"China",14,FALSE
+2014,"China",20,FALSE
+2015,"China",18,FALSE
+2016,"China",20,FALSE
+2017,"China",12,FALSE
+2018,"China",9,FALSE
+2019,"China",7,FALSE
+2020,"China",7,FALSE
+2021,"China",12,FALSE
+2022,"China",19,FALSE
+2023,"China",29,FALSE
+2024,"China",36,FALSE
+2025,"China",98,TRUE
+2010,"United States",94,FALSE
+2011,"United States",57,FALSE
+2012,"United States",68,FALSE
+2013,"United States",79,FALSE
+2014,"United States",60,FALSE
+2015,"United States",49,FALSE
+2016,"United States",42,FALSE
+2017,"United States",39,FALSE
+2018,"United States",58,FALSE
+2019,"United States",34,FALSE
+2020,"United States",77,FALSE
+2021,"United States",64,FALSE
+2022,"United States",138,FALSE
+2023,"United States",109,FALSE
+2024,"United States",128,FALSE
+2025,"United States",155,TRUE
+2010,"European Union",15,FALSE
+2011,"European Union",20,FALSE
+2012,"European Union",24,FALSE
+2013,"European Union",25,FALSE
+2014,"European Union",12,FALSE
+2015,"European Union",21,FALSE
+2016,"European Union",30,FALSE
+2017,"European Union",16,FALSE
+2018,"European Union",19,FALSE
+2019,"European Union",16,FALSE
+2020,"European Union",41,FALSE
+2021,"European Union",45,FALSE
+2022,"European Union",71,FALSE
+2023,"European Union",100,FALSE
+2024,"European Union",84,FALSE
+2025,"European Union",160,TRUE
+2010,"India",11,FALSE
+2011,"India",8,FALSE
+2012,"India",10,FALSE
+2013,"India",25,FALSE
+2014,"India",16,FALSE
+2015,"India",18,FALSE
+2016,"India",18,FALSE
+2017,"India",9,FALSE
+2018,"India",16,FALSE
+2019,"India",17,FALSE
+2020,"India",28,FALSE
+2021,"India",23,FALSE
+2022,"India",32,FALSE
+2023,"India",34,FALSE
+2024,"India",30,FALSE
+2025,"India",22,TRUE
+2010,"Other economies",92,FALSE
+2011,"Other economies",103,FALSE
+2012,"Other economies",87,FALSE
+2013,"Other economies",110,FALSE
+2014,"Other economies",98,FALSE
+2015,"Other economies",132,FALSE
+2016,"Other economies",130,FALSE
+2017,"Other economies",110,FALSE
+2018,"Other economies",131,FALSE
+2019,"Other economies",143,FALSE
+2020,"Other economies",194,FALSE
+2021,"Other economies",191,FALSE
+2022,"Other economies",284,FALSE
+2023,"Other economies",317,FALSE
+2024,"Other economies",284,FALSE
+2025,"Other economies",326,TRUE
