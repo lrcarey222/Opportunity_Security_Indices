@@ -65,6 +65,9 @@ yir_register_source <- function(source_id, name, publisher, url, family, retriev
                                 published = NA, units = NA, coverage = NA, frequency = NA, status = "observed",
                                 licence = NA, limitations = NA, local_file = NA) {
   f <- yir_path("data", paste0("sources_", family, ".csv"))
+  # the repo's source register (scripts/03) requires lower snake_case ids; upstream series codes (FRED DCOILBRENTEU,
+  # tickers) arrive in capitals
+  source_id <- tolower(source_id)
   # store local files relative to the project folder (no machine-specific paths in the register)
   if (!is.na(local_file)) local_file <- sub(paste0("^", YIR_DIR, "/"), "", normalizePath(local_file, winslash = "/", mustWork = FALSE), fixed = FALSE)
   row <- data.frame(source_id = source_id, name = name, publisher = publisher, url = url, family = family,
