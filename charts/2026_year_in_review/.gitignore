@@ -1,0 +1,7 @@
+# Cached downloads are re-fetched by the data scripts (about 800 MB: EIA-930 regions, IEA, KEPCO, Ember...).
+# Hand-entered source tables (data/raw/<family>/manual/) are the only raw inputs that cannot be re-downloaded: keep them.
+data/raw/**
+!data/raw/**/
+!data/raw/*/manual/**
+*.part
+publish/

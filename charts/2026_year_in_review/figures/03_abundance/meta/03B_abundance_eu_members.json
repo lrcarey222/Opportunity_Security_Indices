@@ -1,0 +1,40 @@
+{
+  "id": "03B_abundance_eu_members",
+  "family": "03_abundance",
+  "title": "Within Europe, more electricity per person does not buy cheaper industrial power",
+  "subtitle": "EU member states (grey) with the EU aggregate, US, Japan and Korea, 2024",
+  "notes": [
+    "Note: Sensitivity view. Members are shown individually and are not added to the EU aggregate. Spearman rank correlation between generation per person and price across all points: -0.28. Eurostat band ID excl. VAT for members."
+  ],
+  "source": "Sources: as Chart 3B; Eurostat nrg_pc_205 for EU members.",
+  "files": {
+    "white": {
+      "png": "figures/03_abundance/white/03B_abundance_eu_members.png",
+      "svg": "figures/03_abundance/white/03B_abundance_eu_members.svg",
+      "pdf": "figures/03_abundance/white/03B_abundance_eu_members.pdf"
+    },
+    "blue": {
+      "png": "figures/03_abundance/blue/03B_abundance_eu_members.png",
+      "svg": "figures/03_abundance/blue/03B_abundance_eu_members.svg"
+    },
+    "data": "figures/03_abundance/data/03B_abundance_eu_members.csv"
+  },
+  "height_in": {
+    "white": 7.3211,
+    "blue": 7.3211
+  },
+  "rendered": "2026-12-02 19:10",
+  "measures": "Generation per person vs industrial price across EU members and the four comparable economies.",
+  "finding": "Spearman rank correlation -0.28 (n = 31): high-generation Nordic states are cheap, but Germany, Italy and Ireland are expensive at moderate generation; abundance alone does not determine price.",
+  "coverage": "EU-27 members + EU, US, Japan, Korea; 2024",
+  "vintage": "Ember release of 1 Dec 2026; IEA highlights Oct 2026 edition; WDI API Nov 2026; Eurostat Oct 2026; EIA EPA Oct 2026; METI Apr 2026; EPSIS retrieved 2 Dec 2026",
+  "publication": false,
+  "recommended": false,
+  "variant_of": "03B_abundance_geography",
+  "caveats": [
+    "Member prices are band ID excl. VAT; network charges and levy exemptions vary by member."
+  ],
+  "data_quality": "medium-high",
+  "originality": "medium",
+  "suitability": "medium"
+}

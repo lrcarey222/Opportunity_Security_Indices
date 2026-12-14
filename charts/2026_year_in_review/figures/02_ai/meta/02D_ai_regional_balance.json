@@ -1,0 +1,41 @@
+{
+  "id": "02D_ai_regional_balance",
+  "family": "02_ai",
+  "title": "Texas built generation to match its demand surge; in the Mid-Atlantic, demand outgrew local supply",
+  "subtitle": "Lower-48 regions (EIA-930) and states (EIA-861M); trailing 12 months, change over four years, TWh",
+  "notes": [
+    "Note: Regions are EIA-930 balancing-authority aggregates (Mid-Atlantic approximates PJM, Texas = ERCOT, Midwest approximates MISO). Demand growth above in-region generation growth means more imports or fewer exports, not a shortage in itself. Commercial sales include most data centres but also other buildings; some data centres are billed as industrial."
+  ],
+  "source": "Sources: EIA Hourly Electric Grid Monitor (EIA-930) region files; EIA-861M monthly sales by state.",
+  "files": {
+    "white": {
+      "png": "figures/02_ai/white/02D_ai_regional_balance.png",
+      "svg": "figures/02_ai/white/02D_ai_regional_balance.svg",
+      "pdf": "figures/02_ai/white/02D_ai_regional_balance.pdf"
+    },
+    "blue": {
+      "png": "figures/02_ai/blue/02D_ai_regional_balance.png",
+      "svg": "figures/02_ai/blue/02D_ai_regional_balance.svg"
+    },
+    "data": "figures/02_ai/data/02D_ai_regional_balance.csv"
+  },
+  "height_in": {
+    "white": 9.1148,
+    "blue": 9.1148
+  },
+  "rendered": "2026-12-02 18:56",
+  "measures": "Regional mismatch between demand growth and in-region generation growth (TWh), and state commercial-sales growth.",
+  "finding": "Over the four years to Nov 2026, Texas (ERCOT) demand rose 82 TWh and in-region generation 83 TWh; the Mid-Atlantic (PJM) region's demand rose 63 TWh but generation 55 TWh. Virginia led commercial-sales growth (+23.1 TWh, 12 months to Sep 2026 vs four years earlier).",
+  "coverage": "13 Lower-48 regions; 50 states + DC",
+  "vintage": "Retrieved 02 Dec 2026; Ember monthly to Oct 2026; EIA-860M Oct 2026; EIA-930 to Nov 2026; EIA-861M to Sep 2026.",
+  "publication": true,
+  "caveats": [
+    "EIA-930 is operational data subject to revision; one day missing in some 12-month windows (364 days).",
+    "Regions trade power; a gap between demand and in-region generation growth is a change in net imports, not unserved demand."
+  ],
+  "recommended": false,
+  "variant_of": "02D_ai_datacentres_vs_supply",
+  "data_quality": "medium-high",
+  "originality": "high: regional energy balance rather than national totals",
+  "suitability": "medium-high"
+}

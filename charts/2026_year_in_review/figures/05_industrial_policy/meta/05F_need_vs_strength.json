@@ -1,0 +1,44 @@
+{
+  "id": "05F_need_vs_strength",
+  "family": "05_industrial_policy",
+  "title": "Almost every high-need cell falls short of strong policy",
+  "subtitle": "Policy strength vs AIB strategic need, every country x technology x stage (the index's own policy-gap quadrants)",
+  "notes": [
+    "Note: Quadrant thresholds are the index's own (need 0.67 = the AIB decision threshold; strength 60 = high). Need comes from the AIB analysis and never enters strength. Cells without an AIB need score are omitted. 7 clean technologies, 19 countries.",
+    "Strength is need-coverage by draft, unreviewed judgements; record depth differs by country (US deepest)."
+  ],
+  "source": "Sources: NEIS Industrial Policy Strength module (0.9.0); AIB Explorer strategic position table (competitive position, strategic need, industrial opportunity); NEIS subsidy-value ledgers.",
+  "files": {
+    "white": {
+      "png": "figures/05_industrial_policy/white/05F_need_vs_strength.png",
+      "svg": "figures/05_industrial_policy/white/05F_need_vs_strength.svg",
+      "pdf": "figures/05_industrial_policy/white/05F_need_vs_strength.pdf"
+    },
+    "blue": {
+      "png": "figures/05_industrial_policy/blue/05F_need_vs_strength.png",
+      "svg": "figures/05_industrial_policy/blue/05F_need_vs_strength.svg"
+    },
+    "data": "figures/05_industrial_policy/data/05F_need_vs_strength.csv"
+  },
+  "height_in": {
+    "white": 7.6047,
+    "blue": 7.6047
+  },
+  "rendered": "2026-12-02 18:59",
+  "coverage": "19 countries x 7 technologies x 4 producing stages",
+  "vintage": "IPS 0.9.0 (2026-11-30); AIB strategic_position_tbl (stages worktree, the table IPS used)",
+  "caveats": [
+    "Strength is need-coverage: by construction leaders with few uncovered constraints score lower.",
+    "Record depth differs by country.",
+    "Capability is a within-sample rank (19 countries) of the AIB competitive-position score; with the AIB percentile over ~220 countries instead the correlation is similar or stronger (see finding)."
+  ],
+  "event_link": "Moment 5: whether 2026 strategies reinforce strengths (Korea batteries, Japan materials) or try to build new capability (US, EU, India).",
+  "question_2027": "Will countries with strong policy but weak capability (US and EU in batteries and solar midstream) show capacity additions in 2027?",
+  "data_quality": "medium",
+  "originality": "high: joins two NEIS frameworks that are built to be independent (need never enters strength)",
+  "measures": "IPS policy-gap quadrants: strength vs AIB strategic need per cell.",
+  "finding": "Of 263 scored high-need cells, 256 are major policy gaps and 7 supported priorities; 9 cells are possible over-support.",
+  "publication": false,
+  "variant_of": "05F_capability_vs_strength",
+  "headline": "Almost every high-need cell falls short of strong policy"
+}

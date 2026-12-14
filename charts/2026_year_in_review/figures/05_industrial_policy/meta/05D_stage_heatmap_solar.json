@@ -1,0 +1,43 @@
+{
+  "id": "05D_stage_heatmap_solar",
+  "family": "05_industrial_policy",
+  "title": "Solar: policy strength by country and supply-chain stage",
+  "subtitle": "IPS strength (0-100) per country and stage",
+  "notes": [
+    "Note: Strength (0-100) = need-weighted coverage of each cell's binding constraints by the policies in force; 60+ is 'high' in the index. It is not a measure of money or of outcomes; cells with no recorded policy score 0 ('no records', not proven absence). China scores low by design: leading, mature industries have few uncovered constraints. Record depth: US 123 records, others 10-55. Germany, France and Italy include EU-wide instruments."
+  ],
+  "source": "Source: NEIS Industrial Policy Strength module (methodology 0.9.0; records from GTA NIPO Dec 2026 extract, IEA PAMS and statute, to Nov 30 2026).",
+  "files": {
+    "white": {
+      "png": "figures/05_industrial_policy/white/05D_stage_heatmap_solar.png",
+      "svg": "figures/05_industrial_policy/white/05D_stage_heatmap_solar.svg",
+      "pdf": "figures/05_industrial_policy/white/05D_stage_heatmap_solar.pdf"
+    },
+    "blue": {
+      "png": "figures/05_industrial_policy/blue/05D_stage_heatmap_solar.png",
+      "svg": "figures/05_industrial_policy/blue/05D_stage_heatmap_solar.svg"
+    },
+    "data": "figures/05_industrial_policy/data/05D_stage_heatmap_solar.csv"
+  },
+  "height_in": {
+    "white": 8.2809,
+    "blue": 8.2809
+  },
+  "rendered": "2026-12-02 18:54",
+  "coverage": "19 IPS country sets x 11 technologies x 6 stages (Extraction, Refining, Components, Assembly, Deployment, Recovery)",
+  "vintage": "IPS 0.9.0, outputs 2026-11-30 (ipstrength 38bc8312)",
+  "caveats": [
+    "Draft, unreviewed judgements outside the US Batteries/Solar/Grid pilot.",
+    "Record depth differs by country.",
+    "Strength is need-coverage: low strength can mean little remaining need (leaders) or unaddressed need."
+  ],
+  "event_link": "Moment 5: where 2026 national strategies concentrate (stages and technologies).",
+  "question_2027": "Will upstream (Extraction, Refining) and Recovery cells, the weakest stages almost everywhere, attract operational instruments in 2027 (minerals reserves, price floors, offtake)?",
+  "data_quality": "medium",
+  "originality": "high",
+  "measures": "IPS strength by country x stage, Solar.",
+  "finding": "Strongest cells: US Components 78, US Assembly 71, India Assembly 69",
+  "publication": false,
+  "variant_of": "05D_priority_tech_stages",
+  "headline": "Solar by stage"
+}

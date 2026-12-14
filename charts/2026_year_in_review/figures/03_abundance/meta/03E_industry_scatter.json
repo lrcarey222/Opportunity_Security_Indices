@@ -1,0 +1,40 @@
+{
+  "id": "03E_industry_scatter",
+  "family": "03_abundance",
+  "title": "Where factories grew fastest, industrial electricity use grew with them",
+  "subtitle": "Annual growth of manufacturing value added vs industrial electricity consumption, 2015-2024",
+  "notes": [
+    "Note: Dashed line = equal growth (constant electricity intensity). Points above it electrified or shifted to power-intensive industry; below it became more efficient or less power-intensive. Spearman 0.74 (2005-15 window: 0.86)."
+  ],
+  "source": "Sources: IEA World Energy Balances Highlights 2026 (free data, via IEA data browser); World Bank WDI.",
+  "files": {
+    "white": {
+      "png": "figures/03_abundance/white/03E_industry_scatter.png",
+      "svg": "figures/03_abundance/white/03E_industry_scatter.svg",
+      "pdf": "figures/03_abundance/white/03E_industry_scatter.pdf"
+    },
+    "blue": {
+      "png": "figures/03_abundance/blue/03E_industry_scatter.png",
+      "svg": "figures/03_abundance/blue/03E_industry_scatter.svg"
+    },
+    "data": "figures/03_abundance/data/03E_industry_scatter.csv"
+  },
+  "height_in": {
+    "white": 7.3211,
+    "blue": 7.3211
+  },
+  "rendered": "2026-12-02 19:12",
+  "measures": "Cross-country growth of manufacturing output vs industrial electricity use.",
+  "finding": "Spearman 0.74 across 21 economies (2015-24); US (1.6%, 0.5%), China (4.9%, 5.0%), EU (1.5%, -1.0%), Japan (0.3%, -0.9%), Korea (2.5%, 0.8%), India (5.6%, 5.1%), Australia (0.1%, 0.1%), Canada (0.1%, 0.3%).",
+  "coverage": "21 non-EU-member economies + EU; 2015-2024",
+  "vintage": "Ember release of 1 Dec 2026; IEA highlights Oct 2026 edition; WDI API Nov 2026; Eurostat Oct 2026; EIA EPA Oct 2026; METI Apr 2026; EPSIS retrieved 2 Dec 2026",
+  "publication": true,
+  "recommended": false,
+  "variant_of": "03E_industrial_demand",
+  "caveats": [
+    "Growth rates are endpoint CAGRs; 2015 and 2024 cyclical positions differ."
+  ],
+  "data_quality": "high",
+  "originality": "medium",
+  "suitability": "high"
+}

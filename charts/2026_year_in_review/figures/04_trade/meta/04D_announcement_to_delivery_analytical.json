@@ -1,0 +1,40 @@
+{
+  "id": "04D_announcement_to_delivery_analytical",
+  "family": "04_trade",
+  "title": "Where 2026 agreements stand, by country, technology, instrument and form",
+  "subtitle": "76 international agreements of 2026 by implementation status",
+  "notes": [
+    "Note: Panels A-C count an agreement once per participant, technology or instrument, so they do not add up to the agreement total; panel D counts each agreement once. 'Implementing' = governance bodies, project selection or trade concessions in effect; 'Projects financed or built' = a linked project reached financial close, FID, construction or an investment was made."
+  ],
+  "source": "Sources: NEIS 2026 agreements database (77 records verified against government, institution or company sources, Nov-Dec 2026), built on the NEIS partnership-agreements layer; World Bank WDI (manufacturing value added).",
+  "files": {
+    "white": {
+      "png": "figures/04_trade/white/04D_announcement_to_delivery_analytical.png",
+      "svg": "figures/04_trade/white/04D_announcement_to_delivery_analytical.svg",
+      "pdf": "figures/04_trade/white/04D_announcement_to_delivery_analytical.pdf"
+    },
+    "blue": {
+      "png": "figures/04_trade/blue/04D_announcement_to_delivery_analytical.png",
+      "svg": "figures/04_trade/blue/04D_announcement_to_delivery_analytical.svg"
+    },
+    "data": "figures/04_trade/data/04D_announcement_to_delivery_analytical.csv"
+  },
+  "height_in": {
+    "white": 14.0637,
+    "blue": 14.0637
+  },
+  "rendered": "2026-12-02 18:58",
+  "event_link": "The 2026 trade war (IEEPA tariffs struck down in Feb, Section 122/301 replacements) and China's rare-earth export controls pushed governments toward minerals frameworks, investment packages and managed-trade deals rather than conventional FTAs.",
+  "data_quality": "Medium: every 2026 record cites a primary or authoritative source, but the database is a curated census, not a complete enumeration; China-led and South-South agreements are under-captured.",
+  "vintage": "Agreements verified 2026-11-06 (NEIS layer) and 2026-12-02 (web checks); WDI MVA latest year per country (mostly 2023-2024).",
+  "measures": "Status mix by participant, technology, instrument and bilateral vs plurilateral.",
+  "finding": "Critical minerals is the largest category but the least implemented (18% implementing or beyond); trade deals and finance agreements are the most implemented.",
+  "coverage": "All international records",
+  "caveats": [
+    "Multiple counting across rows by design"
+  ],
+  "publication": false,
+  "variant_of": "04D_announcement_to_delivery",
+  "originality": "Medium",
+  "suitability": "Low (analytical)"
+}

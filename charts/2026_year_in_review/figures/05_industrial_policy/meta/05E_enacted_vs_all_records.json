@@ -1,0 +1,43 @@
+{
+  "id": "05E_enacted_vs_all_records",
+  "family": "05_industrial_policy",
+  "title": "Announced and signed measures add little to measured strength",
+  "subtitle": "Mean strength from enacted, operational records only (filled) and from all records incl. announced, signed and proposed (hollow)",
+  "notes": [
+    "Note: 17 of 670 records are not enacted (announced 11, proposed 1, signed 5). The index already caps announcements without an operational instrument at 40 and weights status in intensity; this rerun drops them entirely."
+  ],
+  "source": "Source: NEIS Industrial Policy Strength module, methodology 0.9.0, rerun by NEIS on records filtered by date (project-level variant); NEIS analysis.",
+  "files": {
+    "white": {
+      "png": "figures/05_industrial_policy/white/05E_enacted_vs_all_records.png",
+      "svg": "figures/05_industrial_policy/white/05E_enacted_vs_all_records.svg",
+      "pdf": "figures/05_industrial_policy/white/05E_enacted_vs_all_records.pdf"
+    },
+    "blue": {
+      "png": "figures/05_industrial_policy/blue/05E_enacted_vs_all_records.png",
+      "svg": "figures/05_industrial_policy/blue/05E_enacted_vs_all_records.svg"
+    },
+    "data": "figures/05_industrial_policy/data/05E_enacted_vs_all_records.csv"
+  },
+  "height_in": {
+    "white": 7.7964,
+    "blue": 7.7964
+  },
+  "rendered": "2026-12-02 19:01",
+  "coverage": "19 countries x 7 clean technologies x 6 stages",
+  "vintage": "IPS 0.9.0 config; records as of 2026-11-30; reruns 2026-12",
+  "caveats": [
+    "Additions-only reconstruction; lapses and repeals during 2026 are missing from the 2025 snapshot.",
+    "68% of records carry no date and are assumed to predate both cutoffs.",
+    "The big 2026 announcements are mostly strategies or proposals, which the index caps at 40 or has not yet recorded."
+  ],
+  "event_link": "Moment 5: did 2026's headline strategies move policy strength?",
+  "question_2027": "Will the Japan Growth Strategy, K-GX, the EU IAA and Korea's production tax credit become operational, recorded instruments in 2027?",
+  "data_quality": "low-medium: dating is sparse and lapses cannot be reconstructed",
+  "originality": "high",
+  "measures": "Strength with and without non-enacted records.",
+  "finding": "Largest dependence on non-enacted records: US 3.4 points, Korea 1.3 points, France 1.2 points.",
+  "publication": false,
+  "variant_of": "05E_strength_change_2025_2026",
+  "headline": "Announced and signed measures add little to measured strength"
+}

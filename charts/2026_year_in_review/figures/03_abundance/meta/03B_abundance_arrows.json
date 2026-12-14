@@ -1,0 +1,40 @@
+{
+  "id": "03B_abundance_arrows",
+  "family": "03_abundance",
+  "title": "Since 2015, real industrial power got dearer in Korea, Japan and the EU and cheaper in the US",
+  "subtitle": "Movement from 2015 (hollow) to 2024 (arrowhead): generation per person vs real industrial electricity price",
+  "notes": [
+    "Note: Prices deflated with each economy's GDP deflator (EU: Eurostat EU-27 GDP price index) and converted at 2024 exchange rates, so currency swings do not drive the arrows. Japan fiscal years. China and India: no comparable price series."
+  ],
+  "source": "Sources: as Chart 3B.",
+  "files": {
+    "white": {
+      "png": "figures/03_abundance/white/03B_abundance_arrows.png",
+      "svg": "figures/03_abundance/white/03B_abundance_arrows.svg",
+      "pdf": "figures/03_abundance/white/03B_abundance_arrows.pdf"
+    },
+    "blue": {
+      "png": "figures/03_abundance/blue/03B_abundance_arrows.png",
+      "svg": "figures/03_abundance/blue/03B_abundance_arrows.svg"
+    },
+    "data": "figures/03_abundance/data/03B_abundance_arrows.csv"
+  },
+  "height_in": {
+    "white": 6.7131,
+    "blue": 6.7131
+  },
+  "rendered": "2026-12-02 19:10",
+  "measures": "Change 2015-2024 in generation per person and real industrial electricity price.",
+  "finding": "US: 12.7->12.9 MWh/person, $89->$81/MWh (real 2024); EU: 6.5->6.2 MWh/person, $141->$181/MWh (real 2024); Japan (FY): 8.1->8.2 MWh/person, $139->$173/MWh (real 2024); Korea: 10.7->12.1 MWh/person, $93->$123/MWh (real 2024)",
+  "coverage": "US, EU, Japan (FY), Korea; 2015 and 2024",
+  "vintage": "Ember release of 1 Dec 2026; IEA highlights Oct 2026 edition; WDI API Nov 2026; Eurostat Oct 2026; EIA EPA Oct 2026; METI Apr 2026; EPSIS retrieved 2 Dec 2026",
+  "publication": true,
+  "recommended": false,
+  "variant_of": "03B_abundance_geography",
+  "caveats": [
+    "Two endpoints only; 2022 price spike not shown."
+  ],
+  "data_quality": "medium",
+  "originality": "medium-high",
+  "suitability": "high"
+}

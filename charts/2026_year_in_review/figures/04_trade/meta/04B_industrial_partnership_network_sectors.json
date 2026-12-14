@@ -1,0 +1,40 @@
+{
+  "id": "04B_industrial_partnership_network_sectors",
+  "family": "04_trade",
+  "title": "Three different architectures: minerals, nuclear and trade",
+  "subtitle": "2026 agreements by sector; same encoding as Chart 4B, each panel with its own force-directed layout",
+  "notes": [
+    "Note: The legend in panel C applies to all panels. Panel A leaves plurilateral agreement squares unlabelled (named in Chart 4B analytical). An agreement covering several technologies appears in each relevant minerals or nuclear panel; batteries (8) and grid (2) are too sparse for their own network and are shown in Chart 4C."
+  ],
+  "source": "Sources: NEIS 2026 agreements database (77 records verified against government, institution or company sources, Nov-Dec 2026), built on the NEIS partnership-agreements layer; World Bank WDI (manufacturing value added).",
+  "files": {
+    "white": {
+      "png": "figures/04_trade/white/04B_industrial_partnership_network_sectors.png",
+      "svg": "figures/04_trade/white/04B_industrial_partnership_network_sectors.svg",
+      "pdf": "figures/04_trade/white/04B_industrial_partnership_network_sectors.pdf"
+    },
+    "blue": {
+      "png": "figures/04_trade/blue/04B_industrial_partnership_network_sectors.png",
+      "svg": "figures/04_trade/blue/04B_industrial_partnership_network_sectors.svg"
+    },
+    "data": "figures/04_trade/data/04B_industrial_partnership_network_sectors.csv"
+  },
+  "height_in": {
+    "white": 15.3534,
+    "blue": 15.3534
+  },
+  "rendered": "2026-12-02 19:01",
+  "event_link": "The 2026 trade war (IEEPA tariffs struck down in Feb, Section 122/301 replacements) and China's rare-earth export controls pushed governments toward minerals frameworks, investment packages and managed-trade deals rather than conventional FTAs.",
+  "data_quality": "Medium: every 2026 record cites a primary or authoritative source, but the database is a curated census, not a complete enumeration; China-led and South-South agreements are under-captured.",
+  "vintage": "Agreements verified 2026-11-06 (NEIS layer) and 2026-12-02 (web checks); WDI MVA latest year per country (mostly 2023-2024).",
+  "measures": "Sector networks for critical minerals, nuclear and trade agreements.",
+  "finding": "Minerals agreements radiate from the US; nuclear deals split into a US-led group (Korea, Saudi Arabia, Poland, Slovakia, Hungary) and Russian plant agreements with Vietnam and Kazakhstan; trade deals put the EU and China at the centre, not the US.",
+  "coverage": "All international records by sector",
+  "caveats": [
+    "Batteries and grid omitted for sparsity"
+  ],
+  "publication": false,
+  "variant_of": "04B_industrial_partnership_network",
+  "originality": "High",
+  "suitability": "Medium"
+}
