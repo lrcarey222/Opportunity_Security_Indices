@@ -1,9 +1,9 @@
 {
   "schema": "aib-review-qc-summary",
   "schema_version": 1,
-  "data_release": "rel-52b840f35853",
+  "data_release": "rel-1e35982a6636",
   "built_at": "2026-12-11T00:00:00Z",
-  "app_commit": "c0c540d6",
+  "app_commit": "4edc9111",
   "layer": "bundle",
   "status": {
     "pass": 31,
@@ -18,7 +18,7 @@
       "area": "provenance",
       "status": "pass",
       "n": 0,
-      "detail": "posture manifest and core stamped 2026-12-11T06:23:28Z @ c0b44e28",
+      "detail": "posture manifest and core stamped 2026-12-11T16:32:51Z @ 5ea6f5b1-dirty",
       "examples": []
     },
     {
@@ -76,7 +76,7 @@
       "area": "provenance",
       "status": "info",
       "n": 4,
-      "detail": "the bundles come from 4 commits (c0b44e28, 4bb2adc, 0c79f765, a54a9d3) and 4 export dates (2026-10-30, 2026-10-31, 2026-12-02, 2026-12-11); only the data release ID ties them together",
+      "detail": "the bundles come from 4 commits (5ea6f5b1-dirty, 4bb2adc, 0c79f765, a54a9d3) and 4 export dates (2026-10-30, 2026-10-31, 2026-12-02, 2026-12-11); only the data release ID ties them together",
       "examples": []
     },
     {
@@ -85,7 +85,7 @@
       "area": "provenance",
       "status": "pass",
       "n": 0,
-      "detail": "data release rel-52b840f35853: every bundle stamp present",
+      "detail": "data release rel-1e35982a6636: every bundle stamp present",
       "examples": []
     },
     {
@@ -166,7 +166,7 @@
       "area": "posture.completeness",
       "status": "pass",
       "n": 14124,
-      "detail": "manifest counts.choices equal the core: watch 6549, accelerate 514, not_assessed 4887, partner 1462, secure 228, preserve 112, catch_up 372",
+      "detail": "manifest counts.choices equal the core: watch 6543, accelerate 514, not_assessed 4887, partner 1458, secure 228, preserve 116, catch_up 378",
       "examples": []
     },
     {
@@ -437,21 +437,21 @@
       "area": "robustness",
       "status": "info",
       "n": 14124,
-      "detail": "posture cells under the bundle-layer specs: stable 7628, sensitive 437, fragile 944, not testable 5115; fence change 1234. Not runnable on the bundle (pipeline layer): market-only gate 0.33 / Unknown counted 0.5 (needs node attributes); need floor 0.05 (needs supply_chain_need_score and the uncapped percentile); deployment needing >= 2 families (the rule for a one-family cell is not defined in the bundle); need-floor-cap-aware need 0.60 (the bundle does not mark capped need); prize family weights (needs the family scores of every cell).",
+      "detail": "posture cells under the bundle-layer specs: stable 7628, sensitive 437, fragile 944, not testable 5115; fence change 1233. Not runnable on the bundle (pipeline layer): market-only gate 0.33 / Unknown counted 0.5 (needs node attributes); need floor 0.05 (needs supply_chain_need_score and the uncapped percentile); deployment needing >= 2 families (the rule for a one-family cell is not defined in the bundle); need-floor-cap-aware need 0.60 (the bundle does not mark capped need); prize family weights (needs the family scores of every cell).",
       "examples": [
-        "need_plus: 211 cells flip (+14 possible)",
+        "need_plus: 210 cells flip (+14 possible)",
         "need_minus: 206 cells flip (+4 possible)",
         "large_min4: 205 cells flip (+66 possible)",
-        "prize_plus: 174 cells flip",
+        "prize_plus: 184 cells flip",
         "large_min6: 159 cells flip",
         "deployment_minus: 153 cells flip (+4 possible)",
         "deployment_fallback: 140 cells flip (+2 possible)",
         "deployment_plus: 102 cells flip (+2 possible)",
-        "prize_minus: 45 cells flip (+1 possible)",
+        "prize_minus: 35 cells flip (+1 possible)",
         "cp_minus: 24 cells flip (+2 possible)",
         "cp_plus: 19 cells flip",
-        "cp_strict: 6 cells flip",
-        "position_first_off: 3 cells flip"
+        "position_first_off: 7 cells flip",
+        "cp_strict: 6 cells flip"
       ],
       "layer": "bundle"
     },
@@ -562,29 +562,29 @@
         "fragile": 944,
         "not_testable": 5115
       },
-      "fence_change": 1234,
+      "fence_change": 1233,
       "by_driver": {
-        "supply_chain_need": 435,
+        "supply_chain_need": 434,
         "large_yard_min_signals": 430,
         "deployment_need": 261,
         "strategic_industrial_value": 220,
         "deployment_threshold_fallback": 142,
         "cp_contender_pct": 45,
-        "position_first": 3,
+        "position_first": 7,
         "cp_inclusive_rule": 6
       },
       "by_spec": {
         "need_minus": 206,
-        "need_plus": 211,
+        "need_plus": 210,
         "large_min4": 205,
         "large_min6": 159,
         "deployment_minus": 153,
-        "prize_plus": 174,
+        "prize_plus": 184,
         "deployment_plus": 102,
         "deployment_fallback": 140,
-        "prize_minus": 45,
+        "prize_minus": 35,
         "cp_plus": 19,
-        "position_first_off": 3,
+        "position_first_off": 7,
         "cp_minus": 24,
         "cp_strict": 6
       },

@@ -33,7 +33,7 @@
 "tranche[z[CELL_PTC_ADD,2031,2]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[CELL_PTC_ADD,2031,3]]","tranche","<=",0,0,0,TRUE,0
 "tranche[z[CELL_PTC_ADD,2032,2]]","tranche","<=",0,-1,1,FALSE,0
-"tranche[z[CELL_PTC_ADD,2032,3]]","tranche","<=",0,-1,1,FALSE,0
+"tranche[z[CELL_PTC_ADD,2032,3]]","tranche","<=",0,0,0,TRUE,0
 "exclusive[project:MAGPLANT]","exclusive","<=",1,1,0,TRUE,0
 "prereq[GRA_DOM_LG,2027]","prerequisite",">=",0,0,0,TRUE,0
 "prereq[GRA_DOM_LG,2028]","prerequisite",">=",0,0,0,TRUE,0

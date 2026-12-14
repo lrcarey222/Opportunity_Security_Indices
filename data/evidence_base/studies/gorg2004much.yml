@@ -1,0 +1,286 @@
+study:
+  study_id: gorg2004much
+  title: "Much Ado about Nothing? Do Domestic Firms Really Benefit from Foreign Direct Investment?"
+  authors: ["Gorg, Holger", "Greenaway, David"]
+  year: 2004
+  journal_or_publisher: "The World Bank Research Observer 19(2): 171-197"
+  doi: "10.1093/wbro/lkh019"
+  working_paper_id: "IZA DP 944"
+  url: "https://docs.iza.org/dp944.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "IZA Discussion Paper 944 (November 2003)", url: "https://docs.iza.org/dp944.pdf", relation: earlier_working_paper}
+    - {label: "CEPR Discussion Paper 3485", url: "http://www.cepr.org/active/publications/discussion_papers/dp.php?dpno=3485", relation: same_working_paper_other_series}
+    - {label: "World Scientific book-chapter reprint", url: "https://doi.org/10.1142/9789814749237_0009", relation: related_work}
+  summary: >-
+    Narrative review of econometric evidence on whether domestic firms gain productivity, wage and export spillovers
+    from multinationals, the main justification for subsidies to attract FDI. Of 40 studies of within-industry
+    productivity spillovers, about half report positive effects, but most of these rely on cross-sections that confuse
+    multinationals choosing productive sectors with spillovers. Among firm-level panel studies only a handful find
+    positive aggregate effects, none in developing countries, while several, mostly in transition economies, find
+    negative effects consistent with multinationals taking market share. Wage and export spillovers are also mixed.
+    More positive results appear for firms with absorptive capacity, nearby firms, and backward linkages to suppliers.
+    On policy, the authors find investment incentives have small effects on location, may cancel out across competing
+    hosts and transfer rents to multinationals, and local-content style requirements have not been linked to
+    technology transfer. They favour general investments in skills and infrastructure.
+  research_designs: [literature_review]
+  primary_design: literature_review
+  pillars: [tools]
+  themes: [additionality]
+  countries: [WLD]
+  technologies: [manufacturing_general]
+  study_period: "Studies published to about 2003 covering data from the 1970s to early 2000s"
+  funding_conflicts: "Leverhulme Trust Programme Grant F114/BF and European Commission grant SERD-2002-00077; no conflicts stated."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://docs.iza.org/dp944.pdf"
+    - "https://api.openalex.org/works/doi:10.1093/wbro/lkh019"
+    - "https://api.crossref.org/works/10.1093/wbro/lkh019"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located via OpenAlex/Crossref; the free link (RePEc/IZA) gives IZA DP 944 (November 2003), which acknowledges WBRO referee reports, so it is close to the published text. Read abstract, introduction, Sections 3.1-3.5 (horizontal, vertical, wage and export spillovers), Section 4 (policy) and conclusions via pdftotext. Summary tables 2-6 sit at the end of the DP and were not read row by row. Page numbers refer to the IZA DP, not the WBRO pagination."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Review distinguishes cross-section from panel designs, which is its main credibility contribution; no formal quality scoring."}
+    identification_strategy: {rating: low, note: "Underlying studies are mostly conditional correlations of foreign presence with productivity; few address endogenous MNE location."}
+    measurement_quality: {rating: moderate, note: "Spillover measures (foreign share of sector) are crude and assume the FDI coefficient captures spillovers."}
+    counterfactual_credibility: {rating: low, note: "Few underlying studies have a credible counterfactual."}
+    sample_coverage: {rating: moderate, note: "40 productivity studies plus wage and export studies across developed, developing and transition economies; not systematic."}
+    statistical_uncertainty: {rating: not_applicable, note: "Vote-count synthesis; no pooled estimates."}
+    robustness: {rating: moderate, note: "Conclusion holds across country groups; vote counting is crude."}
+    external_validity: {rating: moderate, note: "Broad country coverage but evidence predates modern design-based studies."}
+    transparency_reproducibility: {rating: moderate, note: "Study lists given in tables; selection criteria informal."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified."}
+    neis_relevance: {rating: high, note: "Directly tests the spillover rationale for FDI incentives and local-content requirements."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Non-systematic inclusion; authors note possible omission of recent papers."}
+    policy_endogeneity: {level: high, note: "Underlying cross-section studies cannot separate MNE location choice from spillovers; authors emphasise this."}
+    reverse_causality: {level: high, note: "MNEs are attracted to productive sectors (cross-section bias)."}
+    omitted_variables: {level: high, note: "Authors assume the FDI coefficient reflects spillovers."}
+    pre_trend_violation: {level: not_applicable, note: "Review."}
+    anticipation_effects: {level: not_applicable, note: "Review."}
+    treatment_heterogeneity: {level: high, note: "Aggregate nulls may hide gains for high-absorptive-capacity firms and losses for others."}
+    spillovers_to_controls: {level: not_applicable, note: "Review."}
+    survivorship_bias: {level: some_concerns, note: "Domestic firms forced out by MNE competition drop out of underlying panels."}
+    publication_bias: {level: some_concerns, note: "Positive spillover results may be over-represented in published cross-sections."}
+    model_dependence: {level: some_concerns, note: "Results depend on spillover proxy (relative vs absolute foreign presence)."}
+  us_applicability: {rating: moderate, note: "Mostly non-US evidence, but bears on US state and federal incentives to attract foreign manufacturers (e.g. battery and semiconductor plants)."}
+
+policy_cases:
+  - policy_case_id: gorg2004much-pc1
+    program: "Subsidies and tax incentives to attract inward FDI, justified by expected spillovers to domestic firms"
+    legislation: []
+    instrument_ids: [firm_specific_incentive_deal, place_based_incentive]
+    objective: "Raise domestic productivity, wages and exports through spillovers from multinational entrants."
+    rationales: [knowledge_spillovers]
+    rationale_evidence: "Review finds the spillover rationale weakly supported: robust evidence of positive within-industry spillovers is limited."
+    barriers: [weak_supplier_ecosystem, workforce_capability_gap]
+    country: WLD
+    geographic_scale: global
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Hosts typically behind the MNE technology frontier."
+    implementation_period: "1970s-2000s (various)"
+    policy_intensity: "Examples cited: Alabama about $150,000 per employee for Mercedes (1994); UK $30,000-$50,000 per employee for Samsung and Siemens (p. 2)"
+    eligibility: "Foreign investors, often negotiated case by case."
+    conditionality: ""
+    design_features: [foreign_investment_treatment, generosity]
+    complementary_policies: "Trade openness, infrastructure, skills."
+    institutional_arrangements: "Competing national and subnational investment agencies."
+  - policy_case_id: gorg2004much-pc2
+    program: "Trade-related investment measures (local content, local equity, local hiring, technology transfer requirements)"
+    legislation: []
+    instrument_ids: [local_content_requirement]
+    objective: "Capture MNE rents and force upstream linkages and technology transfer."
+    rationales: [knowledge_spillovers]
+    rationale_evidence: "Assumed; review finds little evidence linking TRIMs to technology transfer."
+    barriers: [weak_supplier_ecosystem]
+    country: WLD
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Pre-Uruguay Round, partly phased out after 1995"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: "Local content, export minimums, equity and hiring requirements."
+    design_features: [domestic_content, performance_conditionality]
+    complementary_policies: ""
+    institutional_arrangements: "Difficult to specify and monitor."
+
+findings:
+  - finding_id: gorg2004much-f1
+    instrument_attribution: package
+    policy_case_id: gorg2004much-pc1
+    research_question: "Does FDI generate within-industry productivity spillovers to domestic firms?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: mixed
+    assessment: "null"
+    causal_designation: synthesis
+    principal_result: "About half of 40 studies report positive horizontal spillovers, but most of those are cross-sections; among firm-level panels only six find positive aggregate effects (none in developing countries), several find negative effects, and 15 studies find no significant effect."
+    mechanism: "MNEs protect firm-specific assets; competition from lower-cost MNEs pushes domestic firms up their cost curves."
+    conditions: "Strongest negative evidence in transition economies."
+    limitations: "Vote-count review; underlying studies rarely identify causal effects."
+    design_features_tested: []
+    source_location: "Section 3.1, p. 6-7; Table 2"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gorg2004much-f2
+    instrument_attribution: package
+    policy_case_id: gorg2004much-pc1
+    research_question: "Which domestic firms benefit from FDI spillovers?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: synthesis
+    principal_result: "Studies that disaggregate find gains concentrated among firms with absorptive capacity (R&D-intensive, exporters, smaller technology gap) and firms located near multinationals."
+    mechanism: "Absorptive capacity and geographic proximity condition learning."
+    conditions: "Heterogeneous firm populations."
+    limitations: "Few studies per channel."
+    design_features_tested: []
+    source_location: "Sections 3.2 and 3.5, p. 8-11 and 14-15"
+    strategic_choices: [catch_up, partner]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gorg2004much-f3
+    instrument_attribution: package
+    policy_case_id: gorg2004much-pc1
+    research_question: "Do spillovers flow through supplier (vertical) linkages?"
+    pillar: tools
+    outcome_id: supplier_capability
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: synthesis
+    principal_result: "A small number of panel studies (Lithuania, Indonesia, Colombia, UK) find positive inter-industry spillovers, notably through backward linkages to local suppliers, though UK sector-level work also finds negative vertical effects in many sectors."
+    mechanism: "MNEs transfer technology and standards to local suppliers."
+    conditions: "Where local supplier bases exist."
+    limitations: "Thin evidence base at the time; not always separable into backward and forward linkages."
+    design_features_tested: []
+    source_location: "Section 3.2 (vertical spillovers), p. 11-12; Table 3"
+    strategic_choices: [catch_up, partner]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gorg2004much-f4
+    instrument_attribution: package
+    policy_case_id: gorg2004much-pc1
+    research_question: "Does FDI raise domestic wages or exports?"
+    pillar: tools
+    outcome_id: earnings
+    effect_sign: mixed
+    assessment: "null"
+    causal_designation: synthesis
+    principal_result: "Wage spillover evidence is mixed: positive in some cross-sections, negative in Mexico and Venezuela, and no effect on wage levels in UK firm panels. Export spillover evidence is also mixed."
+    mechanism: "MNEs pay wage premia; negative productivity spillovers can depress domestic wages."
+    conditions: ""
+    limitations: "Mostly industry-level or cross-sectional evidence."
+    design_features_tested: []
+    source_location: "Sections 3.3-3.4, p. 12-14; Tables 4-5"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: gorg2004much-f5
+    instrument_attribution: package
+    policy_case_id: gorg2004much-pc1
+    research_question: "Do investment incentives change where multinationals locate?"
+    pillar: tools
+    outcome_id: investment_creation
+    effect_sign: mixed
+    assessment: adverse
+    causal_designation: synthesis
+    principal_result: "Cited evidence suggests incentives have small effects on location, may offset each other when hosts compete, and likely redistribute income from hosts to multinationals; trade openness, infrastructure and skilled labour matter more."
+    mechanism: "Bidding wars among hosts transfer rents to investors."
+    conditions: "Competing jurisdictions."
+    limitations: "Brief summary of other reviews, not a systematic assessment."
+    design_features_tested:
+      - {feature: generosity, result: "Larger incentives do not reliably buy more FDI when competitors match them."}
+    source_location: "Section 4.2, p. 15-16"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gorg2004much-f6
+    policy_case_id: gorg2004much-pc2
+    research_question: "Do local-content and technology-transfer requirements produce technology transfer?"
+    pillar: tools
+    outcome_id: supplier_capability
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: synthesis
+    principal_result: "The limited work available has not established a direct link between TRIMs and transfer of useful technology; they are second-best, hard to specify and monitor, and less important than general policies."
+    mechanism: "A local content requirement is analytically an inferior input tariff."
+    conditions: ""
+    limitations: "Very thin evidence base cited."
+    design_features_tested:
+      - {feature: domestic_content, result: "No demonstrated technology-transfer benefit."}
+    source_location: "Section 4.3, p. 16-17; Table 6"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: gorg2004much-e1
+    finding_id: gorg2004much-f1
+    outcome_measure: "Number of reviewed studies reporting significant positive horizontal productivity spillovers"
+    treatment_measure: "Foreign presence in the domestic firm's industry"
+    estimate: 19
+    unit: "studies (of 40 reviewed)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "40 studies"
+    estimation_method: "Vote count"
+    specification: "All but eight of the 19 use cross-sectional data"
+    time_horizon: ""
+    baseline: ""
+    geography: WLD
+    technology: manufacturing_general
+    transferability: "Vote count, not an effect size."
+    source_location: "Section 3.1, p. 6 (Table 2 discussion)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Section 3.1, p. 6 (40 studies; 19 significant positive; all but eight cross-sectional)"
+  - estimate_id: gorg2004much-e2
+    finding_id: gorg2004much-f1
+    outcome_measure: "Number of reviewed studies finding no significant average horizontal spillover"
+    treatment_measure: "Foreign presence in the domestic firm's industry"
+    estimate: 15
+    unit: "studies (of 40 reviewed)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "40 studies"
+    estimation_method: "Vote count"
+    specification: "Six firm-level panel studies find positive aggregate effects; six find negative effects"
+    time_horizon: ""
+    baseline: ""
+    geography: WLD
+    technology: manufacturing_general
+    transferability: "Vote count, not an effect size."
+    source_location: "Section 3.1, p. 7"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Section 3.1, p. 7 (fifteen studies find no significant average effect; six panel studies positive, six negative)"

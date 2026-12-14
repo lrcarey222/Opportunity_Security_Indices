@@ -164,3 +164,16 @@ test_that("an indexed trend drops a peer that is near zero in the base year (no 
   expect_true(all(c("USA", "CHN", "SWE") %in% tr$shown))
   expect_lt(max(tr$rows$value), 2000)
 })
+
+test_that("index titles compare moves the right way round, including falls and flat lines", {
+  d <- list(countries = data.frame(iso3 = c("CAN", "USA", "MEX", "BRA"), country = c("Canada", "United States", "Mexico", "Brazil")))
+  tr <- function(f) list(rows = data.frame(x = c(2015, 2025)), base = 2015, final = f)
+  expect_match(cod_index_title("Canada's CO2 emissions", "CAN", tr(c(CAN = 101, USA = 90, MEX = 110, BRA = 100)), d),
+               "held steady between 2015 and 2025, while it rose in Mexico, fell in")
+  expect_match(cod_index_title("Canada's CO2", "CAN", tr(c(CAN = 101, USA = 90, MEX = 100)), d),
+               "while it fell in .* and held steady in Mexico")
+  t2 <- cod_index_title("Canada's coal output", "CAN", tr(c(CAN = 60, USA = 50, MEX = 80)), d)
+  expect_match(t2, "fell 40% between 2015 and 2025, less than in")
+  expect_no_match(t2, "faster")
+  expect_match(cod_index_title("Canada's solar", "CAN", tr(c(CAN = 300, USA = 200, MEX = 400)), d), "faster than .* but slower than")
+})

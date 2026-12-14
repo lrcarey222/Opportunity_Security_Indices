@@ -1,0 +1,130 @@
+study:
+  study_id: irwin2000did
+  title: "Did Late-Nineteenth-Century U.S. Tariffs Promote Infant Industries? Evidence from the Tinplate Industry"
+  authors: ["Irwin, Douglas A."]
+  year: 2000
+  journal_or_publisher: "The Journal of Economic History 60(2): 335-360"
+  doi: "10.1017/s0022050700025122"
+  working_paper_id: "NBER w6835"
+  url: "https://doi.org/10.1017/s0022050700025122"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 6835 (1998)", url: "https://doi.org/10.3386/w6835", relation: earlier_working_paper}
+  summary: >-
+    A historical test of the infant-industry case using US tinplate, which failed to take root before 1890 and grew
+    rapidly after the McKinley tariff. Per the abstract, Irwin estimates a probability model of domestic producers'
+    entry and exit, treating them as endogenous, and simulates a no-tariff counterfactual. The simulations suggest
+    domestic production would have started roughly a decade later anyway, once US iron and steel input prices
+    converged with British prices. The tariff therefore brought the industry forward rather than creating it, and
+    welfare calculations indicate the protection did not pass a cost-benefit test. This record is abstract-only:
+    the open NBER working paper was unavailable (site outage) and the journal version is paywalled, so model
+    details, magnitudes and the treatment of learning effects were not read.
+  research_designs: [structural_model, historical_comparative]
+  primary_design: structural_model
+  pillars: [tools]
+  themes: [sequencing]
+  countries: [USA]
+  technologies: [steel, heavy_industry]
+  study_period: "1870s-1900s (exact window not verified)"
+  funding_conflicts: "Not assessed (full text not read)."
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://api.openalex.org/works/doi:10.1017/s0022050700025122"
+    - "https://www.nber.org/papers/w6835"
+    - "https://ideas.repec.org/a/cup/jechis/v60y2000i02p335-360_02.html"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Bibliographic details via OpenAlex/Crossref (JEH 60(2):335-360, 2000). The batch's free link (NBER w6835) and papers.nber.org returned an NBER outage/bot page on 2026-12-10; no other legal free copy was found (Cambridge Core paywalled). Recorded from the OpenAlex abstract only: abstract_reviewed, no effect estimates."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Full text not read; an entry model with simulated counterfactual is plausible but untested here."}
+    identification_strategy: {rating: unclear, note: "Probability model of entry driven by relative input prices and the tariff; identification details not read."}
+    measurement_quality: {rating: unclear, note: "Historical price and production data; quality not assessed."}
+    counterfactual_credibility: {rating: moderate, note: "Counterfactual is tied to an observable driver (input-price convergence with Britain), per abstract."}
+    sample_coverage: {rating: moderate, note: "Single US industry, the canonical tinplate case."}
+    statistical_uncertainty: {rating: unclear, note: "Not read."}
+    robustness: {rating: unclear, note: "Not read."}
+    external_validity: {rating: low, note: "One nineteenth-century industry with a clear input-cost driver."}
+    transparency_reproducibility: {rating: unclear, note: "Not read."}
+    conflicts_of_interest: {rating: unclear, note: "Not assessed."}
+    neis_relevance: {rating: high, note: "Classic US infant-industry tariff case; counterweight to studies arguing protection created lasting advantage."}
+  bias_risks:
+    selection_bias: {level: not_applicable, note: "Single-industry structural counterfactual."}
+    policy_endogeneity: {level: unclear, note: "Tariff timing political; treatment in the model not read."}
+    reverse_causality: {level: unclear, note: "Not assessable from the abstract."}
+    omitted_variables: {level: unclear, note: "Not read."}
+    pre_trend_violation: {level: not_applicable, note: "No event design."}
+    anticipation_effects: {level: not_applicable, note: "No event design."}
+    treatment_heterogeneity: {level: not_applicable, note: "Single industry."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: unclear, note: "Not read."}
+    publication_bias: {level: low, note: "Result cuts against the policy."}
+    model_dependence: {level: high, note: "The 'decade later' and welfare results come from model simulations."}
+  us_applicability: {rating: low, note: "US case but a nineteenth-century tariff; relevant mainly as evidence that protection can accelerate entry that input costs would have produced anyway."}
+
+policy_cases:
+  - policy_case_id: irwin2000did-pc1
+    program: "McKinley Tariff of 1890 duty on imported tinplate"
+    legislation: ["Tariff Act of 1890 (McKinley Tariff)"]
+    instrument_ids: [tariff]
+    objective: "Establish a domestic tinplate industry (infant-industry protection)."
+    rationales: [learning_externalities]
+    rationale_evidence: "The paper tests the infant-industry rationale; per the abstract, input-price convergence rather than protection explains eventual viability."
+    barriers: [operating_cost_disadvantage, limited_production_experience]
+    country: USA
+    geographic_scale: national
+    technologies: [steel]
+    supply_chain_nodes: [Refining, Components]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: first_commercial
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Mature in Britain (the dominant exporter); nascent in the US."
+    implementation_period: "1890 onward"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: "None."
+    design_features: [duration]
+    complementary_policies: "High tariffs on iron and steel inputs (relationship not read in full text)."
+    institutional_arrangements: "Congressional tariff legislation."
+
+findings:
+  - finding_id: irwin2000did-f1
+    policy_case_id: irwin2000did-pc1
+    research_question: "Did tariff protection create the US tinplate industry or merely accelerate it?"
+    pillar: sectors
+    outcome_id: firm_entry_exit
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "Per the abstract, counterfactual simulations indicate domestic tinplate production would have emerged about a decade later without the McKinley duties, so the tariff accelerated rather than created the industry."
+    mechanism: "Entry became viable once US iron and steel input prices converged with British prices."
+    conditions: "Single industry where an observable input-cost gap drove viability."
+    limitations: "Abstract only; model-based counterfactual."
+    design_features_tested: []
+    source_location: "Abstract (OpenAlex record of JEH 60(2):335)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+  - finding_id: irwin2000did-f2
+    policy_case_id: irwin2000did-pc1
+    research_question: "Did the infant-industry tariff pass a cost-benefit test?"
+    pillar: tools
+    outcome_id: social_return
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_structural
+    principal_result: "Per the abstract, welfare calculations suggest the protection did not pass a cost-benefit test despite accelerating the industry."
+    mechanism: "Consumer costs of earlier protection exceeded the value of a decade's earlier start."
+    conditions: "Assumes the counterfactual entry date from the model."
+    limitations: "Abstract only; welfare magnitudes and assumptions not read."
+    design_features_tested: []
+    source_location: "Abstract (OpenAlex record of JEH 60(2):335)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+
+effect_estimates: []

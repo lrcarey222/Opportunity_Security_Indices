@@ -1,0 +1,71 @@
+point_id,source,name,company,technology,subcategory,status,status_group,capex_musd,tco2e,lat,lon,candidate_id,layer,stage,layer_basis
+ghgrp:1003212,EPA GHGRP,WISE ALLOYS LLC-ALLOYS PLANT,,,NAICS 331315,Operating,operating,0.0,155859.9,34.76174,-87.5869,AL-M22520,copper-aluminium-rolling,components,GHGRP NAICS 331315
+ghgrp:1002393,EPA GHGRP,High-Purity Silicon America Corporation,,,NAICS 331410,Operating,operating,0.0,35314.9,30.52339,-88.14111,AL-M33660,copper-nonferrous-smelting,refining,GHGRP NAICS 331410
+ghgrp:1004327,EPA GHGRP,ALMATIS INC - BAUXITE ARKANSAS,,,NAICS 331313,Operating,operating,0.0,61843.1,34.57522,-92.53173,AR-M30780,primary-aluminium,refining,GHGRP NAICS 331313
+ghgrp:1012053,EPA GHGRP,Huber Specialty Hydrates,,,NAICS 331313,Operating,operating,0.0,33325.4,34.57521,-92.53013,AR-M30780,primary-aluminium,refining,GHGRP NAICS 331313
+ghgrp:1001588,EPA GHGRP,"REYNOLDS FOIL, INC.",,,NAICS 331315,Operating,operating,0.0,43417.7,34.455,-92.90028,AR-M31680,copper-aluminium-rolling,components,GHGRP NAICS 331315
+ghgrp:1006947,EPA GHGRP,FREEPORT-MCMORAN MIAMI INC,,,NAICS 331410,Operating,operating,0.0,84247.7,33.42311,-110.80344,AZ-M37740,copper-nonferrous-smelting,refining,GHGRP NAICS 331410
+ghgrp:1013359,EPA GHGRP,Golden Aluminum Inc.,,,NAICS 331315,Operating,operating,0.0,25432.2,40.09581,-104.80277,CO-M24540,copper-aluminium-rolling,components,GHGRP NAICS 331315
+ghgrp:1013336,EPA GHGRP,"Bonnell Aluminum, Inc.",,,NAICS 331318,Operating,operating,0.0,17807.9,33.37984,-84.82169,GA-M12054,copper-aluminium-rolling,components,GHGRP NAICS 331318
+ghgrp:1007937,EPA GHGRP,Arconic US LLC,,,NAICS 331315,Operating,operating,0.0,269182.8,41.53115,-90.4682,IA-M19340,copper-aluminium-rolling,components,GHGRP NAICS 331315
+ghgrp:1004542,EPA GHGRP,Wieland Rolled Products North America,,,NAICS 331420,Operating,operating,0.0,27292.8,38.87007,-90.11595,IL-M41180,copper-aluminium-rolling,components,GHGRP NAICS 331420
+ghgrp:1001877,EPA GHGRP,ALCOA INC - WARRICK OPERATIONS,,,NAICS 331313,Operating,operating,0.0,4867518.5,37.915,-87.3328,IN-M21780,primary-aluminium,refining,GHGRP NAICS 331313
+ghgrp:1014352,EPA GHGRP,Kaiser Aluminum Warrick LLC,,,NAICS 331315,Operating,operating,0.0,159627.7,37.93212,-87.32473,IN-M21780,copper-aluminium-rolling,components,GHGRP NAICS 331315
+ghgrp:1014364,EPA GHGRP,SDI LaFarga - Copperworks,,,NAICS 331420,Operating,operating,0.0,31200.2,41.0729,-84.9653,IN-M23060,copper-aluminium-rolling,components,GHGRP NAICS 331420
+ghgrp:1013926,EPA GHGRP,Jupiter Aluminum Corp,,,NAICS 331315,Operating,operating,0.0,25389.0,41.59691,-87.48491,IN-M29414,copper-aluminium-rolling,components,GHGRP NAICS 331315
+ghgrp:1006666,EPA GHGRP,Century Aluminum Sebree LLC,,,NAICS 331313,Operating,operating,0.0,564341.4,37.65556,-87.50694,KY-M25775,primary-aluminium,refining,GHGRP NAICS 331313
+ghgrp:1002771,EPA GHGRP,LOGAN ALUMINUM INC,,,NAICS 331315,Operating,operating,0.0,230179.7,36.94288,-86.93738,KY-R112,copper-aluminium-rolling,components,GHGRP NAICS 331315
+ghgrp:1006853,EPA GHGRP,CENTURY ALUMINUM OF KENTUCKY,,,NAICS 331313,Operating,operating,0.0,0.5,37.94499,-86.78777,KY-R204,primary-aluminium,refining,GHGRP NAICS 331313
+ghgrp:1003341,EPA GHGRP,SOUTHWIRE COMPANY KENTUCKY PLANT,,,NAICS 331318,Operating,operating,0.0,57296.7,37.93491,-86.78805,KY-R204,copper-aluminium-rolling,components,GHGRP NAICS 331318
+ghgrp:1007929,EPA GHGRP,"ATLANTIC ALUMINA, GRAMERCY OPERATIONS",,,NAICS 331313,Operating,operating,0.0,802950.1,30.06658,-90.70182,LA-M35380,primary-aluminium,refining,GHGRP NAICS 331313
+ghgrp:1005534,EPA GHGRP,Magnitude 7 Metals LLC,,,NAICS 331313,Operating,operating,0.0,375032.3,36.5107,-89.56483,MO-R196,primary-aluminium,refining,GHGRP NAICS 331313
+ghgrp:1013819,EPA GHGRP,Mississippi Silicon,,,NAICS 331410,Operating,operating,0.0,130483.8,34.80594,-88.32305,MS-R099,copper-nonferrous-smelting,refining,GHGRP NAICS 331410
+ghgrp:1007601,EPA GHGRP,REC SILICON,,,NAICS 331410,Operating,operating,0.0,35244.9,45.97511,-112.69,MT-M15580,copper-nonferrous-smelting,refining,GHGRP NAICS 331410
+ghgrp:1013276,EPA GHGRP,Granges Americas Inc.- SRM,,,NAICS 331315,Operating,operating,0.0,16960.2,35.68232,-80.50724,NC-M16740,copper-aluminium-rolling,components,GHGRP NAICS 331315
+ghgrp:1007806,EPA GHGRP,KEYMARK CORP PLANT,,,NAICS 331318,Operating,operating,0.0,21923.4,42.9567,-74.3895,NY-M11220,copper-aluminium-rolling,components,GHGRP NAICS 331318
+ghgrp:1013293,EPA GHGRP,Aurubis Buffalo Inc.,,,NAICS 331420,Operating,operating,0.0,25392.9,42.94765,-78.89284,NY-M15380,copper-aluminium-rolling,components,GHGRP NAICS 331420
+ghgrp:1012517,EPA GHGRP,Alcoa USA Corp.,,,NAICS 331313,Operating,operating,0.0,285851.8,44.96584,-74.8935,NY-M32390,primary-aluminium,refining,GHGRP NAICS 331313
+ghgrp:1002583,EPA GHGRP,NOVELIS CORPORATION,,,NAICS 331315,Operating,operating,0.0,191768.2,43.49066,-76.45506,NY-M45060,copper-aluminium-rolling,components,GHGRP NAICS 331315
+ghgrp:1011259,EPA GHGRP,"Revere Copper Products, Inc.",,,NAICS 331420,Operating,operating,0.0,25175.8,43.20814,-75.43717,NY-M46540,copper-aluminium-rolling,components,GHGRP NAICS 331420
+ghgrp:1007957,EPA GHGRP,KAISER ALUMINUM (0145010093),,,NAICS 331318,Operating,operating,0.0,26176.2,40.01264,-82.46281,OH-M18140,copper-aluminium-rolling,components,GHGRP NAICS 331318
+ghgrp:1011243,EPA GHGRP,"Materion Brush, Inc.",,,NAICS 331410,Operating,operating,0.0,25060.5,41.48839,-83.21624,OH-M41780,copper-nonferrous-smelting,refining,GHGRP NAICS 331410
+ghgrp:1003379,EPA GHGRP,Arconic US LLC,,,NAICS 331315,Operating,operating,0.0,115844.1,40.06333,-76.32056,PA-M29540,copper-aluminium-rolling,components,GHGRP NAICS 331315
+ghgrp:1001885,EPA GHGRP,"Hydro Extrusion USA, LLC",,,NAICS 331318,Operating,operating,0.0,71009.5,40.63293,-76.18791,PA-M39060,copper-aluminium-rolling,components,GHGRP NAICS 331318
+ghgrp:1001891,EPA GHGRP,GLOBAL TUNGSTEN & POWDERS,,,NAICS 331410,Operating,operating,0.0,34669.3,41.78639,-76.44528,PA-M42380,copper-nonferrous-smelting,refining,GHGRP NAICS 331410
+ghgrp:1002112,EPA GHGRP,"Century Aluminum of South Carolina, Inc.",,,NAICS 331313,Operating,operating,0.0,421582.7,33.05174,-80.05429,SC-M16700,primary-aluminium,refining,GHGRP NAICS 331313
+ghgrp:1003494,EPA GHGRP,JW Aluminum,,,NAICS 331315,Operating,operating,0.0,52140.3,32.70387,-80.03114,SC-M16700,copper-aluminium-rolling,components,GHGRP NAICS 331315
+ghgrp:1010619,EPA GHGRP,"Hydro Extrusion USA, LLC.",,,NAICS 331318,Operating,operating,0.0,29165.9,42.88713,-97.35207,SD-M49460,copper-aluminium-rolling,components,GHGRP NAICS 331318
+ghgrp:1012170,EPA GHGRP,"Wacker Polysilicon North America, LLC",,,NAICS 331410,Operating,operating,0.0,46616.3,35.29867,-84.80075,TN-M17420,copper-nonferrous-smelting,refining,GHGRP NAICS 331410
+ghgrp:1002795,EPA GHGRP,ARCONIC TENNESSEE OPERATIONS,,,NAICS 331315,Operating,operating,0.0,208742.0,35.81182,-83.96958,TN-M28940,copper-aluminium-rolling,components,GHGRP NAICS 331315
+ghgrp:1011034,EPA GHGRP,"Bonnell Aluminum, Inc.",,,NAICS 331318,Operating,operating,0.0,29644.1,36.26626,-85.95816,TN-M34980,copper-aluminium-rolling,components,GHGRP NAICS 331318
+ghgrp:1012375,EPA GHGRP,"Granges Americas, Inc",,,NAICS 331315,Operating,operating,0.0,106488.1,36.01828,-88.38193,TN-R110,copper-aluminium-rolling,components,GHGRP NAICS 331315
+ghgrp:1002494,EPA GHGRP,ASARCO LLC AMARILLO COPPER REFINERY,,,NAICS 331410,Operating,operating,0.0,445.5,35.28472,-101.73018,TX-M11100,copper-nonferrous-smelting,refining,GHGRP NAICS 331410
+ghgrp:1002197,EPA GHGRP,PHELPS DODGE REFINING CORPORATION,,,NAICS 331410,Operating,operating,0.0,87141.0,31.76333,-106.38015,TX-M21340,copper-nonferrous-smelting,refining,GHGRP NAICS 331410
+ghgrp:1012481,EPA GHGRP,"Hydro Extrusion USA, LLC",,,NAICS 331318,Operating,operating,0.0,21964.2,40.12944,-111.64689,UT-M39340,copper-aluminium-rolling,components,GHGRP NAICS 331318
+ghgrp:1000030,EPA GHGRP,US MAGNESIUM LLC,,,NAICS 331410,Operating,operating,0.0,13187.2,40.91346,-112.7345,UT-M41620,copper-nonferrous-smelting,refining,GHGRP NAICS 331410
+ghgrp:1003562,EPA GHGRP,ALCOA INTALCO WORKS,,,NAICS 331313,Operating,operating,0.0,8533.4,48.8455,-122.7055,WA-M13380,primary-aluminium,refining,GHGRP NAICS 331313
+ghgrp:1007200,EPA GHGRP,REC SOLAR GRADE SILICON,,,NAICS 331410,Operating,operating,0.0,5955.6,47.0406,-119.1942,WA-M34180,copper-nonferrous-smelting,refining,GHGRP NAICS 331410
+ghgrp:1002056,EPA GHGRP,Kaiser Aluminum Washington,,,NAICS 331315,Operating,operating,0.0,124834.3,47.68707,-117.21267,WA-M44060,copper-aluminium-rolling,components,GHGRP NAICS 331315
+ghgrp:1002751,EPA GHGRP,Skana Aluminum Company,,,NAICS 331315,Operating,operating,0.0,20464.8,44.12862,-87.63048,WI-M31820,copper-aluminium-rolling,components,GHGRP NAICS 331315
+usgs:mineplant-575,USGS mineplant 2003,Copper Queen Branch Mine,,,Copper (mine),Active 2003,operating,0.0,,31.429,-109.892,AZ-M43420,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-576,USGS mineplant 2003,Johnson Camp Mine,,,Copper (mine or plant),Active 2003,operating,0.0,,32.1,-110.062,AZ-M43420,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-578,USGS mineplant 2003,Miami Mine,,,Copper (mine),Active 2003,operating,0.0,,33.396,-110.881,AZ-M37740,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-579,USGS mineplant 2003,Miami Unit,,,Copper (mine or plant),Active 2003,operating,0.0,,33.379,-110.956,AZ-M37740,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-580,USGS mineplant 2003,Pinto Valley Mine,,,Copper (mine or plant),Active 2003,operating,0.0,,33.412,-110.964,AZ-M37740,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-585,USGS mineplant 2003,Morenci Mine,,,Copper (mine or plant),Active 2003,operating,0.0,,33.067,-109.342,AZ-R126,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-587,USGS mineplant 2003,Mineral Park Mine,,,Copper (mine),Active 2003,operating,0.0,,35.371,-114.152,AZ-M29420,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-588,USGS mineplant 2003,Mission Complex,,,Copper (mine),Active 2003,operating,0.0,,32.001,-111.053,AZ-M46060,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-589,USGS mineplant 2003,Silver Bell Mine,,,Copper (mine or plant),Active 2003,operating,0.0,,32.42,-111.54,AZ-M46060,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-590,USGS mineplant 2003,Sierrita Mine,,,Copper (mine or plant),Active 2003,operating,0.0,,31.871,-111.148,AZ-M46060,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-593,USGS mineplant 2003,Ray Mine,,,Copper (mine or plant),Active 2003,operating,0.0,,33.183,-110.99,AZ-M38060,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-595,USGS mineplant 2003,Bagdad Mine,,,Copper (mine or plant),Active 2003,operating,0.0,,34.59,-113.236,AZ-M39150,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-597,USGS mineplant 2003,Galena Mine,,,Copper (mine),Active 2003,operating,0.0,,47.486,-115.955,ID-R195,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-599,USGS mineplant 2003,Buick-Casteel Mine,,,Copper (mine),Active 2003,operating,0.0,,37.604,-91.132,MO-R196,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-600,USGS mineplant 2003,Viburnum #28 Mine,,,Copper (mine),Active 2003,operating,0.0,,37.716,-91.115,MO-R196,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-601,USGS mineplant 2003,Brushy Creek,,,Copper (mine),Active 2003,operating,0.0,,37.538,-91.129,MO-R196,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-602,USGS mineplant 2003,Fletcher Mine,,,Copper (mine),Active 2003,operating,0.0,,37.466,-91.109,MO-R196,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-603,USGS mineplant 2003,Sweetwater Mine,,,Copper (mine),Active 2003,operating,0.0,,37.36,-91.148,MO-R196,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-604,USGS mineplant 2003,Continental East Mine,,,Copper (mine or plant),Active 2003,operating,0.0,,46.005,-112.51,MT-M15580,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-606,USGS mineplant 2003,Chino Mine,,,Copper (mine or plant),Active 2003,operating,0.0,,32.726,-108.169,NM-M43500,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-607,USGS mineplant 2003,Tyrone Mine,,,Copper (mine or plant),Active 2003,operating,0.0,,32.636,-108.372,NM-M43500,copper-mines,extraction,USGS USGS mineplant 2003
+usgs:mineplant-611,USGS mineplant 2003,Bingham Canyon Mine,,,Copper (mine),Active 2003,operating,0.0,,40.533,-112.15,UT-M41620,copper-mines,extraction,USGS USGS mineplant 2003

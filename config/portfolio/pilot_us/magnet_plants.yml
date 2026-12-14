@@ -1,0 +1,113 @@
+# Rare-earth permanent magnets (NdFeB) pilot: US_REE_MAG. Read by scripts/60_build_portfolio_magnets_dataset.R.
+# Tags: [S] sourced, [D] derived from sourced figures, [J] judgement (illustrative until reviewed). Capacity in t/yr of
+# magnets in plant configs, kt/yr in the model; money US$ (plant configs) and US$m (model).
+#
+# Magnet economics are on a CONVERSION basis: rare-earth materials are a pass-through priced the same for US and Chinese
+# makers (NdPr oxide trades globally; ex-China CIF ~$95-120/kg vs China ~$104/kg in 2026 [S: S&P Global, Benchmark, SMM]),
+# so the competitive gap is conversion cost and capital. "price" = magnet price minus materials (China conversion margin).
+
+sources:
+  DOD_MP_2025: "MP Materials-DoD agreement (Jul 2025): NdPr floor $110/kg for 10 years; 100% offtake of 10X magnets for 10 years; DoD $400m equity, $150m loan (heavy REE separation); $1bn JPMorgan/Goldman financing; US magnet capacity ~10,000 t (Independence 1,000->3,000 t + 10X ~7,000 t, commissioning 2028) [Payne Institute, FAS, MP release]"
+  EVAC_2023: "e-VAC Sumter SC: >$500m investment, $335m financing, $111.9m 48C credit; NdFeB + SmCo; capacity not disclosed; completed late 2025 [Fastmarkets, Argus, Charleston Business]"
+  SMM_2026: "Non-China NdFeB magnet production 20,000-25,000 t/yr of ~250,000 t global [SMM]"
+  IEA_CM_2026: "IEA Critical Minerals Dataset 2026: magnet REE demand (global) 92.6 kt 2025 -> 116 (2030) -> 131 (2035) STEPS; refining US 4.7 -> 9.39 -> 11.1 kt, Malaysia (Lynas) 4.59 -> 10.1"
+  COMTRADE_2024: "US imports HS 8505.11 (metal permanent magnets) 2024: 9.4 kt, China 7.08 kt (75%) [cib comtrade_energy_dyads_all.csv]"
+
+demand:
+  base_kt_2024: 9.4              # [D] US direct imports of metal permanent magnets (HS 8505.11) + ~0 domestic output in 2024; NdFeB is most but not all of 8505.11
+  growth:                        # [D] IEA global magnet REE demand growth vs 2025 (STEPS central; current policies low; high-demand high)
+    "2030": {low: 1.21, central: 1.25, high: 1.37}
+    "2035": {low: 1.35, central: 1.41, high: 1.59}
+  ndfeb_share_of_hs850511: {low: 0.8, central: 0.9, high: 1.0}   # [J]
+  # Consumption basis (--basis=consumption): magnets embedded in everything the US uses, incl. imported motors, drive
+  # units, nacelles and electronics. Global magnet demand ~257 kt in 2025 [D: IEA 92.6 kt magnet REO / ~0.36 kg REO per kg
+  # NdFeB]; US share of global magnet use [J] (US ~10% of EV batteries, larger shares in defence, industrial motors).
+  consumption_basis: {global_magnets_kt_2025: 257, us_share: {low: 0.10, central: 0.15, high: 0.20}}
+  partner_imports_kt_2024: 2.33  # [D] non-China 8505.11 imports 2024 (JPN 0.40, DEU 0.30, KOR 0.20, PHL 0.18, TWN 0.16, FIN 0.14 ...)
+  domestic_existing_kt: 1.0      # [S] MP Independence (Fort Worth) 1,000 t/yr
+
+# Committed under EXISTING policy (counted at zero additional fiscal cost; they enter as pipeline capacity).
+committed:
+  mp_dod:
+    label: "MP Materials Independence expansion + 10X plant (DoD 2025 agreement; existing policy)"
+    capacity_t: 9000             # [S] 2,000 expansion + ~7,000 10X
+    start: 2027
+    lead_years: 1                # [D] 10X commissioning 2028
+    ramp_years: 3
+    completion: {low: 0.5, central: 0.75, high: 0.95}   # [J]
+  evac:
+    label: "e-VAC Sumter (operating from late 2025)"
+    capacity_t: 1500             # [J] capacity undisclosed; placeholder pending company data
+    start: 2027
+    lead_years: 0
+    ramp_years: 2
+    completion: {low: 0.6, central: 0.9, high: 1.0}     # [J]
+
+plants:
+  magnet_us:
+    label: "New US NdFeB sintered magnet plant (10X scale)"
+    capacity: 5000               # [J] t/yr
+    capex: 714000000             # [D] ~$143k per t/yr: $1bn bank financing for the ~7,000 t 10X plant (financing used as a capex proxy)
+    build_years: 2
+    life: 20
+    utilization: 0.8
+    var_cost: 25000              # [J] US conversion cost per t (labour, energy, Dy/Tb grain-boundary diffusion, machining), excluding NdPr/Fe/B
+    fixed_opex: 15000000         # [J]
+    price: 17500                 # [J] China conversion margin per t (magnet price minus materials); no public magnet price series found
+    price_cv: 0.3
+    tax_rate: 0.25
+    dep_years: 10
+    debt_share: 0.5
+    cost_of_debt: 0.08
+    cost_of_equity: 0.13
+    loan_tenor: 15
+    external_benefit_per_unit: 0
+
+packages:
+  counterfactual:
+    label: "Existing policy only: 45X (magnets, critical-mineral components) - 10% of production costs [verify]"
+    production_incentive_share_of_var_cost: 0.10
+    incentive_years: 6
+  US_MAG_LPO:
+    label: "DOE/DoD loan + 45X"
+    production_incentive_share_of_var_cost: 0.10
+    incentive_years: 6
+    public_loan_rate: 0.045
+    debt_share: 0.7
+    loan_tenor: 15
+    credit_subsidy_rate_observed: 0.078
+
+stockpile:                       # strategic stock of finished magnets / magnet-equivalent NdPr alloy held by DLA
+  label: "NDS strategic stockpile of magnets / NdPr alloy (1 kt-per-year tranches)"
+  tranche_kt: 1
+  max_tranches: 12
+  stock_value_usd_per_t: 60000   # [D] ~0.36 kg NdPr oxide-equivalent x ~$104/kg + ~$20/kg conversion and other materials
+  net_cost_share: 0.15           # [J] value lost on rotation/obsolescence over the holding life (recovered on sale otherwise)
+  carry_rate: 0.03               # [J] annual storage, insurance and rotation cost as share of value
+  disruption_years: 1            # [J] the stock covers a disruption of this many years at the tranche rate
+  lead_years: 1
+
+allied:
+  offtake:
+    label: "Allied magnet offtake (Japan, Germany/VAC, Estonia/Neo), existing output beyond 2024 imports"
+    cap_kt: 2                    # [J] non-China output ~20-25 kt/yr (SMM_2026), mostly committed to partners' own makers
+    premium_usd_per_t: 20000     # [J] premium over China magnet price
+  jv:
+    label: "Allied magnet plant (Japan/Korea/EU maker), US co-funded"
+    partner: JPN
+    capex_mult: 0.85             # [J] experienced makers
+    var_cost_mult: 0.85          # [J]
+    build_years: 2
+    max_plants: 3
+    us_funding_share: 0.5
+    us_offtake_share: 0.5
+    crisis_survival: 0.9
+
+disruption:
+  heavy_ree_survival: 0.7        # [J] share of US/allied magnet output kept in a heavy-REE (Dy/Tb) cutoff without non-China heavy REE separation
+  allied_feed_survival: 0.6      # [J] share of allied magnet output that survives when Chinese REE feed is cut (Lynas/Australian feed supports the rest)
+  domestic_feed_survival: 0.9    # [J] MP is mine-to-magnet integrated; other US makers buy some feed abroad
+
+learning: {b: -0.113, opex_learning_annual: 0.03, opex_learning_years: 5}   # [J] same transfer as graphite (Evidence Base P-learning_rate)
+response: {theta: 0.05, sigma: 0.1, risk_premium: 0.5}                      # [J] illustrative, as graphite
+social_price: 17500                                                          # national value at import parity (China conversion margin)

@@ -13,7 +13,7 @@ pm_matrix <- function(model) {
 }
 
 # Solve a built model with GLPK. Returns list(status = "optimal" | "infeasible" | "error", x, objective).
-pm_solve_model <- function(model, lb = model$var$lb, ub = model$var$ub, types = model$var$type, time_limit_s = 120) {
+pm_solve_model <- function(model, lb = model$var$lb, ub = model$var$ub, types = model$var$type, time_limit_s = 300) {
   if (!pm_solver_available()) stop("Rglpk is not installed: install.packages('Rglpk') to solve the portfolio model.")
   n <- nrow(model$var)
   if (model$A$nrow == 0) { model$A$i <- 1L; model$A$j <- 1L; model$A$v <- 0; model$A$nrow <- 1; model$row <- rbind(model$row, data.frame(name = "dummy", group = "dummy", dir = "<=", rhs = 0, requirement = FALSE, scale = 1)) }
@@ -21,9 +21,13 @@ pm_solve_model <- function(model, lb = model$var$lb, ub = model$var$ub, types = 
   out <- Rglpk::Rglpk_solve_LP(
     obj = model$obj, mat = pm_matrix(model), dir = model$row$dir, rhs = model$row$rhs,
     bounds = list(lower = list(ind = seq_len(n), val = lb), upper = list(ind = seq_len(n), val = ub)),
-    types = ty, max = model$maximize, control = list(tm_limit = time_limit_s * 1000, canonicalize_status = TRUE)
+    types = ty, max = model$maximize, control = list(tm_limit = time_limit_s * 1000, canonicalize_status = FALSE, presolve = TRUE)
   )
-  st <- if (out$status == 0) "optimal" else "infeasible"
+  # GLPK codes: 5 optimal, 2 feasible (stopped at the time limit with an incumbent), 3/4 no feasible solution,
+  # 1 undefined (stopped before finding one), 6 unbounded. A time-limited stop is never reported as infeasibility.
+  code <- out$status
+  st <- if (code == 5) "optimal" else if (code == 2) "optimal" else if (code %in% c(3, 4)) "infeasible" else if (code == 1) "time_limit" else "error"
+  if (code == 2) attr(st, "time_limited") <- TRUE
   x <- out$solution; x[types == "I"] <- round(x[types == "I"])
   list(status = st, x = x, objective = out$optimum, raw = out)
 }
@@ -40,11 +44,29 @@ pm_run <- function(data, sc, duals = TRUE) {
   model <- pm_build_model(data, sc)
   sol <- pm_solve_model(model)
   res <- list(model = model, solution = sol, status = sol$status, scenario = sc$label)
+  if (sol$status == "time_limit") {
+    res$diagnosis <- data.frame(constraint = "(solver)", group = "solver", required = NA, shortfall = NA, share_unmet = NA,
+                                note = "solver time limit reached before any feasible solution; not evidence of infeasibility")
+    return(res)
+  }
   if (sol$status != "optimal") {
     res$diagnosis <- pm_diagnose(data, sc)
     return(res)
   }
-  res$results <- pm_extract(model, sol$x)
+  # max_resilience is lexicographic: best coverage first, then the cheapest portfolio that keeps it (a tie-break weight
+  # in one objective falls below GLPK's tolerance and leaves unneeded spending in the reported portfolio)
+  if (!is.na(model$mvar) && sol$status == "optimal") {
+    m2 <- model; m2$obj <- numeric(length(model$obj)); fe <- model$expr$fiscal_pv
+    for (q in seq_along(fe$vars)) m2$obj[fe$vars[q]] <- m2$obj[fe$vars[q]] + fe$coefs[q]
+    m2$maximize <- FALSE
+    lb <- model$var$lb; lb[model$mvar] <- max(0, sol$x[model$mvar] - 1e-9)
+    s2 <- pm_solve_model(m2, lb = lb)
+    if (s2$status == "optimal") { attr(s2$status, "time_limited") <- isTRUE(attr(sol$status, "time_limited")) || isTRUE(attr(s2$status, "time_limited")); sol <- s2; res$solution <- s2 }
+  }
+  res$time_limited <- isTRUE(attr(sol$status, "time_limited"))
+  res$results <- pm_extract(model, sol$x, x_cov = pm_flow_max(model, sol$x, "report"), x_clim = pm_flow_max(model, sol$x, "climate"),
+                            x_base = pm_flow_max(model, sol$x, "baseline"))
+  res$results$outcomes <- pm_outcomes(res$results, model$data)
   res$constraints <- pm_constraint_report(model, sol$x, duals = duals)
   res
 }
@@ -84,8 +106,45 @@ pm_constraint_report <- function(model, x, duals = TRUE, tol = 1e-6) {
   rep
 }
 
-# Extract portfolio, fiscal and outcome tables from a solution vector.
-pm_extract <- function(model, x) {
+# Reporting LPs over the chain flows (e, y, x), with the chosen portfolio held fixed (integers, every tranche, interactions,
+# compacts). Chain flows are otherwise only as large as the optimum needs. Three modes:
+#   "report"   stage coverage as solved: floors and the coverage level m kept; every flow weighted equally.
+#   "climate"  transition potential, scenario side: floors and m relaxed; flows weighted by avoided emissions per unit
+#              (outcome_params deploy_avoided_mt_per_unit), so shared inputs go to the deployment that avoids most.
+#   "baseline" the same rule with no new policy: every choice off, committed (forced) capacity on.
+# Returns the solution vector, or NULL when the LP fails (callers report NA, never a silent zero-flow fallback).
+pm_flow_max <- function(model, x, mode = c("report", "climate", "baseline")) {
+  mode <- match.arg(mode)
+  fv <- model$flow_vars %||% integer(0)
+  if (mode == "baseline") {
+    x <- numeric(length(model$obj))
+    x[model$Z$var] <- model$var$lb[model$Z$var]
+    if (length(model$Cv)) x[model$Cv] <- model$var$lb[model$Cv]
+  }
+  if (!length(fv)) return(x)
+  lb <- model$var$lb; ub <- model$var$ub
+  pin <- unique(c(which(model$var$type == "I"), model$Z$var, model$W$var, model$Cv))
+  lb[pin] <- x[pin]; ub[pin] <- x[pin]
+  m2 <- model; m2$obj <- numeric(length(model$obj)); m2$maximize <- TRUE
+  if (mode == "report") {
+    m2$obj[fv] <- 1
+    if (!is.na(model$mvar)) lb[model$mvar] <- max(0, x[model$mvar] - 1e-9)
+  } else {
+    m2$obj[fv] <- 1e-3
+    for (scv in model$stage_cov) {
+      a <- pm_outcome_param(model$data, "deploy_avoided_mt_per_unit", scv$capability_id)
+      if (!is.na(a)) { v <- intersect(scv$expr$vars, fv); m2$obj[v] <- 1e-3 + max(a, 0) }
+    }
+    if (!is.na(model$mvar)) lb[model$mvar] <- 0
+    rq <- m2$row$requirement; m2$row$rhs[rq] <- ifelse(m2$row$dir[rq] == ">=", -1e12, 1e12)   # floors do not bind
+  }
+  lp <- try(pm_solve_model(m2, lb = lb, ub = ub, types = rep("C", length(lb))), silent = TRUE)
+  if (inherits(lp, "try-error") || lp$status != "optimal") return(NULL)
+  lp$x
+}
+
+# Extract portfolio, fiscal and outcome tables from a solution vector (x_cov: solution used for stage coverage).
+pm_extract <- function(model, x, x_cov = x, x_clim = NULL, x_base = NULL) {
   Z <- model$Z; yrs <- model$years; iv <- model$data$interventions
   zval <- x[Z$var]
   on <- zval > 1e-6
@@ -134,15 +193,24 @@ pm_extract <- function(model, x) {
     afford_pv = ev(model$expr$afford_pv), jobs = ev(model$expr$jobs), competitive_capacity = ev(model$expr$competitive),
     exposure = sum(model$metrics$exposure * zval), fiscal_total_nominal = sum(fiscal_year$fiscal),
     partner_benefit_pv = sum(model$metrics$partner_benefit * zval), partner_fiscal_pv = sum(model$metrics$partner_fiscal * zval),
-    n_interventions = length(unique(sel$id)), coverage_min = if (!is.na(model$mvar)) x[model$mvar] else NA
+    n_interventions = length(unique(sel$id)), coverage_min = if (!is.na(model$mvar)) x[model$mvar] else NA,
+    investment = sum(model$metrics$investment * zval), investment_private = sum(model$metrics$investment_private * zval)
   )
   interactions_on <- if (nrow(model$W)) {
     we <- model$W[model$W$y == length(yrs), , drop = FALSE]
     data.frame(interaction_id = model$interactions$interaction_id[we$p], type = model$interactions$type[we$p], active = x[we$var] > 0.5)
   } else data.frame(interaction_id = character(0), type = character(0), active = logical(0))
   compacts_on <- if (length(model$Cv)) data.frame(compact_id = model$compacts$compact_id, adopted = x[model$Cv] > 0.5) else data.frame(compact_id = character(0), adopted = logical(0))
+  # trusted supply by stage under each disruption and resilience year (after chain material balance, if any)
+  cov <- if (length(model$stage_cov)) do.call(rbind, lapply(model$stage_cov, function(sc) {
+    at <- function(xx) if (is.null(xx)) NA_real_ else sum(sc$expr$coefs * xx[sc$expr$vars]) + sc$expr$const
+    v <- at(if (is.null(x_cov)) x else x_cov)
+    data.frame(capability_id = sc$capability_id, disruption = sc$disruption, year = sc$year, trusted_supply = v, demand = sc$demand,
+               coverage = if (sc$demand > 0) v / sc$demand else NA, climate_supply = at(x_clim), baseline_supply = at(x_base))
+  })) else data.frame(capability_id = character(0), disruption = character(0), year = numeric(0), trusted_supply = numeric(0), demand = numeric(0), coverage = numeric(0), climate_supply = numeric(0), baseline_supply = numeric(0))
+  rownames(cov) <- NULL
   list(portfolio = port, fiscal_by_year = fiscal_year, fiscal_by_category = fiscal_cat, capacity = do.call(rbind, capr),
-       totals = totals, interactions = interactions_on, compacts = compacts_on, eligibility = model$eligibility)
+       totals = totals, interactions = interactions_on, compacts = compacts_on, eligibility = model$eligibility, coverage = cov)
 }
 
 # Exhaustive enumeration for tiny instances (validation only): every start-year choice (or none) per eligible

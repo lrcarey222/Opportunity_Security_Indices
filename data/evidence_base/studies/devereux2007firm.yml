@@ -1,0 +1,151 @@
+study:
+  study_id: devereux2007firm
+  title: "Firm location decisions, regional grants and agglomeration externalities"
+  authors: ["Devereux, Michael P.", "Griffith, Rachel", "Simpson, Helen"]
+  year: 2007
+  journal_or_publisher: "Journal of Public Economics"
+  doi: "10.1016/j.jpubeco.2006.12.002"
+  working_paper_id: "IFS WP04/06"
+  url: "https://doi.org/10.1016/j.jpubeco.2006.12.002"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "IFS Working Paper W04/06, 'Agglomeration, regional grants and firm location' (2004)", url: "https://ideas.repec.org/p/ifs/ifsewp/04-06.html", relation: earlier_working_paper}
+    - {label: "SSRN 1308573 (submitted version; not accessible to automated download)", url: "https://doi.org/10.2139/ssrn.1308573", relation: accepted_manuscript}
+  summary: >-
+    Examines whether the UK's discretionary Regional Selective Assistance (RSA) grants, available only in designated
+    Assisted Areas, influenced where firms located new manufacturing plants, and how grants interact with
+    agglomeration. Per the abstracts, existing regional industrial structure shapes entry: firms in agglomerated
+    industries locate near same-industry plants, firms favour industrially diverse places, and foreign multinationals
+    locate near other foreign-owned plants in their industry. Grants have only a small effect on attracting plants to
+    eligible areas, and the journal version reports that firms respond less to grants in areas with few existing
+    plants in their industry, so subsidies struggle to pull investment to places lacking a base. Recorded from
+    abstracts only; no effect sizes are recorded.
+  research_designs: [observational_regression]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [place_based, additionality]
+  countries: [GBR]
+  technologies: [manufacturing_general]
+  study_period: "Not verified (abstract only)"
+  funding_conflicts: "Not verified (full text not read)."
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://ideas.repec.org/p/ifs/ifsewp/04-06.html"
+    - "https://ideas.repec.org/a/eee/pubeco/v91y2007i3-4p413-435.html"
+    - "https://api.openalex.org/works/doi:10.1016/j.jpubeco.2006.12.002"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located via OpenAlex and web search (JPubE 91(3-4), 413-435). Free copies (SSRN 1308573, UCL Discovery IFS WP PDF, IFS site, Oxford/Bristol/Manchester repositories) returned 403 or bot challenges to automated access, so no full text was read. Read the IFS WP04/06 abstract on IDEAS; the journal-abstract result on lower grant responsiveness where few same-industry plants exist is taken from abstract text relayed in web-search results, not read on the publisher page. No effect estimates recorded; a human should upgrade from the SSRN copy."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Full text not read; location-choice models of grant effects are vulnerable to endogenous eligibility and grant offers."}
+    identification_strategy: {rating: unclear, note: "Not verified; grant availability varies with Assisted Area status, which is set by local economic conditions."}
+    measurement_quality: {rating: unclear, note: "Not verified; plant-level UK data reported in abstracts."}
+    counterfactual_credibility: {rating: unclear, note: "Not verified."}
+    sample_coverage: {rating: unclear, note: "Not verified."}
+    statistical_uncertainty: {rating: unclear, note: "Not verified."}
+    robustness: {rating: unclear, note: "Not verified."}
+    external_validity: {rating: moderate, note: "UK discretionary regional grants; the agglomeration interaction is a general mechanism."}
+    transparency_reproducibility: {rating: unclear, note: "Not verified."}
+    conflicts_of_interest: {rating: unclear, note: "Funding not verified; academic authors at IFS."}
+    neis_relevance: {rating: high, note: "Directly tests whether place-based grants can steer plant location to places without an existing industrial base."}
+  bias_risks:
+    selection_bias: {level: unclear, note: "Not verified."}
+    policy_endogeneity: {level: some_concerns, note: "Assisted Area designation responds to local economic weakness."}
+    reverse_causality: {level: unclear, note: "Not verified."}
+    omitted_variables: {level: some_concerns, note: "Unobserved local attributes could drive both grant offers and location."}
+    pre_trend_violation: {level: not_applicable, note: "Location-choice design, not before-after."}
+    anticipation_effects: {level: unclear, note: "Not verified."}
+    treatment_heterogeneity: {level: some_concerns, note: "Abstract reports grant responsiveness varies with local same-industry presence."}
+    spillovers_to_controls: {level: unclear, note: "Not verified."}
+    survivorship_bias: {level: unclear, note: "Not verified."}
+    publication_bias: {level: unclear, note: "Not verified."}
+    model_dependence: {level: unclear, note: "Discrete-choice specification not verified."}
+  us_applicability: {rating: moderate, note: "Bears on US place-based siting incentives and bonus credits for distressed areas; UK grant scheme and period differ."}
+
+policy_cases:
+  - policy_case_id: devereux2007firm-pc1
+    program: "UK Regional Selective Assistance (RSA) discretionary grants in Assisted Areas"
+    legislation: []
+    instrument_ids: [place_based_incentive, capital_grant]
+    primary_instrument: place_based_incentive
+    objective: "Attract investment and jobs to designated disadvantaged areas."
+    rationales: [distributional_regional]
+    rationale_evidence: "Not assessed (abstract only)."
+    barriers: [high_upfront_capital, weak_supplier_ecosystem]
+    country: GBR
+    geographic_scale: subnational
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Not verified (abstract only)"
+    policy_intensity: ""
+    eligibility: "Projects in designated Assisted Areas."
+    conditionality: "Discretionary award."
+    design_features: [geographic_restriction, eligibility]
+    complementary_policies: ""
+    institutional_arrangements: ""
+
+findings:
+  - finding_id: devereux2007firm-f1
+    policy_case_id: devereux2007firm-pc1
+    instrument_attribution: primary
+    research_question: "Do place-based investment grants change where firms locate new plants?"
+    pillar: tools
+    outcome_id: investment_additionality
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "According to the abstracts, RSA grants have only a small (journal) or 'some' (WP) effect in attracting new plants to eligible areas."
+    mechanism: "Grants lower the cost of locating in Assisted Areas but are weak relative to other location factors."
+    conditions: "UK manufacturing entrants; areas eligible for RSA."
+    limitations: "Abstract only; effect sizes, identification and sample not verified."
+    design_features_tested: []
+    source_location: "Abstract (IFS WP04/06 on IDEAS; JPubE abstract via search results)"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: abstract_reviewed
+  - finding_id: devereux2007firm-f2
+    policy_case_id: devereux2007firm-pc1
+    instrument_attribution: primary
+    research_question: "Does an existing industrial base condition the effectiveness of place-based grants?"
+    pillar: tools
+    outcome_id: regional_impact
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Per the journal abstract, firms are less responsive to grants in areas with fewer existing plants in their industry, so grants are least effective precisely where there is no base to build on."
+    mechanism: "Co-location benefits from same-industry plants outweigh grant value in thin locations."
+    conditions: "Industries with agglomeration benefits."
+    limitations: "Abstract only (relayed via search results); magnitude not verified."
+    design_features_tested: [{feature: geographic_restriction, result: "Grants restricted to lagging areas compete against agglomeration pull elsewhere."}]
+    source_location: "Abstract (JPubE 2007)"
+    strategic_choices: [catch_up, preserve]
+    relevance: high
+    verification_status: abstract_reviewed
+  - finding_id: devereux2007firm-f3
+    policy_case_id: ""
+    research_question: "What drives where new plants locate?"
+    pillar: sectors
+    outcome_id: firm_entry_exit
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Per the abstracts, new plants in agglomerated industries locate near existing same-industry plants, firms are attracted to industrially diverse areas, and foreign multinationals locate near other foreign-owned plants in their industry."
+    mechanism: "Agglomeration and urbanisation externalities."
+    conditions: "UK manufacturing."
+    limitations: "Abstract only."
+    design_features_tested: []
+    source_location: "Abstract (IFS WP04/06 on IDEAS)"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: abstract_reviewed
+
+effect_estimates: []

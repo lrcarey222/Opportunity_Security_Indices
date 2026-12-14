@@ -1,0 +1,267 @@
+[
+ {
+  "n": 1,
+  "state_key": "R01_shortlist_ranking",
+  "slug": "shortlist_ranking",
+  "csv": "R01_shortlist_ranking.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "tables",
+  "title": "All 479 shortlisted regions, ranked, with their ten ratings",
+  "intro": "Search for a region or sort by any column. Tier 1 needs High Fit (8+ of 10) and at least Moderate Readiness (4+); within tiers, regions are ranked by Fit, then Readiness, then their competitiveness, decarbonization and catalytic ratings.",
+  "notes": "H High, M Moderate, L Low. Fit ratings: Compet. competitiveness and growth; Decarb. decarbonization potential; Feasib. implementation feasibility; Catalytic potential; Demo. demonstration value. Readiness ratings: People, Property, Power, Permit. permitting, Partner state partner. Each rating scores 0, 1 or 2. Many regions share scores, so small rank differences mean little.",
+  "searchable": true,
+  "rows_per_page": 20,
+  "heat_cols": [
+   "Compet.",
+   "Decarb.",
+   "Feasib.",
+   "Catalytic",
+   "Demo.",
+   "People",
+   "Property",
+   "Power",
+   "Permit.",
+   "Partner"
+  ],
+  "heat_map": {
+   "H": "#184f95",
+   "M": "#3987e5",
+   "L": "#86b6ef"
+  },
+  "sort_by": "Rank",
+  "sort_dir": "asc"
+ },
+ {
+  "n": 2,
+  "state_key": "R02_top20_competitiveness",
+  "slug": "top20_competitiveness",
+  "csv": "R02_top20_competitiveness.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-bars",
+  "label_col": "Region",
+  "value_col": "Score (0–100)",
+  "color_col": "Priority tier",
+  "categories": {
+   "Tier 1 – priority pilot candidates": "#184f95",
+   "Tier 2 – emerging opportunities": "#3987e5"
+  },
+  "value_format": "0",
+  "title": "Competitiveness: Austin, Dallas and Fort Worth score highest; 9 of the top 20 are Tier 1",
+  "intro": "The 20 shortlisted regions with the highest competitiveness and growth score. The score is a weighted average of each region's percentile rank among the 479 shortlisted regions on manufacturing jobs, specialization and growth, clean-manufacturing investment since 2022, manufacturing GDP, research universities and the readiness system's position and momentum scores. A score of 56 or more rates High.",
+  "notes": "Topping one rating doesn't guarantee Tier 1, which needs a Fit total of 8+ across all five Fit ratings. 9 of the 11 top-20 regions outside Tier 1 are large metros, and 10 of the 11 rate Low on Demonstration value, which favours mid-sized and smaller places, and types of region common across the country, as models for others (61 of the 71 large metros rate Low on it)."
+ },
+ {
+  "n": 3,
+  "state_key": "R03_top20_decarbonization",
+  "slug": "top20_decarbonization",
+  "csv": "R03_top20_decarbonization.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-bars",
+  "label_col": "Region",
+  "value_col": "Score (0–100)",
+  "color_col": "Priority tier",
+  "categories": {
+   "Tier 1 – priority pilot candidates": "#184f95",
+   "Tier 2 – emerging opportunities": "#3987e5"
+  },
+  "value_format": "0",
+  "title": "Decarbonization: Houston, Austin and San Antonio score highest; 11 of the top 20 are Tier 1",
+  "intro": "The 20 shortlisted regions with the highest decarbonization potential score. The score is a weighted average of each region's percentile rank among the 479 shortlisted regions on clean-tech manufacturing and industrial-decarbonization investment, heavy-industry emissions, jobs in electrification-related manufacturing and the economic area's best clean-tech sector fit. A score of 56 or more rates High.",
+  "notes": "Topping one rating doesn't guarantee Tier 1, which needs a Fit total of 8+ across all five Fit ratings. All 9 top-20 regions outside Tier 1 are large metros, and all 9 rate Low on Demonstration value, which favours mid-sized and smaller places, and types of region common across the country, as models for others (61 of the 71 large metros rate Low on it)."
+ },
+ {
+  "n": 4,
+  "state_key": "R04_top20_catalytic",
+  "slug": "top20_catalytic",
+  "csv": "R04_top20_catalytic.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-bars",
+  "label_col": "Region",
+  "value_col": "Score (0–100)",
+  "color_col": "Priority tier",
+  "categories": {
+   "Tier 1 – priority pilot candidates": "#184f95",
+   "Tier 2 – emerging opportunities": "#3987e5"
+  },
+  "value_format": "0",
+  "title": "Catalytic: Las Vegas, Austin and Atlanta score highest; 12 of the top 20 are Tier 1",
+  "intro": "The 20 shortlisted regions with the highest catalytic potential score. The score is a weighted average of each region's percentile rank among the 479 shortlisted regions on the clean-investment pipeline, the number of clean-tech projects, brownfield and retired power-plant sites, incentive stacking, readiness-system momentum, and whether the region has a shared, fixable constraint a zone could resolve. A score of 57 or more rates High.",
+  "notes": "Topping one rating doesn't guarantee Tier 1, which needs a Fit total of 8+ across all five Fit ratings. All 8 top-20 regions outside Tier 1 are large metros, and all 8 rate Low on Demonstration value, which favours mid-sized and smaller places, and types of region common across the country, as models for others (61 of the 71 large metros rate Low on it)."
+ },
+ {
+  "n": 5,
+  "state_key": "R05_tiers_by_state",
+  "slug": "tiers_by_state",
+  "csv": "R05_tiers_by_state.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-bars-stacked",
+  "title": "Ohio has the most Tier 1 regions (9), then South Carolina (7) and Georgia (5)",
+  "intro": "Shortlisted regions in each state by priority tier. 26 states have at least one Tier 1 region; Texas has the most shortlisted regions (26).",
+  "notes": "Metros that cross state lines are split, so each part counts in its own state. Alaska, District of Columbia, Hawaii and Vermont have no shortlisted regions.",
+  "series_colors": {
+   "Tier 1 – priority pilot candidates": "#184f95",
+   "Tier 2 – emerging opportunities": "#3987e5",
+   "Tier 3 – longer term": "#86b6ef"
+  }
+ },
+ {
+  "n": 6,
+  "state_key": "R06_tiers_by_region_type",
+  "slug": "tiers_by_region_type",
+  "csv": "R06_tiers_by_region_type.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-bars-stacked",
+  "percentages": true,
+  "title": "Every large metro passes the screens; about four in five micropolitan and rural areas don't",
+  "intro": "Share of each type of candidate region in each priority tier (number of regions in brackets). 16 of the 67 Tier 1 regions are large metros and 45 are other metros.",
+  "notes": "The first-stage screens use absolute thresholds – acres of industrial land, manufacturing jobs, dollars invested, tons emitted – which favour bigger places. Smaller places can still qualify through specialization (manufacturing's share of local jobs) or a single large investment.",
+  "series_colors": {
+   "Tier 1 – priority pilot candidates": "#184f95",
+   "Tier 2 – emerging opportunities": "#3987e5",
+   "Tier 3 – longer term": "#86b6ef",
+   "Not shortlisted": "#8f8d87"
+  }
+ },
+ {
+  "n": 7,
+  "state_key": "R07_measures_by_tier",
+  "slug": "measures_by_tier",
+  "csv": "R07_measures_by_tier.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-dot-plot",
+  "label_col": "Measure",
+  "group_col": "Rating",
+  "title": "Tier 1 regions stand out on scale – industry, land and workforce – far more than on specialization, growth or power prices",
+  "intro": "Median national percentile of the regions in each tier, among all 1,366 candidate regions (100 = highest). The biggest gaps between Tier 1 and regions that didn't make the shortlist are in heavy-industry greenhouse-gas emissions, industrial land near high-voltage power and skilled-trades certificates and degrees a year (65+ points); for manufacturing specialization, job growth and electricity price the gap is under 15.",
+  "notes": "Many measures are zero for most regions (no clean investment, no heavy industry), so ties share a percentile. Tier 1 regions are less specialized in manufacturing than Tier 3 regions: they are bigger, more diverse economies. Economic-area scores come from the Electro-Industrial Readiness System and are shared by every region in the same area.",
+  "categories": {
+   "Tier 1 – priority pilot candidates": "#184f95",
+   "Tier 2 – emerging opportunities": "#3987e5",
+   "Tier 3 – longer term": "#86b6ef",
+   "Not shortlisted": "#8f8d87"
+  }
+ },
+ {
+  "n": 8,
+  "state_key": "R08_measure_statistics",
+  "slug": "measure_statistics",
+  "csv": "R08_measure_statistics.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "tables",
+  "title": "The measures behind the ratings: how they vary across candidate regions",
+  "intro": "Distribution of each measure across the 1,366 candidate regions, with the median for Tier 1 regions and for regions that didn't make the shortlist. 9 measures have a median of zero: most regions have no clean-tech investment, heavy industry or research university.",
+  "notes": "Manufacturing job counts are missing where BLS suppresses county data to protect employers, and job growth only where both years are published. Readiness-system scores are for the economic area containing the region. Commercial project-tracker and subsidy data used in some ratings are not shown. Permitting and State partner ratings rest on yes/no and statewide measures, not shown here.",
+  "searchable": true,
+  "rows_per_page": 25
+ },
+ {
+  "n": 9,
+  "state_key": "R09_mfg_jobs_histogram",
+  "slug": "mfg_jobs_histogram",
+  "csv": "R09_mfg_jobs_histogram.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "stacked-column-chart",
+  "title": "Most candidate regions have under 5,000 manufacturing jobs; 63 of the 67 Tier 1 regions have more",
+  "intro": "Number of candidate regions by manufacturing employment, coloured by priority tier. 875 of 1,366 regions have fewer than 5,000 manufacturing jobs, the first-stage threshold for an industrial base on scale alone.",
+  "notes": "Smaller places can pass the industrial-base screen through specialization (manufacturing's share of local jobs at least 1.25 times the national share, with 2,000+ such jobs), $250M+ of clean-tech manufacturing investment, or 1 million+ tons a year of heavy-industry emissions. Not published: BLS suppressed the counts.",
+  "series_colors": {
+   "Tier 1 – priority pilot candidates": "#184f95",
+   "Tier 2 – emerging opportunities": "#3987e5",
+   "Tier 3 – longer term": "#86b6ef",
+   "Not shortlisted": "#8f8d87"
+  }
+ },
+ {
+  "n": 10,
+  "state_key": "R10_top20_manufacturing_jobs",
+  "slug": "top20_manufacturing_jobs",
+  "csv": "R10_top20_manufacturing_jobs.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-bars",
+  "label_col": "Region",
+  "value_col": "Manufacturing jobs",
+  "color_col": "Priority tier",
+  "categories": {
+   "Tier 1 – priority pilot candidates": "#184f95",
+   "Tier 2 – emerging opportunities": "#3987e5"
+  },
+  "value_format": "0,0",
+  "title": "Manufacturing jobs: Los Angeles, Chicago (IL portion) and Houston lead; 5 of the top 20 are Tier 1",
+  "intro": "The 20 candidate regions with the most manufacturing jobs, 2024 annual average, coloured by priority tier.",
+  "notes": "BLS Quarterly Census of Employment and Wages."
+ },
+ {
+  "n": 11,
+  "state_key": "R11_top20_clean_manufacturing_investment",
+  "slug": "top20_clean_manufacturing_investment",
+  "csv": "R11_top20_clean_manufacturing_investment.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-bars",
+  "label_col": "Region",
+  "value_col": "Investment ($M)",
+  "color_col": "Priority tier",
+  "categories": {
+   "Tier 1 – priority pilot candidates": "#184f95",
+   "Tier 2 – emerging opportunities": "#3987e5",
+   "Not shortlisted": "#8f8d87"
+  },
+  "value_format": "$0,0",
+  "title": "Clean-manufacturing investment: Greensboro, Baton Rouge and Houston lead; 9 of the top 20 are Tier 1",
+  "intro": "The 20 candidate regions with the most announced clean-manufacturing investment since 2022, in millions of 2024 dollars, coloured by priority tier; 6 didn't make the shortlist.",
+  "notes": "Clean Investment Monitor (Rhodium Group and MIT CEEPR), Q2 2026: manufacturing facilities announced since 2022, including some since cancelled."
+ },
+ {
+  "n": 12,
+  "state_key": "R12_top20_heavy_industry_emissions",
+  "slug": "top20_heavy_industry_emissions",
+  "csv": "R12_top20_heavy_industry_emissions.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-bars",
+  "label_col": "Region",
+  "value_col": "Emissions (thousand t CO2e)",
+  "color_col": "Priority tier",
+  "categories": {
+   "Tier 1 – priority pilot candidates": "#184f95",
+   "Tier 2 – emerging opportunities": "#3987e5",
+   "Not shortlisted": "#8f8d87"
+  },
+  "value_format": "0,0",
+  "title": "Heavy-industry emissions: Houston, Lake County, IN and Baton Rouge lead; 7 of the top 20 are Tier 1",
+  "intro": "The 20 candidate regions with the most greenhouse-gas emissions from heavy industry, thousand tons of CO2-equivalent a year, coloured by priority tier; 3 didn't make the shortlist.",
+  "notes": "EPA Greenhouse Gas Reporting Program, 2023: industrial facilities (refining, chemicals, metals, minerals, pulp and paper, food, other manufacturing), excluding power plants."
+ },
+ {
+  "n": 13,
+  "state_key": "R13_top20_industrial_land_near_high_voltage_power",
+  "slug": "top20_industrial_land_near_high_voltage_power",
+  "csv": "R13_top20_industrial_land_near_high_voltage_power.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "d3-bars",
+  "label_col": "Region",
+  "value_col": "Acres",
+  "color_col": "Priority tier",
+  "categories": {
+   "Tier 1 – priority pilot candidates": "#184f95",
+   "Tier 2 – emerging opportunities": "#3987e5",
+   "Tier 3 – longer term": "#86b6ef"
+  },
+  "value_format": "0,0",
+  "title": "Industrial land near high-voltage power: Houston, Chicago (IL portion) and Phoenix lead; 8 of the top 20 are Tier 1",
+  "intro": "The 20 candidate regions with the most acres of mapped industrial land in clusters of 100+ acres within 3 miles of a 230-kilovolt or larger substation or line, coloured by priority tier.",
+  "notes": "OpenStreetMap land use (not zoning or vacancy); EIA transmission lines; OpenStreetMap substations. Nearness to power lines doesn't mean grid capacity is available."
+ },
+ {
+  "n": 14,
+  "state_key": "R14_measures_all_regions",
+  "slug": "measures_all_regions",
+  "csv": "R14_measures_all_regions.csv",
+  "source_name": "RMI analysis of BLS QCEW, BEA, EIA, EPA, Clean Investment Monitor, OpenStreetMap, LBNL and other public data; Subnational Electro-Industrial Readiness System",
+  "type": "tables",
+  "title": "Look up any of the 1,366 candidate regions",
+  "intro": "Key measures behind the ratings for every candidate region. Search by name or state, or sort by any column to rank the regions on it.",
+  "notes": "Blank: not published or no data. Mfg specialization is manufacturing's share of local private jobs relative to the national share (1.0 = national average). Industrial land near HV power: acres in 100+ acre clusters within 3 miles of a 230 kV+ substation or line. Emissions exclude power plants.",
+  "searchable": true,
+  "rows_per_page": 20,
+  "sticky_first": true
+ }
+]
