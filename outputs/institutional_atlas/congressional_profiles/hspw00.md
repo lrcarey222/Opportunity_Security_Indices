@@ -9,21 +9,21 @@ _House Rule X, cl. 1(r)_
 ## Associated industrial policy instruments
 | Instrument | Programs | Authorities | Basis |
 |---|---|---|---|
-| capital_grant | 2 | baba_iija; cfi_23usc151; fta_low_no_49usc5339c; iija_nevi_formula | inferred |
-| domestic_content_rule | 2 | baba_iija; fta_low_no_49usc5339c | inferred |
-| enabling_infrastructure | 1 | baba_iija; cfi_23usc151; iija_nevi_formula | inferred |
-| government_procurement | 1 | fta_low_no_49usc5339c | inferred |
-| supplier_development_cluster | 1 | eda_tech_hubs_15usc3722a | inferred |
+| capital_grant | 2 | baba_iija; cfi_23usc151; fta_low_no_49usc5339c; iija_nevi_formula | inferred; reported_or_markup |
+| domestic_content_rule | 2 | baba_iija; fta_low_no_49usc5339c | inferred; reported_or_markup |
+| enabling_infrastructure | 1 | baba_iija; cfi_23usc151; iija_nevi_formula | inferred; reported_or_markup |
+| government_procurement | 1 | fta_low_no_49usc5339c | reported_or_markup |
+| supplier_development_cluster | 1 | eda_tech_hubs_15usc3722a | rule_interpretation |
 
 ## Statutory authorities
 | Authority | Title | Basis | Citation |
 |---|---|---|---|
 | baba_iija | Build America, Buy America Act (IIJA div. G, title IX, subtitle A) | inferred | House Rule X, cl. 1(r)(20) |
 | eda_pwed_act | Public Works and Economic Development Act of 1965 | rule_interpretation | T&I subcommittee jurisdiction statement |
-| eda_tech_hubs_15usc3722a | Regional Technology and Innovation Hub Program (Stevenson-Wydler Act sec. 28) | inferred | T&I subcommittee jurisdiction statement (EDA) |
-| iija_nevi_formula | IIJA div. J, title VIII: National Electric Vehicle Formula Program (NEVI) | inferred | House Rule X, cl. 1(r)(10),(19),(20) |
+| eda_tech_hubs_15usc3722a | Regional Technology and Innovation Hub Program (Stevenson-Wydler Act sec. 28) | rule_interpretation | T&I Subcommittee on Economic Development, Public Buildings, and Emergency Management jurisdiction statement |
+| iija_nevi_formula | IIJA div. J, title VIII: National Electric Vehicle Formula Program (NEVI) | reported_or_markup | House Rule X, cl. 1(r)(10),(19),(20) |
 | cfi_23usc151 | 23 U.S.C. 151(f): Charging and Fueling Infrastructure grant program | inferred | House Rule X, cl. 1(r)(10),(19),(20) |
-| fta_low_no_49usc5339c | 49 U.S.C. 5339(c): Low or No Emission Grants | inferred | House Rule X, cl. 1(r)(10),(19),(20) |
+| fta_low_no_49usc5339c | 49 U.S.C. 5339(c): Low or No Emission Grants | reported_or_markup | House Rule X, cl. 1(r)(20) |
 
 ## Executive institutions
 | Institution | Relationship | Basis |
@@ -48,9 +48,13 @@ _House Rule X, cl. 1(r)_
 ## Relevant sectors
 | Sector | Programs | Basis |
 |---|---|---|
-| clusters | 1 | inferred |
-| evs | 2 | inferred |
-| hydrogen | 1 | inferred |
+| clusters | 1 | rule_interpretation |
+| evs | 3 | inferred; reported_or_markup |
+| fossil | 2 | inferred; reported_or_markup |
+| grid_equipment | 1 | inferred |
+| hydrogen | 2 | inferred; reported_or_markup |
+| industrial_infrastructure | 1 | inferred |
+| workforce | 1 | reported_or_markup |
 
 ## Recent legislative activity (GovInfo BILLSTATUS, Atlas bill list)
 Referral and activity do not establish exclusive jurisdiction.

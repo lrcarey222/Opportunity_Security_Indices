@@ -33,8 +33,8 @@ Office headed by a Senate-confirmed Assistant Secretary under 42 U.S.C. 7133 (th
 | US-DOE-OFFICE-CRITICAL-MINERALS | DOE Office of Critical Minerals and Energy Innovation: Office of Critical Minerals, Materials, and Manufacturing (CM3) portfolio | administrator | active | source_checked |
 | US-BIL-BATTERY-GRANTS | DOE battery materials processing and battery manufacturing and recycling grants (IIJA sec. 40207) | administrator | active | source_checked |
 | US-BIL-BATTERY-GRANTS | DOE battery materials processing and battery manufacturing and recycling grants (IIJA sec. 40207) | allocator | active | ai_extracted |
-| US-DOE-2026-BATTERY-MATERIALS-GRANTS | DOE 2026 battery materials grants (third round, IIJA battery programs) | administrator | active | source_checked |
-| US-DOE-2026-BATTERY-MATERIALS-GRANTS | DOE 2026 battery materials grants (third round, IIJA battery programs) | allocator | active | ai_extracted |
+| US-DOE-2026-BATTERY-MATERIALS-GRANTS | DOE 2026 battery materials grants (third round, IIJA battery programs) | administrator | closed_to_new_awards | source_checked |
+| US-DOE-2026-BATTERY-MATERIALS-GRANTS | DOE 2026 battery materials grants (third round, IIJA battery programs) | allocator | closed_to_new_awards | ai_extracted |
 | US-DOE-SETO-RDD | DOE Solar Energy Technologies Office RD&D | administrator | unknown | ai_extracted |
 | US-DOE-SETO-RDD | DOE Solar Energy Technologies Office RD&D | allocator | unknown | ai_extracted |
 | US-DOE-WIND-RDD | DOE Wind Energy Technologies Office RD&D | administrator | unknown | ai_extracted |
@@ -47,11 +47,11 @@ Office headed by a Senate-confirmed Assistant Secretary under 42 U.S.C. 7133 (th
 | US-DOE-SUPERTRUCK3 | DOE SuperTruck 3 medium- and heavy-duty truck demonstrations | allocator | unknown | ai_extracted |
 | US-DOE-BATTERY-WORKFORCE | DOE lithium-battery workforce initiative | administrator | unknown | ai_extracted |
 | US-DOE-BATTERY-WORKFORCE | DOE lithium-battery workforce initiative | allocator | unknown | ai_extracted |
-| US-ENERGY-ACT-2020-MINERALS | Energy Act of 2020 critical-materials provisions | administrator | unknown | ai_extracted |
-| US-ENERGY-ACT-2020-MINERALS | Energy Act of 2020 critical-materials provisions | allocator | unknown | ai_extracted |
+| US-ENERGY-ACT-2020-MINERALS | Energy Act of 2020 critical-materials provisions | administrator | active | ai_extracted |
+| US-ENERGY-ACT-2020-MINERALS | Energy Act of 2020 critical-materials provisions | allocator | active | ai_extracted |
 | US-DOE-H2-ELECTROLYSIS | DOE Clean Hydrogen Electrolysis and Manufacturing and Recycling programs (EPAct 2005 secs. 815-816) | administrator | unknown | ai_extracted |
 | US-DOE-H2-ELECTROLYSIS | DOE Clean Hydrogen Electrolysis and Manufacturing and Recycling programs (EPAct 2005 secs. 815-816) | allocator | unknown | ai_extracted |
-| US-SOLSMART | DOE SolSmart and Solar Energy Innovation Network technical assistance | financier | unknown | ai_extracted |
+| US-SOLSMART | DOE SolSmart and Solar Energy Innovation Network technical assistance | financier | active | ai_extracted |
 
 ## Financial resources and authorities
 - **Budget resources (registry).** [{"fiscal_year":2026,"fiscal_measure":"appropriated","amount_usd":3100000000,"account_id":"089-0321","source_id":"pl_119_74","location":"Div. B Title III, 'Energy Efficiency and Renewable Energy' heading; of which $224,000,000 program direction"},{"note":"Sec. 311(c)(1) of Div. B derives $1,150,000,000 of the EERE amount by transfer from unobligated IIJA demonstration balances. MESC/MDO had no separate FY2026 heading."}]
@@ -81,16 +81,18 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-DOE-VTO-RDD | outlaid | $417.3m | TRUE |
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 5 | US-BIL-BATTERY-GRANTS; US-DOE-2026-BATTERY-MATERIALS-GRANTS; US-DOE-BATTERY-WORKFORCE; US-DOE-OFFICE-CRITICAL-MINERALS; US-ENERGY-ACT-2020-MINERALS | ips_mapping; stated_targeting |
-| critical_minerals | 4 | US-BIL-BATTERY-GRANTS; US-DOE-2026-BATTERY-MATERIALS-GRANTS; US-DOE-OFFICE-CRITICAL-MINERALS; US-ENERGY-ACT-2020-MINERALS | ips_mapping; stated_targeting |
-| evs | 6 | US-BIL-BATTERY-GRANTS; US-DOE-2026-BATTERY-MATERIALS-GRANTS; US-DOE-BATTERY-WORKFORCE; US-DOE-SUPERTRUCK3; US-DOE-VTO-RDD; US-ENERGY-ACT-2020-MINERALS | ips_mapping |
-| power_electronics | 1 | US-DOE-SETO-RDD | ips_mapping |
-| solar | 2 | US-DOE-SETO-RDD; US-SOLSMART | ips_mapping |
-| wind | 2 | US-DOE-WIND-RDD; US-ENERGY-ACT-2020-MINERALS | ips_mapping |
+| batteries | 4 | US-BIL-BATTERY-GRANTS; US-DOE-2026-BATTERY-MATERIALS-GRANTS; US-DOE-OFFICE-CRITICAL-MINERALS; US-DOE-VTO-RDD | explicit_targeting; formal_eligibility |
+| critical_minerals | 2 | US-DOE-OFFICE-CRITICAL-MINERALS; US-ENERGY-ACT-2020-MINERALS | explicit_targeting |
+| evs | 1 | US-DOE-VTO-RDD | explicit_targeting |
+| hydrogen | 2 | US-DOE-H2-ELECTROLYSIS; US-DOE-H2-RDD | explicit_targeting; formal_eligibility |
+| research_testing | 1 | US-ENERGY-ACT-2020-MINERALS | explicit_targeting |
+| solar | 2 | US-DOE-SETO-RDD; US-SOLSMART | explicit_targeting |
+| wind | 1 | US-DOE-WIND-RDD | explicit_targeting |
+| workforce | 2 | US-DOE-BATTERY-WORKFORCE; US-ENERGY-ACT-2020-MINERALS | explicit_targeting |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

@@ -46,18 +46,18 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 _No records._
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 2 | US-ADCVD-ALUMINIUM-FOIL; US-ADCVD-EMD | ips_mapping |
-| critical_minerals | 3 | US-ADCVD-ALUMINIUM-FOIL; US-ADCVD-EMD; US-ADCVD-SILICON-METAL | ips_mapping |
-| fossil | 2 | US-ADCVD-FOUNDRY-COKE; US-ADCVD-OCTG-PIPE | ips_mapping |
-| grid_equipment | 2 | US-ADCVD-AL-WIRE-CABLE; US-ADCVD-LPT-KOREA | ips_mapping |
-| nuclear | 1 | US-RUSSIA-URANIUM-BAN | ips_mapping |
-| power_electronics | 2 | US-ADCVD-AL-WIRE-CABLE; US-ADCVD-SOLAR | ips_mapping |
-| solar | 2 | US-ADCVD-SILICON-METAL; US-ADCVD-SOLAR | ips_mapping |
-| wind | 1 | US-ADCVD-WIND-TOWERS | ips_mapping |
+| batteries | 1 | US-ADCVD-EMD | formal_eligibility |
+| critical_minerals | 2 | US-ADCVD-EMD; US-ADCVD-SILICON-METAL | formal_eligibility |
+| fossil | 2 | US-ADCVD-FOUNDRY-COKE; US-ADCVD-OCTG-PIPE | formal_eligibility |
+| grid_equipment | 2 | US-ADCVD-AL-WIRE-CABLE; US-ADCVD-LPT-KOREA | formal_eligibility |
+| nuclear | 1 | US-RUSSIA-URANIUM-BAN | explicit_targeting |
+| power_electronics | 1 | US-ADCVD-SOLAR | formal_eligibility |
+| solar | 2 | US-ADCVD-SILICON-METAL; US-ADCVD-SOLAR | formal_eligibility |
+| wind | 1 | US-ADCVD-WIND-TOWERS | formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

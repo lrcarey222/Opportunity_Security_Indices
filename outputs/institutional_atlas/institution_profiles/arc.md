@@ -23,9 +23,9 @@ _No records._
 ## Programs and roles
 | Program | Name | Role | Implementation status | Verification |
 |---|---|---|---|---|
-| US-ARC-POWER | POWER Initiative: Appalachian Regional Commission grants for coal-impacted communities | administrator | unknown | source_checked |
-| US-ARC-POWER | POWER Initiative: Appalachian Regional Commission grants for coal-impacted communities | financier | unknown | ai_extracted |
-| US-ARC-POWER | POWER Initiative: Appalachian Regional Commission grants for coal-impacted communities | allocator | unknown | ai_extracted |
+| US-ARC-POWER | POWER Initiative: Appalachian Regional Commission grants for coal-impacted communities | administrator | active | source_checked |
+| US-ARC-POWER | POWER Initiative: Appalachian Regional Commission grants for coal-impacted communities | financier | active | ai_extracted |
+| US-ARC-POWER | POWER Initiative: Appalachian Regional Commission grants for coal-impacted communities | allocator | active | ai_extracted |
 
 ## Financial resources and authorities
 - **Budget resources (registry).** [{"fiscal_year":2026,"fiscal_measure":"appropriated","amount_usd":200000000,"source_id":"pl_119_74","location":"Div. B, Appalachian Regional Commission heading (excl. IIJA advance appropriations)"}]
@@ -36,11 +36,15 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 _No records._
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| fossil | 1 | US-ARC-POWER | ips_mapping |
+| advanced_manufacturing | 1 | US-ARC-POWER | explicit_targeting |
+| batteries | 1 | US-ARC-POWER | explicit_targeting |
+| clusters | 1 | US-ARC-POWER | explicit_targeting |
+| fossil | 1 | US-ARC-POWER | explicit_targeting |
+| workforce | 1 | US-ARC-POWER | explicit_targeting |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

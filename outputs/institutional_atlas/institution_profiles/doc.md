@@ -44,7 +44,7 @@ Executive department charged to foster, promote and develop foreign and domestic
 | US-CHIPS-MFG-INCENTIVES | CHIPS manufacturing incentives (15 U.S.C. 4652) | allocator | active | source_checked |
 | US-OUTBOUND-INVESTMENT | Outbound investment prohibitions and notifications (DPA Title VIII; 31 CFR part 850) | coordinator | active | source_checked |
 | US-232-ALUMINIUM-ONSHORING | Section 232 primary aluminum onshoring program (Proclamation 11045) | administrator | unknown | source_checked |
-| US-232-POLY-ONSHORING | Section 232 polysilicon onshoring program (Proclamation 11052) | administrator | unknown | source_checked |
+| US-232-POLY-ONSHORING | Section 232 polysilicon onshoring program (Proclamation 11052) | administrator | active | source_checked |
 
 ## Financial resources and authorities
 - **Budget resources (registry).** [{"note":"FY2026 full-year CJS appropriations enacted 2026-01-23 (P.L. 119-74 Div. A); bureau amounts on sub-office records."}]
@@ -58,17 +58,16 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-CHIPS-MFG-INCENTIVES | outlaid | $14.64bn | FALSE |
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| critical_minerals | 3 | US-232-ALUMINIUM-ONSHORING; US-232-POLY-ONSHORING; US-REE-MAGNET-FINANCE | ips_mapping |
-| evs | 1 | US-REE-MAGNET-FINANCE | ips_mapping |
-| grid_equipment | 1 | US-232-ALUMINIUM-ONSHORING | ips_mapping |
-| power_electronics | 1 | US-232-POLY-ONSHORING | ips_mapping |
+| critical_minerals | 2 | US-232-ALUMINIUM-ONSHORING; US-232-POLY-ONSHORING | explicit_targeting |
+| evs | 1 | US-REE-MAGNET-FINANCE | explicit_targeting |
+| grid_equipment | 1 | US-232-ALUMINIUM-ONSHORING | explicit_targeting |
+| power_electronics | 1 | US-232-POLY-ONSHORING | explicit_targeting |
 | semiconductors | 1 | US-CHIPS-MFG-INCENTIVES | formal_eligibility |
-| solar | 1 | US-232-POLY-ONSHORING | ips_mapping |
-| wind | 1 | US-REE-MAGNET-FINANCE | ips_mapping |
+| solar | 1 | US-232-POLY-ONSHORING | explicit_targeting |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

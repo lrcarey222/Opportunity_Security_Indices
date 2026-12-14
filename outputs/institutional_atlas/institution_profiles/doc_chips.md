@@ -1,6 +1,6 @@
 # CHIPS for America (CHIPS Program Office and CHIPS Research and Development Office) (CHIPS)
 `doc_chips` | sub_agency_office | industrial_energy_policy | status: **active_restructured** | parent: doc_nist
-> EO 14255 (2025-03-31) sec. 3(b) makes the US Investment Accelerator responsible for the CHIPS Program Office and states that the office 'shall focus on delivering the benefit of the bargain for taxpayers by negotiating much better deals than those of the previous administration'. Awards continued through Dec 2026.
+> CHIPS Program Office under the US Investment Accelerator (EO 14255 sec. 3(b)); the five-year advance appropriation ended with the FY2026 tranche, so new incentive commitments draw on remaining balances.
 ## Mandate
 Implements the Commerce semiconductor incentives program (15 U.S.C. 4652) and advanced microelectronics R&D programs (15 U.S.C. 4656) funded through the CHIPS for America Fund (CHIPS Act of 2022 sec. 102).
 
@@ -16,7 +16,7 @@ Implements the Commerce semiconductor incentives program (15 U.S.C. 4652) and ad
 - **Structure.** Two offices within NIST; under EO 14255 the US Investment Accelerator is responsible for the CHIPS Program Office.
 - **Decision authority.** Secretary of Commerce (statutory); CHIPS Program Office under the Investment Accelerator's Executive Director per EO 14255.
 - **Governance and independence.** 
-- **Staffing.** not recorded
+- **Staffing.** count: 229; as_of: FY2025 (actual); basis: budget appendix; source_id: omb_appx_fy2027_doc; note: Direct civilian FTE charged to 013-0520; FY2026 est. 136, FY2027 est. 145. Staff funded from NIST accounts not included.; verification_status: source_checked
 
 ## Instruments administered (through programs)
 | Instrument | Programs | Program ids | Roles |
@@ -30,7 +30,7 @@ Implements the Commerce semiconductor incentives program (15 U.S.C. 4652) and ad
 |---|---|---|---|---|
 | US-USG-EQUITY-MINERALS | US government equity stakes in minerals firms (Trilogy Metals, Atlantic Alumina, Korea Zinc Crucible smelter) | financier | active | ai_extracted |
 | US-CHIPS-MFG-INCENTIVES | CHIPS manufacturing incentives (15 U.S.C. 4652) | administrator | active | source_checked |
-| US-HEMLOCK-POLYSILICON | CHIPS award and Michigan funding for Hemlock Semiconductor polysilicon | financier | unknown | ai_extracted |
+| US-HEMLOCK-POLYSILICON | CHIPS award and Michigan funding for Hemlock Semiconductor polysilicon | financier | active_legacy_only | ai_extracted |
 
 ## Financial resources and authorities
 - **Budget resources (registry).** [{"note":"CHIPS for America Fund (013-0520) amounts for FY2026 allocated by the Secretary within 45 days of enactment per the explanatory-statement table (P.L. 119-74 Div. A sec. 541(a)(1)); allocation amounts not fetched.","account_id":"013-0520","source_id":"pl_119_74","location":"Div. A sec. 541"}]
@@ -43,17 +43,22 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-CHIPS-MFG-INCENTIVES | obligated | $29.99bn | FALSE |
 | US-CHIPS-MFG-INCENTIVES | outlaid | $14.64bn | FALSE |
 
+### Financial position (measures are not additive)
+| Measure | Program or authority | Amount | As of | Basis | Source |
+|---|---|---|---|---|---|
+| annual appropriation | CHIPS for America Fund total (CHIPS Act of 2022 sec. 102) | $50.00bn | 2022-08-09 | statute | pl_117_167 |
+| historical deployment | CHIPS for America Fund (013-0520) obligations | $29.99bn | 2025-09-30 | budget appendix | omb_appx_fy2027_doc |
+| available funding | CHIPS for America Fund unobligated balance | $2.39bn | 2025-09-30 | budget appendix | omb_appx_fy2027_doc |
+| outstanding commitments | CHIPS for America Fund unpaid obligations | $15.52bn | 2025-09-30 | budget appendix | omb_appx_fy2027_doc |
+| historical deployment | CHIPS direct loans (013-0521) | $5.50bn | 2025-09-30 | budget appendix | omb_appx_fy2027_doc |
+| credit subsidy available | CHIPS loan program account unobligated balance | $500.0m | 2025-09-30 | budget appendix | omb_appx_fy2027_doc |
+
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 1 | US-USG-EQUITY-MINERALS | ips_mapping |
-| critical_minerals | 2 | US-HEMLOCK-POLYSILICON; US-USG-EQUITY-MINERALS | ips_mapping |
-| evs | 1 | US-USG-EQUITY-MINERALS | ips_mapping |
-| grid_equipment | 1 | US-USG-EQUITY-MINERALS | ips_mapping |
 | semiconductors | 1 | US-CHIPS-MFG-INCENTIVES | formal_eligibility |
-| solar | 1 | US-HEMLOCK-POLYSILICON | ips_mapping |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |
@@ -86,7 +91,7 @@ Audit findings are descriptive; they are not causal estimates of effectiveness.
 | staffing | descriptive_audit | docoig2025commerce-f4 | docoig2025commerce: U.S. Department of Commerce Office of Inspector General, Report OIG-25-021-I (2025) | OIG lists hiring and retaining qualified staff in a competitive labour market and adequate internal controls among the key management challenges for CHIPS; an earlier OIG evaluation found NIST surpassed hiring goals but lacked a comprehensive workforce plan. |
 
 ## Sources
-agency_doc_chips_nist_homepage; uscode_15_4652; uscode_15_4656; eo_14255; pl_119_74; repo_fedspend_program_map; ips_us_pilot_records
+agency_doc_chips_nist_homepage; uscode_15_4652; uscode_15_4656; eo_14255; pl_119_74; repo_fedspend_program_map; ips_us_pilot_records; omb_appx_fy2027_doc; pl_117_167; eo_14255
 
 Verification: 0 AI-extracted, 1 source-checked, 0 researcher-verified.
 

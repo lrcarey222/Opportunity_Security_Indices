@@ -1,6 +1,6 @@
 # Export-Import Bank of the United States (EXIM)
 `exim` | government_corporation | public_finance | status: **active** | parent: none
-> Charter (12 U.S.C. 635f) and CTEP expire 2026-12-31. S. 3772 (Export-Import Bank Reauthorization Act of 2026, to 2036) was in Senate Banking committee as of BILLSTATUS. A five-year extension was reported (House Financial Services minority release, 2026-12-09) as included in FY2027 NDAA text; that NDAA was not enacted as of 2026-12-13 (not confirmed against Congress.gov). Status after 2026-12-31 unknown.
+> Authority to approve new transactions runs to close of business 2026-12-31 (12 U.S.C. 635f); CTEP also expires 2026-12-31. H.R. 1520 (signed per White House 2026-12-12) contains no EXIM extension (EAH text checked). Reported FY2027 NDAA and S. 3772 extensions not enacted as of 2026-12-13; status from 2027-01-01 unknown (orderly liquidation only absent enactment).
 ## Mandate
 Independent agency and export credit agency chartered by the Export-Import Bank Act of 1945 to finance and facilitate US exports through loans, guarantees and insurance; statute requires financing to be fully competitive with foreign official export credit and sets a Program on China and Transformational Exports (CTEP).
 
@@ -16,7 +16,7 @@ Independent agency and export credit agency chartered by the Export-Import Bank 
 - **Structure.** Board of Directors chaired by the Bank President; Secretary of Commerce and USTR are ex officio non-voting members per CRS; staff may approve transactions below $25 million.
 - **Decision authority.** Board of Directors (5 members: President/Chair, First Vice President/Vice Chair and 3 others, all Senate-confirmed; not more than 3 from one party); quorum of 3. If quorum lapses 120 consecutive days, a temporary Board (USTR, Treasury and Commerce Secretaries plus sitting directors) acts (12 U.S.C. 635a(c)(6)).
 - **Governance and independence.** Statute designates it an independent agency that may not be transferred or consolidated without an Act of Congress (12 U.S.C. 635a(a)). As of March 2026 CRS listed three board members (President/Chair John Jovanovic, Acting First VP James Burrows, Director Spencer Bachus III).
-- **Staffing.** not recorded
+- **Staffing.** count: 324; as_of: FY2025 (actual); basis: budget appendix; source_id: omb_appx_fy2027_exim; note: Direct civilian FTE in 083-0100 (EXIM Program Account); FY2026 est. 390, FY2027 est. 413. OIG FTE (33 in FY2025) shown separately.; verification_status: source_checked
 
 ## Instruments administered (through programs)
 | Instrument | Programs | Program ids | Roles |
@@ -46,20 +46,30 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 
 _No records._
 
+### Financial position (measures are not additive)
+| Measure | Program or authority | Amount | As of | Basis | Source |
+|---|---|---|---|---|---|
+| statutory ceiling | Aggregate loans, guarantees and insurance outstanding (12 U.S.C. 635e(a)) | $135.00bn | 2025-09-30 | annual report | exim_amr_fy2025 |
+| outstanding commitments | Total portfolio exposure | $34.80bn | 2025-09-30 | annual report | exim_amr_fy2025 |
+| remaining authority | Headroom under the $135bn exposure cap | $100.20bn | 2025-09-30 | annual report | exim_amr_fy2025 |
+| historical deployment | Total authorizations | $8.74bn | 2025-09-30 | annual report | exim_amr_fy2025 |
+| historical deployment | Program on China and Transformational Exports authorizations | $2.06bn | 2025-09-30 | annual report | exim_amr_fy2025 |
+| annual appropriation | Program budget (credit subsidy) appropriation | $20.0m | 2026-01 | appropriation act | pl_119_75 |
+
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 3 | US-EXIM-CTEP; US-EXIM-SCRI; US-EXIM-VAULT | formal_eligibility; ips_mapping |
+| advanced_manufacturing | 1 | US-EXIM-GENERAL | formal_eligibility |
+| batteries | 2 | US-EXIM-CTEP; US-EXIM-GENERAL | explicit_targeting; formal_eligibility |
 | capital_mobilization | 1 | US-EXIM-GENERAL | formal_eligibility |
-| critical_minerals | 2 | US-EXIM-SCRI; US-EXIM-VAULT | ips_mapping |
-| evs | 2 | US-EXIM-SCRI; US-EXIM-VAULT | ips_mapping |
-| fossil | 1 | US-EXIM-DFC-LNG | ips_mapping |
-| nuclear | 1 | US-EXIM-NUCLEAR | ips_mapping |
-| semiconductors | 1 | US-EXIM-CTEP | formal_eligibility |
-| solar | 1 | US-EXIM-CTEP | formal_eligibility |
-| wind | 2 | US-EXIM-CTEP; US-EXIM-VAULT | formal_eligibility; ips_mapping |
+| critical_minerals | 2 | US-EXIM-SCRI; US-EXIM-VAULT | explicit_targeting |
+| geothermal | 1 | US-EXIM-CTEP | formal_eligibility |
+| nuclear | 1 | US-EXIM-NUCLEAR | formal_eligibility |
+| semiconductors | 2 | US-EXIM-CTEP; US-EXIM-GENERAL | explicit_targeting; formal_eligibility |
+| solar | 2 | US-EXIM-CTEP; US-EXIM-GENERAL | explicit_targeting; formal_eligibility |
+| wind | 2 | US-EXIM-CTEP; US-EXIM-GENERAL | explicit_targeting; formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |
@@ -89,7 +99,7 @@ Audit findings are descriptive; they are not causal estimates of effectiveness.
 | public_finance_performance | administrative_record | kurban2022does-f3 | kurban2022does: SSRN working paper (University of Colorado Boulder Department of Economics Discussion Paper 21-04) (2022) | Industries receiving the bulk of ExIm support were not significantly more financially constrained on five of six indicators (external finance dependence, Tobin's Q, leverage, ROA, interest burden); only lower asset tangibility predicted support. The author suggests market power, industrial policy or political capture may drive allocation. |
 
 ## Sources
-uscode_12_635a; uscode_12_635e; uscode_12_635f; uscode_12_635; crs_if10017; billstatus_s3772-119; hfsc_dem_exim_ndaa27_release; pl_119_75
+uscode_12_635a; uscode_12_635e; uscode_12_635f; uscode_12_635; crs_if10017; billstatus_s3772-119; hfsc_dem_exim_ndaa27_release; pl_119_75; exim_amr_fy2025; omb_appx_fy2027_exim; pl_119_75; govinfo_bills_119hr1520eah
 
 Verification: 0 AI-extracted, 1 source-checked, 0 researcher-verified.
 

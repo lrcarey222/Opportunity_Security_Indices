@@ -51,15 +51,18 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-DOE-MFG-GRANTS-OTHER | outlaid | $56.9m | TRUE |
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 1 | US-DOE-MFG-GRANTS-OTHER | ips_mapping |
-| critical_minerals | 1 | US-DOE-MFG-GRANTS-OTHER | ips_mapping |
-| evs | 2 | US-DOE-EV-MFG-GRANTS; US-DOE-MESC-IRA-50143 | formal_eligibility; ips_mapping |
-| grid_equipment | 1 | US-DOE-MFG-GRANTS-OTHER | ips_mapping |
-| power_electronics | 1 | US-DOE-MFG-GRANTS-OTHER | ips_mapping |
+| advanced_manufacturing | 1 | US-DOE-MFG-GRANTS-OTHER | formal_eligibility |
+| batteries | 1 | US-DOE-MFG-GRANTS-OTHER | formal_eligibility |
+| evs | 3 | US-DOE-EV-MFG-GRANTS; US-DOE-MESC-IRA-50143; US-DOE-MFG-GRANTS-OTHER | formal_eligibility |
+| geothermal | 1 | US-DOE-MFG-GRANTS-OTHER | formal_eligibility |
+| grid_equipment | 1 | US-DOE-MFG-GRANTS-OTHER | formal_eligibility |
+| hydrogen | 1 | US-DOE-MFG-GRANTS-OTHER | formal_eligibility |
+| solar | 1 | US-DOE-MFG-GRANTS-OTHER | formal_eligibility |
+| wind | 1 | US-DOE-MFG-GRANTS-OTHER | formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

@@ -32,11 +32,11 @@ Carries out fossil energy R&D under the DOE Organization Act (funded under the '
 |---|---|---|---|---|
 | US-DOE-GTO-RDD | DOE Geothermal Technologies Office RD&D | administrator | unknown | ai_extracted |
 | US-DOE-GTO-RDD | DOE Geothermal Technologies Office RD&D | allocator | unknown | ai_extracted |
-| US-DOE-REE-GRANTS | DOE rare-earth and critical-material grants (Energy Act 2020 sec. 7001 as amended by IIJA sec. 40205) | administrator | unknown | ai_extracted |
-| US-DOE-REE-GRANTS | DOE rare-earth and critical-material grants (Energy Act 2020 sec. 7001 as amended by IIJA sec. 40205) | allocator | unknown | ai_extracted |
+| US-DOE-REE-GRANTS | DOE rare-earth and critical-material grants (Energy Act 2020 sec. 7001 as amended by IIJA sec. 40205) | administrator | active | ai_extracted |
+| US-DOE-REE-GRANTS | DOE rare-earth and critical-material grants (Energy Act 2020 sec. 7001 as amended by IIJA sec. 40205) | allocator | active | ai_extracted |
 | US-DOE-LNG-EXPORT-APPROVALS | DOE LNG export authorisations to non-FTA countries | regulator | active | source_checked |
-| US-DOE-COAL-BYPRODUCT-MINERALS | DOE programs to recover critical minerals from coal, coal ash and mine waste | administrator | unknown | ai_extracted |
-| US-DOE-COAL-BYPRODUCT-MINERALS | DOE programs to recover critical minerals from coal, coal ash and mine waste | allocator | unknown | ai_extracted |
+| US-DOE-COAL-BYPRODUCT-MINERALS | DOE programs to recover critical minerals from coal, coal ash and mine waste | administrator | active | ai_extracted |
+| US-DOE-COAL-BYPRODUCT-MINERALS | DOE programs to recover critical minerals from coal, coal ash and mine waste | allocator | active | ai_extracted |
 | US-SPR-REFILL | Strategic Petroleum Reserve refill purchases and maintenance | administrator | active | ai_extracted |
 | US-SPR-REFILL | Strategic Petroleum Reserve refill purchases and maintenance | purchaser | active | ai_extracted |
 | US-IRA-METHANE | Methane Emissions Reduction Program (Clean Air Act sec. 136) and waste emissions charge | administrator | active_legacy_only | ai_extracted |
@@ -59,14 +59,13 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-DOE-REE-GRANTS | outlaid | $69.6m | TRUE |
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| critical_minerals | 2 | US-DOE-COAL-BYPRODUCT-MINERALS; US-DOE-REE-GRANTS | ips_mapping |
-| evs | 2 | US-DOE-COAL-BYPRODUCT-MINERALS; US-DOE-REE-GRANTS | ips_mapping |
-| fossil | 1 | US-IRA-METHANE | ips_mapping |
-| wind | 1 | US-DOE-REE-GRANTS | ips_mapping |
+| critical_minerals | 2 | US-DOE-COAL-BYPRODUCT-MINERALS; US-DOE-REE-GRANTS | formal_eligibility |
+| fossil | 3 | US-DOE-LNG-EXPORT-APPROVALS; US-IRA-METHANE; US-SPR-REFILL | formal_eligibility |
+| geothermal | 1 | US-DOE-GTO-RDD | explicit_targeting |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

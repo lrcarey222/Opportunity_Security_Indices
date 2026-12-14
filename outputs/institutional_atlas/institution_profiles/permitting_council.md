@@ -23,7 +23,7 @@ _No records._
 ## Programs and roles
 | Program | Name | Role | Implementation status | Verification |
 |---|---|---|---|---|
-| US-FED-ENERGY-PERMITTING | Federal energy permitting measures (IRA environmental review funds, renewables-on-public-lands MOU, BLM renewable programme) | coordinator | unknown | ai_extracted |
+| US-FED-ENERGY-PERMITTING | Federal energy permitting measures (IRA environmental review funds, renewables-on-public-lands MOU, BLM renewable programme) | coordinator | active | ai_extracted |
 | US-PIPELINE-PERMITTING-2023-25 | Pipeline and energy permitting changes 2023-25 | coordinator | active | ai_extracted |
 | US-MINERALS-PERMITTING | Critical-minerals permitting acceleration (EO 14241, IIJA permitting provisions, mining reform working group) | coordinator | active | ai_extracted |
 
@@ -36,7 +36,7 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 _No records._
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 _No records._
 

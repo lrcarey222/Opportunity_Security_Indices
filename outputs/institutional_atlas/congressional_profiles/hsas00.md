@@ -41,11 +41,15 @@ _House Rule X, cl. 1(c); cl. 3(b)_
 ## Relevant sectors
 | Sector | Programs | Basis |
 |---|---|---|
-| batteries | 1 | formal_rule |
-| critical_minerals | 6 | formal_rule |
-| evs | 3 | formal_rule |
-| grid_equipment | 1 | formal_rule |
-| wind | 3 | formal_rule |
+| advanced_manufacturing | 1 | formal_rule |
+| batteries | 2 | formal_rule |
+| critical_minerals | 2 | formal_rule |
+| evs | 2 | formal_rule |
+| hydrogen | 1 | formal_rule |
+| nuclear | 1 | formal_rule |
+| semiconductors | 2 | formal_rule |
+| solar | 1 | formal_rule |
+| wind | 1 | formal_rule |
 
 ## Recent legislative activity (GovInfo BILLSTATUS, Atlas bill list)
 Referral and activity do not establish exclusive jurisdiction.

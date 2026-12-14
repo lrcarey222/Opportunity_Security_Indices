@@ -40,8 +40,8 @@ _House Rule X, cl. 1(t)_
 | ta1974_201 | Trade Act of 1974 secs. 201-204: Global safeguards | formal_rule | House Rule X, cl. 1(t)(1)-(3) |
 | tariff_act_1930_adcvd | Tariff Act of 1930 title VII: Countervailing and antidumping duties | formal_rule | House Rule X, cl. 1(t)(1)-(3) |
 | tariff_act_1930_307 | Tariff Act of 1930 sec. 307: Forced or convict labour import prohibition | rule_interpretation | House Rule X, cl. 1(t)(1); W&M Trade Subcommittee jurisdiction statement |
-| uflpa_2021 | Uyghur Forced Labor Prevention Act | inferred | House Rule X, cl. 1(t)(1) |
-| ieepa_tariffs | International Emergency Economic Powers Act: use for tariffs | inferred | House Rule X, cl. 1(t)(1) |
+| uflpa_2021 | Uyghur Forced Labor Prevention Act | rule_interpretation | House Rule X, cl. 1(t)(1) |
+| ieepa_tariffs | International Emergency Economic Powers Act: use for tariffs | inferred | House Rule X, cl. 1(t)(1),(2) |
 
 ## Executive institutions
 | Institution | Relationship | Basis |
@@ -57,17 +57,19 @@ _House Rule X, cl. 1(t)_
 ## Relevant sectors
 | Sector | Programs | Basis |
 |---|---|---|
-| batteries |  9 | formal_rule |
-| critical_minerals | 16 | formal_rule; inferred; rule_interpretation |
+| advanced_manufacturing |  3 | formal_rule |
+| batteries | 10 | formal_rule |
+| critical_minerals | 15 | formal_rule; rule_interpretation |
 | evs |  9 | formal_rule |
-| fossil |  2 | formal_rule |
-| grid_equipment |  7 | formal_rule; inferred; rule_interpretation |
-| hydrogen |  1 | formal_rule |
+| fossil |  4 | formal_rule |
+| geothermal |  2 | formal_rule |
+| grid_equipment |  8 | formal_rule |
+| hydrogen |  4 | formal_rule |
 | nuclear |  3 | formal_rule |
-| power_electronics | 10 | formal_rule; inferred; rule_interpretation |
-| semiconductors |  1 | formal_rule |
-| solar |  9 | formal_rule; inferred; rule_interpretation |
-| wind |  5 | formal_rule |
+| power_electronics | 11 | formal_rule; rule_interpretation |
+| semiconductors |  4 | formal_rule |
+| solar | 11 | formal_rule; rule_interpretation |
+| wind |  6 | formal_rule |
 
 ## Recent legislative activity (GovInfo BILLSTATUS, Atlas bill list)
 Referral and activity do not establish exclusive jurisdiction.

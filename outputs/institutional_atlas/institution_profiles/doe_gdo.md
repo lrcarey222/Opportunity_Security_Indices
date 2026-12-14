@@ -59,13 +59,13 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-IRA-TRANSMISSION-PLANNING | outlaid | $25.0m | TRUE |
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| grid_equipment | 3 | US-FED-TRANSMISSION-LOANS; US-FED-TRANSMISSION-SITING; US-IRA-TRANSMISSION-PLANNING | ips_mapping |
-| industrial_infrastructure | 3 | US-FED-TRANSMISSION-LOANS; US-FED-TRANSMISSION-SITING; US-IRA-TRANSMISSION-PLANNING | ips_mapping |
-| wind | 2 | US-FED-TRANSMISSION-SITING; US-IRA-TRANSMISSION-PLANNING | ips_mapping |
+| grid_equipment | 3 | US-FED-TRANSMISSION-LOANS; US-FED-TRANSMISSION-SITING; US-IRA-TRANSMISSION-PLANNING | formal_eligibility |
+| industrial_infrastructure | 3 | US-FED-TRANSMISSION-LOANS; US-FED-TRANSMISSION-SITING; US-IRA-TRANSMISSION-PLANNING | formal_eligibility |
+| wind | 1 | US-IRA-TRANSMISSION-PLANNING | explicit_targeting |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

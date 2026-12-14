@@ -2,29 +2,30 @@
 Sector ids: nuclear. Technologies and stages from `config/institutional_atlas/sectors.csv` (reused from the partnership sectors).
 
 ## Supply chain and institutions
-Institutions with a delivery role (administrator, allocator, financier, purchaser, regulator, policymaker) in programs mapped to each stage; number of programs in brackets. Mapping bases mix formal eligibility, stated targeting and IPS analyst mappings.
+Institutions with a delivery role (administrator, allocator, financier, purchaser, regulator, policymaker) in programs mapped to each stage; number of programs in brackets. Mapping bases are independently sourced (formal eligibility, explicit targeting, observed use, indirect or potential support).
 
-- **Extraction**: doc_ita (1), doe (1), doi (1)
-- **Refining**: doe (3), doe_ne (2), treasury_irs (2), treasury_otp (2), doc_ita (1)
-- **Components**: doe_ne (1), exim (1)
-- **Assembly**: doe_ne (4), exim (1), nrc (1), treasury_irs (1), treasury_otp (1)
-- **Deployment**: doe_ne (4), doe_lpo (2), omb (2), treasury_irs (2), treasury_otp (2), doe (1), nrc (1)
+- **Extraction**: ceq (1), doi (1), ferc (1)
+- **Refining**: doe_ne (3), cbp (1), doc_ita (1), doe (1), nrc (1), ustr (1)
+- **Components**: doe_ne (2), doe_lpo (1), exim (1), omb (1)
+- **Assembly**: doe_ne (1), exim (1)
+- **Deployment**: doe_ne (4), treasury_irs (3), treasury_otp (3), doe_lpo (2), omb (2), doe (1), nrc (1), usda_rus (1), ustda (1)
 - **Recovery**: doe_ne (1)
-- **All**: doc_eda (1)
+- **All**: doc_eda (1), dod_osc (1), doe (1), treasury_irs (1), treasury_otp (1)
 
 ## Policy instruments
 | Instrument | Programs |
 |---|---|
-| concessional_loan | US-DOE-LPO-NUCLEAR |
+| capital_grant | US-RUS-NEW-ERA |
+| concessional_loan | US-DOD-OSC-LOANS; US-DOE-LPO-NUCLEAR; US-RUS-NEW-ERA |
 | demonstration_funding | US-DOE-ARDP |
 | domestic_content_rule | US-IRC-48E |
-| export_finance_promotion | US-EXIM-NUCLEAR |
+| export_finance_promotion | US-EXIM-NUCLEAR; US-TRADE-DEAL-ENERGY-PURCHASES; US-USTDA-GRANTS |
 | foak_commercial_support | US-DOE-GEN3-SMR |
 | government_procurement | US-DOE-LEU-HALEU |
-| import_tariff_or_restriction | US-RUSSIA-URANIUM-BAN |
-| investment_tax_credit | US-48C-ALLOCATIONS; US-IRC-48E |
-| loan_guarantee | US-DOE-LPO-1706; US-DOE-LPO-NUCLEAR |
-| permitting_reform | US-MINERALS-PERMITTING; US-NRC-LICENSING-REFORM |
+| import_tariff_or_restriction | US-301-CHINA-EV-MAGNETS; US-RUSSIA-URANIUM-BAN |
+| investment_tax_credit | US-48C-ALLOCATIONS; US-FOSSIL-TAX-PREFERENCES; US-IRC-48E |
+| loan_guarantee | US-DOD-OSC-LOANS; US-DOE-LPO-1706; US-DOE-LPO-NUCLEAR |
+| permitting_reform | US-MINERALS-PERMITTING; US-NRC-LICENSING-REFORM; US-PIPELINE-PERMITTING-2023-25 |
 | production_incentive | US-45U-NUCLEAR; US-IRC-48E |
 | rd_grant_mission | US-DOE-NUCLEAR-RDD |
 | strategic_stockpile | US-DOE-LEU-HALEU |
@@ -41,35 +42,44 @@ Institutions with a delivery role (administrator, allocator, financier, purchase
 | epact05_t17_1706 | 42 U.S.C. 16517 | in_force_amended | US-DOE-LPO-1706 |
 | exim_act_1945 | 12 U.S.C. 635 et seq. | in_force_phasing_out | US-EXIM-NUCLEAR |
 | fast41 | 42 U.S.C. 4370m et seq. | in_force_amended | US-MINERALS-PERMITTING |
-| fcra_1990 | 2 U.S.C. 661-661f | in_force | US-DOE-LPO-1706; US-DOE-LPO-NUCLEAR |
+| fcra_1990 | 2 U.S.C. 661-661f | in_force | US-DOD-OSC-LOANS; US-DOE-LPO-1706; US-DOE-LPO-NUCLEAR |
 | ira_50173_haleu | 42 U.S.C. 16281 (underlying program) | expired | US-DOE-LEU-HALEU |
 | irc_45u | 26 U.S.C. 45U | in_force_phasing_out | US-45U-NUCLEAR |
 | irc_45y | 26 U.S.C. 45Y | in_force_phasing_out | US-IRC-48E |
-| irc_48c | 26 U.S.C. 48C | in_force_amended | US-48C-ALLOCATIONS |
 | irc_48e | 26 U.S.C. 48E | in_force_phasing_out | US-IRC-48E |
-| irc_6417 | 26 U.S.C. 6417 | in_force_amended | US-45U-NUCLEAR; US-48C-ALLOCATIONS; US-IRC-48E |
-| irc_6418 | 26 U.S.C. 6418 | in_force_amended | US-45U-NUCLEAR; US-48C-ALLOCATIONS; US-IRC-48E |
-| nepa_1969 | 42 U.S.C. 4321 et seq. | in_force_amended | US-MINERALS-PERMITTING |
+| irc_6417 | 26 U.S.C. 6417 | in_force_amended | US-45U-NUCLEAR; US-IRC-48E |
+| irc_6418 | 26 U.S.C. 6418 | in_force_amended | US-45U-NUCLEAR; US-IRC-48E |
+| nepa_1969 | 42 U.S.C. 4321 et seq. | in_force_amended | US-MINERALS-PERMITTING; US-PIPELINE-PERMITTING-2023-25 |
+| osc_10usc149 | 10 U.S.C. 149 | in_force_phasing_out | US-DOD-OSC-LOANS |
 | russian_uranium_ban_act | 42 U.S.C. 2297h-10a(d) | in_force | US-RUSSIA-URANIUM-BAN |
+| ta1974_301 | 19 U.S.C. 2411 | in_force_amended | US-301-CHINA-EV-MAGNETS |
+| ustda_faa_661 | 22 U.S.C. 2421 | in_force | US-USTDA-GRANTS |
 
 ## Federal programs
 | Program | Name | Status | Financial form | Coverage basis |
 |---|---|---|---|---|
-| US-45U-NUCLEAR | Zero-emission nuclear power production credit (IRC 45U) and Civil Nuclear Credit program | active | tax_credit; procurement | ips_mapping |
-| US-48C-ALLOCATIONS | Qualifying advanced energy project credit (IRC 48C(e)) allocation program | active_legacy_only | tax_credit | ips_mapping |
-| US-DOE-ARDP | DOE Advanced Reactor Demonstration Program (EPAct 2005 sec. 959A) | active | grant | ips_mapping |
-| US-DOE-GEN3-SMR | DOE Generation III+ SMR Program | active | grant | ips_mapping |
-| US-DOE-LEU-HALEU | DOE LEU and HALEU acquisition and HALEU Availability Program (IRA sec. 50173) | unknown | procurement; grant | ips_mapping |
-| US-DOE-LPO-1706 | Energy Dominance Financing Program (EPAct 2005 sec. 1706 loan guarantees) | active | loan_guarantee | formal_eligibility |
-| US-DOE-LPO-NUCLEAR | DOE loan programs nuclear lending (Vogtle 3-4; Palisades) | active | loan_guarantee; direct_loan | ips_mapping |
-| US-DOE-NUCLEAR-RDD | DOE and ARPA-E nuclear RD&D | unknown | grant | ips_mapping |
+| US-301-CHINA-EV-MAGNETS | Section 301 tariffs on Chinese electric vehicles, permanent magnets and critical minerals | active | trade_measure | formal_eligibility |
+| US-45U-NUCLEAR | Zero-emission nuclear power production credit (IRC 45U) and Civil Nuclear Credit program | active | tax_credit; procurement | formal_eligibility |
+| US-48C-ALLOCATIONS | Qualifying advanced energy project credit (IRC 48C(e)) allocation program | funding_exhausted | tax_credit | observed_use |
+| US-DOD-OSC-LOANS | Office of Strategic Capital capital assistance program (loans and loan guarantees) | active | direct_loan; loan_guarantee; technical_assistance | formal_eligibility |
+| US-DOE-ARDP | DOE Advanced Reactor Demonstration Program (EPAct 2005 sec. 959A) | active | grant | formal_eligibility; observed_use |
+| US-DOE-GEN3-SMR | DOE Generation III+ SMR Program | active | grant | observed_use |
+| US-DOE-LEU-HALEU | DOE LEU and HALEU acquisition and HALEU Availability Program (IRA sec. 50173) | active | procurement; grant | formal_eligibility; indirect_enabling; observed_use |
+| US-DOE-LPO-1706 | Energy Dominance Financing Program (EPAct 2005 sec. 1706 loan guarantees) | active | loan_guarantee | explicit_targeting |
+| US-DOE-LPO-NUCLEAR | DOE loan programs nuclear lending (Vogtle 3-4; Palisades) | active | loan_guarantee; direct_loan | explicit_targeting; formal_eligibility; observed_use |
+| US-DOE-NUCLEAR-RDD | DOE and ARPA-E nuclear RD&D | active | grant | explicit_targeting |
 | US-EDA-TECH-HUBS | Regional Technology and Innovation Hubs (Tech Hubs) | active | grant | observed_use |
-| US-EXIM-NUCLEAR | Export-Import Bank financing for US nuclear exports | active | direct_loan; loan_guarantee; insurance | ips_mapping |
-| US-IRC-48E | Clean electricity investment and production credits (IRC 48E / 45Y) | active | tax_credit | ips_mapping |
-| US-MINERALS-PERMITTING | Critical-minerals permitting acceleration (EO 14241, IIJA permitting provisions, mining reform working group) | active | regulatory; coordination | ips_mapping |
-| US-NRC-LICENSING-REFORM | Nuclear licensing reform: ADVANCE Act and 2025 nuclear executive orders | active | regulatory | ips_mapping |
-| US-RUSSIA-URANIUM-BAN | Prohibiting Russian Uranium Imports Act | active | trade_measure | ips_mapping |
-| US-WESTINGHOUSE-AP1000 | US government partnership with Westinghouse, Brookfield and Cameco for USD 80bn of AP1000 reactors | proposed | coordination | ips_mapping |
+| US-EXIM-NUCLEAR | Export-Import Bank financing for US nuclear exports | active | direct_loan; loan_guarantee; insurance | formal_eligibility |
+| US-FOSSIL-TAX-PREFERENCES | Oil and gas tax preferences (IRC 263(c), 613A, 7704(d)) | active | tax_other | formal_eligibility |
+| US-IRC-48E | Clean electricity investment and production credits (IRC 48E / 45Y) | active | tax_credit | formal_eligibility |
+| US-MINERALS-PERMITTING | Critical-minerals permitting acceleration (EO 14241, IIJA permitting provisions, mining reform working group) | active | regulatory; coordination | explicit_targeting |
+| US-NRC-LICENSING-REFORM | Nuclear licensing reform: ADVANCE Act and 2025 nuclear executive orders | active | regulatory | explicit_targeting; formal_eligibility |
+| US-PIPELINE-PERMITTING-2023-25 | Pipeline and energy permitting changes 2023-25 | active | regulatory | explicit_targeting |
+| US-RUS-NEW-ERA | USDA Empowering Rural America (New ERA) program | unknown | grant; direct_loan | potential_applicability |
+| US-RUSSIA-URANIUM-BAN | Prohibiting Russian Uranium Imports Act | active | trade_measure | explicit_targeting |
+| US-TRADE-DEAL-ENERGY-PURCHASES | Energy purchase pledges in the 2025 trade frameworks (EU, Japan, Korea) | active | coordination | explicit_targeting |
+| US-USTDA-GRANTS | U.S. Trade and Development Agency project preparation grants | active | grant; technical_assistance | explicit_targeting; observed_use |
+| US-WESTINGHOUSE-AP1000 | US government partnership with Westinghouse, Brookfield and Cameco for USD 80bn of AP1000 reactors | proposed | coordination | explicit_targeting |
 
 ## Available expenditure data (observed use)
 Tracker attribution, FY2018-FY2025 obligations (`obligated`) or loan face value (`loan_principal`); shares by cell often rest on program_map assumptions. Measures are not additive.
@@ -96,21 +106,26 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 
 | Committee | Name | Programs | Basis |
 |---|---|---|---|
-| hsap00 | Committee on Appropriations | 2 | formal_rule |
-| hsba00 | Committee on Financial Services | 1 | rule_interpretation |
-| hsbu00 | Committee on the Budget | 2 | inferred |
-| hsif00 | Committee on Energy and Commerce | 5 | formal_rule; inferred |
+| hsap00 | Committee on Appropriations | 3 | formal_rule |
+| hsas00 | Committee on Armed Services | 1 | formal_rule |
+| hsba00 | Committee on Financial Services | 2 | rule_interpretation |
+| hsbu00 | Committee on the Budget | 3 | inferred |
+| hsfa00 | Committee on Foreign Affairs | 1 | inferred |
+| hsif00 | Committee on Energy and Commerce | 5 | formal_rule; inferred; reported_or_markup; rule_interpretation |
 | hsif03 | Subcommittee on Energy | 1 | rule_interpretation |
-| hsii00 | Committee on Natural Resources | 1 | inferred |
+| hsii00 | Committee on Natural Resources | 2 | reported_or_markup |
 | hssy00 | Committee on Science, Space, and Technology | 1 | inferred |
 | hswm00 | Committee on Ways and Means | 3 | formal_rule |
-| jstx00 | Joint Committee on Taxation | 3 | rule_interpretation |
-| ssbk00 | Committee on Banking, Housing, and Urban Affairs | 1 | formal_rule |
-| ssbu00 | Committee on the Budget | 2 | inferred |
-| sseg00 | Committee on Energy and Natural Resources | 4 | formal_rule; inferred |
-| ssev00 | Committee on Environment and Public Works | 2 | formal_rule; inferred |
+| hswm04 | Subcommittee on Trade | 1 | rule_interpretation |
+| jstx00 | Joint Committee on Taxation | 2 | rule_interpretation |
+| ssas00 | Committee on Armed Services | 1 | formal_rule |
+| ssbk00 | Committee on Banking, Housing, and Urban Affairs | 2 | formal_rule; inferred |
+| ssbu00 | Committee on the Budget | 3 | inferred |
+| sseg00 | Committee on Energy and Natural Resources | 4 | formal_rule; inferred; reported_or_markup |
+| ssev00 | Committee on Environment and Public Works | 3 | formal_rule; reported_or_markup |
 | ssfi00 | Committee on Finance | 3 | formal_rule |
-| ssga00 | Committee on Homeland Security and Governmental Affairs | 1 | inferred |
+| ssfr00 | Committee on Foreign Relations | 1 | formal_rule |
+| ssga00 | Committee on Homeland Security and Governmental Affairs | 1 | reported_or_markup |
 
 ## International institutional relationships
 | Id | Arrangement | Partners | Status |
@@ -155,9 +170,9 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 
 _Table truncated at 30 rows; full table in outputs/institutional_atlas/tables/._
 
-## Data limitations
-- 38 program-cell rows; 36 (95%) are IPS analyst mappings (pilot_unreviewed), the rest formal eligibility or stated targeting from Atlas research.
+## Coverage bases and data limitations
+- Programs by basis: 18 formal eligibility or explicit targeting, 7 observed use, 2 indirect enabling or potential applicability (independently sourced). For comparison, 13 programs map to the sector in the NEIS Industrial Policy Strength inventory (analyst mappings, not counted as coverage).
 - Broad eligibility is not evidence of active sectoral support; observed use is limited to programs the federal spending tracker links (account lines and DOE/EXIM/USDA/DOT/EPA award pulls).
 - State programs are recorded at a general level only.
-- Verification: 6 AI-extracted, 9 source-checked, 0 researcher-verified.
+- Verification: 6 AI-extracted, 16 source-checked, 0 researcher-verified.
 

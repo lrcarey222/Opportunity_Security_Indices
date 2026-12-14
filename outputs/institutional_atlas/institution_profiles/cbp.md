@@ -54,7 +54,7 @@ Agency in the Department of Homeland Security (6 U.S.C. 211(a)); the Commissione
 | US-IEEPA-TARIFFS | Tariffs imposed under the International Emergency Economic Powers Act (2025-2026) | administrator | terminated | ai_extracted |
 | US-201-SOLAR-SAFEGUARD | Section 201 safeguard on crystalline silicon photovoltaic cells and modules | administrator | expired | ai_extracted |
 | US-232-ALUMINIUM-ONSHORING | Section 232 primary aluminum onshoring program (Proclamation 11045) | administrator | unknown | ai_extracted |
-| US-232-POLY-ONSHORING | Section 232 polysilicon onshoring program (Proclamation 11052) | administrator | unknown | ai_extracted |
+| US-232-POLY-ONSHORING | Section 232 polysilicon onshoring program (Proclamation 11052) | administrator | active | ai_extracted |
 
 ## Financial resources and authorities
 - **Budget resources (registry).** not recorded
@@ -65,18 +65,21 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 _No records._
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries |  4 | US-232-ALUMINIUM; US-301-CHINA-BATT; US-ADCVD-ALUMINIUM-FOIL; US-ADCVD-EMD | ips_mapping |
-| critical_minerals | 11 | US-232-ALUMINIUM; US-232-ALUMINIUM-ONSHORING; US-232-COPPER; US-232-POLY-ONSHORING; US-232-POLYSILICON; US-301-CHINA-BATT; US-301-CHINA-EV-MAGNETS; US-ADCVD-ALUMINIUM-FOIL; US-ADCVD-EMD; US-ADCVD-SILICON-METAL; US-FORCED-LABOUR-EXCLUSIONS | ips_mapping |
-| evs |  3 | US-301-CHINA-BATT; US-301-CHINA-EV-MAGNETS; US-AUTO-232 | ips_mapping |
-| fossil |  2 | US-ADCVD-FOUNDRY-COKE; US-ADCVD-OCTG-PIPE | ips_mapping |
-| grid_equipment |  6 | US-232-ALUMINIUM; US-232-ALUMINIUM-ONSHORING; US-232-COPPER; US-ADCVD-AL-WIRE-CABLE; US-ADCVD-LPT-KOREA; US-FORCED-LABOUR-EXCLUSIONS | ips_mapping |
-| power_electronics |  6 | US-232-COPPER; US-232-POLY-ONSHORING; US-232-POLYSILICON; US-ADCVD-AL-WIRE-CABLE; US-ADCVD-SOLAR; US-FORCED-LABOUR-EXCLUSIONS | ips_mapping |
-| solar |  6 | US-201-SOLAR-SAFEGUARD; US-232-POLY-ONSHORING; US-232-POLYSILICON; US-ADCVD-SILICON-METAL; US-ADCVD-SOLAR; US-FORCED-LABOUR-EXCLUSIONS | formal_eligibility; ips_mapping |
-| wind |  2 | US-301-CHINA-EV-MAGNETS; US-ADCVD-WIND-TOWERS | ips_mapping |
+| advanced_manufacturing |  1 | US-232-PROGRAM | formal_eligibility |
+| batteries |  5 | US-232-ALUMINIUM; US-301-CHINA-BATT; US-301-CHINA-EV-MAGNETS; US-ADCVD-EMD; US-AUTO-232 | explicit_targeting; formal_eligibility |
+| critical_minerals | 10 | US-232-ALUMINIUM; US-232-ALUMINIUM-ONSHORING; US-232-POLY-ONSHORING; US-232-POLYSILICON; US-232-PROGRAM; US-301-CHINA-BATT; US-301-CHINA-EV-MAGNETS; US-ADCVD-EMD; US-ADCVD-SILICON-METAL; US-FORCED-LABOUR-EXCLUSIONS | explicit_targeting; formal_eligibility |
+| evs |  4 | US-232-PROGRAM; US-301-CHINA-BATT; US-301-CHINA-EV-MAGNETS; US-AUTO-232 | explicit_targeting; formal_eligibility |
+| fossil |  2 | US-ADCVD-FOUNDRY-COKE; US-ADCVD-OCTG-PIPE | formal_eligibility |
+| grid_equipment |  6 | US-232-ALUMINIUM; US-232-ALUMINIUM-ONSHORING; US-232-COPPER; US-232-PROGRAM; US-ADCVD-AL-WIRE-CABLE; US-ADCVD-LPT-KOREA | explicit_targeting; formal_eligibility |
+| nuclear |  1 | US-301-CHINA-EV-MAGNETS | formal_eligibility |
+| power_electronics |  8 | US-201-SOLAR-SAFEGUARD; US-232-ALUMINIUM; US-232-COPPER; US-232-POLY-ONSHORING; US-232-POLYSILICON; US-232-PROGRAM; US-ADCVD-SOLAR; US-FORCED-LABOUR-EXCLUSIONS | explicit_targeting; formal_eligibility |
+| semiconductors |  3 | US-232-POLYSILICON; US-232-PROGRAM; US-301-CHINA-EV-MAGNETS | explicit_targeting; formal_eligibility |
+| solar |  7 | US-201-SOLAR-SAFEGUARD; US-232-POLY-ONSHORING; US-232-POLYSILICON; US-232-PROGRAM; US-ADCVD-SILICON-METAL; US-ADCVD-SOLAR; US-FORCED-LABOUR-EXCLUSIONS | explicit_targeting; formal_eligibility |
+| wind |  3 | US-232-PROGRAM; US-301-CHINA-EV-MAGNETS; US-ADCVD-WIND-TOWERS | explicit_targeting; formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

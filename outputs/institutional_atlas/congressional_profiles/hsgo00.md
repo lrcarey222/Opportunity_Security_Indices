@@ -38,9 +38,11 @@ _House Rule X, cl. 1(n); cl. 3(i)_
 ## Relevant sectors
 | Sector | Programs | Basis |
 |---|---|---|
-| evs | 1 | inferred |
+| evs | 2 | inferred |
+| fossil | 1 | inferred |
+| grid_equipment | 1 | inferred |
 | hydrogen | 1 | inferred |
-| power_electronics | 1 | formal_rule |
+| industrial_infrastructure | 1 | inferred |
 | solar | 1 | formal_rule |
 
 ## Recent legislative activity (GovInfo BILLSTATUS, Atlas bill list)

@@ -26,7 +26,7 @@ Created in the Executive Office of the President by NEPA (42 U.S.C. 4342); dutie
 ## Programs and roles
 | Program | Name | Role | Implementation status | Verification |
 |---|---|---|---|---|
-| US-FED-ENERGY-PERMITTING | Federal energy permitting measures (IRA environmental review funds, renewables-on-public-lands MOU, BLM renewable programme) | policymaker | unknown | ai_extracted |
+| US-FED-ENERGY-PERMITTING | Federal energy permitting measures (IRA environmental review funds, renewables-on-public-lands MOU, BLM renewable programme) | policymaker | active | ai_extracted |
 | US-PIPELINE-PERMITTING-2023-25 | Pipeline and energy permitting changes 2023-25 | policymaker | active | ai_extracted |
 
 ## Financial resources and authorities
@@ -38,16 +38,18 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 _No records._
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| fossil | 1 | US-PIPELINE-PERMITTING-2023-25 | ips_mapping |
-| geothermal | 1 | US-FED-ENERGY-PERMITTING | ips_mapping |
-| grid_equipment | 1 | US-FED-ENERGY-PERMITTING | ips_mapping |
-| industrial_infrastructure | 1 | US-FED-ENERGY-PERMITTING | ips_mapping |
-| solar | 1 | US-FED-ENERGY-PERMITTING | ips_mapping |
-| wind | 1 | US-FED-ENERGY-PERMITTING | ips_mapping |
+| critical_minerals | 1 | US-PIPELINE-PERMITTING-2023-25 | explicit_targeting |
+| fossil | 1 | US-PIPELINE-PERMITTING-2023-25 | explicit_targeting |
+| geothermal | 2 | US-FED-ENERGY-PERMITTING; US-PIPELINE-PERMITTING-2023-25 | explicit_targeting; formal_eligibility |
+| grid_equipment | 1 | US-FED-ENERGY-PERMITTING | formal_eligibility |
+| industrial_infrastructure | 1 | US-FED-ENERGY-PERMITTING | formal_eligibility |
+| nuclear | 1 | US-PIPELINE-PERMITTING-2023-25 | explicit_targeting |
+| solar | 1 | US-FED-ENERGY-PERMITTING | formal_eligibility |
+| wind | 1 | US-FED-ENERGY-PERMITTING | formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

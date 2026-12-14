@@ -26,7 +26,7 @@ _No records._
 | Program | Name | Role | Implementation status | Verification |
 |---|---|---|---|---|
 | US-RUS-NEW-ERA | USDA Empowering Rural America (New ERA) program | administrator | unknown | ai_extracted |
-| US-RURAL-TRIBAL-ENERGY-FINANCE | Federal rural and tribal clean-energy finance (USDA RUS/RD programs; DOE Tribal Energy Financing) | financier | unknown | ai_extracted |
+| US-RURAL-TRIBAL-ENERGY-FINANCE | Federal rural and tribal clean-energy finance (USDA RUS/RD programs; DOE Tribal Energy Financing) | financier | active | ai_extracted |
 
 ## Financial resources and authorities
 - **Budget resources (registry).** not recorded
@@ -46,15 +46,14 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-RUS-NEW-ERA | outlaid | $10.6m | TRUE |
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 2 | US-RURAL-TRIBAL-ENERGY-FINANCE; US-RUS-NEW-ERA | formal_eligibility; ips_mapping |
-| grid_equipment | 2 | US-RURAL-TRIBAL-ENERGY-FINANCE; US-RUS-NEW-ERA | formal_eligibility; ips_mapping |
-| industrial_infrastructure | 1 | US-RURAL-TRIBAL-ENERGY-FINANCE | ips_mapping |
-| solar | 2 | US-RURAL-TRIBAL-ENERGY-FINANCE; US-RUS-NEW-ERA | formal_eligibility; ips_mapping |
-| wind | 2 | US-RURAL-TRIBAL-ENERGY-FINANCE; US-RUS-NEW-ERA | formal_eligibility; ips_mapping |
+| batteries | 1 | US-RUS-NEW-ERA | formal_eligibility |
+| grid_equipment | 1 | US-RUS-NEW-ERA | formal_eligibility |
+| solar | 1 | US-RUS-NEW-ERA | formal_eligibility |
+| wind | 1 | US-RUS-NEW-ERA | formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

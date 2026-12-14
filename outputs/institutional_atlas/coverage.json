@@ -6,7 +6,7 @@
       "ai_extracted": 19,
       "source_checked": 63,
       "researcher_verified": 0,
-      "conflict_flagged": 6
+      "conflict_flagged": 5
     },
     {
       "record_type": "authorities",
@@ -19,8 +19,8 @@
     {
       "record_type": "programs",
       "n": 151,
-      "ai_extracted": 77,
-      "source_checked": 74,
+      "ai_extracted": 43,
+      "source_checked": 108,
       "researcher_verified": 0,
       "conflict_flagged": 6
     },
@@ -100,9 +100,9 @@
     },
     {
       "record_type": "program_sector_node",
-      "n": 225,
-      "ai_extracted": 182,
-      "source_checked": 43,
+      "n": 618,
+      "ai_extracted": 227,
+      "source_checked": 391,
       "researcher_verified": 0,
       "conflict_flagged": 0
     },
@@ -116,9 +116,9 @@
     },
     {
       "record_type": "authority_committee",
-      "n": 244,
-      "ai_extracted": 108,
-      "source_checked": 136,
+      "n": 254,
+      "ai_extracted": 35,
+      "source_checked": 219,
       "researcher_verified": 0,
       "conflict_flagged": 0
     },
@@ -177,6 +177,14 @@
       "source_checked": 20,
       "researcher_verified": 0,
       "conflict_flagged": 0
+    },
+    {
+      "record_type": "ips_mapping_review",
+      "n": 324,
+      "ai_extracted": 324,
+      "source_checked": 0,
+      "researcher_verified": 0,
+      "conflict_flagged": 0
     }
   ],
   "ips_universe": [
@@ -203,19 +211,27 @@
   "programs_by_status": [
     {
       "status": "active",
-      "Freq": 88
+      "Freq": 102
     },
     {
       "status": "active_legacy_only",
-      "Freq": 9
+      "Freq": 16
+    },
+    {
+      "status": "closed_to_new_awards",
+      "Freq": 1
     },
     {
       "status": "expired",
-      "Freq": 2
+      "Freq": 1
+    },
+    {
+      "status": "funding_exhausted",
+      "Freq": 1
     },
     {
       "status": "proposed",
-      "Freq": 2
+      "Freq": 1
     },
     {
       "status": "terminated",
@@ -223,118 +239,118 @@
     },
     {
       "status": "unknown",
-      "Freq": 46
+      "Freq": 25
     }
   ],
   "programs_with_fiscal": 62,
   "sector_coverage": [
     {
       "sector": "critical_minerals",
-      "programs": 47,
-      "programs_formal_or_stated": 5,
-      "programs_ips_mapping": 40
+      "programs": 36,
+      "programs_formal_or_stated": 18,
+      "programs_ips_mapping": 0
     },
     {
       "sector": "batteries",
-      "programs": 32,
-      "programs_formal_or_stated": 4,
-      "programs_ips_mapping": 28
+      "programs": 38,
+      "programs_formal_or_stated": 22,
+      "programs_ips_mapping": 0
     },
     {
       "sector": "evs",
-      "programs": 39,
-      "programs_formal_or_stated": 5,
-      "programs_ips_mapping": 35
+      "programs": 33,
+      "programs_formal_or_stated": 18,
+      "programs_ips_mapping": 0
     },
     {
       "sector": "grid_equipment",
       "programs": 31,
-      "programs_formal_or_stated": 3,
-      "programs_ips_mapping": 28
+      "programs_formal_or_stated": 21,
+      "programs_ips_mapping": 0
     },
     {
       "sector": "nuclear",
-      "programs": 15,
-      "programs_formal_or_stated": 1,
-      "programs_ips_mapping": 13
+      "programs": 22,
+      "programs_formal_or_stated": 10,
+      "programs_ips_mapping": 0
     },
     {
       "sector": "solar",
-      "programs": 27,
-      "programs_formal_or_stated": 4,
-      "programs_ips_mapping": 23
+      "programs": 32,
+      "programs_formal_or_stated": 23,
+      "programs_ips_mapping": 0
     },
     {
       "sector": "wind",
-      "programs": 24,
-      "programs_formal_or_stated": 2,
-      "programs_ips_mapping": 22
+      "programs": 25,
+      "programs_formal_or_stated": 12,
+      "programs_ips_mapping": 0
     },
     {
       "sector": "semiconductors",
-      "programs": 6,
-      "programs_formal_or_stated": 6,
+      "programs": 15,
+      "programs_formal_or_stated": 7,
       "programs_ips_mapping": 0
     },
     {
       "sector": "power_electronics",
-      "programs": 17,
-      "programs_formal_or_stated": 0,
-      "programs_ips_mapping": 17
+      "programs": 16,
+      "programs_formal_or_stated": 12,
+      "programs_ips_mapping": 0
     },
     {
       "sector": "advanced_manufacturing",
-      "programs": 2,
-      "programs_formal_or_stated": 2,
+      "programs": 11,
+      "programs_formal_or_stated": 9,
       "programs_ips_mapping": 0
     },
     {
       "sector": "industrial_infrastructure",
       "programs": 11,
-      "programs_formal_or_stated": 0,
-      "programs_ips_mapping": 11
+      "programs_formal_or_stated": 9,
+      "programs_ips_mapping": 0
     },
     {
       "sector": "workforce",
-      "programs": 0,
+      "programs": 5,
       "programs_formal_or_stated": 0,
       "programs_ips_mapping": 0
     },
     {
       "sector": "research_testing",
-      "programs": 2,
-      "programs_formal_or_stated": 2,
+      "programs": 8,
+      "programs_formal_or_stated": 0,
       "programs_ips_mapping": 0
     },
     {
       "sector": "clusters",
-      "programs": 2,
+      "programs": 3,
       "programs_formal_or_stated": 2,
       "programs_ips_mapping": 0
     },
     {
       "sector": "capital_mobilization",
-      "programs": 5,
-      "programs_formal_or_stated": 5,
+      "programs": 3,
+      "programs_formal_or_stated": 3,
       "programs_ips_mapping": 0
     },
     {
       "sector": "hydrogen",
-      "programs": 4,
-      "programs_formal_or_stated": 2,
-      "programs_ips_mapping": 2
+      "programs": 17,
+      "programs_formal_or_stated": 14,
+      "programs_ips_mapping": 0
     },
     {
       "sector": "geothermal",
-      "programs": 4,
-      "programs_formal_or_stated": 0,
-      "programs_ips_mapping": 4
+      "programs": 12,
+      "programs_formal_or_stated": 8,
+      "programs_ips_mapping": 0
     },
     {
       "sector": "fossil",
-      "programs": 14,
-      "programs_formal_or_stated": 0,
-      "programs_ips_mapping": 14
+      "programs": 33,
+      "programs_formal_or_stated": 19,
+      "programs_ips_mapping": 0
     }
   ]
 }

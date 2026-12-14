@@ -64,11 +64,11 @@ Executive department established by the Department of Energy Organization Act (4
 | US-DOE-COAL-PLANT-FUNDING | DOE $625m coal plant recommissioning and retrofit funding (Sep 2025) | administrator | unknown | source_checked |
 | US-DOE-COAL-PLANT-FUNDING | DOE $625m coal plant recommissioning and retrofit funding (Sep 2025) | allocator | unknown | ai_extracted |
 | US-DPA-DETERMINATIONS | Defense Production Act determinations for solar, transformers and grid components (2022) and grid and large-scale energy infrastructure (2026) | administrator | active | ai_extracted |
-| US-IRA-DPA-30001 | IRA sec. 30001 appropriation for enhanced use of the Defense Production Act | administrator | expired | ai_extracted |
+| US-IRA-DPA-30001 | IRA sec. 30001 appropriation for enhanced use of the Defense Production Act | administrator | active_legacy_only | ai_extracted |
 | US-ALASKA-LNG-SUPPORT | Alaska LNG support: Alaska Natural Gas Pipeline Act loan-guarantee authority and 2025 executive priority | administrator | unknown | ai_extracted |
 | US-RUSSIA-URANIUM-BAN | Prohibiting Russian Uranium Imports Act | administrator | active | source_checked |
 | US-BPS-EQUIPMENT-EO | Executive order declaring a national emergency to secure the bulk-power system | policymaker | unknown | ai_extracted |
-| US-48C-ALLOCATIONS | Qualifying advanced energy project credit (IRC 48C(e)) allocation program | allocator | active_legacy_only | ai_extracted |
+| US-48C-ALLOCATIONS | Qualifying advanced energy project credit (IRC 48C(e)) allocation program | allocator | funding_exhausted | ai_extracted |
 | US-45U-NUCLEAR | Zero-emission nuclear power production credit (IRC 45U) and Civil Nuclear Credit program | allocator | active | source_checked |
 | US-IRC-45X | Advanced manufacturing production credit (IRC 45X) | policymaker | active | source_checked |
 
@@ -90,21 +90,23 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-IRA-DPA-30001 | outlaid | $17.3m | TRUE |
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 3 | US-48C-ALLOCATIONS; US-DPA-DETERMINATIONS; US-IRC-45X | ips_mapping |
-| critical_minerals | 2 | US-48C-ALLOCATIONS; US-IRC-45X | ips_mapping |
-| evs | 2 | US-48C-ALLOCATIONS; US-IRC-45X | ips_mapping |
-| fossil | 1 | US-ALASKA-LNG-SUPPORT | ips_mapping |
-| grid_equipment | 4 | US-48C-ALLOCATIONS; US-BPS-EQUIPMENT-EO; US-DPA-DETERMINATIONS; US-IRA-DPA-30001 | ips_mapping; stated_targeting |
-| hydrogen | 2 | US-DPA-DETERMINATIONS; US-IRA-DPA-30001 | ips_mapping; stated_targeting |
-| industrial_infrastructure | 1 | US-DPA-DETERMINATIONS | ips_mapping |
-| nuclear | 3 | US-45U-NUCLEAR; US-48C-ALLOCATIONS; US-RUSSIA-URANIUM-BAN | ips_mapping |
-| power_electronics | 4 | US-48C-ALLOCATIONS; US-BPS-EQUIPMENT-EO; US-DPA-DETERMINATIONS; US-IRC-45X | ips_mapping |
-| solar | 3 | US-DPA-DETERMINATIONS; US-IRA-DPA-30001; US-IRC-45X | ips_mapping; stated_targeting |
-| wind | 2 | US-48C-ALLOCATIONS; US-IRC-45X | ips_mapping |
+| advanced_manufacturing | 2 | US-48C-ALLOCATIONS; US-IRA-DPA-30001 | explicit_targeting; formal_eligibility |
+| batteries | 3 | US-48C-ALLOCATIONS; US-BPS-EQUIPMENT-EO; US-IRC-45X | formal_eligibility |
+| critical_minerals | 2 | US-48C-ALLOCATIONS; US-IRC-45X | formal_eligibility |
+| evs | 2 | US-48C-ALLOCATIONS; US-IRC-45X | formal_eligibility |
+| fossil | 3 | US-ALASKA-LNG-SUPPORT; US-DOE-COAL-PLANT-FUNDING; US-IRC-45X | explicit_targeting; formal_eligibility |
+| geothermal | 1 | US-48C-ALLOCATIONS | formal_eligibility |
+| grid_equipment | 5 | US-48C-ALLOCATIONS; US-BPS-EQUIPMENT-EO; US-DPA-DETERMINATIONS; US-IRA-DPA-30001; US-IRC-45X | explicit_targeting; formal_eligibility |
+| hydrogen | 3 | US-48C-ALLOCATIONS; US-DPA-DETERMINATIONS; US-IRA-DPA-30001 | explicit_targeting; formal_eligibility |
+| industrial_infrastructure | 1 | US-BPS-EQUIPMENT-EO | formal_eligibility |
+| nuclear | 2 | US-45U-NUCLEAR; US-RUSSIA-URANIUM-BAN | explicit_targeting; formal_eligibility |
+| power_electronics | 3 | US-48C-ALLOCATIONS; US-BPS-EQUIPMENT-EO; US-IRC-45X | formal_eligibility |
+| solar | 5 | US-48C-ALLOCATIONS; US-BPS-EQUIPMENT-EO; US-DPA-DETERMINATIONS; US-IRA-DPA-30001; US-IRC-45X | explicit_targeting; formal_eligibility |
+| wind | 2 | US-48C-ALLOCATIONS; US-IRC-45X | formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

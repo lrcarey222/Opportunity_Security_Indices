@@ -42,13 +42,18 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 _No records._
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| critical_minerals | 1 | US-DOE-LPO-1706 | formal_eligibility |
-| grid_equipment | 1 | US-DOE-LPO-1706 | formal_eligibility |
-| nuclear | 2 | US-DOE-LPO-1706; US-DOE-LPO-NUCLEAR | formal_eligibility; ips_mapping |
+| batteries | 1 | US-DOE-LPO-1706 | explicit_targeting |
+| critical_minerals | 1 | US-DOE-LPO-1706 | explicit_targeting |
+| evs | 1 | US-BABA | formal_eligibility |
+| fossil | 1 | US-DOE-LPO-1706 | explicit_targeting |
+| geothermal | 1 | US-DOE-LPO-1706 | explicit_targeting |
+| grid_equipment | 2 | US-BABA; US-DOE-LPO-1706 | explicit_targeting; formal_eligibility |
+| industrial_infrastructure | 2 | US-BABA; US-DOE-LPO-1706 | explicit_targeting; formal_eligibility |
+| nuclear | 2 | US-DOE-LPO-1706; US-DOE-LPO-NUCLEAR | explicit_targeting; formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

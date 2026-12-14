@@ -61,12 +61,23 @@ Open legal questions are listed in `interpretation_flags` and copied to the revi
   row linked to more than one program carries `shared = TRUE` and must not be summed across programs. Exhibit 4
   attributes each program once (financier, else administrator, else allocator).
 
-## 6. Sector and supply-chain coverage
+## 6. Sector and supply-chain coverage (v0.2)
 
-Four bases are kept apart: `formal_eligibility` (statute/rules), `stated_targeting` (program documents),
-`ips_mapping` (IPS analyst mappings, pilot_unreviewed) and `observed_use` (tracker obligations or loan principal in a
-tech × stage cell). Broad eligibility is never shown as active sectoral support; coverage types record explicit sector,
-explicit node, multi-sector, horizontal, indirect enabling and regulatory coverage.
+Every program was re-mapped from independent evidence (statute, implementing regulations, agency program documents,
+solicitations and award data) to the AIB technology x stage taxonomy, with AIB chain node ids where the evidence names a
+node. Five bases are recorded separately and reported as three matrices:
+
+| Matrix | Bases |
+|---|---|
+| Formal eligibility and explicit targeting | `formal_eligibility` (the law or rules make it eligible), `explicit_targeting` (named as a purpose or priority) |
+| Observed program activity and investment | `observed_use` (awards, loans, obligations or claims documented in the sector) |
+| Indirect enabling support and potential applicability | `indirect_enabling` (supports an input the sector depends on), `potential_applicability` (broad instrument that could apply on its terms; only for the seven priority areas and only where terms clearly allow it) |
+
+Horizontal programs are recorded once as horizontal (tech `All`) and are not spread across sectors. Eligibility that varies by
+product, stage, recipient, geography or date is recorded in `conditions` and `valid_from` / `valid_to`. Inherited IPS
+analyst mappings are compared cell by cell with the independent evidence (verdicts confirmed, reclassified, too broad,
+outdated, unsupported) and are not counted. Recommended corrections to the IPS inventory are reported separately; the IPS
+scoring method is not changed.
 
 ## 7. Congressional layer
 

@@ -396,9 +396,8 @@ institutions:
     ones (22 U.S.C. 9612(c)(3)).
   - Annual report under 22 U.S.C. 9656.
   operational_status: active
-  status_note: Authorities had lapsed under the original 7-year sunset (October 2025) until reauthorization by P.L. 119-60
-    on 2025-12-18; authorities now terminate 2031-12-31 (22 U.S.C. 9624). The lapse period and its operational effect were
-    not checked.
+  status_note: Reauthorized by P.L. 119-60 (2025-12-18) to 2031-12-31 with a $205bn exposure cap; authorities had lapsed after
+    the original sunset (October 2025) until then.
   valid_from: '2019-12-20'
   as_of: '2026-12-13'
   history:
@@ -434,8 +433,14 @@ institutions:
       location: press release 2025-12-18
     - source_id: eo_14241
       location: sec. 6
+    - source_id: dfc_approps_report_fy26q1
+    - source_id: dfc_approps_report_fy25q4
+    - source_id: omb_appx_fy2027_dfc
+    - source_id: uscode_22_9612
+    - source_id: uscode_22_9621
+    - source_id: eo_14241
     effective_date: '2025-12-18'
-    date_accessed: '2026-12-13'
+    date_accessed: '2026-12-14'
     geography: United States (federal)
     verification_status: source_checked
     verified_by: ''
@@ -443,6 +448,110 @@ institutions:
     limitations: 'Statute checked in the OLRC US Code current through P.L. 119-154. PAM code DOS_DFC is a misnomer: DFC is
       an independent government corporation, not part of the Department of State. Staffing and appropriations not sourced.
       Board composition reflects statute, not current seated members.'
+  financial_position:
+  - measure: statutory_ceiling
+    program_or_authority: Maximum contingent liability (22 U.S.C. 9633)
+    amount_usd: 205000000000
+    as_of: '2025-12-31'
+    period: from 2025-12-18
+    basis: agency report
+    source_id: dfc_approps_report_fy26q1
+    location: Remaining Amount of Statutory Cap table
+    note: Raised from $60bn by P.L. 119-60 sec. 8753 (FY2025 Q4 report shows the $60bn limit).
+    verification_status: source_checked
+  - measure: outstanding_commitments
+    program_or_authority: Total portfolio exposure
+    amount_usd: 42090825785
+    as_of: '2025-12-31'
+    period: FY2026 Q1 end
+    basis: agency report
+    source_id: dfc_approps_report_fy26q1
+    location: Remaining Amount of Statutory Cap table, note (a)
+    note: Estimate (guaranteed-lender reporting lags). Credit reform $31,075,664,054; insurance $9,085,603,725; equity $1,929,558,006.
+    verification_status: source_checked
+  - measure: outstanding_commitments
+    program_or_authority: Total portfolio exposure
+    amount_usd: 43400116053
+    as_of: '2025-09-30'
+    period: FY2025 end
+    basis: agency report
+    source_id: dfc_approps_report_fy25q4
+    location: Remaining Amount of Statutory Cap table
+    note: Estimate; credit reform $32,087,589,360, insurance $9,387,492,825, equity $1,925,033,868.
+    verification_status: source_checked
+  - measure: remaining_authority
+    program_or_authority: Remaining statutory limit
+    amount_usd: 162909174215
+    as_of: '2025-12-31'
+    period: FY2026 Q1 end
+    basis: agency report
+    source_id: dfc_approps_report_fy26q1
+    location: Remaining Amount of Statutory Cap table
+    note: Calculated by DFC as limit minus exposure. At 2025-09-30 under the $60bn cap it was $16,599,883,947.
+    verification_status: source_checked
+  - measure: budget_request
+    program_or_authority: Corporate Capital Account
+    amount_usd: 803700000
+    as_of: '2026'
+    period: FY2027 request
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dfc
+    location: Corporate Capital Account appropriation language
+    note: 'Recoded to budget_request (not enacted); research staging recorded it as annual_appropriation. Request: $243.7m
+      administrative + $560.0m program, offset by collections to a general-fund appropriation estimated at $368.7m. FY2026
+      enacted amount not extracted.'
+    verification_status: source_checked
+  - measure: budget_request
+    program_or_authority: Program Account loan principal limitation
+    amount_usd: 22000000000
+    as_of: '2026'
+    period: FY2027 request
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dfc
+    location: Program Account appropriation language
+    note: Recoded to budget_request (not enacted); research staging recorded it as statutory_ceiling. Proposed limit on total
+      direct and guaranteed loan principal; proposal, not enacted.
+    verification_status: source_checked
+  - measure: budget_request
+    program_or_authority: Development Finance Corporate Equity Investment Account (legislative proposal, mandatory)
+    amount_usd: 3000000000
+    as_of: '2026'
+    period: FY2027 request
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dfc
+    location: 077-0500-4 Program and Financing line 1200
+    note: Recoded to budget_request (not enacted); research staging recorded it as annual_appropriation. Proposal to capitalize
+      the revolving equity account created by P.L. 119-60 (statute authorizes $5bn for FY2026-31); FY2027 equity obligations
+      est. $800m.
+    verification_status: source_checked
+  - measure: historical_deployment
+    program_or_authority: Direct loan obligations (077-4484)
+    amount_usd: 1364000000
+    as_of: '2025-09-30'
+    period: FY2025
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dfc
+    location: 077-0110 Summary of Loan Levels line 115999; 077-4484 line 1150
+    note: FY2026 est. $9,520m; FY2027 est. $10,330m. Guarantee, insurance and equity commitments not summed here.
+    verification_status: source_checked
+  staffing:
+    count: 694
+    as_of: FY2025 (actual)
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dfc
+    note: Direct civilian FTE in the Corporate Capital Account (077-4483); FY2026 est. 538, FY2027 est. 592. OIG 16 FTE separate.
+    verification_status: source_checked
+  eligibility_restrictions:
+  - Prioritizes less developed countries; support in upper-middle and high-income countries requires CEO certification/notification
+    to Congress (22 U.S.C. 9612(c)).
+  - All high-income-country support combined capped at 10% of maximum contingent liability; per-project support in a high-income
+    country capped at 25% of project cost (22 U.S.C. 9612(d)(3)).
+  - No support in countries of concern (Venezuela, Cuba, North Korea, Iran, China, Russia, Belarus) or the 20 wealthiest countries
+    by GDP per capita PPP (excluding Five Eyes), except energy, critical minerals and rare earths, and ICT including undersea
+    cables (22 U.S.C. 9601, 9612(e)-(f)).
+  - 'Equity: minority investor only; 40% per-project cap; total equity not more than 35% of aggregate exposure (22 U.S.C.
+    9621(c)(4)).'
+  - 'Domestic exception: DPA secs. 301-303 authorities delegated to the DFC CEO by EO 14241 sec. 6 for domestic mineral production.'
 - institution_id: dla_sm
   name: Defense Logistics Agency Strategic Materials
   acronym: DLA-SM
@@ -676,9 +785,8 @@ institutions:
     source_id: pl_119_74
     location: Div. A sec. 541
   operational_status: active_restructured
-  status_note: EO 14255 (2025-03-31) sec. 3(b) makes the US Investment Accelerator responsible for the CHIPS Program Office
-    and states that the office 'shall focus on delivering the benefit of the bargain for taxpayers by negotiating much better
-    deals than those of the previous administration'. Awards continued through Dec 2026.
+  status_note: CHIPS Program Office under the US Investment Accelerator (EO 14255 sec. 3(b)); the five-year advance appropriation
+    ended with the FY2026 tranche, so new incentive commitments draw on remaining balances.
   history:
   - date: '2025-03-31'
     change: EO 14255 makes the Investment Accelerator responsible for the CHIPS Program Office.
@@ -703,14 +811,91 @@ institutions:
       location: 013-0520
     - source_id: ips_us_pilot_records
       location: evidence.owner.value
+    - source_id: omb_appx_fy2027_doc
+    - source_id: pl_117_167
+    - source_id: eo_14255
     effective_date: '2025-03-31'
-    date_accessed: '2026-12-13'
+    date_accessed: '2026-12-14'
     geography: United States (federal)
     verification_status: source_checked
     verified_by: ''
     conflict: none
     limitations: Status of equity/revised award terms and the Natcast/NSTC arrangement not verified here.
   as_of: '2026-12-13'
+  financial_position:
+  - measure: annual_appropriation
+    program_or_authority: CHIPS for America Fund total (CHIPS Act of 2022 sec. 102)
+    amount_usd: 50000000000
+    as_of: '2022-08-09'
+    period: FY2022-FY2026
+    basis: statute
+    source_id: pl_117_167
+    location: Div. A sec. 102
+    note: 'Advance appropriations over five years: about $39bn for incentives (15 U.S.C. 4652) and $11bn for R&D (15 U.S.C.
+      4656). Defense, international and workforce funds appropriated separately.'
+    verification_status: ai_extracted
+  - measure: historical_deployment
+    program_or_authority: CHIPS for America Fund (013-0520) obligations
+    amount_usd: 29989000000
+    as_of: '2025-09-30'
+    period: FY2025
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doc
+    location: 013-0520 line 0001, 2025 actual
+    note: FY2026 est. $4,100m; FY2027 est. $3,278m. Includes transfers to NIST research accounts ($4,991m to 013-0500 in FY2025).
+    verification_status: source_checked
+  - measure: available_funding
+    program_or_authority: CHIPS for America Fund unobligated balance
+    amount_usd: 2387000000
+    as_of: '2025-09-30'
+    period: FY2025 end
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doc
+    location: 013-0520 line 1000, 2026 est. column
+    note: Down from $27,385m at FY2025 start. FY2026 mandatory appropriation $6,600m (final advance tranche) less transfers.
+    verification_status: source_checked
+  - measure: outstanding_commitments
+    program_or_authority: CHIPS for America Fund unpaid obligations
+    amount_usd: 15518000000
+    as_of: '2025-09-30'
+    period: FY2025 end
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doc
+    location: 013-0520 line 3050, 2025 actual
+    note: Obligated but not yet outlaid (FY2025 outlays $14,643m). Expenditure pipeline, not credit exposure.
+    verification_status: source_checked
+  - measure: historical_deployment
+    program_or_authority: CHIPS direct loans (013-0521)
+    amount_usd: 5500000000
+    as_of: '2025-09-30'
+    period: FY2025
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doc
+    location: 013-0521 Summary of Loan Levels, 2025 actual
+    note: Negative subsidy rate (-1.07%). FY2026 est. $3,000m; FY2027 est. $300m.
+    verification_status: source_checked
+  - measure: credit_subsidy_available
+    program_or_authority: CHIPS loan program account unobligated balance
+    amount_usd: 500000000
+    as_of: '2025-09-30'
+    period: FY2025 end
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doc
+    location: 013-0521 line 1941, 2025 actual
+    note: Statutory set-aside for loan subsidy; FY2026 est. obligates $93m.
+    verification_status: source_checked
+  staffing:
+    count: 229
+    as_of: FY2025 (actual)
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doc
+    note: Direct civilian FTE charged to 013-0520; FY2026 est. 136, FY2027 est. 145. Staff funded from NIST accounts not included.
+    verification_status: source_checked
+  eligibility_restrictions:
+  - Covered entities constructing, expanding or modernizing US facilities for semiconductor fabrication, assembly, testing,
+    advanced packaging, materials or equipment (15 U.S.C. 4652(a)).
+  - Recipients must agree not to engage in significant expansion of semiconductor manufacturing capacity in a foreign country
+    of concern for 10 years (15 U.S.C. 4652(a)(6)), with clawback.
 - institution_id: doc_eda
   name: Economic Development Administration
   acronym: EDA
@@ -1154,11 +1339,9 @@ institutions:
   - Purchases and purchase commitments, subsidies for exploration/development/mining of critical and strategic materials,
     and development of production capabilities (50 U.S.C. 4533(a)(1)(A)-(D)).
   operational_status: active
-  status_note: 'Under 50 U.S.C. 4564(a), Title III was set to terminate on 2026-12-11 (P.L. 119-103 sec. 2004). H.R. 1520
-    (119th) div. E sec. 110 extends it to 2027-09-30; the bill cleared Congress on 2026-12-11 (GovInfo BILLSTATUS: ''Presented
-    to President'' 2026-12-11) and the White House reports signature on 2026-12-12; no public law number had been published
-    as of 2026-12-13. Whether DPA authorities lapsed between the sunset and signature is an open legal question (review queue).
-    Termination would not affect contracts, guarantees or commitments entered into before that date (50 U.S.C. 4564(c)).'
+  status_note: DPA Title III authorities were due to terminate 2026-12-11 (P.L. 119-103 sec. 2004). H.R. 1520 (119th) EAH
+    div. E sec. 110 amends 50 U.S.C. 4564(a) to extend them to 2027-09-30; the White House reports signature on 2026-12-12;
+    no public law number published by 2026-12-13. Whether authorities lapsed between 2026-12-11 and signature is unresolved.
   as_of: '2026-12-13'
   history:
   - date: '2026-09-02'
@@ -1195,14 +1378,96 @@ institutions:
       location: div. E sec. 110
     - source_id: wh_hr1520_signed_2026_12_12
       location: statement
+    - source_id: omb_appx_fy2027_dod
+    - source_id: govinfo_bills_119hr1520eah
+    - source_id: wh_hr1520_signed_2026_12_12
+    - source_id: pl_119_103
     effective_date: '2026-12-11'
-    date_accessed: '2026-12-13'
+    date_accessed: '2026-12-14'
     geography: United States (federal)
     verification_status: source_checked
     verified_by: ''
     conflict: conflict_flagged
     limitations: Placement of the Title III office under OASD(IBP) is not verified. Post-2026-12-11 status relies on secondary
       leads; no enacted extension located.
+  financial_position:
+  - measure: annual_appropriation
+    program_or_authority: DPA Purchases (097-0360), discretionary
+    amount_usd: 463000000
+    as_of: '2025-09-30'
+    period: FY2025
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dod
+    location: 097-0360 line 1100, 2025 actual
+    note: FY2026 est. $322m; FY2027 request $477,287,000 (appropriation language, secs. 108, 301-303).
+    verification_status: source_checked
+  - measure: annual_appropriation
+    program_or_authority: DPA Purchases (097-0360), mandatory (P.L. 119-21 sec. 30004)
+    amount_usd: 1000000000
+    as_of: '2025-09-30'
+    period: FY2025
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dod
+    location: 097-0360 line 1200, 2025 actual
+    note: OBBBA DPA appropriation recorded in the DoD DPA Purchases account.
+    verification_status: source_checked
+  - measure: budget_request
+    program_or_authority: DPA Purchases legislative proposal (mandatory, subject to PAYGO)
+    amount_usd: 29954000000
+    as_of: '2026'
+    period: FY2027 request
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dod
+    location: 097-0360-4 Program and Financing line 1200
+    note: Recoded to budget_request (not enacted); research staging recorded it as annual_appropriation. Proposal, not enacted;
+      FY2027 outlays estimated at $13,479m.
+    verification_status: source_checked
+  - measure: historical_deployment
+    program_or_authority: DPA Purchases obligations
+    amount_usd: 1016000000
+    as_of: '2025-09-30'
+    period: FY2025
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dod
+    location: 097-0360 line 0001/0900
+    note: New obligations; object classes include equipment $648m, R&D contracts $127m. Expenditure measure, not credit exposure.
+    verification_status: source_checked
+  - measure: available_funding
+    program_or_authority: DPA Purchases unobligated balance
+    amount_usd: 1705000000
+    as_of: '2025-09-30'
+    period: FY2025 end
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dod
+    location: 097-0360 line 1941, 2025 actual
+    note: No-year funds; Appendix holds the balance flat at $1,705m through FY2027 (estimate).
+    verification_status: source_checked
+  - measure: outstanding_commitments
+    program_or_authority: DPA Purchases unpaid obligations
+    amount_usd: 1264000000
+    as_of: '2025-09-30'
+    period: FY2025 end
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dod
+    location: 097-0360 line 3050, 2025 actual
+    note: Obligated but not yet outlaid; not a loan or guarantee exposure.
+    verification_status: source_checked
+  - measure: available_funding
+    program_or_authority: DPA Program Account (097-0361) unobligated balance
+    amount_usd: 17000000
+    as_of: '2025-09-30'
+    period: FY2025 end
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dod
+    location: 097-0361 line 1941
+    note: Credit program account for DPA loans (reestimates and administration only in FY2025).
+    verification_status: source_checked
+  eligibility_restrictions:
+  - Sec. 303(a)(5) requires a Presidential determination that the industrial resource is essential to national defense and
+    that industry cannot reasonably be expected to provide the capability in time (50 U.S.C. 4533); determinations and waivers
+    are published in the Federal Register (e.g. 91 FR 8063, PD 2026-09/-10, PD 2027-01).
+  - FY2027 appropriation language limits use to activities under DPA secs. 108, 301, 302 and 303, obligated by the Secretary
+    of Defense as if delegated.
 - institution_id: dod_ibp
   name: Office of the Assistant Secretary of Defense for Industrial Base Policy
   acronym: OASD(IBP)
@@ -1370,9 +1635,9 @@ institutions:
   - Annual report to the congressional defense committees by the first Monday in February (149(e)(7)).
   - Notification within 30 days after a use of loans, guarantees or technical assistance (149(e)(8)).
   operational_status: active
-  status_note: P.L. 119-60 (2025-12-18) amended 149 (debt collection, acceptance of services, presumption of compliance).
-    Senate-reported FY2027 NDAA (S. 4784) would add equity authority for batteries and critical minerals; not enacted (per
-    CRS).
+  status_note: Making conditional commitments in 2026; FY2027 Budget proposes a $20bn mandatory expansion. No awards under
+    TAS 097-0362 appear in USAspending award data for FY2025-26 (award-count query 2026-12-14), so loan-level reporting cannot
+    be checked there.
   valid_from: '2022-12-01'
   as_of: '2026-12-13'
   history:
@@ -1411,14 +1676,90 @@ institutions:
       location: full text
     - source_id: agency_dod_osc_home
       location: header, product descriptions
+    - source_id: omb_appx_fy2027_dod
+    - source_id: pl_119_21
+    - source_id: crs_if13215
+    - source_id: usaspending_api_agencies_2026_12_14
     effective_date: '2025-12-18'
-    date_accessed: '2026-12-13'
+    date_accessed: '2026-12-14'
     geography: United States (federal)
     verification_status: source_checked
     verified_by: ''
     conflict: none
     limitations: FY2026 amount and conditional commitments come from CRS, not the appropriations act text. Obligations and
       loans closed are not recorded here (fiscal tracker).
+  financial_position:
+  - measure: statutory_ceiling
+    program_or_authority: P.L. 119-21 sec. 20005(b) capital assistance principal ceiling
+    amount_usd: 100000000000
+    as_of: '2025-07-04'
+    period: available to 2029-09-30
+    basis: statute
+    source_id: pl_119_21
+    location: sec. 20005(b)(1)
+    note: Supported by $1bn credit subsidy. A separate $100bn ceiling attaches to the $500m critical-minerals tranche (sec.
+      20004(d)); whether cumulative is not stated.
+    verification_status: ai_extracted
+  - measure: annual_appropriation
+    program_or_authority: Defense Strategic Capital Credit Program (097-0362), mandatory
+    amount_usd: 1500000000
+    as_of: '2025-09-30'
+    period: FY2025
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dod
+    location: 097-0362 line 1200, 2025 actual
+    note: P.L. 119-21 secs. 20004(d) ($500m) and 20005(b) ($1bn). Discretionary FY2025 appropriation $138m (line 1100).
+    verification_status: source_checked
+  - measure: annual_appropriation
+    program_or_authority: Defense Strategic Capital Credit Program, discretionary
+    amount_usd: 98000000
+    as_of: '2026'
+    period: FY2026 est.
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dod
+    location: 097-0362 line 1100, 2026 est.
+    note: CRS gives $97.8m for FY2026. FY2027 request $216m supporting not more than $2,160m of loan principal (appropriation
+      language).
+    verification_status: source_checked
+  - measure: budget_request
+    program_or_authority: Defense Strategic Capital Credit Program legislative proposal (mandatory)
+    amount_usd: 20000000000
+    as_of: '2026'
+    period: FY2027 request
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dod
+    location: 097-0362-4 Program and Financing line 1200; loan levels line 115001
+    note: 'Recoded to budget_request (not enacted); research staging recorded it as annual_appropriation. Proposal, not enacted:
+      would support $40,000m of direct loans (FY2027 obligations est. $4,000m).'
+    verification_status: source_checked
+  - measure: available_funding
+    program_or_authority: 097-0362 unobligated balance
+    amount_usd: 1667000000
+    as_of: '2025-09-30'
+    period: FY2025 end
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dod
+    location: 097-0362 line 1000, 2026 est. column
+    note: Credit subsidy budget authority; FY2026 estimate obligates $1,760m, leaving $7m.
+    verification_status: source_checked
+  - measure: historical_deployment
+    program_or_authority: OSC direct loan levels
+    amount_usd: 150000000
+    as_of: '2025-09-30'
+    period: FY2025
+    basis: budget appendix
+    source_id: omb_appx_fy2027_dod
+    location: 097-0362 Summary of Loan Levels line 115001
+    note: Subsidy BA $20m at 13.64%. FY2026 est. $17,650m at 9.97% ($1,760m subsidy); FY2027 est. $2,160m at 10.00%.
+    verification_status: source_checked
+  eligibility_restrictions:
+  - Investments limited to covered technology categories and critical minerals/related industries designated under 10 U.S.C.
+    149 and P.L. 119-21 sec. 20004(d).
+  - Direct-loan investments require at least 80% of total capital for the funded technology from non-Federal sources (10 U.S.C.
+    149(d)).
+  - Loans subject to FCRA, maturity no later than 50 years, Treasury-rate floor waivable for national-security necessity;
+    authority for new loans and guarantees expires 2028-10-01 (149(e)(9)).
+  - Product limits on OSC website ($150m direct loans per project, $175m fund-level leverage) are administrative, not statutory.
 - institution_id: doe
   name: Department of Energy
   acronym: DOE
@@ -1969,9 +2310,9 @@ institutions:
     (second Title 17 paragraph), derived by transfer from repurposed IIJA balances (P.L. 119-74 Div. B sec. 311(c)(5)). This
     is subsidy budget authority, not loan principal.'
   operational_status: active_restructured
-  status_note: Renamed Office of Energy Dominance Financing in the 2025-11-20 realignment. EDF reports closing a $26.5bn loan
-    package for Southern Company subsidiaries and a conditional commitment for nuclear long-lead items; DOE reported restructuring
-    or eliminating over $83bn of prior loans and commitments (Jan 2026, not re-fetched here).
+  status_note: Operating as the Office of Energy Dominance Financing since the 2025-11-20 DOE realignment; continuing to close
+    loans (EDF page lists closings to 2026-12-09, e.g. $3bn Hawaii grid, $2.8bn Wyoming, $5.1bn Iowa/Wisconsin). No official
+    total of remaining loan authority by section was found; the EDF page says only 'hundreds of billions'.
   history:
   - date: '2025-07-04'
     change: P.L. 119-21 amends sec. 1706 (Energy Dominance Financing), appropriates $1bn and rescinds IRA credit subsidy balances.
@@ -2009,8 +2350,12 @@ institutions:
       location: institution
     - source_id: ips_us_pilot_records
       location: evidence.owner.value
+    - source_id: omb_appx_fy2027_doe
+    - source_id: agency_doe_lpo_edf_homepage
+    - source_id: pl_119_21
+    - source_id: pl_119_74
     effective_date: '2025-11-20'
-    date_accessed: '2026-12-13'
+    date_accessed: '2026-12-14'
     geography: United States (federal)
     verification_status: source_checked
     verified_by: ''
@@ -2019,6 +2364,158 @@ institutions:
       of billions'); the $83bn portfolio review figure comes from another batch's fetch. TFP home conflicted (OE vs EDF).
       Account for the $1bn sec. 1706(f) appropriation not identified.
   as_of: '2026-12-13'
+  financial_position:
+  - measure: remaining_authority
+    program_or_authority: Title 17 direct loans via FFB (secs. 1703 and 1706)
+    amount_usd: 128492000000
+    as_of: '2025-09-30'
+    period: FY2025 end
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doe
+    location: 089-4455 Status of Direct Loans, line 1143 (unobligated limitation carried forward), 2025 actual
+    note: Appropriations-act loan limitation not yet obligated. The FY2026 column shows limitation available from carry-forward
+      of $232,405m (line 1121); the schedule does not explain the step-up from the FY2025 end-of-year figure (unresolved).
+      Loan principal, not subsidy cost.
+    verification_status: source_checked
+  - measure: historical_deployment
+    program_or_authority: Title 17 direct loans (sec. 1703 $6,699m; sec. 1706 $44,144m)
+    amount_usd: 50843000000
+    as_of: '2025-09-30'
+    period: FY2025
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doe
+    location: 089-0208 Summary of Loan Levels lines 115001/115004/115999; 089-4455 line 1150
+    note: Direct loan obligations (principal) in FY2025. FY2026 est. $37,000m; FY2027 est. $76,000m (sec. 1703 $6,000m, sec.
+      1706 $70,000m).
+    verification_status: source_checked
+  - measure: outstanding_commitments
+    program_or_authority: Title 17 direct loans outstanding
+    amount_usd: 18157000000
+    as_of: '2025-09-30'
+    period: FY2025 end
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doe
+    location: 089-4455 Status of Direct Loans line 1290, 2025 actual
+    note: Disbursed principal outstanding (start of FY2025 $15,403m). Excludes undisbursed obligations and partial guarantees
+      of non-FFB loans (guaranteed-loan status not extracted). Appendix projects $30,722m at FY2026 end.
+    verification_status: source_checked
+  - measure: historical_deployment
+    program_or_authority: ATVM direct loans
+    amount_usd: 25787000000
+    as_of: '2025-09-30'
+    period: FY2025
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doe
+    location: 089-0322 Summary of Loan Levels line 115001; 089-4579 line 0710
+    note: Direct loan obligations in FY2025 at a 3.71% subsidy rate ($957m subsidy BA). No new ATVM loan levels in FY2026-27
+      estimates.
+    verification_status: source_checked
+  - measure: outstanding_commitments
+    program_or_authority: ATVM direct loans outstanding
+    amount_usd: 10917000000
+    as_of: '2025-09-30'
+    period: FY2025 end
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doe
+    location: 089-4579 Status of Direct Loans line 1290
+    note: Up from $1,976m at FY2025 start after $10,738m of disbursements.
+    verification_status: source_checked
+  - measure: credit_subsidy_available
+    program_or_authority: ATVM credit subsidy (P.L. 110-329 sec. 129 balances)
+    amount_usd: 2331000000
+    as_of: '2025-09-30'
+    period: FY2025 end
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doe
+    location: 089-0322 line 1941 (2025 actual) / line 1000 (2026 est.)
+    note: Unobligated subsidy budget authority. The FY2027 Budget proposes to cancel the remaining $2.3bn (narrative and appropriation
+      language); IRA sec. 50142 ATVM money was already rescinded by P.L. 119-21 sec. 50402 (-$1,675m line 1230 in FY2025).
+    verification_status: source_checked
+  - measure: credit_subsidy_available
+    program_or_authority: Title 17 program account (089-0208) unobligated balance
+    amount_usd: 1153000000
+    as_of: '2025-10-01'
+    period: FY2026 start
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doe
+    location: 089-0208 line 1000, 2026 est. column
+    note: Down from $8,433m at FY2025 start after P.L. 119-21 rescissions. Mix of subsidy and administrative balances; FY2025
+      sec. 1706 subsidy rate was negative (-3.77%), so FFB loans under 1706 need little or no appropriated subsidy.
+    verification_status: source_checked
+  - measure: available_funding
+    program_or_authority: EPAct05 sec. 1706(f) (Energy Dominance Financing) appropriation
+    amount_usd: 1000000000
+    as_of: '2025-07-04'
+    period: available through 2028-09-30
+    basis: statute
+    source_id: pl_119_21
+    location: sec. 50403(a)(6)
+    note: Credit subsidy and administration (not more than 3% for administration). Account not identified in the Appendix
+      extract.
+    verification_status: ai_extracted
+  - measure: annual_appropriation
+    program_or_authority: Title 17 SMR / advanced nuclear credit subsidy (sec. 1703(b)(4))
+    amount_usd: 150000000
+    as_of: 2026-01
+    period: FY2026
+    basis: appropriation act
+    source_id: pl_119_74
+    location: Div. B Title III, Title 17 heading, second paragraph
+    note: 'Derived by transfer from repurposed IIJA balances; subsidy budget authority, not loan principal. FY2027 request:
+      $200m.'
+    verification_status: ai_extracted
+  - measure: annual_appropriation
+    program_or_authority: Title 17 administrative expenses (fee-offset)
+    amount_usd: 35000000
+    as_of: 2026-01
+    period: FY2026
+    basis: appropriation act
+    source_id: pl_119_74
+    location: Div. B Title III, Title 17 heading, first paragraph
+    note: Offset by fees; final general-fund appropriation estimated at $0. FY2027 request $59,270,000 (also fee-offset).
+    verification_status: ai_extracted
+  - measure: budget_request
+    program_or_authority: Title 17 new loan limitation proposed for FY2027 (sec. 1703(b)(1),(2),(4),(6),(10),(13) categories)
+    amount_usd: 30000000000
+    as_of: '2026'
+    period: FY2027 request
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doe
+    location: Title 17 appropriation language and narrative
+    note: 'Recoded to budget_request (not enacted); research staging recorded it as statutory_ceiling. Proposal, not enacted:
+      the FY2027 Budget would cancel all prior-act Title 17 loan limitation and credit subsidy and provide $30bn of new principal
+      limitation.'
+    verification_status: source_checked
+  - measure: annual_appropriation
+    program_or_authority: ATVM administrative expenses
+    amount_usd: 9500000
+    as_of: '2026'
+    period: FY2027 request
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doe
+    location: ATVM appropriation language
+    note: Same as FY2026 enacted ($9.5m, P.L. 119-74). TELGP administrative request $2,000,000.
+    verification_status: source_checked
+  staffing:
+    count: 243
+    as_of: FY2025 (actual)
+    basis: budget appendix
+    source_id: omb_appx_fy2027_doe
+    note: 'Direct civilian FTE: Title 17 (089-0208) 198, ATVM (089-0322) 36, TELGP 9. FY2026 estimates 80 + 20 + 5 = 105;
+      FY2027 115 + 20 + 5 = 140. Contractor staff not counted.'
+    verification_status: source_checked
+  eligibility_restrictions:
+  - 'Sec. 1703: projects that avoid, reduce or sequester air pollutants or greenhouse gases and employ new or significantly
+    improved technologies, in statutory categories (42 U.S.C. 16513); FY2026-27 appropriation language targets SMR/advanced
+    nuclear under 1703(b)(4).'
+  - 'Sec. 1706 (as amended by P.L. 119-21, Energy Dominance Financing): projects that retool, repower, repurpose or replace
+    energy infrastructure, increase capacity or output, or support grid reliability; commitment deadline extended to 2028.'
+  - 'ATVM (EISA sec. 136): direct loans to reequip, expand or establish US manufacturing facilities for advanced technology
+    vehicles or qualified components (Budget Appendix narrative).'
+  - 'TELGP (EPAct 1992 sec. 2602): guarantees up to 90 percent of eligible project costs for Tribal energy development (Budget
+    Appendix narrative).'
+  - Appropriation language bars subordinating DOE loan obligations in violation of EPAct05 sec. 1702 / 10 CFR 609.8, and bars
+    borrower credit-subsidy payments financed by federally guaranteed debt.
 - institution_id: doe_mesc
   name: Manufacturing Deployment Office
   acronym: MDO
@@ -2842,10 +3339,10 @@ institutions:
   - Annual report and competitiveness report to Congress (12 U.S.C. 635g).
   - Quarterly default-rate reporting that can trigger the lending-cap freeze (12 U.S.C. 635g(g), 635e(a)(3)).
   operational_status: active
-  status_note: Charter (12 U.S.C. 635f) and CTEP expire 2026-12-31. S. 3772 (Export-Import Bank Reauthorization Act of 2026,
-    to 2036) was in Senate Banking committee as of BILLSTATUS. A five-year extension was reported (House Financial Services
-    minority release, 2026-12-09) as included in FY2027 NDAA text; that NDAA was not enacted as of 2026-12-13 (not confirmed
-    against Congress.gov). Status after 2026-12-31 unknown.
+  status_note: Authority to approve new transactions runs to close of business 2026-12-31 (12 U.S.C. 635f); CTEP also expires
+    2026-12-31. H.R. 1520 (signed per White House 2026-12-12) contains no EXIM extension (EAH text checked). Reported FY2027
+    NDAA and S. 3772 extensions not enacted as of 2026-12-13; status from 2027-01-01 unknown (orderly liquidation only absent
+    enactment).
   valid_from: '1934-02-12'
   as_of: '2026-12-13'
   history:
@@ -2883,8 +3380,12 @@ institutions:
       location: release 2026-12-09
     - source_id: pl_119_75
       location: div. F, title VI
+    - source_id: exim_amr_fy2025
+    - source_id: omb_appx_fy2027_exim
+    - source_id: pl_119_75
+    - source_id: govinfo_bills_119hr1520eah
     effective_date: '2019-12-20'
-    date_accessed: '2026-12-13'
+    date_accessed: '2026-12-14'
     geography: United States (federal)
     verification_status: source_checked
     verified_by: ''
@@ -2892,6 +3393,88 @@ institutions:
     limitations: Statute text checked in the US Code (OLRC, current through P.L. 119-154). Board roster as of March 2026 only.
       Reauthorization via FY2027 NDAA reported by a minority-staff release, not confirmed in enacted text; 635g citations
       for reports not re-read. Staffing not sourced.
+  financial_position:
+  - measure: statutory_ceiling
+    program_or_authority: Aggregate loans, guarantees and insurance outstanding (12 U.S.C. 635e(a))
+    amount_usd: 135000000000
+    as_of: '2025-09-30'
+    period: FY2020-FY2027
+    basis: annual report
+    source_id: exim_amr_fy2025
+    location: MD&A, CTEP section
+    note: AMR refers to 'EXIM's $135.0 billion lending limit'; cap freezes if default rate reaches 2% (FY2025 default rate
+      1.023%).
+    verification_status: source_checked
+  - measure: outstanding_commitments
+    program_or_authority: Total portfolio exposure
+    amount_usd: 34795800000
+    as_of: '2025-09-30'
+    period: FY2025 end
+    basis: annual report
+    source_id: exim_amr_fy2025
+    location: MD&A Executive Summary; exposure exhibit
+    note: Up 2.0% from $34,117.4m at 2024-09-30; includes $15,489.5m undisbursed (loans $7,357.6m; guarantees and insurance
+      $8,131.9m). Exposure in 138 countries and markets.
+    verification_status: source_checked
+  - measure: remaining_authority
+    program_or_authority: Headroom under the $135bn exposure cap
+    amount_usd: 100204200000
+    as_of: '2025-09-30'
+    period: FY2025 end
+    basis: annual report
+    source_id: exim_amr_fy2025
+    location: 'computed: $135,000.0m minus $34,795.8m'
+    note: Analyst calculation from two AMR figures; usable only while the charter is in force.
+    verification_status: source_checked
+  - measure: historical_deployment
+    program_or_authority: Total authorizations
+    amount_usd: 8743800000
+    as_of: '2025-09-30'
+    period: FY2025
+    basis: annual report
+    source_id: exim_amr_fy2025
+    location: MD&A Executive Summary
+    note: Supporting an estimated $10,129.9m of US export sales; small business $1,697.8m (19.4%). FY2027 Budget estimates
+      $15.0bn of export credit support.
+    verification_status: source_checked
+  - measure: historical_deployment
+    program_or_authority: Program on China and Transformational Exports authorizations
+    amount_usd: 2055100000
+    as_of: '2025-09-30'
+    period: FY2025
+    basis: annual report
+    source_id: exim_amr_fy2025
+    location: CTEP Mandate section
+    note: 23.5% of FY2025 authorizations; statutory goal reserves 20% ($27.0bn) of the lending limit for CTEP.
+    verification_status: source_checked
+  - measure: annual_appropriation
+    program_or_authority: Program budget (credit subsidy) appropriation
+    amount_usd: 20000000
+    as_of: 2026-01
+    period: FY2026
+    basis: appropriation act
+    source_id: pl_119_75
+    location: div. F, title VI
+    note: 'Administrative expenses not to exceed $125m; OIG $8.86m. FY2027 request: program $200.0m, administrative $149.7m,
+      OIG $7.9m; operations funded by receipts (est. $182.6m in FY2027).'
+    verification_status: ai_extracted
+  staffing:
+    count: 324
+    as_of: FY2025 (actual)
+    basis: budget appendix
+    source_id: omb_appx_fy2027_exim
+    note: Direct civilian FTE in 083-0100 (EXIM Program Account); FY2026 est. 390, FY2027 est. 413. OIG FTE (33 in FY2025)
+      shown separately.
+    verification_status: source_checked
+  eligibility_restrictions:
+  - Supports exports of US goods and services; medium- and long-term transactions require a 15% buyer cash payment and EXIM
+    finances the lesser of 85% of eligible goods/services or 100% of US content (AMR, EXIM Programs).
+  - Charter requires reasonable assurance of repayment and financing competitive with foreign official export credit (12 U.S.C.
+    635).
+  - Appropriation language bars commitments for nuclear exports to non-nuclear-weapon states except under conditions in the
+    act (FY2027 request language).
+  - Make More in America Initiative (domestic manufacturing linked to exports) and Supply Chain Resiliency Initiative (critical
+    minerals) are board-approved initiatives, not separate statutory authorities.
 - institution_id: ferc
   name: Federal Energy Regulatory Commission
   acronym: FERC
@@ -3158,14 +3741,16 @@ institutions:
     - source_id: pl_119_21
       location: sec. 50404
     effective_date: '2025-07-04'
-    date_accessed: '2026-12-13'
+    date_accessed: '2026-12-14'
     geography: United States (federal)
     verification_status: source_checked
     verified_by: ''
-    conflict: conflict_flagged
-    limitations: 'Conflict: statutory list names NREL; DOE now uses National Laboratory of the Rockies. Contractor and GOCO
-      details not recorded. Date of rename not confirmed.'
-  as_of: '2026-12-13'
+    conflict: none
+    limitations: 'Resolved 2026-12-14: not a source conflict but a statutory-versus-administrative naming difference. 42 U.S.C.
+      15801(3) (2024 Code) lists NREL; DOE''s laboratory page (re-fetched 2026-12-14) lists the National Laboratory of the
+      Rockies, "formerly known as the National Renewable Energy Laboratory". Date and instrument of the rename not established.
+      Contractor and GOCO details not recorded.'
+  as_of: '2026-12-14'
 - institution_id: nbrc
   name: Northern Border Regional Commission
   acronym: NBRC

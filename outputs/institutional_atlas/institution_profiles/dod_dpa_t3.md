@@ -1,6 +1,6 @@
 # Defense Production Act Title III Program (DoD) (DPA Title III)
 `dod_dpa_t3` | sub_agency_office | economic_national_security | status: **active** | parent: dod
-> Under 50 U.S.C. 4564(a), Title III was set to terminate on 2026-12-11 (P.L. 119-103 sec. 2004). H.R. 1520 (119th) div. E sec. 110 extends it to 2027-09-30; the bill cleared Congress on 2026-12-11 (GovInfo BILLSTATUS: 'Presented to President' 2026-12-11) and the White House reports signature on 2026-12-12; no public law number had been published as of 2026-12-13. Whether DPA authorities lapsed between the sunset and signature is an open legal question (review queue). Termination would not affect contracts, guarantees or commitments entered into before that date (50 U.S.C. 4564(c)).
+> DPA Title III authorities were due to terminate 2026-12-11 (P.L. 119-103 sec. 2004). H.R. 1520 (119th) EAH div. E sec. 110 amends 50 U.S.C. 4564(a) to extend them to 2027-09-30; the White House reports signature on 2026-12-12; no public law number published by 2026-12-13. Whether authorities lapsed between 2026-12-11 and signature is unresolved.
 ## Mandate
 DPA section 303 (50 U.S.C. 4533) lets the President make purchases, purchase commitments and other provisions to create, maintain, expand or restore domestic industrial base capabilities; transactions are financed through the Defense Production Act Fund (50 U.S.C. 4534). The President's sec. 303 authority is delegated to the Secretary of Defense (EO 14241 sec. 6(b) for strategic resources).
 
@@ -44,21 +44,29 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-DPA-DETERMINATIONS | obligated | $            1 | TRUE |
 | US-DPA-DETERMINATIONS | outlaid | $17.3m | TRUE |
 
+### Financial position (measures are not additive)
+| Measure | Program or authority | Amount | As of | Basis | Source |
+|---|---|---|---|---|---|
+| annual appropriation | DPA Purchases (097-0360), discretionary | $463.0m | 2025-09-30 | budget appendix | omb_appx_fy2027_dod |
+| annual appropriation | DPA Purchases (097-0360), mandatory (P.L. 119-21 sec. 30004) | $1.00bn | 2025-09-30 | budget appendix | omb_appx_fy2027_dod |
+| budget request | DPA Purchases legislative proposal (mandatory, subject to PAYGO) | $29.95bn | 2026 | budget appendix | omb_appx_fy2027_dod |
+| historical deployment | DPA Purchases obligations | $1.02bn | 2025-09-30 | budget appendix | omb_appx_fy2027_dod |
+| available funding | DPA Purchases unobligated balance | $1.71bn | 2025-09-30 | budget appendix | omb_appx_fy2027_dod |
+| outstanding commitments | DPA Purchases unpaid obligations | $1.26bn | 2025-09-30 | budget appendix | omb_appx_fy2027_dod |
+| available funding | DPA Program Account (097-0361) unobligated balance | $17.0m | 2025-09-30 | budget appendix | omb_appx_fy2027_dod |
+
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 2 | US-DPA-DETERMINATIONS; US-DPA-T3-MATERIALS | ips_mapping |
-| critical_minerals | 2 | US-DOD-REE-MAGNETS; US-DPA-T3-MATERIALS | ips_mapping |
-| evs | 2 | US-DOD-REE-MAGNETS; US-DPA-T3-MATERIALS | ips_mapping |
-| fossil | 1 | US-DPA-FOSSIL-2026 | ips_mapping |
-| grid_equipment | 2 | US-DPA-DETERMINATIONS; US-DPA-T3-MATERIALS | ips_mapping |
-| hydrogen | 1 | US-DPA-DETERMINATIONS | ips_mapping |
-| industrial_infrastructure | 1 | US-DPA-DETERMINATIONS | ips_mapping |
-| power_electronics | 1 | US-DPA-DETERMINATIONS | ips_mapping |
-| solar | 1 | US-DPA-DETERMINATIONS | ips_mapping |
-| wind | 1 | US-DOD-REE-MAGNETS | ips_mapping |
+| batteries | 1 | US-DPA-T3-MATERIALS | explicit_targeting |
+| evs | 2 | US-DOD-REE-MAGNETS; US-DPA-T3-MATERIALS | explicit_targeting |
+| fossil | 1 | US-DPA-FOSSIL-2026 | explicit_targeting |
+| grid_equipment | 1 | US-DPA-DETERMINATIONS | explicit_targeting |
+| hydrogen | 1 | US-DPA-DETERMINATIONS | explicit_targeting |
+| solar | 1 | US-DPA-DETERMINATIONS | explicit_targeting |
+| wind | 1 | US-DOD-REE-MAGNETS | explicit_targeting |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |
@@ -86,7 +94,7 @@ Audit findings are descriptive; they are not causal estimates of effectiveness.
 | program_implementation | descriptive_audit | gao2025defense-f1 | gao2025defense: U.S. Government Accountability Office, GAO-25-107688 (2025) | DOD made 208 of 222 Title III awards; the largest category was pandemic support to financially distressed firms rather than new strategic capacity. Of the awards, 85 were completed, 130 ongoing and 7 cancelled or undisclosed, and outcome information covered 74 completed awards as examples relative to needs at award. |
 
 ## Sources
-uscode_50_4533; uscode_50_4534; uscode_50_4564; pl_119_103; eo_14241; pl_119_21; news_breakingdefense_2026_12_09_cr; news_crfb_approps_watch_fy2027; govinfo_bills_119hr1520eah; wh_hr1520_signed_2026_12_12
+uscode_50_4533; uscode_50_4534; uscode_50_4564; pl_119_103; eo_14241; pl_119_21; news_breakingdefense_2026_12_09_cr; news_crfb_approps_watch_fy2027; govinfo_bills_119hr1520eah; wh_hr1520_signed_2026_12_12; omb_appx_fy2027_dod; govinfo_bills_119hr1520eah; wh_hr1520_signed_2026_12_12; pl_119_103
 
 Verification: 0 AI-extracted, 1 source-checked, 0 researcher-verified.
 

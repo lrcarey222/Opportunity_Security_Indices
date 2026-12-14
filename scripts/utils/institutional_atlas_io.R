@@ -114,8 +114,11 @@ ia_read_inputs <- function(repo_root) {
       program_appropriations = cw("program_appropriations"),
       program_evidence = cw("program_evidence"),
       institution_evidence = cw("institution_evidence"),
-      arrangement_institution = cw("arrangement_institution")
+      arrangement_institution = cw("arrangement_institution"),
+      ips_mapping_review = opt(file.path(p$crosswalks, "ips_mapping_review.csv"))
     ),
+    baseline_v01 = opt(file.path(p$data, "baselines", "v0.1_program_sector_node_all.csv")),
+    baseline_v01_programs = opt(file.path(p$data, "baselines", "v0.1_programs.csv")),
     congress = list(
       bills = opt(file.path(p$sources, "congress", "bill_status.csv")),
       bill_committees = opt(file.path(p$sources, "congress", "bill_committees.csv")),

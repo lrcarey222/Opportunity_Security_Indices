@@ -1,6 +1,6 @@
 # United States International Development Finance Corporation (DFC)
 `dfc` | government_corporation | public_finance | status: **active** | parent: none
-> Authorities had lapsed under the original 7-year sunset (October 2025) until reauthorization by P.L. 119-60 on 2025-12-18; authorities now terminate 2031-12-31 (22 U.S.C. 9624). The lapse period and its operational effect were not checked.
+> Reauthorized by P.L. 119-60 (2025-12-18) to 2031-12-31 with a $205bn exposure cap; authorities had lapsed after the original sunset (October 2025) until then.
 ## Mandate
 Wholly owned Government corporation, under the foreign policy guidance of the Secretary of State, established by the BUILD Act of 2018 to mobilize private capital for development in less developed countries and other eligible foreign countries and to advance US foreign policy and national security interests (22 U.S.C. 9612). Reauthorized and amended by P.L. 119-60 (FY2026 NDAA, div. H, title LXXXVII) through 2031-12-31.
 
@@ -17,7 +17,7 @@ Wholly owned Government corporation, under the foreign policy guidance of the Se
 - **Structure.** Board of Directors; Chief Executive Officer, Deputy CEO, Chief Risk Officer, Chief Development Officer, Chief Strategic Officer (22 U.S.C. 9613(a)).
 - **Decision authority.** Board of Directors: the CEO; the Secretary of State, USAID Administrator, Secretary of the Treasury and Secretary of Commerce (or Senate-confirmed designees); and four private-sector members appointed by the President with Senate consent from congressional leadership lists (3-year terms). CEO Ben Black (per DFC release 2025-12-18).
 - **Governance and independence.** Wholly owned Government corporation under the foreign policy guidance of the Secretary of State; not part of the Department of State. Statute still names the USAID Administrator as a board member although USAID functions were moved into State in 2025 (see notes).
-- **Staffing.** not recorded
+- **Staffing.** count: 694; as_of: FY2025 (actual); basis: budget appendix; source_id: omb_appx_fy2027_dfc; note: Direct civilian FTE in the Corporate Capital Account (077-4483); FY2026 est. 538, FY2027 est. 592. OIG 16 FTE separate.; verification_status: source_checked
 
 ## Instruments administered (through programs)
 | Instrument | Programs | Program ids | Roles |
@@ -41,13 +41,22 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 
 _No records._
 
-## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+### Financial position (measures are not additive)
+| Measure | Program or authority | Amount | As of | Basis | Source |
+|---|---|---|---|---|---|
+| statutory ceiling | Maximum contingent liability (22 U.S.C. 9633) | $205.00bn | 2025-12-31 | agency report | dfc_approps_report_fy26q1 |
+| outstanding commitments | Total portfolio exposure | $42.09bn | 2025-12-31 | agency report | dfc_approps_report_fy26q1 |
+| outstanding commitments | Total portfolio exposure | $43.40bn | 2025-09-30 | agency report | dfc_approps_report_fy25q4 |
+| remaining authority | Remaining statutory limit | $162.91bn | 2025-12-31 | agency report | dfc_approps_report_fy26q1 |
+| budget request | Corporate Capital Account | $803.7m | 2026 | budget appendix | omb_appx_fy2027_dfc |
+| budget request | Program Account loan principal limitation | $22.00bn | 2026 | budget appendix | omb_appx_fy2027_dfc |
+| budget request | Development Finance Corporate Equity Investment Account (legislative proposal, mandatory) | $3.00bn | 2026 | budget appendix | omb_appx_fy2027_dfc |
+| historical deployment | Direct loan obligations (077-4484) | $1.36bn | 2025-09-30 | budget appendix | omb_appx_fy2027_dfc |
 
-| Sector | Programs | Program ids | Basis |
-|---|---|---|---|
-| capital_mobilization | 1 | US-DFC-FINANCE | formal_eligibility |
-| fossil | 1 | US-EXIM-DFC-LNG | ips_mapping |
+## Sector coverage
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
+
+_No records._
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |
@@ -71,7 +80,7 @@ Audit findings are descriptive; they are not causal estimates of effectiveness.
 _No linked Evidence Base records._
 
 ## Sources
-uscode_22_9612; uscode_22_9613; uscode_22_9621; uscode_22_9624; uscode_22_9633; uscode_22_9601; agency_dfc_ndaa_fy26_release; eo_14241
+uscode_22_9612; uscode_22_9613; uscode_22_9621; uscode_22_9624; uscode_22_9633; uscode_22_9601; agency_dfc_ndaa_fy26_release; eo_14241; dfc_approps_report_fy26q1; dfc_approps_report_fy25q4; omb_appx_fy2027_dfc; uscode_22_9612; uscode_22_9621; eo_14241
 
 Verification: 0 AI-extracted, 1 source-checked, 0 researcher-verified.
 

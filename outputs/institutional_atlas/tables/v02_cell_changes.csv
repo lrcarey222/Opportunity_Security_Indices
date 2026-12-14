@@ -1,0 +1,277 @@
+"program_id","tech","stage","change","v02_bases","v01_bases"
+"US-232-ALUMINIUM","Electric Grid","Components","new in v0.2","formal_eligibility",
+"US-232-ALUMINIUM","Batteries","Components","new in v0.2","formal_eligibility",
+"US-232-PROGRAM","Electric Grid","Refining","new in v0.2","formal_eligibility",
+"US-232-PROGRAM","Electric Grid","Components","new in v0.2","formal_eligibility",
+"US-232-PROGRAM","Solar","Refining","new in v0.2","formal_eligibility",
+"US-232-PROGRAM","Solar","Components","new in v0.2","formal_eligibility",
+"US-232-PROGRAM","Solar","Assembly","new in v0.2","formal_eligibility",
+"US-232-PROGRAM","Wind","Assembly","new in v0.2","explicit_targeting",
+"US-232-PROGRAM","Wind","Components","new in v0.2","explicit_targeting",
+"US-232-PROGRAM","Electric Vehicles","Assembly","new in v0.2","formal_eligibility",
+"US-301-CHINA-EV-MAGNETS","Batteries","Extraction","new in v0.2","formal_eligibility",
+"US-301-CHINA-EV-MAGNETS","Electric Grid","Extraction","new in v0.2","formal_eligibility",
+"US-301-CHINA-EV-MAGNETS","Nuclear","Refining","new in v0.2","formal_eligibility",
+"US-45Q","Coal","Deployment","new in v0.2","formal_eligibility",
+"US-45Q","Gas","Deployment","new in v0.2","formal_eligibility",
+"US-45Q","Gas","Extraction","new in v0.2","formal_eligibility",
+"US-48C-ALLOCATIONS","Solar","Components","new in v0.2","formal_eligibility",
+"US-48C-ALLOCATIONS","Solar","Assembly","new in v0.2","formal_eligibility",
+"US-48C-ALLOCATIONS","Wind","Assembly","new in v0.2","formal_eligibility",
+"US-48C-ALLOCATIONS","Geothermal","Components","new in v0.2","formal_eligibility",
+"US-48C-ALLOCATIONS","Batteries","Components","new in v0.2","formal_eligibility",
+"US-48C-ALLOCATIONS","Batteries","Assembly","new in v0.2","formal_eligibility",
+"US-48C-ALLOCATIONS","Green Hydrogen","Components","new in v0.2","formal_eligibility; observed_use",
+"US-48C-ALLOCATIONS","Green Hydrogen","Assembly","new in v0.2","formal_eligibility; observed_use",
+"US-48C-ALLOCATIONS","Electric Vehicles","Assembly","new in v0.2","formal_eligibility",
+"US-48C-ALLOCATIONS","Batteries","Recovery","new in v0.2","formal_eligibility; observed_use",
+"US-48C-ALLOCATIONS","Wind","Refining","new in v0.2","formal_eligibility; observed_use",
+"US-48C-ALLOCATIONS","Electric Vehicles","Refining","new in v0.2","formal_eligibility",
+"US-48C-ALLOCATIONS","Solar","Refining","new in v0.2","formal_eligibility",
+"US-48C-ALLOCATIONS","Batteries","All","new in v0.2","observed_use",
+"US-48C-ALLOCATIONS","Nuclear","All","new in v0.2","observed_use",
+"US-48C-ALLOCATIONS","Solar","All","new in v0.2","observed_use",
+"US-48C-ALLOCATIONS","Wind","All","new in v0.2","observed_use",
+"US-48C-ALLOCATIONS","Electric Grid","Recovery","new in v0.2","observed_use",
+"US-ADCVD-ALUMINIUM-FOIL","Batteries","Components","new in v0.2","potential_applicability",
+"US-ARC-POWER","All","All","new in v0.2","formal_eligibility",
+"US-ARC-POWER","Coal","All","new in v0.2","explicit_targeting",
+"US-ARC-POWER","Batteries","Components","new in v0.2","explicit_targeting",
+"US-ARPAE-HVDC","Electric Grid","Components","new in v0.2","explicit_targeting",
+"US-AUTO-232","Batteries","Assembly","new in v0.2","explicit_targeting",
+"US-BABA","Electric Grid","Deployment","new in v0.2","formal_eligibility",
+"US-BABA","Electric Vehicles","Deployment","new in v0.2","formal_eligibility",
+"US-BIL-BATTERY-GRANTS","Batteries","All","new in v0.2","observed_use",
+"US-BIS-EAR-CONTROLS","All","All","new in v0.2","formal_eligibility",
+"US-BPS-EQUIPMENT-EO","Electric Grid","Deployment","new in v0.2","formal_eligibility",
+"US-BPS-EQUIPMENT-EO","Solar","Components","new in v0.2","formal_eligibility",
+"US-BPS-EQUIPMENT-EO","Batteries","Deployment","new in v0.2","formal_eligibility",
+"US-BUY-AMERICAN-PV","Solar","Deployment","new in v0.2","formal_eligibility",
+"US-BUY-AMERICAN-PV","All","All","new in v0.2","formal_eligibility",
+"US-CA-SGIP","Solar","Deployment","new in v0.2","formal_eligibility",
+"US-CA-SGIP","Wind","Deployment","new in v0.2","formal_eligibility",
+"US-CA-SGIP","Green Hydrogen","Deployment","new in v0.2","formal_eligibility",
+"US-CA-SGIP","Gas","Deployment","new in v0.2","formal_eligibility",
+"US-CFIUS-REVIEW","All","All","new in v0.2","formal_eligibility",
+"US-DFARS-MAGNET-RESTRICTION","Electric Vehicles","Extraction","new in v0.2","explicit_targeting",
+"US-DFARS-MAGNET-RESTRICTION","Wind","Refining","new in v0.2","explicit_targeting",
+"US-DFARS-MAGNET-RESTRICTION","Wind","Extraction","new in v0.2","explicit_targeting",
+"US-DFC-FINANCE","All","All","new in v0.2","formal_eligibility",
+"US-DOD-OSC-LOANS","Batteries","All","new in v0.2","formal_eligibility",
+"US-DOD-OSC-LOANS","Solar","All","new in v0.2","formal_eligibility",
+"US-DOD-OSC-LOANS","Nuclear","All","new in v0.2","formal_eligibility",
+"US-DOD-OSC-LOANS","Green Hydrogen","All","new in v0.2","formal_eligibility",
+"US-DOD-OSC-LOANS","Electric Vehicles","Refining","new in v0.2","observed_use",
+"US-DOD-OSC-LOANS","Electric Vehicles","Components","new in v0.2","observed_use",
+"US-DOD-OSC-LOANS","Wind","Refining","new in v0.2","observed_use",
+"US-DOD-OSC-LOANS","Wind","Components","new in v0.2","observed_use",
+"US-DOE-2026-BATTERY-MATERIALS-GRANTS","Batteries","Recovery","new in v0.2","explicit_targeting",
+"US-DOE-2026-BATTERY-MATERIALS-GRANTS","Batteries","Components","new in v0.2","formal_eligibility",
+"US-DOE-202C-COAL-ORDERS","All","Deployment","new in v0.2","formal_eligibility",
+"US-DOE-ATVM","Batteries","Components","new in v0.2","formal_eligibility",
+"US-DOE-ATVM","Batteries","Assembly","new in v0.2","observed_use",
+"US-DOE-BATTERY-WORKFORCE","Batteries","All","new in v0.2","indirect_enabling",
+"US-DOE-COAL-PLANT-FUNDING","Gas","Deployment","new in v0.2","explicit_targeting",
+"US-DOE-GRID-RDD","Electric Grid","Components","new in v0.2","explicit_targeting; formal_eligibility",
+"US-DOE-GRID-RDD","Electric Grid","Refining","new in v0.2","formal_eligibility",
+"US-DOE-GRID-RDD","Electric Grid","Recovery","new in v0.2","explicit_targeting",
+"US-DOE-IDP-GRID-MATERIALS","All","All","new in v0.2","formal_eligibility",
+"US-DOE-LPO-1706","All","All","new in v0.2","formal_eligibility",
+"US-DOE-LPO-1706","Coal","Deployment","new in v0.2","explicit_targeting",
+"US-DOE-LPO-1706","Gas","Deployment","new in v0.2","explicit_targeting",
+"US-DOE-LPO-1706","Geothermal","Deployment","new in v0.2","explicit_targeting",
+"US-DOE-LPO-1706","Batteries","Deployment","new in v0.2","explicit_targeting",
+"US-DOE-LPO-1706","Oil","Refining","new in v0.2","explicit_targeting",
+"US-DOE-LPO-NUCLEAR","Nuclear","Components","new in v0.2","observed_use",
+"US-DOE-MFG-GRANTS-OTHER","Solar","All","new in v0.2","formal_eligibility",
+"US-DOE-MFG-GRANTS-OTHER","Wind","All","new in v0.2","formal_eligibility",
+"US-DOE-MFG-GRANTS-OTHER","Geothermal","All","new in v0.2","formal_eligibility",
+"US-DOE-MFG-GRANTS-OTHER","Batteries","All","new in v0.2","formal_eligibility",
+"US-DOE-MFG-GRANTS-OTHER","Electric Grid","All","new in v0.2","formal_eligibility",
+"US-DOE-MFG-GRANTS-OTHER","Green Hydrogen","All","new in v0.2","formal_eligibility",
+"US-DOE-MFG-GRANTS-OTHER","Electric Vehicles","All","new in v0.2","formal_eligibility",
+"US-DOE-NUCLEAR-RDD","Nuclear","Refining","new in v0.2","explicit_targeting",
+"US-DOE-NUCLEAR-RDD","Nuclear","Components","new in v0.2","explicit_targeting",
+"US-DOE-REE-GRANTS","Electric Vehicles","Components","new in v0.2","indirect_enabling",
+"US-DOE-REE-GRANTS","Wind","Components","new in v0.2","indirect_enabling",
+"US-DOE-SETO-RDD","Solar","Recovery","new in v0.2","explicit_targeting",
+"US-DOE-SETO-RDD","Solar","Assembly","new in v0.2","explicit_targeting",
+"US-DOE-SUPERTRUCK3","Electric Vehicles","Deployment","new in v0.2","observed_use",
+"US-DOE-VTO-RDD","Batteries","Components","new in v0.2","explicit_targeting",
+"US-DOE-WIND-RDD","Wind","Recovery","new in v0.2","explicit_targeting",
+"US-DPA-DETERMINATIONS","Green Hydrogen","Assembly","new in v0.2","explicit_targeting; observed_use",
+"US-DPA-DETERMINATIONS","Electric Grid","Refining","new in v0.2","explicit_targeting",
+"US-DPA-DETERMINATIONS","All","All","new in v0.2","formal_eligibility",
+"US-DPA-FOSSIL-2026","Oil","Assembly","new in v0.2","explicit_targeting",
+"US-EDA-TECH-HUBS","All","All","new in v0.2","formal_eligibility",
+"US-EPA-OOOOB-METHANE","Gas","Extraction","new in v0.2","formal_eligibility",
+"US-EPA-OOOOB-METHANE","Oil","Extraction","new in v0.2","formal_eligibility",
+"US-EPA-OOOOB-METHANE","Gas","Refining","new in v0.2","formal_eligibility",
+"US-EPA-OOOOB-METHANE","Gas","Assembly","new in v0.2","formal_eligibility",
+"US-EXIM-CTEP","Geothermal","All","new in v0.2","formal_eligibility",
+"US-EXIM-DFC-LNG","Gas","Refining","new in v0.2","observed_use",
+"US-EXIM-GENERAL","All","All","new in v0.2","formal_eligibility",
+"US-EXIM-GENERAL","Solar","All","new in v0.2","explicit_targeting",
+"US-EXIM-GENERAL","Wind","All","new in v0.2","explicit_targeting",
+"US-EXIM-GENERAL","Batteries","All","new in v0.2","explicit_targeting",
+"US-EXIM-GENERAL","Electric Grid","Extraction","new in v0.2","observed_use",
+"US-EXIM-GENERAL","Gas","Refining","new in v0.2","observed_use",
+"US-EXIM-GENERAL","Oil","Refining","new in v0.2","observed_use",
+"US-EXIM-SCRI","Batteries","Assembly","new in v0.2","indirect_enabling",
+"US-EXIM-VAULT","Electric Grid","All","new in v0.2","indirect_enabling",
+"US-FCC-COVERED-INVERTERS","Solar","Components","new in v0.2","formal_eligibility",
+"US-FCC-COVERED-INVERTERS","Electric Grid","Components","new in v0.2","formal_eligibility",
+"US-FEOC-45X-BATT","Batteries","Deployment","new in v0.2","formal_eligibility",
+"US-FEOC-SOLAR","Solar","Deployment","new in v0.2","formal_eligibility",
+"US-FERC-1920","All","Deployment","new in v0.2","indirect_enabling",
+"US-FERC-INTERCONNECTION","All","Deployment","new in v0.2","formal_eligibility",
+"US-FORCED-LABOUR-EXCLUSIONS","All","All","new in v0.2","formal_eligibility",
+"US-FORCED-LABOUR-EXCLUSIONS","Batteries","Refining","new in v0.2","observed_use",
+"US-FORCED-LABOUR-EXCLUSIONS","Batteries","Components","new in v0.2","observed_use",
+"US-FORCED-LABOUR-EXCLUSIONS","Electric Grid","Extraction","new in v0.2","observed_use",
+"US-FOSSIL-TAX-PREFERENCES","Oil","Refining","new in v0.2","formal_eligibility",
+"US-FOSSIL-TAX-PREFERENCES","Gas","Refining","new in v0.2","formal_eligibility",
+"US-FOSSIL-TAX-PREFERENCES","Nuclear","Deployment","new in v0.2","formal_eligibility",
+"US-FOSSIL-TAX-PREFERENCES","Geothermal","Deployment","new in v0.2","formal_eligibility",
+"US-FOSSIL-TAX-PREFERENCES","Green Hydrogen","Deployment","new in v0.2","formal_eligibility",
+"US-FTA-LOW-NO","Green Hydrogen","Deployment","new in v0.2","formal_eligibility; observed_use",
+"US-FTA-LOW-NO","Gas","Deployment","new in v0.2","formal_eligibility",
+"US-FUEL-ECONOMY-LABEL","All","Deployment","new in v0.2","formal_eligibility",
+"US-H2HUBS","Gas","Deployment","new in v0.2","formal_eligibility",
+"US-IRA-DPA-30001","Solar","All","new in v0.2","formal_eligibility",
+"US-IRA-DPA-30001","Electric Grid","Components","new in v0.2","formal_eligibility",
+"US-IRA-DPA-30001","Batteries","Extraction","new in v0.2","observed_use",
+"US-IRA-METHANE","Oil","Extraction","new in v0.2","formal_eligibility",
+"US-IRA-METHANE","Gas","All","new in v0.2","formal_eligibility",
+"US-IRC-30D","Batteries","Extraction","new in v0.2","formal_eligibility",
+"US-IRC-30D","Batteries","Recovery","new in v0.2","formal_eligibility",
+"US-IRC-45W","Green Hydrogen","Deployment","new in v0.2","formal_eligibility",
+"US-IRC-45X","Wind","Deployment","new in v0.2","formal_eligibility",
+"US-IRC-45X","Electric Grid","Refining","new in v0.2","formal_eligibility",
+"US-IRC-48E","All","Deployment","new in v0.2","formal_eligibility",
+"US-IRC-48E","Batteries","Components","new in v0.2","indirect_enabling",
+"US-IRC-6417-6418","All","All","new in v0.2","formal_eligibility",
+"US-NEVI-CFI","Gas","Deployment","new in v0.2","formal_eligibility",
+"US-NIST-MEP","All","All","new in v0.2","formal_eligibility",
+"US-NIST-MFG-USA","All","All","new in v0.2","formal_eligibility",
+"US-NRC-LICENSING-REFORM","Nuclear","Refining","new in v0.2","formal_eligibility",
+"US-NSF-ENGINES","All","All","new in v0.2","formal_eligibility",
+"US-NSF-ENGINES","Batteries","All","new in v0.2","observed_use",
+"US-NSF-ENGINES","Electric Grid","Deployment","new in v0.2","observed_use",
+"US-OBBBA-AUTO-LOAN-INTEREST","All","Deployment","new in v0.2","formal_eligibility",
+"US-OBBBA-AUTO-LOAN-INTEREST","Electric Vehicles","Deployment","new in v0.2","potential_applicability",
+"US-PIPELINE-PERMITTING-2023-25","All","All","new in v0.2","formal_eligibility",
+"US-PIPELINE-PERMITTING-2023-25","Coal","Extraction","new in v0.2","explicit_targeting",
+"US-PIPELINE-PERMITTING-2023-25","Nuclear","Extraction","new in v0.2","explicit_targeting",
+"US-PIPELINE-PERMITTING-2023-25","Geothermal","Deployment","new in v0.2","explicit_targeting",
+"US-PURPA","Gas","Deployment","new in v0.2","formal_eligibility",
+"US-RGGI","Gas","Deployment","new in v0.2","formal_eligibility",
+"US-RGGI","Coal","Deployment","new in v0.2","formal_eligibility",
+"US-RGGI","Oil","Deployment","new in v0.2","formal_eligibility",
+"US-RGGI","All","Deployment","new in v0.2","indirect_enabling",
+"US-RURAL-TRIBAL-ENERGY-FINANCE","All","Deployment","new in v0.2","formal_eligibility",
+"US-RURAL-TRIBAL-ENERGY-FINANCE","Gas","Deployment","new in v0.2","observed_use",
+"US-RUS-NEW-ERA","Nuclear","Deployment","new in v0.2","potential_applicability",
+"US-SBA-CAPITAL","All","All","new in v0.2","formal_eligibility",
+"US-STATE-METHANE-RULES","Gas","Extraction","new in v0.2","formal_eligibility",
+"US-STATE-METHANE-RULES","Oil","Extraction","new in v0.2","formal_eligibility",
+"US-STATE-METHANE-RULES","Gas","Refining","new in v0.2","formal_eligibility",
+"US-STATE-METHANE-RULES","Coal","Extraction","new in v0.2","formal_eligibility",
+"US-TRADE-DEAL-ENERGY-PURCHASES","Oil","All","new in v0.2","explicit_targeting",
+"US-TRADE-DEAL-ENERGY-PURCHASES","Nuclear","All","new in v0.2","explicit_targeting",
+"US-USTDA-GRANTS","All","All","new in v0.2","formal_eligibility",
+"US-USTDA-GRANTS","Nuclear","Deployment","new in v0.2","explicit_targeting; observed_use",
+"US-USTDA-GRANTS","Gas","All","new in v0.2","explicit_targeting",
+"US-WIND-FEDERAL-RESTRICTIONS","Wind","Deployment","new in v0.2","explicit_targeting",
+"US-232-ALUMINIUM","Batteries","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-232-COPPER","Electric Grid","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-301-CHINA-EV-MAGNETS","Electric Vehicles","Extraction","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-45Q","Gas","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-45U-NUCLEAR","Nuclear","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-45V","Green Hydrogen","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-48C-ALLOCATIONS","Nuclear","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-ADCVD-AL-WIRE-CABLE","Electric Grid","Components","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-ADCVD-ALUMINIUM-FOIL","Batteries","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-ARC-POWER","Coal","Deployment","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-ARC-POWER","Coal","Recovery","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-ARPAE-HVDC","Electric Grid","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-BIL-BATTERY-GRANTS","Electric Vehicles","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-BIL-BATTERY-GRANTS","Electric Vehicles","Recovery","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-BUY-AMERICAN-PV","Solar","Components","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-2026-BATTERY-MATERIALS-GRANTS","Electric Vehicles","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-202C-COAL-ORDERS","Gas","Deployment","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-ARDP","Nuclear","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-ARDP","Nuclear","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-BATTERY-WORKFORCE","Batteries","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-BATTERY-WORKFORCE","Batteries","Components","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-BATTERY-WORKFORCE","Electric Vehicles","Components","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-COAL-BYPRODUCT-MINERALS","Electric Vehicles","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-GRID-RDD","Batteries","Deployment","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-GTO-RDD","Geothermal","Components","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-H2-RDD","Green Hydrogen","Deployment","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-LNG-EXPORT-APPROVALS","Gas","Deployment","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-LNG-EXPORT-APPROVALS","Gas","Extraction","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-LOANS-BATT","Batteries","Recovery","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-LOANS-BATT","Electric Vehicles","Components","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-LOANS-BATT","Electric Vehicles","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-LOANS-BATT","Electric Vehicles","Recovery","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-MFG-GRANTS-OTHER","Batteries","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-MFG-GRANTS-OTHER","Batteries","Components","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-MFG-GRANTS-OTHER","Electric Grid","Components","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-NUCLEAR-RDD","Nuclear","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-REE-GRANTS","Electric Vehicles","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-REE-GRANTS","Wind","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-STORAGE-RDD","Batteries","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DOE-WIND-RDD","Wind","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DPA-DETERMINATIONS","Batteries","Deployment","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DPA-DETERMINATIONS","Green Hydrogen","Components","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-DPA-T3-MATERIALS","Electric Grid","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-ENERGY-ACT-2020-MINERALS","Batteries","Extraction","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-ENERGY-ACT-2020-MINERALS","Electric Grid","Extraction","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-ENERGY-ACT-2020-MINERALS","Electric Vehicles","Extraction","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-ENERGY-ACT-2020-MINERALS","Wind","Extraction","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-EPA-OOOOB-METHANE","Gas","Recovery","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-EXIM-DFC-LNG","Gas","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-EXIM-DFC-LNG","Gas","Components","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-EXIM-SCRI","Batteries","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-EXIM-SCRI","Electric Vehicles","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-EXIM-VAULT","Batteries","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-EXIM-VAULT","Batteries","Extraction","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-EXIM-VAULT","Electric Vehicles","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-EXIM-VAULT","Wind","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-FCC-COVERED-INVERTERS","Solar","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-FCC-COVERED-INVERTERS","Electric Grid","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-FED-TRANSMISSION-SITING","Wind","Deployment","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-FEOC-45X-BATT","Electric Vehicles","Components","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-FERC-1920","Wind","Deployment","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-FERC-INTERCONNECTION","Electric Grid","Deployment","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-FERC-PIPELINE-CERTIFICATES","Gas","Extraction","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-FERC-PIPELINE-CERTIFICATES","Gas","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-FOSSIL-TAX-PREFERENCES","Gas","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-H2HUBS","Green Hydrogen","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-HEMLOCK-POLYSILICON","Solar","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-IRA-DPA-30001","Solar","Components","v0.1 cell without v0.2 evidence",,"stated_targeting"
+"US-IRA-METHANE","Gas","Recovery","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-IRC-45X","Electric Vehicles","Components","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-IRC-48E","Nuclear","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-IRC-48E","Batteries","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-MINERALS-PERMITTING","Batteries","Extraction","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-MINERALS-PERMITTING","Electric Vehicles","Extraction","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-MINERALS-PERMITTING","Wind","Extraction","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-NRC-LICENSING-REFORM","Nuclear","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-REE-MAGNET-FINANCE","Electric Vehicles","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-REE-MAGNET-FINANCE","Wind","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-RGGI","Solar","Deployment","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-RURAL-TRIBAL-ENERGY-FINANCE","Geothermal","Deployment","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-RUSSIA-URANIUM-BAN","Nuclear","Extraction","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-SPR-REFILL","Oil","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-STATE-BATTERY-INCENTIVES","Batteries","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-STATE-BATTERY-INCENTIVES","Batteries","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-STATE-METHANE-RULES","Gas","Recovery","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-STATE-METHANE-RULES","Coal","Recovery","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-STATE-SOLAR-INCENTIVES","Solar","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-TRADE-DEAL-ENERGY-PURCHASES","Gas","Extraction","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-TRADE-DEAL-ENERGY-PURCHASES","Oil","Extraction","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-USG-EQUITY-MINERALS","Electric Vehicles","Extraction","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-USG-EQUITY-MINERALS","Electric Vehicles","Refining","v0.1 cell without v0.2 evidence",,"ips_mapping"
+"US-WESTINGHOUSE-AP1000","Nuclear","Assembly","v0.1 cell without v0.2 evidence",,"ips_mapping"

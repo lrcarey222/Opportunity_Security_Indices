@@ -1,4 +1,12 @@
-# Institutional Atlas: coverage and limitations (v0.1.0, 2026-12-13)
+# Institutional Atlas: coverage and limitations
+
+> **v0.2 update (2026-12-14).** Sector coverage no longer relies on IPS analyst mappings: all 151 programs were re-mapped
+> from independent sources (618 rows, 391 source-checked), with IPS mappings kept only for comparison. 25 programs remain
+> of unknown status (down from 46). Financial positions are recorded for six finance institutions. Of the 78 inferred
+> committee links, 30 now rest on stronger evidence and 23 are recorded as contested. See IMPLEMENTATION_REPORT.md, v0.2.
+> Limitation 3 below is superseded; the rest still applies.
+
+## v0.1 baseline (2026-12-13)
 
 ## 1. Coverage achieved
 

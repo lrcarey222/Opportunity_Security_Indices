@@ -11,7 +11,7 @@ _House Rule X, cl. 1(m); cl. 3(h)_
 |---|---|---|---|
 | capital_grant | 1 | energy_act_2020_critical_minerals | inferred |
 | demonstration_funding | 1 | energy_act_2020_critical_minerals | inferred |
-| permitting_reform | 4 | mineral_leasing_act; nepa_1969 | formal_rule; inferred |
+| permitting_reform | 4 | mineral_leasing_act; nepa_1969 | formal_rule; reported_or_markup |
 | public_data_information | 2 | energy_act_2020_critical_minerals | inferred |
 | rd_grant_mission | 3 | energy_act_2020_critical_minerals | inferred |
 
@@ -20,7 +20,7 @@ _House Rule X, cl. 1(m); cl. 3(h)_
 |---|---|---|---|
 | energy_act_2020_critical_minerals | Energy Act of 2020, sec. 7002: Mineral security | inferred | House Rule X, cl. 1(m)(4),(13) |
 | mineral_leasing_act | Mineral Leasing Act of 1920 | formal_rule | House Rule X, cl. 1(m)(12),(19) |
-| nepa_1969 | National Environmental Policy Act of 1969 | inferred | House Rule X, cl. 1(m) |
+| nepa_1969 | National Environmental Policy Act of 1969 | reported_or_markup | House Rule X, cl. 1(m) |
 
 ## Executive institutions
 | Institution | Relationship | Basis |
@@ -31,16 +31,17 @@ _House Rule X, cl. 1(m); cl. 3(h)_
 ## Relevant sectors
 | Sector | Programs | Basis |
 |---|---|---|
-| batteries | 3 | inferred |
-| critical_minerals | 4 | inferred |
-| evs | 3 | inferred |
-| fossil | 2 | formal_rule; inferred |
-| geothermal | 2 | formal_rule; inferred |
-| grid_equipment | 2 | inferred |
-| industrial_infrastructure | 1 | inferred |
-| nuclear | 1 | inferred |
-| solar | 1 | inferred |
-| wind | 4 | inferred |
+| batteries | 1 | inferred |
+| critical_minerals | 5 | inferred; reported_or_markup |
+| fossil | 2 | formal_rule; reported_or_markup |
+| geothermal | 3 | formal_rule; reported_or_markup |
+| grid_equipment | 1 | reported_or_markup |
+| industrial_infrastructure | 1 | reported_or_markup |
+| nuclear | 2 | reported_or_markup |
+| research_testing | 1 | inferred |
+| solar | 1 | reported_or_markup |
+| wind | 1 | reported_or_markup |
+| workforce | 1 | inferred |
 
 ## Recent legislative activity (GovInfo BILLSTATUS, Atlas bill list)
 Referral and activity do not establish exclusive jurisdiction.

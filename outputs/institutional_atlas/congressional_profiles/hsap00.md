@@ -27,15 +27,19 @@ _No records._
 ## Relevant sectors
 | Sector | Programs | Basis |
 |---|---|---|
-| batteries | 4 | formal_rule |
-| capital_mobilization | 2 | formal_rule |
+| advanced_manufacturing | 2 | formal_rule |
+| batteries | 7 | formal_rule |
+| capital_mobilization | 1 | formal_rule |
 | critical_minerals | 4 | formal_rule |
-| evs | 4 | formal_rule |
+| evs | 2 | formal_rule |
+| fossil | 1 | formal_rule |
+| geothermal | 2 | formal_rule |
 | grid_equipment | 3 | formal_rule |
-| industrial_infrastructure | 1 | formal_rule |
-| nuclear | 2 | formal_rule |
-| semiconductors | 2 | formal_rule |
-| solar | 2 | formal_rule |
+| hydrogen | 2 | formal_rule |
+| industrial_infrastructure | 2 | formal_rule |
+| nuclear | 3 | formal_rule |
+| semiconductors | 4 | formal_rule |
+| solar | 4 | formal_rule |
 | wind | 3 | formal_rule |
 
 ## Recent legislative activity (GovInfo BILLSTATUS, Atlas bill list)

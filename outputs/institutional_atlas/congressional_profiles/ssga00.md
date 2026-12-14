@@ -13,12 +13,12 @@ _Senate Rule XXV, para. 1(k) (Committee on Governmental Affairs); S. Res. 445, 1
 | domestic_content_rule | 2 | baba_iija; buy_american_act | inferred |
 | enabling_infrastructure | 1 | baba_iija | inferred |
 | government_procurement | 1 | buy_american_act | inferred |
-| permitting_reform | 2 | fast41 | inferred |
+| permitting_reform | 2 | fast41 | reported_or_markup |
 
 ## Statutory authorities
 | Authority | Title | Basis | Citation |
 |---|---|---|---|
-| fast41 | FAST Act title XLI (FAST-41): Federal permitting improvement | inferred | Senate Rule XXV, para. 1(k)(1)(10) |
+| fast41 | FAST Act title XLI (FAST-41): Federal permitting improvement | reported_or_markup | Senate Rule XXV, para. 1(k)(1)(10) |
 | baba_iija | Build America, Buy America Act (IIJA div. G, title IX, subtitle A) | inferred | Senate Rule XXV, para. 1(k)(1)(10) |
 | buy_american_act | Buy American Act (American materials required for public use) | inferred | Senate Rule XXV, para. 1(k)(1)(10) |
 
@@ -43,17 +43,16 @@ _Senate Rule XXV, para. 1(k) (Committee on Governmental Affairs); S. Res. 445, 1
 ## Relevant sectors
 | Sector | Programs | Basis |
 |---|---|---|
-| batteries | 1 | inferred |
-| critical_minerals | 1 | inferred |
+| critical_minerals | 1 | reported_or_markup |
 | evs | 2 | inferred |
-| geothermal | 1 | inferred |
-| grid_equipment | 2 | inferred |
+| fossil | 1 | inferred |
+| geothermal | 1 | reported_or_markup |
+| grid_equipment | 2 | inferred; reported_or_markup |
 | hydrogen | 1 | inferred |
-| industrial_infrastructure | 1 | inferred |
-| nuclear | 1 | inferred |
-| power_electronics | 1 | inferred |
-| solar | 2 | inferred |
-| wind | 2 | inferred |
+| industrial_infrastructure | 2 | inferred; reported_or_markup |
+| nuclear | 1 | reported_or_markup |
+| solar | 2 | inferred; reported_or_markup |
+| wind | 1 | reported_or_markup |
 
 ## Recent legislative activity (GovInfo BILLSTATUS, Atlas bill list)
 Referral and activity do not establish exclusive jurisdiction.

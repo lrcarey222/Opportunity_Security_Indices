@@ -28,11 +28,11 @@ _No records._
 | US-STATE-EV-INCENTIVES | State incentive packages for EV plants | administrator | unknown | ai_extracted |
 | US-STATE-SOLAR-INCENTIVES | State incentives for solar manufacturing | administrator | unknown | ai_extracted |
 | US-REE-MAGNET-FINANCE | Federal and state finance for magnet and rare-earth plants (Vulcan Elements, ReElement, USA Rare Earth, state grants) | financier | active | ai_extracted |
-| US-HEMLOCK-POLYSILICON | CHIPS award and Michigan funding for Hemlock Semiconductor polysilicon | financier | unknown | ai_extracted |
+| US-HEMLOCK-POLYSILICON | CHIPS award and Michigan funding for Hemlock Semiconductor polysilicon | financier | active_legacy_only | ai_extracted |
 | US-STATE-BATTERY-INCENTIVES | State incentive packages for battery plants | financier | unknown | ai_extracted |
 | US-STATE-SOLAR-INCENTIVES | State incentives for solar manufacturing | financier | unknown | ai_extracted |
 | US-STATE-EV-INCENTIVES | State incentive packages for EV plants | financier | unknown | ai_extracted |
-| US-STATE-COPPER-MINE | Michigan funding for the Copperwood copper mine | financier | unknown | ai_extracted |
+| US-STATE-COPPER-MINE | Michigan funding for the Copperwood copper mine | financier | active_legacy_only | ai_extracted |
 | US-STATE-LNG-INCENTIVES | State tax relief for LNG and gas-processing plants (Louisiana, Texas) | administrator | active_legacy_only | ai_extracted |
 
 ## Financial resources and authorities
@@ -44,17 +44,11 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 _No records._
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 1 | US-STATE-BATTERY-INCENTIVES | ips_mapping |
-| critical_minerals | 5 | US-HEMLOCK-POLYSILICON; US-REE-MAGNET-FINANCE; US-STATE-BATTERY-INCENTIVES; US-STATE-COPPER-MINE; US-STATE-SOLAR-INCENTIVES | ips_mapping |
-| evs | 3 | US-REE-MAGNET-FINANCE; US-STATE-BATTERY-INCENTIVES; US-STATE-EV-INCENTIVES | ips_mapping |
-| grid_equipment | 1 | US-STATE-COPPER-MINE | ips_mapping |
-| power_electronics | 1 | US-STATE-SOLAR-INCENTIVES | ips_mapping |
-| solar | 2 | US-HEMLOCK-POLYSILICON; US-STATE-SOLAR-INCENTIVES | ips_mapping |
-| wind | 1 | US-REE-MAGNET-FINANCE | ips_mapping |
+| evs | 1 | US-REE-MAGNET-FINANCE | explicit_targeting |
 
 ## Congressional jurisdiction
 _No records._

@@ -76,8 +76,10 @@ ia_normalize_xw <- function(df, name) {
 ia_cell_sectors <- function(tech, stage, sectors) {
   out <- character()
   for (i in seq_len(nrow(sectors))) {
-    techs <- strsplit(sectors$techs[i] %||% "", ";", fixed = TRUE)[[1]]
-    stages <- strsplit(sectors$stages[i] %||% "", ";", fixed = TRUE)[[1]]
+    # a blank list (NA when read from CSV) means "no restriction" for stages and "no technology cells" for techs
+    tx <- sectors$techs[i]; sx <- sectors$stages[i]
+    techs <- if (is.null(tx) || is.na(tx)) character() else strsplit(tx, ";", fixed = TRUE)[[1]]
+    stages <- if (is.null(sx) || is.na(sx)) character() else strsplit(sx, ";", fixed = TRUE)[[1]]
     techs <- techs[nzchar(techs)]; stages <- stages[nzchar(stages)]
     if (!length(techs) || is.na(tech) || !tech %in% techs) next
     if (length(stages) && !is.na(stage) && stage != "All" && !stage %in% stages) next
@@ -163,10 +165,15 @@ ia_compile <- function(inp) {
   prog_ips <- ia_program_ips_ids(reg$programs)
   ips_rows <- ia_ips_sector_rows(prog_ips, inp$ips_records)
   manual_sector <- xw$program_sector_node
+  manual_sector$basis[manual_sector$basis %in% "stated_targeting"] <- "explicit_targeting"   # v0.1 name
   manual_sector$ips_policy_id <- rep(NA_character_, nrow(manual_sector))
-  sector_all <- rbind(manual_sector[names(ips_rows)], ips_rows)
+  # v0.2: coverage = independently sourced rows only; IPS analyst mappings (from records.yml or copied into the
+  # crosswalk with basis ips_mapping) are kept apart for comparison and never counted as coverage.
+  is_ips <- manual_sector$basis %in% "ips_mapping"
+  sector_all <- manual_sector[!is_ips, unique(c(names(ips_rows), "conditions", "valid_from", "valid_to")), drop = FALSE]
+  ips_cmp <- rbind(ips_rows, manual_sector[is_ips, names(ips_rows), drop = FALSE])
 
-  list(registries = reg, xw = xw, prog_ips = prog_ips, program_sector_all = sector_all,
+  list(registries = reg, xw = xw, prog_ips = prog_ips, program_sector_all = sector_all, ips_sector_rows = ips_cmp,
        sectors = inp$sectors, technologies = inp$technologies, instruments = inp$instruments, vocab = inp$vocab,
        sources = inp$sources)
 }

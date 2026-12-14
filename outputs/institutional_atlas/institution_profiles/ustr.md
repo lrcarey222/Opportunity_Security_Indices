@@ -43,15 +43,18 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 _No records._
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 1 | US-301-CHINA-BATT | ips_mapping |
-| critical_minerals | 2 | US-301-CHINA-BATT; US-301-CHINA-EV-MAGNETS | ips_mapping |
-| evs | 2 | US-301-CHINA-BATT; US-301-CHINA-EV-MAGNETS | ips_mapping |
+| batteries | 2 | US-301-CHINA-BATT; US-301-CHINA-EV-MAGNETS | formal_eligibility |
+| critical_minerals | 2 | US-301-CHINA-BATT; US-301-CHINA-EV-MAGNETS | formal_eligibility |
+| evs | 2 | US-301-CHINA-BATT; US-301-CHINA-EV-MAGNETS | formal_eligibility |
+| nuclear | 1 | US-301-CHINA-EV-MAGNETS | formal_eligibility |
+| power_electronics | 1 | US-201-SOLAR-SAFEGUARD | formal_eligibility |
+| semiconductors | 1 | US-301-CHINA-EV-MAGNETS | formal_eligibility |
 | solar | 1 | US-201-SOLAR-SAFEGUARD | formal_eligibility |
-| wind | 1 | US-301-CHINA-EV-MAGNETS | ips_mapping |
+| wind | 1 | US-301-CHINA-EV-MAGNETS | formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

@@ -244,7 +244,7 @@ ia_chart_stack <- function(comp, as_of, family = "") {
 ia_chart_sector_map <- function(comp, profile_id, as_of, family = "") {
   S <- comp$sectors
   sids <- S$sector_id[S$profile_id %in% profile_id]
-  cells <- ia_explode_sectors(comp$program_sector_all[!comp$program_sector_all$basis %in% "observed_use", ], S)
+  cells <- ia_explode_sectors(comp$program_sector_all[comp$program_sector_all$basis %in% c(IA_BASIS_GROUPS$formal_targeting, IA_BASIS_GROUPS$observed), ], S)
   cells <- cells[cells$sector %in% sids, ]
   r <- comp$xw$institution_program_role
   r <- r[r$actor_type == "institution" & r$role %in% IA_DELIVERY_ROLES, c("actor_id", "program_id", "role")]
@@ -258,7 +258,7 @@ ia_chart_sector_map <- function(comp, profile_id, as_of, family = "") {
   p <- ia_heat(d, "stage", "inst", "n", family, right_margin = 14) + ggplot2::theme(axis.text.x.top = ggplot2::element_text(angle = 0, hjust = 0.5))
   ia_card(p, d, body_h = 0.2 * length(unique(d$inst)) + 0.5, width = IA_CARD_STD,
           title = sprintf("Institutional map: %s", lab),
-          subtitle = "Programs by supply-chain stage and institution with a delivery role (formal eligibility, stated targeting, IPS mappings)",
+          subtitle = "Programs by supply-chain stage and institution with a delivery role (formal eligibility, explicit targeting or observed use; independently sourced)",
           as_of = as_of)
 }
 
@@ -338,4 +338,23 @@ ia_chart_coverage <- function(coverage, as_of, family = "") {
   ia_card(p, d[c("record_type", "kind", "status", "n")], body_h = 0.18 * max(table(d$kind)) / 3 + 1.2, width = IA_CARD_WIDE,
           title = "Data coverage, verification and outstanding gaps",
           subtitle = "Records by verification status; nothing is researcher-verified yet", as_of = as_of)
+}
+
+# 5a-c. Sector coverage by basis group: technology x stage, number of programs (v0.2).
+ia_chart_coverage_group <- function(comp, views, group, as_of, family = "") {
+  v <- views[[paste0("coverage_", group, "_cells")]]
+  if (is.null(v) || !nrow(v)) return(NULL)
+  d <- v[v$tech %in% comp$technologies$tech, c("tech", "stage", "n_programs")]
+  names(d)[3] <- "n"
+  d$stage <- factor(d$stage, levels = c(SUPPLY_CHAIN_STAGES, "All"))
+  ord <- c("Batteries", "Electric Vehicles", "Electric Grid", "Nuclear", "Solar", "Wind", "Green Hydrogen", "Geothermal", "Gas", "Oil", "Coal")
+  d$tech <- factor(d$tech, levels = rev(ord[ord %in% d$tech]))
+  p <- ia_heat(d, "stage", "tech", "n", family, right_margin = 14) +
+    ggplot2::theme(axis.text.x.top = ggplot2::element_text(angle = 0, hjust = 0.5))
+  sub <- c(formal_targeting = "Programs whose statute, regulations or solicitations make the cell eligible or name it as a target",
+           observed = "Programs with documented awards, loans or obligations in the cell (award data, announcements, spending tracker)",
+           indirect_potential = "Programs supporting an input the cell depends on, or broadly available programs that could apply on their terms")[[group]]
+  ia_card(p, d, body_h = 0.3 * length(unique(d$tech)) + 0.6, width = IA_CARD_STD,
+          title = sprintf("Sector coverage: %s", tolower(IA_BASIS_GROUP_LABEL[[group]])), subtitle = sub, as_of = as_of,
+          notes = "Note: Horizontal programs (eligibility not limited by sector) are counted separately and not spread across cells. Inherited NEIS Industrial Policy Strength mappings are excluded.")
 }

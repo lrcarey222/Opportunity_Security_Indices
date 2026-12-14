@@ -41,11 +41,14 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-FTA-LOW-NO | outlaid | $1.81bn | FALSE |
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| evs | 1 | US-FTA-LOW-NO | ips_mapping |
+| evs | 1 | US-FTA-LOW-NO | formal_eligibility |
+| fossil | 1 | US-FTA-LOW-NO | formal_eligibility |
+| hydrogen | 1 | US-FTA-LOW-NO | formal_eligibility |
+| workforce | 1 | US-FTA-LOW-NO | explicit_targeting |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

@@ -27,7 +27,7 @@ Science, engineering, technology and measurement laboratory within Commerce; the
 ## Programs and roles
 | Program | Name | Role | Implementation status | Verification |
 |---|---|---|---|---|
-| US-CHIPS-RD | CHIPS research and development (NSTC, advanced packaging, Manufacturing USA institute, metrology) | administrator | unknown | source_checked |
+| US-CHIPS-RD | CHIPS research and development (NSTC, advanced packaging, Manufacturing USA institute, metrology) | administrator | active | source_checked |
 | US-NIST-MFG-USA | Manufacturing USA (NIST-coordinated network of manufacturing innovation institutes) | coordinator | active | source_checked |
 
 ## Financial resources and authorities
@@ -42,10 +42,11 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-CHIPS-RD | outlaid | $222.7m | FALSE |
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
+| research_testing | 1 | US-CHIPS-RD | explicit_targeting |
 | semiconductors | 1 | US-CHIPS-RD | formal_eligibility |
 
 ## Congressional jurisdiction

@@ -10,7 +10,7 @@ _Senate Rule XXV, para. 1(i)_
 | Instrument | Programs | Authorities | Basis |
 |---|---|---|---|
 | domestic_content_rule |  4 | irc_30d; irc_45x; irc_45y; irc_48e; irc_6417; irc_6418 | formal_rule |
-| import_tariff_or_restriction | 11 | ieepa_tariffs; ta1974_301; tariff_act_1930_307; tea1962_232; uflpa_2021 | formal_rule; inferred |
+| import_tariff_or_restriction | 11 | ieepa_tariffs; ta1974_301; tariff_act_1930_307; tea1962_232; uflpa_2021 | formal_rule; inferred; rule_interpretation |
 | investment_tax_credit |  9 | irc_30c; irc_30d; irc_45w; irc_45y; irc_48c; irc_48d; irc_48e; irc_6417; irc_6418; tea1962_232 | formal_rule |
 | production_incentive |  6 | irc_45q; irc_45u; irc_45v; irc_45x; irc_45y; irc_48e; irc_6417; irc_6418 | formal_rule |
 | trade_remedy | 10 | ta1974_201; tariff_act_1930_adcvd | formal_rule |
@@ -41,7 +41,7 @@ _Senate Rule XXV, para. 1(i)_
 | tariff_act_1930_adcvd | Tariff Act of 1930 title VII: Countervailing and antidumping duties | formal_rule | Senate Rule XXV, para. 1(i)(10) |
 | tariff_act_1930_307 | Tariff Act of 1930 sec. 307: Forced or convict labour import prohibition | inferred | Senate Rule XXV, para. 1(i)(2),(10) |
 | uflpa_2021 | Uyghur Forced Labor Prevention Act | inferred | Senate Rule XXV, para. 1(i)(2) |
-| ieepa_tariffs | International Emergency Economic Powers Act: use for tariffs | inferred | Senate Rule XXV, para. 1(i)(10) |
+| ieepa_tariffs | International Emergency Economic Powers Act: use for tariffs | rule_interpretation | Senate Rule XXV, para. 1(i)(10) |
 
 ## Executive institutions
 | Institution | Relationship | Basis |
@@ -61,17 +61,19 @@ _Senate Rule XXV, para. 1(i)_
 ## Relevant sectors
 | Sector | Programs | Basis |
 |---|---|---|
-| batteries |  9 | formal_rule |
-| critical_minerals | 16 | formal_rule; inferred |
+| advanced_manufacturing |  3 | formal_rule |
+| batteries | 10 | formal_rule |
+| critical_minerals | 15 | formal_rule; inferred |
 | evs |  9 | formal_rule |
-| fossil |  2 | formal_rule |
-| grid_equipment |  7 | formal_rule; inferred |
-| hydrogen |  1 | formal_rule |
+| fossil |  4 | formal_rule |
+| geothermal |  2 | formal_rule |
+| grid_equipment |  8 | formal_rule |
+| hydrogen |  4 | formal_rule |
 | nuclear |  3 | formal_rule |
-| power_electronics | 10 | formal_rule; inferred |
-| semiconductors |  1 | formal_rule |
-| solar |  9 | formal_rule; inferred |
-| wind |  5 | formal_rule |
+| power_electronics | 11 | formal_rule; inferred |
+| semiconductors |  4 | formal_rule |
+| solar | 11 | formal_rule; inferred |
+| wind |  6 | formal_rule |
 
 ## Recent legislative activity (GovInfo BILLSTATUS, Atlas bill list)
 Referral and activity do not establish exclusive jurisdiction.

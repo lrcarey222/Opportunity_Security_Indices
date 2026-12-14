@@ -27,10 +27,10 @@ IIJA sec. 41201 (42 U.S.C. 18861) requires the Secretary to establish a program 
 ## Programs and roles
 | Program | Name | Role | Implementation status | Verification |
 |---|---|---|---|---|
-| US-DOE-IDP-GRID-MATERIALS | DOE Industrial Demonstrations Program awards to grid-material plants | administrator | unknown | ai_extracted |
-| US-DOE-IDP-GRID-MATERIALS | DOE Industrial Demonstrations Program awards to grid-material plants | allocator | unknown | ai_extracted |
-| US-H2HUBS | Regional Clean Hydrogen Hubs (IIJA sec. 40314; EPAct 2005 sec. 813) | administrator | unknown | ai_extracted |
-| US-H2HUBS | Regional Clean Hydrogen Hubs (IIJA sec. 40314; EPAct 2005 sec. 813) | allocator | unknown | ai_extracted |
+| US-DOE-IDP-GRID-MATERIALS | DOE Industrial Demonstrations Program awards to grid-material plants | administrator | active_legacy_only | ai_extracted |
+| US-DOE-IDP-GRID-MATERIALS | DOE Industrial Demonstrations Program awards to grid-material plants | allocator | active_legacy_only | ai_extracted |
+| US-H2HUBS | Regional Clean Hydrogen Hubs (IIJA sec. 40314; EPAct 2005 sec. 813) | administrator | active_legacy_only | ai_extracted |
+| US-H2HUBS | Regional Clean Hydrogen Hubs (IIJA sec. 40314; EPAct 2005 sec. 813) | allocator | active_legacy_only | ai_extracted |
 
 ## Financial resources and authorities
 - **Budget resources (registry).** [{"note":"No FY2026 OCED appropriation heading in P.L. 119-74. Sec. 311(d) of Div. B repurposes $5,165,000,000 of unobligated IIJA Div. J Title III balances (for IIJA sec. 40323, EPAct05 title IX subtitle J, EPAct05 sec. 969D and EPAct05 sec. 962(b)(2)(B)-(C), plus prior EERE amounts) to Nuclear Energy, the Grid Deployment Office heading, EERE, Fossil Energy, Science and Title 17. Whether all repurposed balances were OCED-managed is not confirmed.","account_id":"089-2297","source_id":"pl_119_74","location":"Div. B sec. 311(a)-(d)"}]
@@ -46,12 +46,13 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-H2HUBS | outlaid | $36.7m | FALSE |
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| critical_minerals | 1 | US-DOE-IDP-GRID-MATERIALS | ips_mapping |
-| grid_equipment | 1 | US-DOE-IDP-GRID-MATERIALS | ips_mapping |
+| advanced_manufacturing | 1 | US-DOE-IDP-GRID-MATERIALS | formal_eligibility |
+| fossil | 1 | US-H2HUBS | formal_eligibility |
+| hydrogen | 1 | US-H2HUBS | formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

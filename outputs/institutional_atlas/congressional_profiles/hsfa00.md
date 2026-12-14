@@ -9,21 +9,21 @@ _House Rule X, cl. 1(i); cl. 3(f)_
 ## Associated industrial policy instruments
 | Instrument | Programs | Authorities | Basis |
 |---|---|---|---|
-| concessional_loan | 1 | build_act_2018 | inferred |
-| export_finance_promotion | 2 | build_act_2018; ustda_faa_661 | inferred |
+| concessional_loan | 1 | build_act_2018 | reported_or_markup |
+| export_finance_promotion | 2 | build_act_2018; ustda_faa_661 | inferred; reported_or_markup |
 | export_investment_controls | 2 | ecra_2018; outbound_investment | formal_rule; inferred |
-| import_tariff_or_restriction | 2 | ieepa_tariffs; uflpa_2021 | inferred |
-| loan_guarantee | 1 | build_act_2018 | inferred |
-| public_equity | 1 | build_act_2018 | inferred |
+| import_tariff_or_restriction | 2 | ieepa_tariffs; uflpa_2021 | rule_interpretation |
+| loan_guarantee | 1 | build_act_2018 | reported_or_markup |
+| public_equity | 1 | build_act_2018 | reported_or_markup |
 
 ## Statutory authorities
 | Authority | Title | Basis | Citation |
 |---|---|---|---|
-| uflpa_2021 | Uyghur Forced Labor Prevention Act | inferred | House Rule X, cl. 1(i)(1) |
-| ieepa_tariffs | International Emergency Economic Powers Act: use for tariffs | inferred | House Rule X, cl. 1(i)(12),(16) |
+| uflpa_2021 | Uyghur Forced Labor Prevention Act | rule_interpretation | House Rule X, cl. 1(i)(1) |
+| ieepa_tariffs | International Emergency Economic Powers Act: use for tariffs | rule_interpretation | House Rule X, cl. 1(i)(16) (trading with the enemy); cl. 1(i)(12) |
 | ecra_2018 | Export Control Reform Act of 2018 | formal_rule | House Rule X, cl. 1(i)(4) |
 | outbound_investment | Outbound investment security: DPA title VIII (COINS Act) and EO 14105 | inferred | House Rule X, cl. 1(i)(12) |
-| build_act_2018 | Better Utilization of Investments Leading to Development (BUILD) Act of 2018 | inferred | House Rule X, cl. 1(i)(5),(11) |
+| build_act_2018 | Better Utilization of Investments Leading to Development (BUILD) Act of 2018 | reported_or_markup | House Rule X, cl. 1(i)(5),(11) |
 | ustda_faa_661 | Foreign Assistance Act of 1961 section 661: Trade and Development Agency | inferred | House Rule X, cl. 1(i)(11) |
 | chips_itsi_fund | CHIPS for America International Technology Security and Innovation (ITSI) Fund | inferred | House Rule X, cl. 1(i)(11),(12) |
 
@@ -41,13 +41,13 @@ _House Rule X, cl. 1(i); cl. 3(f)_
 ## Relevant sectors
 | Sector | Programs | Basis |
 |---|---|---|
-| capital_mobilization | 2 | inferred |
-| critical_minerals | 1 | inferred |
+| capital_mobilization | 1 | inferred |
+| critical_minerals | 2 | inferred; rule_interpretation |
 | fossil | 1 | inferred |
-| grid_equipment | 1 | inferred |
-| power_electronics | 1 | inferred |
+| nuclear | 1 | inferred |
+| power_electronics | 1 | rule_interpretation |
 | semiconductors | 2 | formal_rule; inferred |
-| solar | 1 | inferred |
+| solar | 1 | rule_interpretation |
 
 ## Recent legislative activity (GovInfo BILLSTATUS, Atlas bill list)
 Referral and activity do not establish exclusive jurisdiction.

@@ -9,16 +9,19 @@ _Senate Rule XXV, para. 1(j)_
 ## Associated industrial policy instruments
 | Instrument | Programs | Authorities | Basis |
 |---|---|---|---|
-| concessional_loan | 1 | build_act_2018 | inferred |
-| export_finance_promotion | 2 | build_act_2018; ustda_faa_661 | formal_rule; inferred |
-| loan_guarantee | 1 | build_act_2018 | inferred |
-| public_equity | 1 | build_act_2018 | inferred |
+| concessional_loan | 1 | build_act_2018 | reported_or_markup |
+| export_finance_promotion | 2 | build_act_2018; ustda_faa_661 | formal_rule; reported_or_markup |
+| import_tariff_or_restriction | 1 | uflpa_2021 | reported_or_markup |
+| loan_guarantee | 1 | build_act_2018 | reported_or_markup |
+| public_equity | 1 | build_act_2018 | reported_or_markup |
 
 ## Statutory authorities
 | Authority | Title | Basis | Citation |
 |---|---|---|---|
-| build_act_2018 | Better Utilization of Investments Leading to Development (BUILD) Act of 2018 | inferred | Senate Rule XXV, para. 1(j)(1)(4),(5) |
+| build_act_2018 | Better Utilization of Investments Leading to Development (BUILD) Act of 2018 | reported_or_markup | Senate Rule XXV, para. 1(j)(1)(4),(5) |
 | ustda_faa_661 | Foreign Assistance Act of 1961 section 661: Trade and Development Agency | formal_rule | Senate Rule XXV, para. 1(j)(1)(4) |
+| uflpa_2021 | Uyghur Forced Labor Prevention Act | reported_or_markup | Senate Rule XXV, para. 1(j)(1)(16) |
+| chips_itsi_fund | CHIPS for America International Technology Security and Innovation (ITSI) Fund | inferred | Senate Rule XXV, para. 1(j)(1)(12),(16) |
 
 ## Executive institutions
 | Institution | Relationship | Basis |
@@ -33,8 +36,12 @@ _Senate Rule XXV, para. 1(j)_
 ## Relevant sectors
 | Sector | Programs | Basis |
 |---|---|---|
-| capital_mobilization | 2 | formal_rule; inferred |
-| fossil | 1 | inferred |
+| capital_mobilization | 1 | formal_rule |
+| critical_minerals | 2 | formal_rule; reported_or_markup |
+| fossil | 1 | formal_rule |
+| nuclear | 1 | formal_rule |
+| power_electronics | 1 | reported_or_markup |
+| solar | 1 | reported_or_markup |
 
 ## Recent legislative activity (GovInfo BILLSTATUS, Atlas bill list)
 Referral and activity do not establish exclusive jurisdiction.

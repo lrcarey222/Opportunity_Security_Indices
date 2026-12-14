@@ -9,12 +9,13 @@ _House Rule X, cl. 1(h)_
 ## Associated industrial policy instruments
 | Instrument | Programs | Authorities | Basis |
 |---|---|---|---|
-| capital_grant | 3 | dpa_title_iii; ira_30001_dpa | formal_rule; inferred |
-| concessional_loan | 1 | exim_act_1945 | rule_interpretation |
+| capital_grant | 5 | chips_incentives_15usc4652; dpa_title_iii; ira_30001_dpa | formal_rule; rule_interpretation |
+| concessional_loan | 4 | chips_incentives_15usc4652; epact05_t17_1703; exim_act_1945 | rule_interpretation |
 | export_finance_promotion | 4 | exim_act_1945 | rule_interpretation |
 | export_investment_controls | 3 | dpa_721_cfius; dpa_title_i; outbound_investment | formal_rule; inferred |
-| loan_guarantee | 1 | exim_act_1945 | rule_interpretation |
+| loan_guarantee | 5 | epact05_t17_1703; exim_act_1945 | rule_interpretation |
 | price_floor_cfd | 1 | dpa_title_iii | formal_rule |
+| public_equity | 2 | chips_incentives_15usc4652 | rule_interpretation |
 | strategic_stockpile | 1 | exim_act_1945 | rule_interpretation |
 | strategy_or_announcement | 2 | dpa_title_iii | formal_rule |
 
@@ -26,9 +27,11 @@ _House Rule X, cl. 1(h)_
 | dpa_title_i | Defense Production Act of 1950 Title I: priorities and allocations | formal_rule | House Rule X, cl. 1(h)(2) |
 | dpa_title_iii | Defense Production Act of 1950 Title III: expansion of productive capacity and supply | formal_rule | House Rule X, cl. 1(h)(2) |
 | dpa_title_vii | Defense Production Act of 1950 Title VII: general provisions (incl. voluntary agreements, definitions, sunset) | formal_rule | House Rule X, cl. 1(h)(2) |
-| ira_30001_dpa | Inflation Reduction Act section 30001: Enhanced use of the Defense Production Act | inferred | House Rule X, cl. 1(h)(2) |
+| ira_30001_dpa | Inflation Reduction Act section 30001: Enhanced use of the Defense Production Act | formal_rule | House Rule X, cl. 1(h)(2) |
 | exim_act_1945 | Export-Import Bank Act of 1945 | rule_interpretation | House Rule X, cl. 1(h)(3),(5); HFSC oversight plan (119th) |
 | ffb_act_1973 | Federal Financing Bank Act of 1973 | inferred | House Rule X, cl. 1(h)(7) |
+| chips_incentives_15usc4652 | Semiconductor incentives (CHIPS manufacturing financial assistance), sec. 9902 of the FY2021 NDAA | rule_interpretation | House Rule X, cl. 1(h)(3) |
+| epact05_t17_1703 | Energy Policy Act of 2005 Title XVII section 1703: loan guarantees for innovative energy projects | rule_interpretation | House Rule X, cl. 1(h)(3) |
 
 ## Executive institutions
 | Institution | Relationship | Basis |
@@ -44,19 +47,19 @@ _House Rule X, cl. 1(h)_
 ## Relevant sectors
 | Sector | Programs | Basis |
 |---|---|---|
-| batteries | 6 | formal_rule; rule_interpretation |
-| capital_mobilization | 2 | formal_rule; rule_interpretation |
-| critical_minerals | 6 | formal_rule; rule_interpretation |
-| evs | 6 | formal_rule; rule_interpretation |
-| fossil | 2 | formal_rule; rule_interpretation |
-| grid_equipment | 3 | formal_rule; inferred |
-| hydrogen | 2 | formal_rule; inferred |
-| industrial_infrastructure | 1 | formal_rule |
-| nuclear | 1 | rule_interpretation |
-| power_electronics | 1 | formal_rule |
-| semiconductors | 2 | inferred; rule_interpretation |
-| solar | 3 | formal_rule; inferred; rule_interpretation |
-| wind | 4 | formal_rule; rule_interpretation |
+| advanced_manufacturing | 2 | formal_rule; rule_interpretation |
+| batteries | 5 | formal_rule; rule_interpretation |
+| capital_mobilization | 1 | rule_interpretation |
+| critical_minerals | 3 | rule_interpretation |
+| evs | 3 | formal_rule |
+| fossil | 1 | formal_rule |
+| geothermal | 1 | rule_interpretation |
+| grid_equipment | 2 | formal_rule |
+| hydrogen | 3 | formal_rule; rule_interpretation |
+| nuclear | 2 | rule_interpretation |
+| semiconductors | 4 | inferred; rule_interpretation |
+| solar | 5 | formal_rule; rule_interpretation |
+| wind | 3 | formal_rule; rule_interpretation |
 
 ## Recent legislative activity (GovInfo BILLSTATUS, Atlas bill list)
 Referral and activity do not establish exclusive jurisdiction.

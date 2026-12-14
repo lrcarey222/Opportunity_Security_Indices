@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='svglite' width='468.00pt' height='346.44pt' viewBox='0 0 468.00 346.44'>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='svglite' width='468.00pt' height='447.24pt' viewBox='0 0 468.00 447.24'>
 <defs>
   <style type='text/css'><![CDATA[
     .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
@@ -16,13 +16,13 @@
 </defs>
 <rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
 <defs>
-  <clipPath id='cpMC4wMHw0NjguMDB8MC4wMHwzNDYuNDQ='>
-    <rect x='0.00' y='0.00' width='468.00' height='346.44' />
+  <clipPath id='cpMC4wMHw0NjguMDB8MC4wMHw0NDcuMjQ='>
+    <rect x='0.00' y='0.00' width='468.00' height='447.24' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHwzNDYuNDQ=)'>
-<rect x='0.00' y='0.000000000000057' width='468.00' height='346.44' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
-<rect x='0.00' y='0.0000000000000093' width='468.00' height='3.24' style='stroke-width: 0.75; stroke: none; fill: #F58229;' />
+<g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw0NDcuMjQ=)'>
+<rect x='0.00' y='0.00' width='468.00' height='447.24' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
+<rect x='0.00' y='0.0000000000000089' width='468.00' height='3.24' style='stroke-width: 0.75; stroke: none; fill: #F58229;' />
 <path d='M 52.54 24.91 L 52.24 26.19 L 51.62 27.35 L 50.72 28.35 L 49.57 29.16 L 48.19 29.75 L 46.63 30.09 L 44.91 30.12 L 43.06 29.83 L 41.11 29.18 L 39.09 28.12 L 37.04 26.63 L 34.99 24.68 L 34.35 23.96 L 33.58 23.08 L 32.68 22.09 L 31.67 21.06 L 30.54 20.03 L 29.30 19.07 L 27.95 18.23 L 26.51 17.58 L 24.97 17.18 L 23.34 17.07 L 21.63 17.33 L 19.84 18.00 L 19.25 18.37 L 18.70 18.88 L 18.20 19.52 L 17.79 20.25 L 17.51 21.05 L 17.38 21.90 L 17.43 22.76 L 17.70 23.63 L 18.21 24.47 L 19.01 25.25 L 20.12 25.96 L 21.56 26.57 L 21.24 25.97 L 21.00 25.38 L 20.84 24.82 L 20.76 24.29 L 20.74 23.80 L 20.80 23.33 L 20.92 22.91 L 21.10 22.53 L 21.33 22.20 L 21.62 21.91 L 21.96 21.68 L 22.34 21.50 L 23.13 21.28 L 23.92 21.19 L 24.73 21.23 L 25.56 21.39 L 26.42 21.68 L 27.32 22.10 L 28.26 22.63 L 29.24 23.29 L 30.29 24.07 L 31.40 24.96 L 32.57 25.98 L 33.83 27.11 L 36.03 28.85 L 38.24 30.13 L 40.43 30.99 L 42.55 31.45 L 44.57 31.56 L 46.45 31.33 L 48.15 30.81 L 49.62 30.03 L 50.84 29.02 L 51.76 27.81 L 52.34 26.43 L 52.54 24.92 Z' style='fill-rule: nonzero; fill: #F58229; stroke-width: 0.75; stroke: none;' />
 <path d='M 14.81 20.10 L 15.00 21.66 L 15.53 23.18 L 16.32 24.59 L 17.32 25.85 L 18.46 26.89 L 19.66 27.66 L 20.86 28.11 L 21.99 28.18 L 22.99 27.81 L 23.79 26.95 L 24.32 25.54 L 24.51 23.52 L 24.58 23.57 L 24.78 23.72 L 25.07 23.95 L 25.43 24.27 L 25.83 24.67 L 26.25 25.13 L 26.65 25.67 L 27.01 26.26 L 27.30 26.91 L 27.49 27.60 L 27.55 28.34 L 27.46 29.11 L 26.80 30.77 L 25.74 32.05 L 24.36 32.93 L 22.78 33.40 L 21.10 33.44 L 19.40 33.02 L 17.81 32.14 L 16.41 30.78 L 15.31 28.91 L 14.60 26.52 L 14.40 23.59 L 14.81 20.10 Z' style='fill-rule: nonzero; fill: #1889B0; stroke-width: 0.75; stroke: none;' />
 <path d='M 26.80 23.82 L 28.07 24.66 L 29.12 25.57 L 29.95 26.53 L 30.60 27.51 L 31.08 28.50 L 31.40 29.48 L 31.59 30.42 L 31.67 31.31 L 31.66 32.11 L 31.58 32.81 L 31.45 33.39 L 31.28 33.82 L 30.99 34.29 L 30.65 34.63 L 30.28 34.85 L 29.90 34.96 L 29.52 34.97 L 29.17 34.89 L 28.86 34.72 L 28.60 34.47 L 28.43 34.16 L 28.34 33.78 L 28.37 33.35 L 28.52 32.87 L 28.71 32.39 L 28.89 31.83 L 29.05 31.22 L 29.17 30.55 L 29.24 29.83 L 29.24 29.07 L 29.15 28.26 L 28.95 27.42 L 28.64 26.55 L 28.18 25.66 L 27.57 24.75 L 26.80 23.83 Z' style='fill-rule: nonzero; fill: #A3B63B; stroke-width: 0.75; stroke: none;' />
@@ -41,91 +41,111 @@
 <text x='453.60' y='36.10' text-anchor='end' style='font-size: 7.20px;fill: #6B7280; font-family: "Roboto";' textLength='31.09px' lengthAdjust='spacingAndGlyphs'>Exhibit 6e</text>
 <rect x='14.40' y='48.60' width='33.12' height='2.45' style='stroke-width: 0.75; stroke: none; fill: #F58229;' />
 <text x='14.40' y='73.95' style='font-size: 15.00px; font-weight: 500;fill: #111827; font-family: "Roboto";' textLength='222.49px' lengthAdjust='spacingAndGlyphs'>Institutional map: Nuclear energy</text>
-<text x='14.40' y='95.67' style='font-size: 9.60px;fill: #374151; font-family: "Roboto";' textLength='428.28px' lengthAdjust='spacingAndGlyphs'>Programs by supply-chain stage and institution with a delivery role (formal eligibility, stated targeting,</text>
-<text x='14.40' y='109.49' style='font-size: 9.60px;fill: #374151; font-family: "Roboto";' textLength='62.37px' lengthAdjust='spacingAndGlyphs'>IPS mappings)</text>
+<text x='14.40' y='95.67' style='font-size: 9.60px;fill: #374151; font-family: "Roboto";' textLength='429.83px' lengthAdjust='spacingAndGlyphs'>Programs by supply-chain stage and institution with a delivery role (formal eligibility, explicit targeting</text>
+<text x='14.40' y='109.49' style='font-size: 9.60px;fill: #374151; font-family: "Roboto";' textLength='172.26px' lengthAdjust='spacingAndGlyphs'>or observed use; independently sourced)</text>
 </g>
 <defs>
-  <clipPath id='cpMC4wMHw0NjguMDB8MTI1LjE0fDMwOS4xMg=='>
-    <rect x='0.00' y='125.14' width='468.00' height='183.99' />
+  <clipPath id='cpMC4wMHw0NjguMDB8MTI1LjE0fDQwOS45Mg=='>
+    <rect x='0.00' y='125.14' width='468.00' height='284.79' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMC4wMHw0NjguMDB8MTI1LjE0fDMwOS4xMg==)'>
-<rect x='0.00' y='125.14' width='468.00' height='183.99' style='stroke-width: 0.87; stroke: none;' />
+<g clip-path='url(#cpMC4wMHw0NjguMDB8MTI1LjE0fDQwOS45Mg==)'>
+<rect x='0.00' y='125.14' width='468.00' height='284.79' style='stroke-width: 0.87; stroke: none;' />
 </g>
-<g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHwzNDYuNDQ=)'>
+<g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw0NDcuMjQ=)'>
 </g>
 <defs>
-  <clipPath id='cpMjguODJ8NDU0LjA1fDE0Mi4xNnwzMDUuMTQ='>
-    <rect x='28.82' y='142.16' width='425.23' height='162.98' />
+  <clipPath id='cpMzQuNjF8NDU0LjA1fDE0Mi4xNnw0MDUuOTQ='>
+    <rect x='34.61' y='142.16' width='419.44' height='263.78' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMjguODJ8NDU0LjA1fDE0Mi4xNnwzMDUuMTQ=)'>
-<rect x='28.82' y='142.16' width='425.23' height='162.98' style='stroke-width: 0.87; stroke: none;' />
-<rect x='241.43' y='239.63' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #001F3E;' />
-<rect x='241.43' y='191.69' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
-<rect x='241.43' y='255.60' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
-<rect x='241.43' y='207.67' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
-<rect x='241.43' y='287.56' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
-<rect x='172.85' y='239.63' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
-<rect x='172.85' y='191.69' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
-<rect x='310.02' y='143.76' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
-<rect x='310.02' y='175.71' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #61ADCD;' />
-<rect x='310.02' y='239.63' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #001F3E;' />
-<rect x='310.02' y='255.60' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
-<rect x='310.02' y='271.58' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #61ADCD;' />
-<rect x='310.02' y='207.67' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #61ADCD;' />
-<rect x='310.02' y='287.56' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #61ADCD;' />
-<rect x='35.68' y='223.65' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
-<rect x='35.68' y='143.76' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
-<rect x='35.68' y='159.74' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
-<rect x='378.61' y='239.63' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
-<rect x='104.26' y='223.65' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
-<rect x='104.26' y='143.76' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #097294;' />
-<rect x='104.26' y='239.63' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #61ADCD;' />
-<rect x='104.26' y='207.67' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #61ADCD;' />
-<rect x='104.26' y='287.56' width='68.59' height='15.98' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #61ADCD;' />
-<text x='275.73' y='250.10' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>4</text>
-<text x='275.73' y='202.17' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
-<text x='275.73' y='266.08' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
-<text x='275.73' y='218.15' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
-<text x='275.73' y='298.04' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
-<text x='207.14' y='250.10' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
-<text x='207.14' y='202.17' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
-<text x='344.31' y='154.24' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
-<text x='344.31' y='186.19' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>2</text>
-<text x='344.31' y='250.10' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>4</text>
-<text x='344.31' y='266.08' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
-<text x='344.31' y='282.06' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>2</text>
-<text x='344.31' y='218.15' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>2</text>
-<text x='344.31' y='298.04' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>2</text>
-<text x='69.97' y='234.12' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
-<text x='69.97' y='154.24' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
-<text x='69.97' y='170.21' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
-<text x='412.90' y='250.10' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
-<text x='138.56' y='234.12' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
-<text x='138.56' y='154.24' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>3</text>
-<text x='138.56' y='250.10' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>2</text>
-<text x='138.56' y='218.15' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>2</text>
-<text x='138.56' y='298.04' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>2</text>
+<g clip-path='url(#cpMzQuNjF8NDU0LjA1fDE0Mi4xNnw0MDUuOTQ=)'>
+<rect x='34.61' y='142.16' width='419.44' height='263.78' style='stroke-width: 0.87; stroke: none;' />
+<rect x='389.97' y='205.04' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='389.97' y='343.06' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='389.97' y='174.37' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='389.97' y='266.38' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='389.97' y='358.40' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='215.21' y='297.05' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='215.21' y='235.71' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='156.95' y='220.37' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='156.95' y='297.05' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #1889B0;' />
+<rect x='156.95' y='235.71' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='156.95' y='327.72' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='273.46' y='174.37' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='273.46' y='220.37' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #1889B0;' />
+<rect x='273.46' y='297.05' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #001F3E;' />
+<rect x='273.46' y='312.39' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='273.46' y='327.72' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #1889B0;' />
+<rect x='273.46' y='266.38' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #001F3E;' />
+<rect x='273.46' y='358.40' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #001F3E;' />
+<rect x='273.46' y='373.73' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='40.44' y='159.03' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='40.44' y='189.70' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='40.44' y='251.04' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='331.72' y='297.05' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='98.70' y='143.69' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='98.70' y='281.72' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='98.70' y='174.37' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='98.70' y='297.05' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #001F3E;' />
+<rect x='98.70' y='312.39' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<rect x='98.70' y='389.07' width='58.26' height='15.34' style='stroke-width: 1.28; stroke: #FFFFFF; stroke-linecap: butt; stroke-linejoin: miter; fill: #C6E3EF;' />
+<text x='419.10' y='215.19' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='419.10' y='353.21' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='419.10' y='184.52' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='419.10' y='276.54' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='419.10' y='368.55' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='244.33' y='307.21' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='244.33' y='245.86' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='186.08' y='230.53' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='186.08' y='307.21' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>2</text>
+<text x='186.08' y='245.86' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='186.08' y='337.88' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='302.59' y='184.52' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='302.59' y='230.53' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>2</text>
+<text x='302.59' y='307.21' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>3</text>
+<text x='302.59' y='322.54' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='302.59' y='337.88' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>2</text>
+<text x='302.59' y='276.54' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>3</text>
+<text x='302.59' y='368.55' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>3</text>
+<text x='302.59' y='383.89' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='69.57' y='169.19' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='69.57' y='199.86' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='69.57' y='261.20' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='360.84' y='307.21' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='127.82' y='153.85' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='127.82' y='291.87' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='127.82' y='184.52' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='127.82' y='307.21' text-anchor='middle' style='font-size: 7.00px;fill: #FFFFFF; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>3</text>
+<text x='127.82' y='322.54' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='127.82' y='399.22' text-anchor='middle' style='font-size: 7.00px;fill: #111827; font-family: "Roboto";' textLength='3.93px' lengthAdjust='spacingAndGlyphs'>1</text>
 </g>
-<g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHwzNDYuNDQ=)'>
-<text x='69.97' y='138.13' text-anchor='middle' style='font-size: 7.20px;fill: #374151; font-family: "Roboto";' textLength='32.25px' lengthAdjust='spacingAndGlyphs'>Extraction</text>
-<text x='138.56' y='138.13' text-anchor='middle' style='font-size: 7.20px;fill: #374151; font-family: "Roboto";' textLength='26.17px' lengthAdjust='spacingAndGlyphs'>Refining</text>
-<text x='207.14' y='138.13' text-anchor='middle' style='font-size: 7.20px;fill: #374151; font-family: "Roboto";' textLength='41.00px' lengthAdjust='spacingAndGlyphs'>Components</text>
-<text x='275.73' y='138.13' text-anchor='middle' style='font-size: 7.20px;fill: #374151; font-family: "Roboto";' textLength='31.38px' lengthAdjust='spacingAndGlyphs'>Assembly</text>
-<text x='344.31' y='138.13' text-anchor='middle' style='font-size: 7.20px;fill: #374151; font-family: "Roboto";' textLength='38.21px' lengthAdjust='spacingAndGlyphs'>Deployment</text>
-<text x='412.90' y='138.13' text-anchor='middle' style='font-size: 7.20px;fill: #374151; font-family: "Roboto";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>Recovery</text>
-<text x='24.78' y='298.11' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='13.76px' lengthAdjust='spacingAndGlyphs'>OTP</text>
-<text x='24.78' y='282.13' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='15.68px' lengthAdjust='spacingAndGlyphs'>OMB</text>
-<text x='24.78' y='266.15' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='14.22px' lengthAdjust='spacingAndGlyphs'>NRC</text>
-<text x='24.78' y='250.17' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='9.20px' lengthAdjust='spacingAndGlyphs'>NE</text>
-<text x='24.78' y='234.19' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='10.92px' lengthAdjust='spacingAndGlyphs'>ITA</text>
-<text x='24.78' y='218.22' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='10.63px' lengthAdjust='spacingAndGlyphs'>IRS</text>
-<text x='24.78' y='202.24' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='16.81px' lengthAdjust='spacingAndGlyphs'>EXIM</text>
-<text x='24.78' y='186.26' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='12.77px' lengthAdjust='spacingAndGlyphs'>EDF</text>
-<text x='24.78' y='170.28' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='11.60px' lengthAdjust='spacingAndGlyphs'>DOI</text>
-<text x='24.78' y='154.30' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='13.73px' lengthAdjust='spacingAndGlyphs'>DOE</text>
-<line x1='14.40' y1='316.32' x2='453.60' y2='316.32' style='stroke-width: 0.60; stroke: #D1D5DB;' />
-<text x='14.40' y='327.63' style='font-size: 6.80px;fill: #6B7280; font-family: "Roboto";' textLength='401.77px' lengthAdjust='spacingAndGlyphs'>Source: NEIS US Industrial Policy Institutional Atlas v0.1 (AI-provisional; not researcher-verified), as of 2026-12-13. Chart: NEIS Center.</text>
+<g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw0NDcuMjQ=)'>
+<text x='69.57' y='138.13' text-anchor='middle' style='font-size: 7.20px;fill: #374151; font-family: "Roboto";' textLength='32.25px' lengthAdjust='spacingAndGlyphs'>Extraction</text>
+<text x='127.82' y='138.13' text-anchor='middle' style='font-size: 7.20px;fill: #374151; font-family: "Roboto";' textLength='26.17px' lengthAdjust='spacingAndGlyphs'>Refining</text>
+<text x='186.08' y='138.13' text-anchor='middle' style='font-size: 7.20px;fill: #374151; font-family: "Roboto";' textLength='41.00px' lengthAdjust='spacingAndGlyphs'>Components</text>
+<text x='244.33' y='138.13' text-anchor='middle' style='font-size: 7.20px;fill: #374151; font-family: "Roboto";' textLength='31.38px' lengthAdjust='spacingAndGlyphs'>Assembly</text>
+<text x='302.59' y='138.13' text-anchor='middle' style='font-size: 7.20px;fill: #374151; font-family: "Roboto";' textLength='38.21px' lengthAdjust='spacingAndGlyphs'>Deployment</text>
+<text x='360.84' y='138.13' text-anchor='middle' style='font-size: 7.20px;fill: #374151; font-family: "Roboto";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>Recovery</text>
+<text x='419.10' y='138.13' text-anchor='middle' style='font-size: 7.20px;fill: #374151; font-family: "Roboto";' textLength='8.17px' lengthAdjust='spacingAndGlyphs'>All</text>
+<text x='30.58' y='399.29' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='17.63px' lengthAdjust='spacingAndGlyphs'>USTR</text>
+<text x='30.58' y='383.95' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='22.60px' lengthAdjust='spacingAndGlyphs'>USTDA</text>
+<text x='30.58' y='368.62' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='13.76px' lengthAdjust='spacingAndGlyphs'>OTP</text>
+<text x='30.58' y='353.28' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='13.88px' lengthAdjust='spacingAndGlyphs'>OSC</text>
+<text x='30.58' y='337.95' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='15.68px' lengthAdjust='spacingAndGlyphs'>OMB</text>
+<text x='30.58' y='322.61' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='14.22px' lengthAdjust='spacingAndGlyphs'>NRC</text>
+<text x='30.58' y='307.28' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='9.20px' lengthAdjust='spacingAndGlyphs'>NE</text>
+<text x='30.58' y='291.94' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='10.92px' lengthAdjust='spacingAndGlyphs'>ITA</text>
+<text x='30.58' y='276.60' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='10.63px' lengthAdjust='spacingAndGlyphs'>IRS</text>
+<text x='30.58' y='261.27' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='17.16px' lengthAdjust='spacingAndGlyphs'>FERC</text>
+<text x='30.58' y='245.93' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='16.81px' lengthAdjust='spacingAndGlyphs'>EXIM</text>
+<text x='30.58' y='230.60' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='12.77px' lengthAdjust='spacingAndGlyphs'>EDF</text>
+<text x='30.58' y='215.26' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='13.48px' lengthAdjust='spacingAndGlyphs'>EDA</text>
+<text x='30.58' y='199.93' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='11.60px' lengthAdjust='spacingAndGlyphs'>DOI</text>
+<text x='30.58' y='184.59' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='13.73px' lengthAdjust='spacingAndGlyphs'>DOE</text>
+<text x='30.58' y='169.25' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='13.70px' lengthAdjust='spacingAndGlyphs'>CEQ</text>
+<text x='30.58' y='153.92' text-anchor='end' style='font-size: 7.20px;fill: #111827; font-family: "Roboto";' textLength='13.69px' lengthAdjust='spacingAndGlyphs'>CBP</text>
+<line x1='14.40' y1='417.12' x2='453.60' y2='417.12' style='stroke-width: 0.60; stroke: #D1D5DB;' />
+<text x='14.40' y='428.43' style='font-size: 6.80px;fill: #6B7280; font-family: "Roboto";' textLength='401.77px' lengthAdjust='spacingAndGlyphs'>Source: NEIS US Industrial Policy Institutional Atlas v0.1 (AI-provisional; not researcher-verified), as of 2026-12-13. Chart: NEIS Center.</text>
 </g>
 </svg>

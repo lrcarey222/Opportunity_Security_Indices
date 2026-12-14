@@ -35,13 +35,45 @@ test_that("large dollar amounts survive YAML parsing (no integer overflow)", {
   expect_equal(f, 30600000000)
 })
 
-test_that("IPS mappings become program_sector rows labelled ips_mapping", {
+test_that("IPS mappings are kept for comparison and never counted as coverage (v0.2)", {
   inp <- ia_fixture_inputs()
   comp <- ia_build(inp)
-  ips <- comp$program_sector_all[comp$program_sector_all$basis == "ips_mapping", ]
+  expect_false(any(comp$program_sector_all$basis %in% "ips_mapping"))
+  ips <- comp$ips_sector_rows
   expect_gt(nrow(ips), 0)
   expect_true(all(ips$program_id == "US-IRC-45X"))
   expect_true(all(ips$ips_policy_id %in% c("US-45X-BATT", "US-45X-SOLAR")))
+  cmp <- ia_ips_comparison(comp)
+  expect_true(all(cmp$comparison == "no_independent_evidence"))
+  expect_true(all(cmp$verdict == "not_reviewed"))
+  # an independent formal-eligibility row on the same cell makes the IPS mapping "independently supported"
+  inp$xw$program_sector_node <- rbind(inp$xw$program_sector_node, transform(inp$xw$program_sector_node[1, ], program_id = "US-IRC-45X",
+    tech = cmp$tech[1], stage = cmp$stage[1], sector_id = NA, node_id = NA, basis = "formal_eligibility", coverage_type = "explicit_node"))
+  cmp2 <- ia_ips_comparison(ia_build(inp))
+  expect_equal(cmp2$comparison[1], "independently_supported")
+})
+
+test_that("v0.2 rules: snapshots, financial positions, dates and blanket mapping are validated", {
+  inp <- ia_fixture_inputs()
+  inp$programs[[1]]$snapshots <- list(list(date = "2021-01-01", status = "not_yet_in_force", change = "not_yet_in_force"),
+                                      list(date = "2023-05-05", status = "active", change = "grew"))
+  inp$institutions[[3]]$financial_position <- list(list(measure = "loan_principal_total", amount_usd = 1, as_of = "2026-09-30"),
+                                                   list(measure = "statutory_ceiling", amount_usd = 1e9))
+  inp$xw$program_sector_node$valid_from <- c("2027-01-01", NA); inp$xw$program_sector_node$valid_to <- c("2026-01-01", NA)
+  iss <- ia_validate(ia_build(inp), inp, ia_refs(inp))
+  e <- iss[iss$severity == "error", ]
+  expect_true(any(e$field == "snapshots.date") && any(e$field == "snapshots.change"))
+  expect_true(any(e$field == "financial_position.measure") && any(e$check == "missing_provenance" & e$field == "financial_position"))
+  expect_true(any(e$check == "inconsistent_dates" & e$record_type == "program_sector_node"))
+})
+
+test_that("v0.2 tables compute on the fixture", {
+  inp <- ia_fixture_inputs()
+  comp <- ia_build(inp)
+  t <- ia_v02_tables(comp, inp, comp$xw$legislation_committee)
+  expect_true(all(c("ips_comparison", "coverage_before_after", "congress_function_layers") %in% names(t)))
+  expect_true("Tax incentives" %in% t$congress_function_layers$policy_function)
+  expect_equal(nrow(t$coverage_before_after), nrow(comp$sectors))
 })
 
 test_that("expired authority recorded as active is an error", {
@@ -227,4 +259,12 @@ test_that("registry funding counts a line once when both programs.yml and the cr
   ap <- f[f$program_id == "US-DOE-LPO-1706" & f$fiscal_measure == "appropriated", ]
   expect_equal(sum(ap$amount_usd), 5e9)
   expect_equal(sum(f$amount_usd[f$program_id == "US-DOE-LPO-1706" & f$fiscal_measure == "loan_authority"]), 2.5e11)
+})
+
+test_that("sectors without a stage list match every stage of their technologies", {
+  sec <- data.frame(sector_id = c("hydrogen", "grid"), techs = c("Green Hydrogen", "Electric Grid"), stages = c(NA, "Components"),
+                    stringsAsFactors = FALSE)
+  expect_equal(ia_cell_sectors("Green Hydrogen", "Deployment", sec), "hydrogen")
+  expect_equal(ia_cell_sectors("Electric Grid", "Components", sec), "grid")
+  expect_length(ia_cell_sectors("Electric Grid", "Deployment", sec), 0)
 })

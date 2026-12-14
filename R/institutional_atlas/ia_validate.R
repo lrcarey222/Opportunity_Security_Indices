@@ -342,6 +342,51 @@ ia_validate <- function(comp, inp, refs) {
     b <- which(is.na(sn$tech) & is.na(sn$sector_id))
     if (length(b)) add(ia_issue("error", "unsupported_sector_coverage", "program_sector_node", paste0("row ", b + 1), "tech/sector_id", "neither a tech cell nor a sector id"))
   }
+  # v0.2 mapping rules
+  if (nrow(sn)) {
+    b <- which(sn$basis %in% "ips_mapping")
+    if (length(b)) add(ia_issue("warning", "unsupported_sector_coverage", "program_sector_node", paste0("row ", b + 1), "basis",
+                                "IPS mapping stored as an Atlas row: kept for comparison only, not counted as coverage"))
+    b <- which(sn$basis %in% "stated_targeting")
+    if (length(b)) add(ia_issue("warning", "unsupported_sector_coverage", "program_sector_node", paste0("row ", b + 1), "basis", "legacy basis stated_targeting (now explicit_targeting)"))
+    dv <- function(x) suppressWarnings(as.Date(ifelse(grepl("^[0-9]{4}$", x), paste0(x, "-01-01"), x)))
+    if (all(c("valid_from", "valid_to") %in% names(sn))) {
+      b <- which(!is.na(dv(sn$valid_from)) & !is.na(dv(sn$valid_to)) & dv(sn$valid_to) < dv(sn$valid_from))
+      if (length(b)) add(ia_issue("error", "inconsistent_dates", "program_sector_node", paste0("row ", b + 1), "valid_to", "valid_to before valid_from"))
+    }
+    pot <- sn[sn$basis %in% "potential_applicability" & !is.na(sn$tech) & sn$tech != "All", ]
+    if (nrow(pot)) { n <- tapply(pot$tech, pot$program_id, function(x) length(unique(x)))
+      b <- names(n)[n > 7]
+      if (length(b)) add(ia_issue("warning", "unsupported_sector_coverage", "programs", b, "program_sector_node", "potential applicability mapped to more than seven technologies (blanket mapping)")) }
+    b <- which(sn$basis %in% "observed_use" & is.na(sn$source_location))
+    if (length(b)) add(ia_issue("warning", "unsupported_sector_coverage", "program_sector_node", paste0("row ", b + 1), "source_location", "observed use without a source location"))
+  }
+  rvw <- xw$ips_mapping_review
+  if (!is.null(rvw) && nrow(rvw)) {
+    b <- which(!rvw$verdict %in% v$ips_review_verdicts)
+    if (length(b)) add(ia_issue("error", "invalid_vocabulary", "ips_mapping_review", paste0("row ", b + 1), "verdict", paste0("not in vocab: ", rvw$verdict[b])))
+  }
+  for (r in inp$programs %||% list()) for (sp in r[["snapshots"]] %||% list()) {
+    if (!as.character(sp[["date"]] %||% "") %in% v$snapshot_dates) add(ia_issue("error", "inconsistent_dates", "programs", r[["program_id"]], "snapshots.date", paste0("snapshot date not in vocab: ", sp[["date"]] %||% "")))
+    if (!(sp[["change"]] %||% "unknown") %in% v$snapshot_changes) add(ia_issue("error", "invalid_vocabulary", "programs", r[["program_id"]], "snapshots.change", paste0("not in vocab: ", sp[["change"]])))
+    if (!(sp[["status"]] %||% "unknown") %in% c(v$implementation_statuses, "not_yet_in_force")) add(ia_issue("error", "invalid_vocabulary", "programs", r[["program_id"]], "snapshots.status", paste0("not in vocab: ", sp[["status"]])))
+  }
+  for (r in inp$institutions %||% list()) for (f in r[["financial_position"]] %||% list()) {
+    if (!(f[["measure"]] %||% "") %in% v$financial_position_measures) add(ia_issue("error", "invalid_vocabulary", "institutions", r[["institution_id"]], "financial_position.measure", paste0("not in vocab: ", f[["measure"]] %||% "")))
+    if (is.null(f[["as_of"]]) && is.null(f[["period"]])) add(ia_issue("warning", "inconsistent_dates", "institutions", r[["institution_id"]], "financial_position", "amount without as_of or period"))
+    if (is.null(f[["source_id"]])) add(ia_issue("error", "missing_provenance", "institutions", r[["institution_id"]], "financial_position", "financial position without source"))
+    txt <- tolower(paste(f[["program_or_authority"]] %||% "", f[["note"]] %||% ""))
+    if (!identical(f[["measure"]], "budget_request") && grepl("proposal, not enacted|legislative proposal|proposed limit", txt))
+      add(ia_issue("error", "authorization_vs_appropriation", "institutions", r[["institution_id"]], "financial_position.measure", "budget proposal recorded as an enacted measure"))
+  }
+  if (nrow(reg$programs) && nrow(xw$program_authority)) {
+    st <- reg$authorities$legal_status[match(xw$program_authority$authority_id, reg$authorities$authority_id)]
+    lapsed <- tapply(st %in% c("expired", "repealed", "terminated"), xw$program_authority$program_id, all)
+    act <- reg$programs$program_id[reg$programs$implementation_status %in% "active"]
+    b <- intersect(act, names(lapsed)[lapsed])
+    if (length(b)) add(ia_issue("warning", "expired_recorded_active", "programs", b, "implementation_status", "active program whose linked authorities have all lapsed (check legacy-only status or a missing authority)"))
+  }
+
   ips_ids <- vapply(inp$ips_records, function(r) r[["policy_id"]] %||% NA_character_, "")
   b <- setdiff(comp$prog_ips$policy_id, ips_ids)
   if (length(b)) add(ia_issue("error", "referential_integrity", "programs", b, "ips_policy_ids", "IPS policy id not in records.yml"))

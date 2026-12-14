@@ -137,7 +137,8 @@ jurisdiction_levels: [federal, federal_state, state, regional, local]
 implementation_statuses:
   - active                   # accepting applications / claims / making awards
   - active_legacy_only       # administering existing awards or claims; no new commitments
-  - closed_to_new_awards     # funds fully committed or solicitation closed; program not terminated
+  - closed_to_new_awards     # solicitation closed; program not terminated
+  - funding_exhausted        # all available funds or authority committed; nothing new without new money
   - suspended                # paused by administrative action (cite)
   - terminated               # ended by statute, rescission or administrative termination
   - expired
@@ -213,11 +214,34 @@ coverage_types:
   indirect_enabling:     "Supports an enabling input (workforce, infrastructure, R&D) used by the sector"
   regulatory:            "Binding rule that covers the sector (no funds)"
 coverage_bases:
-  formal_eligibility:    "What the law/rules make eligible. Never evidence of use."
-  stated_targeting:      "Program documents state the sector as a target (NOFO topic, statute purpose)"
-  observed_use:          "Documented awards/obligations/claims in the sector (from fiscal data or award lists)"
-  ips_mapping:           "Imported from the IPS record mapping (reach direct/indirect); analyst judgement, pilot_unreviewed"
-
+  # v0.2: five independently sourced bases. Only these count as Atlas coverage.
+  formal_eligibility:    "Statute, regulations or solicitations make the sector or node eligible. Never evidence of use."
+  explicit_targeting:    "Statute, rules or program documents name the sector or node as a purpose or priority"
+  observed_use:          "Documented awards, obligations, loans or claims in the sector (award data, agency announcements, tracker)"
+  indirect_enabling:     "Supports an input the sector depends on (workforce, infrastructure, R&D, permitting) without targeting it"
+  potential_applicability: "Broadly available instrument that could apply on its terms; no targeting and no documented use"
+  # Legacy / comparison values (not coverage):
+  stated_targeting:      "v0.1 name for explicit_targeting (kept so old rows validate; migrated in v0.2)"
+  ips_mapping:           "Imported from the IPS record mapping; analyst judgement, kept for comparison only, not independently verified"
+ips_review_verdicts:     # outcome of comparing an IPS mapping with independently sourced evidence
+  - confirmed            # an independent basis supports the same tech x stage
+  - reclassified         # supported, but as indirect_enabling / potential_applicability rather than direct coverage
+  - too_broad            # IPS maps more cells than the evidence supports
+  - outdated             # was supported, no longer (terminated, expired, restricted)
+  - unsupported          # no evidence found for the cell
+  - not_reviewed
+snapshot_changes: [new, expanded, unchanged, restricted, suspended, discontinued, not_yet_in_force, not_applicable, unknown]
+snapshot_dates: ["2021-01-01", "2024-01-01", "2026-12-13"]
+financial_position_measures:   # institution resources; never add across measures
+  - statutory_ceiling          # exposure / lending / commitment ceiling set in statute
+  - available_funding          # appropriated or credit-subsidy budget authority available for new commitments
+  - outstanding_commitments    # portfolio exposure: loans, guarantees, insurance, equity outstanding
+  - remaining_authority        # unused commitment authority
+  - historical_deployment      # cumulative commitments or disbursements over a stated period
+  - annual_appropriation
+  - credit_subsidy_available
+  - staffing
+  - budget_request             # President's budget request or legislative proposal: not enacted, never an appropriation or ceiling
 # ---------------------------------------------------------------------------------------------
 # Congress
 # ---------------------------------------------------------------------------------------------

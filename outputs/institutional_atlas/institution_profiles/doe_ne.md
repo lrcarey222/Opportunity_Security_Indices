@@ -30,10 +30,10 @@ Office headed by an Assistant Secretary under 42 U.S.C. 7133; nuclear fuel-cycle
 ## Programs and roles
 | Program | Name | Role | Implementation status | Verification |
 |---|---|---|---|---|
-| US-DOE-LEU-HALEU | DOE LEU and HALEU acquisition and HALEU Availability Program (IRA sec. 50173) | administrator | unknown | ai_extracted |
-| US-DOE-LEU-HALEU | DOE LEU and HALEU acquisition and HALEU Availability Program (IRA sec. 50173) | purchaser | unknown | ai_extracted |
-| US-DOE-NUCLEAR-RDD | DOE and ARPA-E nuclear RD&D | administrator | unknown | source_checked |
-| US-DOE-NUCLEAR-RDD | DOE and ARPA-E nuclear RD&D | allocator | unknown | ai_extracted |
+| US-DOE-LEU-HALEU | DOE LEU and HALEU acquisition and HALEU Availability Program (IRA sec. 50173) | administrator | active | ai_extracted |
+| US-DOE-LEU-HALEU | DOE LEU and HALEU acquisition and HALEU Availability Program (IRA sec. 50173) | purchaser | active | ai_extracted |
+| US-DOE-NUCLEAR-RDD | DOE and ARPA-E nuclear RD&D | administrator | active | source_checked |
+| US-DOE-NUCLEAR-RDD | DOE and ARPA-E nuclear RD&D | allocator | active | ai_extracted |
 | US-DOE-GEN3-SMR | DOE Generation III+ SMR Program | administrator | active | source_checked |
 | US-DOE-GEN3-SMR | DOE Generation III+ SMR Program | allocator | active | ai_extracted |
 | US-DOE-ARDP | DOE Advanced Reactor Demonstration Program (EPAct 2005 sec. 959A) | administrator | active | source_checked |
@@ -60,11 +60,12 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-DOE-NUCLEAR-RDD | outlaid | $113.6m | TRUE |
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| nuclear | 5 | US-DOE-ARDP; US-DOE-GEN3-SMR; US-DOE-LEU-HALEU; US-DOE-NUCLEAR-RDD; US-NRC-LICENSING-REFORM | ips_mapping |
+| nuclear | 4 | US-DOE-ARDP; US-DOE-LEU-HALEU; US-DOE-NUCLEAR-RDD; US-NRC-LICENSING-REFORM | explicit_targeting; formal_eligibility |
+| research_testing | 1 | US-DOE-ARDP | explicit_targeting |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

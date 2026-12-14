@@ -64,7 +64,10 @@ save_ex(ia_chart_architecture(comp, as_of, FAM), "ex01_architecture", "Exhibit 1
 save_ex(ia_chart_instruments_by_institution(comp, views, as_of, FAM), "ex02_instruments_by_institution", "Exhibit 2")
 save_ex(ia_chart_authorities(comp, views, as_of, FAM), "ex03_authorities", "Exhibit 3")
 save_ex(ia_chart_financial(comp, fiscal, as_of, FAM), "ex04_financial", "Exhibit 4")
-save_ex(ia_chart_stack(comp, as_of, FAM), "ex05_stack", "Exhibit 5")
+unlink(file.path(fig_dir, c("ex05_stack.png", "ex05_stack.svg", "data/ex05_stack.csv")))   # replaced by 5a-c in v0.2
+save_ex(ia_chart_coverage_group(comp, views, "formal_targeting", as_of, FAM), "ex05a_coverage_formal", "Exhibit 5a")
+save_ex(ia_chart_coverage_group(comp, views, "observed", as_of, FAM), "ex05b_coverage_observed", "Exhibit 5b")
+save_ex(ia_chart_coverage_group(comp, views, "indirect_potential", as_of, FAM), "ex05c_coverage_indirect", "Exhibit 5c")
 k <- 0
 for (pid in unique(stats::na.omit(comp$sectors$profile_id))) { k <- k + 1
   save_ex(ia_chart_sector_map(comp, pid, as_of, FAM), paste0("ex06_sector_", pid), paste0("Exhibit 6", letters[k])) }
@@ -75,6 +78,7 @@ save_ex(ia_chart_coverage(coverage, as_of, FAM), "ex10_coverage", "Exhibit 10")
 
 legis <- comp$xw$legislation_committee
 if (!nrow(legis) && !is.null(inp$congress$bill_committees)) legis <- inp$congress$bill_committees
-md <- ia_handbook_part3(comp, views, fiscal, observed, coverage, ev$findings, rq, as_of, legis)
+v02 <- ia_v02_tables(comp, inp, legis)
+md <- ia_handbook_part3(comp, views, fiscal, observed, coverage, ev$findings, rq, as_of, legis, v02)
 writeLines(md, file.path(paths$out, "HANDBOOK_PART_III_DRAFT.md"), useBytes = TRUE)
 cat("Wrote ", file.path(paths$out, "HANDBOOK_PART_III_DRAFT.md"), "\n", sep = "")

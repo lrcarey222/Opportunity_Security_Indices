@@ -29,7 +29,7 @@ Created under state law. Federal law defines a 'State regulatory authority' as a
 |---|---|---|---|---|
 | US-STATE-RPS | State renewable portfolio standards | regulator | active | ai_extracted |
 | US-PURPA | PURPA section 210: utility purchase obligation from qualifying facilities at avoided cost | administrator | active | ai_extracted |
-| US-CA-SGIP | California Self-Generation Incentive Program | policymaker | unknown | ai_extracted |
+| US-CA-SGIP | California Self-Generation Incentive Program | policymaker | active | ai_extracted |
 | US-NJ-SOLAR-DECOMMISSIONING | New Jersey solar decommissioning and recycling law and Solar Panel Recycling Commission | coordinator | unknown | ai_extracted |
 
 ## Financial resources and authorities
@@ -41,14 +41,16 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 _No records._
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 1 | US-CA-SGIP | ips_mapping |
-| geothermal | 2 | US-PURPA; US-STATE-RPS | ips_mapping |
-| solar | 2 | US-PURPA; US-STATE-RPS | ips_mapping |
-| wind | 2 | US-PURPA; US-STATE-RPS | ips_mapping |
+| batteries | 1 | US-CA-SGIP | formal_eligibility |
+| fossil | 2 | US-CA-SGIP; US-PURPA | formal_eligibility |
+| geothermal | 2 | US-PURPA; US-STATE-RPS | formal_eligibility |
+| hydrogen | 1 | US-CA-SGIP | formal_eligibility |
+| solar | 3 | US-CA-SGIP; US-PURPA; US-STATE-RPS | formal_eligibility |
+| wind | 3 | US-CA-SGIP; US-PURPA; US-STATE-RPS | formal_eligibility |
 
 ## Congressional jurisdiction
 _No records._

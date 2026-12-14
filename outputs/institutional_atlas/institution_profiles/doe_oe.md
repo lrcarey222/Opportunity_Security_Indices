@@ -37,8 +37,8 @@ Office headed by an Assistant Secretary (42 U.S.C. 7133); administers electricit
 | US-DOE-STORAGE-RDD | DOE and ARPA-E battery and storage RD&D and demonstrations | allocator | unknown | ai_extracted |
 | US-GRIP | Grid Resilience and Innovation Partnerships (GRIP) and grid resilience grants (IIJA secs. 40101, 40103(b), 40107) | administrator | active | source_checked |
 | US-GRIP | Grid Resilience and Innovation Partnerships (GRIP) and grid resilience grants (IIJA secs. 40101, 40103(b), 40107) | allocator | active | ai_extracted |
-| US-DOE-GRID-RDD | DOE grid technology demonstration and testing | administrator | unknown | ai_extracted |
-| US-DOE-GRID-RDD | DOE grid technology demonstration and testing | allocator | unknown | ai_extracted |
+| US-DOE-GRID-RDD | DOE grid technology demonstration and testing | administrator | active | ai_extracted |
+| US-DOE-GRID-RDD | DOE grid technology demonstration and testing | allocator | active | ai_extracted |
 | US-FED-TRANSMISSION-SITING | Federal transmission siting support (IRA sec. 50152 grants; DOE permitting assistance) | administrator | active_legacy_only | ai_extracted |
 
 ## Financial resources and authorities
@@ -65,14 +65,13 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-GRIP | outlaid | $20.2m | TRUE |
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 2 | US-DOE-GRID-RDD; US-DOE-STORAGE-RDD | ips_mapping |
-| grid_equipment | 3 | US-DOE-GRID-RDD; US-FED-TRANSMISSION-SITING; US-GRIP | ips_mapping |
-| industrial_infrastructure | 3 | US-DOE-GRID-RDD; US-FED-TRANSMISSION-SITING; US-GRIP | ips_mapping |
-| wind | 1 | US-FED-TRANSMISSION-SITING | ips_mapping |
+| batteries | 1 | US-DOE-STORAGE-RDD | explicit_targeting; formal_eligibility |
+| grid_equipment | 3 | US-DOE-GRID-RDD; US-FED-TRANSMISSION-SITING; US-GRIP | explicit_targeting; formal_eligibility |
+| industrial_infrastructure | 2 | US-FED-TRANSMISSION-SITING; US-GRIP | formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

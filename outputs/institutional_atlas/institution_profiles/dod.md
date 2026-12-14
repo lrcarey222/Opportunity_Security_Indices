@@ -51,7 +51,7 @@ Executive department established by 10 U.S.C. 111 and headed by the Secretary of
 | US-USG-EQUITY-MINERALS | US government equity stakes in minerals firms (Trilogy Metals, Atlantic Alumina, Korea Zinc Crucible smelter) | financier | active | ai_extracted |
 | US-DOD-MP-PRICE-FLOOR | DoD-MP Materials partnership: NdPr price floor, magnet offtake, preferred equity and OSC loan | purchaser | active | ai_extracted |
 | US-DOD-MP-PRICE-FLOOR | DoD-MP Materials partnership: NdPr price floor, magnet offtake, preferred equity and OSC loan | financier | active | ai_extracted |
-| US-DOW-SERRA-VERDE-OFFTAKE | Department of War commitment of USD 1.1bn for rare-earth offtake from Serra Verde (Brazil) | purchaser | proposed | ai_extracted |
+| US-DOW-SERRA-VERDE-OFFTAKE | Department of War commitment of USD 1.1bn for rare-earth offtake from Serra Verde (Brazil) | purchaser | active | ai_extracted |
 | US-DFARS-MAGNET-RESTRICTION | Defence procurement prohibition on magnets and tungsten from China, Russia, North Korea and Iran (10 U.S.C. 4872) | regulator | active | ai_extracted |
 | US-NDS-ACQUISITIONS | National Defense Stockpile acquisitions (Transaction Fund) | financier | active | source_checked |
 | US-NDAA-FY26-BATTERY-FEOC | DoD prohibition on acquiring advanced batteries from foreign entities of concern (10 U.S.C. 4865) | purchaser | unknown | source_checked |
@@ -68,15 +68,15 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-DPA-T3-MATERIALS | outlaid | $996.2m | FALSE |
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 3 | US-DPA-T3-MATERIALS; US-NDAA-FY26-BATTERY-FEOC; US-USG-EQUITY-MINERALS | ips_mapping |
-| critical_minerals | 7 | US-DFARS-MAGNET-RESTRICTION; US-DOD-MP-PRICE-FLOOR; US-DOD-REE-MAGNETS; US-DOW-SERRA-VERDE-OFFTAKE; US-DPA-T3-MATERIALS; US-NDS-ACQUISITIONS; US-USG-EQUITY-MINERALS | formal_eligibility; ips_mapping |
-| evs | 6 | US-DFARS-MAGNET-RESTRICTION; US-DOD-MP-PRICE-FLOOR; US-DOD-REE-MAGNETS; US-DOW-SERRA-VERDE-OFFTAKE; US-DPA-T3-MATERIALS; US-USG-EQUITY-MINERALS | ips_mapping |
-| grid_equipment | 2 | US-DPA-T3-MATERIALS; US-USG-EQUITY-MINERALS | ips_mapping |
-| wind | 4 | US-DFARS-MAGNET-RESTRICTION; US-DOD-MP-PRICE-FLOOR; US-DOD-REE-MAGNETS; US-DOW-SERRA-VERDE-OFFTAKE | ips_mapping |
+| batteries | 2 | US-DPA-T3-MATERIALS; US-NDAA-FY26-BATTERY-FEOC | explicit_targeting; formal_eligibility |
+| critical_minerals | 1 | US-NDS-ACQUISITIONS | explicit_targeting; formal_eligibility |
+| evs | 3 | US-DFARS-MAGNET-RESTRICTION; US-DOD-REE-MAGNETS; US-DPA-T3-MATERIALS | explicit_targeting |
+| semiconductors | 1 | US-DFARS-MAGNET-RESTRICTION | explicit_targeting |
+| wind | 2 | US-DFARS-MAGNET-RESTRICTION; US-DOD-REE-MAGNETS | explicit_targeting |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

@@ -77,7 +77,7 @@ legislation:
     - source_id: govinfo_bills_119hr1520eah
       location: div. A sec. 101; div. E sec. 110
     effective_date: '2026-12-12'
-    date_accessed: '2026-12-13'
+    date_accessed: '2026-12-14'
     geography: United States (federal)
     verification_status: source_checked
     verified_by: ''
@@ -85,7 +85,8 @@ legislation:
     limitations: 'Public law number not yet published; enrolled text not yet on GovInfo. Text read is the House amendment
       to the Senate amendment (EAH), which the Senate agreed to on 2026-12-11. Conflict: BILLSTATUS (updated 2026-12-12) still
       shows ''Presented to President''; the White House says signed 2026-12-12. DPA lapse between 2026-12-11 and 2026-12-12
-      is an open legal question.'
+      is an open legal question. GovInfo checked 2026-12-14: published public laws run to P.L. 119-143 and none is H.R. 1520;
+      enrolled text still not available (BILLS-119hr1520enr redirects to the GovInfo error page).'
 - legislation_id: hr1865-116
   congress: 116
   bill_type: hr

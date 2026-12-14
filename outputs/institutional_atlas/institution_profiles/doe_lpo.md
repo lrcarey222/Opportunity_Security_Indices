@@ -1,6 +1,6 @@
 # Office of Energy Dominance Financing (EDF)
 `doe_lpo` | sub_agency_office | industrial_energy_policy | status: **active_restructured** | parent: doe
-> Renamed Office of Energy Dominance Financing in the 2025-11-20 realignment. EDF reports closing a $26.5bn loan package for Southern Company subsidiaries and a conditional commitment for nuclear long-lead items; DOE reported restructuring or eliminating over $83bn of prior loans and commitments (Jan 2026, not re-fetched here).
+> Operating as the Office of Energy Dominance Financing since the 2025-11-20 DOE realignment; continuing to close loans (EDF page lists closings to 2026-12-09, e.g. $3bn Hawaii grid, $2.8bn Wyoming, $5.1bn Iowa/Wisconsin). No official total of remaining loan authority by section was found; the EDF page says only 'hundreds of billions'.
 ## Mandate
 Administers DOE credit authorities: EPAct 2005 Title XVII loan guarantees (sec. 1703; sec. 1706 as amended by P.L. 119-21 and now styled the Energy Dominance Financing Program), the ATVM direct loan program and the Tribal Energy Loan Guarantee Program.
 
@@ -22,7 +22,7 @@ Administers DOE credit authorities: EPAct 2005 Title XVII loan guarantees (sec. 
 - **Structure.** 
 - **Decision authority.** Director of EDF under the Secretary of Energy; credit subsidy subject to appropriations and OMB-approved estimates.
 - **Governance and independence.** 
-- **Staffing.** not recorded
+- **Staffing.** count: 243; as_of: FY2025 (actual); basis: budget appendix; source_id: omb_appx_fy2027_doe; note: Direct civilian FTE: Title 17 (089-0208) 198, ATVM (089-0322) 36, TELGP 9. FY2026 estimates 80 + 20 + 5 = 105; FY2027 115 + 20 + 5 = 140. Contractor staff not counted.; verification_status: source_checked
 
 ## Instruments administered (through programs)
 | Instrument | Programs | Program ids | Roles |
@@ -41,18 +41,18 @@ Administers DOE credit authorities: EPAct 2005 Title XVII loan guarantees (sec. 
 | US-DOE-ATVM | Advanced Technology Vehicles Manufacturing (ATVM) direct loan program (EISA 2007 sec. 136) | financier | active_legacy_only | ai_extracted |
 | US-DOE-LOANS-BATT | DOE loans and loan guarantees to the battery supply chain (ATVM and Title 17) | administrator | active_legacy_only | ai_extracted |
 | US-DOE-LOANS-BATT | DOE loans and loan guarantees to the battery supply chain (ATVM and Title 17) | financier | active_legacy_only | ai_extracted |
-| US-DOE-LPO-SOLAR | DOE loan guarantees for solar (Qcells, Sunnova) | administrator | unknown | ai_extracted |
-| US-DOE-LPO-SOLAR | DOE loan guarantees for solar (Qcells, Sunnova) | financier | unknown | ai_extracted |
+| US-DOE-LPO-SOLAR | DOE loan guarantees for solar (Qcells, Sunnova) | administrator | active_legacy_only | ai_extracted |
+| US-DOE-LPO-SOLAR | DOE loan guarantees for solar (Qcells, Sunnova) | financier | active_legacy_only | ai_extracted |
 | US-TFP | Transmission Facilitation Program (IIJA sec. 40106) | administrator | active_legacy_only | source_checked |
 | US-TFP | Transmission Facilitation Program (IIJA sec. 40106) | financier | active_legacy_only | source_checked |
-| US-RURAL-TRIBAL-ENERGY-FINANCE | Federal rural and tribal clean-energy finance (USDA RUS/RD programs; DOE Tribal Energy Financing) | administrator | unknown | ai_extracted |
-| US-RURAL-TRIBAL-ENERGY-FINANCE | Federal rural and tribal clean-energy finance (USDA RUS/RD programs; DOE Tribal Energy Financing) | financier | unknown | ai_extracted |
-| US-DOE-LOANS-EV | DOE ATVM loans to EV makers (Rivian Georgia, CelLink) | administrator | unknown | ai_extracted |
-| US-DOE-LOANS-EV | DOE ATVM loans to EV makers (Rivian Georgia, CelLink) | financier | unknown | ai_extracted |
+| US-RURAL-TRIBAL-ENERGY-FINANCE | Federal rural and tribal clean-energy finance (USDA RUS/RD programs; DOE Tribal Energy Financing) | administrator | active | ai_extracted |
+| US-RURAL-TRIBAL-ENERGY-FINANCE | Federal rural and tribal clean-energy finance (USDA RUS/RD programs; DOE Tribal Energy Financing) | financier | active | ai_extracted |
+| US-DOE-LOANS-EV | DOE ATVM loans to EV makers (Rivian Georgia, CelLink) | administrator | active_legacy_only | ai_extracted |
+| US-DOE-LOANS-EV | DOE ATVM loans to EV makers (Rivian Georgia, CelLink) | financier | active_legacy_only | ai_extracted |
 | US-DOE-LPO-NUCLEAR | DOE loan programs nuclear lending (Vogtle 3-4; Palisades) | administrator | active | source_checked |
 | US-DOE-LPO-NUCLEAR | DOE loan programs nuclear lending (Vogtle 3-4; Palisades) | financier | active | source_checked |
-| US-DOE-LPO-H2 | DOE loan guarantee for ACES Delta hydrogen and storage project | administrator | unknown | ai_extracted |
-| US-DOE-LPO-H2 | DOE loan guarantee for ACES Delta hydrogen and storage project | financier | unknown | ai_extracted |
+| US-DOE-LPO-H2 | DOE loan guarantee for ACES Delta hydrogen and storage project | administrator | active_legacy_only | ai_extracted |
+| US-DOE-LPO-H2 | DOE loan guarantee for ACES Delta hydrogen and storage project | financier | active_legacy_only | ai_extracted |
 
 ## Financial resources and authorities
 - **Budget resources (registry).** [{"fiscal_year":2026,"fiscal_measure":"appropriated","amount_usd":35000000,"account_id":"089-0208","source_id":"pl_119_74","location":"Div. B Title III, Title 17 Innovative Technology Loan Guarantee Program, first paragraph: administrative expenses; up to $35,000,000 of FY2026 fees credited as offsetting collections; general-fund sum reduced as fees (estimated $240,000,000) are received, to a final general-fund appropriation estimated at $0"},{"fiscal_year":2026,"fiscal_measure":"appropriated","amount_usd":150000000,"account_id":"089-0208","source_id":"pl_119_74","location":"Div. B Title III, Title 17 heading, second paragraph: cost of loan guarantees (credit subsidy) for SMR or advanced nuclear reactors eligible under EPAct05 sec. 1703(b)(4), available until expended; derived by transfer from repurposed IIJA balances (sec. 311(c)(5))"},{"fiscal_year":2026,"fiscal_measure":"appropriated","amount_usd":9500000,"account_id":"089-0322","source_id":"pl_119_74","location":"Div. B Title III, ATVM Loan Program administrative expenses"},{"fiscal_year":2025,"fiscal_measure":"appropriated","amount_usd":1000000000,"source_id":"pl_119_21","location":"sec. 50403(a)(6), new EPAct05 sec. 1706(f): available through 2028-09-30; not more than 3% for administration"}]
@@ -90,20 +90,37 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-DOE-LPO-SOLAR | outlaid | $240.8m | TRUE |
 | US-RURAL-TRIBAL-ENERGY-FINANCE | outlaid | $10.6m | TRUE |
 
+### Financial position (measures are not additive)
+| Measure | Program or authority | Amount | As of | Basis | Source |
+|---|---|---|---|---|---|
+| remaining authority | Title 17 direct loans via FFB (secs. 1703 and 1706) | $128.49bn | 2025-09-30 | budget appendix | omb_appx_fy2027_doe |
+| historical deployment | Title 17 direct loans (sec. 1703 $6,699m; sec. 1706 $44,144m) | $50.84bn | 2025-09-30 | budget appendix | omb_appx_fy2027_doe |
+| outstanding commitments | Title 17 direct loans outstanding | $18.16bn | 2025-09-30 | budget appendix | omb_appx_fy2027_doe |
+| historical deployment | ATVM direct loans | $25.79bn | 2025-09-30 | budget appendix | omb_appx_fy2027_doe |
+| outstanding commitments | ATVM direct loans outstanding | $10.92bn | 2025-09-30 | budget appendix | omb_appx_fy2027_doe |
+| credit subsidy available | ATVM credit subsidy (P.L. 110-329 sec. 129 balances) | $2.33bn | 2025-09-30 | budget appendix | omb_appx_fy2027_doe |
+| credit subsidy available | Title 17 program account (089-0208) unobligated balance | $1.15bn | 2025-10-01 | budget appendix | omb_appx_fy2027_doe |
+| available funding | EPAct05 sec. 1706(f) (Energy Dominance Financing) appropriation | $1.00bn | 2025-07-04 | statute | pl_119_21 |
+| annual appropriation | Title 17 SMR / advanced nuclear credit subsidy (sec. 1703(b)(4)) | $150.0m | 2026-01 | appropriation act | pl_119_74 |
+| annual appropriation | Title 17 administrative expenses (fee-offset) | $35.0m | 2026-01 | appropriation act | pl_119_74 |
+| budget request | Title 17 new loan limitation proposed for FY2027 (sec. 1703(b)(1),(2),(4),(6),(10),(13) categories) | $30.00bn | 2026 | budget appendix | omb_appx_fy2027_doe |
+| annual appropriation | ATVM administrative expenses | $9.5m | 2026 | budget appendix | omb_appx_fy2027_doe |
+
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 2 | US-DOE-LOANS-BATT; US-RURAL-TRIBAL-ENERGY-FINANCE | ips_mapping |
-| critical_minerals | 2 | US-DOE-LOANS-BATT; US-DOE-LPO-1706 | formal_eligibility; ips_mapping |
-| evs | 3 | US-DOE-ATVM; US-DOE-LOANS-BATT; US-DOE-LOANS-EV | formal_eligibility; ips_mapping |
-| grid_equipment | 3 | US-DOE-LPO-1706; US-RURAL-TRIBAL-ENERGY-FINANCE; US-TFP | formal_eligibility; ips_mapping |
-| industrial_infrastructure | 2 | US-RURAL-TRIBAL-ENERGY-FINANCE; US-TFP | ips_mapping |
-| nuclear | 2 | US-DOE-LPO-1706; US-DOE-LPO-NUCLEAR | formal_eligibility; ips_mapping |
-| power_electronics | 1 | US-DOE-LPO-SOLAR | ips_mapping |
-| solar | 2 | US-DOE-LPO-SOLAR; US-RURAL-TRIBAL-ENERGY-FINANCE | ips_mapping |
-| wind | 1 | US-RURAL-TRIBAL-ENERGY-FINANCE | ips_mapping |
+| batteries | 3 | US-DOE-ATVM; US-DOE-LOANS-BATT; US-DOE-LPO-1706 | explicit_targeting; formal_eligibility |
+| critical_minerals | 2 | US-DOE-LOANS-BATT; US-DOE-LPO-1706 | explicit_targeting; formal_eligibility |
+| evs | 2 | US-DOE-ATVM; US-DOE-LOANS-EV | formal_eligibility |
+| fossil | 1 | US-DOE-LPO-1706 | explicit_targeting |
+| geothermal | 1 | US-DOE-LPO-1706 | explicit_targeting |
+| grid_equipment | 2 | US-DOE-LPO-1706; US-TFP | explicit_targeting; formal_eligibility |
+| hydrogen | 1 | US-DOE-LPO-H2 | formal_eligibility |
+| industrial_infrastructure | 2 | US-DOE-LPO-1706; US-TFP | explicit_targeting; formal_eligibility |
+| nuclear | 2 | US-DOE-LPO-1706; US-DOE-LPO-NUCLEAR | explicit_targeting; formal_eligibility |
+| solar | 1 | US-DOE-LPO-SOLAR | formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |
@@ -135,7 +152,7 @@ Audit findings are descriptive; they are not causal estimates of effectiveness.
 | public_finance_performance | qualitative_institutional | INST-008 |  | Curated institutional case: Public credit programme office (DOE Loan Programs Office: Title XVII guarantees and ATVM loans). |
 
 ## Sources
-agency_doe_lpo_edf_homepage; agency_doe_lpo_edfp_page; agency_doe_lpo_tfp_selections; pl_119_21; pl_119_74; agency_doe_org_chart_2025_11_20; repo_fedspend_program_map; repo_pam_interventions_curated; ips_us_pilot_records
+agency_doe_lpo_edf_homepage; agency_doe_lpo_edfp_page; agency_doe_lpo_tfp_selections; pl_119_21; pl_119_74; agency_doe_org_chart_2025_11_20; repo_fedspend_program_map; repo_pam_interventions_curated; ips_us_pilot_records; omb_appx_fy2027_doe; agency_doe_lpo_edf_homepage; pl_119_21; pl_119_74
 
 Verification: 0 AI-extracted, 1 source-checked, 0 researcher-verified.
 

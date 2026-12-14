@@ -42,15 +42,18 @@ _26 U.S.C. 8001-8023 (esp. 8001, 8002, 8021, 8022)_
 ## Relevant sectors
 | Sector | Programs | Basis |
 |---|---|---|
+| advanced_manufacturing | 2 | rule_interpretation |
 | batteries | 5 | rule_interpretation |
 | critical_minerals | 5 | rule_interpretation |
-| evs | 6 | rule_interpretation |
-| grid_equipment | 1 | rule_interpretation |
-| hydrogen | 1 | rule_interpretation |
-| nuclear | 3 | rule_interpretation |
-| power_electronics | 4 | rule_interpretation |
+| evs | 5 | rule_interpretation |
+| fossil | 2 | rule_interpretation |
+| geothermal | 2 | rule_interpretation |
+| grid_equipment | 2 | rule_interpretation |
+| hydrogen | 4 | rule_interpretation |
+| nuclear | 2 | rule_interpretation |
+| power_electronics | 3 | rule_interpretation |
 | semiconductors | 1 | rule_interpretation |
-| solar | 3 | rule_interpretation |
+| solar | 4 | rule_interpretation |
 | wind | 3 | rule_interpretation |
 
 ## Recent legislative activity (GovInfo BILLSTATUS, Atlas bill list)

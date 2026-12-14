@@ -60,7 +60,8 @@ ia_build_views <- function(comp, fiscal, observed) {
   sect <- ia_explode_sectors(sect_all, comp$sectors)
   sect$cell <- ifelse(is.na(sect$tech), NA_character_, paste(sect$tech, sect$stage, sep = "|"))
   pa <- xw$program_authority[c("program_id", "authority_id", "source_id")]
-  elig <- sect[!sect$basis %in% "observed_use", ]
+  # primary views: formal eligibility and explicit targeting (v0.2); indirect / potential rows have their own matrices
+  elig <- sect[sect$basis %in% IA_BASIS_GROUPS$formal_targeting, ]
   obsd <- sect[sect$basis %in% "observed_use", ]
 
   v <- list()
@@ -119,7 +120,7 @@ ia_build_views <- function(comp, fiscal, observed) {
     if (nrow(e) && any(!is.na(e$sector))) {
       agg <- ia_agg(observed_amount_usd ~ institution_id + sector + measure, data = e[!is.na(e$sector), ], FUN = sum)
       progs <- ia_agg(program_id ~ institution_id + sector + measure, data = e[!is.na(e$sector), ], FUN = ia_collapse)
-      v$institution_x_sector_x_observed <- merge(agg, progs, by = c("institution_id", "sector", "measure"))
+      if (nrow(agg)) v$institution_x_sector_x_observed <- merge(agg, progs, by = c("institution_id", "sector", "measure"))
       v$institution_x_sector_x_observed$note <- "Tracker obligations FY2018-FY2025 (obligated) or loan face value (loan_principal); a program with several administering institutions appears under each"
     }
   }
@@ -145,6 +146,17 @@ ia_build_views <- function(comp, fiscal, observed) {
     ap$basis <- "appropriations_allocation"
     v$appropriations_subcommittee_x_program <- ia_view(ap, c("committee_id", "program_id"), "appropriations_subcommittee_x_program")
   } else v$appropriations_subcommittee_x_program <- data.frame()
+  # ---- three sector-coverage matrices, one per basis group (v0.2) ----
+  for (g in names(IA_BASIS_GROUPS)) {
+    sg <- sect[sect$basis %in% IA_BASIS_GROUPS[[g]], ]
+    sg$source_id <- if ("source_id" %in% names(sg)) sg$source_id else NA_character_
+    cells <- sg[!is.na(sg$tech) & sg$tech != "All" & !is.na(sg$stage), ]
+    v[[paste0("coverage_", g, "_cells")]] <- ia_view(cells, c("tech", "stage"), paste0("coverage_", g, "_cells"))
+    e <- merge(inst_d[c("institution_id", "program_id")], sg[!is.na(sg$sector), c("program_id", "sector", "basis", "source_id")], by = "program_id")
+    v[[paste0("coverage_", g, "_institution_sector")]] <- ia_view(e, c("institution_id", "sector"), paste0("coverage_", g, "_institution_sector"))
+  }
+  hz <- sect[sect$basis %in% IA_BASIS_GROUPS$formal_targeting & (sect$tech %in% "All" | sect$coverage_type %in% "horizontal"), ]
+  v$horizontal_programs <- if (nrow(hz)) unique(hz[c("program_id", "coverage_type", "conditions")]) else data.frame()
   v
 }
 
@@ -156,7 +168,10 @@ ia_wide_views <- function(v) {
     instrument_x_node = ia_wide(v$instrument_x_node, "instrument_id", "cell"),
     committee_x_instrument = ia_wide(v$committee_x_instrument, "committee_id", "instrument_id"),
     committee_x_sector = ia_wide(v$committee_x_sector, "committee_id", "sector"),
-    authority_x_sector = ia_wide(v$authority_x_sector, "authority_id", "sector")
+    authority_x_sector = ia_wide(v$authority_x_sector, "authority_id", "sector"),
+    coverage_formal_targeting_cells = ia_wide(v$coverage_formal_targeting_cells, "tech", "stage"),
+    coverage_observed_cells = ia_wide(v$coverage_observed_cells, "tech", "stage"),
+    coverage_indirect_potential_cells = ia_wide(v$coverage_indirect_potential_cells, "tech", "stage")
   )
 }
 

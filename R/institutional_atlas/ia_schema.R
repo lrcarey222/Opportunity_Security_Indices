@@ -10,7 +10,8 @@ IA_XW_COLS <- list(
   institution_program_role = c("actor_id", "actor_type", "program_id", "role", "role_detail"),
   program_authority = c("program_id", "authority_id", "relation"),
   program_instrument = c("program_id", "instrument_id", "primacy", "financial_form"),
-  program_sector_node = c("program_id", "tech", "stage", "sector_id", "node_id", "coverage_type", "basis", "reach"),
+  program_sector_node = c("program_id", "tech", "stage", "sector_id", "node_id", "coverage_type", "basis", "reach",
+                          "conditions", "valid_from", "valid_to"),
   program_budget_account = c("program_id", "account_id", "map_id", "relation", "note"),
   authority_committee = c("authority_id", "committee_id", "congress", "jurisdiction_basis", "rule_citation"),
   committee_institution = c("committee_id", "congress", "institution_id", "relationship", "rule_citation"),
@@ -21,7 +22,8 @@ IA_XW_COLS <- list(
                              "availability", "note"),
   program_evidence = c("program_id", "evidence_ref_type", "evidence_ref", "evidence_class", "theme", "note"),
   institution_evidence = c("institution_id", "evidence_ref_type", "evidence_ref", "evidence_class", "theme", "note"),
-  arrangement_institution = c("arrangement_id", "institution_id", "role")
+  arrangement_institution = c("arrangement_id", "institution_id", "role"),
+  ips_mapping_review = c("program_id", "ips_policy_id", "tech", "stage", "ips_reach", "verdict", "atlas_basis", "note")
 )
 
 IA_REQUIRED <- list(
@@ -61,3 +63,13 @@ IA_SPENDING_MEASURES <- c("appropriated", "obligated", "outlaid", "loan_subsidy_
 IA_TAX_MEASURES <- c("tax_expenditure_revenue_loss", "tax_expenditure_outlays")
 
 IA_ENACTED_STATUSES <- c("enacted", "signed_awaiting_public_law")
+
+# v0.2 coverage bases: only these count as Atlas sector coverage (IPS mappings are kept for comparison only).
+IA_COVERAGE_BASES <- c("formal_eligibility", "explicit_targeting", "observed_use", "indirect_enabling", "potential_applicability")
+IA_BASIS_GROUPS <- list(
+  formal_targeting = c("formal_eligibility", "explicit_targeting"),
+  observed = c("observed_use"),
+  indirect_potential = c("indirect_enabling", "potential_applicability"))
+IA_BASIS_GROUP_LABEL <- c(formal_targeting = "Formal eligibility and explicit targeting",
+                          observed = "Observed program activity and investment",
+                          indirect_potential = "Indirect enabling support and potential applicability")

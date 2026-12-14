@@ -222,7 +222,7 @@ authorities:
   - Annual report of high-income countries where support is anticipated (new 22 U.S.C. 9612(c)(3)(B)).
   - Inspector General (FY2026 $7.2m).
   legal_status: in_force_amended
-  as_of: '2026-12-13'
+  as_of: '2026-12-14'
   history:
   - date: '2025-10-05'
     change: 'Original termination date: seven years after enactment (2025-10-05).'
@@ -250,12 +250,18 @@ authorities:
     - source_id: pl_119_37
       location: div. A secs. 106(3), 158
     effective_date: '2025-12-18'
-    date_accessed: '2026-12-13'
+    date_accessed: '2026-12-14'
     geography: United States (federal)
     verification_status: source_checked
     verified_by: ''
     conflict: none
     limitations: Consolidated post-2025 Code text not available; record built from amending text.
+  status_note: Title II authorities terminated under the original 22 U.S.C. 9624(a) on 2025-10-05 (7 years after 2018-10-05).
+    P.L. 119-37 div. A sec. 158 (enacted 2025-11-12) applied 9624(a) by substituting 2026-01-30; P.L. 119-60 sec. 8744 (2025-12-18)
+    set termination at 2031-12-31.
+  interpretation_flags:
+  - Status of DFC title II authorities between the 2025-10-05 termination and enactment of P.L. 119-37 on 2025-11-12 ('shall
+    be applied by substituting') needs legal review.
 - authority_id: buy_american_act
   title: Buy American Act (American materials required for public use)
   authority_type: domestic_preference
@@ -416,14 +422,18 @@ authorities:
   geographic_scope: domestic_only
   geographic_restrictions: Recipients may not engage in significant transactions expanding semiconductor capacity in foreign
     countries of concern (10-year clawback; 15 U.S.C. 4652(a)(6)).
-  funding_requirements: 'Mandatory appropriations to the CHIPS for America Fund: $19bn FY2022 and $5bn each FY2023-2026 for
-    sec. 9902, available until expended. FY2026 allocation per P.L. 119-74 div. A sec. 541.'
+  funding_requirements: 'Appropriated to the CHIPS for America Fund by P.L. 117-167 div. A sec. 102(a)(2): $19bn FY2022 and
+    $5bn each FY2023-2026 for sec. 9902, available until expended; up to $6bn of FY2022 sec. 9902 funds may cover the cost
+    of direct loans and guarantees with principal not exceeding $75bn (sec. 102(a)(2)(B)(i)). Sec. 102(e) exempts the Fund
+    from sequestration and sec. 102(f) keeps its budgetary effects off PAYGO scorecards and out of BBEDCA sec. 251 and Budget
+    Act sec. 302(a) estimates. Whether to classify the appropriation as mandatory is an open reviewer item (MAN-0009); the
+    repository account record 013-0520 is classed mandatory. FY2026 allocation per P.L. 119-74 div. A sec. 541.'
   reporting_oversight:
   - GAO reviews (15 U.S.C. 4652(c))
   - Quarterly balance reports to Appropriations (P.L. 119-74 div. A sec. 541(e))
   legal_status: in_force
   status_note: EO 14255 (2025-03-31) placed the CHIPS Program Office under the United States Investment Accelerator in Commerce.
-  as_of: '2026-12-13'
+  as_of: '2026-12-14'
   provenance:
     sources:
     - source_id: uscode_15_4652
@@ -435,7 +445,7 @@ authorities:
     - source_id: eo_14255
       location: sec. 3(b)
     effective_date: '2022-08-09'
-    date_accessed: '2026-12-13'
+    date_accessed: '2026-12-14'
     geography: United States (federal)
     verification_status: source_checked
     verified_by: ''
@@ -766,6 +776,12 @@ authorities:
     public_law: ch. 932, 64 Stat. 798
     date: '1950-09-08'
   amendments:
+  - public_law: P.L. 119-37
+    section: div. A secs. 106(3), 130
+    date: '2025-11-12'
+    legislation_id: hr5371-119
+    summary: 50 U.S.C. 4564(a) 'shall be applied by substituting' 2026-01-30 for 2025-09-30; enacted after the 2025-09-30
+      termination date had passed.
   - *id001
   - *id002
   - *id003
@@ -818,18 +834,22 @@ authorities:
   reporting_oversight:
   - Notice of shortfalls to Senate Banking and House Financial Services (4533(a)(6)).
   legal_status: in_force_amended
-  status_note: 'Sunset under 50 U.S.C. 4564(a): extended to 2026-09-30 by P.L. 119-60 sec. 8101, to 2026-12-11 by P.L. 119-103
-    sec. 2004, and to 2027-09-30 by H.R. 1520 (Further Continuing Appropriations ... and Extensions Act, 2027) div. E sec.
-    110, signed 2026-12-12. 2025-2026 presidential waivers/determinations include EO 14241 (2025-03-20; waiver under the EO
-    14156 energy emergency, delegation to SecDef and DFC CEO), memorandum of 2026-02-13 (waiver for defense supply chains),
-    PDs 2026-09 and 2026-10 (2026-04-20; energy infrastructure, grid equipment; to the Secretary of Energy) and PD 2027-01
-    (2026-10-22; petroleum; to the Secretary of War).'
+  status_note: 'Sunset under 50 U.S.C. 4564(a) (covers DPA Title I except sec. 104, Title III, and Title VII except secs.
+    707, 708 and 721): 2025-09-30, applied as 2026-01-30 by P.L. 119-37 div. A sec. 130 (enacted 2025-11-12), extended to
+    2026-09-30 by P.L. 119-60 sec. 8101, to 2026-12-11 by P.L. 119-103 sec. 2004, and to 2027-09-30 by H.R. 1520 (Further
+    Continuing Appropriations ... and Extensions Act, 2027) div. E sec. 110, signed 2026-12-12 (no public law number published
+    on GovInfo as of 2026-12-14). 2025-2026 presidential waivers/determinations include EO 14241 (2025-03-20; waiver under
+    the EO 14156 energy emergency, delegation to SecDef and DFC CEO), memorandum of 2026-02-13 (waiver for defense supply
+    chains), five sec. 303 determinations of 2026-04-20 addressed to the Secretary of Energy, each a 303(a)(5) determination
+    with a 303(a)(7) waiver of 303(a)(1)-(6) citing the EO 14156 emergency: PD 2026-08 coal supply chains and baseload generation
+    (91 FR 21927), PD 2026-09 large-scale energy infrastructure (91 FR 21929), PD 2026-10 grid infrastructure and equipment
+    (91 FR 21931), PD 2026-11 petroleum production, refining and logistics (91 FR 21933), PD 2026-12 natural gas and LNG (91
+    FR 21935); and PD 2027-01 (2026-10-22; petroleum; to the Secretary of War).'
   interpretation_flags:
-  - P.L. 119-103 set termination at 2026-12-11 and H.R. 1520 was signed 2026-12-12; whether DPA authorities lapsed for that
-    interval and the effect of 'striking the date' after expiry need legal review.
-  - Five PDs dated 2026-04-20 were published; only two (2026-09, 2026-10) were read. Coal, natural gas and petroleum PDs of
-    that date not reviewed.
-  as_of: '2026-12-13'
+  - 'The termination date passed before the next extension was enacted twice: 2025-09-30 (P.L. 119-37, enacted 2025-11-12,
+    ''shall be applied by substituting'') and 2026-12-11 (H.R. 1520, signed 2026-12-12, ''striking the date''). Whether DPA
+    authorities lapsed in those intervals, and the effect of each extension, need legal review.'
+  as_of: '2026-12-14'
   provenance:
     sources:
     - source_id: uscode_50_4533
@@ -856,13 +876,17 @@ authorities:
       location: PD 2027-01
     - source_id: billstatus_hr1520-119
       location: div. E sec. 110
+    - source_id: pl_119_37
+      location: div. A secs. 106(3), 130
     effective_date: '2026-12-12'
-    date_accessed: '2026-12-13'
+    date_accessed: '2026-12-14'
     geography: United States (federal)
     verification_status: source_checked
     verified_by: ''
     conflict: none
-    limitations: Lists only determinations read in this session; not a complete inventory of Title III determinations or awards.
+    limitations: Lists only determinations read; not a complete inventory of Title III determinations or awards. PDs 2026-08,
+      2026-11 and 2026-12 read on 2026-12-14 via Federal Register full text (FR docs 2026-08010, 2026-08016, 2026-08017; source
+      rows staged in _staging_v02/verify/sources.csv, not yet in the main register).
 - authority_id: dpa_title_vii
   title: 'Defense Production Act of 1950 Title VII: general provisions (incl. voluntary agreements, definitions, sunset)'
   authority_type: coordination_authority
@@ -1458,12 +1482,12 @@ authorities:
       prior obligations (12 U.S.C. 635f).
   reauthorization_required: true
   legal_status: in_force_phasing_out
-  status_note: 'As of 2026-12-13 no enacted reauthorization was found: the further CR signed 2026-12-12 (H.R. 1520) does not
-    mention the Bank, and no EXIM bill appears among enrolled bills on GovInfo through 2026-12-12. Press reports reauthorization
-    efforts pending.'
+  status_note: 'As of 2026-12-14 no enacted reauthorization was found: H.R. 1520 (signed 2026-12-12; EAH text) contains no
+    reference to the Bank, and the public laws published on GovInfo (through P.L. 119-143, checked 2026-12-14) include none
+    on the Bank by title. Press reports reauthorization efforts pending.'
   interpretation_flags:
   - Status after 2026-12-31 depends on legislation pending at the as_of date; re-check before publication.
-  as_of: '2026-12-13'
+  as_of: '2026-12-14'
   provenance:
     sources:
     - source_id: uscode_12_635f
@@ -1477,7 +1501,7 @@ authorities:
     - source_id: wh_hr1520_signed_2026_12_12
       location: White House statement
     effective_date: '2019-12-20'
-    date_accessed: '2026-12-13'
+    date_accessed: '2026-12-14'
     geography: United States (federal)
     verification_status: source_checked
     verified_by: ''
@@ -2976,9 +3000,10 @@ authorities:
     5 years (26 U.S.C. 6417(d)(1)(D)); transferable under 26 U.S.C. 6418 (not to specified foreign entities).
   expiration:
     date: '2033-12-31'
-    rule: Components other than critical minerals phase down to 75/50/25% for components sold in 2030/2031/2032 and 0 after
-      2032 (IRA phase-out, 45X(b)(3)(A)-(B)); applicable critical minerals (non-met coal) 75/50/25% for 2031/2032/2033 and
-      0 after 2033; wind energy components end after 2027; metallurgical coal ends after 2029.
+    rule: 'Eligible components other than critical minerals: 75/50/25 percent for components sold in 2030/2031/2032 and 0
+      after 2032 (45X(b)(3)(A)-(B), by sale year). Applicable critical minerals other than metallurgical coal: 75/50/25 percent
+      for minerals produced in 2031/2032/2033 and 0 after 2033 (by production year, P.L. 119-21 sec. 70514(b)). Wind energy
+      components: none produced and sold after 2027-12-31. Metallurgical coal: none produced after 2029-12-31.'
   reauthorization_required: false
   implementing_regulations:
   - 26 CFR 1.45X-1 to 1.45X-4 (T.D. final rule 89 FR 85798, 2024-10-28; predates P.L. 119-21)
@@ -2992,8 +3017,11 @@ authorities:
   - Application of the 65% domestic direct-material integrated-component test from taxable years beginning after 2026-12-31
     has no regulations yet.
   - Current consolidated text read via the LII mirror; confirm against OLRC text when uscode.house.gov section views are restored.
+  - P.L. 119-21 sec. 70514(a) rewrites 45X(d)(4) (sale of integrated components) and sec. 70514(c)(2) adds 'a new paragraph
+    (4)' to 45X(d) (prohibited foreign entity taxpayer bar), so the enrolled text yields two paragraphs numbered (4); the
+    codified designation of the PFE bar should be confirmed against OLRC.
   valid_from: '2022-08-16'
-  as_of: '2026-12-13'
+  as_of: '2026-12-14'
   history:
   - date: '2025-07-04'
     change: Integrated-component rule rewritten (65% domestic direct-material test, components sold in taxable years beginning
@@ -3016,14 +3044,14 @@ authorities:
     - source_id: agency_treasury_irs_notice_2026_15
       location: sec. 1
     effective_date: '2025-07-04'
-    date_accessed: '2026-12-13'
+    date_accessed: '2026-12-14'
     geography: United States (federal)
     verification_status: source_checked
     verified_by: ''
     conflict: none
     limitations: Current statutory text read via the LII mirror because uscode.house.gov section views failed on 2026-12-13;
-      OBBBA amendments confirmed against the enrolled text of P.L. 119-21. Pre-2022 amendment history taken from the U.S.
-      Code source-credit note, not re-read in the enrolled laws.
+      P.L. 119-21 sec. 70514-70515 and the IRA 45X(b)(3) phase-out re-read in the GovInfo enrolled-law XML on 2026-12-14.
+      Pre-2022 amendment history taken from the U.S. Code source-credit note, not re-read in the enrolled laws.
 - authority_id: irc_45y
   title: Clean electricity production credit
   authority_type: tax_provision
@@ -4402,8 +4430,9 @@ authorities:
   - Shortfall briefings (98h-5(f) as amended)
   - Disposal notifications to congressional defense committees (98d(b)(2))
   legal_status: in_force_amended
-  status_note: Day-to-day management by the Defense Logistics Agency Strategic Materials office (operational fact from knowledge).
-  as_of: '2026-12-13'
+  status_note: Day-to-day management by the Defense Logistics Agency Strategic Materials office is recorded in the institution
+    record (dla_sm); it is not established by the statutory sources cited here.
+  as_of: '2026-12-14'
   provenance:
     sources:
     - source_id: uscode_50_98e
@@ -4419,7 +4448,7 @@ authorities:
     - source_id: pl_119_60
       location: secs. 1411-1412
     effective_date: '2025-12-18'
-    date_accessed: '2026-12-13'
+    date_accessed: '2026-12-14'
     geography: United States (federal)
     verification_status: source_checked
     verified_by: ''
@@ -4673,17 +4702,16 @@ authorities:
   - 15 CFR part 705
   reauthorization_required: false
   legal_status: in_force_amended
-  status_note: 'Actions in force or proclaimed 2025-2026 include: autos and parts (Procl. 10908), copper (10962), timber and
-    lumber (10976, amended 11000), medium- and heavy-duty vehicles and buses (10984), processed critical minerals (11001),
-    semiconductors and SME (11002), pharmaceuticals (11020), aluminum, steel and copper restructured (11021, 11032, 11045),
-    commercial aircraft and engines (11040), polysilicon (11052), unmanned aircraft systems (11055), wind turbines (11074),
-    robotics and industrial machinery (11077). Proclamation 11001 (critical minerals) directs negotiations and imposes no
-    duty; Proclamation 11002 imposes an immediate 25 percent duty on a narrow set of advanced computing chips (with exemptions
-    such as U.S. data-centre use) and directs negotiations, with broader tariffs deferred. Other rates and exemptions not
-    read.'
+  status_note: 'Actions in force or proclaimed 2025-2026 include: aluminum (Procl. 10895) and steel (10896), both 2025-02-10;
+    aluminum and steel modified (10947, 2025-06-03); autos and parts (10908, amended 10925), copper (10962), timber and lumber
+    (10976, amended 11000), medium- and heavy-duty vehicles and buses (10984), processed critical minerals (11001), semiconductors
+    and SME (11002), pharmaceuticals (11020), aluminum, steel and copper restructured (11021, 11032, 11045), commercial aircraft
+    and engines (11040), polysilicon (11052), unmanned aircraft systems (11055), wind turbines (11074), robotics and industrial
+    machinery (11077). Proclamation 11001 (critical minerals) directs negotiations and imposes no duty; Proclamation 11002
+    imposes an immediate 25 percent duty on a narrow set of advanced computing chips (with exemptions such as U.S. data-centre
+    use) and directs negotiations, with broader tariffs deferred. Other rates and exemptions not read.'
   interpretation_flags:
-  - Rates and exemptions of the other listed proclamations not read; the 2025 steel and aluminum proclamations are not listed
-    individually.
+  - Rates, exemptions and current in-force status of the listed proclamations other than 11001 and 11002 not read.
   provenance:
     sources:
     - source_id: uscode_19_1862
@@ -4719,15 +4747,16 @@ authorities:
     - source_id: procl_11077
       location: FR metadata
     effective_date: '1962-10-11'
-    date_accessed: '2026-12-13'
+    date_accessed: '2026-12-14'
     geography: United States (federal)
     verification_status: source_checked
     verified_by: ''
     conflict: none
-    limitations: Proclamation list from Federal Register search (titles, numbers, dates) as of 2026-12-13; may be incomplete
-      (e.g. the 2025 steel and aluminum proclamations are not listed individually). Proclamation 11000 cited from its FR title
-      only.
-  as_of: '2026-12-13'
+    limitations: Proclamation list from the Federal Register API (presidential proclamations published since 2025-01-20 citing
+      the Trade Expansion Act; numbers, titles and signing dates re-checked 2026-12-14). Proclamations 10895, 10896, 10925
+      and 10947 are cited in text only (source rows staged, not yet in the main register). Proclamation 11000 cited from its
+      FR title only.
+  as_of: '2026-12-14'
 - authority_id: uflpa_2021
   title: Uyghur Forced Labor Prevention Act
   authority_type: trade_authority

@@ -30,15 +30,19 @@ _Senate Rule XXV, para. 1(e); S. Res. 445, 108th Congress, sec. 101(d)_
 ## Relevant sectors
 | Sector | Programs | Basis |
 |---|---|---|
-| batteries | 4 | inferred |
-| capital_mobilization | 2 | inferred |
+| advanced_manufacturing | 2 | inferred |
+| batteries | 7 | inferred |
+| capital_mobilization | 1 | inferred |
 | critical_minerals | 4 | inferred |
-| evs | 4 | inferred |
+| evs | 2 | inferred |
+| fossil | 1 | inferred |
+| geothermal | 2 | inferred |
 | grid_equipment | 3 | inferred |
-| industrial_infrastructure | 1 | inferred |
-| nuclear | 2 | inferred |
-| semiconductors | 2 | inferred |
-| solar | 2 | inferred |
+| hydrogen | 2 | inferred |
+| industrial_infrastructure | 2 | inferred |
+| nuclear | 3 | inferred |
+| semiconductors | 4 | inferred |
+| solar | 4 | inferred |
 | wind | 3 | inferred |
 
 ## Recent legislative activity (GovInfo BILLSTATUS, Atlas bill list)

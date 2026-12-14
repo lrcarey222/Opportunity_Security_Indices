@@ -12,8 +12,8 @@ _Senate Rule XXV, para. 1(f)_
 | capital_grant | 2 | chips_incentives_15usc4652 | inferred |
 | concessional_loan | 1 | chips_incentives_15usc4652 | inferred |
 | public_equity | 2 | chips_incentives_15usc4652 | inferred |
-| rd_grant_mission | 3 | chips_rd_15usc4656; nist_mfg_usa_15usc278s; nsf_tip_chips_science | formal_rule; inferred |
-| supplier_development_cluster | 3 | eda_tech_hubs_15usc3722a; nist_mep_15usc278k; nsf_tip_chips_science | formal_rule; inferred |
+| rd_grant_mission | 3 | chips_rd_15usc4656; nist_mfg_usa_15usc278s; nsf_tip_chips_science | formal_rule; reported_or_markup |
+| supplier_development_cluster | 3 | eda_tech_hubs_15usc3722a; nist_mep_15usc278k; nsf_tip_chips_science | formal_rule; reported_or_markup |
 
 ## Statutory authorities
 | Authority | Title | Basis | Citation |
@@ -21,9 +21,9 @@ _Senate Rule XXV, para. 1(f)_
 | chips_incentives_15usc4652 | Semiconductor incentives (CHIPS manufacturing financial assistance), sec. 9902 of the FY2021 NDAA | inferred | Senate Rule XXV, para. 1(f)(1)(15) |
 | chips_rd_15usc4656 | Department of Commerce semiconductor research and development (NSTC, NAPMP, Manufacturing USA institute, metrology), sec. 9906 of the FY2021 NDAA | formal_rule | Senate Rule XXV, para. 1(f)(1)(15) |
 | nsf_tip_chips_science | NSF Directorate for Technology, Innovation, and Partnerships (CHIPS and Science Act title III subtitle G), incl. Regional Innovation Engines | formal_rule | Senate Rule XXV, para. 1(f)(1)(15) |
-| nist_mfg_usa_15usc278s | Manufacturing USA (Revitalize American Manufacturing and Innovation Act) | inferred | Senate Rule XXV, para. 1(f)(1)(15),(17) |
-| nist_mep_15usc278k | Hollings Manufacturing Extension Partnership | inferred | Senate Rule XXV, para. 1(f)(1)(15),(17) |
-| eda_tech_hubs_15usc3722a | Regional Technology and Innovation Hub Program (Stevenson-Wydler Act sec. 28) | inferred | Senate Rule XXV, para. 1(f)(1)(15) |
+| nist_mfg_usa_15usc278s | Manufacturing USA (Revitalize American Manufacturing and Innovation Act) | reported_or_markup | Senate Rule XXV, para. 1(f)(1)(15),(17) |
+| nist_mep_15usc278k | Hollings Manufacturing Extension Partnership | reported_or_markup | Senate Rule XXV, para. 1(f)(1)(15),(17) |
+| eda_tech_hubs_15usc3722a | Regional Technology and Innovation Hub Program (Stevenson-Wydler Act sec. 28) | reported_or_markup | Senate Rule XXV, para. 1(f)(1)(15) |
 
 ## Executive institutions
 | Institution | Relationship | Basis |
@@ -46,15 +46,10 @@ _Senate Rule XXV, para. 1(f)_
 ## Relevant sectors
 | Sector | Programs | Basis |
 |---|---|---|
-| advanced_manufacturing | 2 | inferred |
-| batteries | 1 | inferred |
-| clusters | 2 | formal_rule; inferred |
-| critical_minerals | 2 | inferred |
-| evs | 1 | inferred |
-| grid_equipment | 1 | inferred |
-| research_testing | 2 | formal_rule; inferred |
+| advanced_manufacturing | 2 | reported_or_markup |
+| clusters | 2 | formal_rule; reported_or_markup |
+| research_testing | 1 | formal_rule |
 | semiconductors | 2 | formal_rule; inferred |
-| solar | 1 | inferred |
 
 ## Recent legislative activity (GovInfo BILLSTATUS, Atlas bill list)
 Referral and activity do not establish exclusive jurisdiction.

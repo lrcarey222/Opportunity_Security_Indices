@@ -12,7 +12,7 @@ _No records._
 ## Statutory authorities
 | Authority | Title | Basis | Citation |
 |---|---|---|---|
-| wioa_2014 | Workforce Innovation and Opportunity Act | inferred | House Rule X, cl. 1(e)(6),(15) |
+| wioa_2014 | Workforce Innovation and Opportunity Act | reported_or_markup | House Rule X, cl. 1(e)(6),(15) |
 
 ## Executive institutions
 | Institution | Relationship | Basis |

@@ -31,7 +31,7 @@ Executive department headed by the Secretary of the Interior (43 U.S.C. 1451). T
 ## Programs and roles
 | Program | Name | Role | Implementation status | Verification |
 |---|---|---|---|---|
-| US-FED-ENERGY-PERMITTING | Federal energy permitting measures (IRA environmental review funds, renewables-on-public-lands MOU, BLM renewable programme) | administrator | unknown | ai_extracted |
+| US-FED-ENERGY-PERMITTING | Federal energy permitting measures (IRA environmental review funds, renewables-on-public-lands MOU, BLM renewable programme) | administrator | active | ai_extracted |
 | US-MINERALS-PERMITTING | Critical-minerals permitting acceleration (EO 14241, IIJA permitting provisions, mining reform working group) | administrator | active | ai_extracted |
 | US-WIND-FEDERAL-RESTRICTIONS | 2025 federal restrictions on wind leasing and permitting | administrator | active | ai_extracted |
 | US-FOSSIL-LEASING-ROYALTY | Federal oil, gas and coal leasing mandates and royalty changes (P.L. 119-21 Title V) | administrator | active | source_checked |
@@ -57,20 +57,18 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-FOSSIL-LEASING-ROYALTY | outlaid | $221.1m | TRUE |
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 1 | US-MINERALS-PERMITTING | ips_mapping |
-| critical_minerals | 1 | US-MINERALS-PERMITTING | ips_mapping |
-| evs | 1 | US-MINERALS-PERMITTING | ips_mapping |
-| fossil | 2 | US-FOSSIL-LEASING-ROYALTY; US-IIJA-AML | ips_mapping |
-| geothermal | 2 | US-FED-ENERGY-PERMITTING; US-FOSSIL-LEASING-ROYALTY | ips_mapping |
-| grid_equipment | 2 | US-FED-ENERGY-PERMITTING; US-MINERALS-PERMITTING | ips_mapping |
-| industrial_infrastructure | 1 | US-FED-ENERGY-PERMITTING | ips_mapping |
-| nuclear | 1 | US-MINERALS-PERMITTING | ips_mapping |
-| solar | 1 | US-FED-ENERGY-PERMITTING | ips_mapping |
-| wind | 2 | US-FED-ENERGY-PERMITTING; US-MINERALS-PERMITTING | ips_mapping |
+| critical_minerals | 1 | US-MINERALS-PERMITTING | explicit_targeting; formal_eligibility |
+| fossil | 2 | US-FOSSIL-LEASING-ROYALTY; US-IIJA-AML | explicit_targeting; formal_eligibility |
+| geothermal | 2 | US-FED-ENERGY-PERMITTING; US-FOSSIL-LEASING-ROYALTY | explicit_targeting; formal_eligibility |
+| grid_equipment | 1 | US-FED-ENERGY-PERMITTING | formal_eligibility |
+| industrial_infrastructure | 1 | US-FED-ENERGY-PERMITTING | formal_eligibility |
+| nuclear | 1 | US-MINERALS-PERMITTING | explicit_targeting |
+| solar | 1 | US-FED-ENERGY-PERMITTING | formal_eligibility |
+| wind | 2 | US-FED-ENERGY-PERMITTING; US-WIND-FEDERAL-RESTRICTIONS | explicit_targeting; formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

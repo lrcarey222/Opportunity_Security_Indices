@@ -36,7 +36,7 @@ ia_evidence_block <- function(ev, findings, max_rows = 25) {
               c("Theme", "Evidence class", "Ref", "Study", "What it documents"), max_rows)
 }
 
-ia_institution_profile <- function(id, comp, views, fiscal, findings) {
+ia_institution_profile <- function(id, comp, views, fiscal, findings, fin_pos = NULL) {
   I <- comp$registries$institutions; xw <- comp$xw
   r <- I[I$institution_id == id, ]
   if (!nrow(r)) return(NULL)
@@ -83,8 +83,15 @@ ia_institution_profile <- function(id, comp, views, fiscal, findings) {
            paste0("- **Financial authorities.** ", ia_md_escape(ifelse(is.na(g("financial_authorities")), "not recorded", g("financial_authorities"))), "\n"),
            "\nFY2025 amounts attributed by the NEIS federal spending tracker to programs this institution administers or finances (measures are not additive; `shared` rows also appear under other programs):\n\n",
            ia_md_table(fin, c("program_id", "fiscal_measure", "amount", "shared"), c("Program", "Measure", "Amount", "Shared")))
+  if (!is.null(fin_pos) && nrow(fin_pos) && any(fin_pos$institution_id == id)) {
+    fp <- fin_pos[fin_pos$institution_id == id, ]
+    fp$amount <- ia_fmt_usd(fp$amount_usd); fp$measure_l <- gsub("_", " ", fp$measure)
+    out <- c(out, "\n### Financial position (measures are not additive)\n",
+             ia_md_table(fp, c("measure_l", "program_or_authority", "amount", "as_of", "basis", "source_id"),
+                         c("Measure", "Program or authority", "Amount", "As of", "Basis", "Source")))
+  }
   is <- views$institution_x_sector[views$institution_x_sector$institution_id == id, ]
-  out <- c(out, "\n## Sector coverage\n", "Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.\n\n",
+  out <- c(out, "\n## Sector coverage\n", "Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.\n\n",
            ia_md_table(is, c("sector", "n_programs", "program_ids", "bases"), c("Sector", "Programs", "Program ids", "Basis")))
   ci <- xw$committee_institution[xw$committee_institution$institution_id == id, ]
   if (nrow(ci)) ci$committee <- comp$registries$committees$name[match(ci$committee_id, comp$registries$committees$committee_id)]
@@ -123,7 +130,7 @@ ia_sector_profile <- function(profile_id, comp, views, fiscal, observed, finding
     a <- sort(table(d$actor_id), decreasing = TRUE)
     sprintf("- **%s**: %s", s, paste(sprintf("%s (%d)", names(a), as.integer(a)), collapse = ", "))
   }, "")
-  out <- c(out, "## Supply chain and institutions\n", "Institutions with a delivery role (administrator, allocator, financier, purchaser, regulator, policymaker) in programs mapped to each stage; number of programs in brackets. Mapping bases mix formal eligibility, stated targeting and IPS analyst mappings.\n\n",
+  out <- c(out, "## Supply chain and institutions\n", "Institutions with a delivery role (administrator, allocator, financier, purchaser, regulator, policymaker) in programs mapped to each stage; number of programs in brackets. Mapping bases are independently sourced (formal eligibility, explicit targeting, observed use, indirect or potential support).\n\n",
            paste(diag, collapse = "\n"), "\n\n")
   pi <- xw$program_instrument[xw$program_instrument$program_id %in% progs, ]
   it <- if (nrow(pi)) ia_agg(program_id ~ instrument_id, data = pi, FUN = ia_collapse) else data.frame()
@@ -160,9 +167,11 @@ ia_sector_profile <- function(profile_id, comp, views, fiscal, observed, finding
            ia_md_table(ar_s, intersect(c("arrangement_id", "name", "partners", "status"), names(ar_s)), intersect(c("Id", "Arrangement", "Partners", "Status"), c("Id", "Arrangement", "Partners", "Status")[c("arrangement_id", "name", "partners", "status") %in% names(ar_s)])))
   ev <- xw$program_evidence[xw$program_evidence$program_id %in% progs, ]
   out <- c(out, "\n## Evidence Base\n", ia_evidence_block(ev, findings, 30))
-  n_ips <- sum(cells$basis == "ips_mapping"); n_all <- nrow(cells)
-  out <- c(out, "\n## Data limitations\n",
-           sprintf("- %d program-cell rows; %d (%.0f%%) are IPS analyst mappings (pilot_unreviewed), the rest formal eligibility or stated targeting from Atlas research.\n", n_all, n_ips, 100 * n_ips / max(n_all, 1)),
+  nb <- function(bs) length(unique(cells$program_id[cells$basis %in% bs]))
+  ips_n <- if (!is.null(comp$ips_sector_rows)) { e <- ia_explode_sectors(comp$ips_sector_rows, S); length(unique(e$program_id[e$sector %in% sids])) } else 0
+  out <- c(out, "\n## Coverage bases and data limitations\n",
+           sprintf("- Programs by basis: %d formal eligibility or explicit targeting, %d observed use, %d indirect enabling or potential applicability (independently sourced). For comparison, %d programs map to the sector in the NEIS Industrial Policy Strength inventory (analyst mappings, not counted as coverage).\n",
+                   nb(IA_BASIS_GROUPS$formal_targeting), nb(IA_BASIS_GROUPS$observed), nb(IA_BASIS_GROUPS$indirect_potential), ips_n),
            "- Broad eligibility is not evidence of active sectoral support; observed use is limited to programs the federal spending tracker links (account lines and DOE/EXIM/USDA/DOT/EPA award pulls).\n",
            "- State programs are recorded at a general level only.\n",
            sprintf("- %s\n", ia_verification_line(P$verification_status[P$program_id %in% progs])))

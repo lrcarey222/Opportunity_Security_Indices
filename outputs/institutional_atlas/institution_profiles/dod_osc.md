@@ -1,6 +1,6 @@
 # Office of Strategic Capital (OSC)
 `dod_osc` | sub_agency_office | economic_national_security | status: **active** | parent: dod
-> P.L. 119-60 (2025-12-18) amended 149 (debt collection, acceptance of services, presumption of compliance). Senate-reported FY2027 NDAA (S. 4784) would add equity authority for batteries and critical minerals; not enacted (per CRS).
+> Making conditional commitments in 2026; FY2027 Budget proposes a $20bn mandatory expansion. No awards under TAS 097-0362 appear in USAspending award data for FY2025-26 (award-count query 2026-12-14), so loan-level reporting cannot be checked there.
 ## Mandate
 10 U.S.C. 149 (added by P.L. 118-31 sec. 903) establishes OSC in the Office of the Secretary of Defense to develop capital investment strategies and make eligible investments in critical technologies and assets. Sec. 149(e) authorises a pilot capital assistance program of loans, loan guarantees and technical assistance, only to the extent provided in appropriations Acts.
 
@@ -40,14 +40,29 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 
 _No records._
 
+### Financial position (measures are not additive)
+| Measure | Program or authority | Amount | As of | Basis | Source |
+|---|---|---|---|---|---|
+| statutory ceiling | P.L. 119-21 sec. 20005(b) capital assistance principal ceiling | $100.00bn | 2025-07-04 | statute | pl_119_21 |
+| annual appropriation | Defense Strategic Capital Credit Program (097-0362), mandatory | $1.50bn | 2025-09-30 | budget appendix | omb_appx_fy2027_dod |
+| annual appropriation | Defense Strategic Capital Credit Program, discretionary | $98.0m | 2026 | budget appendix | omb_appx_fy2027_dod |
+| budget request | Defense Strategic Capital Credit Program legislative proposal (mandatory) | $20.00bn | 2026 | budget appendix | omb_appx_fy2027_dod |
+| available funding | 097-0362 unobligated balance | $1.67bn | 2025-09-30 | budget appendix | omb_appx_fy2027_dod |
+| historical deployment | OSC direct loan levels | $150.0m | 2025-09-30 | budget appendix | omb_appx_fy2027_dod |
+
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| critical_minerals | 3 | US-DOD-MP-PRICE-FLOOR; US-DOD-OSC-LOANS; US-REE-MAGNET-FINANCE | formal_eligibility; ips_mapping |
-| evs | 2 | US-DOD-MP-PRICE-FLOOR; US-REE-MAGNET-FINANCE | ips_mapping |
-| wind | 2 | US-DOD-MP-PRICE-FLOOR; US-REE-MAGNET-FINANCE | ips_mapping |
+| advanced_manufacturing | 1 | US-DOD-OSC-LOANS | formal_eligibility |
+| batteries | 1 | US-DOD-OSC-LOANS | formal_eligibility |
+| critical_minerals | 1 | US-DOD-OSC-LOANS | formal_eligibility |
+| evs | 1 | US-REE-MAGNET-FINANCE | explicit_targeting |
+| hydrogen | 1 | US-DOD-OSC-LOANS | formal_eligibility |
+| nuclear | 1 | US-DOD-OSC-LOANS | formal_eligibility |
+| semiconductors | 1 | US-DOD-OSC-LOANS | formal_eligibility |
+| solar | 1 | US-DOD-OSC-LOANS | formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |
@@ -67,7 +82,7 @@ Audit findings are descriptive; they are not causal estimates of effectiveness.
 _No linked Evidence Base records._
 
 ## Sources
-uscode_10_149; pl_119_21; crs_if13215; agency_dod_osc_home
+uscode_10_149; pl_119_21; crs_if13215; agency_dod_osc_home; omb_appx_fy2027_dod; pl_119_21; crs_if13215; usaspending_api_agencies_2026_12_14
 
 Verification: 0 AI-extracted, 1 source-checked, 0 researcher-verified.
 

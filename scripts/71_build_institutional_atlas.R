@@ -76,6 +76,13 @@ fp <- digest_fp <- ia_views_fingerprint(views)
 writeLines(sprintf("%s  views fingerprint (length %d)", if (requireNamespace("digest", quietly = TRUE)) digest::digest(fp, "md5", serialize = FALSE) else nchar(fp), nchar(fp)),
            file.path(out, "views_fingerprint.txt"))
 
+# ---- v0.2 tables: IPS comparison, before/after coverage, status, snapshots, finance, congressional layers ----
+legis_cmte <- comp$xw$legislation_committee
+if (!nrow(legis_cmte) && !is.null(inp$congress$bill_committees)) legis_cmte <- inp$congress$bill_committees
+v02 <- ia_v02_tables(comp, inp, legis_cmte)
+for (n in names(v02)) ia_write_csv(v02[[n]], file.path(out, "tables", paste0("v02_", n, ".csv")))
+cat(sprintf("v0.2 tables: %s\n", paste(sprintf("%s %d", names(v02), vapply(v02, NROW, 1L)), collapse = ", ")))
+
 # ---- queries ----
 queries <- list()
 for (q in names(IA_QUERY_PRESETS)) {
@@ -86,10 +93,8 @@ for (q in names(IA_QUERY_PRESETS)) {
 }
 
 # ---- profiles ----
-legis_cmte <- comp$xw$legislation_committee
-if (!nrow(legis_cmte) && !is.null(inp$congress$bill_committees)) legis_cmte <- inp$congress$bill_committees
 for (id in comp$registries$institutions$institution_id) {
-  md <- ia_institution_profile(id, comp, views, fiscal, ev$findings)
+  md <- ia_institution_profile(id, comp, views, fiscal, ev$findings, v02$financial_positions)
   if (!is.null(md)) writeLines(md, file.path(out, "institution_profiles", paste0(id, ".md")), useBytes = TRUE)
 }
 for (pid in unique(stats::na.omit(comp$sectors$profile_id))) {

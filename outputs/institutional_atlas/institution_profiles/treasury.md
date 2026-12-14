@@ -62,12 +62,13 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 _No records._
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
 | batteries | 1 | US-EXIM-CTEP | formal_eligibility |
-| semiconductors | 2 | US-EXIM-CTEP; US-OUTBOUND-INVESTMENT | formal_eligibility; stated_targeting |
+| geothermal | 1 | US-EXIM-CTEP | formal_eligibility |
+| semiconductors | 2 | US-EXIM-CTEP; US-OUTBOUND-INVESTMENT | explicit_targeting; formal_eligibility |
 | solar | 1 | US-EXIM-CTEP | formal_eligibility |
 | wind | 1 | US-EXIM-CTEP | formal_eligibility |
 

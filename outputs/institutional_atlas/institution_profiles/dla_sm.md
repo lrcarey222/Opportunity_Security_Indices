@@ -38,12 +38,11 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 _No records._
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| critical_minerals | 2 | US-DLA-GOES-CONTRACT; US-NDS-ACQUISITIONS | formal_eligibility; ips_mapping |
-| grid_equipment | 1 | US-DLA-GOES-CONTRACT | ips_mapping |
+| critical_minerals | 1 | US-NDS-ACQUISITIONS | explicit_targeting; formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

@@ -31,7 +31,7 @@ Administers export controls for the Secretary of Commerce under the Export Contr
 ## Programs and roles
 | Program | Name | Role | Implementation status | Verification |
 |---|---|---|---|---|
-| US-BIS-BLACKMASS-EXPORTS | DPAS directive allocation order on black mass and tungsten waste and scrap | regulator | unknown | source_checked |
+| US-BIS-BLACKMASS-EXPORTS | DPAS directive allocation order on black mass and tungsten waste and scrap | regulator | active | source_checked |
 | US-BIS-EAR-CONTROLS | Export Administration Regulations controls administered by BIS | regulator | active | source_checked |
 | US-232-ALUMINIUM | Section 232 aluminium tariffs and aluminium import licensing | administrator | active | ai_extracted |
 | US-232-COPPER | Section 232 copper tariffs | administrator | active | ai_extracted |
@@ -48,17 +48,19 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 _No records._
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 2 | US-232-ALUMINIUM; US-BIS-BLACKMASS-EXPORTS | ips_mapping |
-| critical_minerals | 4 | US-232-ALUMINIUM; US-232-COPPER; US-232-POLYSILICON; US-BIS-BLACKMASS-EXPORTS | ips_mapping |
-| evs | 2 | US-AUTO-232; US-BIS-BLACKMASS-EXPORTS | ips_mapping |
-| grid_equipment | 2 | US-232-ALUMINIUM; US-232-COPPER | ips_mapping |
-| power_electronics | 2 | US-232-COPPER; US-232-POLYSILICON | ips_mapping |
-| semiconductors | 1 | US-BIS-EAR-CONTROLS | stated_targeting |
-| solar | 1 | US-232-POLYSILICON | ips_mapping |
+| advanced_manufacturing | 1 | US-232-PROGRAM | formal_eligibility |
+| batteries | 3 | US-232-ALUMINIUM; US-AUTO-232; US-BIS-BLACKMASS-EXPORTS | explicit_targeting; formal_eligibility |
+| critical_minerals | 3 | US-232-ALUMINIUM; US-232-POLYSILICON; US-232-PROGRAM | explicit_targeting; formal_eligibility |
+| evs | 3 | US-232-PROGRAM; US-AUTO-232; US-BIS-BLACKMASS-EXPORTS | explicit_targeting; formal_eligibility |
+| grid_equipment | 3 | US-232-ALUMINIUM; US-232-COPPER; US-232-PROGRAM | formal_eligibility |
+| power_electronics | 4 | US-232-ALUMINIUM; US-232-COPPER; US-232-POLYSILICON; US-232-PROGRAM | formal_eligibility |
+| semiconductors | 3 | US-232-POLYSILICON; US-232-PROGRAM; US-BIS-EAR-CONTROLS | explicit_targeting; formal_eligibility |
+| solar | 2 | US-232-POLYSILICON; US-232-PROGRAM | formal_eligibility |
+| wind | 1 | US-232-PROGRAM | explicit_targeting |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

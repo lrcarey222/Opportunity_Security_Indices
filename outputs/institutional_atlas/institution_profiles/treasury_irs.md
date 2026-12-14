@@ -57,8 +57,8 @@ Administration and enforcement of the Internal Revenue Code is performed by or u
 | US-FEOC-SOLAR | Prohibited-foreign-entity rules for solar components (45X) and solar facilities (45Y/48E) | administrator | active | ai_extracted |
 | US-OBBBA-AUTO-LOAN-INTEREST | Deduction for qualified passenger vehicle loan interest (IRC 163(h)(4)) | administrator | active | ai_extracted |
 | US-FOSSIL-TAX-PREFERENCES | Oil and gas tax preferences (IRC 263(c), 613A, 7704(d)) | administrator | active | ai_extracted |
-| US-48C-ALLOCATIONS | Qualifying advanced energy project credit (IRC 48C(e)) allocation program | administrator | active_legacy_only | ai_extracted |
-| US-48C-ALLOCATIONS | Qualifying advanced energy project credit (IRC 48C(e)) allocation program | allocator | active_legacy_only | source_checked |
+| US-48C-ALLOCATIONS | Qualifying advanced energy project credit (IRC 48C(e)) allocation program | administrator | funding_exhausted | ai_extracted |
+| US-48C-ALLOCATIONS | Qualifying advanced energy project credit (IRC 48C(e)) allocation program | allocator | funding_exhausted | source_checked |
 
 ## Financial resources and authorities
 - **Budget resources (registry).** not recorded
@@ -106,20 +106,23 @@ FY2025 amounts attributed by the NEIS federal spending tracker to programs this 
 | US-IRC-6417-6418 | outlaid | $1.88bn | TRUE |
 
 ## Sector coverage
-Formal eligibility, stated targeting and IPS mappings; observed use is reported separately in the sector profiles.
+Formal eligibility and explicit targeting, independently sourced; observed use and indirect support are reported in the sector profiles.
 
 | Sector | Programs | Program ids | Basis |
 |---|---|---|---|
-| batteries | 5 | US-48C-ALLOCATIONS; US-FEOC-45X-BATT; US-IRC-30D; US-IRC-45X; US-IRC-48E | formal_eligibility; ips_mapping |
-| critical_minerals | 5 | US-48C-ALLOCATIONS; US-FEOC-45X-BATT; US-FEOC-SOLAR; US-IRC-30D; US-IRC-45X | formal_eligibility; ips_mapping |
-| evs | 7 | US-48C-ALLOCATIONS; US-FEOC-45X-BATT; US-IRC-30C; US-IRC-30D; US-IRC-45W; US-IRC-45X; US-OBBBA-AUTO-LOAN-INTEREST | formal_eligibility; ips_mapping |
-| grid_equipment | 1 | US-48C-ALLOCATIONS | ips_mapping |
-| hydrogen | 1 | US-IRC-30C | formal_eligibility |
-| nuclear | 3 | US-45U-NUCLEAR; US-48C-ALLOCATIONS; US-IRC-48E | ips_mapping |
-| power_electronics | 4 | US-48C-ALLOCATIONS; US-FEOC-SOLAR; US-IRC-45X; US-IRC-48E | ips_mapping |
+| advanced_manufacturing | 2 | US-45Q; US-48C-ALLOCATIONS | formal_eligibility |
+| batteries | 5 | US-48C-ALLOCATIONS; US-FEOC-45X-BATT; US-IRC-30D; US-IRC-45X; US-IRC-48E | formal_eligibility |
+| critical_minerals | 5 | US-48C-ALLOCATIONS; US-FEOC-45X-BATT; US-FEOC-SOLAR; US-IRC-30D; US-IRC-45X | formal_eligibility |
+| evs | 5 | US-48C-ALLOCATIONS; US-IRC-30C; US-IRC-30D; US-IRC-45W; US-IRC-45X | formal_eligibility |
+| fossil | 3 | US-45Q; US-FOSSIL-TAX-PREFERENCES; US-IRC-45X | formal_eligibility |
+| geothermal | 3 | US-48C-ALLOCATIONS; US-FOSSIL-TAX-PREFERENCES; US-IRC-48E | formal_eligibility |
+| grid_equipment | 2 | US-48C-ALLOCATIONS; US-IRC-45X | formal_eligibility |
+| hydrogen | 5 | US-45V; US-48C-ALLOCATIONS; US-FOSSIL-TAX-PREFERENCES; US-IRC-30C; US-IRC-45W | formal_eligibility |
+| nuclear | 3 | US-45U-NUCLEAR; US-FOSSIL-TAX-PREFERENCES; US-IRC-48E | formal_eligibility |
+| power_electronics | 3 | US-48C-ALLOCATIONS; US-FEOC-SOLAR; US-IRC-45X | formal_eligibility |
 | semiconductors | 1 | US-IRC-48D | formal_eligibility |
-| solar | 3 | US-FEOC-SOLAR; US-IRC-45X; US-IRC-48E | ips_mapping |
-| wind | 3 | US-48C-ALLOCATIONS; US-IRC-45X; US-IRC-48E | ips_mapping |
+| solar | 4 | US-48C-ALLOCATIONS; US-FEOC-SOLAR; US-IRC-45X; US-IRC-48E | formal_eligibility |
+| wind | 3 | US-48C-ALLOCATIONS; US-IRC-45X; US-IRC-48E | formal_eligibility |
 
 ## Congressional jurisdiction
 | Committee | Name | Relationship | Basis |

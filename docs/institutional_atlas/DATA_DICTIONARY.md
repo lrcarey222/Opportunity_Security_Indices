@@ -1,6 +1,6 @@
 # US Industrial Policy Institutional Atlas: data dictionary
 
-Status: v0.1.0 (2026-12-13). AI-provisional: no record is researcher-verified yet.
+Status: v0.2 (2026-12-14). AI-provisional: no record is researcher-verified yet.
 Vocabularies are in `config/institutional_atlas/vocab.yml`; every enumerated value below must be one of them.
 
 The Atlas is a set of **registries** (YAML, one list per file) joined by **crosswalks** (CSV, one relationship per row).
@@ -85,6 +85,8 @@ Committee records are keyed by `(committee_id, congress)`; a new Congress adds n
 | status_note | | |
 | valid_from, valid_to, as_of | | |
 | history | | change log |
+| financial_position | | list of `{measure (vocab financial_position_measures), program_or_authority, amount_usd, as_of, period, basis, source_id, location, note}`; measures are never added |
+| eligibility_restrictions | | list of text |
 | external_ids | | `{pam_code, partnership_abbr, fedspend_toptier, usaspending_agency, ips_owner_strings: [..]}` |
 | provenance | yes | 1.1 |
 
@@ -150,6 +152,7 @@ The primary analytical unit. One record per program, intervention or standing st
 | status_note | | |
 | effective_date, expiration_date | | |
 | award_information | | text (counts, notable awards, data source) |
+| snapshots | | list of three `{date (2021-01-01, 2024-01-01, 2026-12-13), status, change (vocab snapshot_changes), note, source_id, location}` |
 | valid_from, valid_to, as_of, history | | |
 | provenance | yes | |
 
@@ -206,7 +209,8 @@ All end with the provenance columns of 1.2.
 | institution_program_role.csv | `actor_id, actor_type` (institution / committee), `program_id, role` (vocab `roles`), `role_detail` |
 | program_authority.csv | `program_id, authority_id, relation` (establishes / funds / governs / amends / conditions / terminates) |
 | program_instrument.csv | `program_id, instrument_id, primacy` (primary / secondary), `financial_form` |
-| program_sector_node.csv | `program_id, tech, stage, sector_id, node_id, coverage_type` (vocab), `basis` (vocab `coverage_bases`), `reach` (direct / indirect) |
+| program_sector_node.csv | `program_id, tech, stage, sector_id, node_id, coverage_type` (vocab), `basis` (one of the five v0.2 bases: formal_eligibility, explicit_targeting, observed_use, indirect_enabling, potential_applicability), `reach`, `conditions` (eligibility that varies by product, stage, recipient, geography or date), `valid_from`, `valid_to`. Horizontal programs: one row with tech `All`, coverage_type horizontal |
+| ips_mapping_review.csv | `program_id, ips_policy_id, tech, stage, ips_reach, verdict` (vocab `ips_review_verdicts`), `atlas_basis, note`: one row per inherited IPS mapping reviewed against independent evidence |
 | program_budget_account.csv | `program_id, account_id, map_id, relation` (funds / credit_program / financing_account / tax_refund / admin), `note` |
 | authority_committee.csv | `authority_id, committee_id, congress, jurisdiction_basis` (vocab), `rule_citation` |
 | committee_institution.csv | `committee_id, congress, institution_id, relationship` (authorizing / appropriations / oversight), `rule_citation` |
@@ -230,3 +234,15 @@ All end with the provenance columns of 1.2.
 records and every `ai_extracted` benchmark record: `queue_id, priority (1 high … 3), record_type, record_id, field,
 issue, question_for_reviewer, suggested_reviewer (legal / congressional / fiscal / subject), status`.
 `manual_items.csv` holds reviewer-authored items and answers (never overwritten by the build).
+
+## 6. v0.2 additions
+
+* **Coverage bases.** Only the five bases above count as Atlas sector coverage. Inherited NEIS Industrial Policy Strength
+  mappings (records.yml, or crosswalk rows with basis `ips_mapping`) are kept for comparison in `ips_sector_rows` and
+  `outputs/institutional_atlas/tables/v02_ips_comparison.csv`; they are never counted.
+* **Baselines.** `data/institutional_atlas/baselines/` freezes v0.1 sector rows and program statuses for the before/after tables.
+* **v0.2 output tables** (`outputs/institutional_atlas/tables/v02_*.csv`): `ips_comparison`, `coverage_before_after`,
+  `cell_changes`, `status_changes`, `snapshots`, `financial_positions`, `congress_function_layers`
+  (committee x policy function x layer: formal jurisdiction, inferred jurisdiction, appropriations, oversight, legislative
+  activity) and `congress_sector_layers`. Views `coverage_<group>_cells` and `coverage_<group>_institution_sector` give the
+  three coverage matrices (formal and targeting; observed; indirect and potential).

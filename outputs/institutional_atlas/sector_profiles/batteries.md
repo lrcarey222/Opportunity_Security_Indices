@@ -2,53 +2,49 @@
 Sector ids: batteries. Technologies and stages from `config/institutional_atlas/sectors.csv` (reused from the partnership sectors).
 
 ## Supply chain and institutions
-Institutions with a delivery role (administrator, allocator, financier, purchaser, regulator, policymaker) in programs mapped to each stage; number of programs in brackets. Mapping bases mix formal eligibility, stated targeting and IPS analyst mappings.
+Institutions with a delivery role (administrator, allocator, financier, purchaser, regulator, policymaker) in programs mapped to each stage; number of programs in brackets. Mapping bases are independently sourced (formal eligibility, explicit targeting, observed use, indirect or potential support).
 
-- **Extraction**: dod (2), cbp (1), doc_chips (1), dod_dpa_t3 (1), dod_ibp (1), doe_eere (1), doe_lpo (1), doi (1), exim (1), ustr (1)
-- **Refining**: cbp (3), doe_eere (3), treasury_irs (3), treasury_otp (3), doc_ita (2), doe (2), exim (2), usitc (2), doc_bis (1), dod (1), dod_dpa_t3 (1), dod_ibp (1), doe_lpo (1), doe_mesc (1), state_economic_development_agencies (1)
-- **Components**: treasury_irs (3), treasury_otp (3), doe_eere (2), cbp (1), dod (1), doe (1), doe_lpo (1), doe_mesc (1), doe_oe (1), state_economic_development_agencies (1), ustr (1)
-- **Assembly**: doe_eere (3), treasury_irs (3), treasury_otp (3), cbp (1), dod (1), doe (1), doe_lpo (1), doe_oe (1), state_economic_development_agencies (1), ustr (1)
-- **Deployment**: doe_oe (2), usda_rus (2), dod_dpa_t3 (1), doe (1), doe_lpo (1), ferc (1), state_utility_commissions (1), treasury_irs (1), treasury_otp (1)
-- **Recovery**: doc_bis (1), doe_eere (1), doe_lpo (1)
-- **All**: doe_eere (1), exim (1), treasury (1)
+- **Extraction**: cbp (2), ustr (2), dod (1), dod_dpa_t3 (1), dod_ibp (1), doe (1), doe_lpo (1), treasury_irs (1), treasury_otp (1)
+- **Refining**: treasury_irs (4), treasury_otp (4), doe_eere (3), cbp (2), doe (2), doc_ita (1), dod (1), dod_dpa_t3 (1), dod_ibp (1), doe_lpo (1), usitc (1)
+- **Components**: treasury_irs (5), treasury_otp (5), cbp (4), doe_eere (3), doe (2), doe_lpo (2), arc (1), doc_bis (1), doc_ita (1), dod (1), doe_oe (1), state_economic_development_agencies (1), usitc (1), ustr (1)
+- **Assembly**: treasury_irs (3), treasury_otp (3), cbp (2), doe (2), doe_eere (2), doe_lpo (2), doc_bis (1), dod (1), exim (1), ustr (1)
+- **Deployment**: doe_lpo (2), treasury_irs (2), treasury_otp (2), usda_rus (2), doe (1), doe_ceser (1), doe_oe (1), ferc (1), omb (1), state_utility_commissions (1)
+- **Recovery**: doe_eere (2), treasury_irs (2), treasury_otp (2), doc_bis (1), doe (1)
+- **All**: doe_eere (3), exim (2), dod_osc (1), doe (1), doe_mesc (1), nsf_tip (1), treasury (1), treasury_irs (1), treasury_otp (1)
 
 ## Policy instruments
 | Instrument | Programs |
 |---|---|
-| capital_grant | US-BIL-BATTERY-GRANTS; US-CA-SGIP; US-DOE-2026-BATTERY-MATERIALS-GRANTS; US-DOE-MFG-GRANTS-OTHER; US-DOE-OFFICE-CRITICAL-MINERALS; US-DPA-T3-MATERIALS; US-RURAL-TRIBAL-ENERGY-FINANCE; US-RUS-NEW-ERA; US-STATE-BATTERY-INCENTIVES |
-| concessional_loan | US-DOE-LOANS-BATT; US-EXIM-SCRI; US-RURAL-TRIBAL-ENERGY-FINANCE; US-RUS-NEW-ERA |
-| demonstration_funding | US-BIL-BATTERY-GRANTS; US-DOE-GRID-RDD; US-DOE-STORAGE-RDD |
+| capital_grant | US-BIL-BATTERY-GRANTS; US-CA-SGIP; US-DOE-2026-BATTERY-MATERIALS-GRANTS; US-DOE-MFG-GRANTS-OTHER; US-DOE-OFFICE-CRITICAL-MINERALS; US-DPA-T3-MATERIALS; US-IRA-DPA-30001; US-RURAL-TRIBAL-ENERGY-FINANCE; US-RUS-NEW-ERA; US-STATE-BATTERY-INCENTIVES |
+| concessional_loan | US-DOD-OSC-LOANS; US-DOE-ATVM; US-DOE-LOANS-BATT; US-EXIM-SCRI; US-RURAL-TRIBAL-ENERGY-FINANCE; US-RUS-NEW-ERA |
+| demonstration_funding | US-BIL-BATTERY-GRANTS; US-DOE-STORAGE-RDD |
 | domestic_content_rule | US-FEOC-45X-BATT; US-IRC-30D; US-IRC-48E; US-NDAA-FY26-BATTERY-FEOC |
-| export_finance_promotion | US-EXIM-CTEP |
+| export_finance_promotion | US-EXIM-CTEP; US-EXIM-GENERAL |
 | export_investment_controls | US-BIS-BLACKMASS-EXPORTS |
 | government_procurement | US-NDAA-FY26-BATTERY-FEOC |
-| import_tariff_or_restriction | US-232-ALUMINIUM; US-301-CHINA-BATT |
+| import_tariff_or_restriction | US-232-ALUMINIUM; US-301-CHINA-BATT; US-301-CHINA-EV-MAGNETS; US-AUTO-232; US-BPS-EQUIPMENT-EO; US-FORCED-LABOUR-EXCLUSIONS |
 | interconnection_access_rules | US-FERC-INTERCONNECTION |
 | investment_tax_credit | US-48C-ALLOCATIONS; US-IRC-30D; US-IRC-48E; US-STATE-BATTERY-INCENTIVES |
-| loan_guarantee | US-DOE-LOANS-BATT; US-RURAL-TRIBAL-ENERGY-FINANCE |
-| permitting_reform | US-MINERALS-PERMITTING |
+| loan_guarantee | US-DOD-OSC-LOANS; US-DOE-LOANS-BATT; US-DOE-LPO-1706; US-EXIM-GENERAL; US-RURAL-TRIBAL-ENERGY-FINANCE |
 | production_incentive | US-IRC-45X; US-IRC-48E |
-| public_data_information | US-DOE-OFFICE-CRITICAL-MINERALS; US-ENERGY-ACT-2020-MINERALS |
-| public_equity | US-USG-EQUITY-MINERALS |
-| rd_grant_mission | US-DOE-OFFICE-CRITICAL-MINERALS; US-DOE-STORAGE-RDD; US-ENERGY-ACT-2020-MINERALS |
-| standards_certification_testing | US-DOE-GRID-RDD |
-| strategic_stockpile | US-EXIM-VAULT |
-| strategy_or_announcement | US-DPA-DETERMINATIONS |
+| public_data_information | US-DOE-OFFICE-CRITICAL-MINERALS |
+| rd_grant_mission | US-DOE-OFFICE-CRITICAL-MINERALS; US-DOE-STORAGE-RDD; US-DOE-VTO-RDD; US-NSF-ENGINES |
+| supplier_development_cluster | US-NSF-ENGINES |
 | trade_remedy | US-ADCVD-ALUMINIUM-FOIL; US-ADCVD-EMD |
-| workforce_skills | US-DOE-BATTERY-WORKFORCE |
+| workforce_skills | US-ARC-POWER; US-DOE-BATTERY-WORKFORCE |
 
 ## Applicable statutory authorities
 | Authority | Citation | Legal status | Via programs |
 |---|---|---|---|
-| chips_incentives_15usc4652 | 15 U.S.C. 4652 | in_force | US-USG-EQUITY-MINERALS |
 | dpa_title_i | 50 U.S.C. 4511-4518 | in_force_amended | US-BIS-BLACKMASS-EXPORTS |
-| dpa_title_iii | 50 U.S.C. 4531-4534 (principally 4533) | in_force_amended | US-DPA-DETERMINATIONS; US-DPA-T3-MATERIALS |
-| eisa07_136_atvm | 42 U.S.C. 17013 | in_force_amended | US-DOE-LOANS-BATT |
-| energy_act_2020_critical_minerals | 30 U.S.C. 1606 | in_force_amended | US-DOE-OFFICE-CRITICAL-MINERALS; US-ENERGY-ACT-2020-MINERALS |
+| dpa_title_iii | 50 U.S.C. 4531-4534 (principally 4533) | in_force_amended | US-DPA-T3-MATERIALS |
+| eisa07_136_atvm | 42 U.S.C. 17013 | in_force_amended | US-DOE-ATVM; US-DOE-LOANS-BATT |
+| energy_act_2020_critical_minerals | 30 U.S.C. 1606 | in_force_amended | US-DOE-OFFICE-CRITICAL-MINERALS |
+| energy_dominance_financing_obbba | 42 U.S.C. 16517 | in_force_amended | US-DOE-LPO-1706 |
 | epact05_t17_1703 | 42 U.S.C. 16513 (with 16511-16512, 16514) | in_force_amended | US-DOE-LOANS-BATT |
-| exim_act_1945 | 12 U.S.C. 635 et seq. | in_force_phasing_out | US-EXIM-CTEP; US-EXIM-SCRI; US-EXIM-VAULT |
-| fast41 | 42 U.S.C. 4370m et seq. | in_force_amended | US-MINERALS-PERMITTING |
-| fcra_1990 | 2 U.S.C. 661-661f | in_force | US-DOE-LOANS-BATT; US-EXIM-CTEP; US-EXIM-VAULT; US-RUS-NEW-ERA |
+| epact05_t17_1706 | 42 U.S.C. 16517 | in_force_amended | US-DOE-LPO-1706 |
+| exim_act_1945 | 12 U.S.C. 635 et seq. | in_force_phasing_out | US-EXIM-CTEP; US-EXIM-GENERAL |
+| fcra_1990 | 2 U.S.C. 661-661f | in_force | US-DOD-OSC-LOANS; US-DOE-ATVM; US-DOE-LOANS-BATT; US-DOE-LPO-1706; US-EXIM-CTEP; US-EXIM-GENERAL; US-RUS-NEW-ERA |
 | fpa_rates_205_206 | 16 U.S.C. 824d | in_force | US-FERC-INTERCONNECTION |
 | iija_40207_battery | 42 U.S.C. 18741 | in_force | US-BIL-BATTERY-GRANTS; US-DOE-2026-BATTERY-MATERIALS-GRANTS; US-DOE-MFG-GRANTS-OTHER; US-DOE-OFFICE-CRITICAL-MINERALS |
 | iija_40209_adv_mfg | 42 U.S.C. 18742 | in_force | US-DOE-MFG-GRANTS-OTHER |
@@ -59,48 +55,53 @@ Institutions with a delivery role (administrator, allocator, financier, purchase
 | irc_48e | 26 U.S.C. 48E | in_force_phasing_out | US-FEOC-45X-BATT; US-IRC-48E |
 | irc_6417 | 26 U.S.C. 6417 | in_force_amended | US-48C-ALLOCATIONS; US-IRC-45X; US-IRC-48E |
 | irc_6418 | 26 U.S.C. 6418 | in_force_amended | US-48C-ALLOCATIONS; US-IRC-45X; US-IRC-48E |
-| irc_tribal_energy_loan_guarantee | 25 U.S.C. 3502(c) | in_force_amended | US-RURAL-TRIBAL-ENERGY-FINANCE |
 | ndaa26_battery_feoc_10usc4865 | 10 U.S.C. 4865 | in_force | US-NDAA-FY26-BATTERY-FEOC |
-| nepa_1969 | 42 U.S.C. 4321 et seq. | in_force_amended | US-MINERALS-PERMITTING |
-| ta1974_301 | 19 U.S.C. 2411 | in_force_amended | US-301-CHINA-BATT |
-| tariff_act_1930_adcvd | 19 U.S.C. 1671 | in_force | US-ADCVD-ALUMINIUM-FOIL; US-ADCVD-EMD |
-| tea1962_232 | 19 U.S.C. 1862 | in_force_amended | US-232-ALUMINIUM |
+| osc_10usc149 | 10 U.S.C. 149 | in_force_phasing_out | US-DOD-OSC-LOANS |
+| ta1974_301 | 19 U.S.C. 2411 | in_force_amended | US-301-CHINA-BATT; US-301-CHINA-EV-MAGNETS |
+| tariff_act_1930_adcvd | 19 U.S.C. 1671 | in_force | US-ADCVD-EMD |
+| tea1962_232 | 19 U.S.C. 1862 | in_force_amended | US-232-ALUMINIUM; US-AUTO-232 |
 
 ## Federal programs
 | Program | Name | Status | Financial form | Coverage basis |
 |---|---|---|---|---|
-| US-232-ALUMINIUM | Section 232 aluminium tariffs and aluminium import licensing | active | trade_measure | ips_mapping |
-| US-301-CHINA-BATT | Section 301 tariffs on Chinese lithium-ion batteries, battery parts and natural graphite | active | trade_measure | ips_mapping |
-| US-48C-ALLOCATIONS | Qualifying advanced energy project credit (IRC 48C(e)) allocation program | active_legacy_only | tax_credit | ips_mapping |
-| US-ADCVD-ALUMINIUM-FOIL | Anti-dumping and countervailing duty orders on aluminium foil | active | trade_measure | ips_mapping |
-| US-ADCVD-EMD | Anti-dumping order on electrolytic manganese dioxide from China | active | trade_measure | ips_mapping |
-| US-BIL-BATTERY-GRANTS | DOE battery materials processing and battery manufacturing and recycling grants (IIJA sec. 40207) | active | grant | ips_mapping |
-| US-BIS-BLACKMASS-EXPORTS | DPAS directive allocation order on black mass and tungsten waste and scrap | unknown | regulatory; export_control | ips_mapping |
-| US-CA-SGIP | California Self-Generation Incentive Program | unknown | grant | ips_mapping |
-| US-DOE-2026-BATTERY-MATERIALS-GRANTS | DOE 2026 battery materials grants (third round, IIJA battery programs) | active | grant | ips_mapping |
-| US-DOE-BATTERY-WORKFORCE | DOE lithium-battery workforce initiative | unknown | grant | ips_mapping |
-| US-DOE-GRID-RDD | DOE grid technology demonstration and testing | unknown | grant | ips_mapping |
-| US-DOE-LOANS-BATT | DOE loans and loan guarantees to the battery supply chain (ATVM and Title 17) | active_legacy_only | direct_loan; loan_guarantee | ips_mapping |
-| US-DOE-MFG-GRANTS-OTHER | Other DOE manufacturing grants (IIJA sec. 40207/40209 and related) | unknown | grant | ips_mapping |
-| US-DOE-OFFICE-CRITICAL-MINERALS | DOE Office of Critical Minerals and Energy Innovation: Office of Critical Minerals, Materials, and Manufacturing (CM3) portfolio | active | grant; technical_assistance | observed_use; stated_targeting |
-| US-DOE-STORAGE-RDD | DOE and ARPA-E battery and storage RD&D and demonstrations | unknown | grant | ips_mapping |
-| US-DPA-DETERMINATIONS | Defense Production Act determinations for solar, transformers and grid components (2022) and grid and large-scale energy infrastructure (2026) | active | none | ips_mapping |
-| US-DPA-T3-MATERIALS | Defense Production Act Title III awards for battery and grid materials | active | grant | ips_mapping |
-| US-ENERGY-ACT-2020-MINERALS | Energy Act of 2020 critical-materials provisions | unknown | coordination; grant | ips_mapping |
+| US-232-ALUMINIUM | Section 232 aluminium tariffs and aluminium import licensing | active | trade_measure | formal_eligibility |
+| US-301-CHINA-BATT | Section 301 tariffs on Chinese lithium-ion batteries, battery parts and natural graphite | active | trade_measure | formal_eligibility |
+| US-301-CHINA-EV-MAGNETS | Section 301 tariffs on Chinese electric vehicles, permanent magnets and critical minerals | active | trade_measure | formal_eligibility |
+| US-48C-ALLOCATIONS | Qualifying advanced energy project credit (IRC 48C(e)) allocation program | funding_exhausted | tax_credit | formal_eligibility; observed_use |
+| US-ADCVD-ALUMINIUM-FOIL | Anti-dumping and countervailing duty orders on aluminium foil | active | trade_measure | potential_applicability |
+| US-ADCVD-EMD | Anti-dumping order on electrolytic manganese dioxide from China | active | trade_measure | formal_eligibility |
+| US-ARC-POWER | POWER Initiative: Appalachian Regional Commission grants for coal-impacted communities | active | grant | explicit_targeting |
+| US-AUTO-232 | Section 232 tariffs on automobiles, light trucks, parts and medium/heavy trucks | active | trade_measure | explicit_targeting |
+| US-BIL-BATTERY-GRANTS | DOE battery materials processing and battery manufacturing and recycling grants (IIJA sec. 40207) | active | grant | formal_eligibility; observed_use |
+| US-BIS-BLACKMASS-EXPORTS | DPAS directive allocation order on black mass and tungsten waste and scrap | active | regulatory; export_control | explicit_targeting |
+| US-BPS-EQUIPMENT-EO | Executive order declaring a national emergency to secure the bulk-power system | unknown | regulatory | formal_eligibility |
+| US-CA-SGIP | California Self-Generation Incentive Program | active | grant | formal_eligibility |
+| US-DOD-OSC-LOANS | Office of Strategic Capital capital assistance program (loans and loan guarantees) | active | direct_loan; loan_guarantee; technical_assistance | formal_eligibility |
+| US-DOE-2026-BATTERY-MATERIALS-GRANTS | DOE 2026 battery materials grants (third round, IIJA battery programs) | closed_to_new_awards | grant | explicit_targeting; formal_eligibility; observed_use |
+| US-DOE-ATVM | Advanced Technology Vehicles Manufacturing (ATVM) direct loan program (EISA 2007 sec. 136) | active_legacy_only | direct_loan | formal_eligibility; observed_use |
+| US-DOE-BATTERY-WORKFORCE | DOE lithium-battery workforce initiative | unknown | grant | indirect_enabling |
+| US-DOE-LOANS-BATT | DOE loans and loan guarantees to the battery supply chain (ATVM and Title 17) | active_legacy_only | direct_loan; loan_guarantee | formal_eligibility; observed_use |
+| US-DOE-LPO-1706 | Energy Dominance Financing Program (EPAct 2005 sec. 1706 loan guarantees) | active | loan_guarantee | explicit_targeting |
+| US-DOE-MFG-GRANTS-OTHER | Other DOE manufacturing grants (IIJA sec. 40207/40209 and related) | unknown | grant | formal_eligibility |
+| US-DOE-OFFICE-CRITICAL-MINERALS | DOE Office of Critical Minerals and Energy Innovation: Office of Critical Minerals, Materials, and Manufacturing (CM3) portfolio | active | grant; technical_assistance | explicit_targeting; observed_use |
+| US-DOE-STORAGE-RDD | DOE and ARPA-E battery and storage RD&D and demonstrations | unknown | grant | explicit_targeting; formal_eligibility; observed_use |
+| US-DOE-VTO-RDD | DOE Vehicle Technologies Office RD&D and Clean Cities | unknown | grant | explicit_targeting |
+| US-DPA-T3-MATERIALS | Defense Production Act Title III awards for battery and grid materials | active | grant | explicit_targeting; observed_use |
 | US-EXIM-CTEP | EXIM Program on China and Transformational Exports | active | direct_loan; loan_guarantee; insurance | formal_eligibility |
-| US-EXIM-SCRI | EXIM Supply Chain Resiliency Initiative (critical minerals) | active | direct_loan; loan_guarantee | ips_mapping |
-| US-EXIM-VAULT | EXIM Project Vault: direct loan of up to USD 10bn for a US strategic critical-minerals reserve | active | direct_loan | ips_mapping |
-| US-FEOC-45X-BATT | Prohibited-foreign-entity (material assistance) rules for 45X battery components and 48E storage | active | tax_credit; domestic_preference | ips_mapping |
-| US-FERC-INTERCONNECTION | FERC small generator interconnection procedures and agreement (up to 20 MW) | active | regulatory | ips_mapping |
+| US-EXIM-GENERAL | Export-Import Bank of the United States: general export finance (loans, guarantees, insurance) | active | direct_loan; loan_guarantee; insurance | explicit_targeting |
+| US-EXIM-SCRI | EXIM Supply Chain Resiliency Initiative (critical minerals) | active | direct_loan; loan_guarantee | indirect_enabling |
+| US-FEOC-45X-BATT | Prohibited-foreign-entity (material assistance) rules for 45X battery components and 48E storage | active | tax_credit; domestic_preference | formal_eligibility |
+| US-FERC-INTERCONNECTION | FERC small generator interconnection procedures and agreement (up to 20 MW) | active | regulatory | formal_eligibility |
+| US-FORCED-LABOUR-EXCLUSIONS | Forced-labour import exclusions: UFLPA Entity List and CBP withhold release orders | active | trade_measure | observed_use |
+| US-IRA-DPA-30001 | IRA sec. 30001 appropriation for enhanced use of the Defense Production Act | active_legacy_only | grant | observed_use |
 | US-IRC-30D | Clean vehicle credit (IRC 30D) | terminated | tax_credit | formal_eligibility |
-| US-IRC-45X | Advanced manufacturing production credit (IRC 45X) | active | tax_credit | ips_mapping |
-| US-IRC-48E | Clean electricity investment and production credits (IRC 48E / 45Y) | active | tax_credit | ips_mapping |
-| US-MINERALS-PERMITTING | Critical-minerals permitting acceleration (EO 14241, IIJA permitting provisions, mining reform working group) | active | regulatory; coordination | ips_mapping |
-| US-NDAA-FY26-BATTERY-FEOC | DoD prohibition on acquiring advanced batteries from foreign entities of concern (10 U.S.C. 4865) | unknown | domestic_preference; procurement | ips_mapping |
-| US-RURAL-TRIBAL-ENERGY-FINANCE | Federal rural and tribal clean-energy finance (USDA RUS/RD programs; DOE Tribal Energy Financing) | unknown | loan_guarantee; direct_loan; grant | ips_mapping |
-| US-RUS-NEW-ERA | USDA Empowering Rural America (New ERA) program | unknown | grant; direct_loan | formal_eligibility |
-| US-STATE-BATTERY-INCENTIVES | State incentive packages for battery plants | unknown | grant; tax_other | ips_mapping |
-| US-USG-EQUITY-MINERALS | US government equity stakes in minerals firms (Trilogy Metals, Atlantic Alumina, Korea Zinc Crucible smelter) | active | equity; grant | ips_mapping |
+| US-IRC-45X | Advanced manufacturing production credit (IRC 45X) | active | tax_credit | formal_eligibility; observed_use |
+| US-IRC-48E | Clean electricity investment and production credits (IRC 48E / 45Y) | active | tax_credit | formal_eligibility; indirect_enabling |
+| US-NDAA-FY26-BATTERY-FEOC | DoD prohibition on acquiring advanced batteries from foreign entities of concern (10 U.S.C. 4865) | unknown | domestic_preference; procurement | formal_eligibility |
+| US-NSF-ENGINES | NSF Regional Innovation Engines | active | grant | observed_use |
+| US-RURAL-TRIBAL-ENERGY-FINANCE | Federal rural and tribal clean-energy finance (USDA RUS/RD programs; DOE Tribal Energy Financing) | active | loan_guarantee; direct_loan; grant | observed_use |
+| US-RUS-NEW-ERA | USDA Empowering Rural America (New ERA) program | unknown | grant; direct_loan | formal_eligibility; observed_use |
+| US-STATE-BATTERY-INCENTIVES | State incentive packages for battery plants | unknown | grant; tax_other | observed_use |
 
 ## Available expenditure data (observed use)
 Tracker attribution, FY2018-FY2025 obligations (`obligated`) or loan face value (`loan_principal`); shares by cell often rest on program_map assumptions. Measures are not additive.
@@ -155,25 +156,22 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 
 | Committee | Name | Programs | Basis |
 |---|---|---|---|
-| hsap00 | Committee on Appropriations | 4 | formal_rule |
-| hsas00 | Committee on Armed Services | 1 | formal_rule |
-| hsba00 | Committee on Financial Services | 6 | formal_rule; rule_interpretation |
-| hsbu00 | Committee on the Budget | 4 | inferred |
-| hsif00 | Committee on Energy and Commerce | 8 | formal_rule; inferred |
-| hsif03 | Subcommittee on Energy | 1 | rule_interpretation |
-| hsii00 | Committee on Natural Resources | 3 | inferred |
-| hssy00 | Committee on Science, Space, and Technology | 3 | inferred |
-| hswm00 | Committee on Ways and Means | 9 | formal_rule |
-| hswm04 | Subcommittee on Trade | 4 | rule_interpretation |
-| jstx00 | Joint Committee on Taxation | 5 | rule_interpretation |
-| ssas00 | Committee on Armed Services | 1 | formal_rule |
-| ssbk00 | Committee on Banking, Housing, and Urban Affairs | 6 | formal_rule |
-| ssbu00 | Committee on the Budget | 4 | inferred |
-| sscm00 | Committee on Commerce, Science, and Transportation | 1 | inferred |
-| sseg00 | Committee on Energy and Natural Resources | 7 | formal_rule; inferred |
-| ssev00 | Committee on Environment and Public Works | 1 | formal_rule |
-| ssfi00 | Committee on Finance | 9 | formal_rule |
-| ssga00 | Committee on Homeland Security and Governmental Affairs | 1 | inferred |
+| hsap00 | Committee on Appropriations |  7 | formal_rule |
+| hsas00 | Committee on Armed Services |  2 | formal_rule |
+| hsba00 | Committee on Financial Services |  5 | formal_rule; rule_interpretation |
+| hsbu00 | Committee on the Budget |  7 | inferred |
+| hsif00 | Committee on Energy and Commerce |  8 | formal_rule; inferred; rule_interpretation |
+| hsif03 | Subcommittee on Energy |  1 | rule_interpretation |
+| hsii00 | Committee on Natural Resources |  1 | inferred |
+| hssy00 | Committee on Science, Space, and Technology |  1 | inferred |
+| hswm00 | Committee on Ways and Means | 10 | formal_rule |
+| hswm04 | Subcommittee on Trade |  5 | rule_interpretation |
+| jstx00 | Joint Committee on Taxation |  5 | rule_interpretation |
+| ssas00 | Committee on Armed Services |  2 | formal_rule |
+| ssbk00 | Committee on Banking, Housing, and Urban Affairs |  5 | formal_rule; inferred |
+| ssbu00 | Committee on the Budget |  7 | inferred |
+| sseg00 | Committee on Energy and Natural Resources |  8 | formal_rule; reported_or_markup |
+| ssfi00 | Committee on Finance | 10 | formal_rule |
 
 ## International institutional relationships
 | Id | Arrangement | Partners | Status |
@@ -202,6 +200,9 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 | conditionality_enforcement | descriptive_audit | tigta2025inflation-f3 | tigta2025inflation: Treasury Inspector General for Tax Administration, Final Audit Report 2025-408-014 (2025) | Controls partly failed: a business-rule bypass let 1,130 tax-year-2023 returns claim about $3.2 million of potentially erroneous credits (the IRS later found 1,098 noncompliant but had not reversed them by October 2024), and one of 8 problematic business rules (of 58 reviewed) wrongly rejected 225 returns. |
 | conditionality_enforcement | causal_research | xing2021what-f5 | xing2021what: Journal of Environmental Economics and Management 107: 102432 (2021) | Simulated CVRP-style designs that drop high-income buyers and add $2,000 or $4,000 for low-income buyers keep EV sales roughly unchanged (about -0.6 or +1.1 percent) while cutting total spending by about 10-12 percent and spending per EV from $6,630 to about $5,870-$5,970. |
 | disbursement_delivery | descriptive_audit | gao2025defense-f3 | gao2025defense: U.S. Government Accountability Office, GAO-25-107688 (2025) | DOD struggled to obligate funds on time because a single executive agent limited contracting staff, mid-year supplementals counted against a USD 750 million balance cap, and continuing resolutions delayed awards; DOD lacks in-house expertise for DPA loans, and HHS found its first civilian presidential determination slow and difficult. |
+| disbursement_delivery | descriptive_audit | gao2025defense-f3 | gao2025defense: U.S. Government Accountability Office, GAO-25-107688 (2025) | DOD struggled to obligate funds on time because a single executive agent limited contracting staff, mid-year supplementals counted against a USD 750 million balance cap, and continuing resolutions delayed awards; DOD lacks in-house expertise for DPA loans, and HHS found its first civilian presidential determination slow and difficult. |
+| disbursement_delivery | descriptive_audit | gao2025doe-f1 | gao2025doe: U.S. Government Accountability Office (GAO-25-106631) (2025) | LPO is not on track to use the authority Congress provided before nearly USD 350bn expires in 2026 and 2028; Section 1706 had closed one loan of about USD 1.4bn against USD 250bn of authority by September 2024, and LPO missed its conditional-commitment targets each year 2022-2024 (e.g. 12 vs more than 36 in 2024). |
+| disbursement_delivery | qualitative_institutional | INST-018 |  | Curated institutional case: Federal loan office after a tenfold expansion with sunset dates (DOE Loan Programs Office, post-IRA). |
 | interagency_coordination | descriptive_audit | gao2025defense-f4 | gao2025defense: U.S. Government Accountability Office, GAO-25-107688 (2025) | FEMA, the government-wide DPA coordinator, had not collected or shared Title III lessons learned, including from DOD's 30-plus years of experience; GAO recommended it do so and FEMA concurred. |
 | interagency_coordination | qualitative_institutional | INST-023 |  | Curated institutional case: Defense Production Act Title III awards (DOD executive agent; FEMA coordination). |
 | monitoring_evaluation | descriptive_audit | crs2026section-f2 | crs2026section: Congressional Research Service, In Focus IF12809 (version 3, updated October 20, 2026) (2026) | CRS found no post hoc analysis of the credit's economic or environmental effects; ex-ante studies from 2023-25 projected it would push solar and wind component costs below average import prices and lower EV battery costs, but did not examine emissions, import reliance or employment. |
@@ -219,15 +220,12 @@ Committees with jurisdiction over the authorities behind the sector's programs (
 | political_durability | administrative_record | gazmararian2026why-f2 | gazmararian2026why: Proceedings of the National Academy of Sciences 123(9), e2526802123 (2026) | Living near new projects does not raise the share crediting the Biden Administration; point estimates are near zero and equivalence tests reject effects larger than 6.7 points (manufacturing) and 6.6 points (renewables). |
 | political_durability | administrative_record | gazmararian2026why-f2 | gazmararian2026why: Proceedings of the National Academy of Sciences 123(9), e2526802123 (2026) | Living near new projects does not raise the share crediting the Biden Administration; point estimates are near zero and equivalence tests reject effects larger than 6.7 points (manufacturing) and 6.6 points (renewables). |
 | political_durability | administrative_record | gazmararian2026why-f3 | gazmararian2026why: Proceedings of the National Academy of Sciences 123(9), e2526802123 (2026) | Governors receive the most credit for clean-energy investment in respondents' states; President Biden trails by eight points, and 41 per cent see him as responsible. Respondents credit governors more when they share the governor's party. |
-| political_durability | administrative_record | gazmararian2026why-f3 | gazmararian2026why: Proceedings of the National Academy of Sciences 123(9), e2526802123 (2026) | Governors receive the most credit for clean-energy investment in respondents' states; President Biden trails by eight points, and 41 per cent see him as responsible. Respondents credit governors more when they share the governor's party. |
-| political_durability | qualitative_institutional | INST-036 |  | Curated institutional case: Unplanned lapses of statutory support (US wind production tax credit 1999-2004; Export-Import Bank 2015). |
-| political_durability | qualitative_institutional | INST-037 |  | Curated institutional case: Selective reversal of the IRA in the 2025 reconciliation law, and the electoral return to local investment. |
 
 _Table truncated at 30 rows; full table in outputs/institutional_atlas/tables/._
 
-## Data limitations
-- 77 program-cell rows; 72 (94%) are IPS analyst mappings (pilot_unreviewed), the rest formal eligibility or stated targeting from Atlas research.
+## Coverage bases and data limitations
+- Programs by basis: 30 formal eligibility or explicit targeting, 15 observed use, 4 indirect enabling or potential applicability (independently sourced). For comparison, 28 programs map to the sector in the NEIS Industrial Policy Strength inventory (analyst mappings, not counted as coverage).
 - Broad eligibility is not evidence of active sectoral support; observed use is limited to programs the federal spending tracker links (account lines and DOE/EXIM/USDA/DOT/EPA award pulls).
 - State programs are recorded at a general level only.
-- Verification: 15 AI-extracted, 17 source-checked, 0 researcher-verified.
+- Verification: 6 AI-extracted, 32 source-checked, 0 researcher-verified.
 
