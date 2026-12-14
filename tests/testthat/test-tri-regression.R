@@ -76,6 +76,8 @@ reg_toy <- function(seed = 3) {
 }
 
 test_that("tfe_reg_models puts each variable in the models that identify it", {
+  skip_if_not_installed("fixest")  # not in CI's package set
+  skip_if_not_installed("sandwich")
   d <- reg_toy()
   m <- tfe_reg_models(d, "tri", c("geo_distance", "need", "partner_share"), cluster = ~ unit)
   expect_true(all(c("geo_distance", "need", "partner_share") %in% names(stats::coef(m$M1))))
@@ -116,6 +118,8 @@ test_that("CV3 matches a hand-written cluster jackknife", {
 })
 
 test_that("randomization inference enumerates every assignment of a binary supplier variable", {
+  skip_if_not_installed("fixest")  # not in CI's package set
+  skip_if_not_installed("sandwich")
   d <- reg_toy()
   d$bloc <- as.integer(d$iso3 %in% c("P01", "P02", "P03"))
   ri <- tfe_ri_unit(d, "tri", c("bloc", "partner_share"), "bloc", "M3")
@@ -135,6 +139,8 @@ test_that("partial leverage shares sum to one", {
 })
 
 test_that("the permutation test finds a strong effect and not a null one", {
+  skip_if_not_installed("fixest")  # not in CI's package set
+  skip_if_not_installed("sandwich")
   set.seed(5)
   df <- data.frame(x = stats::rnorm(40), z = stats::rnorm(40)); df$y <- 2 * df$x + df$z + stats::rnorm(40, sd = 0.5)
   df$noise <- stats::rnorm(40); df$block <- rep(1:8, each = 5)
@@ -181,6 +187,8 @@ test_that("randomization inference refuses a variable that varies within a polic
 })
 
 test_that("weighted studentized permutation test and the Monte Carlo error", {
+  skip_if_not_installed("fixest")  # not in CI's package set
+  skip_if_not_installed("sandwich")
   set.seed(6)
   df <- data.frame(x = stats::rnorm(40), z = stats::rnorm(40), w = stats::runif(40, 1, 20))
   df$y <- 2 * df$x + df$z + stats::rnorm(40) / sqrt(df$w)
