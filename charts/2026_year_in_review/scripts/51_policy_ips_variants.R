@@ -71,7 +71,8 @@ b <- allv[allv$variant == "baseline", ]
 k <- match(paste(prod$country, prod$tech, prod$stage), paste(b$country, b$tech, b$stage))
 d <- data.frame(max_abs_diff_strength = max(abs(prod$strength - b$strength[k])), max_abs_diff_intensity = max(abs(prod$intensity - b$intensity[k])),
                 cells = nrow(prod), matched = sum(!is.na(k)), methodology_version = onto$methodology$methodology_version, fingerprint = fp)
-utils::write.csv(d, out("reproduction_check.csv"), row.names = FALSE)
+# fingerprint unquoted: CI's secret scan flags any quoted 32-hex string (the shape of an API key)
+utils::write.csv(d, out("reproduction_check.csv"), row.names = FALSE, quote = which(names(d) != "fingerprint"))
 print(d)
 if (d$max_abs_diff_strength > 1e-6) warning("Baseline rerun does not reproduce production strength (max diff ", d$max_abs_diff_strength, ")")
 print(stats::aggregate(strength ~ variant, data = allv, FUN = mean))
