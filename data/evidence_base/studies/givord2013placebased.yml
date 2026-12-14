@@ -1,0 +1,271 @@
+study:
+  study_id: givord2013placebased
+  title: "Place-based tax exemptions and displacement effects: An evaluation of the Zones Franches Urbaines program"
+  authors: ["Givord, Pauline", "Rathelot, Roland", "Sillard, Patrick"]
+  year: 2013
+  journal_or_publisher: "Regional Science and Urban Economics 43(1): 151-163"
+  doi: "10.1016/j.regsciurbeco.2012.06.006"
+  working_paper_id: "CREST WP 2011-19; INSEE G2011/13"
+  url: "https://crest.science/RePEc/wpstorage/2011-19.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "CREST Working Paper 2011-19 (July 2011), version read", url: "https://crest.science/RePEc/wpstorage/2011-19.pdf", relation: earlier_working_paper}
+    - {label: "INSEE Document de travail G2011/13 (HAL hal-05474666)", url: "https://insee.hal.science/hal-05474666v1", relation: earlier_working_paper}
+  summary: >-
+    Evaluates the 2004 second wave of France's Zones Franches Urbaines, which exempted small firms in deprived urban
+    neighbourhoods from local business tax, property tax, corporate income tax and employer social contributions for
+    at least five years. The new zones were picked from a pool of 335 already-designated, less generously treated
+    areas (ZRU), largely by metropolitan spread and size, so the authors compare upgraded and non-upgraded areas with
+    kernel propensity-score matching on growth outcomes, using exhaustive geocoded establishment data for 2002-2007
+    and a 2003 placebo year. Zone status raised business inflows and total employment, mostly through new start-ups
+    and, proportionally far more, relocations. Firms already in the zones, though fully eligible, showed no detectable
+    change in survival, employment, sales or finances. A 300-metre ring around each zone lost establishments by
+    roughly as much as the zone gained, so the net local gain may be close to zero.
+  research_designs: [difference_in_differences, observational_regression]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [place_based, additionality]
+  countries: [FRA]
+  technologies: [economy_wide]
+  study_period: "2002-2007"
+  funding_conflicts: "Authors at CREST/INSEE (French national statistics office); no external funding or conflicts reported in the working paper."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://crest.science/RePEc/wpstorage/2011-19.pdf"
+    - "https://www.bnsp.insee.fr/ark:/12148/bc6p06zr4b7/f1.pdf"
+    - "https://api.openalex.org/works/doi:10.1016/j.regsciurbeco.2012.06.006"
+    - "https://api.crossref.org/works/10.1016/j.regsciurbeco.2012.06.006"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Request NR2-052. Bibliographic details verified via Crossref and OpenAlex (published RSUE January 2013, 43(1):151-163). The HAL link given returned a bot challenge; read the identical open CREST Working Paper 2011-19 (July 2011) via pdftotext: introduction, sections 3.2 and 5, Tables 4, 5 and 7, conclusion and Appendix A. Page and table numbers refer to the CREST working paper, not the journal version; journal tables may be numbered or rounded differently. Significance stars did not survive text extraction, so estimates report SEs with significance not_reported."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Matching on a pool of previously designated areas with a clean 2003 placebo year; selection was partly political and on unobservables."}
+    identification_strategy: {rating: moderate, note: "Conditional independence given the official selection index, size and location; plausible but not a discontinuity or lottery."}
+    measurement_quality: {rating: high, note: "Exhaustive administrative establishment data geocoded inside or outside the exact zone border, avoiding the misclassification common in US enterprise-zone studies."}
+    counterfactual_credibility: {rating: moderate, note: "Non-upgraded ZRUs are a natural comparison, but upgraded areas were larger and selected for regional spread."}
+    sample_coverage: {rating: high, note: "All second-wave zones and all candidate ZRUs in metropolitan France."}
+    statistical_uncertainty: {rating: moderate, note: "Block-bootstrap SEs by area; only 51 treated areas, so many yearly estimates are imprecise."}
+    robustness: {rating: moderate, note: "Placebo year passes; results are year-by-year and some effects lose significance after 2005."}
+    external_validity: {rating: moderate, note: "Small-firm tax exemptions in dense deprived urban neighbourhoods; not industrial or manufacturing investment incentives."}
+    transparency_reproducibility: {rating: moderate, note: "Confidential administrative data; method clearly described."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; authors at the public statistics office, no programme stake reported."}
+    neis_relevance: {rating: moderate, note: "Clean displacement evidence for place-based incentives (C10), though for urban services rather than strategic industry."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Upgrade decisions partly political (regional spread, local lobbying); matched on observables only."}
+    policy_endogeneity: {level: some_concerns, note: "Designation partly followed local distress indicators, though in the pool all areas were distressed."}
+    reverse_causality: {level: low, note: "Treatment fixed in 2004 before outcomes."}
+    omitted_variables: {level: some_concerns, note: "Unobserved local shocks correlated with upgrade cannot be excluded."}
+    pre_trend_violation: {level: low, note: "No significant differences in 2003 for any outcome."}
+    anticipation_effects: {level: low, note: "Authors argue pre-2002 incumbents could not anticipate the 2004 upgrade."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects concentrated in new firms; incumbents unaffected."}
+    spillovers_to_controls: {level: some_concerns, note: "Displacement documented in neighbouring rings; relocation from control ZRUs would bias the direct effect upward."}
+    survivorship_bias: {level: low, note: "Panel tracks failures and entries."}
+    publication_bias: {level: unclear, note: "Not assessable."}
+    model_dependence: {level: some_concerns, note: "Results rely on kernel matching specification and the 300-metre ring choice."}
+  us_applicability: {rating: moderate, note: "Speaks directly to US enterprise/opportunity-zone design and to displacement risk in place-based packages; less to large manufacturing site incentives."}
+
+policy_cases:
+  - policy_case_id: givord2013placebased-pc1
+    program: "Zones Franches Urbaines (ZFU), second wave (January 2004)"
+    legislation: []
+    instrument_ids: [place_based_incentive]
+    objective: "Attract and retain businesses and jobs in deprived urban neighbourhoods through place-based tax exemptions"
+    rationales: [distributional_regional]
+    rationale_evidence: "Assumed (spatial mismatch and urban unrest); the study evaluates effects, not the rationale."
+    barriers: [operating_cost_disadvantage]
+    country: FRA
+    geographic_scale: local
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2004 onwards (41 new zones created from 51 ZRUs); outcomes 2004-2007"
+    policy_intensity: "Full exemption for at least 5 years from local business tax, property tax, corporate income tax (capped at EUR 100,000 per year) and employer contributions up to 1.4 times the minimum wage; foregone revenue estimated at EUR 70 million for 2006 (WP p. 1)"
+    eligibility: "Establishments inside zone borders with fewer than 50 employees and turnover under EUR 10 million; new and pre-existing firms alike"
+    conditionality: "Employer-contribution exemption required one third of staff to live in the surrounding deprived area"
+    design_features: [geographic_restriction, eligibility, firm_size, duration, generosity]
+    complementary_policies: "Comparison areas kept lighter ZRU exemptions; broader Politique de la Ville urban programmes"
+    institutional_arrangements: "Zones designated by national government from a pool of ZRUs; borders do not follow municipal boundaries"
+
+findings:
+  - finding_id: givord2013placebased-f1
+    policy_case_id: givord2013placebased-pc1
+    research_question: "Do place-based tax exemptions raise business activity inside the targeted zone?"
+    pillar: tools
+    outcome_id: firm_entry_exit
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Upgrading an area to ZFU raised the inflow of new establishments relative to the previous stock in 2004-2006 and lifted the growth of the establishment stock in 2004-2005; start-ups responded first and relocations later, with relocations rising far more in relative terms."
+    mechanism: "Tax exemptions lower operating costs for firms choosing a location, attracting start-ups and moves into the zone."
+    conditions: "Second-wave zones chosen from already-distressed ZRUs; effects on the stock fade to insignificance by 2006-2007."
+    limitations: "Gross effect inside borders; relocations are not new activity for the economy."
+    design_features_tested: [{feature: geographic_restriction, result: "Sharp border-based eligibility drew firms just inside the boundary."}]
+    source_location: "Section 5.1 and Table 4, WP pp. 18-19"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: givord2013placebased-f2
+    policy_case_id: givord2013placebased-pc1
+    research_question: "Do place-based tax exemptions raise local employment?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Total employment and hours worked in treated zones grew faster than in matched ZRUs, significantly only in 2005 and 2007; hours per worker were unchanged."
+    mechanism: "Driven by new and relocated establishments rather than hiring by incumbents."
+    conditions: "Gross zone-level effect; the authors cite separate evidence that local job-seekers did not exit unemployment faster."
+    limitations: "Imprecise year-to-year estimates; employment spillovers on neighbours are negative but not significant, so net job creation is uncertain."
+    design_features_tested: []
+    source_location: "Section 5.1 and Table 5, WP pp. 19-20"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: givord2013placebased-f3
+    policy_case_id: givord2013placebased-pc1
+    research_question: "Does support for firms already in place improve their survival or performance?"
+    pillar: tools
+    outcome_id: firm_entry_exit
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Eligible establishments already present in 2002 showed no detectable change in survival, failures, employment, hours, income, sales, wages, cash flow, debt or investment despite receiving the same exemptions; the authors question extending eligibility to incumbents."
+    mechanism: "Exemptions to incumbents appear to be windfalls that do not change behaviour."
+    conditions: "Small incumbents (under 50 employees) in 2002, followed 2004-2007."
+    limitations: "Small samples per zone make some null estimates imprecise."
+    design_features_tested: [{feature: eligibility, result: "Including pre-existing firms produced transfers with no measurable effect on them."}]
+    source_location: "Section 5.1, Tables 4-6, WP pp. 18-21; Conclusion, WP p. 25"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: givord2013placebased-f4
+    policy_case_id: givord2013placebased-pc1
+    research_question: "Do place-based incentives displace activity from neighbouring areas?"
+    pillar: tools
+    outcome_id: investment_displacement
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "A 300-metre ring around each new zone saw significant falls in establishment growth and inflows in 2004-2006 relative to rings around non-upgraded ZRUs, of roughly the same size as the in-zone gain, implying the direct effect was largely offset nearby."
+    mechanism: "Firms that would have located just outside the boundary moved inside to qualify."
+    conditions: "Short-run (first three years); employment effects in rings negative but insignificant."
+    limitations: "Ring width is conventional; displacement further away or agglomeration gains in the longer run are not measured."
+    design_features_tested: [{feature: geographic_restriction, result: "Sharp boundaries shifted location choices across the border rather than creating net activity."}]
+    source_location: "Section 5.2 and Table 7, WP pp. 22-24; Introduction, WP p. 4"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: givord2013placebased-e1
+    finding_id: givord2013placebased-f1
+    outcome_measure: "Inflow of new establishments relative to the previous year's stock"
+    treatment_measure: "ZRU upgraded to ZFU in 2004 vs matched non-upgraded ZRU"
+    estimate: 0.07
+    unit: "difference in inflow rate (0.07 = 7 percentage points), year 2004"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.02
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "51 upgraded areas vs 284 other ZRUs"
+    estimation_method: "Gaussian kernel propensity-score matching; block bootstrap SEs by area"
+    specification: "Table 4, row New establishments, column 2004; text reports this as a significant 7 pp increase"
+    time_horizon: "First treatment year"
+    baseline: ""
+    geography: FRA
+    technology: economy_wide
+    transferability: "Urban small-business location choices; gross of displacement."
+    source_location: "Table 4, row New establishments, col. 2004, WP p. 19"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at CREST WP 2011-19, Table 4, New establishments, 2004: 0.07 (0.02), p. 19"
+  - estimate_id: givord2013placebased-e2
+    finding_id: givord2013placebased-f2
+    outcome_measure: "Annual growth of total employment (log), all companies in the area"
+    treatment_measure: "ZRU upgraded to ZFU in 2004 vs matched non-upgraded ZRU"
+    estimate: 0.21
+    unit: "difference in log employment growth, year 2007"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.07
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "51 upgraded areas vs 284 other ZRUs"
+    estimation_method: "Gaussian kernel propensity-score matching; block bootstrap SEs by area"
+    specification: "Table 5, All companies, Employment, column 2007; 2004 and 2006 estimates are smaller and imprecise"
+    time_horizon: "Fourth treatment year (2007; ZFU status from 2004)"
+    baseline: ""
+    geography: FRA
+    technology: economy_wide
+    transferability: "Gross in-zone employment; not net of neighbourhood displacement."
+    source_location: "Table 5, All companies, Employment row, col. 2007, WP p. 20"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at CREST WP 2011-19, Table 5, All companies Employment, 2007: 0.21 (0.07), p. 20; time_horizon reworded from four years after designation to fourth treatment year"
+  - estimate_id: givord2013placebased-e3
+    finding_id: givord2013placebased-f3
+    outcome_measure: "Stock of eligible establishments already present in 2002 (log)"
+    treatment_measure: "Located in ZRU upgraded to ZFU in 2004"
+    estimate: 0.03
+    unit: "difference in log stock, year 2004"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.05
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "Eligible establishments present in 2002 in 335 ZRUs"
+    estimation_method: "Gaussian kernel propensity-score matching; block bootstrap SEs by area"
+    specification: "Table 4, Amongst companies eligible already present in 2002, column 2004; text states effect neither significant nor persistent"
+    time_horizon: "First treatment year"
+    baseline: ""
+    geography: FRA
+    technology: economy_wide
+    transferability: "Incumbent small firms in deprived urban areas."
+    source_location: "Table 4, Amongst companies eligible already present in 2002, col. 2004, WP p. 19"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at CREST WP 2011-19, Table 4, eligible present in 2002, 2004: 0.03 (0.05), p. 19"
+  - estimate_id: givord2013placebased-e4
+    finding_id: givord2013placebased-f4
+    outcome_measure: "Number of establishments (log) in a 300-metre ring around the zone"
+    treatment_measure: "Ring around new ZFU vs ring around non-upgraded ZRU"
+    estimate: -0.07
+    unit: "difference in log number of establishments, year 2004"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.02
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Rings around 51 upgraded areas vs rings around other ZRUs"
+    estimation_method: "Gaussian kernel propensity-score matching using the interior area's score; full bootstrap"
+    specification: "Table 7, Number of establishments (Log), column 2004; text reports significant negative spillovers 2004-2006"
+    time_horizon: "First treatment year"
+    baseline: ""
+    geography: FRA
+    technology: economy_wide
+    transferability: "Displacement across a sharp zone boundary."
+    source_location: "Table 7, row Number of establishments (Log), col. 2004, WP p. 24"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at CREST WP 2011-19, Table 7, Number of establishments (log), 2004: -0.07 (0.02), p. 24"

@@ -1,0 +1,238 @@
+study:
+  study_id: oecd2025how
+  title: "How Governments Back the Largest Manufacturing Firms: Insights from the OECD MAGIC Database"
+  authors: ["OECD"]
+  year: 2025
+  journal_or_publisher: "OECD Trade Policy Papers No. 289, OECD Publishing, Paris"
+  doi: "10.1787/d93ed7db-en"
+  working_paper_id: "OECD Trade Policy Paper 289"
+  url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/02/how-governments-back-the-largest-manufacturing-firms_64f9eef0/d93ed7db-en.pdf"
+  publication_status: report
+  peer_review_status: unclear
+  related_versions:
+    - {label: "OECD Policy Brief (April 2025), Recent trends in semiconductor subsidies (corpus record oecd2025recent, draws on the same database)", url: "https://doi.org/10.1787/5e91af33-en", relation: related_report}
+  summary: >-
+    Describes the first version of the OECD MAGIC database: firm-level estimates of government grants, income-tax
+    concessions and below-market borrowing received by 482 of the largest manufacturing groups in 14 sectors,
+    2005-2022, from all levels of government. Almost all firms receive some support, but typically a small share of
+    revenue; the distribution is highly skewed, with the largest cases (over 15 percent of revenue) concentrated
+    among China-based firms in aluminium, cement, glass and semiconductors. Smaller firms and state enterprises get
+    more relative to size, and below-market loans spike in crises. Market shares are mostly stable, but China-based
+    firms more often gained share, especially in shipbuilding, solar, rolling stock and aluminium. The paper is
+    descriptive: it does not link subsidies to market outcomes, excludes below-market equity and energy inputs
+    (so totals are conservative), and covers only very large firms.
+  research_designs: [descriptive_statistics]
+  primary_design: descriptive_statistics
+  pillars: [tools, institutions]
+  themes: [political_economy]
+  countries: [WLD, CHN, USA, EUU, JPN, KOR]
+  technologies: [solar, shipbuilding, steel, aluminium, electronics, heavy_industry, machinery, wind, chemicals, automotive, aerospace_defence, semiconductors]
+  study_period: "2005-2022"
+  funding_conflicts: "OECD Secretariat; approved by the OECD Trade Committee. No industry funding."
+  full_text_availability: open_access
+  sources_consulted:
+    - "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/02/how-governments-back-the-largest-manufacturing-firms_64f9eef0/d93ed7db-en.pdf"
+    - "https://api.openalex.org/works/doi:10.1787/d93ed7db-en"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Wave 5 batch D5 (NR2-050). Verified via OpenAlex. Read the open CC BY 4.0 PDF (February 2025) via pdftotext: key messages, measurement section, database overview, selected stylised facts and conclusions. Page numbers are the printed page numbers. Figure values are images; only numbers stated in the text are recorded."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Descriptive; no causal claim."}
+    identification_strategy: {rating: not_applicable, note: "No identification strategy."}
+    measurement_quality: {rating: moderate, note: "Grants from disclosures; tax concessions and below-market borrowing estimated against benchmarks; equity and energy inputs excluded."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: moderate, note: "482 largest firms in 14 B2B-heavy sectors; SMEs and many sectors excluded."}
+    statistical_uncertainty: {rating: low, note: "No uncertainty bands on subsidy estimates."}
+    robustness: {rating: moderate, note: "Consistent with other quantifications of Chinese subsidies; contrasts with count-based trackers."}
+    external_validity: {rating: moderate, note: "Large firms only; disclosure quality varies by jurisdiction."}
+    transparency_reproducibility: {rating: low, note: "Database is confidential."}
+    conflicts_of_interest: {rating: high, note: "No concern identified; intergovernmental body with member-state interests in the subsidy debate."}
+    neis_relevance: {rating: high, note: "Cross-sector evidence on subsidy scale and on who benefits."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Only firms large enough to have disclosures."}
+    policy_endogeneity: {level: not_applicable, note: "Descriptive."}
+    reverse_causality: {level: not_applicable, note: "Descriptive."}
+    omitted_variables: {level: not_applicable, note: "Descriptive."}
+    pre_trend_violation: {level: not_applicable, note: "Descriptive."}
+    anticipation_effects: {level: not_applicable, note: "Descriptive."}
+    treatment_heterogeneity: {level: high, note: "Medians hide very skewed support across firms, sectors and countries."}
+    spillovers_to_controls: {level: not_applicable, note: "Descriptive."}
+    survivorship_bias: {level: some_concerns, note: "Firms that exited or were too small to be covered are missing."}
+    publication_bias: {level: not_applicable, note: "Database description."}
+    model_dependence: {level: some_concerns, note: "Below-market borrowing depends on the benchmark interest rate."}
+  us_applicability: {rating: moderate, note: "Covers 77 US-headquartered firms and US support received by foreign firms; useful for subsidy-race context, not for programme effects."}
+
+policy_cases:
+  - policy_case_id: oecd2025how-pc1
+    program: "Government grants, income-tax concessions and below-market borrowing received by the 482 largest manufacturing groups in 14 sectors, from all levels of government"
+    legislation: []
+    instrument_ids: [capital_grant, investment_tax_credit, concessional_loan, firm_specific_incentive_deal]
+    objective: "Varied national industrial objectives (descriptive inventory of support)"
+    rationales: [none_identified]
+    rationale_evidence: "The paper measures support and does not assess any rationale."
+    barriers: []
+    country: WLD
+    geographic_scale: global
+    technologies: [solar, shipbuilding, steel, aluminium, electronics, heavy_industry, machinery, wind, chemicals, automotive, aerospace_defence, semiconductors]
+    supply_chain_nodes: [Refining, Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2005-2022"
+    policy_intensity: "Median firm-year subsidy about 0.6 percent of revenue; tail cases above 15 percent"
+    eligibility: ""
+    conditionality: ""
+    design_features: [market_concentration, firm_size]
+    complementary_policies: ""
+    institutional_arrangements: "Support from national and sub-national governments and state financial institutions"
+
+findings:
+  - finding_id: oecd2025how-f1
+    policy_case_id: oecd2025how-pc1
+    instrument_attribution: package
+    research_question: "How large and how concentrated is government support to the largest manufacturers?"
+    pillar: tools
+    outcome_id: government_expenditure
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Most large manufacturers received support in at least half their observed years, with a median firm-year subsidy of about 0.6 percent of revenue, but the distribution is very skewed, with cases above 15 percent of revenue dominated by China-based firms in aluminium, cement, glass and semiconductors."
+    mechanism: "Long-running support concentrated in heavy industry and semiconductors."
+    conditions: "482 largest firms, 14 sectors, 2005-2022; grants, tax concessions and below-market borrowing only."
+    limitations: "Excludes below-market equity and energy inputs, so estimates are conservative; large firms only."
+    design_features_tested: []
+    source_location: "Key messages, p. 4; Conclusions, p. 22"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: oecd2025how-f2
+    policy_case_id: oecd2025how-pc1
+    instrument_attribution: package
+    research_question: "Do subsidy-tracking methods agree on who subsidises most?"
+    pillar: institutions
+    outcome_id: government_expenditure
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Measured relative to revenue, support is larger for China-based firms than elsewhere, especially through below-market borrowing, which contrasts with counts of announced measures showing advanced economies introducing more industrial-policy measures than China."
+    mechanism: "Count-based trackers miss opaque, financial-sector support; value-based firm data capture it."
+    conditions: "Comparison of measurement approaches cited in the paper."
+    limitations: "Firm disclosures vary in quality across accounting regimes."
+    design_features_tested: []
+    source_location: "Section 2, p. 11, including footnote 8"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: oecd2025how-f3
+    policy_case_id: oecd2025how-pc1
+    instrument_attribution: package
+    research_question: "Who captures industrial subsidies?"
+    pillar: institutions
+    outcome_id: producer_rents
+    effect_sign: not_applicable
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Government ownership correlates positively with grants and below-market borrowing relative to firm size but negatively with income-tax concessions, and subsidy-to-revenue ratios are larger for smaller firms within this sample of very large firms."
+    mechanism: "Budget caps and project-scale grants; private multinationals more able to obtain location-linked tax incentives."
+    conditions: "Binned correlations; within very large firms."
+    limitations: "Correlations, not effects; state ownership partly reflects China's composition."
+    design_features_tested: []
+    source_location: "Section 2, pp. 16 and 19 (Figures 4 and 6)"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: oecd2025how-f4
+    policy_case_id: oecd2025how-pc1
+    instrument_attribution: package
+    research_question: "Is heavy subsidisation associated with market-share gains?"
+    pillar: tools
+    outcome_id: competitiveness
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Market shares of the largest firms are mostly stable, with a median absolute change of 0.8 percentage points over five or more years, but China-based firms more often gained share, notably in shipbuilding, solar, rolling stock and aluminium, while OECD-based firms dominate the largest losers."
+    mechanism: "Not tested; a companion paper is to examine market implications."
+    conditions: "Firms with at least five years of market-share data."
+    limitations: "Co-occurrence of subsidies and share gains is not shown to be causal."
+    design_features_tested: []
+    source_location: "Section 2, p. 20 (Figures 7 and 8)"
+    strategic_choices: [catch_up, secure]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: oecd2025how-f5
+    policy_case_id: oecd2025how-pc1
+    instrument_attribution: package
+    research_question: "Do governments use concessional finance to rescue distressed industrial firms?"
+    pillar: tools
+    outcome_id: public_financial_exposure
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: descriptive
+    principal_result: "Below-market borrowing rises during crises, for example in 2009 and in China in 2015 for metal producers, and is occasionally used to rescue individual firms in financial difficulty."
+    mechanism: "State lenders step in when private credit tightens."
+    conditions: "Crisis years in the 2005-2022 panel."
+    limitations: "Below-market equity rescues excluded from the totals."
+    design_features_tested: []
+    source_location: "Key messages, p. 4; Section 2, pp. 17-18 (Figure 5)"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: oecd2025how-e1
+    finding_id: oecd2025how-f1
+    outcome_measure: "Total subsidies (grants, tax concessions, below-market borrowing) as share of firm revenue"
+    treatment_measure: "Median annual firm observation"
+    estimate: 0.6
+    unit: "percent of revenue"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "482 firms, 2005-2022"
+    estimation_method: "Median of firm-year subsidy-to-revenue ratios"
+    specification: ""
+    time_horizon: "2005-2022"
+    baseline: ""
+    geography: WLD
+    technology: manufacturing_general
+    transferability: "Largest firms only; excludes equity and energy-input support"
+    source_location: "Key messages, p. 4, second bullet"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Key messages, p. 4 (median firm-year subsidy 0.6% of revenue)"
+  - estimate_id: oecd2025how-e2
+    finding_id: oecd2025how-f4
+    outcome_measure: "Absolute change in global sector market share"
+    treatment_measure: "Firms with at least five years of observations"
+    estimate: 0.8
+    unit: "percentage points (median absolute change)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "MAGIC firms with five or more years of market-share data"
+    estimation_method: "Median"
+    specification: ""
+    time_horizon: "Periods of at least five years within 2005-2022"
+    baseline: ""
+    geography: WLD
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Section 2, p. 20, text accompanying Figure 7"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at p. 20, text for Figure 7 (median absolute change 0.8 pp over periods of at least five years)"

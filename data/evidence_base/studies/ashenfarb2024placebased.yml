@@ -1,0 +1,270 @@
+study:
+  study_id: ashenfarb2024placebased
+  title: "A Place-Based Clean Electricity Subsidy and its Effect on Emissions"
+  authors: ["Ashenfarb, Matthew"]
+  year: 2024
+  journal_or_publisher: "SSRN Electronic Journal (working paper; presented at the NBER Distributional Effects of New Clean Energy Policy conference, September 2024)"
+  doi: "10.2139/ssrn.4997027"
+  working_paper_id: "SSRN 4997027"
+  url: "https://conference.nber.org/conf_papers/f208771/f208771.pdf"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions:
+    - {label: "SSRN 4997027 (2024)", url: "https://doi.org/10.2139/ssrn.4997027", relation: same_working_paper_other_series}
+  summary: >-
+    Early evaluation of the IRA Energy Community Bonus, which adds 10 percentage points to the ITC or 10 percent to the
+    PTC for clean generators sited in fossil-dependent areas. Because generators take years to clear interconnection
+    queues, the author measures queue entry, withdrawal and completion by county using NREL Queued Up data through
+    2023-24. Two designs are used: a regression discontinuity at the MSA/non-MSA fossil-employment and unemployment
+    thresholds, and an inverse-propensity-weighted difference-in-differences for counties containing coal-mine-closure
+    tracts. The RD finds no significant change in queue entry or completion and a withdrawal reduction (in MW) that is
+    not robust to a quadratic specification. The DiD finds modestly higher queue entry and lower withdrawal in project
+    counts, with mixed significance by unit and some pre-trends. A descriptive comparison of projected marginal emissions
+    (NREL Cambium) suggests the siting shift lowers abatement per MWh in the near term but raises it after about 2030.
+    The headline abstract is more positive than the RD evidence.
+  research_designs: [regression_discontinuity, difference_in_differences, event_study, calibrated_model, descriptive_statistics]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [place_based, additionality]
+  countries: [USA]
+  technologies: [solar, wind, clean_energy_general]
+  study_period: "Queue data 1995-2023 (outcomes to June 2024); RD post period May 2023-June 2024; DiD post period from September 2022"
+  funding_conflicts: "None stated in the conference draft. The author previously co-wrote US Treasury analyses of IRA place-based investment (noted from web search, not from the paper)."
+  full_text_availability: open_working_paper_version
+  sources_consulted:
+    - "https://web.archive.org/web/2025id_/https://conference.nber.org/conf_papers/f208771/f208771.pdf"
+    - "https://api.openalex.org/works/doi:10.2139/ssrn.4997027"
+    - "https://api.crossref.org/works/10.2139/ssrn.4997027"
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located via OpenAlex/Crossref and web search. SSRN returned a Cloudflare page and conference.nber.org refused connections, so the September 2024 NBER conference draft was read from the Internet Archive copy of the NBER conference URL (pdftotext; abstract, intro, sections 3-4 and conclusion). Table 4 (RD) coefficients did not extract as text, so RD estimates are recorded only from the text. The SSRN version may differ."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Two designs on different Energy Community definitions; RD mostly null and specification-sensitive, DiD shows some pre-trends in withdrawal and operating outcomes."}
+    identification_strategy: {rating: moderate, note: "Statutory thresholds (RD) and coal-mine-closure tracts (DiD) are plausibly exogenous, but brownfield Energy Communities contaminate controls."}
+    measurement_quality: {rating: low, note: "Queue entry is a planning signal, not built capacity; county-level data while the coal-mine treatment is tract-level; brownfields unobserved."}
+    counterfactual_credibility: {rating: moderate, note: "Neighbour controls are IPW-balanced on solar/wind resource and pre-IRA queue outcomes but differ in population and income."}
+    sample_coverage: {rating: moderate, note: "Queue data cover about 95 percent of US generation; withdrawal and completion restricted to the seven major ISOs/RTOs."}
+    statistical_uncertainty: {rating: low, note: "Most estimates insignificant or significant only at 10 percent; only 14 months of RD post-period."}
+    robustness: {rating: low, note: "RD queue-entry sign depends on bandwidth; quadratic specification makes all RD results null."}
+    external_validity: {rating: moderate, note: "Specific to the US IRA bonus and early post-enactment period."}
+    transparency_reproducibility: {rating: moderate, note: "Public data (NREL Queued Up, Treasury maps, Cambium); no replication package noted in the draft."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; academic conference draft."}
+    neis_relevance: {rating: high, note: "Direct test of a US place-based clean-energy bonus and of planned versus realised investment."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Developers choose sites; RD addresses this locally but DiD treated counties differ on demographics."}
+    policy_endogeneity: {level: low, note: "Designation set by statutory formula and historical closures."}
+    reverse_causality: {level: low, note: "Queue outcomes do not set designation."}
+    omitted_variables: {level: some_concerns, note: "Transmission availability and ISO cluster timing could correlate with designation; BA fixed effects used."}
+    pre_trend_violation: {level: some_concerns, note: "Figure 7 shows pre-trends in withdrawal (2021) and operating outcomes (2020)."}
+    anticipation_effects: {level: some_concerns, note: "IRA announced August 2022, guidance April 2023; RD post period starts May 2023."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects may differ by technology and ISO; pooled across eligible technologies."}
+    spillovers_to_controls: {level: high, note: "Control counties almost certainly contain brownfield Energy Communities; bias toward zero acknowledged."}
+    survivorship_bias: {level: low, note: "Queue data record withdrawn projects."}
+    publication_bias: {level: unclear, note: "Single early working paper."}
+    model_dependence: {level: some_concerns, note: "RD results change with polynomial order and bandwidth; emissions analysis depends on Cambium projections."}
+  us_applicability: {rating: high, note: "Evaluates a live US federal provision; early-period queue evidence may not translate to built capacity."}
+
+policy_cases:
+  - policy_case_id: ashenfarb2024placebased-pc1
+    program: "IRA Energy Community Bonus for clean electricity tax credits"
+    legislation: ["IRA Energy Community bonus (sections 45/48, 45Y/48E)"]
+    instrument_ids: [investment_tax_credit, production_tax_credit, place_based_incentive]
+    primary_instrument: place_based_incentive
+    objective: "Steer clean electricity investment to areas historically reliant on fossil fuel employment or revenues."
+    rationales: [distributional_regional, environmental_externalities]
+    rationale_evidence: "Distributional rationale assumed from the statute; the paper tests whether the emissions benefit per MWh is higher or lower in Energy Communities rather than establishing a market failure."
+    barriers: [operating_cost_disadvantage, infrastructure_constraint]
+    country: USA
+    geographic_scale: subnational
+    technologies: [solar, wind, clean_energy_general]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Solar and wind are commercially mature; the binding constraint is interconnection queue time."
+    implementation_period: "Announced August 2022; available January 2023; Treasury guidance April 2023"
+    policy_intensity: "ITC +10 percentage points or PTC +10 percent ($2.75/MWh in 2022 with wage and apprenticeship standards); about 3 percent of generation revenue (Table 2, p. 4-5)"
+    eligibility: "Brownfields; MSAs/non-MSAs meeting fossil employment and unemployment criteria; census tracts with coal mine closures since 1999 or coal unit retirements since 2009 (about 38 percent of contiguous US land area)."
+    conditionality: "Location only; stacks with the base ITC/PTC."
+    design_features: [geographic_restriction, generosity, predictability]
+    complementary_policies: "Base IRA ITC/PTC; wage and apprenticeship and domestic content adders."
+    institutional_arrangements: "Treasury/IRS guidance; MSA designations recomputed annually, coal-closure designations permanent."
+
+findings:
+  - finding_id: ashenfarb2024placebased-f1
+    policy_case_id: ashenfarb2024placebased-pc1
+    instrument_attribution: primary
+    research_question: "Does a place-based tax credit adder shift where clean generators seek to connect?"
+    pillar: tools
+    outcome_id: announced_investment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "In the RD at the MSA/non-MSA fossil-employment thresholds, queue entry (projects and MW) was insignificantly slower in Energy Communities, and the sign flips with bandwidth. Queue completion was also insignificantly lower."
+    mechanism: "Annual designations and uncertainty over losing status may blunt the incentive for multi-year projects."
+    conditions: "MSA/non-MSA definition only; 14 months of post-guidance data."
+    limitations: "Brownfield sites in the control group bias toward zero; quadratic specification makes all RD estimates null."
+    design_features_tested:
+      - {feature: predictability, result: "Author argues year-to-year changes in MSA designation limit developer response; not tested directly."}
+    source_location: "Section 3.2.2, p. 14 and Figure 4, p. 16; Table 4"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ashenfarb2024placebased-f2
+    policy_case_id: ashenfarb2024placebased-pc1
+    instrument_attribution: primary
+    research_question: "Does the bonus reduce project attrition in the interconnection queue?"
+    pillar: tools
+    outcome_id: announced_investment
+    effect_sign: decrease
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Withdrawals fell in Energy Communities: in the RD the MW reduction is large relative to the mean (about 8 MW per county-month, four times the average), and in the DiD withdrawals fell in project counts but not in MW. Neither result is robust across specifications."
+    mechanism: "Higher subsidy value keeps marginal projects viable when interconnection costs are revealed."
+    conditions: "Early post-IRA period; major ISOs/RTOs only."
+    limitations: "RD withdrawal effect disappears under a quadratic specification; DiD withdrawal series shows pre-trends and a 2024 return to trend (Figure 7)."
+    design_features_tested: []
+    source_location: "p. 14 (RD discussion); Table 6, p. 22; Figure 7, p. 23"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ashenfarb2024placebased-f3
+    policy_case_id: ashenfarb2024placebased-pc1
+    instrument_attribution: primary
+    research_question: "Do permanent coal-closure designations attract more queued projects?"
+    pillar: tools
+    outcome_id: announced_investment
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Counties containing coal-mine-closure tracts saw significantly higher queue entry in project counts after the IRA relative to IPW-weighted neighbours; the MW estimate is significant only at 10 percent and annual coefficients are individually insignificant."
+    mechanism: "Permanent designation removes the status uncertainty that affects MSA-based designations."
+    conditions: "Coal-mine-closure Energy Communities; post period from September 2022."
+    limitations: "County-level coding of tract-level treatment; queue entry is a planning signal, not construction."
+    design_features_tested:
+      - {feature: predictability, result: "Permanent designations show larger effects than annually recomputed ones (cross-design comparison, not a direct test)."}
+    source_location: "Table 6, p. 22; Section 3.3.2, p. 21-22"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ashenfarb2024placebased-f4
+    policy_case_id: ashenfarb2024placebased-pc1
+    instrument_attribution: primary
+    research_question: "Has the bonus changed realised (operating) capacity?"
+    pillar: tools
+    outcome_id: deployment
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Evidence on projects completing the queue is weak: RD completion effects are insignificantly negative, while the DiD shows higher operating MW but no significant change in operating project counts, with pre-trends in 2020."
+    mechanism: "Queue times of about five years mean little realised capacity could yet respond."
+    conditions: "Data through mid-2024."
+    limitations: "Too early to observe built capacity; author proposes EIA-860 follow-up."
+    design_features_tested: []
+    source_location: "p. 17 (RD discussion); Table 6, p. 22; Figure 7, p. 23; Section 5.2, p. 29"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: ashenfarb2024placebased-f5
+    policy_case_id: ashenfarb2024placebased-pc1
+    instrument_attribution: primary
+    research_question: "Does place-based targeting raise or lower the emissions benefit of clean electricity subsidies?"
+    pillar: tools
+    outcome_id: emissions
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: modelled
+    principal_result: "Using Cambium projected marginal emission rates, Energy Communities have cleaner marginal generation in the near term (lower abatement per clean MWh) but dirtier marginal generation after about 2030, so the targeting trade-off reverses over the asset life."
+    mechanism: "Location-specific marginal emission rates and grid congestion determine displaced fossil generation."
+    conditions: "Depends on Cambium scenario projections; compares all Energy Communities with all others."
+    limitations: "Descriptive comparison of projected averages, including sites unsuitable for renewables; the planned simulation of actual siting shifts was not yet done."
+    design_features_tested:
+      - {feature: geographic_restriction, result: "Place restriction lowers near-term abatement per MWh, raises it after about 2030 (projection)."}
+    source_location: "Section 4.2-4.3, Figures 8-9, p. 25-27"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: ashenfarb2024placebased-e1
+    finding_id: ashenfarb2024placebased-f3
+    outcome_measure: "Monthly county queue entry, number of projects"
+    treatment_measure: "Coal-mine-closure Energy Community county x post-IRA"
+    estimate: 0.014
+    unit: "projects per county-month"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.007
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "13,260 county-months"
+    estimation_method: "IPW-weighted difference-in-differences"
+    specification: "Balancing-authority-by-year FE; income, wages, population, employment, DNI and wind controls; SE clustered by county"
+    time_horizon: "September 2022 to mid-2024"
+    baseline: "Neighbouring non-Energy Community counties"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Queue entry is not construction; county coding understates tract-level effect."
+    source_location: "Table 6, col. Queued Projects, p. 22"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 6, EC x Post row, Queued Projects col. (0.014, SE 0.007, 13,260 obs.), p. 22; significance per text p. 20"
+  - estimate_id: ashenfarb2024placebased-e2
+    finding_id: ashenfarb2024placebased-f2
+    outcome_measure: "Monthly county queue withdrawals, number of projects"
+    treatment_measure: "Coal-mine-closure Energy Community county x post-IRA"
+    estimate: -0.045
+    unit: "projects per county-month"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.020
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "4,290 county-months (major ISOs/RTOs)"
+    estimation_method: "IPW-weighted difference-in-differences"
+    specification: "As Table 6; the MW withdrawal estimate is 0.021 (0.530), insignificant"
+    time_horizon: "September 2022 to mid-2024"
+    baseline: "Neighbouring non-Energy Community counties"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Pre-trends in the project-count withdrawal series (Figure 7)."
+    source_location: "Table 6, col. Withdrawn Projects, p. 22"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 6, EC x Post row, Withdrawn Projects col. (-0.045, SE 0.020, 4,290 obs.; MW 0.021, SE 0.530), p. 22; text p. 20"
+  - estimate_id: ashenfarb2024placebased-e3
+    finding_id: ashenfarb2024placebased-f4
+    outcome_measure: "Monthly county MW becoming operational"
+    treatment_measure: "Coal-mine-closure Energy Community county x post-IRA"
+    estimate: 2.395
+    unit: "MW per county-month"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 1.194
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "4,290 county-months (major ISOs/RTOs)"
+    estimation_method: "IPW-weighted difference-in-differences"
+    specification: "As Table 6; operating project count 0.009 (0.007), insignificant"
+    time_horizon: "September 2022 to mid-2024"
+    baseline: "Neighbouring non-Energy Community counties"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Table stars did not survive text extraction; the text (p. 21-22) describes the MW result as significant without giving the level, so p_lt_0.10 is the conservative reading. Operating series shows 2020 pre-trends."
+    source_location: "Table 6, col. Operating MW, p. 22"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 6, EC x Post row, Operating MW col. (2.395, SE 1.194; projects 0.009, SE 0.007), p. 22; t about 2.0, stars not legible, p_lt_0.10 kept as conservative"

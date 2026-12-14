@@ -1,0 +1,57 @@
+# Literature discovery protocol (docs/evidence_base/LITERATURE_REVIEW_PROTOCOL.md). scripts/51 runs every query
+# against OpenAlex (and Crossref for seed verification), logs it in data/evidence_base/discovery/search_log.csv and
+# writes screened candidates to data/evidence_base/discovery/candidates.csv.
+#
+# Queries are grouped by pillar/module. Each module has at least one query written to find null, negative or
+# contradictory results (stance: skeptical). Edit queries here, never in the script.
+
+protocol_version: "0.1.0"
+date_range: {from_year: 1990, to_year: 2026}
+per_query_results: 25
+
+screening:
+  min_year: 1990
+  # Title/abstract must contain at least one of these (lower case substrings).
+  include_any: [subsid, industrial policy, tariff, tax credit, tax incentive, grant, loan guarantee, procurement,
+                local content, local-content, place-based, cluster, special economic zone, export control, stockpile,
+                price floor, offtake, advance market, development bank, state aid, r&d, innovation policy,
+                learning by doing, learning-by-doing, supply chain, resilience, protection, trade policy,
+                industrial strategy, mission, state capacity, investment incentive, feed-in, auction,
+                rules of origin, standards, spillover]
+  # Clear non-matches (medical subsidy studies, agricultural price supports without industrial content, etc.).
+  exclude_any: [patients, clinical, hospital, crop yield, fisheries subsid, housing voucher, school]
+
+inclusion_criteria:
+  - Empirical, modelling, theoretical, institutional or evaluation research on a policy instrument in the taxonomy.
+  - Outcome in the outcome taxonomy (investment, industrial, security, energy, fiscal, distributional, international, institutional).
+  - Credible venue: peer-reviewed journal, established working-paper series, government evaluation or audit, international organisation.
+exclusion_criteria:
+  - Advocacy pieces without original evidence or synthesis method.
+  - Studies whose only outcome is announced investment with no counterfactual, unless recorded as descriptive.
+  - Duplicates and earlier versions of an included study (recorded as related_versions).
+
+queries:
+  - {id: Q01, module: sectors, stance: neutral, query: "industrial policy causal effect sector targeting"}
+  - {id: Q02, module: sectors, stance: skeptical, query: "industrial policy failure misallocation subsidies inefficient"}
+  - {id: Q03, module: sectors, stance: neutral, query: "infant industry protection learning by doing evidence"}
+  - {id: Q04, module: tools, stance: neutral, query: "investment tax credit firm investment response quasi-experimental"}
+  - {id: Q05, module: tools, stance: skeptical, query: "business subsidies no effect employment productivity additionality"}
+  - {id: Q06, module: tools, stance: neutral, query: "production subsidy manufacturing learning curve clean technology"}
+  - {id: Q07, module: tools, stance: neutral, query: "loan guarantee program evaluation additionality firms"}
+  - {id: Q08, module: tools, stance: skeptical, query: "public venture capital crowding out evaluation"}
+  - {id: Q09, module: tools, stance: neutral, query: "advance market commitment offtake agreement evaluation"}
+  - {id: Q10, module: tools, stance: neutral, query: "local content requirements effects cost capabilities renewable"}
+  - {id: Q11, module: tools, stance: skeptical, query: "tariffs downstream manufacturing employment input costs"}
+  - {id: Q12, module: tools, stance: neutral, query: "price floor critical minerals stockpile policy"}
+  - {id: Q13, module: tools, stance: neutral, query: "demand-pull technology-push policy interaction innovation"}
+  - {id: Q14, module: complementarity, stance: neutral, query: "policy mix complementarity renewable energy deployment manufacturing"}
+  - {id: Q15, module: sequencing, stance: neutral, query: "policy sequencing decarbonization ratchet political coalitions"}
+  - {id: Q16, module: clusters, stance: neutral, query: "place-based policy evaluation local employment agglomeration"}
+  - {id: Q17, module: clusters, stance: skeptical, query: "special economic zones failure evaluation displacement"}
+  - {id: Q18, module: institutions, stance: neutral, query: "state capacity industrial policy implementation bureaucracy"}
+  - {id: Q19, module: institutions, stance: skeptical, query: "regulatory capture subsidies political connections firms"}
+  - {id: Q20, module: interoperability, stance: neutral, query: "international coordination industrial subsidies spillovers trading partners"}
+  - {id: Q21, module: interoperability, stance: skeptical, query: "subsidy race retaliation trade diversion industrial policy"}
+  - {id: Q22, module: resilience, stance: neutral, query: "supply chain resilience diversification reshoring welfare"}
+  - {id: Q23, module: sectors, stance: neutral, query: "battery manufacturing learning rate cost decline"}
+  - {id: Q24, module: sectors, stance: neutral, query: "nuclear construction cost learning standardization"}

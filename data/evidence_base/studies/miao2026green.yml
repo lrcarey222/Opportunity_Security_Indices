@@ -1,0 +1,225 @@
+study:
+  study_id: miao2026green
+  title: "Green Industrial Policy in the Voting Booth: The Electoral Effects of the Inflation Reduction Act"
+  authors: ["Miao, Aidan Fengcheng", "Finnegan, Jared J.", "Andersson, Julius J."]
+  year: 2026
+  journal_or_publisher: "APSA Preprints (version 2, 19 June 2026)"
+  doi: "10.33774/apsa-2026-98gg9-v2"
+  working_paper_id: ""
+  url: "https://preprints.apsanet.org/engage/api-gateway/apsa/assets/orp/resource/item/6a563941d1922e37d574917a/original/green-industrial-policy-in-the-voting-booth-the-electoral-effects-of-the-inflation-reduction-act.pdf"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    Tests whether IRA-induced private clean-energy and manufacturing investment changed 2024 voting in the counties
+    that received it. Treatment is a county having at least one IRA-linked project announcement (Rhodium/MIT Clean
+    Investment Monitor) between enactment and election day; about 1,080 treated counties are compared with about 2,000
+    never-treated counties using entropy-balanced difference-in-differences over presidential, House, Senate and
+    gubernatorial races. Point estimates on the Democratic vote share are small and mostly imprecise; splits by project
+    stage and investment size, incumbent vote share, swing areas and wind/solar backlash all return nulls. A descriptive
+    comparison shows no acceleration of county employment or wage growth after 2022 in treated counties, which the
+    authors offer, with low voter awareness and contested credit claiming, as reasons the policy did not build an
+    electoral constituency before the 2024 election. Covers only the business tax-credit component, measured at one
+    election shortly after enactment.
+  research_designs: [difference_in_differences, event_study, descriptive_statistics]
+  primary_design: difference_in_differences
+  pillars: [institutions]
+  themes: [political_economy, place_based]
+  countries: [USA]
+  technologies: [clean_energy_general, solar, batteries, electric_vehicles, wind]
+  study_period: "2000-2024 elections; treatment window 16 Aug 2022 - 5 Nov 2024"
+  funding_conflicts: "No funding statement in the preprint; acknowledgements list academic seminar feedback only. Authors at UCL and Stockholm School of Economics."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://preprints.apsanet.org/engage/api-gateway/apsa/assets/orp/resource/item/6a563941d1922e37d574917a/original/green-industrial-policy-in-the-voting-booth-the-electoral-effects-of-the-inflation-reduction-act.pdf", "https://api.crossref.org/works/10.33774/apsa-2026-98gg9-v2"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located from the batch list; bibliographic details verified via Crossref (posted 2026-07-14, v2). Read the full APSA preprint PDF (v2, dated 19 June 2026; not peer reviewed by APSA, CC BY-NC-ND): abstract, intro, sections 4-6, Tables 3-5, conclusion. Significance stars in Table 3 did not survive text extraction; significance below is taken from the authors' text."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Entropy-balanced DiD with long pre-period and county FE; treatment is announcement-based and not randomly sited, so residual selection on unobservables remains."}
+    identification_strategy: {rating: moderate, note: "Parallel trends in vote share look good after weighting (pre-period gap 0.07 pp), but investment location is chosen by firms responding to local conditions."}
+    measurement_quality: {rating: moderate, note: "Treatment coded from announcement dates in the Clean Investment Monitor; many projects were not yet built, so exposure to tangible benefits is weak."}
+    counterfactual_credibility: {rating: moderate, note: "Never-treated counties reweighted to match on politics, economy and demographics; covariate balance shown in Appendix A3."}
+    sample_coverage: {rating: high, note: "All US counties with and without IRA-linked investment, four election types."}
+    statistical_uncertainty: {rating: moderate, note: "County-clustered SEs reported; estimates are imprecise relative to plausible small effects, so modest effects cannot be ruled out."}
+    robustness: {rating: high, note: "Alternative lags, event-study specification, stage and intensity splits, incumbent outcome, 2022 as post period, swing samples all give nulls (Section 5.3, Appendices A4-A5)."}
+    external_validity: {rating: moderate, note: "One election 0-26 months after enactment in a polarised setting; longer-run feedback effects not tested."}
+    transparency_reproducibility: {rating: moderate, note: "Public data sources documented in appendix; no replication package seen."}
+    conflicts_of_interest: {rating: high, note: "No concern identified."}
+    neis_relevance: {rating: high, note: "Directly tests whether place-based IRA investment builds the political durability its design was meant to create."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Firms chose project locations; balancing on observables only."}
+    policy_endogeneity: {level: low, note: "Federal credits not targeted at counties by vote; energy-community bonuses add some place targeting."}
+    reverse_causality: {level: low, note: "Vote outcome measured after announcements; reverse effect of 2024 votes on 2022-24 announcements unlikely."}
+    omitted_variables: {level: some_concerns, note: "Concurrent local shocks (e.g. other federal spending) not controlled."}
+    pre_trend_violation: {level: low, note: "Weighted pre-treatment gap small and insignificant (Figure 3)."}
+    anticipation_effects: {level: low, note: "Treatment defined from enactment; pre-period votes predate the law."}
+    treatment_heterogeneity: {level: some_concerns, note: "Effects by stage and intensity go in different directions, all imprecise."}
+    spillovers_to_controls: {level: some_concerns, note: "Benefits and credit-claiming may spill across county lines within states and media markets."}
+    survivorship_bias: {level: low, note: "Announced projects included regardless of later cancellation."}
+    publication_bias: {level: low, note: "Reports a null result."}
+    model_dependence: {level: low, note: "Event-study and lag-structure alternatives give the same answer."}
+  us_applicability: {rating: high, note: "US federal policy evaluated directly; bears on the political durability of IRA-style credits."}
+
+policy_cases:
+  - policy_case_id: miao2026green-pc1
+    program: "IRA business clean-energy and manufacturing tax credits, measured through IRA-linked private investment announcements by county"
+    legislation: ["IRA 45X", "IRA 48C", "IRA 45/45Y", "IRA 48/48E"]
+    instrument_ids: [investment_tax_credit, production_tax_credit]
+    objective: "Emissions reduction alongside onshoring and local economic benefits; politically, building a constituency of beneficiaries that sustains the policy."
+    rationales: [environmental_externalities, distributional_regional]
+    rationale_evidence: "Rationale assumed; the study tests a political-economy claim (concentrated benefits generate support), not the economic rationale."
+    barriers: [high_upfront_capital, operating_cost_disadvantage]
+    country: USA
+    geographic_scale: local
+    technologies: [clean_energy_general, solar, batteries, electric_vehicles, wind]
+    supply_chain_nodes: [Deployment, Assembly, Components]
+    technical_maturity: mature_competition
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Most treated projects were solar generation; manufacturing projects are a minority (Table 1)."
+    implementation_period: "2022-2024 (treatment window to election day)"
+    policy_intensity: "Above-median per-capita IRA capex threshold USD 2,287 (2023 USD); 2,672 projects in 1,083 counties"
+    eligibility: "Private projects qualifying for IRA business credits"
+    conditionality: "Prevailing wage/apprenticeship and bonus adders (domestic content, energy communities)"
+    design_features: [geographic_restriction, domestic_content]
+    complementary_policies: "IIJA and CHIPS spending running concurrently, not separated."
+    institutional_arrangements: "Tax credits administered by Treasury/IRS; credit claiming contested by state governors."
+
+findings:
+  - finding_id: miao2026green-f1
+    policy_case_id: miao2026green-pc1
+    instrument_attribution: package
+    research_question: "Did IRA-linked investment generate electoral reward or punishment for the enacting party in 2024?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Counties receiving IRA-linked investment showed no consistent change in Democratic vote share in the 2024 presidential, House, Senate or gubernatorial races relative to reweighted never-treated counties. The presidential estimate is 0.084 pp with SE 0.361; a Senate estimate near 1 pp loses significance in robustness checks."
+    mechanism: "Concentrated, front-loaded benefits were expected to build support; authors suggest benefits were not yet visible, awareness was low and credit was contested."
+    conditions: "2024 election, 0-26 months after enactment; announcement-based treatment; business credits only."
+    limitations: "Imprecise estimates cannot exclude small effects; one election; announcement is a weak proxy for tangible local benefits."
+    design_features_tested: [{feature: geographic_restriction, result: "Spatially concentrated investment did not produce a local electoral reward before the 2024 election."}]
+    source_location: "Table 3, p. 16; Section 5.1, p. 14; Section 5.3, p. 18"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: miao2026green-f2
+    policy_case_id: miao2026green-pc1
+    instrument_attribution: package
+    research_question: "Do more advanced or larger projects generate electoral effects?"
+    pillar: institutions
+    outcome_id: policy_durability
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Neither project stage (announced, under construction, operating) nor investment intensity predicts presidential vote share; point estimates for the highest-investment counties are negative, all statistically insignificant."
+    mechanism: "If visible economic activity drives support, effects should rise with stage and scale; they do not."
+    conditions: "Presidential vote, 2024; intensity thresholds from median to 90th percentile per-capita capex."
+    limitations: "Small treated subsamples (43 counties construction-only) make these tests low-powered."
+    design_features_tested: []
+    source_location: "Table 4, p. 16; Table 5, p. 17; text pp. 17-18"
+    strategic_choices: [accelerate]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: miao2026green-f3
+    policy_case_id: miao2026green-pc1
+    instrument_attribution: package
+    research_question: "Did IRA-linked investment raise local employment or wages before the 2024 election?"
+    pillar: tools
+    outcome_id: employment
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: descriptive
+    principal_result: "Average private employment and wage growth (QCEW) in treated and control counties track each other closely from 2016 to 2024, with no acceleration after 2022 in treated counties; both slowed at similar rates."
+    mechanism: "Most projects were solar, which needs few workers once operating, and many projects were only announced."
+    conditions: "County averages through 2024; short window after enactment."
+    limitations: "Plotted means, not a regression; too early to capture construction peaks or manufacturing ramp-up."
+    design_features_tested: []
+    source_location: "Section 6.1 and Figure 4, pp. 18-19"
+    strategic_choices: [accelerate]
+    relevance: high
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: miao2026green-e1
+    finding_id: miao2026green-f1
+    outcome_measure: "Democratic presidential vote share, county level"
+    treatment_measure: "Post x treated (county received at least one IRA-linked private investment announcement, Aug 2022 - Nov 2024)"
+    estimate: 0.084
+    unit: "percentage points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.361
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "21,573 county-elections; 1,083 treated, 1,999 control counties"
+    estimation_method: "Entropy-balanced difference-in-differences, county and time FE, SE clustered by county"
+    specification: "Table 3 col. 1; pre-treatment elections 2000-2020, outcome lags 2016 and 2020"
+    time_horizon: "2024 election"
+    baseline: "Pre-IRA mean Democratic presidential share 40.3 percent in treated vs 35.5 percent in unweighted control counties (p. 13)"
+    geography: USA
+    technology: clean_energy_general
+    transferability: "US counties; announcement-based exposure to business credits"
+    source_location: "Table 3, col. 1, p. 16"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 3, col. 1, p. 16 (0.084, SE 0.361; baseline 40.3 vs 35.5 at p. 13)"
+  - estimate_id: miao2026green-e2
+    finding_id: miao2026green-f1
+    outcome_measure: "Democratic Senate vote share (Class 1 seats, 2018 vs 2024), county level"
+    treatment_measure: "Post x treated"
+    estimate: 0.995
+    unit: "percentage points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.493
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "3,482 county-elections; 726 treated, 1,015 control counties"
+    estimation_method: "Entropy-balanced difference-in-differences, county and time FE, SE clustered by county"
+    specification: "Table 3 col. 3; outcome lag 2018"
+    time_horizon: "2024 election"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: "Senate races in 33 states only"
+    source_location: "Table 3, col. 3, p. 16; Section 5.3, p. 18 (authors state the Senate result loses significance in robustness tests)"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-12: corrected significance from not_reported to p_lt_0.05. Value 0.995 (SE 0.493) confirmed at Table 3, col. 3, p. 16; stars were lost in extraction but the text (p. 16) says only the Senate estimate reaches conventional significance (t = 2.02), and Section 5.3 (p. 18) says it loses significance in robustness checks."
+  - estimate_id: miao2026green-e3
+    finding_id: miao2026green-f2
+    outcome_measure: "Democratic presidential vote share, county level"
+    treatment_measure: "Post x treated, counties above 90th percentile per-capita IRA capex (USD 45,651)"
+    estimate: -0.338
+    unit: "percentage points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.588
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "14,756 county-elections; 109 treated, 1,999 control counties"
+    estimation_method: "Entropy-balanced difference-in-differences, county and time FE"
+    specification: "Table 5 col. 3"
+    time_horizon: "2024 election"
+    baseline: ""
+    geography: USA
+    technology: clean_energy_general
+    transferability: ""
+    source_location: "Table 5, col. 3, p. 17"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at Table 5, col. 3, p. 17 (-0.338, SE 0.588; 109 treated counties)"

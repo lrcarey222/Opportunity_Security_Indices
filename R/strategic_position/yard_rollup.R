@@ -157,7 +157,10 @@ sp_layer_choice <- function(layers, cells, attrs, cfg = list(), post_cfg = list(
   ref <- if ("siv_score" %in% names(cells)) cells$siv_score[cells$supply_chain %in% SP_IO_PRODUCING_STAGES] else NULL
   x <- sp_strategic_value(x, attrs, cfg, ref = ref)
   x <- sp_large_yard_case(x, attrs, cfg)
-  x <- sp_decision_choice(x, cfg, post_cfg)
+  # the prize leeway reads the cells' choices before leeway (downstream stages of the same economy and technology)
+  down <- if ("choice_base" %in% names(cells)) data.frame(iso3 = cells$iso3, tech = cells$tech, supply_chain = cells$supply_chain,
+                                                          choice = cells$choice_base) else NULL
+  x <- sp_decision_choice(x, cfg, post_cfg, downstream = down)
   x$choice_reason <- sp_choice_reason(x, cfg)
   x
 }

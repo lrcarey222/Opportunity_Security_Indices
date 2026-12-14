@@ -1,0 +1,22 @@
+"intervention_id","institution","authority","authority_status","env","feasible"
+"GRA_SYN_LPO","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","existing","existing",TRUE
+"GRA_SYN_GRANT","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","existing","existing",TRUE
+"GRA_SYN_CFD","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","incremental","existing",FALSE
+"GRA_NAT_LPO","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","existing","existing",TRUE
+"GRA_NAT_GRANT","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","existing","existing",TRUE
+"GRA_NAT_CFD","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","incremental","existing",FALSE
+"GRA_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitments (verify)","existing","existing",TRUE
+"GRA_SYN_LPO","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","existing","incremental",TRUE
+"GRA_SYN_GRANT","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","existing","incremental",TRUE
+"GRA_SYN_CFD","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","incremental","incremental",TRUE
+"GRA_NAT_LPO","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","existing","incremental",TRUE
+"GRA_NAT_GRANT","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","existing","incremental",TRUE
+"GRA_NAT_CFD","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","incremental","incremental",TRUE
+"GRA_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitments (verify)","existing","incremental",TRUE
+"GRA_SYN_LPO","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","existing","comprehensive",TRUE
+"GRA_SYN_GRANT","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","existing","comprehensive",TRUE
+"GRA_SYN_CFD","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","incremental","comprehensive",TRUE
+"GRA_NAT_LPO","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","existing","comprehensive",TRUE
+"GRA_NAT_GRANT","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","existing","comprehensive",TRUE
+"GRA_NAT_CFD","DOE_LPO","Title 17 / ATVM loan; CfD needs new authority (verify)","incremental","comprehensive",TRUE
+"GRA_ALLY_OFFTAKE","DOD_DPA","DPA Title III purchase commitments (verify)","existing","comprehensive",TRUE

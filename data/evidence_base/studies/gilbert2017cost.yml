@@ -1,0 +1,214 @@
+study:
+  study_id: gilbert2017cost
+  title: "Cost overruns and financial risk in the construction of nuclear power reactors: A critical appraisal"
+  authors: ["Gilbert, Alexander", "Sovacool, Benjamin K.", "Johnstone, Phil", "Stirling, Andy"]
+  year: 2017
+  journal_or_publisher: "Energy Policy 102, 644-649"
+  doi: "10.1016/j.enpol.2016.04.001"
+  working_paper_id: ""
+  url: "https://sussex.figshare.com/articles/journal_contribution/Cost_overruns_and_financial_risk_in_the_construction_of_nuclear_power_reactors_a_critical_appraisal/23440592"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "Accepted manuscript 'Clean-v5', University of Sussex repository (version read)", url: "https://ndownloader.figshare.com/files/41151548", relation: accepted_manuscript}
+  summary: >-
+    A rejoinder to Lovering, Yip and Nordhaus (2016), who argued from overnight capital costs that nuclear power has
+    no inherent cost-escalation trend. The authors argue that overnight costs exclude interest during construction and
+    project-level cost and time overruns, which are central to nuclear financial risk; that Lovering et al. do not
+    normalise for input prices, exchange rates and interest rates; and that their key counterexample, South Korea, rests
+    on unaudited utility-reported figures with inconsistent reactor counts. Drawing on the authors' own earlier
+    datasets (Sovacool et al. 2014), they report that almost all reactors overran, with a median overrun of 65 percent,
+    and that nuclear's mean cost escalation far exceeds that of hydro, thermal, wind and solar projects. They add
+    uncosted liability caps and accident risk as hidden public costs. A critique that reuses earlier data, not new
+    estimation.
+  research_designs: [literature_review, descriptive_statistics]
+  primary_design: literature_review
+  pillars: [sectors]
+  themes: []
+  countries: [WLD, USA, FRA, KOR, CAN, IND, JPN, GBR, CHE]
+  technologies: [nuclear]
+  study_period: "1969-2005 reactor sample (Sovacool et al. 2014); historical fleet"
+  funding_conflicts: "No funding statement in the accepted manuscript. Authors critique a study and rely on their own prior datasets (Sovacool et al. 2014a,b,c); authors are associated with work critical of nuclear economics."
+  full_text_availability: open_access
+  sources_consulted: ["https://ndownloader.figshare.com/files/41151548", "https://api.figshare.com/v2/articles/23440592", "https://api.crossref.org/works/10.1016/j.enpol.2016.04.001", "https://api.openalex.org/works?search=cost%20overruns%20and%20financial%20risk%20in%20the%20construction%20of%20nuclear%20power%20reactors"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Crossref gives Energy Policy 102 (2017) pp. 644-649 (batch hint said 2016, the online year), so the id uses 2017. Read the full accepted manuscript from the Sussex figshare repository (located via OpenAlex). Page numbers are manuscript running heads ('Cost Overruns N')."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: not_applicable, note: "Critique; no estimation."}
+    identification_strategy: {rating: not_applicable, note: "No causal design."}
+    measurement_quality: {rating: moderate, note: "Sound point that overnight costs omit financing and overruns; overrun statistics come from the authors' earlier dataset, measured against initial budgets that may be strategically low."}
+    counterfactual_credibility: {rating: not_applicable, note: "No counterfactual."}
+    sample_coverage: {rating: moderate, note: "180 reactors in 7 countries in the cited dataset vs 349 in Lovering et al.; excludes South Korea and recent builds."}
+    statistical_uncertainty: {rating: not_applicable, note: "Descriptive statistics only."}
+    robustness: {rating: low, note: "Does not re-run Lovering et al.'s analysis with financing costs included."}
+    external_validity: {rating: moderate, note: "Overrun risk for large site-built projects applies broadly; comparisons with solar and wind rely on different project scales."}
+    transparency_reproducibility: {rating: moderate, note: "Underlying overrun data said to be public in Sovacool et al. 2014b."}
+    conflicts_of_interest: {rating: moderate, note: "No funding conflict, but the authors defend their own prior work in an adversarial exchange."}
+    neis_relevance: {rating: high, note: "Bears on whether nuclear support can expect learning and on the public financial risk of new builds."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Cited reactor sample limited to projects with publicly verifiable budgets and outturns."}
+    policy_endogeneity: {level: not_applicable, note: "No estimation."}
+    reverse_causality: {level: not_applicable, note: "No estimation."}
+    omitted_variables: {level: not_applicable, note: "No estimation."}
+    pre_trend_violation: {level: not_applicable, note: "No estimation."}
+    anticipation_effects: {level: not_applicable, note: "No estimation."}
+    treatment_heterogeneity: {level: some_concerns, note: "Argues country-level trends (Korea) do not generalise; heterogeneity cuts both ways."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: some_concerns, note: "Cancelled reactors largely absent from both sides' cost series."}
+    publication_bias: {level: unclear, note: "Adversarial exchange; selective emphasis possible on both sides."}
+    model_dependence: {level: not_applicable, note: "No model."}
+  us_applicability: {rating: high, note: "Financing-cost and overrun risk is central to US FOAK reactor support (loan guarantees, cost-overrun insurance, DOE demonstrations)."}
+
+policy_cases:
+  - policy_case_id: gilbert2017cost-pc1
+    program: "National nuclear new-build programmes as assessed by Lovering et al. (2016) and the Sovacool et al. (2014) overrun dataset"
+    legislation: []
+    instrument_ids: [sectoral_policy_package]
+    objective: "Build nuclear generation at predictable and falling cost."
+    rationales: [learning_externalities, environmental_externalities]
+    rationale_evidence: "The learning rationale is disputed; the authors argue the evidence shows escalation and pervasive overruns."
+    barriers: [construction_risk, high_cost_of_capital, high_upfront_capital]
+    country: WLD
+    geographic_scale: multilateral
+    technologies: [nuclear]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: early_replication
+    commercial_maturity: early_replication
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1969-2005 (cited sample); historical fleet"
+    policy_intensity: ""
+    eligibility: ""
+    conditionality: ""
+    design_features: [risk_sharing]
+    complementary_policies: "Liability caps (e.g. statutory limits on accident insurance) noted as a hidden subsidy."
+    institutional_arrangements: "Mix of regulated utilities and state-owned builders; state secrecy limits cost disclosure."
+
+findings:
+  - finding_id: gilbert2017cost-f1
+    policy_case_id: gilbert2017cost-pc1
+    research_question: "Do overnight capital costs capture the cost risk of nuclear construction?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: synthesis
+    principal_result: "Overnight costs omit interest during construction (by Lovering et al.'s own figures 12-54 percent of upfront cost, averaging 46 percent for US reactors) and omit project-level overruns, and are not normalised for input prices, so they understate both cost escalation and financing risk."
+    mechanism: "Long, uncertain build times compound financing costs; overruns are concentrated in time-related costs."
+    conditions: "Large site-built reactors with long lead times."
+    limitations: "Argued, not re-estimated."
+    design_features_tested: []
+    source_location: "Section 'Worrying methodological assumptions', manuscript pp. 2-6"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gilbert2017cost-f2
+    policy_case_id: gilbert2017cost-pc1
+    research_question: "How frequent and large are nuclear construction cost overruns compared with other power technologies?"
+    pillar: sectors
+    outcome_id: unit_cost
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: descriptive
+    principal_result: "In the authors' 180-reactor dataset, over 97 percent of projects overran, the median overrun was 65 percent and more than a quarter overran by over 179 percent; mean cost escalation for nuclear (117 percent) far exceeds hydro (71), thermal (13), wind (8) and solar (1)."
+    mechanism: "Complex, bespoke, site-built projects with long construction periods are prone to delay and redesign."
+    conditions: "Reactors built 1969-2005 in Canada, France, India, Japan, Switzerland, UK and US."
+    limitations: "Reuses the authors' earlier data; overruns measured against initial estimates, which may be optimistic; excludes Korea."
+    design_features_tested: []
+    source_location: "Section 'Limited comparative novelty', manuscript pp. 7-9; Figure 1, Table 1, Figure 2"
+    strategic_choices: [watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gilbert2017cost-f3
+    policy_case_id: gilbert2017cost-pc1
+    research_question: "Does the South Korean experience show that nuclear costs can fall with programme learning?"
+    pillar: sectors
+    outcome_id: learning
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: synthesis
+    principal_result: "The authors argue the Korean decline rests on unaudited utility-reported costs with inconsistent reactor counts (24 to 28 across sections) and possibly estimates for incomplete units, and that recent Korean overnight costs, about USD 2,000/kW, remain at the high end of 1970s global costs."
+    mechanism: "Self-reported data cannot be verified; country-level declines may not reflect intrinsic technology learning."
+    conditions: "Korean programme as reported in Lovering et al."
+    limitations: "Raises doubts about data quality without showing that the Korean trend is wrong."
+    design_features_tested: []
+    source_location: "Manuscript pp. 6-8"
+    strategic_choices: [catch_up, watch]
+    relevance: high
+    verification_status: draft_extraction
+  - finding_id: gilbert2017cost-f4
+    policy_case_id: gilbert2017cost-pc1
+    research_question: "Are the public financial risks of nuclear power fully counted?"
+    pillar: sectors
+    outcome_id: public_financial_exposure
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: synthesis
+    principal_result: "Caps on accident liability and insurance shift the cost of severe accidents to the public, a hidden subsidy rarely included in cost comparisons; cited estimates put Chernobyl at USD 259 billion and Fukushima at USD 166 billion, mostly borne publicly."
+    mechanism: "Statutory liability limits and state backstops externalise tail risk."
+    conditions: "Jurisdictions with liability caps."
+    limitations: "Relies on cited studies (Wheatley et al. 2016) rather than new analysis."
+    design_features_tested: [{feature: risk_sharing, result: "Liability caps place catastrophic downside risk on the public."}]
+    source_location: "Section 'Biased interpretation', manuscript p. 11"
+    strategic_choices: [watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: gilbert2017cost-e1
+    finding_id: gilbert2017cost-f2
+    outcome_measure: "Construction cost overrun of the median nuclear reactor (percent over initial estimate)"
+    treatment_measure: "Not applicable (descriptive)"
+    estimate: 65
+    unit: "percent overrun (median reactor; equivalent to 578 USD/kWe)"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "180 reactors, 7 countries, 1969-2005 (Sovacool et al. 2014b dataset)"
+    estimation_method: "Descriptive statistics"
+    specification: ""
+    time_horizon: "1969-2005"
+    baseline: "Initial cost estimate"
+    geography: WLD
+    technology: nuclear
+    transferability: "Historical large LWRs"
+    source_location: "Manuscript p. 8 and Figure 1"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at manuscript p. 8 (median overrun 65 percent, 578 USD/kWe; 180 reactors, 7 countries, 1969-2005 at p. 7)"
+  - estimate_id: gilbert2017cost-e2
+    finding_id: gilbert2017cost-f2
+    outcome_measure: "Mean cost escalation of nuclear reactors"
+    treatment_measure: "Not applicable (descriptive comparison with hydro 71, thermal 13, wind 8, solar 1 percent)"
+    estimate: 117
+    unit: "percent mean cost escalation"
+    estimate_type: descriptive_statistic
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Peer-reviewed infrastructure overrun studies compiled by the authors"
+    estimation_method: "Descriptive statistics"
+    specification: ""
+    time_horizon: ""
+    baseline: "Initial cost estimate"
+    geography: WLD
+    technology: nuclear
+    transferability: ""
+    source_location: "Manuscript p. 9 and Figure 2"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at manuscript p. 9 (nuclear 117 percent vs hydro 71, thermal 13, wind 8, solar 1)"

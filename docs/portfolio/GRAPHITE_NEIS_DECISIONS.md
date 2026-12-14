@@ -6,17 +6,17 @@ The portfolio model can be calibrated for battery-grade graphite (`US_GRAPHITE`)
 
 The floor is the share of US cell-plant anode demand that must still be supplied if adversary supply is cut off. It is the model's main security requirement for graphite.
 
-To show the scale of the choice, here is **2030 central demand (586 kt)** against trusted supply that survives a China cutoff:
+To show the scale of the choice, here is **2030 central demand (546 kt)** against trusted supply that survives a China cutoff:
 - **Domestic:** 14.7 kt (IEA projection), or about 29 kt if GCIM's under-construction 14.5 kt is completed.
 - **Non-China imports:** 74 kt in 2024 across the three HS codes. This is an upper bound for battery-grade material, since the codes include non-battery graphite.
 
 | Floor | Required in 2030 | Trusted supply (89–103 kt) | Additional trusted capacity needed |
 |---|---|---|---|
-| 25% | 147 kt | 89–103 kt | about 44–58 kt |
-| 50% | 293 kt | 89–103 kt | about 190–204 kt |
-| 75% | 440 kt | 89–103 kt | about 337–351 kt |
+| 25% | 137 kt | 89–103 kt | about 34–48 kt |
+| 50% | 273 kt | 89–103 kt | about 170–184 kt |
+| 75% | 410 kt | 89–103 kt | about 307–321 kt |
 
-This table is arithmetic to frame the decision, not a model result. It ignores ramp-up, partner disruption and the demand band: 2030 demand could be 302–953 kt.
+This table is arithmetic to frame the decision, not a model result. It ignores ramp-up, partner disruption and the demand band: 2030 demand could be 281–888 kt.
 
 **Decision:** the floor value, and the year it must hold (2030, 2033 or 2036). It could be set as a range for the model to cost; the cost-of-resilience frontier then shows the price of each step.
 
@@ -40,7 +40,7 @@ The default treats only China as adversary for graphite. **Decision:** keep Chin
 `config/portfolio/pilot_us/graphite_demand.yml` holds four choices that NEIS should accept or replace:
 - **Utilisation of US cell plants:** 0.4/0.5/0.65 in 2025, rising to 0.6/0.75/0.85 by 2035. The 2025 values sit below an IEA-based upper bound of about 0.79.
 - **Pipeline completion:** 50–100% of under-construction and 0–80% of announced cell capacity online by 2030–2035.
-- **Graphite intensity:** 1,000 t/GWh central (range 800–1,100), from the global mix. It will move once chemistry-specific values are filled in; US cells are about 80% nickel chemistries.
+- **Graphite intensity:** 931 t/GWh central (745–1,024), from BatPaC 6.0 by chemistry at an 80% nickel / 20% LFP mix held constant.
 - **Demand definition:** feedstock for US cell plants, not graphite embedded in imported cells.
 
 ## 5. Candidate interventions to keep or drop
@@ -57,4 +57,4 @@ The pilot list (`config/portfolio/pilot_us/interventions_curated.csv`) has six g
 
 ## What happens after these decisions
 
-With the floor, stress cases and adversary definition set, the next step is plant economics for 2–3 representative anode plants (backlog P2). After that the model can run its first calibrated graphite scenarios: the minimum fiscal cost of each floor, and which package mix delivers it.
+Provisional plant economics are in [GRAPHITE_ECONOMICS.md](GRAPHITE_ECONOMICS.md). A US synthetic plant needs about $4,100/t, and a natural AAM plant about $2,000/t, of security value to break even for the nation. That is the price of the floor per tonne of domestic output. Once those package values are promoted into the intervention table, the model can run its first calibrated graphite scenarios: the minimum fiscal cost of each floor, and which package mix delivers it.

@@ -84,7 +84,8 @@
 "Electric Grid","Assembly","hvdc-control","deploy","deploy",106
 "Electric Grid","Assembly","hvdc-control","not_assessed","not_assessed",9
 "Electric Grid","Assembly","hvdc-control",,,5
-"Electric Grid","Refining","goes","compete","deploy",60
+"Electric Grid","Refining","goes","compete","compete",1
+"Electric Grid","Refining","goes","compete","deploy",59
 "Electric Grid","Refining","goes","deploy","deploy",107
 "Electric Grid","Refining","goes","not_assessed","not_assessed",9
 "Electric Grid","Refining","goes","secure","deploy",38
@@ -175,7 +176,8 @@
 "Solar","Components","pv-nextgen","deploy","deploy",116
 "Solar","Components","pv-nextgen","not_assessed","not_assessed",9
 "Solar","Components","pv-nextgen",,,5
-"Solar","Refining","polysilicon","compete","deploy",80
+"Solar","Refining","polysilicon","compete","compete",1
+"Solar","Refining","polysilicon","compete","deploy",79
 "Solar","Refining","polysilicon","deploy","deploy",123
 "Solar","Refining","polysilicon","not_assessed","not_assessed",11
 "Solar","Refining","polysilicon",,,5
@@ -192,8 +194,8 @@
 "Wind","Components","ree-magnets","secure","compete",47
 "Wind","Components","ree-magnets","secure","deploy",26
 "Wind","Components","ree-magnets",,,5
-"Wind","Refining","ree-separation","compete","compete",59
-"Wind","Refining","ree-separation","compete","deploy",8
+"Wind","Refining","ree-separation","compete","compete",61
+"Wind","Refining","ree-separation","compete","deploy",6
 "Wind","Refining","ree-separation","deploy","deploy",119
 "Wind","Refining","ree-separation","not_assessed","not_assessed",11
 "Wind","Refining","ree-separation","secure","compete",13
