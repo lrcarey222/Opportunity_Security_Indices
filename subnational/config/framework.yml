@@ -1,0 +1,178 @@
+# AIZ Landscape Assessment Framework, encoded.
+#
+# Source: "AIZ Landscape Assessment Framework" (docx). Text in `objective`, `question` and `rubric`
+# is the framework's own; `pilot_*` values are this pilot's choices for the framework's
+# [PLACEHOLDER] thresholds and are the knobs a reviewer should tune.
+
+version: 0.1.0-pilot
+
+data_source_tags:
+  P: Public data
+  C: Commercial data
+  R: Existing research
+  S: Stakeholder engagement
+
+rating_scale: {Low: 0, Moderate: 1, High: 2}
+
+# Phase 3: five submetrics each for Fit and Readiness, max 10 points each.
+overall_bands:
+  High: [8, 10]
+  Moderate: [4, 7]
+  Low: [0, 3]
+
+tiers:
+  - id: Tier 1
+    name: Priority Pilot Candidates
+    rule: "High Fit, Moderate-to-High Readiness"
+    description: Compelling industrial opportunity, meaningful catalytic potential, and a credible implementation pathway.
+    next_step: Advance to pilot scoping, partner validation, and detailed feasibility assessment.
+  - id: Tier 2
+    name: Emerging Opportunities
+    rule: "Moderate Fit, Moderate-to-High Readiness"
+    description: Promising opportunity requiring further planning, investment, or capacity building.
+    next_step: Pursue targeted predevelopment, capacity building, or additional validation.
+  - id: Tier 3
+    name: Long-Term or Lower-Priority Candidates
+    rule: "Low Fit or Readiness"
+    description: Limited opportunity, unresolved barriers, or weak evidence of AIZ additionality.
+    next_step: Do not prioritize for the current pilot; revisit if conditions change.
+
+# ---------------------------------------------------------------- Phase 1 screening
+phase1:
+  industrial_land:
+    question: Is there a plausible concentration of land or facilities suitable for industrial development?
+    eligibility_text: "[PLACEHOLDER] e.g., >= X contiguous acres or > X total acres"
+    pilot_min_contiguous_acres: 100    # one industrial cluster (polygons within ~150 m) of at least this size
+    pilot_min_total_acres: 500         # or this much mapped industrial land across the candidate
+    source: OpenStreetMap industrial land use (proxy; framework's WA example is the WA DOC Zoning Atlas)
+  critical_infrastructure:
+    question: Is the geography near energy infrastructure that could potentially support additional industrial demand?
+    eligibility_text: "[PLACEHOLDER] e.g., within X miles of a >= 150 kV substation or transmission line"
+    pilot_max_miles: 3
+    pilot_min_kv: 230                  # first common US class above the framework's 150 kV example (161 kV is rare)
+    pilot_cluster_min_acres: 100       # the land that must be near the infrastructure
+  industrial_opportunity:
+    question: Does the geography show a credible industrial opportunity? (Step 2)
+    pilot_any_of:
+      mfg_emp_min: 5000
+      mfg_lq_min: 1.25
+      mfg_lq_with_emp_min: 2000
+      cim_mfg_capex_musd_min: 250
+      ghgrp_industrial_tco2e_min: 1000000
+
+# ---------------------------------------------------------------- Phase 2 dimensions
+dimensions:
+  # ---- Fit (cross-cutting evaluation)
+  - id: fit_competitiveness
+    group: Fit
+    name: Industrial Competitiveness & Growth Potential
+    objective: Identify existing industrial strengths and credible opportunities for manufacturing growth.
+    criteria: Manufacturing specialization; industrial clusters; anchor employers; supply chains; research and innovation assets; recent and planned investments; market opportunities; sector competitiveness
+    question: Does the region have a defensible competitive advantage in one or more priority sectors?
+    confidence_ceiling: High
+  - id: fit_decarbonization
+    group: Fit
+    name: Sector Decarbonization Potential
+    objective: Assess the relevance of the region's industrial opportunities to clean technology manufacturing and industrial decarbonization.
+    criteria: Alignment with priority clean technology sectors; potential to expand clean technology production; opportunities to reduce industrial emissions; relevant supply-chain capabilities
+    question: How much could AIZ-enabled growth contribute to clean technology production or industrial emissions reduction?
+    confidence_ceiling: High
+  - id: fit_feasibility
+    group: Fit
+    name: Public Capacity, Buy-in & Implementation Feasibility
+    objective: Assess whether an AIZ could realistically be established and advanced within the intended implementation timeframe.
+    criteria: Institutional capacity; public-sector commitment; existing resources; plausible zoning/permitting pathway; ability to address major development constraints
+    question: Can the major constraints realistically be resolved within the pilot timeframe and budget?
+    confidence_ceiling: Medium
+  - id: fit_catalytic
+    group: Fit
+    name: AIZ Catalytic Potential
+    objective: Determine whether a coordinated, place-based AIZ intervention could unlock industrial growth or accelerate investment beyond what would likely occur through existing programs or individual projects.
+    criteria: Shared infrastructure needs; opportunities for proactive site preparation; regulatory coordination; economies of scale; potential to attract or accelerate additional investment
+    question: What could an AIZ make possible that is unlikely to happen otherwise?
+    confidence_ceiling: Medium
+  - id: fit_demonstration
+    group: Fit
+    name: Demonstration Value
+    objective: Assess whether a successful AIZ pilot could demonstrate an approach that could be replicated or adapted elsewhere.
+    criteria: Transferability of the intervention model; relevance to common industrial development challenges; potential to generate actionable learning; applicability to broader policy and investment approaches
+    question: Would success here generate lessons relevant to other regions and states?
+    confidence_ceiling: Low
+  # ---- Readiness (the five Ps)
+  - id: rdy_people
+    group: Readiness
+    name: "People – Workforce, Coalition & Community"
+    objective: Assess workforce capabilities, institutional partnerships, community priorities, and conditions needed to support industrial development.
+    core_criterion: Manufacturing Workforce Concentration
+    rubric:
+      High: "Local manufacturing employment >= X; training providers aligned to priority sectors"
+      Moderate: "Moderate manufacturing base or training capacity with identifiable gaps; partnerships exist but are not organized around industrial growth"
+      Low: "Limited manufacturing workforce and training assets; no evident coalition, or significant community opposition"
+    pilot_high_mfg_emp: 10000          # X
+    pilot_high_alt: {mfg_lq_min: 1.25, mfg_emp_min: 4000}
+    pilot_moderate_mfg_emp: 2000
+    pilot_training_min_completions: 150  # sub-baccalaureate skilled-trades awards a year
+    confidence_ceiling: Medium         # coalition, unions, community priorities are (S)
+  - id: rdy_property
+    group: Readiness
+    name: "Property – Land & Infrastructure Assets"
+    objective: Assess industrial land availability, site suitability, and supporting physical infrastructure.
+    core_criterion: Availability of Large, Contiguous, Developable Sites
+    rubric:
+      High: ">= X acres of contiguous industrial land with utilities and freight access"
+      Moderate: "Suitable land exists but requires moderate site preparation, utility extension, or remediation"
+      Low: "Limited or fragmented land; major infrastructure or remediation barriers"
+    pilot_high_contiguous_acres: 250   # X
+    pilot_moderate_contiguous_acres: 50
+    pilot_high_min_served_sites: 2     # High: >= 2 served >= 250 ac clusters (site choice) ...
+    pilot_high_single_site_acres: 500  # ... or one served cluster >= 500 ac
+    pilot_freight_max_miles: 2         # rail mainline or port
+    pilot_utility_max_miles: 3         # substation >= 115 kV, as the utilities proxy
+    confidence_ceiling: Medium         # vacancy, ownership, site prep cost are (C/S)
+  - id: rdy_power
+    group: Readiness
+    name: "Power – Energy Infrastructure & Availability"
+    objective: Assess whether existing and planned energy infrastructure could support industrial growth and identify opportunities for coordinated investment.
+    core_criterion: Proximity to Existing Energy Infrastructure
+    rubric:
+      High: "Within X miles of >= kV infrastructure"
+      Moderate: "Near infrastructure but upgrades needed or capacity is uncertain"
+      Low: "Distant from adequate infrastructure; major upgrades with long or uncertain timelines"
+    pilot_high_miles: 2                # X
+    pilot_high_kv: 230
+    pilot_moderate_miles: 5
+    pilot_moderate_kv: 115
+    pilot_price_downgrade_pctile: 85   # industrial price above this national percentile -> -0.5 point (-1 above p95)
+    pilot_points: "core proximity (2 = eligible cluster <= 2 mi of >= 230 kV, 1 = <= 5 mi of >= 115 kV) +0.5 eligible cluster <= 3 mi of >= 345 kV, +/-0.5 readiness-system PEA interconnection execution (top/bottom third of shortlist), +0.5 >= 250 MW retired or retiring generation (freed capacity), price penalty; High >= 2.5, Moderate >= 1.0"
+    confidence_ceiling: Medium         # headroom and interconnection timelines are (S)
+  - id: rdy_permitting
+    group: Readiness
+    name: "Permitting – Regulatory & Land Use Readiness"
+    objective: Assess permitting requirements, regulatory conditions, and opportunities for coordination that could reduce development uncertainty.
+    core_criterion: Identification of Major Approval Requirements
+    rubric:
+      High: "Major approval requirements identified and generally predictable; compatible zoning; agencies have a record of timely approvals or are open to coordinated review"
+      Moderate: "Requirements identifiable but with some timeline or outcome uncertainty"
+      Low: "Significant regulatory barriers, constraints, or unclear or lengthy processes"
+    confidence_ceiling: Low            # local approval records are (S)
+  - id: rdy_partner
+    group: Readiness
+    name: "Proactive State Partner – Public Leadership & Coordination"
+    objective: Assess the institutional capacity and public-sector commitment needed to organize and advance an AIZ.
+    core_criterion: Willing Public Entity Able to Convene Partners and Commit Resources
+    rubric:
+      High: "Identified public champion; demonstrated interagency coordination; committed or likely public investment"
+      Moderate: "Interested partners but limited capacity or no formal commitment"
+      Low: "No clear champion; limited capacity or interest"
+    confidence_ceiling: Low            # willingness to champion is (S)
+
+# Rated in profiles but not scored: the framework's illustrative example (Section C) lists it, while
+# the Phase 3 scoring counts five Fit submetrics. Kept visible so the team can decide.
+supplementary_dimensions:
+  - id: sup_policy_finance
+    name: Policy, Regulatory, and Financing Environment
+    note: Appears in the framework's illustrative profile (Section C) but not in the Phase 3 scoring table.
+
+# Fit ratings that are relative (no absolute rubric in the framework) use national percentiles among
+# Phase 1 shortlisted candidates: High at or above `high`, Moderate at or above `moderate`.
+relative_cutoffs: {high: 0.70, moderate: 0.35}
