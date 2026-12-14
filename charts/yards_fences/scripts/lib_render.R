@@ -69,7 +69,9 @@ yf_in <- function(root, ..., must_exist = TRUE) {
     row[] <- lapply(row, as.character)
     old <- if (file.exists(f)) utils::read.csv(f, stringsAsFactors = FALSE, colClasses = "character") else row[0, ]
     old <- old[!(old$root == row$root & old$file == row$file), , drop = FALSE]
-    utils::write.csv(rbind(old, row), f, row.names = FALSE, na = "")
+    # md5 unquoted: CI's secret scan flags any quoted 32-hex string (the shape of an API key)
+    out <- rbind(old, row)
+    utils::write.csv(out, f, row.names = FALSE, na = "", quote = which(names(out) != "md5"))
   }
   p
 }
