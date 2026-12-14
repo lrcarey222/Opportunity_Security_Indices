@@ -64,7 +64,7 @@ describe('run', () => {
     writeFileSync(
       from,
       JSON.stringify({
-        review: { round1: { data_issue: { [a.submission_id]: { body: JSON.stringify(a), received_at: 1798000000000 }, [`${b.submission_id.slice(0, -1)}0`]: { body: JSON.stringify(b), received_at: 1 } } } },
+        review: { round1: { data_issue: { [a.submission_id]: { body: JSON.stringify(a), received_at: 1798000000000 }, [`${b.submission_id.slice(0, -1)}${b.submission_id.endsWith("0") ? "1" : "0"}`]: { body: JSON.stringify(b), received_at: 1 } } } },
         review_test: { round1: { data_issue: { 'SUB-TEST-x': { body: '{}', received_at: 1 } } } },
       }),
     );
