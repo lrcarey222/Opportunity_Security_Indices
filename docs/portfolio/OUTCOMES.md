@@ -98,39 +98,44 @@ No Rhodium TAF numbers are used. The report's licence is for the recipient only.
 
 ## Results: US battery chain, 2035
 
-The 1-year cutoff is shown first, with the 3-year cutoff in brackets. Source: `outputs/portfolio/pilot_battery_chain*/outcomes.csv`.
+The 1-year cutoff is shown first, with the 3-year cutoff in brackets. Source: `outputs/portfolio/pilot_battery_chain*/outcomes.csv`. These are the results after the NAATBatt pipeline update of 2026-12-13; see `BATTERY_CHAIN.md`.
 
 | | 80% cells | 50% cells | NMC only 80% | LFP only 80% | Graphite only 80% | $1bn/yr budget |
 |---|---|---|---|---|---|---|
-| Federal PV, $bn | 16.2 (18.8) | 3.7 (4.7) | 0.1 (0.3) | 14.3 (14.4) | 2.5 (5.6) | 10.3 (10.8) |
-| Investment, $bn (private) | 10.8 (11.2), private 3.2 (3.3) | 1.2 (1.6), private 0.4 (0.5) | 0 | 10.0 (9.7), private 3.0 (2.9) | 0.8 (1.5), private 0.2 (0.4) | 4.9 (4.5), private 1.5 (1.3) |
-| Additional direct jobs | 4,800 (5,000) | 360 (540) | 0 | 4,400 (4,300) | 340 (680) | 1,900 (1,800) |
-| Total local jobs, ×1.5 | 7,200 (7,500) | 550 (800) | 0 | 6,700 (6,500) | 510 (1,000) | 2,900 (2,600) |
-| National net jobs, range | 240–3,400 (central 1,400) | 18–260 | 0 | 220–3,100 | 17–240 | 100–1,400 |
-| Construction job-years | 21,600 (22,300) | 2,500 (3,300) | 0 | 20,100 | 1,500 (2,900) | 9,800 |
-| Local earnings gain, $m/yr (average site; distressed ×1.8) | 86 (90) | 7 (10) | 0 | 80 | 6 (12) | 35 |
-| Federal PV per direct job, $m | 3.4 | 10.2 | — | 3.2 | 7.3 | 5.3 |
-| Production-location emissions, lifetime Mt | 4.2 (5.4) | 0.5 (1.2) | 0 | 2.8 (2.7) | 1.4 (2.7) | 1.4 (2.5) |
-| Transition potential if the cutoff happens, Mt | 23 (128) | 12 (72) | 6 (27) | 10 (63) | 12 (82) | 17 (91) |
-| Efficiency, Mt per $bn of federal PV | 1.4 (6.8) | 3.3 (15.3) | 63 (102) | 0.7 (4.4) | 4.9 (14.8) | 1.7 (8.4) |
+| Federal PV, $bn | 14.8 (17.3) | 2.8 (3.9) | 0.1 (0.2) | 12.9 (13.1) | 2.4 (5.4) | 10.7 (10.9) |
+| Investment, $bn (private) | 8.6 (9.7), private 2.6 (2.9) | 1.2 (1.6), private 0.4 (0.5) | 0 | 8.2 (8.2), private 2.5 (2.5) | 0.4 (1.5), private 0.1 (0.4) | 5.2 (4.9), private 1.6 (1.4) |
+| Additional direct jobs | 3,700 (4,200) | 360 (540) | 0 | 3,500 (3,500) | 170 (680) | 2,100 (1,900) |
+| Total local jobs, ×1.5 | 5,500 (6,300) | 550 (800) | 0 | 5,300 (5,300) | 260 (1,000) | 3,100 (2,900) |
+| National net jobs, range | 180–2,600 (central 1,100) | 18–260 | 0 | 180–2,500 | 9–120 | 100–1,400 |
+| Construction job-years | 17,200 (19,300) | 2,500 (3,300) | 0 | 16,400 | 800 (2,900) | 10,500 |
+| Local earnings gain, $m/yr (average site; distressed ×1.8) | 66 (76) | 7 (10) | 0 | 63 | 3 (12) | 37 |
+| Federal PV per direct job, $m | 4.0 | 7.6 | — | 3.7 | 1.4 | 5.2 |
+| Production-location emissions, lifetime Mt | 3.1 (5.1) | 0.5 (1.2) | 0 | 2.4 (2.4) | 0.7 (2.7) | 1.6 (3.2) |
+| Transition potential if the cutoff happens, Mt | 22 (121) | 11 (65) | 5 (23) | 9 (56) | 10 (75) | 18 (92) |
+| Efficiency, Mt per $bn of federal PV | 1.5 (7.0) | 3.8 (16.8) | 63 (102) | 0.7 (4.3) | 4.3 (13.7) | 1.7 (8.5) |
 
-In the 80% cells portfolio the production-location saving comes from LFP cathode (1.6 Mt), graphite (1.4 Mt) and cells (1.2 Mt). No lithium plant is selected.
+In the 80% cells portfolio, the production-location saving comes from:
+- LFP cathode: about 1.4 Mt;
+- cells: about 0.9 Mt;
+- graphite: about 0.7 Mt.
+
+No lithium plant is selected.
 
 ## What it says
 
 1. **This is a security programme, not a jobs programme.**
-   - The 80% cell floor buys about 4,800 additional direct jobs at about $3.4m of federal PV each.
-   - About 7,200 local jobs follow, but only a few hundred to about 3,400 are net new nationally.
+   - The 80% cell floor buys about 3,700 additional direct jobs at about $4.0m of federal PV each.
+   - About 5,500 local jobs follow, but only a few hundred to about 2,600 are net new nationally.
    - Bartik's state incentives cost about $200k per job created "but for" the incentive. The comparison is only indicative, since the purposes differ.
 2. **Siting matters for the jobs case.** Earnings gains to residents are about 1.8× higher in a distressed commuting zone than in an average one, and half in a booming one. The model needs plant locations to say more.
 3. **The climate value is mainly insurance.**
-   - Making in the US instead of China avoids about 4 Mt over plant lives in the 80% portfolio. The gap shrinks as China's grid cleans up.
-   - The larger value is deployment kept going in a cutoff: about 23 Mt for a 1-year cutoff, and about 130 Mt for a 3-year one because more deployment is lost rather than deferred.
+   - Making in the US instead of China avoids about 3 Mt over plant lives in the 80% portfolio. The gap shrinks as China's grid cleans up.
+   - The larger value is deployment kept going in a cutoff: about 22 Mt for a 1-year cutoff, and about 120 Mt for a 3-year one because more deployment is lost rather than deferred.
 4. **Cheap security is the most climate-efficient.**
    - The NMC-only floor, mostly a graphite stockpile, gives 63–102 Mt per federal $bn.
-   - The graphite-only floor gives 5–15.
-   - LFP is expensive, and storage has a low, uncertain avoided-emissions value per GWh, so the LFP floor gives 0.7–4.4.
-5. **The first dollars are the most climate-efficient.** At $250m/yr the efficiency is about 4.7 Mt per $bn (22 for a 3-year cutoff). At $2bn/yr it is about 1.3 (6.3).
+   - The graphite-only floor gives 4–14.
+   - LFP is expensive, and storage has a low, uncertain avoided-emissions value per GWh, so the LFP floor gives 0.7–4.3.
+5. **The first dollars are the most climate-efficient.** At $250m/yr the efficiency is about 4.0 Mt per $bn (20 for a 3-year cutoff). At $2bn/yr it is about 1.4 (6.3).
 
 ## Caveats
 
@@ -138,4 +143,4 @@ In the 80% cells portfolio the production-location saving comes from LFP cathode
 - **The wage** ($60k) is Bartik's worked example. Use QCEW battery-manufacturing wages by site once plant locations exist.
 - **Production emissions** use average grids. A plant on a coal-heavy grid (Missouri, Kentucky) can be dirtier than China unless it contracts clean power. The lithium figure depends on what US output displaces. Shipping emissions (about 0.7 kg/kWh for cells) are left out.
 - **Transition potential** rests on judgements about forgone shares. It is conditional on the cutoff and not probability-weighted. Storage's avoided-emissions value can be negative. Global diffusion (learning spilling over abroad) is set to zero for mature, China-scale LFP.
-- **The baseline allocation rule** (graphite to NMC first) is a convention. Under the budget runs' maximin allocation, coverage would be split equally instead (both cell types at 23% with no new money).
+- **The baseline allocation rule** (graphite to NMC first) is a convention. Under the budget runs' maximin allocation, coverage would be split equally instead (both cell types at 24% with no new money).

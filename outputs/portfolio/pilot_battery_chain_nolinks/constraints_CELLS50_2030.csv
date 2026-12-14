@@ -1310,4 +1310,4 @@
 "inst_starts[DOD_IBF,2032]","institution","<=",4,0,4,FALSE,0
 "inst_starts[DOD_IBF,2033]","institution","<=",4,0,4,FALSE,0
 "resilience[US_CELLS_NMC,ADV_CUTOFF,2030]","resilience",">=",-81.9,0,81.9,FALSE,0
-"resilience[US_CELLS_LFP,ADV_CUTOFF,2030]","resilience",">=",-7.2,0,7.2,FALSE,0
+"resilience[US_CELLS_LFP,ADV_CUTOFF,2030]","resilience",">=",-18.9,0,18.9,FALSE,0

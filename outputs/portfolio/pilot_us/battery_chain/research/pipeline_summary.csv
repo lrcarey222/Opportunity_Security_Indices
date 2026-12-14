@@ -1,37 +1,37 @@
 "stage","year","case","unit","nameplate","expected_capacity","expected_output","trusted_output","trusted_output_strict"
-"anode",2030,"central","kt/yr",195.2,75,29.9,28.1,28.1
-"anode",2030,"low","kt/yr",195.2,33.8,6.4,5.2,5.2
-"anode",2035,"central","kt/yr",195.2,75,43.7,41.6,41.6
-"anode",2035,"low","kt/yr",195.2,40.8,15.5,13.9,13.9
-"cam",2030,"central","kt/yr",512.3,208.3,92.1,79.2,74.6
-"cam",2030,"low","kt/yr",512.3,143.3,41.6,41.6,41.6
-"cam",2035,"central","kt/yr",512.3,214.3,115.7,101.8,97
-"cam",2035,"low","kt/yr",512.3,154.6,56.7,54,53
-"cam_lfp",2030,"central","kt/yr",125,25,17.5,4.6,0
-"cam_lfp",2030,"low","kt/yr",125,0,0,0,0
-"cam_lfp",2035,"central","kt/yr",125,25,18.8,4.9,0
-"cam_lfp",2035,"low","kt/yr",125,6.2,3.8,1,0
-"cam_nmc",2030,"central","kt/yr",387.3,183.3,74.6,74.6,74.6
-"cam_nmc",2030,"low","kt/yr",387.3,143.3,41.6,41.6,41.6
-"cam_nmc",2035,"central","kt/yr",387.3,189.3,97,97,97
-"cam_nmc",2035,"low","kt/yr",387.3,148.3,53,53,53
-"cells",2030,"central","GWh/yr",959,734,360.9,326.6,308.2
-"cells",2030,"low","GWh/yr",959,622.9,238.9,220.6,210.3
-"cells",2035,"central","GWh/yr",959,734,400.6,360.8,340.7
-"cells",2035,"low","GWh/yr",959,624.6,279.3,256.7,244.6
-"cells_lfp",2030,"central","GWh/yr",228,184.3,100.6,81.2,62.8
-"cells_lfp",2030,"low","GWh/yr",228,151.6,62.5,50,39.7
-"cells_lfp",2035,"central","GWh/yr",228,184.3,110.6,89.4,69.4
-"cells_lfp",2035,"low","GWh/yr",228,151.6,75.8,61.2,49.1
-"cells_nmc_nca",2030,"central","GWh/yr",731,549.7,260.2,245.4,245.4
-"cells_nmc_nca",2030,"low","GWh/yr",731,471.2,176.5,170.6,170.6
-"cells_nmc_nca",2035,"central","GWh/yr",731,549.7,290,271.4,271.4
-"cells_nmc_nca",2035,"low","GWh/yr",731,473,203.5,195.5,195.5
-"lithium",2030,"central","kt LCE/yr",392,110.7,72.6,72.6,72.6
-"lithium",2030,"low","kt LCE/yr",392,70.6,24.3,24.3,24.3
-"lithium",2035,"central","kt LCE/yr",392,115.5,96.9,96.9,96.9
-"lithium",2035,"low","kt LCE/yr",392,75,51.4,51.4,51.4
-"pcam",2030,"central","kt/yr",27,10.8,7.6,7.6,7.6
-"pcam",2030,"low","kt/yr",27,4,1.3,1.3,1.3
-"pcam",2035,"central","kt/yr",27,10.8,8.1,8.1,8.1
-"pcam",2035,"low","kt/yr",27,4,2.4,2.4,2.4
+"anode",2030,"central","kt/yr",225.2,68.3,30.8,29.6,29.6
+"anode",2030,"low","kt/yr",225.2,23.2,5.1,5.1,5.1
+"anode",2035,"central","kt/yr",225.2,72.3,46.7,45.3,45.3
+"anode",2035,"low","kt/yr",225.2,33.6,15.4,15.1,15.1
+"cam",2030,"central","kt/yr",532.5,214.5,94.6,82.7,79.2
+"cam",2030,"low","kt/yr",532.5,136,38,38,38
+"cam",2035,"central","kt/yr",532.5,220.5,119.4,106.7,102.9
+"cam",2035,"low","kt/yr",532.5,149.5,54.8,52.2,51.4
+"cam_lfp",2030,"central","kt/yr",140,31,20.6,8.8,5.2
+"cam_lfp",2030,"low","kt/yr",140,0,0,0,0
+"cam_lfp",2035,"central","kt/yr",140,31,23.2,10.5,6.8
+"cam_lfp",2035,"low","kt/yr",140,8.5,5.1,2.5,1.8
+"cam_nmc",2030,"central","kt/yr",392.5,183.5,73.9,73.9,73.9
+"cam_nmc",2030,"low","kt/yr",392.5,136,38,38,38
+"cam_nmc",2035,"central","kt/yr",392.5,189.5,96.2,96.2,96.2
+"cam_nmc",2035,"low","kt/yr",392.5,141,49.6,49.6,49.6
+"cells",2030,"central","GWh/yr",861.5,661.1,350.7,316.9,299.7
+"cells",2030,"low","GWh/yr",861.5,561.6,230.9,214.4,204.9
+"cells",2035,"central","GWh/yr",861.5,661.1,388,348.8,329.9
+"cells",2035,"low","GWh/yr",861.5,563.2,274.6,252.9,240.5
+"cells_lfp",2030,"central","GWh/yr",255.6,211.8,115.7,92.9,75.6
+"cells_lfp",2030,"low","GWh/yr",255.6,180.6,75.4,61.6,52.1
+"cells_lfp",2035,"central","GWh/yr",255.6,211.8,127,102.2,83.3
+"cells_lfp",2035,"low","GWh/yr",255.6,182.2,91.1,73.9,61.5
+"cells_nmc_nca",2030,"central","GWh/yr",606,449.4,235,224,224
+"cells_nmc_nca",2030,"low","GWh/yr",606,381,155.5,152.8,152.8
+"cells_nmc_nca",2035,"central","GWh/yr",606,449.4,261,246.6,246.6
+"cells_nmc_nca",2035,"low","GWh/yr",606,381,183.5,179,179
+"lithium",2030,"central","kt LCE/yr",585.8,132.9,80,80,80
+"lithium",2030,"low","kt LCE/yr",585.8,73,28,28,28
+"lithium",2035,"central","kt LCE/yr",585.8,145.5,122.6,122.6,122.6
+"lithium",2035,"low","kt LCE/yr",585.8,87.9,60.3,60.3,60.3
+"pcam",2030,"central","kt/yr",27,0,0,0,0
+"pcam",2030,"low","kt/yr",27,0,0,0,0
+"pcam",2035,"central","kt/yr",27,1.4,1,1,1
+"pcam",2035,"low","kt/yr",27,0,0,0,0

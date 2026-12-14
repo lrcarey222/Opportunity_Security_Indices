@@ -9,7 +9,7 @@
 | | Path |
 |---|---|
 | Inputs and judgements (`[S]` sourced, `[D]` derived, `[J]` judgement) | `config/portfolio/pilot_us/battery_chain.yml` |
-| Research notes behind the inputs, each with an adversarial verification section | `outputs/portfolio/pilot_us/battery_chain/research/` (`china_content`, `pcam_lfp`, `pipeline`, `lithium_ownership`, `current_law`) |
+| Research notes behind the inputs, each with an adversarial verification section | `outputs/portfolio/pilot_us/battery_chain/research/` (`china_content`, `pcam_lfp`, `pipeline`, `naatbatt`, `lithium_ownership`, `current_law`) |
 | Dataset builder | `scripts/61_build_portfolio_battery_chain.R` (`--disruption-years=1\|3`, `--pipeline=central\|slip`, `--links=on\|off`, `--demand=`) |
 | Scenario template (script 61 writes `config/portfolio/scenarios_<dataset>.yml` from it) | `config/portfolio/pilot_us/battery_chain_scenarios.yml` |
 | Outputs (`stage_coverage.csv` gives trusted supply by stage) | `outputs/portfolio/pilot_battery_chain*` |
@@ -66,15 +66,17 @@ The total equals the IEA GEVO 2026 stated-policies US cell output. The IEA path 
 
 Source: `research/pipeline.md`. Completion probabilities are 0.80 for plants under construction, 0.30 announced and 0.20 paused `[J]`. Chinese-owned plants count 0 and Chinese-licensed plants 0.5.
 
+Updated 2026-12-13 after a cross-check against the NAATBatt/NLR facility database (September 2026). NAATBatt flagged conflicts and missing plants, and each change was then confirmed against primary sources: 45 edits, of which 18 are new plants. See `research/naatbatt.md` and `scripts/62_naatbatt_crosscheck.R`. Previous values are in brackets.
+
 | Stage | Domestic 2030 → 2035 | Partner (2030 → 2035) | "Slip" case, domestic |
 |---|---|---|---|
-| Lithium | 76 → 101 kt LCE | 16 kt (Chile/Argentina, trusted owners) | 27 → 55 |
-| pCAM | 7.6 → 8.1 kt | 85 → 110 kt | 1.3 → 2.4 |
-| NMC CAM | 75 → 97 kt (15% of the old CAM demand, against the 30% assumed in v1) | 140 → 170 kt | 42 → 53 |
-| LFP CAM | 4.6 → 4.9 kt | 65 → 100 kt | 0 → 1 |
-| Graphite | 28 → 42 kt | 74 kt | 5 → 14 |
-| NMC cells | 90% of demand (pipeline output exceeds NMC demand) | 5% | 65% |
-| LFP cells | 81 → 89 GWh | 5 GWh | 50 → 61 |
+| Lithium | 80 → 123 kt LCE (76 → 101) | 16 kt (Chile/Argentina, trusted owners) | 28 → 60 |
+| pCAM | 0 → 1 kt (7.6 → 8.1; Ascend Apex 1 sold in bankruptcy) | 85 → 110 kt | 0 → 0 |
+| NMC CAM | 74 → 96 kt (75 → 97) | 140 → 170 kt | 38 → 50 |
+| LFP CAM | 8.8 → 10.5 kt (4.6 → 4.9) | 65 → 100 kt | 0 → 2.5 |
+| Graphite | 30 → 45 kt (28 → 42) | 74 kt | 5 → 15 |
+| NMC cells | 90% of demand (pipeline output, 224 GWh in 2030, exceeds NMC demand) | 5% | 65% |
+| LFP cells | 93 → 102 GWh (81 → 89; StarPlus Kokomo and Samsung SDI New Carlisle converted to LFP for storage) | 5 GWh | 62 → 74 |
 
 The 2031–35 additions are committed capacity at zero additional cost. They are forced on, and online from 2031.
 
@@ -101,33 +103,35 @@ The 2031–35 additions are committed capacity at zero additional cost. They are
 
 ## Results: minimum additional federal cost (PV, $bn)
 
-A cell floor is now a floor on the whole chain behind the cells.
+A cell floor is now a floor on the whole chain behind the cells. These are the results after the NAATBatt pipeline update of 2026-12-13. Earlier values (2fcdeaf5) are in brackets where they changed materially.
 
 | Floor | 1-year cutoff | 3-year cutoff |
 |---|---|---|
-| Cells 50% by 2030 | 4.5 | 4.8 |
-| Cells 80% by 2030 | infeasible (LFP 15% short) | infeasible (LFP 10% short) |
-| Cells 50% by 2035 | **3.7** | **4.7** |
-| Cells 80% by 2035 | **16.2** | **18.8** |
-| NMC cells only, 80% by 2035 | 0.1 | 0.3 |
-| LFP cells only, 80% by 2035 | 14.3 | 14.4 |
-| Every stage 80% by 2035 (except pCAM) | 17.1 | 20.6 |
-| Cells 80% by 2035, China cuts off the US only | 14.8 | 17.7 |
-| Cells 80% by 2035, no stockpiles | 21.1 | 20.2 |
-| Cells 80% by 2035, domestic only | infeasible (LFP 8% short) | infeasible (LFP 8% short) |
-| Cells 80% by 2035, existing authorities (with or without the appropriation caps) | infeasible: no cell CfD authority (LFP 27% short with unlimited money) | infeasible |
-| Graphite only, 80% by 2035 | 2.5 | 5.6 |
+| Cells 50% by 2030 | 4.1 | 4.4 |
+| Cells 80% by 2030 | infeasible (LFP 14% short) | infeasible (LFP 9% short) |
+| Cells 50% by 2035 | **2.8** (3.7) | **3.9** (4.7) |
+| Cells 80% by 2035 | **14.8** (16.2) | **17.3** (18.8) |
+| NMC cells only, 80% by 2035 | 0.1 | 0.2 |
+| LFP cells only, 80% by 2035 | 12.9 | 13.1 |
+| Every stage 80% by 2035 (except pCAM) | 15.6 | 18.6 |
+| Cells 80% by 2035, China cuts off the US only | 13.2 | 16.1 |
+| Cells 80% by 2035, no stockpiles | 19.4 | 18.7 |
+| Cells 80% by 2035, domestic only | infeasible (LFP 7% short) | infeasible (LFP 6% short) |
+| Cells 80% by 2035, existing authorities (with or without the appropriation caps) | infeasible: no cell CfD authority (LFP 21% short with unlimited money) | infeasible |
+| Graphite only, 80% by 2035 | 2.4 | 5.4 |
 
-The **80% cells by 2035** portfolio (1-year cutoff, $16.2bn) contains:
+The **80% cells by 2035** portfolio (1-year cutoff, $14.8bn) contains:
 
 - **LFP:**
-  - 10 LFP cathode CfD plants ($4.7bn);
-  - 8 LFP cell CfD plants ($7.9bn);
-  - LFP cell and cathode offtake ($1.5bn).
-- **Graphite:** 2 natural-graphite CfD plants ($1.5bn) and a graphite stockpile ($0.6bn).
-- **Lithium:** a small stockpile.
+  - 9 LFP cathode CfD plants ($4.4bn);
+  - 6 LFP cell CfD plants ($6.5bn; 8 before the update);
+  - LFP cell and cathode offtake ($1.8bn).
+- **Graphite:**
+  - 1 natural-graphite CfD plant ($0.8bn);
+  - allied offtake ($0.7bn);
+  - a stockpile ($0.6bn).
 
-The 3-year case adds graphite allied offtake and two more graphite plants.
+The 3-year case adds three more natural-graphite plants and more allied graphite offtake.
 
 ### Budget curve: lowest cell coverage (NMC or LFP) in 2035
 
@@ -135,79 +139,79 @@ Each run maximises coverage under the annual cap, then finds the cheapest portfo
 
 | Annual cap | 1-year: coverage (PV) | 3-year: coverage (PV) | Pipeline slips, 1-year: coverage (PV) |
 |---|---|---|---|
-| $0 | 23% | 24% | 22% |
-| Existing authorities | 36% ($0.6bn) | 37% ($0.8bn) | 31% ($0.4bn) |
-| $250m | 44% ($2.1bn) | 43% ($2.8bn) | 36% ($2.2bn) |
-| $500m | 52% ($4.8bn) | 50% ($5.0bn) | 41% ($5.0bn) |
-| $1bn | 64% ($10.3bn) | 60% ($10.8bn) | 51% ($9.2bn) |
-| $2bn | 89% ($21.6bn) | 84% ($21.5bn) | 76% ($20.4bn) |
-| $4bn | 89% ($19.9bn) | 89% ($22.5bn) | 76% ($19.3bn) |
+| $0 | 24% | 25% | 22% |
+| Existing authorities | 37% ($0.6bn) | 38% ($0.8bn) | 36% ($0.7bn) |
+| $250m | 47% ($2.4bn) | 44% ($2.8bn) | 38% ($2.2bn) |
+| $500m | 57% ($4.8bn) | 52% ($5.0bn) | 46% ($4.3bn) |
+| $1bn | 70% ($10.7bn) | 64% ($10.9bn) | 57% ($9.7bn) |
+| $2bn | 92% ($20.4bn) | 87% ($21.4bn) | 80% ($21.7bn) |
+| $4bn | 95% ($20.8bn) | 95% ($24.2bn) | 82% ($20.8bn) |
 
-- **The ceiling near 89%** is set by the size of the LFP programmes: 10 cell plants and 12 cathode plants. More money cannot raise it.
+- **The ceiling of about 95%** (82% if the pipeline slips) is set by the size of the LFP programmes: 10 cell plants and 12 cathode plants. More money cannot raise it.
 - **$4bn/yr can cost less PV than $2bn/yr** for about the same coverage. A $2bn/yr cap forces flatter, costlier instruments into the years where it binds.
 - **Spending order:**
-  1. Graphite stockpile and LFP cathode offtake.
-  2. LFP cathode CfD plants.
-  3. LFP cell offtake.
-  4. LFP cell CfD plants, above about $1bn/yr.
-  5. Graphite plants and allied offtake, at $2bn/yr.
+  1. LFP cathode CfD plants, LFP cathode offtake and a graphite stockpile.
+  2. LFP cell offtake, from $500m/yr.
+  3. LFP cell CfD plants, from about $1bn/yr.
+  4. Graphite plants, allied graphite and pCAM offtake, and a lithium stockpile, at $2bn/yr.
 
 ### What the links change
 
 | | Unlinked (`_nolinks`) | Linked |
 |---|---|---|
-| Cells 80% by 2035 | $9.0bn | $16.2bn |
-| Coverage with no new money | 44% | 23% |
+| Cells 80% by 2035 | $7.8bn | $14.8bn |
+| Coverage with no new money | 50% | 24% |
 
 Without links, the model would count partner cells and cathode as fully trusted, and US cell plants as running whatever their inputs.
 
 ### Where coverage stands with no new money (2035, 1-year cutoff)
 
-Source: `stage_coverage.csv`, `trusted_supply`. This is the trusted supply each stage can deliver as solved, with the portfolio fixed. When cell floors are kept equal (maximin), graphite is split so that both cell types reach 23%.
+Source: `stage_coverage.csv`, `trusted_supply`. This is the trusted supply each stage can deliver as solved, with the portfolio fixed. When cell floors are kept equal (maximin), graphite is split so that both cell types reach 24%.
 
 | Stage | Trusted share of demand |
 |---|---|
-| pCAM (for US cathode plants) | 100% |
-| NMC CAM | 82% |
-| Lithium | 54% |
+| pCAM (for US cathode plants; partner supply) | 95% |
+| NMC CAM | 79% |
+| Lithium | 64% |
 | NMC cells | 39% |
-| Graphite | 29% |
-| LFP CAM | 23% |
-| LFP cells | 23% |
+| Graphite | 30% |
+| LFP cells | 24% |
+| LFP CAM | 24% |
 
 ### Investment, jobs and emissions
 
 See [OUTCOMES.md](OUTCOMES.md). For 80% cells by 2035 (1-year cutoff):
 
-- **Investment:** $10.8bn of US plants, of which $3.2bn is private.
+- **Investment:** $8.6bn of US plants, of which $2.6bn is private.
 - **Jobs:**
-  - about 4,800 additional direct jobs;
-  - about 7,200 total local jobs;
-  - 240–3,400 national net jobs (a judgement range).
+  - about 3,700 additional direct jobs;
+  - about 5,500 total local jobs;
+  - 180–2,600 national net jobs (a judgement range).
 - **Emissions:**
-  - production location: about 4 Mt CO2e avoided over plant lifetimes;
-  - deployment kept going if the cutoff happens: about 23 Mt (128 Mt for a 3-year cutoff).
+  - production location: about 3 Mt CO2e avoided over plant lifetimes;
+  - deployment kept going if the cutoff happens: about 22 Mt (121 Mt for a 3-year cutoff).
 
 ## What it says
 
 1. **The NMC chain is nearly secure on today's pipeline.**
-   - 80% trusted NMC cells by 2035 costs $0.1–0.3bn, mostly a graphite stockpile.
+   - 80% trusted NMC cells by 2035 costs $0.1–0.2bn, mostly a graphite stockpile.
    - Domestic NMC cell output exceeds NMC demand. Korean and Japanese cathode survives at 55–80%.
-   - US cathode plants need only about 94 kt of pCAM, which partners cover.
+   - US cathode plants need only about 94 kt of pCAM, which partners cover. Domestic pCAM is now about zero: Ascend's Kentucky plant was sold in bankruptcy.
 2. **LFP is the gap, and storage drives it.**
    - LFP demand rises to 214 GWh by 2035, mostly stationary storage.
-   - Trusted LFP cathode is almost nil: 5 kt domestic, against 460 kt of demand.
-   - LFP accounts for about $14bn of the $16bn cost of 80% trusted cells.
-   - A lower floor for storage cells (cells 50%: $3.7bn) or a deferral plan for storage deployment in a cutoff would cost far less. That trade-off is a policy choice, not a model output.
-3. **Graphite still binds the whole chain with no new money.** It covers 29%, and the cell floor needs graphite stockpiles and natural-graphite plants.
-4. **Embedded China content matters.** Ignoring it understates the cost of 80% cells by about 45% ($9.0bn vs $16.2bn) and overstates no-money coverage (44% vs 23%).
+   - Trusted LFP cathode is almost nil: 9–11 kt domestic, against 460 kt of demand.
+   - LFP accounts for about $13bn of the $15bn cost of 80% trusted cells.
+   - Conversions of EV lines to LFP for storage (StarPlus Kokomo, Samsung SDI New Carlisle, LGES Lansing) raised the LFP cell pipeline by about 12 GWh. That cut the 80% cost by about $1.5bn and made 80% feasible even if the pipeline slips.
+   - A lower floor for storage cells (cells 50%: $2.8bn) or a deferral plan for storage deployment in a cutoff would cost far less. That trade-off is a policy choice, not a model output.
+3. **Graphite still binds the whole chain with no new money.** It covers 30%, and the cell floor needs graphite stockpiles and natural-graphite plants.
+4. **Embedded China content matters.** Ignoring it understates the cost of 80% cells by about half ($7.8bn vs $14.8bn) and overstates no-money coverage (50% vs 24%).
 5. **Existing authorities are not enough.**
    - There is no authority for cell CfDs.
-   - The appropriated money ($0.67bn in FY27, falling to about $0.1bn after FY29) buys 36% coverage for about $0.6bn PV, mostly LFP cathode offtake and a graphite stockpile.
+   - The appropriated money ($0.67bn in FY27, falling to about $0.1bn after FY29) buys 37% coverage for about $0.6bn PV, mostly LFP cathode offtake and a graphite stockpile.
 6. **Disruption length and scope move the cost moderately:**
    - a 3-year cutoff adds about $2.6bn;
-   - a US-only cutoff saves about $1.4bn.
-7. **If the pipeline slips, 80% by 2035 becomes infeasible** (LFP 4% short), and 50% costs $8.2bn instead of $3.7bn.
+   - a US-only cutoff saves about $1.5bn.
+7. **If the pipeline slips, 80% by 2035 costs $20.1bn** (it was infeasible before the update), and 50% costs $6.8bn instead of $2.8bn.
 
 ## Caveats
 

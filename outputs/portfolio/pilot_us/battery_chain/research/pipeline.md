@@ -212,3 +212,15 @@ Adversarial check, 2026-12-12. I re-ran `_work/build_pipeline.R` (the summary re
 Other notes:
 - GCIM lists the operating Nevada cell row F000402 at 21 GWh. The note uses 38 GWh for Panasonic Nevada [J]. The Tesla Nevada under-construction row is 63 GWh, not 60.
 - The claim that GCIM cell capacity is stored in TWh is confirmed (F000403 = 0.100).
+
+## Update 2026-12-13: NAATBatt cross-check
+
+The plant table was checked against the NAATBatt/NLR facility database (Sept 2026), and each flagged item was confirmed against primary sources. There were 45 edits: 27 changed rows and 18 new rows (C21b, C34-C37, M11-M13, A09, L18-L24). Details are in `naatbatt.md`, `naatbatt_pipeline_edits.csv` (with sources and confidence) and `naatbatt_verification.csv`. The summary above predates this update; `pipeline_summary.csv` holds the current numbers.
+
+Main changes:
+- **pCAM:** Ascend Apex 1 is paused, so pCAM falls to about 0.
+- **LFP cells:** StarPlus Kokomo and Samsung SDI New Carlisle moved to LFP for storage. Lansing is ramping at 35 GWh, and LGES Arizona LFP is paused.
+- **Lithium:** produced-water and brine DLE projects were added.
+- **Silver Peak:** the unit fix is now in the plant row itself.
+
+The tables in the sections above are kept as they were on 2026-12-11.

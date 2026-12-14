@@ -44,25 +44,26 @@ pcam_partner_survival: {"1": 0.80, "3": 0.90}   # [J] research/china_content.md 
 crisis_survival_partner: 0.9   # [J] share of US-contracted allied output delivered in a crisis (political)
 
 # ---- baselines: expected TRUSTED US output from the plant-by-plant pipeline (research/pipeline.md, verified), 2030 and 2035.
+# Updated 2026-12-13 after the NAATBatt Sept-2026 cross-check (scripts/62; research/naatbatt.md, naatbatt_pipeline_edits.csv).
 # central = completion probabilities 0.80 / 0.30 / 0.20 (under construction / announced / paused) [J]; slip = 0.60 / 0.10 / 0.05
 # with 2-3 year delays. Chinese-owned plants count 0, Chinese-licensed 0.5 [J].
 baseline:
   central:
-    lithium:   {dom: {"2030": 76,  "2035": 101}, par: {"2030": 16, "2035": 16}}   # [D] kt LCE; partner = 2024 US imports Chile/Argentina, <0.1 kt from China
-    pcam:      {dom: {"2030": 7.6, "2035": 8.1}, par: {"2030": 85, "2035": 110}}  # [D] dom; [J] partner = non-China pCAM inside US-bound CAM (KOR ~40, JPN ~45)
-    cam_nmc:   {dom: {"2030": 74.6, "2035": 97}, par: {"2030": 140, "2035": 170}}  # [D] dom; [D/J] partner = 2025 KOR+JPN CAM to US 115 kt + Canada (Becancour) 20-25 kt
-    cam_lfp:   {dom: {"2030": 4.6, "2035": 4.9}, par: {"2030": 65, "2035": 100}}   # [D] dom; [J] partner = Korean LFP CAM ~50% to US
-    graphite:  {dom: {"2030": 28,  "2035": 42},  par: {"2030": 73.8, "2035": 73.8}} # [D] dom; [D] partner = 2024 non-China imports
-    cells_nmc: {dom_share: 0.90, par_share: 0.05}   # [D/J] pipeline trusted NMC output 245 GWh exceeds the 182 GWh NMC demand; capped at 90%
-    cells_lfp: {dom: {"2030": 81.2, "2035": 89.4}, par: {"2030": 5, "2035": 5}}   # [D] dom (Chinese-licensed lines at 0.5); [J] partner
+    lithium:   {dom: {"2030": 80,  "2035": 122.6}, par: {"2030": 16, "2035": 16}}   # [D] kt LCE; partner = 2024 US imports Chile/Argentina, <0.1 kt from China
+    pcam:      {dom: {"2030": 0,   "2035": 1.0}, par: {"2030": 85, "2035": 110}}  # [D] dom; [J] partner = non-China pCAM inside US-bound CAM (KOR ~40, JPN ~45)
+    cam_nmc:   {dom: {"2030": 73.9, "2035": 96.2}, par: {"2030": 140, "2035": 170}}  # [D] dom; [D/J] partner = 2025 KOR+JPN CAM to US 115 kt + Canada (Becancour) 20-25 kt
+    cam_lfp:   {dom: {"2030": 8.8, "2035": 10.5}, par: {"2030": 65, "2035": 100}}   # [D] dom; [J] partner = Korean LFP CAM ~50% to US
+    graphite:  {dom: {"2030": 29.6, "2035": 45.3}, par: {"2030": 73.8, "2035": 73.8}} # [D] dom; [D] partner = 2024 non-China imports
+    cells_nmc: {dom_share: 0.90, par_share: 0.05}   # [D/J] pipeline trusted NMC output 224 GWh exceeds the 182 GWh NMC demand; capped at 90%
+    cells_lfp: {dom: {"2030": 92.9, "2035": 102.2}, par: {"2030": 5, "2035": 5}}   # [D] dom (Chinese-licensed lines at 0.5); [J] partner
   slip:
-    lithium:   {dom: {"2030": 27,  "2035": 55}}
-    pcam:      {dom: {"2030": 1.3, "2035": 2.4}}
-    cam_nmc:   {dom: {"2030": 41.6, "2035": 53}}
-    cam_lfp:   {dom: {"2030": 0,   "2035": 1}}
-    graphite:  {dom: {"2030": 5.2, "2035": 13.9}}
+    lithium:   {dom: {"2030": 28,  "2035": 60.3}}
+    pcam:      {dom: {"2030": 0,   "2035": 0}}
+    cam_nmc:   {dom: {"2030": 38,  "2035": 49.6}}
+    cam_lfp:   {dom: {"2030": 0,   "2035": 2.5}}
+    graphite:  {dom: {"2030": 5.1, "2035": 15.1}}
     cells_nmc: {dom_share: 0.65}
-    cells_lfp: {dom: {"2030": 50,  "2035": 61.2}}
+    cells_lfp: {dom: {"2030": 61.6, "2035": 73.9}}
 
 plants:
   lithium_us:

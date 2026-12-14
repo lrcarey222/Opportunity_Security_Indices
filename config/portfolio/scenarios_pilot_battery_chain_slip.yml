@@ -81,7 +81,7 @@ dimensions:
     demand_2035:
       demand_mult:
         US_LI_CHEM: 1.2006
-        US_PCAM: 1.274
+        US_PCAM: 1.3053
         US_CAM_NMC: 1.0769
         US_CAM_LFP: 1.3544
         US_GRAPHITE: 1.2146

@@ -15,7 +15,6 @@
 "LI_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","existing",TRUE
 "GRA_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","existing",TRUE
 "LITHIUM_COMMITTED_DOM","existing","existing","existing","existing",TRUE
-"PCAM_COMMITTED_DOM","existing","existing","existing","existing",TRUE
 "PCAM_COMMITTED_PAR","existing","existing","existing","existing",TRUE
 "CAM_NMC_COMMITTED_DOM","existing","existing","existing","existing",TRUE
 "CAM_NMC_COMMITTED_PAR","existing","existing","existing","existing",TRUE
@@ -49,7 +48,6 @@
 "LI_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","incremental",TRUE
 "GRA_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","incremental",TRUE
 "LITHIUM_COMMITTED_DOM","existing","existing","existing","incremental",TRUE
-"PCAM_COMMITTED_DOM","existing","existing","existing","incremental",TRUE
 "PCAM_COMMITTED_PAR","existing","existing","existing","incremental",TRUE
 "CAM_NMC_COMMITTED_DOM","existing","existing","existing","incremental",TRUE
 "CAM_NMC_COMMITTED_PAR","existing","existing","existing","incremental",TRUE
@@ -83,7 +81,6 @@
 "LI_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","comprehensive",TRUE
 "GRA_STOCKPILE","DLA","NDS Transaction Fund (P.L. 119-21 sec 20004(a)); verify remaining balance","existing","comprehensive",TRUE
 "LITHIUM_COMMITTED_DOM","existing","existing","existing","comprehensive",TRUE
-"PCAM_COMMITTED_DOM","existing","existing","existing","comprehensive",TRUE
 "PCAM_COMMITTED_PAR","existing","existing","existing","comprehensive",TRUE
 "CAM_NMC_COMMITTED_DOM","existing","existing","existing","comprehensive",TRUE
 "CAM_NMC_COMMITTED_PAR","existing","existing","existing","comprehensive",TRUE

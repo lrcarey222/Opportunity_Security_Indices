@@ -14,12 +14,11 @@
 "CAMN_ALLY_JV","US_CAM_NMC","Korean NMC CAM plant, US co-funded - co-funded CfD at 25,000",0.999933441149272,25000,11.9992012937913,83.1544649659734,0,0,0,0,4,0,0,0,0
 "LI_STOCKPILE","US_LI_CHEM","NDS stockpile of battery-grade lithium chemicals (5 kt LCE tranches); covers a 1-year disruption",1,,5,0,2.25,0,75,41.25,12,0,0,0,0
 "GRA_STOCKPILE","US_GRAPHITE","NDS stockpile of anode graphite (10 kt tranches); covers a 1-year disruption",1,,10,0,1.8,0,60,33,15,0,0,0,0
-"LITHIUM_COMMITTED_DOM","US_LI_CHEM","Pipeline additions US_LI_CHEM 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,28,0,0,0,0,0,1,0,0,0,0
-"PCAM_COMMITTED_DOM","US_PCAM","Pipeline additions US_PCAM 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,1.1,0,0,0,0,0,1,0,0,0,0
+"LITHIUM_COMMITTED_DOM","US_LI_CHEM","Pipeline additions US_LI_CHEM 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,32.3,0,0,0,0,0,1,0,0,0,0
 "PCAM_COMMITTED_PAR","US_PCAM","Pipeline additions US_PCAM 2030 -> 2035 (sourcing) [existing policy, zero additional cost]",1,,25,0,0,0,0,0,1,0,0,0,0
-"CAM_NMC_COMMITTED_DOM","US_CAM_NMC","Pipeline additions US_CAM_NMC 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,11.4,0,0,0,0,0,1,0,0,0,0
+"CAM_NMC_COMMITTED_DOM","US_CAM_NMC","Pipeline additions US_CAM_NMC 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,11.6,0,0,0,0,0,1,0,0,0,0
 "CAM_NMC_COMMITTED_PAR","US_CAM_NMC","Pipeline additions US_CAM_NMC 2030 -> 2035 (sourcing) [existing policy, zero additional cost]",1,,30,0,0,0,0,0,1,0,0,0,0
-"CAM_LFP_COMMITTED_DOM","US_CAM_LFP","Pipeline additions US_CAM_LFP 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,1,0,0,0,0,0,1,0,0,0,0
+"CAM_LFP_COMMITTED_DOM","US_CAM_LFP","Pipeline additions US_CAM_LFP 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,2.5,0,0,0,0,0,1,0,0,0,0
 "CAM_LFP_COMMITTED_PAR","US_CAM_LFP","Pipeline additions US_CAM_LFP 2030 -> 2035 (sourcing) [existing policy, zero additional cost]",1,,35,0,0,0,0,0,1,0,0,0,0
-"GRAPHITE_COMMITTED_DOM","US_GRAPHITE","Pipeline additions US_GRAPHITE 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,8.7,0,0,0,0,0,1,0,0,0,0
-"CELLS_LFP_COMMITTED_DOM","US_CELLS_LFP","Pipeline additions US_CELLS_LFP 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,11.2,0,0,0,0,0,1,0,0,0,0
+"GRAPHITE_COMMITTED_DOM","US_GRAPHITE","Pipeline additions US_GRAPHITE 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,10,0,0,0,0,0,1,0,0,0,0
+"CELLS_LFP_COMMITTED_DOM","US_CELLS_LFP","Pipeline additions US_CELLS_LFP 2030 -> 2035 (domestic) [existing policy, zero additional cost]",1,,12.3,0,0,0,0,0,1,0,0,0,0
