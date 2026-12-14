@@ -1,35 +1,27 @@
 {
   "schema": "osi-country-brief-lint",
   "iso3": "AUS",
-  "src_sha256": "20bc7360383434b259d786a99d055048e15ba9751ccabe2c27b3115548224b87",
-  "facts_sha256": "16cf8010d018d08e3fa2c99e7ffd1d87299236cca096114c6b1406102c9bcb7b",
-  "claims_sha256": "6b91c16841599b239425626a428ac297b89a98d3639a5c5d33ce357a7bb02935",
-  "words": 2570,
-  "words_tables": 1797,
+  "src_sha256": "12e2c837523fcda9c678610e05f95dde33cef0e75e357290cb3488767eeac3ae",
+  "facts_sha256": "f04fcfc4aa99a412aafe06637c9fb4d5412d1a0fed38fb9e204edc777e10d151",
+  "claims_sha256": "0cc054224a3a6eb39043da528936e4ece88599265dfb902c14dc26d5b744e328",
+  "words": 2593,
+  "words_tables": 1728,
   "words_sections": {
     "1": 477,
-    "2": 665,
-    "3": 313,
+    "2": 686,
+    "3": 315,
     "4": 450,
     "5": 239,
     "6": 115,
     "7": 311
   },
-  "n_claims": 1136,
-  "n_sentences": 1275,
+  "n_claims": 1148,
+  "n_sentences": 1282,
   "n_errors": 0,
-  "n_warnings": 17,
+  "n_warnings": 18,
   "items": [
     {
       "id": "l1",
-      "severity": "warning",
-      "check": "number_word",
-      "detail": "'two' outside a token: \"That is an allied role first: nationally, those two mining steps read Watch and a low-conf\"",
-      "section": 1,
-      "sentence_id": "s1.2"
-    },
-    {
-      "id": "l2",
       "severity": "warning",
       "check": "number_word",
       "detail": "'one' outside a token: \"Its domestic industrial effort should go one step down from the mine, into battery materia\"",
@@ -37,7 +29,7 @@
       "sentence_id": "s1.3"
     },
     {
-      "id": "l3",
+      "id": "l2",
       "severity": "warning",
       "check": "number_word",
       "detail": "'two' outside a token: \"The color sits in the first two columns, where Australia mines and refines, and in deploym\"",
@@ -45,7 +37,7 @@
       "sentence_id": "s1.24"
     },
     {
-      "id": "l4",
+      "id": "l3",
       "severity": "warning",
       "check": "number_word",
       "detail": "'one' outside a token: \"Each cell is one supply-chain step of a technology, colored by its strategic choice.\"",
@@ -53,7 +45,7 @@
       "sentence_id": "s1.28"
     },
     {
-      "id": "l5",
+      "id": "l4",
       "severity": "warning",
       "check": "number_word",
       "detail": "'two' outside a token: \"Two questions decide each step: is the capability worth having (Strategic Industrial Value\"",
@@ -61,31 +53,47 @@
       "sentence_id": "s2.33"
     },
     {
-      "id": "l6",
+      "id": "l5",
       "severity": "warning",
       "check": "number_word",
-      "detail": "'two' outside a token: \"The two mining steps sit just left of the bar because their value is capped where it rests\"",
+      "detail": "'one' outside a token: \"EV mineral mining and battery mineral mining read Preserve on a top-quarter Competitive Po\"",
       "section": 2,
-      "sentence_id": "s2.68"
+      "sentence_id": "s2.36"
+    },
+    {
+      "id": "l6",
+      "severity": "warning",
+      "check": "long_sentence",
+      "detail": "52 words: \"EV mineral mining and battery mineral mining read Preserve on a top-quarter Competitive Po\"",
+      "section": 2,
+      "sentence_id": "s2.36"
     },
     {
       "id": "l7",
       "severity": "warning",
       "check": "number_word",
-      "detail": "'five' outside a token: \"Five cases stand out.\"",
+      "detail": "'two' outside a token: \"The two mining steps sit just left of the bar because their value is capped where it rests\"",
       "section": 2,
-      "sentence_id": "s2.75"
+      "sentence_id": "s2.64"
     },
     {
       "id": "l8",
       "severity": "warning",
       "check": "number_word",
-      "detail": "'one' outside a token: \"The one Catch Up layer, grain-oriented electrical steel, inherits the step's grid-metal ex\"",
+      "detail": "'five' outside a token: \"Five cases stand out.\"",
       "section": 2,
-      "sentence_id": "s2.80"
+      "sentence_id": "s2.71"
     },
     {
       "id": "l9",
+      "severity": "warning",
+      "check": "number_word",
+      "detail": "'one' outside a token: \"The one Catch Up layer, grain-oriented electrical steel, inherits the step's grid-metal ex\"",
+      "section": 2,
+      "sentence_id": "s2.76"
+    },
+    {
+      "id": "l10",
       "severity": "warning",
       "check": "number_word",
       "detail": "'four' outside a token: \"Four bargains turn that exchange into a specialization partners can count on.\"",
@@ -93,7 +101,7 @@
       "sentence_id": "s3.13"
     },
     {
-      "id": "l10",
+      "id": "l11",
       "severity": "warning",
       "check": "number_word",
       "detail": "'three' outside a token: \"Battery storage, grid networks, wind and solar power all clear the Accelerate bar of 60, s\"",
@@ -101,7 +109,7 @@
       "sentence_id": "s5.2"
     },
     {
-      "id": "l11",
+      "id": "l12",
       "severity": "warning",
       "check": "number_word",
       "detail": "'three' outside a token: \"Deployment need by technology, with the largest of its three measures: demand adequacy, th\"",
@@ -109,7 +117,7 @@
       "sentence_id": "s5.5"
     },
     {
-      "id": "l12",
+      "id": "l13",
       "severity": "warning",
       "check": "number_word",
       "detail": "'three' outside a token: \"Government should change course in three places.\"",
@@ -117,7 +125,7 @@
       "sentence_id": "s6.43"
     },
     {
-      "id": "l13",
+      "id": "l14",
       "severity": "warning",
       "check": "number_word",
       "detail": "'three', 'four' outside a token: \"Second, deployment policy lags for grid, wind and solar, three of the four technologies th\"",
@@ -125,7 +133,7 @@
       "sentence_id": "s6.45"
     },
     {
-      "id": "l14",
+      "id": "l15",
       "severity": "warning",
       "check": "number_word",
       "detail": "'third' outside a token: \"Third, measures run ahead of the case in nuclear fuel and reactor parts, gas components an\"",
@@ -133,7 +141,7 @@
       "sentence_id": "s6.46"
     },
     {
-      "id": "l15",
+      "id": "l16",
       "severity": "warning",
       "check": "number_word",
       "detail": "'one' outside a token: \"This is the one place where a chokepoint meets an Australian capability.\"",
@@ -141,7 +149,7 @@
       "sentence_id": "s7.4"
     },
     {
-      "id": "l16",
+      "id": "l17",
       "severity": "warning",
       "check": "number_word",
       "detail": "'six' outside a token: \"Each technology is split into six supply-chain stages, and each step gets a strategic choi\"",
@@ -149,12 +157,12 @@
       "sentence_id": "a.4"
     },
     {
-      "id": "l17",
+      "id": "l18",
       "severity": "warning",
       "check": "number_word",
       "detail": "'half' outside a token: \"Aid is called technology-coded only where codes naming the technology hold at least half o\"",
       "section": 0,
-      "sentence_id": "a.62"
+      "sentence_id": "a.65"
     }
   ]
 }

@@ -1,0 +1,89 @@
+policy_id,decision,record_id,reason
+99,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+104,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+113,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+121,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+252,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+266,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+293,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+426,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+460,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+502,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+595,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+608,programme,EU-ETS,
+687,programme,ITA-EV-INCENTIVES,
+729,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+873,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+1177,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+1203,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+1329,programme,ITA-CAPACITY-MARKET-MACSE,
+1356,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+1366,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+1397,excluded,,"Strategy, plan or umbrella fund implemented through instruments recorded elsewhere"
+1898,programme,ITA-EV-CHARGING,
+2047,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+2573,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+2613,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+2821,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+2927,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+3305,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+3689,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+3888,programme,ITA-EV-CHARGING,
+4091,programme,ITA-EV-CHARGING,
+4156,programme,ITA-EV-INCENTIVES,
+4275,programme,ITA-EV-INCENTIVES,
+4276,programme,ITA-EV-INCENTIVES,
+4277,programme,ITA-EV-INCENTIVES,
+5648,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+5730,programme,ITA-FER-X,
+5731,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+5732,programme,ITA-RRF-RENEWABLES,
+5733,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+5965,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+6186,excluded,,"Strategy, plan or umbrella fund implemented through instruments recorded elsewhere"
+6420,programme,ITA-RRF-RENEWABLES,
+6421,programme,ITA-RRF-RENEWABLES,
+6530,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+6559,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+6560,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+6561,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+6562,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+7054,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+7358,excluded,,"Strategy, plan or umbrella fund implemented through instruments recorded elsewhere"
+7477,programme,ITA-AUTOMOTIVE-FUND,
+7806,programme,ITA-H2-VALLEYS,
+8154,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+8206,programme,ITA-RRF-RENEWABLES,
+8601,programme,ITA-COAL-PHASEOUT,
+9518,programme,EU-IPCEI,
+9519,programme,ITA-EV-INCENTIVES,
+9602,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+9725,programme,ITA-RRF-CLEANTECH-MFG,
+10222,programme,EU-OIL-STOCKS,
+10223,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+10552,excluded,,"Strategy, plan or umbrella fund implemented through instruments recorded elsewhere"
+10680,programme,ITA-FER-2,
+11085,programme,ITA-EV-CHARGING,
+11135,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+11151,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+11154,programme,ITA-EV-CHARGING,
+11155,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+11156,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+11180,programme,ITA-FER-X,
+11184,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+11187,programme,ITA-TRANSIZIONE-5,
+11192,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+11195,programme,ITA-PERMITTING-RES,
+11196,programme,ITA-RRF-RENEWABLES,
+11197,programme,ITA-PERMITTING-RES,
+11200,programme,ITA-RRF-RENEWABLES,
+11209,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+11216,programme,ITA-CAPACITY-MARKET-MACSE,
+11218,excluded,,"Energy-efficiency, buildings, heating, white-certificate or demand-side measure"
+11219,programme,ITA-EV-CHARGING,
+11220,programme,ITA-EV-CHARGING,
+11223,programme,ITA-RRF-RENEWABLES,
+11230,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+11236,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+11321,excluded,,"Horizontal, sectoral or old measure (critical entities, EIA decree, market reform, ports, LNG for shipping, venture capital, rail, smart meters, gas market rules, hydro concessions, biofuels certification, old feed-in tariffs, purchase-and-resale, energy regulation, industrial emissions, Africa initiative)"
+11788,programme,ITA-H2-VALLEYS,

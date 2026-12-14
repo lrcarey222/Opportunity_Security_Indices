@@ -2,7 +2,7 @@
 
 #' All candidates from every template, with their interest scores.
 cod_candidates <- function(d, cfg) {
-  all_t <- c(COD_TEMPLATES, if (exists("COD_TEMPLATES_MORE")) COD_TEMPLATES_MORE)
+  all_t <- c(COD_TEMPLATES, if (exists("COD_TEMPLATES_MORE")) COD_TEMPLATES_MORE, cod_module_templates())
   tmpl <- intersect(names(cfg$templates), all_t)
   out <- lapply(tmpl, function(t) get(paste0("cod_cand_", t))(d, cfg))
   out <- do.call(rbind, out)
@@ -87,19 +87,23 @@ cod_weights <- function(cand, d, cfg, history = NULL, date = NULL) {
 #' A uniform number in [0, 1) from a date and a salt: R's Mersenne-Twister seeded by the date (independent from one
 #' day to the next; a hand-rolled LCG here was correlated across neighbouring dates and skewed the mix). The caller's
 #' RNG state is restored, so the function has no side effect.
-cod_uniform <- function(date, salt = 0L) {
+#' `reroll` > 0 draws again for the same date from a separate seed range (never another date's seed): the same weights
+#' and cooldowns, a different chart; reroll 0 is the date's own draw.
+cod_uniform <- function(date, salt = 0L, reroll = 0L) {
   had <- exists(".Random.seed", envir = globalenv(), inherits = FALSE)
   old <- if (had) get(".Random.seed", envir = globalenv())
   on.exit(if (had) assign(".Random.seed", old, envir = globalenv()) else rm(".Random.seed", envir = globalenv()))
-  set.seed(as.integer(as.Date(date)) * 16L + as.integer(salt), kind = "Mersenne-Twister", normal.kind = "Inversion", sample.kind = "Rejection")
+  seed <- if (reroll > 0) -(as.integer(as.Date(date)) * 100L + as.integer(reroll) * 10L + as.integer(salt))
+          else as.integer(as.Date(date)) * 16L + as.integer(salt)
+  set.seed(seed, kind = "Mersenne-Twister", normal.kind = "Inversion", sample.kind = "Rejection")
   stats::runif(1)
 }
 
 #' Pick one candidate for `date`. Returns the row with its weight and probability.
-cod_pick <- function(cand, w, date, salt = 0L) {
+cod_pick <- function(cand, w, date, salt = 0L, reroll = 0L) {
   if (!any(w > 0)) stop("no candidate has a positive weight")
   p <- w / sum(w)
-  i <- which(cumsum(p) > cod_uniform(date, salt))[1]
+  i <- which(cumsum(p) > cod_uniform(date, salt, reroll))[1]
   out <- cand[i, , drop = FALSE]
   out$weight <- w[i]; out$probability <- p[i]; out$pool <- sum(w > 0)
   out
@@ -128,14 +132,40 @@ cod_explore_href <- function(spec) {
 
 #' Pick and build charts for a run of dates, carrying the history forward so cooldowns apply within the run.
 #' `rebuild` lets a failing build (e.g. thin data) fall through to the next draw for that date.
-cod_run <- function(d, cfg, dates, history = NULL) {
+#' `news`: NEIS Brief exports by date (cod_news.R; NULL or a missing date = the usual draw). With one, the day's chart
+#' is drawn from the candidates that match the Brief and carries the lead story in `spec$news`; nothing buildable
+#' that matches falls back to the usual draw.
+cod_run <- function(d, cfg, dates, history = NULL, reroll = 0L, news = NULL) {
   cand <- cod_candidates(d, cfg)
+  if (!is.null(history) && nrow(history) && is.null(history$news_event)) history$news_event <- ""
   out <- list()
   for (dt in as.character(dates)) {
     w <- cod_weights(cand, d, cfg, history, dt)
     spec <- NULL
-    for (salt in 0:9) {
-      c <- cod_pick(cand, w, dt, salt)
+    brief <- news[[dt]]
+    if (!is.null(brief) && !is.null(cfg$news)) {
+      items <- cod_news_items(brief, cfg$news)
+      m <- cod_news_matrix(cand, items, cfg$news, history, dt)
+      # first the story (odds from its rank and best fit), then the chart within it
+      for (salt in 0:9) {
+        sw <- cod_news_story_weights(m, w, cfg$news)
+        if (!any(sw > 0)) break
+        k <- which(cumsum(sw / sum(sw)) > cod_uniform(dt, 100L + salt, reroll))[1]
+        wn <- cod_news_weights(w, m[, k], cfg$news, attr(m, "hooked")[, k])
+        c <- cod_pick(cand, wn, dt, salt, reroll)
+        i <- which(cand$key == c$key)[1]
+        c$probability <- c$probability * sw[k] / sum(sw)
+        spec <- tryCatch(cod_build(c, d, cfg), error = function(e) NULL)
+        if (!is.null(spec)) {
+          spec$news <- cod_news_card(items[[k]], brief, m[i, k])
+          spec$pick$mode <- "news"
+          break
+        }
+        w[i] <- 0
+      }
+    }
+    if (is.null(spec)) for (salt in 0:9) {
+      c <- cod_pick(cand, w, dt, salt, reroll)
       spec <- tryCatch(cod_build(c, d, cfg), error = function(e) NULL)
       if (!is.null(spec)) break
       w[cand$key == c$key] <- 0
@@ -145,7 +175,8 @@ cod_run <- function(d, cfg, dates, history = NULL) {
     spec$explore <- cod_explore_href(spec)
     out[[dt]] <- spec
     history <- rbind(history, data.frame(date = dt, key = spec$key, template = spec$template, iso3 = spec$focus$iso3,
-                                         tech = spec$tech, stringsAsFactors = FALSE))
+                                         tech = spec$tech, news_event = if (is.null(spec$news)) "" else spec$news$event_id,
+                                         stringsAsFactors = FALSE))
   }
   out
 }

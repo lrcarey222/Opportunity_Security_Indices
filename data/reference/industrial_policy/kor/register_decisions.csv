@@ -1,0 +1,38 @@
+register_policy_id,policy_name,decision,record_id,reason
+NIPO-KOR-ADVANCED-STRATEGIC-INDUSTRY-FUND,Advanced Strategic Industry Fund,fold,KOR-NATIONAL-GROWTH-FUND,The KRW 50tn fund was folded into the KRW 150tn National Growth Fund (verify)
+NIPO-KOR-DOMESTIC-PRODUCTION-TAX-CREDIT-FOR-STRATEGIC-IND,Domestic production tax credit for strategic industries,fold,KOR-DOMESTIC-PRODUCTION-TAX-CREDIT,
+NIPO-KOR-ECO-FRIENDLY-VEHICLE-PARTS-SME-SUPPORT,Eco-friendly vehicle parts SME support,fold,KOR-BATTERY-POLICY-FINANCE,Support for EV parts makers (verify)
+NIPO-KOR-EMERGENCY-RESPONSE-MEASURES-FOR-THE-AUTOMOBILE-E,Emergency Response Measures for the Automobile Ecosystem,fold,KOR-BATTERY-POLICY-FINANCE,2025 automobile package with eco-friendly vehicle finance (verify; also raises EV purchase support)
+NIPO-KOR-K-SURE-ADNOC-FINANCING,K-Sure ADNOC financing,fold,KOR-EXPORT-FINANCE,Export finance tied to purchases of Korean-made equipment
+NIPO-KOR-NAPHTHA-EXPORT-PRIOR-APPROVAL,Naphtha export prior approval,fold,KOR-FUEL-EXPORT-RESTRICTIONS,2026 refined-product export controls
+NIPO-KOR-SUPPLY-CHAIN-STABILISATION-FUND,Supply Chain Stabilisation Fund,fold,KOR-SUPPLY-CHAIN-STABILIZATION-FUND,
+NIPO-KOR-TAX-INCENTIVES-FOR-NEW-GROWTH-AND-NATIONAL-STRAT,Tax incentives for new growth and national strategic technologies,fold,KOR-STRATEGIC-TECH-TAX-CREDIT,Expansion of the Restriction of Special Taxation Act credits
+NIPO-KOR-AGRICULTURAL-DISASTER-RELIEF-JULY-RAINFALL,Agricultural disaster relief (July rainfall),exclude,,Agriculture and disaster relief
+NIPO-KOR-AX-SPRINT-PROGRAMME,AX-Sprint programme,exclude,,"Semiconductor, AI, display or shipbuilding measure; not one of the 11 technologies"
+NIPO-KOR-COMPENSATION-FOR-REFINERS-UNDER-THE-PETROLEUM-PR,Compensation for refiners under the petroleum price cap,exclude,,Consumer fuel-price subsidy; not a supply-chain instrument (as in nipo_screen.csv)
+NIPO-KOR-CORPORATE-RESTRUCTURING-FUND-NO-6,Corporate Restructuring Fund No. 6,exclude,,General restructuring fund; not specific to the 11 technologies
+NIPO-KOR-DOMESTIC-FRESH-PRODUCE-DISCOUNT-SUPPORT,Domestic fresh produce discount support,exclude,,Agriculture
+NIPO-KOR-DUAL-USE-GOODS-LIST-UPDATE,Dual-use goods list update,exclude,,Dual-use export control list; not these cells
+NIPO-KOR-EXIMBANK-AI-INDUSTRY-PROGRAMME,Eximbank AI industry programme,exclude,,"Semiconductor, AI, display or shipbuilding measure; not one of the 11 technologies"
+NIPO-KOR-EXIMBANK-CHUNGCHEONGBUK-DO-FINANCING-PACKAGE,Eximbank Chungcheongbuk-do financing package,exclude,,Regional general financing; not specific to the 11 technologies
+NIPO-KOR-EXIMBANK-PRIVATE-EQUITY-AND-VENTURE-CAPITAL-FUND,Eximbank private equity and venture capital funds,exclude,,General fund commitments; not specific to the 11 technologies
+NIPO-KOR-EXIMBANK-SUPPORT-FOR-EXPORTERS-HIT-BY-US-TARIFFS,Eximbank support for exporters hit by US tariffs,exclude,,General tariff-relief finance; not specific to the 11 technologies
+NIPO-KOR-FINANCIAL-SUPPORT-PLAN-FOR-ADDRESSING-TRADE-RISK,Financial Support Plan for Addressing Trade Risks,exclude,,General tariff-relief finance; not specific to the 11 technologies
+NIPO-KOR-IBK-SME-FINANCING-PROGRAMMES,IBK SME financing programmes,exclude,,General SME finance; not specific to the 11 technologies
+NIPO-KOR-INDUSTRIAL-CARBON-REDUCTION-LOANS,Industrial carbon reduction loans,exclude,,Industrial decarbonisation across sectors; not specific to the 11 technologies
+NIPO-KOR-K-ON-DEVICE-AI-SEMICONDUCTOR-PROJECT,K-On-Device AI semiconductor project,exclude,,"Semiconductor, AI, display or shipbuilding measure; not one of the 11 technologies"
+NIPO-KOR-KODIT-LOAN-GUARANTEE-PROGRAMMES,KODIT loan guarantee programmes,exclude,,General SME credit guarantees; not specific to the 11 technologies
+NIPO-KOR-KOREA-EXIMBANK-OVERSEAS-CREDIT-LINES,Korea Eximbank overseas credit lines,exclude,,General export credit lines; not specific to the 11 technologies
+NIPO-KOR-SEMICONDUCTOR-INDUSTRY-COMPETITIVENESS-SUPPORT,Semiconductor industry competitiveness support,exclude,,"Semiconductor, AI, display or shipbuilding measure; not one of the 11 technologies"
+NIPO-KOR-SUPPLEMENTARY-BUDGET-KRW-13-8TN,Supplementary budget (KRW 13.8tn),exclude,,Budget listing; its programmes are recorded separately
+NIPO-KOR-TARIFF-RATE-QUOTAS-AND-ADJUSTED-TARIFFS-2026,Tariff-rate quotas and adjusted tariffs (2026),exclude,,General tariff schedule or rate change
+NIPO-KOR-TARIFF-REDUCTION-LIST-FOR-R-D-IMPORTS,Tariff reduction list for R&D imports,exclude,,General tariff schedule or rate change
+NIPO-KOR-THREE-MEGA-PROJECTS-INVESTMENT-PLAN,Three Mega Projects investment plan,exclude,,"Strategy for semiconductors and AI, implemented through instruments recorded elsewhere"
+NIPO-KOR-TRADE-DEFENCE-CASE-INDUSTRIAL-ROBOTS,Trade defence case: industrial robots,exclude,,Not one of the 11 technologies
+NIPO-KOR-TRADE-DEFENCE-CASE-SEAMLESS-COPPER-TUBES-AND-PIP,Trade defence case: seamless copper tubes and pipes,exclude,,Copper tubes for building and HVAC use sharing HS codes; not a cell good
+NIPO-KOR-TRADE-DEFENCE-CASE-SINGLE-MODE-OPTICAL-FIBRE,Trade defence case: single-mode optical fibre,exclude,,Telecoms; not one of the 11 technologies
+NIPO-KOR-US-KOREA-AGREEMENT-INVESTMENT-COMMITMENTS,US-Korea agreement: investment commitments,exclude,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+NIPO-KOR-VEHICLE-INDUSTRY-COMPETITIVENESS-PLAN,Vehicle industry competitiveness plan,exclude,,Strategy or plan implemented through instruments recorded elsewhere
+NIPO-KOR-15-GROW-TOGETHER-PROJECTS,15 Grow-Together Projects,exclude,,"Cross-sector materials-parts-equipment supplier programme (MOTIE, August 2026); not specific to the 11 technologies"
+NIPO-KOR-EXIMBANK-CRITICAL-MINERALS-PROJECT-SUPPORT,Eximbank critical minerals project support,exclude,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded (ADB cofinancing for projects in developing countries, May 2026)"
+NIPO-KOR-K-SURE-CRITICAL-MINERALS-PROJECT-SUPPORT,K-Sure critical minerals project support,exclude,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded (same ADB facility as the Eximbank entry)"

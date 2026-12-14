@@ -293,7 +293,7 @@ evidence_led_min_items: 2
 document:
   eyebrow: "Partnership memo"
   subtitle: "Where deeper industrial integration creates strategic value, through which instruments, and where to stay out"
-  label: "Generated from Allied Industrial Base Explorer data and a curated external evidence layer (accessed {evidence_access}); evidence, sources and caveats in the appendix. Data as of {as_of_label}."
+  label: "Generated from Allied Industrial Base Explorer data and a curated external evidence layer (accessed {evidence_access}); evidence, sources and caveats in the appendix. Data as of {as_of_label}; posture run {posture_commit}."
   disclosure: "Rule-generated from the data (R/partnerships) with external facts from a dated, curated evidence layer; not yet checked by an independent verifier. Items marked partial or unverified must be confirmed before citation."
   footer: "Allied Industrial Base Explorer, Partnership memo: {pair}"
   appendix_title: "Appendix — evidence tables and method"

@@ -7,6 +7,8 @@
 // exercised: every verdict statement, a persuaded expert, insufficient-evidence answers with evidence gaps (twice
 // on one case: a repeated inability to judge), none-of-these and outside-expertise answers, red-team answers,
 // product answers, notes with conversions and both review modes.
+// Rapid-fire rounds (makeDemoRapidFire; also appended by makeDemoSubmissions when given the statements) come from
+// their own DEMO-RF reviewers and their own seeded generator, so the other rows are unchanged by them.
 // THESE ARE NOT EXPERT JUDGEMENTS and must never be quoted as such. Pure: no IO, no clock, no Math.random.
 
 import {
@@ -15,6 +17,7 @@ import {
   NONE_OF_THESE,
   OUTSIDE_EXPERTISE,
   PRODUCT_QUESTIONS,
+  RAPID_FIRE_SKIP,
   REVIEWER_STATES,
   REVIEW_VERDICT_CODES,
   REVIEW_VERDICT_ISSUE_TYPE,
@@ -25,6 +28,9 @@ import {
   type MethodCard,
   type PageContext,
   type PayloadByKind,
+  type RapidFireAnswer,
+  type RapidFireEntry,
+  type RapidFireStatement,
   type ReviewCase,
   type ReviewerNote,
   type ReviewerStamp,
@@ -41,6 +47,8 @@ import { canonicalJson, sha256HexSync } from './privacy.ts';
 import { caseTags } from './tags.ts';
 import { capturePageContext } from './context.ts';
 import { explorerComparisonValue, explorerStageSet, productOf, type BlindAnswerV2 } from './flow.ts';
+import { rapidFireStatementTags } from './aggregate.ts';
+import { rapidFireSeed, shuffleStatementIds } from './rapidFireFlow.ts';
 
 export const SYNTHETIC = '[synthetic]';
 const BASE_TIME = Date.UTC(2027, 0, 20, 9, 0, 0);
@@ -61,9 +69,17 @@ function demoReviewer(i: number, sectors: string[], countries: string[], methods
 
 /**
  * Deterministic synthetic submissions over the given cases, cards and scenarios. Needs at least one case for
- * the case sections; empty inputs simply give fewer submissions.
+ * the case sections; empty inputs simply give fewer submissions. With `opts.rapidFire` (the statements of
+ * rapid_fire.json) synthetic rapid-fire rounds are appended (makeDemoRapidFire); without it the output is as before.
  */
-export function makeDemoSubmissions(cases: readonly ReviewCase[], cards: readonly MethodCard[], scenarios: readonly FrameworkScenario[], seed: number | string, campaignId = 'demo'): Submission[] {
+export function makeDemoSubmissions(
+  cases: readonly ReviewCase[],
+  cards: readonly MethodCard[],
+  scenarios: readonly FrameworkScenario[],
+  seed: number | string,
+  campaignId = 'demo',
+  opts: { rapidFire?: readonly RapidFireStatement[]; rapidFireSetSha256?: string } = {},
+): Submission[] {
   const rand = seededRandom(typeof seed === 'number' ? seed >>> 0 : hashString(seed));
   let n = 0;
   const tick = () => new Date(BASE_TIME + (n += 1) * 7 * 60_000).toISOString();
@@ -234,6 +250,7 @@ export function makeDemoSubmissions(cases: readonly ReviewCase[], cards: readonl
     });
 
   pushV2Reviews(cases, ordered, first, push, tick, rand);
+  if (opts.rapidFire?.length) out.push(...makeDemoRapidFire(opts.rapidFire, seed, campaignId, { data_release: release, app_commit: commit, set_sha256: opts.rapidFireSetSha256 }));
   return out;
 }
 
@@ -366,4 +383,100 @@ function pushV2Reviews(
   // a second persuaded expert on another target, so the highlighted group spans cases where it can
   const c1 = targets[1 % targets.length];
   caseReview(reviewers[13], c1, 13, 'persuaded', otherThan(c1, modelOf(c1)), { validity: 'supported', persuasion: 'changed' });
+}
+
+// ---- rapid-fire synthetic rounds ------------------------------------------------------------------------------
+
+/**
+ * Deterministic synthetic rapid-fire rounds over a statement set, from their own DEMO reviewers (DEMO-RF-01..05; no
+ * names; every comment starts '[synthetic]'). They exercise each rapid-fire summary: the first statement (in id
+ * order) is contested, the second polarised, others mostly agreed with; skips; a round ended early; reviewers who
+ * started before and after their cases; an earlier round of DEMO-RF-01 that its later round replaces; and two
+ * reviewers whose expertise matches the first statement's subject. THESE ARE NOT EXPERT JUDGEMENTS.
+ */
+export function makeDemoRapidFire(
+  statements: readonly RapidFireStatement[],
+  seed: number | string,
+  campaignId = 'demo',
+  meta: { data_release?: string | null; app_commit?: string; set_sha256?: string } = {},
+): Submission<'rapid_fire'>[] {
+  const list = [...statements].filter((s) => s && typeof s.id === 'string').sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  if (!list.length) return [];
+  const rand = seededRandom(hashString(`rapid-fire|${String(seed)}`));
+  let n = 0;
+  const base = Date.UTC(2027, 1, 3, 9, 0, 0);
+  const tick = () => new Date(base + (n += 1) * 11 * 60_000).toISOString();
+  const uuid = () => {
+    const h = sha256HexSync(`rapid-fire|${String(seed)}|${n}|${rand()}`);
+    return `${h.slice(0, 8)}-${h.slice(8, 12)}-4${h.slice(13, 16)}-a${h.slice(17, 20)}-${h.slice(20, 32)}`;
+  };
+  const setSha = meta.set_sha256 ?? sha256HexSync(list.map((s) => s.statement_sha256).join('|'));
+  const subject = rapidFireStatementTags(list[0]);
+  const reviewers = Array.from({ length: 5 }, (_, i) => {
+    const id = `DEMO-RF-${String(i + 1).padStart(2, '0')}`;
+    const sectors = i < 2 ? subject.sectors : ['solar'];
+    const countries = i < 2 ? subject.countries : ['IND'];
+    const confidence: Record<string, number> = {};
+    for (const s of sectors) confidence[`sector:${s}`] = 4;
+    for (const c of countries) confidence[`country:${c}`] = 4;
+    const expertise = { sectors, countries, stages: [], methods: [], confidence };
+    const stamp: ReviewerStamp = { reviewer_id: id, name: null, anonymous: true, profile_digest: sha256HexSync(canonicalJson({ reviewer_id: id, ...expertise })), expertise };
+    return stamp;
+  });
+  const planned: Record<string, readonly RapidFireAnswer[]> = {
+    // contested: half of the four ratings disagree
+    [list[0].id]: ['disagree', 'strongly_disagree', 'agree', 'neutral'],
+    // polarised, not contested: a quarter at the disagreeing end, half at the agreeing end
+    ...(list[1] ? { [list[1].id]: ['strongly_agree', 'strongly_disagree', 'agree', 'neutral'] } : {}),
+  };
+  const usual = (): RapidFireAnswer => {
+    const x = rand();
+    return x < 0.06 ? RAPID_FIRE_SKIP : x < 0.5 ? 'agree' : x < 0.72 ? 'strongly_agree' : x < 0.88 ? 'neutral' : x < 0.96 ? 'disagree' : 'strongly_disagree';
+  };
+  const out: Submission<'rapid_fire'>[] = [];
+  const round = (r: ReviewerStamp, answerOf: (id: string) => RapidFireAnswer | null, open: number) => {
+    const order = shuffleStatementIds(
+      list.map((s) => s.id),
+      rapidFireSeed(r.reviewer_id, setSha),
+    );
+    const byId = new Map(list.map((s) => [s.id, s]));
+    const entries: RapidFireEntry[] = [];
+    order.forEach((id, i) => {
+      const answer = answerOf(id);
+      if (!answer) return;
+      entries.push({
+        statement_id: id,
+        statement_sha256: (byId.get(id) as RapidFireStatement).statement_sha256,
+        answer,
+        position: i + 1,
+        response_ms: 1500 + Math.floor(rand() * 6000),
+        comment: id === list[0].id && answer !== RAPID_FIRE_SKIP && r.reviewer_id === reviewers[0].reviewer_id ? `${SYNTHETIC} the share counts re-exports as supply` : null,
+      });
+    });
+    const at = tick();
+    out.push({
+      submission_id: `SUB-DEMO-${uuid()}`,
+      schema: SUBMISSION_SCHEMA,
+      schema_version: SUBMISSION_SCHEMA_VERSION,
+      campaign_id: campaignId,
+      kind: 'rapid_fire',
+      reviewer: r,
+      created_at: at,
+      submitted_at: at,
+      app_commit: meta.app_commit ?? 'unknown',
+      data_release: meta.data_release ?? null,
+      page_context: null,
+      payload: { set_sha256: setSha, order, entries, completed: entries.length === order.length, open_cases_at_start: open },
+    });
+  };
+  // an earlier round of DEMO-RF-01 (all neutral), replaced by its later round below
+  round(reviewers[0], () => 'neutral', 3);
+  reviewers.slice(0, 4).forEach((r, i) => {
+    round(r, (id) => (planned[id] ? (planned[id][i] as RapidFireAnswer) : usual()), i === 2 ? 2 : 0);
+  });
+  // a round ended early: the planned statements are not reached, and about the first two thirds of the rest are
+  const rest = list.map((s) => s.id).filter((id) => !planned[id]);
+  const reached = new Set(rest.slice(0, Math.max(1, Math.floor((rest.length * 2) / 3))));
+  round(reviewers[4], (id) => (reached.has(id) ? usual() : null), 1);
+  return out;
 }

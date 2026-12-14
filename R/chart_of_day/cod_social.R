@@ -87,6 +87,8 @@ cod_fmt <- function(v, fmt) {
          pct2 = sprintf("%.2f%%", 100 * v),
          usd = cod_usd_short(v),
          usd_mwh = sprintf("$%.0f/MWh", v),
+         pct1 = sprintf("%.1f%%", 100 * v),
+         usd_whole = paste0("$", format(round(v), big.mark = ",")),
          count = format(round(v), big.mark = ","),
          ifelse(abs(v) >= 100, format(round(v), big.mark = ","), format(signif(v, 2))))
 }

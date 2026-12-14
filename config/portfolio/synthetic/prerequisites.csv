@@ -1,0 +1,5 @@
+"intervention_id","requires_any","min_lag_years","type","baseline_satisfied","note"
+"GRA_DOM_LG","GRA_FEED",1,"necessary",FALSE,"qualified feedstock before construction"
+"GRA_DOM_LG","TX_REGION",0,"necessary",FALSE,"adequate power supply committed before construction"
+"NUC_FORGINGS","NUC_ORDERBOOK",1,"necessary",FALSE,"credible order book before forging investment"
+"STOR_DEPLOY","STOR_INTERCONNECT",0,"necessary",FALSE,"interconnection queue reform before deployment push"

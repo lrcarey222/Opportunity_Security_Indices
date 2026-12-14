@@ -56,6 +56,19 @@ iea_rdd_parent <- function(codes) {
 # using the country-year's own split; when the country allocated nothing below that parent, the split
 # of all reporters that year; when nobody did, the children keep their own values. Adds usd_adj.
 # Assumption, stated in the outputs: unallocated money is spent like allocated money.
+# Same measure in nominal national currency (UNIT NC_N, millions), for subsidy ledgers kept in local currency.
+# Returns iso3, code, year, usd_m (named so iea_rdd_allocate() and iea_rdd_tech_values() take it; the values are
+# national-currency millions), gdp_units (NA).
+# `extra` adds reporters outside the country map (the European Commission, as "EU", for the subsidy comparison).
+iea_rdd_public_lcu <- function(raw, extra = c(EU_COMMISSION = "EU")) {
+  d <- raw[raw$RDD_SECTOR == "PUBLIC" & raw$RDD_TYPE == "RDD" & raw$UNIT == "NC_N", , drop = FALSE]
+  d$iso3 <- unname(c(IEA_RDD_COUNTRY_ISO3, extra)[d$COUNTRY])
+  d <- d[!is.na(d$iso3), , drop = FALSE]
+  out <- data.frame(iso3 = d$iso3, code = d$RDD_TECH, year = as.integer(d$TIME_PERIOD),
+                    usd_m = suppressWarnings(as.numeric(d$OBS_VALUE)), gdp_units = NA_real_, stringsAsFactors = FALSE)
+  out[order(out$iso3, out$code, out$year), , drop = FALSE]
+}
+
 iea_rdd_allocate <- function(values) {
   values$usd_adj <- values$usd_m
   codes <- unique(values$code)

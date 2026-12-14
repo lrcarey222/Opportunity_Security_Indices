@@ -33,6 +33,10 @@ output*/
 !outputs/
 outputs/*
 !outputs/trade_fence_explainer/
+# The federal spending tracker outputs are versioned, gzipped (outputs/federal_spending/README.md).
+!outputs/federal_spending/
+# Portfolio allocation model outputs are versioned (docs/portfolio/README.md); synthetic ones are illustrative only.
+!outputs/portfolio/
 !data/raw/2026-01-10/
 !data/raw/2026-01-10/GTA NIPO - February 2026.xlsx
 
@@ -78,3 +82,4 @@ paper/notes/
 # QC / expert review: reviewer submissions and private exports never enter git
 qc/private/
 **/review_submissions/
+outputs/portfolio/pilot_us/battery_chain/research/_work/

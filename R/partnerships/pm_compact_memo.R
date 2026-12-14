@@ -128,7 +128,15 @@ pm_compact_memo_sections <- function(na, prof, cells, members, lanes, trade_tbl,
                    Supplies = vapply(ms$iso3, supplies, character(1)), Needs = vapply(ms$iso3, needs, character(1)), stringsAsFactors = FALSE)
   add("## 2. Who Is Good at What — and Who Needs What", "",
       sprintf("**Members** (ranked by demand-weighted presence and net imports; supplies = nodes where the member is strong, with its share of world supply; needs = nodes where it has high need or material demand). %d of %d members:", nrow(ms), nrow(members)), "",
-      pm_md_table(mt, names(mt), c("Member", "AIB compact role", "Core", "Strong at (share of world supply)", "Needs")), "")
+      pm_md_table(mt, names(mt), c("Member", "AIB compact role", "Core", "Strong at (share of world supply)", "Needs")), "",
+      # membership is wider than the AIB's role list (QC reconciliation 2026-12-10): say so, with the counts
+      if (is.null(ccfg$source_compacts))
+        sprintf("_Membership basis: this is a cross-cutting compact of this memo series, not one of the Allied Industrial Base's strategic compacts, so the Explorer lists no roles for it. A member's role is its role in the most relevant AIB compact whose nodes this compact draws on (in brackets); %d of the %d members hold one, and the other %d join on presence or demand at a compact node (role \"-\")._",
+                sum(!is.na(members$compact_role)), nrow(members), sum(is.na(members$compact_role)))
+      else
+        sprintf("_Membership basis: the members are wider than the AIB's role list for %s in the Explorer. %d of the %d members hold an AIB role in it; the other %d join on presence or demand at a compact node by this memo's rule (role \"-\")._",
+                paste(unlist(ccfg$source_compacts), collapse = ", "), sum(!is.na(members$compact_role)), nrow(members), sum(is.na(members$compact_role))),
+      "")
   nt <- data.frame(Step = na$step, Node = na$node_label, Stage = na$stage, AIB = na$aib_class,
                    Coercive = sprintf("%s %s", ifelse(is.na(na$coercive_top_iso3), "", na$coercive_top_iso3), pm_pct(na$coercive_world_share)),
                    Suppliers = ifelse(nzchar(na$supplier_shares), na$supplier_shares, "none"), Buyers = ifelse(nzchar(na$buyers), gsub(";", ", ", na$buyers), "none"),

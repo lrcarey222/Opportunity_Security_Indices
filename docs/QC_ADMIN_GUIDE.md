@@ -418,7 +418,7 @@ submissions arrive depends on the build's storage mode (details and options in
 |---|---|
 | `local` (default, "Demo") | Nothing is sent. Reviewers use "Download your answers" on `/review` and send the packet file |
 | `packet` | Each submit downloads a one-submission packet; reviewers send the files (and can send the all-in-one download at the end). Duplicates are harmless: exports and the dashboard de-duplicate by `submission_id` |
-| `http` ("Live") | The browser POSTs each submission to `VITE_REVIEW_ENDPOINT`; NEIS retrieves them from its backend into `qc/private/` (a local copy also stays in the reviewer's browser) |
+| `http` ("Live"; **chosen for round 1, 2026-12-07**) | The browser sends each submission to the Firebase Realtime Database at `VITE_REVIEW_ENDPOINT` (`VITE_REVIEW_HTTP_FORMAT=firebase`), which keeps it as one record under `review/<campaign_id>/<kind>/<submission_id>` that only the project's owners can read. Export the database in the Firebase console, split it with `scripts/review/fetch-firebase-submissions.mjs` into `qc/private/submissions/`, and export that (section 10; [QC_FIREBASE.md](QC_FIREBASE.md) section 8). With the fallback Power Automate intake ([QC_POWER_AUTOMATE.md](QC_POWER_AUTOMATE.md)) each submission is a file in a SharePoint library instead. A local copy also stays in the reviewer's browser; a send that was not confirmed stays pending there and is re-sent with the same id from `/review` ("Send them again"), so duplicates are harmless. Setup, rules, test sender (`--format firebase --check-rules`) and build: [QC_FIREBASE.md](QC_FIREBASE.md) sections 3-6; for the fallback intake, including rotation of its trigger URL: [QC_POWER_AUTOMATE.md](QC_POWER_AUTOMATE.md) |
 
 ## 10. Export responses
 
@@ -436,13 +436,21 @@ node scripts/review/export-review.mjs --submissions ../qc/private/submissions --
 | `--submissions <dir\|file> [<file> ...]` | Required. Every `*.json` below a directory, or the files given: a submission, a list, a packet, or `{submissions: [...]}` |
 | `--out <dir>` | Required. See the privacy guard below |
 | `--cases`, `--cards`, `--scenarios` | Built review files, for titles, tags and intended answers |
+| `--rapid-fire <file>` | The built `rapid_fire.json`, for the statement text, product and direction in `qc_rapid_fire.csv` |
 | `--adjudications <file>` | The adjudications JSON downloaded from the admin dashboard |
 | `--include-names` | Include reviewer names (never an anonymous reviewer's). Off by default |
 | `--strict` | Write nothing if any submission is invalid (otherwise invalid ones are skipped with a warning) |
 
 Writes `qc_review_responses.csv`, `qc_case_results.csv`, `qc_method_feedback.csv`, `qc_data_issues.csv`,
 `qc_framework_answers.csv`, `qc_decision_use.csv`, `qc_threat_reviews.csv`, `qc_priority_fixes.csv`,
-`qc_evidence_gaps.csv` and `export_summary.json`.
+`qc_evidence_gaps.csv`, `qc_rapid_fire.csv` and `export_summary.json` (which counts the rapid-fire rounds).
+
+`qc_rapid_fire.csv` has one row per statement answered or skipped in a round: the statement and its
+sha256, whether that version is still the current one (`statement_current`), `answer`, `score` (-2 to 2,
+empty for a skip), `position` and `response_ms`, the reviewer's `expertise_match` for the statement's
+subject, `open_cases_at_start` / `after_cases`, the optional `comment` (formula-guarded) and
+`latest_round`. Every round is listed; only the rows with `latest_round` TRUE are summarised (a reviewer who
+does the round twice counts once).
 
 UX v2 appends columns after the unchanged v1 ones (`exports.ts`):
 - `qc_review_responses.csv`:
@@ -502,6 +510,25 @@ anonymous reviewers).
     case's evidence or in the Explorer's data, not as reviewer failure.
 - **Product questions**: the tallies of the bottleneck, complementarity and amelioration questions, and the
   reviewers' notes with their conversions.
+- **Rapid fire**: the short statements (`config/review/rapid_fire.yml`, built into `rapid_fire.json`),
+  latest round per reviewer, most contested first:
+  - per statement, the ratings, a distribution bar (strongly disagree to strongly agree), the mean on -2 to
+    +2, the shares agreeing and disagreeing, the skip rate and the mean of the reviewers whose expertise
+    matches its subject. Skips are kept out of every share and mean.
+  - **Contested**: at least 40% of at least 3 ratings disagree. **Polarised**: at least 25% at each end.
+  - by part of the Explorer, by expertise match, and by whether the round started with assigned cases still
+    open. Since 2026-12-07 the round comes first in the reviewer journey (owner decision; docs/QC_UX_REVIEW.md
+    "Rapid fire comes first"), so most rounds start with every assigned case open: the split now mostly
+    separates reviewers who skipped to their cases first. Comparing their blind case answers with those of
+    reviewers who did the round first is the check that the round's reasons do not steer the cases.
+  - the habit-of-agreeing check: the mean on statements that call for action beside the mean on statements
+    that call for restraint. Strong agreement with both is partly a habit of agreeing, not agreement with
+    the Explorer.
+
+  Every statement was checked against the shipped bundles when it was built, so a contested statement is
+  something the Explorer really says: read the comments and the reports filed from the review screen, then
+  treat it like any other disagreement (section 12). Without `rapid_fire.json` the statements are listed by
+  id only.
 - **Disagreement taxonomy**: counts by type (data, method, missing context, framework ambiguity,
   actionability, insufficient evidence) from case reviews, framework mismatches and decision-use answers.
 - **Data QC**: the bundle-layer summary (`qc_summary.json`: checks failing / warning / passing, choices
@@ -594,11 +621,14 @@ Rscript scripts/qc/write_validation_report.R [--results qc/results] [--exports q
 ```
 
 It reads whatever result and export CSVs exist (a missing one is listed as "not run" or "absent"),
-the case snapshots and the audits, and writes the report in 14 sections: scope and releases, reviewers,
+the case snapshots and the audits, and writes the report in 15 sections: scope and releases, reviewers,
 coverage, findings, strongest validations, unresolved disagreements, **7. post-reveal verdicts (taxonomy)**,
-**8. prior, validity and persuasion**, **9. evidence gaps**, critical data issues, sensitive and fragile
-conclusions, methodological issues, changes made because of review and remaining limitations. Sections 7-9
-read the v2 columns; exports without them say there is no v2 data. Reviewer
+**8. prior, validity and persuasion**, **9. evidence gaps**, **10. rapid-fire statements**, critical data
+issues, sensitive and fragile conclusions, methodological issues, changes made because of review and
+remaining limitations. Sections 7-9 read the v2 columns; exports without them say there is no v2 data.
+Section 10 reads `qc_rapid_fire.csv` (latest round per reviewer, the same flags as the dashboard) and says
+"No rapid-fire answers recorded yet." without it; rapid-fire answers alone do not count as case reviews for
+the other sections. Synthetic demo rounds trip the synthetic guard like any other demo row. Reviewer
 names never reach it; without review exports every review section says "No expert reviews recorded
 yet." Pass `--date` for a reproducible report. Read it before committing: it is committed, the exports
 are not.
@@ -646,7 +676,8 @@ representative poll.
 
 ## 17. Launching round 1: checklist
 
-- [ ] NEIS chooses the storage mode and, if not packet mode, the backend ([QC_DEPLOYMENT.md](QC_DEPLOYMENT.md)). Packet mode is the recommended default for round 1.
+- [x] NEIS chooses the storage mode and the backend ([QC_DEPLOYMENT.md](QC_DEPLOYMENT.md)): owner decision 2026-12-07, `http` mode with the Firebase intake ([QC_FIREBASE.md](QC_FIREBASE.md)), replacing the Power Automate intake chosen earlier that day ([QC_POWER_AUTOMATE.md](QC_POWER_AUTOMATE.md), kept as a fallback); packet download stays the last resort.
+- [ ] RMI IT or legal confirms that review answers may be held in Google's cloud under an RMI-owned Google account ([QC_FIREBASE.md](QC_FIREBASE.md) section 9).
 - [ ] NEIS adds the contact, the privacy notice and the retention period to the campaign `description` and to the placeholders in [QC_REVIEWER_GUIDE.md](QC_REVIEWER_GUIDE.md).
 - [ ] Review `config/review/campaigns/aib_qc_2027_round1.yml`: dates, `case_ids`, `anchor_cases`, `target_reviews_per_anchor`, assignment rules. Keep `status: draft` while testing.
 - [ ] Review the 23 cases (including the two sector chains), their `brief:` blocks, 22 method cards and 12 scenarios for wording and for numbers quoted in `why_selected` / `example` against the current bundles. Walk at least one case per product in the browser (see the walkthrough in [QC_UX_REVIEW.md](QC_UX_REVIEW.md)).
@@ -655,8 +686,9 @@ representative poll.
 - [ ] The site to be used serves the same bundles as main ([QC_RELEASE_CHECKLIST.md](QC_RELEASE_CHECKLIST.md), release identity); if not, republish before building the review data.
 - [ ] Run `run-bundle-qc.mjs`, `run_data_qc.R`, `run_sensitivity.R`, `build_case_audit.R --all-posture-cases`; read the warnings.
 - [ ] Set `status: active`, rebuild with `build-review-data.mjs --built-at <ISO>`, run the review tests (`npx vitest run --project unit src/review` and `--project ui src/review`), typecheck, build, `npm run budget`.
-- [ ] Deploy with the chosen `VITE_REVIEW_SINK` (and `VITE_REVIEW_ENDPOINT` and the CSP change for http mode). Do not set `VITE_REVIEW_UI=1` on the public build unless NEIS wants every visitor to see the report buttons.
-- [ ] Dry run: one NEIS colleague completes the profile (in each review mode once), the "Before you start" screen, two cases (one answered "Insufficient evidence to judge", one with a note converted to a data issue), a card, a scenario and a report on the deployed site, and checks the summary page; NEIS receives the packet, loads it in `/review/admin`, exports it with `export-review.mjs` and regenerates the report. Delete the dry-run data afterwards.
+- [ ] Create the Firebase project and database under an RMI-owned Google account with two NEIS owners ([QC_FIREBASE.md](QC_FIREBASE.md) section 3); after setting the campaign `status: active` and its dates, run `scripts/review/build-firebase-rules.mjs`, publish `docs/review_intake/database.rules.json` in the console, and run `scripts/review/send-test-submission.mjs --twice --check-rules` until every check passes.
+- [ ] Deploy with `VITE_REVIEW_SINK=http`, `VITE_REVIEW_HTTP_FORMAT=firebase` and the database URL as `VITE_REVIEW_ENDPOINT` in the git-ignored `dashboard/.env.production.local` (QC_FIREBASE.md section 6; no CSP change on Pages). Do not set `VITE_REVIEW_UI=1` on the public build unless NEIS wants every visitor to see the report buttons.
+- [ ] Dry run (the live node accepts only inside the campaign window, from the start of `opens` in UTC+14: if `opens` is still in the future, do the dry run after the round opens, or follow [QC_FIREBASE.md](QC_FIREBASE.md) section 5 step 4 with temporary rules and republish the real ones afterwards): one NEIS colleague completes the profile (in each review mode once), the "Before you start" screen, two cases (one answered "Insufficient evidence to judge", one with a note converted to a data issue), a card, a scenario and a report on the deployed site, and checks the summary page; NEIS finds the records in the Firebase console (or receives the packet), exports and splits them, loads them in `/review/admin`, exports it with `export-review.mjs` and regenerates the report. Delete the dry-run data afterwards.
 - [ ] Recruit reviewers so every anchor can reach its target (Overview tab); send the address, the reviewer guide and the return route.
 - [ ] During the campaign: collect packets into `qc/private/submissions/`, check anchor coverage weekly, download adjudications after each session.
 - [ ] At close: set `status: closed`, rebuild, export, adjudicate, regenerate the report, and work through [QC_RELEASE_CHECKLIST.md](QC_RELEASE_CHECKLIST.md).

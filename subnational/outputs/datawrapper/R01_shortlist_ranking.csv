@@ -1,0 +1,480 @@
+Rank,Region,Tier,Fit,Readiness,Compet.,Decarb.,Feasib.,Catalytic,Demo.,People,Property,Power,Permit.,Partner
+1,"Augusta-Richmond County, GA-SC (GA portion)",1,10,9,H,H,H,H,H,H,H,M,H,H
+2,"Kansas City, MO-KS (KS portion)",1,10,8,H,H,H,H,H,H,H,M,H,M
+3,"Lexington-Fayette, KY",1,10,8,H,H,H,H,H,H,H,M,H,M
+4,"Richmond, VA",1,10,8,H,H,H,H,H,H,H,M,M,H
+5,"Augusta-Richmond County, GA-SC (SC portion)",1,10,8,H,H,H,H,H,M,H,M,H,H
+6,"Toledo, OH",1,9,9,H,H,H,H,M,H,H,H,M,H
+7,"LaGrange, GA-AL (GA portion)",1,9,9,H,H,H,H,M,H,H,M,H,H
+8,"Reno, NV",1,9,8,H,H,H,H,M,H,H,M,H,M
+9,"Beaumont-Port Arthur, TX",1,9,8,H,H,H,H,M,H,H,H,M,M
+10,"New Orleans-Metairie, LA",1,9,8,H,H,H,H,M,H,H,H,M,M
+11,"Allentown-Bethlehem-Easton, PA-NJ (PA portion)",1,9,8,H,H,M,H,H,H,H,H,M,M
+12,"Cedar Rapids, IA",1,9,8,M,H,H,H,H,H,H,H,M,M
+13,"Rochester, NY",1,9,8,H,H,M,H,H,H,H,M,M,H
+14,"Rockford, IL",1,9,8,H,H,M,H,H,H,H,H,M,M
+15,"Saginaw, MI",1,9,8,M,H,H,H,H,M,M,H,H,H
+16,"Roanoke, VA",1,9,8,H,H,H,H,M,H,H,M,M,H
+17,"Canton-Massillon, OH",1,9,8,H,H,H,M,H,H,H,H,M,M
+18,"Lima, OH",1,9,8,M,H,H,H,H,H,H,H,M,M
+19,"Corpus Christi, TX",1,9,7,H,H,H,H,M,M,H,H,M,M
+20,"Birmingham, AL",1,9,7,H,H,M,H,H,H,H,M,M,M
+21,"Blytheville, AR",1,9,7,H,H,H,H,M,M,H,M,H,M
+22,"Youngstown-Warren, OH",1,9,7,M,H,H,H,H,M,H,H,M,M
+23,"Longview, TX",1,9,7,M,H,H,H,H,M,H,H,M,M
+24,"Non-metro WV: Charleston, WV area",1,9,7,M,H,H,H,H,M,H,H,M,M
+25,"Blacksburg-Christiansburg-Radford, VA",1,9,6,H,H,M,H,H,H,H,M,L,M
+26,"Stockton-Lodi, CA",1,9,6,H,H,M,H,H,H,H,M,L,M
+27,"Texarkana, TX-AR (AR portion)",1,9,6,M,H,H,H,H,M,M,M,H,M
+28,"Wilmington, NC",1,9,5,H,H,M,H,H,M,M,M,M,M
+29,"Tulsa, OK",1,8,10,H,H,H,H,L,H,H,H,H,H
+30,"Albuquerque, NM",1,8,10,H,H,H,M,M,H,H,H,H,H
+31,"Warren-Troy-Farmington Hills, MI",1,8,9,H,H,H,H,L,H,H,H,M,H
+32,"Baton Rouge, LA",1,8,9,H,H,H,H,L,H,H,H,H,M
+33,"Detroit-Dearborn-Livonia, MI",1,8,9,H,H,H,H,L,H,H,H,M,H
+34,"Cincinnati, OH-KY-IN (OH portion)",1,8,9,H,H,H,H,L,H,H,H,M,H
+35,"Lake Charles, LA",1,8,9,H,H,H,H,L,H,H,H,H,M
+36,"York-Hanover, PA",1,8,9,H,H,H,M,M,H,H,H,H,M
+37,"Louisville/Jefferson County, KY-IN (KY portion)",1,8,8,H,H,H,H,L,H,H,M,M,H
+38,"Atlanta-Sandy Springs-Roswell, GA",1,8,8,H,H,H,H,L,H,H,M,H,M
+39,"Cleveland, OH",1,8,8,H,H,H,H,L,H,H,H,M,M
+40,"Indianapolis-Carmel-Greenwood, IN",1,8,8,H,H,H,H,L,H,H,H,M,M
+41,"Nashville-Davidson--Murfreesboro--Franklin, TN",1,8,8,H,H,H,H,L,H,H,M,H,M
+42,"Columbia, SC",1,8,8,H,H,M,H,M,H,H,M,H,M
+43,"Columbus, OH",1,8,8,H,H,H,H,L,H,H,H,M,M
+44,"Spartanburg, SC",1,8,8,H,H,M,H,M,H,H,M,H,M
+45,"Jacksonville, FL",1,8,8,H,H,H,H,L,H,H,H,M,M
+46,"Charleston-North Charleston, SC",1,8,8,H,H,M,H,M,H,H,M,H,M
+47,"Savannah, GA",1,8,8,H,H,M,H,M,H,H,M,H,M
+48,"Charlotte-Concord-Gastonia, NC-SC (SC portion)",1,8,8,H,H,M,H,M,H,M,H,H,M
+49,"Tampa, FL",1,8,8,H,H,H,H,L,H,H,H,M,M
+50,"Peoria, IL",1,8,8,H,H,M,H,M,H,H,H,M,M
+51,"Des Moines-West Des Moines, IA",1,8,8,M,H,H,H,M,H,H,H,M,M
+52,"Shreveport-Bossier City, LA",1,8,8,M,H,H,H,M,M,H,H,H,M
+53,"Phoenix-Mesa-Chandler, AZ",1,8,7,H,H,H,H,L,H,H,M,M,M
+54,"Chattanooga, TN-GA (TN portion)",1,8,7,H,H,M,H,M,M,H,M,H,M
+55,"Florence, SC",1,8,7,H,H,M,H,M,H,M,M,H,M
+56,"Kingsport-Bristol, TN-VA (TN portion)",1,8,7,H,H,M,H,M,H,H,H,M,L
+57,"Dayton-Kettering-Beavercreek, OH",1,8,7,H,H,M,H,M,H,H,H,M,L
+58,"Elizabethtown, KY",1,8,7,H,M,H,H,M,H,M,M,H,M
+59,"Flint, MI",1,8,7,M,M,H,H,H,M,H,M,H,M
+60,"Albany, GA",1,8,7,M,H,M,H,H,M,H,M,H,M
+61,"Terre Haute, IN",1,8,6,H,H,M,H,M,M,H,H,M,L
+62,"Provo-Orem-Lehi, UT",1,8,6,H,H,M,H,M,H,H,M,M,L
+63,"South Bend-Mishawaka, IN-MI (IN portion)",1,8,6,H,H,M,H,M,M,H,H,M,L
+64,"Talladega-Sylacauga, AL",1,8,6,H,H,M,H,M,M,H,M,H,L
+65,"Orangeburg, SC",1,8,6,M,H,M,H,H,M,M,M,H,M
+66,"Coshocton, OH",1,8,6,M,M,H,H,H,M,M,H,M,M
+67,"Durham-Chapel Hill, NC",1,8,5,H,H,M,H,M,H,M,M,M,L
+68,"Greenville-Anderson-Greer, SC",2,7,10,H,H,M,H,L,H,H,H,H,H
+69,"Grand Rapids-Wyoming-Kentwood, MI",2,7,10,H,H,H,M,L,H,H,H,H,H
+70,"Pittsburgh, PA",2,7,9,H,H,M,H,L,H,H,H,M,H
+71,"Kansas City, MO-KS (MO portion)",2,7,9,H,H,H,M,L,H,H,H,H,M
+72,"Non-metro KS: Bartlesville, OK area",2,7,9,H,H,H,M,L,H,H,H,H,M
+73,"Virginia Beach-Chesapeake-Norfolk, VA-NC (VA portion)",2,7,9,H,M,H,H,L,H,H,H,M,H
+74,"Jackson, MS",2,7,9,M,H,H,M,M,H,H,H,H,M
+75,"Ann Arbor, MI",2,7,9,M,M,H,H,M,H,H,H,M,H
+76,"Marietta, GA",2,7,8,H,H,M,H,L,H,H,M,H,M
+77,"Portland-Vancouver-Hillsboro, OR-WA (OR portion)",2,7,8,H,H,M,H,L,H,H,M,H,M
+78,"Chicago-Naperville-Schaumburg, IL (IL portion)",2,7,8,H,H,M,H,L,H,H,H,L,H
+79,"Palm Bay-Melbourne-Titusville, FL",2,7,8,H,M,H,M,M,H,H,H,M,M
+80,"Madison, WI",2,7,8,M,M,H,M,H,H,H,H,M,M
+81,"Sherman-Denison, TX",2,7,8,H,L,H,M,H,H,H,H,M,M
+82,"Akron, OH",2,7,8,M,M,H,M,H,H,H,H,M,M
+83,"Sioux City, IA-NE-SD (IA portion)",2,7,8,M,M,H,M,H,H,H,H,M,M
+84,"Appleton, WI",2,7,8,M,M,H,M,H,H,H,H,M,M
+85,"Davenport-Moline-Rock Island, IA-IL (IL portion)",2,7,8,M,M,H,M,H,M,H,H,M,H
+86,"Non-metro AR: Hot Springs, AR area",2,7,8,M,M,H,M,H,H,H,M,H,M
+87,"Davenport-Moline-Rock Island, IA-IL (IA portion)",2,7,8,M,M,H,M,H,H,H,H,M,M
+88,"Austin-Round Rock-San Marcos, TX",2,7,7,H,H,M,H,L,H,H,H,M,L
+89,"Houston-Pasadena-The Woodlands, TX",2,7,7,H,H,M,H,L,H,H,H,L,M
+90,"Dallas-Plano-Irving, TX",2,7,7,H,H,M,H,L,H,H,H,L,M
+91,"San Antonio-New Braunfels, TX",2,7,7,H,H,M,H,L,H,H,H,L,M
+92,"Buffalo-Cheektowaga, NY",2,7,7,H,H,M,H,L,H,H,M,M,M
+93,"Minneapolis-St. Paul-Bloomington, MN-WI (MN portion)",2,7,7,H,H,M,H,L,H,H,M,L,H
+94,"Baltimore-Columbia-Towson, MD",2,7,7,H,H,M,H,L,H,H,M,L,H
+95,"Cambridge-Newton-Framingham, MA (MA portion)",2,7,7,H,H,M,H,L,H,H,M,M,M
+96,"Albany-Schenectady-Troy, NY",2,7,7,H,H,M,H,L,H,H,M,M,M
+97,"Tuscaloosa, AL",2,7,7,H,H,M,M,M,H,H,M,H,L
+98,"Warner Robins, GA",2,7,7,H,H,M,H,L,H,M,M,H,M
+99,"Knoxville, TN",2,7,7,H,M,M,H,M,H,H,M,H,L
+100,"Lakeland-Winter Haven, FL",2,7,7,M,H,M,H,M,H,H,H,M,L
+101,"El Paso, TX",2,7,7,H,H,M,M,M,H,H,H,M,L
+102,"Jackson, TN",2,7,7,H,H,M,M,M,H,H,M,H,L
+103,"Danville, VA",2,7,7,H,M,M,H,M,H,H,M,M,M
+104,"Lynchburg, VA",2,7,7,M,M,H,H,M,H,H,M,M,M
+105,"Findlay, OH",2,7,7,M,H,H,M,M,M,H,H,M,M
+106,"Greenwood, SC",2,7,7,H,H,M,L,H,H,M,M,H,M
+107,"Fort Smith, AR-OK (AR portion)",2,7,7,H,L,H,M,H,M,M,H,H,M
+108,"Fort Dodge, IA",2,7,7,L,H,H,M,H,M,H,H,M,M
+109,"Houma-Bayou Cane-Thibodaux, LA",2,7,7,M,M,H,M,H,M,M,H,H,M
+110,"Oakland-Fremont-Berkeley, CA",2,7,6,H,H,M,H,L,H,H,M,L,M
+111,"Los Angeles-Long Beach-Glendale, CA",2,7,6,H,H,M,H,L,H,H,M,L,M
+112,"Las Vegas-Henderson-North Las Vegas, NV",2,7,6,H,H,M,H,L,H,H,M,M,L
+113,"Tucson, AZ",2,7,6,H,H,M,H,L,H,H,M,M,L
+114,"Denver-Aurora-Centennial, CO",2,7,6,H,H,M,H,L,H,H,M,L,M
+115,"Greensboro-High Point, NC",2,7,6,H,H,L,H,M,H,H,M,M,L
+116,"Raleigh-Cary, NC",2,7,6,H,H,M,H,L,H,H,M,M,L
+117,"San Jose-Sunnyvale-Santa Clara, CA",2,7,6,H,H,M,H,L,H,H,M,L,M
+118,"Sacramento-Roseville-Folsom, CA",2,7,6,H,H,M,H,L,H,H,M,L,M
+119,"San Diego-Chula Vista-Carlsbad, CA",2,7,6,H,H,M,H,L,H,H,M,L,M
+120,"Jefferson, GA",2,7,6,H,M,H,H,L,M,M,M,H,M
+121,"Non-metro TX: Nacogdoches, TX area",2,7,6,H,H,M,H,L,M,H,H,M,L
+122,"Gaffney, SC",2,7,6,M,H,M,H,M,M,M,M,H,M
+123,"Bakersfield-Delano, CA",2,7,6,M,M,M,H,H,H,H,M,L,M
+124,"San Francisco-San Mateo-Redwood City, CA",2,7,6,H,M,M,M,H,H,H,M,L,M
+125,"El Dorado, AR",2,7,6,L,H,H,H,M,M,M,M,H,M
+126,"Pueblo, CO",2,7,6,M,M,H,M,H,M,H,M,M,M
+127,"Sanford, NC",2,7,6,H,L,H,M,H,H,M,M,M,M
+128,"Winston-Salem, NC",2,7,5,H,H,L,H,M,H,M,M,M,L
+129,"Lafayette-West Lafayette, IN",2,7,5,H,M,M,H,M,M,H,M,M,L
+130,"Non-metro IA: Mason City, IA area",2,7,5,H,H,H,M,L,M,M,M,M,M
+131,"Louisville/Jefferson County, KY-IN (IN portion)",2,7,5,H,M,M,H,M,M,H,M,M,L
+132,"Texarkana, TX-AR (TX portion)",2,7,5,M,H,M,H,M,M,M,H,M,L
+133,"Oxnard-Thousand Oaks-Ventura, CA",2,7,5,M,H,M,M,H,H,M,M,L,M
+134,"Kokomo, IN",2,7,4,H,H,M,H,L,M,M,M,M,L
+135,"Bridgeport-Stamford-Danbury, CT",2,7,4,M,M,M,H,H,M,M,M,L,M
+136,"Bay City, MI",2,6,10,L,H,H,M,M,H,H,H,H,H
+137,"Wichita, KS",2,6,9,H,H,H,L,L,H,H,H,H,M
+138,"Muskogee, OK",2,6,9,L,H,H,M,M,M,H,H,H,H
+139,"Duluth, MN-WI (MN portion)",2,6,8,M,H,M,H,L,M,H,H,M,H
+140,"Mobile, AL",2,6,8,M,M,M,H,M,H,H,M,H,M
+141,"Providence-Warwick, RI-MA (RI portion)",2,6,8,M,M,M,M,H,H,H,M,M,H
+142,"Green Bay, WI",2,6,8,M,M,H,M,M,H,H,H,M,M
+143,"Syracuse, NY",2,6,8,M,M,M,M,H,H,H,M,M,H
+144,"Memphis, TN-MS-AR (MS portion)",2,6,8,L,M,H,H,M,M,H,H,H,M
+145,"Little Rock-North Little Rock-Conway, AR",2,6,8,M,M,H,M,M,H,H,M,H,M
+146,"Monroe, MI",2,6,8,L,M,H,M,H,M,H,H,M,H
+147,"Rome, GA",2,6,8,M,M,M,M,H,H,H,M,H,M
+148,"Non-metro MS: Hattiesburg, MS area",2,6,8,L,M,H,M,H,H,M,H,H,M
+149,"Gainesville, GA",2,6,8,H,L,H,L,H,H,H,M,H,M
+150,"Owensboro, KY",2,6,8,M,L,H,M,H,H,H,M,H,M
+151,"Fayetteville-Springdale-Rogers, AR",2,6,8,M,L,H,M,H,H,M,H,H,M
+152,"Montgomery, AL",2,6,7,H,H,L,H,L,H,H,M,H,L
+153,"Memphis, TN-MS-AR (TN portion)",2,6,7,H,H,L,H,L,H,H,M,H,L
+154,"St. Louis, MO-IL (MO portion)",2,6,7,H,H,L,H,L,H,H,H,M,L
+155,"Boise City, ID",2,6,7,H,H,M,M,L,H,H,M,H,L
+156,"Ottawa, IL",2,6,7,M,M,M,H,M,H,M,H,M,M
+157,"Lake County, IL (IL portion)",2,6,7,H,M,M,M,M,H,H,H,L,M
+158,"Victoria, TX",2,6,7,L,H,H,M,M,M,H,H,M,M
+159,"Non-metro MS: Tupelo, MS area",2,6,7,M,M,M,M,H,M,M,H,H,M
+160,"Macon-Bibb County, GA",2,6,7,M,M,M,M,H,M,H,M,H,M
+161,"Champaign-Urbana, IL",2,6,7,M,M,M,M,H,M,H,H,M,M
+162,"Topeka, KS",2,6,7,M,L,H,M,H,M,M,H,H,M
+163,"Rocky Mount, NC",2,6,7,H,L,M,M,H,H,H,M,M,M
+164,"Oshkosh-Neenah, WI",2,6,7,M,L,H,M,H,M,H,H,M,M
+165,"Monroe, LA",2,6,7,L,M,H,M,H,M,M,H,H,M
+166,"Non-metro AR: Little Rock, AR area",2,6,7,L,M,H,M,H,H,M,M,H,M
+167,"Garden City, KS",2,6,7,M,M,H,L,H,M,M,H,H,M
+168,"Pine Bluff, AR",2,6,7,L,M,H,M,H,M,H,M,H,M
+169,"Fort Worth-Arlington-Grapevine, TX",2,6,6,H,H,L,H,L,H,H,H,L,L
+170,"Charlotte-Concord-Gastonia, NC-SC (NC portion)",2,6,6,H,H,L,H,L,H,H,M,M,L
+171,"Non-metro IN: Evansville, IN area",2,6,6,H,M,M,H,L,M,H,H,M,L
+172,"Decatur, AL",2,6,6,H,H,L,M,M,M,H,M,H,L
+173,"Brigham City, UT-ID (UT portion)",2,6,6,H,M,M,M,M,M,H,M,H,L
+174,"Clarksville, TN-KY (TN portion)",2,6,6,H,M,M,H,L,M,H,M,H,L
+175,"Amarillo, TX",2,6,6,M,M,M,H,M,M,H,H,M,L
+176,"Hickory-Lenoir-Morganton, NC",2,6,6,H,H,L,M,M,H,H,M,M,L
+177,"Mount Pleasant, TX",2,6,6,H,M,M,M,M,M,H,H,M,L
+178,"Decatur, IL",2,6,6,M,M,M,H,M,M,H,M,M,M
+179,"College Station-Bryan, TX",2,6,6,M,M,M,H,M,M,H,H,M,L
+180,"Shelby-Kings Mountain, NC",2,6,6,M,M,M,M,H,H,M,M,M,M
+181,"Modesto, CA",2,6,6,M,M,M,M,H,H,H,M,L,M
+182,"Kankakee, IL",2,6,6,M,M,M,M,H,H,M,M,M,M
+183,"Camden, NJ (NJ portion)",2,6,6,M,M,M,M,H,H,H,M,L,M
+184,"Non-metro IL: Decatur, IL area",2,6,6,H,L,M,M,H,M,M,H,M,M
+185,"Non-metro KY: Louisville, KY area",2,6,6,M,L,H,M,H,M,M,M,H,M
+186,"Non-metro KY: Owensboro, KY area",2,6,6,L,L,H,H,H,M,M,M,H,M
+187,"Non-metro KY: Bowling Green, KY area",2,6,6,M,L,H,M,H,M,M,M,H,M
+188,"Salt Lake City-Murray, UT",2,6,5,H,H,L,H,L,H,H,M,L,L
+189,"Ogden, UT",2,6,5,H,H,L,H,L,H,H,M,L,L
+190,"Anaheim-Santa Ana-Irvine, CA",2,6,5,H,H,L,H,L,H,H,M,L,L
+191,"Riverside-San Bernardino-Ontario, CA",2,6,5,H,H,L,H,L,H,H,M,L,L
+192,"Lake County-Porter County-Jasper County, IN (IN portion)",2,6,5,H,H,L,H,L,M,H,H,L,L
+193,"Fresno, CA",2,6,5,H,H,L,H,L,H,H,M,L,L
+194,"Non-metro TN: Jackson, TN area",2,6,5,M,H,M,H,L,M,M,M,H,L
+195,"Worcester, MA",2,6,5,H,M,M,M,M,M,M,M,M,M
+196,"Warsaw, IN",2,6,5,H,M,M,H,L,M,M,H,M,L
+197,"Auburn-Opelika, AL",2,6,5,H,M,M,M,M,M,M,M,H,L
+198,"Bellingham, WA",2,6,5,M,H,M,M,M,M,H,M,M,L
+199,"Wilson, NC",2,6,5,M,L,M,H,H,M,M,M,M,M
+200,"El Centro, CA",2,6,5,L,H,M,H,M,M,H,M,L,M
+201,"New Haven, CT",2,6,5,M,M,M,M,H,M,H,M,L,M
+202,"Springfield, MA",2,6,5,M,L,M,H,H,M,M,M,M,M
+203,"Non-metro OK: Tulsa, OK area",2,5,9,M,M,H,M,L,M,H,H,H,H
+204,"Gulfport-Biloxi, MS",2,5,9,H,M,H,L,L,H,H,H,H,M
+205,"Sioux Falls, SD-MN (SD portion)",2,5,9,M,H,H,L,L,H,H,H,H,M
+206,"Cincinnati, OH-KY-IN (KY portion)",2,5,9,M,M,H,L,M,H,H,H,H,M
+207,"St. Louis, MO-IL (IL portion)",2,5,8,M,M,M,H,L,H,H,H,L,H
+208,"Miami-Miami Beach-Kendall, FL",2,5,8,M,M,H,M,L,H,H,H,M,M
+209,"Philadelphia, PA (PA portion)",2,5,8,M,M,M,H,L,H,H,M,M,H
+210,"Bloomington, IL",2,5,8,H,M,M,L,M,H,H,H,M,M
+211,"North Port-Bradenton-Sarasota, FL",2,5,8,M,L,H,M,M,H,H,H,M,M
+212,"Fort Lauderdale-Pompano Beach-Sunrise, FL",2,5,8,M,L,H,L,H,H,H,H,M,M
+213,"Omaha, NE-IA (IA portion)",2,5,8,L,L,H,M,H,H,H,H,M,M
+214,"Traverse City, MI",2,5,8,L,L,H,M,H,M,M,H,H,H
+215,"Ardmore, OK",2,5,8,L,M,H,L,H,M,M,H,H,H
+216,"Huntsville, AL",2,5,7,H,H,L,M,L,H,H,M,H,L
+217,"Seattle-Bellevue-Kent, WA",2,5,7,M,H,M,M,L,H,H,M,M,M
+218,"Dalton, GA",2,5,7,H,M,M,L,M,M,H,M,H,M
+219,"Gallup, NM",2,5,7,L,M,M,H,M,L,H,M,H,H
+220,"Wausau, WI",2,5,7,M,M,M,M,M,H,H,H,M,L
+221,"Sumter, SC",2,5,7,M,M,M,L,H,H,M,M,H,M
+222,"Seneca, SC",2,5,7,M,M,M,L,H,M,M,H,H,M
+223,"Providence-Warwick, RI-MA (MA portion)",2,5,7,M,L,M,M,H,H,H,M,M,M
+224,"Non-metro GA: Dublin, GA area",2,5,7,L,M,M,M,H,H,M,M,H,M
+225,"St. Cloud, MN",2,5,7,M,L,M,M,H,H,H,M,M,M
+226,"Brownsville-Harlingen, TX",2,5,7,L,L,H,M,H,M,H,H,M,M
+227,"Huntington-Ashland, WV-KY-OH (KY portion)",2,5,7,L,M,M,M,H,M,M,H,H,M
+228,"Reading, PA",2,5,7,M,M,M,L,H,H,M,H,M,M
+229,"West Palm Beach-Boca Raton-Delray Beach, FL",2,5,7,M,L,H,L,H,H,M,H,M,M
+230,"St. Joseph, MO-KS (MO portion)",2,5,7,M,L,H,L,H,M,M,H,H,M
+231,"Non-metro OH: Cincinnati, OH area",2,5,7,L,L,H,M,H,M,H,H,M,M
+232,"Non-metro KY: Richmond, KY area",2,5,7,L,L,H,M,H,H,M,M,H,M
+233,"Natchitoches, LA",2,5,7,L,M,H,L,H,M,M,H,H,M
+234,"Staunton-Stuarts Draft, VA",2,5,7,M,L,H,L,H,H,H,M,M,M
+235,"Non-metro OH: Zanesville, OH area",2,5,7,L,L,H,M,H,M,H,H,M,M
+236,"Milwaukee-Waukesha, WI",2,5,6,H,H,L,M,L,H,H,H,L,L
+237,"Fort Wayne, IN",2,5,6,H,M,M,M,L,M,H,H,M,L
+238,"Fargo, ND-MN (ND portion)",2,5,6,H,M,M,M,L,M,M,H,H,L
+239,"Greeley, CO",2,5,6,M,M,M,M,M,H,H,M,L,M
+240,"Non-metro MN: Mankato, MN area",2,5,6,M,H,M,M,L,H,M,M,M,M
+241,"Pensacola-Ferry Pass-Brent, FL",2,5,6,L,H,M,M,M,M,H,H,M,L
+242,"Tyler, TX",2,5,6,M,H,M,L,M,M,H,H,M,L
+243,"Colorado Springs, CO",2,5,6,M,M,M,M,M,H,H,M,M,L
+244,"Deltona-Daytona Beach-Ormond Beach, FL",2,5,6,M,M,M,M,M,H,M,H,M,L
+245,"Vallejo, CA",2,5,6,L,M,M,M,H,H,H,M,L,M
+246,"Frederick-Gaithersburg-Bethesda, MD (MD portion)",2,5,6,M,L,M,M,H,H,H,M,L,M
+247,"Bellefontaine, OH",2,5,6,M,L,H,M,M,M,M,H,M,M
+248,"Longview-Kelso, WA",2,5,6,M,M,M,L,H,M,H,M,M,M
+249,"Tiffin, OH",2,5,6,L,M,H,L,H,M,M,H,M,M
+250,"Erie, PA",2,5,6,M,M,M,L,H,M,M,M,H,M
+251,"Hermitage, PA",2,5,6,L,L,H,M,H,M,M,M,H,M
+252,"Non-metro SC: Barnwell, SC area",2,5,6,L,M,M,M,H,M,M,M,H,M
+253,"Columbus, GA-AL (GA portion)",2,5,6,M,L,M,M,H,M,M,M,H,M
+254,"Sandusky, OH",2,5,6,L,L,H,M,H,M,M,H,M,M
+255,"Harrisonburg, VA",2,5,6,M,L,H,M,M,M,M,H,M,M
+256,"Athens-Clarke County, GA",2,5,6,M,L,H,L,H,M,M,M,H,M
+257,"Marietta, OH",2,5,6,L,M,H,L,H,M,M,H,M,M
+258,"Emporia, KS",2,5,6,M,L,H,L,H,M,M,M,H,M
+259,"Batesville, AR",2,5,6,L,M,H,L,H,M,M,M,H,M
+260,"Jonesboro, AR",2,5,6,M,L,H,L,H,M,M,M,H,M
+261,"Non-metro KY: Frankfort, KY area",2,5,6,L,L,H,M,H,M,M,M,H,M
+262,"Salem, OH",2,5,6,L,L,H,M,H,M,M,H,M,M
+263,"Non-metro UT: Richfield, UT area",2,5,5,M,M,M,H,L,M,M,M,H,L
+264,"Asheville, NC",2,5,5,M,M,L,H,M,H,M,M,M,L
+265,"Clinton, IA",2,5,5,M,H,M,M,L,M,M,H,M,L
+266,"Moses Lake, WA",2,5,5,M,H,L,M,M,M,H,M,M,L
+267,"Anniston-Oxford, AL",2,5,5,M,M,M,M,M,M,M,M,H,L
+268,"Washington, DC-MD (MD portion)",2,5,5,L,L,M,H,H,M,H,M,L,M
+269,"Henderson, KY",2,5,5,L,L,H,M,H,M,M,M,M,M
+270,"Weirton-Steubenville, WV-OH (WV portion)",2,5,4,L,H,M,M,M,M,M,M,M,L
+271,"Waterbury-Shelton, CT",2,5,4,L,M,M,M,H,M,M,M,L,M
+272,"Oklahoma City, OK",2,4,10,H,L,H,L,L,H,H,H,H,H
+273,"Lafayette, LA",2,4,10,M,L,H,L,M,H,H,H,H,H
+274,"Harrisburg-Carlisle, PA",2,4,9,L,M,H,L,M,H,H,H,H,M
+275,"Laurel, MS",2,4,9,M,L,H,L,M,H,H,H,H,M
+276,"Iron Mountain, MI-WI (MI portion)",2,4,9,L,M,H,L,M,M,H,H,H,H
+277,"Enid, OK",2,4,9,L,M,H,L,M,M,H,H,H,H
+278,"Ponca City, OK",2,4,9,L,M,H,L,M,M,H,H,H,H
+279,"Montgomery County-Bucks County-Chester County, PA (PA portion)",2,4,8,M,M,M,M,L,H,H,H,M,M
+280,"Non-metro SD: Watertown, SD area",2,4,8,L,M,H,M,L,M,H,H,H,M
+281,"McPherson, KS",2,4,8,M,M,H,L,L,M,H,H,H,M
+282,"Albany, OR",2,4,8,L,M,M,L,H,H,H,M,H,M
+283,"Morgan City, LA",2,4,8,L,M,H,L,M,M,H,H,H,M
+284,"St. Petersburg-Clearwater-Largo, FL",2,4,7,M,M,M,M,L,H,H,H,M,L
+285,"Orlando-Kissimmee-Sanford, FL",2,4,7,M,M,M,M,L,H,H,H,M,L
+286,"Mason City, IA",2,4,7,L,M,H,L,M,M,H,H,M,M
+287,"Elgin, IL (IL portion)",2,4,7,H,L,M,L,M,H,H,H,L,M
+288,"Valdosta, GA",2,4,7,M,L,M,L,H,M,H,M,H,M
+289,"Mount Vernon, IL",2,4,7,M,L,M,L,H,H,M,H,M,M
+290,"Lawrence, KS",2,4,7,L,L,H,L,H,M,M,H,H,M
+291,"Non-metro AL: Mobile, AL area",2,4,6,M,M,M,M,L,M,H,M,H,L
+292,"Everett, WA",2,4,6,H,H,L,L,L,H,H,M,M,L
+293,"Elkhart-Goshen, IN",2,4,6,H,L,M,M,L,M,H,H,M,L
+294,"Springfield, MO",2,4,6,M,L,L,H,M,H,M,M,H,L
+295,"Joplin, MO-KS (MO portion)",2,4,6,M,L,M,M,M,H,M,M,H,L
+296,"New York-Jersey City-White Plains, NY-NJ (NY portion)",2,4,6,M,M,M,M,L,H,H,M,L,M
+297,"Hartford-West Hartford-East Hartford, CT",2,4,6,M,M,M,M,L,H,H,M,L,M
+298,"Crawfordsville, IN",2,4,6,L,M,M,M,M,M,H,H,M,L
+299,"Cape Coral-Fort Myers, FL",2,4,6,M,L,M,M,M,M,H,H,M,L
+300,"Lewiston, ID-WA (ID portion)",2,4,6,M,M,M,L,M,M,H,M,H,L
+301,"Lancaster, PA",2,4,6,M,M,M,L,M,H,M,M,M,M
+302,"Non-metro GA: Valdosta, GA area",2,4,6,L,L,M,M,H,M,M,M,H,M
+303,"Norfolk, NE",2,4,6,L,M,M,M,M,M,M,H,H,L
+304,"St. Marys, PA",2,4,6,L,M,M,L,H,M,M,M,H,M
+305,"Non-metro KY: Paducah, KY area",2,4,6,L,L,H,L,H,M,M,M,H,M
+306,"Newberry, SC",2,4,6,M,L,M,L,H,M,M,M,H,M
+307,"Idaho Falls, ID",2,4,6,L,M,H,L,M,M,M,M,H,M
+308,"Chattanooga, TN-GA (GA portion)",2,4,6,M,L,M,L,H,M,M,M,H,M
+309,"Russellville, AR",2,4,6,L,L,H,L,H,M,M,M,H,M
+310,"Goldsboro, NC",2,4,6,M,L,M,L,H,H,M,M,M,M
+311,"Wapakoneta, OH",2,4,6,M,L,H,L,M,M,M,H,M,M
+312,"Ottumwa, IA",2,4,6,L,L,H,L,H,M,M,H,M,M
+313,"Hutchinson, KS",2,4,6,L,L,H,L,H,M,M,M,H,M
+314,"Sterling, IL",2,4,6,L,L,H,L,H,M,M,H,M,M
+315,"Lebanon, PA",2,4,6,L,L,H,L,H,M,M,M,H,M
+316,"Wilmington, OH",2,4,6,L,L,H,L,H,M,M,H,M,M
+317,"Newark, NJ (NJ portion)",2,4,5,H,M,L,M,L,H,H,M,L,L
+318,"Columbus, IN",2,4,5,H,L,M,M,L,M,M,H,M,L
+319,"Merced, CA",2,4,5,M,M,L,M,M,H,H,M,L,L
+320,"Huntington-Ashland, WV-KY-OH (WV portion)",2,4,5,M,L,M,M,M,M,M,H,M,L
+321,"Winnemucca, NV",2,4,5,L,M,L,H,M,L,M,H,H,L
+322,"Dumas, TX",2,4,5,M,M,M,L,M,M,M,H,M,L
+323,"Fort Collins-Loveland, CO",2,4,5,M,L,M,M,M,M,H,M,L,M
+324,"Billings, MT",2,4,5,L,M,M,L,H,M,H,M,L,M
+325,"Niles, MI",2,4,5,M,L,M,M,M,M,M,M,M,M
+326,"Santa Rosa-Petaluma, CA",2,4,5,M,L,M,M,M,H,M,M,L,M
+327,"Corsicana, TX",2,4,5,L,M,M,M,M,M,M,H,M,L
+328,"Cookeville, TN",2,4,5,M,L,M,M,M,M,M,M,H,L
+329,"Trenton-Princeton, NJ",2,4,5,L,L,M,M,H,H,M,M,L,M
+330,"Napa, CA",2,4,5,H,L,M,L,M,M,H,M,L,M
+331,"Norwich-New London-Willimantic, CT",2,4,5,M,L,M,L,H,M,H,M,L,M
+332,"Roanoke Rapids, NC",2,4,5,L,L,M,M,H,M,M,M,M,M
+333,"Prescott Valley-Prescott, AZ",2,4,5,L,M,M,M,M,M,M,M,H,L
+334,"North Wilkesboro, NC",2,4,5,L,L,H,L,H,M,M,M,M,M
+335,"Rock Springs, WY",2,4,4,L,H,L,M,M,L,M,H,M,L
+336,"Non-metro TX: Austin, TX area",2,4,4,M,M,L,H,L,L,M,H,M,L
+337,"Pahrump, NV",2,4,4,L,M,L,H,M,L,M,M,H,L
+338,"Boulder, CO",3,6,3,H,H,L,M,M,M,M,M,L,L
+339,"Greenville, NC",3,6,3,H,M,L,H,M,M,M,L,M,L
+340,"Scranton--Wilkes-Barre, PA",3,3,9,M,L,M,L,M,H,H,H,H,M
+341,"Non-metro OK: Texarkana, TX area",3,3,9,L,M,H,L,L,M,H,H,H,H
+342,"Lincoln, NE",3,3,8,M,M,M,L,L,H,H,H,H,L
+343,"Omaha, NE-IA (NE portion)",3,3,8,M,M,M,L,L,H,H,H,H,L
+344,"Winchester, VA-WV (VA portion)",3,3,8,M,L,M,L,M,M,H,H,M,H
+345,"Morristown, TN",3,3,7,M,L,L,M,M,H,H,M,H,L
+346,"Arlington-Alexandria-Reston, VA-WV (VA portion)",3,3,7,M,M,M,L,L,H,H,H,L,M
+347,"Boston, MA (MA portion)",3,3,7,M,L,M,M,L,H,H,M,M,M
+348,"Portland-Vancouver-Hillsboro, OR-WA (WA portion)",3,3,7,L,M,M,L,M,H,H,M,M,M
+349,"Tacoma-Lakewood, WA",3,3,7,L,M,M,L,M,H,H,M,M,M
+350,"Mankato, MN",3,3,7,L,M,M,L,M,H,H,M,M,M
+351,"La Crosse-Onalaska, WI-MN (WI portion)",3,3,7,L,L,M,M,M,H,H,H,M,L
+352,"Iowa City, IA",3,3,7,L,L,H,L,M,M,H,H,M,M
+353,"Grenada, MS",3,3,7,L,L,M,L,H,M,M,H,H,M
+354,"Shawano, WI",3,3,7,L,L,H,L,M,M,H,H,M,M
+355,"Quincy, IL-MO (IL portion)",3,3,7,L,L,M,L,H,M,H,H,M,M
+356,"Sioux City, IA-NE-SD (SD portion)",3,3,7,L,L,H,L,M,M,M,H,H,M
+357,"Selinsgrove, PA",3,3,7,L,L,M,L,H,M,M,H,H,M
+358,"Bloomsburg-Berwick, PA",3,3,7,L,L,M,L,H,M,M,H,H,M
+359,"Auburn, IN",3,3,6,M,M,M,L,L,M,H,H,M,L
+360,"Shelbyville, TN",3,3,6,H,M,L,L,L,H,M,M,H,L
+361,"New York-Jersey City-White Plains, NY-NJ (NJ portion)",3,3,6,M,L,M,M,L,H,H,M,L,M
+362,"Muscatine, IA",3,3,6,L,M,M,L,M,M,H,H,M,L
+363,"Non-metro WI: Merrill, WI area",3,3,6,M,M,M,L,L,M,H,H,M,L
+364,"Killeen-Temple, TX",3,3,6,M,M,M,L,L,M,H,H,M,L
+365,"Manitowoc, WI",3,3,6,M,M,M,L,L,H,M,H,M,L
+366,"Lubbock, TX",3,3,6,L,L,M,M,M,M,H,H,M,L
+367,"Dubuque, IA",3,3,6,M,L,M,L,M,M,H,H,M,L
+368,"Utica-Rome, NY",3,3,6,L,L,M,M,M,H,M,M,M,M
+369,"Port St. Lucie, FL",3,3,6,L,L,M,M,M,M,H,H,M,L
+370,"Calhoun, GA",3,3,6,M,L,M,L,M,M,M,M,H,M
+371,"Kiryas Joel-Poughkeepsie-Newburgh, NY",3,3,6,L,M,M,L,M,M,M,H,M,M
+372,"Kingsport-Bristol, TN-VA (VA portion)",3,3,6,L,L,M,L,H,H,M,M,M,M
+373,"Rochelle, IL",3,3,6,L,L,M,L,H,M,M,H,M,M
+374,"Rochester, MN",3,3,6,L,L,M,L,H,M,H,M,M,M
+375,"Meadville, PA",3,3,6,L,L,M,L,H,M,M,M,H,M
+376,"Lewistown, PA",3,3,6,L,L,M,L,H,M,M,M,H,M
+377,"Cedartown, GA",3,3,6,L,L,M,L,H,M,M,M,H,M
+378,"Sunbury, PA",3,3,6,L,L,M,L,H,M,M,M,H,M
+379,"Jacksonville, IL",3,3,6,L,L,M,L,H,M,M,H,M,M
+380,"Altoona, PA",3,3,6,L,L,M,L,H,M,M,M,H,M
+381,"Dixon, IL",3,3,6,L,L,M,L,H,M,M,H,M,M
+382,"Lakewood-New Brunswick, NJ (NJ portion)",3,3,5,M,M,L,M,L,H,H,M,L,L
+383,"Non-metro MO: Cape Girardeau, MO area",3,3,5,L,H,L,M,L,M,M,M,H,L
+384,"Kennewick-Richland, WA",3,3,5,L,L,M,M,M,M,H,M,M,L
+385,"Rockingham County-Strafford County, NH (NH portion)",3,3,5,M,M,L,L,M,M,M,M,H,L
+386,"Non-metro TN: Lawrenceburg, TN area",3,3,5,L,M,M,M,L,M,M,M,H,L
+387,"Non-metro IA: Clinton, IA area",3,3,5,M,M,M,L,L,M,M,H,M,L
+388,"Non-metro IN: South Bend, IN area",3,3,5,M,L,M,M,L,M,M,H,M,L
+389,"Athens, TN",3,3,5,L,M,M,L,M,M,M,M,H,L
+390,"Plymouth, IN",3,3,5,M,L,M,L,M,M,M,H,M,L
+391,"Cincinnati, OH-KY-IN (IN portion)",3,3,5,L,L,M,M,M,M,M,H,M,L
+392,"Brenham, TX",3,3,5,M,L,M,L,M,M,M,H,M,L
+393,"Non-metro IA: Burlington, IA area",3,3,5,L,M,H,L,L,M,M,M,M,M
+394,"Worthington, MN",3,3,5,L,L,M,L,H,M,M,M,M,M
+395,"Fort Morgan, CO",3,3,5,M,L,M,L,M,M,H,M,M,L
+396,"Austin, MN",3,3,5,L,L,M,L,H,M,M,M,M,M
+397,"Red Wing, MN",3,3,5,L,L,H,L,M,M,M,M,M,M
+398,"Dublin, GA",3,3,5,L,L,M,L,H,M,M,L,H,M
+399,"Elmira, NY",3,3,5,L,L,M,L,H,M,M,M,M,M
+400,"Detroit Lakes, MN",3,3,5,L,L,M,L,H,M,M,M,M,M
+401,"Wilmington, DE-MD-NJ (DE portion)",3,3,4,M,M,L,M,L,L,H,H,L,L
+402,"Visalia, CA",3,3,4,L,M,L,M,M,H,M,M,L,L
+403,"Centralia, WA",3,3,4,L,M,L,M,M,M,M,M,M,L
+404,"Hanford-Corcoran, CA",3,3,4,L,M,L,M,M,M,H,M,L,L
+405,"Non-metro FL: Jacksonville, FL area",3,3,4,L,M,M,M,L,M,M,M,M,L
+406,"Fayetteville, NC",3,3,4,L,L,M,M,M,M,M,M,M,L
+407,"Seaford, DE",3,3,4,M,L,L,M,M,M,M,M,M,L
+408,"Kinston, NC",3,3,4,M,L,M,L,M,M,M,M,M,L
+409,"Springfield, OH",3,3,4,L,L,M,M,M,M,M,M,M,L
+410,"Wilmington, DE-MD-NJ (MD portion)",3,3,4,L,L,M,M,M,M,M,M,L,M
+411,"Vineland, NJ",3,3,4,L,L,M,L,H,M,M,M,L,M
+412,"Non-metro WY: Rock Springs, WY area",3,3,3,M,M,L,M,L,L,M,M,M,L
+413,"Non-metro UT: Price, UT area",3,3,3,L,M,L,H,L,L,M,M,M,L
+414,"Midland, MI",3,2,9,L,L,H,L,L,M,H,H,H,H
+415,"Grand Island, NE",3,2,8,M,L,M,L,L,H,H,H,H,L
+416,"Manchester-Nashua, NH",3,2,7,L,M,L,M,L,H,H,M,H,L
+417,"Eau Claire, WI",3,2,7,L,L,M,M,L,H,H,H,M,L
+418,"Eugene-Springfield, OR",3,2,7,M,L,L,L,M,H,H,M,H,L
+419,"Fond du Lac, WI",3,2,7,L,M,M,L,L,H,H,H,M,L
+420,"Nassau County-Suffolk County, NY (NY portion)",3,2,7,M,L,M,L,L,H,H,H,L,M
+421,"Columbus, NE",3,2,7,L,M,M,L,L,M,H,H,H,L
+422,"Salem, OR",3,2,7,L,L,M,L,M,M,H,M,H,M
+423,"Kenosha, WI",3,2,6,M,L,L,M,L,H,H,H,L,L
+424,"Non-metro ND: Dickinson, ND area",3,2,6,L,M,L,M,L,L,H,H,H,L
+425,"Spokane-Spokane Valley, WA",3,2,6,L,M,L,L,M,H,H,M,M,L
+426,"Portland-South Portland, ME",3,2,6,M,L,L,M,L,H,M,M,H,L
+427,"Non-metro NE: Beatrice, NE area",3,2,6,L,M,L,M,L,M,M,H,H,L
+428,"Scottsboro, AL",3,2,6,L,L,L,M,M,H,M,M,H,L
+429,"Cullman, AL",3,2,6,M,L,L,L,M,H,M,M,H,L
+430,"Hermiston-Pendleton, OR",3,2,6,L,L,L,M,M,M,H,M,H,L
+431,"Non-metro TN: Chattanooga, TN area",3,2,6,M,L,M,L,L,M,H,M,H,L
+432,"Michigan City-La Porte, IN",3,2,6,M,L,L,L,M,M,H,H,M,L
+433,"Wisconsin Rapids-Marshfield, WI",3,2,6,L,M,M,L,L,H,H,M,M,L
+434,"Gadsden, AL",3,2,6,L,L,L,M,M,H,M,M,H,L
+435,"Coeur d'Alene, ID",3,2,6,L,M,M,L,L,M,H,M,H,L
+436,"Kearney, NE",3,2,6,L,M,M,L,L,M,M,H,H,L
+437,"Aberdeen, SD",3,2,6,L,M,M,L,L,M,M,H,H,L
+438,"Dothan, AL",3,2,6,L,L,M,L,M,M,M,H,H,L
+439,"Racine-Mount Pleasant, WI",3,2,5,M,M,L,L,L,M,H,H,L,L
+440,"Janesville-Beloit, WI",3,2,5,M,L,L,M,L,M,H,M,M,L
+441,"Mount Vernon-Anacortes, WA",3,2,5,L,M,M,L,L,M,H,M,M,L
+442,"Hannibal, MO",3,2,5,L,M,L,L,M,M,M,M,H,L
+443,"Non-metro AL: Demopolis, AL area",3,2,5,L,M,M,L,L,M,M,M,H,L
+444,"Non-metro WI: Eau Claire, WI area",3,2,5,L,M,M,L,L,M,M,H,M,L
+445,"Troy, AL",3,2,5,L,M,L,L,M,M,M,M,H,L
+446,"Athens, TX",3,2,5,L,L,M,L,M,M,M,H,M,L
+447,"Ocala, FL",3,2,5,L,L,M,L,M,M,H,M,M,L
+448,"Tullahoma-Manchester, TN",3,2,5,L,M,L,L,M,M,M,M,H,L
+449,"Washington, IN",3,2,5,L,L,M,L,M,M,M,H,M,L
+450,"Washington, NC",3,2,5,L,L,M,L,M,M,H,M,M,L
+451,"Stevens Point-Plover, WI",3,2,5,L,L,M,L,M,M,M,H,M,L
+452,"Vincennes, IN",3,2,5,L,L,M,L,M,M,M,H,M,L
+453,"Monticello, IN",3,2,5,L,L,M,L,M,M,M,H,M,L
+454,"Yakima, WA",3,2,5,L,L,M,L,M,M,H,M,M,L
+455,"Frankfort, IN",3,2,4,M,L,M,L,L,M,M,M,M,L
+456,"Hutchinson, MN",3,2,4,L,L,M,L,M,M,M,L,M,M
+457,"Rockingham, NC",3,2,3,M,L,L,L,M,M,M,L,M,L
+458,"Wahpeton, ND-MN (ND portion)",3,1,6,L,M,L,L,L,M,H,M,H,L
+459,"Cleveland, TN",3,1,6,L,L,M,L,L,H,M,M,H,L
+460,"Jefferson City, MO",3,1,6,L,L,L,L,M,H,M,M,H,L
+461,"Non-metro TX: Victoria, TX area",3,1,6,L,L,M,L,L,M,H,H,M,L
+462,"Medford, OR",3,1,6,L,L,L,L,M,M,H,M,H,L
+463,"Memphis, TN-MS-AR (AR portion)",3,1,6,L,L,L,L,M,M,H,M,H,L
+464,"Sheboygan, WI",3,1,5,M,L,L,L,L,M,H,H,L,L
+465,"Non-metro NC: Greenville, NC area",3,1,5,L,L,M,L,L,M,H,M,M,L
+466,"Non-metro WV: Winchester, VA area",3,1,5,L,L,L,M,L,M,M,H,M,L
+467,"Huntington, IN",3,1,5,L,L,M,L,L,M,M,H,M,L
+468,"Naples-Marco Island, FL",3,1,5,L,L,M,L,L,M,M,H,M,L
+469,"Hastings, NE",3,1,5,L,L,M,L,L,M,M,M,H,L
+470,"Roseburg, OR",3,1,5,L,L,L,L,M,M,M,M,H,L
+471,"Walla Walla, WA",3,1,4,L,M,L,L,L,M,M,M,M,L
+472,"Non-metro NC: Lumberton, NC area",3,1,4,M,L,L,L,L,M,M,M,M,L
+473,"Laurinburg, NC",3,1,4,L,L,L,L,M,M,M,M,M,L
+474,"Pullman, WA",3,1,4,L,L,L,L,M,M,M,M,M,L
+475,"Aberdeen, WA",3,1,4,L,L,L,L,M,M,M,M,M,L
+476,"Madison, IN",3,1,4,L,L,M,L,L,M,M,M,M,L
+477,"Bend, OR",3,0,6,L,L,L,L,L,M,H,M,H,L
+478,"Concord, NH",3,0,5,L,L,L,L,L,M,M,M,H,L
+479,"San Luis Obispo-Paso Robles, CA",3,0,3,L,L,L,L,L,M,M,M,L,L

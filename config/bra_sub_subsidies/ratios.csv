@@ -1,0 +1,6 @@
+agency_regex,instrument,subsidy_ratio,basis
+Desenvolve SP,loan,0.10,Own-funded green lines at about Selic + 2% a year vs SME market rates of Selic + 8-15% (bra_sub ratios_evidence.md); municipal lines 5% via override
+BRDE|BDMG,loan,0.03,Blended state-bank energy lending: mostly BNDES / FNE on-lending (federal concession) plus multilateral pass-through
+*,loan,0.03,State-bank default
+*,equity,0,Market terms unless evidence otherwise
+*,guarantee,0,Guarantees at 0% unless called

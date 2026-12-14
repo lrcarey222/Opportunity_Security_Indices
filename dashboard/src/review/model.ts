@@ -398,7 +398,7 @@ export interface Assignment {
 // ---------------------------------------------------------------------------------------------
 // Submissions
 
-export type SubmissionKind = 'case_review' | 'method_feedback' | 'framework_answer' | 'decision_use' | 'threat_review' | 'data_issue' | 'break_model';
+export type SubmissionKind = 'case_review' | 'method_feedback' | 'framework_answer' | 'decision_use' | 'threat_review' | 'data_issue' | 'break_model' | 'rapid_fire';
 
 /** Verdict after the reveal (design 4.4). */
 export type Verdict = 1 | 2 | 3 | 4 | 5 | 6 | 7;
@@ -821,6 +821,110 @@ export interface DataIssuePayload {
   break_type?: BreakType;
 }
 
+// --- Rapid fire -------------------------------------------------------------------------------------------
+// About 30 short, sharp statements, each a conclusion the shipped Explorer draws, rated on a five-point scale.
+// Statements are authored in config/review/rapid_fire.yml and bound to an assertion that the build checks against
+// the shipped bundles, so every statement is true of the release it ships with (the build fails otherwise).
+// No statement may concern the subject of a review case (blind-first: the cases must stay unanswered).
+
+export type RapidFireRating = 'strongly_disagree' | 'disagree' | 'neutral' | 'agree' | 'strongly_agree';
+export const RAPID_FIRE_RATINGS: readonly RapidFireRating[] = ['strongly_disagree', 'disagree', 'neutral', 'agree', 'strongly_agree'];
+export const RAPID_FIRE_RATING_LABEL: Readonly<Record<RapidFireRating, string>> = {
+  strongly_disagree: 'Strongly disagree',
+  disagree: 'Disagree',
+  neutral: 'Neutral',
+  agree: 'Agree',
+  strongly_agree: 'Strongly agree',
+};
+/** -2..2; agreement with the Explorer is positive. */
+export const RAPID_FIRE_RATING_SCORE: Readonly<Record<RapidFireRating, -2 | -1 | 0 | 1 | 2>> = {
+  strongly_disagree: -2,
+  disagree: -1,
+  neutral: 0,
+  agree: 1,
+  strongly_agree: 2,
+};
+/** A statement the reviewer passed over: "neutral" is an opinion, a skip is not. */
+export const RAPID_FIRE_SKIP = 'skip' as const;
+export type RapidFireAnswer = RapidFireRating | typeof RAPID_FIRE_SKIP;
+
+/** Which part of the Explorer the statement comes from; 'framework' = a claim about the results as a whole. */
+export type RapidFireProduct = ReviewProduct | 'framework';
+/** Does the statement call for action ("X should secure Y") or for restraint ("Y needs no special action")?
+ *  Mixing the two lets the admin separate agreement with the Explorer from a habit of agreeing. */
+export type RapidFirePolarity = 'action' | 'restraint';
+
+/** The machine-checkable claim behind a statement (checked by the build against the shipped bundles). */
+export interface RapidFireAssertion {
+  /** What the claim is about: a bundle subject kind, or 'aggregate' for a count or share over many subjects. */
+  kind: CaseKind | 'aggregate';
+  /** The subject key, as for CaseDefinition.key (null for aggregates). */
+  key: Record<string, string | number> | null;
+  /** What is checked, in words the build understands (e.g. 'choice', 'class', 'decision', 'count', 'share'). */
+  field: string;
+  /** The expected value (equality) ... */
+  equals?: string | number | boolean | null;
+  /** ... or a numeric bound (inclusive). */
+  at_least?: number | null;
+  at_most?: number | null;
+}
+
+export interface RapidFireStatement {
+  /** RF_001...; never reused for a different claim. */
+  id: string;
+  /** The statement shown, 140 characters at most, no acronyms without expansion, no model jargon. */
+  text: string;
+  product: RapidFireProduct;
+  polarity: RapidFirePolarity;
+  /** Plain-words name of the subject ("South Korea, nuclear fuel refining"). */
+  subject_label: string;
+  assertion: RapidFireAssertion;
+  /** The value the build found for the assertion (as shown in the bundle). */
+  observed: string | number | boolean | null;
+  /** One or two sentences, shown only after the rating: why the Explorer says this, with numbers. */
+  basis: string;
+  /** Explorer deep link for the claim. */
+  explorer_path: string;
+  /** Bundle stamps the statement was checked against. */
+  bundle_stamps: Record<string, string | null>;
+  /** sha256 of canonicalJson of the statement without this field. */
+  statement_sha256: string;
+}
+
+export interface RapidFireFile {
+  schema: 'aibx-review-rapid-fire';
+  schema_version: 1;
+  /** sha256 over the statements' statement_sha256 values in id order. */
+  set_sha256: string;
+  data_release: string | null;
+  built_at: string;
+  statements: RapidFireStatement[];
+}
+
+export interface RapidFireEntry {
+  statement_id: string;
+  statement_sha256: string;
+  answer: RapidFireAnswer;
+  /** 1-based position in the order this reviewer saw. */
+  position: number;
+  /** Time from showing the statement to the answer; null when restored from a draft. */
+  response_ms: number | null;
+  /** Optional, added on the review screen after the round. */
+  comment?: string | null;
+}
+
+/** One submission per round (complete or ended early). */
+export interface RapidFirePayload {
+  set_sha256: string;
+  /** The order shown (statement ids), shuffled deterministically per reviewer to spread order effects. */
+  order: string[];
+  entries: RapidFireEntry[];
+  /** True when every statement was answered or skipped. */
+  completed: boolean;
+  /** Assigned review cases still open when the round started (statements avoid their subjects either way). */
+  open_cases_at_start: number;
+}
+
 export interface PayloadByKind {
   case_review: CaseReviewPayload;
   method_feedback: MethodFeedbackPayload;
@@ -829,6 +933,7 @@ export interface PayloadByKind {
   threat_review: ThreatReviewPayload;
   data_issue: DataIssuePayload;
   break_model: DataIssuePayload;
+  rapid_fire: RapidFirePayload;
 }
 
 export interface ReviewerStamp {

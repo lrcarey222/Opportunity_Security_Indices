@@ -1,0 +1,145 @@
+study:
+  study_id: liu2026export
+  title: "Export Controls and Technological Redirection"
+  authors: ["Liu, Laura Xiaolei", "Ruan, Hongxun", "Zheng, Yijing"]
+  year: 2026
+  journal_or_publisher: "SSRN Electronic Journal (working paper)"
+  doi: "10.2139/ssrn.7042518"
+  working_paper_id: "SSRN 7042518"
+  url: "https://doi.org/10.2139/ssrn.7042518"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    Abstract-level record. The authors (Peking University) model how US suppliers split R&D between the incumbent
+    technological route and alternative routes after export-control shocks, build a patent-text measure of redirection,
+    and use additions of Chinese firms to the US BIS Entity List as shocks. According to the abstract, both exposed US
+    suppliers and the listed Chinese firms shift innovation away from the incumbent, US-supplier-led route toward
+    alternative routes, and alternative-route patents gain market value relative to incumbent-route patents after
+    designation. If confirmed, this means controls can erode the frontier position they aim to protect by shrinking
+    the market for incumbent technology and seeding substitutes. The full text could not be retrieved, so the
+    identification design, sample, magnitudes and robustness were not checked.
+  research_designs: [difference_in_differences, theoretical]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [interoperability]
+  countries: [USA, CHN]
+  technologies: [semiconductors, electronics]
+  study_period: "Not verified (abstract only)"
+  funding_conflicts: "Not reported in the abstract."
+  full_text_availability: abstract_only
+  sources_consulted:
+    - "https://api.crossref.org/works/10.2139/ssrn.7042518"
+    - "https://api.openalex.org/works/doi:10.2139/ssrn.7042518"
+  review_status: abstract_reviewed
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Located via Crossref/OpenAlex (posted July 2026). SSRN returned Cloudflare/403 for both download and abstract pages; no other free copy found by web search (an earlier conference abstract is marked not for circulation and was not used). Only the Crossref abstract was read. Design is inferred from the abstract's description of Entity List additions as shocks. No effect estimates recorded; re-extract from the full text when available."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: unclear, note: "Design not verifiable from the abstract."}
+    identification_strategy: {rating: unclear, note: "Entity List additions as shocks; timing may respond to firm technological progress."}
+    measurement_quality: {rating: unclear, note: "Novel text-based redirection score; validation not checked."}
+    counterfactual_credibility: {rating: unclear, note: "Comparison group not known."}
+    sample_coverage: {rating: unclear, note: "Not reported in the abstract."}
+    statistical_uncertainty: {rating: unclear, note: "Not reported in the abstract."}
+    robustness: {rating: unclear, note: "Not checked."}
+    external_validity: {rating: moderate, note: "Entity List covers many sectors; bears on current US-China controls."}
+    transparency_reproducibility: {rating: unclear, note: "Not known."}
+    conflicts_of_interest: {rating: unclear, note: "Funding not reported in abstract; authors at a Chinese university studying US controls on Chinese firms."}
+    neis_relevance: {rating: high, note: "Tests whether export controls preserve or erode the US technological lead."}
+  bias_risks:
+    selection_bias: {level: unclear, note: "Listed firms are selected for strategic relevance."}
+    policy_endogeneity: {level: some_concerns, note: "Listing may follow Chinese firms' progress on alternative technologies."}
+    reverse_causality: {level: some_concerns, note: "Firms already redirecting may be more likely to be listed."}
+    omitted_variables: {level: unclear, note: "Not checked."}
+    pre_trend_violation: {level: unclear, note: "Not checked."}
+    anticipation_effects: {level: unclear, note: "Not checked."}
+    treatment_heterogeneity: {level: unclear, note: "Not checked."}
+    spillovers_to_controls: {level: some_concerns, note: "Controls on one firm can redirect innovation across its sector."}
+    survivorship_bias: {level: unclear, note: "Not checked."}
+    publication_bias: {level: unclear, note: "Single working paper."}
+    model_dependence: {level: unclear, note: "Text-based score construction may drive results."}
+  us_applicability: {rating: high, note: "Directly about US BIS Entity List controls."}
+
+policy_cases:
+  - policy_case_id: liu2026export-pc1
+    program: "US BIS Entity List designations of Chinese firms"
+    legislation: ["Export Control Reform Act (Entity List)"]
+    instrument_ids: [export_control]
+    objective: "Deny designated firms access to US technology and preserve the US technological lead."
+    rationales: [coercion_exposure]
+    rationale_evidence: "Security rationale assumed; the study tests technological consequences."
+    barriers: [foreign_trade_distortion]
+    country: USA
+    geographic_scale: national
+    technologies: [semiconductors, electronics]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: unknown
+    commercial_maturity: unknown
+    industrial_maturity: unknown
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "Not verified (abstract only)"
+    policy_intensity: ""
+    eligibility: "Firms designated by BIS."
+    conditionality: "Licence requirement for exports to designated firms."
+    design_features: [targeting_precision]
+    complementary_policies: ""
+    institutional_arrangements: "Unilateral US designation."
+
+findings:
+  - finding_id: liu2026export-f1
+    policy_case_id: liu2026export-pc1
+    research_question: "Do export controls change the innovation direction of the controlling country's own suppliers?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "According to the abstract, exposed US suppliers shift innovation away from the incumbent, US-led technological route toward alternative routes after their Chinese customers are listed."
+    mechanism: "Controls shrink the market for incumbent technologies, lowering returns to R&D on them."
+    conditions: "US suppliers exposed to listed Chinese firms."
+    limitations: "Abstract only; design, magnitude and robustness not verified."
+    design_features_tested: []
+    source_location: "Abstract (Crossref record)"
+    strategic_choices: [preserve, secure]
+    relevance: high
+    verification_status: abstract_reviewed
+  - finding_id: liu2026export-f2
+    policy_case_id: liu2026export-pc1
+    research_question: "Do targets of export controls redirect technology development?"
+    pillar: tools
+    outcome_id: patenting
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "According to the abstract, listed Chinese firms also shift patenting toward alternative technological routes, away from the US-supplier-led route."
+    mechanism: "Loss of access forces substitution and development of alternative technologies."
+    conditions: "Chinese firms added to the Entity List."
+    limitations: "Abstract only; whether redirection raises the targets' capability is not established."
+    design_features_tested: []
+    source_location: "Abstract (Crossref record)"
+    strategic_choices: [preserve, secure]
+    relevance: high
+    verification_status: abstract_reviewed
+  - finding_id: liu2026export-f3
+    policy_case_id: liu2026export-pc1
+    research_question: "Do markets value the redirected technologies?"
+    pillar: tools
+    outcome_id: innovation
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "According to the abstract, alternative-route patents gain value relative to incumbent-route patents after designation, consistent with controls shifting the technological frontier away from US-led routes."
+    mechanism: "Market value of patents reallocates toward routes outside US control."
+    conditions: ""
+    limitations: "Abstract only; magnitude not recorded as an estimate."
+    design_features_tested: []
+    source_location: "Abstract (Crossref record)"
+    strategic_choices: [preserve]
+    relevance: medium
+    verification_status: abstract_reviewed
+
+effect_estimates: []

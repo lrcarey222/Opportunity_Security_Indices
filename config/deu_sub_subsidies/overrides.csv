@@ -1,0 +1,2 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+Counter-guarantee for KfW convertible bond,,,,,TRUE,0.75,Schleswig-Holstein counter-guarantee on the KfW Northvolt bond was called: realised loss about 75% of its EUR 300m half,,,Land half of the Northvolt bond loss (the federal ledger now carries only the Bund half)

@@ -1,0 +1,328 @@
+# Source register: sources that config/raw_inputs_manifest.yml cannot hold.
+#
+# The manifest lists single files the pipeline reads (scripts/01 discovers them). Register a source
+# here instead when it is:
+#   - a folder input of a main script (the manifest needs a file path);
+#   - read on main only by a chart or memo module (status: chart_only);
+#   - staged so far only on an unmerged branch (status: branch_only, with `branch`);
+#   - kept in the raw-data folder although no live code reads it: a previous vintage, or an input
+#     of Legacy Scripts/ only (status: archived).
+# A chart or memo project with its own <project>/data/sources.csv (Year in Review format) does not
+# need entries here; scripts/03_build_source_register.R merges those files.
+#
+# Fields (R/sources/source_register.R, SOURCE_REGISTER_COLUMNS):
+#   source_id (lower snake_case, unique across the whole register), name, publisher, url,
+#   licence, redistribution (open | cite_only | internal), retrieved, published, coverage, units,
+#   frequency, limitations, consumers (list), location (list of repo-relative paths; data/raw/...
+#   paths are what the unregistered-data check matches), status (integrated | chart_only |
+#   branch_only | archived), branch.
+# Leave a field out rather than guess: missing licence and redistribution are reported as gaps.
+#
+# Rebuild docs/source_register.csv: Rscript scripts/03_build_source_register.R
+
+version: 1
+sources:
+
+  # --- Folder inputs of main scripts --------------------------------------------------------
+
+  - source_id: trade_war_tracker
+    name: Trade War Tracker, How restrictive is US trade and Trade War Redux 2025 repositories
+    publisher: Trade War Tracker (tradewartracker on GitHub)
+    url: https://github.com/tradewartracker
+    coverage: US tariffs by HS10 line and Census partner, monthly Census data months
+    frequency: as the repositories update
+    limitations: Third-party reconstruction of US tariff schedules; statutory rates come from the tracker's engine (scripts/utils/tracker_statutory_rates.py).
+    consumers:
+      - script:28_build_us_trade_restrictiveness.R
+      - script:trade_fence_explainer/01_build_data.R
+    location:
+      - data/raw/trade_war_tracker
+    status: integrated
+
+  # --- Read on main by chart modules only ---------------------------------------------------
+
+  - source_id: comtrade_trade_timeseries
+    name: UN Comtrade reporter time series by technology and supply-chain step
+    publisher: UN Comtrade
+    url: https://comtradeplus.un.org/
+    licence: UN Comtrade terms of use
+    frequency: annual
+    consumers:
+      - script:96_pull_trade_timeseries.R
+      - chart:Export Quality.R
+    location:
+      - data/raw/trade_timeseries
+    status: chart_only
+
+  - source_id: cim_global_data_download
+    name: Clean Investment Monitor Global, data download (dashboard data), 2018-2025
+    publisher: Rhodium Group and MIT CEEPR
+    url: https://www.cleaninvestmentmonitor.org/
+    published: 2026 Q1
+    frequency: quarterly
+    consumers:
+      - chart:Investment_index.R
+    location:
+      - data/raw/CIM_Global_Data_Download_2026_q1
+    status: chart_only
+
+  - source_id: gcim_investment_capacity_workbook
+    name: Clean Investment Monitor, investment and capacity workbook (facility sheet)
+    publisher: Rhodium Group and MIT CEEPR
+    url: https://www.cleaninvestmentmonitor.org/
+    limitations: Read through a hard-coded data/raw path, so manifest discovery cannot see it; the pipeline reads the aggregated file (gcim_investment_capacity) instead.
+    consumers:
+      - chart:battery_manufacturing_capacity.R
+    location:
+      - data/raw/GCIM_Investment_Capacity.xlsx
+    status: chart_only
+
+  - source_id: yahoo_finance_equities
+    name: Yahoo Finance daily equity prices (EIS index constituents)
+    publisher: Yahoo Finance
+    url: https://finance.yahoo.com/
+    licence: Yahoo terms of service
+    redistribution: internal
+    frequency: daily
+    limitations: Unofficial public chart endpoint with no service guarantee; prices are charted, never redistributed.
+    consumers:
+      - chart:eis_equities.R
+    location:
+      - data/raw/equities
+    status: chart_only
+
+  # --- Staged only on unmerged branches ----------------------------------------------------
+
+  - source_id: wits_trains_tariffs
+    name: WITS TRAINS applied bilateral and MFN tariffs, HS6
+    publisher: World Bank WITS (UNCTAD TRAINS data)
+    url: https://wits.worldbank.org/
+    coverage: G20 importers, latest reported year per importer
+    frequency: annual
+    consumers:
+      - project:energy_strong
+    location:
+      - data/raw/energy_strong_external/tariffs
+    status: branch_only
+    branch: feat/energy-strong-charts
+
+  - source_id: iea_electricity_demand_extracts
+    name: Electricity demand projections to 2030 (IEA WEO 2026 Table A16, Electricity 2026, Energy and AI; NTCSA outlook)
+    publisher: International Energy Agency; National Transmission Company South Africa
+    url: https://www.iea.org/data-and-statistics
+    limitations: Values hand-extracted from report PDFs into CSV; check each against the report table before reuse.
+    consumers:
+      - project:energy_strong
+    location:
+      - data/raw/energy_strong_external/electricity_demand
+    status: branch_only
+    branch: feat/energy-strong-charts
+
+  - source_id: piie_retaliation_tariffs
+    name: PIIE US-China and US-India retaliatory tariff series, with WITS tradestats checks
+    publisher: Peterson Institute for International Economics
+    url: https://www.piie.com/
+    consumers:
+      - project:tri_regressions
+    location:
+      - data/raw/china_retaliation_tariffs
+    status: branch_only
+    branch: feat/trade-fence-explainer
+
+  - source_id: wits_us_export_tariffs
+    name: Tariffs faced by US exports (WITS TRN and tradestats-tariff)
+    publisher: World Bank WITS
+    url: https://wits.worldbank.org/
+    consumers:
+      - project:tri_regressions
+    location:
+      - data/raw/wits_us_export_tariffs
+    status: branch_only
+    branch: feat/trade-fence-explainer
+
+  - source_id: federal_register_section_301
+    name: Federal Register notices on Section 301 actions (four-year review, forced labour 2026, USTR excess-capacity proposals of 2026-11-25)
+    publisher: Office of the Federal Register; USTR
+    url: https://www.federalregister.gov/
+    licence: US government work, public domain
+    redistribution: open
+    frequency: event
+    limitations: PDF and text as published; HS lists still need structuring before the TRI can use them.
+    consumers:
+      - project:tri
+    location:
+      - data/raw/china_301_four_year_review
+      - data/raw/s301_forced_labour_2026
+      - data/raw/ustr_301_secp_2026-11-25
+    status: branch_only
+    branch: feat/trade-fence-explainer
+
+  - source_id: china_export_control_imports
+    name: Imports of HS lines under Chinese export controls (derived from UN Comtrade monthly data)
+    publisher: UN Comtrade (derived by this project)
+    url: https://comtradeplus.un.org/
+    licence: UN Comtrade terms of use
+    frequency: monthly
+    consumers:
+      - project:aib_policy_regressions
+    location:
+      - data/raw/export_controls
+    status: branch_only
+    branch: feat/aib-policy-regressions
+
+  - source_id: subsidy_ledger_inputs
+    name: National grant, award and tax-expenditure registries behind the G20-17, EU and China subsidy-value ledgers
+    publisher: National governments (one folder per economy; e.g. AU GrantConnect and ARENA, USAspending)
+    coverage: 17 G20 economies, the EU and China (national and subnational where built)
+    limitations: Each folder has its own source and licence; record them per folder before any value ships.
+    consumers:
+      - project:subsidy_ledgers
+    location:
+      - data/raw/arg_subsidies
+      - data/raw/aus_subsidies
+      - data/raw/bra_subsidies
+      - data/raw/can_subsidies
+      - data/raw/chn_subsidies
+      - data/raw/chn_sub_subsidies
+      - data/raw/deu_subsidies
+      - data/raw/eu_subsidies
+      - data/raw/fra_subsidies
+      - data/raw/gbr_subsidies
+      - data/raw/idn_subsidies
+      - data/raw/ind_subsidies
+      - data/raw/ita_subsidies
+      - data/raw/jpn_subsidies
+      - data/raw/kor_subsidies
+      - data/raw/mex_subsidies
+      - data/raw/sau_subsidies
+      - data/raw/tur_subsidies
+      - data/raw/usa_sub_subsidies
+      - data/raw/zaf_subsidies
+    status: branch_only
+    branch: feat/aus-subsidy-ledger
+
+  - source_id: usaspending_awards
+    name: USAspending.gov awards, File C award financials and disaster-emergency (DEFC) codes
+    publisher: U.S. Department of the Treasury (USAspending.gov)
+    url: https://api.usaspending.gov/
+    licence: US government work, public domain
+    redistribution: open
+    frequency: daily
+    limitations: Loans are at face value; DEFC 8 is not CHIPS funding.
+    consumers:
+      - project:federal_spending_tracker
+    location:
+      - data/raw/federal_spending/usaspending
+      - data/raw/federal_spending/usaspending_awards
+      - data/raw/federal_spending/usaspending_award_financial
+      - data/raw/federal_spending/usaspending_defc
+    status: branch_only
+    branch: feat/federal-spending-tracker
+
+  - source_id: treasury_tax_expenditures
+    name: U.S. Treasury Office of Tax Analysis tax-expenditure estimates
+    publisher: U.S. Department of the Treasury, Office of Tax Analysis
+    url: https://home.treasury.gov/policy-issues/tax-policy/tax-expenditures
+    licence: US government work, public domain
+    redistribution: open
+    frequency: annual
+    consumers:
+      - project:federal_spending_tracker
+    location:
+      - data/raw/federal_spending/treasury_te
+    status: branch_only
+    branch: feat/federal-spending-tracker
+
+  # --- Archived: kept on disk, read by no live code on main ------------------------------------
+
+  - source_id: atlas_hs92_2023_vintage
+    name: Atlas of Economic Complexity HS92 tables, 2023 release (previous vintage)
+    publisher: Growth Lab at Harvard University
+    url: https://atlas.hks.harvard.edu/
+    limitations: Kept as *_2023.csv for comparison when the 2024 release (Dataverse V18) replaced it in the pipeline; about 1.3 GB.
+    location:
+      - data/raw/hs92_country_product_year_4_2023.csv
+      - data/raw/hs92_country_product_year_6_2023.csv
+      - data/raw/hs92_product_year_6_2023.csv
+    status: archived
+
+  - source_id: legacy_environmental_impact_inputs
+    name: US environmental-impact inputs of the legacy index (eGRID 2023, NEI 2022 co-pollutants, 2020 facility-level point emissions, GHG emissions by fossil combustion fuel, clean and fossil NAICS crosswalks)
+    publisher: U.S. Environmental Protection Agency; NAICS crosswalks authored by this project
+    url: https://www.epa.gov/
+    limitations: US only. Read only by the Environmental Impact Indices block of Legacy Scripts/Global Security and Opportunity Indices.R.
+    consumers:
+      - legacy:Global Security and Opportunity Indices.R
+    location:
+      - data/raw/egrid2023_data_metric_rev2.xlsx
+      - data/raw/2022-NEI-Co-pollutant data.xlsx
+      - data/raw/2022-NEI-Co-pollutant-data-onroad.xlsx
+      - data/raw/2020 Facility-Level Data for Point  Emissions (70f61977-e493-46d2-b03d-b62a6e683153).xlsx
+      - data/raw/ghg_ems_fossil_combustion_fuel.csv
+      - data/raw/clean_industry_naics_test.xlsx
+      - data/raw/fossil_industry_naics.xlsx
+    status: archived
+
+  - source_id: bnef_energy_transition_investment_trends_2025
+    name: BloombergNEF, Energy Transition Investment Trends 2025, countries annex
+    publisher: BloombergNEF
+    licence: BloombergNEF subscription terms
+    redistribution: internal
+    published: 2025-06-03
+    consumers:
+      - legacy:Global Security and Opportunity Indices.R
+    location:
+      - data/raw/2025-06-03 - Energy Transition Investment Trends 2025 Countries Annex.xlsx
+    status: archived
+
+  - source_id: bis_debt_service_ratios
+    name: BIS debt service ratios for the private non-financial sector
+    publisher: Bank for International Settlements
+    url: https://data.bis.org/
+    consumers:
+      - legacy:Global Security and Opportunity Indices.R
+    location:
+      - data/raw/bis_debtserviceratio.csv
+    status: archived
+
+  - source_id: wipo_indicator_trends_2025
+    name: WIPO IP statistics, indicator trends 2025 (treated)
+    publisher: World Intellectual Property Organization
+    url: https://www.wipo.int/ipstats/
+    limitations: The live innovation inputs are USPTO patents (uspto_y02_patents) and IEA RD&D.
+    consumers:
+      - legacy:Global Security and Opportunity Indices.R
+    location:
+      - data/raw/wipo_treated_indicator_trends_2025.csv
+    status: archived
+
+  - source_id: bea_us_outbound_fdi_2015_2024
+    name: US direct investment position abroad by country, 2015-2024
+    publisher: U.S. Bureau of Economic Analysis
+    url: https://www.bea.gov/
+    licence: US government work, public domain
+    redistribution: open
+    consumers:
+      - legacy:Global Security and Opportunity Indices.R
+    location:
+      - data/raw/us_outbound_15_24.csv
+    status: archived
+
+  - source_id: harvard_greenplexity
+    name: Greenplexity scrape, green products at HS4 (Growth Lab at Harvard)
+    publisher: Growth Lab at Harvard University
+    consumers:
+      - legacy:Global Security and Opportunity Indices.R
+      - legacy:Trade.R
+    location:
+      - data/raw/greenplexity_scrape_full.csv
+    status: archived
+
+  - source_id: yao_etal_supply_chains
+    name: Yao et al. (Nature) supply-chain supplementary workbook, component demand
+    publisher: Yao et al., Nature
+    consumers:
+      - legacy:Global Security and Opportunity Indices.R
+    location:
+      - data/raw/yao_etal_nature_supplychains.xlsx
+    status: archived

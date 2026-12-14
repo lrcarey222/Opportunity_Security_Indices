@@ -221,7 +221,7 @@ cards:
       explorer_path: "/countries/USA?node=Batteries|Refining"
     alternatives:
       - "An absolute import-dependence share (imports over apparent consumption)."
-      - "A percentile within a peer group (for example the 59 AIB economies) instead of all economies."
+      - "A percentile within a peer group (for example the 64 allied economies) instead of all economies."
       - "Raise need when world supply is concentrated, whatever the economy's own rank."
     affected_outputs: ["Every producing-stage choice", "Partner counts", "Secure screening inputs"]
     code_refs:
@@ -396,7 +396,9 @@ cards:
       text: >-
         212 cells are Secure: systemic resilience 179, coercive chokepoint 29, operational control 4 (the methods
         document still says 206: 175, 27, 4). 69 of the 101 Secure Extraction cells have no measured world share.
-        Belgium crude oil is Secure (systemic resilience) with the Netherlands as supplier of 98.4% of imports.
+        Belgium crude oil is Secure (systemic resilience) on its import dependence, although its crude arrives through
+        Rotterdam: the route does not read who ships it. For an importer with no production of its own, Secure means
+        securing diversified imports, not building local production (NEIS decision, 2026-12-11).
         Japan EV refining (chokepoint) and Korea nuclear fuel (operational control) show the other two routes.
       explorer_path: "/countries/BEL?node=Oil|Extraction"
     alternatives:
@@ -414,25 +416,28 @@ cards:
     method_tags: [supply_chain_security, geopolitics_alliances]
 
   - card_id: MC_014
-    title: Trade hubs are handled only for Hong Kong and Macao (and four excluded economies)
+    title: Trade hubs are re-attributed only for raw materials (and Hong Kong, Macao and four excluded economies)
     area: data
     current_choice: >-
       The posture layer leaves out Hong Kong, Macao, the Marshall Islands, Liberia and Panama (entrepots and ship
-      registries). The AIB stress test attributes only Hong Kong and Macao re-exports to China. Every other hub
-      (Singapore, the Netherlands, Belgium, the UAE) is scored as an ordinary producer and importer.
+      registries). Since 2026-12-11, at the mining and extraction step, a country's largest supplier (25% or more of
+      its imports) that produces none of the material is treated as a transit hub, and its share is re-attributed to
+      the hub's own import origins. The AIB stress test attributes only Hong Kong and Macao re-exports to China. At
+      the later steps every other hub (Singapore, the Netherlands, Belgium, the UAE) is still scored as an ordinary
+      producer and importer.
     why: >-
       Re-exports through Hong Kong and Macao are the dominant distortion in China's trade (config/aib.yml
-      reexport_hubs); ship registries "trade" vessels through their flags. No origin-adjusted trade is used.
+      reexport_hubs); ship registries "trade" vessels through their flags. For raw materials, world production lists
+      show who actually produces; for manufactured goods there is no such list, so no origin-adjusted trade is used.
     example:
       text: >-
-        Belgium crude oil lists the Netherlands as supplier of 98.4% of imports (Rotterdam routing). Singapore grid
-        components show an export RCA of 4.18 and a position of 0.741, 0.009 under the bar; Singapore battery
-        refining is Catch Up on its export share alone. In the AIB, Singapore is a core "Specialized technology
-        supplier" of the semiconductors compact and one of its build hosts under Decoupling.
+        Singapore grid components show an export RCA of 4.18 and a position of 0.741, 0.009 under the bar; Singapore
+        battery refining is Catch Up on its export share alone. In the AIB, Singapore is a core "Specialized
+        technology supplier" of the semiconductors compact and one of its build hosts under Decoupling.
       explorer_path: "/countries/SGP?node=Batteries|Refining"
     alternatives:
-      - "Add Singapore, the Netherlands, Belgium and the UAE as hubs."
-      - "Use origin-adjusted (re-export corrected) trade."
+      - "Add Singapore, the Netherlands, Belgium and the UAE as hubs at every step."
+      - "Use origin-adjusted (re-export corrected) trade at every step."
       - "Show excluded economies as 'not assessed (entrepot)' instead of dropping them."
     affected_outputs: ["Need, position and pathway of hub economies", "AIB roles, core countries and hosts"]
     code_refs:
@@ -645,23 +650,27 @@ cards:
     method_tags: [industrial_policy, geopolitics_alliances]
 
   - card_id: MC_022
-    title: Five different definitions of a trusted partner coexist
+    title: Several definitions of a trusted partner coexist
     area: aib_partners
     current_choice: >-
-      The AIB protects a demand scope of 59 economies (the US-leaning UN voting bloc above a GDP floor, plus partners
-      by agreement or supply); any exporter may supply it; investment hosts exclude the China-leaning bloc; the
-      strategic layer also treats Taiwan and Switzerland as allied; partnership memos treat China, Hong Kong, Macao
-      and Russia as the coercive suppliers.
+      The AIB protects the demand of one allied set of 64 economies, the trusted network: the coalition's core
+      members (the US-leaning UN voting bloc above a GDP floor) and partners (by agreement or supply), 59 economies,
+      plus Taiwan, Switzerland, Slovenia, Iceland and the United Arab Emirates, which are treated as allied. The same 64 hold the
+      AIB roles. Any exporter may supply them; investment hosts are the allied set plus any economy outside the
+      China-leaning bloc; country cells count the other UN voting group, China (with Hong Kong and Macao) and Russia
+      as higher-risk suppliers; partnership memos treat China, Hong Kong, Macao and Russia as the coercive suppliers.
     why: >-
       Each definition answers a different question (whom to protect, who can supply, who may host investment, whom
       to rely on), and no geopolitical alignment score enters the AIB objectives (config/aib.yml,
-      config/coalition.yml).
+      config/coalition.yml). Which economies count as allied is one list, used everywhere in the Explorer.
     example:
       text: >-
-        Taiwan, Switzerland and Slovenia are outside the 59-economy demand scope (posture tier "none"); Taiwan is a
-        build host for the semiconductors compact under Decoupling, and Slovenia, an EU member, is listed among the
-        non-allied economies the battery compact relies on. Singapore, India, Saudi Arabia and Brazil are inside the
-        scope as partners; the UAE is not.
+        Taiwan, Switzerland, Slovenia, Iceland and the United Arab Emirates sit outside the coalition's core and
+        partner tiers but inside the 64-economy demand scope, as economies treated as allied. If China stopped
+        supplying, Taiwan is in the semiconductors compact's proposed core as a specialized supplier of chips, power
+        devices and sensors, and Slovenia is in the battery compact's coalition; the one non-allied economy the
+        battery compact still relies on is Mozambique. Singapore, India, Saudi Arabia and Brazil are in the scope as
+        partners.
       explorer_path: "/compacts/s/SC-BATTERIES?scn=decoupling"
     alternatives:
       - "One documented mapping of 'trusted' used everywhere, with the exceptions listed."
@@ -670,10 +679,11 @@ cards:
     affected_outputs: ["AIB demand scope and hosts", "Compact cores", "Partner names on posture cells", "Partnership memos"]
     code_refs:
       - "config/coalition.yml:6-34"
-      - "config/aib.yml:54-61"
-      - "config/aib.yml:253-254"
-      - "config/aib_strategic_layer.yml:102"
-      - "config/partnership_memos.yml:26"
+      - "config/aib.yml:44-63"
+      - "config/aib.yml:245-261"
+      - "config/aib_strategic_layer.yml:99-113"
+      - "dashboard/src/posture/trustedNetwork.ts:1-15"
+      - "config/partnership_memos.yml:231-232"
     config_keys:
       - "config/aib.yml demand_scope.tiers"
       - "config/aib.yml investment.host_screen.exclude_blocs"

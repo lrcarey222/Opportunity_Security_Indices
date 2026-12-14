@@ -1,0 +1,19 @@
+currency,fred_series,quote,note
+USD,,lcu_per_usd,base
+JPY,AEXJPUS,lcu_per_usd,Federal Reserve H.10 annual average
+KRW,AEXKOUS,lcu_per_usd,Federal Reserve H.10 annual average
+CAD,AEXCAUS,lcu_per_usd,Federal Reserve H.10 annual average
+EUR,AEXUSEU,usd_per_lcu,Federal Reserve H.10 annual average
+GBP,AEXUSUK,usd_per_lcu,Federal Reserve H.10 annual average
+AUD,AEXUSAL,usd_per_lcu,Federal Reserve H.10 annual average
+INR,AEXINUS,lcu_per_usd,Federal Reserve H.10 annual average
+BRL,AEXBZUS,lcu_per_usd,Federal Reserve H.10 annual average
+MXN,AEXMXUS,lcu_per_usd,Federal Reserve H.10 annual average
+ZAR,AEXSFUS,lcu_per_usd,Federal Reserve H.10 annual average
+TWD,AEXTAUS,lcu_per_usd,Federal Reserve H.10 annual average
+MYR,AEXMAUS,lcu_per_usd,Federal Reserve H.10 annual average
+CNY,AEXCHUS,lcu_per_usd,Federal Reserve H.10 annual average
+TRY,CCUSMA02TRA618N,lcu_per_usd,OECD MEI via FRED (verify availability)
+IDR,CCUSMA02IDA618N,lcu_per_usd,OECD MEI via FRED (verify availability)
+ARS,CCUSMA02ARA618N,lcu_per_usd,OECD MEI via FRED (verify availability)
+SAR,CCUSMA02SAA618N,lcu_per_usd,OECD MEI via FRED (verify availability); pegged at 3.75

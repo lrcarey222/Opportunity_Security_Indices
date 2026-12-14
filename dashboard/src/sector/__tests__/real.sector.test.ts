@@ -568,9 +568,11 @@ describe.skipIf(!HAVE)('Sector real bundle (public/data/sector)', () => {
       expect([Math.round(inv.values.total_bn), pct1(inv.values.china), pct1(inv.values.coalition)]).toEqual([1875, 44.2, 53.3]);
       // 63 summary rows of the cells' primary measures with country data (57 before the 2026-10-30 basket gave Solar
       // Extraction its trade; 58 before the CIM plant-capacity rows of 2026-11-25 added five capacity rows, Solar
-      // Refining / Components / Assembly and Batteries Components / Assembly, all China at 50% or more); 12 have one
-      // holder at 50% or more (7 before)
-      expect([h('concentration').values.n, h('concentration').values.n_total]).toEqual([12, 63]);
+      // Refining / Components / Assembly and Batteries Components / Assembly, all China at 50% or more; 62 since
+      // 2026-12-02, when battery cells moved to Batteries Assembly with the HS-basket stages and Batteries Components,
+      // HS 8507.90 parts, lost its capacity row); 11 have one holder at 50% or more (7 before 2026-11-25, 12 until
+      // 2026-12-02)
+      expect([h('concentration').values.n, h('concentration').values.n_total]).toEqual([11, 62]);
       const res = h('reserves');
       expect([res.labels.geo, res.labels.item, pct1(res.values.share)]).toEqual(['ZAF', 'pgms', 82.7]);
       const en = h('energy');
@@ -854,7 +856,9 @@ describe.skipIf(!HAVE)('Sector real bundle (public/data/sector)', () => {
           .filter((e) => e.v.family === 'capacity')
           .map((e) => `${e.stage} ${e.v.id} ${model.geos[e.conc.top1!.geo].code} ${pct1(e.conc.top1!.share)}`);
       expect(cap('solar')).toEqual(['refining manufacturing.capacity_now CHN 97.3', 'components manufacturing.capacity_now CHN 97.8', 'assembly manufacturing.capacity_now CHN 81.6']);
-      expect(cap('batteries')).toEqual(['components manufacturing.capacity_now CHN 79.9', 'assembly manufacturing.capacity_now CHN 84.6']);
+      // battery cells are Batteries Assembly (HS 8507.60) since 2026-12-02; Batteries Components (HS 8507.90 parts)
+      // has no monitor product
+      expect(cap('batteries')).toEqual(['assembly manufacturing.capacity_now CHN 79.9']);
     });
   });
 });

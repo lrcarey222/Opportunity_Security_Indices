@@ -1,0 +1,220 @@
+study:
+  study_id: amiti2007trade
+  title: "Trade Liberalization, Intermediate Inputs, and Productivity: Evidence from Indonesia"
+  authors: ["Amiti, Mary", "Konings, Jozef"]
+  year: 2007
+  journal_or_publisher: "American Economic Review, 97(5), 1611-1638"
+  doi: "10.1257/aer.97.5.1611"
+  working_paper_id: "IMF WP/05/146; CEPR DP 5104"
+  url: "https://www.newyorkfed.org/medialibrary/media/research/economists/amiti/amiti_konings_aer_2007.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "IMF Working Paper 05/146 (2005)", url: "https://doi.org/10.5089/9781451861655.001", relation: earlier_working_paper}
+    - {label: "Accepted manuscript ('American Economic Review, forthcoming'), hosted by the New York Fed (version read)", url: "https://www.newyorkfed.org/medialibrary/media/research/economists/amiti/amiti_konings_aer_2007.pdf", relation: accepted_manuscript}
+  summary: "Using the Indonesian manufacturing census for 1991-2001, which records plant use of imported inputs, the paper separates productivity effects of cutting tariffs on final goods (more import competition) from cutting tariffs on intermediate inputs (cheaper, more varied or better inputs). Plant TFP is regressed on industry output and input tariffs with firm and island-year fixed effects, and the main results are re-estimated with two-stage least squares using 1991 tariff levels and WTO exclusion lists as instruments. Input-tariff cuts raise productivity much more than output-tariff cuts, and the gains are concentrated among plants that import inputs; under IV, non-importers show no gain. Including input tariffs halves the apparent competition effect of output tariffs. It is the mirror image of tariff evidence: protecting intermediates penalises downstream productivity."
+  research_designs: [observational_regression, instrumental_variables]
+  primary_design: observational_regression
+  pillars: [tools]
+  themes: [complementarity]
+  countries: [IDN]
+  technologies: [manufacturing_general]
+  study_period: "1991-2001"
+  funding_conflicts: "Not reported; Amiti is Federal Reserve Bank of New York staff (views stated as authors' own)."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://www.newyorkfed.org/medialibrary/media/research/economists/amiti/amiti_konings_aer_2007.pdf", "https://api.crossref.org/works/10.1257/aer.97.5.1611"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Verified via Crossref and OpenAlex; open copy located by web search. Read the author-hosted accepted manuscript (abstract, Section 4.1, IV discussion, Conclusions, Tables 4 and 10). Page numbers are those printed in the manuscript, not the AER pagination."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Within-plant panel with firm fixed effects; tariff variation is industry-level and not randomly assigned."}
+    identification_strategy: {rating: moderate, note: "IV uses 1991 tariff levels, WTO exclusion lists and skill shares; plausible but exclusion restrictions are debatable."}
+    measurement_quality: {rating: moderate, note: "Olley-Pakes TFP from revenue data cannot separate physical productivity from markups (authors acknowledge)."}
+    counterfactual_credibility: {rating: moderate, note: "Comparison across industries with smaller tariff cuts; Asian crisis controlled for."}
+    sample_coverage: {rating: high, note: "Census of medium and large Indonesian manufacturing plants."}
+    statistical_uncertainty: {rating: high, note: "Large sample, clustered SEs; output-tariff effect loses significance with industry-year clustering."}
+    robustness: {rating: high, note: "Alternative TFP measures, tariff weights, Asian crisis, IV specifications."}
+    external_validity: {rating: low, note: "Developing economy with high initial tariffs during deep unilateral liberalisation."}
+    transparency_reproducibility: {rating: moderate, note: "Census data access restricted; tariff data public."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: moderate, note: "Key evidence on downstream productivity costs of protecting intermediate inputs."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Importer status is a firm choice correlated with productivity; interaction captures heterogeneity not random assignment."}
+    policy_endogeneity: {level: some_concerns, note: "Tariff cuts could reflect lobbying or winner-picking; addressed with IV."}
+    reverse_causality: {level: some_concerns, note: "Low-productivity industries may lobby for protection; IV is the remedy."}
+    omitted_variables: {level: some_concerns, note: "Concurrent reforms (deregulation, crisis-era IMF programme) correlated with tariff cuts."}
+    pre_trend_violation: {level: unclear, note: "No explicit pre-trend test in the sections read."}
+    anticipation_effects: {level: unclear, note: "Uruguay Round schedules were announced in advance."}
+    treatment_heterogeneity: {level: some_concerns, note: "Average effects mask importer vs non-importer split, which the paper reports."}
+    spillovers_to_controls: {level: some_concerns, note: "Input-output linkages mean every industry is partly treated."}
+    survivorship_bias: {level: low, note: "Exit indicator included; Olley-Pakes corrects for exit."}
+    publication_bias: {level: unclear, note: "Highly cited positive result; later replications broadly similar but not reviewed here."}
+    model_dependence: {level: some_concerns, note: "Revenue TFP and production-function estimation choices."}
+  us_applicability: {rating: low, note: "Indonesia in the 1990s, unilateral liberalisation from high tariffs; the direction (input protection hurts downstream productivity) is relevant to US input tariffs but magnitudes do not transfer."}
+
+policy_cases:
+  - policy_case_id: amiti2007trade-pc1
+    program: "Indonesian tariff liberalisation 1995-2001 (Uruguay Round commitments, AFTA, unilateral and post-crisis cuts)"
+    instrument_ids: [trade_liberalization]
+    objective: "Lower tariffs on final and intermediate manufactured goods to raise efficiency."
+    rationales: [none_identified]
+    rationale_evidence: "Not a market-failure intervention; the study evaluates the removal of protection."
+    barriers: [operating_cost_disadvantage]
+    country: IDN
+    geographic_scale: national
+    technologies: [manufacturing_general]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: early_replication
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Indonesian manufacturing lagged the frontier; imported inputs embodied foreign technology."
+    implementation_period: "1995-2001"
+    policy_intensity: "Not extracted (tariff descriptives in Section 3 not read)."
+    eligibility: "All manufacturing industries."
+    conditionality: "None."
+    design_features: [targeting_precision]
+    complementary_policies: "Concurrent Asian crisis adjustment and IMF programme."
+    institutional_arrangements: "WTO bound-tariff commitments."
+
+findings:
+  - finding_id: amiti2007trade-f1
+    policy_case_id: amiti2007trade-pc1
+    research_question: "Does cheaper access to imported intermediate inputs raise downstream productivity?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Cutting input tariffs raised plant productivity, with gains concentrated in plants that import inputs: a 10 percentage point input-tariff cut is associated with about 12 percent higher TFP for importers (OLS) and about 13 percent under IV."
+    mechanism: "Access to higher quality, more varied foreign inputs and learning; channels not separately identified."
+    conditions: "Developing-economy plants importing inputs, deep liberalisation from high tariff levels."
+    limitations: "Revenue TFP may include markups; IV exclusion restrictions debatable."
+    design_features_tested: [{feature: targeting_precision, result: "Input-tariff cuts generate larger productivity gains than output-tariff cuts of the same size."}]
+    source_location: "Table 4 cols. 2-3, p. 42; Section 4.1, pp. 16-17; IV discussion and Table 10, pp. 26-27, 48"
+    strategic_choices: [catch_up, partner]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 cols. 2-3 (p. 42), Section 4.1 pp. 16-17 (12 percent for importers per 10-point input tariff cut) and Section 4.6 p. 27 with Table 10 col. 3 (p. 48; IV -1.3, 13 percent)"
+  - finding_id: amiti2007trade-f2
+    policy_case_id: amiti2007trade-pc1
+    research_question: "Do non-importing plants benefit from input-tariff cuts?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Under two-stage least squares, the input-tariff coefficient for non-importers is insignificant, implying all the productivity benefit accrues to importers; OLS shows a smaller (about 3 percent per 10 points) gain for non-importers."
+    mechanism: "Benefits require direct use of foreign inputs; domestic input price competition effects are weaker."
+    conditions: "IV specification in five-year differences."
+    limitations: "OLS and IV disagree on non-importer effect."
+    design_features_tested: []
+    source_location: "IV discussion, pp. 26-27; Table 10 col. 3, p. 48"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section 4.6 p. 27 (IV: input tariff insignificant for non-importers, all gains to importers) and Section 4.1 p. 17 (OLS 3 percent for non-importers)"
+  - finding_id: amiti2007trade-f3
+    policy_case_id: amiti2007trade-pc1
+    research_question: "How large is the import-competition effect of cutting output tariffs once input tariffs are controlled?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "The output-tariff (competition) effect more than halves once input tariffs are included (from about 2.1 to 0.7 percent per 10 points in OLS) and becomes insignificant with industry-year clustering, though IV estimates are larger."
+    mechanism: "Omitting input tariffs attributes input-access gains to import competition."
+    conditions: "OLS levels vs IV differences differ markedly."
+    limitations: "Fragile across estimators; clustering choice matters."
+    design_features_tested: []
+    source_location: "Table 4 cols. 1-2 and notes, p. 42; Section 4.1, p. 16; IV discussion p. 27"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 cols. 1-2 and notes (p. 42; -0.206 to -0.070, insignificant with industry-year clustering), Section 4.1 p. 16; IV -0.75/-0.66 at p. 27"
+
+effect_estimates:
+  - estimate_id: amiti2007trade-e1
+    finding_id: amiti2007trade-f1
+    outcome_measure: "Log plant TFP (Olley-Pakes)"
+    treatment_measure: "Industry input tariff (fraction)"
+    estimate: -0.441
+    unit: "change in log TFP per unit change in tariff rate"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.062
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "170,741 plant-year observations"
+    estimation_method: "OLS with firm and island-year fixed effects; SEs clustered by firm"
+    specification: "Table 4 column 2 (output and input tariffs)"
+    time_horizon: "1991-2001"
+    baseline: "Industries with smaller tariff cuts"
+    geography: IDN
+    technology: manufacturing_general
+    transferability: "Low; developing-economy liberalisation from high tariffs."
+    source_location: "Table 4, col. 2, p. 42"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 col. 2, input tariff -0.441*** (0.062), N 170,741, p. 42"
+  - estimate_id: amiti2007trade-e2
+    finding_id: amiti2007trade-f1
+    outcome_measure: "Log plant TFP (Olley-Pakes)"
+    treatment_measure: "Input tariff x importer indicator"
+    estimate: -0.914
+    unit: "change in log TFP per unit change in tariff rate"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.086
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "170,741 plant-year observations"
+    estimation_method: "OLS with firm and island-year fixed effects; SEs clustered by firm"
+    specification: "Table 4 column 3 (adds importer interaction)"
+    time_horizon: "1991-2001"
+    baseline: "Non-importing plants"
+    geography: IDN
+    technology: manufacturing_general
+    transferability: "Low."
+    source_location: "Table 4, col. 3, p. 42"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 col. 3, input tariff x FM -0.914*** (0.086), p. 42"
+  - estimate_id: amiti2007trade-e3
+    finding_id: amiti2007trade-f3
+    outcome_measure: "Log plant TFP (Olley-Pakes)"
+    treatment_measure: "Industry output tariff (fraction), controlling for input tariff"
+    estimate: -0.070
+    unit: "change in log TFP per unit change in tariff rate"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.042
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "170,741 plant-year observations"
+    estimation_method: "OLS with firm and island-year fixed effects; SEs clustered by firm"
+    specification: "Table 4 column 2; insignificant with industry-year clustering per table notes"
+    time_horizon: "1991-2001"
+    baseline: "Industries with smaller tariff cuts"
+    geography: IDN
+    technology: manufacturing_general
+    transferability: "Low."
+    source_location: "Table 4, col. 2, p. 42"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 4 col. 2, output tariff -0.070* (0.042), p. 42; notes confirm insignificance with industry-year clustering"

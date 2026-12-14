@@ -97,11 +97,20 @@ async function launchBrowser() {
     '--remote-debugging-port=0', `--user-data-dir=${profile}`, 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
   const wsUrl = await new Promise((ok, err) => {
     let buf = '';
-    const t = setTimeout(() => err(new Error(`browser did not start: ${buf.slice(0, 400)}`)), 30000);
+    // newer Edge builds (158.0.4370.x, Dec 2026) stopped printing "DevTools listening" to stderr, so also read the
+    // DevToolsActivePort file the browser writes in its profile (line 1 = port, line 2 = browser target path)
+    const portFile = join(profile, 'DevToolsActivePort');
+    const done = (url) => { clearTimeout(t); clearInterval(poll); ok(url); };
+    const t = setTimeout(() => { clearInterval(poll); err(new Error(`browser did not start: ${buf.slice(0, 400)}`)); }, 30000);
+    const poll = setInterval(() => {
+      if (!existsSync(portFile)) return;
+      const [port, path] = readFileSync(portFile, 'utf8').split(/\r?\n/);
+      if (port && path) done(`ws://127.0.0.1:${port.trim()}${path.trim()}`);
+    }, 250);
     proc.stderr.on('data', (c) => {
       buf += c.toString();
       const m = buf.match(/DevTools listening on (ws:\/\/\S+)/);
-      if (m) { clearTimeout(t); ok(m[1]); }
+      if (m) done(m[1]);
     });
   });
   return { proc, wsUrl, profile };

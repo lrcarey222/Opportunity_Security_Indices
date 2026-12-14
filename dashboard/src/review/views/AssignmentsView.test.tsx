@@ -76,7 +76,7 @@ describe('/review/cases', () => {
     expect(items(screen.getByRole('list', { name: 'Your assigned cases' })).length).toBeGreaterThanOrEqual(2);
   });
 
-  it('labels every case kind, shows the time per open case, names the reviewer states, and links to the summary once all are in', async () => {
+  it('labels every case kind, shows no time per case, names the reviewer states, and links to the summary once all are in', async () => {
     for (const k of CASE_KINDS) expect(CASE_KIND_LABEL[k]).toBeTruthy();
     expect(CASE_KIND_LABEL.sector_chain).toBe('Sector supply chain');
     const { storage } = useReviewFixture();
@@ -84,9 +84,10 @@ describe('/review/cases', () => {
     storage.saveProfile(p);
     renderAt('/review/cases');
     await screen.findByRole('list', { name: 'Your assigned cases' }, T);
-    expect(screen.getByTestId('assignment-CASE_001').textContent).toContain('~8 minutes');
-    expect(screen.getByTestId('assignment-CASE_002').textContent).toContain('~6 minutes');
-    expect(main().textContent).toContain('About 20 minutes left.');
+    // owner decision 2026-12-07: unlimited time per case, so no estimate anywhere on the page
+    for (const id of ['CASE_001', 'CASE_002']) expect(screen.getByTestId(`assignment-${id}`).textContent).not.toMatch(/minute/i);
+    expect(main().textContent).not.toMatch(/~\d+ minutes|minutes (left|per case)/);
+    expect(main().textContent).toContain('take as long as you need');
     expect(main().textContent).toContain('“Insufficient evidence to judge” or “Outside my expertise”');
     expect(main().textContent).not.toMatch(/I don.t know/);
     expect(screen.queryByTestId('assignments-done')).toBeNull();

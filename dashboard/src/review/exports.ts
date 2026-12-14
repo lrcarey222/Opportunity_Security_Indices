@@ -8,6 +8,9 @@
 // columns (empty for v1 reviews); qc_evidence_gaps lists one row per evidence-gap mention. Reviewer free text
 // (rationales, issues, red-team answers, the none-of-these recommendation and the notes) passes the same formula
 // guard as every other text cell.
+// Rapid fire: qc_rapid_fire.csv, one row per statement answered or skipped in a round, every round listed with
+// latest_round marking the one the summaries count; the statement text, product and polarity come from the loaded
+// statement set (ExportOptions.rapidFire), and the reviewer's comment passes the same formula guard.
 
 import {
   DONT_KNOW,
@@ -15,6 +18,8 @@ import {
   ISSUE_TYPE_LABEL,
   NOTE_CONVERSION_LABEL,
   PRODUCT_QUESTIONS,
+  RAPID_FIRE_RATING_SCORE,
+  RAPID_FIRE_SKIP,
   REVIEWER_STATES,
   REVIEW_VERDICT_LABEL,
   VERDICT_LABEL,
@@ -24,6 +29,7 @@ import {
   type FrameworkScenario,
   type MethodCard,
   type NoteConversion,
+  type RapidFireStatement,
   type ReviewCase,
   type ReviewProduct,
   type Submission,
@@ -40,6 +46,8 @@ import {
   isOutsideAnswer,
   isPersuadedByEvidence,
   latestAdjudications,
+  latestRapidFireRounds,
+  rapidFireExpertiseMatch,
   priorityFixes,
   reportMatch,
   reviewerStageSet,
@@ -54,6 +62,8 @@ export interface ExportOptions {
   includeNames?: boolean;
   cards?: readonly MethodCard[];
   scenarios?: readonly FrameworkScenario[];
+  /** The rapid-fire statements (rapid_fire.json), for qc_rapid_fire.csv's text, product and polarity columns. */
+  rapidFire?: readonly RapidFireStatement[];
 }
 
 const list = (xs: readonly string[] | null | undefined): string => (xs ?? []).join(';');
@@ -538,6 +548,64 @@ export function priorityFixRows(subs: readonly Submission[], cases: readonly Rev
   }));
 }
 
+// ---- qc_rapid_fire --------------------------------------------------------------------------------------------
+
+export const RAPID_FIRE_COLUMNS = [
+  'submission_id', 'campaign_id', 'reviewer_code', 'set_sha256', 'latest_round', 'completed', 'open_cases_at_start', 'after_cases', 'statement_id',
+  'statement_sha256', 'statement_current', 'statement_text', 'product', 'polarity', 'subject_label', 'answer', 'score', 'skipped', 'position',
+  'response_ms', 'expertise_match', 'comment', 'data_release', 'app_commit', 'created_at', 'submitted_at',
+] as const;
+
+/**
+ * One row per statement answered or skipped, every round (latest_round marks the round per reviewer that the
+ * summaries count). score is -2..2 (agreement with the Explorer positive) and empty for a skip; statement_current
+ * says whether the answer was given to the statement as it is in the loaded set (empty when the set is not loaded).
+ */
+export function rapidFireRows(subs: readonly Submission[], o: ExportOptions = {}): Row[] {
+  const st = new Map((o.rapidFire ?? []).map((x) => [x.id, x]));
+  const latest = new Set(latestRapidFireRounds(subs).map((s) => s.submission_id));
+  const out: Row[] = [];
+  for (const s of ofKind(dedupeSubmissions(subs), 'rapid_fire')) {
+    const p = s.payload;
+    if (!Array.isArray(p.entries)) continue;
+    for (const e of p.entries) {
+      if (!e || typeof e.statement_id !== 'string') continue;
+      const cur = st.get(e.statement_id) ?? null;
+      const skipped = e.answer === RAPID_FIRE_SKIP;
+      const score = e.answer === RAPID_FIRE_SKIP ? null : (RAPID_FIRE_RATING_SCORE[e.answer] ?? null);
+      out.push({
+        submission_id: s.submission_id,
+        campaign_id: s.campaign_id,
+        ...reviewer(s, o),
+        set_sha256: p.set_sha256 ?? null,
+        latest_round: latest.has(s.submission_id),
+        completed: p.completed === true,
+        open_cases_at_start: typeof p.open_cases_at_start === 'number' ? p.open_cases_at_start : null,
+        after_cases: typeof p.open_cases_at_start === 'number' ? p.open_cases_at_start === 0 : null,
+        statement_id: e.statement_id,
+        statement_sha256: e.statement_sha256 ?? null,
+        statement_current: cur ? cur.statement_sha256 === e.statement_sha256 : null,
+        statement_text: cur?.text ?? null,
+        product: cur?.product ?? null,
+        polarity: cur?.polarity ?? null,
+        subject_label: cur?.subject_label ?? null,
+        answer: e.answer,
+        score,
+        skipped,
+        position: typeof e.position === 'number' ? e.position : null,
+        response_ms: typeof e.response_ms === 'number' ? e.response_ms : null,
+        expertise_match: cur ? rapidFireExpertiseMatch(s.reviewer, cur) : null,
+        comment: typeof e.comment === 'string' && e.comment.trim() ? e.comment : null,
+        data_release: s.data_release,
+        app_commit: s.app_commit,
+        created_at: s.created_at,
+        submitted_at: s.submitted_at,
+      });
+    }
+  }
+  return out;
+}
+
 // ---- files --------------------------------------------------------------------------------------------------
 
 export interface CsvFile {
@@ -580,6 +648,7 @@ export function csvFiles(subs: readonly Submission[], cases: readonly ReviewCase
     ['qc_threat_reviews.csv', withNames(THREAT_REVIEW_COLUMNS, o), threatReviewRows(subs, cases, o)],
     ['qc_priority_fixes.csv', PRIORITY_FIX_COLUMNS, priorityFixRows(subs, cases, adjudications, o)],
     ['qc_evidence_gaps.csv', withNames(EVIDENCE_GAP_COLUMNS, o), evidenceGapRows(subs, cases, o)],
+    ['qc_rapid_fire.csv', withNames(RAPID_FIRE_COLUMNS, o), rapidFireRows(subs, o)],
   ];
   return files.map(([name, cols, rows]) => ({ name, text: rowsToCsv(rows.map(safeRow), [...cols]), rows: rows.length }));
 }

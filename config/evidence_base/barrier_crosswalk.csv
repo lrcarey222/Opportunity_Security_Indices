@@ -1,0 +1,22 @@
+barrier_id,label,ips_constraint_id,ips_subconstraint_id,mapping_quality,note
+technical_uncertainty,Technical uncertainty,technology_performance_risk,,exact,
+commercial_uncertainty,Commercial uncertainty,technology_performance_risk,,approximate,"Commercial viability unproven even where the technology works; IPS splits this across performance risk and demand creation."
+demand_uncertainty,Demand uncertainty,demand_creation,,exact,
+commodity_price_volatility,Commodity price volatility,price_volatility_forward_markets,,exact,
+construction_risk,Construction risk,high_capital_cost,foak_construction_risk,narrower,
+performance_risk,Performance risk,technology_performance_risk,,exact,
+high_upfront_capital,High upfront capital requirements,high_capital_cost,upfront_capex,narrower,
+limited_access_to_finance,Limited access to finance,high_capital_cost,cost_of_capital,approximate,"A private barrier; a financial market failure is a separate rationale and must be shown, not assumed."
+high_cost_of_capital,High cost of capital,high_capital_cost,cost_of_capital,narrower,
+operating_cost_disadvantage,Operating cost disadvantage,learning_curve_cost,,approximate,"May reflect a learning gap (temporary) or a structural cost disadvantage (permanent); record which in findings."
+insufficient_scale,Insufficient production scale,learning_curve_cost,,approximate,
+limited_production_experience,Limited accumulated production experience,learning_curve_cost,,exact,
+weak_supplier_ecosystem,Weak supplier ecosystem,first_mover_coordination,,approximate,
+workforce_capability_gap,Insufficient workforce capabilities,state_capacity_workforce,,narrower,
+infrastructure_constraint,Infrastructure constraints,network_coordination,,exact,
+regulatory_uncertainty,Regulatory uncertainty,regulatory_uncertainty,,exact,
+permitting_delay,Permitting delays,land_permits_consent,,narrower,
+supplier_qualification_cost,Supplier qualification costs,information_quality,,approximate,
+concentrated_upstream_supply,Concentrated upstream supply,import_dependence,,exact,
+foreign_trade_distortion,Foreign trade distortions,import_price_competition,,approximate,"Also external_constraints where the distortion is another state's export control or sanction."
+coordination_failure,Coordination failures,first_mover_coordination,,exact,

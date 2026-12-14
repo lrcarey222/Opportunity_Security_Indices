@@ -1,0 +1,5 @@
+stage,site_layer,plants_operating_or_building,plants_in_mapped_cluster,cluster_acres_p25,cluster_acres_median,site_bar_acres,bar_basis
+refining,all,60,36,87.0,176.0,176,p50 of 36 plant sites
+components,all,30,24,73.0,128.0,128,p50 of 24 plant sites
+assembly,cells,80,59,91.0,247.0,247,p50 of 59 plant sites
+recovery,all,9,8,77.0,119.0,119,p50 of 8 plant sites

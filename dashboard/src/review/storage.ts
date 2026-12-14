@@ -4,7 +4,8 @@
 // values live in an in-memory map for the page life and `persistent()` says so. Never throws.
 // UX v2 adds keys beside the v1 ones (whose names and formats are unchanged): v2 case drafts under the draft kind
 // 'case_v2' (a v1 draft under 'case' is still read, for migration), per-case reviewer notes, a per-campaign
-// calibration-seen time and the reviewer's review mode.
+// calibration-seen time and the reviewer's review mode. The rapid-fire round keeps its unfinished draft under the
+// draft kind 'rapid_fire' (rapidFireDraftSlot), beside the case drafts.
 
 import type { Adjudication, ReviewerNote, ReviewerProfile, ReviewMode, Submission } from './model.ts';
 import { sanitizeNotes } from './flow.ts';
@@ -15,6 +16,10 @@ export const CASE_DRAFT_KIND_V1 = 'case';
 export const CASE_DRAFT_KIND_V2 = 'case_v2';
 /** The calibration screen is per campaign; this id stands for "any campaign". */
 export const ANY_CAMPAIGN = '*';
+/** The draft kind of an unfinished rapid-fire round: draft:<campaign>:rapid_fire:<reviewer_id> (one round per reviewer). */
+export const RAPID_FIRE_DRAFT_KIND = 'rapid_fire';
+/** The campaign slot of a rapid-fire draft when the page has no campaign. */
+export const RAPID_FIRE_NO_CAMPAIGN = '_none';
 
 /** The subset of the Web Storage API used here (tests pass a fake). */
 export interface KeyValueBackend {
@@ -225,6 +230,11 @@ export function reviewStorage(): ReviewStorage {
 /** The review mode in force: the stored choice, else the profile's, else decision review. */
 export function effectiveReviewMode(store: Pick<ReviewStorage, 'loadReviewMode'>, profile?: Pick<ReviewerProfile, 'review_mode'> | null): ReviewMode {
   return store.loadReviewMode() ?? (profile?.review_mode === 'technical' ? 'technical' : 'decision');
+}
+
+/** The draft slot of a reviewer's unfinished rapid-fire round (pass to loadDraft / saveDraft / deleteDraft). */
+export function rapidFireDraftSlot(campaignId: string | null | undefined, reviewerId: string): [string, string, string] {
+  return [campaignId || RAPID_FIRE_NO_CAMPAIGN, RAPID_FIRE_DRAFT_KIND, reviewerId];
 }
 
 /** Tests: replace (or with null, reset) the shared store. */

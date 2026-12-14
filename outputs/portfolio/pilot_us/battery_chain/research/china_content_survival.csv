@@ -1,0 +1,9 @@
+product,partner,disruption,survival_min_prorata,survival_product_prorata,survival_prioritised,recommended_central,recommended_low,recommended_high,binding_input,tag,basis
+CAM,KOR,0yr_first_tier,0.47,0.28,0.95,,,,pCAM,[D],"2025 non-China share of use: pCAM 0.466, LiOH 0.598. Prioritised = non-China pCAM in Korea (~103 kt) vs pCAM for US-bound CAM (~47 kt)"
+CAM,JPN,0yr_first_tier,0.60,0.59,0.50,,,,LiOH,[D],"2025 non-China share of use: pCAM 0.983, LiOH 0.599. Prioritised = non-China LiOH in Japan (~16.7 kt) vs ~34 kt LiOH for ~73 kt US-bound NCA"
+CAM,KOR+JPN,1yr,0.55,0.47,0.70,0.65,0.50,0.80,LiOH (JPN) / pCAM (KOR),[J],"Weights KOR 0.4 / JPN 0.6 by 2025 CAM exports to US; +~0.05-0.10 for 2-3 months working inventory and spot non-China LiOH"
+CAM,KOR+JPN,3yr,,,,0.85,0.75,0.95,LiOH,[J],"PPLS to 43 kt, non-China LiOH from Chile/US/Australia, EcoPro/KPC/LG Chem pCAM ramp, Finnish pCAM; excludes Chinese-owned Indonesian pCAM risk"
+cells,KOR,0yr_first_tier,0.13,0.03,0.6,,,,graphite,[D],"2025 non-China share of use: graphite 0.126, CAM for cells 0.26 (direct + embedded). Prioritised = ~12 kt non-China graphite vs ~14 kt AAM for ~15 GWh US-bound; much of that graphite is not battery grade"
+cells,JPN,0yr_first_tier,0.26,0.09,0.5,,,,graphite,[D],"2025 non-China share of use: graphite 0.263 (domestic AAM ~30 kt [J]), CAM for cells 0.36"
+cells,KOR+JPN,1yr,0.18,0.05,0.5,0.25,0.15,0.40,graphite,[J],"Weights KOR 0.6 / JPN 0.4; +~0.05 working inventory; prioritisation limited because US is 50-60% of their cell exports and non-China graphite is partly not battery grade"
+cells,KOR+JPN,3yr,,,,0.50,0.35,0.70,graphite,[J],"POSCO Future M Saemangeum spherical graphite 37 kt (2027), non-China AAM (Syrah, Novonix, Westwater, Idemitsu, Resonac), CAM as above"

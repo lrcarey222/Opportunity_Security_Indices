@@ -1,0 +1,131 @@
+policy_id,decision,record_id,reason
+69,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+119,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+396,excluded,,"Old, ended or small programme (2012 scaling-up programme, closed state feed-in tariffs, Daintree microgrid, low-income trials, EnergyCard, remote reliability fund, fleet and ACT budget items, fuel label, waste export bans)"
+594,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+733,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+800,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+804,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+1363,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+1436,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+1635,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+1713,programme,AUS-SAFEGUARD-MECHANISM,
+1954,excluded,,"Old, ended or small programme (2012 scaling-up programme, closed state feed-in tariffs, Daintree microgrid, low-income trials, EnergyCard, remote reliability fund, fleet and ACT budget items, fuel label, waste export bans)"
+1969,programme,AUS-DRIVING-THE-NATION,
+2161,excluded,,"Old, ended or small programme (2012 scaling-up programme, closed state feed-in tariffs, Daintree microgrid, low-income trials, EnergyCard, remote reliability fund, fleet and ACT budget items, fuel label, waste export bans)"
+2387,programme,AUS-RET,
+2428,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+2561,programme,AUS-RET,
+2760,excluded,,"Old, ended or small programme (2012 scaling-up programme, closed state feed-in tariffs, Daintree microgrid, low-income trials, EnergyCard, remote reliability fund, fleet and ACT budget items, fuel label, waste export bans)"
+2761,excluded,,"Old, ended or small programme (2012 scaling-up programme, closed state feed-in tariffs, Daintree microgrid, low-income trials, EnergyCard, remote reliability fund, fleet and ACT budget items, fuel label, waste export bans)"
+2952,programme,AUS-ARENA-RDD,
+2956,programme,AUS-CEFC,
+2995,excluded,,"Old, ended or small programme (2012 scaling-up programme, closed state feed-in tariffs, Daintree microgrid, low-income trials, EnergyCard, remote reliability fund, fleet and ACT budget items, fuel label, waste export bans)"
+3319,programme,AUS-ARENA-RDD,
+3557,programme,AUS-ARENA-RDD,
+3558,programme,AUS-RET,
+4069,excluded,,"Old, ended or small programme (2012 scaling-up programme, closed state feed-in tariffs, Daintree microgrid, low-income trials, EnergyCard, remote reliability fund, fleet and ACT budget items, fuel label, waste export bans)"
+4086,excluded,,"Old, ended or small programme (2012 scaling-up programme, closed state feed-in tariffs, Daintree microgrid, low-income trials, EnergyCard, remote reliability fund, fleet and ACT budget items, fuel label, waste export bans)"
+4293,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+4462,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+4472,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+4513,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+4514,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+4778,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+4862,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+5055,excluded,,"Reporting rule or general petroleum, gas or mining regulation (safety, conduct, tenure)"
+5056,excluded,,"Reporting rule or general petroleum, gas or mining regulation (safety, conduct, tenure)"
+5060,excluded,,"Reporting rule or general petroleum, gas or mining regulation (safety, conduct, tenure)"
+5063,excluded,,"Reporting rule or general petroleum, gas or mining regulation (safety, conduct, tenure)"
+5069,excluded,,"Reporting rule or general petroleum, gas or mining regulation (safety, conduct, tenure)"
+5070,excluded,,"Reporting rule or general petroleum, gas or mining regulation (safety, conduct, tenure)"
+5072,excluded,,"Reporting rule or general petroleum, gas or mining regulation (safety, conduct, tenure)"
+5074,excluded,,"Reporting rule or general petroleum, gas or mining regulation (safety, conduct, tenure)"
+5082,excluded,,"Reporting rule or general petroleum, gas or mining regulation (safety, conduct, tenure)"
+5307,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+5393,excluded,,Carbon capture or coal R&D; not one of the 11 technologies
+5685,programme,AUS-STATE-RENEWABLE-AUCTIONS,
+5686,programme,AUS-HOME-BATTERIES,
+5687,programme,AUS-HOME-BATTERIES,
+5688,programme,AUS-STATE-RENEWABLE-AUCTIONS,
+5689,programme,AUS-SAFEGUARD-MECHANISM,
+5690,excluded,,"Old, ended or small programme (2012 scaling-up programme, closed state feed-in tariffs, Daintree microgrid, low-income trials, EnergyCard, remote reliability fund, fleet and ACT budget items, fuel label, waste export bans)"
+5693,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+5701,programme,AUS-STATE-H2,
+5702,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+5901,programme,AUS-CEFC,
+6002,programme,AUS-STATE-ENERGY-AGREEMENTS,
+6103,programme,AUS-DER-STANDARDS,
+6171,programme,AUS-CEFC,
+6308,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+6312,programme,AUS-STATE-ENERGY-AGREEMENTS,
+6345,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+6413,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+6552,programme,AUS-ARENA-RDD,
+6563,programme,AUS-ARENA-RDD,
+6573,programme,AUS-NEM-MARKET-RULES,
+6574,excluded,,"Old, ended or small programme (2012 scaling-up programme, closed state feed-in tariffs, Daintree microgrid, low-income trials, EnergyCard, remote reliability fund, fleet and ACT budget items, fuel label, waste export bans)"
+6576,excluded,,"Old, ended or small programme (2012 scaling-up programme, closed state feed-in tariffs, Daintree microgrid, low-income trials, EnergyCard, remote reliability fund, fleet and ACT budget items, fuel label, waste export bans)"
+6577,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+6578,programme,AUS-ENERGY-INFRASTRUCTURE-COMMISSIONER,
+6579,programme,AUS-STATE-ENERGY-AGREEMENTS,
+6584,programme,AUS-OFFSHORE-WIND-ACT,
+6701,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+6710,programme,AUS-HYDROGEN-HEADSTART,
+6748,programme,AUS-GAS-SUPPLY-INTERVENTIONS,
+6818,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+6965,excluded,,"Umbrella act, budget or package; its instruments are recorded separately (Future Made in Australia Act, Powering Australia, budgets)"
+6997,programme,AUS-KURRI-KURRI,
+7060,excluded,,"Old, ended or small programme (2012 scaling-up programme, closed state feed-in tariffs, Daintree microgrid, low-income trials, EnergyCard, remote reliability fund, fleet and ACT budget items, fuel label, waste export bans)"
+7697,excluded,,Carbon capture or coal R&D; not one of the 11 technologies
+7715,excluded,,"Reporting rule or general petroleum, gas or mining regulation (safety, conduct, tenure)"
+7736,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+7935,excluded,,"Umbrella act, budget or package; its instruments are recorded separately (Future Made in Australia Act, Powering Australia, budgets)"
+7936,programme,AUS-COMMUNITY-ENERGY,
+7937,programme,AUS-COMMUNITY-ENERGY,
+7938,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+7942,programme,AUS-EV-FBT-EXEMPTION,
+7943,programme,AUS-DRIVING-THE-NATION,
+8254,programme,AUS-CLEAN-ENERGY-WORKFORCE,
+8259,programme,AUS-CLEAN-ENERGY-WORKFORCE,
+8294,excluded,,"Reporting rule or general petroleum, gas or mining regulation (safety, conduct, tenure)"
+8298,excluded,,"Reporting rule or general petroleum, gas or mining regulation (safety, conduct, tenure)"
+8306,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8311,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+8377,programme,AUS-CRITICAL-MINERALS-GRANTS,
+8497,excluded,,"Energy-efficiency, building or appliance measure; demand-side, not a supply-chain or deployment instrument for these cells"
+8522,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8539,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8558,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8567,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8624,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8989,programme,AUS-NVES,
+9125,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9126,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9131,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9132,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9133,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9498,excluded,,"Umbrella act, budget or package; its instruments are recorded separately (Future Made in Australia Act, Powering Australia, budgets)"
+9501,programme,AUS-FMIA-INNOVATION-FUND,
+9895,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+10005,excluded,,"Tariff removal on batteries and panels; a liberalising measure, not support for the cell"
+10007,excluded,,"Tariff removal on batteries and panels; a liberalising measure, not support for the cell"
+10095,programme,AUS-CIS,
+10131,excluded,,"Old, ended or small programme (2012 scaling-up programme, closed state feed-in tariffs, Daintree microgrid, low-income trials, EnergyCard, remote reliability fund, fleet and ACT budget items, fuel label, waste export bans)"
+10193,programme,AUS-BATTERY-BREAKTHROUGH,
+10198,excluded,,"Umbrella act, budget or package; its instruments are recorded separately (Future Made in Australia Act, Powering Australia, budgets)"
+10605,programme,AUS-DRIVING-THE-NATION,
+11121,programme,AUS-FMIA-INNOVATION-FUND,
+11214,excluded,,"Strategy, plan or roadmap implemented through instruments recorded elsewhere"
+11222,programme,AUS-GUARANTEE-OF-ORIGIN,
+11382,programme,AUS-ARENA-RDD,
+11400,programme,AUS-DRIVING-THE-NATION,
+11536,programme,AUS-ARENA-RDD,
+11568,programme,AUS-GUARANTEE-OF-ORIGIN,
+11687,programme,AUS-STATE-H2,
+11688,programme,AUS-GUARANTEE-OF-ORIGIN,
+11701,programme,AUS-KURRI-KURRI,
+11709,programme,AUS-STATE-H2,
+12214,programme,AUS-STATE-H2,
+12217,programme,AUS-HYDROGEN-HEADSTART,
+12454,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"

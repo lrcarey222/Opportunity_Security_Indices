@@ -1,0 +1,22 @@
+design_id,label,evidence_class,can_support_causal_claim,establishes,note
+rct,Randomized controlled trial,experimental,TRUE,observed causal effect in the trial population,
+regression_discontinuity,Regression discontinuity,quasi_experimental,TRUE,local causal effect at the threshold,
+difference_in_differences,Difference-in-differences,quasi_experimental,TRUE,average effect on the treated under parallel trends,
+event_study,Event study,quasi_experimental,TRUE,dynamic effect around a dated shock under no-anticipation assumptions,
+instrumental_variables,Instrumental variables,quasi_experimental,TRUE,local average effect for compliers under exclusion,
+synthetic_control,Synthetic control,quasi_experimental,TRUE,effect on one treated unit relative to a weighted donor pool,
+natural_experiment,Natural experiment (other),quasi_experimental,TRUE,effect of an as-good-as-random shock,
+structural_model,Structural econometric model,structural,TRUE,counterfactual effects conditional on the estimated model,"Causal only within the model: record identification and functional-form assumptions."
+calibrated_model,Calibrated economic model,model,FALSE,quantitative implications of a mechanism under calibrated parameters,
+general_equilibrium_model,General equilibrium model,model,FALSE,economy-wide implications under model assumptions,"May be estimated (quantitative trade models); set structural_model as well when parameters are estimated from data."
+engineering_economic_model,Engineering-economic model,model,FALSE,cost or performance decomposition under engineering assumptions,
+project_finance_model,Project finance model,model,FALSE,project-level financial returns under stated assumptions,
+observational_regression,Observational regression (panel or cross-section),observational,FALSE,conditional association,"Can support a causal claim only with a credible identification strategy, recorded as a second design."
+historical_comparative,Historical comparative study,qualitative,FALSE,comparative historical patterns,
+institutional_case_study,Institutional case study,qualitative,FALSE,implementation mechanisms in one or a few settings,
+descriptive_statistics,Descriptive statistical analysis,observational,FALSE,patterns and magnitudes without a counterfactual,
+qualitative,Qualitative research (interviews / process tracing),qualitative,FALSE,mechanisms and perceptions,
+theoretical,Theoretical research,theory,FALSE,a mechanism under stated assumptions; no observed effect,
+literature_review,Literature review,synthesis,FALSE,the state of a literature as judged by the authors,
+meta_analysis,Meta-analysis,synthesis,FALSE,pooled estimate across studies,"Inherits the credibility of the pooled studies; check estimand comparability."
+government_audit_evaluation,Government audit or programme evaluation,evaluation,FALSE,programme delivery and outcomes as assessed by an auditor or evaluator,"Causal only if the evaluation uses one of the quasi-experimental designs; record that design too."

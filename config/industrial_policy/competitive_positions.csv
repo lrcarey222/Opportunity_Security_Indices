@@ -1,0 +1,6 @@
+position_id,order,label,description,derivation
+leader,1,Leader,At or near the global frontier on scale and competitiveness.,Blended ratio to the cell leader >= 0.85 (mean of the competitive-position score ratio and the world export share ratio).
+contender,2,Contender,Close behind the leader and holding ground.,Blended ratio 0.60-0.85 and trade momentum not losing (>= 0.25).
+lagging,3,Lagging,"An established industry behind the frontier on cost or scale, or losing share.","Blended ratio 0.30-0.60, or a contender with trade momentum < 0.25."
+absent,4,Absent or marginal,Little or no domestic production; entry would be close to first-of-a-kind for the country.,Blended ratio < 0.30.
+declining,5,Declining,A managed exit: the cell's maturity is transition.,Context maturity = transition.

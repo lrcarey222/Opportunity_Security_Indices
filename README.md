@@ -143,6 +143,14 @@ Not part of the Explorer: the separate *Draw the Fence* site (`dashboard/fence/`
 technology x stage cards from the posture bundle (`scripts/41_export_fantasy_draft_cards.R`, re-run after
 `scripts/91`). The main repository's GitHub Pages site serves it.
 
+**Sub-national module** (`subnational/`, Python): the *AIZ Landscape Assessment* ranks places within a country as
+candidate AIZs. It includes the US national pilot (1,366 candidate regions screened, 479 shortlisted, 67 in
+Tier 1, with researched profiles) and a Europe Phase 1 prototype for eight EU countries (1,095 candidates built
+from functional urban areas). A technology x stage layer (`scripts/sector_fit.py`, batteries first) labels each
+US candidate for each supply-chain stage, linking OSI's nodes to local clusters. Data stays outside git
+(`AIZ_DATA_ROOT`). It is not yet wired into the Explorer.
+See [subnational/README.md](subnational/README.md).
+
 ## Data
 
 Every raw input, with its vintage, cadence and licence, is listed in [docs/sources.md](docs/sources.md) (generated
@@ -190,7 +198,10 @@ Script numbers 36, 41 and 95 are each used twice; the file names tell them apart
 (legacy index bundle), `86` (engine fixtures), `87` (sector), `88` (country), `84` (AIB), `93` (development
 partnerships), then `scripts/92 --iso3 <ISO3>` for each brief and `scripts/34`-`36` for the memos. The agreements
 bundle comes from `scripts/41_ingest_agreements.R` -> `42` -> `43`
-([docs/partnership_agreements.md](docs/partnership_agreements.md)). After any bundle changes, rebuild the review
+([docs/partnership_agreements.md](docs/partnership_agreements.md)). The Industrial Policy Strength prototype
+(`/lab/policy-strength`, no tab) comes from `scripts/44_build_industrial_policy_strength.R --set us_pilot`
+([docs/industrial-policy-strength-methodology.md](docs/industrial-policy-strength-methodology.md); US pilot
+records, not yet expert-reviewed). After any bundle changes, rebuild the review
 release (`node scripts/review/build-review-data.mjs`, then `node scripts/review/run-bundle-qc.mjs`, both from
 `dashboard/`). Commit the R code before
 exporting: each manifest records `created` and `git_commit`, and the posture and AIB stamps add `-dirty` when
@@ -242,6 +253,7 @@ dashboard/    the Explorer (React, Vite, TypeScript); fence/ is Draw the Fence
 qc/results/   tracked QC outputs of the current review release
 outputs/      tracked side-project outputs (trade-fence explainer charts)
 fantasy-draft/ the Fantasy Draft game (static site + Firebase)
+subnational/  the sub-national AIZ Landscape Assessment (Python; US pilot + eu/ prototype)
 tests/        testthat suite
 ```
 

@@ -1,0 +1,130 @@
+policy_id,decision,record_id,reason
+374,excluded,,"Old or superseded directive or guideline (2008 state-aid guidelines, 2009 RED, 2008 liberalisation, biofuels proposals)"
+958,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+1030,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+1398,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+1769,excluded,,Connecting Europe Facility streams for transport and digital; old CEF transport projects
+2024,excluded,,"Old or superseded directive or guideline (2008 state-aid guidelines, 2009 RED, 2008 liberalisation, biofuels proposals)"
+2512,excluded,,"Research infrastructure, skills network or technology platform without a cell instrument (ITER, JRC, ERIC, RES-SKILL, technology platforms, EIT InnoEnergy, masters programmes)"
+2579,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+2582,excluded,,"Research infrastructure, skills network or technology platform without a cell instrument (ITER, JRC, ERIC, RES-SKILL, technology platforms, EIT InnoEnergy, masters programmes)"
+2583,excluded,,"Old or superseded directive or guideline (2008 state-aid guidelines, 2009 RED, 2008 liberalisation, biofuels proposals)"
+2615,excluded,,"Research infrastructure, skills network or technology platform without a cell instrument (ITER, JRC, ERIC, RES-SKILL, technology platforms, EIT InnoEnergy, masters programmes)"
+2666,excluded,,"Old or superseded directive or guideline (2008 state-aid guidelines, 2009 RED, 2008 liberalisation, biofuels proposals)"
+2667,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+2668,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+4479,excluded,,"Energy-efficiency, ecodesign or labelling measure; not a supply-chain or deployment instrument for these cells"
+4483,excluded,,"Energy-efficiency, ecodesign or labelling measure; not a supply-chain or deployment instrument for these cells"
+4890,excluded,,"Energy-efficiency, ecodesign or labelling measure; not a supply-chain or deployment instrument for these cells"
+4898,excluded,,"Energy-efficiency, ecodesign or labelling measure; not a supply-chain or deployment instrument for these cells"
+5012,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+5221,programme,EU-IPCEI,
+5406,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+5407,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+5417,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+5418,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+5425,programme,EU-INNOVATION-FUND,
+5449,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+5985,excluded,,Carbon capture and storage; not one of the 11 technologies
+5986,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+5989,excluded,,"Umbrella fund or framework whose instruments are national (RRF, CISAF state-aid framework) or not available to France and Germany (Modernisation Fund)"
+6041,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+6063,excluded,,"Umbrella fund or framework whose instruments are national (RRF, CISAF state-aid framework) or not available to France and Germany (Modernisation Fund)"
+6109,excluded,,"Research infrastructure, skills network or technology platform without a cell instrument (ITER, JRC, ERIC, RES-SKILL, technology platforms, EIT InnoEnergy, masters programmes)"
+6240,excluded,,"Horizontal rule not specific to these cells (critical entities, dual-use exports, taxonomy, energy communities, waste framework, industrial emissions, environmental assessment, energy taxation)"
+6315,programme,EU-EIB-CLEAN-ENERGY,
+6329,excluded,,Connecting Europe Facility streams for transport and digital; old CEF transport projects
+6331,excluded,,Connecting Europe Facility streams for transport and digital; old CEF transport projects
+6368,excluded,,"Horizontal rule not specific to these cells (critical entities, dual-use exports, taxonomy, energy communities, waste framework, industrial emissions, environmental assessment, energy taxation)"
+6513,programme,EU-ELECTRICITY-MARKET-DESIGN,
+6633,programme,EU-HYDROGEN-GAS-PACKAGE,
+6682,programme,EU-INNOVATION-FUND,
+6743,programme,EU-CEF-ENERGY,
+7052,programme,EU-HORIZON-BATTERY-RDD,
+7058,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+7087,excluded,,"Research infrastructure, skills network or technology platform without a cell instrument (ITER, JRC, ERIC, RES-SKILL, technology platforms, EIT InnoEnergy, masters programmes)"
+7197,programme,EU-HORIZON-BATTERY-RDD,
+7198,programme,EU-BATTERY-REGULATION,
+7199,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+7200,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+7201,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+7348,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+7635,programme,EU-BATTERY-REGULATION,
+7767,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+7829,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+8116,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8119,excluded,,"Horizontal rule not specific to these cells (critical entities, dual-use exports, taxonomy, energy communities, waste framework, industrial emissions, environmental assessment, energy taxation)"
+8141,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+8216,excluded,,"Horizontal rule not specific to these cells (critical entities, dual-use exports, taxonomy, energy communities, waste framework, industrial emissions, environmental assessment, energy taxation)"
+8219,excluded,,"Energy-efficiency, ecodesign or labelling measure; not a supply-chain or deployment instrument for these cells"
+8245,excluded,,"Research infrastructure, skills network or technology platform without a cell instrument (ITER, JRC, ERIC, RES-SKILL, technology platforms, EIT InnoEnergy, masters programmes)"
+8257,excluded,,"Research infrastructure, skills network or technology platform without a cell instrument (ITER, JRC, ERIC, RES-SKILL, technology platforms, EIT InnoEnergy, masters programmes)"
+8263,excluded,,"Research infrastructure, skills network or technology platform without a cell instrument (ITER, JRC, ERIC, RES-SKILL, technology platforms, EIT InnoEnergy, masters programmes)"
+8478,programme,EU-METHANE-REGULATION,
+8522,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+8564,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9318,excluded,,"Horizontal rule not specific to these cells (critical entities, dual-use exports, taxonomy, energy communities, waste framework, industrial emissions, environmental assessment, energy taxation)"
+9319,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9321,programme,EU-NZIA-PERMITTING,
+9332,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9348,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9602,excluded,,"Horizontal rule not specific to these cells (critical entities, dual-use exports, taxonomy, energy communities, waste framework, industrial emissions, environmental assessment, energy taxation)"
+9887,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9888,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9889,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9899,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9900,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9901,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9902,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9903,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9904,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9905,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9906,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9907,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9908,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9909,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9910,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9911,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9912,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9913,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9914,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9915,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9916,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9917,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9918,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9919,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9920,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9921,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9922,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+9923,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+10017,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+10129,excluded,,"Horizontal rule not specific to these cells (critical entities, dual-use exports, taxonomy, energy communities, waste framework, industrial emissions, environmental assessment, energy taxation)"
+10145,excluded,,"Energy-efficiency, ecodesign or labelling measure; not a supply-chain or deployment instrument for these cells"
+10179,programme,EU-WEEE,
+10245,programme,EU-OIL-STOCKS,
+10246,programme,EU-GAS-SECURITY,
+10282,excluded,,"Strategy, plan, communication or roadmap implemented through instruments recorded elsewhere"
+10504,programme,EU-UK-EV-ROO,
+10701,programme,EU-RED-III,
+11108,programme,EU-CRMA,
+11116,programme,EU-BATTERY-REGULATION,
+11135,excluded,,"Horizontal rule not specific to these cells (critical entities, dual-use exports, taxonomy, energy communities, waste framework, industrial emissions, environmental assessment, energy taxation)"
+11347,programme,EU-AFIR,
+11377,programme,EU-HORIZON-BATTERY-RDD,
+11405,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+11420,programme,EU-EIB-CLEAN-ENERGY,
+11427,programme,EU-HYDROGEN-BANK,
+11438,programme,EU-EIB-CLEAN-ENERGY,
+11453,excluded,,"Research infrastructure, skills network or technology platform without a cell instrument (ITER, JRC, ERIC, RES-SKILL, technology platforms, EIT InnoEnergy, masters programmes)"
+11454,excluded,,"Research infrastructure, skills network or technology platform without a cell instrument (ITER, JRC, ERIC, RES-SKILL, technology platforms, EIT InnoEnergy, masters programmes)"
+11602,programme,EU-RED-III,
+11603,programme,EU-RED-III,
+11604,programme,EU-RED-III,
+11624,excluded,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+11634,programme,EU-HYDROGEN-GAS-PACKAGE,
+11636,programme,EU-IPCEI,
+11640,programme,EU-RED-III,
+11646,excluded,,"Horizontal rule not specific to these cells (critical entities, dual-use exports, taxonomy, energy communities, waste framework, industrial emissions, environmental assessment, energy taxation)"
+11732,programme,EU-AFIR,
+12010,excluded,,"Umbrella fund or framework whose instruments are national (RRF, CISAF state-aid framework) or not available to France and Germany (Modernisation Fund)"
+12080,programme,EU-HYDROGEN-BANK,

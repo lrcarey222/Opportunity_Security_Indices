@@ -1,0 +1,2 @@
+"intervention_id","capability_id","min_trusted_share","note"
+"GRA_TARIFF","SYN_GRA",0.4,"restrict adversary graphite only once trusted supply covers 40% of demand"

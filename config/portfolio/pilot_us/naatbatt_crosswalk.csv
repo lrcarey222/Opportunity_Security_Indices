@@ -1,0 +1,100 @@
+plant_id,naat_id,role,match_note
+C01,4106,location,NAAT has only one Sparks row (Tesla/Panasonic 10 GWh UC); Panasonic's operating Gigafactory Nevada lines are missing from NAAT
+C02,4106,secondary,Same Sparks row; NAAT 10 GWh vs GCIM 60 GWh expansion
+C03,4106,location,No LFP row in NAAT for Sparks
+C04,4107,primary,NAAT 10 GWh NCA (QC 2023/2025) vs GCIM 100 GWh; keep GCIM
+C05,4110,primary,
+C06,4109,primary,
+C07,4060,primary,
+C08,4063,primary,
+C08,4064,secondary,Holland expansion row
+C09,4062,primary,
+C10,4061,primary,
+C11,4050,primary,
+C12,4095,primary,
+C12,4096,secondary,Second Commerce plant
+C13,4053,primary,
+C14,4052,primary,NAAT city Savannah is the Metaplant proxy for Ellabell
+C15,4041,primary,Glendale; NAAT has one Ford Energy row for both Kentucky plants
+C16,4041,location,Same Glendale row
+C17,4040,primary,
+C18,4042,primary,
+C19,4108,primary,
+C20,4083,primary,NAAT 5 GWh vs filings 32 GWh; keep model
+C21,4098,primary,StarPlus 1
+C22,4099,primary,StarPlus 2
+C23,4047,primary,
+C24,,none,No AESC Smyrna row in NAAT
+C25,4008,primary,
+C26,4007,primary,
+C27,4048,primary,NAAT shows Manteno as Planned 40 GWh; model has 10 GWh operating
+C28,4012,primary,
+C29,4101,primary,
+C30,4059,primary,NAAT site Buckeye vs model Coolidge (relocated project)
+C31,4046,primary,
+C32,4082,primary,
+C33,4049,primary,
+M01,2075,primary,
+M02,2137,primary,NAAT 30 kt vs GCIM 100 kt; both estimates
+M03,6103,primary,Recycling sheet; status is facility-level and capacity is not CAM output
+M04,6107,primary,Recycling sheet; status is facility-level and capacity is not CAM output
+M05,2032,primary,
+M06,2030,primary,Battle Creek rows 2029-2031 are 2022-stale
+M07,2025,location,Hopkinsville CAM plan cancelled; pCAM row shared with P01
+M08,2067,primary,
+M09,3057,location,NAAT lists the Denver NC firm as a separator maker only
+M10,,none,Unidentified GCIM projects
+P01,2025,primary,
+P01,6015,secondary,Recycling-sheet Hopkinsville row disagrees (under construction)
+A01,2134,primary,NAAT status 'Under construction' is 2022-stale
+A02,2099,primary,Novonix rows 2098 and 2099 map together to A02
+A02,2098,secondary,
+A03,2100,primary,
+A04,2008,primary,Alabama Graphite Products (Westwater) Kellyton
+A05,2061,primary,
+A06,2018,primary,
+A07,2050,primary,NAAT city Wilmington vs model Leland
+A08,2062,primary,NAAT city Warren vs model Conneaut; site needs a check
+L01,1003,primary,NAAT unit label 'contained Li' is wrong; ~5 kt Li2CO3
+L02,2023,primary,
+L03,2026,primary,
+L04,2136,primary,NAAT capacity in GWh-equivalent; not convertible
+L05,2079,primary,Capacity field 5,640 t Li; Notes say 40 kt Li2CO3
+L05,1041,secondary,Raw-materials duplicate
+L06,1080,primary,
+L07,1036,primary,
+L07,2069,secondary,
+L08,2009,primary,
+L09,2104,primary,
+L09,2105,secondary,Tennessee leg (cancelled)
+L10,1012,primary,
+L11,2014,primary,
+L12,1020,primary,
+L13,,none,Not in NAAT
+L14,2129,primary,
+L15,6109,primary,NAAT site Noblesville vs model Marion
+L16,1006,secondary,Anson Paradox (one of several small projects)
+L17,2072,primary,Lanxess/Standard Lithium rows 2072-2074 are three plants
+L17,2073,secondary,
+L17,2074,secondary,
+C21b,4098,primary,StarPlus 1 LFP ESS lines (split from C21 2026-12-13)
+C34,4037,primary,
+C35,4010,primary,
+C36,4044,primary,
+C37,4074,primary,
+M11,2071,primary,
+M12,2002,primary,6K Jackson LFP row; NMC row 2003 is the same plant
+M12,2003,secondary,
+M13,2153,primary,Wildcat rows 2153-2156 are one project
+A09,2036,primary,
+L18,2052,primary,
+L18,1021,secondary,Raw-materials duplicate
+L19,2128,primary,NAAT 100 kt is wrong; PEA 70 kt
+L20,2160,primary,
+L21,2162,primary,
+L22,2163,primary,
+L23,2042,primary,2043 and 1016 duplicate this plant
+L23,2043,secondary,
+L23,1016,secondary,
+L24,2077,primary,
+L24,1040,secondary,

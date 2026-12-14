@@ -5,7 +5,7 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 ## Japan
 
-4 Secure . 6 Preserve . 8 Catch Up . 4 Partner . 5 Accelerate . 21 Watch (18 not assessed)
+5 Secure . 4 Preserve . 9 Catch Up . 4 Partner . 5 Accelerate . 21 Watch (18 not assessed)
 
 **Secure**
 
@@ -16,19 +16,19 @@ the six choices with counts, and up to three clear examples of each with the rea
 **Compete . Preserve**
 
 - grid components (Electric Grid, Components): a high strategic industrial value (0.64; market 0.46, commons 0.83, option 0.00) and a top-quarter position among contenders (0.84): Preserve and extend it. [delivery domestic; policy aligned; confidence moderate]
-- battery cells and packs (Batteries, Assembly): a high strategic industrial value (0.86; market 0.85, commons 1.00, option 0.50) and a top-quarter position among contenders (0.76): Preserve and extend it. [delivery domestic; policy aligned; confidence moderate]
 - reactors and steam generators (Nuclear, Assembly): a high strategic industrial value (0.76; market 0.49, commons 1.00, option 0.38) and a top-quarter position among contenders (0.83): Preserve and extend it. [delivery domestic; policy under prioritized; confidence moderate]
+- EV drivetrain components (Electric Vehicles, Components): a high strategic industrial value (0.72; market 0.65, commons 1.00, option 0.00) and a top-quarter position among contenders (0.79): Preserve and extend it. [delivery domestic; policy mixed; confidence low]
 
 **Compete . Catch Up**
 
 - uranium conversion and enrichment (Nuclear, Refining): a high strategic industrial value (0.65; market 0.51, commons 0.83, option 0.00), a position below the top quarter (0.20) and a credible pathway (capability anchor: adjacent stage share; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery mixed; policy mixed; confidence high]
-- battery materials refining (Batteries, Refining): a high strategic industrial value (0.65; market 0.66, commons 0.67, option 0.00), a position below the top quarter (0.19) and a credible pathway (capability anchor: direct supply share, direct export share, adjacent stage share; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery domestic; policy aligned; confidence moderate]
+- battery cells and packs (Batteries, Assembly): a high strategic industrial value (0.86; market 0.85, commons 1.00, option 0.50), a position below the top quarter (0.50) and a credible pathway (capability anchor: direct supply share, direct export share, operating capacity, adjacent stage share; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery mixed; policy aligned; confidence high]
 - wind turbines (Wind, Assembly): a high strategic industrial value (0.68; market 0.66, commons 0.83, option 0.00), a position below the top quarter (0.44) and a credible pathway (capability anchor: direct supply share, direct export share, adjacent stage share; corroborated by feasibility, learning): Catch Up. [delivery mixed; policy under prioritized; confidence high]
 
 **Compete . Partner**
 
-- battery mineral mining (Batteries, Extraction): High supply-chain need (0.99) and a strategic industrial value held below the threshold (0.58: the market prize alone; market 0.73, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
 - EV mineral mining (Electric Vehicles, Extraction): High supply-chain need (0.99) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.76, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
+- battery mineral mining (Batteries, Extraction): High supply-chain need (0.99) and a strategic industrial value held below the threshold (0.58: the market prize alone; market 0.73, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
 - coal-plant components (Coal, Components): High supply-chain need (0.71) and a low strategic industrial value (0.60; market 0.43, commons 0.67, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery allied; partner USA; AIB covered; policy aligned; confidence low]
 
 **Deploy . Accelerate**
@@ -45,29 +45,30 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 ## United States
 
-1 Secure . 14 Preserve . 3 Catch Up . 4 Partner . 2 Accelerate . 24 Watch (18 not assessed)
+2 Secure . 15 Preserve . 3 Catch Up . 3 Partner . 2 Accelerate . 23 Watch (18 not assessed)
 
 **Secure**
 
-- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner JPN; AIB covered; policy mixed; confidence moderate]
+- battery materials refining (Batteries, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner KOR; AIB gap; policy mixed; confidence moderate]
+- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner JPN; AIB gap; policy mixed; confidence moderate]
 
 **Compete . Preserve**
 
 - EV and charger manufacturing (Electric Vehicles, Assembly): a high strategic industrial value (0.74; market 0.74, commons 1.00, option 0.00) and a top-quarter position among contenders (0.95): Preserve and extend it. [delivery domestic; policy aligned; confidence high]
 - battery components (Batteries, Components): a high strategic industrial value (0.66; market 0.89, commons 0.50, option 0.00) and a top-quarter position among contenders (0.92): Preserve and extend it. [delivery domestic; policy mixed; confidence high]
-- gas-turbine and drilling components (Gas, Components): a high strategic industrial value (0.63; market 0.56, commons 0.67, option 0.00) and a top-quarter position among contenders (0.88): Preserve and extend it. [delivery domestic; policy aligned; confidence moderate]
+- oil refining (Oil, Refining): a high strategic industrial value (0.57; market 0.54, commons 0.50, option 0.00) that counts as high: it is within 0.05 of the bar and the economy is Preserve downstream, in Final Assembly & Equipment and a top-quarter position among contenders (0.86): Preserve and extend it. [delivery domestic; policy under prioritized; confidence moderate]
 
 **Compete . Catch Up**
 
-- battery materials refining (Batteries, Refining): a high strategic industrial value (0.67; market 0.78, commons 0.67, option 0.00), a position below the top quarter (0.31) and a credible pathway (capability anchor: direct supply share, direct export share, operating capacity, committed pipeline, adjacent stage share; corroborated by feasibility, adjacent stage relative, learning, announced pipeline): Catch Up. [delivery domestic; policy mixed; confidence high]
 - uranium conversion and enrichment (Nuclear, Refining): a high strategic industrial value (0.64; market 0.46, commons 0.83, option 0.00), a position below the top quarter (0.50) and a credible pathway (capability anchor: direct export share, adjacent stage share; corroborated by feasibility, learning): Catch Up. [delivery mixed; policy aligned; confidence moderate]
+- rare-earth and wind materials refining (Wind, Refining): a high strategic industrial value (0.59; market 0.58, commons 0.50, option 0.00) that counts as high: it is within 0.05 of the bar and the economy is Preserve downstream, in Component Manufacturing, a position below the top quarter (0.50) and a credible pathway (capability anchor: direct supply share, direct export share, adjacent stage share; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery domestic; policy mixed; confidence moderate]
 - battery recycling (Batteries, Recovery): a high strategic industrial value (0.67; market 0.94, commons 0.50, option 0.00), Competitive Position not measured and a credible pathway (capability anchor: direct export share; corroborated by feasibility, learning): Catch Up. [delivery domestic; policy under prioritized; confidence moderate]
 
 **Compete . Partner**
 
 - battery mineral mining (Batteries, Extraction): High supply-chain need (0.81) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.83, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
-- rare-earth and wind materials refining (Wind, Refining): High supply-chain need (0.94) and a low strategic industrial value (0.59; market 0.58, commons 0.50, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner DEU; AIB gap; policy misaligned; confidence moderate]
 - waste-oil recovery (Oil, Recovery): High supply-chain need (0.89) and a strategic industrial value held below the threshold (0.31: the market prize alone; market 0.56, commons 0.00, option 0.00), with Competitive Position not measured: a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; AIB gap; policy aligned; confidence low]
+- EV mineral mining (Electric Vehicles, Extraction): High supply-chain need (0.81) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.80, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
 
 **Deploy . Accelerate**
 
@@ -87,7 +88,7 @@ the six choices with counts, and up to three clear examples of each with the rea
 **Secure**
 
 - oil production (Oil, Extraction): An acute vulnerability (systemic resilience): Secure, whatever the prize. [rationale systemic resilience; delivery diversified global; partner CAN; AIB gap; policy under prioritized; confidence high]
-- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner JPN; AIB covered; policy under prioritized; confidence moderate]
+- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner JPN; AIB gap; policy under prioritized; confidence moderate]
 - gas production (Gas, Extraction): An acute vulnerability (systemic resilience): Secure, whatever the prize. [rationale systemic resilience; delivery allied; partner USA; AIB covered; policy under prioritized; confidence moderate]
 
 **Compete . Preserve**
@@ -98,14 +99,14 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 **Compete . Catch Up**
 
-- battery materials refining (Batteries, Refining): a high strategic industrial value (0.67; market 0.76, commons 0.67, option 0.00), a position below the top quarter (0.06) and a credible pathway (capability anchor: direct supply share, direct export share, operating capacity, committed pipeline; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery domestic; policy aligned; confidence high]
 - gas turbines and LNG plant (Gas, Assembly): a high strategic industrial value (0.63; market 0.59, commons 0.67, option 0.00), a position below the top quarter (0.35) and a credible pathway (capability anchor: direct supply share, direct export share, adjacent stage share; corroborated by feasibility, learning): Catch Up. [delivery mixed; policy aligned; confidence moderate]
+- battery materials refining (Batteries, Refining): a high strategic industrial value (0.67; market 0.76, commons 0.67, option 0.00), a position below the top quarter (0.19) and a credible pathway (capability anchor: direct supply share, direct export share, operating capacity, committed pipeline; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery domestic; policy aligned; confidence high]
 - rare-earth and wind materials refining (Wind, Refining): a high strategic industrial value (0.61; market 0.66, commons 0.50, option 0.00), a position below the top quarter (0.00) and a credible pathway (capability anchor: direct export share, adjacent stage share; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery domestic; policy under prioritized; confidence moderate]
 
 **Compete . Partner**
 
-- battery mineral mining (Batteries, Extraction): High supply-chain need (0.87) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.80, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner CAN; AIB covered; policy aligned; confidence moderate]
-- EV mineral mining (Electric Vehicles, Extraction): High supply-chain need (0.87) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.86, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner CAN; AIB covered; policy aligned; confidence moderate]
+- EV mineral mining (Electric Vehicles, Extraction): High supply-chain need (0.85) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.86, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner CAN; AIB covered; policy aligned; confidence moderate]
+- battery mineral mining (Batteries, Extraction): High supply-chain need (0.85) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.80, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner CAN; AIB covered; policy aligned; confidence moderate]
 - waste-oil recovery (Oil, Recovery): High supply-chain need (0.85) and a strategic industrial value held below the threshold (0.07: the market prize alone; market 0.14, commons 0.00, option 0.00), with Competitive Position not measured: a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; AIB gap; policy aligned; confidence low]
 
 **Deploy . Accelerate**
@@ -122,13 +123,13 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 ## South Korea
 
-5 Secure . 9 Preserve . 9 Catch Up . 4 Partner . 6 Accelerate . 15 Watch (18 not assessed)
+6 Secure . 8 Preserve . 10 Catch Up . 3 Partner . 6 Accelerate . 15 Watch (18 not assessed)
 
 **Secure**
 
 - coal mining (Coal, Extraction): An acute vulnerability (systemic resilience): Secure, whatever the prize. [rationale systemic resilience; delivery allied; partner USA; AIB covered; policy mixed; confidence moderate]
 - oil production (Oil, Extraction): An acute vulnerability (systemic resilience): Secure, whatever the prize. [rationale systemic resilience; delivery diversified global; partner CAN; AIB gap; policy mixed; confidence high]
-- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner USA; AIB covered; policy under prioritized; confidence moderate]
+- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner USA; AIB gap; policy under prioritized; confidence moderate]
 
 **Compete . Preserve**
 
@@ -138,14 +139,14 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 **Compete . Catch Up**
 
-- battery materials refining (Batteries, Refining): a high strategic industrial value (0.64; market 0.63, commons 0.67, option 0.00), a position below the top quarter (0.00) and a credible pathway (capability anchor: direct export share, adjacent stage share; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery domestic; policy under prioritized; confidence moderate]
+- rare-earth and wind materials refining (Wind, Refining): a high strategic industrial value (0.59; market 0.57, commons 0.50, option 0.00) that counts as high: it is within 0.05 of the bar and the economy is Catch Up downstream, in Component Manufacturing, a position below the top quarter (0.00) and a credible pathway (capability anchor: direct export share; corroborated by feasibility, learning): Catch Up. [delivery domestic; policy under prioritized; confidence moderate]
 - gas-turbine and drilling components (Gas, Components): a high strategic industrial value (0.64; market 0.61, commons 0.67, option 0.00), a position below the top quarter (0.16) and a credible pathway (capability anchor: direct supply share, direct export share, adjacent stage share; corroborated by feasibility, learning): Catch Up. [delivery mixed; policy aligned; confidence moderate]
 - drilling rigs, tankers and oil equipment (Oil, Assembly): a high strategic industrial value (0.60; market 0.43, commons 0.67, option 0.00), a position below the top quarter (0.51) and a credible pathway (capability anchor: direct supply share, direct export share; corroborated by feasibility, learning): Catch Up. [delivery mixed; policy aligned; confidence moderate]
 
 **Compete . Partner**
 
-- battery mineral mining (Batteries, Extraction): High supply-chain need (1.00) and a strategic industrial value held below the threshold (0.58: the market prize alone; market 0.73, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner USA; AIB covered; policy aligned; confidence moderate]
 - EV mineral mining (Electric Vehicles, Extraction): High supply-chain need (1.00) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.76, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner USA; AIB covered; policy aligned; confidence moderate]
+- battery mineral mining (Batteries, Extraction): High supply-chain need (1.00) and a strategic industrial value held below the threshold (0.58: the market prize alone; market 0.73, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner USA; AIB covered; policy aligned; confidence moderate]
 - drilling and pump components (Oil, Components): High supply-chain need (0.72) and a strategic industrial value held below the threshold (0.42: the market prize alone; market 0.43, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery allied; partner USA; AIB covered; policy aligned; confidence moderate]
 
 **Deploy . Accelerate**
@@ -162,28 +163,28 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 ## India
 
-1 Secure . 11 Preserve . 7 Catch Up . 4 Partner . 9 Accelerate . 16 Watch (18 not assessed)
+1 Secure . 9 Preserve . 8 Catch Up . 4 Partner . 9 Accelerate . 17 Watch (18 not assessed)
 
 **Secure**
 
-- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner MMR; AIB covered; policy under prioritized; confidence moderate]
+- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner MMR; AIB gap; policy under prioritized; confidence moderate]
 
 **Compete . Preserve**
 
 - wind turbines (Wind, Assembly): a high strategic industrial value (0.71; market 0.77, commons 0.83, option 0.00) and a top-quarter position among contenders (0.96): Preserve and extend it. [delivery domestic; policy aligned; confidence high]
-- drilling rigs, tankers and oil equipment (Oil, Assembly): a high strategic industrial value (0.62; market 0.53, commons 0.67, option 0.00) and a top-quarter position among contenders (0.75): Preserve and extend it. [delivery domestic; policy aligned; confidence low]
 - PV modules and inverters (Solar, Assembly): a high strategic industrial value (0.66; market 0.88, commons 0.50, option 0.00) and a top-quarter position among contenders (0.93): Preserve and extend it. [delivery domestic; policy aligned; confidence moderate]
+- wafers and PV cells (Solar, Components): High supply-chain need (0.85), a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.88, commons 0.00, option 0.38), but a top-quarter position (0.95 among contenders): Preserve, flagged for review rather than handed to partners. [delivery domestic; policy mixed; confidence moderate]
 
 **Compete . Catch Up**
 
 - battery materials refining (Batteries, Refining): a high strategic industrial value (0.64; market 0.63, commons 0.67, option 0.00), a position below the top quarter (0.00) and a credible pathway (capability anchor: direct export share; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery domestic; policy aligned; confidence moderate]
 - rare-earth and wind materials refining (Wind, Refining): a high strategic industrial value (0.60; market 0.62, commons 0.50, option 0.00), a position below the top quarter (0.00) and a credible pathway (capability anchor: direct export share; corroborated by feasibility, adjacent stage relative, learning): Catch Up. [delivery domestic; policy under prioritized; confidence moderate]
-- battery cells and packs (Batteries, Assembly): a high strategic industrial value (0.86; market 0.85, commons 1.00, option 0.50), a top-quarter score (0.79) without a contender share and a credible pathway (capability anchor: committed pipeline; corroborated by feasibility, adjacent stage relative, learning, announced pipeline): Catch Up. [delivery mixed; policy mixed; confidence high]
+- battery cells and packs (Batteries, Assembly): a high strategic industrial value (0.86; market 0.85, commons 1.00, option 0.50), a position below the top quarter (0.58) and a credible pathway (capability anchor: committed pipeline; corroborated by feasibility, adjacent stage relative, learning, announced pipeline): Catch Up. [delivery mixed; policy mixed; confidence high]
 
 **Compete . Partner**
 
-- battery mineral mining (Batteries, Extraction): High supply-chain need (0.92) and a strategic industrial value held below the threshold (0.58: the market prize alone; market 0.73, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
-- EV mineral mining (Electric Vehicles, Extraction): High supply-chain need (0.92) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.76, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
+- battery mineral mining (Batteries, Extraction): High supply-chain need (0.91) and a strategic industrial value held below the threshold (0.58: the market prize alone; market 0.73, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
+- EV mineral mining (Electric Vehicles, Extraction): High supply-chain need (0.91) and a strategic industrial value held below the threshold (0.59: the market prize alone; market 0.76, commons 0.33, option 0.00): a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; partner AUS; AIB covered; policy aligned; confidence moderate]
 - waste-oil recovery (Oil, Recovery): High supply-chain need (0.96) and a strategic industrial value held below the threshold (0.30: the market prize alone; market 0.55, commons 0.00, option 0.00), with Competitive Position not measured: a security problem without a domestic industrial prize. Partner with trusted suppliers. [delivery diversified global; AIB gap; policy misaligned; confidence low]
 
 **Deploy . Accelerate**
@@ -204,7 +205,7 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 **Secure**
 
-- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner MMR; AIB covered; policy aligned; confidence moderate]
+- rare-earth and battery-metal refining (Electric Vehicles, Refining): An acute vulnerability (coercive chokepoint): Secure, whatever the prize. [rationale coercive chokepoint; delivery mixed; partner MMR; AIB gap; policy aligned; confidence moderate]
 - uranium conversion and enrichment (Nuclear, Refining): An acute vulnerability (operational control): Secure, whatever the prize. [rationale operational control; delivery allied; partner KAZ; AIB covered; policy under prioritized; confidence high]
 
 **Compete . Catch Up**
@@ -217,7 +218,7 @@ the six choices with counts, and up to three clear examples of each with the rea
 
 - battery cells and packs (Batteries, Assembly): High supply-chain need (0.75) and a high strategic industrial value (0.86; market 0.85, commons 1.00, option 0.50), but no top-quarter position and no capability anchor: Partner with trusted suppliers. [delivery allied; partner USA; AIB gap; policy misaligned; confidence high]
 - PV modules and inverters (Solar, Assembly): High supply-chain need (0.76) and a high strategic industrial value (0.65; market 0.85, commons 0.50, option 0.00), but no top-quarter position and no capability anchor: Partner with trusted suppliers. [delivery allied; partner USA; AIB covered; policy misaligned; confidence moderate]
-- battery components (Batteries, Components): High supply-chain need (0.69) and a high strategic industrial value (0.65; market 0.85, commons 0.50, option 0.00), but no top-quarter position and a capability anchor (direct export share) without independent corroboration: Partner with trusted suppliers. [delivery allied; partner KOR; AIB covered; policy aligned; confidence moderate]
+- battery components (Batteries, Components): High supply-chain need (0.70) and a high strategic industrial value (0.65; market 0.85, commons 0.50, option 0.00), but no top-quarter position and a capability anchor (direct export share) without independent corroboration: Partner with trusted suppliers. [delivery allied; partner KOR; AIB covered; policy aligned; confidence moderate]
 
 **Deploy . Accelerate**
 

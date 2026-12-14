@@ -1,0 +1,9 @@
+"scenario","status","net_value_pv","fiscal_pv","fiscal_total_nominal","exposure","emissions_mt","afford_pv","jobs","competitive_capacity","partner_benefit_pv","n_interventions","coverage_min","selected","total_shortfall_share","floor"
+"S03_min_fiscal_for_floors|floor=0.00","optimal",0,0,0,0,0,0,0,0,0,0,,"",0,0
+"S03_min_fiscal_for_floors|floor=0.20","optimal",47.3554970451218,29.7686291490975,34,300,0,0,0,16,260,1,,"GRA_PARTNER_B",0,0.2
+"S03_min_fiscal_for_floors|floor=0.40","optimal",-14.0217575466916,172.129528662573,198,300,0,0,0,16,260,2,,"GRA_PARTNER_B;MAG_STOCK",0,0.4
+"S03_min_fiscal_for_floors|floor=0.50","optimal",317.645918169611,590.544239132694,686.5,3520,18,-183.028331870632,2900,45.75,340,6,,"GRA_FEED;MAG_DOM_PF;GRA_DOM_LG;GRA_PARTNER_B;TX_REGION;MAG_SOURCE_A",0,0.5
+"S03_min_fiscal_for_floors|floor=0.60","optimal",245.000993298292,743.525341786131,847.5,3520,18,-188.519181826751,2900,45.75,260,6,,"GRA_FEED;MAG_DOM_PF;GRA_DOM_LG;TX_REGION;GRA_PARTNER_B;MAG_STOCK",0,0.6
+"S03_min_fiscal_for_floors|floor=0.70","optimal",253.935181723125,785.115278100381,899.5,3520,18,-188.519181826751,2900,45.75,340,7,,"GRA_FEED;MAG_DOM_PF;GRA_DOM_LG;TX_REGION;GRA_PARTNER_B;MAG_SOURCE_A;MAG_STOCK",0,0.7
+"S03_min_fiscal_for_floors|floor=0.80","infeasible",,,,,,,,,,,,"",0.19,0.8
+"S03_min_fiscal_for_floors|floor=0.90","infeasible",,,,,,,,,,,,"",0.59,0.9

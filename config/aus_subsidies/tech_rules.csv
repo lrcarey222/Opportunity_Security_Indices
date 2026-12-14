@@ -1,0 +1,58 @@
+priority,text_regex,recipient_regex,cells,cim_group,policy_id,confidence,note
+1,Battery Point|Magnetic Island|geomagnetic|magnetic (through|survey|resonance)|X.ray|bio.?active,,Out of scope|All,,,high,Place names and non-energy uses of battery / magnet / cathode words.
+2,"(detect|sensing|sensor|survey|mapping|exploration|prospectiv).{0,60}(rare.?earth|critical mineral|mineral)",,Critical minerals (other)|Extraction,,,medium,"Exploration and sensing technology, not production."
+3,permanent magnet|NdFeB|rare.?earth magnet|magnet (manufactur|production|plant|metal|alloy),,Electric Vehicles|Components:0.5;Wind|Components:0.5,rare_earth,AUS-CRITICAL-MINERALS-GRANTS,high,
+4,rare.?earth|(?-i:\bREEs?\b|\bNdPr\b)|heavy rare|ionic clay,,Electric Vehicles|Refining:0.5;Wind|Refining:0.5,rare_earth,AUS-CRITICAL-MINERALS-GRANTS,high,"Separation, refining and pilot plants; mining-only projects are rare (most Australian grants fund processing)."
+5,,ARAFURA (RARE|NOLANS|RESOURCES)|LYNAS|NORTHERN MINERALS|AUSTRALIAN STRATEGIC MATERIALS|ILUKA|VHM LIMITED|HASTINGS TECHNOLOGY|AUSTRALIAN RARE EARTHS,Electric Vehicles|Refining:0.5;Wind|Refining:0.5,rare_earth,AUS-CRITICAL-MINERALS-GRANTS,high,
+6,tungsten|tantalum|antimony|gallium|germanium|scandium|niobium|magnesium,,Critical minerals (other)|Refining,,AUS-CRITICAL-MINERALS-GRANTS,medium,
+7,charg(ing|er)|EV infrastructure|electric highway,,Electric Vehicles|Deployment,,AUS-DRIVING-THE-NATION,medium,
+8,"(electric|hydrogen|zero.emission).{0,40}(aircraft|aviation|eVTOL|vessel|ferry|boat|maritime)|eVTOL",,Transport (non-EV)|All,,,medium,Electric and hydrogen aircraft and vessels: outside the EV cells.
+9,"(manufactur|production line|assembl|build|commerciali[sz]).{0,60}(battery.electric|electric|zero.emission).{0,40}(vehicle|truck|bus|loader|locomotive|trailer|mining equipment|hoist)|(battery.electric|electric|zero.emission).{0,40}(vehicle|truck|bus|loader|locomotive|trailer|mining equipment|hoist).{0,40}(manufactur|production|assembl)",,Electric Vehicles|Assembly,ev,,medium,"Electric vehicle manufacturing, including heavy mining vehicles."
+10,"(battery.electric|electric|zero.emission).{0,40}(vehicle|truck|bus|fleet|loader|locomotive|trailer|underground)|e.?trailer",,Electric Vehicles|Deployment,,,medium,Fleet trials and deployment of electric vehicles.
+11,"electric vehicle.{0,40}(market|wheel|component)|EV component",,Electric Vehicles|Components,,,low,"Components (wheels, parts): outside CEEPR's vehicle-assembly scope."
+12,"(solar|PV).{0,30}(recycl|reuse|recovery|waste)|(recycl|recovery).{0,30}(solar|PV)",,Solar|Recovery,,,high,
+13,polysilicon|silicon metal|high purity quartz|quartz sand,,Solar|Refining,,,medium,
+14,"solar.{0,30}(foundry|manufactur|panel manufactur|module|cells?\b|wafer|ingot|array manufactur)|perovskite|printed solar|photovoltaic manufactur|silicon solar",,Solar|Components:0.5;Solar|Assembly:0.5,,AUS-SOLAR-SUNSHOT,medium,
+15,"recycl.{0,40}(batter|lithium|li-ion)|(batter|lithium|li-ion).{0,40}recycl|metal recovery for li",,Batteries|Recovery:0.5;Batteries|Refining:0.5,battery,,high,
+16,"pCAM|cathode.?pre.?cursor|(cathode|anode).{0,60}(batter|lithium|li-ion|material)|(batter|lithium|li-ion).{0,60}(cathode|anode)|spherical graphite|battery.?(ready|grade)?.?graphite|graphite.{0,40}(batter|anode)|(electrode|cathode|anode|battery) active material|nano.?graphitic",,Batteries|Refining,battery,AUS-CRITICAL-MINERALS-GRANTS,high,
+17,"vanadium.{0,60}(batter|electrolyte|redox|flow)|(batter|electrolyte).{0,40}vanadium",,Batteries|Refining:0.6;Batteries|Assembly:0.4,battery_flow,AUS-CRITICAL-MINERALS-GRANTS,medium,"Vanadium electrolyte and flow batteries (Australian Vanadium, VECCO, CMG): reported apart from CEEPR's lithium-ion battery scope."
+18,lithium foil|separator|battery electrolyte,,Batteries|Components,battery,,medium,
+19,"(li-ion|lithium.ion|lithium.sulph?fur|\bLi-S\b|sodium.ion|battery cells?|battery packs?|battery modules?).{0,60}(manufactur|production|assembl)|battery manufactur|battery cell manufactur",,Batteries|Assembly,battery,AUS-BATTERY-BREAKTHROUGH,medium,
+20,lithium|spodumene|nickel|cobalt|manganese|vanadium|graphite|battery minerals|battery material,,Batteries|Refining,,AUS-CRITICAL-MINERALS-GRANTS,medium,"Battery-mineral chemicals (lithium hydroxide, nickel and cobalt sulphate, HPMSM): general mineral processing, outside CEEPR's battery scope."
+21,Pumped Hydro|pumped storage,,Hydropower|Deployment,,,high,
+22,concentrated solar|\bCSP\b|solar thermal,,Solar|Deployment,,,high,
+23,"wind turbine blade.{0,20}recycl|recycl.{0,30}wind",,Wind|Recovery,,,high,
+24,offshore wind|wind turbine|wind farm|wind energy|wind power,,Wind|Deployment,,,medium,
+25,electroly[sz]er,,Green Hydrogen|Assembly,,,high,"Electrolyser manufacturing (Fortescue Gladstone, Hysata, Endua)."
+26,hydrogen|ammonia|\bH2\b|methanol,,Green Hydrogen|Deployment,,,medium,
+27,batter(y|ies)|energy storage|\bBESS\b|compressed air,,Batteries|Deployment,,,low,"Storage deployment (batteries, compressed air)."
+28,vehicle.to.grid|\bV2G\b|bidirectional,,Electric Vehicles|Deployment,,,medium,
+29,,PILBARA MINERALS|LIONTOWN|CORE LITHIUM|ALBEMARLE|TIANQI|COVALENT|QUEENSLAND PACIFIC METALS|IGO LIMITED|MINERAL RESOURCES,Batteries|Refining,,AUS-CRITICAL-MINERALS-GRANTS,medium,Battery-mineral producers; general mineral processing unless a cathode / anode rule matched first.
+30,,ALLEGRO ENERGY|GELION|ENERGY RENAISSANCE|REDFLOW|ESI ASIA,Batteries|Assembly,battery,,medium,Australian battery makers.
+31,,WILSON TRANSFORMER,Electric Grid|Assembly,,,high,
+32,,ELEXSYS,Electric Grid|Assembly,,,low,
+33,transformer|switchgear|transmission tower|cable manufactur,,Electric Grid|Assembly,,,medium,
+34,,CUSTRING|COPPERSTRING,Electric Grid|Deployment,,,high,CopperString 2.0 transmission line.
+35,microgrid|mini.?grid|transmission|grid connection|interconnect,,Electric Grid|Deployment,,,medium,
+36,\bzinc\b|lead smelt|nyrstar,,Critical minerals (other)|Refining,,,low,Zinc and lead smelters (Nyrstar: also antimony and germanium).
+37,,^5B$|5B AUSTRALIA,Solar|Assembly,,AUS-SOLAR-SUNSHOT,high,5B prefabricated solar arrays.
+38,alumina|aluminium|smelter|bauxite|\bQAL\b,,Electric Grid|Refining,,AUS-ALUMINIUM-SUPPORT,medium,
+39,,ALCOA|BOYNE SMELTERS|TOMAGO|BELL BAY ALUMINIUM|QUEENSLAND ALUMINA,Electric Grid|Refining,,AUS-ALUMINIUM-SUPPORT,high,
+40,high purity alumina|\bHPA\b,,Batteries|Components:0.3;Critical minerals (other)|Refining:0.7,,AUS-CRITICAL-MINERALS-GRANTS,low,HPA goes to LED substrates and battery separator coatings.
+41,copper,,Electric Grid|Refining:0.5;Electric Grid|Extraction:0.5,,,low,
+42,tungsten|tantalum|antimony|gallium|germanium|scandium|niobium|magnesium|critical mineral,,Critical minerals (other)|Refining,,AUS-CRITICAL-MINERALS-GRANTS,medium,
+43,zinc|lead smelt|nyrstar,,Critical minerals (other)|Refining,,,low,
+44,ventilation air methane|coal mine methane|\bcoal\b,,Coal|Extraction,,AUS-POWERING-THE-REGIONS,medium,
+45,\bLNG\b|natural gas|gas (field|supply|processing|project|pipeline)|\bgas\b,,Gas|Extraction,,,low,
+46,refinery|gasoline|diesel|jet fuel|desulfuri,,Oil|Refining,,,medium,
+47,sustainable aviation fuel|\bSAF\b|biofuel|biomass|bioenergy|energy from waste|biogas|renewable diesel,,Bioenergy and fuels|All,,,medium,
+48,cement|lime|clinker|steel|fertili[sz]er|nitric acid|glass furnace|paper mill|carbon capture|\bCCU\b|\bCCS\b|decarboni[sz]|emissions? reduction,,Industrial decarbonisation|All,,,low,
+49,energy efficien|electrification|heat pump,,Buildings efficiency|Deployment,,,low,
+50,Distributed energy resources|Demand response|System security|virtual power plant|\bVPP\b|grid integration,,Electric Grid|Deployment,,,medium,
+51,Hydropower|Pumped Hydro,,Hydropower|Deployment,,,high,
+52,Geothermal,,Geothermal|Deployment,,,high,
+53,Renewables for industry,,Industrial decarbonisation|All,,,medium,
+54,Renewables in buildings,,Buildings efficiency|Deployment,,,medium,
+55,Electric vehicles,,Electric Vehicles|Deployment,,,medium,
+56,Ocean energy|Off grid|Hybrid technologies,,Cross-cutting energy|All,,,low,
+57,solar|photovolt|\bPV\b|renewable,,Solar|Deployment,,,low,

@@ -1,0 +1,8 @@
+agency_regex,instrument,subsidy_ratio,basis
+European Investment Bank \(Inve,guarantee,0.4,"EIB wind counter-guarantees under InvestEU: valued at the InvestEU provisioning rate (40%), as CEEPR does; a guarantee-fee method gives far less (about EUR 75m)"
+Innovation Fund blending,loan,0.4,Innovation Fund blended EIB venture debt: InvestEU-style provisioning (40%)
+European Innovation Council,equity,0.1,EIC Fund equity alongside private investors (placeholder 10%)
+European Investment Bank,loan,0.05,EIB lending to utilities and grid operators: AAA funding passed through at a small margin; Commission reference-rate margins and national TAM aid elements suggest about 5% (range 3-10%)
+*,loan,0,Market terms unless evidence otherwise
+*,equity,0,Market terms unless evidence otherwise
+*,guarantee,0,Guarantees at 0% unless called

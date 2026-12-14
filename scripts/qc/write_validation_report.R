@@ -4,6 +4,8 @@
 # never reach the report: the exports are read without any name column. The export files read are
 # QC_REPORT_EXPORT_FILES: UX v2 adds qc_evidence_gaps.csv, and the v2 columns of qc_review_responses.csv feed the
 # taxonomy, prior / validity / persuasion and evidence-gap sections (exports without them: those sections say no data).
+# qc_rapid_fire.csv (export-review.mjs) feeds the rapid-fire section; without it the section says no answers were
+# recorded. Synthetic demo rounds (SUB-DEMO-..., [synthetic] comments) trip the same synthetic guard as the rest.
 #
 # Usage:
 #   Rscript scripts/qc/write_validation_report.R [--results qc/results] [--exports qc/private/exports]

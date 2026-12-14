@@ -1,8 +1,8 @@
 {
   "schema": "aib-review-framework-scenarios",
   "schema_version": 1,
-  "data_release": "rel-5a2cff95eea6",
-  "built_at": "2026-12-01T08:02:18.215Z",
+  "data_release": "rel-1e35982a6636",
+  "built_at": "2026-12-11T00:00:00Z",
   "scenarios": [
     {
       "scenario_id": "FS_001",
@@ -456,7 +456,7 @@
         },
         {
           "value": "all_allies",
-          "label": "Every economy in the 59-economy allied demand scope that trades in the chain."
+          "label": "Every economy in the 64-economy allied demand scope that trades in the chain."
         },
         {
           "value": "agreements",

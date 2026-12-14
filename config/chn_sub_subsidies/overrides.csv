@@ -1,0 +1,9 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+BYD,Electric Vehicles|Assembly:0.6;Batteries|Assembly:0.4,,mixed_mfg,,,,,,,BYD grants split between vehicle assembly and its battery business (indicative)
+Tongwei,Solar|Refining:0.5;Solar|Components:0.5,,none,,,,,,,Tongwei polysilicon and solar cells (not batteries)
+TCL Zhonghuan|Zhonghuan,Solar|Refining,,none,,,,,,,"Solar wafers (TCL Zhonghuan), not semiconductors"
+Ganfeng|Tianqi,Batteries|Refining,,none,,,,,,,Lithium refining: outside the CEEPR battery scope
+Tesla,Electric Vehicles|Assembly,,ev,,,0.02,Shanghai state-bank loans to Tesla at 90% of the benchmark rate,,,
+Hefei Jianheng,,,,,,0.025,Hefei 2024 NIO stake with a 7.5% redemption floor,,,
+Hefei municipal government,,,,,,0,"Hefei 2020 NIO stake: 8.5% compound redemption floor, exited at a gain",,,
+Guangzhou GET,,,,,,0.12,"Guangzhou GET financing to XPeng at a 4% fixed rate, booked as debt",,,

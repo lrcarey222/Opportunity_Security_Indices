@@ -51,9 +51,12 @@ cod_pick_peers <- function(focus, size, cfg, n = NULL) {
 }
 
 #' Size of each country in a long series (iso3, x, value): mean of its last three observations.
+#' Size of each country in a long series (iso3, x, value): the larger of the mean of its first three and of its last
+#' three observations, so a country in decline is compared with peers of its former scale (sizing on the recent end
+#' alone paired Chile's vanished silver-ore exports with near-zero exporters).
 cod_series_size <- function(s) {
   s <- s[order(s$x), ]
-  tapply(s$value, s$iso3, function(v) mean(utils::tail(v, 3)))
+  tapply(s$value, s$iso3, function(v) max(mean(utils::head(v, 3)), mean(utils::tail(v, 3))))
 }
 
 #' Rows for a trend chart of `focus` + `peers` from a long series (iso3, x, value). Indexes the chart (base = 100)
@@ -76,17 +79,20 @@ cod_trend_rows <- function(s, focus, peers, base_year, d, cfg) {
   base <- NA_integer_
   if (indexed) {
     # base: the configured year, or the first later year in which the focus country is at a meaningful level (10% of
-    # its recent size: an index on a near-zero base reads as "5,000-fold") and at least one peer is positive
+    # its size: an index on a near-zero base reads as "5,000-fold") and at least one peer is too
     fsz <- sz[focus]
+    meaningful <- function(v, iso) { z <- sz[iso]; !is.na(z) & v >= 0.1 * z & v > 0 }
     ok <- function(y) { v <- grid$level[grid$x == y]; names(v) <- grid$iso3[grid$x == y]
-      !is.na(fsz) && v[focus] >= 0.1 * fsz && sum(v[peers] > 0) >= 1 }
+      !is.na(fsz) && v[focus] >= 0.1 * fsz && sum(meaningful(v[peers], peers)) >= 1 }
     cands <- years[years >= base_year]
     base <- cands[vapply(cands, ok, logical(1))][1]
     if (is.na(base)) indexed <- FALSE
   }
   if (indexed) {
     b <- grid$level[grid$x == base]; names(b) <- grid$iso3[grid$x == base]
-    drop <- names(b)[b <= 0]                      # a series that is zero in the base year cannot be indexed
+    # a peer near zero in the base year cannot be indexed: from a tiny base it reads as "160,000 = 100" and flattens
+    # every other line (9 Dec 2026: a battery-factory peer with almost nothing in 2020)
+    drop <- names(b)[!meaningful(b, names(b))]
     use <- c(focus, utils::head(setdiff(peers, drop), n))
     grid <- grid[grid$iso3 %in% use & grid$x >= base, ]
     grid$value <- 100 * grid$level / b[grid$iso3]
@@ -114,10 +120,25 @@ cod_index_title <- function(subject, focus, tr, d) {
           else if (r <= 0.95) sprintf("fell %s%%", round(100 * (1 - r)))
           else "held steady"
   nm <- function(iso) cod_country_name(iso, d$countries)
-  faster <- names(p)[p < f]; slower <- names(p)[p > f]
-  cmp <- if (!length(slower) && length(faster)) sprintf(", faster than %s", cod_and(nm(faster)))
-         else if (!length(faster) && length(slower)) sprintf(", slower than %s", cod_and(nm(slower)))
-         else if (length(faster) && length(slower)) sprintf(", faster than %s but slower than %s", cod_and(nm(faster)), cod_and(nm(slower)))
-         else ""
+  lower <- names(p)[p < f]; higher <- names(p)[p > f]
+  two <- function(w1, a, w2, b) {
+    if (length(a) && length(b)) sprintf(", %s %s but %s %s", w1, cod_and(nm(a)), w2, cod_and(nm(b)))
+    else if (length(a)) sprintf(", %s %s", w1, cod_and(nm(a)))
+    else if (length(b)) sprintf(", %s %s", w2, cod_and(nm(b)))
+    else ""
+  }
+  cmp <- if (r >= 1.05) {
+    two("faster than", lower, "slower than", higher)
+  } else if (r <= 0.95) {
+    # a fall: a peer lower at the end fell further (2026-12-11: "fell ..., faster than" read backwards)
+    two("less than in", lower, "more than in", higher)
+  } else {
+    # held steady: say how the peers moved instead ("held steady ..., faster than the US" made no sense)
+    up <- names(p)[p >= 105]; down <- names(p)[p <= 95]; flat <- setdiff(names(p), c(up, down))
+    parts <- c(if (length(up)) sprintf("rose in %s", cod_and(nm(up))),
+               if (length(down)) sprintf("fell in %s", cod_and(nm(down))),
+               if (length(flat)) sprintf("held steady in %s", cod_and(nm(flat))))
+    if (length(parts)) paste0(", while it ", cod_and(parts)) else ""
+  }
   sprintf("%s %s between %s and %s%s", subject, move, tr$base, last, cmp)
 }

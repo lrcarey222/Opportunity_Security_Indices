@@ -19,11 +19,34 @@ pm_print_publish <- function(markdown, boxes, ev, title_cfg, doc_cfg, id, sectio
   as_of <- format(as.Date(file.mtime(sp_file)), "%Y-%m-%d")
   as_of_label <- trimws(format(as.Date(as_of), "%e %B %Y"))
   ev_access <- max(ev$access_date)
+  # the posture basis (QC 2026-12-10, issue 1): the shipped posture bundle (--posture-dir, default the dashboard's)
+  # must give the same choice in every cell as the table this memo read; the memo records the bundle's commit
+  posture_dir <- abs_path(arg_value("--posture-dir", file.path("dashboard", "public", "data", "posture")))
+  pman <- jsonlite::fromJSON(file.path(posture_dir, "manifest.json"), simplifyVector = TRUE)
+  basis <- pm_posture_basis(readRDS(sp_file), jsonlite::fromJSON(file.path(posture_dir, pman$core), simplifyVector = TRUE))
+  step(sprintf("posture basis: bundle %s (%s), %d cells, %d missing from the table, %d with another choice",
+               pman$git_commit %||% "?", pman$core, basis$n_cells, basis$n_missing, basis$n_mismatch))
+  if (basis$n_missing + basis$n_mismatch > 0 && !("--allow-posture-mismatch" %in% args))
+    stop("the strategic-position table in --processed-dir is not the run of the posture bundle in ", posture_dir, " (",
+         paste(basis$examples, collapse = ", "), "): rebuild on the bundle's run, or pass --allow-posture-mismatch for a draft")
+  posture_commit <- if (basis$n_missing + basis$n_mismatch > 0) NA_character_ else as.character(pman$git_commit %||% NA_character_)
+  # the same for the AIB: the compact roles the memo read (--aib-dir) must be the shipped AIB bundle's (--aib-bundle-dir)
+  aib_bdir <- abs_path(arg_value("--aib-bundle-dir", file.path("dashboard", "public", "data", "aib")))
+  aman <- jsonlite::fromJSON(file.path(aib_bdir, "manifest.json"), simplifyVector = TRUE)
+  aroles <- jsonlite::fromJSON(file.path(aib_bdir, aman$files$compacts), simplifyVector = TRUE)$strategic$compactRoles
+  abasis <- pm_aib_basis(utils::read.csv(file.path(opts$aib_dir, "aib_compact_country_roles.csv"), stringsAsFactors = FALSE), aroles)
+  step(sprintf("AIB basis: bundle %s, %d compact roles, %d differ in %s, %d extra there",
+               aman$git_commit %||% "?", abasis$n_roles, abasis$n_mismatch, opts$aib_dir, abasis$n_extra))
+  if (abasis$n_mismatch + abasis$n_extra > 0 && !("--allow-posture-mismatch" %in% args))
+    stop("the AIB outputs in --aib-dir are not the run of the shipped AIB bundle (", paste(abasis$examples, collapse = ", "),
+         "): pass the matching --aib-dir, or --allow-posture-mismatch for a draft")
+  aib_commit <- if (abasis$n_mismatch + abasis$n_extra > 0) NA_character_ else as.character(aman$git_commit %||% NA_character_)
   fillv <- list(as_of_label = as_of_label, evidence_access = ev_access, pair = title_cfg$title)
   fillf <- function(s) { for (k in names(fillv)) s <- gsub(paste0("{", k, "}"), fillv[[k]], s, fixed = TRUE); s }
   doc <- pm_document(markdown, ev, boxes, title_cfg, doc_cfg,
                      list(pair_id = id, as_of = as_of, as_of_label = as_of_label, evidence_access = ev_access,
-                          generated_at = format(Sys.time(), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC")), fillf(doc_cfg$osi_source))
+                          generated_at = format(Sys.time(), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC"),
+                          posture_commit = posture_commit, posture_created = pman$created), fillf(doc_cfg$osi_source))
   font <- abs_path(arg_value("--font", file.path("dashboard", "node_modules", "@fontsource-variable", "roboto", "files", "roboto-latin-wght-normal.woff2")))
   if (!file.exists(font)) {
     alt <- normalizePath(file.path(opts$processed_dir, "..", "..", "dashboard", "node_modules", "@fontsource-variable", "roboto", "files", "roboto-latin-wght-normal.woff2"), winslash = "/", mustWork = FALSE)
@@ -105,7 +128,11 @@ pm_print_publish <- function(markdown, boxes, ev, title_cfg, doc_cfg, id, sectio
                                           format = doc$format, verified = FALSE,
                                           # the commit of the code that wrote this memo ("-dirty" when R/, scripts/ or
                                           # config/ had uncommitted changes; null when unknown), 2026-11-21
-                                          git_commit = git_commit_stamp(repo_root)))
+                                          git_commit = git_commit_stamp(repo_root),
+                                          # the posture bundle the memo agrees with cell by cell (null: a draft built
+                                          # with --allow-posture-mismatch), 2026-12-10
+                                          posture_commit = posture_commit, posture_created = pman$created, posture_core = pman$core,
+                                          aib_commit = aib_commit, aib_created = aman$created))
     jsonlite::write_json(man, mf, auto_unbox = TRUE, pretty = TRUE, null = "null", na = "null")
     step("published ", paste(nm, collapse = ", "), " to ", publish_dir)
   }

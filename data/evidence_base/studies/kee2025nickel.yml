@@ -1,0 +1,209 @@
+study:
+  study_id: kee2025nickel
+  title: "Nickel, Steel and Cars: Export Ban and Domestic Value-Added in Indonesia"
+  authors: ["Kee, Hiau Looi", "Xie, Enze"]
+  year: 2025
+  journal_or_publisher: "World Bank Policy Research Working Paper 11249"
+  doi: "10.1596/1813-9450-11249"
+  working_paper_id: "World Bank PRWP 11249"
+  url: "https://hdl.handle.net/10986/43957"
+  publication_status: working_paper
+  peer_review_status: not_peer_reviewed
+  related_versions: []
+  summary: >-
+    Evaluates Indonesia's 2014 ban on nickel ore exports, suspended in 2017 and reinstated in 2020, by asking what it did
+    to downstream steel-using industries (autos, parts, pipes, machinery, furniture). A three-sector model predicts that
+    the ban gives domestic smelters monopsony power over ore, lowering domestic nickel and steel prices, so downstream
+    firms substitute domestic for imported steel (higher domestic value added in exports) while cheaper inputs let less
+    productive firms enter. Difference-in-differences event studies on customs-based firm DVAR and manufacturing survey
+    data broadly match: DVAR in steel-intensive industries rose about 5.6 percent from 2011 to 2020 relative to others, but
+    average firm size fell and small entrants rose, read as an allocative productivity loss. A 2025 field mission found
+    continued heavy reliance on imported steel, no domestic nickel-battery production and localized benefits.
+  research_designs: [difference_in_differences, event_study, theoretical, qualitative, descriptive_statistics]
+  primary_design: difference_in_differences
+  pillars: [tools, sectors]
+  themes: [sequencing, complementarity]
+  countries: [IDN]
+  technologies: [critical_minerals, steel, automotive, batteries]
+  study_period: "2011-2022"
+  funding_conflicts: "World Bank Indonesia Country Office, Umbrella Facility for Trade (Netherlands, Norway, Switzerland, Sweden, UK) and World Bank Research Support Budget; authors declare no material financial interests (title-page footnote)."
+  full_text_availability: open_access
+  sources_consulted: ["https://hdl.handle.net/10986/43957", "https://openknowledge.worldbank.org/server/api/core/bitstreams/3361b774-859a-42a9-a999-0fbf3f11cf55/content", "https://api.openalex.org/works/doi:10.1596/1813-9450-11249"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-10", notes: "Located via OpenAlex (DOI) and World Bank Open Knowledge Repository; read the November 2025 PRWP PDF: abstract, introduction, Sections 5.2-5.4 and 6. Second author is Enze Xie (Zhejiang University), not Wei Xie as in the batch hint. Effects reported in event-study figures; only the 5.6% DVAR change is stated numerically in text."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Event-study DiD with flat pre-period; but treated industries chosen by steel intensity and ban was suspended 2017-2020."}
+    identification_strategy: {rating: moderate, note: "Industry-level treatment (steel input share above 5%) with year and industry FE; single national policy limits comparison groups."}
+    measurement_quality: {rating: moderate, note: "DVAR for 2015-2022 from customs-based export revenue function; 2011-2014 from survey data, so the series splices two sources."}
+    counterfactual_credibility: {rating: moderate, note: "Non-steel-using industries as controls; could be affected by the same smelter and infrastructure boom."}
+    sample_coverage: {rating: moderate, note: "Single-industry manufacturing exporters only; firm size from survey data through 2019."}
+    statistical_uncertainty: {rating: moderate, note: "Clustered SEs shown in figures; magnitudes mostly not tabulated in text."}
+    robustness: {rating: moderate, note: "Dropping autos (targeted by 2018 local-content rules) leaves DVAR result almost unchanged."}
+    external_validity: {rating: moderate, note: "Laterite nickel used for stainless and carbon steel, not batteries; other ban cases (bauxite, Zambia, Philippines) may differ."}
+    transparency_reproducibility: {rating: high, note: "World Bank verified reproducibility package."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; funding from World Bank trust funds."}
+    neis_relevance: {rating: high, note: "Main empirical test of whether a raw-material export ban builds downstream value added, and at what cost."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Treated industries defined by pre-period steel intensity; firms selecting into exporting may change."}
+    policy_endogeneity: {level: some_concerns, note: "Ban timing linked to smelter-investment push and commodity cycle."}
+    reverse_causality: {level: low, note: "Downstream DVAR unlikely to cause the ore ban."}
+    omitted_variables: {level: some_concerns, note: "Local-content rules, exchange-rate moves and Chinese smelter investment coincide; tariffs and exchange rates controlled."}
+    pre_trend_violation: {level: low, note: "Pre-2014 coefficients insignificant for DVAR and firm size."}
+    anticipation_effects: {level: some_concerns, note: "2009 Mining Law and 2010 regulation gave a five-year buffer before the 2014 ban (Section 2.3)."}
+    treatment_heterogeneity: {level: some_concerns, note: "Ban suspended 2017 and reinstated 2020; DVAR dips in 2017."}
+    spillovers_to_controls: {level: some_concerns, note: "Cheaper domestic steel may also reach control industries."}
+    survivorship_bias: {level: some_concerns, note: "Exporter sample observed only while exporting."}
+    publication_bias: {level: unclear, note: "Working paper; first rigorous study of this question."}
+    model_dependence: {level: some_concerns, note: "Productivity loss inferred from firm size via the model's one-to-one mapping, not measured TFP."}
+  us_applicability: {rating: low, note: "US is not a resource-exporting ban user; relevant to judging partner and competitor export bans and to downstream-processing claims."}
+
+policy_cases:
+  - policy_case_id: kee2025nickel-pc1
+    program: "Indonesia nickel ore export ban (implemented January 2014, relaxed 2017, reinstated 2020)"
+    legislation: ["Indonesia Mining Law 4/2009 export-ban provision"]
+    instrument_ids: [export_control]
+    objective: "Downstreaming: raise domestic value added in mineral-using industries and build a domestic chain from ore to EVs."
+    rationales: [none_identified]
+    rationale_evidence: "The government's goal is industrial deepening; the paper establishes no market failure and finds the mechanism works through monopsony-depressed input prices."
+    barriers: []
+    country: IDN
+    geographic_scale: national
+    technologies: [critical_minerals, steel, automotive]
+    supply_chain_nodes: [Extraction, Refining, Components, Assembly]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: industrial_scaling
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: "Indonesia holds the largest nickel reserves but lags in high-quality steel and has no nickel-battery production."
+    implementation_period: "2014-2022"
+    policy_intensity: "Full ban on unprocessed nickel ore exports"
+    eligibility: ""
+    conditionality: "Only firms with domestic smelters paying export tax could export limited concentrate; the 2017 relaxation granted export quotas to firms showing smelter construction progress (Section 2.3, pp. 8-9)."
+    design_features: [duration, predictability, performance_conditionality]
+    complementary_policies: "Local-content requirements (2006 regulation; Presidential Decision 24/2018 targeting autos); large Chinese smelter investment linked to the Maritime Silk Road initiative, which concentrated smelting in a few firms (Section 2.3)."
+    institutional_arrangements: "Ministry of Energy and Mineral Resources; nickel miners' association formed in 2017 to counter smelter monopsony."
+
+findings:
+  - finding_id: kee2025nickel-f1
+    policy_case_id: kee2025nickel-pc1
+    research_question: "Does a raw-material export ban raise domestic value added in downstream industries?"
+    pillar: tools
+    outcome_id: domestic_value_added
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "After the ban, the domestic value-added ratio of exports from steel-intensive industries rose relative to other industries, about 5.6 percent from 2011 to 2020, with no pre-ban difference; dropping autos (targeted by local-content rules) leaves the result almost unchanged."
+    mechanism: "Ban lowered domestic nickel and steel prices, so downstream firms switched from imported to domestic steel."
+    conditions: "Ban in force; DVAR dips when the ban was suspended in 2017."
+    limitations: "Industry-level treatment; spliced DVAR series; implied 1.1 percent aggregate gain is an authors' calculation; working paper."
+    design_features_tested: []
+    source_location: "Section 5.2, pp. 30-31, Figure 5"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 5.2, p. 30 (5.6% DVAR rise 2011-2020, no significant pre-ban difference, 2017 dip from suspension) and p. 31 (results almost identical without automotive)"
+  - finding_id: kee2025nickel-f2
+    policy_case_id: kee2025nickel-pc1
+    research_question: "What are the efficiency costs of using an export ban to build downstream industry?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: decrease
+    assessment: adverse
+    causal_designation: causal_quasi_experimental
+    principal_result: "Average firm size (revenue and employment) in steel-intensive industries fell after the ban relative to other industries, which the authors read as an allocative productivity loss."
+    mechanism: "Cheaper inputs lowered the productivity cutoff, letting smaller, less efficient firms enter and survive."
+    conditions: "Downstream markets with limited import competition."
+    limitations: "Productivity is not measured directly; firm size stands in for productivity through the model; survey data end in 2019."
+    design_features_tested: []
+    source_location: "Section 5.2, pp. 31-32, Figure 6"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 5.2, pp. 31-32, Figure 6 (log revenue and log employment significantly lower post-ban, no pre-ban difference; authors read it as allocative productivity loss); page range widened from p. 32 to pp. 31-32"
+  - finding_id: kee2025nickel-f3
+    policy_case_id: kee2025nickel-pc1
+    research_question: "Is the DVAR gain driven by incumbents upgrading or by composition change from entrants?"
+    pillar: tools
+    outcome_id: firm_entry_exit
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "The share of entrants in steel-intensive industries rose after the ban and entrants became even smaller relative to incumbents, while their DVAR matched incumbents, so the DVAR rise comes from within-firm input switching rather than new high-DVAR firms."
+    mechanism: "Common input-price change raises DVAR for all firms; lower cutoff draws small entrants."
+    conditions: "Post-2015 entrants identified from first appearance in customs data."
+    limitations: "Entry definitions differ between survey (2011-2014) and customs (2016-2019) periods; pre-ban years pooled."
+    design_features_tested: []
+    source_location: "Section 5.3, pp. 33-36, Figures 7-9"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: draft_extraction
+  - finding_id: kee2025nickel-f4
+    policy_case_id: kee2025nickel-pc1
+    research_question: "Did the export ban build domestic steel capability sufficient to replace imports?"
+    pillar: tools
+    outcome_id: dependency_reduction
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: qualitative_mechanism
+    principal_result: "Interviews found that more than a decade after the ban downstream firms still rely heavily on imported steel, domestic capacity for high-quality steel is limited, and benefits in jobs and growth are localized with no spillovers to unrelated industries or regions; smelters' monopsony shifted gains away from ore miners."
+    mechanism: "High entry costs in smelting gave incumbents market power; laterite ore suits stainless and carbon steel rather than high-grade products."
+    conditions: "April 2025 field mission with miners, steelmakers, auto and battery firms and researchers."
+    limitations: "Interview evidence; selection of interviewees not documented in detail."
+    design_features_tested: []
+    source_location: "Introduction, p. 3; Section 5.4, p. 37"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Introduction, p. 3 (persistent heavy reliance on imported steel; limited high-quality capacity) and Section 5.4, p. 37 (smelter monopsony lowered domestic nickel price; benefits localized, no spillovers)"
+  - finding_id: kee2025nickel-f5
+    policy_case_id: kee2025nickel-pc1
+    research_question: "Did the ore ban create a domestic EV battery chain?"
+    pillar: tools
+    outcome_id: production
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: qualitative_mechanism
+    principal_result: "The field mission found no local demand for nickel to make batteries because Indonesia had no nickel-based battery production, despite the stated aim of an ore-to-EV chain."
+    mechanism: "Ore ban alone does not supply the technology, demand or investment needed for battery cell production."
+    conditions: "As of April 2025."
+    limitations: "Single qualitative observation; battery investments announced after the study window are not assessed."
+    design_features_tested: []
+    source_location: "Section 5.4, p. 37"
+    strategic_choices: [catch_up, watch]
+    relevance: medium
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: kee2025nickel-e1
+    finding_id: kee2025nickel-f1
+    outcome_measure: "Domestic value-added ratio in exports of iron and steel-using industries, relative to other industries"
+    treatment_measure: "Nickel ore export ban (2014)"
+    estimate: 5.6
+    unit: "percent increase in DVAR, 2011 to 2020"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "Manufacturing single-industry exporters, Indonesia"
+    estimation_method: "Event-study difference-in-differences, industry and year FE, SEs clustered at industry-year (equation 70)"
+    specification: "Firm DVAR on year x steel-using-industry interactions with input tariff and exchange-rate controls; text says post-ban coefficients significant"
+    time_horizon: "2011-2020"
+    baseline: "Other manufacturing industries"
+    geography: IDN
+    technology: steel
+    transferability: "Laterite nickel for steel; resource-rich exporter context."
+    source_location: "Section 5.2, p. 30 (text summarizing Figure 5)"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-10: confirmed at Section 5.2, p. 30 and Introduction, p. 2 (5.6% from 2011 to 2020, implying 1.10% aggregate DVAR at a 19.7% export share; regression (70), SEs clustered at KBLI 2-digit industry-year, p. 29). Authors report it in percent; the 5.6 x 0.197 arithmetic suggests it may be percentage points of DVAR."

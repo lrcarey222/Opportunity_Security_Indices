@@ -5,14 +5,14 @@
 // case the reviewer chose. Each shows why it was given, how it matches the profile and its completion. Below,
 // "Choose one more case yourself" picks from the campaign's catalogue when the campaign allows it. Without a
 // profile the page asks for one first. UX v2: a case not yet started opens through the one-minute calibration
-// when it has not been read (ReviewLayout.tsx caseHref); each case shows its rough time; once every assigned case
-// is in, the page links to the reviewer's summary.
+// when it has not been read (ReviewLayout.tsx caseHref); no time per case is shown (owner decision 2026-12-07:
+// unlimited time per case); once every assigned case is in, the page links to the reviewer's summary.
 
 import { Link } from 'react-router';
 import { EmptyState, ProgressBar, Select, Tag } from '../../components/ui.tsx';
 import { useTitle } from '../../shell/title.ts';
 import type { Assignment, AssignmentReason, CaseKind, ExpertiseMatch, ReviewCase } from '../model.ts';
-import { CASE_STATUS_LABEL, caseMinutes, estimateMinutes, MODULE, REVIEW_PATH, useReviewCtx, withQuery, type CaseStatus } from '../ReviewLayout.tsx';
+import { CASE_STATUS_LABEL, MODULE, REVIEW_PATH, useReviewCtx, withQuery, type CaseStatus } from '../ReviewLayout.tsx';
 
 export const CASE_KIND_LABEL: Readonly<Record<CaseKind, string>> = {
   posture_cell: 'Country strategic choice',
@@ -48,7 +48,6 @@ function CaseRow({ c, a, status, href }: { c: ReviewCase; a: Assignment; status:
           <div className="mt-2 flex flex-wrap gap-2 text-xs">
             <Tag accent={a.reason === 'anchor'}>{REASON_LABEL[a.reason]}</Tag>
             <Tag>{MATCH_LABEL[a.match]}</Tag>
-            {status !== 'submitted' && <span className="self-center text-paper-mute tabular">~{caseMinutes(c)} minutes</span>}
           </div>
         </div>
         <div className="text-right text-sm">
@@ -84,7 +83,6 @@ export default function AssignmentsView() {
   const required = rows.filter((r) => !r.a.optional);
   const optional = rows.filter((r) => r.a.optional);
   const done = required.filter((r) => ctx.statusOf(r.c.case_id) === 'submitted').length;
-  const left = estimateMinutes(required.filter((r) => ctx.statusOf(r.c.case_id) !== 'submitted').map((r) => r.c));
   const assigned = new Set(rows.filter((r) => r.a.reason !== 'self_selected').map((r) => r.c.case_id));
   const choosable = ctx.cases.filter((c) => !assigned.has(c.case_id));
 
@@ -95,8 +93,8 @@ export default function AssignmentsView() {
           Your cases
         </h2>
         <p className="mt-2 max-w-3xl text-sm text-paper-dim">
-          Chosen from your profile. Anchor cases are judged by several reviewers so NEIS can compare answers. Work through them in any order; your answers save as you go.
-          {left > 0 && <span className="tabular"> About {left} minutes left.</span>}
+          Chosen from your profile. Anchor cases are judged by several reviewers so NEIS can compare answers. Work through them in any order and take as long as you need; your answers save
+          as you go.
         </p>
         {ctx.allAssignedDone && (
           <p className="mt-2 text-sm text-paper-dim" data-testid="assignments-done">

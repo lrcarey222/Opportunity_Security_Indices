@@ -1,0 +1,18 @@
+provision,tech_regex,policy_id,note
+48 / 48E,^Solar$,US-48E45Y-SOLAR,Investment credit share for solar
+48 / 48E,^Wind$,US-48E45Y-WIND,Investment credit share for wind
+48 / 48E,^Batteries$,US-48E-STORAGE,Storage under 48E
+48 / 48E,^(Nuclear|Geothermal|Hydropower)$,US-48E45Y-FIRM,Firm clean generation
+45 / 45Y,^Solar$,US-48E45Y-SOLAR,Production credit share for solar
+45 / 45Y,^Wind$,US-48E45Y-WIND,Production credit share for wind
+45 / 45Y,^(Nuclear|Geothermal|Hydropower)$,US-48E45Y-FIRM,Firm clean generation
+45X,^Batteries$,US-45X-BATT,
+45X,^Electric Vehicles$,US-45X-BATT,EV components fall under the battery record's mapping
+45X,^Solar$,US-45X-SOLAR,
+45X,^Wind$,US-45X-WIND,
+45X,^Coal$,US-45X-MET-COAL,
+45U,.*,US-45U-NUCLEAR,
+48C,.*,US-48C-ALLOCATIONS,
+45V,.*,US-45V,
+45Q,.*,US-45Q,
+263(c) / 613A / 167(h),.*,US-FOSSIL-TAX-PREFERENCES,

@@ -1,0 +1,151 @@
+# Scenario definitions for the SYNTHETIC demonstration dataset (config/portfolio/synthetic/).
+# Every combined scenario picks one preset per dimension; fields set on the scenario itself override the presets.
+# Money is $m (synthetic). Budgets are budget-scored federal cost per fiscal year (outlays + tax expenditures + credit
+# subsidy cost + expected guarantee losses + net equity cost + expected price-floor payments + admin), never loan face value.
+# Nothing here is a probability: disruptions are stress tests, not forecasts.
+
+dataset: synthetic
+base:
+  horizon: {start: 2027, end: 2036, last_start: 2032}
+  discount_rate: 0.03       # normative scenario assumption
+  mcpf: 0.2                 # excess burden per $ of federal cost (assumption; range 0-0.5 tested in sensitivity)
+
+dimensions:
+  fiscal:
+    no_additional: {budget: 0}
+    limited: {budget: 200}
+    expanded: {budget: 600}
+    reallocation: {budget: 120, allow_discontinue: true}
+  institutional:
+    existing: {env: existing}
+    incremental: {env: incremental}
+    comprehensive: {env: comprehensive}
+  international:
+    domestic_only:
+      allowed_delivery: [domestic, stockpile]
+      compacts: {C_MAG_A: "off", C_GRA_B: "off"}
+    independent:
+      allowed_delivery: [domestic, stockpile, sourcing, partner]
+      compacts: {C_MAG_A: "off", C_GRA_B: "off"}
+    coordinated:
+      allowed_delivery: [domestic, stockpile, sourcing, partner, joint]
+      compacts: {C_MAG_A: forced, C_GRA_B: forced}
+    coordinated_optional:
+      allowed_delivery: [domestic, stockpile, sourcing, partner, joint]
+      compacts: {C_MAG_A: optional, C_GRA_B: optional}
+    fragmentation:
+      allowed_delivery: [domestic, stockpile, sourcing, partner]
+      min_credibility: 0.85
+      compacts: {C_MAG_A: "off", C_GRA_B: "off"}
+  economic:
+    central: {}
+    high_capex: {capex_mult: 1.3}
+    fast_learning: {learning_mult: 1.3}
+    commodity_shock: {price_floor_mult: 3}
+    demand_up: {demand_mult: 1.3}
+  security:
+    none:
+      disruptions: []
+      floors: {default: 0}
+    adversary_cutoff:
+      disruptions: [ADV_CUTOFF]
+      resilience_years: [2033, 2036]
+      floors: {default: 0, SYN_MAG: 0.5, SYN_GRA: 0.5, SYN_GOES: 0.8, SYN_XFMR: 0.7}
+    trusted_disruption:
+      disruptions: [ADV_CUTOFF, PARTNER_A_OUT, TRUSTED_GOES_OUT]
+      resilience_years: [2033, 2036]
+      floors: {default: 0, SYN_MAG: 0.5, SYN_GRA: 0.5, SYN_GOES: 0.8, SYN_XFMR: 0.7}
+    correlated:
+      disruptions: [ADV_CUTOFF, CORRELATED]
+      resilience_years: [2033, 2036]
+      floors: {default: 0, SYN_MAG: 0.5, SYN_GRA: 0.5, SYN_GOES: 0.8, SYN_XFMR: 0.7}
+    delayed:
+      disruptions: [ADV_CUTOFF]
+      resilience_years: [2033, 2036]
+      delay_years: 2
+      floors: {default: 0, SYN_MAG: 0.5, SYN_GRA: 0.5, SYN_GOES: 0.8, SYN_XFMR: 0.7}
+
+scenarios:
+  S00_no_new_money:
+    {fiscal: no_additional, institutional: existing, international: independent, economic: central, security: none,
+     objective: {type: max_net_value}}
+  S01_central:
+    {fiscal: limited, institutional: existing, international: independent, economic: central, security: adversary_cutoff,
+     objective: {type: max_net_value}}
+  S02_value_no_floors:
+    {fiscal: limited, institutional: existing, international: independent, economic: central, security: none,
+     objective: {type: max_net_value}}
+  S03_min_fiscal_for_floors:
+    {fiscal: expanded, institutional: existing, international: independent, economic: central, security: adversary_cutoff,
+     objective: {type: min_fiscal}}
+  S04_max_resilience:
+    {fiscal: limited, institutional: existing, international: independent, economic: central, security: adversary_cutoff,
+     objective: {type: max_resilience, capabilities: [SYN_MAG, SYN_GRA, SYN_GOES, SYN_XFMR]}}
+  S05_infeasible_floors:
+    {fiscal: no_additional, institutional: existing, international: independent, economic: central, security: adversary_cutoff,
+     objective: {type: max_net_value}}
+  S06_incremental_reform:
+    {fiscal: limited, institutional: incremental, international: independent, economic: central, security: adversary_cutoff,
+     objective: {type: max_net_value}}
+  S07_comprehensive_reform:
+    {fiscal: limited, institutional: comprehensive, international: independent, economic: central, security: adversary_cutoff,
+     objective: {type: max_net_value}}
+  S08_reallocation:
+    {fiscal: reallocation, institutional: existing, international: independent, economic: central, security: adversary_cutoff,
+     objective: {type: max_net_value}}
+  S09_trusted_disruption:
+    {fiscal: expanded, institutional: existing, international: independent, economic: central, security: trusted_disruption,
+     objective: {type: min_fiscal}}
+  S10_correlated_upstream:
+    {fiscal: expanded, institutional: existing, international: independent, economic: central, security: correlated,
+     objective: {type: min_fiscal}}
+  S11_delayed_commissioning:
+    {fiscal: expanded, institutional: existing, international: independent, economic: central, security: delayed,
+     objective: {type: min_fiscal}}
+  S12_high_capex:
+    {fiscal: limited, institutional: existing, international: independent, economic: high_capex, security: adversary_cutoff,
+     objective: {type: max_net_value}}
+  S13_commodity_shock:
+    {fiscal: limited, institutional: existing, international: independent, economic: commodity_shock, security: adversary_cutoff,
+     objective: {type: max_net_value}}
+  S14_fragmentation:
+    {fiscal: expanded, institutional: existing, international: fragmentation, economic: central, security: adversary_cutoff,
+     objective: {type: min_fiscal}}
+  S15_weighted_normative:
+    # NORMATIVE: the weights below are a value judgement for illustration, not a model result.
+    {fiscal: limited, institutional: incremental, international: independent, economic: central, security: adversary_cutoff,
+     objective: {type: weighted, weights: {net_value: 1, emissions: 1, jobs: 0.5, affordability: 1},
+                 scales: {net_value: 100, emissions: 10, jobs: 1000, affordability: 100}}}
+
+# Interoperability dividend: the same requirements and objective under three international regimes.
+dividend:
+  objective: {type: min_fiscal}
+  fiscal: expanded
+  institutional: existing
+  economic: central
+  security: [adversary_cutoff, correlated]
+  regimes: {domestic_only: domestic_only, independent: independent, coordinated: coordinated, coordinated_optional: coordinated_optional}
+  families: {magnets: [SYN_MAG], graphite: [SYN_GRA], electrical_steel: [SYN_GOES]}
+
+# Trade-off frontiers.
+frontiers:
+  resilience_cost:      # min fiscal cost as the common resilience floor rises
+    base: S03_min_fiscal_for_floors
+    capabilities: [SYN_MAG, SYN_GRA, SYN_GOES, SYN_XFMR]
+    floors: [0, 0.2, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+  budget_value:         # max net value as the annual budget rises
+    base: S01_central
+    budgets: [0, 50, 100, 150, 200, 250, 300, 400, 500, 600, 800]
+  value_emissions:      # epsilon-constraint: max net value subject to rising emissions floors
+    base: S01_central
+    emissions_min: [0, 20, 40, 60, 80]
+
+# Robustness: base scenarios to count selection frequency over, and one-at-a-time parameter perturbations.
+robustness:
+  scenarios: [S01_central, S06_incremental_reform, S08_reallocation, S12_high_capex, S13_commodity_shock, S09_trusted_disruption,
+              S10_correlated_upstream, S11_delayed_commissioning, S14_fragmentation, S03_min_fiscal_for_floors]
+  oat_base: S01_central
+  perturb: [additionality_low, additionality_high, resource_cost_minus30, resource_cost_plus30, mcpf_0, mcpf_0.5]
+  marginal_values:
+    base: S01_central
+    budget_step: 25

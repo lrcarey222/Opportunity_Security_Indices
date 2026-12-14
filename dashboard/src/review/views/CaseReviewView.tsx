@@ -55,7 +55,8 @@ import {
   type FlowActionV2,
   type FlowStepV2,
 } from '../flow.ts';
-import { REVEALING_FACT_IDS } from '../manifest.ts';
+// not from manifest.ts: that is the authoring validator, and Vite 8 would bring its whole QC chunk to this page
+import { REVEALING_FACT_IDS } from '../revealingFacts.ts';
 import {
   CONFIDENCE_LEVEL_LABEL,
   DONT_KNOW,

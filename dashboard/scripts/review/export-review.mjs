@@ -2,8 +2,10 @@
 // Expert-review exports (docs/QC_SYSTEM_DESIGN.md 6.5): reviewer submissions and packets -> the qc_*.csv
 // files (qc_review_responses, qc_case_results, qc_method_feedback, qc_data_issues, qc_framework_answers,
 // qc_decision_use, qc_threat_reviews, qc_priority_fixes and, for UX v2 reviews, qc_evidence_gaps; v1 and v2
-// submissions mix freely, the v2 columns of qc_review_responses / qc_case_results follow the v1 ones) plus
-// export_summary.json (which counts the v2 case reviews). IO only: the row logic is
+// submissions mix freely, the v2 columns of qc_review_responses / qc_case_results follow the v1 ones), the
+// rapid-fire answers (qc_rapid_fire, one row per statement answered or skipped; --rapid-fire names the statement set
+// for the text, product and polarity columns) plus export_summary.json (which counts the v2 case reviews and the
+// rapid-fire rounds). IO only: the row logic is
 // src/review/exports.ts and the validation src/review/manifest.ts, imported as TypeScript (Node >= 24 strips
 // the types). Reviewers appear as pseudonymous codes; names only with --include-names, never an anonymous
 // reviewer's.
@@ -14,7 +16,7 @@
 //
 //   node scripts/review/export-review.mjs --submissions <dir|file> [<file> ...] --out <dir>
 //        [--cases <cases.json>] [--adjudications <file>] [--cards <method_cards.json>]
-//        [--scenarios <framework_scenarios.json>] [--include-names] [--strict]
+//        [--scenarios <framework_scenarios.json>] [--rapid-fire <rapid_fire.json>] [--include-names] [--strict]
 //
 // --submissions reads every *.json below a directory, or the files given: a submission, an array of them,
 // a packet ({schema: "aib-review-packet", submissions: [...]}) or {submissions: [...]}. Invalid submissions
@@ -30,11 +32,11 @@ import { validateCasesFile, validateFrameworkScenarios, validateMethodCards, val
 import { PACKET_SCHEMA } from '../../src/review/sink.ts';
 
 const USAGE =
-  'usage: node scripts/review/export-review.mjs --submissions <dir|file> [<file> ...] --out <dir> [--cases <cases.json>] [--adjudications <file>] [--cards <file>] [--scenarios <file>] [--include-names] [--strict]';
+  'usage: node scripts/review/export-review.mjs --submissions <dir|file> [<file> ...] --out <dir> [--cases <cases.json>] [--adjudications <file>] [--cards <file>] [--scenarios <file>] [--rapid-fire <file>] [--include-names] [--strict]';
 
 /** Parse argv (after the script) into options; throws with the usage on a malformed command line. */
 export function parseArgs(argv) {
-  const o = { submissions: [], out: null, cases: null, adjudications: null, cards: null, scenarios: null, includeNames: false, strict: false };
+  const o = { submissions: [], out: null, cases: null, adjudications: null, cards: null, scenarios: null, rapidFire: null, includeNames: false, strict: false };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     const value = () => {
@@ -62,6 +64,9 @@ export function parseArgs(argv) {
         break;
       case '--scenarios':
         o.scenarios = value();
+        break;
+      case '--rapid-fire':
+        o.rapidFire = value();
         break;
       case '--include-names':
         o.includeNames = true;
@@ -229,9 +234,12 @@ export function run(argv, log = console) {
     const v = validateFrameworkScenarios(scenarios);
     if (!v.ok) log.warn(`framework scenarios: ${v.errors.length} problem(s); exported anyway (${v.errors[0]})`);
   }
+  // the rapid-fire statement set: {statements: [...]} (rapid_fire.json) or a list of statements
+  const rapidFire = o.rapidFire ? listOf(readJson(resolve(o.rapidFire)), 'statements').filter((x) => x && typeof x.id === 'string') : [];
+  if (o.rapidFire && !rapidFire.length) log.warn(`rapid-fire statements: ${o.rapidFire} lists none; qc_rapid_fire.csv has no statement text`);
   const adjudications = o.adjudications ? listOf(readJson(resolve(o.adjudications)), 'adjudications') : [];
 
-  const files = csvFiles(subs.valid, cases, adjudications, { includeNames: o.includeNames, cards, scenarios });
+  const files = csvFiles(subs.valid, cases, adjudications, { includeNames: o.includeNames, cards, scenarios, rapidFire });
   const outAbs = resolve(o.out);
   mkdirSync(outAbs, { recursive: true });
   for (const f of files) writeFileSync(join(outAbs, f.name), f.text, 'utf8');
@@ -245,6 +253,7 @@ export function run(argv, log = console) {
     n_adjudications: adjudications.length,
     data_releases: [...new Set(subs.valid.map((s) => s.data_release).filter(Boolean))].sort(),
     n_case_reviews_v2: subs.valid.filter((s) => s.kind === 'case_review' && s.payload?.blind?.ux_version === 2).length,
+    n_rapid_fire_rounds: subs.valid.filter((s) => s.kind === 'rapid_fire').length,
     include_names: o.includeNames,
   };
   writeFileSync(join(outAbs, 'export_summary.json'), `${JSON.stringify(summary, null, 2)}\n`, 'utf8');

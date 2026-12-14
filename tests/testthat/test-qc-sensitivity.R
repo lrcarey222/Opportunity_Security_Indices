@@ -39,7 +39,7 @@ qs_fixture <- function() qs_tbl(
   # the need-floor cap: uncapped 0.80, score 0.03 below the floor 0.10 (and below 0.05) -> stored 0.61, Watch
   qs_cell("CAP", supply_chain_need = 0.61, supply_chain_need_uncapped = 0.80, supply_chain_need_score = 0.03,
           supply_chain_need_cap = "score_below_floor"),
-  # high prize, position exactly 0.75 with capability: Preserve; strictly above 0.75 fails -> Watch: fragile
+  # high prize, position exactly 0.75 with capability: Watch under the strict bar; the inclusive rule gives Preserve: fragile
   qs_cell("EDG", supply_chain_need = 0.2, supply_chain_need_uncapped = 0.2, strategic_industrial_value = 0.8, cp_contender_pct = 0.75),
   # prize 0.62 with a top-quarter position: Preserve; at prize 0.65 (local + band, and the structural 0.65) Watch
   qs_cell("PRZ", supply_chain_need = 0.2, supply_chain_need_uncapped = 0.2, strategic_industrial_value = 0.62, cp_contender_pct = 0.9),
@@ -57,7 +57,7 @@ test_that("the fixture's stored choices are the canonical rule's", {
   x <- qs_fixture()
   ch <- setNames(x$strategic_choice, x$iso3)
   expect_equal(unname(ch[c("FRG", "SNS", "STB", "CAP", "EDG", "DEP", "SEC", "NAS")]),
-               c("partner", "watch", "partner", "watch", "preserve", "accelerate", "secure", "not_assessed"))
+               c("partner", "watch", "partner", "watch", "watch", "accelerate", "secure", "not_assessed"))
   expect_true(is.na(ch[["EXC"]]))
 })
 
@@ -82,7 +82,7 @@ test_that("cells are classed fragile, sensitive, stable and not testable as desi
   # drivers and flip lists
   expect_match(cl$local_flips[cl$iso3 == "FRG"], "need_plus:watch")
   expect_equal(cl$drivers[cl$iso3 == "FRG"], "supply_chain_need")
-  expect_match(cl$local_flips[cl$iso3 == "EDG"], "cp_strict:watch")
+  expect_match(cl$local_flips[cl$iso3 == "EDG"], "cp_strict:preserve")
   expect_match(cl$structural_flips[cl$iso3 == "SNS"], "need_060:partner")
   expect_true(is.na(cl$local_flips[cl$iso3 == "SNS"]))
   expect_match(cl$structural_flips[cl$iso3 == "DEP"], "dn_min_families_2:watch")

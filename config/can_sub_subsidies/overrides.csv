@@ -1,0 +1,14 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+Northvolt AB,,,,,,1.0,Northvolt AB debenture written off in full after the 2024-25 bankruptcy (realised loss),,,
+Northvolt Six land,,,,,,0.17,Northvolt Six land loan: about 200m of 240m reportedly recovered (realised loss about 17%),,,
+Lion Electric|Taiga Motors,,,,,,1.0,Lion Electric and Taiga Motors went into creditor protection; Investissement Quebec positions treated as lost (realised),,,
+Lithion,,,,,,0.5,Lithion recycling: creditor protection; partial loss assumed (verify),,,
+KXL|Keystone,,,,,,0.889,Alberta Keystone XL equity: CAD 1.33bn loss booked on CAD 1.5bn after the 2021 cancellation,,,
+TIER\) Fund,Industrial decarbonisation|All:0.6;Cross-cutting energy|All:0.4,,,,,,,,,"TIER Fund grants via Emissions Reduction Alberta and others: industrial decarbonisation, CCUS, hydrogen and clean technology (split indicative); financed by industrial carbon-pricing payments"
+Petrochemicals Incentive|polyethylene,Gas|Refining,,,,,,,,,Petrochemical (gas-feedstock) incentives: fossil producer support
+Northern Energy Advantage,,,,,FALSE,,,,,"Industrial electricity-price rebate (energy-cost relief, excluded as elsewhere)"
+Exploration Tax Credit|Flow-Through|Flow-through|ressources,,,,,,0.4,Provincial mineral-exploration credits cover all minerals (gold dominates): 40% energy and critical-minerals share assumed (verify),,,All-mineral exploration credit scaled to an assumed in-scope share
+Mining Tax Processing Allowance,Critical minerals (other)|Refining,,,,,0.4,Ontario processing allowance covers all metals: 40% in-scope share assumed (verify),,,
+Transportez vert|cocamionage,Electric Vehicles|Deployment:0.6;Transport (non-EV)|All:0.4,,,,,,,,,Quebec efficient and electric truck programmes; EV share assumed 60%
+Innov-R,Cross-cutting energy|All,,,,,,,,,GHG-reduction R&D
+Non-repayable contribution \(FDE\),Electric Vehicles|Components,,,,,,,,,Electric commercial vehicle components

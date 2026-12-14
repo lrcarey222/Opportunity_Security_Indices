@@ -1,0 +1,12 @@
+{
+  "dataset": "pilot_us",
+  "memo_release": "2 December 2026",
+  "memo_git_commit": "0c79f765",
+  "posture_created": "2026-12-02T22:26:53Z",
+  "aib_created": "2026-11-26T00:36:29Z",
+  "capabilities": 11,
+  "interventions": 37,
+  "interventions_with_complete_core_parameters": 0,
+  "calibrated_optimisation": "not run: no intervention has its core parameters (see data_gaps.csv)",
+  "classification_conflicts": ["US_REE_MAG", "US_CATHODE", "US_GOES"]
+}

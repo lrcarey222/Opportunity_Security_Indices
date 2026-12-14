@@ -1,0 +1,225 @@
+study:
+  study_id: zwick2017tax
+  title: "Tax Policy and Heterogeneous Investment Behavior"
+  authors: ["Zwick, Eric", "Mahon, James"]
+  year: 2017
+  journal_or_publisher: "American Economic Review"
+  doi: "10.1257/aer.20140855"
+  working_paper_id: ""
+  url: "https://www.ericzwick.com/stimulus/stimulus.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 21876 (2016)", url: "https://doi.org/10.3386/w21876", relation: earlier_working_paper}
+  summary: >-
+    Uses US corporate tax returns for over 120,000 firms to estimate how temporary bonus depreciation
+    (2001-2004 and 2008-2010) changed equipment investment. Identification compares firms in industries whose
+    typical assets have long tax lives (large present-value gain from bonus) with firms in short-life industries
+    (small gain), a difference-in-differences on continuous exposure with placebo and pre-trend checks. Eligible
+    investment rose substantially relative to the counterfactual. The response is concentrated: small and
+    cash-constrained firms respond far more than large firms, and firms without current taxable income show no
+    detectable response because a deduction they can only carry forward is not valued. The design identifies
+    relative, not aggregate general-equilibrium, effects and says nothing about whether the extra investment was
+    productive or merely retimed.
+  research_designs: [difference_in_differences, observational_regression]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [additionality]
+  countries: [USA]
+  technologies: [economy_wide]
+  study_period: "1993-2010"
+  funding_conflicts: "Doctoral and school research funding (HBS, Neubauer Family Foundation, Chicago Booth); authors declare no relevant financial interests; data access via US Treasury OTA."
+  full_text_availability: open_access
+  sources_consulted: ["https://api.crossref.org/works?query.bibliographic=Tax+Policy+and+Heterogeneous+Investment+Behavior", "https://www.ericzwick.com/stimulus/stimulus.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via Crossref (AER DOI and NBER w21876). Read the AER published typeset PDF hosted on the author's website: abstract, introduction, Tables 3, 6 and 7. Journal page = PDF page + 216."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Within-time comparison of differently exposed industries; placebo on ineligible investment is null; pre-trends smooth."}
+    identification_strategy: {rating: high, note: "Exposure from industry asset-life mix set by tax schedules, not by firm choice."}
+    measurement_quality: {rating: high, note: "Administrative tax-return investment data for eligible and ineligible capital."}
+    counterfactual_credibility: {rating: moderate, note: "Short-life industries as controls; industry shocks coinciding with recessions remain a residual threat."}
+    sample_coverage: {rating: high, note: "Large sample of public and private corporations, half smaller than the smallest Compustat firms."}
+    statistical_uncertainty: {rating: high, note: "Firm-clustered SEs reported; main coefficients precisely estimated."}
+    robustness: {rating: high, note: "Stable to cash-flow controls, industry trends, alternative dependent variables (Tables 3-4)."}
+    external_validity: {rating: moderate, note: "Temporary, broad, economy-wide timing incentive in recessions; not a targeted sectoral subsidy."}
+    transparency_reproducibility: {rating: low, note: "Confidential IRS microdata; not publicly replicable."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: moderate, note: "Speaks to tax-credit/depreciation design (refundability, cash timing, firm size), not to sector targeting."}
+  bias_risks:
+    selection_bias: {level: low, note: "Treatment intensity set by industry asset mix, not firm application."}
+    policy_endogeneity: {level: some_concerns, note: "Bonus enacted in recessions; addressed by within-year comparison but industry-cycle co-movement possible."}
+    reverse_causality: {level: low, note: "Firm investment does not set the national tax schedule."}
+    omitted_variables: {level: some_concerns, note: "Industry-specific shocks correlated with asset life could bias estimates; authors test trends and macro co-movement."}
+    pre_trend_violation: {level: low, note: "Graphical pre-trends smooth in both episodes."}
+    anticipation_effects: {level: some_concerns, note: "Temporary incentives induce retiming; estimates partly capture intertemporal shifting."}
+    treatment_heterogeneity: {level: some_concerns, note: "Explicitly documented: large differences by size, cash and tax position."}
+    spillovers_to_controls: {level: some_concerns, note: "GE price effects absorbed by time fixed effects; aggregate effect not identified."}
+    survivorship_bias: {level: low, note: "Panel of tax filers; entry/exit not central."}
+    publication_bias: {level: unclear, note: "Not assessable from a single study."}
+    model_dependence: {level: low, note: "Reduced-form estimates; elasticity conversions depend on discount rate assumptions."}
+  us_applicability: {rating: high, note: "Directly US tax policy; relevant to IRA/OBBBA expensing and transferability design, though not to sector-specific credits."}
+
+policy_cases:
+  - policy_case_id: zwick2017tax-pc1
+    program: "US federal bonus depreciation (2001-2004 and 2008-2010)"
+    instrument_ids: [accelerated_depreciation]
+    objective: "Countercyclical stimulus of business equipment investment."
+    rationales: [none_identified]
+    rationale_evidence: "Macroeconomic stabilisation rationale; the study does not test a market-failure rationale, though its heterogeneity results are consistent with financial frictions."
+    barriers: [high_cost_of_capital, limited_access_to_finance]
+    country: USA
+    geographic_scale: national
+    technologies: [economy_wide]
+    supply_chain_nodes: [cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2001-2004; 2008-2010"
+    policy_intensity: "30 to 100 percent first-year bonus depreciation on eligible equipment, varying by year"
+    eligibility: "All firms investing in eligible equipment with recovery periods of 20 years or less."
+    conditionality: "None beyond eligible investment; benefit realised only against taxable income (non-refundable)."
+    design_features: [duration, eligibility, technology_neutrality, targeting_precision]
+    complementary_policies: "Section 179 small-business expensing; loss carryback extensions in 2008-2010."
+    institutional_arrangements: "Administered through the corporate income tax by IRS."
+
+findings:
+  - finding_id: zwick2017tax-f1
+    policy_case_id: zwick2017tax-pc1
+    research_question: "Do accelerated depreciation incentives increase eligible business investment?"
+    pillar: tools
+    outcome_id: capital_expenditure
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Bonus depreciation raised eligible investment of more-exposed firms relative to less-exposed firms by about 10 percent in 2001-2004 and 17 percent in 2008-2010, with a placebo showing no effect on ineligible investment."
+    mechanism: "Bringing deductions forward raises their present value, lowering the effective cost of equipment."
+    conditions: "Temporary incentive during recessions; relative effect across industries with different asset lives."
+    limitations: "Relative estimate: aggregate and general-equilibrium effects absorbed by time effects; part of the response is likely intertemporal shifting of investment from later years."
+    design_features_tested: [{feature: duration, result: "Temporary incentive; large responses consistent with retiming as well as new investment."}]
+    source_location: "Abstract p. 217; Section I p. 218; Table 3 p. 230"
+    strategic_choices: [catch_up, accelerate]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at abstract p. 217 (10.4 and 16.9 percent), placebo on ineligible investment (Section II) and Table 3 p. 230."
+  - finding_id: zwick2017tax-f2
+    policy_case_id: zwick2017tax-pc1
+    research_question: "Does the response to investment tax incentives vary by firm size and financial constraint?"
+    pillar: tools
+    outcome_id: capital_expenditure
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Small firms respond roughly twice as strongly as big firms, and low-cash and non-dividend-paying firms respond more; the largest firms, which account for most investment, respond in line with earlier modest estimates."
+    mechanism: "Financial frictions or fixed adjustment costs amplify the response of constrained firms to immediate cash-flow benefits."
+    conditions: "Split-sample estimates by pre-policy sales deciles, dividend status and lagged cash."
+    limitations: "Splits are on pre-determined characteristics but not randomly assigned; differences could reflect industry composition."
+    design_features_tested: [{feature: firm_size, result: "Small-firm semi-elasticity significantly larger than big-firm (p=0.03)."}]
+    source_location: "Table 6, p. 237; Section I p. 219"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 6 p. 237 (small 6.29 vs big 3.22, p = 0.030; no-dividend and low-cash larger) and p. 219 (largest firms in line with past studies)."
+  - finding_id: zwick2017tax-f3
+    policy_case_id: zwick2017tax-pc1
+    research_question: "Do firms without current tax liability respond to non-refundable tax incentives?"
+    pillar: tools
+    outcome_id: capital_expenditure
+    effect_sign: no_detectable_effect
+    assessment: "null"
+    causal_designation: causal_quasi_experimental
+    principal_result: "Firms with no current taxable income show no statistically detectable investment response to bonus depreciation; the effect is concentrated among taxable firms, even though unused deductions can be carried forward."
+    mechanism: "Firms heavily discount or ignore future tax benefits; only immediate cash flow moves investment."
+    conditions: "Non-refundable deductions; firms in tax-loss positions."
+    limitations: "Taxable status correlates with growth prospects; authors address with narrow-bandwidth comparisons near the threshold."
+    design_features_tested: [{feature: generosity, result: "Incentives realised only in the future did not move loss-making firms; the authors conclude that policies with immediate payoffs work best (refundability or transferability is an NEIS inference)."}]
+    source_location: "Table 7, p. 240; Section IV p. 239-240"
+    strategic_choices: [catch_up, accelerate]
+    relevance: high
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: result confirmed at Table 7 and p. 239 (nontaxable semi-elasticity indistinguishable from zero, 3.8 for taxable). Corrected the design note: the authors conclude that policies yielding immediate payoffs work best (p. 246); refundable or transferable designs are an NEIS inference, not the authors' claim."
+effect_estimates:
+  - estimate_id: zwick2017tax-e1
+    finding_id: zwick2017tax-f1
+    outcome_measure: "log(eligible investment), intensive margin"
+    treatment_measure: "z(N,t): present value of a dollar of eligible investment deductions, industry level"
+    estimate: 3.69
+    unit: "semi-elasticity of investment with respect to z"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.53
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "735,341 firm-years; 128,001 firms"
+    estimation_method: "Difference-in-differences on continuous exposure with firm and year fixed effects"
+    specification: "Baseline, no controls"
+    time_horizon: "Same year"
+    baseline: "Firms in short-recovery-period industries"
+    geography: USA
+    technology: economy_wide
+    transferability: "Broad equipment incentive; not sector-targeted."
+    source_location: "Table 3, col. 1, p. 230"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 3 col. 1 (p. 230): 3.69 (0.53), 735,341 obs, 128,001 firms."
+  - estimate_id: zwick2017tax-e2
+    finding_id: zwick2017tax-f2
+    outcome_measure: "log(eligible investment), small firms (bottom three sales deciles)"
+    treatment_measure: "z(N,t)"
+    estimate: 6.29
+    unit: "semi-elasticity of investment with respect to z"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 1.21
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.01
+    sample_size: "177,620 observations; 29,618 firms"
+    estimation_method: "Baseline intensive-margin DiD, split sample"
+    specification: "Small firms; big-firm estimate 3.22 (0.76); equality test p=0.030"
+    time_horizon: "Same year"
+    baseline: "Short-recovery-period industries"
+    geography: USA
+    technology: economy_wide
+    transferability: ""
+    source_location: "Table 6, col. 1, p. 237"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 6 (p. 237): small 6.29 (1.21), big 3.22 (0.76), p = 0.030, N 177,620, 29,618 firms."
+  - estimate_id: zwick2017tax-e3
+    finding_id: zwick2017tax-f3
+    outcome_measure: "log(eligible investment), nontaxable firms (z slope in model fully interacted with taxable status)"
+    treatment_measure: "z(N,t) for firms with negative net income before depreciation"
+    estimate: -0.15
+    unit: "semi-elasticity of investment with respect to z"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.90
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_significant
+    sample_size: "735,341 firm-years; 128,001 firms"
+    estimation_method: "Intensive-margin DiD with taxable-status interactions"
+    specification: "Taxable x z = 3.83 (0.79); nontaxable coefficient shown"
+    time_horizon: "Same year"
+    baseline: "Short-recovery-period industries"
+    geography: USA
+    technology: economy_wide
+    transferability: "Relevant to non-refundable vs refundable/transferable credit design."
+    source_location: "Table 7, col. 1, p. 240"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-09: value -0.15 (0.90) confirmed at Table 7 col. 1 (p. 240); corrected outcome label: it is the nontaxable firms' z slope in the fully interacted model, not an interaction term."

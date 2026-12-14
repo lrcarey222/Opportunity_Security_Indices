@@ -1,0 +1,240 @@
+study:
+  study_id: ito2016sequential
+  title: "Sequential Markets, Market Power, and Arbitrage"
+  authors: ["Ito, Koichiro", "Reguant, Mar"]
+  year: 2016
+  journal_or_publisher: "American Economic Review 106(7): 1921-1957"
+  doi: "10.1257/aer.20141529"
+  working_paper_id: "NBER w20782; RIETI DP 15-E-015"
+  url: "https://www.rieti.go.jp/jp/publications/dp/15e015.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 20782 (2014)", url: "https://www.nber.org/papers/w20782", relation: earlier_working_paper}
+    - {label: "RIETI Discussion Paper 15-E-015 (February 2015), version read", url: "https://www.rieti.go.jp/jp/publications/dp/15e015.pdf", relation: earlier_working_paper}
+  summary: >-
+    A market-design paper, not a policy evaluation. The authors model dominant firms selling into a day-ahead market
+    followed by intraday markets when arbitrage is restricted (no virtual bidding, bids capped at plant capacity, the
+    regulator discouraging systematic schedule deviations), and show this yields a declining price path similar to
+    price discrimination. Using unit-level bid and schedule data from the Iberian market in 2010-2012, they document
+    a systematic day-ahead premium that co-moves with measures of market power, and find that fringe wind farms
+    oversell day-ahead to capture it while the four dominant firms withhold. A structural Cournot model then
+    compares a single spot market, sequential markets without arbitrage, and full arbitrage. Sequential markets lower
+    production costs slightly, and full arbitrage lowers prices for consumers but does not raise total welfare,
+    because it shifts output away from efficient dispatch when firms have market power.
+  research_designs: [theoretical, observational_regression, instrumental_variables, structural_model]
+  primary_design: structural_model
+  pillars: [tools]
+  themes: []
+  countries: [ESP, PRT]
+  technologies: [electric_grid, wind]
+  study_period: "2010-2012"
+  funding_conflicts: "Ito acknowledges financial support from the Stanford Institute for Economic Policy Research; part of the study was conducted while Ito was an adjunct fellow at RIETI. No conflicts disclosed in the version read."
+  full_text_availability: open_working_paper_version
+  sources_consulted: ["https://api.openalex.org/works/doi:10.1257/aer.20141529", "https://www.rieti.go.jp/jp/publications/dp/15e015.pdf"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-12", notes: "Request NR2-061. Bibliographic details verified via OpenAlex (AER 106(7):1921-1957). NBER PDF returned HTTP 403; read the open RIETI DP 15-E-015 (Feb 2015) version: abstract, introduction pp. 1-5, data section p. 16, Table 2-4 discussion pp. 19-26, counterfactual pp. 33-34, Tables 2, 3, 4 and 6 (pp. 39-42). Page and table numbers refer to the RIETI version and may differ in the AER article. Marginal to NEIS: context for PTC-versus-CfD and market-design questions only."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: moderate, note: "Reduced-form results test model predictions rather than a policy change; the welfare comparison is valid within the Cournot model."}
+    identification_strategy: {rating: moderate, note: "Premium regressions on demand and residual-demand slopes, instrumented with weather in one column; arbitrage regressions use firm and day fixed effects with a predicted premium."}
+    measurement_quality: {rating: high, note: "Unit-level bids and schedules from the market and system operator; marginal costs built from plant data and fuel and CO2 prices."}
+    counterfactual_credibility: {rating: moderate, note: "Counterfactual market regimes are simulated in a stylised Cournot model on a sample of hours."}
+    sample_coverage: {rating: high, note: "All bidding units in the Iberian market, 2010-2012."}
+    statistical_uncertainty: {rating: high, note: "Clustered standard errors reported; very large samples."}
+    robustness: {rating: moderate, note: "Results similar using Spanish operator data or Iberian bid data; two assumptions about intraday elasticity in the counterfactuals."}
+    external_validity: {rating: low, note: "Specific to an oligopolistic European wholesale market with banned virtual bidding."}
+    transparency_reproducibility: {rating: moderate, note: "Public market data; AER replication package expected but not checked."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified; academic funding."}
+    neis_relevance: {rating: low, note: "Market-design mechanism; no industrial-policy instrument evaluated."}
+  bias_risks:
+    selection_bias: {level: low, note: "Full market census."}
+    policy_endogeneity: {level: not_applicable, note: "No policy change evaluated."}
+    reverse_causality: {level: some_concerns, note: "Residual-demand slopes are partly firm choices; addressed with weather instruments in one specification."}
+    omitted_variables: {level: some_concerns, note: "Premium may also reflect risk aversion or forecast errors, which the authors discuss but cannot fully exclude."}
+    pre_trend_violation: {level: not_applicable, note: "No before-after design."}
+    anticipation_effects: {level: not_applicable, note: "No policy event."}
+    treatment_heterogeneity: {level: some_concerns, note: "Behaviour differs sharply by firm type and hour, which the paper models explicitly."}
+    spillovers_to_controls: {level: not_applicable, note: "No control group."}
+    survivorship_bias: {level: low, note: "All active units observed."}
+    publication_bias: {level: unclear, note: "Single-market study."}
+    model_dependence: {level: high, note: "Welfare results depend on Cournot conduct, the share of wind overselling assumed and intraday elasticity assumptions."}
+  us_applicability: {rating: low, note: "US ISOs allow virtual bidding; relevant only as a caution that price convergence is not the same as efficiency in renewable-support market design."}
+
+policy_cases:
+  - policy_case_id: ito2016sequential-pc1
+    program: "Iberian (MIBEL) wholesale electricity market design: day-ahead auction plus intraday auctions with virtual bidding prohibited"
+    legislation: []
+    instrument_ids: [market_design_reform]
+    objective: "Efficient, reliable allocation of hourly electricity production through sequential markets."
+    rationales: [none_identified]
+    rationale_evidence: "The relevant failure is market power in an oligopoly, which is not one of the industrial-policy rationales; the paper establishes it empirically for this market."
+    barriers: [coordination_failure]
+    country: ESP
+    geographic_scale: regional_bloc
+    technologies: [electric_grid, wind]
+    supply_chain_nodes: [Deployment]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "2010-2012 (sample)"
+    policy_intensity: ""
+    eligibility: "Generators and buyers in Spain and Portugal; four dominant firms held about 68 percent of generation"
+    conditionality: "Bids limited to plant capacity; regulator discourages systematic deviations between scheduled and actual output"
+    design_features: [market_concentration, competition_discipline]
+    complementary_policies: "Renewable 'special regime' producers participate in the market"
+    institutional_arrangements: "Market operator (OMIE) and Spanish system operator"
+
+findings:
+  - finding_id: ito2016sequential-f1
+    policy_case_id: ito2016sequential-pc1
+    research_question: "Does restricted arbitrage in sequential power markets let dominant firms raise forward prices?"
+    pillar: tools
+    outcome_id: producer_rents
+    effect_sign: increase
+    assessment: adverse
+    causal_designation: associational
+    principal_result: "The day-ahead price is systematically above later intraday prices, especially in afternoon and evening hours, and the premium rises with forecast demand and with less elastic day-ahead residual demand, consistent with dominant firms exercising market power."
+    mechanism: "A residual monopolist withholds in the first market and sells more at lower prices later, as in dynamic price discrimination."
+    conditions: "Oligopolistic market with virtual bidding banned and capacity-capped bids."
+    limitations: "Associations testing model predictions; risk premia and forecast errors not fully excluded."
+    design_features_tested: [{feature: market_concentration, result: "Premium tracks measures of dominant firms' ability to exercise market power."}]
+    source_location: "pp. 19-20; Table 2, p. 39; Table 3, p. 40"
+    strategic_choices: []
+    relevance: low
+    verification_status: draft_extraction
+  - finding_id: ito2016sequential-f2
+    policy_case_id: ito2016sequential-pc1
+    research_question: "Which renewable generators arbitrage price gaps between sequential markets?"
+    pillar: tools
+    outcome_id: producer_rents
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: associational
+    principal_result: "Fringe-owned wind farms oversell in the day-ahead market when the predicted premium is high and buy back later, while wind farms owned by dominant firms show little such arbitrage and dominant firms' total output is undersold day-ahead."
+    mechanism: "Wind farms rarely produce at capacity and have stochastic output, so schedule deviations escape regulatory scrutiny; dominant firms gain from the premium and do not arbitrage it."
+    conditions: "Iberian market 2010-2012; fringe arbitrage limited by capacity and regulatory constraints."
+    limitations: "Fixed-effects associations with a predicted premium."
+    design_features_tested: []
+    source_location: "pp. 3, 26; Table 4, p. 41"
+    strategic_choices: []
+    relevance: low
+    verification_status: draft_extraction
+  - finding_id: ito2016sequential-f3
+    policy_case_id: ito2016sequential-pc1
+    research_question: "Do sequential markets reduce the cost of market power relative to a single spot market?"
+    pillar: tools
+    outcome_id: system_costs
+    effect_sign: decrease
+    assessment: favourable
+    causal_designation: causal_structural
+    principal_result: "In the structural model, sequential markets of any arbitrage regime yield lower prices and about 1 percent lower total production costs than a single spot market, which the authors scale to roughly 80-100 million euros a year."
+    mechanism: "Forward commitments reduce dominant firms' incentive to withhold, as in Allaz and Vila."
+    conditions: "Cournot conduct; sample of four hours a day, January 2010 to December 2011."
+    limitations: "Valid only within the model; annual scaling is the authors' extrapolation."
+    design_features_tested: []
+    source_location: "p. 34; Table 6, p. 42"
+    strategic_choices: []
+    relevance: low
+    verification_status: draft_extraction
+  - finding_id: ito2016sequential-f4
+    policy_case_id: ito2016sequential-pc1
+    research_question: "Is full arbitrage (e.g. allowing virtual bidding) welfare-improving when firms have market power?"
+    pillar: tools
+    outcome_id: consumer_welfare
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_structural
+    principal_result: "Full arbitrage closes the price gap and gives the lowest day-ahead price, a consumer saving the authors put at 5-6 percent, but slightly raises total production costs as dominant firms withhold more; with sticky intraday adjustment the gains are smaller, so price convergence is not a reliable efficiency test."
+    mechanism: "Arbitrage removes price discrimination, transferring rents to consumers while distorting dispatch."
+    conditions: "Two assumptions about intraday residual-demand elasticity."
+    limitations: "Model-dependent; stylised four-firm Cournot game."
+    design_features_tested: [{feature: competition_discipline, result: "More arbitrage helps consumers but does not discipline withholding in efficiency terms."}]
+    source_location: "pp. 4, 34; Table 6, p. 42"
+    strategic_choices: []
+    relevance: low
+    verification_status: draft_extraction
+
+effect_estimates:
+  - estimate_id: ito2016sequential-e1
+    finding_id: ito2016sequential-f2
+    outcome_measure: "Day-ahead overselling by fringe wind farms (log difference between day-ahead and first intraday committed quantity)"
+    treatment_measure: "Predicted day-ahead price premium (euro/MWh)"
+    estimate: 0.088
+    unit: "log quantity difference per 1 euro/MWh of predicted premium"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.023
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "6,319,354"
+    estimation_method: "OLS with firm and day fixed effects; SE clustered by day"
+    specification: "Table 4 Panel A, day-ahead market, column 1 (no hour FE)"
+    time_horizon: "Hourly, 2010-2012"
+    baseline: "Mean of dependent variable 0.134"
+    geography: ESP
+    technology: wind
+    transferability: "Market with banned virtual bidding."
+    source_location: "RIETI DP 15-E-015, Table 4 Panel A col. 1, p. 41"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at RIETI DP 15-E-015 Table 4 Panel A col. 1, printed p. 41 (0.088, SE 0.023, N 6,319,354, mean 0.134, no hour FE)"
+  - estimate_id: ito2016sequential-e2
+    finding_id: ito2016sequential-f2
+    outcome_measure: "Day-ahead overselling by dominant firms, all power plants (log difference in committed quantity)"
+    treatment_measure: "Predicted day-ahead price premium (euro/MWh)"
+    estimate: -0.219
+    unit: "log quantity difference per 1 euro/MWh of predicted premium"
+    estimate_type: observed_associational
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.066
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_reported
+    sample_size: "99,009"
+    estimation_method: "OLS with firm and day fixed effects; SE clustered by day"
+    specification: "Table 4 Panel C, day-ahead market, column 1 (no hour FE)"
+    time_horizon: "Hourly, 2010-2012"
+    baseline: "Mean of dependent variable -0.154"
+    geography: ESP
+    technology: electric_grid
+    transferability: ""
+    source_location: "RIETI DP 15-E-015, Table 4 Panel C col. 1, p. 41"
+    verification_status: source_checked
+    verified_by: ai_second_pass
+    check_note: "AI second-pass check 2026-12-12: confirmed at RIETI DP 15-E-015 Table 4 Panel C col. 1, printed p. 41 (-0.219, SE 0.066, N 99,009, mean -0.154, no hour FE)"
+  - estimate_id: ito2016sequential-e3
+    finding_id: ito2016sequential-f3
+    outcome_measure: "Average hourly total production costs (dominant and fringe)"
+    treatment_measure: "Sequential markets with full arbitrage versus spot market only (case b2 = b1)"
+    estimate: 786.7
+    unit: "thousand euros per hour"
+    estimate_type: modelled_counterfactual
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: null
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: not_applicable
+    sample_size: "Hours 8am, noon, 6pm, 9pm, January 2010 - December 2011"
+    estimation_method: "Structural Cournot model with forward and real-time markets"
+    specification: "Table 6, case b2 = b1, Full Arbitrage row"
+    time_horizon: "Hourly average"
+    baseline: "Spot only: 793.2 thousand euros per hour"
+    geography: ESP
+    technology: electric_grid
+    transferability: "Model-specific."
+    source_location: "RIETI DP 15-E-015, Table 6, p. 42"
+    verification_status: draft_extraction
+    check_note: "AI second-pass check 2026-12-12: corrected estimate from 783.3 to 786.7. In Table 6 (printed p. 42), case b2 = b1, total costs are listed in row order Full Arbitrage 786.7, Wind 20% 783.3, No arbitrage 783.3, Strategic arbitrage 783.5; the layout-garbled table was misread. Still below spot-only 793.2 (about 0.8 percent lower), consistent with the text on p. 34 that arbitrage raises costs relative to other sequential regimes."

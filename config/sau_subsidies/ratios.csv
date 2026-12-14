@@ -1,0 +1,9 @@
+agency_regex,instrument,subsidy_ratio,basis
+Ministry of Finance,equity,0.052,SEC 2020 mudaraba conversion and 2025 settlement: SEC records a fair-value concession of SAR 8.75bn (5.2%); upper bound about 31% as a market hybrid
+Saudi Industrial Development,loan,0.30,SIDF interest-free loans with fees of about 0.5-2.1% a year vs SAIBOR-based market cost (2022-2025 rows)
+National Development Fund,loan,0.10,National Infrastructure Fund project loan to NEOM Green Hydrogen (placeholder; verify)
+Public Investment Fund,loan,0.20,"PIF delayed-draw loan to Lucid: rate undisclosed, unsecured (placeholder)"
+Public Investment Fund,equity,0,PIF targets commercial returns (7.2% a year 2017-24); stakes alongside private partners at 0 (Lucid sensitivity in docs)
+*,loan,0,Market terms unless evidence otherwise
+*,equity,0,State equity at market terms unless evidence otherwise
+*,guarantee,0,Guarantees at 0% unless called

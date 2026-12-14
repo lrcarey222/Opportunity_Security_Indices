@@ -12,6 +12,10 @@
 # insufficient-evidence answers per case). They read the v2 export columns tolerantly: exports without them make
 # each section say there is no data.
 #
+# Section 10 summarises the rapid-fire statements (qc_rapid_fire.csv: short statements the Explorer makes, rated or
+# skipped; each reviewer's latest round). It says "No rapid-fire answers recorded yet." without that export. The
+# rapid-fire export alone does not count as expert reviews for the other sections.
+#
 # Every input is optional: a result file that does not exist is listed as not run, and with no review exports
 # every review section says "No expert reviews recorded yet" while the automated sections still render. Output
 # is deterministic for the same inputs and date (rows are sorted; nothing reads the clock).
@@ -39,7 +43,7 @@ QC_REPORT_RESULT_FILES <- c(
 )
 QC_REPORT_EXPORT_FILES <- c("qc_review_responses.csv", "qc_case_results.csv", "qc_method_feedback.csv", "qc_data_issues.csv",
                             "qc_framework_answers.csv", "qc_decision_use.csv", "qc_threat_reviews.csv", "qc_priority_fixes.csv",
-                            "qc_evidence_gaps.csv")
+                            "qc_evidence_gaps.csv", "qc_rapid_fire.csv")
 # Columns never rendered (identity): names, organisations, contact details and the pseudonymous codes.
 QC_REPORT_PRIVATE_COLS <- "(^|_)(name|organization|organisation|email|code|id)$"
 QC_REPORT_PRIVATE_KEEP <- c("case_id", "card_id", "scenario_id", "submission_id", "check_id", "group_id", "metric_id", "campaign_id")
@@ -152,7 +156,8 @@ qc_report_cases_df <- function(cases) {
                                                    country_groups = g(x, "country_groups"), stage = g(x, "stage"), stringsAsFactors = FALSE)))
 }
 
-qc_report_any_review <- function(exports) any(vapply(exports, qc_report_has, logical(1)))
+# The rapid-fire export (section 10) is not a case review: it alone leaves the other review sections empty.
+qc_report_any_review <- function(exports) any(vapply(exports[setdiff(names(exports), "qc_rapid_fire.csv")], qc_report_has, logical(1)))
 qc_report_case_rows <- function(exports) {
   cr <- exports[["qc_case_results.csv"]]
   if (!qc_report_has(cr) || sum(qc_report_num(qc_report_col(cr, "n_reviews")) > 0, na.rm = TRUE) == 0) NULL else cr
@@ -384,7 +389,7 @@ qc_report_disagreements <- function(exports) {
 }
 
 qc_report_data_issues <- function(results, exports) {
-  out <- c("## 10. Critical data issues", "", "### Automated", "")
+  out <- c("## 11. Critical data issues", "", "### Automated", "")
   fails <- qc_report_check_rows(results, "fail")
   out <- c(out, if (is.null(fails)) "No automated check failed." else qc_report_md_table(fails, 30), "")
   tpf <- results[["pipeline_trade_production_flags.csv"]]
@@ -410,7 +415,7 @@ qc_report_data_issues <- function(results, exports) {
 }
 
 qc_report_robustness <- function(results, neis = QC_REPORT_NEIS) {
-  out <- c("## 11. Sensitive and fragile conclusions", "",
+  out <- c("## 12. Sensitive and fragile conclusions", "",
            paste0("Fragile: a local spec (a decision threshold moved by the borderline band, 0.05, one at a time, or the strict reading of ",
                   "Competitive Position >= 0.75) changes the choice. Sensitive: only a structural alternative does. A fence change (yard ",
                   "change) is more consequential than a change of mode inside a fence. Robustness is not data quality and not expert agreement."), "")
@@ -457,7 +462,7 @@ qc_report_robustness <- function(results, neis = QC_REPORT_NEIS) {
 }
 
 qc_report_method <- function(results, exports) {
-  out <- c("## 12. Methodological issues", "", "### From the automated runs", "")
+  out <- c("## 13. Methodological issues", "", "### From the automated runs", "")
   pr <- results[["pipeline_robustness_summary.csv"]]
   auto <- character()
   if (qc_report_has(pr)) {
@@ -508,7 +513,7 @@ qc_report_method <- function(results, exports) {
 }
 
 qc_report_changes <- function(exports) {
-  out <- c("## 13. Changes made because of peer review", "")
+  out <- c("## 14. Changes made because of peer review", "")
   if (!qc_report_any_review(exports)) return(c(out, QC_REPORT_NO_REVIEWS, ""))
   di <- exports[["qc_data_issues.csv"]]
   rc <- as.character(qc_report_col(di, "resolution_commit"))
@@ -524,7 +529,7 @@ qc_report_changes <- function(exports) {
 
 qc_report_limitations <- function(results, exports, audits) {
   missing <- setdiff(names(QC_REPORT_RESULT_FILES), names(results))
-  out <- c("## 14. Remaining limitations", "",
+  out <- c("## 15. Remaining limitations", "",
            "- Passing checks show that outputs are reproducible and internally consistent, not that the analysis is right.",
            "- Expert results are structured elicitation from a small, non-random set of reviewers; they are not representative polling and no agreement share is a release gate.",
            "- The Secure override (posture engine Tests 1-5) is not re-run by the sensitivity analysis; Secure cells are classed not testable.",
@@ -594,6 +599,7 @@ qc_report_build <- function(results = list(), exports = list(), cases = NULL, au
     qc_report_taxonomy_v2(exports),
     qc_report_prior_persuasion(exports),
     qc_report_evidence_gaps(exports),
+    qc_report_rapid_fire(exports),
     qc_report_data_issues(results, exports),
     qc_report_robustness(results),
     qc_report_method(results, exports),
@@ -773,4 +779,116 @@ qc_report_audit_row <- function(audit, stem) {
              reproduced = v(s$reproduced), differs = v(s$differs), not_reproducible = v(s$not_reproducible),
              provenance_gaps = v(s$provenance_gaps), bundle_differences = v(s$bundle_differences),
              gaps_differs = paste(g[grepl(": differs", g, fixed = TRUE)], collapse = " | "), stringsAsFactors = FALSE)
+}
+
+# ---- rapid fire -------------------------------------------------------------------------------------------------
+# Short statements the shipped Explorer makes, rated -2 (strongly disagree) to +2 (strongly agree) or skipped
+# (qc_rapid_fire.csv, dashboard/src/review/exports.ts: one row per statement answered in a round). Only each
+# reviewer's latest round counts (latest_round); a skip is not an opinion and is kept out of every share and mean.
+# The flags and thresholds are those of the admin dashboard (dashboard/src/review/aggregate.ts rapidFireSummary).
+
+QC_REPORT_NO_RAPID <- "No rapid-fire answers recorded yet."
+QC_REPORT_RAPID_FILE <- "qc_rapid_fire.csv"
+QC_REPORT_RAPID_MIN_N <- 3L
+QC_REPORT_RAPID_CONTESTED <- 0.4
+QC_REPORT_RAPID_POLARISED <- 0.25
+QC_REPORT_RAPID_LEVELS <- c(strongly_disagree = -2, disagree = -1, neutral = 0, agree = 1, strongly_agree = 2)
+
+# The latest round's rows (by latest_round, else the latest submission per reviewer code); NULL when none.
+qc_report_rapid_rows <- function(exports) {
+  rf <- exports[[QC_REPORT_RAPID_FILE]]
+  if (!qc_report_has(rf) || !all(c("statement_id", "answer") %in% names(rf))) return(NULL)
+  if ("latest_round" %in% names(rf)) {
+    rf <- rf[qc_report_true(rf$latest_round), , drop = FALSE]
+  } else {
+    who <- as.character(qc_report_col(rf, "reviewer_code"))
+    when <- dplyr::coalesce(as.character(qc_report_col(rf, "submitted_at")), as.character(qc_report_col(rf, "created_at")), "")
+    sub <- as.character(qc_report_col(rf, "submission_id"))
+    last <- tapply(paste(when, sub), who, max)
+    rf <- rf[paste(when, sub) == last[who], , drop = FALSE]
+  }
+  rf <- rf[as.character(rf$answer) %in% c(names(QC_REPORT_RAPID_LEVELS), "skip"), , drop = FALSE]
+  if (nrow(rf)) rf else NULL
+}
+
+# n, mean, agree / disagree shares and the skip rate of a set of answers.
+qc_report_rapid_stats <- function(answer) {
+  a <- as.character(answer)
+  r <- a[a %in% names(QC_REPORT_RAPID_LEVELS)]
+  s <- unname(QC_REPORT_RAPID_LEVELS[r])
+  n <- length(r)
+  list(n = n, skips = sum(a == "skip"), mean = if (n) mean(s) else NA_real_,
+       agree = if (n) mean(s > 0) else NA_real_, disagree = if (n) mean(s < 0) else NA_real_,
+       skip_rate = if (length(a)) mean(a == "skip") else NA_real_)
+}
+
+qc_report_rapid_group <- function(rf, by, labels = NULL) {
+  g <- as.character(by)
+  g[is.na(g) | !nzchar(g)] <- "unknown"
+  keys <- sort(unique(g))
+  do.call(rbind, lapply(keys, function(k) {
+    st <- qc_report_rapid_stats(rf$answer[g == k])
+    data.frame(group = if (!is.null(labels) && k %in% names(labels)) labels[[k]] else k, statements = length(unique(rf$statement_id[g == k])),
+               ratings = st$n, mean = round(st$mean, 2), agree = qc_report_pct(st$agree), disagree = qc_report_pct(st$disagree),
+               skipped = qc_report_pct(st$skip_rate), stringsAsFactors = FALSE)
+  }))
+}
+
+qc_report_rapid_fire <- function(exports) {
+  out <- c("## 10. Rapid-fire statements", "")
+  rf <- qc_report_rapid_rows(exports)
+  if (is.null(rf)) return(c(out, QC_REPORT_NO_RAPID, ""))
+  who <- as.character(qc_report_col(rf, "reviewer_code"))
+  n_rev <- length(unique(who[!is.na(who)]))
+  st <- qc_report_rapid_stats(rf$answer)
+  out <- c(out, paste0("Short statements the shipped Explorer makes, each rated from strongly disagree (-2) to strongly agree (+2) or skipped, ",
+                       "in each reviewer's latest round (", n_rev, " reviewer(s); ", st$n, " ratings, ", st$skips, if (st$skips == 1) " skip). " else " skips). ", "Skips are kept out of every ",
+                       "share and mean. A statement is contested when at least ", round(100 * QC_REPORT_RAPID_CONTESTED), "% of at least ",
+                       QC_REPORT_RAPID_MIN_N, " ratings disagree, and polarised when at least ", round(100 * QC_REPORT_RAPID_POLARISED),
+                       "% sit at each end. Disagreement is a lead to investigate, not a vote."), "")
+  ids <- sort(unique(as.character(rf$statement_id)))
+  txt <- as.character(qc_report_col(rf, "statement_text"))
+  per <- do.call(rbind, lapply(ids, function(id) {
+    i <- as.character(rf$statement_id) == id
+    s <- qc_report_rapid_stats(rf$answer[i])
+    a <- as.character(rf$answer[i])
+    low <- if (s$n) sum(a %in% c("disagree", "strongly_disagree")) / s$n else 0
+    high <- if (s$n) sum(a %in% c("agree", "strongly_agree")) / s$n else 0
+    flags <- c(if (s$n >= QC_REPORT_RAPID_MIN_N && low >= QC_REPORT_RAPID_CONTESTED) "contested",
+               if (s$n >= QC_REPORT_RAPID_MIN_N && low >= QC_REPORT_RAPID_POLARISED && high >= QC_REPORT_RAPID_POLARISED) "polarised")
+    t <- stats::na.omit(txt[i])
+    # 'statement_id' would be scrubbed as an identity column by its name; render it as 'ref'
+    data.frame(ref = id, statement = qc_report_trunc(if (length(t)) t[1] else NA, 110), product = as.character(qc_report_col(rf, "product"))[i][1],
+               ratings = s$n, mean = round(s$mean, 2), agree = qc_report_pct(s$agree), disagree_share = s$disagree,
+               skipped = qc_report_pct(s$skip_rate), flags = paste(flags, collapse = ", "), stringsAsFactors = FALSE)
+  }))
+  per <- per[order(-dplyr::coalesce(per$disagree_share, -1), -per$ratings, per$ref), , drop = FALSE]
+  per$disagree <- qc_report_pct(per$disagree_share)
+  per$disagree_share <- NULL
+  per <- per[, c("ref", "statement", "product", "ratings", "mean", "agree", "disagree", "skipped", "flags")]
+  n_con <- sum(grepl("contested", per$flags))
+  n_pol <- sum(grepl("polarised", per$flags))
+  out <- c(out, paste0("By statement, most contested first (", n_con, " contested, ", n_pol, " polarised):"), "", qc_report_md_table(per, 60), "")
+  if ("product" %in% names(rf)) out <- c(out, "By part of the Explorer:", "", qc_report_md_table(qc_report_rapid_group(rf, rf$product), 10), "")
+  pol <- as.character(qc_report_col(rf, "polarity"))
+  act <- qc_report_rapid_stats(rf$answer[pol %in% "action"])
+  res <- qc_report_rapid_stats(rf$answer[pol %in% "restraint"])
+  if (act$n || res$n) {
+    both <- !is.na(act$mean) && !is.na(res$mean) && act$mean > 0.5 && res$mean > 0.5
+    out <- c(out, paste0("Habit-of-agreeing check: mean ", round(act$mean, 2), " on statements that call for action (", act$n, " ratings) and ",
+                         round(res$mean, 2), " on statements that call for restraint (", res$n, " ratings)",
+                         if (both) "; strong agreement with both directions, so read the agreement as partly a habit of agreeing." else "."), "")
+  }
+  if ("expertise_match" %in% names(rf)) {
+    em <- as.character(rf$expertise_match)
+    em[is.na(em)] <- "unknown"
+    out <- c(out, "By whether the statement is in the reviewer's expertise:", "",
+             qc_report_md_table(qc_report_rapid_group(rf, em, c(`in` = "within", adjacent = "next to", outside = "outside", no_subject = "no single subject")), 10), "")
+  }
+  if ("open_cases_at_start" %in% names(rf)) {
+    oc <- qc_report_num(rf$open_cases_at_start)
+    tm <- ifelse(is.na(oc), "unknown", ifelse(oc > 0, "before finishing the cases", "after the cases"))
+    out <- c(out, "By when the round was done:", "", qc_report_md_table(qc_report_rapid_group(rf, tm), 5), "")
+  }
+  out
 }

@@ -1,0 +1,6 @@
+match_regex,cells,archetype,cim_group,policy_id,counts,subsidy_ratio,ratio_basis,demand_side,amount,note
+Electricity sector|government loans to SEC,Gas|Deployment:0.3;Oil|Deployment:0.2;Electric Grid|Deployment:0.5,,,,,,,,,"Saudi Electricity Company support split by asset base (oil- and gas-fired generation, transmission and distribution); indicative"
+SIDF energy-sector loan approvals,Cross-cutting energy|All,,,,,,,,,"SIDF energy approvals, technology not disclosed"
+SIDF mining-sector,Critical minerals (other)|Extraction,,,,,,,,,"SIDF mining approvals, minerals not disclosed"
+NIF project finance,Green Hydrogen|Deployment,,,,,,,,,NEOM Green Hydrogen plant (with dedicated solar and wind)
+Hyundai Motor CKD,Electric Vehicles|Assembly:0.3;Transport (non-EV)|All:0.7,,none,,,,,,,CKD plant assembling combustion and electric vehicles; EV share assumed 30%

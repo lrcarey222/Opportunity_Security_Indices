@@ -1,0 +1,85 @@
+register_policy_id,policy_name,decision,record_id,reason
+NIPO-USA-DOE-CRITICAL-MATERIAL-PRODUCTION-FUNDING,DOE critical material production funding,fold,US-DOE-REE-GRANTS,DOE critical-material grants (verify programme)
+NIPO-USA-DOE-CRITICAL-MATERIALS-PROCESSING-AND-MANUFACTUR,DOE critical materials processing and manufacturing funding,fold,US-BIL-BATTERY-GRANTS,USD 500m battery-materials processing and manufacturing funding (IIJA 40207; verify)
+NIPO-USA-DOE-GEOTHERMAL-FUNDING-OPPORTUNITY,DOE geothermal funding opportunity,fold,US-DOE-GTO-RDD,
+NIPO-USA-DOE-TRIBAL-ENERGY-FUNDING,DOE Tribal energy funding,fold,US-RURAL-TRIBAL-ENERGY-FINANCE,
+NIPO-USA-EXPORT-RESTRICTIONS-ON-RECOVERABLE-CRITICAL-MINE,Export restrictions on recoverable critical minerals,fold,US-BIS-BLACKMASS-EXPORTS,Black mass and scrap export restrictions
+NIPO-USA-OFFSHORE-CRITICAL-MINERALS-EXECUTIVE-ORDER,Offshore critical minerals executive order,fold,US-MINERALS-PERMITTING,Seabed-minerals permitting order (verify)
+NIPO-USA-SECTION-232-TARIFFS-COPPER,Section 232 tariffs: copper,fold,US-232-COPPER,
+NIPO-USA-SECTION-232-TARIFFS-TRUCKS,Section 232 tariffs: trucks,fold,US-AUTO-232,The record covers medium and heavy trucks
+NIPO-USA-LOW-NO-EMISSION-BUS-GRANTS,Low-No Emission Bus grants,fold,US-FTA-LOW-NO,
+NIPO-USA-RESTRICTIONS-ON-PROCUREMENT-WAIVERS-FOR-SENSITIV,Restrictions on procurement waivers for sensitive defence materials,fold,US-DFARS-MAGNET-RESTRICTION,Waiver limits on the DFARS specialty-metals and magnet rules (verify)
+NIPO-USA-ALUMINIUM-SMELTER-INVESTMENT-PROGRAMME,Aluminium smelter investment programme,new,US-232-ALUMINIUM-ONSHORING,Section 232 proclamation of 20 July 2026: reduced-rate import volumes for approved smelter investment
+NIPO-USA-BULK-POWER-SYSTEM-NATIONAL-EMERGENCY,Bulk-power system national emergency,new,US-BPS-EQUIPMENT-EO,EO of 26 August 2026: DOE may prohibit foreign-produced grid equipment with a covered-foreign-entity nexus
+NIPO-USA-SUPPLY-CHAIN-RESILIENCY-INITIATIVE-FOR-CRITICAL-,Supply Chain Resiliency Initiative for critical minerals,new,US-EXIM-SCRI,EXIM finance for overseas critical-mineral projects with offtake to US manufacturers (January 2025)
+NIPO-USA-NATIONAL-DEFENSE-AUTHORIZATION-ACT-FY2026,National Defense Authorization Act FY2026,new,US-NDAA-FY26-BATTERY-FEOC,Sec. 842 battery FEOC procurement ban; sec. 848 extends the DFARS covered materials
+NIPO-USA-AI-ACTION-PLAN,AI Action Plan,exclude,,Not one of the 11 technologies
+NIPO-USA-AMERICA-FIRST-INVESTMENT-POLICY,America First Investment Policy,exclude,,Investment screening; not a support instrument
+NIPO-USA-AMERICA-FIRST-TRADE-POLICY,America First Trade Policy,exclude,,Trade policy review; its instruments are recorded separately
+NIPO-USA-ARPA-E-EARLY-CAREER-INNOVATORS,ARPA-E early career innovators,exclude,,General research funding; not specific to the cells
+NIPO-USA-ARPA-E-FUSION-PROGRAMME,ARPA-E fusion programme,exclude,,Fusion research; not one of the 11 technologies
+NIPO-USA-CBP-TARIFF-RECLASSIFICATION-RULINGS,CBP tariff reclassification rulings,exclude,,Customs classification of unrelated goods
+NIPO-USA-CRISI-PROGRAM,CRISI program,exclude,,Rail; not one of the 11 technologies
+NIPO-USA-DEFENSE-PRODUCTION-ACT-ORDER-FOR-PHOSPHORUS-AND-,Defense Production Act order for phosphorus and glyphosate,exclude,,Agrochemicals; not one of the 11 technologies
+NIPO-USA-DEPARTMENT-OF-DEFENSE-INVESTMENT-STRATEGY-2025,Department of Defense Investment Strategy 2025,exclude,,Strategy implemented through instruments recorded elsewhere
+NIPO-USA-DOE-MINING-TECHNOLOGY-FUNDING,DOE mining technology funding,exclude,,Mining technology research; not one of the 11 technologies (as for ROCKS in nipo_screen.csv)
+NIPO-USA-DOE-SBIR-STTR-PHASE-I-FUNDING,DOE SBIR/STTR Phase I funding,exclude,,General small-business research funding; not specific to the cells
+NIPO-USA-ENERGY-AND-ENVIRONMENTAL-POLICY-PRIORITIES,Energy and environmental policy priorities,exclude,,Strategy implemented through instruments recorded elsewhere
+NIPO-USA-ENERGY-FRONTIER-RESEARCH-CENTRES,Energy Frontier Research Centres,exclude,,Basic research; not specific to the cells
+NIPO-USA-EXECUTIVE-ORDER-TO-REVITALIZE-CLEAN-COAL,Executive order to revitalize clean coal,exclude,,"Umbrella order; its instruments (202(c) orders, coal plant funding, leasing) are recorded separately"
+NIPO-USA-FARM-INITIATIVE,FARM Initiative,exclude,,Agriculture
+NIPO-USA-FARMER-BRIDGE-PAYMENTS,Farmer bridge payments,exclude,,Agriculture
+NIPO-USA-FIELDS-PROGRAMME,FIELDS programme,exclude,,Fertiliser; not one of the 11 technologies
+NIPO-USA-FOOD-SUPPLY-CHAIN-ANTI-COMPETITION-EXECUTIVE-ORD,Food supply chain anti-competition executive order,exclude,,Agri-food
+NIPO-USA-GENESIS-MISSION,Genesis Mission,exclude,,AI research; not one of the 11 technologies
+NIPO-USA-IEEPA-FENTANYL-TARIFFS-ON-CANADA,IEEPA fentanyl tariffs on Canada,exclude,,Economy-wide tariff not targeted at the cells
+NIPO-USA-IEEPA-FENTANYL-TARIFFS-ON-CHINA,IEEPA fentanyl tariffs on China,exclude,,Economy-wide tariff not targeted at the cells
+NIPO-USA-IEEPA-FENTANYL-TARIFFS-ON-MEXICO,IEEPA fentanyl tariffs on Mexico,exclude,,Economy-wide tariff not targeted at the cells
+NIPO-USA-IEEPA-TARIFFS-ON-BRAZIL,IEEPA tariffs on Brazil,exclude,,Economy-wide tariff not targeted at the cells
+NIPO-USA-KANSAS-BAN-ON-FOREIGN-ADVERSARY-AI-AND-GENETIC-S,Kansas ban on foreign-adversary AI and genetic sequencing tools,exclude,,Not one of the 11 technologies
+NIPO-USA-MICROELECTRONICS-RESEARCH-FUNDING-OPPORTUNITY,Microelectronics research funding opportunity,exclude,,Semiconductors; not one of the 11 technologies (as in nipo_screen.csv)
+NIPO-USA-MOST-FAVOURED-NATION-DRUG-PRICING-EXECUTIVE-ORDE,Most-favoured-nation drug pricing executive order,exclude,,Health; not one of the 11 technologies
+NIPO-USA-NATCAST-CHIPS-R-D-FACILITY-AWARD,Natcast CHIPS R&D facility award,exclude,,Semiconductors; not one of the 11 technologies (as in nipo_screen.csv)
+NIPO-USA-NATIONAL-DEFENSE-STRATEGY-2026,National Defense Strategy 2026,exclude,,Strategy implemented through instruments recorded elsewhere
+NIPO-USA-NATIONAL-FARM-SECURITY-ACTION-PLAN,National Farm Security Action Plan,exclude,,Agriculture
+NIPO-USA-NATIONAL-RAILROAD-PARTNERSHIP-PROGRAM,National Railroad Partnership Program,exclude,,Rail; not one of the 11 technologies
+NIPO-USA-QUANTUM-INFORMATION-SCIENCE-EXECUTIVE-ORDER,Quantum information science executive order,exclude,,Not one of the 11 technologies
+NIPO-USA-RECIPROCAL-TARIFFS-IEEPA,Reciprocal tariffs (IEEPA),exclude,,Economy-wide tariff not targeted at the cells
+NIPO-USA-REGENERATIVE-PILOT-PROGRAM,Regenerative Pilot Program,exclude,,Agriculture
+NIPO-USA-REMOVAL-OF-CANADIAN-PRODUCTS-FROM-GSA-SCHEDULES,Removal of Canadian products from GSA schedules,exclude,,Retaliatory procurement measure across sectors
+NIPO-USA-RIO-GRANDE-VALLEY-WATER-SHORTAGE-AID,Rio Grande Valley water shortage aid,exclude,,Agriculture
+NIPO-USA-ROCKS-PROGRAM,ROCKS program,exclude,,Not one of the 11 technologies (as in nipo_screen.csv)
+NIPO-USA-SECTION-122-IMPORT-SURCHARGE,Section 122 import surcharge,exclude,,Economy-wide tariff not targeted at the cells
+NIPO-USA-SECTION-232-INVESTIGATION-ANTHRACITE-COAL,Section 232 investigation: anthracite coal,exclude,,Investigation without a measure yet
+NIPO-USA-SECTION-232-INVESTIGATION-COMMERCIAL-AIRCRAFT-AN,Section 232 investigation: commercial aircraft and jet engines,exclude,,Not one of the 11 technologies
+NIPO-USA-SECTION-232-INVESTIGATION-MEDICAL-EQUIPMENT-AND-,Section 232 investigation: medical equipment and PPE,exclude,,Not one of the 11 technologies
+NIPO-USA-SECTION-232-INVESTIGATION-ROBOTICS-AND-INDUSTRIA,Section 232 investigation: robotics and industrial machinery,exclude,,Not one of the 11 technologies
+NIPO-USA-SECTION-232-INVESTIGATION-WIND-TURBINES,Section 232 investigation: wind turbines,exclude,,Section 232 finding with negotiations only (October 2026); turbines already carry the steel and aluminium derivative tariffs
+NIPO-USA-SECTION-232-PROCESSED-CRITICAL-MINERALS,Section 232: processed critical minerals,exclude,,Section 232 finding with negotiations only (Proclamation 11001; January 2026); no tariff or other measure
+NIPO-USA-SECTION-232-TARIFFS-TIMBER-AND-LUMBER,Section 232 tariffs: timber and lumber,exclude,,Not one of the 11 technologies
+NIPO-USA-SECTION-232-TARIFFS-UNMANNED-AIRCRAFT-SYSTEMS,Section 232 tariffs: unmanned aircraft systems,exclude,,Not one of the 11 technologies (as in nipo_screen.csv)
+NIPO-USA-SECTION-301-FORCED-LABOUR-TARIFFS,Section 301 forced-labour tariffs,exclude,,Economy-wide tariff not targeted at the cells
+NIPO-USA-SECTION-301-INVESTIGATIONS-INTO-STRUCTURAL-EXCES,Section 301 investigations into structural excess capacity,exclude,,Investigation without a measure yet
+NIPO-USA-SECTION-301-TARIFFS-ON-BRAZIL,Section 301 tariffs on Brazil,exclude,,Economy-wide tariff not targeted at the cells
+NIPO-USA-SECURE-MINERALS-ACT-OF-2026,SECURE Minerals Act of 2026,exclude,,Bill introduced; not enacted
+NIPO-USA-SEED-SOVEREIGNTY-INITIATIVE,Seed Sovereignty Initiative,exclude,,Agriculture
+NIPO-USA-SRC-SEMICONDUCTOR-SUPPLY-CHAIN-AWARD,SRC semiconductor supply chain award,exclude,,Semiconductors; not one of the 11 technologies (as in nipo_screen.csv)
+NIPO-USA-SUSPENSION-OF-DE-MINIMIS-EXEMPTION,Suspension of de minimis exemption,exclude,,Economy-wide import rule not targeted at the cells
+NIPO-USA-TARIFFS-ON-CANADA-OVER-MOTOR-VEHICLE-TRADE-DISCR,Tariffs on Canada over motor-vehicle trade discrimination,exclude,,Retaliatory tariff on unrelated Canadian goods
+NIPO-USA-TRADE-DEFENCE-CASE-ACTIVE-ANODE-MATERIAL,Trade defence case: active anode material,exclude,,Kept as screened in nipo_screen.csv
+NIPO-USA-TRADE-DEFENCE-CASE-CERAMIC-ABRASIVE-GRAINS,Trade defence case: ceramic abrasive grains,exclude,,Unrelated product sharing HS codes
+NIPO-USA-TRADE-DEFENCE-CASE-CHROMIUM-TRIOXIDE,Trade defence case: chromium trioxide,exclude,,Chemical; not one of the 11 technologies
+NIPO-USA-TRADE-DEFENCE-CASE-FLOAT-GLASS,Trade defence case: float glass,exclude,,Float glass for construction; not solar glass
+NIPO-USA-TRADE-DEFENCE-CASE-LARGE-DIAMETER-GRAPHITE-ELECT,Trade defence case: large diameter graphite electrodes,exclude,,Steelmaking graphite electrodes (as in nipo_screen.csv)
+NIPO-USA-TRADE-DEFENCE-CASE-LINEAR-HYDRAULIC-CYLINDERS,Trade defence case: linear hydraulic cylinders,exclude,,Not one of the 11 technologies
+NIPO-USA-TRADE-DEFENCE-CASE-RAILWAY-TANK-CARS,Trade defence case: railway tank cars,exclude,,Not one of the 11 technologies
+NIPO-USA-TRADE-DEFENCE-CASE-SLAG-POTS,Trade defence case: slag pots,exclude,,Steelmaking equipment; not one of the 11 technologies
+NIPO-USA-TRADE-DEFENCE-CASE-TEMPORARY-STEEL-FENCING,Trade defence case: temporary steel fencing,exclude,,Not one of the 11 technologies
+NIPO-USA-TRADE-DEFENCE-CASE-UNWROUGHT-PALLADIUM,Trade defence case: unwrought palladium,exclude,,Precious metal; not one of the 11 technologies
+NIPO-USA-US-EU-AGREEMENT-ON-RECIPROCAL-FAIR-AND-BALANCED-,US-EU Agreement on Reciprocal Fair and Balanced Trade,exclude,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+NIPO-USA-US-JAPAN-AGREEMENT,US-Japan agreement,exclude,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+NIPO-USA-US-TAIWAN-AGREEMENT-ON-TRADE-AND-INVESTMENT,US-Taiwan Agreement on Trade and Investment,exclude,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"
+NIPO-USA-USDA-AGRICULTURAL-EXPORT-PROMOTION-FUNDING,USDA agricultural export promotion funding,exclude,,Agriculture
+NIPO-USA-USDA-DISASTER-ASSISTANCE-GRANTS-FOR-FARMERS,USDA disaster assistance grants for farmers,exclude,,Agriculture
+NIPO-USA-USDA-HAZARDOUS-FUELS-TRANSPORT-FUNDING,USDA hazardous fuels transport funding,exclude,,Forestry (wildfire fuels); not one of the 11 technologies
+NIPO-USA-USDA-HURRICANE-HELENE-DISASTER-GRANTS,USDA Hurricane Helene disaster grants,exclude,,Agriculture

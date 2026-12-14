@@ -106,7 +106,12 @@ export interface PostureThresholds {
   deployment: number;
   /** a value within this of its threshold is borderline */
   borderline_band: number;
+  /** the position bar is strict (cp above, not at, the bar; decision_framework.cp_preserve_strict); absent: inclusive */
+  cp_strict?: boolean;
 }
+
+/** The numeric thresholds of PostureThresholds (every key but the cp_strict flag). */
+export type PostureThresholdKey = Exclude<keyof PostureThresholds, 'cp_strict'>;
 
 /** Which scenario each Deployment Need family reads (design D12; a family without one is null). */
 export interface FamilyScenarios {
@@ -374,6 +379,9 @@ export const ROLLUP_YARDS: Readonly<Record<YardRollup, readonly Yard[]>> = {
 /** The yard of a choice (R sp_yard_of_choice): Secure small; Preserve, Catch Up, Partner and Accelerate medium; Watch large. */
 export const yardOfVerb = (v: Verb | null): Yard | null => (v === null ? null : v === 'secure' ? 'small' : v === 'watch' ? 'large' : 'medium');
 
+/** cp clears the Preserve bar: above it when the bar is strict (meta.thresholds.cp_strict), else at or above it. */
+export const cpClearsBar = (cp: number, t: Pick<PostureThresholds, 'cp' | 'cp_strict'>): boolean => (t.cp_strict ? cp > t.cp : cp >= t.cp);
+
 const DEFAULT_THRESHOLDS: PostureThresholds = { need: 0.67, prize: 0.6, cp: 0.75, deployment: 0.67, borderline_band: 0.05 };
 const DEFAULT_SCENARIO_LABELS: Record<string, string> = {
   current_policy: 'Current policy',
@@ -384,11 +392,11 @@ const DEFAULT_SCENARIO_LABELS: Record<string, string> = {
 /** meta.thresholds {need, prize, cp, deployment, borderline_band}; flat need_threshold ... keys are read too. */
 function decodeThresholds(meta: Record<string, unknown>, p: string[]): PostureThresholds {
   const t = isObj(meta.thresholds) ? meta.thresholds : {};
-  const pick = (k: keyof PostureThresholds, ...flat: string[]): number => {
+  const pick = (k: PostureThresholdKey, ...flat: string[]): number => {
     const v = num(t[k]) ?? flat.map((f) => num(meta[f])).find((x) => x !== null) ?? null;
     if (v === null) {
       p.push(`core: meta.thresholds.${k} is missing`);
-      return DEFAULT_THRESHOLDS[k];
+      return DEFAULT_THRESHOLDS[k] as number;
     }
     return v;
   };
@@ -398,6 +406,7 @@ function decodeThresholds(meta: Record<string, unknown>, p: string[]): PostureTh
     cp: pick('cp', 'cp_threshold'),
     deployment: pick('deployment', 'deployment_threshold'),
     borderline_band: pick('borderline_band', 'borderline_band'),
+    ...(t.cp_strict === true ? { cp_strict: true } : {}),
   };
 }
 

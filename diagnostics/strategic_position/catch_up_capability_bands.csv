@@ -1,7 +1,7 @@
 "rule","measure","catch_up","eq_0","lt_0.10","lt_0.25","na","without_anchor"
-"legs_1","cp_contender_pct",2091,1239,1480,1606,160,1724
-"legs_1","competitive_position_percentile",2091,0,85,297,160,1724
-"legs_2","cp_contender_pct",974,385,528,627,55,629
-"legs_2","competitive_position_percentile",974,0,8,40,55,629
-"anchor","cp_contender_pct",365,34,71,128,20,0
-"anchor","competitive_position_percentile",365,0,0,1,20,0
+"legs_1","cp_contender_pct",2110,1244,1483,1616,160,1732
+"legs_1","competitive_position_percentile",2110,0,85,297,160,1732
+"legs_2","cp_contender_pct",1001,395,536,641,58,643
+"legs_2","competitive_position_percentile",1001,0,8,40,58,643
+"anchor","cp_contender_pct",378,38,74,133,21,0
+"anchor","competitive_position_percentile",378,0,0,1,21,0

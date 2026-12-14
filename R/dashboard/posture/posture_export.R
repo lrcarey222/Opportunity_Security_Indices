@@ -276,7 +276,8 @@ posture_core_doc <- function(tbl, division, countries, cfg, created, git_commit 
       momentum_through = posture_through(col("trade_momentum_period")),
       momentum_band = momentum_band,
       thresholds = list(need = df$need_threshold %||% 0.67, prize = df$prize_threshold %||% 0.6, cp = df$cp_preserve_pct %||% 0.75,
-                        deployment = df$deployment_threshold %||% 0.6, borderline_band = df$borderline_band %||% 0.05),
+                        deployment = df$deployment_threshold %||% 0.6, borderline_band = df$borderline_band %||% 0.05,
+                        cp_strict = isTRUE(df$cp_preserve_strict)),
       # what cells.prize holds: strategic_value (strategic_industrial_value) or market (industrial_opportunity)
       prize_measure = posture_prize_measure(x),
       yard_codes = as.list(POSTURE_YARD_CODE),

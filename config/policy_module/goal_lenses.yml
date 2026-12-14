@@ -1,0 +1,57 @@
+# AIB Explorer policy module (pilot sandbox, /lab/policy-module): the strategic goals policy is read against.
+#
+# Each lens turns a goal from another module into a REQUIRED level on the policy-strength scale (0-100) for a
+# country x technology x stage cell. The module then compares the cell's measured policy (strength, or support
+# intensity) with that level. Every number here is a normative starting point for review, not an estimate.
+# Built into dashboard/public/data/policy-module/policy-module.json by scripts/46_build_policy_module.R.
+
+module_version: "0.1.0"
+
+# The extract the policy records were screened from (shown beside the Explorer's policy-strength cards).
+sources:
+  nipo_extract: "GTA NIPO, December 2026 extract (as of 23 November 2026)"
+
+# How a gap is classed, whatever the lens (gap = max(0, required - measured); excess = measured - required).
+classes:
+  thresholds: {beyond_excess_min: 20, little_required_max: 25, large_gap_min: 30, partial_gap_min: 10}
+  order: [large_gap, partial_gap, on_track, beyond_goal, little_required, not_assessed]
+  labels:
+    large_gap: "Large gap"
+    partial_gap: "Partial gap"
+    on_track: "Roughly meets the goal"
+    beyond_goal: "Beyond the goal"
+    little_required: "Goal asks little"
+    not_assessed: "No goal for this cell"
+
+lenses:
+  - id: need
+    label: "Strategic need"
+    source: "Country module: the node's need (supply-chain need, or deployment need at Deployment & Use)"
+    question: "Is policy strong where the country's strategic need is high?"
+    # need (0-1) bands -> required strength; need_high matches the decision framework's need threshold
+    bands: [{min: 0.67, required: 60}, {min: 0.40, required: 35}, {min: 0, required: 15}]
+  - id: choice
+    label: "Country choice"
+    source: "Country module: the node's choice (Secure; Compete as Preserve, Catch Up or Partner; Deploy as Accelerate or Watch)"
+    question: "Does policy match what the country's strategy asks of this node?"
+    required: {secure: 70, catch_up: 70, accelerate: 70, preserve: 45, partner: 30, watch: 15}
+  - id: competitiveness
+    label: "Competitiveness"
+    source: "Policy strength module: required strength by competitive position x the intent of the AIB choice (producing stages only)"
+    question: "Is there enough policy to be globally competitive where the country means to compete?"
+  - id: aib_role
+    label: "AIB role"
+    source: "AIB module: the country's roles in candidate compacts, placed on headline technologies by aib_tech_crosswalk.csv"
+    question: "Is there policy behind the roles the allied industrial base asks of this country?"
+    # role -> class; build roles count at the compact node's own stage, demand roles at Deployment & Use of the technology
+    role_classes:
+      build: ["Supplier (coalition member)", "Scaling host", "Specialized supplier", "Specialty host", "Resource supplier", "Critical supply partner"]
+      capability: ["Technology partner", "Development host"]
+      demand: ["Demand anchor"]
+      none: ["Bridge partner", "Associate partner", "External dependency", "Critical external dependency", "Critical external dependency (marginal)"]
+    required: {build: 60, capability: 40, demand: 50}
+
+# The measures a lens can be read against.
+measures:
+  strength: {label: "Policy strength", note: "need-weighted coverage of the cell's constraints by instruments that fit them"}
+  intensity: {label: "Support intensity", note: "how much active support reaches the cell, whatever its fit (since methodology 0.9.0)"}

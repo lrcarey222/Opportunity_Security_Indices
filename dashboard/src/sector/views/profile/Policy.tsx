@@ -5,7 +5,7 @@
 // policy (small multiples by instrument, one shared y), (d) the policy list. Counts measure recorded
 // activity, not stringency or spending.
 
-import { useCallback, useMemo, useState } from 'react';
+import { lazy, Suspense, useCallback, useMemo, useState } from 'react';
 import * as Plot from '@observablehq/plot';
 import { PlotFigure, Tip } from '../../../charts/PlotFigure.tsx';
 import { TableView } from '../../../components/TableView.tsx';
@@ -22,6 +22,10 @@ import { usePolicy, usePolicyText } from '../data.ts';
 import { LeagueBars, SectorChartCard, SmallMultiples, type LeagueRow } from '../kit.tsx';
 import { useSectorUrl } from '../state.tsx';
 import { useProfile } from './ctx.tsx';
+import { SUPPLY_STAGE_SLUGS, SUPPLY_STAGES } from '../../../lib/stages.ts';
+
+// policy strength by economy (Industrial Policy Strength module, G20 economies): its own chunk and data (Sector profile budget)
+const SectorPolicyStrength = lazy(() => import('../../../policyStrength/SectorPolicyStrength.tsx'));
 
 const FROM = 2000;
 const TO = 2030;
@@ -197,6 +201,14 @@ export function PolicyBody({ chunk, scopeGeo }: { chunk: SectorPolicyChunk; scop
           onChange={(x) => setStageScope(x)}
         />
       </div>
+      <Suspense fallback={<p className="text-sm text-paper-mute">Loading policy strength…</p>}>
+        <SectorPolicyStrength
+          tech={TECH_LABELS[tech]}
+          stage={SUPPLY_STAGES[SUPPLY_STAGE_SLUGS.indexOf(stage as StageSlug)] ?? 'Assembly'}
+          highlightIso={highlight?.code ?? null}
+          scopeIso={scopeGeo?.code ?? null}
+        />
+      </Suspense>
       {!scopeGeo && (
         <SectorChartCard
           title="Policies by country"

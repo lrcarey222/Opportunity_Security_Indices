@@ -28,6 +28,8 @@ import { cap, poss, proseName } from '../../derive/text.ts';
 import { AlliedCompactsSection } from './AlliedCompacts.tsx';
 // its own chunk: it renders only once the posture data are in, so it loads alongside them (Country profile budget)
 const BottomLine = lazy(() => import('./BottomLine.tsx').then((m) => ({ default: m.BottomLine })));
+// policy strength by step (Industrial Policy Strength module, G20 economies): its own chunk and data (Country profile budget)
+const CountryPolicyStrength = lazy(() => import('../../../policyStrength/CountryPolicyStrength.tsx'));
 import { DevelopmentPartnershipsSection } from './DevelopmentPartnerships.tsx';
 import { BasisTag, Fold, Section, useProfile } from './common.tsx';
 import { NipoCard, PolicyCoverage } from './PrioritiesSection.tsx';
@@ -130,6 +132,9 @@ function PolicyEvidence() {
         </ul>
         <p className="mt-3 text-xs text-paper-mute">Policy is compared with the strategy afterwards; it never feeds it.</p>
       </div>
+      <Suspense fallback={<p className="text-sm text-paper-mute">Loading policy strength…</p>}>
+        <CountryPolicyStrength iso3={sheet.iso3} name={cap(name)} />
+      </Suspense>
       <Fold
         id="policy-records"
         summary={

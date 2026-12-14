@@ -9,7 +9,7 @@
 
 import { AIB_CLASSES, type AibDoc, type AibInvestmentHost, type AibNode } from '../../aib/contract.ts';
 import { SUPPLY_STAGES, DEPLOYMENT_STAGE } from '../../lib/stages.ts';
-import { ALIGNMENTS, ROLLUP_YARDS, YARD_CODES, yardOfVerb, type PostureCell, type PostureThresholds } from '../../posture/contract.ts';
+import { ALIGNMENTS, ROLLUP_YARDS, YARD_CODES, yardOfVerb, type PostureCell, type PostureThresholdKey, type PostureThresholds } from '../../posture/contract.ts';
 import type { NodeDetail } from '../../posture/detail.ts';
 import { releaseCompleteness } from '../release.ts';
 import { cellKey, isObj, type DecodedBundles, type RawBundles } from './bundles.ts';
@@ -56,7 +56,7 @@ export function parseDefaultThresholds(source: string): Partial<PostureThreshold
   const out: Partial<PostureThresholds> = {};
   for (const part of m[1].split(',')) {
     const kv = /^\s*(\w+)\s*:\s*([0-9.eE+-]+)\s*$/.exec(part);
-    if (kv && ['need', 'prize', 'cp', 'deployment', 'borderline_band'].includes(kv[1])) out[kv[1] as keyof PostureThresholds] = Number(kv[2]);
+    if (kv && ['need', 'prize', 'cp', 'deployment', 'borderline_band'].includes(kv[1])) out[kv[1] as PostureThresholdKey] = Number(kv[2]);
   }
   return Object.keys(out).length ? out : null;
 }
@@ -158,7 +158,8 @@ export function traceWordIssues(
       const lv = (v: number | null, bar: number) => (v === null ? 'not_assessed' : v >= bar - ROUND_TOL && v < bar + ROUND_TOL ? null : v >= bar ? 'high' : 'low');
       if (t.test === 'supply_chain_need' || t.test === 'strategic_industrial_value' || t.test === 'industrial_opportunity' || t.test === 'deployment_need') {
         const v = t.test === 'supply_chain_need' || t.test === 'deployment_need' ? d.need : d.prize.value;
-        const bar = t.test === 'supply_chain_need' ? th.need : t.test === 'deployment_need' ? th.deployment : th.prize;
+        // a prize step with the downstream leeway reads high from the bar less the band
+        const bar = t.test === 'supply_chain_need' ? th.need : t.test === 'deployment_need' ? th.deployment : th.prize - (t.leeway ?? 0);
         const want = lv(v, bar);
         // a value within rounding of the bar can read either way (the trace word, computed unrounded, decides)
         if (want !== null && t.result !== want) out.push(`${k} ${t.test}: value ${v} against ${bar} reads ${want}, trace says ${t.result}`);
@@ -451,7 +452,7 @@ function postureChecks(input: BundleQcInput, R: Rows): void {
       on.push(`${k} ${t.test} = ${t.threshold} -> ${t.result} (choice ${shippedChoice(c)})`);
     }
   }
-  R.add('BQ-POST-EDGE-01', 'posture.knife_edge', on.length ? 'warn' : 'pass', on.length, `${on.length} trace steps sit exactly on their threshold at the shipped 3-decimal precision (the inclusive >= rule decides them): ${Object.entries(onCount).map(([k, v]) => `${k} ${v}`).join(', ')}`, [...on.filter((x) => !x.includes('large_yard_case')), ...on.filter((x) => x.includes('large_yard_case'))]);
+  R.add('BQ-POST-EDGE-01', 'posture.knife_edge', on.length ? 'warn' : 'pass', on.length, `${on.length} trace steps sit exactly on their threshold at the shipped 3-decimal precision (the rule's side of the bar decides them: >= for need, prize and deployment; the position bar is strict where meta.thresholds.cp_strict): ${Object.entries(onCount).map(([k, v]) => `${k} ${v}`).join(', ')}`, [...on.filter((x) => !x.includes('large_yard_case')), ...on.filter((x) => x.includes('large_yard_case'))]);
   // whole nodes sharing one prize within the band of the bar
   const byNode = new Map<string, number[]>();
   for (const c of cells) if (c.stage !== DEPLOYMENT_STAGE && c.prize !== null && c.posture !== 'N') (byNode.get(`${c.tech}|${c.stage}`) ?? byNode.set(`${c.tech}|${c.stage}`, []).get(`${c.tech}|${c.stage}`)!).push(c.prize);
@@ -466,7 +467,7 @@ function postureChecks(input: BundleQcInput, R: Rows): void {
   // TS fallback thresholds
   const fb = input.fallbackThresholds;
   if (fb) {
-    const diff = (Object.keys(fb) as (keyof PostureThresholds)[]).filter((k) => fb[k] !== undefined && Math.abs((fb[k] as number) - th[k]) > EPS).map((k) => `${k}: DEFAULT_THRESHOLDS ${fb[k]} vs core meta ${th[k]}`);
+    const diff = (Object.keys(fb).filter((k) => k !== 'cp_strict') as PostureThresholdKey[]).filter((k) => fb[k] !== undefined && Math.abs((fb[k] as number) - th[k]) > EPS).map((k) => `${k}: DEFAULT_THRESHOLDS ${fb[k]} vs core meta ${th[k]}`);
     R.check('BQ-POST-FALLBACK-01', 'posture.thresholds', diff, `the TypeScript fallback thresholds of posture/contract.ts equal the core's meta.thresholds`, (k) => `${k} fallback thresholds in posture/contract.ts DEFAULT_THRESHOLDS differ from the shipped meta.thresholds (latent: decodeCore records a missing threshold as a contract problem and throws, so today the fallback never reaches a page; it would if that rule were relaxed)`, 'warn');
   } else R.add('BQ-POST-FALLBACK-01', 'posture.thresholds', 'info', 0, 'DEFAULT_THRESHOLDS of posture/contract.ts not supplied (not compared)');
 }
@@ -475,7 +476,7 @@ function postureChecks(input: BundleQcInput, R: Rows): void {
 
 /** The node classification of config/aib.yml (aib_compacts.R) re-run on the exported fields; null when undecidable. */
 export function aibClassFromExport(n: AibNode, t: Record<string, number | undefined>): { cls: string | null; why: string } {
-  const exp = num(n.exposure);
+  const exp = num(n.classificationExposure ?? n.exposure);
   const res = num(n.residual);
   const ex = num(n.existing);
   const div = num(n.dividend);

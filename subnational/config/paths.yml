@@ -1,0 +1,8 @@
+# Paths, relative to the module root (subnational/). Override the data folder with AIZ_DATA_ROOT and the
+# readiness system with EIG_ROOT (see README).
+# The readiness system is read in place; only PEA- and state-level aggregates are copied into data/interim.
+eig_repo: ../../Electro-Industrial-Geos   # a sibling of the Opportunity_Security_Indices checkout
+raw: data/raw
+interim: data/interim
+db: db/aiz_landscape.sqlite
+outputs: outputs

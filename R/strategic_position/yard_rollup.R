@@ -128,7 +128,7 @@ SP_LAYER_PARENT_COLS <- c(
   "need_type", "supply_chain_need", "supply_chain_need_n_families", "deployment_need", "dn_families_observed",
   "industrial_opportunity", "io_node_prize", "io_home_market", "io_home_market_basis", "io_basis", "io_outlook", "io_growth",
   "io_growth_basis", "io_investment_momentum", "io_investment_momentum_pct", "io_node_prize_capped",
-  "cp_contender_pct", "cp_contender_basis", "cp_n_contenders", "cp_is_contender", "t3_capability_lo",
+  "cp_contender_pct", "cp_contender_basis", "cp_n_contenders", "cp_is_contender", "t3_capability_lo", "t3_capability_mid",
   "pathway_credible", "pathway_basis", "pathway_rule", "pathway_support", "catch_up_anchor", "catch_up_anchor_type",
   "competitive_position_percentile", "strategic_need_percentile", "stage_evidence_quality_cp"
 )
@@ -157,7 +157,10 @@ sp_layer_choice <- function(layers, cells, attrs, cfg = list(), post_cfg = list(
   ref <- if ("siv_score" %in% names(cells)) cells$siv_score[cells$supply_chain %in% SP_IO_PRODUCING_STAGES] else NULL
   x <- sp_strategic_value(x, attrs, cfg, ref = ref)
   x <- sp_large_yard_case(x, attrs, cfg)
-  x <- sp_decision_choice(x, cfg, post_cfg)
+  # the prize leeway reads the cells' choices before leeway (downstream stages of the same economy and technology)
+  down <- if ("choice_base" %in% names(cells)) data.frame(iso3 = cells$iso3, tech = cells$tech, supply_chain = cells$supply_chain,
+                                                          choice = cells$choice_base) else NULL
+  x <- sp_decision_choice(x, cfg, post_cfg, downstream = down)
   x$choice_reason <- sp_choice_reason(x, cfg)
   x
 }

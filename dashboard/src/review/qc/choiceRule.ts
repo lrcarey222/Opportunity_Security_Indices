@@ -51,7 +51,7 @@ export function thresholdsFromCore(core: Pick<PostureCore, 'meta'>, over: Partia
     deployment: t.deployment,
     largeMin: CONFIG_ONLY_DEFAULTS.largeMin,
     positionFirst: CONFIG_ONLY_DEFAULTS.positionFirst,
-    cpStrict: CONFIG_ONLY_DEFAULTS.cpStrict,
+    cpStrict: t.cp_strict ?? CONFIG_ONLY_DEFAULTS.cpStrict,
     ...over,
   };
 }
@@ -128,6 +128,9 @@ export interface ChoiceInputs {
   need: number | null;
   /** the prize the rule reads (prize.value: the Strategic Industrial Value) */
   prize: number | null;
+  /** the downstream-linkage leeway the trace's prize step records (decision_framework.prize_leeway band): a prize this
+   * close under the bar counts as high; null where the step has none */
+  prizeLeeway?: number | null;
   /** the node's prize is capped as market-only (core meta.yf_nodes cap, else the reason's wording); null: unknown */
   capped: boolean | null;
   /** deployment_need (Deployment only) */
@@ -235,6 +238,7 @@ export function extractChoiceInputs(cell: NodeDetail, stage: string = cell.stage
     secure: traced.secure === 'yes',
     need,
     prize,
+    prizeLeeway: sPrize && typeof sPrize.leeway === 'number' ? sPrize.leeway : null,
     capped,
     dn,
     cp,
@@ -342,7 +346,8 @@ export function choiceRule(i: ChoiceInputs, th: ChoiceThresholds, opt: RuleOptio
   const ly0 = dep ? false : largeUnder(i, th.largeMin, opt);
   // the trace's levels stand in for the values at an unmoved threshold: express them as numbers the port compares
   const hn0 = levelAt(i.need, th.need, base?.need, i.traced.need, mode);
-  const hp0 = levelAt(i.prize, th.prize, base?.prize, i.traced.prize, mode);
+  // a prize within the recorded downstream leeway of the bar counts as high (R sp_choice_downstream_leeway)
+  const hp0 = i.prizeLeeway != null && i.prize !== null && i.prize >= th.prize - i.prizeLeeway - 1e-9 ? true : levelAt(i.prize, th.prize, base?.prize, i.traced.prize, mode);
   const dn0 = levelAt(i.dn, th.deployment, base?.deployment, i.traced.deployment, mode);
   const cap0: boolean | null = i.capped;
   const opts = (v: boolean | null): boolean[] => (v === null ? [true, false] : [v]);
@@ -443,10 +448,10 @@ function roundingNotes(i: ChoiceInputs, th: ChoiceThresholds): string[] {
     if (lv !== traced) out.push(`${name} ${r3(v)} (3 dp) reads ${lv} against ${t} but the trace says ${traced}: the unrounded value sits on the other side of the threshold`);
   };
   chk('supply_chain_need', i.need, th.need, i.traced.need);
-  chk('strategic_industrial_value', i.prize, th.prize, i.traced.prize);
+  chk('strategic_industrial_value', i.prize, th.prize - (i.prizeLeeway ?? 0), i.traced.prize);
   chk('deployment_need', i.dn, th.deployment, i.traced.deployment);
   if (i.cp !== null && i.traced.position !== null) {
-    const above = i.cp >= th.cp;
+    const above = th.cpStrict ? i.cp > th.cp : i.cp >= th.cp;
     const tracedAbove = i.traced.position === 'high' || i.traced.position === 'capability_floor_not_met' || i.traced.position === 'not_a_contender';
     if (above !== tracedAbove && i.traced.position !== 'unknown') {
       out.push(`cp_contender_pct ${r3(i.cp)} (3 dp) is ${above ? 'at or above' : 'below'} ${th.cp} but the trace says ${i.traced.position}: the unrounded value sits on the other side of the bar`);

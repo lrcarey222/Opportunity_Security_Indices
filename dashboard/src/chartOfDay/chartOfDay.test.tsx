@@ -6,7 +6,8 @@ import { cleanup, render, waitFor } from '@testing-library/react';
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { ChartOfDayFigure } from './ChartOfDayFigure.tsx';
-import { fmtValue, pickDay, publishedDays, type CodIndexDay, type CodSpec } from './data.ts';
+import { NewsHook } from './NewsHook.tsx';
+import { fmtValue, pickDay, publishedDays, shortDate, type CodIndexDay, type CodSpec } from './data.ts';
 
 const dir = join(__dirname, '..', '..', 'public', 'data', 'chart-of-day');
 const files = existsSync(dir) ? readdirSync(dir).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)) : [];
@@ -37,6 +38,30 @@ describe('day picking', () => {
   });
 });
 
+describe('in the news', () => {
+  const spec = {
+    news: { headline: 'Japan announces support package for domestic rare-earth processing', publisher: 'Reuters', url: 'https://example.com/a',
+            date: '2026-12-08', rank: 2, section: 'brief', event_id: 'e1', edition_date: '2026-12-09', score: 0.66 },
+  } as unknown as CodSpec;
+  it('shows the headline, publisher and date, linked to the publisher', () => {
+    const { getByTestId } = render(<NewsHook spec={spec} />);
+    const el = getByTestId('cod-news');
+    expect(el.textContent).toContain('In the news');
+    expect(el.textContent).toContain('Reuters, 8 Dec 2026');
+    expect(el.querySelector('a')?.getAttribute('href')).toBe('https://example.com/a');
+    expect(el.querySelector('a')?.getAttribute('rel')).toContain('noopener');
+  });
+  it('drops the link on the export card and for non-http links, and renders nothing without a story', () => {
+    expect(render(<NewsHook spec={spec} plain />).getByTestId('cod-news').querySelector('a')).toBeNull();
+    cleanup();
+    const bad = { news: { ...spec.news!, url: 'javascript:alert(1)' } } as unknown as CodSpec;
+    expect(render(<NewsHook spec={bad} />).getByTestId('cod-news').querySelector('a')).toBeNull();
+    cleanup();
+    expect(render(<NewsHook spec={{} as CodSpec} />).container.textContent).toBe('');
+    expect(shortDate('2026-01-05')).toBe('5 Jan 2026');
+  });
+});
+
 describe.skipIf(!files.length)('generated days render', () => {
   it.each(files)('%s', async (f) => {
     const spec = JSON.parse(readFileSync(join(dir, f), 'utf8')) as CodSpec;
@@ -50,5 +75,11 @@ describe.skipIf(!files.length)('generated days render', () => {
     const compares = ['leaderboard', 'policy_leaders', 'investment_trend', 'ei_trend', 'export_share_trend', 'trade_map'];
     if (compares.includes(spec.template)) expect(text).toContain(spec.focus.name);
     expect(text).not.toContain('NaN');
+    // a news-mode day carries only what a metadata-only source allows: headline, publisher, date, link
+    if (spec.news) {
+      expect(spec.news.headline.length).toBeGreaterThan(10);
+      expect(spec.news.url).toMatch(/^https?:\/\//);
+      expect(Object.keys(spec.news).sort()).toEqual(['date', 'edition_date', 'event_id', 'headline', 'publisher', 'rank', 'score', 'section', 'url']);
+    }
   });
 });

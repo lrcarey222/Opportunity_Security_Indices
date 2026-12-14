@@ -1,0 +1,257 @@
+study:
+  study_id: greenstone2010identifying
+  title: "Identifying Agglomeration Spillovers: Evidence from Winners and Losers of Large Plant Openings"
+  authors: ["Greenstone, Michael", "Hornbeck, Richard", "Moretti, Enrico"]
+  year: 2010
+  journal_or_publisher: "Journal of Political Economy 118(3): 536-598"
+  doi: "10.1086/653714"
+  working_paper_id: "NBER w13833"
+  url: "https://eml.berkeley.edu/~moretti/mdp2.pdf"
+  publication_status: journal_article
+  peer_review_status: peer_reviewed
+  related_versions:
+    - {label: "NBER Working Paper 13833 (2008), 'Identifying Agglomeration Spillovers: Evidence from Million Dollar Plants'", url: "https://www.nber.org/papers/w13833", relation: earlier_working_paper}
+  summary: "Uses the location decisions of 47 very large manufacturing plants (Million Dollar Plants), each of which revealed a runner-up county, to compare incumbent plants in winning and losing counties. Pre-opening TFP trends are parallel; after the opening incumbents in winning counties show a large relative TFP gain, concentrated among plants linked to the new plant through worker flows and technology rather than input-output ties. Quality-adjusted wages and net plant entry also rise, so some of the productivity gain is competed away through local factor prices. The paper is evidence that large plants generate local agglomeration spillovers; it is not an evaluation of the subsidies used to attract them, which are mostly unobserved. Spillovers vary widely across cases and are negative in a large minority, and the selected sample makes the estimates a likely upper bound."
+  research_designs: [difference_in_differences, event_study, natural_experiment]
+  primary_design: difference_in_differences
+  pillars: [tools]
+  themes: [place_based, additionality]
+  countries: [USA]
+  technologies: [manufacturing_general, automotive, chemicals, electronics]
+  study_period: "1982-1993 plant openings; ASM plant data 1973-1998"
+  funding_conflicts: "Not reported in the sections read; acknowledgements thank data providers only."
+  full_text_availability: open_access
+  sources_consulted: ["https://eml.berkeley.edu/~moretti/mdp2.pdf", "https://api.openalex.org/works/doi:10.1086/653714"]
+  review_status: draft_extraction
+  extraction: {extracted_by: ai_agent, extraction_date: "2026-12-09", notes: "Located via OpenAlex/web search; read the typeset JPE version hosted on Moretti's Berkeley site (intro, Tables 5, 8, 9, Section VIII)."}
+
+quality:
+  assessed_by: ai_provisional
+  dimensions:
+    internal_validity: {rating: high, note: "Runner-up counties give a credible counterfactual; parallel pre-trends shown in Table 5 and Figure 1."}
+    identification_strategy: {rating: high, note: "Revealed-preference runner-up design from site-selection reports."}
+    measurement_quality: {rating: moderate, note: "TFP from plant production functions in confidential ASM data; output price not observed."}
+    counterfactual_credibility: {rating: high, note: "Losers were short-listed by the same firm; similar observables and pre-trends."}
+    sample_coverage: {rating: low, note: "47 selected, unusually large plants that triggered bidding; not typical plant openings."}
+    statistical_uncertainty: {rating: moderate, note: "Main effects significant at 5 percent with sizable standard errors; per-case estimates very noisy."}
+    robustness: {rating: moderate, note: "Stable across samples and fixed-effect choices; later work (Patrick 2016) reports sensitivity to trends and runner-up selection."}
+    external_validity: {rating: low, note: "Authors describe estimates as a likely upper bound for typical openings."}
+    transparency_reproducibility: {rating: low, note: "Relies on confidential Census microdata."}
+    conflicts_of_interest: {rating: high, note: "high = no concern identified"}
+    neis_relevance: {rating: high, note: "Core evidence on whether attracting large plants yields local productivity spillovers."}
+  bias_risks:
+    selection_bias: {level: some_concerns, note: "Counties that bid are selected; winners may differ from losers in ways the firm valued."}
+    policy_endogeneity: {level: some_concerns, note: "Subsidy size may reflect expected spillovers and is unobserved."}
+    reverse_causality: {level: low, note: "Opening timing fixed by firm decision; pre-trends flat."}
+    omitted_variables: {level: some_concerns, note: "Firm may pick winners on private information about future productivity."}
+    pre_trend_violation: {level: low, note: "Pre-trend coefficient small and insignificant (Table 5)."}
+    anticipation_effects: {level: low, note: "Event-study shows no pre-opening jump."}
+    treatment_heterogeneity: {level: high, note: "Effect negative in roughly 40 percent of cases (Section VIII.B)."}
+    spillovers_to_controls: {level: low, note: "Losing counties are geographically separate."}
+    survivorship_bias: {level: some_concerns, note: "Main sample requires plants reporting 14 consecutive years in the ASM."}
+    publication_bias: {level: unclear, note: "Single prominent study; replication with expanded samples gives smaller effects."}
+    model_dependence: {level: some_concerns, note: "TFP depends on production-function specification; trend-break model drives the 12 percent headline."}
+  us_applicability: {rating: high, note: "US counties and US incentive competition; directly relevant to CHIPS/IRA-era megaproject siting, though recent megaprojects differ in sector and scale."}
+
+policy_cases:
+  - policy_case_id: greenstone2010identifying-pc1
+    program: "Local and state bidding to attract Million Dollar Plants (large manufacturing plant openings), US 1982-1993"
+    instrument_ids: [firm_specific_incentive_deal]
+    objective: "Attract a large plant to raise local employment and productivity."
+    rationales: [knowledge_spillovers, coordination_failure]
+    rationale_evidence: "Establishes that large plants generate local TFP spillovers, the efficiency rationale for incentives, but does not measure the incentives themselves."
+    barriers: [coordination_failure]
+    country: USA
+    geographic_scale: local
+    technologies: [manufacturing_general, automotive, chemicals, electronics]
+    supply_chain_nodes: [Assembly, cross_stage]
+    technical_maturity: mature_competition
+    commercial_maturity: mature_competition
+    industrial_maturity: mature_competition
+    trl: ""
+    mrl: ""
+    global_vs_domestic_maturity: ""
+    implementation_period: "1982-1993"
+    policy_intensity: "Incentive packages largely unobserved; BMW Greenville-Spartanburg example of about $115 million (p. 551-552)."
+    eligibility: "Single large plants that ran site-selection contests."
+    conditionality: "Not observed."
+    design_features: [targeting_precision, competitive_allocation]
+    complementary_policies: "Not observed."
+    institutional_arrangements: "County and state economic development agencies competing for the plant."
+
+findings:
+  - finding_id: greenstone2010identifying-f1
+    policy_case_id: greenstone2010identifying-pc1
+    research_question: "Does attracting a large new plant raise the productivity of incumbent local manufacturers?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Incumbent plants in winning counties experienced a sharp relative TFP increase after the large plant opened, about 12 percent five years on in the preferred trend-break model and about 5 percent in the mean-shift model, with no differential pre-trend."
+    mechanism: "Agglomeration spillovers from the new plant and the entry it induces."
+    conditions: "Very large plants that attracted competitive bidding; effect is a reduced-form general-equilibrium effect including subsequent entry."
+    limitations: "Effect of the plant opening, not of the subsidy; subsidy size unobserved; likely upper bound for typical openings."
+    design_features_tested: []
+    source_location: "Table 5, col. 4, p. 567; Section VIII.A, p. 589"
+    strategic_choices: [catch_up]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 5, p. 567 (panel B col. 4: 0.1203 after 5 years; panel A col. 4 mean shift 0.0477); upper-bound caveat Section VIII.A, p. 591"
+  - finding_id: greenstone2010identifying-f2
+    policy_case_id: greenstone2010identifying-pc1
+    research_question: "Through which linkages do local spillovers from a new plant flow?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Spillovers are larger for incumbents that share worker flows and technology with the new plant; input and output (buyer-supplier) flows show little explanatory power."
+    mechanism: "Labour pooling and knowledge diffusion rather than supply-chain linkages."
+    conditions: "Heterogeneity across incumbents within the same winning county."
+    limitations: "Linkage measures are industry-level proxies; several interactions imprecise."
+    design_features_tested: [{feature: targeting_precision, result: "Spillovers concentrate in economically proximate industries, so siting matters for the size of the spillover."}]
+    source_location: "Section I, p. 540; Table 8, p. 576"
+    strategic_choices: [catch_up, preserve]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section I, p. 540 (worker-flow and technology proximity matter; little support for input and output flows); Table 8, p. 576"
+  - finding_id: greenstone2010identifying-f3
+    policy_case_id: greenstone2010identifying-pc1
+    research_question: "Are local productivity gains offset by higher input costs?"
+    pillar: tools
+    outcome_id: earnings
+    effect_sign: increase
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Skill-adjusted wages in winning counties rose by about 2.7 percent, a countywide cost increase that erodes profits of incumbents not receiving spillovers."
+    mechanism: "Bidding up of local labour and land in a spatial equilibrium."
+    conditions: "Decennial Census wage data; medium-run horizon."
+    limitations: "Marginally significant (10 percent level); cannot estimate the trend-break model for wages."
+    design_features_tested: []
+    source_location: "Table 9, col. 3, p. 578; Section VIII.A, p. 590"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 9, panel B, col. 3, p. 578 (log wage 0.0268, SE 0.0139, significant at 10 percent; 3-12 years after opening)"
+  - finding_id: greenstone2010identifying-f4
+    policy_case_id: greenstone2010identifying-pc1
+    research_question: "How reliable is the spillover payoff from any single large-plant deal?"
+    pillar: tools
+    outcome_id: productivity
+    effect_sign: mixed
+    assessment: mixed
+    causal_designation: causal_quasi_experimental
+    principal_result: "Case-specific spillover estimates vary widely and are negative in roughly 40 percent of openings, so the average gain is not a reliable guide to the return on a particular incentive deal."
+    mechanism: "Spillovers depend on economic proximity between the new plant and the incumbent industrial base."
+    conditions: "Per-case estimates from the 47 openings."
+    limitations: "Per-case estimates are noisy; the authors note risk-averse governments may bid less than the average spillover."
+    design_features_tested: []
+    source_location: "Section VIII.B, p. 592; Figure 2"
+    strategic_choices: [catch_up, watch]
+    relevance: high
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Section VIII.B, p. 592 (impact negative in 40 percent of cases; risk-averse governments may bid less); Figure 2"
+  - finding_id: greenstone2010identifying-f5
+    policy_case_id: greenstone2010identifying-pc1
+    research_question: "Does a large plant opening attract further manufacturing activity?"
+    pillar: tools
+    outcome_id: firm_entry_exit
+    effect_sign: increase
+    assessment: favourable
+    causal_designation: causal_quasi_experimental
+    principal_result: "Winning counties saw a relative increase in the number of manufacturing plants; the estimated rise in total county manufacturing output was positive but not statistically significant."
+    mechanism: "Entry of firms seeking access to the spillover."
+    conditions: "Census of Manufactures, 4-8 years after opening."
+    limitations: "Only 209 county observations; output effect imprecise."
+    design_features_tested: []
+    source_location: "Table 9, cols. 1-2, p. 578"
+    strategic_choices: [catch_up]
+    relevance: medium
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 9, panel A, cols. 1-2, p. 578 (log plants 0.1255**, log total output 0.1454 with SE 0.0900, not significant; 209 obs)"
+
+effect_estimates:
+  - estimate_id: greenstone2010identifying-e1
+    finding_id: greenstone2010identifying-f1
+    outcome_measure: "Incumbent plant TFP (log output conditional on log inputs)"
+    treatment_measure: "Winning versus runner-up county for a Million Dollar Plant opening"
+    estimate: 0.1203
+    unit: "log points, effect 5 years after opening (model 2)"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0517
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "28,732 plant-year observations"
+    estimation_method: "Difference-in-differences with trend break, plant and industry-by-year FE, case FE"
+    specification: "Model 2, MDP winner and loser counties only, years t-7 to t+5"
+    time_horizon: "5 years after opening"
+    baseline: "Incumbents in runner-up counties"
+    geography: USA
+    technology: manufacturing_general
+    transferability: "Upper bound for typical plant openings per the authors."
+    source_location: "Table 5, panel B, col. 4, p. 567"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 5, panel B, col. 4, p. 567 (0.1203, SE 0.0517, **; 28,732 plant-years)"
+  - estimate_id: greenstone2010identifying-e2
+    finding_id: greenstone2010identifying-f3
+    outcome_measure: "Log wage, skill-adjusted (Census of Population)"
+    treatment_measure: "Winning versus runner-up county"
+    estimate: 0.0268
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0139
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.10
+    sample_size: "1,057,999 individuals"
+    estimation_method: "County-level difference-in-differences"
+    specification: "Individual controls by year, case fixed effects"
+    time_horizon: "3-12 years after opening"
+    baseline: "Runner-up counties"
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 9, panel B, col. 3, p. 578"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 9, panel B, col. 3, p. 578 (0.0268, SE 0.0139, *; 1,057,999 obs; 3-12 years after opening)"
+  - estimate_id: greenstone2010identifying-e3
+    finding_id: greenstone2010identifying-f5
+    outcome_measure: "Log number of manufacturing plants in county"
+    treatment_measure: "Winning versus runner-up county"
+    estimate: 0.1255
+    unit: "log points"
+    estimate_type: observed_causal
+    normalized_estimate: null
+    normalized_unit: ""
+    standard_error: 0.0550
+    ci_lower: null
+    ci_upper: null
+    ci_level: null
+    significance: p_lt_0.05
+    sample_size: "209 county observations"
+    estimation_method: "County-level difference-in-differences"
+    specification: "County, year and case fixed effects; weighted by plant count"
+    time_horizon: "4-8 years after opening"
+    baseline: "Runner-up counties"
+    geography: USA
+    technology: manufacturing_general
+    transferability: ""
+    source_location: "Table 9, panel A, col. 1, p. 578"
+    verification_status: "source_checked"
+    verified_by: "ai_second_pass"
+    check_note: "AI second-pass check 2026-12-09: confirmed at Table 9, panel A, col. 1, p. 578 (0.1255, SE 0.0550, **; 209 obs; 4-8 years after)"

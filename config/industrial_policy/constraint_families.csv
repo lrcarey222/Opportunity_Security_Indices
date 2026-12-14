@@ -1,0 +1,10 @@
+family_id,order,label,description,handbook_cluster
+economics_finance,1,Economics & finance,"The project or plant cannot be financed on terms that make it viable: capital cost, cost of capital, the credit of the buyer, insurability.",Underlying market and cost problems; Market structure and supply chain
+demand_revenue,2,Demand & revenue,"There is no buyer, no bankable revenue, or the price is too volatile or too distorted to invest against.",Underlying market and cost problems; Implementation reality
+technology_learning,3,Technology & learning,"The technology or the process is not yet proven at commercial scale, or unit costs are still above the incumbent because the learning curve has not been travelled.",Underlying market and cost problems
+supply_chain_trade,4,Supply chain & trade,"Inputs, equipment or the product itself depend on a concentrated or non-trusted supplier, face below-cost import competition, or are constrained by other states' measures.",Market structure and supply chain; People capacity and political economy
+infrastructure_coordination,5,Infrastructure & coordination,"Shared networks (grid, pipelines, ports, sites) are missing, or several actors must move together and none will move first.",Market structure and supply chain; Transaction and information frictions
+information_standards,6,Information & standards,"Quality cannot be verified, public data is missing, or buyers do not act on information they have.",Transaction and information frictions; Behaviour information and end-of-life
+institutions_capacity,7,Institutions & state capacity,"The state or the workforce cannot deliver: skills, administrative capacity, fiscal room.",People capacity and political economy; Implementation reality
+regulatory_certainty,8,Regulatory certainty & market governance,"Rules, permits and market design are slow, unstable or unfit for the new activity.",Implementation reality
+political_economy,9,Political economy & distribution,"Losers can block the transition: incumbents, affected workers and regions, host communities.",People capacity and political economy; Implementation reality

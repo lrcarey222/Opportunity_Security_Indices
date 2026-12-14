@@ -1,0 +1,25 @@
+object_class_prefix,instrument_family,counts_as_support,note
+11,administration,FALSE,Personnel compensation
+12,administration,FALSE,Personnel benefits
+13,administration,FALSE,Benefits for former personnel
+21,administration,FALSE,Travel
+22,administration,FALSE,Transportation of things
+23,administration,FALSE,"Rent, communications, utilities"
+24,administration,FALSE,Printing
+25.1,contract_services,TRUE,Advisory and assistance services
+25.2,contract_services,TRUE,Other services from non-federal sources
+25.3,contract_services,TRUE,Goods and services from federal sources
+25.4,laboratory_operations,TRUE,Operation and maintenance of facilities (DOE national laboratory M&O contracts)
+25.5,rd_contract,TRUE,Research and development contracts
+25.6,contract_services,FALSE,Medical care
+25.7,contract_services,TRUE,Operation and maintenance of equipment
+25.8,contract_services,FALSE,Subsistence and support of persons
+26,procurement,TRUE,"Supplies and materials (includes purchased commodities, e.g. SPR oil)"
+31,federal_investment,TRUE,Equipment
+32,federal_investment,TRUE,Land and structures
+33,loan_or_investment,TRUE,Investments and loans
+41,grant_or_subsidy,TRUE,"Grants, subsidies and contributions (includes credit subsidy cost in credit programme accounts)"
+42,other,FALSE,Insurance claims and indemnities
+43,other,FALSE,Interest and dividends
+44,other,FALSE,Refunds
+9,other,FALSE,"Unvouchered, undistributed, financial transfers, other"

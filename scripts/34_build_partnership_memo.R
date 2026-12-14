@@ -206,5 +206,5 @@ if (!tables_only) {
 if (!tables_only && !("--no-pdf" %in% args))
   pm_print_publish(memo$markdown, memo$boxes, ev, pair_cfg, cfg$document, pair, "pairs",
                    list(pair = pair, country_a = a, country_b = b),
-                   list(args = args, processed_dir = processed_dir, out_dir = out_dir, repo_root = repo_root, step = step))
+                   list(args = args, processed_dir = processed_dir, aib_dir = aib_dir, out_dir = out_dir, repo_root = repo_root, step = step))
 step("done: ", nrow(d), " units; ", sum(d$priority_tier == 1), " joint bets; ", length(sel), " compacts; MEA ", mea$option)

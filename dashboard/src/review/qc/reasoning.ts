@@ -369,7 +369,7 @@ function aibInputs(n: AibNode, scenario: AibScenarioKey): AibInputs {
   const f1 = n.frontier.find((p) => p.cap === 1) ?? null;
   const f4 = n.frontier.find((p) => Math.abs(p.cap - 0.4) < 1e-9) ?? null;
   const loss = f1 && f4 && nn(f1.coverage) !== null && nn(f4.coverage) !== null ? (f1.coverage as number) - (f4.coverage as number) : null;
-  return { ok: n.cls !== 'INSUFFICIENT DATA', exposure: nn(n.exposure), residual: nn(n.residual), largest: nn(n.largestShare), top3: null, loss, existing: nn(n.existing), dividend: nn(n.dividend) };
+  return { ok: n.cls !== 'INSUFFICIENT DATA', exposure: nn(n.classificationExposure ?? n.exposure), residual: nn(n.residual), largest: nn(n.largestShare), top3: null, loss, existing: nn(n.existing), dividend: nn(n.dividend) };
 }
 
 const VARIANT_WORDS: Readonly<Record<string, string>> = {

@@ -1,0 +1,33 @@
+aib_technology,osi_techs,note
+Cells/packs,Batteries,
+Cathodes,Batteries,
+Battery materials,Batteries,"foil, electrolyte"
+Battery minerals/refining,Batteries,"lithium, nickel, cobalt"
+Graphite,Batteries,anode material
+EVs/drivetrains,Electric Vehicles,
+Motors,Electric Vehicles,traction and industrial motors; the closest headline technology
+Magnets,Electric Vehicles;Wind,rare-earth permanent magnets serve both
+Rare earths,Electric Vehicles;Wind,magnet feedstock
+Solar,Solar,
+Polysilicon,Solar,
+Onshore wind,Wind,
+Transformers,Electric Grid,
+Electrical steel,Electric Grid,
+Switchgear/protection,Electric Grid,
+Cables/conductors,Electric Grid,
+Digital grid/GETs,Electric Grid,
+Copper/aluminum,Electric Grid,conductor metals
+Electrolysers/H2 equipment,Green Hydrogen,
+Hydrogen derivatives and low-emissions fuels,Green Hydrogen,
+Nuclear reactor systems,Nuclear,
+Uranium/fuel,Nuclear,
+Critical minerals,,too broad to place in one headline technology
+Semiconductor materials,,outside the 11 headline technologies
+Logic/memory/analog chips,,outside the 11 headline technologies
+Power electronics,,outside the 11 headline technologies
+Power semis,,outside the 11 headline technologies
+Heat pumps/cooling,,outside the 11 headline technologies
+Controls/sensors,,outside the 11 headline technologies
+Industrial electrification/process heat,,outside the 11 headline technologies
+Other firm/flexible power,,outside the 11 headline technologies
+Near-zero materials and carbon management,,outside the 11 headline technologies

@@ -1,0 +1,14 @@
+register_policy_id,policy_name,decision,record_id,reason
+NIPO-JPN-CATCH-ALL-EXPORT-CONTROLS-FOR-CONVENTIONAL-WEAPO,Catch-all export controls for conventional weapons,exclude,,"Semiconductor or emerging-technology export control, investment screening, aircraft or waste recycling; not these cells"
+NIPO-JPN-EXPORT-CONTROL-LIST-ADDITIONS,Export control list additions,exclude,,"Semiconductor or emerging-technology export control, investment screening, aircraft or waste recycling; not these cells"
+NIPO-JPN-EXPORT-CONTROLS-ON-ADVANCED-GOODS-AND-TECHNOLOGI,Export controls on advanced goods and technologies,exclude,,"Semiconductor or emerging-technology export control, investment screening, aircraft or waste recycling; not these cells"
+NIPO-JPN-FDI-RULES-FOR-CERTAIN-FOREIGN-INVESTORS,FDI rules for certain foreign investors,exclude,,Investment screening; not a support instrument
+NIPO-JPN-JAPAN-GROWTH-STRATEGY-INVESTMENT-ROADMAP,Japan Growth Strategy investment roadmap,exclude,,Strategy or roadmap implemented through instruments recorded elsewhere
+NIPO-JPN-JBIC-OVERSEAS-ENERGY-LOANS,JBIC overseas energy loans,exclude,,"Finance for assets or firms abroad (overseas mines, plants, upstream fields, foreign buyers' projects); finance for assets abroad is excluded"
+NIPO-JPN-JIC-BUSINESS-RESTRUCTURING-AND-GROWTH-FUND,JIC business restructuring and growth fund,exclude,,General industry fund; not specific to the 11 technologies
+NIPO-JPN-JIC-FUND-INVESTMENTS,JIC fund investments,exclude,,General venture and growth fund commitments; not specific to the 11 technologies
+NIPO-JPN-METI-FY2025-SUPPLEMENTARY-BUDGET-PROGRAMMES,METI FY2025 supplementary budget programmes,exclude,,Budget listing; its programmes are recorded separately
+NIPO-JPN-METI-FY2026-BUDGET-PROGRAMMES,METI FY2026 budget programmes,exclude,,Budget listing; its programmes are recorded separately
+NIPO-JPN-SUPPORT-FOR-AUTOMOTIVE-SMES-HIT-BY-US-TARIFFS,Support for automotive SMEs hit by US tariffs,exclude,,General automotive supply-chain relief; not specific to EVs or batteries
+NIPO-JPN-SUPPORT-FOR-SMES-AFFECTED-BY-NISSAN-OPPAMA-CLOSU,Support for SMEs affected by Nissan Oppama closure,exclude,,Plant-closure relief for suppliers; not a cell instrument
+NIPO-JPN-US-JAPAN-AGREEMENT-INVESTMENT-COMMITMENTS,US-Japan agreement: investment commitments,exclude,,"Trade agreement, international partnership or declaration; partnerships are scored by the partnership framework"

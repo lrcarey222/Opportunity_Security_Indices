@@ -1,0 +1,4 @@
+agency_regex,instrument,subsidy_ratio,basis
+*,equity,0.10,Local government guidance-fund stakes: capped or below-cost-of-equity returns (default 10%; chn_sub_ratios.md)
+*,loan,0.10,Local government loans to EV makers (default 10%)
+*,guarantee,0,Guarantees at 0% unless called
