@@ -1,0 +1,80 @@
+authorities:
+- authority_id: irc_45x
+  title: Advanced manufacturing production credit
+  authority_type: tax_provision
+  usc_citation: 26 U.S.C. 45X
+  permitted_instruments:
+  - production_incentive
+  legal_status: in_force_phasing_out
+  expiration:
+    date: '2033-12-31'
+    rule: phase-down
+  enacting_law:
+    public_law: 117-169
+    section: '13502'
+    date: '2022-08-16'
+    legislation_id: hr5376-117
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture
+- authority_id: epact05_t17_1706
+  title: Energy infrastructure reinvestment financing
+  authority_type: credit_authority
+  usc_citation: 42 U.S.C. 16517
+  permitted_instruments:
+  - loan_guarantee
+  - concessional_loan
+  legal_status: in_force_amended
+  interpretation_flags:
+  - Fixture open question
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture
+- authority_id: tea1962_232
+  title: Safeguarding national security
+  authority_type: trade_authority
+  usc_citation: 19 U.S.C. 1862
+  permitted_instruments:
+  - import_tariff_or_restriction
+  legal_status: in_force
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture
+- authority_id: exim_act_1945
+  title: Export-Import Bank Act
+  authority_type: organic_mandate
+  usc_citation: 12 U.S.C. 635
+  permitted_instruments:
+  - export_finance_promotion
+  legal_status: in_force
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture

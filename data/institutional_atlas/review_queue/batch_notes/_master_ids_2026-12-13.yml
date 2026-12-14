@@ -1,0 +1,59 @@
+# MASTER ID LIST for the population pass (2026-12-13). Agents fill records for the ids assigned to them and
+# cross-reference ONLY ids that appear here (or IPS policy_ids, committee systemCodes, account symbols).
+# If an id is wrong (institution renamed/abolished), KEEP the id, record the current state, and say so in status_note/history.
+# New ids may be proposed in the agent's `proposed_ids` list (not used in crosswalks until merged).
+
+institutions:
+  executive_coordination: [nec, nsc, omb, ostp, cea, ceq, nedc]   # nedc = National Energy Dominance Council (EO 14213)
+  industrial_energy_policy:
+    [doe, doe_eere, doe_mesc, doe_oced, doe_gdo, doe_oe, doe_ne, doe_fecm, doe_sc, doe_lpo, doe_ceser, doe_ia,
+     national_labs, doc, doc_eda, doc_nist, doc_nist_mep, doc_mfg_usa, doc_chips, doc_usia]
+  economic_national_security:
+    [dod, dod_ibp, dod_dpa_t3, dod_osc, dla_sm, doc_bis, treasury, treasury_oia, cfius, doi, usgs, dos, dos_enr]
+  trade: [ustr, usitc, doc_ita, cbp]
+  public_finance: [exim, dfc, ustda, sba, treasury_irs, treasury_otp, ffb, usda_rus]
+  infrastructure_regulation_deployment:
+    [ferc, nrc, epa, dot, dot_fhwa, dot_fta, dot_marad, joint_office, permitting_council, tva]
+  innovation_workforce_regional: [nsf, nsf_tip, doe_arpa_e, darpa, dol, dol_eta, arc, dra, nbrc]
+  evaluation_oversight: [gao, cbo, jct, crs, doe_oig, doc_oig, tigta, dod_oig]
+  subnational: [state_energy_offices, state_utility_commissions, state_economic_development_agencies]
+
+authorities:
+  tax: [irc_45x, irc_48c, irc_45y, irc_48e, irc_45, irc_48, irc_30d, irc_45w, irc_25e, irc_30c, irc_48d, irc_45v,
+        irc_45u, irc_45q, irc_6417, irc_6418, irc_45z]
+  finance_and_credit:
+    [epact05_t17_1703, epact05_t17_1705, epact05_t17_1706, eisa07_136_atvm, fcra_1990, ffb_act_1973, exim_act_1945,
+     build_act_2018, ustda_faa_661, small_business_act_capital, osc_10usc149, irc_tribal_energy_loan_guarantee]
+  defense_stockpile_procurement:
+    [dpa_title_i, dpa_title_iii, dpa_title_vii, stockpiling_act, specialty_metals_10usc4863, magnets_10usc4872,
+     ndaa26_battery_feoc_10usc4865, buy_american_act, baba_iija, ira_30001_dpa]
+  chips_manufacturing_innovation:
+    [chips_incentives_15usc4652, chips_rd_15usc4656, chips_itsi_fund, nist_mfg_usa_15usc278s, nist_mep_15usc278k,
+     eda_pwed_act, eda_tech_hubs_15usc3722a, nsf_tip_chips_science, arpa_e_42usc16538, darpa_organic, wioa_2014]
+  energy_programs:
+    [doe_organization_act, energy_act_2020_critical_minerals, iija_40207_battery, iija_40209_adv_mfg,
+     iija_40101_grid_resilience, iija_40103_grid_innovation, iija_40106_tfp, iija_40314_h2hubs, ira_50143_mfg_conversion,
+     ira_50173_haleu, ira_50151_transmission_facilitation, iija_nevi_formula, cfi_23usc151, fta_low_no_49usc5339c,
+     energy_dominance_financing_obbba]
+  trade_security:
+    [tea1962_232, ta1974_301, ta1974_201, tariff_act_1930_adcvd, tariff_act_1930_307, uflpa_2021, ieepa_tariffs,
+     ecra_2018, dpa_721_cfius, outbound_investment, russian_uranium_ban_act]
+  regulatory_infrastructure:
+    [fpa_rates_205_206, fpa_216_siting, fpa_202c_emergency, purpa_210, aea_1954_licensing, advance_act_2024, nepa_1969,
+     fast41, caa_111_methane, mineral_leasing_act]
+
+# Atlas-native program ids (not in IPS). Assigned to agents below; IPS ids are assigned by archetype/prefix.
+atlas_programs:
+  tax: [US-IRC-48D, US-IRC-30D, US-IRC-45W, US-IRC-30C, US-IRC-45X, US-IRC-48E, US-IRC-6417-6418]
+  doe: [US-DOE-LPO-1706, US-DOE-ATVM, US-DOE-MESC-IRA-50143, US-DOE-OFFICE-CRITICAL-MINERALS]
+  finance_defense_innovation:
+    [US-NDS-ACQUISITIONS, US-DOD-OSC-LOANS, US-EXIM-GENERAL, US-EXIM-CTEP, US-DFC-FINANCE, US-USTDA-GRANTS,
+     US-SBA-CAPITAL, US-CHIPS-MFG-INCENTIVES, US-CHIPS-RD, US-NIST-MFG-USA, US-NIST-MEP, US-EDA-TECH-HUBS,
+     US-NSF-ENGINES, US-BIS-EAR-CONTROLS, US-CFIUS-REVIEW, US-OUTBOUND-INVESTMENT, US-RUS-NEW-ERA, US-IRA-DPA-30001]
+  trade_regulatory: [US-IEEPA-TARIFFS, US-201-SOLAR-SAFEGUARD, US-BABA, US-232-PROGRAM]
+
+# Program agent assignment of IPS records (records.yml policy_id), by rule:
+#   P1 tax: instrument_archetype in {investment_tax_credit, production_incentive} OR id contains 45X/48E/45Y/45U/45Q/45V/FEOC/DOMESTIC-CONTENT/FOSSIL-TAX/OBBBA-AUTO
+#   P2 doe: id starts US-DOE-, US-ARPAE-, US-BIL-, US-GRIP, US-TFP, US-H2HUBS, US-IRA-TRANSMISSION, US-FED-TRANSMISSION, US-RURAL-TRIBAL, US-SPR, US-ENERGY-ACT-2020 (unless P1)
+#   P3 finance/defense: id starts US-DPA-, US-DOD-, US-DLA-, US-DOW-, US-USG-, US-REE-, US-EXIM-, US-TRADE-DEAL, US-BIS-, US-ALASKA-, US-DFARS-, US-NDAA-, US-WESTINGHOUSE (unless P1)
+#   P4 the rest (trade, regulatory, permitting, deployment, state and regional measures)

@@ -1,0 +1,275 @@
+# US Industrial Policy Institutional Atlas: controlled vocabularies.
+#
+# The Atlas is descriptive. These vocabularies record what an institution, authority or program IS,
+# what it is legally permitted to do, and what is documented about its use. None of them scores,
+# ranks or recommends.
+#
+# Reused taxonomies (never redefined here):
+#   * policy instruments  -> config/industrial_policy/instruments.csv (instrument_id)
+#   * supply-chain stages -> config/supply_chain_stages.yml (title-case ids via SUPPLY_CHAIN_STAGES)
+#   * technologies        -> the 11 headline technologies (config/institutional_atlas/technologies.csv
+#                            mirrors data/reference/industrial_policy/us_pilot/contexts.csv; a test
+#                            keeps them equal)
+#   * AIB chain nodes     -> config/aib_strategic_compacts.yml value_chain nodes
+#   * sector groups       -> config/partnership_agreements.yml sector ids (config/institutional_atlas/sectors.csv)
+#   * programs            -> IPS policy_id / package_id (data/reference/industrial_policy/us_pilot/records.yml),
+#                            federal spending map_id (config/federal_spending/program_map.csv),
+#                            RMI provision_id (config/federal_spending/legislation_provisions.csv)
+#   * budget accounts     -> federal_account_symbol (AAA-MMMM) as in outputs/federal_spending
+#   * evidence            -> Evidence Base study_id / finding_id / policy_case_id / INST-### case ids
+#   * committees          -> Congress.gov systemCode (hsif00, ssfi00, hsap10 ...)
+
+schema_version: "0.1.0"
+as_of: "2026-12-13"
+baseline_congress: 119
+
+# ---------------------------------------------------------------------------------------------
+# Provenance (every material record and relationship)
+# ---------------------------------------------------------------------------------------------
+verification_statuses:
+  # ordered from weakest to strongest. Only a named person may set researcher_verified.
+  - ai_extracted        # drafted by an AI agent from knowledge or secondary text; not checked against a primary source
+  - source_checked      # an agent fetched the cited primary/official source and confirmed the field values
+  - researcher_verified # a named NEIS researcher confirmed it (verified_by required)
+conflict_flag_values: [none, conflict_flagged]  # sources disagree; both values kept, see review_queue
+
+source_types:
+  - statute             # U.S. Code, public law, Statutes at Large
+  - regulation          # eCFR, Federal Register final rule
+  - executive_action    # executive order, proclamation, presidential memorandum, delegation order
+  - congressional_rule  # House Rule X, Senate Rule XXV, committee rules
+  - congressional_record # Congress.gov / GovInfo BILLSTATUS, committee reports, explanatory statements
+  - budget_document     # OMB Budget Appendix, CBJ, appropriations act tables
+  - fiscal_data         # USAspending, Treasury tax expenditures, CBO/JCT scores
+  - agency_document     # agency website, org chart, program guidance, annual report
+  - audit_evaluation    # GAO, inspector general, CRS (CRS is analysis, not authority)
+  - reference_manual    # US Government Manual
+  - secondary           # press, think tank; allowed only for status leads, never as sole source of a legal fact
+  - repository          # an existing NEIS dataset in this repository
+
+# ---------------------------------------------------------------------------------------------
+# Institutions
+# ---------------------------------------------------------------------------------------------
+institution_types:
+  - executive_office_component     # EOP: NEC, NSC, OMB, OSTP, CEA, USTR
+  - executive_department           # cabinet department
+  - sub_agency_office              # bureau, administration, office or program office inside a department
+  - independent_agency             # e.g. EPA, NSF, SBA, USTDA
+  - government_corporation         # EXIM, DFC (wholly owned government corporations)
+  - independent_regulatory_commission # FERC, NRC, USITC
+  - federal_laboratory_system      # national laboratories (GOCO/GOGO)
+  - interagency_body               # CFIUS, joint offices, councils
+  - federal_regional_commission    # ARC, DRA, NBRC ...
+  - legislative_branch_agency      # GAO, CBO, JCT, CRS
+  - inspector_general              # statutory IG offices
+  - subnational_category           # generic categories of state/local institutions (not individual states)
+
+functional_groups:                 # the brief's eight groupings, used for display only
+  - executive_coordination
+  - industrial_energy_policy
+  - economic_national_security
+  - trade
+  - public_finance
+  - infrastructure_regulation_deployment
+  - innovation_workforce_regional
+  - evaluation_oversight
+  - subnational
+
+operational_statuses:
+  - active
+  - active_restructured   # operating under a reorganisation, renaming or reduced remit (state the change)
+  - suspended
+  - terminated
+  - proposed              # created by pending legislation or announced but not yet established
+  - unknown
+
+# ---------------------------------------------------------------------------------------------
+# Statutory authorities
+# ---------------------------------------------------------------------------------------------
+authority_types:
+  - organic_mandate          # establishes or empowers an institution
+  - tax_provision            # Internal Revenue Code credit, deduction, election
+  - credit_authority         # direct loan / loan guarantee / insurance authority
+  - equity_authority
+  - grant_authority          # financial assistance program authority
+  - procurement_authority    # purchase, offtake, contracting authority (incl. DPA Title III)
+  - priorities_allocations   # DPA Title I
+  - stockpile_authority
+  - trade_authority          # tariffs, remedies, safeguards, import restrictions
+  - export_control_authority
+  - investment_screening_authority
+  - domestic_preference      # Buy American, BABA, defence sourcing restrictions
+  - regulatory_authority     # FPA, AEA licensing, Clean Air Act, permitting
+  - coordination_authority   # councils, interagency mandates, strategy requirements
+  - appropriation_authority  # a provision that itself appropriates money (mandatory/IRA-style)
+  - research_authority       # R&D, demonstration, testbed authority
+
+legal_statuses:
+  - in_force
+  - in_force_amended         # in force as amended (list the amendments)
+  - in_force_phasing_out     # in force, but statute sets a termination / phase-down date that has not passed
+  - expired                  # sunset passed without reauthorization (may still administer legacy commitments)
+  - repealed
+  - terminated               # terminated by statute or executive action
+  - enjoined_or_litigated    # in force on paper but subject to injunction or pending decision affecting use
+  - proposed                 # pending legislation only; never treat as authority
+  - unknown
+
+authority_institution_relations:
+  - decision_maker           # official named in statute (e.g. "the Secretary")
+  - delegated_implementer    # receives the authority by delegation (cite the delegation)
+  - administrator            # runs the program created by the authority
+  - regulator
+  - consulted_party          # statute requires consultation/concurrence
+  - reviewer                 # e.g. CFIUS member, USITC investigation
+  - oversight_body
+
+# ---------------------------------------------------------------------------------------------
+# Programs
+# ---------------------------------------------------------------------------------------------
+program_origins:
+  - ips_record               # one IPS record = one program
+  - ips_package              # program assembled from several IPS records (package_id); slices kept in ips_policy_ids
+  - atlas                    # program not (yet) in IPS; minted by the Atlas with the same US- id style
+
+jurisdiction_levels: [federal, federal_state, state, regional, local]
+
+implementation_statuses:
+  - active                   # accepting applications / claims / making awards
+  - active_legacy_only       # administering existing awards or claims; no new commitments
+  - closed_to_new_awards     # funds fully committed or solicitation closed; program not terminated
+  - suspended                # paused by administrative action (cite)
+  - terminated               # ended by statute, rescission or administrative termination
+  - expired
+  - authorized_not_funded    # authorized in statute, no appropriation enacted
+  - funded_not_launched      # appropriated, no solicitation/awards yet
+  - proposed
+  - unknown
+
+# Financial form: what the government actually provides. Kept apart from the IPS instrument (what the
+# policy does economically). A program can have several.
+financial_forms:
+  - grant                    # grant / cooperative agreement / cost-share
+  - tax_credit               # tax expenditure (credit), incl. elective pay / transferability
+  - tax_other                # deduction, exclusion, depreciation, exemption
+  - direct_loan
+  - loan_guarantee
+  - insurance
+  - equity                   # equity, warrants, convertible instruments
+  - procurement              # government purchase, contract, offtake, price floor contract
+  - stockpile_purchase
+  - capacity_contract        # e.g. DOE capacity contracts (TFP)
+  - technical_assistance
+  - regulatory               # rule, standard, permit, licence, market design
+  - trade_measure            # tariff, quota, remedy, import ban
+  - export_control
+  - investment_screening
+  - domestic_preference
+  - coordination             # strategy, council, convening, information
+  - none                     # e.g. a determination with no funds attached
+
+# Fiscal measure types. NEVER add across types.
+fiscal_measures:
+  - authorized               # amount authorized to be appropriated (statute)
+  - appropriated             # budget authority enacted (incl. mandatory/direct appropriations)
+  - rescinded
+  - obligated
+  - outlaid
+  - tax_expenditure_revenue_loss
+  - tax_expenditure_outlays  # refundable / elective-pay portion (also in File B outlays; never add)
+  - score_estimate           # CBO/JCT cost estimate at enactment (ex ante)
+  - loan_authority           # loan or guarantee commitment authority (principal ceiling)
+  - loan_principal           # face value committed/closed (exposure, not spending)
+  - loan_subsidy_cost        # FCRA credit subsidy (spending)
+  - guarantee_exposure
+  - equity_exposure
+
+funding_types: [discretionary, mandatory, mixed, tax_expenditure, offsetting_collections, none, unknown]
+
+# ---------------------------------------------------------------------------------------------
+# Institution x program roles (the brief's minimum list). Several roles != duplication.
+# ---------------------------------------------------------------------------------------------
+roles:
+  authorizer:     "Congress or a committee that enacted / has authorizing jurisdiction over the program's statute"
+  appropriator:   "Appropriations committee/subcommittee providing budget authority"
+  policymaker:    "Sets program policy, rules or guidance (e.g. Treasury Office of Tax Policy for credits)"
+  administrator:  "Runs day-to-day operation (applications, certifications, claims processing)"
+  allocator:      "Selects recipients or allocates a capped amount (e.g. 48C allocation rounds)"
+  financier:      "Provides or commits the money / credit / equity"
+  purchaser:      "Buys goods or services, holds offtake or stockpile contracts"
+  regulator:      "Issues or enforces binding rules that define program eligibility or market conditions"
+  coordinator:    "Coordinates across agencies (councils, joint offices, interagency reviews)"
+  evaluator:      "Produces performance or program evaluation (agency evaluation office, GAO when evaluating)"
+  oversight_body: "Audits or oversees (GAO, IGs, committees of jurisdiction in oversight role)"
+
+# ---------------------------------------------------------------------------------------------
+# Sector / supply-chain coverage
+# ---------------------------------------------------------------------------------------------
+coverage_types:
+  explicit_sector:       "Statute/rules name the technology or sector"
+  explicit_node:         "Statute/rules name a supply-chain stage or component (e.g. electrode active materials)"
+  multi_sector:          "Eligibility lists several named sectors"
+  horizontal:            "Eligibility is economy-wide or sector-neutral; sector cells shown only where eligible"
+  indirect_enabling:     "Supports an enabling input (workforce, infrastructure, R&D) used by the sector"
+  regulatory:            "Binding rule that covers the sector (no funds)"
+coverage_bases:
+  formal_eligibility:    "What the law/rules make eligible. Never evidence of use."
+  stated_targeting:      "Program documents state the sector as a target (NOFO topic, statute purpose)"
+  observed_use:          "Documented awards/obligations/claims in the sector (from fiscal data or award lists)"
+  ips_mapping:           "Imported from the IPS record mapping (reach direct/indirect); analyst judgement, pilot_unreviewed"
+
+# ---------------------------------------------------------------------------------------------
+# Congress
+# ---------------------------------------------------------------------------------------------
+committee_kinds: [authorizing, appropriations, appropriations_subcommittee, budget, tax, oversight, joint, select, subcommittee]
+jurisdiction_bases:
+  formal_rule:         "House Rule X / Senate Rule XXV text (cite clause)"
+  rule_interpretation: "Jurisdiction statement, precedent or memorandum of understanding (cite)"
+  referral:            "Bill was referred to the committee (Congress.gov/BILLSTATUS). Not proof of exclusive jurisdiction."
+  reported_or_markup:  "Committee reported, marked up or held hearings on the bill"
+  appropriations_allocation: "The account is in this subcommittee's bill (cite the act / report)"
+  inferred:            "AI inference from rule text; needs review (always in review_queue)"
+legislative_statuses: [enacted, signed_awaiting_public_law, passed_both_chambers, passed_one_chamber, reported, introduced, vetoed, failed, proposed_draft]
+# signed_awaiting_public_law: signed per the White House, no public law number published yet (treated as enacted, flagged for review)
+provision_effects: [establishes, amends, extends, appropriates, rescinds, repeals, terminates, phases_out, conditions, directs_study]
+
+# ---------------------------------------------------------------------------------------------
+# Evidence (Industrial Policy Evidence Base)
+# ---------------------------------------------------------------------------------------------
+evidence_classes:
+  statutory_fact:          "From statute or regulation"
+  administrative_record:   "Agency records, award data, fiscal data"
+  descriptive_audit:       "GAO / IG / TIGTA / CRS descriptive or audit evidence (not causal)"
+  causal_research:         "Research design that supports a causal claim"
+  modelled_result:         "Model or simulation output"
+  qualitative_institutional: "Case study, interviews, institutional analysis"
+evidence_themes:
+  - administrative_capacity
+  - staffing
+  - program_implementation
+  - disbursement_delivery
+  - public_finance_performance
+  - monitoring_evaluation
+  - interagency_coordination
+  - procurement
+  - conditionality_enforcement
+  - political_durability
+  - institutional_capture
+  - international_cooperation
+
+# ---------------------------------------------------------------------------------------------
+# International functions (section 7 of the brief)
+# ---------------------------------------------------------------------------------------------
+international_functions:
+  - export_finance
+  - development_finance
+  - international_procurement
+  - trade_negotiation
+  - export_controls
+  - technology_partnership
+  - research_collaboration
+  - critical_minerals_agreement
+  - investment_screening
+  - trusted_sourcing
+  - standards_cooperation
+geographic_scopes: [domestic_only, domestic_and_foreign, foreign_only, unknown]

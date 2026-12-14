@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>US Industrial Policy Institutional Atlas (demonstrator)</title>
+<style>
+:root{--blue:#1889b0;--teal:#016787;--orange:#f58229;--green:#8b9d17;--ink:#1f2937;--muted:#6b7280;--line:#e5e7eb;--faint:#f3f4f6}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);font-size:14px;background:#fff}
+header{background:var(--teal);color:#fff;padding:14px 22px}header h1{margin:0;font-size:19px;font-weight:600}
+header p{margin:4px 0 0;font-size:12.5px;opacity:.9}
+nav{display:flex;gap:2px;border-bottom:1px solid var(--line);padding:0 16px;background:var(--faint);flex-wrap:wrap}
+nav button{border:0;background:none;padding:10px 14px;cursor:pointer;font-size:13.5px;color:var(--muted);border-bottom:3px solid transparent}
+nav button.on{color:var(--teal);border-bottom-color:var(--orange);font-weight:600}
+main{padding:16px 22px}.row{display:flex;gap:16px;align-items:flex-start}.col{flex:1;min-width:0}
+input[type=search],select{padding:6px 8px;border:1px solid var(--line);border-radius:4px;font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:12.5px}th,td{border-bottom:1px solid var(--line);padding:5px 7px;text-align:left;vertical-align:top}
+th{background:var(--faint);position:sticky;top:0;font-weight:600}tr.click:hover{background:#eef7fb;cursor:pointer}
+.list{max-height:72vh;overflow:auto;border:1px solid var(--line)}.detail{border:1px solid var(--line);padding:12px 16px;max-height:72vh;overflow:auto}
+.tag{display:inline-block;padding:1px 6px;border-radius:9px;font-size:11px;background:var(--faint);border:1px solid var(--line);margin:1px}
+.vs-ai_extracted{background:#fff4e8;border-color:#f8c89a}.vs-source_checked{background:#e8f5fa;border-color:#9fd3e6}.vs-researcher_verified{background:#eef3d8;border-color:#bfcf6f}
+.kv{display:grid;grid-template-columns:200px 1fr;gap:3px 12px;font-size:12.5px}.kv div:nth-child(odd){color:var(--muted)}
+.heat td.c{text-align:center;cursor:pointer;min-width:26px}.heat th.r{writing-mode:vertical-rl;transform:rotate(180deg);font-weight:500;font-size:11px;max-height:160px}
+.note{color:var(--muted);font-size:12px;margin:6px 0 10px}.cards{display:flex;gap:12px;flex-wrap:wrap}
+.card{border:1px solid var(--line);border-radius:6px;padding:10px 14px;min-width:150px}.card b{font-size:20px;color:var(--teal);display:block}
+h2{font-size:16px;margin:4px 0 8px;color:var(--teal)}h3{font-size:14px;margin:14px 0 6px}
+</style>
+</head>
+<body>
+<header><h1>US Industrial Policy Institutional Atlas</h1>
+<p id="meta"></p></header>
+<nav id="tabs"></nav>
+<main id="main"></main>
+<script id="data" type="application/json">__ATLAS_JSON__</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => (s === null || s === undefined) ? '' : String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const vs = s => `<span class="tag vs-${esc(s)}">${esc(s || 'unknown')}</span>`;
+const by = (arr, k) => Object.fromEntries((arr || []).map(r => [r[k], r]));
+const IDX = {inst: by(D.institutions, 'institution_id'), auth: by(D.authorities, 'authority_id'), prog: by(D.programs, 'program_id')};
+document.getElementById('meta').textContent = `As of ${D.meta.as_of} | baseline: ${D.meta.baseline_congress}th Congress | ${D.meta.status}. Descriptive reference: no scores, rankings or recommendations.`;
+
+function kv(rec, skip = []) {
+  return '<div class="kv">' + Object.entries(rec).filter(([k, v]) => v !== null && v !== '' && !skip.includes(k))
+    .map(([k, v]) => `<div>${esc(k)}</div><div>${k === 'verification_status' ? vs(v) : esc(v)}</div>`).join('') + '</div>';
+}
+function table(rows, cols, onclick) {
+  if (!rows || !rows.length) return '<p class="note">No records.</p>';
+  return `<table><thead><tr>${cols.map(c => `<th>${esc(c[1])}</th>`).join('')}</tr></thead><tbody>` +
+    rows.map((r, i) => `<tr class="${onclick ? 'click' : ''}" data-i="${i}">${cols.map(c => `<td>${c[0] === 'verification_status' ? vs(r[c[0]]) : esc(r[c[0]])}</td>`).join('')}</tr>`).join('') + '</tbody></table>';
+}
+function listDetail(rows, cols, keyField, render, filterFields) {
+  const m = $('#main');
+  m.innerHTML = `<div class="row"><div class="col"><input type="search" id="q" placeholder="Filter..." style="width:100%;margin-bottom:8px"><div class="list" id="lst"></div></div><div class="col detail" id="det"><p class="note">Select a record.</p></div></div>`;
+  const draw = () => {
+    const q = $('#q').value.toLowerCase();
+    const f = rows.filter(r => !q || filterFields.some(k => String(r[k] || '').toLowerCase().includes(q)));
+    $('#lst').innerHTML = table(f, cols, true);
+    $('#lst').querySelectorAll('tr.click').forEach(tr => tr.onclick = () => { $('#det').innerHTML = render(f[+tr.dataset.i]); });
+  };
+  $('#q').oninput = draw; draw();
+}
+const rolesOf = (field, id) => (D.roles || []).filter(r => r[field] === id);
+
+const VIEWS = {
+  Overview() {
+    const c = D.coverage || {}; const reg = c.registries || [];
+    $('#main').innerHTML = `<h2>Data coverage and verification</h2><div class="cards">${reg.map(r => `<div class="card"><b>${r.n}</b>${esc(r.record_type)}<br><span class="note">${r.source_checked} source-checked, ${r.ai_extracted} AI-extracted, ${r.researcher_verified} researcher-verified</span></div>`).join('')}</div>
+    <h3>Program coverage by sector</h3>${table(c.sector_coverage, [['sector','Sector'],['programs','Programs'],['programs_formal_or_stated','Formal / stated'],['programs_ips_mapping','IPS mapping']])}
+    <h3>Crosswalk verification</h3>${table(c.crosswalks, [['record_type','Crosswalk'],['n','Rows'],['source_checked','Source-checked'],['ai_extracted','AI-extracted']])}
+    <p class="note">Verification ladder: AI-extracted (not checked against a primary source) &rarr; source-checked (primary source fetched and confirmed by an agent) &rarr; researcher-verified (named NEIS reviewer). Missing evidence is not evidence of absence.</p>`;
+  },
+  Institutions() {
+    listDetail(D.institutions, [['institution_id','Id'],['name','Name'],['functional_group','Group'],['operational_status','Status'],['verification_status','Verification']], 'institution_id', r => {
+      const roles = rolesOf('actor_id', r.institution_id);
+      return `<h2>${esc(r.name)}</h2>${kv(r, ['name'])}<h3>Programs and roles</h3>${table(roles.map(x => ({...x, name: (IDX.prog[x.program_id] || {}).name})), [['program_id','Program'],['name','Name'],['role','Role']])}`;
+    }, ['institution_id','name','acronym','functional_group']);
+  },
+  Authorities() {
+    listDetail(D.authorities, [['authority_id','Id'],['title','Title'],['usc_citation','Citation'],['legal_status','Legal status'],['verification_status','Verification']], 'authority_id', r => {
+      const progs = (D.program_authority || []).filter(x => x.authority_id === r.authority_id);
+      const cm = (D.authority_committee || []).filter(x => x.authority_id === r.authority_id);
+      return `<h2>${esc(r.title)}</h2>${kv(r, ['title'])}<h3>Programs</h3>${table(progs, [['program_id','Program'],['relation','Relation']])}<h3>Committees</h3>${table(cm, [['committee_id','Committee'],['jurisdiction_basis','Basis'],['rule_citation','Citation']])}`;
+    }, ['authority_id','title','usc_citation']);
+  },
+  Programs() {
+    listDetail(D.programs, [['program_id','Id'],['name','Name'],['implementation_status','Status'],['financial_forms','Form'],['verification_status','Verification']], 'program_id', r => {
+      const roles = rolesOf('program_id', r.program_id);
+      const cells = (D.sector_cells || []).filter(x => x.program_id === r.program_id);
+      const ins = (D.program_instrument || []).filter(x => x.program_id === r.program_id);
+      const au = (D.program_authority || []).filter(x => x.program_id === r.program_id);
+      return `<h2>${esc(r.name)}</h2>${kv(r, ['name'])}<h3>Institutions and roles</h3>${table(roles, [['actor_id','Actor'],['actor_type','Type'],['role','Role']])}<h3>Authorities</h3>${table(au, [['authority_id','Authority'],['relation','Relation']])}<h3>Instruments</h3>${table(ins, [['instrument_id','Instrument'],['primacy','Primacy'],['financial_form','Form']])}<h3>Sector coverage</h3>${table(cells, [['tech','Technology'],['stage','Stage'],['sector_id','Sector'],['coverage_type','Coverage'],['basis','Basis']])}`;
+    }, ['program_id','name','financial_forms','implementation_status']);
+  },
+  Committees() {
+    listDetail(D.committees, [['committee_id','Code'],['name','Name'],['chamber','Chamber'],['committee_kind','Kind']], 'committee_id', r => {
+      const au = (D.authority_committee || []).filter(x => x.committee_id === r.committee_id);
+      return `<h2>${esc(r.name)}</h2>${kv(r, ['name'])}<h3>Authorities</h3>${table(au, [['authority_id','Authority'],['jurisdiction_basis','Basis'],['rule_citation','Citation']])}`;
+    }, ['committee_id','name','chamber']);
+  },
+  Matrices() {
+    const names = Object.keys(D.views || {});
+    $('#main').innerHTML = `<p class="note">Every cell is generated from the relational tables; click a cell for the programs and authorities behind it. Counts are numbers of programs, not money or strength.</p><select id="vsel">${names.map(n => `<option>${n}</option>`).join('')}</select><div id="heat" style="overflow:auto;max-height:70vh;margin-top:10px"></div><div id="cell" class="detail" style="margin-top:10px"></div>`;
+    const draw = () => {
+      const v = D.views[$('#vsel').value] || [];
+      if (!v.length) { $('#heat').innerHTML = '<p class="note">Empty view.</p>'; return; }
+      const dims = Object.keys(v[0]).filter(k => !['n_programs','program_ids','authority_ids','source_ids','bases','view'].includes(k));
+      const [r, c] = dims;
+      const rows = [...new Set(v.map(x => x[r]))].sort(), cols = [...new Set(v.map(x => x[c]))].sort();
+      const cell = Object.fromEntries(v.map(x => [x[r] + '\u001f' + x[c], x]));
+      const max = Math.max(...v.map(x => x.n_programs));
+      $('#heat').innerHTML = `<table class="heat"><thead><tr><th></th>${cols.map(x => `<th class="r">${esc(x)}</th>`).join('')}</tr></thead><tbody>` +
+        rows.map(rr => `<tr><th>${esc(rr)}</th>${cols.map(cc => { const x = cell[rr + '\u001f' + cc]; const n = x ? x.n_programs : 0;
+          const a = n ? 0.15 + 0.85 * n / max : 0; return `<td class="c" data-k="${esc(rr + '\u001f' + cc)}" style="background:rgba(1,103,135,${a});color:${a > .55 ? '#fff' : 'inherit'}">${n || ''}</td>`; }).join('')}</tr>`).join('') + '</tbody></table>';
+      $('#heat').querySelectorAll('td.c').forEach(td => td.onclick = () => { const x = cell[td.dataset.k]; $('#cell').innerHTML = x ? kv(x) : '<p class="note">No programs.</p>'; });
+    };
+    $('#vsel').onchange = draw; draw();
+  },
+  Queries() {
+    const qs = D.queries || {};
+    $('#main').innerHTML = Object.entries(qs).map(([k, q]) => {
+      const rows = Array.isArray(q.rows) ? q.rows : [];
+      const cols = rows.length ? Object.keys(rows[0]).map(x => [x, x]) : [];
+      return `<h3>${esc(q.question)} <span class="tag">${q.n} rows</span></h3>${table(rows.slice(0, 40), cols)}`;
+    }).join('') + '<p class="note">Query results describe formal authority and documented use; they are not assessments of adequacy.</p>';
+  }
+};
+const tabs = document.getElementById('tabs');
+Object.keys(VIEWS).forEach((k, i) => { const b = document.createElement('button'); b.textContent = k; b.onclick = () => { tabs.querySelectorAll('button').forEach(x => x.classList.remove('on')); b.classList.add('on'); VIEWS[k](); }; tabs.appendChild(b); if (!i) b.click(); });
+</script>
+</body>
+</html>

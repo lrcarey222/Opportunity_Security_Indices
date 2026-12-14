@@ -1,0 +1,52 @@
+legislation:
+- legislation_id: hr5376-117
+  congress: 117
+  bill_type: hr
+  bill_number: '5376'
+  title: Inflation Reduction Act of 2022
+  public_law: 117-169
+  legislative_status: enacted
+  category: enacted_major
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture
+provisions:
+- provision_id: hr5376-117:s13502
+  legislation_id: hr5376-117
+  section: '13502'
+  effect: establishes
+  instruments:
+  - production_incentive
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture
+- provision_id: hr5376-117:s50141
+  legislation_id: hr5376-117
+  section: '50141'
+  effect: appropriates
+  fiscal_measure: appropriated
+  amount_usd: 5000000000
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture

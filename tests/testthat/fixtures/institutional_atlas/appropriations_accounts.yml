@@ -1,0 +1,15 @@
+accounts:
+- account_id: 089-0208
+  title: Title 17 Innovative Technology Loan Guarantee Program
+  institution_id: doe_lpo
+  funding_type: discretionary
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture

@@ -1,0 +1,89 @@
+institutions:
+- institution_id: treasury
+  name: Department of the Treasury
+  institution_type: executive_department
+  functional_group: economic_national_security
+  statutory_mandate: Fixture mandate
+  operational_status: active
+  international_functions:
+  - investment_screening
+  external_ids:
+    pam_code:
+    - TREASURY
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture
+- institution_id: treasury_irs
+  name: Internal Revenue Service
+  parent_id: treasury
+  institution_type: sub_agency_office
+  functional_group: public_finance
+  statutory_mandate: Fixture
+  operational_status: active
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture
+- institution_id: doe_lpo
+  name: Loan Programs Office
+  institution_type: sub_agency_office
+  functional_group: public_finance
+  statutory_mandate: Fixture
+  operational_status: active_restructured
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: ai_extracted
+    conflict: none
+    limitations: fixture
+- institution_id: gao
+  name: Government Accountability Office
+  institution_type: legislative_branch_agency
+  functional_group: evaluation_oversight
+  statutory_mandate: Fixture
+  operational_status: active
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture
+- institution_id: exim
+  name: Export-Import Bank of the United States
+  institution_type: government_corporation
+  functional_group: public_finance
+  statutory_mandate: Fixture
+  operational_status: active
+  international_functions:
+  - export_finance
+  provenance:
+    sources:
+    - source_id: fx_statute
+      location: s.1
+    effective_date: '2023-01-01'
+    date_accessed: '2026-12-13'
+    geography: United States (federal)
+    verification_status: source_checked
+    conflict: none
+    limitations: fixture

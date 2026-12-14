@@ -1,0 +1,64 @@
+arrangement_id,institution_id,role,source_id,source_location,effective_date,date_accessed,geography,verification_status,limitations
+USJ-CMA,ustr,lead,agency_ustr_japan_cma_2023,"USTR press release, 28 Mar 2023",2023-03-28,2026-12-13,United States and partners (international),source_checked,
+USJ-TRADE,doc,lead,eo_14345,"Sec. 2(c), 6, 7",2025-07-22,2026-12-13,United States and partners (international),source_checked,Secretary of Commerce leads implementation and monitors Japan's commitments
+USJ-TRADE,ustr,participant,eo_14345,Sec. 2(c),2025-07-22,2026-12-13,United States and partners (international),source_checked,Consulted on HTSUS modifications
+USJ-TRADE,cbp,participant,eo_14345,Sec. 7,2025-07-22,2026-12-13,United States and partners (international),source_checked,DHS acts through the CBP Commissioner
+USJ-TRADE,usitc,participant,eo_14345,"Sec. 2(c), 7(b)",2025-07-22,2026-12-13,United States and partners (international),source_checked,ITC Chair consulted on HTSUS changes
+USJ-SII,doc,lead,repo_partnership_bilateral_mechanisms,row USJ-SII,2025-09-04,2026-12-13,United States and partners (international),ai_extracted,
+USJ-SII,doc_usia,participant,repo_partnership_institutions,USA Commerce row,2025-09-04,2026-12-13,United States and partners (international),ai_extracted,Investment Accelerator reported to run the US side
+USJ-CMF,doe,lead,whitehouse_us_japan_cm_framework_2025,Section I (Rapid Response Group),2025-10-28,2026-12-13,United States and partners (international),source_checked,Secretary of Energy co-leads the Rapid Response Group
+USJ-CMAP,ustr,lead,agency_ustr_japan_cm_action_plan_2026,press release,2026-03-19,2026-12-13,United States and partners (international),source_checked,
+USJ-DFCJBIC,dfc,lead,agency_dfc_jbic_mou_2024,press release,2024-04-11,2026-12-13,United States and partners (international),source_checked,
+USJ-EPC,dos,lead,repo_partnership_bilateral_mechanisms,row USJ-EPC,2022-01,2026-12-13,United States and partners (international),ai_extracted,
+USJ-EPC,doc,lead,repo_partnership_bilateral_mechanisms,row USJ-EPC,2022-01,2026-12-13,United States and partners (international),ai_extracted,
+USKR-M2,doc,lead,repo_partnership_bilateral_mechanisms,row USKR-M2,,2026-12-13,United States and partners (international),ai_extracted,
+USKR-M3,ustr,lead,whitehouse_us_korea_joint_fact_sheet_2025,fact sheet,2025-11-13,2026-12-13,United States and partners (international),ai_extracted,USTR role inferred; fact sheet names governments only
+USKR-M3,doc,participant,repo_partnership_bilateral_mechanisms,row USKR-M3,2025-11-13,2026-12-13,United States and partners (international),ai_extracted,Section 232 administration
+USKR-M7,doc,lead,repo_partnership_bilateral_mechanisms,row USKR-M7,2026-05-08,2026-12-13,United States and partners (international),ai_extracted,
+USKR-M1,ustr,lead,pl_112_41,Sec. 101(a)(1),2007-06-30,2026-12-13,United States and partners (international),ai_extracted,Act approves the agreement; USTR lead role not stated in the section read
+USAU-M2,doe,lead,pm_au_us_aus_cm_framework_2025,media release (Response Group),2025-10-21,2026-12-13,United States and partners (international),source_checked,
+USAU-M2,exim,financier,repo_partnership_bilateral_mechanisms,row USAU-M2,2025-10-21,2026-12-13,United States and partners (international),ai_extracted,Letters of interest reported; non-binding
+USAU-M2,dod,financier,repo_partnership_bilateral_mechanisms,row USAU-M2,2025-10-21,2026-12-13,United States and partners (international),ai_extracted,Reported as Department of War; statute name Department of Defense
+USAU-M2,dod_osc,financier,repo_partnership_bilateral_mechanisms,row USAU-M2,2025-10-21,2026-12-13,United States and partners (international),ai_extracted,
+USAU-M3,dos,participant,repo_partnership_bilateral_mechanisms,row USAU-M3,2023-05-20,2026-12-13,United States and partners (international),ai_extracted,Inferred lead; not confirmed
+CBAT-M7,ustr,lead,repo_partnership_plurilateral_mechanisms,row CBAT-M7,2025-07-22,2026-12-13,United States and partners (international),ai_extracted,
+USIN-M1,ustr,lead,repo_partnership_bilateral_mechanisms,row USIN-M1,2026-02-06,2026-12-13,United States and partners (international),ai_extracted,USTR role inferred; statement names governments
+USIN-M3,nsc,lead,repo_partnership_bilateral_mechanisms,row USIN-M3,2025-02-13,2026-12-13,United States and partners (international),ai_extracted,iCET was NSC-led; TRUST lead not confirmed
+USIN-M8,dfc,lead,repo_partnership_bilateral_mechanisms,row USIN-M8,2022-05-23,2026-12-13,United States and partners (international),ai_extracted,
+USEU-M1,ustr,lead,repo_partnership_bilateral_mechanisms,row USEU-M1,2025-08-21,2026-12-13,United States and partners (international),ai_extracted,
+USEU-M1,doc,participant,repo_partnership_bilateral_mechanisms,row USEU-M1,2025-08-21,2026-12-13,United States and partners (international),ai_extracted,Section 232 administration
+USEU-M3,ustr,lead,agency_ustr_eu_cm_action_plan_2026,press release,2026-04-24,2026-12-13,United States and partners (international),source_checked,
+USEU-M7,dos,lead,repo_partnership_bilateral_mechanisms,row USEU-M7,2021-06-15,2026-12-13,United States and partners (international),ai_extracted,
+USEU-M7,doc,lead,repo_partnership_bilateral_mechanisms,row USEU-M7,2021-06-15,2026-12-13,United States and partners (international),ai_extracted,
+USEU-M7,ustr,lead,repo_partnership_bilateral_mechanisms,row USEU-M7,2021-06-15,2026-12-13,United States and partners (international),ai_extracted,
+USEU-M7,doc_nist,participant,repo_partnership_bilateral_mechanisms,row USEU-M7,2021-06-15,2026-12-13,United States and partners (international),ai_extracted,Technology standards working group (inferred)
+USEU-M2,ustr,lead,repo_partnership_bilateral_mechanisms,row USEU-M2,2025-08-21,2026-12-13,United States and partners (international),ai_extracted,
+USCA-M1,ustr,lead,repo_partnership_bilateral_mechanisms,row USCA-M1,2018-11-30,2026-12-13,United States and partners (international),ai_extracted,
+USCA-M3,dod,financier,repo_partnership_bilateral_mechanisms,row USCA-M3,2020-01-09,2026-12-13,United States and partners (international),ai_extracted,DPA Title III awards to Canadian projects
+CCRM-M8,dfc,lead,agency_treasury_ukraine_fund_2025,"Treasury press release, 30 Apr 2025",2025-04-30,2026-12-13,United States and partners (international),source_checked,DFC role in fund governance per Treasury release; board seats not checked
+CCRM-M8,treasury,participant,agency_treasury_ukraine_fund_2025,"Treasury press release, 30 Apr 2025",2025-04-30,2026-12-13,United States and partners (international),source_checked,Treasury announced the agreement; DFC works with Treasury and Ukraine to finalize fund governance. Individual signatories not named in the release.
+CCRM-M9,dos,lead,repo_partnership_plurilateral_mechanisms,row CCRM-M9,2025-12,2026-12-13,United States and partners (international),ai_extracted,
+CBAT-M1,dfc,financier,repo_partnership_plurilateral_mechanisms,row CBAT-M1,2023-10,2026-12-13,United States and partners (international),ai_extracted,
+CBAT-M1,dos,participant,repo_partnership_plurilateral_mechanisms,row CBAT-M1,2023-10,2026-12-13,United States and partners (international),ai_extracted,
+CBAT-M4,dos,lead,repo_partnership_plurilateral_mechanisms,row CBAT-M4,2026-02-04,2026-12-13,United States and partners (international),ai_extracted,
+CBAT-M4,exim,financier,repo_partnership_plurilateral_mechanisms,row CBAT-M4,2026-02-04,2026-12-13,United States and partners (international),ai_extracted,Letters of interest are non-binding
+CCRM-M1,dos,lead,repo_partnership_plurilateral_mechanisms,row CCRM-M1,2022-06-14,2026-12-13,United States and partners (international),ai_extracted,
+CCRM-M1,dos_enr,lead,repo_partnership_plurilateral_mechanisms,row CCRM-M1,2022-06-14,2026-12-13,United States and partners (international),ai_extracted,Historical lead 2022-06 to 2025-07 (ENR bureau role inferred). ENR ceased as a bureau in July 2025; its critical minerals team moved to EEB (see institutions.yml dos_enr). Current State lead is recorded on row 45 (dos).
+CCRM-M2,dfc,financier,repo_partnership_plurilateral_mechanisms,row CCRM-M2,2024-09-23,2026-12-13,United States and partners (international),ai_extracted,
+CCRM-M2,exim,financier,repo_partnership_plurilateral_mechanisms,row CCRM-M2,2024-09-23,2026-12-13,United States and partners (international),ai_extracted,
+CCRM-M3,ustr,lead,whitehouse_fs_procl_11001_2026,fact sheet,,2026-12-13,United States and partners (international),source_checked,Joint negotiator
+CCRM-M3,doc,lead,whitehouse_fs_procl_11001_2026,fact sheet,,2026-12-13,United States and partners (international),source_checked,Joint negotiator
+CCRM-M4,dos,participant,repo_partnership_plurilateral_mechanisms,row CCRM-M4,2025-06-17,2026-12-13,United States and partners (international),ai_extracted,US lead agency not stated
+CCRM-M5,doe,participant,repo_partnership_plurilateral_mechanisms,row CCRM-M5,,2026-12-13,United States and partners (international),ai_extracted,US IEA representation inferred
+QUAD-M7,dos,lead,repo_partnership_plurilateral_mechanisms,row QUAD-M7,2026-05-26,2026-12-13,United States and partners (international),ai_extracted,Foreign-ministry track
+QUAD-M3,exim,lead,agency_exim_quad_eca_moc_2024,press release,2024-04-23,2026-12-13,United States and partners (international),source_checked,
+QUAD-M6,doc,participant,repo_partnership_plurilateral_mechanisms,row QUAD-M6,2024-09-21,2026-12-13,United States and partners (international),ai_extracted,Inferred
+CSOL-M1,dos,participant,repo_partnership_plurilateral_mechanisms,row CSOL-M1,2023-05-20,2026-12-13,United States and partners (international),ai_extracted,
+JPKR-M6,nsc,participant,repo_partnership_bilateral_mechanisms,row JPKR-M6,2023-08-18,2026-12-13,United States and partners (international),ai_extracted,Inferred
+CSOL-M2,doc,lead,whitehouse_procl_polysilicon_2026,"clauses 1, 6, 10, 13",2026-08-06,2026-12-13,United States and partners (international),source_checked,
+CSOL-M2,ustr,participant,whitehouse_procl_polysilicon_2026,"recital 10, clause 10",2026-08-06,2026-12-13,United States and partners (international),source_checked,Consulted on equivalence
+CSOL-M2,cbp,participant,procl_11052,"Clauses 2(a), 9 (91 FR 51975)",2026-08-06,2026-12-13,United States and partners (international),source_checked,CBP administers MIP documentation at entry (clause 2(a)); DHS consulted on HTSUS changes (clause 9)
+USAU-M7,ustr,lead,agency_ustr_excess_capacity_jms_2026,press release,2026-10-07,2026-12-13,United States and partners (international),source_checked,
+IA-IPEF-SUPPLY-CHAIN,doc,lead,fr_2024_12240_ita_ipef,"89 FR 47537, Background",2024-02-24,2026-12-13,United States and partners (international),source_checked,Commerce (ITA) is the US representative to the Supply Chain Council
+IA-SEMI-EXPORT-CONTROLS-NLD-JPN,doc_bis,lead,secondary_semi_equipment_controls_2023,lead only,2023-01,2026-12-13,United States and partners (international),ai_extracted,
+IA-PAX-SILICA,dos,lead,repo_partnership_bilateral_mechanisms,row USIN-M7,,2026-12-13,United States and partners (international),ai_extracted,
